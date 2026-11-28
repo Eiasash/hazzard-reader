@@ -1313,7 +1313,7 @@ window.HazzardMCQ = (() => {
         const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
         const timed=timedRun();if(!timed)paperConfirm=null;
         return '<div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span>'+(timed?'<span class="mock-clock" data-mock-clock role="timer">'+HazzardPlan.clock(timeLeft())+' left</span>':'')+'</div>'+
-          (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<button class="quiet" data-mcq="end-paper">End paper</button><button hidden data-sim="exit" data-mcq="leave-ask" aria-expanded="'+(paperConfirm==='leave')+'">Leave paper</button>':'<button class="quiet" data-mcq="builder">Paper settings</button>')+
+          (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<button class="quiet" data-mcq="end-paper">End paper</button><button class="quiet" data-sim="exit" data-mcq="leave-ask" aria-expanded="'+(paperConfirm==='leave')+'">Leave paper</button>':'<button class="quiet" data-mcq="builder">Paper settings</button>')+
           (paperConfirm?'<section class="sim-confirm" aria-label="'+(paperConfirm==='leave'?'Leave paper':'End paper')+'">'+(paperConfirm==='leave'?'<h2>Leave this paper?</h2><p>Your answers are kept and the clock keeps running. Resume from Mock builder.</p><button data-mcq="leave-paper">Leave</button> ':'<p>End the paper now? '+(list.length-answered)+' unanswered.</p><button class="primary" data-mcq="finish-paper">End and show score</button> ')+'<button data-mcq="keep-paper">Keep going</button></section>':'');
       }
       if(reviewMode){
@@ -1414,7 +1414,7 @@ window.HazzardMCQ = (() => {
       window.HazzardAnswerHighlights?.attach(null);
       recoveringPlace ||= HazzardStorage.blockedKeys().includes(PLACE_KEY);
       requestAnimationFrame(savePracticePlace);
-      // A running timed paper uses the router's leave prompt, as Exam simulation does.
+      // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
       if(mockMode){if(!building&&timedRun())host.dataset.timedExam=location.href;else delete host.dataset.timedExam;}
       if(mockMode&&building){if(controller.active)onHeader?.('Mock builder',false);renderBuilder();return;}
       const list=visible();position=Math.min(position,reviewMode?list.length:Math.max(0,list.length-1));const q=list[position];
