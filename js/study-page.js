@@ -226,7 +226,7 @@ window.HazzardStudyPage = (() => {
   function structured(copy) {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
-  function mountStructured(copy,chapter) {
+  function mountStructured(copy) {
     copy.classList.add('study-v2');
     const headings=[...copy.querySelectorAll(':scope > h2')];
     const numbers=headings.find(h=>sourceText(h)==='Key numbers');
@@ -242,13 +242,6 @@ window.HazzardStudyPage = (() => {
       const details=document.createElement('details'),summary=document.createElement('summary');
       details.className='study-test';test.before(details);summary.append(test);details.append(summary);
       while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav'))details.append(details.nextSibling);
-      if(chapter){
-        const note=document.createElement('p');note.className='meta';note.dataset.readerMetadata='study-questions-link';
-        const link=document.createElement('a');link.href='?chapter='+encodeURIComponent(chapter)+'&view=questions';
-        link.textContent='Open full chapter Question Bank (all official + practice questions) ›';
-        note.append('Embedded chapter self-check · ',link);
-        details.append(note);
-      }
     }
   }
 
@@ -269,7 +262,7 @@ window.HazzardStudyPage = (() => {
     if (!copy || !/^(?:\d+s|laws)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
     separateSourceLines(copy);
     copy.classList.add('study-page');
-    if(structured(copy)){mountStructured(copy,chapter);return;}
+    if(structured(copy)){mountStructured(copy);return;}
     // Native disclosures keep the visual, keyboard and quote orders identical.
     // Clinical headings and their teaching remain at their published position.
     for(const heading of [...copy.querySelectorAll(':scope > h2')]){

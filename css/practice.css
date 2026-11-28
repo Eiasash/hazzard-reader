@@ -77,7 +77,7 @@
 #statsViewport .stats-page>.stats-section {margin:.75em 0;padding:.75em .85em;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
 .stats-page .stats-section>h2 {margin:0 0 .45em;font:680 var(--type-control)/1.4 var(--ui)}
 .stats-page .stats-disclosure {padding-block:.15em}
-#flashcardView {padding-inline:max(var(--gutter),calc((100vw - 46rem)/2))}
+#flashcardView {padding-inline:max(var(--gutter),calc((var(--vv-width,100vw) - 46rem)/2))}
 #flashcardView #flashcardArticle,#flashcardView #flashcardCompletion {padding:1em;border-radius:12px}
 #flashcardView #flashcardFront {font:650 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
 #flashcardView #flashcardCount {margin:.6em 0;color:var(--muted);font:500 var(--type-label)/1.45 var(--ui)}

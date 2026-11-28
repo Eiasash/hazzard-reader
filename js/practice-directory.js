@@ -75,7 +75,7 @@ window.HazzardPracticeDirectory = (() => {
     const links=element('div','directory-tools');const link=(label,href)=>{const a=element('a','',label);a.href=href;links.append(a);};
     if(chapter==='bank'){
       link(resume?'Resume practice':'Start practice','?chapter=bank&practiceResume=1');
-      link('Practice filters','?chapter=bank&openFilters=1');
+      link('Practice filters','?chapter=bank&practiceResume=1&openFilters=1');
     }
     page.append(title,search,types);if(links.childElementCount)page.append(links);page.append(count,list,more);host.replaceChildren(page);
     const remember=()=>{

@@ -109,7 +109,7 @@ window.HazzardStudyHome = (() => {
     let official,due, cap=30, answered = null, total = 0;
     if (hasCatalog && stores.review.ok && stores.bad.ok && stores.settings.ok) {
       try {
-        cap = Math.max(10, HazzardReview.read().settings?.size || 30);
+        cap = HazzardReview.dailySize();
         due = HazzardReview.catalogDue(catalog.value, now).length;
         official = HazzardReview.officialDue(catalog.value).length;
       } catch { /* Legacy answers may be unreadable. */ }
