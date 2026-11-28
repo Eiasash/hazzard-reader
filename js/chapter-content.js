@@ -352,8 +352,13 @@ function presentChapter(copy,chapter,title){
       summary.dataset.readerMetadata='source-label';summary.textContent='Sources';details.append(summary);
       if(sourceLine){p.before(details);details.append(p);}
       else{p.after(details);for(let node=first;node;){const next=node.nextSibling;details.append(node);node=next;}}
-      // Keep terminal punctuation on its citation even when each link occupies a separate row.
+      // Each source has its own row. Preserve the original passage text for saved marks.
       for(const link of details.querySelectorAll('a[href]')){
+        for(let node=link.nextSibling;node&&/^[\s·|;,]+$/u.test(node.textContent);node=node.nextSibling){
+          if(!/[·|;,]/u.test(node.textContent))continue;
+          if(node.nodeType===Node.ELEMENT_NODE)node.hidden=true;
+          else{const separator=document.createElement('span');separator.hidden=true;node.replaceWith(separator);separator.append(node);node=separator;}
+        }
         let tail=link.nextSibling;
         while(tail&&/^[\s.,;:)]*$/u.test(tail.textContent)){
           const following=tail.nextSibling;link.append(tail);tail=following;
