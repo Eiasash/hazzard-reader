@@ -4,7 +4,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 
 ## Current state
 - All 108 Hazzard 8e chapters have Read + Study pages; Study opens on the chapter summary. Ch 2–6, 34 and 62 carry the P005-exclusion note. Israeli law block (`law` / `laws`) and required-article cards sit beside the chapters.
-- MCQ bank: `data/mcq/all.json` holds 3,197 questions — 1,100 official past-paper (800 subspecialty, 2020-2026, and 300 basic-track, Q101-150 of 2022-2026) and 2,097 practice, of which 60 practice are retired and never served. The app loads a small catalogue plus 256 chunks generated from all.json by `python tools/generate_question_data.py` (also run by `tools/generate_asset_list.py`). Exam simulation is official-only.
+- MCQ bank: `data/mcq/all.json` holds 3,209 questions — 1,100 official past-paper (800 subspecialty, 2020-2026, and 300 basic-track, Q101-150 of 2022-2026) and 2,109 practice, of which 65 practice are retired and never served. The app loads a small catalogue plus 256 chunks generated from all.json by `python tools/generate_question_data.py` (also run by `tools/generate_asset_list.py`). Exam simulation is official-only.
 - Explanations render per-option lines in on-screen order, each in a framed block with a green tick (key or accepted option) or red cross; prose without per-option lines gets no marks.
 - Question-bank scope and release obligations: the Cowork skill hazzard-chapter-build (Question-bank fixes; Release).
 - Release log: `data/changelog.json`. Release reports: `C:\Users\eiasa\Documents\Codex\<date>\<job>\report.md`. Release notes and the build history: `HISTORY.md`.
