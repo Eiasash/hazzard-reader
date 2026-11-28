@@ -310,11 +310,10 @@ window.HazzardStorage = (() => {
     status.restored++;return true;
   }
   function recoveryHTML(reader=false){
-    const cloudAvailable=window.HazzardCloud?.available!==false;
     const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     return blockedKeys().filter(key=>reader===null||readerStore(key)===reader||sharedRecoveryStore(key)).map(rawKey=>{const spec=protectedStores.get(rawKey),saved=recoverySnapshots.get(rawKey),key=escape(rawKey);
       const local=saved?'<button data-storage-snapshot="'+key+'">Restore latest local snapshot ('+snapshotTime(saved.at)+')</button> ':'';
-      return '<section class="mcq-recovery" role="alert"><p>'+escape(spec.label)+' could not be read.</p>'+local+(cloudAvailable?'<button data-storage-cloud>Restore from cloud</button> ':'')+'<button data-storage-file>Restore from file</button> <button data-storage-fresh="'+key+'">Start '+spec.fresh+' fresh</button><p class="meta">'+(cloudAvailable?'Cloud paused: a saved store could not be read. ':'')+'This history stays unchanged until you restore or start fresh; temporary changes last only in this tab.</p></section>';
+      return '<section class="mcq-recovery" role="alert"><p>'+escape(spec.label)+' could not be read.</p>'+local+'<button data-storage-file>Restore from file</button> <button data-storage-fresh="'+key+'">Start '+spec.fresh+' fresh</button><p class="meta">This history stays unchanged until you restore or start fresh; temporary changes last only in this tab.</p></section>';
     }).join('');
   }
   blockedKeys();
@@ -398,7 +397,6 @@ window.HazzardStorage = (() => {
       });
       await indexSnapshots();
       status.snapshotAt=at;status.error='';notify();
-      dispatchEvent(new Event('hazzard-snapshot-saved'));
     }).catch(error=>{if(queuedPayload===payload)queuedPayload=null;status.error=error.message||'Automatic local snapshot failed.';notify();});
     return tail;
   }
@@ -436,11 +434,10 @@ window.HazzardStorage = (() => {
   addEventListener('storage',async event=>{
     if(event.storageArea!==localStorage||!owns(event.key))return;
     if(event.key===PLACE_KEY&&protect(PLACE_KEY)){
-      try{if(await recoverLocalPlace())dispatchEvent(new Event('hazzard-place-recovered'));
-        else dispatchEvent(new Event('hazzard-place-needs-cloud'));}
+      try{if(await recoverLocalPlace())dispatchEvent(new Event('hazzard-place-recovered'));}
       catch(error){status.error=error.message;}
     }
     snapshot();
   });
-  return {archivedValues,colours,normalizePlaces,mergePlaces,recoverPlace,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
+  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
 })();

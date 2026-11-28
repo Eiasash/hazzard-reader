@@ -475,9 +475,6 @@ input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 
 #panel[data-current-pane="tools"] .swatch{width:20px;height:20px;margin:0;background:var(--current-mark);border:1px solid var(--control)}
 #panel[data-current-pane="tools"] #closePanel{min-width:44px;min-height:44px;min-block-size:44px;width:44px;height:44px;padding:0;font:var(--type-title)/var(--type-title) var(--ui)}
 #panel[data-current-pane="tools"] .meta{font:var(--type-label)/var(--type-body) var(--ui);margin:6px 0}
-#cloudControls input{display:block;width:100%;box-sizing:border-box;min-height:44px;margin:4px 0 8px;padding:8px;border:1px solid var(--control);border-radius:6px;background:var(--paper);color:var(--ink);font:var(--type-body) var(--ui)}
-#panel #cloudControls button{display:block;width:100%;height:auto;min-height:44px;margin:4px 0;padding:8px;white-space:normal;text-align:left}
-#cloudControls [hidden]{display:none!important}
 #appearanceStatus{margin-top:4px;font:var(--type-label)/var(--type-body) var(--ui);color:var(--muted)}
 #appearanceStatus summary{display:block;min-width:0;min-height:44px;line-height:44px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;list-style:none}
 #appearanceStatus summary::-webkit-details-marker{display:none}
@@ -536,23 +533,6 @@ input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 
 .chapter-sort select{width:auto;min-height:44px;padding:4px 26px 4px 8px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:7px}
 #chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
 
-/* Account entry shares the existing cloud sheet on every view. */
-#chapterHeader #headerCloud{display:flex;align-items:center;justify-content:center;gap:calc(5px * var(--fs,1));flex:0 0 auto;max-width:calc(110px * var(--fs,1));min-width:calc(44px * var(--fs,1));padding-inline:calc(6px * var(--fs,1));border-radius:calc(22px * var(--fs,1));color:var(--accent);background:var(--soft);white-space:nowrap}
-#headerCloud .cloud-person{position:relative;display:flex;flex:none}
-#headerCloud svg{width:calc(19px * var(--fs,1));height:calc(19px * var(--fs,1));fill:none;stroke:currentColor;stroke-width:1.7}
-#headerCloudLabel{overflow:hidden;text-overflow:ellipsis}
-#headerCloud .cloud-state-dot{position:absolute;right:calc(-2px * var(--fs,1));bottom:0;width:calc(7px * var(--fs,1));height:calc(7px * var(--fs,1));border:calc(1px * var(--fs,1)) solid currentColor;border-radius:50%;background:var(--surface)}
-#headerCloud[data-signed-in="true"] .cloud-state-dot{background:var(--accent)}
-#chapterHeader:has(#headerCloud):has(.study-view-tabs:not([hidden])){grid-template-columns:calc(44px * var(--fs,1)) calc(44px * var(--fs,1)) minmax(0,1fr) calc(88px * var(--fs,1)) calc(44px * var(--fs,1)) calc(44px * var(--fs,1))}
-#chapterHeader:has(.study-view-tabs:not([hidden])) #headerCloud{grid-column:6;grid-row:1}
-#chapterHeader:has(.study-view-tabs:not([hidden])) #headerCloudLabel{display:none}
-@media(max-width:600px){
-  #chapterHeader:has(#headerCloud) .chapter-step{flex-basis:calc(28px * var(--fs,1));min-width:calc(28px * var(--fs,1))}
-  #chapterHeader #headerCloud{max-width:calc(88px * var(--fs,1))}
-  #chapterHeader:has(#markToggle:not([hidden])) #headerCloud{width:calc(44px * var(--fs,1));padding-inline:0}
-  #chapterHeader:has(#markToggle:not([hidden])) #headerCloudLabel{display:none}
-}
-
 /* Reclaim chapter-only spacing without reducing any header tap target. */
 body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])){padding-inline:0}
 body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])) #chapterHeaderTitle{padding-inline:0}
@@ -564,12 +544,11 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 .contents-steps{display:flex;justify-content:space-between;gap:8px}
 .contents-steps button{min-width:44px;min-height:44px;font-size:var(--type-heading)}
 #chapterHeader #chapterHeaderTitle{min-width:44px}
-#chapterHeader:has(#headerCloud) .chapter-step{flex-basis:44px;min-width:44px}
 #backupNotebook,#restoreNotebook,#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
 [data-review="bank"],[data-changed="bank"],[data-stats="bank"],.mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 @media(max-width:450px){
-  #chapterHeader #markToggle,#chapterHeader #headerCloud{flex:0 0 44px;min-width:44px;width:44px;max-width:44px;padding-inline:0}
-  #markToggle>span:not(.pencil-icon),#headerCloudLabel{display:none}
+  #chapterHeader #markToggle{flex:0 0 44px;min-width:44px;width:44px;max-width:44px;padding-inline:0}
+  #markToggle>span:not(.pencil-icon){display:none}
 }
 
 /* The saved green colour is displayed as an underline. */
@@ -666,14 +645,14 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <div class="dialog-head">
   <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
   <h2 id="panelTitle">Reading tools</h2>
-  <button id="notebookBackupTab" data-panel="backup" type="button">Backup &amp; sync</button>
+  <button id="notebookBackupTab" data-panel="backup" type="button">Backup</button>
   <button id="panelExpand" type="button" aria-label="Expand panel" aria-expanded="false" aria-controls="panel"><span aria-hidden="true"></span></button>
   <button id="closePanel" aria-label="Close panel">×</button>
 </div>
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v345</small>
+  <small id="settingsVersion">Version v346</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -697,50 +676,9 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Exam simulation</strong><small>Take a complete official sitting</small></a></li>
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper</small></button></li>
 </ul><ul class="rows practice-routes practice-stats"><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
-</section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup &amp; account" hidden>
+</section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupStatus" class="meta" role="status" hidden></p></div>
 <div id="backupRecovery"></div>
-<section id="cloudControls" aria-label="Cloud account">
-<p id="cloudStatus" class="meta" role="status">Cloud: not signed in</p>
-<div id="cloudAuthChoices" role="group" aria-label="Cloud account">
-<button id="cloudShowLogin" type="button" aria-pressed="true">Sign in</button>
-<button id="cloudShowRegister" type="button" aria-pressed="false">Create account</button>
-</div>
-<form id="cloudLogin">
-<label>Username<input id="cloudUsername" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
-<label>Password<input id="cloudPassword" name="password" type="password" autocomplete="current-password" required></label>
-<button id="cloudSignIn" type="submit">Sign in &amp; sync</button>
-</form>
-<form id="cloudRegister" hidden novalidate>
-<label>Username<input id="cloudRegisterUsername" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" aria-describedby="cloudUsernameRule"></label>
-<p id="cloudUsernameRule" class="meta">3-32 lowercase letters, digits, _ or -; start with a letter or digit.</p>
-<label>Password<input id="cloudRegisterPassword" name="password" type="password" autocomplete="new-password" aria-describedby="cloudPasswordRule"></label>
-<p id="cloudPasswordRule" class="meta">Use 6-200 characters.</p>
-<label>Password again<input id="cloudRegisterAgain" name="password-again" type="password" autocomplete="new-password"></label>
-<label>Display name (optional)<input id="cloudDisplayName" name="display-name" autocomplete="nickname"></label>
-<p class="meta">This account also works in the other apps that share this sign-in.</p>
-<button id="cloudCreateAccount" type="submit">Create account</button>
-</form>
-<div id="cloudActions" hidden>
-<div id="cloudDecision" hidden><p id="cloudDecisionText" class="meta"></p><button id="cloudUseLocal">Use this phone's data</button><button id="cloudStartFresh">Start fresh</button></div>
-<button id="cloudSync">Sync now</button>
-<button id="cloudRestore" disabled>Restore from cloud</button>
-<button id="cloudPrevious" disabled>Restore previous cloud copy</button>
-<button id="cloudChangePassword" type="button" aria-expanded="false">Change password</button>
-<button id="cloudSignOut">Sign out</button>
-</div>
-<form id="cloudPasswordChange" hidden novalidate>
-<input type="text" name="username" autocomplete="username" hidden>
-<label>Current password<input id="cloudCurrentPassword" name="current-password" type="password" autocomplete="current-password"></label>
-<label>New password<input id="cloudNewPassword" name="new-password" type="password" autocomplete="new-password" aria-describedby="cloudNewPasswordRule"></label>
-<p id="cloudNewPasswordRule" class="meta">Use 6-200 characters.</p>
-<label>New password again<input id="cloudNewAgain" name="new-password-again" type="password" autocomplete="new-password"></label>
-<button id="cloudSavePassword" type="submit">Change password</button>
-<button id="cloudCancelPassword" type="button">Cancel</button>
-</form>
-<p id="cloudError" class="meta" role="status"></p>
-<p class="meta">Each sync merges this device with the cloud copy.</p>
-</section>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
 <p id="storageProtection" class="meta" role="status"></p><button id="keepOnPhone" type="button" class="quiet" hidden>Keep offline files on this phone</button><small id="storageProtectionHelp" hidden></small>
@@ -783,7 +721,6 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script src="js/study-page.js"></script>
 <script src="js/reader-storage.js"></script>
 <script src="js/settings-controls.js"></script>
-<script src="js/reader-cloud.js"></script>
 <script type="module" src="js/reader-status.js"></script>
 <script src="js/reader-whats-new.js"></script>
 <script src="js/changed-questions.js"></script>
@@ -828,7 +765,13 @@ function snapshotStatus(){const status=HazzardStorage.status;$('#autoSaveStatus'
 snapshotStatus();addEventListener('hazzard-storage-status',snapshotStatus);
 let dismissedRecovery='';
 function readerRecovery(){
-  const host=$('#readerRecovery'),keys=HazzardStorage.blockedKeys().join('|'),html=HazzardStorage.recoveryHTML(true);
+  const blocked=HazzardStorage.blockedKeys(),keys=blocked.join('|'),html=HazzardStorage.recoveryHTML(true);
+  const host=$('#readerRecovery'),warning=$('#notebookBackupWarning');
+  warning.hidden=!blocked.length;
+  const issue=blocked.length?HazzardStorage.storeLabel(blocked[0]):'';
+  warning.querySelector('span').textContent=issue?issue+' needs recovery.':'';
+  warning.querySelector('button').textContent=issue?'Recover '+issue:'Open backup settings';
+  $('#backupOverview').textContent=issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone';
   if(!keys)dismissedRecovery='';
   host.hidden=!html||keys===dismissedRecovery;
   if(!host.hidden&&host.dataset.content!==html){
@@ -1334,7 +1277,7 @@ function closePanel(){
 }
 const settingsPage=$('[data-pane="tools"]');
 const settingsParts=new Map();
-for(const [part,caption] of [['backup','Backup & account'],['whatsNew','What’s new']]){
+for(const [part,caption] of [['backup','Backup'],['whatsNew','What’s new']]){
   const contents=$('[data-pane="'+part+'"]'),group=part==='whatsNew'?$('#whatsNewGroup'):document.createElement('details'),label=part==='whatsNew'?$('#whatsNewButton'):document.createElement('summary');
   group.className='settings-group';label.textContent=caption;group.append(label,contents);contents.hidden=true;settingsPage.append(group);
   group.addEventListener('toggle',()=>{contents.hidden=!group.open;});
@@ -3442,50 +3385,22 @@ function mergeNotebookValue(key,current,incoming){
   return current; // Preserve a historical backup value when both copies exist.
 }
 function previousNotebookValue(key){return localStorage.getItem(key)??HazzardStorage.archivedValues()[key]??null;}
-// These device records belong in a downloaded file. Sync bookkeeping is never uploaded to itself.
+// File backups also preserve unreadable device records verbatim.
 function recoveryFileKey(key){
   const match=/^(.+)-unreadable-[0-9-]+$/.exec(key);
   return !!match&&(isNotebookKey(match[1])||deviceFileKeys.has(match[1]));
 }
 function validDeviceFileValue(key,raw){
   if(typeof raw!=='string')return false;
-  if(recoveryFileKey(key))return true;
+  // Historical backup files include this opaque device value.
+  if(recoveryFileKey(key)||key==='hazzard-cloud-state-v1')return true;
   if(key===LAST_BACKUP_KEY)return /^\d+$/.test(raw);
   if(key===HazzardMCQ.MIGRATION_KEY)return raw==='1';
   if(key==='hazzard-whats-new-seen-v1')return /^v\d+$/.test(raw);
   try{const value=JSON.parse(raw);
     if(key==='hazzard-debug-log-v1')return isRecord(value)&&value.schema===1&&Array.isArray(value.entries);
-    if(key==='hazzard-cloud-state-v1')return isRecord(value)&&Object.keys(value).every(k=>['username','decided','dirty','syncedAt','seenAt','attemptAt','restoredAt','restoredCopyAt'].includes(k));
   }catch{}
   return false;
-}
-// Older readers reject unknown names in storage, but accept additional envelope fields.
-function cloudEnvelope(payload){
-  const storage={...payload.storage},readerExtras={};
-  if(Object.hasOwn(storage,HazzardMCQ.PLACE_KEY)){
-    readerExtras[HazzardMCQ.PLACE_KEY]=storage[HazzardMCQ.PLACE_KEY];delete storage[HazzardMCQ.PLACE_KEY];
-  }
-  for(const key of Object.keys(localStorage)){
-    if(deviceFileKeys.has(key)||recoveryFileKey(key))readerExtras[key]=localStorage.getItem(key);
-  }
-  return {...payload,storage,readerExtras};
-}
-function readCloudEnvelope(payload){
-  if(!payload||payload.readerExtras===undefined)return payload;
-  if(!isRecord(payload.storage))throw Error('Cloud backup could not be read.');
-  const storage={...payload.storage},readerExtras={};
-  const stamp=/^\d{4}-\d{2}-\d{2}/.exec(payload.exportedAt||'')?.[0].replaceAll('-','')||'0';
-  for(const [key,raw] of Object.entries(isRecord(payload.readerExtras)?payload.readerExtras:{})){
-    if(key!==HazzardMCQ.PLACE_KEY&&!deviceFileKeys.has(key)&&!recoveryFileKey(key))continue;
-    let valid=validDeviceFileValue(key,raw);
-    if(key===HazzardMCQ.PLACE_KEY){
-      try{valid=typeof raw==='string'&&HazzardMCQ.validPracticePlace(JSON.parse(raw));}catch{valid=false;}
-      if(valid)storage[key]=raw;
-    }
-    if(valid)readerExtras[key]=raw;
-    else readerExtras[key+'-unreadable-'+stamp]=typeof raw==='string'?raw:JSON.stringify(raw);
-  }
-  return {...payload,storage,readerExtras};
 }
 function downloadableNotebook(){
   const file=captureNotebook();
@@ -3497,103 +3412,12 @@ function captureNotebook(){
   const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;storage[key]=raw;}
   return {format:'hazzard-notebook-backup',version:1,exportedAt:new Date().toISOString(),storage};
 }
-function cloudHasData(){
-  // Preferences, auto-created positions, empty papers and the migration marker
-  // do not establish that a newly opened phone has a notebook worth uploading.
-  try{return Object.entries(captureNotebook().storage).some(([key,raw])=>{
-    if(key===CHAPTER_SORT_KEY)return false;
-    const v=JSON.parse(raw),nonempty=o=>o&&Object.keys(o).length>0;
-    if(key.startsWith('stage-a-highlights-v1:'))return nonempty(v.marks)||nonempty(v.ranges)||v.history?.length;
-    if(key===removals.key)return Object.keys(v.bookmarks).length||Object.keys(v.generatedFlags).length||Object.values(v.highlights).some(m=>Object.keys(m).length);
-    if(key===HazzardAnswerHighlights.KEY)return nonempty(v.items);
-    if(key===HazzardFlashcards.KEY)return nonempty(v.cards);
-    if(key===BOOKMARK_KEY)return v.length>0;
-    if(key===HazzardMCQ.KEY)return nonempty(v.answers);
-    if(key===HazzardMCQ.LOG_KEY||key===HazzardMCQ.BAD_KEY)return nonempty(v.items);
-  if(key===HazzardMCQ.SAVED_KEY)return nonempty(v.questions)||nonempty(v.topics);
-    if(key===HazzardReview.KEY)return nonempty(v.items);
-    if(key===HazzardSimulation.KEY)return !!v.session||nonempty(v.history);
-    if(key===HazzardMCQ.PAPER_KEY)return v.paper?.ids?.length>0;
-    if(key===DRILL_KEY)return Object.values(v.chapters||{}).some(p=>nonempty(p.grades)||p.revealed?.length);
-    if(key===MOCK_KEY)return nonempty(v.grades)||v.revealed?.length;
-    if(key===MISSED_KEY)return nonempty(v.questions);
-    if(key===READING_KEY)return Object.values(v.chapters||{}).some(p=>p.readAt||p.read||p.ratio>=0.02);
-    return false;
-  });}catch{return false;}
-}
 // Compare notebook values as JSON; serialization order is not a change.
-function equalCloudStorage(a,b){
+function equalNotebookStorage(a,b){
   const sorted=value=>Array.isArray(value)?value.map(sorted):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sorted(value[key])])):value;
   const value=(key,raw)=>{try{return key===CHAPTER_SORT_KEY?raw:JSON.parse(raw)}catch{return raw}};
   const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sorted(value(key,storage[key]))]));
   return JSON.stringify(normalized(a))===JSON.stringify(normalized(b));
-}
-async function mergeCloudNotebook(backup,active){
-  if(backup&&(backup.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage)))throw Error('Invalid cloud notebook. Sync paused.');
-  await HazzardMCQ.loadAliases();
-  const plan=()=>{
-    const payload=captureNotebook(),changes=[];
-    for(const [key,raw] of Object.entries(backup?.storage||{})){
-      if(!isNotebookKey(key)||typeof raw!=='string')throw Error('Invalid cloud notebook. Sync paused.');
-      // Preserve the existing tolerance for missing/unreadable cloud preferences.
-      if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;
-      let incoming;
-      try{incoming=notebookValue(key,raw);validateNotebookValue(key,incoming);}
-      catch(error){
-        if(key!==PLACE_KEY||!payload.storage[key])throw error;
-        validateNotebookValue(key,JSON.parse(payload.storage[key]));
-        HazzardStorage.preserveUnreadable(key,raw);
-        continue;
-      }
-      const previous=payload.storage[key]??null,current=previous===null?null:key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);
-      if(current!==null)validateNotebookValue(key,current);
-      const merged=mergeNotebookValue(key,current,incoming),next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
-      if(previous===null||!equalCloudStorage({[key]:previous},{[key]:next})){changes.push({key,previous,next});payload.storage[key]=next;}
-    }
-    if(payload.storage[removals.key]!==undefined){
-      const records=removals.merge(JSON.parse(payload.storage[removals.key]),null);
-      for(const [key,raw]of Object.entries(payload.storage)){
-        if(key!==removals.key&&key!==BOOKMARK_KEY&&key!==HazzardMCQ.GENERATED_FLAGS_KEY&&!key.startsWith('stage-a-highlights-v1:'))continue;
-        const value=JSON.parse(raw);validateNotebookValue(key,value);
-        const next=JSON.stringify(key===removals.key?records:removals.apply(key,value,records));
-        if(!equalCloudStorage({[key]:raw},{[key]:next}))payload.storage[key]=next;
-      }
-    }
-    const before=captureNotebook().storage;changes.length=0;
-    for(const [key,next]of Object.entries(payload.storage)){const previous=before[key]??null;if(previous===null||!equalCloudStorage({[key]:previous},{[key]:next}))changes.push({key,previous,next});}
-    return {payload,changes};
-  };
-  let result=plan();
-  if(!result.changes.length)return result.payload;
-  for(;;){
-    const before=captureNotebook().storage;
-    await HazzardStorage.snapshot();
-    if(HazzardStorage.status.error)throw Error(HazzardStorage.status.error);
-    if(!active())throw Error('Cloud session changed.');
-    // Snapshot again if the UI saved an edit while IndexedDB was pending.
-    if(equalCloudStorage(before,captureNotebook().storage))break;
-  }
-  result=plan();
-  const written=[];
-  try{for(const change of result.changes){localStorage.setItem(change.key,change.next);written.push(change);}}
-  catch{
-    for(const change of written.reverse()){if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous);}
-    throw Error('Cloud merge could not be saved. Previous notebook kept.');
-  }
-  if(result.changes.length){
-    if(result.changes.some(change=>change.key===HazzardFlashcards.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
-    if(result.changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
-    resyncHighlights();
-    HazzardMCQ.refreshSettings();mcq?.sync();refreshSavedPlaces();refreshResume();refreshLibraryMarks();refreshMissedCount();
-    if(result.changes.some(change=>change.key==='stage-a-display-v4')){
-      readDisplay();applyDisplay();flash('Appearance synced · '+size+' text',3200);
-    }
-    renderNotebook();
-    const savedPaper=HazzardMCQ.readPaper();$('#mockResume').hidden=!savedPaper?.paper;
-    if(savedPaper?.paper)$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)';
-    await HazzardStorage.snapshot();
-  }
-  return captureNotebook();
 }
 // Keep raw unreadable preferences in the pre-restore copy, including absent incoming keys.
 function restoreNotebookState(){
@@ -3606,76 +3430,6 @@ function restoreNotebookState(){
   return {previous,invalid};
 }
 function restoreSummary(invalid,incoming){return invalid.length?' Unreadable saved items (raw text kept in the local snapshot): '+invalid.map(key=>key+(Object.hasOwn(incoming,key)?' (restored)':' (kept; absent from backup)')).join(', ')+'.':'';}
-async function restoreCloudNotebook(backup){
-  if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw Error('Invalid cloud notebook. Nothing was restored.');
-  if(mcq?.hasUnsaved||displaySaveFailed)throw Error('Save current changes before restoring.');
-  await HazzardMCQ.loadAliases();
-  const incoming={};
-  for(const [key,raw] of Object.entries(backup.storage)){
-    if(!isNotebookKey(key)||typeof raw!=='string')throw Error('Invalid cloud notebook. Nothing was restored.');
-    const value=notebookValue(key,raw);validateNotebookValue(key,value);
-    incoming[key]=key===removals.key?raw:key===CHAPTER_SORT_KEY?value:JSON.stringify(HazzardMCQ.migrateValue(key,value));
-  }
-  await HazzardStorage.snapshot({preserveInvalid:true});
-  if(HazzardStorage.status.error)throw Error(HazzardStorage.status.error);
-  // Read again after the safety copy. Keep newer local records and keys absent from older files.
-  const {previous,invalid}=restoreNotebookState(),blocked=new Set(HazzardStorage.blockedKeys());
-  const appearance='stage-a-display-v4';
-  if(!invalid.includes(appearance)&&!blocked.has(appearance)){
-    if(Object.hasOwn(previous,appearance))incoming[appearance]=previous[appearance];
-    else delete incoming[appearance];
-  }
-  for(const [key,raw] of Object.entries(previous)){
-    if(!Object.hasOwn(incoming,key)){incoming[key]=raw;continue;}
-    if(invalid.includes(key)||blocked.has(key))continue;
-    const local=notebookValue(key,raw),remote=notebookValue(key,incoming[key]);
-    const merged=mergeNotebookValue(key,local,remote),next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(merged);
-    incoming[key]=equalCloudStorage({[key]:raw},{[key]:next})?raw:next;
-  }
-  if(blocked.has(removals.key)){
-    const saved=backup.storage[removals.key];
-    incoming[removals.key]=JSON.stringify(removals.merge(saved?JSON.parse(saved):null,removals.read()));
-  }
-  if(incoming[removals.key]!==undefined){
-    const records=removals.merge(JSON.parse(incoming[removals.key]),null);
-    for(const [key,raw] of Object.entries(incoming)){
-      if(key!==removals.key&&key!==BOOKMARK_KEY&&key!==HazzardMCQ.GENERATED_FLAGS_KEY&&!key.startsWith('stage-a-highlights-v1:'))continue;
-      if(invalid.includes(key)&&!Object.hasOwn(backup.storage,key))continue;
-      const value=JSON.parse(raw),next=JSON.stringify(key===removals.key?records:removals.apply(key,value,records));
-      if(!equalCloudStorage({[key]:raw},{[key]:next}))incoming[key]=next;
-    }
-  }
-  for(const [key,raw] of Object.entries(backup.readerExtras||{})){
-    if(key===HazzardMCQ.PLACE_KEY)continue;
-    if(!validDeviceFileValue(key,raw))throw Error('Cloud device settings could not be read.');
-    const local=localStorage.getItem(key);
-    if(local===null)incoming[key]=raw;
-    else if((key===LAST_BACKUP_KEY&&Number(raw)>Number(local))||
-      (key==='hazzard-whats-new-seen-v1'&&Number(raw.slice(1))>Number(local.slice(1)))){
-      previous[key]=local;incoming[key]=raw;
-    }
-  }
-  const summary=restoreSummary(invalid,backup.storage);
-  const keys=new Set([...Object.keys(previous),...Object.keys(incoming)]);
-  // One atomic synchronous batch from the UI's perspective; snapshot only the
-  // completed notebook, never intermediate restored stores.
-  try{for(const key of keys)if(incoming[key]!==previous[key])localStorage.setItem(key,incoming[key]);}
-  catch(error){
-    for(const key of keys){if(Object.hasOwn(previous,key))localStorage.setItem(key,previous[key]);else localStorage.removeItem(key);}
-    throw Error('Restore could not be saved. Previous notebook kept.');
-  }
-  await HazzardStorage.snapshot();
-  dispatchEvent(new Event('hazzard-answer-highlights-change'));
-  dispatchEvent(new Event('hazzard-flashcards-change'));
-  resyncHighlights();HazzardMCQ.refreshSettings();mcq?.sync();refreshSavedPlaces();refreshResume();refreshLibraryMarks();refreshMissedCount();
-  readDisplay();applyDisplay();
-  renderNotebook();
-  await HazzardStorage.flush();
-  const savedPaper=HazzardMCQ.readPaper();$('#mockResume').hidden=!savedPaper?.paper;
-  if(savedPaper?.paper)$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)';
-  schedulePointMigration();
-  return summary;
-}
 function notebookStatus(message){if(!panel.open||panel.dataset.currentPane!=='tools'||!settingsParts.get('backup')?.open)flash(message,6000);const node=$('#backupStatus');node.textContent=message;node.hidden=false;viewport()}
 $('#backupNotebook').onclick=()=>{
   try{
@@ -3701,6 +3455,9 @@ $('#notebookBackupFile').onchange=async event=>{
     await HazzardMCQ.loadAliases();
     const plan=()=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
+      // A complete file can recover appearance after device storage is cleared.
+      const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
+        !Object.keys(saved).length&&!Object.keys(localStorage).some(key=>deviceFileKeys.has(key));
       for(const [key,raw] of Object.entries(backup.storage)){
         if(deviceFileKeys.has(key)||recoveryFileKey(key)){
           if(!validDeviceFileValue(key,raw))throw Error('This backup contains unreadable device settings. Nothing was restored.');
@@ -3715,12 +3472,12 @@ $('#notebookBackupFile').onchange=async event=>{
         let incoming;try{if(typeof raw!=='string')throw new Error();incoming=notebookValue(key,raw)}catch{throw new Error('This backup contains unreadable notebook data. Nothing was restored.')}
         validateNotebookValue(key,incoming);
         // A file restores study data. Keep this device's appearance, including its implicit defaults.
-        if(key==='stage-a-display-v4'&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
+        if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
         const merged=mergeNotebookValue(key,current,incoming);
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
-        mergedStorage[key]=previous===null&&equalCloudStorage({[key]:next},{[key]:raw})?raw:next;
+        mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
       }
       const unreadable=new Set([...invalid,...HazzardStorage.blockedKeys()]);
       const pendingRemovals=HazzardStorage.blockedKeys().includes(removals.key)?removals.read():null;
@@ -3732,7 +3489,7 @@ $('#notebookBackupFile').onchange=async event=>{
           if(key!==removals.key&&unreadable.has(key)&&!Object.hasOwn(backup.storage,key))continue;
           const value=JSON.parse(raw);validateNotebookValue(key,value);
           const next=JSON.stringify(key===removals.key?records:removals.apply(key,value,records));
-          if(!equalCloudStorage({[key]:raw},{[key]:next}))mergedStorage[key]=next;
+          if(!equalNotebookStorage({[key]:raw},{[key]:next}))mergedStorage[key]=next;
         }
       }
       for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
@@ -3759,7 +3516,7 @@ $('#notebookBackupFile').onchange=async event=>{
     HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();renderNotebook();refreshLibraryMarks();refreshMissedCount();
     const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
     if(changes.length)schedulePointMigration();
-    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage));
+    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
 };
@@ -3989,7 +3746,6 @@ async function prepareReaderUpdate(){
   if(HazzardStorage.status.error)throw Error(HazzardStorage.status.error);
 };
 $('#appearanceStatus').addEventListener('toggle',()=>{if($('#appearanceStatus').open)setPanelExpanded(true);requestAnimationFrame(viewport)});
-addEventListener('hazzard-cloud-status',()=>requestAnimationFrame(viewport));
 addEventListener('hazzard-place-recovered',()=>refreshRecoveredReader(PLACE_KEY));
 function refreshRecoveredReader(key){
   if(homeStores.has(key))refreshResume();
@@ -4007,18 +3763,16 @@ function refreshRecoveredReader(key){
   if(HazzardStats.active&&$('#statsViewport')&&!$('#statsViewport').hidden)HazzardStats.open($('#readerViewport'));
 }
 document.addEventListener('click',async event=>{
-  const button=event.target.closest('[data-storage-snapshot],[data-storage-cloud],[data-storage-file],[data-storage-fresh]');if(!button)return;
+  const button=event.target.closest('[data-storage-snapshot],[data-storage-file],[data-storage-fresh]');if(!button)return;
   if(button.hasAttribute('data-storage-snapshot')){
     setButtonUnavailable(button,'Restoring the local snapshot…');
     try{await HazzardStorage.restoreSnapshot(button.dataset.storageSnapshot);refreshRecoveredReader(button.dataset.storageSnapshot);mcq?.sync();}
     catch(error){flash(error.message||'Could not restore local snapshot. Existing history kept.',6000);}
     finally{setButtonUnavailable(button);}
   }
-  else if(button.hasAttribute('data-storage-cloud')){if(!panel.open||panel.dataset.currentPane!=='backup')openPanel('backup',button);$('#cloudControls').scrollIntoView({block:'nearest'});}
   else if(button.hasAttribute('data-storage-file'))$('#notebookBackupFile').click();
   else{try{HazzardStorage.startFresh(button.dataset.storageFresh);refreshRecoveredReader(button.dataset.storageFresh);mcq?.sync();}catch{flash('Could not start fresh. Existing history kept.',6000);}}
 });
-HazzardCloud.start({cloudEnvelope,readCloudEnvelope,recovered:()=>refreshRecoveredReader(PLACE_KEY),capture:captureNotebook,merge:mergeCloudNotebook,equal:equalCloudStorage,hasData:cloudHasData,restore:restoreCloudNotebook});
 installPointRail(document.querySelector('main'),editMark);
 HazzardEvidence.backControl($('#readerViewport'));
 HazzardFlashcards.install(copy,cid,button=>openPanel('flashcards',button),viewport,()=>setPanelExpanded(true));

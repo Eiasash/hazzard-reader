@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v346",
+      "date": "2026-11-28",
+      "changes": [
+        "Cloud sync removed; use Settings > Backup to save your progress to a file."
+      ]
+    },
+    {
       "version": "v345",
       "date": "2026-11-28",
       "changes": [
