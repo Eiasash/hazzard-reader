@@ -210,9 +210,18 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
   #chapterRows .chapter-name {align-content:center}
-  #drugLetters {grid-template-columns:repeat(auto-fit,minmax(44px,1fr))}
+  #drugLetters:not([hidden]) {display:block;text-align:center;text-wrap:balance}
+  #drugLetters button {display:inline-block;vertical-align:top}
 }
 
+body :is(#copy,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer) :is(p,li,td,th,dd,blockquote,figcaption,.mcq-option-rationale) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place) a):not([data-standalone-link],[role=button]):not(:has(img)),
+body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
+  display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
+  padding:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;
+}
+#copy .clinical-sources a[href] {
+  display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
+}
 #mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 4px;font:550 var(--type-small)/1.1 var(--ui);white-space:nowrap}
 #changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}

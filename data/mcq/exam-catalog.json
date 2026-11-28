@@ -2584,7 +2584,7 @@
         "duplicateBankId": 304,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_Dec21_q40.png"
+          "data/mcq/images/cb304736ad8827905bd5.png"
         ]
       },
       "explanation": "**התשובה הרשמית: ב׳** (הר״י (IMA), מפתח התשובות הרשמי הסופי לאחר ערעורים, מועד 2021-Dec, שאלה 40).\n\n**Hazzard 8e — ספר הבחינה:** בחירת חומר הניקוי תלויה במצב הפצע: סליין הוא אפשרות לפצע נקי; בפצע מזוהם או עם רקמה נמקית עשויים להידרש אנטיספטיים. אין לייחס לסליין מעמד גורף של תקן זהב לכל פצע (Hazzard 8e, עמ׳ 692–693).\n\n**הנחיות/קונצנזוס עדכניים (מקור משני):**\n\n**עדכון WHS 2023, פורסם ב־2024:** יש מעט ראיות ליתרון של תמיסת ניקוי או שיטת ניקוי מסוימת. ההנחיה ממליצה להימנע מניקוי באנטיספטיים בשל פגיעה ברקמת גרנולציה, ומציינת שגם מי ברז מתאימים לניקוי. בכך היא תומכת בהימנעות ממי חמצן ומפובידון־יוד כחומרי ניקוי, אך אינה קובעת שסליין עדיף על כל חלופה; ב׳ נשארת התשובה הרשמית.\n\nGould LJ, Alderden J, Aslam R, et al. WHS guidelines for the treatment of pressure ulcers—2023 update. Wound Repair Regen. 2024;32(1):6–33. doi:10.1111/wrr.13130; Guideline 3.5 (Level I). ציטוט מכריע קצר: “Little evidence exists supporting the use of one type of wound cleansing solution or technique for pressure ulcers.”. [Source](https://doi.org/10.1111/wrr.13130).",
@@ -3891,7 +3891,7 @@
         "duplicateBankId": 2471,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q4.png"
+          "data/mcq/images/6061dda9b4d47f6fb51f.png"
         ]
       }
     },
@@ -4054,7 +4054,7 @@
         "duplicateBankId": 3113,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q13.png"
+          "data/mcq/images/e582922a0af696e8974f.png"
         ]
       },
       "readerMapping": {
@@ -4171,7 +4171,7 @@
         "duplicateBankId": 2482,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q19.png"
+          "data/mcq/images/0a9740e814bf27942dc7.png"
         ]
       }
     },
@@ -4285,7 +4285,7 @@
         "duplicateBankId": 2486,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q26.png"
+          "data/mcq/images/86249811912cda54ab16.png"
         ]
       },
       "explanation": "## תשובה ד – הסבר קליני\n\n### האבחנה: Ogilvie Syndrome (פסאודו-חסימת מעי גס)\nבת 80 עם פרקינסון, ירידה קוגניטיבית, עצירות כרונית → בטן תפוחה וטימפנית + צילום בטן התואם הרחבה מסיבית של המעי הגס **ללא חסימה מכנית**.\n\n---\n\n### למה ד' נכונה – סדר הטיפול הנכון:\n\n1. **Rectal Tube** – דקומפרסיה ראשונית פשוטה, לא פולשנית, מוציאה גזים מהרקטום\n2. תיקון אלקטרוליטים, במיוחד אשלגן ומגנזיום.\n3. נאוסטיגמין בהיעדר התוויות נגד לבביות.\n4. דקומפרסיה אנדוסקופית אם ההרחבה נמשכת.\n\nמקור: Hazzard 8e p.1362.",
@@ -4498,7 +4498,7 @@
         "duplicateBankId": 2497,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q37.png"
+          "data/mcq/images/a741abc09513ed08a0bc.png"
         ]
       }
     },
@@ -4522,7 +4522,7 @@
         "duplicateBankId": 3115,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q38.png"
+          "data/mcq/images/2447fa7b7c6ea1e3c470.png"
         ]
       },
       "explanation": "ב׳ נתמכת: היצרות נרכשת של התעלה המותנית נגרמת לעיתים קרובות מספונדילוזיס או דלקת מפרקים ניוונית של עמוד השדרה. החמרה בעמידה ובהליכה והקלה בכיפוף מתאימות לתיאור הקליני של היצרות זו (Hazzard 8e, עמ׳ 1632; ההפניה ל־7e נשמרת כהיסטורית).\n\n## התשובה הנכונה: ב. אוסטיאוארתריטיס (Degenerative Arthritis)\n\n### למה ב' נכונה?\nהתמונה הקלינית מתארת **היצרות תעלת השדרה המותנית** (Lumbar Spinal Stenosis):\n- כאב בהליכה ועמידה → מוקל בישיבה וכיפוף קדימה (מרחיב את התעלה)\n- זהו **claudication נוירוגני**\n- הגורם השכיח **ביותר** לסטנוזיס נרכש הוא **ניוון מפרקי** (אוסטיאוארתריטיס) – גידול אוסטאופיטים, היפרטרופיה של lig. flavum ומפרקי facet",
@@ -4603,7 +4603,7 @@
         "duplicateBankId": 2500,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q41.png"
+          "data/mcq/images/dbf28bc657ff74dd2edf.png"
         ]
       },
       "explanation": "# הסבר: Citalopram והארכת QT\n\n## התשובה הנכונה: א - Citalopram (ציפרמיל)\n\n### למה ציפרמיל? 💊\nCitalopram קשור להארכת QT. בתמונה נראית Torsades de pointes, טכיקרדיה חדרית פולימורפית על רקע QT מוארך; המקור אינו תומך בניסוח ״במיוחד Escitalopram״. (Hazzard8e pp929-930; Harrison22 p1969 fig262-1B).\n- ה-FDA הוציא **התראה מיוחדת** (2012) בנושא זה\n- בקשישים: מקסימום **20 מ\"ג/יום** (בשל סיכון מוגבר ל-Torsades de Pointes)\n- הסיכון עולה עם היפוקלמיה, היפומגנזמיה, ותרופות נוספות המא",
@@ -4963,7 +4963,7 @@
         "duplicateBankId": 3117,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q61.png"
+          "data/mcq/images/0f7a2441573d07903115.png"
         ]
       }
     },
@@ -5600,7 +5600,7 @@
         "duplicateBankId": 2544,
         "match": "Same printed sitting/question in v47 catalog; existing local image reused",
         "upstreamReferences": [
-          "https://krmlzwwelqvlfslwltol.supabase.co/storage/v1/object/public/question-images/geri_2022_jun_basic_q93.png"
+          "data/mcq/images/5f266767583508577fd9.png"
         ]
       },
       "explanation": "## הסבר קליני\n\n### מדוע התשובה הנכונה היא C\n\nהחולה מציגה מספר גורמי סיכון המחייבים טיפול תוך-ורידי ב-Acyclovir ולא טיפול פומי: גיל מתקדם (88), תשישות, ירידה קוגניטיבית, ואחר כך – ובמרכז ההחלטה הקלינית – **CLL (לוקמיה לימפוציטית כרונית)**, המהווה מצב של דיכוי חיסוני משמעותי. חולים עם ממאירויות המטולוגיות, ובמיוחד CLL, נמצאים בסיכון מוגבר לזוסטר מפושט (disseminated zoster), נגיעות ב-CNS, ופגיעה בריאות ובאיברים פנימיים. על פי עקרונות Hazzard's Geriatric Medicine ו-Harrison's (פרק על זיהומי Varicella-Zoster), בדיכוי חיסוני קשה ובזוסטר מפושט מומלץ להתחיל Acyclovir IV; בחולים מדוכאי חיסון בסיכון נמוך המקור מאפשר טיפול פומי ב-Valacyclovir או Famciclovir. (Harrison22 p1507). המינון הסטנדרטי הוא **10 מ\"ג/ק\"ג כל 8 שעות** (3 פעמים ביום) – לחולה השוקלת 70 ק\"ג מדובר ב-700 מ\"ג כל 8 שעות, בדיוק כפי שמצוין בתשובה C. הטיפול ניתן למשך 7–10 ימים תחת ניטור תפקוד כלייתי. העובדה שהחולה אושפזה מלכתחילה מחזקת את הצורך בגישה אגרסיבית זו.\n\n### מדוע כל תשובה אחרת שגויה\n\n**תשובה A – Acyclovir פומי 800 מ\"ג ×5:** טיפול זה מתאים לחולה **מדוכא חיסונית נורמלית** עם זוסטר מקומי בלתי מסובך. בחולה עם CLL ודיכוי חיסוני, הספיגה הפומית של Acyclovir אינה אמינה ורמות הפלזמה הנדרשות אינן מושגות. הסתמכות על טיפול פומי במצב זה עלולה להוביל לדיסמינציה ולתמותה.\n\n**תשובה B – Valacyclovir פומי 1000 מ\"ג ×3:** Valacyclovir הוא פרו-תרופה בעלת זמינות ביולוגית טובה יותר מ-Acyclovir הפומי, ומשמשת לטיפול בזוסטר בחולים מדוכאי חיסון **קלים** (כגון שימוש בסטרואידים). אולם בחולה עם ממאירות המטולוגית פעילה כמו CLL, גם Valacyclovir פומי אינו מספק – הסיכון לדיסמינציה מחייב IV ולא פומי. בנוסף, בחולים קשישים עם CLL תוארו מקרים של TTP/HUS עם Valacyclovir במינונים גבוהים.\n\n**תשובה D – הוספת Prednisone 60 מ\"ג:** שימוש בקורטיקוסטרואידים בחולה עם דיכוי חיסוני קיים ו-CLL הוא **contraindicated** בזוסטר. Prednisone עשוי להחמיר את הדיכוי החיסוני, להגביר את הסיכון לדיסמינציה ולסיבוכים חמורים. הוספת סטרואידים מתוארת לעיתים בחולים **מדוכאי חיסון תקינים** להפחתת כאב חריף ולשיפור איכות חיים; אין הוכחה למניעת PHN (Hazzard8e p1728; Harrison22 p1507), אך אינה מומלצת בחולים כגון זו.\n\n### פנינת בחינה\n\nבחולה זו, CLL והפריחה המפושטת תומכים ב-Acyclovir IV. אין להחיל כלל זה ללא הבחנה על כל דרגה של דיכוי חיסוני. (Harrison22 p1507; official albump10). חשב מינון לפי משקל גוף (10 מ\"ג/ק\"ג) ועקוב אחר קריאטינין יומי.",

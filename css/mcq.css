@@ -236,10 +236,9 @@ body.answer-mark-bar-open #readerViewport{inset-block-end:calc(var(--vv-bottom-g
 .mcq-docked-notices button{min-height:44px;min-width:44px}
 
 /* v298: phone controls and the question study preview. */
-.mcq-source-choices button,.mcq-missed-toggle,#chapterSort,.nb-remove,#toggleTheme,#cycleColour,#cloudSettingsEntry,#appearanceSummary,#cloudShowLogin,#cloudShowRegister,#cloudUsername,#cloudPassword,#cloudSignIn,#panelBack{min-height:44px;min-block-size:44px;min-width:44px}
+.mcq-source-choices button,.mcq-missed-toggle,#chapterSort,.nb-remove,#toggleTheme,#cycleColour,#appearanceSummary,#panelBack{min-height:44px;min-block-size:44px;min-width:44px}
 #appearanceStatus summary{min-height:44px;line-height:44px}
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
-#panel:has(#appearanceStatus[open]) #cloudSettingsEntry{display:none}
 body.statistics-open :is(#headerModeSwitch,#markToggle,#findToggle,#headerPrevious,#headerNext,.study-view-tabs,.chapter-switch){display:none!important}
 body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .stats-basic-line{margin:0 0 12px;padding-left:58px;font-size:var(--type-label)}
