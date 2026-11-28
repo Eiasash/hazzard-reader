@@ -1,4 +1,4 @@
-"""Package v324's reader for a separate test origin, without production auth."""
+"""Package the reader for a separate test origin."""
 import argparse
 from datetime import datetime, timezone
 import hashlib
@@ -21,18 +21,10 @@ def write_package(out):
     for name in sorted(paths):
         target = out / name
         target.parent.mkdir(parents=True, exist_ok=True)
-        if name not in {"index.html", "js/reader-cloud.js"}:
+        if name != "index.html":
             shutil.copyfile(ROOT / name,target)
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    # A static preview never needs credential fields, including before its scripts run.
-    message = "Sign-in and cloud sync work on the live site; on this preview use Back up / Restore"
-    html, count = re.subn(r'<section id="cloudControls"[^>]*>.*?</section>',
-                          '<p id="cloudStatus" class="meta">' + message + '</p>', html, flags=re.S)
-    if count != 1:
-        raise ValueError("Expected one live cloud account section")
-    html = html.replace("meanwhile cloud sync and the existing backup download are the safety net.",
-                        "use Back up to keep a separate copy of your notebook.")
     from generate_startup_data import generate as generate_startup_data
     generate_startup_data(out, paths)
     scripts = []
@@ -60,10 +52,6 @@ def write_package(out):
         scripts.append([name,module])
         return ""
     html = re.sub(r"<script\b([^>]*)>(.*?)</script>", executable, html, flags=re.S)
-    cloud = """window.HazzardCloud={available:false,signedIn:false,tick:false,paused:false,
- label:()=> 'Preview · local backups',start(){}};
-"""
-    (out/"js/reader-cloud.js").write_text(cloud,encoding="utf-8",newline="\n")
     storage = out/"js/reader-storage.js"
     storage.write_text(storage.read_text(encoding="utf-8").replace("'hazzard-reader-snapshots-v1'","'reader-preview-snapshots-v1'"),encoding="utf-8",newline="\n")
     version = source_list["version"]
@@ -73,7 +61,7 @@ def write_package(out):
     status = (ROOT / "tools/preview-status.js").read_text(encoding="utf-8")
     (out / "js/reader-status.js").write_text(status.replace("__RELEASE__", json.dumps(version)), encoding="utf-8", newline="\n")
     # Keep the module boundary. Classic scripts execute in their original order,
-    # with the preview cloud stub and isolated snapshot store already substituted.
+    # with the isolated snapshot store already substituted.
     grouped = []
     pending = []
     def flush_scripts():

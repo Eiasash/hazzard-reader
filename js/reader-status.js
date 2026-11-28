@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v345', RELEASED = '28.11.2026';
+  const VERSION = 'v346', RELEASED = '28.11.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function start() {
     const updateButton = document.createElement('button');
@@ -8,7 +8,7 @@
     document.body.append(updateButton);
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
     const sw = navigator.serviceWorker;
-    let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, saveError = '', pauseTimer;
+    let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, saveError = '';
     let starting = null, preparing = false, prepareError = '';
     const waiting = () => registration?.waiting || newerController;
     function render() {
@@ -21,17 +21,8 @@
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       const downloading = !waiting() && progress !== null && navigator.onLine;
       const progressText = progress ? 'Downloading for offline use · ' + progress + '%' : 'Preparing offline copy';
-      const cloud = window.HazzardCloud;
-
-      // One deadline refresh; sync scheduling and update-on-tap stay independent.
-      clearTimeout(pauseTimer);
-      const delay = cloud?.pauseAt - Date.now();
-      if (navigator.onLine && delay >= 0) pauseTimer = setTimeout(render, Math.min(delay + 1, 2147483647));
       detail.dataset.readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       detail.dataset.status = state;
-      const notebook=document.querySelector('#appTabs [data-tab="notebook"]');
-      notebook.toggleAttribute('data-sync-paused',!!cloud?.paused);
-      notebook.setAttribute('aria-label',cloud?.paused?'Notebook · Cloud paused':'Notebook');
       updateButton.hidden = state !== 'waiting';
       updateButton.textContent = text;
       updateButton.disabled = applying;
@@ -130,7 +121,6 @@
     addEventListener('online', () => { requestStatus(); if (prepareError) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
-    addEventListener('hazzard-cloud-status', render);
     document.addEventListener('visibilitychange', () => {
       if(document.hidden||applying)return;
       requestStatus();

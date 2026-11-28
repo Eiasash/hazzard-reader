@@ -1,5 +1,5 @@
 {
-  "version": "v345",
+  "version": "v346",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -5908,8 +5908,8 @@
     },
     {
       "url": "./css/mcq.css",
-      "sha256": "d72585f30bd43cfe98dc3847622132e4628b3c06773a91a48c6c06f43384f65e",
-      "bytes": 41073
+      "sha256": "69fd0bfc3aa74655e37afa12dc6568ea3d86067833944f13462d96c14331814d",
+      "bytes": 40905
     },
     {
       "url": "./css/memory-aids.css",
@@ -5928,8 +5928,8 @@
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "152be2a939f5960ff84307eccd851d71310202b9d680a877e9406161149565a4",
-      "bytes": 29539
+      "sha256": "752ca31d8f6a081f74d92d2913eeb03b7804518fddf15a3a4b1a731cbfaef3fd",
+      "bytes": 29470
     },
     {
       "url": "./css/reader-sections.css",
@@ -5938,8 +5938,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "883814af3618055ccdec856d3ff857ed9118ea1865850771c71b7978e1b42ed1",
-      "bytes": 29738
+      "sha256": "30f1ad0adeed9edab14d7da388c4d3a762c70354cfe3c87bb31e5171181703f1",
+      "bytes": 29116
     },
     {
       "url": "./css/reading-companion.css",
@@ -5953,8 +5953,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "999e669815b200c999dccd71fef39dfda652f052788d006c3f735d727b8e790d",
-      "bytes": 86166
+      "sha256": "3cf299d9310f9c1acbfd986d5773d1edec8bc50252accfcb613337904ff721f2",
+      "bytes": 86344
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -9848,8 +9848,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "86ddcbb9a7ec4ac80ce34f029c0a9cc733e38ed7b88b34a462c64342c46331f5",
-      "bytes": 368451
+      "sha256": "2f3887bee9317496e437cf230257e7b16a29b8e05b158d5be987c1c2dab5c090",
+      "bytes": 351711
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -9927,14 +9927,9 @@
       "bytes": 6168
     },
     {
-      "url": "./js/reader-cloud.js",
-      "sha256": "cf65415d2c74c1952ce305cf6721e2a99981abc4fb73c033c95e33581fd0e6b0",
-      "bytes": 20560
-    },
-    {
       "url": "./js/reader-debug.js",
-      "sha256": "88cf305198a37bd1473cefd75e643b665a93efbe98411add24b4dd186c0dde33",
-      "bytes": 11368
+      "sha256": "7a5ab73f53fd462e7da1f739611eb0e7cc3b3276c1dfe96603b41ce257a800f9",
+      "bytes": 11202
     },
     {
       "url": "./js/reader-input.js",
@@ -9948,13 +9943,13 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "c70f0acc5dad9c6cfbfa505a61101d4ca53b22dd106ca3a5adec9ee2149fcf03",
-      "bytes": 10230
+      "sha256": "99284088ad85bfac2d627b023cc233e6b77065e40af4a273448c3b888e2188f6",
+      "bytes": 9608
     },
     {
       "url": "./js/reader-storage.js",
-      "sha256": "b0ecc51bec3c50c149e7df1d8c48d0928ba9b17e5bbcd91eac20f00f3316ab79",
-      "bytes": 32809
+      "sha256": "12afadebbb93f9851a08f761552347a8deb9c4d055687b03248114dfc6e8af44",
+      "bytes": 32454
     },
     {
       "url": "./js/reader-whats-new.js",

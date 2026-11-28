@@ -254,7 +254,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 #notebookMarks .nb-highlight,.nb-highlight {column-gap:12px}
 .nb-highlight-remove {border-inline-start:1px solid var(--rule)!important}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}
-#cloudSync:not(:disabled) {background:var(--accent);color:var(--bg)}
 .stats-secondary {margin-block:8px;font-size:var(--type-small)}
 .stats-secondary>summary{cursor:pointer}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3){border-block-end:0;margin-block-end:0}
