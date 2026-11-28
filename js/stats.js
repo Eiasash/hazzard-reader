@@ -105,17 +105,38 @@ window.HazzardStats=(()=>{
     const accuracy=r.answered?donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink):'';
     return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Official subspecialty coverage',sub.answered+' / '+sub.total+' answered · '+(sub.total-sub.answered)+' left')+accuracy+'</div>';
   }
-  function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';const official=m.questions.filter(q=>q.kind==='past'),rows=[];
-    for(const[id,name]of Object.entries(data.topics)){const list=official.filter(q=>M().membership(q).map(String).includes(id));rows.push({id,name,...m.measure(list)});}
-    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));rows.push({id,name,collection:true,...m.measure(official.filter(q=>ids.has(q.id)))});}
-    for(const r of rows){
-      r.frequency=r.total/8;r.risk=null;
-      if(r.answered>=5){const n=r.answered,p=r.clean/n,z=1.96,z2=z*z,lower=(p+z2/(2*n)-z*Math.sqrt(p*(1-p)/n+z2/(4*n*n)))/(1+z2/n);r.risk=r.frequency*(1-lower);}
-    }
-    const ranked=rows.filter(r=>r.answered>=5).sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
-    const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3>'+pill(r,true)+'</a></article>';
-    return ranked.filter(r=>r.rate<.8).slice(0,5).map(weakRow).join('');
+  // Expected exam questions lost: exam weight times the chance of missing, starting
+  // from a 65% prior so untried high-yield topics rank beside missed ones.
+  function rankedWeak(data,m){const official=m.questions.filter(q=>q.kind==='past'),rows=[];
+    for(const[id,name]of Object.entries(data.topics)){const list=official.filter(q=>M().membership(q).map(String).includes(id));rows.push({id,name,list,...m.measure(list)});}
+    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId)),list=official.filter(q=>ids.has(q.id));rows.push({id,name,collection:true,list,...m.measure(list)});}
+    for(const r of rows){r.frequency=r.total/8;r.risk=r.frequency*(1-(r.clean+1.95)/(r.answered+3));}
+    return rows.filter(r=>r.total>0&&!(r.answered>=5&&r.rate>=.8)).sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
+  function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';
+    const ranked=rankedWeak(data,m);if(!ranked.length)return '';
+    const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3><span class="meta stats-exam-weight">'+r.total+' exam questions</span>'+(r.answered?pill(r,true):'<span class="stats-pill">Not tried yet</span>')+'</a></article>';
+    const rest=ranked.slice(5);
+    return '<p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join('')+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+' more)</summary>'+rest.map(weakRow).join('')+'</details>':'');
+  }
+  // 20 official subspecialty questions, unanswered or missed, from the three top-ranked topics.
+  async function weakDrillURL(){
+    const data=await files(),m=model(data);if(!m.ready)throw Error('The question record is unavailable.');
+    const top=rankedWeak(data,m).slice(0,3),seen=new Set(),pools=[];
+    for(const r of top){const pool=r.list.filter(q=>q.t.endsWith('-Subspec')&&!M().excluded(q.id)&&(!m.answered(q)||!m.clean(q))&&!seen.has(q.id));for(const q of pool)seen.add(q.id);pools.push(pool.sort(()=>Math.random()-.5));}
+    const ids=[];for(let i=0;ids.length<20&&pools.some(p=>i<p.length);i++)for(const p of pools)if(i<p.length&&ids.length<20)ids.push(p[i].id);
+    if(!ids.length)throw Error('No unanswered or missed official questions are left in your weakest topics.');
+    return '?chapter=bank&session='+ids.join(',')+'&weakDrill=1';
+  }
+  addEventListener('click',event=>{
+    const link=event.target.closest('[data-weak-drill]');if(!link)return;
+    event.preventDefault();if(link.getAttribute('aria-busy')==='true')return;link.setAttribute('aria-busy','true');
+    weakDrillURL().then(url=>{link.removeAttribute('aria-busy');HazzardRouter.go(url);}).catch(error=>{
+      link.removeAttribute('aria-busy');let note=link.parentElement.querySelector('.stats-drill-status');
+      if(!note){note=document.createElement('span');note.className='meta stats-drill-status';note.setAttribute('role','status');link.after(note);}
+      note.textContent=' '+error.message;
+    });
+  });
   function sittingRows(m){return [...new Set(m.all.filter(q=>q.kind==='past').map(q=>q.t))].sort().reverse().map(t=>{const list=m.questions.filter(q=>q.kind==='past'&&q.t===t),r=m.measure(list),ordered=list.slice().sort((a,b)=>a.examNumber-b.examNumber),first=ordered.find(q=>!m.answered(q))||ordered[0];return {t,...r,size:m.all.filter(q=>q.kind==='past'&&q.t===t).length,first};});}
   const sittingLink=r=>'?chapter=bank&amp;sitting='+encodeURIComponent(r.t)+'&amp;q='+encodeURIComponent(r.first.id);
   function sittings(m){
@@ -139,5 +160,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():{stats:await files(),law:null},m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,chapter,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week};
+  return {get active(){return active;},open,chapter,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL};
 })();

@@ -98,6 +98,18 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 
 - Low-dose chest CT trials show lung-cancer mortality reduction after **6 years**; chest x-ray screening did not provide such benefit (<a href="?chapter=11#p163">p163</a>).
 
+- Cancer screening should be primarily considered in older adults with more than **10-year** life expectancy; the authors recommend against colorectal cancer screening with an estimated life expectancy of less than **10 years** (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p163">p163</a>).
+
+- Fecal occult blood testing takes **10 years** to prevent **1** colorectal cancer death after screening **1000** persons (<a href="?chapter=11#p161">p161</a>).
+
+- Biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>).
+
+- Average-risk colorectal screening: annual fecal occult blood or fecal immunochemical testing, and/or flexible sigmoidoscopy every **5 years**, or colonoscopy every **10 years** (<a href="?chapter=11#p163">p163</a>).
+
+- Time to benefit: more intensive blood pressure control **1 to 3 years**; more intensive glycemic control **8 to 15 years**; statins nearly immediate (**<3 months**) after recent myocardial infarction, several years for primary prevention (<a href="?chapter=11#p164">p164</a>).
+
+- ACIP: adults older than **65** receive PCV13 followed in **6 to 12 months** by PPSV23 (<a href="?chapter=11#p165">p165</a>).
+
 ## Israeli context
 
 **בדיקות סקר בקהילה.** בבדיקה לאיתור סרטן המעי הגס באוכלוסייה בסיכון רגיל, משרד הבריאות מתאר בדיקת דם סמוי בצואה אחת לשנה מגיל 50 ועד 75, במסגרת הסל דרך קופות החולים. תוצאה חיובית מובילה להפניה לקולונוסקופיה. סיפור משפחתי מצריך התאמה פרטנית של המעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיף דם סמוי בצואה](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)

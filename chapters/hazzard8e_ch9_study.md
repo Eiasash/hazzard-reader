@@ -104,6 +104,8 @@ Facial asymmetry is assessed during spontaneous expression as well as commanded 
 
 When hearing appears impaired, check for asymmetry and distinguish a conductive deficit from sensorineural loss. In a Weber test, vibration can be louder on the affected side with conductive loss, a potentially counterintuitive result. Compare air and bone conduction as well, and interpret the pattern with the history. Next assess voice, swallowing, palatal movement, shoulder shrug, head rotation and tongue movements. Slurred speech or poor oral intake can reflect a lower cranial nerve or motor problem even when comprehension and word selection are intact (<a href="?chapter=9#p144">p144</a>–<a href="?chapter=9#p145">145</a>).
 
+Lower cranial nerves: the ninth and tenth cranial nerves control pharyngeal and laryngeal function, taste, and the gag reflex. Glossopharyngeal lesions cause asymmetric elevation of the palate and deviation of the uvula; hoarseness, aphonia, and dysphagia occur with vagus nerve lesions. In normal aging, the gag reflex can be reduced (<a href="?chapter=9#p145">p145</a>). The spinal accessory nerve (XI) innervates the upper half of the trapezius and the sternocleidomastoid muscle; frank weakness of these muscles is not a typical finding in normal older adults. The hypoglossal nerve (XII) innervates the tongue: deviation to either side implies a lesion on the side of deviation, and the tongue should also be examined for atrophy and spontaneous muscle contractions (fasciculation) (<a href="?chapter=9#p146">p146</a>).
+
 Characterize an associated sound before attributing tinnitus to hearing loss. <a href="?chapter=9#book-table-9-9">Table 9-9</a> distinguishes tonal tinnitus, which can accompany ear disease or a cochlear-nerve lesion, from nontonal sounds caused by muscle contraction, palatal myoclonus or vascular flow. With vertigo, <a href="?chapter=9#book-table-9-10">Table 9-10</a> adds the rest of the examination: a labyrinthine disorder often has no other neurologic signs, whereas brainstem or cerebellar disease can produce ataxia, dysmetria or tract signs even with normal hearing. Sensorineural loss with ataxia and several ipsilateral cranial-nerve findings raises a cerebellopontine-angle lesion (<a href="?chapter=9#p145">p145</a>).
 
 Begin the motor assessment by looking for asymmetry, wasting, abnormal resting position and involuntary movement. Test comparable muscles on the two sides, and compare proximal against distal weakness. Observe whether the limb moves with gravity eliminated, against gravity or against additional resistance. In the mapped stroke question, a hand moving against gravity but not resistance earns **3/5**; a leg with no contraction earns **0/5**. A visible or palpable contraction with no limb movement instead earns **1/5**. The examiner needs to check for that contraction before equating an immobile limb with a completely inactive muscle (<a href="?chapter=9#p145">p145</a>–<a href="?chapter=9#p146">146</a>).
@@ -125,6 +127,8 @@ Finally, combine cortical and motor clues. In the chapter conclusion on p148, pr
 ## Key numbers
 
 - Animal fluency: approximately **18** animals in **1 minute** is normal; fewer than **14** is abnormal. The test is sensitive but lacks specificity (<a href="?chapter=9#p141">p141</a>).
+
+- Strength grades: **0** no muscle contraction, **1** contraction without limb movement, **2** movement with gravity eliminated, **3** movement against gravity, **4** against partial resistance, **5** normal (<a href="?chapter=9#p146">p146</a>).
 
 ## Test yourself
 

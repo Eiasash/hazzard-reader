@@ -76,6 +76,15 @@ The chapter describes a US bundled payment spanning 90 postoperative days. Posta
 
 - Osteoporosis and propensity to fall are prominent risks. Average age is **82**; approximately **18%** of women and **36%** of men die within the first postfracture year. (<a href="?chapter=53#p793">p. 793</a>)
 
+- Subtrochanteric fractures occur within **5 cm** below the lesser trochanter (<a href="?chapter=53#p794">p794</a>).
+
+- Mobilize the day of surgery if possible and certainly by postoperative day **1** (<a href="?chapter=53#p797">p797</a>).
+
+- DVT prophylaxis continued for **21 to 31 days** after hip fracture surgery (<a href="?chapter=53#p801">p801</a>).
+
+- Stage II or greater pressure ulcers within **21 days** of fracture: approximately **5%** (<a href="?chapter=53#p801">p801</a>).
+
+- Recovery peaks (<a href="?chapter=53#book-figure-53-5">Figure 53-5</a>): depression, upper extremity ADL and cognition by approximately **4 months**; balance and gait plateau at approximately **9 months**; lower extremity activities and instrumental tasks by approximately a year (<a href="?chapter=53#p800">p800</a>).
 ## Israeli context
 
 **כשהמנתח מורה להימנע מדריכה.** בחוזר משרד הבריאות, ירידה בניידות ובעצמאות אחרי שבר במפרק הירך היא התוויה להערכת שיקום אורתופדי. הגבלת דריכה זמנית אינה מצדיקה דחיית הפניה. למטופל שמתאים לשיקום ואסור לו עדיין לדרוך, החוזר מייעד מסגרת אשפוזית, למעט מצב שבו המטופל או מיופה כוחו מסכימים לשיקום בקהילה והקהילה יכולה לספק מענה מיטבי. [חוזר מינהל רפואה 4/2009, סעיפים 5.1.1, 5.3(ב), 7.5, עמ׳ 3–6](https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf#page=3).

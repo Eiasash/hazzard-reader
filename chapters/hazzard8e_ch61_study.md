@@ -92,6 +92,8 @@ Clozapine may be considered if quetiapine or pimavanserin is ineffective or hall
 
 Loss of REM atonia permits dream enactment and injury to a bed partner. Ask about the movements and protect the sleeping space. Clonazepam **0.5–2 mg at bedtime** can suppress episodes; melatonin is a less effective option that may be tried first. Nighttime rigidity from wearing-off may instead respond to longer nocturnal motor coverage. Anticholinergic drugs can worsen constipation, and drooling is another nonmotor feature (<a href="?chapter=61#p942">pp942</a>, <a href="?chapter=61#p947">947</a>–<a href="?chapter=61#p948">948</a>).
 
+The nonmotor features of early PD can include olfactory impairment, sleep difficulties, depression, anxiety, chronic constipation, limb pain, apathy, erectile dysfunction, cognitive impairment and other autonomic features. Almost all of them are aggravated by primary Lewy body–related neuronal changes, ranging from the enteric nerves of the gastrointestinal tract to the cholinergic nerves of the basal forebrain. Three or more of these features in an older individual without a clear alternate explanation should prompt a work-up for a parkinsonian condition (<a href="?chapter=61#p942">p942</a>).
+
 > **Current practice: Dream enactment in Parkinson disease.** For secondary REM sleep behavior disorder in Parkinson disease, the AASM conditionally suggests immediate-release melatonin, clonazepam or transdermal rivastigmine and suggests against deep brain stimulation for this indication. Choose with fall risk, cognition and sleep-disordered breathing in mind. Clonazepam can worsen all three. With melatonin, the USP verification mark helps identify products with consistent contents. [AASM guideline, recommendations 5–8, 2023](https://pubmed.ncbi.nlm.nih.gov/36515157/).
 
 Attention and executive function are often impaired. Parkinson disease dementia (PDD) follows established motor parkinsonism by **more than one year**; dementia preceding, accompanying or beginning within one year of motor onset favors DLB (<a href="?chapter=61#p939">p939</a>; DLB Consortium, 2017).
@@ -119,6 +121,17 @@ Exercise, gait cueing and physical therapy support mobility. Ask about falls, sw
 - After **five years of levodopa**, more than **50%** develop wearing-off or dyskinesias (<a href="?chapter=61#p943">p943</a>).
 
 - About **50%** of people with Parkinson disease develop dementia within **10 years** of diagnosis (<a href="?chapter=61#p942">p942</a>).
+
+- Levodopa is safer than a dopamine agonist in patients older than **70 years** (<a href="?chapter=61#p944">p944</a>).
+
+- Wearing-off: an adequate levodopa dose does not last at least **6 hours** (<a href="?chapter=61#p944">p944</a>).
+
+- Entacapone: each **200-mg** tablet is taken simultaneously with levodopa (<a href="?chapter=61#p944">p944</a>).
+
+- PD psychosis: quetiapine starting at **25 mg** at bedtime, or pimavanserin **17 mg** once or twice daily (<a href="?chapter=61#p946">p946</a>).
+  > Current practice (not the book): For hallucinations and delusions in Parkinson disease psychosis, the US regimen is 34 mg once daily without titration, or 10 mg once daily with a strong CYP3A4 inhibitor. [Nuplazid prescribing information, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b).
+
+- REM sleep behavior disorder: bedtime clonazepam **0.5–2 mg**; melatonin is less effective (<a href="?chapter=61#p947">p947</a>).
 
 ## Israeli context
 

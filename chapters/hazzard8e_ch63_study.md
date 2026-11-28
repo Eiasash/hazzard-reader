@@ -27,6 +27,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - **Depression in up to 40%**; **visual hallucinations, misperceptions or (less often) delusional misidentification in ~2/3**; **parkinsonism eventually in up to 70%** (p983).
 - **Probable DLB:** p984 gives two core features or one core plus one **supportive** feature in the prose. Table 63-3 gives two core features or one core plus at least one **suggestive** feature. The prose includes REM sleep behavior disorder among core features, whereas the table lists it as suggestive (p984).
   > Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT uptake on SPECT/PET, abnormal MIBG scintigraphy, or PSG-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
+- Table 63-3 **supportive features**: repeated falls; transient, unexplained loss of consciousness; severe autonomic dysfunction; systematized delusions; depression; hallucinations in nonvisual modalities; relative preservation of medial temporal lobe structures on CT/MRI; generalized low uptake on SPECT/PET with reduced occipital activity; abnormal MIBG scintigraphy; prominent slow wave activity on EEG with temporal lobe transient sharp waves (Table 63-3, p984).
 - **MMSE decline −4 to −5 pts/yr** vs **~3 pts/yr in AD** — faster course than AD (p984).
 - In postmortem-confirmed DLB cases, **mean survival ~10y**, disability progressing **~10%/yr** (p983).
 - **One-year rule in the text:** p984 says the research criteria require cognitive symptoms that “predate parkinsonism by 12 months.” The chapter calls the temporal distinction arbitrary and difficult to apply (pp984–985). Ch 57, p870, describes DLB when dementia precedes or occurs within one year of motor onset, and PDD when dementia develops after a year of established motor PD.
@@ -61,6 +62,8 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - Focal frontal/anterior-temporal atrophy; brain as light as **750 g** at autopsy (p986).
 - In most centers, **bvFTD accounts for >50%** of FTD cases; pathology **~50% tau, ~50% TDP-43, <10% FUS** (p987).
 - **bvFTD mean onset mid-50s** (p989); depression uncommon (unlike AD) (p989).
+- bvFTD neuropsychological testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory; consequently, the **MMSE score can be quite high** even among patients with marked functional disability. BvFTD patients also display problems with set-shifting, concept formation and abstract reasoning (p989).
+- Both SPECT and FDG-PET demonstrate **bilateral frontal hypometabolism/hypoperfusion** in FTD; PET has FDA approval to differentiate FTD from AD (p989).
 - **Primary progressive aphasia:** insidious, progressive language impairment is the dominant early deficit and the main initial limitation on daily activities. The book describes an older two-year isolated-language criterion (p987).
 
 > Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA. [Gorno-Tempini et al., 2011, Table 1](https://pubmed.ncbi.nlm.nih.gov/21325651/).

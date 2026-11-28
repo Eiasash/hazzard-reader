@@ -66,6 +66,8 @@ Most people lose about **10% of GFR and renal plasma flow per decade after the f
 
 The book's Cockcroft–Gault calculation is creatinine clearance = **[(140 − age) × weight in kg] / [72 × serum creatinine in mg/dL]**, multiplied by **0.85 for women**. It may overestimate GFR in frail older women with little muscle mass. Figure **82-1** uses a **70-kg man** and demonstrates different clearances at the same creatinine across ages **35, 65, and 85** (<a href="?chapter=82#p1268">p1268</a>).
 
+Figure 82-1 shows the relationship between serum creatinine and calculated creatinine clearance as a curve, not a straight line. At every age the clearance falls most steeply at the low end of the creatinine range and flattens as creatinine rises. An early small rise in creatinine therefore marks a far larger loss of clearance than the same rise at higher values (Figure 82-1, <a href="?chapter=82#p1268">p1268</a>).
+
 Declining filtration also impairs salt/water excretion: replacement fluids require care to avoid extracellular overload. The book notes that the original MDRD formula was derived from community-dwelling volunteers aged **18–70**, was not validated in very old/frail people, and differs materially from other methods at advanced age and weight extremes (<a href="?chapter=82#p1268">p1268</a>).
 
 <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>
@@ -108,6 +110,8 @@ With reasonably preserved kidney function, unstressed older adults can have norm
 
 Manifestations include **proximal muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue**; many patients are asymptomatic. Concurrent sodium disturbances, metabolic acidosis/alkalosis, and hypomagnesemia are common (<a href="?chapter=82#p1270">p1270</a>).
 
+Hazzard does not describe the ECG of hypokalemia. Harrison does: hypokalemia can cause prominent U waves and prolonged repolarization; several drugs, including amiodarone, can produce similar repolarization changes (Harrison 22e, ch 247, pp1874–1875, Figure 247-15).
+
 Causes: poor intake (including alcoholism/eating disorders), renal or gastrointestinal losses (diuretics, mineralocorticoid excess, diarrhea), and intracellular shifts (insulin). Urine potassium, creatinine, and osmolality help identify renal wasting; an isolated urine potassium **>40 mEq/L** suggests excessive renal loss (<a href="?chapter=82#p1270">p1270</a>).
 
 Malnourished patients may have near-normal serum potassium despite major depletion. **Refeeding, aggressive insulin, or bicarbonate replacement** can abruptly lower it and provoke severe cardiac events. The chapter advises anticipating replacement and considering avoidance of dextrose-containing parenteral fluids until severe hypokalemia is partly corrected (<a href="?chapter=82#p1270">p1270</a>).
@@ -147,6 +151,20 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 - Average renal blood flow falls about **10% per decade**, from **600 to 300 mL/min/1.73 m² by the ninth decade**. Resistance rises in both afferent and efferent arterioles, independently of falling cardiac output or renal mass. Handling fluid/electrolyte loads and losses becomes less efficient (<a href="?chapter=82#p1268">p1268</a>).
 
 - Hypokalemia is **<3.5 mEq/L**. It is rare in healthy adults but can occur in up to **5%** of older people with contributing medicines/diet; medication-, disease-, or diet-associated hypokalemia was reported in **21%** of hospitalized patients (<a href="?chapter=82#p1270">p1270</a>).
+
+- GFR and renal plasma flow fall about **10% per decade after the fourth decade** in most people; about **30%** show no measurable decline and **5–10%** have accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>).
+
+- Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise must be taken seriously (<a href="?chapter=82#p1268">p1268</a>).
+
+- Cockcroft–Gault: **[(140 − age) × weight in kg] / [72 × serum creatinine]**, multiplied by **0.85 for women**; Figure 82-1 curves use a **70-kg man** (<a href="?chapter=82#p1268">p1268</a>).
+
+- The original MDRD formula was derived from volunteers aged **18–70** and was never validated in very old or frail people (<a href="?chapter=82#p1268">p1268</a>).
+
+- CKD needs kidney damage or reduced function for **3 or more months**; stage **2** is GFR **60–89**, stage **3A 45–59**, **3B 30–44**; nephrology referral at **stage 4** (<a href="?chapter=82#p1269">p1269</a>).
+
+- An isolated urine potassium **>40 mEq/L** suggests excessive renal potassium loss (<a href="?chapter=82#p1270">p1270</a>).
+
+- Hyperkalemia is generally **>5.3 mEq/L**; spurious hyperkalemia can come from hemolysis, severe thrombocytosis or severe leukocytosis, so obtain a plasma potassium (<a href="?chapter=82#p1271">p1271</a>).
 
 ## Test yourself
 

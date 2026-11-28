@@ -166,6 +166,14 @@ Nonpharmacologic: physical therapy (including low-impact aquatic-based therapy/e
 
 - Chronic (persistent) pain: persists or recurs for **>3 months** (<a href="?chapter=68#p1055">p1055</a>)
 
+- Start opioids at about **25% to 50%** of the dose given to younger patients (<a href="?chapter=68#p1060">p1060</a>)
+
+- Acetaminophen: **500 to 1000 mg** every 6 hours; maximum total daily dose **4000 mg**; **2000 to 3000 mg** with hepatic impairment or a history of alcohol use (<a href="?chapter=68#p1062">p1062</a>)
+
+- Duloxetine **20–60 mg** QD; amitriptyline **10–50 mg** QHS; gabapentin **100 mg** QHS, up to **900 mg** TID PRN; pregabalin **25 mg** QHS, up to **75 mg** TID PRN (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>)
+
+- Carbamazepine **200–400 mg** BID, maximum total daily dose **1200 mg**: risk for hyponatremia, monitor Na+ and drug levels (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>)
+
 ## Israeli context
 
 בבית חולים גריאטרי, האחות המוסמכת מבצעת אומדן כאב בכלי מובנה שמתאים ליכולת התקשורת של המטופל. מנהלת הסיעוד אחראית להדרכת הצוות, לאומדן יומי ולהתערבות לפי הצורך. כך גם מטופל שמתקשה לדווח במילים נכלל במעקב. [נוהל אגף הגריאטריה 2.3.15, מהדורה 2, עמ׳ 1, סעיפים 4.2, 4.4 ו־5.2](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-15/he/files_circulars_ng_2_3_15.pdf).

@@ -23,6 +23,10 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 - Most common level: **L4-L5**, followed by **L3-L4** and **L5-S1**; lateral recess stenosis at L4-L5 most often causes an **L5 radiculopathy** (p1632).
 - Classic pattern: symptoms **worse with extension** (standing, walking, downhill) and **relieved with flexion** (sitting, bending forward, leaning on a cart — "shopping cart sign") (Table 102-3, p1632).
 - Sciatic-type leg pain on walking is also part of the classic picture, but it may be **incomplete** (eg, calf pain — "pseudoclaudication") (Table 102-3, p1632).
+- The canal, lateral recess and foraminal narrowing is often caused by spondylosis or degenerative arthritis affecting the spine, and has clinical significance only if the typical history of lumbar spinal stenosis is present (p1632).
+- Neurogenic claudication: patients report lower extremity **heaviness, numbness, cramping, burning**, and infrequently weakness; both legs are typically involved, and symptoms rarely follow a dermatomal distribution (p1632).
+- Positions that extend the spine (standing, walking downhill, **prone lying**, extending the back) worsen symptoms; **lying supine**, flexion or **squatting** helps ameliorate them (p1632).
+- Lumbar spinal stenosis should not produce pain when going from lying to sitting and should not produce severe pain with bending, stooping or lifting objects (p1632).
 - Distinguishing test: neurogenic claudication is **worse on treadmill, relieved on bicycle** (spinal flexion increases canal diameter); vascular claudication is bad on **both** (p1636).
 - MRI is the standard imaging modality; CT gives more detail than plain films but is a **poor modality for soft tissue**; CT myelography is infrequently used routinely but can help with lumbar deformity (eg, scoliosis) or patients unable to tolerate MRI (p1636).
 

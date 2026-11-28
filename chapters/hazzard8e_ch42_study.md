@@ -140,6 +140,18 @@ Transplant: MELD predicts waitlist mortality but predicts posttransplant outcome
 
 - Frailty was more common in women than men with both definitions. Prevalence was **9.6% versus 5.2%** with the Fried phenotype and **39% versus 37%** with the frailty index (<a href="?chapter=42#p626">p626</a>).
 
+- Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+
+- Weight loss criterion: **>10 lb** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+
+- Weakness: grip strength in the lowest **20%** by gender and body mass index; slowness: walking time over **15 ft** in the slowest **20%** by gender and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+
+- Low activity: kcal per week in the lowest **20%**, below **383 kcal/wk** in males and **270 kcal/wk** in females (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+
+- Original Clinical Frailty Scale, scored **1–7**: **6** = moderately frail, help is needed with both instrumental and noninstrumental activities of daily living; **7** = severely frail, completely dependent on others for the activities of daily living, or terminally ill (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+
+- Cognitive frailty: physical frailty plus mild cognitive impairment with a Clinical Dementia Rating of **0.5**, after exclusion of Alzheimer disease and other dementias (<a href="?chapter=42#p627">p627</a>).
+
 ## Israeli context
 
 במחקר של מאוחדת נבנה מדד שבריריות אלקטרוני לבני 65 ומעלה. המדד מרכז ליקויים רפואיים, תפקודיים ופסיכו־סוציאליים שתועדו בתיק. במשך שנה שיעור האשפוז עלה מ־8% בקבוצה האיתנה ל־19%, 34% ו־48% בשלוש הקבוצות הבאות. אלה נתוני התיקוף של מדד מאוחדת. הם ממחישים מה אפשר ללמוד מתיק רפואי עוד לפני שמודדים מהירות הליכה או כוח אחיזה במרפאה. [הרשקוביץ סיקורון ואחרים, הכנס השנתי ה־15 למדיניות הבריאות, 2023, עמ׳ 58, שיטות וממצאים](https://www.israelhpr.org.il/wp-content/uploads/2023/06/%D7%A1%D7%A4%D7%A8-%D7%9B%D7%A0%D7%A1-%D7%A9%D7%A0%D7%AA%D7%99-31.5.23.pdf#page=58)

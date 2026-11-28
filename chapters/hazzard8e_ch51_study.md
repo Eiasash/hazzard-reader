@@ -124,6 +124,8 @@ The date of the last dose can identify the drug. Two missed denosumab injections
 
 > **Current practice: Teriparatide treatment duration.** FDA removed the teriparatide osteosarcoma boxed warning in 2020. The risk remains in §5.2. US labeling permits treatment **beyond two years only if high fracture risk persists or returns**. Avoid in people at increased baseline osteosarcoma risk, including open epiphyses, Paget disease, bone metastases, prior skeletal malignancy or radiation involving the skeleton. Avoid in underlying hypercalcemic disorders as a separate precaution (FDA Forteo prescribing information). [FDA label change, 2020](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/021318Orig1s054ltr.pdf). [Forteo prescribing information, §§2.3 and 5.2](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021318s059lbl.pdf).
 
+Indications for teriparatide include a T-score worse than **−3.5** or prevalent fractures in the setting of a T-score worse than **−2.5**. Patients who continue to fracture or lose BMD after **2 years** of bisphosphonate treatment are also candidates. Subcutaneous dosing requires an appropriate cognitive status, a high degree of motivation and a considerable level of functional independence. At present, studies suggest that teriparatide should not be combined with bisphosphonate therapy, since concurrent bisphosphonate treatment appears to blunt the BMD response to teriparatide (<a href="?chapter=51#p776">p776</a>).
+
 <a href="?chapter=51#book-table-51-5">Table 51-5</a> lists **approximately 57%** lower vertebral fracture risk with **abaloparatide 80 μg SC daily** and a maximum duration of **24 months** (<a href="?chapter=51#p774">p774</a>). *[sic — the chapter’s 18-month trial account gives an **86%** reduction in new vertebral fractures and **43%** in nonvertebral fractures (<a href="?chapter=51#p777">p777</a>).]*
 
 > **Current practice: Abaloparatide duration.** US labeling does not recommend treatment for more than **two years in a lifetime**. [Tymlos prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8).
@@ -163,6 +165,20 @@ A SARC-F score ≥ 4 (out of 10) is predictive; SARC-F assesses Strength, Assist
 - High-dose vitamin D **bolus** dosing (500,000 IU/year or 60,000 IU/month) **increases fall risk** — avoid (<a href="?chapter=51#p773">p773</a>).
 
 > **Current practice: Vitamin D for prevention in otherwise healthy adults.** For generally healthy adults aged 75 or older, the Endocrine Society suggests empiric supplementation, preferably with daily lower doses. Routine 25(OH)D testing is discouraged without an indication such as hypocalcemia. This prevention guidance addresses people without an established indication for testing or treatment. [Endocrine Society, recommendations 6–7, 2024](https://doi.org/10.1210/clinem/dgae290).
+
+- Osteoporosis: T-score **≤−2.5**; severe osteoporosis **≤−2.5 plus a fragility fracture** (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#p760">p760</a>).
+
+- **Alendronate 70 mg orally weekly**; **eGFR <35 mL/min** is a contraindication (<a href="?chapter=51#book-table-51-5">Table 51-5</a>, <a href="?chapter=51#p774">p774</a>).
+
+- Drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk; high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
+
+- Teriparatide **20 mcg/d** SC: T-score worse than **−3.5**, or prevalent fracture with T-score worse than **−2.5**, or fracture or BMD loss after **2 years** of bisphosphonate; no longer than **2 years**; not combined with a bisphosphonate (<a href="?chapter=51#p776">p776</a>).
+
+- Denosumab **60 mg SC every 6 months** (<a href="?chapter=51#book-table-51-5">Table 51-5</a>, <a href="?chapter=51#p774">p774</a>); antifracture effect declines to pretreatment levels **12 months** after stopping (<a href="?chapter=51#p776">p776</a>).
+
+- Glucocorticoids: bone loss typically in the first **6 months**, usually with **≥7.5 mg/d** for longer than **3 months** (<a href="?chapter=51#p769">p769</a>).
+
+- Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; **>100 per 100,000** with long-term use (<a href="?chapter=51#p777">p777</a>).
 
 ## Israeli context
 

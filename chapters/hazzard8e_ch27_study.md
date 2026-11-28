@@ -169,6 +169,18 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - Aim to remove urinary catheters by the next morning; consider intermittent catheterization for retention. Avoid use beyond **48 hours** unless retention cannot otherwise be managed, and do not give prophylactic antibiotics solely for a chronic catheter (<a href="?chapter=27#p379">p379</a>).
 
+- The greatest period of risk is immediately after surgery, with half of adverse events occurring within **3 weeks** of surgery (<a href="?chapter=27#p376">p376</a>).
+
+- LVEF is an independent risk factor for MACE, with an increased risk of death when the LVEF falls below **40%**; HF with preserved LVEF still carries higher MACE risk than no HF (<a href="?chapter=27#p375">p375</a>).
+
+- Revised Cardiac Risk Index: a preoperative creatinine above **2.0 mg/dL** counts as one risk factor (Lee and colleagues, 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>).
+
+- Elective surgery is best avoided for at least **3 months** following a DVT or PE (<a href="?chapter=27#p380">p380</a>).
+
+- Dabigatran, rivaroxaban and apixaban need no perioperative bridging and can be discontinued **1 to 4 days** before surgery, depending on thrombosis risk, surgical bleeding risk and renal function (<a href="?chapter=27#p380">p380</a>).
+
+- Clopidogrel: if interruption is appropriate, platelet function generally recovers over **five to seven days** (2024 AHA/ACC perioperative guideline; <a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
+
 ## Israeli context
 
 ההנחיות של הר״י מדצמבר 2024 מציעות לאתר בני 75 ומעלה עם אחד או יותר מהמאפיינים המפורטים, ובהם ירידה קוגניטיבית, ירידה משמעותית בתפקוד או בניידות, ירידה משמעותית במשקל, הפרעת בליעה או אספירציות, ריבוי מחלות או תרופות, ומועמדות לניתוח גדול. אפשר להיעזר ב־FRAIL או ב־CFS. הכירורג מפנה להערכה גריאטרית כשמזוהה סיכון מוגבר, בהתחשב בהיקף הניתוח ובזמן שנותר עד לביצועו. [הר״י, עמ׳ 4–5, סעיפים 3–4](https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=4)

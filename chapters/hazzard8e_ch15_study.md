@@ -168,6 +168,14 @@ Transitional-care nursing can reduce admission/readmission while increasing earl
 
 - On the 4AT, **≥4:** possible delirium with or without cognitive impairment; **1–3:** possible cognitive impairment; **0:** either unlikely, but delirium remains possible if acute-change information is incomplete. Administration takes **1–2 minutes**. These are screening interpretations, not proof of etiology (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>).
 
+- 4AT items: alertness, mild sleepiness for **<10 seconds** after waking scores **0**, clearly abnormal **4**; AMT4 no mistakes **0**, **1** mistake **1**, **2** or more mistakes or untestable **2**; months backward, **7** or more correct **0**; acute change arising over the past **2 weeks** and still evident in the past **24 hours** scores **4** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>).
+
+- AMT4 has **4** questions: age, date of birth, place and current year. In ED dementia screening **any** error is considered high risk for dementia; on the caregiver AD8 a score of **≥2** is high risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>).
+
+- Up to **10%** of older adults in the United States experience some form of abuse each year; as few as **1 in 14** cases are reported (<a href="?chapter=15#p213">p213</a>).
+
+- Senior Aid abuse questions cover the last **6 months** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
+
 ## Israeli context
 
 **שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב. לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים. בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [השנתון שצוטט בבחינה, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).

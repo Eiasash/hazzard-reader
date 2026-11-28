@@ -7,6 +7,10 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - Incidence **2-10** cases/1000/yr overall; in patients >65, European/US registries report **25-40**/1000/yr with **7%-35%** mortality (p1680).
 - US burden: **>4 million** annual outpatient visits, **>1 million** hospitalizations/yr (**600,000** in adults >65); **10-20%** of hospitalized patients need ICU; mean length of stay **5 days**; overall 30-day mortality **23%** (p1680).
 - Mortality **1%-2%** in young patients without comorbidity vs **25%-50%** in older adults with severe comorbidity; 30-day mortality **3x higher** in patients >85 vs 65-74; **>50,000** US deaths/yr, **85%** in patients >65; 30-day readmission **~20%**; annual US cost **>$17 billion**, **80%** driven by hospitalization (p1680).
+- Pneumonia risk is higher in males, and in both sexes increases dramatically with age (p1680).
+- Host risk factors: indwelling devices (nasogastric tube, urinary catheter), comorbidity (COPD, diabetes, cancers, liver disease, heart disease, renal disease), tobacco use, malnutrition, splenectomy and age extremes; in older adults also swallowing disorders, use of sedatives, disability and baseline functional status (p1680).
+- Vaccination and the use of angiotensin-converting enzyme inhibitors (which may protect by stimulating cough mechanisms) are protective factors (p1680).
+- A systematic review showed microaspiration risk factors include male gender, dementia, lung disease (COPD), and certain drugs (antipsychotics, proton pump inhibitors); angiotensin-converting enzyme inhibitor use was protective (p1680).
 
 ## Etiology & Resistant-Organism Risk
 - *Streptococcus pneumoniae* remains the single most common agent, **20%-65%** of cases (p1681).
@@ -68,6 +72,10 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 <span data-exam-page="1690"></span>
 
 - In older adults at risk of aspiration pneumonia, oral care may reduce pneumonia, although efficacy in the highest-risk groups (eg, nursing home residents) was not shown in a high-quality randomized study (p1690).
+- Oral hygiene includes daily mechanical cleaning, rinsing with chlorhexidine gluconate in cases of gingivitis, saliva substitutes if there is xerostomia, and weekly oral evaluation (p1690).
+- Avoid all medications that could potentiate aspiration, such as sedatives, and especially antipsychotics (p1691).
+- Proton pump inhibitors (achlorhydria and stomach bacteria) are debated but should be clearly justified if given (p1691).
+- In seniors at risk for pneumonia, angiotensin-converting enzyme inhibitors used for hypertension or heart failure may reduce risk through the stimulated cough reflex (p1691).
 - PCV13 should be given first, with PPSV given at least **8 weeks** later, per ACIP (p1690).
   > Current practice (not the book): prior vaccination determines the schedule: PCV15, PCV20 or PCV21 for adults ≥50 who never received a PCV or whose history is unknown; after PCV15 give PPSV23 if not previously administered, one year later (8 weeks for certain conditions); no PPSV23 after PCV20/PCV21 — CDC, 2026.
 

@@ -33,6 +33,8 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **ארבע יכולות בראיון.** מבקשים מהמטופל להסביר את המידע במילותיו (הבנה), לתאר כיצד ההשלכות נוגעות אליו (הפנמה), להשוות בין האפשרויות ולנמק בחירה (שקילה), ולמסור את בחירתו (הבעת החלטה). זיכרון, שפה ותפקודים ניהוליים מסייעים לביצוע המשימה. הדין הישראלי מניח כשרות לפעולות משפטיות אלא אם הוגבלה בחוק או בפסק דין. תומך בקבלת החלטות יכול לסייע בקבלת מידע ובהבנת אפשרויות, וההחלטה עצמה נשארת של האדם. ארבע היכולות הן המסגרת הקלינית המתוארת בפרק 10. [חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2 ו־67ב](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [Hazzard, פרק 10, עמ׳ 151](?chapter=10#exam-p151-mcq-3cb7ddba4d5a84d56620fbae).
 
+**The four abilities in the book's English terms.** There are four necessary elements to making a capable decision: **Understanding**, **Appreciation**, **Reasoning**, and **Expressing a choice** (Chapter 10, p151).
+
 ### מי מוסמך לקבוע את מצב החולה ומה עושים כשאין כשרות?
 
 <span data-practice-ids="mcq-77439aa8a979ace4bbc4db8e mcq-b548e0a478043a7ca7d21e89" data-reader-metadata="exam"></span>
