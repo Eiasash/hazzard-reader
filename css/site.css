@@ -29,7 +29,7 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
   color:var(--ink);opacity:1;font:700 var(--type-body)/1.2 var(--ui);
 }
 #chapterHeader[data-question-search="hidden"] #findToggle {display:none!important}
-#bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((100vw - 760px)/2));gap:0}
+#bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));gap:0}
 #bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font-weight:560}
 #bottomSlot #appTabs [aria-current=page] {background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 3px var(--accent);font-weight:700}
 #desk.page {max-width:800px;padding-inline:clamp(16px,4vw,32px);margin-inline:auto}

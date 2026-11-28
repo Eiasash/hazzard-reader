@@ -689,29 +689,6 @@ def build(destination=None, audit=None, book=None):
             for cls in associated:
                 members[cls].add(identity)
 
-    UMBRELLA_SUBCLASSES={
-        'Direct oral anticoagulants':['Factor Xa inhibitors','Direct thrombin inhibitor'],
-        'Thrombin inhibitors':['Direct thrombin inhibitor'],
-        'Anticholinergic':['Antimuscarinic','Antimuscarinics for parkinsonism','Long-acting muscarinic antagonists','Short-acting inhaled muscarinic antagonists'],
-        'Antibiotics':['Aminoglycosides','Amphenicols','Antifolate antibiotics','Antipseudomonal penicillin','Carbapenems','Cephalosporin','Fluoroquinolones','Glycopeptide antibiotics','Lincosamide antibiotics','Lipopeptide antibiotics','Macrocyclic antibiotics','Macrolide','Monobactams','Nitrofuran antibiotics','Nitroimidazole antimicrobials','Oxazolidinone antibiotics','Penicillins','Phosphonic acid antibiotics','Sulfonamide antibiotics','Tetracyclines','Topical antibiotics'],
-        'Sodium channel blockers':['Class Ic AAD','Local anesthetic'],
-        'Nicotine replacement':['Drugs for substance use disorders'],
-    }
-    UMBRELLA_EXTRA_DRUGS={
-        'Nicotine replacement':['Varenicline','Bupropion'],
-    }
-    for umbrella_name, sub_names in UMBRELLA_SUBCLASSES.items():
-        umbrella_id=rid(umbrella_name)
-        if umbrella_id not in ids:
-            continue
-        for sub in sub_names:
-            for sub_id in set().union(*(class_names.get(t,set()) for t in forms(sub,True))):
-                members[umbrella_id].update(members.get(sub_id,set()))
-        for extra_drug in UMBRELLA_EXTRA_DRUGS.get(umbrella_name,[]):
-            extra_id=rid(extra_drug)
-            if extra_id in ids:
-                members[umbrella_id].add(extra_id)
-
     anchors={}
     blocks=corpus(anchors)
     by_chapter=defaultdict(list)

@@ -65,7 +65,7 @@
 /* Chapter mode belongs to the chapter; dialogs and practice keep their own headers. */
 body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
   display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px!important;grid-template-rows:auto auto;
-  height:auto!important;min-block-size:48px;gap:0 7px;padding:3px max(9px,calc((100vw - 760px)/2)) 4px!important;
+  height:auto!important;min-block-size:48px;gap:0 7px;padding:3px max(9px,calc((var(--vv-width,100vw) - 760px)/2)) 4px!important;
 }
 #chapterHeader.study-header #findToggle {grid-row:1;grid-column:1;align-self:center}
 #chapterHeader.study-header .chapter-heading {grid-row:1;grid-column:2;min-width:0;width:auto}
@@ -281,7 +281,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 .stats-secondary>summary{cursor:pointer}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3){border-block-end:0;margin-block-end:0}
 #copy details.study-group+h2,#copy details.study-group+h3{margin-block-start:.6em}
-#panel input#showPrintedMarks {inline-size:1.15em;block-size:1.15em;min-height:0;min-width:0;flex:0 0 auto;margin:0;accent-color:var(--accent)}
 #chapterRows .chapter-actions .reading-toggle {
   margin-inline-start:auto;min-width:44px;min-height:44px;padding:4px 10px;
   border:1px solid var(--control);border-radius:999px;background:var(--surface);
