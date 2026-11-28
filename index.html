@@ -3648,6 +3648,11 @@ HazzardStudyPage.indexBookObjects(copy,cid);
 installTableViewer();
 
 HazzardStudyPage.mount(copy,cid);
+// A link occupying the whole paragraph or cell is a standalone action.
+for(const link of copy.querySelectorAll('a[href]')){
+  const block=link.closest('p,li,td,th,dd,blockquote,figcaption');
+  if(block&&link.textContent.trim()&&block.textContent.trim()===link.textContent.trim())link.dataset.standaloneLink='';
+}
 if(copy.querySelector('[data-point]')){
   try{const saved=readHighlights();if(refreshBookNumbers(saved,true))writeHighlights(saved);}
   catch{highlightSaveFailed=true;updateStorageNotice();}

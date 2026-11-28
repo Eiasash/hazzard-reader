@@ -5918,8 +5918,8 @@
     },
     {
       "url": "./css/practice.css",
-      "sha256": "17fee70d291da8ae1d15c73117ae1d61b3a0e5ed6b59eb8a2ff2f9168f96e31e",
-      "bytes": 24035
+      "sha256": "2123af4af23acb9ac137c9ad09a489c9d9a2e50ef479db455a0ef2f5b9401293",
+      "bytes": 24167
     },
     {
       "url": "./css/reader-accessibility.css",
@@ -9848,8 +9848,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "2f3887bee9317496e437cf230257e7b16a29b8e05b158d5be987c1c2dab5c090",
-      "bytes": 351711
+      "sha256": "6ce8659a56a01ce7c4ffe0d8cb876cfb622b197d2bb38e455626e22de053bb90",
+      "bytes": 352025
     },
     {
       "url": "./js/answer-passage-aliases.js",
