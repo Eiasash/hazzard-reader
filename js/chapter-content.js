@@ -308,9 +308,6 @@ function presentChapter(copy,chapter,title){
   const h1=copy.querySelector('h1');if(!h1)return;
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
   const base=chapter.replace(/s$/,''),nativeLaw=base==='law';
-  const label=document.createElement('p');label.className='chapter-context';label.dataset.readerMetadata='chapter-context';
-  label.textContent=(nativeLaw?title:'Chapter '+base)+' · '+(chapter.endsWith('s')?'Study':'Read');label.dir='ltr';
-  h1.before(label);
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';
   if(prefix){
     let left=prefix.length;const walk=document.createTreeWalker(h1,NodeFilter.SHOW_TEXT),pieces=[];

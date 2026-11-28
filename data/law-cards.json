@@ -2036,7 +2036,7 @@
         "Current practice (not the book): The validated ABCD² score gives two duration points at ≥60 minutes and one for a history of diabetes. At presentation, systolic pressure ≥140 or diastolic pressure ≥90 gives one point. The printed table’s >60 boundary differs at exactly 60 minutes — Johnston et al., 2007.",
         "Antiphospholipid syndrome is associated with stroke and may require long-term anticoagulation to prevent recurrence; the dedicated APS chapter supplies the additional hematologic associations tested in the linked question. [Harrison 22e, p3447]",
         "Cerebral venous sinus thrombosis can present with headache, focal deficits or seizures. The page describes heparin treatment even when intracranial hemorrhage is present; this is a specific venous-thrombosis indication, not routine anticoagulation for every ischemic stroke. [Harrison 22e, p3447]",
-        "The inherited rehabilitation question cites this page, but the page covers stroke mechanisms, thrombophilia and vascular disorders. It does not establish the claim that a particular early-rehabilitation window is the strongest functional-outcome predictor. [Harrison 22e, p3447]"
+        "<cite class=\"study-locator\">The inherited rehabilitation question cites this page, but the page covers stroke mechanisms, thrombophilia and vascular disorders. It does not establish the claim that a particular early-rehabilitation window is the strongest functional-outcome predictor. [Harrison 22e, p3447]</cite>"
       ],
       "sources": [
         {
@@ -3236,7 +3236,7 @@
       "editionNotice": "Harrison 21e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "The cited page covers soft-tissue infection treatment, not the meningitis regimen. Staphylococcal or streptococcal cellulitis is treated with targeted antistaphylococcal beta-lactams when appropriate; MRSA requires active coverage. Suspected necrotizing infection requires early surgical exploration and debridement, with antibiotics selected for the likely organisms. (Harrison 21e, ch. 129, p. 1039, Table 129-2.)"
+        "<cite class=\"study-locator\">The cited page covers soft-tissue infection treatment, not the meningitis regimen.</cite> Staphylococcal or streptococcal cellulitis is treated with targeted antistaphylococcal beta-lactams when appropriate; MRSA requires active coverage. Suspected necrotizing infection requires early surgical exploration and debridement, with antibiotics selected for the likely organisms. (Harrison 21e, ch. 129, p. 1039, Table 129-2.)"
       ],
       "sources": [
         {
@@ -3944,7 +3944,7 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "After cardiopulmonary bypass, AKI may result from ischemia, inflammatory activation, hemolysis-related pigment injury or atheroembolism. These mechanisms differ from renal vein thrombosis as a separate large-vessel cause. (Harrison 21e, ch. 310, pp. 2299–2300.)",
-        "Vancomycin can cause tubular injury and crystallize within tubules. Aminoglycoside AKI usually manifests after 5–7 days of treatment, can become apparent after the drug is stopped, is often nonoliguric and commonly involves magnesium loss. The cited table does not give a fixed recovery time for vancomycin. (Harrison 21e, ch. 310, pp. 2300, 2303.)",
+        "Vancomycin can cause tubular injury and crystallize within tubules. Aminoglycoside AKI usually manifests after 5–7 days of treatment, can become apparent after the drug is stopped, is often nonoliguric and commonly involves magnesium loss. <cite class=\"study-locator\">The cited table does not give a fixed recovery time for vancomycin. (Harrison 21e, ch. 310, pp. 2300, 2303.)</cite>",
         "Granular and tubular epithelial casts support tubular injury but are not always present. FeNa below 1% is not synonymous with a purely prerenal process: early sepsis, glomerulonephritis, rhabdomyolysis and contrast-related injury may have low values, while CKD and diuretics can raise FeNa despite hypovolemia. (Harrison 21e, ch. 310, pp. 2303–2305, Figure 310-6.)"
       ],
       "sources": [
@@ -5022,7 +5022,7 @@
         "Primary hyperparathyroidism and malignancy are common causes of hypercalcemia, but the differential also includes vitamin-D-mediated, drug-related and other causes; PTH interpretation organizes the investigation. [Harrison 22e, pp362-364, Table 57-1]",
         "Granulomatous macrophages can produce active 1,25-dihydroxyvitamin D outside the kidney, increasing calcium absorption and suppressing PTH; sarcoidosis is one example, not a diagnosis established by the biochemical pattern alone. [Harrison 22e, p363]",
         "Hypercalcemia can produce cognitive/mood and gastrointestinal symptoms, polyuria with volume depletion, bradycardia or conduction abnormalities and QT shortening. Low PTH in true hypercalcemia suggests a PTH-independent process, often malignancy, while other causes still need evaluation. [Harrison 22e, pp363-364]",
-        "For low albumin, the 22e text adds 0.8 mg/dL to total calcium per 1 g/dL albumin below 4.0 g/dL. This reference differs from the 21e page's 4.1 g/dL; keep the calculation tied to its cited edition. [Harrison 22e, p364; compare Harrison 21e, p357]",
+        "For low albumin, the 22e text adds 0.8 mg/dL to total calcium per 1 g/dL albumin below 4.0 g/dL. <cite class=\"study-locator\">This reference differs from the 21e page's 4.1 g/dL; keep the calculation tied to its cited edition. [Harrison 22e, p364; compare Harrison 21e, p357]</cite>",
         "Initial therapy for significant symptomatic hypercalcemia restores volume with saline up to euvolemia while accounting for comorbidity; loop diuresis is not started before volume is restored. Antiresorptive treatment addresses ongoing calcium release when indicated. [Harrison 22e, pp364-365]",
         "Hypocalcemia may cause paresthesias, carpopedal spasm and prolonged QT. Cuff-induced carpal spasm is Trousseau's sign; magnesium and PTH/vitamin-D mechanisms also matter in the assessment. [Harrison 22e, p365]"
       ],
@@ -6731,7 +6731,7 @@
       "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "The cited page addresses supraventricular tachycardia: ECG during symptoms, atrial/ventricular relationships and response to AV-nodal blockade help identify the mechanism. Vagal maneuvers or adenosine may terminate AV-node-dependent SVT. This is not a treatment algorithm for pulseless VT; the linked question's arrest teaching belongs to its separate cardiac-arrest source. (Harrison 22e, ch. 253, p. 1933, Figures 253-1 and 253-2.)"
+        "The cited page addresses supraventricular tachycardia: ECG during symptoms, atrial/ventricular relationships and response to AV-nodal blockade help identify the mechanism. Vagal maneuvers or adenosine may terminate AV-node-dependent SVT. <cite class=\"study-locator\">This is not a treatment algorithm for pulseless VT; the linked question's arrest teaching belongs to its separate cardiac-arrest source. (Harrison 22e, ch. 253, p. 1933, Figures 253-1 and 253-2.)</cite>"
       ],
       "sources": [
         {
@@ -8168,7 +8168,7 @@
       "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "The cited page discusses PSC-associated pruritus and lists options including cholestyramine, rifampin, fibrates, sertraline and naltrexone. It does not establish escitalopram as preferred treatment for uremic pruritus; both the drug and the cause of itch differ. PSC diagnosis uses multifocal strictures/beading, with MRCP the preferred initial cholangiographic technique. (Harrison 22e, ch. 357, p. 2737.)"
+        "The cited page discusses PSC-associated pruritus and lists options including cholestyramine, rifampin, fibrates, sertraline and naltrexone. <cite class=\"study-locator\">It does not establish escitalopram as preferred treatment for uremic pruritus; both the drug and the cause of itch differ.</cite> PSC diagnosis uses multifocal strictures/beading, with MRCP the preferred initial cholangiographic technique. (Harrison 22e, ch. 357, p. 2737.)"
       ],
       "sources": [
         {
@@ -8954,7 +8954,7 @@
       "bullets": [
         "Scabies commonly causes intense nocturnal itching, burrows and lesions at the finger webs, wrists and other characteristic sites; nursing-home outbreaks occur. Crusted scabies may be highly contagious despite little itch in immunocompromised or neurologically impaired patients. [Harrison 22e, p3729]",
         "Permethrin 5% is a topical scabicide. Treatment usually needs a second application a week later because eggs are relatively resistant, and close contacts should be treated together to prevent reinfestation. Crusted disease may require combined repeated topical and oral treatment. [Harrison 22e, p3729]",
-        "This cited page supports permethrin for scabies, not for uremic pruritus. Persistent itch after adequate scabies treatment can reflect hypersensitivity to dead mites; unnecessary repeated topical treatment can itself cause dermatitis. [Harrison 22e, p3729]"
+        "<cite class=\"study-locator\">This cited page supports permethrin for scabies, not for uremic pruritus.</cite> Persistent itch after adequate scabies treatment can reflect hypersensitivity to dead mites; unnecessary repeated topical treatment can itself cause dermatitis. [Harrison 22e, p3729]"
       ],
       "sources": [
         {
@@ -10385,7 +10385,7 @@
         "direction": "ltr",
         "provenance": "Chapter 1_Clinical Consequences_0.pdf. Read from the supplied local files; page-cited paraphrases, not a replacement for the source.",
         "bullets": [
-          "ACA infarction typically causes contralateral weakness and sensory loss affecting the leg more than the arm; abulia, urinary incontinence and gait apraxia can accompany it. The ACA point tested in 2023 Q76 is on chapter page 6, although that reference row says page 17. [PDF p.6]",
+          "ACA infarction typically causes contralateral weakness and sensory loss affecting the leg more than the arm; abulia, urinary incontinence and gait apraxia can accompany it. <cite class=\"study-locator\">The ACA point tested in 2023 Q76 is on chapter page 6, although that reference row says page 17. [PDF p.6]</cite>",
           "MCA infarction more prominently affects face and arm. Motor and sensory loss and homonymous hemianopsia are contralateral; left-hemisphere lesions may produce aphasia, whereas right-hemisphere lesions may produce left neglect. [chapter pp.6–7]",
           "Neglect is failure to respond or orient to stimuli on the side opposite the lesion. Right-hemisphere stroke commonly produces left-sided neglect; it can affect eating, dressing and navigation and is associated with worse functional recovery. [PDF p.9]",
           "Broca/nonfluent aphasia combines effortful, reduced verbal output with relatively preserved comprehension and poor repetition. This pattern matches the comprehension/output/repetition features tested in 2023 Q5 and 2024 Q48. [chapter pp.11–12]",
@@ -10470,7 +10470,7 @@
           "Smoking cessation is supported: compared with continuing smokers, former smokers had lower risk in the reviewed cohorts. The 2024 model now treats smoking as a midlife risk factor; the report describes cessation as beneficial, while age-specific results vary. [PDF p.13]",
           "Treat hypertension: two meta-analyses of randomized trials found protective effects on cognition or dementia; a shorter-duration analysis did not establish a dementia-incidence effect. The commission recommends preventing or reducing hypertension across midlife. [PDF pp.2,16–17]",
           "For the midlife-risk comparison tested in 2023 Q56, the 2024 model assigns hearing loss a weighted attributable fraction of 7%, versus about 3% for traumatic brain injury, 2% for hypertension and 1% for obesity. These are population fractions, not an individual’s probability. [PDF p.23, Table 1]",
-          "2025 Q61 official key: the option asserting that APOE ε4 risk cannot be reduced by external intervention (IMA final answer key, June 2025, Q61, option א). The cited 2024 report instead explicitly says risk remains modifiable regardless of APOE genetic status and that multicomponent approaches may benefit both higher- and lower-genetic-risk groups. The official key is preserved. [PDF p.2]"
+          "<cite class=\"study-locator\">2025 Q61 official key: the option asserting that APOE ε4 risk cannot be reduced by external intervention (IMA final answer key, June 2025, Q61, option א).</cite> The cited 2024 report instead explicitly says risk remains modifiable regardless of APOE genetic status and that multicomponent approaches may benefit both higher- and lower-genetic-risk groups. <cite class=\"study-locator\">The official key is preserved. [PDF p.2]</cite>"
         ],
         "sources": [
           {
@@ -10665,7 +10665,7 @@
           "The images in 2020 Q25 and Q57 match Figure 2B (displaced femoral neck) and Figure 2E (subtrochanteric) respectively. Applying the algorithm yields arthroplasty for Q25 and an intramedullary nail for Q57. [pp.2055–2056, Figs.2–3]",
           "Guidelines summarized in the review recommend surgery within 48 hours of the event. Its observational meta-analysis associates surgery within 24 hours of admission with lower mortality, while warning that sicker patients are more likely to have delayed surgery. [p.2057]",
           "Early mobilization and multidisciplinary geriatric care support recovery; perioperative care also includes thromboprophylaxis, antibiotic prophylaxis and osteoporosis assessment and treatment. [p.2060]",
-          "2022-Jun Q82 official key: surgery within 24 hours (IMA final key, Q82, p.3). Review: earlier surgery is associated with lower mortality, and prompt bisphosphonate treatment is encouraged to reduce subsequent fractures. Correspondence (Anagnostis et al.): the cited mortality benefit specifically concerns intravenous zoledronic acid given 2–12 weeks after fracture, compared with placebo; it is not a class-wide claim for every dose in the first month. [Review pp.2057, 2060; correspondence p.971]",
+          "<cite class=\"study-locator\">2022-Jun Q82 official key: surgery within 24 hours (IMA final key, Q82, p.3).</cite> Review: earlier surgery is associated with lower mortality, and prompt bisphosphonate treatment is encouraged to reduce subsequent fractures. Correspondence (Anagnostis et al.): the cited mortality benefit specifically concerns intravenous zoledronic acid given 2–12 weeks after fracture, compared with placebo; it is not a class-wide claim for every dose in the first month. [Review pp.2057, 2060; correspondence p.971]",
           "Current practice (not the book): In independently ambulatory people with displaced femoral-neck fractures, HEALTH found no significant difference in secondary hip procedures by 24 months. Total hip replacement produced a clinically small functional advantage and more dislocation or instability — HEALTH trial, 2019."
         ],
         "sources": [

@@ -18,7 +18,7 @@ Study summary of Chapter 99 — Diabetes Mellitus; the book and the full chapter
 - Recognizing hyperosmolar dehydration and distinguishing it from ketoacid production — [June 2026 Basic Q104](?chapter=99#exam-mcq-ab8aa14b6cb35dc299bb7f20), [June 2023 Basic Q114](?chapter=99#exam-mcq-404df6b6e3e250f64badb08a).
 - Liberalizing the diet in hospice when prognosis is measured in months — [June 2025 Q85](?chapter=99#exam-mcq-803bd75b3c3a8ecbbb228d97).
 
-The 2020–2022 papers cite an earlier edition. June 2023 Q24 and Q70 cite ADA 2022. Both questions concern insulin treatment.
+<cite class="study-locator">The 2020–2022 papers cite an earlier edition. June 2023 Q24 and Q70 cite ADA 2022. Both questions concern insulin treatment.</cite>
 
 ## Choosing a goal for the person in front of you
 

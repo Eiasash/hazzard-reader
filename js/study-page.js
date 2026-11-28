@@ -209,8 +209,21 @@ window.HazzardStudyPage = (() => {
   }
 
 
+  function separateSourceLines(copy){
+    for(const note of copy.querySelectorAll('cite.study-locator')){
+      const paragraph=note.closest('p,li');if(!paragraph)continue;
+      const sources=paragraph.closest('.law-lesson')?.querySelector(':scope > .law-sources');
+      if(sources){
+        sources.append(note);
+        if(!paragraph.textContent.trim())paragraph.hidden=true;
+      }else if(note!==paragraph.lastElementChild||note.nextSibling?.textContent.trim()){
+        paragraph.append(note);
+      }
+    }
+  }
   function mount(copy, chapter) {
     if (!copy || !/^(?:\d+s|laws)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
+    separateSourceLines(copy);
     copy.classList.add('study-page');
     if(structured(copy)){mountStructured(copy);return;}
     // Native disclosures keep the visual, keyboard and quote orders identical.

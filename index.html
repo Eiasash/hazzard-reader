@@ -7,7 +7,21 @@
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json','data/mcq/id-aliases.json'];
   if(query.has('home')||query.has('tab')||query.has('stats')||query.get('review')==='1')urls.push('data/home-question-summary.json');
-  window.HazzardEarlyFetch=new Map(urls.map(url=>{const job=fetch(url);job.catch(()=>{});return [url,job];}));
+  const early=window.HazzardEarlyFetch=new Map();
+  function start(url){
+    if(!url||early.has(url))return;
+    const job=fetch(url);job.catch(()=>{});early.set(url,job);
+  }
+  urls.forEach(start);
+  const id=query.get('chapter');
+  if(/^\d+s?$/.test(id)&&!query.has('tab')&&!query.has('view')){
+    early.get('manifest.json').then(response=>response.clone().json()).then(manifest=>{
+      const chapter=manifest.chapters.find(row=>String(row.number)===id);
+      if(!chapter)return;
+      start('chapters/'+chapter.file);start(chapter.textLayout);start(chapter.markUnits);
+      start('data/reader-references/'+id.replace(/s$/,'')+'.json');
+    }).catch(()=>{}); // The regular route loader handles an unavailable manifest.
+  }
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -381,7 +395,6 @@ input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 
 .launch-tiles small{font-size:var(--type-small)}
 .launch-tiles .tile-arrow{display:none}
 :is(#homeReviewCount,#officialCount){color:var(--accent);text-align:end}
-.home-weak-name{margin:2px 0 0;font:600 var(--type-label)/1.3 var(--ui);overflow-wrap:anywhere}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
 .home-meter{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 8px;margin-block:5px;font:500 var(--type-label)/1.3 var(--ui)}
@@ -511,9 +524,6 @@ input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 
 .changed-questions summary{cursor:pointer;min-height:44px;padding:10px 4px;font:600 var(--type-control)/1.5 var(--ui)}
 .changed-questions p{font:400 var(--type-label)/1.5 var(--ui);color:var(--muted)}
 .changed-questions .rows a{display:flex;align-items:center;min-height:44px;padding:6px 4px;box-sizing:border-box}
-#appTabs .changed-count{font:600 var(--type-small)/1 var(--ui);color:var(--accent);white-space:normal;overflow:visible;text-overflow:clip;max-height:none}
-#appTabs [data-tab="practice"]:has(.changed-count:not([hidden])){gap:0;padding-block:1px}
-#appTabs [data-tab="practice"]:has(.changed-count:not([hidden])) svg{display:none}
 
  :root{--study-fs:var(--fs,1)}
 #chapterHeader .study-view-tabs{--fs:var(--study-fs,1)}
@@ -521,10 +531,6 @@ input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 
 #appTabs{--fs:inherit;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding-inline:2px}
 #appTabs button,#appTabs [data-tab="tools"]{position:relative;gap:2px;padding:2px 0;font:600 var(--type-label)/1.2 var(--ui);white-space:nowrap;letter-spacing:0}
 #appTabs button>span{overflow:visible;text-overflow:clip}
-#appTabs [data-tab="practice"]:has(.changed-count:not([hidden])){gap:2px;padding-block:2px}
-#appTabs [data-tab="practice"]:has(.changed-count:not([hidden])) svg{display:block}
-#appTabs .changed-count{position:absolute;top:0;left:calc(50% + 2px);min-width:14px;padding:2px 3px;border-radius:10px;background:var(--accent);color:var(--surface);font:700 var(--type-small)/1 var(--ui)}
-#appTabs .changed-count[hidden]{display:none}
 #appTabs .has-new-release::after{display:block;top:4px;right:calc(50% + 10px);left:auto;width:7px;height:7px;border-radius:1px;transform:rotate(45deg);background:var(--accent)}
 .chapter-sort{display:flex;align-items:center;gap:8px;margin:6px 0 0;font:600 var(--type-label)/1.3 var(--ui)}
 .chapter-sort select{width:auto;min-height:44px;padding:4px 26px 4px 8px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:7px}
@@ -616,7 +622,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <h1>Study today</h1>
   <div class="home-priorities">
     <section class="resume-card" aria-labelledby="resumeTitle">
-      <p class="eyebrow">Reading</p><h2 id="resumeTitle">Choose a chapter</h2><p class="meta" hidden></p>
+      <p class="eyebrow">Reading</p><h2 id="resumeTitle">Choose a chapter</h2>
       <div class="resume-actions"><a class="primary" id="resume" href="?tab=chapters">Browse chapters</a><a id="resumeAlternate" hidden></a></div>
     </section>
     <section class="home-daily" aria-labelledby="homeDailyHeading">
@@ -625,11 +631,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
       <a id="officialDue" href="?chapter=bank&amp;review=1&amp;queue=official" hidden><span>Official only</span><span id="officialCount"></span></a>
       <button type="button" id="homeFlashDue"><span>Flashcards</span><span data-flash-due>Browse</span></button>
     </section>
-    <section class="card home-weak" aria-labelledby="homeWeakHeading">
-      <h2 id="homeWeakHeading">Weakest high-yield chapter</h2>
-      <p class="home-weak-name" id="homeWeakName">Checking your answers…</p><p class="meta" id="homeWeakDetail"></p>
-      <div class="home-actions" id="homeWeakActions" hidden><a id="homeWeakPractice">Practice questions</a><a id="homeWeakStudy">Study notes</a></div>
-    </section>
+
   </div>
   <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters">Find a chapter or drug <span aria-hidden="true">›</span></a><a href="?chapter=bank">Question bank <span aria-hidden="true">›</span></a></nav>
   <details class="home-coverage">
@@ -646,7 +648,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <div id="library" class="page" hidden="">
 
   <h1>Chapters</h1>
-  <div class="library-search"><input id="chapterSearch" type="search" aria-label="Search chapters, drugs and questions" placeholder="Chapter, title or drug" autocomplete="off"><label class="chapter-sort-field" for="chapterSortSelect">Sort by <select id="chapterSortSelect"><option value="number">Chapter number</option><option value="title">Title A–Z</option><option value="yield">Exam yield</option><option value="recent">Last used</option><option value="weak">Needs most work</option></select></label><p id="chapterSortStatus" role="status" hidden></p></div>
+  <div class="library-search"><input id="chapterSearch" type="search" aria-label="Search chapters, drugs and questions" placeholder="Chapter, title or drug" autocomplete="off"><label class="chapter-sort-field" for="chapterSortSelect">Sort by <select id="chapterSortSelect"><option value="number">Chapter number</option><option value="title">Title A–Z</option><option value="yield">Exam yield</option><option value="recent">Last used</option><option value="weak">Missed or unsure × exam frequency</option></select></label><p id="chapterSortStatus" role="status" hidden></p></div>
   <a id="libraryDrugs" class="library-drugs" href="?chapter=drugs">Browse all drugs</a>
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
   <p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
@@ -654,13 +656,13 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </main><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
-  <div class="mark-palette"><div id="inkDots" role="group" aria-label="Highlight colour"></div><button type="button" id="penNumbers" role="switch" aria-checked="false"><span class="number-switch" aria-hidden="true"></span>Number new marks</button></div>
-  <div class="mark-tools"><button type="button" id="markNoteToggle" aria-label="Edit note">Note</button><button type="button" id="pointChip" aria-label="Edit point number">Number</button><button id="markCopy" type="button">Copy</button><button type="button" data-select-reader-text>Select text</button><button id="markDelete" type="button">Remove</button></div>
+  <div class="mark-palette"><select id="inkStyle" aria-label="Highlight style"></select><button type="button" id="penNumbers" role="switch" aria-checked="false"><span class="number-switch" aria-hidden="true"></span>Auto-number future highlights</button></div>
+  <div class="mark-tools"><button type="button" id="markNoteToggle" aria-label="Edit note">Note</button><button type="button" id="pointChip" aria-pressed="false">Add number</button><button id="markCopy" type="button">Copy</button><button type="button" data-select-reader-text>Select text</button><button id="markDelete" type="button">Remove</button></div>
   <textarea id="markNote" aria-label="Highlight note" placeholder="Note" rows="2" maxlength="500" hidden></textarea>
 </div>
 
 
-<dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle" aria-modal="false">
+<dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle">
 <div class="dialog-head">
   <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
   <h2 id="panelTitle">Reading tools</h2>
@@ -671,7 +673,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v344</small>
+  <small id="settingsVersion">Version v345</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -688,7 +690,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <ul class="rows practice-routes">
 <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
 <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
-<li><a class="sim-entry" href="?chapter=bank#saved"><strong>Saved questions</strong><small>Questions and topics marked for revision</small></a></li>
+<li><a class="sim-entry" href="?tab=notebook"><strong>Saved questions</strong><small>Open Notebook</small></a></li>
 <li><button data-panel="missed"><strong>Missed &amp; flagged</strong><small id="missedCount">Review previous mistakes and flags</small></button></li>
 </ul>
 <h3>Timed practice</h3><ul class="rows practice-routes">
@@ -758,467 +760,6 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 
 
-<script type="application/json" id="figure59-3Graph">{
-  "objectLabel": "FIGURE 59-3",
-  "printedPage": 904,
-  "pdfPage": 938,
-  "caption": "FIGURE 59-3. Algorithm for the clinical diagnosis of Alzheimer disease.",
-  "nodes": [
-    {
-      "id": "N1",
-      "type": "decision",
-      "sourceTextVerbatim": "Is there a cognitive or behavioral concern raised by the patient, informant, or health care provider?",
-      "displayText": "Is there a cognitive or behavioral concern raised by the patient, informant, or health care provider?",
-      "claim": "c59-figure59-3-node-n1"
-    },
-    {
-      "id": "N2",
-      "type": "decision",
-      "sourceTextVerbatim": "Ask whether the patient's memory bothers them OR whether they think they have more problems with memory than others their age?",
-      "displayText": "Ask whether the patient's memory bothers them OR whether they think they have more problems with memory than others their age?",
-      "claim": "c59-figure59-3-node-n2"
-    },
-    {
-      "id": "N3",
-      "type": "decision",
-      "sourceTextVerbatim": "Is the patient experiencing or recovering from a delirium or a major psychiatric event?",
-      "displayText": "Is the patient experiencing or recovering from a delirium or a major psychiatric event?",
-      "claim": "c59-figure59-3-node-n3"
-    },
-    {
-      "id": "N4",
-      "type": "decision",
-      "sourceTextVerbatim": "Does the patient have adverse medication effects, depression, untreated obstructive sleep apnea, or other medical conditions affecting cognition?",
-      "displayText": "Does the patient have adverse medication effects, depression, untreated obstructive sleep apnea, or other medical conditions affecting cognition?",
-      "claim": "c59-figure59-3-node-n4"
-    },
-    {
-      "id": "N5",
-      "type": "decision",
-      "sourceTextVerbatim": "Does the patient have cognitive or behavioral symptoms that interfere with their usual activities and represent a decline from their baseline level of function?",
-      "displayText": "Does the patient have cognitive or behavioral symptoms that interfere with their usual activities and represent a decline from their baseline level of function?",
-      "claim": "c59-figure59-3-node-n5"
-    },
-    {
-      "id": "N6",
-      "type": "decision",
-      "sourceTextVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "displayText": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "claim": "c59-figure59-3-node-n6"
-    },
-    {
-      "id": "N7",
-      "type": "decision",
-      "sourceTextVerbatim": "Based on history and cognitive testing, does the patient have deficits in two or more cognitive domains (memory, executive function, visuospatial abilities, language, and/or behavior)?",
-      "displayText": "Based on history and cognitive testing, does the patient have deficits in two or more cognitive domains (memory, executive function, visuospatial abilities, language, and/or behavior)?",
-      "claim": "c59-figure59-3-node-n7"
-    },
-    {
-      "id": "N8",
-      "type": "decision",
-      "sourceTextVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "displayText": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "claim": "c59-figure59-3-node-n8"
-    },
-    {
-      "id": "N9a",
-      "type": "decision",
-      "sourceTextVerbatim": "Does the patient have a history of stroke temporally related to the worsening of cognitive impairment?",
-      "displayText": "Does the patient have a history of stroke temporally related to the worsening of cognitive impairment?",
-      "claim": "c59-figure59-3-node-n9a"
-    },
-    {
-      "id": "N9b",
-      "type": "decision",
-      "sourceTextVerbatim": "Did the patient have gradually progressive cognitive symptoms prior to and/or following their stroke?",
-      "displayText": "Did the patient have gradually progressive cognitive symptoms prior to and/or following their stroke?",
-      "claim": "c59-figure59-3-node-n9b"
-    },
-    {
-      "id": "N10",
-      "type": "decision",
-      "sourceTextVerbatim": "Has the onset of cognitive symptoms been gradual over a year or more?",
-      "displayText": "Has the onset of cognitive symptoms been gradual over a year or more?",
-      "claim": "c59-figure59-3-node-n10"
-    },
-    {
-      "id": "N11",
-      "type": "decision",
-      "sourceTextVerbatim": "Does the patient have tremors, frequent falls, visual hallucinations, prominent personality changes or language difficulties, or another known neurologic disorder (like multiple sclerosos, amyotrophic lateral sclerosis, ataxia, etc)?",
-      "displayText": "Does the patient have tremors, frequent falls, visual hallucinations, prominent personality changes or language difficulties, or another known neurologic disorder (like multiple sclerosis, amyotrophic lateral sclerosis, ataxia, etc)?",
-      "claim": "c59-figure59-3-node-n11"
-    },
-    {
-      "id": "T1",
-      "type": "action",
-      "sourceTextVerbatim": "Perform focused clinical evaluation for cognitive concerns at dedicated clinic visit (see Table 59-3).",
-      "displayText": "Perform focused clinical evaluation for cognitive concerns at dedicated clinic visit (see Table 59-3).",
-      "claim": "c59-figure59-3-node-t1"
-    },
-    {
-      "id": "T2",
-      "type": "action",
-      "sourceTextVerbatim": "Reassess for memory concerns annually",
-      "displayText": "Reassess for memory concerns annually",
-      "claim": "c59-figure59-3-node-t2"
-    },
-    {
-      "id": "T3",
-      "type": "action",
-      "sourceTextVerbatim": "Reevaluate cognitive symptoms after delirium has resolved or following treatment of psychiatric event.",
-      "displayText": "Reevaluate cognitive symptoms after delirium has resolved or following treatment of psychiatric event.",
-      "claim": "c59-figure59-3-node-t3"
-    },
-    {
-      "id": "T4",
-      "type": "action",
-      "sourceTextVerbatim": "Make medication adjustments and/or treat underlying identified condition, then reevaluate cognitive symptoms.",
-      "displayText": "Make medication adjustments and/or treat underlying identified condition, then reevaluate cognitive symptoms.",
-      "claim": "c59-figure59-3-node-t4"
-    },
-    {
-      "id": "T5",
-      "type": "action",
-      "sourceTextVerbatim": "Consider diagnosis of mild cognitive impairment (MCI).",
-      "displayText": "Consider diagnosis of mild cognitive impairment (MCI).",
-      "claim": "c59-figure59-3-node-t5"
-    },
-    {
-      "id": "T6",
-      "type": "action",
-      "sourceTextVerbatim": "Consider diagnosis of subjective cognitive decline (SCD).",
-      "displayText": "Consider diagnosis of subjective cognitive decline (SCD).",
-      "claim": "c59-figure59-3-node-t6"
-    },
-    {
-      "id": "T7",
-      "type": "action",
-      "sourceTextVerbatim": "Consider diagnosis of MCI or early dementia.",
-      "displayText": "Consider diagnosis of MCI or early dementia.",
-      "claim": "c59-figure59-3-node-t7"
-    },
-    {
-      "id": "T8",
-      "type": "action",
-      "sourceTextVerbatim": "Consider referral for detailed neuropsychological testing.",
-      "displayText": "Consider referral for detailed neuropsychological testing.",
-      "claim": "c59-figure59-3-node-t8"
-    },
-    {
-      "id": "T9",
-      "type": "action",
-      "sourceTextVerbatim": "Consider diagnosis of mixed (AD and vascular) dementia.",
-      "displayText": "Consider diagnosis of mixed (AD and vascular) dementia.",
-      "claim": "c59-figure59-3-node-t9"
-    },
-    {
-      "id": "T10",
-      "type": "action",
-      "sourceTextVerbatim": "Consider diagnosis of vascular dementia.",
-      "displayText": "Consider diagnosis of vascular dementia.",
-      "claim": "c59-figure59-3-node-t10"
-    },
-    {
-      "id": "T11",
-      "type": "action",
-      "sourceTextVerbatim": "If symptoms started abruptly or have progressed rapidly over weeks to months, consider stroke or other brain injury/illness, medication side effects, delirium, or complications from medical illness.",
-      "displayText": "If symptoms started abruptly or have progressed rapidly over weeks to months, consider stroke or other brain injury/illness, medication side effects, delirium, or complications from medical illness.",
-      "claim": "c59-figure59-3-node-t11"
-    },
-    {
-      "id": "T12",
-      "type": "action",
-      "sourceTextVerbatim": "The patient may have a non-AD dementia (such as Lewy body disease, frontotemporal dementia, etc). Consider referral to a dementia specialist.",
-      "displayText": "The patient may have a non-AD dementia (such as Lewy body disease, frontotemporal dementia, etc). Consider referral to a dementia specialist.",
-      "claim": "c59-figure59-3-node-t12"
-    },
-    {
-      "id": "T13",
-      "type": "action",
-      "sourceTextVerbatim": "Suspect AD and develop treatment and management plan with patient and family.",
-      "displayText": "Suspect AD and develop treatment and management plan with patient and family.",
-      "claim": "c59-figure59-3-node-t13"
-    }
-  ],
-  "edges": [
-    {
-      "id": "E01",
-      "source": "N1",
-      "conditionVerbatim": "Is there a cognitive or behavioral concern raised by the patient, informant, or health care provider?",
-      "answer": "YES",
-      "destination": "T1",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-01"
-    },
-    {
-      "id": "E02",
-      "source": "N1",
-      "conditionVerbatim": "Is there a cognitive or behavioral concern raised by the patient, informant, or health care provider?",
-      "answer": "NO",
-      "destination": "N2",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-02"
-    },
-    {
-      "id": "E03",
-      "source": "N2",
-      "conditionVerbatim": "Ask whether the patient's memory bothers them OR whether they think they have more problems with memory than others their age?",
-      "answer": "YES",
-      "destination": "T1",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-03"
-    },
-    {
-      "id": "E04",
-      "source": "N2",
-      "conditionVerbatim": "Ask whether the patient's memory bothers them OR whether they think they have more problems with memory than others their age?",
-      "answer": "NO",
-      "destination": "T2",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-04"
-    },
-    {
-      "id": "E05",
-      "source": "T1",
-      "conditionVerbatim": null,
-      "answer": null,
-      "destination": "N3",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-05"
-    },
-    {
-      "id": "E06",
-      "source": "N3",
-      "conditionVerbatim": "Is the patient experiencing or recovering from a delirium or a major psychiatric event?",
-      "answer": "YES",
-      "destination": "T3",
-      "qualified": true,
-      "qualifierReason": "Temporal state: experiencing or recovering from delirium or a major psychiatric event.",
-      "claim": "c59-figure59-3-edge-06"
-    },
-    {
-      "id": "E07",
-      "source": "N3",
-      "conditionVerbatim": "Is the patient experiencing or recovering from a delirium or a major psychiatric event?",
-      "answer": "NO",
-      "destination": "N4",
-      "qualified": true,
-      "qualifierReason": "Temporal state: experiencing or recovering from delirium or a major psychiatric event.",
-      "claim": "c59-figure59-3-edge-07"
-    },
-    {
-      "id": "E08",
-      "source": "N4",
-      "conditionVerbatim": "Does the patient have adverse medication effects, depression, untreated obstructive sleep apnea, or other medical conditions affecting cognition?",
-      "answer": "YES",
-      "destination": "T4",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-08"
-    },
-    {
-      "id": "E09",
-      "source": "N4",
-      "conditionVerbatim": "Does the patient have adverse medication effects, depression, untreated obstructive sleep apnea, or other medical conditions affecting cognition?",
-      "answer": "NO",
-      "destination": "N5",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-09"
-    },
-    {
-      "id": "E10",
-      "source": "N5",
-      "conditionVerbatim": "Does the patient have cognitive or behavioral symptoms that interfere with their usual activities and represent a decline from their baseline level of function?",
-      "answer": "NO",
-      "destination": "N6",
-      "qualified": true,
-      "qualifierReason": "Temporal comparison: symptoms represent a decline from baseline function, together with interference in usual activities.",
-      "claim": "c59-figure59-3-edge-10"
-    },
-    {
-      "id": "E11",
-      "source": "N5",
-      "conditionVerbatim": "Does the patient have cognitive or behavioral symptoms that interfere with their usual activities and represent a decline from their baseline level of function?",
-      "answer": "YES",
-      "destination": "N7",
-      "qualified": true,
-      "qualifierReason": "Temporal comparison: symptoms represent a decline from baseline function, together with interference in usual activities.",
-      "claim": "c59-figure59-3-edge-11"
-    },
-    {
-      "id": "E12",
-      "source": "N6",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "answer": "YES",
-      "destination": "T5",
-      "qualified": true,
-      "qualifierReason": "Count threshold: at least one cognitive domain.",
-      "claim": "c59-figure59-3-edge-12"
-    },
-    {
-      "id": "E13",
-      "source": "N6",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "answer": "NO",
-      "destination": "T6",
-      "qualified": true,
-      "qualifierReason": "Count threshold: at least one cognitive domain.",
-      "claim": "c59-figure59-3-edge-13"
-    },
-    {
-      "id": "E14",
-      "source": "N7",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in two or more cognitive domains (memory, executive function, visuospatial abilities, language, and/or behavior)?",
-      "answer": "NO",
-      "destination": "N8",
-      "qualified": true,
-      "qualifierReason": "Count threshold: two or more cognitive domains.",
-      "claim": "c59-figure59-3-edge-14"
-    },
-    {
-      "id": "E15",
-      "source": "N7",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in two or more cognitive domains (memory, executive function, visuospatial abilities, language, and/or behavior)?",
-      "answer": "YES",
-      "destination": "N9a",
-      "qualified": true,
-      "qualifierReason": "Count threshold: two or more cognitive domains.",
-      "claim": "c59-figure59-3-edge-15"
-    },
-    {
-      "id": "E16",
-      "source": "N8",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "answer": "YES",
-      "destination": "T7",
-      "qualified": true,
-      "qualifierReason": "Count threshold: at least one cognitive domain, a separate node reached from N7 NO.",
-      "claim": "c59-figure59-3-edge-16"
-    },
-    {
-      "id": "E17",
-      "source": "N8",
-      "conditionVerbatim": "Based on history and cognitive testing, does the patient have deficits in at least one cognitive domain?",
-      "answer": "NO",
-      "destination": "T8",
-      "qualified": true,
-      "qualifierReason": "Count threshold: at least one cognitive domain, a separate node reached from N7 NO.",
-      "claim": "c59-figure59-3-edge-17"
-    },
-    {
-      "id": "E18",
-      "source": "N9a",
-      "conditionVerbatim": "Does the patient have a history of stroke temporally related to the worsening of cognitive impairment?",
-      "answer": "YES",
-      "destination": "N9b",
-      "qualified": true,
-      "qualifierReason": "Temporal relation: stroke temporally related to worsening of cognitive impairment.",
-      "claim": "c59-figure59-3-edge-18"
-    },
-    {
-      "id": "E19",
-      "source": "N9a",
-      "conditionVerbatim": "Does the patient have a history of stroke temporally related to the worsening of cognitive impairment?",
-      "answer": "NO",
-      "destination": "N10",
-      "qualified": true,
-      "qualifierReason": "Temporal relation: stroke temporally related to worsening of cognitive impairment.",
-      "claim": "c59-figure59-3-edge-19"
-    },
-    {
-      "id": "E20",
-      "source": "N9b",
-      "conditionVerbatim": "Did the patient have gradually progressive cognitive symptoms prior to and/or following their stroke?",
-      "answer": "YES",
-      "destination": "T9",
-      "qualified": true,
-      "qualifierReason": "Temporal pattern: gradually progressive symptoms prior to and/or following stroke.",
-      "claim": "c59-figure59-3-edge-20"
-    },
-    {
-      "id": "E21",
-      "source": "N9b",
-      "conditionVerbatim": "Did the patient have gradually progressive cognitive symptoms prior to and/or following their stroke?",
-      "answer": "NO",
-      "destination": "T10",
-      "qualified": true,
-      "qualifierReason": "Temporal pattern: gradually progressive symptoms prior to and/or following stroke.",
-      "claim": "c59-figure59-3-edge-21"
-    },
-    {
-      "id": "E22",
-      "source": "N10",
-      "conditionVerbatim": "Has the onset of cognitive symptoms been gradual over a year or more?",
-      "answer": "NO",
-      "destination": "T11",
-      "qualified": true,
-      "qualifierReason": "Temporal threshold: onset gradual over a year or more.",
-      "claim": "c59-figure59-3-edge-22"
-    },
-    {
-      "id": "E23",
-      "source": "N10",
-      "conditionVerbatim": "Has the onset of cognitive symptoms been gradual over a year or more?",
-      "answer": "YES",
-      "destination": "N11",
-      "qualified": true,
-      "qualifierReason": "Temporal threshold: onset gradual over a year or more.",
-      "claim": "c59-figure59-3-edge-23"
-    },
-    {
-      "id": "E24",
-      "source": "N11",
-      "conditionVerbatim": "Does the patient have tremors, frequent falls, visual hallucinations, prominent personality changes or language difficulties, or another known neurologic disorder (like multiple sclerosos, amyotrophic lateral sclerosis, ataxia, etc)?",
-      "answer": "YES",
-      "destination": "T12",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-24"
-    },
-    {
-      "id": "E25",
-      "source": "N11",
-      "conditionVerbatim": "Does the patient have tremors, frequent falls, visual hallucinations, prominent personality changes or language difficulties, or another known neurologic disorder (like multiple sclerosos, amyotrophic lateral sclerosis, ataxia, etc)?",
-      "answer": "NO",
-      "destination": "T13",
-      "qualified": false,
-      "qualifierReason": null,
-      "claim": "c59-figure59-3-edge-25"
-    }
-  ],
-  "counts": {
-    "decisionNodes": 12,
-    "actionNodes": 13,
-    "edges": 25,
-    "qualifiedEdges": 16,
-    "namedSixNodeQualifiedEdges": 12
-  },
-  "qualifierNodes": {
-    "N3": "Temporal state: experiencing or recovering from delirium or a major psychiatric event.",
-    "N5": "Temporal comparison: symptoms represent a decline from baseline function, together with interference in usual activities.",
-    "N6": "Count threshold: at least one cognitive domain.",
-    "N7": "Count threshold: two or more cognitive domains.",
-    "N8": "Count threshold: at least one cognitive domain, a separate node reached from N7 NO.",
-    "N9a": "Temporal relation: stroke temporally related to worsening of cognitive impairment.",
-    "N9b": "Temporal pattern: gradually progressive symptoms prior to and/or following stroke.",
-    "N10": "Temporal threshold: onset gradual over a year or more."
-  },
-  "sourceTypo": {
-    "node": "N11",
-    "asSupplied": "multiple sclerosos",
-    "displayCorrection": "multiple sclerosis",
-    "authority": "User explicitly instructed spelling correction with visible source-typo note."
-  },
-  "sourceImageSupplied": false,
-  "highlightingAuthority": false,
-  "bodyTextSupplied": true
-}</script>
 
 <script src="js/marked.min.js"></script>
 <script src="js/chapter-content.js"></script>
@@ -1446,13 +987,15 @@ chapterHeader.append(fab);document.body.append(chapterHeader);
 const infoButton=document.createElement('button');infoButton.id='chapterInfoButton';infoButton.type='button';infoButton.textContent='Chapter info';infoButton.hidden=true;$('[data-pane="contents"]').append(infoButton);
 const textAction=document.createElement('button');textAction.type='button';textAction.dataset.selectReaderText='';textAction.textContent='Select text';$('[data-pane="contents"]').prepend(textAction);
 const libraryHeader=document.createElement('div');libraryHeader.className='library-header';libraryHeader.hidden=true;
-const libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
+let libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
 chapterHeader.append(libraryHeader);
 const flashHeader=document.createElement('div');flashHeader.className='flash-header';
 flashHeader.innerHTML='<button type="button" aria-label="Back from Flashcards">‹</button><strong>Flashcards</strong>';
 flashHeader.firstElementChild.onclick=()=>closePanel();chapterHeader.append(flashHeader);
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';
+  const titleTag=page==='chapters'||page==='drugs'?'h1':'strong';
+  if(libraryTitle.localName!==titleTag){const title=document.createElement(titleTag);libraryTitle.replaceWith(title);libraryTitle=title;}
   chapterHeader.dataset.library=page;libraryTitle.textContent=page==='home'?'Home':page==='chapters'?'Chapters':'Drugs';
   libraryHeader.hidden=!page;$('#chapterSearch').hidden=page!=='chapters';
   const mountedSearch=document.querySelector('#readerViewport #drugSearch');
@@ -1808,9 +1351,6 @@ examLinksToggle.onchange=()=>{showExamLinks();try{
   else sessionStorage.removeItem('hazzard-reader-exam-links');
 }catch{}};
 examLinkLabel.append(examLinksToggle,'Show exam links while reading');settingsPage.insertBefore(examLinkLabel,settingsParts.get('backup'));
-const selectionHelp=document.createElement('p');selectionHelp.className='meta';
-selectionHelp.textContent='Hold to highlight. For Copy or Translate, choose Select text in Sections, an explanation or a highlight’s tools.';
-settingsPage.insertBefore(selectionHelp,settingsParts.get('backup'));
 const bookMarkChoice=document.createElement('label'),bookMarkInput=document.createElement('input');
 bookMarkInput.type='checkbox';bookMarkInput.id='showPrintedMarks';bookMarkChoice.className='printed-mark-setting';
 bookMarkChoice.append(bookMarkInput,' Show marks from the printed book');
@@ -1841,9 +1381,9 @@ for(const name of ['diagnostics','whatsNew']){
   });
 }
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
-const displayHeading=document.createElement('h2');displayHeading.textContent='Appearance';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'),examLinkLabel,bookMarkChoice,selectionHelp);settingsPage.prepend(appearanceGroup);settingsPage.append(offlineInfo);
+const displayHeading=document.createElement('h2');displayHeading.textContent='Appearance';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'),examLinkLabel,bookMarkChoice);settingsPage.prepend(appearanceGroup);settingsPage.append(offlineInfo);
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
-const sectionTitle=document.createElement('strong'),settingsVersion=$('#settingsVersion');
+const sectionTitle=document.createElement('h1'),settingsVersion=$('#settingsVersion');
 sectionHeading.append(sectionTitle,settingsVersion);chapterHeader.append(sectionHeading);
 function displayPane(name){
   dismissMarkBar();setReadingBarsHidden(false);
@@ -1875,7 +1415,7 @@ function displayPane(name){
   }if(name==='practice'){HazzardChanged.refresh();refreshMissedCount();refreshReview();HazzardFlashcards.refreshDue();}
   const primary=name!=='contents';panel.dataset.primary=String(primary);
   if(primary){delete chapterHeader.dataset.library;libraryHeader.hidden=true;}
-  panel.setAttribute('aria-modal','false');panel.setAttribute('role',primary?'region':'dialog');
+  panel.removeAttribute('role');
   document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary);sectionTitle.textContent=pane.dataset.title;
   if(!panel.open){
     panel.show();
@@ -2555,9 +2095,10 @@ async function renderNotebook(){
   }
   $('#notebookLoadNotice').hidden=true;
   const problems=[];notebookCache=notebookSignature();syncBookmark();
-  const groups=new Map(),views=new Map();
+  const groups=new Map(),views=new Map(),topicItems=[];
+  const topicsOpen=!!host.querySelector('[data-saved-topics][open]');
   function group(id,title=notebookTitle(id)){
-    if(!groups.has(id))groups.set(id,{id,title,views:[],questions:new Map(),topics:[]});
+    if(!groups.has(id))groups.set(id,{id,title,views:[],questions:new Map()});
     return groups.get(id);
   }
   function view(ch){
@@ -2610,20 +2151,7 @@ async function renderNotebook(){
       for(const m of [...answerMarks.values()].sort((a,b)=>(a.number??Infinity)-(b.number??Infinity)||a.at-b.at)){
         const q=byId.get(m.questionId),[key]=notebookQuestionGroup(q,articles,sources);groups.get(key).questions.get(m.questionId).marks.push(m);
       }
-      // A topic save records a topic ID, not a chapter. Display it once under the
-      // chapter containing most of its active catalog questions; the link still opens the whole topic.
-      const topicChapters=new Map(savedTopics.map(id=>[id,new Map()]));
-      for(const q of catalog){
-        if(q.retired||articles.has(q.id)||!(/^\d+$/.test(q.chapter||'')||q.chapter==='law'))continue;
-        for(const topic of HazzardMCQ.membership(q)){
-          const counts=topicChapters.get(String(topic));
-          if(counts)counts.set(String(q.chapter),(counts.get(String(q.chapter))||0)+1);
-        }
-      }
-      for(const [raw,counts]of topicChapters){
-        const owner=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],undefined,{numeric:true}))[0]?.[0]||'unassigned';
-        group(owner,owner==='unassigned'?'Topics without a chapter':notebookTitle(owner)).topics.push({id:raw,title:topics[raw]||'Topic '+raw});
-      }
+      for(const id of savedTopics)topicItems.push({id,title:topics[id]||'Topic '+id});
     }
   }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
   if(ticket!==notebookRenderTicket)return;
@@ -2637,8 +2165,8 @@ async function renderNotebook(){
       const reading=g.views.reduce((n,v)=>n+v.history.length+v.marks.filter(m=>!notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id))).length,0);
       const answers=[...g.questions.values()].flatMap(q=>q.marks).filter(m=>!notebookRemovedAnswerHighlights.has(m.id)).length;
       const total=[...g.questions.values()].filter(q=>q.saved||q.marks.some(m=>!notebookRemovedAnswerHighlights.has(m.id))).length;
-      counts.textContent=[[reading+answers,'highlight'],[total,'question'],[placeCount,'place'],[g.topics.length,'topic']].filter(([n])=>n).map(([n,s])=>notebookCountText(n,s)).join(' · ')||'No saved items';
-      box.dataset.highlightCount=String(reading+answers);box.dataset.questionCount=String(total);box.dataset.placeCount=String(placeCount);box.dataset.topicCount=String(g.topics.length);
+      counts.textContent=[[reading+answers,'highlight'],[total,'question'],[placeCount,'place']].filter(([n])=>n).map(([n,s])=>notebookCountText(n,s)).join(' · ')||'No saved items';
+      box.dataset.highlightCount=String(reading+answers);box.dataset.questionCount=String(total);box.dataset.placeCount=String(placeCount);
     }
     count();
     for(const v of g.views.sort((a,b)=>Number(a.ch!==g.id)-Number(b.ch!==g.id))){
@@ -2658,14 +2186,23 @@ async function renderNotebook(){
         for(const m of v.history){const el=notebookElement('p','nb-history-quote',m.text);el.dir='auto';sec.append(el);}
       }
     }
-    if(g.questions.size||g.topics.length){
+    if(g.questions.size){
       box.append(notebookElement('h3','nb-section-title','Questions'));const list=notebookElement('ul','rows nb-question-list');box.append(list);
       for(const q of [...g.questions.values()].sort((a,b)=>b.at-a.at||a.id.localeCompare(b.id)))list.append(notebookQuestionBlock(q,g.id));
-      for(const t of g.topics){const row=notebookElement('li','nb-topic'),link=notebookElement('a');row.dataset.notebookTopic=t.id;link.href='?chapter=bank&statsFilter='+encodeURIComponent(t.id);link.append(notebookElement('small','nb-source','Saved topic · all chapters'),notebookElement('span','',t.title));row.append(link);list.append(row);}
+
     }
     box.open=notebookOpenGroups.has(g.id);
   }
-  host.replaceChildren(fragment);$('#notebookEmpty').hidden=!!groups.size||!!problems.length;
+  if(topicItems.length){
+    const box=notebookElement('details','nb-group'),summary=notebookElement('summary','', 'Saved topics ('+topicItems.length+')'),list=notebookElement('ul','rows nb-question-list');
+    box.dataset.savedTopics='';box.open=topicsOpen;box.append(summary,list);
+    for(const topic of topicItems.sort((a,b)=>a.title.localeCompare(b.title))){
+      const row=notebookElement('li','nb-topic'),link=notebookElement('a','',topic.title);row.dataset.notebookTopic=topic.id;
+      link.href='?chapter=bank&statsFilter='+encodeURIComponent(topic.id);link.dir='auto';row.append(link);list.append(row);
+    }
+    fragment.append(box);
+  }
+  host.replaceChildren(fragment);$('#notebookEmpty').hidden=!!groups.size||!!topicItems.length||!!problems.length;
   if(problems.length){const note=$('#notebookLoadNotice');note.textContent=problems.join(' ');note.hidden=false;}
   restoreNotebookRow();viewport();
 }
@@ -3198,10 +2735,9 @@ function showMark(kind,id,mark){
   const opening=editor.hidden;
   activeMark={kind,id,mark};editor.hidden=false;scrollIntentUntil=0;setReadingBarsHidden(false);syncMarkingUI();
   if(opening)alignFirstReadingLine();
-  for(const dot of editor.querySelectorAll('[data-ink]'))dot.setAttribute('aria-pressed',String(dot.dataset.ink===mark.colour));
   const root=kind==='answer'?document.querySelector('.mcq-explanation'):copy;
   const placed=root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')?.dataset.point;
-  $('#pointChip').textContent=mark.number?'Number '+(placed||mark.number):'Number';
+  $('#pointChip').textContent=mark.number?'Remove number '+(placed||mark.number):'Add number';
   $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));$('#pointChip').title=mark.number?'Remove this point number':'Number in reading order';selectInk(mark.colour);
   if(noteField.value!==(mark.note||''))noteField.value=mark.note||'';
 }
@@ -3260,17 +2796,14 @@ function modifyMark(fields){
     if(before)offerMarkUndo(undoBookChange(before,saved),'Colour changed',true);
   }catch(e){flash(e.message,6000);closeMark();}
 }
-function selectInk(value){
-  for(const swatch of $('#inkDots').children)swatch.setAttribute('aria-pressed',String(swatch.dataset.ink===value));
-}
+function selectInk(value){$('#inkStyle').value=value;}
 for(const value of markColours){
-  const swatch=document.createElement('button');
-  swatch.type='button';swatch.dataset.ink=value;swatch.title=colourLabel(value);
-  swatch.setAttribute('aria-label',swatch.title);swatch.style.setProperty('--ink-dot','var(--hl-'+value+')');
-  swatch.onpointerdown=e=>{if(document.activeElement===noteField)e.preventDefault();};
-  swatch.onclick=()=>{colour=value;syncMarkingUI();saveDisplay();modifyMark({colour:value});};
-  $('#inkDots').append(swatch);
+  const text=value==='green'?colourLabel(value):colourLabel(value)+' highlight';
+  $('#inkStyle').add(new Option(text,value));
 }
+$('#inkStyle').onchange=event=>{
+  colour=event.target.value;syncMarkingUI();saveDisplay();modifyMark({colour});
+};
 selectInk(colour);$('#penNumbers').setAttribute('aria-checked',String(numbering));
 $('#markNoteToggle').onclick=()=>{noteField.hidden=!noteField.hidden;if(!noteField.hidden)noteField.focus();};
 $('#pointChip').onclick=()=>{if(activeMark)modifyMark({number:activeMark.mark.number?null:1});};
@@ -3459,19 +2992,35 @@ function measureTables(){tableWidths.disconnect();for(const node of copy.querySe
 // ---------- reading place: saved automatically, plus explicit saved places ----------
 
 let readingPeak={ratio:0};
+function manualRead(chapter){return !!readJSON(READING_KEY,{chapters:{}}).chapters?.[chapter]?.read;}
+function paintReadingToggle(button,chapter,study){
+  const read=manualRead(chapter),state=read?'Read':'Unread',action=read?'Mark as unread':'Mark as read';
+  button.textContent=study?'Study · '+state:state;
+  button.title=action;button.setAttribute('aria-label',state+'. '+action);button.setAttribute('aria-pressed',String(read));
+}
+function refreshReadState(chapter){
+  for(const button of document.querySelectorAll('[data-read-toggle]')){
+    if(button.dataset.readToggle===chapter)paintReadingToggle(button,chapter,button.dataset.studyToggle==='true');
+  }
+  refreshLibraryMarks();refreshResume();syncBookmark();
+}
 function readingToggle(chapter,study=false){
   const button=document.createElement('button');button.type='button';button.className='reading-toggle';button.dataset.readToggle=chapter;
-  function paint(){const read=!!readJSON(READING_KEY,{chapters:{}}).chapters?.[chapter]?.read;
-    button.textContent=study?(read?'Mark Study as unread':'Mark Study as read'):(read?'Mark as unread':'Mark as read');
-    button.setAttribute('aria-pressed',String(read));
-  }
-  paint();
+  button.dataset.studyToggle=String(study);paintReadingToggle(button,chapter,study);
   button.onclick=()=>{
     const data=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
     const old=data.chapters[chapter]||{ratio:0,read:false};
     const next={...old,read:!old.read,readAt:Math.max(Date.now(),(old.readAt||0)+1)};
     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){flash('Reading status could not be saved.',4000);return;}
-    paint();refreshLibraryMarks();refreshResume();
+    refreshReadState(chapter);
+    offerMarkUndo(()=>{
+      const latest=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
+      const record=latest.chapters[chapter];
+      if(record?.readAt!==next.readAt||record.read!==next.read)throw Error('Reading status changed since this action.');
+      const previous={...record,read:old.read,readAt:Math.max(Date.now(),next.readAt+1)};
+      if(!writeJSON(READING_KEY,{...latest,chapters:{...latest.chapters,[chapter]:previous}}))throw Error('Reading status could not be saved.');
+      refreshReadState(chapter);
+    },next.read?'Marked as read':'Marked as unread');
   };
   return button;
 }
@@ -3486,7 +3035,6 @@ function rememberFurthest(place){
 const drillTotals=Object.fromEntries(manifestChapters.filter(chapter=>chapter.drillCount).map(chapter=>[chapter.number,chapter.drillCount]));
 async function refreshLibraryMarks(){
   if(currentView!=='library')return;
-  const data=readJSON(READING_KEY,{chapters:{}});data.chapters=data.chapters||{};
   if(currentView!=='library')return;
   const rows=$$('#chapterRows [data-chapter-row]');
   for(const row of rows){
@@ -3495,14 +3043,11 @@ async function refreshLibraryMarks(){
       const status=document.createElement('small');status.className='library-status';
       const exams=document.createElement('span');exams.className='library-exams';row.querySelector('.chapter-actions').append(exams);row.append(status);
     }
-    const progress=data.chapters[row.dataset.readingChapter];
     const actions=row.querySelector('.chapter-actions'),oldToggle=actions.querySelector('[data-read-toggle]');
     const toggle=readingToggle(row.dataset.readingChapter);
     if(oldToggle){if(oldToggle.getAttribute('aria-pressed')!==toggle.getAttribute('aria-pressed'))oldToggle.replaceWith(toggle);}
     else actions.append(toggle);
-    const percent=Math.min(99,Math.floor((progress?.ratio||0)*100));
-    row.dataset.readStatus=progress?.read?'Read ✓':percent?percent+'% through':'';
-    row.querySelector('.library-status').textContent=row.dataset.readStatus;
+
   }
   try{
     const {stats,evidence,law}=await HazzardStudyHome.libraryStats();
@@ -3512,8 +3057,8 @@ async function refreshLibraryMarks(){
       const measured=model.measure([...ids].map(id=>byId.get(id)).filter(Boolean));
       const clean=measured.answered&&model.ready?Math.round(100*measured.clean/measured.answered)+'%':'—';
       const status=row.querySelector('.library-status');
-      status.title=model.ready&&measured.answered?measured.answered+' of '+measured.total+' answered, '+clean+' right on the first try, '+(measured.answered-measured.clean)+' missed':row.dataset.readStatus;
-      status.textContent=[row.dataset.readStatus,model.ready&&measured.answered?measured.answered+'/'+measured.total+' tried · '+clean+' right first try · '+(measured.answered-measured.clean)+' missed':''].filter(Boolean).join(' · ');
+      status.title=model.ready&&measured.answered?measured.answered+' of '+measured.total+' answered, '+clean+' right on the first try, '+(measured.answered-measured.clean)+' missed':'';
+      status.textContent=model.ready&&measured.answered?measured.answered+'/'+measured.total+' tried · '+clean+' right first try · '+(measured.answered-measured.clean)+' missed':'';
       const exams=row.querySelector('.library-exams');
       const entries=[...ids].filter(id=>evidence.questions[id]).map(id=>[id,evidence.questions[id]]);
       const signature=entries.map(([id])=>id).join(',');
@@ -3528,18 +3073,10 @@ async function refreshLibraryMarks(){
       }
       exams.hidden=!entries.length;
     }
-  }catch{for(const row of rows)row.querySelector('.library-status').textContent=[row.dataset.readStatus,'Question history unavailable'].filter(Boolean).join(' · ');}
+  }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
 }
 
 function anchorUnit(){const r=readerScroll.getBoundingClientRect(),c=copy.getBoundingClientRect(),x=Math.max(c.left+24,r.left+24);for(let y=r.top+16;y<r.top+Math.min(260,r.height);y+=14){const el=document.elementFromPoint(x,y)?.closest?.('[data-unit]');if(el&&copy.contains(el))return unitMap.get(el.dataset.unit)}return null}
-function shortReadingQuote(text){
-  const legacyCut=text.length===100&&!/[.!?…״”)]$/.test(text);
-  if(text.length<=110&&!legacyCut)return text;
-  const lead=text.slice(0,110).trimEnd();
-  const partial=legacyCut||text.length>110&&!/\s/.test(text[110]);
-  const end=partial?lead.search(/\s+\S*$/):-1;
-  return (end>0?lead.slice(0,end):lead).replace(/…+$/,'')+'…';
-}
 function currentPlace(){const u=anchorUnit(),span=Math.max(1,readerScroll.scrollHeight-readerScroll.clientHeight);return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now()}}
 function showResumeNotice(){
   if(history.state?.readerResumeNotice===cid)return;
@@ -3704,7 +3241,7 @@ function syncBookmark(){
   if(owner){
     const label=$('#notebookCurrentPlaceLabel'),base=notebookBaseChapter(p.chapter);
     label.href='?chapter='+encodeURIComponent(p.chapter)+'&resume=1';
-    label.textContent=notebookTitle(base)+' · '+(base===p.chapter?'Read':'Study');label.dir='auto';
+    label.textContent=notebookTitle(base)+(base===p.chapter?'':' · Study')+' · '+(manualRead(p.chapter)?'Read':'Unread');label.dir='auto';
     label.onclick=event=>{event.preventDefault();openChapter(p.chapter,{resume:'1'});};
   }
 }
@@ -3723,13 +3260,17 @@ addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
 async function refreshReview(){
-  let text;
-  try{const n=HazzardReview.catalogDue(await HazzardStudyHome.catalog()).length;text='Review due questions · '+n+' due';}
+  let text,n;
+  try{n=HazzardReview.catalogDue(await HazzardStudyHome.catalog()).length;text='Review due questions · '+n+' due';}
   catch{text='Review due questions · unavailable';}
+  const tab=$('#appTabs [data-tab="practice"]'),badge=tab.querySelector('.review-due-count')||document.createElement('small');
+  if(!badge.isConnected){badge.className='review-due-count';badge.setAttribute('aria-hidden','true');tab.append(badge);}
+  badge.hidden=!n;badge.textContent=n?String(n):'';
+  tab.setAttribute('aria-label',n==null?'Practice — review queue unavailable':'Practice — '+n+(n===1?' question due for review':' questions due for review'));
   for(const el of $$('[data-review-link]')){const count=el.querySelector('[data-practice-due]');if(count){count.textContent=text.endsWith(' · 0 due')?'Nothing due today':text.split(' · ').at(-1);el.classList.toggle('nothing-due',text.endsWith(' · 0 due'));}else el.textContent=text;}
 }
-addEventListener('hazzard-review-change',refreshReview);addEventListener('hazzard-bad-change',refreshReview);
-addEventListener('storage',event=>{if(event.key===HazzardReview.KEY)refreshReview();});
+addEventListener('hazzard-reader-ready',refreshReview);addEventListener('focus',refreshReview);addEventListener('hazzard-practice-settings-change',refreshReview);addEventListener('hazzard-review-change',refreshReview);addEventListener('hazzard-bad-change',refreshReview);
+addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
   if($('#desk').hidden)return;
@@ -3742,12 +3283,9 @@ function refreshResume(){
   const base=target?.replace(/s$/,''),isStudy=target!==base;
   const book=manifestChapters.find(c=>String(c.number)===base);
   $('.resume-card h2').textContent=book?.title||entry?.title||(target?chapterLabel(target):'Choose a chapter');
-  const finished=!!saved&&!!readJSON(READING_KEY,{chapters:{}}).chapters?.[saved.chapter]?.read;
-  const context=finished?'Finished':saved?'Continue reading':start?.reread?'Read again':'Start reading';
+  const finished=!!saved&&manualRead(saved.chapter);
+  const context=finished?'Read':saved?'Continue reading':start?.reread?'Read again':'Start reading';
   $('.resume-card .eyebrow').textContent=base&&base!=='law'?context+' · Chapter '+base+(finished&&isStudy?' · Study':''):context;
-  $('.resume-card .meta').textContent=finished?'':saved?.snippet?'“'+shortReadingQuote(saved.snippet)+'”':saved?.ratio>0.005?'About '+Math.round(saved.ratio*100)+'% through this chapter.':'';
-  $('.resume-card .meta').hidden=!$('.resume-card .meta').textContent;
-  $('.resume-card .meta').dir=snippetDirection(saved?.snippet||'');
   $('#resume').href=target?'?chapter='+encodeURIComponent(target)+(finished?'&chapterTop=1':saved&&/^(?:\d+s|laws)$/.test(target)?'&resume=1':''):'#chapters';
   $('#resume').textContent=target?(finished?(isStudy?'Review study notes':'Read again'):(saved?'Resume ':'Open ')+(isStudy?'Study':'Read')):'Browse chapters';
   const alternate=base&&(isStudy?base:base+'s'),other=$('#resumeAlternate');
@@ -4047,7 +3585,9 @@ async function mergeCloudNotebook(backup,active){
     if(result.changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
     resyncHighlights();
     HazzardMCQ.refreshSettings();mcq?.sync();refreshSavedPlaces();refreshResume();refreshLibraryMarks();refreshMissedCount();
-    const display=readJSON('stage-a-display-v4',null);if(display){size=display.size;colour=display.colour;document.documentElement.dataset.theme=display.theme;applyDisplay()}
+    if(result.changes.some(change=>change.key==='stage-a-display-v4')){
+      readDisplay();applyDisplay();flash('Appearance synced · '+size+' text',3200);
+    }
     renderNotebook();
     const savedPaper=HazzardMCQ.readPaper();$('#mockResume').hidden=!savedPaper?.paper;
     if(savedPaper?.paper)$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)';
@@ -4080,6 +3620,11 @@ async function restoreCloudNotebook(backup){
   if(HazzardStorage.status.error)throw Error(HazzardStorage.status.error);
   // Read again after the safety copy. Keep newer local records and keys absent from older files.
   const {previous,invalid}=restoreNotebookState(),blocked=new Set(HazzardStorage.blockedKeys());
+  const appearance='stage-a-display-v4';
+  if(!invalid.includes(appearance)&&!blocked.has(appearance)){
+    if(Object.hasOwn(previous,appearance))incoming[appearance]=previous[appearance];
+    else delete incoming[appearance];
+  }
   for(const [key,raw] of Object.entries(previous)){
     if(!Object.hasOwn(incoming,key)){incoming[key]=raw;continue;}
     if(invalid.includes(key)||blocked.has(key))continue;
@@ -4123,7 +3668,7 @@ async function restoreCloudNotebook(backup){
   dispatchEvent(new Event('hazzard-answer-highlights-change'));
   dispatchEvent(new Event('hazzard-flashcards-change'));
   resyncHighlights();HazzardMCQ.refreshSettings();mcq?.sync();refreshSavedPlaces();refreshResume();refreshLibraryMarks();refreshMissedCount();
-  const display=readJSON('stage-a-display-v4',null);if(display){size=display.size;colour=display.colour;document.documentElement.dataset.theme=display.theme;applyDisplay()}
+  readDisplay();applyDisplay();
   renderNotebook();
   await HazzardStorage.flush();
   const savedPaper=HazzardMCQ.readPaper();$('#mockResume').hidden=!savedPaper?.paper;
@@ -4169,6 +3714,8 @@ $('#notebookBackupFile').onchange=async event=>{
         if(!isNotebookKey(key))throw new Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
         let incoming;try{if(typeof raw!=='string')throw new Error();incoming=notebookValue(key,raw)}catch{throw new Error('This backup contains unreadable notebook data. Nothing was restored.')}
         validateNotebookValue(key,incoming);
+        // A file restores study data. Keep this device's appearance, including its implicit defaults.
+        if(key==='stage-a-display-v4'&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
         const merged=mergeNotebookValue(key,current,incoming);
@@ -4208,7 +3755,7 @@ $('#notebookBackupFile').onchange=async event=>{
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
     if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
     if(changes.some(change=>change.key===HazzardFlashcards.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
-    const display=readJSON('stage-a-display-v4',null);if(display){size=display.size;colour=display.colour;document.documentElement.dataset.theme=display.theme;applyDisplay()}
+    readDisplay();applyDisplay();
     HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();renderNotebook();refreshLibraryMarks();refreshMissedCount();
     const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
     if(changes.length)schedulePointMigration();
@@ -4665,12 +4212,18 @@ async function loadArticle(id,force=false){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
   const cached=force?null:articleCache.get(id);
   const reusable=cached&&cached.saved===raw;
-  const next=reusable?cached.copy:await chapterArticle(id);
-  let reading=/^(?:\d+s?|laws?)$/.test(id)&&!next.dataset.notLoaded,metadata=null;
-  if(!reusable&&reading)try{metadata=await Promise.all([
-    chapterMarkUnits(id),next.querySelector('[data-claim]')?readingJSON('data/verification-registry.json').catch(()=>emptyProvenance):emptyProvenance,
-    (/^\d+s?$/.test(id) ? HazzardEvidence.forChapter(id).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>null)
-  ]);}catch{
+  const readingRoute=/^(?:\d+s?|laws?)$/.test(id);
+  const [next,metadata]=await Promise.all([
+    reusable?cached.copy:chapterArticle(id),
+    !reusable&&readingRoute?Promise.all([
+      chapterMarkUnits(id),emptyProvenance,
+      (/^\d+s?$/.test(id) ? HazzardEvidence.forChapter(id).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>null)
+    ]).catch(()=>null):null
+  ]);
+  let reading=readingRoute&&!next.dataset.notLoaded;
+  if(reading&&metadata&&next.querySelector('[data-claim]'))
+    metadata[1]=await readingJSON('data/verification-registry.json').catch(()=>emptyProvenance);
+  if(reading&&!reusable&&!metadata){
     const title=next.querySelector('h1'),message=document.createElement('p'),retry=document.createElement('button');
     message.textContent='This chapter’s highlight data could not be loaded. Reconnect and try again.';
     retry.type='button';retry.textContent='Retry chapter';retry.onclick=()=>router.go(location.href,{force:true});

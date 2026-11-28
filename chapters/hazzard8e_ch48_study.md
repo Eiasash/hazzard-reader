@@ -89,7 +89,7 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 
 ## Exam questions
 
-Three past-exam questions link to this topic through the Israeli procedure, and June 2026 Q28 also cites Chapter 15, page 213.
+<cite class="study-locator">Three past-exam questions link to this topic through the Israeli procedure, and June 2026 Q28 also cites Chapter 15, page 213.</cite>
 
 - [June 2022 Q60](?chapter=bank&q=mcq-e3c3ec0e57070e39c010d2fe)
 - [June 2023 Q82](?chapter=bank&q=mcq-e8ba38432f0a33923c977eb3)

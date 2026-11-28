@@ -2,7 +2,6 @@ window.HazzardHomeSummary ||= 'data/home-question-summary.json';
 /* Home measures the same official questions and first-try results as Statistics. */
 window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
-  const minimumChapterAnswers = 5;
   let generation = 0, dayTimer;
 
   function meter(id, count, total) {
@@ -53,50 +52,6 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  function recommend(chapters, evidence, records) {
-    const studyIds = new Set(chapters.filter(c => c.kind === 'study').map(c => String(c.number)));
-    const book = chapters.filter(c => (c.kind === 'chapter' || c.studyOnly) && /^(?:\d+s?|laws?)$/.test(c.number));
-    const rows = book.map(c => {
-      const id = String(c.number).replace(/s$/, '');
-      const lawIds=id==='law'?records.lawIds:null;
-      const yieldCount = lawIds?.length ?? HazzardEvidence.counts(evidence, id).reduce((sum, [, n]) => sum + n, 0);
-      const ids = new Set((lawIds||HazzardEvidence.studyIds(evidence, id)).map(HazzardMCQ.currentId));
-      const list = [...ids].map(q => records.byId.get(q)).filter(Boolean);
-      return {id, title:c.title.replace(/ — Study$/, ''), yieldCount,
-        available:[...ids].some(q => records.available.has(q)), ...records.model.measure(list)};
-    });
-    if (!rows.length) return false;
-    const yields = rows.map(r => r.yieldCount).sort((a, b) => a - b);
-    const middle = Math.floor(yields.length / 2);
-    const median = (yields[middle] + yields[Math.floor((yields.length - 1) / 2)]) / 2;
-    const high = rows.filter(r => r.yieldCount > 0 && r.yieldCount >= median && r.available);
-    if (!high.length) return false;
-    const byYield = (a, b) => b.yieldCount - a.yieldCount || Number(a.id) - Number(b.id);
-    const tested = high.filter(r => r.answered >= minimumChapterAnswers).sort((a, b) =>
-      a.rate - b.rate || b.answered - a.answered || byYield(a, b));
-    const chosen = tested[0] || high.sort(byYield)[0];
-    const name = chosen.id==='law'?chosen.title:'Ch. ' + chosen.id + ' · ' + chosen.title;
-    const examCount = chosen.yieldCount + ' past exam question' + (chosen.yieldCount === 1 ? '' : 's');
-    const detail = element('homeWeakDetail');
-    element('homeWeakHeading').textContent=tested.length?'Chapter to revisit':'Suggested chapter';
-    element('homeWeakName').textContent=name;
-    if (tested.length) {
-      detail.textContent = chosen.clean + ' of ' + chosen.answered + ' answered correctly on the first try (' +
-        Math.round(100 * chosen.rate) + '%) · ' + examCount;
-    } else {
-      detail.textContent=examCount;
-    }
-    const target = studyIds.has(chosen.id + 's') ? chosen.id + 's' : chosen.id;
-    const practice = element('homeWeakPractice'), study = element('homeWeakStudy');
-    practice.href = '?chapter=' + target + '&view=questions&source=past';
-    practice.setAttribute('aria-label', practice.textContent+' for ' + name);
-    study.href = '?chapter=' + target;
-    study.textContent = target.endsWith('s') ? 'Study notes' : 'Read chapter';
-    study.setAttribute('aria-label', study.textContent + ' for ' + name);
-    element('homeWeakActions').hidden = false;
-    return true;
-  }
-
   function watchDay(today, chapters, keys) {
     clearTimeout(dayTimer);
     // Jerusalem changes day on a UTC hour boundary, including across DST.
@@ -144,15 +99,14 @@ window.HazzardStudyHome = (() => {
     const ticket = ++generation;
     readingCoverage(chapters, keys);
     HazzardFlashcards.refreshDue();
-    const [catalog, changes, evidence, aliases, metadata] = await Promise.allSettled([
+    const [catalog, changes, aliases] = await Promise.allSettled([
       window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
-      window.HazzardHomeSummary?summary().then(x=>x.evidence):HazzardEvidence.load(), HazzardMCQ.loadAliases(),
-      window.HazzardHomeSummary?summary().then(x=>[null,null,null,{israeliLawEthics:{ids:x.law}}]):HazzardMCQ.preload()
+      HazzardMCQ.loadAliases()
     ]);
     if (ticket !== generation || element('desk').hidden) return;
     const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
-    let official,due, recommended = false, answered = null, total = 0;
+    let official,due, answered = null, total = 0;
     if (hasCatalog && stores.review.ok && stores.bad.ok && stores.settings.ok) {
       try { due = HazzardReview.catalogDue(catalog.value, now).length;official=HazzardReview.officialDue(catalog.value).length; } catch { /* Legacy answers may be unreadable. */ }
     }
@@ -160,27 +114,19 @@ window.HazzardStudyHome = (() => {
     shortcut.hidden=!(official>0);
     element('officialCount').textContent=official==null?'Queue unavailable':official?' '+official+' due':'None due today';
     if(official>0)shortcut.href='?chapter=bank&review=1&queue=official';else shortcut.removeAttribute('href');
+    element('homeReview').hidden=due===0;
     element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
       due + (due === 1 ? ' question due' : ' questions due');
     element('homeTrackCoverage').textContent='';
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
-      const coverage=HazzardStats.officialCoverage(model),available=coverage.available;
-      const byId=new Map(coverage.current.map(q=>[q.id,q]));
+      const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
       element('homeTrackCoverage').textContent='Subspecialty: '+coverage.subspecialty.answered+' / '+coverage.subspecialty.total+' · Basic exam, questions 101–150 · '+coverage.basic.answered+' / '+coverage.basic.total;
-      if (model.ready && stores.log.ok && evidence.status === 'fulfilled' && metadata.status === 'fulfilled') {
-        const lawIds=metadata.value[3].israeliLawEthics.ids.filter(id=>byId.has(id));
-        recommended = recommend(chapters, evidence.value, {model, byId, lawIds, available:new Set(available.map(q => q.id))});
-      }
+
     }
     meter('homeAnswered', answered, total);
-    if (!recommended) {
-      element('homeWeakName').textContent = 'Chapter recommendation unavailable.';
-      element('homeWeakDetail').textContent = '';
-      element('homeWeakActions').hidden = true;
-    }
-    element('homeRetry').hidden = recommended && due != null && answered != null && !element('homeRead').hidden;
+    element('homeRetry').hidden = due != null && answered != null && !element('homeRead').hidden;
     watchDay(today, chapters, keys);
   }
 
