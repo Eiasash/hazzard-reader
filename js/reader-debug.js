@@ -98,13 +98,13 @@
     const storage = [];
     let storageAvailable = true;
     try {
-      const extra = new Set([KEY,'hazzard-whats-new-seen-v1','hazzard-cloud-session-v1','hazzard-cloud-state-v1']);
+      const extra = new Set([KEY,'hazzard-whats-new-seen-v1']);
       for (const key of Object.keys(localStorage).sort()) {
         if (!extra.has(key) && !window.HazzardStorage?.owns(key)) continue;
         storage.push({key:scrub(key), bytes:encoder.encode(localStorage.getItem(key) || '').length});
       }
     } catch { storageAvailable = false; }
-    return {schema:1, capturedAt:new Date().toISOString(), pageVersion:version(), serviceWorker:{supported:'serviceWorker' in navigator, controlling:workerInfo(navigator.serviceWorker?.controller), waiting:workerInfo(registration?.waiting), installing:workerInfo(registration?.installing)}, online:navigator.onLine, userAgent:scrub(navigator.userAgent), viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}, route:route(), cloudSignedIn:window.HazzardCloud?.signedIn === true, storageAvailable, storageByteConvention:'UTF-8 value bytes; names and sizes only', storage, log:entries.map(e => ({...e})), limits:{memoryEntries:100,persistedEntries:50,messageCharacters:1000,serializedLogBytes:MAX_BYTES}, note:'Local page warnings/errors only. Service-worker-internal errors and some browser warnings are not captured.'};
+    return {schema:1, capturedAt:new Date().toISOString(), pageVersion:version(), serviceWorker:{supported:'serviceWorker' in navigator, controlling:workerInfo(navigator.serviceWorker?.controller), waiting:workerInfo(registration?.waiting), installing:workerInfo(registration?.installing)}, online:navigator.onLine, userAgent:scrub(navigator.userAgent), viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}, route:route(), storageAvailable, storageByteConvention:'UTF-8 value bytes; names and sizes only', storage, log:entries.map(e => ({...e})), limits:{memoryEntries:100,persistedEntries:50,messageCharacters:1000,serializedLogBytes:MAX_BYTES}, note:'Local page warnings/errors only. Service-worker-internal errors and some browser warnings are not captured.'};
   }
   function render() {
     if (!section?.open) return;
@@ -171,7 +171,6 @@
 
   }
   addEventListener('online', scheduleRender); addEventListener('offline', scheduleRender); addEventListener('resize', scheduleRender);
-  addEventListener('hazzard-cloud-status', scheduleRender);
   addEventListener('pageshow', () => { if (section?.open) { render(); refreshWorkers(); } });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true}); else start();
 })();
