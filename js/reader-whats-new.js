@@ -8,9 +8,17 @@
   try { seen = localStorage.getItem(KEY) || ''; } catch {}
   const version = () => window.HazzardRelease?.version || '';
   function dot() {
+    try { seen = localStorage.getItem(KEY) || ''; } catch {}
     button.textContent = 'What’s new';
-    document.querySelector('#settingsGear')?.classList.toggle('has-new-release', !!version() && seen !== version());
+    const unread = !!version() && seen !== version();
+    const gear = document.querySelector('#settingsGear');
+    if (gear) {
+      gear.classList.toggle('has-new-release', unread);
+      gear.setAttribute('aria-label', unread ? 'Settings (new update notes)' : 'Settings');
+      gear.title = unread ? 'Settings (new update notes)' : 'Settings';
+    }
   }
+  window.HazzardWhatsNewRefresh = dot;
   function markVisible() {
     requestAnimationFrame(() => {
       if (!pane.hidden && document.getElementById('panel').open && list.getClientRects().length && renderedVersion === version()) {
@@ -33,7 +41,7 @@
       const fragment = document.createDocumentFragment();
       for (const release of data.releases) {
         if (typeof release.version !== 'string' || typeof release.date !== 'string' || !Array.isArray(release.changes) || !release.changes.every(c => typeof c === 'string')) throw Error('Release notes unavailable');
-        const section = document.createElement('section'), heading = document.createElement('h3'), ul = document.createElement('ul');
+        const section = document.createElement('section'), heading = document.createElement('h2'), ul = document.createElement('ul');
         section.className = 'release-entry';
         heading.textContent = release.version + (release.date ? ' · ' + release.date.split('-').reverse().join('.') : '');
         section.append(heading, ul);

@@ -36,7 +36,8 @@ window.HazzardChanged = (() => {
   }
   async function refresh() {
     const host = document.getElementById('changedQuestions');
-    if (!host || (document.getElementById('desk')?.hidden !== false && document.querySelector('[data-pane="practice"]')?.hidden !== false)) return;
+    const settingsVisible = !document.querySelector('[data-pane="tools"]')?.hidden || !document.querySelector('[data-pane="backup"]')?.hidden || !!document.getElementById('appearanceStatus')?.open;
+    if (!host || (document.getElementById('desk')?.hidden !== false && document.querySelector('[data-pane="practice"]')?.hidden !== false && !settingsVisible)) return;
     try {
       const entries = await load();
       await HazzardMCQ.loadAliases();
@@ -86,7 +87,8 @@ window.HazzardChanged = (() => {
       details.addEventListener('toggle',populateList);
       if(details.open)populateList();
       details.append(list);
-      if(!questions.length){host.replaceChildren();return;}
+      if(!questions.length){host.replaceChildren();host.hidden=true;return;}
+      host.hidden=false;
       const row = document.createElement('a');
       row.className = 'sim-entry changed-run';
       const title = document.createElement('strong'), count = document.createElement('small');
@@ -105,9 +107,15 @@ window.HazzardChanged = (() => {
   }
   const pane = document.querySelector('[data-pane="practice"]');
   if (pane) {
-    const host = document.createElement('li'); host.id = 'changedQuestions';
+    const host = document.createElement('li'); host.id = 'changedQuestions'; host.hidden = true;
     pane.querySelector('.practice-routes').append(host);
     new MutationObserver(() => { if (!pane.hidden) refresh(); }).observe(pane, {attributes:true,attributeFilter:['hidden']});
+  }
+  const appearanceStatus = document.getElementById('appearanceStatus');
+  if (appearanceStatus) appearanceStatus.addEventListener('toggle', () => { if (appearanceStatus.open) refresh(); });
+  for (const selector of ['[data-pane="tools"]', '[data-pane="backup"]']) {
+    const target = document.querySelector(selector);
+    if (target) new MutationObserver(() => { if (!target.hidden) refresh(); }).observe(target, {attributes:true,attributeFilter:['hidden']});
   }
   // Keep the existing due updater; format its number as a Practice row.
   const reviewLink=pane?.querySelector('[data-review-link]');

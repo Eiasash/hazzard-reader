@@ -1,12 +1,13 @@
 /* The outline follows the rendered edition, including the Study disclosures. */
 window.HazzardSections = (() => {
   const headings = 'h1,h2,h3,h4,h5,h6';
-  const cardTitles = '.law-cards > summary,.law-card > summary';
+  const cardTitles = '.law-cards > summary,.law-card > summary,#memory-aids > summary';
   let targets, land,refreshHeading=()=>{};
 
   function jump(id) {
     const heading = targets?.get(id);
     if (!heading) return false;
+    if (heading.tagName === 'SUMMARY' && heading.parentElement?.tagName === 'DETAILS') heading.parentElement.open = true;
     land(heading);
     if (!heading.matches('summary,[tabindex]')) {
       heading.tabIndex = -1;
@@ -17,13 +18,12 @@ window.HazzardSections = (() => {
   }
 
   function sectionNodes(copy) {
-    // Memory aids, provenance and grade controls have their own navigation.
-    // The source cards are part of the Israeli law Study chapter itself.
+    // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node =>
-      !node.closest('[data-reader-metadata]') || node.closest('.law-cards'));
+      !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids'));
   }
 
-  function makeList(rows, existing = new Map()) {
+  function makeList(rows, existing = new Map(), copyLang = '') {
     const list = document.createDocumentFragment();
     const chapterTitle=rows.find(row=>row.heading.tagName==='H1');
     for (const row of rows) {
@@ -35,8 +35,10 @@ window.HazzardSections = (() => {
       count.className = 'section-exam-count';
       count.textContent = '…';
       count.setAttribute('aria-label', 'Loading official exam count');
+      const isHe = copyLang === 'he' || /[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
-      button.dir = 'ltr';
+      button.dir = isHe ? 'rtl' : 'auto';
+      item.dir = isHe ? 'rtl' : 'auto';
       button.dataset.jump = row.heading.id;
       button.className = 'reader-section-link';
       button.replaceChildren(name, count);
@@ -163,7 +165,7 @@ window.HazzardSections = (() => {
     }
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
-    picker.append(makeList(rows, existing));
+    picker.append(makeList(rows, existing, copy.lang));
     list.before(picker);
     const trigger = document.getElementById('chapterHeaderTitle');
     trigger.dataset.sections = 'Sections';
@@ -211,7 +213,7 @@ window.HazzardSections = (() => {
       label.id = 'readerSectionOutlineTitle';
       label.textContent = 'Sections';
       outline.setAttribute('aria-labelledby', label.id);
-      links.append(makeList(rows));
+      links.append(makeList(rows, new Map(), copy.lang));
       outline.append(label, links);
       document.querySelector('main').append(outline);
       const desktop = matchMedia('(min-width: 1200px)');

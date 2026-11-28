@@ -106,16 +106,21 @@ window.HazzardStudyHome = (() => {
     if (ticket !== generation || element('desk').hidden) return;
     const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
-    let official,due, answered = null, total = 0;
+    let official,due, cap=30, answered = null, total = 0;
     if (hasCatalog && stores.review.ok && stores.bad.ok && stores.settings.ok) {
-      try { due = HazzardReview.catalogDue(catalog.value, now).length;official=HazzardReview.officialDue(catalog.value).length; } catch { /* Legacy answers may be unreadable. */ }
+      try {
+        cap = Math.max(10, HazzardReview.read().settings?.size || 30);
+        due = HazzardReview.catalogDue(catalog.value, now).length;
+        official = HazzardReview.officialDue(catalog.value).length;
+      } catch { /* Legacy answers may be unreadable. */ }
     }
     const shortcut=element('officialDue');
     shortcut.hidden=!(official>0);
-    element('officialCount').textContent=official==null?'Queue unavailable':official?' '+official+' due':'None due today';
+    element('officialCount').textContent=official==null?'Queue unavailable':official>cap?' '+cap+' today ('+official+' due)':official?' '+official+' due':'None due today';
     if(official>0)shortcut.href='?chapter=bank&review=1&queue=official';else shortcut.removeAttribute('href');
     element('homeReview').hidden=due===0;
     element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
+      due > cap ? cap + ' today (' + due + ' due)' :
       due + (due === 1 ? ' question due' : ' questions due');
     element('homeTrackCoverage').textContent='';
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
@@ -123,7 +128,6 @@ window.HazzardStudyHome = (() => {
       const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
       element('homeTrackCoverage').textContent='Subspecialty: '+coverage.subspecialty.answered+' / '+coverage.subspecialty.total+' · Basic exam, questions 101–150 · '+coverage.basic.answered+' / '+coverage.basic.total;
-
     }
     meter('homeAnswered', answered, total);
     element('homeRetry').hidden = due != null && answered != null && !element('homeRead').hidden;

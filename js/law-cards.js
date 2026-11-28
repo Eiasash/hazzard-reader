@@ -89,21 +89,52 @@ window.HazzardLawCards = (() => {
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
   }
   function sourceURL(id){return '?chapter=laws&lawCard='+encodeURIComponent(id)+'#law-card-'+encodeURIComponent(id);}
+  const CLEAN_SOURCE_MAP={
+    'gov-site-items/A_dying-patient-law_nevo-consolidated.htm':'חוק החולה הנוטה למות, תשס״ו-2005 (נוסח משולב, נבו)',
+    'A_dying-patient-law_nevo-consolidated.htm':'חוק החולה הנוטה למות, תשס״ו-2005 (נוסח משולב, נבו)',
+    'files_circulars_mr_mr20_2009.pdf':'חוזר מנהל הרפואה 20/2009',
+    'files_circulars_mk_MK08_2018.pdf':'חוזר המנהל הכללי 08/2018',
+    'israel-law-new/ng-0-2-1.pdf':'נוהל משרד הבריאות 0.2.1',
+    'ng-0-2-1.pdf':'נוהל משרד הבריאות 0.2.1',
+    'jamaneurology_dubois_2024_sc_240001_1733257847.6341.pdf':'Dubois et al., JAMA Neurology (2024)'
+  };
+  function cleanSourceTitle(text){
+    let out=window.HazzardMCQ?.sourceTitle?HazzardMCQ.sourceTitle(text):String(text||'');
+    for(const [raw,clean] of Object.entries(CLEAN_SOURCE_MAP))out=out.split(raw).join(clean);
+    out=out.replace(/^(?:gov-site-items|israel-law-new|moh-circulars|articles|pdfs)\//i,'');
+    return out;
+  }
+  const primaryDir=text=>/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(String(text||''))?'rtl':'auto';
   function sourcesFor(card,layout){
     const details=document.createElement('details');details.className='law-sources';details.dataset.readerMetadata='source';
     const label=document.createElement('summary');label.textContent='Sources';details.append(label);
     for(const item of card.sources||[]){
-      const line=document.createElement('p'),name=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
-      if(name.tagName==='A')name.href=item.url;cardText(name,item.document,layout);
-      if(item.locator){name.append(' — ');cardText(name,item.locator,layout);}line.append(name);details.append(line);
+      const docTitle=cleanSourceTitle(item.document),locText=item.locator?cleanSourceTitle(item.locator):'';
+      const line=document.createElement('p');line.dir=primaryDir(docTitle);
+      const wrap=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
+      if(wrap.tagName==='A')wrap.href=item.url;
+      const docBdi=document.createElement('bdi');docBdi.dir=primaryDir(docTitle);
+      cardText(docBdi,docTitle,layout);isolateLocators(docBdi);
+      wrap.append(docBdi);
+      if(locText){
+        wrap.append(' — ');
+        const locBdi=document.createElement('bdi');locBdi.dir=primaryDir(locText);
+        cardText(locBdi,locText,layout);isolateLocators(locBdi);
+        wrap.append(locBdi);
+      }
+      line.append(wrap);details.append(line);
     }
     for(const text of [card.provenance,card.editionNotice,card.gap].filter(Boolean)){
-      const p=document.createElement('p');cardText(p,text,layout);details.append(p);
+      const cleaned=cleanSourceTitle(text);
+      const p=document.createElement('p');p.dir=primaryDir(cleaned);cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
     }
     for(const q of card.questions||[]){
       if(!q.showBasis&&!q.editionComparison)continue;
-      const p=document.createElement('p');p.append(HazzardEvidence.label(q)+' — ');
-      cardText(p,[q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '),layout);details.append(p);
+      const body=cleanSourceTitle([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '));
+      const p=document.createElement('p');p.dir=primaryDir(body);
+      const qBdi=document.createElement('bdi');qBdi.dir='ltr';qBdi.textContent=HazzardEvidence.label(q);
+      const bBdi=document.createElement('bdi');bBdi.dir=primaryDir(body);cardText(bBdi,body,layout);isolateLocators(bBdi);
+      p.append(qBdi,' — ',bBdi);details.append(p);
     }
     return details.childElementCount>1?details:null;
   }
@@ -117,8 +148,10 @@ window.HazzardLawCards = (() => {
         if(!part)continue;
         if(part.startsWith('<cite class="study-locator">')){
           const note=document.createElement('cite');note.className='study-locator';
-          cardText(note,part.slice('<cite class="study-locator">'.length,-'</cite>'.length),layout);li.append(note);
-        }else cardText(li,part,layout);
+          const text=cleanSourceTitle(part.slice('<cite class="study-locator">'.length,-'</cite>'.length));
+          note.dir=primaryDir(text);
+          cardText(note,text,layout);isolateLocators(note);li.append(note);
+        }else{cardText(li,part,layout);isolateLocators(li);}
       }
       list.append(li);
     }
