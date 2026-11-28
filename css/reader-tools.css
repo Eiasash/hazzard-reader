@@ -122,7 +122,6 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .point-badge:focus-visible {outline:2px solid var(--accent);outline-offset:1px}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 #highlightEditor .mark-palette {display:flex;align-items:center;justify-content:space-between;gap:4px;padding-bottom:3px}
-#markBar #inkDots button {display:grid;place-items:center;min-width:0;width:clamp(30px,10vw,44px);min-height:44px;padding:0;border:0;background:transparent}
 #markBar #penNumbers {display:flex;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
 .number-switch {width:27px;height:16px;flex:none;border-radius:20px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
 .number-switch::after {content:'';width:10px;height:10px;border-radius:50%;background:var(--muted)}

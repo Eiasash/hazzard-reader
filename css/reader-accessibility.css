@@ -190,4 +190,4 @@ body.reading-exam-links #copy .read-opening-page-label.has-exam-control{display:
    These are ordinary working links; numeric counts populate from the notebook. */
 html[data-initial-home] #readerViewport {display:none;}
 html[data-initial-home] #desk[hidden] {display:block!important;}
-html[data-initial-home] #desk :is(.home-weak,#homeFlashDue) {display:none;}
+html[data-initial-home] #desk #homeFlashDue {display:none;}
