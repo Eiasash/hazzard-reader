@@ -181,7 +181,7 @@ body:not(.mark-bar-open) #readerViewport #mcqViewport:has(.mcq-docked-actions) {
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])) {align-items:center;gap:0;background:var(--surface);border:1px solid var(--control);border-radius:10px}
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option {border:0;background:transparent}
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option::before {border:0;background:none}
-#mcqViewport .mcq-option-row>.mcq-cross:not([hidden]) {display:grid;place-items:center;flex:0 0 36px;min-width:36px;width:36px;margin:0;border-inline-start:1px solid var(--rule);border-radius:0}
+#mcqViewport .mcq-option-row>.mcq-cross:not([hidden]) {display:grid;place-items:center;flex:0 0 auto;min-width:52px;width:auto;margin:0;border-inline-start:1px solid var(--rule);border-radius:0}
 
 #mcqViewport .mcq-choice-id {display:inline-flex;align-items:center;gap:3px;flex:0 0 36px}
 #mcqViewport .mcq-choice-id .mcq-answer-mark {position:static;padding:0;background:transparent;font-size:.85em;line-height:1}
@@ -195,4 +195,24 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #findToggle {display:none}
 #chapterHeader #settingsBack {min-inline-size:44px;min-block-size:44px}
 #desk #homeFlashDue {display:flex;align-items:center;justify-content:space-between;width:100%;text-align:start;padding:6px 0;border:0;background:transparent;color:var(--ink);font:inherit}
 #desk #homeFlashDue [data-flash-due] {color:var(--accent);font-weight:600}
-@media(min-width:1000px){#appTabs {inset-inline:0;max-inline-size:780px;margin-inline:auto}}
+/* The four equal navigation cells stay centred within a full-width bar. */
+@media(min-width:1000px){
+  #bottomSlot #appTabs {inline-size:100%;max-inline-size:none;margin:0;box-sizing:border-box}
+}
+body #chapterHeader :is(.library-header,.nav-page-title)>h1 {margin:0;color:var(--ink);font:700 var(--type-body)/1.2 var(--ui)}
+body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important}
+
+/* Keep the visual treatment compact, while allocating a complete touch cell. */
+@media(max-width:999px),(pointer:coarse){
+  html body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:44px!important;min-block-size:44px!important;box-sizing:border-box}
+  html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
+  #copy a[href],#panel a[href]:not([hidden]),#flashcardView a[href],.mcq-page a[href] {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
+  #copy a[href]:has(img){padding:0}
+  #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
+  #chapterRows .chapter-name {align-content:center}
+  #drugLetters {grid-template-columns:repeat(auto-fit,minmax(44px,1fr))}
+}
+
+#mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 4px;font:550 var(--type-small)/1.1 var(--ui);white-space:nowrap}
+#changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#flashcardReveal {min-height:44px;min-width:44px;text-align:start}

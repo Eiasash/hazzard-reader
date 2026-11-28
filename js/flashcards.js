@@ -28,7 +28,7 @@ window.HazzardFlashcards = (() => {
         count=cards.filter(card=>records[card.id]&&dueDay(records[card.id])<=today).length;
       }
     }catch{button.querySelector('[data-flash-due]').textContent='Unavailable';button.disabled=true;return;}
-    button.querySelector('[data-flash-due]').textContent=count+' due'+(count?'':' · Browse');button.dataset.order=count?'due':'all';button.disabled=false;
+    button.querySelector('[data-flash-due]').textContent=count?count+' due':'Browse';button.dataset.order=count?'due':'all';button.disabled=false;
   }
   function merge(local, incoming) {
     const cards = {...local?.cards};
@@ -120,10 +120,21 @@ window.HazzardFlashcards = (() => {
     parent.append(text.slice(0, index), link, text.slice(index + source.label.length));
   }
 
+  function setRevealed(revealed){
+    session.revealed=revealed;
+    const toggle=element('flashcardReveal');toggle.setAttribute('aria-expanded',String(revealed));
+    toggle.textContent=revealed?'Hide answer':'Show answer';
+    element('flashcardAnswer').hidden=!revealed;
+    for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!revealed;
+  }
+  function toggleAnswer(){
+    if(!session||!isShowing())return;
+    setRevealed(!session.revealed);saveSession();onResize();
+  }
   function render(focus = false) {
     if (!session || !catalog) return;
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
-    const question = element('flashcardFront'), answer = element('flashcardAnswer');
+    const question = element('flashcardFront');
     const article = element('flashcardArticle'), completion = element('flashcardCompletion');
     article.hidden = !card;
     completion.hidden = !!card;
@@ -167,8 +178,8 @@ window.HazzardFlashcards = (() => {
         context.href = studyURL.href;
         context.textContent = 'Study reference · ' + card.studyReference.label;
       } else context.removeAttribute('href');
-      answer.open = !!session.revealed;
-      for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!answer.open;
+      setRevealed(!!session.revealed);
+      for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!session.revealed;
       if (focus) question.focus();
     } else {
       const again = session.ids.filter(id => records[id]?.grade === 'again').length;
@@ -222,7 +233,7 @@ window.HazzardFlashcards = (() => {
 
   async function grade(value) {
     const active = session, id = active?.ids[active.position];
-    if (!id || saving || !element('flashcardAnswer').open) return;
+    if (!id || saving || !session.revealed) return;
     saving = true;
     const buttons = [...pane.querySelectorAll('[data-flash-grade]')];
     buttons.forEach(button => {button.disabled = true;});
@@ -316,8 +327,8 @@ window.HazzardFlashcards = (() => {
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
     pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
-      '<article id="flashcardArticle" hidden><h3 id="flashcardFront" tabindex="-1"></h3><details id="flashcardAnswer"><summary>Show answer</summary>' +
-      '<div id="flashcardBack"></div><div class="flashcard-sources"><a id="flashcardSource"></a><a id="flashcardContext" hidden></a></div></details><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+      '<article id="flashcardArticle" hidden><h3 id="flashcardFront" tabindex="-1"></h3><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
+      '<div id="flashcardBack"></div><div class="flashcard-sources"><a id="flashcardSource"></a><a id="flashcardContext" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
       '<div id="flashcardCompletion" hidden><h3 id="flashcardDone" tabindex="-1">Deck complete</h3><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
@@ -331,9 +342,8 @@ window.HazzardFlashcards = (() => {
     addEventListener('storage',e=>{if(!e.key||e.key===KEY)refreshDue();});
     document.addEventListener('keydown',e=>{
       if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.metaKey||e.ctrlKey||e.target.closest('input,select,textarea,[contenteditable=true]'))return;
-      const answer=element('flashcardAnswer');
-      if(e.key===' '&&!e.target.closest('button,summary,a')){e.preventDefault();answer.open=!answer.open;}
-      if(answer.open&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}
+      if(e.key===' '&&!e.target.closest('button,summary,a')){e.preventDefault();toggleAnswer();}
+      if(session?.revealed&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}
     });
     const row = document.createElement('li');
     const launch=buttonFor('all'),name=document.createElement('strong'),detail=document.createElement('small');
@@ -345,14 +355,7 @@ window.HazzardFlashcards = (() => {
       const grades = gradesFor(catalog);
       restart(session.order, session.ids.filter(id => grades[id]?.grade === 'again'));
     });
-    element('flashcardAnswer').addEventListener('toggle', event => {
-      if (!session || !isShowing()) return;
-      session.revealed = event.currentTarget.open;
-      event.currentTarget.querySelector('summary').textContent=session.revealed?'Hide answer':'Show answer';
-      saveSession();
-      for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!session.revealed;
-      onResize();
-    });
+    element('flashcardReveal').addEventListener('click',toggleAnswer);
     for (const button of pane.querySelectorAll('[data-flash-grade]')) button.addEventListener('click', () => {
       if (!saving) pendingGrade = grade(button.dataset.flashGrade);
     });

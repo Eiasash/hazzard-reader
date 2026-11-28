@@ -99,7 +99,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 }
 
 #copy a[href]:not(.pg) { display:inline-block; min-inline-size:24px; min-block-size:24px; max-inline-size:100%; overflow-wrap:anywhere; }
-#copy .reader-guidance p a[href]:not(.pg),#copy.study-page [dir=rtl] p a[href]:not(.pg){display:inline;overflow-wrap:break-word}
+#copy .reader-guidance p a[href]:not(.pg),#copy.study-page [dir=rtl] p a[href]:not(.pg){display:inline-block;overflow-wrap:anywhere}
 #copy.study-page>:is(.study-test,.study-group):not(:has(~ :not([hidden],.point-rail,template))){border-block-end:0}
 #copy .study-test .study-question-row:not(:has(~ :not([hidden]))){border-block-end:0}
 #copy .practice-sentence-initial {text-transform:uppercase}

@@ -6,6 +6,9 @@ window.HazzardRouter=(()=>{
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
   }
   function canonical(url){
+    if(url.searchParams.get('chapter')==='bank'&&url.hash==='#saved'){
+      url.search='?tab=notebook';url.hash='';
+    }
     if(url.searchParams.get('review')==='1'&&(!url.searchParams.has('chapter')||url.searchParams.get('chapter')==='bank')){
       if(!url.searchParams.has('chapter')){const prior=new URLSearchParams(url.search);url.search='';url.searchParams.set('chapter','bank');for(const [key,value] of prior)url.searchParams.append(key,value);}
       if(url.searchParams.get('queue')==='today')url.searchParams.delete('queue');
@@ -22,11 +25,19 @@ window.HazzardRouter=(()=>{
     });
     return tail;
   }
+  function askToLeaveExam(url,back=false){
+    const host=document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])');
+    const exit=host?.querySelector('[data-sim="exit"]');
+    if(!exit||url.href===host.dataset.timedExam)return false;
+    if(back)history.pushState({hazzardPreviousURL:url.href},'',host.dataset.timedExam);
+    if(exit.getAttribute('aria-expanded')!=='true')exit.click();
+    return true;
+  }
   function go(href,{replace=false,state={},force=false}={}){
     const url=new URL(href,location.href);
     if(!owns(url)){location.assign(url.href);return;}
     canonical(url);
-    if(!activate)return;
+    if(!activate||askToLeaveExam(url))return tail;
     if(!force&&url.href===location.href)return tail;
     if(url.href!==location.href){
       leave?.();
@@ -36,7 +47,7 @@ window.HazzardRouter=(()=>{
   }
   function start(onRoute,onLeave){
     activate=onRoute;leave=onLeave;
-    addEventListener('popstate',()=>render(new URL(location.href),history.state,true));
+    addEventListener('popstate',()=>{const url=new URL(location.href);if(!askToLeaveExam(url,true))render(url,history.state,true);});
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
       if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||
