@@ -131,7 +131,7 @@ For September 2024 Q65, compare the clinical description on p734 with Table 49-3
 ![Table 49-4. Cutoff points to define low grip strength and reduced gait speed, printed page 735.](ch49_table49_4_p735.png)
 
 
-Supporting table on the page; the official SPPB question does not explicitly cite this table.
+<cite class="study-locator">Supporting table on the page; the official SPPB question does not explicitly cite this table.</cite>
 
 </details>
 

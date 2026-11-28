@@ -1193,8 +1193,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch22_study.md",
-      "sha256": "358cab7310096f30e1ec3d463aa986b49b55c5d17eb52c78d6a67b4ec2b0442c",
-      "bytes": 18522
+      "sha256": "b52178d1ede3374ce0b60c7e4b9e4a84287b10a0a8b3c14b1bff9dfdeb5b284d",
+      "bytes": 18592
     },
     {
       "url": "./chapters/hazzard8e_ch22_table-22-1_p304.webp",
@@ -2738,8 +2738,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch46_study.md",
-      "sha256": "4999760afd6eef88d9452aa0272eba8e6ac95b5b9af0058a9bf1e9b4a265bd49",
-      "bytes": 36201
+      "sha256": "3fb21ec516eaa6aae4a9ef366cbd7163d6b05fa53352373d0f8dc1c4d344574d",
+      "bytes": 36236
     },
     {
       "url": "./chapters/hazzard8e_ch47_figure47-1.png",
@@ -2778,8 +2778,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch48_study.md",
-      "sha256": "ca0ed0e267b8963ac9643504e1cf8bfcdc08ffff2204bc7ac8b05bf572e00924",
-      "bytes": 14576
+      "sha256": "cec2a249e68a39831aff7d8bd2db08817831ca3ed779b6fd97991cfd1a024a1d",
+      "bytes": 14611
     },
     {
       "url": "./chapters/hazzard8e_ch48_table-48-1_p720.webp",
@@ -2818,8 +2818,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch49_study.md",
-      "sha256": "a032d5e5cdae6e3c8be9a51462b5127b48d64dcfdc48c7d13cd64bd01cbba77e",
-      "bytes": 30694
+      "sha256": "79464fe22856ccc2533d10a0f8ad4a89c0f02d11ac39ce75d33d0d05301a363a",
+      "bytes": 30729
     },
     {
       "url": "./chapters/hazzard8e_ch49_table-49-1_p730.webp",
@@ -3338,8 +3338,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch58_study.md",
-      "sha256": "651a6920dbaedd7283fc3816a78d51c2d769f7def555caeddff647448ba5d840",
-      "bytes": 38130
+      "sha256": "2424c06d7928f6c1bf0e111687f28608f506901d9ab25af264686e7f2d3fda29",
+      "bytes": 38165
     },
     {
       "url": "./chapters/hazzard8e_ch59_dementia_including_alzheimer_disease.md",
@@ -5788,8 +5788,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch99_study.md",
-      "sha256": "eaf2499a8566c0e34770f2d472bf929885f2199fecc299f2d6f077c12cdd89e1",
-      "bytes": 45284
+      "sha256": "05527b3f4673c92da154e5ec70ddabc7ad38864f55dc9a62429418d3946e2712",
+      "bytes": 45319
     },
     {
       "url": "./chapters/hazzard8e_ch9_mental_status_and_neurologic_examination.md",
@@ -5923,8 +5923,8 @@
     },
     {
       "url": "./css/reader-accessibility.css",
-      "sha256": "61886c22309ce81525f9634f3bdbd257669bdbc181296bf3bb64c1d413bfa687",
-      "bytes": 12186
+      "sha256": "aca15d1c8934d56c168ff7230836b730b08542ad36ac7631518dff342631aae3",
+      "bytes": 12170
     },
     {
       "url": "./css/reader-overhaul.css",
@@ -5938,8 +5938,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "84409a02079a74a778a9065eaf31bbabe12620316b8b53e4a4e915fa05ce4a17",
-      "bytes": 29895
+      "sha256": "883814af3618055ccdec856d3ff857ed9118ea1865850771c71b7978e1b42ed1",
+      "bytes": 29738
     },
     {
       "url": "./css/reading-companion.css",
@@ -5948,8 +5948,8 @@
     },
     {
       "url": "./css/site.css",
-      "sha256": "6a108461def8d9034b9de1bfc3ab6a5eb396abd7a3f91950eebd87ed1f5d9856",
-      "bytes": 7734
+      "sha256": "6f2c48cfee97bbdb475384be5289b999f6786c857b85db4abb7442131f0cab03",
+      "bytes": 7652
     },
     {
       "url": "./data/changelog.json",
@@ -9848,8 +9848,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "8246bc8bef7d884a1550c5d81fdfa2d687690bf0bfe2e880d4ce3bed9c204caf",
-      "bytes": 368547
+      "sha256": "86ddcbb9a7ec4ac80ce34f029c0a9cc733e38ed7b88b34a462c64342c46331f5",
+      "bytes": 368451
     },
     {
       "url": "./js/answer-passage-aliases.js",

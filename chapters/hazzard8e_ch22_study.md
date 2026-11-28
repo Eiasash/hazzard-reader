@@ -11,8 +11,8 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 - Dizziness and near-syncope during antihypertensive treatment — [June 2026 Q76](?chapter=22#exam-mcq-1003c2e78dcf195a31c9d5a2). <cite class="study-locator">The exam cites Beers.</cite>
 - Absorption with aging and distribution of a lipid-soluble benzodiazepine — [2020 Q18 and December 2021 Q50](?chapter=22#asked-chapter).
 - Recognizing a cascade when a drug follows a new symptom — [June 2022 Q20](?chapter=22#asked-chapter).
-- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter). Both cite the 2019 Beers criteria.
-- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter). Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.
+- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter). <cite class="study-locator">Both cite the 2019 Beers criteria.</cite>
+- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter). <cite class="study-locator">Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.</cite>
 
 ## A new symptom after a new prescription
 
