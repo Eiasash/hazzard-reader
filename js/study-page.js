@@ -232,12 +232,12 @@ window.HazzardStudyPage = (() => {
     const numbers=headings.find(h=>sourceText(h)==='Key numbers');
     let numbersBox=null;
     if(numbers){
-      const box=document.createElement('aside');box.className='study-numbers';
-      numbers.before(box);box.append(numbers);
+      const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';
+      numbers.before(box);summary.append(numbers);box.append(summary);
       while(box.nextElementSibling&&!box.nextElementSibling.matches('h2,.chapter-nav'))box.append(box.nextElementSibling);
       numbersBox=box;
-      // Key numbers open the page, right under the overview. Highlight units were registered
-      // before this move, so saved marks keep their ids.
+      // Key numbers sit closed right under the overview. Highlight units were registered
+      // before this move, so saved marks keep their ids; reveal() opens the box for a mark.
       const first=headings.find(h=>h!==numbers);
       if(first&&first.parentElement===copy&&box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING)first.before(box);
     }

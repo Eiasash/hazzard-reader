@@ -133,7 +133,7 @@ window.HazzardStudyHome = (() => {
       // Shown only when Eias has entered an exam date.
       if(left){
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
-        pace.textContent='Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new official questions a day covers the rest':' · every official question answered');
+        pace.textContent='Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
         pace.hidden=false;
       }
     }

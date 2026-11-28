@@ -107,9 +107,11 @@ window.HazzardStats=(()=>{
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
-  function rankedWeak(data,m){const official=m.questions.filter(q=>q.kind==='past'),rows=[];
-    for(const[id,name]of Object.entries(data.topics)){const list=official.filter(q=>M().membership(q).map(String).includes(id));rows.push({id,name,list,...m.measure(list)});}
-    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId)),list=official.filter(q=>ids.has(q.id));rows.push({id,name,collection:true,list,...m.measure(list)});}
+  // The topic total counts every eligible official question, so answering one never changes it.
+  function rankedWeak(data,m){const official=m.all.filter(q=>q.kind==='past'&&m.eligible(q)),live=new Set(m.questions.map(q=>q.id)),rows=[];
+    const row=(fixed,r)=>{const list=fixed.filter(q=>live.has(q.id));rows.push({...r,list,...m.measure(list),total:fixed.length});};
+    for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name});
+    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(official.filter(q=>ids.has(q.id)),{id,name,collection:true});}
     for(const r of rows){r.frequency=r.total/8;r.risk=r.frequency*(1-(r.clean+1.95)/(r.answered+3));}
     return rows.filter(r=>r.total>0&&!(r.answered>=5&&r.rate>=.8)).sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
@@ -117,7 +119,7 @@ window.HazzardStats=(()=>{
     const ranked=rankedWeak(data,m);if(!ranked.length)return '';
     const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3><span class="meta stats-exam-weight">'+r.total+' exam questions</span>'+(r.answered?pill(r,true):'<span class="stats-pill">Not tried yet</span>')+'</a></article>';
     const rest=ranked.slice(5);
-    return '<p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join('')+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+' more)</summary>'+rest.map(weakRow).join('')+'</details>':'');
+    return '<p class="meta">Ranked by exam frequency and how often you miss it.</p><p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join('')+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+' more)</summary>'+rest.map(weakRow).join('')+'</details>':'');
   }
   // 20 official subspecialty questions, unanswered or missed, from the three top-ranked topics.
   async function weakDrillURL(){
@@ -126,17 +128,18 @@ window.HazzardStats=(()=>{
     for(const r of top){const pool=r.list.filter(q=>q.t.endsWith('-Subspec')&&!M().excluded(q.id)&&(!m.answered(q)||!m.clean(q))&&!seen.has(q.id));for(const q of pool)seen.add(q.id);pools.push(pool.sort(()=>Math.random()-.5));}
     const ids=[];for(let i=0;ids.length<20&&pools.some(p=>i<p.length);i++)for(const p of pools)if(i<p.length&&ids.length<20)ids.push(p[i].id);
     if(!ids.length)throw Error('No unanswered or missed official questions are left in your weakest topics.');
-    return '?chapter=bank&session='+ids.join(',')+'&weakDrill=1';
+    return '?chapter=bank&session='+ids.join(',')+'&weakDrill=1&weakTopics='+encodeURIComponent(top.map(r=>r.name).join(' · '));
   }
+  // Capture phase: the router must not first follow the Practice link's own href.
   addEventListener('click',event=>{
-    const link=event.target.closest('[data-weak-drill]');if(!link)return;
+    const link=event.target.closest?.('[data-weak-drill]');if(!link)return;
     event.preventDefault();if(link.getAttribute('aria-busy')==='true')return;link.setAttribute('aria-busy','true');
     weakDrillURL().then(url=>{link.removeAttribute('aria-busy');HazzardRouter.go(url);}).catch(error=>{
       link.removeAttribute('aria-busy');let note=link.parentElement.querySelector('.stats-drill-status');
       if(!note){note=document.createElement('span');note.className='meta stats-drill-status';note.setAttribute('role','status');link.after(note);}
       note.textContent=' '+error.message;
     });
-  });
+  },true);
   function sittingRows(m){return [...new Set(m.all.filter(q=>q.kind==='past').map(q=>q.t))].sort().reverse().map(t=>{const list=m.questions.filter(q=>q.kind==='past'&&q.t===t),r=m.measure(list),ordered=list.slice().sort((a,b)=>a.examNumber-b.examNumber),first=ordered.find(q=>!m.answered(q))||ordered[0];return {t,...r,size:m.all.filter(q=>q.kind==='past'&&q.t===t).length,first};});}
   const sittingLink=r=>'?chapter=bank&amp;sitting='+encodeURIComponent(r.t)+'&amp;q='+encodeURIComponent(r.first.id);
   function sittings(m){

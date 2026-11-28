@@ -629,7 +629,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <div id="library" class="page" hidden="">
 
   <h1>Chapters</h1>
-  <div class="library-search"><input id="chapterSearch" type="search" aria-label="Search chapters, drugs and questions" placeholder="Chapter, title or drug" autocomplete="off"><label class="chapter-sort-field" for="chapterSortSelect">Sort by <select id="chapterSortSelect"><option value="number">Chapter number</option><option value="title">Title A–Z</option><option value="yield">Exam yield</option><option value="recent">Last used</option><option value="weak">Missed or unsure × exam frequency</option></select></label><p id="chapterSortStatus" role="status" hidden></p></div>
+  <div class="library-search"><input id="chapterSearch" type="search" aria-label="Search chapters, drugs and questions" placeholder="Chapter, title or drug" autocomplete="off"><label class="chapter-sort-field" for="chapterSortSelect">Sort by <select id="chapterSortSelect"><option value="number">Chapter number</option><option value="title">Title A–Z</option><option value="yield">Exam yield</option><option value="recent">Last used</option><option value="weak">Study next</option></select></label><p id="chapterSortStatus" role="status" hidden></p></div>
   <a id="libraryDrugs" class="library-drugs" href="?chapter=drugs">Browse all drugs</a>
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
   <p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
@@ -654,7 +654,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v349</small>
+  <small id="settingsVersion">Version v350</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -672,16 +672,14 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <ul class="rows practice-routes">
 <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
 <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
-<li><a class="sim-entry" href="?tab=notebook"><strong>Saved questions</strong><small>Open Notebook</small></a></li>
 <li><a class="sim-entry" href="?chapter=bank" data-weak-drill><strong>Weak-topic drill</strong><small>20 official questions from your 3 weakest topics</small></a></li>
-<li><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li>
 <li><button data-panel="missed"><strong>Missed &amp; flagged</strong><small id="missedCount">Review previous mistakes and flags</small></button></li>
 </ul>
-<h2>Timed practice</h2><ul class="rows practice-routes">
+<h2>Mock exams</h2><ul class="rows practice-routes">
 <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Exam simulation</strong><small>Take a complete official sitting</small></a></li>
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
-</ul><ul class="rows practice-routes practice-stats"><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
-</section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Practice saved questions</a></div><details id="notebookErrors" class="nb-group nb-error-log" hidden><summary class="nb-chapter-summary"><strong>Error log</strong><small class="nb-counts" id="notebookErrorCount"></small></summary><ul class="rows nb-error-list" id="notebookErrorList"></ul></details><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+</ul><ul class="rows practice-routes practice-stats"><li><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
+</section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupStatus" class="meta" role="status" hidden></p></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
@@ -919,6 +917,8 @@ async function sortChapterRows(){
     const numeric=id=>/^\d+$/.test(id),ranked=id=>numeric(id)||(mode==='weak'?totals.has(id):asked.has(id));
     rows.sort((a,b)=>{
       const x=a.dataset.chapterRow,y=b.dataset.chapterRow;
+      // Study next: chapters marked Completed go below the ones still to read.
+      if(mode==='weak'){const dx=manualRead(a.dataset.readingChapter||x),dy=manualRead(b.dataset.readingChapter||y);if(dx!==dy)return dx?1:-1;}
       if(mode==='recent'){const delta=(recent.get(y)??-1)-(recent.get(x)??-1);if(delta)return delta;}
       if((mode==='yield'||mode==='weak')&&ranked(x)&&ranked(y)&&(!numeric(x)||!numeric(y))){
         const delta=mode==='weak'?(totals.get(y)??0)-(totals.get(x)??0):(asked.get(y)??0)-(asked.get(x)??0);
@@ -1364,7 +1364,7 @@ function displayPane(name){
   for(const p of panel.querySelectorAll(':scope > [data-pane]'))p.hidden=p!==pane;
   $('#panelTitle').textContent=pane.dataset.title;
   settingsVersion.hidden=name!=='tools';
-  $('#panelBack').hidden=!['qbank','mock','missed','session','cram','whatsNew'].includes(name);
+  $('#panelBack').hidden=!['qbank','mock','missed','session','whatsNew'].includes(name);
   $('#panelBack').removeAttribute('data-panel');$('#panelBack').textContent=name==='whatsNew'?'‹ Settings':currentView==='desk'?'‹ Home':'‹ Practice';
   if(name==='practice'){
     const place=HazzardMCQ.readPracticePlace();
@@ -1676,7 +1676,9 @@ function syncTabs(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
   const active=activeTab();
   const primary=pane&&panel.dataset.primary==='true';
-  const canGoBack=primary||Boolean(history.state?.hazzardPreviousURL)||currentView!=='desk'||Boolean($('#statsViewport'));
+  // Home is the root tab: no Back arrow there, whichever screen led to it.
+  const params=new URL(location.href).searchParams,onHome=!pane&&currentView==='desk'&&params.get('home')==='1'&&!params.has('chapter')&&!$('#statsViewport');
+  const canGoBack=!onHome&&(primary||Boolean(history.state?.hazzardPreviousURL)||currentView!=='desk'||Boolean($('#statsViewport')));
   const pageBack=canGoBack&&pane!=='flashcards'&&(!pane||primary)&&findBar.hidden&&examBar.hidden;
   chapterHeader.toggleAttribute('data-page-back',pageBack);
   settingsBack.hidden=!pageBack;settingsBack.textContent='‹';
@@ -2019,7 +2021,7 @@ function notebookTitle(ch){
   return chapter?'Ch. '+ch+' · '+chapter.title:ch;
 }
 function notebookSignature(){
-  return Object.keys(localStorage).filter(k=>k.startsWith('stage-a-highlights-v1:')||[BOOKMARK_KEY,HazzardAnswerHighlights.KEY,HazzardMCQ.SAVED_KEY,'hazzard-removals-v1'].includes(k)).sort().flatMap(k=>[k,localStorage.getItem(k)]);
+  return Object.keys(localStorage).filter(k=>k.startsWith('stage-a-highlights-v1:')||[BOOKMARK_KEY,HazzardAnswerHighlights.KEY,HazzardMCQ.SAVED_KEY,HazzardPlan.KEY,'hazzard-removals-v1'].includes(k)).sort().flatMap(k=>[k,localStorage.getItem(k)]);
 }
 function notebookRefresh(){
   if(suppressNotebookRefresh)return;
@@ -2084,6 +2086,8 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   const label=q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice';
   link.append(notebookElement('small','nb-source',label));
   const stem=notebookElement('span','nb-stem',q?.q||'Open question');stem.dir='auto';link.append(stem);
+  const error=HazzardPlan.errorFor(id);
+  if(error){const note=notebookElement('small','nb-error-note',[error.rule,new Map(HazzardPlan.TAGS).get(error.tag)].filter(Boolean).join(' · '));note.dir='auto';link.append(note);}
   link.onclick=()=>rememberNotebookRow(block,group,id,'question');
   row.append(link);
   if(record.saved||notebookRemovedSavedQuestions.has(id)){
@@ -2117,18 +2121,7 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   return block;
 }
 function notebookCountText(n,singular){return n+' '+singular+(n===1?'':'s');}
-function renderErrorLog(){
-  const box=$('#notebookErrors'),list=$('#notebookErrorList'),entries=HazzardPlan.errors(),tags=new Map(HazzardPlan.TAGS);
-  box.hidden=!entries.length;$('#notebookErrorCount').textContent=entries.length?entries.length+(entries.length===1?' entry':' entries'):'';
-  list.replaceChildren(...entries.map(e=>{
-    const li=document.createElement('li'),link=document.createElement('a');
-    link.href='?chapter=bank&q='+encodeURIComponent(e.id);link.className='nb-error-row';
-    const rule=document.createElement('span');rule.dir='auto';rule.className='nb-error-rule';rule.textContent=e.rule||'No rule written';
-    const tag=document.createElement('small');tag.textContent=tags.get(e.tag)||'Not tagged';
-    link.append(rule,tag);li.append(link);return li;
-  }));
-}
-addEventListener('hazzard-plan-change',()=>{try{renderErrorLog();}catch{}});
+addEventListener('hazzard-plan-change',notebookRefresh);
 async function renderNotebook(){
   const ticket=++notebookRenderTicket,host=$('#notebookChapterList');
   notebookRendering=true;
@@ -2175,8 +2168,7 @@ async function renderNotebook(){
     rawAnswerMarks=HazzardAnswerHighlights.items();
   }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
   $('#notebookDrill').hidden=!savedQuestions.length;
-  $('#notebookSavedDrill').textContent='Practice saved questions ('+savedQuestions.length+')';
-  renderErrorLog();
+  $('#notebookSavedDrill').textContent='Review saved questions ('+savedQuestions.length+')';
 
   function rank(id){return /^\d+$/.test(id)?Number(id):id==='law'?1000:id==='unassigned'?3000:2000;}
   const renderedNodes=new Map();
@@ -3351,7 +3343,7 @@ function syncBookmark(){
   if(owner){
     const label=$('#notebookCurrentPlaceLabel'),base=notebookBaseChapter(p.chapter);
     label.href='?chapter='+encodeURIComponent(p.chapter)+'&resume=1';
-    label.textContent=notebookTitle(base)+(base===p.chapter?'':' · Study')+' · '+(manualRead(p.chapter)?'Read':'Unread');label.dir='auto';
+    label.textContent=notebookTitle(base)+(base===p.chapter?'':' · Study notes')+' · '+(manualRead(p.chapter)?'Completed':'Unread');label.dir='auto';
     label.onclick=event=>{event.preventDefault();openChapter(p.chapter,{resume:'1'});};
   }
 }
@@ -3687,7 +3679,7 @@ $('#notebookBackupFile').onchange=async event=>{
     if(changes.some(change=>change.key===HazzardFlashcards.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
     if(changes.some(change=>change.key===HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
     readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
-    HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();renderNotebook();refreshLibraryMarks();refreshMissedCount();
+    HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();refreshBackupStatus();renderNotebook();refreshLibraryMarks();refreshMissedCount();
     const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
     if(changes.length)schedulePointMigration();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));

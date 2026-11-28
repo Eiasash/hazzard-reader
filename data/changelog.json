@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v350",
+      "date": "2026-11-29",
+      "changes": [
+        "Timed papers have an End paper button and ask before you leave; the error log sits under the explanation and on its question in Notebook; Key numbers start folded; a shorter Practice page, steady Statistics totals, clearer saved and weak-topic drills, and layout fixes."
+      ]
+    },
+    {
       "version": "v349",
       "date": "2026-11-28",
       "changes": [

@@ -49,7 +49,7 @@ window.HazzardCram = (() => {
     keyNumbers().then(list => {
       if (mine !== ticket) return;
       body.querySelector('#cramNumbersStatus').textContent = list.length + ' chapters, in exam-yield order.';
-      body.querySelector('#cramNumbers').innerHTML = list.map(c => '<details class="cram-card" data-cram-chapter="' + c.id + '"><summary>' + esc(c.id + ' · ' + c.title) + '</summary><div class="cram-numbers">' + window.marked.parse(c.md) + '<p><a href="?chapter=' + c.id + 's">Open the study page</a></p></div></details>').join('');
+      body.querySelector('#cramNumbers').innerHTML = list.map(c => '<details class="cram-card" data-cram-chapter="' + c.id + '"><summary>' + esc(c.id + ' · ' + c.title) + '</summary><div class="cram-numbers">' + window.marked.parse(c.md) + '<p><a data-standalone-link href="?chapter=' + c.id + 's">Open the study page</a></p></div></details>').join('');
     }).catch(() => { if (mine === ticket) body.querySelector('#cramNumbersStatus').textContent = 'Study pages could not load. Reconnect and open again.'; });
   }
   return {render};
