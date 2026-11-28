@@ -14,7 +14,10 @@ window.HazzardLawCards = (() => {
     for(const node of nodes){
       const fragment=document.createDocumentFragment();let offset=0;
       for(const match of node.data.matchAll(pattern)){
-        const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.textContent=match[0];
+        const bdi=document.createElement('bdi');bdi.dir='ltr';
+        // Hebrew sub-letters (14א(ב)) keep their place inside the left-to-right citation.
+        let at=0;for(const letters of match[0].matchAll(/[א-ת]+/gu)){const run=document.createElement('bdi');run.textContent=letters[0];bdi.append(match[0].slice(at,letters.index),run);at=letters.index+letters[0].length;}
+        bdi.append(match[0].slice(at));
         fragment.append(node.data.slice(offset,match.index),bdi);offset=match.index+match[0].length;
       }
       if(offset){fragment.append(node.data.slice(offset));node.replaceWith(fragment);}
@@ -89,21 +92,57 @@ window.HazzardLawCards = (() => {
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
   }
   function sourceURL(id){return '?chapter=laws&lawCard='+encodeURIComponent(id)+'#law-card-'+encodeURIComponent(id);}
+  // Ingest file names are not titles. A source line shows its citation; a file
+  // name is read as words only when nothing else on the line identifies it.
+  const FILE_END=/\.(?:pdf|html?|xml|docx?)\s*$/i;
+  const FILE_TOKEN=/(?:[\w.\-]+\/)*[\w\-]+(?:[.\-][\w\-]+)*\.(?:pdf|html?|xml|docx?)\b/giu;
+  const titled=text=>(window.HazzardMCQ?.sourceTitle?HazzardMCQ.sourceTitle(String(text||'')):String(text||'')).replace(/^(?:[a-z0-9]+(?:[-_][a-z0-9]+)+\/)+/i,'');
+  const fileWords=name=>name.trim().replace(/^.*\//,'').replace(FILE_END,'').replace(/^\d+\s*/,'').replace(/[_]+/g,' ').replace(/\s+/g,' ').trim();
+  function withoutFiles(text,files=[]){
+    let out=titled(text);
+    for(const name of files)out=out.split(name).join('');
+    out=out.replace(FILE_TOKEN,'').replace(/^[\s;,.:–—-]+/,'').replace(/\s*;(?:\s*;)+/g,';').replace(/\(\s*\)/g,'').replace(/\s{2,}/g,' ').trim();
+    return out.replace(/^[a-z]/,c=>c.toUpperCase());
+  }
+  function sourceParts(item){
+    const doc=titled(item.document),locator=item.locator?withoutFiles(item.locator):'';
+    if(!FILE_END.test(doc))return locator.startsWith(doc)?[locator,'']:[doc,locator];
+    const cited=locator.replace(/PDF\s*(?:עמ׳|עמ'|pp?\.|pages?)\s*[\d–\-,\s]*/giu,'').replace(/[;,.\s—–-]+/g,'');
+    return cited?[locator,'']:[fileWords(doc),locator];
+  }
+  // A Hebrew citation stays right-to-left even when it opens with "PDF".
+  const primaryDir=text=>{const t=String(text||''),he=(t.match(/[\u05d0-\u05ea]/g)||[]).length,en=(t.match(/[A-Za-z]/g)||[]).length;return he&&(he>=en||/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(t))?'rtl':'auto';};
   function sourcesFor(card,layout){
     const details=document.createElement('details');details.className='law-sources';details.dataset.readerMetadata='source';
     const label=document.createElement('summary');label.textContent='Sources';details.append(label);
     for(const item of card.sources||[]){
-      const line=document.createElement('p'),name=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
-      if(name.tagName==='A')name.href=item.url;cardText(name,item.document,layout);
-      if(item.locator){name.append(' — ');cardText(name,item.locator,layout);}line.append(name);details.append(line);
+      const [docTitle,locText]=sourceParts(item);
+      const line=document.createElement('p');line.dir=primaryDir(docTitle);
+      const wrap=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
+      if(wrap.tagName==='A')wrap.href=item.url;
+      const docBdi=document.createElement('bdi');docBdi.dir=primaryDir(docTitle);
+      cardText(docBdi,docTitle,layout);isolateLocators(docBdi);
+      wrap.append(docBdi);
+      if(locText){
+        wrap.append(' — ');
+        const locBdi=document.createElement('bdi');locBdi.dir=primaryDir(locText);
+        cardText(locBdi,locText,layout);isolateLocators(locBdi);
+        wrap.append(locBdi);
+      }
+      line.append(wrap);details.append(line);
     }
+    const files=(card.sources||[]).map(s=>titled(s.document)).filter(d=>FILE_END.test(d)).sort((a,b)=>b.length-a.length);
     for(const text of [card.provenance,card.editionNotice,card.gap].filter(Boolean)){
-      const p=document.createElement('p');cardText(p,text,layout);details.append(p);
+      const cleaned=withoutFiles(text,files);if(!cleaned)continue;
+      const p=document.createElement('p');p.dir=primaryDir(cleaned);cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
     }
     for(const q of card.questions||[]){
       if(!q.showBasis&&!q.editionComparison)continue;
-      const p=document.createElement('p');p.append(HazzardEvidence.label(q)+' — ');
-      cardText(p,[q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '),layout);details.append(p);
+      const body=withoutFiles([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '));
+      const p=document.createElement('p');p.dir=primaryDir(body);
+      const qBdi=document.createElement('bdi');qBdi.dir='ltr';qBdi.textContent=HazzardEvidence.label(q);
+      const bBdi=document.createElement('bdi');bBdi.dir=primaryDir(body);cardText(bBdi,body,layout);isolateLocators(bBdi);
+      p.append(qBdi,' — ',bBdi);details.append(p);
     }
     return details.childElementCount>1?details:null;
   }
@@ -117,8 +156,10 @@ window.HazzardLawCards = (() => {
         if(!part)continue;
         if(part.startsWith('<cite class="study-locator">')){
           const note=document.createElement('cite');note.className='study-locator';
-          cardText(note,part.slice('<cite class="study-locator">'.length,-'</cite>'.length),layout);li.append(note);
-        }else cardText(li,part,layout);
+          const text=withoutFiles(part.slice('<cite class="study-locator">'.length,-'</cite>'.length));
+          note.dir=primaryDir(text);
+          cardText(note,text,layout);isolateLocators(note);li.append(note);
+        }else{cardText(li,part,layout);isolateLocators(li);}
       }
       list.append(li);
     }

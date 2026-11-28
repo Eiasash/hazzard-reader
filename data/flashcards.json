@@ -11119,12 +11119,16 @@
     "id": "ch104-study-recall-8",
     "chapter": "104",
     "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current US guidance differ?",
-    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice note",
+    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA clinical practice guideline, 2015.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
     ],
     "fromRecall": true,
+    "studyReference": {
+      "anchor": "current-practice-1",
+      "label": "Current practice note"
+    },
     "anchor": "p1674",
     "page": 1674
   },
@@ -11549,12 +11553,20 @@
     "id": "ch65-study-recall-9",
     "chapter": "65",
     "front": "What is the typical initial ECT course (frequency and duration), and what happens to short-term memory loss?",
-    "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice note",
+    "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice: ECT frequency and duration. ECT is commonly given 2–3 times weekly, often for 6–12 treatments. Some patients experience longer-lasting gaps in autobiographical memory. American Psychiatric Association, What Is Electroconvulsive Therapy?.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-9"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "American Psychiatric Association, What Is Electroconvulsive Therapy?",
+      "href": "https://www.psychiatry.org/patients-families/ect/"
+    },
+    "studyReference": {
+      "anchor": "current-practice-1",
+      "label": "Current practice note"
+    },
     "anchor": "p1014",
     "page": 1014
   },
@@ -11562,12 +11574,20 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice note",
+    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. NICE NG222, recommendations 1.4.16–1.4.18, 2022.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "NICE NG222, recommendations 1.4.16–1.4.18, 2022",
+      "href": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication"
+    },
+    "studyReference": {
+      "anchor": "current-practice-2",
+      "label": "Current practice note"
+    },
     "anchor": "p1016",
     "page": 1016
   },
@@ -11640,12 +11660,16 @@
     "id": "ch75-study-recall-7",
     "chapter": "75",
     "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do LV end-systolic and progressive LV enlargement affect referral for surgery?",
-    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice note",
+    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
     ],
     "fromRecall": true,
+    "studyReference": {
+      "anchor": "current-practice-1",
+      "label": "Current practice note"
+    },
     "anchor": "p1155",
     "page": 1155
   },
@@ -11731,12 +11755,20 @@
     "id": "ch75-study-recall-14",
     "chapter": "75",
     "front": "Before elective surgery, how long can warfarin be held preoperatively in a patient with a mechanical aortic valve and no risk factors, and when is it restarted — with or without heparin bridging?",
-    "back": "Hazzard gives a 48–72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice note",
+    "back": "Hazzard gives a 48–72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "CHEST 2022",
+      "href": "https://doi.org/10.1016/j.chest.2022.07.025"
+    },
+    "studyReference": {
+      "anchor": "current-practice-2",
+      "label": "Current practice note"
+    },
     "anchor": "p1162",
     "page": 1162
   },
@@ -11835,12 +11867,20 @@
     "id": "ch76-study-recall-11",
     "chapter": "76",
     "front": "Which renal and potassium findings does Hazzard list as contraindications to an MRA in HFrEF, and what spironolactone dose range does it give?",
-    "back": "Hazzard lists creatinine ≥2.5 mg/dL or preexisting hyperkalemia as contraindications. It calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5–50 mg once daily (p1181). Current practice note",
+    "back": "Hazzard lists creatinine ≥2.5 mg/dL or preexisting hyperkalemia as contraindications. It calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5–50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3.",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-11"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "2022 heart failure guideline, section 7.3.3",
+      "href": "https://doi.org/10.1161/CIR.0000000000001063"
+    },
+    "studyReference": {
+      "anchor": "current-practice-1",
+      "label": "Current practice note"
+    },
     "anchor": "p1181",
     "page": 1181
   },

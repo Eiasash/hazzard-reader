@@ -38,6 +38,8 @@ def publish(rows, printed_pages):
         }
         if row.get('answerSource'):
             card['answerSource'] = row['answerSource']
+        if row.get('studyReference'):
+            card['studyReference'] = row['studyReference']
         if chapter == 'law':
             card.update(anchor=LAW_ANCHORS[int(suffix)-1], sourceLabel='Read the legal provision', page=None)
         else:

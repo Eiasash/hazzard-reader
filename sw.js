@@ -1,9 +1,24 @@
-const CACHE_VERSION = 'v346'; // On-demand reading and question data.
+const CACHE_VERSION = 'v347'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 const SHELL_URL = './index.html';
 const LIST_URL = './asset-list.json';
 const READY_URL = './.offline-ready';
+let navBusyUntil = 0;
+function noteNavBusy(busy) {
+  navBusyUntil = busy ? Date.now() + 8000 : Date.now() + 1500;
+}
+if (typeof BroadcastChannel === 'function') {
+  try {
+    const ch = new BroadcastChannel('hazzard-nav-busy');
+    ch.onmessage = event => { if (event.data?.type === 'HAZZARD_USER_NAV_BUSY') noteNavBusy(!!event.data.busy); };
+  } catch {}
+}
+async function waitWhileNavBusy() {
+  while (Date.now() < navBusyUntil) {
+    await new Promise(resolve => setTimeout(resolve, Math.min(250, Math.max(50, navBusyUntil - Date.now()))));
+  }
+}
 
 async function verifyCachedAssets(cache, urls) {
   for (let start = 0; start < urls.length; start += 64) {
@@ -18,11 +33,11 @@ async function fingerprint(response) {
   const digest = await crypto.subtle.digest('SHA-256', await response.arrayBuffer());
   return [...new Uint8Array(digest)].map(x => x.toString(16).padStart(2, '0')).join('');
 }
-async function download(url, hash, priority = 'auto') {
+async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
   let failure;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const response = await fetch(url, { cache: 'no-store', priority });
+      const response = await fetch(url, { cache: attempt ? 'no-store' : cacheMode, priority });
       if (!response.ok) throw new Error('Download failed: ' + url);
       if (hash && await fingerprint(response.clone()) !== hash) throw new Error('File changed during update: ' + url);
       return response;
@@ -79,7 +94,8 @@ async function prepareRelease(scope, notify, background = false) {
         const copy = await old.cache.match(absolute.href);
         if (copy?.ok) { await cache.put(absolute.href, copy); return; }
       }
-      await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto'));
+      if (background) await waitWhileNavBusy();
+      await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto', background ? 'default' : 'no-store'));
     }
     async function fill() {
       try {
@@ -135,6 +151,7 @@ self.addEventListener('message', event => {
       () => self.postMessage({prepared:true}), error => self.postMessage({error:error.message})).finally(()=>shared?.close());
     return;
   }
+  if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
     event.waitUntil(offlineStatus().then(() => self.skipWaiting()));

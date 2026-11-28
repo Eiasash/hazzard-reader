@@ -26,9 +26,24 @@ def generate():
           body.querySelector('summary').remove();
           const clean = document.createElement('div');
           clean.innerHTML = marked.parse(body.innerHTML.trim());
-          const source = clean.querySelector('a[data-flashcard-source][href^="https://"]');
-          return {chapter:id.slice(0,-1),key,front,back:norm(clean.textContent),
+          let source = clean.querySelector('a[data-flashcard-source][href^="https://"]');
+          // A link to a Study current-practice callout becomes the callout text
+          // (the card renderer boxes it) plus a Study reference jump link.
+          const notes = [];
+          let studyReference = null;
+          for (const link of clean.querySelectorAll('a[href^="#current-practice-"]')) {
+            const anchor = link.getAttribute('href').slice(1);
+            const callout = root.querySelector(`[id="${anchor}"]`)?.closest('blockquote,.note');
+            if (!callout) throw new Error(`${key}: no current-practice callout for #${anchor}`);
+            studyReference ||= {anchor, label:norm(link.textContent)};
+            const block = link.closest('blockquote,.note') || link.parentElement;
+            if (norm(block.textContent) === norm(link.textContent)) block.remove();
+            notes.push('Current practice: '+norm(callout.textContent).replace(/^Current practice(?:\s*\(not the book\))?:\s*/i,''));
+            source ||= callout.querySelector('a[href^="https://"]');
+          }
+          return {chapter:id.slice(0,-1),key,front,back:[norm(clean.textContent),...notes].join(' '),
                   answerSource:source ? {label:norm(source.textContent), href:source.getAttribute('href')} : null,
+                  studyReference,
                   link:clean.querySelector('a[href*="#p"]')?.getAttribute('href')||null};
         }) : [];
         const pages = [...root.querySelectorAll('[id]')].filter(e=>/^p\d+$/.test(e.id)).map(e=>Number(e.id.slice(1)));

@@ -68,7 +68,7 @@ window.HazzardPracticeDirectory = (() => {
     if(!kinds.some(([key])=>key===kind))kind='past';
     let term=prior.term??params.get('term')??'',limit=Number(prior.limit)||PAGE;
     const page=element('div','mcq-page practice-directory'),list=element('ol','directory-list');
-    const title=element('h1','',chapter==='bank'?'Browse questions':'Chapter questions');
+    const title=element('h1',chapter==='bank'?'practice-sr-title':'',chapter==='bank'?'Browse questions':'Chapter questions');
     const search=element('input','directory-search');search.type='search';search.autocomplete='off';search.placeholder='Search questions, drugs or chapters';search.setAttribute('aria-label',search.placeholder);search.value=term;
     const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');

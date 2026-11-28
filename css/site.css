@@ -19,19 +19,17 @@
   --note-bg:#382f21; --note-edge:#e3b675;
 }
 body {font-family:var(--ui);letter-spacing:normal}
+:is(input,textarea)::placeholder {color:var(--muted);opacity:1}
 :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
-#chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none}
-body #chapterHeader[data-page-back] #settingsBack:not([hidden]) {display:inline-flex!important;order:-1;align-items:center;justify-content:center;flex:0 0 auto;min-width:44px;min-height:44px;background:transparent;color:var(--accent)}
+#chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:52px;padding-inline:8px;gap:4px}
+body #chapterHeader[data-page-back] #settingsBack:not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto;min-width:44px;min-height:44px;background:transparent;color:var(--accent)}
 body:not(.nav-page-open) #chapterHeader[data-page-back] #settingsBack {font-size:var(--type-heading)}
 body #chapterHeader .library-header strong,body #chapterHeader .nav-page-title>strong,body #chapterHeader .flash-header strong,
 body #chapterHeader .chapter-heading #chapterHeaderTitle {
   color:var(--ink);opacity:1;font:700 var(--type-body)/1.2 var(--ui);
 }
-#chapterHeader[data-utility-header] .chapter-heading {order:0}
-#chapterHeader[data-utility-header] #findToggle {order:1}
-#chapterHeader[data-utility-header] #settingsGear {order:2}
 #chapterHeader[data-question-search="hidden"] #findToggle {display:none!important}
-#bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((100vw - 760px)/2));gap:0}
+#bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));gap:0}
 #bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font-weight:560}
 #bottomSlot #appTabs [aria-current=page] {background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 3px var(--accent);font-weight:700}
 #desk.page {max-width:800px;padding-inline:clamp(16px,4vw,32px);margin-inline:auto}
@@ -60,7 +58,6 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
 #desk #homeBackup {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui)}
 body.nav-page-open:has(#panel[data-current-pane=tools]) #settingsGear {visibility:hidden;pointer-events:none}
 body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
-body.nav-page-open:has(#panel[data-current-pane=tools]) #chapterHeader {gap:12px}
 body.nav-page-open:has(#panel[data-current-pane=tools]) #settingsBack {width:auto;flex:0 0 auto;padding-inline:4px;white-space:nowrap;font:600 var(--type-control)/1.3 var(--ui)}
 #settingsVersion {margin-top:2px}
 #settingsOfflineStatus {margin:2px 0;padding-inline:var(--row-pad-inline);color:var(--muted);font:500 var(--type-label)/1.4 var(--ui)}

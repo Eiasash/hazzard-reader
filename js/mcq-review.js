@@ -34,10 +34,13 @@ window.HazzardReview = (() => {
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||r.at>=items[id].at)items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error('Review queue could not be saved');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
   function due(v=read(),today=day(),includeHidden=false){return Object.entries(v.items).map(([id,r])=>[id,scheduled(r)]).filter(([id,r])=>!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today).sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);}
+  // A due question answered right outside Review counts as its review.
+  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&r.due<=today;}
   function result(previous,{correct,unsure,review=false},now=Date.now()){
+    const counts=review||isDue(previous,day(now));
     const r={...scheduled(previous||blank()),unsure,at:Math.max(now,(previous?.at||0)+1)};
     if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
-    if(review&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
+    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
     return r;
   }
   function set(id,value){const v=read();id=HazzardMCQ.currentId(id);v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};return write(v);}
@@ -68,22 +71,24 @@ window.HazzardReview = (() => {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
     return catalogDue(all).filter(id=>past.has(id));
   }
-  // Home and Practice open the same due list. A history entry remembers the
-  // displayed question and answers without touching the older stored batch.
+  // Home and Practice open the same due list, at most the daily size setting
+  // (10, 30 or 50). A history entry remembers the displayed question and
+  // answers without touching the older stored batch.
+  function dailySize(){try{return read().settings.size;}catch{return 30;}}
   function todayBatch(all, official=false){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),saved=history.state?.hazzardDueQueue;
     if(saved?.scope!==(official?"official":"today")||saved?.day!==today||!Array.isArray(saved.ids)||!saved.ids.every(idOK)){
-      return {scope:official?"official":"today",day:today,ids:dueIds,position:0,answers:{}};
+      return {scope:official?"official":"today",day:today,ids:dueIds.slice(0,dailySize()),totalDue:dueIds.length,position:0,answers:{}};
     }
     const ids=[...new Set(saved.ids.map(HazzardMCQ.currentId))],remaining=new Set(dueIds);
     const records=HazzardMCQ.readStore().answers,answers={};
     for(const id of ids)if(!remaining.has(id)&&records[id]?.checked)answers[id]=records[id];
     const position=Number.isInteger(saved.position)?Math.max(0,Math.min(saved.position,ids.length)):0;
-    return {scope:official?"official":"today",day:today,ids,position,answers};
+    return {scope:official?"official":"today",day:today,ids,totalDue:dueIds.length,position,answers};
   }
   function rememberToday(batch){
     const {day,ids,position,scope}=batch;
     history.replaceState({...history.state,hazzardDueQueue:{day,ids,position,scope}},'');
   }
-  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,catalogDue,officialDue,todayBatch,rememberToday,result,set};
+  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,dailySize,catalogDue,officialDue,todayBatch,rememberToday,result,set};
 })();

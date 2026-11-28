@@ -37,4 +37,11 @@
 .drug-row-caption .drug-class,.drug-row-caption small {font-size:inherit;color:inherit}
 .drug-row-caption small {white-space:nowrap}
 .drug-row-caption small::before {content:'·';margin-inline-end:.45em}
-@media(max-width:380px){#libraryHeader #drugSearch {padding-inline:5px}}
+#copy.drug-index .drug-body a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;padding:4px 0;box-sizing:border-box}
+#copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
+#copy.drug-index .drug-body .drug-loading{min-height:72px;color:var(--muted);padding-top:8px}
+#chapterHeader .library-header #drugSearch{font-size:clamp(14px,var(--type-control),16px)}
+@media(max-width:380px){
+  #chapterHeader .library-header{gap:6px}
+  #chapterHeader .library-header #drugSearch{padding-inline:6px;font-size:14px}
+}
