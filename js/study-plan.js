@@ -11,7 +11,7 @@ window.HazzardPlan = (() => {
   const idOK = id => /^mcq-[a-f0-9]{24}$/.test(id);
   const empty = () => ({version: 1, examDate: null, examAt: 0, errors: {}, timer: null});
   function validTimer(t) {
-    return t === null || record(t) && stamp(t.paperAt) && Number.isInteger(t.limit) && t.limit > 0 && stamp(t.start) && typeof t.done === 'boolean' && stamp(t.at);
+    return t === null || record(t) && stamp(t.paperId) && Number.isInteger(t.limit) && t.limit > 0 && stamp(t.start) && typeof t.done === 'boolean' && stamp(t.at);
   }
   function valid(v) {
     return record(v) && v.version === 1 && Object.keys(v).every(k => ['version', 'examDate', 'examAt', 'errors', 'timer'].includes(k)) &&
@@ -69,13 +69,15 @@ window.HazzardPlan = (() => {
     v.errors[id] = next; return write(v);
   }
   function timer() { return safeRead()?.timer || null; }
-  function startTimer(paperAt, questions, pace) {
+  // A paper is identified by a hash of its question ids.
+  function paperId(ids) { let h = 2166136261; for (const c of ids.join(',')) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return h; }
+  function startTimer(id, questions, pace) {
     const v = read(), now = Date.now();
-    v.timer = {paperAt, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
+    v.timer = {paperId: id, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
     return write(v);
   }
-  function stopTimer(paperAt, clear = false) {
-    const v = read(); if (!v.timer || v.timer.paperAt !== paperAt) return v;
+  function stopTimer(id, clear = false) {
+    const v = read(); if (!v.timer || v.timer.paperId !== id) return v;
     v.timer = clear ? null : {...v.timer, done: true, at: Math.max(Date.now(), v.timer.at + 1)};
     return write(v);
   }
@@ -103,5 +105,5 @@ window.HazzardPlan = (() => {
   addEventListener('hazzard-plan-change', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, startTimer, stopTimer, clock, daysBetween, syncSettings};
+  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, stopTimer, clock, daysBetween, syncSettings};
 })();

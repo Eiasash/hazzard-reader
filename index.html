@@ -902,7 +902,8 @@ async function sortChapterRows(){
       try{
         const {stats,evidence,law}=await HazzardStudyHome.libraryStats(),m=mode==='weak'?HazzardStats.model(stats):null;
         for(const row of rows){
-          const id=row.dataset.chapterRow,total=HazzardEvidence.counts(evidence,id).reduce((sum,[,n])=>sum+n,0);
+          // Israeli law has no study-id map; its exam count is its official questions with a sitting.
+          const id=row.dataset.chapterRow,total=id==='law'?[...new Set(law.map(HazzardMCQ.currentId))].filter(q=>evidence.questions[q]).length:HazzardEvidence.counts(evidence,id).reduce((sum,[,n])=>sum+n,0);
           asked.set(id,total);
           if(m){
             const ids=new Set((id==='law'?law:HazzardEvidence.studyIds(evidence,id)).map(HazzardMCQ.currentId));

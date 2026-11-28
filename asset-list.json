@@ -5953,8 +5953,8 @@
     },
     {
       "url": "./css/study-plan.css",
-      "sha256": "add344dec260f6fe3e11295f1f0e2ecc077c16c82829e265f16533ee91a0f577",
-      "bytes": 3372
+      "sha256": "6866763f1dd71b826c1efe745efd1cff194cae22dce7eb259fb86d0f043cfbc5",
+      "bytes": 3552
     },
     {
       "url": "./data/changelog.json",
@@ -9853,8 +9853,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "6e48432a371929b491dd08572e0d0905bc39c9a6b54fdddceae3eb86996849e2",
-      "bytes": 365438
+      "sha256": "b00d61f0dcb1385d54250526dfe04825cfd247973937aa43f3780d6ef91765c8",
+      "bytes": 365636
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -9913,8 +9913,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "02e9fec1c86710c101f862ab80c1423b34c1117dff28808e3aa4ff935a41c329",
-      "bytes": 192746
+      "sha256": "79b94d50cb7172c10f593f5b3aaa4cf43f4cdad383f0017c9bfef7bbf9227862",
+      "bytes": 192834
     },
     {
       "url": "./js/memory-aids.js",
@@ -9998,8 +9998,8 @@
     },
     {
       "url": "./js/study-plan.js",
-      "sha256": "425032affefbc7a9d3fd58cbd6cb1004aa7a9a703cdcf550c4c29eb99e9b2c04",
-      "bytes": 6791
+      "sha256": "5f1866d63c0ea21a29d27fa0b450bc46c96243d50f11f6c199246246c2bdb2f6",
+      "bytes": 6988
     },
     {
       "url": "./manifest.json",
