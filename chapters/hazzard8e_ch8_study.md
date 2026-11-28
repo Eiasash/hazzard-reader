@@ -94,6 +94,16 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - Ask about depressed mood and loss of interest over **2 weeks** (<a href="?chapter=8#p123">p123</a>).
 
+- Clinical Frailty Scale: **nine** levels, from very fit at level **1** to terminally ill at level **9** (<a href="?chapter=8#p123">p123</a>).
+
+- CFS level **6** (moderate frailty): help with all outside activities and with keeping house, and help with bathing; level **7** (severe frailty): completely dependent for personal care; level **9**: life expectancy **<6 months** in people not otherwise living with severe frailty (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>).
+
+- Timed Up and Go: rise from an arm chair, walk **3 m (10 ft)**, turn, walk back and sit; longer than **12 seconds** should receive further evaluation (<a href="?chapter=8#p121">p121</a>).
+
+- Whispered voice test: **three to six** random words whispered with the examiner behind the patient; patients fail if they are unable to repeat **half** of the whispered words correctly (<a href="?chapter=8#p119">p119</a>).
+
+- PHQ-9 score of more than **10**: sensitivity **88%** and specificity **88%** for major depression; Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
+
 ## Israeli context
 
 **מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).

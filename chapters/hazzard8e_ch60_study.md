@@ -156,6 +156,20 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 - In the US about **25%** of people with dementia receive care from nonfamily caregivers (eg, home health aides), who may not always receive the necessary dementia-care training (<a href="?chapter=60#p925">p925</a>).
 
+- NPS are seen in up to **98%** of patients with dementia (<a href="?chapter=60#p919">p919</a>).
+
+- Up to **50%** of individuals with dementia will suffer from depression over the course of their illness (<a href="?chapter=60#p923">p923</a>).
+
+- Psychotic symptoms occur in **20% to 30%** of patients with AD and in over **50%** of patients with DLB or Parkinson disease dementia (<a href="?chapter=60#p923">p923</a>).
+
+- Antipsychotic with no significant response after a **4-week** period: taper and withdraw; assess at least every month during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
+
+- Olanzapine **2.5–10 mg**; haloperidol **0.5–5** mg; clozapine **6.25–75 mg**, weekly blood draws for agranulocytosis in the first **6 months** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>).
+
+- Citalopram initial **5–10** mg, max **20** mg daily; QTc prolongation at doses **> 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+
+- Sertraline initial **25** mg, max **200** mg daily (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+
 ## Israeli context
 
 **התנגדות לרחצה.** משרד הבריאות מציע לבחור שעה שבה האדם רגוע או רגיל להתרחץ. אם הוא מסרב גם לאחר שינוי הגישה, אפשר להציע רחצה בעזרת ספוג או מטלית בחדר אחר. כך ממשיכים לדאוג להיגיינה בלי להתעקש על המקלחת שמפחידה אותו. משרד הבריאות, ״שינויים התנהגותיים אצל אנשים עם דמנציה״, 18.12.2023, הסעיפים העוסקים ברחצה ובהתנגדות מוחלטת למקלחת. [משרד הבריאות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/severe-dementia-care/behavior-issues/)

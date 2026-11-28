@@ -10,6 +10,7 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 - Older adults are underrepresented in treatment trials; consider function, comorbidity, toxicity and social support, and refer early for oncology input. (p. 1435)
 <a id="p1437"></a>
 - Older adults appear to have more right-sided CRC, obstruction and perforation; stage distribution is similar to younger adults. Men treated with curative radiotherapy for localized prostate cancer have a reported **70% higher risk** of cancer in the previously irradiated bowel (pp1437–1438).
+- Of the proposed chemopreventive agents for colorectal neoplasia, aspirin has been the most widely studied; its regular use appears to confer a significant risk reduction (**relative risk 0.56–0.68**) (p1438).
 - Individualize CRC screening; stopping may be reasonable when life expectancy is shorter than the **5-10 years** for polyp-to-cancer progression. (p. 1440)
 
 ### Management
@@ -23,6 +24,7 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 - Liver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection.
 <a id="p1449"></a>
 - Esophageal surgery evidence is mixed: most, but not all, studies suggest age alone is not limiting; assess fitness and cardiopulmonary risk. For Barrett-associated adenocarcinoma, evidence on whether incidence increases with advanced age is conflicting (p1449).
+- Barrett esophagus with high-grade dysplasia is a preneoplastic lesion (Chapter 85, p1324). There is no evidence that long-term PPI therapy increases the risk of neoplastic degeneration in Barrett esophagus; in a meta-analysis of observational studies, long-term PPI use was associated with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia in Barrett esophagus (Chapter 85, p1322).
 
 ### Drugs & supportive care
 - Olaparib **300 mg twice daily**: POLO maintenance after at least **16 weeks** of continuous first-line platinum without progression in germline BRCA-mutated metastatic pancreatic cancer; improved progression-free survival, but interim overall survival did not differ. (p. 1446)
@@ -97,6 +99,8 @@ In advanced gastric cancer, consider renal function when using a platinum drug. 
 ### Liver, esophagus, biliary tract and anal tumors
 
 For hepatocellular carcinoma, choice of therapy depends on the liver as well as the tumor. A small liver-confined tumor in a person with usable hepatic reserve may allow curative-intent resection, transplantation or ablation. Embolization can be considered when surgery is less suitable. By contrast the SHARP study enrolled patients with inoperable HCC and Child–Pugh A cirrhosis. Sorafenib prolonged median overall survival to **10.7 months** compared with **7.9 months** on placebo. This result in advanced disease does not establish superiority over local therapy in a resectable patient, or equivalent safety in more severe hepatic decompensation (p1448–1449).
+
+Systemic therapy for HCC now includes first- and second-line tyrosine kinase inhibitors as well as immunotherapy. The REFLECT study of lenvatinib showed similar survival among the **43%** of participants aged **65 or older** compared with younger adults; hand-foot syndrome appears higher in older adults on sorafenib, hypertension higher on lenvatinib. Second-line therapy now includes regorafenib when sorafenib is no longer effective, based on the RESORCE study. Cabozantinib also appears to have a similar overall and progression-free survival benefit regardless of age (p1448–1449).
 
 > Current practice (not the book): For eligible patients with advanced HCC, preserved hepatic function and good performance status, first-line systemic options include atezolizumab with bevacizumab or durvalumab with tremelimumab. Evaluate and manage variceal bleeding risk before bevacizumab. [AASLD HCC guidance, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/).
 

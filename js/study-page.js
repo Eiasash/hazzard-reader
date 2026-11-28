@@ -236,6 +236,10 @@ window.HazzardStudyPage = (() => {
       numbers.before(box);box.append(numbers);
       while(box.nextElementSibling&&!box.nextElementSibling.matches('h2,.chapter-nav'))box.append(box.nextElementSibling);
       numbersBox=box;
+      // Key numbers open the page, right under the overview. Highlight units were registered
+      // before this move, so saved marks keep their ids.
+      const first=headings.find(h=>h!==numbers);
+      if(first&&first.parentElement===copy&&box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING)first.before(box);
     }
     const test=headings.find(h=>sourceText(h)==='Test yourself');
     if(test){

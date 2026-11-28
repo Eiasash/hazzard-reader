@@ -144,6 +144,22 @@ Chronic indwelling catheter: reserve for urinary retention causing overflow inco
 
 - Bladder pressure stays **≤ 15 cm H₂O** during filling (<a href="?chapter=47#p701">p701</a>).
 
+- First urge to void generally at **150 to 350 mL**; normal capacity **300 to 600 mL**; urine flow typically over less than **2 minutes** (<a href="?chapter=47#p701">p701</a>).
+
+- Involuntary bladder contractions are found in **40% to 75%** of older incontinent patients (<a href="?chapter=47#p701">p701</a>).
+
+- PVR less than **100 mL** without straining generally reflects adequate emptying; greater than **200 mL** is abnormal; **100 to 200 mL** is interpreted with the symptoms (<a href="?chapter=47#p707">p707</a>).
+
+- Refer for further evaluation with a postvoid residual **≥ 200 mL** (<a href="?chapter=47#book-table-47-7">Table 47-7</a>, <a href="?chapter=47#p708">p708</a>).
+
+- Cough stress test: standing, bladder at about half-capacity (**200 mL**) (<a href="?chapter=47#p705">p705</a>).
+
+- Pelvic floor exercises: eg, three sets daily of **15** contractions, building from **3 to 10 seconds** (<a href="?chapter=47#p709">p709</a>).
+
+- Prompted voiding every **2 hours** during the day; **25% to 40%** of nursing home residents respond, identified by a **3-day** trial (<a href="?chapter=47#p711">p711</a>).
+
+- Mirabegron **25–50 mg** once daily (<a href="?chapter=47#book-table-47-12">Table 47-12</a>, <a href="?chapter=47#p712">p712</a>).
+
 ## Israeli context
 
 **מתי אומדים שליטה על הסוגרים?** חוזר מינהל האחיות 248/2025 עוסק באי־שליטה תפקודית. באשפוז אקוטי מבצעים אומדן בקבלה, בשינוי מצב ובשחרור. באשפוז תת־אקוטי או ממושך יש להשלים את אומדן הקבלה בתוך 72 שעות. חוזרים על האומדן לפחות אחת לשנה, בשינוי מצב, לפי שיקול דעת האחות או מדיניות המוסד ובשחרור. לבני 65 ומעלה בקהילה מומלץ אומדן שנתי בביקור תקופתי. אחרי שחרור עם צנתר שתן חדש יש לבצע אומדן בקהילה תוך עשרה ימים. החריגים מפורטים מתחת לטבלה. [משרד הבריאות, 02.11.2025, עמ׳ 3, טבלת ״אומדן אי שליטה״](https://www.gov.il/BlobFolder/policy/nd248-2025/he/files_circulars_nd_nd248-2025.pdf#page=3).

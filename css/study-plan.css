@@ -1,0 +1,46 @@
+/* v348: exam date, pace chip, error log, timed papers, saved drill, weak spots, cram. */
+.settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 8px;margin-block:var(--s2,8px);font-family:var(--ui)}
+.settings-exam-date label{font-weight:500}
+.settings-exam-date input{min-height:40px;min-width:0;max-width:100%;font:inherit;color:var(--ink);background:var(--page);border:1px solid var(--rule);border-radius:var(--radius,6px);padding:0 8px}
+.settings-exam-date .meta{grid-column:1/-1;margin:0}
+
+.mcq-pace{display:inline-flex;align-items:center;min-height:28px;padding:0 8px;border-radius:999px;border:1px solid var(--rule);color:var(--muted);font:500 var(--type-label,.85rem)/1 var(--ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mcq-pace.is-slow{color:#8a5300;border-color:#d79a2b;background:#fff4dc}
+:root[data-theme="dark"] .mcq-pace.is-slow{color:#ffd28a;border-color:#b07a1f;background:#3a2a0c}
+
+.mcq-result-saved{margin:10px 0}
+.mcq-error-log{margin:12px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:var(--radius,6px);background:var(--surface);font-family:var(--ui)}
+.mcq-error-ask{margin:0 0 6px;font-weight:600}
+.mcq-error-tags{display:flex;flex-wrap:wrap;gap:6px}
+.mcq-error-tags button{min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--rule);background:var(--page);color:var(--ink);font:500 var(--type-label,.9rem)/1.2 var(--ui)}
+.mcq-error-tags button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.mcq-error-log input{display:block;box-sizing:border-box;inline-size:100%;margin-top:8px;min-height:40px;padding:0 10px;font:inherit;color:var(--ink);background:var(--page);border:1px solid var(--rule);border-radius:var(--radius,6px)}
+
+.paper-progress .mock-clock{font-variant-numeric:tabular-nums;font-weight:600}
+.paper-progress .mock-clock.is-low{color:#b3261e}
+:root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}
+
+.nb-drill{margin:0 0 var(--s2,8px)}
+.nb-drill a.primary{display:block;text-align:center;padding:10px 12px;border-radius:var(--radius,6px);text-decoration:none}
+.nb-error-list{margin:0;padding:0}
+.nb-error-row,.cram-errors a{display:flex;flex-direction:column;gap:2px;padding:8px 0;text-decoration:none;color:var(--ink)}
+.nb-error-row small,.cram-errors small{color:var(--muted)}
+
+.stats-drill{margin:0 0 10px}
+.stats-drill a.primary{display:inline-block;padding:8px 12px;border-radius:var(--radius,6px);text-decoration:none}
+.stats-drill a[aria-busy="true"]{opacity:.6}
+.stats-exam-weight{display:block;margin-block:2px}
+.stats-more>summary{cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:500}
+
+#homeExamPace{margin:0 0 6px}
+
+.cram-countdown{margin:0 0 8px;font:600 var(--type-control,1rem)/1.3 var(--ui)}
+.cram-section{margin:0 0 16px}
+.cram-section h2{font-size:1.05em;margin:0 0 6px}
+.cram-section a.primary{display:inline-block;padding:8px 12px;border-radius:var(--radius,6px);text-decoration:none}
+.cram-card{border-block-end:1px solid var(--rule)}
+.cram-card>summary{cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:500;overflow-wrap:anywhere}
+.cram-card ul{margin:0 0 8px;padding-inline-start:1.2em}
+.cram-card li{overflow-wrap:anywhere}
+.cram-numbers{overflow-wrap:anywhere}
+.cram-numbers table{display:block;max-width:100%;overflow-x:auto}

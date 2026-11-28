@@ -1,0 +1,107 @@
+/* Exam date, error log and the timed-paper clock share one new store.
+   Nothing here reads or rewrites an older key. With no exam date, nothing is capped. */
+window.HazzardPlan = (() => {
+  const KEY = 'hazzard-study-plan-v1';
+  const TAGS = [['fact', 'Didn’t know it'], ['number', 'Number or cutoff'], ['law', 'Law or guideline'], ['misread', 'Misread the question']];
+  const TAG_IDS = new Set(['', ...TAGS.map(([id]) => id)]);
+  const SUBSPEC_PACE = 144, BASIC_PACE = 96;
+  const record = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const stamp = n => Number.isFinite(n) && n >= 0;
+  const dateOK = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
+  const idOK = id => /^mcq-[a-f0-9]{24}$/.test(id);
+  const empty = () => ({version: 1, examDate: null, examAt: 0, errors: {}, timer: null});
+  function validTimer(t) {
+    return t === null || record(t) && stamp(t.paperAt) && Number.isInteger(t.limit) && t.limit > 0 && stamp(t.start) && typeof t.done === 'boolean' && stamp(t.at);
+  }
+  function valid(v) {
+    return record(v) && v.version === 1 && Object.keys(v).every(k => ['version', 'examDate', 'examAt', 'errors', 'timer'].includes(k)) &&
+      (v.examDate === null || dateOK(v.examDate)) && stamp(v.examAt) && record(v.errors) &&
+      Object.entries(v.errors).every(([id, e]) => idOK(id) && record(e) && TAG_IDS.has(e.tag) && typeof e.rule === 'string' && e.rule.length <= 300 && stamp(e.at)) &&
+      (v.timer === undefined || validTimer(v.timer));
+  }
+  function canonical(v) { return {...empty(), ...v, errors: {...v.errors}, timer: v.timer ?? null}; }
+  function merge(a, b) {
+    a = canonical(a); b = canonical(b);
+    const errors = {...b.errors};
+    for (const [id, e] of Object.entries(a.errors)) if (!errors[id] || e.at >= errors[id].at) errors[id] = e;
+    const exam = a.examAt >= b.examAt ? a : b;
+    const timer = !a.timer ? b.timer : !b.timer ? a.timer : a.timer.at >= b.timer.at ? a.timer : b.timer;
+    return {version: 1, examDate: exam.examDate, examAt: exam.examAt, errors, timer};
+  }
+  function read() {
+    const v = HazzardStorage.readProtected(KEY, empty);
+    if (!valid(v)) throw Error('Study plan could not be read');
+    return canonical(v);
+  }
+  function safeRead() { try { return read(); } catch { return null; } }
+  function write(v) {
+    if (!valid(v)) throw Error('Study plan could not be saved');
+    HazzardStorage.setItem(KEY, JSON.stringify(v));
+    dispatchEvent(new Event('hazzard-plan-change'));
+    return v;
+  }
+  const day = (at = Date.now()) => HazzardReview.day(at);
+  const daysBetween = (from, to) => Math.round((Date.parse(to + 'T12:00:00Z') - Date.parse(from + 'T12:00:00Z')) / 86400000);
+  function examDate() { return safeRead()?.examDate || null; }
+  // Days left counts today; null when no date is set or the exam is past.
+  function daysLeft(now = Date.now()) {
+    const exam = examDate(); if (!exam) return null;
+    const left = daysBetween(day(now), exam);
+    return left > 0 ? left : null;
+  }
+  function setExamDate(value) {
+    if (value !== null && !dateOK(value)) throw Error('Enter a valid date');
+    const v = read(); v.examDate = value; v.examAt = Math.max(Date.now(), v.examAt + 1); return write(v);
+  }
+  // Review dates land no later than two days before the exam, never before tomorrow.
+  function capDue(due, today) {
+    const exam = examDate(); if (!exam || typeof due !== 'string' || exam <= today) return due;
+    const last = HazzardReview.plus(exam, -2), tomorrow = HazzardReview.plus(today, 1);
+    if (due <= last) return due;
+    return last > tomorrow ? last : tomorrow;
+  }
+  function errorFor(id) { const e = safeRead()?.errors[id]; return e && (e.tag || e.rule) ? e : null; }
+  function errors() { const v = safeRead(); return v ? Object.entries(v.errors).filter(([, e]) => e.tag || e.rule).map(([id, e]) => ({id, ...e})).sort((a, b) => b.at - a.at) : []; }
+  function setError(id, {tag, rule}) {
+    const v = read(), old = v.errors[id] || {tag: '', rule: '', at: 0};
+    const next = {tag: tag ?? old.tag, rule: String(rule ?? old.rule).replace(/\s+/g, ' ').trim().slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
+    if (next.tag === old.tag && next.rule === old.rule) return v;
+    v.errors[id] = next; return write(v);
+  }
+  function timer() { return safeRead()?.timer || null; }
+  function startTimer(paperAt, questions, pace) {
+    const v = read(), now = Date.now();
+    v.timer = {paperAt, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
+    return write(v);
+  }
+  function stopTimer(paperAt, clear = false) {
+    const v = read(); if (!v.timer || v.timer.paperAt !== paperAt) return v;
+    v.timer = clear ? null : {...v.timer, done: true, at: Math.max(Date.now(), v.timer.at + 1)};
+    return write(v);
+  }
+  function syncSettings() {
+    const input = document.getElementById('examDateInput'), clear = document.getElementById('examDateClear'), note = document.getElementById('examDateNote');
+    if (!input) return;
+    const value = examDate() || '', left = daysLeft();
+    if (document.activeElement !== input) input.value = value;
+    clear.hidden = !value;
+    note.textContent = !value ? 'Optional. When set, no review is scheduled after it.' : left ? left + (left === 1 ? ' day' : ' days') + ' left. No review is scheduled after this date.' : 'This date has passed. Reviews follow their normal intervals.';
+  }
+  addEventListener('DOMContentLoaded', () => {
+    const input = document.getElementById('examDateInput'); if (!input) return;
+    input.min = HazzardReview.day();
+    input.addEventListener('change', () => {
+      try { setExamDate(input.value || null); } catch { document.getElementById('examDateNote').textContent = 'The date could not be saved.'; return; }
+      syncSettings();
+    });
+    document.getElementById('examDateClear').addEventListener('click', () => {
+      try { setExamDate(null); } catch { return; }
+      input.value = ''; syncSettings();
+    });
+    syncSettings();
+  });
+  addEventListener('hazzard-plan-change', syncSettings);
+  addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
+  const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
+  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, startTimer, stopTimer, clock, daysBetween, syncSettings};
+})();

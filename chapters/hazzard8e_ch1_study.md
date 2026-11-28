@@ -124,6 +124,8 @@ The ethical question is not merely how long life could be prolonged. Consider wh
 
 - Genetic factors account for about **15–20%** of human lifespan variation; disease susceptibility and longevity are difficult to separate (<a href="?chapter=1#p17">p17</a>-<a href="?chapter=1#p19">19</a>).
 
+- Rats fed a diet containing much reduced levels of the essential amino acid methionine live **40%** longer than rats on a standard diet; they are not calorically restricted and eat more calories per gram of lean body mass (<a href="?chapter=1#p6">p6</a>-<a href="?chapter=1#p7">7</a>).
+
 ## Israeli context
 
 <div dir="rtl" lang="he">

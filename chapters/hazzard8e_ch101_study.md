@@ -8,8 +8,12 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - 2010 ACR/EULAR criteria (**Table 101-1**): joint involvement + serology + acute-phase reactants + duration; **score > 6** = definite RA (p1608)
   > Current practice (not the book): the original 2010 ACR/EULAR criteria require a score of ≥6/10 (a score of exactly 6 qualifies) — Aletaha et al., Arthritis Rheum 2010, Table 3.
+- Entry criterion: at least **1** joint with definite clinical synovitis, not better explained by another disease (Table 101-1, p1608)
+- Table 101-1 domain points (p1608): joints — 1 large **0**, 1–3 large **1**, 1–3 small **2**, 4–10 small **3**, >10 joints (at least 1 small) **5**; serology — negative RF and ACPA **0**, low-positive **2**, high-positive **3**; acute-phase reactants — normal **0**, abnormal CRP or ESR **1**; duration — <6 weeks **0**, **≥6 weeks** **1**
+  > *[sic — the 2010 ACR/EULAR table scores 2–10 large joints as one point; the book's "1–3 large joints" row overlaps its zero-point row.]* [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046)
 - Criteria cohorts had mean age **46–58 yr** — usefulness for diagnosing **LORA (late-onset RA, >60 yr)** is unvalidated (p1607)
 - Anti-CCP: **70–78%** sensitive, **88–96%** specific for RA — more specific than IgM RF, and unlike RF does not rise with normal aging (p1608)
+- Anti-CCP antibodies are as sensitive (**70%–78%**) as IgM RF in early and fully established disease, and more specific (p1608)
 
 ## RA — epidemiology
 
@@ -22,6 +26,8 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 <span data-exam-page="1610"></span>
 
 - Acute onset, **oligoarticular (2–6 joints)**, large/proximal joints, systemic symptoms (weight loss), absent nodules, sicca common, high ESR, often RF-negative
+- As in younger patients, patients with LORA who are seropositive for RF have more severe clinical disease, more bony erosions on x-ray, worse functional outcome and increased mortality (p1610)
+- Erythrocyte sedimentation rate (ESR) normally increases with age, especially in women; elevated ESR is also more common in LORA (p1610)
 - **RS3PE** syndrome: remitting seronegative symmetric synovitis with pitting edema; older men **2–3:1**, negative RF/ANA, responds to low-dose prednisone (p1610–1611)
 - In one small study, anti-CCP **65%** positive in LORA vs **0%** in PMR or healthy older adults — may be useful to separate LORA from PMR (p1611)
 
