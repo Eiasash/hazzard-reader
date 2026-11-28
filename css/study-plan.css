@@ -1,16 +1,17 @@
 /* v348: exam date, pace chip, error log, timed papers, saved drill, weak spots, cram. */
-.settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 8px;margin-block:var(--s2,8px);font-family:var(--ui)}
+.settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 8px;margin-block:var(--s2,8px);padding:14px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;font-family:var(--ui)}
 .settings-exam-date label{font-weight:500}
 .settings-exam-date input{min-height:40px;min-width:0;max-width:100%;font:inherit;color:var(--ink);background:var(--page);border:1px solid var(--rule);border-radius:var(--radius,6px);padding:0 8px}
 .settings-exam-date .meta{grid-column:1/-1;margin:0}
 
-.mcq-pace{display:inline-flex;align-items:center;min-height:28px;padding:0 8px;border-radius:999px;border:1px solid var(--rule);color:var(--muted);font:500 var(--type-label,.85rem)/1 var(--ui);font-variant-numeric:tabular-nums;white-space:nowrap}
-.mcq-pace.is-slow{color:#8a5300;border-color:#d79a2b;background:#fff4dc}
-:root[data-theme="dark"] .mcq-pace.is-slow{color:#ffd28a;border-color:#b07a1f;background:#3a2a0c}
+.mcq-pace{margin-inline-start:8px;color:var(--muted);font:500 var(--type-label,.85rem)/1 var(--ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mcq-pace.is-slow{color:#8a5300}
+:root[data-theme="dark"] .mcq-pace.is-slow{color:#ffd28a}
 
 .mcq-result-saved{margin:10px 0}
 .mcq-error-log{margin:12px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:var(--radius,6px);background:var(--surface);font-family:var(--ui)}
 .mcq-error-ask{margin:0 0 6px;font-weight:600}
+.mcq-error-saved{margin-inline-start:6px;color:var(--muted);font-weight:400;font-size:var(--type-label,.85rem)}
 .mcq-error-tags{display:flex;flex-wrap:wrap;gap:6px}
 .mcq-error-tags button{min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--rule);background:var(--page);color:var(--ink);font:500 var(--type-label,.9rem)/1.2 var(--ui)}
 .mcq-error-tags button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -23,9 +24,9 @@
 .nb-drill a.primary,.stats-drill a.primary,.cram-section a.primary{background:var(--accent);color:var(--page);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
 .nb-drill{margin:0 0 var(--s2,8px)}
 .nb-drill a.primary{display:block;text-align:center;padding:10px 12px;border-radius:var(--radius,6px);text-decoration:none}
-.nb-error-list{margin:0;padding:0}
-.nb-error-row,.cram-errors a{display:flex;flex-direction:column;gap:2px;padding:8px 0;text-decoration:none;color:var(--ink)}
-.nb-error-row small,.cram-errors small{color:var(--muted)}
+.nb-error-note{display:block;color:var(--muted);font-size:.8em}
+.cram-errors a{display:flex;flex-direction:column;gap:2px;padding:8px 0;text-decoration:none;color:var(--ink)}
+.cram-errors small{color:var(--muted)}
 
 .stats-drill{margin:0 0 10px}
 .stats-drill a.primary{display:inline-block;padding:8px 12px;border-radius:var(--radius,6px);text-decoration:none}

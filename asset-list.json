@@ -1,5 +1,5 @@
 {
-  "version": "v349",
+  "version": "v350",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -5908,8 +5908,8 @@
     },
     {
       "url": "./css/mcq.css",
-      "sha256": "c93087104776cc5f4936b03ff43ca64397ab021220b08c95f8bb8303b720d1f3",
-      "bytes": 42552
+      "sha256": "7f69845dbf05a914b2bfc1814e985d3659d24c45562a620101bec83753fdffe9",
+      "bytes": 42449
     },
     {
       "url": "./css/memory-aids.css",
@@ -5918,18 +5918,18 @@
     },
     {
       "url": "./css/practice.css",
-      "sha256": "f4667582d13943b6f501e93283e8e7be6021e7286ae7d385fe052a3964973b1c",
-      "bytes": 24143
+      "sha256": "b5fe27cddf92e71366f69304263b50d0956769293965c8a30d8251d8eb43f15c",
+      "bytes": 24273
     },
     {
       "url": "./css/reader-accessibility.css",
-      "sha256": "b04b94eeec9c59bc9ba5a0507c6f843a979561e48a4b2b5902ca60af74ea3611",
-      "bytes": 12161
+      "sha256": "378ee80509b2357924e40888845ce5773c3af8ea7b855a717ca6fcb0386ac423",
+      "bytes": 12420
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "5098e1bf21a8dea957efed1e5b20d0d612b7ad143715d736686c5fef764f3edf",
-      "bytes": 31734
+      "sha256": "9550eb5ad0fa5f39fd4904f8e8b0db1f131fac2dd0bfca9471486b2862af206a",
+      "bytes": 31949
     },
     {
       "url": "./css/reader-sections.css",
@@ -5938,8 +5938,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "916d0c51a5f8dc9eea2adb2e6db21f4b4f1258c03ecb67669170d9e04c777a4a",
-      "bytes": 29652
+      "sha256": "3f184329872208efa02a22f19e1eecefaa99aa615058ac11fc05ce6206de271e",
+      "bytes": 29697
     },
     {
       "url": "./css/reading-companion.css",
@@ -5953,13 +5953,13 @@
     },
     {
       "url": "./css/study-plan.css",
-      "sha256": "6866763f1dd71b826c1efe745efd1cff194cae22dce7eb259fb86d0f043cfbc5",
-      "bytes": 3552
+      "sha256": "e70ffda0cdf0a2e784f9a7374de336d1c272c6247c4fb79ba063fd7f875ddbc7",
+      "bytes": 3572
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "e4d1e9ce35a0d056506b721c3256e0654061c041259ba1634de0c030946911ab",
-      "bytes": 87321
+      "sha256": "9cbb9815cba8d17a728d91e1a610f467f275e05c678bd3f5e2fed496d3593c24",
+      "bytes": 87694
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -9853,8 +9853,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "842fe120a090c63481cb908911bcf93461db0b291588dc24c6391fe693961e1f",
-      "bytes": 365636
+      "sha256": "fb8c9c876b2a02e0ec13e4e7b928aff7cdcda49d0e2eebd72b344c99bf7c63e2",
+      "bytes": 364913
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -9873,8 +9873,8 @@
     },
     {
       "url": "./js/cram.js",
-      "sha256": "ab761568dfc7ba035b839326a82279af9f3c126fb370fa7ee9df6bd70a9c84d4",
-      "bytes": 4942
+      "sha256": "d84f3b127b604e60647676247cf65ba4913c526c320535d53716a206c1588b50",
+      "bytes": 4963
     },
     {
       "url": "./js/drug-index.js",
@@ -9913,8 +9913,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "79b94d50cb7172c10f593f5b3aaa4cf43f4cdad383f0017c9bfef7bbf9227862",
-      "bytes": 192834
+      "sha256": "d19e20d18174b690a391684d7ee9ea12b1e855a2f2e603e933cd98b423e2af12",
+      "bytes": 195453
     },
     {
       "url": "./js/memory-aids.js",
@@ -9953,7 +9953,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "0fdd872265a1aa66408967afadca07cc99dfee9d49f3f613771fd0e745409e5c",
+      "sha256": "6152b1212a9b8cfbe4f90b25c4c9ed0c0301c980c4c907cb92b572150f93835f",
       "bytes": 10069
     },
     {
@@ -9983,18 +9983,18 @@
     },
     {
       "url": "./js/stats.js",
-      "sha256": "93223a8bafea5b9f309ccfec0c48dda2eacaa085b579edfc04dbb1dc46176f9f",
-      "bytes": 17686
+      "sha256": "0139cebe1d97f1d80e62320ef027d09ce6a067fe153dcc50771280ad93c039b8",
+      "bytes": 18128
     },
     {
       "url": "./js/study-home.js",
-      "sha256": "82258dd43671a5ee464e8e3aaa6a5ac962e9a536a3ca32ec58bf6cb9f18d61b1",
-      "bytes": 7992
+      "sha256": "21514e2ae7542ea1265db58f0b44f5205dc71b5f04f918e6e4ce0f4bceb94423",
+      "bytes": 8000
     },
     {
       "url": "./js/study-page.js",
-      "sha256": "9c484a24833dbcaaa765b29865428b747b9c89d06bf96efd84288d0497368360",
-      "bytes": 14221
+      "sha256": "44f7a9a87e30693baf4c958b8d385b9307b5e36b146b93024dd9714baa1f9546",
+      "bytes": 14320
     },
     {
       "url": "./js/study-plan.js",
