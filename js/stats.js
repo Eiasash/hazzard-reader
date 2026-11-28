@@ -89,7 +89,8 @@ window.HazzardStats=(()=>{
   function overview(m){if(!m.ready)return '<p>unavailable - Answers, Review, Bad flags or Practice settings could not be read.</p>';const official=officialQuestions(m),r=m.measure(official);
     const coverage=officialCoverage(m),sub=coverage.subspecialty,missed=r.answered-r.clean;
     const missedLink=missed?'<a href="?chapter=bank&amp;statsFilter=official-misses#missed">'+missed+' missed or unsure</a>':'0 missed or unsure';
-    return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Official subspecialty coverage',sub.answered+' / '+sub.total+' answered · '+(sub.total-sub.answered)+' left')+donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink)+'</div>';
+    const accuracy=r.answered?donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink):'';
+    return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Official subspecialty coverage',sub.answered+' / '+sub.total+' answered · '+(sub.total-sub.answered)+' left')+accuracy+'</div>';
   }
   function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';const official=m.questions.filter(q=>q.kind==='past'),rows=[];
     for(const[id,name]of Object.entries(data.topics)){const list=official.filter(q=>M().membership(q).map(String).includes(id));rows.push({id,name,...m.measure(list)});}
