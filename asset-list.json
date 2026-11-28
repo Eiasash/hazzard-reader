@@ -1,5 +1,5 @@
 {
-  "version": "v344",
+  "version": "v345",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -858,8 +858,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch17_study.md",
-      "sha256": "0722dfe2d1259403813be2d880a61cc6deb11fd5f44b6d71b396e10456acbd95",
-      "bytes": 17740
+      "sha256": "f1e0a4d49740386ba15ab0b3630b7eb0e345bd251169d10ebe0b9a21d8955be3",
+      "bytes": 17775
     },
     {
       "url": "./chapters/hazzard8e_ch17_table-17-1_p239.webp",
@@ -1193,8 +1193,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch22_study.md",
-      "sha256": "d3e83038227bd8188a28b0a6fd0b9b83d0bd4c006062eeedc368a2151e0201f2",
-      "bytes": 18452
+      "sha256": "358cab7310096f30e1ec3d463aa986b49b55c5d17eb52c78d6a67b4ec2b0442c",
+      "bytes": 18522
     },
     {
       "url": "./chapters/hazzard8e_ch22_table-22-1_p304.webp",
@@ -1373,8 +1373,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch27_study.md",
-      "sha256": "0ee3053f6f032f3c33a79f8146c8702c6eb0123d90cdabc375e298bf7bcc3082",
-      "bytes": 31914
+      "sha256": "cd651fe08b66eeb5f0d14c4ba4293c13692459d291330e04c25424fa7b50b53f",
+      "bytes": 31949
     },
     {
       "url": "./chapters/hazzard8e_ch27_table-27-1_p372.webp",
@@ -1638,8 +1638,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch30_study.md",
-      "sha256": "da91b397f4571900fa2c5cfefe085984092ca8e0769376b97d19a289c985eecf",
-      "bytes": 22827
+      "sha256": "67ddacc1c656bcb25bf1a3f10403e57082447e34cc3112f6237637993e741f57",
+      "bytes": 22862
     },
     {
       "url": "./chapters/hazzard8e_ch30_table-30-10_p426.webp",
@@ -2198,8 +2198,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch37_study.md",
-      "sha256": "5e2b0a53c0883666de2881cd25c078046a24b9497980c632b7204847d58a7e72",
-      "bytes": 16155
+      "sha256": "5e161971b1746ccae260e07b2c74faf670904afc6f049a61e07ab8af16c32159",
+      "bytes": 16190
     },
     {
       "url": "./chapters/hazzard8e_ch37_table-37-1_p549.webp",
@@ -2763,8 +2763,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch47_study.md",
-      "sha256": "0584eadcb651092152fe00768a223f1257aa41efd5cfca3ab08bb7fb7242b659",
-      "bytes": 30364
+      "sha256": "e7f2cd4b535482e05388b3e3bed7dca933e019bd4c8d80bf4000099ec0fdacdf",
+      "bytes": 30399
     },
     {
       "url": "./chapters/hazzard8e_ch48_elder_mistreatment.md",
@@ -2818,8 +2818,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch49_study.md",
-      "sha256": "f96be858ff5e673ab3143604152755d6c0872c3a1d999abcdaf5b60fc46b6be2",
-      "bytes": 30659
+      "sha256": "a032d5e5cdae6e3c8be9a51462b5127b48d64dcfdc48c7d13cd64bd01cbba77e",
+      "bytes": 30694
     },
     {
       "url": "./chapters/hazzard8e_ch49_table-49-1_p730.webp",
@@ -3138,8 +3138,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch53_study.md",
-      "sha256": "e0dcb013cddb273005791bc856b85f41091f8ea88af30216e943be0431726930",
-      "bytes": 18886
+      "sha256": "c72e2e0686b8a3ecf64ccd721e25422e2a94b997ec0801055557209f69113b8b",
+      "bytes": 18921
     },
     {
       "url": "./chapters/hazzard8e_ch53_table-53-1_p802.webp",
@@ -3558,8 +3558,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch64_study.md",
-      "sha256": "ffbd2c0ea1e1da99a555594b173a86f7571e6a0a2422dadd4397d030bd115bf9",
-      "bytes": 26401
+      "sha256": "9852ec3b526f1357c469e0e961d05e37a3431b5785937c31ab501f306516c3c9",
+      "bytes": 26471
     },
     {
       "url": "./chapters/hazzard8e_ch64_table-64-1_p1001.webp",
@@ -3633,8 +3633,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch66_study.md",
-      "sha256": "9a40cdf9bae4f4547848b8e113af5b98403fbd0fddd34577f96e4670a13a0fe5",
-      "bytes": 28397
+      "sha256": "84f2f6f81f2814e94fefa779882870614ee94a70302f5911e8d566a22426c2dd",
+      "bytes": 28432
     },
     {
       "url": "./chapters/hazzard8e_ch66_table-66-1_p1031.webp",
@@ -3693,8 +3693,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch68_study.md",
-      "sha256": "0b804906fac78d40b8d2ceabbe799dc454457e2b8bacd6fc78877ed5855c0520",
-      "bytes": 38631
+      "sha256": "b6d7ab074ad320e68dde762040aecea8b3fe1728ac20d656464ec7485f8b206c",
+      "bytes": 38666
     },
     {
       "url": "./chapters/hazzard8e_ch68_table68-1_p1056.png",
@@ -4503,8 +4503,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch81_study.md",
-      "sha256": "819335d0622bb1f421ae90c4452df4de2d9a4cc2a2ff40898c9fd9524cb5b251",
-      "bytes": 32381
+      "sha256": "9b2f0aa8eb2378744f14f2052e18a717bf31fc4025e4ca2df318cbfcda48e074",
+      "bytes": 32451
     },
     {
       "url": "./chapters/hazzard8e_ch81_table81-10_p1249.png",
@@ -5473,8 +5473,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch94_study.md",
-      "sha256": "6a918ae38fb129f26d8488f846612160415a12f161e05429918ce122606941bd",
-      "bytes": 15917
+      "sha256": "5f4936ffaae1aece972f9c894961de5ab277d77231bcfa12e9ea8b151ddbc2d6",
+      "bytes": 15987
     },
     {
       "url": "./chapters/hazzard8e_ch94_table-94-1_p1480.webp",
@@ -5688,8 +5688,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch97_study.md",
-      "sha256": "198dcfaf280e27e5087c8dff7d6c10b5f623426d6434c535604611ed7b96ca7f",
-      "bytes": 33110
+      "sha256": "66eb9e2c9a76a18a8ec37a3037499d978b9ca44817cef23bac8843e78f8efccd",
+      "bytes": 33145
     },
     {
       "url": "./chapters/hazzard8e_ch97_table97-5_p1534.png",
@@ -5918,18 +5918,18 @@
     },
     {
       "url": "./css/practice.css",
-      "sha256": "9682785b4bbfb25c0e3adab7842a0bc3f1ef87c2cdf766aeed15880e0784aedf",
-      "bytes": 21619
+      "sha256": "f0ad8ab8965062587ddab7012f816f9ce9bf365cac33d3466f63a7fbeb6220fd",
+      "bytes": 23288
     },
     {
       "url": "./css/reader-accessibility.css",
-      "sha256": "5f8d73caabc67c699cf669fdcf16c08c6245b3e17f8da08ec0a3152f5f60f7e1",
-      "bytes": 12182
+      "sha256": "61886c22309ce81525f9634f3bdbd257669bdbc181296bf3bb64c1d413bfa687",
+      "bytes": 12186
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "9498ab3ee3db9ae9c96c82e001ceebecb9eaf3e46733754f424aaedb4841df49",
-      "bytes": 29096
+      "sha256": "152be2a939f5960ff84307eccd851d71310202b9d680a877e9406161149565a4",
+      "bytes": 29539
     },
     {
       "url": "./css/reader-sections.css",
@@ -5938,8 +5938,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "86d83011b04bbd02e9c8fd0658d7b6f6992348959540f5c1a2b5dd3907bb30c9",
-      "bytes": 30037
+      "sha256": "84409a02079a74a778a9065eaf31bbabe12620316b8b53e4a4e915fa05ce4a17",
+      "bytes": 29895
     },
     {
       "url": "./css/reading-companion.css",
@@ -5953,8 +5953,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "c17c2d5618fa33d52ac407721a5a8d2f8a45dc577139a4c133ea546e0ccf76ab",
-      "bytes": 85939
+      "sha256": "999e669815b200c999dccd71fef39dfda652f052788d006c3f735d727b8e790d",
+      "bytes": 86166
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -6433,13 +6433,13 @@
     },
     {
       "url": "./data/law-card-layout.json",
-      "sha256": "f2ac381e096bd7276c783b7d9e43b3bbbc1b05213907dc025cf949831c147242",
-      "bytes": 186853
+      "sha256": "47e14c8bae04dae27e983ba3c76308f5a916a6077708961bc7073247da2ccf34",
+      "bytes": 187001
     },
     {
       "url": "./data/law-cards.json",
-      "sha256": "516063961111c233250909b5e8bdc02c4c0eb4e94c8070319058bc104d8c1d92",
-      "bytes": 772878
+      "sha256": "f47f22a726845f143bb5316284f3f784b92d4da202ea1f763dc2a29ef92a191d",
+      "bytes": 773285
     },
     {
       "url": "./data/mark-units/1.json",
@@ -9848,8 +9848,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "871f0f5e5085a35fb5e279fb420b1a4e19464f487a2bd8de78e5e89edc66332e",
-      "bytes": 389912
+      "sha256": "8246bc8bef7d884a1550c5d81fdfa2d687690bf0bfe2e880d4ce3bed9c204caf",
+      "bytes": 368547
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -9858,13 +9858,13 @@
     },
     {
       "url": "./js/changed-questions.js",
-      "sha256": "e20b74a072312aa6d532b17a2329a4947144b3895f58b373dc5de366a2808b4d",
-      "bytes": 28384
+      "sha256": "2481595f04c92e54fb22aa89d8d0c5f2064afd75f45eff2b9098315a5eb23a56",
+      "bytes": 28621
     },
     {
       "url": "./js/chapter-content.js",
-      "sha256": "8e9be75ad8abe2f8270741df147eb71013b5c6a74b9767acdf214521c3fcc837",
-      "bytes": 23959
+      "sha256": "aa496a0a2ce7d95b8c53397a9df2da0f35244e13cad3f8eeb16172b66be96e87",
+      "bytes": 23698
     },
     {
       "url": "./js/drug-index.js",
@@ -9878,18 +9878,18 @@
     },
     {
       "url": "./js/exam-simulation.js",
-      "sha256": "876c9e473a1e65e127b28b06ed6b985399fa6e2e840b857516ad879e9063e597",
-      "bytes": 61073
+      "sha256": "f0ed1f4fdfb819d49ee92622a2beec9a096bcdd1914e6d9d213829c541dd90a6",
+      "bytes": 61062
     },
     {
       "url": "./js/flashcards.js",
-      "sha256": "d1a3789b6f9fdf84eb6d8f0452383362448f39894048a59793988434020a268b",
-      "bytes": 21479
+      "sha256": "ec4aae5b5559aa9ef72525d0944265728095ae7aee8dae0ba6cd173126f1ecb9",
+      "bytes": 21606
     },
     {
       "url": "./js/law-cards.js",
-      "sha256": "9df54981b76f4e9fdf2188bd3d189f831ef31615c662347459139b67218cd874",
-      "bytes": 10340
+      "sha256": "cc9f0b8354b7af83d83d903d04a66c0320a9e9058a736c2be4dab46c00b205df",
+      "bytes": 11193
     },
     {
       "url": "./js/marked.min.js",
@@ -9903,8 +9903,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "a6f03968046895c3e03831670954d20b56e508a6c11013e2155a60fd91cf5c8b",
-      "bytes": 185051
+      "sha256": "43974bf16e58bbd5e08acf23263eb8042ecf8aa7214f54fcdeb8a0c7f550751f",
+      "bytes": 184031
     },
     {
       "url": "./js/memory-aids.js",
@@ -9948,7 +9948,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "0a7760dc04d16b7f999b00b4b745f76628e552cf221d8c51b7cb97e7997aa2c7",
+      "sha256": "c70f0acc5dad9c6cfbfa505a61101d4ca53b22dd106ca3a5adec9ee2149fcf03",
       "bytes": 10230
     },
     {
@@ -9963,8 +9963,8 @@
     },
     {
       "url": "./js/reading-companion.js",
-      "sha256": "ce7ecb4cd50e49a4de810cdc15631131eb8cbd2823010ef3cc9923887cb4d178",
-      "bytes": 2423
+      "sha256": "257473b8f0f261557d0169ef385c420a5b2b375617e6c7dca2327a2582d8a611",
+      "bytes": 3040
     },
     {
       "url": "./js/search-terms.js",
@@ -9978,18 +9978,18 @@
     },
     {
       "url": "./js/stats.js",
-      "sha256": "bc045a1e8865d9689bcc5a75895672a2f71b3510e79deb62c87eea3bc2211d13",
-      "bytes": 22313
+      "sha256": "1bc9297d496bdb610ccfbeb76572b669ed441df11665dfb2dcb1c3bd55e27480",
+      "bytes": 14638
     },
     {
       "url": "./js/study-home.js",
-      "sha256": "0720155698ef32a1d99cfc9e5d2a230c3b86a7e0ab8c141526e0fdb3e97f1455",
-      "bytes": 10973
+      "sha256": "257792523cc630603c62f61c54bbd77e9491514669143f91760bb476ba4deb8d",
+      "bytes": 7323
     },
     {
       "url": "./js/study-page.js",
-      "sha256": "966611984147b1a7329c5ba7a93833f064e63fdc1ec8b4242fc68f2b5c8fca76",
-      "bytes": 11624
+      "sha256": "c7cc8b1b372022a34b13af582c10be72c7cf3f3cc0486dae8d8f62ec353f42f6",
+      "bytes": 12174
     },
     {
       "url": "./manifest.json",

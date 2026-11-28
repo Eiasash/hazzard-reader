@@ -9,11 +9,11 @@ Study summary of Chapter 81 — Chronic Obstructive Pulmonary Disease; the book 
 - Identify the bone and airway effects of long-term inhaled corticosteroids and distinguish direct toxicity from the risk of an injurious fall. [June 2023 Q75](?chapter=81#exam-p1253-mcq-0a8fce186272773039f15df2) and [May 2024 Q100](?chapter=81#exam-p1253-mcq-8a61d27740b818d564cb66db).
 - Choose tests that can change management during a winter exacerbation and recognize the three accepted options. [June 2025 Q77](?chapter=81#exam-p1259-mcq-1f85de60d97070cafa120390).
 - Choose acute therapy when dyspnea, sputum volume and purulence increase without respiratory acidosis. [September 2024 Q68](?chapter=81#exam-p1260-mcq-5db8763148c6144657ed06fc).
-- Identify the COPD drug whose toxicity can cause a seizure. [September 2024 Q55](?chapter=81#exam-p1252-mcq-d70f2a703a025f91d3f9a0c2). The IMA cites the start of Table 81-10 on p1249. The theophylline row is on p1252.
+- Identify the COPD drug whose toxicity can cause a seizure. [September 2024 Q55](?chapter=81#exam-p1252-mcq-d70f2a703a025f91d3f9a0c2). <cite class="study-locator">The IMA cites the start of Table 81-10 on p1249. The theophylline row is on p1252.</cite>
 - Explain how the fixed spirometric ratio can identify obstruction in an older adult whose result falls within the normal range for age. [June 2026 Q18](?chapter=81#exam-p1236-mcq-e53fe32921107e7f9d4490f5).
 - Recall the historical pneumococcal vaccine sequence for an 80-year-old and distinguish it from the Israeli schedule. [June 2023 Q85](?chapter=81#exam-p1256-mcq-6a3a4989b7a53b19593f44a7).
 - Select pulmonary rehabilitation after a hospitalization and recognize skeletal vulnerability in an older person with COPD. [2020 Q8](?chapter=81#asked-chapter) and [December 2021 Q91](?chapter=81#asked-chapter). Both are seventh-edition, chapter-level links.
-- Choose an antiemetic after initial treatments fail in advanced cancer. [September 2024 Q11](?chapter=81#exam-p1263-mcq-765f7737231c2578f2a85a38). The IMA names oncology chapter 88 and also cites the symptom-management table in chapter 81.
+- Choose an antiemetic after initial treatments fail in advanced cancer. [September 2024 Q11](?chapter=81#exam-p1263-mcq-765f7737231c2578f2a85a38). <cite class="study-locator">The IMA names oncology chapter 88 and also cites the symptom-management table in chapter 81.</cite>
 
 ## Home oxygen and acute ventilatory failure
 

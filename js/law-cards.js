@@ -67,15 +67,20 @@ window.HazzardLawCards = (() => {
         link.textContent = 'Study: ' + card.title;
         line.append(link); citations.append(line);
       }
-      if (studyOnly || host.querySelector('.law-question-links')) return;
+      if (studyOnly || host.querySelector('.law-question-links,.mcq-source-text a[data-law-source]')) return;
       const links = document.createElement('div'); links.className = 'exam-evidence law-question-links';
       for (const card of [...data.cards, ...(data.articles?.cards || [])].filter(c => teaches(c) && !isHarrisonCard(c) && (c.imaItem || c.articleItem || c.citedInPastPapers || c.questions.some(q => q.id === id && q.showBasis)) && c.questions.some(q => q.id === id))) {
         const link = document.createElement('a'); link.dir = 'auto';
         link.href = '?chapter=laws&lawCard=' + encodeURIComponent(card.id) + '#law-card-' + encodeURIComponent(card.id);
         link.textContent = card.id.startsWith('valve-') ? 'Study: ' + card.title : (card.articleItem ? 'IMA article ' + card.articleItem : card.imaItem ? 'IMA ' + card.imaItem : 'Cited source') + ' · ' + card.title;
         const question=card.questions.find(q=>q.id===id);
-        if(question.note)link.textContent+=' · '+question.note;
-        links.append(link);
+        const base=citations?.querySelector('.mcq-source-text');
+        if(base&&!card.articleItem&&!card.imaItem&&!card.id.startsWith('valve-')&&!base.querySelector('a')){
+          link.dataset.lawSource=card.id;link.replaceChildren(...base.childNodes);base.append(link);
+        }else{
+          if(question.note&&!citations?.textContent.toLowerCase().includes(question.note.toLowerCase()))link.textContent+=' · '+question.note;
+          links.append(link);
+        }
       }
       if (links.childElementCount) (host.querySelector('.mcq-citations') || host).append(links);
     } catch { /* The question remains usable if optional card metadata is unavailable. */ }
@@ -107,7 +112,15 @@ window.HazzardLawCards = (() => {
     const heading=document.createElement('h2');cardText(heading,card.studyTitle||card.title,layout);section.append(heading);
     const list=document.createElement('ul');for(const text of new Set(card.bullets)){
       if(!text.trim())continue;
-      const li=document.createElement('li');cardText(li,text,layout);list.append(li);
+      const li=document.createElement('li');
+      for(const part of text.split(/(<cite class="study-locator">[^<]+<\/cite>)/g)){
+        if(!part)continue;
+        if(part.startsWith('<cite class="study-locator">')){
+          const note=document.createElement('cite');note.className='study-locator';
+          cardText(note,part.slice('<cite class="study-locator">'.length,-'</cite>'.length),layout);li.append(note);
+        }else cardText(li,part,layout);
+      }
+      list.append(li);
     }
     section.append(list);
     if(card.questions?.length){const asked=HazzardEvidence.askedBadge(card.questions.map(q=>[q.id,q]),card.title);asked.classList.remove('exam-links');section.append(asked);}
@@ -140,7 +153,7 @@ window.HazzardLawCards = (() => {
     for(const card of all){
       if(!teaches(card))continue;
       const show=focus?card.id===focus.id:!clinical(card);
-      if(!show&&!quotes.some(q=>card.bullets.some(t=>t.includes(q))))continue;
+      if(!show&&!quotes.some(q=>card.bullets.some(t=>t.replace(/<\/?cite\b[^>]*>/g,'').includes(q))))continue;
       const section=lesson(card,data.layout);section.hidden=!show;
       for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
       wrap.append(section);

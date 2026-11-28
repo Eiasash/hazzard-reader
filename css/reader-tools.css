@@ -122,11 +122,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .point-badge:focus-visible {outline:2px solid var(--accent);outline-offset:1px}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 #highlightEditor .mark-palette {display:flex;align-items:center;justify-content:space-between;gap:4px;padding-bottom:3px}
-#inkDots {display:flex;align-items:center}
 #markBar #inkDots button {display:grid;place-items:center;min-width:0;width:clamp(30px,10vw,44px);min-height:44px;padding:0;border:0;background:transparent}
-#inkDots button::before {content:'';display:block;box-sizing:border-box;width:19px;height:19px;border-radius:50%;background:var(--ink-dot);border:1px solid var(--control)}
-#inkDots [data-ink="green"]::before {height:4px;border:0;border-radius:2px;background:var(--underline-red)}
-#inkDots [aria-pressed="true"] {outline:1px solid var(--accent);outline-offset:-4px;background:var(--accent-soft)}
 #markBar #penNumbers {display:flex;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
 .number-switch {width:27px;height:16px;flex:none;border-radius:20px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
 .number-switch::after {content:'';width:10px;height:10px;border-radius:50%;background:var(--muted)}
@@ -341,3 +337,7 @@ body>.reader-selection-hint[hidden]{display:none}
 .library-row .reading-toggle {white-space:nowrap;color:var(--accent);background:transparent}
 
 #highlightEditor select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
+
+#markBar #inkStyle{min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding-inline:6px}
+
+#copy cite.study-locator {display:block;color:var(--muted);font:500 var(--type-small)/1.45 var(--ui);margin-block:.25em}

@@ -6,7 +6,7 @@ Study summary of Chapter 30 - Nutrition Disorders, Obesity, and Enteral/Parenter
 
 - What falls after feeding starts in a patient with prolonged poor intake after stroke? [June 2023 Q41 · intracellular phosphate shift](?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4) · [the electrolytes to monitor](?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4) · [2020 Q17 · chapter head](?chapter=30#asked-chapter).
 - Which additional information distinguishes recent nutritional decline from a lifelong low weight? [September 2024 Q91 · outpatient weight trend](?chapter=30#exam-p424-mcq-7b26cdc007e22b5187d35b3b).
-- A 94-year-old has anorexia without clear depression. Which treatment addresses a reversible cause? [2020 Q92 · chapter head](?chapter=30#asked-chapter) · [food, company and assistance](?chapter=30#ch30-oral). The exam cites AGS Choosing Wisely.
+- A 94-year-old has anorexia without clear depression. Which treatment addresses a reversible cause? [2020 Q92 · chapter head](?chapter=30#asked-chapter) · [food, company and assistance](?chapter=30#ch30-oral). <cite class="study-locator">The exam cites AGS Choosing Wisely.</cite>
 - Which prescribed medicine can reduce appetite? [June 2022 Q79 · chapter head](?chapter=30#asked-chapter) · [current-edition medication classes](?chapter=30#ch30-drugs).
 - Which morbidity is associated with obesity at 74? [December 2021 Q48 · chapter head](?chapter=30#asked-chapter) · [obesity complications, Table 30-4](?chapter=30#ch30-obesity).
 - What appears on a blood smear in uremia? [June 2023 Basic Q116 · related Harrison figure](?chapter=83#ch83-harrison-burr). [Hazzard pp. 434–435](?chapter=30#cited-chapter) cover nutritional support.
