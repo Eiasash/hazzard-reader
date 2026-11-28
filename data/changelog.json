@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v349",
+      "date": "2026-11-28",
+      "changes": [
+        "121 practice questions rewritten so no option gives the answer away by its wording; five practice questions retired."
+      ]
+    },
+    {
       "version": "v348",
       "date": "2026-11-28",
       "changes": [
