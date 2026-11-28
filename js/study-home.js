@@ -123,11 +123,19 @@ window.HazzardStudyHome = (() => {
       due > cap ? cap + ' today (' + due + ' due)' :
       due + (due === 1 ? ' question due' : ' questions due');
     element('homeTrackCoverage').textContent='';
+    const pace=element('homeExamPace'),left=window.HazzardPlan?.daysLeft(now);
+    pace.hidden=true;
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
       const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
       element('homeTrackCoverage').textContent='Subspecialty: '+coverage.subspecialty.answered+' / '+coverage.subspecialty.total+' · Basic exam, questions 101–150 · '+coverage.basic.answered+' / '+coverage.basic.total;
+      // Shown only when Eias has entered an exam date.
+      if(left){
+        const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
+        pace.textContent='Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new official questions a day covers the rest':' · every official question answered');
+        pace.hidden=false;
+      }
     }
     meter('homeAnswered', answered, total);
     element('homeRetry').hidden = due != null && answered != null && !element('homeRead').hidden;

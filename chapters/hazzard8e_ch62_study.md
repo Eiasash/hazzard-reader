@@ -100,6 +100,8 @@ A ruptured aneurysm may cause a sudden severe headache, vomiting, neck stiffness
 
 After aneurysmal SAH, **rerupture is most frequent in the first 72 hours**. Vasospasm often develops on days **4–14** and may cause a new focal deficit. Delayed hydrocephalus can appear days to weeks later and may require **ventriculoperitoneal shunting** (<a href="?chapter=62#p978">p978</a>).
 
+Worsening stupor is a sign of both early and delayed hydrocephalus (<a href="?chapter=62#p978">p978</a>). In normal pressure hydrocephalus, patients may present with a triad of gait or balance disturbance, urinary incontinence, and cognitive deficits; radiographic evidence and intraventricular pressure measurement aid in the diagnosis (Chapter 57, <a href="?chapter=57#p876">p876</a>).
+
 > **Current practice: drainage for delayed hydrocephalus.** For persistent or progressive symptoms with chronic hydrocephalus, NICE advises considering CSF drainage or diversion. If the likely benefit of permanent diversion is uncertain, consider a trial of temporary drainage. [NICE NG228, recommendations 1.3.3–1.3.5](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations).
 
 ## Recovery and goals of care
@@ -115,6 +117,14 @@ Plan recovery around the tasks that matter to the patient, with physical, occupa
 - Stroke incidence and mortality rise with age. In the United States, about **66%** of patients hospitalized with stroke are **65 or older**, and **17%** of strokes occur at age **85 or older** (<a href="?chapter=62#p953">p953</a>).
 
 - In clinical trials after SAH, oral nimodipine **60 mg every 4 hours** reduced delayed ischemia and mortality (<a href="?chapter=62#p978">p978</a>).
+
+- ABCD² in Hazzard: age **> 60** years 1 point; blood pressure on presentation **> 140/90** 1 point (<a href="?chapter=62#p957">p957</a>).
+
+- Artery-to-artery embolism from an ulcerated ICA plaque may occur at **50% to 70%** stenosis, but it is less common (<a href="?chapter=62#p957">p957</a>).
+
+- Acute seizures within 24 hours: **8.4%** after hemorrhagic stroke versus **2.9%** after cerebral infarction ([Szaflarski et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/)).
+
+- After SAH: re-rupture most frequent in the first **72 hours**; vasospasm usually between days **4 and 14**; delayed hydrocephalus several days to weeks later (<a href="?chapter=62#p978">p978</a>).
 
 ## Israeli context
 

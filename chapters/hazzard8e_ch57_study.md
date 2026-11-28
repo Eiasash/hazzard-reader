@@ -61,6 +61,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - FTLD pathology includes intracellular inclusions of tau or TDP-43. Memory is relatively spared compared with executive and language function, especially with cues; apraxia is more common than in AD (p873)
 - bvFTD presents with a prominent decline in social cognition and behavior and/or executive dysfunction, and at least three of: disinhibition, apathy, diminished empathy/sympathy, perseverative/stereotyped/compulsive behavior, hyperorality/dietary change. "Probable" bvFTD needs disproportionate frontal or temporal involvement on imaging, or a pathogenic mutation. The MMSE is not very helpful early: many score within normal limits (p873)
 - PPA usually begins in the fifth or sixth decade and needs prominent early language dysfunction with other domains relatively spared. Although not consistent across all cases: agrammatic PPA is often associated with tau, logopenic PPA with AD pathology, semantic PPA with TDP-43 (p873)
+- **Progressive nonfluent/agrammatic aphasia (PNFA)** is characterized by labored articulation and/or agrammatism, frequently occurring alongside apraxia of speech. Patients typically have intact comprehension for simple speech and phrases but impaired comprehension for complex or syntactically irregular phrases; semantic knowledge is also well preserved (p873)
 
 <span data-exam-page="874"></span>
 
@@ -79,6 +80,8 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - **PD-MCI** prevalence **~30-40%**; **10-30%** of newly diagnosed PD patients already show cognitive impairment (p870)
 - DLB clue: visual hallucinations with **MMSE >20** are highly suggestive of DLB rather than AD (p871)
 - PD→PDD requires dementia onset **>1 year after** established motor symptoms; if dementia precedes or comes within 1 year of motor onset, it's classified **DLB** (p870)
+- PDD profile: worsening visuospatial deficits, impaired verbal fluency, difficulty planning or shifting to a new stimulus, slowed information processing speed, and impaired memory. Memory impairment is most frequently attributable to a retrieval deficit since recognition is often intact; procedural learning may be impaired, a pattern atypical in normal aging or in AD (p870)
+- Cholinesterase inhibitors, including donepezil and rivastigmine, are useful therapies for improving cognitive symptoms at all stages of PD, though limited in efficacy by limited CNS bioavailability (Ch 61, p948)
 
 ## Vascular cognitive impairment (VCI)
 

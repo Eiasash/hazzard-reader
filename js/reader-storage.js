@@ -13,6 +13,7 @@ window.HazzardStorage = (() => {
   keys.add(HazzardReview.KEY);
   keys.add(HazzardSimulation.KEY);
   keys.add(HazzardFlashcards.KEY);
+  keys.add(HazzardPlan.KEY);
   const highlightKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&!key.includes('-unreadable-');
   const owns=key=>typeof key==='string'&&(keys.has(key)||highlightKey(key));
   const isRecord=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
@@ -88,6 +89,7 @@ window.HazzardStorage = (() => {
   else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
   else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value);
   else if(key===HazzardFlashcards.KEY)valid=HazzardFlashcards.valid(value);
+  else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
   else if(key===HazzardMCQ.KEY)valid=HazzardMCQ.validStore(value);
   else if(key===HazzardMCQ.PAPER_KEY)valid=HazzardMCQ.validPaper(value);
   else if(key===HazzardMCQ.SETTINGS_KEY)valid=HazzardMCQ.validSettings(value);
@@ -140,7 +142,8 @@ window.HazzardStorage = (() => {
     [HazzardMCQ.GENERATED_FLAGS_KEY,{label:'Generated-practice flags',fresh:'generated-practice flags',empty:()=>[]}],
     [HazzardMCQ.SYSTEM_KEY,{label:'Source choices',fresh:'source choices',empty:()=>({version:1,selected:false,at:0,flags:{}})}],
     [HazzardMCQ.PAPER_KEY,{label:'Saved paper',fresh:'paper',empty:()=>({version:1,settings:{length:25,sources:['past','practice'],year:'all',level:'all',topic:'all'},paper:null,at:0})}],
-    [HazzardSimulation.KEY,{label:'Exam simulation',fresh:'simulation',empty:()=>({version:1,at:0,session:null,history:{}})}]
+    [HazzardSimulation.KEY,{label:'Exam simulation',fresh:'simulation',empty:()=>({version:1,at:0,session:null,history:{}})}],
+    [HazzardPlan.KEY,{label:'Exam date and error log',fresh:'exam date and error log',empty:HazzardPlan.empty}]
   ]);
   function protectedStore(key){
     if(!protectedStores.has(key)&&highlightKey(key)){

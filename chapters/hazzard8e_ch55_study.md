@@ -12,6 +12,12 @@ SPPB (gait speed + chair stands + balance): worse scores → falls, NH placement
 
 Assess rehab potential after acute illness resolves — delirium, hemodynamic instability, occult fracture, acute infection may delay referral to rehabilitation (<a href="?chapter=55#p821">p821</a>).
 
+Barthel mobility items: **10** items scored **0/5/10/15** for a total potential score of **100**, 100 indicating independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
+
+FIM has **18** items: **13** motor and **5** cognitive. Score each item from **1** (total assistance) to **7** (complete independence) ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15)).
+
+In the December 2021 Q56 exam table, transfers, walking and stairs rose from level 3 to **level 6** (modified independence). Problem-solving remained at **level 2** and memory rose only to level 3. The patient could do more physically while still needing supervision for safety and help with several self-care tasks ([FIM scoring note](?chapter=55#ch55-fim-safety)).
+
 A diagnosis identifies the disease. A functional history identifies the task that has become difficult and the circumstances in which it fails. Two patients who cannot walk the same distance may be limited by dyspnea or by pain on loading a joint. The impairment, intervention and suitable destination can differ (<a href="?chapter=55#p818">p818</a>–<a href="?chapter=55#p820">820</a>).
 
 **Occupational therapy** turns improvement into something the patient can do, such as eating, dressing or grooming. A patient may still benefit from rehabilitation when long-term nursing care is expected. The destination changes how training is planned, but self-care still matters. The explicit list of self-care evaluation, training, assistive technology and home assessment is in <a href="?chapter=55#book-table-55-4">Table 55-4</a> on <a href="?chapter=55#p823">p823</a>.
@@ -125,6 +131,18 @@ At discharge, residual impairments can limit activity and expose the patient to 
 - Cardiac rehab: only **one-third** of eligible patients participate (**12%** in a cohort of more than 600,000 Medicare patients) (<a href="?chapter=55#p830">p830</a>).
 
 - Mortality with cardiac rehabilitation versus no rehabilitation was **2.3% vs. 5.3%**; benefit sustained at 5 years, **16% vs. 25%** (<a href="?chapter=55#p830">p830</a>).
+
+- FIM: **18** items, each scored **1** (total assistance) to **7** (complete independence); level 6 = modified independence ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15); [FIM scoring note](?chapter=55#ch55-fim-safety)).
+
+- Barthel mobility items: **10** items scored **0/5/10/15**, total **100** = independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
+
+- Heart failure: clinically stable with controlled fluid status for **at least 3 to 4 weeks** before starting exercise (<a href="?chapter=55#p830">p830</a>).
+
+- After stroke, aspiration can be silent in up to **one-third** of patients with dysphagia (<a href="?chapter=55#p831">p831</a>).
+
+- Early after a traditional posterolateral hip replacement: avoid crossing the legs and flexing the hip **more than 90 degrees** (<a href="?chapter=55#p832">p832</a>).
+
+- Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>).
 
 ## Israeli context
 

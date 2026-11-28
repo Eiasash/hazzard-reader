@@ -178,6 +178,22 @@ Goal = comfort, not healing; treat odor with topical metronidazole; give analges
 
 - **60%** of chronic wounds contain a biofilm (<a href="?chapter=46#p695">p695</a>).
 
+- Healing nutrition: **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein daily (<a href="?chapter=46#p692">p692</a>).
+
+- High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>).
+
+- Turning in bed every **2 to 3 hours**, depending on the patient and the support surface (<a href="?chapter=46#p683">p683</a>).
+
+- Bed: **30-degree** side-lying position; head of the bed at the lowest elevation consistent with medical conditions (<a href="?chapter=46#p684">p684</a>).
+
+- Chair: reposition at-risk individuals every hour; those able shift weight every **15 minutes** (<a href="?chapter=46#p684">p684</a>).
+
+- Osteomyelitis reported in **32%** of stage 4 PI; infection limited to cortical bone may not require a full **6 weeks** of antibiotics (<a href="?chapter=46#p695">p695</a>).
+
+- Reconsider the treatments if the wound shows no signs of healing in **2 weeks** (<a href="?chapter=46#p689">p689</a>).
+
+- Pain on movement: pain medication **30 to 40 minutes** before repositioning (<a href="?chapter=46#p698">p698</a>).
+
 ## Israeli context
 
 **אומדן בקבלה ובקהילה.** באשפוז האחות המוסמכת מעריכה סיכון סמוך לקבלה ועד 12 שעות ממנה. בקהילה ההערכה נערכת במפגש הטיפולי הראשון אצל מי שמוגבל בניידות, מרותק למיטה או לכיסא גלגלים, או נעזר באביזר רפואי. האומדן כולל לפחות ניידות, הכרה, שליטה בסוגרים ועצמאות בפעולות היום־יום. אצל מטופל בסיכון מבצעים גם בדיקת עור וסיקור תזונתי. [משרד הבריאות, חוזר מינהל הסיעוד 153/2019, עמ׳ 2, סעיפים 3–4](https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf)

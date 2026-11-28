@@ -134,6 +134,14 @@ Medically complex, cognitively impaired, or bipolar/psychotic-feature depression
 
 - Largest geriatric depression treatment trial: **51%** of patients preferred counseling/psychotherapy vs **38%** preferring antidepressants (<a href="?chapter=65#p1014">p1014</a>).
 
+- PHQ-9: scores of **5 to 9** indicate mild depression, generally subsyndromal; **10 or higher** typically correlates with major depression and warrants further evaluation (<a href="?chapter=65#p1012">p1012</a>).
+
+- Most antidepressants take **6 to 8 weeks** to have a measurable effect (<a href="?chapter=65#p1014">p1014</a>).
+
+- ECT: response rates over **80%** and remission rates over **60%** in most studies; short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>).
+
+- Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**; tricyclics require several months; fluoxetine does not require tapering (<a href="?chapter=65#p1016">p1016</a>).
+
 ## Israeli context
 
 בבירור ירידה תפקודית כדאי לשאול על שינוי בשינה ובתיאבון, על הנאה מקשרים חברתיים ועל ירידה בזיכרון ובריכוז. משרד הבריאות מציין שלעיתים התלונה הבולטת בגיל המבוגר היא דווקא גופנית. אם השינוי הופיע לאחר התחלת תרופה, מומלץ לברר אותו עם רופא המשפחה ולהביא את רשימת התרופות. [משרד הבריאות, חרדה ודיכאון בגיל השלישי, 20.11.2025, הסעיף ״איך מאבחנים דיכאון״](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/anxiety-and-depression/).
