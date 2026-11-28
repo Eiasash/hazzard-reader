@@ -7,12 +7,12 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 - New urinary urgency during rivastigmine treatment and the pairs of drugs that signal a prescribing cascade — [June 2023 Q79 and Q98](?chapter=22#exam-mcq-6e143cb30a2a136307230c2d).
 - Reassessing digoxin when renal function or hydration changes — [June 2026 Q80](?chapter=22#exam-mcq-6394b74a1a69f2de3bcda7b2).
 - Choosing a drug to deprescribe when an older patient takes several psychoactive agents — [June 2026 Q10](?chapter=22#exam-mcq-a542a3a627e208dabd1e6265). The official list names Beers and cites [Hazzard p169](?chapter=11#p169) and [p319](?chapter=23#p319). Its chapter number for p319 differs from the book.
-- Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — [June 2025 Q84](?chapter=22#exam-mcq-2d928ababba95770cc9cd5c7). The exam cites AGS Beers 2023, Table 2.
-- Dizziness and near-syncope during antihypertensive treatment — [June 2026 Q76](?chapter=22#exam-mcq-1003c2e78dcf195a31c9d5a2). The exam cites Beers.
+- Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — [June 2025 Q84](?chapter=22#exam-mcq-2d928ababba95770cc9cd5c7). <cite class="study-locator">The exam cites AGS Beers 2023, Table 2.</cite>
+- Dizziness and near-syncope during antihypertensive treatment — [June 2026 Q76](?chapter=22#exam-mcq-1003c2e78dcf195a31c9d5a2). <cite class="study-locator">The exam cites Beers.</cite>
 - Absorption with aging and distribution of a lipid-soluble benzodiazepine — [2020 Q18 and December 2021 Q50](?chapter=22#asked-chapter).
 - Recognizing a cascade when a drug follows a new symptom — [June 2022 Q20](?chapter=22#asked-chapter).
-- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter). Both cite the 2019 Beers criteria.
-- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter). Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.
+- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter). <cite class="study-locator">Both cite the 2019 Beers criteria.</cite>
+- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter). <cite class="study-locator">Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.</cite>
 
 ## A new symptom after a new prescription
 

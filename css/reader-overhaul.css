@@ -124,8 +124,8 @@ body:has(#chapterHeader.study-header):not(.reading-bars-hidden) #readerViewport 
 #chapterRows .library-exams:not([hidden]),#chapterRows .exam-count {display:contents}
 #chapterRows .library-exams[hidden] {display:none}
 #library #chapterRows .chapter-actions>a,#library #chapterRows .exam-count>button.exam-count-toggle {
-  display:inline-flex;vertical-align:baseline;align-items:center;justify-content:center;min-width:0;width:auto;min-height:28px!important;
-  min-block-size:28px!important;height:auto;margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none;
+  display:inline-flex;vertical-align:baseline;align-items:center;justify-content:center;min-width:0;width:auto;min-height:44px;
+  min-block-size:44px;height:auto;margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none;
   color:var(--accent);font:610 var(--type-label)/1.2 var(--ui);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;
 }
 #chapterRows .library-row>.library-status {display:block;margin:1px 0 0;color:var(--muted);font:520 var(--type-small)/1.3 var(--ui);white-space:nowrap}
@@ -255,7 +255,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 .nb-highlight-remove {border-inline-start:1px solid var(--rule)!important}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}
 #cloudSync:not(:disabled) {background:var(--accent);color:var(--bg)}
-#appTabs .changed-count:not([hidden]) {min-width:0;width:7px;height:7px;border-radius:50%;padding:0;font-size:0}
 .stats-secondary {margin-block:8px;font-size:var(--type-small)}
 .stats-secondary>summary{cursor:pointer}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3){border-block-end:0;margin-block-end:0}
@@ -295,3 +294,8 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 #panel #notebookChapterList .nb-question-open {font-weight:500}
 #panel #notebookChapterList .nb-chapter-summary,#panel #notebookChapterList .nb-question-open {scroll-margin-block-start:64px}
 #panel #notebookChapterList .nb-chapter-summary::before{display:none;content:none}
+
+#appTabs .review-due-count:not([hidden]) {position:absolute;inset-block-start:0;inset-inline-start:calc(50% + 4px);border-radius:1em;background:var(--accent);color:var(--surface);padding:.1em .35em;font:700 var(--type-small)/1.1 var(--ui)}
+body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader :is(#settingsGear,#settingsBack){display:none!important}
+.mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:isolate}
+.collection-head>.mcq-collection-filters {margin-block-start:.4em}

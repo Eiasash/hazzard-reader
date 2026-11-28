@@ -47,12 +47,7 @@ window.HazzardChanged = (() => {
         return q?.content_changed && !q.retired && !HazzardMCQ.bad(q.id) && !HazzardMCQ.excluded(q.id) && !HazzardMCQ.standoutHidden(q.id);
       });
       const label = 'Changed questions: ' + questions.length + ' to redo';
-      const tab = document.querySelector('#appTabs [data-tab="practice"]');
-      let badge = tab?.querySelector('.changed-count');
-      if (tab && !badge) { badge = document.createElement('small'); badge.className = 'changed-count'; tab.append(badge); }
-      if (badge) { badge.textContent = ''; badge.setAttribute('aria-hidden','true'); badge.hidden = !questions.length; }
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
-      tab?.setAttribute('aria-label', questions.length ? 'Practice — ' + label : 'Practice');
       const details = document.createElement('details'), summary = document.createElement('summary');
       summary.textContent = 'Show list';summary.setAttribute('aria-label','Show changed questions');
       details.className = 'changed-questions'; details.open = host.querySelector('details')?.open || false;
@@ -68,11 +63,20 @@ window.HazzardChanged = (() => {
         if(!details.open||loadingStems||list.children.length)return;
         loadingStems=true;
         try{
-          const all=await HazzardQuestionData.catalog(),byId=new Map(all.map(q=>[q.id,q]));
+          const [all,topics]=await Promise.all([HazzardQuestionData.catalog(),fetch('data/mcq/topics.json').then(r=>{if(!r.ok)throw Error();return r.json();})]),byId=new Map(all.map(q=>[q.id,q]));
+          const practiceNumber=new Map(),perChapter=new Map();
+          for(const item of all){
+            if(item.kind!=='practice'||item.retired)continue;
+            const chapter=item.chapter||'',position=(perChapter.get(chapter)||0)+1;
+            perChapter.set(chapter,position);practiceNumber.set(item.id,position);
+          }
           for(const entry of questions){
             const q=byId.get(entry.id),row=document.createElement('li'),link=document.createElement('a');
             link.href='?chapter=bank&redo=1&q='+encodeURIComponent(entry.id);
-            link.textContent=q?q.q.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim():entry.label;
+            const topic=topics[q.topic]||q.chapterTitle||'General medicine';
+            const source=q.kind==='past'?HazzardEvidence.sittingLabel(q.t)+' · Q'+q.examNumber:'Practice'+(q.chapter&&!Number.isNaN(Number(q.chapter))?' · Ch. '+q.chapter:'')+' · Q'+practiceNumber.get(q.id);
+            link.textContent=source+' · '+topic;
+            link.title=q.q;
             const script=HazzardMCQ.questionScript({q:link.textContent});link.dir=script.dir;link.lang=script.lang;
             row.append(link);list.append(row);
           }

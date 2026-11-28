@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v345",
+      "date": "2026-11-28",
+      "changes": [
+        "Updated the desktop layout, phone controls and question explanations, and kept device appearance when restoring a notebook."
+      ]
+    },
+    {
       "version": "v344",
       "date": "2026-11-28",
       "changes": [
