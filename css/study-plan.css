@@ -20,6 +20,7 @@
 .paper-progress .mock-clock.is-low{color:#b3261e}
 :root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}
 
+.nb-drill a.primary,.stats-drill a.primary,.cram-section a.primary{background:var(--accent);color:var(--page);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
 .nb-drill{margin:0 0 var(--s2,8px)}
 .nb-drill a.primary{display:block;text-align:center;padding:10px 12px;border-radius:var(--radius,6px);text-decoration:none}
 .nb-error-list{margin:0;padding:0}

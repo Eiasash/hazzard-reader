@@ -1369,9 +1369,9 @@ window.HazzardMCQ = (() => {
 
     let bodyTurn=0,bankStemsLoaded=false;
     // Timed papers keep answers hidden until the paper ends; the clock lives in the study-plan store.
-    function timedRun(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperAt===paper.at&&!t.done;}
+    function timedRun(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done;}
     function timeLeft(){const t=HazzardPlan.timer();return t?t.limit-(Date.now()-t.start)/1000:0;}
-    function finishTimed(){try{HazzardPlan.stopTimer(paper.at);}catch{}paper.finished=true;save();render();host.scrollTop=0;}
+    function finishTimed(){try{HazzardPlan.stopTimer(HazzardPlan.paperId(paper.ids));}catch{}paper.finished=true;save();render();host.scrollTop=0;}
     function builderStatus(forPaper){
       if(forPaper||mockStatus==='all')return ()=>true;
       let review={},stored={};try{review=HazzardReview.read().items;stored=readStore().answers;}catch{return ()=>true;}
@@ -1474,7 +1474,7 @@ window.HazzardMCQ = (() => {
       const chosen=shuffle(builderPool()).slice(0,settings.length);if(!chosen.length)return;
       crossed.clear();
       paper={size:settings.length,ids:chosen.map(q=>q.id),answers:{},finished:false,retry:false,position:0,at:Date.now()};position=0;building=false;paperPending=true;save();
-      if(mockTiming==='timed')try{HazzardPlan.startTimer(paper.at,paper.ids.length,HazzardPlan.SUBSPEC_PACE);}catch{storageError='The paper clock could not start. The paper is untimed.';}
+      if(mockTiming==='timed')try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE);}catch{storageError='The paper clock could not start. The paper is untimed.';}
       const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');history.replaceState(history.state,'',url);
     }
     async function load(){
@@ -1759,7 +1759,7 @@ window.HazzardMCQ = (() => {
         if(action==='next'&&position===list.length-1&&reviewMode){
           position=list.length;rememberReviewPosition(reviewBatch.ids.length);render();host.scrollTop=0;return;
         }
-        if(action==='next'&&position===list.length-1&&mockMode){if(timedRun())try{HazzardPlan.stopTimer(paper.at);}catch{}paper.finished=true;save();render();host.scrollTop=0;return;}
+        if(action==='next'&&position===list.length-1&&mockMode){if(timedRun())try{HazzardPlan.stopTimer(HazzardPlan.paperId(paper.ids));}catch{}paper.finished=true;save();render();host.scrollTop=0;return;}
         position=action==='next'?nextPosition(list):position-1;if(reviewMode)rememberReviewPosition(reviewBatch.ids.findIndex(id=>currentId(id)===list[position].id));if(mockMode)save();render();if(bankMode)host.querySelector('.mcq-question')?.scrollIntoView({block:'start'});else host.scrollTop=0;return;
       }
       if(button.dataset.option!==undefined&&!state.checked){state.selected=Number(button.dataset.option);state.checked=true;if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);}
