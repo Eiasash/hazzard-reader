@@ -151,7 +151,7 @@ window.HazzardFlashcards = (() => {
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       element('flashcardCount').textContent = 'Chapter ' + card.chapter + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
       question.textContent = card.front;
-      const [printed,...practice]=card.back.split(/(?:^|\s+)(?:>\s*)?Current practice \(not the book\):\s*/i);
+      const [printed,...practice]=card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
       const back=element('flashcardBack');back.replaceChildren();
       appendAnswerText(back, printed, card.answerSource);
       for (const text of practice) {
@@ -316,7 +316,7 @@ window.HazzardFlashcards = (() => {
       const slot=copy.querySelector('[data-study-flashcards]');if(slot){const group=slot.closest('details');if(group){group.before(entry);slot.remove();}else slot.replaceWith(entry);}
       else if(chapter==='laws'){const end=copy.querySelector('.chapter-nav');if(end)end.before(entry);else copy.append(entry);}
       else copy.querySelector('h1')?.after(entry);
-      entry.hidden=true;index().then(data=>{entry.hidden=!data.chapters.has(chapter.slice(0,-1));}).catch(()=>{entry.hidden=false;});
+      index().then(data=>{entry.hidden=!data.chapters.has(chapter.slice(0,-1));}).catch(()=>{entry.hidden=false;});
     }
     if(pane)return;
     pane = document.createElement('section');
@@ -327,10 +327,10 @@ window.HazzardFlashcards = (() => {
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
     pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
-      '<article id="flashcardArticle" hidden><h3 id="flashcardFront" tabindex="-1"></h3><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
+      '<article id="flashcardArticle" hidden><h2 id="flashcardFront" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
       '<div id="flashcardBack"></div><div class="flashcard-sources"><a id="flashcardSource"></a><a id="flashcardContext" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
-      '<div id="flashcardCompletion" hidden><h3 id="flashcardDone" tabindex="-1">Deck complete</h3><p id="flashcardTotals"></p>' +
+      '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
       '<p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);

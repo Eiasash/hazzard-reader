@@ -108,6 +108,23 @@ function formatHebrewReferences(block){
       if(last){frag.append(node.data.slice(last));node.replaceWith(frag);}
     }
   }
+  // Isolate section-symbol citations (§15(א), §§45-47, 51(א)(4)) and dotted dates/domains in RTL text.
+  const sub=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
+  const sec=String.raw`\d+[א-ת]{0,3}(?:`+sub+String.raw`)*`;
+  const secPattern=new RegExp(String.raw`\u00a7{1,2}[ \t]*`+sec+String.raw`(?:[ \t]*[,/–—-][ \t]*(?:`+sec+String.raw`|`+sub+String.raw`))*|\b\d{1,2}\.\d{1,2}\.\d{2,4}\b|\b[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)+\b`,'gu');
+  const tw=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),secNodes=[];
+  while(tw.nextNode()){
+    const n=tw.currentNode;
+    if(!n.parentElement.closest('bdi[dir=ltr],[data-bidi-edge=both],script,style')&&/[\u00a7.]/.test(n.data))secNodes.push(n);
+  }
+  for(const node of secNodes){
+    const frag=document.createDocumentFragment();let last=0;
+    for(const m of node.data.matchAll(secPattern)){
+      const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.textContent=m[0];
+      frag.append(node.data.slice(last,m.index),bdi);last=m.index+m[0].length;
+    }
+    if(last){frag.append(node.data.slice(last));node.replaceWith(frag);}
+  }
 }
 function placeExamQuestions(copy,exam){
   if(!exam)return;
@@ -176,9 +193,12 @@ function formatReadEndMatter(copy,chapter){
         }
       }
       if(displayKeys.length){
+        const reveal=document.createElement('details');reveal.className='read-exam-key-reveal';reveal.dataset.readerMetadata='exam-key';
+        const sum=document.createElement('summary');sum.textContent=lang==='he'?'הצג תשובה':'Show answer key';
         const key=document.createElement('p');key.className='read-exam-key';key.lang=lang;key.dir=dir;
-        key.dataset.readerMetadata='exam-key';key.textContent=(lang==='he'?'תשובה: ':'Key: ')+displayKeys.join(', ');
-        node.after(key);
+        key.textContent=(lang==='he'?'תשובה: ':'Key: ')+displayKeys.join(', ');
+        reveal.append(sum,key);
+        node.after(reveal);
       }
     }
   }

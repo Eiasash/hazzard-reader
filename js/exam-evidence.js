@@ -384,6 +384,15 @@ window.HazzardEvidence = (() => {
           for(const question of spot.teaching){
             question.dataset.integratedExam=badge.id;
             if(!question.id)question.id='inline-exam-'+question.dataset.printedPage+'-q'+question.dataset.examNumber;
+            if(!question.querySelector('.read-exam-attempt-link')){
+              const match=[...spot.entries].find(([,e])=>e.sitting==='2026-Jun'&&String(e.number)===question.dataset.examNumber);
+              if(match){
+                const attempt=document.createElement('a');attempt.className='read-exam-attempt-link';attempt.dataset.readerMetadata='exam-attempt';
+                attempt.href=questionURL(match[0]);attempt.textContent='Attempt question ›';
+                const keyReveal=question.querySelector('.read-exam-key-reveal');
+                if(keyReveal)keyReveal.before(attempt);else question.append(attempt);
+              }
+            }
           }
           button.setAttribute('aria-controls',[list.id,...spot.teaching.map(q=>q.id)].join(' '));
           button.addEventListener('click',()=>{for(const question of spot.teaching)question.open=!list.hidden;});

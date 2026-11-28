@@ -50,10 +50,13 @@
   }
   #chapterCompanion:not([hidden]) {
     position: fixed; display: block; inset-inline-end: 0;
-    inset-block: var(--active-header-height,48px) var(--reader-end-clearance,64px);
+    inset-block: var(--active-header-height,48px) calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px));
     box-sizing: border-box; inline-size: var(--companion-width);
     padding: 20px; overflow: auto; border-inline-start: 1px solid var(--rule);
     color: var(--ink); background: var(--surface);
+  }
+  body.reading-bars-hidden #chapterCompanion:not([hidden]) {
+    inset-block-end: var(--vv-bottom-gap,0px);
   }
   #chapterCompanion h2 { margin: 0 0 .65em; font:650 1.15rem/1.3 var(--reading); }
   #chapterCompanion p { font:400 var(--body)/1.6 var(--reading); }
@@ -69,8 +72,8 @@
 /* Printed passages stay quiet until the reader requests their exam links. */
 body:not(.reading-exam-links) #readPane :is(.exam-links,.chapter-exam-membership,.section-practice,.exam-missed,.exam-page-badge):not([data-exam-destination]),
 #studyPane :is(.exam-links,.chapter-exam-membership,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
-.exam-link-preference { display:flex; align-items:center; column-gap:.65em; min-block-size:44px; cursor:pointer; }
-.exam-link-preference input { inline-size:20px; block-size:20px; accent-color:var(--accent); }
+.exam-link-preference, .printed-mark-setting { display:flex; align-items:center; column-gap:10px; min-block-size:44px; cursor:pointer; }
+.exam-link-preference input, #panel input#showPrintedMarks { inline-size:20px; block-size:20px; min-height:0; min-width:0; flex:0 0 20px; margin:0; accent-color:var(--accent); }
 
 #reader.page { padding-inline: max(var(--gutter), 50px); }
 .mcq-explanation { padding-inline: max(var(--gutter), 50px); }
@@ -119,7 +122,6 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 body.reading-exam-links #copy .read-opening-page-label.has-exam-control{display:none}
 #copy .note.book-media-caption {border:0;background:transparent;padding:0;color:var(--muted)}
 #chapterRows .chapter-name .chapter-p005-note { display:inline-block; width:fit-content; margin-inline-start:.4em; }
-#chapterHeader #settingsGear { order:2; }
 #chapterRows .chapter-name::after { content:none; }
 #chapterRows .chapter-actions { display:flex; gap:4px; align-items:center; }
 #chapterRows .chapter-actions button { padding-inline:9px; min-width:44px; }
@@ -182,7 +184,7 @@ body.reading-exam-links #copy .read-opening-page-label.has-exam-control{display:
 #statsViewport .stats-section h2 { font-size:var(--type-heading); }
 #statsViewport .stats-section h3 { font-size:var(--type-body); }
 
-#chapterRows .chapter-actions { min-inline-size:max-content; }
+#chapterRows .chapter-actions { min-inline-size:0; }
 #chapterRows .chapter-actions>button { white-space:nowrap; width:auto; min-inline-size:44px; flex-shrink:0; padding-inline:8px; }
 
 /* Only explicit Home can paint before the full controller has attached.

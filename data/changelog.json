@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v347",
+      "date": "2026-11-28",
+      "changes": [
+        "Daily review now stops at your daily size (30 by default) and clears Unsure once you answer it right; exam keys in Read stay hidden until you tap; flashcards can be graded again, and Notebook, Drugs, Settings, Hebrew question text and screen-reader fixes."
+      ]
+    },
+    {
       "version": "v346",
       "date": "2026-11-28",
       "changes": [

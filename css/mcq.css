@@ -26,7 +26,7 @@
 .mcq-page-link{min-height:44px;font:600 var(--type-label) var(--ui);color:var(--accent)}
 .mcq-page-unavailable{font:var(--type-label)/1.5 var(--ui);color:var(--muted)}
 #mcqViewport{position:absolute;inset:48px 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
-.mcq-page{max-width:740px;margin:0 auto;padding:18px 12px 24px}.mcq-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.mcq-heading .eyebrow{font:var(--type-small)/1.4 var(--ui);margin:0;color:var(--muted);letter-spacing:.07em}.mcq-heading h1{font:700 var(--type-title)/1.15 Georgia,'Times New Roman',serif;margin:6px 0 14px}.mcq-heading button{font-size:var(--type-label);min-height:44px;padding:5px}
+.mcq-page{max-width:740px;margin:0 auto;padding:18px var(--gutter,16px) 24px}.mcq-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.mcq-heading .eyebrow{font:var(--type-small)/1.4 var(--ui);margin:0;color:var(--muted);letter-spacing:.07em}.mcq-heading h1{font:700 var(--type-title)/1.15 Georgia,'Times New Roman',serif;margin:6px 0 14px}.mcq-heading button{font-size:var(--type-label);min-height:44px;padding:5px}
 .mcq-filters{display:flex;gap:6px}.mcq-filters button{border-radius:18px;min-height:44px;font:600 var(--type-label) var(--ui);padding:7px 15px}.mcq-filters [aria-pressed=true]{color:var(--exam);background:var(--exam-soft);border-color:var(--exam)}.mcq-count{margin:10px 0 12px;font:var(--type-label)/1.5 var(--ui)}
 .mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-question .exam-badge{margin:0;padding:2px 7px;font:700 var(--type-small)/1.4 var(--ui)}.mcq-practice-tag{font-size:var(--type-label);color:var(--accent)}.mcq-stem{font:600 var(--type-body)/1.55 var(--ui);margin:12px 0}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}
 .mcq-options{display:grid;gap:7px}.mcq-option{width:100%;display:flex;align-items:center;gap:9px;text-align:start;font:400 var(--type-control)/1.45 var(--ui);padding:9px 10px;min-height:48px;border-color:var(--control);border-radius:8px}.mcq-option .mcq-mixed{flex:1}.mcq-option p{margin:0}.mcq-letter{flex:0 0 24px;height:24px;display:grid;place-items:center;border:1px solid var(--control);border-radius:50%;font-size:var(--type-label)}.mcq-answer-mark{flex:none;white-space:nowrap}.mcq-option.selected{border-color:var(--exam);background:var(--exam-soft)}
@@ -130,7 +130,8 @@
 
 /* LTR prose wraps naturally; only prefixes and terminal marks bind to a word. */
 .mcq-mixed [dir="ltr"] bdi,.mcq-mixed [dir="ltr"] bdi.mcq-citation-run{display:inline}
-.mcq-mixed .mcq-option-label{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.mcq-mixed bdi.mcq-option-label{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.mcq-option-explanation .mcq-option-lead{display:block;white-space:normal;text-align:start;unicode-bidi:plaintext;overflow-wrap:anywhere}
 .mcq-mixed bdi.mcq-prefix-run{display:inline}
 
 /* Plain, scrollable phone statistics; no chart runtime. */
@@ -267,11 +268,11 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .mcq-flag-toast>button{flex:none;min-width:44px;min-height:44px}
 
 /* Keep the bank focused on the question and its answer options. */
-.mcq-bank .mcq-heading{display:none}
+.mcq-bank .mcq-heading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 .mcq-bank .mcq-filter-toggle{white-space:nowrap;min-width:0}
 .mcq-bank .mcq-filter-toggle>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mcq-question-tools{display:inline-flex;flex:none;margin-inline-start:auto}
-.mcq-question-tools>[data-question-menu-trigger]{min-width:44px;min-height:44px;padding:0 6px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--muted);font:700 var(--type-heading)/1 var(--ui)}
+.mcq-question-tools>[data-question-menu-trigger]{min-width:44px;min-height:44px;padding:0 6px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--muted);font:700 var(--type-heading)/1 var(--ui)}
 .mcq-question-tools>[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .mcq-question-menu{position:fixed;z-index:9;box-sizing:border-box;min-inline-size:min(10em,calc(100vw - 12px));max-inline-size:calc(100vw - 12px);max-block-size:calc(100vh - 12px);max-block-size:calc(100dvh - 12px);overflow:auto;padding:4px;border:1px solid var(--control);border-radius:9px;background:var(--page);color:var(--ink);box-shadow:0 3px 14px #0003;font:500 var(--type-control)/1.35 var(--ui)}
 @supports (position-area:block-end){
@@ -349,3 +350,12 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .mcq-explanation > h3:first-child { margin-block: 0 3px; }
 .mcq-explanation p { margin-block-end: .45em; }
 .mcq-option-explanation { margin-block: .4em; padding: 5px 7px; gap: 5px; }
+
+.read-exam-key-reveal { margin:8px 0 4px; }
+.read-exam-key-reveal>summary { display:inline-flex; align-items:center; min-height:44px; padding:4px 10px; border:1px solid var(--control); border-radius:8px; background:var(--surface); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); cursor:pointer; }
+.read-exam-attempt-link { display:inline-flex; align-items:center; min-height:44px; margin-inline-start:8px; padding:4px 10px; border:1px solid var(--accent); border-radius:8px; background:var(--accent-soft); color:var(--accent); font:650 var(--type-label)/1.3 var(--ui); text-decoration:none; }
+.nb-question-row { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:8px; }
+.nb-topic-row { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px; }
+.nb-short-context { color:var(--muted); font-weight:400; }
+.read-highlight-tip { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 10px; padding:8px 12px; border:1px solid var(--rule); border-radius:8px; background:var(--surface); color:var(--muted); font:500 var(--type-label)/1.4 var(--ui); }
+.read-highlight-tip button { flex:none; min-height:44px; min-width:44px; padding:4px 10px; border:1px solid var(--control); border-radius:7px; background:var(--page); color:var(--ink); font:600 var(--type-small)/1.2 var(--ui); }

@@ -51,14 +51,47 @@ window.HazzardStudyPage = (() => {
     }
   }
 
+  function hideLeadingLabel(container,pattern){
+    const walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);
+    const nodes=[];let total='';
+    while(walker.nextNode()){
+      const n=walker.currentNode;
+      if(n.parentElement.closest(generated+',summary'))continue;
+      nodes.push({n,start:total.length,end:total.length+n.data.length});
+      total+=n.data;
+    }
+    const match=pattern.exec(total);
+    if(!match)return null;
+    const end=match.index+match[0].length;
+    for(const {n,start,end:nodeEnd} of nodes){
+      if(end<=start||match.index>=nodeEnd)continue;
+      const from=Math.max(0,match.index-start),to=Math.min(n.length,end-start);
+      if(to<n.length)n.splitText(to);
+      const target=from?n.splitText(from):n;
+      const span=document.createElement('span');span.className='sr-only';span.dataset.practicePrefix='';
+      target.before(span);span.append(target);
+    }
+    return match[0].replace(/[:.\s]+$/,'').trim();
+  }
+
   function foldPractice(copy,register) {
+    const prefixRe=/^\s*(?:current practice(?:\s*\(not the book\))?|current guidance(?:\s*\(separate from the book\))?|current clinical distinction)\s*[:.]\s*/i;
     if(structured(copy)){
       for(const note of copy.querySelectorAll('.note')){
-        const title=note.querySelector('p:first-child>strong:first-child');
-        if(!title?.textContent.startsWith('Current practice: '))continue;
-        const details=practiceDisclosure();
-        details.firstElementChild.textContent=title.textContent.replace(/\.$/,'');
-        title.hidden=true;note.before(details);details.append(note);
+        if(note.closest('.study-current-practice'))continue;
+        const firstP=note.querySelector(':scope > p');
+        const title=firstP&&[...firstP.querySelectorAll(':scope > strong, :scope > span > strong')].find(s=>!s.closest(generated));
+        if(title&&/^Current practice(?:\s*\(not the book\))?:/i.test(title.textContent.trim())){
+          const details=practiceDisclosure();
+          details.firstElementChild.textContent=title.textContent.trim().replace(/[:.\s]+$/,'');
+          title.hidden=true;note.before(details);details.append(note);
+          continue;
+        }
+        if(firstP&&prefixRe.test(sourceText(firstP))){
+          const details=practiceDisclosure();
+          hideLeadingLabel(firstP,prefixRe);
+          note.before(details);details.append(note);
+        }
       }
       return;
     }
@@ -73,9 +106,11 @@ window.HazzardStudyPage = (() => {
       if (note.tagName === 'LI') {
         details.append(...note.childNodes);
         note.append(details);
+        hideLeadingLabel(details,prefixRe);
       } else {
         note.before(details);
         details.append(note);
+        hideLeadingLabel(note,prefixRe);
       }
     }
   }
@@ -195,10 +230,12 @@ window.HazzardStudyPage = (() => {
     copy.classList.add('study-v2');
     const headings=[...copy.querySelectorAll(':scope > h2')];
     const numbers=headings.find(h=>sourceText(h)==='Key numbers');
+    let numbersBox=null;
     if(numbers){
       const box=document.createElement('aside');box.className='study-numbers';
       numbers.before(box);box.append(numbers);
       while(box.nextElementSibling&&!box.nextElementSibling.matches('h2,.chapter-nav'))box.append(box.nextElementSibling);
+      numbersBox=box;
     }
     const test=headings.find(h=>sourceText(h)==='Test yourself');
     if(test){

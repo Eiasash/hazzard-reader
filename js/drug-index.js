@@ -64,6 +64,26 @@ window.HazzardDrugs = (() => {
       copy.dataset.drugRoute=routeKey(url.searchParams);
       history.replaceState(history.state, '', url);
     }
+    const UMBRELLA_SUBCLASSES={
+      'Direct oral anticoagulants':['Factor Xa inhibitors','Direct thrombin inhibitor'],
+      'Thrombin inhibitors':['Direct thrombin inhibitor'],
+      'Anticholinergic':['Antimuscarinic','Antimuscarinics for parkinsonism','Long-acting muscarinic antagonists','Short-acting inhaled muscarinic antagonists'],
+      'Antibiotics':['Aminoglycosides','Amphenicols','Antifolate antibiotics','Antipseudomonal penicillin','Carbapenems','Cephalosporin','Fluoroquinolones','Glycopeptide antibiotics','Lincosamide antibiotics','Lipopeptide antibiotics','Macrocyclic antibiotics','Macrolide','Monobactams','Nitrofuran antibiotics','Nitroimidazole antimicrobials','Oxazolidinone antibiotics','Penicillins','Phosphonic acid antibiotics','Sulfonamide antibiotics','Tetracyclines','Topical antibiotics'],
+      'Sodium channel blockers':['Class Ic AAD','Local anesthetic'],
+      'Nicotine replacement':['Drugs for substance use disorders']
+    };
+    const UMBRELLA_EXTRA_DRUGS={
+      'Nicotine replacement':['Varenicline','Bupropion']
+    };
+    function summaryKey(node){return (node?.textContent||'').replace(/\s*·\s*\d+$/,'').trim();}
+    results.addEventListener('click',event=>{
+      const link=event.target.closest('a[href]');
+      if(!link||link.dataset.drugPageArt||link.origin!==location.origin)return;
+      const row=link.closest('.drug-entry');if(!row)return;
+      const scroller=document.getElementById('readerScroll');
+      const openSummaries=[...row.querySelectorAll('.drug-body details[open] > summary')].map(summaryKey);
+      try{history.replaceState({...history.state,hazzardDrugState:{drugId:row.dataset.drugId,openSummaries,scrollTop:scroller?.scrollTop||0}},'');}catch{}
+    });
     function detailsFor(entry, body) {
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
@@ -72,7 +92,24 @@ window.HazzardDrugs = (() => {
           link.href='?chapter=drugs&drug='+encodeURIComponent(cls.id);body.append(link);
         }
       }else{
-        const members=data.entries.filter(item=>item.kind==='drug' && item.class===entry.name);
+        const subNames=UMBRELLA_SUBCLASSES[entry.name]||[];
+        const extraNames=UMBRELLA_EXTRA_DRUGS[entry.name]||[];
+        const subclasses=subNames.length?data.entries.filter(item=>item.kind==='class'&&subNames.includes(item.name)):[];
+        if(subclasses.length){
+          const subPanel=el('details','','drug-links'),subList=el('ul');subPanel.open=true;
+          subPanel.append(el('summary','Included subclasses · '+subclasses.length),subList);
+          for(const sub of subclasses){
+            const row=el('li'),link=el('a',sub.name);
+            link.href='?chapter=drugs&drug='+encodeURIComponent(sub.id);row.append(link);subList.append(row);
+          }
+          body.append(subPanel);
+        }
+        const memberMap=new Map();
+        for(const item of data.entries){
+          if(item.kind!=='drug')continue;
+          if(item.class===entry.name||subNames.includes(item.class)||extraNames.includes(item.name))memberMap.set(item.id,item);
+        }
+        const members=[...memberMap.values()].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
         if(members.length){
           const panel=el('details','','drug-links'),list=el('ul');panel.open=true;
           panel.append(el('summary','Drugs in this class · '+members.length),list);
@@ -130,7 +167,18 @@ window.HazzardDrugs = (() => {
               const named=asset.match(/_(table|figure)-?(\d+[-.][\da-z]+)(?:[-_.])/i);
               const label=named?named[1][0].toUpperCase()+named[1].slice(1)+' '+named[2].replace('.','-'):'Page image';
               const imageLink=el('a','Open '+label);
-              imageLink.href='chapters/'+encodeURIComponent(asset);row.append(imageLink);
+              imageLink.href='chapters/'+encodeURIComponent(asset);
+              imageLink.dataset.drugPageArt=label;
+              imageLink.addEventListener('click',event=>{
+                if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||!window.HazzardOpenZoom)return;
+                event.preventDefault();
+                const img=new Image();img.alt=label;
+                img.onload=()=>{img.onload=null;window.HazzardOpenZoom(img);};
+                img.onerror=()=>{location.href=imageLink.href;};
+                img.src=imageLink.href;
+                if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
+              });
+              row.append(imageLink);
             }
           }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
           list.append(row);
@@ -165,7 +213,7 @@ window.HazzardDrugs = (() => {
       if(sources.children.length>1)body.append(sources);
     }
     function entryRow(entry,selected){
-      const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id;
+      const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       const passages=entry.passages,questions=entry.questions;
       const caption=el('span','','drug-row-caption');
@@ -174,21 +222,42 @@ window.HazzardDrugs = (() => {
       caption.append(meta,amount);summary.append(name,caption);
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       let populated = false;
-      row.addEventListener('toggle', async () => {
+      function populate(){
+        if(populated)return;
+        populated=true;
+        body.replaceChildren(el('p','Loading references…','drug-loading'));
+        const saved=history.state?.hazzardDrugState?.drugId===entry.id?history.state.hazzardDrugState:null;
+        loadEntry(entry).then(item=>{
+          if(!row.isConnected)return;
+          body.replaceChildren();detailsFor(item,body);
+          if(saved){
+            if(Array.isArray(saved.openSummaries)){
+              const wanted=new Set(saved.openSummaries);
+              for(const d of body.querySelectorAll('details'))d.open=wanted.has(summaryKey(d.querySelector(':scope > summary')));
+            }
+            if(Number.isFinite(saved.scrollTop)){
+              const scroller=document.getElementById('readerScroll');
+              requestAnimationFrame(()=>{if(scroller&&row.isConnected)scroller.scrollTop=saved.scrollTop;});
+            }
+          }
+        }).catch(error=>{populated=false;if(row.isConnected)body.textContent=error.message;});
+      }
+      row.addEventListener('toggle', () => {
         if (!row.isConnected) return;
         if (row.open) remember(entry.id);
         else if (new URL(location.href).searchParams.get('drug') === entry.id) remember('');
-        if(row.open&&!populated){populated=true;body.textContent='Loading references…';try{const item=await loadEntry(entry);body.replaceChildren();detailsFor(item,body);}catch(error){populated=false;body.textContent=error.message;}}
+        if(row.open)populate();
       });
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) row.open = true;
       return row;
     }
 
     const letters=panel.querySelector('#drugLetters');
-    let data,searchIndex;
+    let data,searchIndex,renderTicket=0,pendingFlush=null;
     const initial=name=>(normalize(name).replace(/^α/,'alpha').replace(/^β/,'beta').replace(/^μ/,'mu').match(/^[a-z]/)?.[0]||'#').toUpperCase();
     letters.addEventListener('click',event=>{
       const button=event.target.closest('[data-letter]');if(!button)return;
+      pendingFlush?.();
       const heading=document.getElementById('drug-letter-'+button.dataset.letter);
       if(heading){heading.scrollIntoView({block:'start'});heading.focus({preventScroll:true});}
     });
@@ -205,29 +274,62 @@ window.HazzardDrugs = (() => {
     }
     function render(){
       if(!data)return;
+      const ticket=++renderTicket;pendingFlush=null;
       const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
       const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id))));
       const selectedID=new URL(location.href).searchParams.get('drug');
-      const groups=new Map(),fragment=document.createDocumentFragment(),jumps=document.createDocumentFragment();
+      const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
+      const groups=new Map(),jumps=document.createDocumentFragment();
       let selected=null;
       for(const entry of matches){
         const letter=initial(entry.name);if(!groups.has(letter))groups.set(letter,[]);
         groups.get(letter).push(entry);
       }
-      for(const letter of [...groups.keys()].sort()){
-        const heading=el('h2',letter,'drug-letter-heading');heading.id='drug-letter-'+letter;heading.tabIndex=-1;
-        fragment.append(heading);
+      const sortedLetters=[...groups.keys()].sort();
+      for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
-        for(const entry of groups.get(letter)){
-          const row=entryRow(entry,selectedID);fragment.append(row);if(entry.id===selectedID||entry.previousId===selectedID)selected=row;
-        }
       }
       letters.style.setProperty('--drug-columns',String(groups.size>13?Math.ceil(groups.size/2):Math.max(1,groups.size)));
       letters.replaceChildren(jumps);letters.hidden=groups.size<2;
-      results.replaceChildren(fragment);
-      if(!matches.length)results.append(el('p','No matching drug or class.'));
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
-      if(selected)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
+      if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
+      const buildGroup=letter=>{
+        const frag=document.createDocumentFragment();
+        const heading=el('h2',letter,'drug-letter-heading');heading.id='drug-letter-'+letter;heading.tabIndex=-1;
+        frag.append(heading);
+        for(const entry of groups.get(letter)){
+          const row=entryRow(entry,selectedID);frag.append(row);if(entry.id===selectedID||entry.previousId===selectedID)selected=row;
+        }
+        return frag;
+      };
+      if(selectedID||query.text||matches.length<=80){
+        const fragment=document.createDocumentFragment();
+        for(const letter of sortedLetters)fragment.append(buildGroup(letter));
+        results.replaceChildren(fragment);
+        if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
+        return;
+      }
+      const firstBatch=document.createDocumentFragment();
+      let idx=0,count=0;
+      while(idx<sortedLetters.length&&count<60){
+        const letter=sortedLetters[idx++];firstBatch.append(buildGroup(letter));count+=groups.get(letter).length;
+      }
+      results.replaceChildren(firstBatch);
+      const flushAll=()=>{
+        if(ticket!==renderTicket||!results.isConnected)return;
+        const rest=document.createDocumentFragment();
+        while(idx<sortedLetters.length)rest.append(buildGroup(sortedLetters[idx++]));
+        results.append(rest);pendingFlush=null;
+      };
+      pendingFlush=flushAll;
+      function pump(){
+        if(ticket!==renderTicket||!results.isConnected||idx>=sortedLetters.length){pendingFlush=null;return;}
+        const batch=document.createDocumentFragment();let n=0;
+        while(idx<sortedLetters.length&&n<80){const letter=sortedLetters[idx++];batch.append(buildGroup(letter));n+=groups.get(letter).length;}
+        results.append(batch);
+        if(idx<sortedLetters.length)requestAnimationFrame(pump);else pendingFlush=null;
+      }
+      if(idx<sortedLetters.length)requestAnimationFrame(pump);
     }
     async function open(){
       status.textContent='Loading drug index…';

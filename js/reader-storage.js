@@ -103,7 +103,7 @@ window.HazzardStorage = (() => {
   else if(key===HazzardMCQ.VIEW_KEY)valid=HazzardMCQ.validView(value);
   else if(key==='hazzard-timer-v2'||key==='hazzard-timer-v1')valid=isRecord(value);
   else if(key==='hazzard-chapters-sort-v1')valid=['number','title','yield','recent'].includes(value);
-  else if(key==='stage-a-display-v4')valid=isRecord(value)&&Object.hasOwn(sizes,value.size)&&colours.includes(value.colour)&&['light','dark'].includes(value.theme);
+  else if(key==='stage-a-display-v4')valid=isRecord(value)&&Object.hasOwn(sizes,value.size)&&colours.includes(value.colour)&&['light','dark'].includes(value.theme)&&(value.showPrintedMarks===undefined||typeof value.showPrintedMarks==='boolean')&&(value.showExamLinks===undefined||typeof value.showExamLinks==='boolean');
   if(!valid)throw new Error('This backup contains unreadable notebook data. Nothing was restored.');
 }
   const validatedRaw=new Map();
