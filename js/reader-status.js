@@ -33,14 +33,17 @@
       detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time;
       const download=document.getElementById('downloadOffline');
       if(download){
+        const conn=navigator.connection;
+        const slowNet=!!(conn?.saveData||['slow-2g','2g','3g'].includes(conn?.effectiveType));
         const why=complete?'The offline copy is already saved.':!sw?'This browser does not support offline storage.':
-          !navigator.onLine?'Reconnect to download the offline copy.':waiting()?'Use the update control to activate the saved copy.':'The live reader downloads its offline copy automatically.';
+          !navigator.onLine?'Reconnect to download the offline copy.':waiting()?'Use the update control to activate the saved copy.':
+          (slowNet&&!preparing&&!starting)?'':'The live reader downloads its offline copy automatically.';
         const retry = !!prepareError && navigator.onLine && !starting;
         download.textContent = retry ? 'Retry offline download' : 'Download for offline';
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled;status.textContent=complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:'Preparing offline copy';}
+        if(status){status.hidden=!download.disabled;status.textContent=complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy';}
       }
       const summary = document.getElementById('appearanceSummary');
       summary.textContent = downloading ? progressText : VERSION + ' · ' + (complete ? 'Offline ready' : 'Offline incomplete');
@@ -64,15 +67,18 @@
         loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
       });
     }
-    function registerReader(){
+    function registerReader(manual=false){
       if(starting||!sw)return starting;
       prepareError='';
       starting=(async()=>{
         const prior=await sw.getRegistration();
-        if(!sw.controller&&!prior?.active){
+        const conn=navigator.connection;
+        const slowNet=!manual&&!!(conn?.saveData||['slow-2g','2g','3g'].includes(conn?.effectiveType));
+        if(!sw.controller&&!prior?.active&&!slowNet){
           preparing=true;progress=0;render();
           await prepareCold();
         }
+        if(slowNet&&!prior?.active){render();return;}
         const reg=await sw.register('sw.js');
         registration=reg;
         reg.addEventListener('updatefound',()=>watch(reg.installing));
@@ -147,7 +153,7 @@
         render();
       });
       sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
-      document.getElementById('downloadOffline')?.addEventListener('click',registerReader);
+      document.getElementById('downloadOffline')?.addEventListener('click',()=>registerReader(true));
       registerReader();
       sw.ready.then(requestStatus).catch(() => {});
     }

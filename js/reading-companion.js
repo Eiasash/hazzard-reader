@@ -15,14 +15,20 @@ window.HazzardRouter=(()=>{
     }
     return url;
   }
+  const navChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
+  function signalBusy(busy){
+    try{navChannel?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy});}catch{}
+    try{navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy});}catch{}
+  }
   function render(url,state,back=false,force=false){
     const request=++generation;
+    signalBusy(true);
     tail=tail.catch(()=>{}).then(()=>{
       if(request===generation)return activate(url,state,back,()=>request===generation,force);
     }).catch(error=>{
       if(request!==generation)return;
       document.dispatchEvent(new CustomEvent('reader-route-error',{detail:error}));
-    });
+    }).finally(()=>{if(request===generation)signalBusy(false);});
     return tail;
   }
   function askToLeaveExam(url,back=false){
