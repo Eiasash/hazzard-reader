@@ -288,7 +288,8 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 #copy.study-v2>p{margin:.25em 0 .6em}
 .study-v2 .study-memory{border-inline-start:2px solid var(--accent);padding-inline-start:.65em}
 .study-v2 .study-current-practice{margin:0 0 .6em}
-.study-numbers{margin:1em 0 .2em;padding:.7em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
+.study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
+.study-numbers[open]{padding-block-end:.6em}
 .study-numbers h2,.study-test h2{font-size:1.2em;line-height:1.25;margin:0}
 .study-numbers ul{margin:.35em 0 0}
 .study-test{margin-top:1em;border-block:1px solid var(--rule);padding-block:.35em}
