@@ -15197,7 +15197,7 @@
     ]
   },
   "55s": {
-    "maxId": 321,
+    "maxId": 328,
     "entries": {
       "copy|CHAPTER 55s / HAZZARD": [
         "u33"
@@ -16185,6 +16185,27 @@
       ],
       "copy|June 2026 Q92 Reading a FIM score p819": [
         "u301"
+      ],
+      "copy|After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach.": [
+        "u262"
+      ],
+      "copy|For a repaired hip fracture, fracture stability determines loading, and the chapter favors weight bearing as tolerated when feasible (p832).": [
+        "u263"
+      ],
+      "copy|December 2021 Q17 Setting rehab goals MOH p3": [
+        "u322"
+      ],
+      "copy|2020 Q10 Barthel versus FIM FIM scoring note": [
+        "u299"
+      ],
+      "copy|December 2021 Q56 Supervision in FIM scoring FIM scoring note": [
+        "u300"
+      ],
+      "copy|June 2026 Q92 Reading a FIM score FIM scoring note": [
+        "u301"
+      ],
+      "copy|June 2025 Q94 Occupational therapy for ADLs p823": [
+        "u310"
       ]
     },
     "sequenceOffsets": [
@@ -16203,11 +16224,15 @@
       [
         328,
         -18
+      ],
+      [
+        329,
+        0
       ]
     ]
   },
   "1s": {
-    "maxId": 376,
+    "maxId": 378,
     "entries": {
       "chapter-1-study-biology-of-aging-and-longevity|Chapter 1 Study: Biology of Aging and Longevity": [
         "u1"
@@ -17121,17 +17146,27 @@
       ],
       "copy|June 2022 Q71 Longevity-associated genes p19": [
         "u376"
+      ],
+      "copy|In the mouse longevity studies, rapamycin benefited both sexes, acarbose had a larger effect in males, and canagliflozin and nonfeminizing 17α-estradiol benefited males; these are experimental longevity findings, not human dosing recommendations (p17).": [
+        "u377"
+      ],
+      "copy|June 2022 Q51 Diet composition and lifespan p6": [
+        "u375"
       ]
     },
     "sequenceOffsets": [
       [
         378,
         -3
+      ],
+      [
+        379,
+        0
       ]
     ]
   },
   "22s": {
-    "maxId": 158,
+    "maxId": 277,
     "entries": {
       "chapter-22-study-medication-prescribing-and-de-prescribing|Chapter 22 Study: Medication Prescribing and De-Prescribing": [
         "u1"
@@ -17272,6 +17307,366 @@
       ],
       "copy|AGS Beers Criteria 2019, Table 2 · AGS Beers Criteria 2023, Table 2.": [
         "u158"
+      ],
+      "what-the-exams-asked|What the exams asked": [
+        "u36"
+      ],
+      "copy|New urinary urgency during rivastigmine treatment and the pairs of drugs that signal a prescribing cascade — June 2023 Q79 and Q98.": [
+        "u37"
+      ],
+      "copy|Reassessing digoxin when renal function or hydration changes — June 2026 Q80.": [
+        "u38"
+      ],
+      "copy|Choosing a drug to deprescribe when an older patient takes several psychoactive agents — June 2026 Q10. The official list names Beers and cites Hazzard p169 and p319. Its chapter number for p319 differs from the book.": [
+        "u39"
+      ],
+      "copy|Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — June 2025 Q84. The exam cites AGS Beers 2023, Table 2.": [
+        "u40"
+      ],
+      "copy|Dizziness and near-syncope during antihypertensive treatment — June 2026 Q76. The exam cites Beers.": [
+        "u41"
+      ],
+      "copy|Absorption with aging and distribution of a lipid-soluble benzodiazepine — 2020 Q18 and December 2021 Q50.": [
+        "u42"
+      ],
+      "copy|Recognizing a cascade when a drug follows a new symptom — June 2022 Q20.": [
+        "u43"
+      ],
+      "copy|Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — 2020 Q19 and June 2022 Q21. Both cite the 2019 Beers criteria.": [
+        "u44"
+      ],
+      "copy|Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — December 2021 Q83 and June 2022 Q37 and Q81. Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.": [
+        "u45"
+      ],
+      "a-new-symptom-after-a-new-prescription|A new symptom after a new prescription": [
+        "u46"
+      ],
+      "reassessing-benefit-when-health-changes|Reassessing benefit when health changes": [
+        "u47"
+      ],
+      "choosing-the-drug-to-review|Choosing the drug to review": [
+        "u48"
+      ],
+      "completing-the-medication-review|Completing the medication review": [
+        "u49"
+      ],
+      "israeli-context|Israeli context — סקירת תרופות וזכאות בקהילה בישראל": [
+        "u50"
+      ],
+      "copy|A prescribing cascade begins when an adverse effect is interpreted as a new disease.": [
+        "u51"
+      ],
+      "copy|The clinician then treats the apparent disease with a second drug.": [
+        "u52"
+      ],
+      "copy|Establish the order of events, look for a plausible adverse effect and reassess the first medicine before treating the symptom.": [
+        "u53"
+      ],
+      "copy|Stopping or reducing the responsible drug interrupts this sequence (p304–306, Figure 22-1 and Table 22-2).": [
+        "u54"
+      ],
+      "copy|Rivastigmine and new urgency.": [
+        "u55"
+      ],
+      "copy|Cholinesterase inhibitors can precipitate urge incontinence through autonomic effects.": [
+        "u56"
+      ],
+      "copy|Dementia can also cause incontinence, so the timing matters.": [
+        "u57"
+      ],
+      "copy|June 2023 Q79 asked what to reconsider first.": [
+        "u58"
+      ],
+      "copy|Starting an antimuscarinic exposes the patient to additional adverse effects and can oppose the cognitive effect of the original treatment.": [
+        "u59"
+      ],
+      "copy|Mirabegron avoids that particular antagonism but still treats the symptom before establishing its cause (p305–306).": [
+        "u60"
+      ],
+      "copy|Which pair represents a cascade?": [
+        "u61"
+      ],
+      "copy|Antidopaminergic treatment can produce parkinsonism, prompting anti-Parkinson therapy.": [
+        "u62"
+      ],
+      "copy|A calcium-channel blocker can produce dependent edema, prompting a loop diuretic.": [
+        "u63"
+      ],
+      "copy|A cholinesterase inhibitor can prompt a bladder antimuscarinic.": [
+        "u64"
+      ],
+      "copy|June 2023 Q98 asked for the exception.": [
+        "u65"
+      ],
+      "copy|Levodopa/carbidopa and furosemide are not one of the causal pairs in Table 22-2 (p305).": [
+        "u66"
+      ],
+      "copy|Changing the culprit versus adding another drug.": [
+        "u67"
+      ],
+      "copy|Reducing the dose of an antipsychotic after drug-induced rigidity addresses the cause.": [
+        "u68"
+      ],
+      "copy|Adding levodopa under a new diagnosis of Parkinson disease exposes the patient to additional risks such as orthostatic hypotension or delirium.": [
+        "u69"
+      ],
+      "copy|The June 2022 after-appeal key also accepts the etodolac, gout and allopurinol sequence.": [
+        "u70"
+      ],
+      "copy|The book documents gout after a thiazide and a different cascade for NSAIDs, without establishing etodolac as the trigger of gout in that question (p304–306).": [
+        "u71"
+      ],
+      "copy|Digoxin and renal function.": [
+        "u72"
+      ],
+      "copy|Dehydration or declining kidney function can increase toxicity on a dose the patient once tolerated.": [
+        "u73"
+      ],
+      "copy|First establish why digoxin was started.": [
+        "u74"
+      ],
+      "copy|The chapter describes selected nursing-home residents with normal sinus rhythm, normal ejection fraction and no clinical evidence of heart failure who remained clinically stable after withdrawal.": [
+        "u75"
+      ],
+      "copy|Impaired systolic function changes that decision because withdrawal can be detrimental (p312–313).": [
+        "u76"
+      ],
+      "copy|In June 2026 Q80, sinus rhythm at review did not establish that the indication had disappeared.": [
+        "u77"
+      ],
+      "copy|Review the indication and ventricular function, weigh toxicity against ongoing benefit and consider supervised withdrawal.": [
+        "u78"
+      ],
+      "copy|Automatically continuing a lower dose, substituting another drug or waiting for toxicity each skips the indication review (p312–313).": [
+        "u79"
+      ],
+      "copy|Clonazepam.": [
+        "u80"
+      ],
+      "copy|Anticoagulant initiation versus continuation.": [
+        "u87"
+      ],
+      "copy|The 2023 Beers criteria generally favor starting a direct oral anticoagulant for eligible older adults with nonvalvular atrial fibrillation or venous thromboembolism.": [
+        "u88"
+      ],
+      "copy|Warfarin brings greater major bleeding risk and generally comparable or lower effectiveness.": [
+        "u89"
+      ],
+      "copy|Alternatives can be contraindicated or inaccessible.": [
+        "u90"
+      ],
+      "copy|An older patient already doing well on warfarin raises a separate continuation decision (AGS Beers 2023, Table 2, p2057).": [
+        "u91"
+      ],
+      "copy|Current practice (not the book): For long-term treatment of nonvalvular atrial fibrillation or VTE in older adults, the Beers panel advises avoiding rivaroxaban when a safer anticoagulant such as apixaban is suitable.": [
+        "u92"
+      ],
+      "copy|Observational comparisons found greater major and gastrointestinal bleeding with rivaroxaban.": [
+        "u93"
+      ],
+      "copy|AGS Beers Criteria, Table 2, 2023.": [
+        "u94"
+      ],
+      "copy|Clonidine during hypertension treatment.": [
+        "u95"
+      ],
+      "copy|Central alpha agonists may cause bradycardia, orthostatic hypotension and adverse CNS effects.": [
+        "u96"
+      ],
+      "copy|Dizziness and near-syncope in June 2026 Q76 make that profile relevant.": [
+        "u97"
+      ],
+      "copy|The Beers recommendation is to avoid clonidine as first-line treatment for hypertension.": [
+        "u98"
+      ],
+      "copy|The comparison does not imply identical risks for all antihypertensives (AGS Beers 2023, Table 2, p2058).": [
+        "u99"
+      ],
+      "copy|Absorption versus clearance.": [
+        "u100"
+      ],
+      "copy|Drug absorption is largely preserved with aging.": [
+        "u101"
+      ],
+      "copy|Changes in lean body mass and fat affect distribution, while hepatic metabolism and renal excretion may reduce clearance.": [
+        "u102"
+      ],
+      "copy|December 2021 asked how more body fat affects a lipid-soluble drug.": [
+        "u103"
+      ],
+      "copy|This mechanism does not determine a precise duration of clonazepam action.": [
+        "u104"
+      ],
+      "copy|Assess other medications, organ function, sensitivity and clinical response when choosing a dose.": [
+        "u110"
+      ],
+      "copy|Shorter-acting benzodiazepines and Z-drugs can still carry substantial fall risk (p302–303).": [
+        "u111"
+      ],
+      "copy|Risk depends on the indication.": [
+        "u112"
+      ],
+      "copy|Review the reason for prolonged acid suppression, including erosive esophagitis.": [
+        "u113"
+      ],
+      "copy|Beers advises avoiding scheduled proton-pump inhibitors beyond eight weeks unless an ongoing indication warrants maintenance (AGS Beers Criteria, Table 2, 2023).": [
+        "u114"
+      ],
+      "copy|Current practice (not the book): Both the 2019 and 2023 Beers criteria make an explicit exception for bipolar disorder.": [
+        "u105"
+      ],
+      "copy|Consider the specific adverse effect.": [
+        "u115"
+      ],
+      "copy|The older exam questions pair fever and neutropenia with clozapine, new joint symptoms and suspected pericardial inflammation with hydralazine, and prolonged PPI use with fractures, enteric infection or interstitial nephritis.": [
+        "u116"
+      ],
+      "copy|Identifying an exposure focuses the examination and laboratory investigation.": [
+        "u117"
+      ],
+      "copy|The description alone does not prove drug causation (Hazzard p928, p1287, p1322–1323, p1624–1625).": [
+        "u118"
+      ],
+      "copy|What is actually taken?": [
+        "u119"
+      ],
+      "copy|Include prescribed drugs, over-the-counter products, supplements, actual doses and what has been stopped or never dispensed.": [
+        "u120"
+      ],
+      "copy|For example, ask about ginkgo when reviewing warfarin because the combination can increase bleeding risk.": [
+        "u121"
+      ],
+      "copy|A list transferred from hospital cannot reveal omitted purchases or cost-related underuse unless someone asks (p301–302, p311, p313).": [
+        "u122"
+      ],
+      "copy|Overuse, omission and misuse can coexist.": [
+        "u123"
+      ],
+      "copy|START highlights potentially beneficial therapies that may have been omitted.": [
+        "u124"
+      ],
+      "copy|STOPP and Beers prompt review of potentially inappropriate exposure.": [
+        "u125"
+      ],
+      "copy|Ask whether the trial population resembles the patient, whether the benefit can accrue within the patient’s expected lifespan and whether that outcome matters to the patient.": [
+        "u126"
+      ],
+      "copy|A drug count alone cannot distinguish beneficial polypharmacy from excessive treatment (p303–304, p306–309).": [
+        "u127"
+      ],
+      "copy|Monitoring is part of the prescription.": [
+        "u128"
+      ],
+      "copy|In the nursing-home study described in the chapter, preventable adverse events often arose during ordering or monitoring.": [
+        "u129"
+      ],
+      "copy|Check kidney function when choosing a renally cleared drug, assess for bleeding with anticoagulation and ask about new confusion or oversedation with psychoactive treatment.": [
+        "u130"
+      ],
+      "copy|Care transitions and changes in preferences are reasons to repeat the review (p308–313).": [
+        "u131"
+      ],
+      "copy|Plan a feasible regimen.": [
+        "u132"
+      ],
+      "copy|Align dosing times where possible, use the minimum effective dose and agree on what to monitor after a drug is reduced or stopped.": [
+        "u133"
+      ],
+      "copy|For limited life expectancy, distinguish symptom relief now from prevention whose benefit may arrive later.": [
+        "u134"
+      ],
+      "copy|Tight glucose control may expose a frail older adult to hypoglycemia, so treatment goals include health status and remaining life expectancy (p313–315).": [
+        "u135"
+      ],
+      "copy|מה בודקים בסקירת תרופות?": [
+        "u136"
+      ],
+      "copy|בחולה עם מחלות כרוניות מבררים אילו תרופות הוא נוטל בפועל, לרבות מרשמים ממטפלים אחרים, תכשירים ללא מרשם ותוספי תזונה.": [
+        "u137"
+      ],
+      "copy|משווים את דבריו לרשומה ולמידע על הניפוק בבית המרקחת, ובודקים אם תסמין חדש עשוי להיות קשור לטיפול.": [
+        "u138"
+      ],
+      "copy|מתעדים את מטרת כל תרופה, השינוי הנדרש והמעקב.": [
+        "u139"
+      ],
+      "copy|חוזר מינהל הרפואה 3/2013, סעיפים ד(1), ה(2.1–2.4), ה(3.1.6) ונספח א׳.": [
+        "u140"
+      ],
+      "copy|מתי חוזרים על הבדיקה?": [
+        "u141"
+      ],
+      "copy|החוזר מחייב בדיקה בעת מתן מרשם חדש או חידוש מרשם כרוני ובמחלקת האשפוז סמוך לשחרור.": [
+        "u142"
+      ],
+      "copy|הוא ממליץ גם על בדיקה ייעודית אחת לשנה, ומורה לבצע בדיקה בקהילה לאחר השחרור אם ניתן.": [
+        "u143"
+      ],
+      "copy|המטופל מקבל רשימה מעודכנת והוראות נטילה.": [
+        "u144"
+      ],
+      "copy|חוזר 3/2013, סעיפים ה(4.1–4.3), ה(5.1–5.3) ונספח ב׳.": [
+        "u145"
+      ],
+      "copy|למי מתאימה הערכה גריאטרית?": [
+        "u146"
+      ],
+      "copy|משרד הבריאות מונה בין המועמדים מי שנוטלים שש תרופות לפחות בקביעות, וכן מי שסובלים מנפילות חוזרות או מירידה חדשה בתפקוד ללא הסבר.": [
+        "u147"
+      ],
+      "copy|הצוות בוחן את מכלול התרופות והתוספים ואת הקשר האפשרי לתסמינים.": [
+        "u148"
+      ],
+      "copy|את המלצותיו, ובהן התחלה או הפסקה של תרופה לפי הצורך, הוא מעביר גם לרופא המשפחה.": [
+        "u149"
+      ],
+      "copy|הייעוץ וההערכה כלולים בסל הבריאות באחריות קופת החולים, ורופא המשפחה יכול להפנות אליהם.": [
+        "u150"
+      ],
+      "copy|משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, בפרק ״הערכה גריאטרית מקיפה״ ובפסקה על מימון השירות.": [
+        "u151"
+      ],
+      "copy|איך מבררים עלות וזכאות?": [
+        "u152"
+      ],
+      "copy|במאגר התרופות של משרד הבריאות ניתן לברר אם התכשיר רשום, אם הוא כלול בסל, מה מחירו ואילו חלופות קיימות.": [
+        "u153"
+      ],
+      "copy|באתר ״כל הבריאות״ אפשר לבדוק את ההשתתפות העצמית לפי הקופה ואת תנאי ההנחה או הפטור.": [
+        "u266"
+      ],
+      "copy|משרד הבריאות מונה בין קבוצות הזכאות להנחה אזרחים ותיקים מגיל 72 ומקבלי קצבת זקנה עם השלמת הכנסה.": [
+        "u267"
+      ],
+      "copy|משרד הבריאות, ״תרופות והשתתפות עצמית״, 16.11.2026, בסעיפים ״מאגר התרופות״, ״כל הבריאות״ ו״הנחות בקניית תרופות״.": [
+        "u268"
+      ],
+      "copy|Current practice (not the book): Opioids can worsen delirium.": [
+        "u269"
+      ],
+      "copy|Avoid combining an opioid with gabapentin or pregabalin because of sedation and respiratory depression, except when transitioning from the opioid to gabapentin or pregabalin or when a gabapentinoid is being used to reduce the opioid dose.": [
+        "u270"
+      ],
+      "copy|Use caution even in those exceptions.": [
+        "u271"
+      ],
+      "copy|AGS Beers Criteria, 2023, Tables 2–5.": [
+        "u272"
+      ],
+      "copy|Current practice (not the book): For knee osteoarthritis, offer a topical NSAID before considering an oral NSAID.": [
+        "u273"
+      ],
+      "copy|If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time.": [
+        "u274"
+      ],
+      "copy|ACR/Arthritis Foundation osteoarthritis guideline, 2020.": [
+        "u275"
+      ],
+      "copy|The three links below are the original page-linked list.": [
+        "u276"
+      ],
+      "copy|The opening section includes the additional chapter-level and externally sourced topics.": [
+        "u277"
       ]
     },
     "sequenceOffsets": [
@@ -17298,11 +17693,15 @@
       [
         267,
         -1
+      ],
+      [
+        278,
+        0
       ]
     ]
   },
   "59s": {
-    "maxId": 354,
+    "maxId": 393,
     "entries": {
       "chapter-59-study-dementia-including-alzheimer-disease|Chapter 59 Study: Dementia Including Alzheimer Disease": [
         "u1"
@@ -18408,6 +18807,129 @@
       ],
       "copy|FDA blood test clearance, 2025.": [
         "u363"
+      ],
+      "copy|See the chapter’s discussion of familial mutations (pp897–898).": [
+        "u378"
+      ],
+      "copy|Current practice: Modifiable dementia risk factors.": [
+        "u355"
+      ],
+      "copy|The 2024 Lancet Commission estimated a population-attributable fraction of approximately 45% across 14 potentially modifiable risk factors, including high LDL cholesterol and untreated vision loss.": [
+        "u356"
+      ],
+      "copy|This is a population estimate under causal assumptions, not an individual prediction.": [
+        "u357"
+      ],
+      "copy|Lancet Commission, 2024.": [
+        "u358"
+      ],
+      "copy|Current practice: Blood biomarkers for symptomatic cognitive impairment.": [
+        "u359"
+      ],
+      "copy|The 2024 Alzheimer’s Association criteria include validated Core 1 biomarkers of Alzheimer pathology.": [
+        "u360"
+      ],
+      "copy|In 2025 the FDA cleared a plasma pTau217/β-amyloid 1-42 ratio test to aid evaluation of symptomatic adults aged 55 or older in a specialized care setting.": [
+        "u361"
+      ],
+      "copy|Interpret the result with the clinical assessment and other tests; it is intended neither for screening nor as a stand-alone diagnostic test.": [
+        "u362"
+      ],
+      "copy|Behavioral symptoms: generally try nonpharmacologic measures first unless agitation threatens safety or the person’s living situation (p915, see chapter 60).": [
+        "u34"
+      ],
+      "copy|In moderate-to-severe Alzheimer disease, the book reports no demonstrated advantage of combined memantine and a cholinesterase inhibitor over either alone for cognition, function or behavior.": [
+        "u364"
+      ],
+      "copy|It calls for more evidence before recommending memantine in earlier disease.": [
+        "u365"
+      ],
+      "copy|This was 27% less CDR-SB worsening.": [
+        "u366"
+      ],
+      "copy|ARIA-E occurred in 12.6% and ARIA-H in 17.3% of lecanemab-treated participants.": [
+        "u367"
+      ],
+      "copy|With donanemab, iADRS decline over 76 weeks was 35.1% slower in the low/medium-tau subgroup (TRAILBLAZER-ALZ 2, 2023).": [
+        "u368"
+      ],
+      "copy|These group differences represent slower decline (p911, 914; van Dyck et al., Table 2).": [
+        "u369"
+      ],
+      "copy|Current practice: Anti-amyloid treatment and imaging risks.": [
+        "u370"
+      ],
+      "copy|Aducanumab’s US approval was withdrawn on 1 November 2024.": [
+        "u371"
+      ],
+      "copy|Its pooled high-dose trials reported ARIA-E in 35.2%, any ARIA in 41.3%, and no symptoms in 75.8% of participants with ARIA.": [
+        "u372"
+      ],
+      "copy|Lecanemab received traditional US approval in July 2023 and donanemab in July 2024.": [
+        "u373"
+      ],
+      "copy|Treatment begins in amyloid-confirmed mild cognitive impairment or mild dementia due to Alzheimer disease.": [
+        "u374"
+      ],
+      "copy|Both treatments can cause dangerous ARIA.": [
+        "u375"
+      ],
+      "copy|Discuss APOE ε4 status and test before treatment to assess risk; follow the product-specific MRI schedule.": [
+        "u376"
+      ],
+      "copy|FDA withdrawal register, 2024 · FDA lecanemab approval, 2023 · FDA donanemab approval, 2024 · Salloway et al., 2022.": [
+        "u377"
+      ],
+      "copy|June 2026 Q82 Abstraction on the MoCA p140": [
+        "u308"
+      ],
+      "copy|2020 Q5 Expected benefit of cholinesterase inhibition p911": [
+        "u310"
+      ],
+      "copy|December 2021 Q12 Interpreting a screening score p906": [
+        "u313"
+      ],
+      "copy|December 2021 Q75 Progression from MCI p907": [
+        "u318"
+      ],
+      "copy|June 2025 Q15 Lecanemab and CDR-SB p911": [
+        "u323"
+      ],
+      "copy|June 2026 Q65 Mixed vascular and Alzheimer disease p908": [
+        "u324"
+      ],
+      "copy|June 2025 Q61 Genetic versus modifiable risk p895": [
+        "u325"
+      ],
+      "copy|June 2026 Q23 Plasma biomarkers and diagnosis p908": [
+        "u326"
+      ],
+      "copy|December 2021 Q72 When to start an AChE inhibitor p911": [
+        "u329"
+      ],
+      "copy|June 2023 Q35 Memantine after drug intolerance p911": [
+        "u337"
+      ],
+      "copy|September 2024 Q61 Adverse effects of memantine p913": [
+        "u345"
+      ],
+      "copy|June 2026 Q16 Modifiable dementia risks p915": [
+        "u347"
+      ],
+      "copy|June 2023 Q54 Blood pressure and risk reduction p915": [
+        "u348"
+      ],
+      "copy|2020 Q16 Six-month hospice indicators p916": [
+        "u349"
+      ],
+      "copy|June 2022 Q46 Complications of advanced dementia p916": [
+        "u351"
+      ],
+      "copy|May 2024 Q33 Advanced dementia and hospice p916": [
+        "u352"
+      ],
+      "copy|September 2024 Q57 Nutritional markers at FAST 7C p916": [
+        "u353"
       ]
     },
     "sequenceOffsets": [
@@ -18466,6 +18988,10 @@
       [
         393,
         -42
+      ],
+      [
+        394,
+        0
       ]
     ],
     "preservedBreaks": {
@@ -18475,7 +19001,7 @@
     }
   },
   "61s": {
-    "maxId": 424,
+    "maxId": 480,
     "entries": {
       "chapter-61-study-parkinson-disease-and-related-disorders|Chapter 61 Study: Parkinson Disease and Related Disorders": [
         "u1"
@@ -19771,6 +20297,174 @@
       ],
       "copy|FDA device indication, 2018, prospective PD thalamotomy study, 2021.": [
         "u392"
+      ],
+      "copy|Incidence across all ages is 4.5–19 per 100,000 person-years, rising to 27.2–107.2 per 100,000 person-years after age 60 (p936).": [
+        "u293"
+      ],
+      "copy|Current practice: Clinical criteria for Parkinson disease.": [
+        "u425"
+      ],
+      "copy|The MDS criteria define motor parkinsonism by bradykinesia plus rest tremor or rigidity.": [
+        "u426"
+      ],
+      "copy|Clinically established PD requires no absolute exclusions, at least two supportive criteria and no red flags.": [
+        "u427"
+      ],
+      "copy|Probable PD also requires no absolute exclusions and allows up to two red flags, each counterbalanced by a supportive criterion.": [
+        "u428"
+      ],
+      "copy|MDS clinical diagnostic criteria, 2015.": [
+        "u429"
+      ],
+      "copy|Current practice: Vitamin B6 and seizures.": [
+        "u430"
+      ],
+      "copy|Carbidopa/levodopa products, including foscarbidopa/foslevodopa, can cause vitamin B6 deficiency and associated seizures.": [
+        "u431"
+      ],
+      "copy|Check vitamin B6 before treatment, periodically during treatment and if symptoms suggest deficiency.": [
+        "u432"
+      ],
+      "copy|Supplement when needed.": [
+        "u433"
+      ],
+      "copy|FDA safety communication, March 2026.": [
+        "u434"
+      ],
+      "copy|Current practice: Sublingual apomorphine.": [
+        "u435"
+      ],
+      "copy|The sublingual film is listed as discontinued in the US.": [
+        "u436"
+      ],
+      "copy|Intermittent subcutaneous apomorphine is a separate rescue formulation.": [
+        "u437"
+      ],
+      "copy|FDA Orange Book, 2026.": [
+        "u438"
+      ],
+      "copy|The book describes 100- and 200-mg tolcapone tablets and attributes US market withdrawal to hepatotoxicity (p944).": [
+        "u439"
+      ],
+      "copy|Domperidone acts peripherally against gastrointestinal upset from levodopa or agonists and is unavailable in the US (Table 61-5, p943; pp944–945).": [
+        "u348"
+      ],
+      "copy|Current practice: US tolcapone status and liver precautions.": [
+        "u440"
+      ],
+      "copy|FDA lists all US tolcapone products as discontinued.": [
+        "u441"
+      ],
+      "copy|The historical US label reserved it for levodopa-treated patients with fluctuations who were unsuitable for, or did not respond to, other adjuncts.": [
+        "u442"
+      ],
+      "copy|Its boxed warning describes potentially fatal liver failure.": [
+        "u443"
+      ],
+      "copy|Obtain written acknowledgment of the risk and check AST/ALT at baseline and every 2–4 weeks for six months, repeating this monitoring after an increase to 200 mg three times daily.": [
+        "u444"
+      ],
+      "copy|Stop for AST/ALT above twice the upper limit of normal, signs of liver dysfunction, or no substantial benefit by three weeks.": [
+        "u445"
+      ],
+      "copy|FDA Orange Book, 2026 · Tasmar prescribing information, 2020.": [
+        "u446"
+      ],
+      "copy|The 300–400 mg/day range is not a routine geriatric starting dose (US immediate-release prescribing information, 2025).": [
+        "u447"
+      ],
+      "copy|Current practice: Pimavanserin dose and safety.": [
+        "u448"
+      ],
+      "copy|For hallucinations and delusions in Parkinson disease psychosis, the US regimen is 34 mg once daily without titration, or 10 mg once daily with a strong CYP3A4 inhibitor.": [
+        "u449"
+      ],
+      "copy|Avoid strong or moderate CYP3A4 inducers.": [
+        "u450"
+      ],
+      "copy|Pimavanserin prolongs QT and carries the antipsychotic boxed mortality warning in older adults with dementia-related psychosis.": [
+        "u451"
+      ],
+      "copy|Nuplazid prescribing information, 2026.": [
+        "u452"
+      ],
+      "copy|Current practice: US clozapine monitoring.": [
+        "u453"
+      ],
+      "copy|FDA removed the US REMS programme effective 13 June 2025.": [
+        "u454"
+      ],
+      "copy|Severe neutropenia remains a boxed warning.": [
+        "u455"
+      ],
+      "copy|Continue clinical ANC monitoring and follow the local product label, including its population-specific thresholds.": [
+        "u456"
+      ],
+      "copy|FDA safety communication, 2025.": [
+        "u457"
+      ],
+      "copy|For stable normal absolute neutrophil counts, the US Clozaril label specifies weekly ANC in months 1–6, every 2 weeks in months 7–12 and monthly thereafter.": [
+        "u372"
+      ],
+      "copy|US prescribing information, Table 1.": [
+        "u475"
+      ],
+      "copy|Current practice: Dream enactment in Parkinson disease.": [
+        "u458"
+      ],
+      "copy|For secondary REM sleep behavior disorder in Parkinson disease, the AASM conditionally suggests immediate-release melatonin, clonazepam or transdermal rivastigmine and suggests against deep brain stimulation for this indication.": [
+        "u459"
+      ],
+      "copy|Choose with fall risk, cognition and sleep-disordered breathing in mind.": [
+        "u460"
+      ],
+      "copy|Clonazepam can worsen all three.": [
+        "u461"
+      ],
+      "copy|With melatonin, the USP verification mark helps identify products with consistent contents.": [
+        "u462"
+      ],
+      "copy|AASM guideline, recommendations 5–8, 2023.": [
+        "u463"
+      ],
+      "copy|Current practice: Continuous subcutaneous infusions.": [
+        "u464"
+      ],
+      "copy|US options for continuous subcutaneous infusion in adults with advanced Parkinson disease and motor fluctuations include foscarbidopa/foslevodopa (Vyalev) and apomorphine (Onapgo).": [
+        "u465"
+      ],
+      "copy|Onapgo is contraindicated with 5-HT3 antagonists such as ondansetron because profound hypotension and loss of consciousness have occurred.": [
+        "u466"
+      ],
+      "copy|NICE limits foslevodopa/foscarbidopa to severe fluctuations and hyperkinesia or dyskinesia despite available medicines when apomorphine or DBS cannot be used or no longer controls symptoms, subject to its commercial arrangement.": [
+        "u467"
+      ],
+      "copy|US Vyalev label, 2026 · US Onapgo label, 2026 · NICE TA934, 2023, recommendation 1.1.": [
+        "u468"
+      ],
+      "copy|FDA first approved Vyalev on 16 October 2024 (approval record).": [
+        "u469"
+      ],
+      "copy|Current practice: Focused ultrasound targets and eligibility.": [
+        "u470"
+      ],
+      "copy|US device indications subsequently expanded beyond the original tremor target.": [
+        "u471"
+      ],
+      "copy|The 2025 supplement includes pallidothalamic tractotomy for selected advanced idiopathic PD with medication-refractory motor complications and permits a staged contralateral treatment in eligible patients.": [
+        "u472"
+      ],
+      "copy|These are distinct lesion targets and indications.": [
+        "u473"
+      ],
+      "copy|FDA Exablate Neuro supplement S037, 2025.": [
+        "u474"
+      ],
+      "copy|December 2021 Q4 DBS candidate selection p949": [
+        "u406"
+      ],
+      "copy|June 2022 Q89 Agonist adverse effects p944": [
+        "u412"
       ]
     },
     "sequenceOffsets": [
@@ -19809,11 +20503,15 @@
       [
         480,
         -68
+      ],
+      [
+        481,
+        0
       ]
     ]
   },
   "58s": {
-    "maxId": 404,
+    "maxId": 411,
     "entries": {
       "chapter-58-study-delirium|Chapter 58 Study: Delirium": [
         "u1"
@@ -20887,6 +21585,33 @@
       ],
       "copy|September 2024 Q62 When to use antipsychotics p887": [
         "u396"
+      ],
+      "copy|Nursing observations can establish the missing time course (p880, 884, Table 58-3).": [
+        "u330"
+      ],
+      "copy|The 4AT assesses alertness, orientation, attention and acute change or fluctuation (p211, Figure 15-2).": [
+        "u179"
+      ],
+      "copy|Current practice: Antipsychotics in palliative delirium.": [
+        "u405"
+      ],
+      "copy|In a randomized palliative-care trial of mostly cancer patients with mild-to-moderate delirium, supportive care plus placebo produced better symptom scores than adding oral haloperidol or risperidone.": [
+        "u406"
+      ],
+      "copy|At study end, scores were 0.24 points worse with haloperidol and 0.48 worse with risperidone; both increased extrapyramidal effects.": [
+        "u407"
+      ],
+      "copy|Survival was worse with haloperidol than placebo (HR 1.73, 95% CI 1.20–2.50).": [
+        "u408"
+      ],
+      "copy|The trial did not settle treatment of refractory severe terminal agitation.": [
+        "u409"
+      ],
+      "copy|The AGS Beers Criteria specifically exclude hospice and end-of-life care.": [
+        "u410"
+      ],
+      "copy|Agar et al., 2017 · AGS Beers Criteria, 2023.": [
+        "u411"
       ]
     },
     "sequenceOffsets": [
@@ -20901,6 +21626,10 @@
       [
         407,
         -2
+      ],
+      [
+        412,
+        0
       ]
     ]
   },
@@ -22452,7 +23181,7 @@
     ]
   },
   "46s": {
-    "maxId": 390,
+    "maxId": 412,
     "entries": {
       "chapter-46-study-pressure-injuries|Chapter 46 Study: Pressure Injuries": [
         "u1"
@@ -23632,6 +24361,72 @@
       ],
       "copy|WHS pressure ulcer guideline, 2023 update, guidelines 3.5 and 4.5.": [
         "u357"
+      ],
+      "copy|Stage 3: full-thickness, adipose tissue may be visible, without exposed fascia, muscle, tendon, ligament, cartilage or bone (p686-687, Figure 46-1).": [
+        "u391"
+      ],
+      "copy|Current practice: Positioning and pressure redistribution.": [
+        "u392"
+      ],
+      "copy|Individualize the turn angle and support surface.": [
+        "u393"
+      ],
+      "copy|A 30° lateral tilt may need adjustment to 40° with a higher BMI.": [
+        "u394"
+      ],
+      "copy|Keep the head of the bed ≤30° when the clinical situation permits.": [
+        "u395"
+      ],
+      "copy|Use small weight shifts if full turns are unsafe.": [
+        "u396"
+      ],
+      "copy|International Pressure Injury Guideline, fourth edition, repositioning · Support surfaces.": [
+        "u397"
+      ],
+      "copy|Current practice: Silver and collagenase dressings.": [
+        "u398"
+      ],
+      "copy|Heavy metals such as silver inhibit collagenase activity.": [
+        "u399"
+      ],
+      "copy|If a silver-containing dressing has been used, cleanse the wound thoroughly with normal saline before applying collagenase.": [
+        "u400"
+      ],
+      "copy|Collagenase Santyl US label.": [
+        "u401"
+      ],
+      "copy|Low-pressure lavage at 4–15 psi can lift fibrin and slough (p692).": [
+        "u353"
+      ],
+      "copy|Current practice: Povidone-iodine concentration.": [
+        "u402"
+      ],
+      "copy|A 10% povidone-iodine solution contains approximately 1% available iodine and is the standard stock solution, not a dilution.": [
+        "u403"
+      ],
+      "copy|Avoid cytotoxic antiseptics on viable healing tissue; routine cleansing can use a nonirritating, nontoxic solution.": [
+        "u404"
+      ],
+      "copy|Wound Healing Society guidelines, 2023.": [
+        "u405"
+      ],
+      "copy|Current practice: Antibiotic coverage in deep wound infection.": [
+        "u406"
+      ],
+      "copy|Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage.": [
+        "u407"
+      ],
+      "copy|If doxycycline is combined with a beta-lactam, their coverage is complementary.": [
+        "u408"
+      ],
+      "copy|Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity.": [
+        "u409"
+      ],
+      "copy|IDSA skin and soft-tissue infection guideline, 2014.": [
+        "u410"
+      ],
+      "copy|June 2022 Q25 Dressings for a wound with scant exudate Foam · p694 Enzymatic debridement · p696": [
+        "u379"
       ]
     },
     "sequenceOffsets": [
@@ -23646,11 +24441,15 @@
       [
         412,
         -33
+      ],
+      [
+        413,
+        0
       ]
     ]
   },
   "44s": {
-    "maxId": 298,
+    "maxId": 313,
     "entries": {
       "chapter-44-study-sleep-disorders|Chapter 44 Study: Sleep Disorders": [
         "u1"
@@ -24497,6 +25296,54 @@
       ],
       "copy|, in the absence of sleep disorders strongly associated with periodic limb movements (such as RLS, untreated obstructive sleep apnea, REM sleep behavior disorder or narcolepsy).": [
         "u235"
+      ],
+      "copy|Current practice: Hypoglossal stimulation eligibility.": [
+        "u299"
+      ],
+      "copy|FDA expanded Inspire’s adult indication to obstructive sleep apnea with AHI up to 100.": [
+        "u300"
+      ],
+      "copy|The labeling’s upper BMI warning threshold rose to 40 kg/m².": [
+        "u301"
+      ],
+      "copy|Eligibility still depends on the airway findings, PAP intolerance or failure and other labeling criteria; insurance coverage may differ.": [
+        "u302"
+      ],
+      "copy|FDA Inspire PMA supplement S090, 2023.": [
+        "u303"
+      ],
+      "copy|AASM RLS guideline, Introduction.": [
+        "u236"
+      ],
+      "copy|Current practice: Low-dose doxepin and orexin antagonists.": [
+        "u304"
+      ],
+      "copy|Beers lists doxepin doses above 6 mg/day among strongly anticholinergic drugs.": [
+        "u305"
+      ],
+      "copy|For low-dose doxepin (≤6 mg/day) the safety profile is comparable to placebo in the criteria.": [
+        "u306"
+      ],
+      "copy|Daridorexant is another approved dual orexin receptor antagonist for adult insomnia.": [
+        "u307"
+      ],
+      "copy|AGS Beers Criteria, Table 2, 2023.": [
+        "u308"
+      ],
+      "copy|Current practice: Suvorexant’s approved indication.": [
+        "u309"
+      ],
+      "copy|Suvorexant’s US indication is insomnia associated with difficulty falling asleep or staying asleep.": [
+        "u310"
+      ],
+      "copy|Its label includes trial data from patients with Alzheimer disease; that trial population is not a separate Alzheimer-specific indication.": [
+        "u311"
+      ],
+      "copy|Belsomra US label.": [
+        "u312"
+      ],
+      "copy|The trial randomized 285 people with mild-to-moderate probable Alzheimer dementia and insomnia, and 277 completed it.": [
+        "u313"
       ]
     },
     "preservedBreaks": {
@@ -24512,11 +25359,15 @@
       [
         305,
         -1
+      ],
+      [
+        314,
+        0
       ]
     ]
   },
   "45s": {
-    "maxId": 301,
+    "maxId": 310,
     "entries": {
       "chapter-45-study-syncope-and-dizziness|Chapter 45 Study: Syncope and Dizziness": [
         "u1"
@@ -25402,6 +26253,33 @@
       ],
       "copy|September 2024 Q9 Neurogenic orthostasis p675": [
         "u301"
+      ],
+      "copy|The guideline strongly recommends against postprocedural postural restrictions after posterior-canal repositioning and recommends against routinely treating BPPV with vestibular suppressants.": [
+        "u271"
+      ],
+      "copy|AAO-HNSF BPPV guideline, statements 4b and 6.": [
+        "u205"
+      ],
+      "copy|After prior MI, unexplained syncope with inducible sustained monomorphic VT on electrophysiologic study is an ICD indication.": [
+        "u282"
+      ],
+      "copy|Current practice: Drug treatment of neurogenic orthostatic hypotension.": [
+        "u302"
+      ],
+      "copy|Droxidopa is an option in symptomatic neurogenic orthostatic hypotension and can worsen supine hypertension.": [
+        "u303"
+      ],
+      "copy|Pyridostigmine may raise upright pressure with less effect on supine pressure, although benefit may be modest.": [
+        "u304"
+      ],
+      "copy|Fludrocortisone is contraindicated in heart failure and should be used cautiously, if at all, in supine hypertension.": [
+        "u305"
+      ],
+      "copy|AHA orthostatic hypotension statement, 2024.": [
+        "u306"
+      ],
+      "copy|High-risk features include persistently abnormal vital signs, GI bleed or acute change in hematocrit to <30, volume depletion, acute coronary syndrome, implantable cardiac device dysfunction, valvular heart disease, new undiagnosed murmur, family history of sudden death, new dyspnea/CHF features, prolonged QT or other conduction disease, slow AF (<40 bpm), persistent bradycardia (<40 bpm), Brugada pattern on ECG, or syncope during exertion/supine/sitting (p673).": [
+        "u89"
       ]
     },
     "sequenceOffsets": [
@@ -25424,6 +26302,10 @@
       [
         310,
         -221
+      ],
+      [
+        311,
+        0
       ]
     ]
   },
@@ -25904,7 +26786,7 @@
     ]
   },
   "51s": {
-    "maxId": 305,
+    "maxId": 331,
     "entries": {
       "chapter-51-study-osteoporosis|Chapter 51 Study: Osteoporosis": [
         "u1"
@@ -26813,6 +27695,93 @@
       ],
       "copy|2020 Q32 Starting alendronate p774": [
         "u296"
+      ],
+      "copy|Hyperparathyroidism points instead to calcium and PTH, myeloma to a blood count and protein electrophoresis, and androgen-deprivation history or suspected male hypogonadism to endocrine assessment, including bioavailable testosterone and prolactin.": [
+        "u173"
+      ],
+      "copy|Distinguish a brief prednisone burst from cumulative exposure, and assess secondary causes of osteoporosis (pp768–769, Table 51-3).": [
+        "u176"
+      ],
+      "copy|Current practice: Who to screen for osteoporosis.": [
+        "u306"
+      ],
+      "copy|The USPSTF recommends screening women aged 65 or older and postmenopausal women younger than 65 whose clinical risk assessment indicates increased risk.": [
+        "u307"
+      ],
+      "copy|Evidence is insufficient to recommend for or against screening men.": [
+        "u308"
+      ],
+      "copy|This applies to adults without known osteoporosis or a fragility fracture.": [
+        "u309"
+      ],
+      "copy|USPSTF, 2025.": [
+        "u310"
+      ],
+      "copy|Current practice: Denosumab, advanced CKD and stopping treatment.": [
+        "u311"
+      ],
+      "copy|Plan antiresorptive follow-on before stopping or delaying denosumab.": [
+        "u312"
+      ],
+      "copy|The US boxed warning identifies severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m²), especially dialysis or CKD–mineral and bone disorder.": [
+        "u313"
+      ],
+      "copy|Before treatment, a clinician experienced in CKD-MBD should assess mineral and bone status and correct hypocalcemia.": [
+        "u314"
+      ],
+      "copy|Ensure appropriate calcium and activated vitamin D.": [
+        "u315"
+      ],
+      "copy|In advanced CKD monitor serum calcium weekly for the first month and monthly thereafter.": [
+        "u316"
+      ],
+      "copy|Most severe events occurred 2–10 weeks after injection, especially weeks 2–5.": [
+        "u317"
+      ],
+      "copy|FDA boxed warning, 2024 · Prolia label, §§2.2 and 5.1, 2026.": [
+        "u318"
+      ],
+      "copy|FDA removed the teriparatide osteosarcoma boxed warning in 2020.": [
+        "u319"
+      ],
+      "copy|The risk remains in §5.2.": [
+        "u320"
+      ],
+      "copy|Avoid in people at increased baseline osteosarcoma risk, including open epiphyses, Paget disease, bone metastases, prior skeletal malignancy or radiation involving the skeleton.": [
+        "u321"
+      ],
+      "copy|FDA label change, 2020.": [
+        "u322"
+      ],
+      "copy|Current practice: Anabolic treatment for very high fracture risk.": [
+        "u323"
+      ],
+      "copy|For very high fracture risk, such as multiple vertebral fractures with low BMD, consider an anabolic agent or romosozumab followed by an antiresorptive.": [
+        "u324"
+      ],
+      "copy|Assess cardiovascular risk before romosozumab and plan the next treatment before completing the course.": [
+        "u325"
+      ],
+      "copy|BHOF clinician’s guide, 2022.": [
+        "u326"
+      ],
+      "copy|Plan an antiresorptive afterward to preserve BMD gains (pp774–777, Table 51-5).": [
+        "u169"
+      ],
+      "copy|Current practice: Vitamin D for prevention in otherwise healthy adults.": [
+        "u327"
+      ],
+      "copy|For generally healthy adults aged 75 or older, the Endocrine Society suggests empiric supplementation, preferably with daily lower doses.": [
+        "u328"
+      ],
+      "copy|Routine 25(OH)D testing is discouraged without an indication such as hypocalcemia.": [
+        "u329"
+      ],
+      "copy|This prevention guidance addresses people without an established indication for testing or treatment.": [
+        "u330"
+      ],
+      "copy|Endocrine Society, recommendations 6–7, 2024.": [
+        "u331"
       ]
     },
     "sequenceOffsets": [
@@ -26835,11 +27804,15 @@
       [
         330,
         -3
+      ],
+      [
+        332,
+        0
       ]
     ]
   },
   "52s": {
-    "maxId": 232,
+    "maxId": 368,
     "entries": {
       "chapter-52-study-osteoarthritis|Chapter 52 Study: Osteoarthritis": [
         "u1"
@@ -27163,6 +28136,411 @@
       ],
       "copy|AAOS guideline.": [
         "u183"
+      ],
+      "what-the-exams-asked|What the exams asked": [
+        "u75"
+      ],
+      "copy|Which treatment applies to the hand as well as the knee and hip? Read the joint columns for heat, cold and TENS. June 2025 Q1.": [
+        "u76"
+      ],
+      "copy|Which radiographic pair supports OA in a woman with activity-related knee pain and brief stiffness? September 2024 Q26.": [
+        "u77"
+      ],
+      "copy|Which potential harm belongs in a discussion about tramadol for chronic pain? September 2024 Q63.": [
+        "u78"
+      ],
+      "copy|What does a PPI protect against during systemic NSAID treatment, and what happens to renal and cardiovascular risk? May 2024 Q14.": [
+        "u79"
+      ],
+      "copy|What can relieve one painful knee when walking is limited and eGFR is 28? May 2024 Q89.": [
+        "u80"
+      ],
+      "copy|Which aid stabilizes a knee that gives way? June 2022 Q86, chapter-level citation · Read the brace paragraph.": [
+        "u81"
+      ],
+      "copy|Which risk factor explains the nodal hand changes in the photograph? 2020 Q95, chapter-level citation · Read about body weight and hand OA.": [
+        "u82"
+      ],
+      "recognize-the-painful-joint|Recognize the painful joint": [
+        "u83"
+      ],
+      "match-physical-treatment-to-the-joint|Match physical treatment to the joint": [
+        "u84"
+      ],
+      "choose-analgesia-around-the-patient-39-s-risks|Choose analgesia around the patient's risks": [
+        "u85"
+      ],
+      "other-joints-prevention-and-surgical-decisions|Other joints, prevention and surgical decisions": [
+        "u86"
+      ],
+      "israeli-context|Israeli context": [
+        "u87"
+      ],
+      "copy|Radiographic OA (adults >60): hand 20%–40%, knee 30%–40%. Symptomatic OA in the cited populations: hand 13%–26%, knee 10%–14%, hip (≥45) ~10%, foot (>50) 17% — disabling in 9.5% (p779).": [
+        "u88"
+      ],
+      "copy|From history to radiograph.": [
+        "u89"
+      ],
+      "copy|A patient with knee OA may first notice sharp pain on the stairs that settles at rest.": [
+        "u90"
+      ],
+      "copy|After sitting, the joint takes time to loosen.": [
+        "u91"
+      ],
+      "copy|Morning stiffness usually clears within half an hour.": [
+        "u92"
+      ],
+      "copy|Look for joint-line tenderness, crepitus on active movement, a cool effusion and instability.": [
+        "u93"
+      ],
+      "copy|A film showing loss of tibiofemoral joint space and marginal osteophytes agrees with that history.": [
+        "u94"
+      ],
+      "copy|Subchondral sclerosis and cysts may accompany cartilage loss.": [
+        "u95"
+      ],
+      "copy|A radiographic abnormality alone cannot tell you which knee hurts or how far a patient can walk (pp.": [
+        "u96"
+      ],
+      "copy|781–783, Figure 52-1).": [
+        "u97"
+      ],
+      "copy|The hand photograph.": [
+        "u98"
+      ],
+      "copy|Bony enlargement at distal interphalangeal joints produces Heberden nodes, while proximal interphalangeal enlargements are Bouchard nodes.": [
+        "u99"
+      ],
+      "copy|Thumb-base OA may square off the hand and make turning a key or opening a jar difficult.": [
+        "u100"
+      ],
+      "copy|Excess body weight is associated with OA even at the hand, which does not bear body weight during walking.": [
+        "u101"
+      ],
+      "copy|That association explains the 2020 risk-factor question.": [
+        "u102"
+      ],
+      "copy|Age is the strongest overall risk factor and obesity is the strongest modifiable one.": [
+        "u103"
+      ],
+      "copy|A strong family history is common in generalized nodal OA.": [
+        "u104"
+      ],
+      "copy|Look for asymmetric narrowing, marginal osteophytes and, in erosive hand OA, central erosions with a gull-wing outline (pp.": [
+        "u105"
+      ],
+      "copy|779–783, Figure 52-2).": [
+        "u106"
+      ],
+      "copy|When a previous OA diagnosis is insufficient.": [
+        "u108"
+      ],
+      "copy|Aspirate an unexplained acute, hot effusion.": [
+        "u109"
+      ],
+      "copy|OA fluid usually has fewer than 2,000 white cells per cubic millimeter.": [
+        "u110"
+      ],
+      "copy|A higher count shifts the differential toward inflammatory or infectious arthritis.": [
+        "u111"
+      ],
+      "copy|Microscopy can identify crystals and culture investigates infection.": [
+        "u112"
+      ],
+      "copy|Crystals do not exclude infection.": [
+        "u113"
+      ],
+      "copy|Reserve inflammatory blood tests for a clinical suspicion of another condition.": [
+        "u114"
+      ],
+      "copy|MRI can show meniscal damage, subchondral changes and synovitis before plain films become abnormal, but is seldom needed to diagnose OA (pp.": [
+        "u116"
+      ],
+      "copy|Trace each intervention across the joint columns.": [
+        "u117"
+      ],
+      "copy|In Figure 52-4, localized warmth or cooling is a conditional option for hand, knee and hip symptoms.": [
+        "u118"
+      ],
+      "copy|For a stiff hand, warm water or a paraffin bath can provide temporary relief and make movement easier.": [
+        "u119"
+      ],
+      "copy|A cold pack may ease pain and swelling.": [
+        "u120"
+      ],
+      "copy|Protect the skin and limit an application to about twenty minutes.": [
+        "u121"
+      ],
+      "copy|The figure assigns weight loss for people with excess weight and tai chi to knee and hip OA.": [
+        "u122"
+      ],
+      "copy|Figure 52-5 advises against TENS for knee and hip OA and gives it no positive hand recommendation.": [
+        "u123"
+      ],
+      "copy|A thumb-base orthosis has stronger support than orthoses for other hand joints (pp.": [
+        "u124"
+      ],
+      "copy|785–787).": [
+        "u125"
+      ],
+      "copy|When the knee gives way.": [
+        "u126"
+      ],
+      "copy|A tibiofemoral brace can improve stability and walking in a painful varus or valgus knee and may lower fall risk.": [
+        "u127"
+      ],
+      "copy|A patellofemoral brace is a conditional option for patellofemoral symptoms.": [
+        "u128"
+      ],
+      "copy|Prescribe strengthening when quadriceps weakness contributes to buckling.": [
+        "u129"
+      ],
+      "copy|Fit a cane near the greater trochanter, in the hand opposite the painful leg, with about 15–20 degrees of elbow flexion.": [
+        "u130"
+      ],
+      "copy|A walker may suit bilateral disease or greater disability.": [
+        "u131"
+      ],
+      "copy|Weight loss exceeding 5% over about twenty weeks is a realistic initial target for an overweight person with knee or hip OA.": [
+        "u132"
+      ],
+      "copy|Benefits need not wait for 10% loss.": [
+        "u133"
+      ],
+      "copy|Combine a sustainable eating plan with strengthening and aerobic activity (pp.": [
+        "u134"
+      ],
+      "copy|784–787).": [
+        "u135"
+      ],
+      "copy|Separate upper gastrointestinal protection from kidney and heart safety.": [
+        "u136"
+      ],
+      "copy|A topical NSAID such as diclofenac is an early choice for one painful knee.": [
+        "u137"
+      ],
+      "copy|It is also an option for hand OA and for symptomatic foot OA in the chapter.": [
+        "u138"
+      ],
+      "copy|The hip lies too deep for reliable benefit.": [
+        "u139"
+      ],
+      "copy|Oral NSAIDs can help when several joints hurt or a topical trial fails, but older age, anticoagulation and glucocorticoids magnify gastrointestinal bleeding risk.": [
+        "u140"
+      ],
+      "copy|A PPI lowers the upper GI risk of a nonselective NSAID.": [
+        "u141"
+      ],
+      "copy|COX-2 selectivity also reduces some GI toxicity.": [
+        "u142"
+      ],
+      "copy|Neither strategy prevents renal injury, hypertension or fluid retention.": [
+        "u143"
+      ],
+      "copy|Avoid systemic NSAIDs in stage IV or V CKD.": [
+        "u144"
+      ],
+      "copy|NSAIDs can worsen heart failure by reducing renal sodium and water excretion and attenuating treatment response (pp. 787–788 and ch. 76, p.": [
+        "u145"
+      ],
+      "copy|1173).": [
+        "u146"
+      ],
+      "copy|One knee remains disabling despite therapy.": [
+        "u147"
+      ],
+      "copy|Check whether the pain and examination still fit OA, whether an aid would help and what activity the patient wants to regain.": [
+        "u148"
+      ],
+      "copy|In the woman with an eGFR of 28, a diclofenac injection still exposes the kidneys to a systemic NSAID.": [
+        "u149"
+      ],
+      "copy|An intra-articular glucocorticoid targets the painful knee and may relieve symptoms for up to two months.": [
+        "u150"
+      ],
+      "copy|For the hip, image guidance helps place the needle.": [
+        "u151"
+      ],
+      "copy|Reconsider after each injection according to prior benefit and alternatives.": [
+        "u152"
+      ],
+      "copy|Arthroscopic lavage has not outperformed sham surgery for degenerative knee pain (pp.": [
+        "u153"
+      ],
+      "copy|788–789).": [
+        "u164"
+      ],
+      "copy|NICE discourages routine weak opioids for osteoarthritis, reserving infrequent short-term use for selected circumstances when other pharmacologic options are unsuitable or ineffective.": [
+        "u170"
+      ],
+      "copy|Beers advises caution with tramadol because it can cause SIADH or hyponatremia.": [
+        "u178"
+      ],
+      "copy|AGS Beers Criteria, Table 4, 2023 · NICE NG226, recommendation 1.4.5, 2022.": [
+        "u179"
+      ],
+      "copy|Other options and their limits.": [
+        "u180"
+      ],
+      "copy|Duloxetine may help knee OA pain when tolerated.": [
+        "u181"
+      ],
+      "copy|A lower product- or patient-specific limit may apply.": [
+        "u182"
+      ],
+      "copy|ACR/AF guideline, OARSI guideline, FDA.": [
+        "u368"
+      ],
+      "copy|The distribution can identify the origin of pain.": [
+        "u184"
+      ],
+      "copy|Hip OA can refer to the knee.": [
+        "u185"
+      ],
+      "copy|Groin pain with internal rotation and difficulty putting on a shoe point back to the hip.": [
+        "u186"
+      ],
+      "copy|At the foot, painful limited dorsiflexion of the first MTP can impair push-off.": [
+        "u187"
+      ],
+      "copy|A stiff insert or rocker sole can reduce painful motion.": [
+        "u188"
+      ],
+      "copy|Neck OA may cause radicular pain or impaired dexterity.": [
+        "u189"
+      ],
+      "copy|Lumbar stenosis often eases in flexion, as when leaning on a shopping cart, and worsens with extension.": [
+        "u190"
+      ],
+      "copy|Ask which movement reproduces the symptom before attributing it to an incidental film finding (pp.": [
+        "u191"
+      ],
+      "copy|781–784, 786–787).": [
+        "u192"
+      ],
+      "copy|Why risk and symptoms vary.": [
+        "u193"
+      ],
+      "copy|Failed repair affects cartilage, synovium, subchondral bone and periarticular tissues.": [
+        "u194"
+      ],
+      "copy|Matrix-degrading enzymes, inflammation, oxidative stress and chondrocyte senescence contribute.": [
+        "u195"
+      ],
+      "copy|Prior meniscal or ligament injury, malalignment and abnormal hip shape concentrate load.": [
+        "u196"
+      ],
+      "copy|Recreational walking alone has not shown the same risk as injury-prone activities.": [
+        "u197"
+      ],
+      "copy|Many genetic variants, including cartilage-matrix and interleukin pathways, have small individual effects.": [
+        "u198"
+      ],
+      "copy|Clinical classification criteria standardize research groups and do not replace evaluating the patient.": [
+        "u199"
+      ],
+      "copy|No routinely available drug has been shown to arrest structural progression (pp.": [
+        "u200"
+      ],
+      "copy|779–781, 788–790).": [
+        "u201"
+      ],
+      "copy|Build a plan around function.": [
+        "u202"
+      ],
+      "copy|Education, pacing and a progressive home program help a person manage symptoms between visits.": [
+        "u203"
+      ],
+      "copy|Start with mobility and isometric work if joint motion is too painful, then progress resistance, balance and aerobic conditioning.": [
+        "u204"
+      ],
+      "copy|Aquatic exercise can make movement possible with severe deconditioning.": [
+        "u205"
+      ],
+      "copy|Occupational therapy can adapt grips, writing tools and meal preparation.": [
+        "u206"
+      ],
+      "copy|Ask what remains difficult after treatment.": [
+        "u207"
+      ],
+      "copy|Persistent pain and lost function despite an adequate conservative trial justify discussing surgery if the patient is fit and wishes to proceed (pp.": [
+        "u208"
+      ],
+      "copy|784–790).": [
+        "u209"
+      ],
+      "copy|Match surgery to the distribution.": [
+        "u210"
+      ],
+      "copy|Varus malalignment with predominantly medial knee disease can be treated by a high tibial osteotomy that shifts load toward a healthier compartment.": [
+        "u211"
+      ],
+      "copy|Unicompartmental replacement can suit localized disease and allow faster initial recovery, but has a higher revision rate.": [
+        "u212"
+      ],
+      "copy|For symptomatic multicompartment disease, total replacement addresses all involved compartments.": [
+        "u213"
+      ],
+      "copy|Comorbidities influence the likely magnitude of benefit and complication risk.": [
+        "u214"
+      ],
+      "copy|For thumb-base OA, trapeziectomy is the usual surgical choice after unsuccessful conservative care.": [
+        "u215"
+      ],
+      "copy|Arthrodesis can trade motion for pain relief and stability at selected joints, including the DIP and first MTP (pp.": [
+        "u216"
+      ],
+      "copy|789–790).": [
+        "u217"
+      ],
+      "copy|הסבר למטופלים.": [
+        "u218"
+      ],
+      "copy|משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר.": [
+        "u219"
+      ],
+      "copy|פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה.": [
+        "u220"
+      ],
+      "copy|השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק.": [
+        "u221"
+      ],
+      "copy|ראו בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״.": [
+        "u222"
+      ],
+      "copy|משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024.": [
+        "u223"
+      ],
+      "copy|מה אפשר להציע בשיחה במרפאה.": [
+        "u358"
+      ],
+      "copy|בסעיף ״פיזיותרפיה״ מוסבר שאפשר לעבוד על שימור טווח התנועה ועל חיזוק השרירים שסביב המפרק.": [
+        "u359"
+      ],
+      "copy|בסעיף ״ניתוחים״ מתוארת האפשרות לשקול החלפת מפרק כאשר הטיפול השמרני אינו מספיק.": [
+        "u360"
+      ],
+      "copy|זהו דף מידע לציבור העוסק בכמה סוגי דלקת מפרקים.": [
+        "u361"
+      ],
+      "copy|את בחירת התרופה והמינון יש להתאים למפרק הכואב ולמחלות הרקע.": [
+        "u362"
+      ],
+      "copy|משרד הבריאות, ״הטיפול בדלקת מפרקים״, תתי־הסעיפים ״פיזיותרפיה״ ו״ניתוחים״.": [
+        "u363"
+      ],
+      "copy|Current practice (not the book): Avoid chronic oral nonselective NSAIDs in older adults unless alternatives have failed and gastroprotection is feasible.": [
+        "u364"
+      ],
+      "copy|Avoid NSAIDs with CrCl <30 mL/min and in symptomatic heart failure.": [
+        "u365"
+      ],
+      "copy|Gastroprotection reduces gastrointestinal risk but does not prevent renal injury or fluid retention.": [
+        "u366"
+      ],
+      "copy|AGS Beers Criteria, Tables 2, 3 and 6, 2023.": [
+        "u367"
       ]
     },
     "sequenceOffsets": [
@@ -27201,11 +28579,15 @@
       [
         358,
         0
+      ],
+      [
+        369,
+        0
       ]
     ]
   },
   "53s": {
-    "maxId": 274,
+    "maxId": 287,
     "entries": {
       "chapter-53-study-hip-fractures|Chapter 53 Study: Hip Fractures": [
         "u1"
@@ -27928,6 +29310,48 @@
       ],
       "copy|December 2021 Q60 Fixing a femoral neck fracture p794": [
         "u259"
+      ],
+      "copy|Current practice: Hip arthroplasty choice and femoral stem fixation.": [
+        "u275"
+      ],
+      "copy|Use a cemented femoral stem for arthroplasty after hip fracture.": [
+        "u276"
+      ],
+      "copy|The choice between hemiarthroplasty and total arthroplasty depends separately on function, comorbidity and goals.": [
+        "u277"
+      ],
+      "copy|AAOS hip fracture guideline, 2021.": [
+        "u278"
+      ],
+      "copy|Current practice: Apixaban intervals before neuraxial anesthesia.": [
+        "u279"
+      ],
+      "copy|ASRA classifies apixaban by indication and dose: 2.5 mg twice daily for postoperative prophylaxis is low-dose, while the same reduced dose for stroke prevention in eligible patients with AF is high-dose.": [
+        "u201"
+      ],
+      "copy|REGAIN.": [
+        "u138"
+      ],
+      "copy|ASRA suggests at least 36 hours after low-dose apixaban and 72 hours after high-dose apixaban before neuraxial or deep plexus/peripheral block.": [
+        "u280"
+      ],
+      "copy|When considering a shorter interval, its suggested acceptable residual apixaban concentration is <30 ng/mL or anti-Xa activity ≤0.1 IU/mL.": [
+        "u281"
+      ],
+      "copy|These are separate tests with different units.": [
+        "u282"
+      ],
+      "copy|ASRA fifth edition, 2025.": [
+        "u283"
+      ],
+      "copy|For US acute inpatient rehabilitation, Hazzard describes the ability to participate in at least 3 hours of therapy per day and input from at least two rehabilitation disciplines, such as PT and OT (p800).": [
+        "u284"
+      ],
+      "copy|2020 Q57 Fixation for unstable fractures p794": [
+        "u262"
+      ],
+      "copy|December 2021 Q58 Total versus hemiarthroplasty p794": [
+        "u263"
       ]
     },
     "sequenceOffsets": [
@@ -27946,11 +29370,15 @@
       [
         287,
         -25
+      ],
+      [
+        288,
+        0
       ]
     ]
   },
   "57s": {
-    "maxId": 106,
+    "maxId": 136,
     "entries": {
       "chapter-57-study-cognitive-changes-in-normal-and-pathologic-aging|Chapter 57 Study: Cognitive Changes in Normal and Pathologic Aging": [
         "u1"
@@ -28212,6 +29640,99 @@
       ],
       "copy|Table 57-2's per-condition grid flags AD, VaD, and PD risk specifically for coronary artery disease, T2DM, and CKD; hypertension, cardiac surgery, COPD, and sleep apnea are listed for AD and VaD only (no PD); nutritional deficiency for AD and Wernicke-Korsakoff syndrome; thyroid disease for AD alone (Table 57-2, p857-858)": [
         "u15"
+      ],
+      "copy|Of the major dementia types compared, AD and Wernicke-Korsakoff syndrome are the only types consistently marked as having impaired recognition (not just recall) on memory testing — the table marks both \"Recognition intact?\" N; PD/PDD, DLB, and VaD are marked variable; DLB is distinguished by significant fluctuations in attention plus early hallucinations/delusions; vascular dementia: onset insidious or acute, progression stepwise or gradual, with executive deficits significantly more impaired than in AD and relative to verbal memory performance": [
+        "u17"
+      ],
+      "copy|Table 57-3, bvFTD row: insidious onset, steady and rapid progression, recent memory relatively preserved, executive functions impaired across a range, verbal fluency impaired, significant behavioral change (p864)": [
+        "u80"
+      ],
+      "copy|Table 57-3, prion row: insidious onset, steady and rapid progression, nonspecific memory impairment, reduced problem-solving, language generally preserved, visuospatial function generally intact; psychomotor: may exhibit impaired reflexes and coordination; behavior: apathy, emotional lability, impaired sleep, appetite loss (p865)": [
+        "u81"
+      ],
+      "copy|In the longitudinal studies summarized by the book, up to 80% of those diagnosed with MCI progressed to AD within 5-8 years; conversion rate ~10-15%/year vs 1-2%/year in the general population (p869)": [
+        "u82"
+      ],
+      "copy|30-40% of FTLD cases are linked to genetic mutations, including GRN and MAPT; C9orf72 expansion is another cause (Ch 63, p990) (p873)": [
+        "u83"
+      ],
+      "copy|FTLD pathology includes intracellular inclusions of tau or TDP-43. Memory is relatively spared compared with executive and language function, especially with cues; apraxia is more common than in AD (p873)": [
+        "u84"
+      ],
+      "copy|bvFTD presents with a prominent decline in social cognition and behavior and/or executive dysfunction, and at least three of: disinhibition, apathy, diminished empathy/sympathy, perseverative/stereotyped/compulsive behavior, hyperorality/dietary change. \"Probable\" bvFTD needs disproportionate frontal or temporal involvement on imaging, or a pathogenic mutation. The MMSE is not very helpful early: many score within normal limits (p873)": [
+        "u85"
+      ],
+      "copy|PPA usually begins in the fifth or sixth decade and needs prominent early language dysfunction with other domains relatively spared. Although not consistent across all cases: agrammatic PPA is often associated with tau, logopenic PPA with AD pathology, semantic PPA with TDP-43 (p873)": [
+        "u86"
+      ],
+      "copy|Semantic dementia may show prominent visual agnosia and inaccurate object use; in contrast to PNFA, speech production and repetition remain intact early (p874)": [
+        "u87"
+      ],
+      "copy|Logopenic aphasia: impaired word retrieval in spontaneous speech, naming difficulty and impaired sentence repetition, sometimes impaired sentence comprehension. The hypothesized mechanism is a short-term working memory deficit, so single-word repetition is well preserved. Naming is less impaired than in SD, object knowledge is preserved, and speech is usually grammatical without motor speech abnormalities (p874)": [
+        "u88"
+      ],
+      "copy|FTD with motor neuron disease: tends to progress rapidly, with death typically 3 to 5 years after symptom onset; onset age more variable, from 35 to 75 on average. Cognitive and psychiatric symptoms plus upper and/or lower motor neuron signs; early bulbar involvement can cause dysphagia and pseudobulbar affect (p874)": [
+        "u89"
+      ],
+      "copy|PSP is frequently misdiagnosed as PD; vertical supranuclear gaze palsy is a core feature but may not appear early. Postural instability with falls shortly after onset; early mental and psychomotor slowing and executive dysfunction; memory impairment is less severe than in AD (p874)": [
+        "u90"
+      ],
+      "copy|Corticobasal syndrome is the primary clinical phenotype of corticobasal degeneration: abnormal tau, relatively focal and asymmetric frontal and parietal cortical atrophy. Mean onset in the early 60s. Progressive, asymmetric tremor, loss of coordination, rigidity and myoclonus, with a higher prevalence of alien limb syndrome; unilateral apraxia (most commonly ideomotor) is common. Language changes such as slowed verbal fluency and executive dysfunction may occur. In contrast to AD, memory is typically well preserved early (p874)": [
+        "u91"
+      ],
+      "copy|Palliative care in FTLD: early family and caregiver education and support; safety measures for impulsive driving, money and scams; early psychiatry (some evidence that SSRIs may help behavioral symptoms); early speech-language pathology for primary or secondary language dysfunction (PSP, CBS, FTD-MND); physical therapy for early motor dysfunction (p874)": [
+        "u92"
+      ],
+      "copy|Prion disease: early cognitive signs are vague (poor memory, concentration, problem solving) with psychiatric symptoms; frank neurologic signs are not common early, but hyperreflexia, impaired coordination, changes in saccadic eye movements and incontinence may appear as it progresses. Diagnosis: EEG changes, MRI hyperintensities, abnormal 14-3-3 protein in CSF. Given the rapid course and late diagnosis, palliative care often consists largely of hospice care, with social work, end-of-life decisions and bereavement support (p876)": [
+        "u93"
+      ],
+      "copy|In one five-year follow-up study of shunted NPH patients, at 6 months, 83% improved gait and 46% improved memory; at 5 years, only 39% of surviving shunt cases remained gait-improved and <10% still showed cognitive improvement (p876)": [
+        "u94"
+      ],
+      "copy|Hazzard cites an older 10% figure and reports 2–3% progression to HIV-associated dementia with combination ART and 50–60% prevalence of milder cognitive deficits in the cohorts it reviews (p876).": [
+        "u95"
+      ],
+      "copy|Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia or cognitive decline. There is only limited evidence of cognitive benefit from penicillin; it is more likely with comorbid HIV and belongs in the differential of dementia of unclear cause (p876–877)": [
+        "u96"
+      ],
+      "copy|Current practice (not the book): Evidence for vitamin E prevention is uncertain.": [
+        "u97"
+      ],
+      "copy|NICE advises against offering vitamin E supplements to treat dementia.": [
+        "u98"
+      ],
+      "copy|Discuss bleeding risk and other medicines before a patient takes high doses.": [
+        "u99"
+      ],
+      "copy|NICE NG97, 2018.": [
+        "u100"
+      ],
+      "copy|Current practice (not the book): In a progressive neuropsychiatric disorder, positive RT-QuIC in CSF or another tested tissue can meet probable sporadic CJD criteria.": [
+        "u101"
+      ],
+      "copy|CSF 14-3-3 is an alternative supportive test in the appropriate clinical pathway and is less specific.": [
+        "u102"
+      ],
+      "copy|CDC sporadic CJD criteria, 2026.": [
+        "u103"
+      ],
+      "copy|Current practice (not the book): PENS enrolled patients selected for shunting after a positive CSF-drainage response.": [
+        "u131"
+      ],
+      "copy|Active shunting improved gait velocity at three months compared with a placebo valve setting.": [
+        "u132"
+      ],
+      "copy|The trial did not establish comparable short-term gains in cognition or bladder symptoms.": [
+        "u133"
+      ],
+      "copy|PENS randomized trial, 2025.": [
+        "u134"
+      ],
+      "copy|Current practice (not the book): At the end of 2021, more than half of people with diagnosed HIV in the US were aged 50 or older.": [
+        "u135"
+      ],
+      "copy|CDC, 2024, surveillance data for 2021.": [
+        "u136"
       ]
     },
     "sequenceOffsets": [
@@ -28226,11 +29747,15 @@
       [
         132,
         -1
+      ],
+      [
+        137,
+        0
       ]
     ]
   },
   "63s": {
-    "maxId": 113,
+    "maxId": 138,
     "entries": {
       "chapter-63-study-other-neurodegenerative-disorders|Chapter 63 Study: Other Neurodegenerative Disorders": [
         "u1"
@@ -28572,6 +30097,81 @@
       ],
       "copy|Patients with DLB should be offered a trial of a cholinesterase inhibitor (often better response than AD, esp. hallucinations); no theoretical basis for use in bvFTD/CBD, may worsen agitation (p984, p991–992).": [
         "u73"
+      ],
+      "copy|Ch63 describes functionally impairing cognitive symptoms in about one-third of older people with PD. Ch61 reports about 50% developing dementia within 10 years of diagnosis (p942). The outcomes and follow-up differ (p985).": [
+        "u109"
+      ],
+      "copy|The 30-mm Hg systolic threshold on p986 reflects earlier criteria.": [
+        "u110"
+      ],
+      "copy|Primary progressive aphasia: insidious, progressive language impairment is the dominant early deficit and the main initial limitation on daily activities. The book describes an older two-year isolated-language criterion (p987).": [
+        "u111"
+      ],
+      "copy|nfvPPA: apraxic/agrammatic speech, preserved single-word comprehension; left-dominant atrophy (inferior frontal/insula/caudate); ~20% TDP pathology (usually TDP-43 type A) at autopsy, most show tau (CBD > PSP > Pick) (p988).": [
+        "u117"
+      ],
+      "copy|svPPA: fluent but semantically empty speech, surface dyslexia; begins in amygdala/anterior temporal lobe; most behaviorally prominent PPA; often TDP-43 type C-positive, tau-negative inclusions at autopsy (p988).": [
+        "u118"
+      ],
+      "copy|Logopenic PPA = usually an AD language presentation; may respond to cholinesterase inhibitors if imaging or other biomarkers confirm AD etiology (p987-988).": [
+        "u119"
+      ],
+      "copy|Incidence 1–2/100,000/yr; ~5,000 new cases/yr in the United States; ~2:1 M:F (p991).": [
+        "u120"
+      ],
+      "copy|Eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy is critical for diagnosis. Square wave jerks and both latency and hypometria of eye movements are often seen, typically greater with command (saccadic movements) than pursuit; decreased blink rate and furrowed brow may be noticed (p992).": [
+        "u121"
+      ],
+      "copy|Table 63-5: PSP history buzz words are early falls, impaired vertical gaze and axial rigidity; typical imaging is dorsal midbrain atrophy with a dilated third ventricle, the \"hummingbird sign\" (p993).": [
+        "u122"
+      ],
+      "copy|Behavioral symptoms include irritability, anxiety, depression and even subtle personality change. The book states that the severity of injury does not directly correlate with the development of postconcussive syndrome; treatment is supportive (p995).": [
+        "u123"
+      ],
+      "copy|Current practice (not the book): In the 2022 MDS criteria, neurogenic orthostatic hypotension is a systolic fall ≥20 mm Hg, usually accompanied by a diastolic fall ≥10 mm Hg, with a blunted heart-rate response.": [
+        "u124"
+      ],
+      "copy|The time window is 3 minutes for clinically established MSA and up to 10 minutes for clinically probable MSA.": [
+        "u125"
+      ],
+      "copy|Movement Disorder Society MSA criteria, 2022.": [
+        "u126"
+      ],
+      "copy|Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA.": [
+        "u127"
+      ],
+      "copy|Gorno-Tempini et al., 2011, Table 1.": [
+        "u128"
+      ],
+      "copy|Current practice (not the book): ALS diagnosis requires progressive motor impairment, upper and lower motor neuron involvement in the required distribution (or lower motor neuron involvement in at least two body regions), and exclusion of another cause.": [
+        "u129"
+      ],
+      "copy|EMG documents lower motor neuron involvement and helps assess alternatives.": [
+        "u130"
+      ],
+      "copy|Gold Coast diagnostic criteria, 2020.": [
+        "u131"
+      ],
+      "copy|Current practice (not the book): Oxcarbazepine may cause SIADH or hyponatremia.": [
+        "u132"
+      ],
+      "copy|In older adults check sodium when starting or changing the dose, especially if other medicines also lower sodium.": [
+        "u133"
+      ],
+      "copy|AGS Beers Criteria, Table 4, 2023.": [
+        "u134"
+      ],
+      "copy|Current practice (not the book): Edaravone is available in IV and oral formulations.": [
+        "u135"
+      ],
+      "copy|Tofersen received accelerated US approval for ALS in adults with ALS and a mutation in the SOD1 gene on the basis of a reduction in plasma neurofilament light chain; continued approval may depend on confirmation of clinical benefit.": [
+        "u136"
+      ],
+      "copy|Genotype and treatment burden matter when discussing these drugs.": [
+        "u137"
+      ],
+      "copy|FDA tofersen label, 2023.": [
+        "u138"
       ]
     },
     "sequenceOffsets": [
@@ -28582,11 +30182,15 @@
       [
         117,
         0
+      ],
+      [
+        139,
+        0
       ]
     ]
   },
   "65s": {
-    "maxId": 318,
+    "maxId": 328,
     "entries": {
       "chapter-65-study-major-depression|Chapter 65 Study: Major Depression": [
         "u1"
@@ -29464,6 +31068,36 @@
       ],
       "copy|NICE NG222, recommendations 1.4.16–1.4.18, 2022.": [
         "u289"
+      ],
+      "copy|On p1011, Figure 65-2 labels 15–19 “Moderate” and a score of 20 “Severe”, whereas the Kroenke PHQ-9 validation study defines 10–14 as moderate, 15–19 as moderately severe, and 20–27 as severe.": [
+        "u270"
+      ],
+      "copy|Current practice: Antidepressant augmentation and fall risk.": [
+        "u319"
+      ],
+      "copy|In OPTIMUM, adults aged 60 or older with treatment-resistant depression had better well-being after aripiprazole augmentation than after a switch to bupropion.": [
+        "u320"
+      ],
+      "copy|Falls were most frequent with bupropion augmentation.": [
+        "u321"
+      ],
+      "copy|OPTIMUM trial, 2023.": [
+        "u322"
+      ],
+      "copy|Some patients experience longer-lasting gaps in autobiographical memory.": [
+        "u293"
+      ],
+      "copy|American Psychiatric Association, What Is Electroconvulsive Therapy?.": [
+        "u323"
+      ],
+      "copy|December 2021 Q79 Pain and depression in cancer Ch 88 · p1392": [
+        "u302"
+      ],
+      "copy|June 2022 Q47 Risk of prolonged grief Ch 66 · p1024": [
+        "u304"
+      ],
+      "copy|2020 Q44 Serotonergic drug interactions Ch 60 · p929": [
+        "u311"
       ]
     },
     "sequenceOffsets": [
@@ -29494,11 +31128,15 @@
       [
         328,
         -17
+      ],
+      [
+        329,
+        0
       ]
     ]
   },
   "68s": {
-    "maxId": 370,
+    "maxId": 388,
     "entries": {
       "chapter-68-study-pain-management|Chapter 68 Study: Pain Management": [
         "u1"
@@ -30673,6 +32311,60 @@
       ],
       "copy|).": [
         "u230"
+      ],
+      "copy|The chapter suggests starting at about 25–50% of a younger adult's dose (p1060).": [
+        "u371"
+      ],
+      "copy|Current practice: Gabapentinoids and renal impairment.": [
+        "u347"
+      ],
+      "copy|Renal impairment is not a labeled contraindication for gabapentin or pregabalin; both need renal dose reduction (including CrCl <15 mL/min and supplemental doses after hemodialysis). gabapentin US label, Renal Impairment · pregabalin US label, Renal Impairment.": [
+        "u348"
+      ],
+      "copy|Hazzard groups both alleles as most common in South Asian ancestry (p1065) [sic].": [
+        "u381"
+      ],
+      "copy|Current practice (not the book): HLA-B15:02 is associated with SJS/TEN with either sodium-channel blocker and is more frequent in several East, Southeast and South Asian populations.": [
+        "u229"
+      ],
+      "copy|CPIC guideline, Tables 2–3": [
+        "u234"
+      ],
+      "copy|Current practice (not the book): the US carbamazepine prescribing information warns of increased neurotoxic effects with concomitant lithium (Tegretol, Drug Interactions).": [
+        "u232"
+      ],
+      "copy|The book groups warfarin and lithium among drugs with a narrow therapeutic index affected by carbamazepine’s enzyme induction (p1065) [sic: lithium is eliminated renally].": [
+        "u349"
+      ],
+      "copy|Current practice: Vertebral augmentation for osteoporotic fractures.": [
+        "u372"
+      ],
+      "copy|Sham-controlled studies have not shown reliable clinically important benefit from routine vertebroplasty for osteoporotic vertebral fractures.": [
+        "u373"
+      ],
+      "copy|Routine vertebral augmentation is not supported; the ASBMR task force found no sham-controlled kyphoplasty trials and insufficient evidence of benefit over nonsurgical management.": [
+        "u374"
+      ],
+      "copy|ASBMR Task Force, 2019.": [
+        "u375"
+      ],
+      "copy|Current practice: Joint injections for osteoarthritis.": [
+        "u376"
+      ],
+      "copy|ACR/AF strongly recommends against PRP for knee or hip osteoarthritis.": [
+        "u377"
+      ],
+      "copy|Hyaluronic acid injection is conditionally discouraged for knee OA and strongly discouraged for hip OA.": [
+        "u378"
+      ],
+      "copy|Discuss site-specific evidence and alternative measures before injection.": [
+        "u379"
+      ],
+      "copy|ACR/AF osteoarthritis guideline, 2020.": [
+        "u380"
+      ],
+      "copy|May 2024 Q23 Bursitis versus arthritis p1058": [
+        "u362"
       ]
     },
     "sequenceOffsets": [
@@ -30707,6 +32399,10 @@
       [
         388,
         -26
+      ],
+      [
+        389,
+        0
       ]
     ],
     "preservedBreaks": {
@@ -34460,13 +36156,38 @@
       ],
       "copy|September 2024 Q1 Removing home hazards p639": [
         "u183"
+      ],
+      "copy|Evidence across antihypertensive classes is inconsistent; some studies suggest lower fall risk with renin–angiotensin system blockers; fall risk is significantly increased within the 24 hours after starting an antihypertensive or changing its dose (p636).": [
+        "u184"
+      ],
+      "copy|Current practice: Inpatient fall assessment.": [
+        "u185"
+      ],
+      "copy|NICE recommends comprehensive falls assessment for the defined inpatient groups and advises against falls prediction tools.": [
+        "u186"
+      ],
+      "copy|NICE finds insufficient evidence to recommend vitamin D specifically to reduce falls and advises following national vitamin D guidance for bone and muscle health.": [
+        "u187"
+      ],
+      "copy|NICE NG249, 2025.": [
+        "u188"
+      ],
+      "copy|Cardiovascular: consider pacing for symptomatic cardioinhibitory carotid sinus syndrome with recurrent unexplained syncope or falls; test positivity alone does not establish an indication (p641).": [
+        "u189"
+      ],
+      "copy|December 2021 Q63 Vision treatment after falls p639": [
+        "u175"
       ]
     },
-    "maxId": 183,
+    "maxId": 190,
     "sequenceOffsets": [
       [
         190,
         -15
+      ],
+      [
+        191,
+        0
       ]
     ]
   },
@@ -37645,9 +39366,80 @@
       ],
       "copy|June 2026 Q77 Bone disease on dialysis p1295": [
         "u309"
+      ],
+      "copy|Current practice: Blood pressure targets in CKD.": [
+        "u313"
+      ],
+      "copy|KDIGO suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD.": [
+        "u314"
+      ],
+      "copy|A routine unstandardized clinic reading is not equivalent.": [
+        "u315"
+      ],
+      "copy|Choose a less intensive target when symptomatic orthostasis, frailty or limited life expectancy warrants it.": [
+        "u316"
+      ],
+      "copy|KDIGO CKD guideline, 2024.": [
+        "u317",
+        "u322",
+        "u326"
+      ],
+      "copy|Current practice: SGLT2 inhibitors in CKD.": [
+        "u318"
+      ],
+      "copy|KDIGO recommends an SGLT2 inhibitor in CKD with T2D and eGFR ≥20 mL/min/1.73 m².": [
+        "u319"
+      ],
+      "copy|For adults with CKD, including those without diabetes, strong indications include eGFR ≥20 with urine ACR ≥200 mg/g, or heart failure irrespective of albuminuria.": [
+        "u320"
+      ],
+      "copy|Once started, continue below eGFR 20 if tolerated until kidney replacement therapy.": [
+        "u321"
+      ],
+      "copy|Current practice: Protein targets in frail patients with CKD.": [
+        "u323"
+      ],
+      "copy|Protein restriction must be individualized in older adults with CKD.": [
+        "u324"
+      ],
+      "copy|KDIGO generally suggests 0.8 g/kg/day in CKD G3–G5, but frailty or sarcopenia can favor higher protein and energy targets.": [
+        "u325"
+      ],
+      "copy|Current practice: Diagnostic thresholds for acute kidney injury.": [
+        "u327"
+      ],
+      "copy|KDIGO defines AKI by a creatinine increase ≥0.3 mg/dL within 48 hours, a rise to ≥1.5 times baseline within seven days, or urine output <0.5 mL/kg/h for at least six hours.": [
+        "u328"
+      ],
+      "copy|Interpret these changes against the patient’s actual baseline.": [
+        "u329"
+      ],
+      "copy|KDIGO AKI criteria, 2012.": [
+        "u330"
+      ],
+      "copy|In acute interstitial nephritis, corticosteroids may improve outcomes if started within 14 days of first symptoms (p1287, main text).": [
+        "u37"
+      ],
+      "copy|Rarely, airway involvement in an acute hypersensitivity reaction can cause bronchospasm (p1287).": [
+        "u38"
+      ],
+      "copy|Current practice: Fibromuscular dysplasia. the accepted vascular diagnosis is fibromuscular dysplasia.": [
+        "u290"
+      ],
+      "copy|International consensus, 2019.": [
+        "u331"
+      ],
+      "copy|Current practice: Hemoglobin target with an ESA. in adults receiving an ESA, target hemoglobin below 11.5 g/dL.": [
+        "u296"
+      ],
+      "copy|KDIGO 2026, recommendation 3.3.1.": [
+        "u332"
+      ],
+      "copy|1-year survival for octogenarians/nonagenarians after starting dialysis: 50% per the chapter's own Key Clinical Points (p1278) — the Prognosis and Survival text reports 54% (p1296).": [
+        "u299"
       ]
     },
-    "maxId": 312,
+    "maxId": 337,
     "sequenceOffsets": [
       [
         331,
@@ -37672,6 +39464,10 @@
       [
         337,
         -38
+      ],
+      [
+        338,
+        0
       ]
     ]
   },
@@ -38609,9 +40405,91 @@
       ],
       "copy|AHA/ASA acute ischemic stroke guideline, 2026, Rehabilitation.": [
         "u159"
+      ],
+      "copy|Localize leg-predominant weakness, loss of initiative and urinary incontinence to the ACA — June 2023 Q76 and June 2022 Q44.": [
+        "u284"
+      ],
+      "copy|The ACA syndrome is described on Hazzard p958.": [
+        "u227"
+      ],
+      "copy|Classify speech from fluency, comprehension and repetition — June 2023 Q5 and September 2024 Q48, both from the handbook.": [
+        "u305"
+      ],
+      "copy|Distinguish apraxia from a spatial or sensory deficit when testing learned gestures.": [
+        "u285"
+      ],
+      "copy|Current practice: Alteplase and tenecteplase dosing.": [
+        "u286"
+      ],
+      "copy|The US Activase label specifies 90 mg maximum and gives the 10% bolus over one minute.": [
+        "u287"
+      ],
+      "copy|Activase prescribing information.": [
+        "u288"
+      ],
+      "copy|Tenecteplase is another IV thrombolytic for eligible adults with acute ischemic stroke.": [
+        "u289"
+      ],
+      "copy|The US label gives one weight-based bolus over 5 seconds, up to 25 mg, within 3 hours of symptom onset.": [
+        "u290"
+      ],
+      "copy|The AHA/ASA guideline recommends either tenecteplase 0.25 mg/kg (maximum 25 mg) or alteplase for eligible patients within 4.5 hours.": [
+        "u291"
+      ],
+      "copy|AHA/ASA acute ischemic stroke guideline, 2026.": [
+        "u292",
+        "u297"
+      ],
+      "copy|FDA TNKase label, 2025.": [
+        "u293"
+      ],
+      "copy|Current practice: Thrombectomy with a large core or basilar occlusion.": [
+        "u294"
+      ],
+      "copy|Thrombectomy eligibility now includes selected patients with a large ischemic core and selected patients with basilar artery occlusion.": [
+        "u295"
+      ],
+      "copy|Time, vessel, imaging, stroke severity and pre-stroke function determine eligibility; a large core or posterior circulation location alone does not settle the decision.": [
+        "u296"
+      ],
+      "copy|Current practice: Direct anticoagulant reversal in ICH.": [
+        "u298"
+      ],
+      "copy|Idarucizumab reverses dabigatran.": [
+        "u299"
+      ],
+      "copy|For apixaban- or rivaroxaban-associated life-threatening bleeding, use the locally available emergency reversal protocol; four-factor PCC is an alternative when a specific reversal agent is unavailable.": [
+        "u300"
+      ],
+      "copy|FDA judged the serious thrombotic risks of andexanet to outweigh its benefits, and the manufacturer ended US commercial sales on 22 December 2025.": [
+        "u301"
+      ],
+      "copy|FDA Andexxa safety communication, 2025.": [
+        "u302"
+      ],
+      "copy|Current practice: Warfarin reversal in intracerebral hemorrhage.": [
+        "u303"
+      ],
+      "copy|For spontaneous ICH on a vitamin K antagonist with INR ≥2.0, give four-factor PCC in preference to fresh frozen plasma, then IV vitamin K promptly to sustain reversal.": [
+        "u304"
+      ],
+      "copy|PCC may also be reasonable at INR 1.3–1.9.": [
+        "u256"
+      ],
+      "copy|Plasma is an alternative if PCC is unavailable.": [
+        "u257"
+      ],
+      "copy|Cryoprecipitate alone does not replace the vitamin K–dependent factors.": [
+        "u258"
+      ],
+      "copy|AHA/ASA spontaneous ICH guideline, section 5.2.1, 2022.": [
+        "u259"
+      ],
+      "copy|After a negative CT performed within six hours of symptom onset and reported by a radiologist, NICE advises against routine LP.": [
+        "u260"
       ]
     },
-    "maxId": 283,
+    "maxId": 307,
     "sequenceOffsets": [
       [
         285,
@@ -38628,6 +40506,10 @@
       [
         307,
         -51
+      ],
+      [
+        308,
+        0
       ]
     ]
   },
@@ -39679,9 +41561,82 @@
       ],
       "copy|ההנחיות של הר״י מדצמבר 2024 מציעות לאתר בני 75 ומעלה עם אחד או יותר מהמאפיינים המפורטים, ובהם ירידה קוגניטיבית, ירידה משמעותית בתפקוד או בניידות, ירידה משמעותית במשקל, הפרעת בליעה או אספירציות, ריבוי מחלות או תרופות, ומועמדות לניתוח גדול.": [
         "u236"
+      ],
+      "copy|Current practice: Warfarin bridging. most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk.": [
+        "u320"
+      ],
+      "copy|AHA/ACC 2024, §7.6.": [
+        "u391"
+      ],
+      "copy|Current practice: Urgent warfarin reversal.": [
+        "u373"
+      ],
+      "copy|In warfarin-associated spontaneous intracerebral hemorrhage with INR ≥2.0, use four-factor PCC in preference to fresh frozen plasma for rapid reversal; give IV vitamin K directly after factor replacement.": [
+        "u374"
+      ],
+      "copy|With INR 1.3–1.9, PCC may be reasonable.": [
+        "u375"
+      ],
+      "copy|Distinguish this emergency pathway from a scheduled interruption before elective surgery.": [
+        "u376"
+      ],
+      "copy|AHA/ASA ICH guideline, 2022.": [
+        "u377"
+      ],
+      "copy|Current practice: Pausing SGLT2 inhibitors before surgery.": [
+        "u378"
+      ],
+      "copy|Withhold SGLT2 inhibitors 3–4 days before planned noncardiac surgery to reduce the risk of perioperative ketoacidosis.": [
+        "u379"
+      ],
+      "copy|Review the specific drug and the plan for resumption once oral intake and clinical stability return.": [
+        "u380"
+      ],
+      "copy|AHA/ACC perioperative guideline, 2024.": [
+        "u381",
+        "u385"
+      ],
+      "copy|Current practice: Troponin surveillance after surgery.": [
+        "u382"
+      ],
+      "copy|After elevated-risk noncardiac surgery, troponin measurement at 24 and 48 hours may be reasonable in selected patients with known cardiovascular disease or symptoms, or aged 65 or older with cardiovascular risk factors.": [
+        "u383"
+      ],
+      "copy|Routine screening after low-risk surgery has no demonstrated benefit.": [
+        "u384"
+      ],
+      "copy|Current practice: Postoperative red-cell transfusion thresholds.": [
+        "u386"
+      ],
+      "copy|In hemodynamically stable hospitalized adults, a restrictive transfusion strategy generally considers transfusion below 7 g/dL.": [
+        "u387"
+      ],
+      "copy|Clinicians may use 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or pre-existing cardiovascular disease.": [
+        "u388"
+      ],
+      "copy|Active bleeding or ischemia requires individual assessment.": [
+        "u389"
+      ],
+      "copy|AABB international guideline, 2023.": [
+        "u390"
+      ],
+      "copy|2020 Q12 Cardiac perioperative mortality p375": [
+        "u363"
+      ],
+      "copy|December 2021 Q36 Creatinine and cardiac risk Related teaching": [
+        "u364"
+      ],
+      "copy|June 2022 Q4 Preoperative stress imaging Related teaching": [
+        "u368"
+      ],
+      "copy|June 2022 Q11 When to stop clopidogrel Related teaching": [
+        "u369"
+      ],
+      "copy|June 2026 Q66 Postoperative aspiration risk p376": [
+        "u370"
       ]
     },
-    "maxId": 372,
+    "maxId": 395,
     "sequenceOffsets": [
       [
         373,
@@ -39702,6 +41657,10 @@
       [
         395,
         -27
+      ],
+      [
+        396,
+        0
       ]
     ]
   },
@@ -40421,9 +42380,30 @@
       ],
       "copy|September 2024 Q21 Grading frailty p621": [
         "u256"
+      ],
+      "copy|Low activity: lowest 20% kcal/wk; cutoffs <383 kcal/wk in men and <270 kcal/wk in women (p620)": [
+        "u264"
+      ],
+      "copy|Table 42-3 summarizes general frailty instruments, including the VES-13 and FRAIL questionnaire (p622).": [
+        "u243"
+      ],
+      "copy|Current practice: Exercise prescription for frailty.": [
+        "u265"
+      ],
+      "copy|Offer a multicomponent physical activity programme that includes progressive resistance exercise to older adults with physical frailty.": [
+        "u266"
+      ],
+      "copy|Adapt balance, gait and strength work to functional ability and fall risk.": [
+        "u267"
+      ],
+      "copy|ICFSR clinical practice guideline, 2019.": [
+        "u268"
+      ],
+      "copy|June 2022 Q12 Frailty at dialysis initiation p628": [
+        "u262"
       ]
     },
-    "maxId": 263,
+    "maxId": 270,
     "sequenceOffsets": [
       [
         265,
@@ -40436,6 +42416,10 @@
       [
         270,
         -8
+      ],
+      [
+        271,
+        0
       ]
     ]
   },
@@ -58330,9 +60314,81 @@
       ],
       "copy|September 2024 Q92 Life expectancy and screening p161": [
         "u205"
+      ],
+      "copy|Current practice: Eligibility for lung cancer screening.": [
+        "u209"
+      ],
+      "copy|Annual low-dose CT screening is recommended by the USPSTF for eligible adults aged 50–80 with at least 20 pack-years who smoke or quit within 15 years.": [
+        "u210"
+      ],
+      "copy|The American Cancer Society’s 2023 guideline uses the same age and exposure thresholds and drops the 15-year quit limit.": [
+        "u211"
+      ],
+      "copy|Screening presumes sufficient health and willingness to undergo treatment.": [
+        "u212"
+      ],
+      "copy|USPSTF, 2021 · ACS, 2023.": [
+        "u213"
+      ],
+      "copy|Current practice: US adult vaccines.": [
+        "u214"
+      ],
+      "copy|For PCV-naïve adults or those with unknown history, CDC recommends PCV15, PCV20 or PCV21 from age 50.": [
+        "u215"
+      ],
+      "copy|Follow PCV15 with PPSV23 according to prior vaccination and risk.": [
+        "u216"
+      ],
+      "copy|RSV vaccination is one dose at age 75 or older, or ages 50–74 at increased risk of severe disease.": [
+        "u217"
+      ],
+      "copy|At age 65 or older, preferentially use a high-dose inactivated, recombinant or adjuvanted inactivated influenza vaccine.": [
+        "u218"
+      ],
+      "copy|If none is available, give another age-appropriate product.": [
+        "u219"
+      ],
+      "copy|CDC pneumococcal · RSV, 2026 · influenza, 2026.": [
+        "u220"
+      ],
+      "copy|Current practice (not the book): In Israel, the Ministry of Health recommends COVID-19 vaccination for people aged 65 and older.": [
+        "u221"
+      ],
+      "copy|The recommendation applies regardless of previous infection or vaccination.": [
+        "u222"
+      ],
+      "copy|Ministry of Health immunization guide, November 2026, §§1.1 and 3.1.": [
+        "u223"
+      ],
+      "copy|סל הבריאות כולל ממוגרפיה אחת לשנתיים לנשים בגילים 50–74, דרך קופת החולים.": [
+        "u224"
+      ],
+      "copy|משרד הבריאות מציין שהחיוב תלוי בזכאות לביקור במכון; מכבי מפרסמת בדיקת סקר ללא השתתפות עצמית במסלולים מסוימים.": [
+        "u225"
+      ],
+      "copy|מכבי, זכאות לממוגרפיית סקר.": [
+        "u226"
+      ],
+      "copy|מפברואר 2025 משתמשים בישראל ב־PCV20 לחיסון מבוגרים.": [
+        "u227"
+      ],
+      "copy|הוא מומלץ מגיל 65 ומגיל 18 בקבוצות סיכון, ובהן מחלת ריאה כרונית.": [
+        "u228"
+      ],
+      "copy|לרוב מספיקה מנה אחת.": [
+        "u229"
+      ],
+      "copy|לאחר PCV13 או PPV23 נותנים אותה לפחות שנה אחרי המנה האחרונה.": [
+        "u230"
+      ],
+      "copy|אחרי השתלת מח עצם יש לוח נפרד.": [
+        "u231"
+      ],
+      "copy|משרד הבריאות, תדריך נובמבר 2024, סעיפים 6–7 · המעבר ל־PCV20, ינואר 2025.": [
+        "u232"
       ]
     },
-    "maxId": 208
+    "maxId": 232
   },
   "31s": {
     "entries": {
@@ -63287,9 +65343,487 @@
       ],
       "copy|May 2024 Q67": [
         "u19"
+      ],
+      "what-the-exams-asked|What the exams asked": [
+        "u27"
+      ],
+      "copy|SPIKES and truthful disclosure. What are the six steps for giving bad news, and when do you find out how much the patient wants to hear? May 2024 Q67 · Table 72-3, p. 1102.": [
+        "u28"
+      ],
+      "copy|Refusal of maintenance dialysis. Explore depression and other remediable burdens, assess capacity and plan care. June 2023 Q39 · related ethics and Israeli law · cited passage in Chapter 83, p. 1296.": [
+        "u29"
+      ],
+      "copy|Authority to determine terminal status. Which physician can make the determination for a hospitalized patient? June 2023 Q84 · Israeli law.": [
+        "u30"
+      ],
+      "copy|Evidence of the patient's wishes. Who decides whether to withhold dialysis if a patient with advanced dementia cannot express a choice? June 2023 Q87 · Israeli law.": [
+        "u31"
+      ],
+      "copy|Decision-making capacity. Distinguish the four decision-making abilities from the cognitive functions that make them possible. September 2024 Q77 · related ethics and Israeli law · cited passage in Chapter 10, p. 151.": [
+        "u32"
+      ],
+      "copy|ICD shocks at the end of life. Separate a future rescue shock from continuous pacing and ventilation. June 2025 Q59 · Israeli law and device guidance.": [
+        "u33"
+      ],
+      "copy|Severe hyperkalemia in terminal illness. The emergency rule changes once the patient meets the statutory definition of the final stage. June 2022 Q31 · chapter head · Israeli law.": [
+        "u34"
+      ],
+      "copy|Scarce ventilators. In the Israeli committee’s 2020 proposal, what comes before biological age? 2020 Q75 · chapter head · committee criteria.": [
+        "u35"
+      ],
+      "spikes-in-a-conversation-with-a-patient-and-family|SPIKES in a conversation with a patient and family": [
+        "u36"
+      ],
+      "israeli-context|Israeli context — החלטות רפואיות, סוף החיים ותיעדוף": [
+        "u37"
+      ],
+      "section|סירוב לדיאליזה והערכת היכולת להחליט": [
+        "u38"
+      ],
+      "section-2|מי מוסמך לקבוע את מצב החולה ומה עושים כשאין כשרות?": [
+        "u39"
+      ],
+      "section-3|טיפול בחירום, שוקים חוזרים והקלה על סבל": [
+        "u40"
+      ],
+      "section-4|תיעדוף בעת מחסור במנשמים": [
+        "u41"
+      ],
+      "section-5|בטיחות בנהיגה וחובת הדיווח בישראל": [
+        "u42"
+      ],
+      "capacity-disagreement-and-surrogate-decision-making|Capacity, disagreement and surrogate decision-making": [
+        "u43"
+      ],
+      "relief-of-refractory-suffering|Relief of refractory suffering": [
+        "u44"
+      ],
+      "when-patient-preferences-and-safety-compete|When patient preferences and safety compete": [
+        "u45"
+      ],
+      "copy|Sedation should be titrated to the minimum depth needed to relieve distress, last only for the actual or expected duration of symptoms, and be used when it is not expected to shorten life; existential suffering alone remains controversial and needs specialist assessment (pp1105–1106).": [
+        "u13"
+      ],
+      "copy|2020 Q75": [
+        "u46"
+      ],
+      "copy|June 2022 Q31": [
+        "u47"
+      ],
+      "copy|June 2023 Q39": [
+        "u48"
+      ],
+      "copy|June 2023 Q84": [
+        "u49"
+      ],
+      "copy|June 2023 Q87": [
+        "u50"
+      ],
+      "copy|September 2024 Q77": [
+        "u51"
+      ],
+      "copy|June 2025 Q59": [
+        "u52"
+      ],
+      "copy|Setting and perception.": [
+        "u53"
+      ],
+      "copy|Arrange a quiet, private conversation with seats and minimal interruptions.": [
+        "u54"
+      ],
+      "copy|Ask whom the patient wants present.": [
+        "u55"
+      ],
+      "copy|Before explaining a new diagnosis, ask what the patient understands and listen for a misunderstanding that might make the news hard to interpret (pp.": [
+        "u56"
+      ],
+      "copy|1101–1102).": [
+        "u57",
+        "u64"
+      ],
+      "copy|Invitation and knowledge.": [
+        "u58"
+      ],
+      "copy|Ask how much detail the patient wants and whether someone else should receive information.": [
+        "u59"
+      ],
+      "copy|Give a brief warning that difficult news is coming, use plain language, and pause.": [
+        "u60"
+      ],
+      "copy|A request from a daughter to withhold a diagnosis warrants a conversation about her concerns and a separate inquiry about the patient's preference.": [
+        "u61"
+      ],
+      "copy|Most people in the dementia-disclosure studies wanted to know their diagnosis, including 85% of cognitively impaired respondents.": [
+        "u62"
+      ],
+      "copy|That proportion cannot tell you what an individual wants (pp.": [
+        "u63"
+      ],
+      "copy|Emotions and strategy.": [
+        "u65"
+      ],
+      "copy|Name and acknowledge the response before giving more information.": [
+        "u66"
+      ],
+      "copy|End with a summary, questions and a concrete next step.": [
+        "u67"
+      ],
+      "copy|In May 2024 Q67, the final S appears as “Strategy”; the table expands it to strategy and summary.": [
+        "u68"
+      ],
+      "copy|A promise to tell the patient later leaves that last step unfinished (p.": [
+        "u69"
+      ],
+      "copy|1102, Table 72-3).": [
+        "u70"
+      ],
+      "copy|מול מטופל המבקש להפסיק דיאליזה, שואלים מה השתנה, מה מכביד עליו ומה הוא מבין שצפוי אם לא יקבל טיפול נוסף.": [
+        "u71"
+      ],
+      "copy|דיכאון, כאב או קושי להגיע ליחידה עשויים להיות בני טיפול.": [
+        "u72"
+      ],
+      "copy|מתעדים את יכולתו לקבל את ההחלטה ואת רצונו, ומשלבים טיפול בתסמינים וליווי.": [
+        "u73"
+      ],
+      "copy|בישראל סעיף 13 לחוק זכויות החולה מעגן הסכמה מדעת לטיפול.": [
+        "u74"
+      ],
+      "copy|לחולה שהוגדר כנוטה למות ושאינו רוצה בהארכת חייו יש הוראות נוספות בדבר סירוב וחידוש מחזור טיפול.": [
+        "u75"
+      ],
+      "copy|חוק זכויות החולה, סעיף 13 · חוק החולה הנוטה למות, סעיפים 15 ו־21 · Hazzard, פרק 83, עמ׳ 1296–1297.": [
+        "u76"
+      ],
+      "copy|ארבע יכולות בראיון.": [
+        "u77"
+      ],
+      "copy|מבקשים מהמטופל להסביר את המידע במילותיו (הבנה), לתאר כיצד ההשלכות נוגעות אליו (הפנמה), להשוות בין האפשרויות ולנמק בחירה (שקילה), ולמסור את בחירתו (הבעת החלטה).": [
+        "u78"
+      ],
+      "copy|זיכרון, שפה ותפקודים ניהוליים מסייעים לביצוע המשימה.": [
+        "u79"
+      ],
+      "copy|הדין הישראלי מניח כשרות לפעולות משפטיות אלא אם הוגבלה בחוק או בפסק דין.": [
+        "u80"
+      ],
+      "copy|תומך בקבלת החלטות יכול לסייע בקבלת מידע ובהבנת אפשרויות, וההחלטה עצמה נשארת של האדם.": [
+        "u81"
+      ],
+      "copy|ארבע היכולות הן המסגרת הקלינית המתוארת בפרק 10.": [
+        "u82"
+      ],
+      "copy|חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2 ו־67ב · Hazzard, פרק 10, עמ׳ 151.": [
+        "u83"
+      ],
+      "copy|סמכות ופרוגנוזה.": [
+        "u84"
+      ],
+      "copy|במחלקה פנימית שבה החולה מטופל, המנהל יכול לקבוע את מעמדו.": [
+        "u85"
+      ],
+      "copy|החוק מאפשר גם מינוי של רופא מומחה לשם כך בידי מנהל המוסד, המחלקה או היחידה.": [
+        "u86"
+      ],
+      "copy|בקהילה מדובר ברופא המחוזי של הקופה או במי שמינה.": [
+        "u87"
+      ],
+      "copy|לאחר התייעצות עם המומחים המטפלים וככל האפשר עם הרופא האישי, בודקים אם מדובר במחלה חשוכת מרפא עם תוחלת חיים של עד שישה חודשים גם בטיפול.": [
+        "u88"
+      ],
+      "copy|בשלב הסופי נדרשים כשל של כמה מערכות חיוניות וצפי של עד שבועיים גם בטיפול.": [
+        "u89"
+      ],
+      "copy|הפסקת כימותרפיה כשלעצמה אינה קביעה כזאת.": [
+        "u90"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 3 ו־8.": [
+        "u91"
+      ],
+      "copy|עדות הבת על רצון אביה.": [
+        "u92"
+      ],
+      "copy|בודקים כשרות ביחס להחלטה.": [
+        "u93"
+      ],
+      "copy|הוצאה מחזקת הכשרות לפי החוק דורשת החלטה מנומקת ומתועדת לאחר התייעצות.": [
+        "u94"
+      ],
+      "copy|מבררים אם ניתנו הנחיות מקדימות, אם מונה מיופה כוח ואם יש החלטת ועדה.": [
+        "u95"
+      ],
+      "copy|בהיעדרם ההחלטה היא של הרופא האחראי, המתחשב בהצהרה מפורשת של אדם קרוב שלפיה החולה אינו רוצה בהארכת חייו.": [
+        "u96"
+      ],
+      "copy|בהיעדר הצהרה כזאת הוא מתחשב בעמדת אפוטרופוס שהוא אדם קרוב, ככל שישנו, בדבר רצון החולה.": [
+        "u97"
+      ],
+      "copy|ההצהרה נוגעת למה שהאב היה רוצה.": [
+        "u98"
+      ],
+      "copy|היא אינה הופכת את הבת אוטומטית למוסמכת לסרב לטיפול בשמו.": [
+        "u99"
+      ],
+      "copy|מבררים אם הדיאליזה קשורה למחלה חשוכת המרפא ואם מתקיימים התנאים להימנעות, בהם סבל משמעותי.": [
+        "u100"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 3, 5, 7–9, 16 ו־57.": [
+        "u101"
+      ],
+      "copy|היפרקלמיה בחירום.": [
+        "u102"
+      ],
+      "copy|בחולה הנוטה למות בחירום חלים כללי הטיפול הדחוף, למעט אם ידוע שנקבע רצונו להימנע מטיפול במצב זה.": [
+        "u103"
+      ],
+      "copy|התמונה מתהפכת כשהרופא האחראי קבע שמדובר בשלב הסופי.": [
+        "u104"
+      ],
+      "copy|אז מותר להימנע מטיפול מציל חיים בחירום, אלא אם ידוע שנקבע רצון החולה לקבלו.": [
+        "u105"
+      ],
+      "copy|מחוץ לחירום, אצל חולה חסר כשרות עם סבל משמעותי שנקבע רצונו להימנע מהארכת חיים, סעיף 16 מבחין בין טיפול הקשור למחלה לבין טיפול נלווה.": [
+        "u106"
+      ],
+      "copy|סעיף 17 חל בשלב הסופי וכולל חריג לנוזלים, שיש לתת אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.": [
+        "u107"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 16–18.": [
+        "u108"
+      ],
+      "copy|שוק עתידי לעומת קיצוב רציף.": [
+        "u109"
+      ],
+      "copy|ניתן לנטרל את השוקים של ICD בהתאם לרצון החולה הנוטה למות.": [
+        "u110"
+      ],
+      "copy|הדבר עשוי לחסוך שוקים מכאיבים בשעות האחרונות, ופעולת הקיצוב יכולה להימשך.": [
+        "u111"
+      ],
+      "copy|אם מטופל תלוי בקיצוב רציף, הפסקתו העלולה להביא למוות כפופה לאיסור על הפסקת טיפול רציף.": [
+        "u112"
+      ],
+      "copy|אותו עיקרון חל על ניתוק מהנשמה רציפה.": [
+        "u113"
+      ],
+      "copy|מתאימים משכך כאב לסבל בפועל, גם כשכרוך בכך סיכון סביר לחיים.": [
+        "u114"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 19, 21 ו־23 · הר״י, כיבוי דפיברילטור מושתל, עמ׳ 3–4.": [
+        "u115"
+      ],
+      "copy|ההצעה הישראלית משנת 2020.": [
+        "u116"
+      ],
+      "copy|בהמלצות הוועדה למצב של מחסור קיצוני נבחנו התפקוד לפני המחלה ומחלות הרקע.": [
+        "u117"
+      ],
+      "copy|רק במועמדים דומים בשני ההיבטים הוצע להיעזר גם בגיל ביולוגי.": [
+        "u118"
+      ],
+      "copy|הוועדה לא הציעה גיל כרונולוגי כתנאי לפסילה, והדגישה שימשיכו טיפול אישי ומקל גם במטופל שלא יקבל הנשמה.": [
+        "u119"
+      ],
+      "copy|זו ההצעה ההיסטורית שנבחנה בשאלה.": [
+        "u120"
+      ],
+      "copy|Hazzard דן בנפרד בשיקולי צדק, במניעת אפליה ובצוות תיעדוף שאינו הצוות המטפל (עמ׳ 1109–1110).": [
+        "u121"
+      ],
+      "copy|המאמר המקורי, Specific Triage Criteria, ותרשים 1.": [
+        "u122"
+      ],
+      "copy|על פי סעיף 12ב לפקודת התעבורה, אם הרופא מאבחן מחלה באדם שמלאו לו 16 וסבור שבגללה נהיגתו עלולה לסכן אותו או אחרים, עליו לדווח למרב״ד.": [
+        "u123"
+      ],
+      "copy|חוזר המנכ״ל מבחין בין ליקוי מתמשך לבין מגבלה זמנית, שבדרך כלל מחייבת הנחיה להימנע מנהיגה עד להתייצבות ותיעוד ההנחיה.": [
+        "u124"
+      ],
+      "copy|כאשר מדווחים מזהירים את הנהג וממליצים להפסיק לנהוג עד הבדיקה.": [
+        "u125"
+      ],
+      "copy|הדיווח עצמו אינו פוסל מיד את הרישיון.": [
+        "u126"
+      ],
+      "copy|הטופס שבנספח המקורי הוחלף באוגוסט 2023.": [
+        "u127"
+      ],
+      "copy|חוזר מנכ״ל 6/2023, סעיפים 4–9 · עדכון הטופס מ־24.8.2023.": [
+        "u128"
+      ],
+      "copy|A risky choice can still be a capable one.": [
+        "u129"
+      ],
+      "copy|The four-box method gathers the medical indications, preferences, quality of life and context.": [
+        "u130"
+      ],
+      "copy|CASES turns that information into an ethics consultation.": [
+        "u131"
+      ],
+      "copy|Clarify the conflict in values, assemble facts and perspectives, synthesize reasonable options and their effects, explain the options to those involved, and support follow-up.": [
+        "u132"
+      ],
+      "copy|A patient declining rehabilitation might fear the facility or need to care for someone at home.": [
+        "u133"
+      ],
+      "copy|Check her understanding of each option, then offer home therapy or other support if she has capacity and chooses home (pp.": [
+        "u134"
+      ],
+      "copy|1098–1099, Table 72-1).": [
+        "u135"
+      ],
+      "copy|Start with the patient’s voice.": [
+        "u136"
+      ],
+      "copy|When a decision must be made for someone else, identify the authorized surrogate, check for prior instructions and ask what mattered to the patient.": [
+        "u137"
+      ],
+      "copy|Known wishes guide substituted judgment.": [
+        "u138"
+      ],
+      "copy|When they are unknown, compare the probable benefits and burdens in the patient’s best interests.": [
+        "u139"
+      ],
+      "copy|Relatives often experience distress when asked to choose a procedure without an explanation of its probable outcome.": [
+        "u140"
+      ],
+      "copy|A clinician can offer a recommendation grounded in the patient’s goals (pp.": [
+        "u141"
+      ],
+      "copy|1102–1103).": [
+        "u142"
+      ],
+      "copy|Make “everything” concrete.": [
+        "u143"
+      ],
+      "copy|Would dialysis make it possible to get home, or might it mean permanent nursing care and three trips a week for treatment?": [
+        "u144"
+      ],
+      "copy|Would a feeding tube be temporary, and what would recovery have to look like for longer treatment to be worthwhile?": [
+        "u145"
+      ],
+      "copy|In advanced illness an antibiotic can prolong life yet add adverse effects, resistant organisms or discomfort.": [
+        "u146"
+      ],
+      "copy|Discuss symptom relief under either choice.": [
+        "u147"
+      ],
+      "copy|In the chapter’s US ethics framework, withholding and withdrawing unwanted treatment have the same ethical standing.": [
+        "u148"
+      ],
+      "copy|Israeli law distinguishes continuous treatment from the start of a new cycle (p.": [
+        "u149"
+      ],
+      "copy|1103).": [
+        "u150"
+      ],
+      "copy|Proportional palliative sedation.": [
+        "u151"
+      ],
+      "copy|Review the cause of severe symptoms, what has already been tried and what the patient hopes to achieve.": [
+        "u152"
+      ],
+      "copy|If symptoms remain intolerable and refractory near the end of life, a palliative team may intentionally reduce awareness.": [
+        "u153"
+      ],
+      "copy|Aim for the least sedation and duration that relieve distress, reassess, and consider time-limited respite when appropriate.": [
+        "u154"
+      ],
+      "copy|Sedation for existential distress calls for assessment that includes psychological and spiritual care.": [
+        "u155"
+      ],
+      "copy|In euthanasia the intended result of administering the drug is death.": [
+        "u156"
+      ],
+      "copy|The chapter also distinguishes patient self-administration in physician aid in dying (pp.": [
+        "u157"
+      ],
+      "copy|1104–1106, Table 72-4).": [
+        "u158"
+      ],
+      "copy|Eating, drinking and advanced dementia.": [
+        "u159"
+      ],
+      "copy|A capable patient’s voluntary decision to stop intake differs from asking a surrogate to withhold hand feeding at a later stage of dementia.": [
+        "u160"
+      ],
+      "copy|A prior directive, the patient’s current acceptance or distress, the meaning of comfort, and the burdens on caregivers need consideration.": [
+        "u161"
+      ],
+      "copy|Comfort feeding offers food and fluid as accepted and stops when the person signals refusal or distress (p.": [
+        "u162"
+      ],
+      "copy|1105).": [
+        "u163"
+      ],
+      "copy|Moral distress.": [
+        "u164"
+      ],
+      "copy|The clinician believes a course of action is wrong but feels constrained to continue it.": [
+        "u165"
+      ],
+      "copy|Repeated experiences can leave moral residue and contribute to burnout or leaving practice.": [
+        "u166"
+      ],
+      "copy|A team discussion can identify what distresses each member.": [
+        "u167"
+      ],
+      "copy|Institutional barriers require a response from organizational leaders (pp.": [
+        "u168"
+      ],
+      "copy|1099–1101, Table 72-2 and Figure 72-1).": [
+        "u169"
+      ],
+      "copy|Driving and home safety.": [
+        "u170"
+      ],
+      "copy|A person with cognitive or visual impairment may rely on driving for social contact and groceries.": [
+        "u171"
+      ],
+      "copy|Ask about functional change and medication effects, discuss alternatives, document counseling and check the applicable reporting law.": [
+        "u172"
+      ],
+      "copy|The reporting examples in the chapter concern US jurisdictions.": [
+        "u173"
+      ],
+      "copy|When cognitive decline affects household safety around firearms, ask about access and risk, involve the patient and family as appropriate, and plan safe storage or removal (pp.": [
+        "u174"
+      ],
+      "copy|1106–1108, Tables 72-5 and 72-6).": [
+        "u175"
+      ],
+      "copy|Sexual consent in long-term care.": [
+        "u176"
+      ],
+      "copy|Establish who is involved, what contact each person wants, their understanding of the activity and ability to refuse or stop, and any signs of coercion.": [
+        "u177"
+      ],
+      "copy|Family may help identify preferences or risks.": [
+        "u178"
+      ],
+      "copy|Consent to sexual activity must come from each participant.": [
+        "u179"
+      ],
+      "copy|Resource allocation.": [
+        "u183"
+      ],
+      "copy|Under genuine scarcity, justice requires transparent criteria, an interdisciplinary triage team distinct from the treating team, and review of decisions.": [
+        "u184"
+      ],
+      "copy|A fixed upper age cutoff misses individual variation in short-term prognosis.": [
+        "u185"
+      ],
+      "copy|A life-years rule can perpetuate unequal life expectancy.": [
+        "u186"
+      ],
+      "copy|Continue to ask what treatment the person wants, without pressuring anyone to decline care to free resources (pp.": [
+        "u187"
+      ],
+      "copy|1109–1110).": [
+        "u188"
       ]
     },
-    "maxId": 190,
+    "maxId": 345,
     "sequenceOffsets": [
       [
         191,
@@ -63306,6 +65840,10 @@
       [
         345,
         -162
+      ],
+      [
+        346,
+        0
       ]
     ]
   },
@@ -64605,9 +67143,57 @@
       ],
       "copy|FDA prescribing information.": [
         "u332"
+      ],
+      "copy|Current practice: Choosing an overactive bladder drug.": [
+        "u366"
+      ],
+      "copy|For an older person with delirium or dementia, avoid strongly anticholinergic bladder drugs when possible.": [
+        "u367"
+      ],
+      "copy|US-labeled vibegron is a beta-3 agonist, 75 mg once daily, also approved for men with persistent overactive bladder on BPH drug therapy.": [
+        "u368"
+      ],
+      "copy|Its label includes warnings for urinary retention and angioedema and does not list a hypertension warning.": [
+        "u369"
+      ],
+      "copy|Discuss cognition, bladder emptying, other medications and patient preference.": [
+        "u370"
+      ],
+      "copy|FDA prescribing information, revised 2025, §§1–2, 5, 7–8 · AGS Beers Criteria, 2023, Tables 3, 5, and 7 · AUA/SUFU, 2024, statements 16–18.": [
+        "u371"
+      ],
+      "copy|Current practice: Renal and hepatic dosing of mirabegron.": [
+        "u372"
+      ],
+      "copy|For adults, the US mirabegron label caps dosing at 25 mg once daily with eGFR 15–29 mL/min/1.73 m² or Child-Pugh B hepatic impairment.": [
+        "u373"
+      ],
+      "copy|Use is not recommended below eGFR 15, on dialysis, or with Child-Pugh C impairment.": [
+        "u374"
+      ],
+      "copy|The printed renal range on p712 is 15–20 [sic].": [
+        "u375"
+      ],
+      "copy|Myrbetriq US label, Tables 2–3.": [
+        "u376"
+      ],
+      "copy|חוזרים על האומדן לפחות אחת לשנה, בשינוי מצב, לפי שיקול דעת האחות או מדיניות המוסד ובשחרור.": [
+        "u377"
+      ],
+      "copy|June 2022 Q70 Detrusor changes with age p701": [
+        "u341"
+      ],
+      "copy|December 2021 Q43 Pelvic floor training p709": [
+        "u356"
+      ],
+      "copy|June 2022 Q30 Finasteride adverse effects p713": [
+        "u362"
+      ],
+      "copy|September 2024 Q22 Adverse effects of BPH drugs p713": [
+        "u363"
       ]
     },
-    "maxId": 365,
+    "maxId": 380,
     "sequenceOffsets": [
       [
         378,
@@ -64620,6 +67206,10 @@
       [
         380,
         -18
+      ],
+      [
+        381,
+        0
       ]
     ]
   },
@@ -70799,13 +73389,62 @@
       ],
       "copy|Brexpiprazole is approved for agitation associated with dementia due to Alzheimer’s disease, excluding as-needed (PRN) use; the class boxed warning covers increased mortality in older patients with dementia-related psychosis, and the drug is not approved for dementia-related psychosis without Alzheimer-associated agitation - AGS Alternatives 2025, Table 3 footnote e, article p12; FDA prescribing information, boxed warning and §1.": [
         "u375"
+      ],
+      "copy|Current practice: Reconciling the Parkinson psychosis doses.": [
+        "u417"
+      ],
+      "copy|Table 60-8 agrees with the current US dose.": [
+        "u418"
+      ],
+      "copy|Chapter 61 gives an older 17-mg schedule on p946.": [
+        "u419"
+      ],
+      "copy|The current dose is 34 mg once daily, reduced to 10 mg once daily with a strong CYP3A4 inhibitor.": [
+        "u420"
+      ],
+      "copy|Nuplazid label, 2026.": [
+        "u421"
+      ],
+      "copy|Current practice: Mirtazapine for agitation.": [
+        "u422"
+      ],
+      "copy|In SYMBAD, mirtazapine did not improve agitation more than placebo in dementia.": [
+        "u423"
+      ],
+      "copy|More deaths occurred in the mirtazapine group, an exploratory safety signal.": [
+        "u424"
+      ],
+      "copy|Avoid using it solely as a presumed safer treatment for agitation.": [
+        "u425"
+      ],
+      "copy|SYMBAD trial, 2021.": [
+        "u426"
+      ],
+      "copy|Current practice: Secondary-amine tricyclics in older adults.": [
+        "u427"
+      ],
+      "copy|Nortriptyline and desipramine are strongly anticholinergic antidepressants that the 2023 Beers Criteria strongly recommend avoiding in older adults.": [
+        "u428"
+      ],
+      "copy|Sedation and orthostatic hypotension are additional concerns when considering either agent in dementia.": [
+        "u429"
+      ],
+      "copy|AGS Beers Criteria, Table 2, 2023.": [
+        "u430"
+      ],
+      "copy|May 2024 Q80 Haloperidol and seizures p928": [
+        "u411"
       ]
     },
-    "maxId": 416,
+    "maxId": 431,
     "sequenceOffsets": [
       [
         431,
         -20
+      ],
+      [
+        432,
+        0
       ]
     ]
   },
@@ -74390,9 +77029,36 @@
       ],
       "copy|June 2022 Q27 Assessment after cancer staging p128": [
         "u256"
+      ],
+      "copy|Current practice: Interpreting a PHQ-9 score of 10.": [
+        "u257"
+      ],
+      "copy|The original validation included a score of exactly 10 in the positive group (≥10), with 88% sensitivity and 88% specificity for major depression.": [
+        "u258"
+      ],
+      "copy|A positive screen warrants clinical assessment.": [
+        "u259"
+      ],
+      "copy|Kroenke et al., 2001.": [
+        "u260"
+      ],
+      "copy|Current practice: Medication review.": [
+        "u261"
+      ],
+      "copy|Reconcile medicines against the patient’s goals.": [
+        "u262"
+      ],
+      "copy|STOPP/START version 3 pairs potentially harmful treatment with important prescribing omissions.": [
+        "u263"
+      ],
+      "copy|The US Beers criteria flag drug–disease and drug–drug interactions.": [
+        "u264"
+      ],
+      "copy|STOPP/START version 3, 2023 · AGS Beers Criteria, 2023, Tables 2–5.": [
+        "u265"
       ]
     },
-    "maxId": 256
+    "maxId": 265
   },
   "26s": {
     "entries": {
@@ -76835,9 +79501,30 @@
       ],
       "copy|2020 Q97 Functional decline after an ED visit p217": [
         "u387"
+      ],
+      "copy|Current practice: Geriatric emergency department recommendations.": [
+        "u388"
+      ],
+      "copy|Geriatric ED Guidelines 2.0 evaluates individual clinical recommendations using GRADE.": [
+        "u389"
+      ],
+      "copy|The 2014 consensus document remains a useful description of geriatric emergency-department services.": [
+        "u390"
+      ],
+      "copy|GED Guidelines 2.0 development, 2025.": [
+        "u391"
+      ],
+      "copy|After ED evaluation for an initial fall, 36–50% experience recurrent fall, ED revisit or death within 1 year.": [
+        "u341"
+      ],
+      "copy|An ED trial of deprescribing fall-risk-increasing medications did not reduce falls at a year, while a different, brief individualized PT and pharmacy intervention reduced ED revisits at six months.": [
+        "u267"
+      ],
+      "copy|כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה.": [
+        "u392"
       ]
     },
-    "maxId": 387,
+    "maxId": 394,
     "sequenceOffsets": [
       [
         392,
@@ -76850,6 +79537,10 @@
       [
         394,
         -2
+      ],
+      [
+        395,
+        0
       ]
     ]
   },
@@ -82148,9 +84839,576 @@
       ],
       "copy|June 2023 Q29": [
         "u20"
+      ],
+      "what-the-exams-asked|What the exams asked": [
+        "u28"
+      ],
+      "copy|Suspected GCA with sudden visual loss. Start treatment immediately and decide how to investigate a negative biopsy. June 2026 Basic Q116": [
+        "u29"
+      ],
+      "copy|GCA and steroid toxicity. Identify who benefits from early tocilizumab alongside glucocorticoids. June 2025 Basic Q141": [
+        "u30"
+      ],
+      "copy|What the 1990 GCA criteria count. Distinguish tenderness of the artery and the biopsy cell pattern from nonspecific scalp tenderness or inflammatory tests. June 2022 Q72, chapter-level link · Related reading, 1990 classification table": [
+        "u31"
+      ],
+      "copy|PMR distribution. Shoulder-girdle pain is more frequent than pelvic-girdle pain. June 2023 Basic Q106": [
+        "u32"
+      ],
+      "copy|Who gets PMR. Recall the sex ratio, age distribution and nonerosive peripheral joint findings. 2020 Q9, chapter-level link · Related reading, PMR epidemiology": [
+        "u33"
+      ],
+      "copy|Which test fits PMR. Interpret negative ANA alongside a positive rheumatoid factor, microcytosis and an inflammatory EMG. December 2021 Q35, chapter-level link · Related reading, PMR laboratory findings": [
+        "u34"
+      ],
+      "copy|Rash and CK elevation. Connect the photographed knuckle eruption with inflammatory myopathy, proximal EMG changes and the biopsy pattern. June 2023 Q29 · Rash and muscle histology, p. 1593 · How to read the EMG": [
+        "u35"
+      ],
+      "copy|Statin risk in rehabilitation. Distinguish ordinary myalgia from muscle injury and recognize the interaction with amiodarone. 2020 Q36, chapter-level link · Related reading, statin risk factors": [
+        "u36"
+      ],
+      "giant-cell-arteritis-with-threatened-vision|Giant cell arteritis with threatened vision": [
+        "u37"
+      ],
+      "classifying-giant-cell-arteritis|Classifying giant cell arteritis": [
+        "u38"
+      ],
+      "polymyalgia-rheumatica|Polymyalgia rheumatica": [
+        "u39"
+      ],
+      "dermatomyositis-and-other-inflammatory-myopathies|Dermatomyositis and other inflammatory myopathies": [
+        "u40"
+      ],
+      "drug-related-weakness-and-muscle-injury|Drug-related weakness and muscle injury": [
+        "u41"
+      ],
+      "evaluating-other-causes-of-weakness|Evaluating other causes of weakness": [
+        "u42"
+      ],
+      "israeli-context|Israeli context": [
+        "u43"
+      ],
+      "copy|Improvement should appear by 2 weeks, with near-complete response by 4 weeks (p1601).": [
+        "u44"
+      ],
+      "copy|2020 Q9": [
+        "u45"
+      ],
+      "copy|2020 Q36": [
+        "u46"
+      ],
+      "copy|December 2021 Q35": [
+        "u47"
+      ],
+      "copy|June 2022 Q72": [
+        "u48"
+      ],
+      "copy|June 2023 Basic Q106": [
+        "u49"
+      ],
+      "copy|June 2025 Basic Q141": [
+        "u50"
+      ],
+      "copy|June 2026 Basic Q116": [
+        "u51"
+      ],
+      "copy|A patient over 50 with new headache, jaw pain on chewing and sudden visual loss has a high probability of cranial giant cell arteritis (GCA).": [
+        "u52"
+      ],
+      "copy|Inflammation narrows arteries supplying the optic nerve and retina.": [
+        "u53"
+      ],
+      "copy|Even transient monocular blindness or diplopia may precede irreversible loss.": [
+        "u54"
+      ],
+      "copy|Start high-dose glucocorticoids immediately and arrange urgent specialist assessment.": [
+        "u55"
+      ],
+      "copy|Active or threatened visual loss favors intravenous pulse glucocorticoids.": [
+        "u56"
+      ],
+      "copy|In GCA without threatened vision, the chapter describes oral prednisone around 1 mg/kg/day, usually 40–60 mg/day.": [
+        "u57"
+      ],
+      "copy|A PMR starting dose is inadequate for this emergency. (pp.": [
+        "u58"
+      ],
+      "copy|1603–1605)": [
+        "u59"
+      ],
+      "copy|Understand a negative biopsy.": [
+        "u60"
+      ],
+      "copy|Disease can skip segments of an artery.": [
+        "u61"
+      ],
+      "copy|Sample a long segment of an abnormal artery when possible and obtain the biopsy promptly after starting glucocorticoids.": [
+        "u62"
+      ],
+      "copy|The chapter prefers the first week.": [
+        "u63"
+      ],
+      "copy|A negative result occurs in up to one-third of cases.": [
+        "u64"
+      ],
+      "copy|First review specimen adequacy and sections.": [
+        "u65"
+      ],
+      "copy|If more evidence of cranial disease is needed, a biopsy of the opposite artery may help, although the additional yield is small.": [
+        "u66"
+      ],
+      "copy|Assess for extracranial involvement when the diagnosis remains uncertain. (pp.": [
+        "u67"
+      ],
+      "copy|1604–1605)": [
+        "u68"
+      ],
+      "copy|Where imaging fits.": [
+        "u70"
+      ],
+      "copy|After a negative biopsy it favors noninvasive large-vessel imaging with clinical assessment.": [
+        "u71"
+      ],
+      "copy|EULAR recommends temporal and axillary ultrasound as first-line imaging where an experienced examiner can perform it promptly.": [
+        "u72"
+      ],
+      "copy|With threatened vision, start glucocorticoids immediately.": [
+        "u73"
+      ],
+      "copy|Neither imaging nor biopsy should delay treatment.": [
+        "u74"
+      ],
+      "copy|ACR/VF 2021, GCA diagnostic testing · EULAR 2023 update, overarching principle A and recommendation 1": [
+        "u75"
+      ],
+      "copy|Who needs early tocilizumab?": [
+        "u76"
+      ],
+      "copy|It blocks the IL-6 receptor and helps sustain remission while glucocorticoids are tapered.": [
+        "u77"
+      ],
+      "copy|In newly diagnosed GCA, substantial risk from prolonged steroids, anticipated prolonged treatment or relapse favors early addition.": [
+        "u78"
+      ],
+      "copy|Someone presenting with visual symptoms still needs urgent glucocorticoids.": [
+        "u79"
+      ],
+      "copy|Once symptoms are controlled, taper over months.": [
+        "u80"
+      ],
+      "copy|Recurrent cranial symptoms or new limb claudication during taper require prompt reassessment.": [
+        "u81"
+      ],
+      "copy|ESR and CRP alone cannot distinguish relapse from other inflammation. (pp.": [
+        "u82"
+      ],
+      "copy|1605–1606)": [
+        "u83"
+      ],
+      "copy|Current practice (not the book): Upadacitinib is an approved option for adults with giant cell arteritis.": [
+        "u84"
+      ],
+      "copy|A phase 3 trial evaluated 15 mg daily with a glucocorticoid taper.": [
+        "u85"
+      ],
+      "copy|Consider infection, thrombosis, malignancy and cardiovascular risks before prescribing a JAK inhibitor in older adults.": [
+        "u86"
+      ],
+      "copy|SELECT-GCA trial, 2025.": [
+        "u87"
+      ],
+      "copy|Disease beyond the temporal artery.": [
+        "u88"
+      ],
+      "copy|Examine pulses and listen for bruits.": [
+        "u89"
+      ],
+      "copy|Arm claudication may reflect subclavian disease, and aortic aneurysm or dissection may appear years after cranial symptoms resolve.": [
+        "u90"
+      ],
+      "copy|Choose vascular imaging and follow-up according to the vessels involved.": [
+        "u91"
+      ],
+      "copy|Address fracture prevention and monitor for steroid toxicity and infection during treatment. (pp.": [
+        "u92"
+      ],
+      "copy|1603–1606)": [
+        "u93"
+      ],
+      "copy|The 1990 question.": [
+        "u94"
+      ],
+      "copy|In someone with vasculitis, three of five findings classified GCA in the original traditional criteria.": [
+        "u95"
+      ],
+      "copy|These were onset at age 50 or later, new localized headache, an abnormal temporal artery on examination, Westergren ESR at least 50 mm/hour, and characteristic arterial histology.": [
+        "u96"
+      ],
+      "copy|The examination finding is tenderness of the temporal artery itself or diminished pulsation.": [
+        "u98"
+      ],
+      "copy|A biopsy can show mononuclear arteritis or granulomatous inflammation, often with multinucleated giant cells.": [
+        "u99"
+      ],
+      "copy|A generic polynuclear infiltrate does not qualify.": [
+        "u100"
+      ],
+      "copy|Neither leukopenia nor CRP three times normal was a criterion. (p.": [
+        "u101"
+      ],
+      "copy|1605, Table 100-5) ACR 1990, Table 3": [
+        "u102"
+      ],
+      "copy|The 2022 ACR/EULAR criteria apply to research classification after vasculitis is diagnosed and mimics excluded.": [
+        "u103"
+      ],
+      "copy|Age of at least 50 at diagnosis is required.": [
+        "u104"
+      ],
+      "copy|Positive biopsy or a temporal artery halo carries five points, and ESR at least 50 mm/hour or CRP at least 10 mg/L carries three.": [
+        "u105"
+      ],
+      "copy|A total of six or more points classifies a patient in the eligible research population.": [
+        "u106"
+      ],
+      "copy|Neither scoring system should delay treatment when the clinical picture threatens vision.": [
+        "u107"
+      ],
+      "copy|ACR/EULAR 2022, Figure 1 and discussion": [
+        "u108"
+      ],
+      "copy|Pain-limited movement or true weakness?": [
+        "u109"
+      ],
+      "copy|PMR causes symmetric aching in the neck and proximal limb girdles, prolonged morning stiffness and stiffness after inactivity.": [
+        "u110"
+      ],
+      "copy|Shoulder symptoms occur in 75–90% and hip symptoms in 50–70%.": [
+        "u111"
+      ],
+      "copy|Patients may struggle to dress or rise because movement hurts.": [
+        "u112"
+      ],
+      "copy|Test individual muscle groups, since strength is usually preserved when pain permits.": [
+        "u114"
+      ],
+      "copy|Mild fever, malaise, sweats or weight loss can accompany this pattern.": [
+        "u115"
+      ],
+      "copy|High fever is unusual. (pp.": [
+        "u118"
+      ],
+      "copy|1600–1601)": [
+        "u119"
+      ],
+      "copy|Age, sex and peripheral joints.": [
+        "u120"
+      ],
+      "copy|Inflamed bursae, tendon sheaths and synovium help explain why pain extends beyond one joint.": [
+        "u121"
+      ],
+      "copy|About a third develop mild, symmetric, nonerosive peripheral arthritis.": [
+        "u122"
+      ],
+      "copy|Read the labs in context.": [
+        "u123"
+      ],
+      "copy|An elevated ESR or CRP accompanies at least 80–90% of presentations.": [
+        "u124"
+      ],
+      "copy|Inflammatory anemia is typically normocytic, CK is usually normal, and both ANA and rheumatoid factor are usually negative.": [
+        "u125"
+      ],
+      "copy|A negative ANA fits the syndrome but is nonspecific.": [
+        "u126"
+      ],
+      "copy|Rheumatoid factor and anti-CCP help investigate rheumatoid arthritis when the presentation overlaps.": [
+        "u127"
+      ],
+      "copy|Inflammatory EMG changes have rarely been reported in PMR.": [
+        "u128"
+      ],
+      "copy|Marked CK elevation or objective weakness instead warrants a myopathy evaluation.": [
+        "u129"
+      ],
+      "copy|Microcytosis deserves its own workup. (p.": [
+        "u130"
+      ],
+      "copy|1601)": [
+        "u131"
+      ],
+      "copy|Treat and reassess.": [
+        "u132"
+      ],
+      "copy|Use the lowest effective initial prednisone dose within the chapter’s 12.5–25 mg/day range, balancing relapse risk against toxicity.": [
+        "u133"
+      ],
+      "copy|Expect clear improvement by two weeks and near-complete response by four.": [
+        "u134"
+      ],
+      "copy|If response is poor, reconsider the diagnosis.": [
+        "u135"
+      ],
+      "copy|Reach 10 mg/day in about four to eight weeks when feasible, then taper slowly through remission.": [
+        "u136"
+      ],
+      "copy|Recurrent symptoms guide management more reliably than an isolated ESR rise.": [
+        "u137"
+      ],
+      "copy|Methotrexate can reduce steroid exposure in selected patients.": [
+        "u138"
+      ],
+      "copy|About 15–20% of patients with PMR develop GCA, while 40–60% of those with GCA have PMR.": [
+        "u139"
+      ],
+      "copy|Ask at follow-up about new headache, jaw claudication and visual symptoms. (pp.": [
+        "u140"
+      ],
+      "copy|1600–1603)": [
+        "u141"
+      ],
+      "copy|Current practice (not the book): Sarilumab is an option for adults with polymyalgia rheumatica who respond inadequately to corticosteroids or cannot tolerate a taper.": [
+        "u142"
+      ],
+      "copy|In SAPHYR it increased sustained remission and reduced cumulative glucocorticoid exposure in relapsing disease.": [
+        "u143"
+      ],
+      "copy|SAPHYR trial, 2023.": [
+        "u144"
+      ],
+      "copy|Recognize the combination.": [
+        "u145"
+      ],
+      "copy|Symmetric subacute proximal weakness, increased muscle enzymes and a characteristic rash suggest classic dermatomyositis.": [
+        "u146"
+      ],
+      "copy|The June 2023 photograph shows erythema over the dorsal hand and finger joints, a distribution compatible with Gottron lesions.": [
+        "u147"
+      ],
+      "copy|Ask about stair climbing and reaching overhead.": [
+        "u148"
+      ],
+      "copy|The rash can precede weakness, and some patients have skin disease with little muscle involvement.": [
+        "u149"
+      ],
+      "copy|A history of colorectal cancer raises concern for the recognized malignancy association without proving recurrence.": [
+        "u151"
+      ],
+      "copy|Review age-appropriate screening and pursue abnormal symptoms or examination findings. (pp.": [
+        "u152"
+      ],
+      "copy|1592–1593)": [
+        "u153"
+      ],
+      "copy|Match the test to the tissue.": [
+        "u154"
+      ],
+      "copy|Affected proximal muscles can show short, low-amplitude motor units on EMG and spontaneous activity with active inflammation.": [
+        "u155"
+      ],
+      "copy|Muscle biopsy may show injury to capillaries, perifascicular atrophy and perivascular or perimysial mononuclear cells.": [
+        "u156"
+      ],
+      "copy|Capillary complement deposition differs from high circulating C3 or C4.": [
+        "u157"
+      ],
+      "copy|Assess dysphagia and dyspnea because aspiration, interstitial lung disease and respiratory muscle weakness affect management. (pp.": [
+        "u158"
+      ],
+      "copy|Which inflammatory disorder?": [
+        "u159"
+      ],
+      "copy|Necrosis with scant inflammation suggests immune-mediated necrotizing myopathy.": [
+        "u160"
+      ],
+      "copy|Anti-HMGCR can follow statin exposure, while anti-SRP disease can feature severe proximal weakness and cardiac involvement.": [
+        "u161"
+      ],
+      "copy|Antisynthetase syndrome brings varying combinations of myositis, interstitial lung disease, inflammatory arthritis, Raynaud phenomenon and cracked “mechanic’s hands.”": [
+        "u162"
+      ],
+      "copy|Isolated polymyositis is a diagnosis to revisit when a more specific phenotype fits.": [
+        "u163"
+      ],
+      "copy|For treatable inflammatory myopathies, tailor glucocorticoids, early steroid-sparing therapy and supervised exercise to organ involvement, comorbidity, infection risk and function. (pp.": [
+        "u164"
+      ],
+      "copy|1593–1595)": [
+        "u165"
+      ],
+      "copy|Inclusion body myositis.": [
+        "u166"
+      ],
+      "copy|In an older adult, years of falls from quadriceps weakness plus loss of grip from finger-flexor weakness suggest sporadic IBM, especially when weakness is asymmetric.": [
+        "u167"
+      ],
+      "copy|CK can be normal.": [
+        "u168"
+      ],
+      "copy|Endomysial inflammation with invasion of intact fibers or rimmed vacuoles supports the pattern.": [
+        "u169"
+      ],
+      "copy|Dysphagia may precede limb weakness and increases aspiration risk.": [
+        "u172"
+      ],
+      "copy|Immunosuppression rarely changes progression.": [
+        "u175"
+      ],
+      "copy|Strength training, bracing, falls prevention and swallowing assessment address its consequences. (pp.": [
+        "u176"
+      ],
+      "copy|1595–1596)": [
+        "u177"
+      ],
+      "copy|Statins during rehabilitation.": [
+        "u178"
+      ],
+      "copy|Ask about timing, statin dose, renal and thyroid function and interacting drugs, including amiodarone.": [
+        "u179"
+      ],
+      "copy|New symptoms can occur months after initiation.": [
+        "u180"
+      ],
+      "copy|Hazzard gives approximate proportions of treated patients with myalgia and normal CK (5–10%), myositis with elevated CK (1%), and rhabdomyolysis (0.1%).": [
+        "u181"
+      ],
+      "copy|A CK above ten times the upper limit warrants stopping the drug and evaluating the injury.": [
+        "u182"
+      ],
+      "copy|Chronic steroids and colchicine.": [
+        "u183"
+      ],
+      "copy|Prednisone can cause hip-girdle weakness and difficulty rising from a chair despite a normal CK.": [
+        "u185"
+      ],
+      "copy|Type II fiber atrophy and a generally noninflammatory EMG help distinguish steroid myopathy from active inflammatory muscle disease.": [
+        "u186"
+      ],
+      "copy|Taper steroids according to the underlying indication and begin reconditioning.": [
+        "u187"
+      ],
+      "copy|Colchicine can cause proximal weakness, CK elevation and a vacuolar myopathy.": [
+        "u188"
+      ],
+      "copy|Adjust the regimen to kidney function because even prophylactic doses can cause toxicity in renal impairment. (pp.": [
+        "u189"
+      ],
+      "copy|1597–1598)": [
+        "u190"
+      ],
+      "copy|Other drug and toxin patterns.": [
+        "u191"
+      ],
+      "copy|Acute alcohol-related muscle injury can cause rhabdomyolysis.": [
+        "u192"
+      ],
+      "copy|Long-term hydroxychloroquine can cause a lysosomal myopathy with dysphagia, axial weakness or cardiac involvement.": [
+        "u193"
+      ],
+      "copy|Checkpoint-inhibitor myositis can coexist with myocarditis, so cardiopulmonary symptoms during treatment need prompt assessment. (pp.": [
+        "u194"
+      ],
+      "copy|1597–1599)": [
+        "u195"
+      ],
+      "copy|Localize first.": [
+        "u196"
+      ],
+      "copy|Ask which tasks have become difficult, test strength on the MRC scale, watch the patient rise from a chair and look for sensory loss or abnormal reflexes.": [
+        "u197"
+      ],
+      "copy|Electrolytes, CK and aldolase help identify reversible metabolic causes and muscle injury.": [
+        "u198"
+      ],
+      "copy|EMG can distinguish muscle from nerve involvement.": [
+        "u199"
+      ],
+      "copy|MRI locates active muscle and helps select a biopsy site with informative tissue.": [
+        "u200"
+      ],
+      "copy|Interpret histology in light of age-related changes. (pp.": [
+        "u201"
+      ],
+      "copy|1589–1592, Figure 100-1 and Table 100-1)": [
+        "u202"
+      ],
+      "copy|Endocrine and infiltrative causes.": [
+        "u203"
+      ],
+      "copy|Hypothyroidism can cause aching, delayed muscle relaxation after handgrip or percussion (pseudomyotonia), proximal weakness and increased CK.": [
+        "u204"
+      ],
+      "copy|Thyrotoxicosis can produce muscle wasting with relatively little CK elevation.": [
+        "u205"
+      ],
+      "copy|Vitamin D deficiency with osteomalacia may present with diffuse bone pain, proximal weakness and a waddling gait.": [
+        "u206"
+      ],
+      "copy|Consider amyloid with an unusually firm or enlarged muscle, nodules, dysphagia or otherwise unexplained myopathy. (pp.": [
+        "u207"
+      ],
+      "copy|1596–1597)": [
+        "u208"
+      ],
+      "copy|Weakness evolving over years.": [
+        "u209"
+      ],
+      "copy|Facial weakness and scapular winging suggest facioscapulohumeral dystrophy.": [
+        "u210"
+      ],
+      "copy|Ptosis and dysphagia before limb weakness suggest oculopharyngeal dystrophy.": [
+        "u211"
+      ],
+      "copy|Limb-girdle dystrophies have varied genetic causes.": [
+        "u212"
+      ],
+      "copy|Family history and molecular testing help distinguish them.": [
+        "u213"
+      ],
+      "copy|Late-onset mitochondrial myopathy may present with exertional fatigue and proximal leg weakness.": [
+        "u214"
+      ],
+      "copy|Ragged-red fibers require interpretation in context because they also occur with aging. (pp.": [
+        "u215"
+      ],
+      "copy|1599–1600)": [
+        "u216"
+      ],
+      "copy|Bent spine or dropped head.": [
+        "u217"
+      ],
+      "copy|Axial weakness may correct when lying down or with passive extension.": [
+        "u218"
+      ],
+      "copy|Look for primary muscle disease and neurologic causes before attributing it to vertebral kyphosis.": [
+        "u219"
+      ],
+      "copy|Physiotherapy, orthoses and walking aids can improve function.": [
+        "u403"
+      ],
+      "copy|A demonstrable inflammatory cause can change treatment. (p.": [
+        "u404"
+      ],
+      "copy|1600)": [
+        "u405"
+      ],
+      "copy|במכון הראומטולוגי באיכילוב פועל מסלול מהיר לאבחון דלקת עורקים של תאי ענק (GCA).": [
+        "u406"
+      ],
+      "copy|בביקור ראומטולוג בודק את המטופל ומתבצע אולטרסאונד של עורקי הרקה ושל עורקי בית השחי.": [
+        "u407"
+      ],
+      "copy|לפי הצורך מתאמים ביופסיה ונותנים המלצות לטיפול.": [
+        "u408"
+      ],
+      "copy|זהו תיאור השירות באיכילוב.": [
+        "u409"
+      ],
+      "copy|המרכז הרפואי תל אביב, מרפאה לאבחון מהיר של GCA, סעיף ״הביקור במרפאה״": [
+        "u410"
       ]
     },
-    "maxId": 221,
+    "maxId": 410,
     "sequenceOffsets": [
       [
         222,
@@ -82190,6 +85448,10 @@
       ],
       [
         403,
+        0
+      ],
+      [
+        411,
         0
       ]
     ]
@@ -98038,7 +101300,7 @@
     ]
   },
   "82s": {
-    "maxId": 249,
+    "maxId": 261,
     "entries": {
       "chapter-82-study-aging-of-the-kidney|Chapter 82 Study: Aging of the Kidney": [
         "u1"
@@ -98767,17 +102029,60 @@
       ],
       "copy|Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271).": [
         "u249"
+      ],
+      "copy|Current practice: Estimating GFR with low muscle mass.": [
+        "u250"
+      ],
+      "copy|KDIGO recommends race-free eGFR estimation using an equation validated in the relevant population.": [
+        "u251"
+      ],
+      "copy|Use combined creatinine–cystatin C estimation when creatinine alone may be unreliable and the result will change a clinical decision, including dosing in sarcopenia or frailty.": [
+        "u252"
+      ],
+      "copy|KDIGO CKD guideline, 2024.": [
+        "u253"
+      ],
+      "copy|Current practice: Insulin, glucose and potassium removal.": [
+        "u254"
+      ],
+      "copy|IV insulin shifts potassium into cells.": [
+        "u255"
+      ],
+      "copy|Give glucose according to the emergency protocol and monitor blood glucose for delayed hypoglycemia, especially with impaired kidney function.": [
+        "u256"
+      ],
+      "copy|Sodium polystyrene sulfonate has a delayed, unpredictable effect and carries a warning for intestinal necrosis.": [
+        "u257"
+      ],
+      "copy|Sodium zirconium cyclosilicate or patiromer may help remove potassium.": [
+        "u258"
+      ],
+      "copy|Neither replaces urgent cardiac stabilization or dialysis when indicated.": [
+        "u259"
+      ],
+      "copy|UK Kidney Association, hyperkalemia, 2023.": [
+        "u260"
+      ],
+      "copy|June 2023 Basic Q105 Hypokalemic ECG changes Related teaching · p1270": [
+        "u245"
+      ],
+      "copy|May 2024 Q55 Pseudohyperkalemia p1271": [
+        "u246"
       ]
     },
     "sequenceOffsets": [
       [
         261,
         -16
+      ],
+      [
+        262,
+        0
       ]
     ]
   },
   "101s": {
-    "maxId": 105,
+    "maxId": 121,
     "entries": {
       "chapter-101-study-rheumatoid-arthritis-and-other-autoimmune-diseases|Chapter 101 Study: Rheumatoid Arthritis and Other Autoimmune Diseases": [
         "u1"
@@ -99121,6 +102426,63 @@
       ],
       "copy|, 2025 revision.": [
         "u113"
+      ],
+      "copy|Vectra DA is a 12-protein blood test for RA disease activity. Hazzard describes it as US FDA-approved and as a complement to clinical judgment (p1612).Current practice (not the book): Labcorp identifies Vectra as its laboratory-developed test and states that it lacks FDA clearance or approval. Labcorp sample report, test 504965, 2022.": [
+        "u14"
+      ],
+      "copy|Immunization: review the history and ideally give all appropriate vaccines before DMARDs and biologics (particularly rituximab). Influenza and pneumococcal vaccines are given as in the general population. Short-term discontinuation of methotrexate for 2 weeks after influenza vaccination may improve the vaccine response without a significant increase in RA activity; live vaccines are currently recommended against on biologic therapy (p1619)": [
+        "u102"
+      ],
+      "copy|Patients with LOL may be more prone to cytopenias, serositis and interstitial pneumonitis than younger-onset patients (p1621)": [
+        "u103"
+      ],
+      "copy|Belimumab (anti-BAFF) was the first lupus drug in its class to receive FDA approval in 2011. Hazzard dates the expanded indication for active lupus nephritis to 2021. Voclosporin, an oral calcineurin inhibitor, also received FDA approval for adult active lupus nephritis with background immunosuppression, with its role in older patients untested (pp1621–1622).Current practice (not the book): the US supplemental approval for belimumab in adult active lupus nephritis was issued in December 2020. FDA approval letter, 2020.": [
+        "u27"
+      ],
+      "copy|Dry eye: artificial tears remain the mainstay, preservative-free for long-term use; topical low-dose cyclosporine can be used; punctal occlusion reduces tear drainage. Anti-TNFs are not recommended for sicca symptoms in primary Sjögren syndrome. For musculoskeletal symptoms, hydroxychloroquine is considered first line (p1623)": [
+        "u104"
+      ],
+      "copy|Hypertrophic osteoarthropathy = most common malignancy-associated rheumatic syndrome, almost always from metastatic lung cancer in the Western world (p1625)": [
+        "u35"
+      ],
+      "copy|Azathioprine or cyclosporin A in RA → 2× lymphoma risk; renal transplant on cyclosporin A → 50-fold increased NHL risk (p1626)": [
+        "u109"
+      ],
+      "copy|Historical vaccine schedule in this edition: mRNA vaccines were preferred to J&J, and an extra dose at least 28 days after completing the two-dose mRNA primary series was advised for immunosuppressed patients (p1627)": [
+        "u39"
+      ],
+      "copy|Current practice (not the book): Use actual body weight when calculating hydroxychloroquine dose and generally stay at or below 5 mg/kg/day.": [
+        "u110"
+      ],
+      "copy|Baseline retinal assessment and subsequent screening depend on duration, kidney function and other toxicity risks.": [
+        "u111"
+      ],
+      "copy|OCT and wide-pattern fundus autofluorescence are core screening methods in the updated recommendations.": [
+        "u112"
+      ],
+      "copy|Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for patients with an inadequate response or intolerance to at least one TNF blocker.": [
+        "u114"
+      ],
+      "copy|The boxed warnings address major cardiovascular events, cancer, thrombosis and death.": [
+        "u115"
+      ],
+      "copy|Discuss these risks before treatment, particularly in older adults with cardiovascular risk, a smoking history or malignancy risk.": [
+        "u116"
+      ],
+      "copy|FDA JAK-inhibitor safety communication, 2021.": [
+        "u117"
+      ],
+      "copy|Current practice (not the book): For COVID-19 vaccination, ACR guidance timing varies by drug and disease activity.": [
+        "u118"
+      ],
+      "copy|The panel did not reach consensus on holding TNF inhibitors or other cytokine inhibitors.": [
+        "u119"
+      ],
+      "copy|Coordinate rituximab timing separately; a class-wide pause is inappropriate.": [
+        "u120"
+      ],
+      "copy|ACR COVID-19 vaccination guidance, version 5, 2023.": [
+        "u121"
       ]
     },
     "sequenceOffsets": [
@@ -99159,6 +102521,10 @@
       [
         117,
         -3
+      ],
+      [
+        122,
+        0
       ]
     ],
     "preservedBreaks": {
@@ -99168,7 +102534,7 @@
     }
   },
   "102s": {
-    "maxId": 76,
+    "maxId": 89,
     "entries": {
       "chapter-102-study-back-pain-and-spinal-stenosis|Chapter 102 Study: Back Pain and Spinal Stenosis": [
         "u1"
@@ -99380,6 +102746,48 @@
       ],
       "copy|CHAPTER 102 / HAZZARD": [
         "u41"
+      ],
+      "copy|History clues (Table 102-5, p1634): abrupt onset suggests intervertebral disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain; an insidious onset with a progressive, nonpositional course suggests tumor, infection, nonspinal visceral pain, degenerative disc disease or osteoarthritis. Positional pain on lying-to-sitting or bending suggests mechanical low back pain; pain on standing and walking, relieved with sitting, suggests lumbar spinal stenosis; nonpositional pain suggests tumor or infection.": [
+        "u75"
+      ],
+      "copy|Severe pain in any position, aggravated even by rolling over in bed and coming on abruptly, suggests a vertebral compression fracture. Pain worse going from sitting to standing, with a limp or radiation to the groin, indicates possible hip disease (p1634).": [
+        "u76"
+      ],
+      "copy|L4/L5 tested via hip abduction (gluteus medius), foot dorsiflexion (tibialis anterior), and great toe extension (extensor hallucis longus); L5/S1 tested via hip extension and foot eversion (p1634–1635; Figures 102-2 and 102-3).": [
+        "u27"
+      ],
+      "copy|Current practice (not the book): Assess renal, bleeding, cardiovascular and fall risks before prescribing analgesia for an older patient with a new vertebral fracture.": [
+        "u79"
+      ],
+      "copy|The WHO chronic primary low-back-pain guideline discourages routine opioids for chronic primary pain; its recommendations are not an acute fracture regimen.": [
+        "u80"
+      ],
+      "copy|WHO guideline for chronic primary low back pain, 2023.": [
+        "u81"
+      ],
+      "copy|Current practice (not the book): Sham-controlled trials do not support routine vertebroplasty for osteoporotic compression fractures.": [
+        "u82"
+      ],
+      "copy|Evidence for kyphoplasty against sham is more limited.": [
+        "u83"
+      ],
+      "copy|Reassess analgesia, function and the diagnosis when pain persists.": [
+        "u84"
+      ],
+      "copy|ASBMR vertebral augmentation Task Force, 2019.": [
+        "u85"
+      ],
+      "copy|Current practice (not the book): The chapter gives the SPORT participants’ average age as the 40s [sic].": [
+        "u86"
+      ],
+      "copy|In the lumbar stenosis study, mean baseline age was 65.5 years in the randomized cohort and 63.9 in the observational cohort.": [
+        "u87"
+      ],
+      "copy|Crossover complicates interpretation of the long-term treatment comparison.": [
+        "u88"
+      ],
+      "copy|Lurie et al., SPORT, Table 1, 2015.": [
+        "u89"
       ]
     },
     "sequenceOffsets": [
@@ -99394,11 +102802,15 @@
       [
         80,
         -1
+      ],
+      [
+        90,
+        0
       ]
     ]
   },
   "105s": {
-    "maxId": 109,
+    "maxId": 146,
     "entries": {
       "chapter-105-study-bacterial-pneumonia-and-tuberculosis|Chapter 105 Study: Bacterial Pneumonia and Tuberculosis": [
         "u1"
@@ -99701,6 +103113,132 @@
       ],
       "copy|CHAPTER 105 / HAZZARD": [
         "u53"
+      ],
+      "copy|Hazzard defines hospital-acquired pneumonia as pneumonia arising more than 48 hours into a hospital stay or during the 10–14 days after hospital discharge (p1681).Current practice (not the book): ATS/IDSA defines HAP as pneumonia arising ≥48 hours after admission that was not incubating on admission. Recent discharge alone does not meet that definition. ATS/IDSA HAP/VAP guideline, 2016.": [
+        "u11"
+      ],
+      "copy|Health care–associated pneumonia (HCAP) can be defined by one of: hospitalization for 2 days or more in the preceding 90 days; nursing home or extended care residence; home infusion therapy; chronic dialysis within 30 days; home wound care; or a family member with a multidrug-resistant pathogen. Up to 50% of emergency department pneumonia patients may meet HCAP criteria, but only 10% to 30% of them have resistant bacteria, so many authors favor an approach based on individual risk factors and severity (p1682).": [
+        "u106"
+      ],
+      "copy|SCAP severity score (Table 105-5, p1686): major criteria — pH <7.30 (13 pts), SBP <90 mm Hg (11 pts); minor criteria — confusion (5 pts), BUN >30 mg/dL (5 pts), RR >30 (9 pts), multilobar/bilateral CXR (5 pts), PaO2 <54 mm Hg or PaO2/FiO2 <250 (6 pts), age ≥80 (5 pts); risk — low 0-1 (<10 pts), intermediate 2 (10-19 pts), high 3-4 (>20 points [sic]; the printed footnote leaves exactly 20 unassigned).": [
+        "u27"
+      ],
+      "copy|SMART-COP score (Table 105-6, p1687): SBP <90 (2 pts), multilobar involvement (1 pt), albumin <3.5 g/dL (1 pt), RR age-adjusted (1 pt: <50y ≥25/min, ≥50y ≥30/min), tachycardia ≥125 (1 pt), confusion (1 pt), oxygenation age-adjusted (2 pts: <50y PaO2 <70 or SpO2 ≤93% or PaO2/FiO2 <333; ≥50y PaO2 <60 or SpO2 ≤90% or PaO2/FiO2 <250), pH <7.35 (2 pts); risk for needing vasopressor/intensive respiratory support — 0-2 low, 3-4 moderate, 5-6 high, ≥7 very high [sic, printed age boundary]. Current practice (not the book): The original SMART-COP rule places a patient aged exactly 50 in the younger group. Charles et al., 2008, SMART-COP.": [
+        "u28"
+      ],
+      "copy|In Table 105-8 (p1688), the non-frail outpatient row lists amoxicillin/clavulanate or a second-generation cephalosporin with azithromycin/fluoroquinolone; the nonsevere inpatient row lists amoxicillin/clavulanate or ceftriaxone/cefotaxime/ceftaroline with azithromycin/fluoroquinolone; the severe row lists ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone, with linezolid/vancomycin, an antipseudomonal beta-lactam or oseltamivir added only if indicated. In prefrailty the table lists the nonsevere inpatient regimen; in frailty it lists ertapenem, amoxicillin/clavulanate, or ceftriaxone plus clindamycin.": [
+        "u32"
+      ],
+      "copy|Directed treatment (Table 105-9, p1688): Pseudomonas aeruginosa — piperacillin/tazobactam or imipenem or meropenem or cefepime, plus levofloxacin or ciprofloxacin or amikacin or tobramycin; ESBL-producing Enterobacteriaceae — ertapenem; MRSA — add linezolid or vancomycin. Empirical late HAP (≥5 days) or HAP with risk factors (Table 105-10): ceftazidime or cefepime or imipenem or meropenem or piperacillin/tazobactam, plus ciprofloxacin or levofloxacin or amikacin or tobramycin, ± linezolid or vancomycin (p1688).": [
+        "u107"
+      ],
+      "copy|In older adults at risk of aspiration pneumonia, oral care may reduce pneumonia, although efficacy in the highest-risk groups (eg, nursing home residents) was not shown in a high-quality randomized study (p1690).": [
+        "u108"
+      ],
+      "copy|A false-positive TST occurs with cross-reaction with nontuberculous mycobacteria and after BCG vaccination. IGRA is far more specific with the same sensitivity (lower in immunosuppressed patients); it cannot discriminate previous from current infection or latent from active TB (p1693).": [
+        "u109"
+      ],
+      "copy|Hazzard usually treats latent TB with 9 months of isoniazid unless resistance is suspected. 4 months of rifampin is the alternative for isoniazid resistance or intolerance, and 12 weeks of isoniazid plus rifapentine was also effective (p1694).Current practice (not the book): when suitable, short rifamycin-based courses are preferred, including 3 months of weekly isoniazid plus rifapentine or 4 months of daily rifampin. Daily isoniazid for 6 or 9 months is an alternative. NTCA/CDC guideline, 2020.": [
+        "u46"
+      ],
+      "copy|The book describes older 18–24 month regimens for multidrug-resistant TB and explains that the resistance pattern determines treatment (p1694).": [
+        "u114"
+      ],
+      "copy|First-line regimen exceptions (Table 105-12, p1695): give pyridoxine 10-50 mg/day with isoniazid if alcoholic, malnourished, diabetic, or has kidney failure (peripheral neuropathy risk); Table 105-12 includes “toxicity or infection by a resistant strain” in its substitution rows [sic]. The p1696 prose limits its first-line substitutions to susceptible disease with drug intolerance.": [
+        "u115"
+      ],
+      "copy|Current practice (not the book): For community-onset pneumonia, nursing-home residence alone does not justify broad-spectrum therapy.": [
+        "u116"
+      ],
+      "copy|Choose empiric MRSA or Pseudomonas coverage from locally validated risk factors, especially prior respiratory isolation or hospitalization with parenteral antibiotics in the preceding 90 days.": [
+        "u117"
+      ],
+      "copy|Severity and cultures determine initial coverage and de-escalation.": [
+        "u118"
+      ],
+      "copy|ATS/IDSA CAP guideline, 2019, Table 4 and question 11.": [
+        "u119"
+      ],
+      "copy|Current practice (not the book): Table 105-3 prints the farm-animal and rabbit associations [sic].": [
+        "u120"
+      ],
+      "copy|In the CAP guideline’s exposure table, birds suggest psittacosis, contact with farm animals or parturient cats suggests Q fever (Coxiella burnetii), and rabbit exposure suggests tularemia (Francisella tularensis).": [
+        "u121"
+      ],
+      "copy|IDSA/ATS CAP guideline, Table 8, 2007.": [
+        "u122"
+      ],
+      "copy|Current practice (not the book): For an adult inpatient with nonsevere CAP and no MRSA or Pseudomonas risk factors, ATS/IDSA recommends either a beta-lactam plus a macrolide or respiratory fluoroquinolone monotherapy.": [
+        "u123"
+      ],
+      "copy|Hazzard’s printed table puts a plus sign before the azithromycin/fluoroquinolone alternatives.": [
+        "u124"
+      ],
+      "copy|ATS.": [
+        "u125"
+      ],
+      "copy|Current practice (not the book): For suspected aspiration pneumonia, avoid routinely adding anaerobic coverage unless a lung abscess or empyema is suspected.": [
+        "u126"
+      ],
+      "copy|ATS/IDSA CAP guideline, 2019.": [
+        "u127"
+      ],
+      "copy|Current practice (not the book): For ESBL-producing Enterobacterales infections outside the urinary tract, IDSA prefers a carbapenem.": [
+        "u128"
+      ],
+      "copy|In critical illness or hypoalbuminemia, meropenem or imipenem-cilastatin is preferred to ertapenem.": [
+        "u129"
+      ],
+      "copy|Tailor definitive therapy to susceptibility, source and clinical response.": [
+        "u130"
+      ],
+      "copy|IDSA antimicrobial-resistance guidance, 2024.": [
+        "u131"
+      ],
+      "copy|Current practice (not the book): The 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable.": [
+        "u132"
+      ],
+      "copy|Severe CAP generally requires at least five days.": [
+        "u133"
+      ],
+      "copy|Organism, complications and clinical response can require longer treatment.": [
+        "u134"
+      ],
+      "copy|ATS CAP guideline update, 2025.": [
+        "u135"
+      ],
+      "copy|Current practice (not the book): CDC interprets TST induration by risk category.": [
+        "u136"
+      ],
+      "copy|Thresholds are ≥5 mm in highest-risk groups, ≥10 mm in additional defined risk groups, and ≥15 mm in people with no known risk factors.": [
+        "u137"
+      ],
+      "copy|Exclude active disease before treating latent infection.": [
+        "u138"
+      ],
+      "copy|CDC TST clinical testing guidance, 2025.": [
+        "u139"
+      ],
+      "copy|Current practice (not the book): For eligible people aged 12 or older with drug-susceptible pulmonary TB, the updated ATS/CDC/ERS/IDSA guideline conditionally recommends the four-month rifapentine–moxifloxacin regimen.": [
+        "u140"
+      ],
+      "copy|Confirm susceptibility and suitability with the TB programme.": [
+        "u141"
+      ],
+      "copy|ATS/CDC/ERS/IDSA TB guideline, 2025.": [
+        "u142"
+      ],
+      "copy|Current practice (not the book): Manage rifampin-resistant pulmonary TB on the drug-resistant pathway with specialist input and rapid susceptibility testing.": [
+        "u143"
+      ],
+      "copy|For eligible patients aged 14 years or older with fluoroquinolone-susceptible MDR/RR pulmonary TB, the guideline recommends the 6-month bedaquiline–pretomanid–linezolid–moxifloxacin regimen (BPaLM).": [
+        "u144"
+      ],
+      "copy|If fluoroquinolones cannot be used because of resistance or intolerance, six months of bedaquiline–pretomanid–linezolid (BPaL) is recommended for eligible patients in this age group who have received bedaquiline and linezolid for less than one month or have never received them.": [
+        "u145"
+      ],
+      "copy|ATS/CDC/ERS/IDSA, 2025, recommendations 3–4.": [
+        "u146"
       ]
     },
     "sequenceOffsets": [
@@ -99731,6 +103269,10 @@
       [
         119,
         -5
+      ],
+      [
+        147,
+        0
       ]
     ]
   },
@@ -100628,7 +104170,7 @@
     ]
   },
   "9s": {
-    "maxId": 343,
+    "maxId": 347,
     "entries": {
       "chapter-9-study-mental-status-and-neurologic-examination|Chapter 9 Study: Mental Status and Neurologic Examination": [
         "u1"
@@ -101593,12 +105135,28 @@
       ],
       "copy|June 2025 Q16 Localizing the grasp reflex p147": [
         "u343"
+      ],
+      "copy|Table 9-2 lists possible causes of depression in older adults.": [
+        "u344"
+      ],
+      "copy|The examination as a whole adds cognitive, functional and neuropsychiatric assessment (p135–136).": [
+        "u345"
+      ],
+      "copy|Tables 9-5 through 9-7 organize pupillary changes, nystagmus and ocular oscillations, and causes of ptosis, respectively.": [
+        "u346"
+      ],
+      "copy|In the chapter conclusion on p148, prominent early loss of memory and limited insight, early behavioral disinhibition with relative sparing of posterior functions, and fluctuating cognition with formed hallucinations and extrapyramidal signs suggest different dementia syndromes.": [
+        "u211"
       ]
     },
     "sequenceOffsets": [
       [
         347,
         -136
+      ],
+      [
+        348,
+        0
       ]
     ]
   },
@@ -124555,7 +128113,7 @@
     ]
   },
   "39s": {
-    "maxId": 289,
+    "maxId": 295,
     "entries": {
       "chapter-39-study-systems-physiology-of-aging-and-selected-disorders-of-homeostasis|Chapter 39 Study: Systems Physiology of Aging and Selected Disorders of Homeostasis": [
         "u1"
@@ -125348,6 +128906,24 @@
       ],
       "copy|European Resuscitation Council, 2025, Figure 5.": [
         "u47"
+      ],
+      "copy|Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia.": [
+        "u290"
+      ],
+      "copy|Current practice (not the book): Seizures, coma or other severe neurologic symptoms from hyponatremia require urgent hypertonic saline regardless of volume status.": [
+        "u291"
+      ],
+      "copy|The European emergency regimen starts with 150 mL of 3% saline over 20 minutes, with immediate reassessment and sodium measurement.": [
+        "u292"
+      ],
+      "copy|Aim initially for a rise of about 5 mmol/L.": [
+        "u293"
+      ],
+      "copy|Monitor closely and limit subsequent correction, particularly in patients at risk for osmotic demyelination.": [
+        "u294"
+      ],
+      "copy|Society for Endocrinology, emergency guidance, 2022.": [
+        "u295"
       ]
     }
   },
@@ -136379,7 +139955,7 @@
     ]
   },
   "92s": {
-    "maxId": 283,
+    "maxId": 295,
     "entries": {
       "chapter-92-study-gastrointestinal-malignancies|Chapter 92 Study: Gastrointestinal Malignancies": [
         "u1"
@@ -137132,6 +140708,42 @@
       ],
       "copy|June 2023 Q19 — Printed pages 1445, 1446.": [
         "u280"
+      ],
+      "copy|Liver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection.": [
+        "u284"
+      ],
+      "copy|Prior pelvic radiotherapy matters in its anatomical context. Most older patients with colorectal cancer had no obvious risk factor beyond age, and hereditary syndromes accounted for less disease in this group because most hereditary cases presented earlier (p1438).": [
+        "u285"
+      ],
+      "copy|Current practice (not the book): In metastatic colorectal cancer, RAS status, BRAF V600E, MSI/dMMR and primary-tumor side guide treatment.": [
+        "u286"
+      ],
+      "copy|Pembrolizumab is a first-line option for MSI-H/dMMR disease.": [
+        "u287"
+      ],
+      "copy|In RAS-wild-type disease the benefit of first-line anti-EGFR therapy with chemotherapy depends on primary sidedness.": [
+        "u288"
+      ],
+      "copy|ASCO metastatic colorectal cancer guideline, 2022.": [
+        "u289"
+      ],
+      "copy|Current practice (not the book): For eligible patients with advanced HCC, preserved hepatic function and good performance status, first-line systemic options include atezolizumab with bevacizumab or durvalumab with tremelimumab.": [
+        "u290"
+      ],
+      "copy|Evaluate and manage variceal bleeding risk before bevacizumab.": [
+        "u291"
+      ],
+      "copy|AASLD HCC guidance, 2023.": [
+        "u292"
+      ],
+      "copy|Current practice (not the book): For fit patients with advanced biliary tract cancer, adding a checkpoint inhibitor to gemcitabine–cisplatin is an established first-line approach.": [
+        "u293"
+      ],
+      "copy|KEYNOTE-966 supported the US approval of pembrolizumab with gemcitabine and cisplatin.": [
+        "u294"
+      ],
+      "copy|FDA KEYNOTE-966 approval, 2023.": [
+        "u295"
       ]
     }
   },

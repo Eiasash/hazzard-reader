@@ -140,6 +140,18 @@ Nocturnal wandering and confusion are a leading cause of institutionalization; C
 
 - Stimulus control: get out of bed if not asleep within **20 minutes** (<a href="?chapter=44#p662">p662</a>).
 
+- Sleep-disordered breathing can be diagnosed when the AHI is greater than **15**, or greater than **5** with significant symptoms or related comorbidities; an AHI greater than **30** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
+
+- Benzodiazepines decrease the time to fall asleep by about **10 minutes** on average and increase total sleep time by **30 to 60 minutes** (<a href="?chapter=44#p659">p659</a>).
+
+- Insomnia is chronic if it persists more than **3 months** and short term if it has lasted fewer than **3 months** (<a href="?chapter=44#p657">p657</a>).
+
+- Because RBD occurs during REM sleep, it usually appears at least **90 minutes** after sleep onset (<a href="?chapter=44#p654">p654</a>).
+
+- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
+
+- RLS: iron supplementation if serum ferritin is less than **75 mcg/L** (<a href="?chapter=44#p652">p652</a>).
+
 ## Israeli context
 
 **מתי להפנות לבירור נשימתי.** משרד הבריאות מציע לברר הפרעת נשימה בשינה כשיש יקיצות חוזרות, נחירות או הירדמות בשעת פעילות ביום. אפשר להתחיל ברפואת המשפחה, באף־אוזן־גרון או אצל מומחה לשינה. הבירור עשוי לכלול בדיקה במעבדת שינה. הטיפול מותאם לגורם ויכול לכלול CPAP או התקן דנטלי. משרד הבריאות, 27.12.2023, הסעיפים ״תסמינים של הפרעות נשימה חסימתיות בשינה״, ״אבחון הפרעות נשימה בשינה״ ו״טיפול בהפרעות נשימה בשינה״. [הפרעות נשימה בשינה](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sleep-breathing/)

@@ -40,7 +40,8 @@ window.HazzardReview = (() => {
     const counts=review||isDue(previous,day(now));
     const r={...scheduled(previous||blank()),unsure,at:Math.max(now,(previous?.at||0)+1)};
     if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
-    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
+    // With an exam date set, a longer interval stops just before the exam.
+    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
     return r;
   }
   function set(id,value){const v=read();id=HazzardMCQ.currentId(id);v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};return write(v);}

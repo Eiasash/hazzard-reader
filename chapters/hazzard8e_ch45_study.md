@@ -128,6 +128,18 @@ High-risk features include persistently abnormal vital signs, GI bleed or acute 
 
 - Vestibular rehabilitation: improvement usually seen after **6 to 8 weeks** (<a href="?chapter=45#p676">p676</a>)
 
+- Orthostatic hypotension: a **20 mm Hg** or greater decline in systolic BP and/or **10 mm Hg** or greater decline in diastolic BP on standing, usually measured immediately and at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>)
+
+- Postprandial hypotension: a **20 mm Hg** or greater decline in systolic BP within **2 hours** of the start of a meal (<a href="?chapter=45#p668">p668</a>)
+
+- OH: sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>)
+
+- Episodic dizziness less than **1 minute** suggests BPPV, **20 to 120 minutes** TIA or migraine, more than **120 minutes to 2 days** Meniere disease or recurrent vestibulopathy (<a href="?chapter=45#p670">p670</a>)
+
+- Dix-Hallpike in BPPV: latency of **1 to 5 seconds**, vertigo and nystagmus lasting **10–20 seconds**, fatigable on repetition (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>)
+
+- High-risk syncope: gastrointestinal bleed or acute change in hematocrit to less than **30** (<a href="?chapter=45#p673">p673</a>)
+
 ## Israeli context
 
 **קימה מהמיטה ומניעת נפילות.** משרד הבריאות ממליץ לעבור תחילה לישיבה על שפת המיטה ורק אחר כך לעמוד. אם מופיעה סחרחורת, ממתינים עד שתחלוף לפני שמתחילים ללכת. מומלץ להימנע ממקלחת חמה מאוד ולהתאים את השתייה להנחיות הרפואיות האישיות. [משרד הבריאות, ״לחץ דם נמוך בשינוי תנוחה כגורם לנפילות״, 9.1.2024, סעיפי קימה איטית, סחרחורת, שתייה ואמבטיה ומקלחת](https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/postural-hypotension/).

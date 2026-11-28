@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v348",
+      "date": "2026-11-28",
+      "changes": [
+        "Optional exam date in Settings, timed papers in Mock builder, a weak-topic drill, a one-tap error log, a question timer, a last-week cram page and saved-question practice from Notebook; Key numbers now open each study page, and missing exam passages and 14 practice explanations were filled in."
+      ]
+    },
+    {
       "version": "v347",
       "date": "2026-11-28",
       "changes": [

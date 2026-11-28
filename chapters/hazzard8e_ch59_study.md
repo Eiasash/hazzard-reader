@@ -104,6 +104,8 @@ Ask about pauses, fainting, conduction disease and weight loss before titrating.
 
 **AChEIs** (mainstay): **donepezil (Aricept)**, **galantamine (Razadyne)**, **rivastigmine (Exelon)** — the text says start low with dose increases approximately every 2 months (<a href="?chapter=59#p911">p911</a>), while <a href="?chapter=59#book-table-59-7">Table 59-7</a> lists drug-specific steps: donepezil **4–6 wk** before 5→10 mg (the 10→23 mg step after **3 months** on 10 mg) (<a href="?chapter=59#p912">p912</a>), galantamine **≥4 wk** per step (<a href="?chapter=59#p912">p912</a>), rivastigmine **≥2 wk** per oral step or **4–6 wk** for the initial patch step, with a maximum of **13.3 mg/24 h** (<a href="?chapter=59#book-table-59-7">Table 59-7</a>, <a href="?chapter=59#p913">p913</a>); **18–48%** show cognitive improvement, most others have a plateau or slower cognitive decline (<a href="?chapter=59#p911">p911</a>). Cautions: GI upset (take with food); bradycardia/AV block/syncope/weight loss are triggers to deprescribe.
 
+Indications in Table 59-7: donepezil 5–10 mg is listed for mild-to-moderate AD, and donepezil 10 or 23 mg daily for moderate-to-severe AD. The rivastigmine patch (Exelon transdermal patch, up to 13.3 mg/24 h) is listed for mild, moderate, and severe AD, while galantamine and oral rivastigmine are listed for mild-to-moderate AD and memantine for moderate-to-severe AD (<a href="?chapter=59#book-table-59-7">Table 59-7</a>, <a href="?chapter=59#p912">p912</a>–<a href="?chapter=59#p913">913</a>).
+
 Memantine blocks NMDA receptors and is described for moderate-to-severe Alzheimer disease. In a patient unable to tolerate a cholinesterase inhibitor because of gastrointestinal effects or bradycardia, the chapter allows memantine as the initial agent. Headache is listed for memantine. Drug stage, tolerance and symptoms explain the June 2023 and September 2024 answers. In moderate-to-severe Alzheimer disease, the book reports no demonstrated advantage of combined memantine and a cholinesterase inhibitor over either alone for cognition, function or behavior. It calls for more evidence before recommending memantine in earlier disease. The strength of evidence varies with disease severity and combination therapy (<a href="?chapter=59#p911">p911</a>–<a href="?chapter=59#p914">914</a>).
 
 **Memantine (Namenda)** — NMDA-receptor antagonist, approved for **moderate-to-severe AD**; combo with an AChEI has not been shown to be superior to either drug alone (<a href="?chapter=59#p911">p911</a>).
@@ -128,6 +130,8 @@ Amyloid removal and a clinically important change in function are distinct endpo
 
 Progressive dysphagia, poor intake and infection are common in advanced disease. Discuss prognosis and the patient's goals with the caregiver. In Mitchell's advanced dementia article, FAST 7c entails loss of independent ambulation. Hospice guidelines combine advanced functional decline with at least one qualifying complication. In the circumstances specified in its table, substantial weight loss or serum albumin below 2.5 g/dL can document impaired nutrition. These criteria estimate eligibility and cannot predict precisely whether an individual will die within six months. The September 2024 question supplies the advanced stage and asks which complication qualifies. Mitchell describes the prognosis of advanced dementia (<a href="?chapter=59#p916">p916</a>; Mitchell, <a href="?chapter=laws&amp;lawCard=cited-mitchell-advanced-dementia-2015#law-card-cited-mitchell-advanced-dementia-2015">Table 1</a>).
 
+The hospice guideline in Mitchell's Table 1 requires at least FAST 7c plus a qualifying medical complication in the preceding year. The nutritional complication is insufficient food or fluid to sustain life; in tube-fed patients the listed markers are weight loss over **10%** in six months or albumin below **2.5 g/dL**. Other qualifying complications include aspiration pneumonia, upper urinary infection, septicemia, recurrent fever despite antibiotics and multiple stage 3 or 4 pressure ulcers. The article cautions that hospice criteria do not reliably predict six-month survival (Mitchell, <a href="?chapter=laws&amp;lawCard=cited-mitchell-advanced-dementia-2015#law-card-cited-mitchell-advanced-dementia-2015">Table 1</a>).
+
 When pneumonia occurs, consider relief of suffering and possible prolongation of life separately. Antibiotic treatment was associated with longer survival in an observational study, while greater comfort did not follow. Eating problems and infections are the common complications in advanced dementia. Tube feeding has not been shown to extend survival, improve comfort or reduce aspiration in advanced AD. Hand feeding as tolerated and a simplified regimen can align care with comfort (<a href="?chapter=59#p916">p916</a>; Mitchell, clinical complications).
 
 **Feeding tubes are not recommended** in advanced AD — they do not prolong survival or improve comfort, and have not been shown to reduce pressure sores, infection, or aspiration risk (<a href="?chapter=59#p916">p916</a>).
@@ -137,6 +141,22 @@ When pneumonia occurs, consider relief of suffering and possible prolongation of
 - Median survival from diagnosis to death: **7–10 years** (<a href="?chapter=59#p901">p901</a>).
 
 - Cerebral amyloid angiopathy co-occurs in **80–90%** of AD patients (sporadic CAA) — can cause lobar hemorrhage/microbleeds (<a href="?chapter=59#p898">p898</a>).
+
+- Age is the strongest risk factor: AD prevalence about **3%** at 65–74, **17%** at 75–84 and **32%** at 85 and older (<a href="?chapter=59#p894">p894</a>).
+
+- APOE ε4: one copy increases AD risk **fourfold**, two copies **12-fold** (<a href="?chapter=59#p895">p895</a>).
+
+- PSEN1 accounts for **78%** of familial AD mutations (<a href="?chapter=59#p897">p897</a>).
+
+- MCI: approximately **12% to 15%** progress each year to AD or other dementia (<a href="?chapter=59#p907">p907</a>).
+
+- AChEIs: **18% to 48%** may improve in cognition; the majority instead plateau or decline more slowly (<a href="?chapter=59#p911">p911</a>).
+
+- SPRINT-MIND: systolic goal **120 mm Hg** versus **140 mm Hg** gave a **19%** reduction in incident MCI (<a href="?chapter=59#p915">p915</a>).
+
+- Mitchell hospice markers (tube-fed): weight loss over **10%** in six months or albumin below **2.5 g/dL**, at FAST 7c or beyond (Mitchell, <a href="?chapter=laws&amp;lawCard=cited-mitchell-advanced-dementia-2015#law-card-cited-mitchell-advanced-dementia-2015">Table 1</a>).
+
+- Lecanemab: **27%** less CDR-SB worsening than placebo at 18 months (van Dyck et al., <a href="https://doi.org/10.1056/NEJMoa2212948">Table 2</a>).
 
 ## Israeli context
 

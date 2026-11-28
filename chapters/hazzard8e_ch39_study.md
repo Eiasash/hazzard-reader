@@ -20,6 +20,9 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 
 **Sodium & volume assessment**
 - Hyponatremia symptoms depend on severity and speed of onset; chronic cases can appear less symptomatic. Evaluate osmolality, baseline cognition and volume status (p586–587).
+- Renal diluting capacity is best assessed by urine osmolality or specific gravity; the vast majority of hyponatremia cases have an inappropriately high urine osmolality, that is, an inability to excrete a free water load (p587).
+- Hypovolemia is suggested by low blood pressure, orthostatic hypotension, weight loss, and a low urine sodium (**< 20–40 mEq/L**); hypervolemic hyponatremia by hypertension and/or peripheral or pulmonary edema (p587).
+- Individuals who are already excreting a dilute urine may be able to correct themselves without specific intervention (p587).
 - Severe symptomatic hyponatremia is an emergency: generally aim for no more than **8 mEq/L** increase in the first **24 hours**, with frequent sodium checks (p587).
 - Treatment depends on physiology: hypertonic saline with or without a loop diuretic for SIADH with concentrated urine; **0.9% saline** for hypovolemia; water restriction plus loop diuretic for hypervolemia (p587).
 

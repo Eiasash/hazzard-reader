@@ -196,6 +196,20 @@ AV fistula matures over **~3 months** before it's usable (<a href="?chapter=83#p
 
 - Historic untreated CKD decline rate **~7–10 mL/min/year** (<a href="?chapter=83#p1290">p1290</a>).
 
+- AKI by urine output: nonoliguric **> 400 mL/day**, oliguric **100–400 mL/day**, anuric **< 100 mL/day**; nonoliguric AKI has better outcomes (<a href="?chapter=83#p1280">p1280</a>).
+
+- Nephrotic syndrome: proteinuria **> 3 g/day**, hypoalbuminemia, edema and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>).
+
+- Renal biopsies in older adults with isolated NS: MCD approximately **15%**, MN approximately **30% to 40%** (<a href="?chapter=83#p1285">p1285</a>).
+
+- PTH can rise at a GFR of **40 mL/min**, one of the earliest detectable abnormalities in kidney failure (<a href="?chapter=83#p1295">p1295</a>).
+
+- Itching reported in up to **40%** of patients with kidney failure (<a href="?chapter=83#p1296">p1296</a>).
+
+- **87%** of nursing home residents died or had decreased functional status within the first year of dialysis (<a href="?chapter=83#p1296">p1296</a>).
+
+- 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>).
+
 ## Israeli context
 
 בקבלת מטופל למכון דיאליזה בקהילה בוחנים גם את הניידות, הסיכון לנפילות, הכאב והתמיכה המשפחתית. כלי הבקרה של משרד הבריאות בודק אם המטופל ומשפחתו קיבלו הסבר על החלופות, לרבות טיפול פליאטיבי, ואם בוצעה הערכה תזונתית מלאה תוך 45 יום מהקבלה. [משרד הבריאות, כלי בקרה לדיאליזה בקהילה, עדכון 02.06.2026, עמ׳ 16, סעיפים 5.3–5.7](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=16)

@@ -150,6 +150,22 @@ Postacute/nursing home: **16%** meet full CAM criteria on admission, another **5
 
 - ICU incidence **16–82%**; delirium occurs in up to **48%** in nursing home/postacute settings and up to **83%** at end of life (<a href="?chapter=58#p880">p880</a>).
 
+- Delirium changes occur over **hours to days**; dementia insidiously over **weeks to months** (<a href="?chapter=58#p883">p883</a>, <a href="?chapter=58#book-table-58-4">Table 58-4</a>).
+
+- 4AT: scores **0 to 12**, a score **≥ 4** suggests possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
+
+- Dementia: **two- to fivefold** increased risk; up to **two thirds** of delirious patients have underlying dementia (<a href="?chapter=58#p881">p881</a>).
+
+- Restraints, malnutrition, more than **3** medications added in the previous day, bladder catheter, any iatrogenic event: each a **two- to fourfold** increased risk (<a href="?chapter=58#p882">p882</a>).
+
+- Medications contribute in **30%** or more of delirium cases (<a href="?chapter=58#p882">p882</a>).
+
+- LP, brain imaging or EEG probably indicated in fewer than **5% to 10%** of cases; LP for the febrile patient with suspected meningitis or encephalitis (<a href="?chapter=58#p885">p885</a>).
+
+- Haloperidol: start **0.25 mg**, repeat every **30 minutes** after rechecking vital signs; total loading dose no more than **2.5 mg** in most antipsychotic-naive older patients (<a href="?chapter=58#p889">p889</a>).
+
+- End of life, severe agitated delirium: lorazepam starting dose **0.5–1.0 mg** PO, IV or SQ (<a href="?chapter=58#p890">p890</a>).
+
 ## Israeli context
 
 <p dir="rtl"><strong>מה השתנה מאז אתמול?</strong> כדאי לבקש מהמשפחה דוגמאות לשינוי בקשב ובערנות, ולברר עם צוות הלילה אם הופיעו אי־שקט או ישנוניות. משרד הבריאות מתאר הערכה ליד המיטה בשיטת CAM ובירור של חמצון, כאב, עצירות ואצירת שתן לצד מדדים חיוניים. אחרי ניתוח גם בוקר צלול יכול לבוא לאחר לילה של בלבול. אם הבלבול נמשך אחרי השחרור, נדרש מעקב רפואי בקהילה. משרד הבריאות, ״דליריום ובלבול חריף בגיל השלישי״, 9.10.2024, סעיפים ״איך מאבחנים דליריום״, ״בדיקות שצריך לערוך לאחר אבחון דליריום״ ו״הטיפול בדליריום״.</p>

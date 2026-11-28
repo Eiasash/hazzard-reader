@@ -108,6 +108,18 @@ Hazzard reports no significant reduction in **fractures (n = 5,451)** or **serio
 
 - **37–56%** of falls cause minor injury; **10–15%** cause major injury (<a href="?chapter=43#p633">p633</a>).
 
+- Psychoactive medications lead to a **two to threefold** increased risk of falls and a **twofold** increased risk of hip fracture; use of **≥4** medications also carries strong evidence (<a href="?chapter=43#p634">p634</a>, <a href="?chapter=43#book-table-43-1">Table 43-1</a>, <a href="?chapter=43#p635">p635</a>).
+
+- Timed Up and Go: rise, walk **3 meters**, turn, return and sit; a systematic review of **25** studies found limited predictive value in community-dwelling older adults and no cut-point for impaired performance could be recommended (<a href="?chapter=43#p637">p637</a>).
+
+- Alternate Step Test: a time **>10 sec** to complete **eight** alternating steps onto an **18-cm** step indicates impaired performance (<a href="?chapter=43#book-table-43-2">Table 43-2</a>, <a href="?chapter=43#p637">p637</a>).
+
+- Exercise: **23%** fewer falls across **64** RCTs in community-dwelling older people; greater effects with high balance challenge and **three or more hours per week** of prescribed exercise (<a href="?chapter=43#p638">p638</a>).
+
+- First-eye cataract surgery: **34%** reduction in fall rate (<a href="?chapter=43#p639">p639</a>).
+
+- Intensive home interventions by occupational therapists reduce fall risk by **21%** overall and by **39%** for high-risk groups (<a href="?chapter=43#p640">p640</a>).
+
 ## Israeli context
 
 משרד הבריאות השיק את התוכנית הלאומית למניעת נפילות בשנת 2017. בקהילה האיתור מתחיל בבירור על נפילות קודמות, קושי בהליכה והפרעה בשיווי המשקל. התוכנית כוללת בירור גורמי סיכון אישיים ובהם טיפול תרופתי, ביקורי בית לבדיקת בטיחות ושירותי שיקום לאחר נפילה. [משרד הבריאות, ״התוכנית הלאומית למניעת נפילות״, סעיף ״יישום התכנית למניעת נפילות״, 20.11.2025](https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/national-program/)

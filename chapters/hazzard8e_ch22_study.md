@@ -60,11 +60,15 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 
 **Absorption versus clearance.** Drug absorption is largely preserved with aging. Changes in lean body mass and fat affect distribution, while hepatic metabolism and renal excretion may reduce clearance. December 2021 asked how more body fat affects a lipid-soluble drug. This mechanism does not determine a precise duration of clonazepam action. Assess other medications, organ function, sensitivity and clinical response when choosing a dose. Shorter-acting benzodiazepines and Z-drugs can still carry substantial fall risk (p302–303).
 
+**More body fat, larger distribution.** With advancing age, older people have less lean body mass and greater fat stores, so highly lipid-soluble benzodiazepines have an increased volume of distribution. Together with reduced CYP450 metabolism and declining renal function, these age-related pharmacokinetic changes have substantial impact on the clearance of many medications commonly used in older adults (p302–303).
+
 **Risk depends on the indication.** For nursing-home residents with dementia, reserve antipsychotics for situations in which the benefit clearly outweighs the risk, such as behavior posing a **risk to the resident or others**. Reassess the need and consider dose reduction or discontinuation (p308). Review the reason for prolonged acid suppression, including erosive esophagitis. Beers advises avoiding scheduled proton-pump inhibitors beyond eight weeks unless an ongoing indication warrants maintenance ([AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)).
 
 > Current practice (not the book): Both the 2019 and 2023 Beers criteria make an explicit exception for bipolar disorder. The 2023 AGS Beers Criteria reserve antipsychotics for dementia-related behavior when documented nonpharmacologic measures have failed, the person threatens substantial harm to self or others, or both. [AGS Beers Criteria 2019, Table 2](https://doi.org/10.1111/jgs.15767) · [AGS Beers Criteria 2023, Table 2](https://doi.org/10.1111/jgs.18372).
 
 **Consider the specific adverse effect.** The older exam questions pair fever and neutropenia with clozapine, new joint symptoms and suspected pericardial inflammation with hydralazine, and prolonged PPI use with fractures, enteric infection or interstitial nephritis. Identifying an exposure focuses the examination and laboratory investigation. The description alone does not prove drug causation (Hazzard p928, p1287, p1322–1323, p1624–1625).
+
+**Hydralazine and drug-induced lupus.** Hydralazine and procainamide are the drugs historically associated with drug-induced lupus (DIL) and are well-defined DIL models. Fewer than **20%** of hydralazine-treated patients will develop DIL; the risk is dose-dependent and highest above **200 mg/day** or more than **100 g** cumulative dose. By definition, all patients with DIL are ANA-positive, and more than **90%** with hydralazine-induced lupus have antihistone antibodies (Hazzard p1625).
 
 ## Completing the medication review
 
