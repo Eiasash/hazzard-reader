@@ -119,7 +119,7 @@ window.HazzardStats=(()=>{
     const ranked=rankedWeak(data,m);if(!ranked.length)return '';
     const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3><span class="meta stats-exam-weight">'+r.total+' exam questions</span>'+(r.answered?pill(r,true):'<span class="stats-pill">Not tried yet</span>')+'</a></article>';
     const rest=ranked.slice(5);
-    return '<p class="meta">Ranked by how often the exam asks a topic and how often you miss it.</p><p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join('')+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+' more)</summary>'+rest.map(weakRow).join('')+'</details>':'');
+    return '<p class="meta">Ranked by exam frequency and how often you miss it.</p><p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join('')+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+' more)</summary>'+rest.map(weakRow).join('')+'</details>':'');
   }
   // 20 official subspecialty questions, unanswered or missed, from the three top-ranked topics.
   async function weakDrillURL(){

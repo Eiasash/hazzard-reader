@@ -1390,10 +1390,10 @@ window.HazzardMCQ = (() => {
     function paceChip(q,state){
       if(timedRun())return '';
       const limit=q.t?.endsWith('-Basic')?HazzardPlan.BASIC_PACE:HazzardPlan.SUBSPEC_PACE;
-      if(state.checked){const s=paceDone.get(q.id);return s==null?'':'<span class="mcq-pace'+(s>limit?' is-slow':'')+'" dir="ltr" title="Time you took on this question">⏱ '+HazzardPlan.clock(s)+'</span>';}
+      if(state.checked){const s=paceDone.get(q.id);return s==null?'':'<span class="mcq-pace'+(s>limit?' is-slow':'')+'" dir="ltr">⏱ '+HazzardPlan.clock(s)+'</span>';}
       if(paceStart.id!==q.id)paceStart={id:q.id,at:Date.now()};
       const s=(Date.now()-paceStart.at)/1000;
-      return '<span class="mcq-pace'+(s>limit?' is-slow':'')+'" dir="ltr" data-pace="'+limit+'" title="Time on this question">⏱ '+HazzardPlan.clock(s)+'</span>';
+      return '<span class="mcq-pace'+(s>limit?' is-slow':'')+'" dir="ltr" data-pace="'+limit+'">⏱ '+HazzardPlan.clock(s)+'</span>';
     }
     function errorLogHTML(q,correct,review){
       if(correct&&!review?.unsure)return '';
