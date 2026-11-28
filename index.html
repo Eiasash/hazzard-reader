@@ -1677,7 +1677,8 @@ function syncTabs(){
   const active=activeTab();
   const primary=pane&&panel.dataset.primary==='true';
   // Home is the root tab: no Back arrow there, whichever screen led to it.
-  const canGoBack=primary||currentView!=='desk'||Boolean($('#statsViewport'));
+  const params=new URL(location.href).searchParams,onHome=!pane&&currentView==='desk'&&params.get('home')==='1'&&!params.has('chapter')&&!$('#statsViewport');
+  const canGoBack=!onHome&&(primary||Boolean(history.state?.hazzardPreviousURL)||currentView!=='desk'||Boolean($('#statsViewport')));
   const pageBack=canGoBack&&pane!=='flashcards'&&(!pane||primary)&&findBar.hidden&&examBar.hidden;
   chapterHeader.toggleAttribute('data-page-back',pageBack);
   settingsBack.hidden=!pageBack;settingsBack.textContent='‹';
