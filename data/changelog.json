@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v360",
+      "date": "2026-11-29",
+      "changes": [
+        "Expanded Memory aids to full cram blocks across ten high-yield Study pages (chapters 17, 42, 43, 57, 68, 75, 81, 83, 87, and 104)."
+      ]
+    },
+    {
       "version": "v359",
       "date": "2026-11-29",
       "changes": [
