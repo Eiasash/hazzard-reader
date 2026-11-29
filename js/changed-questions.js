@@ -14,7 +14,7 @@ window.HazzardChanged = (() => {
     const latest = new Map();
     for (const entry of entries) {
       const at = Date.parse(entry.changedAt);
-      if (!Number.isFinite(at)) throw Error('Changed question date unavailable');
+      if (!Number.isFinite(at)) throw Error('Updated question date unavailable');
       if (!latest.has(entry.id) || at > latest.get(entry.id).at) latest.set(entry.id, {...entry, at});
     }
     return [...latest.values()].filter(q => {
@@ -26,11 +26,11 @@ window.HazzardChanged = (() => {
   async function load() {
     if (data) return data;
     return loading ||= Promise.all([fetch('data/redo-history.json'),fetch('data/mcq/content-changes.json')]).then(async ([response,content]) => {
-      if (!content.ok) throw Error('Changed questions unavailable');
-      if (!response.ok) throw Error('Changed questions unavailable');
+      if (!content.ok) throw Error('Updated questions unavailable');
+      if (!response.ok) throw Error('Updated questions unavailable');
       const value = await response.json();
       data = [...(await content.json()), ...value.questions, ...legacy()];
-      if (!data.length) throw Error('Changed questions unavailable');
+      if (!data.length) throw Error('Updated questions unavailable');
       return data;
     }).catch(error => { data = null; loading = null; throw error; });
   }
@@ -47,16 +47,16 @@ window.HazzardChanged = (() => {
         const q=bank.get(entry.id);
         return q?.content_changed && !q.retired && !HazzardMCQ.bad(q.id) && !HazzardMCQ.excluded(q.id) && !HazzardMCQ.standoutHidden(q.id);
       });
-      const label = 'Changed questions: ' + questions.length + ' to redo';
+      const label = 'Updated questions: ' + questions.length + ' to redo';
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
       const details = document.createElement('details'), summary = document.createElement('summary');
-      summary.textContent = 'Show list';summary.setAttribute('aria-label','Show changed questions');
+      summary.textContent = 'Show list';summary.setAttribute('aria-label','Show updated questions');
       details.className = 'changed-questions'; details.open = host.querySelector('details')?.open || false;
       details.append(summary);
-      function labelList(){summary.textContent=details.open?'Hide list':'Show list';summary.setAttribute('aria-label',details.open?'Hide changed questions':'Show changed questions');}
+      function labelList(){summary.textContent=details.open?'Hide list':'Show list';summary.setAttribute('aria-label',details.open?'Hide updated questions':'Show updated questions');}
       labelList();details.addEventListener('toggle',labelList);
       const note = document.createElement('p');
-      note.textContent = 'You answered these before they changed. Answer again to clear them.';
+      note.textContent = 'You answered these before they were updated. Answer again to clear them.';
       details.append(note);
       const list = document.createElement('ul'); list.className = 'rows';
       let loadingStems=false;
@@ -92,7 +92,7 @@ window.HazzardChanged = (() => {
       const row = document.createElement('a');
       row.className = 'sim-entry changed-run';
       const title = document.createElement('strong'), count = document.createElement('small');
-      title.textContent = 'Redo changed questions';
+      title.textContent = 'Redo updated questions';
       if (questions.length) {
         row.href = '?chapter=bank&redo=1&q=' + encodeURIComponent(questions[0].id);
         count.textContent = questions.length + ' to redo';
@@ -100,8 +100,8 @@ window.HazzardChanged = (() => {
       row.append(title, count); host.replaceChildren(row);
       if (questions.length) host.append(details);
     } catch {
-      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Changed questions could not be read.';
-      host.textContent = 'Changed questions could not be read. ';
+      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Updated questions could not be read.';
+      host.textContent = 'Updated questions could not be read. ';
       const retry = document.createElement('button'); retry.textContent = 'Try again'; retry.onclick = refresh; host.append(retry);
     }
   }
@@ -117,16 +117,37 @@ window.HazzardChanged = (() => {
     const target = document.querySelector(selector);
     if (target) new MutationObserver(() => { if (!target.hidden) refresh(); }).observe(target, {attributes:true,attributeFilter:['hidden']});
   }
-  // Keep the existing due updater; format its number as a Practice row.
+  // Keep the existing due updater; format its number as a Practice row and honor today's completed batch.
   const reviewLink=pane?.querySelector('[data-review-link]');
+  let syncingPracticeDue=false;
+  async function syncPracticeDue(){
+    if(syncingPracticeDue||!window.HazzardReview?.batchStatus||!window.HazzardStudyHome?.catalog)return;
+    syncingPracticeDue=true;
+    try{
+      const status=HazzardReview.batchStatus(await HazzardStudyHome.catalog());
+      if(!status.doneToday)return;
+      const countEl=reviewLink?.querySelector('[data-practice-due]');
+      if(countEl&&countEl.textContent===status.cap+' today ('+status.totalDue+' due)'){
+        countEl.textContent=status.completedToday?(status.totalDue>0?'Done for today · '+status.totalDue+' due':'Done for today'):status.remainingToday+' left today ('+status.totalDue+' due)';
+        reviewLink.classList.toggle('nothing-due',status.completedToday&&status.totalDue===0);
+      }
+      const tab=document.querySelector('#appTabs [data-tab="practice"]'),badge=tab?.querySelector('.review-due-count');
+      if(badge&&badge.textContent===String(status.cap)&&status.remainingToday!==status.cap){
+        badge.hidden=!status.remainingToday;
+        badge.textContent=status.remainingToday?String(status.remainingToday):'';
+        tab.setAttribute('aria-label',status.remainingToday?'Practice — '+status.remainingToday+(status.remainingToday===1?' question':' questions')+' left in today’s review ('+status.totalDue+' total due)':'Practice — today’s review done'+(status.totalDue?' ('+status.totalDue+' due later)':''));
+      }
+    }catch{}finally{syncingPracticeDue=false;}
+  }
   function reviewRow(){
+    syncPracticeDue();
     if(!reviewLink||reviewLink.querySelector('strong'))return;
     const match=/Review \((.*)\)/.exec(reviewLink.textContent);if(!match)return;
     const title=document.createElement('strong'),detail=document.createElement('small');
     title.textContent='Review';detail.textContent=match[1]+' \u00b7 spaced repetition';
     reviewLink.replaceChildren(title,detail);
   }
-  if(reviewLink){new MutationObserver(reviewRow).observe(reviewLink,{childList:true});reviewRow();}
+  if(reviewLink){new MutationObserver(reviewRow).observe(reviewLink,{childList:true,subtree:true,characterData:true});reviewRow();}
   addEventListener('pageshow', refresh);
   addEventListener('hazzard-reader-ready', refresh);
   addEventListener('storage', event => { if (event.key === HazzardMCQ.KEY || event.key === null) refresh(); });

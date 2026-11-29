@@ -344,7 +344,7 @@ statement: making medical treatment decisions for unbefriended older adults. J A
 
 healthcare resources in the COVID-19 era and beyond: ethical considerations regarding older adults. J Am Geriatr Soc. 2020;68(6):1143–1149. Fox E, Berkowitz KA, Chanko BL, Powell T. Ethics Consulta-
 
-tion: Responding to Ethics Questions in Health Care. Second edition. Available at [http://vaww.ethics.va.gov/docs/integratedethics/ec_primer.pdf](<https://etica.uazuay.edu.ec/sites/etica.uazuay.edu.ec/files/public/ECprimer.pdf> "Public copy of the VA Ethics Consultation primer."). Accessed February 22, 2021. Gruenewald DA. Voluntary stopping eating and drinking: a
+tion: Responding to Ethics Questions in Health Care. Second edition. Available at http&#58;//vaww.ethics.va.gov/docs/integratedethics/ec_primer.pdf. Accessed February 22, 2021. Gruenewald DA. Voluntary stopping eating and drinking: a
 
 practical approach for long-term care facilities. J Palliat Med. 2018;21(9):1214–1220. Metzer E. Ethics and intimate sexual activity in long-term
 
@@ -364,7 +364,7 @@ a safe discharge: more than a capacity evaluation. J Am Geriatr Soc. 2020;68(4):
 
 physician-assisted suicide in patients with multiple geriatric syndromes. JAMA Intern Med. 2021;181(2):245–250. VHA National Center for Ethics in Health Care. Ethics
 
-guidance for pandemics 2020. Available at [http://vaww.ethics.va.gov/ETHICS/activities/pandemic/Ethics_Guidance_for_Pandemics_2020.pdf](<https://www.publichealth.va.gov/docs/n-coronavirus/COVID-19_Response_Plan_07Aug2020_signed_final.pdf#page=31> "The standalone 2020 ethics document requires VA access. The public VHA COVID-19 Response Plan cites the ethical guidance on PDF page 31."). Accessed February 22, 2021. Wax JW, An AW, Kosier N, Quill TE. Voluntary stopping
+guidance for pandemics 2020. Available at http&#58;//vaww.ethics.va.gov/ETHICS/activities/pandemic/Ethics_Guidance_for_Pandemics_2020.pdf. Accessed February 22, 2021. Wax JW, An AW, Kosier N, Quill TE. Voluntary stopping
 
 eating and drinking. J Am Geriatr Soc. 2018;66(3): 441–445. Wright JL, Jaggard PM, Holahan T. Stopping eating
 

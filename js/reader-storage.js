@@ -104,7 +104,7 @@ window.HazzardStorage = (() => {
   else if(key===HazzardSimulation.KEY)valid=HazzardSimulation.valid(value);
   else if(key===HazzardMCQ.VIEW_KEY)valid=HazzardMCQ.validView(value);
   else if(key==='hazzard-timer-v2'||key==='hazzard-timer-v1')valid=isRecord(value);
-  else if(key==='hazzard-chapters-sort-v1')valid=['number','title','yield','recent'].includes(value);
+  else if(key==='hazzard-chapters-sort-v1')valid=['number','title','yield','recent','weak'].includes(value);
   else if(key==='stage-a-display-v4')valid=isRecord(value)&&Object.hasOwn(sizes,value.size)&&colours.includes(value.colour)&&['light','dark'].includes(value.theme)&&(value.showPrintedMarks===undefined||typeof value.showPrintedMarks==='boolean')&&(value.showExamLinks===undefined||typeof value.showExamLinks==='boolean');
   if(!valid)throw new Error('This backup contains unreadable notebook data. Nothing was restored.');
 }
@@ -119,7 +119,7 @@ window.HazzardStorage = (() => {
     }catch{return false;}
   }
   // Unreadable stores stay byte-for-byte intact until an explicit recovery.
-  const sharedRecoveryStore=key=>key===DRILL_KEY||key===MOCK_KEY||key===MISSED_KEY||key===REMOVALS_KEY||key===HazzardFlashcards.KEY;
+  const sharedRecoveryStore=key=>key===DRILL_KEY||key===MOCK_KEY||key===MISSED_KEY||key===REMOVALS_KEY||key===HazzardFlashcards.KEY||key===HazzardPlan.KEY;
   const readerStore=key=>key===PLACE_KEY||key===BOOKMARK_KEY||key===READING_KEY||sharedRecoveryStore(key)||key===HazzardAnswerHighlights.KEY||highlightKey(key);
   const protectedStores=new Map([
     [HazzardFlashcards.KEY,{label:'Flashcard progress',fresh:'flashcard progress',empty:HazzardFlashcards.empty}],
@@ -442,5 +442,5 @@ window.HazzardStorage = (() => {
     }
     snapshot();
   });
-  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
+  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
 })();

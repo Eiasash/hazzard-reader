@@ -1,7 +1,12 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v350', RELEASED = '28.11.2026';
+  const VERSION = 'v351', RELEASED = '29.11.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
+  function isSlowNet() {
+    const conn = navigator.connection;
+    return !!(conn?.saveData || ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
+      (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140)));
+  }
   function start() {
     const updateButton = document.createElement('button');
     updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
@@ -12,12 +17,14 @@
     let starting = null, preparing = false, prepareError = '';
     const waiting = () => registration?.waiting || newerController;
     function render() {
+      const slowNet = isSlowNet();
       let state, text;
       if (applying) { state = 'waiting'; text = 'Saving before update…'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : 'Update ready - tap to reload'; }
       else if (prepareError) { state='incomplete';text='Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = !progress ? 'Preparing offline copy' : 'Downloading for offline use · ' + progress + '%'; }
+      else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       const downloading = !waiting() && progress !== null && navigator.onLine;
       const progressText = progress ? 'Downloading for offline use · ' + progress + '%' : 'Preparing offline copy';
@@ -33,11 +40,9 @@
       detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time;
       const download=document.getElementById('downloadOffline');
       if(download){
-        const conn=navigator.connection;
-        const slowNet=!!(conn?.saveData||['slow-2g','2g','3g'].includes(conn?.effectiveType));
         const why=complete?'The offline copy is already saved.':!sw?'This browser does not support offline storage.':
           !navigator.onLine?'Reconnect to download the offline copy.':waiting()?'Use the update control to activate the saved copy.':
-          (slowNet&&!preparing&&!starting)?'':'The live reader downloads its offline copy automatically.';
+          (preparing||starting||registration?.installing)?'The live reader downloads its offline copy automatically.':'';
         const retry = !!prepareError && navigator.onLine && !starting;
         download.textContent = retry ? 'Retry offline download' : 'Download for offline';
         setButtonUnavailable(download,retry ? '' : why);
@@ -69,20 +74,27 @@
     }
     function registerReader(manual=false){
       if(starting||!sw)return starting;
+      if(!navigator.onLine){requestStatus();return Promise.resolve();}
       prepareError='';
       starting=(async()=>{
         const prior=await sw.getRegistration();
-        const conn=navigator.connection;
-        const slowNet=!manual&&!!(conn?.saveData||['slow-2g','2g','3g'].includes(conn?.effectiveType));
-        if(!sw.controller&&!prior?.active&&!slowNet){
+        const slowNet=!manual&&isSlowNet();
+        const reg=await sw.register('sw.js');
+        if(reg!==registration){
+          registration=reg;
+          reg.addEventListener('updatefound',()=>watch(reg.installing));
+        }
+        watch(reg.installing);
+        requestStatus();
+        const shellCache=await window.caches?.open('hazzard-shell-'+VERSION+'-sources').catch(()=>null);
+        const readyReceipt=await shellCache?.match('./.offline-ready').then(r=>r?.ok?r.json():null).catch(()=>null);
+        const alreadyReady=!!(readyReceipt?.complete&&readyReceipt.version===VERSION);
+        if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           preparing=true;progress=0;render();
           await prepareCold();
+          await sw.ready.catch(()=>{});
+          requestStatus();
         }
-        if(slowNet&&!prior?.active){render();return;}
-        const reg=await sw.register('sw.js');
-        registration=reg;
-        reg.addEventListener('updatefound',()=>watch(reg.installing));
-        watch(reg.installing);requestStatus();
       })().catch(error=>{prepareError=error.message||'Offline download interrupted';progress=null;complete=false;})
         .finally(()=>{preparing=false;starting=null;render();});
       return starting;
@@ -154,6 +166,7 @@
       });
       sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
       document.getElementById('downloadOffline')?.addEventListener('click',()=>registerReader(true));
+      navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });
       registerReader();
       sw.ready.then(requestStatus).catch(() => {});
     }

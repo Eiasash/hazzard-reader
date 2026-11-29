@@ -124,7 +124,7 @@ The Women’s Preventative Screening Initiative (WPSI) recommends annual screeni
 
 Over one-third of community-dwelling persons older than 65 fall every year. Falls are independently associated with functional and mobility decline.
 
-Three screening questions, administered at the initial visit and annually, can identify older persons at subsequent risk for injurious falls: “Have you fallen and hurt yourself in the past year?”, “Have you fallen two or more times in the past year?” (the best predictor of falls-related injury), and “Do you fear falling because of balance or gait?” The Centers for Disease Control and Prevention’s 12-item Stay Independent Questionnaire (http://proptrehab.com/wp-content/uploads/2018/09/ document9.pdf) is also a useful screening tool.
+Three screening questions, administered at the initial visit and annually, can identify older persons at subsequent risk for injurious falls: “Have you fallen and hurt yourself in the past year?”, “Have you fallen two or more times in the past year?” (the best predictor of falls-related injury), and “Do you fear falling because of balance or gait?” The Centers for Disease Control and Prevention’s 12-item Stay Independent Questionnaire (http&#58;//proptrehab.com/wp-content/uploads/2018/09/ document9.pdf) is also a useful screening tool.
 
 For those who fail the screen, a multifactorial falls assessment is indicated including testing balance, gait, and lower extremity strength; vision evaluation; medication review; measurement of orthostatic blood
 

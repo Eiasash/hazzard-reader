@@ -19896,7 +19896,7 @@
       "copy|Incidence across all ages is 4.5–19 per 100,000 person-years, rising to 27.2–107.2 per 100,000 person-years after age 60.": [
         "u293"
       ],
-      "copy|Prevalence is 100–200 per 100,000 overall and more than 1 in 100 after age 60 (an estimated 1% to 2%, p935).": [
+      "copy|Prevalence is 100–200 per 100,000 overall (p936) and more than 1 in 100 after age 60 (an estimated 1% to 2%, pp935–936).": [
         "u294"
       ],
       "copy|PD is about 1.5 times as common in men (p936).": [
@@ -21892,7 +21892,7 @@
     ]
   },
   "99s": {
-    "maxId": 423,
+    "maxId": 437,
     "entries": {
       "chapter-99-study-diabetes-mellitus|Chapter 99 Study: Diabetes Mellitus": [
         "u1"
@@ -23159,6 +23159,51 @@
       ],
       "copy|The 2026 diabetes questions below are English translations of the Hebrew exam.": [
         "u114"
+      ],
+      "copy|GLP-1 agonists (e.g., liraglutide, semaglutide [also oral], dulaglutide) — injectable (semaglutide also oral), dose lines range from twice daily to once weekly; source table does not pair each dose line to its named agent (Table 99-11, p1577). Cautions: nausea/vomiting, possible pancreatitis, avoid exenatide/lixisenatide if eGFR <30.": [
+        "u47"
+      ],
+      "copy|Current practice (not the book): classic symptoms or hyperglycemic crisis with random plasma glucose ≥200 mg/dL also establish diabetes (ADA 2026, Table 2.1).": [
+        "u228"
+      ],
+      "copy|Current ADA guidance calls for cognitive screening at the initial visit and annually in adults aged 65 and older with diabetes.": [
+        "u422"
+      ],
+      "copy|New difficulties with dosing, meals or hypoglycemia recognition also warrant assessment.": [
+        "u423"
+      ],
+      "copy|ADA 2026, recommendation 13.3.": [
+        "u427"
+      ],
+      "copy|Current practice (not the book): Distinguish reduced glucose-lowering efficacy at low eGFR from cardiorenal protection.": [
+        "u428"
+      ],
+      "copy|In T2D with CKD, an SGLT2 inhibitor with demonstrated benefit can be initiated at eGFR ≥20 mL/min/1.73 m² and continued below that threshold if tolerated until kidney replacement therapy.": [
+        "u429"
+      ],
+      "copy|ADA CKD standards, 2026.": [
+        "u430"
+      ],
+      "key-numbers|Key numbers": [
+        "u431"
+      ],
+      "copy|Diabetes diagnostic thresholds (confirm on a separate day): A1C ≥6.5%, fasting plasma glucose ≥126 mg/dL (≥8-hour fast), or 2-hour OGTT ≥200 mg/dL; prediabetes is A1C 5.7%–6.4%, FPG 100–125 mg/dL, or 2-hour OGTT 140–199 mg/dL (p1560).": [
+        "u432"
+      ],
+      "copy|Among US adults aged ≥65, total diabetes prevalence is about 27% (about 20% undiagnosed) and prediabetes is nearly 50%; diabetic kidney disease (eGFR <60 mL/min/1.73 m² and/or albuminuria >30 mg/g) affects about 50% (p1562).": [
+        "u433"
+      ],
+      "copy|In the Diabetes Prevention Program, lifestyle intervention reduced progression to diabetes by >70% over 3 years in adults older than 60, achieving 5% to 7% weight loss (pp1565–1566).": [
+        "u434"
+      ],
+      "copy|Endocrine Society A1C targets without vs with hypoglycemia-risk drugs (insulin, sulfonylurea, glinide): good health <7.5% vs ≥7.0% and <7.5%; intermediate health <8% vs ≥7.5% and <8.0%; poor health <8.5% vs ≥8.0% and <8.5% (p1571).": [
+        "u435"
+      ],
+      "copy|Exercise recommendation: at least 150 min/week of moderate aerobic activity over at least 3 days/week with no more than 2 consecutive days without exercise, plus resistance training at least twice weekly (p1574).": [
+        "u436"
+      ],
+      "copy|Metformin is first-line oral therapy for type 2 diabetes and is contraindicated when eGFR is <30 mL/min/1.73 m² (p1576).": [
+        "u437"
       ]
     },
     "sequenceOffsets": [
@@ -23177,6 +23222,10 @@
       [
         428,
         -1
+      ],
+      [
+        431,
+        0
       ]
     ]
   },
@@ -29755,7 +29804,7 @@
     ]
   },
   "63s": {
-    "maxId": 138,
+    "maxId": 149,
     "entries": {
       "chapter-63-study-other-neurodegenerative-disorders|Chapter 63 Study: Other Neurodegenerative Disorders": [
         "u1"
@@ -30172,6 +30221,39 @@
       ],
       "copy|FDA tofersen label, 2023.": [
         "u138"
+      ],
+      "copy|Table 63-3 supportive features: repeated falls; transient, unexplained loss of consciousness; severe autonomic dysfunction; systematized delusions; depression; hallucinations in nonvisual modalities; relative preservation of medial temporal lobe structures on CT/MRI; generalized low uptake on SPECT/PET with reduced occipital activity; abnormal MIBG scintigraphy; prominent slow wave activity on EEG with temporal lobe transient sharp waves (Table 63-3, p984).": [
+        "u139"
+      ],
+      "copy|bvFTD neuropsychological testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory; consequently, the MMSE score can be quite high even among patients with marked functional disability. BvFTD patients also display problems with set-shifting, concept formation and abstract reasoning (p989).": [
+        "u140"
+      ],
+      "copy|Both SPECT and FDG-PET demonstrate bilateral frontal hypometabolism/hypoperfusion in FTD; PET has FDA approval to differentiate FTD from AD (p989).": [
+        "u141"
+      ],
+      "key-numbers|Key numbers": [
+        "u142"
+      ],
+      "copy|Possible behavioral-variant FTD requires 3 of 6 core clinical features (p982).": [
+        "u143"
+      ],
+      "copy|REM sleep behavior disorder occurs in 85% of DLB cases, compared with 15% of Parkinson disease and 60% of MSA patients (p983).": [
+        "u144"
+      ],
+      "copy|Cognitive fluctuation in DLB can change MMSE scores by up to 50% day-to-day (p983); typical annual MMSE decline is 4 to 5 points in DLB versus 3 points in AD (p984).": [
+        "u145"
+      ],
+      "copy|MSA typically leads to death within 6 to 10 years, with an estimated 10-year survival of 40%; parkinsonism predominates in 80% (MSA-P) and cerebellar features in about 20% (MSA-C) (p985).": [
+        "u146"
+      ],
+      "copy|ALS has only 50% survival at 3 years; about 15% of FTLD patients develop ALS and about 50% of ALS patients develop FTLD-type cognitive and behavioral symptoms (p991).": [
+        "u147"
+      ],
+      "copy|PSP prevalence rises from 1 in 100,000 overall to 7 in 100,000 after age 55; 60% present with falls and 46% develop dysphagia in the first 5 years (p992).": [
+        "u148"
+      ],
+      "copy|Epilepsy affects 10% to 22% of AD patients across studies; mild TBI (concussion) is defined by GCS 13 to 15, loss of consciousness <30 minutes, and posttraumatic amnesia <24 hours (p994).": [
+        "u149"
       ]
     },
     "sequenceOffsets": [
@@ -32977,7 +33059,7 @@
     ]
   },
   "76s": {
-    "maxId": 277,
+    "maxId": 310,
     "entries": {
       "chapter-76-study-heart-failure|Chapter 76 Study: Heart Failure": [
         "u1"
@@ -33816,6 +33898,114 @@
       ],
       "copy|What US heart failure prevalence did Hazzard report, and how many affected adults did the projection anticipate by 2030?": [
         "u75"
+      ],
+      "copy|(4) Altered mitochondrial energy metabolism — normal at rest, often unable to meet increased ATP demand under stress (p1170).": [
+        "u13"
+      ],
+      "copy|Restrictive Doppler filling pattern (A-wave <50% of E-wave amplitude) = a pattern that tends to indicate poor prognosis and almost always occurs in advanced cardiac disease, not attributable to aging alone (pp1169–1170).": [
+        "u14"
+      ],
+      "copy|At least 70–80% of older HFPEF patients have hypertension (p1186).": [
+        "u31"
+      ],
+      "transthyretin-cardiac-amyloidosis|Transthyretin cardiac amyloidosis": [
+        "u274"
+      ],
+      "copy|Tafamidis (ATTR cardiac amyloidosis) — meglumine 80 mg daily or “free salt” 61 mg daily [sic — Vyndamax is tafamidis free acid] (not per-mg substitutable); ATTR-ACT: mortality 29.5% vs 42.9% placebo; cost ~$225,000/year (p1188).": [
+        "u279"
+      ],
+      "copy|SGLT2 inhibitors reduced heart-failure events in preserved or mildly reduced EF trials. Hazzard discusses the evidence available at publication (p1184).": [
+        "u280"
+      ],
+      "copy|The three guideline-recommended HFrEF beta blockers are carvedilol, metoprolol succinate and bisoprolol. Hazzard states that all three have US approval for heart failure. Among 2,128 patients aged ≥70, SENIORS found a benefit from nebivolol on the composite of death or cardiovascular hospitalization (p1179). Current practice (not the book): US prescribing information for bisoprolol alone lists hypertension as its indication. Bisoprolol prescribing information.": [
+        "u301"
+      ],
+      "copy|Current practice (not the book): Hazzard describes HF hospitalizations as offset by acute coronary admissions in the ancillary DIG study.": [
+        "u281"
+      ],
+      "copy|In the original analysis neither the composite primary endpoint nor the HF hospitalization difference over full follow-up was statistically significant.": [
+        "u282"
+      ],
+      "copy|Avoid assuming a survival benefit.": [
+        "u283"
+      ],
+      "copy|Ancillary DIG trial, 2006.": [
+        "u284"
+      ],
+      "copy|Current practice (not the book): Contemporary HF classifications use LVEF ≤40% for HFrEF, 41–49% for HFmrEF and ≥50% for HFpEF.": [
+        "u285"
+      ],
+      "copy|HFimpEF denotes a previous LVEF ≤40% with subsequent improvement to >40%.": [
+        "u286"
+      ],
+      "copy|Above 40%, evidence of increased filling pressures supports the clinical HF diagnosis.": [
+        "u287"
+      ],
+      "copy|AHA/ACC/HFSA heart failure guideline, 2022.": [
+        "u288"
+      ],
+      "copy|Current practice (not the book): In SODIUM-HF, a dietary sodium target below 1,500 mg/day did not significantly reduce death, cardiovascular hospitalization or cardiovascular emergency visits in ambulatory HF.": [
+        "u289"
+      ],
+      "copy|Discuss a feasible diet tailored to congestion, intake and quality of life.": [
+        "u290"
+      ],
+      "copy|SODIUM-HF trial, 2022.": [
+        "u291"
+      ],
+      "copy|Current practice (not the book): Other US-approved disease-modifying options for ATTR cardiomyopathy include acoramidis, a TTR stabilizer, and vutrisiran, a TTR-silencing treatment.": [
+        "u292"
+      ],
+      "copy|Choose therapy with specialist input and attention to indication, route and patient priorities.": [
+        "u293"
+      ],
+      "copy|Amvuttra US prescribing information, 2025.": [
+        "u294"
+      ],
+      "copy|Current practice (not the book): SGLT2 inhibition reduces HF worsening in HFmrEF and HFpEF, chiefly through fewer HF events.": [
+        "u295"
+      ],
+      "copy|Empagliflozin or dapagliflozin is recommended in these groups in the 2023 ESC focused update.": [
+        "u296"
+      ],
+      "copy|ESC heart failure focused update, 2023.": [
+        "u297"
+      ],
+      "copy|Current practice (not the book): In FINEARTS-HF, symptomatic patients with LVEF ≥40% receiving finerenone had fewer total worsening heart-failure events or cardiovascular deaths than those receiving placebo.": [
+        "u298"
+      ],
+      "copy|The composite does not establish a separate mortality benefit.": [
+        "u299"
+      ],
+      "copy|Solomon et al., 2024, trial results.": [
+        "u300"
+      ],
+      "key-numbers|Key numbers": [
+        "u302"
+      ],
+      "copy|Heart failure prevalence doubles each decade after age 40 and exceeds 10% after age 80; 53% of primary HF hospitalizations occur at age ≥75 and 25% in the 2% of the population aged ≥85 (p1166).": [
+        "u303"
+      ],
+      "copy|BNP >500 pg/mL in the appropriate clinical context strongly suggests active HF, whereas <100 pg/mL in a nonobese older adult makes HF much less likely (p1174).": [
+        "u304"
+      ],
+      "copy|HFrEF is generally defined as EF <40% to 50%, with a chapter working cutoff of EF <45% for HFrEF and ≥45% for HFpEF (p1175).": [
+        "u305"
+      ],
+      "copy|Transitioning from an ACE inhibitor to sacubitril/valsartan requires at least a 36-hour washout to reduce angioedema risk (p1180).": [
+        "u306"
+      ],
+      "copy|Spironolactone (12.5 to 50 mg daily) and eplerenone (25 to 50 mg daily) are indicated in HFrEF with EF ≤35% (or ≤40% post-MI) and contraindicated at serum creatinine ≥2.5 mg/dL or preexisting hyperkalemia (p1181).": [
+        "u307"
+      ],
+      "copy|Low-dose digoxin targeting serum concentrations of 0.5 to 0.9 ng/mL reduced HF hospitalizations in HFrEF without reducing overall mortality (34.8% vs 35.1%) (p1182).": [
+        "u308"
+      ],
+      "copy|CRT is indicated in NYHA class II to IV HFrEF with LVEF ≤35% and QRS duration ≥150 ms (p1184).": [
+        "u309"
+      ],
+      "copy|Five-year HF survival in older adults is <50%, and fewer than 25% of patients aged ≥80 hospitalized with HF survive more than 5 years (p1190).": [
+        "u310"
       ]
     },
     "sequenceOffsets": [
@@ -33842,6 +34032,10 @@
       [
         285,
         -4
+      ],
+      [
+        302,
+        0
       ]
     ]
   },
@@ -45066,9 +45260,430 @@
       ],
       "copy|CHAPTER 7 / HAZZARD": [
         "u19"
+      ],
+      "what-the-exams-asked|What the exams asked": [
+        "u26"
+      ],
+      "copy|When a capable patient requests a new discussion, whose decision governs now? June 2023 Q22. How should the team respond to refusal of chemotherapy, food or regular medication? June 2026 Q95.": [
+        "u27"
+      ],
+      "copy|Does an advance directive authorize removing a feeding tube after an acute subdural bleed? May 2024 Q86. When is hydration still required in an incapacitated patient in the final stage? June 2026 Q93.": [
+        "u28"
+      ],
+      "copy|How does the team obtain consent for urgent drainage or amputation when the patient named an enduring medical proxy? May 2024 Q15 and September 2024 Q38. Neither May 2024 Q15 nor Q86 identifies a specific law.": [
+        "u29"
+      ],
+      "copy|What makes someone an ״אדם קרוב״, and who may provide information before a patient signs advance directives? June 2025 Q37 and June 2025 Q52. Both questions concern Israeli law (חוק).": [
+        "u30"
+      ],
+      "copy|Who can decide that the presumption of capacity no longer applies? 2020 Q21 and December 2021 Q33. When does delirium justify activating an enduring power of attorney, and which document applies to a patient needing a tracheostomy after sepsis? 2020 Q66, December 2021 Q22 and June 2022 Q5.": [
+        "u31"
+      ],
+      "copy|Who may witness or explain a document, and which professional may execute a medical-only enduring power of attorney? 2020 Q61 and December 2021 Q8. What weight does an expired proxy appointment carry? December 2021 Q95. May a capable patient decline the next dialysis session? 2020 Q64.": [
+        "u32"
+      ],
+      "israeli-context|Israeli context — מי מוסמך להחליט היום?": [
+        "u33"
+      ],
+      "section|ייפוי כוח מתמשך והסכמה לטיפול דחוף בישראל": [
+        "u34"
+      ],
+      "what-matters-to-this-patient|What matters to this patient?": [
+        "u35"
+      ],
+      "which-diagnostic-test-would-change-the-decision|Which diagnostic test would change the decision?": [
+        "u36"
+      ],
+      "shared-decisions-and-planning-for-loss-of-capacity|Shared decisions and planning for loss of capacity": [
+        "u37"
+      ],
+      "copy|These questions test Israeli consent and end-of-life law.": [
+        "u38"
+      ],
+      "copy|The newer links lead to the corresponding legal teaching in Read.": [
+        "u39"
+      ],
+      "copy|The 2020–2022 papers have chapter-level links.": [
+        "u40"
+      ],
+      "copy|מתחילים במטופל ובהחלטה המסוימת.": [
+        "u41"
+      ],
+      "copy|מסבירים מה מוצע ומה יקרה אם יבחר בחלופה, ומאפשרים לו להראות מה הבין.": [
+        "u42"
+      ],
+      "copy|מסדרים מכשיר שמיעה או מסבירים בכתב, מתייחסים לקשב המשתנה בדליריום וחוזרים לשיחה לאחר שיפור.": [
+        "u43"
+      ],
+      "copy|בשאלות על השתלת קוצב בחולה הנוטה למות (שאלה 21, 2020 ושאלה 33, דצמבר 2021), לפי חוק החולה הנוטה למות, הרופא האחראי הוא שמכריע בהוצאה מחזקת הכשרות לאחר התייעצות, הנמקה ותיעוד.": [
+        "u44"
+      ],
+      "copy|סעיפים 3, 6–7, 12.": [
+        "u45"
+      ],
+      "copy|רצון עכשווי מול טופס ישן.": [
+        "u46"
+      ],
+      "copy|המטופלת עם היפרקלמיה והידרונפרוזיס מבינה את מצבה ומבקשת לדבר.": [
+        "u47"
+      ],
+      "copy|פותחים בשיחה על הטיפולים האפשריים, הדחיפות והתוצאה הצפויה לכל בחירה.": [
+        "u48"
+      ],
+      "copy|אין להשתמש במסמך מהעבר כדי למנוע ממנה את האפשרות לבחור עכשיו.": [
+        "u49"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 5(א), 15, 31.": [
+        "u50"
+      ],
+      "copy|הנחיה מקדימה אחרי דימום חריף.": [
+        "u51"
+      ],
+      "copy|חולה נוטה למות לצורך חוק זה הוא אדם עם בעיה רפואית חשוכת מרפא שתוחלת חייו גם בטיפול אינה עולה על שישה חודשים, לפי קביעת רופא אחראי.": [
+        "u52"
+      ],
+      "copy|לצורך הפעלת ההנחיה דרוש גם אובדן כשרות.": [
+        "u53"
+      ],
+      "copy|בדליריום שאחרי חבלת ראש אין להסיק מהקושי בבליעה או מהזונדה שההגדרה התקיימה.": [
+        "u54"
+      ],
+      "copy|חוק החולה הנוטה למות, סעיפים 8(א), 30–31.": [
+        "u55"
+      ],
+      "copy|מה אומרים לחולה כשיר המסרב?": [
+        "u56"
+      ],
+      "copy|מכבדים סירוב מפורש של חולה נוטה למות להארכת חייו.": [
+        "u57"
+      ],
+      "copy|מסבירים מה עשויים להועיל חמצן, הזנה, נוזלים, טיפול במחלות רקע וטיפול מקל ועושים מאמץ סביר לשכנעו לקבלם.": [
+        "u58"
+      ],
+      "copy|אין לכפות אותם מכוח חובה זו.": [
+        "u59"
+      ],
+      "copy|בדיאליזה לסירוגין אפשר להימנע מחידוש המחזור הבא בתנאי החוק ולתכנן טיפול בתסמינים.": [
+        "u60"
+      ],
+      "copy|סעיפים 15, 21, 23.": [
+        "u61"
+      ],
+      "copy|מזון ונוזלים אינם תמיד באותו מעמד.": [
+        "u62"
+      ],
+      "copy|אצל חולה נטול כשרות העונה לתנאי סעיף 16, מזון ונוזלים גם באמצעים מלאכותיים נמנים עם הטיפול הנלווה.": [
+        "u63"
+      ],
+      "copy|בשלב הסופי נדרש כשל של כמה מערכות חיוניות ותוחלת חיים של עד שבועיים גם בטיפול.": [
+        "u64"
+      ],
+      "copy|אם גם אין כשרות, יש סבל משמעותי ונקבע כדין שהאדם אינו רוצה בהארכת חייו, סעיף 17 מחייב להימנע מטיפול בהתאם לרצונו.": [
+        "u65"
+      ],
+      "copy|נוזלים ממשיכים אלא אם הרופא האחראי קובע שהם גורמים לחולה סבל או נזק.": [
+        "u66"
+      ],
+      "copy|סעיפים 5, 8(ב), 16–17.": [
+        "u67"
+      ],
+      "copy|מה ידוע לאדם הקרוב על רצון החולה?": [
+        "u68"
+      ],
+      "copy|הרופא האחראי מברר קרבה משפחתית או רגשית ומסירות, וכן היכרות טובה מתוך קשר רצוף ומתמשך.": [
+        "u69"
+      ],
+      "copy|כשהמסלול שבסעיף 5(ב) אינו זמין, הצהרה מפורשת של אדם קרוב נשקלת בהחלטת הרופא.": [
+        "u70"
+      ],
+      "copy|ייפוי כוח שפג תוקפו אינו מקנה עוד סמכות מחייבת.": [
+        "u71"
+      ],
+      "copy|יש לעיין בו, וניתן להיעזר בו ובאדם שהחולה בחר כדי לברר מה רצה.": [
+        "u72"
+      ],
+      "copy|סעיפים 3, 5(ג), 39(ב).": [
+        "u73"
+      ],
+      "copy|מסמך ייעודי לסוף החיים.": [
+        "u74"
+      ],
+      "copy|אפשר לערוך הנחיות כשעדיין בריאים.": [
+        "u75"
+      ],
+      "copy|כשנדרש הסבר רפואי נותנים אותו רופא או אחות מוסמכת, ואם האדם כבר הוגדר כחולה נוטה למות, רופא מומחה.": [
+        "u76"
+      ],
+      "copy|חותמים בפני שני עדים מתאימים שאינם מיופי הכוח ואין להם עניין אישי.": [
+        "u77"
+      ],
+      "copy|תוקף ההנחיות הוא בדרך כלל חמש שנים וניתן לחדשו.": [
+        "u78"
+      ],
+      "copy|בייפוי כוח לסוף החיים יש לבדוק גם אם הוא מתייחס למצבים או לטיפולים מסוימים.": [
+        "u79"
+      ],
+      "copy|סעיפים 30–34, 37–39.": [
+        "u80"
+      ],
+      "copy|טיפול דחוף באדם שבחר מיופה כוח.": [
+        "u81"
+      ],
+      "copy|בודקים את יכולתו להבין את ההחלטה ואת היקף ייפוי הכוח הרפואי.": [
+        "u82"
+      ],
+      "copy|דמנציה, גיל, ירידה בשמיעה או עצם האשפוז אינם מעבירים את ההחלטה.": [
+        "u83"
+      ],
+      "copy|לפי ההנחיה שנבחנה ב־2024, כשלא ניתן להמתין לאישור המנהלי והטיפול דחוף, אפשר לקבל את הסכמת המיופה לאחר הצגת המסמך והתחייבות לפעול בהקדם לכניסתו לתוקף.": [
+        "u84"
+      ],
+      "copy|מתעדים ברשומה, ובמינוי משותף פונים לכל מי שנדרש לפעול יחד.": [
+        "u85"
+      ],
+      "copy|אם אפשר להמתין, משלימים את ההליך הרגיל.": [
+        "u86"
+      ],
+      "copy|משרד הבריאות והאפוטרופוס הכללי, 07.08.2023, עמ׳ 1–2.": [
+        "u87"
+      ],
+      "copy|כאשר אין נציג מוסמך לטיפול הדחוף.": [
+        "u88"
+      ],
+      "copy|הרופא המומחה קובע את הדחיפות ובודק אם הבגיר מסוגל להסכים לאחר התאמות.": [
+        "u89"
+      ],
+      "copy|העובד הסוציאלי בודק מסמכים וסמכויות קיימים ומברר את עמדות בני המשפחה.": [
+        "u90"
+      ],
+      "copy|בהתקיים התנאים ניתן לתת אישור כתוב למקבל החלטות זמני.": [
+        "u91"
+      ],
+      "copy|האישור תקף עד שישה חודשים, אך לפני כל טיפול נבדקת מחדש היכולת של המטופל עצמו להסכים לו.": [
+        "u92"
+      ],
+      "copy|משרד הבריאות, 15.02.2024, סעיפים 3–4, נספחים א–ב.": [
+        "u93"
+      ],
+      "copy|Competing perspectives, pp.": [
+        "u94"
+      ],
+      "copy|109–110.": [
+        "u95"
+      ],
+      "copy|A clinician may see a chance to prolong life with chemotherapy, the patient may value the energy to see family, and a caregiver may struggle to arrange infusions.": [
+        "u96"
+      ],
+      "copy|Ask which benefit would justify which burden.": [
+        "u97"
+      ],
+      "copy|The U.S. legal examples in this chapter illustrate the development of informed choice.": [
+        "u98"
+      ],
+      "copy|For an Israeli proxy or end-of-life directive, use the Israeli provisions above.": [
+        "u99"
+      ],
+      "copy|How wording changes choices, p.": [
+        "u100"
+      ],
+      "copy|110.": [
+        "u101"
+      ],
+      "copy|Expected utility theory describes a person weighing possible outcomes rationally.": [
+        "u102"
+      ],
+      "copy|Prospect theory describes what people actually tend to do.": [
+        "u103"
+      ],
+      "copy|They often choose certainty when a result is framed as a gain and accept a gamble when it is framed as a loss.": [
+        "u104"
+      ],
+      "copy|Describe equivalent benefits and harms consistently and check whether the patient's preference remains the same.": [
+        "u105"
+      ],
+      "copy|A recommendation for a person with several illnesses, pp.": [
+        "u106"
+      ],
+      "copy|110–111, 113.": [
+        "u107"
+      ],
+      "copy|Dizziness, fatigue and impaired gait may reflect several conditions, medications and the setting at home.": [
+        "u108"
+      ],
+      "copy|Ask which symptom limits the activity the patient wants back.": [
+        "u109"
+      ],
+      "copy|A solitary focus on diagnosis may add burdensome testing without improving that outcome.": [
+        "u110"
+      ],
+      "copy|Discuss how the patient ranks longevity, symptom relief, thinking clearly and physical independence.": [
+        "u111"
+      ],
+      "copy|History and examination, p.": [
+        "u112"
+      ],
+      "copy|111.": [
+        "u113"
+      ],
+      "copy|Ask who lives with the patient, who provides help and whom they want involved.": [
+        "u114"
+      ],
+      "copy|Establish cognition, mood and usual function.": [
+        "u115"
+      ],
+      "copy|A patient may underreport symptoms, and an acute illness may present with a functional change.": [
+        "u116"
+      ],
+      "copy|Watching someone sit up, stand or walk can reveal a treatable impairment that a list of diagnoses misses.": [
+        "u117"
+      ],
+      "copy|Check orthostatic pressure, hearing, vision and feet where relevant.": [
+        "u118"
+      ],
+      "copy|Before ordering, p.": [
+        "u119"
+      ],
+      "copy|112, Table 7-1.": [
+        "u120"
+      ],
+      "copy|Estimate the probability of disease before the test and ask how much the result could move it.": [
+        "u121"
+      ],
+      "copy|Will it change a diagnosis, prognosis or treatment the patient wants?": [
+        "u122"
+      ],
+      "copy|Age and comorbidity can change accuracy, competing risks and ability to complete a test.": [
+        "u123"
+      ],
+      "copy|A treadmill test cannot answer the question if severe gait impairment prevents sufficient exercise.": [
+        "u124"
+      ],
+      "copy|A positive carotid Doppler after a TIA, pp.": [
+        "u125"
+      ],
+      "copy|112–113, Table 7-2.": [
+        "u126"
+      ],
+      "copy|First ask whether the patient would accept endarterectomy and could benefit from it.": [
+        "u127"
+      ],
+      "copy|Cognitive and functional limitations can reduce the chance of completing recovery.": [
+        "u128"
+      ],
+      "copy|In the book's review of symptomatic patients with 70%–99% stenosis, Doppler and noncontrast MRA both had 84% specificity.": [
+        "u129"
+      ],
+      "copy|False positives therefore matter if the next step is invasive angiography or surgery.": [
+        "u130"
+      ],
+      "copy|Explain both the risk of investigating and the stroke that effective treatment might prevent.": [
+        "u131"
+      ],
+      "copy|Current practice (not the book): Use noninvasive carotid imaging to assess symptomatic stenosis in patients who could benefit from intervention.": [
+        "u132"
+      ],
+      "copy|When endarterectomy is being considered, corroborate duplex stenosis estimates with CTA, MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies between noninvasive tests.": [
+        "u133"
+      ],
+      "copy|ESVS carotid guidelines, 2023, recommendations 2 and 5.": [
+        "u134"
+      ],
+      "copy|How to make a recommendation, p.": [
+        "u135"
+      ],
+      "copy|113.": [
+        "u136",
+        "u149"
+      ],
+      "copy|The clinician explains which options are medically reasonable.": [
+        "u137"
+      ],
+      "copy|The patient identifies the outcomes worth pursuing and the burdens worth accepting.": [
+        "u138"
+      ],
+      "copy|If living alone is no longer feasible, ask which part matters most and look for an attainable alternative.": [
+        "u139"
+      ],
+      "copy|Use a quiet, well-lit setting, time to respond and additional visits as needed.": [
+        "u140"
+      ],
+      "copy|Invite the family members the patient wants involved.": [
+        "u141"
+      ],
+      "copy|The sequence of an advance care planning conversation, pp.": [
+        "u142"
+      ],
+      "copy|113–114, Table 7-3.": [
+        "u143"
+      ],
+      "copy|Ask permission and check readiness.": [
+        "u144"
+      ],
+      "copy|Identify a trusted person who could speak for the patient, explore previous experiences of serious illness and unacceptable outcomes, then document the discussion where it can be retrieved.": [
+        "u145"
+      ],
+      "copy|Ask how much discretion the surrogate should have.": [
+        "u146"
+      ],
+      "copy|Revisit the plan after a new diagnosis, functional decline or a change in care setting.": [
+        "u147"
+      ],
+      "copy|From values to orders, p.": [
+        "u148"
+      ],
+      "copy|Someone may be able to say that comfort and communication matter while struggling to choose among interventions.": [
+        "u150"
+      ],
+      "copy|Explain what the likely outcomes of each intervention mean for those goals.": [
+        "u151"
+      ],
+      "copy|For serious life-limiting illness, including advanced frailty, the book describes voluntary U.S. discussions of specific life-sustaining treatments and the possible use of a portable POLST order in participating states.": [
+        "u152"
+      ],
+      "copy|Preparing patients and families, pp.": [
+        "u153"
+      ],
+      "copy|114–115, Table 7-4.": [
+        "u154"
+      ],
+      "copy|A family meeting may help when there are several participants or strong emotions.": [
+        "u155"
+      ],
+      "copy|The Serious Illness Conversation Guide offers a sequence for clinicians.": [
+        "u156"
+      ],
+      "copy|PREPARE illustrates steps patients and surrogates can explore before a visit, and the Stanford Letter Project offers ways to express wishes in their own words.": [
+        "u291"
+      ],
+      "copy|Ask how language, spiritual beliefs, family relationships and practical barriers shape this person's decisions.": [
+        "u292"
+      ],
+      "copy|A group identity cannot predict an individual's wishes.": [
+        "u293"
+      ],
+      "key-numbers|Key numbers": [
+        "u294"
+      ],
+      "copy|The average 75-year-old has 3.5 chronic diseases (p110).": [
+        "u295"
+      ],
+      "copy|Prospect-theory framing study (600 people at risk): 72% chose the certain option (200 saved) when framed as gains, whereas 78% chose the riskier option when framed as losses (p110).": [
+        "u296"
+      ],
+      "copy|Up to 70% of older adults lose decision-making capacity prior to death and require surrogates (p111).": [
+        "u297"
+      ],
+      "copy|Noninvasive imaging for 70%–99% symptomatic carotid stenosis (41 studies, 2,541 patients): Doppler ultrasound sensitivity 89% and specificity 84%; noncontrast MRA sensitivity 88% and specificity 84% (p112).": [
+        "u298"
+      ],
+      "copy|Contrast-enhanced MRA sensitivity 95% and specificity 93%; CTA sensitivity 77% and specificity 95%; MRA alone may lead to inappropriate surgery in up to 1 in 7 patients (p112).": [
+        "u299"
+      ],
+      "copy|Individual advance care planning concepts can often be discussed in 5 minutes or less (p114).": [
+        "u300"
       ]
     },
-    "maxId": 159,
+    "maxId": 300,
     "sequenceOffsets": [
       [
         160,
@@ -102810,7 +103425,7 @@
     ]
   },
   "105s": {
-    "maxId": 146,
+    "maxId": 162,
     "entries": {
       "chapter-105-study-bacterial-pneumonia-and-tuberculosis|Chapter 105 Study: Bacterial Pneumonia and Tuberculosis": [
         "u1"
@@ -103239,6 +103854,54 @@
       ],
       "copy|ATS/CDC/ERS/IDSA, 2025, recommendations 3–4.": [
         "u146"
+      ],
+      "copy|Pneumonia risk is higher in males, and in both sexes increases dramatically with age (p1680).": [
+        "u147"
+      ],
+      "copy|Host risk factors: indwelling devices (nasogastric tube, urinary catheter), comorbidity (COPD, diabetes, cancers, liver disease, heart disease, renal disease), tobacco use, malnutrition, splenectomy and age extremes; in older adults also swallowing disorders, use of sedatives, disability and baseline functional status (p1680).": [
+        "u148"
+      ],
+      "copy|Vaccination and the use of angiotensin-converting enzyme inhibitors (which may protect by stimulating cough mechanisms) are protective factors (p1680).": [
+        "u149"
+      ],
+      "copy|A systematic review showed microaspiration risk factors include male gender, dementia, lung disease (COPD), and certain drugs (antipsychotics, proton pump inhibitors); angiotensin-converting enzyme inhibitor use was protective (p1680).": [
+        "u150"
+      ],
+      "copy|Oral hygiene includes daily mechanical cleaning, rinsing with chlorhexidine gluconate in cases of gingivitis, saliva substitutes if there is xerostomia, and weekly oral evaluation (p1690).": [
+        "u151"
+      ],
+      "copy|Avoid all medications that could potentiate aspiration, such as sedatives, and especially antipsychotics (p1691).": [
+        "u152"
+      ],
+      "copy|Proton pump inhibitors (achlorhydria and stomach bacteria) are debated but should be clearly justified if given (p1691).": [
+        "u153"
+      ],
+      "copy|In seniors at risk for pneumonia, angiotensin-converting enzyme inhibitors used for hypertension or heart failure may reduce risk through the stimulated cough reflex (p1691).": [
+        "u154"
+      ],
+      "key-numbers|Key numbers": [
+        "u155"
+      ],
+      "copy|In adults older than 65, pneumonia incidence is 25 to 40 per 1000/year with 7% to 35% mortality; overall inpatient 30-day mortality is 23% and 30-day readmission is about 20% (p1680).": [
+        "u156"
+      ],
+      "copy|Shorr MDRO score: recent hospitalization 4 points, long-term care admission 3 points, hemodialysis 2 points, critical illness 1 point; a score of 0 has an 84% negative predictive value for MDRO (p1682).": [
+        "u157"
+      ],
+      "copy|Initial chest x-ray may lack obvious infiltrate in up to 30% of pneumonia cases (especially with dehydration or neutropenia); repeat imaging at 24 to 48 hours when suspicion persists (p1684).": [
+        "u158"
+      ],
+      "copy|Hospital admission criteria are PSI ≥ III or CURB-65 ≥ 2 (pp1686–1687); most inpatients stabilize by day 3 to 4, or up to 7 days in frail older adults (p1687).": [
+        "u159"
+      ],
+      "copy|Antibiotic therapy of 5 to 7 days is sufficient for most uncomplicated pneumonia in older adults; absence of clinical stability after 3 to 4 days or deterioration within 72 hours increases mortality fivefold (p1690).": [
+        "u160"
+      ],
+      "copy|Two-step tuberculin skin test: after an initial negative TST (<10 mm), repeat at 2 weeks; a positive reaction is ≥10 mm with a ≥6 mm increase over the first test (p1693).": [
+        "u161"
+      ],
+      "copy|Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 versus <1% in those younger than 65 (p1694); stop hepatotoxic TB drugs at bilirubin ≥3 mg/dL or transaminases >5× ULN (>3× ULN with hepatitis symptoms) (p1696).": [
+        "u162"
       ]
     },
     "sequenceOffsets": [

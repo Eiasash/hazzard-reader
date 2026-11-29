@@ -1,4 +1,5 @@
 /* One study column from browsing through answering and reviewing. */
+:root { --row-min:44px; }
 #panel [data-pane="practice"], #mcqViewport .mcq-page, #statsViewport .stats-page, #flashcardView {
   color:var(--ink); font-family:var(--ui); min-inline-size:0; overflow-wrap:anywhere;
 }
@@ -71,6 +72,8 @@
 .sim-bar,.sim-tools {gap:.4em .65em;align-items:center;flex-wrap:wrap}
 .sim-bar [role="timer"] {font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
 .sim-confirm,.mock-extra {padding:.45em .7em;margin:.65em 0;border:1px solid var(--rule);border-radius:9px;background:var(--surface)}
+[data-mcq="end-paper"] {margin-inline-end:8px}
+.sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:650 var(--type-control)/1.4 var(--ui)}
 .mcq-source-choices {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:.4em}
 .mcq-source-choices button {min-height:44px;text-align:start}
@@ -153,8 +156,10 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #mcqViewport .mcq-cross {align-self:center;flex:0 0 44px;inline-size:44px;block-size:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--muted)}
 #mcqViewport .mcq-cross svg {width:18px;height:18px;stroke-width:2}
 #mcqViewport .mcq-cross[aria-pressed="true"] svg {color:var(--accent);background:var(--accent-soft);border-radius:3px}
-.mcq-explanation>h3[data-answer-heading] {display:flex;align-items:center;justify-content:space-between;gap:12px}
-#mcqViewport .mcq-explanation h3 [data-select-reader-text] {min-height:44px;min-width:44px;margin:0;padding:4px;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-decoration:underline;text-underline-offset:.15em}
+.mcq-explanation>h3[data-answer-heading],.mcq-explanation>.mcq-explanation-head {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.mcq-explanation>.mcq-explanation-head:has(>:is(h2,h3)[dir="rtl"]) {direction:rtl}
+#mcqViewport .mcq-explanation .mcq-explanation-head h2,.sim-page .mcq-explanation .mcq-explanation-head h2 {margin:0;font:700 var(--type-subhead,1.05rem)/1.4 var(--ui)}
+#mcqViewport .mcq-explanation :is(h3,h2,.mcq-explanation-head) [data-select-reader-text] {min-height:44px;min-width:44px;margin:0;padding:4px;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-decoration:underline;text-underline-offset:.15em}
 .mcq-citations .mcq-source-row {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.2em .7em;margin:0}
 .mcq-source-text {flex:1 1 12em;min-inline-size:0;text-align:start;overflow-wrap:break-word}
 .mcq-source-sitting {flex:none;white-space:nowrap;color:var(--muted);font:600 var(--type-label)/1.4 var(--ui)}
@@ -225,3 +230,14 @@ body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-prac
 #mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 4px;font:550 var(--type-small)/1.1 var(--ui);white-space:nowrap}
 #changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}
+@media(max-height:460px){
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) {--tabs-height:0px;padding-block-end:0}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):not(.mark-bar-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #bottomSlot {display:none!important}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open).mark-bar-open:has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #bottomSlot #appTabs {display:none!important}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):not(.mark-bar-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #chapterHeader:not(.study-header) {min-block-size:48px;height:48px!important;padding-block:2px!important}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-page {padding-block-start:8px}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-page>.mcq-docked-actions {padding-block:1px max(1px,env(safe-area-inset-bottom))}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-docked-actions>button {min-height:44px;padding-block:2px}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:var(--dock-height,0px)}
+}

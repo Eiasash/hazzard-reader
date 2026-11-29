@@ -100,7 +100,7 @@ In B cells, additional genetic steps are required for the evolution of a humoral
 
 ### Overview of T Cell Development and Function
 
-The generation of mature T cells occurs in the thymus, a bilobed organ located in the anterior mediastinum (Figure 3-5). Each lobe is comprised of a capsule, a cortex with abundant numbers of developing T cells and a deeper medulla region with sparser quantities of lymphocytes. In addition to developing T cells, several other cell types are present in the thymus to carry out crucial functions related to selection of T cells and clearance of apoptotic cells resulting from thymic selection processes (described below), such as cells of the thymic epithelium, DCs, and macrophages. The thymic cortex is colonized by early thymic progenitor cells originating from the bone marrow. Subsequent developmental steps are driven by rearrangement of TCR genes and are linked to specific regions of the thymus; in general, more mature T cell subsets are found in deeper layers of the cortex, with the most mature cells occupying the medulla. The TCR β chain locus is the first to undergo rearrangement, with subsequent incorporation of the β chain protein in a pre-TCR complex that signals for <a id="p55"></a>**[p. 55]** survival of precursors with a successful β chain gene rearrangement.
+The generation of mature T cells occurs in the thymus, a bilobed organ located in the anterior mediastinum (Figure 3-5). Each lobe is comprised of a capsule, a cortex with abundant numbers of developing T cells and a deeper medulla region with sparser quantities of lymphocytes. In addition to developing T cells, several other cell types are present in the thymus to carry out crucial functions related to selection of T cells and clearance of apoptotic cells resulting from thymic selection processes (described below), such as cells of the thymic epithelium, DCs, and macrophages. The thymic cortex is colonized by early thymic progenitor cells originating from the bone marrow. Subsequent developmental steps are driven by rearrangement of TCR genes and are linked to specific regions of the thymus; in general, more mature T cell subsets are found in deeper layers of the cortex, with the most mature cells occupying the medulla. The TCR β chain locus is the first to undergo rearrangement, with subsequent incorporation of the β chain protein in a pre-TCR complex that signals for survival of precursors with a successful β chain gene rearrangement.
 
 <a id="p54"></a>**[p. 54]**
 
@@ -111,6 +111,8 @@ The generation of mature T cells occurs in the thymus, a bilobed organ located i
 ![Figure 3-4B](hazzard8e_ch3_figure-3-4b_p54.webp)
 
 *FIGURE 3-4B. Depiction of T cell receptor (TCR) gene rearrangement. The TCR β chain genetic locus is shown. As in the immunoglobulin loci, RAG-1- and RAG-2-dependent cleavage at specific sequences upstream of TCR β V, D, and J segments, with D to J gene rearrangement occurring first, followed by V to DJ gene rearrangement. Joining of DNA breaks is accomplished by DNA nonhomologous end joining repair proteins.*
+
+<a id="p55"></a>**[p. 55]**
 
 ![Figure 3-5](hazzard8e_ch3_figure-3-5_p55.webp)
 

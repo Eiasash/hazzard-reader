@@ -270,11 +270,12 @@ window.HazzardEvidence = (() => {
     details.append(items);original.after(details);
   }
   async function decorate(copy, chapter) {
+    copy._disposeEvidence?.();
     const sourceChapter=chapter.replace(/s$/,''), study=sourceChapter!==chapter, compact=isRebuilt(sourceChapter);
     if(!/^\d+$/.test(sourceChapter)||study&&HazzardStudyPage.structured(copy))return;
     const data=await forChapter(sourceChapter), byPage=new Map(), earlier=[], chapterOnly=[], related=[];
     if(study)refreshExamList(copy,sourceChapter,data);
-    if(!study)await addPassages(copy,sourceChapter,data);
+    if(!study){await addPassages(copy,sourceChapter,data);await new Promise(r=>setTimeout(r,0));}
     const memberIds=new Set(data.study[sourceChapter]?.ids||[]);
     const explicit=new Map();
     const annotated=new Set([...copy.querySelectorAll('[data-exam-ids]')].flatMap(node=>node.dataset.examIds.split(/\s+/)));
@@ -519,7 +520,10 @@ window.HazzardEvidence = (() => {
       counts.push({element:status,ids:[...ids]});
     }
     const accepted=data.accepted||Object.fromEntries((await HazzardStudyHome.catalog()).map(q=>[q.id,q.accepted]));
+    const controller=new AbortController(),{signal}=controller;
+    copy._disposeEvidence=()=>controller.abort();
     function refresh(){
+      if(!copy.isConnected&&!copy._cachedInReader&&!copy._mounting){controller.abort();return;}
       let answers;
       try{answers=HazzardMCQ.currentAnswers(HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}})).answers);}catch{}
       function record(ids){
@@ -547,10 +551,10 @@ window.HazzardEvidence = (() => {
         item.mark.textContent='missed';item.mark.title=missed+' linked question'+(missed===1?'':'s')+' answered incorrectly';
       }
     }
-    refresh();addEventListener('pageshow',refresh);
-    addEventListener('storage',e=>{if(!e.key||e.key===HazzardMCQ.KEY)refresh();});
-    addEventListener('hazzard-saved-change',refresh);
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+    refresh();addEventListener('pageshow',refresh,{signal});
+    addEventListener('storage',e=>{if(!e.key||e.key===HazzardMCQ.KEY)refresh();},{signal});
+    addEventListener('hazzard-saved-change',refresh,{signal});
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();},{signal});
   }
   function backControl(viewport) {
     if (new URL(location.href).searchParams.get('examBack') !== '1') return;
