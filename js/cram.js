@@ -129,26 +129,26 @@ window.HazzardCram = (() => {
     if (left !== null) countdown.textContent = left === 0 ? 'Exam is today.' : 'Exam in ' + left + (left === 1 ? ' day' : ' days') + '.';
     const tags = new Map(HazzardPlan.TAGS), errors = HazzardPlan.errors();
     const errorList = errors.length ? '<ul class="rows cram-errors">' + errors.map(e => '<li><a href="?chapter=bank&amp;q=' + encodeURIComponent(e.id) + '"><span dir="auto">' + esc(e.rule || 'No rule written') + '</span><small>' + esc(tags.get(e.tag) || 'Not tagged') + '</small></a></li>').join('') + '</ul>' : '<p class="meta">Empty. After a wrong or unsure answer, tap why you missed it and write the rule.</p>';
-    body.innerHTML = section('Official questions you missed', '<p class="meta" id="cramMissed">Counting…</p>', 'missed') +
+    body.innerHTML = '<p class="meta" role="status">Loading cram sheet…</p>';
+    const [missedRes, lawRes, numRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers()]);
+    if (mine !== ticket) return;
+    const missedHTML = missedRes.status === 'fulfilled'
+      ? (missedRes.value.length ? '<p><a class="primary" href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + missedRes.value.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>')
+      : '<p class="meta">The question record could not be read.</p>';
+    const lawStatusHTML = lawRes.status === 'fulfilled' ? '' : '<p class="meta" id="cramLawStatus">Law cards could not load. Reconnect and open again.</p>';
+    const list = numRes.status === 'fulfilled' ? numRes.value : null;
+    const numStatusText = list ? list.length + ' chapters, in exam-yield order.' : 'Study pages could not load. Reconnect and open again.';
+    const numbersCardsHTML = list ? list.map(c => '<details class="cram-card" data-cram-chapter="' + esc(c.id) + '"><summary>' + esc(c.id + ' · ' + c.title) + '</summary><div class="cram-numbers"></div></details>').join('') : '';
+    body.innerHTML = section('Official questions you missed', missedHTML, 'missed') +
       section('Your error log', errorList, 'errors') +
-      section('Israeli law', '<p class="meta" id="cramLawStatus">Loading…</p><div id="cramLaw"></div>', 'law') +
-      section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">Loading…</p><div id="cramNumbers"></div>', 'numbers');
-    HazzardStats.officialMissedIds().then(ids => {
-      if (mine !== ticket) return;
-      const el = body.querySelector('#cramMissed');
-      el.outerHTML = ids.length ? '<p><a class="primary" href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + ids.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>';
-    }).catch(() => { if (mine === ticket) body.querySelector('#cramMissed').textContent = 'The question record could not be read.'; });
-    lawCards().then(({cards, layout}) => {
-      if (mine !== ticket) return;
-      body.querySelector('#cramLawStatus').remove();
-      renderLawCards(body.querySelector('#cramLaw'), cards, layout);
-    }).catch(() => { if (mine === ticket) body.querySelector('#cramLawStatus').textContent = 'Law cards could not load. Reconnect and open again.'; });
-    keyNumbers().then(list => {
-      if (mine !== ticket) return;
-      body.querySelector('#cramNumbersStatus').textContent = list.length + ' chapters, in exam-yield order.';
+      section('Israeli law', lawStatusHTML + '<div id="cramLaw"></div>', 'law') +
+      section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">' + esc(numStatusText) + '</p><div id="cramNumbers">' + numbersCardsHTML + '</div>', 'numbers');
+    if (lawRes.status === 'fulfilled') {
+      renderLawCards(body.querySelector('#cramLaw'), lawRes.value.cards, lawRes.value.layout);
+    }
+    if (list) {
       const numbersHost = body.querySelector('#cramNumbers');
       const byId = new Map(list.map(c => [String(c.id), c]));
-      numbersHost.innerHTML = list.map(c => '<details class="cram-card" data-cram-chapter="' + esc(c.id) + '"><summary>' + esc(c.id + ' · ' + c.title) + '</summary><div class="cram-numbers"></div></details>').join('');
       numbersHost.addEventListener('toggle', event => {
         const d = event.target;
         if (!d.open || !d.matches?.('details[data-cram-chapter]')) return;
@@ -159,7 +159,7 @@ window.HazzardCram = (() => {
         slot.dataset.rendered = '1';
         slot.innerHTML = (c.html || parseNumbersMarkdown(c.md)) + '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(c.id + 's') + '">Open the study page</a></p>';
       }, true);
-    }).catch(() => { if (mine === ticket) body.querySelector('#cramNumbersStatus').textContent = 'Study pages could not load. Reconnect and open again.'; });
+    }
   }
   return {render};
 })();

@@ -22,7 +22,7 @@ window.HazzardLawCards = (() => {
     while(walker.nextNode()){
       const n=walker.currentNode,p=n.parentElement;
       if(!p||p.closest('script,style,textarea'))continue;
-      const inLtr=p.closest('bdi[dir="ltr"],[data-bidi-edge="both"]');
+      const inLtr=p.closest('bdi[dir="ltr"]');
       if(inLtr){
         if(!p.closest('bdi[dir="rtl"]')&&/[\u05d0-\u05ea]/u.test(n.data)&&inLtr.textContent.includes('\u00a7'))subNodes.push(n);
         continue;

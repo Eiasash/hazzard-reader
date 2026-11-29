@@ -22,7 +22,6 @@ def build(root=ROOT):
     for chapter,topic in FALLBACKS.items():
         items = sorted((q for q in bank if topic in membership(q)), key=lambda q:(q['kind']!='past',q['sourceIndex']))
         counts = Counter(q['kind'] for q in items)
-        (data/f'{chapter}.json').write_text(json.dumps(items,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
         index[chapter].update(past=counts['past'],practice=counts['practice'],topicFallback=topic)
         catalog['topicFallbacks'][chapter]={'topic':topic,'name':topics[topic], 'past':counts['past'],'practice':counts['practice']}
     report={'rule':'Rendered IMA reference lists: law, MoH procedure/circular, statistical yearbook/Brookdale. X rows resolved from rendered question paper. No keyword classifier.',

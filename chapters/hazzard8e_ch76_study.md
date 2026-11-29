@@ -294,7 +294,7 @@ Less than 50% for older adults generally; fewer than 25% for patients ≥80y hos
 
 - Spironolactone (**12.5 to 50 mg** daily) and eplerenone (**25 to 50 mg** daily) are indicated in HFrEF with EF **≤35%** (or **≤40%** post-MI) and contraindicated at serum creatinine **≥2.5 mg/dL** or preexisting hyperkalemia (<a href="?chapter=76#p1181">p1181</a>).
 
-- Low-dose digoxin targeting serum concentrations of **0.5 to 0.9 ng/mL** reduced HF hospitalizations in HFrEF without reducing overall mortality (**34.8% vs 35.1%**) (<a href="?chapter=76#p1182">p1182</a>).
+- In the overall DIG trial in HFrEF, digoxin reduced HF hospitalizations by **28%** without reducing overall mortality (**34.8% vs 35.1%**), whereas subsequent DIG analyses suggest low dosages achieving serum concentrations of **0.5 to 0.9 ng/mL** may be associated with improved survival and a reduction in all-cause hospitalizations (<a href="?chapter=76#p1182">p1182</a>).
 
 - CRT is indicated in NYHA class **II to IV** HFrEF with LVEF **≤35%** and QRS duration **≥150 ms** (<a href="?chapter=76#p1184">p1184</a>).
 

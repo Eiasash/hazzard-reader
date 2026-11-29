@@ -365,7 +365,15 @@ window.HazzardStorage = (() => {
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
   function transaction(mode){try{return db.transaction(STORE,mode,{durability:'strict'});}catch{return db.transaction(STORE,mode);}}
   function rows(){return new Promise((resolve,reject)=>{const tx=transaction('readonly'),request=tx.objectStore(STORE).getAll();request.onsuccess=()=>resolve(request.result.filter(row=>row.id!==archiveId));request.onerror=()=>reject(request.error);});}
-  async function usable(row){return row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&Object.entries(row.storage).every(([k,v])=>validRaw(k,v))&&typeof row.hash==='string'&&row.hash===await hash(row.storage);}
+  async function usable(row){
+    if(!(row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&typeof row.hash==='string'))return false;
+    let n=0;
+    for(const [k,v] of Object.entries(row.storage)){
+      if(!validRaw(k,v))return false;
+      if(++n%6===0)await new Promise(r=>setTimeout(r,0));
+    }
+    return row.hash===await hash(row.storage);
+  }
   async function indexSnapshots(){
     const saved=(await rows()).sort((a,b)=>b.at-a.at||b.id-a.id);let latest=null;
     recoverySnapshots.clear();const checkedPractice=new Map();
@@ -410,16 +418,22 @@ window.HazzardStorage = (() => {
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
+      const restoredKeys=new Set();
       if(latest){
         status.snapshotAt=latest.at;if(queuedPayload===null)queuedPayload=JSON.stringify(latest.storage);
         // Restore only absent or invalid values. Valid empty marks/grades are
         // intentional changes and must not be resurrected from older copies.
+        let count=0;
         for(const [key,raw] of Object.entries(latest.storage)){
           if(retiredKeys.has(key))continue;
-          if(key!==HazzardMCQ.SETTINGS_KEY&&!protect(key)&&!validRaw(key,localStorage.getItem(key))){localStorage.setItem(key,raw);status.restored++;}
+          if(key!==HazzardMCQ.SETTINGS_KEY&&!protect(key)&&!validRaw(key,localStorage.getItem(key))){localStorage.setItem(key,raw);status.restored++;restoredKeys.add(key);}
+          if(++count%8===0)await new Promise(r=>setTimeout(r,0));
         }
       }
+      await new Promise(r=>setTimeout(r,0));
       snapshot(); // Recovery is complete. The queued safety copy is still awaited by flush().
+      if(restoredKeys.has(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
+      if(restoredKeys.size)dispatchEvent(new Event('hazzard-review-change'));
     }catch(error){status.error=error.message||'Automatic recovery is unavailable.';
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
     }
