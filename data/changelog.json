@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v355",
+      "date": "2026-11-29",
+      "changes": [
+        "Memory aids added to ten more high-yield Study pages (chapters 46, 47, 55, 58–61, 63, 65, and 99); shared compact hide-on-scroll top and bottom bars across every view; missed exam labels now stay right beside their Asked links."
+      ]
+    },
+    {
       "version": "v354",
       "date": "2026-11-29",
       "changes": [

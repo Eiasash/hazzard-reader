@@ -1,5 +1,5 @@
 {
-  "version": "v354",
+  "version": "v355",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -5923,13 +5923,13 @@
     },
     {
       "url": "./css/reader-accessibility.css",
-      "sha256": "119f6b91fbb0ebf8548bb305f759a85888588ef8afb2b11166a2197f0493a9e4",
-      "bytes": 12440
+      "sha256": "33e6cba052e06e37419d2577b4bafc4ec5b95b0cfba9c0295e7536c1730578eb",
+      "bytes": 12576
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "ba915ec29f919c2ce930a51a1521d3f7e5176ab02c421234c0ce35f3aa0345f1",
-      "bytes": 33263
+      "sha256": "f87f628324dde861a8d881409db36a397282f6139b39a59e534e1534a73e150d",
+      "bytes": 33079
     },
     {
       "url": "./css/reader-sections.css",
@@ -5938,8 +5938,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "31d74c8daea73833502478d9e78273b0703c481d6501670cf8a551fc761204f0",
-      "bytes": 31683
+      "sha256": "8d9ad54d8d06586d6c1210bc640f2c21409d7b32e59ab947e4fb1543f0a7b1e3",
+      "bytes": 32393
     },
     {
       "url": "./css/reading-companion.css",
@@ -5948,7 +5948,7 @@
     },
     {
       "url": "./css/site.css",
-      "sha256": "892fd1be43f209a46eff7e5fb633265556247bea5a5f24eee8ffa36a1245d6a7",
+      "sha256": "70e63abc4b3c72ba1a5f6a2c2c33ba03c1a27874ac9e73c438392e18d7e00d0c",
       "bytes": 7507
     },
     {
@@ -5958,8 +5958,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "ae6ad0c936ee89d4440f95b4d3175bb40c35c8c57a57cc288e602a610d1916e3",
-      "bytes": 89017
+      "sha256": "d8e0b1cfa309fd58e9363b07dce28a5fd96315bbc2cea127e3b3a373ee5dc240",
+      "bytes": 89350
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -9283,8 +9283,8 @@
     },
     {
       "url": "./data/memory-aids.json",
-      "sha256": "1c0fc3394b8643741049da79a40b40db9fffbfca753bedcb1cdff27e1f421389",
-      "bytes": 163959
+      "sha256": "1975d9467c249362d55127965c8a4c6126e13343d4bb115bb4b842d356ea8575",
+      "bytes": 321363
     },
     {
       "url": "./data/reader-references/1.json",
@@ -9853,8 +9853,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "a3a771f49114caa7276c1dc1503b6cbb004a399d9a32e649728317bfd166f43b",
-      "bytes": 383391
+      "sha256": "c9f7f6fc2e2e2727fcc89a28a3a468f72812392bbca38a613f031999e1fd9f26",
+      "bytes": 389259
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -9868,8 +9868,8 @@
     },
     {
       "url": "./js/chapter-content.js",
-      "sha256": "8c8888c3deb9cf3bf24b82aa94129825665e3f378042eac49ac8808fd8bf7eb1",
-      "bytes": 25518
+      "sha256": "fb22415943b2d1a2c4a55268b3108abda4acb70cdaf1dd52298462c24917ea6e",
+      "bytes": 25656
     },
     {
       "url": "./js/cram.js",
@@ -9883,8 +9883,8 @@
     },
     {
       "url": "./js/exam-evidence.js",
-      "sha256": "39bfe09cde8690d0bf9851fe80a73a9ec450c519d7563780a03e9eb5ab07cab0",
-      "bytes": 34988
+      "sha256": "c8522611911e03126c0fc832c8d9e58c423335c725fad6855add9fa4b500412a",
+      "bytes": 34860
     },
     {
       "url": "./js/exam-simulation.js",
@@ -9953,7 +9953,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "0102599348fae9b880bad370a3a66cc4ddffa565e26d3f7882ab3edd2710f10a",
+      "sha256": "9323425ef69fd47c47a0435b8de0a7e192bdc5807f2a2fa428c8d4f9db908abe",
       "bytes": 11204
     },
     {
