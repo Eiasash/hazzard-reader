@@ -1,5 +1,1109 @@
 [
   {
+    "chapter": "80s",
+    "id": "u104",
+    "old": "The chapter describes median survival after diagnosis in terms of a few years, with substantial variation between individuals (p1231).",
+    "new": "The chapter describes expected median survival from diagnosis on the order of only a few years (p1231).",
+    "edits": [
+      [
+        22,
+        22,
+        22,
+        31
+      ],
+      [
+        38,
+        39,
+        47,
+        47
+      ],
+      [
+        40,
+        42,
+        48,
+        48
+      ],
+      [
+        43,
+        43,
+        49,
+        51
+      ],
+      [
+        54,
+        55,
+        62,
+        63
+      ],
+      [
+        58,
+        58,
+        66,
+        72
+      ],
+      [
+        60,
+        62,
+        74,
+        74
+      ],
+      [
+        65,
+        65,
+        77,
+        82
+      ],
+      [
+        77,
+        125,
+        94,
+        94
+      ]
+    ]
+  },
+  {
+    "chapter": "80s",
+    "id": "u86",
+    "old": "Chronic steroids have no established survival benefit in stable IPF (p1231).",
+    "new": "Because IPF is primarily fibrotic, treatment centers on antifibrotics rather than chronic steroids or other immunosuppressants (p1231).",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        83
+      ],
+      [
+        17,
+        17,
+        99,
+        104
+      ],
+      [
+        18,
+        20,
+        105,
+        105
+      ],
+      [
+        21,
+        21,
+        106,
+        107
+      ],
+      [
+        22,
+        22,
+        108,
+        112
+      ],
+      [
+        24,
+        25,
+        114,
+        119
+      ],
+      [
+        27,
+        27,
+        121,
+        124
+      ],
+      [
+        28,
+        32,
+        125,
+        125
+      ],
+      [
+        33,
+        67,
+        126,
+        126
+      ]
+    ]
+  },
+  {
+    "chapter": "80s",
+    "id": "u85",
+    "old": "The benefit of nintedanib is a slower loss of FVC during follow-up.",
+    "new": "The benefit of nintedanib is slower progression of restriction in lung function studies.",
+    "edits": [
+      [
+        29,
+        31,
+        29,
+        29
+      ],
+      [
+        38,
+        39,
+        36,
+        38
+      ],
+      [
+        40,
+        40,
+        39,
+        42
+      ],
+      [
+        42,
+        42,
+        44,
+        47
+      ],
+      [
+        46,
+        52,
+        51,
+        55
+      ],
+      [
+        54,
+        54,
+        57,
+        68
+      ],
+      [
+        58,
+        58,
+        72,
+        77
+      ],
+      [
+        59,
+        64,
+        78,
+        82
+      ],
+      [
+        65,
+        66,
+        83,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "15s",
+    "id": "u353",
+    "old": "If confident, integrate the answers, chief complaint and observations; if uncertain or not confident, perform the physical assessment before forming suspicion (Figure 15-4, p214).",
+    "new": "If confident, integrate the answers, chief complaint and observations (performing the physical assessment if suspicion remains uncertain); if not confident, perform the physical assessment before forming suspicion (Figure 15-4, p214).",
+    "edits": [
+      [
+        69,
+        70,
+        69,
+        105
+      ],
+      [
+        73,
+        73,
+        108,
+        126
+      ],
+      [
+        83,
+        83,
+        136,
+        138
+      ],
+      [
+        84,
+        86,
+        139,
+        141
+      ]
+    ]
+  },
+  {
+    "chapter": "82",
+    "id": "u287",
+    "old": "Similarly, human immunodeficiency virus (HIV)- associated glomerulosclerosis occurs almost exclusively in the African-American population, while HIV-associated mesangial hyperplasia and immune-complex glomerular nephritis occur equally in all ethnic groups.",
+    "new": "Similarly, human immunodeficiency virus (HIV)-associated glomerulosclerosis occurs almost exclusively in the African-American population, while HIV-associated mesangial hyperplasia and immune-complex glomerular nephritis occur equally in all ethnic groups.",
+    "edits": [
+      [
+        46,
+        47,
+        46,
+        46
+      ]
+    ]
+  },
+  {
+    "chapter": "82",
+    "id": "u139",
+    "old": "Physiologic Regulation of Potassium Balance As the major determinant of transmembrane potential, and therefore neural, muscular, and neuromuscular currents, both total body potassium homeostasis and the extracellularto-intracellular potassium gradient are strongly defended.",
+    "new": "Physiologic Regulation of Potassium Balance As the major determinant of transmembrane potential, and therefore neural, muscular, and neuromuscular currents, both total body potassium homeostasis and the extracellular-to-intracellular potassium gradient are strongly defended.",
+    "edits": [
+      [
+        216,
+        216,
+        216,
+        217
+      ]
+    ]
+  },
+  {
+    "chapter": "106s",
+    "id": "u112",
+    "old": "Complicated UTI with severe symptoms (eg, persistent vomiting), suspected sepsis, uncertain diagnosis, obstruction or significant frailty should be hospitalized. The book limits empiric oral therapy for complicated UTI to fluoroquinolones, but not empirically where local resistance exceeds 10%; then give an initial dose of a long-acting parenteral agent (eg, ceftriaxone, ertapenem) first (p1711) Current practice (not the book): Empiric therapy depends on illness severity, prior cultures and antibiotic exposure, and patient-specific risks. In sepsis, consult a local, recent and relevant antibiogram. In selected patients without sepsis, other oral agents may be appropriate although they are less well studied, and definitive therapy should follow susceptibility results. IDSA complicated UTI guideline, 2025.",
+    "new": "Complicated UTI with severe symptoms (eg, persistent vomiting), suspected sepsis, uncertain diagnosis, obstruction or significant frailty should be hospitalized. Fluoroquinolones are the only oral antibiotic recommended for empiric treatment of complicated UTI, avoided where local resistance exceeds 10% unless preceded by an initial dose of a long-acting parenteral agent (eg, ceftriaxone, ertapenem), as is also given before starting another oral agent such as TMP-SMX (p1711) Current practice (not the book): Empiric therapy depends on illness severity, prior cultures and antibiotic exposure, and patient-specific risks. In sepsis, consult a local, recent and relevant antibiogram. In selected patients without sepsis, other oral agents may be appropriate although they are less well studied, and definitive therapy should follow susceptibility results. IDSA complicated UTI guideline, 2025.",
+    "edits": [
+      [
+        162,
+        163,
+        162,
+        184
+      ],
+      [
+        166,
+        166,
+        187,
+        201
+      ],
+      [
+        167,
+        167,
+        202,
+        203
+      ],
+      [
+        168,
+        168,
+        204,
+        211
+      ],
+      [
+        169,
+        170,
+        212,
+        219
+      ],
+      [
+        171,
+        177,
+        220,
+        223
+      ],
+      [
+        186,
+        186,
+        232,
+        242
+      ],
+      [
+        187,
+        199,
+        243,
+        243
+      ],
+      [
+        200,
+        202,
+        244,
+        244
+      ],
+      [
+        218,
+        238,
+        260,
+        260
+      ],
+      [
+        240,
+        245,
+        262,
+        264
+      ],
+      [
+        246,
+        248,
+        265,
+        267
+      ],
+      [
+        249,
+        259,
+        268,
+        269
+      ],
+      [
+        294,
+        295,
+        304,
+        304
+      ],
+      [
+        296,
+        298,
+        305,
+        308
+      ],
+      [
+        299,
+        300,
+        309,
+        311
+      ],
+      [
+        301,
+        304,
+        312,
+        314
+      ],
+      [
+        305,
+        305,
+        315,
+        323
+      ],
+      [
+        384,
+        384,
+        402,
+        403
+      ],
+      [
+        385,
+        385,
+        404,
+        423
+      ],
+      [
+        386,
+        387,
+        424,
+        425
+      ],
+      [
+        388,
+        388,
+        426,
+        428
+      ],
+      [
+        390,
+        390,
+        430,
+        471
+      ]
+    ]
+  },
+  {
+    "chapter": "106s",
+    "id": "u222",
+    "old": "Ciprofloxacin absorption can be reduced by concomitant antacids or mineral-containing supplements (p1709–1711).",
+    "new": "Ciprofloxacin absorption may be decreased by concomitant antacids and vitamins (p1709–1711).",
+    "edits": [
+      [
+        25,
+        26,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        27,
+        28
+      ],
+      [
+        32,
+        32,
+        32,
+        35
+      ],
+      [
+        34,
+        37,
+        37,
+        39
+      ],
+      [
+        64,
+        66,
+        66,
+        69
+      ],
+      [
+        67,
+        67,
+        70,
+        74
+      ],
+      [
+        70,
+        96,
+        77,
+        77
+      ]
+    ]
+  },
+  {
+    "chapter": "106s",
+    "id": "u148",
+    "old": "Instrumentation or a catheter changes both the probability of colonization and the interpretation of symptoms (p1702–1703).",
+    "new": "Instrumentation or a catheter changes both the probability of colonization and the interpretation of symptoms (p1702–1703, p1713).",
+    "edits": [
+      [
+        121,
+        121,
+        121,
+        128
+      ]
+    ]
+  },
+  {
+    "chapter": "106s",
+    "id": "u15",
+    "old": "Most older men with simple cystitis: 7 days if response is prompt, within 72 hours; assess for extension beyond the bladder. (p. 1711)",
+    "new": "Most older men with simple cystitis: 7 days if response is prompt, within 72 hours; assess for extension beyond the bladder. (p1710–1711)",
+    "edits": [
+      [
+        127,
+        129,
+        127,
+        132
+      ]
+    ]
+  },
+  {
+    "chapter": "106s",
+    "id": "u79",
+    "old": "UTI may be hematogenous rather than ascending, secondary to bacteremia from a nonurinary source; this is particularly a consideration when Staphylococcus aureus is isolated in a patient without an indwelling catheter. An indwelling catheter is consistently a strong risk factor for symptomatic UTI; the most common risk factor is a history of UTI (p. 1702)",
+    "new": "Rarely, UTI may be hematogenous rather than ascending, secondary to bacteremia from a nonurinary source; this is particularly a consideration when Staphylococcus aureus is isolated in a patient without an indwelling catheter. An indwelling catheter is consistently a strong risk factor for symptomatic UTI; the most common risk factor is a history of UTI (p1701–1702)",
+    "edits": [
+      [
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        349,
+        351,
+        357,
+        362
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u529",
+    "old": "Gould CV, Umscheid CA, Agarwal RK, Kuntz G, Pegues DA; Healthcare Infection Control Practices Advisory Committee. Guideline for prevention of catheterassociated urinary tract infections 2009. Infect Control Hosp Epidemiol. 2010;31(4):319–326.",
+    "new": "Gould CV, Umscheid CA, Agarwal RK, Kuntz G, Pegues DA; Healthcare Infection Control Practices Advisory Committee. Guideline for prevention of catheter-associated urinary tract infections 2009. Infect Control Hosp Epidemiol. 2010;31(4):319–326.",
+    "edits": [
+      [
+        150,
+        150,
+        150,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u483",
+    "old": "If no limits have been set, or there is confusion about what a patient may or may not have wanted in this clinical setting, factors such as evidence of the seriousness of the infection, overall life expectancy and likelihood of survival benefit from antimicrobial treatment should be discussed with the medical decisionmakers.",
+    "new": "If no limits have been set, or there is confusion about what a patient may or may not have wanted in this clinical setting, factors such as evidence of the seriousness of the infection, overall life expectancy and likelihood of survival benefit from antimicrobial treatment should be discussed with the medical decision-makers.",
+    "edits": [
+      [
+        319,
+        319,
+        319,
+        320
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u410",
+    "old": "However, a similar intervention in Veterans Affairs nursing homes did not result in significant change (2.26–3.19 infections per 1000 catheter days; incidence rate ratio, 0.99; 95% CI, 0.67– 1.44).",
+    "new": "However, a similar intervention in Veterans Affairs nursing homes did not result in significant change (2.26–3.19 infections per 1000 catheter days; incidence rate ratio, 0.99; 95% CI, 0.67–1.44).",
+    "edits": [
+      [
+        190,
+        191,
+        190,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u404",
+    "old": "As CAUTIs are the most common health care– associated infection, there have been regulatory changes directed toward incentivizing CAUTI reduction in both hospitals and nursing homes.",
+    "new": "As CAUTIs are the most common health care–associated infection, there have been regulatory changes directed toward incentivizing CAUTI reduction in both hospitals and nursing homes.",
+    "edits": [
+      [
+        42,
+        43,
+        42,
+        42
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u343",
+    "old": "recommends against initiating empiric treatment for UTI when clinical criteria for UTI are not met and there are no warning signs (ie, evidence of systemic infection, such as fever, rigors/chills, unstable vitals, or new-onset, clearcut delirium).",
+    "new": "recommends against initiating empiric treatment for UTI when clinical criteria for UTI are not met and there are no warning signs (ie, evidence of systemic infection, such as fever, rigors/chills, unstable vitals, or new-onset, clear-cut delirium).",
+    "edits": [
+      [
+        233,
+        233,
+        233,
+        234
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u231",
+    "old": "Risk factors for non-E coli UTIs in community-dwelling older adults include male gender, severe clinical presentation (eg, symptoms more than 7 days, documented or reported fever, nausea or vomiting, flank pain), those with a history of UTI in the past 12 months, history of diabetes mellitus, previous failure of trimethoprimsulfamethoxazole (TMP/SMX) for treatment of UTI, or patients with functional or anatomical abnormalities.",
+    "new": "Risk factors for non-E coli UTIs in community-dwelling older adults include male gender, severe clinical presentation (eg, symptoms more than 7 days, documented or reported fever, nausea or vomiting, flank pain), those with a history of UTI in the past 12 months, history of diabetes mellitus, previous failure of trimethoprim-sulfamethoxazole (TMP/SMX) for treatment of UTI, or patients with functional or anatomical abnormalities.",
+    "edits": [
+      [
+        326,
+        326,
+        326,
+        327
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u217",
+    "old": "Furthermore, almost all adults with a chronic catheter will have bacteriuria and pyuria making it difficult to distinguish between catheterassociated asymptomatic bacteriuria (CA-ASB) and CAUTI in patients with nonspecific symptoms.",
+    "new": "Furthermore, almost all adults with a chronic catheter will have bacteriuria and pyuria making it difficult to distinguish between catheter-associated asymptomatic bacteriuria (CA-ASB) and CAUTI in patients with nonspecific symptoms.",
+    "edits": [
+      [
+        139,
+        139,
+        139,
+        140
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u215",
+    "old": "Presentation CAUTI is the most common health care– associated infection.",
+    "new": "Presentation CAUTI is the most common health care–associated infection.",
+    "edits": [
+      [
+        50,
+        51,
+        50,
+        50
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u193",
+    "old": "Both original McGeer and revised McGeer criteria were developed to perform surveillance in nursing homes and therefore are not recommended for clinical decisionmaking.",
+    "new": "Both original McGeer and revised McGeer criteria were developed to perform surveillance in nursing homes and therefore are not recommended for clinical decision-making.",
+    "edits": [
+      [
+        160,
+        160,
+        160,
+        161
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u74",
+    "old": "Catheter-associated UTI (CAUTI) refers to patients with an indwelling urethral, suprapubic, or intermittent catheterization with signs or symptoms compatible with UTI (ie, fever, rigors/chills, clear-cut delirium with no other identified cause, suprapubic tenderness, flank pain/costovertebral angle tenderness, pelvic or perineal discomfort/pain); OR signs or symptoms localizing to genitourinary tract (eg, dysuria, urgency, frequency, gross hematuria, suprapubic tenderness, or flank pain/ costovertebral angle tenderness) in patients whose catheters have been removed within the previous 48 hours with no other identified source of infection, ALONG WITH greater than or equal to 105 cfu/mL of one or more bacterial species in a single catheter urine specimen.",
+    "new": "Catheter-associated UTI (CAUTI) refers to patients with an indwelling urethral, suprapubic, or intermittent catheterization with signs or symptoms compatible with UTI (ie, fever, rigors/chills, clear-cut delirium with no other identified cause, suprapubic tenderness, flank pain/costovertebral angle tenderness, pelvic or perineal discomfort/pain); OR signs or symptoms localizing to genitourinary tract (eg, dysuria, urgency, frequency, gross hematuria, suprapubic tenderness, or flank pain/costovertebral angle tenderness) in patients whose catheters have been removed within the previous 48 hours with no other identified source of infection, ALONG WITH greater than or equal to 105 cfu/mL of one or more bacterial species in a single catheter urine specimen.",
+    "edits": [
+      [
+        492,
+        493,
+        492,
+        492
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u11",
+    "old": "Distinguishing ASB and symptomatic UTI is problematic. Many older adults do not present with localized genitourinary symptoms required by guidelines to diagnose a symptomatic infection, and the baseline prevalence of bacteriuria is high. a. Clinicians should NOT screen older adults for ASB and those with ASB should NOT be treated with antibiotics; the only exception being older adults undergoing invasive urologic procedures. b. In older adults with vague, nonspecific symptoms in either communitydwelling or PALTC settings (eg, behavioral changes exclusive of delirium, functional decline, falls, anorexia), a short period of observation for the evolution of symptoms along with hydration and evaluation for alternative diagnoses should be the first management strategy as it does NOT lead to worse outcomes in those eventually proven to have UTI when compared to empiric, immediate antibiotic therapy.",
+    "new": "Distinguishing ASB and symptomatic UTI is problematic. Many older adults do not present with localized genitourinary symptoms required by guidelines to diagnose a symptomatic infection, and the baseline prevalence of bacteriuria is high. a. Clinicians should NOT screen older adults for ASB and those with ASB should NOT be treated with antibiotics; the only exception being older adults undergoing invasive urologic procedures. b. In older adults with vague, nonspecific symptoms in either community-dwelling or PALTC settings (eg, behavioral changes exclusive of delirium, functional decline, falls, anorexia), a short period of observation for the evolution of symptoms along with hydration and evaluation for alternative diagnoses should be the first management strategy as it does NOT lead to worse outcomes in those eventually proven to have UTI when compared to empiric, immediate antibiotic therapy.",
+    "edits": [
+      [
+        500,
+        500,
+        500,
+        501
+      ]
+    ]
+  },
+  {
+    "chapter": "106",
+    "id": "u50",
+    "old": "Optimal management of UTI in this population is challenging in the face of diagnostic uncertainty, concerns with excess antimicrobial use, and increasing antimicrobial resistance in the community and postacute/ long-term care (PALTC) settings.",
+    "new": "Optimal management of UTI in this population is challenging in the face of diagnostic uncertainty, concerns with excess antimicrobial use, and increasing antimicrobial resistance in the community and postacute/long-term care (PALTC) settings.",
+    "edits": [
+      [
+        210,
+        211,
+        210,
+        210
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u327",
+    "old": "Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (p377).",
+    "new": "Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (pp376–377).",
+    "edits": [
+      [
+        101,
+        101,
+        101,
+        106
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u320",
+    "old": "Current practice: Warfarin bridging. most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk.",
+    "new": "Current practice — Warfarin bridging: Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk.",
+    "edits": [
+      [
+        16,
+        17,
+        16,
+        18
+      ],
+      [
+        35,
+        36,
+        36,
+        37
+      ],
+      [
+        37,
+        38,
+        38,
+        39
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u214",
+    "old": "Confirm hemostasis before resumption (p380).",
+    "new": "Confirm hemostasis before resumption.",
+    "edits": [
+      [
+        36,
+        43,
+        36,
+        36
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u213",
+    "old": "The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk.",
+    "new": "The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk (p380).",
+    "edits": [
+      [
+        159,
+        159,
+        159,
+        166
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u313",
+    "old": "Stress hyperglycemia increases infectious risk and merits monitoring.",
+    "new": "Stress hyperglycemia may increase infectious risk and merits monitoring.",
+    "edits": [
+      [
+        21,
+        21,
+        21,
+        25
+      ],
+      [
+        29,
+        30,
+        33,
+        33
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u298",
+    "old": "Table notes. the renal row literally prints “↓ Half-life of drugs cleared by the kidney” [sic]; do not use that arrow as a renal dosing rule.",
+    "new": "Table notes: The renal row literally prints “↓ Half-life of drugs cleared by the kidney” [sic]; do not use that arrow as a renal dosing rule.",
+    "edits": [
+      [
+        11,
+        12,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        13,
+        14
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u22",
+    "old": "Altered drug distribution, potential toxicity, greater frailty, reduced functional recovery",
+    "new": "Altered volume of distribution, potential toxicity, greater frailty, reduced functional recovery",
+    "edits": [
+      [
+        8,
+        10,
+        8,
+        11
+      ],
+      [
+        11,
+        12,
+        12,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u250",
+    "old": "The original Revised Cardiac Risk Index assigns one point for preoperative serum creatinine >2.0 mg/dL (Lee et al., 1999).",
+    "new": "The original Revised Cardiac Risk Index assigns one point for preoperative serum creatinine >2.0 mg/dL (Lee et al., 1999; related teaching).",
+    "edits": [
+      [
+        120,
+        120,
+        120,
+        138
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u293",
+    "old": "Pulmonary complications: aging reduces elastic recoil/diffusing capacity and weakens cough/gag protection; smoking and chronic lung disease add risk.",
+    "new": "Pulmonary complications: aging may reduce elastic recoil/diffusing capacity and cough/gag protection (from neurologic injury or respiratory-muscle weakness); smoking and chronic lung disease add risk.",
+    "edits": [
+      [
+        31,
+        31,
+        31,
+        35
+      ],
+      [
+        37,
+        38,
+        41,
+        41
+      ],
+      [
+        77,
+        85,
+        80,
+        80
+      ],
+      [
+        105,
+        105,
+        100,
+        156
+      ]
+    ]
+  },
+  {
+    "chapter": "27s",
+    "id": "u272",
+    "old": "The physical phenotype includes weight loss, weakness, exhaustion, low activity, and slow gait.",
+    "new": "The physical phenotype includes unintentional weight loss, weakness, exhaustion, low activity, and slow gait.",
+    "edits": [
+      [
+        31,
+        31,
+        31,
+        45
+      ]
+    ]
+  },
+  {
+    "chapter": "27",
+    "id": "u232",
+    "old": "Delirium is also a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant longterm reduction in cognitive function (see Chapter 58 on delirium).",
+    "new": "Delirium is also a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant long-term reduction in cognitive function (see Chapter 58 on delirium).",
+    "edits": [
+      [
+        133,
+        133,
+        133,
+        134
+      ]
+    ]
+  },
+  {
+    "chapter": "27",
+    "id": "u188",
+    "old": "Older adults may have very different goals for their surgery, so it is very important to have a shared decisionmaking process during the perioperative assessment and planning for older adults.",
+    "new": "Older adults may have very different goals for their surgery, so it is very important to have a shared decision-making process during the perioperative assessment and planning for older adults.",
+    "edits": [
+      [
+        111,
+        111,
+        111,
+        112
+      ]
+    ]
+  },
+  {
+    "chapter": "27",
+    "id": "u147",
+    "old": "Baseline renal insufficiency results in greater risk for volume and acidbase disturbances in the perioperative period.",
+    "new": "Baseline renal insufficiency results in greater risk for volume and acid-base disturbances in the perioperative period.",
+    "edits": [
+      [
+        72,
+        72,
+        72,
+        73
+      ]
+    ]
+  },
+  {
+    "chapter": "27",
+    "id": "u81",
+    "old": "All older adults need to be screened for nutritional risk before surgery because approximately onethird of older adults living in the community are at risk of being malnourished or are malnourished.",
+    "new": "All older adults need to be screened for nutritional risk before surgery because approximately one-third of older adults living in the community are at risk of being malnourished or are malnourished.",
+    "edits": [
+      [
+        98,
+        98,
+        98,
+        99
+      ]
+    ]
+  },
+  {
+    "chapter": "53s",
+    "id": "u172",
+    "old": "796, 798, 801–802).",
+    "new": "796–798, 801–802).",
+    "edits": [
+      [
+        3,
+        5,
+        3,
+        4
+      ]
+    ]
+  },
+  {
+    "chapter": "53s",
+    "id": "u222",
+    "old": "A screw that passes through the neck into the native head and joins a short nail in the proximal femur.",
+    "new": "A screw passes through the neck into the native head and joins a short nail in the proximal femur.",
+    "edits": [
+      [
+        7,
+        12,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "53",
+    "id": "u244",
+    "old": "Patients with less complex medical or rehabilitation needs, who are not able to participate in 3 hours/ day of rehabilitation but who otherwise have a functional decline that would benefit from rehabilitation and are unable to be discharged to home, can receive rehabilitation in the subacute SNF setting.",
+    "new": "Patients with less complex medical or rehabilitation needs, who are not able to participate in 3 hours/day of rehabilitation but who otherwise have a functional decline that would benefit from rehabilitation and are unable to be discharged to home, can receive rehabilitation in the subacute SNF setting.",
+    "edits": [
+      [
+        103,
+        104,
+        103,
+        103
+      ]
+    ]
+  },
+  {
+    "chapter": "53",
+    "id": "u156",
+    "old": "Deep breathing exercises with or without an incentive spirometer, early mobility, and use of physical and/ or pharmacologic approaches to reduce the risk of deep venous thrombosis should all be instituted.",
+    "new": "Deep breathing exercises with or without an incentive spirometer, early mobility, and use of physical and/or pharmacologic approaches to reduce the risk of deep venous thrombosis should all be instituted.",
+    "edits": [
+      [
+        106,
+        107,
+        106,
+        106
+      ]
+    ]
+  },
+  {
+    "chapter": "22s",
+    "id": "u10",
+    "old": "A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304).",
+    "new": "A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304–306).",
+    "edits": [
+      [
+        158,
+        158,
+        158,
+        162
+      ]
+    ]
+  },
+  {
+    "chapter": "22s",
+    "id": "u63",
+    "old": "A calcium-channel blocker can produce dependent edema, prompting a loop diuretic.",
+    "new": "A calcium-channel blocker can produce edema, prompting a loop diuretic.",
+    "edits": [
+      [
+        38,
+        48,
+        38,
+        38
+      ]
+    ]
+  },
+  {
+    "chapter": "22",
+    "id": "u409",
+    "old": "A periodic comprehensive review of the drug regimen that a patient is taking is an essential component of the medical care of an older adult; this process is referred to as medication reconciliation with the development of the best possible medication history, including OTC and herbal/ nutraceutical products as detailed earlier.",
+    "new": "A periodic comprehensive review of the drug regimen that a patient is taking is an essential component of the medical care of an older adult; this process is referred to as medication reconciliation with the development of the best possible medication history, including OTC and herbal/nutraceutical products as detailed earlier.",
+    "edits": [
+      [
+        286,
+        287,
+        286,
+        286
+      ]
+    ]
+  },
+  {
+    "chapter": "22",
+    "id": "u406",
+    "old": "For example, patients may not consider over-thecounter (OTC) products, ointments, vitamins, ophthalmic preparations, or herbal medicines to be drug therapies and thus, need to be specifically told to bring these therapies to the visit.",
+    "new": "For example, patients may not consider over-the-counter (OTC) products, ointments, vitamins, ophthalmic preparations, or herbal medicines to be drug therapies and thus, need to be specifically told to bring these therapies to the visit.",
+    "edits": [
+      [
+        47,
+        47,
+        47,
+        48
+      ]
+    ]
+  },
+  {
+    "chapter": "22",
+    "id": "u392",
+    "old": "Scott and colleagues have commented on the dangers of therapeutic inertia—whereby drugs continue to be prescribed in the absence of periodic review of net benefit— and therapeutic momentum, where more drugs are added in response to new but questionable indications, including unrecognized side effects arising from preexisting medications, potentially resulting in a prescribing cascade.",
+    "new": "Scott and colleagues have commented on the dangers of therapeutic inertia—whereby drugs continue to be prescribed in the absence of periodic review of net benefit—and therapeutic momentum, where more drugs are added in response to new but questionable indications, including unrecognized side effects arising from preexisting medications, potentially resulting in a prescribing cascade.",
+    "edits": [
+      [
+        163,
+        164,
+        163,
+        163
+      ]
+    ]
+  },
+  {
+    "chapter": "22",
+    "id": "u386",
+    "old": "Often, digoxin therapy has been prescribed for years for reasons that were not welldocumented.",
+    "new": "Often, digoxin therapy has been prescribed for years for reasons that were not well-documented.",
+    "edits": [
+      [
+        83,
+        83,
+        83,
+        84
+      ]
+    ]
+  },
+  {
+    "chapter": "22",
+    "id": "u100",
+    "old": "For example, the risk of fall-related injuries in older adults prescribed short half-life benzodiazepines and so-called “Z-drugs” (eg, zolpidem) may actually be similar to that of long-halflife benzodiazepines.",
+    "new": "For example, the risk of fall-related injuries in older adults prescribed short half-life benzodiazepines and so-called “Z-drugs” (eg, zolpidem) may actually be similar to that of long-half-life benzodiazepines.",
+    "edits": [
+      [
+        189,
+        189,
+        189,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "7s",
+    "id": "u4",
+    "old": "Multiple conditions, atypical presentations and uncertain prognosis complicate disease-specific recommendations (p110).",
+    "new": "Multiple conditions, atypical presentations and uncertain prognosis complicate disease-specific recommendations (p110–111).",
+    "edits": [
+      [
+        117,
+        117,
+        117,
+        121
+      ]
+    ]
+  },
+  {
+    "chapter": "7s",
+    "id": "u299",
+    "old": "Contrast-enhanced MRA sensitivity 95% and specificity 93%; CTA sensitivity 77% and specificity 95%; MRA alone may lead to inappropriate surgery in up to 1 in 7 patients (p112).",
+    "new": "Contrast-enhanced MRA sensitivity 95% and specificity 93%; CTA sensitivity 77% and specificity 95%; MRA may lead to inappropriate surgery in up to 1 in 7 patients (p112, Table 7-2).",
+    "edits": [
+      [
+        104,
+        110,
+        104,
+        104
+      ],
+      [
+        174,
+        174,
+        168,
+        179
+      ]
+    ]
+  },
+  {
+    "chapter": "7s",
+    "id": "u298",
+    "old": "Noninvasive imaging for 70%–99% symptomatic carotid stenosis (41 studies, 2,541 patients): Doppler ultrasound sensitivity 89% and specificity 84%; noncontrast MRA sensitivity 88% and specificity 84% (p112).",
+    "new": "Noninvasive imaging for 70%–99% symptomatic carotid stenosis (41 studies, 2,541 patients): Doppler ultrasound sensitivity 89% and specificity 84%; noncontrast MRA sensitivity 88% and specificity 84% (p112, Table 7-2).",
+    "edits": [
+      [
+        204,
+        204,
+        204,
+        215
+      ]
+    ]
+  },
+  {
     "chapter": "76s",
     "id": "u308",
     "old": "Low-dose digoxin targeting serum concentrations of 0.5 to 0.9 ng/mL reduced HF hospitalizations in HFrEF without reducing overall mortality (34.8% vs 35.1%) (p1182).",

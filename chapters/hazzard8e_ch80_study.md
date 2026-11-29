@@ -73,7 +73,7 @@ In December 2021 Q34, a 70-year-old lifelong nonsmoker develops slowly progressi
 
 - Refer suspected or confirmed IPF to pulmonology. Nintedanib and pirfenidone slow progression of restriction but do not reverse existing scarring; nausea and diarrhea may limit treatment (p1231).
 
-The benefit of nintedanib is a slower loss of FVC during follow-up. It does not imply that dyspnea will promptly improve or that existing scar disappears. Chronic steroids have no established survival benefit in stable IPF (p1231). Preventive antibiotics do not treat fibrosis.
+The benefit of nintedanib is slower progression of restriction in lung function studies. It does not imply that dyspnea will promptly improve or that existing scar disappears. Because IPF is primarily fibrotic, treatment centers on antifibrotics rather than chronic steroids or other immunosuppressants (p1231). Preventive antibiotics do not treat fibrosis.
 
 > Current practice (not the book): Oxygen corrects hypoxemia, but the mortality evidence for long-term oxygen in severely hypoxemic COPD cannot simply be applied to IPF. [ATS guideline on home oxygen, Question 4](https://doi.org/10.1164/rccm.202009-3608ST). ATS strongly recommends long-term oxygen for at least 15 hours/day for interstitial lung disease with severe chronic resting hypoxemia. The recommendation rests on very low-certainty evidence in ILD; direct COPD mortality trial data do not establish mortality benefit in IPF. [ATS home oxygen guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/).
 
@@ -87,7 +87,7 @@ The chapter lists gastrointestinal adverse effects, including nausea and diarrhe
 
 - IPF is primarily fibrotic: the chapter centers treatment on antifibrotics rather than chronic immunosuppression; consider transplant evaluation for suitable patients (p1231).
 
-Progression can continue despite treatment, and an abrupt deterioration can be life-threatening. Look for precipitants such as infection or pulmonary embolism. Consider transplant assessment early enough for an eligible patient to undergo evaluation. The chapter describes median survival after diagnosis in terms of a few years, with substantial variation between individuals (p1231).
+Progression can continue despite treatment, and an abrupt deterioration can be life-threatening. Look for precipitants such as infection or pulmonary embolism. Consider transplant assessment early enough for an eligible patient to undergo evaluation. The chapter describes expected median survival from diagnosis on the order of only a few years (p1231).
 
 > Current practice (not the book): **United States drug update.** The US label now also lists nerandomilast, a phosphodiesterase 4 inhibitor, for adults with IPF. FIBRONEER-IPF compared the change in FVC after 52 weeks. The adjusted mean loss was 106 mL with the 18 mg twice-daily regimen and 170 mL with placebo. The trial shows slower loss of capacity. [US prescribing information, August 2026, sections 1.1 and 14.1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391).
 
