@@ -154,7 +154,7 @@ Because the prevalence of Alzheimer disease, other dementias, and cognitive impa
 
 ![Table 8-4](hazzard8e_ch8_table-8-4_p122.webp)
 
-*Table 8-4 — printed p. 122.*
+*Table 8-4 — printed p. 122.* *[sic — the table prints "GPCOC", whereas the chapter text on p. 121 and the URL inside Table 8-4 give "GPCOG".]*
 
 receive more in-depth evaluation of memory, language, visual–spatial, and executive function.
 
@@ -212,7 +212,7 @@ Many older adults live on fixed incomes, and the rising costs of medical expense
 
 ![Table 8-5](hazzard8e_ch8_table-8-5_p125.webp)
 
-*Table 8-5 — printed p. 125.*
+*Table 8-5 — printed p. 125.* *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
 
 clinicians feel uncomfortable assessing the economic status of their patients, inquiring about financial stress including food insecurities may prompt referral to social work or other agencies and help prevent the associated poor health outcomes.
 
