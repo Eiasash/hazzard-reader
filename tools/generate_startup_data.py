@@ -45,10 +45,17 @@ def _extract_cram_key_numbers(src, manifest, evidence):
         match = re.search(r"^## Key numbers[ \t]*\n([\s\S]*?)(?=^## |^<nav\b[^>]*\bchapter-nav\b|\Z)", md, re.M)
         if not match:
             continue
+        body_md = match.group(1)
         body_md = re.sub(
-            r'(?:\n+[ \t]*>[ \t]*\*?\*?Current practice[\s\S]*|\n+<(?:div|aside|p)\b[^>]*\bclass="[^"]*\bnote\b[\s\S]*)\Z',
+            r"\n+[ \t]*>[ \t]*\*?\*?Current practice[^\n]*(?:\n[ \t]*>[^\n]*)*",
             "",
-            match.group(1),
+            body_md,
+            flags=re.I,
+        )
+        body_md = re.sub(
+            r'\n+<(?:div|aside|p)\b[^>]*\bclass="[^"]*\bnote\b[^"]*"[^>]*>[\s\S]*?</(?:div|aside|p)>',
+            "",
+            body_md,
             flags=re.I,
         ).strip()
         if body_md:

@@ -1,0 +1,77 @@
+name: Deploy runtime assets to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage runtime-only site artifact
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, shutil
+
+          root = pathlib.Path('.')
+          out = root / '_site'
+          if out.exists():
+              shutil.rmtree(out)
+          out.mkdir()
+
+          sw_text = (root / 'sw.js').read_text(encoding='utf-8')
+          sw_ver = re.search(r"CACHE_VERSION = '([^']+)'", sw_text).group(1)
+          manifest = json.loads((root / 'asset-list.json').read_text(encoding='utf-8'))
+          assert manifest['version'] == sw_ver, f"Version mismatch: {manifest['version']} != {sw_ver}"
+
+          for top in ('sw.js', 'asset-list.json'):
+              shutil.copy2(root / top, out / top)
+          (out / '.nojekyll').write_bytes(b'')
+
+          for entry in manifest['files']:
+              rel = entry['url'].removeprefix('./')
+              assert '..' not in pathlib.PurePosixPath(rel).parts, f"Unsafe path: {rel}"
+              src = root / rel
+              dst = out / rel
+              dst.parent.mkdir(parents=True, exist_ok=True)
+              data = src.read_bytes()
+              if src.suffix in {'.html', '.md', '.js', '.json', '.css', '.webmanifest'}:
+                  data = data.replace(b'\r\n', b'\n')
+              assert len(data) == entry['bytes'], f"Byte mismatch on {rel}"
+              assert hashlib.sha256(data).hexdigest() == entry['sha256'], f"SHA-256 mismatch on {rel}"
+              dst.write_bytes(data)
+
+          forbidden = ('CLAUDE.md', 'HISTORY.md', 'AGENTS.md', 'README.md', 'tools', 'data/mcq/all.json', 'data/mcq/official-overrides.json')
+          for f in forbidden:
+              assert not (out / f).exists(), f"Non-runtime path leaked into artifact: {f}"
+          print(f"Staged {len(manifest['files']) + 2} runtime files for {sw_ver}")
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

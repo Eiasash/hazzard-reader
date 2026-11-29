@@ -22,7 +22,7 @@
 .mcq-jump summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--accent)}
 .mcq-jump form{display:flex;gap:8px;flex-wrap:wrap;align-items:end;padding-bottom:8px}
 .mcq-jump label{display:grid;gap:4px}.mcq-jump select,.mcq-jump input,.mcq-jump button{min-height:44px;font:inherit;box-sizing:border-box;max-width:100%}.mcq-jump input{width:65px}
-.mcq-citations{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.mcq-citations .meta{flex-basis:100%;margin:0}.mcq-citations .meta:empty{display:none}
+.mcq-citations{display:block;margin:12px 0}.mcq-citations>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--accent);font:600 var(--type-label)/1.4 var(--ui)}.mcq-citations>.mcq-page-link{margin-top:6px;margin-inline-end:6px}.mcq-citations .meta{margin:4px 0 0}.mcq-citations .meta:empty{display:none}
 .mcq-page-link{min-height:44px;font:600 var(--type-label) var(--ui);color:var(--accent)}
 .mcq-page-unavailable{font:var(--type-label)/1.5 var(--ui);color:var(--muted)}
 #mcqViewport{position:absolute;inset:48px 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}

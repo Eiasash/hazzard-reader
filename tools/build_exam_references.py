@@ -45,10 +45,12 @@ def build(write=True):
     toc = {row['chapter']: row for row in read(DATA / 'hazzard8e-toc.json')['chapters']}
     pages, paragraphs = page_destinations(read(ROOT / 'manifest.json')['chapters'], toc)
     index = read(DATA / 'index.json')
+    prev_study = read(DATA / 'exam-references.json').get('study', {}) if (DATA / 'exam-references.json').exists() else {}
     study = {}
     for chapter in toc:
-        imported = read(DATA / (chapter + '.json')) if chapter in index else []
-        study[chapter] = dict(ids=[], before=sum(q['kind']=='past' for q in imported), past=0,
+        ch_file = DATA / (chapter + '.json')
+        before = sum(q['kind']=='past' for q in read(ch_file)) if chapter in index and ch_file.exists() else prev_study.get(chapter, {}).get('before', 0)
+        study[chapter] = dict(ids=[], before=before, past=0,
                               resolved=0, fallback=0, practice=0, chapterLinked=0)
 
     entries = {}

@@ -5,9 +5,12 @@ window.compileChapterLayout=function(root,chapter){
   const skip='bdi,script,style,textarea,input,option,svg,[data-reader-metadata],[data-bidi-edge]';
   const numeric=/\d+(?:[./]\d+)*(?:[ \t]*[–—−-][ \t]*\d+(?:[./]\d+)*)*[%‰]?/u;
   const latin=/\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:(?:[-–—−’'/_.:]|[ \t]+|,[ \t]+)[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*)*/u;
-  const section=/§{1,2}[ \t]*\d+[\u05d0-\u05ea]{0,3}(?:\((?:\d+|[\u05d0-\u05ea]{1,3})\))*(?:[ \t]*[,/–—-][ \t]*(?:§{1,2}[ \t]*)?\d+[\u05d0-\u05ea]{0,3}(?:\((?:\d+|[\u05d0-\u05ea]{1,3})\))*)*/u;
+  const subclause=/\((?:\d+|[\u05d0-\u05ea]{1,3})\)/.source;
+  const secUnit=/\d+(?:\.\d+)*[\u05d0-\u05ea]{0,3}/.source+'(?:'+subclause+')*';
+  const letRange=/(?<=[\u05d0-\u05ea])[ \t]*[–—−-][ \t]*[\u05d0-\u05ea]{1,2}(?![\u05d0-\u05ea])/.source;
+  const section=new RegExp('§{1,2}[ \t]*'+secUnit+'(?:[ \t]*[,/–—−-][ \t]*(?:(?:§{1,2}[ \t]*)?'+secUnit+'|(?:'+subclause+')+)|'+letRange+')*','u');
   const date=/\d{1,2}\.\d{1,2}\.\d{4}(?:,[ \t]*[a-z]+(?:\.[a-z]+)+)?/u;
-  const mixed=new RegExp(['\\((?:'+section.source+'|'+date.source+')\\)[.,]?',section.source,date.source,numeric.source,latin.source].join('|'),'gu');
+  const mixed=new RegExp(['\\((?:'+section.source+'|'+date.source+')\\)',section.source,date.source,numeric.source,latin.source].join('|'),'gu');
   const simple=new RegExp(['\\('+section.source+'\\)',section.source,numeric.source].join('|'),'gu');
   const dir=[],runs=[],edits=new Map();
   const escape=text=>text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');

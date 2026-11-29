@@ -1,5 +1,11 @@
 [
   {
+    "chapter": "76s",
+    "id": "u308",
+    "old": "Low-dose digoxin targeting serum concentrations of 0.5 to 0.9 ng/mL reduced HF hospitalizations in HFrEF without reducing overall mortality (34.8% vs 35.1%) (p1182).",
+    "new": "In the overall DIG trial in HFrEF, digoxin reduced HF hospitalizations by 28% without reducing overall mortality (34.8% vs 35.1%), whereas subsequent DIG analyses suggest low dosages achieving serum concentrations of 0.5 to 0.9 ng/mL may be associated with improved survival and a reduction in all-cause hospitalizations (p1182)."
+  },
+  {
     "chapter": "87s",
     "id": "u42",
     "old": "Lactulose/sorbitol — 15-30 mL/day; adds 1.9 BM/wk (p1376); sorbitol equally effective and cheaper.",
