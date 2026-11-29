@@ -32,7 +32,7 @@ Peripheral vascular disease (PVD) is primarily a disease of aging and is strongl
 
 3. The decision to intervene in a patient with claudication is a lifestyle choice and should be pursued only after a trial of exercise therapy has been performed.
 
-4. Intervention for patients with asymptomatic carotid artery stenosis utilizing carotid artery stenting (CAS) is not currently indicated due to the significant risk of perioperative stroke.
+4. Intervention for patients with asymptomatic carotid artery stenosis utilizing carotid artery stenting (CAS) is not currently **[p. 1210]** indicated due to the significant risk of perioperative stroke.
 
 5. Carotid endarterectomy is the generally accepted intervention for older patients with both asymptomatic and symptomatic carotid artery stenosis with CAS acceptable for patients with specific indications.
 
@@ -45,6 +45,8 @@ Peripheral vascular disease (PVD) is primarily a disease of aging and is strongl
 9. Chronic venous disorders of the lower extremities are present in over 30% of the population and are generally treated first with graduated compression stockings.
 
 10. Recent data support ablation of the saphenous vein as initial treatment in appropriate patients with venous stasis ulceration.
+
+*(Key Clinical Points 4 [cont.]–10 appear on p. 1210; the PERIPHERAL ARTERIAL DISEASE text below begins on p. 1209.)*
 
 ## PERIPHERAL ARTERIAL DISEASE
 

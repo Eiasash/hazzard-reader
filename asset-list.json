@@ -1,5 +1,5 @@
 {
-  "version": "v361",
+  "version": "v362",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -458,8 +458,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch107_other_viruses_human_immunodeficiency_virus_infection_and_herpes_zoster.md",
-      "sha256": "c434089b040e16733bdac16939e21f2901469ca19733954ad0e15603cf0b270e",
-      "bytes": 58137
+      "sha256": "b1509dee3930154d68cb7215f07a8e126e72f9c1bef9337205bc11852a737102",
+      "bytes": 58704
     },
     {
       "url": "./chapters/hazzard8e_ch107_study.md",
@@ -483,13 +483,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch108_influenza_covid_respiratory_viruses.md",
-      "sha256": "91640ba8fcb15595b512bd1eb01ab6ba77477a96c033dc31bec3de0b788c7b7a",
-      "bytes": 43906
+      "sha256": "7e7d535f924586326446c5bf28e61b952d7828c55047d476fccbfb1937c99725",
+      "bytes": 43978
     },
     {
       "url": "./chapters/hazzard8e_ch108_study.md",
-      "sha256": "4490d359b1f2a5da85f1cb3528662123b6fabd004cac990d77b8d9d07838d527",
-      "bytes": 16327
+      "sha256": "c762834adb37897279886ca35997b281977d9660fb742f1c3cc3c7503f5b3728",
+      "bytes": 16752
     },
     {
       "url": "./chapters/hazzard8e_ch108_table108-1_p1735.png",
@@ -523,13 +523,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch11_prevention_and_screening.md",
-      "sha256": "d3097f844315d562f8aee631400040fb47847a6b3dbd76d03e7bdc318b718012",
-      "bytes": 67440
+      "sha256": "a5aecb9e7074013821100bd303a263acd99984c52ad986e2d12774c05d0a0099",
+      "bytes": 67806
     },
     {
       "url": "./chapters/hazzard8e_ch11_study.md",
-      "sha256": "5d28ece39d12644a92942bca735960d9b4a8411034c1653efdfa7b98607817ae",
-      "bytes": 24459
+      "sha256": "7b80c8eda5cdb3dbe3eabae4f1a805c0c87a9875d9ceb038feff7df11c64774a",
+      "bytes": 24460
     },
     {
       "url": "./chapters/hazzard8e_ch11_table-11-1_p162.webp",
@@ -2298,13 +2298,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch39_study.md",
-      "sha256": "6565cf023e93cd1211f67693bafcfecda6eecdd4ca3a3996d25238353414a7ae",
-      "bytes": 29311
+      "sha256": "286e63ac031a9968e623165a90afe473041ac83ce31c0eb2b7828e39299dcca4",
+      "bytes": 29575
     },
     {
       "url": "./chapters/hazzard8e_ch39_systems_physiology_of_aging_and_selected_disorders_of_homeostasis.md",
-      "sha256": "e549ef9094bb3277b21d5c579282310c7e73d0610f2c86c6147dd2dda26d5963",
-      "bytes": 75776
+      "sha256": "e2819e3a4f707782946106d1d1d4858879ae9f4bb6cd17c8dc60e276d7d6e5cb",
+      "bytes": 76292
     },
     {
       "url": "./chapters/hazzard8e_ch39_table-39-1_p581.webp",
@@ -3758,8 +3758,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch69_study.md",
-      "sha256": "d6eb1dd2370c1ad4d3fc57f70fd2e7f4418553810d2de6e43c06fb3ab80bb53d",
-      "bytes": 26117
+      "sha256": "1780d9f4fee44c745d182d0c585fbfe42bdf75399fcc7379dac4fabb1b739f6d",
+      "bytes": 26194
     },
     {
       "url": "./chapters/hazzard8e_ch69_table-69-1_p1074.webp",
@@ -4043,8 +4043,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch74_coronary_heart_disease_and_dyslipidemia.md",
-      "sha256": "82c4b74b5eae9ba079d3465d59c398baa46da7340c562951660c7d74a00414f6",
-      "bytes": 78028
+      "sha256": "c764c6e83a92b039ae638edbcaa90026162a30b8a3a9002c8fa2ac2ace622d4d",
+      "bytes": 78104
     },
     {
       "url": "./chapters/hazzard8e_ch74_figure-74-1_p1134.webp",
@@ -4378,8 +4378,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch78_peripheral_vascular_disease.md",
-      "sha256": "0b6c1bfef040b5050a9a775d54c5dff0a7b51c5fb60d38c36f0416a8655e192a",
-      "bytes": 51025
+      "sha256": "fe7e8b605eaeff623db0e37f0adcce97723c85d5bdd475e564cabaf2b8c7e7de",
+      "bytes": 51160
     },
     {
       "url": "./chapters/hazzard8e_ch78_study.md",
@@ -4408,13 +4408,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch79_hypertension.md",
-      "sha256": "5f13e443b4396ae94e132c7372929133668be3f8cd4af16540f02fd13ef9ed2e",
-      "bytes": 46372
+      "sha256": "1931b3990b6f5c44e0406a0d11d83c4628df15c77d3469de0f16e9860448ee9b",
+      "bytes": 46473
     },
     {
       "url": "./chapters/hazzard8e_ch79_study.md",
-      "sha256": "e2a6d8fbd3c6c9a6842177b8a70e333ba1d8ecbd7901871c3a2047fb39d4d781",
-      "bytes": 19193
+      "sha256": "7629e1fd5221894d1815648e0b60456668c6b0cba92d94eab2bdde8783c8e7b4",
+      "bytes": 19062
     },
     {
       "url": "./chapters/hazzard8e_ch79_table-79-1_p1221.webp",
@@ -5093,8 +5093,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch89_breast_disease.md",
-      "sha256": "b27efaa9673a081593f2a8e88fc8acd8bb2d6857a9e554b787f4ee3d41d13945",
-      "bytes": 48876
+      "sha256": "d25c76cca10005353284850ca049605a9877586bcede199f4aedca3b6c756721",
+      "bytes": 48946
     },
     {
       "url": "./chapters/hazzard8e_ch89_figure-89-1_p1396.webp",
@@ -5168,13 +5168,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch8_principles_of_geriatric_assessment.md",
-      "sha256": "4f6cedb6c80c57df4b5fc34d34324c16638518785dcb97aa859c59b5df124018",
-      "bytes": 62888
+      "sha256": "766c6b6686d20c7189b78727f690ea565aaa7910878e474805b869b9fca2aa8c",
+      "bytes": 63278
     },
     {
       "url": "./chapters/hazzard8e_ch8_study.md",
-      "sha256": "3bbd761b85c27ffdace8f8fd33965c976cef03bac7f5022a92bc6bcf1f0c3a6e",
-      "bytes": 20101
+      "sha256": "e06464bccb2f1817b211795636971da8aff255def2e6b9781eb16eba55f1ccb7",
+      "bytes": 20168
     },
     {
       "url": "./chapters/hazzard8e_ch8_table-8-1_p119.webp",
@@ -5223,13 +5223,13 @@
     },
     {
       "url": "./chapters/hazzard8e_ch90_prostate_cancer.md",
-      "sha256": "cd99b284a8098bacf40ebedbbeaba169f4c13dc4ec9969cd4fab1821356bc9a6",
-      "bytes": 58828
+      "sha256": "5b08eaa832416a7a6ec19696a7ffb9151267b171109cfee1251afdc4cbf46371",
+      "bytes": 58895
     },
     {
       "url": "./chapters/hazzard8e_ch90_study.md",
-      "sha256": "d787e65600b1bfbfe802091cb60e96931c0a015114abdcae2015066fd4b243aa",
-      "bytes": 27658
+      "sha256": "38d86ea27478f2cf0018b466a7268b52ac50e2ad4119e654cc9cbbaff5d9801b",
+      "bytes": 27696
     },
     {
       "url": "./chapters/hazzard8e_ch90_table-90-1_p1411.webp",
@@ -5443,8 +5443,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch94_aging_of_the_hematopoietic_system_and_anemia.md",
-      "sha256": "33ee6d28617dea9df11546487fdccdf7fb41f2de6add1fe08165c1b720ec736b",
-      "bytes": 37101
+      "sha256": "82eaff492e94d964ad1232b544132b4b0a1dd33de582a0298bb2340710c03073",
+      "bytes": 37127
     },
     {
       "url": "./chapters/hazzard8e_ch94_figure-94-1_p1474.webp",
@@ -5473,8 +5473,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch94_study.md",
-      "sha256": "1ec0e3692e1f81e3a1c760f01ec79a68a7e24faafdb1722ea45a9643e6aa98f2",
-      "bytes": 15990
+      "sha256": "0a5bd0144529b3e06b9e7d7d1ca92f1a8cab25513287db45087ebaaf92a8a6fb",
+      "bytes": 16058
     },
     {
       "url": "./chapters/hazzard8e_ch94_table-94-1_p1480.webp",
@@ -5798,8 +5798,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch9_study.md",
-      "sha256": "36901ff9793414135ae25fd8fcf1769d7b6d20bcd3307605b500ce33f73e9c72",
-      "bytes": 30150
+      "sha256": "2cb2c82b716121d23e2f9c8d8abbbe291f0cfe68c793ebf12e30ccbf36f61c89",
+      "bytes": 30173
     },
     {
       "url": "./chapters/hazzard8e_ch9_table-9-10_p145.webp",
@@ -5958,8 +5958,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "d7888f4a389d16f53013482394029f4046b9bf864686db48fcbeee20d728c79c",
-      "bytes": 90670
+      "sha256": "9e0f90e746b392687db0eb81bde46ed77ad06c69fe9b690c2a9e65a9f5b801b4",
+      "bytes": 90975
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -6238,7 +6238,7 @@
     },
     {
       "url": "./data/chapter-layout/79.json",
-      "sha256": "6fa9ae0c1e27d22165f9219ea73c0b43885459f207b6c940287a31187ac448b3",
+      "sha256": "4b7d106e7c256aaf2d00c7ff1cc9506322b9d31ca3188ea49f71323da084bb96",
       "bytes": 575
     },
     {
@@ -6338,87 +6338,87 @@
     },
     {
       "url": "./data/drug-details/0.json",
-      "sha256": "edb75c1349648a712c103cef7fc3b7ccba3893c68b50ab1797919f4ba702c8cf",
-      "bytes": 540245
+      "sha256": "2388650f08f14ebaa28eb81d84c63965e569e2c37605c405321af4ff808ae331",
+      "bytes": 541925
     },
     {
       "url": "./data/drug-details/1.json",
-      "sha256": "8d6195e0b4b0ce43620c6cd7d9bac58e86ff3e597511a5ad5ee6d8f82461572f",
-      "bytes": 724262
+      "sha256": "c69b6dd58abb5448739fba876f8560966b4ee56a36a050b81f609e216e343f7f",
+      "bytes": 725893
     },
     {
       "url": "./data/drug-details/2.json",
-      "sha256": "28356043f90c3a8cf76b8e567a1f1339f068fc6e616f97e5be66348ba13db25d",
-      "bytes": 473719
+      "sha256": "375561542fb35d3c707fca36d7d13b4d519853c3c433c87fb77f6b80d0b8ae15",
+      "bytes": 474503
     },
     {
       "url": "./data/drug-details/3.json",
-      "sha256": "4ab9fc436cb3456197cab07a71c6fa1fcef253b56e661add3bd5b4aa13e6b794",
-      "bytes": 325696
+      "sha256": "014d45c4be3fa267abd109ab7dbaa4874426a032d2b2cdd3d92c593ef542c8ac",
+      "bytes": 325805
     },
     {
       "url": "./data/drug-details/4.json",
-      "sha256": "ae008a6c0728504094059bae1211ffa7b97ce7dd8c75c69ac8eae514dca3d03e",
-      "bytes": 549356
+      "sha256": "2639bcbf62b80eeebbb26cfa29835b8023a2980cc075220b93e58e6009989a15",
+      "bytes": 550114
     },
     {
       "url": "./data/drug-details/5.json",
-      "sha256": "4fd549310bfe2cb29bc8133b22e044b9b89b745314c2a135cf368508585d0cf5",
-      "bytes": 321078
+      "sha256": "9de96520b2d5d5612896338d24c4cf9778142227fce863eb6a8e5716952a770c",
+      "bytes": 321085
     },
     {
       "url": "./data/drug-details/6.json",
-      "sha256": "dcceb0d9ce6f8d3940c2621f056513cb4530cc264c64314acd5d0d9c1d42b2e2",
-      "bytes": 491047
+      "sha256": "7852880b79a0afff64bd178424615d8c4574f4036ba11f994a1dacbdea531a79",
+      "bytes": 492978
     },
     {
       "url": "./data/drug-details/7.json",
-      "sha256": "b3afe37c34d1aa48054ee8bc34d1d58feb999d99f2c3f05c602c3c01044086a1",
-      "bytes": 377208
+      "sha256": "9530910a5f1006ba02490fb0f0e346279680e3779ce3857c17077f993718d965",
+      "bytes": 377207
     },
     {
       "url": "./data/drug-details/8.json",
-      "sha256": "2bea587237f0f718d0c92dd3a8bd3c871bc9b6826b243dec66c186e1185dc257",
-      "bytes": 431153
+      "sha256": "687159e9ceaf91acea0f2e40f8a59d8b8966ea26cee70899be5ef9b0b2f7e6ed",
+      "bytes": 431793
     },
     {
       "url": "./data/drug-details/9.json",
-      "sha256": "563dafff45fbe61766919be1f19daac14249969e03989fdaec3403cb3d29448c",
-      "bytes": 346261
+      "sha256": "d30ef239c14ca934e9e0e1b5218af27ef84cd109ee9bc6d9883a02f185485e88",
+      "bytes": 346477
     },
     {
       "url": "./data/drug-details/a.json",
-      "sha256": "143076d43e5a7ae3c047e80b2fc2495151a15c57b2c5cd530eff8664f159aa46",
-      "bytes": 610353
+      "sha256": "6a5d307854157ea4fc0f69f8a550c9a18131006e5c40ccbfb3a3421ff0373d05",
+      "bytes": 610207
     },
     {
       "url": "./data/drug-details/b.json",
-      "sha256": "d802633202f97a08bd4757e61c26e7d3f1a20211495205c1bea980f31b9f238f",
+      "sha256": "3f393f4d80c2129d1c067cb250ab2ea5fd826c2e602fe453f54c59ec52ed5fb6",
       "bytes": 347602
     },
     {
       "url": "./data/drug-details/c.json",
-      "sha256": "8254f75a4efc1fe55386a8f176db26111231ed2964cfe1978077f65a25ab9d59",
-      "bytes": 578220
+      "sha256": "41bdd7552976b9c893a13cd05e45c0b05255a443fa67ab9f3db96209c2febec9",
+      "bytes": 578219
     },
     {
       "url": "./data/drug-details/d.json",
-      "sha256": "cafefc5fe353ef77e989484c3918dab22ef856b7c3a904fbeae0695724816671",
-      "bytes": 550434
+      "sha256": "ac9ccaba8686d090df923903af6557a727d18db3f910a1652b2d39339376bf12",
+      "bytes": 551165
     },
     {
       "url": "./data/drug-details/e.json",
-      "sha256": "f8eeda3efcc5c5b1637cc1a79d5eff15375187bfdaf32b575980d1e886fbbe70",
-      "bytes": 498653
+      "sha256": "5cd61cba62188911a420cb53433fbc35ca226336bb3947fed5f4390178d6d926",
+      "bytes": 498669
     },
     {
       "url": "./data/drug-details/f.json",
-      "sha256": "36f5d2f4a24c65c8523c054ed1ad10ad373f2c10cecd9151e8588b6d88289b45",
-      "bytes": 613998
+      "sha256": "7ce6992dca65bd682e1283ee91f2644e6c958bbcba8f9593abed9cec9546f73c",
+      "bytes": 615652
     },
     {
       "url": "./data/drug-lookup.json",
-      "sha256": "82e28cf41914f2e33c87a2bd803a27f6fc18879bf2525925a0a8682d38f8695e",
+      "sha256": "3273c8b176a9c95c2a792862438e1e9d75621a6aa4cd8ac7a02d3870a5e01efc",
       "bytes": 695636
     },
     {
@@ -9283,8 +9283,8 @@
     },
     {
       "url": "./data/memory-aids.json",
-      "sha256": "b0c5aac599fb38eb191dae4ae9d6d6a9c37ad874647486699e4d8ad074a8702a",
-      "bytes": 855691
+      "sha256": "436574f77c09f4bb514b50df04f77e4811e6b6b7628dc9a5a60228c3bf08d2bd",
+      "bytes": 1453235
     },
     {
       "url": "./data/reader-references/1.json",
@@ -9853,7 +9853,7 @@
     },
     {
       "url": "./index.html",
-      "sha256": "729344a384b3084934f24f8d525b806f9e8b8982e0e7abfb230b092004dbff0e",
+      "sha256": "f9ff87b8d2aeed509aefe249c6cba5c2969ac6f41164072e117fa2e17cd7c9bb",
       "bytes": 389329
     },
     {
@@ -9953,7 +9953,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "eddecc00df41e225372e4306ef78d9ef6b09fc1f950811eaa3fb643543e4fa35",
+      "sha256": "af1c71e310449af713c9808e4fc36338f8c1d3aef78f8a964ee80dfe4b5c1e03",
       "bytes": 11204
     },
     {

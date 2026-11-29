@@ -18,7 +18,7 @@ Study summary of Chapter 79 - Hypertension; the book and the full chapter are th
 
 <span data-exam-ids="mcq-7559bbef5d36d19293f61fdb" data-exam-read-page="1225" data-reader-metadata="exam"></span>
 
-**Treat the patient with uncomplicated stage 1 hypertension.** For stage 1 hypertension without diabetes or established cardiovascular or kidney disease, Table 79-3 starts with a six-month trial of exercise, sodium reduction and weight loss if overweight. Continue those measures if a medicine is added. Reassess risk and response: an established cardiovascular or renal indication can change the initial plan, and persistent pressure above the goal can justify a low-dose thiazide-type drug. A monthly reading by itself treats neither excess sodium nor inactivity (pp. 1224–1225).
+**Treat the patient with uncomplicated stage 1 hypertension.** For stage 1 hypertension without diabetes, Table 79-3 starts with a six-month trial of exercise, sodium reduction and weight loss if overweight. Continue those measures if a medicine is added. Reassess risk and response: an established cardiovascular or renal indication can change the initial plan, and persistent pressure above the goal can justify a low-dose thiazide-type drug. A monthly reading by itself treats neither excess sodium nor inactivity (pp. 1224–1225).
 
 <span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1225" data-reader-metadata="exam"></span>
 
@@ -40,7 +40,7 @@ Study summary of Chapter 79 - Hypertension; the book and the full chapter are th
 
 **150/110 in an 85-year-old is an unusual pattern.** Most older patients have essential hypertension, typically systolic-predominant. A marked or newly elevated diastolic pressure warrants particular attention to renovascular disease. A renal artery duplex can assess for stenosis. Check technique and the time course, review NSAIDs and corticosteroids, and look for target-organ injury. The history determines which additional tests will answer a clinical question (pp. 1222–1223).
 
-Sleep testing follows clues to obstructive sleep apnea, such as snoring and witnessed pauses. Spells of headache, sweating and palpitations raise suspicion of catecholamine excess. Progressive proximal weakness, bruising or broad purple striae can justify testing for hypercortisolism. These tests are targeted investigations. The published stem supplies only the blood-pressure pattern (p. 1222).
+Standard secondary-hypertension guidelines developed for younger patients also apply. Chapter 79 additionally highlights the high prevalence of sleep apnea in older hypertensive patients and notes that although pheochromocytoma is rare, autopsy data suggest its incidence rises with age (p. 1222).
 
 > Current practice (not the book): Use plasma free or urinary fractionated metanephrines for suspected catecholamine excess. Overnight dexamethasone suppression is one initial test for suspected hypercortisolism. [Pheochromocytoma guideline, recommendation 1.1](https://academic.oup.com/jcem/article/99/6/1915/2537399) · [Cushing syndrome guideline, recommendations 3.2–3.4](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome).
 
@@ -60,7 +60,7 @@ Sleep testing follows clues to obstructive sleep apnea, such as snoring and witn
 
 ## Choosing a drug when another condition matters
 
-**Previous myocardial infarction.** In a patient with hypertension and established coronary disease, ACE inhibition can address both blood pressure and secondary prevention. Follow creatinine and potassium after starting. Hazzard reserves beta blockers for compelling indications, specifically secondary prevention after MI or coronary artery disease, or treatment in selected patients with systolic dysfunction. Diabetes alone does not favor beta blockade, a diuretic in kidney disease is especially useful for volume overload, and verapamil or diltiazem can worsen reduced systolic function (pp. 1225–1226).
+**Compelling indications and drug-class cautions.** Hazzard reserves beta blockers for compelling indications, specifically secondary prevention after myocardial infarction, coronary artery disease, or selected patients with systolic dysfunction, and lists type 2 diabetes and glucose intolerance among beta-blocker cautions. Table 79-4 recommends ACE inhibitors and ARBs for CHF and type 2 diabetes (with caution or monitoring in renal insufficiency or renal artery stenosis) and calcium-channel antagonists for systolic hypertension and coronary artery disease (with caution in left ventricular dysfunction) (pp. 1225–1226).
 
 > Current practice (not the book): Long-term beta blockade for a prior MI may be reassessed after one year in patients without a prior or current LVEF ≤50%, angina, arrhythmia or uncontrolled hypertension. [AHA/ACC chronic coronary disease guideline, section 4.3.2](https://doi.org/10.1161/CIR.0000000000001168).
 
