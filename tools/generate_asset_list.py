@@ -97,8 +97,9 @@ for chapter in [*mcq_index, 'all']:
     # Numeric chapters use the catalogue; retain every question image and nonnumeric file.
     if chapter not in ('all', 'law') and not str(chapter).isdigit():
         paths.add(path)
-    for question in json.loads((ROOT / path).read_text(encoding='utf-8')):
-        paths.update(question['images'])
+    if (ROOT / path).exists():
+        for question in json.loads((ROOT / path).read_text(encoding='utf-8')):
+            paths.update(question['images'])
 self_graded_question = re.compile(
     r'^\*\*\d+\.\s+[\s\S]+?\*\*[ \t]*\n+[ \t]*<details><summary>[^<]*</summary>[\s\S]*?</details>',
     re.MULTILINE,

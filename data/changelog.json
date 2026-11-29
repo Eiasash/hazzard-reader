@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v352",
+      "date": "2026-11-29",
+      "changes": [
+        "Official-only daily review remembers completion across tabs and reloads; 16 practice questions and Chapter 76, Cram, Drug Index, and Israeli law citations refined against the book; steadier opening and scrolling on long Study, Read, and Cram pages."
+      ]
+    },
+    {
       "version": "v351",
       "date": "2026-11-29",
       "changes": [

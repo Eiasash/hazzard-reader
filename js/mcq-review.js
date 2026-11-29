@@ -107,13 +107,23 @@ window.HazzardReview = (() => {
   }
   function todayBatch(all, official=false){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
+    const pastSet=official?new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id))):null;
     let stored=null;
-    if(!official){
-      try{
-        const v=read();
-        if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0&&v.batch.ids.every(idOK))stored=v.batch;
-      }catch{}
-    }
+    try{
+      const v=read();
+      if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0&&v.batch.ids.every(idOK)){
+        if(!official){
+          stored=v.batch;
+        }else{
+          const officialIds=v.batch.ids.filter(id=>pastSet.has(id));
+          const allDueSet=new Set(catalogDue(all));
+          const allDoneInStored=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!allDueSet.has(id)).length;
+          if(officialIds.length===v.batch.ids.length||allDoneInStored>=dailySize()){
+            stored=officialIds.length?{...v.batch,ids:officialIds,answers:cleanBatchAnswers(officialIds,v.batch.answers),position:Math.min(v.batch.position,officialIds.length)}:null;
+          }
+        }
+      }
+    }catch{}
     const hist=history.state?.hazzardDueQueue;
     const validHist=hist?.scope===scope&&hist?.day===today&&Array.isArray(hist.ids)&&hist.ids.length>0&&hist.ids.every(idOK)?hist:null;
     const saved=stored||validHist;
@@ -141,15 +151,22 @@ window.HazzardReview = (() => {
     try{
       const v=read();
       if(scope==='official'){
-        if(v.batch?.day===batchDay&&v.batch.ids.length){
-          const mergedAns={...v.batch.answers,...cleanBatchAnswers(v.batch.ids,rawAnswers)};
-          if(JSON.stringify(mergedAns)!==JSON.stringify(v.batch.answers)){
-            v.batch={...v.batch,answers:mergedAns};
+        const idSet=new Set(ids);
+        const hasUnfinishedOther=v.batch?.day===batchDay&&v.batch.ids.some(id=>!idSet.has(id)&&!v.batch.answers[id]?.checked);
+        if(hasUnfinishedOther){
+          const mergedIds=[...v.batch.ids];
+          for(const id of ids){
+            if(rawAnswers?.[id]?.checked&&!mergedIds.includes(id)&&mergedIds.length<50)mergedIds.push(id);
+          }
+          const mergedAns={...v.batch.answers,...cleanBatchAnswers(mergedIds,rawAnswers)};
+          const updated={...v.batch,ids:mergedIds,answers:mergedAns,position:Math.min(v.batch.position,mergedIds.length)};
+          if(JSON.stringify(updated)!==JSON.stringify(v.batch)){
+            v.batch=updated;
             v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
             write(v);
           }
+          return;
         }
-        return;
       }
       const persisted={day:batchDay,ids,position,answers:cleanBatchAnswers(ids,rawAnswers)};
       if(!v.batch||JSON.stringify(v.batch)!==JSON.stringify(persisted)){

@@ -826,10 +826,12 @@ def build(destination=None, audit=None, book=None):
     for key_art in list(page_art):
         page_art[key_art]=dedup_page_art(page_art[key_art])
     sentence_cache={}
-    def whole_passage(excerpt,chapter,page):
+    def whole_passage(excerpt,chapter,page,source_type='prose'):
         # Check the text within its source paragraph before accepting what
         # appears to be a complete sentence: a clipped tail may also end in a period.
-        key=(chapter,page,excerpt)
+        if source_type=='print-only' and len(excerpt.split())<3:
+            return None
+        key=(chapter,page,excerpt,source_type)
         if key in sentence_cache:
             return sentence_cache[key]
         near=[p for n in (page,page-1,page+1) for p in reader_pages[(chapter,n)]]
@@ -883,39 +885,52 @@ def build(destination=None, audit=None, book=None):
                     continue
                 context=words(b['text'])
                 read,readspans=max(candidates,key=lambda v:len(context.intersection(words(v[0]['text']))))
-            s,e=readspans[0];excerpt=display_quote(item,read.get('printQuote') or read.get('sentence') or sentence_excerpt(read['text'],(s,e)))
-            passage={'passageId':b['chapter']+'-'+str(b['ordinal']), 'chapter':b['chapter'],'kind':b['kind'],
-                     'anchor':b['anchor'],'section':b['section'],'page':read['page'],'excerpt':excerpt}
-            passage['sourceType']=read.get('sourceType','prose')
-            if read.get('image'):
-                passage['image']=read['image']
-            if b is not read:
-                passage.update(readChapter=read['chapter'],readAnchor=read['anchor'])
-            # Search landings are only emitted for a contiguous substring of the
-            # rendered passage. Keep exact text and offsets, including case.
-            s,e=spans[0];selected=snippet(b['text'],(s,e))
-            offset=b['text'].find(selected)
-            if offset>=0 and offset<=s<e<=offset+len(selected) and selected in b['raw'] and b.get('searchable'):
-                passage['target']={'q':b['text'][s:e],'offset':s-offset}
-                if selected!=excerpt or b is not read:
-                    passage['target']['excerpt']=selected
-            if read['kind']=='chapter':
-                complete=whole_passage(excerpt,read['chapter'],read['page'])
-                if complete:
-                    if complete!=excerpt and 'target'in passage:passage['target'].setdefault('excerpt',excerpt)
-                    passage['excerpt']=complete
-                else:
-                    passage['sourceLocator']=True
-                    plates=page_art.get((read['chapter'],read['page']),[])
-                    if passage.get('image'):
-                        plates=[Path(passage['image']).name]
-                    if plates:passage['pageArt']=plates
-                    # A PDF cell can be split into many native blocks. Keep
-                    # one route to the verified page and its full-size plates.
-                    passage.pop('target',None)
-                    passage.pop('excerpt',None)
-                    passage.pop('image',None)
-            passages.append(passage)
+                span_pairs=[(spans[0], max(readspans,key=lambda sp:len(context.intersection(words(sentence_excerpt(read['text'],sp))))))]
+            elif b['kind']=='chapter' and len(spans)>1 and not read.get('printQuote') and not read.get('sentence'):
+                seen_sents=set()
+                span_pairs=[]
+                for sp in spans:
+                    sent=sentence_excerpt(read['text'],sp)
+                    if sent not in seen_sents:
+                        seen_sents.add(sent)
+                        span_pairs.append((sp,sp))
+            else:
+                span_pairs=[(spans[0],readspans[0])]
+            for sp_idx,(b_span,r_span) in enumerate(span_pairs):
+                s,e=r_span;excerpt=display_quote(item,read.get('printQuote') or read.get('sentence') or sentence_excerpt(read['text'],(s,e)))
+                pid=b['chapter']+'-'+str(b['ordinal'])+(f'-{sp_idx+1}' if sp_idx else '')
+                passage={'passageId':pid, 'chapter':b['chapter'],'kind':b['kind'],
+                         'anchor':b['anchor'],'section':b['section'],'page':read['page'],'excerpt':excerpt}
+                passage['sourceType']=read.get('sourceType','prose')
+                if read.get('image'):
+                    passage['image']=read['image']
+                if b is not read:
+                    passage.update(readChapter=read['chapter'],readAnchor=read['anchor'])
+                # Search landings are only emitted for a contiguous substring of the
+                # rendered passage. Keep exact text and offsets, including case.
+                s,e=b_span;selected=snippet(b['text'],(s,e))
+                offset=b['text'].find(selected)
+                if offset>=0 and offset<=s<e<=offset+len(selected) and selected in b['raw'] and b.get('searchable'):
+                    passage['target']={'q':b['text'][s:e],'offset':s-offset}
+                    if selected!=excerpt or b is not read:
+                        passage['target']['excerpt']=selected
+                if read['kind']=='chapter':
+                    complete=whole_passage(excerpt,read['chapter'],read['page'],passage['sourceType'])
+                    if complete:
+                        if complete!=excerpt and 'target'in passage:passage['target'].setdefault('excerpt',excerpt)
+                        passage['excerpt']=complete
+                    else:
+                        passage['sourceLocator']=True
+                        plates=page_art.get((read['chapter'],read['page']),[])
+                        if passage.get('image'):
+                            plates=[Path(passage['image']).name]
+                        if plates:passage['pageArt']=plates
+                        # A PDF cell can be split into many native blocks. Keep
+                        # one route to the verified page and its full-size plates.
+                        passage.pop('target',None)
+                        passage.pop('excerpt',None)
+                        passage.pop('image',None)
+                passages.append(passage)
         unique=[]
         locators={}
         for passage in passages:
