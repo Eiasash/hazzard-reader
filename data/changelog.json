@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v357",
+      "date": "2026-11-29",
+      "changes": [
+        "Last-week cram shows every chapter’s Key numbers and Memory aids, weakest first; each Study page opens with a collapsed Cram panel holding them."
+      ]
+    },
+    {
       "version": "v355",
       "date": "2026-11-29",
       "changes": [

@@ -1,37 +1,19 @@
 /* Last-week cram: one read-only page built from data the reader already has —
-   missed official questions, the error log, Israeli law cards and each study page's Key numbers. */
+   missed official questions, the error log, Israeli law cards, each Study page's Key numbers
+   (data/cram-key-numbers.json, generated from the Study pages by tools/generate_startup_data.py)
+   and data/memory-aids.json. The Study page's Cram panel is built by the same code. */
 window.HazzardCram = (() => {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-  let numbersPromise = null, lawPromise = null, ticket = 0;
-  const text = path => fetch(path).then(r => { if (!r.ok) throw Error('unavailable'); return r.text(); });
+  let numbersPromise = null, lawPromise = null, manifestPromise = null, ticket = 0;
   const json = path => fetch(path).then(r => { if (!r.ok) throw Error('unavailable'); return r.json(); });
-  function normalizeNumbers(raw) {
-    const arr = Array.isArray(raw) ? raw : Array.isArray(raw?.chapters) ? raw.chapters : Array.isArray(raw?.items) ? raw.items : null;
-    if (!arr) throw Error('invalid');
-    return arr.map(c => ({
-      id: String(c.id ?? c.chapter ?? c.number ?? '').replace(/s$/, ''),
-      title: c.title || ('Chapter ' + String(c.id ?? c.chapter ?? '')),
-      md: c.md ?? c.markdown ?? c.body ?? '',
-      html: c.html ?? ''
-    })).filter(c => c.id && (c.md || c.html));
-  }
   function keyNumbers() {
-    return numbersPromise ||= json('data/cram-key-numbers.json').then(normalizeNumbers).catch(() =>
-      json('manifest.json').then(async manifest => {
-        const titles = new Map(manifest.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
-        const studies = new Map(manifest.chapters.filter(c => c.kind === 'study').map(c => [String(c.number), c.file]));
-        const order = (manifest.examYieldOrder || []).map(String).filter(id => studies.has(id + 's'));
-        const out = [];
-        for (let i = 0; i < order.length; i += 8) {
-          const batch = await Promise.all(order.slice(i, i + 8).map(id => text('chapters/' + studies.get(id + 's')).then(md => {
-            const m = md.replace(/\r\n/g, '\n').match(/^## Key numbers[ \t]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
-            return m && m[1].trim() ? {id, title: titles.get(id) || 'Chapter ' + id, md: m[1].trim(), html: ''} : null;
-          }).catch(() => null)));
-          out.push(...batch.filter(Boolean));
-        }
-        return out;
-      })
-    ).catch(error => { numbersPromise = null; throw error; });
+    return numbersPromise ||= json('data/cram-key-numbers.json').then(rows => {
+      if (!Array.isArray(rows)) throw Error('invalid');
+      return new Map(rows.filter(c => c && c.id && c.md).map(c => [String(c.id), c]));
+    }).catch(error => { numbersPromise = null; throw error; });
+  }
+  function manifest() {
+    return manifestPromise ||= json('manifest.json').catch(error => { manifestPromise = null; throw error; });
   }
   function lawCards() {
     return lawPromise ||= Promise.all([
@@ -44,7 +26,7 @@ window.HazzardCram = (() => {
   }
   function formatLawInline(node, value, layout) {
     const runs = layout?.[value];
-    const heCount = (value.match(/[\u05d0-\u05ea]/g) || []).length;
+    const heCount = (value.match(/[א-ת]/g) || []).length;
     const enCount = (value.match(/[A-Za-z]/g) || []).length;
     const baseEn = runs?.[2] === 'en' || enCount > heCount;
     if (baseEn) {
@@ -53,7 +35,7 @@ window.HazzardCram = (() => {
       node.append(document.createTextNode(value));
       for (const child of [...node.childNodes]) {
         if (child.nodeType !== Node.TEXT_NODE) continue;
-        const pieces = child.data.split(/([\u0590-\u05ff]+(?:[ \t־’'"״׳-]+[\u0590-\u05ff]+)*)/gu);
+        const pieces = child.data.split(/([֐-׿]+(?:[ \t־’'"״׳-]+[֐-׿]+)*)/gu);
         if (pieces.length === 1) continue;
         const frag = document.createDocumentFragment();
         pieces.forEach((part, i) => {
@@ -121,6 +103,60 @@ window.HazzardCram = (() => {
     const prepared = String(md || '').replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g, (_, t) => '<strong>' + t.replace(/~/g, '&#126;') + '</strong>');
     return window.marked.parse(prepared);
   }
+  // One chapter body for Cram and the Study page panel: Key numbers, then memory aids collapsed.
+  function chapterBody(chapter, row, aids, onStudyPage) {
+    const frag = document.createDocumentFragment();
+    if (row) {
+      const numbers = document.createElement('div'); numbers.className = 'cram-numbers';
+      numbers.innerHTML = parseNumbersMarkdown(row.md);
+      frag.append(numbers);
+    }
+    if (aids.length) {
+      const box = document.createElement('details'); box.className = 'memory-aids';
+      if (onStudyPage) box.id = 'memory-aids';
+      const summary = document.createElement('summary'); summary.textContent = 'Memory aids · ' + aids.length;
+      const body = document.createElement('div'); body.className = 'memory-aids-body';
+      body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
+      box.append(summary, body);
+      frag.append(box);
+    }
+    return frag;
+  }
+  // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
+  async function studyPanel(copy, study) {
+    const chapter = study.replace(/s$/, '');
+    const panel = document.createElement('details');
+    panel.className = 'study-cram'; panel.id = 'study-cram'; panel.dataset.readerMetadata = 'cram-panel';
+    const summary = document.createElement('summary'); summary.textContent = 'Cram: key numbers and memory aids';
+    const body = document.createElement('div'); body.className = 'study-cram-body';
+    panel.append(summary, body);
+    async function fill() {
+      const [numbers, aidData] = await Promise.all([keyNumbers(), HazzardMemoryAids.load()]);
+      const row = numbers.get(chapter), aids = aidData.chapters[study] || [];
+      if (!row && !aids.length) return false;
+      body.replaceChildren(chapterBody(chapter, row, aids, true));
+      return true;
+    }
+    try {
+      if (!(await fill())) return null;
+    } catch {
+      const message = document.createElement('p'); message.setAttribute('role', 'alert');
+      message.textContent = 'Key numbers and memory aids could not load.';
+      const retry = document.createElement('button'); retry.type = 'button'; retry.textContent = 'Retry';
+      retry.onclick = () => fill().then(found => { if (!found) panel.remove(); }).catch(() => {});
+      body.replaceChildren(message, retry);
+    }
+    const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
+    if (title) title.after(panel); else copy.prepend(panel);
+    return panel;
+  }
+  function rankText(r) {
+    if (r.total === undefined) return '';
+    if (!r.total) return 'No official questions';
+    const exam = r.total + (r.total === 1 ? ' exam question' : ' exam questions');
+    if (r.answered >= 5) return exam + ' · ' + Math.round(100 * r.clean / r.answered) + '% first try';
+    return exam + ' · ' + (r.answered ? r.answered + ' answered, too few to score' : 'not tried yet');
+  }
   function section(title, body, id) { return '<section class="cram-section" id="cram-' + id + '"><h2>' + title + '</h2>' + body + '</section>'; }
   async function render(pane) {
     const mine = ++ticket, body = pane.querySelector('#cramBody'), countdown = pane.querySelector('#cramCountdown');
@@ -130,36 +166,47 @@ window.HazzardCram = (() => {
     const tags = new Map(HazzardPlan.TAGS), errors = HazzardPlan.errors();
     const errorList = errors.length ? '<ul class="rows cram-errors">' + errors.map(e => '<li><a href="?chapter=bank&amp;q=' + encodeURIComponent(e.id) + '"><span dir="auto">' + esc(e.rule || 'No rule written') + '</span><small>' + esc(tags.get(e.tag) || 'Not tagged') + '</small></a></li>').join('') + '</ul>' : '<p class="meta">Empty. After a wrong or unsure answer, tap why you missed it and write the rule.</p>';
     body.innerHTML = '<p class="meta" role="status">Loading cram sheet…</p>';
-    const [missedRes, lawRes, numRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers()]);
+    const [missedRes, lawRes, numRes, aidRes, manifestRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers(), HazzardMemoryAids.load(), manifest()]);
     if (mine !== ticket) return;
+    let rows = null, statusText = 'Study pages could not load. Reconnect and open again.';
+    if (numRes.status === 'fulfilled' && aidRes.status === 'fulfilled' && manifestRes.status === 'fulfilled') {
+      const numbers = numRes.value, aids = aidRes.value.chapters || {};
+      const titles = new Map(manifestRes.value.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
+      const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);
+      const yieldOrder = (manifestRes.value.examYieldOrder || []).map(String);
+      const ids = [...yieldOrder.filter(id => listed.has(id)), ...[...listed].filter(id => !yieldOrder.includes(id)).sort((a, b) => a - b), 'law'];
+      let order, note = 'weakest first: your first-try score against exam frequency, as in Statistics; chapters with fewer than 5 answers follow, exam yield breaks ties.';
+      try { order = await HazzardStats.cramOrder(ids); }
+      catch { order = ids.map(id => ({id})); note = 'in exam-yield order (your answers could not be read).'; }
+      if (mine !== ticket) return;
+      rows = order.map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
+      statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
+    }
     const missedHTML = missedRes.status === 'fulfilled'
       ? (missedRes.value.length ? '<p><a class="primary" href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + missedRes.value.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>')
       : '<p class="meta">The question record could not be read.</p>';
-    const lawStatusHTML = lawRes.status === 'fulfilled' ? '' : '<p class="meta" id="cramLawStatus">Law cards could not load. Reconnect and open again.</p>';
-    const list = numRes.status === 'fulfilled' ? numRes.value : null;
-    const numStatusText = list ? list.length + ' chapters, in exam-yield order.' : 'Study pages could not load. Reconnect and open again.';
-    const numbersCardsHTML = list ? list.map(c => '<details class="cram-card" data-cram-chapter="' + esc(c.id) + '"><summary>' + esc(c.id + ' · ' + c.title) + '</summary><div class="cram-numbers"></div></details>').join('') : '';
+    const cards = rows ? rows.map(r => '<details class="cram-card" data-cram-chapter="' + esc(r.id) + '"><summary><span class="cram-head"><span>' + esc(r.id === 'law' ? r.title : r.id + ' · ' + r.title) + '</span><small class="cram-rank">' + esc(rankText(r)) + '</small></span></summary><div class="cram-chapter"></div></details>').join('') : '';
     body.innerHTML = section('Official questions you missed', missedHTML, 'missed') +
       section('Your error log', errorList, 'errors') +
-      section('Israeli law', lawStatusHTML + '<div id="cramLaw"></div>', 'law') +
-      section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">' + esc(numStatusText) + '</p><div id="cramNumbers">' + numbersCardsHTML + '</div>', 'numbers');
-    if (lawRes.status === 'fulfilled') {
-      renderLawCards(body.querySelector('#cramLaw'), lawRes.value.cards, lawRes.value.layout);
-    }
-    if (list) {
-      const numbersHost = body.querySelector('#cramNumbers');
-      const byId = new Map(list.map(c => [String(c.id), c]));
-      numbersHost.addEventListener('toggle', event => {
-        const d = event.target;
-        if (!d.open || !d.matches?.('details[data-cram-chapter]')) return;
-        const slot = d.querySelector('.cram-numbers');
-        if (!slot || slot.dataset.rendered) return;
-        const c = byId.get(d.dataset.cramChapter);
-        if (!c) return;
-        slot.dataset.rendered = '1';
-        slot.innerHTML = (c.html || parseNumbersMarkdown(c.md)) + '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(c.id + 's') + '">Open the study page</a></p>';
-      }, true);
-    }
+      section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">' + esc(statusText) + '</p><div id="cramNumbers">' + cards + '</div>', 'numbers');
+    if (!rows) return;
+    const byId = new Map(rows.map(r => [r.id, r]));
+    body.querySelector('#cramNumbers').addEventListener('toggle', event => {
+      const d = event.target;
+      if (!d.open || !d.matches?.('details[data-cram-chapter]')) return;
+      const slot = d.querySelector(':scope > .cram-chapter');
+      if (!slot || slot.dataset.rendered) return;
+      const r = byId.get(d.dataset.cramChapter);
+      if (!r) return;
+      slot.dataset.rendered = '1';
+      if (r.id === 'law') {
+        if (lawRes.status === 'fulfilled') renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
+        else slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
+        return;
+      }
+      slot.replaceChildren(chapterBody(r.id, r.row, r.aids, false));
+      slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
+    }, true);
   }
-  return {render};
+  return {render, studyPanel};
 })();

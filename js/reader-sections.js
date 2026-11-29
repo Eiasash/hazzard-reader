@@ -8,6 +8,7 @@ window.HazzardSections = (() => {
     const heading = targets?.get(id);
     if (!heading) return false;
     if (heading.tagName === 'SUMMARY' && heading.parentElement?.tagName === 'DETAILS') heading.parentElement.open = true;
+    const cram = heading.closest('.study-cram'); if (cram) cram.open = true;
     land(heading);
     if (!heading.matches('summary,[tabindex]')) {
       heading.tabIndex = -1;
