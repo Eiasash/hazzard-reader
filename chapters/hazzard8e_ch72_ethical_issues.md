@@ -24,7 +24,7 @@ Health care professionals who work with older individuals in diverse settings su
 
 - Explore the concepts of substituted judgment versus best interest.
 
-- Gain insight into the experience of surrogate decisionmakers and potential for surrogate distress after making difficult medical decisions.
+- Gain insight into the experience of surrogate decision-makers and potential for surrogate distress after making difficult medical decisions.
 
 - Describe the indications for palliative sedation.
 
@@ -46,7 +46,7 @@ Health care professionals who work with older individuals in diverse settings su
 
 5. Making medical decisions for loved ones can be very stressful for surrogate decision-makers.
 
-6. Through a process of shared decisionmaking, patients or their surrogates share information about their goals and care preferences with clinicians, and their clinicians share pertinent medical information and make care recommendations based on the patient’s values and goals.
+6. Through a process of shared decision-making, patients or their surrogates share information about their goals and care preferences with clinicians, and their clinicians share pertinent medical information and make care recommendations based on the patient’s values and goals.
 
 7. Palliative sedation is a legal intervention of last resort to promote relief of intractable suffering for terminally ill patients who have comfort as their primary goal of care.
 
@@ -148,7 +148,7 @@ Question: What is the ethically justifiable option for the clinician after he ex
 
 In the past, when medicine was more paternalistic, physicians did not routinely inform patients of life-threatening diagnoses. The rationale for not sharing diagnoses, such as cancer, with patients was that this information would cause harm. However, most people want to know their diagnoses. A systematic review of 23 articles with over 9000 participants found that 91% of cognitively intact people and 85% of cognitively impaired people wanted to know if they had dementia. A second study found that there were no increases in rates of depression or anxiety after people learned of a dementia diagnosis.
 
-As medicine has moved from being paternalistic to being patient-centered, the practice of withholding information from patients decreased. In this era of patientcentered care, patients should be offered the opportunity to learn about their medical conditions. Patients also have the
+As medicine has moved from being paternalistic to being patient-centered, the practice of withholding information from patients decreased. In this era of patient-centered care, patients should be offered the opportunity to learn about their medical conditions. Patients also have the
 
 right to decline to hear about their conditions. In certain cultures, it is still standard to not share information about serious illness with patients, but with their family members (ie, familismo). In some cultures, there is a belief that talking about bad things will make them happen. Thus if a patient doesn’t want information, for any reason, giving this information without permission is not ethically justifiable, and could cause harm.
 
@@ -170,13 +170,13 @@ dementia, who might experience the emotional distress of receiving this diagnosi
 
 Mrs. S is an 82-year-old woman with mild dementia, coronary artery disease, hypertension, and peripheral vascular disease. She misses a meal in the dining room of her assisted living facility, and is found in her apartment lethargic and confused. She is sent to the hospital, admitted to the ICU, and diagnosed with urosepsis. She has a Physician Orders for Life-Sustaining Treatment (POLST) form, which accompanies her to the hospital, with preferences for Do Not Resuscitate status (DNR), Limited Additional Interventions, antibiotics to prolong life, and a trial of use of a feeding tube.
 
-Despite aggressive care in the ICU, she remains delirious. Over the next 2 weeks in the ICU, she suffers a nonST segment elevation MI, develops a pneumonia thought secondary to aspiration, and her kidney function worsens.
+Despite aggressive care in the ICU, she remains delirious. Over the next 2 weeks in the ICU, she suffers a non-ST segment elevation MI, develops a pneumonia thought secondary to aspiration, and her kidney function worsens.
 
 Her adult children, who are her legal decision-makers, are given regular updates, but are overwhelmed by the numerous medical decisions they are asked to make including: whether to insert a temporary feeding tube in her nose, followed later by whether to insert a more permanent tube in her stomach, and whether to start dialysis. Although they had initially told the ICU to do “everything” to make their mother better, short of resuscitating or intubating her, they begin to wonder if they are doing the right thing. They wonder how long their mother would want this level of care continued. During a routine meeting with the family, the ICU team uses the term “futile” and recommends that they change the goal of care to focus on maximizing their mother’s comfort.
 
 Question: What should the family and ICU team consider in deciding how to proceed?
 
-In older patients with chronic medical conditions, a multitude of medical decisions may arise during acute illness, and in the course of worsening of the chronic conditions. When patients are unable to make their own decisions, surrogates are called on to make these decisions. Decision-making for others can be stressful for surrogates, while knowledge of a loved one’s preferences can reduce the burden of decisionmaking for surrogates. In the case of Mrs. S, her children have attempted to implement her wishes, but her condition has worsened, and they are no longer sure of the right thing to do. In what follows, several decisions related to this case will be discussed.
+In older patients with chronic medical conditions, a multitude of medical decisions may arise during acute illness, and in the course of worsening of the chronic conditions. When patients are unable to make their own decisions, surrogates are called on to make these decisions. Decision-making for others can be stressful for surrogates, while knowledge of a loved one’s preferences can reduce the burden of decision-making for surrogates. In the case of Mrs. S, her children have attempted to implement her wishes, but her condition has worsened, and they are no longer sure of the right thing to do. In what follows, several decisions related to this case will be discussed.
 
 We operate under the notion that the patient possesses a fundamental legal and moral right to have his or her care preferences respected. Understanding any prior conversations or specific directives (such as her POLST form), and knowing her overall values, hopefully Mrs. S’s family would be able to speak on behalf of Mrs. S, as though they were relaying her explicit wishes, or “standing in her shoes.” This concept illustrates the ethical principle of substituted judgment. When such patient preferences are known, it is expected that the patient’s surrogate decision-maker would operate under this principle, communicating the patient’s wishes, and choosing the option that would best fit her stated care preferences.
 
@@ -214,7 +214,7 @@ His family and the nursing staff are distressed about his situation and their in
 
 Question: What are the ethically and legally appropriate options to reduce Mr. P’s suffering?
 
-In terminally ill patients such as Mr. P, questions may arise about ways to reduce his intractable suffering and promote his comfort at the very end of life, to ensure a peaceful death. His family may ask if there is something that could be done to end his suffering, such as euthanasia. Those taking care of him may wonder about the use of palliative sedation or physician aid in dying (PAD; also known as physicianassisted suicide) and whether alternative options exist. The differences between these entities can be confusing to families and clinicians, and are defined in Table 72-4.
+In terminally ill patients such as Mr. P, questions may arise about ways to reduce his intractable suffering and promote his comfort at the very end of life, to ensure a peaceful death. His family may ask if there is something that could be done to end his suffering, such as euthanasia. Those taking care of him may wonder about the use of palliative sedation or physician aid in dying (PAD; also known as physician-assisted suicide) and whether alternative options exist. The differences between these entities can be confusing to families and clinicians, and are defined in Table 72-4.
 
 ![Table 72-4](hazzard8e_ch72_table-72-4_p1104.webp)
 
@@ -242,7 +242,7 @@ The ethical distinction between palliative sedation and euthanasia has been deba
 
 examination of the medical record, as repeated doses and continuous infusions suggest palliative sedation, while one large dose or rapidly accelerating doses out of proportion to the level of immediate patient suffering may reflect an intention to hasten death. Other indications of inappropriate palliative sedation include inadequate communication and support between patients, relatives, and staff; inadequate evaluation of psychological distress and existential suffering; and inadequate monitoring. There are multiple published guidelines on appropriate indications, monitoring, and methods for palliative sedation, and most guidelines include the recommendation that cases in which this procedure is being considered should include a physician with expertise in palliative care.
 
-## BALANCING AUTONOMY AND SELFDETERMINATION WITH INDIVIDUAL AND SOCIETAL SAFETY DRIVING
+## BALANCING AUTONOMY AND SELF-DETERMINATION WITH INDIVIDUAL AND SOCIETAL SAFETY DRIVING
 
 ### Case
 
@@ -318,7 +318,7 @@ In early 2020, reports surfaced in Italy of rationing limited health care resour
 
 <a id="p1110"></a>**[p. 1110]**
 
-have identical scores on measures of physiological function such as the MSOFA (Modified Sequential Organ Failure Assessment) score. Although the MSOFA is not based on age, other assessments used to distinguish between patients during times of crisis, such as the 4C mortality score, weight age heavily. While it is the case that older adults with COVID-19 have a higher overall mortality rate than younger adults with COVID-19, the use of age per se to ration health care resources has been criticized because the use of age alone does not consider individual differences that contribute to short-term prognosis. Other arguments to ration health care resources based on age include longterm predicted life expectancy and utilitarian frameworks such as maximizing “life-years saved.” Long-term predicted life expectancy has been criticized in this context due to difficulty with prognosticating life expectancy and because, among underrepresented patients, it overlooks the fact that life expectancy may be shorter due to social determinants of health outside of patients’ control. The “life-years saved” approach does not consider individual differences among patients and instead withholds resources based on membership in a class (ie, one’s age group). Finally, the “fair innings” argument contends that older adults have a lesser claim on health care resources than younger adults since they have lived through more “innings.” However, opponents of this argument argue that value judgments about which “innings” of life are more important than others cannot be made. Although situations in which patients are truly tied after an exhaustive consideration of individual characteristics such as physiological parameters should be rare, promising approaches to settling these ties using assessments that are not based on age, such as the Clinical Frailty Scale, are gaining acceptance.
+have identical scores on measures of physiological function such as the MSOFA (Modified Sequential Organ Failure Assessment) score. Although the MSOFA is not based on age, other assessments used to distinguish between patients during times of crisis, such as the 4C mortality score, weight age heavily. While it is the case that older adults with COVID-19 have a higher overall mortality rate than younger adults with COVID-19, the use of age per se to ration health care resources has been criticized because the use of age alone does not consider individual differences that contribute to short-term prognosis. Other arguments to ration health care resources based on age include long-term predicted life expectancy and utilitarian frameworks such as maximizing “life-years saved.” Long-term predicted life expectancy has been criticized in this context due to difficulty with prognosticating life expectancy and because, among underrepresented patients, it overlooks the fact that life expectancy may be shorter due to social determinants of health outside of patients’ control. The “life-years saved” approach does not consider individual differences among patients and instead withholds resources based on membership in a class (ie, one’s age group). Finally, the “fair innings” argument contends that older adults have a lesser claim on health care resources than younger adults since they have lived through more “innings.” However, opponents of this argument argue that value judgments about which “innings” of life are more important than others cannot be made. Although situations in which patients are truly tied after an exhaustive consideration of individual characteristics such as physiological parameters should be rare, promising approaches to settling these ties using assessments that are not based on age, such as the Clinical Frailty Scale, are gaining acceptance.
 
 Although the principle of justice outweighs the principle of autonomy under conditions of resource scarcity, autonomy should still be respected. It is critically important to consider the role of advance care planning in ensuring that older adults’ preferences are honored even under these difficult conditions. Clinicians should engage in advance care planning conversations, but should be careful to avoid pressuring patients to make decisions for the sole purpose of conserving resources, regardless of whether the patient is healthy or ill at the time the advance care planning conversation occurs. Some have argued that adults should voluntarily relinquish their claim on health care resources to benefit younger generations, but this position is controversial and should not be assumed or imposed on older adults.
 
@@ -326,17 +326,17 @@ Although the principle of justice outweighs the principle of autonomy under cond
 
 American Medical Directors Association, 2008, White
 
-paper, The role of a facility ethics committee in decisionmaking at the end of life. Available at https://paltc.org/ amda-white-papers-and-resolution-position-statements/ role-facility-ethics-committee-decision-making. Accessed February 22, 2021. American Medical Association Code of Medical Ethics.
+paper, The role of a facility ethics committee in decision-making at the end of life. Available at https://paltc.org/amda-white-papers-and-resolution-position-statements/role-facility-ethics-committee-decision-making. Accessed February 22, 2021. American Medical Association Code of Medical Ethics.
 
 Chapter 5: Opinions on caring for patients at the end of life. Available at [https://www.ama-assn.org/system/files/2019-06/code-of-medical-ethics-chapter-5.pdf](<https://www.ama-assn.org/system/files/2019-06/code-of-medical-ethics-chapter-5.pdf>). Accessed February 7, 2021. American Medical Directors Association. 2016, Capacity for
 
-sexual consent in dementia in long-term care. Available at [https://paltc.org/amda-white-papers-and-resolutionposition-statements/capacity-sexual-consent-dementialong-term-care](<https://paltmed.org/sites/default/files/2023-10/White%20Paper%20A16%20%28Capacity%20for%20Sexual%20Consent%20in%20Dementia%20in%20LTC%29.pdf>). Accessed January 10, 2021. Baile W, Buckman R, Lenzi R, Glober G, Beale EA, Kudelka
+sexual consent in dementia in long-term care. Available at [https://paltc.org/amda-white-papers-and-resolution-position-statements/capacity-sexual-consent-dementia-long-term-care](<https://paltmed.org/sites/default/files/2023-10/White%20Paper%20A16%20%28Capacity%20for%20Sexual%20Consent%20in%20Dementia%20in%20LTC%29.pdf>). Accessed January 10, 2021. Baile W, Buckman R, Lenzi R, Glober G, Beale EA, Kudelka
 
 AP. SPIKES—a six-step protocol for delivering bad news: application to the patient with cancer. Oncologist. 2000;5:302–311. Betz ME, McCourt AD, Vernick JS, Ranney ML, Maust DT,
 
 Wintemute GJ. Firearms and dementia: clinical considerations. Ann Intern Med. 2018;169(1):47–49. Clinician’s Guide to Assessing and Counseling Older Drivers.
 
-Fourth edition. American Geriatrics Society 2019. Available at https://geriatricscareonline.org/ProductAbstract/ clinicians-guide-to-assessing-and-counseling-olderdrivers-4th-edition/B047. Accessed February 22, 2021. Epstein, EG, Hamric AB. Moral distress, moral residue, and
+Fourth edition. American Geriatrics Society 2019. Available at https://geriatricscareonline.org/ProductAbstract/clinicians-guide-to-assessing-and-counseling-older-drivers-4th-edition/B047. Accessed February 22, 2021. Epstein, EG, Hamric AB. Moral distress, moral residue, and
 
 the crescendo effect. J Clin Ethics. 2009;20(4):330–342. Farrell TW, Widera E, Rosenberg L, et al. AGS position
 

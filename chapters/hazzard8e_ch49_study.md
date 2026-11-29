@@ -32,7 +32,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 
 <span data-exam-ids="mcq-e8a56f26a86525647deb9581" data-reader-metadata="exam"></span>The man in the 2020 sitting walked with a frame before a week of hospital bed rest. That time course and pre-illness ability make the loss of mobility a rehabilitation problem as well as a reason to investigate the heart failure, intake and other contributors. Once clinically stable, begin at a level he can manage and progress with a therapist. Working against a gradually increased load trains neural recruitment and the muscle itself. Upper- and lower-limb resistance work at least twice a week is the chapter's prescription. Improvement often takes about three months. Walking or cycling can train endurance alongside it (pp734, 736–737).
 
-<span data-exam-ids="mcq-54abfb3201d262c46e1c4f83" data-reader-metadata="exam"></span>For an otherwise healthy older person, the chapter gives **1.0 to 1.2 g of protein per kilogram of body weight daily**. For someone weighing 70 kg, that is 70 to 84 g per day. Illness can raise needs to as much as 1.5 g/kg/day, depending on the clinical situation. Assess habitual meals and total energy intake, especially when training increases energy expenditure. Use a high-protein oral supplement if meals cannot cover the gap. Vitamin D can help with severe deficiency and some nutrition trials suggest effects of omega-3, leucine or HMB, but no supplement provides a training stimulus (p737).
+<span data-exam-ids="mcq-54abfb3201d262c46e1c4f83" data-reader-metadata="exam"></span>For an otherwise healthy older person, the chapter gives **1 to 1.2 g of protein per kilogram of body weight daily**. For someone weighing 70 kg, that is 70 to 84 g per day. Illness can raise needs to as much as 1.5 g/kg/day, depending on the clinical situation. Assess habitual meals and total energy intake, especially when training increases energy expenditure. Use a high-protein oral supplement if meals cannot cover the gap. Vitamin D can help with severe deficiency and some nutrition trials suggest effects of omega-3, leucine or HMB, but no supplement provides a training stimulus (p737).
 
 ## Israeli context
 
@@ -75,7 +75,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 > Current practice (not the book): The 2025 Asian consensus requires both low strength and low muscle mass for diagnosis and treats physical performance as an outcome. Use the criteria for the named framework. [AWGS 2025 consensus](https://pubmed.ncbi.nlm.nih.gov/41188603/)
 - **SDOC:** low grip strength and slow usual gait speed independently predict falls, mobility limitation, hip fracture, and mortality in community-dwelling older adults. DXA lean mass did not predict incident adverse outcomes, with or without body-size adjustment; SDOC recommends including strength and gait speed, excluding DXA low muscle mass from its definition (p732).
 - Definitions that use low mass alone can yield community prevalence as high as **40%**; definitions incorporating function give about **10–15%**. Incidence may exceed **3% per year**, but has been studied less (p732).
-- <cite class="study-locator">**Official-question navigation:** the mass/strength/performance measurement question cites this page; the book's detailed explanation of **BIA/DXA = mass, handgrip = strength, SPPB = performance** is on [p735](#p735). Do not swap these domains.</cite>
+- <cite class="study-locator">**Official-question navigation:** the mass/strength/performance measurement question cites this page; the book's detailed explanation of **BIA/DXA = mass, handgrip = strength, SPPB = performance** is on <a href="?chapter=49#p735">p735</a>. Do not swap these domains.</cite>
 
 <a id="p733"></a>**[p. 733]**
 
@@ -92,7 +92,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 - Aging impairs the balance of protein synthesis and breakdown: uptake falls, catabolism probably rises, and muscle is lost. Fast fibers and their satellite cells are particularly affected. Increasing extracellular and intra-/intermuscular fat produces **myosteatosis**. Mitochondrial dysfunction, altered IGF-1/mTOR/FoxO signaling, and altered gene expression are also implicated (p734).
 - Neural control changes contribute, but their relative importance is uncertain. Nutrition alone cannot correct neural impairment; exercise acts through both neural and muscular pathways. Muscle–bone endocrine communication is being studied. Coexisting osteoporosis and sarcopenia increase adverse outcomes; the chapter calls this **osteosarcopenia** (p734).
 - **SARC-F** asks about perceived strength, assistance walking, rising from a chair, climbing stairs and falls (Table 49-3, p734). Ch 51 p771 describes item 3 as difficulty transferring **from a chair or bed**. This means getting up from either surface; repositioning or moving around within the bed is a different task.
-- The book reports high sensitivity at a low cutoff **>1 point** and good specificity at a high cutoff **>4**. These are thresholds compared in the chapter. The usual positive SARC-F screen is **≥4/10** ([p771](?chapter=51#p771)). Screening has **not been proved cost-effective**, universally or in selected settings/populations. SARC-F can help in settings with a high expected prevalence, including geriatric clinics, hospital, rehabilitation, and nursing homes; modified versions may add calf circumference (p734).
+- The book reports high sensitivity at a low cutoff **>1 point** and good specificity at a high cutoff **>4** (p734). These are thresholds compared in the chapter. The usual positive SARC-F screen is **≥4/10** (Ch 51, [p771](?chapter=51#p771)). Screening has **not been proved cost-effective**, universally or in selected settings/populations. SARC-F can help in settings with a high expected prevalence, including geriatric clinics, hospital, rehabilitation, and nursing homes; modified versions may add calf circumference (p734).
 - Weakness, slow movement, visible wasting, falls, ADL difficulty, or difficulty rising from bed/chair can trigger assessment even without questionnaire screening. Under the chapter's EWGSOP2 pathway, first measure **handgrip strength** using a validated standardized protocol. A hydraulic Jamar dynamometer has the largest evidence base. Direct leg-strength testing requires more expensive equipment and lacks established population cutoffs; grip is a practical proxy (p734).
 
 <details data-claim="ch49-table49-3"><summary>Book table: SARC-F components (p734)</summary>
@@ -200,7 +200,7 @@ Perceived strength, assistance walking, rising from a chair, climbing stairs, an
 
 <details><summary>Answer</summary>
 
-The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is **4/10 or higher** ([p771](?chapter=51#p771)). Screening cost-effectiveness has not been established.
+The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is **4/10 or higher** (Ch 51, [p771](?chapter=51#p771)). Screening cost-effectiveness has not been established.
 
 </details>
 
@@ -270,6 +270,6 @@ Gait-speed improvement >0.1 m/s or SPPB improvement >1 point. Mass gain alone is
 
 ### Table 49-3 — existing book image
 
-[Hazzard 8e, Table 49-3, p.734](#p734)
+[Hazzard 8e, Table 49-3, p.734](?chapter=49#p734)
 
 [September 2024 Q65](?chapter=bank&q=mcq-59f85952926fe582c920abfa)

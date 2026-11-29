@@ -1,5 +1,1755 @@
 [
   {
+    "chapter": "30s",
+    "id": "u43",
+    "old": "Supplements and clinical outcomes. Dietary reference values describe requirements and upper limits. They do not justify high-dose supplementation without an indication. Observational associations between nutrient status and cognition are not proof that vitamins prevent dementia. The original AREDS combination slowed progression in selected eyes with existing macular degeneration. It did not prevent initial AMD or cataracts. Broad benefits for cancer or cardiovascular prevention have not been shown for routine vitamin supplementation in replete adults. Micronutrients, pp. 418–422.",
+    "new": "Supplements and clinical outcomes. Dietary reference values describe requirements and upper limits. They do not justify high-dose supplementation without an indication. Observational associations between nutrient status and cognition are not proof that vitamins prevent dementia. The original AREDS combination slowed progression in selected eyes with existing macular degeneration. It did not prevent initial AMD or cataracts. Broad benefits for cancer or cardiovascular prevention have not been shown for routine vitamin supplementation in replete adults. Micronutrients, pp. 418–421.",
+    "edits": [
+      [
+        584,
+        586,
+        584,
+        586
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u1032",
+    "old": "in relation to disease burden expressed in disabilityadjusted life years.",
+    "new": "in relation to disease burden expressed in disability-adjusted life years.",
+    "edits": [
+      [
+        53,
+        53,
+        53,
+        54
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u802",
+    "old": "The American Society for Parenteral and Enteral Nutrition favors the latter for patients who are severely malnourished or at high nutritional risk while noting that EN was better tolerated in mechanically ventilated ICU patients (eg, less vomiting, reduced use of prokinetic agents) and clinical outcomes were similar when feeding rates were kept low (10–30 mL/ hour, roughly 30% of target rate) for 6 days before increasing by 25 mL/hour every 6 hours as tolerated to target rate.",
+    "new": "The American Society for Parenteral and Enteral Nutrition favors the latter for patients who are severely malnourished or at high nutritional risk while noting that EN was better tolerated in mechanically ventilated ICU patients (eg, less vomiting, reduced use of prokinetic agents) and clinical outcomes were similar when feeding rates were kept low (10–30 mL/hour, roughly 30% of target rate) for 6 days before increasing by 25 mL/hour every 6 hours as tolerated to target rate.",
+    "edits": [
+      [
+        361,
+        362,
+        361,
+        361
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u738",
+    "old": "Oxandrolone, a synthetic testosterone derivative with an increased anabolic to androgenic effect ratio, has shown some utility for patients with weight loss in association with AIDS/ HIV or burns, and preliminary data also suggest benefit in patients with COPD.",
+    "new": "Oxandrolone, a synthetic testosterone derivative with an increased anabolic to androgenic effect ratio, has shown some utility for patients with weight loss in association with AIDS/HIV or burns, and preliminary data also suggest benefit in patients with COPD.",
+    "edits": [
+      [
+        182,
+        183,
+        182,
+        182
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u686",
+    "old": "This is particularly important in severe stress states (eg, sepsis, major injury) where protein catabolism can lead to LBM losses that approach 0.6 kg/ day.",
+    "new": "This is particularly important in severe stress states (eg, sepsis, major injury) where protein catabolism can lead to LBM losses that approach 0.6 kg/day.",
+    "edits": [
+      [
+        151,
+        152,
+        151,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u658",
+    "old": "Assessment of nutritional status by standard anthropometric, biochemical, and immunologic measures can be complex, as both nutrient intake and non -nutrition-related factors can affect these parameters (see preceding section on Assessment of Nutritional Status).",
+    "new": "Assessment of nutritional status by standard anthropometric, biochemical, and immunologic measures can be complex, as both nutrient intake and non-nutrition-related factors can affect these parameters (see preceding section on Assessment of Nutritional Status).",
+    "edits": [
+      [
+        146,
+        147,
+        146,
+        146
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u598",
+    "old": "Although in healthy individuals serum albumin has a halflife of approximately 20 days, during periods of acute physiologic stress (such as major surgery or sepsis), the serum concentration can decline by up to 30 g/L within a few days.",
+    "new": "Although in healthy individuals serum albumin has a half-life of approximately 20 days, during periods of acute physiologic stress (such as major surgery or sepsis), the serum concentration can decline by up to 30 g/L within a few days.",
+    "edits": [
+      [
+        56,
+        56,
+        56,
+        57
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u521",
+    "old": "Calcium carbonate is least expensive but should be consumed with food (although highfiber foods may reduce absorption somewhat).",
+    "new": "Calcium carbonate is least expensive but should be consumed with food (although high-fiber foods may reduce absorption somewhat).",
+    "edits": [
+      [
+        84,
+        84,
+        84,
+        85
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u488",
+    "old": "Folate supplementation alone may improve the macrocytosis and anemia in vitamin B12 deficiency, without correcting the ongoing neurologic disorder of vitamin B12 deficiency, and may even cause a more rapid neurologic/ cognitive deterioration.",
+    "new": "Folate supplementation alone may improve the macrocytosis and anemia in vitamin B12 deficiency, without correcting the ongoing neurologic disorder of vitamin B12 deficiency, and may even cause a more rapid neurologic/cognitive deterioration.",
+    "edits": [
+      [
+        217,
+        218,
+        217,
+        217
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u445",
+    "old": "Changes to the DRIs are often contentious, and they can have major medicolegal and financial implications for fortified foods and the supplement/ health food industry.",
+    "new": "Changes to the DRIs are often contentious, and they can have major medicolegal and financial implications for fortified foods and the supplement/health food industry.",
+    "edits": [
+      [
+        145,
+        146,
+        145,
+        145
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u427",
+    "old": "Since most fruits and vegetables contain less than 2 grams/serving total fiber and most refined grain products contain less than 1 gram/ serving, legumes, whole grains, and cereal brans should be substituted for other foods whenever possible in order to increase the amount of both kinds of fiber.",
+    "new": "Since most fruits and vegetables contain less than 2 grams/serving total fiber and most refined grain products contain less than 1 gram/serving, legumes, whole grains, and cereal brans should be substituted for other foods whenever possible in order to increase the amount of both kinds of fiber.",
+    "edits": [
+      [
+        136,
+        137,
+        136,
+        136
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u401",
+    "old": "The minimum daily intake for inactive adults in moderate climates is estimated to be between 1 and 3 L/ day; a reasonable target is roughly 30 mL/kg/day for most healthy older adults.",
+    "new": "The minimum daily intake for inactive adults in moderate climates is estimated to be between 1 and 3 L/day; a reasonable target is roughly 30 mL/kg/day for most healthy older adults.",
+    "edits": [
+      [
+        103,
+        104,
+        103,
+        103
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u377",
+    "old": "For this reason, some experts support the use of the Mediterraneanstyle diet, which promotes the use of olive oil, tree nuts, peanuts, fatty fish and other seafood, and white meat, and discourages intake of red and processed meats.",
+    "new": "For this reason, some experts support the use of the Mediterranean-style diet, which promotes the use of olive oil, tree nuts, peanuts, fatty fish and other seafood, and white meat, and discourages intake of red and processed meats.",
+    "edits": [
+      [
+        66,
+        66,
+        66,
+        67
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u368",
+    "old": "Alphalinolenic acid, a precursor of EPA, is found primarily in plant products such as soybeans, canola oil, flaxseed oil, and walnut oil.",
+    "new": "Alpha-linolenic acid, a precursor of EPA, is found primarily in plant products such as soybeans, canola oil, flaxseed oil, and walnut oil.",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u365",
+    "old": "Currently, nutritional labeling does not indicate the amount of omega-3 fatty acids that is contained in fresh fish; farmraised fish may have more or less omega-3 fatty acids than wild caught fish, depending on the food they are fed.",
+    "new": "Currently, nutritional labeling does not indicate the amount of omega-3 fatty acids that is contained in fresh fish; farm-raised fish may have more or less omega-3 fatty acids than wild caught fish, depending on the food they are fed.",
+    "edits": [
+      [
+        121,
+        121,
+        121,
+        122
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u363",
+    "old": "Although current recommendations call for the omega-3 derivatives of alphalinolenic acid to be at least 0.2 % of total food energy, many nutritionists suggest higher intakes due to their purported beneficial effects on metabolism.",
+    "new": "Although current recommendations call for the omega-3 derivatives of alpha-linolenic acid to be at least 0.2 % of total food energy, many nutritionists suggest higher intakes due to their purported beneficial effects on metabolism.",
+    "edits": [
+      [
+        74,
+        74,
+        74,
+        75
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u310",
+    "old": "The exercise intervention should include a combination of endurance and progressiveresistance muscle strength training and be tailored to the individual (see Chapter 54 for details).",
+    "new": "The exercise intervention should include a combination of endurance and progressive-resistance muscle strength training and be tailored to the individual (see Chapter 54 for details).",
+    "edits": [
+      [
+        83,
+        83,
+        83,
+        84
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u289",
+    "old": "In obese older adults, diet and exercise together can lead to clinically meaningful improvements in key metabolic parameters, physical performance, selfreported physical function, and quality of life; the beneficial effects are greater and the loss of both BMD and LBM less than with either intervention alone.",
+    "new": "In obese older adults, diet and exercise together can lead to clinically meaningful improvements in key metabolic parameters, physical performance, self-reported physical function, and quality of life; the beneficial effects are greater and the loss of both BMD and LBM less than with either intervention alone.",
+    "edits": [
+      [
+        152,
+        152,
+        152,
+        153
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u197",
+    "old": "Much greater losses in taste and smell occur in association with medication usage and other healthrelated concerns.",
+    "new": "Much greater losses in taste and smell occur in association with medication usage and other health-related concerns.",
+    "edits": [
+      [
+        98,
+        98,
+        98,
+        99
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u141",
+    "old": "This can occur through a number of mechanisms including disease-induced suppression of appetite, alteration of the normal swallowing mechanism, maldigestion or absorption, or loss of selffeeding ability.",
+    "new": "This can occur through a number of mechanisms including disease-induced suppression of appetite, alteration of the normal swallowing mechanism, maldigestion or absorption, or loss of self-feeding ability.",
+    "edits": [
+      [
+        187,
+        187,
+        187,
+        188
+      ]
+    ]
+  },
+  {
+    "chapter": "30",
+    "id": "u14",
+    "old": "Although the impact of excess weight (ie, body mass index [BMI] > 25 kg/m2) on longterm survival is highly controversial, there is a strong direct relationship between the level of obesity and the risk of developing disabling chronic diseases such as severe osteoarthritis, type 2 diabetes, and heart disease.",
+    "new": "Although the impact of excess weight (ie, body mass index [BMI] > 25 kg/m2) on long-term survival is highly controversial, there is a strong direct relationship between the level of obesity and the risk of developing disabling chronic diseases such as severe osteoarthritis, type 2 diabetes, and heart disease.",
+    "edits": [
+      [
+        83,
+        83,
+        83,
+        84
+      ]
+    ]
+  },
+  {
+    "chapter": "73s",
+    "id": "u51",
+    "old": "The chapter's exercise figures compare filling pressure, rate, EF, LV volume, and stroke volume across age groups and exercise stages, illustrating the reduced volume response underlying limited reserve. (Figures 73-8 and 73-9, p1128)",
+    "new": "The chapter's exercise figures compare filling pressure, rate, EF, LV volume, and stroke volume across age groups and exercise stages, illustrating the reduced volume response underlying limited reserve (note: the printed book swaps the scatter-plot artwork between Figure 73-4 on p1122 and Figure 73-8 on p1128, verifiable against Table 73-3 on p1126). (Figures 73-8 and 73-9, p1128)",
+    "edits": [
+      [
+        202,
+        202,
+        202,
+        352
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u516",
+    "old": "Reninangiotensin blockers inhibit the expression of proinflammatory mediators and attenuate adverse vascular remodeling, but definitive studies in normotensive older people are not available.",
+    "new": "Renin-angiotensin blockers inhibit the expression of proinflammatory mediators and attenuate adverse vascular remodeling, but definitive studies in normotensive older people are not available.",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u506",
+    "old": "Crosssectional studies show that markers of arterial stiffening are associated with frailty, as measured by both the Fried and Rockwood criteria.",
+    "new": "Cross-sectional studies show that markers of arterial stiffening are associated with frailty, as measured by both the Fried and Rockwood criteria.",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u424",
+    "old": "1128.",
+    "new": "1128. [sic — the book's printed plots show resting values matching Table 73-3 (p 1126), swapped with Figure 73-4 (p 1122)]",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        122
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u415",
+    "old": "LV endsystolic volume was higher, and ejection fraction was lower at peak exercise in the older subjects in most studies in which these were measured.",
+    "new": "LV end-systolic volume was higher, and ejection fraction was lower at peak exercise in the older subjects in most studies in which these were measured.",
+    "edits": [
+      [
+        6,
+        6,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u414",
+    "old": "volume in older adults could be because of higher endsystolic volume or lower end-diastolic volume.",
+    "new": "volume in older adults could be because of higher end-systolic volume or lower end-diastolic volume.",
+    "edits": [
+      [
+        53,
+        53,
+        53,
+        54
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u409",
+    "old": "The effect of aging on the FrankStarling mechanism and maximal stroke volume response to exercise depends on the age range examined.",
+    "new": "The effect of aging on the Frank-Starling mechanism and maximal stroke volume response to exercise depends on the age range examined.",
+    "edits": [
+      [
+        32,
+        32,
+        32,
+        33
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u408",
+    "old": "consumption in older subjects, younger subjects in whom exercise heart rate is limited, either by congenital complete heart block or by a β-adrenergic blockade, stroke volume is increased and partially compensates for the reduced heart rate via the Frank-Starling response (increased enddiastolic volume).",
+    "new": "consumption in older subjects, younger subjects in whom exercise heart rate is limited, either by congenital complete heart block or by a β-adrenergic blockade, stroke volume is increased and partially compensates for the reduced heart rate via the Frank-Starling response (increased end-diastolic volume).",
+    "edits": [
+      [
+        287,
+        287,
+        287,
+        288
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u357",
+    "old": "The responsiveness is decreased to some cardioactive drugs, including atropine, dobutamine, and other βadrenergic active agents, as noted above.",
+    "new": "The responsiveness is decreased to some cardioactive drugs, including atropine, dobutamine, and other β-adrenergic active agents, as noted above.",
+    "edits": [
+      [
+        103,
+        103,
+        103,
+        104
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u299",
+    "old": "Among healthy, community-dwelling individuals age 20 to 76 well-screened for CVD, a crosssectional assessment demonstrated higher pulmonary capillary wedge pressure and smaller LV size with increasing age suggesting worse diastolic function and alteration in LV relaxation (Figure 73-4).",
+    "new": "Among healthy, community-dwelling individuals age 20 to 76 well-screened for CVD, a cross-sectional assessment demonstrated higher pulmonary capillary wedge pressure and smaller LV size with increasing age suggesting worse diastolic function and alteration in LV relaxation (Figure 73-4).",
+    "edits": [
+      [
+        89,
+        89,
+        89,
+        90
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u259",
+    "old": "1122.",
+    "new": "1122. [sic — the book's printed plots show peak-exercise values matching Table 73-3 (p 1126), swapped with Figure 73-8 (p 1128)]",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        128
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u159",
+    "old": "Left ventricular and atrial size Changes in LV cavity size with aging have been a matter of debate, with some crosssectional studies demonstrating a decrease in LV internal diameter in systole and diastole with aging while others showing no change to an increase.",
+    "new": "Left ventricular and atrial size Changes in LV cavity size with aging have been a matter of debate, with some cross-sectional studies demonstrating a decrease in LV internal diameter in systole and diastole with aging while others showing no change to an increase.",
+    "edits": [
+      [
+        115,
+        115,
+        115,
+        116
+      ]
+    ]
+  },
+  {
+    "chapter": "73",
+    "id": "u146",
+    "old": "Neurohormonal signaling The two main pathways are the renin-angiotensin-aldosterone system (RAAS) and βadrenergic signaling.",
+    "new": "Neurohormonal signaling The two main pathways are the renin-angiotensin-aldosterone system (RAAS) and β-adrenergic signaling.",
+    "edits": [
+      [
+        103,
+        103,
+        103,
+        104
+      ]
+    ]
+  },
+  {
+    "chapter": "67s",
+    "id": "u9",
+    "old": "Clinicians tend to overestimate survival by 3-5-fold. Combine clinical information, cognition, function and prognostic indices; acknowledge uncertainty. (p. 1051)",
+    "new": "Clinicians tend to overestimate survival by 3-5-fold. Combine clinical information, cognition, function and prognostic indices; acknowledge uncertainty. (pp. 1051–1052)",
+    "edits": [
+      [
+        155,
+        155,
+        155,
+        156
+      ],
+      [
+        161,
+        161,
+        162,
+        167
+      ]
+    ]
+  },
+  {
+    "chapter": "67s",
+    "id": "u353",
+    "old": "1053–1054, Table 67-5).",
+    "new": "1053, Table 67-5).",
+    "edits": [
+      [
+        4,
+        9,
+        4,
+        4
+      ]
+    ]
+  },
+  {
+    "chapter": "67s",
+    "id": "u210",
+    "old": "Offer spiritual or community support in the form the person chooses (pp.",
+    "new": "Offer spiritual or community support in the form the person chooses (p.",
+    "edits": [
+      [
+        70,
+        71,
+        70,
+        70
+      ]
+    ]
+  },
+  {
+    "chapter": "67",
+    "id": "u315",
+    "old": "Washington, DC: The National Academies Press; 2011. https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbiangay-bisexual-and-transgender-people.aspx.",
+    "new": "Washington, DC: The National Academies Press; 2011. https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbian-gay-bisexual-and-transgender-people.aspx.",
+    "edits": [
+      [
+        120,
+        120,
+        120,
+        121
+      ]
+    ]
+  },
+  {
+    "chapter": "67",
+    "id": "u181",
+    "old": "LGBT persons also may face challenges during the bereavement process, particularly if in the case of a samesex relationship, the couple had not been openly acknowledged.",
+    "new": "LGBT persons also may face challenges during the bereavement process, particularly if in the case of a same-sex relationship, the couple had not been openly acknowledged.",
+    "edits": [
+      [
+        107,
+        107,
+        107,
+        108
+      ]
+    ]
+  },
+  {
+    "chapter": "67",
+    "id": "u62",
+    "old": "The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males) and survivors to age 65 live on average another 20 years (Figure 67-1).",
+    "new": "The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males [sic — the book’s own Figure 67-1, p1046, gives 76.3 years for males in 2019]) and survivors to age 65 live on average another 20 years (Figure 67-1).",
+    "edits": [
+      [
+        120,
+        120,
+        120,
+        198
+      ]
+    ]
+  },
+  {
+    "chapter": "67",
+    "id": "u60",
+    "old": "The typical death has been transformed from the nineteenthcentury picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from",
+    "new": "The typical death has been transformed from the nineteenth-century picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from",
+    "edits": [
+      [
+        58,
+        58,
+        58,
+        59
+      ]
+    ]
+  },
+  {
+    "chapter": "96s",
+    "id": "u250",
+    "old": "Age at least 70, cardiac or respiratory failure, acute ischemic stroke or infarction, acute infection or rheumatic disease, BMI over 30 and active hormone treatment each add 1.",
+    "new": "Age at least 70, cardiac or respiratory failure, acute ischemic stroke or myocardial infarction, acute infection or rheumatologic disease, BMI over 30 and active hormone treatment each add 1.",
+    "edits": [
+      [
+        74,
+        74,
+        74,
+        85
+      ],
+      [
+        112,
+        112,
+        123,
+        127
+      ]
+    ]
+  },
+  {
+    "chapter": "96s",
+    "id": "u237",
+    "old": "After unprovoked VTE, recurrence approached 20% at 2 years and 30% at 8 years in that cohort.",
+    "new": "After unprovoked VTE, recurrence approached 20% at 2 years and 30% at 8 years in the chapter.",
+    "edits": [
+      [
+        83,
+        85,
+        83,
+        84
+      ],
+      [
+        87,
+        88,
+        86,
+        86
+      ],
+      [
+        89,
+        90,
+        87,
+        91
+      ],
+      [
+        91,
+        92,
+        92,
+        92
+      ]
+    ]
+  },
+  {
+    "chapter": "96s",
+    "id": "u193",
+    "old": "In Table 96-6, signs of DVT and the judgment that PE is the most likely diagnosis each earn 3 points.",
+    "new": "In Table 96-6, signs or symptoms of DVT and an alternative diagnosis being less likely than PE each earn 3 points.",
+    "edits": [
+      [
+        22,
+        22,
+        22,
+        34
+      ],
+      [
+        32,
+        32,
+        44,
+        49
+      ],
+      [
+        33,
+        34,
+        50,
+        50
+      ],
+      [
+        35,
+        42,
+        51,
+        52
+      ],
+      [
+        43,
+        47,
+        53,
+        53
+      ],
+      [
+        49,
+        53,
+        55,
+        55
+      ],
+      [
+        54,
+        58,
+        56,
+        57
+      ],
+      [
+        59,
+        71,
+        58,
+        58
+      ],
+      [
+        81,
+        81,
+        68,
+        94
+      ]
+    ]
+  },
+  {
+    "chapter": "96s",
+    "id": "u10",
+    "old": "For newly diagnosed primary ITP within 3 months, platelets below 30 × 10^9/L and no or minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days (p1514).",
+    "new": "For newly diagnosed primary ITP within 3 months, platelets below 30 × 10⁹/L and no or minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days (p1514).",
+    "edits": [
+      [
+        72,
+        74,
+        72,
+        73
+      ]
+    ]
+  },
+  {
+    "chapter": "96s",
+    "id": "u44",
+    "old": "ITP is isolated thrombocytopenia below 100 × 10^9/L; incidence 2 to 5 per 100,000, increasing with age. Petechiae, purpura and epistaxis usually appear below 30 × 10^9/L (p1514).",
+    "new": "ITP is isolated thrombocytopenia below 100 × 10⁹/L; incidence 2 to 5 per 100,000, increasing with age. Petechiae, purpura and epistaxis usually appear below 30 × 10⁹/L (p1514).",
+    "edits": [
+      [
+        47,
+        49,
+        47,
+        48
+      ],
+      [
+        165,
+        167,
+        164,
+        165
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u352",
+    "old": "The Pulmonary Embolism Severity Index (PESI) and simplified PESI, both clinical prediction score for PE severity, are the bestvalidated scoring systems.",
+    "new": "The Pulmonary Embolism Severity Index (PESI) and simplified PESI, both clinical prediction score for PE severity, are the best-validated scoring systems.",
+    "edits": [
+      [
+        126,
+        126,
+        126,
+        127
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u251",
+    "old": "The molecular mechanisms of cancerassociated thrombosis remain an area of research.",
+    "new": "The molecular mechanisms of cancer-associated thrombosis remain an area of research.",
+    "edits": [
+      [
+        34,
+        34,
+        34,
+        35
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u176",
+    "old": "other countries) Adverse Event Reporting System at www .fda.gov/medwatch.",
+    "new": "other countries) Adverse Event Reporting System at www.fda.gov/medwatch.",
+    "edits": [
+      [
+        54,
+        55,
+        54,
+        54
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u164",
+    "old": "Given the potential sideeffects of corticosteroids, especially in older adults, close monitoring of the patient for hypertension, hyperglycemia, insomnia, depression, gastric irritation, myopathy, and osteoporosis is recommended.",
+    "new": "Given the potential side effects of corticosteroids, especially in older adults, close monitoring of the patient for hypertension, hyperglycemia, insomnia, depression, gastric irritation, myopathy, and osteoporosis is recommended.",
+    "edits": [
+      [
+        24,
+        24,
+        24,
+        25
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u108",
+    "old": "Petechiae (small capillary hemorrhages most commonly seen on the legs), epistaxis or gingival bleeding may be seen if there is a disorder of platelet number/ function or blood vessels.",
+    "new": "Petechiae (small capillary hemorrhages most commonly seen on the legs), epistaxis or gingival bleeding may be seen if there is a disorder of platelet number/function or blood vessels.",
+    "edits": [
+      [
+        157,
+        158,
+        157,
+        157
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u93",
+    "old": "Thrombin then converts fibrinogen to fibrin, and overlapping fibrin strands are cross- linked and stabilized by activated factor XIII (FXIIIa), resulting in stable thrombus formation.",
+    "new": "Thrombin then converts fibrinogen to fibrin, and overlapping fibrin strands are cross-linked and stabilized by activated factor XIII (FXIIIa), resulting in stable thrombus formation.",
+    "edits": [
+      [
+        86,
+        87,
+        86,
+        86
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u89",
+    "old": "The coagulation cascade may be divided into the intrinsic and extrinsic pathways and, in parallel, also considered in the context of a cell-based model of coagula- tion that occurs on the cell surface in four sequential phases, as illustrated on the left side of this panel and described in Table 96-1: (1) initiation, (2) amplification, (3) propagation, and (4) termination.",
+    "new": "The coagulation cascade may be divided into the intrinsic and extrinsic pathways and, in parallel, also considered in the context of a cell-based model of coagulation that occurs on the cell surface in four sequential phases, as illustrated on the left side of this panel and described in Table 96-1: (1) initiation, (2) amplification, (3) propagation, and (4) termination.",
+    "edits": [
+      [
+        162,
+        164,
+        162,
+        162
+      ]
+    ]
+  },
+  {
+    "chapter": "96",
+    "id": "u65",
+    "old": "Under normal physiologic con- ditions, this rapid, dynamic process is localized to the site of injury.",
+    "new": "Under normal physiologic conditions, this rapid, dynamic process is localized to the site of injury.",
+    "edits": [
+      [
+        28,
+        30,
+        28,
+        28
+      ]
+    ]
+  },
+  {
+    "chapter": "72s",
+    "id": "u15",
+    "old": "Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097).",
+    "new": "Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097, p1100).",
+    "edits": [
+      [
+        135,
+        135,
+        135,
+        142
+      ]
+    ]
+  },
+  {
+    "chapter": "72s",
+    "id": "u14",
+    "old": "Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (p1098).",
+    "new": "Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (pp1098, 1106–1107).",
+    "edits": [
+      [
+        140,
+        140,
+        140,
+        141
+      ],
+      [
+        144,
+        144,
+        145,
+        156
+      ]
+    ]
+  },
+  {
+    "chapter": "72s",
+    "id": "u186",
+    "old": "A life-years rule can perpetuate unequal life expectancy.",
+    "new": "Long-term life-expectancy rules can penalize shorter life expectancy driven by social determinants of health, and a “life-years saved” rule withholds resources by age group rather than individual differences.",
+    "edits": [
+      [
+        0,
+        6,
+        0,
+        4
+      ],
+      [
+        7,
+        46,
+        5,
+        15
+      ],
+      [
+        56,
+        56,
+        25,
+        207
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u593",
+    "old": "Available at https://geriatricscareonline.org/ProductAbstract/ clinicians-guide-to-assessing-and-counseling-olderdrivers-4th-edition/B047.",
+    "new": "Available at https://geriatricscareonline.org/ProductAbstract/clinicians-guide-to-assessing-and-counseling-older-drivers-4th-edition/B047.",
+    "edits": [
+      [
+        62,
+        63,
+        62,
+        62
+      ],
+      [
+        113,
+        113,
+        112,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u447",
+    "old": "Available at https://paltc.org/amda-white-papers-and-resolutionposition-statements/capacity-sexual-consent-dementialong-term-care.",
+    "new": "Available at https://paltc.org/amda-white-papers-and-resolution-position-statements/capacity-sexual-consent-dementia-long-term-care.",
+    "edits": [
+      [
+        63,
+        63,
+        63,
+        64
+      ],
+      [
+        115,
+        115,
+        116,
+        117
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u438",
+    "old": "Available at https://paltc.org/ amda-white-papers-and-resolution-position-statements/ role-facility-ethics-committee-decision-making.",
+    "new": "Available at https://paltc.org/amda-white-papers-and-resolution-position-statements/role-facility-ethics-committee-decision-making.",
+    "edits": [
+      [
+        31,
+        32,
+        31,
+        31
+      ],
+      [
+        85,
+        86,
+        84,
+        84
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u437",
+    "old": "paper, The role of a facility ethics committee in decisionmaking at the end of life.",
+    "new": "paper, The role of a facility ethics committee in decision-making at the end of life.",
+    "edits": [
+      [
+        58,
+        58,
+        58,
+        59
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u432",
+    "old": "Other arguments to ration health care resources based on age include longterm predicted life expectancy and utilitarian frameworks such as maximizing “life-years saved.”",
+    "new": "Other arguments to ration health care resources based on age include long-term predicted life expectancy and utilitarian frameworks such as maximizing “life-years saved.”",
+    "edits": [
+      [
+        73,
+        73,
+        73,
+        74
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u37",
+    "old": "BALANCING AUTONOMY AND SELFDETERMINATION WITH INDIVIDUAL AND SOCIETAL SAFETY DRIVING",
+    "new": "BALANCING AUTONOMY AND SELF-DETERMINATION WITH INDIVIDUAL AND SOCIETAL SAFETY DRIVING",
+    "edits": [
+      [
+        27,
+        27,
+        27,
+        28
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u305",
+    "old": "Those taking care of him may wonder about the use of palliative sedation or physician aid in dying (PAD; also known as physicianassisted suicide) and whether alternative options exist.",
+    "new": "Those taking care of him may wonder about the use of palliative sedation or physician aid in dying (PAD; also known as physician-assisted suicide) and whether alternative options exist.",
+    "edits": [
+      [
+        128,
+        128,
+        128,
+        129
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u229",
+    "old": "Decision-making for others can be stressful for surrogates, while knowledge of a loved one’s preferences can reduce the burden of decisionmaking for surrogates.",
+    "new": "Decision-making for others can be stressful for surrogates, while knowledge of a loved one’s preferences can reduce the burden of decision-making for surrogates.",
+    "edits": [
+      [
+        138,
+        138,
+        138,
+        139
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u221",
+    "old": "Over the next 2 weeks in the ICU, she suffers a nonST segment elevation MI, develops a pneumonia thought secondary to aspiration, and her kidney function worsens.",
+    "new": "Over the next 2 weeks in the ICU, she suffers a non-ST segment elevation MI, develops a pneumonia thought secondary to aspiration, and her kidney function worsens.",
+    "edits": [
+      [
+        51,
+        51,
+        51,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u193",
+    "old": "In this era of patientcentered care, patients should be offered the opportunity to learn about their medical conditions.",
+    "new": "In this era of patient-centered care, patients should be offered the opportunity to learn about their medical conditions.",
+    "edits": [
+      [
+        22,
+        22,
+        22,
+        23
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u21",
+    "old": "Through a process of shared decisionmaking, patients or their surrogates share information about their goals and care preferences with clinicians, and their clinicians share pertinent medical information and make care recommendations based on the patient’s values and goals.",
+    "new": "Through a process of shared decision-making, patients or their surrogates share information about their goals and care preferences with clinicians, and their clinicians share pertinent medical information and make care recommendations based on the patient’s values and goals.",
+    "edits": [
+      [
+        36,
+        36,
+        36,
+        37
+      ]
+    ]
+  },
+  {
+    "chapter": "72",
+    "id": "u9",
+    "old": "Gain insight into the experience of surrogate decisionmakers and potential for surrogate distress after making difficult medical decisions.",
+    "new": "Gain insight into the experience of surrogate decision-makers and potential for surrogate distress after making difficult medical decisions.",
+    "edits": [
+      [
+        54,
+        54,
+        54,
+        55
+      ]
+    ]
+  },
+  {
+    "chapter": "49s",
+    "id": "u23",
+    "old": "The book reports high sensitivity at a low cutoff >1 point and good specificity at a high cutoff >4. These are thresholds compared in the chapter. The usual positive SARC-F screen is ≥4/10 (p771). Screening has not been proved cost-effective, universally or in selected settings/populations. SARC-F can help in settings with a high expected prevalence, including geriatric clinics, hospital, rehabilitation, and nursing homes; modified versions may add calf circumference (p734).",
+    "new": "The book reports high sensitivity at a low cutoff >1 point and good specificity at a high cutoff >4 (p734). These are thresholds compared in the chapter. The usual positive SARC-F screen is ≥4/10 (Ch 51, p771). Screening has not been proved cost-effective, universally or in selected settings/populations. SARC-F can help in settings with a high expected prevalence, including geriatric clinics, hospital, rehabilitation, and nursing homes; modified versions may add calf circumference (p734).",
+    "edits": [
+      [
+        99,
+        99,
+        99,
+        106
+      ],
+      [
+        190,
+        190,
+        197,
+        204
+      ]
+    ]
+  },
+  {
+    "chapter": "49s",
+    "id": "u202",
+    "old": "For an otherwise healthy older person, the chapter gives 1.0 to 1.2 g of protein per kilogram of body weight daily.",
+    "new": "For an otherwise healthy older person, the chapter gives 1 to 1.2 g of protein per kilogram of body weight daily.",
+    "edits": [
+      [
+        58,
+        60,
+        58,
+        58
+      ]
+    ]
+  },
+  {
+    "chapter": "49",
+    "id": "u428",
+    "old": "The printed assertion about low intake reverses the direction of the association.]",
+    "new": "The printed assertion about low intake reverses the direction of the association and contradicts p733 of this chapter, where the lowest protein quartile shows higher age-related muscle mass loss.]",
+    "edits": [
+      [
+        80,
+        80,
+        80,
+        194
+      ]
+    ]
+  },
+  {
+    "chapter": "49",
+    "id": "u425",
+    "old": "Table 49-1 on this page describes their energy supply as anaerobic.]",
+    "new": "Table 49-1 on this page describes their energy supply as anaerobic and prints \"Slow\" [sic] for their fatigue resistance.]",
+    "edits": [
+      [
+        66,
+        66,
+        66,
+        119
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u8",
+    "old": "PMR produces symmetric neck/shoulder/hip-girdle pain and stiffness, often with constitutional symptoms; exclude myopathy, malignancy, infection and other rheumatic disease (p1601).",
+    "new": "PMR produces symmetric neck/shoulder/hip-girdle pain and stiffness, with constitutional symptoms in a third of patients; exclude myopathy, malignancy, infection and other rheumatic disease (p1601).",
+    "edits": [
+      [
+        68,
+        74,
+        68,
+        68
+      ],
+      [
+        101,
+        101,
+        95,
+        118
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u7",
+    "old": "For inflammatory myopathies, assess swallowing/lung involvement and malignancy; glucocorticoids with early steroid-sparing treatment require attention to infection, renal/hepatic disease and drug interactions (p1594–1595).",
+    "new": "For inflammatory myopathies, assess swallowing/lung involvement and malignancy; glucocorticoids with early steroid-sparing treatment require attention to infection, renal/hepatic disease and drug interactions (p1593–1595).",
+    "edits": [
+      [
+        214,
+        215,
+        214,
+        215
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u205",
+    "old": "Thyrotoxicosis can produce muscle wasting with relatively little CK elevation.",
+    "new": "Hyperthyroidism can produce marked proximal weakness, often out of proportion to muscle atrophy, with usually normal or minimally elevated CK.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        6
+      ],
+      [
+        5,
+        8,
+        10,
+        10
+      ],
+      [
+        9,
+        12,
+        11,
+        12
+      ],
+      [
+        14,
+        14,
+        14,
+        15
+      ],
+      [
+        28,
+        28,
+        29,
+        82
+      ],
+      [
+        34,
+        35,
+        88,
+        88
+      ],
+      [
+        36,
+        37,
+        89,
+        89
+      ],
+      [
+        38,
+        41,
+        90,
+        96
+      ],
+      [
+        47,
+        49,
+        102,
+        106
+      ],
+      [
+        50,
+        55,
+        107,
+        107
+      ],
+      [
+        58,
+        58,
+        110,
+        115
+      ],
+      [
+        59,
+        59,
+        116,
+        121
+      ],
+      [
+        60,
+        62,
+        122,
+        126
+      ],
+      [
+        63,
+        67,
+        127,
+        129
+      ],
+      [
+        74,
+        77,
+        136,
+        141
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u202",
+    "old": "1589–1592, Figure 100-1 and Table 100-1)",
+    "new": "1589–1591, Figure 100-1 and Table 100-1)",
+    "edits": [
+      [
+        8,
+        9,
+        8,
+        9
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u83",
+    "old": "1605–1606)",
+    "new": "1605)",
+    "edits": [
+      [
+        4,
+        9,
+        4,
+        4
+      ]
+    ]
+  },
+  {
+    "chapter": "100s",
+    "id": "u82",
+    "old": "ESR and CRP alone cannot distinguish relapse from other inflammation. (pp.",
+    "new": "ESR and CRP alone cannot distinguish relapse from other inflammation. (p.",
+    "edits": [
+      [
+        72,
+        73,
+        72,
+        72
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u603",
+    "old": "For patients with new-onset GCA who are at increased risk of developing glucocorticoidrelated adverse effects or complications, relapse, or prolonged therapy and in patients who experience relapse, tocilizumab should be instituted early on in the course of treatment.",
+    "new": "For patients with new-onset GCA who are at increased risk of developing glucocorticoid-related adverse effects or complications, relapse, or prolonged therapy and in patients who experience relapse, tocilizumab should be instituted early on in the course of treatment.",
+    "edits": [
+      [
+        86,
+        86,
+        86,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u505",
+    "old": "Methotrexate is the only immunosuppressive agent that has proved efficacious for PMR in randomized controlled trials and should be considered early in treatment of patients at increased risk of PMR relapse or glucocorticoidrelated side effects.",
+    "new": "Methotrexate is the only immunosuppressive agent that has proved efficacious for PMR in randomized controlled trials and should be considered early in treatment of patients at increased risk of PMR relapse or glucocorticoid-related side effects.",
+    "edits": [
+      [
+        223,
+        223,
+        223,
+        224
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u467",
+    "old": "Steroidresponsive, dorsal hand pitting edema occurs with hand and wrist synovitis, similar to that seen in RS3PE (remitting seronegative symmetric synovitis with pitting edema) syndrome is seen in up to 8%.",
+    "new": "Steroid-responsive, dorsal hand pitting edema occurs with hand and wrist synovitis, similar to that seen in RS3PE (remitting seronegative symmetric synovitis with pitting edema) syndrome is seen in up to 8%.",
+    "edits": [
+      [
+        7,
+        7,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u343",
+    "old": "In statin-exposed patients, this autoimmune myopathy shows no gender bias, but the risk for developing anti-HMGCR antibodies is strongly associated with the HLADRβ1*11:01 gene allele.",
+    "new": "In statin-exposed patients, this autoimmune myopathy shows no gender bias, but the risk for developing anti-HMGCR antibodies is strongly associated with the HLA-DRβ1*11:01 gene allele.",
+    "edits": [
+      [
+        160,
+        160,
+        160,
+        161
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u281",
+    "old": "Such drugs usually require a cofactor (eg, renal or hepatic insufficiency), some of which are agerelated.",
+    "new": "Such drugs usually require a cofactor (eg, renal or hepatic insufficiency), some of which are age-related.",
+    "edits": [
+      [
+        97,
+        97,
+        97,
+        98
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u163",
+    "old": "There are no current FDAapproved treatments for IIM and few randomized controlled trials to guide treatment.",
+    "new": "There are no current FDA-approved treatments for IIM and few randomized controlled trials to guide treatment.",
+    "edits": [
+      [
+        24,
+        24,
+        24,
+        25
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u133",
+    "old": "The prevalence of anti-HMGCR-positive IMNM ranges from 6% to 10% of IIMs, and anti-HMGCRpositive IMNM occurs more frequently in women older than 40 years.",
+    "new": "The prevalence of anti-HMGCR-positive IMNM ranges from 6% to 10% of IIMs, and anti-HMGCR-positive IMNM occurs more frequently in women older than 40 years.",
+    "edits": [
+      [
+        88,
+        88,
+        88,
+        89
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u130",
+    "old": "Most IMNMs are associated with anti-signal recognition particle (anti-SRP) or anti-3-hydroxy-3-methylglutarylCoA reductase (anti-HMGCR) myositis-specific autoantibodies, although ~20% of patients with IMNM remain seronegative.",
+    "new": "Most IMNMs are associated with anti-signal recognition particle (anti-SRP) or anti-3-hydroxy-3-methylglutaryl-CoA reductase (anti-HMGCR) myositis-specific autoantibodies, although ~20% of patients with IMNM remain seronegative.",
+    "edits": [
+      [
+        109,
+        109,
+        109,
+        110
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u8",
+    "old": "Older adults are at risk for multiple druginduced myopathies, including those related to corticosteroids, heavy ethanol use, and lipid-lowering agents.",
+    "new": "Older adults are at risk for multiple drug-induced myopathies, including those related to corticosteroids, heavy ethanol use, and lipid-lowering agents.",
+    "edits": [
+      [
+        42,
+        42,
+        42,
+        43
+      ]
+    ]
+  },
+  {
+    "chapter": "95s",
+    "id": "u134",
+    "old": "Hazzard describes close surveillance of smoldering disease and early-treatment trials (pp1502–1504).",
+    "new": "Hazzard describes close surveillance of smoldering disease and early-treatment trials (pp1502–1503).",
+    "edits": [
+      [
+        97,
+        98,
+        97,
+        98
+      ]
+    ]
+  },
+  {
+    "chapter": "95s",
+    "id": "u104",
+    "old": "Check the smear, reticulocytes, B12, folate and iron studies, and consider copper deficiency and medicines.",
+    "new": "Check the smear, reticulocytes, B12, folate and iron studies, and consider mimics such as copper deficiency, HIV, or heavy metal poisoning.",
+    "edits": [
+      [
+        75,
+        75,
+        75,
+        90
+      ],
+      [
+        92,
+        92,
+        107,
+        108
+      ],
+      [
+        93,
+        93,
+        109,
+        119
+      ],
+      [
+        94,
+        96,
+        120,
+        122
+      ],
+      [
+        99,
+        100,
+        125,
+        131
+      ],
+      [
+        101,
+        102,
+        132,
+        135
+      ],
+      [
+        104,
+        106,
+        137,
+        138
+      ]
+    ]
+  },
+  {
+    "chapter": "95s",
+    "id": "u103",
+    "old": "Progressive macrocytosis followed by a second cytopenia suggests MDS.",
+    "new": "Progressive macrocytic anemia followed by developing pancytopenia suggests MDS.",
+    "edits": [
+      [
+        20,
+        22,
+        20,
+        20
+      ],
+      [
+        23,
+        24,
+        21,
+        29
+      ],
+      [
+        37,
+        37,
+        42,
+        54
+      ],
+      [
+        38,
+        43,
+        55,
+        55
+      ],
+      [
+        44,
+        46,
+        56,
+        56
+      ]
+    ]
+  },
+  {
+    "chapter": "95s",
+    "id": "u98",
+    "old": "The printed book table omits the thousands multiplier on the neutrophil unit.",
+    "new": "The printed book table omits the thousands multiplier on the platelet and neutrophil units.",
+    "edits": [
+      [
+        61,
+        61,
+        61,
+        74
+      ],
+      [
+        76,
+        76,
+        89,
+        90
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u814",
+    "old": "rituximab-CHOP compared with standard rituximabCHOP in elderly patients with diffuse large B-cell lymphoma (the LNH03-6B study): a randomised phase 3 trial.",
+    "new": "rituximab-CHOP compared with standard rituximab-CHOP in elderly patients with diffuse large B-cell lymphoma (the LNH03-6B study): a randomised phase 3 trial.",
+    "edits": [
+      [
+        47,
+        47,
+        47,
+        48
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u745",
+    "old": "Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletalrelated events (including pathologic fractures or painful lytic lesions requiring radiation).",
+    "new": "Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletal-related events (including pathologic fractures or painful lytic lesions requiring radiation).",
+    "edits": [
+      [
+        113,
+        113,
+        113,
+        114
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u735",
+    "old": "adults with multiple myeloma deemed more frail receive either well-tolerated three-drug combinations or only twodrug combinations (lenalidomide and dexamethasone).",
+    "new": "adults with multiple myeloma deemed more frail receive either well-tolerated three-drug combinations or only two-drug combinations (lenalidomide and dexamethasone).",
+    "edits": [
+      [
+        112,
+        112,
+        112,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u638",
+    "old": "The traditional skeletal survey is being replaced by more sensitive bone imaging, including 15fluorodeoxyglucose positron emission tomography (PET), magnetic resonance imaging (MRI) (either whole body or spine), or low-dose whole-body computed tomography (CT).",
+    "new": "The traditional skeletal survey is being replaced by more sensitive bone imaging, including 15-fluorodeoxyglucose positron emission tomography (PET), magnetic resonance imaging (MRI) (either whole body or spine), or low-dose whole-body computed tomography (CT).",
+    "edits": [
+      [
+        94,
+        94,
+        94,
+        95
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u592",
+    "old": "Plasma cell disorders (PCDs) encompass a range of clonal conditions, ranging from monoclonal gammopathy of undetermined significance (MGUS), which is by definition asymptomatic and requires no treatment, through multiple myeloma, wherein the clonal plasma cells cause endorgan damage, require therapy, and will ultimately cause the patient’s death if left untreated.",
+    "new": "Plasma cell disorders (PCDs) encompass a range of clonal conditions, ranging from monoclonal gammopathy of undetermined significance (MGUS), which is by definition asymptomatic and requires no treatment, through multiple myeloma, wherein the clonal plasma cells cause end-organ damage, require therapy, and will ultimately cause the patient’s death if left untreated.",
+    "edits": [
+      [
+        271,
+        271,
+        271,
+        272
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u145",
+    "old": "However, with use of reducedintensity conditioning regimens (RIC), stem cell transplantation is considered for selected adults between ages 60 to 80 with good functional status and minimal comorbidity.",
+    "new": "However, with use of reduced-intensity conditioning regimens (RIC), stem cell transplantation is considered for selected adults between ages 60 to 80 with good functional status and minimal comorbidity.",
+    "edits": [
+      [
+        28,
+        28,
+        28,
+        29
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u142",
+    "old": "This drug is a standard of care treatment for transfusiondependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS.",
+    "new": "This drug is a standard of care treatment for transfusion-dependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS.",
+    "edits": [
+      [
+        57,
+        57,
+        57,
+        58
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u924",
+    "old": "Table 95-1 labels the row cells/µL but displays the numerical cutoff as 0.8.",
+    "new": "Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8).",
+    "edits": [
+      [
+        18,
+        18,
+        18,
+        20
+      ],
+      [
+        20,
+        21,
+        22,
+        22
+      ],
+      [
+        25,
+        25,
+        26,
+        27
+      ],
+      [
+        52,
+        52,
+        54,
+        61
+      ],
+      [
+        68,
+        68,
+        77,
+        99
+      ],
+      [
+        70,
+        71,
+        101,
+        105
+      ],
+      [
+        75,
+        75,
+        109,
+        114
+      ],
+      [
+        76,
+        76,
+        115,
+        118
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u923",
+    "old": "[sic] In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L, equivalent to 800 cells/µL.",
+    "new": "[sic] In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL).",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ],
+      [
+        54,
+        68,
+        53,
+        54
+      ],
+      [
+        80,
+        80,
+        66,
+        145
+      ]
+    ]
+  },
+  {
     "chapter": "80s",
     "id": "u104",
     "old": "The chapter describes median survival after diagnosis in terms of a few years, with substantial variation between individuals (p1231).",

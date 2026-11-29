@@ -72,7 +72,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Decisions across settings.** For multimorbidity, start with patient preferences, assess how well the evidence fits, consider prognosis and feasibility, and simplify the plan around those priorities. Revisit the plan as circumstances change. In the US, a health care power of attorney names the future decision maker, a living will records preferences for future decisions after capacity is lost, and POLST translates current choices into portable medical orders. A videoconference can include a distant supporter if the patient wishes. Check hearing and visual cues and summarize the plan afterward (pp. 1049, 1052–1053, Table 67-4).
 
-**CPR and spiritual distress.** ICARE starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (pp. 1053–1054, Table 67-5).
+**CPR and spiritual distress.** ICARE starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (p. 1053, Table 67-5).
 
 ## Summary
 
@@ -85,7 +85,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 ### Assessment & planning
 - Prognostication involves estimating, communicating and interpreting prognosis; compare time to benefit with life expectancy. (p. 1050)
-- Clinicians tend to overestimate survival by **3-5-fold**. Combine clinical information, cognition, function and prognostic indices; acknowledge uncertainty. (p. 1051)
+- Clinicians tend to overestimate survival by **3-5-fold**. Combine clinical information, cognition, function and prognostic indices; acknowledge uncertainty. (pp. 1051–1052)
 - ACP is an ongoing conversation. In the US framework, a health care proxy document designates a decision maker, a living will states future wishes, and POLST records current treatment orders. (p. 1052)
 
 ### Management & drugs

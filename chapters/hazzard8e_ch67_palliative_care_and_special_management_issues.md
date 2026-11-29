@@ -52,9 +52,9 @@ The Medicare hospice benefit employs an interdisciplinary team of professionals 
 
 ## PALLIATIVE CARE NEEDS OF AN AGING POPULATION
 
-Health care in the United States has made tremendous advances which have allowed for an aging population. The typical death has been transformed from the nineteenthcentury picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from
+Health care in the United States has made tremendous advances which have allowed for an aging population. The typical death has been transformed from the nineteenth-century picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from
 
-chronic disease. The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males) and survivors to age 65 live on average another 20 years (Figure 67-1).
+chronic disease. The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males *[sic — the book’s own Figure 67-1, p1046, gives 76.3 years for males in 2019]*) and survivors to age 65 live on average another 20 years (Figure 67-1).
 
 While chronic illness of older adults is increasingly complicated by multiple illnesses, in 2018 two major diseases, heart disease and cancer, still accounted for nearly half of all 2018 deaths. Apart from acute respiratory illness, accidents, and suicide, the majority of deaths of older adults are associated with a period of chronic disease. In 2018, two-thirds of people aged 65 and older had multiple chronic conditions per the Centers for Disease Control and Prevention (CDC).
 
@@ -152,7 +152,7 @@ It is of extreme importance that the LGBT person takes steps to legally document
 
 LGBT patients should designate a Health Care Power of Attorney (HCPOA) and additionally explicitly give that person the power to direct health care professionals with the preferences of name, pronoun of choice, and appearance consistent with their gender identity. Given that the HCPOA and advance directives are no longer effective as soon as the person dies, it is important for LGBT persons to also put in place a Disposition of Bodily Human Remains (DBHR) document so that he or she can name who is the person to have authority over the remains of a person once deceased. For example, a same-sex partner who had HCPOA would not be able to claim the deceased body of his or her loved one unless he or she had been designated to do so in a DBHR document.
 
-LGBT persons also may face challenges during the bereavement process, particularly if in the case of a samesex relationship, the couple had not been openly acknowledged. The surviving individual may experience “silent mourning” and not have access to traditional grief support. Table 67-3 offers open-ended inclusive questions to use to better understand patients’ needs and to interact with them in a way that is aligned with their values and identity.
+LGBT persons also may face challenges during the bereavement process, particularly if in the case of a same-sex relationship, the couple had not been openly acknowledged. The surviving individual may experience “silent mourning” and not have access to traditional grief support. Table 67-3 offers open-ended inclusive questions to use to better understand patients’ needs and to interact with them in a way that is aligned with their values and identity.
 
 ## PROGNOSTICATION IN OLDER ADULTS
 
@@ -248,7 +248,7 @@ ing Quality and Honoring Individual Preferences Near the End of Life. Washington
 
 fronting Racial and Ethnic Disparities in Health Care, 2002. [http://nationalacademies.org/hmd/reports/2002/unequal-treatment-confronting-racial-and-ethnic-disparities-in-health-care.aspx](<https://doi.org/10.17226/10260>). Accessed May 10, 2016. IOM (Institute of Medicine). (US) Committee on Les-
 
-bian, Gay, Bisexual, and Transgender Health Issues and Research Gaps and Opportunities. The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding. Washington, DC: The National Academies Press; 2011. [https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbiangay-bisexual-and-transgender-people.aspx](<https://doi.org/10.17226/13128>). Accessed May 10, 2016. Johnson KS. Racial and ethnic disparities in palliative care.
+bian, Gay, Bisexual, and Transgender Health Issues and Research Gaps and Opportunities. The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding. Washington, DC: The National Academies Press; 2011. [https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbian-gay-bisexual-and-transgender-people.aspx](<https://doi.org/10.17226/13128>). Accessed May 10, 2016. Johnson KS. Racial and ethnic disparities in palliative care.
 
 J Palliat Med. 2013;16:1329–1334. Mitchell SL, Teno JM, Kiely DK, et al. The clinical
 
