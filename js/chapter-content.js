@@ -236,6 +236,7 @@ function placeOpeningPage(copy,chapter){
   if(paragraph?.matches('ul,ol'))paragraph=paragraph.querySelector(':scope > li');
   if(!paragraph?.matches('p,li')||!paragraph.textContent.trim()||paragraph.querySelector('img,table,a.pg'))return;
   const evidence=line.querySelector(':scope > .exam-count');
+  const missed=evidence?.nextElementSibling?.matches('.exam-missed')?evidence.nextElementSibling:null;
   // The printed-page ID and existing quote offsets stay at the beginning of the page.
   // Only the visible marker follows the book's opening prose.
   line.classList.add('read-opening-page-source');
@@ -244,7 +245,7 @@ function placeOpeningPage(copy,chapter){
     if(evidence)label.classList.add('has-exam-control');
     label.textContent='p'+marker.dataset.page;paragraph.append(label);
   }
-  if(evidence)paragraph.append(evidence);
+  if(evidence){paragraph.append(evidence);if(missed)evidence.after(missed);}
   if(cases.length)(paragraph.closest('ul,ol')||paragraph).after(...cases);
 }
 

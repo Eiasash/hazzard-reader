@@ -487,8 +487,6 @@ window.HazzardEvidence = (() => {
         }
         return memberIds.has(id)||entry.relatedTeaching?.some(target=>String(target.chapter)===sourceChapter);
       });
-      const otherPractice=practice.filter(id=>!relatedHere.includes(id));
-      if(!study&&otherPractice.length)annotations.push({element:marker,ids:otherPractice});
       if(page && entries.length)marker.classList.add('exam-page-marker');
       const asked=[],companions=new Set(relatedHere);
       for(const [id,entry] of entries){
@@ -548,8 +546,8 @@ window.HazzardEvidence = (() => {
         if(!missed){item.mark?.remove();item.mark=null;continue;}
         if(!item.mark){
           item.mark=document.createElement('small');item.mark.className='exam-missed';item.mark.dataset.readerMetadata='exam';
-          item.element.after(item.mark);
         }
+        if(item.element.nextSibling!==item.mark)item.element.after(item.mark);
         item.mark.textContent='missed';item.mark.title=missed+' linked question'+(missed===1?'':'s')+' answered incorrectly';
       }
     }

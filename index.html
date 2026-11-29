@@ -661,7 +661,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v354</small>
+  <small id="settingsVersion">Version v355</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -3543,38 +3543,156 @@ function alignFirstReadingLine(){
   }
   landingFrame=requestAnimationFrame(settle);
 }
-new ResizeObserver(()=>document.documentElement.style.setProperty('--active-header-height',chapterHeader.offsetHeight+'px')).observe(chapterHeader);
-function setReadingBarsHidden(hidden){
-  if(hidden&&document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])'))hidden=false;
+function syncHeaderHeight(){
+  const h=chapterHeader.offsetHeight;
+  if(h>0)document.documentElement.style.setProperty('--active-header-height',h+'px');
+}
+new ResizeObserver(syncHeaderHeight).observe(chapterHeader);
+let topBarHidden=false,bottomBarHidden=false;
+let touchActive=false,touchStartY=0,touchStartX=0,touchStartTime=0,touchLastY=0,touchLastTime=0,touchVelY=0,touchMaxMove=0;
+let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointerDownInfo=null;
+function setBarsState(topHidden,bottomHidden){
+  if((topHidden||bottomHidden)&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
+    topHidden=false;bottomHidden=false;
+  }
+  const active=document.activeElement;
+  if(topHidden&&active&&chapterHeader.contains(active))topHidden=false;
+  if(bottomHidden&&active&&bottomSlot.contains(active))bottomHidden=false;
+  topBarHidden=topHidden;bottomBarHidden=bottomHidden;
   const modalSheet=panel.open&&panel.getAttribute('aria-modal')==='true';
-  chapterHeader.classList.toggle('is-collapsed',hidden);
-  chapterHeader.inert=modalSheet||hidden;
-  bottomSlot.classList.toggle('is-collapsed',hidden);
-  bottomSlot.inert=modalSheet||(hidden&&getComputedStyle(bottomSlot).visibility==='hidden');
-  document.body.classList.toggle('reading-bars-hidden',hidden);
+  chapterHeader.classList.toggle('is-collapsed',topHidden);
+  chapterHeader.inert=modalSheet||topHidden;
+  bottomSlot.classList.toggle('is-collapsed',bottomHidden);
+  bottomSlot.inert=modalSheet||bottomHidden;
+  document.body.classList.toggle('top-bar-hidden',topHidden);
+  document.body.classList.toggle('bottom-bar-hidden',bottomHidden);
+  document.body.classList.toggle('reading-bars-hidden',topHidden&&bottomHidden);
+}
+function setReadingBarsHidden(hidden){setBarsState(hidden,hidden);}
+function currentPrimaryScroller(){
+  if(document.body.classList.contains('flashcards-open'))return document.getElementById('flashcardView');
+  if(panel.open&&panel.dataset.primary==='true')return panel.querySelector(':scope > [data-pane]:not([hidden])');
+  if(document.body.classList.contains('statistics-open'))return document.getElementById('statsViewport');
+  if(currentView==='reader'){
+    const mq=document.getElementById('mcqViewport');
+    if(mq&&!mq.hidden)return mq;
+    return readerScroll;
+  }
+  return document.scrollingElement;
 }
 function followScroll(scroller,root=false){
   if(!scroller||scroller.closest?.('#highlightEditor,input,textarea,select'))return;
+  const scrollerH=root?document.documentElement.scrollHeight:scroller.scrollHeight;
+  const viewH=root?window.innerHeight:scroller.clientHeight;
+  if(scrollerH<=viewH+2)return;
+  const maxY=Math.max(0,scrollerH-viewH);
   const y=Math.max(0,root?window.scrollY:scroller.scrollTop);
-  const prior=scrollPositions.get(scroller)||{y:0,from:0},delta=y-prior.y;
+  const now=performance.now();
+  const prior=scrollPositions.get(scroller)||{y:0,from:0,upTravel:0,lastTime:now};
+  const delta=y-prior.y,dt=Math.max(1,now-(prior.lastTime||now));
   if(!delta)return;
-  const maximum=scroller.id==='mcqViewport'?Math.max(0,scroller.scrollHeight-scroller.clientHeight):null;
-  const clamped=maximum!==null&&delta<0&&prior.y>maximum&&Math.abs(y-maximum)<1;
-  prior.y=y;if(delta<0)prior.from=y;scrollPositions.set(scroller,prior);
+  const clamped=scroller.id==='mcqViewport'&&delta<0&&prior.y>maxY&&Math.abs(y-maxY)<2;
+  prior.y=y;prior.lastTime=now;
+  if(delta<0){prior.from=y;prior.upTravel=(prior.upTravel||0)-delta;}
+  else{prior.upTravel=0;if(prior.from==null||prior.from>y)prior.from=y;}
+  scrollPositions.set(scroller,prior);
   // Hiding the bars increases the question viewport and clamps scrollTop at
   // the end. That layout change is not an upward gesture.
   if(clamped)return;
   if(scroller===readerScroll&&alignedScrollY!==null&&Math.abs(y-alignedScrollY)<.5){alignedScrollY=null;return;}
-  if(delta>0&&y-prior.from<8)return;
-  // Home and Chapters scroll the document. Android may deliver the scroll
-  // on the window without a cancelable touchmove from the compositor.
-  if(delta>0&&!root&&performance.now()>scrollIntentUntil)return;
-  if(activeMark&&performance.now()<=scrollIntentUntil)dismissMarkBar();
-  const hidden=y>0&&delta>0;
-  setReadingBarsHidden(hidden);expectUserScroll();
-
+  if(delta>0&&!root&&now>scrollIntentUntil)return;
+  if(activeMark&&now<=scrollIntentUntil)dismissMarkBar();
+  // Always reveal both bars at the very top of the page.
+  if(y<=2){setBarsState(false,false);postTouchUpTravel=0;return;}
+  // Reveal the bottom navigation bar at the end of the page without dropping
+  // the top bar over the final lines.
+  if(maxY>40&&y>=maxY-2){
+    if(bottomBarHidden){
+      const prevMax=maxY;
+      setBarsState(topBarHidden,false);
+      if(scroller.id==='mcqViewport'){
+        const nextMax=Math.max(0,scroller.scrollHeight-scroller.clientHeight);
+        if(nextMax>prevMax){scroller.scrollTop=nextMax;prior.y=nextMax;prior.from=nextMax;scrollPositions.set(scroller,prior);}
+      }
+    }
+    return;
+  }
+  if(delta>0){
+    postTouchUpTravel=0;
+    if(y>16&&y-(prior.from??0)>=16){
+      setBarsState(true,true);expectUserScroll();
+    }
+    return;
+  }
+  // Upward scroll (delta < 0): never unhide while a finger is still holding the screen.
+  if(touchActive)return;
+  const recentTouch=now-lastTouchEndTime<700;
+  if(recentTouch){
+    postTouchUpTravel+=-delta;
+    const scrollVel=-delta/dt;
+    if(now<=flingUpUntil||(scrollVel>=0.65&&postTouchUpTravel>=60)||postTouchUpTravel>=140){
+      setBarsState(false,false);postTouchUpTravel=0;flingUpUntil=0;
+    }
+    return;
+  }
+  // Non-touch (mouse wheel / trackpad / keyboard): ignore small upward nudges;
+  // reveal on a deliberate upward return.
+  const wheelVel=-delta/dt;
+  if((prior.upTravel>=120)||(wheelVel>=0.85&&prior.upTravel>=60)){
+    setBarsState(false,false);prior.upTravel=0;
+  }
 }
-document.addEventListener('touchstart',event=>{if(!isReaderControl(event.target))expectUserScroll();},{capture:true,passive:true});
+document.addEventListener('touchstart',event=>{
+  if(!event.target?.closest?.('#highlightEditor,input,textarea,select'))expectUserScroll();
+  if(event.touches.length===1){
+    const t=event.touches[0],now=performance.now();
+    touchActive=true;touchStartY=touchLastY=t.clientY;touchStartX=t.clientX;
+    touchStartTime=touchLastTime=now;touchVelY=0;touchMaxMove=0;flingUpUntil=0;postTouchUpTravel=0;
+  }
+},{capture:true,passive:true});
+document.addEventListener('touchmove',event=>{
+  if(!event.touches.length)return;
+  if(!event.target?.closest?.('#highlightEditor,input,textarea,select'))expectUserScroll();
+  const t=event.touches[0],now=performance.now();
+  const dy=t.clientY-touchLastY,dt=Math.max(1,now-touchLastTime);
+  const instVel=dy/dt;
+  touchVelY=dt>120?instVel:(touchVelY*0.45+instVel*0.55);
+  touchMaxMove=Math.max(touchMaxMove,Math.hypot(t.clientX-touchStartX,t.clientY-touchStartY));
+  touchLastY=t.clientY;touchLastTime=now;
+},{capture:true,passive:true});
+function handleEdgeTap(clientY,target){
+  if(!topBarHidden&&!bottomBarHidden)return;
+  if(target?.closest?.('input,textarea,select,.mcq-docked-actions,#highlightEditor,#markBar'))return;
+  const now=performance.now();
+  if(now-lastEdgeTapAt<40)return;
+  const vvTop=visualViewport?.offsetTop||0;
+  const vvH=visualViewport?.height||window.innerHeight;
+  const vvBottom=vvTop+vvH;
+  if(topBarHidden&&clientY<=vvTop+36){
+    lastEdgeTapAt=now;setBarsState(false,bottomBarHidden);
+  }else if(bottomBarHidden&&clientY>=vvBottom-36){
+    lastEdgeTapAt=now;setBarsState(topBarHidden,false);
+  }
+}
+function finishTouch(event){
+  if(event.touches.length>0)return;
+  const now=performance.now(),t=event.changedTouches?.[0];
+  const totalDragDown=t?(t.clientY-touchStartY):(touchLastY-touchStartY);
+  const stalePause=now-touchLastTime>120;
+  const endVel=stalePause?0:touchVelY;
+  const isTap=event.type==='touchend'&&touchMaxMove<10&&(now-touchStartTime)<350;
+  touchActive=false;lastTouchEndTime=now;postTouchUpTravel=0;
+  if(isTap&&t){handleEdgeTap(t.clientY,event.target);return;}
+  const totalDragX=t?Math.abs(t.clientX-touchStartX):0;
+  if(event.type==='touchend'&&!isTap&&totalDragDown>totalDragX&&((endVel>=0.45&&totalDragDown>=30)||(endVel>=0.25&&totalDragDown>=140))){
+    flingUpUntil=now+700;
+    const sc=currentPrimaryScroller();
+    const y=sc?(sc===document.scrollingElement?window.scrollY:sc.scrollTop):0;
+    if(y>0&&(topBarHidden||bottomBarHidden))setBarsState(false,false);
+  }
+}
+document.addEventListener('touchend',finishTouch,{capture:true,passive:true});
+document.addEventListener('touchcancel',finishTouch,{capture:true,passive:true});
 document.addEventListener('scroll',event=>{
   if(event.target===document)followScroll(document.scrollingElement,true);
   else followScroll(event.target);
@@ -3594,7 +3712,17 @@ readerScroll.addEventListener('scroll',()=>{
   const now=performance.now();if(now-lastPlaceWrite>=1000){rememberPlace();lastPlaceWrite=now;}
   clearTimeout(placeTimer);placeTimer=setTimeout(()=>{rememberPlace();syncBookmark();},1000);
 },{passive:true});
-document.addEventListener('pointerdown',event=>{if(currentView==='reader'&&!event.target.closest('#readerSectionStrip')&&event.clientY<=24+(visualViewport?.offsetTop||0)){setReadingBarsHidden(false);}},{passive:true});
+document.addEventListener('pointerdown',event=>{
+  if(event.pointerType==='touch'||!event.isPrimary||event.button!==0)return;
+  pointerDownInfo={x:event.clientX,y:event.clientY,t:performance.now(),target:event.target};
+},{passive:true});
+document.addEventListener('pointerup',event=>{
+  if(event.pointerType==='touch'||!pointerDownInfo)return;
+  const d=pointerDownInfo;pointerDownInfo=null;
+  if(Math.hypot(event.clientX-d.x,event.clientY-d.y)<10&&performance.now()-d.t<350){
+    handleEdgeTap(event.clientY,event.target);
+  }
+},{passive:true});
 
 addEventListener('pagehide',rememberPlace);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberPlace();else resyncHighlights()});
@@ -4540,7 +4668,8 @@ async function loadArticle(id,force=false){
       collectChapterInfo();disableTextDrag(copy);
     }else if(id==='drugs'){await HazzardDrugs.mount(copy);syncLibraryHeader();}
   }
-  const tailBlocks=!reusable&&reading&&copy.children.length>40?[...copy.children].slice(24):[];
+  const splitAt=copy.children[24]?.classList.contains('exam-missed')?25:24;
+  const tailBlocks=!reusable&&reading&&copy.children.length>40?[...copy.children].slice(splitAt):[];
   for(const el of tailBlocks)el.remove();
   prevCopy.remove();pane.replaceChildren(copy);copy._mounting=false;
   $('#studyPane').hidden=pane!==$('#studyPane');$('#readPane').hidden=pane!==$('#readPane');scrollReadingTo(0);
