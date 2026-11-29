@@ -21,7 +21,7 @@
 body {font-family:var(--ui);letter-spacing:normal}
 :is(input,textarea)::placeholder {color:var(--muted);opacity:1}
 :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
-#chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:52px;padding-inline:8px;gap:4px}
+#chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:46px;padding-inline:8px;gap:4px}
 body #chapterHeader[data-page-back] #settingsBack:not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto;min-width:44px;min-height:44px;background:transparent;color:var(--accent)}
 body:not(.nav-page-open) #chapterHeader[data-page-back] #settingsBack {font-size:var(--type-heading)}
 body #chapterHeader .library-header strong,body #chapterHeader .nav-page-title>strong,body #chapterHeader .flash-header strong,

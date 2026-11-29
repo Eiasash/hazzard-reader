@@ -63,9 +63,12 @@
   #reader.page:has(#copy.points-right) {padding-right:50px}
 }
 /* Chapter mode belongs to the chapter; dialogs and practice keep their own headers. */
+body:not(.nav-page-open):not(.flashcards-open) {
+  --header-fallback-height:84px;
+}
 body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
   display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px!important;grid-template-rows:auto auto;
-  height:auto!important;min-block-size:48px;gap:0 7px;padding:3px max(9px,calc((var(--vv-width,100vw) - 760px)/2)) 4px!important;
+  height:auto!important;min-block-size:44px;gap:0 4px;padding:0 max(8px,calc((var(--vv-width,100vw) - 760px)/2)) 1px!important;
 }
 #chapterHeader.study-header #findToggle {grid-row:1;grid-column:1;align-self:center}
 #chapterHeader.study-header .chapter-heading {grid-row:1;grid-column:2;min-width:0;width:auto}
@@ -73,42 +76,41 @@ body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([
 #chapterHeader #settingsGear {position:relative}
 #chapterHeader.study-header #chapterHeaderTitle {
   display:block;-webkit-line-clamp:unset;overflow:hidden;width:100%;min-height:44px;height:44px;max-height:none;
-  white-space:nowrap;text-overflow:ellipsis;overflow-wrap:normal;padding:4px 2px!important;
-  text-align:start;font:650 var(--type-control)/1.24 var(--ui);color:var(--ink);
+  white-space:nowrap;text-overflow:ellipsis;overflow-wrap:normal;padding:2px!important;
+  text-align:start;font:650 var(--type-control)/1.2 var(--ui);color:var(--ink);
 }
 body.reader-section-mode #chapterHeaderTitle::before,#readerSectionStrip::before {
   content:'▾';display:inline;margin-inline-end:.42em;color:var(--accent);font-size:var(--type-label);
 }
-#chapterHeader.study-header .chapter-switch:not([hidden]) {grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:0;background:var(--soft);padding:2px;gap:2px;border-radius:9px}
-#chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:7px;min-height:44px;padding:4px 6px;font:630 var(--type-control)/1.15 var(--ui)}
-#chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--surface);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
+#chapterHeader.study-header .chapter-switch:not([hidden]) {grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:0;border-top:1px solid var(--rule);background:transparent;padding:1px 0 0;gap:2px;border-radius:0}
+#chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:6px;min-block-size:36px!important;min-height:36px;height:36px;padding:2px 6px;font:630 var(--type-label)/1.1 var(--ui)}
+#chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 #readerSectionStrip {display:none}
 body:has(#chapterHeader[data-page-back]) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {grid-template-columns:44px minmax(0,1fr) 44px 44px!important}
 #chapterHeader.study-header[data-page-back] #settingsBack {grid-row:1;grid-column:1;width:44px;min-width:44px}
 #chapterHeader.study-header[data-page-back] #findToggle {grid-row:1;grid-column:3}
 #chapterHeader.study-header[data-page-back] #settingsGear {grid-column:4}
-body.reader-section-mode.reading-bars-hidden #readerSectionStrip {
-  display:block;flex:none;width:100%;min-block-size:44px;height:auto;margin:0;padding:5px max(16px,calc((100% - 68ch)/2));
-  border:0;border-block-end:1px solid var(--rule);border-radius:0;background:var(--surface);color:var(--ink);
-  font:650 var(--type-control)/1.27 var(--ui);text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-}
-body:has(#chapterHeader.study-header):not(.reading-bars-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,96px)}
+body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,83px)}
 @media(min-width:600px){
+  body:not(.nav-page-open):not(.flashcards-open) {
+    --header-fallback-height:46px;
+  }
   body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
     grid-template-columns:44px minmax(0,1fr) auto 44px!important;grid-template-rows:auto;
-    height:52px!important;min-block-size:52px;align-items:center;
+    height:46px!important;min-block-size:46px;align-items:center;
   }
   body:has(#chapterHeader[data-page-back]) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
     grid-template-columns:44px minmax(0,1fr) auto 44px 44px!important;
   }
   #chapterHeader.study-header .chapter-switch:not([hidden]) {
     grid-row:1;grid-column:3;display:inline-grid;grid-template-columns:repeat(3,auto);width:auto;
+    border-top:0;background:var(--soft);padding:2px;border-radius:8px;
   }
   #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
   #chapterHeader.study-header #settingsGear {grid-row:1;grid-column:4}
   #chapterHeader.study-header[data-page-back] #findToggle {grid-row:1;grid-column:4}
   #chapterHeader.study-header[data-page-back] #settingsGear {grid-row:1;grid-column:5}
-  body:has(#chapterHeader.study-header):not(.reading-bars-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,52px)}
+  body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,46px)}
 }
 @media(max-height:460px){
   #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}
@@ -213,7 +215,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #panel [data-pane=notebook] .nb-chapter-label strong {display:block;font:630 var(--type-control)/1.32 var(--ui);color:var(--ink)}
 #panel [data-pane=notebook] .nb-chapter-label small {display:block;margin:1px 0 0;color:var(--muted);font:500 var(--type-small)/1.25 var(--ui)}
 body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {padding-block-end:calc(var(--tabs-height) + 4px)}
-body.reading-bars-hidden #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {padding-block-end:4px}
 #panel [data-pane=notebook] #savedPlace {margin-block-end:0}
 #panel .nb-current-place button {width:auto;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;margin:0;padding:2px 0;border:0;background:transparent;color:var(--accent);font:620 var(--type-label)/1.2 var(--ui)}
 
