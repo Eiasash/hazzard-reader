@@ -186,3 +186,19 @@ About 50% survival at 3 years; aspiration or respiratory failure is the most com
 Downward gaze palsy is more specific, because mild vertical gaze limitation is normal with aging (p992).
 
 </details>
+
+## Key numbers
+
+- Possible behavioral-variant FTD requires **3 of 6** core clinical features (<a href="?chapter=63#p982">p982</a>).
+
+- REM sleep behavior disorder occurs in **85%** of DLB cases, compared with **15%** of Parkinson disease and **60%** of MSA patients (<a href="?chapter=63#p983">p983</a>).
+
+- Cognitive fluctuation in DLB can change MMSE scores by up to **50%** day-to-day (<a href="?chapter=63#p983">p983</a>); typical annual MMSE decline is **4 to 5 points** in DLB versus **3 points** in AD (<a href="?chapter=63#p984">p984</a>).
+
+- MSA typically leads to death within **6 to 10 years**, with an estimated 10-year survival of **40%**; parkinsonism predominates in **80%** (MSA-P) and cerebellar features in about **20%** (MSA-C) (<a href="?chapter=63#p985">p985</a>).
+
+- ALS has only **50%** survival at **3 years**; about **15%** of FTLD patients develop ALS and about **50%** of ALS patients develop FTLD-type cognitive and behavioral symptoms (<a href="?chapter=63#p991">p991</a>).
+
+- PSP prevalence rises from **1 in 100,000** overall to **7 in 100,000** after age **55**; **60%** present with falls and **46%** develop dysphagia in the first **5 years** (<a href="?chapter=63#p992">p992</a>).
+
+- Epilepsy affects **10% to 22%** of AD patients across studies; mild TBI (concussion) is defined by GCS **13 to 15**, loss of consciousness **<30 minutes**, and posttraumatic amnesia **<24 hours** (<a href="?chapter=63#p994">p994</a>).

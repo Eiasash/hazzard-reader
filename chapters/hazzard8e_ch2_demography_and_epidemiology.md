@@ -232,7 +232,7 @@ Physical performance measures include objective measures of physical function su
 
 ### Epidemiology of Disability
 
-Data from Medicare beneficiaries demonstrate the striking impact of age on the prevalence of disability and residence in a long-term care facility (Figure 2-12). With each decade of ascending age, the proportion of those with no disability drops from 66% in adults 65 to 74 years old to only 27% in adults 85 years and older. In this survey, disability was defined as serious difficulty hearing, seeing, concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, or with errands. Moreover, the prevalence of two or more disabilities increases from 15% to 38% in the same age groups, respectively. Notably, the prevalence of adults living in a long-term care facility reaches 13% among those aged 85 and older. These same data show modest sex differences, with women being more likely to have prevalent disability than men. Figure 2-12 also demonstrates disparities by race/ethnicity, with White <a id="p36"></a>**[p. 36]** non-Hispanic adults having the lowest prevalence of disability compared to Black non-Hispanic and Hispanic adults, yet the highest prevalence of long-term care.
+Data from Medicare beneficiaries demonstrate the striking impact of age on the prevalence of disability and residence in a long-term care facility (Figure 2-12). With each decade of ascending age, the proportion of those with no disability drops from 66% in adults 65 to 74 years old to only 27% in adults 85 years and older. In this survey, disability was defined as serious difficulty hearing, seeing, concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, or with errands. Moreover, the prevalence of two or more disabilities increases from 15% to 38% in the same age groups, respectively. Notably, the prevalence of adults living in a long-term care facility reaches 13% among those aged 85 and older. These same data show modest sex differences, with women being more likely to have prevalent disability than men. Figure 2-12 also demonstrates disparities by race/ethnicity, with White non-Hispanic adults having the lowest prevalence of disability compared to Black non-Hispanic and Hispanic adults, yet the highest prevalence of long-term care.
 
 <a id="p35"></a>**[p. 35]**
 
@@ -243,6 +243,8 @@ Data from Medicare beneficiaries demonstrate the striking impact of age on the p
 ![Figure 2-12](hazzard8e_ch2_figure-2-12_p35.webp)
 
 *FIGURE 2-12. Disability status among all Medicare beneficiaries by age, sex, and race/ethnicity. LTC, long-term care. (Data from Centers for Medicare and Medicaid Services. https://edit.cms.gov/Research-Statistics-Data-and-Systems/Downloadable-Public-Use-Files/MCBS-Public-Use-File/index.)*
+
+<a id="p36"></a>**[p. 36]**
 
 These inequities reflect the unequal conditions in which persons from different racial and ethnic backgrounds live in the United States.
 

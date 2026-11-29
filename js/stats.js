@@ -46,11 +46,29 @@ window.HazzardStats=(()=>{
     const answered=q=>{const a=s.answers.value?.[q.id];return a?.checked===true&&Number.isInteger(a.selected);};
     const clean=q=>{
       const a=s.answers.value[q.id],r=s.review.value[q.id],changed=changes.get(q.id);
+      const rawEvents=s.log.ok?(s.log.value?.[q.id]||[]):[];
+      if(!changed){
+        const events=rawEvents.filter(e=>!e[5]);
+        const firstIdx=events.findIndex(e=>e[4]==='answer'&&e[2]===1);
+        if(firstIdx>=0){
+          const nextIdx=events.findIndex((e,i)=>i>firstIdx&&e[4]==='answer');
+          const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
+          return events[firstIdx][1]==='c'&&!unsureOnFirst;
+        }
+        if(!q.accepted.includes(a.selected))return false;
+        if(!r?.unsure&&!r?.active&&!(r?.step>0))return true;
+        if(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length>0&&events.every(e=>e[2]===0&&e[0]*60000>=a.at))return true;
+        return false;
+      }
+      const events=rawEvents.filter(e=>!e[5]&&(e[0]+1)*60000>changed);
+      const firstIdx=events.findIndex(e=>e[4]==='answer');
+      if(firstIdx>=0){
+        const nextIdx=events.findIndex((e,i)=>i>firstIdx&&e[4]==='answer');
+        const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
+        return events[firstIdx][1]==='c'&&!unsureOnFirst;
+      }
       if(!q.accepted.includes(a.selected))return false;
-      if(!changed)return !r?.unsure&&!r?.active&&!(r?.step>0);
-      const events=(s.log.value?.[q.id]||[]).filter(e=>!e[5]&&(e[0]+1)*60000>changed);
-      if(events.some(e=>e[4]==='answer'&&(e[1]==='w'||e[1]==='u')))return false;
-      if(r?.at>=changed&&(r.unsure||!events.some(e=>e[4]==='answer')&&(r.active||r.step>0)))return false;
+      if(r?.at>=changed&&(r.unsure||r.active||r.step>0))return false;
       return true;
     };
     const measure=list=>{const done=list.filter(answered),n=done.length,c=ready?done.filter(clean).length:0;return {total:list.length,answered:n,clean:c,rate:n?c/n:null};};
@@ -108,7 +126,7 @@ window.HazzardStats=(()=>{
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
   // The topic total counts every eligible official question, so answering one never changes it.
-  function rankedWeak(data,m){const official=m.all.filter(q=>q.kind==='past'&&m.eligible(q)),live=new Set(m.questions.map(q=>q.id)),rows=[];
+  function rankedWeak(data,m){const official=m.all.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')&&!M().excluded(q.id)&&m.eligible(q)),live=new Set(m.questions.map(q=>q.id)),rows=[];
     const row=(fixed,r)=>{const list=fixed.filter(q=>live.has(q.id));rows.push({...r,list,...m.measure(list),total:fixed.length});};
     for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name});
     for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(official.filter(q=>ids.has(q.id)),{id,name,collection:true});}
@@ -151,7 +169,7 @@ window.HazzardStats=(()=>{
     }).join('');
   }
   function simulations(m){const rows=[],s=m.s;let warning='';if(s.simulation.ok)for(const r of Object.values(s.simulation.value.history))rows.push({at:r.at,label:'Simulation \u00b7 '+HazzardEvidence.sittingLabel(r.sitting),correct:r.correct,total:r.total});else warning+='<p>Simulations unavailable</p>';
-    if(!s.paper.ok)warning+='<p>Current mock unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:s.paper.value.at,label:'Current mock \u00b7 last saved',correct:list.filter(({q,a})=>q&&a?.checked&&q.accepted.includes(a.selected)).length,total:p.ids.length});}
+    if(!s.paper.ok)warning+='<p>Current mock unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:p.at||s.paper.value.at,label:'Current mock \u00b7 last saved',correct:list.filter(({q,a})=>q&&a?.checked&&q.accepted.includes(a.selected)).length,total:p.ids.length});}
     return warning+(rows.length?rows.sort((a,b)=>b.at-a.at).map(r=>'<p>'+esc(r.label)+' \u00b7 '+date(r.at)+'<br><strong>'+r.correct+' / '+r.total+'</strong> \u00b7 includes questions seen before</p>').join(''):'');
   }
   const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);

@@ -281,3 +281,21 @@ Empagliflozin, an **SGLT2 inhibitor**, reduced cardiovascular death or HF hospit
 Less than 50% for older adults generally; fewer than 25% for patients ≥80y hospitalized with heart failure survive more than 5 years (p1190).
 
 </details>
+
+## Key numbers
+
+- Heart failure prevalence doubles each decade after age **40** and exceeds **10%** after age **80**; **53%** of primary HF hospitalizations occur at age **≥75** and **25%** in the **2%** of the population aged **≥85** (<a href="?chapter=76#p1166">p1166</a>).
+
+- BNP **>500 pg/mL** in the appropriate clinical context strongly suggests active HF, whereas **<100 pg/mL** in a nonobese older adult makes HF much less likely (<a href="?chapter=76#p1174">p1174</a>).
+
+- HFrEF is generally defined as EF **<40% to 50%**, with a chapter working cutoff of **EF <45%** for HFrEF and **≥45%** for HFpEF (<a href="?chapter=76#p1175">p1175</a>).
+
+- Transitioning from an ACE inhibitor to sacubitril/valsartan requires at least a **36-hour** washout to reduce angioedema risk (<a href="?chapter=76#p1180">p1180</a>).
+
+- Spironolactone (**12.5 to 50 mg** daily) and eplerenone (**25 to 50 mg** daily) are indicated in HFrEF with EF **≤35%** (or **≤40%** post-MI) and contraindicated at serum creatinine **≥2.5 mg/dL** or preexisting hyperkalemia (<a href="?chapter=76#p1181">p1181</a>).
+
+- Low-dose digoxin targeting serum concentrations of **0.5 to 0.9 ng/mL** reduced HF hospitalizations in HFrEF without reducing overall mortality (**34.8% vs 35.1%**) (<a href="?chapter=76#p1182">p1182</a>).
+
+- CRT is indicated in NYHA class **II to IV** HFrEF with LVEF **≤35%** and QRS duration **≥150 ms** (<a href="?chapter=76#p1184">p1184</a>).
+
+- Five-year HF survival in older adults is **<50%**, and fewer than **25%** of patients aged **≥80** hospitalized with HF survive more than **5 years** (<a href="?chapter=76#p1190">p1190</a>).

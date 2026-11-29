@@ -87,3 +87,17 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 - Document discussions through advance directives, clinical records or appropriate portable medical orders (p113).
 - For serious life-limiting illness, including advanced frailty, voluntary discussion of life-sustaining treatment preferences may lead to a POLST form in U.S. settings where available (p113).
 - Revisit planning across care settings and illness changes; use communication tools and account for family, cultural, spiritual and religious values (p114–115).
+
+## Key numbers
+
+- The average **75-year-old** has **3.5** chronic diseases (<a href="?chapter=7#p110">p110</a>).
+
+- Prospect-theory framing study (**600** people at risk): **72%** chose the certain option (**200** saved) when framed as gains, whereas **78%** chose the riskier option when framed as losses (<a href="?chapter=7#p110">p110</a>).
+
+- Up to **70%** of older adults lose decision-making capacity prior to death and require surrogates (<a href="?chapter=7#p111">p111</a>).
+
+- Noninvasive imaging for **70%–99%** symptomatic carotid stenosis (**41** studies, **2,541** patients): Doppler ultrasound sensitivity **89%** and specificity **84%**; noncontrast MRA sensitivity **88%** and specificity **84%** (<a href="?chapter=7#p112">p112</a>).
+
+- Contrast-enhanced MRA sensitivity **95%** and specificity **93%**; CTA sensitivity **77%** and specificity **95%**; MRA alone may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>).
+
+- Individual advance care planning concepts can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).

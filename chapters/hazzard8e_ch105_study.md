@@ -206,3 +206,19 @@ Up to 4%-5% in patients >65 years, versus <1% in those <65 years (p1694).
 Bilirubin ≥3 mg/dL, or transaminases >5x the upper limit of normal (>3x ULN if the patient has symptoms of hepatitis) (p1696).
 
 </details>
+
+## Key numbers
+
+- In adults older than **65**, pneumonia incidence is **25 to 40 per 1000/year** with **7% to 35%** mortality; overall inpatient 30-day mortality is **23%** and 30-day readmission is about **20%** (<a href="?chapter=105#p1680">p1680</a>).
+
+- Shorr MDRO score: recent hospitalization **4 points**, long-term care admission **3 points**, hemodialysis **2 points**, critical illness **1 point**; a score of **0** has an **84%** negative predictive value for MDRO (<a href="?chapter=105#p1682">p1682</a>).
+
+- Initial chest x-ray may lack obvious infiltrate in up to **30%** of pneumonia cases (especially with dehydration or neutropenia); repeat imaging at **24 to 48 hours** when suspicion persists (<a href="?chapter=105#p1684">p1684</a>).
+
+- Hospital admission criteria are **PSI ≥ III** or **CURB-65 ≥ 2** (<a href="?chapter=105#p1686">pp1686</a>–<a href="?chapter=105#p1687">1687</a>); most inpatients stabilize by day **3 to 4**, or up to **7 days** in frail older adults (<a href="?chapter=105#p1687">p1687</a>).
+
+- Antibiotic therapy of **5 to 7 days** is sufficient for most uncomplicated pneumonia in older adults; absence of clinical stability after **3 to 4 days** or deterioration within **72 hours** increases mortality **fivefold** (<a href="?chapter=105#p1690">p1690</a>).
+
+- Two-step tuberculin skin test: after an initial negative TST (**<10 mm**), repeat at **2 weeks**; a positive reaction is **≥10 mm** with a **≥6 mm** increase over the first test (<a href="?chapter=105#p1693">p1693</a>).
+
+- Isoniazid causes hepatotoxicity in up to **4% to 5%** of patients older than **65** versus **<1%** in those younger than **65** (<a href="?chapter=105#p1694">p1694</a>); stop hepatotoxic TB drugs at bilirubin **≥3 mg/dL** or transaminases **>5×** ULN (**>3×** ULN with hepatitis symptoms) (<a href="?chapter=105#p1696">p1696</a>).

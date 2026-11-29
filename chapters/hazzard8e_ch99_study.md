@@ -299,3 +299,17 @@ The 2026 diabetes questions below are English translations of the Hebrew exam.
 - ד. No need to change drug treatment, but electrolytes should be monitored more often
 
 > Book: Table 99-11 (p1577), biguanide: "Contraindicated if eGFR < 30 mL/min/1.73 m²"; p1576: "Metformin is contraindicated in patients with eGFR below 30 mL/min/1.73 m²." Table 99-11 (p1578), SGLT-2 inhibitors: "Renal dose adjustment and avoid if eGFR < 25–30 mL/min/1.73 m²". Sulfonylureas (p1577): hypoglycemia, esp. with longer half-life: glyburide.
+
+## Key numbers
+
+- Diabetes diagnostic thresholds (confirm on a separate day): A1C **≥6.5%**, fasting plasma glucose **≥126 mg/dL** (≥8-hour fast), or 2-hour OGTT **≥200 mg/dL**; prediabetes is A1C **5.7%–6.4%**, FPG **100–125 mg/dL**, or 2-hour OGTT **140–199 mg/dL** (<a href="?chapter=99#p1560">p1560</a>).
+
+- Among US adults aged **≥65**, total diabetes prevalence is about **27%** (about **20%** undiagnosed) and prediabetes is nearly **50%**; diabetic kidney disease (eGFR **<60 mL/min/1.73 m²** and/or albuminuria **>30 mg/g**) affects about **50%** (<a href="?chapter=99#p1562">p1562</a>).
+
+- In the Diabetes Prevention Program, lifestyle intervention reduced progression to diabetes by **>70%** over **3 years** in adults older than **60**, achieving **5% to 7%** weight loss (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>).
+
+- Endocrine Society A1C targets without vs with hypoglycemia-risk drugs (insulin, sulfonylurea, glinide): good health **<7.5%** vs **≥7.0% and <7.5%**; intermediate health **<8%** vs **≥7.5% and <8.0%**; poor health **<8.5%** vs **≥8.0% and <8.5%** (<a href="?chapter=99#p1571">p1571</a>).
+
+- Exercise recommendation: at least **150 min/week** of moderate aerobic activity over at least **3 days/week** with no more than **2 consecutive days** without exercise, plus resistance training at least **twice weekly** (<a href="?chapter=99#p1574">p1574</a>).
+
+- Metformin is first-line oral therapy for type 2 diabetes and is contraindicated when eGFR is **<30 mL/min/1.73 m²** (<a href="?chapter=99#p1576">p1576</a>).

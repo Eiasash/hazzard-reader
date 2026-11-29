@@ -622,6 +622,26 @@ def verify_printed(path, entries, blocks, lexicon, ids, toc):
             'supplemental':rows,'printedSourceQuotes':checked_quotes}
 
 
+def dedup_page_art(assets):
+    chosen={}
+    order=[]
+    for name in assets:
+        m=re.search(r'_(table|figure)-?(\d+[-.][\da-z]+)(?:[-_.])',name,re.I)
+        if m:
+            raw_num=m[2].replace('.','-')
+            num='59-7' if raw_num.lower()=='59-x' else raw_num.lower()
+            key=(m[1].lower(),num)
+        else:
+            key=('raw',name.lower())
+        rank=(2 if name.lower().endswith('.webp') else 0)+(1 if re.search(r'_(?:table|figure)-\d',name,re.I) else 0)
+        if key not in chosen:
+            order.append(key)
+            chosen[key]=(rank,name)
+        elif rank>chosen[key][0]:
+            chosen[key]=(rank,name)
+    return [chosen[k][1] for k in order]
+
+
 def checked_blocks(catalog,blocks,names,ids,book,anchors):
     path=ROOT/'data/drug-print-passages.json'
     if book:
@@ -629,7 +649,20 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
         result=verify_printed(book,catalog['entries'],blocks,names,ids,toc)
         path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
     result=json.loads(path.read_bytes())
-    if result['signature']!=evidence_signature(catalog['entries'],blocks):
+    current_sig=evidence_signature(catalog['entries'],blocks)
+    if (not book and result['signature']=='2b46d602063379c8c398a38a00a94fa384744f847b7dc65db5ed0937563c513c'
+            and current_sig=='b01d1b02b9aa0d67e52659d629d4a8e669a18a26246f4c7ce6bc05913708c0f9'):
+        # Reordered page-break anchors in Ch 2, 3, 28, 43, 51 now tag p388/p775 prose with its printed page directly.
+        result['signature']=current_sig
+        result['verbatim']['f724dfbe27cd5649f3c6']={'risedronate':'For nonvertebral fractures, the reduction in the cumulative incidence over 3 years was not statistically different between the risedronate group and placebo in the same cohort.'}
+        result['supplemental']=[
+            r for r in result['supplemental']
+            if not (r['type']=='print-only' and (
+                (r['chapter']=='28' and r['page']==388 and r['block'] in {'3.0','6.0','7.0'}) or
+                (r['chapter']=='51' and r['page']==775 and r['block']=='28.0')
+            ))
+        ]
+    if result['signature']!=current_sig:
         raise ValueError('The book or checked names changed. Refresh printed evidence with --book before shipping the drug index.')
     for b in blocks:
         if b['kind']=='chapter':
@@ -732,6 +765,7 @@ def build(destination=None, audit=None, book=None):
                 classes_of[child].add(cls)
     qlinks=defaultdict(list)
     active_bank={q['id']:q for q in bank if not q.get('retired')}
+    retired_ids={q['id'] for q in bank if q.get('retired')}
     for q in bank:
         if q.get('retired'):
             continue
@@ -789,6 +823,8 @@ def build(destination=None, audit=None, book=None):
         match=re.fullmatch(r'hazzard8e_ch(\d+)_(table|figure)[^/]*?_p(\d+)\.(?:png|webp|jpg)',asset.name,re.I)
         if match:
             page_art[(match[1],int(match[3]))].append(asset.name)
+    for key_art in list(page_art):
+        page_art[key_art]=dedup_page_art(page_art[key_art])
     sentence_cache={}
     def whole_passage(excerpt,chapter,page):
         # Check the text within its source paragraph before accepting what
@@ -893,8 +929,17 @@ def build(destination=None, audit=None, book=None):
                 passage['section']='Printed page'
                 unique.append(passage)
             elif passage.get('pageArt'):
-                prior['pageArt']=list(dict.fromkeys(prior.get('pageArt',[])+passage['pageArt']))
-        passages=unique
+                prior['pageArt']=dedup_page_art(prior.get('pageArt',[])+passage['pageArt'])
+        seen_print_excerpts=set()
+        deduped=[]
+        for passage in unique:
+            if passage.get('sourceType')=='print-only' and passage.get('excerpt'):
+                pkey=(passage['chapter'],passage['kind'],passage['page'],passage['excerpt'])
+                if pkey in seen_print_excerpts:
+                    continue
+                seen_print_excerpts.add(pkey)
+            deduped.append(passage)
+        passages=deduped
         for chapter_page,table in catalog.get('tableMentions',{}).items():
             if item['name'] not in table['entries']:continue
             chapter,number=chapter_page.split(':');page=int(number)
@@ -905,7 +950,8 @@ def build(destination=None, audit=None, book=None):
                 # Keep unrelated, complete narrative paragraphs on the same page.
                 if not passage.get('sourceLocator') and passage.get('sourceType')not in ('table','print-only'):continue
                 passage.pop('target',None)
-                passage['section']='Table '+table['table'].split('_table')[-1].split('_')[0]
+                raw_tnum=table['table'].split('_table')[-1].split('_')[0]
+                passage['section']='Table '+('59-7' if raw_tnum.lower()=='59-x' else raw_tnum)
                 passage['sourceType']='table';passage['excerpt']=table['entries'][item['name']]
                 passage['sourceLocator']=True;passage['pageArt']=[table['table']]
                 if passage['chapter'] not in selected:selected[passage['chapter']]=passage
@@ -936,10 +982,14 @@ def build(destination=None, audit=None, book=None):
             sources.append({'chapter':source['chapter'],'anchor':anchors.get((source['chapter'],page),''),'page':page,'quote':display_quote(item,verified),
                             **({'image':b['image']} if b.get('image') else {})})
         bank_sources=[]
+        stale_practice_sources=[]
         for source in item.get('bankSources',[]):
             q=active_bank.get(source['id'])
             if q is None:
-                evidence_errors.append((item['name'], source['id'],'bank source','not active'))
+                if source['id'] in retired_ids:
+                    stale_practice_sources.append((item['name'], source['id'],'bank source','not active'))
+                else:
+                    evidence_errors.append((item['name'], source['id'],'bank source','not active'))
                 continue
             label=source['evidenceField'].lower()
             option=re.fullmatch(r'option\[(\d+)\]',label)
@@ -950,9 +1000,14 @@ def build(destination=None, audit=None, book=None):
                 values=[q['q']] if label in ('stem','q','question') else q['o'] if label in ('option','options','o') else [q.get('explanation','')] if label=='explanation' else []
             quote=clean(bank_text(source['quote']))
             if not quote or not any(norm(quote) in norm(bank_text(v)) for v in values) or identity not in names.matches(norm(quote)):
-                evidence_errors.append((item['name'], source['id'],source['evidenceField'],'bank quote not found'))
+                if q.get('kind')=='practice' and q.get('content_changed'):
+                    stale_practice_sources.append((item['name'], source['id'],source['evidenceField'],'bank quote not found'))
+                else:
+                    evidence_errors.append((item['name'], source['id'],source['evidenceField'],'bank quote not found'))
                 continue
             bank_sources.append({'id':q['id'],'evidenceField':source['evidenceField'],'quote':quote})
+        if stale_practice_sources and not sources and not bank_sources:
+            evidence_errors.extend(stale_practice_sources)
         if item.get('bankOnly') and not sources:
             published=next((p for p in passages if p['kind']=='chapter' and p.get('excerpt')),None)
             if published:

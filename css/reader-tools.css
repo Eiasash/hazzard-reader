@@ -13,7 +13,7 @@
 .release-entry li { margin-block:8px; line-height:1.5; }
 #readerDebug { min-inline-size:0; }
 #readerDebug .debug-actions {display:flex;flex-wrap:wrap;gap:8px;margin-block:6px}
-#readerDebug button { min-height:44px; min-width:44px; padding:8px 12px; background:var(--soft,#eeece3); color:inherit; border:1px solid var(--rule,#68737f); border-radius:8px; font:inherit; cursor:pointer; }
+#readerDebug button { min-height:44px; min-width:44px; padding:8px 12px; background:var(--soft,#eeece3); color:inherit; border:1px solid var(--control,#768779); border-radius:8px; font:inherit; cursor:pointer; }
 #readerDebug pre { white-space:pre-wrap; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; font:var(--type-label)/1.5 monospace; }
 #readerDebug textarea { box-sizing:border-box; width:100%; min-height:150px; direction:ltr; font:var(--type-label)/1.5 monospace; color:inherit; background:var(--page,#f8f5ed); }
 #readerDebug button:focus-visible,#readerDebug textarea:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
@@ -84,20 +84,37 @@ body:has(#panel[open]) #bottomSlot #examBar {display:none}
 body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
 #markBar:not([hidden]) {display:flex;align-items:center;justify-content:space-evenly;padding:4px 8px max(4px,env(safe-area-inset-bottom));min-height:48px}
 #highlightEditor {width:100%;font:500 var(--type-label)/1.3 var(--ui)}
-#highlightEditor .mark-tools {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
-.reader-selection-hint {display:flex;align-items:center;justify-content:center;gap:8px;padding:3px 8px;border-top:1px solid var(--rule);font:500 var(--type-label)/1.3 var(--ui)}
-.reader-selection-hint button,.mcq-explanation h3 [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
-.mcq-explanation h3 [data-select-reader-text] {margin-inline-start:8px}
-#markBar button {min-height:44px;border:1px solid var(--control);border-radius:7px;color:var(--accent);background:var(--surface);font:600 var(--type-label)/1.2 var(--ui);padding:3px 5px}
+#highlightEditor .mark-tools {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr) minmax(0,.85fr) minmax(0,1fr);gap:4px}
+#highlightEditor .mark-tools>[data-select-reader-text] {grid-column:1 / -1;order:1}
+@media(min-width:680px){
+  #highlightEditor .mark-tools {grid-template-columns:repeat(4,auto) minmax(0,1fr)}
+  #highlightEditor .mark-tools>[data-select-reader-text] {grid-column:auto;order:0}
+}
+.reader-selection-hint {display:flex;align-items:center;justify-content:center;gap:8px;padding:3px 8px;background:var(--surface);color:var(--ink);border-top:1px solid var(--rule);font:500 var(--type-label)/1.3 var(--ui)}
+.reader-selection-hint button,.mcq-explanation :is(h3,h2,.mcq-explanation-head) [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
+.mcq-explanation :is(h3,h2) [data-select-reader-text] {margin-inline-start:8px}
+#markBar button {min-height:44px;border:1px solid var(--control);border-radius:7px;color:var(--accent);background:var(--surface);font:600 var(--type-label)/1.2 var(--ui);padding:3px 6px;overflow-wrap:normal;word-break:normal}
 
 #highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:var(--type-body)/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:7px;padding:6px 8px}
 @media(max-height:460px){
-  #highlightEditor .mark-palette{flex-wrap:nowrap;gap:4px}
-  #highlightEditor #inkStyle{flex:0 1 12rem;width:auto;min-width:0}
+  #markBar:not([hidden]){padding:2px 6px max(2px,env(safe-area-inset-bottom))}
+  #highlightEditor{max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
+  #highlightEditor .mark-palette{flex-wrap:nowrap;gap:4px;padding-bottom:2px}
+  #highlightEditor #inkStyle{flex:0 1 11.5rem;width:auto;min-width:0}
   #highlightEditor #penNumbers{flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  #highlightEditor #markNote{min-height:36px;max-height:44px;padding:4px 8px}
+  #highlightEditor .mark-tools{gap:2px}
+  #highlightEditor #markNote{height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
 }
-.keyboard-open #bottomSlot #markBar:not([hidden]) {display:flex!important}
+body.keyboard-open #bottomSlot #markBar:not([hidden]) {display:flex!important;padding:2px 6px max(2px,env(safe-area-inset-bottom))}
+body.keyboard-open #highlightEditor {max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
+body.keyboard-open #highlightEditor .mark-palette {flex-wrap:nowrap;gap:4px;padding-bottom:2px}
+body.keyboard-open #highlightEditor #inkStyle {flex:0 1 11rem;width:auto;min-width:0}
+body.keyboard-open #highlightEditor #penNumbers {flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.keyboard-open #highlightEditor .mark-tools {gap:2px}
+body.keyboard-open #highlightEditor:has(#markNote:not([hidden])) .mark-tools>[data-select-reader-text] {display:none}
+body.keyboard-open #highlightEditor #markNote {height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
+body.keyboard-open.mark-bar-open {--tabs-height:inherit}
+html body.keyboard-open.mark-bar-open #readerViewport {inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height,0px))}
 .mcq-page>.mcq-docked-actions {position:static}
 .mcq-page:has(>.mcq-docked-actions) .mcq-citations {padding-block-end:var(--s2)}
 body.mark-bar-open #mcqViewport {padding-bottom:0}
@@ -121,7 +138,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .point-badge:focus-visible {outline:2px solid var(--accent);outline-offset:1px}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 #highlightEditor .mark-palette {display:flex;align-items:center;justify-content:space-between;gap:4px;padding-bottom:3px}
-#markBar #penNumbers {display:flex;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
+#markBar #penNumbers {display:flex;flex:1 1 auto;min-width:0;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
 .number-switch {width:27px;height:16px;flex:none;border-radius:20px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
 .number-switch::after {content:'';width:10px;height:10px;border-radius:50%;background:var(--muted)}
 #penNumbers[aria-checked="true"] .number-switch {justify-content:flex-end;background:var(--accent);border-color:var(--accent)}
@@ -327,13 +344,13 @@ body.nav-page-open:has(#panel[data-current-pane=tools]) #chapterHeader #settings
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted #996c16}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:99;inset-inline:0;bottom:calc(env(safe-area-inset-bottom) + var(--tabs-height,52px));justify-content:center;background:var(--panel,var(--bg));border-block:1px solid var(--rule)}
+body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:99;inset-inline:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--tabs-height,52px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 body>.reader-selection-hint[hidden]{display:none}
 .chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;text-align:start}
 .library-row .reading-toggle {white-space:nowrap;color:var(--accent);background:transparent}
 
-#highlightEditor select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
+#highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
 
-#markBar #inkStyle{min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:6px;padding-inline:6px}
+#markBar #inkStyle{flex:0 1 12.5rem;width:auto;min-width:0;min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:6px;padding-inline:6px}
 
 #copy cite.study-locator {display:block;color:var(--muted);font:500 var(--type-small)/1.45 var(--ui);margin-block:.25em}
