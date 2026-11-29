@@ -794,7 +794,7 @@
       "title": "Muscle Aging and Sarcopenia",
       "file": "hazzard8e_ch49_muscle_aging_and_sarcopenia.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Muscle aging, sarcopenia definitions/cutoffs, diagnosis, malnutrition/cachexia/frailty differential, and resistance-exercise/nutrition management (pp. 729–739).",
       "markUnits": "data/mark-units/49.json"
     },
     {
@@ -835,7 +835,7 @@
       "title": "The Aging Cardiovascular System",
       "file": "hazzard8e_ch73_the_aging_cardiovascular_system.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. 10 OCR hyphen fixes and 2 Figure 73-4/73-8 swap [sic] notes on Read; 18 crops verified clean; Study synced; 6 practice items reworded; 4 Memory aids drafted.",
       "markUnits": "data/mark-units/73.json"
     },
     {
@@ -843,7 +843,7 @@
       "title": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders",
       "file": "hazzard8e_ch95_hematologic_malignancies_leukemia_lymphoma_and_plasma_cell_disorders.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Complete Read (pp. 1483–1508), Study, 17 crops (Table 95-14 re-cropped cleanly), 18 practice questions, and 4 Memory aids verified against Hazzard 8e.",
       "markUnits": "data/mark-units/95.json"
     },
     {
@@ -859,7 +859,7 @@
       "title": "Palliative Care and Special Management Issues",
       "file": "hazzard8e_ch67_palliative_care_and_special_management_issues.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Palliative care principles, hospice, dementia/frailty/multimorbidity, inclusive care, prognostication, ACP, and spiritual care (pp. 1045–1054).",
       "markUnits": "data/mark-units/67.json",
       "textLayout": "data/chapter-layout/67.json"
     },
@@ -893,7 +893,7 @@
       "title": "Coagulation Disorders",
       "file": "hazzard8e_ch96_coagulation_disorders.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Cleaned 7 OCR hyphen/spacing artifacts across pp. 1510–1519, visually verified all 16 Read/Study crops, resolved all 8 image-only Study table checks, reworded 6 practice questions for form/rationale defects, and added 4 Memory aids.",
       "markUnits": "data/mark-units/96.json"
     },
     {
@@ -1024,7 +1024,7 @@
       "title": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
       "file": "hazzard8e_ch30_nutrition_disorders_obesity_and_enteral_parenteral_alimentation.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Body composition, obesity, micronutrient/B12 care, PEM assessment, oral support, and enteral/parenteral nutrition (pp. 405–436; 24 crops verified).",
       "markUnits": "data/mark-units/30.json"
     },
     {
@@ -1203,7 +1203,7 @@
       "title": "Ethical Issues",
       "file": "hazzard8e_ch72_ethical_issues.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. CASES, moral distress, SPIKES disclosure, surrogate decisions, palliative sedation/VSED/PAD, driving/firearms, LTC sexual consent, and triage.",
       "markUnits": "data/mark-units/72.json",
       "textLayout": "data/chapter-layout/72.json"
     },
@@ -1256,7 +1256,7 @@
       "title": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
       "file": "hazzard8e_ch100_myopathies_polymyalgia_rheumatica_and_giant_cell_arteritis.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
       "markUnits": "data/mark-units/100.json"
     },
     {

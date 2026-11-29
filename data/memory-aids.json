@@ -803,6 +803,103 @@
           "number": 65,
           "questionId": "mcq-59f85952926fe582c920abfa"
         }
+      },
+      {
+        "title": "Diagnostic domains, EWGSOP2 pathway and Table 49-4 cutoffs",
+        "mnemonic": "Strength → Mass → Performance; EWGSOP2 27/16/0.8, AWGS 28/18/1.0, SDOC 35.5/20/0.8*",
+        "page": "732, 734–736",
+        "groups": [
+          {
+            "title": "EWGSOP2 stepwise sequence and diagnostic tools (pp732, 734–736)",
+            "items": [
+              "Case finding: clinical symptoms or SARC-F (>1 point high sensitivity; >4 good specificity on p734; ≥4/10 usual positive screen on Ch 51 p771); screening is not proved cost-effective",
+              "Step 1 — Muscle strength: standardized handgrip (hydraulic Jamar dynamometer; sit-to-stand proxy when unavailable); low grip alone = 'suspected sarcopenia' in Hazzard (EWGSOP2: probable) and already merits intervention",
+              "Step 2 — Muscle mass/quality (confirmation): DXA (widest evidence; appendicular lean mass often adjusted for height; simultaneous BMD) or bedside BIA (population-/device-specific equations limit standardization); CT/MRI (psoas/thigh) and ultrasound (SARCUS) lack validated cutoffs; creatine dilution in development",
+              "Step 3 — Physical performance (severity): gait speed (4–6 m track; 0.1 m/s loss predicts worse outcomes), SPPB (gait speed + balance + sit-to-stand), TUG, or 6-minute / 400-m walk"
+            ]
+          },
+          {
+            "title": "Cutoff points for low grip strength and reduced gait speed (Table 49-4, p735)",
+            "items": [
+              "EWGSOP2: men <27 kg, women <16 kg; gait speed ≤0.8 m/s",
+              "AWGS: men <28 kg, women <18 kg; gait speed <1.0 m/s",
+              "SDOC: men <35.5 kg, women <20 kg; gait speed ≤0.8 m/s* (*SDOC proposes no precise cutoff; based on 2014 FNIH consensus; SDOC excludes DXA lean mass from its definition, p732)"
+            ]
+          }
+        ],
+        "note": "Differential traps (pp735–736): low grip may reflect hand osteoarthritis, low motivation, or neurologic disorders yet still predicts adverse outcomes regardless of cause. Low muscle mass with preserved muscle function points to malnutrition (GLIM: 3 phenotypic + 2 etiologic criteria); both low in a malnourished patient usually means malnutrition caused sarcopenia. Cachexia (excess catabolism and inflammation in cancer, HIV, or end-stage organ failure) does not respond to sarcopenia treatment.",
+        "source": "Hazzard 8e, Table 49-4, printed pages 732, 734–736",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 20,
+          "questionId": "mcq-a476927383fb7c173d729ef2"
+        }
+      },
+      {
+        "title": "Muscle aging rates, fiber types (Table 49-1) and epidemiology",
+        "mnemonic": "Mass −8%/decade (>40), doubles (>70); Strength −3–4%/yr (>50); Prevalence 10–15% community, >20% hospital, >40% NH, >50% rehab",
+        "page": "729–734",
+        "groups": [
+          {
+            "title": "Aging decline rates, motor units and pathophysiology (pp729–731, 734)",
+            "items": [
+              "Skeletal muscle: >600 muscles (~40% total body mass); excluding water ~80% protein (~50% of total body protein); main functions are mobility and regulation of proteins (p729)",
+              "Mass loss: ~8% per decade after age 40 (mean 24% lost by age 70 vs age 30), accelerating and almost doubling after age 70; strength falls faster at ~3%–4% per year after age 50 (p729)",
+              "Motor-unit loss and remodeling: >1/3 of motor neurons lost; motor units fall ~40% by age 70 vs age 25 and to ~1/3 of young values in nonagenarians; denervation-reinnervation preferentially affects fast type II fibers, shifting them slower and reducing force and power (pp730–731)",
+              "Cellular mechanisms (p734): preferential loss of type II fibers and their satellite cells, myosteatosis (intra- and intermuscular fat infiltration), mitochondrial impairment, altered IGF-1/mTOR/FoxO signaling, and osteosarcopenia (coexisting osteoporosis and sarcopenia with muscle-bone endocrine cross-talk)"
+            ]
+          },
+          {
+            "title": "Muscle fiber types (Table 49-1, p730) and prevalence by setting (pp732–733)",
+            "items": [
+              "Type I (slow-twitch): slow contraction, small diameter, high fatigue resistance, low force, low ATP activity, aerobic energy",
+              "Type IIa (fast-twitch): fast contraction, intermediate diameter and fatigue resistance, high force, high ATP activity, combined energy",
+              "Type IIx (fast-twitch, formerly IIb): very fast contraction, large diameter, rapid fatigue, very high force, high ATP activity, anaerobic energy",
+              "Prevalence (function included): ~10%–15% community (up to 40% if low mass alone); >20% acutely ill hospitalized; >40% nursing homes; >50% post-acute/rehabilitation; incidence may exceed 3%/year; mortality 3–4× higher (pp732–733)"
+            ]
+          }
+        ],
+        "note": "Two p730 book misprints [sic]: prose attributes 'low glycolytic capacity' to Type IIx fibers (anaerobic in Table 49-1, which also prints 'Slow' for Type IIx fatigue resistance), and asserts that long-term low protein intake reduces muscle mass loss (reversing the association; p733 correctly reports higher age-related mass loss in the lowest protein quartile).",
+        "source": "Hazzard 8e, Table 49-1 and Figure 49-1, printed pages 729–734"
+      },
+      {
+        "title": "Sarcopenia treatment: resistance exercise, protein targets and response",
+        "mnemonic": "Resist ≥2×/wk (upper + lower, ~3 mo); Protein 1–1.2 (healthy) → up to 1.5 (disease); No approved drugs; Gain >0.1 m/s or >1 SPPB",
+        "page": "737–738",
+        "groups": [
+          {
+            "title": "Resistance exercise — the cornerstone (pp734, 737)",
+            "items": [
+              "Compelling evidence for resistance exercise (weights or elastic bands in repetitive movements) targeting BOTH upper and lower extremities at least twice weekly",
+              "Minimum expected time for objective improvement is close to 3 months; ideally start under an expert exercise or physical therapist to teach safe technique before progressing to unsupervised work",
+              "Acts through both muscular and neural pathways (p734); usual cardiovascular exercise alone (walking, swimming, dancing, bicycling) will not impact sarcopenia, and general activity advice should not replace a formal program"
+            ]
+          },
+          {
+            "title": "Nutrition targets and individual nutrients (p737)",
+            "items": [
+              "Protein target raised from former 0.8 g/kg/day to 1–1.2 g/kg/day in healthy older adults and up to 1.5 g/kg/day in disease; review food intake with a nutritionist first, then consider complete high-protein oral nutritional supplements (rather than protein-only)",
+              "Timed protein boost appears preferable to spreading extra protein over the day; basic research suggests aged muscle takes up protein most avidly immediately after exercise; adjust energy intake (carbohydrates/fat) for exercise needs",
+              "Leucine and HMB show some RCT gains (mild sarcopenia seems to respond better), mostly within complete oral supplements so isolated effects are unknown; some evidence supports fish-oil omega-3 PUFA and creatine",
+              "Vitamin D has not been shown to improve muscle function in sarcopenic patients overall (may help in severe vitamin D deficiency)"
+            ]
+          },
+          {
+            "title": "Pharmacologic limits and assessing response (pp737–738)",
+            "items": [
+              "No drugs approved for sarcopenia: combined estrogen–progesterone, DHEA, growth hormone, GHRH, testosterone–GH, IGF-1, pioglitazone, and ACE inhibitors have shown negative results",
+              "Testosterone (in men with serum levels <200–300 ng/dL) and myostatin inhibitors (eg, bimagrumab) may increase muscle mass, but physical function effects are absent or limited; larger SARM studies were unconvincing",
+              "Clinically relevant treatment response: gait speed improvement >0.1 m/s or SPPB improvement >1 point (MCID for muscle strength is not yet defined; patients prioritize mobility first, then domestic activities, fewer falls, less fatigue, and quality of life)"
+            ]
+          }
+        ],
+        "note": "Clinical traps: confirm whether sarcopenia or cachexia predominates before relying on sarcopenia treatment, because cachexia does not respond to sarcopenia treatment (p736). In CKD G3–G5, individualize protein targets alongside renal guidance (Study p737).",
+        "source": "Hazzard 8e, printed pages 734, 736–738",
+        "tested": {
+          "sitting": "2024-Sep",
+          "number": 73,
+          "questionId": "mcq-e8a56f26a86525647deb9581"
+        }
       }
     ],
     "7s": [
@@ -1443,6 +1540,1004 @@
         ],
         "note": "SPRINT showed lower all-cause mortality with systolic BP <120 mmHg in high-risk adults (eg, >75 years), but applying intensive targets without weighing frailty, falls, and setting can cause harm (p. 307).",
         "source": "Hazzard 8e, printed pages 307, 315"
+      }
+    ],
+    "95s": [
+      {
+        "title": "MDS risk scoring (IPSS-R), frailty & treatment triggers (Tables 95-1 to 95-4)",
+        "mnemonic": "Blasts, Cytogenetics, Hb, Platelets, ANC — score the clone, then check ADLs & frailty",
+        "page": "1484–1486",
+        "groups": [
+          {
+            "title": "IPSS-R five scoring variables (Table 95-1, p. 1485)",
+            "items": [
+              "Cytogenetics (0–4 pts) — Very good (0: –Y, del[11q]); Good (1: normal, del[5q], del[12p], double incl. del[5q]); Intermediate (2: del[7q], +8, +19, i[17q], other single/double); Poor (3: –7, inv[3]/del[3q], double incl. –7/del[7q], complex 3); Very poor (4: complex >3)",
+              "Bone marrow blasts (%) — <2 (0), >2 to <5 (1), 5–10 (2), >10 (3)",
+              "Hemoglobin (g/dL) — >10 (0), 8 to <10 (1), <8 (1.5)",
+              "Platelets (×10⁹/L) — ≥100 (0), 50–100 (0.5), <50 (1) [book table labels cells/µL without thousands multiplier]",
+              "Absolute neutrophil count (×10⁹/L) — ≥0.8 (0), <0.8 (0.5; equivalent to 800 cells/µL)"
+            ]
+          },
+          {
+            "title": "Patient-level predictors beyond marrow score (pp. 1484–1485, Table 95-3)",
+            "items": [
+              "Clinical Frailty Scale (9-item) and MDS-specific frailty indices (42-item and 15-item DAFI) predict overall survival (Table 95-3)",
+              "ADL dependence and high fatigue independently predicted shorter survival in nonintensively treated MDS/AML (p. 1484); IADL dependence, cognitive impairment, or mobility limitation linked to early therapy discontinuation (p. 1485)"
+            ]
+          },
+          {
+            "title": "Risk-adapted treatment thresholds (pp. 1485–1486, Table 95-4)",
+            "items": [
+              "Erythropoietin benefit likeliest with lower-risk IPSS-R, serum EPO <500 mU/mL, low transfusion burden, and shorter diagnosis-to-treatment interval; luspatercept-aamt reduced transfusions in low-/intermediate-risk MDS with ringed sideroblasts failing ESAs (p. 1485)",
+              "Isolated del(5q) with transfusion dependence — lenalidomide is standard of care; watch myelosuppression and adjust dose even for mild renal impairment (p. 1486)",
+              "Iron chelation — initiate for lower-risk MDS, ongoing transfusion dependence, and expected survival >1 year (p. 1485)",
+              "Higher-risk MDS — hypomethylating agents (azacitidine improves survival even >75 y; decitabine lacks definitive randomized survival benefit); myelosuppression often worsens for several months before response (p. 1485)"
+            ]
+          }
+        ],
+        "note": "Original IPSS uses cytogenetics, marrow blasts, and number of cytopenic lineages (p. 1484). Age predicts survival (more impact in lower-risk disease) but is not a core IPSS-R table variable, nor are splenomegaly, B symptoms, or LDH. Table 95-2 prints \"< 1.5–3.0\" for Low risk (actual IPSS-R range >1.5–3.0; median OS 8.8 y Very low vs 0.8 y Very high).",
+        "source": "Hazzard 8e, Tables 95-1 to 95-4, printed pages 1484–1486",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 12,
+          "questionId": "mcq-834756aabc08598d8f45a7f5"
+        }
+      },
+      {
+        "title": "Plasma cell disorders — diagnostic cutoffs, workup & myeloma therapy cautions (Table 95-14)",
+        "mnemonic": "MGUS <30 and <10, no CRAB; Smoldering ≥30 or 10–60%, no CRAB; Myeloma CRAB or >60%",
+        "page": "1501–1506",
+        "groups": [
+          {
+            "title": "Diagnostic criteria & progression rates (Table 95-14, pp. 1502–1503)",
+            "items": [
+              "Non-IgM MGUS — serum M-protein <30 g/L, marrow plasma cells <10%, no attributable CRAB end-organ damage or amyloidosis; progresses ~1%/y to myeloma, solitary plasmacytoma, or amyloidosis",
+              "IgM MGUS — serum M-protein <30 g/L, marrow cells <10%, no Waldenström symptoms (CRAB generally NA); progresses ~1.5%/y to Waldenström macroglobulinemia or amyloidosis",
+              "Smoldering myeloma — IgG/IgA M-protein ≥30 g/L or urine M-protein ≥500 mg/24 h and/or clonal marrow plasma cells 10%–60%, no CRAB damage; 50% progress in 5 y (10%/y first 5 y; 70% at 10 y)",
+              "Multiple myeloma — attributable CRAB end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions) OR >60% marrow plasma cells if CRAB absent (~90% progress within 2 y)"
+            ]
+          },
+          {
+            "title": "Laboratory & imaging traps (pp. 1501, 1503–1504)",
+            "items": [
+              "Routine SPEP can miss light-chain myeloma — obtain serum immunofixation (more sensitive, qualitative) and serum-free light chain assay (normal κ/λ ratio 0.26–1.65; renal impairment raises both chains while ratio stays close to normal) (p. 1501)",
+              "Concomitant explained anemia (eg, iron deficiency) or stable diabetic nephropathy does NOT satisfy myeloma end-organ damage (p. 1503)",
+              "Nuclear medicine bone scans are generally negative because myeloma lesions are purely lytic; use low-dose whole-body CT, PET-CT, or whole-body MRI rather than skeletal survey alone (p. 1504)"
+            ]
+          },
+          {
+            "title": "Myeloma drug & complication-prevention rules (pp. 1504–1505)",
+            "items": [
+              "Low-dose dexamethasone (40 mg orally weekly) with lenalidomide had better overall survival than high-dose dexamethasone due to less VTE and infection toxicity (p. 1504)",
+              "Renal dosing — lenalidomide requires dose adjustment for renal insufficiency; bortezomib does not (weekly subcutaneous bortezomib better tolerated; watch peripheral neuropathy and give acyclovir or valacyclovir zoster prophylaxis) (p. 1505)",
+              "Skeletal-related event prevention — IV bisphosphonates (zoledronic acid or pamidronate); use denosumab when renal impairment contraindicates bisphosphonates (p. 1505)"
+            ]
+          }
+        ],
+        "note": "Solitary plasmacytoma (no clonal marrow plasma cells, or <10% with minimal marrow involvement) is treated with curative-intent radiation (p. 1506). AL amyloidosis coexists with myeloma in 10%; 24-h UPEP shows predominantly albuminuria, deposit typing is required because an M-protein may coexist with another amyloid, and NT-proBNP/troponin-T guide cardiac staging (p. 1506).",
+        "source": "Hazzard 8e, Table 95-14, printed pages 1501–1506",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 18,
+          "questionId": "mcq-bd9893fe8c4027b4668a863e"
+        }
+      },
+      {
+        "title": "CLL diagnosis, Rai staging, autoimmune hemolysis & BTK inhibitor cautions (Tables 95-6 & 95-7)",
+        "mnemonic": "0 Lymphs · 1 Nodes · 2 Spleen/Liver · 3 Hb <11 · 4 Plt <100k",
+        "page": "1490–1492",
+        "groups": [
+          {
+            "title": "Diagnosis & immunophenotype (pp. 1490–1491, Table 95-6)",
+            "items": [
+              "Monoclonal B lymphocytes ≥5 × 10⁹/L with CD5+, CD20/23+, weak sIg (+/–), CD43+, CD10–, CD103– by peripheral-blood flow cytometry; smear shows mature lymphocytes and smudge cells; marrow biopsy usually unnecessary",
+              "Rule out mantle cell lymphoma (CD5+, CD23–, CD43+) with cyclin D1 or FISH for t(11;14); hairy-cell leukemia is CD103++ (Table 95-6, p. 1491)"
+            ]
+          },
+          {
+            "title": "Rai staging & treatment triggers (p. 1491, Table 95-7)",
+            "items": [
+              "Low risk (Stage 0: lymphocytosis only) — observe; leukocytosis alone does not require therapy, and leukostasis generally does not occur because lymphocytes are small and mature",
+              "Intermediate risk (Stage 1: nodes; Stage 2: spleen/liver ± nodes) — treat only for symptoms (symptom control does not appear to prolong survival)",
+              "High risk (Stage 3: Hgb <11 g/dL; Stage 4: platelets <100,000/mcL) — treatment improves survival",
+              "Cytogenetics — del(13q) confers better prognosis; del(11q) and del(17p) / TP53 mutation confer worse prognosis"
+            ]
+          },
+          {
+            "title": "Targeted therapy, autoimmune anemia & infection (pp. 1491–1492, 1497)",
+            "items": [
+              "First-line targeted options — BTK inhibitors (ibrutinib, acalabrutinib) ± anti-CD20, or venetoclax ± obinutuzumab; BTK inhibitors increase bleeding risk (review antiplatelets/anticoagulants; concurrent warfarin generally contraindicated on p. 1497) and cardiovascular risk (atrial fibrillation, heart failure, hypertension)",
+              "New anemia in CLL — obtain reticulocyte count and direct Coombs testing (IgG and C3) to distinguish autoimmune hemolysis from decreased marrow production; treat autoimmune complications with steroids (IVIG for refractory red-cell aplasia)",
+              "Recurrent infections are the leading cause of death — give pneumococcal vaccine and boosters early while immune response is intact; IVIG may help those with recurrent bacterial infections"
+            ]
+          }
+        ],
+        "note": "The rate of increase in lymphocytosis is a better indicator of disease activity than the absolute lymphocyte count (p. 1491).",
+        "source": "Hazzard 8e, Tables 95-6 and 95-7, printed pages 1490–1492, 1497",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 85,
+          "questionId": "mcq-d7ef5d7a467c8ade6436f4f5"
+        }
+      },
+      {
+        "title": "Signature hematologic translocations, lymphoma biopsy & myeloid leukemia emergencies (Tables 95-5 & 95-9)",
+        "mnemonic": "8;14 Burkitt MYC · 14;18 Follicular BCL-2 · 11;14 Mantle BCL-1 · 15;17 APL PML-RARα · 9;22 CML BCR-ABL1",
+        "page": "1487–1500",
+        "groups": [
+          {
+            "title": "High-yield translocations & genetics (Table 95-9, pp. 1487, 1489, 1494–1495)",
+            "items": [
+              "Burkitt lymphoma — t(8;14)(q24;32) or t(8;22), C-MYC and IGH (Table 95-9, p. 1494)",
+              "Follicular lymphoma — t(14;18)(q32;q21), BCL-2 and IgH; Mantle cell lymphoma — t(11;14)(q13;q32), BCL-1 and IgH (Table 95-9)",
+              "MALT lymphoma — t(11;18)(q21;q21), AP12/MALT and BCL-10; Anaplastic large-cell — t(2;5), ALK; DLBCL \"double hit\" (~10%) — concurrent BCL2 t(14;18) and cMYC t(8;14) (pp. 1494–1495)",
+              "AML — core-binding factor [inv(16), t(8;21), t(16;16)] and APL [t(15;17), PML-RARα] carry better prognosis; FLT-3 mutation in normal-karyotype AML worsens overall survival (p. 1487)",
+              "CML — Philadelphia chromosome t(9;22) / BCR-ABL1 (p. 1489; book misprints \"ALB1\"); Blast phase is ≥20% blasts or extramedullary blasts/large marrow foci (Table 95-5)"
+            ]
+          },
+          {
+            "title": "Lymphoma biopsy & age-adapted therapy pearls (pp. 1494, 1497–1500)",
+            "items": [
+              "Excisional or incisional core biopsy is preferred; FNA may help initially discriminate reactive vs carcinoma vs lymphoma but is NOT adequate for identifying lymphoma subtype (p. 1494)",
+              "DLBCL — anthracycline-based R-CHOP 21 (6–8 cycles) is potentially curable (doxorubicin cardiomyopathy risk increases significantly >400 mg/m² lifetime); attenuated R-mini-CHOP (~50% RDI) used in selected adults ≥80 y (pp. 1497–1498, Table 95-12)",
+              "Hodgkin lymphoma — omit bleomycin after 2 cycles (switch ABVD to AVD) in older patients to protect against pulmonary toxicity (p. 1500)"
+            ]
+          },
+          {
+            "title": "AML, APL & CML management rules (pp. 1487–1490)",
+            "items": [
+              "AML (≥20% myeloid blasts) — antileukemic therapy improves survival over BSC for many older adults; venetoclax + azacitidine/decitabine/low-dose cytarabine is standard for unfit patients (median OS 15 vs 10 mo) (pp. 1487–1489)",
+              "APL emergency — presents with DIC and bleeding; start ATRA immediately on suspicion (ATRA + ATO for WBC ≤10,000/µL; add anthracycline for WBC >10,000/µL; ~90% remission/DFS) (p. 1489)",
+              "CML — oral TKIs durably control chronic phase; choose first-line TKI by cardiac/QT/thrombotic comorbidity (second-generation TKIs give faster/deeper responses with no demonstrated OS difference vs imatinib); daily adherence and PCR monitoring are critical (p. 1490)"
+            ]
+          }
+        ],
+        "note": "Lugano staging integrates PET/CT for FDG-avid lymphomas and drops A/B qualifiers except in HL (p. 1495, Table 95-10). In follicular lymphoma, asymptomatic low-burden disease may be expectantly monitored without hurting OS; rapid nodal growth, new B symptoms, hypercalcemia, or rising LDH suggests transformation (pp. 1499–1500, Table 95-13).",
+        "source": "Hazzard 8e, Tables 95-5, 95-9, 95-10, 95-12, 95-13, printed pages 1487–1500",
+        "tested": {
+          "sitting": "2023-Jun-Basic",
+          "number": 124,
+          "questionId": "mcq-356253b1a4c51ce96b4853a6"
+        }
+      }
+    ],
+    "100s": [
+      {
+        "title": "1990 ACR GCA criteria (Table 100-5), biopsy & steroid/tocilizumab rules",
+        "mnemonic": "50+, New headache, Tender/weak TA, ESR ≥50, Biopsy — 3 of 5",
+        "page": "1604–1606",
+        "groups": [
+          {
+            "title": "1990 ACR classification criteria — ≥3 of 5 (Table 100-5, p. 1605)",
+            "items": [
+              "Age at onset ≥50 years (development of symptoms or findings beginning at age ≥50)",
+              "New headache (new onset of or new type of localized pain in the head)",
+              "Temporal artery abnormality (tenderness to palpation or decreased pulsation, unrelated to arteriosclerosis of cervical arteries)",
+              "Elevated ESR (≥50 mm/h by the Westergren method)",
+              "Abnormal artery biopsy (vasculitis with predominance of mononuclear cell infiltration or granulomatous inflammation, usually with multinucleated giant cells — giant cells are found in only 50% of specimens)"
+            ]
+          },
+          {
+            "title": "Temporal artery biopsy & treatment rules (pp. 1604–1606)",
+            "items": [
+              "Biopsy: gold standard; minimum 1 cm (preferably >2 cm), sectioned every 3–5 mm; never delay steroids, ideally obtain within 1 week; initial biopsy negative in up to one-third (reevaluate specimen first; contralateral biopsy infrequently confirms)",
+              "Steroids: standard oral prednisone 1 mg/kg/day (eg, 40–60 mg single morning dose); active visual symptoms suggest 15 mg/kg/day (eg, 1,000 mg IV); maintain 4–8 weeks, then taper over an average of 2 years (relapses in up to two-thirds)",
+              "Adjuncts & monitoring: early tocilizumab (GiACTA) for new-onset GCA at high risk of glucocorticoid toxicity, relapse, or prolonged therapy and in relapsing disease; bone protection for all; consider Pneumocystis jirovecii prophylaxis at prednisone ≥20 mg/day; yearly chest radiograph for aortic aneurysm within 10 years"
+            ]
+          }
+        ],
+        "note": "Traps: neither CRP elevation, leukopenia, nor a polynuclear biopsy infiltrate is a 1990 ACR criterion (Table 100-5, p. 1605). Highest positive LRs (Table 100-4, p. 1604): single symptom jaw claudication (LR+ 6.9); combinations jaw claudication + decreased vision (LR+ 44) or + diplopia (LR+ 30). Also tested in June 2025 Basic Q141 (early tocilizumab) and June 2026 Basic Q116 (immediate steroids and negative biopsy).",
+        "source": "Hazzard 8e, Tables 100-4 and 100-5, printed pages 1604–1606",
+        "tested": {
+          "sitting": "2022-Jun",
+          "number": 72,
+          "questionId": "mcq-186034b9ada01a15d0310a5d"
+        }
+      },
+      {
+        "title": "Polymyalgia rheumatica (PMR): epidemiology, labs, Table 100-3 & taper",
+        "mnemonic": "≥50 (90% >60), 2:1 women, Shoulders 75–90% > Hips 50–70%; 12.5–25 mg → 2w better, 4w near-complete",
+        "page": "1600–1602",
+        "groups": [
+          {
+            "title": "Epidemiology, joints & laboratory profile (pp. 1600–1601)",
+            "items": [
+              "Age ≥50 (90% >60), female-to-male 2:1; GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients (presenting symptom in 25%)",
+              "Symmetric neck and proximal limb-girdle aching (≥1 month): shoulder pain (75%–90%) is more common than hip pain (50%–70%); mild symmetric nonerosive polyarthritis in one-third; constitutional symptoms in one-third (high fever uncommon)",
+              "Labs: ESR (>40, often up to 100 mm/h) or CRP elevated in ≥80%–90%; normochromic normocytic anemia in two-thirds; abnormal LFTs in up to one-third; RF and ANA negative; CK normal (inflammatory EMG changes only on rare occasions)"
+            ]
+          },
+          {
+            "title": "2012 EULAR/ACR provisional criteria (Table 100-3, p. 1602) & therapy (pp. 1601–1602)",
+            "items": [
+              "Required: age ≥50, bilateral shoulder aching, abnormal CRP and/or ESR; score ≥4 without ultrasound (0–6) or ≥5 with ultrasound (0–8): morning stiffness >45 min (2), absence of RF/anti-CCP (2), hip pain/limited ROM (1), absence of other joint involvement (1), plus 1 point each for ≥1 shoulder + ≥1 hip US or bilateral shoulder US",
+              "Prednisone: minimum effective dose in 12.5–25 mg/day; clinical improvement by 2 weeks, nearly complete response at 4 weeks (poor initial response prompts evaluation for an alternate diagnosis); taper to 10 mg/day within 4–8 weeks, then 1 mg every 4 weeks; minimum 12–18 months (three-quarters off by 2 years)",
+              "Methotrexate is the only immunosuppressive agent proved efficacious for PMR in RCTs; follow symptoms rather than ESR alone"
+            ]
+          }
+        ],
+        "note": "Traps: motion is pain-limited while true weakness is usually absent, PMR is not associated with malignancy (p. 1601), and microcytic anemia, erosive arthritis, or positive RF/anti-CCP points away from uncomplicated PMR. Also tested in 2020 Q9 (2:1 female ratio, 90% >60, nonerosive) and December 2021 Q35 (negative ANA vs RF/microcytosis/EMG).",
+        "source": "Hazzard 8e, Table 100-3, printed pages 1600–1602",
+        "tested": {
+          "sitting": "2023-Jun-Basic",
+          "number": 106,
+          "questionId": "mcq-1fcd40e8291a57c865060963"
+        }
+      },
+      {
+        "title": "Idiopathic inflammatory myopathies: DM, IMNM, ASyS & sporadic IBM",
+        "mnemonic": "DM: perifascicular + cancer 15%; IMNM: necrotic + scant infiltrate; IBM: finger flexors + quads + rimmed vacuoles",
+        "page": "1592–1596",
+        "groups": [
+          {
+            "title": "DM, IMNM & ASyS distinguishing signatures (Table 100-2, pp. 1592–1595)",
+            "items": [
+              "Classic DM: subacute symmetric proximal weakness, Gottron papules / heliotrope / shawl-V-holster signs, ILD (20%–80%), malignancy in ~15% (especially >40 yr: ovarian, lung, pancreatic, stomach, colorectal); biopsy shows capillary injury/MAC deposition, perifascicular atrophy, perimysial/perivascular CD4+ T-cell/B-cell/macrophage infiltrate, and perifascicular MHC-I",
+              "IMNM: necrotic fibers with minimal inflammatory infiltrate (CD8+/macrophages), multifocal MHC-I, absent MHC-II; anti-HMGCR (6%–10% of IIMs, 90% of >50 yr statin-exposed, DRB1*11:01, screen for cancer) vs anti-SRP (rapidly progressive, high CK, dysphagia/ILD/myocarditis — screen for myocarditis)",
+              "ASyS (anti-Jo-1 most common; anti-PL7/PL12 more prevalent/severe ILD): variable myositis, ILD, polyarthritis, mechanic's hands, Raynaud phenomenon, and fever",
+              "EMG in inflammatory myopathy (pp. 1590–1591): short-duration, small-amplitude, polyphasic MUAPs + increased insertional activity, fibrillations, and positive sharp waves; do not biopsy a muscle that recently underwent EMG"
+            ]
+          },
+          {
+            "title": "Sporadic inclusion body myositis (s-IBM) — most common IIM >50 yr (pp. 1595–1596)",
+            "items": [
+              "Median diagnosis age 65, men 2–3× women; insidious asymmetric finger/wrist flexor (FDP, FPL), knee extensor (quadriceps → stairs/falls), and ankle dorsiflexor (tibialis anterior → foot drop) weakness; distal involvement in 50%; cricopharyngeal dysphagia may precede limb weakness by years",
+              "Labs/EMG: CK normal in ~20% and ≤12× normal in most; anti-cN1A (early studies: 72% sensitivity, 92% specificity); EMG atypical/neuropathic in 30%",
+              "Criteria (90% sensitivity, 96% specificity): (1) finger flexion or quadriceps weakness + (2) endomysial inflammation + (3) invasion of nonnecrotic fibers or rimmed vacuoles; refractory to standard immunosuppression (steroids accelerate type II atrophy) — prescribe strength training, bracing/splinting, and dysphagia care"
+            ]
+          }
+        ],
+        "note": "Older adults with PM-DM had lower complete remission (13.6% vs 41%) and higher mortality (48% vs 7%) than younger adults in Marie's cohort, driven by malignancy (54% of deaths) and bacterial pneumonia from esophageal dysfunction/aspiration (36%) (p. 1595). Book misprint [sic] on p. 1594: the 88%–97% figures cited for ASyS represent 5-year survival, not mortality.",
+        "source": "Hazzard 8e, Table 100-2, printed pages 1590–1596",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 29,
+          "questionId": "mcq-b278a02fd7eb7f2e75f74912"
+        }
+      },
+      {
+        "title": "Drug-induced & endocrine myopathies: statins, steroids, colchicine & thyroid",
+        "mnemonic": "Statins 5–10% / 1% / 0.1% (6m onset, >10× CK stop); Steroids normal CK + >6% creatinuria; Colchicine renal trap",
+        "page": "1596–1599",
+        "groups": [
+          {
+            "title": "Statins & other lipid-lowering agents (p. 1598)",
+            "items": [
+              "Approximate proportions of treated patients: myalgia with normal CK 5%–10%, myositis with elevated CK ~1%, rhabdomyolysis ~0.1%; up to 25% may develop exercise-induced muscle pain, cramping, or fatigue",
+              "Timing & stop rule: median onset 6 months (up to 4 years); self-limited, resolving a median of 2–3 months after cessation; stop statin if CK >10× upper limit of normal",
+              "Risk factors: older age, female sex, renal/hepatic/thyroid disease, higher dose, lipophilicity, SLCO1B1 C-allele (OR 4.4 heterozygous / 17.4 homozygous), CYP3A4 interactions (amiodarone, fibrates, cyclosporine, HIV protease inhibitors, erythromycin, clarithromycin, rifampin, grapefruit juice); fibrates carry a higher relative myopathy risk than statins",
+              "Persistent symptoms or elevated CK after stopping statin: consider another myopathy or anti-HMGCR (anti-200/100) immune-mediated necrotizing myopathy (statin-exposed cases respond to immunosuppression)"
+            ]
+          },
+          {
+            "title": "Corticosteroids, colchicine, ICIs, HCQ & thyroid (pp. 1596–1599)",
+            "items": [
+              "Corticosteroids (higher dose/duration/frequency, fluorinated): proximal hip-girdle (± respiratory) weakness, normal CK, noninflammatory myopathic EMG, type II (IIb) fiber atrophy, 24-h urine creatinuria >6% (normal <6%); treat with steroid taper + reconditioning exercise",
+              "Colchicine: proximal weakness, elevated CK, nonspecific vacuolar myopathy; renal insufficiency is a major risk factor even at low daily prophylactic gout doses — always adjust dose for renal function",
+              "Immune checkpoint inhibitors: myositis is the most frequent neuromuscular adverse event and is complicated by concomitant myocarditis in 32%; long-term HCQ (6 mo–21 yr) causes lysosomal rimmed-vacuole myopathy (± dysphagia, axial weakness, heart failure/QT prolongation)",
+              "Thyroid: hypothyroidism causes pseudomyotonia and normal-to-markedly elevated CK (rarely rhabdomyolysis); hyperthyroidism causes marked proximal weakness often exceeding muscle atrophy with paradoxically normal or minimally elevated CK"
+            ]
+          }
+        ],
+        "note": "Acute alcoholic myopathy can mimic severe polymyositis with marked CK elevation and rhabdomyolysis, but CK may drop rapidly over days to a week with conservative care — avoid inappropriate early corticosteroids (pp. 1597–1598).",
+        "source": "Hazzard 8e, printed pages 1596–1599",
+        "tested": {
+          "sitting": "2020",
+          "number": 36,
+          "questionId": "mcq-775eea0fe2be25460871ab1d"
+        }
+      }
+    ],
+    "72s": [
+      {
+        "title": "SPIKES protocol for breaking bad news (Table 72-3)",
+        "mnemonic": "SPIKES — Setting, Perception, Invitation, Knowledge, Emotions, Strategy & Summary",
+        "page": "1101–1102",
+        "groups": [
+          {
+            "title": "Six steps (Table 72-3, p. 1102)",
+            "items": [
+              "1. S — Setting up the interview: private, quiet room with seating for all; encourage family/involved others; minimize distractions (pagers/phones off); rapport via eye contact and touch",
+              "2. P — Assessing the patient’s Perception: ask what patient and family understand; correct misperceptions",
+              "3. I — Obtaining the patient’s Invitation: ask how much and what kind of information they want or do not want",
+              "4. K — Giving Knowledge and information: start with a warning statement before sharing bad news; share succinctly in lay language; allow time to absorb",
+              "5. E — Addressing the patient’s Emotions with empathic responses: acknowledge and validate the patient and family’s emotional response",
+              "6. S — Strategy and Summary: summarize the conversation, answer questions, and develop a clear plan for what comes next"
+            ]
+          },
+          {
+            "title": "Dementia disclosure evidence & limits (pp. 1101–1102)",
+            "items": [
+              "Systematic review (23 articles, >9000 participants): 91% of cognitively intact and 85% of cognitively impaired people wanted to know if they had dementia (p. 1101)",
+              "A second study found no increases in rates of depression or anxiety after learning of a dementia diagnosis (p. 1101)",
+              "Patients have the right to decline information; giving diagnostic information without permission is not ethically justifiable (p. 1101)",
+              "Mild dementia with capacity: appropriate to offer the diagnosis; advanced dementia: avoid repeatedly re-disclosing if it causes repeated distress without full understanding (pp. 1101–1102)"
+            ]
+          }
+        ],
+        "note": "When family requests nondisclosure (eg, familismo or fear of harm), explore the family’s reasons first, then use SPIKES to ask the patient directly what information they want (p. 1101).",
+        "source": "Hazzard 8e, Table 72-3 and text, printed pages 1101–1102",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 67,
+          "questionId": "mcq-48a5d49ae2033ae5ac32e7a1"
+        }
+      },
+      {
+        "title": "CASES ethics framework & surrogate hierarchy (Table 72-1)",
+        "mnemonic": "CASES — Clarify, Assemble, Synthesize, Explain, Support",
+        "page": "1098–1099, 1102–1103",
+        "groups": [
+          {
+            "title": "VA CASES five-step approach (Table 72-1, pp. 1098–1099)",
+            "items": [
+              "1. C — Clarify: determine whether the dilemma is ethical (a conflict in values between stakeholders) rather than purely legal",
+              "2. A — Assemble relevant information: medical facts, patient preferences/interests, other parties’ preferences/interests, and ethics knowledge (codes, literature, precedent cases, institutional policy/law, outside ethics experts); identify stakeholders to interview",
+              "3. S — Synthesize: review ethically justifiable options and weigh potential outcomes and impacts on stakeholders",
+              "4. E — Explain the synthesis: communicate ethically justifiable options to key stakeholders",
+              "5. S — Support the consultation process: follow up with stakeholders (steps 4–5 are less critical for bedside clinicians than for ethics consultants)"
+            ]
+          },
+          {
+            "title": "Capacity, surrogates & goals of care (pp. 1097–1099, 1102–1103)",
+            "items": [
+              "Capacitated refusal: patients with decision-specific capacity may decline recommended care (eg, rehab) even if the team or family disagrees; explore home supports to improve safety (pp. 1097, 1099)",
+              "Substituted judgment (takes precedence when wishes are known): surrogate acts as if ‘standing in the patient’s shoes’ using prior conversations, values, or directives/POLST (pp. 1102–1103)",
+              "Best interest (when explicit wishes are unknown): surrogate, guided by the primary team, objectively weighs risks, potential benefits, and treatment burdens (p. 1102)",
+              "Withholding vs withdrawing: ethically equivalent in US clinical ethics, though withdrawing life-prolonging measures may be psychologically harder for decision-makers (p. 1103)"
+            ]
+          }
+        ],
+        "note": "Avoid using the term ‘futile’ in routine conversations with patients or families (quantitative and qualitative futility are hard to predict and risk projecting clinicians’ own quality-of-life standards); instead clarify what ‘do everything’ means and what Matters to the patient (4Ms framework) (p. 1103).",
+        "source": "Hazzard 8e, Table 72-1 and text, printed pages 1097–1099, 1102–1103"
+      },
+      {
+        "title": "Intractable end-of-life suffering: sedation, VSED, PAD & euthanasia (Table 72-4)",
+        "mnemonic": "Palliative sedation vs euthanasia — Intention, Monitoring, Methods",
+        "page": "1104–1106",
+        "groups": [
+          {
+            "title": "Definitions & legal status (Table 72-4, pp. 1104–1106)",
+            "items": [
+              "Palliative sedation (legal in US): last-resort intentional lowering of consciousness for intractable, intolerable symptoms (eg, agitated delirium, dyspnea, pain, nausea/vomiting, uncontrolled bleeding, myoclonus) in terminally ill comfort-focused patients; proportional sedation lowers consciousness only as much as needed",
+              "VSED (legal in US): competent, capacitated person voluntarily stops eating and drinking for intractable suffering near the end of life; SED by AD in dementia (‘precedent autonomy’) is debated vs AMDA advocacy for comfort feeding (pp. 1104–1105)",
+              "Physician aid in dying / PAD (legal in some US states & DC; Canada, Belgium, Netherlands, Luxembourg): physician provides means/information and terminally ill, capacitated adult resident self-administers lethal medication (OR/WA-type laws: 2 verbal + 1 written request; 2 attending physicians verify; ~1/3 who obtain drugs do not use them) (pp. 1104, 1106)",
+              "Euthanasia (NOT legal in US; legal in Belgium, Netherlands, Luxembourg under specific procedures): another person (eg, clinician) intentionally administers a lethal agent to end life (pp. 1104, 1106)"
+            ]
+          },
+          {
+            "title": "AAHPM 2014 palliative sedation criteria & AMA safeguards (pp. 1105–1106)",
+            "items": [
+              "(1) Careful interdisciplinary evaluation and treatment first; (2) non-sedating palliative treatments failed or are very likely to fail; (3) not expected to shorten time to death; (4) used only for actual or expected duration of symptoms (respite sedation may be an alternative)",
+              "Existential, psychological, or spiritual distress without physical symptoms remains controversial and requires interdisciplinary mental health and spiritual care input (p. 1105)",
+              "AMA medical-record distinction: repeated/titrated doses and continuous infusions suggest palliative sedation, whereas one large or rapidly accelerating dose out of proportion to suffering may reflect intent to hasten death (p. 1106)"
+            ]
+          }
+        ],
+        "note": "Even where PAD is illegal or clinicians cannot participate, a patient raising PAD is an opportunity to discuss sources of unbearable suffering and fears about dying (pp. 1098, 1106). In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia/PAS cases (p. 1106).",
+        "source": "Hazzard 8e, Table 72-4 and text, printed pages 1098, 1104–1106"
+      },
+      {
+        "title": "Driving, firearms (5 Ls), sexual consent & scarce-resource triage (Tables 72-5, 72-6, 72-8)",
+        "mnemonic": "Firearms 5 Ls — Loaded, Locked, Little children, Low, Learned",
+        "page": "1106–1110",
+        "groups": [
+          {
+            "title": "Driving & firearm safety in dementia (pp. 1106–1108, Tables 72-5 & 72-6)",
+            "items": [
+              "Driving: weigh patient safety, public safety, and confidentiality; 6 US states have mandatory physician reporting (CA, DE, NV, NJ, OR, PA); without mandatory reporting, obtain release of information to avoid breach of confidentiality (pp. 1106–1107)",
+              "Firearms in dementia: 60% of people with dementia have firearms at home and only 17% of families store them unloaded and locked; 17 US states have ‘red flag’ (ERPO) laws (p. 1107)",
+              "5 Ls (Table 72-6, p. 1108): Loaded? Locked (separate from ammo)? Little children present? Feeling Low (suicide risk)? Learned (knows how to use/dementia present)? Include the person with dementia when mild; involve family only as severity increases"
+            ]
+          },
+          {
+            "title": "Sexual consent in long-term care (pp. 1108–1109, Table 72-8)",
+            "items": [
+              "Person with dementia (PWD): familiar with partner and relationship; can name acceptable sexual activity (standard varies by act); can say ‘no’ or physically stop unwanted activity; can articulate reaction if it ends; consistent with prior beliefs",
+              "Facility steps: enlist proposed partner (assess cognition, awareness of wishes, coercion/undue influence), address family/surrogate and staff concerns, and plan for physical/cardiovascular safety and privacy (Table 72-8, p. 1109)"
+            ]
+          },
+          {
+            "title": "Resource allocation & ageism under scarcity (pp. 1098, 1109–1110)",
+            "items": [
+              "Under scarcity (‘space, staff, stuff’), justice outweighs autonomy, though autonomy and unpressured advance care planning still matter",
+              "Interdisciplinary triage committees removed from clinical care—NOT front-line clinicians—should apply state crisis standards fairly with retrospective review",
+              "Reject age cutoffs, long-term predicted life expectancy (penalizes shorter life expectancy from social determinants of health), ‘life-years saved’ (class-based), and ‘fair innings’; rare ties after physiological scores (eg, MSOFA) may use non-age tools such as the Clinical Frailty Scale (p. 1110)"
+            ]
+          }
+        ],
+        "note": "In Israel, physician reporting of medically unsafe drivers follows §12ב of the Traffic Ordinance and MoH Circular 6/2023 rather than US state DMV rules (see Israeli context on the Study page).",
+        "source": "Hazzard 8e, Tables 72-5, 72-6, 72-8 and text, printed pages 1098, 1106–1110"
+      }
+    ],
+    "96s": [
+      {
+        "title": "PT / aPTT patterns and acquired hemophilia A (Table 96-2)",
+        "mnemonic": "PT alone = VII / early / VKA; aPTT alone = VIII, IX, XI, XII, vWD, heparin, LA",
+        "page": "1512–1513",
+        "groups": [
+          {
+            "title": "Prolonged PT, normal aPTT (extrinsic pathway)",
+            "items": [
+              "Intended or surreptitious VKA use; dietary vitamin K deficiency (common in hospitalized older adults with poor intake)",
+              "Factor VII deficiency (inherited or acquired) — PT is the most sensitive test",
+              "Early liver disease; early DIC",
+              "High-dose/systemic heparin exposure (printed in Table 96-2 and p1512 text [sic])"
+            ]
+          },
+          {
+            "title": "Normal PT, prolonged aPTT (intrinsic pathway)",
+            "items": [
+              "Heparin exposure — subcutaneous heparin for VTE prophylaxis is the most common cause in hospitalized patients",
+              "Factor VIII (hemophilia A), IX (hemophilia B), XI (hemophilia C), or XII deficiency; von Willebrand disease (up to 1% of general population, mucocutaneous bleeding)",
+              "Factor XI deficiency — variable bleeding history, often following surgical or dental procedures",
+              "Lupus anticoagulant — most common acquired inhibitor, causes thrombosis instead of bleeding"
+            ]
+          },
+          {
+            "title": "Both PT and aPTT prolonged (common or multiple pathways)",
+            "items": [
+              "Supratherapeutic VKA anticoagulation or concomitant heparin and VKA bridging (most common causes in older adults)",
+              "End-stage liver disease, DIC, systemic fibrinolytic therapy (eg, tPA), accidental rodenticide (brodifacoum) poisoning",
+              "Inherited disorder of common pathway; deficiency or inhibitor of factors II, V, X, or fibrinogen"
+            ]
+          },
+          {
+            "title": "Acquired hemophilia A (AHA) red flags (p1512)",
+            "items": [
+              "IgG autoantibodies against endogenous FVIII; incidence ~1.5 per million/year; predominantly older adults (median age 64–78); up to 50% have no identifiable cause",
+              "Suspect with acute subcutaneous, GI, or muscle bleeding without trauma or prior bleeding history; mortality >20% if delayed or misdiagnosed"
+            ]
+          }
+        ],
+        "note": "Table 96-2 prints high-dose heparin in the isolated prolonged-PT row [sic]; clinically UFH characteristically prolongs aPTT, and an isolated prolonged PT warrants evaluating vitamin K or factor VII deficiency (pp1512–1513).",
+        "source": "Hazzard 8e, Table 96-2, printed pages 1512–1513",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 46,
+          "questionId": "mcq-b80e76fc9d76538fb9789ac7"
+        }
+      },
+      {
+        "title": "Drug-induced thrombocytopenia timing, ITP & HIT (Figure 96-3, Table 96-3)",
+        "mnemonic": "<24 h = preexisting; 3–10 d = anamnestic; >2 wk = marrow or primary allo",
+        "page": "1513–1515",
+        "groups": [
+          {
+            "title": "Drug-induced thrombocytopenia onset (Figure 96-3, p1514)",
+            "items": [
+              "Most common cause of thrombocytopenia in older adults; usually evident within the first week of the causative drug",
+              "<24 hours — immune-mediated: preexisting alloantibodies or autoantibodies",
+              "3–10 days — immune-mediated: anamnestic response",
+              ">2 weeks — non–immune-mediated myelosuppression OR immune-mediated primary alloimmunization",
+              "Notable Table 96-4 definite/probable culprits: TMP/SMX, vancomycin, piperacillin, meropenem, gentamicin, quinine, furosemide, phenytoin, clopidogrel, GP IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban)"
+            ]
+          },
+          {
+            "title": "Primary ITP thresholds and initial steroids (p1514)",
+            "items": [
+              "Isolated thrombocytopenia <100 × 10⁹/L; incidence 2–5 per 100,000 (increases with age); petechiae, purpura, and epistaxis usually appear <30 × 10⁹/L",
+              "Newly diagnosed (<3 months) with platelets <30 × 10⁹/L and asymptomatic or minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day OR dexamethasone 40 mg/day × 4 days",
+              "Bone marrow exam is not routinely required unless other unexplained cytopenias are present"
+            ]
+          },
+          {
+            "title": "HIT and nonimmune pitfalls (Table 96-3, pp1513–1515)",
+            "items": [
+              "HIT: antibodies against platelet factor 4 activate platelets and coagulation, raising risk of both arterial and venous thrombosis; evaluate with 4T Score or HIT Expert Probability Score plus serologic/functional assays",
+              "Spurious (pseudothrombocytopenia, ~0.1% of adult samples): EDTA-induced platelet clumping — check peripheral smear and repeat count in citrate",
+              "Antiphospholipid syndrome (Table 96-3): increased platelet destruction alongside arterial/venous thrombosis; repeat initial positive aPL after ≥12 weeks (routine screening not recommended, p1516)"
+            ]
+          }
+        ],
+        "note": "Table 96-3 also flags nutrient deficiencies (B12 in up to 24%, folate in up to 10% of older adults) and myelodysplastic syndromes (median age >65) under decreased production (p1513).",
+        "source": "Hazzard 8e, Figure 96-3 and Tables 96-3 & 96-4, printed pages 1513–1516",
+        "tested": {
+          "sitting": "2026-Jun",
+          "number": 12,
+          "questionId": "mcq-3906ed2ba944bc31f884ba0c"
+        }
+      },
+      {
+        "title": "Wells DVT vs Wells PE cutoffs and diagnostic workup (Tables 96-5 & 96-6)",
+        "mnemonic": "DVT ≥2 likely (exact 2 = likely); PE >4 likely (exact 4 = unlikely)",
+        "page": "1517–1519",
+        "groups": [
+          {
+            "title": "Wells DVT model (Table 96-5, p1517)",
+            "items": [
+              "+1 each (9 items): active cancer (ongoing, within 6 mo, or palliative); lower-extremity paralysis/paresis/plaster immobilization; bedridden >3 d or major surgery within 4 wk; deep venous tenderness; entire leg swollen; calf swelling >3 cm vs asymptomatic leg (10 cm below tibial tuberosity); greater pitting edema; nonvaricose collateral superficial veins; history of DVT",
+              "−2: alternative diagnosis as likely as or more likely than DVT",
+              "Two-level cutoff: <2 = DVT unlikely; ≥2 = DVT likely",
+              "Workup (Figure 96-4, p1518): DVT unlikely → D-dimer (negative excludes; positive → CUS). DVT likely → CUS first (if negative, check D-dimer; if D-dimer positive, repeat CUS in 1 week especially if not whole-leg CUS)"
+            ]
+          },
+          {
+            "title": "Wells PE model (Table 96-6, p1519)",
+            "items": [
+              "+3.0 each: signs or symptoms of DVT; alternative diagnosis less likely than PE",
+              "+1.5 each: heart rate >100 beats/min; immobilization or surgery in previous 4 wk; history of DVT or PE",
+              "+1.0 each: hemoptysis; active cancer",
+              "Two-level cutoff: ≤4 = PE unlikely; >4 = PE likely"
+            ]
+          },
+          {
+            "title": "Age-adjusted D-dimer & PE imaging (p1519)",
+            "items": [
+              "Validated for PE in outpatients ≥50 years: age (years) × 10 µg/L (for assays with 500 µg/L cutoff; may not generalize to every assay)",
+              "CTPA is primary imaging unless contraindicated (severe renal insufficiency or contrast allergy → consider V/Q scan, best interpreted with a normal chest radiograph)",
+              "PESI and simplified PESI estimate 30-day PE mortality to guide outpatient vs inpatient care (distinct from Wells probability)"
+            ]
+          }
+        ],
+        "note": "D-dimer specificity declines with age, infection, inflammation, malignancy, and surgery (p1517). In V/Q scanning, high clinical + high scan probability gives 96% PE likelihood; low + low gives 4%; a normal perfusion scan essentially excludes PE (p1519).",
+        "source": "Hazzard 8e, Tables 96-5 & 96-6 and Figure 96-4, printed pages 1517–1519",
+        "tested": {
+          "sitting": "2021-Dec",
+          "number": 62,
+          "questionId": "mcq-d45a5cf2195ae867feb692a3"
+        }
+      },
+      {
+        "title": "VTE anticoagulants, reversal, HAS-BLED & Padua score (Tables 96-7 to 96-10)",
+        "mnemonic": "Lead-in 5 d: Dabigatran, Edoxaban, Warfarin; No lead-in: Apixaban (7 d), Rivaroxaban (21 d); Padua 3-3-3-3, 2, ones (≥4 high)",
+        "page": "1520–1522",
+        "groups": [
+          {
+            "title": "Acute VTE DOAC dosing & renal limits (Table 96-7, p1520)",
+            "items": [
+              "Apixaban (Xa, no lead-in): 10 mg BID × 7 d, then 5 mg BID — no renal dose adjustment in Table 96-7",
+              "Rivaroxaban (Xa, no lead-in): 15 mg BID × 21 d, then 20 mg daily — CrCl <30 mL/min: avoid",
+              "Dabigatran (direct thrombin, AFTER 5 d parenteral): 150 mg BID — CrCl <30 mL/min: avoid",
+              "Edoxaban (Xa, AFTER 5 d parenteral): 60 mg daily — CrCl 15–50 mL/min: 30 mg; CrCl <15 mL/min: avoid",
+              "Warfarin: overlap parenteral UFH/LMWH ≥5 d and until INR >2.0 for ≥24 h (target INR 2.0–3.0); IV UFH bolus 80 U/kg then 18 U/kg/h (anti-Xa 0.35–0.7 U/mL)"
+            ]
+          },
+          {
+            "title": "Anticoagulant reversal & thrombolysis limits (pp1520–1522)",
+            "items": [
+              "UFH (and partially LMWH) → protamine; warfarin → vitamin K (~24 h) or 4-factor PCC for immediate reversal; dabigatran → idarucizumab; rivaroxaban/apixaban → andexanet alfa in book (U.S. sales ended Dec 2025)",
+              "Systemic thrombolysis reserved for acute PE with hemodynamic compromise (SBP <90 mm Hg or drop ≥40 mm Hg); age >75 is a relative contraindication"
+            ]
+          },
+          {
+            "title": "Padua Prediction Score for hospitalized medical patients (Table 96-10, p1522)",
+            "items": [
+              "+3 each (4 items): malignancy (ongoing or within 6 mo); previous DVT/PE; immobilization (≥3 d); known thrombophilic disorder",
+              "+2: recent surgery and/or trauma",
+              "+1 each (6 items): age ≥70 y; respiratory and/or cardiac failure; acute ischemic stroke or myocardial infarction; acute infection and/or rheumatologic disease; obesity (BMI >30); active hormonal treatment",
+              "High VTE risk: total score ≥4 points (32-fold increased VTE incidence vs <4); bleeding cautions precluding pharmacologic prophylaxis include active peptic ulcer disease, platelets <50 k/µL, and age >85 (use mechanical prophylaxis alone)"
+            ]
+          },
+          {
+            "title": "HAS-BLED bleeding risk & modifiable factors (Tables 96-8 & 96-9, pp1521–1522)",
+            "items": [
+              "H (>160 mm Hg systolic, 1), A (abnormal liver or kidney function, 1 or 2), S (stroke, 1), B (bleeding, 1), L (labile INR <60% TTR, 1), E (age >65, 1), D (antiplatelets/NSAIDs or >8 drinks/wk, 1 or 2)",
+              "Use HAS-BLED to target modifiable risks (Table 96-9: replace NSAID, stop unindicated antiplatelet, control BP, address falls, consider PPI/H2 blocker if prior GI bleed, anticoagulation clinic/DOAC switch), not to withhold anticoagulation"
+            ]
+          }
+        ],
+        "note": "Duration (p1521): 3 months for VTE provoked by a transient risk factor (surgery/trauma); unprovoked VTE recurs in nearly 20% at 2 years and 30% at 8 years (revisit extended therapy annually). Table 96-8 footnote d prints hemoglobin drop '> 2 g/L' [sic] (clinically 2 g/dL).",
+        "source": "Hazzard 8e, Tables 96-7 to 96-10, printed pages 1520–1522",
+        "tested": {
+          "sitting": "2021-Dec",
+          "number": 25,
+          "questionId": "mcq-15cb6cf6f024d61f71bb1c94"
+        }
+      }
+    ],
+    "67s": [
+      {
+        "title": "Advanced dementia: BPSD, pain, feeding tubes, and infections",
+        "mnemonic": "",
+        "page": "1047–1048",
+        "groups": [
+          {
+            "title": "Behavioral symptoms & stepwise pain protocol (pp. 1047–1048)",
+            "items": [
+              "5-step BPSD approach: (1) identify specific behavior and severity, (2) identify triggers, (3) remove physiologic/environmental triggers whenever possible, (4) try nonpharmacologic measures, (5) targeted pharmacotherapy only as a final resort when patient or caregiver safety is at risk",
+              "ABIM Choosing Wisely / AGS recommends against antipsychotics as first-line treatment for BPSD",
+              "Nursing-home cluster RCT of an empiric stepwise pain protocol reduced behavioral symptoms — most residents received acetaminophen at step 1; opioids may be tried for nonresponders; PAINAD Scale may be useful"
+            ]
+          },
+          {
+            "title": "Weight loss, dysphagia & feeding tubes (p. 1048)",
+            "items": [
+              "Evaluate potentially reversible causes (depression, oral ulcers, ill-fitting dentures, wandering, medication side effects); nutritional supplements and appetite stimulants have not been shown to improve clinically important outcomes",
+              "ABIM Choosing Wisely recommends against percutaneous feeding tubes and in favor of offering oral assisted feeding",
+              "Feeding tubes in advanced dementia do NOT increase survival or quality of life, prevent aspiration pneumonia, or improve pressure ulcer healing or nutritional parameters (weight, albumin) — and have been associated with pressure ulcer development and pharmacologic/physical restraints",
+              "The majority of feeding tubes in advanced dementia are inserted during an acute hospitalization"
+            ]
+          },
+          {
+            "title": "Infections near end of life (p. 1048)",
+            "items": [
+              "Suspected UTIs in nursing-home residents with advanced dementia rarely meet antibiotic criteria yet most are treated; prospective cohort data suggest treatment does not prolong survival",
+              "Antibiotic therapy for aspiration pneumonia has been associated with improved survival (similar across administration routes) but NOT improved comfort; IV therapy and hospitalization carried the greatest discomfort",
+              "Opioids, fans, and acetaminophen can increase comfort; align antibiotic decisions with minimal clinical criteria and primary goals (life prolongation, comfort, safety)"
+            ]
+          }
+        ],
+        "note": "Factors associated with limited prognosis in advanced dementia include irreversible weight loss, low BMI, functional dependence, and advanced age (p. 1048). Also tested on exams: June 2023 Q23 (PAINAD) and June 2025 Q63 (aspiration pneumonia antibiotics).",
+        "source": "Hazzard 8e, printed pages 1047–1048",
+        "tested": {
+          "sitting": "2025-Jun",
+          "number": 38,
+          "questionId": "mcq-caa086c8705cdeb3606c5536"
+        }
+      },
+      {
+        "title": "Palliative care evidence, Medicare hospice, and frailty staging (Table 67-2)",
+        "mnemonic": "",
+        "page": "1045–1049",
+        "groups": [
+          {
+            "title": "Landmark cancer & noncancer palliative care trials (p. 1047)",
+            "items": [
+              "Temel (newly diagnosed metastatic lung cancer): early concurrent palliative care associated with higher quality of life, less depression, and longer median survival (12 months vs 8.9 months in Hazzard)",
+              "Cluster RCT across advanced cancers with good performance status: improved quality of life, with statistical significance in many outcomes not achieved until month 4",
+              "ENABLE III (multiple cancer types): concurrent palliative care at diagnosis vs 3-month delay improved 1-year survival (63% early vs 48% delayed)",
+              "2020 noncancer meta-analysis (28 trials, 13,664 patients, mean age 74 — HF 10, dementia 4, COPD 3, multimorbidity 11): less ED use, less hospitalization, and lower symptom burden; dementia trials have been least promising"
+            ]
+          },
+          {
+            "title": "US Medicare hospice rules & length of stay (pp. 1045–1047, 1049)",
+            "items": [
+              "Hazzard eligibility: attending physician and hospice medical director certify terminal illness with expected prognosis <6 months if disease runs its usual course (CMS LCDs are guidelines for ≤6 months, not admission rules)",
+              "Highest-quality hospice outcomes tend to occur with enrollment >30 days; maximum Medicare expenditure reduction tends to occur with length of stay >50 days (p. 1047)",
+              "CMS does not accept frailty, debility, or adult failure to thrive as the principal hospice billing diagnosis — yet frail multimorbid patients remain eligible when certified <6 months based on severity and irreversibility (p. 1049)"
+            ]
+          },
+          {
+            "title": "Clinical management approach to frailty (Table 67-2, p. 1049)",
+            "items": [
+              "Latent / pre-frail (1–2 criteria): not clinically apparent without stressors → prevention (minimize precipitants/immobility, resistance + aerobic/balance exercise, prevent nutritional/vitamin D inadequacy, treat depression, reduce polypharmacy)",
+              "Early / frail (3 criteria): weakness, slowed walking speed, decreased activity → intervention (resistance/strength exercise, stretching/Tai chi/aerobic exercise; nutritional supplementation appears effective only when added to resistance exercise; offer prehabilitation before surgery)",
+              "End-stage / severe frailty (4–5 criteria + low cholesterol and albumin): irreversible pre-death phase with high 6–12 month mortality and poor treatment response → palliative approach (optimize abilities for individual goals; modify living environment and/or increase caregiver support; intensive rehab may cause harm)"
+            ]
+          }
+        ],
+        "note": "Palliative care is appropriate for any diagnosis at any stage and can be provided together with curative treatment (p. 1045). For multimorbidity, apply the 5-domain stepwise framework: (1) patient preferences, (2) interpreting evidence, (3) prognosis, (4) clinical feasibility, (5) optimizing therapies and care plans (pp. 1045, 1049).",
+        "source": "Hazzard 8e, Table 67-2, printed pages 1045–1049",
+        "tested": {
+          "sitting": "2026-Jun",
+          "number": 62,
+          "questionId": "mcq-4ec2512c26a7775166980a4b"
+        }
+      },
+      {
+        "title": "Prognostication (3 steps), ACP documents (Table 67-4), and inclusive care",
+        "mnemonic": "",
+        "page": "1050–1053",
+        "groups": [
+          {
+            "title": "Three-step prognostication & time horizon to benefit (pp. 1050–1052)",
+            "items": [
+              "Compare life expectancy with time horizon to benefit (eg, cancer screening, tight glycemic control) so frail older adults are not exposed to immediate harms without realistic chance of benefit (p. 1050)",
+              "Step 1 — Estimate: combine multimorbidity, labs, function, and cognition; clinicians tend to overestimate survival by a factor of 3 to 5; prognostic indices (www.ePrognosis.org) may improve accuracy over judgment alone (p. 1051)",
+              "Step 2 — Communicate: ask illness understanding and permission first; tailor delivery; acknowledge uncertainty with ranges (days–weeks, weeks–months, months–years) or best/worst/most common scenarios; use empathic naming of emotion and therapeutic silence — does NOT worsen anxiety, hopelessness, or depression (pp. 1051–1052)",
+              "Step 3 — Interpret: patients/surrogates are generally more optimistic and rely on strength, will to live, appearance, intuition, and faith; share factors behind your estimate and ask how it shaped their thinking (p. 1052)"
+            ]
+          },
+          {
+            "title": "US Advance Directives vs Physician Orders (Table 67-4, p. 1052)",
+            "items": [
+              "DPOA-HC / Health Care Proxy (future care): designates a surrogate decision maker if capacity is lost; does NOT specify medical wishes; especially important if estranged from family or naming a friend outside legal hierarchy",
+              "Living Will (future care): records written wishes for future care in hypothetical loss of capacity; cannot anticipate every scenario, making proxy designation important",
+              "POLST (current care): state-authorized standing medical order for current care in progressive chronic illness (CPR, artificial nutrition, life-sustaining measures) that accompanies the patient across home, hospital, and nursing home"
+            ]
+          },
+          {
+            "title": "Inclusive care, interpreters & LGBT documentation (pp. 1050–1051, Table 67-3)",
+            "items": [
+              "Use a trained medical interpreter (bedside or telephone), not family members who risk incomplete translation or withheld information (p. 1050)",
+              "Respect 'lavender families' / 'families of choice' as family as identified by the patient; ask preferred name, gender pronouns, support network, and formal medical decision maker (pp. 1050–1051, Table 67-3)",
+              "Because HCPOA and advance directives end immediately upon death, LGBT patients should also complete a Disposition of Bodily Human Remains (DBHR) document so a partner can claim the body; recognize 'going back in the closet' in LTC and 'silent mourning' during bereavement (p. 1050)"
+            ]
+          }
+        ],
+        "note": "Consider initiating goals-of-care discussions especially when answering 'no' to 'Would you be surprised if this patient dies in the next year?' (p. 1052). In adults >65 years undergoing in-hospital CPR, 17% survive to hospital discharge and 7% are discharged home; metastatic cancer, sepsis, or multiple organ failure predict worse outcomes (p. 1053).",
+        "source": "Hazzard 8e, Tables 67-3 and 67-4, printed pages 1050–1053"
+      },
+      {
+        "title": "Code-status communication (ICARE) and spiritual screening (FICA)",
+        "mnemonic": "ICARE (code status) · FICA (spirituality)",
+        "page": "1053",
+        "groups": [
+          {
+            "title": "ICARE goals of care for code status (Table 67-5, p. 1053)",
+            "items": [
+              "I — Introduction: orient the patient or surrogate to the conversation and ask permission",
+              "C — Care goals: ask what matters most, what a good day looks like, and which treatments or procedures are unacceptable",
+              "A — Alignment: reflect back the patient's stated care goals to confirm accuracy",
+              "R — Recommendation: ask permission and offer a recommendation aligned with goals (allow natural death vs attempt CPR)",
+              "E — Exploration: explore further if the code-status decision seems inconsistent with stated goals"
+            ]
+          },
+          {
+            "title": "Total Pain & FICA Spiritual History Tool (p. 1053)",
+            "items": [
+              "Dr. Cicely Saunders coined 'Total Pain' — attending to physical, psychological, social, and spiritual pain",
+              "F — Faith (beliefs, meaning, purpose); I — Importance (influence on life and care); C — Community (spiritual/support network); A — Address (how the care team should address these issues, including pastoral care or personal network referral)"
+            ]
+          }
+        ],
+        "note": "Telehealth ACP checklist: place device at eye level with adequate sound, invite chosen supporters, give an overview, monitor nonverbal and environmental cues, and consider sending an electronic visit summary (p. 1053).",
+        "source": "Hazzard 8e, Table 67-5, printed page 1053"
+      }
+    ],
+    "73s": [
+      {
+        "title": "Normal cardiac aging anatomy vs. disease (Table 73-1 & text)",
+        "mnemonic": "",
+        "page": "1116–1121",
+        "groups": [
+          {
+            "title": "Expected normal aging anatomy (Table 73-1, pp. 1116, 1118–1121)",
+            "items": [
+              "LV mass: no significant change to a slight reduction after accounting for body size (not obligatory LV hypertrophy)",
+              "Chambers and aorta: smaller LV cavity, shorter base-to-apex (long) axis, dilated and rightward-shifted aortic root, enlarged left atrium (after age 70 can occur from aging alone), and sigmoid/senile basal septum (may reflect hypertension)",
+              "Myocardium and valves: diffuse delicate interstitial collagen fibrosis (collagen content approximately doubles); calcific/fatty degeneration of valve leaflets and annuli; all four valve circumferences dilate (semilunar > AV); trivial-to-mild central regurgitation with age-normal leaflets (multivalvular in 90% by age 80)",
+              "Atrial septum and coronaries: atrial septum thickens, stiffens, and becomes less mobile with phasic respiration (fatty infiltration/fibrosis); coronaries dilate and become tortuous; Mönckeberg medial calcification (arteriosclerosis) is probably age-related degeneration"
+            ]
+          },
+          {
+            "title": "Disease processes — NOT normal aging (pp. 1117, 1119–1120, 1124, 1131)",
+            "items": [
+              "Coronary atherosclerosis (plaque/atheroma), progressive calcific aortic stenosis (statins lack efficacy), and severe aortic regurgitation",
+              "Gross mitral annular calcification (up to 40% of hearts in women >90 y, 4:1 female predominance; associated with AV/bundle-branch block and modest MR, rarely significant MS)",
+              "Aortic valve sclerosis (26% in CHS; independently associated with 1.5-fold cardiovascular mortality — book questions whether it is normal aging)",
+              "Systemic senile amyloidosis causing progressive HF, regional wall-motion abnormalities (0.4% women, 0.5% men in CHS), and a thin hypermobile atrial septum (suspect aneurysm, PFO, or ASD)"
+            ]
+          }
+        ],
+        "note": "Book discrepancy to retain: Table 73-1 (p. 1116) lists 75% loss of SA-node pacemaker cells, while the narrative (p. 1117) reports 90% loss by age 70 with fat replacement; AV nodal loss is more modest and distal conduction changes are minimal.",
+        "source": "Hazzard 8e, Table 73-1 and Figures 73-1 to 73-3, printed pages 1116–1121, 1131",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 41,
+          "questionId": "mcq-16df878cdfb1631a3395a00d"
+        }
+      },
+      {
+        "title": "Cardiovascular physiology at rest vs. peak exercise (Tables 73-2 & 73-3)",
+        "mnemonic": "HRmax = 208 − (0.7 × age); Fick: VO2 = CO × A-VO2",
+        "page": "1121–1128",
+        "groups": [
+          {
+            "title": "Table 73-2 physiological checklist (p. 1121)",
+            "items": [
+              "Peak exercise declines: peak exercise capacity (VO2max), peak cardiac output, peak heart rate, peak ejection fraction, and peripheral oxygen extraction reserve (rest-to-peak change)",
+              "Diastole and valves: LV stiffness increases and diastolic relaxation decreases (lower early filling, greater late atrial-contraction filling, longer IVRT, S4 gallop common >75 y); valvular regurgitation develops",
+              "ECG and arteries: PR, QRS, and QT intervals prolong; left-axis deviation (not right-axis deviation); arteries stiffen and aortic impedance increases"
+            ]
+          },
+          {
+            "title": "Rest vs. exercise exam distinctions (pp. 1121–1127)",
+            "items": [
+              "Resting heart rate is unchanged; intrinsic heart rate (after propranolol + atropine) falls 5–6 beats/min per decade, and maximum exercise heart rate declines predictably despite vigorous training and higher plasma norepinephrine",
+              "Resting global LV EF and RV EF are relatively preserved (though RV longitudinal TAPSE and RV relaxation decline); at peak exercise, a flat EF in older men or mild decline in older women can be normal, whereas new wall-motion abnormalities remain abnormal",
+              "VO2max falls ~3%–8% per decade (BLSA 2005 longitudinal data: 3%–6%/decade until age 40, accelerating to >20%/decade after age 70; ~40% decline across 6 decades), driven primarily by lower peak HR plus reduced peak stroke volume (blunted Frank–Starling and higher afterload)",
+              "Ectopy and Doppler norms: APBs reach 88% on 24-h Holter and isolated exercise ventricular ectopy >50% after age 80 in rigorously screened adults; prefer \"delayed relaxation\" or \"normal for age\" within age norms, whereas pseudonormal or restrictive filling indicates disease"
+            ]
+          }
+        ],
+        "note": "Printed-book erratum: Figures 73-4 (p. 1122) and 73-8 (p. 1128) swap their scatter-plot artwork — verify resting vs. peak-exercise values against Table 73-3 (p. 1126).",
+        "source": "Hazzard 8e, Tables 73-2 and 73-3, Figure 73-6, printed pages 1121–1128",
+        "tested": {
+          "sitting": "2025-Jun",
+          "number": 2,
+          "questionId": "mcq-f6a934085589d01c76d9730c"
+        }
+      },
+      {
+        "title": "Cellular aging: myocytes, SR calcium, fibrosis, and cardiac amyloid",
+        "mnemonic": "50% myocytes lost, 10% lipofuscin, 90% SA / >90% amyloid >90 y",
+        "page": "1116–1118",
+        "groups": [
+          {
+            "title": "Myocytes, lipofuscin, and conduction dropout (pp. 1116–1117)",
+            "items": [
+              "Total cardiomyocyte number may fall by 50% across the lifespan (oxidative stress and mitochondrial damage triggering necrosis, apoptosis, autophagy, senescence); remaining myocytes enlarge and become much more variable in size, and the largest cells are the most vulnerable to stress",
+              "Focal basophilic degeneration (abnormal glycogenolysis) and lipofuscin (\"wear-and-tear\" pigment darkening aged myocardium, up to 10% of myocyte volume in very old hearts) are nearly universal",
+              "SA node pacemaker cells drop markedly (75% in Table 73-1, p. 1116; 90% by age 70 in narrative, p. 1117) with fat replacement; L-type Ca2+ channel function declines (density unchanged), and older guinea-pig pacemaker sensitivity to calcium channel blockers appears increased"
+            ]
+          },
+          {
+            "title": "Calcium cycling, β-receptors, fibrosis, amyloid, and fat (pp. 1117–1118, 1125)",
+            "items": [
+              "SR calcium handling: L-type Ca2+ entry triggers 10–20-fold SR Ca2+ release; 90% of Ca2+ cycles through SR in young hearts; aging reduces SR accumulation/retention and SERCA content (human), lowers SR reuptake by almost 50% (old rats/mice), and increases spontaneous Ca2+ leak (\"sparks\"), slowing relaxation without reducing peak papillary-muscle force",
+              "Neurohormones: circulating catecholamines rise, but β-adrenergic receptors uncouple from adenylyl cyclase -> attenuated chronotropic, inotropic, and lusitropic responses (atropine, dobutamine, and β-agonists may require higher doses)",
+              "Diffuse delicate interstitial fibrosis (distinct from focal post-MI scars; ischemia/HTN accelerate but are not required; human MRI ECV findings mixed) and senile amyloid deposition (>90% of hearts >90 y, uncommon <60 y, prominent along LA endocardium; SSA much rarer than atrium-restricted)",
+              "Epicardial fat (RV and AV groove, prominent in women/obesity; may mimic pericardial effusion on echo; linked to AF and HFpEF) and myocardial triglyceride accumulation (lipotoxicity, apoptosis, impaired relaxation)"
+            ]
+          }
+        ],
+        "note": "Ischemic preconditioning is an adaptation of the young heart absent in the old heart (p. 1125), though exercise training, caloric restriction, and certain growth factors may restore it.",
+        "source": "Hazzard 8e, printed pages 1116–1118, 1125",
+        "tested": {
+          "sitting": "2026-Jun",
+          "number": 48,
+          "questionId": "mcq-9cd512aa5d4da9861ca5104a"
+        }
+      },
+      {
+        "title": "Vascular aging, pulse-wave reflection, and modifiable interventions (Table 73-4)",
+        "mnemonic": "PWV ×2, AI ×4 (age 20→80); Framingham SBP +5 then +10 mm Hg/decade",
+        "page": "1129–1132",
+        "groups": [
+          {
+            "title": "Wall structure, endothelium, and microvasculature (Table 73-4, pp. 1129–1130)",
+            "items": [
+              "Conduit artery remodeling: elastin fragmentation and medial calcification, increased cross-linked collagen, SMC proliferation/hypertrophy/subintimal migration (polyploid), stiffer thicker walls, and elongated dilated aorta (tortuous, ectatic, rightward-shifted on CXR)",
+              "Endothelial dysfunction (occurs later than arterial stiffening): impaired endothelium-dependent dilation (acetylcholine, flow-mediated dilation) from NOS uncoupling, higher arginase competing for arginine, and lower NO, while direct NO donors (nitroprusside) remain effective",
+              "Vascular tone and microvessels: higher endothelin-1 with increased vasoconstricting ETA and loss of vasodilating ETB receptors; reduced capillarity (after middle-age increase in some tissues), impaired neurovascular coupling, blood-brain barrier permeability changes, and impaired endothelial angiogenesis"
+            ]
+          },
+          {
+            "title": "Reflected waves, blood pressure, and modifiability (pp. 1123, 1129–1132)",
+            "items": [
+              "Pulse-wave velocity (PWV) doubles and augmentation index (AI) quadruples from age 20 to 80 independent of BP; reflected pressure waves arrive BEFORE aortic valve closure -> higher LV afterload, LV hypertrophy, diastolic dysfunction, relative coronary hypoperfusion, lower diastolic BP, and wider pulse pressure",
+              "Framingham BP slopes: systolic BP rises 5 mm Hg/decade until age 60 in men then 10 mm Hg/decade thereafter (women start lower and shift earlier); diastolic BP rises slightly then falls; stiffer aorta buffers less stroke volume, exposing microvessels to pulsatile pressure",
+              "Modifiable strategies: exercise training can raise VO2max by >=15% (primarily via leg arterial blood flow in Beere et al.) and reduces PWV and basal endothelin-1; intense long-duration (up to 2 y) training improved invasive LV stiffness in middle-aged (not older) adults; 5 y caloric restriction and intentional weight loss (~20% lower filling pressures) improve diastolic measures; classic antihypertensives showed no direct effect on PWV"
+            ]
+          }
+        ],
+        "note": "PWV correlates inversely with VO2max and is associated cross-sectionally with frailty (Fried and Rockwood criteria), sarcopenia, and slow gait speed (p. 1131).",
+        "source": "Hazzard 8e, Table 73-4, printed pages 1123, 1129–1132"
+      }
+    ],
+    "30s": [
+      {
+        "title": "Weight-loss cutoffs, malnutrition criteria & protein targets (Tables 30-8 & 30-9)",
+        "mnemonic": "5% / 6–12 mo (outpt); ≥2 of 6 criteria; protein 0.8 → 1.0–1.25 → 1.2–1.4 → 1.4–1.8",
+        "page": "406, 415, 422–425",
+        "groups": [
+          {
+            "title": "Weight-loss triggers, PEM severity & top causes (pp. 406, 422, 424–425, 427)",
+            "items": [
+              "Outpatient investigation threshold: ≥5% of usual/baseline body weight lost over 6–12 months (pp. 406, 424)",
+              "Nutrition screen cutoffs: ≥5% within prior 3 months or ≥10% within prior 6 months to 3 years; \"voluntary\" weight loss in frail older adults carries the same adverse mortality risk (p. 422)",
+              "Severe PEM parameters (no definitive criteria): weight loss >20% premorbid, albumin <21 g/L, transferrin <1 g/L, total lymphocytes <800/μL (p. 425); mild–moderate PEM: weight 85%–90% premorbid, albumin 25–30 g/L, transferrin 1.5–2.0 g/L, lymphocytes 800–1200/μL (p. 427)",
+              "Three most common single causes of involuntary weight loss: depression, GI maladies, and cancer (~25% remain unexplained after basic work-up → active surveillance, p. 425)"
+            ]
+          },
+          {
+            "title": "Six adult malnutrition characteristics — need ≥2 (Table 30-8, p. 424)",
+            "items": [
+              "Insufficient energy intake",
+              "Weight loss",
+              "Loss of muscle mass (eg, temporal wasting, reduced pectoralis, deltoid, quadriceps)",
+              "Loss of subcutaneous fat (eg, orbital, triceps, fat overlying ribs)",
+              "Localized or generalized fluid accumulation (extremity or genital edema, ascites)",
+              "Decreased functional status measured by reduced handgrip strength"
+            ]
+          },
+          {
+            "title": "Daily energy & protein estimates (p. 415; Table 30-9, p. 425)",
+            "items": [
+              "Energy quick estimate: maintenance 25–30 kcal/kg; stress 30–40 kcal/kg; sepsis 40–50 kcal/kg (tends to overestimate for older and obese patients)",
+              "Protein RDA (adults >19 y): 0.8 g/kg/day; some experts propose 1.0–1.25 g/kg/day for older adults (p. 415)",
+              "Table 30-9 protein targets (may overestimate if obese): minimally stressed 1.0 g/kg; injury/illness 1.2–1.4 g/kg; severe stress/sepsis 1.4–1.8 g/kg (acute hospital/surgery/trauma text also cites ≥1.5 g/kg/day unless renal or hepatic restriction is required, p. 415)"
+            ]
+          }
+        ],
+        "note": "Albumin (t½ ~20 days) and prealbumin (t½ 2–3 days) are negative acute-phase reactants reflecting inflammation and morbidity risk rather than standalone nutritional diagnoses; failure of prealbumin to rise by ≥20 mg/L in 1 week signals inadequate intake and/or persistent inflammation (pp. 406, 422–423, 425).",
+        "source": "Hazzard 8e, Tables 30-8 and 30-9, printed pages 406, 415, 422–425, 427",
+        "tested": {
+          "sitting": "2024-Sep",
+          "number": 91,
+          "questionId": "mcq-7b26cdc007e22b5187d35b3b"
+        }
+      },
+      {
+        "title": "Refeeding syndrome, enteral & parenteral thresholds (Tables 30-12 to 30-15)",
+        "mnemonic": "P-Mg-K drop; GRV 250 check / 500 hold; nasal <30 d / PEG >4 wk; PN wait 7 d if well nourished",
+        "page": "429–435",
+        "groups": [
+          {
+            "title": "Refeeding & enteral nutrition rules (pp. 429–432, Table 30-12)",
+            "items": [
+              "Refeeding syndrome: extracellular-to-intracellular shifts create high potassium and phosphorus needs in the first few days; monitor phosphate, magnesium, potassium, glucose, daily weight, and GI tolerance until stable (pp. 431–432)",
+              "EN contraindications: bowel obstruction, inadequate bowel surface area, major upper GI bleeding, GI ischemia, intractable vomiting or diarrhea (p. 429)",
+              "Tube route & tract timing: nasal tube for short-term EN (<30 days; avoid prolonged nasal intubation >4–6 wks); percutaneous G/J-tube for >4 weeks; early dislodgement in first 2–3 wks → specialist replacement; established tract delay >6–12 h risks closure; verify radiologically before feeding (pp. 430–432)",
+              "Administration & GRV: start 10–30 mL/h; routine GRV not recommended unless symptoms — evaluate remediable causes if GRV >250 mL, hold if >500 mL; formulas provide ≤70%–80% water (target ~30 mL/kg/d + 300–400 mL per °C fever); flush 30 mL warm water (avoid cola/cranberry) (pp. 431–432)",
+              "Aspiration & diarrhea (Table 30-12): HOB ≥30° (ideally 45°), oral hygiene, postpyloric feeding (only small pneumonia reduction because most aspiration is endogenous secretions); for diarrhea exclude C. difficile first, ↓delivery rate, ↑fiber, antidiarrheals (pp. 430–432)"
+            ]
+          },
+          {
+            "title": "Parenteral nutrition timing, limits & complications (pp. 432–435, Tables 30-13 to 30-15)",
+            "items": [
+              "ICU PN timing (SCCM/ASPEN): withhold PN during week 1 if adequately nourished on admission; consider PN ASAP if severely malnourished/high risk and EN impossible; supplemental PN after 7–10 days (not before) if EN supplies ≤60% of needs; stop PN once EN/oral provides >60% (pp. 432, 435)",
+              "Access & infusion limits: central vein required for TPN (PICC short-term; tunneled Hickman/Groshong long-term; PPN limited to <10% dextrose); max glucose 5 mg/kg/min (overfeeding → hyperglycemia, ↑CO₂, early steatosis); max fat 2.5 g/kg/d or 50%–60% nonprotein calories (fat overload syndrome) (pp. 432–433)",
+              "Complications (Table 30-15): line infection uncommon in first 72 h (avoid glucose >200 mg/dL); hyperchloremic acidosis → ↑acetate/↓chloride; metabolic alkalosis → replete K+, ↓acetate; late cholestasis (>3 wks) reduced by even small EN (p. 434)"
+            ]
+          }
+        ],
+        "note": "Advanced dementia: tube feeding does not improve nutritional status, pressure sores, infections, aspiration, function, or survival and may increase agitation and restraints; AGS advises against percutaneous feeding tubes and favors oral-assisted feeding with food (p. 435).",
+        "source": "Hazzard 8e, Tables 30-12 to 30-15, printed pages 429–435",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 41,
+          "questionId": "mcq-9133456e88257f8d41edd4d4"
+        }
+      },
+      {
+        "title": "Oral intake strategies, appetite stimulants & culprit drugs (Tables 30-2 & 30-11)",
+        "mnemonic": "Between meals, 1.5–2.0 kcal/mL; Beers avoids megestrol & cyproheptadine",
+        "page": "410, 427–429",
+        "groups": [
+          {
+            "title": "Enhancing oral intake & supplements (pp. 406, 410, 427–428, Table 30-11, Fig. 30-8)",
+            "items": [
+              "Nonpharmacologic measures: frequent small meals/snacks, favorite and fortified/flavor-enhanced foods, company and feeding assistance, and minimizing/eliminating unnecessary therapeutic diets (eg, low-salt or low-cholesterol)",
+              "Oral nutritional supplements: concentrated \"plus\" formulas (1.5–2.0 kcal/mL) preferred over standard (1 kcal/mL) for smaller volume; give between rather than with meals to reduce mealtime displacement; greatest mortality benefit reported in hospitalized malnourished patients ≥75 y (pp. 406, 428)",
+              "Dysgeusia evaluation (Fig. 30-8, p. 427): assess poor oral health, medications, and zinc deficiency"
+            ]
+          },
+          {
+            "title": "Appetite stimulants & antidepressants (pp. 428–429)",
+            "items": [
+              "Megestrol acetate (MA) & cyproheptadine: both listed on AGS Beers Criteria to avoid in older adults; weight gain is usually small, disproportionately fat, without functional or survival benefit",
+              "MA hazards & limits: thrombotic events, fluid retention, increased mortality, blunts resistance-exercise gains, adrenal–pituitary suppression if >8–12 wks (stop if no effect by week 8; max 12 wks if used)",
+              "Mirtazapine: produces more weight gain than SSRIs in depressed patients, but no high-quality evidence supports use for weight gain without depression; SSRIs remain first-line for depression"
+            ]
+          },
+          {
+            "title": "Medication classes suppressing appetite or altering olfaction (Table 30-2, p. 410)",
+            "items": [
+              "Anticonvulsants, antidepressants, antiinflammatories, antihypertensives and other cardiac medications, lipid-lowering drugs, antihistamines",
+              "Antimicrobials, antineoplastics, bronchodilators/asthma medications, muscle relaxants, antiparkinsonian drugs, vasodilators"
+            ]
+          }
+        ],
+        "note": "Anabolic agents: growth hormone failed to improve muscle mass/strength and increased mortality in ICU and CHF patients; oxandrolone can cause hepatitis, hirsutism, and fluid retention and is contraindicated in breast or prostate cancer (p. 429).",
+        "source": "Hazzard 8e, Tables 30-2 and 30-11 and Figure 30-8, printed pages 406, 410, 427–429",
+        "tested": {
+          "sitting": "2020",
+          "number": 92,
+          "questionId": "mcq-5f5bd52885b3e44f366df72b"
+        }
+      },
+      {
+        "title": "Obesity cutoffs, vitamin B12 protocol & micronutrient cautions (Tables 30-4 to 30-7)",
+        "mnemonic": "WC ≥89 W / ≥102 M; B12 <200 def / 200–350 borderline; fiber 20–35 g gradual + fluid",
+        "page": "411–414, 417–421",
+        "groups": [
+          {
+            "title": "Obesity cutoffs, morbidities & safe weight loss (pp. 411, 413–414, Table 30-4)",
+            "items": [
+              "BMI: normal 19–25, overweight 25 to <30, obesity ≥30 kg/m²; abdominal obesity: waist ≥89 cm (35 in) women, ≥102 cm (40 in) men; waist-to-hip >0.8 women, >1.0 men (p. 411)",
+              "Table 30-4 obesity disorders include: stroke, depression, OSA/hypoventilation, pulmonary HTN, HF, CHD, PVD, metabolic syndrome, venous insufficiency, HTN, dyslipidemia, T2DM, fatty liver, cholelithiasis, cancers, large-joint OA, back/disc disease, urinary incontinence, postoperative complications (p. 413)",
+              "Safe weight loss in selected obese older adults: moderate energy restriction (eg, 1100–1300 kcal/d; ≤1–2 lb/wk; ~10% loss suffices) + ≥1.0 g/kg/d high-quality protein + endurance and progressive-resistance exercise (diet alone depletes LBM and BMD, pp. 413–414)"
+            ]
+          },
+          {
+            "title": "Vitamin B12 screening, cutoffs & replacement (pp. 419–420, Tables 30-6 & 30-7)",
+            "items": [
+              "Prevalence 10%–15% in older adults; most commonly food-cobalamin malabsorption from atrophic gastritis/hypochlorhydria (crystalline B12 remains well absorbed); pernicious anemia is rare; metformin, chronic PPIs/H2 blockers, and gastric/ileal surgery also cause deficiency",
+              "Neurologic and hematologic manifestations are relatively independent — neuropathy, posterior column loss, gait disorder, or neuropsychiatric symptoms occur without macrocytosis or anemia",
+              "Table 30-7 cutoffs & regimens: <200 pg/mL (150 pmol/L) deficient; 200–350 pg/mL (150–260 pmol/L) borderline; asymptomatic incidental → oral 1 mg/d, recheck at 1 mo then 1–2×/y; symptomatic → IM 1000 μg several times over days–weeks, then monthly indefinitely",
+              "Do not treat B12 deficiency with folate alone (may correct anemia while neurologic/cognitive decline worsens faster)"
+            ]
+          },
+          {
+            "title": "Calcium, vitamin D, fiber & supplement harms (pp. 417–421, Table 30-5)",
+            "items": [
+              "Calcium: 1000–1200 mg/d (UL 2000 mg/d for age >50 in text p. 420; Table 30-5 lists general adult UL 2500 mg); carbonate is cheapest, taken with food, may worsen constipation; citrate better absorbed; do not drastically restrict dietary calcium in calcium-oxalate stone formers (binds gut oxalate)",
+              "Vitamin D DRI: 600 IU (age 9–70), 800 IU (age >70), UL 4000 IU; Choosing Wisely & USPSTF do not recommend routine screening or vitamin D for fall prevention in community-dwelling older adults; high-dose D may increase falls, hospitalization, and death",
+              "Routine supplements do not prevent CVD, cancer, dementia, or cataracts; harms include β-carotene (↑lung cancer in high-risk), vitamin E (↑prostate cancer, hemorrhagic stroke, mortality), selenium (skin cancer); original AREDS slightly slowed AMD progression (not prevention)",
+              "Dietary fiber: 20–35 g/d (10–13 g/1000 kcal); add gradually over several weeks with adequate fluid to avoid bloating or worsening constipation (pp. 417–418)"
+            ]
+          }
+        ],
+        "note": "Overfeeding does not prevent disuse muscle atrophy; preserving or rebuilding muscle mass and strength requires combining adequate protein/energy with progressive resistance exercise (p. 407).",
+        "source": "Hazzard 8e, Tables 30-4 to 30-7, printed pages 407, 411–414, 417–421",
+        "tested": {
+          "sitting": "2021-Dec",
+          "number": 48,
+          "questionId": "mcq-5a499e769081989f66f37ce2"
+        }
       }
     ]
   }
