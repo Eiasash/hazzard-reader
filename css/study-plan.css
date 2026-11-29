@@ -64,4 +64,6 @@ details.mcq-error-log[open] .mcq-error-tags{margin-top:8px}
 .cram-section ul:not(.rows):has(>li[dir="rtl"]):has(>li:not([dir="rtl"])){padding-inline-end:1.15em}
 .cram-card li{overflow-wrap:anywhere}
 .cram-numbers{overflow-wrap:anywhere}
+.cram-card>summary>.cram-head{display:flex;flex-direction:column;gap:2px;min-width:0;text-align:left}
+.cram-rank{color:var(--muted);font-weight:400;font-size:.85em}
 .cram-numbers table{display:block;max-width:100%;overflow-x:auto}
