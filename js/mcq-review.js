@@ -33,9 +33,26 @@ window.HazzardReview = (() => {
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Unreadable review queue');return canonical(v);}
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||r.at>=items[id].at)items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error('Review queue could not be saved');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
-  function due(v=read(),today=day(),includeHidden=false){return Object.entries(v.items).map(([id,r])=>[id,scheduled(r)]).filter(([id,r])=>!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today).sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);}
+  function effectiveDue(dueStr,atStamp,today=day()){
+    if(!dueStr||!window.HazzardPlan)return dueStr;
+    const exam=HazzardPlan.examDate();
+    if(!exam||exam<today)return dueStr;
+    const last=plus(exam,-2);
+    if(dueStr<=last)return dueStr;
+    const origin=atStamp>0?day(atStamp):null;
+    if(origin&&origin<today){
+      const minDay=plus(origin,1);
+      return last>minDay?last:(minDay<=exam?minDay:exam);
+    }
+    if(origin===today){
+      const tomorrow=plus(today,1);
+      return last>tomorrow?last:(tomorrow<=exam?tomorrow:dueStr);
+    }
+    return last;
+  }
+  function due(v=read(),today=day(),includeHidden=false){return Object.entries(v.items).map(([id,r])=>{const s=scheduled(r);return [id,s.active?{...s,due:effectiveDue(s.due,s.at,today)}:s];}).filter(([id,r])=>!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today).sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);}
   // A due question answered right outside Review counts as its review.
-  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&r.due<=today;}
+  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&effectiveDue(r.due,r.at,today)<=today;}
   function result(previous,{correct,unsure,review=false},now=Date.now()){
     const counts=review||isDue(previous,day(now));
     const r={...scheduled(previous||blank()),unsure,at:Math.max(now,(previous?.at||0)+1)};
@@ -68,28 +85,104 @@ window.HazzardReview = (() => {
     const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
     return due(v,day(now)).filter(id=>live.has(id));
   }
-  function officialDue(all) {
+  function officialDue(all, now=Date.now()) {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
-    return catalogDue(all).filter(id=>past.has(id));
+    return catalogDue(all, now).filter(id=>past.has(id));
   }
-  // Home and Practice open the same due list, at most the daily size setting
-  // (10, 30 or 50). A history entry remembers the displayed question and
-  // answers without touching the older stored batch.
   function dailySize(){try{return read().settings.size;}catch{return 30;}}
-  function todayBatch(all, official=false){
-    const today=day(),dueIds=official?officialDue(all):catalogDue(all),saved=history.state?.hazzardDueQueue;
-    if(saved?.scope!==(official?"official":"today")||saved?.day!==today||!Array.isArray(saved.ids)||!saved.ids.every(idOK)){
-      return {scope:official?"official":"today",day:today,ids:dueIds.slice(0,dailySize()),totalDue:dueIds.length,position:0,answers:{}};
+  function cleanBatchAnswers(ids, rawAnswers){
+    const idSet=new Set(ids),out={};
+    for(const [rawId,a] of Object.entries(rawAnswers||{})){
+      const id=HazzardMCQ.currentId(rawId);
+      if(!idSet.has(id)||!record(a)||!Number.isFinite(a.at)||a.at<0)continue;
+      const selected=a.selected===null?null:(Number.isInteger(a.selected)&&a.selected>=0&&a.selected<=4?a.selected:undefined);
+      if(selected===undefined||typeof a.checked!=='boolean'||(a.checked&&selected===null))continue;
+      if(!out[id]||a.at>=out[id].at)out[id]={selected,checked:a.checked,at:a.at};
     }
+    return out;
+  }
+  function nextBatch(all, official=false){
+    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
+    return {scope,day:today,ids:dueIds.slice(0,dailySize()),totalDue:dueIds.length,position:0,answers:{}};
+  }
+  function todayBatch(all, official=false){
+    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
+    let stored=null;
+    if(!official){
+      try{
+        const v=read();
+        if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0&&v.batch.ids.every(idOK))stored=v.batch;
+      }catch{}
+    }
+    const hist=history.state?.hazzardDueQueue;
+    const validHist=hist?.scope===scope&&hist?.day===today&&Array.isArray(hist.ids)&&hist.ids.length>0&&hist.ids.every(idOK)?hist:null;
+    const saved=stored||validHist;
+    if(!saved)return nextBatch(all,official);
     const ids=[...new Set(saved.ids.map(HazzardMCQ.currentId))],remaining=new Set(dueIds);
-    const records=HazzardMCQ.readStore().answers,answers={};
-    for(const id of ids)if(!remaining.has(id)&&records[id]?.checked)answers[id]=records[id];
-    const position=Number.isInteger(saved.position)?Math.max(0,Math.min(saved.position,ids.length)):0;
-    return {scope:official?"official":"today",day:today,ids,totalDue:dueIds.length,position,answers};
+    let records={};try{records=HazzardMCQ.readStore().answers;}catch{}
+    const answers=cleanBatchAnswers(ids,stored?.answers);
+    for(const id of ids){
+      if(!answers[id]?.checked&&!remaining.has(id)&&records[id]?.checked){
+        answers[id]={selected:records[id].selected,checked:true,at:records[id].at};
+      }
+    }
+    const allDone=ids.length>0&&ids.every(id=>answers[id]?.checked||!remaining.has(id));
+    const rawPos=allDone?ids.length:(validHist&&stored&&validHist.ids.length===stored.ids.length?Math.max(stored.position,validHist.position):saved.position);
+    const position=Number.isInteger(rawPos)?Math.max(0,Math.min(rawPos,ids.length)):0;
+    const completedNonDue=Object.keys(answers).filter(id=>answers[id]?.checked&&!remaining.has(id)).length;
+    return {scope,day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers};
   }
   function rememberToday(batch){
-    const {day,ids,position,scope}=batch;
-    history.replaceState({...history.state,hazzardDueQueue:{day,ids,position,scope}},'');
+    const {day:batchDay,ids:rawIds,position:rawPos,scope,answers:rawAnswers}=batch;
+    const ids=[...new Set((rawIds||[]).map(HazzardMCQ.currentId))].filter(idOK).slice(0,50);
+    const position=Math.max(0,Math.min(Number.isInteger(rawPos)?rawPos:0,ids.length));
+    try{history.replaceState({...history.state,hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today'}},'');}catch{}
+    if(!ids.length)return;
+    try{
+      const v=read();
+      if(scope==='official'){
+        if(v.batch?.day===batchDay&&v.batch.ids.length){
+          const mergedAns={...v.batch.answers,...cleanBatchAnswers(v.batch.ids,rawAnswers)};
+          if(JSON.stringify(mergedAns)!==JSON.stringify(v.batch.answers)){
+            v.batch={...v.batch,answers:mergedAns};
+            v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
+            write(v);
+          }
+        }
+        return;
+      }
+      const persisted={day:batchDay,ids,position,answers:cleanBatchAnswers(ids,rawAnswers)};
+      if(!v.batch||JSON.stringify(v.batch)!==JSON.stringify(persisted)){
+        v.batch=persisted;
+        v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
+        write(v);
+      }
+    }catch{}
   }
-  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,dailySize,catalogDue,officialDue,todayBatch,rememberToday,result,set};
+  function batchStatus(all, official=false, now=Date.now()){
+    const today=day(now),cap=dailySize();
+    const allDue=catalogDue(all,now),allDueSet=new Set(allDue);
+    const dueIds=official?officialDue(all,now):allDue,dueSet=new Set(dueIds);
+    const v=canonical(HazzardMCQ.rawValue(KEY,valid,empty));
+    if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0){
+      if(!official){
+        const doneToday=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!dueSet.has(id)).length;
+        const remainingInBatch=v.batch.ids.filter(id=>!v.batch.answers[id]?.checked&&dueSet.has(id)).length;
+        const completedToday=remainingInBatch===0&&doneToday>0;
+        return {cap,totalDue:dueIds.length,doneToday,remainingToday:completedToday?0:remainingInBatch,completedToday};
+      }
+      const pastSet=new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
+      const allDoneToday=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!allDueSet.has(id)).length;
+      const officialDoneToday=v.batch.ids.filter(id=>pastSet.has(id)&&(v.batch.answers[id]?.checked||!dueSet.has(id))).length;
+      const slotsLeft=Math.max(0,cap-allDoneToday);
+      const remaining=Math.min(slotsLeft,dueIds.length);
+      const completedToday=remaining===0&&(officialDoneToday>0||allDoneToday>=cap);
+      return {cap,totalDue:dueIds.length,doneToday:officialDoneToday,remainingToday:remaining,completedToday};
+    }
+    return {cap,totalDue:dueIds.length,doneToday:0,remainingToday:Math.min(cap,dueIds.length),completedToday:false};
+  }
+  function remainingToday(all, official=false, now=Date.now()){
+    return batchStatus(all,official,now).remainingToday;
+  }
+  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,result,set};
 })();

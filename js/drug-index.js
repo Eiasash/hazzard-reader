@@ -39,17 +39,32 @@ window.HazzardDrugs = (() => {
     return '?chapter='+encodeURIComponent(p.chapter)+(anchor?'#'+anchor:'');
   }
   function locationLabel(p) {
-    return 'Ch '+String(p.chapter).replace(/s$/,'')+(p.kind==='study'?' Study':'')+' · p'+p.page+(p.section?' · '+p.section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
+    const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section;
+    return 'Ch '+String(p.chapter).replace(/s$/,'')+(p.kind==='study'?' Study':'')+' · p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
   }
+
+  function artInfo(asset){
+    const named=String(asset||'').match(/_(table|figure)-?(\d+[-.][\da-z]+)(?:[-_.])/i);
+    if(!named)return {key:'raw:'+String(asset||'').toLowerCase(),label:'Page image',rank:0};
+    const rawNum=named[2].replace('.','-');
+    const num=rawNum.toLowerCase()==='59-x'?'59-7':rawNum;
+    const kind=named[1][0].toUpperCase()+named[1].slice(1).toLowerCase();
+    const rank=(/\.webp$/i.test(asset)?2:0)+(/_(?:table|figure)-\d/i.test(asset)?1:0);
+    return {key:kind.toLowerCase()+':'+num.toLowerCase(),label:kind+' '+num,rank};
+  }
+
+  const INITIAL_LETTERS=['#',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>'<button type="button" data-letter="'+l+'" aria-label="Jump to '+l+'">'+l+'</button>').join('');
 
   function routeKey(params){return JSON.stringify(['drug','drugSearch','drugKind'].map(name=>params.get(name)||''));}
   async function mount(copy) {
     copy.classList.add('drug-index');
+    const titleHeading = copy.querySelector(':scope > h1');
+    if (titleHeading) titleHeading.hidden = true;
     const panel = el('section'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<input id="drugSearch" type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search drugs or classes">' +
+    panel.innerHTML = '<input id="drugSearch" hidden type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search drugs or classes">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Drugs</button><button type="button" data-kind="class">Classes</button></div>' +
-      '<nav id="drugLetters" aria-label="Jump to a letter"></nav><p id="drugStatus" role="status" aria-live="polite">Loading drug index…</p><div id="drugResults"></div>';
-    copy.append(panel);
+      '<nav id="drugLetters" style="--drug-columns:14" aria-label="Jump to a letter">' + INITIAL_LETTERS + '</nav><p id="drugStatus" role="status" aria-live="polite">Loading drug index…</p><div id="drugResults"></div>';
+    copy.prepend(panel);
     const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
     const params = new URL(location.href).searchParams;
@@ -163,9 +178,12 @@ window.HazzardDrugs = (() => {
           if(p.sourceLocator){
             if(p.excerpt)row.append(el('p',p.excerpt,'drug-excerpt'));
             else row.append(el('small',p.pageArt?.length?'Printed page with tables or figures':'Mention on the printed page'));
+            const seenArt=new Map();
             for(const asset of p.pageArt||[]){
-              const named=asset.match(/_(table|figure)-?(\d+[-.][\da-z]+)(?:[-_.])/i);
-              const label=named?named[1][0].toUpperCase()+named[1].slice(1)+' '+named[2].replace('.','-'):'Page image';
+              const info=artInfo(asset),prev=seenArt.get(info.key);
+              if(!prev||info.rank>prev.rank)seenArt.set(info.key,{asset,label:info.label,rank:info.rank});
+            }
+            for(const {asset,label} of seenArt.values()){
               const imageLink=el('a','Open '+label);
               imageLink.href='chapters/'+encodeURIComponent(asset);
               imageLink.dataset.drugPageArt=label;
@@ -222,10 +240,17 @@ window.HazzardDrugs = (() => {
       caption.append(meta,amount);summary.append(name,caption);
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       let populated = false;
+      function reserveLoadingHeight(){
+        const pCount=Number(entry.passages)||0;
+        const est=96+(entry.kind==='drug'?44:96)+(pCount>0?48+Math.min(pCount,6)*92:0)+88;
+        return Math.min(Math.max(window.innerHeight||640,480),Math.max(140,est));
+      }
       function populate(){
         if(populated)return;
         populated=true;
-        body.replaceChildren(el('p','Loading references…','drug-loading'));
+        const loading=el('p','Loading…','meta drug-loading');
+        loading.style.minHeight=reserveLoadingHeight()+'px';
+        body.replaceChildren(loading);
         const saved=history.state?.hazzardDrugState?.drugId===entry.id?history.state.hazzardDrugState:null;
         loadEntry(entry).then(item=>{
           if(!row.isConnected)return;
@@ -242,21 +267,27 @@ window.HazzardDrugs = (() => {
           }
         }).catch(error=>{populated=false;if(row.isConnected)body.textContent=error.message;});
       }
+      summary.addEventListener('click',()=>{if(!row.open)populate();});
       row.addEventListener('toggle', () => {
         if (!row.isConnected) return;
         if (row.open) remember(entry.id);
         else if (new URL(location.href).searchParams.get('drug') === entry.id) remember('');
         if(row.open)populate();
       });
-      if (entry.id === selected || (entry.previousId && entry.previousId === selected)) row.open = true;
+      if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populate(); }
       return row;
     }
 
     const letters=panel.querySelector('#drugLetters');
-    let data,searchIndex,renderTicket=0,pendingFlush=null;
+    let data,searchIndex,renderTicket=0,pendingFlush=null,pumpTimer=0,searchTimer=0;
     const initial=name=>(normalize(name).replace(/^α/,'alpha').replace(/^β/,'beta').replace(/^μ/,'mu').match(/^[a-z]/)?.[0]||'#').toUpperCase();
+    function flushSearch(){
+      if(!searchTimer)return;
+      clearTimeout(searchTimer);searchTimer=0;remember('');render();
+    }
     letters.addEventListener('click',event=>{
       const button=event.target.closest('[data-letter]');if(!button)return;
+      flushSearch();
       pendingFlush?.();
       const heading=document.getElementById('drug-letter-'+button.dataset.letter);
       if(heading){heading.scrollIntoView({block:'start'});heading.focus({preventScroll:true});}
@@ -264,6 +295,10 @@ window.HazzardDrugs = (() => {
 
     function terms(){
       if(searchIndex)return searchIndex;
+      if(data.entries.every(e=>typeof e.search==='string')){
+        searchIndex=new Map(data.entries.map(e=>[e.id,{text:e.search,words:e.search?e.search.split(' '):[]}]));
+        return searchIndex;
+      }
       const classes=new Map(data.entries.filter(e=>e.kind==='class').map(e=>[normalize(e.name),e.aliases.join(' ')]));
       searchIndex=new Map(data.entries.map(e=>{
         const brands=e.brandNames||e.israeliBrands?.flatMap(b=>[b.name,b.hebrewName].filter(Boolean))||[];
@@ -274,6 +309,7 @@ window.HazzardDrugs = (() => {
     }
     function render(){
       if(!data)return;
+      clearTimeout(pumpTimer);pumpTimer=0;
       const ticket=++renderTicket;pendingFlush=null;
       const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
       const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id))));
@@ -293,43 +329,53 @@ window.HazzardDrugs = (() => {
       letters.replaceChildren(jumps);letters.hidden=groups.size<2;
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
-      const buildGroup=letter=>{
-        const frag=document.createDocumentFragment();
-        const heading=el('h2',letter,'drug-letter-heading');heading.id='drug-letter-'+letter;heading.tabIndex=-1;
-        frag.append(heading);
-        for(const entry of groups.get(letter)){
-          const row=entryRow(entry,selectedID);frag.append(row);if(entry.id===selectedID||entry.previousId===selectedID)selected=row;
+      const ops=[];
+      for(const letter of sortedLetters){
+        ops.push({heading:letter});
+        for(const entry of groups.get(letter))ops.push({entry});
+      }
+      let cursor=0;
+      function appendOps(target,limit){
+        let rows=0;
+        while(cursor<ops.length&&rows<limit){
+          const op=ops[cursor++];
+          if(op.heading){
+            const heading=el('h2',op.heading,'drug-letter-heading');heading.id='drug-letter-'+op.heading;heading.tabIndex=-1;
+            target.append(heading);
+          }else{
+            const row=entryRow(op.entry,selectedID);target.append(row);
+            if(op.entry.id===selectedID||op.entry.previousId===selectedID)selected=row;
+            rows++;
+          }
         }
-        return frag;
-      };
+      }
       if(selectedID||query.text||matches.length<=80){
         const fragment=document.createDocumentFragment();
-        for(const letter of sortedLetters)fragment.append(buildGroup(letter));
+        appendOps(fragment,ops.length);
         results.replaceChildren(fragment);
         if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
         return;
       }
       const firstBatch=document.createDocumentFragment();
-      let idx=0,count=0;
-      while(idx<sortedLetters.length&&count<60){
-        const letter=sortedLetters[idx++];firstBatch.append(buildGroup(letter));count+=groups.get(letter).length;
-      }
+      appendOps(firstBatch,32);
       results.replaceChildren(firstBatch);
       const flushAll=()=>{
+        clearTimeout(pumpTimer);pumpTimer=0;
         if(ticket!==renderTicket||!results.isConnected)return;
         const rest=document.createDocumentFragment();
-        while(idx<sortedLetters.length)rest.append(buildGroup(sortedLetters[idx++]));
+        appendOps(rest,ops.length);
         results.append(rest);pendingFlush=null;
       };
       pendingFlush=flushAll;
       function pump(){
-        if(ticket!==renderTicket||!results.isConnected||idx>=sortedLetters.length){pendingFlush=null;return;}
-        const batch=document.createDocumentFragment();let n=0;
-        while(idx<sortedLetters.length&&n<80){const letter=sortedLetters[idx++];batch.append(buildGroup(letter));n+=groups.get(letter).length;}
+        pumpTimer=0;
+        if(ticket!==renderTicket||!results.isConnected||cursor>=ops.length){pendingFlush=null;return;}
+        const batch=document.createDocumentFragment();
+        appendOps(batch,32);
         results.append(batch);
-        if(idx<sortedLetters.length)requestAnimationFrame(pump);else pendingFlush=null;
+        if(cursor<ops.length)pumpTimer=setTimeout(pump,0);else pendingFlush=null;
       }
-      if(idx<sortedLetters.length)requestAnimationFrame(pump);
+      if(cursor<ops.length)pumpTimer=setTimeout(pump,0);
     }
     async function open(){
       status.textContent='Loading drug index…';
@@ -340,8 +386,10 @@ window.HazzardDrugs = (() => {
       }
     }
     function paintFilter(){for(const chip of kind.querySelectorAll('[data-kind]'))chip.setAttribute('aria-pressed',String(chip.dataset.kind===selectedKind));}
-    kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip||chip.dataset.kind===selectedKind)return;selectedKind=chip.dataset.kind;paintFilter();remember('');render();};
-    input.oninput=()=>{remember('');render();};paintFilter();
+    kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip||chip.dataset.kind===selectedKind)return;clearTimeout(searchTimer);searchTimer=0;selectedKind=chip.dataset.kind;paintFilter();remember('');render();};
+    input.oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);};
+    input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
+    paintFilter();
     await open();
   }
   let lookupNames;

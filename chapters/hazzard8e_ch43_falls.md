@@ -51,7 +51,7 @@ Many diseases and associated impairments have been identified as risk factors of
 
 ### Medications
 
-Both community and institutional studies have demonstrated consistent associations between medication use and falls in older people, particularly for psychoactive medication (benzodiazepine, antidepressant, and antipsychotic) and multiple medication use. These studies indicate that use of psychoactive medications leads to a two to threefold increased risk of falls and a twofold increased risk of experiencing a hip fracture. The association between the use of nonsteroidal anti-inflammatory drugs and falls is <a id="p636"></a>**[p. 636]** inconsistent across studies but the most recent and comprehensive systematic review found that these medications do not increase fall risk in an adjusted analysis.
+Both community and institutional studies have demonstrated consistent associations between medication use and falls in older people, particularly for psychoactive medication (benzodiazepine, antidepressant, and antipsychotic) and multiple medication use. These studies indicate that use of psychoactive medications leads to a two to threefold increased risk of falls and a twofold increased risk of experiencing a hip fracture. The association between the use of nonsteroidal anti-inflammatory drugs and falls is inconsistent across studies but the most recent and comprehensive systematic review found that these medications do not increase fall risk in an adjusted analysis.
 
 <a id="p635"></a>**[p. 635]**
 
@@ -62,6 +62,8 @@ Both community and institutional studies have demonstrated consistent associatio
 > *Table 43-1 reproduced as a page image (printed p. 635).*
 
 \*\*\*Strong evidence (consistently found in high-quality studies); \*\*moderate evidence (usually but not always found); \*weak evidence (occasionally but not usually found); and - little or no evidence (not found in published studies despite research to examine the issue).
+
+<a id="p636"></a>**[p. 636]**
 
 Results of studies into use of antihypertensive medications have been conflicting and have also highlighted the importance of examining drug classes rather than grouping all antihypertensive medications together. In fact, there is evidence that some classes of antihypertensive agents (ie, angiotensin system blocking medications) are protective against falls but the mechanisms underpinning this effect are unclear. These findings also need to be interpreted in the context of medication initiation and prescription changes as a time-risk analysis has shown the risk of falls is significantly increased within the 24-hour periods following the initiation of an antihypertensive or change in antihypertensive dose.
 

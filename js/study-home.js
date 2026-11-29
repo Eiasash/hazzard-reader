@@ -106,20 +106,24 @@ window.HazzardStudyHome = (() => {
     if (ticket !== generation || element('desk').hidden) return;
     const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
-    let official,due, cap=30, answered = null, total = 0;
+    let official,due,status=null,officialLeft=null, cap=30, answered = null, total = 0;
     if (hasCatalog && stores.review.ok && stores.bad.ok && stores.settings.ok) {
       try {
         cap = HazzardReview.dailySize();
-        due = HazzardReview.catalogDue(catalog.value, now).length;
-        official = HazzardReview.officialDue(catalog.value).length;
+        status = HazzardReview.batchStatus(catalog.value, false, now);
+        due = status.totalDue;
+        official = HazzardReview.officialDue(catalog.value, now).length;
+        officialLeft = HazzardReview.remainingToday(catalog.value, true, now);
       } catch { /* Legacy answers may be unreadable. */ }
     }
     const shortcut=element('officialDue');
     shortcut.hidden=!(official>0);
-    element('officialCount').textContent=official==null?'Queue unavailable':official>cap?' '+cap+' today ('+official+' due)':official?' '+official+' due':'None due today';
+    element('officialCount').textContent=official==null?'Queue unavailable':officialLeft===0&&official>0?' Done for today ('+official+' due)':official>officialLeft?' '+officialLeft+' today ('+official+' due)':official?' '+official+' due':'None due today';
     if(official>0)shortcut.href='?chapter=bank&review=1&queue=official';else shortcut.removeAttribute('href');
-    element('homeReview').hidden=due===0;
+    element('homeReview').hidden=due===0&&!status?.doneToday;
     element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
+      status?.completedToday ? (due > 0 ? 'Done for today · ' + due + ' due later' : 'Done for today') :
+      status?.doneToday > 0 ? status.remainingToday + ' left today (' + due + ' due)' :
       due > cap ? cap + ' today (' + due + ' due)' :
       due + (due === 1 ? ' question due' : ' questions due');
     element('homeTrackCoverage').textContent='';
@@ -131,9 +135,9 @@ window.HazzardStudyHome = (() => {
       answered=coverage.answered;total=coverage.total;
       element('homeTrackCoverage').textContent='Subspecialty: '+coverage.subspecialty.answered+' / '+coverage.subspecialty.total+' · Basic exam, questions 101–150 · '+coverage.basic.answered+' / '+coverage.basic.total;
       // Shown only when Eias has entered an exam date.
-      if(left){
+      if(left!==null&&left!==undefined){
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
-        pace.textContent='Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
+        pace.textContent=left===0?'Exam is today'+(untouched>0?' · '+untouched+' subspecialty '+(untouched===1?'question':'questions')+' untouched':' · every subspecialty question answered'):'Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
         pace.hidden=false;
       }
     }

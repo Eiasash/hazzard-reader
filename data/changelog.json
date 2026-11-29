@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v351",
+      "date": "2026-11-29",
+      "changes": [
+        "Daily review remembers your daily 30-question batch across tabs; Notebook includes unsaved questions from your error log and opens steadily; Study next keeps unread exam chapters ahead of completed ones; faster offline startup and smoother reading on long chapters and Drug tables."
+      ]
+    },
+    {
       "version": "v350",
       "date": "2026-11-29",
       "changes": [

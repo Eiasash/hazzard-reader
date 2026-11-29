@@ -586,6 +586,13 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <link rel="stylesheet" href="css/reader-overhaul.css">
 <link rel="stylesheet" href="css/practice.css">
 <link rel="stylesheet" href="css/study-plan.css">
+<style>
+#panel #notebookChapterList .nb-highlight-remove,#panel #notebookChapterList .nb-remove{min-width:44px;min-height:44px}
+.settings-exam-date input#examDateInput{min-height:44px}
+#panel #notebookChapterList .nb-error-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:0 0 2px 1px}
+#panel #notebookCurrentPlace .nb-current-snippet{display:block;margin:1px 0 4px;color:var(--muted);font-size:.82em;line-height:1.35;overflow-wrap:anywhere}
+#panel #notebookChapterList .rows small.nb-line-sep{display:inline;font:inherit;color:inherit;margin:0}
+</style>
 </head>
 <body>
 <main>
@@ -607,7 +614,6 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
     <section class="home-daily" aria-labelledby="homeDailyHeading">
       <h2 id="homeDailyHeading">Daily review</h2>
-      <p class="meta" id="homeExamPace" hidden></p>
       <a id="homeReview" href="?chapter=bank&amp;review=1"><span>Review questions</span><span id="homeReviewCount">Loading…</span></a>
       <a id="officialDue" href="?chapter=bank&amp;review=1&amp;queue=official" hidden><span>Official only</span><span id="officialCount"></span></a>
       <button type="button" id="homeFlashDue"><span>Flashcards</span><span data-flash-due>Browse</span></button>
@@ -615,13 +621,14 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
   </div>
   <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters">Find a chapter or drug <span aria-hidden="true">›</span></a><a href="?chapter=bank">Question bank <span aria-hidden="true">›</span></a></nav>
-  <details class="home-coverage">
+  <details class="home-coverage" id="homeCoverage">
     <summary><h2 id="homeCoverageHeading">Exam coverage</h2></summary>
+    <p class="meta" id="homeExamPace" hidden></p>
     <div class="home-meter"><label for="homeRead">Chapters read</label><span id="homeReadCount">…</span><progress id="homeRead" hidden></progress></div>
     <div class="home-meter"><label for="homeStudied">Chapters studied</label><span id="homeStudiedCount">…</span><progress id="homeStudied" hidden></progress></div>
     <div class="home-meter"><label for="homeAnswered">Official questions answered · both tracks</label><span id="homeAnsweredCount">…</span><progress id="homeAnswered" hidden></progress></div>
     <p class="meta" id="homeTrackCoverage"></p>
-    <p class="meta">A changed question counts as unanswered until you redo it. Chapters count when you mark Read or Study as read.</p>
+    <p class="meta">An updated question counts as unanswered until you redo it. Chapters count when you mark Read or Study as read.</p>
   </details>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
   <p id="homeStatus" role="status"></p><a id="homeBackup" href="?tab=settings&amp;panel=backup"></a>
@@ -654,7 +661,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v350</small>
+  <small id="settingsVersion">Version v351</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -672,13 +679,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <ul class="rows practice-routes">
 <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
 <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
-<li><a class="sim-entry" href="?chapter=bank" data-weak-drill><strong>Weak-topic drill</strong><small>20 official questions from your 3 weakest topics</small></a></li>
 <li><button data-panel="missed"><strong>Missed &amp; flagged</strong><small id="missedCount">Review previous mistakes and flags</small></button></li>
 </ul>
 <h2>Mock exams</h2><ul class="rows practice-routes">
 <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Exam simulation</strong><small>Take a complete official sitting</small></a></li>
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
-</ul><ul class="rows practice-routes practice-stats"><li><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
+</ul><ul class="rows practice-routes practice-stats"><li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
 </section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupStatus" class="meta" role="status" hidden></p></div>
 <div id="backupRecovery"></div>
@@ -754,7 +760,19 @@ if(!location.search&&!location.hash){
   else url.searchParams.set('home','1');
   history.replaceState(history.state,'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
-try{if(launchParams.has('home')||launchParams.has('tab')||launchParams.has('practice'))await HazzardMCQ.loadAliases();else await HazzardMCQ.migrateSaved();}catch(error){HazzardStorage.status.error='Saved-question recovery: '+error.message;}
+let cachedNotebookSummary=null;
+if(window.HazzardEarlyFetch?.has('data/home-question-summary.json')){
+  HazzardStudyHome.reviewContext().then(r=>{cachedNotebookSummary=r;}).catch(()=>{});
+}
+try{
+  if(launchParams.get('tab')==='notebook'){
+    [,cachedNotebookSummary]=await Promise.all([HazzardMCQ.loadAliases(),HazzardStudyHome.reviewContext().catch(()=>null)]);
+  }else if(launchParams.has('home')||launchParams.has('tab')||launchParams.has('practice')){
+    await HazzardMCQ.loadAliases();
+  }else{
+    await HazzardMCQ.migrateSaved();
+  }
+}catch(error){HazzardStorage.status.error='Saved-question recovery: '+error.message;}
 HazzardSimulation.startClock();
 // One best-effort request per document load; refusal must never block reading.
 async function refreshStorageProtection(){
@@ -789,7 +807,7 @@ function readerRecovery(){
   const backup=document.getElementById('backupRecovery');if(backup){const controls=HazzardStorage.recoveryHTML(null);if(backup.dataset.content!==controls){backup.innerHTML=controls;backup.dataset.content=controls;}}
 }
 readerRecovery();addEventListener('hazzard-storage-status',readerRecovery);
-const imageSizes={"ch49_table49_3_p734.png":[698,314,1],"ch49_table49_4_p735.png":[698,287,1],"hazzard8e_ch100_figure-100-1_p1590.webp":[966,676,1],"hazzard8e_ch100_table-100-1_p1591.webp":[500,782,1],"hazzard8e_ch100_table-100-2_p1592.webp":[1030,982,1],"hazzard8e_ch100_table-100-3_p1602.webp":[1030,692,1],"hazzard8e_ch100_table-100-4_p1604.webp":[1030,616,1],"hazzard8e_ch100_table-100-5_p1605.webp":[500,604,1],"hazzard8e_ch101_figure101-1.png":[767,871,1],"hazzard8e_ch101_figure101-2.png":[1259,956,1],"hazzard8e_ch101_figure101-3.png":[1555,757,1],"hazzard8e_ch101_figure101-4.png":[772,1401,1],"hazzard8e_ch101_table101-10_p1624.png":[1111,1236,1],"hazzard8e_ch101_table101-11_p1628.png":[1189,751,1],"hazzard8e_ch101_table101-1_p1608.png":[638,1128,1],"hazzard8e_ch101_table101-4_p1614.png":[1151,1152,1],"hazzard8e_ch101_table101-4_p1615.png":[1146,856,1],"hazzard8e_ch101_table101-5_p1616.png":[1146,1193,1],"hazzard8e_ch102_figure102-1.png":[1243,726,1],"hazzard8e_ch102_figure102-2.png":[748,554,1],"hazzard8e_ch102_figure102-3.png":[822,711,1],"hazzard8e_ch102_table102-3_p1632.png":[773,484,1],"hazzard8e_ch102_table102-7_p1636.png":[867,619,1],"hazzard8e_ch103_figure-103-1_p1645.webp":[1012,1394,1],"hazzard8e_ch103_figure-103-2_p1652.webp":[1032,1380,1],"hazzard8e_ch103_figure-103-3_p1655.webp":[886,1334,1],"hazzard8e_ch103_figure-103-4_p1656.webp":[502,680,1],"hazzard8e_ch103_figure-103-5_p1658.webp":[502,700,1],"hazzard8e_ch103_figure-103-6_p1663.webp":[912,1392,1],"hazzard8e_ch103_table-103-10_p1660.webp":[1030,1414,1],"hazzard8e_ch103_table-103-11_p1662.webp":[502,1052,1],"hazzard8e_ch103_table-103-1_p1646.webp":[1028,652,1],"hazzard8e_ch103_table-103-2_p1647.webp":[506,972,1],"hazzard8e_ch103_table-103-3_p1648.webp":[1028,1384,1],"hazzard8e_ch103_table-103-4_p1649.webp":[1032,440,1],"hazzard8e_ch103_table-103-5-continued_p1651.webp":[1406,778],"hazzard8e_ch103_table-103-5_p1650.webp":[1410,1010,1],"hazzard8e_ch103_table-103-6_p1653.webp":[1032,736,1],"hazzard8e_ch103_table-103-7_p1653.webp":[1032,368,1],"hazzard8e_ch103_table-103-8_p1657.webp":[1032,1010,1],"hazzard8e_ch103_table-103-9_p1658.webp":[504,946,1],"hazzard8e_ch103_table103-4_p1649.png":[1391,595,1],"hazzard8e_ch104_figure104-1.png":[1315,1154,1],"hazzard8e_ch104_figure104-2.png":[1336,751,1],"hazzard8e_ch104_figure104-3.png":[1459,1209,1],"hazzard8e_ch104_table104-1_p1672.png":[1300,1752,1],"hazzard8e_ch104_table104-1_p1673.png":[1295,1760,1],"hazzard8e_ch105_figure105-1.png":[1544,1009,1],"hazzard8e_ch105_figure105-2.png":[1545,1255,1],"hazzard8e_ch105_table105-10_p1688.png":[766,552,1],"hazzard8e_ch105_table105-11_p1689.png":[1298,1055,1],"hazzard8e_ch105_table105-12_p1695.png":[1796,2224,1],"hazzard8e_ch105_table105-1_p1681.png":[762,1632,1],"hazzard8e_ch105_table105-2_p1682.png":[786,1416,1],"hazzard8e_ch105_table105-3_p1683.png":[762,1320,1],"hazzard8e_ch105_table105-4_p1686.png":[769,651,1],"hazzard8e_ch105_table105-5_p1686.png":[780,504,1],"hazzard8e_ch105_table105-6_p1687.png":[739,565,1],"hazzard8e_ch105_table105-7_p1687.png":[738,835,1],"hazzard8e_ch105_table105-8_p1688.png":[1559,1089,1],"hazzard8e_ch105_table105-9_p1688.png":[792,939,1],"hazzard8e_ch106_figure-106-1_p1704.webp":[982,910,1],"hazzard8e_ch106_figure-106-2_p1712.webp":[978,542,1],"hazzard8e_ch106_figure-106-3_p1716.webp":[962,524,1],"hazzard8e_ch106_table-106-1_p1701.webp":[1036,730,1],"hazzard8e_ch106_table-106-2_p1703.webp":[1038,516,1],"hazzard8e_ch106_table-106-3_p1705.webp":[506,716,1],"hazzard8e_ch106_table-106-4_p1706.webp":[1036,1358,1],"hazzard8e_ch106_table-106-5_p1708.webp":[1036,758,1],"hazzard8e_ch106_table-106-6_p1709.webp":[1036,1108,1],"hazzard8e_ch106_table-106-7_p1710.webp":[1036,756,1],"hazzard8e_ch106_table106-2_p1703.png":[1400,694,1],"hazzard8e_ch107_figure-107-1_p1724.webp":[930,912,1],"hazzard8e_ch107_figure-107-2_p1725.webp":[946,536,1],"hazzard8e_ch107_figure-107-3_p1726.webp":[500,438,1],"hazzard8e_ch107_figure-107-4_p1729.webp":[890,554,1],"hazzard8e_ch107_table-107-1_p1727.webp":[504,596,1],"hazzard8e_ch107_table-107-2_p1729.webp":[502,534,1],"hazzard8e_ch107_table107-1_p1727.png":[682,811,1],"hazzard8e_ch108_table108-1_p1735.png":[786,432,1],"hazzard8e_ch10_table-10-1_p152.webp":[500,525,1],"hazzard8e_ch11_figure-11-1_p158.webp":[882,712,1],"hazzard8e_ch11_figure-11-2_p159.webp":[1028,428,1],"hazzard8e_ch11_table-11-1_p162.webp":[1032,1402,1],"hazzard8e_ch11_table-11-2_p164.webp":[1042,376,1],"hazzard8e_ch11_table-11-3_p166.webp":[1028,462,1],"hazzard8e_ch12_figure-12-1_p172.webp":[506,368,1],"hazzard8e_ch12_figure-12-2_p173.webp":[894,604,1],"hazzard8e_ch12_table-12-1_p174.webp":[1024,550,1],"hazzard8e_ch12_table-12-2_p175.webp":[1028,678,1],"hazzard8e_ch12_table-12-3_p177.webp":[500,270,1],"hazzard8e_ch13_figure-13-1_p180.webp":[1030,606,1],"hazzard8e_ch13_figure-13-2_p182.webp":[1030,1312,1],"hazzard8e_ch13_figure-13-3_p187.webp":[1028,1308,1],"hazzard8e_ch13_figure-13-4_p188.webp":[1030,1368,1],"hazzard8e_ch13_table-13-1-continued_p184.webp":[1024,1410,1],"hazzard8e_ch13_table-13-1-continued_p185.webp":[1028,1410,1],"hazzard8e_ch13_table-13-1-continued_p186.webp":[1024,780,1],"hazzard8e_ch13_table-13-1_p183.webp":[1028,1410,1],"hazzard8e_ch14_figure-14-1_p197.webp":[500,654,1],"hazzard8e_ch14_figure-14-2_p197.webp":[996,716,1],"hazzard8e_ch14_figure-14-3_p198.webp":[1022,414,1],"hazzard8e_ch14_figure-14-4_p198.webp":[892,416,1],"hazzard8e_ch14_table-14-1_p192.webp":[496,252,1],"hazzard8e_ch14_table-14-2_p192.webp":[1024,340,1],"hazzard8e_ch14_table-14-3_p193.webp":[1028,330,1],"hazzard8e_ch14_table-14-4_p195.webp":[1028,1370,1],"hazzard8e_ch14_table-14-4_p196.webp":[1024,1408,1],"hazzard8e_ch15_figure-15-1-continued_p209.webp":[884,622,1],"hazzard8e_ch15_figure-15-1_p208.webp":[884,716,1],"hazzard8e_ch15_figure-15-2-continued_p211.webp":[886,1078,1],"hazzard8e_ch15_figure-15-2_p210.webp":[884,820,1],"hazzard8e_ch15_figure-15-3_p212.webp":[884,908,1],"hazzard8e_ch15_figure-15-4_p214.webp":[1008,780,1],"hazzard8e_ch15_figure-15-5-continued_p216.webp":[888,534,1],"hazzard8e_ch15_figure-15-5_p215.webp":[886,1416,1],"hazzard8e_ch15_figure-15-6_p216.webp":[888,806,1],"hazzard8e_ch15_figure-15-7_p218.webp":[1016,790,1],"hazzard8e_ch15_table-15-1_p209.webp":[500,456,1],"hazzard8e_ch15_table-15-2_p209.webp":[500,464,1],"hazzard8e_ch15_table-15-3_p210.webp":[1028,476,1],"hazzard8e_ch15_table-15-4_p217.webp":[1030,1054,1],"hazzard8e_ch16_figure-16-1_p222.webp":[884,288,1],"hazzard8e_ch16_figure-16-2_p229.webp":[884,1354,1],"hazzard8e_ch16_figure-16-3_p233.webp":[884,1190,1],"hazzard8e_ch16_table-16-1_p222.webp":[500,416,1],"hazzard8e_ch16_table-16-2_p223.webp":[1028,726,1],"hazzard8e_ch16_table-16-3_p224.webp":[500,1386,1],"hazzard8e_ch16_table-16-4-continued_p227.webp":[1400,920],"hazzard8e_ch16_table-16-4_p226.webp":[1400,1010,1],"hazzard8e_ch16_table-16-5_p230.webp":[500,774,1],"hazzard8e_ch16_table-16-6_p231.webp":[1028,1414,1],"hazzard8e_ch16_table-16-6_p232.webp":[1028,1056,1],"hazzard8e_ch16_table-16-7_p234.webp":[500,864,1],"hazzard8e_ch16_table16-6_p231.png":[1391,1908,1],"hazzard8e_ch16_table16-6_p232.png":[1390,1504,1],"hazzard8e_ch17_figure-17-1_p241.webp":[972,690,1],"hazzard8e_ch17_table-17-1_p239.webp":[1026,1414,1],"hazzard8e_ch17_table-17-1_p240.webp":[1024,592,1],"hazzard8e_ch17_table-17-2_p244.webp":[1024,1298,1],"hazzard8e_ch17_table-17-2_p245.webp":[1028,502,1],"hazzard8e_ch18_figure-18-1_p254.webp":[892,666,1],"hazzard8e_ch18_figure-18-2_p258.webp":[892,654,1],"hazzard8e_ch18_table-18-1_p251.webp":[1394,1018,1],"hazzard8e_ch18_table-18-2_p253.webp":[1028,1094,1],"hazzard8e_ch18_table-18-3_p254.webp":[496,674,1],"hazzard8e_ch18_table-18-4_p255.webp":[1030,676,1],"hazzard8e_ch18_table-18-5_p256.webp":[1024,630,1],"hazzard8e_ch18_table-18-6_p257.webp":[498,236,1],"hazzard8e_ch18_table-18-7_p257.webp":[500,438,1],"hazzard8e_ch18_table-18-8_p260.webp":[1024,556,1],"hazzard8e_ch18_table-18-9_p260.webp":[1024,514,1],"hazzard8e_ch19_figure-19-1_p264.webp":[833,707,1],"hazzard8e_ch19_figure-19-2_p265.webp":[1028,296,1],"hazzard8e_ch19_table-19-1_p264.webp":[496,788,1],"hazzard8e_ch19_table-19-2_p266.webp":[496,574,1],"hazzard8e_ch19_table-19-3-continued_p269.webp":[1404,960],"hazzard8e_ch19_table-19-3_p268.webp":[1404,1044,1],"hazzard8e_ch19_table-19-4_p274.webp":[496,944,1],"hazzard8e_ch19_table-19-5_p275.webp":[496,792,1],"hazzard8e_ch1_figure-1-10_p19.webp":[1479,1119,1],"hazzard8e_ch1_figure-1-11_p20.webp":[1328,1009,1],"hazzard8e_ch1_figure-1-1_p6.webp":[1327,963,1],"hazzard8e_ch1_figure-1-2_p8.webp":[1328,1648,1],"hazzard8e_ch1_figure-1-3_p9.webp":[1328,1336,1],"hazzard8e_ch1_figure-1-4_p10.webp":[1545,1021,1],"hazzard8e_ch1_figure-1-5_p11.webp":[1327,1543,1],"hazzard8e_ch1_figure-1-6_p12.webp":[1392,1572,1],"hazzard8e_ch1_figure-1-7_p14.webp":[1328,1293,1],"hazzard8e_ch1_figure-1-8_p15.webp":[1479,796,1],"hazzard8e_ch1_figure-1-9_p18.webp":[1489,2407,1],"hazzard8e_ch1_table-1-1_p15.webp":[1280,1856,1],"hazzard8e_ch20_table-20-1_p278.webp":[1024,810,1],"hazzard8e_ch20_table-20-2_p279.webp":[1028,716,1],"hazzard8e_ch20_table-20-3_p281.webp":[1028,374,1],"hazzard8e_ch20_table-20-4_p283.webp":[1028,378,1],"hazzard8e_ch20_table-20-5_p284.webp":[1024,898,1],"hazzard8e_ch21_figure-21-10_p299.webp":[1028,542,1],"hazzard8e_ch21_figure-21-1_p289.webp":[1028,514,1],"hazzard8e_ch21_figure-21-2_p290.webp":[1024,476,1],"hazzard8e_ch21_figure-21-3_p291.webp":[1028,570,1],"hazzard8e_ch21_figure-21-4_p291.webp":[1028,558,1],"hazzard8e_ch21_figure-21-5_p293.webp":[1028,618,1],"hazzard8e_ch21_figure-21-6_p295.webp":[1028,524,1],"hazzard8e_ch21_figure-21-7_p296.webp":[1024,496,1],"hazzard8e_ch21_figure-21-8_p297.webp":[1028,590,1],"hazzard8e_ch21_figure-21-9_p298.webp":[1024,590,1],"hazzard8e_ch21_table-21-1_p288.webp":[496,1176,1],"hazzard8e_ch21_table-21-2_p295.webp":[500,696,1],"hazzard8e_ch22_figure-22-1_p305.webp":[888,516,1],"hazzard8e_ch22_figure-22-2_p306.webp":[960,662,1],"hazzard8e_ch22_figure-22-3_p314.webp":[882,1092,1],"hazzard8e_ch22_table-22-1_p304.webp":[500,344,1],"hazzard8e_ch22_table-22-2_p305.webp":[500,262,1],"hazzard8e_ch22_table-22-3_p309.webp":[1030,496,1],"hazzard8e_ch22_table-22-4_p312.webp":[500,260,1],"hazzard8e_ch22_table22-2_p305.png":[684,357,1],"hazzard8e_ch23_table-23-1_p318.webp":[1027,993,1],"hazzard8e_ch23_table-23-2_p320.webp":[744,1014,1],"hazzard8e_ch23_table-23-3_p321.webp":[500,787,1],"hazzard8e_ch23_table-23-4_p325.webp":[1028,1349,1],"hazzard8e_ch24_figure-24-1_p330.webp":[892,522,1],"hazzard8e_ch24_figure-24-2_p330.webp":[892,610,1],"hazzard8e_ch24_figure-24-3_p343.webp":[986,622,1],"hazzard8e_ch24_table-24-1_p331.webp":[500,518,1],"hazzard8e_ch24_table-24-2_p333.webp":[1028,1366,1],"hazzard8e_ch25_figure-25-1_p349.webp":[894,516,1],"hazzard8e_ch25_figure-25-2_p356.webp":[1022,314,1],"hazzard8e_ch25_figure-25-3_p356.webp":[1004,630,1],"hazzard8e_ch25_table-25-1_p348.webp":[496,1274,1],"hazzard8e_ch25_table-25-2_p348.webp":[496,632,1],"hazzard8e_ch25_table-25-3_p350.webp":[496,432,1],"hazzard8e_ch25_table-25-4_p355.webp":[498,320,1],"hazzard8e_ch26_table-26-1_p362.webp":[500,220,1],"hazzard8e_ch26_table-26-2_p363.webp":[500,302,1],"hazzard8e_ch26_table-26-3_p364.webp":[500,353,1],"hazzard8e_ch26_table-26-4_p365.webp":[500,199,1],"hazzard8e_ch26_table-26-5_p367.webp":[500,199,1],"hazzard8e_ch27_table-27-1_p372.webp":[502,586,1],"hazzard8e_ch27_table-27-2_p373.webp":[502,1044,1],"hazzard8e_ch27_table-27-3_p375.webp":[504,1114,1],"hazzard8e_ch27_table-27-4-continued_p378.webp":[1028,1138,1],"hazzard8e_ch27_table-27-4_p377.webp":[1028,610,1],"hazzard8e_ch28_figure-28-1_p385.webp":[1446,1254,1],"hazzard8e_ch28_table-28-1-continued_p387.webp":[1533,2064,1],"hazzard8e_ch28_table-28-1_p386.webp":[1034,1405,1],"hazzard8e_ch28_table-28-2_p389.webp":[506,363,1],"hazzard8e_ch28_table-28-3_p391.webp":[1533,813,1],"hazzard8e_ch28_table-28-4_p392.webp":[1034,703,1],"hazzard8e_ch29_figure-29-1_p403.webp":[1038,620,1],"hazzard8e_ch2_figure-2-10_p34.webp":[1030,994,1],"hazzard8e_ch2_figure-2-11_p35.webp":[1028,766,1],"hazzard8e_ch2_figure-2-12_p35.webp":[1028,604,1],"hazzard8e_ch2_figure-2-13_p36.webp":[1030,836,1],"hazzard8e_ch2_figure-2-14_p37.webp":[1028,640,1],"hazzard8e_ch2_figure-2-15_p38.webp":[1030,1166,1],"hazzard8e_ch2_figure-2-16_p39.webp":[1028,634,1],"hazzard8e_ch2_figure-2-17_p40.webp":[1030,392,1],"hazzard8e_ch2_figure-2-1_p24.webp":[1326,846,1],"hazzard8e_ch2_figure-2-2_p25.webp":[752,620,1],"hazzard8e_ch2_figure-2-3_p27.webp":[496,1048,1],"hazzard8e_ch2_figure-2-4_p28.webp":[1032,394,1],"hazzard8e_ch2_figure-2-5_p28.webp":[1030,484,1],"hazzard8e_ch2_figure-2-6_p30.webp":[1030,716,1],"hazzard8e_ch2_figure-2-7_p30.webp":[1030,524,1],"hazzard8e_ch2_figure-2-8_p31.webp":[926,774,1],"hazzard8e_ch2_figure-2-9_p32.webp":[1030,514,1],"hazzard8e_ch2_table-2-1_p24.webp":[1241,699,1],"hazzard8e_ch2_table-2-2_p25.webp":[1030,266,1],"hazzard8e_ch2_table-2-3_p29.webp":[496,720,1],"hazzard8e_ch2_table-2-4_p31.webp":[496,626,1],"hazzard8e_ch2_table-2-5_p32.webp":[496,412,1],"hazzard8e_ch2_table-2-6_p33.webp":[496,640,1],"hazzard8e_ch2_table-2-7_p42.webp":[860,1840,1],"hazzard8e_ch30_figure-30-1_p408.webp":[500,514,1],"hazzard8e_ch30_figure-30-2_p409.webp":[496,634,1],"hazzard8e_ch30_figure-30-3_p411.webp":[886,554,1],"hazzard8e_ch30_figure-30-4_p412.webp":[886,538,1],"hazzard8e_ch30_figure-30-5_p412.webp":[1012,542,1],"hazzard8e_ch30_figure-30-6_p417.webp":[498,570,1],"hazzard8e_ch30_figure-30-7_p422.webp":[747,600,1],"hazzard8e_ch30_figure-30-8_p427.webp":[978,640,1],"hazzard8e_ch30_figure-30-9_p428.webp":[886,516,1],"hazzard8e_ch30_table-30-10_p426.webp":[1396,668,1],"hazzard8e_ch30_table-30-11_p427.webp":[498,460,1],"hazzard8e_ch30_table-30-12_p431.webp":[500,1000,1],"hazzard8e_ch30_table-30-13_p433.webp":[500,940,1],"hazzard8e_ch30_table-30-14_p434.webp":[498,350,1],"hazzard8e_ch30_table-30-15_p434.webp":[500,908,1],"hazzard8e_ch30_table-30-1_p409.webp":[498,724,1],"hazzard8e_ch30_table-30-2_p410.webp":[498,400,1],"hazzard8e_ch30_table-30-3_p410.webp":[500,908,1],"hazzard8e_ch30_table-30-4_p413.webp":[498,616,1],"hazzard8e_ch30_table-30-5_p418.webp":[500,960,1],"hazzard8e_ch30_table-30-6_p419.webp":[498,452,1],"hazzard8e_ch30_table-30-7_p420.webp":[498,806,1],"hazzard8e_ch30_table-30-8_p424.webp":[498,308,1],"hazzard8e_ch30_table-30-9_p425.webp":[498,654,1],"hazzard8e_ch31_figure-31-1_p440.webp":[502,650,1],"hazzard8e_ch31_figure-31-2_p440.webp":[502,564,1],"hazzard8e_ch31_figure-31-3_p440.webp":[502,510,1],"hazzard8e_ch31_figure-31-4_p441.webp":[1030,808,1],"hazzard8e_ch31_figure-31-5_p442.webp":[502,1242,1],"hazzard8e_ch31_figure-31-6_p443.webp":[886,476,1],"hazzard8e_ch31_figure-31-7_p443.webp":[1022,848,1],"hazzard8e_ch31_table-31-1_p439.webp":[1026,1310,1],"hazzard8e_ch31_table-31-2_p441.webp":[498,424,1],"hazzard8e_ch31_table-31-3_p445.webp":[500,1184,1],"hazzard8e_ch31_table-31-4_p445.webp":[500,918,1],"hazzard8e_ch31_table-31-5_p446.webp":[500,692,1],"hazzard8e_ch31_table-31-6_p447.webp":[502,1118,1],"hazzard8e_ch31_table-31-7_p448.webp":[500,950,1],"hazzard8e_ch31_table31-5_p446.png":[677,940,1],"hazzard8e_ch32_figure-32-1_p455.webp":[512,584,1],"hazzard8e_ch32_figure-32-2_p455.webp":[512,740,1],"hazzard8e_ch32_figure-32-3_p456.webp":[514,406,1],"hazzard8e_ch32_figure-32-4_p458.webp":[512,398,1],"hazzard8e_ch32_figure-32-5_p459.webp":[512,406,1],"hazzard8e_ch32_figure-32-6_p460.webp":[514,744,1],"hazzard8e_ch32_figure-32-7_p463.webp":[1038,512,1],"hazzard8e_ch32_figure-32-8_p464.webp":[1038,1270,1],"hazzard8e_ch32_figure-32-9_p465.webp":[1038,420,1],"hazzard8e_ch32_table-32-1_p454.webp":[506,409,1],"hazzard8e_ch32_table-32-2_p454.webp":[506,303,1],"hazzard8e_ch32_table-32-3_p454.webp":[506,1359,1],"hazzard8e_ch32_table-32-4_p457.webp":[741,984,1],"hazzard8e_ch32_table-32-5_p460.webp":[506,1038,1],"hazzard8e_ch32_table-32-6_p461.webp":[506,621,1],"hazzard8e_ch32_table-32-7_p465.webp":[506,375,1],"hazzard8e_ch33_table-33-1_p471.webp":[1536,1263,1],"hazzard8e_ch33_table-33-2_p473.webp":[1034,781,1],"hazzard8e_ch33_table-33-3_p475.webp":[506,901,1],"hazzard8e_ch33_table-33-4_p476.webp":[506,469,1],"hazzard8e_ch33_table-33-5_p478.webp":[506,831,1],"hazzard8e_ch33_table-33-6_p480.webp":[1034,832,1],"hazzard8e_ch33_table-33-7_p482.webp":[506,937,1],"hazzard8e_ch33_table-33-8_p484.webp":[506,751,1],"hazzard8e_ch34_figure-34-1_p492.webp":[892,836,1],"hazzard8e_ch34_figure-34-2_p493.webp":[508,552,1],"hazzard8e_ch34_figure-34-3_p493.webp":[508,640,1],"hazzard8e_ch34_figure-34-4_p494.webp":[892,258,1],"hazzard8e_ch34_figure-34-5_p496.webp":[900,1422,1],"hazzard8e_ch34_figure-34-6_p499.webp":[508,544,1],"hazzard8e_ch34_table-34-1_p494.webp":[504,746,1],"hazzard8e_ch34_table-34-2_p494.webp":[508,586,1],"hazzard8e_ch35_figure-35-1_p504.webp":[514,678,1],"hazzard8e_ch35_figure-35-2_p505.webp":[1038,824,1],"hazzard8e_ch35_figure-35-3_p507.webp":[514,442,1],"hazzard8e_ch35_figure-35-4_p509.webp":[1038,272,1],"hazzard8e_ch35_figure-35-5_p512.webp":[1038,1438,1],"hazzard8e_ch35_figure-35-6_p514.webp":[512,1162,1],"hazzard8e_ch35_figure-35-7_p516.webp":[512,840,1],"hazzard8e_ch35_figure-35-8_p520.webp":[1038,614,1],"hazzard8e_ch35_table-35-10_p521.webp":[741,1764,1],"hazzard8e_ch35_table-35-11_p522.webp":[1034,709,1],"hazzard8e_ch35_table-35-1_p506.webp":[506,755,1],"hazzard8e_ch35_table-35-2_p506.webp":[507,729,1],"hazzard8e_ch35_table-35-3_p508.webp":[1034,588,1],"hazzard8e_ch35_table-35-4_p510.webp":[1034,821,1],"hazzard8e_ch35_table-35-5_p513.webp":[507,931,1],"hazzard8e_ch35_table-35-6_p517.webp":[1034,1271,1],"hazzard8e_ch35_table-35-7a_p518.webp":[1034,635,1],"hazzard8e_ch35_table-35-7b_p518.webp":[1034,311,1],"hazzard8e_ch35_table-35-8-continued_p520.webp":[1034,765,1],"hazzard8e_ch35_table-35-8_p519.webp":[1034,1405,1],"hazzard8e_ch35_table-35-9_p521.webp":[506,871,1],"hazzard8e_ch36_figure-36-1_p529.webp":[506,368,1],"hazzard8e_ch36_figure-36-2_p531.webp":[861,1700,1],"hazzard8e_ch36_figure-36-3_p535.webp":[892,1056,1],"hazzard8e_ch36_figure-36-4_p543.webp":[1624,2106,1],"hazzard8e_ch36_figure-36-5_p544.webp":[892,372,1],"hazzard8e_ch36_figure-36-6_p544.webp":[892,336,1],"hazzard8e_ch36_figure-36-7_p545.webp":[892,424,1],"hazzard8e_ch36_table-36-1_p528.webp":[1028,815,1],"hazzard8e_ch36_table-36-2_p532.webp":[500,894,1],"hazzard8e_ch36_table-36-3_p536.webp":[1039,696,1],"hazzard8e_ch36_table-36-4_p537.webp":[500,386,1],"hazzard8e_ch36_table-36-5_p538.webp":[500,1012,1],"hazzard8e_ch36_table-36-6_p542.webp":[500,1130,1],"hazzard8e_ch37_figure-37-1_p548.webp":[1038,1088,1],"hazzard8e_ch37_figure-37-2_p550.webp":[512,588,1],"hazzard8e_ch37_table-37-1_p549.webp":[506,351,1],"hazzard8e_ch37_table-37-2_p550.webp":[506,657,1],"hazzard8e_ch37_table-37-3_p552.webp":[506,555,1],"hazzard8e_ch38_figure-38-1_p556.webp":[888,724,1],"hazzard8e_ch38_figure-38-2_p556.webp":[504,576,1],"hazzard8e_ch38_figure-38-3_p557.webp":[890,482,1],"hazzard8e_ch38_figure-38-4_p557.webp":[890,584,1],"hazzard8e_ch38_figure-38-5_p559.webp":[964,866,1],"hazzard8e_ch38_table-38-1_p558.webp":[500,1392,1],"hazzard8e_ch38_table-38-2_p560.webp":[1030,1024,1],"hazzard8e_ch38_table-38-3_p561.webp":[1030,468,1],"hazzard8e_ch38_table-38-4_p562.webp":[502,1040,1],"hazzard8e_ch38_table-38-5_p563.webp":[1030,848,1],"hazzard8e_ch38_table-38-6-continued_p565.webp":[1030,482,1],"hazzard8e_ch38_table-38-6_p564.webp":[1030,1388,1],"hazzard8e_ch38_table-38-7_p566.webp":[500,520,1],"hazzard8e_ch39_figure-39-1_p577.webp":[954,1380,1],"hazzard8e_ch39_table-39-1_p581.webp":[1032,1032,1],"hazzard8e_ch39_table-39-2_p583.webp":[498,648,1],"hazzard8e_ch39_table-39-3_p583.webp":[744,1134,1],"hazzard8e_ch39_table-39-4_p583.webp":[502,338,1],"hazzard8e_ch39_table-39-5_p585.webp":[500,690,1],"hazzard8e_ch39_table-39-6_p585.webp":[502,480,1],"hazzard8e_ch39_table-39-7_p587.webp":[1032,376,1],"hazzard8e_ch39_table39-1_p581.png":[1400,1400,1],"hazzard8e_ch3_figure-3-1_p48.webp":[1030,814,1],"hazzard8e_ch3_figure-3-2_p50.webp":[1030,562,1],"hazzard8e_ch3_figure-3-3_p53.webp":[496,694,1],"hazzard8e_ch3_figure-3-4a_p54.webp":[1030,834,1],"hazzard8e_ch3_figure-3-4b_p54.webp":[1030,536,1],"hazzard8e_ch3_figure-3-5_p55.webp":[1028,842,1],"hazzard8e_ch3_figure-3-6_p56.webp":[1024,518,1],"hazzard8e_ch3_figure-3-7_p57.webp":[1028,1138,1],"hazzard8e_ch3_figure-3-8_p59.webp":[1028,584,1],"hazzard8e_ch3_table-3-1_p49.webp":[496,616,1],"hazzard8e_ch3_table-3-2_p51.webp":[496,1072,1],"hazzard8e_ch3_table-3-3_p56.webp":[496,468,1],"hazzard8e_ch40_figure-40-1_p594.webp":[508,326,1],"hazzard8e_ch40_figure-40-2_p595.webp":[894,350,1],"hazzard8e_ch40_figure-40-3_p595.webp":[894,356,1],"hazzard8e_ch40_figure-40-4_p596.webp":[892,1172,1],"hazzard8e_ch40_figure-40-5_p598.webp":[1028,534,1],"hazzard8e_ch40_figure-40-6_p599.webp":[502,554,1],"hazzard8e_ch40_figure-40-7_p600.webp":[892,406,1],"hazzard8e_ch40_table-40-1_p594.webp":[496,1004,1],"hazzard8e_ch40_table-40-2_p594.webp":[496,260,1],"hazzard8e_ch40_table-40-3_p598.webp":[496,780,1],"hazzard8e_ch40_table-40-4_p601.webp":[498,684,1],"hazzard8e_ch40_table-40-5_p602.webp":[496,276,1],"hazzard8e_ch41_figure-41-1_p606.webp":[1038,696,1],"hazzard8e_ch41_figure-41-2_p607.webp":[1019,498,1],"hazzard8e_ch41_figure-41-3_p608.webp":[1038,712,1],"hazzard8e_ch41_figure-41-4_p609.webp":[1019,1152,1],"hazzard8e_ch41_table-41-1_p610.webp":[1034,725,1],"hazzard8e_ch42_figure42-1.png":[759,900,1],"hazzard8e_ch42_figure42-2.png":[1346,873,1],"hazzard8e_ch42_figure42-3.png":[1346,811,1],"hazzard8e_ch42_figure42-4.png":[1240,1098,1],"hazzard8e_ch42_figure42-5.png":[1119,742,1],"hazzard8e_ch42_table42-3_p621.png":[1800,1063,1],"hazzard8e_ch42_table42-3_p622.png":[1800,681,1],"hazzard8e_ch43_figure43-1.png":[1265,804,1],"hazzard8e_ch43_figure43-2.png":[768,794,1],"hazzard8e_ch43_figure43-3.png":[718,1945,1],"hazzard8e_ch43_figure43-4.png":[723,1195,1],"hazzard8e_ch43_table43-1_p635.png":[2068,2812,1],"hazzard8e_ch43_table43-3_p638.png":[2345,1130,1],"hazzard8e_ch44_figure44-1.png":[723,690,1],"hazzard8e_ch44_figure44-10.png":[1304,680,1],"hazzard8e_ch44_figure44-2.png":[1346,379,1],"hazzard8e_ch44_figure44-3.png":[1427,1084,1],"hazzard8e_ch44_figure44-4.png":[729,723,1],"hazzard8e_ch44_figure44-5.png":[1346,1120,1],"hazzard8e_ch44_figure44-6.png":[1567,1834,1],"hazzard8e_ch44_figure44-7.png":[1559,1218,1],"hazzard8e_ch44_figure44-8.png":[1850,1067,1],"hazzard8e_ch44_figure44-9.png":[1122,500,1],"hazzard8e_ch44_table44-1_p646.png":[1512,676,1],"hazzard8e_ch44_table44-4_p659.png":[1298,616,1],"hazzard8e_ch44_table44-5_p660.png":[2324,2252,1],"hazzard8e_ch45_figure45-1.png":[1240,1179,1],"hazzard8e_ch45_figure45-2.png":[701,1924,1],"hazzard8e_ch45_table45-1_p667.png":[1562,746,1],"hazzard8e_ch46_figure46-1a.png":[1132,1411],"hazzard8e_ch46_figure46-1b.png":[1176,1639],"hazzard8e_ch46_figure46-2.png":[1184,888],"hazzard8e_ch46_figure46-3.png":[1089,1325],"hazzard8e_ch46_figure46-4.png":[1227,1721,1],"hazzard8e_ch47_figure47-1.png":[1277,944,1],"hazzard8e_ch47_figure47-2.png":[1444,1884,1],"hazzard8e_ch47_figure47-3.png":[1247,1104,1],"hazzard8e_ch48_figure-48-1_p723.webp":[894,436,1],"hazzard8e_ch48_table-48-1_p720.webp":[1533,1032,1],"hazzard8e_ch48_table-48-2_p721.webp":[1028,520,1],"hazzard8e_ch48_table-48-3_p724.webp":[1533,1647,1],"hazzard8e_ch48_table-48-4_p725.webp":[1028,511,1],"hazzard8e_ch49_figure-49-1_p731.webp":[884,1096,1],"hazzard8e_ch49_figure-49-2_p733.webp":[974,336,1],"hazzard8e_ch49_table-49-1_p730.webp":[500,252,1],"hazzard8e_ch49_table-49-2_p732.webp":[1032,292,1],"hazzard8e_ch49_table-49-3_p734.webp":[504,228,1],"hazzard8e_ch49_table-49-4_p735.webp":[500,208,1],"hazzard8e_ch49_table-49-5_p736.webp":[502,640,1],"hazzard8e_ch4_figure-4-1_p66.webp":[496,438,1],"hazzard8e_ch4_figure-4-2_p67.webp":[1028,788,1],"hazzard8e_ch4_figure-4-3_p69.webp":[1028,698,1],"hazzard8e_ch4_figure-4-4_p72.webp":[753,666,1],"hazzard8e_ch4_figure-4-5_p74.webp":[1030,436,1],"hazzard8e_ch4_figure-4-6_p74.webp":[496,500,1],"hazzard8e_ch4_figure-4-7_p75.webp":[1028,770,1],"hazzard8e_ch4_figure-4-8_p77.webp":[1028,606,1],"hazzard8e_ch4_table-4-1_p72.webp":[496,252,1],"hazzard8e_ch4_table-4-2_p73.webp":[1028,376,1],"hazzard8e_ch4_table-4-3_p73.webp":[1028,420,1],"hazzard8e_ch50_figure-50-1_p747.webp":[990,812,1],"hazzard8e_ch50_figure-50-2_p748.webp":[884,582,1],"hazzard8e_ch50_figure-50-3_p748.webp":[498,590,1],"hazzard8e_ch50_figure-50-4_p751.webp":[884,828,1],"hazzard8e_ch50_table-50-1_p742.webp":[500,646,1],"hazzard8e_ch50_table-50-2-continued_p744.webp":[1404,580,1],"hazzard8e_ch50_table-50-2_p743.webp":[1448,954,1],"hazzard8e_ch50_table-50-3_p745.webp":[1030,610,1],"hazzard8e_ch50_table-50-4_p750.webp":[502,372,1],"hazzard8e_ch50_table-50-5_p750.webp":[502,636,1],"hazzard8e_ch50_table-50-6_p752.webp":[500,454,1],"hazzard8e_ch50_table-50-7_p753.webp":[1032,814,1],"hazzard8e_ch50_table-50-8_p754.webp":[1030,1394,1],"hazzard8e_ch50_table-50-9_p755.webp":[1030,342,1],"hazzard8e_ch50_table50-2_p743.png":[1894,1289,1],"hazzard8e_ch50_table50-2_p744.png":[1969,797,1],"hazzard8e_ch51_figure51-1.png":[1340,916,1],"hazzard8e_ch51_figure51-2.png":[1340,1116,1],"hazzard8e_ch51_figure51-3.png":[1383,1190,1],"hazzard8e_ch51_figure51-4.png":[1346,1073,1],"hazzard8e_ch51_figure51-5.png":[1405,982,1],"hazzard8e_ch51_figure51-6.png":[1340,945,1],"hazzard8e_ch51_figure51-7.png":[1546,1146,1],"hazzard8e_ch51_table51-1_p760.png":[762,337,1],"hazzard8e_ch51_table51-2_p764.png":[765,1122,1],"hazzard8e_ch51_table51-3_p769.png":[748,1138,1],"hazzard8e_ch51_table51-5_p774.png":[1385,1807,1],"hazzard8e_ch51_table51-5b_p775.png":[1557,1105,1],"hazzard8e_ch52_figure52-1.png":[767,1149,1],"hazzard8e_ch52_figure52-2.png":[767,1207,1],"hazzard8e_ch52_figure52-3.png":[765,1276,1],"hazzard8e_ch52_figure52-4.png":[1340,2104,1],"hazzard8e_ch52_figure52-5.png":[1557,1123,1],"hazzard8e_ch53_figure-53-1_p794.webp":[888,360,1],"hazzard8e_ch53_figure-53-2_p795.webp":[884,454,1],"hazzard8e_ch53_figure-53-3_p796.webp":[958,640,1],"hazzard8e_ch53_figure-53-4_p799.webp":[886,506,1],"hazzard8e_ch53_figure-53-5_p800.webp":[502,506,1],"hazzard8e_ch53_table-53-1_p802.webp":[1032,920,1],"hazzard8e_ch54_figure-54-1_p806.webp":[512,502,1],"hazzard8e_ch54_figure-54-2_p807.webp":[1038,582,1],"hazzard8e_ch54_table-54-1_p808.webp":[1034,541,1],"hazzard8e_ch54_table-54-2_p808.webp":[506,347,1],"hazzard8e_ch54_table-54-3_p813.webp":[506,899,1],"hazzard8e_ch55_figure55-1.png":[1346,405,1],"hazzard8e_ch55_figure55-2.png":[1340,817,1],"hazzard8e_ch55_figure55-3.png":[1340,877,1],"hazzard8e_ch55_table55-4_p823.png":[1305,1453,1],"hazzard8e_ch55_table55-5_p828.png":[1572,1677,1],"hazzard8e_ch56_figure-56-1_p836.webp":[892,506,1],"hazzard8e_ch56_figure-56-2_p837.webp":[996,720,1],"hazzard8e_ch56_figure-56-3_p838.webp":[508,406,1],"hazzard8e_ch56_table-56-1_p838.webp":[496,416,1],"hazzard8e_ch56_table-56-2_p845.webp":[498,620,1],"hazzard8e_ch56_table-56-3_p846.webp":[496,546,1],"hazzard8e_ch56_table-56-4_p848.webp":[498,426,1],"hazzard8e_ch56_table-56-5_p850.webp":[1024,630,1],"hazzard8e_ch57_figure57-1.png":[750,976,1],"hazzard8e_ch57_figure57-2.png":[768,765,1],"hazzard8e_ch57_figure57-3.png":[1338,1237,1],"hazzard8e_ch57_table57-2_p857.png":[1796,1409,1],"hazzard8e_ch57_table57-2_p858.png":[1745,1427,1],"hazzard8e_ch57_table57-3_p863.png":[1800,1638,1],"hazzard8e_ch57_table57-3_p864.png":[2140,1373,1],"hazzard8e_ch57_table57-3_p865.png":[2159,1577,1],"hazzard8e_ch57_table57-3_p866.png":[1790,1418,1],"hazzard8e_ch58_figure58-1.png":[1390,1795,1],"hazzard8e_ch58_figure58-2.png":[1346,1647,1],"hazzard8e_ch59_figure59-1.png":[1265,1440,1],"hazzard8e_ch59_figure59-2.png":[1278,2440,1],"hazzard8e_ch59_figure59-3.png":[1505,1217,1],"hazzard8e_ch59_table59-4_p903.png":[1298,938,1],"hazzard8e_ch59_table59-7_p912.png":[2091,1230,1],"hazzard8e_ch59_table59-7_p913.png":[2098,1624,1],"hazzard8e_ch59_table59-x_p914.png":[2085,1105,1],"hazzard8e_ch5_figure-5-1_p84.webp":[496,908,1],"hazzard8e_ch5_figure-5-2_p85.webp":[496,934,1],"hazzard8e_ch5_figure-5-3_p86.webp":[496,882,1],"hazzard8e_ch5_figure-5-4_p87.webp":[500,516,1],"hazzard8e_ch5_figure-5-5_p90.webp":[496,488,1],"hazzard8e_ch5_figure-5-6_p93.webp":[1028,902,1],"hazzard8e_ch5_table-5-1_p88.webp":[1024,1182,1],"hazzard8e_ch61_figure61-1.png":[700,1300,1],"hazzard8e_ch61_figure61-2.png":[1244,775,1],"hazzard8e_ch62_figure-62-1_p955.webp":[1014,976,1],"hazzard8e_ch62_figure-62-2_p956.webp":[948,1372,1],"hazzard8e_ch62_figure-62-3_p966.webp":[954,832,1],"hazzard8e_ch62_figure-62-4_p969.webp":[504,680,1],"hazzard8e_ch62_figure-62-5_p970.webp":[890,710,1],"hazzard8e_ch62_table-62-1_p961.webp":[502,724,1],"hazzard8e_ch63_figure63-1.png":[1261,966,1],"hazzard8e_ch63_figure63-2.png":[1343,626,1],"hazzard8e_ch63_figure63-3.png":[767,635,1],"hazzard8e_ch63_table63-5_p993.png":[1306,874,1],"hazzard8e_ch64_figure-64-1_p998.webp":[504,1016,1],"hazzard8e_ch64_figure-64-2_p999.webp":[502,926,1],"hazzard8e_ch64_figure-64-3_p1002.webp":[888,1068,1],"hazzard8e_ch64_figure-64-4_p1003.webp":[504,674,1],"hazzard8e_ch64_figure-64-5_p1003.webp":[890,666,1],"hazzard8e_ch64_table-64-1_p1001.webp":[1030,1226,1],"hazzard8e_ch65_figure65-1.png":[1396,643,1],"hazzard8e_ch65_figure65-2.png":[1200,1685,1],"hazzard8e_ch65_figure65-2a_p1010.png":[1331,1876,1],"hazzard8e_ch65_figure65-3.png":[1150,1625,1],"hazzard8e_ch65_figure65-4.png":[750,519,1],"hazzard8e_ch65_table65-1_p1017.png":[1273,2248,1],"hazzard8e_ch66_figure-66-1_p1022.webp":[506,514,1],"hazzard8e_ch66_figure-66-2_p1023.webp":[890,408,1],"hazzard8e_ch66_figure-66-3_p1023.webp":[890,700,1],"hazzard8e_ch66_table-66-1_p1031.webp":[500,832,1],"hazzard8e_ch67_figure-67-1_p1046.webp":[922,596,1],"hazzard8e_ch67_table-67-1_p1048.webp":[502,328,1],"hazzard8e_ch67_table-67-2_p1049.webp":[1034,710,1],"hazzard8e_ch67_table-67-3_p1051.webp":[1032,948,1],"hazzard8e_ch67_table-67-4_p1052.webp":[504,828,1],"hazzard8e_ch67_table-67-5_p1053.webp":[1032,590,1],"hazzard8e_ch68_figure68-1.png":[1356,1106,1],"hazzard8e_ch68_table68-1_p1056.png":[641,516,1],"hazzard8e_ch68_table68-2_p1056.png":[641,687,1],"hazzard8e_ch68_table68-3_p1059.png":[1290,764,1],"hazzard8e_ch68_table68-4_p1059.png":[1302,588,1],"hazzard8e_ch68_table68-5_p1060.png":[642,458,1],"hazzard8e_ch68_table68-6_p1061.png":[1292,1155,1],"hazzard8e_ch68_table68-7_p1063.png":[1293,872,1],"hazzard8e_ch68_table68-8_p1063.png":[1307,884,1],"hazzard8e_ch68_table68-8_p1064.png":[1301,1153,1],"hazzard8e_ch69_figure-69-1_p1072.webp":[888,600,1],"hazzard8e_ch69_figure-69-2_p1073.webp":[500,360,1],"hazzard8e_ch69_table-69-1_p1074.webp":[502,378,1],"hazzard8e_ch6_figure-6-1_p96.webp":[1024,660,1],"hazzard8e_ch6_figure-6-2_p97.webp":[932,824,1],"hazzard8e_ch6_figure-6-3_p98.webp":[496,416,1],"hazzard8e_ch6_figure-6-4_p101.webp":[1028,634,1],"hazzard8e_ch6_table-6-1_p103.webp":[1028,834,1],"hazzard8e_ch6_table-6-2_p104.webp":[1024,746,1],"hazzard8e_ch70_figure-70-1_p1078.webp":[888,412,1],"hazzard8e_ch70_figure-70-2_p1080.webp":[888,380,1],"hazzard8e_ch70_figure-70-3_p1082.webp":[892,652,1],"hazzard8e_ch70_figure-70-4_p1083.webp":[890,298,1],"hazzard8e_ch71_table-71-1_p1090.webp":[507,667,1],"hazzard8e_ch71_table-71-2_p1090.webp":[506,195,1],"hazzard8e_ch71_table-71-3_p1091.webp":[506,465,1],"hazzard8e_ch71_table-71-4_p1091.webp":[506,428,1],"hazzard8e_ch71_table-71-5_p1091.webp":[507,587,1],"hazzard8e_ch71_table-71-6_p1092.webp":[506,587,1],"hazzard8e_ch71_table-71-7_p1094.webp":[507,811,1],"hazzard8e_ch71_table-71-8_p1095.webp":[1034,591,1],"hazzard8e_ch72_figure-72-1_p1101.webp":[884,650,1],"hazzard8e_ch72_table-72-1_p1099.webp":[500,804,1],"hazzard8e_ch72_table-72-2_p1100.webp":[1028,646,1],"hazzard8e_ch72_table-72-3_p1102.webp":[500,768,1],"hazzard8e_ch72_table-72-4_p1104.webp":[1028,980,1],"hazzard8e_ch72_table-72-5_p1107.webp":[1028,804,1],"hazzard8e_ch72_table-72-6_p1108.webp":[500,874,1],"hazzard8e_ch72_table-72-7_p1108.webp":[498,792,1],"hazzard8e_ch72_table-72-8_p1109.webp":[1028,734,1],"hazzard8e_ch73_fig73_1_p1119.png":[1237,632,1],"hazzard8e_ch73_fig73_2_p1120.png":[1239,615,1],"hazzard8e_ch73_fig73_3_p1121.png":[695,1328,1],"hazzard8e_ch73_figure-73-1_p1119.webp":[886,450,1],"hazzard8e_ch73_figure-73-2_p1120.webp":[888,438,1],"hazzard8e_ch73_figure-73-3_p1121.webp":[504,956,1],"hazzard8e_ch73_figure-73-4_p1122.webp":[986,756,1],"hazzard8e_ch73_figure-73-5_p1124.webp":[980,752,1],"hazzard8e_ch73_figure-73-6_p1126.webp":[502,526,1],"hazzard8e_ch73_figure-73-7_p1127.webp":[990,760,1],"hazzard8e_ch73_figure-73-8_p1128.webp":[990,830,1],"hazzard8e_ch73_figure-73-9_p1128.webp":[888,506,1],"hazzard8e_ch73_table-73-1_p1116.webp":[504,318,1],"hazzard8e_ch73_table-73-2_p1121.webp":[502,304,1],"hazzard8e_ch73_table-73-3_p1126.webp":[1028,460,1],"hazzard8e_ch73_table-73-4_p1129.webp":[1034,630,1],"hazzard8e_ch73_table73_1_p1116.png":[698,443,1],"hazzard8e_ch73_table73_2_p1121.png":[698,421,1],"hazzard8e_ch74_figure-74-1_p1134.webp":[888,470,1],"hazzard8e_ch74_figure-74-2_p1135.webp":[886,488,1],"hazzard8e_ch74_figure-74-3_p1136.webp":[886,520,1],"hazzard8e_ch74_figure-74-4_p1137.webp":[886,520,1],"hazzard8e_ch74_figure-74-5_p1139.webp":[938,938,1],"hazzard8e_ch74_figure-74-6_p1142.webp":[906,578,1],"hazzard8e_ch74_figure74-5_p1139.png":[1283,1349,1],"hazzard8e_ch74_table-74-1_p1138.webp":[1028,376,1],"hazzard8e_ch75_figure75-1.png":[1346,653,1],"hazzard8e_ch75_table75-12_p1160.png":[1562,397,1],"hazzard8e_ch75_table75-15_p1161.png":[767,693,1],"hazzard8e_ch75_table75-3_p1153.png":[1562,658,1],"hazzard8e_ch75_table75-4_p1154.png":[763,923,1],"hazzard8e_ch75_table75-6_p1155.png":[752,795,1],"hazzard8e_ch76_figure76-1.png":[1346,801,1],"hazzard8e_ch76_figure76-2.png":[1346,969,1],"hazzard8e_ch76_figure76-3.png":[1346,595,1],"hazzard8e_ch76_figure76-4.png":[1481,1053,1],"hazzard8e_ch76_figure76-5.png":[768,643,1],"hazzard8e_ch76_figure76-6.png":[771,762,1],"hazzard8e_ch76_table76-10_p1178.png":[635,463,1],"hazzard8e_ch76_table76-11_p1185.png":[1199,1514,1],"hazzard8e_ch76_table76-11_p1186.png":[1195,930,1],"hazzard8e_ch76_table76-1_p1166.png":[640,895,1],"hazzard8e_ch76_table76-2_p1168.png":[1300,588,1],"hazzard8e_ch76_table76-3_p1171.png":[641,1145,1],"hazzard8e_ch76_table76-4_p1172.png":[645,1175,1],"hazzard8e_ch76_table76-6_p1174.png":[634,1713,1],"hazzard8e_ch76_table76-7_p1175.png":[630,845,1],"hazzard8e_ch76_table76-8_p1177.png":[641,1490,1],"hazzard8e_ch76_table76-9_p1178.png":[660,391,1],"hazzard8e_ch77_figure77-1a.png":[1508,495,1],"hazzard8e_ch77_figure77-1b.png":[1346,690,1],"hazzard8e_ch77_figure77-1c.png":[1346,649,1],"hazzard8e_ch77_figure77-1d.png":[1344,696,1],"hazzard8e_ch77_figure77-2a.png":[787,790,1],"hazzard8e_ch77_figure77-2b.png":[774,813,1],"hazzard8e_ch77_figure77-3a.png":[766,630,1],"hazzard8e_ch77_figure77-3b.png":[766,623,1],"hazzard8e_ch77_figure77-4a.png":[751,594,1],"hazzard8e_ch77_figure77-4b.png":[775,630,1],"hazzard8e_ch77_figure77-4c.png":[822,577,1],"hazzard8e_ch77_figure77-4d.png":[1352,751,1],"hazzard8e_ch77_figure77-4e.png":[772,597,1],"hazzard8e_ch77_figure77-4f.png":[757,426,1],"hazzard8e_ch77_figure77-5a.png":[752,816,1],"hazzard8e_ch77_figure77-5b.png":[775,816,1],"hazzard8e_ch77_table77-10_p1206.png":[742,1365,1],"hazzard8e_ch77_table77-1_p1194.png":[751,540,1],"hazzard8e_ch77_table77-2_p1194.png":[754,495,1],"hazzard8e_ch77_table77-3_p1197.png":[769,474,1],"hazzard8e_ch77_table77-4_p1199.png":[766,480,1],"hazzard8e_ch77_table77-5_p1199.png":[766,1150,1],"hazzard8e_ch77_table77-6_p1201.png":[766,550,1],"hazzard8e_ch77_table77-7_p1202.png":[742,1653,1],"hazzard8e_ch77_table77-8_p1203.png":[766,1353,1],"hazzard8e_ch77_table77-9_p1204.png":[2152,1466,1],"hazzard8e_ch77_table77-9_p1205.png":[2152,1616,1],"hazzard8e_ch78_figure-78-1_p1211.webp":[886,562,1],"hazzard8e_ch78_table-78-1_p1213.webp":[498,204,1],"hazzard8e_ch78_table-78-2_p1216.webp":[498,268,1],"hazzard8e_ch79_figure-79-1_p1220.webp":[888,706,1],"hazzard8e_ch79_figure-79-2_p1224.webp":[888,562,1],"hazzard8e_ch79_table-79-1_p1221.webp":[502,310,1],"hazzard8e_ch79_table-79-2_p1221.webp":[502,304,1],"hazzard8e_ch79_table-79-3_p1225.webp":[502,458,1],"hazzard8e_ch79_table-79-4_p1226.webp":[1030,854,1],"hazzard8e_ch7_table-7-1_p112.webp":[500,528,1],"hazzard8e_ch7_table-7-2_p112.webp":[500,274,1],"hazzard8e_ch7_table-7-3_p114.webp":[1028,595,1],"hazzard8e_ch7_table-7-4_p115.webp":[1028,685,1],"hazzard8e_ch80_figure-80-1_p1230.webp":[504,406,1],"hazzard8e_ch80_figure-80-2_p1232.webp":[890,754,1],"hazzard8e_ch81_figure81-1.png":[829,576,1],"hazzard8e_ch81_figure81-2.png":[1468,1230,1],"hazzard8e_ch81_table81-10_p1249.png":[2097,1416,1],"hazzard8e_ch81_table81-10_p1250.png":[2090,1575,1],"hazzard8e_ch81_table81-10_p1251.png":[2095,1542,1],"hazzard8e_ch81_table81-10_p1252.png":[2089,1133,1],"hazzard8e_ch81_table81-14_p1263.png":[2064,2270,1],"hazzard8e_ch81_table81-1_p1238.png":[1147,1360,1],"hazzard8e_ch81_table81-2_p1239.png":[714,1809,1],"hazzard8e_ch81_table81-3_p1242.png":[1302,732,1],"hazzard8e_ch81_table81-5_p1244.png":[1146,1041,1],"hazzard8e_ch81_table81-6_p1245.png":[1299,1005,1],"hazzard8e_ch81_table81-7_p1246.png":[1440,1884,1],"hazzard8e_ch82_cockcroft-gault-equation_p1268.webp":[490,70],"hazzard8e_ch82_figure-82-1_p1268.webp":[506,528,1],"hazzard8e_ch82_figure-82-2_p1272.webp":[506,378,1],"hazzard8e_ch82_table-82-1_p1269.webp":[502,346,1],"hazzard8e_ch82_table-82-2_p1269.webp":[504,298,1],"hazzard8e_ch82_table-82-3_p1275.webp":[498,318,1],"hazzard8e_ch83_figure83-1.png":[1405,1139,1],"hazzard8e_ch83_figure83-2.png":[1434,804,1],"hazzard8e_ch83_figure83-3.png":[1551,1187,1],"hazzard8e_ch83_figure83-4.png":[1338,630,1],"hazzard8e_ch83_figure83-5.png":[766,657,1],"hazzard8e_ch83_table83-1_p1281.png":[1298,1617,1],"hazzard8e_ch83_table83-1_p1282.png":[1548,726,1],"hazzard8e_ch83_table83-2_p1284.png":[639,1558,1],"hazzard8e_ch83_table83-3_p1288.png":[638,623,1],"hazzard8e_ch84_figure-84-1_p1300.webp":[884,710,1],"hazzard8e_ch84_figure-84-2_p1304.webp":[500,370,1],"hazzard8e_ch84_figure-84-3_p1305.webp":[496,422,1],"hazzard8e_ch84_figure-84-4_p1308.webp":[498,432,1],"hazzard8e_ch84_figure-84-5_p1312.webp":[500,1214,1],"hazzard8e_ch84_table-84-10_p1307.webp":[1030,390,1],"hazzard8e_ch84_table-84-11_p1309.webp":[500,198,1],"hazzard8e_ch84_table-84-12_p1309.webp":[500,240,1],"hazzard8e_ch84_table-84-13_p1311.webp":[1030,648,1],"hazzard8e_ch84_table-84-14_p1311.webp":[498,252,1],"hazzard8e_ch84_table-84-15_p1312.webp":[498,464,1],"hazzard8e_ch84_table-84-1_p1301.webp":[1030,380,1],"hazzard8e_ch84_table-84-2_p1301.webp":[498,388,1],"hazzard8e_ch84_table-84-3_p1301.webp":[500,288,1],"hazzard8e_ch84_table-84-4_p1302.webp":[498,338,1],"hazzard8e_ch84_table-84-5_p1304.webp":[500,248,1],"hazzard8e_ch84_table-84-6_p1305.webp":[498,194,1],"hazzard8e_ch84_table-84-7_p1305.webp":[498,306,1],"hazzard8e_ch84_table-84-8_p1306.webp":[498,316,1],"hazzard8e_ch84_table-84-9_p1306.webp":[500,386,1],"hazzard8e_ch85_figure-85-10_p1323.webp":[938,678,1],"hazzard8e_ch85_figure-85-11_p1325.webp":[504,440,1],"hazzard8e_ch85_figure-85-12_p1325.webp":[892,500,1],"hazzard8e_ch85_figure-85-13_p1326.webp":[506,424,1],"hazzard8e_ch85_figure-85-14_p1326.webp":[508,394,1],"hazzard8e_ch85_figure-85-15_p1326.webp":[890,446,1],"hazzard8e_ch85_figure-85-16_p1327.webp":[508,718,1],"hazzard8e_ch85_figure-85-17_p1330.webp":[892,654,1],"hazzard8e_ch85_figure-85-18_p1330.webp":[508,582,1],"hazzard8e_ch85_figure-85-19_p1331.webp":[1032,978,1],"hazzard8e_ch85_figure-85-1_p1317.webp":[890,418,1],"hazzard8e_ch85_figure-85-20_p1333.webp":[892,464,1],"hazzard8e_ch85_figure-85-2_p1318.webp":[890,420,1],"hazzard8e_ch85_figure-85-3_p1318.webp":[988,574,1],"hazzard8e_ch85_figure-85-4_p1319.webp":[938,546,1],"hazzard8e_ch85_figure-85-5_p1320.webp":[890,544,1],"hazzard8e_ch85_figure-85-6_p1320.webp":[920,604,1],"hazzard8e_ch85_figure-85-7_p1321.webp":[890,632,1],"hazzard8e_ch85_figure-85-8_p1321.webp":[504,568,1],"hazzard8e_ch85_figure-85-9_p1322.webp":[1034,570,1],"hazzard8e_ch85_table-85-1_p1316.webp":[504,458,1],"hazzard8e_ch85_table-85-2_p1316.webp":[504,314,1],"hazzard8e_ch85_table-85-3_p1317.webp":[502,394,1],"hazzard8e_ch85_table-85-4_p1321.webp":[504,466,1],"hazzard8e_ch85_table-85-5_p1328.webp":[1036,662,1],"hazzard8e_ch85_table-85-6_p1329.webp":[1036,500,1],"hazzard8e_ch85_table-85-7_p1332.webp":[504,382,1],"hazzard8e_ch85_table-85-8_p1334.webp":[1036,310,1],"hazzard8e_ch85_table-85-9_p1335.webp":[1036,794,1],"hazzard8e_ch85_table85-2_p1316.png":[682,418,1],"hazzard8e_ch86_figure-86-1_p1340.webp":[890,692,1],"hazzard8e_ch86_figure-86-2_p1346.webp":[508,1086,1],"hazzard8e_ch86_figure-86-3_p1347.webp":[1038,1414,1],"hazzard8e_ch86_figure-86-4_p1350.webp":[884,432,1],"hazzard8e_ch86_table-86-1_p1338.webp":[502,251,1],"hazzard8e_ch86_table-86-2_p1338.webp":[502,360,1],"hazzard8e_ch86_table-86-3_p1339.webp":[1542,966,1],"hazzard8e_ch86_table-86-4_p1341.webp":[1033,556,1],"hazzard8e_ch86_table-86-5_p1344.webp":[502,255,1],"hazzard8e_ch86_table-86-6_p1345.webp":[1554,501,1],"hazzard8e_ch86_table-86-7_p1348.webp":[503,276,1],"hazzard8e_ch86_table-86-8_p1348.webp":[502,390,1],"hazzard8e_ch86_table-86-9_p1350.webp":[1536,489,1],"hazzard8e_ch87_figure87-1.png":[765,992,1],"hazzard8e_ch87_figure87-2.png":[1554,999,1],"hazzard8e_ch87_figure87-3.png":[1340,1310,1],"hazzard8e_ch87_figure87-4.png":[989,1268,1],"hazzard8e_ch87_figure87-5.png":[830,1015,1],"hazzard8e_ch87_figure87-6.png":[1444,1432,1],"hazzard8e_ch87_table87-4_p1356.png":[767,842,1],"hazzard8e_ch87_table87-9_p1373.png":[2097,1325,1],"hazzard8e_ch87_table87-9_p1374.png":[2083,1077,1],"hazzard8e_ch88_figure88-1.png":[1389,711,1],"hazzard8e_ch88_figure88-2.png":[1431,951,1],"hazzard8e_ch88_figure88-3.png":[1581,1104,1],"hazzard8e_ch88_table88-1_p1387.png":[742,728,1],"hazzard8e_ch88_table88-2_p1389.png":[1454,1014,1],"hazzard8e_ch89_figure-89-1_p1396.webp":[890,448,1],"hazzard8e_ch89_figure-89-2_p1397.webp":[894,630,1],"hazzard8e_ch89_figure-89-3_p1398.webp":[888,932,1],"hazzard8e_ch89_figure-89-4_p1401.webp":[502,426,1],"hazzard8e_ch89_figure-89-5_p1401.webp":[894,464,1],"hazzard8e_ch89_table-89-1_p1398.webp":[1028,228,1],"hazzard8e_ch89_table-89-2_p1402.webp":[1028,606,1],"hazzard8e_ch89_table-89-3_p1403.webp":[502,902,1],"hazzard8e_ch89_table-89-4_p1404.webp":[1028,1152,1],"hazzard8e_ch89_table-89-5_p1405.webp":[1030,360,1],"hazzard8e_ch89_table89-4_p1404.png":[1390,1553,1],"hazzard8e_ch8_figure-8-1_p118.webp":[500,350,1],"hazzard8e_ch8_figure-8-2_p124.webp":[966,858,1],"hazzard8e_ch8_table-8-1_p119.webp":[1032,294,1],"hazzard8e_ch8_table-8-2_p120.webp":[504,914,1],"hazzard8e_ch8_table-8-3_p121.webp":[504,768,1],"hazzard8e_ch8_table-8-4_p122.webp":[1036,1262,1],"hazzard8e_ch8_table-8-5_p125.webp":[1032,1072,1],"hazzard8e_ch8_table-8-6_p126.webp":[1028,648,1],"hazzard8e_ch8_table-8-7_p128.webp":[1028,696,1],"hazzard8e_ch8_table-8-8_p129.webp":[1032,232,1],"hazzard8e_ch90_figure-90-1_p1413.webp":[1012,574,1],"hazzard8e_ch90_table-90-1_p1411.webp":[500,584,1],"hazzard8e_ch90_table-90-2_p1413.webp":[1028,704,1],"hazzard8e_ch90_table-90-3_p1416.webp":[1028,328,1],"hazzard8e_ch91_table-91-1_p1423.webp":[1533,1167,1],"hazzard8e_ch91_table-91-2-continued_p1428.webp":[1539,2112,1],"hazzard8e_ch91_table-91-2-continued_p1429.webp":[1028,731,1],"hazzard8e_ch91_table-91-3_p1430.webp":[1536,2052,1],"hazzard8e_ch92_figure-92-1_p1436.webp":[886,374,1],"hazzard8e_ch92_figure-92-2_p1437.webp":[884,384,1],"hazzard8e_ch92_figure-92-3_p1437.webp":[884,396,1],"hazzard8e_ch92_figure-92-4_p1438.webp":[888,340,1],"hazzard8e_ch92_figure-92-5_p1438.webp":[888,354,1],"hazzard8e_ch93_figure-93-10_p1465.webp":[500,456,1],"hazzard8e_ch93_figure-93-11_p1465.webp":[500,456,1],"hazzard8e_ch93_figure-93-12_p1465.webp":[502,456,1],"hazzard8e_ch93_figure-93-13_p1465.webp":[502,456,1],"hazzard8e_ch93_figure-93-14_p1466.webp":[500,478,1],"hazzard8e_ch93_figure-93-15_p1466.webp":[500,480,1],"hazzard8e_ch93_figure-93-16_p1466.webp":[500,456,1],"hazzard8e_ch93_figure-93-17_p1466.webp":[500,456,1],"hazzard8e_ch93_figure-93-18_p1467.webp":[500,456,1],"hazzard8e_ch93_figure-93-19_p1467.webp":[500,500,1],"hazzard8e_ch93_figure-93-1_p1457.webp":[500,456,1],"hazzard8e_ch93_figure-93-20_p1469.webp":[502,456,1],"hazzard8e_ch93_figure-93-21_p1470.webp":[500,432,1],"hazzard8e_ch93_figure-93-2_p1457.webp":[502,456,1],"hazzard8e_ch93_figure-93-3_p1458.webp":[500,456,1],"hazzard8e_ch93_figure-93-4_p1458.webp":[500,480,1],"hazzard8e_ch93_figure-93-5_p1459.webp":[500,456,1],"hazzard8e_ch93_figure-93-6_p1459.webp":[502,456,1],"hazzard8e_ch93_figure-93-7_p1459.webp":[502,512,1],"hazzard8e_ch93_figure-93-8_p1460.webp":[500,456,1],"hazzard8e_ch93_figure-93-9_p1464.webp":[500,412,1],"hazzard8e_ch93_table-93-1_p1456.webp":[500,504,1],"hazzard8e_ch93_table-93-2_p1460.webp":[500,930,1],"hazzard8e_ch93_table-93-3_p1464.webp":[500,314,1],"hazzard8e_ch94_figure-94-1_p1474.webp":[1010,728,1],"hazzard8e_ch94_figure-94-2_p1475.webp":[884,692,1],"hazzard8e_ch94_figure-94-3_p1476.webp":[950,630,1],"hazzard8e_ch94_figure-94-4_p1478.webp":[498,378,1],"hazzard8e_ch94_figure-94-5_p1478.webp":[888,494,1],"hazzard8e_ch94_table-94-1_p1480.webp":[498,624,1],"hazzard8e_ch95_figure-95-1_p1487.webp":[886,658,1],"hazzard8e_ch95_figure-95-2_p1488.webp":[888,648,1],"hazzard8e_ch95_table-95-10_p1495.webp":[1034,306,1],"hazzard8e_ch95_table-95-11_p1496.webp":[1032,782,1],"hazzard8e_ch95_table-95-12_p1498.webp":[1032,388,1],"hazzard8e_ch95_table-95-13_p1499.webp":[500,432,1],"hazzard8e_ch95_table-95-14_p1502.webp":[1172,852,1],"hazzard8e_ch95_table-95-1_p1485.webp":[1032,328,1],"hazzard8e_ch95_table-95-2_p1485.webp":[500,328,1],"hazzard8e_ch95_table-95-3_p1485.webp":[500,364,1],"hazzard8e_ch95_table-95-4_p1486.webp":[1032,598,1],"hazzard8e_ch95_table-95-5_p1489.webp":[1032,258,1],"hazzard8e_ch95_table-95-6_p1491.webp":[1032,224,1],"hazzard8e_ch95_table-95-7_p1491.webp":[502,344,1],"hazzard8e_ch95_table-95-8_p1493.webp":[1032,1048,1],"hazzard8e_ch95_table-95-9_p1494.webp":[502,514,1],"hazzard8e_ch95_table95-1_p1485.png":[1400,445,1],"hazzard8e_ch96_figure-96-1_p1510.webp":[888,766,1],"hazzard8e_ch96_figure-96-2_p1511.webp":[888,752,1],"hazzard8e_ch96_figure-96-3_p1514.webp":[502,422,1],"hazzard8e_ch96_figure-96-4_p1518.webp":[886,520,1],"hazzard8e_ch96_figure96-3_p1514.png":[680,572,1],"hazzard8e_ch96_table-96-10_p1522.webp":[500,530,1],"hazzard8e_ch96_table-96-1_p1512.webp":[1030,356,1],"hazzard8e_ch96_table-96-2_p1513.webp":[500,938,1],"hazzard8e_ch96_table-96-3_p1513.webp":[502,936,1],"hazzard8e_ch96_table-96-4_p1514.webp":[500,572,1],"hazzard8e_ch96_table-96-5_p1517.webp":[500,600,1],"hazzard8e_ch96_table-96-6_p1519.webp":[500,352,1],"hazzard8e_ch96_table-96-7_p1520.webp":[500,346,1],"hazzard8e_ch96_table-96-8_p1521.webp":[500,452,1],"hazzard8e_ch96_table-96-9_p1522.webp":[500,604,1],"hazzard8e_ch96_table96-2_p1513.png":[684,1273,1],"hazzard8e_ch97_figure97-1.png":[1405,1297,1],"hazzard8e_ch97_figure97-2.png":[830,809,1],"hazzard8e_ch97_figure97-3.png":[766,1238,1],"hazzard8e_ch97_table97-5_p1534.png":[763,441,1],"hazzard8e_ch97_table97-9_p1538.png":[804,1326,1],"hazzard8e_ch98_figure98-1.png":[1414,956,1],"hazzard8e_ch98_figure98-2.png":[765,1172,1],"hazzard8e_ch98_figure98-3.png":[766,603,1],"hazzard8e_ch98_figure98-4.png":[1344,1458,1],"hazzard8e_ch98_figure98-5.png":[1485,855,1],"hazzard8e_ch98_table98-8_p1555.png":[759,482,1],"hazzard8e_ch99_figure99-1.png":[756,542],"hazzard8e_ch99_figure99-2.png":[1058,429],"hazzard8e_ch99_figure99-3.png":[706,456],"hazzard8e_ch99_figure99-4.png":[933,517],"hazzard8e_ch99_figure99-5.png":[706,761],"hazzard8e_ch99_figure99-6.png":[666,448],"hazzard8e_ch99_figure99-7.png":[700,579],"hazzard8e_ch99_figure99-8.png":[682,1046],"hazzard8e_ch9_table-9-10_p145.webp":[1030,670,1],"hazzard8e_ch9_table-9-11_p147.webp":[498,316,1],"hazzard8e_ch9_table-9-12_p148.webp":[1028,474,1],"hazzard8e_ch9_table-9-13_p149.webp":[498,1312,1],"hazzard8e_ch9_table-9-14_p149.webp":[498,902,1],"hazzard8e_ch9_table-9-1_p134.webp":[496,430,1],"hazzard8e_ch9_table-9-2_p136.webp":[498,452,1],"hazzard8e_ch9_table-9-3_p137.webp":[1030,710,1],"hazzard8e_ch9_table-9-4_p138.webp":[1400,876,1],"hazzard8e_ch9_table-9-5_p143.webp":[1030,776,1],"hazzard8e_ch9_table-9-6_p144.webp":[1030,654,1],"hazzard8e_ch9_table-9-7_p144.webp":[500,398,1],"hazzard8e_ch9_table-9-8_p144.webp":[500,326,1],"hazzard8e_ch9_table-9-9_p145.webp":[498,378,1],"ima2026_album_picture1_Q7.png":[465,505],"ima2026_album_picture3_Q64.png":[798,961]};
+const imageSizes={"ch49_table49_3_p734.png":[698,314,1],"ch49_table49_4_p735.png":[698,287,1],"hazzard8e_ch100_figure-100-1_p1590.webp":[966,676,1],"hazzard8e_ch100_table-100-1_p1591.webp":[500,782,1],"hazzard8e_ch100_table-100-2_p1592.webp":[1030,982,1],"hazzard8e_ch100_table-100-3_p1602.webp":[1030,692,1],"hazzard8e_ch100_table-100-4_p1604.webp":[1030,616,1],"hazzard8e_ch100_table-100-5_p1605.webp":[500,604,1],"hazzard8e_ch101_figure101-1.png":[767,871,1],"hazzard8e_ch101_figure101-2.png":[1259,956,1],"hazzard8e_ch101_figure101-3.png":[1555,757,1],"hazzard8e_ch101_figure101-4.png":[772,1401,1],"hazzard8e_ch101_table101-10_p1624.png":[1111,1236,1],"hazzard8e_ch101_table101-11_p1628.png":[1189,751,1],"hazzard8e_ch101_table101-1_p1608.png":[638,1128,1],"hazzard8e_ch101_table101-4_p1614.png":[1151,1152,1],"hazzard8e_ch101_table101-4_p1615.png":[1146,856,1],"hazzard8e_ch101_table101-5_p1616.png":[1146,1193,1],"hazzard8e_ch102_figure102-1.png":[1243,726,1],"hazzard8e_ch102_figure102-2.png":[748,554,1],"hazzard8e_ch102_figure102-3.png":[822,711,1],"hazzard8e_ch102_table102-3_p1632.png":[773,484,1],"hazzard8e_ch102_table102-7_p1636.png":[867,619,1],"hazzard8e_ch103_figure-103-1_p1645.webp":[1012,1394,1],"hazzard8e_ch103_figure-103-2_p1652.webp":[1032,1380,1],"hazzard8e_ch103_figure-103-3_p1655.webp":[886,1334,1],"hazzard8e_ch103_figure-103-4_p1656.webp":[502,680,1],"hazzard8e_ch103_figure-103-5_p1658.webp":[502,700,1],"hazzard8e_ch103_figure-103-6_p1663.webp":[912,1392,1],"hazzard8e_ch103_table-103-10_p1660.webp":[1030,1414,1],"hazzard8e_ch103_table-103-11_p1662.webp":[502,1052,1],"hazzard8e_ch103_table-103-1_p1646.webp":[1028,652,1],"hazzard8e_ch103_table-103-2_p1647.webp":[506,972,1],"hazzard8e_ch103_table-103-3_p1648.webp":[1028,1384,1],"hazzard8e_ch103_table-103-4_p1649.webp":[1032,440,1],"hazzard8e_ch103_table-103-5-continued_p1651.webp":[1406,778],"hazzard8e_ch103_table-103-5_p1650.webp":[1410,1010,1],"hazzard8e_ch103_table-103-6_p1653.webp":[1032,736,1],"hazzard8e_ch103_table-103-7_p1653.webp":[1032,368,1],"hazzard8e_ch103_table-103-8_p1657.webp":[1032,1010,1],"hazzard8e_ch103_table-103-9_p1658.webp":[504,946,1],"hazzard8e_ch103_table103-4_p1649.png":[1391,595,1],"hazzard8e_ch104_figure104-1.png":[1315,1154,1],"hazzard8e_ch104_figure104-2.png":[1336,751,1],"hazzard8e_ch104_figure104-3.png":[1459,1209,1],"hazzard8e_ch104_table104-1_p1672.png":[1300,1752,1],"hazzard8e_ch104_table104-1_p1673.png":[1295,1760,1],"hazzard8e_ch105_figure105-1.png":[1544,1009,1],"hazzard8e_ch105_figure105-2.png":[1545,1255,1],"hazzard8e_ch105_table105-10_p1688.png":[766,552,1],"hazzard8e_ch105_table105-11_p1689.png":[1298,1055,1],"hazzard8e_ch105_table105-12_p1695.png":[1796,2224,1],"hazzard8e_ch105_table105-1_p1681.png":[762,1632,1],"hazzard8e_ch105_table105-2_p1682.png":[786,1416,1],"hazzard8e_ch105_table105-3_p1683.png":[762,1320,1],"hazzard8e_ch105_table105-4_p1686.png":[769,651,1],"hazzard8e_ch105_table105-5_p1686.png":[780,504,1],"hazzard8e_ch105_table105-6_p1687.png":[739,565,1],"hazzard8e_ch105_table105-7_p1687.png":[738,835,1],"hazzard8e_ch105_table105-8_p1688.png":[1559,1089,1],"hazzard8e_ch105_table105-9_p1688.png":[792,939,1],"hazzard8e_ch106_figure-106-1_p1704.webp":[982,910,1],"hazzard8e_ch106_figure-106-2_p1712.webp":[978,542,1],"hazzard8e_ch106_figure-106-3_p1716.webp":[962,524,1],"hazzard8e_ch106_table-106-1_p1701.webp":[1036,730,1],"hazzard8e_ch106_table-106-2_p1703.webp":[1038,516,1],"hazzard8e_ch106_table-106-3_p1705.webp":[506,716,1],"hazzard8e_ch106_table-106-4_p1706.webp":[1036,1358,1],"hazzard8e_ch106_table-106-5_p1708.webp":[1036,758,1],"hazzard8e_ch106_table-106-6_p1709.webp":[1036,1108,1],"hazzard8e_ch106_table-106-7_p1710.webp":[1036,756,1],"hazzard8e_ch106_table106-2_p1703.png":[1400,694,1],"hazzard8e_ch107_figure-107-1_p1724.webp":[930,912,1],"hazzard8e_ch107_figure-107-2_p1725.webp":[946,536,1],"hazzard8e_ch107_figure-107-3_p1726.webp":[500,438,1],"hazzard8e_ch107_figure-107-4_p1729.webp":[890,554,1],"hazzard8e_ch107_table-107-1_p1727.webp":[504,596,1],"hazzard8e_ch107_table-107-2_p1729.webp":[502,534,1],"hazzard8e_ch107_table107-1_p1727.png":[682,811,1],"hazzard8e_ch108_table108-1_p1735.png":[786,432,1],"hazzard8e_ch10_table-10-1_p152.webp":[500,525,1],"hazzard8e_ch11_figure-11-1_p158.webp":[882,712,1],"hazzard8e_ch11_figure-11-2_p159.webp":[1028,428,1],"hazzard8e_ch11_table-11-1_p162.webp":[1032,1402,1],"hazzard8e_ch11_table-11-2_p164.webp":[1042,376,1],"hazzard8e_ch11_table-11-3_p166.webp":[1028,462,1],"hazzard8e_ch12_figure-12-1_p172.webp":[506,368,1],"hazzard8e_ch12_figure-12-2_p173.webp":[894,604,1],"hazzard8e_ch12_table-12-1_p174.webp":[1024,550,1],"hazzard8e_ch12_table-12-2_p175.webp":[1028,678,1],"hazzard8e_ch12_table-12-3_p177.webp":[500,270,1],"hazzard8e_ch13_figure-13-1_p180.webp":[1030,606,1],"hazzard8e_ch13_figure-13-2_p182.webp":[1030,1312,1],"hazzard8e_ch13_figure-13-3_p187.webp":[1028,1308,1],"hazzard8e_ch13_figure-13-4_p188.webp":[1030,1368,1],"hazzard8e_ch13_table-13-1-continued_p184.webp":[1024,1410,1],"hazzard8e_ch13_table-13-1-continued_p185.webp":[1028,1410,1],"hazzard8e_ch13_table-13-1-continued_p186.webp":[1024,780,1],"hazzard8e_ch13_table-13-1_p183.webp":[1028,1410,1],"hazzard8e_ch14_figure-14-1_p197.webp":[500,654,1],"hazzard8e_ch14_figure-14-2_p197.webp":[996,716,1],"hazzard8e_ch14_figure-14-3_p198.webp":[1022,414,1],"hazzard8e_ch14_figure-14-4_p198.webp":[892,416,1],"hazzard8e_ch14_table-14-1_p192.webp":[496,252,1],"hazzard8e_ch14_table-14-2_p192.webp":[1024,340,1],"hazzard8e_ch14_table-14-3_p193.webp":[1028,330,1],"hazzard8e_ch14_table-14-4_p195.webp":[1028,1370,1],"hazzard8e_ch14_table-14-4_p196.webp":[1024,1408,1],"hazzard8e_ch15_figure-15-1-continued_p209.webp":[884,622,1],"hazzard8e_ch15_figure-15-1_p208.webp":[884,716,1],"hazzard8e_ch15_figure-15-2-continued_p211.webp":[886,1078,1],"hazzard8e_ch15_figure-15-2_p210.webp":[884,820,1],"hazzard8e_ch15_figure-15-3_p212.webp":[884,908,1],"hazzard8e_ch15_figure-15-4_p214.webp":[1008,780,1],"hazzard8e_ch15_figure-15-5-continued_p216.webp":[888,534,1],"hazzard8e_ch15_figure-15-5_p215.webp":[886,1416,1],"hazzard8e_ch15_figure-15-6_p216.webp":[888,806,1],"hazzard8e_ch15_figure-15-7_p218.webp":[1016,790,1],"hazzard8e_ch15_table-15-1_p209.webp":[500,456,1],"hazzard8e_ch15_table-15-2_p209.webp":[500,464,1],"hazzard8e_ch15_table-15-3_p210.webp":[1028,476,1],"hazzard8e_ch15_table-15-4_p217.webp":[1030,1054,1],"hazzard8e_ch16_figure-16-1_p222.webp":[884,288,1],"hazzard8e_ch16_figure-16-2_p229.webp":[884,1354,1],"hazzard8e_ch16_figure-16-3_p233.webp":[884,1190,1],"hazzard8e_ch16_table-16-1_p222.webp":[500,416,1],"hazzard8e_ch16_table-16-2_p223.webp":[1028,726,1],"hazzard8e_ch16_table-16-3_p224.webp":[500,1386,1],"hazzard8e_ch16_table-16-4-continued_p227.webp":[1400,920],"hazzard8e_ch16_table-16-4_p226.webp":[1400,1010,1],"hazzard8e_ch16_table-16-5_p230.webp":[500,774,1],"hazzard8e_ch16_table-16-6_p231.webp":[1028,1414,1],"hazzard8e_ch16_table-16-6_p232.webp":[1028,1056,1],"hazzard8e_ch16_table-16-7_p234.webp":[500,864,1],"hazzard8e_ch16_table16-6_p231.png":[1391,1908,1],"hazzard8e_ch16_table16-6_p232.png":[1390,1504,1],"hazzard8e_ch17_figure-17-1_p241.webp":[972,690,1],"hazzard8e_ch17_table-17-1_p239.webp":[1026,1414,1],"hazzard8e_ch17_table-17-1_p240.webp":[1024,592,1],"hazzard8e_ch17_table-17-2_p244.webp":[1024,1298,1],"hazzard8e_ch17_table-17-2_p245.webp":[1028,502,1],"hazzard8e_ch18_figure-18-1_p254.webp":[892,666,1],"hazzard8e_ch18_figure-18-2_p258.webp":[892,654,1],"hazzard8e_ch18_table-18-1_p251.webp":[1394,1018,1],"hazzard8e_ch18_table-18-2_p253.webp":[1028,1094,1],"hazzard8e_ch18_table-18-3_p254.webp":[496,674,1],"hazzard8e_ch18_table-18-4_p255.webp":[1030,676,1],"hazzard8e_ch18_table-18-5_p256.webp":[1024,630,1],"hazzard8e_ch18_table-18-6_p257.webp":[498,236,1],"hazzard8e_ch18_table-18-7_p257.webp":[500,438,1],"hazzard8e_ch18_table-18-8_p260.webp":[1024,556,1],"hazzard8e_ch18_table-18-9_p260.webp":[1024,514,1],"hazzard8e_ch19_figure-19-1_p264.webp":[833,707,1],"hazzard8e_ch19_figure-19-2_p265.webp":[1028,296,1],"hazzard8e_ch19_table-19-1_p264.webp":[496,788,1],"hazzard8e_ch19_table-19-2_p266.webp":[496,574,1],"hazzard8e_ch19_table-19-3-continued_p269.webp":[1404,960],"hazzard8e_ch19_table-19-3_p268.webp":[1404,1044,1],"hazzard8e_ch19_table-19-4_p274.webp":[496,944,1],"hazzard8e_ch19_table-19-5_p275.webp":[496,792,1],"hazzard8e_ch1_figure-1-10_p19.webp":[1479,1119,1],"hazzard8e_ch1_figure-1-11_p20.webp":[1328,1009,1],"hazzard8e_ch1_figure-1-1_p6.webp":[1327,963,1],"hazzard8e_ch1_figure-1-2_p8.webp":[1328,1648,1],"hazzard8e_ch1_figure-1-3_p9.webp":[1328,1336,1],"hazzard8e_ch1_figure-1-4_p10.webp":[1545,1021,1],"hazzard8e_ch1_figure-1-5_p11.webp":[1327,1543,1],"hazzard8e_ch1_figure-1-6_p12.webp":[1392,1572,1],"hazzard8e_ch1_figure-1-7_p14.webp":[1328,1293,1],"hazzard8e_ch1_figure-1-8_p15.webp":[1479,796,1],"hazzard8e_ch1_figure-1-9_p18.webp":[1489,2407,1],"hazzard8e_ch1_table-1-1_p15.webp":[1280,1856,1],"hazzard8e_ch20_table-20-1_p278.webp":[1024,810,1],"hazzard8e_ch20_table-20-2_p279.webp":[1028,716,1],"hazzard8e_ch20_table-20-3_p281.webp":[1028,374,1],"hazzard8e_ch20_table-20-4_p283.webp":[1028,378,1],"hazzard8e_ch20_table-20-5_p284.webp":[1024,898,1],"hazzard8e_ch21_figure-21-10_p299.webp":[1028,542,1],"hazzard8e_ch21_figure-21-1_p289.webp":[1028,514,1],"hazzard8e_ch21_figure-21-2_p290.webp":[1024,476,1],"hazzard8e_ch21_figure-21-3_p291.webp":[1028,570,1],"hazzard8e_ch21_figure-21-4_p291.webp":[1028,558,1],"hazzard8e_ch21_figure-21-5_p293.webp":[1028,618,1],"hazzard8e_ch21_figure-21-6_p295.webp":[1028,524,1],"hazzard8e_ch21_figure-21-7_p296.webp":[1024,496,1],"hazzard8e_ch21_figure-21-8_p297.webp":[1028,590,1],"hazzard8e_ch21_figure-21-9_p298.webp":[1024,590,1],"hazzard8e_ch21_table-21-1_p288.webp":[496,1176,1],"hazzard8e_ch21_table-21-2_p295.webp":[500,696,1],"hazzard8e_ch22_figure-22-1_p305.webp":[888,516,1],"hazzard8e_ch22_figure-22-2_p306.webp":[960,662,1],"hazzard8e_ch22_figure-22-3_p314.webp":[882,1092,1],"hazzard8e_ch22_table-22-1_p304.webp":[500,344,1],"hazzard8e_ch22_table-22-2_p305.webp":[500,262,1],"hazzard8e_ch22_table-22-3_p309.webp":[1030,496,1],"hazzard8e_ch22_table-22-4_p312.webp":[500,260,1],"hazzard8e_ch22_table22-2_p305.png":[684,357,1],"hazzard8e_ch23_table-23-1_p318.webp":[1027,993,1],"hazzard8e_ch23_table-23-2_p320.webp":[744,1014,1],"hazzard8e_ch23_table-23-3_p321.webp":[500,787,1],"hazzard8e_ch23_table-23-4_p325.webp":[1028,1349,1],"hazzard8e_ch24_figure-24-1_p330.webp":[892,522,1],"hazzard8e_ch24_figure-24-2_p330.webp":[892,610,1],"hazzard8e_ch24_figure-24-3_p343.webp":[986,622,1],"hazzard8e_ch24_table-24-1_p331.webp":[500,518,1],"hazzard8e_ch24_table-24-2_p333.webp":[1028,1366,1],"hazzard8e_ch25_figure-25-1_p349.webp":[894,516,1],"hazzard8e_ch25_figure-25-2_p356.webp":[1022,314,1],"hazzard8e_ch25_figure-25-3_p356.webp":[1004,630,1],"hazzard8e_ch25_table-25-1_p348.webp":[496,1274,1],"hazzard8e_ch25_table-25-2_p348.webp":[496,632,1],"hazzard8e_ch25_table-25-3_p350.webp":[496,432,1],"hazzard8e_ch25_table-25-4_p355.webp":[498,320,1],"hazzard8e_ch26_table-26-1_p362.webp":[500,220,1],"hazzard8e_ch26_table-26-2_p363.webp":[500,302,1],"hazzard8e_ch26_table-26-3_p364.webp":[500,353,1],"hazzard8e_ch26_table-26-4_p365.webp":[500,199,1],"hazzard8e_ch26_table-26-5_p367.webp":[500,199,1],"hazzard8e_ch27_table-27-1_p372.webp":[502,586,1],"hazzard8e_ch27_table-27-2_p373.webp":[502,1044,1],"hazzard8e_ch27_table-27-3_p375.webp":[504,1114,1],"hazzard8e_ch27_table-27-4-continued_p378.webp":[1028,1138,1],"hazzard8e_ch27_table-27-4_p377.webp":[1028,610,1],"hazzard8e_ch28_figure-28-1_p385.webp":[1446,1254,1],"hazzard8e_ch28_table-28-1-continued_p387.webp":[1533,2064,1],"hazzard8e_ch28_table-28-1_p386.webp":[1034,1405,1],"hazzard8e_ch28_table-28-2_p389.webp":[506,363,1],"hazzard8e_ch28_table-28-3_p391.webp":[1533,813,1],"hazzard8e_ch28_table-28-4_p392.webp":[1034,703,1],"hazzard8e_ch29_figure-29-1_p403.webp":[1038,620,1],"hazzard8e_ch2_figure-2-10_p34.webp":[1030,994,1],"hazzard8e_ch2_figure-2-11_p35.webp":[1028,766,1],"hazzard8e_ch2_figure-2-12_p35.webp":[1028,604,1],"hazzard8e_ch2_figure-2-13_p36.webp":[1030,836,1],"hazzard8e_ch2_figure-2-14_p37.webp":[1028,640,1],"hazzard8e_ch2_figure-2-15_p38.webp":[1030,1166,1],"hazzard8e_ch2_figure-2-16_p39.webp":[1028,634,1],"hazzard8e_ch2_figure-2-17_p40.webp":[1030,392,1],"hazzard8e_ch2_figure-2-1_p24.webp":[1326,846,1],"hazzard8e_ch2_figure-2-2_p25.webp":[752,620,1],"hazzard8e_ch2_figure-2-3_p27.webp":[496,1048,1],"hazzard8e_ch2_figure-2-4_p28.webp":[1032,394,1],"hazzard8e_ch2_figure-2-5_p28.webp":[1030,484,1],"hazzard8e_ch2_figure-2-6_p30.webp":[1030,716,1],"hazzard8e_ch2_figure-2-7_p30.webp":[1030,524,1],"hazzard8e_ch2_figure-2-8_p31.webp":[926,774,1],"hazzard8e_ch2_figure-2-9_p32.webp":[1030,514,1],"hazzard8e_ch2_table-2-1_p24.webp":[1241,699,1],"hazzard8e_ch2_table-2-2_p25.webp":[1030,266,1],"hazzard8e_ch2_table-2-3_p29.webp":[496,720,1],"hazzard8e_ch2_table-2-4_p31.webp":[496,626,1],"hazzard8e_ch2_table-2-5_p32.webp":[496,412,1],"hazzard8e_ch2_table-2-6_p33.webp":[496,640,1],"hazzard8e_ch2_table-2-7_p42.webp":[860,1840,1],"hazzard8e_ch30_figure-30-1_p408.webp":[500,514,1],"hazzard8e_ch30_figure-30-2_p409.webp":[496,634,1],"hazzard8e_ch30_figure-30-3_p411.webp":[886,554,1],"hazzard8e_ch30_figure-30-4_p412.webp":[886,538,1],"hazzard8e_ch30_figure-30-5_p412.webp":[1012,542,1],"hazzard8e_ch30_figure-30-6_p417.webp":[498,570,1],"hazzard8e_ch30_figure-30-7_p422.webp":[747,600,1],"hazzard8e_ch30_figure-30-8_p427.webp":[978,640,1],"hazzard8e_ch30_figure-30-9_p428.webp":[886,516,1],"hazzard8e_ch30_table-30-10_p426.webp":[1396,668,1],"hazzard8e_ch30_table-30-11_p427.webp":[498,460,1],"hazzard8e_ch30_table-30-12_p431.webp":[500,1000,1],"hazzard8e_ch30_table-30-13_p433.webp":[500,940,1],"hazzard8e_ch30_table-30-14_p434.webp":[498,350,1],"hazzard8e_ch30_table-30-15_p434.webp":[500,908,1],"hazzard8e_ch30_table-30-1_p409.webp":[498,724,1],"hazzard8e_ch30_table-30-2_p410.webp":[498,400,1],"hazzard8e_ch30_table-30-3_p410.webp":[500,908,1],"hazzard8e_ch30_table-30-4_p413.webp":[498,616,1],"hazzard8e_ch30_table-30-5_p418.webp":[500,960,1],"hazzard8e_ch30_table-30-6_p419.webp":[498,452,1],"hazzard8e_ch30_table-30-7_p420.webp":[498,806,1],"hazzard8e_ch30_table-30-8_p424.webp":[498,308,1],"hazzard8e_ch30_table-30-9_p425.webp":[498,654,1],"hazzard8e_ch31_figure-31-1_p440.webp":[502,650,1],"hazzard8e_ch31_figure-31-2_p440.webp":[502,564,1],"hazzard8e_ch31_figure-31-3_p440.webp":[502,510,1],"hazzard8e_ch31_figure-31-4_p441.webp":[1030,808,1],"hazzard8e_ch31_figure-31-5_p442.webp":[502,1242,1],"hazzard8e_ch31_figure-31-6_p443.webp":[886,476,1],"hazzard8e_ch31_figure-31-7_p443.webp":[1022,848,1],"hazzard8e_ch31_table-31-1_p439.webp":[1026,1310,1],"hazzard8e_ch31_table-31-2_p441.webp":[498,424,1],"hazzard8e_ch31_table-31-3_p445.webp":[500,1184,1],"hazzard8e_ch31_table-31-4_p445.webp":[500,918,1],"hazzard8e_ch31_table-31-5_p446.webp":[500,692,1],"hazzard8e_ch31_table-31-6_p447.webp":[502,1118,1],"hazzard8e_ch31_table-31-7_p448.webp":[500,950,1],"hazzard8e_ch31_table31-5_p446.png":[677,940,1],"hazzard8e_ch32_figure-32-1_p455.webp":[512,584,1],"hazzard8e_ch32_figure-32-2_p455.webp":[512,740,1],"hazzard8e_ch32_figure-32-3_p456.webp":[514,406,1],"hazzard8e_ch32_figure-32-4_p458.webp":[512,398,1],"hazzard8e_ch32_figure-32-5_p459.webp":[512,406,1],"hazzard8e_ch32_figure-32-6_p460.webp":[514,744,1],"hazzard8e_ch32_figure-32-7_p463.webp":[1038,512,1],"hazzard8e_ch32_figure-32-8_p464.webp":[1038,1270,1],"hazzard8e_ch32_figure-32-9_p465.webp":[1038,420,1],"hazzard8e_ch32_table-32-1_p454.webp":[506,409,1],"hazzard8e_ch32_table-32-2_p454.webp":[506,303,1],"hazzard8e_ch32_table-32-3_p454.webp":[506,1359,1],"hazzard8e_ch32_table-32-4_p457.webp":[741,984,1],"hazzard8e_ch32_table-32-5_p460.webp":[506,1038,1],"hazzard8e_ch32_table-32-6_p461.webp":[506,621,1],"hazzard8e_ch32_table-32-7_p465.webp":[506,375,1],"hazzard8e_ch33_table-33-1_p471.webp":[1536,1263,1],"hazzard8e_ch33_table-33-2_p473.webp":[1034,781,1],"hazzard8e_ch33_table-33-3_p475.webp":[506,901,1],"hazzard8e_ch33_table-33-4_p476.webp":[506,469,1],"hazzard8e_ch33_table-33-5_p478.webp":[506,831,1],"hazzard8e_ch33_table-33-6_p480.webp":[1034,832,1],"hazzard8e_ch33_table-33-7_p482.webp":[506,937,1],"hazzard8e_ch33_table-33-8_p484.webp":[506,751,1],"hazzard8e_ch34_figure-34-1_p492.webp":[892,836,1],"hazzard8e_ch34_figure-34-2_p493.webp":[508,552,1],"hazzard8e_ch34_figure-34-3_p493.webp":[508,640,1],"hazzard8e_ch34_figure-34-4_p494.webp":[892,258,1],"hazzard8e_ch34_figure-34-5_p496.webp":[900,1422,1],"hazzard8e_ch34_figure-34-6_p499.webp":[508,544,1],"hazzard8e_ch34_table-34-1_p494.webp":[504,746,1],"hazzard8e_ch34_table-34-2_p494.webp":[508,586,1],"hazzard8e_ch35_figure-35-1_p504.webp":[514,678,1],"hazzard8e_ch35_figure-35-2_p505.webp":[1038,824,1],"hazzard8e_ch35_figure-35-3_p507.webp":[514,442,1],"hazzard8e_ch35_figure-35-4_p509.webp":[1038,272,1],"hazzard8e_ch35_figure-35-5_p512.webp":[1038,1438,1],"hazzard8e_ch35_figure-35-6_p514.webp":[512,1162,1],"hazzard8e_ch35_figure-35-7_p516.webp":[512,840,1],"hazzard8e_ch35_figure-35-8_p520.webp":[1038,614,1],"hazzard8e_ch35_table-35-10_p521.webp":[741,1764,1],"hazzard8e_ch35_table-35-11_p522.webp":[1034,709,1],"hazzard8e_ch35_table-35-1_p506.webp":[506,755,1],"hazzard8e_ch35_table-35-2_p506.webp":[507,729,1],"hazzard8e_ch35_table-35-3_p508.webp":[1034,588,1],"hazzard8e_ch35_table-35-4_p510.webp":[1034,821,1],"hazzard8e_ch35_table-35-5_p513.webp":[507,931,1],"hazzard8e_ch35_table-35-6_p517.webp":[1034,1271,1],"hazzard8e_ch35_table-35-7a_p518.webp":[1034,635,1],"hazzard8e_ch35_table-35-7b_p518.webp":[1034,311,1],"hazzard8e_ch35_table-35-8-continued_p520.webp":[1034,765,1],"hazzard8e_ch35_table-35-8_p519.webp":[1034,1405,1],"hazzard8e_ch35_table-35-9_p521.webp":[506,871,1],"hazzard8e_ch36_figure-36-1_p529.webp":[506,368,1],"hazzard8e_ch36_figure-36-2_p531.webp":[861,1700,1],"hazzard8e_ch36_figure-36-3_p535.webp":[892,1056,1],"hazzard8e_ch36_figure-36-4_p543.webp":[1624,2106,1],"hazzard8e_ch36_figure-36-5_p544.webp":[892,372,1],"hazzard8e_ch36_figure-36-6_p544.webp":[892,336,1],"hazzard8e_ch36_figure-36-7_p545.webp":[892,424,1],"hazzard8e_ch36_table-36-1_p528.webp":[1028,815,1],"hazzard8e_ch36_table-36-2_p532.webp":[500,894,1],"hazzard8e_ch36_table-36-3_p536.webp":[1039,696,1],"hazzard8e_ch36_table-36-4_p537.webp":[500,386,1],"hazzard8e_ch36_table-36-5_p538.webp":[500,1012,1],"hazzard8e_ch36_table-36-6_p542.webp":[500,1130,1],"hazzard8e_ch37_figure-37-1_p548.webp":[1038,1088,1],"hazzard8e_ch37_figure-37-2_p550.webp":[512,588,1],"hazzard8e_ch37_table-37-1_p549.webp":[506,351,1],"hazzard8e_ch37_table-37-2_p550.webp":[506,657,1],"hazzard8e_ch37_table-37-3_p552.webp":[506,555,1],"hazzard8e_ch38_figure-38-1_p556.webp":[888,724,1],"hazzard8e_ch38_figure-38-2_p556.webp":[504,576,1],"hazzard8e_ch38_figure-38-3_p557.webp":[890,482,1],"hazzard8e_ch38_figure-38-4_p557.webp":[890,584,1],"hazzard8e_ch38_figure-38-5_p559.webp":[964,866,1],"hazzard8e_ch38_table-38-1_p558.webp":[500,1392,1],"hazzard8e_ch38_table-38-2_p560.webp":[1030,1024,1],"hazzard8e_ch38_table-38-3_p561.webp":[1030,468,1],"hazzard8e_ch38_table-38-4_p562.webp":[502,1040,1],"hazzard8e_ch38_table-38-5_p563.webp":[1030,848,1],"hazzard8e_ch38_table-38-6-continued_p565.webp":[1030,482,1],"hazzard8e_ch38_table-38-6_p564.webp":[1030,1388,1],"hazzard8e_ch38_table-38-7_p566.webp":[500,520,1],"hazzard8e_ch39_figure-39-1_p577.webp":[954,1380,1],"hazzard8e_ch39_table-39-1_p581.webp":[1032,1032,1],"hazzard8e_ch39_table-39-2_p583.webp":[498,648,1],"hazzard8e_ch39_table-39-3_p583.webp":[744,1134,1],"hazzard8e_ch39_table-39-4_p583.webp":[502,338,1],"hazzard8e_ch39_table-39-5_p585.webp":[500,690,1],"hazzard8e_ch39_table-39-6_p585.webp":[502,480,1],"hazzard8e_ch39_table-39-7_p587.webp":[1032,376,1],"hazzard8e_ch39_table39-1_p581.png":[1400,1400,1],"hazzard8e_ch3_figure-3-1_p48.webp":[1030,814,1],"hazzard8e_ch3_figure-3-2_p50.webp":[1030,562,1],"hazzard8e_ch3_figure-3-3_p53.webp":[496,694,1],"hazzard8e_ch3_figure-3-4a_p54.webp":[1030,834,1],"hazzard8e_ch3_figure-3-4b_p54.webp":[1030,536,1],"hazzard8e_ch3_figure-3-5_p55.webp":[1028,842,1],"hazzard8e_ch3_figure-3-6_p56.webp":[1024,518,1],"hazzard8e_ch3_figure-3-7_p57.webp":[1028,1138,1],"hazzard8e_ch3_figure-3-8_p59.webp":[1028,584,1],"hazzard8e_ch3_table-3-1_p49.webp":[496,616,1],"hazzard8e_ch3_table-3-2_p51.webp":[496,1072,1],"hazzard8e_ch3_table-3-3_p56.webp":[496,468,1],"hazzard8e_ch40_figure-40-1_p594.webp":[508,326,1],"hazzard8e_ch40_figure-40-2_p595.webp":[894,350,1],"hazzard8e_ch40_figure-40-3_p595.webp":[894,356,1],"hazzard8e_ch40_figure-40-4_p596.webp":[892,1172,1],"hazzard8e_ch40_figure-40-5_p598.webp":[1028,534,1],"hazzard8e_ch40_figure-40-6_p599.webp":[502,554,1],"hazzard8e_ch40_figure-40-7_p600.webp":[892,406,1],"hazzard8e_ch40_table-40-1_p594.webp":[496,1004,1],"hazzard8e_ch40_table-40-2_p594.webp":[496,260,1],"hazzard8e_ch40_table-40-3_p598.webp":[496,780,1],"hazzard8e_ch40_table-40-4_p601.webp":[498,684,1],"hazzard8e_ch40_table-40-5_p602.webp":[496,276,1],"hazzard8e_ch41_figure-41-1_p606.webp":[1038,696,1],"hazzard8e_ch41_figure-41-2_p607.webp":[1019,498,1],"hazzard8e_ch41_figure-41-3_p608.webp":[1038,712,1],"hazzard8e_ch41_figure-41-4_p609.webp":[1019,1152,1],"hazzard8e_ch41_table-41-1_p610.webp":[1034,725,1],"hazzard8e_ch42_figure42-1.png":[759,900,1],"hazzard8e_ch42_figure42-2.png":[1346,873,1],"hazzard8e_ch42_figure42-3.png":[1346,811,1],"hazzard8e_ch42_figure42-4.png":[1240,1098,1],"hazzard8e_ch42_figure42-5.png":[1119,742,1],"hazzard8e_ch42_table42-3_p621.png":[1800,1063,1],"hazzard8e_ch42_table42-3_p622.png":[1800,681,1],"hazzard8e_ch43_figure43-1.png":[1265,804,1],"hazzard8e_ch43_figure43-2.png":[768,794,1],"hazzard8e_ch43_figure43-3.png":[718,1945,1],"hazzard8e_ch43_figure43-4.png":[723,1195,1],"hazzard8e_ch43_table43-1_p635.png":[2068,2812,1],"hazzard8e_ch43_table43-3_p638.png":[2345,1130,1],"hazzard8e_ch44_figure44-1.png":[723,690,1],"hazzard8e_ch44_figure44-10.png":[1304,680,1],"hazzard8e_ch44_figure44-2.png":[1346,379,1],"hazzard8e_ch44_figure44-3.png":[1427,1084,1],"hazzard8e_ch44_figure44-4.png":[729,723,1],"hazzard8e_ch44_figure44-5.png":[1346,1120,1],"hazzard8e_ch44_figure44-6.png":[1567,1834,1],"hazzard8e_ch44_figure44-7.png":[1559,1218,1],"hazzard8e_ch44_figure44-8.png":[1850,1067,1],"hazzard8e_ch44_figure44-9.png":[1122,500,1],"hazzard8e_ch44_table44-1_p646.png":[1512,676,1],"hazzard8e_ch44_table44-4_p659.png":[1298,616,1],"hazzard8e_ch44_table44-5_p660.png":[2324,2252,1],"hazzard8e_ch45_figure45-1.png":[1240,1179,1],"hazzard8e_ch45_figure45-2.png":[701,1924,1],"hazzard8e_ch45_table45-1_p667.png":[1562,746,1],"hazzard8e_ch46_figure46-1a.png":[1132,1411],"hazzard8e_ch46_figure46-1b.png":[1176,1639],"hazzard8e_ch46_figure46-2.png":[1184,888],"hazzard8e_ch46_figure46-3.png":[1089,1325],"hazzard8e_ch46_figure46-4.png":[1227,1721,1],"hazzard8e_ch47_figure47-1.png":[1277,944,1],"hazzard8e_ch47_figure47-2.png":[1444,1884,1],"hazzard8e_ch47_figure47-3.png":[1247,1104,1],"hazzard8e_ch48_figure-48-1_p723.webp":[894,436,1],"hazzard8e_ch48_table-48-1_p720.webp":[1533,1032,1],"hazzard8e_ch48_table-48-2_p721.webp":[1028,520,1],"hazzard8e_ch48_table-48-3_p724.webp":[1533,1647,1],"hazzard8e_ch48_table-48-4_p725.webp":[1028,511,1],"hazzard8e_ch49_figure-49-1_p731.webp":[884,1096,1],"hazzard8e_ch49_figure-49-2_p733.webp":[974,336,1],"hazzard8e_ch49_table-49-1_p730.webp":[500,252,1],"hazzard8e_ch49_table-49-2_p732.webp":[1032,292,1],"hazzard8e_ch49_table-49-3_p734.webp":[504,228,1],"hazzard8e_ch49_table-49-4_p735.webp":[500,208,1],"hazzard8e_ch49_table-49-5_p736.webp":[502,640,1],"hazzard8e_ch4_figure-4-1_p66.webp":[496,438,1],"hazzard8e_ch4_figure-4-2_p67.webp":[1028,788,1],"hazzard8e_ch4_figure-4-3_p69.webp":[1028,698,1],"hazzard8e_ch4_figure-4-4_p72.webp":[753,666,1],"hazzard8e_ch4_figure-4-5_p74.webp":[1030,436,1],"hazzard8e_ch4_figure-4-6_p74.webp":[496,500,1],"hazzard8e_ch4_figure-4-7_p75.webp":[1028,770,1],"hazzard8e_ch4_figure-4-8_p77.webp":[1028,606,1],"hazzard8e_ch4_table-4-1_p72.webp":[496,252,1],"hazzard8e_ch4_table-4-2_p73.webp":[1028,376,1],"hazzard8e_ch4_table-4-3_p73.webp":[1028,420,1],"hazzard8e_ch50_figure-50-1_p747.webp":[990,812,1],"hazzard8e_ch50_figure-50-2_p748.webp":[884,582,1],"hazzard8e_ch50_figure-50-3_p748.webp":[498,590,1],"hazzard8e_ch50_figure-50-4_p751.webp":[884,828,1],"hazzard8e_ch50_table-50-1_p742.webp":[500,646,1],"hazzard8e_ch50_table-50-2-continued_p744.webp":[1404,580,1],"hazzard8e_ch50_table-50-2_p743.webp":[1448,954,1],"hazzard8e_ch50_table-50-3_p745.webp":[1030,610,1],"hazzard8e_ch50_table-50-4_p750.webp":[502,372,1],"hazzard8e_ch50_table-50-5_p750.webp":[502,636,1],"hazzard8e_ch50_table-50-6_p752.webp":[500,454,1],"hazzard8e_ch50_table-50-7_p753.webp":[1032,814,1],"hazzard8e_ch50_table-50-8_p754.webp":[1030,1394,1],"hazzard8e_ch50_table-50-9_p755.webp":[1030,342,1],"hazzard8e_ch50_table50-2_p743.png":[1894,1289,1],"hazzard8e_ch50_table50-2_p744.png":[1969,797,1],"hazzard8e_ch51_figure51-1.png":[1340,916,1],"hazzard8e_ch51_figure51-2.png":[1340,1116,1],"hazzard8e_ch51_figure51-3.png":[1383,1190,1],"hazzard8e_ch51_figure51-4.png":[1346,1073,1],"hazzard8e_ch51_figure51-5.png":[1405,982,1],"hazzard8e_ch51_figure51-6.png":[1340,945,1],"hazzard8e_ch51_figure51-7.png":[1546,1146,1],"hazzard8e_ch51_table51-1_p760.png":[762,337,1],"hazzard8e_ch51_table51-2_p764.png":[765,1122,1],"hazzard8e_ch51_table51-3_p769.png":[748,1138,1],"hazzard8e_ch51_table51-5_p774.png":[1385,1807,1],"hazzard8e_ch51_table51-5b_p775.png":[1557,1105,1],"hazzard8e_ch52_figure52-1.png":[767,1149,1],"hazzard8e_ch52_figure52-2.png":[767,1207,1],"hazzard8e_ch52_figure52-3.png":[765,1276,1],"hazzard8e_ch52_figure52-4.png":[1340,2104,1],"hazzard8e_ch52_figure52-5.png":[1557,1123,1],"hazzard8e_ch53_figure-53-1_p794.webp":[888,360,1],"hazzard8e_ch53_figure-53-2_p795.webp":[884,454,1],"hazzard8e_ch53_figure-53-3_p796.webp":[958,640,1],"hazzard8e_ch53_figure-53-4_p799.webp":[886,506,1],"hazzard8e_ch53_figure-53-5_p800.webp":[502,506,1],"hazzard8e_ch53_table-53-1_p802.webp":[1032,920,1],"hazzard8e_ch54_figure-54-1_p806.webp":[512,502,1],"hazzard8e_ch54_figure-54-2_p807.webp":[1038,582,1],"hazzard8e_ch54_table-54-1_p808.webp":[1034,541,1],"hazzard8e_ch54_table-54-2_p808.webp":[506,347,1],"hazzard8e_ch54_table-54-3_p813.webp":[506,899,1],"hazzard8e_ch55_figure55-1.png":[1346,405,1],"hazzard8e_ch55_figure55-2.png":[1340,817,1],"hazzard8e_ch55_figure55-3.png":[1340,877,1],"hazzard8e_ch55_table55-4_p823.png":[1305,1453,1],"hazzard8e_ch55_table55-5_p828.png":[1572,1677,1],"hazzard8e_ch56_figure-56-1_p836.webp":[892,506,1],"hazzard8e_ch56_figure-56-2_p837.webp":[996,720,1],"hazzard8e_ch56_figure-56-3_p838.webp":[508,406,1],"hazzard8e_ch56_table-56-1_p838.webp":[496,416,1],"hazzard8e_ch56_table-56-2_p845.webp":[498,620,1],"hazzard8e_ch56_table-56-3_p846.webp":[496,546,1],"hazzard8e_ch56_table-56-4_p848.webp":[498,426,1],"hazzard8e_ch56_table-56-5_p850.webp":[1024,630,1],"hazzard8e_ch57_figure57-1.png":[750,976,1],"hazzard8e_ch57_figure57-2.png":[768,765,1],"hazzard8e_ch57_figure57-3.png":[1338,1237,1],"hazzard8e_ch57_table57-2_p857.png":[1796,1409,1],"hazzard8e_ch57_table57-2_p858.png":[1745,1427,1],"hazzard8e_ch57_table57-3_p863.png":[1800,1638,1],"hazzard8e_ch57_table57-3_p864.png":[2140,1373,1],"hazzard8e_ch57_table57-3_p865.png":[2159,1577,1],"hazzard8e_ch57_table57-3_p866.png":[1790,1418,1],"hazzard8e_ch58_figure58-1.png":[1390,1795,1],"hazzard8e_ch58_figure58-2.png":[1346,1647,1],"hazzard8e_ch59_figure59-1.png":[1265,1440,1],"hazzard8e_ch59_figure59-2.png":[1278,2440,1],"hazzard8e_ch59_figure59-3.png":[1505,1217,1],"hazzard8e_ch59_table59-4_p903.png":[1298,938,1],"hazzard8e_ch59_table59-7_p912.png":[2091,1230,1],"hazzard8e_ch59_table59-7_p913.png":[2098,1624,1],"hazzard8e_ch59_table59-x_p914.png":[2085,1105,1],"hazzard8e_ch5_figure-5-1_p84.webp":[496,908,1],"hazzard8e_ch5_figure-5-2_p85.webp":[496,934,1],"hazzard8e_ch5_figure-5-3_p86.webp":[496,882,1],"hazzard8e_ch5_figure-5-4_p87.webp":[500,516,1],"hazzard8e_ch5_figure-5-5_p90.webp":[496,488,1],"hazzard8e_ch5_figure-5-6_p93.webp":[1028,902,1],"hazzard8e_ch5_table-5-1_p88.webp":[1024,1182,1],"hazzard8e_ch61_figure61-1.png":[700,1300,1],"hazzard8e_ch61_figure61-2.png":[1244,775,1],"hazzard8e_ch62_figure-62-1_p955.webp":[1014,976,1],"hazzard8e_ch62_figure-62-2_p956.webp":[948,1372,1],"hazzard8e_ch62_figure-62-3_p966.webp":[954,832,1],"hazzard8e_ch62_figure-62-4_p969.webp":[504,680,1],"hazzard8e_ch62_figure-62-5_p970.webp":[890,710,1],"hazzard8e_ch62_table-62-1_p961.webp":[502,724,1],"hazzard8e_ch63_figure63-1.png":[1261,966,1],"hazzard8e_ch63_figure63-2.png":[1343,626,1],"hazzard8e_ch63_figure63-3.png":[767,635,1],"hazzard8e_ch63_table63-5_p993.png":[1306,874,1],"hazzard8e_ch64_figure-64-1_p998.webp":[504,1016,1],"hazzard8e_ch64_figure-64-2_p999.webp":[502,926,1],"hazzard8e_ch64_figure-64-3_p1002.webp":[888,1068,1],"hazzard8e_ch64_figure-64-4_p1003.webp":[504,674,1],"hazzard8e_ch64_figure-64-5_p1003.webp":[890,666,1],"hazzard8e_ch64_table-64-1_p1001.webp":[1030,1226,1],"hazzard8e_ch65_figure65-1.png":[1396,643,1],"hazzard8e_ch65_figure65-2.png":[1200,1685,1],"hazzard8e_ch65_figure65-2a_p1010.png":[1331,1876,1],"hazzard8e_ch65_figure65-3.png":[1150,1625,1],"hazzard8e_ch65_figure65-4.png":[750,519,1],"hazzard8e_ch65_table65-1_p1017.png":[1273,2248,1],"hazzard8e_ch66_figure-66-1_p1022.webp":[506,514,1],"hazzard8e_ch66_figure-66-2_p1023.webp":[890,408,1],"hazzard8e_ch66_figure-66-3_p1023.webp":[890,700,1],"hazzard8e_ch66_table-66-1_p1031.webp":[500,832,1],"hazzard8e_ch67_figure-67-1_p1046.webp":[922,596,1],"hazzard8e_ch67_table-67-1_p1048.webp":[502,328,1],"hazzard8e_ch67_table-67-2_p1049.webp":[1034,710,1],"hazzard8e_ch67_table-67-3_p1051.webp":[1032,948,1],"hazzard8e_ch67_table-67-4_p1052.webp":[504,828,1],"hazzard8e_ch67_table-67-5_p1053.webp":[1032,590,1],"hazzard8e_ch68_figure68-1.png":[1356,1106,1],"hazzard8e_ch68_table68-1_p1056.png":[641,516,1],"hazzard8e_ch68_table68-2_p1056.png":[641,687,1],"hazzard8e_ch68_table68-3_p1059.png":[1290,764,1],"hazzard8e_ch68_table68-4_p1059.png":[1302,588,1],"hazzard8e_ch68_table68-5_p1060.png":[642,458,1],"hazzard8e_ch68_table68-6_p1061.png":[1292,1155,1],"hazzard8e_ch68_table68-7_p1063.png":[1293,872,1],"hazzard8e_ch68_table68-8_p1063.png":[1307,884,1],"hazzard8e_ch68_table68-8_p1064.png":[1301,1153,1],"hazzard8e_ch69_figure-69-1_p1072.webp":[888,600,1],"hazzard8e_ch69_figure-69-2_p1073.webp":[500,360,1],"hazzard8e_ch69_table-69-1_p1074.webp":[502,378,1],"hazzard8e_ch6_figure-6-1_p96.webp":[1024,660,1],"hazzard8e_ch6_figure-6-2_p97.webp":[932,824,1],"hazzard8e_ch6_figure-6-3_p98.webp":[496,416,1],"hazzard8e_ch6_figure-6-4_p101.webp":[1028,634,1],"hazzard8e_ch6_table-6-1_p103.webp":[1028,834,1],"hazzard8e_ch6_table-6-2_p104.webp":[1024,746,1],"hazzard8e_ch70_figure-70-1_p1078.webp":[888,412,1],"hazzard8e_ch70_figure-70-2_p1080.webp":[888,380,1],"hazzard8e_ch70_figure-70-3_p1082.webp":[892,652,1],"hazzard8e_ch70_figure-70-4_p1083.webp":[890,298,1],"hazzard8e_ch71_table-71-1_p1090.webp":[507,667,1],"hazzard8e_ch71_table-71-2_p1090.webp":[506,195,1],"hazzard8e_ch71_table-71-3_p1091.webp":[506,465,1],"hazzard8e_ch71_table-71-4_p1091.webp":[506,428,1],"hazzard8e_ch71_table-71-5_p1091.webp":[507,587,1],"hazzard8e_ch71_table-71-6_p1092.webp":[506,587,1],"hazzard8e_ch71_table-71-7_p1094.webp":[507,811,1],"hazzard8e_ch71_table-71-8_p1095.webp":[1034,591,1],"hazzard8e_ch72_figure-72-1_p1101.webp":[884,650,1],"hazzard8e_ch72_table-72-1_p1099.webp":[500,804,1],"hazzard8e_ch72_table-72-2_p1100.webp":[1028,646,1],"hazzard8e_ch72_table-72-3_p1102.webp":[500,768,1],"hazzard8e_ch72_table-72-4_p1104.webp":[1028,980,1],"hazzard8e_ch72_table-72-5_p1107.webp":[1028,804,1],"hazzard8e_ch72_table-72-6_p1108.webp":[500,874,1],"hazzard8e_ch72_table-72-7_p1108.webp":[498,792,1],"hazzard8e_ch72_table-72-8_p1109.webp":[1028,734,1],"hazzard8e_ch73_fig73_1_p1119.png":[1237,632,1],"hazzard8e_ch73_fig73_2_p1120.png":[1239,615,1],"hazzard8e_ch73_fig73_3_p1121.png":[695,1328,1],"hazzard8e_ch73_figure-73-1_p1119.webp":[886,450,1],"hazzard8e_ch73_figure-73-2_p1120.webp":[888,438,1],"hazzard8e_ch73_figure-73-3_p1121.webp":[504,956,1],"hazzard8e_ch73_figure-73-4_p1122.webp":[986,756,1],"hazzard8e_ch73_figure-73-5_p1124.webp":[980,752,1],"hazzard8e_ch73_figure-73-6_p1126.webp":[502,526,1],"hazzard8e_ch73_figure-73-7_p1127.webp":[990,760,1],"hazzard8e_ch73_figure-73-8_p1128.webp":[990,830,1],"hazzard8e_ch73_figure-73-9_p1128.webp":[888,506,1],"hazzard8e_ch73_table-73-1_p1116.webp":[504,318,1],"hazzard8e_ch73_table-73-2_p1121.webp":[502,304,1],"hazzard8e_ch73_table-73-3_p1126.webp":[1028,460,1],"hazzard8e_ch73_table-73-4_p1129.webp":[1034,630,1],"hazzard8e_ch73_table73_1_p1116.png":[698,443,1],"hazzard8e_ch73_table73_2_p1121.png":[698,421,1],"hazzard8e_ch74_figure-74-1_p1134.webp":[888,470,1],"hazzard8e_ch74_figure-74-2_p1135.webp":[886,488,1],"hazzard8e_ch74_figure-74-3_p1136.webp":[886,520,1],"hazzard8e_ch74_figure-74-4_p1137.webp":[886,520,1],"hazzard8e_ch74_figure-74-5_p1139.webp":[938,938,1],"hazzard8e_ch74_figure-74-6_p1142.webp":[906,578,1],"hazzard8e_ch74_figure74-5_p1139.png":[1283,1349,1],"hazzard8e_ch74_table-74-1_p1138.webp":[1028,376,1],"hazzard8e_ch75_figure75-1.png":[1346,653,1],"hazzard8e_ch75_table75-12_p1160.png":[1562,397,1],"hazzard8e_ch75_table75-15_p1161.png":[767,693,1],"hazzard8e_ch75_table75-3_p1153.png":[1562,658,1],"hazzard8e_ch75_table75-4_p1154.png":[763,923,1],"hazzard8e_ch75_table75-6_p1155.png":[752,795,1],"hazzard8e_ch76_figure76-1.png":[1346,801,1],"hazzard8e_ch76_figure76-2.png":[1346,969,1],"hazzard8e_ch76_figure76-3.png":[1346,595,1],"hazzard8e_ch76_figure76-4.png":[1481,1053,1],"hazzard8e_ch76_figure76-5.png":[768,643,1],"hazzard8e_ch76_figure76-6.png":[771,762,1],"hazzard8e_ch76_table76-10_p1178.png":[635,463,1],"hazzard8e_ch76_table76-11_p1185.png":[1199,1514,1],"hazzard8e_ch76_table76-11_p1186.png":[1195,930,1],"hazzard8e_ch76_table76-1_p1166.png":[640,895,1],"hazzard8e_ch76_table76-2_p1168.png":[1300,588,1],"hazzard8e_ch76_table76-3_p1171.png":[641,1145,1],"hazzard8e_ch76_table76-4_p1172.png":[645,1175,1],"hazzard8e_ch76_table76-6_p1174.png":[634,1713,1],"hazzard8e_ch76_table76-7_p1175.png":[630,845,1],"hazzard8e_ch76_table76-8_p1177.png":[641,1490,1],"hazzard8e_ch76_table76-9_p1178.png":[660,391,1],"hazzard8e_ch77_figure77-1a.png":[1508,495,1],"hazzard8e_ch77_figure77-1b.png":[1346,690,1],"hazzard8e_ch77_figure77-1c.png":[1346,649,1],"hazzard8e_ch77_figure77-1d.png":[1344,696,1],"hazzard8e_ch77_figure77-2a.png":[787,790,1],"hazzard8e_ch77_figure77-2b.png":[774,813,1],"hazzard8e_ch77_figure77-3a.png":[766,630,1],"hazzard8e_ch77_figure77-3b.png":[766,623,1],"hazzard8e_ch77_figure77-4a.png":[751,594,1],"hazzard8e_ch77_figure77-4b.png":[775,630,1],"hazzard8e_ch77_figure77-4c.png":[822,577,1],"hazzard8e_ch77_figure77-4d.png":[1352,751,1],"hazzard8e_ch77_figure77-4e.png":[772,597,1],"hazzard8e_ch77_figure77-4f.png":[757,426,1],"hazzard8e_ch77_figure77-5a.png":[752,816,1],"hazzard8e_ch77_figure77-5b.png":[775,816,1],"hazzard8e_ch77_table77-10_p1206.png":[742,1365,1],"hazzard8e_ch77_table77-1_p1194.png":[751,540,1],"hazzard8e_ch77_table77-2_p1194.png":[754,495,1],"hazzard8e_ch77_table77-3_p1197.png":[769,474,1],"hazzard8e_ch77_table77-4_p1199.png":[766,480,1],"hazzard8e_ch77_table77-5_p1199.png":[766,1150,1],"hazzard8e_ch77_table77-6_p1201.png":[766,550,1],"hazzard8e_ch77_table77-7_p1202.png":[742,1653,1],"hazzard8e_ch77_table77-8_p1203.png":[766,1353,1],"hazzard8e_ch77_table77-9_p1204.png":[2152,1466,1],"hazzard8e_ch77_table77-9_p1205.png":[2152,1616,1],"hazzard8e_ch78_figure-78-1_p1211.webp":[886,562,1],"hazzard8e_ch78_table-78-1_p1213.webp":[498,204,1],"hazzard8e_ch78_table-78-2_p1216.webp":[498,268,1],"hazzard8e_ch79_figure-79-1_p1220.webp":[888,706,1],"hazzard8e_ch79_figure-79-2_p1224.webp":[888,562,1],"hazzard8e_ch79_table-79-1_p1221.webp":[502,310,1],"hazzard8e_ch79_table-79-2_p1221.webp":[502,304,1],"hazzard8e_ch79_table-79-3_p1225.webp":[502,458,1],"hazzard8e_ch79_table-79-4_p1226.webp":[1030,854,1],"hazzard8e_ch7_table-7-1_p112.webp":[500,528,1],"hazzard8e_ch7_table-7-2_p112.webp":[500,274,1],"hazzard8e_ch7_table-7-3_p114.webp":[1028,595,1],"hazzard8e_ch7_table-7-4_p115.webp":[1028,685,1],"hazzard8e_ch80_figure-80-1_p1230.webp":[504,406,1],"hazzard8e_ch80_figure-80-2_p1232.webp":[890,754,1],"hazzard8e_ch81_figure81-1.png":[829,576,1],"hazzard8e_ch81_figure81-2.png":[1468,1230,1],"hazzard8e_ch81_table81-10_p1249.png":[2097,1416,1],"hazzard8e_ch81_table81-10_p1250.png":[2090,1575,1],"hazzard8e_ch81_table81-10_p1251.png":[2095,1542,1],"hazzard8e_ch81_table81-10_p1252.png":[2089,1133,1],"hazzard8e_ch81_table81-14_p1263.png":[2064,2270,1],"hazzard8e_ch81_table81-1_p1238.png":[1147,1360,1],"hazzard8e_ch81_table81-2_p1239.png":[714,1809,1],"hazzard8e_ch81_table81-3_p1242.png":[1302,732,1],"hazzard8e_ch81_table81-5_p1244.png":[1146,1041,1],"hazzard8e_ch81_table81-6_p1245.png":[1299,1005,1],"hazzard8e_ch81_table81-7_p1246.png":[1440,1884,1],"hazzard8e_ch82_cockcroft-gault-equation_p1268.webp":[490,70],"hazzard8e_ch82_figure-82-1_p1268.webp":[506,528,1],"hazzard8e_ch82_figure-82-2_p1272.webp":[506,378,1],"hazzard8e_ch82_table-82-1_p1269.webp":[502,346,1],"hazzard8e_ch82_table-82-2_p1269.webp":[504,298,1],"hazzard8e_ch82_table-82-3_p1275.webp":[498,318,1],"hazzard8e_ch83_figure83-1.png":[1405,1139,1],"hazzard8e_ch83_figure83-2.png":[1434,804,1],"hazzard8e_ch83_figure83-3.png":[1551,1187,1],"hazzard8e_ch83_figure83-4.png":[1338,630,1],"hazzard8e_ch83_figure83-5.png":[766,657,1],"hazzard8e_ch83_table83-1_p1281.png":[1298,1617,1],"hazzard8e_ch83_table83-1_p1282.png":[1548,726,1],"hazzard8e_ch83_table83-2_p1284.png":[639,1558,1],"hazzard8e_ch83_table83-3_p1288.png":[638,623,1],"hazzard8e_ch84_figure-84-1_p1300.webp":[884,710,1],"hazzard8e_ch84_figure-84-2_p1304.webp":[500,370,1],"hazzard8e_ch84_figure-84-3_p1305.webp":[496,422,1],"hazzard8e_ch84_figure-84-4_p1308.webp":[498,432,1],"hazzard8e_ch84_figure-84-5_p1312.webp":[500,1214,1],"hazzard8e_ch84_table-84-10_p1307.webp":[1030,390,1],"hazzard8e_ch84_table-84-11_p1309.webp":[500,198,1],"hazzard8e_ch84_table-84-12_p1309.webp":[500,240,1],"hazzard8e_ch84_table-84-13_p1311.webp":[1030,648,1],"hazzard8e_ch84_table-84-14_p1311.webp":[498,252,1],"hazzard8e_ch84_table-84-15_p1312.webp":[498,464,1],"hazzard8e_ch84_table-84-1_p1301.webp":[1030,380,1],"hazzard8e_ch84_table-84-2_p1301.webp":[498,388,1],"hazzard8e_ch84_table-84-3_p1301.webp":[500,288,1],"hazzard8e_ch84_table-84-4_p1302.webp":[498,338,1],"hazzard8e_ch84_table-84-5_p1304.webp":[500,248,1],"hazzard8e_ch84_table-84-6_p1305.webp":[498,194,1],"hazzard8e_ch84_table-84-7_p1305.webp":[498,306,1],"hazzard8e_ch84_table-84-8_p1306.webp":[498,316,1],"hazzard8e_ch84_table-84-9_p1306.webp":[500,386,1],"hazzard8e_ch85_figure-85-10_p1323.webp":[938,678,1],"hazzard8e_ch85_figure-85-11_p1325.webp":[504,440,1],"hazzard8e_ch85_figure-85-12_p1325.webp":[892,500,1],"hazzard8e_ch85_figure-85-13_p1326.webp":[506,424,1],"hazzard8e_ch85_figure-85-14_p1326.webp":[508,394,1],"hazzard8e_ch85_figure-85-15_p1326.webp":[890,446,1],"hazzard8e_ch85_figure-85-16_p1327.webp":[508,718,1],"hazzard8e_ch85_figure-85-17_p1330.webp":[892,654,1],"hazzard8e_ch85_figure-85-18_p1330.webp":[508,582,1],"hazzard8e_ch85_figure-85-19_p1331.webp":[1032,978,1],"hazzard8e_ch85_figure-85-1_p1317.webp":[890,418,1],"hazzard8e_ch85_figure-85-20_p1333.webp":[892,464,1],"hazzard8e_ch85_figure-85-2_p1318.webp":[890,420,1],"hazzard8e_ch85_figure-85-3_p1318.webp":[988,574,1],"hazzard8e_ch85_figure-85-4_p1319.webp":[938,546,1],"hazzard8e_ch85_figure-85-5_p1320.webp":[890,544,1],"hazzard8e_ch85_figure-85-6_p1320.webp":[920,604,1],"hazzard8e_ch85_figure-85-7_p1321.webp":[890,632,1],"hazzard8e_ch85_figure-85-8_p1321.webp":[504,568,1],"hazzard8e_ch85_figure-85-9_p1322.webp":[1034,570,1],"hazzard8e_ch85_table-85-1_p1316.webp":[504,458,1],"hazzard8e_ch85_table-85-2_p1316.webp":[504,314,1],"hazzard8e_ch85_table-85-3_p1317.webp":[502,394,1],"hazzard8e_ch85_table-85-4_p1321.webp":[504,466,1],"hazzard8e_ch85_table-85-5_p1328.webp":[1036,662,1],"hazzard8e_ch85_table-85-6_p1329.webp":[1036,500,1],"hazzard8e_ch85_table-85-7_p1332.webp":[504,382,1],"hazzard8e_ch85_table-85-8_p1334.webp":[1036,310,1],"hazzard8e_ch85_table-85-9_p1335.webp":[1036,794,1],"hazzard8e_ch85_table85-2_p1316.png":[682,418,1],"hazzard8e_ch86_figure-86-1_p1340.webp":[890,692,1],"hazzard8e_ch86_figure-86-2_p1346.webp":[508,1086,1],"hazzard8e_ch86_figure-86-3_p1347.webp":[1038,1414,1],"hazzard8e_ch86_figure-86-4_p1350.webp":[884,432,1],"hazzard8e_ch86_table-86-1_p1338.webp":[502,251,1],"hazzard8e_ch86_table-86-2_p1338.webp":[502,360,1],"hazzard8e_ch86_table-86-3_p1339.webp":[1542,966,1],"hazzard8e_ch86_table-86-4_p1341.webp":[1033,556,1],"hazzard8e_ch86_table-86-5_p1344.webp":[502,255,1],"hazzard8e_ch86_table-86-6_p1345.webp":[1554,501,1],"hazzard8e_ch86_table-86-7_p1348.webp":[503,276,1],"hazzard8e_ch86_table-86-8_p1348.webp":[502,390,1],"hazzard8e_ch86_table-86-9_p1350.webp":[1536,489,1],"hazzard8e_ch87_figure87-1.png":[765,992,1],"hazzard8e_ch87_figure87-2.png":[1554,999,1],"hazzard8e_ch87_figure87-3.png":[1340,1310,1],"hazzard8e_ch87_figure87-4.png":[989,1268,1],"hazzard8e_ch87_figure87-5.png":[830,1015,1],"hazzard8e_ch87_figure87-6.png":[1444,1432,1],"hazzard8e_ch87_table87-4_p1356.png":[767,842,1],"hazzard8e_ch87_table87-9_p1373.png":[2097,1325,1],"hazzard8e_ch87_table87-9_p1374.png":[2083,1077,1],"hazzard8e_ch88_figure88-1.png":[1389,711,1],"hazzard8e_ch88_figure88-2.png":[1431,951,1],"hazzard8e_ch88_figure88-3.png":[1581,1104,1],"hazzard8e_ch88_table88-1_p1387.png":[742,728,1],"hazzard8e_ch88_table88-2_p1389.png":[1454,1014,1],"hazzard8e_ch89_figure-89-1_p1396.webp":[890,448,1],"hazzard8e_ch89_figure-89-2_p1397.webp":[894,630,1],"hazzard8e_ch89_figure-89-3_p1398.webp":[888,932,1],"hazzard8e_ch89_figure-89-4_p1401.webp":[502,426,1],"hazzard8e_ch89_figure-89-5_p1401.webp":[894,464,1],"hazzard8e_ch89_table-89-1_p1398.webp":[1028,228,1],"hazzard8e_ch89_table-89-2_p1402.webp":[1028,606,1],"hazzard8e_ch89_table-89-3_p1403.webp":[502,902,1],"hazzard8e_ch89_table-89-4_p1404.webp":[1028,1152,1],"hazzard8e_ch89_table-89-5_p1405.webp":[1030,360,1],"hazzard8e_ch89_table89-4_p1404.png":[1390,1553,1],"hazzard8e_ch8_figure-8-1_p118.webp":[500,350,1],"hazzard8e_ch8_figure-8-2_p124.webp":[966,858,1],"hazzard8e_ch8_table-8-1_p119.webp":[1032,294,1],"hazzard8e_ch8_table-8-2_p120.webp":[504,914,1],"hazzard8e_ch8_table-8-3_p121.webp":[504,768,1],"hazzard8e_ch8_table-8-4_p122.webp":[1036,1262,1],"hazzard8e_ch8_table-8-5_p125.webp":[1032,1072,1],"hazzard8e_ch8_table-8-6_p126.webp":[1028,648,1],"hazzard8e_ch8_table-8-7_p128.webp":[1028,696,1],"hazzard8e_ch8_table-8-8_p129.webp":[1032,232,1],"hazzard8e_ch90_figure-90-1_p1413.webp":[1012,574,1],"hazzard8e_ch90_table-90-1_p1411.webp":[500,584,1],"hazzard8e_ch90_table-90-2_p1413.webp":[1028,704,1],"hazzard8e_ch90_table-90-3_p1416.webp":[1028,328,1],"hazzard8e_ch91_table-91-1_p1423.webp":[1533,1167,1],"hazzard8e_ch91_table-91-2-continued_p1428.webp":[1539,2112,1],"hazzard8e_ch91_table-91-2-continued_p1429.webp":[1028,731,1],"hazzard8e_ch91_table-91-3_p1430.webp":[1536,2052,1],"hazzard8e_ch92_figure-92-1_p1436.webp":[886,374,1],"hazzard8e_ch92_figure-92-2_p1437.webp":[884,384,1],"hazzard8e_ch92_figure-92-3_p1437.webp":[884,396,1],"hazzard8e_ch92_figure-92-4_p1438.webp":[888,340,1],"hazzard8e_ch92_figure-92-5_p1438.webp":[888,354,1],"hazzard8e_ch93_figure-93-10_p1465.webp":[500,456,1],"hazzard8e_ch93_figure-93-11_p1465.webp":[500,456,1],"hazzard8e_ch93_figure-93-12_p1465.webp":[502,456,1],"hazzard8e_ch93_figure-93-13_p1465.webp":[502,456,1],"hazzard8e_ch93_figure-93-14_p1466.webp":[500,478,1],"hazzard8e_ch93_figure-93-15_p1466.webp":[500,480,1],"hazzard8e_ch93_figure-93-16_p1466.webp":[500,456,1],"hazzard8e_ch93_figure-93-17_p1466.webp":[500,456,1],"hazzard8e_ch93_figure-93-18_p1467.webp":[500,456,1],"hazzard8e_ch93_figure-93-19_p1467.webp":[500,500,1],"hazzard8e_ch93_figure-93-1_p1457.webp":[500,456,1],"hazzard8e_ch93_figure-93-20_p1469.webp":[502,456,1],"hazzard8e_ch93_figure-93-21_p1470.webp":[500,432,1],"hazzard8e_ch93_figure-93-2_p1457.webp":[502,456,1],"hazzard8e_ch93_figure-93-3_p1458.webp":[500,456,1],"hazzard8e_ch93_figure-93-4_p1458.webp":[500,480,1],"hazzard8e_ch93_figure-93-5_p1459.webp":[500,456,1],"hazzard8e_ch93_figure-93-6_p1459.webp":[502,456,1],"hazzard8e_ch93_figure-93-7_p1459.webp":[502,512,1],"hazzard8e_ch93_figure-93-8_p1460.webp":[500,456,1],"hazzard8e_ch93_figure-93-9_p1464.webp":[500,412,1],"hazzard8e_ch93_table-93-1_p1456.webp":[500,504,1],"hazzard8e_ch93_table-93-2_p1460.webp":[500,930,1],"hazzard8e_ch93_table-93-3_p1464.webp":[500,314,1],"hazzard8e_ch94_figure-94-1_p1474.webp":[1010,728,1],"hazzard8e_ch94_figure-94-2_p1475.webp":[884,692,1],"hazzard8e_ch94_figure-94-3_p1476.webp":[950,630,1],"hazzard8e_ch94_figure-94-4_p1478.webp":[498,378,1],"hazzard8e_ch94_figure-94-5_p1478.webp":[888,494,1],"hazzard8e_ch94_table-94-1_p1480.webp":[498,624,1],"hazzard8e_ch95_figure-95-1_p1487.webp":[886,658,1],"hazzard8e_ch95_figure-95-2_p1488.webp":[888,648,1],"hazzard8e_ch95_table-95-10_p1495.webp":[1034,306,1],"hazzard8e_ch95_table-95-11_p1496.webp":[1032,782,1],"hazzard8e_ch95_table-95-12_p1498.webp":[1032,388,1],"hazzard8e_ch95_table-95-13_p1499.webp":[500,432,1],"hazzard8e_ch95_table-95-14_p1502.webp":[1172,852,1],"hazzard8e_ch95_table-95-1_p1485.webp":[1032,328,1],"hazzard8e_ch95_table-95-2_p1485.webp":[500,328,1],"hazzard8e_ch95_table-95-3_p1485.webp":[500,364,1],"hazzard8e_ch95_table-95-4_p1486.webp":[1032,598,1],"hazzard8e_ch95_table-95-5_p1489.webp":[1032,258,1],"hazzard8e_ch95_table-95-6_p1491.webp":[1032,224,1],"hazzard8e_ch95_table-95-7_p1491.webp":[502,344,1],"hazzard8e_ch95_table-95-8_p1493.webp":[1032,1048,1],"hazzard8e_ch95_table-95-9_p1494.webp":[502,514,1],"hazzard8e_ch95_table95-1_p1485.png":[1400,445,1],"hazzard8e_ch96_figure-96-1_p1510.webp":[888,766,1],"hazzard8e_ch96_figure-96-2_p1511.webp":[888,752,1],"hazzard8e_ch96_figure-96-3_p1514.webp":[502,422,1],"hazzard8e_ch96_figure-96-4_p1518.webp":[886,520,1],"hazzard8e_ch96_figure96-3_p1514.png":[680,572,1],"hazzard8e_ch96_table-96-10_p1522.webp":[500,530,1],"hazzard8e_ch96_table-96-1_p1512.webp":[1030,356,1],"hazzard8e_ch96_table-96-2_p1513.webp":[500,938,1],"hazzard8e_ch96_table-96-3_p1513.webp":[502,936,1],"hazzard8e_ch96_table-96-4_p1514.webp":[500,572,1],"hazzard8e_ch96_table-96-5_p1517.webp":[500,600,1],"hazzard8e_ch96_table-96-6_p1519.webp":[500,352,1],"hazzard8e_ch96_table-96-7_p1520.webp":[500,346,1],"hazzard8e_ch96_table-96-8_p1521.webp":[500,452,1],"hazzard8e_ch96_table-96-9_p1522.webp":[500,604,1],"hazzard8e_ch96_table96-2_p1513.png":[684,1273,1],"hazzard8e_ch97_figure97-1.png":[1405,1297,1],"hazzard8e_ch97_figure97-2.png":[830,809,1],"hazzard8e_ch97_figure97-3.png":[766,1238,1],"hazzard8e_ch97_table97-5_p1534.png":[763,441,1],"hazzard8e_ch97_table97-9_p1538.png":[804,1326,1],"hazzard8e_ch98_figure98-1.png":[1414,956,1],"hazzard8e_ch98_figure98-2.png":[765,1172,1],"hazzard8e_ch98_figure98-3.png":[766,603,1],"hazzard8e_ch98_figure98-4.png":[1344,1458,1],"hazzard8e_ch98_figure98-5.png":[1485,855,1],"hazzard8e_ch98_table98-8_p1555.png":[759,482,1],"hazzard8e_ch99_figure99-1.png":[756,542],"hazzard8e_ch99_figure99-2.png":[1058,429],"hazzard8e_ch99_figure99-3.png":[706,456],"hazzard8e_ch99_figure99-4.png":[933,517],"hazzard8e_ch99_figure99-5.png":[706,761],"hazzard8e_ch99_figure99-6.png":[666,448],"hazzard8e_ch99_figure99-7.png":[700,579],"hazzard8e_ch99_figure99-8.png":[690,1046],"hazzard8e_ch9_table-9-10_p145.webp":[1030,670,1],"hazzard8e_ch9_table-9-11_p147.webp":[498,316,1],"hazzard8e_ch9_table-9-12_p148.webp":[1028,474,1],"hazzard8e_ch9_table-9-13_p149.webp":[498,1312,1],"hazzard8e_ch9_table-9-14_p149.webp":[498,902,1],"hazzard8e_ch9_table-9-1_p134.webp":[496,430,1],"hazzard8e_ch9_table-9-2_p136.webp":[498,452,1],"hazzard8e_ch9_table-9-3_p137.webp":[1030,710,1],"hazzard8e_ch9_table-9-4_p138.webp":[1400,876,1],"hazzard8e_ch9_table-9-5_p143.webp":[1030,776,1],"hazzard8e_ch9_table-9-6_p144.webp":[1030,654,1],"hazzard8e_ch9_table-9-7_p144.webp":[500,398,1],"hazzard8e_ch9_table-9-8_p144.webp":[500,326,1],"hazzard8e_ch9_table-9-9_p145.webp":[498,378,1],"ima2026_album_picture1_Q7.png":[465,505],"ima2026_album_picture3_Q64.png":[798,961]};
 function prepareImages(root){
   for(const image of root.querySelectorAll('img')){
     const source=image.dataset.src||image.getAttribute('src')||'',dimensions=imageSizes[source.split('/').pop()];
@@ -808,30 +826,38 @@ const MOCK_KEY='hazzard-mock-v1',DRILL_KEY='hazzard-drills-v1',MISSED_KEY='hazza
 const chapterTextPromises=new Map();
 function loadChapterText(entry){if(!chapterTextPromises.has(entry.file))chapterTextPromises.set(entry.file,routeFetch('chapters/'+entry.file).then(r=>{if(!r.ok)throw new Error('Chapter unavailable');return r.text()}).catch(e=>{chapterTextPromises.delete(entry.file);throw e}));return chapterTextPromises.get(entry.file)}
 function escHtml(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-window.HazzardStudyPreview={async html(chapter){
+const macroYield=()=>new Promise(resolve=>setTimeout(resolve,0));
+async function buildChapterElement(chapter,yieldSteps=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
   if(!entry)throw Error('Chapter unavailable');
   const [text,layout]=await Promise.all([loadChapterText(entry),entry.textLayout?readingJSON(entry.textLayout):null]);
   const html=HazzardChapterContent.renderMarkdown(text,id,imageSizes);
-  if(!layout)return html;
+  if(yieldSteps&&text.length>24000)await macroYield();
   const article=document.createElement('article');article.innerHTML=html;
-  HazzardChapterContent.applyLayout(article,layout);
-  if(/s$/.test(id)||id==='law')for(const block of article.querySelectorAll('p[dir=rtl],li[dir=rtl]'))HazzardChapterContent.formatHebrewReferences(block);
-  return article.innerHTML;
+  if(layout){
+    if(yieldSteps&&text.length>24000)await macroYield();
+    HazzardChapterContent.applyLayout(article,layout);
+    if(/s$/.test(id)||id==='law')for(const block of article.querySelectorAll('p[dir=rtl],li[dir=rtl]'))HazzardChapterContent.formatHebrewReferences(block);
+  }
+  return article;
+}
+window.HazzardStudyPreview={async html(chapter){
+  return (await buildChapterElement(chapter,false)).innerHTML;
 }};
-async function chapterArticle(id){
+async function chapterArticle(id,yieldSteps=false){
   const article=document.createElement('article');article.className='reading-copy';article.id='copy';article.dataset.chapterId=id;
   const names={bank:'Question bank',mock:'Exam simulation',drugs:'Drugs',home:'Home'};
   if(names[id]){const title=document.createElement('h1');title.textContent=names[id];article.append(title);return article;}
   const entry=manifestChapters.find(c=>String(c.number)===id);
   if(entry){
     try{
-      article.innerHTML=await HazzardStudyPreview.html(id);
+      const built=await buildChapterElement(id,yieldSteps);
+      built.className='reading-copy';built.id='copy';built.dataset.chapterId=id;
       // This original label reserves its published sentence ID in older chapters.
       const edition=document.createElement('p');edition.className='eyebrow';edition.hidden=true;
-      edition.textContent=/^laws?$/.test(id)?'PRIMARY LAW':'CHAPTER '+id.replace(/s$/,'')+' / HAZZARD';article.prepend(edition);
-      if(!article.querySelector('h1'))throw Error('Missing chapter title');
-      return article;
+      edition.textContent=/^laws?$/.test(id)?'PRIMARY LAW':'CHAPTER '+id.replace(/s$/,'')+' / HAZZARD';built.prepend(edition);
+      if(!built.querySelector('h1'))throw Error('Missing chapter title');
+      return built;
     }catch{}
   }
   article.dataset.notLoaded='true';
@@ -853,11 +879,12 @@ const orderedChapters=manifestChapters.filter(c=>c.kind==='chapter'||c.studyOnly
   return an&&bn?Number(a.number)-Number(b.number):an?-1:bn?1:String(a.number).localeCompare(String(b.number));
 });
 // Common Hebrew topic names also used in these chapters’ study pages.
+const excludedSyllabusChapters=new Set(['2','3','4','5','6','34','62']);
 const chapterSearchNames={'42':'שבריריות','43':'נפילות','58':'דליריום','59':'דמנציה','61':'פרקינסון','99':'סוכרת','law':'חוק ישראל ברוקדייל'};
 for(const entry of orderedChapters){
   const id=String(entry.number),li=document.createElement('li');li.className='library-row';
   const name=document.createElement('a');name.className='chapter-name';name.dataset.chapter=entry.studyOnly?id+'s':id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);const context=document.createElement('span'),label=document.createElement('strong');context.className='chapter-row-context';context.textContent=id==='law'?'':id+' ·';label.className='chapter-row-title';label.textContent=entry.title;name.append(context,label);name.title=entry.title;li.append(name);
-  if(['2','3','4','5','6','34','62'].includes(id)){const note=document.createElement('small');note.className='mcq-source-note chapter-p005-note';note.textContent='Not on 2026 exam syllabus';name.append(note);}
+  if(excludedSyllabusChapters.has(id)){const note=document.createElement('small');note.className='mcq-source-note chapter-p005-note';note.textContent='Not on 2026 exam syllabus';name.append(note);}
   if(entry.studyOnly){const note=document.createElement('small');note.className='library-progress';note.textContent='Study page only - full chapter not in the reader';name.append(note);}
   const studyId=id==='law'?'laws':id+'s',actions=document.createElement('span');
   actions.className='chapter-actions';
@@ -868,12 +895,12 @@ for(const entry of orderedChapters){
     const link=document.createElement('a');link.className='library-study';link.href='?chapter='+encodeURIComponent(studyId);link.textContent='Study';link.setAttribute('aria-label','Study '+entry.title);actions.append(link);
   }
   li.append(actions);
-  name.setAttribute('aria-label','Read '+entry.title);
+  name.setAttribute('aria-label','Read '+(id==='law'?'':id+' · ')+entry.title);
   li.dataset.chapterRow=id;li.dataset.readingChapter=entry.studyOnly?id+'s':id;li.dataset.search=id+' '+entry.title+' '+name.textContent+' '+(chapterSearchNames[id]||'');$('#chapterRows').append(li);
 }
 const CHAPTER_SORT_KEY='hazzard-chapters-sort-v1';
 let chapterSort='number',sortTicket=0;
-try{const saved=localStorage.getItem(CHAPTER_SORT_KEY);if(['number','title','yield','recent'].includes(saved))chapterSort=saved;}catch{}
+try{const saved=localStorage.getItem(CHAPTER_SORT_KEY);if(['number','title','yield','recent','weak'].includes(saved))chapterSort=saved;}catch{}
 if(new URL(location.href).searchParams.get('chapterSort')==='weak')chapterSort='weak';
 function paintChapterSort(){$('#chapterSortSelect').value=chapterSort;}
 paintChapterSort();
@@ -915,10 +942,13 @@ async function sortChapterRows(){
     if(ticket!==sortTicket)return;
     const titles=new Map(orderedChapters.map(c=>[String(c.number),c.title.replace(/^(the|an|a)\s+/i,'')]));
     const numeric=id=>/^\d+$/.test(id),ranked=id=>numeric(id)||(mode==='weak'?totals.has(id):asked.has(id));
+    const studyKey=id=>id==='law'?'laws':id+'s';
+    const done=id=>manualRead(id)||manualRead(studyKey(id));
+    const weakTier=id=>excludedSyllabusChapters.has(id)?3:(totals.get(id)??0)<=0?2:done(id)?1:0;
     rows.sort((a,b)=>{
       const x=a.dataset.chapterRow,y=b.dataset.chapterRow;
-      // Study next: chapters marked Completed go below the ones still to read.
-      if(mode==='weak'){const dx=manualRead(a.dataset.readingChapter||x),dy=manualRead(b.dataset.readingChapter||y);if(dx!==dy)return dx?1:-1;}
+      // Study next: unread exam-bearing chapters precede completed ones; 0-question and syllabus-excluded go last.
+      if(mode==='weak'){const tx=weakTier(x),ty=weakTier(y);if(tx!==ty)return tx-ty;}
       if(mode==='recent'){const delta=(recent.get(y)??-1)-(recent.get(x)??-1);if(delta)return delta;}
       if((mode==='yield'||mode==='weak')&&ranked(x)&&ranked(y)&&(!numeric(x)||!numeric(y))){
         const delta=mode==='weak'?(totals.get(y)??0)-(totals.get(x)??0):(asked.get(y)??0)-(asked.get(x)??0);
@@ -927,16 +957,20 @@ async function sortChapterRows(){
       // Resolve undated and tied entries in book order.
       if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:x.localeCompare(y);
       if(mode==='title')return titles.get(x).localeCompare(titles.get(y),'en',{sensitivity:'base'})||Number(x)-Number(y);
-      if(mode==='weak'&&totals.get(y)!==totals.get(x))return totals.get(y)-totals.get(x);
-      if(mode==='yield'||mode==='weak')return examYieldRank.get(x)-examYieldRank.get(y);
+      if(mode==='weak'&&(totals.get(y)??0)!==(totals.get(x)??0))return (totals.get(y)??0)-(totals.get(x)??0);
+      if(mode==='yield'||mode==='weak')return (examYieldRank.get(x)??9999)-(examYieldRank.get(y)??9999)||Number(x)-Number(y);
       return Number(x)-Number(y);
     });
-    $('#chapterRows').append(...rows);$('#chapterSortStatus').hidden=true;
+    $('#chapterRows').append(...rows);
+    const sortStatus=$('#chapterSortStatus');
+    sortStatus.hidden=mode!=='weak';
+    sortStatus.textContent=mode==='weak'?'Unread chapters with missed or untried exam questions first.':'';
   }catch{if(ticket!==sortTicket)return;$('#chapterSortStatus').hidden=false;$('#chapterSortStatus').textContent='Exam counts unavailable. Reconnect and choose Exam yield again.';}
 }
 $('#chapterSortSelect').onchange=async event=>{
   chapterSort=event.target.value;const url=new URL(location.href);
-  if(chapterSort==='weak')url.searchParams.set('chapterSort','weak');else{url.searchParams.delete('chapterSort');try{const raw=localStorage.getItem(CHAPTER_SORT_KEY);if(raw!==null&&!['number','title','yield','recent'].includes(raw))HazzardStorage.preserveUnreadable(CHAPTER_SORT_KEY,raw);HazzardStorage.setItem(CHAPTER_SORT_KEY,chapterSort);}catch{}}
+  if(chapterSort==='weak')url.searchParams.set('chapterSort','weak');else url.searchParams.delete('chapterSort');
+  try{const raw=localStorage.getItem(CHAPTER_SORT_KEY);if(raw!==null&&!['number','title','yield','recent','weak'].includes(raw))HazzardStorage.preserveUnreadable(CHAPTER_SORT_KEY,raw);HazzardStorage.setItem(CHAPTER_SORT_KEY,chapterSort);}catch{}
   history.replaceState(history.state,'',url);await sortChapterRows();searchChapters();
 };
 sortChapterRows();
@@ -1001,23 +1035,25 @@ document.addEventListener('keydown',e=>{
 });
 const bottomSlot=document.createElement('div');bottomSlot.id='bottomSlot';
 bottomSlot.append(appTabs,markBar,examBar,undoToast);document.body.append(bottomSlot);
-new ResizeObserver(()=>{const height=bottomSlot.getBoundingClientRect().height;if(height)document.documentElement.style.setProperty('--tabs-height',height+'px');}).observe(bottomSlot);
+new ResizeObserver(()=>{const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;const height=bottomSlot.getBoundingClientRect().height/zoomFactor;if(height)document.documentElement.style.setProperty('--tabs-height',height+'px');}).observe(bottomSlot);
 let examIndex=-1;
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
 let savedTickTimer;
 function showSaved(message='✓ Saved'){if(panel?.open&&panel.dataset.currentPane==='notebook'&&/Removed/.test(message))return;savedTick.textContent=message;savedTick.hidden=false;clearTimeout(savedTickTimer);savedTickTimer=setTimeout(()=>savedTick.hidden=true,1800)}
 let contentsTargets=[],examPages=[];
-function identifySections(){
-  contentsTargets=[];
-  for(const heading of copy.querySelectorAll('h2,h3,h4')){
+function identifySections(root=copy){
+  const targets=[];
+  for(const heading of root.querySelectorAll('h2,h3,h4')){
     if(heading.textContent.trim().toLowerCase()!=='key clinical points')continue;
     for(let block=heading.nextElementSibling;block&&!block.matches('h1,h2,h3,h4');block=block.nextElementSibling){
       if(block.matches('ol'))block.classList.add('clinical-point-list');
     }
   }
-  for(const heading of copy.querySelectorAll('h1,h2:not(.callout-heading),h3')){
-    contentsTargets.push({heading,target:heading.id||'reader-section-'+contentsTargets.length});
+  for(const heading of root.querySelectorAll('h1,h2:not(.callout-heading),h3')){
+    targets.push({heading,target:heading.id||'reader-section-'+targets.length});
   }
+  if(root===copy)contentsTargets=targets;
+  return targets;
 }
 // Display-only: book page markers become a small inline tag, and a paragraph the
 // page break cut mid-sentence is joined back into one paragraph.
@@ -1050,6 +1086,7 @@ const emptyProvenance={bookObjects:{placements:[],objects:{}},claims:{},evidence
 async function chapterMarkUnits(id){
   if(!id||['bank','mock','home','drugs'].includes(id))return null;
   const chapter=manifestChapters.find(c=>String(c.number)===id);
+  if(manifestLoaded&&!chapter)return null;
   if(manifestLoaded&&chapter&&!chapter.markUnits&&manifestData.markUnitFiles)return null;
   if(chapter?.markUnits){
     try{return await readingJSON(chapter.markUnits);}catch{/* Older cached editions carry the complete registry. */}
@@ -1076,7 +1113,7 @@ function wrapRanges(block,ranges){
   while(n=walker.nextNode()){nodes.push({n,start:offset,end:offset+n.length});offset+=n.length}
   for(const {n,start,end}of nodes){if(!n.data.trim()&&n.parentElement.matches('ul,ol,table,thead,tbody,tfoot,tr'))continue;const f=document.createDocumentFragment();let cursor=0;for(const r of ranges){const a=Math.max(start,r.start),b=Math.min(end,r.end);if(b<=a)continue;const from=a-start,to=b-start;if(from>cursor)f.append(document.createTextNode(n.data.slice(cursor,from)));const s=document.createElement('span');s.dataset.unit=r.unit.id;s.textContent=n.data.slice(from,to);r.unit.parts.push(s);f.append(s);cursor=to}if(cursor<n.length)f.append(document.createTextNode(n.data.slice(cursor)));n.replaceWith(f)}
 }
-function registerUnits(copy,unitMap,retainedMarkIds){
+async function registerUnits(copy,unitMap,retainedMarkIds,sectionTargets=contentsTargets,shouldYield=false){
 const markIdQueues=new Map(Object.entries(retainedMarkIds?.entries||{}).map(([key,ids])=>[key,[...ids]]));let nextUnit=retainedMarkIds?.maxId||0;
 function newUnit(text,parts=[],scope=''){
   const retained=markIdQueues.get(scope+'|'+text.replace(/\s+/g,' ').trim())?.shift();
@@ -1123,7 +1160,9 @@ function passageRanges(range){
   return ranges.flatMap(part=>part.text.trim().length<range.text.trim().length?passageRanges(part):[part]);
 }
 // Paragraphs split into sentences across inline emphasis. Other text blocks are whole units.
-for(const block of copy.querySelectorAll('h1,h2,h3,h4,h5,h6,li,td,th,caption,figcaption,dt,dd')){
+let processed=0;
+const blocks=[...copy.querySelectorAll('h1,h2,h3,h4,h5,h6,li,td,th,caption,figcaption,dt,dd')];
+for(const block of blocks){
   if(block.closest('[data-unit],[data-grouped-units]'))continue;
   const text=block.textContent;
   if(!text.trim())continue;
@@ -1131,9 +1170,12 @@ for(const block of copy.querySelectorAll('h1,h2,h3,h4,h5,h6,li,td,th,caption,fig
   if(ranges.length===1)block.dataset.unit=ranges[0].unit.id;
   else block.dataset.groupedUnits='';
   wrapRanges(block,ranges);
+  if(shouldYield&&++processed%200===0)await macroYield();
 }
-for(const p of copy.querySelectorAll('p')){
+const paragraphs=[...copy.querySelectorAll('p')];
+for(const p of paragraphs){
   if(p.closest('[data-unit],[data-grouped-units]'))continue;const ranges=sentences(p.textContent).filter(s=>s.text.trim()).flatMap(passageRanges).map(s=>({...s,unit:newUnit(s.text,[],unitScope(p))}));wrapRanges(p,ranges);
+  if(shouldYield&&++processed%200===0)await macroYield();
 }
 for(const figure of copy.querySelectorAll('svg,img')){if(figure.closest('[data-unit]'))continue;const u=newUnit(figure.getAttribute('aria-label')||figure.getAttribute('alt')||'Figure',[figure],unitScope(figure));figure.dataset.unit=u.id}
 // Include loose labels such as the text introducing an exam pearl.
@@ -1159,7 +1201,7 @@ for(const note of copy.querySelectorAll('.note')){
   note.before(details);details.append(summary,note);
 }
 // New navigation targets are assigned after mark identities, preserving saved highlights.
-for(const {heading,target} of contentsTargets)if(!heading.id)heading.id=target;
+for(const {heading,target} of sectionTargets)if(!heading.id)heading.id=target;
 // Keep callout appearance, Contents entries and saved unit identities unchanged.
 for(const old of copy.querySelectorAll('h4')){
   if(!/^(Learning Objectives|Key Clinical Points)$/i.test(old.textContent.trim()))continue;
@@ -1280,12 +1322,26 @@ function measureViewport(){
   const v=window.visualViewport,top=(v?.offsetTop||0)/zoomFactor,left=(v?.offsetLeft||0)/zoomFactor,height=(v?.height||innerHeight)/zoomFactor,width=(v?.width||innerWidth)/zoomFactor;
   const root=document.documentElement;const editing=/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName);const keyboard=editing&&Math.max(innerHeight,document.documentElement.clientHeight)/zoomFactor-height>120;document.body.classList.toggle('keyboard-open',keyboard);root.style.setProperty('--vv-top',top+'px');root.style.setProperty('--vv-left',left+'px');root.style.setProperty('--vv-height',height+'px');root.style.setProperty('--vv-width',width+'px');root.style.setProperty('--vv-bottom-gap',Math.max(0,innerHeight/zoomFactor-top-height)+'px');
   measureReaderEnd();
-  if(panel.open&&panel.dataset.primary!=='true'){const r=panel.getBoundingClientRect(),tabs=appTabs.getBoundingClientRect().height;panel.style.setProperty('--sheet-left',(left+(width-r.width)/2)+'px');panel.style.setProperty('--sheet-top',Math.max(top,top+height-tabs-r.height)+'px')}
+  if(panel.open&&panel.dataset.primary!=='true'){const r=panel.getBoundingClientRect(),panelW=r.width/zoomFactor,panelH=r.height/zoomFactor,tabs=appTabs.getBoundingClientRect().height/zoomFactor;panel.style.setProperty('--sheet-left',(left+(width-panelW)/2)+'px');panel.style.setProperty('--sheet-top',Math.max(top,top+height-tabs-panelH)+'px')}
 }
 // Controls occupy their own flex row, outside the scrolling reading area.
 function measureReaderEnd(){document.documentElement.style.setProperty('--reader-end-clearance','0px')}
-function setUnderlyingInert(value){for(const id of ['readerViewport','library','desk'])document.getElementById(id).inert=value;}
-function hidePanel(){$('#readerDebug').open=false;panel.removeAttribute('aria-modal');setUnderlyingInert(false);document.body.classList.remove('nav-page-open');const cards=$('#flashcardView');if(cards)cards.hidden=true;document.body.classList.remove('flashcards-open');if(notebookRemovedHighlights.size||notebookRemovedAnswerHighlights.size)notebookCache=null;notebookRemovedHighlights.clear();if(panel.open)panel.close();anchor?.setAttribute('aria-expanded','false');syncTabs()}
+let focusAfterPanelClose=null;
+function setUnderlyingInert(value,modalSheet=false){
+  for(const id of ['readerViewport','library','desk'])document.getElementById(id).inert=value;
+  chapterHeader.inert=modalSheet||chapterHeader.classList.contains('is-collapsed');
+  bottomSlot.inert=modalSheet||(bottomSlot.classList.contains('is-collapsed')&&getComputedStyle(bottomSlot).visibility==='hidden');
+}
+function hidePanel(){
+  $('#readerDebug').open=false;panel.removeAttribute('aria-modal');setUnderlyingInert(false,false);
+  document.body.classList.remove('nav-page-open');const cards=$('#flashcardView');if(cards)cards.hidden=true;document.body.classList.remove('flashcards-open');
+  if(notebookRemovedHighlights.size||notebookRemovedAnswerHighlights.size||notebookRemovedErrorNotes.size)notebookCache=null;
+  notebookRemovedHighlights.clear();if(panel.open)panel.close();anchor?.setAttribute('aria-expanded','false');syncTabs();
+  if(focusAfterPanelClose){
+    const target=focusAfterPanelClose;focusAfterPanelClose=null;
+    requestAnimationFrame(()=>{if(target?.isConnected&&!target.closest('[hidden],[inert]'))target.focus({preventScroll:true});});
+  }
+}
 function closePanel(){
   if(closingHistory)return;
   if(history.state?.hazzardPreviousURL||history.state?.hazzardDepth){closingHistory=true;history.back();return;}
@@ -1348,6 +1404,12 @@ const displayHeading=document.createElement('h2');displayHeading.textContent='Ap
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1'),settingsVersion=$('#settingsVersion');
 sectionHeading.append(sectionTitle,settingsVersion);libraryHeader.after(sectionHeading);
+function syncPracticeCramRow(){
+  const row=$('#practiceCramRow');if(!row)return;
+  const left=window.HazzardPlan?.daysLeft?.()??null;
+  row.hidden=left!==null&&left>14;
+}
+addEventListener('hazzard-plan-change',syncPracticeCramRow);
 function displayPane(name){
   dismissMarkBar();setReadingBarsHidden(false);
   const section=settingsParts.get(name);
@@ -1355,7 +1417,7 @@ function displayPane(name){
   const pane=$('[data-pane="'+name+'"]');if(!pane)return;
   if(name==='flashcards'){
     delete chapterHeader.dataset.library;libraryHeader.hidden=true;
-    if(panel.open)panel.close();setUnderlyingInert(true);document.body.classList.add('flashcards-open');
+    if(panel.open)panel.close();setUnderlyingInert(true,false);document.body.classList.add('flashcards-open');
     pane.hidden=false;pane.scrollTop=0;setReadingBarsHidden(false);syncTabs();return HazzardFlashcards.show();
   }
   setPanelExpanded(false);
@@ -1370,11 +1432,13 @@ function displayPane(name){
     const place=HazzardMCQ.readPracticePlace();
     $('#resumePracticeRow').hidden=!place;
     if(place)$('#resumePracticeLink').href=HazzardMCQ.practiceURL();
+    syncPracticeCramRow();
   }
+  let notebookReady=null;
   if(name==='notebook'){
     syncBookmark();
     const signature=notebookSignature();
-    if(!notebookCache||signature.length!==notebookCache.length||signature.some((v,i)=>v!==notebookCache[i]))renderNotebook();
+    if(!notebookCache||signature.length!==notebookCache.length||signature.some((v,i)=>v!==notebookCache[i]))notebookReady=renderNotebook();
   }if(name==='practice'){HazzardChanged.refresh();refreshMissedCount();refreshReview();HazzardFlashcards.refreshDue();}
   if(name==='cram')HazzardCram.render(pane);
   const primary=name!=='contents';panel.dataset.primary=String(primary);
@@ -1382,7 +1446,7 @@ function displayPane(name){
   if(primary){delete chapterHeader.dataset.library;libraryHeader.hidden=true;}
   panel.removeAttribute('role');
   if(modalContents)panel.setAttribute('aria-modal','true');else panel.removeAttribute('aria-modal');
-  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents);sectionTitle.textContent=pane.dataset.title;
+  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents,modalContents);sectionTitle.textContent=pane.dataset.title;
   if(!panel.open){
     panel.show();
     if(name==='notebook'&&!notebookEmpty.hidden&&notebookEmpty.contains(document.activeElement)){
@@ -1406,6 +1470,7 @@ function displayPane(name){
     });}
   }
   if(name==='contents')pane.querySelector('.reader-section-link')?.focus({preventScroll:true});
+  return notebookReady;
 }
 panel.addEventListener('keydown',event=>{
   if(event.key!=='Tab'||!panel.open||panel.getAttribute('aria-modal')!=='true')return;
@@ -1456,7 +1521,7 @@ function renderScreen(state){
   hidePanel();currentView=id;syncLibraryHeader();
   for(const v of ['reader','desk','library'])$('#'+v).hidden=v!==id;
   $('#readerViewport').hidden=id!=='reader';
-  examBar.hidden=!state?.hazzardExam;document.body.classList.toggle('examining',!examBar.hidden);if(examBar.hidden)for(const p of examPages)p.classList.remove('exam-current');
+  examBar.hidden=!(state?.hazzardExam&&examPages.length);document.body.classList.toggle('examining',!examBar.hidden);if(examBar.hidden)for(const p of examPages)p.classList.remove('exam-current');
   setReadingBarsHidden(false);
   findBar.hidden=!state?.hazzardFind;document.body.classList.toggle('finding',!findBar.hidden);$('#findToggle').setAttribute('aria-expanded',String(!findBar.hidden));
   if(findBar.hidden){CSS.highlights?.delete('page-find');CSS.highlights?.delete('page-find-current')}
@@ -1464,7 +1529,7 @@ function renderScreen(state){
   const paneReady=state?.hazzardPane?displayPane(state.hazzardPane):null;
   const viewTitle=state?.hazzardPane==='flashcards'?'Flashcards':state?.hazzardPane?sectionTitle.textContent:id==='desk'?'Home':id==='library'?'Chapters':cid==='bank'?(launchParams.get('review')==='1'?'Review':'Question bank'):cid==='mock'?(launchParams.get('simulation')==='1'?'Exam simulation':'Mock builder'):chapterTitle;
   document.title='Hazzard Reader — '+viewTitle;
-  if(!state?.hazzardPane&&id==='desk')refreshResume();if(!state?.hazzardPane&&id==='library'){if(chapterSort==='recent')sortChapterRows();refreshLibraryMarks();}
+  if(!state?.hazzardPane&&id==='desk')refreshResume();if(!state?.hazzardPane&&id==='library'){if(['weak','recent'].includes(chapterSort))sortChapterRows();refreshLibraryMarks();}
   if(changed){if(id==='reader')scrollReadingTo(lastReaderY);window.scrollTo(0,state?.hazzardWindowY||0)}
   syncTabs();syncMarkingUI();updateStorageNotice();viewport();return paneReady;
 }
@@ -1591,13 +1656,18 @@ function holdReadingAnchor(anchor){
   restore();cancelAnimationFrame(anchorFrame);
   anchorFrame=requestAnimationFrame(()=>{restore();anchorFrame=0;});
 }
+let anchorScrollTimer=0;
 function rememberAnchor(){
   if(!anchorFrame&&anchorWidth===innerWidth){
     if(readerScroll.scrollTop<1)lastReadingAnchor=null;
     else lastReadingAnchor=visibleReadingAnchor()||lastReadingAnchor;
   }
 }
-readerScroll.addEventListener('scroll',rememberAnchor,{passive:true});
+readerScroll.addEventListener('scroll',()=>{
+  clearTimeout(anchorScrollTimer);
+  if(readerScroll.scrollTop<1){lastReadingAnchor=null;return;}
+  anchorScrollTimer=setTimeout(rememberAnchor,120);
+},{passive:true});
 addEventListener('resize',()=>{
   if(anchorWidth!==innerWidth){anchorWidth=innerWidth;holdReadingAnchor(lastReadingAnchor);}
 });
@@ -1647,8 +1717,20 @@ document.addEventListener('click',e=>{
 });
 panel.addEventListener('cancel',e=>{e.preventDefault();closePanel();});
 panel.addEventListener('click',e=>{if(e.target!==panel)return;const box=panel.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)closePanel();});
-$('#closePanel').onclick=()=>{closePanel();anchor?.focus({preventScroll:true})};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(panel.open){e.preventDefault();closePanel()}else if(!findBar.hidden)closeFind();else if(!markBar.hidden)dismissMarkBar()}});
+$('#closePanel').onclick=()=>{
+  if(panel.open&&panel.dataset.primary!=='true')focusAfterPanelClose=(panel.dataset.currentPane==='contents'?$('#chapterHeaderTitle'):anchor)||$('#chapterHeaderTitle');
+  closePanel();
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(panel.open){
+      e.preventDefault();
+      if(panel.dataset.primary!=='true')focusAfterPanelClose=(panel.dataset.currentPane==='contents'?$('#chapterHeaderTitle'):anchor)||$('#chapterHeaderTitle');
+      closePanel();
+    }else if(!findBar.hidden)closeFind();
+    else if(!markBar.hidden)dismissMarkBar();
+  }
+});
 // The selected long-press gesture owns the entire interaction, from press to release.
 const readingText='#copy,.mcq-explanation';
 document.addEventListener('dragstart',e=>{if(!browserSelectsReaderText()&&!isReaderControl(e.target)&&e.target.closest?.(readingText))e.preventDefault();},true);
@@ -1872,13 +1954,42 @@ function notebookHighlightItems(ch,items){
 // Read-only placement. Use the actual attached marker or registered unit first.
 // Table-cell lines joined by <br> read as one run of words; show them with a separator.
 function notebookLineBreaks(parts,text){
-  if(!parts.length)return '';
+  if(!parts.length)return null;
+  const clean=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const range=document.createRange();range.setStartBefore(parts[0]);range.setEndAfter(parts.at(-1));
-  const fragment=range.cloneContents();if(!fragment.querySelector('br'))return '';
+  const fragment=range.cloneContents();if(!fragment.querySelector('br'))return null;
   for(const node of fragment.querySelectorAll('[data-reader-metadata],.exam-page-badge'))node.remove();
-  for(const br of fragment.querySelectorAll('br'))br.replaceWith(' · ');
-  const shown=fragment.textContent.replace(/\s+/g,' ').replace(/^(?:\s*·\s*)+|(?:\s*·\s*)+$/g,'').trim();
-  return shown.replace(/ · /g,'').replace(/\s/g,'')===String(text).replace(/\s/g,'')?shown:'';
+  if(clean(fragment.textContent)!==clean(text))return null;
+  for(const br of fragment.querySelectorAll('br'))br.replaceWith('\0');
+  const lines=fragment.textContent.split('\0');
+  while(lines.length&&!lines[0].trim())lines.shift();
+  while(lines.length&&!lines.at(-1).trim())lines.pop();
+  const collapsed=[];
+  for(const seg of lines){
+    if(!seg.trim()){if(collapsed.length)collapsed[collapsed.length-1]+=seg;}
+    else collapsed.push(seg);
+  }
+  return collapsed.length>1?collapsed:null;
+}
+function shortMarkContext(parts,index,start,end,text){
+  const clean=s=>String(s||'').replace(/\s+/g,' ').trim();
+  const word=clean(text);
+  if(!word||word.length>=12)return '';
+  const tr=parts[0]?.closest('tr');
+  if(tr){
+    const cells=[...tr.querySelectorAll(':scope>th,:scope>td')];
+    const other=cells.find(c=>!c.contains(parts[0])&&clean(c.textContent));
+    if(other){
+      const clone=other.cloneNode(true);
+      clone.querySelectorAll('[data-reader-metadata],.exam-page-badge').forEach(n=>n.remove());
+      const label=clean(clone.textContent).slice(0,72);
+      if(label&&label!==word)return label;
+    }
+  }
+  const pre=clean(index.s.slice(Math.max(0,start-28),start));
+  const suf=clean(index.s.slice(end,end+28));
+  if(!pre&&!suf)return '';
+  return (pre?'…'+pre+' ':'')+'['+word+']'+(suf?' '+suf+'…':'');
 }
 function notebookPlacements(root,units,items){
   const index=bookTextIndex(root),anchored=new Map([...root.querySelectorAll('[data-mark-key]')].map(n=>[n.dataset.markKey,n]));
@@ -1897,7 +2008,10 @@ function notebookPlacements(root,units,items){
     if(parts.length){const range=document.createRange();range.setStartBefore(parts[0]);range.setEndAfter(parts.at(-1));({start,end}=bookOffsets(index,range));}
     if(start<0){const match=exactBookQuote(index.s,item);if(match.at>=0&&!match.ambiguous){start=match.at;end=start+item.text.length;}}
     if(start<0){unplaced.push(item);continue;}
-    placed.push({id:item.id,mark:{...item,displayText:notebookLineBreaks(parts,item.text)},start,end,group:bookGroup(index,start)});
+    const contextHint=!item.prefix&&!item.suffix?shortMarkContext(parts,index,start,end,item.text):'';
+    const displayLines=notebookLineBreaks(parts,item.text);
+    const displayText=displayLines?displayLines.map(s=>s.replace(/\s+/g,' ').trim()).join(' · '):'';
+    placed.push({id:item.id,mark:{...item,displayText,...(displayLines?{displayLines}:{}),...(contextHint?{contextHint}:{})},start,end,group:bookGroup(index,start)});
   }
   placed.sort((a,b)=>a.start-b.start||a.end-b.end||a.id.localeCompare(b.id));
   const numbers=chapterPointOrder(placed),groups=new Map();
@@ -1913,22 +2027,26 @@ async function notebookSections(ch,items){
   if(ch===cid&&readingPage)return notebookPlacements(copy,unitMap,items);
   const cached=articleCache.get(ch);
   if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items);
-  const [root,registry]=await Promise.all([chapterArticle(ch),chapterMarkUnits(ch)]);
+  const [root,registry]=await Promise.all([chapterArticle(ch,true),chapterMarkUnits(ch)]);
   if(root.dataset.notLoaded)throw Error('Chapter unavailable');
   const saved=JSON.parse(localStorage.getItem('stage-a-highlights-v1:'+ch)||'{}'),units=new Map();
   HazzardStudyPage.prepareWording(root,saved);HazzardFlashcards.foldRecall?.(root,ch,saved);
   if(ch==='laws')await HazzardLawCards.decorate(root,'',saved);
-  smoothPageMarkers(root);registerUnits(root,units,registry);
+  smoothPageMarkers(root);await registerUnits(root,units,registry,[],true);
+  await macroYield();
   HazzardChapterContent.formatReadEndMatter(root,ch);HazzardStudyPage.mount(root,ch);
   return notebookPlacements(root,units,items);
 }
 async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
   if(!items.length)return;
+  list.style.minBlockSize=(items.length*42)+'px';
   const loading=document.createElement('li');loading.className='meta';loading.textContent='Loading chapter sections…';list.replaceChildren(loading);
+  setNotebookBusy(true);
   let sections;
   try{sections=await notebookSections(ch,items);}
   catch{sections=[{heading:'Chapter unavailable · saved text',marks:items.map(m=>({...m,number:null})),unplaced:true}];}
-  if(ticket!==notebookRenderTicket||!list.isConnected)return;
+  finally{setNotebookBusy(false);}
+  if(ticket!==notebookRenderTicket||!list.isConnected){list.style.minBlockSize='';return;}
   const result=document.createDocumentFragment();let index=0;
   for(const section of sections){
     const group=document.createElement('li'),heading=document.createElement('h4'),rows=document.createElement('ul');
@@ -1937,7 +2055,7 @@ async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
     for(const item of section.marks){const li=notebookHighlightRow(ch,item,index++,onCountChange);if(item.number)li.dataset.pointNumber=item.number;rows.append(li);}
     group.append(heading,rows);result.append(group);
   }
-  list.replaceChildren(result);restoreNotebookRow();
+  list.style.minBlockSize='';list.replaceChildren(result);restoreNotebookRow();
 }
 function rememberNotebookRow(row,chapter,key,kind='highlight'){
   const pane=$('[data-pane="notebook"]'),top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
@@ -1953,12 +2071,13 @@ function restoreNotebookRow(){
   const row=container?.querySelector('['+attr+'="'+CSS.escape(place.key)+'"]');if(!row)return;
   const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
   pane.scrollTop+=row.getBoundingClientRect().top-top-place.offset;scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
-  // Highlight sections still loading above the row will move it; restore again when they land.
-  if(group.querySelector('ul.nb-chapter-marks>li.meta'))return;
+  // Highlight or question sections still loading above the row will move it; restore again when they land.
+  if(group.querySelector('ul.nb-chapter-marks>li.meta,.nb-questions-slot>.meta'))return;
   const {notebookRow,...rest}=history.state;history.replaceState(rest,'');
 }
 function shortContextText(item,shown){
   if(!shown||shown.trim().length>=12)return '';
+  if(item.contextHint)return item.contextHint;
   const pre=(item.prefix||'').replace(/\s+/g,' ').trimStart().slice(-24).trim();
   const suf=(item.suffix||'').replace(/\s+/g,' ').trimEnd().slice(0,24).trim();
   if(!pre&&!suf)return '';
@@ -1968,12 +2087,20 @@ function notebookHighlightRow(ch,item,index,onCountChange=()=>{}){
   const li=document.createElement('li'),go=document.createElement('button'),action=document.createElement('button');
   const key=notebookHighlightId(ch,item.kind,item.id);li.className='nb-item nb-highlight';li.dataset.notebookMark=item.id;
   const shown=item.displayText||item.text;
-  go.textContent=(item.number?item.number+'. ':'')+shown;
+  if(Array.isArray(item.displayLines)&&item.displayLines.length>1){
+    go.textContent=(item.number?item.number+'. ':'')+item.displayLines[0];
+    for(let i=1;i<item.displayLines.length;i++){
+      const sep=document.createElement('small');sep.className='nb-line-sep';sep.setAttribute('aria-hidden','true');sep.textContent=' · ';
+      go.append(sep,item.displayLines[i]);
+    }
+  }else go.textContent=(item.number?item.number+'. ':'')+shown;
   const ctx=shortContextText(item,shown);
   if(ctx){const small=document.createElement('small');small.className='nb-short-context';small.dir='auto';small.textContent=ctx;go.append(small);}
   if(item.note){const note=document.createElement('small');note.textContent=item.note;go.append(note);}go.dir='auto';go.className='nb-quote';
   go.onclick=()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});};
-  const refresh=()=>{const removed=notebookRemovedHighlights.has(key);go.disabled=removed;action.textContent=removed?'Undo':'\u00d7';action.setAttribute('aria-label',removed?'Undo remove highlight':'Remove highlight');li.classList.toggle('nb-removed',removed);};
+  const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
+  const labelDetail=snippet+(ctx&&snippet.length<6?' ('+ctx.slice(0,32)+')':'');
+  const refresh=()=>{const removed=notebookRemovedHighlights.has(key);go.disabled=removed;action.textContent=removed?'Undo':'\u00d7';action.setAttribute('aria-label',(removed?'Undo remove highlight':'Remove highlight')+(labelDetail?': '+labelDetail:''));li.classList.toggle('nb-removed',removed);};
   action.className='nb-highlight-remove';action.type='button';
   action.onclick=()=>{
     try{
@@ -2002,12 +2129,19 @@ function notebookHighlightRow(ch,item,index,onCountChange=()=>{}){
 }
 function snippetDirection(text){return (String(text).match(/[\u0590-\u05ff]/g)||[]).length>(String(text).match(/[A-Za-z]/g)||[]).length?'rtl':'ltr'}
 // Each active storage record belongs to one chapter, law source, or article.
-let notebookCache, notebookRenderTicket=0, notebookMetadata, notebookRendering=false, suppressNotebookRefresh=false;
-const notebookRemovedAnswerHighlights=new Map(), notebookRemovedSavedQuestions=new Set(), notebookRemovedSavedTopics=new Set();
+let notebookCache, notebookRenderTicket=0, notebookPlacedAnswers=null, notebookRendering=false, suppressNotebookRefresh=false, notebookBusyDepth=0;
+const notebookBusyChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
+function setNotebookBusy(busy){
+  notebookBusyDepth=Math.max(0,notebookBusyDepth+(busy?1:-1));
+  const active=notebookBusyDepth>0;
+  try{notebookBusyChannel?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy:active});}catch{}
+  try{navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy:active});}catch{}
+}
+const notebookRemovedAnswerHighlights=new Map(), notebookRemovedSavedQuestions=new Set(), notebookRemovedSavedTopics=new Set(), notebookRemovedErrorNotes=new Map();
 const notebookBaseChapter=id=>/^(?:\d+|law)s$/.test(id)?id.slice(0,-1):String(id);
 const notebookOpenGroups=new Set();
-panel.addEventListener('close',()=>{notebookRemovedAnswerHighlights.clear();notebookRemovedSavedQuestions.clear();notebookRemovedSavedTopics.clear();});
-addEventListener('keydown',e=>{if(e.key==='Tab')document.documentElement.dataset.keyboardNavigation='';},true);
+panel.addEventListener('close',()=>{notebookRemovedAnswerHighlights.clear();notebookRemovedSavedQuestions.clear();notebookRemovedSavedTopics.clear();notebookRemovedErrorNotes.clear();});
+addEventListener('keydown',e=>{if(['Tab','ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Escape','Home','End','PageUp','PageDown'].includes(e.key))document.documentElement.dataset.keyboardNavigation='';},true);
 addEventListener('pointerdown',()=>{delete document.documentElement.dataset.keyboardNavigation;},true);
 function notebookElement(tag,className,text){
   const result=document.createElement(tag);
@@ -2028,9 +2162,9 @@ function notebookRefresh(){
   if(panel.open&&panel.dataset.currentPane==='notebook')renderNotebook();
   else notebookCache=null;
 }
-addEventListener('hazzard-answer-highlights-change',notebookRefresh);
+addEventListener('hazzard-answer-highlights-change',()=>{notebookPlacedAnswers=null;notebookRefresh();});
 addEventListener('hazzard-saved-change',notebookRefresh);
-addEventListener('storage',e=>{if(!e.key||e.key===HazzardAnswerHighlights.KEY||e.key===HazzardMCQ.SAVED_KEY||e.key.startsWith('stage-a-highlights-v1:'))notebookRefresh();});
+addEventListener('storage',e=>{if(!e.key||e.key===HazzardAnswerHighlights.KEY){notebookPlacedAnswers=null;}if(!e.key||e.key===HazzardAnswerHighlights.KEY||e.key===HazzardMCQ.SAVED_KEY||e.key.startsWith('stage-a-highlights-v1:'))notebookRefresh();});
 function notebookAnswerRow(item,chapter){
   const li=notebookElement('li','nb-item nb-highlight nb-answer-highlight'),go=notebookElement('button','nb-quote'),text=notebookElement('span','nb-answer-text'),remove=notebookElement('button','nb-highlight-remove');
   li.dataset.answerHighlight=item.id;go.type=remove.type='button';
@@ -2041,8 +2175,9 @@ function notebookAnswerRow(item,chapter){
   if(item.note){const note=notebookElement('small','nb-typed-note',item.note);note.dir='auto';go.append(note);}
   if(item.unplaced)go.append(notebookElement('small','meta','Saved excerpt from an earlier explanation'));
   go.onclick=()=>{rememberNotebookRow(li,chapter,item.id,'answer');router.go(HazzardEvidence.questionURL(item.questionId)+'&answerHighlight='+encodeURIComponent(item.id));};
+  const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const removed=notebookRemovedAnswerHighlights.has(item.id);go.disabled=removed;li.classList.toggle('nb-removed',removed);
-  remove.textContent=removed?'Undo':'×';remove.setAttribute('aria-label',removed?'Undo remove highlight':'Remove highlight');
+  remove.textContent=removed?'Undo':'×';remove.setAttribute('aria-label',(removed?'Undo remove highlight':'Remove highlight')+(snippet?': '+snippet:''));
   remove.onclick=()=>{
     const undo=notebookRemovedAnswerHighlights.has(item.id);
     if(undo)notebookRemovedAnswerHighlights.delete(item.id);else notebookRemovedAnswerHighlights.set(item.id,item);
@@ -2054,13 +2189,15 @@ function notebookAnswerRow(item,chapter){
 function notebookPlaceRow(bm,ch,onCountChange){
   const li=notebookElement('li','nb-item nb-place-row'),go=notebookElement('button','nb-quote'),del=notebookElement('button','nb-remove','Remove');
   go.type=del.type='button';go.textContent=bm.snippet||'Open saved place';go.dir='auto';li.dataset.bookmarkAt=String(bm.at);
+  const placeSnippet=String(bm.snippet||'saved place').replace(/\s+/g,' ').trim().slice(0,40);
+  del.setAttribute('aria-label','Remove saved place: '+placeSnippet);
   const signature=HazzardStorage.removals.bookmarkSignature(bm),same=x=>HazzardStorage.removals.bookmarkSignature(x)===signature;
   go.onclick=()=>{const current=readJSON(BOOKMARK_KEY,[]).find(same);if(current){rememberNotebookRow(li,ch,String(current.at),'place');openChapter(current.chapter,{hash:'bm-'+current.at});}else notebookStatus('This bookmark is no longer saved.');};
   del.onclick=()=>{
     const prior=readJSON(BOOKMARK_KEY,[]),present=prior.some(same),again={...bm,at:Date.now()},next=present?prior.filter(x=>!same(x)):[again,...prior];
     if(!writeJSON(BOOKMARK_KEY,next)){notebookStatus('The saved place could not be changed.');return;}
     if(!present)li.dataset.bookmarkAt=String(again.at);
-    li.classList.toggle('nb-removed',present);go.disabled=present;del.textContent=present?'Undo':'Remove';syncBookmark();onCountChange(present?-1:1);showSaved(present?'✓ Removed':'✓ Saved');
+    li.classList.toggle('nb-removed',present);go.disabled=present;del.textContent=present?'Undo':'Remove';del.setAttribute('aria-label',(present?'Undo remove saved place: ':'Remove saved place: ')+placeSnippet);syncBookmark();onCountChange(present?-1:1);showSaved(present?'✓ Removed':'✓ Saved');
   };
   li.append(go,del);return li;
 }
@@ -2084,10 +2221,10 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   const block=notebookElement('li','nb-question'),row=notebookElement('div','nb-question-row'),link=notebookElement('a','nb-question-open');
   block.dataset.notebookQuestion=id;block.dataset.notebookSaved=String(record.saved);link.href=HazzardEvidence.questionURL(id);
   const label=q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice';
+  const stemSnippet=String(q?.q||'').replace(/\s+/g,' ').trim().slice(0,36);
+  const questionContext=label==='Practice'&&stemSnippet?'Practice — '+stemSnippet:label;
   link.append(notebookElement('small','nb-source',label));
   const stem=notebookElement('span','nb-stem',q?.q||'Open question');stem.dir='auto';link.append(stem);
-  const error=HazzardPlan.errorFor(id);
-  if(error){const note=notebookElement('small','nb-error-note',[error.rule,new Map(HazzardPlan.TAGS).get(error.tag)].filter(Boolean).join(' · '));note.dir='auto';link.append(note);}
   link.onclick=()=>rememberNotebookRow(block,group,id,'question');
   row.append(link);
   if(record.saved||notebookRemovedSavedQuestions.has(id)){
@@ -2096,7 +2233,7 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
       const removed=notebookRemovedSavedQuestions.has(id);
       row.classList.toggle('nb-removed',removed);
       del.textContent=removed?'Undo':'×';
-      del.setAttribute('aria-label',removed?'Undo remove saved question':'Remove saved question');
+      del.setAttribute('aria-label',(removed?'Undo remove saved question ':'Remove saved question ')+questionContext);
     };
     del.onclick=()=>{
       const undo=notebookRemovedSavedQuestions.has(id);
@@ -2113,6 +2250,37 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
     paint();row.append(del);
   }
   block.append(row);
+  const liveError=HazzardPlan.errorFor(id),removedError=notebookRemovedErrorNotes.get(id);
+  if(liveError||removedError){
+    const errorRow=notebookElement('div','nb-error-row'),note=notebookElement('small','nb-error-note'),clearBtn=notebookElement('button','nb-highlight-remove');
+    clearBtn.type='button';note.dir='auto';
+    const paintError=()=>{
+      const cleared=notebookRemovedErrorNotes.get(id),shownErr=cleared||HazzardPlan.errorFor(id);
+      note.textContent=[shownErr?.rule,new Map(HazzardPlan.TAGS).get(shownErr?.tag)].filter(Boolean).join(' · ');
+      errorRow.classList.toggle('nb-removed',!!cleared);
+      if(!record.saved&&!marks.length)row.classList.toggle('nb-removed',!!cleared);
+      clearBtn.textContent=cleared?'Undo':'×';
+      clearBtn.setAttribute('aria-label',(cleared?'Undo clear error note for ':'Clear error note for ')+questionContext);
+    };
+    clearBtn.onclick=()=>{
+      const cleared=notebookRemovedErrorNotes.get(id);
+      try{
+        suppressNotebookRefresh=true;
+        if(cleared){
+          HazzardPlan.setError(id,{tag:cleared.tag,rule:cleared.rule});
+          notebookRemovedErrorNotes.delete(id);
+        }else{
+          const current=HazzardPlan.errorFor(id);
+          if(current)notebookRemovedErrorNotes.set(id,{tag:current.tag||'',rule:current.rule||''});
+          HazzardPlan.setError(id,{tag:'',rule:''});
+        }
+        paintError();onCountChange();notebookCache=notebookSignature();
+        showSaved(cleared?'✓ Saved':'✓ Removed');
+      }catch(error){notebookStatus(error.message||'Error note could not be changed.');}
+      finally{suppressNotebookRefresh=false;}
+    };
+    paintError();errorRow.append(note,clearBtn);block.append(errorRow);
+  }
   if(marks.length){
     const list=notebookElement('ul','rows nb-answer-rows');
     for(const mark of marks)list.append(notebookAnswerRow(mark,group));
@@ -2121,10 +2289,25 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   return block;
 }
 function notebookCountText(n,singular){return n+' '+singular+(n===1?'':'s');}
+async function loadNotebookChunks(ids){
+  const keys=[...new Set(ids.filter(id=>/^mcq-[a-f0-9]{24}$/.test(id)).map(id=>id.slice(4,6)))];
+  if(!keys.length)return new Map();
+  const [assignments,...chunks]=await Promise.all([
+    readingJSON('data/mcq/reader-chapters.json'),
+    ...keys.map(key=>readingJSON('data/mcq/chunks/'+key+'.json'))
+  ]);
+  const map=new Map();
+  for(const rows of chunks)for(const q of rows){
+    const assignment=assignments[q.id];
+    map.set(q.id,assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q);
+  }
+  return map;
+}
 addEventListener('hazzard-plan-change',notebookRefresh);
 async function renderNotebook(){
   const ticket=++notebookRenderTicket,host=$('#notebookChapterList');
   notebookRendering=true;
+  setNotebookBusy(true);
   try{
   for(const node of host.querySelectorAll('details[data-notebook-chapter]')){
     if(node.open)notebookOpenGroups.add(node.dataset.notebookChapter);else notebookOpenGroups.delete(node.dataset.notebookChapter);
@@ -2134,7 +2317,7 @@ async function renderNotebook(){
   const groups=new Map(),views=new Map(),topicItems=[];
   const topicsOpen=!!host.querySelector('[data-saved-topics][open]');
   function group(id,title=notebookTitle(id)){
-    if(!groups.has(id))groups.set(id,{id,title,views:[],questions:new Map()});
+    if(!groups.has(id))groups.set(id,{id,title,views:[],questions:new Map(),hydrated:false});
     return groups.get(id);
   }
   function view(ch){
@@ -2160,12 +2343,13 @@ async function renderNotebook(){
     for(const bm of [...bookmarks].sort((a,b)=>b.at-a.at))view(bm.chapter).places.push(bm);
   }catch{problems.push('Saved places could not be read.');}
 
-  let saved={questions:{},topics:{}},savedQuestions=[],savedTopics=[],rawAnswerMarks=[];
+  let saved={questions:{},topics:{}},savedQuestions=[],savedTopics=[],rawAnswerMarks=[],planErrors=[];
   try{
     saved=HazzardMCQ.readSaved();
     savedQuestions=Object.keys(saved.questions).filter(id=>saved.questions[id]?.saved&&!HazzardMCQ.retired(id));
     savedTopics=Object.keys(saved.topics).filter(id=>saved.topics[id]?.saved);
     rawAnswerMarks=HazzardAnswerHighlights.items();
+    planErrors=HazzardPlan.errors().filter(e=>!HazzardMCQ.retired(e.id)).map(e=>e.id);
   }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
   $('#notebookDrill').hidden=!savedQuestions.length;
   $('#notebookSavedDrill').textContent='Review saved questions ('+savedQuestions.length+')';
@@ -2176,16 +2360,16 @@ async function renderNotebook(){
     const box=notebookElement('details','nb-group nb-chapter'),summary=notebookElement('summary','nb-chapter-summary'),title=notebookElement('strong','',g.title),counts=notebookElement('small','nb-counts');
     title.dir='auto';counts.dir='ltr';box.dataset.notebookChapter=g.id;summary.append(title,counts);box.append(summary);
     const qWrap=notebookElement('div','nb-questions-slot');qWrap.hidden=true;box.append(qWrap);
-    let placeCount=g.views.reduce((n,v)=>n+v.places.length,0);
+    let placeCount=g.views.reduce((n,v)=>n+v.places.length,0),hydratingQuestions=false;
     function count(){
       const reading=g.views.reduce((n,v)=>n+v.history.length+v.marks.filter(m=>!notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id))).length,0);
       const answers=[...g.questions.values()].flatMap(q=>q.marks).filter(m=>!notebookRemovedAnswerHighlights.has(m.id)).length;
-      const total=[...g.questions.values()].filter(q=>q.saved||q.marks.some(m=>!notebookRemovedAnswerHighlights.has(m.id))).length;
+      const total=[...g.questions.values()].filter(q=>q.saved||Boolean(HazzardPlan.errorFor(q.id))||q.marks.some(m=>!notebookRemovedAnswerHighlights.has(m.id))).length;
       counts.textContent=[[reading+answers,'highlight'],[total,'question'],[placeCount,'place']].filter(([n])=>n).map(([n,s])=>notebookCountText(n,s)).join(' · ')||'No saved items';
       box.dataset.highlightCount=String(reading+answers);box.dataset.questionCount=String(total);box.dataset.placeCount=String(placeCount);
     }
     function renderQuestionsSlot(){
-      qWrap.replaceChildren();
+      qWrap.replaceChildren();qWrap.style.minBlockSize='';
       if(!g.questions.size){qWrap.hidden=true;return;}
       qWrap.hidden=false;
       const head=notebookElement('div','nb-section-head');
@@ -2194,6 +2378,30 @@ async function renderNotebook(){
       const list=notebookElement('ul','rows nb-question-list');
       for(const q of [...g.questions.values()].sort((a,b)=>b.at-a.at||a.id.localeCompare(b.id)))list.append(notebookQuestionBlock(q,g.id,count));
       qWrap.append(list);
+    }
+    async function fillQuestions(){
+      if(!box.open||!g.questions.size||hydratingQuestions||!qWrap.isConnected)return;
+      if(g.hydrated){renderQuestionsSlot();return;}
+      hydratingQuestions=true;
+      qWrap.hidden=false;qWrap.style.minBlockSize=(g.questions.size*68)+'px';
+      const loading=notebookElement('p','meta','Loading saved questions…');qWrap.replaceChildren(loading);
+      setNotebookBusy(true);
+      try{
+        const ids=[...g.questions.keys()];
+        const needAnswers=[...g.questions.values()].some(r=>r.marks.length>0);
+        const [chunkMap,placedMap]=await Promise.all([
+          loadNotebookChunks(ids),
+          needAnswers?(notebookPlacedAnswers ||= HazzardAnswerHighlights.notebookItems().then(arr=>new Map(arr.map(m=>[m.id,m]))).catch(err=>{notebookPlacedAnswers=null;throw err;})):null
+        ]);
+        if(ticket!==notebookRenderTicket||!qWrap.isConnected)return;
+        for(const r of g.questions.values()){
+          if(chunkMap.has(r.id))r.q={...r.q,...chunkMap.get(r.id)};
+          if(placedMap&&r.marks.length)r.marks=r.marks.map(m=>placedMap.get(m.id)||m).sort((a,b)=>(a.number??Infinity)-(b.number??Infinity)||a.at-b.at);
+        }
+        g.hydrated=true;renderQuestionsSlot();count();restoreNotebookRow();
+      }catch{
+        if(ticket===notebookRenderTicket&&qWrap.isConnected){qWrap.style.minBlockSize='';renderQuestionsSlot();}
+      }finally{hydratingQuestions=false;setNotebookBusy(false);}
     }
     count();
     for(const v of g.views.sort((a,b)=>Number(a.ch!==g.id)-Number(b.ch!==g.id))){
@@ -2213,87 +2421,133 @@ async function renderNotebook(){
         for(const m of v.history){const el=notebookElement('p','nb-history-quote',m.text);el.dir='auto';sec.append(el);}
       }
     }
-    renderQuestionsSlot();
+    box.addEventListener('toggle',fillQuestions);
     box.open=notebookOpenGroups.has(g.id);
-    renderedNodes.set(g.id,{box,count,renderQuestionsSlot});
+    if(box.open&&g.questions.size)queueMicrotask(fillQuestions);
+    renderedNodes.set(g.id,{box,count,renderQuestionsSlot,fillQuestions});
     return box;
   }
 
-  // Synchronous first paint of chapter highlight/place groups to avoid layout shift & load lag.
+  function buildSavedTopicsBox(){
+    if(!topicItems.length)return null;
+    const box=notebookElement('details','nb-group'),summary=notebookElement('summary','','Saved topics ('+topicItems.length+')'),list=notebookElement('ul','rows nb-question-list');
+    box.dataset.savedTopics='';box.open=topicsOpen;box.append(summary,list);
+    for(const topic of topicItems.sort((a,b)=>a.title.localeCompare(b.title))){
+      const row=notebookElement('li','nb-topic nb-topic-row'),link=notebookElement('a','',topic.title),del=notebookElement('button','nb-highlight-remove');
+      row.dataset.notebookTopic=topic.id;link.href='?chapter=bank&statsFilter='+encodeURIComponent(topic.id);link.dir='auto';del.type='button';
+      const paintTopic=()=>{const removed=notebookRemovedSavedTopics.has(topic.id);row.classList.toggle('nb-removed',removed);del.textContent=removed?'Undo':'×';del.setAttribute('aria-label',(removed?'Undo remove saved topic ':'Remove saved topic ')+topic.title);};
+      del.onclick=()=>{
+        const undo=notebookRemovedSavedTopics.has(topic.id);
+        try{suppressNotebookRefresh=true;HazzardMCQ.setSaved('topics',[topic.id],undo);if(undo)notebookRemovedSavedTopics.delete(topic.id);else notebookRemovedSavedTopics.add(topic.id);paintTopic();notebookCache=notebookSignature();showSaved(undo?'✓ Saved':'✓ Removed');}
+        catch(error){notebookStatus(error.message||'Saved topic could not be changed.');}
+        finally{suppressNotebookRefresh=false;}
+      };
+      paintTopic();row.append(link,del);list.append(row);
+    }
+    return box;
+  }
+
+  const allAnswerMarks=new Map(rawAnswerMarks.map(m=>[m.id,m]));
+  for(const [id,mark]of notebookRemovedAnswerHighlights)if(!allAnswerMarks.has(id))allAnswerMarks.set(id,mark);
+  const needsAsync=savedQuestions.length||planErrors.length||notebookRemovedErrorNotes.size||savedTopics.length||allAnswerMarks.size;
+  const wanted=new Set([...savedQuestions,...planErrors,...notebookRemovedErrorNotes.keys(),...[...allAnswerMarks.values()].map(m=>HazzardMCQ.currentId(m.questionId))]);
+  const marksByQuestion=new Map();
+  for(const m of [...allAnswerMarks.values()].sort((a,b)=>(a.number??Infinity)-(b.number??Infinity)||a.at-b.at)){
+    const qid=HazzardMCQ.currentId(m.questionId);
+    if(!marksByQuestion.has(qid))marksByQuestion.set(qid,[]);
+    marksByQuestion.get(qid).push(m);
+  }
+  const savedSet=new Set(savedQuestions);
+  function addQuestionRecord(key,title,id,q){
+    const at=Math.max(saved.questions[id]?.at||0,HazzardPlan.errorFor(id)?.at||0,notebookRemovedErrorNotes.get(id)?.at||0);
+    group(key,title).questions.set(id,{id,q,at,saved:savedSet.has(id),marks:marksByQuestion.get(id)||[]});
+  }
+
+  let specialIds=[];
+  let summaryContext=cachedNotebookSummary;
+  if(needsAsync&&!summaryContext){
+    host.style.minBlockSize='60vh';
+    try{summaryContext=cachedNotebookSummary=await HazzardStudyHome.reviewContext();}
+    catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
+    host.style.minBlockSize='';
+    if(ticket!==notebookRenderTicket)return;
+  }
+  if(needsAsync&&summaryContext){
+    const byId=new Map(summaryContext.catalog.map(q=>[q.id,q]));
+    const articles=new Set(summaryContext.collections.suppliedArticles.ids);
+    for(const id of wanted){
+      const q=byId.get(id);
+      if(!q){addQuestionRecord('unassigned','Questions without a chapter',id,null);continue;}
+      if(q.retired)continue;
+      if(articles.has(id)||(!q.law&&q.chapter!=='law'&&!/^\d+$/.test(String(q.chapter||'')))){
+        specialIds.push(id);continue;
+      }
+      const [key,title]=notebookQuestionGroup(q,articles,new Map());
+      addQuestionRecord(key,title,id,q);
+    }
+    for(const id of savedTopics)topicItems.push({id,title:summaryContext.topics[id]||'Topic '+id});
+  }
+
+  async function resolveSpecialGroups(){
+    if(!specialIds.length||!summaryContext)return [];
+    const articles=new Set(summaryContext.collections.suppliedArticles.ids);
+    const hasArticles=specialIds.some(id=>articles.has(id));
+    const [chunkMap,law]=await Promise.all([
+      loadNotebookChunks(specialIds),
+      hasArticles?readingJSON('data/law-cards.json'):null
+    ]);
+    const sources=new Map();
+    for(const card of law?.articles?.cards||[])for(const q of card.questions||[]){
+      if(wanted.has(q.id))sources.set(q.id,sources.has(q.id)?null:card);
+    }
+    const created=[];
+    for(const id of specialIds){
+      const q=chunkMap.get(id)||summaryContext.catalog.find(x=>x.id===id);
+      const [key,title]=notebookQuestionGroup(q,articles,sources);
+      addQuestionRecord(key,title,id,q);
+      if(chunkMap.has(id)&&![...(groups.get(key).questions.values())].some(r=>r.marks.length))groups.get(key).hydrated=true;
+      created.push(key);
+    }
+    return [...new Set(created)];
+  }
+
+  // If few chapters exist above the fold, resolve special groups before first paint so CLS stays 0.
+  if(specialIds.length&&groups.size<18){
+    try{await resolveSpecialGroups();specialIds=[];}
+    catch{problems.push('Some article or textbook question groups could not be loaded.');specialIds=[];}
+    if(ticket!==notebookRenderTicket)return;
+  }
+
   const initialFrag=document.createDocumentFragment();
   for(const g of [...groups.values()].sort((a,b)=>rank(a.id)-rank(b.id)||a.title.localeCompare(b.title))){
     initialFrag.append(buildGroupBox(g));
   }
+  const topicsBox=buildSavedTopicsBox();
+  if(topicsBox)initialFrag.append(topicsBox);
   host.replaceChildren(initialFrag);
-  const needsAsync=savedQuestions.length||savedTopics.length||rawAnswerMarks.length||notebookRemovedAnswerHighlights.size;
-  $('#notebookEmpty').hidden=!!groups.size||!!needsAsync||!!problems.length;
-  if(needsAsync){
-    const note=$('#notebookLoadNotice');note.textContent='Loading saved questions…';note.hidden=false;
+  $('#notebookEmpty').hidden=!!groups.size||!!topicItems.length||!!specialIds.length||!!problems.length;
+
+  if(specialIds.length){
     try{
-      const answerMarks=new Map((await HazzardAnswerHighlights.notebookItems()).map(m=>[m.id,m]));
-      for(const [id,mark]of notebookRemovedAnswerHighlights)if(!answerMarks.has(id))answerMarks.set(id,mark);
-      notebookMetadata ||= Promise.all([HazzardQuestionData.catalog(),readingJSON('data/mcq/collections.json'),readingJSON('data/mcq/topics.json')]).catch(error=>{notebookMetadata=null;throw error;});
-      const [catalog,collections,topics]=await notebookMetadata;
+      const specialKeys=await resolveSpecialGroups();
       if(ticket!==notebookRenderTicket)return;
-      const byId=new Map(catalog.map(q=>[q.id,q])),articles=new Set(collections.suppliedArticles.ids);
-      const wanted=new Set([...savedQuestions,...[...answerMarks.values()].map(m=>m.questionId)]);
-      const sources=new Map();
-      if([...wanted].some(id=>articles.has(id))){
-        const law=await readingJSON('data/law-cards.json');
-        for(const card of law.articles?.cards||[])for(const q of card.questions||[]){
-          if(wanted.has(q.id))sources.set(q.id,sources.has(q.id)?null:card);
-        }
-      }
-      const extra=[...wanted].map(id=>byId.get(id)).filter(q=>q&&(articles.has(q.id)||(!/^\d+$/.test(q.chapter||'')&&q.chapter!=='law')));
-      if(extra.length)await HazzardQuestionData.hydrate(extra);
-      if(ticket!==notebookRenderTicket)return;
-      const touched=new Set();
-      for(const id of wanted){
-        const q=byId.get(id),[key,title]=notebookQuestionGroup(q,articles,sources);
-        group(key,title).questions.set(id,{id,q,at:saved.questions[id]?.at||0,saved:savedQuestions.includes(id),marks:[]});
-        touched.add(key);
-      }
-      for(const m of [...answerMarks.values()].sort((a,b)=>(a.number??Infinity)-(b.number??Infinity)||a.at-b.at)){
-        const q=byId.get(m.questionId),[key]=notebookQuestionGroup(q,articles,sources);groups.get(key).questions.get(m.questionId).marks.push(m);
-        touched.add(key);
-      }
-      for(const id of savedTopics)topicItems.push({id,title:topics[id]||'Topic '+id});
-      // Update existing chapter rows in place; insert only newly discovered question-only chapters.
-      const ordered=[...groups.values()].sort((a,b)=>rank(a.id)-rank(b.id)||a.title.localeCompare(b.title));
-      for(const g of ordered){
+      for(const key of specialKeys.sort((a,b)=>rank(a)-rank(b)||(groups.get(a).title).localeCompare(groups.get(b).title))){
+        const g=groups.get(key);
         if(renderedNodes.has(g.id)){
-          if(touched.has(g.id)){const entry=renderedNodes.get(g.id);entry.renderQuestionsSlot();entry.count();}
+          const entry=renderedNodes.get(g.id);entry.count();if(entry.box.open)entry.fillQuestions();
         }else{
           const box=buildGroupBox(g);
-          const before=[...host.querySelectorAll(':scope > details[data-notebook-chapter]')].find(n=>rank(n.dataset.notebookChapter)>rank(g.id)||rank(n.dataset.notebookChapter)===rank(g.id)&&(n.querySelector('strong')?.textContent||'').localeCompare(g.title)>0);
+          const before=[...host.querySelectorAll(':scope > details[data-notebook-chapter]')].find(n=>rank(n.dataset.notebookChapter)>rank(g.id)||rank(n.dataset.notebookChapter)===rank(g.id)&&(n.querySelector('strong')?.textContent||'').localeCompare(g.title)>0)||host.querySelector(':scope > details[data-saved-topics]');
           if(before)before.before(box);else host.append(box);
         }
       }
-      if(topicItems.length){
-        const box=notebookElement('details','nb-group'),summary=notebookElement('summary','','Saved topics ('+topicItems.length+')'),list=notebookElement('ul','rows nb-question-list');
-        box.dataset.savedTopics='';box.open=topicsOpen;box.append(summary,list);
-        for(const topic of topicItems.sort((a,b)=>a.title.localeCompare(b.title))){
-          const row=notebookElement('li','nb-topic nb-topic-row'),link=notebookElement('a','',topic.title),del=notebookElement('button','nb-highlight-remove');
-          row.dataset.notebookTopic=topic.id;link.href='?chapter=bank&statsFilter='+encodeURIComponent(topic.id);link.dir='auto';del.type='button';
-          const paintTopic=()=>{const removed=notebookRemovedSavedTopics.has(topic.id);row.classList.toggle('nb-removed',removed);del.textContent=removed?'Undo':'×';del.setAttribute('aria-label',removed?'Undo remove saved topic':'Remove saved topic');};
-          del.onclick=()=>{
-            const undo=notebookRemovedSavedTopics.has(topic.id);
-            try{suppressNotebookRefresh=true;HazzardMCQ.setSaved('topics',[topic.id],undo);if(undo)notebookRemovedSavedTopics.delete(topic.id);else notebookRemovedSavedTopics.add(topic.id);paintTopic();notebookCache=notebookSignature();showSaved(undo?'✓ Saved':'✓ Removed');}
-            catch(error){notebookStatus(error.message||'Saved topic could not be changed.');}
-            finally{suppressNotebookRefresh=false;}
-          };
-          paintTopic();row.append(link,del);list.append(row);
-        }
-        host.append(box);
-      }
-    }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
+    }catch{problems.push('Some article or textbook question groups could not be loaded.');}
     if(ticket!==notebookRenderTicket)return;
-    $('#notebookLoadNotice').hidden=true;
   }
   $('#notebookEmpty').hidden=!!groups.size||!!topicItems.length||!!problems.length;
   if(problems.length){const note=$('#notebookLoadNotice');note.textContent=problems.join(' ');note.hidden=false;}
   restoreNotebookRow();viewport();
-  }finally{notebookRendering=false;}
+  }finally{notebookRendering=false;setNotebookBusy(false);}
 }
 
 
@@ -2957,7 +3211,7 @@ stopStroke=bindReaderInput({
 });
 function resyncHighlights(persistOrder=true){
   if(copy.querySelector('[data-study-phrase]')){
-    try{if(HazzardStudyPage.needsPriorWording(copy,readHighlights())){articleCache.delete(cid);router.go(location.href,{force:true});return;}}
+    try{if(HazzardStudyPage.needsPriorWording(copy,readHighlights())){evictCachedArticle(cid);router.go(location.href,{force:true});return;}}
     catch{highlightLoadFailed=true;updateStorageNotice();return;}
   }
   for(const u of unitMap.values())if(u.marked){u.marked=false;u.colour=null;for(const p of u.parts)delete p.dataset.savedUnit;paintUnit(u)}for(const id of [...rangeMarks.keys()])unwrapRange(id);highlightLoadFailed=false;restoreHighlights(persistOrder)}
@@ -2965,7 +3219,7 @@ addEventListener('pageshow',e=>{if(e.persisted)resyncHighlights()});
 addEventListener('storage',e=>{if(e.key===highlightStorageKey)resyncHighlights()});
 // ---------- images: tap or double-tap to open a zoomable view ----------
 const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-close">Close</button></div>';document.body.append(zoom);
-let zs={scale:1,x:0,y:0,base:1},zEl=null;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
+let zs={scale:1,x:0,y:0,base:1},zEl=null,closingZoomY=null;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
 function zApply(){if(zEl)zEl.style.transform='translate('+zs.x+'px,'+zs.y+'px) scale('+zs.scale+')'}
 function zFit(){const st=zoom.querySelector('.zoom-stage').getBoundingClientRect(),w=zEl._w,top=zoom.querySelector('.zoom-bar').offsetHeight;const base=st.width/w;zs={scale:base,base,x:0,y:top};zApply()}
 function zAbout(px,py,f){const ns=Math.min(Math.max(1,zs.base*10),Math.max(Math.min(1,zs.base),zs.scale*f));f=ns/zs.scale;zs.x=px-(px-zs.x)*f;zs.y=py-(py-zs.y)*f;zs.scale=ns;zApply()}
@@ -2976,12 +3230,20 @@ function openZoom(src){
   zEl.className='zoom-img';zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
   zoom.showModal();zFit();
   try{
-    if(currentView==='reader'&&readingPage)history.replaceState({...history.state,hazzardReaderY:readerScroll.scrollTop,hazzardReadingAnchor:readingReturnAnchor()},'');
+    if(currentView==='reader'&&(readingPage||cid==='drugs')){
+      lastReaderY=readerScroll.scrollTop;
+      history.replaceState({...history.state,hazzardReaderY:readerScroll.scrollTop,hazzardReadingAnchor:readingReturnAnchor()},'');
+    }
     history.pushState({...history.state,hazzardZoom:1},'');
   }catch{}
 }
 window.HazzardOpenZoom=openZoom;
-function closeZoom(fromPop){if(!zoom.open)return;zoom.close();zPtr.clear();if(!fromPop&&history.state?.hazzardZoom)history.back()}
+function closeZoom(fromPop){
+  if(!zoom.open)return;
+  if(currentView==='reader'&&(readingPage||cid==='drugs'))closingZoomY=readerScroll.scrollTop;
+  zoom.close();zPtr.clear();
+  if(!fromPop&&history.state?.hazzardZoom)history.back();
+}
 zoom.querySelector('.zoom-fit').onclick=zFit;
 zoom.querySelector('.zoom-actual').onclick=()=>{const bar=zoom.querySelector('.zoom-bar').offsetHeight;zs.scale=1;zs.x=0;zs.y=bar;zApply();};
 zoom.querySelector('.zoom-close').onclick=()=>closeZoom(false);
@@ -3103,6 +3365,7 @@ function refreshReadState(chapter){
   for(const button of document.querySelectorAll('[data-read-toggle]')){
     if(button.dataset.readToggle===chapter)paintReadingToggle(button,chapter,button.dataset.studyToggle==='true',button.dataset.libraryToggle==='true');
   }
+  if(currentView==='library'&&['weak','recent'].includes(chapterSort))sortChapterRows();
   refreshLibraryMarks();refreshResume();syncBookmark();
 }
 function readingToggle(chapter,study=false,inLibrary=false){
@@ -3281,10 +3544,11 @@ function alignFirstReadingLine(){
 new ResizeObserver(()=>document.documentElement.style.setProperty('--active-header-height',chapterHeader.offsetHeight+'px')).observe(chapterHeader);
 function setReadingBarsHidden(hidden){
   if(hidden&&document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])'))hidden=false;
+  const modalSheet=panel.open&&panel.getAttribute('aria-modal')==='true';
   chapterHeader.classList.toggle('is-collapsed',hidden);
-  chapterHeader.inert=hidden;
+  chapterHeader.inert=modalSheet||hidden;
   bottomSlot.classList.toggle('is-collapsed',hidden);
-  bottomSlot.inert=hidden&&getComputedStyle(bottomSlot).visibility==='hidden';
+  bottomSlot.inert=modalSheet||(hidden&&getComputedStyle(bottomSlot).visibility==='hidden');
   document.body.classList.toggle('reading-bars-hidden',hidden);
 }
 function followScroll(scroller,root=false){
@@ -3322,10 +3586,11 @@ readerScroll.addEventListener('scroll',()=>{
   if(preserveStudyPlace&&userScrolled&&readerScroll.scrollTop>0){
     preserveStudyPlace=false;history.replaceState({...history.state,hazzardStudySummaryStart:false},'');
   }
-  const y=Math.max(0,readerScroll.scrollTop);syncBookmark();
+  const y=Math.max(0,readerScroll.scrollTop);
+  if(panel.open&&panel.dataset.currentPane==='notebook')syncBookmark();
   if(!copy.dataset.notLoaded&&currentView==='reader'&&!panel.open&&!zoom.open){const span=readerScroll.scrollHeight-readerScroll.clientHeight;readingPeak.ratio=Math.max(readingPeak.ratio,Math.min(1,y/Math.max(1,span)))}
   const now=performance.now();if(now-lastPlaceWrite>=1000){rememberPlace();lastPlaceWrite=now;}
-  clearTimeout(placeTimer);placeTimer=setTimeout(rememberPlace,1000);
+  clearTimeout(placeTimer);placeTimer=setTimeout(()=>{rememberPlace();syncBookmark();},1000);
 },{passive:true});
 document.addEventListener('pointerdown',event=>{if(currentView==='reader'&&!event.target.closest('#readerSectionStrip')&&event.clientY<=24+(visualViewport?.offsetTop||0)){setReadingBarsHidden(false);}},{passive:true});
 
@@ -3344,6 +3609,12 @@ function syncBookmark(){
     const label=$('#notebookCurrentPlaceLabel'),base=notebookBaseChapter(p.chapter);
     label.href='?chapter='+encodeURIComponent(p.chapter)+'&resume=1';
     label.textContent=notebookTitle(base)+(base===p.chapter?'':' · Study notes')+' · '+(manualRead(p.chapter)?'Completed':'Unread');label.dir='auto';
+    let preview=owner.querySelector('.nb-current-snippet');
+    const snippetText=String(p.snippet||'').replace(/\s+/g,' ').trim().slice(0,90);
+    if(snippetText){
+      if(!preview){preview=document.createElement('small');preview.className='nb-current-snippet';label.after(preview);}
+      preview.dir='auto';preview.textContent=snippetText+(String(p.snippet||'').trim().length>90?'…':'');preview.hidden=false;
+    }else if(preview)preview.hidden=true;
     label.onclick=event=>{event.preventDefault();openChapter(p.chapter,{resume:'1'});};
   }
 }
@@ -3362,22 +3633,59 @@ addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
 async function refreshReview(){
-  let text,n,cap=30;
+  let text,pillText,n,cap=30,remaining=0,doneToday=0;
   try{
+    const catalog=await HazzardStudyHome.catalog();
     cap=HazzardReview.dailySize();
-    n=HazzardReview.catalogDue(await HazzardStudyHome.catalog()).length;
-    text=n>cap?'Review due questions · '+cap+' today ('+n+' due)':'Review due questions · '+n+' due';
+    const dueIds=HazzardReview.catalogDue(catalog);
+    n=dueIds.length;
+    remaining=Math.min(cap,n);
+    if(typeof HazzardReview.batchStatus==='function'){
+      const status=HazzardReview.batchStatus(catalog);
+      remaining=Math.min(n,Math.max(0,status.remainingToday));
+      doneToday=Math.max(0,status.doneToday);
+    }else if(typeof HazzardReview.remainingToday==='function'){
+      const res=HazzardReview.remainingToday(catalog);
+      if(typeof res==='number'&&Number.isFinite(res)){
+        remaining=Math.min(n,Math.max(0,res));
+        doneToday=Math.max(0,cap-res);
+      }else if(res&&typeof res==='object'){
+        if(Number.isFinite(res.remaining))remaining=Math.min(n,Math.max(0,res.remaining));
+        if(Number.isFinite(res.done))doneToday=Math.max(0,res.done);
+        else doneToday=Math.max(0,cap-remaining);
+      }
+    }else{
+      const stored=HazzardReview.read?.()?.batch,today=HazzardReview.day();
+      if(stored&&stored.day===today&&Array.isArray(stored.ids)&&stored.ids.length){
+        const dueSet=new Set(dueIds);
+        doneToday=stored.ids.filter(id=>stored.answers?.[id]?.checked||!dueSet.has(id)).length;
+        remaining=Math.min(n,Math.max(0,Math.min(cap,stored.ids.length)-doneToday));
+      }
+    }
+    if(n===0){
+      pillText=doneToday>0?doneToday+' done today · 0 due':'Nothing due today';
+      text='Review due questions · '+pillText;
+    }else if(remaining===0){
+      pillText=(doneToday||cap)+' done today · '+n+' due';
+      text='Review due questions · '+pillText;
+    }else if(doneToday>0){
+      pillText=n>remaining?remaining+' left today ('+n+' due)':remaining+' left today';
+      text='Review due questions · '+pillText;
+    }else{
+      pillText=n>cap?cap+' today ('+n+' due)':n+' due';
+      text='Review due questions · '+pillText;
+    }
   }
-  catch{text='Review due questions · unavailable';}
+  catch{text='Review due questions · unavailable';pillText='unavailable';}
   const tab=$('#appTabs [data-tab="practice"]'),badge=tab.querySelector('.review-due-count')||document.createElement('small');
   if(!badge.isConnected){badge.className='review-due-count';badge.setAttribute('aria-hidden','true');tab.append(badge);}
-  const shown=n>cap?cap:n;
-  badge.hidden=!n;badge.textContent=n?String(shown):'';
-  tab.setAttribute('aria-label',n==null?'Practice — review queue unavailable':n>cap?'Practice — '+cap+' questions in today’s review ('+n+' total due)':'Practice — '+n+(n===1?' question due for review':' questions due for review'));
-  for(const el of $$('[data-review-link]')){const count=el.querySelector('[data-practice-due]');if(count){count.textContent=text.endsWith(' · 0 due')?'Nothing due today':text.split(' · ').at(-1);el.classList.toggle('nothing-due',text.endsWith(' · 0 due'));}else el.textContent=text;}
+  const shown=n?remaining:0;
+  badge.hidden=!shown;badge.textContent=shown?String(shown):'';
+  tab.setAttribute('aria-label',n==null?'Practice — review queue unavailable':shown===0&&doneToday>0?'Practice — '+doneToday+' done today ('+n+' due)':n>shown&&shown>0?'Practice — '+shown+' questions in today’s review ('+n+' total due)':'Practice — '+shown+(shown===1?' question due for review':' questions due for review'));
+  for(const el of $$('[data-review-link]')){const count=el.querySelector('[data-practice-due]');if(count){count.textContent=pillText;el.classList.toggle('nothing-due',shown===0&&n!==null);}else el.textContent=text;}
 }
 addEventListener('hazzard-reader-ready',refreshReview);addEventListener('focus',refreshReview);addEventListener('hazzard-practice-settings-change',refreshReview);addEventListener('hazzard-review-change',refreshReview);addEventListener('hazzard-bad-change',refreshReview);
-addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
+addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
   if($('#desk').hidden)return;
@@ -3402,9 +3710,9 @@ function refreshResume(){
   HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
   refreshHomeStatus();
 }
-const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY]);
+const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
-for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','focus'])addEventListener(name,refreshResume);
+for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
 $('#homeRetry').onclick=refreshResume;
 function refreshHomeStatus(){const offline=$('#offlineReady');$('#homeStatus').textContent=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'')}
 new MutationObserver(refreshHomeStatus).observe($('#storageProtection'),{childList:true,subtree:true,characterData:true});
@@ -3622,7 +3930,7 @@ $('#notebookBackupFile').onchange=async event=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
       // A complete file can recover appearance after device storage is cleared.
       const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
-        !Object.keys(saved).length&&!Object.keys(localStorage).some(key=>deviceFileKeys.has(key));
+        !Object.keys(saved).length&&localStorage.getItem('stage-a-display-v4')===null;
       for(const [key,raw] of Object.entries(backup.storage)){
         if(deviceFileKeys.has(key)||recoveryFileKey(key)){
           if(!validDeviceFileValue(key,raw))throw Error('This backup contains unreadable device settings. Nothing was restored.');
@@ -3663,7 +3971,7 @@ $('#notebookBackupFile').onchange=async event=>{
     let result=plan();
     if(result.changes.length||result.invalid.length){
       await HazzardStorage.snapshot({preserveInvalid:true});
-      if(HazzardStorage.status.error)throw new Error(HazzardStorage.status.error);
+      if(HazzardStorage.status.error&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.error);
       // Answers saved while the snapshot was pending belong in both merge and rollback.
       result=plan();
     }
@@ -3688,6 +3996,19 @@ $('#notebookBackupFile').onchange=async event=>{
 };
 
 
+function foldFrontEditorialNotes(root=copy,id=cid){
+  if(!/^\d+$/.test(id)||root.querySelector('.read-editorial-notes'))return;
+  const firstPage=root.querySelector('a.pg[data-page]');
+  const editorial=/^(?:status\b|source and method\b|checked against the book\b|fast build\b|\d{4} exam\b|terminology\.|clinical scope\.|reading guide\.|P005\b|(?:not cited|cited) in the \d{4}|excluded from the IMA\b|official questions linked to this chapter\b|(?:three|six) past[- ]exam questions\b|six past questions\b|September \d{4} Q\d+ cites\b)/i;
+  const front=firstPage?[...root.querySelectorAll(':scope > .note')].filter(note=>
+    (note.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING)&&editorial.test(note.textContent.trim())):[];
+  if(front.length){
+    const group=document.createElement('details'),summary=document.createElement('summary');
+    group.className='read-editorial-notes';group.id='chapter-notes';
+    summary.dataset.readerMetadata='chapter-notes';summary.textContent='Notes on this chapter';
+    front[0].before(group);group.append(summary,...front);
+  }
+}
 async function decorateArticle(){
 HazzardChapterContent.formatReadEndMatter(copy,cid);
 if(/^(?:\d+s|laws)$/.test(cid))HazzardStudyPage.foldPractice(copy,part=>{
@@ -3695,10 +4016,9 @@ if(/^(?:\d+s|laws)$/.test(cid))HazzardStudyPage.foldPractice(copy,part=>{
   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
 });
 restoreHighlights();
+foldFrontEditorialNotes(copy,cid);
 // Insert evidence metadata only after highlight units and drill identities exist.
-
-
-
+if(/^\d+s?$/.test(cid)&&unitMap.size>250)await macroYield();
 if(/^\d+s$/.test(cid))await HazzardMemoryAids.decorate(copy,cid);
 if(/^\d+s?$/.test(cid))try{await HazzardEvidence.decorate(copy,cid);}catch(error){flash(error.message,6000);}
 // Evidence has finished resolving the original printed-page boundaries.
@@ -3868,6 +4188,7 @@ function schedulePointMigration(){
 
 function landAtRoute(url,state,back){
   const h=decodeURIComponent(url.hash.slice(1));let done=preserveStudyPlace||url.searchParams.get('chapterTop')==='1';
+  if(closingZoomY!==null){const y=closingZoomY;closingZoomY=null;scrollReadingTo(y);return;}
   if(back&&!h&&Number.isFinite(state?.hazzardReaderY)){scrollReadingTo(state.hazzardReaderY);return;}
   copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
   if(done)scrollReadingTo(0);
@@ -3916,12 +4237,13 @@ async function prepareReaderUpdate(){
   if(mcq?.hasUnsaved||highlightSaveFailed||displaySaveFailed)throw Error('Some changes are not saved. Keep this page open and save them before updating.');
   if(!copy.dataset.notLoaded&&rememberPlace()===false)throw Error('Progress could not be saved. Keep this page open and try again.');
   await HazzardStorage.flush();
-  if(HazzardStorage.status.error)throw Error(HazzardStorage.status.error);
+  if(HazzardStorage.status.error&&HazzardStorage.snapshotsAvailable!==false)throw Error(HazzardStorage.status.error);
 };
 $('#appearanceStatus').addEventListener('toggle',()=>{if($('#appearanceStatus').open)setPanelExpanded(true);requestAnimationFrame(viewport)});
 addEventListener('hazzard-place-recovered',()=>refreshRecoveredReader(PLACE_KEY));
 function refreshRecoveredReader(key){
   if(homeStores.has(key))refreshResume();
+  if(key===HazzardPlan.KEY)dispatchEvent(new Event('hazzard-plan-change'));
   if(key===HazzardFlashcards.KEY)dispatchEvent(new Event('hazzard-flashcards-change'));
   if(key===HazzardAnswerHighlights.KEY){dispatchEvent(new Event('hazzard-answer-highlights-change'));refreshSavedPlaces();readerRecovery();return;}
   if(key===HazzardMCQ.SETTINGS_KEY)HazzardMCQ.refreshSettings();
@@ -4028,18 +4350,7 @@ function chapterInfo(){
 }
 function collectChapterInfo(){
   const details=chapterInfo().querySelector('.chapter-info-body'),nodes=[];
-  if(/^\d+$/.test(cid)){
-    const firstPage=copy.querySelector('a.pg[data-page]');
-    const editorial=/^(?:status\b|source and method\b|checked against the book\b|fast build\b|\d{4} exam\b|terminology\.|clinical scope\.|reading guide\.|P005\b|(?:not cited|cited) in the \d{4}|excluded from the IMA\b|official questions linked to this chapter\b|(?:three|six) past[- ]exam questions\b|six past questions\b|September \d{4} Q\d+ cites\b)/i;
-    const front=firstPage?[...copy.querySelectorAll(':scope > .note')].filter(note=>
-      (note.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING)&&editorial.test(note.textContent.trim())):[];
-    if(front.length){
-      const group=document.createElement('details'),summary=document.createElement('summary');
-      group.className='read-editorial-notes';group.id='chapter-notes';
-      summary.dataset.readerMetadata='chapter-notes';summary.textContent='Notes on this chapter';
-      front[0].before(group);group.append(summary,...front);
-    }
-  }
+  foldFrontEditorialNotes(copy,cid);
   function textRun(p){
     const result=[],walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
     while(walk.nextNode())if(!walk.currentNode.parentElement.closest('[data-reader-metadata],.exam-links'))result.push(walk.currentNode);
@@ -4118,11 +4429,22 @@ function bindChapterTools(){
     align();requestAnimationFrame(()=>requestAnimationFrame(align));
   }});
 }
+function evictCachedArticle(key){
+  const old=articleCache.get(key);if(!old)return;
+  articleCache.delete(key);
+  if(old.copy&&old.copy!==copy){old.copy._cachedInReader=false;old.copy._disposeEvidence?.();}
+}
 function cacheActiveArticle(){
-  if(!readingPage||!mountedId||copy.dataset.notLoaded)return;
+  if(!readingPage||!mountedId||copy.dataset.notLoaded){
+    if(copy){copy._cachedInReader=false;copy._disposeEvidence?.();}
+    return;
+  }
+  copy._cachedInReader=true;
+  const prev=articleCache.get(mountedId);
+  if(prev&&prev.copy!==copy){prev.copy._cachedInReader=false;prev.copy._disposeEvidence?.();}
   articleCache.delete(mountedId);
   articleCache.set(mountedId,{copy,unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory,retainedMarkIds,provenanceRegistry,highlightAliases,examPages,readingPeak,saved:localStorage.getItem(highlightStorageKey)});
-  while(articleCache.size>maxCachedArticles)articleCache.delete(articleCache.keys().next().value);
+  while(articleCache.size>maxCachedArticles)evictCachedArticle(articleCache.keys().next().value);
 }
 function disposeQuestions(){
   delete chapterHeader.dataset.questionSearch;
@@ -4140,11 +4462,13 @@ function leaveRoute(){
 }
 async function loadArticle(id,force=false){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
+  if(force)evictCachedArticle(id);
   const cached=force?null:articleCache.get(id);
   const reusable=cached&&cached.saved===raw;
-  const readingRoute=/^(?:\d+s?|laws?)$/.test(id);
+  if(cached&&!reusable)evictCachedArticle(id);
+  const readingRoute=/^(?:\d+s?|laws?)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
   const [next,metadata]=await Promise.all([
-    reusable?cached.copy:chapterArticle(id),
+    reusable?cached.copy:chapterArticle(id,true),
     !reusable&&readingRoute?Promise.all([
       chapterMarkUnits(id),emptyProvenance,
       (/^\d+s?$/.test(id) ? HazzardEvidence.forChapter(id).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>null)
@@ -4184,7 +4508,8 @@ async function loadArticle(id,force=false){
     if(id==='laws')await HazzardLawCards.decorate(copy,new URL(location.href).searchParams.get('lawCard')||'',readHighlights());
     prepareImages(copy);identifySections();smoothPageMarkers(copy);examPages=[...copy.querySelectorAll('a.pg[data-exam]')];
     if(reading){
-      registerUnits(copy,unitMap,retainedMarkIds);
+      await registerUnits(copy,unitMap,retainedMarkIds,contentsTargets,true);
+      if(unitMap.size>250)await macroYield();
       const firstBookMark=copy.querySelector('mark:not([data-marked])');
       if(firstBookMark){const note=document.createElement('p');note.className='printed-mark-legend';note.dataset.readerMetadata='printed-mark';
         note.textContent='Marked in your printed book';(firstBookMark.closest('p,li,blockquote,figure')||firstBookMark).before(note);}
@@ -4213,7 +4538,9 @@ async function loadArticle(id,force=false){
     title.textContent='2026 exam pages';
     detail.textContent=examPages.length+' marked '+(examPages.length===1?'page':'pages')+(/^\d+$/.test(chapter)?' in Chapter '+chapter:' in this reading');
     button.type='button';button.id='examPagesToggle';button.append(title,detail);button.onclick=()=>returnReading(openExam);
-    row.append(button);$('[data-pane="practice"] .practice-routes').append(row);
+    const contentsRows=$('[data-pane="contents"] .rows');
+    row.append(button);contentsRows.append(row);
+    $('[data-pane="contents"] .section-picker-list')?.before(contentsRows);
   }
 }
 async function renderRoute(url,state,back,isCurrent,force=false){
@@ -4255,7 +4582,8 @@ async function renderRoute(url,state,back,isCurrent,force=false){
       $('#findToggle').setAttribute('aria-label','Find questions');
     }else{
       $('#findToggle').setAttribute('aria-label','Find on this page');
-      if(!state?.hazzardTabReturn)landAtRoute(url,state,back);
+      if(restored.hazzardExam&&examPages.length)stepExam(examIndex<0?1:0);
+      else if(!state?.hazzardTabReturn)landAtRoute(url,state,back);
     }
   }else if(hub||screen[0]==='desk'){refreshReview().catch(error=>flash(error.message,6000));}
   if(launchParams.has('table')){const table=copy.querySelectorAll('table')[Number(launchParams.get('table'))];if(table&&!tableDialog?.open)showTable(table);}

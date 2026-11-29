@@ -26,9 +26,16 @@
 .drug-index summary:focus-visible,.drug-index a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .library-drugs{display:inline-flex;align-items:center;min-height:44px;font:600 var(--type-label)/1.4 var(--ui);margin:0 0 8px}
 
-#drugLetters {display:grid;grid-template-columns:repeat(var(--drug-columns,12),minmax(0,1fr));gap:2px;margin-block:.4em}
+#drugLetters:not([hidden]) {display:block;text-align:center;text-wrap:balance;margin-block:.4em;min-block-size:44px}
+#drugLetters:empty:not([hidden]) {min-block-size:132px}
+@media(max-width:589px){
+  #drugLetters:empty:not([hidden]) {min-block-size:176px}
+}
+@media(min-width:760px){
+  html[style*="--fs: 1.25"] #drugLetters:empty:not([hidden]),html[style*="--fs:1.25"] #drugLetters:empty:not([hidden]) {min-block-size:88px}
+}
 #drugLetters[hidden] {display:none}
-#drugLetters button {padding:0;min-width:0;min-height:30px;border:0;background:transparent;color:var(--accent);font-weight:650}
+#drugLetters button {display:inline-block;vertical-align:top;padding:0;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;border:0;background:transparent;color:var(--accent);font-weight:650}
 .drug-index .drug-letter-heading {font:650 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-top:2.5em}
 #copy.drug-index details.drug-entry {padding:0}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;min-height:44px}
@@ -39,7 +46,7 @@
 .drug-row-caption small::before {content:'·';margin-inline-end:.45em}
 #copy.drug-index .drug-body a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;padding:4px 0;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
-#copy.drug-index .drug-body .drug-loading{min-height:72px;color:var(--muted);padding-top:8px}
+#copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
 #chapterHeader .library-header #drugSearch{font-size:clamp(14px,var(--type-control),16px)}
 @media(max-width:380px){
   #chapterHeader .library-header{gap:6px}

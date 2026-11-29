@@ -58,7 +58,7 @@ manifest['examYieldOrder'] = sorted(
     (item['number'] for item in manifest['chapters'] if item['kind'] == 'chapter' and item['number'].isdigit()),
     key=exam_yield_key,
 )
-paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/mcq.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/official-overrides.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
+paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/mcq.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
 paths.add('css/reader-accessibility.css')
@@ -95,7 +95,7 @@ paths.update({'js/reader-sections.js', 'css/reader-sections.css'})
 for chapter in [*mcq_index, 'all']:
     path = f'data/mcq/{chapter}.json'
     # Numeric chapters use the catalogue; retain every question image and nonnumeric file.
-    if chapter != 'all' and not str(chapter).isdigit():
+    if chapter not in ('all', 'law') and not str(chapter).isdigit():
         paths.add(path)
     for question in json.loads((ROOT / path).read_text(encoding='utf-8')):
         paths.update(question['images'])

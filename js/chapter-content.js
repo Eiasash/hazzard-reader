@@ -76,7 +76,8 @@ function applyLayout(article,layout){
 function formatHebrewReferences(block){
   const number=String.raw`\d+(?:[./–—־-]\d+)*`;
   const label=String.raw`(?:סעיפ(?:ים|י)?|סעיף|נוהל|חוזר|עמוד(?:ים)?|עמ[׳']|מיום|פרק)`;
-  const locator=label+'[ \\t]+(?:'+number+'|[א-ת](?=[ ,.;]|$))';
+  const subclause=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
+  const locator=label+'[ \\t]+(?:'+number+'(?:[א-ת]{0,2}(?:'+subclause+')*)?|[א-ת](?=[ ,.;]|$))';
   const pattern=new RegExp(locator+'(?:,[ \\t]*'+locator+')*','gu');
   const source=block.textContent;
   for(const hit of [...source.matchAll(pattern)].reverse()){
