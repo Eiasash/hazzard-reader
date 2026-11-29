@@ -3421,10 +3421,10 @@ async function refreshLibraryMarks(){
     for(const row of rows){
       const key=row.dataset.chapterRow;
       const measured=HazzardStats.chapterMeasure(key,evidence,model,law);
-      const clean=measured.answered&&model.ready?Math.round(100*measured.clean/measured.answered)+'%':'—';
+      const firstTry=HazzardStats.firstTry(measured);
       const status=row.querySelector('.library-status');
-      status.title=model.ready&&measured.answered?measured.answered+' of '+measured.total+' answered, '+clean+' right on the first try, '+(measured.answered-measured.clean)+' missed':'';
-      status.textContent=model.ready&&measured.answered?measured.answered+'/'+measured.total+' tried · '+clean+' right first try · '+(measured.answered-measured.clean)+' missed':'';
+      status.title=model.ready&&measured.answered?measured.answered+' of '+measured.total+' answered, '+(firstTry.enough?firstTry.percent+'% right on the first try, '+(measured.answered-measured.clean)+' missed':'too few answers for a first-try percentage'):'';
+      status.textContent=model.ready&&measured.answered?measured.answered+'/'+measured.total+' tried · '+(firstTry.enough?firstTry.percent+'% right first try · '+(measured.answered-measured.clean)+' missed':'too few answers'):'';
       const exams=row.querySelector('.library-exams');
       const entries=measured.ids.filter(id=>evidence.questions[id]).map(id=>[id,evidence.questions[id]]);
       const signature=entries.map(([id])=>id).join(',');

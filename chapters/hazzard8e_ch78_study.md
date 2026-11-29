@@ -36,7 +36,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 **Establish the vascular territory.** A recent episode of monocular blindness in the ipsilateral eye, contralateral weakness or a compatible hemispheric language deficit can implicate a carotid plaque. A bruit establishes neither the severity of stenosis nor its responsibility for a symptom. Isolated dizziness or generalized weakness calls for a different evaluation. Duplex ultrasonography estimates stenosis. CTA or MRA can clarify equivocal findings and anatomy when a procedure is being considered. Renal function matters when choosing contrast imaging (pp. 1212–1213).
 
-**At 50%, anatomy alone cannot decide.** Start antiplatelet and lipid-lowering therapy, address smoking, blood pressure and diabetes, and investigate competing stroke mechanisms. June 2023 Q8 gives a right carotid stenosis and a TIA without the deficit or its laterality. If ipsilateral and recent, this is the lower limit of the moderate symptomatic range. The book recommends intervention in symptomatic patients with **more than 70%** stenosis (p1213).
+**At 50%, anatomy alone cannot decide.** Start antiplatelet and lipid-lowering therapy, address smoking, blood pressure and diabetes, and investigate competing stroke mechanisms. June 2023 Q8 gives a right carotid stenosis and a TIA without the deficit or its laterality. If ipsilateral and recent, this is the lower limit of the moderate symptomatic range. The book recommends intervention in symptomatic patients with **more than 70%** stenosis and advises careful risk-benefit analysis for **50% to 69%** stenosis only in centers with excellent perioperative outcomes (pp1213–1214).
 
 > Current practice (not the book): Endarterectomy can be appropriate in selected patients with symptomatic 50%–69% narrowing. The recommendation is stronger at 70%–99%. [European Stroke Organisation, symptomatic stenosis recommendations, Table 7](https://doi.org/10.1177/23969873211012121).
 
@@ -74,7 +74,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 > Current practice (not the book): ACC/AHA starts six-monthly surveillance at 5.0 cm in men and 4.5 cm in women. [2022 ACC/AHA aortic disease guideline, section 6.4.3.2](https://doi.org/10.1016/j.jacc.2022.08.004).
 
-**Decide when repair offers a gain.** Maximal diameter predicts rupture and drives the elective decision. Hazzard considers elective repair in good surgical candidates with diameters **greater than 5.5 cm in men or 5 cm in women**. Expansion **greater than 0.50 cm in six months** can also indicate intervention. Endovascular repair requires suitable landing zones and access. It usually offers a shorter admission and lower early mortality, followed by long-term imaging for endoleak or sac enlargement. Open repair may suit unfavorable anatomy, but major surgery and possible suprarenal clamping increase physiological and renal stress (pp. 1215–1216).
+**Decide when repair offers a gain.** Maximal diameter predicts rupture and drives the elective decision. Hazzard considers elective repair in good surgical candidates with diameters **greater than 5.5 cm in men or 5 cm in women**. Expansion **greater than 0.50 cm in six months** can also indicate intervention. Endovascular repair requires suitable landing zones and access. It offers less postoperative pain, a shorter hospital stay and lower 30-day mortality, with long-term imaging recommended for changing morphology of the residual aneurysm. Open repair may suit unfavorable anatomy, but major surgery and possible suprarenal clamping increase physiological and renal stress (pp. 1210, 1215–1216).
 
 > Current practice (not the book): ACC/AHA recommends repair at **≥5.5 cm in men or ≥5.0 cm in women**, or for attributable symptoms; growth **≥0.5 cm in six months** may justify repair. [2022 ACC/AHA aortic disease guideline, section 6.5.5.3](https://doi.org/10.1016/j.jacc.2022.08.004).
 
@@ -91,7 +91,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 ## Summary
 
 **Peripheral arterial disease**
-- PAD affects up to **20%** of people over **70** and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).
+- PAD affects up to **20%** of people over **70** (epidemiology text cites over **75**) and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).
 - Vascular claudication occurs at a relatively reproducible walking distance and subsides with rest. Spinal stenosis symptoms have more variable onset and may improve with forward leaning (p1210).
 - Examine distal lesions and pulses, but assess motor/sensory function when acute or severe ischemia is suspected; foot viability is not determined by pulses alone (p1210).
 - ABI is the highest ankle systolic pressure divided by the highest brachial systolic pressure. Further imaging should fit the specialist's diagnostic/intervention plan (p1210–1211).
@@ -105,16 +105,16 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 **Carotid disease & aneurysm**
 - Carotid plaque can embolize and cause stroke; maximize antiplatelet, lipid and risk-factor management, including smoking cessation (p1212–1213).
-- The chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210).
+- The chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210, p1214).
 - Hazzard defines AAA as enlargement of vessel diameter by **more than 50%**, generally **over 3 cm in men** (p1214).
 
   > Current practice (not the book): Screening guidance commonly defines AAA as an aortic diameter of **3.0 cm or greater**. [USPSTF, 2019](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening).
-- For a good surgical candidate the chapter gives diameter **>5.5 cm in men or >5 cm in women** or rapid growth **>0.50 cm in six months** as indications for intervention (p1215). Endovascular repair can have short-term benefits, with later outcomes dependent on anatomy, follow-up and reintervention (pp1215–1216).
-- Endovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (pp1215–1216).
+- For a good surgical candidate the chapter gives diameter **>5.5 cm in men or >5 cm in women** or rapid growth **>0.50 cm in six months** as indications for intervention (p1215). Endovascular repair offers lower 30-day mortality and shorter hospital stay, with similar long-term morbidity, mortality and quality of life in anatomically suitable patients (pp1215–1216).
+- Endovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (p1210, pp1215–1216).
 
 **Venous disease & exam traps**
 - Chronic venous insufficiency results from venous hypertension, usually incompetent valves; elevation and compression are the mainstays (p1216–1217).
-- AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no rupture-prevention benefit demonstrated for doxycycline (p1215).
+- AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no growth-slowing benefit demonstrated for doxycycline or rupture-reduction benefit for β-blockade (p1215).
 
 ## Exam questions
 
