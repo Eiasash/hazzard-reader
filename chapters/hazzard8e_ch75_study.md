@@ -33,7 +33,7 @@ Aortic sclerosis thickens the leaflets but permits forward flow. Stenosis makes 
 
 <span data-exam-ids="mcq-76fb4ce0edbbab9f1ac529f2" data-reader-metadata="exam"></span>
 
-Table 75-1 grades stenosis using valve area, peak jet velocity and mean pressure gradient. It prints an area below 1 cm², velocity above 4 m/s and mean gradient above 40 mm Hg for the severe category. A high velocity and small area coupled with an unexpectedly low mean gradient, as in 2020 Q47, require checking flow and the Doppler measurements. Exertional angina in that setting warrants prompt evaluation. Syncope in someone whose valve area and velocity suggest only mild stenosis warrants a search for another cause (pp1150–1152, Tables 75-1 and 75-2).
+Table 75-1 grades stenosis using valve area, peak jet velocity and mean pressure gradient. It prints an area below 1 cm², velocity above 4 m/s and mean gradient above 40 mm Hg for the severe category. A high velocity and small area coupled with an unexpectedly low mean gradient require checking flow and the Doppler measurements. Exertional angina in that setting warrants prompt evaluation. Syncope in someone whose valve area and velocity suggest only mild stenosis warrants a search for another cause (pp1150–1152, Tables 75-1 and 75-2).
 
 **Ask what “asymptomatic” means in daily life.** Someone who stopped climbing stairs may no longer reach the workload that brought on dyspnea. Closely supervised exercise testing can uncover symptoms in a person with severe disease who appears asymptomatic. Symptoms, a flat blood-pressure response or ischemic ST changes identify a group much less likely to remain symptom-free. Exercise testing in symptomatic severe disease carries a risk of hemodynamic collapse (p1151).
 
@@ -49,7 +49,7 @@ Table 75-1 grades stenosis using valve area, peak jet velocity and mean pressure
 
 <span data-exam-ids="mcq-65b34859cab672fc287d6c20" data-reader-metadata="exam"></span>
 
-With symptomatic severe stenosis, ask first whether relief of obstruction would meaningfully improve survival, symptoms or function in the time the patient is likely to live. Severe dementia, severe frailty and multiorgan impairment can favor active symptom management. In June 2025 Q22 an area of 0.6 cm², gradient of 50 mm Hg and velocity of 5 m/s already establish severe obstruction. The unresolved question is what outcome the patient could gain. A patient with mild cognitive impairment who wants to return home may have very different priorities and prospects (pp1151–1153, Table 75-3).
+With symptomatic severe stenosis, ask first whether relief of obstruction would meaningfully improve survival, symptoms or function in the time the patient is likely to live. Severe dementia, severe frailty and multiorgan impairment can favor active symptom management. Even when echo measurements (such as an area of 0.6 cm², mean gradient of 50 mm Hg and velocity of 5 m/s) clearly establish severe obstruction, the key question is what outcome the patient could gain. A patient with mild cognitive impairment who wants to return home may have very different priorities and prospects (pp1151–1153, Table 75-3).
 
 <span data-exam-ids="mcq-4f72edde12c83ecaea816428 mcq-6773688c3c44df05d7ecb0b5" data-reader-metadata="exam"></span>
 
@@ -63,13 +63,13 @@ With symptomatic severe stenosis, ask first whether relief of obstruction would 
 
 <span data-exam-ids="mcq-92f1bc01da4974c018371e81" data-reader-metadata="exam"></span>
 
-**Which patient is likely to tolerate surgery?** Page 1150 describes greater perioperative morbidity and mortality among older women with marked LV hypertrophy. Page 1152 lists right heart failure, renal impairment, advanced symptoms, emergency surgery and concomitant mitral surgery among predictors of operative mortality. Male sex is relatively favorable among the alternatives in June 2026 Q94. For an individual, combine operative risk estimates with cognition, nutritional status, strength, mobility, functional trajectory and the goals of the patient. STS-PROM is derived from operated patients and cannot by itself determine the outcome with conservative care (pp1150, 1152, 1160).
+**Which patient is likely to tolerate surgery?** Page 1150 describes greater perioperative morbidity and mortality among older women with marked LV hypertrophy. Page 1152 lists right heart failure, renal impairment, advanced symptoms, emergency surgery, female gender and concomitant mitral surgery among predictors of operative mortality. For an individual, combine operative risk estimates with cognition, nutritional status, strength, mobility, functional trajectory and the goals of the patient. STS-PROM is derived from operated patients and cannot by itself determine the outcome with conservative care (pp1150, 1152, 1160).
 
 ## Matching murmurs, pulses and voice changes to the lesion
 
 <span data-exam-ids="mcq-8b25bc06ab666f9e2b1a5628" data-reader-metadata="exam"></span>
 
-In chronic aortic regurgitation, blood returns from the aorta to the left ventricle during diastole. The widened pulse pressure and rapidly rising, collapsing Corrigan pulse follow from a large systolic stroke volume and diastolic runoff. Hill sign refers to a higher systolic pressure in the leg than in the arm. The usual auscultatory clue is a diastolic murmur. By contrast, stenosis impedes systolic ejection and produces a weak, late carotid upstroke. December 2021 Q70 asked for the pulse in regurgitation. May 2024 Basic Q104 asked for the lesion–finding pair (pp1150, 1153–1154, Table 75-4).
+In chronic aortic regurgitation, blood returns from the aorta to the left ventricle during diastole. The widened pulse pressure and rapidly rising, collapsing Corrigan pulse follow from a large systolic stroke volume and diastolic runoff. Hill sign refers to a higher blood pressure in the lower than the upper extremity. The usual auscultatory clue is a diastolic murmur. By contrast, stenosis impedes systolic ejection and produces a weak, late carotid upstroke (pp1150, 1153–1154, Table 75-4).
 
 Mitral stenosis impedes left atrial emptying. Raised atrial pressure promotes pulmonary congestion and an enlarged atrium predisposes to atrial fibrillation and embolism. The enlarged left atrium can compress the left recurrent laryngeal nerve and cause hoarseness (Ortner syndrome). An opening snap and a diastolic rumble provide other bedside clues. Echo assesses valve morphology, valve area and pulmonary pressures (pp1155–1157, Table 75-7).
 
@@ -77,11 +77,11 @@ Mitral stenosis impedes left atrial emptying. Raised atrial pressure promotes pu
 
 <span data-exam-ids="mcq-ca4ef9243406c07cf8276806" data-reader-metadata="exam"></span>
 
-Mechanical valves are durable but thrombogenic. A mechanical mitral prosthesis requires lifelong warfarin, usually targeting INR 3.0 within a range of 2.5–3.5. Aspirin and clopidogrel inhibit platelets and cannot substitute for this anticoagulation. Apixaban is unsuitable for a mechanical valve. Bioprosthetic valves present a different trade-off because they can structurally deteriorate and generally do not themselves require lifelong anticoagulation. Another indication, such as atrial fibrillation, may still require ongoing therapy (pp1161–1162, Table 75-15).
+Mechanical valves are durable but thrombogenic. A mechanical mitral prosthesis requires lifelong warfarin, maintaining an INR of 2.5–3.5. Aspirin and clopidogrel inhibit platelets and cannot substitute for this anticoagulation. Apixaban is unsuitable for a mechanical valve. Bioprosthetic valves present a different trade-off because they can structurally deteriorate and generally do not themselves require lifelong anticoagulation. Another indication, such as atrial fibrillation, may still require ongoing therapy (pp1161–1162, Table 75-15).
 
 <span data-exam-ids="mcq-de92a386e0ddf092e78f5d24" data-reader-metadata="exam"></span>
 
-For prophylaxis, establish the cardiac risk and the procedure before choosing a drug. December 2021 Q51 describes routine diagnostic bronchoscopy in a patient with native rheumatic mitral stenosis. This scenario requires no endocarditis prophylaxis. Qualifying dental procedures in a patient with a prosthetic valve or previous endocarditis are a different setting. June 2025 Basic Q134 accepted two oral regimens for a penicillin-allergic patient. Table 75-14 lists **clindamycin 600 mg** or **cephalexin 2 g orally 1 hour before the procedure** for a penicillin-allergic adult (p1161).
+For prophylaxis, establish both the cardiac risk and the procedure before choosing a drug. Nondental procedures in the absence of active infection—such as routine diagnostic bronchoscopy in a patient with native rheumatic mitral stenosis—do not require endocarditis prophylaxis. Qualifying dental procedures in a patient with a prosthetic valve or previous endocarditis are a different setting; for a penicillin-allergic adult, Table 75-14 lists **clindamycin 600 mg** or **cephalexin 2 g orally 1 hour before the procedure** (p1161).
 
 > Current practice (not the book): AHA dental guidance instead includes azithromycin 500 mg 30–60 minutes before the procedure and removes clindamycin. [AHA prevention card, adult dental regimens](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis%20Wallet-Card.pdf)
 
@@ -130,7 +130,7 @@ For prophylaxis, establish the cardiac risk and the procedure before choosing a 
 - Symptomatic mortality **>10%**/yr for angina, **>20%**/yr for heart failure (medical management only) (p1154).
 - NYHA III–IV: **25%**/yr mortality; NYHA II: **6%**/yr (p1153).
 - LVESD **> 50 mm**: **19%**/yr develop dysfunction/symptoms/death; LVESD 40–50mm: **6%**/yr (p1153).
-- Table 75-5 severe cutoffs: jet-width/LVOT ratio **≥ 65%**, vena contracta **≥ 0.6 cm**, regurgitant volume **≥ 60 mL/beat**, EROA **≥ 30 mm²** (p1154).
+- Table 75-5 severe cutoffs: jet-width/LVOT ratio **≥ 65%**, vena contracta **≥ 0.6 cm**, regurgitant volume **≥ 60 mL/beat**, regurgitant fraction **≥ 50%**, EROA **≥ 30 mm²** (p1154).
 - **Severe chronic AR (Table 75-6, p1155):** valve replacement is indicated for symptomatic severe AR regardless of LV function, asymptomatic severe AR with **EF <50%**, or severe AR during other cardiac surgery. Consider surgery with normal LV function and **LVESD >50 mm**, or for moderate AR during other cardiac surgery. Progressive LV dilatation **>65 mm** with low surgical risk is a possible indication.
   > Current practice (not the book): <span id="current-practice-1" data-reader-metadata="navigation"></span> ACC/AHA uses **LVEF ≤55%** for stage C2 severe AR and distinguishes **LVESD >50 mm** or **indexed LVESD >25 mm/m²** from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.
 - Severe LV dysfunction: operative mortality **at least 10%**, with lower postsurgical survival (p1155).
@@ -151,7 +151,7 @@ For prophylaxis, establish the cardiac risk and the procedure before choosing a 
 - **~2%** of the population; mitral valve prolapse (**1–2.5%** of population) is the most common cause (p1158).
 - Severe chronic MR (especially with a flail leaflet): **7%**/yr mortality (p1158).
 - 10-yr survival by EF: **32%** if EF < 50%, **53%** if borderline EF 50–60%, **70%** if EF > 60% — all untreated (p1158).
-- Table 75-10 severe cutoffs: vena contracta **≥ 0.7 cm**, regurgitant volume **≥ 60 mL/beat**, RF **≥ 50%**; EROA row prints "**≥ 40**" cm² — almost certainly a misprint for ≥0.40 (see exam-trap note) (p1158).
+- Table 75-10 severe cutoffs: vena contracta **≥ 0.7 cm**, regurgitant volume **≥ 60 mL/beat**, RF **≥ 50%**; EROA row prints "**≥ 40**" cm² — almost certainly a misprint for ≥0.40 (see note below) (p1158).
 - **Mitral repair durability:** p1159 describes good durability but prints 7–10% as “freedom from reoperation,” an inconsistent endpoint label.
   > Current practice (not the book): among the 1,137 patients who underwent mitral repair in a surgical cohort of 1,604, Kaplan–Meier freedom from reoperation was **93.6 ± 1.1% at 10 years**. Durability depends on anatomy, repair technique and population. [Glauber et al., 2015](https://doi.org/10.1186/s13019-015-0390-y).
 - Operative mortality: **2%** for repair vs **6%** for replacement overall; a 292-patient >70y cohort found **0.7%** in-hospital mortality for repair vs **14%** for replacement (p1160).
@@ -163,7 +163,7 @@ For prophylaxis, establish the cardiac risk and the procedure before choosing a 
   > Current practice (not the book): clindamycin is no longer recommended for dental prophylaxis; penicillin-allergic options are cephalexin, azithromycin/clarithromycin or doxycycline PO, or cefazolin/ceftriaxone IM/IV — but no cephalosporin after anaphylaxis, angioedema or urticaria with penicillin/ampicillin — AHA endocarditis prophylaxis wallet card.
 - **Prosthetic valves (Table 75-15, p1161):** a mechanical aortic valve uses **INR 2–3**, or **2.5–3.5** with additional risk factors; a mechanical mitral valve uses **INR 2.5–3.5**. The table adds **aspirin 75–325 mg/day** for mechanical valves. For a bioprosthetic aortic or mitral valve without additional risk factors, it gives **INR 2–3 for 3 months plus aspirin 75–100 mg/day**. With risk factors the printed bioprosthetic ranges are **2–3** for aortic and **2.5–3.5** for mitral, with aspirin **75–100 mg/day**.
   > Current practice (not the book): US guidance targets INR 2.5 for a current-generation mechanical aortic valve without additional thromboembolic risk and 3.0 for a mechanical mitral valve; VKA to INR 2.5 for 3–6 months is reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. With a mechanical valve on VKA, adding low-dose aspirin 75–100 mg/day for antiplatelet therapy requires a separate indication (ESC/EACTS: concomitant symptomatic atherosclerotic disease) and low bleeding risk; ESC/EACTS 2025 class IIa, level B — ESC/EACTS 2025, Eur Heart J 2025;46:4635; ACC/AHA 2020 class 2b, level B-R — ACC/AHA 2020, Circulation 2021;143:e142.
-- Thromboembolism risk **1–2%/yr** for anticoagulated mechanical valves vs **0.7%/yr** for bioprosthetic valves without anticoagulation, lower still for aortic- vs mitral-position prostheses (p1161).
+- Thromboembolism risk **1–2%/yr** for anticoagulated mechanical valves vs **0.7%/yr** for bioprosthetic valves without anticoagulation, lower still for aortic- vs mitral-position prostheses (pp1161–1162).
 - **Supratherapeutic INR (p1161):** Hazzard states that **INR 5–10** can be treated by holding warfarin and giving **oral vitamin K 1–2.5 mg**. Monitor INR daily until it falls below 5.
   > Current practice (not the book): INR 4.5–10 with no bleeding: suggest against routine vitamin K; INR >10 without bleeding: oral vitamin K; major bleeding: 4-factor PCC plus vitamin K 5–10 mg slow IV — ACCP/CHEST 9th ed, 2012.
 - **Mechanical aortic valve without thromboembolic risk factors:** the book gives a **48–72-hour** preoperative warfarin hold, restart **within 24 hours after surgery**, and **no heparin bridge**. It describes bridging for a mechanical mitral valve or a mechanical aortic valve with high-risk features (p1162).
@@ -171,7 +171,7 @@ For prophylaxis, establish the cardiac risk and the procedure before choosing a 
 - Bioprosthetic durability by age: **90%** freedom from structural deterioration at 15–20 yr at age 70; **90–95%** freedom from reoperation if age >75 (p1162).
 - Aortic valve repair for calcific disease is rarely durable, but for normal leaflets it achieves **85%** freedom from reoperation at 10 years (p1163).
 
-**Exam traps**
+**Book quirks and discrepancies**
 - Table 75-10's severe regurgitant-orifice-area cutoff for MR prints "**≥ 40**" cm²; the row's other two columns (<0.20, 0.20–0.39) make **≥ 0.40** the obviously intended value (p1158).
 - Mitral repair-vs-replacement operative mortality is given twice with different numbers: **2% vs 6%** overall / **0.7% vs 14%** in a >70y cohort (p1160), and later **1–2% vs 5.4–6.4%** (p1163).
 - MS "usually develop symptoms" once MVA falls to **2.5 to 1.5 cm²** (p1156), which overlaps Table 75-7's own **mild** cutoff (>1.5 cm²) — read literally, symptom onset and "mild" grade can coincide.

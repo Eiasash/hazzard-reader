@@ -14,7 +14,7 @@ Frailty (consensus definition): medical syndrome, multiple causes, ↓ strength/
 
 Start with what changed over the last year. Ask whether weight loss was unintentional, whether ordinary tasks feel exhausting and how much the patient usually moves. Observe gait speed over a measured distance and measure handgrip strength. A person who stays on the couch most of the day may meet the low-activity criterion even with stable chronic diseases. A cognitive score, ejection fraction or number of admissions cannot substitute for that history (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p620">620</a>).
 
-**Count domains once.** Three or more of the five define frailty. Slowness, weak grip, low activity and exhaustion already satisfy four domains. With the Fried phenotype, very slow walking, exhaustion and a 7-kg loss support three if the loss was unintentional. Ask about the intention rather than inferring it from the scale reading. The printed narrative on <a href="?chapter=42#p619">p619</a> calls two criteria prefrail and one a risk factor, while <a href="?chapter=42#book-table-42-3">Table 42-3</a> uses one or two as the intermediate category. Both agree that three define frailty (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p621">621</a>).
+**Count domains once.** Three or more of the five define frailty. Slowness, weak grip, low activity and exhaustion already satisfy four domains. With the Fried phenotype, very slow walking, exhaustion and a 7-kg loss support three if the loss was unintentional. Ask about the intention rather than inferring it from the scale reading. The printed narrative on <a href="?chapter=42#p619">p619</a> calls two criteria prefrail and one a risk factor, while <a href="?chapter=42#book-table-42-3">Table 42-3</a> uses one or two as the intermediate category. Both agree that three or more define frailty (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p621">621</a>).
 
 **Physical Frailty Phenotype** (Fried/Cardiovascular Health Study) — 5 criteria: unintentional weight loss, weakness, exhaustion, slowness, low activity (<a href="?chapter=42#p619">p619</a>)
 
@@ -32,7 +32,7 @@ Low activity: lowest 20% kcal/wk; cutoffs **<383 kcal/wk in men** and **<270 kca
 
 The Fried phenotype omits cognition. Its weight-loss criterion can miss frailty in sarcopenic obesity, and its thresholds came from the Cardiovascular Health Study (<a href="?chapter=42#p620">p620</a>).
 
-**When a vignette omits the measurements**, ask which measurements are still missing. A history alone may leave more than one plausible classification. The woman’s 2-kg loss is below the original absolute threshold of more than 10 lb, and difficulty cleaning does not measure grip. The man’s walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three domains that warrant confirmation. Neither history documents three CHS measurements (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p620">620</a>).
+**When clinical history omits formal measurements**, verify which Cardiovascular Health Study (CHS) measurements are still missing, because history alone may leave more than one plausible classification. For example, a 2-kg weight loss is below the original absolute threshold of more than 10 lb, and difficulty with housework does not substitute for measured handgrip strength; similarly, reported walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three potential domains that still require direct measurement (timed walk and grip strength) for formal CHS classification (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p620">620</a>).
 
 <div hidden data-study-aid="Fried physical phenotype" data-reader-metadata="study-aid"></div>
 
@@ -40,11 +40,11 @@ The Fried phenotype omits cognition. Its weight-loss criterion can miss frailty 
 
 ### Grading dependence with the Clinical Frailty Scale
 
-Ask what the patient usually manages alone. Someone who depends on others for shopping, meals and housework has instrumental limitations. When the person also needs help bathing or dressing, **moderate frailty (CFS 6)** fits. Walking independently with a rollator and living alone do not undo the need for personal assistance. Use baseline dependence to grade the centenarian (<a href="?chapter=8#p124">p124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a> and <a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>).
+Ask what the patient usually manages alone. Someone who depends on others for shopping, meals and housework has instrumental limitations. When the person also needs help bathing or dressing, **moderate frailty (CFS 6)** fits. Walking independently with a rollator and living alone do not undo the need for personal assistance. Use baseline functional dependence rather than chronological age alone—even in a centenarian—to assign the grade (<a href="?chapter=8#p124">p124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a> and <a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>).
 
 A wheelchair user who also needs complete help with personal care can meet grade **7**. The original CFS describes severe frailty at that level as complete dependence for personal care, or terminal illness. A wheelchair user may transfer, dress and bathe independently. Ask who performs these tasks before assigning a grade clinically. Chapter 42 describes the original seven-category instrument. Chapter 8 reproduces the later nine-point instrument, which has a separate category for terminal illness (<a href="?chapter=8#p124">pp. 124</a>, <a href="?chapter=42#p621">621</a>, <a href="?chapter=42#p623">623</a>).
 
-**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also spells out the **original CFS’s seven categories** (<a href="?chapter=42#p621">p621</a>): 1 = very fit; 2 = well (no active disease); 3 = well, with treated comorbid disease; 4 = apparently vulnerable (not frankly dependent, "slowed up"); 5 = mildly frail (IADL help only); 6 = moderately frail (help with IADLs + ADLs); 7 = severely frail (ADL-dependent) or terminally ill. The current nine-point CFS scores terminal illness as 9.
+**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also spells out the **original CFS’s seven categories** (<a href="?chapter=42#p621">p621</a>): 1 = very fit; 2 = well (no active disease); 3 = well, with treated comorbid disease; 4 = apparently vulnerable (not frankly dependent, "slowed up"); 5 = mildly frail (IADL help only); 6 = moderately frail (help with IADLs + ADLs); 7 = severely frail (completely ADL-dependent) or terminally ill. The current nine-point CFS scores terminal illness as 9.
 
 ### Choosing an instrument before TAVI
 
@@ -58,7 +58,7 @@ The original Fried assessment needs timed walking and measured grip. The FRAIL s
 
 **Edmonton Frail Scale (EFS)**: **9 domains** — cognition, general health, function, social support, meds, nutrition, mood, continence, performance (<a href="?chapter=42#p623">p623</a>)
 
-**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** (<a href="?chapter=42#p621">p621</a>) catalogs further named frailty instruments beyond FPP/FI/CFS/EFS — Gill Frailty Measure, Brief Frailty Instrument, Vulnerable Elders Survey (VES-13), FRAIL Scale (<a href="?chapter=42#p621">p621</a>–<a href="?chapter=42#p622">622</a>)
+**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** (<a href="?chapter=42#p621">p621</a>) catalogs further named frailty instruments beyond PFP/FI/CFS/EFS — Gill Frailty Measure, Brief Frailty Instrument, Vulnerable Elders Survey (VES-13), FRAIL Scale (<a href="?chapter=42#p621">p621</a>–<a href="?chapter=42#p622">622</a>)
 
 **VES-13**: frail if score **≥3** (range 0–10). **FRAIL Scale**: fatigue, resistance, ambulation, **more than 5 illnesses**, and **more than 5% weight loss**. Score **0** = no frailty, **1–2** = intermediate, **≥3** = frailty (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p622">p622</a>).
 
@@ -132,7 +132,7 @@ CVD: frailty **~3×** more prevalent with CVD; CAD in women → de novo frailty 
 
 HIV: frailty prevalence **5–20%** in younger HIV+ patients; risk ↑ with **CD4 <350 cells/mm³**, further risk factors: **CD4 <100 cells/mm³**, clinical AIDS, previous opportunistic illnesses (<a href="?chapter=42#p628">p628</a>)
 
-Transplant: MELD predicts waitlist mortality but predicts posttransplant outcomes only at scores **above 35**; Fried-criteria frailty tracked quality of life better than MELD severity in end-stage liver disease (<a href="?chapter=42#p629">p629</a>)
+Transplant: MELD predicts waitlist mortality but predicts posttransplant outcomes only at scores **above 35**; in one prospective study (n=487), Fried-criteria frailty was a better indicator of quality of life than MELD severity in end-stage liver disease (<a href="?chapter=42#p629">p629</a>)
 
 ## Key numbers
 

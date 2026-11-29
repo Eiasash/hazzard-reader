@@ -37,13 +37,9 @@ Aortic stenosis is the progressive narrowing of the aortic valve resulting in le
 Aortic stenosis is present in 2% to 9% of older patients and is the leading clinically significant valvular disorder in older adults. Risk factors for developing aortic stenosis include age, a bicuspid aortic valve, and rheumatic heart disease. In 90% of patients older than 65 years, aortic stenosis is caused by calcific degeneration of a tricuspid aortic valve. Although bicuspid valves are relatively common (~2% of the population), these patients present with stenosis earlier usually in the fourth to sixth decade of life. Similarly, rheumatic heart disease also presents earlier in life and often in association with concurrent mitral valve disease.
 
 <a id="p1150"></a>**[p. 1150]**
-**Table 75-1 — Echocardiographic findings in aortic stenosis**
+![Table 75-1](hazzard8e_ch75_table75-1_p1150.png)
 
-| | MILD | MODERATE | SEVERE |
-|---|---|---|---|
-| Aortic valve area (cm²) | > 1.5 | 1.0–1.5 | < 1.0 |
-| Velocity (m/s) | < 3 | 3–4 | > 4 |
-| Mean gradient (mm Hg) | < 25 | 25–40 | > 40 |
+> *Table 75-1 — Echocardiographic findings in aortic stenosis (printed p. 1150).*
 
 ### Pathophysiology
 
@@ -98,11 +94,13 @@ for patients with concomitant coronary artery disease or at high risk for athero
 
 Aortic valve replacement—surgical aortic valve replacement (SAVR) or TAVR—should be considered for all symptomatic patients whose remaining life expectancy is at least 1 year (ie, no other significant life-limiting systemic disease) because of the improvement in both symptoms and survival. Current American College of Cardiology/ American Heart Association recommendations are listed in **Table 75-2** . Due to the increased risk of sudden death, replacement should be performed as soon as feasible after the development of symptoms.
 
-**Percutaneous aortic valvuloplasty** Balloon aortic valvuloplasty (BAV) is not a substitute for valve replacement but it can be a useful tool in the treatment armamentarium for temporary palliation of symptoms for nonsurgical candidates or as a bridge for patients with hemodynamically unstable aortic stenosis. The procedure uses transvalvular balloon inflation to crack the calcified aortic valve. Unfortunately, the maximum enlargement rarely exceeds 1.0 cm<sup>2</sup> (severe-to-moderate aortic stenosis), carries a 10% risk of complications, and results in restenosis within 6 months to a year. One-year actuarial mortality is 35% to
+**Percutaneous aortic valvuloplasty** Balloon aortic valvuloplasty (BAV) is not a substitute for valve replacement but it can be a useful tool in the treatment armamentarium for temporary palliation of symptoms for nonsurgical candidates or as a bridge for patients with hemodynamically unstable aortic stenosis. The procedure uses transvalvular balloon inflation to crack the calcified aortic valve. Unfortunately, the maximum enlargement rarely exceeds 1.0 cm<sup>2</sup> (severe-to-moderate aortic stenosis), carries a 10% risk of complications, and results in restenosis within 6 months to a year. One-year actuarial mortality is 35% to 50%, which is no better than untreated aortic stenosis, but it can result in significant temporary relief of symptoms and improvement in quality of life and can be a useful tool to optimize acutely decompensated patients prior to TAVR or SAVR. BAV is often a component of TAVR, used immediately preceding valve deployment. Currently, though, the BAV step is being skipped in favor of using a single step deployment technique.
 
-**Table 75-2 — American college of cardiology/ american heart association recommendations for valve replacement in aortic stenosis**
+**Table 75-2 — American College of Cardiology/American Heart Association recommendations for valve replacement in aortic stenosis**
 
-- *Indications for valve replacement in aortic stenosis*: - Symptomatic patients with severe aortic stenosis
+_Indications for valve replacement in aortic stenosis_
+
+- Symptomatic patients with severe aortic stenosis
 
 - Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction <mark>< 50%</mark> )
 
@@ -111,7 +109,10 @@ Aortic valve replacement—surgical aortic valve replacement (SAVR) or TAVR—sh
 - Symptomatic patients with low-flow/low-gradient severe aortic stenosis with left ventricular dysfunction
 
 - Symptomatic patients with low-flow/low-gradient severe aortic stenosis and LVEF > 50%, if clinical, hemodynamic, and anatomic data support valve obstruction as the most likely cause of symptoms
-- *Considerations for valve replacement in aortic stenosis*: - Asymptomatic patients with severe aortic stenosis, low surgical risk, and decreased exercise tolerance or a fall in blood pressure with exercise
+
+_Considerations for valve replacement in aortic stenosis_
+
+- Asymptomatic patients with severe aortic stenosis, low surgical risk, and decreased exercise tolerance or a fall in blood pressure with exercise
 
 - Asymptomatic patients with very severe aortic stenosis, defined by aortic velocity ≥ 5 m/s, and low surgical risk
 
@@ -125,8 +126,6 @@ _Possible indication for valve replacement in aortic stenosis_
 
 LVEF, left ventricular ejection fraction.
 
-50%, which is no better than untreated aortic stenosis, but it can result in significant temporary relief of symptoms and improvement in quality of life and can be a useful tool to optimize acutely decompensated patients prior to TAVR or SAVR. BAV is often a component of TAVR, used immediately preceding valve deployment. Currently, though, the BAV step is being skipped in favor of using a single step deployment technique.
-
 **Surgical aortic valve replacement** Given long-term durability data (rate of primary structural deterioration is approximately 10% after 15–20 years), SAVR with a bioprosthetic valve can be considered for patients older than 65 years. Age alone is not a contraindication to SAVR, as numerous studies have demonstrated outcomes in carefully selected older patients to be comparable to those seen in younger patients. Operative mortality in older patients ranges from 3% to 4% to as high as 24%, depending on patient selection. Medicare outcomes data for 142,000 patients older than 65 years demonstrate an operative mortality of 8.8% overall, and 6.0% mortality in high-volume centers.
 
 Operative risk associated with SAVR should be assessed using the Society of Thoracic Surgeons (STS) Predicted Risk of Mortality or EuroSCORE II risk calculator. Predictors of surgical mortality include emergency surgery, right heart failure, severity of symptoms (New York Heart Association [NYHA] class IV), renal insufficiency, female gender, depressed LV function, associated coronary bypass, or concomitant mitral valve surgery. Emergency surgery increases the surgical risk substantially and is often the result of not referring the patient for elective surgery because it is “too risky,” but reconsidering surgery when the patient is critically ill and the medical options have dwindled to none. Unfortunately, the result is a self-fulfilling prophecy that older patients will not do well with surgery. A European study of older patients with aortic stenosis provocatively demonstrated that 41% of patients older than 70 years were not offered surgery despite severe valve stenosis and symptoms. These findings were corroborated in a second study of 1200 patients from 92 centers in 25 countries. In this study, 33% of patients older than 75 years with severe symptomatic aortic stenosis were not offered valve replacement.
@@ -138,7 +137,7 @@ Although many studies have found that concomitant coronary artery bypass or mitr
 
 Randomized controlled trials demonstrated that TAVR, particularly transfemoral TAVR, is as effective as SAVR in symptomatic older patients who are considered low, intermediate, and high operative risk, with different procedural risks of complications. TAVR is associated with lower rates of postoperative stroke, major bleeding, and atrial fibrillation, as well as faster recovery. However, the rates of paravalvular leak, vascular complications, and pacemaker implantation are higher with TAVR. Because durability of TAVR valves beyond 5 years is unknown, some patients may need a reintervention (“valve-in-valve” procedure). In symptomatic patients with prohibitive SAVR risk, defined as STS Predicted Risk of Morbidity and Mortality of over 50% due to comorbid disease or serious irreversible conditions, TAVR reduces mortality, hospitalizations, and symptoms, but causes higher rates of stroke and vascular complications, compared to medical management with or without percutaneous aortic valvuloplasty.
 
-**Surgical versus transcatheter aortic valve replacement** The choice of SAVR versus TAVR should involve shared decision-making that carefully considers the patient’s age, preferences, procedure-specific risk factors or contraindications, procedural complications, and durability of the value relative to the patient’s remaining life expectancy ( **Table 75-3** ). A multidisciplinary team approach is invaluable for optimal procedure selection (TAVR vs SAVR). This approach to individualized risk assessment is described later in this chapter.
+**Surgical versus transcatheter aortic valve replacement** The choice of SAVR versus TAVR should involve shared decision-making that carefully considers the patient’s age, preferences, procedure-specific risk factors or contraindications, procedural complications, and durability of the value [sic - valve] relative to the patient’s remaining life expectancy ( **Table 75-3** ). A multidisciplinary team approach is invaluable for optimal procedure selection (TAVR vs SAVR). This approach to individualized risk assessment is described later in this chapter.
 
 ## Aortic Insufficiency
 
@@ -176,15 +175,9 @@ Chronic aortic regurgitation progresses slowly and insidiously. Occasionally pal
 
 Echocardiography is the diagnostic modality of choice for both initial evaluation as well as routine follow-up. It provides both diagnostic confirmation, assessment of the severity of valve regurgitation, as well as evaluation of LV function and the aortic root. It can also help determine the etiology of the aortic regurgitation (eg, infective endocarditis or aortic dissection). The clinical stages and management recommendations are defined by symptomatic status, severity of the regurgitation, LV volume, and LV systolic function (**Table 75-5**). Transesophageal echocardiography may improve sensitivity and specificity.
 
-**Table 75-5 — Severity of aortic regurgitation**
+![Table 75-5](hazzard8e_ch75_table75-5_p1154.png)
 
-| | MILD | MODERATE | SEVERE |
-|---|---|---|---|
-| Ratio of width of regurgitant jet to left ventricular outflow (%) | < 25 | 25–64 | ≥ 65 |
-| Vena contracta (cm) | < 0.3 | 0.3–0.59 | ≥ 0.6 |
-| Regurgitant volume (mL/beat) | < 30 | 30–59 | ≥ 60 |
-| Regurgitant fraction (%) | < 30 | 30–49 | ≥ 50 |
-| Effective regurgitant orifice area (mm²) | < 10 | 10–29 | ≥ 30 |
+> *Table 75-5 — Severity of aortic regurgitation (printed p. 1154).*
 
 Exercise testing may be reasonable for asymptomatic patients who wish to initiate an exercise regimen, but the results have not been consistently useful in predicting outcomes for asymptomatic patients with normal resting cardiac function. It may also be used to objectively assess exercise capacity in otherwise asymptomatic patients or patients with equivocal symptoms.
 
@@ -203,19 +196,17 @@ primarily indicated for patients who are not surgical candidates because of como
 
 The absence of data indicating that exercise contributes to the progression of aortic insufficiency suggests, that the asymptomatic patient with normal LV function may participate in the full range of physical activities, with the exception of isometric exercises, which are contraindicated. However, it is prudent to exercise-test patients to the anticipated level of planned activity to assess tolerance prior to initiating an exercise regimen.
 
-Patients with aortic regurgitation should have regularly scheduled follow-up. Mild regurgitation with normal ventricular function can be followed clinically on an annual basis with biennial or triennial echocardiograms; more severe valvular regurgitation should be followed with annual or even biannual echocardiograms depending on the presence of ventricular dilatation (60 mm). Asymptomatic patients with more severe dilatation ( _>_ 70 mm) should be followed with echocardiograms every 4 to 6 months because the likelihood of developing symptoms or ventricular dysfunction is as high as 20% per year. Asymptomatic patients with normal LV function and dilated ventricles (LVESD > 50 mm) may be candidates for early valve replacement.
+Patients with aortic regurgitation should have regularly scheduled follow-up. Mild regurgitation with normal ventricular function can be followed clinically on an annual basis with biennial or triennial echocardiograms; more severe valvular regurgitation should be followed with annual or even biannual echocardiograms depending on the presence of ventricular dilatation (60 mm). Asymptomatic patients with more severe dilatation (> 70 mm) should be followed with echocardiograms every 4 to 6 months because the likelihood of developing symptoms or ventricular dysfunction is as high as 20% per year. Asymptomatic patients with normal LV function and dilated ventricles (LVESD > 50 mm) may be candidates for early valve replacement.
 
 The hospital clinician should also be aware that while intra-aortic balloon counterpulsation is an excellent adjunct to medical therapy in the appropriate patient, it is contraindicated in patients with aortic insufficiency.
 
 **Surgical management** Surgery is not indicated for asymptomatic patients with normal ventricular function and minimal ventricular dilatation regardless of the severity of valvular regurgitation. However, once symptoms or LV dysfunction develop in patients with severe aortic regurgitation, the patient should be considered for surgery ( **Table 75-6** ). Patients with severe LV dysfunction have a high operative mortality (at least 10%) and a lower postoperative survival; therefore, asymptomatic patients should be closely followed for the development of LV dysfunction.
 
-In older patients with severe compensated aortic insufficiency, the onset of symptoms can be hard to ascertain, since mild dyspnea on exertion and fatigue often mimic the effects of aging. However, once ventricular dysfunction develops, the older patient is more likely to have persistent postoperative ventricular dysfunction and symptoms, as well
+In older patients with severe compensated aortic insufficiency, the onset of symptoms can be hard to ascertain, since mild dyspnea on exertion and fatigue often mimic the effects of aging. However, once ventricular dysfunction develops, the older patient is more likely to have persistent postoperative ventricular dysfunction and symptoms, as well as decreased postsurgical survival. Therefore, in patients without comorbidities that contraindicate surgery, an earlier commitment to surgery is generally the preferred strategy.
 
 ![Table 75-6](hazzard8e_ch75_table75-6_p1155.png)
 
 > *Table 75-6 — Recommendations for surgery in aortic insufficiency (printed p. 1155).*
-
-as decreased postsurgical survival. Therefore, in patients without comorbidities that contraindicate surgery, an earlier commitment to surgery is generally the preferred strategy.
 
 If the patient is asymptomatic but the LVESD exceeds 65 mm, surgery should be considered if it is low risk, because of the high risk of sudden death. Although the surgical treatment of asymptomatic patients with severe aortic regurgitation and LV dilatation is controversial, if surgery is planned based on ventricular size or function, then two consecutive studies should confirm the findings.
 
@@ -244,13 +235,9 @@ Mitral stenosis often presents with new-onset atrial fibrillation or an embolic 
 
 Evaluation of patients with suspected mitral stenosis includes an echocardiogram, both to confirm the diagnosis and assess the severity of the disease and therapeutic options (**Table 75-7**). Patients have mild mitral stenosis if the valve area is greater than 1.5 cm², moderate if the valve area is 1.0 to 1.5 cm², and severe if the mitral valve area is less than 1.0 cm². Additionally, pulmonary pressures should be assessed, since this also determines the disease severity.
 
-**Table 75-7 — Echocardiographic findings in mitral stenosis**
+![Table 75-7](hazzard8e_ch75_table75-7_p1156.png)
 
-| | MILD | MODERATE | SEVERE |
-|---|---|---|---|
-| Mitral valve area (cm²) | > 1.5 | 1.0–1.5 | < 1.0 |
-| Pulmonary artery pressure (mm Hg) | < 30 | 30–50 | > 50 |
-| Mean gradient (mm Hg) | < 5 | 5–10 | > 10 |
+> *Table 75-7 — Echocardiographic findings in mitral stenosis (printed p. 1156).*
 
 Transesophageal echocardiography is useful when transthoracic echocardiography provides limited images, when the presence of left atrial thrombus needs to be excluded, or when valvuloplasty is contemplated.
 
@@ -280,23 +267,23 @@ Patients with mild symptoms, severe pulmonary hypertension, and moderate-to-seve
 
 The surgical options include open repair with commissurotomy or valve replacement with either a mechanical
 
-**Table 75-8 — Complications of percutaneous mitral valvuloplasty**
+![Table 75-8](hazzard8e_ch75_table75-8_p1157.png)
 
-| COMPLICATION | PROCEDURAL RISK (%) |
-|---|---|
-| Left ventricular perforation | 0.5–4.0 |
-| Systemic embolization | 0.5–3.0 |
-| Myocardial infarction | 0.3–0.5 |
-| Death | 1.0–2.0 |
+> *Table 75-8 — Complications of percutaneous mitral valvuloplasty (printed p. 1157).*
 
 **Table 75-9 — Surgical recommendations for mitral stenosis**
 
-- *Indications for valve intervention in mitral stenosis*: - Percutaneous mitral balloon valvuloplasty is recommended in symptomatic patients with severe mitral stenosis, favorable morphology, and absence of contraindications
+_Indications for valve intervention in mitral stenosis_
+
+- Percutaneous mitral balloon valvuloplasty is recommended in symptomatic patients with severe mitral stenosis, favorable morphology, and absence of contraindications
 
 - Severely symptomatic patients (NYHA class III–IV) who are unable to undergo balloon valvuloplasty (owing to unavailability, contraindications, or unfavorable valve score) and are not high risk for surgery
 
 - Patients with severe stenosis undergoing other cardiac surgery
-- *Considerations for valve intervention in mitral stenosis*: - Mildly symptomatic patients with severe mitral stenosis and severe pulmonary hypertension if ineligible for balloon valvuloplasty
+
+_Considerations for valve intervention in mitral stenosis_
+
+- Mildly symptomatic patients with severe mitral stenosis and severe pulmonary hypertension if ineligible for balloon valvuloplasty
 
 - Percutaneous mitral balloon valvuloplasty is reasonable in asymptomatic patients with very severe mitral stenosis (MVA ≤ 1.0 cm<sup>2</sup> ), favorable morphology, and absence of contraindications
 
@@ -352,15 +339,9 @@ As with other cardiac valvular problems, the diagnosis is best confirmed and qua
 
 **Medical management** Asymptomatic patients with mild primary mitral regurgitation may be followed with
 
-**Table 75-10 — Severity of mitral regurgitation**
+![Table 75-10](hazzard8e_ch75_table75-10_p1158.png)
 
-| | MILD | MODERATE | SEVERE |
-|---|---|---|---|
-| Color Doppler jet area | Small central jet | Jet greater than small, but no criteria for severe mitral regurgitation | Large jet filling large portion of atrium or wall impinging jet |
-| Vena contracta (cm) | < 0.3 | 0.3–0.69 | ≥ 0.7 |
-| Regurgitant volume (mL/beat) | < 30 | 30–59 | ≥ 60 |
-| Regurgitant fraction (%) | < 30 | 30–49 | ≥ 50 |
-| Regurgitant orifice area (cm²) | < 0.20 | 0.20–0.39 | ≥ 40 |
+> *Table 75-10 — Severity of mitral regurgitation (printed p. 1158).*
 
 > *Printed as "≥ 40" for the severe regurgitant-orifice-area cutoff; the row's other two columns are < 0.20 and 0.20–0.39 cm², so this is almost certainly a misprint for ≥ 0.40 cm² — reproduced here exactly as printed (p1158).*
 
@@ -370,9 +351,9 @@ echocardiograms every 3 to 5 years while those with moderate mitral regurgitatio
 
 Medical management consists of blood pressure control with vasodilators and diuretics. Asymptomatic patients with normal blood pressure and LV function do not require treatment, and endocarditis prophylaxis is recommended for all patients with mitral valve prolapse and patients with moderate or severe organic mitral regurgitation.
 
-> *[sic — Isolated mitral valve prolapse does not qualify for current AHA dental endocarditis prophylaxis. Restrict prophylaxis to specified high-risk cardiac conditions and qualifying procedures; the more restrictive Table 75-6 is on p1162.]* [AHA prevention wallet card](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf).
+> *[sic — Isolated mitral valve prolapse does not qualify for current AHA dental endocarditis prophylaxis. Restrict prophylaxis to specified high-risk cardiac conditions and qualifying procedures; the more restrictive prose and Table 75-13 are on p1161.]* [AHA prevention wallet card](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf).
 
-**Surgical management** The surgical options consist of either repair or replacement (**Table 75-11**). All patients should be considered for valve repair because of the marked improvement in survival, LV function, and the avoidance of long-term anticoagulation with valve repair compared to replacement. Although durability of repair is excellent, with freedom from reoperation equaling that of valve replacement (7%–10% at 10 years), the freedom from reoperation is dependent on the adequacy of the repair, whether the repair involved the anterior or the posterior valve leaflets, and whether chordal replacement was necessary. Patients with isolated posterior leaflet pathology are more likely to have long-term success compared to patients with anterior or bileaflet repairs.
+**Surgical management** The surgical options consist of either repair or replacement (**Table 75-11**). All patients should be considered for valve repair because of the marked improvement in survival, LV function, and the avoidance of long-term anticoagulation with valve repair compared to replacement. Although durability of repair is excellent, with freedom from reoperation equaling that of valve replacement (7%–10% at 10 years) [sic - likely reoperation rate rather than freedom from reoperation], the freedom from reoperation is dependent on the adequacy of the repair, whether the repair involved the anterior or the posterior valve leaflets, and whether chordal replacement was necessary. Patients with isolated posterior leaflet pathology are more likely to have long-term success compared to patients with anterior or bileaflet repairs.
 
 When mitral replacement is necessary, the procedure should strive to retain as much of the mitral valve apparatus as possible. Preservation of these structures results in improved LV function, exercise tolerance, and survival. The choices for mitral valve replacement include bioprosthetic or mechanical valves. Bioprosthetic valves in the mitral position are not as durable as in the aortic position; however, this option avoids the risks of lifelong anticoagulation. Conversely, a mechanical valve has the advantage of durability but requires a commitment to lifelong anticoagulation.
 
@@ -380,9 +361,11 @@ Mitral valve repair or replacement is indicated for all patients with symptoms (
 
 **Table 75-11 — Surgical recommendations for mitral regurgitation**
 
-- *Indications for valve repair or replacement in mitral regurgitation*: - Symptomatic patients with chronic severe primary mitral regurgitation and left ventricular function > 30%
+_Indications for valve repair or replacement in mitral regurgitation_
 
-- Asymptomatic patients with severe regurgitation and decrease left ventricular dysfunction (EF 30%–60%) and/or ventricular dilatation (≥ 40 mm)
+- Symptomatic patients with chronic severe primary mitral regurgitation and left ventricular function > 30%
+
+- Asymptomatic patients with severe regurgitation and decrease left ventricular dysfunction [sic - decreased left ventricular function] (EF 30%–60%) and/or ventricular dilatation (≥ 40 mm)
 
 - Mitral repair is recommended in preference to replacement when surgery is indicated and regurgitation is limited to the posterior leaflet
 
@@ -391,7 +374,10 @@ Mitral valve repair or replacement is indicated for all patients with symptoms (
 - Patients with severe primary mitral regurgitation undergoing other cardiac surgery
 
 - Acute mitral regurgitation
-- *Considerations for valve repair or replacement in mitral regurgitation*: - Repair may be considered in asymptomatic patients with severe regurgitation and normal left ventricular size and function if the valve can be repaired with a high degree of certainty and low mortality
+
+_Considerations for valve repair or replacement in mitral regurgitation_
+
+- Repair may be considered in asymptomatic patients with severe regurgitation and normal left ventricular size and function if the valve can be repaired with a high degree of certainty and low mortality
 
 - Repair may be considered in asymptomatic patients with new-onset atrial fibrillation or pulmonary hypertension at rest with severe nonrheumatic regurgitation and normal left ventricular size and function
 
@@ -475,14 +461,9 @@ _Endocarditis prophylaxis is not required_
 
 Prior to any valve operation, all patients require dental clearance, and any potential infectious dental issues should be addressed prior to proceeding with surgery. When dental extractions are required, an interval of time is provided for recovery and to avoid bleeding before proceeding with surgery.
 
-**Table 75-14 — Endocarditis prophylaxis antibiotic recommendations**
+![Table 75-14](hazzard8e_ch75_table75-14_p1161.png)
 
-| | ANTIBIOTIC | DOSAGE |
-|---|---|---|
-| Standard | Amoxicillin | 2 g PO 1 h before procedure |
-| Penicillin allergic | Clindamycin OR Cephalexin | 600 mg PO 1 h before procedure / 2 g PO 1 h before procedure |
-| Unable to take oral medicines | Ampicillin | 2 g IV or IM 30 min before procedure |
-| Unable to take oral medicines and penicillin allergic | Clindamycin OR Cefazolin | 600 mg IV 30 min before procedure / 1 g IV or IM 30 min before procedure |
+> *Table 75-14 — Endocarditis prophylaxis antibiotic recommendations (printed p. 1161).*
 
 ### Anticoagulation
 
@@ -532,7 +513,7 @@ Mr. Donald Ross devised an operation to excise the patient’s own pulmonary val
 
 A variation of this operation is also available for mitral replacement, but it is currently investigational and has the same limitations for use in an older patient.
 
-**Transcutaneous valves** In the aortic position, various options are well-established and may be viewed from two broad categories, “balloon-expandable” and “self-expanding. No approved transcutaneous mitral valve currently exists, though multiple, multiple startup ventures are competing to fill this void. It is anticipated that a transcatheter option for the mitral valve will be available in the relatively near future.
+**Transcutaneous valves** In the aortic position, various options are well-established and may be viewed from two broad categories, “balloon-expandable” and “self-expanding. No approved transcutaneous mitral valve currently exists, though multiple, multiple [sic] startup ventures are competing to fill this void. It is anticipated that a transcatheter option for the mitral valve will be available in the relatively near future.
 
 **Sutureless (aortic) valves** Several “sutureless” valves are also currently available and offer a hybrid option. These valves are implanted through an open surgical approach and, therefore, still require cardiopulmonary bypass support. However, various features allow for a much quicker implantation—with no or considerably less suture—and a correspondingly larger aortic valve annular orifice area.
 

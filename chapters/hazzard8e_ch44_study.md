@@ -8,7 +8,7 @@ Identify whether the main complaint is breathing, an urge to move, dream enactme
 
 **Sleep latency** is the time from trying to sleep until sleep begins. **Wake after sleep onset** adds up the time awake after sleep first begins. Both can increase with age. The second change is visible in <a href="?chapter=44#book-figure-44-1">Figure 44-1</a> as more time awake during the sleep period. Sleep efficiency is time asleep divided by time in bed. Remaining in bed for the same duration while spending more of it awake therefore lowers efficiency. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>, <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>.
 
-Sleep cycles alternate between NREM and REM roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and skeletal muscles are normally quiet. The book describes inconsistent evidence for an age-related change in REM duration. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>.
+Sleep cycles alternate between NREM and REM roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and skeletal muscles are normally quiet. The book notes that whether REM sleep changes with aging is less clear. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>.
 
 Sleep cycles roughly every **90 minutes**; N3 (slow-wave) sleep declines from early adulthood, more so in men; sleep efficiency falls with age (<a href="?chapter=44#p643">p643</a>).
 
@@ -32,7 +32,7 @@ Peripheral arterial tone–based home devices are not validated for central apne
 
 CPAP pressure usually **5 to 20 cm H2O**; observational studies found it well tolerated above age 80 and in mild-moderate dementia (<a href="?chapter=44#p649">p649</a>).
 
-Only **50% to 70%** of patients remain CPAP-adherent at 1 year (<a href="?chapter=44#p649">p649</a>).
+An estimated **50% to 70%** of all adult patients remain CPAP-adherent at 1 year (<a href="?chapter=44#p649">p649</a>).
 
 Hazzard reports greater mortality with ASV for central sleep apnea in heart failure with **EF <45%** and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>).
 
@@ -46,7 +46,7 @@ Hypoglossal nerve stimulation trials limited to highly selected CPAP-intolerant 
 
 Restless legs syndrome (RLS) produces an urge to move while awake. Sitting or lying still brings it on, movement relieves it, and late afternoon or evening is typically worst. Ask about iron deficiency, kidney disease and exacerbating medications. In contrast, periodic limb movements occur during sleep. They can accompany RLS and several other sleep disorders. Frequent movements on a recording warrant a PLMD diagnosis only when they explain clinically significant sleep or daytime impairment and other causes have been excluded. Hazzard 8e, <a href="?chapter=44#p651">pp. 651</a>–<a href="?chapter=44#p652">652</a>.
 
-RLS affects up to **8%** of older adults; **1.5 to 2 times** more common in women; **two to five times** more prevalent in chronic renal failure (<a href="?chapter=44#p651">p651</a>).
+RLS is estimated to affect up to **8%** of older adults; **1.5 to 2 times** more common in women; **two to five times** more prevalent in chronic renal failure (<a href="?chapter=44#p651">p651</a>).
 
 PLMS last **0.5–10 seconds**, occur **5–90 seconds** apart and comprise **at least four** consecutive movements. Hazzard requires **at least 15 movements per hour** in addition to the clinical criteria for PLMD (<a href="?chapter=44#p651">pp651</a>–<a href="?chapter=44#p652">652</a>).
 
@@ -62,7 +62,7 @@ Hazzard recommends iron for RLS when ferritin is **<75 μg/L**. It describes evi
 
 > **Current practice: Pregabalin versus levodopa.** The AASM gives pregabalin a strong recommendation and suggests against standard use of levodopa. [AASM RLS guideline, recommendations 3 and 11](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/)
 
-Dopamine-agonist augmentation risk **2% to 15%** per year, worse with higher dose/duration (<a href="?chapter=44#p652">p652</a>).
+Augmentation on long-acting dopamine agonists is estimated at **2% to 15%** per year, higher with higher doses and longer duration (<a href="?chapter=44#p652">p652</a>).
 
 <a href="?chapter=44#book-table-44-2">Table 44-2</a> lists **pramipexole 0.125–2 mg**, **ropinirole 0.25–4 mg** and **gabapentin enacarbil 600–1,200 mg** (<a href="?chapter=44#p653">p653</a>). <a href="?chapter=44#book-table-44-2">Table 44-2</a> lists carbidopa/levodopa **25/100–25/200 mg** for infrequent use because of augmentation. <a href="?chapter=44#book-table-44-2">Table 44-2</a> lists off-label gabapentin **100–1,800 mg** and pregabalin **300 mg** as studied doses. Adjust for renal function and monitor sedation. The table lists clonazepam **0.25–2 mg** and temazepam **15–30 mg**, with limited evidence and cognitive/fall risks. Its off-label opioid examples are codeine **30–60 mg**, tramadol **50–100 mg**, oxycodone **5–15 mg**, hydrocodone **5–15 mg** and methadone **5–10 mg**.
 
@@ -78,7 +78,7 @@ Parkinson disease, hyposmia and constipation make the clinical context especiall
 
 In selected longitudinal cohorts, up to **90%** of people presenting with isolated RBD developed a clinically evident synucleinopathy (Parkinson, Lewy body dementia, MSA) over **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
 
-Both examination questions offer melatonin under the brand Circadin. Hazzard includes melatonin and clonazepam among treatments for REM sleep behavior disorder (<a href="?chapter=44#p654">pp654</a>–<a href="?chapter=44#p655">655</a>).
+Hazzard lists melatonin and clonazepam as the two major pharmacologic treatments for REM sleep behavior disorder, without specifying a melatonin formulation (<a href="?chapter=44#p655">p655</a>).
 
 > **Current practice: Melatonin formulation.** The AASM conditionally supports **immediate-release melatonin** for RBD secondary to a medical condition. Evidence for prolonged-release melatonin is insufficient for a recommendation. A small Parkinson disease trial found no reduction in dream-enactment frequency with 4 mg prolonged-release melatonin compared with placebo. [AASM, recommendation 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/) · [Gilat et al., Parkinson disease trial](https://doi.org/10.1002/mds.27886)
 
@@ -100,7 +100,7 @@ CBT-I is first-line treatment for all adults with insomnia (<a href="?chapter=44
 
 Sleep restriction: time-in-bed = average sleep time **+ 15 minutes**, advance 15 min once efficiency **80%–85%**, goal ~**8 hours** (<a href="?chapter=44#p662">p662</a>).
 
-Drugs: Benzodiazepines ↓ sleep latency ~**10 minutes**, ↑ total sleep time **30 to 60 minutes**; avoid long-acting flurazepam/quazepam; all Beers-listed (<a href="?chapter=44#p659">p659</a>). Temazepam start **7.5 mg**, usual **7.5–30 mg**, half-life **8.8 h** — caution: psychomotor impairment, increased fall risk; eszopiclone start **1 mg**, usual **1–2 mg**, half-life **6 h** — caution: avoid high-fat meals, unpleasant taste/headache (<a href="?chapter=44#book-table-44-5">Table 44-5</a>, <a href="?chapter=44#p660">p660</a>). Zolpidem/zaleplon — rapid onset, take immediately before bed; Beers-listed (<a href="?chapter=44#p659">p659</a>). Ramelteon (MT1/MT2 agonist) — few side effects; lack of amnestic properties makes it somewhat less effective for subjective improvement in sleep (<a href="?chapter=44#p660">p660</a>). Suvorexant and lemborexant are dual orexin receptor antagonists for insomnia. Hazzard describes **277 participants**, with sleep time increased by **about 30 minutes at two weeks** (<a href="?chapter=44#p660">p660</a>). Doxepin low-dose **3–6 mg** for insomnia vs **100–300 mg** as an antidepressant (<a href="?chapter=44#p661">p661</a>). Avoid diphenhydramine as primary therapy — long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, decreased cognition (<a href="?chapter=44#p661">p661</a>).
+Drugs: Benzodiazepines ↓ sleep latency ~**10 minutes**, ↑ total sleep time **30 to 60 minutes**; avoid long-acting flurazepam/quazepam; all Beers-listed (<a href="?chapter=44#p659">p659</a>). Temazepam start **7.5 mg**, usual **7.5–30 mg**, half-life **8.8 h** — caution: psychomotor impairment, increased fall risk; eszopiclone start **1 mg**, usual **1–2 mg**, half-life **6 h** — caution: avoid high-fat meals, unpleasant taste/headache (<a href="?chapter=44#book-table-44-5">Table 44-5</a>, <a href="?chapter=44#p660">p660</a>). Zolpidem/zaleplon — rapid onset, take immediately before bed; Beers-listed (<a href="?chapter=44#p659">p659</a>). Ramelteon (MT1/MT2 agonist) — fewer side effects; lack of amnestic properties makes it somewhat less effective for subjective improvement in sleep (<a href="?chapter=44#p659">pp659</a>–<a href="?chapter=44#p660">660</a>). Suvorexant and lemborexant are dual orexin receptor antagonists for insomnia. For suvorexant in mild-to-moderate Alzheimer dementia and insomnia, Hazzard describes a trial of **277 participants**, with sleep time increased by **around half an hour after 2 weeks** (<a href="?chapter=44#p660">p660</a>). Doxepin low-dose **3–6 mg** for insomnia vs **100–300 mg** as an antidepressant (<a href="?chapter=44#p661">p661</a>). Avoid diphenhydramine as primary therapy — long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, decreased cognition (<a href="?chapter=44#p661">p661</a>).
 
 > **Current practice: Low-dose doxepin and orexin antagonists.** Beers lists doxepin doses above 6 mg/day among strongly anticholinergic drugs. For low-dose doxepin (≤6 mg/day) the safety profile is comparable to placebo in the criteria. Daridorexant is another approved dual orexin receptor antagonist for adult insomnia. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
