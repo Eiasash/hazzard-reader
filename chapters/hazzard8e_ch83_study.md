@@ -6,7 +6,7 @@ Distinguish a new kidney injury from chronic loss of filtration. Urgency depends
 
 ## Chronic kidney disease
 
-A single abnormal creatinine cannot establish chronicity. Compare previous values and look for albuminuria, blood or casts on urine testing and structural changes on imaging persisting for more than three months. Albuminuria and reduced filtration each convey prognostic information. In the US estimate quoted, 47% of adults over 70 met CKD criteria, compared with about 11.5% in all adults. Most were identified by filtration or albuminuria, long before symptoms of kidney failure (<a href="?chapter=83#p1277">p1277</a>–<a href="?chapter=83#p1279">1279</a>).
+A single abnormal creatinine cannot establish chronicity. Compare previous values and look for albuminuria, blood or casts on urine testing and structural changes on imaging persisting for more than three months. Albuminuria and reduced filtration each convey prognostic information. In the US estimate quoted, 47% of adults over 70 met CKD criteria, compared with about 11.5% in the general population. Most were identified by filtration or albuminuria, long before symptoms of kidney failure (<a href="?chapter=83#p1278">p1278</a>–<a href="?chapter=83#p1279">1279</a>).
 
 CKD criteria: eGFR **<60 mL/min/1.73 m²** (normal young-adult GFR **~125**), albuminuria (ACR **>30 mg/g**), hematuria (any degree), urinary casts, or imaging abnormality — any persisting **>3 months** (<a href="?chapter=83#p1278">p1278</a>).
 
@@ -20,7 +20,7 @@ BP target in CKD: **SBP 120–130**, **DBP <90** (<a href="?chapter=83#p1279">p1
 
 > **Current practice: Blood pressure targets in CKD.** KDIGO suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD. A routine unstandardized clinic reading is not equivalent. Choose a less intensive target when symptomatic orthostasis, frailty or limited life expectancy warrants it. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
-ACEI/ARB (RAS blockade) is the mainstay in diabetes when DN is suspected; **do not combine ACEI+ARB** (↑ complications) (<a href="?chapter=83#p1279">p1279</a>).
+ACEI/ARB (RAS blockade) is the mainstay in diabetes when DN is suspected; **combining ACEI+ARB is generally not advised** (↑ complications) (<a href="?chapter=83#p1279">p1279</a>).
 
 SGLT2 inhibitors and GLP-1 receptor agonists reduce CKD-progression risk in diabetics; benefit in nondiabetics is still emerging (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>).
 
@@ -44,17 +44,17 @@ Nephrology referral triggers (KCP list, <a href="?chapter=83#p1278">p1278</a>): 
 
 ### Localizing acute kidney injury and deciding when dialysis is urgent
 
-An older adult who has taken a diuretic during several days of diarrhea may have a filtration problem before there is structural kidney injury. Ask separately how much fluid the patient has lost and how much blood is actually reaching the kidneys. Severe liver disease can redistribute fluid and lower effective circulating volume. Low cardiac output can do the same even in someone with leg edema and wet lungs. These are the reasons the cirrhosis vignette points to a prerenal mechanism (<a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
+An older adult who has taken a diuretic during several days of diarrhea may have a filtration problem before there is structural kidney injury. Ask separately how much fluid the patient has lost and how much blood is actually reaching the kidneys. Severe liver disease can redistribute fluid and lower effective circulating volume. Low cardiac output can do the same even in someone with leg edema and wet lungs. For this reason, <a href="?chapter=83#book-table-83-1">Table 83-1</a> classifies liver diseases under prerenal redistribution of extracellular volume (while listing hepatorenal syndrome separately under intrinsic injury) (<a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
-For an intrinsic lesion, look for evidence of damage within the parenchyma. Hemolytic–uremic syndrome injures small vessels, prolonged seizures can release myoglobin that injures tubules, and pyelonephritis involves the renal interstitium. For postrenal AKI, look for a distended bladder, prostatic obstruction or severe fecal impaction. Unilateral obstruction seldom markedly elevates creatinine when the other kidney works normally. **Both acute heart failure from malignant hypertension and HUS receive credit.** <a href="?chapter=83#book-table-83-1">Table 83-1</a> actually lists the former under prerenal cardiac failure and HUS under intrinsic injury (<a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
+For an intrinsic lesion, look for evidence of damage within the parenchyma. Hemolytic–uremic syndrome injures small vessels, prolonged seizures can release myoglobin that injures tubules, and pyelonephritis involves the renal interstitium. For postrenal AKI, look for a distended bladder, prostatic obstruction or severe fecal impaction. Unilateral obstruction seldom markedly elevates creatinine when the other kidney works normally. In <a href="?chapter=83#book-table-83-1">Table 83-1</a>, acute cardiac failure from malignant hypertension is classified under prerenal cardiac failure, whereas hemolytic–uremic syndrome is listed under intrinsic vasculitis (<a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
 Categorized prerenal / intrarenal / postrenal (<a href="?chapter=83#book-table-83-1">Table 83-1</a>, <a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
 CI-AKI (contrast-induced) risk factors: old age, CKD, diabetes, heart failure, volume depletion, other nephrotoxins (<a href="?chapter=83#p1282">p1282</a>).
 
-Check the previous creatinine, course of urine output, medications, urine sediment and the possibility of obstruction. NSAIDs reduce the kidney's ability to maintain inflow during volume depletion. ACE inhibitors and ARBs reduce pressure on the outflow side of the glomerulus. With poor intake, an SGLT2 inhibitor's osmotic diuresis may add to fluid loss despite its long-term kidney benefits. Escitalopram, more characteristically raises concern for hyponatremia (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1283">1283</a> and empagliflozin and escitalopram prescribing information).
+Check the previous creatinine, course of urine output, medications, urine sediment and the possibility of obstruction. NSAIDs reduce the kidney's ability to maintain inflow during volume depletion. ACE inhibitors and ARBs reduce pressure on the outflow side of the glomerulus. With poor intake, an SGLT2 inhibitor's osmotic diuresis may add to fluid loss despite its long-term kidney benefits. Escitalopram more characteristically raises concern for hyponatremia (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1283">1283</a> and empagliflozin and escitalopram prescribing information).
 
-Give isotonic fluid for a demonstrable volume deficit and reassess respiration, circulation and urine output. Drain bladder outlet obstruction with a catheter. In an acutely deteriorating patient, pressure improved after fluids, but oliguria persisted, oxygen saturation fell to 88% and pulmonary edema appeared. The worsening complication was fluid overload. Potassium remained dangerously high and required treatment even though its trajectory and the acidosis had improved. Life-threatening, medically refractory fluid, potassium or acid–base abnormalities and symptomatic uremia are reasons for urgent dialysis. Creatinine alone cannot make that decision (<a href="?chapter=83#p1283">p1283</a>).
+Give isotonic fluid for a demonstrable volume deficit and reassess fluid status, respiration, and urine output. Drain bladder outlet obstruction with a catheter (or place ureteral stents or a nephrostomy for ureteral obstruction). If oliguria persists and volume overload or pulmonary edema develops, diuretics may be used to manage volume overload and help prevent respiratory failure, though maintaining urine output above oliguric levels does not itself improve AKI outcomes. Life-threatening, medically refractory fluid, potassium, or acid–base abnormalities and symptomatic uremia are indications for urgent dialysis; creatinine level alone does not make that decision (<a href="?chapter=83#p1283">p1283</a>).
 
 Classified by urine output: nonoliguric **>400 mL/day**, oliguric **100–400**, anuric **<100** — nonoliguric has the better prognosis (<a href="?chapter=83#p1280">p1280</a>).
 
@@ -84,7 +84,7 @@ Treatment: RAS blockade for proteinuria; sodium restriction **<2 g/day** + loop 
 
 **~30%** of diabetics develop DN in their lifetime; DN is the leading cause of NS and dialysis-ESKD in the US (<a href="?chapter=83#p1286">p1286</a>).
 
-Accelerated kidney-function loss once eGFR falls **<45 mL/min/1.73 m²** (<a href="?chapter=83#p1286">p1286</a>).
+Accelerated kidney-function loss occurs in a significant proportion of patients once eGFR falls **<45 mL/min/1.73 m²** (<a href="?chapter=83#p1286">p1286</a>).
 
 ACEI/ARB, SGLT2i, and GLP-1 RA all delay CKD→ESKD progression; BP goal **<130/80** (<a href="?chapter=83#p1286">p1286</a>).
 
@@ -136,13 +136,13 @@ For new loss of function, ask who buys food, who prepares it, whether the patien
 
 ### Starting, trialing or withdrawing dialysis
 
-In a patient with advanced kidney disease, anorexia, fatigue and nausea are familiar manifestations of uremia. Behavioral change, new confusion, unexplained heart failure or loss of function may be the presenting clue in an older adult. Establish the previous cognitive and functional baseline and assess other reversible contributors. A practice case pairs new aggression with an eGFR of 22: stop metformin below 30 mL/min/1.73 m² and evaluate the behavior on its own merits (<a href="?chapter=83#p1291">p1291</a> and Chapter 99 <a href="?chapter=99#p1577">p1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>).
+In a patient with advanced kidney disease, anorexia, fatigue and nausea are familiar manifestations of uremia. Behavioral change, new confusion, unexplained heart failure or loss of function may be the presenting clue in an older adult. Establish the previous cognitive and functional baseline and assess other reversible contributors. When an older adult with advanced CKD (eGFR <30 mL/min/1.73 m²) develops new agitation or behavioral change, stop metformin below 30 mL/min/1.73 m² and evaluate the behavior systematically for uremia and other reversible causes (<a href="?chapter=83#p1291">p1291</a> and Chapter 99 <a href="?chapter=99#p1577">p1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>).
 
 ESKD/kidney failure = GFR **<15 mL/min/1.73 m²** (<a href="?chapter=83#p1289">p1289</a>).
 
 Kidney failure is defined by a filtration threshold, while the decision to start dialysis also depends on symptoms, difficult-to-control complications and the patient's goals. When advanced dementia and uremic delirium are hard to distinguish, agree on the purpose and duration of a trial. The chapter allows 3–4 weeks for uremic cognitive symptoms to clear and describes a planned 4–6 week treatment trial with explicit goals. Decide how the team will assess comfort, cognition or a hoped-for activity before treatment starts (<a href="?chapter=83#p1291">p1291</a>, <a href="?chapter=83#p1293">1293</a>–<a href="?chapter=83#p1294">1294</a>).
 
-Among patients **>75** placed on a kidney-transplant waitlist, **<40%** receive a transplant within **5 years** (<a href="?chapter=83#p1293">p1293</a>).
+Among patients **>75** placed on a kidney-transplant waitlist, the text states **<40%** receive a transplant within **5 years**, whereas Figure 83-4 on the same page plots living plus deceased donor transplants reaching **~47–48%** at 5 years (<a href="?chapter=83#p1293">p1293</a>).
 
 A time-limited dialysis trial is typically predetermined at **4–6 weeks** (<a href="?chapter=83#p1293">p1293</a>).
 
@@ -154,7 +154,7 @@ Hospice use is **5-fold lower** among hemodialysis patients than among older non
 
 The "surprise question" (would you be surprised if this patient died in 6 months?), combined with albumin, age, dementia, and peripheral vascular disease, is a validated mortality predictor (<a href="?chapter=83#p1296">p1296</a>).
 
-**1-year dialysis survival for octogenarians/nonagenarians is given as two different numbers in the same chapter**: the opening Key Clinical Points box says **50%** (<a href="?chapter=83#p1278">p1278</a>), but the "Prognosis and Survival" section later states **54%** (<a href="?chapter=83#p1296">p1296</a>) for the identical statistic. Both are printed as-is; know which figure a question is quoting.
+**1-year dialysis survival for octogenarians/nonagenarians is given as two different numbers in the same chapter**: the opening Key Clinical Points box says **50%** (<a href="?chapter=83#p1278">p1278</a>), while the "Prognosis and Survival" section later states **54%** (<a href="?chapter=83#p1296">p1296</a>) for the identical statistic.
 
 ### Choosing a modality and managing complications
 
@@ -208,7 +208,7 @@ AV fistula matures over **~3 months** before it's usable (<a href="?chapter=83#p
 
 - **87%** of nursing home residents died or had decreased functional status within the first year of dialysis (<a href="?chapter=83#p1296">p1296</a>).
 
-- 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>).
+- 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>; **50%** in Key Clinical Points, <a href="?chapter=83#p1278">p1278</a>).
 
 ## Israeli context
 

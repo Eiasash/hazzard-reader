@@ -6,13 +6,13 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 
 - New urinary urgency during rivastigmine treatment and the pairs of drugs that signal a prescribing cascade — [June 2023 Q79 and Q98](?chapter=22#exam-mcq-6e143cb30a2a136307230c2d).
 - Reassessing digoxin when renal function or hydration changes — [June 2026 Q80](?chapter=22#exam-mcq-6394b74a1a69f2de3bcda7b2).
-- Choosing a drug to deprescribe when an older patient takes several psychoactive agents — [June 2026 Q10](?chapter=22#exam-mcq-a542a3a627e208dabd1e6265). The official list names Beers and cites [Hazzard p169](?chapter=11#p169) and [p319](?chapter=23#p319). Its chapter number for p319 differs from the book.
-- Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — [June 2025 Q84](?chapter=22#exam-mcq-2d928ababba95770cc9cd5c7). <cite class="study-locator">The exam cites AGS Beers 2023, Table 2.</cite>
-- Dizziness and near-syncope during antihypertensive treatment — [June 2026 Q76](?chapter=22#exam-mcq-1003c2e78dcf195a31c9d5a2). <cite class="study-locator">The exam cites Beers.</cite>
+- Choosing a drug to deprescribe when an older patient takes several psychoactive agents — [June 2026 Q10](?chapter=22#exam-mcq-a542a3a627e208dabd1e6265).
+- Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — [June 2025 Q84](?chapter=22#exam-mcq-2d928ababba95770cc9cd5c7).
+- Dizziness and near-syncope during antihypertensive treatment — [June 2026 Q76](?chapter=22#exam-mcq-1003c2e78dcf195a31c9d5a2).
 - Absorption with aging and distribution of a lipid-soluble benzodiazepine — [2020 Q18 and December 2021 Q50](?chapter=22#asked-chapter).
 - Recognizing a cascade when a drug follows a new symptom — [June 2022 Q20](?chapter=22#asked-chapter).
-- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter). <cite class="study-locator">Both cite the 2019 Beers criteria.</cite>
-- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter). <cite class="study-locator">Q83 cites the seventh-edition white-cell disorders table. Q37 and Q81 cite the Geriatrics Review Syllabus.</cite>
+- Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter).
+- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter).
 
 ## A new symptom after a new prescription
 
@@ -22,11 +22,11 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 
 A **prescribing cascade** begins when an adverse effect is interpreted as a new disease. The clinician then treats the apparent disease with a second drug. Establish the order of events, look for a plausible adverse effect and reassess the first medicine before treating the symptom. Stopping or reducing the responsible drug interrupts this sequence (p304–306, Figure 22-1 and Table 22-2).
 
-**Rivastigmine and new urgency.** Cholinesterase inhibitors can precipitate urge incontinence through autonomic effects. Dementia can also cause incontinence, so the timing matters. June 2023 Q79 asked what to reconsider first. Starting an antimuscarinic exposes the patient to additional adverse effects and can oppose the cognitive effect of the original treatment. Mirabegron avoids that particular antagonism but still treats the symptom before establishing its cause (p305–306).
+**Rivastigmine and new urgency.** Cholinesterase inhibitors (such as donepezil, rivastigmine, and galantamine) can precipitate urge urinary incontinence through autonomic effects. Because new-onset or worsening urge incontinence is also commonly seen as part of the natural history of dementia, timing matters before assuming disease progression. Reassessing the cholinesterase inhibitor first avoids a prescribing cascade: starting an anticholinergic bladder drug exposes the patient to anticholinergic adverse effects (such as urinary retention and postural hypotension) and may also counter the potential neurocognitive benefits of cholinesterase inhibitor treatment (p305–306).
 
-**Which pair represents a cascade?** Antidopaminergic treatment can produce parkinsonism, prompting anti-Parkinson therapy. A calcium-channel blocker can produce edema, prompting a loop diuretic. A cholinesterase inhibitor can prompt a bladder antimuscarinic. June 2023 Q98 asked for the exception. Levodopa/carbidopa and furosemide are not one of the causal pairs in Table 22-2 (p305).
+**Recognizing classic prescribing-cascade pairs.** Table 22-2 highlights three classic cascades: calcium channel blockers causing edema treated with a diuretic (such as a loop diuretic), typical or atypical antipsychotics causing parkinsonism treated with anti-Parkinson therapy, and cholinesterase inhibitors causing urinary incontinence treated with anticholinergic bladder therapy. Additional chapter examples include metoclopramide causing drug-induced parkinsonism, hydrochlorothiazide leading to anti-gout therapy, NSAID therapy leading to antihypertensives, and cholinesterase inhibitors or sennosides causing diarrhea treated with an antidiarrheal (p305–306, Table 22-2, Figure 22-2).
 
-**Changing the culprit versus adding another drug.** Reducing the dose of an antipsychotic after drug-induced rigidity addresses the cause. Adding levodopa under a new diagnosis of Parkinson disease exposes the patient to additional risks such as orthostatic hypotension or delirium. The June 2022 after-appeal key also accepts the etodolac, gout and allopurinol sequence. The book documents gout after a thiazide and a different cascade for NSAIDs, without establishing etodolac as the trigger of gout in that question (p304–306).
+**Changing the culprit versus adding another drug.** Discontinuing or reducing the dose of an antipsychotic (or selecting an agent with less potent anti-dopaminergic blockade at the lowest possible dose when deemed essential) addresses drug-induced parkinsonism at its cause. Adding anti-parkinsonian therapy under a misdiagnosis of Parkinson disease exposes the patient to additional adverse effects such as orthostatic hypotension and delirium (p305).
 
 ## Reassessing benefit when health changes
 
@@ -36,7 +36,7 @@ A **prescribing cascade** begins when an adverse effect is interpreted as a new 
 
 <span data-exam-page="313"></span>
 
-In June 2026 Q80, sinus rhythm at review did not establish that the indication had disappeared. Review the indication and ventricular function, weigh toxicity against ongoing benefit and consider supervised withdrawal. Automatically continuing a lower dose, substituting another drug or waiting for toxicity each skips the indication review (p312–313).
+Normal sinus rhythm at review does not establish that no indication remains. Review the original indication (often poorly documented after years of therapy) and ventricular systolic function, weigh the risk of toxicity against ongoing benefit, and consider supervised discontinuation when systolic function is normal and there is no clinical evidence of heart failure (p312–313).
 
 ## Choosing the drug to review
 
@@ -44,7 +44,7 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 
 <span data-exam-ids="mcq-a542a3a627e208dabd1e6265"></span>
 
-**Clonazepam.** Lipid-soluble benzodiazepines have a larger volume of distribution in older adults, who may also be more sensitive to their effects (Ch 22, pp302–303). June 2026 Q10 selected clonazepam for review. Check the original indication and duration: chronic sedative-hypnotic use may cause physical dependence and withdrawal on discontinuation (Ch 11, p169). Ch 23, p319, gives **13%** as the estimated prevalence of benzodiazepine **use** in older adults.
+**Benzodiazepines (eg, clonazepam).** Highly lipid-soluble benzodiazepines have an increased volume of distribution in older adults, who may also be more sensitive to their effects exclusive of pharmacokinetic changes (Ch 22, pp302–303). When reviewing long-term benzodiazepine therapy, check the original indication and duration: chronic sedative-hypnotic use may cause physical dependence and withdrawal on discontinuation (Ch 11, p169). Ch 23, p319, gives **13%** as the estimated prevalence of benzodiazepine **use** in older adults.
 
 > Current practice (not the book): benzodiazepines increase cognitive and fall risks in older adults; assess the indication and applicable exceptions — AGS Beers Criteria 2023, Table 2.
 
@@ -56,9 +56,9 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 
 <span data-exam-ids="mcq-1003c2e78dcf195a31c9d5a2"></span>
 
-**Clonidine during hypertension treatment.** Central alpha agonists may cause bradycardia, orthostatic hypotension and adverse CNS effects. Dizziness and near-syncope in June 2026 Q76 make that profile relevant. The Beers recommendation is to avoid clonidine as first-line treatment for hypertension. The comparison does not imply identical risks for all antihypertensives (AGS Beers 2023, Table 2, p2058).
+**Clonidine during hypertension treatment.** Central alpha agonists may cause bradycardia, orthostatic hypotension and adverse CNS effects—an important consideration when an older patient on antihypertensive therapy develops dizziness or near-syncope. The Beers recommendation is to avoid clonidine as first-line treatment for hypertension, though adverse-effect profiles differ across antihypertensive classes (AGS Beers 2023, Table 2, p2058).
 
-**Absorption versus clearance.** Drug absorption is largely preserved with aging. Changes in lean body mass and fat affect distribution, while hepatic metabolism and renal excretion may reduce clearance. December 2021 asked how more body fat affects a lipid-soluble drug. This mechanism does not determine a precise duration of clonazepam action. Assess other medications, organ function, sensitivity and clinical response when choosing a dose. Shorter-acting benzodiazepines and Z-drugs can still carry substantial fall risk (p302–303).
+**Absorption versus clearance.** Drug absorption is largely unchanged with aging. Changes in lean body mass and fat affect distribution, while reduced CYP450 oxidative hepatic metabolism and declining renal function can reduce clearance. Because clinical factors such as disease, concomitant medications, organ function and individual sensitivity produce substantial variability, pharmacologic principles alone should not be applied dogmatically; short half-life benzodiazepines and Z-drugs (eg, zolpidem) may carry a fall-related injury risk similar to that of long half-life benzodiazepines (p302–303).
 
 **More body fat, larger distribution.** With advancing age, older people have less lean body mass and greater fat stores, so highly lipid-soluble benzodiazepines have an increased volume of distribution. Together with reduced CYP450 metabolism and declining renal function, these age-related pharmacokinetic changes have substantial impact on the clearance of many medications commonly used in older adults (p302–303).
 
@@ -66,13 +66,13 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 
 > Current practice (not the book): Both the 2019 and 2023 Beers criteria make an explicit exception for bipolar disorder. The 2023 AGS Beers Criteria reserve antipsychotics for dementia-related behavior when documented nonpharmacologic measures have failed, the person threatens substantial harm to self or others, or both. [AGS Beers Criteria 2019, Table 2](https://doi.org/10.1111/jgs.15767) · [AGS Beers Criteria 2023, Table 2](https://doi.org/10.1111/jgs.18372).
 
-**Consider the specific adverse effect.** The older exam questions pair fever and neutropenia with clozapine, new joint symptoms and suspected pericardial inflammation with hydralazine, and prolonged PPI use with fractures, enteric infection or interstitial nephritis. Identifying an exposure focuses the examination and laboratory investigation. The description alone does not prove drug causation (Hazzard p928, p1287, p1322–1323, p1624–1625).
+**Consider the specific adverse effect.** Characteristic drug–adverse-effect pairings include fever and neutropenia with clozapine, new joint symptoms and suspected pericardial inflammation with hydralazine, and fractures, enteric infection or interstitial nephritis with prolonged proton-pump inhibitor use. Identifying an exposure focuses the examination and laboratory investigation, although exposure alone does not prove drug causation (Hazzard p928, p1287, p1322–1323, p1624–1625).
 
 **Hydralazine and drug-induced lupus.** Hydralazine and procainamide are the drugs historically associated with drug-induced lupus (DIL) and are well-defined DIL models. Fewer than **20%** of hydralazine-treated patients will develop DIL; the risk is dose-dependent and highest above **200 mg/day** or more than **100 g** cumulative dose. By definition, all patients with DIL are ANA-positive, and more than **90%** with hydralazine-induced lupus have antihistone antibodies (Hazzard p1625).
 
 ## Completing the medication review
 
-**What is actually taken?** Include prescribed drugs, over-the-counter products, supplements, actual doses and what has been stopped or never dispensed. For example, ask about ginkgo when reviewing warfarin because the combination can increase bleeding risk. A list transferred from hospital cannot reveal omitted purchases or cost-related underuse unless someone asks (p301–302, p311, p313).
+**What is actually taken?** Include prescribed drugs, over-the-counter products, supplements, actual doses and what has been stopped or never dispensed. For example, ask about ginkgo when reviewing warfarin because the combination can increase bleeding risk. A list transferred from hospital cannot reveal omitted purchases or cost-related underuse unless someone asks (p302, p311, p313).
 
 **Overuse, omission and misuse can coexist.** START highlights potentially beneficial therapies that may have been omitted. STOPP and Beers prompt review of potentially inappropriate exposure. Ask whether the trial population resembles the patient, whether the benefit can accrue within the patient’s expected lifespan and whether that outcome matters to the patient. A drug count alone cannot distinguish beneficial polypharmacy from excessive treatment (p303–304, p306–309).
 
@@ -104,18 +104,18 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 > Current practice (not the book): Opioids can worsen delirium. Avoid combining an opioid with gabapentin or pregabalin because of sedation and respiratory depression, except when transitioning from the opioid to gabapentin or pregabalin or when a gabapentinoid is being used to reduce the opioid dose. Use caution even in those exceptions. [AGS Beers Criteria, 2023, Tables 2–5](https://doi.org/10.1111/jgs.18372).
 
 **Management & deprescribing**
-- DRUGS: Discuss goals, Review medications, Use tools/frameworks, apply a Geriatric approach, and Stop medications where appropriate (p313).
+- DRUGS: Discuss goals, Review medications, Use tools/frameworks, apply a Geriatric approach, and Stop medications where appropriate (p301–302, p313–315).
 - A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304–306).
 - Balance overuse, underuse and misuse; goals, organ function and expected benefit can change over time (p306, p315).
 - Aim for the simplest effective regimen and minimum effective doses. A medication grid can help reduce complexity (p313–315).
 - For dementia-related behavioral symptoms, nonpharmacologic approaches are usually recommended first: caregiver education, problem solving and interventions directed at specific triggers (p312).
 - Review cost and actual adherence, not only the prescription list; a prescribed medication may never be dispensed or taken regularly (p311).
 
-**Drug cautions & exam traps**
+**Drug cautions & clinical pitfalls**
 - NSAIDs can cause gastrointestinal bleeding and renal impairment; for osteoarthritis consider exercise/weight reduction, and acetaminophen before NSAIDs when medication is needed (p312).
 
 > Current practice (not the book): For knee osteoarthritis, offer a topical NSAID before considering an oral NSAID. If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time. [ACR/Arthritis Foundation osteoarthritis guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/).
-- Tolerating a drug does not prove ongoing benefit. Long-term digoxin with normal systolic function illustrates potential risk without benefit (p312).
+- Tolerating a drug does not prove ongoing benefit. Long-term digoxin with normal systolic function illustrates potential risk without benefit (p312–313).
 - Trial participants may poorly represent frail, multimorbid older adults and older women. Inappropriate prescribing includes omission of beneficial therapy, not only excessive medication (p309, p315).
 
 ## Exam-cited book images
@@ -131,8 +131,6 @@ Book images cited by past exams. Tap an image to zoom.
 [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d)
 
 ## Exam questions
-
-The three links below are the original page-linked list. The opening section includes the additional chapter-level and externally sourced topics.
 
 Past-exam questions linked to this chapter (3):
 

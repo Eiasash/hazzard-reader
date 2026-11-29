@@ -47,6 +47,8 @@ New advances in understanding bone physiology have elucidated an active interact
 
 Bone is composed of inorganic (calcium phosphate crystals) and organic compounds (90% collagen and 10% noncollagenous proteins). Noncollagenous proteins include albumin, osteopontin, osteocalcin, α2-HS-glycoprotein, and growth factors, constituting the so-called bone matrix. The bone matrix is produced by osteoblasts and is the environment in which bone and external factors interact in a well-coordinated manner. There are two types of bone: cortical and trabecular. Cortical bone predominates in the long bones of the extremities, while trabecular bone predominates in the vertebrae and pelvis and makes up 80% of skeletal mass. While both types of bone have an active remodeling process, trabecular bone is metabolically more active than cortical bone and more acutely responsive to alterations in sex steroid hormone status. The bone marrow is also a complex environment in which bone cells interact with hematopoietic and marrow adipose tissues ( **Figure 51-1** ), playing an essential role in regulating bone turnover.
 
+> *[sic — Adult skeletal mass is approximately 80% cortical bone and 20% trabecular bone, not 80% trabecular.]*
+
 During childhood and adolescence, skeletal growth occurs at growth plates, areas in which cartilage proliferates and gradually undergoes calcification, resulting in new bone formation. However, bone remodeling is a lifelong process that maintains bone to harbor bone marrow, support the body, protect vital organs, and provide a source of minerals. Remodeling replaces older, frailer bone with newer, more resilient bone in an organized manner. The end product of remodeling is the maintenance of skeletal homeostasis and the preservation of anatomical integrity. With aging or with menopausal transition, the once-coordinated mechanism of bone remodeling with balanced formation and resorption becomes uncoupled, leading to bone loss and increased risk of fracture.
 
 ## Bone Cells
@@ -73,7 +75,7 @@ In contrast, osteoclasts belong to the macrophage lineage and express multiple v
 
 ![Figure 51-3](hazzard8e_ch51_figure51-3.png)
 
-> *FIGURE 51-3. Factors that regulate bone cell differentiation and bone turnover. The Wnt signaling pathway is the most critical stimulator of osteoblastogenesis. Wnts activate β catenin, which translocates to the nucleus and stimulates the expression of osteogenic transcription factors such as RUNX2. Intermittent exposure to parathyroid hormone also has an osteogenic effect. Osteocytes regulate osteoblastogenesis via two major inhibitory factors, sclerostin and DKK1. Osteoclastogenesis is stimulated by the receptor activator of nuclear factor kappa-Β ligand (RANKL), which is secreted by stromal cells and mature osteoblasts. Inflammatory factors such as TNFα and interleukins induce RANKL expression. In addition, adipocytes secrete adipokines and fatty acids that cause osteoblast and osteocyte apoptosis and induce osteoclast differentiation and activity. (Reproduced with permission from Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_ . 2019;23[12]:1031–1039.)*
+> *FIGURE 51-3. Factors that regulate bone cell differentiation and bone turnover. The Wnt signaling pathway is the most critical stimulator of osteoblastogenesis. Wnts activate β catenin, which translocates to the nucleus and stimulates the expression of osteogenic transcription factors such as RUNX2. Intermittent exposure to parathyroid hormone also has an osteogenic effect. Osteocytes regulate osteoblastogenesis via two major inhibitory factors, sclerostin and DKK1. Osteoclastogenesis is stimulated by the receptor activator of nuclear factor kappa-B ligand (RANKL), which is secreted by stromal cells and mature osteoblasts. Inflammatory factors such as TNFα and interleukins induce RANKL expression. In addition, adipocytes secrete adipokines and fatty acids that cause osteoblast and osteocyte apoptosis and induce osteoclast differentiation and activity. (Reproduced with permission from Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_ . 2019;23[12]:1031–1039.)*
 
 <a id="p763"></a>**[p. 763]**
 
@@ -181,6 +183,8 @@ In older persons, several clinical findings could indicate the presence of verte
 
 The diagnosis of primary osteoporosis is made by BMD measurement before fracture or by incident fracture. Secondary osteoporosis is the consequence of diseases or drugs affecting bone directly (involving changes in bone cells or bone matrix composition) or indirectly (by increasing endogenous or ectopic hormonal production). It is important to exclude diseases that may present as a fracture or low BMD in evaluating women and men with osteoporosis. **Table 51-3** lists the major secondary causes of osteoporosis along with laboratory tests used to exclude each disease. These laboratory tests should be considered in persons who present with acute compression fracture or who present with a diagnosis of osteoporosis by BMD measurement, particularly in those with Z scores below 2 SD. Men are more likely to have a secondary cause of osteoporosis than are women. The most commonly reported secondary causes of osteoporosis in men include hypogonadism and malabsorption syndromes. An additional secondary cause of osteoporosis in men relates to using luteinizing hormone-releasing hormone agonists in prostate cancer. Luteinizing hormone-releasing hormone agonists suppress the pituitary gland, decrease testosterone and estrogen to castrate levels, and render men at increased risk of osteoporosis. Several retrospective studies have found increased fracture rates in this population of men. Many studies demonstrate rates of bone loss that are up to three- to fourfold higher in men treated with luteinizing hormone releasing hormone agonists, compared with annual rates of bone loss in normal aging men.
 
+> *[sic — Printed “Z scores below 2 SD” with a missing minus sign; standard evaluation threshold is a Z-score below −2.0 SD.]*
+
 Medications also may have a detrimental effect on bone. Consideration should be given to dose adjustment,
 
 <a id="p769"></a>**[p. 769]**
@@ -195,23 +199,9 @@ In most cases, secondary osteoporosis can be either prevented or treated if susp
 
 > *Table 51-3 — Recommendations for evaluation of secondary causes of osteoporosis. Reproduced as a page image (printed p. 769) — the grid did not extract reliably as text for this fast build.*
 
-**Table 51-4 — Risk factors for osteoporotic fracture**
+![Table 51-4](hazzard8e_ch51_table51-4_p769.png)
 
-| Potentially modifiable | Nonmodifiable |
-|---|---|
-| Current cigarette smoking | Personal history of fracture |
-| Low body weight (< 127 lb) | History of fracture in a first-degree relative |
-| Estrogen deficiency | Advanced age |
-| Early menopause (< 45 years of age) | Female sex |
-| Prolonged premenopausal amenorrhea (> 1 year) | White or Asian race |
-| Low calcium intake (lifelong) | Dementia |
-| Alcoholism | History of corticosteroid medication |
-| Taking sedative medication | Taking seizure medication |
-| Impaired eyesight | Poor health/frailty |
-| Recurrent falls | |
-| Inadequate physical activity | |
-| Arms usually required to stand | |
-| Poor health/frailty | |
+> *Table 51-4 — Risk factors for osteoporotic fracture (printed p. 769).*
 
 ## Evaluation
 
@@ -339,6 +329,8 @@ Abaloparatide is a synthetic analogue of PTH-related peptide (PTHrP) and, due to
 <a id="p777"></a>**[p. 777]**
 
 receptor, differs from teriparatide with predominantly anabolic action on bones. In a phase 3 trial, abaloparatide (80 mcg/d subcutaneously) given for 18 months to postmenopausal women (mean age 69) improved total hip BMD and reduced the risk of new vertebral fractures by 86% and nonvertebral fracture by 43%. A subgroup analysis in participants 80 years or older demonstrated that abaloparatide effectively increased BMD in both the hip and the spine. However, while there were numerical reductions in vertebral and nonvertebral fracture risk, they were not significantly different from placebo. Like teriparatide, the use of abaloparatide is restricted to a maximum of 2 years, based on the results of nonclinical studies on teriparatide, where it was associated with an increased risk of cancer. In general, as anabolic agents, both abaloparatide and teriparatide should be considered as starting therapy for patients with very high fracture risk and/or history of multiple fractures.
+
+> **Table against text:** as printed, p. 777 reports an 86% reduction in new vertebral fractures (and 43% in nonvertebral fractures) at 18 months with abaloparatide, whereas Table 51-5 (p. 774) prints “Reduced risk of vertebral fractures by approx. 57%.” Both are shown as printed.
 
 ### Romosozumab
 

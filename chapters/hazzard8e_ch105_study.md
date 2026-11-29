@@ -3,8 +3,8 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 # Chapter 105 Study: Bacterial Pneumonia and Tuberculosis
 
 ## Definition & Epidemiology
-- Pneumonia (clinical definition) = symptoms (fever, chills, cough, pleuritic pain) + signs (hyper-/hypothermia, raised RR, dullness, crackles, wheezing, pleural rub) + an opacity on chest x-ray; research definitions require ≥2 symptoms, ≥1 sign, and a new opacity not due to other conditions (p1679).
-- Incidence **2-10** cases/1000/yr overall; in patients >65, European/US registries report **25-40**/1000/yr with **7%-35%** mortality (p1680).
+- Pneumonia (clinical definition) = symptoms (fever, chills, cough, pleuritic pain) + signs (hyper-/hypothermia, raised RR, dullness, crackles, wheezing, pleural rub) + an opacity on chest x-ray; research definitions typically require ≥2 symptoms, ≥1 sign, and a new opacity not due to other conditions (p1679).
+- Estimated incidence **2-10** cases/1000/yr overall; in patients >65, European/US registries report **25-40**/1000/yr with **7%-35%** mortality (p1680).
 - US burden: **>4 million** annual outpatient visits, **>1 million** hospitalizations/yr (**600,000** in adults >65); **10-20%** of hospitalized patients need ICU; mean length of stay **5 days**; overall 30-day mortality **23%** (p1680).
 - Mortality **1%-2%** in young patients without comorbidity vs **25%-50%** in older adults with severe comorbidity; 30-day mortality **3x higher** in patients >85 vs 65-74; **>50,000** US deaths/yr, **85%** in patients >65; 30-day readmission **~20%**; annual US cost **>$17 billion**, **80%** driven by hospitalization (p1680).
 - Pneumonia risk is higher in males, and in both sexes increases dramatically with age (p1680).
@@ -14,7 +14,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 
 ## Etiology & Resistant-Organism Risk
 - *Streptococcus pneumoniae* remains the single most common agent, **20%-65%** of cases (p1681).
-- Viruses implicated in **12%-18%** of cases; influenza, RSV, and human metapneumovirus together account for **8%-14%** (p1681).
+- Viruses implicated in **12%-18%** of cases; influenza, RSV, and human metapneumovirus may account for **8%-14%** of pneumonias in older adults, particularly during seasonal outbreaks (p1681).
 - Hazzard defines hospital-acquired pneumonia as pneumonia arising **more than 48 hours** into a hospital stay or during the **10–14 days after hospital discharge** (p1681).
   > Current practice (not the book): ATS/IDSA defines HAP as pneumonia arising **≥48 hours after admission** that was not incubating on admission. Recent discharge alone does not meet that definition. [ATS/IDSA HAP/VAP guideline, 2016](https://www.idsociety.org/practice-guideline/hap_vap/).
 - HAP pathogen-specific risk factors (Table 105-1, p1681): **MDR pathogens** — prior antibiotics, hospitalization **>5 days** in the prior 90 d, high hospital resistance rate, nursing-home residence, home IV therapy, chronic dialysis, active wound care, contact with an MDR-infected patient, or immunosuppressive disease/therapy; ***Pseudomonas*/MDR bacilli** — recent ICU admission, prior antibiotics, chronic corticosteroids, structural lung disease, or late-onset nosocomial pneumonia; ***Legionella*** — chronic corticosteroids, hematologic cancer, contaminated-water contact, or prior nosocomial *Legionella* cases; ***S aureus*** — recent ICU admission, prior influenza, colonization/prevalence of methicillin-resistant strains, TBI, coma, diabetes, or renal failure; **anaerobes** — poor oral hygiene, decreased consciousness, airway manipulation, or recent abdominal surgery.
@@ -26,8 +26,8 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 > Current practice (not the book): For community-onset pneumonia, nursing-home residence alone does not justify broad-spectrum therapy. Choose empiric MRSA or Pseudomonas coverage from locally validated risk factors, especially prior respiratory isolation or hospitalization with parenteral antibiotics in the preceding 90 days. Severity and cultures determine initial coverage and de-escalation. [ATS/IDSA CAP guideline, 2019, Table 4 and question 11](https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/).
 - Shorr MDRO risk score: recent hospitalization **4 pts**, admission from long-term care **3 pts**, hemodialysis **2 pts**, critical illness **1 pt**; a score of **0** carries **84%** negative predictive value for MDRO (p1682).
 - One study: clinical signs of severe pneumonia plus two risk factors (immunosuppression, hospitalization in the prior 90 d, Barthel <50, antibiotics in the prior 6 mo) were associated with higher MDRO frequency (**2% vs 27%**). Ewig / Brito-Niederman approach: ≥2 multidrug-resistance factors (severe pneumonia, hospitalization in the prior 90 d, nursing-home residence, severe basal dependence, immunosuppression, antibiotics in the prior 6 mo) → empiric MDRO coverage warranted (p1682).
-- ESBL-producing *Klebsiella* found in **20%** of US and **35%** of European pneumonia isolates (p1683).
-- *Pseudomonas* is uncommon in older adults overall (**1%-2%**), but should be suspected with severe COPD (FEV1 <35%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization (p1683).
+- In one study of hospitalized pneumonia patients, **20%** of US and **35%** of European *Klebsiella* spp isolates were ESBL-producing (p1683).
+- *Pseudomonas* is uncommon in older adults overall (**1%-2%**), but should be suspected with severe COPD (FEV1 <35% predicted in Table 105-2, p1682, and p1683 text; Figure 105-1 on p1684 prints FEV1 <30%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization (p1683).
 - Risk factors for less-common pathogens (Table 105-2, p1682): **ESBL-producing Enterobacteriaceae** — prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay-center residence, recent hospitalization, diabetes, or recurrent UTIs; **aspiration-prone Enterobacteriaceae/anaerobes** — functional impairment, dysphagia, GERD, history of vomiting, cerebrovascular disease, dementia, periodontal disease, or poor oral hygiene; **MRSA** — wound/bedsore care, serious illness plus recent hospitalization plus prior IV antibiotics plus institutionalization, previous colonization, or superinfection during an influenza epidemic.
 - Exposure-specific pathogens (Table 105-3, p1683): bird/fowl/farm-animal contact → *Chlamydophila psittaci*; rabbit contact → *Coxiella burnetii*; bat contact or residence in an endemic area → *Histoplasma capsulatum*; air-conditioning/cooling-tower exposure → *Legionella pneumophila*; travel to Southeast Asia → *Burkholderia pseudomallei*, avian influenza; alcohol intoxication → *S pneumoniae*, *K pneumoniae*, anaerobes, *S aureus*; prison inmates → *S pneumoniae*, *M tuberculosis*; advanced HIV → *S pneumoniae*, *H influenzae*, *P jiroveci*, *M tuberculosis*.
 
@@ -40,7 +40,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 
 - Chest x-ray can be falsely negative in up to **30%** of cases (more so with dehydration/neutropenia); repeat the film at **24-48 h** if the first is negative and suspicion remains (p1684).
 - Serum lactate **≥2 mmol/L** predicts 30-day mortality (p1685).
-- Pneumococcal urinary antigen: sensitivity **>60%**, specificity **>90%**; stays positive for **~3 months** after resolution, limiting its use to judge relapse or treatment response (p1685).
+- Pneumococcal urinary antigen: sensitivity **>60%**, specificity **>90%**; stays positive **until 3 months** after resolution, limiting its use to judge relapse or treatment response (p1685).
 - Legionella urinary antigen detects only serogroup I but has sensitivity **>90%** for that serogroup (p1685).
 - Admission criteria: **PSI ≥ III** or **CURB-65 ≥ 2**; a short-stay unit is a safe, cost-effective alternative for patients with CURB-65 of 2 or PSI of III (p1687).
 - CURB-65 scoring (Table 105-4, p1686): 1 pt each for confusion, urea **>44 mg/dL** (BUN >20), RR **≥30**, SBP **<90** or DBP **≤60**, age **≥65**; mortality by score — **0-1** low (0.7%-2.1%, consider outpatient), **2** intermediate (9.2%), **3** high (15%, admit), **4-5** **>40%** (admit, consider ICU).
@@ -97,7 +97,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 > Current practice (not the book): CDC interprets TST induration by risk category. Thresholds are ≥5 mm in highest-risk groups, ≥10 mm in additional defined risk groups, and ≥15 mm in people with no known risk factors. Exclude active disease before treating latent infection. [CDC TST clinical testing guidance, 2025](https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html).
 - Hazzard usually treats latent TB with **9 months of isoniazid** unless resistance is suspected. **4 months of rifampin** is the alternative for isoniazid resistance or intolerance, and **12 weeks of isoniazid plus rifapentine** was also effective (p1694).
   > Current practice (not the book): when suitable, short rifamycin-based courses are preferred, including 3 months of weekly isoniazid plus rifapentine or 4 months of daily rifampin. Daily isoniazid for 6 or 9 months is an alternative. [NTCA/CDC guideline, 2020](https://www.cdc.gov/mmwr/volumes/69/rr/rr6901a1.htm).
-- Standard active-TB regimen: 4-drug intensive phase **2 months**, then 2-drug continuation phase **≥4 months** (total **6 months**); extend the continuation phase to **7 months** (9 months total) for cavitary disease plus a positive culture at month 2, or if the intensive phase omitted pyrazinamide (p1694).
+- Standard active-TB regimen: 4-drug intensive phase **2 months**, then 2-drug continuation phase **≥4 months** (total **6 months**; Table 105-12 on p1695 prints "CONTINUATION PHASE (6 MONTHS)" [sic] in its column header); extend the continuation phase to **7 months** (9 months total) for cavitary disease plus a positive culture at month 2, or if the intensive phase omitted pyrazinamide (p1694).
 
 > Current practice (not the book): For eligible people aged 12 or older with drug-susceptible pulmonary TB, the updated ATS/CDC/ERS/IDSA guideline conditionally recommends the four-month rifapentine–moxifloxacin regimen. Confirm susceptibility and suitability with the TB programme. [ATS/CDC/ERS/IDSA TB guideline, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/).
 - The book describes older **18–24 month** regimens for multidrug-resistant TB and explains that the resistance pattern determines treatment (p1694).
@@ -107,7 +107,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - Asymptomatic AST elevation occurs in **~20%** of patients on the standard 4-drug regimen and usually resolves spontaneously (p1696).
 - Stop hepatotoxic TB drugs if bilirubin **≥3 mg/dL** or transaminases **>5x** the upper limit of normal (or **>3x** ULN with symptoms of hepatitis) (p1696).
 
-*Exam trap: a quinolone looks like a reasonable empiric choice for undifferentiated CAP, but the book says not to prescribe it when pulmonary TB is suspected — its tuberculostatic activity can delay the TB diagnosis (p1689).*
+*Clinical pitfall: although a fluoroquinolone is an option for empiric CAP, quinolones should not be prescribed when pulmonary TB is suspected — their tuberculostatic activity can delay the TB diagnosis (p1689).*
 
 ## Recall
 
@@ -139,7 +139,7 @@ Up to 30% (more often with dehydration or neutropenia); repeat the film at 24-48
 
 <details data-recall-key="105s:recall-6"><summary>Answer</summary>
 
-Sensitivity >60%, specificity >90%; it stays positive for about 3 months after resolution of the pneumonia (p1685).
+Sensitivity >60%, specificity >90%; it stays positive until 3 months after resolution of the pneumonia (p1685).
 
 </details>
 

@@ -1,6 +1,6 @@
 # Hazzard's Geriatric Medicine and Gerontology, 8e — Chapter 105: Bacterial Pneumonia and Tuberculosis
 
-Juan Gonzalez del Castillo, Francisco Javier Martin Sanchez
+Juan González del Castillo, Francisco Javier Martín Sánchez
 
 > **Checked against the book.**
 
@@ -49,6 +49,8 @@ Pneumonia is most frequently produced by the microaspiration of flora that colon
 Other less common forms of infection are (1) direct inhalation of the infectious agent, as with the tubercle bacillus, influenza, and other respiratory viruses and fungi; (2) hematogenous spread, except in the case of staphylococcal pneumonia after a viral influenza infection; (3) contiguous spread of infection from a subphrenic abscess, esophageal rupture, or other anatomic breach; and (4) iatrogenic contamination (eg, through an endotracheal tube).
 
 The probability of infection depends on the aspiration volume, the virulence of the bacteria and the host’s defense mechanisms. Several factors have been described as causing a higher risk of pneumonia in older adults, such as physiologic changes associated with age, increase and severity of underlying diseases, and an increase in the number of hospitalizations. Age-associated changes in the respiratory system are a decrease in rib cage mobility and respiratory muscle strength, increases in “dead” space and residual volume, a decrease in the sensitivity of the respiratory centers to hypoxemia and hypercapnia, and modifications in the airway receptors. Changes in the immune system associated with aging, or immunosenescence, consist of a progressive reduction in the immune response that affects all components of both the innate and adaptive immune system (see Chapter 3). The most significant changes are alterations in mucosal barriers, favoring invasion by microorganisms; reduction of native T cells and the differentiation and proliferation of T cells; alteration of T-cell subtypes (↓CD4+/↑CD8+); B-lymphocyte deficiency and impaired production of specific antibodies; and cytokine imbalance (↓ IL-2, IL-1, and IFN and ↑ IL-4, IL-6, IL-8, IL-10, and TNF). These modifications involve a greater risk for infection and rapid progression of infection, a poor response to vaccines, a lesser subjective sensation of shortness of breath, and increased susceptibility to bronchial and respiratory failure.
+
+> **[sic]** “Native T cells” is printed here for *naive* T cells.
 
 ## Etiology
 
@@ -126,7 +128,7 @@ symptoms do not rule out a pneumonia diagnosis. The most common atypical manifes
 
 > *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
 
-> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686.]*
+> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%.]*
 
 ## Evaluation
 
@@ -170,7 +172,7 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 > *FIGURE 105-2. Pneumonia severity should be assessed according to the clinical situation, biomarkers, and risk stratification scales. In severe cases, the possibility of infection by resistant microorganisms is increased; therefore, expanded antimicrobial therapy should be considered, especially when a risk factor is present. Infection by resistant pathogens should be considered, and likelihood of infection by _Pseudomonas aeruginosa_ , methicillin-resistant _Staphylococcus aureus_ , or extended-spectrum β-lactamase–producing _Enterobacteriaceae_ specifically assessed to choose antibiotic coverage. Colonization of the oropharynx by _Enterobacteriaceae_ is more likely in those with severe functional dependence.*
 
-> *[sic — The artwork shows the Pneumonia Severity Index described on p1685. The resistant-pathogen diagram appears in Figure 105-1 on p1684.]*
+> *[sic — The artwork shows the Pneumonia Severity Index described on p1685. The resistant-pathogen diagram appears in Figure 105-1 on p1684. The printed PSI table also lists “Number of years + 10” for nursing home resident rather than “+ 10”.]*
 
 ![Table 105-4](hazzard8e_ch105_table105-4_p1686.png)
 
@@ -430,6 +432,8 @@ Treatment is usually based on the administration of isoniazid for 9 months, unle
 
 > *Table 105-12 reproduced as a page image (printed p. 1695) — the grid did not extract reliably as text for this fast build.*
 
+> **[sic]** Printed table discrepancies: the continuation-phase header prints “(6 MONTHS)” whereas p1694 text gives at least 4 additional months (6 months total); pyrazinamide weight bands print “40–55 kg” and “46–75 kg” (overlapping 46–55 kg) and ethambutol starts at “50–55 kg” (footnote 1 uses 40–55 kg and 56–75 kg); and the rifampin comment prints “two non-nucleoside reverse transcriptase inhibitors with efavirenz or raltegravir” (efavirenz is itself an NNRTI; nucleoside reverse transcriptase inhibitors are meant).
+
 **Table 105-12 footnotes** (transcribed from the printed page — small print in the image):
 
 - (1) Patients with noncavitated pulmonary tuberculosis, caused by a susceptible strain, if they do not have HIV infection, can receive treatment in both phases for 3 days a week under direct observation. In this case, isoniazid is used at a dose of 15 mg/kg (usually 900 mg); rifampin 10 mg/kg (usually 600 mg); pyrazinamide 1500 mg for patients 40–55 kg, 2500 for patients 56–75 kg, and 3000 for patients with 76–90 kg; and ethambutol 1200 mg for patients 40–55 kg, 2000 mg for patients 56–75 kg, and 2400 mg for patients 76–90 kg.
@@ -463,6 +467,8 @@ Alternative regimens for the treatment of TB disease due to susceptible strains 
 
 - d. For patients who require a regimen with no hepatotoxic agents, potential agents include ethambutol, levofloxacin, or moxifloxacin, an agent, and other second-line oral drugs. The optimal choice of agents and duration of treatment (at least 18 to 24 months) are uncertain.
 
+> **[sic]** As in item b, the printed sentence says “an agent” without naming the omitted drug class.
+
 ## Further Reading
 
 - Aliberti S, Di Pasquale M, Zanaboni AM, et al. Stratifying risk factors for multidrug-resistant pathogens in hospitalized patients coming from the community with pneumonia. _Clin Infect Dis_ . 2012;54:470–478.
@@ -483,11 +489,9 @@ Alternative regimens for the treatment of TB disease due to susceptible strains 
 
 - Jung YEG, Schluger NW. Advances in the diagnosis and treatment of latent tuberculosis infection. _Curr Opin Infect Dis_ . 2020;33(2):166–172.
 
-- Kikuchi R, Watabe N, Konno T, Mishina N, Sekizawa K, Sasaki H. High incidence of silent aspiration in elderly
+- Kikuchi R, Watabe N, Konno T, Mishina N, Sekizawa K, Sasaki H. High incidence of silent aspiration in elderly patients with community-acquired pneumonia. _Am J Respir Crit Care Med_ . 1994;150:251–253.
 
 <a id="p1697"></a>**[p. 1697]**
-
-patients with community-acquired pneumonia. _Am J Respir Crit Care Med_ . 1994;150:251–253.
 
 - Kollef MH, Shorr A, Tabak YP, Gupta V, Liu LZ, Johannes RS. Epidemiology and outcomes of health-care-associated pneumonia: results from a large US database of culture-positive pneumonia. _Chest_ . 2005;128:3854–3862.
 
@@ -501,7 +505,7 @@ patients with community-acquired pneumonia. _Am J Respir Crit Care Med_ . 1994;1
 
 - Salgueiro Rodríguez M. Tuberculosis en pacientes ancianos [Tuberculosis in elderly patients]. _An Med Interna._ 2002; 19(3):107–110.
 
-- Self WH, Courtney DM, McNaughton CD, Wunderink RG, Kline JA. High discordance of chest x-ray and computed tomography for detection of pulmonary opacities in ED patients: implications for diagnosing pneumonia. _Am J_ _Emerg Med_ . 2013;31:401–405.
+- Self WH, Courtney DM, McNaughton CD, Wunderink RG, Kline JA. High discordance of chest x-ray and computed tomography for detection of pulmonary opacities in ED patients: implications for diagnosing pneumonia. _Am J Emerg Med_ . 2013;31:401–405.
 
 - Shorr AF, Myers DE, Huang DB, Nathanson BH, Emons MF, Kollef MH. A risk score for identifying methicillin-resistant _S. aureus_ in patients presenting to the hospital with pneumonia. _BMC Infect Dis_ . 2013;13:268.
 

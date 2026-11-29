@@ -184,7 +184,7 @@ Cushing syndrome is a constellation of symptoms and signs of glucocorticoid exce
 
 **Physiology and presentation** Glucocorticoids are generally catabolic, and glucocorticoid excess results in muscle wasting and weakness, bone resorption and osteoporosis, thin skin and easy bruisability, and body composition and metabolic changes. The average daily production of cortisol in a normal person is about 10 to 12 mg/m<sup>2</sup> body surface, and that is equivalent to about 15 to 20 mg daily of exogenous hydrocortisone. Supraphysiologic replacement dosages suppress secretion of corticotropin releasing hormone from the hypothalamus and result in reduced synthesis of ACTH in the anterior pituitary.
 
-The most suggestive symptoms of Cushing syndrome are easy bruisability, broad (> 1 cm) purple striae found typically on the abdomen and proximal muscle weakness and wasting. These symptoms are much less specific in older people who tend to have thin skin, particularly in areas that have had chronic sun exposure, and they also tend to have sarcopenia and weakness. In older people, thin skin and easy bruisability in body regions without extensive sun exposure may be a sign of glucocorticoid excess. Low-trauma fractures and osteoporosis with densitometry Z score of worse than −2.0 (2 standard deviations worse than age-matched peers) may by an indication of Cushing syndrome.
+The most suggestive symptoms of Cushing syndrome are easy bruisability, broad (> 1 cm) purple striae found typically on the abdomen and proximal muscle weakness and wasting. These symptoms are much less specific in older people who tend to have thin skin, particularly in areas that have had chronic sun exposure, and they also tend to have sarcopenia and weakness. In older people, thin skin and easy bruisability in body regions without extensive sun exposure may be a sign of glucocorticoid excess. Low-trauma fractures and osteoporosis with densitometry Z score of worse than −2.0 (2 standard deviations worse than age-matched peers) may by [sic - be] an indication of Cushing syndrome.
 
 **Epidemiology and causes** The most common cause of Cushing syndrome is iatrogenic. There are no accurate estimates of the prevalence of iatrogenic Cushing syndrome, but prescription of supraphysiologic dosages of corticosteroids is very common, and the effect of these excessive dosages may cause adverse effects within weeks. Commonly prescribed oral formulations of hydrocortisone, prednisone, and dexamethasone do not reproduce the normal diurnal cyclicity of serum cortisol (with peaks in the early morning and a nadir at about midnight). Daily dosages of prednisone as low as 5 mg or dexamethasone of 0.75 mg are supraphysiologic for many older patients.
 
@@ -320,17 +320,9 @@ Monitoring of both efficacy and safety should be performed during testosterone t
 
 <span id="ch97-hematocrit" data-reader-metadata="exam"></span>Patients treated with testosterone should have a hematocrit measured at baseline, 3 to 6 months after initiation of treatment, and then yearly to detect the occurrence of erythrocytosis that can be induced by testosterone. If a hematocrit greater than 54% occurs during treatment, the dosage should be reduced or testosterone should be
 
-**Table 97-7 — Most used formulations for testosterone treatment in older men**
+![Table 97-7](hazzard8e_ch97_table97-7_p1535.png)
 
-| Formulation | Dosage | Advantages | Disadvantages |
-|---|---|---|---|
-| **Intramuscular injection** | | | |
-| Testosterone enanthate or cypionate | 150–200 mg IM every 2 wk or 75–100 mg IM weekly | Reliable dose delivery; inexpensive; some dose flexibility | Discomfort with IM injection; large fluctuations of T level and symptoms; more erythrocytosis vs transdermal T |
-| **Transdermal** | | | |
-| Testosterone gel or solution | 1% gel: 5–10 g daily; 1.62% gel: 20.25–81.00 mg daily; 2% gel: 40–70 mg daily; 2% solution: 30–120 mg daily | Low-normal to high-normal T levels; no injections; dose flexibility; short duration if adverse effect | Potential contact transfer of T to women and children; daily application; expense; skin dry or sticky with gel, dripping with solution, musk odor with one gel |
-| Testosterone patch | 2–6 mg daily | Low-normal to mid-normal T levels; less erythrocytosis vs IM injections; no injections; dose flexibility; short duration if adverse effect | Frequent skin irritation; two patches may be needed; poor skin adhesion with excessive sweating; daily application; expense |
-
-IM, intramuscular; T, testosterone.
+> *Table 97-7 — Most used formulations for testosterone treatment in older men (printed p. 1535).*
 
 <a id="p1536"></a>**[p. 1536]**
 
@@ -426,7 +418,7 @@ Guidelines for surgery in older patients with primary hyperparathyroidism are su
 
 CT, computed tomography; DXA, dual energy x-ray absorptiometry.
 
-> **Current surgical thresholds.** The Fifth International Workshop uses a T-score of minus 2.5 or lower and 24-hour urinary calcium above 250 mg in women or 300 mg in men. Both exam questions about Table 97-10 use its printed criteria. [Fifth International Workshop, 2022, Table 2](https://doi.org/10.1002/jbmr.4677).
+> **Current surgical thresholds.** The Fifth International Workshop uses a T-score of minus 2.5 or lower and 24-hour urinary calcium above 250 mg in women or 300 mg in men, whereas Table 97-10 above reflects the earlier Fourth International Workshop thresholds. [Fifth International Workshop, 2022, Table 2](https://doi.org/10.1002/jbmr.4677).
 
 Referral to an experienced parathyroid surgeon is the most important factor that determines successful management of primary hyperparathyroidism without complications.
 
@@ -443,6 +435,8 @@ Prevalence of vitamin D deficiency in community-dwelling older persons is 40% to
 **Physiology** The main source of vitamin D is synthesis of vitamin D3 (cholecalciferol) in skin in response to UVB exposure in sunlight (see **Figure 97-1** ). Dietary sources of vitamin D3 (animal sources) and D2 (ergocalciferol, plant sources) are limited, for example, fatty fish (eg, salmon, cod liver oil) and small amounts in fortified food. As a fat-soluble vitamin, vitamin D is stored in adipose tissue, and fat represents a large reservoir of vitamin D.
 
 Vitamin D is metabolized in the liver where it is converted to 25-hydroxyvitamin D. The latter is further metabolized in the kidney to 1,25-dihydroxyvitamin D, the biologically active form of vitamin D. Conversion of 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D is increased by PTH and phosphate. Vitamin D deficiency that results in secondary hyperparathyroidism increases conversion of 25-hydroxy- to 1,25-dihydroxyvitamin D. Therefore, 25-hydroxyvitamin D is a better biomarker of vitamin D deficiency than the biological active 1,25-dihydroxyvitamin D. 1,25-Dihydroxyvitamin D binds to vitamin D receptors in the intestines and enhances calcium and phosphate absorption. Vitamin D, 25-hydroxy-, and 1,25-dihydroxyvitamin D circulate bound largely to serum proteins, mainly vitamin D-binding protein (VDBP).
+
+> **Phosphate regulation correction (p. 1539).** Renal conversion of 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D is stimulated by **low** serum phosphate (hypophosphatemia), as shown by the ↓ P arrow in **Figure 97-1** (p. 1537), rather than by elevated phosphate.
 
 The causes and risk factors for vitamin D deficiency may be categorized according to disorders of vitamin D production, metabolism, and action ( **Table 97-11** ). Older persons demonstrate numerous risk factors for vitamin D deficiency, including inadequate sunlight exposure (eg, individuals who are home-bound or live in a nursing home); heavy use of high-sun protection factor (SPF) sunscreen (advised for skin cancer prevention); decreased vitamin D substrate and synthesis in skin (independent of sunlight exposure); decreased 1-hydroxylation (conversion of 25-hydroxy-, to 1,25-dihydroxyvitamin D) in the kidney (proportional to reduction in GFR); resistance to 1,25-dihydroxyvitamin D action in the intestines; and comorbidities and medications that affect vitamin D metabolism.
 
@@ -503,7 +497,7 @@ Bone involvement and enlargement by Paget disease may be associated with neurolo
 
 ![Figure 97-3](hazzard8e_ch97_figure97-3.png)
 
-> *FIGURE 97-3. Right proximal femur and pelvis radiograph of a 68-year-old man with Paget disease of bone involving both the femur and ileum. The angles of the femoral neck and femur are decreased as the bone is weaker (coxa vara deformity). Note the lateral bowing of the femur with stress fractures on the convex side of the femur.*
+> *FIGURE 97-3. Right proximal femur and pelvis radiograph of a 68-year-old man with Paget disease of bone involving both the femur and ileum [sic - ilium]. The angles of the femoral neck and femur are decreased as the bone is weaker (coxa vara deformity). Note the lateral bowing of the femur with stress fractures on the convex side of the femur.*
 
 In patients with a high burden of disease involving multiple bones (polyostotic Paget disease), high rates of bone turnover and release of calcium from bone may result in hypercalcemia and nephrolithiasis with immobilization. Rarely, polyostotic Paget disease increases the risk of osteosarcoma, other primary and secondary bone
 
@@ -521,7 +515,7 @@ Serum alkaline phosphatase, (a marker of osteoblast activity), is elevated in 90
 - Paget disease
 - Metastatic neoplasm to bone (eg, sclerotic metastatic prostate or mixed sclerotic and lytic breast cancer)
 - Osteomalacia
-- Primary hyperparathyroidism with osteitis fibrosis cystica
+- Primary hyperparathyroidism with osteitis fibrosis [sic - fibrosa] cystica
 - Bone fracture and/or surgery
 
 A radionuclide bone scan should be performed to assess the extent of bone involvement by Paget disease and asymptomatic sites. CT or MRI is not necessary unless there is suspicion for malignancy on plain radiographs.
