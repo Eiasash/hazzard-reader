@@ -154,8 +154,8 @@ window.HazzardCram = (() => {
     if (r.total === undefined) return '';
     if (!r.total) return 'No official questions';
     const exam = r.total + (r.total === 1 ? ' exam question' : ' exam questions');
-    if (r.answered >= 5) return exam + ' · ' + Math.round(100 * r.clean / r.answered) + '% first try';
-    return exam + ' · ' + (r.answered ? r.answered + ' answered, too few to score' : 'not tried yet');
+    if (!r.answered) return exam + ' · not tried yet';
+    return exam + ' · ' + HazzardStats.firstTry(r).label;
   }
   function section(title, body, id) { return '<section class="cram-section" id="cram-' + id + '"><h2>' + title + '</h2>' + body + '</section>'; }
   async function render(pane) {

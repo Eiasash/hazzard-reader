@@ -80178,5 +80178,3451 @@
         136
       ]
     ]
+  },
+  {
+    "chapter": "26",
+    "id": "u136",
+    "old": "By comparison, the materiality or patient orientation standard compels the sharing of information that might make a difference or be material in the decisionmaking process of a reasonable patient in similar circumstances.",
+    "new": "By comparison, the materiality or patient orientation standard compels the sharing of information that might make a difference or be material in the decision-making process of a reasonable patient in similar circumstances.",
+    "edits": [
+      [
+        157,
+        157,
+        157,
+        158
+      ]
+    ]
+  },
+  {
+    "chapter": "26",
+    "id": "u199",
+    "old": "Professionals owe patients a fiduciary responsibility to hold in confidence all sensitive patient information entrusted to them as a consequence of the professional/ patient relationship.",
+    "new": "Professionals owe patients a fiduciary responsibility to hold in confidence all sensitive patient information entrusted to them as a consequence of the professional/patient relationship.",
+    "edits": [
+      [
+        165,
+        166,
+        165,
+        165
+      ]
+    ]
+  },
+  {
+    "chapter": "26",
+    "id": "u207",
+    "old": "These waivers take place daily to make information available to thirdparty payers (for instance, Medicare claims processors and",
+    "new": "These waivers take place daily to make information available to third-party payers (for instance, Medicare claims processors and",
+    "edits": [
+      [
+        69,
+        69,
+        69,
+        70
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u131",
+    "old": "The National Practitioner Data Bank receives specified adverse licensing actions and malpractice payments.",
+    "new": "The National Practitioner Data Bank receives significant regulatory sanctions imposed on certain health professionals and any monies paid on their behalf for professional liability claims.",
+    "edits": [
+      [
+        46,
+        49,
+        46,
+        49
+      ],
+      [
+        52,
+        52,
+        52,
+        58
+      ],
+      [
+        53,
+        54,
+        59,
+        67
+      ],
+      [
+        55,
+        55,
+        68,
+        69
+      ],
+      [
+        56,
+        67,
+        70,
+        70
+      ],
+      [
+        68,
+        74,
+        71,
+        71
+      ],
+      [
+        81,
+        81,
+        78,
+        118
+      ],
+      [
+        85,
+        85,
+        122,
+        126
+      ],
+      [
+        86,
+        93,
+        127,
+        129
+      ],
+      [
+        94,
+        95,
+        130,
+        130
+      ],
+      [
+        96,
+        96,
+        131,
+        132
+      ],
+      [
+        99,
+        99,
+        135,
+        179
+      ],
+      [
+        100,
+        100,
+        180,
+        185
+      ],
+      [
+        101,
+        104,
+        186,
+        186
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u136",
+    "old": "For an older adult, loss of the ability to ambulate, drive or toilet independently can be a serious injury even after retirement.",
+    "new": "Some juries have awarded substantial noneconomic damages to older patients for loss of the ability to ambulate, drive or toilet independently.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        7
+      ],
+      [
+        3,
+        3,
+        8,
+        16
+      ],
+      [
+        5,
+        5,
+        18,
+        31
+      ],
+      [
+        6,
+        6,
+        32,
+        59
+      ],
+      [
+        13,
+        13,
+        66,
+        67
+      ],
+      [
+        14,
+        17,
+        68,
+        68
+      ],
+      [
+        18,
+        19,
+        69,
+        78
+      ],
+      [
+        82,
+        128,
+        141,
+        141
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u140",
+    "old": "Punitive damages are unusual and concern reckless or malicious conduct (pp.",
+    "new": "Punitive damages are awarded only in very rare circumstances for reckless or malicious conduct and are ordinarily not covered by liability insurance (pp.",
+    "edits": [
+      [
+        21,
+        26,
+        21,
+        21
+      ],
+      [
+        27,
+        29,
+        22,
+        23
+      ],
+      [
+        30,
+        31,
+        24,
+        27
+      ],
+      [
+        33,
+        33,
+        29,
+        47
+      ],
+      [
+        34,
+        35,
+        48,
+        56
+      ],
+      [
+        38,
+        38,
+        59,
+        63
+      ],
+      [
+        39,
+        40,
+        64,
+        64
+      ],
+      [
+        71,
+        71,
+        95,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u147",
+    "old": "The book discusses U.S. state law and the historical pandemic waivers in this context (pp.",
+    "new": "The book discusses U.S. state law, temporary federal COVID-19 nursing home regulatory waivers and state COVID-19 liability immunity laws in this context (pp.",
+    "edits": [
+      [
+        33,
+        37,
+        33,
+        34
+      ],
+      [
+        39,
+        39,
+        36,
+        70
+      ],
+      [
+        40,
+        40,
+        71,
+        73
+      ],
+      [
+        42,
+        45,
+        75,
+        81
+      ],
+      [
+        48,
+        61,
+        84,
+        85
+      ],
+      [
+        68,
+        68,
+        92,
+        135
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u150",
+    "old": "Explain the problem, likely benefits and harms, alternatives, risks of refusal, costs and uncertainty (pp.",
+    "new": "Explain the problem, expected benefits, reasonably foreseeable risks, alternatives, risks and benefits of refusal, cost implications and level of uncertainty (pp.",
+    "edits": [
+      [
+        21,
+        24,
+        21,
+        21
+      ],
+      [
+        25,
+        27,
+        22,
+        29
+      ],
+      [
+        36,
+        36,
+        38,
+        39
+      ],
+      [
+        37,
+        37,
+        40,
+        42
+      ],
+      [
+        38,
+        38,
+        43,
+        45
+      ],
+      [
+        39,
+        40,
+        46,
+        50
+      ],
+      [
+        41,
+        42,
+        51,
+        58
+      ],
+      [
+        43,
+        43,
+        59,
+        63
+      ],
+      [
+        44,
+        45,
+        64,
+        67
+      ],
+      [
+        68,
+        68,
+        90,
+        103
+      ],
+      [
+        84,
+        84,
+        119,
+        131
+      ],
+      [
+        89,
+        89,
+        136,
+        145
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u176",
+    "old": "On p365, implied consent is expressed by a patient’s actions, such as voluntarily submitting to a specific routine intervention.",
+    "new": "On p365, implied consent is shown by a patient’s demonstrative actions, such as voluntarily submitting to a routine, noninvasive, non-risky intervention.",
+    "edits": [
+      [
+        28,
+        33,
+        28,
+        28
+      ],
+      [
+        34,
+        37,
+        29,
+        33
+      ],
+      [
+        52,
+        52,
+        48,
+        62
+      ],
+      [
+        98,
+        107,
+        108,
+        108
+      ],
+      [
+        114,
+        114,
+        115,
+        139
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u154",
+    "old": "If delay in an emergency would threaten life or function and consent cannot be obtained in time, document the reason for immediate treatment.",
+    "new": "For intrusive or significantly risky interventions, express consent (spoken or written) is appropriate, and a separate signed form in addition to a progress note should be considered (p365).",
+    "edits": [
+      [
+        0,
+        8,
+        0,
+        3
+      ],
+      [
+        11,
+        18,
+        6,
+        7
+      ],
+      [
+        19,
+        27,
+        8,
+        8
+      ],
+      [
+        28,
+        41,
+        9,
+        10
+      ],
+      [
+        42,
+        43,
+        11,
+        12
+      ],
+      [
+        48,
+        48,
+        17,
+        22
+      ],
+      [
+        49,
+        50,
+        23,
+        26
+      ],
+      [
+        51,
+        52,
+        27,
+        45
+      ],
+      [
+        56,
+        56,
+        49,
+        51
+      ],
+      [
+        57,
+        60,
+        52,
+        59
+      ],
+      [
+        69,
+        70,
+        68,
+        104
+      ],
+      [
+        72,
+        72,
+        106,
+        157
+      ],
+      [
+        75,
+        75,
+        160,
+        168
+      ],
+      [
+        79,
+        79,
+        172,
+        173
+      ],
+      [
+        80,
+        83,
+        174,
+        176
+      ],
+      [
+        84,
+        85,
+        177,
+        180
+      ],
+      [
+        88,
+        140,
+        183,
+        189
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u164",
+    "old": "When those values cannot be determined, likely benefits and burdens inform best interests.",
+    "new": "The book calls this substituted judgment the modern approach whenever realistically feasible, replacing the older best-interests view.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        62
+      ],
+      [
+        4,
+        4,
+        65,
+        103
+      ],
+      [
+        7,
+        9,
+        106,
+        106
+      ],
+      [
+        11,
+        13,
+        108,
+        109
+      ],
+      [
+        14,
+        28,
+        110,
+        110
+      ],
+      [
+        30,
+        32,
+        112,
+        112
+      ],
+      [
+        33,
+        74,
+        113,
+        113
+      ],
+      [
+        79,
+        80,
+        118,
+        119
+      ],
+      [
+        89,
+        89,
+        128,
+        133
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u171",
+    "old": "The book describes patient authorization, danger to another person, statutory reporting, judicial process and treatment/payment/operations under HIPAA.",
+    "new": "The book describes patient permission (waiver), danger to others, mandatory or permissive statutory reporting, court orders (not clerk-issued subpoenas) and treatment/payment/operations under HIPAA.",
+    "edits": [
+      [
+        27,
+        32,
+        27,
+        29
+      ],
+      [
+        33,
+        33,
+        30,
+        31
+      ],
+      [
+        34,
+        37,
+        32,
+        34
+      ],
+      [
+        40,
+        40,
+        37,
+        46
+      ],
+      [
+        52,
+        54,
+        58,
+        58
+      ],
+      [
+        59,
+        59,
+        63,
+        78
+      ],
+      [
+        63,
+        63,
+        82,
+        84
+      ],
+      [
+        64,
+        67,
+        85,
+        89
+      ],
+      [
+        89,
+        90,
+        111,
+        113
+      ],
+      [
+        91,
+        91,
+        114,
+        119
+      ],
+      [
+        92,
+        92,
+        120,
+        135
+      ],
+      [
+        93,
+        103,
+        136,
+        136
+      ],
+      [
+        105,
+        105,
+        138,
+        152
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u174",
+    "old": "A release permitting a family member to receive information does not by itself empower that person to consent to treatment (pp.",
+    "new": "Patient waivers also release information to payers, quality auditors and health care surrogates authorized to make decisions (pp.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        8,
+        46,
+        27,
+        27
+      ],
+      [
+        60,
+        60,
+        41,
+        62
+      ],
+      [
+        61,
+        61,
+        63,
+        65
+      ],
+      [
+        62,
+        62,
+        66,
+        93
+      ],
+      [
+        65,
+        87,
+        96,
+        98
+      ],
+      [
+        89,
+        93,
+        100,
+        104
+      ],
+      [
+        94,
+        98,
+        105,
+        106
+      ],
+      [
+        102,
+        102,
+        110,
+        117
+      ],
+      [
+        103,
+        103,
+        118,
+        121
+      ],
+      [
+        106,
+        122,
+        124,
+        124
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u5",
+    "old": "A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362).A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362).",
+    "new": "A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362–363).A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362–363).",
+    "edits": [
+      [
+        135,
+        135,
+        135,
+        139
+      ],
+      [
+        272,
+        272,
+        276,
+        280
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u6",
+    "old": "The standard is reasonable care under the circumstances; records, expert evidence and professional guidance can inform it (p362–364).The standard is reasonable care under the circumstances; records, expert evidence and professional guidance can inform it (p362–364).",
+    "new": "Standards of care are shifting in many states from peer custom toward objective reasonableness; expert testimony, literature, regulations, accreditation standards and clinical practice guidelines can inform it (p363–364).Standards of care are shifting in many states from peer custom toward objective reasonableness; expert testimony, literature, regulations, accreditation standards and clinical practice guidelines can inform it (p363–364).",
+    "edits": [
+      [
+        0,
+        5,
+        0,
+        1
+      ],
+      [
+        12,
+        12,
+        8,
+        30
+      ],
+      [
+        14,
+        14,
+        32,
+        39
+      ],
+      [
+        15,
+        15,
+        40,
+        79
+      ],
+      [
+        26,
+        33,
+        90,
+        90
+      ],
+      [
+        34,
+        53,
+        91,
+        91
+      ],
+      [
+        55,
+        55,
+        93,
+        94
+      ],
+      [
+        56,
+        65,
+        95,
+        95
+      ],
+      [
+        73,
+        73,
+        103,
+        104
+      ],
+      [
+        74,
+        75,
+        105,
+        107
+      ],
+      [
+        76,
+        76,
+        108,
+        144
+      ],
+      [
+        77,
+        78,
+        145,
+        151
+      ],
+      [
+        79,
+        81,
+        152,
+        162
+      ],
+      [
+        86,
+        86,
+        167,
+        176
+      ],
+      [
+        88,
+        90,
+        178,
+        183
+      ],
+      [
+        91,
+        98,
+        184,
+        184
+      ],
+      [
+        103,
+        104,
+        189,
+        192
+      ],
+      [
+        105,
+        106,
+        193,
+        193
+      ],
+      [
+        107,
+        107,
+        194,
+        195
+      ],
+      [
+        126,
+        127,
+        214,
+        215
+      ],
+      [
+        133,
+        138,
+        221,
+        222
+      ],
+      [
+        145,
+        145,
+        229,
+        251
+      ],
+      [
+        147,
+        147,
+        253,
+        260
+      ],
+      [
+        148,
+        148,
+        261,
+        300
+      ],
+      [
+        159,
+        166,
+        311,
+        311
+      ],
+      [
+        167,
+        186,
+        312,
+        312
+      ],
+      [
+        188,
+        188,
+        314,
+        315
+      ],
+      [
+        189,
+        198,
+        316,
+        316
+      ],
+      [
+        206,
+        206,
+        324,
+        325
+      ],
+      [
+        207,
+        208,
+        326,
+        328
+      ],
+      [
+        209,
+        209,
+        329,
+        365
+      ],
+      [
+        210,
+        211,
+        366,
+        372
+      ],
+      [
+        212,
+        214,
+        373,
+        383
+      ],
+      [
+        219,
+        219,
+        388,
+        397
+      ],
+      [
+        221,
+        223,
+        399,
+        404
+      ],
+      [
+        224,
+        231,
+        405,
+        405
+      ],
+      [
+        236,
+        237,
+        410,
+        413
+      ],
+      [
+        238,
+        239,
+        414,
+        414
+      ],
+      [
+        240,
+        240,
+        415,
+        416
+      ],
+      [
+        259,
+        260,
+        435,
+        436
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u43",
+    "old": "Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question.Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question.",
+    "new": "Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question not covered in this chapter.Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question not covered in this chapter.",
+    "edits": [
+      [
+        314,
+        314,
+        314,
+        342
+      ],
+      [
+        629,
+        629,
+        657,
+        685
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u14",
+    "old": "Written directives make wishes easier to establish; revisit plans as circumstances change (p366).Written directives make wishes easier to establish; revisit plans as circumstances change (p366).",
+    "new": "Oral directives are theoretically valid, but written versions make it more likely the directive will be respected (p366).Oral directives are theoretically valid, but written versions make it more likely the directive will be respected (p366).",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        7,
+        2,
+        4
+      ],
+      [
+        19,
+        19,
+        16,
+        62
+      ],
+      [
+        24,
+        24,
+        67,
+        96
+      ],
+      [
+        26,
+        28,
+        98,
+        102
+      ],
+      [
+        29,
+        51,
+        103,
+        103
+      ],
+      [
+        54,
+        56,
+        106,
+        106
+      ],
+      [
+        57,
+        58,
+        107,
+        110
+      ],
+      [
+        59,
+        80,
+        111,
+        111
+      ],
+      [
+        81,
+        89,
+        112,
+        113
+      ],
+      [
+        97,
+        98,
+        121,
+        122
+      ],
+      [
+        99,
+        104,
+        123,
+        125
+      ],
+      [
+        116,
+        116,
+        137,
+        183
+      ],
+      [
+        121,
+        121,
+        188,
+        217
+      ],
+      [
+        123,
+        125,
+        219,
+        223
+      ],
+      [
+        126,
+        148,
+        224,
+        224
+      ],
+      [
+        151,
+        153,
+        227,
+        227
+      ],
+      [
+        154,
+        155,
+        228,
+        231
+      ],
+      [
+        156,
+        177,
+        232,
+        232
+      ],
+      [
+        178,
+        186,
+        233,
+        234
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u15",
+    "old": "POLST documents medical orders for a seriously ill patient's current treatment preferences and travels with the patient across care settings; its legal operation depends on the applicable setting (p366–367).POLST documents medical orders for a seriously ill patient's current treatment preferences and travels with the patient across care settings; its legal operation depends on the applicable setting (p366–367).",
+    "new": "POLST documents medical orders for a seriously ill patient's current treatment preferences and travels with the patient across care settings; no law in the United States prohibits writing or following one, though state codification varies (p366–367).POLST documents medical orders for a seriously ill patient's current treatment preferences and travels with the patient across care settings; no law in the United States prohibits writing or following one, though state codification varies (p366–367).",
+    "edits": [
+      [
+        142,
+        142,
+        142,
+        176
+      ],
+      [
+        146,
+        148,
+        180,
+        186
+      ],
+      [
+        149,
+        151,
+        187,
+        187
+      ],
+      [
+        153,
+        154,
+        189,
+        203
+      ],
+      [
+        155,
+        156,
+        204,
+        226
+      ],
+      [
+        162,
+        163,
+        232,
+        236
+      ],
+      [
+        164,
+        168,
+        237,
+        237
+      ],
+      [
+        169,
+        195,
+        238,
+        238
+      ],
+      [
+        349,
+        349,
+        392,
+        426
+      ],
+      [
+        353,
+        355,
+        430,
+        436
+      ],
+      [
+        356,
+        358,
+        437,
+        437
+      ],
+      [
+        360,
+        361,
+        439,
+        453
+      ],
+      [
+        362,
+        363,
+        454,
+        476
+      ],
+      [
+        369,
+        370,
+        482,
+        486
+      ],
+      [
+        371,
+        375,
+        487,
+        487
+      ],
+      [
+        376,
+        402,
+        488,
+        488
+      ]
+    ]
+  },
+  {
+    "chapter": "26s",
+    "id": "u17",
+    "old": "Exceptions include patient permission and certain legally required reports or serious threats; disclosure duties depend on the circumstances and jurisdiction (p367).Exceptions include patient permission and certain legally required reports or serious threats; disclosure duties depend on the circumstances and jurisdiction (p367).",
+    "new": "Exceptions include patient permission, danger to others, mandatory or permissive reporting statutes, court orders and HIPAA rules; disclosure duties depend on the circumstances and jurisdiction (p367–368).Exceptions include patient permission, danger to others, mandatory or permissive reporting statutes, court orders and HIPAA rules; disclosure duties depend on the circumstances and jurisdiction (p367–368).",
+    "edits": [
+      [
+        37,
+        37,
+        37,
+        38
+      ],
+      [
+        38,
+        38,
+        39,
+        58
+      ],
+      [
+        41,
+        41,
+        61,
+        66
+      ],
+      [
+        42,
+        43,
+        67,
+        71
+      ],
+      [
+        45,
+        47,
+        73,
+        74
+      ],
+      [
+        48,
+        51,
+        75,
+        79
+      ],
+      [
+        52,
+        66,
+        80,
+        80
+      ],
+      [
+        73,
+        73,
+        87,
+        91
+      ],
+      [
+        74,
+        74,
+        92,
+        106
+      ],
+      [
+        77,
+        79,
+        109,
+        110
+      ],
+      [
+        81,
+        84,
+        112,
+        112
+      ],
+      [
+        86,
+        88,
+        114,
+        124
+      ],
+      [
+        89,
+        89,
+        125,
+        127
+      ],
+      [
+        90,
+        92,
+        128,
+        128
+      ],
+      [
+        163,
+        163,
+        199,
+        203
+      ],
+      [
+        202,
+        202,
+        242,
+        243
+      ],
+      [
+        203,
+        203,
+        244,
+        263
+      ],
+      [
+        206,
+        206,
+        266,
+        271
+      ],
+      [
+        207,
+        208,
+        272,
+        276
+      ],
+      [
+        210,
+        212,
+        278,
+        279
+      ],
+      [
+        213,
+        216,
+        280,
+        284
+      ],
+      [
+        217,
+        231,
+        285,
+        285
+      ],
+      [
+        238,
+        238,
+        292,
+        296
+      ],
+      [
+        239,
+        239,
+        297,
+        311
+      ],
+      [
+        242,
+        244,
+        314,
+        315
+      ],
+      [
+        246,
+        249,
+        317,
+        317
+      ],
+      [
+        251,
+        253,
+        319,
+        329
+      ],
+      [
+        254,
+        254,
+        330,
+        332
+      ],
+      [
+        255,
+        257,
+        333,
+        333
+      ],
+      [
+        328,
+        328,
+        404,
+        408
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u94",
+    "old": "Changes in deep tendon reflexes The most common ageassociated change is the depression or loss of the Achilles tendon reflex.",
+    "new": "Changes in deep tendon reflexes The most common age-associated change is the depression or loss of the Achilles tendon reflex.",
+    "edits": [
+      [
+        51,
+        51,
+        51,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u207",
+    "old": "Aphasia is characterized by impairment in oral and/ or written communication.",
+    "new": "Aphasia is characterized by impairment in oral and/or written communication.",
+    "edits": [
+      [
+        51,
+        52,
+        51,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u244",
+    "old": "Psychogenic memory loss may include variable patterns of amnesia particularly in longterm events (eg, not recall birth of children, not recall being married).",
+    "new": "Psychogenic memory loss may include variable patterns of amnesia particularly in long-term events (eg, not recall birth of children, not recall being married).",
+    "edits": [
+      [
+        85,
+        85,
+        85,
+        86
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u300",
+    "old": "Problemsolving can be assessed by giving a scenario “If in a strange town, how would a person locate a friend they wished to see?”",
+    "new": "Problem-solving can be assessed by giving a scenario “If in a strange town, how would a person locate a friend they wished to see?”",
+    "edits": [
+      [
+        7,
+        7,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u377",
+    "old": "Screening should be done in a welllit environment and to the patient’s advantage allowing them to use their corrective lenses.",
+    "new": "Screening should be done in a well-lit environment and to the patient’s advantage allowing them to use their corrective lenses.",
+    "edits": [
+      [
+        34,
+        34,
+        34,
+        35
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u553",
+    "old": "Tests of coordination include rapid alternating movements, fine finger movements, finger-to-nose movements, and heelknee-shin maneuvers.",
+    "new": "Tests of coordination include rapid alternating movements, fine finger movements, finger-to-nose movements, and heel-knee-shin maneuvers.",
+    "edits": [
+      [
+        116,
+        116,
+        116,
+        117
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u605",
+    "old": "A comprehensive mental status and neurologic examination should be performed in every patient to document changes in neurologic function (ie, memory/ cognition, behavior/personality, cranial nerves, motor function, and sensory perception) associated with pathologic conditions that affect the nervous system and distinguish them from the functional changes associated with normal aging.",
+    "new": "A comprehensive mental status and neurologic examination should be performed in every patient to document changes in neurologic function (ie, memory/cognition, behavior/personality, cranial nerves, motor function, and sensory perception) associated with pathologic conditions that affect the nervous system and distinguish them from the functional changes associated with normal aging.",
+    "edits": [
+      [
+        149,
+        150,
+        149,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "9",
+    "id": "u614",
+    "old": "Other accompanying features may include language/ speech impairment, executive dysfunction, and preserved posterior functions (eg, visuospatial ability, calculations).",
+    "new": "Other accompanying features may include language/speech impairment, executive dysfunction, and preserved posterior functions (eg, visuospatial ability, calculations).",
+    "edits": [
+      [
+        49,
+        50,
+        49,
+        49
+      ]
+    ]
+  },
+  {
+    "chapter": "9s",
+    "id": "u102",
+    "old": "A patient with established dementia may also develop a new confusional illness, so baseline function and time course matter (p137, p148–149).",
+    "new": "A patient with established dementia may also develop a new confusional illness, so baseline function and time course matter (p135–136, p148–149).",
+    "edits": [
+      [
+        128,
+        129,
+        128,
+        133
+      ]
+    ]
+  },
+  {
+    "chapter": "9s",
+    "id": "u178",
+    "old": "Slurred speech or poor oral intake can reflect a lower cranial nerve or motor problem even when comprehension and word selection are intact (p144–145).",
+    "new": "Slurred speech or poor oral intake can reflect a lower cranial nerve or motor problem even when comprehension and word selection are intact (p144–146).",
+    "edits": [
+      [
+        148,
+        149,
+        148,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "9s",
+    "id": "u188",
+    "old": "The examiner needs to check for that contraction before equating an immobile limb with a completely inactive muscle (p145–146).",
+    "new": "The examiner needs to check for that contraction before equating an immobile limb with a completely inactive muscle (p146).",
+    "edits": [
+      [
+        120,
+        124,
+        120,
+        120
+      ]
+    ]
+  },
+  {
+    "chapter": "9s",
+    "id": "u193",
+    "old": "Observation at rest and during a goal-directed task is more informative than the word “shaking” (p137, p145–146).",
+    "new": "Observation at rest and during a goal-directed task is more informative than the word “shaking” (p137, p146).",
+    "edits": [
+      [
+        106,
+        110,
+        106,
+        106
+      ]
+    ]
+  },
+  {
+    "chapter": "78",
+    "id": "u156",
+    "old": "In contrast, a patient with clear unilateral signs and symptoms of ischemia should undergo imaging of the cervical carotid circulation due to the change in risk-benefit equation that favors intervention based on symptomatic status and longterm survival.",
+    "new": "In contrast, a patient with clear unilateral signs and symptoms of ischemia should undergo imaging of the cervical carotid circulation due to the change in risk-benefit equation that favors intervention based on symptomatic status and long-term survival.",
+    "edits": [
+      [
+        239,
+        239,
+        239,
+        240
+      ]
+    ]
+  },
+  {
+    "chapter": "78",
+    "id": "u193",
+    "old": "A patient with a life expectancy of greater than 5 years should generally— except when there are neck anatomic concerns—be advised to undergo a CEA for asymptomatic disease with stenosis greater than 70% to 80%.",
+    "new": "A patient with a life expectancy of greater than 5 years should generally—except when there are neck anatomic concerns—be advised to undergo a CEA for asymptomatic disease with stenosis greater than 70% to 80%.",
+    "edits": [
+      [
+        74,
+        75,
+        74,
+        74
+      ]
+    ]
+  },
+  {
+    "chapter": "78",
+    "id": "u214",
+    "old": "In contrast, some inciting event— generally thought to be smoking since greater than 95% of patients have a smoking history—is believed to trigger an inflammatory state where there is an unchecked proinflammatory process that is present within the media and adventitia of the aortic wall that results in degradation of the wall’s structure by matrix metalloproteinases (MMPs).",
+    "new": "In contrast, some inciting event—generally thought to be smoking since greater than 95% of patients have a smoking history—is believed to trigger an inflammatory state where there is an unchecked proinflammatory process that is present within the media and adventitia of the aortic wall that results in degradation of the wall’s structure by matrix metalloproteinases (MMPs).",
+    "edits": [
+      [
+        33,
+        34,
+        33,
+        33
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u209",
+    "old": "The book recommends intervention in symptomatic patients with more than 70% stenosis (p1213).",
+    "new": "The book recommends intervention in symptomatic patients with more than 70% stenosis and advises careful risk-benefit analysis for 50% to 69% stenosis only in centers with excellent perioperative outcomes (pp1213–1214).",
+    "edits": [
+      [
+        85,
+        85,
+        85,
+        205
+      ],
+      [
+        86,
+        86,
+        206,
+        207
+      ],
+      [
+        91,
+        91,
+        212,
+        217
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u181",
+    "old": "It usually offers a shorter admission and lower early mortality, followed by long-term imaging for endoleak or sac enlargement.",
+    "new": "It offers less postoperative pain, a shorter hospital stay and lower 30-day mortality, with long-term imaging recommended for changing morphology of the residual aneurysm.",
+    "edits": [
+      [
+        2,
+        10,
+        2,
+        2
+      ],
+      [
+        17,
+        17,
+        9,
+        34
+      ],
+      [
+        28,
+        28,
+        45,
+        51
+      ],
+      [
+        29,
+        32,
+        52,
+        54
+      ],
+      [
+        33,
+        37,
+        55,
+        58
+      ],
+      [
+        48,
+        49,
+        69,
+        73
+      ],
+      [
+        50,
+        52,
+        74,
+        74
+      ],
+      [
+        65,
+        70,
+        87,
+        87
+      ],
+      [
+        71,
+        76,
+        88,
+        91
+      ],
+      [
+        95,
+        95,
+        110,
+        122
+      ],
+      [
+        99,
+        100,
+        126,
+        129
+      ],
+      [
+        101,
+        102,
+        130,
+        140
+      ],
+      [
+        104,
+        107,
+        142,
+        145
+      ],
+      [
+        109,
+        109,
+        147,
+        153
+      ],
+      [
+        110,
+        110,
+        154,
+        161
+      ],
+      [
+        111,
+        111,
+        162,
+        168
+      ],
+      [
+        112,
+        122,
+        169,
+        169
+      ],
+      [
+        123,
+        126,
+        170,
+        170
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u183",
+    "old": "1215–1216).",
+    "new": "1210, 1215–1216).",
+    "edits": [
+      [
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u3",
+    "old": "PAD affects up to 20% of people over 70 and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).PAD affects up to 20% of people over 70 and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).",
+    "new": "PAD affects up to 20% of people over 70 (epidemiology text cites over 75) and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).PAD affects up to 20% of people over 70 (epidemiology text cites over 75) and commonly reflects atherosclerotic narrowing from the infrarenal aorta to tibial vessels (p1209).",
+    "edits": [
+      [
+        39,
+        39,
+        39,
+        73
+      ],
+      [
+        180,
+        180,
+        214,
+        248
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u11",
+    "old": "The chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210).\nThe chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210).",
+    "new": "The chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210, p1214).\nThe chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210, p1214).",
+    "edits": [
+      [
+        185,
+        185,
+        185,
+        192
+      ],
+      [
+        373,
+        373,
+        380,
+        387
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u205",
+    "old": "For a good surgical candidate the chapter gives diameter >5.5 cm in men or >5 cm in women or rapid growth >0.50 cm in six months as indications for intervention (p1215). Endovascular repair can have short-term benefits, with later outcomes dependent on anatomy, follow-up and reintervention (pp1215–1216).\nFor a good surgical candidate the chapter gives diameter >5.5 cm in men or >5 cm in women or rapid growth >0.50 cm in six months as indications for intervention (p1215). Endovascular repair can have short-term benefits, with later outcomes dependent on anatomy, follow-up and reintervention (pp1215–1216).",
+    "new": "For a good surgical candidate the chapter gives diameter >5.5 cm in men or >5 cm in women or rapid growth >0.50 cm in six months as indications for intervention (p1215). Endovascular repair offers lower 30-day mortality and shorter hospital stay, with similar long-term morbidity, mortality and quality of life in anatomically suitable patients (pp1215–1216).\nFor a good surgical candidate the chapter gives diameter >5.5 cm in men or >5 cm in women or rapid growth >0.50 cm in six months as indications for intervention (p1215). Endovascular repair offers lower 30-day mortality and shorter hospital stay, with similar long-term morbidity, mortality and quality of life in anatomically suitable patients (pp1215–1216).",
+    "edits": [
+      [
+        190,
+        191,
+        190,
+        220
+      ],
+      [
+        193,
+        198,
+        222,
+        223
+      ],
+      [
+        204,
+        206,
+        229,
+        229
+      ],
+      [
+        208,
+        209,
+        231,
+        231
+      ],
+      [
+        210,
+        215,
+        232,
+        236
+      ],
+      [
+        217,
+        217,
+        238,
+        241
+      ],
+      [
+        218,
+        218,
+        242,
+        245
+      ],
+      [
+        225,
+        225,
+        252,
+        256
+      ],
+      [
+        227,
+        227,
+        258,
+        265
+      ],
+      [
+        230,
+        230,
+        268,
+        302
+      ],
+      [
+        232,
+        237,
+        304,
+        309
+      ],
+      [
+        238,
+        239,
+        310,
+        310
+      ],
+      [
+        240,
+        251,
+        311,
+        312
+      ],
+      [
+        259,
+        264,
+        320,
+        323
+      ],
+      [
+        266,
+        269,
+        325,
+        328
+      ],
+      [
+        270,
+        270,
+        329,
+        336
+      ],
+      [
+        271,
+        272,
+        337,
+        337
+      ],
+      [
+        273,
+        278,
+        338,
+        339
+      ],
+      [
+        279,
+        284,
+        340,
+        340
+      ],
+      [
+        287,
+        290,
+        343,
+        344
+      ],
+      [
+        496,
+        497,
+        550,
+        580
+      ],
+      [
+        499,
+        504,
+        582,
+        583
+      ],
+      [
+        510,
+        512,
+        589,
+        589
+      ],
+      [
+        514,
+        515,
+        591,
+        591
+      ],
+      [
+        516,
+        521,
+        592,
+        596
+      ],
+      [
+        523,
+        523,
+        598,
+        601
+      ],
+      [
+        524,
+        524,
+        602,
+        605
+      ],
+      [
+        531,
+        531,
+        612,
+        616
+      ],
+      [
+        533,
+        533,
+        618,
+        625
+      ],
+      [
+        536,
+        536,
+        628,
+        662
+      ],
+      [
+        538,
+        543,
+        664,
+        669
+      ],
+      [
+        544,
+        545,
+        670,
+        670
+      ],
+      [
+        546,
+        557,
+        671,
+        672
+      ],
+      [
+        565,
+        570,
+        680,
+        683
+      ],
+      [
+        572,
+        575,
+        685,
+        688
+      ],
+      [
+        576,
+        576,
+        689,
+        696
+      ],
+      [
+        577,
+        578,
+        697,
+        697
+      ],
+      [
+        579,
+        584,
+        698,
+        699
+      ],
+      [
+        585,
+        590,
+        700,
+        700
+      ],
+      [
+        593,
+        596,
+        703,
+        704
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u206",
+    "old": "Endovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (pp1215–1216).\nEndovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (pp1215–1216).",
+    "new": "Endovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (p1210, pp1215–1216).\nEndovascular repair still requires long-term imaging follow-up; medical management includes smoking cessation and control of comorbid vascular risks (p1210, pp1215–1216).",
+    "edits": [
+      [
+        150,
+        150,
+        150,
+        157
+      ],
+      [
+        315,
+        315,
+        322,
+        329
+      ]
+    ]
+  },
+  {
+    "chapter": "78s",
+    "id": "u16",
+    "old": "AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no rupture-prevention benefit demonstrated for doxycycline (p1215).AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no rupture-prevention benefit demonstrated for doxycycline (p1215).",
+    "new": "AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no growth-slowing benefit demonstrated for doxycycline or rupture-reduction benefit for β-blockade (p1215).AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no growth-slowing benefit demonstrated for doxycycline or rupture-reduction benefit for β-blockade (p1215).",
+    "edits": [
+      [
+        99,
+        99,
+        99,
+        100
+      ],
+      [
+        100,
+        102,
+        101,
+        103
+      ],
+      [
+        103,
+        106,
+        104,
+        105
+      ],
+      [
+        107,
+        112,
+        106,
+        111
+      ],
+      [
+        113,
+        117,
+        112,
+        113
+      ],
+      [
+        153,
+        153,
+        149,
+        193
+      ],
+      [
+        262,
+        262,
+        302,
+        303
+      ],
+      [
+        263,
+        265,
+        304,
+        306
+      ],
+      [
+        266,
+        269,
+        307,
+        308
+      ],
+      [
+        270,
+        275,
+        309,
+        314
+      ],
+      [
+        276,
+        280,
+        315,
+        316
+      ],
+      [
+        318,
+        318,
+        354,
+        398
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u44",
+    "old": "In addition to the well-ascribed hypertension risk for cardiovascular disease (CVD) and stroke, it is also a significant risk factor for chronic kidney disease, atrial fibrillation, congestive heart failure (CHF) with both reduced and preserved left ventricular ejection fraction, and cognitive impairment— each with a relative risk between 2.0 and 4.0.",
+    "new": "In addition to the well-ascribed hypertension risk for cardiovascular disease (CVD) and stroke, it is also a significant risk factor for chronic kidney disease, atrial fibrillation, congestive heart failure (CHF) with both reduced and preserved left ventricular ejection fraction, and cognitive impairment—each with a relative risk between 2.0 and 4.0.",
+    "edits": [
+      [
+        306,
+        307,
+        306,
+        306
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u135",
+    "old": "An assessment of overall cardiovascular risk—smoking history, alcohol intake, dietary salt and fat intake, and level of physical activity— should also be completed.",
+    "new": "An assessment of overall cardiovascular risk—smoking history, alcohol intake, dietary salt and fat intake, and level of physical activity—should also be completed.",
+    "edits": [
+      [
+        138,
+        139,
+        138,
+        138
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u142",
+    "old": "In the group of older subjects randomized to the intensive arm there was a 34% reduction in the primary composite CVD outcome and a 33% reduction in all-cause mortality at 3.14 years of followup when the trial ended early due to its highly positive outcome (numbers needed to treat 27 and 41, respectively).",
+    "new": "In the group of older subjects randomized to the intensive arm there was a 34% reduction in the primary composite CVD outcome and a 33% reduction in all-cause mortality at 3.14 years of follow-up when the trial ended early due to its highly positive outcome (numbers needed to treat 27 and 41, respectively).",
+    "edits": [
+      [
+        192,
+        192,
+        192,
+        193
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u176",
+    "old": "Lifestyle Modifications Based on the physiologic profile of the typical older hypertensive patient described in the preceding section— overweight, sedentary, and salt-sensitive—lifestyle modifications directed toward these characteristics would be predicted to be especially efficacious.",
+    "new": "Lifestyle Modifications Based on the physiologic profile of the typical older hypertensive patient described in the preceding section—overweight, sedentary, and salt-sensitive—lifestyle modifications directed toward these characteristics would be predicted to be especially efficacious.",
+    "edits": [
+      [
+        134,
+        135,
+        134,
+        134
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u194",
+    "old": "Patients who present with stage 2 hypertension will almost certainly require at least two drugs to control their blood pressure— consequently, two antihypertensives should be initiated at the outset.",
+    "new": "Patients who present with stage 2 hypertension will almost certainly require at least two drugs to control their blood pressure—consequently, two antihypertensives should be initiated at the outset.",
+    "edits": [
+      [
+        128,
+        129,
+        128,
+        128
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u233",
+    "old": "Several methods may be recommended to promote the patient’s efforts such as providing patient education materials appropriate for the patient’s  health literacy level, clear instructions for diet and exercise lifestyle recommendations, and prescribing oncedaily medications to facilitate adherence.",
+    "new": "Several methods may be recommended to promote the patient’s efforts such as providing patient education materials appropriate for the patient’s  health literacy level, clear instructions for diet and exercise lifestyle recommendations, and prescribing once-daily medications to facilitate adherence.",
+    "edits": [
+      [
+        256,
+        256,
+        256,
+        257
+      ]
+    ]
+  },
+  {
+    "chapter": "79",
+    "id": "u265",
+    "old": "Balancing the competing risks between the SBP-related risk of stroke, heart failure, other cardiovascular events and cognitive impairment and the treatment-related risks, including adverse medication events, falls, and fall-related injuries, in a patientcentered approach remains a challenge that merits further research, particularly in the very frail older adult population.",
+    "new": "Balancing the competing risks between the SBP-related risk of stroke, heart failure, other cardiovascular events and cognitive impairment and the treatment-related risks, including adverse medication events, falls, and fall-related injuries, in a patient-centered approach remains a challenge that merits further research, particularly in the very frail older adult population.",
+    "edits": [
+      [
+        254,
+        254,
+        254,
+        255
+      ]
+    ]
+  },
+  {
+    "chapter": "79s",
+    "id": "u12",
+    "old": "Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (p1224–1225).Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (p1224–1225).",
+    "new": "Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).",
+    "edits": [
+      [
+        142,
+        142,
+        142,
+        143
+      ],
+      [
+        297,
+        297,
+        298,
+        299
+      ]
+    ]
+  },
+  {
+    "chapter": "39",
+    "id": "u7",
+    "old": "Describe the clinical features—including epidemiology, symptoms, signs, results of diagnostic tests and treatment— of hypothermia, hyperthermia, and water and sodium excess or depletion.\nDescribe the clinical features—including epidemiology, symptoms, signs, results of diagnostic tests and treatment— of hypothermia, hyperthermia, and water and sodium excess or depletion.",
+    "new": "Describe the clinical features—including epidemiology, symptoms, signs, results of diagnostic tests and treatment—of hypothermia, hyperthermia, and water and sodium excess or depletion.\nDescribe the clinical features—including epidemiology, symptoms, signs, results of diagnostic tests and treatment—of hypothermia, hyperthermia, and water and sodium excess or depletion.",
+    "edits": [
+      [
+        114,
+        115,
+        114,
+        114
+      ],
+      [
+        301,
+        302,
+        300,
+        300
+      ]
+    ]
+  },
+  {
+    "chapter": "39",
+    "id": "u391",
+    "old": "Water deficit (L) = [(measured [Na] in mEq/L − 140 mEq/L) / 140 mEq] × (0.45 × body weight [kg])",
+    "new": "Water deficit (L) = [(Measured [Na] mEq/L − 140 mEq/L) / 140 mEq] × (0.45 × body weight [kg])",
+    "edits": [
+      [
+        22,
+        23,
+        22,
+        23
+      ],
+      [
+        35,
+        38,
+        35,
+        35
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u4",
+    "old": "Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576).Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576).",
+    "new": "Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576, p578).Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576, p578).",
+    "edits": [
+      [
+        175,
+        175,
+        175,
+        181
+      ],
+      [
+        352,
+        352,
+        358,
+        364
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u12",
+    "old": "Treatment depends on physiology: hypertonic saline with or without a loop diuretic for SIADH with concentrated urine; 0.9% saline for hypovolemia; water restriction plus loop diuretic for hypervolemia (p587).Treatment depends on physiology: hypertonic saline with or without a loop diuretic for SIADH with concentrated urine; 0.9% saline for hypovolemia; water restriction plus loop diuretic for hypervolemia (p587).",
+    "new": "Treatment depends on physiology: hypertonic saline with or without a loop diuretic for SIADH with concentrated urine; 0.9% saline for hypovolemia; water restriction plus high-dose loop diuretic for hypervolemia (p587).Treatment depends on physiology: hypertonic saline with or without a loop diuretic for SIADH with concentrated urine; 0.9% saline for hypovolemia; water restriction plus high-dose loop diuretic for hypervolemia (p587).",
+    "edits": [
+      [
+        169,
+        169,
+        169,
+        179
+      ],
+      [
+        378,
+        378,
+        388,
+        398
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u290",
+    "old": "Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia.Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia.",
+    "new": "Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).",
+    "edits": [
+      [
+        99,
+        99,
+        99,
+        106
+      ],
+      [
+        199,
+        199,
+        206,
+        213
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u61",
+    "old": "Physiological complexity refers to coordinated variation across multiple time scales; more erratic behavior is not automatically a sign of a healthier, more complex system (p576–578).",
+    "new": "Physiological complexity refers to coordinated variation across multiple time scales; more erratic behavior is not automatically a sign of a healthier, more complex system (p576–578, p580).",
+    "edits": [
+      [
+        181,
+        181,
+        181,
+        187
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u84",
+    "old": "Integrated assessment asks what each system can still compensate for and which observed change is likely to alter the patient's function (p579–580).",
+    "new": "Integrated assessment asks what each system can still compensate for and which observed change is likely to alter the patient's function (p579).",
+    "edits": [
+      [
+        142,
+        146,
+        142,
+        142
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u134",
+    "old": "In Table 39-5, the book's classic heatstroke presentation includes a core temperature above 40°C with central nervous system dysfunction and often hot, dry skin.",
+    "new": "In Table 39-5, the book's classic heatstroke presentation includes a core temperature above 40°C with central nervous system dysfunction and hot, dry skin.",
+    "edits": [
+      [
+        141,
+        147,
+        141,
+        141
+      ]
+    ]
+  },
+  {
+    "chapter": "39s",
+    "id": "u145",
+    "old": "A postural drop should therefore prompt a search for volume depletion, drug effects or disease rather than an attribution to age alone (p581, p585–586).",
+    "new": "A postural drop should therefore prompt a search for volume depletion, drug effects or disease rather than an attribution to age alone (p581, p585).",
+    "edits": [
+      [
+        146,
+        150,
+        146,
+        146
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u16",
+    "old": "In those with esophageal cancer, African-American adults 65 years and older were noted to have a lower rate of surgical consultation and half the rate of curative surgery as their older adult Caucasian counterparts— very likely contributing to worse outcomes in minorities with esophageal cancer.\nIn those with esophageal cancer, African-American adults 65 years and older were noted to have a lower rate of surgical consultation and half the rate of curative surgery as their older adult Caucasian counterparts— very likely contributing to worse outcomes in minorities with esophageal cancer.",
+    "new": "In those with esophageal cancer, African-American adults 65 years and older were noted to have a lower rate of surgical consultation and half the rate of curative surgery as their older adult Caucasian counterparts—very likely contributing to worse outcomes in minorities with esophageal cancer.\nIn those with esophageal cancer, African-American adults 65 years and older were noted to have a lower rate of surgical consultation and half the rate of curative surgery as their older adult Caucasian counterparts—very likely contributing to worse outcomes in minorities with esophageal cancer.",
+    "edits": [
+      [
+        215,
+        216,
+        215,
+        215
+      ],
+      [
+        512,
+        513,
+        511,
+        511
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u78",
+    "old": "Some of these recommendations are in place in cooperative clinical trial groups, pooled analyses of key studies and secondary analyses of large realworld data sets.",
+    "new": "Some of these recommendations are in place in cooperative clinical trial groups, pooled analyses of key studies and secondary analyses of large real-world data sets.",
+    "edits": [
+      [
+        148,
+        148,
+        148,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u98",
+    "old": "In one study of 29,733 adults 67 years and older with localized CRC in the Surveillance, Epidemiology, and End Results (SEER)/ Medicare database, congestive heart failure, chronic obstructive pulmonary disease, and diabetes accounted for 9.4%, 5.3%, and 3.9% of deaths, respectively.",
+    "new": "In one study of 29,733 adults 67 years and older with localized CRC in the Surveillance, Epidemiology, and End Results (SEER)/Medicare database, congestive heart failure, chronic obstructive pulmonary disease, and diabetes accounted for 9.4%, 5.3%, and 3.9% of deaths, respectively.",
+    "edits": [
+      [
+        126,
+        127,
+        126,
+        126
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u108",
+    "old": "Additionally, it has been reported that cholesterollowering statins can significantly reduce the risk of CRC.",
+    "new": "Additionally, it has been reported that cholesterol-lowering statins can significantly reduce the risk of CRC.",
+    "edits": [
+      [
+        51,
+        51,
+        51,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u209",
+    "old": "This prospective pooled analysis of six randomized clinical trials (CALGB/ SWOG 80702, IDEA France, SCOT, ACHIEVE, TOSCA, and HORG) included 12,835 adults from 12 countries diagnosed with stage III colon cancer enrolled from June 2007 through December 2015.",
+    "new": "This prospective pooled analysis of six randomized clinical trials (CALGB/SWOG 80702, IDEA France, SCOT, ACHIEVE, TOSCA, and HORG) included 12,835 adults from 12 countries diagnosed with stage III colon cancer enrolled from June 2007 through December 2015.",
+    "edits": [
+      [
+        74,
+        75,
+        74,
+        74
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u217",
+    "old": "For example, oxaliplatininduced peripheral neuropathy may increase the risk of falls and limit functional status in some older adults with colon cancer.",
+    "new": "For example, oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in some older adults with colon cancer.",
+    "edits": [
+      [
+        24,
+        24,
+        24,
+        25
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u320",
+    "old": "Therefore, bevacizumab was felt to potentially provide a benefit in carefully selected older adults with a history of atherosclerosisrelated disease.",
+    "new": "Therefore, bevacizumab was felt to potentially provide a benefit in carefully selected older adults with a history of atherosclerosis-related disease.",
+    "edits": [
+      [
+        133,
+        133,
+        133,
+        134
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u333",
+    "old": "In a randomized trial for adults with chemotherapyrefractory metastatic CRC, panitumumab resulted in partial response rate of 8% and a 46% reduction in risk of tumor progression compared to best supportive care (BSC).",
+    "new": "In a randomized trial for adults with chemotherapy-refractory metastatic CRC, panitumumab resulted in partial response rate of 8% and a 46% reduction in risk of tumor progression compared to best supportive care (BSC).",
+    "edits": [
+      [
+        50,
+        50,
+        50,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u348",
+    "old": "Pembrolizumab Checkpoint inhibitor therapy has been app roved as first-line treatment for MSI-H or dMMR advanced CRC based on findings from KEYNOTE 177.",
+    "new": "Pembrolizumab Checkpoint inhibitor therapy has been approved as first-line treatment for MSI-H or dMMR advanced CRC based on findings from KEYNOTE 177.",
+    "edits": [
+      [
+        55,
+        56,
+        55,
+        55
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u380",
+    "old": "Studies are underway to investigate the role and efficacy of neoadjuvant FOLFIRINOX or gemcitabine/ abraxane to try to improve the R0 resection rates and thereby help more patients achieve cure.",
+    "new": "Studies are underway to investigate the role and efficacy of neoadjuvant FOLFIRINOX or gemcitabine/abraxane to try to improve the R0 resection rates and thereby help more patients achieve cure.",
+    "edits": [
+      [
+        99,
+        100,
+        99,
+        99
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u393",
+    "old": "Median OS was 8.5 months in the nabpaclitaxel-gemcitabine group as compared with 6.7 months in the gemcitabine.",
+    "new": "Median OS was 8.5 months in the nab-paclitaxel-gemcitabine group as compared with 6.7 months in the gemcitabine.",
+    "edits": [
+      [
+        35,
+        35,
+        35,
+        36
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u468",
+    "old": "Results were released from the RAINBOW trial in 2014, an international phase III, randomized, double-blind study of ramucirumab plus paclitaxel versus placebo plus paclitaxel in the treatment of metastatic gastroesophageal junction and gastric adenocarcinoma following disease progression on first-line platinum- and fluoropyrimidinecontaining combination therapy.",
+    "new": "Results were released from the RAINBOW trial in 2014, an international phase III, randomized, double-blind study of ramucirumab plus paclitaxel versus placebo plus paclitaxel in the treatment of metastatic gastroesophageal junction and gastric adenocarcinoma following disease progression on first-line platinum- and fluoropyrimidine-containing combination therapy.",
+    "edits": [
+      [
+        333,
+        333,
+        333,
+        334
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u518",
+    "old": "Although one study has suggested a higher incidence in older adults, another study suggested this incidence is not agedependent.",
+    "new": "Although one study has suggested a higher incidence in older adults, another study suggested this incidence is not age-dependent.",
+    "edits": [
+      [
+        118,
+        118,
+        118,
+        119
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u555",
+    "old": "Recognizing the predictive value of platelet-tolymphocyte ratio (PLR) and neutrophil-to-lymphocyte ratio (NLR) as markers of systemic inflammation, frailty, disability, and poor outcomes in other cancer, Jain et al. conducted a retrospective analysis of PLR and NLR for 125 adults (n = 67 age ≥ 65) receiving neoadjuvant chemoradiotherapy at a single academic medical center from 2002 through 2014.",
+    "new": "Recognizing the predictive value of platelet-to-lymphocyte ratio (PLR) and neutrophil-to-lymphocyte ratio (NLR) as markers of systemic inflammation, frailty, disability, and poor outcomes in other cancer, Jain et al. conducted a retrospective analysis of PLR and NLR for 125 adults (n = 67 age ≥ 65) receiving neoadjuvant chemoradiotherapy at a single academic medical center from 2002 through 2014.",
+    "edits": [
+      [
+        47,
+        47,
+        47,
+        48
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u600",
+    "old": "A small study evaluating this nonsurgical strategy in adults 75 years or older demonstrated similar complication rates to those seen in younger adults, suggesting that sphincterconserving treatment is feasible in older adults with anal carcinoma.",
+    "new": "A small study evaluating this nonsurgical strategy in adults 75 years or older demonstrated similar complication rates to those seen in younger adults, suggesting that sphincter-conserving treatment is feasible in older adults with anal carcinoma.",
+    "edits": [
+      [
+        177,
+        177,
+        177,
+        178
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u671",
+    "old": "Colorectal Screening Survey. http://cancer-screening.eprognosis.org/screening/.",
+    "new": "Colorectal Screening Survey. http://cancerscreening.eprognosis.org/screening/.",
+    "edits": [
+      [
+        42,
+        43,
+        42,
+        42
+      ]
+    ]
+  },
+  {
+    "chapter": "92",
+    "id": "u754",
+    "old": "comes of treating of hepatocellular carcinoma among medicare recipients in the United States: a populationbased study.",
+    "new": "comes of treating of hepatocellular carcinoma among medicare recipients in the United States: a population-based study.",
+    "edits": [
+      [
+        106,
+        106,
+        106,
+        107
+      ]
+    ]
+  },
+  {
+    "chapter": "92s",
+    "id": "u284",
+    "old": "Liver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection.\nLiver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection.",
+    "new": "Liver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection (p1448).\nLiver-confined HCC: resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection (p1448).",
+    "edits": [
+      [
+        136,
+        136,
+        136,
+        144
+      ],
+      [
+        274,
+        274,
+        282,
+        290
+      ]
+    ]
+  },
+  {
+    "chapter": "92s",
+    "id": "u123",
+    "old": "Cetuximab and panitumumab act against EGFR; the book explains why a tumor KRAS mutation can make an anti-EGFR antibody ineffective.",
+    "new": "Cetuximab and panitumumab act against EGFR; the book notes that patients whose tumors carry a KRAS codon 12 or 13 mutation should not receive anti-EGFR antibody therapy.",
+    "edits": [
+      [
+        53,
+        53,
+        53,
+        56
+      ],
+      [
+        54,
+        55,
+        57,
+        64
+      ],
+      [
+        56,
+        57,
+        65,
+        65
+      ],
+      [
+        58,
+        58,
+        66,
+        67
+      ],
+      [
+        59,
+        59,
+        68,
+        69
+      ],
+      [
+        60,
+        60,
+        70,
+        71
+      ],
+      [
+        64,
+        67,
+        75,
+        78
+      ],
+      [
+        73,
+        73,
+        84,
+        93
+      ],
+      [
+        78,
+        78,
+        98,
+        113
+      ],
+      [
+        88,
+        88,
+        123,
+        136
+      ],
+      [
+        89,
+        95,
+        137,
+        137
+      ],
+      [
+        96,
+        99,
+        138,
+        141
+      ],
+      [
+        119,
+        121,
+        161,
+        163
+      ],
+      [
+        122,
+        130,
+        164,
+        168
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u196",
+    "old": "Discomfort and anxiety during Pap smears also occurs as does the identification and treatment of clinically unimportant cervical lesions given the slow growing nature of cervical cancers and the possibility of regression of lowgrade cervical lesions.",
+    "new": "Discomfort and anxiety during Pap smears also occurs as does the identification and treatment of clinically unimportant cervical lesions given the slow growing nature of cervical cancers and the possibility of regression of low-grade cervical lesions.",
+    "edits": [
+      [
+        227,
+        227,
+        227,
+        228
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u201",
+    "old": "Time-to-benefit for lung cancer screening Two large trials of low-dose lung CT scans show reductions in lung cancerspecific mortality after 6 years.",
+    "new": "Time-to-benefit for lung cancer screening Two large trials of low-dose lung CT scans show reductions in lung cancer-specific mortality after 6 years.",
+    "edits": [
+      [
+        115,
+        115,
+        115,
+        116
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u205",
+    "old": "The Dutch-Belgian Lung Cancer Screening (NELSON) Trial of low-dose lung CT scans among current and former heavy smokers found a 24% reduction in lung cancer– specific mortality at 10-year follow-up, and 3.3 lung cancer deaths avoided per 1000 participants.",
+    "new": "The Dutch-Belgian Lung Cancer Screening (NELSON) Trial of low-dose lung CT scans among current and former heavy smokers found a 24% reduction in lung cancer–specific mortality at 10-year follow-up, and 3.3 lung cancer deaths avoided per 1000 participants.",
+    "edits": [
+      [
+        157,
+        158,
+        157,
+        157
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u206",
+    "old": "Potential harms False positives are common with lowdose CT scans of the lung; in one trial 39% of people who received a CT scan had at least 1 positive test result and 96% of positive results were false positives.",
+    "new": "Potential harms False positives are common with low-dose CT scans of the lung; in one trial 39% of people who received a CT scan had at least 1 positive test result and 96% of positive results were false positives.",
+    "edits": [
+      [
+        51,
+        51,
+        51,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u213",
+    "old": "The authors recommend lowdose CT scans when older adults are at high risk of lung cancer, are current or former heavy smokers, and have a low risk of a competing cause of death.",
+    "new": "The authors recommend low-dose CT scans when older adults are at high risk of lung cancer, are current or former heavy smokers, and have a low risk of a competing cause of death.",
+    "edits": [
+      [
+        25,
+        25,
+        25,
+        26
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u219",
+    "old": "and consideration of life expectancy (typically greater than 10–15 years), and recommend against screening in men older than 70 years old (see Table 11-1).",
+    "new": "and consideration of life expectancy (typically greater than 10–15 years), and recommend against screening in men older than 70 years old (see Table 11-1) [sic — the book’s own Table 11-1, p162, gives ACS as men age 50 and older with life expectancy >10 y; the >10–15 y life expectancy is the AUA entry].",
+    "edits": [
+      [
+        154,
+        154,
+        154,
+        303
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u230",
+    "old": "Studies of more intensive blood pressure control suggests that it take 1 to 3 years for clinical benefits to be seen.",
+    "new": "Studies of more intensive blood pressure control suggests that it take 1 to 3 years for clinical benefits to be seen [sic — the book’s own Table 11-2, p164, gives 1–5 y for hypertension treatment].",
+    "edits": [
+      [
+        116,
+        116,
+        116,
+        196
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u256",
+    "old": "ACIP recommends a onetime booster dose of pertussis vaccination after age 65.",
+    "new": "ACIP recommends a one-time booster dose of pertussis vaccination after age 65.",
+    "edits": [
+      [
+        21,
+        21,
+        21,
+        22
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u302",
+    "old": "Helpful, patientcentered information about how to become more active can be found at the CDC’s Physical Activity for Everyone (http://www.cdc.gov/physicalactivity/).",
+    "new": "Helpful, patient-centered information about how to become more active can be found at the CDC’s Physical Activity for Everyone (http://www.cdc.gov/physicalactivity/).",
+    "edits": [
+      [
+        16,
+        16,
+        16,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u305",
+    "old": "Strategies suggested to enhance self-efficacy, such as assessing readiness for exercise using a behavior change philosophy, using motivational interviewing techniques, weekly action planning and feedback, collaborative problemsolving, and addressing barriers to exercise may all enhance self-efficacy for exercise.",
+    "new": "Strategies suggested to enhance self-efficacy, such as assessing readiness for exercise using a behavior change philosophy, using motivational interviewing techniques, weekly action planning and feedback, collaborative problem-solving, and addressing barriers to exercise may all enhance self-efficacy for exercise.",
+    "edits": [
+      [
+        226,
+        226,
+        226,
+        227
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u354",
+    "old": "Firstline pharmacotherapies that have been shown to increase smoking cessation include nicotine replacement (gum, inhaler, nasal spray, or patch), varenicline, and bupropion.",
+    "new": "First-line pharmacotherapies that have been shown to increase smoking cessation include nicotine replacement (gum, inhaler, nasal spray, or patch), varenicline, and bupropion.",
+    "edits": [
+      [
+        5,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "11",
+    "id": "u404",
+    "old": "Consequently, preventive medical interventions should carefully consider (1) the time-to-benefit of each intervention as life expectancy may be limited, (2) shortterm harms, and (3) how to prioritize competing medical needs.",
+    "new": "Consequently, preventive medical interventions should carefully consider (1) the time-to-benefit of each intervention as life expectancy may be limited, (2) short-term harms, and (3) how to prioritize competing medical needs.",
+    "edits": [
+      [
+        162,
+        162,
+        162,
+        163
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u234",
+    "old": "Fecal occult blood testing takes 10 years to prevent 1 colorectal cancer death after screening 1000 persons (p161).\nFecal occult blood testing takes 10 years to prevent 1 colorectal cancer death after screening 1000 persons (p161).",
+    "new": "A survival meta-analysis suggested fecal occult blood testing takes 10 years to prevent 1 colorectal cancer death after screening 1000 persons (p161).\nA survival meta-analysis suggested fecal occult blood testing takes 10 years to prevent 1 colorectal cancer death after screening 1000 persons (p161).",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        36
+      ],
+      [
+        116,
+        117,
+        151,
+        187
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u235",
+    "old": "Biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years (p161).\nBiennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years (p161).",
+    "new": "Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years (p161).\nModeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years (p161).",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        26
+      ],
+      [
+        127,
+        128,
+        152,
+        178
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u237",
+    "old": "Time to benefit: more intensive blood pressure control 1 to 3 years; more intensive glycemic control 8 to 15 years; statins nearly immediate (<3 months) after recent myocardial infarction, several years for primary prevention (p164).\nTime to benefit: more intensive blood pressure control 1 to 3 years; more intensive glycemic control 8 to 15 years; statins nearly immediate (<3 months) after recent myocardial infarction, several years for primary prevention (p164).",
+    "new": "Time to benefit: more intensive blood pressure control 1 to 3 years in prose (1–5 years in Table 11-2); more intensive glycemic control 8 to 15 years; statins nearly immediate (<3 months) after recent myocardial infarction and several years for primary prevention in prose (3 months–2.5 years in Table 11-2) (p164).\nTime to benefit: more intensive blood pressure control 1 to 3 years in prose (1–5 years in Table 11-2); more intensive glycemic control 8 to 15 years; statins nearly immediate (<3 months) after recent myocardial infarction and several years for primary prevention in prose (3 months–2.5 years in Table 11-2) (p164).",
+    "edits": [
+      [
+        67,
+        67,
+        67,
+        102
+      ],
+      [
+        187,
+        188,
+        222,
+        226
+      ],
+      [
+        225,
+        225,
+        263,
+        307
+      ],
+      [
+        301,
+        301,
+        383,
+        418
+      ],
+      [
+        421,
+        422,
+        538,
+        542
+      ],
+      [
+        460,
+        460,
+        580,
+        624
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u60",
+    "old": "The model found biennial mammography cost-effective with life expectancy of at least 9.5 years (p161).",
+    "new": "Modeling studies suggest biennial mammography is cost-effective with life expectancy of at least 9.5 years (p161).",
+    "edits": [
+      [
+        0,
+        5,
+        0,
+        1
+      ],
+      [
+        9,
+        9,
+        5,
+        8
+      ],
+      [
+        10,
+        12,
+        9,
+        11
+      ],
+      [
+        13,
+        14,
+        12,
+        12
+      ],
+      [
+        15,
+        15,
+        13,
+        24
+      ],
+      [
+        36,
+        36,
+        45,
+        48
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u71",
+    "old": "Bowel preparation can cause nausea or dizziness, and colonoscopy can cause bleeding, perforation and cardiopulmonary complications.",
+    "new": "Bowel preparation can cause nausea or dizziness, and colonoscopy can cause bleeding, perforation and cardiorespiratory complications.",
+    "edits": [
+      [
+        107,
+        107,
+        107,
+        110
+      ],
+      [
+        108,
+        111,
+        111,
+        115
+      ],
+      [
+        112,
+        114,
+        116,
+        116
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u184",
+    "old": "Life expectancy matters especially in colorectal screening (pp161, 163–165, Table 11-2).",
+    "new": "Life expectancy matters especially in colorectal screening (pp161, 163, 164–165, Table 11-2).",
+    "edits": [
+      [
+        70,
+        70,
+        70,
+        75
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u198",
+    "old": "Chest radiography did not produce the same mortality benefit (pp163–164).",
+    "new": "In one large trial, chest radiography showed no lung cancer mortality benefit (pp163–164).",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        21
+      ],
+      [
+        18,
+        20,
+        38,
+        43
+      ],
+      [
+        24,
+        25,
+        47,
+        47
+      ],
+      [
+        26,
+        30,
+        48,
+        49
+      ],
+      [
+        31,
+        31,
+        50,
+        56
+      ],
+      [
+        33,
+        42,
+        58,
+        59
+      ]
+    ]
+  },
+  {
+    "chapter": "11s",
+    "id": "u99",
+    "old": "The high-dose preparation discussed in the book elicited a stronger response than standard dose.",
+    "new": "Some evidence discussed in the book suggests the high-dose preparation may elicit a stronger immunogenic response than standard dose.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        46
+      ],
+      [
+        26,
+        47,
+        71,
+        74
+      ],
+      [
+        54,
+        56,
+        81,
+        81
+      ],
+      [
+        67,
+        67,
+        92,
+        104
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u85",
+    "old": "Both false-negative and false-positive tests are now extremely rare with the combined antibody/ antigen test.",
+    "new": "Both false-negative and false-positive tests are now extremely rare with the combined antibody/antigen test.",
+    "edits": [
+      [
+        95,
+        96,
+        95,
+        95
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u128",
+    "old": "In addition to routine clinicbased care, people aging with HIV are substantially more likely to be hospitalized than their HIV-uninfected peers.",
+    "new": "In addition to routine clinic-based care, people aging with HIV are substantially more likely to be hospitalized than their HIV-uninfected peers.",
+    "edits": [
+      [
+        29,
+        29,
+        29,
+        30
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u141",
+    "old": "Although HIV disease severity (low CD4+ count, high HIV-1 RNA) is strongly linked to HIVassociated neurocognitive disorder, the impairments have changed minimally despite early and consistent ART; comorbidities, medication toxicity, psychiatric disease, and substance use also play an important role.",
+    "new": "Although HIV disease severity (low CD4+ count, high HIV-1 RNA) is strongly linked to HIV-associated neurocognitive disorder, the impairments have changed minimally despite early and consistent ART; comorbidities, medication toxicity, psychiatric disease, and substance use also play an important role.",
+    "edits": [
+      [
+        88,
+        88,
+        88,
+        89
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u158",
+    "old": "Utilizing pharmacists and drug– drug interactions programs (eg, HIV-druginteractions.org) can be extremely helpful.",
+    "new": "Utilizing pharmacists and drug–drug interactions programs (eg, HIV-druginteractions.org) can be extremely helpful.",
+    "edits": [
+      [
+        31,
+        32,
+        31,
+        31
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u340",
+    "old": "(Data from the US Food and Drug Administration. https://www.fda.gov/ downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)",
+    "new": "(Data from the US Food and Drug Administration. https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)",
+    "edits": [
+      [
+        68,
+        69,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "chapter": "107",
+    "id": "u349",
+    "old": "RZV VE against HZ was consistently above 90% for all frailty categories (nonfrail: 96% [95% CI: 91.6–98.2], prefrail: 90% [84.4– 94.4], frail: 90% [75.4–97.0]).",
+    "new": "RZV VE against HZ was consistently above 90% for all frailty categories (nonfrail: 96% [95% CI: 91.6–98.2], prefrail: 90% [84.4–94.4], frail: 90% [75.4–97.0]).",
+    "edits": [
+      [
+        128,
+        129,
+        128,
+        128
+      ]
+    ]
+  },
+  {
+    "chapter": "107s",
+    "id": "u270",
+    "old": "Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is 7–10 days. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727–1728).Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is 7–10 days. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727–1728).",
+    "new": "Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is 7–10 days. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is 7–10 days. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).",
+    "edits": [
+      [
+        292,
+        297,
+        292,
+        292
+      ],
+      [
+        591,
+        596,
+        586,
+        586
+      ]
+    ]
+  },
+  {
+    "chapter": "107s",
+    "id": "u287",
+    "old": "Acyclovir, valacyclovir and famciclovir each require renal dosing according to creatinine clearance.",
+    "new": "Table 107-1 specifically footnotes adjusting acyclovir dosing for renal function.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        15
+      ],
+      [
+        2,
+        3,
+        16,
+        19
+      ],
+      [
+        4,
+        12,
+        20,
+        20
+      ],
+      [
+        14,
+        14,
+        22,
+        45
+      ],
+      [
+        24,
+        25,
+        55,
+        59
+      ],
+      [
+        26,
+        27,
+        60,
+        61
+      ],
+      [
+        29,
+        35,
+        63,
+        63
+      ],
+      [
+        36,
+        38,
+        64,
+        64
+      ],
+      [
+        39,
+        52,
+        65,
+        65
+      ],
+      [
+        59,
+        63,
+        72,
+        74
+      ],
+      [
+        64,
+        67,
+        75,
+        75
+      ],
+      [
+        68,
+        83,
+        76,
+        76
+      ],
+      [
+        85,
+        85,
+        78,
+        79
+      ],
+      [
+        86,
+        99,
+        80,
+        80
+      ]
+    ]
   }
 ]
