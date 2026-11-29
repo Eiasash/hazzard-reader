@@ -72,6 +72,10 @@ jobs:
         with:
           path: _site
 
+      - name: Wait for the artifact to register
+        # deploy-pages can look the artifact up before GitHub lists it ("No artifacts named github-pages")
+        run: sleep 20
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
