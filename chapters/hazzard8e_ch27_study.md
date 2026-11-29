@@ -16,7 +16,7 @@ Screening tools help identify risk but differ in predictive validity and feasibi
 
 **Chronologic age alone should not decide surgical eligibility.** Physiologic reserve differs across patients and across organ systems. Avoid presenting surgery simply as a “fix” without explaining its effect on everyday life (<a href="?chapter=27#p372">p372</a>).
 
-Frailty reflects limited reserve and vulnerability. The physical phenotype includes weight loss, weakness, exhaustion, low activity, and slow gait. Preoperative frailty predicts complications, longer admission, and a greater likelihood of discharge to institutional care (<a href="?chapter=27#p372">p372</a>–<a href="?chapter=27#p373">373</a>).
+Frailty reflects limited reserve and vulnerability. The physical phenotype includes unintentional weight loss, weakness, exhaustion, low activity, and slow gait. Preoperative frailty predicts complications, longer admission, and a greater likelihood of discharge to institutional care (<a href="?chapter=27#p372">p372</a>–<a href="?chapter=27#p373">373</a>).
 
 <a id="p373"></a>**[<a href="?chapter=27#p373">p. 373</a>]**
 
@@ -42,7 +42,7 @@ Ask about prior stroke before focusing on the ejection fraction. A stroke five y
 
 Age **>65 years** independently predicts perioperative stroke, and **a history of stroke predicts MACE** (<a href="?chapter=27#p375">p375</a>).
 
-**Pulmonary complications:** aging reduces elastic recoil/diffusing capacity and weakens cough/gag protection; smoking and chronic lung disease add risk. Atelectasis and aspiration are common. An estimated **14%** develop a major pulmonary complication, particularly after abdominal or cardiothoracic procedures. The list includes atelectasis, pneumonia, respiratory failure, chronic-lung-disease exacerbation, bronchospasm, pleural effusion, pneumothorax, and airway obstruction (<a href="?chapter=27#p375">p375</a>).
+**Pulmonary complications:** aging may reduce elastic recoil/diffusing capacity and cough/gag protection (from neurologic injury or respiratory-muscle weakness); smoking and chronic lung disease add risk. Atelectasis and aspiration are common. An estimated **14%** develop a major pulmonary complication, particularly after abdominal or cardiothoracic procedures. The list includes atelectasis, pneumonia, respiratory failure, chronic-lung-disease exacerbation, bronchospasm, pleural effusion, pneumothorax, and airway obstruction (<a href="?chapter=27#p375">p375</a>).
 
 Conduction-system disease increases susceptibility to bradycardia and high-grade atrioventricular block, especially with rate-lowering drugs. The clues to ventricular tachycardia in the chapter are a prior infarct or a low LVEF. About one-quarter to three-tenths of perioperative deaths are attributed to cardiac causes. This is a proportion of deaths, not the probability that a given patient will die. Risk is greatest immediately after the operation, and roughly half of adverse events occur within three weeks. Delirium can prolong the admission and impede functional recovery (<a href="?chapter=27#p375">pp375</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>).
 
@@ -52,11 +52,11 @@ Conduction-system disease increases susceptibility to bradycardia and high-grade
 
 <a href="?chapter=27#book-table-27-3">Table 27-3</a> — physiologic aging and perioperative effects
 
-The original Revised Cardiac Risk Index assigns one point for **preoperative serum creatinine >2.0 mg/dL** (Lee et al., 1999). An 83-year-old with creatinine 2.2 mg/dL meets this criterion. Its other components are ischemic heart disease, heart failure, cerebrovascular disease, insulin treatment and high-risk surgery. Prediabetes and an isolated right bundle-branch block are not index components. Check kidney function separately for drug and fluid management: reduced muscle mass can conceal impaired filtration behind a serum creatinine that appears normal (Hazzard 8e, <a href="?chapter=27#p376">p376</a>). [Lee et al., derivation and validation of the RCRI](https://pubmed.ncbi.nlm.nih.gov/10477528/)
+The original Revised Cardiac Risk Index assigns one point for **preoperative serum creatinine** >2.0 mg/dL (Lee et al., 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>). An 83-year-old with creatinine 2.2 mg/dL meets this criterion. Its other components are ischemic heart disease, heart failure, cerebrovascular disease, insulin treatment and high-risk surgery. Prediabetes and an isolated right bundle-branch block are not index components. Check kidney function separately for drug and fluid management: reduced muscle mass can conceal impaired filtration behind a serum creatinine that appears normal (Hazzard 8e, <a href="?chapter=27#p376">p376</a>). [Lee et al., derivation and validation of the RCRI](https://pubmed.ncbi.nlm.nih.gov/10477528/)
 
 | System | Changes with aging | Perioperative implications |
 | --- | --- | --- |
-| General | Lower skeletal muscle mass and thermoregulation | Altered drug distribution, potential toxicity, greater frailty, reduced functional recovery |
+| General | Lower skeletal muscle mass and thermoregulation | Altered volume of distribution, potential toxicity, greater frailty, reduced functional recovery |
 | Skin | Less re-epithelialization and fewer dermal blood vessels | Slower wound healing |
 | Cardiac | Increased vascular/ventricular stiffness; conduction and valve degeneration; reduced maximal heart rate; deconditioning; more CAD | Greater pressure and ventricular/vascular load, hypertension, ventricular hypertrophy, sensitivity to volume shifts, reduced heart-rate response, conduction block, ischemia |
 | Pulmonary | Reduced elastic recoil, **increased chest-wall stiffness and V/Q mismatch**, reduced airway protection | Respiratory failure, especially with sedating drugs; aspiration and infection |
@@ -65,7 +65,7 @@ The original Revised Cardiac Risk Index assigns one point for **preoperative ser
 | Hepatic | Reduced blood flow and microsomal oxidation | **Longer half-life** of drugs cleared by the liver |
 | Endocrine | Insulin resistance and impaired secretion | **Hyperglycemia** |
 
-**Table notes.** the renal row literally prints “↓ Half-life of drugs cleared by the kidney” [sic]; do not use that arrow as a renal dosing rule. The renal prose on [p376](#p376) describes reduced clearance and greater drug-toxicity risk. The cardiac row prints “arteriovenous blocks” [sic], while the same page's prose correctly says **atrioventricular blocks** (<a href="?chapter=27#p375">p375</a>–<a href="?chapter=27#p376">376</a>).
+**Table notes:** The renal row literally prints “↓ Half-life of drugs cleared by the kidney” [sic]; do not use that arrow as a renal dosing rule. The renal prose on <a href="?chapter=27#p376">p376</a> describes reduced clearance and greater drug-toxicity risk. The cardiac row prints “arteriovenous blocks” [sic], while the same page's prose correctly says **atrioventricular blocks** (<a href="?chapter=27#p375">p375</a>–<a href="?chapter=27#p376">376</a>).
 
 Severe hip arthritis may preclude an adequate treadmill or bicycle workload. In the joint-replacement vignette the relevant imaging choice is pharmacologic stress, such as dobutamine stress echocardiography. First estimate patient and procedural risk and ask what a high-risk result would change. Testing can be considered in selected patients with elevated risk and poor or unknown capacity. An unmeasurable exercise capacity alone does not make stress imaging or angiography mandatory. [2024 AHA/ACC perioperative cardiovascular guideline, §§4.3–4.3.1 and 4.6](https://doi.org/10.1161/CIR.0000000000001285)
 
@@ -87,7 +87,7 @@ Dehydration, fluid shifts, hypotension, and hypovolemia predispose to **acute tu
 
 **Emergency surgery:** risk is particularly high in older patients because disease may present late or atypically and complications are more frequent. Excessive delay for “optimization” can convert a needed elective procedure into a higher-risk emergency; balance the delay against its consequences (<a href="?chapter=27#p376">p376</a>).
 
-Stress hyperglycemia increases infectious risk and merits monitoring. Reduced mobility/sensation contributes to pressure injury: use repeated skin assessment and pressure unloading. Explain recovery time, realistic functional outcomes, possible rehabilitation/subacute care, and home support needs with the patient and family (<a href="?chapter=27#p376">p376</a>).
+Stress hyperglycemia may increase infectious risk and merits monitoring. Reduced mobility/sensation contributes to pressure injury: use repeated skin assessment and pressure unloading. Explain recovery time, realistic functional outcomes, possible rehabilitation/subacute care, and home support needs with the patient and family (<a href="?chapter=27#p376">p376</a>).
 
 **Timing:** preoperative factors predict **7-day mortality** better than anesthesia duration or operator experience. After adjusting for baseline risk, spinal versus general anesthesia does not predict outcome in the account presented here. Social support also affects recovery (<a href="?chapter=27#p376">p376</a>).
 
@@ -97,11 +97,11 @@ Stress hyperglycemia increases infectious risk and merits monitoring. Reduced mo
 
 ## Preoperative planning
 
-Start with the indication, the drug and the bleeding risk of the operation. The chapter states that rivaroxaban, dabigatran and apixaban **do not require perioperative bridging** because of their relatively short half-lives. The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk. Confirm hemostasis before resumption (<a href="?chapter=27#p380">p380</a>).
+Start with the indication, the drug and the bleeding risk of the operation. The chapter states that rivaroxaban, dabigatran and apixaban **do not require perioperative bridging** because of their relatively short half-lives. The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk (<a href="?chapter=27#p380">p380</a>). Confirm hemostasis before resumption.
 
 A recent DVT or pulmonary embolus changes the timing of elective surgery. Hazzard advises waiting at least **3 months** if possible. When surgery cannot wait, the chapter describes pre- and postoperative LMWH bridging in a warfarin-treated patient with recent VTE while **INR <2.0** (<a href="?chapter=27#p380">p380</a>).
 
-> **Current practice: Warfarin bridging.** most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk. [AHA/ACC 2024, §7.6](https://doi.org/10.1161/CIR.0000000000001285).
+> **Current practice — Warfarin bridging:** Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk. [AHA/ACC 2024, §7.6](https://doi.org/10.1161/CIR.0000000000001285).
 
 **Anticoagulation: the regimen and qualifications printed in this edition** (<a href="?chapter=27#p380">p380</a>).
 
@@ -113,7 +113,7 @@ Clopidogrel inhibits platelets. Enoxaparin is an anticoagulant and cannot replac
 
 <a id="p377"></a>**[<a href="?chapter=27#p377">p. 377</a>]**
 
-Cancer treatment can worsen preoperative health and add anxiety, increasing delirium/poor-outcome risk. Gather the surgeon's intended outcome, technique-specific risks, and the patient's health goals. Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (<a href="?chapter=27#p377">p377</a>).
+Cancer treatment can worsen preoperative health and add anxiety, increasing delirium/poor-outcome risk. Gather the surgeon's intended outcome, technique-specific risks, and the patient's health goals. Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (<a href="?chapter=27#p376">pp376</a>–<a href="?chapter=27#p377">377</a>).
 
 Encourage a companion at visits and coordinate surgeons, medical clinicians, geriatrics, family, and community resources. Communication matters particularly when patients cannot convey history or concerns reliably. Integrated care should begin when surgery is scheduled (<a href="?chapter=27#p377">p377</a>).
 

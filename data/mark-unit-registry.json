@@ -17667,6 +17667,12 @@
       ],
       "copy|The opening section includes the additional chapter-level and externally sourced topics.": [
         "u277"
+      ],
+      "copy|A calcium-channel blocker can produce edema, prompting a loop diuretic.": [
+        "u63"
+      ],
+      "copy|A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304–306).": [
+        "u10"
       ]
     },
     "sequenceOffsets": [
@@ -29401,6 +29407,12 @@
       ],
       "copy|December 2021 Q58 Total versus hemiarthroplasty p794": [
         "u263"
+      ],
+      "copy|A screw passes through the neck into the native head and joins a short nail in the proximal femur.": [
+        "u222"
+      ],
+      "copy|796–798, 801–802).": [
+        "u172"
       ]
     },
     "sequenceOffsets": [
@@ -41828,6 +41840,36 @@
       ],
       "copy|June 2026 Q66 Postoperative aspiration risk p376": [
         "u370"
+      ],
+      "copy|The physical phenotype includes unintentional weight loss, weakness, exhaustion, low activity, and slow gait.": [
+        "u272"
+      ],
+      "copy|Pulmonary complications: aging may reduce elastic recoil/diffusing capacity and cough/gag protection (from neurologic injury or respiratory-muscle weakness); smoking and chronic lung disease add risk.": [
+        "u293"
+      ],
+      "copy|The original Revised Cardiac Risk Index assigns one point for preoperative serum creatinine >2.0 mg/dL (Lee et al., 1999; related teaching).": [
+        "u250"
+      ],
+      "copy|row:undefined|TD|Altered volume of distribution, potential toxicity, greater frailty, reduced functional recovery": [
+        "u22"
+      ],
+      "copy|Table notes: The renal row literally prints “↓ Half-life of drugs cleared by the kidney” [sic]; do not use that arrow as a renal dosing rule.": [
+        "u298"
+      ],
+      "copy|Stress hyperglycemia may increase infectious risk and merits monitoring.": [
+        "u313"
+      ],
+      "copy|The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk (p380).": [
+        "u213"
+      ],
+      "copy|Confirm hemostasis before resumption.": [
+        "u214"
+      ],
+      "copy|Current practice — Warfarin bridging: Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk.": [
+        "u320"
+      ],
+      "copy|Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (pp376–377).": [
+        "u327"
       ]
     },
     "maxId": 395,
@@ -43778,6 +43820,18 @@
       ],
       "copy|About this chapter": [
         "u394"
+      ],
+      "copy|All older adults need to be screened for nutritional risk before surgery because approximately one-third of older adults living in the community are at risk of being malnourished or are malnourished.": [
+        "u81"
+      ],
+      "copy|Baseline renal insufficiency results in greater risk for volume and acid-base disturbances in the perioperative period.": [
+        "u147"
+      ],
+      "copy|Older adults may have very different goals for their surgery, so it is very important to have a shared decision-making process during the perioperative assessment and planning for older adults.": [
+        "u188"
+      ],
+      "copy|Delirium is also a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant long-term reduction in cognitive function (see Chapter 58 on delirium).": [
+        "u232"
       ]
     },
     "maxId": 394,
@@ -45681,6 +45735,15 @@
       ],
       "copy|Individual advance care planning concepts can often be discussed in 5 minutes or less (p114).": [
         "u300"
+      ],
+      "copy|Noninvasive imaging for 70%–99% symptomatic carotid stenosis (41 studies, 2,541 patients): Doppler ultrasound sensitivity 89% and specificity 84%; noncontrast MRA sensitivity 88% and specificity 84% (p112, Table 7-2).": [
+        "u298"
+      ],
+      "copy|Contrast-enhanced MRA sensitivity 95% and specificity 93%; CTA sensitivity 77% and specificity 95%; MRA may lead to inappropriate surgery in up to 1 in 7 patients (p112, Table 7-2).": [
+        "u299"
+      ],
+      "copy|Multiple conditions, atypical presentations and uncertain prognosis complicate disease-specific recommendations (p110–111).": [
+        "u4"
       ]
     },
     "maxId": 300,
@@ -50860,6 +50923,12 @@
       ],
       "copy|About this chapter": [
         "u343"
+      ],
+      "copy|Deep breathing exercises with or without an incentive spirometer, early mobility, and use of physical and/or pharmacologic approaches to reduce the risk of deep venous thrombosis should all be instituted.": [
+        "u156"
+      ],
+      "copy|Patients with less complex medical or rehabilitation needs, who are not able to participate in 3 hours/day of rehabilitation but who otherwise have a functional decline that would benefit from rehabilitation and are unable to be discharged to home, can receive rehabilitation in the subacute SNF setting.": [
+        "u244"
       ]
     },
     "maxId": 343,
@@ -80137,6 +80206,9 @@
       ],
       "copy|כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה.": [
         "u392"
+      ],
+      "copy|If confident, integrate the answers, chief complaint and observations (performing the physical assessment if suspicion remains uncertain); if not confident, perform the physical assessment before forming suspicion (Figure 15-4, p214).": [
+        "u353"
       ]
     },
     "maxId": 394,
@@ -96029,6 +96101,9 @@
       ],
       "copy|June 2026 Q42": [
         "u21"
+      ],
+      "copy|Because IPF is primarily fibrotic, treatment centers on antifibrotics rather than chronic steroids or other immunosuppressants (p1231).": [
+        "u86"
       ]
     },
     "maxId": 135,
@@ -104814,6 +104889,18 @@
       ],
       "copy|· ALTAR randomized trial, 2022.": [
         "u332"
+      ],
+      "copy|Rarely, UTI may be hematogenous rather than ascending, secondary to bacteremia from a nonurinary source; this is particularly a consideration when Staphylococcus aureus is isolated in a patient without an indwelling catheter. An indwelling catheter is consistently a strong risk factor for symptomatic UTI; the most common risk factor is a history of UTI (p1701–1702)": [
+        "u79"
+      ],
+      "copy|Most older men with simple cystitis: 7 days if response is prompt, within 72 hours; assess for extension beyond the bladder. (p1710–1711)": [
+        "u15"
+      ],
+      "copy|Instrumentation or a catheter changes both the probability of colonization and the interpretation of symptoms (p1702–1703, p1713).": [
+        "u148"
+      ],
+      "copy|Ciprofloxacin absorption may be decreased by concomitant antacids and vitamins (p1709–1711).": [
+        "u222"
       ]
     },
     "preservedBreaks": {

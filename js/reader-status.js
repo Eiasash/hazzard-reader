@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v352', RELEASED = '29.11.2026';
+  const VERSION = 'v353', RELEASED = '29.11.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -50,8 +50,10 @@
         const status=document.getElementById('settingsOfflineStatus');
         if(status){status.hidden=!download.disabled;status.textContent=complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy';}
       }
+      const storage = window.HazzardStorage?.status;
+      const protection = storage?.error ? 'check backup' : storage?.persisted === true ? 'protected' : storage?.persisted === false ? 'not protected' : '';
       const summary = document.getElementById('appearanceSummary');
-      summary.textContent = downloading ? progressText : VERSION + ' · ' + (complete ? 'Offline ready' : 'Offline incomplete');
+      summary.textContent = (downloading ? progressText : VERSION + ' · ' + (complete ? 'Offline ready' : 'Offline incomplete')) + (protection ? ' · ' + protection : '');
       summary.title = summary.textContent + ' — tap for details';
       // Home already observes this element; keep one status source for both views.
       if (legacy.textContent !== text) legacy.textContent = text;

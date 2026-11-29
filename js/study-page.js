@@ -252,7 +252,7 @@ window.HazzardStudyPage = (() => {
     if(test){
       const details=document.createElement('details'),summary=document.createElement('summary');
       details.className='study-test';test.before(details);summary.append(test);details.append(summary);
-      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav'))details.append(details.nextSibling);
+      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]'))details.append(details.nextSibling);
     }
   }
 
