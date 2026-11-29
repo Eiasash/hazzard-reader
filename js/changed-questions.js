@@ -50,10 +50,10 @@ window.HazzardChanged = (() => {
       const label = 'Updated questions: ' + questions.length + ' to redo';
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
       const details = document.createElement('details'), summary = document.createElement('summary');
-      summary.textContent = 'Show list';summary.setAttribute('aria-label','Show updated questions');
+      summary.textContent = 'Show list';summary.setAttribute('aria-label','Show list of updated questions');
       details.className = 'changed-questions'; details.open = host.querySelector('details')?.open || false;
       details.append(summary);
-      function labelList(){summary.textContent=details.open?'Hide list':'Show list';summary.setAttribute('aria-label',details.open?'Hide updated questions':'Show updated questions');}
+      function labelList(){summary.textContent=details.open?'Hide list':'Show list';summary.setAttribute('aria-label',details.open?'Hide list of updated questions':'Show list of updated questions');}
       labelList();details.addEventListener('toggle',labelList);
       const note = document.createElement('p');
       note.textContent = 'You answered these before they were updated. Answer again to clear them.';

@@ -124,8 +124,9 @@ window.HazzardEvidence = (() => {
       else if(node.tagName==='IMG')node.before(marker);
       else node.prepend(marker);
     }
-    let active;
+    let active,step=0;
     for(const node of copy.querySelectorAll('a.pg,a[id^="p"],p,li,td,th,img,h2,h3,h4,h5,h6')){
+      if(++step%100===0)await new Promise(r=>setTimeout(r,0));
       if(/^p\d+$/.test(node.id)||node.matches('a.pg')){
         active=wanted.get(Number(node.dataset.page||node.id.slice(1)));
         // The full reader joins paragraphs split by a printed page break.
@@ -459,9 +460,10 @@ window.HazzardEvidence = (() => {
         }
       }
     }
-    let section,serial=0;
+    let section,serial=0,markerStep=0;
     const markers=study?'h2,[data-exam-page],[data-exam-ids],[data-practice-ids]':'a.pg,a[id^="p"],[data-exam-ids],[data-practice-ids]';
     for(const marker of copy.querySelectorAll(markers)){
+      if(++markerStep%120===0)await new Promise(r=>setTimeout(r,0));
       if(marker.tagName==='H2'){
         if(section)section.end=marker;
         section={ids:new Set(),end:null};

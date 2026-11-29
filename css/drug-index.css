@@ -34,6 +34,7 @@
 @media(min-width:760px){
   html[style*="--fs: 1.25"] #drugLetters:empty:not([hidden]),html[style*="--fs:1.25"] #drugLetters:empty:not([hidden]) {min-block-size:88px}
 }
+#drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
 #drugLetters[hidden] {display:none}
 #drugLetters button {display:inline-block;vertical-align:top;padding:0;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;border:0;background:transparent;color:var(--accent);font-weight:650}
 .drug-index .drug-letter-heading {font:650 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-top:2.5em}

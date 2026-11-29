@@ -61,14 +61,17 @@ window.HazzardStats=(()=>{
         return false;
       }
       const events=rawEvents.filter(e=>!e[5]&&(e[0]+1)*60000>changed);
-      const firstIdx=events.findIndex(e=>e[4]==='answer');
+      const firstIdx=events.findIndex(e=>e[4]==='answer'&&e[2]===1);
       if(firstIdx>=0){
         const nextIdx=events.findIndex((e,i)=>i>firstIdx&&e[4]==='answer');
         const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
         return events[firstIdx][1]==='c'&&!unsureOnFirst;
       }
       if(!q.accepted.includes(a.selected))return false;
-      if(r?.at>=changed&&(r.unsure||r.active||r.step>0))return false;
+      if(r?.at>=changed&&(r.unsure||r.active||r.step>0)){
+        if(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length>0&&events.every(e=>e[2]===0&&e[0]*60000>=a.at))return true;
+        return false;
+      }
       return true;
     };
     const measure=list=>{const done=list.filter(answered),n=done.length,c=ready?done.filter(clean).length:0;return {total:list.length,answered:n,clean:c,rate:n?c/n:null};};
