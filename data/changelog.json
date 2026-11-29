@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v353",
+      "date": "2026-11-29",
+      "changes": [
+        "Chapters 7, 15, 22, 27, 53, 80, 82, and 106 (Read, Study, and 190 practice questions) reviewed against the book and 2023 Beers Criteria, with Memory aids added on all eight Study pages and dock/settings layout fixes."
+      ]
+    },
+    {
       "version": "v352",
       "date": "2026-11-29",
       "changes": [

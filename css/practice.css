@@ -164,7 +164,8 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .mcq-source-text {flex:1 1 12em;min-inline-size:0;text-align:start;overflow-wrap:break-word}
 .mcq-source-sitting {flex:none;white-space:nowrap;color:var(--muted);font:600 var(--type-label)/1.4 var(--ui)}
 body:not(.mark-bar-open) #readerViewport #mcqViewport:has(.mcq-docked-actions) {padding-block-end:0}
-#readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:calc(var(--dock-height,0px) + 2px);scroll-padding-block-end:6px}
+#readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:0;scroll-padding-block-end:calc(var(--dock-height,60px) + 12px * var(--fs,1))}
+#mcqViewport .mcq-page:has(>.mcq-docked-actions) {padding-block-end:calc(var(--dock-height,60px) + 12px * var(--fs,1))}
 #mcqViewport .mcq-page>.mcq-docked-actions {position:fixed;left:var(--actions-left,0px);width:var(--actions-width,100%);bottom:var(--actions-bottom,0px);box-sizing:border-box;margin:0;padding:.25em 0 max(.25em,env(safe-area-inset-bottom));z-index:4}
 #mcqViewport .mcq-docked-actions>button {min-width:44px;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:normal}
 #mcqViewport .mcq-page:has(>.mcq-docked-actions) .mcq-citations {padding-block-end:0}
@@ -239,5 +240,5 @@ body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-prac
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-page {padding-block-start:8px}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-page>.mcq-docked-actions {padding-block:1px max(1px,env(safe-area-inset-bottom))}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-docked-actions>button {min-height:44px;padding-block:2px}
-  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:var(--dock-height,0px)}
+  body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:0}
 }

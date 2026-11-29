@@ -10,7 +10,7 @@ Read the fracture pattern before choosing repair. Timing, medical stability and 
 
 Painful, shortened, externally rotated leg is typical; nondisplaced fractures may still permit walking. Persistent suspicion with negative radiographs → MRI, more sensitive than CT. (<a href="?chapter=53#p794">p. 794</a>)
 
-**Follow the screw.** A screw that passes through the neck into the native head and joins a short nail in the proximal femur. This construct points to an intertrochanteric fracture. The trochanteric region has enough collateral circulation to heal once stable. A stable pattern can receive a sliding hip screw. A subtrochanteric break lies **within 5 cm below the lesser trochanter**, and displaced subtrochanteric fragments require a nail spanning the break (<a href="?chapter=53#p794">p794</a> and the [2017 hip-fracture review](https://doi.org/10.1056/NEJMcp1611090), Figures 2–3 and <a href="https://doi.org/10.1056/NEJMcp1611090">pp. 2059</a>–<a href="https://doi.org/10.1056/NEJMcp1611090">2060</a>).
+**Follow the screw.** A screw passes through the neck into the native head and joins a short nail in the proximal femur. This construct points to an intertrochanteric fracture. The trochanteric region has enough collateral circulation to heal once stable. A stable pattern can receive a sliding hip screw. A subtrochanteric break lies **within 5 cm below the lesser trochanter**, and displaced subtrochanteric fragments require a nail spanning the break (<a href="?chapter=53#p794">p794</a> and the [2017 hip-fracture review](https://doi.org/10.1056/NEJMcp1611090), Figures 2–3 and <a href="https://doi.org/10.1056/NEJMcp1611090">pp. 2059</a>–<a href="https://doi.org/10.1056/NEJMcp1611090">2060</a>).
 
 Displaced femoral-neck fractures threaten the head's blood supply and are usually treated with arthroplasty; intertrochanteric fractures have better blood supply and generally heal with internal fixation. (<a href="?chapter=53#p794">p. 794</a>)
 
@@ -50,7 +50,7 @@ Lower-limb function may improve over a year; depression can improve within about
 
 > **Current practice: Thromboprophylaxis duration.** NICE advises one month of prophylaxis after fragility hip/proximal femur fracture when thrombotic risk outweighs bleeding risk. [NICE NG89, recommendation 1.11.2](https://www.nice.org.uk/guidance/ng89/chapter/Recommendations#fragility-fractures-of-the-pelvis-hip-and-proximal-femur).
 
-**Protect the next hip.** Pain and poor appetite can reduce intake just as bed rest accelerates muscle loss. Women lost about 3–6% of muscle mass in the first two months in the studies reviewed. The opposite hip can also lose bone density rapidly. Evaluate nutrition, vitamin D, osteoporosis treatment and the circumstances of the fall. Once formal therapy ends, resistance exercises can extend functional gains. Recheck gait, balance, visual impairment, orthostatic pressure, home hazards and medicines that increase falls (<a href="?chapter=53#p796">pp. 796</a>, <a href="?chapter=53#p798">798</a>, <a href="?chapter=53#p801">801</a>–<a href="?chapter=53#p802">802</a>).
+**Protect the next hip.** Pain and poor appetite can reduce intake just as bed rest accelerates muscle loss. Women lost about 3–6% of muscle mass in the first two months in the studies reviewed. The opposite hip can also lose bone density rapidly. Evaluate nutrition, vitamin D, osteoporosis treatment and the circumstances of the fall. Once formal therapy ends, resistance exercises can extend functional gains. Recheck gait, balance, visual impairment, orthostatic pressure, home hazards and medicines that increase falls (<a href="?chapter=53#p796">pp. 796</a>–<a href="?chapter=53#p798">798</a>, <a href="?chapter=53#p801">801</a>–<a href="?chapter=53#p802">802</a>).
 
 Reconcile medications and individualize surgical decisions using prior function, cognition, comorbidities and goals. Nonsurgical care may suit selected patients with very high operative risk or very short life expectancy. (<a href="?chapter=53#p797">p. 797</a>)
 
@@ -85,6 +85,7 @@ The chapter describes a US bundled payment spanning 90 postoperative days. Posta
 - Stage II or greater pressure ulcers within **21 days** of fracture: approximately **5%** (<a href="?chapter=53#p801">p801</a>).
 
 - Recovery peaks (<a href="?chapter=53#book-figure-53-5">Figure 53-5</a>): depression, upper extremity ADL and cognition by approximately **4 months**; balance and gait plateau at approximately **9 months**; lower extremity activities and instrumental tasks by approximately a year (<a href="?chapter=53#p800">p800</a>).
+
 ## Israeli context
 
 **כשהמנתח מורה להימנע מדריכה.** בחוזר משרד הבריאות, ירידה בניידות ובעצמאות אחרי שבר במפרק הירך היא התוויה להערכת שיקום אורתופדי. הגבלת דריכה זמנית אינה מצדיקה דחיית הפניה. למטופל שמתאים לשיקום ואסור לו עדיין לדרוך, החוזר מייעד מסגרת אשפוזית, למעט מצב שבו המטופל או מיופה כוחו מסכימים לשיקום בקהילה והקהילה יכולה לספק מענה מיטבי. [חוזר מינהל רפואה 4/2009, סעיפים 5.1.1, 5.3(ב), 7.5, עמ׳ 3–6](https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf#page=3).

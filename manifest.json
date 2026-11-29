@@ -802,7 +802,7 @@
       "title": "Aging of the Kidney",
       "file": "hazzard8e_ch82_aging_of_the_kidney.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Structural and functional renal aging, GFR estimation, CKD staging, potassium disorders and management",
       "markUnits": "data/mark-units/82.json"
     },
     {
@@ -810,7 +810,7 @@
       "title": "Perioperative Care: Evaluation and Management",
       "file": "hazzard8e_ch27_perioperative_care_evaluation_and_management.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Preoperative risk assessment, organ-system vulnerabilities, interdisciplinary planning and postoperative management",
       "markUnits": "data/mark-units/27.json"
     },
     {
@@ -818,7 +818,7 @@
       "title": "Hip Fractures",
       "file": "hazzard8e_ch53_hip_fractures.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Fracture patterns, orthogeriatric perioperative care, complications, rehabilitation and functional recovery",
       "markUnits": "data/mark-units/53.json"
     },
     {
@@ -826,7 +826,7 @@
       "title": "Emergency Department Care",
       "file": "hazzard8e_ch15_emergency_department_care.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Age-friendly emergency care, screening for delirium, dementia, abuse, falls and vulnerability, medication safety and care models",
       "markUnits": "data/mark-units/15.json",
       "textLayout": "data/chapter-layout/15.json"
     },
@@ -868,7 +868,7 @@
       "title": "Urinary Tract Infections",
       "file": "hazzard8e_ch106_urinary_tract_infections.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Asymptomatic bacteriuria, cystitis, complicated UTI, CAUTI, PALTC criteria and stewardship",
       "markUnits": "data/mark-units/106.json"
     },
     {
@@ -876,7 +876,7 @@
       "title": "Respiratory System and Selected Pulmonary Disorders",
       "file": "hazzard8e_ch80_respiratory_system_and_selected_pulmonary_disorders.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Cellular and mechanical lung aging, pulmonary function testing, IPF, COVID-19 and preventive pulmonary care",
       "markUnits": "data/mark-units/80.json"
     },
     {
@@ -909,7 +909,7 @@
       "title": "Medication Prescribing and De-Prescribing",
       "file": "hazzard8e_ch22_medication_prescribing_and_de_prescribing.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Pharmacokinetics, Beers/STOPP/START, prescribing cascades, underuse, reconciliation and deprescribing (DRUGS)",
       "markUnits": "data/mark-units/22.json"
     },
     {
@@ -1359,7 +1359,7 @@
       "title": "Decision Making and Advance Care Planning: What Matters Most",
       "file": "hazzard8e_ch7_decision_making_and_advance_care_planning_what_matters_most.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Shared decision making, goal elicitation, diagnostic test value and advance care planning",
       "markUnits": "data/mark-units/7.json",
       "textLayout": "data/chapter-layout/7.json"
     },
