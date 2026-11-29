@@ -958,7 +958,7 @@
       "title": "Coronary Heart Disease and Dyslipidemia",
       "file": "hazzard8e_ch74_coronary_heart_disease_and_dyslipidemia.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. CHD epidemiology and presentation, MI definitions, stress-test selection, antiplatelet and lipid therapy, revascularization and special considerations in older adults",
       "markUnits": "data/mark-units/74.json"
     },
     {
@@ -966,7 +966,7 @@
       "title": "Breast Disease",
       "file": "hazzard8e_ch89_breast_disease.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Breast cancer epidemiology, screening, diagnosis, local and systemic treatment, CARG-BC, metastatic disease, follow-up and male breast cancer",
       "markUnits": "data/mark-units/89.json"
     },
     {
@@ -974,7 +974,7 @@
       "title": "Principles of Geriatric Assessment",
       "file": "hazzard8e_ch8_principles_of_geriatric_assessment.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Office geriatric screens, falls and gait tests, cognition and mood screens, frailty instruments and comprehensive geriatric assessment evidence",
       "markUnits": "data/mark-units/8.json"
     },
     {
@@ -1041,7 +1041,7 @@
       "title": "Prostate Cancer",
       "file": "hazzard8e_ch90_prostate_cancer.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Risk factors, prevention trials, PSA screening, risk stratification, localized and advanced treatment, recurrence and supportive care",
       "markUnits": "data/mark-units/90.json"
     },
     {
@@ -1075,7 +1075,7 @@
       "title": "Management of Common Nonpain Symptoms",
       "file": "hazzard8e_ch69_management_of_common_nonpain_symptoms.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Symptom burden, symptom assessment tools, fatigue and dyspnea evaluation and management, and symptom management in multimorbidity",
       "markUnits": "data/mark-units/69.json"
     },
     {
@@ -1108,7 +1108,7 @@
       "title": "Upper Gastrointestinal Disorders",
       "file": "hazzard8e_ch85_upper_gastrointestinal_disorders.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. GERD, PPI safety and deprescribing, peptic ulcer and H pylori, upper GI bleeding and autoimmune atrophic gastritis",
       "markUnits": "data/mark-units/85.json"
     },
     {
@@ -1239,7 +1239,7 @@
       "title": "Aging of the Hematopoietic System and Anemia",
       "file": "hazzard8e_ch94_aging_of_the_hematopoietic_system_and_anemia.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Hematopoietic stem cell aging, clonal hematopoiesis, marrow niches, inflammaging, and anemia causes, work-up, iron and transfusion",
       "markUnits": "data/mark-units/94.json"
     },
     {
@@ -1324,7 +1324,7 @@
       "title": "Elder Mistreatment",
       "file": "hazzard8e_ch48_elder_mistreatment.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Definitions, prevalence, risk factors, theories, injury patterns and EASI screening, safety planning, capacity and institutional mistreatment",
       "markUnits": "data/mark-units/48.json",
       "textLayout": "data/chapter-layout/48.json"
     },

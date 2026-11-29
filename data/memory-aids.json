@@ -4260,6 +4260,789 @@
         "note": "",
         "source": "Hazzard 8e, printed pages 1667–1675"
       }
+    ],
+    "74s": [
+      {
+        "title": "CHD burden by age",
+        "mnemonic": "",
+        "page": "1133",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              ">80% of CHD deaths occur in those older than 65 (p. 1133)",
+              "First manifestation: acute MI in ~40%, sudden death in 10%–20% (p. 1133)",
+              "Average age of first MI: 66 men, 72 women (p. 1133)",
+              "In-hospital MI mortality: <1% under 50, ~4% at 70–79, ~8% at 80+ (p. 1133)",
+              "Most CHD patients older than 75 are women (10-year lag) (p. 1133)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed page 1133"
+      },
+      {
+        "title": "Bayes and stress testing",
+        "mnemonic": "",
+        "page": "1137–1138",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Pretest 80% + negative treadmill → posttest still 63% (Table 74-1, p. 1138)",
+              "Low pretest probability ≤20%: often follow clinically (p. 1137)",
+              "Intermediate 20%–70%: stress testing has greatest impact (p. 1137)",
+              "Abnormal baseline ECG (LBBB, LVH strain, paced): imaging required (p. 1138)",
+              "No repeat testing within 2 years of PCI or 5 years of CABG (p. 1138)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1137–1138"
+      },
+      {
+        "title": "Antithrombotic traps in older adults",
+        "mnemonic": "",
+        "page": "1140",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Prasugrel black box: age ≥75, prior stroke, low BMI (bleeding) (p. 1140)",
+              "Ticagrelor seems safe at age ≥75 on current evidence (p. 1140)",
+              "Aspirin 81 mg: best evidence for secondary prevention (p. 1140)",
+              "ASPREE: no disability-free survival gain, more major hemorrhage (p. 1140)",
+              "No oral anticoagulant for CHD alone without another indication (p. 1140)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed page 1140"
+      },
+      {
+        "title": "Statins at 75 and older",
+        "mnemonic": "",
+        "page": "1141–1142",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Secondary prevention: moderate-intensity statin benefits ≥75 (p. 1141)",
+              "Continuing high-intensity at ≥75 is reasonable if tolerated (p. 1141)",
+              "Primary prevention ≥75, LDL-C 70–189 mg/dL: moderate-intensity may be reasonable (IIb) (p. 1141)",
+              "Pooled Cohort Equations derived only up to age 79 (p. 1141)",
+              "Time to benefit: at least 2.5 years per 100 treated, one MACE (p. 1142)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1141–1142"
+      },
+      {
+        "title": "Revascularization and procedure numbers",
+        "mnemonic": "",
+        "page": "1138–1147",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "ISCHEMIA: no outcome difference with EF ≥35%; survival gain if multivessel and EF <35% (p. 1138)",
+              "TACTICS-TIMI 18, >75 y: 56% RRR in 30-day death/MI with early invasive (p. 1144)",
+              "CABG at ≥75: stroke 3%–6% vs <1% with angioplasty (p. 1144)",
+              "Fibrinolysis ICH risk >70 y: 0.7%–2.1%, nearing 3% if >85 (p. 1146)",
+              "Calculate creatinine clearance in all ACS patients ≥75 (p. 1147)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1138–1147"
+      }
+    ],
+    "69s": [
+      {
+        "title": "Symptom burden numbers",
+        "mnemonic": "",
+        "page": "1071",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "National study: 28% had three or more symptoms (p. 1071)",
+              "10-item tool: mean 3.7 symptoms; one-third had five or more (p. 1071)",
+              "Commonest nonpain symptom: fatigue 48%, then weakness 39% (p. 1071)",
+              "Housecalls program: 43% of 318 reported severe burden from ≥1 symptom (p. 1071)",
+              "Last year of life: restricting symptoms ~20%, then 27% → 57% from about 5 months out (p. 1071)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1071–1076"
+      },
+      {
+        "title": "Figure 69-1: top symptom by condition",
+        "mnemonic": "",
+        "page": "1072",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cancer: pain 84% leads (p. 1072)",
+              "CHF: breathlessness 88% = fatigue 88% (p. 1072)",
+              "COPD: breathlessness 97%; dry mouth 85% is third (p. 1072)",
+              "CKD: fatigue 88%, sleep disturbance 82% (p. 1072)",
+              "Dementia: breathlessness 46%; AIDS: fatigue 73% (p. 1072)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1071–1076"
+      },
+      {
+        "title": "Fatigue: measures and treatment",
+        "mnemonic": "",
+        "page": "1072–1073",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Prevalence 5% to almost 70%, depending on measure and cut point (p. 1072)",
+              "“Tired most of the time?”: 1.5- to ~2-fold 10-year mortality risk (p. 1072)",
+              "No promise: protein, thyroid (subclinical hypothyroidism), testosterone (men) (p. 1073)",
+              "Some promise: counseling, vitamin D3 if deficient, functional training (p. 1073)",
+              "No psychostimulants with known cardiovascular disease or arrhythmias (p. 1073)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1071–1076"
+      },
+      {
+        "title": "Dyspnea: mechanisms and MRC scale",
+        "mnemonic": "",
+        "page": "1073–1074",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Three mechanisms: effort (obstruction/restriction), weakness, V/Q mismatch (p. 1073)",
+              "Best measure is self-report; may not track hypoxia, hypercarbia, tachypnea (p. 1073)",
+              "National Hospice Survey: 24% without cardiopulmonary disease had dyspnea (p. 1073)",
+              "MRC grade 1: strenuous exercise only; grade 5: too breathless to leave house/undressing (p. 1074)",
+              "MRC grade 4: stops after about 100 yd or a few minutes on level (p. 1074)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1071–1076"
+      },
+      {
+        "title": "Dyspnea treatment traps",
+        "mnemonic": "",
+        "page": "1074",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Nonpharmacologic measures: alongside drugs as first-line therapy (p. 1074)",
+              "Long-term O2 in hypoxic COPD: better QoL and survival (p. 1074)",
+              "Air = oxygen for dyspnea when not hypoxic; fewer than half of advanced cancer patients hypoxic (p. 1074)",
+              "NIV vs O2 (n = 200, mean age 71): less dyspnea and morphine, more dropouts (p. 1074)",
+              "Morphine-3-glucuronide builds up in renal insufficiency: hyperalgesia, allodynia, myoclonus (p. 1074)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1071–1076"
+      }
+    ],
+    "89s": [
+      {
+        "title": "Screening older women",
+        "mnemonic": "",
+        "page": "1397–1398",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Age ≥75: consider annual or biennial mammography if life expectancy ≥10 y (p. 1397)",
+              "Life expectancy 5–10 y: unlikely to cut mortality; shared decision (p. 1397)",
+              "Clinician exam detects 15% of cancers missed by screening mammogram (p. 1398)",
+              "Up to 15% of palpable cancers are mammogram-negative: still biopsy (p. 1397)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1395–1408"
+      },
+      {
+        "title": "Local therapy thresholds",
+        "mnemonic": "",
+        "page": "1399–1400",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Omit axillary assessment: age ≥70, ≤2 cm, cN0, ER+, endocrine ≥5 y (p. 1400)",
+              "1–2 positive sentinel nodes: dissection can be omitted; ≥3: dissect (p. 1400)",
+              "Post-mastectomy RT: tumor >5 cm or ≥4 positive nodes (p. 1400)",
+              "Older, HR+ ≤3 cm on endocrine: skip RT; ~10% vs 2–3% recurrence, same survival (p. 1400)",
+              "DCIS excision alone may suit <2.5 cm with >1 cm margins (p. 1399)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1395–1408"
+      },
+      {
+        "title": "CARG-BC chemotherapy toxicity score",
+        "mnemonic": "",
+        "page": "1402–1403",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Eight predictors, for age ≥65 with early breast cancer (p. 1402)",
+              "Duration >3 months and falls ≥1 score 4 each (p. 1403)",
+              "Anthracycline scores only 1 (p. 1403)",
+              "Risk groups: low 0–5, intermediate 6–11, high ≥12 (p. 1403)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1395–1408"
+      },
+      {
+        "title": "Drug toxicity clues (Table 89-4)",
+        "mnemonic": "",
+        "page": "1404",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cyclophosphamide: cystitis (p. 1404)",
+              "Doxorubicin and trastuzumab: cardiomyopathy (p. 1404)",
+              "Tamoxifen: rare thrombosis, endometrial hyperplasia/carcinoma (p. 1404)",
+              "Aromatase inhibitors: arthralgias, bone mineral density loss (p. 1404)",
+              "Capecitabine and tucatinib: hand-foot syndrome (p. 1404)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1395–1408"
+      },
+      {
+        "title": "Metastatic disease and special groups",
+        "mnemonic": "",
+        "page": "1403–1406",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "HR+ metastatic, not rapidly progressive: initial trial of endocrine therapy (p. 1403)",
+              "Median survival about 2–7 y; ~20% of HR+ alive at 5 y (p. 1403)",
+              "Single agents respond 20–30%; combinations 50–70% (p. 1405)",
+              "Male: <1% of cases; tamoxifen preferred adjuvant endocrine therapy (pp. 1405–1406)",
+              "Prevention drugs halve incidence but no survival gain; need life expectancy ≥10 y (p. 1405)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1395–1408"
+      }
+    ],
+    "8s": [
+      {
+        "title": "Office screens: senses, weight, bladder",
+        "mnemonic": "",
+        "page": "119–120",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Snellen at 20 ft: fail if cannot read all of the 20/40 line with glasses (p. 119)",
+              "AudioScope set at 40 dB; 60 dB pretone, then 500–4000 Hz tones (p. 119)",
+              "Whisper test: fail if unable to repeat half the whispered words (p. 119)",
+              "Weight loss > 4% in previous year should trigger evaluation (p. 120)",
+              "MDS nursing-home trigger: ≥ 5% change in 30 days or ≥ 10% in 180 days (p. 120)",
+              "Albumin half-life ~18 days; prealbumin ~2 days, better for monitoring response (p. 120)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 119–120"
+      },
+      {
+        "title": "Falls and gait numbers",
+        "mnemonic": "",
+        "page": "120–121",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Fallen two or more times in past year: best predictor of falls-related injury (p. 120)",
+              "Stances held 10 seconds: side-by-side, semi-tandem, full-tandem (p. 121)",
+              "Timed Up and Go: 3 m (10 ft); > 12 s in text warrants further evaluation (p. 121)",
+              "Trap: Table 8-3 reports TUG test accuracy at a > 15 s cutpoint (p. 121)",
+              "> 13 s to walk 10 m: more likely to have recurrent falls (p. 121)",
+              "SPPB: chair stands + three stances + gait speed, scored 0 (worst) to 12 (best) (p. 121)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 120–121"
+      },
+      {
+        "title": "Cognition and mood screens",
+        "mnemonic": "",
+        "page": "121–123",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "USPSTF 2020: insufficient evidence for cognitive screening; assess if suspected or at AWV (p. 121)",
+              "≤ 5 minutes: Mini-Cog, MIS, GPCOG; MMSE 7–10 min, MoCA 10–15 min, RUDAS 10 min (p. 121)",
+              "Screens are not diagnostic; normal results do not exclude dementia (p. 121)",
+              "PHQ-9 > 10: sensitivity 88%, specificity 88% for major depression (p. 123)",
+              "Cornell ≥ 6: sensitivity 93%, specificity 97% for depression in dementia (p. 123)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 121–123"
+      },
+      {
+        "title": "Frailty instruments",
+        "mnemonic": "",
+        "page": "123–126",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "More than 60 frailty instruments exist (p. 123)",
+              "Clinical Frailty Scale: 9 levels, 1 very fit to 9 terminally ill (p. 123)",
+              "CFS 9: life expectancy < 6 months, not otherwise living with severe frailty (p. 124)",
+              "Fried phenotype: ≥ 3/5 frail, 1–2/5 prefrail, 0/5 robust (p. 125)",
+              "VES-13: score ≥ 3 considered vulnerable; age ≥ 85 scores 3 points (p. 126)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 123–126"
+      },
+      {
+        "title": "CGA evidence at a glance",
+        "mnemonic": "",
+        "page": "128–131",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Three steps: targeting, assessment with recommendations, implementation (p. 128)",
+              "Inpatient units (29 trials): living at home RR 1.06; nursing home RR 0.80 (p. 130)",
+              "Hip-fracture comanagement (8 RCTs): fewer discharges to higher care; mortality trend nonsignificant (p. 130)",
+              "Posthospital RCT: fewer readmissions; no difference in function or depression at 24 weeks (p. 130)",
+              "Outpatient CGA: no survival benefit on meta-analysis (p. 131)",
+              "Home assessment: less functional decline (if examined) and lower mortality at 73–78 years (p. 131)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 128–131"
+      }
+    ],
+    "90s": [
+      {
+        "title": "Risk and screening numbers",
+        "mnemonic": "",
+        "page": "1409–1412",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Undisputed risks: older age, African-American race, positive family history (p. 1409)",
+              "Median age at presentation 66; 90% of deaths in men over 65 (p. 1409)",
+              "About 10% hereditary, onset 6 to 7 years earlier (p. 1409)",
+              "ERSPC: 20% relative cut in prostate cancer deaths; 742 invited per death averted (p. 1411)",
+              "PLCO: 22% more diagnoses, no prostate cancer mortality difference (p. 1411)",
+              "Life expectancy under 10 to 15 years: screening may not be beneficial (p. 1412)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1409–1420"
+      },
+      {
+        "title": "PSA and Gleason traps",
+        "mnemonic": "",
+        "page": "1412",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cutoff 4 ng/mL, yet 15% with normal PSA have cancer, 2% high-grade (p. 1412)",
+              "Free-to-total PSA ratio stratifies risk at total PSA 4 to 10 ng/mL (p. 1412)",
+              "Grade group 2 = 3 + 4; grade group 3 = 4 + 3 (p. 1412)",
+              "Grade group 4 = Gleason 8; group 5 = Gleason 9 to 10 (p. 1412)",
+              "PSA velocity ≥ 2 ng/mL in year before RP predicts worse outcomes (p. 1412)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1409–1420"
+      },
+      {
+        "title": "Watchful waiting vs active surveillance",
+        "mnemonic": "",
+        "page": "1414",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Watchful waiting: defer treatment until symptomatic disease (p. 1414)",
+              "Active surveillance: PSA every 3 months, DRE every 6 months (p. 1414)",
+              "Progression: doubling time under 3 years, primary Gleason 4 or 5, more cores (p. 1414)",
+              "RP: confined disease, life expectancy over 10 years, no surgical contraindication (p. 1414)",
+              "IBD is a relative contraindication to EBRT (p. 1414)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1409–1420"
+      },
+      {
+        "title": "Recurrence definitions",
+        "mnemonic": "",
+        "page": "1415–1416",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "After RP: PSA ≥ 0.2 ng/mL and rising on two or more determinations (p. 1415)",
+              "After EBRT: nadir PSA plus 2 (p. 1415)",
+              "Relapse under 6 months suggests occult metastases, poor salvage response (p. 1415)",
+              "PSA-doubling time ≤ 3 months predicts cancer-specific mortality (p. 1416)",
+              "Early salvage EBRT may cure 20% to 25% of post-RP local recurrences (p. 1416)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1409–1420"
+      },
+      {
+        "title": "Advanced disease and bone",
+        "mnemonic": "",
+        "page": "1416–1419",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Suspected cord compression: steroids until ruled out; normal exam must not delay imaging (p. 1416)",
+              "LHRH agonist in metastatic disease: antiandrogen 7 to 10 days before, at least 30 days (p. 1416)",
+              "Castrate testosterone < 50 ng/dL defines the CRPC setting (p. 1417)",
+              "ADT bone loss 2% to 3% per year; calcium 500 mg, vitamin D 400 IU (p. 1417)",
+              "Only zoledronic acid among bisphosphonates shows effect on bone metastases (p. 1418)",
+              "Sipuleucel-T: +4.1 months survival without PSA decline (p. 1418)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1409–1420"
+      }
+    ],
+    "94s": [
+      {
+        "title": "Three hallmarks of the aged marrow",
+        "mnemonic": "",
+        "page": "1473–1475",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "HSC functional decline → deficient stress-induced hematopoiesis (p. 1473)",
+              "Clonal hematopoiesis (CHIP) → more myeloid malignancy (p. 1473)",
+              "Myeloid skewing, impaired lymphopoiesis → compromised innate and adaptive immunity (p. 1473)",
+              "In situ labeling: HSCs undergo only four self-renewal divisions before dormancy (p. 1474)",
+              "Day-to-day hematopoiesis comes mainly from progenitors downstream of HSCs (p. 1474)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1473–1475"
+      },
+      {
+        "title": "CHIP numbers",
+        "mnemonic": "",
+        "page": "1475–1476",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "CHIP: 10-fold increased relative risk of myeloid malignancies (p. 1475)",
+              "CHIP prevalence reaches 15% in 70s, 20% in 90s (p. 1475)",
+              "Median diagnosis age: AML 65, MDS 70 years (p. 1475)",
+              "Commonest CHIP genes: DNMT3A, TET2, ASXL1, all epigenetic regulators (p. 1475)",
+              "Majority of CHIP does not evolve into MDS or AML (p. 1476)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1475–1476"
+      },
+      {
+        "title": "Anemia burden and causes",
+        "mnemonic": "",
+        "page": "1479–1480",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "WHO anemia: Hb <13 g/dL men, <12 g/dL women (p. 1479)",
+              ">10% of community-dwelling adults ≥65; >20% at ≥85 (p. 1479)",
+              "Excluding iron deficiency, high creatinine, high ESR/CRP: mean Hb unchanged with age (p. 1479)",
+              "Iron deficiency 12%–20%; chronic inflammation 6%–20%; CKD 4%–8%; MDS 9%–16% (p. 1480)",
+              "Unexplained anemia of the elderly: 34%–44% in different studies (p. 1480)",
+              "Some UAE: insufficient EPO despite preserved excretory renal function (p. 1480)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1479–1480"
+      },
+      {
+        "title": "Anemia work-up in two tiers",
+        "mnemonic": "",
+        "page": "1480",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "First: CBC+diff, reticulocytes, ferritin, iron studies, creatinine (p. 1480)",
+              "Also first: B12, red cell folate, thyroid and liver function tests (p. 1480)",
+              "If nonrevealing: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis (p. 1480)",
+              "Suspected hematologic malignancy: marrow aspiration and biopsy mandatory (p. 1480)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed page 1480"
+      },
+      {
+        "title": "Treatment traps",
+        "mnemonic": "",
+        "page": "1480",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Oral iron raises hepcidin up to 24 h → every-other-day generally preferred (p. 1480)",
+              "IV iron if oral fails or not tolerated (sucrose, gluconate, carboxymaltose) (p. 1480)",
+              "ESAs: ESRD and MDS with moderate–severe anemia; limited data in UAE (p. 1480)",
+              "AABB thresholds used: 7 g/dL general, 8 g/dL with end-organ ischemia symptoms (p. 1480)",
+              "Asymptomatic hemolysis at 6 g/dL: aiming 7 only adds transfusions (p. 1480)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed page 1480"
+      }
+    ],
+    "85s": [
+      {
+        "title": "GERD in older adults: silent but severe",
+        "mnemonic": "",
+        "page": "1316–1318",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Heartburn/acid reflux falls with age: 76% (37 y) to 24% (88 y) (p. 1317)",
+              "Vomiting rises 4% to 30%; dysphagia, anorexia, anemia, weight loss also rise (p. 1318)",
+              "Empiric PPI trial: 78% sensitivity, 54% specificity vs endoscopy or pH (p. 1317)",
+              "Endoscopy early as the initial test; hernia > 3 cm is prognostic (p. 1317)",
+              "Long-term care: GERD prevalence 23%, sixth most common disorder (p. 1316)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1316–1318"
+      },
+      {
+        "title": "PPI dosing and maintenance in GERD",
+        "mnemonic": "",
+        "page": "1319–1322",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Standard dose: omeprazole 20, lanso 30, panto 40, rabe 20, eso 40 mg (p. 1322)",
+              "LA A/B: standard dose 8–12 wk; LA C/D: double dose 8–12 wk (p. 1322)",
+              "NERD: standard dose 4–8 wk (p. 1322)",
+              "Annual relapse 70% to 90% after stopping effective antisecretory therapy (p. 1319)",
+              "Stopping PPI after 6 months: 1-year remission 95% falls to 33% (pp. 1320–1321)",
+              "Prokinetics only marginal over placebo for healing (p. 1319)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1319–1322"
+      },
+      {
+        "title": "Peptic ulcer in older adults: causes and H pylori",
+        "mnemonic": "",
+        "page": "1325–1329",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "About 70% of older ulcer patients are H pylori positive (p. 1325)",
+              "NSAIDs/aspirin: about 25% of duodenal, 40% of gastric ulcers (p. 1325)",
+              "Around 20% of ulcers have neither risk factor: 'idiopathic' (p. 1325)",
+              "Over 60 y: only one-third have typical epigastric pain (p. 1326)",
+              "Confirm eradication at least 1 month after therapy; breath test beats serology (p. 1327)",
+              "Older adults: clarithromycin 250 mg = 500 mg twice daily for cure (p. 1328)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1325–1329"
+      },
+      {
+        "title": "Upper GI bleeding: numbers to know",
+        "mnemonic": "",
+        "page": "1331–1335",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "70% of acute UGIB episodes occur in people older than 60 (p. 1331)",
+              "Cirrhosis: over 50% of UGIB is nonvariceal (p. 1332)",
+              "Transfuse at hemoglobin ≤ 8 g/dL; higher if volume depletion or severe comorbidity (p. 1333)",
+              "Pre-endoscopic PPI: 80 mg bolus then 8 mg/h; post-hemostasis IV PPI 72 h (p. 1333)",
+              "Glasgow-Blatchford 0 = low risk; complete Rockall > 2 = intermediate/high (pp. 1334–1335)",
+              "Secondary-prevention aspirin: resume ideally within 1–3 days, certainly within 7 (p. 1334)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1331–1335"
+      },
+      {
+        "title": "Autoimmune atrophic gastritis",
+        "mnemonic": "",
+        "page": "1335",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Women:men 3:1; prevalence 2.5% (third decade) to 12% (eighth decade) (p. 1335)",
+              "Parietal-cell antibodies → achlorhydria; intrinsic-factor antibodies → pernicious anemia (p. 1335)",
+              "Found in about 20% to 30% of refractory iron-deficiency anemia (p. 1335)",
+              "Endoscopic surveillance at 3-year intervals; parenteral vitamin B12 (p. 1335)",
+              "PPIs often prescribed here: a clear case of inappropriate prescription (p. 1335)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1335"
+      }
+    ],
+    "48s": [
+      {
+        "title": "How common, how hidden",
+        "mnemonic": "",
+        "page": "720",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "As many as 10% of community-dwelling older adults mistreated each year (p. 720)",
+              "Nearly 50% of people with dementia, in multiple smaller studies (p. 720)",
+              "Most reported: psychological 4.6%–13%, financial 3.5%–6.6%, neglect 5.1%–5.4% (p. 720)",
+              "Less often: physical 0.2%–2.1%, sexual 0.3%–0.6% (p. 720)",
+              "As few as 1 in 24 cases identified by authorities (p. 720)",
+              "Only 1.4% of APS reports come from physicians (p. 722)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 719–728"
+      },
+      {
+        "title": "Who abuses whom",
+        "mnemonic": "",
+        "page": "720–721",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Most common perpetrators: spouses and adult children (p. 720)",
+              "Sons and daughters often equally implicated; one study found daughters more often (p. 720)",
+              "Women are two-thirds of victims (p. 721)",
+              "Trap: perpetrator dependent on the victim (money, housing) is the more consistent finding (p. 721)",
+              "Victim functional disability: inconsistent relationship with mistreatment (p. 721)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 719–728"
+      },
+      {
+        "title": "Three theories",
+        "mnemonic": "",
+        "page": "721",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Transgenerational violence: family violence is learned behavior (most commonly cited) (p. 721)",
+              "Dependency theory, with the closely linked “stressed caregiver” (p. 721)",
+              "Psychopathology of the abuser: personality disorder, schizophrenia, alcohol, substances (p. 721)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 719–728"
+      },
+      {
+        "title": "Injury pattern and EASI",
+        "mnemonic": "",
+        "page": "722–723",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Abuse injuries most common on head/face, neck, upper extremities (p. 722)",
+              "Abuse bruises more often large (> 5 cm): face, lateral right arm, posterior torso (p. 722)",
+              "Vs falls: left cheek/zygoma, neck or ears point to abuse (p. 722)",
+              "EASI: 5 patient questions + 1 physician; sensitivity 0.47, specificity 0.75 (p. 722)",
+              "Figure: “yes” on one or more of questions 2–6 prompts concern (p. 723)",
+              "Interview patient and suspected perpetrator separately and alone (p. 722)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 719–728"
+      },
+      {
+        "title": "Outcomes and response",
+        "mnemonic": "",
+        "page": "723–726",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Threefold risk of death vs nonabused controls (p. 723)",
+              "No randomized trials of reasonable quality on interventions (p. 723)",
+              "First step: victim safety; safety plan even without immediate threat (p. 723)",
+              "Lacks capacity: clinician documents objective evidence for guardianship (p. 725)",
+              "Has capacity and stays: educate on escalation, review safety plan, stay available (p. 725)",
+              "Institutional abuse: report immediately to the state long-term care ombudsman (p. 726)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 719–728"
+      }
     ]
   }
 }
