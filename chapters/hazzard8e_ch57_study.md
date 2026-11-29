@@ -8,9 +8,9 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 
 - **Crystallized (verbal) intelligence** stays relatively intact with age; **fluid intelligence** (flexible reasoning/problem-solving) declines; reduced speed of information processing has been theorized to account for many of these changes (p853)
 - **Sustained attention (vigilance)** does not change significantly with age; **divided attention** may decline, results mixed (p854)
-- **"Real-world" executive functions** (planning, executing multi-step tasks) are little affected by normal aging even though performance on *novel* executive tasks (Wisconsin Card Sort, Stroop, Go-No-Go) declines slightly (p854)
+- **"Real-world" executive functions** (planning, executing multiple tasks) are little affected by normal aging even though performance on *novel* executive tasks (Wisconsin Card Sort, Stroop, Go-No-Go) declines slightly (p854)
 - **Remote memory, procedural memory, semantic memory** stay intact; **learning/recall of new information** is what declines — slower learning curve, lower total learned (p854-855)
-- Language: comprehension, vocabulary, and syntax are preserved; **spontaneous word finding** ("tip-of-the-tongue") and **semantic fluency** ("name animals") decline, while **phonemic fluency** ("words starting with F") stays stable (p856)
+- Language: comprehension, vocabulary, and syntax are preserved; **spontaneous word finding** ("tip-of-the-tongue") and **semantic fluency** ("name animals") decline, while **phonemic fluency** ("words starting with F") stays stable (p855-856)
 - Visuospatial: speed slows, but mental rotation and complex copy tasks can still worsen even when speed is controlled for (p856)
 
 ## Common medical conditions and cognition (Table 57-2, Figure 57-1)
@@ -32,22 +32,22 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 
 <span data-exam-page="865"></span>
 
-- Of the major dementia types compared, **AD and Wernicke-Korsakoff syndrome are the only types consistently marked as having impaired recognition** (not just recall) on memory testing — the table marks both "Recognition intact?" **N**; PD/PDD, DLB, and VaD are marked variable; DLB is distinguished by **significant fluctuations in attention** plus early hallucinations/delusions; vascular dementia: onset **insidious or acute**, progression **stepwise or gradual**, with executive deficits significantly more impaired than in AD and relative to verbal memory performance
+- Of the major dementia types compared, **AD and Wernicke-Korsakoff syndrome are the only types consistently marked as having impaired recognition** (not just recall) on memory testing — the table marks both "Recognition intact?" **N**; PD/PDD, DLB, VaD ("Varies"), PSP, CBS, persistent alcohol dementia, HAND, and neurosyphilis are marked variable; DLB is distinguished by **significant fluctuations in attention** plus early hallucinations/delusions; vascular dementia: onset **insidious or acute**, progression **stepwise or gradual**, with executive deficits significantly more impaired than in AD and relative to verbal memory performance (p863-866)
 - **Behavioral variant FTLD**: early disinhibition, apathy, loss of empathy/sympathy, hyperorality, with recent memory relatively preserved; **PSP**: vertical gaze palsy + postural instability; **CBS**: asymmetric motor signs + alien limb; **NPH**: wide-based gait, urinary incontinence, confusional state
-- Table 57-3, bvFTD row: insidious onset, steady and rapid progression, recent memory relatively preserved, executive functions impaired across a range, verbal fluency impaired, significant behavioral change (p864)
+- Table 57-3, bvFTD row: insidious onset, steady and rapid progression, recent memory relatively preserved, executive functions impaired across a range, verbal fluency impaired, significant behavioral change (p864; note: text p873 describes FTLD overall as insidious with gradual progression)
 - Table 57-3, prion row: insidious onset, steady and rapid progression, nonspecific memory impairment, reduced problem-solving, language generally preserved, visuospatial function generally intact; psychomotor: may exhibit impaired reflexes and coordination; behavior: apathy, emotional lability, impaired sleep, appetite loss (p865)
 
 ## MCI due to AD
 
 - NIA/AA criteria: (1) cognitive concern, (2) objective impairment in ≥1 domain, (3) preserved functional independence, (4) no dementia (p868-869)
-- In the longitudinal studies summarized by the book, up to **80%** of those diagnosed with MCI progressed to AD within **5-8 years**; conversion rate **~10-15%/year** vs **1-2%/year** in the general population (p869)
-- **15-40%** of MCI patients later "revert" to normal on testing — more likely if community-based (not clinic-based), biomarker-negative, younger, fewer comorbidities, more education (p869)
+- Longitudinal research cited in the book suggests **80%** of those diagnosed with MCI will go on to develop AD within **5-8 years**; conversion rate **~10-15%/year** vs **1-2%/year** in the general population (p869)
+- As many as **15-40%** of MCI patients may later "revert" to normal on testing — more likely if community-based (not clinic-based), biomarker-negative, younger, fewer comorbidities, more education (p869)
 
 ## AD dementia
 
 - Underlying AD neuropathology (β-amyloid, neurofibrillary tangles) typically begins **~20 years or more** before clinical symptom onset (p862)
 - NIA/AA dementia criteria require impairment interfering with daily function across **≥2 cognitive domains** (p862)
-- Memory (anterograde amnesia/rapid forgetting) is the earliest and most common first symptom; semantic ("category") fluency is impaired disproportionately to phonemic fluency (p867-868)
+- Memory (anterograde amnesia/rapid forgetting) is the hallmark and most often the first cognitive symptom; semantic ("category") fluency is impaired disproportionately to phonemic fluency (p867-868)
 
 ## FTLD
 
@@ -69,7 +69,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - Logopenic aphasia: impaired word retrieval in spontaneous speech, naming difficulty and impaired sentence repetition, sometimes impaired sentence comprehension. The hypothesized mechanism is a short-term working memory deficit, so single-word repetition is well preserved. Naming is less impaired than in SD, object knowledge is preserved, and speech is usually grammatical without motor speech abnormalities (p874)
 - FTD with motor neuron disease: tends to progress rapidly, with death typically **3 to 5 years** after symptom onset; onset age more variable, from **35 to 75** on average. Cognitive and psychiatric symptoms plus upper and/or lower motor neuron signs; early bulbar involvement can cause dysphagia and pseudobulbar affect (p874)
 - PSP is frequently misdiagnosed as PD; vertical supranuclear gaze palsy is a core feature but may not appear early. Postural instability with falls shortly after onset; early mental and psychomotor slowing and executive dysfunction; memory impairment is less severe than in AD (p874)
-- Corticobasal syndrome is the primary clinical phenotype of corticobasal degeneration: abnormal tau, relatively focal and asymmetric frontal and parietal cortical atrophy. Mean onset in the **early 60s**. Progressive, asymmetric tremor, loss of coordination, rigidity and myoclonus, with a higher prevalence of alien limb syndrome; unilateral apraxia (most commonly ideomotor) is common. Language changes such as slowed verbal fluency and executive dysfunction may occur. In contrast to AD, memory is typically well preserved early (p874)
+- Corticobasal syndrome is the primary clinical phenotype of corticobasal degeneration: abnormal tau, relatively focal and asymmetric frontal and parietal cortical atrophy. Mean onset in the **early 60s**. Progressive, asymmetric tremor, loss of coordination, rigidity and myoclonus, with a higher prevalence of alien limb syndrome; unilateral apraxia (most commonly ideomotor) is common. Language changes such as slowed verbal fluency and executive dysfunction may occur. In contrast to AD, memory is typically well preserved early per text (p874; though Table 57-3, p865, lists early recent memory in CBS as "Variable, may be severe" and recognition as "Variable")
 - Palliative care in FTLD: early family and caregiver education and support; safety measures for impulsive driving, money and scams; early psychiatry (some evidence that SSRIs may help behavioral symptoms); early speech-language pathology for primary or secondary language dysfunction (PSP, CBS, FTD-MND); physical therapy for early motor dysfunction (p874)
 
 ## PD / PDD / DLB
@@ -99,7 +99,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - In one five-year follow-up study of shunted NPH patients, at 6 months, **83%** improved gait and **46%** improved memory; at 5 years, only **39%** of surviving shunt cases remained gait-improved and **<10%** still showed cognitive improvement (p876)
 
 > Current practice (not the book): PENS enrolled patients selected for shunting after a positive CSF-drainage response. Active shunting improved gait velocity at three months compared with a placebo valve setting. The trial did not establish comparable short-term gains in cognition or bladder symptoms. [PENS randomized trial, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12682072/).
-- Hazzard cites an older 10% figure and reports **2–3%** progression to HIV-associated dementia with combination ART and **50–60%** prevalence of milder cognitive deficits in the cohorts it reviews (p876).
+- Hazzard cites an older CDC figure that **10%** of US HIV cases are in patients ≥50 years, and reports **2–3%** progression to HIV-associated dementia with combination ART and **50–60%** prevalence of milder cognitive deficits (p876).
 
 > Current practice (not the book): At the end of 2021, more than half of people with diagnosed HIV in the US were aged 50 or older. [CDC, 2024, surveillance data for 2021](https://stacks.cdc.gov/view/cdc/156948/cdc_156948_DS1.pdf).
 - Neurosyphilis dementia classically emerges **5-25 years** after initial infection (p876)
@@ -143,7 +143,7 @@ Semantic fluency ("name all the animals you can") declines; phonemic fluency ("w
 
 <details data-recall-key="57s:recall-8"><summary>Answer</summary>
 
-In the longitudinal studies cited, up to 80% progressed to AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while 15–40% may revert to normal on later testing (p869).
+Longitudinal research cited in the book suggests 80% will develop AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while as many as 15–40% may revert to normal on later testing (p869).
 
 </details>
 
@@ -167,7 +167,7 @@ Over half were 50 or older at the end of 2021 in CDC surveillance. The chapter's
 
 <details data-recall-key="57s:recall-16"><summary>Answer</summary>
 
-Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early, in contrast to AD (p874).
+Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early per text (p874), in contrast to AD (though Table 57-3, p865, lists early recent memory in CBS as variable and potentially severe).
 
 </details>
 

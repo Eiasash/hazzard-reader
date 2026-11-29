@@ -10,7 +10,7 @@ A low-trauma fracture can change treatment even when bone density alone does not
 
 A fall from standing height sufficient to fracture a vertebra identifies skeletal fragility even when the previous DXA showed only low bone mass. A low-trauma L2 fracture changes the decision: this patient needs secondary prevention alongside nutrition and fall assessment. An oral bisphosphonate is reasonable when the patient can follow its administration instructions. A yearly infusion is an alternative when swallowing or adherence is a problem and renal function permits. <a href="?chapter=51#book-table-51-5">Table 51-5</a> gives the available regimens (<a href="?chapter=51#p768">pp768</a>, <a href="?chapter=51#p773">773</a>–<a href="?chapter=51#p776">776</a>).
 
-DXA compares mineral density with a young-adult reference mean. Read the T-score rather than the age-matched Z-score on an older adult's report. An L2–L4 T-score is −3.5, so the threshold of −2.5 has already been crossed. Alendronate 70 mg weekly is a treatment dose. Extra calcium alone cannot supply the antifracture benefit. Hazzard lists fragility fractures of the **wrist, vertebrae or hip** as sufficient to trigger therapy without BMD testing. A baseline BMD can still help monitor therapy (<a href="?chapter=51#p768">p768</a>).
+DXA compares mineral density with a young-adult reference mean (<a href="?chapter=51#p759">p759</a>). Read the T-score rather than the age-matched Z-score on an older adult's report; for example, an L2–L4 T-score of −3.5 has already crossed the −2.5 threshold (<a href="?chapter=51#p760">p760</a>). Alendronate 70 mg weekly is a treatment dose (<a href="?chapter=51#p774">p774</a>); extra calcium alone cannot supply the antifracture benefit (<a href="?chapter=51#p772">p772</a>). Hazzard lists fragility fractures of the **wrist, vertebrae or hip** as sufficient to trigger therapy without BMD testing, though a baseline BMD can still help monitor adherence and response (<a href="?chapter=51#p768">p768</a>).
 
 > **Current practice: Fracture treatment regardless of BMD.** BHOF recommends treatment after hip or vertebral fracture regardless of BMD. After a distal forearm fracture it recommends treatment with low bone mass and individualization with normal BMD. [BHOF Clinician’s Guide, secondary fracture prevention](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/).
 
@@ -18,7 +18,7 @@ As many as **1/3 or more** of those with "osteopenia" on a plain x-ray may have 
 
 In one study, **3/4** of postmenopausal women with a distal radius fracture were undiagnosed or untreated; as many as **50%** of women with a hip fracture leave hospital without treatment (<a href="?chapter=51#p768">p768</a>).
 
-Harrison's June 2022 question about vertebral fracture was testing the history, not a numerical DXA threshold. Loss of height, kyphosis or a new vertebral deformity may reveal a fracture that went unrecognized. A previous vertebral fracture predicts another in either sex. The face and skull are excluded from the usual definition of osteoporotic fragility fractures (Hazzard <a href="?chapter=51#p768">pp768</a>–<a href="?chapter=51#p770">770</a>). [Harrison 20e, Chapter 404, Definition](https://accessmedicine.mhmedical.com/content.aspx?bookid=2129&sectionid=192530678)
+Clinical history and physical findings—such as height loss, progressive kyphosis, or an abnormal occiput-to-wall distance—may reveal an asymptomatic vertebral fracture even without a diagnostic DXA T-score. A prior fracture robustly predicts future fracture in both men and women (<a href="?chapter=51#p768">pp768</a>–<a href="?chapter=51#p770">770</a>). Outside Hazzard, Harrison's notes that fractures of the face and skull are excluded from the usual definition of osteoporotic fragility fractures. [Harrison 20e, Chapter 404, Definition](https://accessmedicine.mhmedical.com/content.aspx?bookid=2129&sectionid=192530678)
 
 Repeat fracture risk in the first year after a fracture: **20%** (<a href="?chapter=51#p768">p768</a>).
 
@@ -92,17 +92,17 @@ DXA is preferred; in >200,000 postmenopausal women screened in primary care, ~**
 
 ## Nutrition and prevention
 
-Hazzard discusses total elemental calcium **1,200–1,500 mg/day** and vitamin D **at least 800 IU/day**, sometimes **2,000 IU/day or more** to reach a bone-disease target of **75 nmol/L (30 ng/mL)** (<a href="?chapter=51#p772">p772</a>).
+Hazzard discusses elemental calcium **1,200–1,500 mg/day** (for postmenopausal women and men >65) and vitamin D **at least 800 IU/day**, with as much as **2,000 IU/day or more** needed to reach **25(OH)D ≥75 nmol/L** (30 ng/mL) for optimal fall and fracture prevention (<a href="?chapter=51#p772">p772</a>; note <a href="?chapter=51#p767">p767</a> cites **>80 nmol/L** for fall prevention).
 
 > **Current practice: Calcium intake.** Current BHOF calcium targets from diet plus supplements are **1,200 mg/day for women ≥51 and men ≥71** and **1,000 mg/day for men 50–70**. Individualize supplementation and avoid exceeding the total target through unnecessary tablets ([BHOF calcium and vitamin D](https://www.bonehealthandosteoporosis.org/patients/treatment/calciumvitamin-d/get-the-facts-on-calcium-and-vitamin-d/)).
 
 Frank deficiency (**≤30 nmol/L**): loading dose **50,000 IU** cholecalciferol or ergocalciferol; all others: daily **1000–4000 IU** cholecalciferol (<a href="?chapter=51#p773">p773</a>).
 
-All residents: vitamin D **≥800 IU/day** + total calcium **1200 mg/day** from food and supplements as needed. Individualize in CKD or hypercalcemia and check 25(OH)D first (<a href="?chapter=51#p778">p778</a>).
+Nursing-home residents: all should receive vitamin D **≥800 IU/day** plus calcium **1200 mg/day**; check serum 25(OH)D before beginning supplementation because frail older adults may be markedly deficient or respond unpredictably (<a href="?chapter=51#p778">p778</a>).
 
 If 25(OH)D **≤50 nmol/L** → 2000 IU/day; if **≤30 nmol/L** → loading dose **50,000 IU**, then **3000–4000 IU/day** (<a href="?chapter=51#p778">p778</a>).
 
-Bisphosphonates are first-line (IV favors adherence); denosumab an equal alternative given SC route (<a href="?chapter=51#p778">p778</a>).
+In nursing homes, bisphosphonates are the first-line choice (IV administration is likely to achieve better adherence); denosumab appears to offer equal protection and may enhance adherence because of SC administration (<a href="?chapter=51#p778">p778</a>).
 
 ## Drug treatment and follow-up
 

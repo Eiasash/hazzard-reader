@@ -57,13 +57,13 @@ OSA is by far the most common sleep-related breathing disorder; however, there i
 
 The consequences of respiratory events during sleep include arousals from sleep, intrathoracic pressure swings, and cyclical drops in the blood oxygen level. This ultimately leads to sleep fragmentation and nocturnal hypoxemia, which may lead to significant health consequences.
 
-### Epidemiology
-
-Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates of the prevalence of OSA have <a id="p646"></a>**[p. 646]** varied widely and are dependent on the populations studied.
-
 ![Figure 44-3](hazzard8e_ch44_figure44-3.png)
 
 > *FIGURE 44-3. This figure represents central sleep apnea with a Cheyne-Stokes breathing pattern. During the periods of apnea there is no chest or abdominal effort. (Reproduced with permission from Javaheri S, Randernath WJ. Opioid-induced central sleep apnea: mechanisms and therapies. _Sleep Med Clin_ . 2014;9[1]:49–56.)*
+
+### Epidemiology
+
+Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates of the prevalence of OSA have <a id="p646"></a>**[p. 646]** varied widely and are dependent on the populations studied.
 
 ![Table 44-1](hazzard8e_ch44_table44-1_p646.png)
 
@@ -87,13 +87,11 @@ The association between SDB and these comorbidities is likely multifactorial. SD
 
 ### Clinical Presentation
 
-<span id="ch44-nocturia-apnea" data-reader-metadata="exam"></span>The major symptoms of SDB include excessive daytime sleepiness and nocturnal snoring. The patient may present to the clinic complaining of sleepiness or at the request of a loved one with the complaint of snoring. The paradigmatic patient with SDB is an obese male with nocturnal snoring, witnessed apneas, frequent nocturnal awakenings, and excessive daytime sleepiness. However, these associations are less predictive in an older population. Other important symptoms of SDB include nocturia, insomnia, morning headaches, nocturnal confusion, and daytime impairments in mood and cognition. Sleepiness can be assessed with a standardized measure such as the Epworth Sleepiness Scale. It is often helpful to obtain corroborating information from a bed partner regarding snoring, witnessed apneas as well <a id="p647"></a>**[p. 647]** as additional features that may point to a comorbid sleep disorder.
+<span id="ch44-nocturia-apnea" data-reader-metadata="exam"></span>The major symptoms of SDB include excessive daytime sleepiness and nocturnal snoring. The patient may present to the clinic complaining of sleepiness or at the request of a loved one with the complaint of snoring. The paradigmatic patient with SDB is an obese male with nocturnal snoring, witnessed apneas, frequent nocturnal awakenings, and excessive daytime sleepiness. However, these associations are less predictive in an older population. Other important symptoms of SDB include nocturia, insomnia, morning headaches, nocturnal confusion, and daytime impairments in mood and cognition. Sleepiness can be assessed with a standardized measure such as the Epworth Sleepiness Scale. It is often helpful to obtain corroborating information from a bed partner regarding snoring, witnessed apneas as well <a id="p647"></a>**[p. 647]** as additional features that may point to a comorbid sleep disorder. Snoring is indicative of a partially collapsed airway and is a useful predictor of the presence of OSA or future development of the condition. The lack of classic symptoms and findings of OSA should not preclude further evaluation for SDB, particularly in older patients.
 
 ![Figure 44-5](hazzard8e_ch44_figure44-5.png)
 
-> *FIGURE 44-5. Model explaining why obstructive sleep apnea (OSA) might be associated with increased cardiovascular risk. NOx, nitrogen oxides; NO, nitrous oxide. (Reproduced with permission from Jullian-Desayes I, Joyeux-Faure M, et al. Impact of obstructive sleep apnea treatment by continuous positive airway pressure on cardiometabolic biomarkers: a systematic review from sham CPAP randomized controlled trials. _Sleep Med Rev._ 2015;21:23–38.)*
-
-Snoring is indicative of a partially collapsed airway and is a useful predictor of the presence of OSA or future development of the condition. The lack of classic symptoms and findings of OSA should not preclude further evaluation for SDB, particularly in older patients.
+> *FIGURE 44-5. Model explaining why obstructive sleep apnea (OSA) might be associated with increased cardiovascular risk. NOx, nitrogen oxides; NO, nitrous oxide [sic - nitric oxide]. (Reproduced with permission from Jullian-Desayes I, Joyeux-Faure M, et al. Impact of obstructive sleep apnea treatment by continuous positive airway pressure on cardiometabolic biomarkers: a systematic review from sham CPAP randomized controlled trials. _Sleep Med Rev._ 2015;21:23–38.)*
 
 Physical features that predict increased risk of OSA include an elevated body mass index (BMI), a large neck circumference, and a crowded upper airway. In older adults, an elevated BMI has less predictive value of the likelihood of OSA. In clinic the airway can be assessed using a modified Mallampati score known as the Friedman classification, with positions III and IV conferring a high risk for OSA ( **Figure 44-6** ). In general, the less posterior oropharynx that can be visualized indicates a greater risk of SDB. Neck circumference greater than 17 inches in men and 16 inches in women is another predictor for SDB on physical examination. However, the predictive value of neck circumference is not as strong in older patients.
 
@@ -215,25 +213,9 @@ There are two accepted classes of medications that can be used for first-line tr
 
 The primary long-acting dopamine agonists that are used for persistent RLS include ropinirole, pramipexole, and rotigotine transdermal. These agents should be taken approximately 2 hours before bedtime. Carbidopa-levodopa can be used in patients for as-needed dosing when symptoms are infrequent. The major drawback to the use of dopaminergic agents is a phenomenon called augmentation. Augmentation is a worsening of RLS manifested by: the onset of RLS symptoms earlier in the day, and/or increased intensity of RLS symptoms, and/or spread of symptoms to the upper extremities and trunk when these areas were previously unaffected. Augmentation is much more frequent with carbidopa-levodopa, which is why this agent is reserved for use when symptoms are infrequent. Estimates of augmentation on the long-acting dopamine agonists have ranged between 2% and 15% per year. The risk of augmentation is higher with higher doses and longer duration of therapy. Thus, it is recommended that maximal <a id="p653"></a>**[p. 653]** doses recommended for RLS are not exceeded.
 
-**TABLE 44-2 ■ PHARMACOLOGIC TREATMENT OF PLMS/RLS**
+![Table 44-2](hazzard8e_ch44_table44-2_p653.png)
 
-|**CLASS**|**GENERIC**|**BRAND**|**DOSE**|
-|---|---|---|---|
-|Dopaminergic agents|Ropinirole|Requip|0.25–4 mg|
-||Pramipexole|Mirapex|0.125–2 mg|
-||Carbidopa/levodopa<sup>a</sup>|Sinemet|25/100–25/200 mg|
-|α2δ calcium channel ligands|Gabapentin encarbil|Horizant|600–1200 mg|
-||Gabapentin<sup>a</sup>|Neurontin|100–1800 mg|
-||Pregabalin<sup>a</sup>|Lyrica|300 mg|
-|Benzodiazepines|Clonazepam<sup>a</sup>|Klonopin|0.25–2 mg|
-||Temazepam<sup>a</sup>|Restoril|15–30 mg|
-|Opiate agents|Codeine<sup>a</sup>|Tylenol #3/#4|30–60 mg (codeine)|
-||Tramadol<sup>a</sup>|Ultram|50–100 mg|
-||Oxycodone<sup>a</sup>|Roxycodone|5–15 mg|
-||Hydrocodone<sup>a</sup>|Vicodin|5–15 mg|
-||Methadone<sup>a</sup>|—|5–10 mg|
-
-<sup>a</sup>Off-label.
+> *TABLE 44-2. Pharmacologic Treatment of PLMS/RLS (printed p. 653; book misprints "Gabapentin encarbil" [sic - enacarbil] and "Roxycodone" [sic - Roxicodone]).*
 
 Augmentation can sometimes be managed by giving an additional dose of dopamine agonist earlier in the day, switching to a different dopamine agonist, or preferably switching to a different class of medication. Other important side effects of dopamine agonists include daytime sleepiness, headaches, and nausea. Behavioral disinhibition is a potentially dangerous side effect that can threaten a patient’s livelihood. There is no evidence that tolerability of these agents changes with ageing.
 
@@ -273,6 +255,10 @@ RBD is a male-predominant syndrome, which usually occurs after the age of 50. Th
 
 There is an association between neurodegenerative disorders and RBD, particularly synucleinopathies, which result from a pathologic lesion of aggregates of insoluble α-synuclein protein. These aggregates are linked to degradation of specific brain regions and clinical symptoms. The most important clinical diagnoses of synucleinopathies are Parkinson disease, dementia with Lewy bodies, and multiple system atrophy. The α-synuclein protein aggregates can be found in the brain areas responsible for producing active atonia during REM sleep. Up to 90% of patients who present with RBD develop another synucleinopathy disorder over the course of a 10- to 15-year follow-up ( **Figure 44-8** ).
 
+![Figure 44-8](hazzard8e_ch44_figure44-8.png)
+
+> *FIGURE 44-8. Relationship between the diagnosis of idiopathic REM behavior disorder (IRBD) and the development of a neurodegenerative disorder. (Reproduced with permission from Iranzo A, Tolosa E, Gelpi E, et al. Neurodegenerative disease status and post-mortem pathology in idiopathic rapid-eye-movement sleep behaviour disorder: an observational cohort study. _Lancet Neurol_ . 2013;12[5]:443–453.)*
+
 RBD is also strongly linked with narcolepsy, which may be a different form of REM sleep motor-behavior dysregulation. The RBD may be worsened by the use of SSRIs to treat cataplexy. Other neurologic disorders have been associated with RBD including cerebrovascular disease, multiple sclerosis, Guillain-Barre syndrome, normal pressure hydrocephalus, Tourette syndrome, and autism.
 
 ### Clinical Presentation
@@ -283,13 +269,9 @@ RBD will often present with sleep-related injury that results from the enactment
 
 The evaluation of RBD includes a neurologic and sleep history. The history should focus on common associated conditions such as Parkinson disease and associated dementia. Other early signs of an α-synucleinopathy include loss of smell and constipation. The presence of vivid dream enactment makes RBD more likely than an NREM sleep parasomnia. A predilection for events to occur later in the sleep period also makes RBD more likely. A detailed neurologic <a id="p655"></a>**[p. 655]** examination can elucidate a comorbid neurodegenerative disorder.
 
-![Figure 44-8](hazzard8e_ch44_figure44-8.png)
-
-> *FIGURE 44-8. Relationship between the diagnosis of idiopathic REM behavior disorder (IRBD) and the development of a neurodegenerative disorder. (Reproduced with permission from Iranzo A, Tolosa E, Gelpi E, et al. Neurodegenerative disease status and post-mortem pathology in idiopathic rapid-eye-movement sleep behaviour disorder: an observational cohort study. _Lancet Neurol_ . 2013;12[5]:443–453.)*
-
 It may be difficult to distinguish RBD symptoms from those of other parasomnias, nocturnal seizures, and the nightmares of posttraumatic stress disorder (PTSD). SDB can cause RBD-like symptoms, which typically resolve with effective SDB therapy.
 
-An attended in-laboratory PSG is the gold standard for diagnosing RBD. Acting out of dreams in REM sleep during the sleep study is typically sufficient for diagnosing RBD. However, often patients will not have RBD behavior events during PSG. In this case, finding substantial REM sleep with increased muscle tone with a history of dream enactment behaviors can support an RBD diagnosis. The diagnosis can be complicated in patients who have PTSD, as there is emerging evidence that PTSD may predispose to RBD and that PTSD may be associated with atonia in REM sleep independent of RBD.
+An attended in-laboratory PSG is the gold standard for diagnosing RBD. Acting out of dreams in REM sleep during the sleep study is typically sufficient for diagnosing RBD. However, often patients will not have RBD behavior events during PSG. In this case, finding substantial REM sleep with increased muscle tone with a history of dream enactment behaviors can support an RBD diagnosis. The diagnosis can be complicated in patients who have PTSD, as there is emerging evidence that PTSD may predispose to RBD and that PTSD may be associated with atonia [sic - loss of atonia] in REM sleep independent of RBD.
 
 ### Management
 
@@ -313,7 +295,7 @@ As discussed previously presence of RBD strongly predicts the subsequent develop
 
 ## Other Parasomnias
 
-Other parasomnias occur in NREM sleep, which include sleep walking, confusional arousals, and sleep terrors. These disorders are much more common in children and young adults, and generally do not first present in old age. The distinguishing features of these conditions are that they predominantly occur in the first part of the night and the patients are difficult to arouse and do not have recollection of the event or associated dream imagery. One aspect of these NREM parasomnias relevant to older adults is that nonbenzodiazepine hypnotics (eg, zolpidem, zalepelon, eszpicolone) can be associated with very complex sleep behaviors such as sleep cooking, sleep eating, and sleep driving. This is a rare but possibly dangerous side effect of these medications.
+Other parasomnias occur in NREM sleep, which include sleep walking, confusional arousals, and sleep terrors. These disorders are much more common in children and young adults, and generally do not first present in old age. The distinguishing features of these conditions are that they predominantly occur in the first part of the night and the patients are difficult to arouse and do not have recollection of the event or associated dream imagery. One aspect of these NREM parasomnias relevant to older adults is that nonbenzodiazepine hypnotics (eg, zolpidem, zalepelon, eszpicolone) [sic - zaleplon, eszopiclone] can be associated with very complex sleep behaviors such as sleep cooking, sleep eating, and sleep driving. This is a rare but possibly dangerous side effect of these medications.
 
 ## Circadian Rhythm Disorders
 
@@ -323,7 +305,7 @@ Circadian rhythms refer to the 24-hour biological rhythms that control functions
 
 <a id="p656"></a>**[p. 656]**
 
-Circadian rhythm disorders are a chronic or recurrent pattern of sleep-wake rhythm disruption due to a misalignment between the patient's endogenous circadian rhythm and their desired or red sleep-wake cycle. For this to be considered a disorder it must cause bothersome insomnia symptoms and/or excessive sleepiness. For instance, a retired person who is not bothered by going to bed at 8 PM and waking up at 4 AM does not have a disorder.
+Circadian rhythm disorders are a chronic or recurrent pattern of sleep-wake rhythm disruption due to a misalignment between the patient's endogenous circadian rhythm and their desired or red [sic - required] sleep-wake cycle. For this to be considered a disorder it must cause bothersome insomnia symptoms and/or excessive sleepiness. For instance, a retired person who is not bothered by going to bed at 8 PM and waking up at 4 AM does not have a disorder.
 
 _Delayed sleep-wake phase disorder_ is a delay in the phase of the endogenous major sleep episode with respect to the desired major sleep episode such that the patient complains of an inability to fall asleep and difficulty waking up at the desired time.
 
@@ -398,7 +380,7 @@ Late-life insomnia is often a long-lasting problem. One study showed that a thir
 |Hypnotics|Alcohol/nicotine|
 |Antihypertensives|CNS stimulants|
 |Antihistamines|Thyroid hormones|
-|Antpsychotics|Bronchodilators|
+|Antpsychotics [sic - Antipsychotics]|Bronchodilators|
 |Antidepressants|Corticosteroids|
 | |β-Blockers|
 | |Calcium channel blockers|
@@ -433,7 +415,7 @@ Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the fi
 
 **Pharmacologic management** Most pharmacotherapy for insomnia is designed and approved for the treatment of transient sleep disturbances. Pharmacotherapy can be considered when insomnia is triggered by an acute event or when chronic insomnia persists despite behavioral insomnia treatment. Sedative-hypnotics have been associated with adverse side effects in older adults, such as falls, cognitive slowing, fractures, and even mortality. Therefore, if a sedative-hypnotic is used in older individuals, the smallest dose of an agent with the least risk of adverse events should be chosen for the shortest duration necessary. In general, short-acting drugs should be used for patients who have trouble falling asleep while intermediate-acting drugs should be used when patients have trouble staying asleep ( **Table 44-5** ).
 
-<span id="ch44-hypnotic-falls" data-reader-metadata="exam"></span>_Benzodiazepines_ have had a long history of being used for insomnia. These drugs bind nonselectively to the γ-aminobutyric acid benzodiazepine (GABA-A) receptor subunits. The overall effects of these drugs are to induce anxiolysis, sedation, and amnesia. Temazepam, lorazepam, triazolam, and estazolam are intermediate-acting agents that are most commonly used for insomnia, while triazolam is a shorter-acting agent that is also used for insomnia. Due to next-day effects, the longer-acting agents, flurazepam and quazepam, should not be used in older adults. Benzodiazepines do decrease the time to fall asleep by about 10 minutes on average and the number of awakenings, thereby increasing the total sleep time by 30 to 60 minutes during the nighttime. The side effects associated with this class of medications include confusion, falls, rebound insomnia, tolerance, and withdrawal symptoms on discontinuation. Benzodiazepines have been linked to increased pneumonia in those with AD. These agents are all listed as potentially inappropriate for use in geriatric patients in the Beers Criteria.
+<span id="ch44-hypnotic-falls" data-reader-metadata="exam"></span>_Benzodiazepines_ have had a long history of being used for insomnia. These drugs bind nonselectively to the γ-aminobutyric acid benzodiazepine (GABA-A) receptor subunits. The overall effects of these drugs are to induce anxiolysis, sedation, and amnesia. Temazepam, lorazepam, triazolam, and estazolam are intermediate-acting agents that are most commonly used for insomnia, while triazolam is a shorter-acting agent that is also used for insomnia [sic — triazolam is listed as both intermediate-acting and shorter-acting; triazolam is short-acting]. Due to next-day effects, the longer-acting agents, flurazepam and quazepam, should not be used in older adults. Benzodiazepines do decrease the time to fall asleep by about 10 minutes on average and the number of awakenings, thereby increasing the total sleep time by 30 to 60 minutes during the nighttime. The side effects associated with this class of medications include confusion, falls, rebound insomnia, tolerance, and withdrawal symptoms on discontinuation. Benzodiazepines have been linked to increased pneumonia in those with AD. These agents are all listed as potentially inappropriate for use in geriatric patients in the Beers Criteria.
 
 <span id="ch44-z-drug-safety" data-reader-metadata="exam"></span>_Nonbenzodiazepine-benzodiazepine receptor agonists_ (NBRAs [such as eszopiclone, zolpidem, and zaleplon]) are structurally unrelated to benzodiazepines but bind selectively to the GABA-A receptors. They generally produce sedation and amnestic effects without the anxiolytic properties. These agents likely have similar efficacy to benzodiazepines but with a somewhat better side effect profile, in part due to their relatively short duration of action. In healthy older adults without comorbidities, NBRAs are relatively well tolerated. Zolpidem and zaleplon should only be taken immediately before bed because of their rapid onset of action. Eszopiclone has a longer duration of action than the other NRBAs, and is better for sleep maintenance but may cause drowsiness in the morning. There is also an extended-release form of zolpidem that can be used for sleep maintenance insomnia. Guidelines only recommend these medications for use in short-term insomnia, however studies have shown efficacy in chronic insomnia. Concerns remain regarding the risks of falls, confusion, and fracture in older adults, particularly in those with frailty. The emergence of complex sleep-related behaviors such as sleep driving and sleep eating has been seen with zolpidem, which may be class side effect with these agents. NRBAs are also on the Beer’s list of potentially inappropriate medications for older adults.
 

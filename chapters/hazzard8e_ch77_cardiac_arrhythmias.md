@@ -117,7 +117,7 @@ However, for patients with symptomatic SND that is infrequent or in those who ar
 <a id="p1198"></a>**[p. 1198]**
 ### Atrioventricular Conduction Block
 
-Atrioventricular conduction block (AVB) is mostly degenerative in nature due to fibrosis in the conduction system including the AV node, His bundle, bundle branches, and Purkinjie to myocardium connection. There are three degrees of AVB (first degree, second degree with Mobitz type I or type 2, and third degree AVB). The ECG characteristics of AVB are shown in **Figure 77-4A-F** .
+Atrioventricular conduction block (AVB) is mostly degenerative in nature due to fibrosis in the conduction system including the AV node, His bundle, bundle branches, and Purkinjie [sic - Purkinje] to myocardium connection. There are three degrees of AVB (first degree, second degree with Mobitz type I or type 2, and third degree AVB). The ECG characteristics of AVB are shown in **Figure 77-4A-F** .
 
 In patients with AVB, transient reversible causes should be corrected before PPM is considered. A synopsis on indications and selection of PPM for AVB from the 2018 ACC/AHA/HRS bradyarrhythmia guideline can be found in **Table 77-4** .
 
@@ -151,9 +151,9 @@ In patients with AVB, transient reversible causes should be corrected before PPM
 
 RV pacing has been associated with negative physiologic and clinical consequences from ventricular dyssynchrony such as left ventricular (LV) chamber enlargement, worsening functional mitral regurgitation (MR), reduced left ventricular ejection fraction (LVEF), and increased inter and intraventricular dyssynchrony. The risk of RV pacing induced cardiomyopathy increases with increased RV pacing. The Mode Selection Trial showed that RV pacing greater than or equal to 40% of the time led to a 2.6-fold increase in HF hospitalizations. ACC/AHA/HRS guidelines on bradycardia (2018) suggest that it is reasonable to choose pacing methods that maintain physiologic ventricular activation such as cardiac resynchronization therapy (CRT) for patients with AVB who have LVEF less than 50% and are expected to require ventricular pacing more than 40% of the time. If ventricular pacing is expected to be less than 40%, it is reasonable to choose the conventional RV pacing.
 
-In addition to the CRT in patients with AVB, CRT is indicated in patients with heart failure with New York Heart Association (NYHA) functional class II, III, and ambulatory class IV with left bundle branch block (LBBB). Indications for CRT in patients with heart failure are summarized in Table 77-5. In patients meeting indication for CRT, clinical trials have consistently shown improvement of heart failure symptoms, exercise capacity, and survival.
+In addition to the CRT in patients with AVB, CRT is indicated in patients with heart failure with New York Heart Association (NYHA) functional class II, III, and ambulatory class IV with left bundle brunch [sic - branch] block (LBBB). Indications for CRT in patients with heart failure are summarized in Table 77-5. In patients meeting indication for CRT, clinical trials have consistently shown improvement of heart failure symptoms, exercise capacity, and survival.
 
-Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP) and left bundle branch area pacing (LBBAP). HIS bundle pacing can be considered to maintain physiologic ventricular activation for selected patients with AVB. Long-term outcome data pertaining to the older population are required for future guidelines. Chest X-rays of CRT PPM are shown in **Figure 77-5A, B** .
+Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP) and left bundle brunch [sic - branch] area pacing (LBBAP). HIS bundle pacing can be considered to maintain physiologic ventricular activation for selected patients with AVB. Long-term outcome data pertaining to the older population are required for future guidelines. Chest X-rays of CRT PPM are shown in **Figure 77-5A, B** .
 
 ![Table 77-4](hazzard8e_ch77_table77-4_p1199.png)
 
@@ -249,6 +249,8 @@ The available anticoagulation drugs include vitamin K antagonist (warfarin) and 
 
 ![Table 77-7](hazzard8e_ch77_table77-7_p1202.png)
 
+> *Note (Table 77-7A, printed p. 1202): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
+
 A bleeding risk assessment using the HAS-BLED score has been shown to be clinically useful. Older patients with high-risk bleeding should be followed up frequently with routine labs such as cell count, liver, and renal function tests. With the use of DOAC, renal function should be evaluated before initiation and should be reevaluated at least annually or every 6 months or more frequently in those with renal insufficiency. To reduce the bleeding risk, modifiable risk factors must be addressed such as reduction of alcohol use, proper blood pressure control, and avoidance of NSAIDs and elimination of antiplatelet agents if possible. DOACs are contraindicated in advanced liver disease or liver failure with coagulopathy and should not be
 
 <a id="p1203"></a>**[p. 1203]**
@@ -260,9 +262,11 @@ The synopsis of recommendations for stroke prevention in AF is described in **Ta
 
 ![Table 77-8](hazzard8e_ch77_table77-8_p1203.png)
 
+> *Note (Table 77-8, printed p. 1203): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
+
 ### Cryptogenic Stroke, Embolic Stroke of Undetermined Source, and Atrial Fibrillation
 
-The cause of embolic stroke may not be apparent in approximately 30% of patients many of whom are older with multiple comorbidities. Two randomized trials, NAVIGATE ESUS (Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients with Recent Embolic Stroke of Undetermined Source) and RE-SPECT EUS (Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source), studied empiric anticoagulation with rivaroxaban and dabigatran, respectively, on the impact of recurrent stroke in ESUS patients comparing to aspirin. These studies found that empiric anticoagulation was not associated with lower rates of stroke recurrence than aspirin. Bleeding complications were higher with anticoagulation. Empirical anticoagulation in patients with cryptogenic stroke (CS) or embolic stroke of undetermined source (ESUS) is currently not recommended. In patients with CS and ESUS, long-term surveillance for subclinical AF can be accomplished by implantation of a cardiac monitor (loop recorder). Anticoagulation can be considered after AF is detected by the loop recorder.
+The cause of embolic stroke may not be apparent in approximately 30% of patients many of whom are older with multiple comorbidities. Two randomized trials, NAVIGATE ESUS (Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients with Recent Embolic Stroke of Undetermined Source) and RE-SPECT EUS [sic - RE-SPECT ESUS] (Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source), studied empiric anticoagulation with rivaroxaban and dabigatran, respectively, on the impact of recurrent stroke in ESUS patients comparing to aspirin. These studies found that empiric anticoagulation was not associated with lower rates of stroke recurrence than aspirin. Bleeding complications were higher with anticoagulation. Empirical anticoagulation in patients with cryptogenic stroke (CS) or embolic stroke of undetermined source (ESUS) is currently not recommended. In patients with CS and ESUS, long-term surveillance for subclinical AF can be accomplished by implantation of a cardiac monitor (loop recorder). Anticoagulation can be considered after AF is detected by the loop recorder.
 
 ### Device Detected High-Rate Atrial Episodes
 
@@ -272,7 +276,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1204.png)
 
-> *Table 77-9 reproduced as a page image (printed p. 1204) — the grid did not extract reliably as text for this fast build.*
+> *Table 77-9 (printed p. 1204). Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
 
 <a id="p1205"></a>**[p. 1205]**
 
@@ -280,7 +284,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1205.png)
 
-> *Table 77-9 reproduced as a page image (printed p. 1205) — the grid did not extract reliably as text for this fast build.*
+> *Table 77-9 (continued, printed p. 1205). Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
 
 <a id="p1206"></a>**[p. 1206]**
 ### Atrial Flutter
@@ -321,7 +325,7 @@ The genesis of arrhythmia is the result of complex interactions amongst aging-re
 
 - Asad ZUA, Yousif A, Khan MS, Al-Khatib SM, Stavrakis S. Catheter ablation versus medical therapy for atrial fibrillation: a systematic review and meta-analysis of randomized controlled trials. _Circ Arrhythm Electrophysiol_ . 2019;12:e007414.
 
-- Calkins H, Hindricks G, Cappato R, et al. 2017 HRS/EHRA/ ECAS/APHRS/SOLAECE expert consensus statement on catheter and surgical ablation of atrial fibrillation. _Heart Rhythm_ . 2017;14:e275–e444.
+- Calkins H, Hindricks G, Cappato R, et al. 2017 HRS/EHRA/ECAS/APHRS/SOLAECE expert consensus statement on catheter and surgical ablation of atrial fibrillation. _Heart Rhythm_ . 2017;14:e275–e444.
 
 - Connolly SJ, Ezekowitz MD, Yusuf S, et al. Dabigatran versus warfarin in patients with atrial fibrillation. _N Engl J Med_ . 2009;361:1139–1151.
 
@@ -337,23 +341,23 @@ The genesis of arrhythmia is the result of complex interactions amongst aging-re
 
 - Hindricks G, Potpara T, Dagres N, et al. 2020 ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS): the Task Force for the diagnosis and management of atrial fibrillation of the European Society of Cardiology (ESC) developed with the special contribution of the European Heart Rhythm Association (EHRA) of the ESC. _Eur Heart J_ . 2020;42:373–498.
 
-- January CT, Wann LS, Calkins H, et al. 2019 AHA/ACC/ HRS Focused Update of the 2014 AHA/ACC/HRS Guideline for the Management of Patients With Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society in Collaboration With the Society of Thoracic Surgeons. _Circulation_ . 2019;140:e125–e151.
+- January CT, Wann LS, Calkins H, et al. 2019 AHA/ACC/HRS Focused Update of the 2014 AHA/ACC/HRS Guideline for the Management of Patients With Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society in Collaboration With the Society of Thoracic Surgeons. _Circulation_ . 2019;140:e125–e151.
 
-- Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/ AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2019;74:e51–e156.
+- Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2019;74:e51–e156.
 
 <a id="p1208"></a>**[p. 1208]**
 
-- Ntaios G. Embolic stroke of undetermined source: JACC review topic of the week. _J Am Coll Cardiol_ . 2020; 75:333–340.
+- Ntaios G. Embolic stroke of undetermined source: JACC review topic of the week. _J Am Coll Cardiol_ . 2020;75:333–340.
 
 - Packer DL, Mark DB, Robb RA, et al. Effect of catheter ablation vs antiarrhythmic drug therapy on mortality, stroke, bleeding, and cardiac arrest among patients with atrial fibrillation: the CABANA Randomized Clinical Trial. _JAMA_ . 2019;321:1261–1274.
 
-- Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/ HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: Executive Summary: A Report of the American College of Cardiology/ American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _Circulation_ . 2016;133:e471–505.
+- Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _Circulation_ . 2016;133:e471–505.
 
 - Patel MR, Mahaffey KW, Garg J, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation. _N Engl J Med_ . 2011;365:883–891.
 
 - Schäfer A, Flierl U, Berliner D, Bauersachs J. Anticoagulants for stroke prevention in atrial fibrillation in elderly patients. _Cardiovasc Drugs Ther_ . 2020;34:555–568.
 
-- Shen W-K, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/ HRS Guideline for the Evaluation and Management of Patients With Syncope. A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2017;70:e39–e110.
+- Shen W-K, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope. A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2017;70:e39–e110.
 
 - Sutton R, de Jong JSY, Stewart JM, Fedorowski A, de Lange FJ. Pacing in vasovagal syncope: physiology, pacemaker sensors, and recent clinical trials—precise patient selection and measurable benefit. _Heart Rhythm_ . 2020;17:821–828.
 

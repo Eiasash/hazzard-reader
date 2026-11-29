@@ -79,9 +79,7 @@ dressing, grooming, transferring, or bathing) prior to surgery has been shown to
 
 If an older adult being considered for surgery cannot perform any of these activities, then a full inquiry should be performed about ADLs and IADLs to identify areas that need to be addressed both before and after surgery. Please see Chapter 43 for more about falls.
 
-Cognition: Cognitive impairment, dementia, or history of prior delirium are significant risk factors for developing delirium following surgery. When dementia-level cognitive impairment is present before surgery as measured by the Mini-Cog screening tool, older adults are more likely to have increased complications, longer length of stay, higher discharge rates to institutional facilities, and long-term mortality as measured up to 4.5 years after a major elective surgery. Too often patients with cognitive impairment and dementia are excluded from clinical trials, thus there is limited literature on cognitive impairment as an independent risk factor for other postoperative complications. Nevertheless, delirium is the most common postsurgical complications for older adults and results in a sequalae of events that lead to increased likelihood of other complications including falls, aspiration, prolonged hospital stay, functional and cognitive decline, institutionalization, and death. Furthermore, postsurgical outcomes in older adults are worse when delirium occurs compared to postsurgical outcomes without delirium. This leads to an enormous loss of personal independence and financial burden with the 1-year direct cost of delirium in the United States estimated to be $33 billion. Therefore, it is critical to have a screening protocol in place to have a better understanding of an older adult’s cognitive abilities prior to surgery with more in-depth assessment for those who do not do as well as expected on the cognitive screening or for those with previously unrecognized cognitive impairment. When neurocognitive deficits are recognized, it then
-
-becomes important to allow for anticipated surgical risks and benefits to be presented in the most meaningful way for the patient and discussed in context of what is that person’s overall health goals and with the input of any surrogate decision makers. Please see Chapter 9 for more on cognitive assessment.
+Cognition: Cognitive impairment, dementia, or history of prior delirium are significant risk factors for developing delirium following surgery. When dementia-level cognitive impairment is present before surgery as measured by the Mini-Cog screening tool, older adults are more likely to have increased complications, longer length of stay, higher discharge rates to institutional facilities, and long-term mortality as measured up to 4.5 years after a major elective surgery. Too often patients with cognitive impairment and dementia are excluded from clinical trials, thus there is limited literature on cognitive impairment as an independent risk factor for other postoperative complications. Nevertheless, delirium is the most common postsurgical complications for older adults and results in a sequalae of events that lead to increased likelihood of other complications including falls, aspiration, prolonged hospital stay, functional and cognitive decline, institutionalization, and death. Furthermore, postsurgical outcomes in older adults are worse when delirium occurs compared to postsurgical outcomes without delirium. This leads to an enormous loss of personal independence and financial burden with the 1-year direct cost of delirium in the United States estimated to be $33 billion. Therefore, it is critical to have a screening protocol in place to have a better understanding of an older adult’s cognitive abilities prior to surgery with more in-depth assessment for those who do not do as well as expected on the cognitive screening or for those with previously unrecognized cognitive impairment. When neurocognitive deficits are recognized, it then becomes important to allow for anticipated surgical risks and benefits to be presented in the most meaningful way for the patient and discussed in context of what is that person’s overall health goals and with the input of any surrogate decision makers. Please see Chapter 9 for more on cognitive assessment.
 
 Depression and mood: Identification of mental health disorders including depression, anxiety, posttraumatic stress disorder (PTSD), and substance abuse disorders should be deliberately explored as part of preoperative geriatric risk screening. Older patients who present with depressive symptoms before surgery have a greater risk of experiencing postoperative delirium and longer postoperative hospital lengths of stay. Anxiety is also associated with increased lengths of stay, and PTSD is associated with risk for emergence delirium (ED), which is defined as fearful, aggressive, and agitated behaviors that occur immediately following surgery upon awakening from anesthetic agents. Alcohol dependence may be overlooked in older adults but should also be screened for because it is associated with increased risk of postoperative complications.
 
@@ -107,7 +105,7 @@ Postoperative pulmonary complications are another important cause of postoperati
 
 ![Table 27-3](hazzard8e_ch27_table-27-3_p375.webp)
 
-*Table 27-3, printed p. 375.*
+*Table 27-3, printed p. 375. Note: Printed table misprints “arteriovenous blocks” [sic — prose on p. 375 says atrioventricular blocks] and “↓ Half-life of drugs cleared by the kidney” [sic — reduced clearance prolongs drug half-life; prose on p. 376 notes greater perioperative drug-toxicity risk].*
 
 Postoperative pneumonia in older patients is associated with a 15% to 20% mortality rate. A detailed pulmonary and occupational exposure history prior to surgery can help predict impaired respiratory function. Because neurologic events that may impair airway protection are occasionally subtle, obtaining a history of swallowing difficulties or prior aspiration may prompt postoperative interventions aimed at reducing aspiration risk.
 
@@ -123,9 +121,7 @@ Postoperative infectious complications represent a major source of morbidity and
 
 ### Emergency Surgeries
 
-While emergency surgeries are associated with a higher overall death rate in all age groups, this finding is most apparent among older patients who have the highest mortality rates as a consequence of a greater number of complications. The causes for the increased risk are multifactorial. The identical surgical disease in the older adult may present later in its course, and diagnosis can be delayed because of an atypical presentation. Also, the older patient may undergo surgery later due to efforts to “optimize” comorbidities prior to surgery. In the older patient, a delay in a needed nonemergent surgery may have a greater risk if the delay could result in an emergent procedure. Therefore, clinicians should be aware that if the time needed to optimize the patient for surgery is
-
-extended, an anticipated elective procedure could become a higher-risk emergent procedure.
+While emergency surgeries are associated with a higher overall death rate in all age groups, this finding is most apparent among older patients who have the highest mortality rates as a consequence of a greater number of complications. The causes for the increased risk are multifactorial. The identical surgical disease in the older adult may present later in its course, and diagnosis can be delayed because of an atypical presentation. Also, the older patient may undergo surgery later due to efforts to “optimize” comorbidities prior to surgery. In the older patient, a delay in a needed nonemergent surgery may have a greater risk if the delay could result in an emergent procedure. Therefore, clinicians should be aware that if the time needed to optimize the patient for surgery is extended, an anticipated elective procedure could become a higher-risk emergent procedure.
 
 ### Other Concerns
 
@@ -167,11 +163,9 @@ ACS NSQIP<sup>©</sup>/AGS Best Practice Guidelines: The American College of Sur
 
 *Table 27-4 continued, printed p. 378.*
 
-Structured perioperative care around evidence-based best practices improves the quality of care, reduces unnecessary hospital admissions, reduces hospital acquired complications, while providing a patient-centered approach by eliciting individual goals and preferences for each patient. If the decision is to pursue surgery, this approach creates the opportunity for collaboration across different settings of
+Structured perioperative care around evidence-based best practices improves the quality of care, reduces unnecessary hospital admissions, reduces hospital acquired complications, while providing a patient-centered approach by eliciting individual goals and preferences for each patient. If the decision is to pursue surgery, this approach creates the opportunity for collaboration across different settings of health care delivery during the entire continuum of surgical need, until full recovery.
 
-health care delivery during the entire continuum of surgical need, until full recovery.
-
-Geriatric 5 Ms: Age-friendly health systems are recognizing four or five evidence-based elements of high-quality care that organize the complexities of assessing the surgical risks and surgical planning for an older adult into a framework organized by: What Matters Most, Mentation, Mobility, Medication, and Multimorbidity/ Multicomplexity.
+Geriatric 5 Ms: Age-friendly health systems are recognizing four or five evidence-based elements of high-quality care that organize the complexities of assessing the surgical risks and surgical planning for an older adult into a framework organized by: What Matters Most, Mentation, Mobility, Medication, and Multimorbidity/Multicomplexity.
 
 <a id="p379"></a>**[p. 379]**
 
@@ -187,9 +181,7 @@ Pain control: Pain is often undertreated in older patients because of the concer
 
 Early mobilization: Prolonged bed rest can adversely affect the older patient. Changes noted with prolonged immobility include a decrease in cardiac output and aerobic capacity, baroreceptor desensitization and orthostatic hypotension, skeletal muscle deconditioning, bone loss, hypercalcemia, joint contractures, constipation, incontinence, pressure sores, sensory deprivation, an increased risk for deep vein thrombosis (DVT), atelectasis, hypoxemia, and pneumonia. Early mobilization from bed is vital, helping to reduce the risk for complications. If the recovery process prevents full mobilization, then a physical therapy referral for range-of-motion exercises and the maintenance of an upright posture (chair) may reduce the frequency and severity of these complications.
 
-Catheters: Postoperative urinary drainage is often managed by an indwelling catheter but this predisposes to
-
-urinary tract infection and associated complications. Catheter use should be short, with a goal of prompt removal by the morning after surgery. If there is a concern for urinary retention or bladder distension, then intermittent catheterization should be considered. The use of a urinary catheter beyond 48 hours should be avoided, except when retention cannot be managed by other means. Patients requiring long-term use of a urinary catheter should not be given prophylactic antimicrobials.
+Catheters: Postoperative urinary drainage is often managed by an indwelling catheter but this predisposes to urinary tract infection and associated complications. Catheter use should be short, with a goal of prompt removal by the morning after surgery. If there is a concern for urinary retention or bladder distension, then intermittent catheterization should be considered. The use of a urinary catheter beyond 48 hours should be avoided, except when retention cannot be managed by other means. Patients requiring long-term use of a urinary catheter should not be given prophylactic antimicrobials.
 
 Postoperative delirium: An acute confusional state occurs in 10% to 15% of older patients undergoing general surgery, 30% of cardiac surgery patients, and, in one study, up to 50% of hip fracture repairs. Delirium is also a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant long-term reduction in cognitive function (see Chapter 58 on delirium).
 
@@ -211,9 +203,7 @@ Postoperative arrhythmias are often caused by correctable noncardiac problems su
 
 Hemoglobin levels often fall after major surgery. Transfusions should be reserved for patients with symptoms and possibly those with levels below 7 g/dL. Small trials have demonstrated that administering intravenous iron infusions in anemic patients prior to hip and knee replacement surgery reduced the need for postoperative blood product transfusions.
 
-Cognitive decline has been noted following a variety of surgeries. The International Study of Postoperative Cognitive Dysfunction found that 26% of patients older than 60 years who had either intra-abdominal or orthopedic procedures had a significant decline in cognitive function 1 week after surgery. Risk factors included older age, greater use of anesthetics, and postoperative respiratory and infectious complications. In coronary artery bypass surgery, where the aorta is often cross-clamped and a bypass pump is used, embolization of both gas and particulates occurs. As a result, central nervous system ischemic damage is often noted after these procedures. Postoperative cerebral infarcts (many subclinical) are the likely cause of cognitive decline noted with cardiac surgery. Off-pump coronary artery bypass surgery seems to have a lower rate of short-term decline in cognitive function (21% vs 29%), but
-
-similar decline is noted at 6 months (31% vs 38%). The risk of further decline in cognitive function should be incorporated into the decision process for patients with underlying dementia who are not undergoing emergent or lifesaving surgery. Finally, postoperative critical pathways involving regimens, including low-dose opiates, early extubation, and an emphasis on accelerated functional recovery, can be safely applied to older patients.
+Cognitive decline has been noted following a variety of surgeries. The International Study of Postoperative Cognitive Dysfunction found that 26% of patients older than 60 years who had either intra-abdominal or orthopedic procedures had a significant decline in cognitive function 1 week after surgery. Risk factors included older age, greater use of anesthetics, and postoperative respiratory and infectious complications. In coronary artery bypass surgery, where the aorta is often cross-clamped and a bypass pump is used, embolization of both gas and particulates occurs. As a result, central nervous system ischemic damage is often noted after these procedures. Postoperative cerebral infarcts (many subclinical) are the likely cause of cognitive decline noted with cardiac surgery. Off-pump coronary artery bypass surgery seems to have a lower rate of short-term decline in cognitive function (21% vs 29%), but similar decline is noted at 6 months (31% vs 38%). The risk of further decline in cognitive function should be incorporated into the decision process for patients with underlying dementia who are not undergoing emergent or lifesaving surgery. Finally, postoperative critical pathways involving regimens, including low-dose opiates, early extubation, and an emphasis on accelerated functional recovery, can be safely applied to older patients.
 
 The management of anticoagulants prior to surgery is briefly summarized. For patients on chronic warfarin with an international normalized ratio (INR) goal of 2.0 to 3.0, four scheduled doses should be withheld to allow the INR to normalize to less than 1.5 before surgery. If the INR is typically kept above 3.0, then longer periods without a warfarin dose may be required. The INR should be measured on the day of surgery to ensure that it has reached an acceptable range. If the INR is excessive, a small dose of vitamin K (eg, 1 mg intravenously or 2.5 mg orally) may be given, which will further reverse the INR within 24 hours. If rapid reversal of the INR is required, fresh frozen plasma can be administered. When the INR is less than 2.0, other prophylactic antithrombotic interventions should be considered.
 
@@ -233,45 +223,41 @@ Many thanks to Satyen S. Nichani, Paul J. Grant, and Preeti N. Malani for their 
 
 ## FURTHER READING
 
-Afilalo J, Kim S, O’Brien S, et al. Gait speed and opera-
+Afilalo J, Kim S, O’Brien S, et al. Gait speed and operative mortality in older adults following cardiac surgery. JAMA Cardiol. 2016;1(3):314–321.
 
-tive mortality in older adults following cardiac surgery. JAMA Cardiol. 2016;1(3):314–321. Arteaga AS, Aguilar LT, González JT, et al. Impact of frailty
+Arteaga AS, Aguilar LT, González JT, et al. Impact of frailty in surgical emergencies. A comparison of four frailty scales. Eur J Trauma Emerg Surg. 2021;47(5):1613–1619.
 
-in surgical emergencies. A comparison of four frailty scales. Eur J Trauma Emerg Surg. 2021;47(5):1613–1619. Aucoin SD, Hao M, Sohi R, et al. Accuracy and feasibility
+Aucoin SD, Hao M, Sohi R, et al. Accuracy and feasibility of clinically applied frailty instruments before surgery: a systematic review and meta-analysis. Anesthesiology. 2020;133(1):78–95.
 
-of clinically applied frailty instruments before surgery: a systematic review and meta-analysis. Anesthesiology. 2020;133(1):78–95. Becher RD, Vander Wyk B, Leo-Summers L, Desai MM, Gill
+Becher RD, Vander Wyk B, Leo-Summers L, Desai MM, Gill TM. The incidence and cumulative risk of major surgery in older persons in the United States. Ann Surg. 2021; Epub ahead of print.
 
-TM. The incidence and cumulative risk of major surgery in older persons in the United States. Ann Surg. 2021; Epub ahead of print. Centers for Disease Control and Prevention. National Hos-
+Centers for Disease Control and Prevention. National Hospital Discharge Survey. Atlanta, GA; 2010.
 
-pital Discharge Survey. Atlanta, GA; 2010. Chow WB, Rosenthal RA, Merkow RP, Ko CY, Esnaola NF.
+Chow WB, Rosenthal RA, Merkow RP, Ko CY, Esnaola NF. Optimal preoperative assessment of the geriatric surgical patient: a best practices guideline from the American College of Surgeons National Surgical Quality Improvement Program and the American Geriatrics Society. J Am Coll Surg. 2012;215(4):453–466.
 
-Optimal preoperative assessment of the geriatric surgical patient: a best practices guideline from the American College of Surgeons National Surgical Quality Improvement Program and the American Geriatrics Society. J Am Coll Surg. 2012;215(4):453–466. Gou RY, Hshieh TT, Marcantonio ER, et al. One-year
+Gou RY, Hshieh TT, Marcantonio ER, et al. One-year Medicare costs associated with delirium in older patients undergoing major elective surgery. JAMA Surg. 2021;156(5):430–442.
 
-Medicare costs associated with delirium in older patients undergoing major elective surgery. JAMA Surg. 2021;156(5):430–442. Hamel MB, Henderson WG, Khuri SF, Daley J. Surgical
+Hamel MB, Henderson WG, Khuri SF, Daley J. Surgical outcomes for patients aged 80 and older: morbidity and mortality from major noncardiac surgery. J Am Geriatr Soc. 2005;53(3):424–429.
 
-outcomes for patients aged 80 and older: morbidity and mortality from major noncardiac surgery. J Am Geriatr Soc. 2005;53(3):424–429. Inouye SK, Westendorp RGJ, Saczynski JS. Delirium in
+Inouye SK, Westendorp RGJ, Saczynski JS. Delirium in elderly people. Lancet. 2014;383(9920):911–922.
 
-elderly people. Lancet. 2014;383(9920):911–922.
+Kaiser MJ, Bauer JM, Ramsch C, et al. Frequency of malnutrition in older adults: a multinational perspective using the mini nutritional assessment. J Am Geriatr Soc. 2010;58(9):1734–1738.
 
-Kaiser MJ, Bauer JM, Ramsch C, et al. Frequency of mal-
+Katlic MR, Robinson TN. The costs of postoperative delirium. JAMA Surg. 2021;156(5):470–471.
 
-nutrition in older adults: a multinational perspective using the mini nutritional assessment. J Am Geriatr Soc. 2010;58(9):1734–1738. Katlic MR, Robinson TN. The costs of postoperative delir-
+Kruser JM, Pecanac KE, Brasel KJ, et al. “And I think that we can fix it”: mental models used in high-risk surgical decision making. Ann Surg. 2015;261(4):678.
 
-ium. JAMA Surg. 2021;156(5):470–471. Kruser JM, Pecanac KE, Brasel KJ, et al. “And I think that
+Makary MA, Segev DL, Pronovost PJ, et al. Frailty as a predictor of surgical outcomes in older patients. J Am Coll Surg. 2010;210(6):901–908.
 
-we can fix it”: mental models used in high-risk surgical decision making. Ann Surg. 2015;261(4):678. Makary MA, Segev DL, Pronovost PJ, et al. Frailty as a pre-
+Mohanty S, Rosenthal RA, Russell MM, Neuman MD, Ko CY, Esnaola NF. Optimal perioperative management of the geriatric patient: a best practices guideline from the American College of Surgeons NSQIP and the American Geriatrics Society. J Am Coll Surg. 2016;222(5): 930–947.
 
-dictor of surgical outcomes in older patients. J Am Coll Surg. 2010;210(6):901–908. Mohanty S, Rosenthal RA, Russell MM, Neuman MD,
+Passel JS, D’Vera Cohn D. US population projections, 2005–2050. Pew Research Center Washington, DC; 2008.
 
-Ko CY, Esnaola NF. Optimal perioperative management of the geriatric patient: a best practices guideline from the American College of Surgeons NSQIP and the American Geriatrics Society. J Am Coll Surg. 2016;222(5): 930–947. Passel JS, D’Vera Cohn D. US population projections,
+Robinson TN, Wu DS, Pointer L, Dunn CL, Cleveland JC Jr, Moss M. Simple frailty score predicts postoperative complications across surgical specialties. Am J Surg. 2013;206(4):544–550.
 
-2005–2050. Pew Research Center Washington, DC; 2008. Robinson TN, Wu DS, Pointer L, Dunn CL, Cleveland JC
+Robinson TN, Wu DS, Pointer LF, Dunn CL, Moss M. Preoperative cognitive dysfunction is related to adverse postoperative outcomes in the elderly. J Am Coll Surg. 2012;215(1):12–17; discussion 17–18.
 
-Jr, Moss M. Simple frailty score predicts postoperative complications across surgical specialties. Am J Surg. 2013;206(4):544–550. Robinson TN, Wu DS, Pointer LF, Dunn CL, Moss M. Pre-
-
-operative cognitive dysfunction is related to adverse postoperative outcomes in the elderly. J Am Coll Surg. 2012;215(1):12–17; discussion 17–18. Scarborough JE, Bennett KM, Englum BR, Pappas TN,
-
-Lagoo-Deenadayalan SA. The impact of functional dependency on outcomes after complex general and vascular surgery. Ann Surg. 2015;261(3):432–437.
+Scarborough JE, Bennett KM, Englum BR, Pappas TN, Lagoo-Deenadayalan SA. The impact of functional dependency on outcomes after complex general and vascular surgery. Ann Surg. 2015;261(3):432–437.
 
 <a id="p382"></a>**[p. 382]**
 
