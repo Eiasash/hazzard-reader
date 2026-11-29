@@ -25,6 +25,26 @@
           "number": 2,
           "questionId": "mcq-2fdd846e83242323d98210d5"
         }
+      },
+      {
+        "title": "Falls numbers",
+        "mnemonic": "",
+        "page": "633–640",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Fall incidence: 32%–40% at 65 and older; 40%–50% beyond 75 (p633)",
+              "Psychoactive drugs: falls two- to threefold, hip fracture twofold (p634)",
+              "Fall risk rises within 24 hours of starting or changing an antihypertensive (p636)",
+              "Exercise programs: 23% fewer falls across 64 RCTs (p638)",
+              "First-eye cataract surgery: 34% lower fall rate (p639)",
+              "OT home interventions: fall risk down 21% overall, 39% in high-risk groups (p640)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 633–640"
       }
     ],
     "46s": [
@@ -987,6 +1007,26 @@
           "number": 100,
           "questionId": "mcq-7269ecbc837c5195db734120"
         }
+      },
+      {
+        "title": "Frailty numbers",
+        "mnemonic": "",
+        "page": "620–627",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Fried weight loss: >10 lb lost unintentionally in the prior year (Table 42-2, p620)",
+              "Low activity: <383 kcal/wk in men, <270 kcal/wk in women (Table 42-2, p620)",
+              "Fried scoring: ≥3 criteria frail; fewer criteria intermediate/prefrail (Table 42-3, p621)",
+              "Frailty index rises nonlinearly with a universal ceiling near 0.7 (p623)",
+              "Community-dwelling ≥65: average prevalence 11%, reported range 4.0%–59% (p626)",
+              "Cognitive frailty: physical frailty + MCI (CDR 0.5), AD and other dementias excluded (p627)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 620–627"
       }
     ],
     "59s": [
@@ -3869,6 +3909,356 @@
           "number": 57,
           "questionId": "mcq-14a74b272deb47e84ad4ed44"
         }
+      }
+    ],
+    "26s": [
+      {
+        "title": "Legal essentials (U.S. law)",
+        "mnemonic": "Duty, Dereliction, Damages, Direct cause",
+        "page": "362–368",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Malpractice needs all four: duty, breach, compensable injury, causation (Table 26-1, p362)",
+              "Proof standard: preponderance of the evidence, “more likely than not” (p362)",
+              "Valid decision: voluntary, informed, competent/capable decision maker (Table 26-3, p364)",
+              "Capacity is decision-specific and can fluctuate; talk at the most lucid time (p365)",
+              "POLST only if death within the next year or two would not surprise you (p367)",
+              "A judge’s court order compels disclosure; a clerk-issued subpoena is administrative (p368)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 362–368"
+      }
+    ],
+    "9s": [
+      {
+        "title": "Normal aging or pathology on the neuro exam",
+        "mnemonic": "",
+        "page": "134–147",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Commonest age change: depressed or absent Achilles reflex (p134)",
+              "Extensor plantar (Babinski) is never normal aging: upper motor neuron pathology (p134)",
+              "Digit span: forward normal 7, <5 abnormal; backward 5, <3 abnormal (p139, p141)",
+              "Animal naming: about 18 in 1 minute normal; fewer than 14 abnormal (p141)",
+              "10-word list: delayed recall of fewer than five words is abnormal (p139)",
+              "Romberg tests the dorsal columns; one or two steps of retropulsion are normal (p147)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 134–147"
+      }
+    ],
+    "78s": [
+      {
+        "title": "Vascular thresholds",
+        "mnemonic": "",
+        "page": "1209–1215",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "PAD: up to 20% of people older than 70 (Key Clinical Point 1, p1209)",
+              "Claudication to rest pain, CLI and amputation is low: about 10% over 10 years (p1210)",
+              "Carotid: intervene if symptomatic >70%; asymptomatic >80% only in excellent centers, life expectancy >5 y (p1213)",
+              "AAA repair: >5.5 cm men, >5 cm women, or growth >0.50 cm in 6 months (p1215)",
+              "AAA imaging: 3.0–3.9 cm every 3 y; 4.0–4.9 cm yearly; 5.0–5.4 cm every 6 mo (Table 78-2, p1216)",
+              "Doxycycline failed to slow growth; β-blockade has not reduced rupture (p1215)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1209–1215"
+      }
+    ],
+    "79s": [
+      {
+        "title": "Hypertension numbers",
+        "mnemonic": "",
+        "page": "1221–1225",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stage 1: 130–139 or 80–89; stage 2: ≥140 or ≥90 mm Hg (Table 79-1, p1221)",
+              "Stage 1 without diabetes: 6-month lifestyle trial first (p1225)",
+              "Stage 2: almost always at least two drugs, started at the outset (p1225)",
+              "β-blockers: not first-line at 60 and older without a compelling indication (p1225)",
+              "SPRINT age ≥75: 34% fewer primary CVD outcomes, 33% lower all-cause mortality (p1223)",
+              "Seated SBP <130 unreachable without postural hypotension: consider treating to standing pressure (p1223)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1221–1225"
+      }
+    ],
+    "39s": [
+      {
+        "title": "Homeostasis thresholds",
+        "mnemonic": "",
+        "page": "583–589",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Hypothermia: early 32–35°C; advanced 28–32°C; near death below 28°C (Table 39-3, p583)",
+              "J (Osborne) wave after each QRS: the specific hypothermia ECG change (Table 39-4, p583)",
+              "Heatstroke: core temperature above 40°C with hot, dry skin and CNS abnormalities (p585)",
+              "Symptomatic hyponatremia: raise sodium generally no more than 8 mEq/L in 24 h (p587)",
+              "Hypervolemic hyponatremia: high-dose loop diuretic plus water restriction (p587)",
+              "BUN/creatinine >20:1 may reflect low muscle mass, not volume depletion (p589)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 583–589"
+      }
+    ],
+    "92s": [
+      {
+        "title": "Colorectal cancer numbers",
+        "mnemonic": "",
+        "page": "1437–1440",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "CRC 5-year relative survival: 69% if younger than 65, 61% if older (p1437)",
+              "Older adults: more right-sided tumors, obstruction and perforation, so more acute presentations (p1437)",
+              "Aspirin: most studied chemopreventive agent, relative risk 0.56–0.68 (p1438)",
+              "After curative prostate radiotherapy: 70% higher cancer risk in irradiated bowel (p1438)",
+              "Adequate nodal evaluation: at least 12 nodes; age ≥71 got it half as often (p1440)",
+              "At 80, average life expectancy is 10 more years for women, 8 for men (p1440)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1437–1440"
+      }
+    ],
+    "11s": [
+      {
+        "title": "Time-to-benefit and screening",
+        "mnemonic": "",
+        "page": "158–165",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Weigh life expectancy against time-to-benefit; mammography’s is about 10 years (Figure 11-1, p158)",
+              "FOBT: about 10 years to prevent 1 CRC death per 1000 screened (p161)",
+              "USPSTF CRC: screen 45–75; individualize 76–85; not recommended above 85 (Table 11-1, p162)",
+              "Time-to-benefit: glycemic control 8–15 y; BP 1–5 y; statins 3 mo–2.5 y (Table 11-2, p164)",
+              "RZV: two doses from age 50, including people who had the live vaccine (p165)",
+              "Tdap once after 65 if no adult pertussis dose; Td or Tdap every 10 years (p165)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 158–165"
+      }
+    ],
+    "107s": [
+      {
+        "title": "Herpes zoster numbers",
+        "mnemonic": "",
+        "page": "1727–1729",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Start antivirals within 72 hours of rash onset (p1727)",
+              "Beyond 72 hours still treat ophthalmic zoster or ongoing new vesicle formation (p1727)",
+              "Valacyclovir 1 g or famciclovir 500 mg q8h; acyclovir 800 mg 5×/day; 7 days (Table 107-1, p1727)",
+              "Severe immune compromise: acyclovir 10 mg/kg every 8 h for 7–10 days (Table 107-1, p1727)",
+              "RZV: second dose 2–6 months after the first; no varicella screening needed (p1729)",
+              "Ramsay Hunt: facial palsy with zoster of the ipsilateral ear (CN VII and VIII) (p1727)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1727–1729"
+      }
+    ],
+    "68s": [
+      {
+        "title": "Pain prescribing numbers",
+        "mnemonic": "",
+        "page": "1055–1066",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Acute pain: short tissue-healing course, approximately ≤3 months (p1055)",
+              "Start opioids at about 25% to 50% of the dose for younger patients (p1060)",
+              "CDC as cited: weigh risks beyond 50 MME/day; avoid more than 90 MME/day (p1060)",
+              "Acetaminophen: maximum 4000 mg/day; 2000–3000 mg with hepatic impairment or alcohol use (p1062)",
+              "80% relief after medial branch block → consider radiofrequency denervation (p1066)",
+              "Vertebroplasty/kyphoplasty contraindicated with vertebral height loss greater than 66% (p1066)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1055–1066"
+      }
+    ],
+    "17s": [
+      {
+        "title": "Home and community care numbers",
+        "mnemonic": "",
+        "page": "237–242",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "70% of people turning 65 will need some long-term care (p237)",
+              "About 48 million unpaid informal caregivers; estimated value $470 billion (p238)",
+              "PACE: day-health-center care for dually eligible, nursing home–eligible people (p238)",
+              "Medicare home health: homebound plus skilled need; 60-day certification period (p242)",
+              "Face-to-face encounter within 90 days before or 30 days after start of care (p242)",
+              "Jimmo v Sebelius (2013): skilled care allowed even when improvement potential is limited (p242)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 237–242"
+      }
+    ],
+    "75s": [
+      {
+        "title": "Aortic stenosis numbers",
+        "mnemonic": "Angina 5, Syncope 3, Heart failure 2 (years)",
+        "page": "1150–1152",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Severe AS: valve area <1.0 cm², velocity >4 m/s, mean gradient >40 mm Hg (Table 75-1, p1150)",
+              "Average progression: velocity +0.3 m/s/year, valve area −0.1 cm²/year (p1150)",
+              "Untreated: angina 50% 5-year survival; syncope 50% 3-year mortality; heart failure 50% at 2 years (p1151)",
+              "Echo: severe annual or biannual; moderate every 1–2 years; mild every 3–5 years (p1151)",
+              "Severe AS → von Willebrand loss; Heyde syndrome = GI bleeding from angiodysplasia (p1151)",
+              "Balloon valvotomy: restenosis within 6 months to a year (p1152)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1150–1152"
+      }
+    ],
+    "57s": [
+      {
+        "title": "Cognition: numbers and rules",
+        "mnemonic": "",
+        "page": "859–873",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cognitive decline after cardiac surgery: 30%–70% at hospital discharge (p859)",
+              "Dementia more than 1 year after established PD motor signs = PDD; otherwise DLB (p870)",
+              "Visual hallucinations with MMSE >20 are highly suggestive of DLB (p871)",
+              "Behavioral variant: nearly 50%–60% of FTLD diagnoses (p873)",
+              "FTLD: onset mostly late 50s–early 60s; thought second commonest dementia under 65 (p873)",
+              "Roughly 30%–40% of FTLD cases are linked to genetic mutations (GRN, MAPT) (p873)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 859–873"
+      }
+    ],
+    "87s": [
+      {
+        "title": "Constipation numbers",
+        "mnemonic": "",
+        "page": "1354–1370",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Rome IV: ≥2 symptoms on >25% of occasions for ≥12 weeks in 12 months (Table 87-1, p1354)",
+              "Symptoms include ≤2 bowel movements per week, straining and hard stools (Table 87-1, p1354)",
+              "Normal gut transit <72 hours; chronic constipation in older people 4–9 days (p1356)",
+              "Iron sulfate >325 mg/day: no added absorption, more GI side effects (p1359)",
+              "Ogilvie syndrome: cecal diameter of 10 cm or more on x-ray (p1362)",
+              "Fiber 20–35 g/day: start 3–4 g daily and increase gradually (p1370)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1354–1370"
+      }
+    ],
+    "81s": [
+      {
+        "title": "COPD numbers",
+        "mnemonic": "",
+        "page": "1239–1261",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Chronic bronchitis: cough and sputum ≥3 months a year for 2 consecutive years (p1239)",
+              "Obstruction: GOLD FEV1/FVC <0.70; GLI z-score below −1.64 (p1244)",
+              "Dry-powder inhalers need peak inspiratory flow >45 L/min (p1255)",
+              "Poor inhaler technique likely: MMSE <24 or EXIT-25 ≥15 (p1255)",
+              "Exacerbation: 5-day oral prednisone 40 mg/day was noninferior to longer courses (p1261)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1239–1261"
+      }
+    ],
+    "83s": [
+      {
+        "title": "Kidney numbers",
+        "mnemonic": "",
+        "page": "1280–1296",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "AKI output: nonoliguric >400, oliguric 100–400, anuric <100 mL/day (p1280)",
+              "Nonoliguric AKI is associated with better outcomes (p1280)",
+              "Nephrotic syndrome: proteinuria >3 g/day, hypoalbuminemia, edema, dyslipidemia (p1285)",
+              "PTH rise is among the earliest abnormalities, at a GFR of 40 mL/min (p1295)",
+              "Nursing home residents starting dialysis: 87% died or declined functionally (p1296)",
+              "Octogenarians and nonagenarians: 54% one-year survival after starting dialysis (p1296)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1280–1296"
+      }
+    ],
+    "104s": [
+      {
+        "title": "Infection in older adults",
+        "mnemonic": "",
+        "page": "1667–1675",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Antibiotics: no “start low, go slow”; give full initial doses (Key Clinical Point 2, p1667)",
+              "Fever is absent in up to one-third of older adults with serious infection (p1669)",
+              "FUO: >101°F (38.3°C) for ≥3 weeks, undiagnosed after 1 week of evaluation (p1675)",
+              "FUO cause found in about 90%; about one-third are treatable infections (p1675)",
+              "Latent TB sensitivity in older adults: TST about 70%, IGRA about 75% (p1675)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1667–1675"
       }
     ]
   }
