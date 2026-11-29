@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v359",
+      "date": "2026-11-29",
+      "changes": [
+        "Chapters 8, 48, 69, 74, 85, 89, 90, and 94 (Read, Study, and their practice questions) reviewed against the book, with Memory aids added to all eight Study pages."
+      ]
+    },
+    {
       "version": "v358",
       "date": "2026-11-29",
       "changes": [

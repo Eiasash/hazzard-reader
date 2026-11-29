@@ -8,7 +8,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 - Explanations render per-option lines in on-screen order, each in a framed block with a green tick (key or accepted option) or red cross; prose without per-option lines gets no marks.
 - Question-bank scope and release obligations: the Cowork skill hazzard-chapter-build (Question-bank fixes; Release).
 - Release log: `data/changelog.json`. Release reports: `C:\Users\eiasa\Documents\Codex\<date>\<job>\report.md`. Release notes and the build history: `HISTORY.md`.
-- Workflow: the `hazzard-chapter-build` skill. Codex builds from prompts issued by the project's release lane (lane protocol: project doc `claude/LANE_PROTOCOL.md` in the claude.ai project).
+- Workflow: the `hazzard-chapter-build` skill. Releases are built by a job from a BUILD.txt and opened as PRs; the coordinator merges.
 
 ## Storage (never rename, never drop)
 - localStorage keys in use: `stage-a-highlights-v1:<ch>`, `stage-a-display-v4`, `hazzard-place-v1`, `hazzard-bookmarks-v1`, `hazzard-reading-progress-v1`, `hazzard-chapters-sort-v1`, `hazzard-missed-v1`, `hazzard-drills-v1`, `hazzard-mock-v1`, `hazzard-timer-v1`, `hazzard-timer-v2`, `hazzard-mcq-v1`, `hazzard-mcq-log-v1`, `hazzard-mcq-review-v1`, `hazzard-mcq-saved-v1`, `hazzard-mcq-bad-v1`, `hazzard-mcq-flags-v1`, `hazzard-mcq-papers-v1`, `hazzard-mcq-view-v1`, `hazzard-mcq-israeli-system-v1`, `hazzard-mcq-id-aliases-v53-r1`, `hazzard-exam-simulation-v1`, `hazzard-practice-place-v1`, `hazzard-practice-settings-v1`, `hazzard-generated-flags-v1`, `hazzard-removals-v1`, `hazzard-whats-new-seen-v1`, `hazzard-last-backup-v1`, `hazzard-cloud-session-v1`, `hazzard-cloud-state-v1`, `hazzard-debug-log-v1`, `hazzard-answer-highlights-v1`, `hazzard-flashcards-v1`, `<protected-key>-unreadable-<YYYYMMDD>`.
@@ -32,7 +32,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 
 ## Source
 - `C:\Users\eiasa\Downloads\hazzard marked .pdf` (1,824 pp; PDF page = printed + 34). Phone scan: highlighting baked into the image; OCR layer can be misaligned on rotated pages — crop from pixels. Per-chapter extracts: `Downloads\hazzard_review\chNN_p<first>-<last>.pdf`. Law sources: `Downloads\hazzard_review\law\`.
-- Repo clone: C:\Users\eiasa\repos\hazzard-reader; releases are Codex PRs from that clone.
+- Repo clone: C:\Users\eiasa\repos\hazzard-reader.
 
 ## Tools
 - `data/law-cards.json` and `js/law-cards.js` hold source-cited law, article and Harrison reading cards; valve guidance is labelled current practice and unresolved citations are labelled not read.

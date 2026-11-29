@@ -12,7 +12,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 **Acid suppression & H. pylori**
 - PPIs heal erosive esophagitis more effectively than H2 blockers.
 - Reassess the indication for ongoing acid suppression; the chapter explicitly includes deprescribing when warranted (p1315). The book reports associations between PPI use and hip, wrist or spine fractures, and a meta-analysis reporting about **twice the risk of C. difficile infection** (pp1322–1323).
-- H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327).
+- H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327–1328).
 - Confirm eradication, generally at least **1 month** after treatment, using breath/stool testing or endoscopy when clinically indicated (p1327).
 - The chapter describes PPI-based antibiotic combinations and notes greater eradication with **14** versus **7 days**, while acknowledging no studies specifically evaluating the clinical usefulness of two-week triple therapy in older patients at the time of publication (p1328).
 
@@ -107,7 +107,7 @@ The book associates upper-GI bleeding more often with dabigatran **150 mg twice 
 
 Endoscopy provides diagnosis, predicts risk and permits treatment. In Figure 85-20, the Forrest system pairs appearance with rebleeding risk: 55% for active hemorrhage, 43% for a nonbleeding visible vessel, 22% for an adherent clot, 10% for a flat spot and 5% for a clean base in the series shown (p1333). Ia means spurting and Ib oozing hemorrhage, IIa a visible vessel without active bleeding, IIb an adherent clot, IIc a flat pigmented area and III a clean base. Active bleeding and a nonbleeding visible vessel carry important risk and are candidates for endoscopic hemostasis. A clean ulcer base has a different risk from a visible vessel despite the absence of active bleeding in both. The purpose of the pre-endoscopy high-dose PPI regimen is distinct from treatment after successful hemostasis of high-risk stigmata. Table 85-8 reports less rebleeding and less surgery for endoscopic treatment plus PPI compared with PPI alone; the mortality comparison was not significant. Acid suppression does not replace endoscopic control of a lesion that continues to bleed (p1333–1334).
 
-Assess suspected variceal hemorrhage on its own pathway. The chapter describes early use of a vasoactive agent such as somatostatin, octreotide or terlipressin when variceal bleeding is suspected. Endoscopic band ligation and management of underlying portal hypertension address a different mechanism from clipping an ulcer vessel. In a patient at high risk of liver failure or recurrent hemorrhage, a portosystemic shunt may be considered in an appropriate specialist setting. For recurrent variceal hemorrhage, beta-blockers and repeat ligation have roles, but hypotension, fatigue and orthostatic effects may constrain beta-blockade in a frail older person (p1333–1335).
+Assess suspected variceal hemorrhage on its own pathway. The chapter describes early use of a vasoactive agent such as somatostatin, octreotide or terlipressin when variceal bleeding is suspected. Endoscopic band ligation and management of underlying portal hypertension address a different mechanism from clipping an ulcer vessel. In a patient at high risk of liver failure or recurrent hemorrhage, a portosystemic shunt may be considered in an appropriate specialist setting. For recurrent variceal hemorrhage, the book makes repeated variceal banding the treatment of choice and calls beta-blocker secondary prophylaxis not established; orthostasis, fatigue and affective disturbance may constrain beta-blockade in a frail older person (p1333–1335).
 
 > Current practice (not the book): For secondary prophylaxis after esophageal variceal bleeding, combine a nonselective beta-blocker with endoscopic variceal ligation when tolerated. Reassess beta-blockade if hypotension or kidney injury develops. Rebleeding despite combination therapy warrants consideration of TIPS. [Baveno VII consensus, 2022](https://doi.org/10.1016/j.jhep.2021.12.022).
 
@@ -183,7 +183,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **9. Which factors can conceal H. pylori during testing?**
 
-<details><summary>Answer</summary>Recent antibiotics or acid suppression and gastric atrophy can lower test sensitivity. Consider which part of the stomach was biopsied (p1327).</details>
+<details><summary>Answer</summary>Recent antibiotics or acid suppression and gastric atrophy can lower test sensitivity. Consider which part of the stomach was biopsied (p1327–1328).</details>
 
 **10. Why choose a breath or fecal antigen test over antibody testing to check eradication?**
 

@@ -83624,5 +83624,371 @@
         80
       ]
     ]
+  },
+  {
+    "chapter": "74",
+    "id": "u100",
+    "old": "Ageassociated endotheliopathy, defined by progressive endothelial dysfunction and blunted responses to protective vasodilatory mediators, results in atherosclerotic plaques with increasing numbers and severity.",
+    "new": "Age-associated endotheliopathy, defined by progressive endothelial dysfunction and blunted responses to protective vasodilatory mediators, results in atherosclerotic plaques with increasing numbers and severity."
+  },
+  {
+    "chapter": "74",
+    "id": "u152",
+    "old": "The cardiac examination may include signs of left- or rightsided heart failure (pulmonary edema, displaced point of maximal impulse, an S3, or peripheral edema) or characteristic murmurs of valvular heart disease.",
+    "new": "The cardiac examination may include signs of left- or right-sided heart failure (pulmonary edema, displaced point of maximal impulse, an S3, or peripheral edema) or characteristic murmurs of valvular heart disease."
+  },
+  {
+    "chapter": "74",
+    "id": "u178",
+    "old": "Cardiac catheterization is as safe in contemporary practice in older patients as in younger patients, but it should always be performed based on a favorable riskbenefit ratio and in alignment with the patient’s goals of care.",
+    "new": "Cardiac catheterization is as safe in contemporary practice in older patients as in younger patients, but it should always be performed based on a favorable risk-benefit ratio and in alignment with the patient’s goals of care."
+  },
+  {
+    "chapter": "74",
+    "id": "u190",
+    "old": "Given these complexities, personcentered decision-making around the management of CHD is of the utmost importance.",
+    "new": "Given these complexities, person-centered decision-making around the management of CHD is of the utmost importance."
+  },
+  {
+    "chapter": "74",
+    "id": "u224",
+    "old": "Clopidogrel, a thienopyridine that inhibits ADPdependent platelet aggregation, when added to aspirin in the setting on NSTEMI results in a 20% relative risk reduction in cardiovascular death, MI, or stroke as shown in the Clopidogrel in Unstable angina to prevent Recurrent Events (CURE) trial.",
+    "new": "Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation, when added to aspirin in the setting on NSTEMI results in a 20% relative risk reduction in cardiovascular death, MI, or stroke as shown in the Clopidogrel in Unstable angina to prevent Recurrent Events (CURE) trial."
+  },
+  {
+    "chapter": "74",
+    "id": "u245",
+    "old": "β-Blockers β-Blockers lower myocardial oxygen demand and improve coronary blood flow with anti-hypertensive and antiischemic properties.",
+    "new": "β-Blockers β-Blockers lower myocardial oxygen demand and improve coronary blood flow with anti-hypertensive and anti-ischemic properties."
+  },
+  {
+    "chapter": "74",
+    "id": "u263",
+    "old": "Another large metaanalysis from the Cholesterol Treatment Trialists found no heterogeneity of treatment effect when high-intensity statin therapy was compared with moderate-intensity statin therapy across age groups.",
+    "new": "Another large meta-analysis from the Cholesterol Treatment Trialists found no heterogeneity of treatment effect when high-intensity statin therapy was compared with moderate-intensity statin therapy across age groups."
+  },
+  {
+    "chapter": "74",
+    "id": "u304",
+    "old": "In the Vytorin Efficacy International Trial (IMPROVE-IT), 18,144 highrisk patients with an acute coronary syndrome in the preceding 10 days were randomized to simvastatin versus simvastatin plus ezetimibe.",
+    "new": "In the Vytorin Efficacy International Trial (IMPROVE-IT), 18,144 high-risk patients with an acute coronary syndrome in the preceding 10 days were randomized to simvastatin versus simvastatin plus ezetimibe."
+  },
+  {
+    "chapter": "74",
+    "id": "u324",
+    "old": "Angiotensinconverting enzyme (ACE) inhibitors have strong support for",
+    "new": "Angiotensin-converting enzyme (ACE) inhibitors have strong support for"
+  },
+  {
+    "chapter": "74",
+    "id": "u346",
+    "old": "Similarly, a meta-analysis assessing the longterm outcome of a routine versus selective invasive strategy in patients with non–ST-segment elevation acute coronary syndromes demonstrated that increasing age is actually the strongest predictor for better outcomes with a routine invasive strategy.",
+    "new": "Similarly, a meta-analysis assessing the long-term outcome of a routine versus selective invasive strategy in patients with non–ST-segment elevation acute coronary syndromes demonstrated that increasing age is actually the strongest predictor for better outcomes with a routine invasive strategy."
+  },
+  {
+    "chapter": "74s",
+    "id": "u112",
+    "old": "In COMPASS, a much lower rivaroxaban dose plus aspirin reduced events in stable atherosclerotic disease at the expense of more major bleeding.",
+    "new": "In COMPASS, a much lower rivaroxaban dose plus aspirin reduced events in stable atherosclerotic disease at the expense of more bleeding."
+  },
+  {
+    "chapter": "69s",
+    "id": "u143",
+    "old": "Grade 3 includes walking slower than most people on level ground or stopping after about a mile or roughly 15 minutes at one's own pace.",
+    "new": "Grade 3 includes walking slower than most people on level ground or stopping after about a mile or 15 minutes at one's own pace."
+  },
+  {
+    "chapter": "89s",
+    "id": "u64",
+    "old": "Tamoxifen blocks estrogen action in breast tissue and carries thrombotic and endometrial risks.",
+    "new": "Tamoxifen blocks estrogen action in breast tissue and carries rare thrombotic and endometrial risks."
+  },
+  {
+    "chapter": "89s",
+    "id": "u66",
+    "old": "These patterns separate endocrine treatment from the marrow and bladder toxicity of cyclophosphamide (pp.",
+    "new": "These patterns separate endocrine treatment from the marrow and bladder toxicity of cyclophosphamide (p."
+  },
+  {
+    "chapter": "89s",
+    "id": "u67",
+    "old": "1402–1404, Table 89-4).",
+    "new": "1404, Table 89-4)."
+  },
+  {
+    "chapter": "89s",
+    "id": "u71",
+    "old": "A first birth after 30 and obesity after menopause also increase risk.",
+    "new": "A first birth after 30 and obesity also increase risk."
+  },
+  {
+    "chapter": "89s",
+    "id": "u192",
+    "old": "Current practice (not the book): Having more children are generally associated with lower long-term risk, although risk can rise temporarily after childbirth.",
+    "new": "Current practice (not the book): Having more children is generally associated with lower long-term risk, although risk can rise temporarily after childbirth."
+  },
+  {
+    "chapter": "89s",
+    "id": "u128",
+    "old": "The chapter allows omission of axillary assessment in selected women aged 70 or older with a clinically node-negative, ER-positive tumor no larger than 2 cm who will take endocrine therapy.",
+    "new": "The chapter allows omission of axillary assessment in selected women aged 70 or older with a clinically node-negative, ER-positive tumor no larger than 2 cm who will take endocrine therapy for at least 5 years."
+  },
+  {
+    "chapter": "89s",
+    "id": "u153",
+    "old": "For hormone receptor-positive, HER2-negative disease without a rapidly progressive or life-threatening presentation, start with an endocrine-based approach.",
+    "new": "For hormone receptor-positive disease without a rapidly progressive or life-threatening presentation, start with an endocrine-based approach."
+  },
+  {
+    "chapter": "8",
+    "id": "u119",
+    "old": "Although serum albumin levels can drop acutely during inflammatory states, physiologic stress, and in response to trauma or surgical conditions, this protein has a long halflife (approximately 18 days) and may provide an idea of the patient’s baseline nutritional status.",
+    "new": "Although serum albumin levels can drop acutely during inflammatory states, physiologic stress, and in response to trauma or surgical conditions, this protein has a long half-life (approximately 18 days) and may provide an idea of the patient’s baseline nutritional status."
+  },
+  {
+    "chapter": "8",
+    "id": "u131",
+    "old": "The 3IQ questionnaire is another brief intervieweradministered instrument with high sensitivity and specificity that has been developed to distinguish between urinary stress and urge incontinence in women in primary care settings (Table 8-2).",
+    "new": "The 3IQ questionnaire is another brief interviewer-administered instrument with high sensitivity and specificity that has been developed to distinguish between urinary stress and urge incontinence in women in primary care settings (Table 8-2)."
+  },
+  {
+    "chapter": "8",
+    "id": "u162",
+    "old": "Several screens are available for clinical use (Table 8-4) and some can be performed in 5 minutes or less (eg, the Mini-Cog, which combines threeitem recall and clock drawing; the Memory Impairment Screen [MIS]; and the General Practitioner Assessment of Cognition [GPCOG]).",
+    "new": "Several screens are available for clinical use (Table 8-4) and some can be performed in 5 minutes or less (eg, the Mini-Cog, which combines three-item recall and clock drawing; the Memory Impairment Screen [MIS]; and the General Practitioner Assessment of Cognition [GPCOG])."
+  },
+  {
+    "chapter": "8",
+    "id": "u272",
+    "old": "However, office staff must be properly trained to administer these instruments, which can be quite timeconsuming (10–20 minutes).",
+    "new": "However, office staff must be properly trained to administer these instruments, which can be quite time-consuming (10–20 minutes)."
+  },
+  {
+    "chapter": "8s",
+    "id": "u218",
+    "old": "At 6, assistance extends to outside activities and housekeeping, commonly bathing and sometimes parts of dressing.",
+    "new": "At 6, assistance extends to outside activities and housekeeping, including bathing and sometimes minimal assistance with dressing."
+  },
+  {
+    "chapter": "8s",
+    "id": "u137",
+    "old": "Preventive home visits that included an examination showed benefit for function in some groups.",
+    "new": "Preventive home visits that included a clinical examination consistently reduced functional decline."
+  },
+  {
+    "chapter": "90",
+    "id": "u52",
+    "old": "protective, possibly owing to marine omega-3 fatty acids— known antagonists of arachidonic acid, which suppress the production of proinflammatory cytokines.",
+    "new": "protective, possibly owing to marine omega-3 fatty acids—known antagonists of arachidonic acid, which suppress the production of proinflammatory cytokines."
+  },
+  {
+    "chapter": "90",
+    "id": "u79",
+    "old": "Chemoprevention is an area of ongoing research, and in many ways, prostate cancer is an ideal disease for this approach— relatively slow growing, centered in the older adult population, yet with devastating effects and difficult management after the onset of metastasis.",
+    "new": "Chemoprevention is an area of ongoing research, and in many ways, prostate cancer is an ideal disease for this approach—relatively slow growing, centered in the older adult population, yet with devastating effects and difficult management after the onset of metastasis."
+  },
+  {
+    "chapter": "90",
+    "id": "u98",
+    "old": "SELECT was a large, randomized, prospective, doubleblind trial designed to determine whether selenium and vitamin E decrease the risk of prostate cancer in healthy men.",
+    "new": "SELECT was a large, randomized, prospective, double-blind trial designed to determine whether selenium and vitamin E decrease the risk of prostate cancer in healthy men."
+  },
+  {
+    "chapter": "90",
+    "id": "u115",
+    "old": "In contrast to the PLCO trial, PSA screening resulted in a significant 20% relative reduction in prostate cancer– specific mortality after a median follow-up of 13 years (the number of men needed to be invited for screening to prevent one prostate cancer death was 742).",
+    "new": "In contrast to the PLCO trial, PSA screening resulted in a significant 20% relative reduction in prostate cancer–specific mortality after a median follow-up of 13 years (the number of men needed to be invited for screening to prevent one prostate cancer death was 742)."
+  },
+  {
+    "chapter": "90",
+    "id": "u118",
+    "old": "The results of the Cluster Randomized Trial of PSA Testing for Prostate Cancer (CAP) in men aged 50 to 69 suggested that a single PSA test did not improve prostate cancer– specific mortality after a median follow-up of 10 years.",
+    "new": "The results of the Cluster Randomized Trial of PSA Testing for Prostate Cancer (CAP) in men aged 50 to 69 suggested that a single PSA test did not improve prostate cancer–specific mortality after a median follow-up of 10 years."
+  },
+  {
+    "chapter": "90",
+    "id": "u214",
+    "old": "In addition, intermediaterisk patients benefit from 4 to 6 months of neoadjuvant and adjuvant androgen deprivation therapy (ADT), while high-risk patients should receive neoadjuvant and adjuvant ADT for a total of 2 to 3 years.",
+    "new": "In addition, intermediate-risk patients benefit from 4 to 6 months of neoadjuvant and adjuvant androgen deprivation therapy (ADT), while high-risk patients should receive neoadjuvant and adjuvant ADT for a total of 2 to 3 years."
+  },
+  {
+    "chapter": "90",
+    "id": "u218",
+    "old": "They emit shortrange radiation within the prostate, generally avoiding the bladder and rectum, and lose their radioactivity gradually.",
+    "new": "They emit short-range radiation within the prostate, generally avoiding the bladder and rectum, and lose their radioactivity gradually."
+  },
+  {
+    "chapter": "90",
+    "id": "u245",
+    "old": "Seventyseven percent of recurrences occur within the first 5 years after prostatectomy and 96% within 9 years.",
+    "new": "Seventy-seven percent of recurrences occur within the first 5 years after prostatectomy and 96% within 9 years."
+  },
+  {
+    "chapter": "90",
+    "id": "u275",
+    "old": "ADT in these patients reduced prostate cancer–specific mortality (17% relative risk) when compared to symptomdriven initiation.",
+    "new": "ADT in these patients reduced prostate cancer–specific mortality (17% relative risk) when compared to symptom-driven initiation."
+  },
+  {
+    "chapter": "90",
+    "id": "u281",
+    "old": "Currently, the majority of men on ADT are treated with luteinizing hormone– releasing hormone (LHRH) agonists or antagonists alone (monotherapy) or in combination with an antiandrogen (combined androgen blockade).",
+    "new": "Currently, the majority of men on ADT are treated with luteinizing hormone–releasing hormone (LHRH) agonists or antagonists alone (monotherapy) or in combination with an antiandrogen (combined androgen blockade)."
+  },
+  {
+    "chapter": "90",
+    "id": "u301",
+    "old": "Three large, claimsbased studies have shown that LHRH treatment is independently associated with fracture risk.",
+    "new": "Three large, claims-based studies have shown that LHRH treatment is independently associated with fracture risk."
+  },
+  {
+    "chapter": "90",
+    "id": "u442",
+    "old": "of radium-223 dichloride in patients with castrationresistant prostate cancer and symptomatic bone metastases, with or without previous docetaxel use: a prespecified subgroup analysis from the randomised, double-blind, phase 3 ALSYMPCA trial.",
+    "new": "of radium-223 dichloride in patients with castration-resistant prostate cancer and symptomatic bone metastases, with or without previous docetaxel use: a prespecified subgroup analysis from the randomised, double-blind, phase 3 ALSYMPCA trial."
+  },
+  {
+    "chapter": "90s",
+    "id": "u53",
+    "old": "The book also describes higher U.S. incidence and mortality among African-American men and cautions that differences in disease risk and outcomes have several contributors.",
+    "new": "The book also describes higher U.S. incidence and mortality among African-American men and reports that in SELECT obesity was more strongly associated with risk in African-American men."
+  },
+  {
+    "chapter": "90s",
+    "id": "u128",
+    "old": "In intermediate-risk cases the book describes combining it with external-beam radiation; high-risk patients generally make poor candidates for brachytherapy alone.",
+    "new": "In intermediate-risk cases the book describes combining it with external-beam radiation; high-risk patients are generally considered poor candidates for this modality."
+  },
+  {
+    "chapter": "90s",
+    "id": "u142",
+    "old": "Table 90-3 separates four ways of reducing androgen signaling.",
+    "new": "Table 90-3 separates five ways of reducing androgen signaling."
+  },
+  {
+    "chapter": "90s",
+    "id": "u188",
+    "old": "Hazzard describes subcutaneous denosumab use in renal insufficiency; the current-practice note below gives the hypocalcemia warning (p1417–1418).",
+    "new": "Hazzard describes subcutaneous denosumab use in renal insufficiency; the current-practice note below gives the hypocalcemia warning (p1418)."
+  },
+  {
+    "chapter": "90s",
+    "id": "u281",
+    "old": "The comparison of denosumab with zoledronic acid addressed skeletal events; it did not establish a survival advantage (pp1417–1418).",
+    "new": "The comparison of denosumab with zoledronic acid addressed skeletal events; it did not establish a survival advantage (p1418)."
+  },
+  {
+    "chapter": "94",
+    "id": "u142",
+    "old": "Indeed, in murine models using the proofreadingdeficient mtDNA polymerase, premature aging phenotypes were observed.",
+    "new": "Indeed, in murine models using the proofreading-deficient mtDNA polymerase, premature aging phenotypes were observed."
+  },
+  {
+    "chapter": "94",
+    "id": "u158",
+    "old": "Activation of AF1q simultaneously enhances multiple signaling pathways closely related to HSC aging, including the Notch pathway and the phosphatidylinositide 3-kinases (PI3k)/ Akt (protein kinase B) pathway.",
+    "new": "Activation of AF1q simultaneously enhances multiple signaling pathways closely related to HSC aging, including the Notch pathway and the phosphatidylinositide 3-kinases (PI3k)/Akt (protein kinase B) pathway."
+  },
+  {
+    "chapter": "94",
+    "id": "u198",
+    "old": "Characterized by lowgrade and persistent inflammation in response to physical, chemical, or metabolic noxious stimuli, inflammaging also may develop in response to chronic infections including cytomegalovirus, Epstein–Barr virus, hepatitis C virus, and HIV.",
+    "new": "Characterized by low-grade and persistent inflammation in response to physical, chemical, or metabolic noxious stimuli, inflammaging also may develop in response to chronic infections including cytomegalovirus, Epstein–Barr virus, hepatitis C virus, and HIV."
+  },
+  {
+    "chapter": "94",
+    "id": "u207",
+    "old": "CD8+/ CD28− cells that reexpress CD45RA (TEMRA) identify a subset of terminally differentiated immunosenescent memory CD8+ T-cells that more specifically associate with agerelated adverse clinical outcomes.",
+    "new": "CD8+/CD28− cells that reexpress CD45RA (TEMRA) identify a subset of terminally differentiated immunosenescent memory CD8+ T-cells that more specifically associate with age-related adverse clinical outcomes."
+  },
+  {
+    "chapter": "94",
+    "id": "u213",
+    "old": "Burden of Anemia in Older Adults Anemia, defined by the World Health Organization (WHO) as hemoglobin less than 13 g/dL in men and less than 12 g/ dL in women, becomes more common as people age.",
+    "new": "Burden of Anemia in Older Adults Anemia, defined by the World Health Organization (WHO) as hemoglobin less than 13 g/dL in men and less than 12 g/dL in women, becomes more common as people age."
+  },
+  {
+    "chapter": "94s",
+    "id": "u101",
+    "old": "Oral replacement suffices for many stable patients with documented iron deficiency.",
+    "new": "Oral replacement suffices in most patients with iron deficiency."
+  },
+  {
+    "chapter": "94s",
+    "id": "u133",
+    "old": "Fewer lymphoid progenitors and fewer naïve B and T cells limit responses to unfamiliar pathogens and immunization (pp.",
+    "new": "Fewer lymphoid progenitors and fewer B cells and naïve T cells limit responses to new infections and immunization (pp."
+  },
+  {
+    "chapter": "85",
+    "id": "u334",
+    "old": "In patients older than 60 years, only one-third suffered from typical epigastric pain, and twothirds experienced vague abdominal pain as a main symptom.",
+    "new": "In patients older than 60 years, only one-third suffered from typical epigastric pain, and two-thirds experienced vague abdominal pain as a main symptom."
+  },
+  {
+    "chapter": "85",
+    "id": "u420",
+    "old": "Lower risk of upper GI damage has been reported with NSAIDs with a short plasma half-life versus those with a prolonged plasma halftime.",
+    "new": "Lower risk of upper GI damage has been reported with NSAIDs with a short plasma half-life versus those with a prolonged plasma half-time."
+  },
+  {
+    "chapter": "85s",
+    "id": "u213",
+    "old": "For recurrent variceal hemorrhage, beta-blockers and repeat ligation have roles, but hypotension, fatigue and orthostatic effects may constrain beta-blockade in a frail older person (p1333–1335).",
+    "new": "For recurrent variceal hemorrhage, the book makes repeated variceal banding the treatment of choice and calls beta-blocker secondary prophylaxis not established; orthostasis, fatigue and affective disturbance may constrain beta-blockade in a frail older person (p1333–1335)."
+  },
+  {
+    "chapter": "48",
+    "id": "u62",
+    "old": "Psychological/emotional abuse (4.6%–13%), financial mistreatment (3.5%–6.6%), and neglect (5.1%– 5.4%) are most commonly reported, with physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) reported less frequently.",
+    "new": "Psychological/emotional abuse (4.6%–13%), financial mistreatment (3.5%–6.6%), and neglect (5.1%–5.4%) are most commonly reported, with physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) reported less frequently."
+  },
+  {
+    "chapter": "48",
+    "id": "u88",
+    "old": "Older adult protective services workers and clinicians experienced in elder mistreatment know that the term elder mistreatment subsumes many situations— abusive spousal relationships that have “aged,” caregivers to dementia patients who lash out in frustration, and physically abusive adult children with poorly managed mental health or substance abuse problems are but a few examples.",
+    "new": "Older adult protective services workers and clinicians experienced in elder mistreatment know that the term elder mistreatment subsumes many situations—abusive spousal relationships that have “aged,” caregivers to dementia patients who lash out in frustration, and physically abusive adult children with poorly managed mental health or substance abuse problems are but a few examples."
+  },
+  {
+    "chapter": "48",
+    "id": "u107",
+    "old": "The assessment may be hurried (eg, the emergency department is the oftenchaotic environment where acute injuries are evaluated).",
+    "new": "The assessment may be hurried (eg, the emergency department is the often-chaotic environment where acute injuries are evaluated)."
+  },
+  {
+    "chapter": "48",
+    "id": "u114",
+    "old": "Of particular interest has been whether there are diagnostic and/or clinical signs and symptoms of abuse presentations, either during life or at autopsy, that are highly specific for elder mistreatment, as have been identified in child abuse (eg, shaken baby syndrome and buckethandle metaphyseal fracture).",
+    "new": "Of particular interest has been whether there are diagnostic and/or clinical signs and symptoms of abuse presentations, either during life or at autopsy, that are highly specific for elder mistreatment, as have been identified in child abuse (eg, shaken baby syndrome and bucket-handle metaphyseal fracture)."
+  },
+  {
+    "chapter": "48",
+    "id": "u209",
+    "old": "Delivering trauma-informed care includes specific strategies: emphasizing the intention to maintain a patient’s privacy and confidentiality, asking permission before touching a potential victim, limiting how much a victim has to talk about the mistreatment, and avoiding words such as violence/abuse/ neglect/mistreatment/criminal behavior if the victim does not initially conceive of what has occurred in this way.",
+    "new": "Delivering trauma-informed care includes specific strategies: emphasizing the intention to maintain a patient’s privacy and confidentiality, asking permission before touching a potential victim, limiting how much a victim has to talk about the mistreatment, and avoiding words such as violence/abuse/neglect/mistreatment/criminal behavior if the victim does not initially conceive of what has occurred in this way."
+  },
+  {
+    "chapter": "48s",
+    "id": "u125",
+    "old": "Figure 48-1 specifies a “yes” to any of questions 2 through 6 (p723).",
+    "new": "Figure 48-1 specifies a “yes” on one or more of questions 2 through 6 (p723)."
+  },
+  {
+    "chapter": "69s",
+    "id": "u258",
+    "old": "Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with dressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074).",
+    "new": "Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with undressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074)."
+  },
+  {
+    "chapter": "85s",
+    "id": "u8",
+    "old": "H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327).",
+    "new": "H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327–1328)."
+  },
+  {
+    "chapter": "94s",
+    "id": "u14",
+    "old": "Intravenous iron is an alternative for intolerance or inadequate response. Erythropoiesis-stimulating agents have established uses in end-stage renal disease and selected myelodysplasia, but limited data in unexplained anemia (p1480).",
+    "new": "Intravenous iron is an alternative for intolerance or inadequate response. Erythropoiesis-stimulating agents have established uses in end-stage renal disease and myelodysplasia with moderate to severe anemia, but limited data in unexplained anemia (p1480)."
   }
 ]
