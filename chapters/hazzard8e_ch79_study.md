@@ -100,7 +100,7 @@ Sleep testing follows clues to obstructive sleep apnea, such as snoring and witn
 - For ambulatory community-living older adults, p1223 summarizes the goal as **130 mm Hg**. Pages 1220 and 1225, and the 2017 guideline, specify **below 130** if average systolic pressure is at least 130. Substantial comorbidity or limited life expectancy calls for individualized judgment.
 - SPRINT compared systolic targets below **120** versus **140 mm Hg**. In participants at least **75**, intensive treatment reduced the primary cardiovascular outcome by **34%** and all-cause mortality by **33%** (p1223).
 - Support sodium reduction, weight management and physical activity; lifestyle changes remain useful alongside medication (p1224).
-- Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (p1224–1225).
+- Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).
 
 **Drugs & cautions**
 - Thiazide-type diuretics, ACE inhibitors/ARBs and calcium-channel antagonists are options; ACE inhibitors/ARBs are often used with diabetes or heart failure (p1225).

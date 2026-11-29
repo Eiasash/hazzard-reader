@@ -851,7 +851,7 @@
       "title": "Gastrointestinal Malignancies",
       "file": "hazzard8e_ch92_gastrointestinal_malignancies.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Colorectal, pancreatic, gastric, hepatobiliary, esophageal and anal cancers in older adults",
       "markUnits": "data/mark-units/92.json"
     },
     {
@@ -917,7 +917,7 @@
       "title": "Mental Status and Neurologic Examination",
       "file": "hazzard8e_ch9_mental_status_and_neurologic_examination.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Normal neurologic aging, mental status testing, cranial nerves, motor, sensory, reflexes and gait",
       "markUnits": "data/mark-units/9.json"
     },
     {
@@ -925,7 +925,7 @@
       "title": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
       "file": "hazzard8e_ch39_systems_physiology_of_aging_and_selected_disorders_of_homeostasis.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Homeostenosis, hypothermia, hyperthermia, orthostasis and water and sodium disorders",
       "markUnits": "data/mark-units/39.json"
     },
     {
@@ -950,7 +950,7 @@
       "title": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster",
       "file": "hazzard8e_ch107_other_viruses_human_immunodeficiency_virus_infection_and_herpes_zoster.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. HIV in older adults and herpes zoster diagnosis, antivirals and recombinant vaccine",
       "markUnits": "data/mark-units/107.json"
     },
     {
@@ -990,7 +990,7 @@
       "title": "Peripheral Vascular Disease",
       "file": "hazzard8e_ch78_peripheral_vascular_disease.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. PAD, carotid stenosis, AAA surveillance and repair, and chronic venous insufficiency",
       "markUnits": "data/mark-units/78.json"
     },
     {
@@ -1058,7 +1058,7 @@
       "title": "Prevention and Screening",
       "file": "hazzard8e_ch11_prevention_and_screening.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Life expectancy and time-to-benefit, cancer screening, chronic-condition treatment and immunizations",
       "markUnits": "data/mark-units/11.json"
     },
     {
@@ -1221,7 +1221,7 @@
       "title": "Hypertension",
       "file": "hazzard8e_ch79_hypertension.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. BP categories, measurement, targets, lifestyle and antihypertensive classes in older adults",
       "markUnits": "data/mark-units/79.json",
       "textLayout": "data/chapter-layout/79.json"
     },
@@ -1411,7 +1411,7 @@
       "title": "Legal Issues",
       "file": "hazzard8e_ch26_legal_issues.md",
       "kind": "chapter",
-      "description": "Fast build from the marked book; not lane-reviewed.",
+      "description": "Lane-reviewed 29 Nov. Regulation, malpractice elements, informed consent, capacity, advance directives and confidentiality",
       "markUnits": "data/mark-units/26.json",
       "textLayout": "data/chapter-layout/26.json"
     },

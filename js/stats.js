@@ -77,13 +77,21 @@ window.HazzardStats=(()=>{
     const measure=list=>{const done=list.filter(answered),n=done.length,c=ready?done.filter(clean).length:0;return {total:list.length,answered:n,clean:c,rate:n?c/n:null};};
     return {s,all,questions,changes,ready,eligible,answered,clean,measure};
   }
-  const rate=(r,min=5)=>r.answered>=min?Math.round(100*r.rate)+'%':'\u2014';
-  const count=(r,total=r.total)=>'answered '+r.answered+' of '+total+(r.answered>=5?', first-try accuracy '+rate(r):'');
+  // One rule for every first-try percentage: shown only when it rests on at least 3 answers.
+  const MIN_FIRST_TRY=3;
+  function firstTry(r){
+    const answered=r?.answered||0;
+    if(!answered)return {enough:false,percent:null,label:'No answers'};
+    if(answered<MIN_FIRST_TRY)return {enough:false,percent:null,label:answered+(answered===1?' answer':' answers')+' \u00b7 too few answers'};
+    const percent=Math.round(100*r.clean/answered);
+    return {enough:true,percent,label:percent+'% first try'};
+  }
+  const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+r.answered+' of '+total+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
   const section=(id,title,html)=>'<section class="stats-section" id="stats-'+id+'"><h2>'+title+'</h2>'+html+'</section>';
   const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short',hour12:false}).format(at).replaceAll('/','.');
   const disclosure=(id,title,html)=>'<details class="stats-section stats-disclosure" id="stats-'+id+'"><summary>'+title+'</summary>'+html+'</details>';
   const BANDS={amber:60,green:80};
-  const pill=(r,answers=false)=>{const n=r.rate===null?null:Math.round(100*r.rate);return '<span class="stats-pill '+(n===null?'':n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+(n===null?'No answers':n+'% first try')+(answers?' \u00b7 '+r.answered+' answers':'')+'</span>';};
+  const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+r.answered+' answers':'')+'</span>';};
   function donut(value,total,label,legend,small=false,legendHTML=null){
     const percent=total?Math.round(100*value/total):0;
     return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+value+' of '+total+'; '+(legend||(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?percent+'%':'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
@@ -123,7 +131,7 @@ window.HazzardStats=(()=>{
   function overview(m){if(!m.ready)return '<p>unavailable - Answers, Review, Bad flags or Practice settings could not be read.</p>';const official=officialQuestions(m),r=m.measure(official);
     const coverage=officialCoverage(m),sub=coverage.subspecialty,missed=r.answered-r.clean;
     const missedLink=missed?'<a href="?chapter=bank&amp;statsFilter=official-misses#missed">'+missed+' missed or unsure</a>':'0 missed or unsure';
-    const accuracy=r.answered?donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink):'';
+    const accuracy=!r.answered?'':!firstTry(r).enough?'<p class="meta stats-too-few">Subspecialty first try · '+firstTry(r).label+'</p>':donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink);
     return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Official subspecialty coverage',sub.answered+' / '+sub.total+' answered · '+(sub.total-sub.answered)+' left')+accuracy+'</div>';
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
@@ -194,5 +202,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():{stats:await files(),law:null},m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,chapter,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
+  return {get active(){return active;},open,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
 })();
