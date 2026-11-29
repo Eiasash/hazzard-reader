@@ -10,7 +10,7 @@ Combine a detailed history with a comprehensive examination; obtain collateral h
 
 Slower processing and retrieval can accompany aging, while new learning remains possible. Delayed word recall helps distinguish cognitive impairment from normal aging (<a href="?chapter=9#p134">p134</a>).
 
-Distal vibration loss, reduced Achilles reflexes and restricted upward gaze may occur with aging; mild muscle wasting without focal signs need not signify disease (<a href="?chapter=9#p133">p133</a>–<a href="?chapter=9#p134">134</a>).
+Distal vibration loss, reduced Achilles reflexes and restricted upward gaze may occur with aging; mild muscle wasting without weakness or focal neurologic signs need not signify disease (<a href="?chapter=9#p133">p133</a>–<a href="?chapter=9#p134">134</a>).
 
 An extensor plantar response is not normal aging: it indicates upper motor neuron pathology (<a href="?chapter=9#p133">p133</a>–<a href="?chapter=9#p134">134</a>).
 

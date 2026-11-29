@@ -30,9 +30,7 @@ Prostate cancer remains the most common noncutaneous malignancy diagnosed in Ame
 
 The only undisputed risk factors for prostate cancer are older age, African-American race, and positive family history. Prostate cancer is generally a disease of older men; risk increases exponentially with age, with a median age at presentation of 66 years. More than half of prostate cancer diagnoses and 90% of prostate cancer deaths occur in men older than 65. The incidence rates of the disease among African-American men are higher than rates for men in any other racial or ethnic background. African-American men are more likely to be diagnosed with prostate cancer and to die from it than their White counterparts. The estimated lifetime risk of prostate cancer is 17.6% for White and 20.6% for African-Americans, while the estimated lifetime risk of death is 2.8% and 4.7%. Early-onset prostate cancer may be inherited in an autosomal dominant fashion. Approximately 10% of all prostate cancer cases are hereditary, with an onset 6 to 7 years earlier than nonhereditary cases. Several germline mutations such as BRCA1/2, HOXB13, or ATM may also identify families at high risk. BRCA1/2 germline mutations are present in up to 6% of unselected prostate cancer patients. The prospective Identification of Men With a Genetic Predisposition to Prostate Cancer targeted screening study confirmed a higher incidence of prostate cancer, at a younger age and with more clinically significant tumors, only in BRCA2 mutation carriers compared with noncarriers.
 
-Additional factors such as diet, obesity, hormones, inflammation and sexually transmitted diseases, and occupational exposure have all been implicated in prostate carcinogenesis, but without consistent results. Dietary fat may be a risk factor for prostate cancer. Multiple epidemiologic, case-control, and cohort studies have suggested a moderate-to-strong increased risk of developing prostate cancer, particularly advanced disease, associated with total dietary fat, saturated fat, α-linolenic fatty acid, and cooked red meat. Two large prospective studies and a smaller case-control study suggest that fish intake may be
-
-protective, possibly owing to marine omega-3 fatty acids—known antagonists of arachidonic acid, which suppress the production of proinflammatory cytokines. Evidence for the association with dietary fat is further correlated with worldwide incidence patterns; prostate cancer is more common in the United States and northern European countries and is relatively rare in Asia and Africa. When Asian men migrate to the West and change from a low-fat to a high-fat diet, their risk of prostate cancer increases. However, many of the men migrating from low-fat diet areas also consume green tea and soy products, which contain isoflavones and estrogen that may act as antioxidants and chemoprotectants against prostate-specific carcinogenesis. There appears to be an inverse relationship between soy intake and prostate cancer risk.
+Additional factors such as diet, obesity, hormones, inflammation and sexually transmitted diseases, and occupational exposure have all been implicated in prostate carcinogenesis, but without consistent results. Dietary fat may be a risk factor for prostate cancer. Multiple epidemiologic, case-control, and cohort studies have suggested a moderate-to-strong increased risk of developing prostate cancer, particularly advanced disease, associated with total dietary fat, saturated fat, α-linolenic fatty acid, and cooked red meat. Two large prospective studies and a smaller case-control study suggest that fish intake may be protective, possibly owing to marine omega-3 fatty acids—known antagonists of arachidonic acid, which suppress the production of proinflammatory cytokines. Evidence for the association with dietary fat is further correlated with worldwide incidence patterns; prostate cancer is more common in the United States and northern European countries and is relatively rare in Asia and Africa. When Asian men migrate to the West and change from a low-fat to a high-fat diet, their risk of prostate cancer increases. However, many of the men migrating from low-fat diet areas also consume green tea and soy products, which contain isoflavones and estrogen that may act as antioxidants and chemoprotectants against prostate-specific carcinogenesis. There appears to be an inverse relationship between soy intake and prostate cancer risk.
 
 There is no consistent association between obesity and prostate cancer incidence. However, there are associations between obesity and aggressive prostate cancer, recurrence after primary therapy, and death from prostate cancer.
 
@@ -44,9 +42,7 @@ A diet rich in fruits and vegetables is associated with reduced risk for several
 
 Although it seems intuitive that testosterone levels may influence the incidence of prostate cancer, no evidence confirms this association. Dihydrotestosterone, the active hormone produced from the conversion of testosterone by the enzyme 5α-reductase, is associated in some studies with increased risk. A prospective, population-based study of 1156 men showed no correlation between 17 different hormones and prostate cancer development, with the possible exception of androstanediol glucuronide. Importantly, no dose-response relationships were seen, suggesting that serum hormone levels may not be useful even in risk stratification.
 
-There is some evidence that chronic inflammation may increase prostate cancer risk. One meta-analysis of 11 studies on prostatitis and prostate cancer showed an overall relative risk of 1.6. A prospective study of men without biopsy indication (PCPT participants who had a negative end-of-study biopsy and who subsequently enrolled in the SELECT) demonstrated that benign tissue inflammation was positively associated with prostate cancer. Population studies have suggested an increased risk of prostate cancer in patients with sexually transmitted diseases (STDs), including syphilis, recurrent gonorrhea, human papilloma
-
-virus (HPV), and HIV. A meta-analysis of 17 studies of prostate cancer and sexual patterns suggested that an increased number of sexual partners is associated with an increased prostate cancer risk, possibly through an increased exposure to STDs. There are currently no strong data to suggest a link between benign prostate hypertrophy (BPH) and prostate cancer risk.
+There is some evidence that chronic inflammation may increase prostate cancer risk. One meta-analysis of 11 studies on prostatitis and prostate cancer showed an overall relative risk of 1.6. A prospective study of men without biopsy indication (PCPT participants who had a negative end-of-study biopsy and who subsequently enrolled in the SELECT) demonstrated that benign tissue inflammation was positively associated with prostate cancer. Population studies have suggested an increased risk of prostate cancer in patients with sexually transmitted diseases (STDs), including syphilis, recurrent gonorrhea, human papilloma virus (HPV), and HIV. A meta-analysis of 17 studies of prostate cancer and sexual patterns suggested that an increased number of sexual partners is associated with an increased prostate cancer risk, possibly through an increased exposure to STDs. There are currently no strong data to suggest a link between benign prostate hypertrophy (BPH) and prostate cancer risk.
 
 ## PREVENTION
 
@@ -106,7 +102,7 @@ After an initial diagnosis of prostate cancer, treatment decisions should take i
 
 ![Figure 90-1](hazzard8e_ch90_figure-90-1_p1413.webp)
 
-*Figure 90-1. Prostate cancer evaluation and management flowchart. ADT, androgen deprivation therapy; PSA, prostate-specific antigen; RP, radical prostatectomy; RT, radiation therapy.. Printed p. 1413.*
+*Figure 90-1. Prostate cancer evaluation and management flowchart. ADT, androgen deprivation therapy; PSA, prostate-specific antigen; RP, radical prostatectomy; RT, radiation therapy. Printed p. 1413.*
 
 <a id="p1414"></a>**[p. 1414]**
 
@@ -114,9 +110,7 @@ Watchful Waiting The concept of observation or watchful waiting involves deferri
 
 > Current practice (not the book): AUA/ASTRO recommends watchful waiting for asymptomatic patients with limited life expectancy, assessed individually. A remaining life expectancy of at least five years is not the qualifying criterion. [AUA](https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf).
 
-Active Surveillance Active surveillance or expectant management differs from watchful waiting in the intensity of monitoring and the expectation of delayed but successful definitive, potentially curative therapy. This strategy is based on the observation that there is tremendous heterogeneity in the natural history of prostate cancer, and a significant number of men may be “overdiagnosed” in the sense that diagnosis and treatment may not improve either QoL or survival. The selection criteria for active surveillance remain controversial, so should be made by the patient with his urologist. Active surveillance involves regular monitoring with PSA every 3 months, clinical examination with DRE every 6 months, and repeat biopsies as warranted by PSA and DRE (which can occur as frequently as once a year). An increase in PSA velocity (doubling time fewer than 3 years), primary Gleason pattern of 4 or 5 on repeat biopsy, or an increased number or extent of positive biopsy cores suggests progression of disease, and intervention with appropriately selected therapy should be initiated. Many experts feel that this is a reasonable approach for men with low-risk disease and may represent a practical compromise between radical treatment for all patients and watchful waiting with palliative treatment only (a strategy that undertreats aggressive disease). Although active surveillance may avoid overtreatment and allow patients to maintain their baseline QoL, the strategy carries with it a risk of local or metastatic
-
-progression before active treatment is initiated. It is important, therefore, that patients are made aware that even the most careful monitoring may miss the window for administering curative therapy.
+Active Surveillance Active surveillance or expectant management differs from watchful waiting in the intensity of monitoring and the expectation of delayed but successful definitive, potentially curative therapy. This strategy is based on the observation that there is tremendous heterogeneity in the natural history of prostate cancer, and a significant number of men may be “overdiagnosed” in the sense that diagnosis and treatment may not improve either QoL or survival. The selection criteria for active surveillance remain controversial, so should be made by the patient with his urologist. Active surveillance involves regular monitoring with PSA every 3 months, clinical examination with DRE every 6 months, and repeat biopsies as warranted by PSA and DRE (which can occur as frequently as once a year). An increase in PSA velocity (doubling time fewer than 3 years), primary Gleason pattern of 4 or 5 on repeat biopsy, or an increased number or extent of positive biopsy cores suggests progression of disease, and intervention with appropriately selected therapy should be initiated. Many experts feel that this is a reasonable approach for men with low-risk disease and may represent a practical compromise between radical treatment for all patients and watchful waiting with palliative treatment only (a strategy that undertreats aggressive disease). Although active surveillance may avoid overtreatment and allow patients to maintain their baseline QoL, the strategy carries with it a risk of local or metastatic progression before active treatment is initiated. It is important, therefore, that patients are made aware that even the most careful monitoring may miss the window for administering curative therapy.
 
 ### Local Therapy: Surgery, Radiation, or Brachytherapy
 
@@ -136,9 +130,7 @@ Although there are no good randomized data comparing local treatment modalities,
 
 Primary Androgen Deprivation Patients with unfavorable prognostic factors, or those patients who are not interested in the risk-benefit ratio of local therapy, may choose primary hormonal therapy. Approximately 12.5% of the 3486 men in the Prostate Cancer Outcomes Study chose hormonal treatment as initial therapy, considered to be a surprisingly high number. Clearly, there is no chance of cure with this modality, but for some patients the risk of relapse may be too high to pursue aggressive local therapy. There is also scant evidence about the outcomes associated with this approach. In the European Association of Urology (EAU) guideline, ADT monotherapy is not recommended for asymptomatic patients. In patients with locally advanced disease, ADT monotherapy is only recommended for those patients unwilling or unable to receive any form of local treatment if they have a PSA-doubling time of less than 12 months and a PSA value of greater than 50 ng/mL, a poorly differentiated tumor, or troublesome local disease-related symptoms.
 
-Adjuvant Therapy At this time, there is no standard adjuvant chemotherapy for patients at high-risk of recurrence, although there are
-
-several intergroup trials examining the role of adjuvant chemotherapy with both RP and EBRT. Adjuvant hormonal therapy, as noted earlier, is now standard of care with EBRT in patients with intermediate- and high-risk disease; after RP, it is recommended only for patients with node-positive disease. Patients whose PSA levels do not fall to an undetectable level after surgery should be evaluated for adjuvant salvage therapy, including EBRT with or without ADT, or ADT alone.
+Adjuvant Therapy At this time, there is no standard adjuvant chemotherapy for patients at high-risk of recurrence, although there are several intergroup trials examining the role of adjuvant chemotherapy with both RP and EBRT. Adjuvant hormonal therapy, as noted earlier, is now standard of care with EBRT in patients with intermediate- and high-risk disease; after RP, it is recommended only for patients with node-positive disease. Patients whose PSA levels do not fall to an undetectable level after surgery should be evaluated for adjuvant salvage therapy, including EBRT with or without ADT, or ADT alone.
 
 ## POSTTREATMENT SURVEILLANCE
 
@@ -156,7 +148,7 @@ Patients with a rising PSA and no clinical, symptomatic, or radiographic evidenc
 
 PSA at the time of recurrence and the PSA-doubling time. PSA-doubling time has been shown to be a useful parameter for monitoring patients and deciding when to initiate treatment after biochemical recurrence. PSA-doubling time of fewer than or equal to 3 months predicts cancer-specific mortality among patients with biochemical recurrence after either RP or EBRT.
 
-Salvage Local Therapy Approximately 20% to 25% of men with local recurrence postprostatectomy can be cured with early salvage EBRT. Several factors predict long-term response to salvage ERBT: Gleason score less than or equal to 7, positive surgical margins at RP, negative nodal or seminal vesicle involvement, and post-RP PSA kinetics consistent with local failure. Patients who recur immediately after definitive radiation therapy are candidates for ADT, observation, or, in selected cases, salvage prostatectomy.
+Salvage Local Therapy Approximately 20% to 25% of men with local recurrence postprostatectomy can be cured with early salvage EBRT. Several factors predict long-term response to salvage ERBT *[sic — the book's own text, pp. 1414–1416, gives EBRT]*: Gleason score less than or equal to 7, positive surgical margins at RP, negative nodal or seminal vesicle involvement, and post-RP PSA kinetics consistent with local failure. Patients who recur immediately after definitive radiation therapy are candidates for ADT, observation, or, in selected cases, salvage prostatectomy.
 
 ## ADVANCED DISEASE
 
@@ -164,9 +156,7 @@ A positive bone scan and pain in a weightbearing area correlating to the scan sh
 
 ### Hormonal Therapy
 
-First-line hormonal therapy Patients with advanced disease at presentation, or patients who relapse after definitive local therapy are initially treated with some form of ADT. The timing of hormonal therapy for a biochemical recurrence after definitive therapy is controversial. Early initiation of
-
-ADT in these patients reduced prostate cancer–specific mortality (17% relative risk) when compared to symptom-driven initiation. However, overall mortality was similar in both groups. Without clear guidelines, ADT is typically initiated based on PSA-doubling time, Gleason score, and patient preferences. Hormonal therapy for patients with advanced disease is usually initiated at presentation.
+First-line hormonal therapy Patients with advanced disease at presentation, or patients who relapse after definitive local therapy are initially treated with some form of ADT. The timing of hormonal therapy for a biochemical recurrence after definitive therapy is controversial. Early initiation of ADT in these patients reduced prostate cancer–specific mortality (17% relative risk) when compared to symptom-driven initiation. However, overall mortality was similar in both groups. Without clear guidelines, ADT is typically initiated based on PSA-doubling time, Gleason score, and patient preferences. Hormonal therapy for patients with advanced disease is usually initiated at presentation.
 
 The goal of ADT is to decrease the level of testosterone available to potentiate growth of the prostate cancer cells. A variety of treatments can achieve this goal; Table 90-3 outlines the spectrum of drugs, which either alone or in combination are used as ADT. Currently, the majority of men on ADT are treated with luteinizing hormone–releasing hormone (LHRH) agonists or antagonists alone (monotherapy) or in combination with an antiandrogen (combined androgen blockade). Although some physicians routinely use combination therapy, others prefer LHRH monotherapy, and there are no clear data showing benefit of one strategy over the other. Patients with known metastatic disease, however, need to be on an antiandrogen for at least 30 days, starting 7 to 10 days prior to initiation of LHRH agonist therapy to avoid the initial testosterone flare associated with LHRH therapy.
 
@@ -184,9 +174,7 @@ Patients with decreased testosterone caused by orchiectomy or ADT also have a si
 
 Intermittent androgen deprivation Intermittent androgen blockade has been advocated as a way to decrease side effects from ADT and also to, potentially, increase the time to androgen independence. With this strategy, patients are cycled on and off hormonal therapy based on PSA response. Once patients achieve an undetectable PSA in response to ADT, they are taken off therapy and monitored; treatment is reinitiated based on absolute PSA value and/or PSA-doubling time. Two prospective trials found that intermittent therapy was noninferior to continuous treatment for the primary outcome of overall survival. Additionally, QoL indicators were better in the intermittent treatment group in one trial.
 
-Second-line hormonal therapy Castration-resistant prostate cancer (CRPC) is defined as a rising PSA (or radiographic progression) with a castrate level of serum testosterone (< 50 ng/dL) and after withdrawal or addition of an antiandrogen. For instance, if the CRPC patient is receiving combined androgen blockade (ie, a gonadotropin-releasing
-
-hormone [GnRH] agonist and antiandrogen), the next step is antiandrogen withdrawal. The maximum duration of response is approximately 5 months. To date, there have been no identified predictors of androgen withdrawal response, although a longer duration of treatment with flutamide has been associated with response in two larger trials.
+Second-line hormonal therapy Castration-resistant prostate cancer (CRPC) is defined as a rising PSA (or radiographic progression) with a castrate level of serum testosterone (< 50 ng/dL) and after withdrawal or addition of an antiandrogen. For instance, if the CRPC patient is receiving combined androgen blockade (ie, a gonadotropin-releasing hormone [GnRH] agonist and antiandrogen), the next step is antiandrogen withdrawal. The maximum duration of response is approximately 5 months. To date, there have been no identified predictors of androgen withdrawal response, although a longer duration of treatment with flutamide has been associated with response in two larger trials.
 
 Since 2010, there have been several new antineoplastic agents that have shown a survival benefit in metastatic CRPC (mCRPC). In the majority of instances, a medical oncologist will manage the treatment regimens described below. However, recognizing the side effects of each treatment is paramount in the care provided by the geriatrician, which may require a dose adjustment or cessation of therapy. Abiraterone acetate and enzalutamide are approved for the treatment of mCRPC, both of which target androgen signaling. Abiraterone acetate is an irreversible inhibitor of the cytochrome P450 isoform-17 (CYP17), a key enzyme for androgen synthesis in the testes and adrenal glands. The precursor to abiraterone acetate, ketoconazole, can inhibit multiple P450 enzymes resulting in off-target effects and toxicities. In combination with prednisone, abiraterone acetate increases overall survival. Its ability to inhibit androgen synthesis can lead to mineralocorticoid excess, resulting in edema (31%), hypokalemia (17%), and hypertension (10%). Less common side effects are LFT elevations and cardiac abnormalities (tachycardia, atrial fibrillation). In addition to the survival benefit, abiraterone acetate delayed the use of opioids for pain and skeletal-related events. Enzalutamide, apalutamide and darolutamide are androgen receptor antagonists, which prevent androgen from binding to the receptor and also inhibit nuclear translocation of the receptor. Similar to abiraterone acetate, enzalutamide increased overall survival regardless of chemotherapy status. Common side effects include fatigue, headaches, and hot flashes. Seizures were observed in approximately 1% of patients so these drugs should be used with caution in patients with a known seizure disorder. Since enzalutamide is used without prednisone, the side effects of mineralocorticoid excess are not seen. The most effective sequence of abiraterone acetate and enzalutamide is not known and may be dictated by the side effect profile of each medication or physician preference.
 
@@ -204,13 +192,11 @@ Radium-223 Radium-223 dichloride is an α-particle emitter, and it is the only b
 
 Sipuleucel-T Sipuleucel-T was the first active cellular immunostimulant approved as a first-line therapy for non- to minimally symptomatic mCRPC. Mononuclear blood cells are harvested through leukapheresis. Antigen-presenting cells are activated with the antigen prostatic acid phosphatase and granulocyte-macrophage colony-stimulating factor ex vivo. The autologous, activated product is reinfused three times. One sipuleucel-T trial demonstrated a 4.1-month increase in survival. However, no PSA decline was observed, and there was no difference in the progression-free survival (PFS) in the treatment group compared to placebo.
 
-Poly (ADP Ribose) Polymerase Inhibitors Poly (ADP ribose) polymerase (PARP) inhibitors have shown high rates of response in men with somatic and/
-
-or germline homologous recombination repair (HRR) deficiency. There are two PARP inhibitors that have been approved by the US FDA. Olaparib is approved for patients with deleterious or suspected deleterious germline or somatic HRR gene-mutated mCRPC, who have progressed following prior treatment with enzalutamide or abiraterone. The most common adverse events of olaparib are anemia, nausea, decreased appetite, and fatigue. Rucaparib is approved for patients with a germline and/or somatic deleterious BRCA mutation-associated mCRPC who have been treated with AR-directed therapy and a taxane-based chemotherapy.
+Poly (ADP Ribose) Polymerase Inhibitors Poly (ADP ribose) polymerase (PARP) inhibitors have shown high rates of response in men with somatic and/or germline homologous recombination repair (HRR) deficiency. There are two PARP inhibitors that have been approved by the US FDA. Olaparib is approved for patients with deleterious or suspected deleterious germline or somatic HRR gene-mutated mCRPC, who have progressed following prior treatment with enzalutamide or abiraterone. The most common adverse events of olaparib are anemia, nausea, decreased appetite, and fatigue. Rucaparib is approved for patients with a germline and/or somatic deleterious BRCA mutation-associated mCRPC who have been treated with AR-directed therapy and a taxane-based chemotherapy.
 
 ## SUPPORTIVE CARE
 
-Bisphosphonates/RANKL Inhibitors Bisphosphonates are synthetic analogues of inorganic pyrophosphates with high avidity for calcium and areas of bone mineralization (see Chapter 51 for a full discussion of these drugs). Although various bisphosphonates have been tested in multiple clinical trials in the setting of advanced prostate cancer, only zoledronic acid- has a demonstrated effect on bone metastases in this population. Intravenous zoledronic acid is generally well tolerated, though patients should have regular creatinine assessment as renal insufficiency is a contraindication for zoledronic acid and renal toxicity is a known, but relatively uncommon, side effect. In addition, bisphosphonate use is rarely associated with osteonecrosis of the jaw—so patients should have a dental examination prior to initiating therapy, and clinicians should ask patients regularly about their dental health.
+Bisphosphonates/RANKL Inhibitors Bisphosphonates are synthetic analogues of inorganic pyrophosphates with high avidity for calcium and areas of bone mineralization (see Chapter 51 for a full discussion of these drugs). Although various bisphosphonates have been tested in multiple clinical trials in the setting of advanced prostate cancer, only zoledronic acid- *[sic — stray hyphen in printed book]* has a demonstrated effect on bone metastases in this population. Intravenous zoledronic acid is generally well tolerated, though patients should have regular creatinine assessment as renal insufficiency is a contraindication for zoledronic acid and renal toxicity is a known, but relatively uncommon, side effect. In addition, bisphosphonate use is rarely associated with osteonecrosis of the jaw—so patients should have a dental examination prior to initiating therapy, and clinicians should ask patients regularly about their dental health.
 
 As both increasing age and ADT place men at higher risk of osteoporosis, bisphosphonates may also be useful in prevention of secondary fractures in this population. Furthermore, bone is a major target for prostate cancer metastases. Thus, bone protection should be paramount, especially in the early stages of the disease. Zoledronic acid is commonly used in the outpatient setting in patients with bone metastases.
 
@@ -226,70 +212,64 @@ Palliative Radiation and Systemic Radioisotopes Palliative radiation therapy can
 
 ## FURTHER READING
 
-Andriole GL, Crawford ED, Grubb RL 3rd, et al. Mortal-
+Andriole GL, Crawford ED, Grubb RL 3rd, et al. Mortality results from a randomized prostate-cancer screening trial. N Engl J Med. 2009;360(13):1310–1319.
 
-ity results from a randomized prostate-cancer screening trial. N Engl J Med. 2009;360(13):1310–1319. Aus G, Robinson D, Rosell J, et al. South-East Region Prostate
+Aus G, Robinson D, Rosell J, et al. South-East Region Prostate Cancer Group. Survival in prostate carcinoma—outcomes from a prospective, population-based cohort of 8887 men with up to 15 years of follow-up: results from three countries in the population-based National Prostate Cancer Registry of Sweden. Cancer. 2005;103(5):943–951.
 
-Cancer Group. Survival in prostate carcinoma—outcomes from a prospective, population-based cohort of 8887 men with up to 15 years of follow-up: results from three countries in the population-based National Prostate Cancer Registry of Sweden. Cancer. 2005;103(5):943–951. Barrington WE, Schenk JM, Etzioni R, et al. Difference in
+Barrington WE, Schenk JM, Etzioni R, et al. Difference in association of obesity with prostate cancer risk between US African American and non-Hispanic white men in the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA Oncol. 2015;1(3):342–349.
 
-association of obesity with prostate cancer risk between US African American and non-Hispanic white men in the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA Oncol. 2015;1(3):342–349. Cornford P, van den Bergh RC, Briers E, et al. EAU-EANM-
+Cornford P, van den Bergh RC, Briers E, et al. EAU-EANM-ESTRO-ESUR-SIOG Guidelines on Prostate Cancer. Part II-2020 update: treatment of relapsing and metastatic prostate cancer. Eur Urol. 2021;79(2):263–282.
 
-ESTRO-ESUR-SIOG Guidelines on Prostate Cancer. Part II-2020 update: treatment of relapsing and metastatic prostate cancer. Eur Urol. 2021;79(2):263–282. Crook JM, O’Callaghan CJ, Duncan G, et al. Intermittent
+Crook JM, O’Callaghan CJ, Duncan G, et al. Intermittent androgen suppression for rising PSA level after radiotherapy. N Engl J Med. 2012;367(10):895–903.
 
-androgen suppression for rising PSA level after radiotherapy. N Engl J Med. 2012;367(10):895–903. de Bono J, Mateo J, Fizazi K, et al. Olaparib for meta-
+de Bono J, Mateo J, Fizazi K, et al. Olaparib for metastatic castration-resistant prostate cancer. N Engl J Med. 2020;382:2091–2102.
 
-static castration-resistant prostate cancer. N Engl J Med. 2020;382:2091–2102. Epstein JI, Egevad L, Amin MB, Delahunt B, Srigley JR,
+Epstein JI, Egevad L, Amin MB, Delahunt B, Srigley JR, Humphrey PA. The 2014 International Society of Urological Pathology (ISUP) consensus conference on Gleason grading of prostatic carcinoma: definition of grading patterns and proposal for a new grading system. Am J Surg Pathol. 2016;40:244–252.
 
-Humphrey PA. The 2014 International Society of Urological Pathology (ISUP) consensus conference on Gleason grading of prostatic carcinoma: definition of grading patterns and proposal for a new grading system. Am J Surg Pathol. 2016;40:244–252. Fenton JJ, Weyrich MS, Durbin S, Liu Y, Bang H,
+Fenton JJ, Weyrich MS, Durbin S, Liu Y, Bang H, Melnikow J. Prostate-specific antigen-based screening for prostate cancer: evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2018;319:1914–1931.
 
-Melnikow J. Prostate-specific antigen-based screening for prostate cancer: evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2018;319:1914–1931. Fizazi K, Shore N, Tammela TL, et al. Darolutamide in non-
+Fizazi K, Shore N, Tammela TL, et al. Darolutamide in nonmetastatic, castration-resistant prostate cancer. N Engl J Med. 2019;380:1235–1246.
 
-metastatic, castration-resistant prostate cancer. N Engl J Med. 2019;380:1235–1246. Hofman MS, Lawrentschuk N, Francis RJ, et al. Prostate-
+Hofman MS, Lawrentschuk N, Francis RJ, et al. Prostate-specific membrane antigen PET-CT in patients with high-risk prostate cancer before curative-intent surgery or radiotherapy (proPSMA): a prospective, randomised, multicentre study. Lancet. 2020;395:1208–1216.
 
-specific membrane antigen PET-CT in patients with high-risk prostate cancer before curative-intent surgery or radiotherapy (proPSMA): a prospective, randomised, multicentre study. Lancet. 2020;395:1208–1216. Hoskin P, Sartor O, O’Sullivan JM, et al. Efficacy and safety
+Hoskin P, Sartor O, O’Sullivan JM, et al. Efficacy and safety of radium-223 dichloride in patients with castration-resistant prostate cancer and symptomatic bone metastases, with or without previous docetaxel use: a prespecified subgroup analysis from the randomised, double-blind, phase 3 ALSYMPCA trial. Lancet Oncol. 2014;15:1397–1406.
 
-of radium-223 dichloride in patients with castration-resistant prostate cancer and symptomatic bone metastases, with or without previous docetaxel use: a prespecified subgroup analysis from the randomised, double-blind, phase 3 ALSYMPCA trial. Lancet Oncol. 2014;15:1397–1406. Hugosson J, Roobol MJ, Mansson M, et al. A 16-yr follow-up
+Hugosson J, Roobol MJ, Mansson M, et al. A 16-yr follow-up of the European randomized study of screening for prostate cancer. Eur Urol. 2019;76:43–51.
 
-of the European randomized study of screening for prostate cancer. Eur Urol. 2019;76:43–51. Hussain M, Fizazi K, Saad F, et al. Enzalutamide in men
+Hussain M, Fizazi K, Saad F, et al. Enzalutamide in men with nonmetastatic, castration-resistant prostate cancer. N Engl J Med. 2018;378:2465–2474.
 
-with nonmetastatic, castration-resistant prostate cancer. N Engl J Med. 2018;378:2465–2474. Kantoff PW, Higano CS, Shore ND, et al. Sipuleucel-T
+Kantoff PW, Higano CS, Shore ND, et al. Sipuleucel-T immunotherapy for castration-resistant prostate cancer. N Engl J Med. 2010;363(5):411–422.
 
-immunotherapy for castration-resistant prostate cancer. N Engl J Med. 2010;363(5):411–422. Klein EA, Thompson IM Jr, Tangen CM, et al. Vitamin E
+Klein EA, Thompson IM Jr, Tangen CM, et al. Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA. 2011;306(14):1549–1556.
 
-and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA. 2011;306(14):1549–1556. Martin RM, Donovan JL, Turner EL, et al. Effect of a
-
-low-intensity PSA-based screening intervention on prostate cancer mortality: the CAP randomized clinical trial. JAMA. 2018;319:883–895.
+Martin RM, Donovan JL, Turner EL, et al. Effect of a low-intensity PSA-based screening intervention on prostate cancer mortality: the CAP randomized clinical trial. JAMA. 2018;319:883–895.
 
 <a id="p1420"></a>**[p. 1420]**
 
-Mottet N, van den Bergh RC, Briers E, et al. EAU-
+Mottet N, van den Bergh RC, Briers E, et al. EAU-EANM-ESTRO-ESUR-SIOG Guidelines on Prostate Cancer—2020 Update. Part 1: screening, diagnosis, and local treatment with curative intent. Eur Urol. 2021; 79(2):243–262.
 
-EANM-ESTRO-ESUR-SIOG Guidelines on Prostate Cancer—2020 Update. Part 1: screening, diagnosis, and local treatment with curative intent. Eur Urol. 2021; 79(2):243–262. Neal DE, Metcalfe C, Donovan JL, et al. Ten-year mortality,
+Neal DE, Metcalfe C, Donovan JL, et al. Ten-year mortality, disease progression, and treatment-related side effects in men with localised prostate cancer from the ProtecT randomised controlled trial according to treatment received. Eur Urol. 2020;77:320–330.
 
-disease progression, and treatment-related side effects in men with localised prostate cancer from the ProtecT randomised controlled trial according to treatment received. Eur Urol. 2020;77:320–330. Nicolosi P, Ledet E, Yang S, et al. Prevalence of germline
+Nicolosi P, Ledet E, Yang S, et al. Prevalence of germline variants in prostate cancer and implications for current genetic testing guidelines. JAMA Oncol. 2019;5:523–528.
 
-variants in prostate cancer and implications for current genetic testing guidelines. JAMA Oncol. 2019;5:523–528. Nyberg T, Frost D, Barrowdale D, et al. Prostate cancer risks
+Nyberg T, Frost D, Barrowdale D, et al. Prostate cancer risks for male BRCA1 and BRCA2 mutation carriers: a prospective cohort study. Eur Urol. 2020;77:24–35.
 
-for male BRCA1 and BRCA2 mutation carriers: a prospective cohort study. Eur Urol. 2020;77:24–35. Palapattu GS, Sutcliffe S, Bastian PJ, et al. Prostate carcino-
+Palapattu GS, Sutcliffe S, Bastian PJ, et al. Prostate carcinogenesis and inflammation: emerging insights. Carcinogenesis. 2004;26:1170–1181.
 
-genesis and inflammation: emerging insights. Carcinogenesis. 2004;26:1170–1181. Pienta K, Bradley D. Mechanisms underlying the devel-
+Pienta K, Bradley D. Mechanisms underlying the development of androgen-independent prostate cancer. Clin Cancer Res. 2006;12(6):1665–1671.
 
-opment of androgen-independent prostate cancer. Clin Cancer Res. 2006;12(6):1665–1671. Potosky AL, Knopf K, Clegg LX, et al. Quality-of-life out-
+Potosky AL, Knopf K, Clegg LX, et al. Quality-of-life outcomes after primary androgen deprivation therapy: results from the prostate cancer outcomes study. J Clin Oncol. 2001;17:3750–3757.
 
-comes after primary androgen deprivation therapy: results from the prostate cancer outcomes study. J Clin Oncol. 2001;17:3750–3757. Rouviere O, Puech P, Renard-Penna R, et al. Use of prostate sys-
+Rouviere O, Puech P, Renard-Penna R, et al. Use of prostate systematic and targeted biopsy on the basis of multiparametric MRI in biopsy-naive patients (MRI-FIRST): a prospective, multicentre, paired diagnostic study. Lancet Oncol. 2019;20:100–109.
 
-tematic and targeted biopsy on the basis of multiparametric
+Ryan CJ, Smith MR, de Bono JS, et al. Abiraterone in metastatic prostate cancer without previous chemotherapy. N Engl J Med. 2013;368(2):138–148.
 
-MRI in biopsy-naive patients (MRI-FIRST): a prospective, multicentre, paired diagnostic study. Lancet Oncol. 2019;20:100–109. Ryan CJ, Smith MR, de Bono JS, et al. Abiraterone in met-
+Saad F, Gleason DM, Murray R, et al. Long-term efficacy of zoledronic acid for the prevention of skeletal complications in patients with metastatic hormone-refractory prostate cancer. Zoledronic Acid Prostate Cancer Study Group. J Natl Cancer Inst. 2004;96:879–882.
 
-astatic prostate cancer without previous chemotherapy. N Engl J Med. 2013;368(2):138–148. Saad F, Gleason DM, Murray R, et al. Long-term efficacy
+Schroder FH, Hugosson J, Roobol MJ, et al. Screening and prostate-cancer mortality in a randomized European study. N Engl J Med. 2009;360(13):1320–1328.
 
-of zoledronic acid for the prevention of skeletal complications in patients with metastatic hormone-refractory prostate cancer. Zoledronic Acid Prostate Cancer Study Group. J Natl Cancer Inst. 2004;96:879–882. Schroder FH, Hugosson J, Roobol MJ, et al. Screening and
+Smith M, Parker C, Saad F, et al. Addition of radium-223 to abiraterone acetate and prednisone or prednisolone in patients with castration-resistant prostate cancer and bone metastases (ERA 223): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet Oncol. 2019; 20:408–419.
 
-prostate-cancer mortality in a randomized European study. N Engl J Med. 2009;360(13):1320–1328. Smith M, Parker C, Saad F, et al. Addition of radium-223
+Smith MR, Saad F, Chowdhury S, et al. Apalutamide treatment and metastasis-free survival in prostate cancer. N Engl J Med. 2018;378:1408–1418.
 
-to abiraterone acetate and prednisone or prednisolone in patients with castration-resistant prostate cancer and bone metastases (ERA 223): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet Oncol. 2019; 20:408–419. Smith MR, Saad F, Chowdhury S, et al. Apalutamide treat-
-
-ment and metastasis-free survival in prostate cancer. N Engl J Med. 2018;378:1408–1418. Tannock IF, de Wit R, Berry WR, et al. Docetaxel plus pred-
-
-nisone or mitoxantrone plus prednisone for advanced prostate cancer. N Engl J Med. 2004;351:1502–1512.
+Tannock IF, de Wit R, Berry WR, et al. Docetaxel plus prednisone or mitoxantrone plus prednisone for advanced prostate cancer. N Engl J Med. 2004;351:1502–1512.

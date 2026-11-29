@@ -72,9 +72,7 @@ Several randomized trials show that the routine use of screening mammography in 
 
 ## PRESENTATION
 
-Breast cancer usually presents either as a breast mass or a suspicious finding on a mammogram. The discovery of a breast mass in a postmenopausal woman requires prompt attention, as the majority of palpable masses in this age group are malignant and all require biopsy. Mammography can help define the nature of a mass and detect other nonpalpable lesions if present and should be performed when
-
-a breast mass is found. A small percent (up to 15%) of palpable breast cancers in women may not show on mammogram (false negatives) but require biopsy.
+Breast cancer usually presents either as a breast mass or a suspicious finding on a mammogram. The discovery of a breast mass in a postmenopausal woman requires prompt attention, as the majority of palpable masses in this age group are malignant and all require biopsy. Mammography can help define the nature of a mass and detect other nonpalpable lesions if present and should be performed when a breast mass is found. A small percent (up to 15%) of palpable breast cancers in women may not show on mammogram (false negatives) but require biopsy.
 
 Locally advanced breast cancer can present with axillary adenopathy (suggesting locoregional disease) or skin findings such as erythema, thickening, or dimpling of the overlying skin (peau d’orange), suggesting inflammatory breast cancer. Symptoms of metastatic breast cancer can be nonspecific (eg, weight loss, fatigue, or loss of appetite) or can depend on the organs involved, with the most common sites of involvement being the bone (eg, back or leg pain), liver (abdominal pain, nausea, jaundice), and lungs (eg, shortness of breath or cough).
 
@@ -92,9 +90,7 @@ For palpable or mammographically detected lesions, core needle biopsy is prefera
 
 only atypical hyperplasia may also contain in situ or invasive cancer when excised.
 
-The diagnosis of breast cancer is defined by the presence of malignant epithelial cells (carcinoma) on biopsy. When biopsy is diagnostic of malignancy, preoperative evaluation typically includes a complete history and physical examination, a complete blood count and chemistry profile, and a
-
-chest x-ray. Magnetic resonance imaging (MRI) of the breasts may also be helpful in the management of older women in specific settings but is not recommended for routine screening or diagnostic purposes. However, bilateral mammography should be performed on all patients during their diagnostic work-up to evaluate both the ipsilateral breast and the contralateral breast for other nonpalpable lesions.
+The diagnosis of breast cancer is defined by the presence of malignant epithelial cells (carcinoma) on biopsy. When biopsy is diagnostic of malignancy, preoperative evaluation typically includes a complete history and physical examination, a complete blood count and chemistry profile, and a chest x-ray. Magnetic resonance imaging (MRI) of the breasts may also be helpful in the management of older women in specific settings but is not recommended for routine screening or diagnostic purposes. However, bilateral mammography should be performed on all patients during their diagnostic work-up to evaluate both the ipsilateral breast and the contralateral breast for other nonpalpable lesions.
 
 ![Figure 89-3](hazzard8e_ch89_figure-89-3_p1398.webp)
 
@@ -106,7 +102,7 @@ chest x-ray. Magnetic resonance imaging (MRI) of the breasts may also be helpful
 
 Once a patient is diagnosed with breast cancer, specific receptor testing is performed and appropriate staging work-up is necessary to determine local and distant extent of disease.
 
-Breast Cancer Receptor Testing Newly diagnosed breast cancer must be tested for estrogen receptor (ER), PR, and overexpression of HER2 receptor status. This information is critical for both prognostic and therapeutic purpose because breast cancer is characterized into different subtypes by whether they express ER, PR, and HER2 receptors. The majority (80%) of cases are hormone receptor (ER and/or PR positive), followed by HER2 overexpression. ER-, PR-, and HER2-negative (triple-negative) cancers compromise approximately 10% of cases.
+Breast Cancer Receptor Testing Newly diagnosed breast cancer must be tested for estrogen receptor (ER), PR, and overexpression of HER2 receptor status. This information is critical for both prognostic and therapeutic purpose because breast cancer is characterized into different subtypes by whether they express ER, PR, and HER2 receptors. The majority (80%) of cases are hormone receptor (ER and/or PR positive), followed by HER2 overexpression. ER-, PR-, and HER2-negative (triple-negative) cancers compromise *[sic — comprise]* approximately 10% of cases.
 
 Staging The American Joint Committee on Cancer (AJCC) guidelines set the standard for breast cancer staging. This system categorizes the extent of malignancy according to the size of the primary lesion (T), the extent of nodal involvement (N), and the occurrence of metastasis (M). Tumor size (the largest diameter of the infiltrating component) and the extent of nodal involvement (the number positive) are determined from pathologic examination and are included in the pathology report and ascertainment of staging. Nodal assessment is done either by sentinel lymph node biopsy or by axillary dissection. Sentinel lymph node mapping and sampling is preferred as it allows identification and assessment of the one to four nodes most likely to contain cancer. If an axillary lymph node dissection is completed, a sample of at least six nodes (if possible) is ideal in order to reflect the prognosis accurately.
 
@@ -114,9 +110,7 @@ Most patients presenting with breast cancer have stage I or II disease (confined
 
 ## TREATMENT
 
-The vast majority of patients with newly diagnosed breast cancer in the United States have no evidence of metastatic disease. For these patients, the treatment approach depends on stage at presentation, prognostic receptor status, and, in
-
-some cases, biomarker testing. The general treatment principles of carcinoma in situ, early (nonmetastatic) breast cancer, and metastatic breast cancer will be reviewed here.
+The vast majority of patients with newly diagnosed breast cancer in the United States have no evidence of metastatic disease. For these patients, the treatment approach depends on stage at presentation, prognostic receptor status, and, in some cases, biomarker testing. The general treatment principles of carcinoma in situ, early (nonmetastatic) breast cancer, and metastatic breast cancer will be reviewed here.
 
 Carcinoma In Situ Ductal carcinoma in situ (DCIS) of the breast represents a heterogenous group of neoplastic lesions confined to the breast ducts. The goal of therapy for DCIS is to prevent the development of invasive cancer and therapeutic approaches include surgery, radiation therapy (RT), and adjuvant endocrine therapy. Mastectomy cures almost all patients, but breast-conserving procedures followed by breast irradiation are as effective for patients with smaller lesions. Axillary dissection or sentinel node biopsy finds metastases in less than 1% of patients and is generally not recommended. Excision alone, without local RT, may be appropriate for patients with lesions less than 2.5 cm with generous (> 1 cm) margins of normal tissue surrounding the in-situ component. Most DCIS lesions are ER- and PR-positive and clinical trials on tamoxifen have been shown to decrease the risk of recurrence and contralateral breast cancer in women with DCIS but without improvements in survival. For older women with DCIS, the risks of tamoxifen are likely to exceed the benefits in many women and we recommend consideration of tamoxifen use on an individual basis.
 
@@ -134,9 +128,7 @@ Mastectomy A mastectomy is indicated for patients who are not candidates for bre
 
 Axillary assessment Tumor size and axillary nodal status are the most consistent predictors of the risk of recurrence and key in making decisions about the risk/benefit ratio of adjuvant systemic treatment. The evaluation of the regional nodes depends on whether axillary involvement is suspected prior to surgery. For patients with clinically suspicious axillary nodes, a preoperative work-up including biopsy to confirm nodal involvement is recommended to determine the best surgical approach (eg, upfront axillary node dissection at the time of breast surgery) and whether neoadjuvant therapy should be considered. For patients with a clinically negative axillary examination, sentinel lymph node mapping and sampling at the time of surgery is recommended. When one or two sentinel lymph node(s) are positive (pathologically involved), further axillary dissection can be omitted without any detrimental effects on local recurrence or survival. For patients with three or more sentinel nodes involved, axillary dissection is indicated.
 
-In older women, the role of assessing axillary nodes is quite controversial because of the risk of arm morbidity. If adjuvant chemotherapy is not a consideration because of physician or patient choice, the risk of axillary dissection is not worth its prognostic yield, regardless of the primary tumor size. It is generally acceptable to omit axillary assessment in older women (age 70 or older) with small (2 cm
-
-or less), clinically node-negative, ER-positive breast cancer, who will take adjuvant endocrine therapy for at least 5 years.
+In older women, the role of assessing axillary nodes is quite controversial because of the risk of arm morbidity. If adjuvant chemotherapy is not a consideration because of physician or patient choice, the risk of axillary dissection is not worth its prognostic yield, regardless of the primary tumor size. It is generally acceptable to omit axillary assessment in older women (age 70 or older) with small (2 cm or less), clinically node-negative, ER-positive breast cancer, who will take adjuvant endocrine therapy for at least 5 years.
 
 Breast reconstruction For older women who have had a mastectomy, breast reconstruction represents another option for restoring body image. Many physicians, because of personal bias, are unlikely to discuss reconstruction with older patients. However, this procedure can be done safely in older patients and should be discussed, with subsequent surgical consultation if desired.
 
@@ -158,15 +150,13 @@ Systemic therapy refers to the medical treatment of breast cancer using chemothe
 
 cause of death for women with breast cancer by stage of disease and Figure 89-5 shows the overall survival of older women by breast cancer stage. As demonstrated in these figures, women, and in particular older women, mostly die of non–breast cancer causes in the setting of early-stage disease. Treatment considerations should therefore be individualized based on general prognostic tumor-related markers (biology and extent of disease), global health status (providing information on life expectancy and treatment tolerance), and patient preference, and not on chronological age.
 
-Chemotherapy Adjuvant chemotherapy is generally recommended for older women who are fit and where chemotherapy in addition to other treatment will improve survival by at least a few percent. Data suggest that standard combination regimens (two or more chemotherapy drugs) are efficacious in older patients, with acceptable toxicity. Indeed, studies have shown a survival benefit for women aged 50 to
-
-70 with regimens that are also well tolerated in healthy women older than 70 years. However, prior to making decisions regarding chemotherapy, a risk-stratified approach should be done to take into account patient and tumor characteristics to select which older patients should receive adjuvant chemotherapy. The decision to proceed with adjuvant chemotherapy is thus chosen on the basis of the risk to benefit ratio: the anticipated risk reduction for metastatic disease is weighed against the risk of toxicity from treatment.
+Chemotherapy Adjuvant chemotherapy is generally recommended for older women who are fit and where chemotherapy in addition to other treatment will improve survival by at least a few percent. Data suggest that standard combination regimens (two or more chemotherapy drugs) are efficacious in older patients, with acceptable toxicity. Indeed, studies have shown a survival benefit for women aged 50 to 70 with regimens that are also well tolerated in healthy women older than 70 years. However, prior to making decisions regarding chemotherapy, a risk-stratified approach should be done to take into account patient and tumor characteristics to select which older patients should receive adjuvant chemotherapy. The decision to proceed with adjuvant chemotherapy is thus chosen on the basis of the risk to benefit ratio: the anticipated risk reduction for metastatic disease is weighed against the risk of toxicity from treatment.
 
 Tools to predict the benefit of chemotherapy are available. These include genomic expression profiles of the tumor (Oncotype Dx), which are used in routine practice to determine the specific benefit of chemotherapy in given subsets of patients with hormone receptor–positive breast cancer. Online calculators, such as PREDICT, can also be used as a starting point to estimate overall survival benefits with and without chemotherapy.
 
 Tools to predict the patient’s life expectancy (exclusive of their breast cancer diagnosis), general health status, and risk for chemotherapy toxicity should be used to assess the older patient. There is vast heterogeneity in function and comorbidity in older patients at any given age. Table 89-2 presents a list of key websites and resources for providers who care for older patients with cancer.
 
-An online tool, ePrognosis ([https://eprognosis.ucsf.edu/](<https://eprognosis.ucsf.edu/>)), estimates life expectancy based on medical history and has been validated for use among women with earlystage breast cancer. By providing an estimate of noncancer mortality risk, the ePrognosis tool can help frame treatment decisions for adjuvant chemotherapy and provide a starting point for conversation with the patient about their own preferences.
+An online tool, ePrognosis ([https://eprognosis.ucsf.edu/](<https://eprognosis.ucsf.edu/>)), estimates life expectancy based on medical history and has been validated for use among women with early-stage breast cancer. By providing an estimate of noncancer mortality risk, the ePrognosis tool can help frame treatment decisions for adjuvant chemotherapy and provide a starting point for conversation with the patient about their own preferences.
 
 Additionally, we recommend that patients older than 70 years and/or with multiple comorbid conditions should be screened for geriatric syndromes using a
 
@@ -182,7 +172,7 @@ Additionally, we recommend that patients older than 70 years and/or with multipl
 
 brief geriatric screening tool, such as VES-13 or G8. <span id="ch89-geriatric-assessment" data-reader-metadata="exam"></span>Based on the results of the screening, a comprehensive geriatric assessment (GA)—which includes evaluations of functional status, comorbid medical conditions, cognitive status, psychological state, social support, nutritional status, and a review of the medication list—may help to uncover age-related deficits that are not routinely obtained in a history and physical examination. This cancer-specific, comprehensive GA, developed by Dr. Arti Hurria and colleagues, was shown to identify older adults who have diminished life expectancy and/or are at risk for hospitalization and functional decline. Findings from the GA may guide interventions that can improve the ability to undergo cancer treatment, with emerging evidence showing that these GA-driven interventions can reduce chemotherapy toxicity and improve the quality of life of older patients with cancer. Several national and international organizations now recommend incorporating data from a GA for optimizing treatment in older patients who are planned to receive systemic therapy.
 
-Recently, a new risk prediction model was developed predict chemotherapy-related toxicities in patients older than 65 years with early-stage breast cancer receiving neoadjuvant or adjuvant chemotherapy. The Cancer and Aging Research Group–Breast Cancer (CARG-BC) risk score is derived by combining eight disease and patient-reported predictors, including: use of an anthracycline chemotherapy, stage II or III breast cancer, planned treatment duration, abnormal liver function, low hemoglobin, falls, limited walking ability, and lack of social support (Table 89-3).
+Recently, a new risk prediction model was developed predict *[sic — developed to predict]* chemotherapy-related toxicities in patients older than 65 years with early-stage breast cancer receiving neoadjuvant or adjuvant chemotherapy. The Cancer and Aging Research Group–Breast Cancer (CARG-BC) risk score is derived by combining eight disease and patient-reported predictors, including: use of an anthracycline chemotherapy, stage II or III breast cancer, planned treatment duration, abnormal liver function, low hemoglobin, falls, limited walking ability, and lack of social support (Table 89-3).
 
 The total score classifies patients age 65 and older with early breast cancer into low, intermediate, or high risk for severe, debilitating, or deadly side effects to chemotherapy. The CARG-BC score was also validated and outperformed other tools, including a general risk prediction model for older adults with cancer (nonbreast cancer–specific) and physician-rated performance status (ie, “eyeball test”).
 
@@ -196,9 +186,7 @@ Endocrine therapy as initial (or primary) treatment Although surgical resection 
 
 *Table 89-3 — printed p. 1403.*
 
-anesthesia is contraindicated), initial treatment with endocrine therapy is appropriate in patients with hormone receptor–positive tumors. Tumor shrinkage occurs in 40% to 70% of patients and tumor control usually is maintained for 18 to 24 months. The majority of patients treated initially with endocrine therapy do not achieve complete tumor regression and will need surgery or other treatments to control the primary lesion if their life expectancy is longer than several years. Although surgery is more likely to be effective (and potentially curative) in patients with small lesions, several randomized trials comparing surgery with endocrine treatment for initial therapy suggest that long-term survival is not changed by using endocrine therapy as the initial treatment and reserving surgical management for patients with tumor progression. Radiation therapy also can be used as “salvage” treatment after endocrine therapy fails, but large tumor masses, especially those greater than 3 cm and those with extensive skin involvement, frequently
-
-respond only partially. For patients treated with endocrine therapy because comorbidity precludes surgical therapy, radiation therapy should be considered when tumor shrinkage is maximal to try to prolong the duration of local tumor control. In the authors’ opinion, older women with localized breast cancer amenable to surgery should be offered surgical treatment at diagnosis unless they are extremely frail or have dramatically reduced life expectancy.
+anesthesia is contraindicated), initial treatment with endocrine therapy is appropriate in patients with hormone receptor–positive tumors. Tumor shrinkage occurs in 40% to 70% of patients and tumor control usually is maintained for 18 to 24 months. The majority of patients treated initially with endocrine therapy do not achieve complete tumor regression and will need surgery or other treatments to control the primary lesion if their life expectancy is longer than several years. Although surgery is more likely to be effective (and potentially curative) in patients with small lesions, several randomized trials comparing surgery with endocrine treatment for initial therapy suggest that long-term survival is not changed by using endocrine therapy as the initial treatment and reserving surgical management for patients with tumor progression. Radiation therapy also can be used as “salvage” treatment after endocrine therapy fails, but large tumor masses, especially those greater than 3 cm and those with extensive skin involvement, frequently respond only partially. For patients treated with endocrine therapy because comorbidity precludes surgical therapy, radiation therapy should be considered when tumor shrinkage is maximal to try to prolong the duration of local tumor control. In the authors’ opinion, older women with localized breast cancer amenable to surgery should be offered surgical treatment at diagnosis unless they are extremely frail or have dramatically reduced life expectancy.
 
 Metastatic Breast Cancer Management of metastatic breast cancer in older women follows the same principles as in younger women, with few exceptions. Like younger women, older patients with metastatic breast cancer are currently incurable and have a median survival of approximately 2 to 7 years after the discovery of recurrence with about 20% of those with hormone receptor positive tumors surviving 5 years. The goal of therapy is palliation rather than cure and patients may derive considerable palliative benefit from judiciously chosen therapy. Bone, soft tissue (skin and lymph nodes), pleural, and pulmonary metastases are the most common sites of breast cancer recurrence. Women with localized, symptomatic lesions in brain, skin, lymph nodes, and bone should also be considered for palliative radiation therapy, which relieves symptoms in the majority of patients.
 
@@ -214,9 +202,7 @@ Once breast cancer is deemed refractory to endocrine therapy or in the setting o
 
 > **HER2-targeted therapy, Table 89-4.** Trastuzumab can cause cardiomyopathy and infusion reactions.
 
-Older patients with metastatic disease, whose general health is otherwise satisfactory, display response and toxicity profiles to chemotherapy similar to those of their younger counterparts. Most cytotoxic drugs are metabolized in the
-
-liver with only a select few dependent on renal excretion (methotrexate, carboplatin, and cisplatin); major liver dysfunction probably is required to alter drug metabolism significantly. Chemotherapy-related myelosuppression is more common in older patients due to diminished bone marrow reserve with aging; nausea and vomiting are seen less frequently than they are in younger patients. Of importance,
+Older patients with metastatic disease, whose general health is otherwise satisfactory, display response and toxicity profiles to chemotherapy similar to those of their younger counterparts. Most cytotoxic drugs are metabolized in the liver with only a select few dependent on renal excretion (methotrexate, carboplatin, and cisplatin); major liver dysfunction probably is required to alter drug metabolism significantly. Chemotherapy-related myelosuppression is more common in older patients due to diminished bone marrow reserve with aging; nausea and vomiting are seen less frequently than they are in younger patients. Of importance,
 
 <a id="p1405"></a>**[p. 1405]**
 
@@ -224,7 +210,7 @@ psychosocial adjustments to chemotherapy appear to be better for older than for 
 
 ## SPECIAL ISSUES AND SPOPULATIONS
 
-Prevention There is no simple strategy to prevent breast cancer in older women. As the pathogenesis of breast cancer is likely to be related to interactions of estrogens, other hormones, and breast tissue, agents that lower breast tissue estrogen exposure, such as selective estrogen receptor modulators (SERMs) and aromatase inhibitors, have been studied and found to be effective in breast cancer prevention lowering the incidence by about half. None of these large trials, even after long term follow have shown any survival advantage in spite of decreased breast cancer occurrences in the treated patients. At present, we believe that only a few older high-risk patients should be considered for preventive therapy and that these patients should have an estimated life expectancy of at least 10 years. Like younger patients, older patients should be encouraged to maintain an ideal body mass and engage in exercise. In addition, prophylactic, contralateral surgery as a method for prevention is not recommended. In older women with BRCA1 or BRCA2 mutations prophylactic surgery should be considered on a case by case basis.
+Prevention There is no simple strategy to prevent breast cancer in older women. As the pathogenesis of breast cancer is likely to be related to interactions of estrogens, other hormones, and breast tissue, agents that lower breast tissue estrogen exposure, such as selective estrogen receptor modulators (SERMs) and aromatase inhibitors, have been studied and found to be effective in breast cancer prevention lowering the incidence by about half. None of these large trials, even after long term follow *[sic — follow-up]* have shown any survival advantage in spite of decreased breast cancer occurrences in the treated patients. At present, we believe that only a few older high-risk patients should be considered for preventive therapy and that these patients should have an estimated life expectancy of at least 10 years. Like younger patients, older patients should be encouraged to maintain an ideal body mass and engage in exercise. In addition, prophylactic, contralateral surgery as a method for prevention is not recommended. In older women with BRCA1 or BRCA2 mutations prophylactic surgery should be considered on a case by case basis.
 
 Follow-Up for Women With Early Breast Cancer There is good evidence that close follow-up after diagnosis or adjuvant therapy does not result in improved overall survival, but that detection of early skin or lymph node (soft tissue) recurrence may result in more effective palliation. Mammography is an exception, and in women with life expectancies of at least 5 to 10 years, should be performed yearly or every other year to detect new primary lesions.
 
@@ -254,52 +240,46 @@ Breast cancer is a major gerontologic problem. Both physician and patient educat
 
 ## FURTHER READING
 
-Amin MB, Edge S, Greene F, et al (eds). AJCC Cancer Stag-
+Amin MB, Edge S, Greene F, et al (eds). AJCC Cancer Staging Manual (8th edition). Springer International Publishing: American Joint Commission on Cancer; 2017.
 
-ing Manual (8th edition). Springer International Publishing: American Joint Commission on Cancer; 2017. Early Breast Cancer Trialists’ Collaborative Group
+Early Breast Cancer Trialists’ Collaborative Group (EBCTCG). Effects of chemotherapy and hormonal therapy for early breast cancer on recurrence and 15-year survival: an overview of the randomised trials. Lancet. 2005;365(9472):1687–1717.
 
-(EBCTCG). Effects of chemotherapy and hormonal therapy for early breast cancer on recurrence and 15-year survival: an overview of the randomised trials. Lancet. 2005;365(9472):1687–1717. Early Breast Cancer Trialists’ Collaborative Group
+Early Breast Cancer Trialists’ Collaborative Group (EBCTCG), Peto R, Davies C, et al. Comparisons between different polychemotherapy regimens for early breast cancer: meta-analyses of long-term outcome among 100,000 women in 123 randomised trials. Lancet. 2012;379(9814):432–444.
 
-(EBCTCG), Peto R, Davies C, et al. Comparisons between different polychemotherapy regimens for early breast cancer: meta-analyses of long-term outcome among 100,000 women in 123 randomised trials. Lancet. 2012;379(9814):432–444. ePrognosis. Estimating prognosis for elders. [http://eprognosis.ucsf.edu/](<https://eprognosis.ucsf.edu/>). Helson HD, Smith ME, Griffin JC, Fu R. Use of medica-
+ePrognosis. Estimating prognosis for elders. [http://eprognosis.ucsf.edu/](<https://eprognosis.ucsf.edu/>).
 
-tions to reduce risk for primary breast cancer: a systematic review for the U.S. Preventative Services Task Force. Ann Intern Med. 2013;158(8):604–614. Hughes KS, Schnaper LA, Bellon JR, et al. Lumpectomy
+Helson *[sic — Nelson]* HD, Smith ME, Griffin JC, Fu R. Use of medications to reduce risk for primary breast cancer: a systematic review for the U.S. Preventative Services Task Force. Ann Intern Med. 2013;158(8):604–614.
 
-plus tamoxifen with or without irradiation in women
+Hughes KS, Schnaper LA, Bellon JR, et al. Lumpectomy plus tamoxifen with or without irradiation in women <a id="p1407"></a>**[p. 1407]** age 70 years or older with early breast cancer: long-term follow-up of CALGB 9343. J Clin Oncol. 2013;31(19):2382–2387.
 
-<a id="p1407"></a>**[p. 1407]**
+Hurria A, Naylor M, Cohen HJ. Improving the quality of cancer care in an aging population: recommendations from an IOM report. JAMA. 2013;310(7):1795–1796.
 
-age 70 years or older with early breast cancer: long-term follow-up of CALGB 9343. J Clin Oncol. 2013;31(19): 2382–2387. Hurria A, Naylor M, Cohen HJ. Improving the quality of
+Hurria A, Togawa K, Mohile SG, et al. Predicting chemotherapy toxicity in older adults with cancer: a prospective multicenter study. J Clin Oncol. 2011;29(25):3457–3465.
 
-cancer care in an aging population: recommendations from an IOM report. JAMA. 2013;310(7):1795–1796. Hurria A, Togawa K, Mohile SG, et al. Predicting che-
+Khatcheressian JL, Hurley P, Bantug E, et al. Breast cancer follow-up and management after primary treatment: American Society of Clinical Oncology clinical practice guideline update. J Clin Oncol. 2013;3(7):961–965.
 
-motherapy toxicity in older adults with cancer: a prospective multicenter study. J Clin Oncol. 2011;29(25): 3457–3465. Khatcheressian JL, Hurley P, Bantug E, et al. Breast cancer
+Lichtman SM. Chemotherapy in the elderly. Semin Oncol. 2004;31(2):160–174.
 
-follow-up and management after primary treatment: American Society of Clinical Oncology clinical practice guideline update. J Clin Oncol. 2013;3(7):961–965. Lichtman SM. Chemotherapy in the elderly. Semin Oncol.
+Lyman GH, Temin S, Edge SB, et al. Sentinel lymph node biopsy for patients with early-stage breast cancer: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol. 2014;32(13):1365–1386.
 
-2004;31(2):160–174. Lyman GH, Temin S, Edge SB, et al. Sentinel lymph node
+Magnuson A, Sedrak MS, Gross CP, et al. Development and validation of a risk score for predicting severe toxicity in older adults receiving chemotherapy for early-stage breast cancer. J Clin Oncol. 2021;39(6):608–618.
 
-biopsy for patients with early-stage breast cancer: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol. 2014;32(13):1365–1386. Magnuson A, Sedrak MS, Gross CP, et al. Development and
+Mandelblatt JS, Sheppard VB, Hurria A, et al. Breast cancer adjuvant treatment decisions in older women: the role of patient preference and interactions with physicians. J Clin Oncol. 2010;28(19):3146–3153.
 
-validation of a risk score for predicting severe toxicity in older adults receiving chemotherapy for early-stage breast cancer. J Clin Oncol. 2021;39(6):608–618. Mandelblatt JS, Sheppard VB, Hurria A, et al. Breast cancer
+Mohile SG, Dale W, Somerfield MR, et al. Practical assessment and management of vulnerabilities in older patients receiving chemotherapy: ASCO Guideline for Geriatric Oncology. J Clin Oncol. 2018;36(22):2326–2347.
 
-adjuvant treatment decisions in older women: the role of patient preference and interactions with physicians. J Clin Oncol. 2010;28(19):3146–3153.
+Muss HB, Berry DA, Cirrincione CT, et al. Adjuvant chemotherapy in older women with early-stage breast cancer. N Engl J Med. 2009;360(20):2055–2065.
 
-Mohile SG, Dale W, Somerfield MR, et al. Practical assess-
+Muss HB, Woolf S, Berry D, et al. Adjuvant chemotherapy in older and younger women with lymph node-positive breast cancer. JAMA. 2005;293(9):1073–1081.
 
-ment and management of vulnerabilities in older patients receiving chemotherapy: ASCO Guideline for Geriatric Oncology. J Clin Oncol. 2018;36(22):2326–2347. Muss HB, Berry DA, Cirrincione CT, et al. Adjuvant che-
+Schonberg MA, Breslau ES, McCarthy EP. Targeting of mammography screening according to life expectancy in women aged 75 and older. J Am Geriatr Soc. 2013;61(3):388–395.
 
-motherapy in older women with early-stage breast cancer. N Engl J Med. 2009;360(20):2055–2065. Muss HB, Woolf S, Berry D, et al. Adjuvant chemotherapy
+Schonberg MA, Marcantonio ER, Ngo L, Li D, Sillman RA, McCarthy EP. Causes of death and relative survival of older women after a breast cancer diagnosis. J Clin Oncol. 2011;29(12):1570–1577.
 
-in older and younger women with lymph node-positive breast cancer. JAMA. 2005;293(9):1073–1081. Schonberg MA, Breslau ES, McCarthy EP. Targeting of mam-
+Walter LC, Schonberg MA. Screening mammography in older women: a review. JAMA. 2014;311(13):1336–1347.
 
-mography screening according to life expectancy in women aged 75 and older. J Am Geriatr Soc. 2013;61(3):388–395. Schonberg MA, Marcantonio ER, Ngo L, Li D, Sillman RA,
+Wildiers H, Heeren P, Puts M, et al. International Society of Geriatric Oncology consensus on geriatric assessment in older patients with cancer. J Clin Oncol. 2014;32(24):2595–2603.
 
-McCarthy EP. Causes of death and relative survival of older women after a breast cancer diagnosis. J Clin Oncol. 2011;29(12):1570–1577. Walter LC, Schonberg MA. Screening mammography in
-
-older women: a review. JAMA. 2014;311(13):1336–1347. Wildiers H, Heeren P, Puts M, et al. International Soci-
-
-ety of Geriatric Oncology consensus on geriatric assessment in older patients with cancer. J Clin Oncol. 2014;32(24):2595–2603. Yancik R, Wesley MN, Varicchio CG, et al. Effect of age and
-
-comorbidity in postmenopausal breast cancer patients aged 55 years and older. JAMA. 2001;285(7):885–892.
+Yancik R, Wesley MN, Varicchio CG, et al. Effect of age and comorbidity in postmenopausal breast cancer patients aged 55 years and older. JAMA. 2001;285(7):885–892.
 
 <a id="p1408"></a>**[p. 1408]**

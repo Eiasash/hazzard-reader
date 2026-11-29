@@ -138,7 +138,7 @@ Antiplatelet Therapy There is strong support for the benefit of aspirin in secon
 
 <a id="p1140"></a>**[p. 1140]**
 
-Observational data from the Nurse’s Health Study suggest similar benefits of aspirin for primary CHD prevention in women. The reduction in nonfatal cardiovascular events and stroke was greater for secondary prevention than for primary prevention, particularly when at low risk. Recent randomized controlled trial data have cast more doubt on the benefit of aspirin for primary prevention. The ARRIVE (Aspirin to Reduce Risks of Initial Vascular Events) trial randomized nondiabetic individuals at moderate risk for CVD (men ≥ 55 years old, women ≥ 60 years old) to aspirin 100 mg/day versus placebo. At 5 years of follow-up, the composite CV outcome was the same in both groups with more gastrointestinal bleeding in the aspirin group. A limitation of ARRIVE was that event rates were generally lower than expected due to enrollment of a lower risk cohort than intended. The ASCEND (A Study of Cardiovascular Events in Diabetes) trial examined the effect of aspirin 100 mg versus placebo for primary prevention of cardiovascular events in patients with diabetes. ASCEND demonstrated that low-dose aspirin reduced cardiovascular events over a mean follow-up of 7 years in diabetic individuals (rate ratio 0.88; 95% confidence interval, 0.79–0.97, p = 0.01), while increasing major bleeding events compared with placebo (4.1% vs 3.2%; p = 0.003). The ASPREE (Aspiring in Reducing Events in the Elderly) trial evaluated the effect of aspirin versus placebo on disability-free survival, cardiovascular events, mortality, and bleeding in healthy adults older than 70 years (or ≥ 65 years among Blacks and Hispanics in the United States). Over 5 years, aspirin did not prolong disability-free survival but led to a higher rate of major hemorrhage compared with placebo. ASPREE also demonstrated a higher mortality among individuals receiving daily aspirin, attributed to cancer-related death. As a reflection of these data, the US Preventive Services Task Force recommends weighing the impact of aspirin therapy on primary vascular events versus bleeding when considering initiation of treatment within the broader context of health trajectory and individual patient priorities. Aspirin dose continues to be debated, but efficacy of aspirin does not appear to increase at doses greater than 150 mg/day, and higher doses increase the risk for bleeding. Thus, 81 mg of aspirin is the dose with the best evidence for secondary prevention.
+Observational data from the Nurse’s Health Study suggest similar benefits of aspirin for primary CHD prevention in women. The reduction in nonfatal cardiovascular events and stroke was greater for secondary prevention than for primary prevention, particularly when at low risk. Recent randomized controlled trial data have cast more doubt on the benefit of aspirin for primary prevention. The ARRIVE (Aspirin to Reduce Risks of Initial Vascular Events) trial randomized nondiabetic individuals at moderate risk for CVD (men ≥ 55 years old, women ≥ 60 years old) to aspirin 100 mg/day versus placebo. At 5 years of follow-up, the composite CV outcome was the same in both groups with more gastrointestinal bleeding in the aspirin group. A limitation of ARRIVE was that event rates were generally lower than expected due to enrollment of a lower risk cohort than intended. The ASCEND (A Study of Cardiovascular Events in Diabetes) trial examined the effect of aspirin 100 mg versus placebo for primary prevention of cardiovascular events in patients with diabetes. ASCEND demonstrated that low-dose aspirin reduced cardiovascular events over a mean follow-up of 7 years in diabetic individuals (rate ratio 0.88; 95% confidence interval, 0.79–0.97, p = 0.01), while increasing major bleeding events compared with placebo (4.1% vs 3.2%; p = 0.003). The ASPREE (Aspiring in Reducing Events in the Elderly) *[sic — the book's own text, p1141, gives "Aspirin in Reducing Events in the Elderly"]* trial evaluated the effect of aspirin versus placebo on disability-free survival, cardiovascular events, mortality, and bleeding in healthy adults older than 70 years (or ≥ 65 years among Blacks and Hispanics in the United States). Over 5 years, aspirin did not prolong disability-free survival but led to a higher rate of major hemorrhage compared with placebo. ASPREE also demonstrated a higher mortality among individuals receiving daily aspirin, attributed to cancer-related death. As a reflection of these data, the US Preventive Services Task Force recommends weighing the impact of aspirin therapy on primary vascular events versus bleeding when considering initiation of treatment within the broader context of health trajectory and individual patient priorities. Aspirin dose continues to be debated, but efficacy of aspirin does not appear to increase at doses greater than 150 mg/day, and higher doses increase the risk for bleeding. Thus, 81 mg of aspirin is the dose with the best evidence for secondary prevention.
 
 Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation, when added to aspirin in the setting on NSTEMI results in a 20% relative risk reduction in cardiovascular death, MI, or stroke as shown in the Clopidogrel in Unstable angina to prevent Recurrent Events (CURE) trial. The study found similar benefits in older patients; nevertheless, registry data suggest that the in-hospital use of clopidogrel in older patients after MI remains low. The use of clopidogrel is also recommended as an alternative to aspirin in the small subset of patients who are allergic or intolerant to aspirin. Newer ADP-dependent platelet aggregation inhibitors are used in patients following percutaneous interventions. <span id="ch74-prasugrel" data-reader-metadata="exam"></span>Prasugrel has a black box warning against use in those age 75 or older or those with
 
@@ -266,46 +266,42 @@ this in mind, treatment paradigms applied to younger patient groups are often ap
 
 ## FURTHER READING
 
-Armitage J, Baigent C, Barnes E, et al. Efficacy and safety
+Armitage J, Baigent C, Barnes E, et al. Efficacy and safety of statin therapy in older people: a meta-analysis of individual participant data from 28 randomised controlled trials. Lancet. 2019;393:407–415.
 
-of statin therapy in older people: a meta-analysis of individual participant data from 28 randomised controlled trials. Lancet. 2019;393:407–415. Bach RG, Cannon CP, Giugliano RP, et al. Effect of
+Bach RG, Cannon CP, Giugliano RP, et al. Effect of simvastatin-ezetimibe compared with simvastatin monotherapy after acute coronary syndrome among patients 75 years or older: a secondary analysis of a randomized clinical trial. JAMA Cardiol. 2019;4:846–854.
 
-simvastatin-ezetimibe compared with simvastatin monotherapy after acute coronary syndrome among patients 75 years or older: a secondary analysis of a randomized clinical trial. JAMA Cardiol. 2019;4: 846–854. Dodson JA, Hajduk AM, Geda M, et al. Predicting 6-month
+Dodson JA, Hajduk AM, Geda M, et al. Predicting 6-month mortality for older adults hospitalized with acute myocardial infarction: a cohort study. Ann Intern Med. 2020;172:12–21.
 
-mortality for older adults hospitalized with acute myocardial infarction: a cohort study. Ann Intern Med. 2020; 172:12–21. Elgendy IY, Elbadawi A, Sardar P, et al. Palliative care use
+Elgendy IY, Elbadawi A, Sardar P, et al. Palliative care use in patients with acute myocardial infarction. J Am Coll Cardiol. 2020;75:113–117.
 
-in patients with acute myocardial infarction. J Am Coll Cardiol. 2020;75:113–117. Gencer B, Marston NA, Im K, et al. Efficacy and safety of
+Gencer B, Marston NA, Im K, et al. Efficacy and safety of lowering LDL cholesterol in older patients: a systematic review and meta-analysis of randomised controlled trials. Lancet. 2020;396:1637–1643.
 
-lowering LDL cholesterol in older patients: a systematic review and meta-analysis of randomised controlled trials. Lancet. 2020;396:1637–1643. Grundy SM, Stone NJ, Bailey AL, et al. 2018 AHA/ACC/
+Grundy SM, Stone NJ, Bailey AL, et al. 2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Circulation. 2019;139:e1082–e1143.
 
-AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Circulation. 2019;139: e1082–e1143. Kumar S, McDaniel M, Samady H, Forouzandeh F. Con-
+Kumar S, McDaniel M, Samady H, Forouzandeh F. Contemporary revascularization dilemmas in older adults. J Am Heart Assoc. 2020;9:e014477.
 
-temporary revascularization dilemmas in older adults. J Am Heart Assoc. 2020;9:e014477. Lowenstern A, Alexander KP, Hill CL, et al. Age-related
+Lowenstern A, Alexander KP, Hill CL, et al. Age-related differences in the noninvasive evaluation for possible coronary artery disease: insights from the Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) Trial. JAMA Cardiol. 2020;5:193–201.
 
-differences in the noninvasive evaluation for possible coronary artery disease: insights from the Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) Trial. JAMA Cardiol. 2020;5:193–201. McNeil JJ, Woods RL, Nelson MR, et al. Effect of aspirin
+McNeil JJ, Woods RL, Nelson MR, et al. Effect of aspirin on disability-free survival in the healthy elderly. N Engl J Med. 2018;379:1499–1508.
 
-on disability-free survival in the healthy elderly. N Engl J Med. 2018;379:1499–1508. Nanna MG, Navar AM, Wang TY, et al. Statin use and
+Nanna MG, Navar AM, Wang TY, et al. Statin use and adverse effects among adults >75 years of age: insights from the patient and Provider Assessment of Lipid Management (PALM) Registry. J Am Heart Assoc. 2018;7:e008546.
 
-adverse effects among adults >75 years of age: insights from the patient and Provider Assessment of Lipid
+Nanna MG, Peterson ED, Wu A, et al. Age, knowledge, preferences, and risk tolerance for invasive cardiac care. Am Heart J. 2020;219:99–108.
 
-Management (PALM) Registry. J Am Heart Assoc. 2018;7: e008546. Nanna MG, Peterson ED, Wu A, et al. Age, knowledge,
+Ofori-Asenso R, Ilomaki J, Tacey M, et al. Switching, discontinuation, and reinitiation of statins among older adults. J Am Coll Cardiol. 2018;72:2675–2677.
 
-preferences, and risk tolerance for invasive cardiac care. Am Heart J. 2020;219:99–108. Ofori-Asenso R, Ilomaki J, Tacey M, et al. Switching, dis-
+Orkaby AR, Driver JA, Ho YL, et al. Association of statin use with all-cause and cardiovascular mortality in US veterans 75 years and older. JAMA. 2020;324:68–78.
 
-continuation, and reinitiation of statins among older adults. J Am Coll Cardiol. 2018;72:2675–2677. Orkaby AR, Driver JA, Ho YL, et al. Association of statin
+Ouchi Y, Sasaki J, Arai H, et al. Ezetimibe Lipid-Lowering Trial on Prevention of Atherosclerotic Cardiovascular Disease in 75 or Older (EWTOPIA 75). Circulation. 2019;140:992–1003.
 
-use with all-cause and cardiovascular mortality in US veterans 75 years and older. JAMA. 2020;324:68–78. Ouchi Y, Sasaki J, Arai H, et al. Ezetimibe Lipid-Lowering
+Ouellet GM, Geda M, Murphy TE, Tsang S, Tinetti ME, Chaudhry SI. Prehospital delay in older adults with acute myocardial infarction: the ComprehenSIVe Evaluation of Risk Factors in Older Patients with Acute Myocardial Infarction Study. J Am Geriatr Soc. 2017;65:2391–2396.
 
-Trial on Prevention of Atherosclerotic Cardiovascular Disease in 75 or Older (EWTOPIA 75). Circulation. 2019;140:992–1003. Ouellet GM, Geda M, Murphy TE, Tsang S, Tinetti ME,
+Rodriguez F, Maron DJ, Knowles JW, Virani SS, Lin S, Heidenreich PA. Association between intensity of statin therapy and mortality in patients with atherosclerotic cardiovascular disease. JAMA Cardiol. 2017;2:47–54.
 
-Chaudhry SI. Prehospital delay in older adults with acute myocardial infarction: the ComprehenSIVe Evaluation of Risk Factors in Older Patients with Acute Myocardial Infarction Study. J Am Geriatr Soc. 2017;65: 2391–2396. Rodriguez F, Maron DJ, Knowles JW, Virani SS, Lin S,
+Sinnaeve PR, Schwartz GG, Wojdyla DM, et al. Effect of alirocumab on cardiovascular outcomes after acute coronary syndromes according to age: an ODYSSEY OUTCOMES trial analysis. Eur Heart J. 2019;41:2248–2258.
 
-Heidenreich PA. Association between intensity of statin therapy and mortality in patients with atherosclerotic cardiovascular disease. JAMA Cardiol. 2017; 2:47–54. Sinnaeve PR, Schwartz GG, Wojdyla DM, et al. Effect of
+Tegn N, Abdelnoor M, Aaberge L, et al. Invasive versus conservative strategy in patients aged 80 years or older with non-ST-elevation myocardial infarction or unstable angina pectoris (after eighty study): an open-label randomised controlled trial. Lancet. 2016;387:1057–1065.
 
-alirocumab on cardiovascular outcomes after acute coronary syndromes according to age: an ODYSSEY OUTCOMES trial analysis. Eur Heart J. 2019;41:2248–2258. Tegn N, Abdelnoor M, Aaberge L, et al. Invasive versus
+Thygesen K, Alpert JS, Jaffe AS, et al. Fourth universal definition of myocardial infarction (2018). J Am Coll Cardiol. 2018;72(18):2231–2264.
 
-conservative strategy in patients aged 80 years or older with non-ST-elevation myocardial infarction or unstable angina pectoris (after eighty study): an open-label randomised controlled trial. Lancet. 2016;387:1057–1065. Thygesen K, Alpert JS, Jaffe AS, et al. Fourth universal
-
-definition of myocardial infarction (2018). J Am Coll Cardiol. 2018;72(18):2231–2264. Zhou Z, Ofori-Asenso R, Curtis AJ, et al. Association of
-
-statin use with disability-free survival and cardiovascular disease among healthy older adults. J Am Coll Cardiol. 2020;76(1):17–27.
+Zhou Z, Ofori-Asenso R, Curtis AJ, et al. Association of statin use with disability-free survival and cardiovascular disease among healthy older adults. J Am Coll Cardiol. 2020;76(1):17–27.
