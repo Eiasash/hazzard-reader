@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v358",
+      "date": "2026-11-29",
+      "changes": [
+        "Chapters 26, 9, 78, 79, 39, 92, 11, and 107 (Read, Study, and 118 practice questions) reviewed against the book; Memory aids added to those eight and ten more high-yield Study pages; a first-try percentage now needs at least 3 answers."
+      ]
+    },
+    {
       "version": "v357",
       "date": "2026-11-29",
       "changes": [
