@@ -1407,7 +1407,7 @@ sectionHeading.append(sectionTitle,settingsVersion);libraryHeader.after(sectionH
 function syncPracticeCramRow(){
   const row=$('#practiceCramRow');if(!row)return;
   const left=window.HazzardPlan?.daysLeft?.()??null;
-  row.hidden=!(left!==null&&left<=14);
+  row.hidden=left!==null&&left>14;
 }
 addEventListener('hazzard-plan-change',syncPracticeCramRow);
 function displayPane(name){
