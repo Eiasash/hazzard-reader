@@ -1545,9 +1545,35 @@
     ],
     "51s": [
       {
+        "title": "Definitions, burden and who needs treatment without a DXA (Table 51-1)",
+        "mnemonic": "≤−2.5 = osteoporosis, + fragility fracture = severe; wrist, spine or hip fracture → treat; 20% refracture in year 1",
+        "page": "760, 768",
+        "groups": [
+          {
+            "title": "WHO criteria and burden (p. 760, Table 51-1)",
+            "items": [
+              "Table 51-1: normal >−1; osteopenia ≤1 but >−2.5 (as printed); osteoporosis ≤−2.5; severe osteoporosis ≤−2.5 plus fragility fracture",
+              "2018 NOF: 54 million Americans at risk, about 10 million with osteoporosis and 43 million with low bone mass; women >250,000 hip and >500,000 spine fractures a year; men 250,000 fractures, 75,000 hip",
+              "By 90, one-third of women and one-sixth of men have a hip fracture; lifetime vertebral fracture risk 12% in both; 20% to 25% mortality in the year after hip fracture (men at higher risk); about 50% of women do not fully recover function; cost >$22 billion a year",
+              "Cortical bone predominates in long bones; the book prints that trabecular bone (vertebrae, pelvis) \"makes up 80% of skeletal mass\"; trabecular bone is metabolically more active"
+            ]
+          },
+          {
+            "title": "Presentation (p. 768)",
+            "items": [
+              "A silent disease until fracture; as many as a third or more with \"osteopenia\" on plain x-ray have T-scores worse than −2.5 and as many as half are −2.5 to −1.0 — x-ray osteopenia is an indication for BMD",
+              "Three-quarters of postmenopausal women with distal radius fracture were undiagnosed or untreated in one study; as many as 50% of women with hip fracture leave hospital untreated; repeat fracture risk in the first year is 20%",
+              "Wrist, vertebral and hip fractures should trigger therapy; such fragility fractures do not require BMD testing, though a baseline BMD helps adherence and response; height loss, progressive kyphosis and occiput-to-wall distance suggest vertebral fractures"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 51-1, printed pages 760, 768"
+      },
+      {
         "title": "Secondary osteoporosis evaluation groups (Table 51-3)",
         "mnemonic": "Endocrine, neoplastic, other, medicines",
-        "page": "769",
+        "page": "768–769",
         "groups": [
           {
             "title": "Endocrine abnormalities",
@@ -1582,14 +1608,130 @@
               "Long-term heparin",
               "Excess thyroid hormone replacement"
             ]
+          },
+          {
+            "title": "When and what to test (pp. 768–769)",
+            "items": [
+              "Consider labs with acute compression fracture or osteoporosis on BMD, particularly with Z-scores below 2 SD; men more often have secondary causes (hypogonadism, malabsorption, LHRH agonists for prostate cancer — bone loss up to three- to fourfold faster)",
+              "Evaluations: hyperparathyroidism → ionized calcium, PTH; Paget → alkaline phosphatase; osteomalacia → serum and urine Ca, PO4, alkaline phosphatase, 25(OH)D; hyperthyroidism → T4, TSH; male hypogonadism → bioavailable testosterone, prolactin; Cushing → urinary free cortisol; myeloma → CBC, serum and urine protein electrophoresis; malabsorption → antigliadin and antiendomysial antibodies",
+              "Drugs: glucocorticoids, PPIs, excess thyroid supplementation, anticonvulsants, methotrexate, cyclosporine, heparin; osteoporosis in about 30% on glucocorticoids, loss typically in the first 6 months, usually with ≥7.5 mg/d for >3 months — gonadal hormones, bisphosphonates, denosumab or intermittent PTH prevent loss; lowest effective steroid dose",
+              "Immobilization predisposes to bone loss and osteosarcopenia — early mobilization of hospitalized older patients"
+            ]
           }
         ],
         "note": "The disease/medication column is complete; see the source table for each evaluation.",
-        "source": "Hazzard 8e, printed page 769",
+        "source": "Hazzard 8e, Table 51-3, printed pages 768–769",
         "tested": {
           "sitting": "2025-Jun",
           "number": 95,
           "questionId": "mcq-4b4661426332a286351b76b3"
+        }
+      },
+      {
+        "title": "Risk identification, falls and BMD testing (Table 51-4, Figure 51-7)",
+        "mnemonic": "Age beats BMD; FRAX omits falls, Garvan includes them; SARC-F ≥4",
+        "page": "769–771",
+        "groups": [
+          {
+            "title": "Risk factors and tools (pp. 769–770, Table 51-4)",
+            "items": [
+              "Most fractures occur in women with T-scores better than −2.5; age is the most critical contributor; prior adult fracture, family history, weight <127 lb, current smoking, corticosteroids >3 months; also impaired vision, early estrogen deficiency, dementia, frailty, falls, low calcium and vitamin D, inactivity, >2 drinks a day",
+              "Half of women refracture within 10 years and half of those within 2 years of the first",
+              "FRAX gives 10-year absolute risk but does not include falls (may underestimate risk in frail frequent fallers); Garvan tool includes previous falls and gives 5- and 10-year risk"
+            ]
+          },
+          {
+            "title": "Falls and sarcopenia screening (p. 771)",
+            "items": [
+              "Increased fall risk: unable to hold a semi-tandem stand 10 seconds with eyes open, gait velocity <0.8 m/s, Timed Up and Go not completed in 14 seconds, unable to stand on one leg 5 seconds, performance-oriented mobility score <19",
+              "SARC-F (strength, assistance walking, rising, climbing stairs, falls) ~95% specificity; score ≥4 predicts clinically important sarcopenia"
+            ]
+          },
+          {
+            "title": "BMD (p. 771)",
+            "items": [
+              "DXA preferred (lower cost and radiation, better reproducibility than QCT); peripheral densitometry predicts fractures over the next 12 months",
+              "Measure BMD in postmenopausal women <65 with risk factors, all women >65, and patients with minimal-trauma fracture starting treatment (baseline); also perimenopausal women and older men starting long-term corticosteroids; ~2 years between tests for monitoring",
+              "Screening found previously undetected low BMD in ~50% of >200,000 postmenopausal women (7% osteoporosis) and cut hip fracture incidence by 36%; in SOF 54% of hip fractures occurred with T-score better than −2.5; 10-year risk at 80 is more than twice that at 50 with the same T-score",
+              "Turnover markers are not recommended for screening or diagnosis; resorption markers can be rechecked as early as 6 weeks to assess response"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 51-4 and Figure 51-7, printed pages 769–772",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 53,
+          "questionId": "mcq-3bde7ff46a9992e97fc59c24"
+        }
+      },
+      {
+        "title": "Prevention: exercise, calcium, vitamin D and estrogen",
+        "mnemonic": "Calcium 1200–1500 mg, vitamin D ≥800 IU (2000 IU to reach 75 nmol/L); no yearly or monthly megadose boluses",
+        "page": "772–773",
+        "groups": [
+          {
+            "title": "Exercise and physical therapy (p. 772)",
+            "items": [
+              "Modify risk factors first; immobilization causes bone loss; progressive resistance training of the lower limb improved femoral neck BMD, whereas aerobic exercise and low-impact activity (brisk walking, cycling) failed to increase BMD",
+              "No RCT of exercise alone to prevent fracture, but exercise and PT prevent falls; PT is integral after acute vertebral compression or hip fracture"
+            ]
+          },
+          {
+            "title": "Calcium and vitamin D (pp. 772–773)",
+            "items": [
+              "Elemental calcium 1200–1500 mg/day for postmenopausal women and men >65; vitamin D at least 800 IU/day, though as much as 2000 IU/day or more may be needed to reach 25(OH)D ≥75 nmol/L",
+              "Recommended for all older adults regardless of BMD, but calcium and vitamin D alone are not recommended when pharmacologic treatment is needed; all pivotal drug trials included supplementation; benefit of supplements on BMD and fracture is debated in recent meta-analyses",
+              "Bolus vitamin D (500,000 IU/year or 60,000 IU/month) increases falls; frank deficiency (≤30 nmol/L): loading dose 50,000 IU; others 1000–4000 IU cholecalciferol daily"
+            ]
+          },
+          {
+            "title": "Estrogen (p. 773)",
+            "items": [
+              "Prevents hip and spine loss if started within 10 years of menopause; WHI estrogen plus progestin: 24% fewer fractures and 33% fewer hip fractures, but overall risks outweighed benefits",
+              "17β-estradiol 0.25 mg/day as effective as 0.5–1.0 mg on turnover markers at 75 with placebo-like side effects; in older women at least 5–10 years postmenopausal, estrogen is not recommended"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 772–773"
+      },
+      {
+        "title": "Drug treatment, side effects and drug holidays (Table 51-5)",
+        "mnemonic": "Bisphosphonate first; denosumab every 6 months — never just stop; anabolic max 2 years, romosozumab 12 months, then antiresorptive",
+        "page": "773–777",
+        "groups": [
+          {
+            "title": "Antiresorptives (pp. 773–776, Table 51-5)",
+            "items": [
+              "Alendronate 70 mg weekly: hip and vertebral fractures cut about 50% over 3 years (nonvertebral evidence less robust); contraindicated eGFR <35; ibandronate 150 mg monthly or 3 mg IV 3-monthly: vertebral −50%; risedronate 35 mg weekly (or 75 mg × 2 days or 150 mg monthly): vertebral −41% to 49%, nonvertebral −36%, approved for glucocorticoid use",
+              "Zoledronic acid 5 mg IV yearly × 3: vertebral −70%, hip −41%, nonvertebral −25%; after hip fracture repair mortality 9.6% vs 13%; flu-like postinfusion symptoms decrease with later infusions; effect persists after stopping",
+              "Denosumab (RANKL antibody) 60 mg SC every 6 months: hip −40%, vertebral −68%, nonvertebral −20% over 3 years, effective ≥75, fewer falls; not incorporated in bone — effect returns to pretreatment 12 months after stopping, with markedly higher fracture risk if prior vertebral fracture; may be preferred in long-term care"
+            ]
+          },
+          {
+            "title": "Anabolic and dual agents (pp. 774, 776–777)",
+            "items": [
+              "Teriparatide 20 mcg SC daily: vertebral −65%, nonvertebral −53%; indications T-score worse than −3.5, or fractures with T-score worse than −2.5, or fracture or BMD loss after 2 years of bisphosphonate; maximum 2 years (rat osteosarcoma); not combined with bisphosphonate; antiresorptive afterward is imperative; contraindicated in Paget disease or unexplained alkaline phosphatase",
+              "Abaloparatide 80 mcg SC daily (PTHrP analog): vertebral −86% and nonvertebral −43% at 18 months in its trial (Table 51-5 prints approx. 57%); maximum 2 years; both anabolics are starting therapy for very high risk or multiple fractures",
+              "Romosozumab (sclerostin antibody) 210 mg SC monthly for 12 months then denosumab: vertebral −75%; vs alendronate: vertebral −48%, nonvertebral −19%, hip −38%; limited to 12 months (cardiovascular events in one trial, oncogenesis concern)"
+            ]
+          },
+          {
+            "title": "ONJ, atypical femoral fracture and holidays (pp. 776–777)",
+            "items": [
+              "ONJ = exposed necrotic maxillofacial bone not healing within 8 weeks; very rare at osteoporosis doses (0.001%–0.01%; oral bisphosphonates 0.02%–0.06%); a dental checkup should not delay treatment",
+              "AFF: subtrochanteric or diaphyseal lateral cortex, transverse or short oblique with cortical thickening; 3.2–50 per 100,000 person-years, >100 with long-term use; x-ray for groin or thigh pain (fracture precedes pain in most cases per the book); risk falls rapidly after stopping",
+              "Holiday after 3 to 5 years of antiresorptive therapy for moderate or low risk; high-risk patients may benefit beyond 5 years (6+ years: fracture 9.3%–11% vs 8.0%–8.8% after switching to placebo in pooled extensions)"
+            ]
+          }
+        ],
+        "note": "The p. 776 prose prints denosumab \"60 µg\"; Table 51-5 gives 60 mg every 6 months.",
+        "source": "Hazzard 8e, Table 51-5, printed pages 773–777",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 32,
+          "questionId": "mcq-8d483913bdc5a9afe5b428bb"
         }
       }
     ],
@@ -1728,9 +1870,119 @@
     ],
     "97s": [
       {
-        "title": "Parathyroidectomy indications (Table 97-10)",
+        "title": "Pituitary and water balance: prolactin, incidentalomas, ADH (Table 97-2)",
+        "mnemonic": "Prolactin 20–50 leave, 50–250 refer, >250 large prolactinoma; old kidneys: more ADH, less free-water excretion",
+        "page": "1528–1530",
+        "groups": [
+          {
+            "title": "Hyperprolactinemia (p. 1528, Table 97-2)",
+            "items": [
+              "Mild (20–50 ng/mL) will not generally benefit from therapy; hypogonadotropic hypogonadism is the single significant adverse sequela; check TSH for primary hypothyroidism, repeat after 15 minutes of quiet sitting; not necessary to stop a suspected medication",
+              "Modest (50–250 ng/mL): typically a prolactinoma or more than one cause (eg, two drugs) → refer to an endocrinologist; severe (>250 ng/mL): virtually all have a large prolactinoma → refer",
+              "Table 97-2 drugs: antipsychotics (phenothiazines, haloperidol, risperidone — most newer atypicals are not associated), metoclopramide and domperidone, tricyclics (particularly clomipramine), verapamil but not other CCBs, opioids, estrogen products",
+              "No known adverse effects of hyperprolactinemia per se in postmenopausal women; men with hypogonadism may be treated with testosterone (better tolerated than dopamine agonists such as cabergoline); prolactinomas are treated medically if shrinkage is beneficial"
+            ]
+          },
+          {
+            "title": "Incidentalomas and hypopituitarism (p. 1529)",
+            "items": [
+              "Pituitary incidentalomas in 10% to 20% of autopsy and imaging series; most solid ones are nonsecretory adenomas, most cystic ones Rathke cleft cysts; minimum evaluation for solid: history and exam for hormone excess and prolactin; ≥1 cm: also testosterone, LH/FSH, free T4/TSH and morning cortisol; macroincidentalomas followed with MRI at 1- to 2-year intervals",
+              "Chronic hypopituitarism (<0.5 per 100,000 a year) usually from macroadenoma, cranial radiation or severe head trauma; hormones may be low, inappropriately normal or even slightly high; secondary hypogonadism and hypothyroidism are most common, secondary hypoadrenalism less common but may be life-threatening (alert bracelet); growth hormone and prolactin deficiency need no treatment in older people"
+            ]
+          },
+          {
+            "title": "ADH, sodium and nocturnal polyuria (pp. 1529–1530)",
+            "items": [
+              "Aging brings relative ADH excess (higher basal and osmotically stimulated ADH) and decreased renal free-water excretion, mainly from lower GFR — predisposing to hyponatremia; SIADH drugs: SSRIs, SNRIs, tricyclics, phenothiazines, carbamazepine",
+              "SIADH hyponatremia is usually mild (as low as 130 mmol/L) and asymptomatic but is associated with mortality, gait instability, falls, fractures, cognitive impairment, hospitalization and nursing home placement",
+              "Reduced thirst and fluid intake predispose to dehydration and hypernatremia, especially with immobility or dementia; central diabetes insipidus is a rare cause and hard to manage with desmopressin — refer",
+              "Blunted nocturnal ADH plus higher nighttime atrial natriuretic hormone → nocturnal polyuria (DI gives daytime polyuria too); monitor sodium on desmopressin"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 97-2, printed pages 1528–1530",
+        "tested": {
+          "sitting": "2023-Jun-Basic",
+          "number": 118,
+          "questionId": "mcq-d12eab8258f56c4efbb24244"
+        }
+      },
+      {
+        "title": "Adrenal: Cushing, adrenal insufficiency and sick days, incidentaloma, endocrine hypertension (Table 97-3)",
+        "mnemonic": "Hydrocortisone 15–20 mg, none late; fever ≥101.5°F → triple for 3 days; can't keep tablets → 100 mg IM",
+        "page": "1530–1533",
+        "groups": [
+          {
+            "title": "Cushing syndrome (pp. 1530–1531)",
+            "items": [
+              "Normal cortisol production about 10–12 mg/m² (≈15–20 mg exogenous hydrocortisone daily); most suggestive signs: easy bruising, broad (>1 cm) purple striae, proximal weakness and wasting — less specific in older people; low-trauma fractures with a Z-score worse than −2.0 may indicate it",
+              "Most common cause is iatrogenic; prednisone as low as 5 mg or dexamethasone 0.75 mg daily is supraphysiologic for many older patients; high-dose inhaled or topical steroids and \"natural remedies\" with adrenal extracts can also cause it; endogenous Cushing is rare → endocrinologist"
+            ]
+          },
+          {
+            "title": "Adrenal insufficiency (pp. 1531–1532, Table 97-3)",
+            "items": [
+              "Fatigue, anorexia, nausea, abdominal pain, weight loss, dizziness, postural hypotension; primary disease adds hyperpigmentation and hyperkalemia (glucocorticoid and mineralocorticoid loss); secondary (pituitary) disease spares aldosterone (renin-angiotensin intact)",
+              "Incidence ≥65 about 100 per 100,000; most common cause is iatrogenic HPA suppression by prolonged steroids (eg, abrupt stop of PMR therapy); Addison disease (autoimmune) is rare in older patients; bilateral adrenal hemorrhage more common with anticoagulants — ask about steroids by any route in the past year and anticoagulant-related hypotension",
+              "Diagnosis: cosyntropin stimulation test, serum cortisol should exceed 18 (printed mg/dL) at 30–60 minutes",
+              "Hydrocortisone 15–20 mg daily (20 mg once, or 15 mg on rising and 5 mg at lunch); avoid late afternoon or evening dosing (insomnia); alert bracelet \"Adrenal insufficiency. Give hydrocortisone 100 mg IM\"",
+              "Sick day: fever ≥101.5°F → triple the daily dose (eg, 60 mg) for 3 days, seek medical evaluation if not better after 3 days; 100 mg IM hydrocortisone if unable to take oral; stress doses for ICU illness or major surgery; fludrocortisone for primary disease with hyperkalemia or hypotension",
+              "Patients on >10 mg prednisone daily (or >1 mg dexamethasone) do not need to increase for sick days; stopping steroids given >1 month requires a taper over days to months"
+            ]
+          },
+          {
+            "title": "Incidentaloma and endocrine hypertension (pp. 1532–1533)",
+            "items": [
+              "Adrenal masses in about 4% of high-resolution abdominal CT; most are nonsecretory adenomas; the most common secretory ones produce cortisol; evaluate all for pheochromocytoma and malignancy — <10 HU excludes malignancy and pheochromocytoma; >4 cm more likely malignant; growth <5 mm in ≤12 months makes malignancy very unlikely",
+              "Primary hyperaldosteronism (5%–10% of hypertension): suspect with resistant hypertension on ≥3 drugs or spontaneous hypokalemia; screen with morning aldosterone-to-renin ratio after liberal sodium, stop only spironolactone (4 weeks), correct hypokalemia; specificity lower in older people (low renin); aldosterone >10 ng/dL with suppressed renin; older patients may simply receive spironolactone or eplerenone",
+              "Pheochromocytoma (<5 per million a year, more common after 50): new severe headaches, paroxysmal chest pain, diaphoresis, tachycardia — 24-hour urine catecholamines or plasma free metanephrines at baseline health"
+            ]
+          }
+        ],
+        "note": "The printed cosyntropin cutoff reads 18 mg/dL; the usual unit is µg/dL (see the Study page).",
+        "source": "Hazzard 8e, Table 97-3, printed pages 1530–1533",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 21,
+          "questionId": "mcq-76624b03e2c62f9093ab0142"
+        }
+      },
+      {
+        "title": "Testosterone and male hypogonadism (Tables 97-4 to 97-6)",
+        "mnemonic": "Symptoms + two low fasting morning levels; no testosterone with active prostate or breast cancer",
+        "page": "1533–1534",
+        "groups": [
+          {
+            "title": "Diagnosis (pp. 1533–1534, Tables 97-4, 97-5)",
+            "items": [
+              "Aging gradually lowers total and free testosterone and raises SHBG; symptoms (low libido, erectile dysfunction, fatigue, depressed mood, poor concentration, sleep disturbance, hot flashes, less muscle, low BMD, anemia, breast enlargement) are nonspecific",
+              "Endocrine Society: symptoms and signs plus consistently low morning testosterone on at least two occasions, preferably fasting; use a CDC-standardized assay and accurate free testosterone (calculated or equilibrium dialysis) when SHBG may be altered (obesity, anticonvulsants)",
+              "LH/FSH: high → primary (testicular); low or inappropriately normal → secondary (hypothalamus or pituitary)",
+              "Functional causes (Table 97-5): obesity; opioids, glucocorticoids, megestrol; hyperprolactinemia (usually drug-induced); malnutrition; chronic illness or malignancy; organ failure — consider treating the cause, PDE5 inhibitors, exercise, bisphosphonates"
+            ]
+          },
+          {
+            "title": "Treatment decisions (p. 1534, Table 97-6)",
+            "items": [
+              "Contraindications: active prostate cancer and breast cancer; caution with abnormal DRE or PSA >4.0 ng/mL, hematocrit >50, untreated obstructive sleep apnea, severe LUTS (IPSS >19), uncontrolled heart failure, MI or stroke within 6 months, thrombophilia",
+              "Benefits: sexual function, mood, muscle mass and strength, BMD, hemoglobin; risks: erythrocytosis, more prostate biopsies, gynecomastia (uncommon), formulation effects, sleep apnea (rare)",
+              "T Trials: 790 men (average 72) with symptoms and two morning total testosterone <275 ng/dL, treated 1 year to 500–800 ng/dL; refer severe organic hypogonadism to an endocrinologist"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 97-4 to 97-6, printed pages 1533–1534",
+        "tested": {
+          "sitting": "2025-Jun",
+          "number": 89,
+          "questionId": "mcq-f4c9254576a742f22bfe7d34"
+        }
+      },
+      {
+        "title": "Primary hyperparathyroidism and parathyroidectomy (Tables 97-8 to 97-10)",
         "mnemonic": "Calcium asks; skeleton breaks; kidneys fail or stone",
-        "page": "1539",
+        "page": "1537–1539",
         "groups": [
           {
             "title": "Hypercalcemia",
@@ -1753,25 +2005,211 @@
               "24-hour urine calcium >400 mg/24 h",
               "Radiographic nephrolithiasis or nephrocalcinosis (x-ray, ultrasound or CT)"
             ]
+          },
+          {
+            "title": "Presentation, diagnosis and nonsurgical care (pp. 1537–1539, Tables 97-8, 97-9)",
+            "items": [
+              "80% are asymptomatic with incidental mild hypercalcemia; some older patients have gradual low energy, fatigue, proximal (leg > arm) weakness and functional impairment; nephrolithiasis in 20%; cortical bone loss (1/3 distal radius), GI symptoms, polyuria, cognitive impairment or depression; lethargy to coma with rapid severe hypercalcemia",
+              "Workup: past calcium values, calcium intake, calcium with albumin (corrected) or ionized, phosphate, intact PTH; 24-hour urine calcium and creatinine to exclude familial hypocalciuric hypercalcemia; 25-OH vitamin D; a palpable neck mass is more likely nonparathyroid",
+              "PTH-dependent (high or high-normal PTH): primary (common); tertiary, lithium, FHH, ectopic PTH (uncommon). PTH-independent (low PTH): malignancy — osteolytic (myeloma, breast, lung), PTHrP (squamous lung, renal, breast, bladder, ovary), 1,25-vitamin D (lymphoma); uncommon — thiazides, AKI, parenteral nutrition, immobilization, granulomas, hyperthyroidism, adrenal insufficiency, vitamin D or A intoxication, milk-alkali",
+              "Asymptomatic care: euvolemia, avoid thiazides and immobilization, adequate calcium and vitamin D, avoid excess; surveillance with yearly calcium, creatinine and eGFR, three-site DXA every 1–2 years, abdominal imaging for stones; cinacalcet lowers PTH and calcium but has not been shown to cut fractures and is poorly tolerated; bisphosphonates improve BMD without evidence of fracture prevention"
+            ]
           }
         ],
         "note": "Current practice (not the book): for asymptomatic primary hyperparathyroidism, 24-hour urine calcium >250 mg in women or >300 mg in men is a surgical indication. The workshop uses a skeletal T-score ≤−2.5. Fifth International Workshop, 2022, recommendation 5.1 (doi:10.1002/jbmr.4677).",
-        "source": "Hazzard 8e, printed page 1539",
+        "source": "Hazzard 8e, Tables 97-8 to 97-10, printed pages 1537–1539",
         "tested": {
           "sitting": "2024-Sep",
           "number": 99,
           "questionId": "mcq-22e94436a9815853eed097a3"
         }
+      },
+      {
+        "title": "Vitamin D deficiency and Paget disease (Table 97-11)",
+        "mnemonic": "IOM >20 sufficient, AGS >30 for frail; 800–1000 IU daily, severe: 2000 IU or 50,000 IU weekly ×8–12 wk",
+        "page": "1539–1541",
+        "groups": [
+          {
+            "title": "Vitamin D (pp. 1539–1540, Table 97-11)",
+            "items": [
+              "IOM: sufficiency >20 ng/mL (50 nmol/L), insufficiency 12–20, deficiency <12; AGS defined sufficiency for frail, high-risk community-dwelling older patients as >30 ng/mL (75 nmol/L); deficiency in 40% to 50% of community-dwelling older persons",
+              "25-hydroxyvitamin D is the better biomarker (secondary hyperparathyroidism raises 1,25 conversion); secondary hyperparathyroidism in 40% to 50% with levels of 20 and 10 ng/mL; severe deficiency (<15) causes cramps, tetany, bone pain, pseudofractures, osteomalacia, weakness and falls",
+              "Risk factors: dark skin, sunscreen (SPF >8), latitude >40° north, age, malabsorption, bariatric surgery, IBD or celiac, obesity, cirrhosis, anticonvulsants, CKD 4–5, nephrotic syndrome, glucocorticoids",
+              "Treatment: calcium total 1000–1200 mg daily (one dairy equivalent ≈250 mg); mild-moderate D2 or D3 800–1000 IU daily; severe or high fracture/fall risk: D3 2000 IU daily for 6–12 months, or D2 50,000 IU weekly for 8–12 weeks then 800–1000 IU daily; IOM safe upper limit 4000 IU; hypercalciuria is the first sign of overtreatment; severe toxicity not until >150 ng/mL"
+            ]
+          },
+          {
+            "title": "Paget disease (pp. 1540–1541)",
+            "items": [
+              "Osteoclast hyperactivity with excessive resorption then disordered formation; enlarged but fragile bone (bowing, fractures); US prevalence 2% to 3% over 55, slightly more men",
+              "Sites: pelvis ~70%, lumbar spine and proximal femur ~50%, skull ~40%, proximal tibia and humerus ~30%; most asymptomatic — found on x-ray or isolated high alkaline phosphatase",
+              "Aching bone pain worse with weight-bearing and at night in 40%; warmth, secondary osteoarthritis, nonunion; skull → hearing loss, vertigo, tinnitus, cranial nerve impingement; vertebral → spinal stenosis or ischemic steal; polyostotic disease with immobilization → hypercalcemia and nephrolithiasis; rarely osteosarcoma"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 97-11, Figures 97-2 and 97-3, printed pages 1539–1541",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 79,
+          "questionId": "mcq-f37f1403dad31e7fe082843a"
+        }
       }
     ],
     "98s": [
       {
-        "title": "High-risk thyroid ultrasound features",
-        "mnemonic": "Dark, ragged, tall, vascular, tiny calcium",
-        "page": "1555",
+        "title": "Normal aging of thyroid tests and nonthyroidal illness",
+        "mnemonic": "Old: TSH up, free T4 flat, TBG flat; sick: T3 falls first, then T4, then TSH",
+        "page": "1546–1548",
         "groups": [
           {
-            "title": "",
+            "title": "Physiologic changes with age (pp. 1546, 1554)",
+            "items": [
+              "TSH concentrations gradually increase with age without change in free T4 in euthyroid individuals without thyroid autoimmunity — this does not indicate occult thyroid failure; lower T3 levels have been documented in healthy centenarians",
+              "Clearance of T4 and T3 decreases with compensatory decline in secretion: T4 production 80 → 60 µg/day, T3 production 30 → 20 µg/day; T4 half-life 7 → 9 days in those aged 80 and older; TBG concentrations do not change with age",
+              "Thyroid autoantibody prevalence increases in older people, particularly women; aside from a slight TSH increase, abnormal thyroid tests are not due to normal aging",
+              "In a population free of thyroid disease, the TSH upper reference limit is 3.6 mIU/L at 20–29 years but 7.5 mIU/L at 80 and older; USPSTF finds insufficient evidence for routine screening"
+            ]
+          },
+          {
+            "title": "Drugs, binding proteins and nonthyroidal illness (p. 1548, Figure 98-3)",
+            "items": [
+              "High doses of corticosteroids and dopamine may each lower TSH without affecting thyroid function — remember in hospitalized patients",
+              "Estrogens, tamoxifen and acute hepatitis raise TBG; androgens, chronic liver disease, nephrotic syndrome and severe illness lower it; high-dose furosemide, heparin and high-dose aspirin or salsalate decrease binding — free T4 stays stable in a normal thyroid",
+              "Nonthyroidal illness (low T3 / euthyroid sick) syndrome: first low T3 (less T4→T3, more reverse T3), then low free T4, then mild TSH decrease in the most critically ill; the pattern can mimic central hypothyroidism; reverse T3 measurement is not indicated",
+              "Patients with the full constellation have a high mortality rate, at 80%; T4 or T3 replacement gives no benefit; TSH may rise during recovery — if improving clinically, repeat testing as an outpatient is preferred over starting levothyroxine",
+              "Classification: TSH first; low TSH = hyperthyroid side, high TSH = hypothyroid side; free T4 then separates subclinical (normal free T4) from overt (abnormal free T4)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figures 98-3 and 98-4, printed pages 1546–1548, 1554",
+        "tested": {
+          "sitting": "2024-Sep",
+          "number": 51,
+          "questionId": "mcq-af57ecd77b2b3894df010e23"
+        }
+      },
+      {
+        "title": "Amiodarone, iodine and drugs affecting thyroid tests (Table 98-1)",
+        "mnemonic": "Amiodarone 37% iodine: destructive → steroids, more synthesis → methimazole, unsure → both; usually keep amiodarone",
+        "page": "1547–1548",
+        "groups": [
+          {
+            "title": "Iodine and amiodarone (pp. 1547–1548)",
+            "items": [
+              "Optimal iodide intake is 150 µg/day; a normal thyroid exposed to an iodine load (eg, contrast) temporarily inhibits synthesis then escapes (Wolff-Chaikoff effect) — usually insignificant; with underlying thyroid pathology an iodine load can precipitate hypo- or hyperthyroidism",
+              "Amiodarone is 37% organic iodide by weight; in a normal thyroid it may cause transient TSH elevation and chronically higher free T4 and lower T3 that do not require intervention",
+              "Destructive thyroiditis (direct toxic effect, release of preformed hormone) → treat acutely with corticosteroids; underlying nodular disease or Graves → increased hormone production → methimazole",
+              "Hard to distinguish at presentation and radioactive iodine scanning is not possible (competing iodide), so patients may initially receive both corticosteroids and methimazole; underlying Hashimoto may develop hypothyroidism, often reversible on stopping amiodarone",
+              "In most cases amiodarone should not be stopped: long half-life, high fat solubility and large iodine load mean effects take months to wear off; thyroid dysfunction can generally be managed while continuing it"
+            ]
+          },
+          {
+            "title": "Table 98-1 highlights (pp. 1547–1548)",
+            "items": [
+              "Decrease TSH secretion: dopamine, glucocorticoids, octreotide, bexarotene",
+              "Increase hormone secretion: iodine compounds, amiodarone, lithium, interferon-α and IL-2, checkpoint inhibitors; decrease hormone secretion: thionamides, lithium, iodine compounds, amiodarone, aminoglutethimide, interferon-α and IL-2, thalidomide",
+              "Decrease T4 absorption: calcium, PPIs, cholestyramine/colestipol, aluminum hydroxide, sevelamer, ferrous sulfate, sucralfate, raloxifene; increase hepatic T4/T3 metabolism: phenobarbital, rifampin, phenytoin, carbamazepine, sertraline",
+              "Decrease 5′-deiodinase: PTU, amiodarone, glucocorticoids; tyrosine kinase inhibitors and checkpoint inhibitors can cause hypothyroidism, which may be preceded by destructive thyroiditis"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 98-1, printed pages 1547–1548",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 60,
+          "questionId": "mcq-02bd4d5ac321fb03ca1d5e62"
+        }
+      },
+      {
+        "title": "Hyperthyroidism in older adults (Tables 98-2, 98-3)",
+        "mnemonic": "Apathetic hyperthyroidism: only tachycardia, fatigue, weight loss >50%; methimazole, RAI, surgery for select cases",
+        "page": "1549–1551",
+        "groups": [
+          {
+            "title": "Presentation (p. 1549, Tables 98-2, 98-3)",
+            "items": [
+              "Overt hyperthyroidism = low TSH with elevated free T4 or T3; prevalence 1% to 2% in older people; female excess only twofold in older people vs 10-fold at younger ages",
+              "In 84 patients (≥70 vs ≤50 years), only three of 19 signs occurred in more than 50% of older patients: tachycardia (71% vs 96%), fatigue (56% vs 84%), weight loss (50% vs 51%)",
+              "Less common in the old: tremor 44% vs 84%, nervousness 31% vs 84%, hyperactive reflexes 28% vs 96%, sweating 24% vs 95%, heat intolerance 15% vs 92%, diarrhea 18% vs 43%; more common: apathy 41% vs 25%, anorexia 32% vs 4%, confusion 16% vs 0, constipation 15% vs 0",
+              "\"Apathetic hyperthyroidism\" can be mistaken for a chronic wasting illness; goiter and ophthalmopathy are often absent; thyroid storm (delirium, psychosis, coma, extreme tachycardia, heart failure) usually needs hospitalization and an endocrinologist"
+            ]
+          },
+          {
+            "title": "Etiology and diagnosis (pp. 1549–1550)",
+            "items": [
+              "Graves disease is the most common cause in younger people; multinodular toxic goiter increases in prevalence with age; an iodine load can acutely worsen autonomous nodules; thyroiditis causes transient thyrotoxicosis resolving within weeks",
+              "\"T3 toxicosis\" may occur with normal free T4, particularly with autonomous nodules; only free T4 may be elevated with nonthyroidal illness",
+              "Proptosis, pretibial myxedema or thyroid bruit are specific for Graves; TRAb distinguishes Graves; radioiodine scanning is the definitive discriminator (high uptake: Graves, autonomous nodule; low uptake: thyroiditis) but is invalid after recent unlabeled iodide (eg, contrast)"
+            ]
+          },
+          {
+            "title": "Management and subclinical disease (pp. 1550–1551)",
+            "items": [
+              "β-Blockers for hyperadrenergic symptoms of any etiology; NSAIDs for subacute or silent thyroiditis, prednisone if no response; antithyroid drugs are not indicated for thyroiditis (preformed hormone)",
+              "Methimazole preferred (longer half-life, fewer adverse effects); PTU limited by fulminant hepatic failure; skin reactions 4% to 6%, agranulocytosis 0.1% to 0.5%; recurrence exceeds 60% even in good candidates",
+              "Radioactive iodine is preferred for persistent overproduction: stop antithyroid drugs 3–5 days before (continue β-blockers), contact precautions for 5 days; older patients may benefit from methimazole pretreatment; Graves goal is ablation with resultant hypothyroidism; monitor every 4–6 weeks; thyroidectomy reserved for select cases (cancer, severe ophthalmopathy)",
+              "Subclinical hyperthyroidism (low TSH, normal free T4 and T3): 1% to 6%; repeat in 3–6 months, persistence >50%; associated with AF, heart failure, cardiovascular mortality, fracture and dementia — current recommendations support treatment to euthyroidism"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 98-2 and 98-3, printed pages 1549–1551",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 61,
+          "questionId": "mcq-7f4a3ed0b5c9a81e1780006a"
+        }
+      },
+      {
+        "title": "Hypothyroidism, myxedema coma and subclinical hypothyroidism (Tables 98-4 to 98-7, Figure 98-4)",
+        "mnemonic": "Start low (25–50 µg), TSH at 6 weeks (7–8 in old), target up to 4–6 after 80; myxedema: hydrocortisone before T4",
+        "page": "1551–1554",
+        "groups": [
+          {
+            "title": "Diagnosis (pp. 1551–1552, Tables 98-4 to 98-6)",
+            "items": [
+              "Overt hypothyroidism = high TSH with low free T4; prevalence 1% to 2%; T3 is not useful; antithyroid antibody measurement is not indicated for diagnosis; measure TSH and free T4 if central disease is a consideration",
+              "Of 24 signs in 121 patients, only fatigue (68%) and weakness (53%) were found in more than 50% of older patients; cognitive change and functional decline are late manifestations — measure TSH at the earliest indication",
+              "Hashimoto is the main cause; also radiation, surgery, iodine drugs (amiodarone, contrast), antithyroid drugs; lithium, interferon-α, IL-2, TKIs (sunitinib) and checkpoint inhibitors (pembrolizumab) accelerate it; bexarotene and octreotide cause secondary hypothyroidism"
+            ]
+          },
+          {
+            "title": "Levothyroxine (pp. 1552–1553, Table 98-7)",
+            "items": [
+              "Use levothyroxine, usually lifelong; T3 or desiccated thyroid should not be used in older people (cardiac risk); with age ≥65 and cardiac disease, \"start low, go slow\" (not trial-tested) — smallest doses, 25- and 50-µg tablets, are reasonable starts",
+              "TSH at 6 weeks (six half-lives), older people may need 7–8 weeks; increments up to 25 µg, finer 12-µg steps above 75–100 µg; target toward the upper limit of normal, as high as 4–6 mU/L over age 80; full dose lower than 1.6 µg/kg/day; IV dose = 75% of oral; annual TSH once stable",
+              "Variable TSH: consider adherence first (missing one 112-µg dose weekly averages 96 µg/day); rising TSH: decreased absorption (iron, calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, PPIs, celiac, H pylori, atrophic gastritis, Crohn, short bowel), increased metabolism (phenobarbital, carbamazepine, phenytoin, rifampin) or increased TBG (estrogens, hepatitis)",
+              "As many as 40% of older people on replacement may have a low TSH — iatrogenic hyperthyroidism risks AF and bone loss"
+            ]
+          },
+          {
+            "title": "Myxedema coma and subclinical hypothyroidism (pp. 1552–1554)",
+            "items": [
+              "Myxedema coma occurs almost exclusively in older people (coma not required; altered mental status common): long-standing untreated hypothyroidism decompensated by infection, cold, alcohol, narcotics, sedatives or antipsychotics; hypothermia, bradycardia, hypoventilation, hyponatremia, hypoglycemia, elevated CK",
+              "Draw cortisol, then IV hydrocortisone — thyroid hormone without hydrocortisone can precipitate adrenal crisis (stop if cortisol adequate); levothyroxine 200–400 µg initially then 75–100 µg daily; T3 generally discouraged; avoid sedatives; treat precipitants",
+              "Subclinical hypothyroidism (high TSH, normal free T4): 4% overall, ~10% at ≥65, more in women; repeat in 1–3 months if TSH 4.5–14.9 and 1–2 weeks if ≥15; TSH ≥10 predicts CV mortality, CHD and heart failure, ≥7 predicts CV mortality; no association with fractures, dementia or depression",
+              "Figure 98-4 (≥65 years): 4.5–6.9 mU/L treatment not recommended; 7.0–9.9 consider LT4; ≥10.0 treat (based on associations, not trial evidence); treatment did not improve fatigue or symptoms in a trial aged ≥60; average dose 1 µg/kg/day"
+            ]
+          }
+        ],
+        "note": "The book's own Hypothyroidism section opens with \"Overt hyperthyroidism is defined as a high TSH with low free T4\" — read it as hypothyroidism (p. 1551).",
+        "source": "Hazzard 8e, Tables 98-4 to 98-7 and Figure 98-4, printed pages 1551–1554",
+        "tested": {
+          "sitting": "2025-Jun",
+          "number": 6,
+          "questionId": "mcq-a9564119e3f03b2dcc342926"
+        }
+      },
+      {
+        "title": "Thyroid nodules and thyroid cancer (Table 98-8)",
+        "mnemonic": "Dark, ragged, tall, vascular, tiny calcium",
+        "page": "1555–1556",
+        "groups": [
+          {
+            "title": "High-risk ultrasound features (p. 1555)",
             "items": [
               "Hypoechogenicity",
               "Irregular margins",
@@ -1779,10 +2217,27 @@
               "Intranodular vascularity",
               "Microcalcifications"
             ]
+          },
+          {
+            "title": "Evaluation (pp. 1554–1556, Table 98-8)",
+            "items": [
+              "Nodules in 50% of glands at autopsy; malignancy in 7% to 9% of nodules, higher in men; evaluation does not differ by age; nonpalpable nodules carry the same risk as palpable of the same size, and multiple nodules the same risk as a solitary one",
+              "FNA indicated: abnormal cervical lymph nodes; ≥1 cm solid and hypoechoic; ≥1.5 cm isoechoic or hyperechoic solid. FNA or observation: mixed cystic-solid or spongiform ≥2 cm. FNA not required: purely cystic or <1 cm",
+              "Low TSH → radionuclide scan; functioning \"hot\" nodules rarely harbor malignancy and do not require cytology; indeterminate (AUS/FLUS, follicular) aspirates → molecular testing",
+              "Benign: repeat ultrasound in 12–18 months, then every 2–5 years; FNA twice benign needs no more aspirations; compressive goiter may need surgery even if benign"
+            ]
+          },
+          {
+            "title": "Thyroid cancer (p. 1556)",
+            "items": [
+              "Incidence peaks at 65–69 (29.6/100,000); majority papillary; 5-year survival 98% (50–64), 97% (65–74), 88% (≥75); lobectomy is an option for 1–4 cm tumors without extrathyroidal extension or nodes",
+              "Medullary (C-cell): total thyroidectomy, follow calcitonin and CEA; radioactive iodine has no effect (no NIS); all patients need RET germline testing",
+              "Anaplastic: mean age 65, worst prognosis, median survival 5 months, include palliative care; thyroid lymphoma arises with Hashimoto, asymmetric pseudocystic pattern, needs large-needle or surgical biopsy, thyroidectomy not indicated"
+            ]
           }
         ],
         "note": "Hazzard includes intranodular vascularity. ACR TI-RADS scores composition, echogenicity, shape, margins and echogenic foci. Doppler vascularity carries no points in that score (ACR TI-RADS, 2017).",
-        "source": "Hazzard 8e, printed page 1555",
+        "source": "Hazzard 8e, Table 98-8 and Figure 98-5, printed pages 1554–1556",
         "tested": {
           "sitting": "2025-Jun",
           "number": 55,
@@ -1822,12 +2277,39 @@
     ],
     "105s": [
       {
-        "title": "HCAP definition in the book",
-        "mnemonic": "Hospital, home, infusion; dialysis, wound, family",
-        "page": "1682",
+        "title": "Pneumonia burden, risk factors and usual organisms",
+        "mnemonic": "Pneumococcus 20%–65%; age shifts away from atypicals toward H influenzae and GNB; early HAP <5 d vs late",
+        "page": "1680–1681",
         "groups": [
           {
-            "title": "",
+            "title": "Epidemiology and host risk (p. 1680)",
+            "items": [
+              "Incidence 2–10 per 1000 per year overall; 25–40 per 1000 with mortality 7% to 35% in patients older than 65; risk higher in males and rises dramatically with age",
+              "US: >4 million outpatient visits and >1 million hospitalizations a year (600,000 in adults >65); 10% to 20% need ICU; mean stay 5 days; overall 30-day mortality 23% (1%–2% in young without comorbidity vs 25%–50% in older adults with severe comorbidity; three times higher over 85 than at 65–74); >50,000 deaths a year, 85% over 65; 30-day readmission ~20%",
+              "Risk factors: indwelling devices (nasogastric tube, urinary catheter), COPD, diabetes, cancers, liver, heart and renal disease, tobacco, malnutrition, splenectomy, age extremes; in older adults also swallowing disorders, sedatives, disability and baseline functional status; vaccination and ACE inhibitors (cough stimulation) are protective",
+              "Microaspiration of oropharyngeal flora is the most frequent mechanism (in up to half of older patients hospitalized with pneumonia); systematic review risk factors: male gender, dementia, COPD, antipsychotics, PPIs — ACE inhibitor use was protective"
+            ]
+          },
+          {
+            "title": "Etiology (p. 1681)",
+            "items": [
+              "S pneumoniae is the most common agent (20%–65%); with increasing age atypicals (Legionella, Mycoplasma, Chlamydophila) become less frequent and H influenzae and gram-negative bacilli relatively more frequent",
+              "Viruses in 12% to 18%; influenza, RSV and human metapneumovirus may account for 8% to 14% in older adults, especially in seasonal outbreaks",
+              "Neutropenia favors S aureus, enteric GNB such as Pseudomonas, and fungi (Aspergillus, Mucor, Candida); cellular immunodeficiency widens the spectrum (Pseudomonas, S aureus, Legionella, TB, fungi, Pneumocystis, CMV or RSV, helminths, protozoa)",
+              "HAP (book): after more than 48 hours of hospital stay or during 10–14 days after discharge; mostly enteric GNB then S aureus; early HAP (within 5 days): E coli, K pneumoniae, Proteus, Serratia, H influenzae, S aureus, S pneumoniae; late HAP (>5 days): Acinetobacter, Pseudomonas and MRSA increase"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 1680–1681"
+      },
+      {
+        "title": "Who needs resistant-organism coverage: HCAP and risk scores (Tables 105-1 to 105-3)",
+        "mnemonic": "Hospital, home, infusion; dialysis, wound, family",
+        "page": "1681–1683",
+        "groups": [
+          {
+            "title": "HCAP definition in the book (p. 1682)",
             "items": [
               "Hospitalization ≥2 days in the preceding 90 days",
               "Nursing-home or extended-care-facility residence",
@@ -1836,51 +2318,442 @@
               "Home wound care",
               "Family member with a multidrug-resistant pathogen"
             ]
+          },
+          {
+            "title": "Why individual risk factors are preferred (pp. 1682–1683)",
+            "items": [
+              "Up to 50% of ED pneumonia patients may meet HCAP criteria but only 10% to 30% have resistant bacteria — high sensitivity, limited specificity, excess broad-spectrum use; HCAP ignores severity",
+              "Shorr MDRO score: recent hospitalization 4, admission from long-term care 3, hemodialysis 2, critical illness 1 point; total 0 → negative predictive value 84%",
+              "Severe pneumonia plus two risk factors (immunosuppression, hospitalization in prior 90 days, Barthel <50, antibiotics within 6 months) → MDRO 2% vs 27%; Ewig / Brito-Niederman: at least two MDR factors (severe pneumonia, hospitalization in prior 90 days, nursing-home residence, severe dependence, immunosuppression, antibiotics in prior 6 months) → empiric MDRO coverage warranted",
+              "Pseudomonas is low in older adults (1%–2%): suspect with severe COPD (FEV1 <35% predicted), multiple prior antibiotics, ICU admission, bronchiectasis, prior colonization; 20% (US) and 35% (Europe) of Klebsiella isolates were ESBL-producing",
+              "Shorr MRSA score low risk if ≤1 (2 points: recent hospitalization or ICU admission; 1 point each: age <30 or >79, prior IV antibiotics, dementia, cerebrovascular disease, female with diabetes, residential care home); suspect MRSA with bilateral infiltrates with cavitation or risk factors, mainly in severe disease"
+            ]
+          },
+          {
+            "title": "Pathogen risk tables (pp. 1681–1683, Tables 105-1 to 105-3)",
+            "items": [
+              "Table 105-1 HAP: MDR — prior antibiotics, hospitalization >5 days in previous 90, high hospital resistance, nursing home, home IV therapy, chronic dialysis, wound care, MDR contact, immunosuppression; Pseudomonas — recent ICU, prior antibiotics, chronic steroids, structural lung disease, late-onset nosocomial; Legionella — chronic steroids, hematologic cancer, contaminated water; S aureus — ICU, prior influenza, MRSA prevalence, TBI, coma, diabetes, renal failure; anaerobes — poor oral hygiene, decreased consciousness, airway manipulation, abdominal surgery",
+              "Table 105-2: Pseudomonas — FEV1 <35%, COPD with >4 antibiotic courses in a year, bronchiectasis with colonization, nasogastric feeding, ICU; Enterobacteriaceae/anaerobes — functional impairment, aspiration risk, dysphagia, GERD, vomiting, cerebrovascular disease, dementia, periodontal disease, poor oral hygiene; ESBL — prior antibiotics, hemodialysis, long-term urinary catheter, long-stay center, recent hospitalization, diabetes, recurrent UTI",
+              "Table 105-3 exposures: birds, fowl and farm animals → C psittaci; rabbits → Coxiella burnetii; bats or endemic area → Histoplasma; air conditioning or cooling towers → L pneumophila; Southeast Asia → B pseudomallei, avian influenza; alcohol → S pneumoniae, K pneumoniae, anaerobes, S aureus; prison → S pneumoniae, M tuberculosis; steroids → S aureus, Aspergillus, L pneumophila"
+            ]
           }
         ],
         "note": "One listed exposure meets the book’s historical HCAP definition. Current practice (not the book): ATS/IDSA retired HCAP as a trigger for empiric broad-spectrum treatment. Use locally validated MRSA and Pseudomonas risk factors, particularly prior respiratory isolation or recent hospitalization with parenteral antibiotics, together with illness severity. ATS/IDSA CAP guideline, 2019, Table 4 and recommendation 11.",
-        "source": "Hazzard 8e, printed page 1682",
+        "source": "Hazzard 8e, Tables 105-1 to 105-3, printed pages 1681–1683",
         "tested": {
           "sitting": "2024-May",
           "number": 26,
           "questionId": "mcq-58ac2b29058e672521531e55"
         }
-      }
-    ],
-    "76s": [
+      },
       {
-        "title": "High-output HF causes",
-        "mnemonic": "Anemia, thyroid, thiamine, shunt, size",
-        "page": "1172",
+        "title": "Presentation, tests and severity scores (Tables 105-4 to 105-7)",
+        "mnemonic": "CURB-65: 0–1 home, 2 consider admission (9.2%), 3 admit (15%), 4–5 ICU (>40%); admit if PSI ≥III or CURB-65 ≥2",
+        "page": "1683–1687",
         "groups": [
           {
-            "title": "",
+            "title": "Presentation and diagnosis (pp. 1683–1685)",
             "items": [
-              "Chronic anemia",
-              "Hyperthyroidism",
-              "Thiamine deficiency",
-              "AV shunting (dialysis fistula/AVM)",
-              "Morbid obesity"
+              "Atypical presentations are more frequent: altered mental status or behavior, acute functional impairment, falls, dizziness, loss of consciousness, weakness, anorexia, dehydration, incontinence (most often with cognitive impairment); older adults less often have fever, tachycardia or leukocytosis — RR and consciousness may be the only early signs",
+              "Chest x-ray confirms the diagnosis but signs may be absent in up to 30% (more with dehydration and neutropenia) — repeat after 24–48 hours; CT is very accurate but reserved for atypical films or nonresponse",
+              "CRP and WBC are not helpful for severity; procalcitonin has not shown good sensitivity for bacterial infection in older populations but may help assess severity; lactate ≥2 mmol/L predicts 30-day mortality; MR-proADM is a prognostic marker",
+              "Pneumococcal urinary antigen: sensitivity >60%, specificity >90%, unaffected by prior antibiotics, positive until 3 months after resolution; Legionella antigen detects only serogroup I with sensitivity >90%; the author advises blood cultures in all older adults with pneumonia; adequate sputum in about a third"
+            ]
+          },
+          {
+            "title": "Scores and site of care (pp. 1685–1687)",
+            "items": [
+              "PSI and CURB-65 predict 30-day mortality similarly; PSI overweights age and hypoxemia; CURB-65 omits hypoxemia and function; neither is very useful for ICU decisions; oxygenation may be the best prognostic indicator in older adults",
+              "CURB-65 (1 point each): confusion; urea >44 mg/dL (BUN >20); RR ≥30; SBP <90 or DBP ≤60; age ≥65 — 0–1 mortality 0.7%–2.1% (possible outpatient), 2 = 9.2% (consider hospital), 3 = 15% (admit), 4–5 >40% (consider ICU)",
+              "PSI groups: I ≤50 years without risk predictors 0.1%, II ≤70 0.6%, III 71–90 2.8%, IV 91–130 8.2%, V >130 29.2%; admit if PSI ≥III or CURB-65 ≥2; short-stay unit is a safe alternative for CURB-65 of 2 or PSI III",
+              "ICU tools: SCAP (major pH <7.30 = 13, SBP <90 = 11; minor confusion 5, BUN >30 5, RR >30 9, multilobar 5, PaO2 <54 or P/F <250 6, age ≥80 5); SMART-COP predicts vasopressor or ventilatory support (≥3 moderate risk); ATS/IDSA: ICU if 1 major (ventilation, septic shock) or 3 minor criteria",
+              "Discharge criteria: HR <100, RR <24, axillary temperature <37.2°C, SBP >90 mm Hg, SpO2 >90%, good awareness and oral tolerance; most stabilize by hospital day 3–4, up to 7 days in frail older adults"
             ]
           }
         ],
         "note": "",
-        "source": "chapters/hazzard8e_ch76_study.md",
+        "source": "Hazzard 8e, Figures 105-1 and 105-2, Tables 105-4 to 105-7, printed pages 1683–1687"
+      },
+      {
+        "title": "Antibiotic choice, duration, failure and prevention (Tables 105-8 to 105-11)",
+        "mnemonic": "Two questions: severe or unusual-pathogen risk? frail? Pseudomonas = antipseudomonal β-lactam + quinolone or aminoglycoside",
+        "page": "1687–1691",
+        "groups": [
+          {
+            "title": "Empiric and directed regimens (pp. 1687–1689, Tables 105-8 to 105-10)",
+            "items": [
+              "Both answers \"no\" → regimens used in younger adults; severe pneumonia or unusual-pathogen risk → consider broadening; mildly frail → same antibiotics plus monitoring of function and cognition; moderate-severe frailty → broader coverage in addition to routine pathogens",
+              "Table 105-8 (no frailty): outpatient amoxicillin/clavulanate or second-generation cephalosporin + azithromycin or fluoroquinolone; inpatient amoxicillin/clavulanate or ceftriaxone, cefotaxime or ceftaroline + azithromycin or fluoroquinolone; severe: ceftriaxone, cefotaxime, ceftaroline or ertapenem + azithromycin or fluoroquinolone ± linezolid or vancomycin (S aureus risk) ± antipseudomonal β-lactam ± oseltamivir. Frail: ertapenem, or amoxicillin/clavulanate, or ceftriaxone + clindamycin",
+              "Table 105-9: Pseudomonas — piperacillin/tazobactam, imipenem, meropenem or cefepime + levofloxacin, ciprofloxacin, amikacin or tobramycin; ESBL Enterobacteriaceae — ertapenem; MRSA — add linezolid or vancomycin",
+              "Table 105-10 HAP: early (<5 d) without risk factors — ceftriaxone, cefotaxime, ceftaroline or fluoroquinolone; late (≥5 d) or with risk factors — ceftazidime, cefepime, imipenem, meropenem or piperacillin/tazobactam + ciprofloxacin, levofloxacin, amikacin or tobramycin ± linezolid or vancomycin",
+              "First dose as soon as possible; ICU → β-lactam + macrolide or fluoroquinolone (combination superior to fluoroquinolone monotherapy); add oseltamivir during influenza circulation even after 48 hours; if Legionella cannot be ruled out give a macrolide or respiratory quinolone with the β-lactam; quinolones should not be given when pulmonary TB is suspected (tuberculostatic, delays diagnosis)"
+            ]
+          },
+          {
+            "title": "Duration, failure, supportive and palliative care (pp. 1690–1691)",
+            "items": [
+              "Switch IV to oral once stable; 5–7 days is sufficient even in older adults; extend for Legionella, resistant GNB or MRSA, fever >72 hours, more than one instability criterion, inadequate initial coverage or complications",
+              "Treatment failure = no stability after 3–4 days, or deterioration, respiratory failure or septic shock in the first 72 hours (fivefold mortality) — but stability may take longer without failure in severe pneumonia or serious comorbidity",
+              "Early mobilization: out of bed for at least 20 minutes from the first day if possible; in advanced dementia with limited prognosis clear benefits of IV antibiotics are not proven — withholding antibiotics may be appropriate for some",
+              "Prevention: influenza and pneumococcal vaccination for all ≥65; book cites ACIP PCV13 first with PPS at least 8 weeks later; oral care (daily mechanical cleaning, chlorhexidine for gingivitis, saliva substitutes for xerostomia, weekly oral evaluation) may reduce pneumonia (not shown in highest-risk groups in a high-quality trial); avoid sedatives and especially antipsychotics; justify PPIs; ACE inhibitors may reduce risk"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 105-8 to 105-11, printed pages 1687–1691",
+        "tested": {
+          "sitting": "2026-Jun-Basic",
+          "number": 141,
+          "questionId": "mcq-dd3ca4e7f3e974c9a3ac3e3f"
+        }
+      },
+      {
+        "title": "Tuberculosis in older adults",
+        "mnemonic": "Two-step TST: <10 mm → repeat at 2 weeks; positive ≥10 mm and +6 mm; INH hepatotoxicity 4%–5% over 65",
+        "page": "1691–1696",
+        "groups": [
+          {
+            "title": "Epidemiology and clinical picture (pp. 1691–1693)",
+            "items": [
+              ">1.7 billion (about 25%) infected; two waves of incidence: 15–35 years and after 65; long-term facilities increase transmission",
+              "About 95% of primary infections are asymptomatic and become latent; lifetime risk of active disease 5% to 10%; in 50% to 80% of those with active disease TB reactivates within the first 2 years; untreated HIV 10% per year; diabetes, head and neck cancer, gastrectomy, dialysis, weight loss, transplant immunosuppression, corticosteroids, TNF inhibitors and smoking raise risk",
+              "Older adults: more disseminated and extrapulmonary forms, less cavitation, middle or lower lobe infiltrates, cryptic presentations; miliary TB and tuberculous meningitis are more common in older adults in the US; diagnosis is often delayed or made at autopsy; nursing-home residents are at risk from recent transmission"
+            ]
+          },
+          {
+            "title": "Diagnosis (pp. 1693–1694)",
+            "items": [
+              "Two-step TST for initial geriatric assessment (anergy): if the first induration is <10 mm, repeat after 2 weeks; positive = ≥10 mm and an increase of ≥6 mm over the first; false positives with nontuberculous mycobacteria and BCG; distinguish conversion from booster",
+              "IGRA: much higher specificity with the same sensitivity (lower in immunosuppressed and under 5); cannot distinguish previous from current infection or latent from active TB",
+              "Smear needs a minimum of 10^4–5 AFB to be seen by light microscopy; culture up to 6 weeks (radiometric as few as 8 days); bronchoscopy has diagnostic value but weigh risk in the frail and very old"
+            ]
+          },
+          {
+            "title": "Treatment (pp. 1694–1696)",
+            "items": [
+              "Isoniazid hepatotoxicity in up to 4% to 5% of patients older than 65 vs <1% under 65; chemoprophylaxis generally only if TST induration increases by ≥15 mm after a previous negative test; in close contacts and high-risk people with negative TST or IGRA, consider preventive treatment unless contraindicated",
+              "Latent TB: isoniazid 9 months unless resistance suspected; rifampin 4 months if INH-resistant or intolerant; isoniazid plus rifapentine 12 weeks also effective",
+              "Active TB: 2 months isoniazid, rifampin, pyrazinamide, ethambutol, then isoniazid + rifampin ≥4 months (6 total); extend continuation to 7 months (9 total) if cavitary disease plus positive culture at 2 months, or no pyrazinamide; MDR TB 18–24 months with four or five active drugs",
+              "Asymptomatic AST rise in ~20% on the four-drug regimen; stop hepatotoxic drugs if bilirubin ≥3 mg/dL or transaminases >5× ULN (>3× with hepatitis symptoms), then restart one at a time once tests return to baseline (or <2× normal)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 105-12, printed pages 1691–1696"
+      }
+    ],
+    "76s": [
+      {
+        "title": "Aging heart, causes and precipitants (Tables 76-3, 76-4)",
+        "mnemonic": "HTN + CAD >70%; high output = anemia, thyroid, thiamine, shunt, obesity; #1 precipitant = nonadherence (up to 2/3)",
+        "page": "1169–1173",
+        "groups": [
+          {
+            "title": "What aging does to filling (pp. 1169–1170)",
+            "items": [
+              "In older persons as much as 30% to 40% of LV end-diastolic volume is attributable to atrial contraction, so older individuals become increasingly reliant on the atrial \"kick\" (in the young most filling occurs in the first half of diastole)",
+              "Restrictive filling pattern (tall narrow E-wave, small A-wave <50% of the E-wave) indicates marked elevation of LV diastolic pressure, tends to be associated with a poor prognosis, and almost always occurs in advanced cardiac disease — not attributable to aging alone",
+              "Older hearts are \"volume sensitive\": small increments in volume (dietary sodium indiscretion, IV fluid) cause abrupt pressure rises and congestion, while volume contraction (poor intake, overdiuresis) causes marked falls in stroke volume, cardiac output and BP",
+              "AF precipitates HF for two reasons: loss of the atrial kick, and the rapid irregular rate shortens diastolic filling; the fourth major effect of aging is mitochondria that cannot meet raised ATP demand under stress",
+              "Other organs: lower GFR, less response to diuretics with more diuretic-induced electrolyte abnormalities, impaired thirst, impaired baroreflex (orthostatic hypotension or syncope), and altered pharmacokinetics/pharmacodynamics with near-universal polypharmacy"
+            ]
+          },
+          {
+            "title": "Etiologies (pp. 1170–1172, Table 76-3)",
+            "items": [
+              "Hypertension and coronary heart disease are the most common causes, accounting for more than 70% of cases; in older adults ischemic cardiomyopathy is the most common cause of HF",
+              "Hypertensive hypertrophic cardiomyopathy is seen most commonly in older women, often with mitral annular calcification; calcific aortic stenosis is the most common valvular disease requiring invasive treatment (AVR is the second most common major cardiac procedure after CABG in patients >70)",
+              "Wild-type transthyretin amyloidosis (ATTRwt) found in 13% of older adults hospitalized for HFPEF with LV wall thickness >12 mm; variant ATTRv is present in up to 4% of African Americans; takotsubo affects mostly women",
+              "High-output failure is frequently overlooked: chronic anemia, hyperthyroidism, thiamine deficiency, arteriovenous shunting (dialysis fistula or AV malformation) and morbid obesity",
+              "Infective endocarditis is uncommon but important because curative therapy exists; absence of fever or murmur does not exclude it in older individuals"
+            ]
+          },
+          {
+            "title": "Precipitants and offending drugs (pp. 1172–1173, Table 76-4)",
+            "items": [
+              "Most common precipitant with preexisting HF: nonadherence to medications and/or diet — may contribute to as many as two-thirds of exacerbations (harder with cognitive impairment, depression, poor mobility or limited social support)",
+              "Among cardiac factors, myocardial ischemia or infarction and new-onset or recurrent AF or flutter are the most common causes of an acute episode; sick sinus syndrome is a frequent cause of bradyarrhythmias; in hospitalized patients iatrogenic volume overload is important",
+              "Noncardiac triggers: pneumonia, PE, COPD exacerbation, sepsis or pyelonephritis, inadequate BP control, thyroid disease, anemia, declining renal function, alcohol",
+              "Approximately 30% to 50% of older adults with HF take at least one medication that can cause or worsen HF: NSAIDs (impair renal sodium and water excretion and antagonize ACE inhibitors), corticosteroids and estrogens (fluid retention), thiazolidinediones, minoxidil, clonidine, β-blockers (including ophthalmic) and calcium channel blockers in excess, class Ia and Ic antiarrhythmics"
+            ]
+          }
+        ],
+        "note": "Rheumatic mitral stenosis and constrictive pericarditis are less common or rare causes in older adults (pp. 1171–1172).",
+        "source": "Hazzard 8e, Tables 76-3 and 76-4, printed pages 1169–1173",
         "tested": {
           "sitting": "2024-Sep",
           "number": 49,
           "questionId": "mcq-3b316d09c1a5d91bc326475c"
         }
+      },
+      {
+        "title": "Diagnosis: atypical presentation, BNP, workup and HFREF vs HFPEF (Tables 76-5 to 76-7)",
+        "mnemonic": "BNP >500 = likely, <100 (nonobese) = unlikely; HFPEF = old, female, hypertensive, S4, LVH",
+        "page": "1173–1175",
+        "groups": [
+          {
+            "title": "Symptoms and signs (p. 1173, Table 76-5)",
+            "items": [
+              "Most common symptoms: exertional shortness of breath, orthopnea, edema, bloating, fatigue and exercise intolerance; atypical symptoms are common, particularly over age 80 — fatigue, malaise, weight loss, confusion, irritability, sleep disturbance, anorexia, nausea, abdominal bloating, diarrhea or constipation",
+              "HF in older adults is paradoxically both over- and underdiagnosed: rales may come from chronic lung disease and edema from venous insufficiency or calcium channel blockers",
+              "Highly specific signs in older patients: pulsus alternans, an S3 gallop, and jugular venous distension at rest or with the abdominojugular reflux maneuver; impaired sensorium or Cheyne-Stokes respirations may be the only findings"
+            ]
+          },
+          {
+            "title": "BNP and initial workup (pp. 1173–1175, Table 76-6)",
+            "items": [
+              "BNP or NT-proBNP is the single most useful test, but levels increase modestly with age (especially in women), with declining renal function and worsening anemia, and are generally lower with higher BMI — so specificity declines with age",
+              "BNP >500 pg/mL in the appropriate clinical context is highly suggestive of active HF; a normal value (<100 pg/mL) in a nonobese older adult makes HF much less likely",
+              "Class I (most patients): CBC; chemistries including magnesium, calcium, liver tests and lipid profile; TSH; BNP/NT-proBNP; urinalysis; chest radiograph and ECG; 2-D echo with Doppler; catheterization and angiography if angina or significant ischemia unless not a revascularization candidate",
+              "Class II (selected): iron and ferritin, rheumatologic/HIV/amyloid (light chains, immunofixation) or pheochromocytoma testing if suspected, troponin, sleep-disordered breathing screening, technetium-99 scan if amyloidosis is suspected; Class III: routine repeat LV function in stable patients and routine endomyocardial biopsy"
+            ]
+          },
+          {
+            "title": "HFREF vs HFPEF (p. 1175, Table 76-7)",
+            "items": [
+              "HFREF is usually defined as EF less than 40% to 50%; in the chapter's ensuing discussion HFREF = EF <45% and HFPEF = EF ≥45%; no single clinical feature reliably distinguishes them, so LV function must be measured (echocardiography is the most useful technique)",
+              "Favor HFREF: age <60, male, prior MI, alcoholism, valvular insufficiency; may be normotensive or hypotensive, JVD, displaced PMI, S3 gallop, pitting edema; Q waves on ECG",
+              "Favor HFPEF: age >70, female, chronic hypertension, renal disease, obesity, diabetes, aortic stenosis, amyloidosis; often hypertensive, JVD and peripheral edema often absent, preserved PMI, S4 gallop; LV hypertrophy on ECG",
+              "Systolic and diastolic dysfunction are not mutually exclusive: almost all patients with significant systolic dysfunction also have Doppler evidence of diastolic dysfunction (pp. 1175–1176)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 76-5 to 76-7, Figure 76-6, printed pages 1173–1176",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 56,
+          "questionId": "mcq-551b3101ea16a79edb40dc20"
+        }
+      },
+      {
+        "title": "HFREF drug therapy: doses, trials and what each drug changes",
+        "mnemonic": "Carvedilol, metoprolol succinate, bisoprolol — the only three; ARNI vs enalapril −20%; diuretics and digoxin: no mortality benefit",
+        "page": "1179–1183",
+        "groups": [
+          {
+            "title": "β-Blockers (p. 1179)",
+            "items": [
+              "Long-term β-blockade improves LV function and reduces total mortality and sudden cardiac death; carvedilol, bisoprolol and metoprolol succinate are US-approved and are \"the only three drugs that were studied and subsequently demonstrated benefit\" in HF outcomes",
+              "Start carvedilol 3.125–6.25 mg BID, metoprolol tartrate 6.25 mg BID or QID (or metoprolol succinate 12.5–25 mg daily), bisoprolol 1.25–2.5 mg daily; increase at about 2-week intervals to carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily",
+              "SENIORS (2128 patients ≥70, mean 76): nebivolol significantly lowered death or cardiovascular hospitalization, with similar results in those over 85",
+              "Contraindications: severe decompensated HF, significant bronchospastic disease, resting HR <50, SBP <90–100 mm Hg, heart block greater than first degree, known intolerance; a modest worsening of symptoms (especially fatigue) may occur in the first weeks"
+            ]
+          },
+          {
+            "title": "ACE inhibitors, ARBs, ARNI (pp. 1179–1181)",
+            "items": [
+              "ACE inhibitors reduce mortality and hospitalization and improve exercise tolerance and quality of life; start low (captopril 6.25–12.5 mg TID or enalapril 2.5–5 mg BID); dry cough requires discontinuation in 5% to 10%; reduce or stop for symptomatic hypotension, creatinine rise of 1 mg/dL or greater, or potassium above 5.5 mEq/L",
+              "ARBs: ELITE-II (losartan 50 mg daily vs captopril 50 mg TID, mean age 71) showed similar mortality; CHARM-Alternative (ACE-intolerant) candesartan cut CV death or HF hospitalization by 30%; combining ACEI and ARB is not recommended",
+              "ARNI (sacubitril/valsartan) reduced CV death or HF hospitalization by 20% vs enalapril in PARADIGM-HF, consistent in those <75 and >75; more hypotension and renal insufficiency and possible angioedema, but lower risk of creatinine and potassium elevation than ACEI",
+              "Switch from ACEI or ARB to ARNI is recommended for all HFREF, with at least a 36-hour washout from ACE inhibitors; start low (eg, 24/26 mg BID) in older adults"
+            ]
+          },
+          {
+            "title": "MRAs and SGLT2 inhibitors (p. 1181)",
+            "items": [
+              "RALES: spironolactone 12.5–50 mg daily reduced mortality 30% and HF hospitalization 35% in NYHA III–IV with EF ≤35%; EPHESUS: eplerenone 25–50 mg reduced mortality 15% with EF ≤40% 3–16 days after MI; EMPHASIS-HF (NYHA II, EF ≤35%) stopped early for benefit",
+              "MRAs recommended for NYHA II–IV with EF ≤35% and post-MI EF ≤40%; contraindicated with creatinine ≥2.5 mg/dL or preexisting hyperkalemia; risk of hyperkalemia within 3–14 days of starting or increasing; painful gynecomastia in up to 10% on long-term spironolactone, rare with eplerenone",
+              "DAPA-HF and EMPEROR-Reduced: SGLT2 inhibitors reduce death and HF hospitalization and renal events, with similar efficacy over 75 and regardless of diabetes",
+              "SGLT2 side effects: genital yeast infections, UTIs, urinary frequency, renal dysfunction; rare but more severe DKA and amputation are more common in older adults"
+            ]
+          },
+          {
+            "title": "Hydralazine–nitrates, diuretics, digoxin, ivabradine, CCBs (pp. 1181–1183)",
+            "items": [
+              "Hydralazine plus nitrates is an acceptable alternative if ACEI or ARB not tolerated (A-HeFT, 1050 Black patients, NYHA III–IV: lower mortality); start hydralazine 12.5–25 mg TID–QID and isosorbide dinitrate 10 mg TID–QID; headache, dizziness, drug-induced lupus; multiple daily doses add pill burden",
+              "Diuretics relieve congestion but there are no data to suggest a mortality benefit; furosemide 20–160, bumetanide 0.5–5, torsemide 5–100 mg/day; nonresponders may respond to bumetanide or torsemide or added metolazone 2.5–10 mg (risk of life-threatening hyponatremia and hypokalemia); also hypomagnesemia and metabolic alkalosis",
+              "Digoxin (DIG, 6800): no mortality difference (34.8% vs 35.1%) but 28% fewer HF hospitalizations; levels 0.5–0.9 ng/mL may be associated with improved survival; 0.125 mg daily usually suffices with normal renal function; check level 2–4 weeks after starting; toxicity can occur at \"therapeutic\" levels and is potentiated by hypokalemia and hypomagnesemia",
+              "Ivabradine (SHIFT: EF ≤35%, sinus rhythm, HR ≥70): benefit from fewer HF hospitalizations, not CV death — titrate β-blockers first; nifedipine, diltiazem and verapamil are contraindicated in HFREF and there are no approved CCB indications in HFREF"
+            ]
+          }
+        ],
+        "note": "Antithrombotic therapy is unproven without AF, rheumatic mitral disease or prior embolization (WATCH, WARCEF; p. 1183).",
+        "source": "Hazzard 8e, printed pages 1179–1183",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 96,
+          "questionId": "mcq-cb7d90148e8999fdf9097145"
+        }
+      },
+      {
+        "title": "HFPEF treatment trials (Table 76-11)",
+        "mnemonic": "HFPEF: only SGLT2 clearly helps (fewer admissions); candesartan, spironolactone, digoxin cut admissions — none cut all-cause death",
+        "page": "1184–1188",
+        "groups": [
+          {
+            "title": "General approach (pp. 1184, 1186)",
+            "items": [
+              "More than 50% of older HF patients have HFPEF, yet large trials have not clearly shown major benefit for any agent except SGLT2 inhibitors — therapy is largely empiric except for transthyretin cardiac amyloidosis",
+              "At least 70% to 80% have hypertension: treat aggressively; it may be reasonable to aim for SBP <130 and DBP <90 mm Hg (SPRINT), personalized for fall risk and orthostatic hypotension",
+              "Diuretics are essential for congestion, but HFPEF patients are \"volume sensitive\" — overly zealous diuresis lowers stroke volume and causes fatigue, hypotension and prerenal azotemia",
+              "β-Blockers have little or no direct effect on diastolic function; with EF ≥50% trial benefits are not observed and data suggest a (nonsignificant) increase in mortality; chronotropic incompetence may be worsened — individualize"
+            ]
+          },
+          {
+            "title": "Trial results (pp. 1186–1188, Table 76-11)",
+            "items": [
+              "PEP-CHF (850 patients ≥70, perindopril): no significant difference in the primary outcome; HF hospitalizations reduced during the first year; no ACE inhibitor is approved for HFPEF",
+              "CHARM-Preserved (3024, EF >40%): mortality did not differ, but candesartan gave a 16% lower risk of HF hospitalization and 29% fewer total HF admissions",
+              "TOPCAT (3445, EF ≥45%): spironolactone did not change the primary composite but reduced HF hospitalization 17%; post hoc in the Americas, 18% lower primary end point and 26% lower CV mortality",
+              "Ancillary DIG (988, EF >45%): digoxin had no effect on mortality; fewer HF hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes — not recommended except for AF rate control",
+              "PARAGON (4822, EF ≥45%): sacubitril-valsartan did not significantly lower total HF hospitalizations and CV death (possible benefit with lower EF and in women); FDA approval regardless of EF but most effective with reduced EF; routine nitrates are not recommended"
+            ]
+          },
+          {
+            "title": "SGLT2 and tafamidis (p. 1188)",
+            "items": [
+              "EMPEROR-Preserved (5988, class II–IV, EF >40%, empagliflozin 10 mg): death or HF hospitalization lower (HR 0.79, 95% CI 0.69–0.90), mainly a lower risk of HF hospitalization, consistent with or without diabetes",
+              "All-cause mortality was not significantly reduced in any HFPEF trial in Table 76-11",
+              "Tafamidis (TTR stabilizer) in ATTR cardiac amyloidosis (ATTR-ACT): all-cause mortality 29.5% vs 42.9% and 32% fewer CV hospitalizations vs placebo; NYHA III patients had more CV hospitalizations, so diagnose early; meglumine 80 mg daily or free salt 61 mg daily (not substitutable per milligram); list price $225,000 per year"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 76-11, printed pages 1184–1189",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 45,
+          "questionId": "mcq-edd8a3bd4e1d30138e1e61de"
+        }
+      },
+      {
+        "title": "Nonpharmacologic care, devices, advanced HF and prognosis",
+        "mnemonic": "ICD saves life not quality; CRT = EF ≤35% + QRS ≥150 (LBBB best); 5-year survival <50%",
+        "page": "1176–1178, 1184, 1189–1190",
+        "groups": [
+          {
+            "title": "Nonpharmacologic therapy and exercise (pp. 1176–1178, Tables 76-8 to 76-10)",
+            "items": [
+              "Treating hypertension can reduce HF incidence by more than 50%; in one study nonadherence to medications and/or diet contributed to 64% of exacerbations and emotional/environmental factors to 26% of readmissions; 47% of 140 hospitalized patients ≥70 were readmitted within 90 days",
+              "Meta-analysis of 33 disease-management trials: HF readmissions −42%, all-cause readmissions −24%, mortality −20%; influenza vaccination is associated with reduced risk of death",
+              "Sodium limits of 1500–3000 mg/d are based primarily on expert consensus; Table 76-8 advises avoiding excess sodium (>2–3 g/d) and excess fluid (>2 L/d, especially if Na <130); PICNIC (120 malnourished, mean age 79): death or HF hospitalization at 1 year 27% vs 61%",
+              "HF-ACTION (2331, EF ≤35%): 7% reduction in death or hospitalization, not significant (p = 0.13); 11% after adjustment (p = 0.03); exercise contraindications include MI or unstable angina within 2 weeks, decompensated NYHA IV, untreated life-threatening arrhythmia, severe AS or HCM, acute serious illness",
+              "Exercise daily if possible, not less than three times a week; start with as little as 2–5 minutes and add 1–2 minutes per week; maximum HR = 208 − 0.7 × age for those not on rate-lowering drugs; otherwise use perceived exertion (Borg scale)"
+            ]
+          },
+          {
+            "title": "Devices (p. 1184)",
+            "items": [
+              "ICD: primary prevention in NYHA II–III HFREF with EF ≤35%, or secondary after cardiac arrest from ventricular tachyarrhythmia; benefit declines with age; life expectancy <12–18 months unlikely to benefit; patients ≥80 are twice as likely to have major implant complications; discuss deactivation before implantation",
+              "ICDs reduce sudden death but do not improve quality of life; CRT improves symptoms, exercise tolerance, quality of life and survival in selected HFREF, including octogenarians",
+              "CRT indication: NYHA II–IV HFREF, EF ≤35%, QRS ≥150 ms; LBBB (present in 20% to 30% of HFREF) gives the greatest benefit, and benefit tends to be greater in women; patients ≥80 are more likely to receive CRT-P",
+              "MitraClip (COAPT, n = 614, moderate-to-severe secondary MR despite maximal therapy): lower HF hospitalization and all-cause mortality than medical therapy alone — only after multidisciplinary heart-team evaluation including a geriatrician"
+            ]
+          },
+          {
+            "title": "Advanced HF and prognosis (pp. 1189–1190)",
+            "items": [
+              "Before calling HF refractory, search for treatable causes and review adherence; high-dose oral furosemide 200 mg BID or bumetanide 10 mg daily ± metolazone, or continuous IV furosemide 5–40 mg/h or bumetanide 0.5–1 mg/h",
+              "IV inotropes (dobutamine, milrinone) have not been shown to improve outcomes and may increase arrhythmias, but may reduce symptoms; home use for bridging or palliation",
+              "LVAD improves symptoms, exercise tolerance, quality of life and survival in selected patients, including those in their 70s and early 80s (bridge or destination therapy); GI bleeding, infection, stroke, pump thrombosis; palliative care consultation is required by CMS; most transplant centers exclude patients older than 70–75",
+              "5-year survival in older adults is less than 50%; among those ≥80 hospitalized with HF fewer than 25% survive 5 years; prognosis worse in men and ischemic etiology; adverse markers include higher NYHA class, elevated BNP, low SBP, hyponatremia, renal insufficiency, anemia, PAD, cognitive dysfunction, AF or high-grade ventricular arrhythmias",
+              "40% to 50% die from progressive HF, 40% from arrhythmias, 10% to 20% from other causes; overall survival is lower than for most forms of cancer"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 76-8 to 76-10, printed pages 1176–1178, 1184, 1189–1190",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 51,
+          "questionId": "mcq-61c1dacfc6182349c975f40d"
+        }
       }
     ],
     "77s": [
       {
-        "title": "Stroke-score components (Table 77-7A)",
-        "mnemonic": "Failure, pressure, age; diabetes, stroke, sex, vessels",
-        "page": "1202",
+        "title": "Syncope in older adults: orthostatic, vasovagal, carotid sinus, cardiac (Tables 77-1, 77-2)",
+        "mnemonic": "OH ≥20/10; CSH = ≥3 s pause or SBP ↓≥50 on massage; cardioinhibitory VVS = pause ≥3 s or HR <40 for >10 s",
+        "page": "1193–1195",
         "groups": [
           {
-            "title": "",
+            "title": "Orthostatic hypotension (pp. 1193–1194, Table 77-1)",
+            "items": [
+              "Syncope incidence rises sharply after 70 with more hospitalization and death; OH prevalence 30% over 75 and up to 50% in frail nursing-home residents",
+              "OH = sustained fall of ≥20 mm Hg systolic or ≥10 mm Hg diastolic on standing; initial (transient within 15 s), classic (within 3 min), delayed (>3 min), neurogenic (autonomic dysfunction, not just dehydration or drugs)",
+              "Contributors: blunted heart-rate response and baroreceptor sensitivity, lower aldosterone, impaired thirst, diuretics and vasodilators; autonomic neuropathy, diabetes, amyloidosis, Parkinson disease (Shy-Drager)",
+              "Postprandial syncope within 30–90 minutes of eating (splanchnic pooling): small frequent meals, cold water, octreotide may help; OH treatment — withdraw offending drugs, salt and fluid, rise slowly, stockings, leg crossing, midodrine or fludrocortisone"
+            ]
+          },
+          {
+            "title": "Reflex and cardiac syncope (pp. 1194–1195, Table 77-2)",
+            "items": [
+              "Vasovagal: prodrome (diaphoresis, warmth, pallor) and post-event fatigue often subtle or absent in older patients; cardioinhibitory = pauses ≥3 s or HR <40 for >10 s; vasodepressor = SBP fall ≥50 mm Hg without symptoms or 30–50 with symptoms and HR fall ≤10%; mixed",
+              "2017 ACC/AHA/HRS: dual-chamber pacing reasonable for patients older than 40 with recurrent VVS and spontaneous pauses; closed loop stimulation reduced recurrent syncope in preliminary trials",
+              "Carotid sinus hypersensitivity in up to 30% of older people with unexplained falls: ≥3-second pause or SBP fall ≥50 mm Hg on carotid sinus massage; with symptoms = carotid sinus syndrome; massage is routine in syncope unless bruit, or TIA, stroke or MI within 3 months; dual-chamber pacing recommended",
+              "Cardiac syncope more likely with older age, male sex, known heart disease, brief or no prodrome, exertional or supine syncope, few episodes, family history of sudden death"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 77-1 and 77-2, printed pages 1193–1195"
+      },
+      {
+        "title": "Bradyarrhythmia, pacemakers and CRT (Tables 77-3 to 77-5)",
+        "mnemonic": "SND = atrial (AAI) or dual; frail or rare pacing = VVI; RV pacing ≥40% → 2.6× HF admissions",
+        "page": "1195–1200",
+        "groups": [
+          {
+            "title": "Sinus node dysfunction and AV block (pp. 1195–1199, Tables 77-3, 77-4)",
+            "items": [
+              "Aging: fewer myocytes, more elastic and collagenous tissue, longer action potentials and diminished autonomic response; SND (sick sinus syndrome) = sinus bradycardia, arrest or SA exit block, often with paroxysmal AT or AF (tachy-brady)",
+              "More than 80% of permanent pacemakers go to patients ≥65; SND is the leading indication; PPM relieves symptoms and improves QOL in SND",
+              "PPM for symptomatic SND not due to reversible causes or due to needed medication; single-chamber atrial if no AV conduction disease, dual-chamber if present; ventricular pacing raises AF and causes pacemaker syndrome; single-chamber ventricular (or leadless) reasonable for infrequent pacing or survival <1 year",
+              "PPM for symptomatic Mobitz II, high-grade or third-degree AVB not due to reversible causes or due to needed medication; single-chamber ventricular PPM for expected infrequent pacing; dual-chamber pacing reduces AF vs VVI but not mortality or stroke"
+            ]
+          },
+          {
+            "title": "CRT, TAVR and end of life (pp. 1199–1200, Table 77-5)",
+            "items": [
+              "Mode Selection Trial: RV pacing ≥40% of the time → 2.6-fold increase in HF hospitalizations; CRT reasonable for AVB with LVEF <50% expected to need ventricular pacing >40%",
+              "Highest likelihood of CRT response: LVEF ≤35%, sinus rhythm, LBBB, QRS ≥150 ms, NYHA II, III, ambulatory IV; no benefit: NYHA I–II with non-LBBB and QRS <150 ms, or comorbidity and frailty limiting survival with good function to <1 year",
+              "After TAVR: new LBBB 19%–55%, high-degree AVB 10% (half may resolve before discharge); up to 30% with new LBBB have their first high-degree AVB after discharge; predictors include preexisting RBBB",
+              "PPM deactivation can be decided by patient or legal surrogate through shared decision making; dependent patients may die immediately; requires a written request and a DNR order (HRS 2010)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 77-3 to 77-5, printed pages 1195–1200"
+      },
+      {
+        "title": "Atrial fibrillation: rate vs rhythm control (Table 77-6)",
+        "mnemonic": "Rate 80–110; no CCB if LVEF <40%; HF → amiodarone or dofetilide; CAD → no class Ic",
+        "page": "1200–1202",
+        "groups": [
+          {
+            "title": "Rate control (pp. 1200–1201)",
+            "items": [
+              "AF is the most common arrhythmia in older people; also address weight, BP, diabetes, alcohol, OSA and exercise",
+              "Neither strategy was superior in several studies (AFFIRM); in AFFIRM those >70 had higher mortality on antiarrhythmics; rate control generally preferred with mild or no symptoms, rhythm control with symptoms from AF",
+              "β-blockers and non-dihydropyridine CCBs first line; target 80–110 bpm absent significant symptoms or HF; digoxin less effective (narrow therapeutic index, unstable renal function); rapid up-titration risks hypotension and impaired conduction; CCBs are related to higher mortality with LVEF <40%",
+              "AV node ablation plus PPM for severe symptoms when drugs fail (AF and anticoagulation need persist); biventricular pacing after AVN ablation improved 6-minute walk vs RV apex pacing in HF"
+            ]
+          },
+          {
+            "title": "Rhythm control and ablation (pp. 1201–1202, Table 77-6)",
+            "items": [
+              "Acute AAD efficacy 30% to 75%; external DC cardioversion restores sinus rhythm in 75% to 90%",
+              "Table 77-6: no heart disease → class Ic (flecainide, propafenone) or class III (sotalol, amiodarone, dronedarone, dofetilide); CAD → class Ic contraindicated, class III can be used; reduced EF or HF → amiodarone and dofetilide can be used, dronedarone and class Ic contraindicated",
+              "CABANA (n = 2204): ablation not superior for the primary composite at 5 years but reduced AF recurrence and death or CV hospitalization; meta-analysis in HF with reduced EF: lower mortality and CV hospitalization; benefit seen in <65 and men, not evident >75; ablation mainly for symptoms and QOL"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 77-6, printed pages 1200–1202",
+        "tested": {
+          "sitting": "2024-Sep",
+          "number": 7,
+          "questionId": "mcq-cdc9bd78706bb7538460a9ec"
+        }
+      },
+      {
+        "title": "AF stroke prevention: CHA2DS2-VASc, HAS-BLED, DOACs (Tables 77-7 to 77-9)",
+        "mnemonic": "Failure, pressure, age; diabetes, stroke, sex, vessels",
+        "page": "1202–1205",
+        "groups": [
+          {
+            "title": "Stroke-score components (Table 77-7A)",
             "items": [
               "Congestive heart failure — 1",
               "Hypertension — 1",
@@ -1890,22 +2763,66 @@
               "Female sex — 1",
               "Vascular disease (primary MI, PAD or aortic plaque) — 1"
             ]
+          },
+          {
+            "title": "Risk, bleeding and who to anticoagulate (pp. 1202–1203, Tables 77-7, 77-8)",
+            "items": [
+              "AF raises stroke risk fivefold; fewer than two-thirds of octogenarians with AF are anticoagulated; adjusted stroke risk %/year by score: 0 → 0, 1 → 1.3, 2 → 2.2, 3 → 3.2, 4 → 4.0, 5 → 6.7, 6 → 9.8, 7 → 9.6, 8 → 6.7, 9 → 15.2 (maximum 9)",
+              "HAS-BLED (1 point each): hypertension, abnormal liver or renal function (1 each), stroke, bleeding history, labile INR, elderly >65, drugs (antiplatelet or NSAID) or alcohol (1 each); 0–2 low, 3–9 high risk — address modifiable factors",
+              "Anticoagulate with CHA2DS2-VASc ≥2 in men or ≥3 in women; valvular AF (moderate-severe MS or mechanical valve) → warfarin INR 2–3 regardless of score; DOACs over warfarin for nonvalvular AF; CrCl <15 → warfarin or apixaban; no dabigatran, rivaroxaban or edoxaban in end-stage CKD or dialysis",
+              "Watchman: warfarin INR 2–3 for 45 days, then aspirin and clopidogrel for 6 months after TEE-confirmed closure, then long-term aspirin; high bleeding risk — clopidogrel 6 months plus long-term aspirin without anticoagulation",
+              "ESUS: empiric anticoagulation not recommended (NAVIGATE, RE-SPECT) — loop recorder; device-detected AHRE: consider anticoagulation for >6 minutes with CHA2DS2-VASc >2, or >24 hours with score >1"
+            ]
+          },
+          {
+            "title": "DOACs (pp. 1202, 1204–1205, Table 77-9)",
+            "items": [
+              "Trials enrolled almost 40% aged ≥75; DOACs at least noninferior with less intracranial bleeding; at ≥75 lower major bleeding especially with apixaban and edoxaban; full-dose dabigatran and rivaroxaban raise GI bleeding — PPI recommended; contraindicated in advanced liver disease (Child-Pugh C; B for rivaroxaban)",
+              "Dabigatran 150 mg BID, 110 mg BID with verapamil, age ≥80 or GI-bleeding risk (RE-LY: 150 mg −34% stroke with similar major bleeding; 110 mg similar stroke and 20% less major bleeding); reversal idarucizumab, hemodialysis",
+              "Rivaroxaban 20 mg daily, 15 mg if CrCl 30–49 (ROCKET-AF: similar stroke and major bleeding); apixaban 5 mg BID, 2.5 mg BID if two of age ≥80, weight <60 kg, creatinine ≥1.5 (ARISTOTLE: −21% stroke, −31% major bleeding); edoxaban 60 mg, 30 mg with CrCl 30–50, weight ≤60 kg or cyclosporine, dronedarone, erythromycin, ketoconazole (ENGAGE: −20% major bleeding); Xa reversal andexanet alfa, PCC or aPCC"
+            ]
           }
         ],
         "note": "Table 77-7A prints “primary MI” [sic] under vascular disease; the validated component is prior myocardial infarction, PAD or aortic plaque. The historical maximum is 9, with mutually exclusive age bands. ESC 2024 uses CHA₂DS₂-VA, which omits sex and has a maximum of 8.",
-        "source": "Hazzard 8e, printed page 1202",
+        "source": "Hazzard 8e, Tables 77-7 to 77-9, printed pages 1202–1205",
         "tested": {
           "sitting": "2024-Sep",
           "number": 27,
           "questionId": "mcq-ef2bb73ec06eb89fbd6291e8"
         }
+      },
+      {
+        "title": "Flutter, SVT, ventricular arrhythmia and ICDs (Table 77-10)",
+        "mnemonic": "Flutter ablation >90%–95% success; AVNRT commonest SVT; ICD primary: EF ≤35% NYHA II–III (ischemic >40 d post-MI)",
+        "page": "1206–1207",
+        "groups": [
+          {
+            "title": "Supraventricular (p. 1206, Table 77-10)",
+            "items": [
+              "Typical atrial flutter (cavotricuspid isthmus) often coexists with AF; isthmus ablation >90% to 95% success with <1% to 2% complications; stroke prevention as for AF",
+              "SVT is less common in older patients; AVNRT is the most common, then atrial tachycardia and AVRT; β-blockers and CCBs first line; ablation success 85% to >95%, major complications <2% to 3%",
+              "Acute: vagal maneuver, adenosine, synchronized cardioversion if unstable or adenosine-refractory; β-blocker, diltiazem, verapamil, amiodarone and digoxin are harmful in pre-excitation; individualize SVT treatment over 75"
+            ]
+          },
+          {
+            "title": "Ventricular arrhythmia and ICD (pp. 1206–1207)",
+            "items": [
+              "PVCs and NSVT carry a benign prognosis without significant heart disease — evaluate for CAD, structural disease and LV dysfunction",
+              "Primary prevention: ischemic cardiomyopathy (>40 days after MI or >90 days after revascularization) with LVEF ≤35% and NYHA II–III, or LVEF <30% and NYHA I, on GDMT; nonischemic LVEF ≤35% NYHA II–III; inducible sustained monomorphic VT with NSVT and EF ≤40% after MI",
+              "Secondary prevention: arrest from VT/VF not due to a reversible cause; spontaneous sustained VT with structural disease; syncope with inducible significant VT/VF when drugs fail or are not preferred",
+              "Age alone should not exclude ICD, but survival data in octogenarians and nonagenarians are limited; patients often misunderstand ICD burdens; patient or legal surrogate should be informed of the right to deactivate at end of life"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 77-10, printed pages 1206–1207"
       }
     ],
     "15s": [
       {
         "title": "AMT4 orientation items",
         "mnemonic": "Age, birthday, building, year",
-        "page": "211",
+        "page": "211–214",
         "groups": [
           {
             "title": "",
@@ -1915,10 +2832,18 @@
               "Place/building",
               "Current year"
             ]
+          },
+          {
+            "title": "Where the four questions are used (pp. 211–214)",
+            "items": [
+              "4AT item [2]: no mistakes 0, one mistake 1, two or more or untestable 2",
+              "ED dementia screen (Figure 15-3): any AMT4 error is considered high risk for dementia",
+              "Senior Aid (Figure 15-4): AMT4 first, to judge whether the patient can reliably answer the abuse questions"
+            ]
           }
         ],
         "note": "Name is not an AMT4 item.",
-        "source": "chapters/hazzard8e_ch15_study.md",
+        "source": "Hazzard 8e, Figures 15-2 to 15-4, printed pages 211–214",
         "tested": {
           "sitting": "2023-Jun",
           "number": 95,
@@ -2008,23 +2933,61 @@
             ]
           }
         ],
-        "note": "Israeli context (p220): 2022 ED visit rates per 1,000 rose ~2.5-fold from 419.0 (ages 65–74) to 712.3 (75–84) to 1,046.8 (85+); under MoH Circular 22/03, suspected elder abuse requiring admission mandates ≥24-hour hospitalization (or immediate protective measures) plus reporting and coordinated discharge.",
+        "note": "Israeli context (Study page, not the book): 2022 ED visit rates per 1,000 rose ~2.5-fold from 419.0 (ages 65–74) to 712.3 (75–84) to 1,046.8 (85+); under MoH Circular 22/03, suspected elder abuse requiring admission mandates ≥24-hour hospitalization (or immediate protective measures) plus reporting and coordinated discharge.",
         "source": "Hazzard 8e, printed pages 209–220",
         "tested": {
           "sitting": "2023-Jun",
           "number": 66,
           "questionId": "mcq-c040b7a76725684cad927088"
         }
+      },
+      {
+        "title": "Geriatric ED model, vulnerability tools and medication safety (Table 15-4)",
+        "mnemonic": "Staff, protocols and training matter more than the room; vulnerability tools are inaccurate — CFS predicts 30-day mortality",
+        "page": "207–219",
+        "groups": [
+          {
+            "title": "Why a geriatric ED model (pp. 207–208, Figure 15-1)",
+            "items": [
+              "By 2060 the US population over 65 will more than double and over 85 triple; the rapid single-complaint model of emergency medicine is ineffective for older adults",
+              "Geriatric ED Guidelines (ACEP, AGS, SAEM, 2013) underpin ACEP Geriatric ED Accreditation (GEDA, launched 2018, nearly 300 EDs); hospitals must show quality improvement with transdisciplinary coordination; GEDC is a learning network; Silver Book II summarizes acute care of frail older people",
+              "Physical environment alone is inadequate — staffing, geriatric-focused education and protocols for delirium, falls, frailty and polypharmacy matter more; a hospital-wide catheter policy is not a geriatric protocol unless adapted; a pharmacist in or available to the ED is encouraged"
+            ]
+          },
+          {
+            "title": "Vulnerability instruments (pp. 216–218, Table 15-4, Figure 15-7)",
+            "items": [
+              "Instruments predicting post-ED returns, readmission or functional decline (ISAR with 20 accuracy studies, TRST with 14, Silver Code, Rowland, Runciman, interRAI, APOP, Pro-Age, Variables Indicative of Placement) lack accuracy to identify high- or low-risk subsets (LR+ mostly ~1–1.5)",
+              "Clinical Frailty Scale (2020) appears feasible, accurate and reliable for 30-day mortality, ICU admission and hospitalization; whether it stratifies returns or functional decline, or links to effective interventions, is undetermined",
+              "Options: stop deriving new instruments and study interventions, refine instruments with prehospital and dynamic data (eg, machine learning), and meanwhile apply low-resource \"good for everybody\" protocols (delirium and falls prevention)"
+            ]
+          },
+          {
+            "title": "Medication safety and new care models (pp. 217–219)",
+            "items": [
+              "Beers Criteria guide ED deprescribing but apply to longer prescriptions; short ED prescriptions have a relatively untested risk–benefit profile; many older adults are overtreated with hypoglycemic and antihypertensive drugs — start deprescribing and tell the usual physician",
+              "EQUiPPED (education + individual feedback + electronic decision support) sustainably cut potentially inappropriate prescribing at 1 year in four VA hospitals",
+              "Alternatives to a dedicated geriatric ED: observation units (>30% of observation admissions are over 65), focused practitioner models (GEM or transitional care nurse — fewer admissions and readmissions but more 72-hour returns), volunteer geriatric technicians, telemedicine"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 15-4 and Figures 15-1 and 15-7, printed pages 207–219",
+        "tested": {
+          "sitting": "2020",
+          "number": 97,
+          "questionId": "mcq-65c8bffe42c22e000a778db8"
+        }
       }
     ],
     "27s": [
       {
-        "title": "Aging mechanisms favoring aspiration",
+        "title": "Aspiration, renal, infectious and emergency-surgery risks",
         "mnemonic": "Weak wave, loose sphincter, hernia, slow stomach, reflux",
         "page": "376",
         "groups": [
           {
-            "title": "",
+            "title": "Aging mechanisms favoring aspiration (p. 376)",
             "items": [
               "Reduced esophageal peristaltic-wave amplitude",
               "Reduced lower-esophageal-sphincter tone",
@@ -2032,10 +2995,20 @@
               "Delayed gastric emptying",
               "Increased gastroesophageal reflux"
             ]
+          },
+          {
+            "title": "Renal, infection and emergency surgery (p. 376)",
+            "items": [
+              "Serum creatinine often does not reflect reduced renal function because less muscle makes less creatinine; baseline insufficiency raises volume and acid-base risk",
+              "Dehydration, intraoperative fluid shifts, hypotension and hypovolemia lead to acute tubular necrosis, the most frequent cause of postoperative renal dysfunction; drugs and contrast add toxicity",
+              "Infection risk rises with prolonged indwelling devices, ventilation and length of stay; long antimicrobial courses bring nephrotoxicity and C difficile; targeted preoperative S aureus decolonization is an evolving strategy",
+              "Emergency surgery carries the highest mortality in older patients (late or atypical presentation); delaying a needed procedure to \"optimize\" may turn it into a higher-risk emergency",
+              "Stress hyperglycemia may increase infection risk; pressure injuries need frequent assessment and unloading; preoperative risk factors predict 7-day mortality better than anesthesia duration or anesthesiologist experience"
+            ]
           }
         ],
         "note": "The chapter also identifies stroke-related impairment of swallowing, esophageal transit and secretion control.",
-        "source": "chapters/hazzard8e_ch27_study.md",
+        "source": "Hazzard 8e, printed page 376",
         "tested": {
           "sitting": "2026-Jun",
           "number": 66,
@@ -2119,6 +3092,34 @@
           "number": 31,
           "questionId": "mcq-368d1c6ff706583ac2c3f156"
         }
+      },
+      {
+        "title": "Preoperative framework and postoperative bundle (Table 27-4)",
+        "mnemonic": "Geriatric 5 Ms: what Matters most, Mentation, Mobility, Medication, Multimorbidity",
+        "page": "372, 377–379",
+        "groups": [
+          {
+            "title": "Before surgery (pp. 372, 377, Table 27-4)",
+            "items": [
+              "Nearly 40% of all surgical procedures are performed on older adults; half of the top 10 US procedures treat musculoskeletal disorders; age over 80 alone should not be the primary risk factor — in >80-year-olds with any complication 30-day mortality was 26% vs 4%",
+              "What matters most: goals and expectations against possible outcomes (eg, plan explicitly for a possible ostomy); bring a companion to visits",
+              "Mentation: cognition and capacity, depression screen, delirium risk factors; Mobility: baseline frailty score, function, falls; Medication: accurate history, perioperative adjustment, polypharmacy, alcohol and substance use",
+              "Multimorbidity: ACC/AHA cardiac evaluation, pulmonary risk and prevention, nutritional status (intervene if severe risk), family and social support, targeted tests; comprehensive geriatric assessment is the gold standard"
+            ]
+          },
+          {
+            "title": "Daily postoperative checklist and care (pp. 378–379, Table 27-4)",
+            "items": [
+              "Delirium: pain control, sleep protocol, minimize tethers, family at bedside, vision and hearing aids, remove catheters, watch for withdrawal, minimize psychoactive and inappropriate drugs",
+              "Pain is often undertreated — ask regularly with scales and dose by anticipated need or schedule rather than \"as needed\"",
+              "Early mobilization prevents deconditioning, orthostasis, bone loss, contractures, constipation, pressure sores, DVT, atelectasis and pneumonia; if impossible, PT range of motion and upright chair posture",
+              "Delirium management: environmental measures first; if needed cautious titration of high-potency antipsychotics (risperidone, haloperidol, olanzapine, quetiapine); avoid low-potency chlorpromazine and thioridazine; short-acting benzodiazepines only for alcohol withdrawal",
+              "Postoperative ischemia is the strongest predictor of cardiac morbidity (narcotics may mask angina); prophylactic antiarrhythmics other than β-blockers not recommended; β-blocker plus amiodarone prophylaxis reduces AF but is not routine; IV iron before hip and knee replacement reduced transfusions"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 27-1 and 27-4, printed pages 372, 377–380"
       },
       {
         "title": "Physiologic aging (Table 27-3) and postoperative ward targets",
@@ -2278,44 +3279,89 @@
     ],
     "7s": [
       {
-        "title": "Advance care planning steps (Table 7-3)",
-        "mnemonic": "Readiness, surrogate, values, record",
-        "page": "114",
+        "title": "Why decision making is harder in older adults",
+        "mnemonic": "3.5 diseases, up to 70% lose capacity; gains → certainty (72%), losses → gamble (78%)",
+        "page": "109–111",
         "groups": [
           {
-            "title": "",
+            "title": "Foundation and framing (pp. 109–110)",
             "items": [
-              "Explore readiness and barriers — ask permission to discuss future care and check whether any existing advance directive is up-to-date",
-              "Identify a trusted medical decision maker — name who should help apply overarching goals if decisional capacity is lost, and invite them to visits",
-              "Explore values and acceptable quality of life — discuss prior serious-illness experiences, priorities and unacceptable states",
-              "Document and retrieve — record preferences in an advance directive or electronic medical record so plans are communicated, stored and retrievable"
+              "Decisions are viewed through the lens of the decision maker — patient, family, clinician, health system and society may have differing motivations and incentives; patients' and families' perspectives, goals and values should be the major drivers",
+              "Modern decision making rests on the ethical principle of autonomy; courts once charged physicians with battery for operations without consent (later softened to negligence); US cases (Quinlan, Cruzan, Schiavo) and the Patient Self-Determination Act affirm the patient's and/or surrogate's right to determine treatment",
+              "Normative theories (expected utility) assume rational weighing; descriptive theories show cognitive biases — prospect theory (Kahneman and Tversky)",
+              "Framing study (disease expected to kill 600): framed as gains, 72% chose the certain option of saving 200; framed as losses (\"400 people dying\"), 78% chose the riskier option — people are risk averse for gains and risk seeking for losses; respondents were medical professionals, so clinicians are equally susceptible"
+            ]
+          },
+          {
+            "title": "Five unique challenges (pp. 110–111)",
+            "items": [
+              "First: age-related physiologic changes alter test interpretation and treatment response, and the average 75-year-old has 3.5 chronic diseases, so pathology, disease and manifestations relate less consistently",
+              "Second: symptoms such as pain, dizziness, fatigue, sleep problems, sensory impairment and gait disorders often cannot be ascribed to a single disease; symptom-focused treatment is often appropriate because comfort and function are often the primary goals",
+              "Third: diagnostic test characteristics are altered by age and comorbidity (eg, false positive rates of many cancer screening tests increase with age, and true positives may detect low-grade prostate cancer better left undiagnosed)",
+              "Fourth: older persons vary in how they prioritize survival, comfort, cognitive function and physical function, and may opt for comfort or function over survival",
+              "Fifth: family and others are often involved; up to 70% of older adults lose the capacity to make decisions prior to death and require surrogates"
             ]
           }
         ],
-        "note": "Each concept can often be discussed individually in 5 minutes or less over longitudinal care or around clinical transitions (p114). Up to 70% of older adults lose decision-making capacity prior to death and require surrogates (p111).",
-        "source": "Hazzard 8e, Table 7-3, printed page 114"
+        "note": "The chapter's exam questions test Israeli consent and end-of-life law, taught in the Study page's Israeli sections — not in this book text.",
+        "source": "Hazzard 8e, printed pages 109–111"
       },
       {
-        "title": "Four competing health outcome domains",
+        "title": "Four competing health outcome domains and shared decisions",
         "mnemonic": "Longevity, comfort, cognition, function",
-        "page": "113",
+        "page": "110–113",
         "groups": [
           {
-            "title": "",
+            "title": "Outcome domains (pp. 110–111, 113)",
             "items": [
               "Longevity (increased survival)",
               "Comfort / symptom relief",
               "Cognitive functioning",
-              "Physical functioning"
+              "Physical functioning",
+              "Optimal decision making includes (a) articulation of the patient's preferences or goals of care, (b) estimation of prognosis based on disease and non-disease factors, and (c) clarifying the role of impairments (cognitive, mobility, sensory) and non-disease factors in attaining these goals"
+            ]
+          },
+          {
+            "title": "Incorporating the patient's perspective (p. 113)",
+            "items": [
+              "Preferences vary among older patients and should be ascertained early and often; older persons rarely volunteer them, so active solicitation is needed",
+              "Telling the patient what to do is paternalism; putting a smorgasbord of options in front of a person and telling them to choose has been called patient abandonment — a shared decision is a conversation between two experts (clinician: medical information; patient: themselves)",
+              "Patients often score low on knowledge of procedures they received and often receive care they would not want; prioritizing among outcome domains is more feasible than making every specific treatment choice",
+              "Impaired hearing, vision and cognition mandate a quiet, well-lit, unhurried setting, possibly multiple encounters; when a goal is not feasible (eg, continuing to live alone), help the patient redefine feasible goals, which often requires discussing prognosis"
             ]
           }
         ],
         "note": "Older adults vary in how they weigh these domains and in certain instances opt for comfort or function over survival; eliciting priorities across outcome domains guides evaluation and management better than isolated choices about every specific procedure (pp111, 113).",
-        "source": "Hazzard 8e, printed pages 111, 113"
+        "source": "Hazzard 8e, printed pages 110–113"
+      },
+      {
+        "title": "History, examination and deciding whether to test (Table 7-1)",
+        "mnemonic": "Test only if the result could change something the patient would accept",
+        "page": "111–112",
+        "groups": [
+          {
+            "title": "History and physical (p. 111)",
+            "items": [
+              "Attenuated presentations, coexisting processes and underreporting reorder the history; the chief complaint has decreased relevance in older persons",
+              "Social history (living arrangements, finances, how decisions are made, need for a surrogate) is of paramount importance; include cognition, affect and mood — two-question depression screen: in the past month sad, blue or down in the dumps? lost interest or unable to enjoy things?",
+              "The examination also identifies treatable impairments (muscle weakness, gait instability, sensory impairment) and observes key functional tasks — on day 5 of a hospitalization seeing whether the patient can sit up or stand may matter more than heart sounds; include postural BP, cognition, hearing (cerumen), visual acuity, feet"
+            ]
+          },
+          {
+            "title": "Diagnostic testing (p. 112, Table 7-1)",
+            "items": [
+              "A test's value depends on whether it is accurate, the target disorder is dangerous if undiagnosed, the test has acceptable risks, and effective treatment exists; coexisting disease and aging alter sensitivity, specificity and predictive value, so most tests have lower value among older adults",
+              "Consider whether the patient can complete the test (significant gait impairment precludes an exercise stress test) and whether it aligns with goals (diagnosing dyslipidemia is not clinically relevant in advanced cancer)",
+              "Table 7-1: How will results be used — to establish a diagnosis (is there safe effective treatment? do comorbidities preclude it? will the patient accept it?) or prognosis (does the patient want the information? monitoring)? Is the test accurate in this patient? Can it distinguish those with and without the condition? Do consequences justify cost and inconvenience? Can it be performed and interpreted competently?"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 7-1, printed pages 111–112"
       },
       {
         "title": "Carotid imaging accuracy for 70%–99% stenosis (Table 7-2)",
-        "mnemonic": "",
+        "mnemonic": "Would they accept endarterectomy? If no, no further testing",
         "page": "112",
         "groups": [
           {
@@ -2326,10 +3372,46 @@
               "Magnetic resonance angiography (MRA) — sensitivity 88% (82–92), specificity 84% (76–97), +LR 5.5, −LR 0.14",
               "CT angiography (CTA) — sensitivity 77% (68–84), specificity 95% (91–97), +LR 15, −LR 0.24"
             ]
+          },
+          {
+            "title": "The 80-year-old with TIA and >70% stenosis on Doppler (pp. 112–113)",
+            "items": [
+              "Before MRA ask: would the patient consider carotid endarterectomy? If the answer is no, further diagnostic testing is not warranted",
+              "Advanced dementia and poor functional status make surgical benefit questionable (competing morbidity, difficulty with perioperative care and rehabilitation)",
+              "Specificity was lowest for MRA and Doppler, so MRA may result in inappropriate surgery in up to one in seven patients; noninvasive testing cannot appropriately be used to recommend endarterectomy — patients will likely require intra-arterial angiography, which carries a small but real risk"
+            ]
           }
         ],
         "note": "Before ordering confirmatory testing, consider whether safe, effective treatment is available, whether comorbidities or functional/cognitive limitations preclude benefit, and whether the patient would accept endarterectomy (Table 7-1, p112). In the book’s 2006 review, lower specificity of MRA and DUS meant MRA could result in inappropriate surgery in up to 1 in 7 patients (p112). Current practice (not the book): ESVS 2023 carotid guidelines corroborate duplex estimates with CTA, MRA or repeat duplex and reserve catheter angiography for significant discrepancies.",
-        "source": "Hazzard 8e, Table 7-2, printed page 112"
+        "source": "Hazzard 8e, Table 7-2, printed pages 112–113"
+      },
+      {
+        "title": "Advance care planning steps, POLST and tools (Tables 7-3, 7-4)",
+        "mnemonic": "Readiness, surrogate, values, record",
+        "page": "113–115",
+        "groups": [
+          {
+            "title": "ACP is a multistep process (pp. 113–114, Table 7-3)",
+            "items": [
+              "Explore readiness and barriers — ask permission to discuss future care and check whether any existing advance directive is up-to-date",
+              "Identify a trusted medical decision maker — name who should help apply overarching goals if decisional capacity is lost, and invite them to visits",
+              "Explore values and acceptable quality of life — discuss prior serious-illness experiences, priorities and unacceptable states",
+              "Document and retrieve — record preferences in an advance directive or electronic medical record so plans are communicated, stored and retrievable",
+              "Each concept can be discussed individually, often in 5 minutes or less; ACP suits longitudinal outpatient care and often occurs around new diagnoses, functional or cognitive change, or care transitions"
+            ]
+          },
+          {
+            "title": "POLST, tools and culture (pp. 113–115, Table 7-4)",
+            "items": [
+              "ACP supports adults at any age or stage of health; it is iterative — explore values, identify a surrogate decision maker, translate preferences into care plans through shared decision making; document in advance directives, portable medical orders and/or the medical record",
+              "For serious life-limiting illness (which may include advanced frailty), voluntary shared decision making on specific life-sustaining treatments (CPR, ICU care, hospitalization, comfort care) can lead to a POLST form — a portable medical order set available in many US states",
+              "Tools: Serious Illness Conversation Guide (Ariadne Labs), VitalTalk videos; PREPARE (five-step video process, including flexibility for surrogates), Stanford Letter Project (advance directive as a letter, fifth-grade level), GO WISH card game, The Conversation Project, ACP Decisions videos",
+              "Barriers reported by multiethnic patients: finance/insurance, doctor behaviors, communication chasm, family beliefs, health system, cultural/religious barriers; never assume all members of a group share beliefs — ask"
+            ]
+          }
+        ],
+        "note": "Each concept can often be discussed individually in 5 minutes or less over longitudinal care or around clinical transitions (p114). Up to 70% of older adults lose decision-making capacity prior to death and require surrogates (p111).",
+        "source": "Hazzard 8e, Tables 7-3 and 7-4, printed pages 113–115"
       }
     ],
     "80s": [
@@ -2424,8 +3506,8 @@
     "53s": [
       {
         "title": "Hip fracture anatomy, blood supply, and repair",
-        "mnemonic": "",
-        "page": "794",
+        "mnemonic": "Neck = inside the capsule, poor blood → replace; trochanter = outside, rich blood → fix",
+        "page": "794–795",
         "groups": [
           {
             "title": "Femoral neck (intracapsular, ~50%)",
@@ -2442,10 +3524,17 @@
               "Intertrochanteric (between greater and lesser trochanters): plentiful, redundant blood supply; patients tend to be older with more medical comorbidities; heals well after internal fixation (hip plate and screw or intramedullary hip screw)",
               "Subtrochanteric: within 5 cm below the lesser trochanter (less common)"
             ]
+          },
+          {
+            "title": "Surgery or not (p. 797)",
+            "items": [
+              "Surgery usually offers more benefit: better anatomic alignment and better likelihood of ambulation",
+              "Nonsurgical care may be considered if unable to walk before the fracture, advanced dementia and contractures, little pain from the fracture, or very high surgical risk or very short life expectancy — the geriatrician gives the \"big picture\" and may lead palliative or hospice discussions"
+            ]
           }
         ],
         "note": "All listed surgical procedures allow weight bearing as tolerated after repair. If plain radiographs are negative despite clinical suspicion, MRI is more sensitive than CT (p794; Figure 53-2 on p795).",
-        "source": "Hazzard 8e, printed pages 794–795",
+        "source": "Hazzard 8e, Figure 53-2, printed pages 794–795, 797",
         "tested": {
           "sitting": "2024-May",
           "number": 35,
@@ -2453,9 +3542,89 @@
         }
       },
       {
+        "title": "Delirium, nutrition, bone loss and the preoperative geriatrician",
+        "mnemonic": "Up to 60% delirium; lose 3%–6% muscle in 2 months; contralateral neck BMD loss 12.5× expected",
+        "page": "795–797",
+        "groups": [
+          {
+            "title": "Cognition and delirium (p. 795)",
+            "items": [
+              "Dementia is a prominent risk factor for falls and fractures; delirium occurs in up to 60% of patients after hip fracture repair, and dementia is a major risk factor; delirium and cognitive impairment portend worse functional recovery",
+              "Risk factors: advanced age, dementia, sensory impairment, male sex, psychiatric comorbidity, polypharmacy and psychoactive or narcotic drugs, infection, restraints, sleep deprivation and undertreated pain; in hip fracture also admission from an institution and CHF",
+              "Proactive geriatric consultation (oxygen, fluids, analgesia, stopping unnecessary drugs, bowel and bladder, nutrition, mobilization) reduced delirium by a third, and severe delirium by half in one study"
+            ]
+          },
+          {
+            "title": "Nutrition and body composition (p. 796, Figure 53-3)",
+            "items": [
+              "Reduced appetite is common; many are undernourished before the fracture",
+              "Average woman loses 3% to 6% of muscle mass within 2 months and gains 3% to 4% fat mass during the year",
+              "Older women lose nearly 3% of total hip BMD and more than 4.5% in the contralateral femoral neck in the year after fracture — 12.5 times the expected 0.5%; men also lose contralateral BMD — consider secondary-prevention drugs for both; vitamin D deficiency is very prevalent"
+            ]
+          },
+          {
+            "title": "Preoperative care (pp. 796–797)",
+            "items": [
+              "Meta-analysis of 18 studies: orthogeriatric collaboration → lower in-hospital and long-term mortality and shorter stay; randomized geriatric-ward trial did not reduce in-hospital delirium but improved mobility at 4 months",
+              "No mortality difference between general and spinal anesthesia; preoperative regional nerve block decreases pain and may make a Foley catheter unnecessary",
+              "Reconcile medications (calls to pharmacy or primary care may be needed); assess cardiovascular and pulmonary risk (Chapter 27)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figure 53-3, printed pages 795–797",
+        "tested": {
+          "sitting": "2025-Jun",
+          "number": 60,
+          "questionId": "mcq-10163f2b99f5abe875d7d917"
+        }
+      },
+      {
+        "title": "Perioperative milestones, VTE prophylaxis, and rehab intensity",
+        "mnemonic": "Up day 0–1, catheter out next morning, anticoagulate 21–31 days",
+        "page": "797–801",
+        "groups": [
+          {
+            "title": "Acute hospital targets (p797)",
+            "items": [
+              "Typical US acute stay: 1 to 5 days after surgery",
+              "Mobilization: day of surgery if possible, and certainly by postoperative day 1",
+              "Urinary catheter: remove the morning after surgery if placed",
+              "Anesthesia: no mortality difference found between general and spinal anesthesia; preoperative nerve block reduces pain",
+              "Watch for subtle delirium as a harbinger of PE, UTI or pneumonia; pulmonary complications are among the most lethal — deep breathing, incentive spirometry, early mobility, DVT prophylaxis; AF and CHF (often worsening after discharge) are typical"
+            ]
+          },
+          {
+            "title": "Rehabilitation and complication prevention (pp798, 800–801)",
+            "items": [
+              "DVT prophylaxis: continue for 21 to 31 days after hip fracture surgery",
+              "Stage II or greater pressure ulcers within 21 days of fracture: approximately 5%",
+              "Vitamin D: replete prior to starting a bisphosphonate",
+              "US acute inpatient rehab eligibility: ≥3 hours/day of therapy with ≥2 therapeutic disciplines (eg, PT and OT)",
+              "More than 75% have at least four comorbid conditions; constipation is common (narcotics, immobility) — bowel regimen; falls history and osteoporosis plan before discharge (eg, Capture the Fracture)"
+            ]
+          },
+          {
+            "title": "Discharge and transitions (p. 798)",
+            "items": [
+              "Multidisciplinary assessment (geriatrician, orthopedics, nursing, social work, PT, OT); home assessment by OT or PT",
+              "Example home with bedroom and bathroom upstairs: must manage a full flight of stairs, or live on the ground floor with independent transfers and short walks, or have a caregiver, or stay with family on one floor",
+              "Bundled care: one Medicare payment for 90 days after surgery, including readmissions and postacute care (the most expensive portion)"
+            ]
+          }
+        ],
+        "note": "In an 18-study meta-analysis, orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality, and shorter length of stay (p796); a randomized geriatrics-ward trial improved 4-month mobility without reducing in-hospital delirium (pp796–797).",
+        "source": "Hazzard 8e, printed pages 796–798, 800–801",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 11,
+          "questionId": "mcq-a6c338a57828b765465f7cbf"
+        }
+      },
+      {
         "title": "Postfracture functional recovery timeline (Figure 53-5)",
         "mnemonic": "4 months mind & arms; 9 months balance & gait; 12 months legs & IADLs",
-        "page": "800",
+        "page": "799–801",
         "groups": [
           {
             "title": "Peak recovery ~4 months",
@@ -2479,10 +3648,18 @@
               "Instrumental ADL",
               "Lower extremity ADL"
             ]
+          },
+          {
+            "title": "What to tell patients (pp. 799, 801)",
+            "items": [
+              "Many will fail to reach prefracture function; most plateau by 6 months but complications alter the course and some keep gaining",
+              "Patients may endorse depressive symptoms in hospital and for up to 6 months; even transient depression predicts poorer recovery; depressive symptoms and cognitive limitations frequently resolve within 2 months with limited intervention — treat mild depression",
+              "After a fall-related injury such as hip fracture, people are 10 times more likely to be admitted to a SNF; those over 85 need longer rehabilitation, recover lower-extremity function worse, and more often go to long-term care"
+            ]
           }
         ],
         "note": "Patients may endorse depressive symptoms for up to 6 months postfracture (p799), whereas depressive symptoms and cognitive limitations frequently resolve with limited intervention within 2 months (p801). When recovery is slower than anticipated, assess persistent delirium, depression, polypharmacy, vitamin D and other nutritional deficiencies, and social isolation (p800).",
-        "source": "Hazzard 8e, Figure 53-5, printed page 800",
+        "source": "Hazzard 8e, Figure 53-5, printed pages 799–801",
         "tested": {
           "sitting": "2024-May",
           "number": 17,
@@ -2490,41 +3667,9 @@
         }
       },
       {
-        "title": "Perioperative milestones, VTE prophylaxis, and rehab intensity",
-        "mnemonic": "",
-        "page": "801",
-        "groups": [
-          {
-            "title": "Acute hospital targets (p797)",
-            "items": [
-              "Typical US acute stay: 1 to 5 days after surgery",
-              "Mobilization: day of surgery if possible, and certainly by postoperative day 1",
-              "Urinary catheter: remove the morning after surgery if placed",
-              "Anesthesia: no mortality difference found between general and spinal anesthesia; preoperative nerve block reduces pain"
-            ]
-          },
-          {
-            "title": "Rehabilitation and complication prevention (pp798, 800–801)",
-            "items": [
-              "DVT prophylaxis: continue for 21 to 31 days after hip fracture surgery",
-              "Stage II or greater pressure ulcers within 21 days of fracture: approximately 5%",
-              "Vitamin D: replete prior to starting a bisphosphonate",
-              "US acute inpatient rehab eligibility: ≥3 hours/day of therapy with ≥2 therapeutic disciplines (eg, PT and OT)"
-            ]
-          }
-        ],
-        "note": "In an 18-study meta-analysis, orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality, and shorter length of stay (p796); a randomized geriatrics-ward trial improved 4-month mobility without reducing in-hospital delirium (pp796–797).",
-        "source": "Hazzard 8e, printed pages 796–798, 800–801",
-        "tested": {
-          "sitting": "2024-May",
-          "number": 11,
-          "questionId": "mcq-a6c338a57828b765465f7cbf"
-        }
-      },
-      {
         "title": "First-year mortality and mobility prognosis",
         "mnemonic": "18% women, double (36%) men",
-        "page": "793",
+        "page": "793–801",
         "groups": [
           {
             "title": "Demographics and mortality (pp793–794)",
@@ -2538,12 +3683,13 @@
             "title": "1-year functional loss in previously unimpaired adults (pp799, 801)",
             "items": [
               "Up to 50% of previously independent older adults depend on mobility aids (cane or walker) at 1 year",
-              "New lower-extremity ADL impairment at 12 months (Figure 53-4): putting on pants 20%, walking across a small room (10 ft) 40%, using the toilet 66%, climbing 5 stairs 90%"
+              "New lower-extremity ADL impairment at 12 months (Figure 53-4): putting on pants 20%, walking across a small room (10 ft) 40%, using the toilet 66%, climbing 5 stairs 90%",
+              "Instrumental tasks: 62% (housecleaning), 53% (getting places out of walking distance) and 42% (shopping) of those previously independent need help a year later; hip fractures rank in the top 10 impairments worldwide for disability"
             ]
           }
         ],
         "note": "Prominent risk factors are osteoporosis and propensity to fall (p793).",
-        "source": "Hazzard 8e, printed pages 793–794, 799, 801",
+        "source": "Hazzard 8e, Figure 53-4, printed pages 793–794, 799, 801",
         "tested": {
           "sitting": "2020",
           "number": 33,
@@ -2675,9 +3821,49 @@
     ],
     "106s": [
       {
+        "title": "Definitions, epidemiology and risk factors (Table 106-1)",
+        "mnemonic": "ASB women: 2 voided ≥10⁵; men: 1 voided ≥10⁵; catheter specimen ≥10²; pyuria ≥10 WBC/hpf",
+        "page": "1699–1702",
+        "groups": [
+          {
+            "title": "Definitions (pp. 1699–1701, Table 106-1)",
+            "items": [
+              "Pyuria = ≥10 WBC/mm³ per high-power field; ASB = bacteria with or without pyuria without localizing genitourinary signs or symptoms",
+              "ASB in women: two consecutive clean-catch voided specimens with the same uropathogen ≥10⁵ cfu/mL; in men: one clean-catch specimen ≥10⁵ cfu/mL; a single catheterized specimen with one uropathogen ≥10² cfu/mL defines ASB in both",
+              "Acute simple cystitis: pyuria and bacteriuria with symptoms confined to the bladder (dysuria, frequency, gross hematuria, suprapubic pain, new or worsening incontinence or urgency); complicated UTI extends beyond the bladder (fever, rigors, marked malaise, nausea and vomiting, flank or CVA pain, pelvic or perineal pain in men) and may present without cystitis symptoms",
+              "Recurrent UTI = ≥3 symptomatic UTIs within 12 months or ≥2 within 6 months after clinical resolution of each"
+            ]
+          },
+          {
+            "title": "Epidemiology (pp. 1700–1701)",
+            "items": [
+              ">8 million outpatient and ED visits and >100,000 hospitalizations a year ($1.6 billion); in 161 nursing homes one in 38 residents was on an antibiotic for UTI and a quarter of antibiotic use was prophylaxis",
+              "ASB: 5% to 20% of healthy women 65–90, nearly 45% over 90; about 5% of community men rising to 20% over 80; 15% to 50% in long-term care; essentially 100% of chronically catheterized older adults within 1 month",
+              "ASB often resolves spontaneously: almost 30% with ASB were culture-negative at 6 months, while 6% of negatives became bacteriuric; UTI incidence 0.07 per person-year in postmenopausal women; in PALTC 0.15 (women) and 0.11 (men) per patient-year"
+            ]
+          },
+          {
+            "title": "Pathophysiology and risk factors (pp. 1701–1702)",
+            "items": [
+              "Urination is the most effective defense; infection usually ascends; S aureus without a catheter suggests hematogenous spread from bacteremia elsewhere",
+              "Most common risk factor is a history of UTI (prior UTI before menopause OR 4.20); indwelling catheter is a strong risk; postvoid residual has not consistently been shown to increase symptomatic UTI risk",
+              "Diabetes has the strongest comorbid association (OR 2.78 in postmenopausal women), with more unusual organisms (Pseudomonas, Proteus) and upper-tract disease; estrogen decline brings E coli and Enterococcus colonization",
+              "Persistent asymptomatic colonization does not increase the risk of renal failure or hypertension; four RCTs showed no benefit from treating ASB in older adults"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 106-1, printed pages 1699–1702",
+        "tested": {
+          "sitting": "2023-Jun-Basic",
+          "number": 126,
+          "questionId": "mcq-d4b7c6cbda3fa63a7b531e1f"
+        }
+      },
+      {
         "title": "ASB screening & treatment rules (Table 106-2)",
-        "mnemonic": "",
-        "page": "1703",
+        "mnemonic": "Screen and treat ASB only before mucosa-breaching urologic procedures",
+        "page": "1702–1708",
         "groups": [
           {
             "title": "Screen and treat",
@@ -2699,6 +3885,14 @@
               "Patients undergoing elective nonurologic surgery",
               "Patients living with implanted urologic devices or undergoing artificial urine sphincter/penile prosthesis implantation (still give standard perioperative prophylaxis)"
             ]
+          },
+          {
+            "title": "Community-dwelling presentation and testing (pp. 1703–1705, Figure 106-1)",
+            "items": [
+              "Cognitively intact older adults present like younger adults; confusion, falls, anorexia or functional decline alone should not trigger treatment — treating asymptomatic UTI in delirium was associated with poor functional recovery (RR 1.30)",
+              "Nonspecific presentation without warning signs: no dipstick, urinalysis or culture yet; antibiotics can be deferred up to 1 week if not seriously ill — hydrate, review drugs (diuretics, psychotropics), look for other causes; if changes persist, dipstick: negative leukocyte esterase and nitrite → stop",
+              "UTI-specific presentation: urinalysis and culture then empiric antibiotics; stop if negative; no test of cure; change a catheter in place >2 weeks before collecting a specimen; over half of women asked to delay antibiotics never needed them and none developed pyelonephritis or bacteremia"
+            ]
           }
         ],
         "note": "ASB is bacteriuria with or without pyuria in the absence of localizing genitourinary symptoms (p1699).",
@@ -2712,7 +3906,7 @@
       {
         "title": "CAUTI exposure window, symptoms & colony thresholds",
         "mnemonic": "Catheter now or ≤48 h; IDSA 10³, AMDA/SHEA 10⁵",
-        "page": "1700",
+        "page": "1700–1708",
         "groups": [
           {
             "title": "Catheter exposure & compatible symptoms (p1700)",
@@ -2727,6 +3921,14 @@
               "IDSA 2009 clinical criteria — ≥10³ cfu/mL of ≥1 bacterial species (catheter specimen or midstream specimen within 48 h of removal)",
               "SHEA 2012 surveillance — ≥10⁵ cfu/mL of ≥1 organism from a urinary catheter specimen",
               "AMDA 2019 consensus — ≥10⁵ cfu/mL of ≥1 bacterial species (noting some symptomatic CAUTI patients have ≥10² cfu/mL)"
+            ]
+          },
+          {
+            "title": "Presentation and microbiology (p. 1707)",
+            "items": [
+              "CAUTI is the most common health care-associated infection; catheterized patients often present only with fever (33%) or mental status change (13%); almost all have bacteriuria and pyuria",
+              "E coli causes 75% to 95% of infections in ambulatory older women and 95% of uncomplicated UTIs are single-organism; LTC: E coli, Proteus, Klebsiella, Enterococcus, Staphylococcus, Pseudomonas; catheterized residents are polymicrobial in 10% to 25%",
+              "MRSA in urine of an older adult → consider staphylococcal bacteremia as the source; NHSN nursing-home data 2013–2017: E coli 41%, Proteus 14%, Klebsiella 13%; 36% resistant; E coli fluoroquinolone resistance 50%, extended-spectrum cephalosporin 20%"
             ]
           }
         ],
@@ -2772,7 +3974,7 @@
       {
         "title": "Oral UTI regimens & complicated-UTI exclusions (Table 106-6)",
         "mnemonic": "",
-        "page": "1709",
+        "page": "1708–1712",
         "groups": [
           {
             "title": "Acute simple cystitis — first-line oral regimens (p1708–1709)",
@@ -2789,6 +3991,15 @@
               "Hospitalize for severe symptoms (eg, persistent vomiting), suspected sepsis, uncertain diagnosis, urinary tract obstruction, or significant frailty",
               "Ciprofloxacin (500 mg PO BID × 5–7 days) is the only recommended stand-alone empiric oral option; give an initial long-acting parenteral dose (eg, ceftriaxone, ertapenem) first if local resistance >10% or if using TMP/SMX or an oral beta-lactam"
             ]
+          },
+          {
+            "title": "Choosing and timing therapy (pp. 1708–1712, Tables 106-6, 106-7)",
+            "items": [
+              "Base empiric choice on prior cultures (adequate coverage three-quarters of the time vs one-third when ignoring prior pathogens) or local resistance; nitrofurantoin is on Beers (pulmonary, hepatic, neuropathy with long-term use)",
+              "Second line: amoxicillin/clavulanate 500/125 mg BID 5–7 days, cefpodoxime 100 mg BID 5–7 days, cefixime 400 mg 5–7 days; fluoroquinolones no longer first line for simple cystitis (QT, tendon rupture, dysglycemia, aortic aneurysm, neuropathy, CNS effects)",
+              "Short courses (<7 days) work as well in older women (cipro 3 vs 7 days: similar cure, fewer adverse events); 10–14 days for delayed response or bacteremia; complicated UTI: FQ 5–7 days, TMP/SMX 7–14 days, oral β-lactams 10–14 days",
+              "TMP/SMX with warfarin: monitor INR closely; most need the warfarin dose cut by at least 50% for the whole course; avoid aminoglycosides for the initial parenteral dose (toxicity)"
+            ]
           }
         ],
         "note": "In most older men with bladder-confined simple cystitis, 7 days suffices if symptoms respond promptly within 72 hours (p1710–1711).",
@@ -2803,8 +4014,8 @@
     "22s": [
       {
         "title": "Prescribing cascades (Table 22-2 and text)",
-        "mnemonic": "",
-        "page": "305",
+        "mnemonic": "New symptom after a new drug? Suspect the drug before adding another",
+        "page": "304–306",
         "groups": [
           {
             "title": "Table 22-2 examples (p. 305)",
@@ -2822,10 +4033,18 @@
               "Hydrochlorothiazide → gout → anti-gout therapy",
               "NSAIDs → elevated blood pressure → antihypertensive therapy"
             ]
+          },
+          {
+            "title": "Why cholinesterase-inhibitor incontinence is missed, and the process map (pp. 304, 306, Figure 22-2)",
+            "items": [
+              "Concept created by Rochon and Gurwitz in 1997, updated 2017; cascades are now part of the definition of potentially inappropriate prescribing",
+              "Urge incontinence is also part of the natural history of dementia, so a reversible drug effect may be misread as progression; a population-based cohort linked cholinesterase inhibitor use to more anticholinergic bladder prescriptions, which add retention and postural hypotension and may counter the cognitive benefit",
+              "Process map: write down the new condition; review the list for recent changes and high-risk drugs; list drugs that might cause it; ask \"has my patient recently been prescribed a new drug?\" and \"could the new symptom be a side effect?\"; connect condition to suspect drugs; reassess indication — alternative, dose reduction or deprescribing"
+            ]
           }
         ],
         "note": "A prescribing cascade begins when an adverse drug effect is misinterpreted as a new medical condition (or normal aging/dementia progression) and treated with another drug, OTC product, or device (Figure 22-1). Reassess timing and stop, reduce, or replace the culprit drug first (pp. 304–306).",
-        "source": "Hazzard 8e, Table 22-2 and Figure 22-2, printed pages 305–306",
+        "source": "Hazzard 8e, Table 22-2 and Figures 22-1 and 22-2, printed pages 304–306",
         "tested": {
           "sitting": "2023-Jun",
           "number": 98,
@@ -2834,8 +4053,8 @@
       },
       {
         "title": "Age- and sex-related pharmacokinetics and pharmacodynamics",
-        "mnemonic": "",
-        "page": "302",
+        "mnemonic": "Absorption same; fat up (lipophilic drugs linger), CYP and kidneys down; brain more sensitive — women most",
+        "page": "302–303",
         "groups": [
           {
             "title": "Pharmacokinetics — how the body handles the drug (pp. 302–303)",
@@ -2843,7 +4062,8 @@
               "Absorption — largely unchanged with aging",
               "Distribution — less lean body mass and greater fat stores (may affect women more than men), increasing volume of distribution for highly lipid-soluble drugs (eg, benzodiazepines)",
               "Metabolism — reduced hepatic oxidative metabolism by cytochrome P450 (CYP450) isoenzymes",
-              "Elimination — declining renal function reduces clearance of renally excreted drugs"
+              "Elimination — declining renal function reduces clearance of renally excreted drugs",
+              "Individualize doses by weight and renal function, especially narrow-therapeutic-index drugs; eGFR estimates on laboratory reports and electronic decision support help"
             ]
           },
           {
@@ -2853,10 +4073,18 @@
               "Older women may be more sensitive than men (eg, zolpidem next-morning drowsiness led to halving the recommended female dose, p. 311)",
               "Fall-related injury risk with short half-life benzodiazepines and Z-drugs (eg, zolpidem) may be similar to long-half-life benzodiazepines"
             ]
+          },
+          {
+            "title": "Who gets ADEs (pp. 301–302)",
+            "items": [
+              "Older people take about three times as many prescription drugs as younger people; female sex, advanced age, frailty, cognitive impairment and more drugs raise ADE risk — consider an ADE with virtually any new symptom",
+              "Community-dwelling older adults are up to three times more likely to have an ADE needing outpatient or ED evaluation and seven times more likely to need admission; >50% of ADE-complicated hospitalizations are in older adults; nursing homes ≈10 ADEs per 100 resident-months, over half possibly preventable",
+              "About 22% of US adults take herbal products (ginseng, ginkgo, glucosamine) and almost 75% in one survey did not tell their physician; warfarin + ginkgo → bleeding; SSRIs + St John's wort → serotonin syndrome"
+            ]
           }
         ],
         "note": "Use particular care dosing highly lipid-soluble, CYP-metabolized, and renally excreted medications, especially drugs with a narrow therapeutic index (p. 303).",
-        "source": "Hazzard 8e, printed pages 302–303, 311",
+        "source": "Hazzard 8e, printed pages 301–303, 311",
         "tested": {
           "sitting": "2021-Dec",
           "number": 50,
@@ -2864,9 +4092,40 @@
         }
       },
       {
+        "title": "Measuring inappropriate prescribing and underuse (Beers, STOPP/START, anticholinergic burden, Table 22-1)",
+        "mnemonic": "Commission (Beers, STOPP) vs omission (START); count the anticholinergic load, not single drugs",
+        "page": "303–304, 306–307",
+        "groups": [
+          {
+            "title": "Inappropriate prescribing tools (pp. 303–304, Table 22-1)",
+            "items": [
+              "Beers Criteria (1991; 2019 update, AGS, 13 experts) keep five lists: potentially inappropriate in most older adults; avoid with certain conditions; use with caution; drug–drug interactions; dose adjustment by kidney function",
+              "STOPP (Ireland 2008, Delphi; version 2 in 2015 with 80 criteria by body system): at least one potentially inappropriate prescription in 21%–39% in primary care, 26%–77% in hospital, 23%–70% in nursing homes; Table 22-1 indication section — drug without evidence-based indication, beyond recommended duration, duplicate class (two NSAIDs, SSRIs, loop diuretics, ACE inhibitors, anticoagulants)",
+              "Anticholinergic burden is cumulative (confusion, urinary retention, constipation): Drug Burden Index most used in community and database studies, Anticholinergic Risk Scale more in care homes and hospitals; higher ARS scores linked to falls, confusion, dry mouth and constipation",
+              "Beers drugs capture only a very small fraction of drugs implicated in ED visits for ADEs; the 2013 US national action plan named anticoagulants (bleeding), opioids (delirium) and insulin (hypoglycemia) as the highest-risk classes"
+            ]
+          },
+          {
+            "title": "Underuse (pp. 306–307)",
+            "items": [
+              "Tension between avoiding inappropriate drugs (\"errors of commission\") and underuse of beneficial drugs (\"errors of omission\"); both coexist in more than 40% of older adults in some studies",
+              "START: 34 prescribing indications; potential omissions in 23% in primary care, 42%–66% in hospital, 42%–44% in nursing homes",
+              "Holmes approach: weigh life expectancy, time until benefit, goals of care (prevention, cure, palliation) and validity of treatment targets; in advanced dementia statins may be deprescribed"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 22-1, printed pages 303–304, 306–307",
+        "tested": {
+          "sitting": "2026-Jun",
+          "number": 10,
+          "questionId": "mcq-a542a3a627e208dabd1e6265"
+        }
+      },
+      {
         "title": "DRUGS guide to optimizing medication safety (Figure 22-3)",
         "mnemonic": "DRUGS — Discuss, Review, Use tools, Geriatric approach, Stop",
-        "page": "314",
+        "page": "312–315",
         "groups": [
           {
             "title": "",
@@ -2877,10 +4136,20 @@
               "G — GERIATRIC medicine approach (match each condition to each medication; weigh multimorbidity, frailty, cognition, limited life expectancy, and cost/adherence)",
               "S — STOP medications where appropriate (reduce dose or discontinue using Scott/CEASE or Good Palliative–Geriatric Practice; eg, chronic digoxin with normal sinus rhythm, normal ejection fraction, and no heart failure, pp. 312–313)"
             ]
+          },
+          {
+            "title": "Deprescribing and reconciliation (pp. 312–313, Table 22-4)",
+            "items": [
+              "Scott: deprescribing identifies and discontinues drugs whose existing or potential harms outweigh benefits within the patient's goals, function, life expectancy, values and preferences",
+              "Digoxin: worsening renal function or dehydration from GI, respiratory illness or UTI predisposes to toxicity; in 23 nursing home residents with sinus rhythm, normal EF and no heart failure, digoxin was stopped in 14 — one restarted after EF fell 60% → 50% (asymptomatic), all others stable at 2 months; stopping with impaired systolic function can be harmful",
+              "Therapeutic inertia (drugs continue without review) and therapeutic momentum (drugs added for questionable indications) — repeat comprehensive review at health transitions",
+              "Medication reconciliation (Table 22-4): list current drugs, list drugs to prescribe, compare, decide, communicate the new list; ADEs from medication changes in 20% on transfer from hospital to nursing home; 25% of 325 older adults had an ADE after discharge home (half preventable)",
+              "Simplest regimen; medication grid; nonpharmacologic first (exercise and weight loss or acetaminophen before NSAIDs in osteoarthritis; caregiver education and structured routines before antipsychotics for behavioral symptoms of dementia)"
+            ]
           }
         ],
         "note": "DRUGS is the book's printed acronym (pp. 301–302, 313–315, Figure 22-3) and integrates sex and gender at every step: older women take more prescribed/OTC drugs, receive more psychoactive agents, experience more ADEs, and less often have a caregiver advocate.",
-        "source": "Hazzard 8e, Figure 22-3, printed pages 312–315",
+        "source": "Hazzard 8e, Figure 22-3 and Table 22-4, printed pages 312–315",
         "tested": {
           "sitting": "2026-Jun",
           "number": 80,
@@ -2888,9 +4157,9 @@
         }
       },
       {
-        "title": "Individualized glycemic and blood-pressure treatment thresholds",
-        "mnemonic": "",
-        "page": "315",
+        "title": "Individualized thresholds and long-term care prescribing (Table 22-3)",
+        "mnemonic": "HbA1c <7.5 not by drugs for most; SBP <140 caution: >80, frail, cognition, orthostasis, falls",
+        "page": "307–309, 315",
         "groups": [
           {
             "title": "AGS Choosing Wisely HbA1c targets in older adults (p. 315)",
@@ -2910,10 +4179,19 @@
               "History of orthostatic hypotension or labile blood pressure",
               "Syncope and falls (and hospitalized older adults, in whom intensifying antihypertensives can precipitate syncope and falls)"
             ]
+          },
+          {
+            "title": "Long-term care (pp. 308–309, Table 22-3)",
+            "items": [
+              "Nearly half of nursing home residents take nine or more medications daily; nearly one in five long-stay residents still receive antipsychotics, with large variation between homes",
+              "Antipsychotics (conventional and atypical) increase death in dementia-related behavioral disorders (FDA and Health Canada warnings); reserve for clear benefit, such as risk to the resident or others, and reassess often for dose reduction or stopping",
+              "Highest ADE risk: anticoagulants, atypical antipsychotics, diuretics, anti-infectives, anticonvulsants; psychoactive, cardiovascular and anticoagulant drugs dominate preventable ADEs (cardiovascular 31%, anticoagulants 20%); errors mostly at ordering and monitoring",
+              "Extrapolated: 1.9 million ADEs a year among 1.6 million US nursing home residents, >40% preventable; almost 86,000 fatal or life-threatening, of which 70% may be preventable"
+            ]
           }
         ],
         "note": "SPRINT showed lower all-cause mortality with systolic BP <120 mmHg in high-risk adults (eg, >75 years), but applying intensive targets without weighing frailty, falls, and setting can cause harm (p. 307).",
-        "source": "Hazzard 8e, printed pages 307, 315"
+        "source": "Hazzard 8e, Table 22-3, printed pages 307–309, 315"
       }
     ],
     "95s": [
@@ -4248,8 +5526,91 @@
             ]
           }
         ],
-        "note": "",
+        "note": "The chapter's exam questions test Israeli law (guardianship, enduring power of attorney, decision supporter, driving and reporting), taught in the Study page's Israeli sections — not in this U.S. text.",
         "source": "Hazzard 8e, printed pages 362–368"
+      },
+      {
+        "title": "Regulation and malpractice liability (Tables 26-1, 26-2)",
+        "mnemonic": "Four elements by preponderance; standard drifts from custom to reasonableness; guidelines cut both ways",
+        "page": "361–364",
+        "groups": [
+          {
+            "title": "Who regulates (pp. 361–362)",
+            "items": [
+              "Licensure is ordinarily state-level (Medical or Nursing Practice Acts); unlicensed practice brings civil fines and potential criminal sanctions; many duties are conditions of Medicare and Medicaid payment (eg, adequate records, no self-referral)",
+              "Significant regulatory sanctions and any monies paid on a professional's behalf for liability claims must be reported to the National Practitioner Data Bank (confidential file)",
+              "Nursing Home Quality Reform Act (OBRA 1987) — regulations 42 CFR Part 483 (1989, substantially updated October 4, 2016); violations can lead to decertification from Medicare and Medicaid; DHHS waived some requirements during the 2020 COVID-19 emergency"
+            ]
+          },
+          {
+            "title": "Proving malpractice (pp. 362–363, Table 26-1)",
+            "items": [
+              "Plaintiff proves by a preponderance of the evidence: (1) duty — a professional relationship existed; (2) breach — \"doing their best\" is not enough if care falls below the standard, but results are not guaranteed; (3) damage; (4) causal link (general and proximate)",
+              "Damages: economic (lost income, health costs) and noneconomic (pain, anguish); juries have awarded substantial noneconomic damages to older patients for lost ability to walk, drive or toilet; punitive damages only in very rare reckless or malicious cases (eg, a pattern of neglect causing pressure ulcers) and ordinarily not covered by liability insurance",
+              "Causation to a reasonable (not absolute) degree of medical certainty: \"substantial factor\" or \"but for\" and no intervening, superseding, not reasonably foreseeable force (eg, suicide after delayed cancer diagnosis)"
+            ]
+          },
+          {
+            "title": "Standard of care (pp. 363–364, Table 26-2)",
+            "items": [
+              "Traditionally the custom of competent peers (mostly a national standard); a significant trend toward objective reasonableness, which may exceed customary practice (Judge Learned Hand)",
+              "Evidence of reasonable care: expert testimony, codes of ethics, journal literature, textbooks, PDR and package inserts, statutes or regulations, voluntary accreditation standards, clinical practice guidelines",
+              "Courts increasingly admit validated guidelines for either side; deviation may be permissible for a particular patient but document the justification; at least a dozen states enacted COVID-19 liability immunity"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 26-1 and 26-2, printed pages 361–364"
+      },
+      {
+        "title": "Informed consent and decisional capacity (Tables 26-3, 26-4)",
+        "mnemonic": "Voluntary + informed + capable; capacity = communicate, reasons, logic, appreciate, comprehend",
+        "page": "364–366",
+        "groups": [
+          {
+            "title": "Informed consent (pp. 364–365, Table 26-3)",
+            "items": [
+              "Rooted in autonomy; liability usually in negligence, rarely battery; disclose diagnosis, expected benefits, risks (likelihood and severity), alternatives including complementary ones, risks and benefits of refusal, cost implications, level of uncertainty",
+              "Two disclosure standards: reasonable professional (custom) vs materiality (what a reasonable patient would want); states are approximately evenly split",
+              "Implied consent (behavior) suits routine, noninvasive, non-risky acts such as taking BP; it is not an exception to informed consent; express consent for intrusive or riskier interventions — spoken consent is legally adequate in most cases, but consider a separate signed form plus a progress note for particularly risky ones"
+            ]
+          },
+          {
+            "title": "Capacity (pp. 365–366, Table 26-4)",
+            "items": [
+              "Incapacity does not relieve the professional of the duty to obtain consent — work with a surrogate",
+              "Functional questions: can the person communicate a decision, give reasons, base them on logical and factually accurate premises, appreciate the ramifications for themselves, and comprehend practical implications",
+              "Decision-specific, not all-or-nothing; partial capacity with support is possible; fluctuates with time of day, location, acute illness, others present and medications — discuss under the most lucid circumstances"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 26-3 and 26-4, printed pages 364–366"
+      },
+      {
+        "title": "Advance planning, surrogates, POLST and confidentiality (Table 26-5)",
+        "mnemonic": "DPAHC names an agent, living will gives instructions; substituted judgment beats best interests; guardianship last",
+        "page": "366–368",
+        "groups": [
+          {
+            "title": "Advance directives and surrogates (pp. 366–367)",
+            "items": [
+              "Oral directives are theoretically valid but written ones are more likely respected; the Patient Self-Determination Act requires providers to raise advance directives",
+              "DPAHC (proxy directive) may be immediate or springing (on a specified event such as declared incapacity) — tell the patient when authority has sprung so they can protest; a living will is an instruction directive; executing both helps the agent's substituted judgment",
+              "Without a directive, family consent statutes in most states (unanimous agreement in a stated priority order); guardianship or conservatorship only after mediation or an ethics committee fails, given its financial, time and emotional cost",
+              "Modern standard: substituted judgment (what the patient would choose) whenever feasible, replacing best interests; POLST (MOLST, POST) turns wishes into a physician's order, more likely honored, appropriate only if death within the next year or two would not surprise you; no US law prohibits writing or following one"
+            ]
+          },
+          {
+            "title": "Confidentiality (pp. 367–368, Table 26-5)",
+            "items": [
+              "Exceptions: patient permission (waiver — payers, auditors, authorized surrogates, the treatment team), danger to others (eg, impaired driver, firearms), mandatory or permissive reporting statutes (APS for mistreatment or self-neglect, infections, births and deaths), legal process (judge's court order, not a clerk's subpoena), and HIPAA treatment, payment and health care operations",
+              "HIPAA (1996; Privacy and Security Rules, 45 CFR 160 and 164) applies to covered entities, imposes severe penalties for unauthorized disclosure and gives patients access to their records — expanded to clinical notes by the 21st Century Cures Act in 2020"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 26-5, printed pages 366–368"
       }
     ],
     "9s": [
@@ -6941,6 +8302,331 @@
         ],
         "note": "",
         "source": "Hazzard 8e, printed pages 719–728"
+      }
+    ],
+    "44s": [
+      {
+        "title": "Normal sleep and aging (Figure 44-1)",
+        "mnemonic": "Older = longer to fall asleep, more WASO, less N3, lower efficiency; REM change unclear",
+        "page": "643–644",
+        "groups": [
+          {
+            "title": "Architecture (p. 643, Figure 44-1)",
+            "items": [
+              "Sleep stages cycle every 90 minutes; REM = wake-like brain activity, rapid eye movements, complete loss of skeletal muscle tone, vivid dreaming; NREM N1 (light) to N3 (slow-wave, deep)",
+              "With age: reduced sleep efficiency (time asleep ÷ time in bed), longer time to initiate sleep, more fragmented sleep (more wake after sleep onset), N3 decreases from early adulthood — more prominent in men; whether REM changes with aging is less clear",
+              "More than two-thirds of older people with multiple comorbidities report sleep problems; objective lower propensity to nap but more naps, associated with depression, pain and nocturia"
+            ]
+          },
+          {
+            "title": "Why it matters (p. 644)",
+            "items": [
+              "Many experts think aging reduces the ability to sleep rather than the need; chronological age may not be the greatest predictor of sleep quality — comorbidity is",
+              "Poor sleepers have worse quality of life, more medication use and more health care use; longer wake after sleep onset is linked to cognitive decline",
+              "Sleep helps clear β-amyloid; excessive daytime sleepiness and napping are associated with CSF Aβ and Aβ positivity — possibly a bidirectional relationship and an early symptom of neurodegeneration",
+              "U- or J-shaped relation between sleep duration and mortality; N3 is linked to growth hormone secretion (decline in older men), and decreased sleep to obesity and diabetes"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figure 44-1, printed pages 643–644",
+        "tested": {
+          "sitting": "2023-Jun",
+          "number": 43,
+          "questionId": "mcq-c6818d990da1a7ac4b1db4da"
+        }
+      },
+      {
+        "title": "Sleep-disordered breathing: OSA and CSA (Table 44-1)",
+        "mnemonic": "AHI >15, or >5 with symptoms; >30 severe; older patients present with nocturia, headache, confusion more than snoring",
+        "page": "644–650",
+        "groups": [
+          {
+            "title": "Definition and epidemiology (pp. 644–646)",
+            "items": [
+              "Apnea or hypopnea lasting at least 10 seconds; OSA = persistent effort, CSA = absent effort; OSA is by far the most common; heart failure is the most commonly recognized cause of CSA (Cheyne-Stokes), also stroke, opioids, hypoventilation syndromes",
+              "SDB diagnosed with AHI >15, or >5 with significant symptoms or related comorbidities; AHI >30 generally indicates severe SDB",
+              "Age-related risk factors (Table 44-1): higher BMI (central obesity), less muscle tension, airway anatomy changes, more collapsibility, lower thyroid function, lower lung volume; OSA risk rises with age until a plateau at 70; premenopausal status protects",
+              "CSA is two to three times more prevalent at 65–90 than at 39–64 (HF, AF, CKD, opiates); upwards of 50% of stable HF patients have some SDB"
+            ]
+          },
+          {
+            "title": "Presentation and consequences (p. 646)",
+            "items": [
+              "Classic patient (obese man with snoring, witnessed apneas, awakenings, daytime sleepiness) is less predictive in older people; other symptoms: nocturia, insomnia, morning headaches, nocturnal confusion, impaired mood and cognition; Epworth Sleepiness Scale; ask the bed partner",
+              "Most significant immediate consequence: excessive daytime sleepiness and motor vehicle accidents; associated with hypertension, diabetes, coronary and cerebrovascular disease, reflux; higher atrial natriuretic peptide may contribute to nocturia"
+            ]
+          },
+          {
+            "title": "Testing and treatment (pp. 648–650)",
+            "items": [
+              "Home sleep apnea testing only for high pretest probability without significant comorbidities; harder for older adults (sensors, possible CSA); a negative HSAT does not rule out OSA",
+              "CPAP (usually 5–20 cm H2O) is first line; improves sleepiness, quality of life and mood, cost-effective over 65; well tolerated above 80 and in mild-moderate dementia (not a contraindication); only 50% to 70% adherent at 1 year; APAP slightly better adherence",
+              "CSA: CPAP and/or oxygen for many Cheyne-Stokes patients; ASV generally not recommended with EF <45% (SERVE-HF mortality); mandibular advancement best for mild-moderate OSA and needs teeth; hypoglossal nerve stimulation trials limited to CPAP-intolerant patients with BMI <32"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 44-1, Figures 44-2 to 44-4, printed pages 644–650",
+        "tested": {
+          "sitting": "2021-Dec",
+          "number": 54,
+          "questionId": "mcq-9263ca029323c02206b33370"
+        }
+      },
+      {
+        "title": "Restless legs syndrome and periodic limb movements (Table 44-2)",
+        "mnemonic": "RLS = urge, rest worsens, movement relieves, evening; ferritin <75 → iron; augmentation with dopamine drugs",
+        "page": "651–653",
+        "groups": [
+          {
+            "title": "Definition and diagnosis (pp. 651–652)",
+            "items": [
+              "RLS (Willis-Ekbom): urge to move the legs (sometimes arms) with uncomfortable sensations, improved by movement, worse with relaxation, later in the day; no objective test — clinical diagnosis; dementia patients may rub legs or pace",
+              "Up to 8% of older adults; 1.5 to 2 times more common in women; iron deficiency and family history raise odds; two to five times more prevalent in chronic renal failure; antihistamines and most antidepressants are risk factors",
+              "PLMS: flexion of big toe, ankle, knee, sometimes hip, lasting 0.5–10 s, 5–90 s apart, at least four in a row; seen in up to 45% of older people; coexist with RLS (80%–90%), RBD (70%), narcolepsy (45%–65%); PLMD needs PSG with ≥15 movements per hour plus clinical disturbance — diagnosis of exclusion; distinguish hypnic jerks"
+            ]
+          },
+          {
+            "title": "Treatment (pp. 652–653, Table 44-2)",
+            "items": [
+              "Measure ferritin; iron if ferritin <75 mcg/L; IV iron has evidence in moderate-severe RLS with ferritin <300 mcg/L (usually reserved for malabsorption)",
+              "First line: dopamine agonists (ropinirole 0.25–4 mg, pramipexole 0.125–2 mg, rotigotine) about 2 hours before bedtime, or α2δ ligands (gabapentin enacarbil 600–1200 mg — the only FDA-approved one, gabapentin 100–1800 mg, pregabalin 300 mg); carbidopa-levodopa 25/100–25/200 only for infrequent symptoms",
+              "Augmentation (earlier onset, more intensity, spread to arms and trunk) much more frequent with carbidopa-levodopa; 2% to 15% per year with long-acting agonists, higher with dose and duration; manage with an earlier extra dose or switch, preferably to another class; agonists also cause sleepiness, nausea, behavioral disinhibition",
+              "Pregabalin was as efficacious as pramipexole with less augmentation; α2δ drugs help coexisting neuropathy but cause drowsiness, dizziness, suicidal ideation — watch renal function; benzodiazepines (clonazepam, temazepam) limited evidence; low-dose opiates (methadone) for refractory RLS",
+              "Avoid sleep deprivation, caffeine, alcohol; consider switching SSRI or SNRI to bupropion; moderate exercise, pneumatic compression, massage, yoga"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 44-2, printed pages 651–653",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 94,
+          "questionId": "mcq-b279e83e228404a30ed965fe"
+        }
+      },
+      {
+        "title": "REM sleep behavior disorder and NREM parasomnias",
+        "mnemonic": "RBD = REM without atonia + dream enactment; up to 90% → synucleinopathy in 10–15 years; melatonin first",
+        "page": "653–655",
+        "groups": [
+          {
+            "title": "Features (pp. 653–655, Figure 44-8)",
+            "items": [
+              "Recurrent complex movements or vocalizations in sleep from dream enactment; diagnosis requires REM sleep without atonia plus dream enactment; attended PSG is the gold standard",
+              "Male predominant, usually after 50; ~1% over 40 and ~2% over 60, presenting mid-60s — a disease of aging; more common in Parkinson disease, MSA and Lewy body dementia; strongly linked with narcolepsy (worsened by SSRIs for cataplexy)",
+              "α-Synuclein aggregates in areas producing REM atonia; up to 90% with RBD develop another synucleinopathy over 10–15 years; often the first manifestation; other early signs: loss of smell, constipation",
+              "Appears at least 90 minutes after sleep onset, later in the night; sleep-related injury is a common presentation; SDB can mimic RBD and resolves with SDB treatment; PTSD may predispose"
+            ]
+          },
+          {
+            "title": "Management (p. 655)",
+            "items": [
+              "No FDA-approved therapy; goals: avoid injury and sleep disruption; melatonin is the primary first choice in most circumstances (not FDA-regulated); clonazepam at low doses also works but avoid benzodiazepines in older patients",
+              "Single-center retrospective study: both improved symptoms but only melatonin was associated with fewer injuries and falls and had a better side-effect profile",
+              "Safety: sleep separately from bed partner, remove sharp objects and weapons, mattress on the floor, bed alarms; taper or switch precipitants (SSRIs, venlafaxine, mirtazapine and other antidepressants except bupropion) and treat comorbid SDB",
+              "NREM parasomnias (sleepwalking, confusional arousals, sleep terrors) occur early in the night without recall, mostly in children and young adults; in older adults Z-drugs (zolpidem, zaleplon, eszopiclone) can cause sleep cooking, eating and driving"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figure 44-8, printed pages 653–655",
+        "tested": {
+          "sitting": "2024-Sep",
+          "number": 34,
+          "questionId": "mcq-eebcff8ec2efad1443c4bb06"
+        }
+      },
+      {
+        "title": "Insomnia: evaluation, CBT-I and drugs (Tables 44-3 to 44-8)",
+        "mnemonic": "CBT-I first for all; benzodiazepines buy ~10 min latency and 30–60 min sleep at a price; restriction = sleep time + 15 min",
+        "page": "657–662",
+        "groups": [
+          {
+            "title": "Epidemiology and evaluation (pp. 657–658, Table 44-3)",
+            "items": [
+              "Chronic if >3 months, short term if <3 months; up to 10% of young adults vs about 30% to 48% over 65; more in women; up to 40% of caregivers take sleep aids; a third had persistent severe insomnia at 4 years; >80% of women over 85 report difficulties",
+              "Predisposing (anxiety, depression, hyperarousal), precipitating (loss of spouse, retirement, moving) and perpetuating factors (long time in bed, naps)",
+              "Table 44-3 — sedating: hypnotics, antihypertensives, antihistamines, antipsychotics, antidepressants; alerting: alcohol/nicotine, CNS stimulants, thyroid hormone, bronchodilators, corticosteroids, β-blockers, calcium channel blockers",
+              "PSG not needed unless a comorbid sleep disorder is suspected (undiagnosed OSA is common); sleep diary over 1–2 weeks; actigraphy when the diary is doubtful"
+            ]
+          },
+          {
+            "title": "Behavioral treatment (pp. 661–662, Tables 44-6 to 44-8)",
+            "items": [
+              "CBT-I (sleep hygiene, stimulus control, sleep restriction, cognitive therapy) is first line for all adults; better and more sustained than hypnotics in trials of older adults; sleep hygiene alone is not generally effective for chronic insomnia",
+              "Stimulus control: bed only when sleepy; out of bed if not asleep within 20 minutes; same rise time; no naps",
+              "Sleep restriction: time in bed = average sleep time + 15 minutes; same rise time; no naps; when efficiency reaches 80%–85% go to bed 15 minutes earlier, until about 8 hours",
+              "Evening light for advanced sleep phase, morning light for delayed phase; moderate exercise, tai chi"
+            ]
+          },
+          {
+            "title": "Drugs (pp. 659–661, Table 44-5)",
+            "items": [
+              "Use the smallest dose for the shortest time; short-acting for sleep onset, intermediate-acting for maintenance; benzodiazepines cut latency about 10 minutes and add 30–60 minutes of sleep but cause confusion, falls, rebound insomnia, tolerance and withdrawal, pneumonia in AD — all on Beers; never flurazepam or quazepam",
+              "Temazepam start 7.5 mg (7.5–30), half-life 8.8 h; eszopiclone 1 mg (1–2), 6 h, better for maintenance but morning drowsiness; zolpidem 5 mg (half-life 3 h in older adults) and zaleplon 5–10 mg only immediately before bed; NBRAs on Beers, complex sleep behaviors",
+              "Ramelteon 8 mg (MT1/MT2): few side effects, no rebound, but lack of amnesia makes it less effective subjectively; suvorexant 5 mg (10–20) and lemborexant 5 mg (5–10) — next-day drowsiness, CYP3A; suvorexant trial of 277 with mild-moderate AD: about 30 minutes more sleep at 2 weeks",
+              "Low-dose doxepin 3–6 mg (vs 100–300 mg antidepressant) — no more anticholinergic effects than placebo, for maintenance; trazodone short-term benefit dissipated after 2 weeks; sedating antipsychotics should not routinely be used; diphenhydramine should not be primary therapy; AASM does not recommend melatonin or valerian; kava not recommended (hepatotoxicity)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Tables 44-3 to 44-8, printed pages 657–662",
+        "tested": {
+          "sitting": "2020",
+          "number": 22,
+          "questionId": "mcq-940e1a2218bb564522f838ea"
+        }
+      }
+    ],
+    "45s": [
+      {
+        "title": "Syncope: definition, physiology and causes (Table 45-1)",
+        "mnemonic": "Standing pools 500–1000 cc; old reflexes blunted, volume low; cardiac = one-third of syncope in older patients",
+        "page": "665–667",
+        "groups": [
+          {
+            "title": "Burden (pp. 665–666)",
+            "items": [
+              "Syncope = transient loss of consciousness from cerebral hypoperfusion with loss of postural tone and spontaneous complete recovery; lifetime prevalence up to 47%, 3% of ED visits; incidence 0.6%/yr rising to 2% to 6%/yr in older adults",
+              "After an ED visit: 1-year mortality 7%, recurrence needing hospitalization 16%, device insertion 6.0%; 7th most common reason for ED admission over 65, 1% of admissions, $2.4 billion a year; up to 40% unexplained",
+              "Young: peak at 10–30 years, mostly vasovagal; older adults more likely cardiovascular causes; dizziness prevalence 4% to 30% over 65, higher in females"
+            ]
+          },
+          {
+            "title": "Why older people faint (pp. 666–667, Table 45-1)",
+            "items": [
+              "Standing pools 500–1000 cc in legs and splanchnic bed; baroreflex raises sympathetic and lowers vagal tone; aging lowers baroreflex sensitivity and β-adrenergic signal transduction (blunted heart-rate response)",
+              "Low blood volume: renal salt wasting (lower renin and aldosterone, higher ANP), reduced thirst, diuretics; hypertension shifts cerebral autoregulation upward, so modest falls cause ischemia — yet chronic treatment of hypertension may improve regulation and reduce OH",
+              "Cardiac causes (higher mortality irrespective of age; about one-third of cases in older patients): structural (aortic stenosis, HCM, valve and prosthesis, coronary anomalies, masses, MI/ischemia, pericardial), myocardial dysfunction, brady- (AV block, SND) and tachyarrhythmias (SVT, VT, long QT, WPW); may be preceded by dyspnea, chest pain, palpitations",
+              "Noncardiac: neurologic (seizure, stroke, TIA), neurally mediated (vasovagal, situational, reflex), respiratory (acute failure, pulmonary hypertension), vascular (hemorrhage, dissection, PE, cervical spondylosis compressing vertebral arteries)"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Table 45-1, printed pages 665–667"
+      },
+      {
+        "title": "Orthostatic, postprandial, vasovagal and carotid sinus syncope",
+        "mnemonic": "OH ≥20/10 at 1 and 3 min; PPH ≥20 systolic within 2 h of a meal; CSH = asystole ≥3 s or SBP fall >50",
+        "page": "667–669",
+        "groups": [
+          {
+            "title": "Orthostatic hypotension (pp. 667–668)",
+            "items": [
+              "≥20 mm Hg systolic and/or ≥10 mm Hg diastolic fall from supine or sitting to standing, usually immediately and after a short delay (eg, 1 and 3 minutes); symptoms: falls, dizziness, weakness, nausea, palpitations, headache, presyncope, fatigue",
+              "Causes: volume depletion (a postural pulse rise is not reliable in older adults), medications, adrenal insufficiency, autonomic failure; paradoxically older hypertensive patients are more prone",
+              "Drugs: antipsychotics, antidepressants (particularly MAOIs and tricyclics), diuretics, β-blockers, vasodilators (nitrates, alpha-blockers); alpha plus beta blockade especially dangerous — adding terazosin or tamsulosin can precipitate syncope",
+              "Dysautonomia: MSA, Parkinson disease, Lewy body dementia, strokes; peripheral — diabetes, amyloidosis, paraneoplastic, autoimmune, B12 deficiency, alcohol, chemotherapy; MSA does not respond to levodopa"
+            ]
+          },
+          {
+            "title": "Postprandial and vasovagal (pp. 668–669)",
+            "items": [
+              "PPH: ≥20 mm Hg systolic fall within 2 hours of the start of a meal; splanchnic pooling, inadequate sympathetic response, vasodilating insulin and gut peptides (neurotensin, VIP); 24% to 36% of nursing home residents, 23% admitted to a geriatric hospital with syncope or falls, 50% of older adults with unexplained syncope; may or may not coexist with OH",
+              "Vasovagal: Bezold-Jarisch reflex; cardioinhibitory, vasodepressor or mixed; many older adults have no prodrome; myoclonic jerks (even tonic-clonic movements) may mimic seizure; healthy older people are less prone than younger"
+            ]
+          },
+          {
+            "title": "Carotid sinus hypersensitivity (p. 669)",
+            "items": [
+              "Increases with age, predominantly men with atherosclerosis; massage sequentially each side with monitoring for 5–10 seconds (maximum heart-rate fall within 5 seconds); not with carotid occlusion or heart block history, bruits, or recent stroke or MI",
+              "CSH = asystole ≥3 seconds (cardioinhibitory) and/or systolic fall >50 mm Hg (vasodepressor) or mixed; with syncope = carotid sinus syndrome; vasovagal or OH coexist in one-third; CAD, hypertension, digoxin, β-blockers, α-methyldopa raise susceptibility; head turning, tight collars, neck fibrosis or radiotherapy trigger it; about half sustain injury including fracture"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 667–669",
+        "tested": {
+          "sitting": "2022-Jun",
+          "number": 24,
+          "questionId": "mcq-34ff8f5428c6552af1c3341b"
+        }
+      },
+      {
+        "title": "Evaluating syncope and who to admit",
+        "mnemonic": "History 1–2 h back, ECG, postural BP (highest yield); heart disease = 95% sensitive cardiac predictor; ~10% serious outcome in 7–30 days",
+        "page": "669–673",
+        "groups": [
+          {
+            "title": "History and tests (pp. 669–672)",
+            "items": [
+              "Older adults often lack a prodrome and have amnesia — syncope is mistaken for a fall; injuries are more common in syncope; post-recovery fatigue may be misread as a seizure",
+              "History going back 1–2 hours (drugs, meal, exertion, standing, straining); heart disease predicts cardiac cause with sensitivity 95% and specificity 45%; measure BP with the precipitating activity (before and 30 and 60 minutes after a meal or medications); baseline ECG; troponin, BNP ≥300 pg/mL and NT-proBNP >156 pg/mL independently predict MACE",
+              "Gold standard for cardiac syncope: symptom–rhythm correlation; arrhythmias in up to 50% with EF <40%, AF in 1 in 5 men over 80; 24-hour Holter yield only 1% to 2% — implantable loop recorders recommended early for unexplained syncope",
+              "Echo with heart disease or suspected structural abnormality; EPS when arrhythmia suspected but not captured (sinus bradycardia ≤50, bifascicular block, prior MI); tilt tests have many false positives; neuroimaging of low yield without focal signs",
+              "Review of 2106 patients ≥65: postural BP measured in only 38% but had the highest yield — diagnosis 18%–26%, management 25%–30%, etiology 15%–21%"
+            ]
+          },
+          {
+            "title": "Hospitalize or not (p. 673)",
+            "items": [
+              "About 10% of ED syncope patients have a serious outcome within 7 to 30 days",
+              "Admit: persistently abnormal vital signs, volume depletion, GI bleed or acute hematocrit <30, acute coronary syndrome, device dysfunction, valve disease or new murmur, family history of sudden death, new dyspnea or heart failure, prolonged QT, fascicular block, pauses, slow AF (<40), VT, persistent bradycardia (<40), Brugada pattern, syncope during exertion, supine or sitting, or immediate palpitations",
+              "Recurrent symptoms, nobody to observe, or unable to seek help → admit at least 24 hours; reflex or situational syncope including OH can go home if observed, hydrated and safe"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, printed pages 669–673"
+      },
+      {
+        "title": "Dizziness: subtypes, timing, BPPV and vestibular causes (Figures 45-1, 45-2)",
+        "mnemonic": "<1 min BPPV, 20–120 min TIA or migraine, >2 h–2 days Ménière or recurrent vestibulopathy; Dix-Hallpike latency 1–5 s, lasts 10–20 s, fatigues",
+        "page": "670–674",
+        "groups": [
+          {
+            "title": "Subtypes and causes (pp. 670–671)",
+            "items": [
+              "Four subtypes: vertigo (spinning from vestibular imbalance — BPPV, cerebrovascular disease, labyrinthitis, vestibular neuritis), presyncope, disequilibrium (legs or trunk, not head — strokes, neuropathy, multisensory deficits, deconditioning, cerebellar disease), and other (anxiety, psychological)",
+              "Episodic: <1 minute BPPV, 20–120 minutes TIA or migraine, >120 minutes to 2 days Ménière or recurrent vestibulopathy; continuous: multisensory impairment, psychogenic, stroke, cerebellar atrophy, neuropathy, unresolved labyrinthitis, aminoglycosides, deconditioning",
+              "Drugs: antihypertensives (especially CCBs, nitrates, hydralazine), loop diuretics (ototoxicity or volume depletion), antiarrhythmics, anticonvulsants, anxiolytics, tricyclics, antihistamines, cold preparations, aminoglycosides (kidney and vestibular toxicity), macrolides, vancomycin, NSAIDs"
+            ]
+          },
+          {
+            "title": "Examination and tests (pp. 673–674)",
+            "items": [
+              "Central nystagmus: vertical, not suppressed by fixation; peripheral: horizontal or rotatory, suppressed by fixation; absent corneal reflex with unilateral hearing loss and tinnitus suggests acoustic neuroma; positive Romberg points to proprioceptive or vestibular deficit",
+              "Dix-Hallpike (head 45° to one side, seated to supine with head hanging) establishes BPPV: rotatory nystagmus, latency 1–5 seconds, lasting 10–20 seconds, fatigable on repetition",
+              "Labs: hematocrit, HbA1c, metabolic panel, thyroid, B12; audiometry for fluctuating or gradual hearing loss — low-frequency loss in Ménière, higher frequencies (often unilateral) in acoustic neuroma; MRI preferred over CT when stroke or cerebellopontine tumor is suspected; vestibular tests are neither sensitive nor specific in older people"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figures 45-1 and 45-2, printed pages 670–674",
+        "tested": {
+          "sitting": "2021-Dec",
+          "number": 90,
+          "questionId": "mcq-96ca17572f1dc65de0f78ebe"
+        }
+      },
+      {
+        "title": "Managing syncope and dizziness",
+        "mnemonic": "Stop the culprit drug first; dual-chamber pacing for cardioinhibitory CSS (85%–90%); vestibular suppressants only briefly",
+        "page": "675–676",
+        "groups": [
+          {
+            "title": "Syncope (p. 675)",
+            "items": [
+              "Withdrawal or modification of culprit drugs is often the only intervention needed",
+              "OH: avoid heat and straining, squat or cross legs, hydration, more salt, waist-high stockings or abdominal binders, sleep 30–45° head-up; PPH: give antihypertensives between meals, avoid preload reduction and alcohol, small frequent high-protein high-fat meals, walk after meals, cold rather than warm food",
+              "Drugs for severe OH or PPH: caffeine 250 mg (2 cups) in the morning, fludrocortisone 0.1–0.5 mg daily, midodrine 2.5–10 mg TID, octreotide subcutaneously 30 minutes before meals (printed as 50 mg)",
+              "Cardioinhibitory CSS: dual-chamber pacing is the treatment of choice, abolishing syncope in 85% to 90%; vasodepressor CSS — midodrine in one small RCT; carotid denervation if refractory",
+              "Pacing for AV conduction disease or sick sinus; ablation or drugs for SVT and VT; ICD for syncope with VT and EF <35%, syncope with previous MI, or VT induced at EPS; empiric pacing may help unexplained syncope with bifascicular block"
+            ]
+          },
+          {
+            "title": "Dizziness (pp. 675–676)",
+            "items": [
+              "Treat anemia, metabolic problems, B12 deficiency, thyroid disease, vision and hearing deficits; bifocals can worsen dizziness while walking — separate glasses; treat anxiety and depression; stop offending drugs rather than adding new ones",
+              "Vestibular suppressants (meclizine, scopolamine, diazepam) cause falls and confusion — low doses for acute episodes only; prolonged use delays compensation; SSRIs helped chronic dizziness with anxiety in one study",
+              "BPPV: Epley maneuver, each position held 10–15 seconds or until vertigo subsides; vestibular rehabilitation improvement usually after 6–8 weeks"
+            ]
+          }
+        ],
+        "note": "",
+        "source": "Hazzard 8e, Figure 45-2, printed pages 675–676"
       }
     ]
   }

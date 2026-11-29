@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v361",
+      "date": "2026-11-29",
+      "changes": [
+        "Long-format Memory aids, checked against the book, for chapters 76, 7, 98, 105, 97, 22, 53, 77, 44, 51, 26, 45, 27, 106 and 15."
+      ]
+    },
+    {
       "version": "v360",
       "date": "2026-11-29",
       "changes": [
