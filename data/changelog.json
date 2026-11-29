@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v363",
+      "date": "2026-11-30",
+      "changes": [
+        "Verified Read and Study pages across 25 high-yield chapters against Hazzard 8e page scans, fixing text, page citations, qualifiers, numeric table crops, and matching memory-aid entries."
+      ]
+    },
+    {
       "version": "v362",
       "date": "2026-11-29",
       "changes": [

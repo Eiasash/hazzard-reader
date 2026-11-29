@@ -20694,7 +20694,7 @@
         {
           "chapter": "76",
           "page": 1181,
-          "quote": "low dosages (eg, 24/26 mg PO BID of sacubitril/ valsartan) with uptitration over time."
+          "quote": "low dosages (eg, 24/26 mg PO BID of sacubitril/valsartan) with uptitration over time."
         }
       ],
       "questionExclusions": [
@@ -21323,7 +21323,7 @@
         {
           "chapter": "76",
           "page": 1179,
-          "quote": "of contraindications. ~-In the United States, carvedilol, bisoprolol, and metoprolol succinate have been approved for the treatment"
+          "quote": "In the United States, carvedilol, bisoprolol, and metoprolol succinate have been approved for the treatment"
         }
       ],
       "israeliBrands": [
@@ -21448,7 +21448,7 @@
         {
           "chapter": "76",
           "page": 1179,
-          "quote": "~-In the United States, carvedilol, bisoprolol, and metoprolol succinate have been approved for the treatment of heart failure"
+          "quote": "In the United States, carvedilol, bisoprolol, and metoprolol succinate have been approved for the treatment of heart failure"
         }
       ],
       "questionExclusions": [
@@ -21936,7 +21936,7 @@
         {
           "chapter": "76",
           "page": 1181,
-          "quote": "at low dosages (eg, 24/26 mg PO BID of sacubitril/ valsartan) with uptitration over time."
+          "quote": "at low dosages (eg, 24/26 mg PO BID of sacubitril/valsartan) with uptitration over time."
         }
       ],
       "questionExclusions": [
@@ -35285,12 +35285,16 @@
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "ANTIBIOTIC DOSAGE"
+          "quote": "ANTIBIOTIC DOSAGE",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         },
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "Penicillin allergic Clindamycin OR Cephalexin 600 mg PO 1 h before procedure / 2 g PO 1 h before procedure"
+          "quote": "Penicillin allergic Clindamycin OR Cephalexin 600 mg PO 1 h before procedure / 2 g PO 1 h before procedure",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         }
       ],
       "israeliBrands": [
@@ -35541,12 +35545,16 @@
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "ANTIBIOTIC DOSAGE"
+          "quote": "ANTIBIOTIC DOSAGE",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         },
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "Unable to take oral medicines Ampicillin 2 g IV or IM 30 min before procedure"
+          "quote": "Unable to take oral medicines Ampicillin 2 g IV or IM 30 min before procedure",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         }
       ],
       "israeliBrands": [
@@ -35723,12 +35731,16 @@
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "ANTIBIOTIC DOSAGE"
+          "quote": "ANTIBIOTIC DOSAGE",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         },
         {
           "chapter": "75",
           "page": 1161,
-          "quote": "Penicillin allergic Clindamycin OR Cephalexin 600 mg PO 1 h before procedure / 2 g PO"
+          "quote": "Penicillin allergic Clindamycin OR Cephalexin 600 mg PO 1 h before procedure / 2 g PO",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch75_table75-14_p1161.png"
         }
       ]
     },

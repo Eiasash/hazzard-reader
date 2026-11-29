@@ -81,11 +81,7 @@ Several studies have shown that walking is not a fully automated process and tha
 
 ### Environmental Factors
 
-It has been estimated that extrinsic factors are involved in 35% to 45% of falls that result in injuries, and one prospective study with repeated assessments over the follow-up period found the presence of home hazards was a significant risk factor for falls in frail older people. The interaction between an older person’s abilities and their exposure to environmental factors is particularly important. People with high physical abilities can withstand a bigger range of environmental challenges without falling, yet when faced with an extreme challenge, such as an icy footpath, may still fall. People with lower physical abilities can generally cope well in an environment that offers few challenges, such as in their own home, but in people with very poor abilities, falls may occur in relatively safe, hazard-free environments. In addition, the extent of a person’s risk-taking behavior or exposure to fall-risk situations plays an important role in the interaction between an older person’s abilities and their environment. There is evidence that environmental hazards play a greater role in falls that occur away from the home where, depending on the population studied, about one quarter to one half of falls occur. Falls occurring away from the home more frequently involve stairs or slipping and tripping hazards, or temporary hazards that cannot be anticipated. In addition, environmental factors can play a
-
-<a id="p637"></a>**[p. 637]**
-
-role in whether a fall will lead to a serious injury. For example, a fall on stairs is associated with a twofold increase in risk of injury.
+It has been estimated that extrinsic factors are involved in 35% to 45% of falls that result in injuries, and one prospective study with repeated assessments over the follow-up period found the presence of home hazards was a significant risk factor for falls in frail older people. The interaction between an older person’s abilities and their exposure to environmental factors is particularly important. People with high physical abilities can withstand a bigger range of environmental challenges without falling, yet when faced with an extreme challenge, such as an icy footpath, may still fall. People with lower physical abilities can generally cope well in an environment that offers few challenges, such as in their own home, but in people with very poor abilities, falls may occur in relatively safe, hazard-free environments. In addition, the extent of a person’s risk-taking behavior or exposure to fall-risk situations plays an important role in the interaction between an older person’s abilities and their environment. There is evidence that environmental hazards play a greater role in falls that occur away from the home where, depending on the population studied, about one quarter to one half of falls occur. Falls occurring away from the home more frequently involve stairs or slipping and tripping hazards, or temporary hazards that cannot be anticipated. In addition, environmental factors can play a <a id="p637"></a>**[p. 637]** role in whether a fall will lead to a serious injury. For example, a fall on stairs is associated with a twofold increase in risk of injury.
 
 ## Fall-Risk Screening And Assessment
 
@@ -95,14 +91,9 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
-| TEST | DESCRIPTION |
-|---|---|
-| **The Timed Up and Go Test** | The Timed Up and Go Test (TUG) measures the time taken for a person to rise from a chair, walk 3 meters at normal pace with their usual assistive device, turn, return to the chair, and sit down. Both quality of the walk and transfers and the time taken to complete the tests should be recorded. |
-| **The Alternate Step Test** | The Alternate Step Test measures the ability of patients to alternatively place their left and right feet as fast as possible onto an 18-cm high step. A test time > 10 sec to complete eight alternating steps indicates an impaired performance. |
-| **The Sit to Stand Test** | The Sit to Stand Test measures the ability of patients to complete five chair rises as fast as possible. A test time > 12 sec to complete the test indicates an impaired performance. |
-| **The Short Physical Performance Battery** | The Short Physical Performance Battery comprises simple assessments of standing balance, chair rise ability, and gait. Each test is graded from 0–4 with a total test score of 12. |
+![Table 43-2](hazzard8e_ch43_table43-2_p637.png)
 
-> *Table 43-2 transcribed from the printed page (p. 637); the book's table has no column headers.*
+> *Table 43-2 reproduced as a page image (printed p. 637).*
 
 ### Assessment – Community
 
@@ -172,11 +163,7 @@ These interventions included a comprehensive evaluation process of hazard identi
 
 The effectiveness of home safety interventions appears to depend on safe mobility advice and subsequent behavioral change rather than purely on environmental modification as successful interventions have had an impact on outdoor falls as well as indoor falls. Home-modification interventions can also reduce injuries from falls. In a cluster RCT of 842 households benefiting from government aids, home modifications reduced the rate of injuries from falls by 26% and injuries specific to the home-modification intervention by 39%.
 
-**Feet and footwear** Multifaceted podiatry interventions and multifactorial interventions incorporating podiatry can reduce falls by 23% and 27%, respectively, in older people living in the community, according to a meta-analysis and systematic review. These interventions comprise the
-
-<a id="p641"></a>**[p. 641]**
-
-provision of foot orthoses and/or new safe footwear, advice on footwear, foot and ankle exercises, and routine podiatry. One pilot study has investigated the effect of a podiatry intervention in RACFs residents, showing small protective effect on falls directly after the intervention delivery (3 months), which disappeared at 6-month follow-up.
+**Feet and footwear** Multifaceted podiatry interventions and multifactorial interventions incorporating podiatry can reduce falls by 23% and 27%, respectively, in older people living in the community, according to a meta-analysis and systematic review. These interventions comprise the <a id="p641"></a>**[p. 641]** provision of foot orthoses and/or new safe footwear, advice on footwear, foot and ankle exercises, and routine podiatry. One pilot study has investigated the effect of a podiatry intervention in RACFs residents, showing small protective effect on falls directly after the intervention delivery (3 months), which disappeared at 6-month follow-up.
 
 **Psychological interventions** There is limited evidence on psychological interventions in relation to fall prevention. Most cognitive behavioral programs when implemented as sole interventions have not prevented falls in people with fear of falling. However, the addition of cognitive behavioral therapy principles to multifactorial fall prevention interventions, especially in combination with exercise programs, may be more effective in reducing fall risk in people with fear of falling compared to exercise alone. Other psychological conditions, such as depression, anxiety, and sleep disorders, have been identified as risk factors for falls. There is a good evidence that cognitive behavioral therapy is an effective treatment of these conditions in older people, but this approach has not been investigated in relation to fall prevention.
 
@@ -190,7 +177,7 @@ Residents of RACFs have a high prevalence of physical frailty and cognitive impa
 
 ### Impact Of Multifactorial Interventions On Fall-Related Injuries
 
-Two recent very large trials have tested the impact of multifactorial fall prevention interventions on fractures (n = 5451) and serious fall injuries (n = 9803), respectively. Both were undertaken in General Practice settings and sought to implement interventions within existing services primarily using existing resources and both found that their interventions did not significantly reduce falls or factures. These studies raise interesting questions about the challenge of funding and implementing fall prevention interventions as well as the ability of investigators to support and even measure uptake of intervention components in very large trials. Overall, it appears that multifactorial interventions are difficult to implement in practice and require greater commitment from participants and health care professionals than single component interventions. It also seems that multiple risk factor interventions are more effective in reducing falls if the interventions are provided directly, and less effective if the interventions rely on referral to routine service providers.
+Two recent very large trials have tested the impact of multifactorial fall prevention interventions on fractures (n = 5451) and serious fall injuries (n = 9803), respectively. Both were undertaken in General Practice settings and sought to implement interventions within existing services primarily using existing resources and both found that their interventions did not significantly reduce falls or factures [sic - fractures]. These studies raise interesting questions about the challenge of funding and implementing fall prevention interventions as well as the ability of investigators to support and even measure uptake of intervention components in very large trials. Overall, it appears that multifactorial interventions are difficult to implement in practice and require greater commitment from participants and health care professionals than single component interventions. It also seems that multiple risk factor interventions are more effective in reducing falls if the interventions are provided directly, and less effective if the interventions rely on referral to routine service providers.
 
 > *[sic — The printed enrollment counts are transposed. PreFIT enrolled 9,803 and studied fractures. STRIDE enrolled 5,451 and studied serious fall injuries.]* [Lamb et al., PreFIT, 2020](https://pubmed.ncbi.nlm.nih.gov/33211928/) · [Bhasin et al., STRIDE, 2020](https://pubmed.ncbi.nlm.nih.gov/32640131/).
 

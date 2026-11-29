@@ -46,13 +46,11 @@ prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥8
 
 ## Pathophysiology Of Chronic Pain
 
-In a normal response to tissue injury with a noxious stimulus, the body will respond by activating immune cells, such as macrophages, leukocytes, and mast cells, that release proinflammatory mediators. These proinflammatory mediators include bradykinin, histamine, tumor necrosis factor, interleukin-1β, and interleukin-6, all of which promote the release of substance P and calcitonin gene-related peptide from nerve endings to ultimately activate spinal pathways that cause pain. These pain signals occur in response to the initial inflammation to help “teach” a person to avoid further injuring the damaged tissue during the healing process. In acute pain, healing occurs over the ensuing days to weeks, leading to resolution of inflammation and pain signals in the body. Contrarily, in patients with chronic pain, the nervous system will continue to send signals for pain even after the initial injury has subsided. The pathophysiology of chronic pain revolves around this concept of central
+In a normal response to tissue injury with a noxious stimulus, the body will respond by activating immune cells, such as macrophages, leukocytes, and mast cells, that release proinflammatory mediators. These proinflammatory mediators include bradykinin, histamine, tumor necrosis factor, interleukin-1β, and interleukin-6, all of which promote the release of substance P and calcitonin gene-related peptide from nerve endings to ultimately activate spinal pathways that cause pain. These pain signals occur in response to the initial inflammation to help “teach” a person to avoid further injuring the damaged tissue during the healing process. In acute pain, healing occurs over the ensuing days to weeks, leading to resolution of inflammation and pain signals in the body. Contrarily, in patients with chronic pain, the nervous system will continue to send signals for pain even after the initial injury has subsided. The pathophysiology of chronic pain revolves around this concept of central plasticity of the brain (“neuroplasticity”) in which neural connections are rewired and sensitivity to stimuli changes in response to an initial injury.
 
 ![Table 68-2](hazzard8e_ch68_table68-2_p1056.png)
 
 > *Table 68-2 — Updated chronic pain classifications (printed p. 1056).*
-
-plasticity of the brain (“neuroplasticity”) in which neural connections are rewired and sensitivity to stimuli changes in response to an initial injury.
 
 Neurological changes associated with chronic pain include hyperalgesia, allodynia, and the spread of pain. Hyperalgesia is defined as an increased sensitivity to painful stimuli, such as an exaggerated pain response to a gentle pinprick, scratch, or heat. Hyperalgesia occurs when the threshold of local nociceptors in the tissue is lowered, which increases the excitability of nociceptor neurons and pain pathways. Similarly, the receptive field of activation of these nociceptors can spread, leading to the spread of pain to adjacent, noninjured areas. Hyperalgesia and spread of pain is caused by a process known as peripheral sensitization, in which inflammation causes release of chemical mediators like histamine and bradykinin that influence the threshold and field of activation of nociceptors in the peripheral tissues. Central sensitization refers to the maladaptive plasticity within the central nervous system. This maladaptivity leads to an increase in the synaptic strength of pain pathways, with a reduction in pain inhibitory pathways, which ultimately lead to increased pain processing in the brain. Subsequently, allodynia may ensue: nonpainful touch stimuli activate mechanoreceptor neurons that have been rewired to stimulate pain pathways. Patients may also report their pain being triggered by a cool breeze against the painful area or the weight of their clothing or bedsheets brushing against the area.
 
@@ -207,13 +205,14 @@ Tricyclic antidepressants (TCAs) and serotonin-norepinephrine reuptake inhibitor
 For patients with chronic neuropathic pain conditions, such as diabetic neuropathies, postherpetic neuralgia, and trigeminal neuralgia, medications in the category of anticonvulsants may be helpful. These include gabapentinoids, such as gabapentin and pregabalin, and sodium channel blockers, such as carbamazepine and oxcarbazepine. These medications have a high risk for side effects such as central nervous system depression, fatigue, dizziness, and disorientation. Such disorientation can cause patients to take the
 
 <a id="p1065"></a>**[p. 1065]**
+
 incorrect dosing or precipitate falls. Thus, dosing should always be initiated at a low dose with a gradual increase of the dose as needed to treat symptoms. Noteworthy, precautions include prescribing gabapentinoids with opioids due to the combined effects of central nervous system depression.
 
 Clonazepam is a benzodiazepine that may be indicated for chronic neuropathic pain conditions, such as tinnitus or burning mouth syndrome, as well as movement disorders. However, benzodiazepines must be prescribed with caution in older adults because of the potential risk for sedation, confusion, and falls. For similar reasons, benzodiazepines and opioid medications should not be taken concomitantly. In addition, due to the risk for abuse and addiction, benzodiazepines such as clonazepam are included along with opioids in state-wide prescription drug monitoring programs and measured as lorazepam milligram equivalents (LMEs). Older adults taking daily benzodiazepines for more than 30 days may develop physiologic dependence and should be gradually tapered to avoid risk of withdrawal symptoms.
 
 While sodium channel blockers like carbamazepine and oxcarbazepine represent highly efficacious frontline treatments for neuropathic pain such as trigeminal neuralgia, these medications require caution and close monitoring when prescribing. Due to the side effects of sedation, clinicians should consider advising the patient to have a family member or caregiver monitor the patient when first initiating carbamazepine or oxcarbazepine. Due to these drugs’ effect on sodium levels and on the bone marrow, regular monitoring of sodium levels along with serum drug levels, a complete blood count with differential, and liver and renal function tests are recommended when initiating either of these medications. In addition, patients with either a HLA-B<sup>*</sup>1502 and HLA-A<sup>*</sup>3101 allele (most common in South Asian ancestry) are at risk for severe skin reactions, such as Stevens–Johnson syndrome, and thus, genotype screening may be indicated. Carbamazepine is also a potent cytochrome P 450 inducer that can interfere with the metabolism of other drugs, particularly those with narrow therapeutic indices like warfarin or lithium.
 
-> *[sic — Lithium is cleared by the kidney. Carbamazepine and lithium can cause additive neurotoxicity; CYP induction does not increase lithium metabolism. HLA-B*15:02 and HLA-A*31:01 are distinct risk alleles with different ancestry distributions.]* [Lithium US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01c4facd-ed79-4078-ba33-2044de372d0f).
+> *[sic — Lithium is cleared by the kidney. Carbamazepine and lithium can cause additive neurotoxicity; CYP induction does not increase lithium metabolism. HLA-B&#42;15:02 and HLA-A&#42;31:01 are distinct risk alleles with different ancestry distributions.]* [Lithium US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01c4facd-ed79-4078-ba33-2044de372d0f).
 
 In patients with moderate-to-severe chronic musculoskeletal pain, muscle relaxants may be indicated to alleviate pain. A variety of muscle relaxants are available, including baclofen, methocarbamol, tizanidine, and cyclobenzaprine. While these medications are typically indicated on an as-needed basis to treat muscle spasm, patients with chronic musculoskeletal pain such as temporomandibular joint and muscle disorders caused by parafunctional habits (ie, jaw clenching and tooth grinding) may benefit from a nightly dose to reduce their pain. However, all muscle relaxants carry potential side effects of sedation and anticholinergic effects. The lowest possible dose is recommended when initiating therapy, with patients gradually increasing the dose either as needed or as tolerated.
 
@@ -287,9 +286,7 @@ There are various complementary and alternative therapies that can potentially r
 
 - Chiu IM, von Hehn CA, Woolf CJ. Neurogenic inflammation and the peripheral nervous system in host defense and immunopathology. _Nat Neurosci_ . 2012;15(8):1063–1067.
 
-- Dahlhamer J, Lucas J, Zelaya, C, et al. Prevalence of Chronic Pain and High-Impact Chronic Pain Among
-
-   - Adults — United States, 2016. _MMWR Morb Mortal Wkly Rep_ 2018;67:1001–1006.
+- Dahlhamer J, Lucas J, Zelaya, C, et al. Prevalence of Chronic Pain and High-Impact Chronic Pain Among Adults — United States, 2016. _MMWR Morb Mortal Wkly Rep_ 2018;67:1001–1006.
 
 - Department of Health and Human Services. (2016). Opioids in Medicare Part D: Concerns about extreme use and questionable prescribing. _Office of the Inspector General_ . [https://oig.hhs.gov/oei/reports/oei-02-17-00250.asp](<https://oig.hhs.gov/reports/all/2017/opioids-in-medicare-part-d-concerns-about-extreme-use-and-questionable-prescribing/>). Accessed May 29, 2021.
 
@@ -301,16 +298,12 @@ There are various complementary and alternative therapies that can potentially r
 
 - Mitra S, Carlyle D, Kodumudi G, Kodumudi V, Vadivelu N. New advances in acute postoperative pain management. _Curr Pain Headache Rep_ . 2018;22(5):35.
 
-- Pergolizzi J, Böger RH, Budd K, et al. Opioids and the management of chronic severe pain in the elderly: consensus statement of an International Expert Panel with focus on
+- Pergolizzi J, Böger RH, Budd K, et al. Opioids and the management of chronic severe pain in the elderly: consensus statement of an International Expert Panel with focus on the six clinically most often used World Health Organization Step III opioids (buprenorphine, fentanyl, hydromorphone, methadone, morphine, oxycodone). _Pain Pract_ . 2008;8(4):287–313.
 
 <a id="p1069"></a>**[p. 1069]**
 
-the six clinically most often used World Health Organization Step III opioids (buprenorphine, fentanyl, hydromorphone, methadone, morphine, oxycodone). _Pain Pract_ . 2008;8(4):287–313.
+- Treede RD, Rief W, Barke A, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain for the International Classification of Diseases (ICD-11). _Pain_ . 2019;160(1):19–27.
 
-Treede RD, Rief W, Barke A, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain
-
-for the International Classification of Diseases (ICD-11). _Pain_ . 2019;160(1):19–27.
-
-Williams ACC, Fisher E, Hearn L, Eccleston C. Psychological therapies for the management of chronic pain (excluding headache) in adults. _Cochrane Database Syst Rev_ . 2020;8(8):CD007407.
+- Williams ACC, Fisher E, Hearn L, Eccleston C. Psychological therapies for the management of chronic pain (excluding headache) in adults. _Cochrane Database Syst Rev_ . 2020;8(8):CD007407.
 
 <a id="p1070"></a>**[p. 1070]**
