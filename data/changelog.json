@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v354",
+      "date": "2026-11-29",
+      "changes": [
+        "Chapters 30, 49, 67, 72, 73, 95, 96, and 100 (Read, Study, and 150 practice questions) reviewed against the book, with Memory aids added on all eight Study pages."
+      ]
+    },
+    {
       "version": "v353",
       "date": "2026-11-29",
       "changes": [

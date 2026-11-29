@@ -72,7 +72,7 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 ![Table 95-1](hazzard8e_ch95_table-95-1_p1485.webp)
 
-> **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L, equivalent to 800 cells/µL. Table 95-1 labels the row cells/µL but displays the numerical cutoff as 0.8. [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
+> **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL). Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
 *Table 95-1, printed p. 1485.*
 
@@ -100,9 +100,9 @@ Patients in the higher-risk IPSS categories are more likely to experience morbid
 
 *Table 95-4, printed p. 1486.*
 
-Patients with the 5q– syndrome, defined by a deletion of the long arm of chromosome 5 as the sole abnormality, tend to present with refractory, severe anemia, and a relatively normal platelet count. It is considered a more favorable MDS subset because a large percentage of patients do not progress to acute leukemia. Lenalidomide, an oral immunomodulatory drug, significantly decreases transfusion requirements and demonstrates reversal of cytogenetic abnormalities in patients with 5q– syndrome, which may translate into improved quality of life. The primary toxicity is myelosuppression which can result in dose reductions and dose delays. Careful attention to dosing is required with adjustments needed for mild impairment in renal function which is common among older adults. This drug is a standard of care treatment for transfusiondependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS. Studies suggest it also has efficacy in patients with low-risk MDS without 5q deletion and may be considered for these patients as well if they are transfusion dependent.
+Patients with the 5q– syndrome, defined by a deletion of the long arm of chromosome 5 as the sole abnormality, tend to present with refractory, severe anemia, and a relatively normal platelet count. It is considered a more favorable MDS subset because a large percentage of patients do not progress to acute leukemia. Lenalidomide, an oral immunomodulatory drug, significantly decreases transfusion requirements and demonstrates reversal of cytogenetic abnormalities in patients with 5q– syndrome, which may translate into improved quality of life. The primary toxicity is myelosuppression which can result in dose reductions and dose delays. Careful attention to dosing is required with adjustments needed for mild impairment in renal function which is common among older adults. This drug is a standard of care treatment for transfusion-dependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS. Studies suggest it also has efficacy in patients with low-risk MDS without 5q deletion and may be considered for these patients as well if they are transfusion dependent.
 
-Higher-intensity therapy such as allogeneic stem cell transplantation, to date the only curative therapy for MDS, is generally restricted to younger adults with acceptable donors because of the high morbidity and mortality associated with therapy. However, with use of reducedintensity conditioning regimens (RIC), stem cell transplantation is considered for selected adults between ages 60 to 80 with good functional status and minimal comorbidity. Hematopoietic stem cell transplantation (HSCT) can result
+Higher-intensity therapy such as allogeneic stem cell transplantation, to date the only curative therapy for MDS, is generally restricted to younger adults with acceptable donors because of the high morbidity and mortality associated with therapy. However, with use of reduced-intensity conditioning regimens (RIC), stem cell transplantation is considered for selected adults between ages 60 to 80 with good functional status and minimal comorbidity. Hematopoietic stem cell transplantation (HSCT) can result
 
 in appreciable survival rates among patients with high-risk disease. However, most older adults in this context are age less than 70 with minimal data for those greater than 75. The real-world applicability of transplantation for most older adults with high-risk MDS will require refined definitions of “fitness” and collection of outcomes such as quality of life, functional independence, and health care utilization to inform treatment decisions. Evidence supports the use of geriatric assessment to identify vulnerabilities that increase morbidity associated with transplant (functional dependence and cognitive impairment) and to inform supportive care optimization to enhance resilience.
 
@@ -436,7 +436,7 @@ Surveillance imaging in remission is increasingly discouraged, given the lack of
 
 ## PLASMA CELL DISORDERS
 
-Plasma cell disorders (PCDs) encompass a range of clonal conditions, ranging from monoclonal gammopathy of undetermined significance (MGUS), which is by definition asymptomatic and requires no treatment, through multiple myeloma, wherein the clonal plasma cells cause endorgan damage, require therapy, and will ultimately cause the patient’s death if left untreated. The incidence of PCDs increases with age, and the presence of multimorbidity may make it a challenge to distinguish between end-organ damage (ie, anemia, renal insufficiency, or vertebral compression fractures) related to a PCD versus another underlying comorbid condition. Table 95-14 summarizes key aspects of the PCDs.
+Plasma cell disorders (PCDs) encompass a range of clonal conditions, ranging from monoclonal gammopathy of undetermined significance (MGUS), which is by definition asymptomatic and requires no treatment, through multiple myeloma, wherein the clonal plasma cells cause end-organ damage, require therapy, and will ultimately cause the patient’s death if left untreated. The incidence of PCDs increases with age, and the presence of multimorbidity may make it a challenge to distinguish between end-organ damage (ie, anemia, renal insufficiency, or vertebral compression fractures) related to a PCD versus another underlying comorbid condition. Table 95-14 summarizes key aspects of the PCDs.
 
 ### Laboratory Evaluation
 
@@ -474,7 +474,7 @@ Pathophysiology (classification) MGUS may be classified as IgG, IgA, light chain
 
 Presentation MGUS may be discovered when the patient is undergoing evaluation for another disorder and is found to have a monoclonal protein. This may include evaluation for anemia, renal insufficiency, proteinuria, osteoporosis or fractures, hypergammaglobulinemia, or peripheral neuropathy.
 
-Evaluation The identification of a monoclonal protein requires evaluation for the presence of end-organ damage. The history and physical examination should focus on symptoms suggestive of CRAB criteria. A CBC should be obtained to rule out anemia; a basic metabolic panel estimates renal function and rules out hypercalcemia. In the presence of concomitant explanations for anemia (eg, iron deficiency) or renal insufficiency (eg, established diagnosis of diabetic nephropathy with stable renal function), the criterion for end-organ damage is not satisfied. Finally, bone imaging is required. The traditional skeletal survey is being replaced by more sensitive bone imaging, including 15fluorodeoxyglucose positron emission tomography (PET), magnetic resonance imaging (MRI) (either whole body or spine), or low-dose whole-body computed tomography (CT).
+Evaluation The identification of a monoclonal protein requires evaluation for the presence of end-organ damage. The history and physical examination should focus on symptoms suggestive of CRAB criteria. A CBC should be obtained to rule out anemia; a basic metabolic panel estimates renal function and rules out hypercalcemia. In the presence of concomitant explanations for anemia (eg, iron deficiency) or renal insufficiency (eg, established diagnosis of diabetic nephropathy with stable renal function), the criterion for end-organ damage is not satisfied. Finally, bone imaging is required. The traditional skeletal survey is being replaced by more sensitive bone imaging, including 15-fluorodeoxyglucose positron emission tomography (PET), magnetic resonance imaging (MRI) (either whole body or spine), or low-dose whole-body computed tomography (CT).
 
 > **[sic]** The PET tracer is fludeoxyglucose F 18 (¹⁸F-FDG). The book prints 15 at this point. [DailyMed, Fludeoxyglucose F 18 prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0492cac9-3a81-4cd6-a80d-0b213890e575).
 
@@ -540,7 +540,7 @@ Monoclonal antibodies. Elotuzumab is a monoclonal antibody directed against SLAM
 
 Combination regimens. Numerous combinations of the above agents have been examined in clinical trials. Generally, combination regimens result in higher response rates, but also in greater toxicity; whether the combination improves outcomes like overall survival depends on the balance of efficacy and toxicity. The IMWG recommends that older
 
-adults with multiple myeloma deemed more frail receive either well-tolerated three-drug combinations or only twodrug combinations (lenalidomide and dexamethasone).
+adults with multiple myeloma deemed more frail receive either well-tolerated three-drug combinations or only two-drug combinations (lenalidomide and dexamethasone).
 
 High-dose therapy and autologous stem cell transplantation. Select, fit older adults, generally under age 75 but occasionally older, may be candidates for high-dose therapy and autologous stem cell transplantation. Even with the tremendous advances in treatment, the approach of induction therapy, high-dose therapy/autologous stem cell transplant, followed by maintenance therapy, continues to produce the longest durations of myeloma control of all therapeutic options.
 
@@ -548,7 +548,7 @@ Emerging therapies. The entire wealth of emerging treatments, either approved in
 
 Prevention of complications
 
-Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletalrelated events (including pathologic fractures or painful lytic lesions requiring radiation). <span id="ch95-bone-protection"></span>Zoledronic acid and pamidronate are utilized in the United States. Denosumab, the RANK ligand inhibitor, is approved for patients with multiple myeloma and utilized in patients with renal impairment in whom bisphosphonates are contraindicated.
+Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletal-related events (including pathologic fractures or painful lytic lesions requiring radiation). <span id="ch95-bone-protection"></span>Zoledronic acid and pamidronate are utilized in the United States. Denosumab, the RANK ligand inhibitor, is approved for patients with multiple myeloma and utilized in patients with renal impairment in whom bisphosphonates are contraindicated.
 
 Infection Prophylaxis Patients with multiple myeloma should receive the pneumococcal vaccine and annual influenza vaccinations. Patients receiving certain treatments should receive herpes zoster prophylaxis with acyclovir or valacyclovir. One randomized trial demonstrated a reduction in fever or early death in patients treated with levofloxacin for the first 3 months after diagnosis.
 
@@ -608,7 +608,7 @@ plus rituximab compared with CHOP alone in elderly patients with diffuse large B
 
 ble patient with myeloma-a frailty position paper of the European Myeloma Network. Leukemia. 2020;34(9): 2285–2294. Delarue R, Tilly H, Mounier N, et al. Dose-dense
 
-rituximab-CHOP compared with standard rituximabCHOP in elderly patients with diffuse large B-cell lymphoma (the LNH03-6B study): a randomised phase 3 trial. Lancet Oncol. 2013;14(6):525–533. DiNardo CD, Jonas BA, Pullarkat V, et al. Azacitidine and
+rituximab-CHOP compared with standard rituximab-CHOP in elderly patients with diffuse large B-cell lymphoma (the LNH03-6B study): a randomised phase 3 trial. Lancet Oncol. 2013;14(6):525–533. DiNardo CD, Jonas BA, Pullarkat V, et al. Azacitidine and
 
 venetoclax in previously untreated acute myeloid leukemia. N Engl J Med. 2020;383(7):617–629. Gertz MA. Immunoglobulin light chain amyloidosis: 2020
 

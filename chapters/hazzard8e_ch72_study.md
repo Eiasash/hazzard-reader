@@ -83,7 +83,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Sexual consent in long-term care.** Establish who is involved, what contact each person wants, their understanding of the activity and ability to refuse or stop, and any signs of coercion. Family may help identify preferences or risks. Consent to sexual activity must come from each participant. A facility can support privacy and safe contact while protecting residents from unwanted contact (pp1108–1109, Tables 72-7 and 72-8).
 
-**Resource allocation.** Under genuine scarcity, justice requires transparent criteria, an interdisciplinary triage team distinct from the treating team, and review of decisions. A fixed upper age cutoff misses individual variation in short-term prognosis. A life-years rule can perpetuate unequal life expectancy. Continue to ask what treatment the person wants, without pressuring anyone to decline care to free resources (pp. 1109–1110).
+**Resource allocation.** Under genuine scarcity, justice requires transparent criteria, an interdisciplinary triage team distinct from the treating team, and review of decisions. A fixed upper age cutoff misses individual variation in short-term prognosis. Long-term life-expectancy rules can penalize shorter life expectancy driven by social determinants of health, and a “life-years saved” rule withholds resources by age group rather than individual differences. Continue to ask what treatment the person wants, without pressuring anyone to decline care to free resources (pp. 1109–1110).
 
 ## Summary
 
@@ -105,8 +105,8 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 - Sedation should be titrated to the minimum depth needed to relieve distress, last only for the actual or expected duration of symptoms, and be used when it is not expected to shorten life; existential suffering alone remains controversial and needs specialist assessment (pp1105–1106).
 
 **Safety, systems & exam traps**
-- Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (p1098).
-- Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097).
+- Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (pp1098, 1106–1107).
+- Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097, p1100).
 - Under resource scarcity, use transparent allocation principles and triage committees; the chapter rejects excluding patients solely by age (pp1098, 1109–1110).
 - Dementia does not automatically settle capacity, disclosure preferences or treatment goals; these require individualized assessment (p1099, p1101–1103).
 
