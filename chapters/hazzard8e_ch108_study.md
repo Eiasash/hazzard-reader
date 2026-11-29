@@ -5,14 +5,14 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 ## Summary
 
 ### Influenza — Virology & Epidemiology
-- Influenza kills an estimated **36,000** older adults/year in the US (p1733).
+- Each year, influenza alone is estimated to be associated with the death of **36,000** older adults in the US (p1733).
 - Three types (A, B, C); only **A and B** are clinically relevant (p1733).
 - **8** RNA segments encode the virus's structural/enzymatic proteins — recombination of whole segments in animals causes antigenic **"shift"** (pandemic risk); annual mutations causing small changes in hemagglutinin cause antigenic **"drift"** (why the vaccine is reformulated yearly) (p1733).
 - Antigenic shift was responsible for the pandemics of **1957–1958, 1968–1969, 2009** (p1734). Only **H1, H2, H3** and **N1, N2** have established stable human lineages (p1734).
 - Older-adult hospitalization for influenza: **136–508/100,000** vs **10–25/100,000** for ages 5–49 (p1734). Influenza predisposes to secondary bacterial pneumonia, particularly from **Streptococcus pneumoniae** and **Staphylococcus aureus**.
 
 ### Diagnosis
-- **Table 108-1** (p1735): culture is good (++) for influenza A/B but only fair (+) for RSV; rapid EIA and DFA/IFA are fair (+) for influenza A/B but poor (+/–) for RSV; **PCR is optimal (+++)** for all three; serology is only good (++) for influenza A/B — interpretation confounded by vaccination — but optimal (+++) for RSV, with no such caveat.
+- **Table 108-1** (p1735): culture is good (++) for influenza A/B but only fair (+) for RSV; rapid EIA and DFA/IFA are fair (+) for influenza A/B but poor (+/–) for RSV; **PCR is optimal (+++)** for all three; serology is good (++) for influenza A/B — interpretation complicated by vaccination — and optimal (+++) for RSV (not appropriate for real-time diagnosis, p1737).
 - Rapid antigen/ELISA tests are insensitive in older adults — as low as **20%** sensitivity (p1734–1735).
 - **RT-PCR is >95%** sensitive and specific for influenza and >**90%** sensitive per the Key Clinical Points box — the best test; a negative rapid antigen test does NOT rule out influenza (p1733, p1735).
 - Influenza incubation is typically **2 days** (range **1–4 days**); contagious from **1 day before** symptom onset; shedding at transmissible levels lasts **5–6 days** (p1735).
@@ -45,7 +45,7 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 - Incubation **3–5 days**. Infants shed higher titers (**10⁵⁻⁶** pfu/mL) for longer (**10–14 days**) than adults (**10²⁻³** pfu/mL, **3–6 days**) (p1737).
 - Rochester community cohort (1999–2003) of 608 healthy adults 65+: RSV in **8%** (46/608) vs **10%** (56) of a separate high-risk group (CHF or chronic pulmonary disease); **16%** of high-risk participants with RSV required hospitalization; influenza caused more office visits than RSV in the same cohort (**42%/60%** vs **17%/23%**) (p1737).
 - Nursing-home outbreak attack rates range **2–90%**; one careful Rochester study found **7%** attack rate, RSV causing **27%** of illness (p1737).
-- Tennessee LTC cohort (88,581 person-years): RSV caused **15 hospitalizations and 17 deaths per 1,000 residents** (p1737). Compared with influenza, RSV typically produces **less pronounced fever** and **more pronounced wheezing**.
+- Tennessee LTC retrospective cohort (88,581 person-years): RSV was estimated to account for **15 hospitalizations and 17 deaths per 1,000 residents** (p1737). Compared with influenza, RSV typically produces **less pronounced fever** and **more pronounced wheezing** (and later studies show similar or higher hospitalization rates than influenza in older adults, p1737).
 
 > Current practice (not the book): The printed chapter gives 88,581 person-years [sic]. Ellis et al. report 81,885 person-years in Tennessee nursing homes; in the 63% with high-risk conditions, the annual estimates were 15 RSV-attributable cardiopulmonary hospitalizations and 17 deaths per 1,000 people. These historical cohort rates are not an individual risk forecast. [Ellis et al., JAGS, 2003](https://pubmed.ncbi.nlm.nih.gov/12757561/).
 - Viral culture is only **50%** sensitive for RSV; RT-PCR is relatively sensitive and specific (p1737).
@@ -60,12 +60,12 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 - Incubation ~**5 days** (symptoms in most by **12 days**); **older adults ~7 days** (longer) (p1738).
 - **40%** of patients (mean age 81 in one study) presented **atypically** — falls, weakness, delirium — rather than classic fever/cough/dyspnea (p1738).
 - Up to **80%** of SARS-CoV-2 deaths have occurred in adults **65+** (p1738).
-- Clinical Frailty Scale predicted **7-day mortality** better than age or comorbidity alone in hospitalized patients (p1739).
+- In one observational cohort study, frailty on the Clinical Frailty Scale was associated with **7-day mortality** in hospitalized SARS-CoV-2 patients and was a better predictor of outcome than age or comorbidity alone (p1738–1739).
 - The postacute and long-term care sector accounted for **>25% of deaths** despite only **2%** of confirmed cases (as of Nov 2020) (p1739).
 - Pre-pandemic data: social isolation, loneliness, and living alone raised mortality risk by **29%, 26%, and 32%** respectively — comparable to smoking/inactivity (p1739).
 - RT-PCR (nasopharyngeal) is the diagnostic cornerstone; turnaround **15 minutes to several days**; POC antigen tests return results in **under an hour** but are validated only in symptomatic patients (p1739).
   > Current practice (not the book): FDA guidance covers home antigen testing without symptoms by serial testing — after a negative, retest at 48 h and again 48 h later (at least 3 tests) — FDA, 2024.
-- **Dexamethasone** reduces mortality in patients needing oxygen/ventilation, no benefit if not requiring respiratory support (p1739).
+- **Dexamethasone** reduces mortality in **hospitalized** patients requiring oxygen or mechanical ventilation, with no benefit in those not requiring respiratory support (p1739).
 
 > Current practice (not the book): Treat high-risk outpatients early. Options include nirmatrelvir–ritonavir within 5 days, after checking interactions and renal dosing, or a 3-day course of IV remdesivir begun within 7 days. Consider molnupiravir only when preferred agents are unsuitable. For hospitalized adults receiving systemic corticosteroids with rapidly progressing severe or critical COVID-19, IDSA suggests adding either baricitinib or tocilizumab; this is a conditional recommendation with low certainty of evidence. [IDSA COVID-19 living guideline, 2026](https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/).
 - The book reports **more than 90% effectiveness in preventing infection** for promising vaccine candidates (p1740).
@@ -112,7 +112,7 @@ H1, H2, H3 and N1, N2; shift pandemics occurred in 1957–1958, 1968–1969, and
 
 <details><summary>Answer</summary>
 
-Rapid antigen/ELISA tests are insensitive in older adults (sensitivity as low as 20%), so a negative result does not exclude infection. RT-PCR is more than 90–95% sensitive and is the preferred test (p1733, p1735).
+Rapid antigen/ELISA tests are insensitive in older adults (sensitivity as low as 20%, p1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Points, p1733) and over 95% sensitive and specific (p1735), and is the preferred test.
 
 </details>
 
