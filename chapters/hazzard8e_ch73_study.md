@@ -121,7 +121,7 @@ Checked against the book.
 - Older hearts have less Frank–Starling compensation, contractile reserve, and peak stroke-volume response; greater afterload contributes. A flat exercise EF response in older men or mild decline in older women can be normal, but newly appearing wall-motion abnormalities remain abnormal. (p1127)
 
 <a id="p1128"></a>**[p. 1128]**
-- The chapter's exercise figures compare filling pressure, rate, EF, LV volume, and stroke volume across age groups and exercise stages, illustrating the reduced volume response underlying limited reserve. (Figures 73-8 and 73-9, p1128)
+- The chapter's exercise figures compare filling pressure, rate, EF, LV volume, and stroke volume across age groups and exercise stages, illustrating the reduced volume response underlying limited reserve (note: the printed book swaps the scatter-plot artwork between Figure 73-4 on p1122 and Figure 73-8 on p1128, verifiable against Table 73-3 on p1126). (Figures 73-8 and 73-9, p1128)
 
 <a id="p1129"></a>**[p. 1129]**
 - Peak peripheral oxygen extraction may be preserved while its **reserve from rest to exercise** falls. Training can improve exercise capacity through peripheral adaptations, including leg blood flow. Muscle loss, fat infiltration, fiber-type changes, and mitochondrial changes also contribute. Vascular aging involves elastin fragmentation, medial calcification, collagen accumulation/cross-linking, endothelial senescence, inflammation, and reduced nitric oxide. (p1129)
