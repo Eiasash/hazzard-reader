@@ -29,7 +29,7 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 
 ### Finding the source of distress and choosing a tolerable intervention
 
-- Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with dressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074).
+- Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with undressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074).
 - Work through three mechanisms: increased respiratory effort from airway obstruction or restriction, respiratory muscle weakness, and ventilation–perfusion problems. Heart failure and pulmonary embolism are among the clinical causes to consider. Ask about anxiety and social or existential distress alongside the physical assessment. In one hospice survey, **24%** of patients without a known cardiopulmonary condition still experienced dyspnea (p1073).
 - A fan, altered posture, pursed-lip breathing and longer exhalation can provide comfort. The comparison of nasal oxygen with nasal air addresses symptom relief in people without hypoxemia. It does not settle the separate indication for long-term oxygen in hypoxemic COPD. Measure response by how the patient feels and functions when possible (p1073–1074).
 - In a trial of **200** predominantly older adults with advanced cancer, noninvasive ventilation reduced dyspnea and morphine requirement compared with oxygen alone, but mask-related anxiety and intolerance caused more discontinuations. The chapter's case illustrates a patient who initially chose BiPAP to gain time with family, then asked for a change. The treatment's value depends on goals, the ability to use the interface and repeated assessment of its burden (p1074–1075).
@@ -81,7 +81,7 @@ Let the patient describe the breathing sensation and the task that brings it on.
 
 Work backward from the likely mechanism. Airway obstruction or a restrictive load makes the work of breathing greater. Respiratory muscle weakness can make ventilation difficult in neuromuscular disease. Pulmonary embolism or heart failure may disturb the matching of ventilation and perfusion. This distinction explains a distractor in May 2024 Q77: weakness is the relevant pattern in the neurologic examples in the chapter. A patient with COPD can also have anemia, congestion, an effusion or anxiety. A diagnosis on the problem list should not preclude asking what has changed since the person last managed the same walk (p1073–1074).
 
-Table 69-1 grades the activity associated with breathlessness. At **grade 1**, it occurs with strenuous exertion; at **grade 2**, with hurrying on the level or going up a slight incline. **Grade 3** includes walking slower than most people on level ground or stopping after about a mile or roughly 15 minutes at one's own pace. At **grade 4**, the person stops after about 100 yards or a few minutes on the level. At **grade 5**, breathlessness prevents leaving the home or occurs while undressing. Ask about actual activity before assigning a grade. A sedentary patient who reports few episodes may be protecting against symptoms by avoiding exertion (p1074).
+Table 69-1 grades the activity associated with breathlessness. At **grade 1**, it occurs with strenuous exertion; at **grade 2**, with hurrying on the level or going up a slight incline. **Grade 3** includes walking slower than most people on level ground or stopping after about a mile or 15 minutes at one's own pace. At **grade 4**, the person stops after about 100 yards or a few minutes on the level. At **grade 5**, breathlessness prevents leaving the home or occurs while undressing. Ask about actual activity before assigning a grade. A sedentary patient who reports few episodes may be protecting against symptoms by avoiding exertion (p1074).
 
 ### What oxygen, airflow and ventilation trials actually tested
 
@@ -144,7 +144,7 @@ The follow-up question can be concrete. Ask whether the person can now finish ge
 
 **6. How can an activity-based breathlessness scale improve assessment?**
 
-<details><summary>Answer</summary>It connects the symptom to a concrete task, such as walking on a hill or dressing, and helps show the effect on function. (p1074)</details>
+<details><summary>Answer</summary>It connects the symptom to a concrete task, such as walking up a slight hill or undressing, and helps show the effect on function. (p1074)</details>
 
 **7. What three broad mechanisms can cause breathlessness?**
 
