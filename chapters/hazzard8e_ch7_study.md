@@ -67,7 +67,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 **Start with what matters**
 - Decisions should integrate medical evidence with the person's goals, preferences, function and life context (p109–111).
-- Multiple conditions, atypical presentations and uncertain prognosis complicate disease-specific recommendations (p110).
+- Multiple conditions, atypical presentations and uncertain prognosis complicate disease-specific recommendations (p110–111).
 - Ask who the patient wants involved in decisions, including a possible future surrogate (p111).
 - Social circumstances, cognition, mood and practical function are part of the decision-making assessment (p111).
 
@@ -96,8 +96,8 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 - Up to **70%** of older adults lose decision-making capacity prior to death and require surrogates (<a href="?chapter=7#p111">p111</a>).
 
-- Noninvasive imaging for **70%–99%** symptomatic carotid stenosis (**41** studies, **2,541** patients): Doppler ultrasound sensitivity **89%** and specificity **84%**; noncontrast MRA sensitivity **88%** and specificity **84%** (<a href="?chapter=7#p112">p112</a>).
+- Noninvasive imaging for **70%–99%** symptomatic carotid stenosis (**41** studies, **2,541** patients): Doppler ultrasound sensitivity **89%** and specificity **84%**; noncontrast MRA sensitivity **88%** and specificity **84%** (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
-- Contrast-enhanced MRA sensitivity **95%** and specificity **93%**; CTA sensitivity **77%** and specificity **95%**; MRA alone may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>).
+- Contrast-enhanced MRA sensitivity **95%** and specificity **93%**; CTA sensitivity **77%** and specificity **95%**; MRA may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
 - Individual advance care planning concepts can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).

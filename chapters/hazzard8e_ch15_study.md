@@ -38,7 +38,7 @@ Separate baseline vulnerability from the immediate insult. Dementia, sensory imp
 
 In the hip-fracture case, age and place are already wrong, giving **2** AMT4 points. The patient starts months backward but then moves forward, giving **1** attention point. To interpret sleepiness, determine whether it clears in **less than 10 seconds after waking**, according to the 4AT (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>). To score acute change, ask about the past two weeks and whether the change was still apparent in the last 24 hours. A subtotal of three cannot settle the case. A positive UB-2 begins a second-stage CAM interview. Clinical CAM requires **acute onset and fluctuating course** (Ch 58 <a href="?chapter=58#p880">p880</a>) and inattention plus disorganized thinking or altered consciousness. [4AT scoring, p. 211](?chapter=15#exam-p211-mcq-8c8695c6e0e9292f086c2501) · [Table 58-3, p. 884](?chapter=58#exam-mcq-8c8695c6e0e9292f086c2501).
 
-bCAM probes acute/fluctuating mental status, attention, level of consciousness and disorganized thinking. The diagram uses backward spelling/months, simple reasoning questions and a hand command (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p210">p210</a>). The AMT4 items tested by the official question citing this page are printed on the next page: [p211](#p211).
+bCAM probes acute/fluctuating mental status, attention, level of consciousness and disorganized thinking. The diagram uses backward spelling/months, simple reasoning questions and a hand command (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p210">p210</a>). The AMT4 items tested by the official question citing this page are printed on the next page: <a href="?chapter=15#p211">p211</a>.
 
 <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> — bCAM panel
 
@@ -116,7 +116,7 @@ A person may fear retaliation or depend on the individual who accompanied them. 
 
 <a id="p214"></a>**[<a href="?chapter=15#p214">p. 214</a>]**
 
-Begin with **AMT4 cognitive assessment**, ask abuse questions, then judge whether the patient can reliably report abuse. If confident, integrate the answers, chief complaint and observations; if uncertain or not confident, perform the physical assessment before forming suspicion (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
+Begin with **AMT4 cognitive assessment**, ask abuse questions, then judge whether the patient can reliably report abuse. If confident, integrate the answers, chief complaint and observations (performing the physical assessment if suspicion remains uncertain); if not confident, perform the physical assessment before forming suspicion (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
 
 Abuse questions cover the preceding **6 months**: need for bathing/dressing/shopping/banking/meal help and whether needed assistance is reliably available; insulting or belittling language; being told one causes too much trouble; threats or emotional harm; coercion to sign papers or misuse money; and attempted physical harm (<a href="?chapter=15#p214">p214</a>).
 

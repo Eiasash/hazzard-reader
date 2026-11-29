@@ -10,10 +10,12 @@ window.HazzardMemoryAids = (() => {
   async function decorate(copy, chapter) {
     if (!/^\d+s$/.test(chapter) || copy.querySelector('.memory-aids')) return;
     if(window.HazzardStudyPage.structured(copy)){
-      const slots=[...copy.querySelectorAll('[data-study-aid]')];if(!slots.length)return;
+      const slots=[...copy.querySelectorAll('[data-study-aid]')];
       const aids=(await load()).chapters[chapter]||[];
+      let inlineMatched=0;
       for(const slot of slots){
         const aid=aids.find(a=>a.title===slot.dataset.studyAid);if(!aid)continue;
+        inlineMatched++;
         const line=document.createElement('p');line.className='study-memory';line.dataset.readerMetadata='memory-aid';
         const cue=document.createElement('strong');cue.textContent=aid.mnemonic;
         const label=aid.title.replace(/\s*\(Table [^)]+\)/i,'');
@@ -22,7 +24,7 @@ window.HazzardMemoryAids = (() => {
         pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
         line.append(')');slot.replaceWith(line);
       }
-      return;
+      if(!aids.length||(!aids.some(a=>a.panel)&&inlineMatched>=aids.length))return;
     }
     const panel = document.createElement('details');
     panel.className = 'memory-aids'; panel.id = 'memory-aids'; panel.dataset.readerMetadata = 'memory-aids';
@@ -50,10 +52,13 @@ window.HazzardMemoryAids = (() => {
         for (const aid of aids) {
           const section = document.createElement('section'); section.className = 'memory-aid';
           const heading = document.createElement('h3'); heading.textContent = aid.title;
-          const cue = document.createElement('p'); cue.className = 'memory-aid-cue';
-          const label = document.createElement('strong'); label.textContent = 'Memory aid (not from the book)';
-          cue.append(label, document.createElement('br'), document.createTextNode(aid.mnemonic));
-          section.append(heading, cue);
+          section.append(heading);
+          if (aid.mnemonic) {
+            const cue = document.createElement('p'); cue.className = 'memory-aid-cue';
+            const label = document.createElement('strong'); label.textContent = 'Memory aid (not from the book)';
+            cue.append(label, document.createElement('br'), document.createTextNode(aid.mnemonic));
+            section.append(cue);
+          }
           for (const group of aid.groups) {
             if (group.title) {
               const name = document.createElement('p'); name.className = 'memory-aid-group';
@@ -70,12 +75,14 @@ window.HazzardMemoryAids = (() => {
           page.href='?chapter='+chapter.replace(/s$/,'')+'#p'+String(aid.page).match(/\d+/)[0];
           page.textContent='Hazzard 8e · printed p'+aid.page;citation.append(page);
           section.append(citation);
-          const tested = document.createElement('p'); tested.className = 'memory-aid-source';
-          const question = document.createElement('a');
-          question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(aid.tested.questionId));
-          question.textContent = HazzardEvidence.label(aid.tested);
-          question.addEventListener('click',()=>history.replaceState({...history.state,hazzardStudyMode:'notes',hazzardAidReturn:{scroll:document.querySelector('#readerScroll').scrollTop,question:aid.tested.questionId}},''));
-          tested.append('Tested: ', question); section.append(tested);
+          if (aid.tested?.questionId) {
+            const tested = document.createElement('p'); tested.className = 'memory-aid-source';
+            const question = document.createElement('a');
+            question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(aid.tested.questionId));
+            question.textContent = HazzardEvidence.label(aid.tested);
+            question.addEventListener('click',()=>history.replaceState({...history.state,hazzardStudyMode:'notes',hazzardAidReturn:{scroll:document.querySelector('#readerScroll').scrollTop,question:aid.tested.questionId}},''));
+            tested.append('Tested: ', question); section.append(tested);
+          }
           if (aid.note) {
             const note = document.createElement('p'); note.className = 'memory-aid-note';
             note.textContent = aid.note; section.append(note);

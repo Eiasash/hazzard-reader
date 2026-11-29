@@ -14,7 +14,9 @@
       detail.dataset.readiness=complete?'ready':'incomplete';
       detail.dataset.status=navigator.onLine?'online':'offline';
       detail.textContent=version+' · '+offline;
-      if(summary){summary.textContent=version+' · '+offline;summary.title='Storage and offline details';}
+      const storage=window.HazzardStorage?.status;
+      const protection=storage?.error?'check backup':storage?.persisted===true?'protected':storage?.persisted===false?'not protected':'';
+      if(summary){summary.textContent=version+' · '+offline+(protection?' · '+protection:'');summary.title='Storage and offline details';}
       if(action){
         const reason=complete?'The offline copy is already saved.':unavailable?'This browser could not start offline storage.':
           !navigator.onLine?'Reconnect to download the offline copy.':!sw.controller?'Preparing offline storage…':

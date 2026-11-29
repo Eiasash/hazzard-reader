@@ -192,7 +192,7 @@ window.HazzardMCQ = (() => {
     host.style.setProperty('--actions-left',(rect.left/zoom+left)+'px');
     host.style.setProperty('--actions-width',Math.max(0,rect.width/zoom-left-right)+'px');
     host.style.setProperty('--actions-bottom',Math.max(0,(document.documentElement.clientHeight-viewport.bottom)/zoom)+'px');
-    host.style.setProperty('--dock-height',bar.offsetHeight+'px');
+    host.style.setProperty('--dock-height',Math.ceil(bar.getBoundingClientRect().height/zoom)+'px');
   }
   addEventListener('resize',()=>{const bar=document.querySelector('#mcqViewport:not([hidden]) .mcq-docked-actions');if(bar)sizeActionBar(bar);});
   const dockSizes=new ResizeObserver(entries=>{
@@ -1589,6 +1589,7 @@ window.HazzardMCQ = (() => {
       }
       return true;
     }
+    function renderKeepingAboveDock(){const prevDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,y=host.scrollTop,gap=host.scrollHeight-host.clientHeight-y;render();const nextDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,grew=Math.max(0,nextDock-prevDock);host.scrollTop=grew>0&&gap<=grew+24?y+grew:y;}
     function render(bodyOnly=false){
       if(loaded&&expiredTimedPaper())finishTimed(false);
       if(hiddenTarget && standoutHidden(hiddenTarget)){
@@ -2019,7 +2020,7 @@ window.HazzardMCQ = (() => {
         if(timedRun()){
           if(timedUnsure.has(q.id)){timedUnsure.delete(q.id);unsureRemoved={id:q.id,until:Date.now()+3000};}
           else{timedUnsure.add(q.id);unsureRemoved=null;}
-          const y=host.scrollTop;render();host.scrollTop=y;host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
+          renderKeepingAboveDock();host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
         }
         try{
           const previousReview=HazzardReview.read().items[q.id]||null,unsure=!isUnsurePressed(q,state,previousReview),previousAction=lastAnswer;
@@ -2027,12 +2028,12 @@ window.HazzardMCQ = (() => {
           const value=state.checked?HazzardReview.result(attempt?.id===q.id?attempt.previousReview:previousReview,{correct:q.accepted.includes(state.selected),unsure,review:reviewMode&&attempt?.id===q.id,}):{...(previousReview||HazzardReview.blank()),unsure,...(unsure?{active:true,step:0,due:HazzardReview.plus(HazzardReview.day(),1)}:{})};
           const log=unsure?logAction(q,'unsure'):null,saved=HazzardReview.set(q.id,value);if(log){const raw=rawValue(HazzardReview.KEY,HazzardReview.valid,()=>null);if(raw.items[q.id]?.at===saved.items[q.id].at&&raw.items[q.id].unsure)appendLog(log);}unsureRemoved=unsure?null:{id:q.id,until:Date.now()+3000};lastAnswer={kind:'unsure',log,id:q.id,previousReview,reviewAt:saved.items[q.id].at,previousAction,attempt};if(unsure&&host.classList.contains('mcq-bank')&&!unsureHintShown){unsureHintShown=true;showFlagToast('Marked unsure - will go to Review when you answer. Score not affected.');}
         }catch{storageError='Uncertainty could not be saved. Try again.';}
-        const y=host.scrollTop;render();host.scrollTop=y;host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
+        renderKeepingAboveDock();host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
       }
       if(action==='undo'){
         if(lastAnswer?.id!==q.id)return;
         try{if(HazzardReview.read().items[q.id]?.at!==lastAnswer.reviewAt){lastAnswer=null;notice='Review state changed in another tab. Undo is no longer available.';sync();return;}}catch{storageError='Review state could not be read safely.';render();return;}
-        if(lastAnswer.kind==='unsure'){try{const undo=lastAnswer,saved=HazzardReview.set(q.id,undo.previousReview);if(rawValue(HazzardReview.KEY,HazzardReview.valid,()=>null).items[q.id]?.at===saved.items[q.id].at)removeLog(undo.log);lastAnswer=undo.previousAction;if(lastAnswer)lastAnswer.reviewAt=saved.items[q.id].at;}catch{storageError='Undo could not be saved.';}render();return;}
+        if(lastAnswer.kind==='unsure'){try{const undo=lastAnswer,saved=HazzardReview.set(q.id,undo.previousReview);if(rawValue(HazzardReview.KEY,HazzardReview.valid,()=>null).items[q.id]?.at===saved.items[q.id].at)removeLog(undo.log);lastAnswer=undo.previousAction;if(lastAnswer)lastAnswer.reviewAt=saved.items[q.id].at;}catch{storageError='Undo could not be saved.';}renderKeepingAboveDock();return;}
         if(lastAnswer.at!==state.at||!state.checked)return;
         try{if(pending.get(q.id)?.at!==lastAnswer.at&&readStore().answers[q.id]?.at!==lastAnswer.at){lastAnswer=null;sync();return;}}catch{storageError='The answer could not be read safely.';render();return;}
         const undo=lastAnswer,at=Math.max(Date.now(),state.at+1);
@@ -2186,7 +2187,7 @@ window.HazzardMCQ = (() => {
     listen(window,'hazzard-option-order-change',()=>{if(loaded&&controller.active){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(window,'hazzard-standout-change',()=>{if(hiddenTarget&&!standoutHidden(hiddenTarget)&&loaded){const id=hiddenTarget;hiddenTarget=null;notice='';jump(id);}else{position=0;sync();}});
     listen(window,'hazzard-bad-change',()=>{if(loaded){hiddenTarget=null;render();}});
-    listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
+    listen(window,'hazzard-saved-change',()=>{if(loaded)renderKeepingAboveDock();});
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   }

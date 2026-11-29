@@ -24,7 +24,7 @@ A **prescribing cascade** begins when an adverse effect is interpreted as a new 
 
 **Rivastigmine and new urgency.** Cholinesterase inhibitors can precipitate urge incontinence through autonomic effects. Dementia can also cause incontinence, so the timing matters. June 2023 Q79 asked what to reconsider first. Starting an antimuscarinic exposes the patient to additional adverse effects and can oppose the cognitive effect of the original treatment. Mirabegron avoids that particular antagonism but still treats the symptom before establishing its cause (p305–306).
 
-**Which pair represents a cascade?** Antidopaminergic treatment can produce parkinsonism, prompting anti-Parkinson therapy. A calcium-channel blocker can produce dependent edema, prompting a loop diuretic. A cholinesterase inhibitor can prompt a bladder antimuscarinic. June 2023 Q98 asked for the exception. Levodopa/carbidopa and furosemide are not one of the causal pairs in Table 22-2 (p305).
+**Which pair represents a cascade?** Antidopaminergic treatment can produce parkinsonism, prompting anti-Parkinson therapy. A calcium-channel blocker can produce edema, prompting a loop diuretic. A cholinesterase inhibitor can prompt a bladder antimuscarinic. June 2023 Q98 asked for the exception. Levodopa/carbidopa and furosemide are not one of the causal pairs in Table 22-2 (p305).
 
 **Changing the culprit versus adding another drug.** Reducing the dose of an antipsychotic after drug-induced rigidity addresses the cause. Adding levodopa under a new diagnosis of Parkinson disease exposes the patient to additional risks such as orthostatic hypotension or delirium. The June 2022 after-appeal key also accepts the etodolac, gout and allopurinol sequence. The book documents gout after a thiazide and a different cascade for NSAIDs, without establishing etodolac as the trigger of gout in that question (p304–306).
 
@@ -105,7 +105,7 @@ In June 2026 Q80, sinus rhythm at review did not establish that the indication h
 
 **Management & deprescribing**
 - DRUGS: Discuss goals, Review medications, Use tools/frameworks, apply a Geriatric approach, and Stop medications where appropriate (p313).
-- A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304).
+- A prescribing cascade starts when a drug adverse effect is mistaken for a new illness and another drug is added. Recognize and manage the original cause (p304–306).
 - Balance overuse, underuse and misuse; goals, organ function and expected benefit can change over time (p306, p315).
 - Aim for the simplest effective regimen and minimum effective doses. A medication grid can help reduce complexity (p313–315).
 - For dementia-related behavioral symptoms, nonpharmacologic approaches are usually recommended first: caregiver education, problem solving and interventions directed at specific triggers (p312).

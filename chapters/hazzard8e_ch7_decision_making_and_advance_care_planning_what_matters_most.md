@@ -100,7 +100,7 @@ In deciding whether to perform laboratory, imaging, or other ancillary tests, th
 
 If surgery might be contemplated, then it is appropriate to determine whether there are accurate and reliable tests for diagnosing carotid stenosis available in your setting.
 
-A recent systematic review of the accuracy of noninvasive imaging tests compared with intra-arterial angiography for significant carotid stenosis in symptomatic patients can help with the last question noted above. Forty-one studies including 2541 patients were included in this review. The accuracy of the four imaging techniques for diagnosing significant carotid stenosis is provided in Table 7-2. For diagnosing 70% to 99% stenosis, the specificity was lowest for MRA and Doppler ultrasonography. Thus, MRA may result in inappropriate surgery in up to one in seven patients. This systematic review suggests that noninvasive testing cannot appropriately be used to recommend carotid <a id="p113"></a>**[p. 113]** endarterectomy.
+A recent systematic review of the accuracy of noninvasive imaging tests compared with intra-arterial angiography for significant carotid stenosis in symptomatic patients can help with the last question noted above. Forty-one studies including 2541 patients were included in this review. The accuracy of the four imaging techniques for diagnosing significant carotid stenosis is provided in Table 7-2. For diagnosing 70% to 99% stenosis, the specificity was lowest for MRA and Doppler ultrasonography. Thus, MRA may result in inappropriate surgery in up to one in seven patients. This systematic review suggests that noninvasive testing cannot appropriately be used to recommend carotid
 
 ![Table 7-2](hazzard8e_ch7_table-7-2_p112.webp)
 
@@ -108,7 +108,9 @@ A recent systematic review of the accuracy of noninvasive imaging tests compared
 
 CEMRA, contrast-enhanced magnetic resonance angiography; CTA, computed tomographic angiography; DUS, Doppler ultrasonography; LR, likelihood ratio; MRA, magnetic resonance angiography. Adapted with permission from Kelly AG, Holloway RG. Review: noninvasive imaging techniques may be useful for diagnosing 70% to 99% carotid stenosis in symptomatic patients. ACP J Club. 2006;145(3):77.
 
-Patients should be made aware that they will likely require intra-arterial angiography, which does carry a small but real risk of complications. Unless the clinician considers patient outcome goals and risk preferences as well as the accuracy of the diagnostic tests, some patients will have surgery who do not need or desire it and some medically treated patients will have preventable strokes.
+<a id="p113"></a>**[p. 113]**
+
+endarterectomy. Patients should be made aware that they will likely require intra-arterial angiography, which does carry a small but real risk of complications. Unless the clinician considers patient outcome goals and risk preferences as well as the accuracy of the diagnostic tests, some patients will have surgery who do not need or desire it and some medically treated patients will have preventable strokes.
 
 ## DECISION MAKING—INCORPORATING THE PATIENT’S PERSPECTIVE
 
