@@ -1,6 +1,8 @@
 /* Question search owns only transient browser-history state, never answer stores. */
 window.HazzardQuestionSearch = (() => {
   const normalize = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim();
+  const formatSnippet = value => String(value || '').replace(/<[^>]*>/g,' ').replace(/\(\.([א-ת])/gu,'($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu,'$1$2 $3').replace(/\s+/g,' ').trim();
+  const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
     const screen=document.createElement('section');screen.hidden=true;screen.className='question-search';screen.setAttribute('aria-labelledby','questionSearchTitle');
@@ -18,7 +20,7 @@ window.HazzardQuestionSearch = (() => {
       const frag=document.createDocumentFragment(),start=shown;
       for(const q of matches.slice(start,limit)){
         const button=document.createElement('button'),label=document.createElement('strong'),preview=document.createElement('span');button.type='button';
-        label.textContent=q.label;preview.textContent=q.stem;preview.dir='auto';button.append(label,preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
+        label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';button.append(label,preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
         button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{history.pushState({...history.state,hazzardQuestionSearch:null},'');hide();});};frag.append(button);
       }
       const first=frag.firstElementChild;shown=start+frag.childElementCount;
@@ -31,7 +33,9 @@ window.HazzardQuestionSearch = (() => {
       const turn=++serial,query=HazzardSearchTerms.compile(input.value);matches=[];shown=0;results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
       if(!query.text)return;
       try{
+        let sliceStart=performance.now();
         const items=await getItems(allowAll&&all.checked,query.chapter);if(turn!==serial||screen.hidden)return;
+        if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
         if(query.chapter)matches=items;
         else{
           const ranked=[];
@@ -39,7 +43,9 @@ window.HazzardQuestionSearch = (() => {
             let cached=indexed.get(q.id);
             if(!cached||cached.original!==q.text){cached={original:q.text,compiled:HazzardSearchTerms.prepare(q.text)};indexed.set(q.id,cached);}
             const rank=query.rank(cached.compiled);if(Number.isFinite(rank))ranked.push({q,rank});
+            if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
           }
+          if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;}
           const literal=ranked.some(row=>row.rank<3);
           matches=ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
         }

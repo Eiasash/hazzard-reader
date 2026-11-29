@@ -10,6 +10,10 @@ import re
 from hashlib import sha256
 from collections import Counter
 from mcq_topics import membership
+if __package__:
+    from .generate_question_data import clean_question
+else:
+    from generate_question_data import clean_question
 
 ROOT = Path(__file__).resolve().parents[1]
 LAW_TOPICS = (30, 31, 32, 33, 34)
@@ -26,11 +30,11 @@ def build(root=ROOT):
     if not statutes or len(statutes) != len(set(statutes)):
         raise ValueError('Cannot identify unique covered statute names')
     data = root / 'data/mcq'
-    bank = json.loads((data / 'all.json').read_text(encoding='utf-8'))
+    bank = [clean_question(q) for q in json.loads((data / 'all.json').read_text(encoding='utf-8'))]
     topics = json.loads((data / 'topics.json').read_text(encoding='utf-8'))
     for question in bank:
         question['law'] = bool(set(membership(question)) & set(LAW_TOPICS))
-    (data / 'all.json').write_text(json.dumps(bank, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    (data / 'all.json').write_text(json.dumps(bank, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
     by_index = {q['sourceIndex']: q for q in bank}
     index = json.loads((data / 'index.json').read_text(encoding='utf-8'))
     for chapter in index:
@@ -38,7 +42,7 @@ def build(root=ROOT):
             continue
         path = data / f'{chapter}.json'
         subset = [by_index[q['sourceIndex']] for q in json.loads(path.read_text(encoding='utf-8'))]
-        path.write_text(json.dumps(subset, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        path.write_text(json.dumps(subset, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
     matched, evidence = [], []
     for question in bank:
         matches = []
@@ -62,16 +66,16 @@ def build(root=ROOT):
               'source_past': source_counts['past'], 'source_practice': source_counts['practice'],
               'topics': topic_counts, 'exact_name_matches': sum(bool(x['matches']) for x in evidence),
               'exact_only': [q['sourceIndex'] for q in matched if not q['law']], 'evidence': evidence}
-    (data / 'law.json').write_text(json.dumps(matched, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    (data / 'law-report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    (data / 'law.json').write_text(json.dumps(matched, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
+    (data / 'law-report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     index['law'] = {'title': 'Israeli law', 'past': counts['past'], 'practice': counts['practice']}
-    (data / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    (data / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     import_path = data / 'import-report.json'
     if import_path.exists():
         imported = json.loads(import_path.read_text(encoding='utf-8'))
         imported['source_sha256'].pop('regulatory.json', None)
         imported.update(law_count=sum(source_counts.values()),law_rule='topic membership in 30,31,32,33,34; regulatory.json not used',law_topics=topic_counts)
-        import_path.write_text(json.dumps(imported,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        import_path.write_text(json.dumps(imported,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     return report
 
 

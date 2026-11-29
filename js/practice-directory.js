@@ -2,9 +2,10 @@
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 16;
   const kinds = [['past','Official'],['practice','Practice'],['all','All']];
-  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
+  const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = (q) => q.kind === 'past' ? HazzardMCQ.sourceLabel(q) : q.sourceChecked ? 'Book-verified practice' : 'Practice';
-  let optionsRequest,optionText;
+  let optionsRequest,optionText,prepSerial=0;
   const prepared=new Map(),memberships=new Map();
   function chapterIds(chapter){
     if(!memberships.has(chapter)){
@@ -19,9 +20,25 @@ window.HazzardPracticeDirectory = (() => {
     const query=HazzardSearchTerms.compile(term);
     if(query.chapter){settledChapterIds.set(query.chapter,await chapterIds(query.chapter));return;}
     if(!query.text)return;
+    const myPrep=++prepSerial;
     optionsRequest ||= fetch('data/mcq/search-options.json').then(r=>{if(!r.ok)throw Error('Question options unavailable');return r.json();})
       .then(data=>{optionText=data;}).catch(error=>{optionsRequest=null;throw error;});
     await Promise.all([fullStems(rows),optionsRequest]);
+    if(myPrep!==prepSerial)return;
+    await yieldSlice();
+    if(myPrep!==prepSerial)return;
+    let sliceStart=performance.now();
+    for(const q of rows){
+      if(!prepared.has(q.id)){
+        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        prepared.set(q.id,text);
+      }
+      if(performance.now()-sliceStart>=8){
+        await yieldSlice();
+        if(myPrep!==prepSerial)return;
+        sliceStart=performance.now();
+      }
+    }
   }
   function matches(rows,kind,term){
     const query=HazzardSearchTerms.compile(term),pool=rows.filter(q=>kind==='all'||q.kind===kind);
@@ -112,14 +129,21 @@ window.HazzardPracticeDirectory = (() => {
         a.href=url.href;a.dataset.questionId=q.id;
         const labels=[heading(q)];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
         if(saved.questions[q.id]?.saved)labels.push('Saved');
-        const answer=answers.get(q.id);if(answer?.checked)labels.push(q.accepted.includes(answer.selected)?'Answered':'Missed');
+        const answer=answers.get(q.id);if(answer?.checked&&!(q.sourceChecked?.changedAt&&answer.at<Date.parse(q.sourceChecked.changedAt)))labels.push(q.accepted.includes(answer.selected)?'Answered':'Missed');
         meta.textContent=labels.join(' · ');a.append(text,meta);li.append(a);frag.append(li);
       }
       list.replaceChildren(frag);more.hidden=filtered.length<=limit;
       if(!filtered.length)count.textContent=term?'No questions match this search.':'No questions in this source.';
     };
-    for(const [key,label] of kinds){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{kind=key;limit=PAGE;draw();remember();};types.append(b);}
-    search.oninput=()=>{term=search.value;limit=PAGE;draw();remember();};
+    let searchTimer=null;
+    signal.addEventListener('abort',()=>clearTimeout(searchTimer));
+    for(const [key,label] of kinds){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{clearTimeout(searchTimer);kind=key;limit=PAGE;draw();remember();};types.append(b);}
+    search.oninput=()=>{
+      term=search.value;limit=PAGE;clearTimeout(searchTimer);
+      if(!term.trim()){draw();remember();return;}
+      count.textContent='Searching…';
+      searchTimer=setTimeout(()=>{draw();remember();},120);
+    };
     more.type='button';more.onclick=()=>{limit+=PAGE;draw();remember();};
     list.onclick=event=>{const a=event.target.closest('a');if(!a||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();remember();HazzardRouter.go(a.href,{state:{hazzardDirectoryBack:true}});};
     draw().then(()=>{if(Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)host.scrollTop=prior.scroll;});});

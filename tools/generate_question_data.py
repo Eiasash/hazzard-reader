@@ -8,12 +8,91 @@ else:
     from build_exam_references import build as build_exam_references
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source examNumber retired mockEligible content_changed'.split())
+SOURCE_CHECKED_KEYS = ('release', 'route', 'source', 'locator', 'outcome', 'changedAt')
+HAZZARD_TITLE = "Hazzard's Geriatric Medicine and Gerontology, 8th ed."
+BEERS_TITLE = 'American Geriatrics Society 2023 Updated AGS Beers Criteria'
+FILE_TITLES = (
+    ('hazzard marked .pdf', HAZZARD_TITLE),
+    ('Hazzard 8e (marked)', HAZZARD_TITLE),
+    ('1_AGS-Beers-2023.pdf', BEERS_TITLE),
+    ('חוק זכויות החולה, תשנ_ו-1996.pdf', 'חוק זכויות החולה, התשנ״ו-1996'),
+    ('חוק החולה הנוטה למות, תשס_ו-2005.pdf', 'חוק החולה הנוטה למות, התשס״ו-2005'),
+    ('A_dying-patient-law_nevo-consolidated.htm', 'חוק החולה הנוטה למות, התשס״ו-2005'),
+    ('חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf', 'חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962'),
+    ('9Procedurefortreatingelderly.pdf', 'משרד הבריאות, חוזר המנהל הכללי 22/03: נוהל טיפול בזקנים נפגעי התעמרות'),
+    ('4Recommendations.pdf', 'המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות'),
+    ('10Redefiningtheobligation.pdf', 'משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם'),
+    ('B2_enduring-POA_guide_justice-ministry.pdf', 'משרד המשפטים, מדריך לממנה – ייפוי כוח מתמשך'),
+    ('5MedicalGuardianHospitalization.pdf', 'משרד הבריאות, מינוי אפוטרופוס על גופו של אדם ו/או רכושו במסגרת אשפוז ממושך'),
+    ('6Activating.pdf', 'משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים'),
+    ('7Temporarydecision.pdf', 'משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים'),
+    ('1GeriatricsDivisionBroad.pdf', 'משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1: הגדרת מושגים'),
+    ('2MedicalDirectorCircular.pdf', 'משרד הבריאות, חוזר מינהל הרפואה 26/2010: קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי'),
+    ('8LicensingandOperating.pdf', 'משרד הבריאות, אמות מידה לרישוי ותפעול מחלקה גריאטרית ״סיעוד מורכב״'),
+    ('C_supported-decision-making_supporter-role.pdf', 'משרד המשפטים, מדריך תפקיד התומכת והתומך בקבלת החלטות'),
+)
+_LOCAL_DIR_RE = re.compile(r'(?:[A-Za-z]:)?[/\\][Uu]sers[/\\][^/\\;\s]+(?:[/\\][^/\\;\s]+)*[/\\]')
 
-def generate():
-    all_questions = json.loads((ROOT / 'data/mcq/all.json').read_text(encoding='utf-8'))
+
+def _clean_source_title(raw):
+    s = str(raw or '').strip()
+    if not s:
+        return ''
+    if ';' in s and any(fname in s for fname, _ in FILE_TITLES):
+        parts = [_clean_source_title(p) for p in s.split(';')]
+        return '; '.join(dict.fromkeys(p for p in parts if p))
+    norm = s.replace('\\', '/')
+    for fname, title in FILE_TITLES:
+        if norm == fname or norm.endswith('/' + fname):
+            return title
+    for fname, title in FILE_TITLES:
+        if fname in s:
+            s = s.replace(fname, title)
+    s = _LOCAL_DIR_RE.sub('', s).strip()
+    if s in ('Hazzard 8e', 'Hazzard 8e.'):
+        return HAZZARD_TITLE
+    if s in ('AGS Beers Criteria 2023', 'AGS Beers 2023', '2023 AGS Beers Criteria'):
+        return BEERS_TITLE
+    return s
+
+
+def clean_source_checked(sc):
+    if not isinstance(sc, dict):
+        return sc
+    src = _clean_source_title(sc.get('source', ''))
+    loc = _LOCAL_DIR_RE.sub('', str(sc.get('locator', '') or '')).strip()
+    for fname, title in FILE_TITLES:
+        if fname in loc:
+            loc = loc.replace(fname, title)
+    out = {}
+    for key in SOURCE_CHECKED_KEYS:
+        if key == 'source':
+            if src:
+                out['source'] = src
+        elif key == 'locator':
+            if loc:
+                out['locator'] = loc
+        elif key in sc:
+            out[key] = sc[key]
+    return out
+
+
+def clean_question(question):
+    cleaned = dict(question)
+    if 'sourceChecked' in cleaned:
+        cleaned['sourceChecked'] = clean_source_checked(cleaned['sourceChecked'])
+    if isinstance(cleaned.get('explanationSource'), dict) and 'evidence' in cleaned['explanationSource']:
+        es = dict(cleaned['explanationSource'])
+        es.pop('evidence', None)
+        cleaned['explanationSource'] = es
+    return cleaned
+
+
+def generate(root=ROOT):
+    all_questions = [clean_question(q) for q in json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
-    sittings = json.loads((ROOT / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
-    simulation = ROOT / 'js/exam-simulation.js'
+    sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
+    simulation = root / 'js/exam-simulation.js'
     original = simulation.read_text(encoding='utf-8')
     updated, count = re.subn(r'(  // BEGIN GENERATED BASIC SITTINGS\n).*?(\n  // END GENERATED BASIC SITTINGS)',
                              lambda m: m[1] + '  const BASIC_SITTINGS = ' + json.dumps(sittings, separators=(',', ':')) + ';' + m[2], original, flags=re.S)
@@ -22,8 +101,8 @@ def generate():
     if updated != original:
         simulation.write_text(updated, encoding='utf-8', newline='\n')
     catalog, chunks = [], {}
-    references = build_exam_references()['questions']
-    chapters = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))['chapters']
+    references = build_exam_references(write=(root == ROOT))['questions']
+    chapters = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))['chapters']
     chapter_titles = {str(c['number']): c['title'] for c in chapters}
     reader_chapters = {}
     for q in all_questions:
@@ -42,17 +121,27 @@ def generate():
             row['sourceChecked'] = {k: v for k, v in q['sourceChecked'].items() if k == 'changedAt'}
         catalog.append(row)
     outputs = {'data/mcq/reader-chapters.json': reader_chapters, 'data/mcq/catalog.json': catalog, 'data/mcq/content-changes.json': [{'id': q['id'], 'label': 'Practice \u00b7 '+q['q'][:90], 'changedAt': q['sourceChecked']['changedAt'], 'release': q['sourceChecked']['release'], 'content_changed': True} for q in all_questions if q.get('content_changed')]}
-    # Chapters search uses catalogue stems and these options. Explanations
-    # and images can stay in their individual question chunks.
+    # Chapters search uses catalogue stems and these options; full-bank search uses search-text.json.
     outputs['data/mcq/search-options.json'] = {q['id']: q['o'] for q in all_questions if not q.get('retired')}
+    outputs['data/mcq/search-text.json'] = {q['id']: re.sub(r'\s+', ' ', q.get('explanation') or '').strip() for q in all_questions if not q.get('retired')}
     outputs.update({f'data/mcq/chunks/{key}.json': value for key, value in sorted(chunks.items())})
     for name, value in outputs.items():
-        path = ROOT / name
+        path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
-    # Keep the synchronous sidebar counts generated from the same IDs and reader assignments.
-    ui = ROOT / 'js/mcq.js'
+    # Keep synchronous retired and hidden-practice sets in parity with canonical all.json.
+    ui = root / 'js/mcq.js'
     source = ui.read_text(encoding='utf-8')
+    retired_section = re.search(r'const RETIRED_IDS=(.*?)(?=const STANDOUT_IDS=)', source, flags=re.S)
+    if not retired_section:
+        raise ValueError('Missing RETIRED_IDS declaration in js/mcq.js')
+    retired_ui = set(re.findall(r'"(mcq-[a-f0-9]{24})"', retired_section.group(1)))
+    expected_retired = {q['id'] for q in all_questions if q.get('retired')}
+    if retired_ui != expected_retired:
+        raise ValueError(
+            f'RETIRED_IDS in js/mcq.js out of sync with data/mcq/all.json: '
+            f'missing={sorted(expected_retired - retired_ui)}, extra={sorted(retired_ui - expected_retired)}'
+        )
     included = set(json.loads(re.search(r'const STANDOUT_IDS=new Set\((\[[^\n]+?\])\);', source).group(1)))
     counts = {}
     for q in catalog:
@@ -66,9 +155,10 @@ def generate():
     ui.write_text(source, encoding='utf-8', newline='\n')
     return outputs
 
+
 def editorial_inputs(chapter=None):
     """Return the question and evidence locators from which an editor writes a fresh explanation."""
-    bank = json.loads((ROOT / 'data/mcq/all.json').read_text(encoding='utf-8'))
+    bank = [clean_question(q) for q in json.loads((ROOT / 'data/mcq/all.json').read_text(encoding='utf-8'))]
     references = json.loads((ROOT / 'data/mcq/exam-references.json').read_text(encoding='utf-8'))['questions']
     for question in bank:
         reference = references.get(question['id'], {})

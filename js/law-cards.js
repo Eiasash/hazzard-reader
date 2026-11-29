@@ -3,24 +3,46 @@ window.HazzardLawCards = (() => {
   let promise;
   // Keep parentheses, section signs, suffixes and subclauses in one LTR run.
   const subclause=/\((?:\d+|[\u05d0-\u05ea]{1,3})\)/.source;
-  const section=/\d+[\u05d0-\u05ea]{0,3}/.source+'(?:'+subclause+')*';
-  const sections=/\u00a7{1,2}[ \t]*/.source+section+'(?:'+/[ \t]*[,/–—-][ \t]*/.source+'(?:'+section+'|'+subclause+'))*';
-  const locators=new RegExp('\\('+sections+'\\)|'+sections,'gu');
+  const section=/\d+(?:\.\d+)*[\u05d0-\u05ea]{0,3}/.source+'(?:'+subclause+')*';
+  const letRange=/(?<=[\u05d0-\u05ea])[ \t]*[–—−-][ \t]*[\u05d0-\u05ea]{1,2}(?![\u05d0-\u05ea])/.source;
+  const sections=/\u00a7{1,2}[ \t]*/.source+section+'(?:'+/[ \t]*[,/–—−-][ \t]*/.source+'(?:'+'(?:\\u00a7{1,2}[ \\t]*)?'+section+'|(?:'+subclause+')+)|'+letRange+')*';
+  const locators=new RegExp('\\([ \\t]*'+sections+'[ \\t]*\\)|'+sections,'gu');
   const numberList=/\d+(?:[.\-–/]\d+)*(?:,\s*\d+(?:[.\-–/]\d+)*)*/u;
   const englishLocators=new RegExp(locators.source+'|'+numberList.source,'gu');
+  function appendLtrRun(bdi,text){
+    let at=0;
+    for(const letters of text.matchAll(/[\u05d0-\u05ea]+/gu)){
+      const run=document.createElement('bdi');run.dir='rtl';run.lang='he';run.textContent=letters[0];
+      bdi.append(text.slice(at,letters.index),run);at=letters.index+letters[0].length;
+    }
+    bdi.append(text.slice(at));
+  }
   function isolateLocators(root,pattern=locators){
-    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
-    while(walker.nextNode())if((pattern===englishLocators||walker.currentNode.data.includes('\u00a7'))&&!walker.currentNode.parentElement?.closest('bdi,script,style,textarea'))nodes.push(walker.currentNode);
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],subNodes=[];
+    while(walker.nextNode()){
+      const n=walker.currentNode,p=n.parentElement;
+      if(!p||p.closest('script,style,textarea'))continue;
+      const inLtr=p.closest('bdi[dir="ltr"],[data-bidi-edge="both"]');
+      if(inLtr){
+        if(!p.closest('bdi[dir="rtl"]')&&/[\u05d0-\u05ea]/u.test(n.data)&&inLtr.textContent.includes('\u00a7'))subNodes.push(n);
+        continue;
+      }
+      if(!p.closest('bdi')&&(pattern===englishLocators||n.data.includes('\u00a7')))nodes.push(n);
+    }
     for(const node of nodes){
       const fragment=document.createDocumentFragment();let offset=0;
       for(const match of node.data.matchAll(pattern)){
         const bdi=document.createElement('bdi');bdi.dir='ltr';
         // Hebrew sub-letters (14א(ב)) keep their place inside the left-to-right citation.
-        let at=0;for(const letters of match[0].matchAll(/[א-ת]+/gu)){const run=document.createElement('bdi');run.textContent=letters[0];bdi.append(match[0].slice(at,letters.index),run);at=letters.index+letters[0].length;}
-        bdi.append(match[0].slice(at));
+        appendLtrRun(bdi,match[0]);
         fragment.append(node.data.slice(offset,match.index),bdi);offset=match.index+match[0].length;
       }
       if(offset){fragment.append(node.data.slice(offset));node.replaceWith(fragment);}
+    }
+    for(const node of subNodes){
+      const fragment=document.createDocumentFragment();
+      appendLtrRun(fragment,node.data);
+      node.replaceWith(fragment);
     }
   }
   function cardText(node,value,layout){
@@ -45,7 +67,10 @@ window.HazzardLawCards = (() => {
     parts.forEach((part,i)=>{
       if(!part)return;
       if(!(i%2)){node.append(document.createTextNode(part));return;}
-      const run=document.createElement('bdi');run.dir='ltr';if(/[A-Za-z]/.test(part))run.lang='en';run.textContent=part;node.append(run);
+      const run=document.createElement('bdi');run.dir='ltr';if(/[A-Za-z]/.test(part))run.lang='en';
+      if(/^\(?\u00a7/.test(part)&&part.length<=24)run.style.whiteSpace='nowrap';
+      appendLtrRun(run,part);
+      node.append(run);
     });
     if(rtl)HazzardChapterContent.formatHebrewReferences(node);
   }
@@ -95,7 +120,7 @@ window.HazzardLawCards = (() => {
   // Ingest file names are not titles. A source line shows its citation; a file
   // name is read as words only when nothing else on the line identifies it.
   const FILE_END=/\.(?:pdf|html?|xml|docx?)\s*$/i;
-  const FILE_TOKEN=/(?:[\w.\-]+\/)*[\w\-]+(?:[.\-][\w\-]+)*\.(?:pdf|html?|xml|docx?)\b/giu;
+  const FILE_TOKEN=/(?:\d+\s+[A-Za-z][\w\s.\-]*|(?:[\w.\-]+\/)*[\w\-]+(?:[.\-][\w\-]+)*)\.(?:pdf|html?|xml|docx?)\b/giu;
   const titled=text=>(window.HazzardMCQ?.sourceTitle?HazzardMCQ.sourceTitle(String(text||'')):String(text||'')).replace(/^(?:[a-z0-9]+(?:[-_][a-z0-9]+)+\/)+/i,'');
   const fileWords=name=>name.trim().replace(/^.*\//,'').replace(FILE_END,'').replace(/^\d+\s*/,'').replace(/[_]+/g,' ').replace(/\s+/g,' ').trim();
   function withoutFiles(text,files=[]){
@@ -118,6 +143,7 @@ window.HazzardLawCards = (() => {
     for(const item of card.sources||[]){
       const [docTitle,locText]=sourceParts(item);
       const line=document.createElement('p');line.dir=primaryDir(docTitle);
+      if(line.dir==='rtl')line.style.unicodeBidi='isolate';
       const wrap=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
       if(wrap.tagName==='A')wrap.href=item.url;
       const docBdi=document.createElement('bdi');docBdi.dir=primaryDir(docTitle);
@@ -134,12 +160,12 @@ window.HazzardLawCards = (() => {
     const files=(card.sources||[]).map(s=>titled(s.document)).filter(d=>FILE_END.test(d)).sort((a,b)=>b.length-a.length);
     for(const text of [card.provenance,card.editionNotice,card.gap].filter(Boolean)){
       const cleaned=withoutFiles(text,files);if(!cleaned)continue;
-      const p=document.createElement('p');p.dir=primaryDir(cleaned);cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
+      const p=document.createElement('p');p.dir=primaryDir(cleaned);if(p.dir==='rtl')p.style.unicodeBidi='isolate';cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
     }
     for(const q of card.questions||[]){
       if(!q.showBasis&&!q.editionComparison)continue;
       const body=withoutFiles([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '));
-      const p=document.createElement('p');p.dir=primaryDir(body);
+      const p=document.createElement('p');p.dir=primaryDir(body);if(p.dir==='rtl')p.style.unicodeBidi='isolate';
       const qBdi=document.createElement('bdi');qBdi.dir='ltr';qBdi.textContent=HazzardEvidence.label(q);
       const bBdi=document.createElement('bdi');bBdi.dir=primaryDir(body);cardText(bBdi,body,layout);isolateLocators(bBdi);
       p.append(qBdi,' — ',bBdi);details.append(p);
@@ -159,7 +185,11 @@ window.HazzardLawCards = (() => {
           const text=withoutFiles(part.slice('<cite class="study-locator">'.length,-'</cite>'.length));
           note.dir=primaryDir(text);
           cardText(note,text,layout);isolateLocators(note);li.append(note);
-        }else{cardText(li,part,layout);isolateLocators(li);}
+        }else{
+          const hasExt=/\.(?:pdf|html?|xml|docx?)\b/iu;
+          const cleaned=hasExt.test(part)?part.replace(/\[([^\]]+)\]/gu,(m,inner)=>hasExt.test(inner)?'['+withoutFiles(inner)+']':m):part;
+          cardText(li,cleaned,layout);isolateLocators(li);
+        }
       }
       list.append(li);
     }
@@ -203,6 +233,7 @@ window.HazzardLawCards = (() => {
       const back=document.createElement('a');back.href='?chapter=laws';back.textContent='Israeli law';back.dataset.readerMetadata='source';wrap.prepend(back);
     }else if(extra.length)wrap.append(sourceIndex(extra));
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);
+    isolateLocators(copy);
   }
 
 

@@ -1222,8 +1222,8 @@
         "יש לדווח על מצבים כרוניים/קבועים בלבד; נדרש דיווח רק כאשר קיימת בפועל פגיעה תפקודית או קוגניטיבית, ובכלל זה ספק לגבי התפקוד לכשירות הנהיגה או סיכון ממשי לאירוע רפואי בלתי צפוי העלול להוביל לאובדן כשירות תפקודית פתאומית. אבחנה בשלב התחלתי בלבד, ללא פגיעה או סיכון לפי שיקול דעת רפואי, אינה כשלעצמה אינדיקציה. [עמ׳ 3–4, §§8, 10–12]",
         "מצב אקוטי/זמני: מזהירים להימנע מנהיגה עד התייצבות ומציינים במכתב הסיכום את ההמלצות לגבי יכולת הנהיגה ובמקרה הצורך מדווחים למרב״ד; ככלל אין לדווח על מצב זמני. במגבלה תפקודית קבועה לאחר אירוע חד יש מקום לשקול דיווח, בהתאם לחוות דעתו המקצועית של הרופא המטפל. [עמ׳ 3–4, §9]",
         "דיווח מלא ככל הניתן: מצב עדכני, תפקוד, בירור, טיפול ויציבות המחלה. שליחה בפורטל או בדוא״ל המאובטח המופיעים בחוזר. [עמ׳ 4–5, §§13–14]",
-        "עדכון 24.08.2023 מבטל את טופס נספח א׳ של החוזר ומפנה לטופס מעודכן בפורטל. אין להשתמש בטופס הישן כטופס העדכני. [UpdateregardingExecutiveCircular14.pdf, עמ׳ 1]",
-        "נספח 12ב מפריד כישורים גופניים, חושיים ושכליים הדרושים לנהיגה; רישיון מקצועי הוא מדרגות C ו־D. [12 AppendixReporting12B.pdf, עמ׳ 1]"
+        "עדכון 24.08.2023 מבטל את טופס נספח א׳ של החוזר ומפנה לטופס מעודכן בפורטל. אין להשתמש בטופס הישן כטופס העדכני. [עדכון 24.08.2023, עמ׳ 1]",
+        "נספח 12ב מפריד כישורים גופניים, חושיים ושכליים הדרושים לנהיגה; רישיון מקצועי הוא מדרגות C ו־D. [נספח 12ב, עמ׳ 1]"
       ],
       "sources": [
         {
@@ -1271,7 +1271,7 @@
       "title": "בני 65+ בישראל- שנתון סטטיסטי 2024, מכון ברוקדייל, מספר 26.",
       "provenance": "official IMA required-reading file",
       "bullets": [
-        "מהדורה: 2024, מס׳ 26. כל המספרים להלן מתוך טווחי הקריאה של IMA; השנה הסטטיסטית עשויה להיות מוקדמת משנת המהדורה. [P005-2026.pdf, עמ׳ 3; שנתון, עמ׳ מודפס 47–48]",
+        "מהדורה: 2024, מס׳ 26. כל המספרים להלן מתוך טווחי הקריאה של IMA; השנה הסטטיסטית עשויה להיות מוקדמת משנת המהדורה. [רשימת ספרות לבחינה 2026, עמ׳ 3; שנתון, עמ׳ מודפס 47–48]",
         "בסוף 2022: 1,201,800 בני 65+, שהם 12.4% מהאוכלוסייה; נוספו 39,400 באותה שנה. נשים: 55.4% מבני 65+. [עמ׳ מודפס 34, 48, 50]",
         "בתוך בני 65+ בשנת 2022: בני 75+ הם 42.4% ובני 80+ הם 23.4%. תחזית 2030: בני 75+ יהיו 49.7% מבני 65+. [עמ׳ מודפס 49]",
         "גרים לבד בקהילה: 23.1% מבני 65+; נשים 31.7%, גברים 12.9%. בני 75+: 30.3%, לעומת 18.0% בגילי 65–74. [עמ׳ מודפס 54]",
@@ -1402,7 +1402,7 @@
       "id": "ima-2026-15",
       "imaItem": 15,
       "title": "יש להכיר את אומדן FIM.",
-      "provenance": "official IMA required-reading files; hazzard marked .pdf — Table 50-2, printed p.743 / PDF p.777, read from rendered page.",
+      "provenance": "official IMA required-reading files; Hazzard's Geriatric Medicine and Gerontology, 8th ed. — Table 50-2, printed p.743 / PDF p.777, read from rendered page.",
       "bullets": [
         "FIM evaluates patients from nonambulatory through independently ambulatory. Assess the person at entry and before discharge with the same functional instrument when feasible.",
         "FIM has 18 items: 13 motor and 5 cognitive. Motor items cover self-care, bladder and bowel management, transfers, locomotion and stairs. Cognitive items cover comprehension, expression, social interaction, problem solving and memory.",
@@ -1421,7 +1421,7 @@
           "via": "Rendered page images"
         },
         {
-          "document": "hazzard marked .pdf",
+          "document": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
           "locator": "Hazzard 8e, Table 50-2, printed p.743 / PDF p.777",
           "via": "Rendered page image, visually read"
         },

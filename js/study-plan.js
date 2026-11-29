@@ -28,13 +28,24 @@ window.HazzardPlan = (() => {
     const timer = !a.timer ? b.timer : !b.timer ? a.timer : a.timer.at >= b.timer.at ? a.timer : b.timer;
     return {version: 1, examDate: exam.examDate, examAt: exam.examAt, errors, timer};
   }
+  function checkReadable() {
+    if (window.HazzardStorage?.blockedKeys?.().includes(KEY)) throw Error('Study plan could not be read.');
+    const raw = localStorage.getItem(KEY);
+    if (raw !== null) {
+      let parsed;
+      try { parsed = JSON.parse(raw); } catch { throw Error('Study plan could not be read.'); }
+      if (!valid(parsed)) throw Error('Study plan could not be read.');
+    }
+  }
   function read() {
+    checkReadable();
     const v = HazzardStorage.readProtected(KEY, empty);
     if (!valid(v)) throw Error('Study plan could not be read');
     return canonical(v);
   }
   function safeRead() { try { return read(); } catch { return null; } }
   function write(v) {
+    checkReadable();
     if (!valid(v)) throw Error('Study plan could not be saved');
     HazzardStorage.setItem(KEY, JSON.stringify(v));
     dispatchEvent(new Event('hazzard-plan-change'));
@@ -43,15 +54,18 @@ window.HazzardPlan = (() => {
   const day = (at = Date.now()) => HazzardReview.day(at);
   const daysBetween = (from, to) => Math.round((Date.parse(to + 'T12:00:00Z') - Date.parse(from + 'T12:00:00Z')) / 86400000);
   function examDate() { return safeRead()?.examDate || null; }
-  // Days left counts today; null when no date is set or the exam is past.
+  // Days left returns 0 on exam day; null when no date is set or the exam is past.
   function daysLeft(now = Date.now()) {
     const exam = examDate(); if (!exam) return null;
     const left = daysBetween(day(now), exam);
-    return left > 0 ? left : null;
+    return left >= 0 ? left : null;
   }
   function setExamDate(value) {
     if (value !== null && !dateOK(value)) throw Error('Enter a valid date');
-    const v = read(); v.examDate = value; v.examAt = Math.max(Date.now(), v.examAt + 1); return write(v);
+    const v = read(); v.examDate = value; v.examAt = Math.max(Date.now(), v.examAt + 1);
+    const saved = write(v);
+    dispatchEvent(new Event('hazzard-review-change'));
+    return saved;
   }
   // Review dates land no later than two days before the exam, never before tomorrow.
   function capDue(due, today) {
@@ -84,20 +98,39 @@ window.HazzardPlan = (() => {
   function syncSettings() {
     const input = document.getElementById('examDateInput'), clear = document.getElementById('examDateClear'), note = document.getElementById('examDateNote');
     if (!input) return;
+    try { checkReadable(); } catch {
+      if (document.activeElement !== input) input.value = '';
+      clear.hidden = true;
+      note.textContent = 'Study plan could not be read. Restore from backup before changing the exam date.';
+      note.setAttribute('role', 'alert');
+      return;
+    }
+    note.removeAttribute('role');
     const value = examDate() || '', left = daysLeft();
     if (document.activeElement !== input) input.value = value;
     clear.hidden = !value;
-    note.textContent = !value ? 'Optional. When set, no review is scheduled after it.' : left ? left + (left === 1 ? ' day' : ' days') + ' left. No review is scheduled after this date.' : 'This date has passed. Reviews follow their normal intervals.';
+    note.textContent = !value ? 'Optional. When set, no review is scheduled after it.' : left === 0 ? 'Exam is today.' : left !== null ? left + (left === 1 ? ' day' : ' days') + ' left. No review is scheduled after this date.' : 'This date has passed. Reviews follow their normal intervals.';
   }
   addEventListener('DOMContentLoaded', () => {
     const input = document.getElementById('examDateInput'); if (!input) return;
     input.min = HazzardReview.day();
     input.addEventListener('change', () => {
-      try { setExamDate(input.value || null); } catch { document.getElementById('examDateNote').textContent = 'The date could not be saved.'; return; }
+      try { setExamDate(input.value || null); } catch (err) {
+        const note = document.getElementById('examDateNote');
+        input.value = examDate() || '';
+        note.textContent = err?.message?.includes('read') ? err.message : 'Not saved — storage full.';
+        note.setAttribute('role', 'alert');
+        return;
+      }
       syncSettings();
     });
     document.getElementById('examDateClear').addEventListener('click', () => {
-      try { setExamDate(null); } catch { return; }
+      try { setExamDate(null); } catch (err) {
+        const note = document.getElementById('examDateNote');
+        note.textContent = err?.message?.includes('read') ? err.message : 'Not saved — storage full.';
+        note.setAttribute('role', 'alert');
+        return;
+      }
       input.value = ''; syncSettings();
     });
     syncSettings();

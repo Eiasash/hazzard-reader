@@ -294,13 +294,15 @@ Lower doses of estrogen also effectively reduce bone resorption and bone loss in
 
 Bisphosphonates decrease bone resorption by inhibiting osteoclast action and survival while promoting secondary mineralization. They are structurally similar to pyrophosphates, which bind to hydroxyapatite on the bone surface and inhibit osteoclast activity.
 
-**Alendronate** The efficacy of alendronate has been well established in increasing BMD at all sites and reducing the risk of vertebral fracture in older persons. However, evidence regarding its effectiveness for nonvertebral or hip fracture is less robust. Alendronate treatment for 3 years in postmenopausal women (mean age 71) with existing vertebral fracture and low femoral neck BMD decreased the risk of new morphological and clinical vertebral fractures. For postmenopausal women (mean age 68) with no preexisting <a id="p775"></a>**[p. 775]** fracture, alendronate was only effective in reducing the risk of clinical fracture in those with femoral neck BMD ≤ −2.5.
+**Alendronate** The efficacy of alendronate has been well established in increasing BMD at all sites and reducing the risk of vertebral fracture in older persons. However, evidence regarding its effectiveness for nonvertebral or hip fracture is less robust. Alendronate treatment for 3 years in postmenopausal women (mean age 71) with existing vertebral fracture and low femoral neck BMD decreased the risk of new morphological and clinical vertebral fractures. For postmenopausal women (mean age 68) with no preexisting fracture, alendronate was only effective in reducing the risk of clinical fracture in those with femoral neck BMD ≤ −2.5.
 
 <a id="p774"></a>**[p. 774]**
 
 ![Table 51-5](hazzard8e_ch51_table51-5_p774.png)
 
 > *Table 51-5 reproduced as a page image (printed p. 774) — the grid did not extract reliably as text for this fast build.*
+
+<a id="p775"></a>**[p. 775]**
 
 ![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.png)
 

@@ -7,8 +7,9 @@ window.HazzardFlashcards = (() => {
     Object.entries(v.cards).every(([id, item]) => /^ch\d+-[a-z0-9-]+$/.test(id) &&
       isObject(item) && ['know', 'again'].includes(item.grade) && Number.isSafeInteger(item.at) && item.at >= 0);
 
-  function dueDay(record){
-    return record.due||HazzardReview.plus(HazzardReview.day(record.at),HazzardReview.STEPS[0]);
+  function dueDay(record, today = HazzardReview.day()){
+    const raw = record.due || HazzardReview.plus(HazzardReview.day(record.at), HazzardReview.STEPS[0]);
+    return HazzardReview.effectiveDue ? HazzardReview.effectiveDue(raw, record.at, today) : raw;
   }
   let dueIndex;
   function index(){
@@ -144,7 +145,11 @@ window.HazzardFlashcards = (() => {
       article.dataset.cardId = card.id;
       const previous=records[card.id],saved=previous?.grade;
       const knownStep=HazzardReview.advance(previous?.step??0,true,!previous);
-      pane.querySelector('[data-flash-grade="know"]').textContent='Know · '+HazzardReview.STEPS[knownStep]+' days';
+      const todayStr=HazzardReview.day();
+      const rawKnowDue=HazzardReview.plus(todayStr,HazzardReview.STEPS[knownStep]);
+      const cappedKnowDue=window.HazzardPlan?HazzardPlan.capDue(rawKnowDue,todayStr):rawKnowDue;
+      const knowDays=window.HazzardPlan?Math.max(1,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
+      pane.querySelector('[data-flash-grade="know"]').textContent='Know · '+(knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · tomorrow';
       const grade = saved === 'again' ? ' · Again' : saved === 'know' ? ' · Know' : '';
       const rank = session.missed?.[card.id];
@@ -244,7 +249,9 @@ window.HazzardFlashcards = (() => {
         const saved = progress();
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
-        const due=HazzardReview.plus(HazzardReview.day(at),value==='again'?1:HazzardReview.STEPS[step]);
+        const dayStr=HazzardReview.day(at);
+        const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
+        const due=value==='again'||!window.HazzardPlan?rawDue:HazzardPlan.capDue(rawDue,dayStr);
         HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{grade:value,at,step,due}}})));refreshDue();
       };
       if (navigator.locks?.request) await navigator.locks.request(KEY, write);
@@ -369,6 +376,7 @@ window.HazzardFlashcards = (() => {
     addEventListener('storage', event => {if ((event.key === KEY || event.key === null) && isShowing()) render();});
     addEventListener('pageshow', event => {if (event.persisted && isShowing()) render();});
     addEventListener('hazzard-flashcards-change', () => {if (isShowing()) render();});
+    addEventListener('hazzard-plan-change', () => {refreshDue(); if (isShowing()) render();});
   }
 
   return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, flush: () => pendingGrade};

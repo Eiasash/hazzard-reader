@@ -226,21 +226,28 @@ window.HazzardStudyPage = (() => {
   function structured(copy) {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
+  function mountNumbers(copy) {
+    const numbers=[...copy.querySelectorAll(':scope > h2')].find(h=>sourceText(h)==='Key numbers');
+    if(!numbers)return null;
+    const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';
+    numbers.before(box);summary.append(numbers);box.append(summary);
+    let next=box.nextElementSibling;
+    while(next&&!next.matches('h2,.chapter-nav,.study-group,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards]')){
+      const current=next;next=next.nextElementSibling;
+      if(current.matches('.study-current-practice,.note,blockquote,[data-current-practice]'))continue;
+      box.append(current);
+    }
+    for(const cp of [...box.querySelectorAll('.study-current-practice')])box.after(cp);
+    // Key numbers sit closed right under the overview. Highlight units were registered
+    // before this move, so saved marks keep their ids; reveal() opens the box for a mark.
+    const first=[...copy.children].find(el=>el!==box&&el.matches('h2,details.study-group'));
+    if(first&&(box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING))first.before(box);
+    return box;
+  }
   function mountStructured(copy) {
     copy.classList.add('study-v2');
     const headings=[...copy.querySelectorAll(':scope > h2')];
-    const numbers=headings.find(h=>sourceText(h)==='Key numbers');
-    let numbersBox=null;
-    if(numbers){
-      const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';
-      numbers.before(box);summary.append(numbers);box.append(summary);
-      while(box.nextElementSibling&&!box.nextElementSibling.matches('h2,.chapter-nav'))box.append(box.nextElementSibling);
-      numbersBox=box;
-      // Key numbers sit closed right under the overview. Highlight units were registered
-      // before this move, so saved marks keep their ids; reveal() opens the box for a mark.
-      const first=headings.find(h=>h!==numbers);
-      if(first&&first.parentElement===copy&&box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING)first.before(box);
-    }
+    mountNumbers(copy);
     const test=headings.find(h=>sourceText(h)==='Test yourself');
     if(test){
       const details=document.createElement('details'),summary=document.createElement('summary');
@@ -277,6 +284,7 @@ window.HazzardStudyPage = (() => {
       details.open=group==='summary';heading.before(details);summary.append(heading);details.append(summary);
       while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards'))details.append(details.nextSibling);
     }
+    mountNumbers(copy);
     mergeRepeats(copy);
   }
   return {mount, reveal, foldPractice, indexBookObjects, structured, prepareWording, needsPriorWording};

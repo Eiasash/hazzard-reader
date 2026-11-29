@@ -1,14 +1,66 @@
 """Small view-specific projections of the canonical bank and flashcard data."""
-from pathlib import Path
+from collections import Counter
 from datetime import datetime, timezone
+from pathlib import Path
 import hashlib
 import json
+import re
+import unicodedata
+
+if __package__:
+    from .generate_question_data import clean_question
+else:
+    from generate_question_data import clean_question
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def _normalize_search(value):
+    decomposed = unicodedata.normalize("NFKD", str(value or ""))
+    stripped = "".join(ch for ch in decomposed if not unicodedata.combining(ch)).lower()
+    cleaned = "".join(ch if unicodedata.category(ch)[0] in ("L", "N") else " " for ch in stripped)
+    return " ".join(cleaned.split())
+
+
+def _extract_cram_key_numbers(src, manifest, evidence):
+    years = sorted({q["sitting"][:4] for q in evidence["questions"].values()}, reverse=True)
+
+    def exam_yield_key(chapter):
+        ids = set(evidence["study"].get(chapter, {}).get("ids", []))
+        per_year = Counter(evidence["questions"][ident]["sitting"][:4] for ident in ids if ident in evidence["questions"])
+        return (-len(ids), *(-per_year[year] for year in years), int(chapter))
+
+    yield_order = sorted(
+        (str(item["number"]) for item in manifest["chapters"] if item.get("kind") == "chapter" and str(item["number"]).isdigit()),
+        key=exam_yield_key,
+    )
+    titles = {str(c["number"]): c["title"] for c in manifest["chapters"] if c.get("kind") == "chapter"}
+    studies = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("kind") == "study"}
+    cram_rows = []
+    for ch_num in yield_order:
+        study_file = studies.get(ch_num + "s")
+        if not study_file:
+            continue
+        md = (src / "chapters" / study_file).read_text(encoding="utf-8").replace("\r\n", "\n")
+        match = re.search(r"^## Key numbers[ \t]*\n([\s\S]*?)(?=^## |^<nav\b[^>]*\bchapter-nav\b|\Z)", md, re.M)
+        if not match:
+            continue
+        body_md = re.sub(
+            r'(?:\n+[ \t]*>[ \t]*\*?\*?Current practice[\s\S]*|\n+<(?:div|aside|p)\b[^>]*\bclass="[^"]*\bnote\b[\s\S]*)\Z',
+            "",
+            match.group(1),
+            flags=re.I,
+        ).strip()
+        if body_md:
+            cram_rows.append({"id": ch_num, "title": titles.get(ch_num, f"Chapter {ch_num}"), "md": body_md})
+    return cram_rows
+
+
 def generate(out, paths):
+    src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
     # The chapter search needs drug names, not the full book and exam passages.
-    drugs = json.loads((ROOT / "data/drug-index.json").read_bytes())["entries"]
+    drugs = json.loads((src / "data/drug-index.json").read_bytes())["entries"]
+    class_aliases = {_normalize_search(d["name"]): d.get("aliases", []) for d in drugs if d.get("kind") == "class"}
     lookup = []
     buckets = {}
     for drug in drugs:
@@ -21,8 +73,16 @@ def generate(out, paths):
         bucket = hashlib.sha256(drug["id"].encode()).hexdigest()[:1]
         part = f"data/drug-details/{bucket}.json"
         buckets.setdefault(part, {})[drug["id"]] = drug
+        dedup_aliases = list(dict.fromkeys(a for a in aliases if a))
+        expanded_class = [
+            alias
+            for cls_name in (drug.get("class") or "").split(" / ")
+            for alias in class_aliases.get(_normalize_search(cls_name), [])
+            if alias
+        ]
+        search_text = _normalize_search(" ".join([drug["name"], drug.get("class", ""), *dedup_aliases, *expanded_class]))
         lookup.append({**({"previousId": drug["previousId"]} if "previousId" in drug else {}), "detailFile": part, "bankOnly": drug.get("bankOnly", False), "id": drug["id"], "name": drug["name"], "class": drug.get("class", ""),
-                       "kind": drug["kind"], "aliases": list(dict.fromkeys(a for a in aliases if a)),
+                       "kind": drug["kind"], "aliases": dedup_aliases, "search": search_text,
                        "passages": len(drug["passages"]), "questions": len(drug["questions"])})
     for name, entries in buckets.items():
         path = out / name
@@ -30,13 +90,19 @@ def generate(out, paths):
         path.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         paths.add(name)
     drug_lookup = "data/drug-lookup.json"
+    (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
     (out / drug_lookup).write_text(json.dumps(lookup, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
     paths.add(drug_lookup)
     home_file = "data/home-question-summary.json"
-    catalog = json.loads((ROOT / "data/mcq/catalog.json").read_text(encoding="utf-8"))
-    evidence = json.loads((ROOT / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
-    collections = json.loads((ROOT / "data/mcq/collections.json").read_text(encoding="utf-8"))
-    assignments = json.loads((ROOT / "data/mcq/reader-chapters.json").read_bytes())
+    catalog = json.loads((src / "data/mcq/catalog.json").read_text(encoding="utf-8"))
+    evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
+    collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
+    assignments = json.loads((src / "data/mcq/reader-chapters.json").read_bytes())
+    manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
+    cram_file = "data/cram-key-numbers.json"
+    cram_rows = _extract_cram_key_numbers(src, manifest, evidence)
+    (out / cram_file).write_text(json.dumps(cram_rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    paths.add(cram_file)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
@@ -48,7 +114,7 @@ def generate(out, paths):
     compact = {"questions": [[q["id"], 1 if q["kind"] == "past" else 0, q["accepted"], int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
                "chapters": chapters, "sittings": {positions[k]: v["sitting"] for k, v in evidence["questions"].items() if k in positions},
                "law": [positions[k] for k in collections["israeliLawEthics"]["ids"] if k in positions]}
-    aliases = json.loads((ROOT / "data/highlight-aliases.json").read_bytes())
+    aliases = json.loads((src / "data/highlight-aliases.json").read_bytes())
     for chapter, membership in evidence["study"].items():
         if not chapter.isdigit():
             continue
@@ -72,7 +138,8 @@ def generate(out, paths):
     # Shared directory for filtering and sorting. Only the displayed question needs its full text.
     compact["statsRows"] = [
         [q["topic"], q.get("topics"), q["t"], q["chapter"], q["sourceIndex"], q["c"], q["law"],
-         q.get("source"), q.get("mockEligible"), q.get("sourceChecked")]
+         q.get("source"), q.get("mockEligible"),
+         ({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"} if isinstance(q.get("sourceChecked"), dict) else None)]
         for q in catalog
     ]
     # The initial Bank list is small. Full-text search and deeper pages may request the full catalogue.
@@ -82,12 +149,13 @@ def generate(out, paths):
     practice = sorted((q for q in served if q["kind"] == "practice"), key=lambda q: q["sourceIndex"])
     first = {q["id"]: q["q"] for q in official[:48] + practice[:48]}
     directory_file = "data/mcq/directory-start.json"
+    (out / directory_file).parent.mkdir(parents=True, exist_ok=True)
     (out / directory_file).write_text(json.dumps(first, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     paths.add(directory_file)
     compact["articleFilterEnabled"] = collections["suppliedArticles"]["enabled"]
     compact["topicFallbacks"] = collections["topicFallbacks"]
-    compact["topics"] = json.loads((ROOT / "data/mcq/topics.json").read_bytes())
-    compact["toc"] = json.loads((ROOT / "data/mcq/hazzard8e-toc.json").read_bytes())["chapters"]
+    compact["topics"] = json.loads((src / "data/mcq/topics.json").read_bytes())
+    compact["toc"] = json.loads((src / "data/mcq/hazzard8e-toc.json").read_bytes())["chapters"]
     compact["studyIds"] = list(evidence["study"])
     compact["articles"] = [positions[k] for k in collections["suppliedArticles"]["ids"] if k in positions]
     # Share the official sitting directory with the chooser. Question bodies are
@@ -95,17 +163,17 @@ def generate(out, paths):
     compact["officialSlots"] = [[i, q["t"], q["examNumber"]] for i, q in enumerate(catalog)
                                 if q["kind"] == "past" and q.get("examNumber")]
     sittings = {}
-    for question in json.loads((ROOT / "data/mcq/all.json").read_text(encoding="utf-8")):
+    for question in json.loads((src / "data/mcq/all.json").read_text(encoding="utf-8")):
         if question["kind"] == "past" and question.get("examNumber"):
             sitting = question["t"].rsplit("-", 1)[0]
-            sittings.setdefault(sitting, []).append(question)
+            sittings.setdefault(sitting, []).append(clean_question(question))
     for sitting, questions in sittings.items():
         name = f"data/mcq/sittings/{sitting}.json"
         (out / name).parent.mkdir(parents=True, exist_ok=True)
         (out / name).write_text(json.dumps(questions, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
         paths.add(name)
-    history = json.loads((ROOT / "data/redo-history.json").read_text(encoding="utf-8"))["questions"]
-    changes = json.loads((ROOT / "data/mcq/content-changes.json").read_text(encoding="utf-8"))
+    history = json.loads((src / "data/redo-history.json").read_text(encoding="utf-8"))["questions"]
+    changes = json.loads((src / "data/mcq/content-changes.json").read_text(encoding="utf-8"))
     # Home needs the last correction date to score first attempts, not the
     # complete list of question labels and previous revisions.
     dates = {}
@@ -123,7 +191,7 @@ def generate(out, paths):
     compact["changes"] = [[positions.get(qid, qid), date_id[date]] for qid, date in dates.items()]
     (out / home_file).write_text(json.dumps(compact,separators=(",",":")),encoding="utf-8",newline="\n")
     paths.add(home_file)
-    cards = json.loads((ROOT/'data/flashcards.json').read_bytes())
+    cards = json.loads((src/'data/flashcards.json').read_bytes())
     index = {
         "chapters": sorted({str(c["chapter"]) for c in cards}),
         "ids": [c["id"] for c in cards],
