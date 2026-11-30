@@ -414,7 +414,7 @@
       "mcq-a27bfbe9359d6d1da40dbdc6"
     ],
     "studyReference": {
-      "anchor": "hl-u151",
+      "anchor": "hl-u286",
       "label": "Jack revised biomarker criteria"
     }
   },
@@ -429,7 +429,7 @@
       "mcq-892f3ac99385c931f627310d"
     ],
     "studyReference": {
-      "anchor": "hl-u152",
+      "anchor": "hl-u410",
       "label": "IWG presymptomatic criteria"
     }
   },
@@ -480,7 +480,7 @@
     "front": "Which symptoms should prompt a schedule or tolerability review during donepezil therapy?",
     "back": "Insomnia, vivid dreams and gastrointestinal upset can complicate treatment. Taking the drug with food may ease GI symptoms. Reassess the dose and schedule in addition to asking about fainting and weight loss. Hazzard 8e, p. 912.",
     "page": 912,
-    "anchor": "hl-u1535",
+    "anchor": "book-table-59-7",
     "questionIds": [
       "mcq-d867a75a5001c634eaea9903",
       "mcq-dfce84d3a202c484afe8b6bc",
@@ -506,7 +506,7 @@
     "front": "Headache starts after memantine in a patient with moderate Alzheimer disease. Does this fit the drug profile?",
     "back": "Yes. Headache can occur with memantine. Link symptoms to timing and titration. Bradycardia and substantial gastrointestinal intolerance more typically prompt review of a cholinesterase inhibitor. Hazzard 8e, p. 914.",
     "page": 914,
-    "anchor": "hl-u1537",
+    "anchor": "p914",
     "questionIds": [
       "mcq-b779bb4d9377055ce33a959e",
       "mcq-432e69e7294ba1333bbb87f6",
@@ -542,7 +542,7 @@
       "mcq-26ba0a6e4969ec4edfbd0987"
     ],
     "studyReference": {
-      "anchor": "hl-u189",
+      "anchor": "hl-u296",
       "label": "Lancet Commission, 2020"
     }
   },
@@ -670,7 +670,7 @@
       "mcq-fe0fe26539d3780822b8f018"
     ],
     "studyReference": {
-      "anchor": "hl-u159",
+      "anchor": "rest-tremor-bradykinesia-and-rigidity",
       "label": "AAN essential tremor guideline"
     }
   },
@@ -926,7 +926,7 @@
     "front": "A patient with parkinsonism and dementia develops presyncope and AV block after a cognitive drug is added. Which medication should be reviewed?",
     "back": "Donepezil and other cholinesterase inhibitors can cause bradycardia, conduction block and syncope. The relevant medication table is in the dementia chapter. Hazzard 8e, p. 912.",
     "page": 912,
-    "anchor": "hl-u1535",
+    "anchor": "book-table-59-7",
     "questionIds": [
       "mcq-987cf6b109f3fe9f8d976b83"
     ],
@@ -1025,7 +1025,7 @@
       "mcq-89fe56c9f8817bf5df610ee7"
     ],
     "studyReference": {
-      "anchor": "hl-u84",
+      "anchor": "hl-u155",
       "label": "Beers benzodiazepine cautions"
     }
   },
@@ -1089,7 +1089,7 @@
     ],
     "readChapter": "85",
     "studyReference": {
-      "anchor": "hl-u109",
+      "anchor": "hl-u114",
       "label": "Beers 2019, Table 2"
     }
   },
@@ -10599,7 +10599,7 @@
     "id": "ch81-study-recall-13",
     "chapter": "81",
     "front": "What BODE Index score threshold, and what FEV1/DLCO percentage, triggers lung transplant referral consideration?",
-    "back": "BODE Index score > 5, and FEV1 and DLCO both < 25% predicted, among other criteria (PaCO2 > 50 mmHg, PaO2 < 60 mmHg, pulmonary hypertension/cor pulmonale, ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year) (p1258–1259).",
+    "back": "BODE Index score > 5, and FEV1 and DLCO both < 25% predicted, among other criteria (PaCO2 > 50 mmHg, PaO2 < 60 mmHg, pulmonary hypertension/cor pulmonale, ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year) (p1258).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-13"
@@ -10651,20 +10651,20 @@
     "id": "ch97-study-recall-7",
     "chapter": "97",
     "front": "Which drug can interfere with the aldosterone-to-renin ratio, and what washout can be used when clinically safe?",
-    "back": "Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (pages 1532–1533).",
+    "back": "Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (p1533).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1532",
-    "page": 1532
+    "anchor": "p1533",
+    "page": 1533
   },
   {
     "id": "ch97-study-recall-8",
     "chapter": "97",
     "front": "In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?",
-    "back": "Baseline total testosterone <275 ng/dL; testosterone dosed to a target of 500–800 ng/dL (p1534–1535).",
+    "back": "Baseline total testosterone <275 ng/dL; testosterone dosed to a target of 500–800 ng/dL (p1534).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-8"
@@ -14729,7 +14729,7 @@
     "id": "ch107-study-12",
     "chapter": "107",
     "front": "Can ocular involvement still warrant antiviral treatment after three days?",
-    "back": "Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727–1728)",
+    "back": "Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:12"

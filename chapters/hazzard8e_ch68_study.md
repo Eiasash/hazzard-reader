@@ -14,7 +14,7 @@ Nociceptive pain (tissue injury/inflammation/mechanical) usually responds well t
 
 Peripheral sensitization → hyperalgesia and spread of pain; central sensitization → allodynia (nonpainful stimuli now activate pain pathways) (<a href="?chapter=68#p1056">p1056</a>)
 
-**Where the movement reproduces pain matters.** Hazzard's physical examination section covers range of motion, posture, gait, and palpation for local tenderness or trigger points more generally (<a href="?chapter=68#ch68-joint-exam">p1058</a>). In standard musculoskeletal examination (not in Hazzard; Harrison 21e, ch. 370, “Articular versus nonarticular”), periarticular disorders such as elbow bursitis typically cause focal tenderness over the periarticular structure with pain mainly on active movement and comparatively preserved passive movement, whereas intra-articular disease more often produces deep or diffuse pain with restriction on both active and passive movement.
+<span id="ch68-bursa-study" data-reader-metadata="navigation"></span>**Where the movement reproduces pain matters.** Hazzard's physical examination section covers range of motion, posture, gait, and palpation for local tenderness or trigger points more generally (<a href="?chapter=68#ch68-joint-exam">p1058</a>). In standard musculoskeletal examination (not in Hazzard; Harrison 21e, ch. 370, “Articular versus nonarticular”), periarticular disorders such as elbow bursitis typically cause focal tenderness over the periarticular structure with pain mainly on active movement and comparatively preserved passive movement, whereas intra-articular disease more often produces deep or diffuse pain with restriction on both active and passive movement.
 
 ### Pain over time, activity and participation
 
