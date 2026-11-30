@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v370', RELEASED = '30.11.2026';
+  const VERSION = 'v371', RELEASED = '30.11.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -92,6 +92,11 @@
         const readyReceipt=await shellCache?.match('./.offline-ready').then(r=>r?.ok?r.json():null).catch(()=>null);
         const alreadyReady=!!(readyReceipt?.complete&&readyReceipt.version===VERSION);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
+          if(!manual){
+            if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
+            await new Promise(r=>setTimeout(r,1200));
+            if(!navigator.onLine||complete||reg.waiting)return;
+          }
           preparing=true;progress=0;render();
           await prepareCold();
           await sw.ready.catch(()=>{});

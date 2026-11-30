@@ -2,11 +2,27 @@
    Memory aids show in the Study page's Cram panel and in Last-week cram, from data/memory-aids.json. */
 window.HazzardMemoryAids = (() => {
   let pending;
+  const byChapter = new Map();
   function load() {
     return pending ||= fetch('data/memory-aids.json').then(response => {
       if (!response.ok) throw Error('Memory aids unavailable. Reconnect and retry.');
       return response.json();
     }).catch(error => { pending = null; throw error; });
+  }
+  function forChapter(chapter) {
+    if (pending) return pending.then(data => data.chapters[chapter] || []);
+    if (!byChapter.has(chapter)) {
+      const path = 'data/memory-aids/' + chapter + '.json';
+      const early = window.HazzardEarlyFetch?.get(path);
+      window.HazzardEarlyFetch?.delete(path);
+      const req = (early || fetch(path)).then(response => {
+        if (response.status === 404) return [];
+        if (!response.ok) throw Error('Memory aids unavailable. Reconnect and retry.');
+        return response.json();
+      }).catch(error => { byChapter.delete(chapter); throw error; });
+      byChapter.set(chapter, req);
+    }
+    return byChapter.get(chapter);
   }
   // One renderer for the Study page and Last-week cram.
   function render(chapter, aids, onStudyPage) {
@@ -71,7 +87,7 @@ window.HazzardMemoryAids = (() => {
     if (!/^\d+s$/.test(chapter) || copy.querySelector('.study-cram')) return;
     if(window.HazzardStudyPage.structured(copy)){
       const slots=[...copy.querySelectorAll('[data-study-aid]')];
-      const aids=(await load()).chapters[chapter]||[];
+      const aids=slots.length?(await forChapter(chapter)):[];
       for(const slot of slots){
         const aid=aids.find(a=>a.title===slot.dataset.studyAid);if(!aid)continue;
         const line=document.createElement('p');line.className='study-memory';line.dataset.readerMetadata='memory-aid';
@@ -86,15 +102,7 @@ window.HazzardMemoryAids = (() => {
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
     const aidsBox = panel.querySelector('#memory-aids');
-    const contents = document.querySelector('[data-pane="contents"] .rows');
-    if (contents && aidsBox) {
-      const row = document.createElement('li'), jump = document.createElement('button');
-      jump.dataset.jump = aidsBox.id; jump.textContent = 'Memory aids';
-      // Open before the reader's existing delegated Contents navigation runs.
-      jump.addEventListener('click', () => { panel.open = true; aidsBox.open = true; });
-      row.append(jump); contents.insertBefore(row, contents.lastElementChild);
-    }
     if(history.state?.hazzardAidReturn){panel.open=true;if(aidsBox)aidsBox.open=true;}
   }
-  return {load, render, decorate};
+  return {load, forChapter, render, decorate};
 })();

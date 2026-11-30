@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v371",
+      "date": "2026-11-30",
+      "changes": [
+        "Technical audit across reading, practice, performance and accessibility: restored the Israeli Law chapter Questions view, split chapter memory aids for fast Study page loading, removed layout shifts and header/find-bar overlaps, and resolved dark-mode, rotation, zoom and keyboard-focus defects."
+      ]
+    },
+    {
       "version": "v370",
       "date": "2026-11-30",
       "changes": [

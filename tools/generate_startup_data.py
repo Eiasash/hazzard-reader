@@ -110,6 +110,12 @@ def generate(out, paths):
     cram_rows = _extract_cram_key_numbers(src, manifest, evidence)
     (out / cram_file).write_text(json.dumps(cram_rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     paths.add(cram_file)
+    memory_aids = json.loads((src / "data/memory-aids.json").read_text(encoding="utf-8")).get("chapters", {})
+    for study_id, items in sorted(memory_aids.items()):
+        aid_part = f"data/memory-aids/{study_id}.json"
+        (out / aid_part).parent.mkdir(parents=True, exist_ok=True)
+        (out / aid_part).write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+        paths.add(aid_part)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
