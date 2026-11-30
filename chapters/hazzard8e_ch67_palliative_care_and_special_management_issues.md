@@ -36,9 +36,7 @@ Specialty palliative care consists of care by an interprofessional team of physi
 
 ### Hospice Care
 
-Hospice care is a specialized form of palliative care for patients with limited life expectancy. Hospice care provides
-
-medical, psychosocial, and spiritual support to the patient. Hospice also supports family members coping with the complex consequences of illness, disability, and functional decline as death nears and includes bereavement support after death of the patient. Hospice care does not aim to shorten or prolong life, but rather provides comfort and support services to help people live out the time they have remaining to the fullest extent possible.
+Hospice care is a specialized form of palliative care for patients with limited life expectancy. Hospice care provides medical, psychosocial, and spiritual support to the patient. Hospice also supports family members coping with the complex consequences of illness, disability, and functional decline as death nears and includes bereavement support after death of the patient. Hospice care does not aim to shorten or prolong life, but rather provides comfort and support services to help people live out the time they have remaining to the fullest extent possible.
 
 The Medicare hospice benefit employs an interdisciplinary team of professionals including doctors, nurses,
 
@@ -52,9 +50,7 @@ The Medicare hospice benefit employs an interdisciplinary team of professionals 
 
 ## PALLIATIVE CARE NEEDS OF AN AGING POPULATION
 
-Health care in the United States has made tremendous advances which have allowed for an aging population. The typical death has been transformed from the nineteenth-century picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from
-
-chronic disease. The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males *[sic — the book’s own Figure 67-1, p1046, gives 76.3 years for males in 2019]*) and survivors to age 65 live on average another 20 years (Figure 67-1).
+Health care in the United States has made tremendous advances which have allowed for an aging population. The typical death has been transformed from the nineteenth-century picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from chronic disease. The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males *[sic — the book’s own Figure 67-1, p1046, gives 76.3 years for males in 2019]*) and survivors to age 65 live on average another 20 years (Figure 67-1).
 
 While chronic illness of older adults is increasingly complicated by multiple illnesses, in 2018 two major diseases, heart disease and cancer, still accounted for nearly half of all 2018 deaths. Apart from acute respiratory illness, accidents, and suicide, the majority of deaths of older adults are associated with a period of chronic disease. In 2018, two-thirds of people aged 65 and older had multiple chronic conditions per the Centers for Disease Control and Prevention (CDC).
 
@@ -78,9 +74,7 @@ Extensive evidence is accumulating for palliative care delivery for noncancer di
 
 ### The Evidence for Hospice
 
-Hospice has been shown in numerous studies to improve symptom control, increase patient satisfaction and quality of life, and help patients and families prepare for death. The highest-quality outcomes tend to occur for patients
-
-who were enrolled in hospice care for longer than 30 days. Since 2014 the CMS has collected quality data via the Hospice Item Set, which has seven key domains of patient quality.
+Hospice has been shown in numerous studies to improve symptom control, increase patient satisfaction and quality of life, and help patients and families prepare for death. The highest-quality outcomes tend to occur for patients who were enrolled in hospice care for longer than 30 days. Since 2014 the CMS has collected quality data via the Hospice Item Set, which has seven key domains of patient quality.
 
 A major benefit of hospice over usual care is that hospice allows patients to die in their own place of residence when that is the patient’s wishes. Hospice care adds value by delivering high-quality care while reducing Medicare costs primarily through caring for patients in the home setting. Cost savings increase with greater time spent in hospice care. The maximum reduction in expenditures tends to occur when the hospice length of stay exceeded 50 days.
 
@@ -186,13 +180,11 @@ Patients’ and surrogates’ personal estimates of prognosis are often differen
 
 ## ADVANCE CARE PLANNING AND ADVANCE DIRECTIVES
 
-<span id="ch67-acp" data-reader-metadata="exam"></span>ACP is a process that supports adults at any age or stage of health in understanding and sharing their personal values, life goals, and preferences regarding future medical care. ACP should be ongoing as the values or priorities of people may change as they go through life and should include continued support and preparation for future medical decision making. The focus of ACP is on meaningful conversations in order to create a care plan that aligns recommended treatments with patient preferences. There is evidence that ACP increases patient and surrogate satisfaction with both communication and medical care and decreases surrogate distress. ACP does not increase anxiety or lead to loss of hope. To effectively deliver ACP, health disparities, systemic racism, and cultural differences need to be addressed. These conversations are appropriate at any time in an older adult’s life, but clinicians should especially consider initiating goals of care discussions if they answer “no” to the question “Would you be surprised if this patient dies in the next year?” Documentation of these discussions may include advance directives or physician orders further described in Table 67-4. Advance directives are written documents that state a patient’s preferences for addressing future medical decisions. Advance directives can be
+<span id="ch67-acp" data-reader-metadata="exam"></span>ACP is a process that supports adults at any age or stage of health in understanding and sharing their personal values, life goals, and preferences regarding future medical care. ACP should be ongoing as the values or priorities of people may change as they go through life and should include continued support and preparation for future medical decision making. The focus of ACP is on meaningful conversations in order to create a care plan that aligns recommended treatments with patient preferences. There is evidence that ACP increases patient and surrogate satisfaction with both communication and medical care and decreases surrogate distress. ACP does not increase anxiety or lead to loss of hope. To effectively deliver ACP, health disparities, systemic racism, and cultural differences need to be addressed. These conversations are appropriate at any time in an older adult’s life, but clinicians should especially consider initiating goals of care discussions if they answer “no” to the question “Would you be surprised if this patient dies in the next year?” Documentation of these discussions may include advance directives or physician orders further described in Table 67-4. Advance directives are written documents that state a patient’s preferences for addressing future medical decisions. Advance directives can be executed at any time by a competent adult person and go into effect when the person is no longer capable of making health care decisions.
 
 ![Table 67-4](hazzard8e_ch67_table-67-4_p1052.webp)
 
 *Table 67-4, printed p. 1052.*
-
-executed at any time by a competent adult person and go into effect when the person is no longer capable of making health care decisions.
 
 Priorities in ACP discussions vary depending on the setting. In a relatively healthy person, the focus may be on making goals of care choices based on hypothetical situations or choosing a health care proxy. If a health care proxy is not chosen, the surrogate decision maker authorized to make health care decisions for an incapacitated patient is based on a hierarchy of closeness to the patient (eg, spouse, adult children, parents, etc), which may vary based on the state. In someone with a predictable progressive condition who is likely to lose functional or cognitive abilities, such as ALS or dementia, the conversation should include information on treatment options with significant long-term impact, such as tracheostomy or hemodialysis, as well as prognosis. In a seriously ill person, the choices are less hypothetical and an actual decision regarding treatment may be needed. In this circumstance, it is important to inform patients (or their proxies) of the risks, benefits, and alternative treatments available. Consideration should
 
@@ -202,9 +194,7 @@ also be given to deactivating devices such as implantable cardioverter-defibrill
 
 ACP is complex, and communication techniques differ based on the clinical situation. Chapter 71 expands on useful communication strategies. The Gerontological Society of America also has resources available to assist clinicians with communication with patients with cognitive and sensory impairments. A variety of resources to improve communication effectiveness in ACP are available online and include vitaltalk.org and capc.org. ICARE, a communication model used within the Veterans Health Administration, is provided as an example of discussing “Do not resuscitate orders” in Table 67-5. When having conversations about cardiopulmonary resuscitation (CPR), it is important to discuss the likelihood of this intervention meeting a patient’s goals. A recommendation for or against CPR may differ, for example, for a patient who prioritizes maintaining independence and one who prioritizes living as long as possible. In adults older than 65 years, 17% of patients who undergo in hospital CPR survive to hospital discharge and 7% are discharged home. The presence of serious conditions such as metastatic cancer, sepsis, or multiple organ failure are associated with worse CPR outcomes.
 
-In 2020 as the COVID-19 pandemic spread throughout the world, ACP required immediate attention and innovation. For older adults at high risk for serious disease, readdressing care plans and eliciting preferences specifically pertinent to COVID-19, such as hospitalization, intubation, and CPR, were urgently needed. Telehealth increased and remains a powerful tool for patient outreach. When using telemedicine for ACP, it is important to create
-
-a welcoming environment with the electronic device situated at eye level with adequate sound to promote patient engagement, to invite patients to include those they would want involved in the discussion, to provide an overview of a telehealth visit, and to monitor for nonverbal and environmental cues. Sending an electronic summary of the visit can also be helpful.
+In 2020 as the COVID-19 pandemic spread throughout the world, ACP required immediate attention and innovation. For older adults at high risk for serious disease, readdressing care plans and eliciting preferences specifically pertinent to COVID-19, such as hospitalization, intubation, and CPR, were urgently needed. Telehealth increased and remains a powerful tool for patient outreach. When using telemedicine for ACP, it is important to create a welcoming environment with the electronic device situated at eye level with adequate sound to promote patient engagement, to invite patients to include those they would want involved in the discussion, to provide an overview of a telehealth visit, and to monitor for nonverbal and environmental cues. Sending an electronic summary of the visit can also be helpful.
 
 ### <span id="ch67-spiritual" data-reader-metadata="exam"></span>Addressing Spiritual Needs
 
@@ -224,55 +214,53 @@ An essential component of geriatric medicine is the routine delivery of effectiv
 
 ## FURTHER READING
 
-Acquaviva, KD. LGBTQ-Inclusive Hospice and Palliative
+Acquaviva, KD. *LGBTQ-Inclusive Hospice and Palliative Care: A Practical Guide to Transforming Professional Practice*. New York, NY: Harrington Park Press; 2017.
 
-Care: A Practical Guide to Transforming Professional Practice. New York, NY: Harrington Park Press; 2017. American Geriatrics Society Expert Panel on the Care of
+American Geriatrics Society Expert Panel on the Care of Older Adults with Multimorbidity. Patient-centered care for older adults with multiple chronic conditions: a stepwise approach from the American Geriatrics Society: American Geriatrics Society Expert Panel on the Care of Older Adults with Multimorbidity. *J Am Geriatr Soc*. 2012;60:1957–1968.
 
-Older Adults with Multimorbidity. Patient-centered care for older adults with multiple chronic conditions: a stepwise approach from the American Geriatrics Society: American Geriatrics Society Expert Panel on the Care of Older Adults with Multimorbidity. J Am Geriatr Soc. 2012;60:1957–1968. American Geriatrics Society. Ten things physicians and
+American Geriatrics Society. Ten things physicians and patients should question, 2013. https://www.choosingwisely.org/societies/american-geriatrics-society/ [choosingwisely.org]. Accessed February 18, 2022.
 
-patients should question, 2013. https://www.choosingwisely.org/societies/american-geriatrics-society/ [choosingwisely.org]. Accessed February 18, 2022. Bakitas M, Tosteson T, Lyons K, et al. Early versus delayed
+Bakitas M, Tosteson T, Lyons K, et al. Early versus delayed initiation of concurrent palliative oncology care: patient outcomes in the ENABLE III randomized controlled trial. *J Clin Oncol*. 2015;33:1438–1445.
 
-initiation of concurrent palliative oncology care: patient outcomes in the ENABLE III randomized controlled trial. J Clin Oncol. 2015;33:1438–1445. Bernacki RE, Block SD. American College of Physicians
+Bernacki RE, Block SD. American College of Physicians High Value Care Task Force. Communication about serious illness care goals: a review and synthesis of best practices. *JAMA Intern Med*. 2014;174:1994–2003.
 
-High Value Care Task Force. Communication about serious illness care goals: a review and synthesis of best practices. JAMA Intern Med. 2014;174:1994–2003. Fried LP, Tangen CM, Walston J, et al. Frailty in older adults:
+Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. *J Gerontol A Biol Sci Med Sci*. 2001;56:M146–M156.
 
-evidence for a phenotype. J Gerontol A Biol Sci Med Sci. 2001;56:M146–M156. Gerontological Society of America (GSA). Communicating
+Gerontological Society of America (GSA). *Communicating With Older Adults: An Evidence-Based Review of What Really Works*. Washington, DC: Gerontological Society of America; 2012.
 
-With Older Adults: An Evidence-Based Review of What Really Works. Washington, DC: Gerontological Society of America. 2012. Hanson LC, Ersek M, Gilliam R, Carey TS. Oral feeding
+Hanson LC, Ersek M, Gilliam R, Carey TS. Oral feeding options for people with dementia: a systematic review. *J Am Geriatr Soc*. 2011;59:463–472.
 
-options for people with dementia: a systematic review. J Am Geriatr Soc. 2011;59:463–472. Husebo BS, Ballard C, Sandvik R, Nilsen OB, Aarsland D.
+Husebo BS, Ballard C, Sandvik R, Nilsen OB, Aarsland D. Efficacy of treating pain to reduce behavioural disturbances in residents of nursing homes with dementia: cluster randomised clinical trial. *BMJ*. 2011;343:d4065.
 
-Efficacy of treating pain to reduce behavioural disturbances in residents of nursing homes with dementia: cluster randomised clinical trial. BMJ. 2011;343:d4065. IOM (Institute of Medicine). Dying in America: Improv-
+IOM (Institute of Medicine). *Dying in America: Improving Quality and Honoring Individual Preferences Near the End of Life*. Washington, DC: The National Academies Press; 2014. https://www.nap.edu/catalog/18748/dying-in-america-improving-quality-and-honoring-individual-preferences-near [nap.edu]. Accessed February 18, 2022.
 
-ing Quality and Honoring Individual Preferences Near the End of Life. Washington, DC: The National Academies Press; 2014. [https://www.nap.edu/catalog/18748/dying-in-america-improving-quality-and-honoring-individual-preferences-near](<https://doi.org/10.17226/18748>) [nap.edu]. Accessed February 18, 2022. IOM (Institute of Medicine). Unequal Treatment: Con-
+IOM (Institute of Medicine). *Unequal Treatment: Confronting Racial and Ethnic Disparities in Health Care*, 2002. http://nationalacademies.org/hmd/reports/2002/unequal-treatment-confronting-racial-and-ethnic-disparities-in-health-care.aspx. Accessed May 10, 2016.
 
-fronting Racial and Ethnic Disparities in Health Care, 2002. [http://nationalacademies.org/hmd/reports/2002/unequal-treatment-confronting-racial-and-ethnic-disparities-in-health-care.aspx](<https://doi.org/10.17226/10260>). Accessed May 10, 2016. IOM (Institute of Medicine). (US) Committee on Les-
+IOM (Institute of Medicine). (US) Committee on Lesbian, Gay, Bisexual, and Transgender Health Issues and Research Gaps and Opportunities. *The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding*. Washington, DC: The National Academies Press; 2011. https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbian-gay-bisexual-and-transgender-people.aspx. Accessed May 10, 2016.
 
-bian, Gay, Bisexual, and Transgender Health Issues and Research Gaps and Opportunities. The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding. Washington, DC: The National Academies Press; 2011. [https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbian-gay-bisexual-and-transgender-people.aspx](<https://doi.org/10.17226/13128>). Accessed May 10, 2016. Johnson KS. Racial and ethnic disparities in palliative care.
+Johnson KS. Racial and ethnic disparities in palliative care. *J Palliat Med*. 2013;16:1329–1334.
 
-J Palliat Med. 2013;16:1329–1334. Mitchell SL, Teno JM, Kiely DK, et al. The clinical
+Mitchell SL, Teno JM, Kiely DK, et al. The clinical course of advanced dementia. *N Engl J Med*. 2009;361:1529–1538.
 
-course of advanced dementia. N Engl J Med. 2009;361: 1529–1538. National Hospice and Palliative Care Organization. NHP-
+National Hospice and Palliative Care Organization. NHPCOs Facts and Figures. Hospice Care in America. http://www.nhpco.org/hospice-statistics-research-press-room/facts-hospice-and-palliative-care. Accessed May 10, 2021.
 
-COs Facts and Figures. Hospice Care in America. [http://www.nhpco.org/hospice-statistics-research-press-room/facts-hospice-and-palliative-care](<https://www.nhpco.org/wp-content/uploads/NHPCO-Facts-Figures-2020-edition.pdf>). Accessed May 10, 2021. Quinn KL, Shurrab M, Gitau K, et al. Association of
+Quinn KL, Shurrab M, Gitau K, et al. Association of receipt of palliative care interventions with health care use, quality of life, and symptom burden among adults with chronic noncancer illness: a systematic review and meta-analysis. *JAMA*. 2020;324:1439–1450.
 
-receipt of palliative care interventions with health care use, quality of life, and symptom burden among adults with chronic noncancer illness: a systematic review and meta-analysis. JAMA. 2020;324:1439–1450. Sampson EL, Candy B, Jones L. Enteral tube feeding for
+Sampson EL, Candy B, Jones L. Enteral tube feeding for older people with advanced dementia. *Cochrane Database Syst Rev*. 2009;2:CD007209.
 
-older people with advanced dementia. Cochrane Database Syst Rev. 2009;2:CD007209. Sidebottom AC, Jorgenson A, Richards H, Kirven J,
+Sidebottom AC, Jorgenson A, Richards H, Kirven J, Sillah A. Inpatient palliative care for patients with acute heart failure: outcomes from a randomized trial. *J Palliat Med*. 2015;18:134–142.
 
-Sillah A. Inpatient palliative care for patients with acute heart failure: outcomes from a randomized trial. J Palliat Med. 2015;18:134–142. Singer AE, Meeker D, Teno JM, Lynn J, Lunney JR, Lorenz
+Singer AE, Meeker D, Teno JM, Lynn J, Lunney JR, Lorenz KA. Symptom trends in the last year of life from 1998 to 2010: a cohort study. *Ann Intern Med*. 2015;162:175–183.
 
-KA. Symptom trends in the last year of life from 1998 to 2010: a cohort study. Ann Intern Med. 2015;162:175–183. Temel JS, Greer JA, Muzikansky A, et al. Early palliative
+Temel JS, Greer JA, Muzikansky A, et al. Early palliative care for patients with metastatic non-small-cell lung cancer. *N Engl J Med*. 2010;363:733–742.
 
-care for patients with metastatic non-small-cell lung cancer. N Engl J Med. 2010;363:733–742. Teno JM, Gozalo PL, Mor V, et al. Site of death, place of
+Teno JM, Gozalo PL, Mor V, et al. Site of death, place of care, and health care transitions among US Medicare beneficiaries, 2000-2015. *JAMA*. 2018;320:264–271.
 
-care, and health care transitions among US Medicare beneficiaries, 2000-2015. JAMA. 2018;320:264–271. Zimmermann C, Swami N, Krzyzanowska M, et al. Early
-
-palliative care for patients with advanced cancer: a cluster-randomised controlled trial. Lancet. 2014;383: 1721–1730.
+Zimmermann C, Swami N, Krzyzanowska M, et al. Early palliative care for patients with advanced cancer: a cluster-randomised controlled trial. *Lancet*. 2014;383:1721–1730.
 
 ## Israeli context — טיפול מקל והזנה בדמנציה
 
-<span id="ch67-il-feeding" data-reader-metadata="exam"></span>**האכלה בחולה עם דמנציה שהוגדר כנוטה למות.** כשהאכלה פומית מתאימה, המותב מעדיף האכלה מותאמת ואיטית תוך הערכה של קלינאית תקשורת ותזונאית. אם הצריכה אינה מספיקה, בוחנים תוספת נוזלים או דרך מתן אחרת לפי מצב החולה. למותב הנחיות נפרדות למצב של מחלה חריפה ולשלב הסופי. [המלצות מותב הוועדה הארצית, עמ׳ 5–6, א–ט](https://www.gov.il/he/pages/peg-dementia).
+<span id="ch67-il-feeding" data-reader-metadata="exam"></span>**האכלה בחולה עם דמנציה שהוגדר כנוטה למות.** כשהאכלה פומית מתאימה, המותב מעדיף האכלה מותאמת ואיטית תוך הערכה של קלינאית תקשורת ותזונאית. אם הצריכה אינה מספיקה, בוחנים תוספת נוזלים או דרך מתן אחרת לפי מצב החולה. למותב הנחיות נפרדות למצב של מחלה חריפה ולשלב הסופי. [המלצות מותב הוועדה הארצית, עמ׳ 5–6, החלטות א–י](https://www.gov.il/he/pages/peg-dementia).
 
 <span id="ch67-il-law" data-reader-metadata="exam"></span>**סבל ונוזלים בשלב הסופי.** קביעת שלב סופי דורשת כשל של כמה מערכות חיוניות ותוחלת חיים עד שבועיים גם עם טיפול. בתנאי סעיף 17 יש להמשיך נוזלים, אלא אם הרופא האחראי קבע שהם גורמים למטופל סבל או נזק. החוק מחייב לעשות ככל האפשר להקלה על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 8, 16–17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
 

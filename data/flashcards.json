@@ -12595,14 +12595,14 @@
     "id": "ch49-study-recall-3",
     "chapter": "49",
     "front": "Which domain is assessed by BIA/DXA, handgrip, and SPPB?",
-    "back": "BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composite physical performance. The official measurement question points to p732, but the instruments are explained on p735 (p734–735).",
+    "back": "BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composite physical performance (pp734–736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p732",
-    "page": 732
+    "anchor": "p734",
+    "page": 734
   },
   {
     "id": "ch49-study-recall-5",
@@ -12622,7 +12622,7 @@
     "id": "ch49-study-recall-6",
     "chapter": "49",
     "front": "Give the EWGSOP2 grip and gait thresholds, and explain the SDOC gait footnote.",
-    "back": "Grip <27 kg in men and <16 kg in women; gait ≤0.8 m/s. The table also displays ≤0.8 m/s for SDOC but explicitly says SDOC has no precise cutoff and this value derives from the earlier FNIH consensus (Table 49-4, p735).",
+    "back": "Grip <27 kg in men and <16 kg in women; gait ≤0.8 m/s. The table also displays ≤0.8 m/s for SDOC but explicitly says SDOC does not propose a precise cutoff and this value is based on the 2014 FNIH consensus (Table 49-4, p735).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-6"
@@ -13622,8 +13622,8 @@
   {
     "id": "ch96-study-2",
     "chapter": "96",
-    "front": "Which factor deficiency can first present with excessive surgical or dental bleeding?",
-    "back": "Factor XI deficiency can cause a variable bleeding history with few spontaneous events. (p1512–1513)",
+    "front": "Which factor deficiency has a variable bleeding history that often follows surgical procedures?",
+    "back": "Factor XI deficiency (hemophilia C) causes an isolated prolonged aPTT and a variable bleeding history, often following surgical procedures. (p1512–1513)",
     "questionIds": [],
     "recallKeys": [
       "96s:2"
@@ -13635,8 +13635,8 @@
   {
     "id": "ch96-study-3",
     "chapter": "96",
-    "front": "What isolated PT abnormality can arise with inadequate nutrition?",
-    "back": "Vitamin K deficiency can prolong PT before the aPTT becomes abnormal. (p1512–1513)",
+    "front": "What coagulation test abnormality can arise in hospitalized older adults with inadequate dietary intake?",
+    "back": "Dietary vitamin K deficiency can cause an isolated prolonged PT with a normal aPTT. (p1512–1513)",
     "questionIds": [],
     "recallKeys": [
       "96s:3"
@@ -13714,14 +13714,14 @@
     "id": "ch96-study-9",
     "chapter": "96",
     "front": "What do recurrent strokes with thrombocytopenia suggest?",
-    "back": "Consider antiphospholipid syndrome. An initial positive antibody test should be repeated at least 12 weeks later to establish persistence. (p1516)",
+    "back": "Consider antiphospholipid syndrome. An initial positive antibody test should be repeated at least 12 weeks later to establish persistence. (p1513, p1516)",
     "questionIds": [],
     "recallKeys": [
       "96s:9"
     ],
     "fromRecall": true,
-    "anchor": "p1516",
-    "page": 1516
+    "anchor": "p1513",
+    "page": 1513
   },
   {
     "id": "ch96-study-10",
@@ -14195,8 +14195,8 @@
   {
     "id": "ch85-study-1",
     "chapter": "85",
-    "front": "Which drug class in the refractory-heartburn question reduces LES pressure?",
-    "back": "Calcium-channel blockers, represented by amlodipine. A PPI suppresses acid production but does not restore sphincter tone (p1316).",
+    "front": "Which antihypertensive drug class in Table 85-2 promotes GERD by reducing LES pressure?",
+    "back": "Calcium-channel blockers (e.g., amlodipine). A PPI suppresses acid production but does not restore sphincter tone (p1316).",
     "questionIds": [],
     "recallKeys": [
       "85s:1"
@@ -14208,8 +14208,8 @@
   {
     "id": "ch85-study-2",
     "chapter": "85",
-    "front": "Where do aspirin, ibuprofen and prednisone appear in the drug table?",
-    "back": "In the direct mucosal-injury group. The question asks about reduced sphincter pressure (p1316).",
+    "front": "Where do aspirin, NSAIDs, and corticosteroids appear in Table 85-2?",
+    "back": "In the direct esophageal mucosal-injury column (alongside potassium salts, ferrous sulfate, and alendronate), rather than the reduced-LES-pressure column (p1316).",
     "questionIds": [],
     "recallKeys": [
       "85s:2"
@@ -14313,7 +14313,7 @@
     "id": "ch85-study-10",
     "chapter": "85",
     "front": "Why choose a breath or fecal antigen test over antibody testing to check eradication?",
-    "back": "The former assess ongoing infection. Antibody testing has poorer accuracy for this purpose. The book advises waiting at least a month after therapy (p1327).",
+    "back": "The former detect active infection, whereas serology cannot distinguish active from past infection and has poorer accuracy in older adults. The book advises waiting at least 1 month after therapy (p1327–1328).",
     "questionIds": [],
     "recallKeys": [
       "85s:10"
@@ -14378,7 +14378,7 @@
     "id": "ch85-study-15",
     "chapter": "85",
     "front": "What links autoimmune atrophic gastritis to pernicious anemia?",
-    "back": "Loss of corpus/fundus parietal-cell function reduces acid and intrinsic-factor production. Histology of the involved mucosa supports the diagnosis (p1335).",
+    "back": "Autoantibodies against parietal cells and against intrinsic factor cause achlorhydria and pernicious anemia, respectively, with corpus/fundus mucosal atrophy on endoscopic biopsy establishing the diagnosis (p1335).",
     "questionIds": [],
     "recallKeys": [
       "85s:15"

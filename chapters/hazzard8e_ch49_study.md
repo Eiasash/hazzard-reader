@@ -17,20 +17,20 @@ Study summary of Chapter 49 — Muscle Aging and Sarcopenia; the book is the ref
 
 <span data-exam-ids="mcq-59f85952926fe582c920abfa" data-reader-metadata="exam"></span>SARC-F asks the patient about perceived strength, help with walking, rising from a chair, climbing stairs and falls. The stair item concerns going up. A report of difficulty descending or rolling in bed can still prompt assessment, but neither is a questionnaire item. A positive screen identifies a patient who needs strength testing. Falls can bring the problem to attention even before a questionnaire is administered (p734, Table 49-3).
 
-<span data-exam-ids="mcq-a476927383fb7c173d729ef2" data-reader-metadata="exam"></span>The June 2023 question turns on the distinction between **quantity, force and performance**. The option and p735 use “bioimpedance absorptiometry.” The standard term is **bioelectrical impedance analysis**, which estimates lean tissue using electrical impedance and a prediction equation specific to the machine and population. DXA can estimate appendicular lean mass from the arms and legs. Handgrip testing measures force directly. Walking, balance and repeated chair rises test what the whole person can do, integrating muscle with the nervous system, joints and cardiopulmonary reserve (pp732, 734–736).
+<span data-exam-ids="mcq-a476927383fb7c173d729ef2" data-reader-metadata="exam"></span>Diagnosis rests on the distinction between **quantity, force and performance**. Page 735 uses “bioimpedance absorptiometry”; the standard term is **bioelectrical impedance analysis**, which estimates lean tissue using electrical impedance and a prediction equation specific to the machine and population. DXA can estimate appendicular lean mass from the arms and legs. Handgrip testing measures force directly. Walking, balance and repeated chair rises test what the whole person can do, integrating muscle with the nervous system, joints and cardiopulmonary reserve (pp732, 734–736).
 
-The December 2021 vignette pairs weak grip with low lean mass. The original European working group allowed either weakness or poor performance to accompany low mass and listed Timed Up and Go among the performance tests. This makes the alternative of low mass with very slow Timed Up and Go defensible under the older definition, although the exam credited only low grip with low mass. Hazzard calls low strength without a muscle-mass measurement **suspected sarcopenia**. Low muscle mass confirms muscle involvement; poor physical performance marks severe disease when the other criteria are present (pp732, 735). Painful hand arthritis and neurologic disease can also reduce grip.
+Weak grip paired with low lean mass establishes sarcopenia across modern frameworks. The original 2010 European working group (EWGSOP) allowed either weakness or poor physical performance to accompany low mass, whereas EWGSOP2 requires low muscle strength first. Hazzard calls low strength without a muscle-mass measurement **suspected sarcopenia**. Low muscle mass confirms muscle involvement; poor physical performance marks severe disease when the other criteria are present (pp732, 735). Painful hand arthritis and neurologic disease can also reduce grip.
 > Current practice (not the book): EWGSOP2 itself uses **probable sarcopenia** for low strength before confirmation of low quantity or quality. [EWGSOP, Table 1](https://doi.org/10.1093/ageing/afq034) · [EWGSOP2, Table 1 and Figure 1](https://doi.org/10.1093/ageing/afy169).
 
 <span data-exam-ids="mcq-e04066f84a3a95a8b9aab699" data-reader-metadata="exam"></span>The Short Physical Performance Battery combines standing balance, a short timed walk and five chair rises. A poor result can grade severity in a patient with confirmed sarcopenia. A score alone cannot identify why performance is poor. The Barthel Index assesses basic daily activities, while the Functional Independence Measure grades the help required for tasks. Timed Up and Go times a rise, a short walk with a turn and the return to sitting. It measures mobility. The cross-chapter table lets you match each test to what the examiner actually watches or scores (pp735–736 and Table 50-2, [p743](?chapter=50#exam-p743-mcq-e04066f84a3a95a8b9aab699) and [p744](?chapter=50#exam-p744-mcq-e04066f84a3a95a8b9aab699)).
 
 ## Low muscle mass with preserved or impaired function
 
-<span data-exam-ids="mcq-26395cd7bc1ac5981b1b7da5" data-reader-metadata="exam"></span>Check the functional findings before naming the syndrome. In June 2026 Q53 the patient eats little, but his grip and walking speed are preserved. Reduced muscle mass supplies a phenotypic clue to malnutrition, and reduced intake supplies an etiologic clue. Establish how much he eats, for how long and whether weight has changed. If low mass is accompanied by weakness in a malnourished patient, the two diagnoses can coexist because malnutrition can cause sarcopenia. Severe involuntary wasting in a catabolic illness raises the separate question of cachexia. Frailty requires assessment across the physical phenotype, including exhaustion and activity (p736).
+<span data-exam-ids="mcq-26395cd7bc1ac5981b1b7da5" data-reader-metadata="exam"></span>Check the functional findings before naming the syndrome. When an older adult eats little and has low muscle mass, yet grip strength and walking speed remain preserved, reduced muscle mass supplies a phenotypic clue to malnutrition and reduced intake supplies an etiologic clue. Establish how much the patient eats, for how long and whether weight has changed. If low mass is accompanied by weakness in a malnourished patient, the two diagnoses can coexist because malnutrition can cause sarcopenia. Severe involuntary wasting in a catabolic illness raises the separate question of cachexia. Frailty requires assessment across the physical phenotype, including exhaustion and activity (p736).
 
 ## Recovering strength after illness
 
-<span data-exam-ids="mcq-e8a56f26a86525647deb9581" data-reader-metadata="exam"></span>The man in the 2020 sitting walked with a frame before a week of hospital bed rest. That time course and pre-illness ability make the loss of mobility a rehabilitation problem as well as a reason to investigate the heart failure, intake and other contributors. Once clinically stable, begin at a level he can manage and progress with a therapist. Working against a gradually increased load trains neural recruitment and the muscle itself. Upper- and lower-limb resistance work at least twice a week is the chapter's prescription. Improvement often takes about three months. Walking or cycling can train endurance alongside it (pp734, 736–737).
+<span data-exam-ids="mcq-e8a56f26a86525647deb9581" data-reader-metadata="exam"></span>When a previously ambulatory older adult becomes bedbound after a short hospital stay for an acute illness such as heart failure, that time course and pre-illness ability make the loss of mobility a rehabilitation problem as well as a reason to investigate the acute illness, nutritional intake and other contributors. Once clinically stable, begin at a level the patient can manage and progress with a therapist. Working against a gradually increased load trains neural recruitment and the muscle itself. Upper- and lower-limb resistance work at least twice a week is the chapter's prescription. Improvement often takes about three months. Walking or cycling can train endurance alongside it (pp734, 736–737).
 
 <span data-exam-ids="mcq-54abfb3201d262c46e1c4f83" data-reader-metadata="exam"></span>For an otherwise healthy older person, the chapter gives **1 to 1.2 g of protein per kilogram of body weight daily**. For someone weighing 70 kg, that is 70 to 84 g per day. Illness can raise needs to as much as 1.5 g/kg/day, depending on the clinical situation. Assess habitual meals and total energy intake, especially when training increases energy expenditure. Use a high-protein oral supplement if meals cannot cover the gap. Vitamin D can help with severe deficiency and some nutrition trials suggest effects of omega-3, leucine or HMB, but no supplement provides a training stimulus (p737).
 
@@ -56,7 +56,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 <a id="p730"></a>**[p. 730]**
 
 - Aging reduces motor neurons and muscle fibers, preferentially affecting fast fibers. Denervation causes weakness; surviving neurons reinnervate larger fiber bundles. Fast fibers may acquire a slower phenotype, reducing force and power. Reduced firing capacity means ordinary tasks such as stairs or chair rising require recruitment closer to maximal effort (p730).
-- Type I fibers contract slowly and resist fatigue; type IIa fibers are fast with intermediate fatigue resistance; type IIx fibers are very fast, powerful, and readily fatigued (Table 49-1, p730).
+- Type I fibers contract slowly and resist fatigue; type IIa fibers are fast with intermediate fatigue resistance; type IIx fibers are very fast, powerful, and readily fatigued in prose (Table 49-1, p730; Table 49-1 prints "Slow" *[sic]* for type IIx fatigue resistance).
 - Sarcopenia is a progressive, generalized skeletal-muscle disease associated with adverse outcomes. Muscle mass alone predicts outcomes poorly; strength and physical performance, especially gait speed, are more informative (p730).
 
 <a id="p731"></a>**[p. 731]**
@@ -75,7 +75,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 > Current practice (not the book): The 2025 Asian consensus requires both low strength and low muscle mass for diagnosis and treats physical performance as an outcome. Use the criteria for the named framework. [AWGS 2025 consensus](https://pubmed.ncbi.nlm.nih.gov/41188603/)
 - **SDOC:** low grip strength and slow usual gait speed independently predict falls, mobility limitation, hip fracture, and mortality in community-dwelling older adults. DXA lean mass did not predict incident adverse outcomes, with or without body-size adjustment; SDOC recommends including strength and gait speed, excluding DXA low muscle mass from its definition (p732).
 - Definitions that use low mass alone can yield community prevalence as high as **40%**; definitions incorporating function give about **10–15%**. Incidence may exceed **3% per year**, but has been studied less (p732).
-- <cite class="study-locator">**Official-question navigation:** the mass/strength/performance measurement question cites this page; the book's detailed explanation of **BIA/DXA = mass, handgrip = strength, SPPB = performance** is on <a href="?chapter=49#p735">p735</a>. Do not swap these domains.</cite>
+- **Measurement domains:** do not swap the three domains—**BIA/DXA** estimate muscle mass, **handgrip** measures muscle strength, and **SPPB** assesses composite physical performance (detailed on <a href="?chapter=49#p735">p735</a>).
 
 <a id="p733"></a>**[p. 733]**
 
@@ -99,8 +99,7 @@ The December 2021 vignette pairs weak grip with low lean mass. The original Euro
 
 ![Table 49-3. Components of the SARC-F screening test, printed page 734.](ch49_table49_3_p734.png)
 
-
-For September 2024 Q65, compare the clinical description on p734 with Table 49-3.
+Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed on p734 (weakness, slowness, muscle wasting, falls, ADL difficulty, or problems rising from a chair or bed).
 
 </details>
 
@@ -113,10 +112,10 @@ For September 2024 Q65, compare the clinical description on p734 with Table 49-3
 | Definition | Low grip, men | Low grip, women | Reduced gait speed |
 | --- | --- | --- | --- |
 | EWGSOP2 | <27 kg | <16 kg | ≤0.8 m/s |
-| AWGS 2019 | <28 kg | <18 kg | <1.0 m/s |
+| AWGS | <28 kg | <18 kg | <1.0 m/s |
 | SDOC | <35.5 kg | <20 kg | ≤0.8 m/s* |
 
-*The table says SDOC does not propose a precise gait cutoff; its displayed value is based on the earlier FNIH consensus (p735).*
+*The table says SDOC does not propose a precise cutoff; this is based on the 2014 FNIH consensus (p735).*
 
 - Low grip raises suspicion for sarcopenia, but also consider **hand osteoarthritis, low motivation, and neurologic disease**. Low grip predicts adverse outcomes regardless of cause and warrants intervention even if further testing is unavailable (p735).
 - **Muscle mass:** available tests estimate mass using assumptions; inter-/intrarater variability and inconsistent cutoffs limit precision. Low mass can arise from malnutrition or cachexia, and does not consistently predict adverse outcomes. Measuring it can nevertheless link weakness to a muscle problem. Creatine dilution is being developed to measure active muscle mass (p735).
@@ -129,9 +128,6 @@ For September 2024 Q65, compare the clinical description on p734 with Table 49-3
 <details data-claim="ch49-table49-4"><summary>Book table: grip and gait thresholds, including the SDOC footnote (p735)</summary>
 
 ![Table 49-4. Cutoff points to define low grip strength and reduced gait speed, printed page 735.](ch49_table49_4_p735.png)
-
-
-<cite class="study-locator">Supporting table on the page; the official SPPB question does not explicitly cite this table.</cite>
 
 </details>
 
@@ -184,7 +180,7 @@ In EWGSOP2, low strength indicates **probable sarcopenia**. Low muscle quantity 
 
 <details><summary>Answer</summary>
 
-BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composite physical performance. The official measurement question points to p732, but the instruments are explained on p735 (p734–735).
+BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composite physical performance (pp734–736).
 
 </details>
 
@@ -192,7 +188,7 @@ BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composit
 
 <details><summary>Answer</summary>
 
-Perceived strength, assistance walking, rising from a chair, climbing stairs, and falls. Falls is the correct component in the official question (Table 49-3, p734).
+Perceived muscle strength, assistance in walking, rising from a chair, climbing stairs, and falls (Table 49-3, p734).
 
 </details>
 
@@ -208,7 +204,7 @@ The chapter reports high sensitivity above 1 point and good specificity above 4 
 
 <details><summary>Answer</summary>
 
-Grip <27 kg in men and <16 kg in women; gait ≤0.8 m/s. The table also displays ≤0.8 m/s for SDOC but explicitly says SDOC has no precise cutoff and this value derives from the earlier FNIH consensus (Table 49-4, p735).
+Grip <27 kg in men and <16 kg in women; gait ≤0.8 m/s. The table also displays ≤0.8 m/s for SDOC but explicitly says SDOC does not propose a precise cutoff and this value is based on the 2014 FNIH consensus (Table 49-4, p735).
 
 </details>
 
