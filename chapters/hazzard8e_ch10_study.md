@@ -8,9 +8,9 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - Assess understanding, appreciation, reasoning and the ability to express a choice (p151–152).
 - Capacity is decision-specific; impairment in one task does not establish incapacity for every decision (p154).
 - Legal incompetence is a court determination; diagnosis, age or eccentricity alone does not establish it (p152).
-
-Israeli context: A decision-making supporter helps the person obtain information, understand it and communicate a choice. Decision-making authority stays with the person. See [Chapter 7](?chapter=7s) and [the Ministry of Justice supported decision-making service](https://www.gov.il/he/service/supported_decision_making).
 - A choice that seems unreasonable to others does not itself negate self-determination; assess the reasoning process (p152).
+
+> Israeli context: A decision-making supporter helps the person obtain information, understand it and communicate a choice, while decision-making authority stays with the person (Legal Capacity and Guardianship Law 1962, s. 67ב; Supported Decision-Making Regulations 2024). See [Chapter 7](?chapter=7s) and [the Ministry of Justice supported decision-making service](https://www.gov.il/he/service/supported_decision_making).
 
 **How to assess**
 - Explain the decision clearly and address hearing, literacy, language and communication barriers (p152).
@@ -33,7 +33,7 @@ Israeli context: A decision-making supporter helps the person obtain information
 
 **Reasoning** is the ability to compare alternatives and explain a choice in the light of the patient's priorities. A person may reasonably choose comfort over a longer life. **Expression of choice** asks for a communicated decision. Reliable communication can take forms other than fluent speech. It is possible to decline the decision-making role and voluntarily ask another person to choose (p152).
 
-In September 2024 Q77, memory, language and executive function are distractors because they support the assessment without replacing any of its required elements. Record the patient's own explanation and how the decision relates to their life, including the option of no treatment. A chart entry consisting only of an orientation score or a yes/no declaration provides little basis for later review (p151–154).
+Immediate memory, language and executive function are underlying cortical abilities that support decision making without replacing any of the four required elements. Record the patient's own explanation and how the decision relates to their life, including the option of no treatment. A chart entry consisting only of an orientation score or a yes/no declaration provides little basis for later review (p151–154).
 
 ### When capacity differs between tasks or over time
 
@@ -61,7 +61,7 @@ Consider a patient who initially chooses treatment, later declines and finally a
 
 ### Cognitive testing, communication and the conditions of the interview
 
-Cognitive testing and observation of decision making answer related but different questions. A memory test tells the examiner something about retention; asking the patient to recall the options just discussed shows whether memory compromised *this* decision. A language examination may reveal receptive or expressive difficulty but does not determine whether the patient can communicate meaning by another route. Validate the underlying function when a response is ambiguous. The mapped examination item asks for the abilities demonstrated during a decision, rather than a list of neuropsychological processes that contribute to them (p151–153).
+Cognitive testing and observation of decision making answer related but different questions. A memory test tells the examiner something about retention; asking the patient to recall the options just discussed shows whether memory compromised *this* decision. A language examination may reveal receptive or expressive difficulty but does not determine whether the patient can communicate meaning by another route. Validate the underlying function when a response is ambiguous. Capacity assessment therefore focuses on the four abilities demonstrated during a specific decision, rather than merely listing the neuropsychological processes that contribute to them (p151–153).
 
 Executive abilities can be impaired when ordinary conversation sounds intact. A patient may recite that there are several alternatives, yet be unable to compare their consequences, form a plan or notice an error. In a self-care evaluation this can appear as a plausible description of an intended routine that repeatedly fails in practice. Ask for an example, how the plan would be implemented and what the patient would do if it failed. Compare that account with demonstrated performance. Neither fluent conversation nor a reassuring impression during a short social visit tests the complete task (p153–154).
 
@@ -88,6 +88,8 @@ Collateral information is useful here because self-care has an observable outcom
 Financial management can fail before other capacities. Repeated unpaid bills or major errors in handling money are more informative than a general impression that an older person is forgetful. Assess the nature and practical significance of the errors and the person's insight. They may recognize the problem and freely choose a reliable helper. Occupational therapy or neuropsychological assessment can contribute when the functional picture is uncertain. A conclusion that someone needs financial supervision does not, on its own, make them unable to consent to medical care or choose daily activities (p153–154).
 
 The chapter distinguishes judicial findings and the clinician's functional assessment in a US legal context. Guardianship of finances concerns money and property; guardianship of the person can encompass broader issues such as safety, care and living arrangements. Limited guardianship can restrict the appointed person's role to an area in which the individual cannot act. Previously arranged powers of attorney or an agreed, workable support arrangement sometimes make additional court involvement unnecessary. Where monitoring or formal authority is needed, court appointment can add oversight. The exact legal framework varies by jurisdiction (p152–153).
+
+> Current practice (not the book): In Israel, less-restrictive alternatives to guardianship include an enduring power of attorney (including urgent hospital activation before Administrator General confirmation when treatment cannot wait), court-appointed supported decision-making (2024 regulations), and a 6-month hospital-approved temporary medical decision-maker for urgent non-emergency care when family agrees — Legal Capacity and Guardianship Law 1962 (updated 2026) & Patient Rights Law 1996, Amendment 16 (ss. 14א–14ג), 2024.
 
 A family relationship alone does not determine the quality of a substitute decision. In discussing court-appointed conservators the chapter reports family appointments in **75%–85%** of cases in which a court acted. That proportion says nothing about whether a particular relative understands the patient's preferences, is free of conflict or can manage the practical responsibility. Ask what the person understood and chose before capacity was lost, what the proposed representative knows and which decision actually requires representation. Oversight and the scope of authority are separate from familiarity with the person (p153).
 
@@ -119,7 +121,7 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 
 ## Recall drill
 
-**1. Which four abilities are assessed in the September 2024 item?**
+**1. Which four abilities are required to make a capable decision?**
 
 <details><summary>Answer</summary>Understanding, appreciation, reasoning and expressing a choice (p151–152).</details>
 
@@ -169,7 +171,7 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 
 **13. How should an uncertain period of incapacity be approached?**
 
-<details><summary>Answer</summary>Use interim decision support and an appropriate surrogate while treating reversible problems and reassessing potential recovery (p155).</details>
+<details><summary>Answer</summary>Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).</details>
 
 **14. How do substituted judgment and best interests differ?**
 

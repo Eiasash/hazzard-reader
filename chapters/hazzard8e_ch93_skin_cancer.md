@@ -40,13 +40,11 @@ The major underlying risk factor across all forms of skin cancer is cumulative e
 
 childhood sunburn history; it is found with adult and cumulative lifetime sunburns as well. Skin cancer is therefore more predominant in older adults whose age lends to greater cumulative UV exposure compared to younger patients.
 
-UV radiation is part of the electromagnetic radiation that is released by the sun. It is subclassified by wavelength, with UVC ranging from 200 to 280 nm, UVB from 290 to 320 nm, and UVA from 320 to 400 nm. A majority of UVC is blocked by the ozone layer, but both UVA and UVB reach the Earth’s surface in significant amounts and are absorbed by the skin. UVB is responsible for much of the actinic skin damage, erythema, and sunburns caused by sunlight. On the other hand, the longer wavelengths of UVA penetrate deeper into the skin, and while it has a reduced risk of sunburn compared to UVB, UVA still contributes to photoaging and cutaneous carcinogenesis. UV radiation induces skin cancer via a variety of mechanisms, including direct DNA damage, damage to DNA repair systems, and alteration of the local cutaneous immune system. Cumulative UV exposure will therefore be greatest in patients whose occupational and recreational activities (eg, farming, sailing) lead them to spend more time in the sun. Geographic location can also play a role in increased UV exposure. UV at the Earth’s surface is affected by the number of atmospheric particles it must pass through, and therefore it is highest in areas which are more directly hit by the sun, including the equator and higher altitudes. Lastly, while many patients’ UV exposure is obtained from spending time outdoors, indoor tanning beds are also significant sources of UV radiation. Studies show that UV output in these salons can be up to 10 times more potent than sunlight. When assessing risk for skin cancer, it is therefore important to ask patients about their prior occupations, recreational activities, and history of tanning bed use. Screening questions for these risk factors are summarized in Table 93-1, with additional
+UV radiation is part of the electromagnetic radiation that is released by the sun. It is subclassified by wavelength, with UVC ranging from 200 to 280 nm, UVB from 290 to 320 nm, and UVA from 320 to 400 nm. A majority of UVC is blocked by the ozone layer, but both UVA and UVB reach the Earth’s surface in significant amounts and are absorbed by the skin. UVB is responsible for much of the actinic skin damage, erythema, and sunburns caused by sunlight. On the other hand, the longer wavelengths of UVA penetrate deeper into the skin, and while it has a reduced risk of sunburn compared to UVB, UVA still contributes to photoaging and cutaneous carcinogenesis. UV radiation induces skin cancer via a variety of mechanisms, including direct DNA damage, damage to DNA repair systems, and alteration of the local cutaneous immune system. Cumulative UV exposure will therefore be greatest in patients whose occupational and recreational activities (eg, farming, sailing) lead them to spend more time in the sun. Geographic location can also play a role in increased UV exposure. UV at the Earth’s surface is affected by the number of atmospheric particles it must pass through, and therefore it is highest in areas which are more directly hit by the sun, including the equator and higher altitudes. Lastly, while many patients’ UV exposure is obtained from spending time outdoors, indoor tanning beds are also significant sources of UV radiation. Studies show that UV output in these salons can be up to 10 times more potent than sunlight. When assessing risk for skin cancer, it is therefore important to ask patients about their prior occupations, recreational activities, and history of tanning bed use. Screening questions for these risk factors are summarized in Table 93-1, with additional discussion of unique risk factors for each cutaneous carcinoma under its appropriate sections.
 
 ![Table 93-1](hazzard8e_ch93_table-93-1_p1456.webp)
 
 *Table 93-1, printed p. 1456.*
-
-discussion of unique risk factors for each cutaneous carcinoma under its appropriate sections.
 
 Not every patient with the same history of UV exposure has an equal risk of developing skin cancer. The risk is greatest in patients who are most sensitive to UV radiation, that is, light-skinned individuals with blue or green eyes and red, blonde, or light brown hair. Light-colored skin is more likely to burn than tan on UV exposure, and as epidermal melanin increases, individuals instead tend to tan and are less likely to burn. This association between UV sensitivity and skin pigmentation is illustrated by the Fitzpatrick Phototyping Scale, which categorizes skin into six phototypes, with each successive type having increased UV resistance and epidermal melanin. Individuals with darker skin tones therefore have reduced skin cancer risk compared to those with lighter skin. For example, in the case of melanoma, while non-Hispanic Whites have an annual incidence rate of 28 cases of melanoma per 100,000 individuals, and this decreases to 5 per 100,000 for Hispanics and 1 per 100,000 in non-Hispanic Blacks and Asians/Pacific Islanders.
 
@@ -66,11 +64,11 @@ Clinical presentation AKs present as ill-defined, rough papules often with adher
 
 <a id="p1457"></a>**[p. 1457]**
 
+face, upper chest, and dorsum of the hands and forearms. They can coalesce to form plaques, and their color can vary from skin-colored, to erythematous, pink, or brown (Figure 93-1). The overlaying scale is typically white or yellow, and adherent during palpation or light pressure. AKs are classically described as feeling “gritty” or “sandpaper-like” to the touch. In many cases, AKs might be more easily discernable via palpation than visual inspection.
+
 ![Figure 93-1](hazzard8e_ch93_figure-93-1_p1457.webp)
 
 *Figure 93-1, printed p. 1457.*
-
-face, upper chest, and dorsum of the hands and forearms. They can coalesce to form plaques, and their color can vary from skin-colored, to erythematous, pink, or brown (Figure 93-1). The overlaying scale is typically white or yellow, and adherent during palpation or light pressure. AKs are classically described as feeling “gritty” or “sandpaper-like” to the touch. In many cases, AKs might be more easily discernable via palpation than visual inspection.
 
 AKs are diagnosed clinically and do not require biopsy. A biopsy should be obtained, however, to rule out keratinocyte carcinoma if the lesion is thick, indurated, or has not responded to appropriate treatment.
 
@@ -80,9 +78,7 @@ Course and complications While most AKs remain stable or undergo spontaneous rem
 
 ### Basal Cell Carcinoma
 
-Definition BCC is the most common type of skin cancer. It originates from tumor progenitor cells that are typically within the basal layer of the epidermis, or less commonly,
-
-from the hair follicle. There are three major types of BCCs based on clinical presentation and histopathology: (1) nodular, (2) superficial, and (3) morpheaform (scarring, sclerotic).
+Definition BCC is the most common type of skin cancer. It originates from tumor progenitor cells that are typically within the basal layer of the epidermis, or less commonly, from the hair follicle. There are three major types of BCCs based on clinical presentation and histopathology: (1) nodular, (2) superficial, and (3) morpheaform (scarring, sclerotic).
 
 Risk factors BCCs can either be sporadic—resultant from UV damage (refer to Etiology for a thorough discussion on UV radiation) or ionizing radiation (x-ray)—or hereditary, associated with a genetic syndrome or mutation. Over 90% of both sporadic and hereditary BCCs display uncontrolled Hedgehog (Hh) signaling. The Hh pathway is essential to normal skin development, playing a role in both cell growth and keratinocyte proliferation. Both inactivating mutations of the tumor-suppressor patched (PTCH) gene and activating mutations of the proto-oncogene smoothened (SMO) have been shown to play a role in the pathogenesis of BCCs. These mutations result in the unregulated activation of the Hh pathway, leading to promotion of growth and cancer development in tumor progenitor cells within the epidermis and hair follicle.
 
@@ -90,21 +86,21 @@ Clinical presentation
 
 Nodular The most common BCC subtype is the well circumscribed or nodular variant. This typically begins as a small translucent or waxy flesh-colored or pink, pearly papule or nodule with arborizing vessels on the surface and a translucent, sometimes rolled, border (Figure 93-2). With time, the nodule increases in size and can undergo central ulceration. Although pigmentation can be seen in all BCC subtypes, it is most common in nodular BCCs. Nodular BCCs tend to present on the head and neck.
 
-Superficial Superficial BCCs are the second most common BCC subtype. They present as ill-defined pink to red, flat, scaly lesions, sometimes with a fine, thread-like translucent border (Figure 93-3). The middle of the lesion can erode over time, leaving an atrophic central clearing. As their name suggests, superficial BCCs grow with peripheral extension,
-
 ![Figure 93-2](hazzard8e_ch93_figure-93-2_p1457.webp)
 
 *Figure 93-2, printed p. 1457.*
 
+Superficial Superficial BCCs are the second most common BCC subtype. They present as ill-defined pink to red, flat, scaly lesions, sometimes with a fine, thread-like translucent border (Figure 93-3). The middle of the lesion can erode over time, leaving an atrophic central clearing. As their name suggests, superficial BCCs grow with peripheral extension,
+
 <a id="p1458"></a>**[p. 1458]**
+
+which can lead to significant superficial subclinical involvement. BCC of the trunk tends to be superficial BCC.
 
 ![Figure 93-3](hazzard8e_ch93_figure-93-3_p1458.webp)
 
 *Figure 93-3, printed p. 1458.*
 
-which can lead to significant superficial subclinical involvement. BCC of the trunk tends to be superficial BCC.
-
-Morpheaform The morpheaform BCC subtype is also referred to as aggressive, infiltrating, sclerosing, sclerotic, or fibrotic. It usually presents as a flat, firm, indurated, pale, whiteto-yellow papule or plaque with ulceration, indistinct clinical borders, and a “scar-like” appearance (Figure 93-4). Morpheaform BCCs may exhibit subclinical extension widely beyond (> 1 cm) their apparent borders with distant, small finger-like projections of tumor cells that may invade deep into the dermis, subcutis, and muscle, skating along fascial planes, cartilage, and bone. These projections can be missed with standard histologic margin control and therefore morpheaform BCCs have a higher rate of recurrence following standard treatment modalities.
+Morpheaform The morpheaform BCC subtype is also referred to as aggressive, infiltrating, sclerosing, sclerotic, or fibrotic. It usually presents as a flat, firm, indurated, pale, white-to-yellow papule or plaque with ulceration, indistinct clinical borders, and a “scar-like” appearance (Figure 93-4). Morpheaform BCCs may exhibit subclinical extension widely beyond (> 1 cm) their apparent borders with distant, small finger-like projections of tumor cells that may invade deep into the dermis, subcutis, and muscle, skating along fascial planes, cartilage, and bone. These projections can be missed with standard histologic margin control and therefore morpheaform BCCs have a higher rate of recurrence following standard treatment modalities.
 
 ![Figure 93-4](hazzard8e_ch93_figure-93-4_p1458.webp)
 
@@ -128,7 +124,7 @@ development include ionizing radiation (x-ray), arsenic exposure, scarring from 
 
 The biggest risk factor for SCC, however, is immunosuppression. SCC is the most common skin cancer in immunosuppressed solid organ transplant recipients, occurring 65 to 250 times more frequently in these patients than in the general population. Light-skinned, immunosuppressed individuals can quickly develop large numbers of AKs which tend to behave aggressively and transform into invasive, rapidly growing SCCs with an increased risk for metastasis. It has been shown that the development of cutaneous SCCs in solid organ transplant recipients is proportional to the intensity of their immunosuppressive regimen, with an increased number of immunosuppressive agents correlating to higher rates of cutaneous SCC formation. Of note, transplant patients with skin of color also develop SCC at high rates, but their lesions are more likely to be found in non–sun-exposed sites, necessitating a careful and thorough skin examination.
 
-Clinical presentation A majority of cutaneous SCCs (80%) develop in chronically sun-exposed areas on the head and neck. Clinical presentation varies, but most often SCCs are 0.5 to 1.5 cm firm, sometimes tender, hyperkeratotic pink to red papules, nodules, or plaques that may bleed (Figures 93-5, 93-6, and 93-7). The center of the lesion can become ulcerated or crusted and has the potential for rapid and deep invasion. In darker skinned patients, SCC may present in
+Clinical presentation A majority of cutaneous SCCs (80%) develop in chronically sun-exposed areas on the head and neck. Clinical presentation varies, but most often SCCs are 0.5 to 1.5 cm firm, sometimes tender, hyperkeratotic pink to red papules, nodules, or plaques that may bleed (Figures 93-5, 93-6, and 93-7). The center of the lesion can become ulcerated or crusted and has the potential for rapid and deep invasion. In darker skinned patients, SCC may present in non–sun-exposed areas and be associated with chronic inflammatory or scarring processes.
 
 ![Figure 93-5](hazzard8e_ch93_figure-93-5_p1459.webp)
 
@@ -138,33 +134,29 @@ Clinical presentation A majority of cutaneous SCCs (80%) develop in chronically 
 
 *Figure 93-6, printed p. 1459.*
 
-non–sun-exposed areas and be associated with chronic inflammatory or scarring processes.
+![Figure 93-7](hazzard8e_ch93_figure-93-7_p1459.webp)
+
+*Figure 93-7, printed p. 1459.*
 
 Several clinical and histologic SCC subtypes exist, of which perhaps the subtype of the most consequence is keratoacanthoma. Keratoacanthomas tend to grow rapidly, usually over the course of 4 to 6 weeks. They present as a flesh-colored nodule with a central hyperkeratotic crater (Figure 93-8). Although they may spontaneously involute, excision is often recommended for keratoacanthomas since their clinical course is difficult to predict.
 
 Differential diagnosis The differential diagnosis for SCCs includes hypertrophic AKs, warts, seborrheic keratoses, lichenoid keratosis (erythematous or violaceous inflamed
 
-![Figure 93-7](hazzard8e_ch93_figure-93-7_p1459.webp)
-
-*Figure 93-7, printed p. 1459.*
-
 <a id="p1460"></a>**[p. 1460]**
+
+macule), and BCC. Any lesion suspicious for cancer, including persistent ulcers, should be biopsied.
 
 ![Figure 93-8](hazzard8e_ch93_figure-93-8_p1460.webp)
 
 *Figure 93-8, printed p. 1460.*
 
-macule), and BCC. Any lesion suspicious for cancer, including persistent ulcers, should be biopsied.
-
 Course and complications Although the majority of cutaneous SCCs are low-risk lesions that have high cure rates when treated, SCCs do have the potential to metastasize. Lesions that are more likely to metastasize tend to have a diameter > 2 cm, invade deep into the dermis and can have perineural involvement, are recurrent or occur at high-risk sites (eg, ear, lips), develop in scarred skin, or are in immunosuppressed patients. The regional lymph nodes are often the first site of metastasis, involved in approximately 85% to 90% of metastatic cases. Around 10% to 15% of metastases involve distant sites such as the lungs, liver, brain, bone, and skin. The prognosis for patients with metastatic SCC is poor, with 10-year survival rates of less than 20% for patients with advanced regional lymph node involvement and less than 10% for patients with distant metastases.
 
-Treatment for AKs and Keratinocyte Carcinoma AKs do not require biopsy. Biopsy is, however, mandatory to confirm the diagnosis in lesions suspicious for keratinocyte carcinoma. Numerous surgical and nonsurgical modalities are effective in treating BCC and SCC. The selection of therapy is based on several clinical and histologic risk factors noted in Table 93-2. The majority of lesions are relatively low-risk and can be treated effectively with control rates greater than 90% for low-risk tumors treated by techniques such as cryosurgery, topical chemotherapy, electrodessication and curettage (ED&C), surgical excision, or radiation. Additional field destruction procedures such as photodynamic therapy (PDT) can also be used. For lesions complicated by high-risk factors, noted in Table 93-2, the control (cure) rate drops precipitously. High-risk lesions are usually treated with Mohs
+Treatment for AKs and Keratinocyte Carcinoma AKs do not require biopsy. Biopsy is, however, mandatory to confirm the diagnosis in lesions suspicious for keratinocyte carcinoma. Numerous surgical and nonsurgical modalities are effective in treating BCC and SCC. The selection of therapy is based on several clinical and histologic risk factors noted in Table 93-2. The majority of lesions are relatively low-risk and can be treated effectively with control rates greater than 90% for low-risk tumors treated by techniques such as cryosurgery, topical chemotherapy, electrodessication and curettage (ED&C), surgical excision, or radiation. Additional field destruction procedures such as photodynamic therapy (PDT) can also be used. For lesions complicated by high-risk factors, noted in Table 93-2, the control (cure) rate drops precipitously. High-risk lesions are usually treated with Mohs micrographic surgery (MMS) or surgical excision with comprehensive margin control.
 
 ![Table 93-2](hazzard8e_ch93_table-93-2_p1460.webp)
 
 *Table 93-2, printed p. 1460.*
-
-micrographic surgery (MMS) or surgical excision with comprehensive margin control.
 
 Cryotherapy Cryotherapy with liquid nitrogen is the gold standard treatment for isolated AKs. Liquid nitrogen (–196°C) is directly sprayed on the lesion, destroying it via intracellular and extracellular ice formation. The spraying, or “freezing,” should last about 10 seconds, during which the patient will feel a burning or stinging at the site. The lesion is then allowed to thaw, and a repeat freeze-thaw cycle should be performed. Although generally reserved for AKs, cryotherapy can be a highly effective treatment for BCCs or SCCs when timed and performed under local anesthesia or done with thermocouples to measure temperature. Cryotherapy is generally well tolerated by older adults.
 
@@ -188,9 +180,7 @@ that has compromised vascular supply (eg, the lower legs in patients with venous
 
 Mohs micrographic surgery MMS is considered the gold standard for removal of high-risk keratinocyte carcinoma. Factors to take into consideration in determining if a lesion is high risk include the type and subtype of cancer, the location, whether the tumor is primary or recurrent, its size, and the patient’s health status. Cure rates with MMS for high-risk primary cutaneous SCCs that have a high likelihood of recurrence with other treatments have been reported as up to 96%. Primary BCCs treated with MMS have only a 1% recurrence rate.
 
-MMS is a specialized form of dermatologic surgery that involves serial tangential excisions with real-time microscopic evaluation of the entirety of the surgical margins to ensure that the tumor is excised completely. Each excision involves removing cancerous tissue with 1 to 3 mm margins per stage and then microscopically examining the entire undersurface and edges of the specimen (the entire true margin) cut as en face horizontal sections. If residual cancer cells are noted at a margin, the precise location is mapped and identified on the patient. Then, another layer of tissue at the corresponding site of the residual tumor is excised and examined microscopically for cancer cells. This process continues layer by layer in stages until no detectable cancer cells remain at the surgical margin. MMS aims to preserve the maximum amount of normal tissue possible, and since nearly 100% of the margin is examined, it results in exceedingly high rates of local control. Reconstruction is usually performed without delay after tumor-free margins are confirmed. Rarely, adjuvant RT may be indicated in cases of extensive perineural spread and cases with a higher risk of local recurrence, but the ability to achieve clear margins surgically is the single best indicator of successful cure. MMS is performed by experienced surgeons who have undergone advanced postgraduate ACGME (Accreditation Council for Graduate Medical Education) fellowship training and are adept at microscopic interpretation of
-
-horizontally cut frozen sections and local flap and graft soft tissue reconstruction techniques. It is often the extensive repair that follows MMS which contributes to morbidity in older adults, rather than the serial excisions of MMS itself. In cases involving large defects or very complex tumors, it is important to have a collaborative, multidisciplinary team approach.
+MMS is a specialized form of dermatologic surgery that involves serial tangential excisions with real-time microscopic evaluation of the entirety of the surgical margins to ensure that the tumor is excised completely. Each excision involves removing cancerous tissue with 1 to 3 mm margins per stage and then microscopically examining the entire undersurface and edges of the specimen (the entire true margin) cut as en face horizontal sections. If residual cancer cells are noted at a margin, the precise location is mapped and identified on the patient. Then, another layer of tissue at the corresponding site of the residual tumor is excised and examined microscopically for cancer cells. This process continues layer by layer in stages until no detectable cancer cells remain at the surgical margin. MMS aims to preserve the maximum amount of normal tissue possible, and since nearly 100% of the margin is examined, it results in exceedingly high rates of local control. Reconstruction is usually performed without delay after tumor-free margins are confirmed. Rarely, adjuvant RT may be indicated in cases of extensive perineural spread and cases with a higher risk of local recurrence, but the ability to achieve clear margins surgically is the single best indicator of successful cure. MMS is performed by experienced surgeons who have undergone advanced postgraduate ACGME (Accreditation Council for Graduate Medical Education) fellowship training and are adept at microscopic interpretation of horizontally cut frozen sections and local flap and graft soft tissue reconstruction techniques. It is often the extensive repair that follows MMS which contributes to morbidity in older adults, rather than the serial excisions of MMS itself. In cases involving large defects or very complex tumors, it is important to have a collaborative, multidisciplinary team approach.
 
 Providers can use the free Mohs Surgery Appropriate Use Criteria app to determine their patient’s suitability for MMS. Even though it may be appropriate, the procedure can be long and tedious and therefore is perhaps not the most desired treatment for all older adults. It is important to consider the patient’s functional status and any physical or cognitive limitations that would make them poor candidates for this form of surgery. Patients who do pursue MMS tend to be highly functioning, or if they are lower functioning, have large symptomatic tumors that severely negatively impact their quality of life. As with any surgical procedure, MMS presents with risk of wound dehiscence, bleeding, pain or tenderness at the surgical site, and infection. Large scale studies have reported no difference in incidence of postsurgical complications between older and younger adults (7% across both patients ≥ 80 and < 80), with one study even reporting that the mean postoperative pain score in adults younger than 66 was significantly greater than in those who were older. While many in the dermatologic community have concluded that MMS is a safe and effective treatment for keratinocyte carcinoma in older adults, it is important for providers to have a thorough discussion with older patients and their families on the risks and benefits of this procedure, as well as expectations for the day of surgery.
 
@@ -202,13 +192,11 @@ Vismodegib (brand name Erivedge) and sonidegib (brand name Odomzo) are Hh pathwa
 
 <a id="p1463"></a>**[p. 1463]**
 
-locally advanced BCC, with sonidegib similarly at 15% for metastatic disease and 43% for locally advanced BCC. Common adverse effects for both drugs include muscle spasms, alopecia, weight loss, fatigue, dysgeusia, nausea/ vomiting, constipation, and diarrhea. Unfortunately, clinical studies of Erivedge did not include a sufficient number of older adults to determine whether safety and efficacy differ between older and younger patients. Trials of Odomzo, however, did—reporting that 54% of patients in Study 1 were 65 and older. Although no difference in efficacy was observed between older and younger patients, older adults who took Odomzo were found to have a higher incidence of serious adverse events, grade 3 (severe but not immediately life-threatening) and grade 4 (urgently life-threatening) adverse events, and events that required dose disruption or medication discontinuation. Adverse reactions that led to discontinuation included muscle spasms and dysgeusia, asthenia, increased lipase, and nausea. Given this risk of severe musculoskeletal adverse events, creatinine kinase levels should be obtained prior to initiating sonidegib therapy and should be monitored throughout the therapeutic course, with discontinuation if indicated.
+locally advanced BCC, with sonidegib similarly at 15% for metastatic disease and 43% for locally advanced BCC. Common adverse effects for both drugs include muscle spasms, alopecia, weight loss, fatigue, dysgeusia, nausea/ vomiting, constipation, and diarrhea. Unfortunately, clinical studies of Erivedge did not include a sufficient number of older adults to determine whether safety and efficacy differ between older and younger patients. Trials of Odomzo, however, did—reporting that 54% of patients in Study 1 were 65 and older. Although no difference in efficacy was observed between older and younger patients, older adults who took Odomzo were found to have a higher incidence of serious adverse events, grade 3 (severe but not immediately life-threatening) and grade 4 (urgently life-threatening) adverse events, and events that required dose disruption or medication discontinuation. Adverse reactions that led to discontinuation included muscle spasms and dysgeusia, asthenia, increased lipase, and nausea. Given this risk of severe musculoskeletal adverse events, creatinine kinase *[sic — creatine kinase]* levels should be obtained prior to initiating sonidegib therapy and should be monitored throughout the therapeutic course, with discontinuation if indicated.
 
 Prescribers should also be aware of several key drug interactions with the Hh pathway inhibitors. Drugs that inhibit vismodegib’s drug transporter such as clarithromycin, erythromycin, and azithromycin increase systemic exposure to vismodegib and the risk of adverse events. Vismodegib’s FDA label also cautions that proton pump inhibitors, H2-receptor antagonists, antacids, and other drugs that alter the pH of the digestive system may potentially reduce the bioavailability of vismodegib, though this has not been evaluated in clinical trials. Increasing the dose of vismodegib in patients on these medications, however, might not compensate for its potentially reduced bioavailability. Although sonidegib is not noted to have the same interactions with pH-altering drugs, concomitant administration with moderate and strong CYP3A inhibitors (eg, ketoconazole, diltiazem) should be avoided.
 
-Follow-Up Thirty to fifty percent of patients with keratinocyte carcinoma will develop another primary carcinoma within 5 years and are at increased risk of developing melanoma. Therefore, it is important that patients with keratinocyte carcinoma have regular skin examinations and receive education on utilizing sun protection and performing monthly self-skin examinations. For SCC in particular, recurrence most often happens within the first 2 years, so close follow-up during this time frame is indicated for SCC patients. Providers should observe the primary site of the initial lesion for signs of recurrence, and regional lymph nodes should be evaluated for lymphadenopathy indicative of metastatic disease. These patients should be taught to perform self-examinations of their lymph nodes in concordance with their self-skin examinations. For BCCs in
-
-patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors. Since BCCs are generally indolent and slow-growing, active surveillance can help patients avoid unnecessary treatments while closely monitoring for tumor growth or development of symptoms. Although active surveillance is not the standard of care, it is an option that providers can discuss with their patients when managing low-risk lesions.
+Follow-Up Thirty to fifty percent of patients with keratinocyte carcinoma will develop another primary carcinoma within 5 years and are at increased risk of developing melanoma. Therefore, it is important that patients with keratinocyte carcinoma have regular skin examinations and receive education on utilizing sun protection and performing monthly self-skin examinations. For SCC in particular, recurrence most often happens within the first 2 years, so close follow-up during this time frame is indicated for SCC patients. Providers should observe the primary site of the initial lesion for signs of recurrence, and regional lymph nodes should be evaluated for lymphadenopathy indicative of metastatic disease. These patients should be taught to perform self-examinations of their lymph nodes in concordance with their self-skin examinations. For BCCs in patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors. Since BCCs are generally indolent and slow-growing, active surveillance can help patients avoid unnecessary treatments while closely monitoring for tumor growth or development of symptoms. Although active surveillance is not the standard of care, it is an option that providers can discuss with their patients when managing low-risk lesions.
 
 ## MELANOMA
 
@@ -226,29 +214,29 @@ The genetic discoveries that have perhaps been the most critical to shaping our 
 
 Clinical Presentation Melanoma can arise anywhere on the skin surface. Approximately one-third of melanomas arise from a melanocyte within a preexisting pigmented lesion, and two-thirds arise within scattered melanocytes, developing on clinically normal-appearing skin. The most frequent site for melanoma in men is the trunk, particularly the upper back and shoulders. In women, the most frequent site of melanoma is on the legs. Although rare, it should also be noted that melanoma can occur in the mucosa, genitals, nail beds, and ocular sites. In dark skinned individuals, melanoma is most common on the palms and soles of the feet.
 
-The earliest clinical features of melanoma include a change in the size, shape, or color of a lesion. Persistent itching of a lesion can also occasionally be an early clinical feature of melanoma. Later features include ulceration, bleeding, and tenderness. The clinical changes associated with melanoma can be remembered by the ABCD rule (Table 93-3, Figure 93-9). “A” stands for asymmetry—one half of the lesion is not a mirror image of the other half. “B” stands for irregular borders—the edges of the lesion might appear ragged, notched, jagged, scalloped, or fuzzy. “C” stands for color, since the lesion will typically lack homogenous pigmentation
+The earliest clinical features of melanoma include a change in the size, shape, or color of a lesion. Persistent itching of a lesion can also occasionally be an early clinical feature of melanoma. Later features include ulceration, bleeding, and tenderness. The clinical changes associated with melanoma can be remembered by the ABCD rule (Table 93-3, Figure 93-9). “A” stands for asymmetry—one half of the lesion is not a mirror image of the other half. “B” stands for irregular borders—the edges of the lesion might appear ragged, notched, jagged, scalloped, or fuzzy. “C” stands for color, since the lesion will typically lack homogenous pigmentation throughout; varying and mottled shades of tan, dark brown to jet-black, or shades of red, white, and/or blue may be present. Historically, “D” stood for a diameter greater than 6 mm; however, this has proven to be relatively insensitive as an independent factor. Therefore, in many melanoma centers, “D” stands for difference. This could be interpreted as any change or difference in an individual lesion, especially with respect to size, shape, color, or persistent itching. “Difference” could also refer to being suspicious of a lesion that looks different from others, which is known as the “ugly duckling sign.” This means that in patients with multiple normal or slightly abnormal-appearing nevi, any isolated lesion that appears different from the overwhelming majority should be regarded with suspicion and biopsied for further testing. “D” can also stand for dark since melanoma is typically heavily pigmented even when very small. The ABCD rule has now been expanded to include “E,” denoting how evolution or change in any of the ABCD characteristics is what can be most concerning for melanoma.
 
 ![Table 93-3](hazzard8e_ch93_table-93-3_p1464.webp)
 
 *Table 93-3, printed p. 1464.*
 
-throughout; varying and mottled shades of tan, dark brown to jet-black, or shades of red, white, and/or blue may be present. Historically, “D” stood for a diameter greater than 6 mm; however, this has proven to be relatively insensitive as an independent factor. Therefore, in many melanoma centers, “D” stands for difference. This could be interpreted as any change or difference in an individual lesion, especially with respect to size, shape, color, or persistent itching. “Difference” could also refer to being suspicious of a lesion that looks different from others, which is known as the “ugly duckling sign.” This means that in patients with multiple normal or slightly abnormal-appearing nevi, any isolated lesion that appears different from the overwhelming majority should be regarded with suspicion and biopsied for further testing. “D” can also stand for dark since melanoma is typically heavily pigmented even when very small. The ABCD rule has now been expanded to include “E,” denoting how evolution or change in any of the ABCD characteristics is what can be most concerning for melanoma.
-
-Providers, however, should be aware that not all melanomas will display every ABCD characteristic, and that early melanomas can even lack all of these classic features. Therefore, any changing pigmented lesion or new atypical lesion should be evaluated with a low threshold for biopsy,
-
 ![Figure 93-9](hazzard8e_ch93_figure-93-9_p1464.webp)
 
 *Figure 93-9, printed p. 1464.*
 
+Providers, however, should be aware that not all melanomas will display every ABCD characteristic, and that early melanomas can even lack all of these classic features. Therefore, any changing pigmented lesion or new atypical lesion should be evaluated with a low threshold for biopsy,
+
 <a id="p1465"></a>**[p. 1465]**
+
+especially if the patient has risk factors for melanoma. Since only 33% of melanomas develop within preexisting nevi though, there is no indication for prophylactic removal of preexisting nevi. It should also be noted that 3% to 4% of melanomas completely lack pigmentation; these amelanotic melanomas are understandably often detected at later stages of development than pigmented lesions (Figure 93-10).
 
 ![Figure 93-10](hazzard8e_ch93_figure-93-10_p1465.webp)
 
 *Figure 93-10, printed p. 1465.*
 
-especially if the patient has risk factors for melanoma. Since only 33% of melanomas develop within preexisting nevi though, there is no indication for prophylactic removal of preexisting nevi. It should also be noted that 3% to 4% of melanomas completely lack pigmentation; these amelanotic melanomas are understandably often detected at later stages of development than pigmented lesions (Figure 93-10).
+Superficial spreading (low cumulative sun damage) Superficial spreading melanoma, also known as low cumulative sun damage melanoma, is the most common melanoma subtype, representing approximately 60% to 70% of melanomas. It typically develops as a spreading pigmented plaque with irregular borders and variation in color and surface contour (Figures 93-11 to 93-13). Regression might result in pink to white areas within the black or brown tumor. As its name suggests, this subset of melanoma initially grows horizontally, and invasion is typically not seen until the lesion is 2.5 cm in diameter.
 
-Superficial spreading (low cumulative sun damage) Superficial spreading melanoma, also known as low cumulative sun damage melanoma, is the most common melanoma subtype, representing approximately 60% to 70% of melanomas. It typically develops as a spreading pigmented plaque with irregular borders and variation in color and surface contour (Figures 93-11 to 93-13). Regression might result in pink to white areas within the black or brown tumor.
+> **[sic]** Diameter cannot rule out dermal invasion. Invasive melanomas have been documented at diameters of 6 mm or less. A smaller suspicious lesion still warrants evaluation. [Small-diameter invasive melanomas, 1996](https://pubmed.ncbi.nlm.nih.gov/8721446/).
 
 ![Figure 93-11](hazzard8e_ch93_figure-93-11_p1465.webp)
 
@@ -258,29 +246,25 @@ Superficial spreading (low cumulative sun damage) Superficial spreading melanoma
 
 *Figure 93-12, printed p. 1465.*
 
-As its name suggests, this subset of melanoma initially grows horizontally, and invasion is typically not seen until the lesion is 2.5 cm in diameter.
-
-> **[sic]** Diameter cannot rule out dermal invasion. Invasive melanomas have been documented at diameters of 6 mm or less. A smaller suspicious lesion still warrants evaluation. [Small-diameter invasive melanomas, 1996](https://pubmed.ncbi.nlm.nih.gov/8721446/).
-
-Lentigo maligna (high cumulative sun damage melanoma) Approximately 10% to 15% of all melanomas are categorized under the lentigo maligna, or high cumulative sun damage, subtype. This type of melanoma is particularly common in older adults and is most often located on sun-damaged skin, for example, the head and neck. It usually begins as a pigmented macular lesion with variation in black and brown color. It typically has an irregular outline, and over the course of several years it can darken and enlarge (Figures 93-14 and 93-15). The in situ phase of this lesion is known as lentigo maligna. Once histologic invasion is documented, it is termed lentigo maligna
-
 ![Figure 93-13](hazzard8e_ch93_figure-93-13_p1465.webp)
 
 *Figure 93-13, printed p. 1465.*
 
+Lentigo maligna (high cumulative sun damage melanoma) Approximately 10% to 15% of all melanomas are categorized under the lentigo maligna, or high cumulative sun damage, subtype. This type of melanoma is particularly common in older adults and is most often located on sun-damaged skin, for example, the head and neck. It usually begins as a pigmented macular lesion with variation in black and brown color. It typically has an irregular outline, and over the course of several years it can darken and enlarge (Figures 93-14 and 93-15). The in situ phase of this lesion is known as lentigo maligna. Once histologic invasion is documented, it is termed lentigo maligna
+
 <a id="p1466"></a>**[p. 1466]**
+
+melanoma. Malignant cells may asymmetrically reach several centimeters beyond the clinical lesion, extending down hair follicles and other skin appendages.
 
 ![Figure 93-14](hazzard8e_ch93_figure-93-14_p1466.webp)
 
 *Figure 93-14, printed p. 1466.*
 
-melanoma. Malignant cells may asymmetrically reach several centimeters beyond the clinical lesion, extending down hair follicles and other skin appendages.
-
-Nodular Nodular melanoma constitutes approximately 15% to 30% of melanomas. It often arises without evidence of a preexisting lesion. Nodular melanoma has a minimal lateral growth phase, and instead grows vertically early in the course of the disease. Due to this early vertical growth, nodular melanoma typically has invaded substantially by the time of detection, leading to a worse prognosis. Clinically, nodular melanoma appears as a raised, nodular, or polypoid lesion with relatively uniform color and regular borders (Figure 93-16). Nodular melanoma may ulcerate with rapid growth and can lack classic melanoma features.
-
 ![Figure 93-15](hazzard8e_ch93_figure-93-15_p1466.webp)
 
 *Figure 93-15, printed p. 1466.*
+
+Nodular Nodular melanoma constitutes approximately 15% to 30% of melanomas. It often arises without evidence of a preexisting lesion. Nodular melanoma has a minimal lateral growth phase, and instead grows vertically early in the course of the disease. Due to this early vertical growth, nodular melanoma typically has invaded substantially by the time of detection, leading to a worse prognosis. Clinically, nodular melanoma appears as a raised, nodular, or polypoid lesion with relatively uniform color and regular borders (Figure 93-16). Nodular melanoma may ulcerate with rapid growth and can lack classic melanoma features.
 
 ![Figure 93-16](hazzard8e_ch93_figure-93-16_p1466.webp)
 
@@ -288,27 +272,25 @@ Nodular Nodular melanoma constitutes approximately 15% to 30% of melanomas. It o
 
 Acral lentiginous Acral lentiginous melanoma represents approximately 2% to 8% of melanomas in Caucasians, but 35% to 60% in people of color. As its name suggests, it usually occurs in acral sites, that is, the hands, feet, fingers, toes, and under the nails. It presents as a brown or black macule or patch with irregular borders (Figures 93-17 and 93-18). Subungual melanoma may present as an irregular, tan-brown longitudinal streak in the nail without a visible tumor. It is generally under the proximal nailfold in the nail matrix (Figure 93-19). Unfortunately, given this presentation, subungual melanomas are often misdiagnosed as subungual hematomas.
 
-Differential Diagnosis The differential diagnosis of melanoma encompasses several benign etiologies. For superficial spreading melanoma
-
 ![Figure 93-17](hazzard8e_ch93_figure-93-17_p1466.webp)
 
 *Figure 93-17, printed p. 1466.*
 
+Differential Diagnosis The differential diagnosis of melanoma encompasses several benign etiologies. For superficial spreading melanoma
+
 <a id="p1467"></a>**[p. 1467]**
+
+that list includes atypical nevi, pigmented BCC, and seborrheic keratoses; for nodular melanoma—angiokeratoma, blue nevi, and dermatofibroma. Nevi and the rare fungal infection tinea nigra palmaris should be considered in the differential for acral lentiginous melanoma.
 
 ![Figure 93-18](hazzard8e_ch93_figure-93-18_p1467.webp)
 
 *Figure 93-18, printed p. 1467.*
 
-that list includes atypical nevi, pigmented BCC, and seborrheic keratoses; for nodular melanoma—angiokeratoma, blue nevi, and dermatofibroma. Nevi and the rare fungal infection tinea nigra palmaris should be considered in the differential for acral lentiginous melanoma.
-
-Course and Complications The American Joint Committee on Cancer (AJCC) classifies melanoma based on the tumor thickness (T), nodal status (N), and metastatic disease (M) staging system. There are five stages, with each successive stage associated with a worse prognosis and deeper invasion into the dermis (Breslow depth): stage 0 (in situ melanoma), stage I (local disease with no evidence of spread), stage II (local disease with deeper invasion into the dermis but still no evidence
+Course and Complications The American Joint Committee on Cancer (AJCC) classifies melanoma based on the tumor thickness (T), nodal status (N), and metastatic disease (M) staging system. There are five stages, with each successive stage associated with a worse prognosis and deeper invasion into the dermis (Breslow depth): stage 0 (in situ melanoma), stage I (local disease with no evidence of spread), stage II (local disease with deeper invasion into the dermis but still no evidence of spread), stage III (evidence of spread to regional lymph nodes or skin), and stage IV (distant metastases). The more distal the metastases, the poorer the prognosis. Frequent sites of metastases include the lymph nodes, skin, and subcutaneous tissue. Visceral metastases most commonly involve the lungs, liver, brain, bone, and intestines, though they may occur in any organ.
 
 ![Figure 93-19](hazzard8e_ch93_figure-93-19_p1467.webp)
 
 *Figure 93-19, printed p. 1467.*
-
-of spread), stage III (evidence of spread to regional lymph nodes or skin), and stage IV (distant metastases). The more distal the metastases, the poorer the prognosis. Frequent sites of metastases include the lymph nodes, skin, and subcutaneous tissue. Visceral metastases most commonly involve the lungs, liver, brain, bone, and intestines, though they may occur in any organ.
 
 Clinically, node-negative patients with significant risk of regional nodal disease at the time of diagnosis are staged via a sentinel lymph node biopsy (SLNB), ideally performed at the time of definitive treatment of the primary site. The lymph node status and nodal tumor burden (based on SLNB) are incorporated into the current AJCC staging system. A thorough description of prognosis based on Breslow depth and other prognostic factors is found in a seminal article by Balch et al.
 
@@ -324,7 +306,7 @@ Lentigo maligna without evidence of invasive melanoma can also be treated with i
 
 Sentinel lymph node biopsy and regional lymph node management Melanoma’s spread to the regional nodal basin typically begins with initial metastasis to one lymph node, referred to as the sentinel lymph node (SLN). The SLN can be identified by use of radiolabeled colloid lymphatic tracers plus blue dye injected intradermally at the site of the primary lesion. The tracers and dye then drain from the primary lesion, traveling through the lymphatic vessels and collecting in the SLN. This node (or nodes if multiple collect dye) is then removed for careful histologic evaluation with immunohistochemical staining. The entire process is termed the SLNB and is performed as an outpatient procedure. The accuracy of SLNB requires injection of tracers at the site of the primary lesion, so ideally SLNB is completed concurrently with wide local excision, ensuring that tracers are injected at the most appropriate site. If the SLNB is negative for melanoma, no further treatment is indicated. If instead, the SLNB is positive for melanoma, then patients should consider regional therapeutic lymphadenectomy and may be eligible for adjuvant therapy.
 
-The NCCN melanoma guidelines recommend considering SLNB in patients with high-risk stage IB (Breslow depth > 1 mm or 0.76–1.0 mm thick lesions with high-risk features) or stage II melanoma, for whom SLN status is the strongest independent predictor of survival. Highrisk features for regional metastasis warranting SLNB in thin melanoma (0.76–1.0 mm thick) include young patient age, ulceration of the primary lesion, angiolymphatic invasion, a mitotic rate of greater than or equal to 1 mitosis/ mm<sup>2</sup>, or a positive deep margin on the initial biopsy. SLNB is not recommended for stage 0 melanoma, or very thin (≤ 0.75 mm) lesions that are stage IA or 1B.
+The NCCN melanoma guidelines recommend considering SLNB in patients with high-risk stage IB (Breslow depth > 1 mm or 0.76–1.0 mm thick lesions with high-risk features) or stage II melanoma, for whom SLN status is the strongest independent predictor of survival. High-risk features for regional metastasis warranting SLNB in thin melanoma (0.76–1.0 mm thick) include young patient age, ulceration of the primary lesion, angiolymphatic invasion, a mitotic rate of greater than or equal to 1 mitosis/ mm<sup>2</sup>, or a positive deep margin on the initial biopsy. SLNB is not recommended for stage 0 melanoma, or very thin (≤ 0.75 mm) lesions that are stage IA or 1B *[sic — IB]*.
 
 Although SLNB is generally well tolerated, reported complication rates vary from 5% to 10%. Old age is one of the known risk factors for complications associated with SLNB, so it is important that older adults considering SLNB are well-educated on the risks and benefits of the procedure. Complications that are most likely to occur include wound dehiscence and infection, seroma/ hematoma, and lymphedema. Other reported risks include allergic reactions to the dye used, nerve injury and thrombophlebitis, deep vein thrombosis, and hemorrhage. Given these risks, SLNB has remained controversial in older adults, and especially in the very old. A study at the University of Michigan, however, of 952 melanoma patients 75 years or older concluded that in patients with good functional status who were appropriate surgical candidates, SLNB should be strongly considered; it was found to be associated with improved outcomes, even after factoring in age and comorbidities.
 
@@ -342,9 +324,9 @@ Targeted therapies Targeted therapeutics for melanoma include the BRAF inhibitor
 
 <a id="p1469"></a>**[p. 1469]**
 
-trials of trametinib as a single agent did not include sufficient numbers of older adults. Common adverse reactions for both vemurafenib and dabrafenib include arthralgias, alopecia, and skin papilloma, with vemurafenib additionally displaying photosensitivity, and dabrafenib hyperkeratosis and palmar-plantar erythrodysthesia syndrome. When dabrafenib was given in conjunction with trametinib as adjuvant treatment for melanoma or for unresectable or metastatic melanoma, common adverse reactions included pyrexia, rash, chills, and headache. Providers should additionally be aware that dabrafenib can decrease systemic exposure of warfarin, and the label recommends that during the initiation or discontinuation of dabrafenib in patients who receive warfarin, providers should frequently monitor the international normalized ratio (INR).
+trials of trametinib as a single agent did not include sufficient numbers of older adults. Common adverse reactions for both vemurafenib and dabrafenib include arthralgias, alopecia, and skin papilloma, with vemurafenib additionally displaying photosensitivity, and dabrafenib hyperkeratosis and palmar-plantar erythrodysthesia *[sic — erythrodysesthesia]* syndrome. When dabrafenib was given in conjunction with trametinib as adjuvant treatment for melanoma or for unresectable or metastatic melanoma, common adverse reactions included pyrexia, rash, chills, and headache. Providers should additionally be aware that dabrafenib can decrease systemic exposure of warfarin, and the label recommends that during the initiation or discontinuation of dabrafenib in patients who receive warfarin, providers should frequently monitor the international normalized ratio (INR).
 
-Immunotherapies Immunotherapeutic treatment options for melanoma include ipilimumab (CTLA-4 inhibitor), nivolumab (PD-1 inhibitor), and pembrolizumab (PD-1 inhibitor). Both CTLA-4 and PD-1 are involved in immune checkpoints, which are inhibitory pathways that deter autoimmunity by preventing immune cells from indiscriminately attacking all cells and tissue that they come across. CLTA-4 decreases T-cell activity, and PD-1 inhibits T-cell proliferation and cytokine production. Inhibiting these checkpoints effectively switches “on” T-cell activity against melanoma, inducing an antitumor immune response.
+Immunotherapies Immunotherapeutic treatment options for melanoma include ipilimumab (CTLA-4 inhibitor), nivolumab (PD-1 inhibitor), and pembrolizumab (PD-1 inhibitor). Both CTLA-4 and PD-1 are involved in immune checkpoints, which are inhibitory pathways that deter autoimmunity by preventing immune cells from indiscriminately attacking all cells and tissue that they come across. CLTA-4 *[sic — CTLA-4]* decreases T-cell activity, and PD-1 inhibits T-cell proliferation and cytokine production. Inhibiting these checkpoints effectively switches “on” T-cell activity against melanoma, inducing an antitumor immune response.
 
 Although insufficient numbers of older adults were included in trials for adjuvant melanoma treatment with Yervoy (ipilimumab) and in some of the trials for Opdivo (nivolumab), those trials across Yervoy, Opdivo, and Keytruda (pembrolizumab) that did include sufficient numbers of older adults, did not find any significant differences in the safety and efficacy of the drugs between younger and older adults. Common adverse reactions across CTLA-4 and PD-1 therapeutics include nausea, vomiting, fatigue, rash, and diarrhea, but providers should be aware that severe and fatal immune-mediated adverse reactions can occur with these medications. Such reactions include immune-mediated hepatitis, pneumonitis, endocrinopathies, and renal dysfunction.
 
@@ -376,11 +358,9 @@ Differential diagnosis Initially, MCC may be misdiagnosed as an inflamed hair fo
 
 Course and complications As an aggressive tumor, MCC presents with a high risk of recurrence and metastases. The first consensus staging system for MCC was introduced in 2010 by the AJCC. The system follows the primary tumor (T), nodal status (N), and distant metastases (M) structure. Four stages exist, stage I (local disease with primary tumor < 2 cm), stage II (local disease with larger tumor size), stage III (regional nodal disease), and stage IV (distant metastatic disease). Although MCC is capable of metastasizing to distal viscera, it commonly affects the regional nodal basin, with studies showing that even the smallest clinical tumors have at least 15% to 20% risk for occult metastatic disease in the regional lymph node basin.
 
-Given its aggressive nature and risk for metastasis, it is critical to identify and treat MCC early. Yet, in a study of more than 26,000 patients from the National Cancer Database, it was found that even after diagnosis, time to definitive surgical treatment for stage I to III MCC was significantly longer for Black patients (58.9 days) than it was for non-Hispanic Whites (46.3 days). Of note, these disparities persisted for Medicare and private insurance, but not for Medicaid or uninsured patients, and occurred despite Black patients living closer to the hospital than nonHispanic Whites. These findings highlight some of the many disparities in health care, bringing to attention the fact that minority patients often do not just experience delays in diagnosis, but unacceptable delays in treatment.
+Given its aggressive nature and risk for metastasis, it is critical to identify and treat MCC early. Yet, in a study of more than 26,000 patients from the National Cancer Database, it was found that even after diagnosis, time to definitive surgical treatment for stage I to III MCC was significantly longer for Black patients (58.9 days) than it was for non-Hispanic Whites (46.3 days). Of note, these disparities persisted for Medicare and private insurance, but not for Medicaid or uninsured patients, and occurred despite Black patients living closer to the hospital than non-Hispanic Whites. These findings highlight some of the many disparities in health care, bringing to attention the fact that minority patients often do not just experience delays in diagnosis, but unacceptable delays in treatment.
 
-Treatment for MCC The treatment of MCC is based on the staging and spread of the disease. Wide local excision can be used for management of the primary tumor, with radiation administered to the tumor bed and any regionally involved lymph nodes. Successful treatment has also been documented with a combination of narrow margin excision and RT, or even with just radiation alone. Distant metastases
-
-can be treated with chemotherapy, PD-1 immune checkpoint inhibitors, or other targeted molecular therapies.
+Treatment for MCC The treatment of MCC is based on the staging and spread of the disease. Wide local excision can be used for management of the primary tumor, with radiation administered to the tumor bed and any regionally involved lymph nodes. Successful treatment has also been documented with a combination of narrow margin excision and RT, or even with just radiation alone. Distant metastases can be treated with chemotherapy, PD-1 immune checkpoint inhibitors, or other targeted molecular therapies.
 
 ## NUANCES IN TREATMENT
 
@@ -396,34 +376,18 @@ new 5-mm lesion concerning for early BCC). These considerations can help when as
 
 ## FURTHER READING
 
-Ad Hoc Task Force, Connolly SM, Baker DR, et al. AAD/
-
-ACMS/ASDSA/ASMS 2012 appropriate use criteria for Mohs micrographic surgery: a report of the American Academy of Dermatology, American College of Mohs Surgery, American Society for Dermatologic Surgery Association, and the American Society for Mohs Surgery. J Am Acad Dermatol. 2012;67(4):531–550. Balch M, Gershenwald JE, Soong SJ, et al. Final version of
-
-the American Joint Committee on Cancer melanoma staging and classification. J Clin Oncol. 2009;27(36): 6199–6206. Bichakjian C, Armstrong A, Baum C, et al. Guidelines of
-
-care for the management of basal cell carcinoma. J Am Acad Dermatol. 2018;78(3):540–559. Coggshall K, Tello TL, North JP, Yu SS. Merkel cell car-
-
-cinoma: an update and review: pathogenesis, diagnosis, and staging. J Am Acad Dermatol. 2018;78(3): 433–442. Jung JY, Linos E. Adding active surveillance as a treatment
-
-option for low risk skin cancers in patients with limited life expectancy. J Geriatr Oncol. 2016;7(3):221–222. Morgan FC, Ruiz ES, Karia PS, Besaw RJ, Neel VA,
-
-Schmults CD. Factors predictive of recurrence, metastasis, and death from primary basal cell carcinoma 2 cm or larger in diameter. J Am Acad Dermatol. 2020;83(3): 832–838.
-
-National Comprehensive Cancer Network. Basal Cell
-
-Skin Cancer (Version 1.2020). 2019; [https://www.nccn.org/professionals/physician_gls/pdf/nmsc.pdf](<https://www.nccn.org/professionals/physician_gls/pdf/nmsc.pdf>). Accessed November 23, 2020. National Comprehensive Cancer Network. Cutaneous
-
-Melanoma (Version 4.2020). 2020; [https://www.nccn.org/professionals/physician_gls/pdf/cutaneous_melanoma.pdf](<https://www.nccn.org/professionals/physician_gls/pdf/cutaneous_melanoma.pdf>). Accessed November 23, 2020. National Comprehensive Cancer Network. Squamous
-
-Cell Skin Cancer (Version 2.2020). 2020; [https://www.nccn.org/professionals/physician_gls/pdf/squamous.pdf](<https://www.nccn.org/professionals/physician_gls/pdf/squamous.pdf>). Accessed November 24, 2020. Regula CG, Alam M, Behshad R, et al. Functionality of
-
-patients 75 years and older undergoing Mohs micrographic surgery: a multicenter study. Dermatol Surg. 2017;43(7):904–910. Siegel JA, Korgavkar K, Weinstock MA. Current per-
-
-spective on actinic keratosis: a review. Br J Dermatol. 2017;177(2):350–358. Tripathi R, Bordeaux JS, Nijhawan RI. Factors associated
-
-with time to treatment for Merkel cell carcinoma. J Am Acad Dermatol. 2021;84(3):877–880. Wu S, Han J, Laden F, Qureshi AA. Long-term ultravi-
-
-olet flux, other potential risk factors, and skin cancer risk: a cohort study. Cancer Epidemiol Biomarkers Prev. 2014;23(6):1080–1089.
+- Ad Hoc Task Force, Connolly SM, Baker DR, et al. AAD/ACMS/ASDSA/ASMS 2012 appropriate use criteria for Mohs micrographic surgery: a report of the American Academy of Dermatology, American College of Mohs Surgery, American Society for Dermatologic Surgery Association, and the American Society for Mohs Surgery. *J Am Acad Dermatol*. 2012;67(4):531–550.
+- Balch M, Gershenwald JE, Soong SJ, et al. Final version of the American Joint Committee on Cancer melanoma staging and classification. *J Clin Oncol*. 2009;27(36):6199–6206.
+- Bichakjian C, Armstrong A, Baum C, et al. Guidelines of care for the management of basal cell carcinoma. *J Am Acad Dermatol*. 2018;78(3):540–559.
+- Coggshall K, Tello TL, North JP, Yu SS. Merkel cell carcinoma: an update and review: pathogenesis, diagnosis, and staging. *J Am Acad Dermatol*. 2018;78(3):433–442.
+- Jung JY, Linos E. Adding active surveillance as a treatment option for low risk skin cancers in patients with limited life expectancy. *J Geriatr Oncol*. 2016;7(3):221–222.
+- Morgan FC, Ruiz ES, Karia PS, Besaw RJ, Neel VA, Schmults CD. Factors predictive of recurrence, metastasis, and death from primary basal cell carcinoma 2 cm or larger in diameter. *J Am Acad Dermatol*. 2020;83(3):832–838.
+- National Comprehensive Cancer Network. Basal Cell Skin Cancer (Version 1.2020). 2019; <https://www.nccn.org/professionals/physician_gls/pdf/nmsc.pdf>. Accessed November 23, 2020.
+- National Comprehensive Cancer Network. Cutaneous Melanoma (Version 4.2020). 2020; <https://www.nccn.org/professionals/physician_gls/pdf/cutaneous_melanoma.pdf>. Accessed November 23, 2020.
+- National Comprehensive Cancer Network. Squamous Cell Skin Cancer (Version 2.2020). 2020; <https://www.nccn.org/professionals/physician_gls/pdf/squamous.pdf>. Accessed November 24, 2020.
+- Regula CG, Alam M, Behshad R, et al. Functionality of patients 75 years and older undergoing Mohs micrographic surgery: a multicenter study. *Dermatol Surg*. 2017;43(7):904–910.
+- Siegel JA, Korgavkar K, Weinstock MA. Current perspective on actinic keratosis: a review. *Br J Dermatol*. 2017;177(2):350–358.
+- Tripathi R, Bordeaux JS, Nijhawan RI. Factors associated with time to treatment for Merkel cell carcinoma. *J Am Acad Dermatol*. 2021;84(3):877–880.
+- Wu S, Han J, Laden F, Qureshi AA. Long-term ultraviolet flux, other potential risk factors, and skin cancer risk: a cohort study. *Cancer Epidemiol Biomarkers Prev*. 2014;23(6):1080–1089.
 
 <a id="p1472"></a>**[p. 1472]**

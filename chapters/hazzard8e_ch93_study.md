@@ -6,7 +6,7 @@ Study summary of Chapter 93; the book and the full chapter are the reference.
 
 **Definition & risk**
 - Skin cancer is the most common US malignancy; cumulative ultraviolet exposure is a major risk. Most cases in older adults are basal or squamous cell carcinomas (p1455).
-- Actinic keratoses are precancerous epidermal lesions on sun-exposed skin. Not every lesion progresses to squamous cell carcinoma (p1456, p1458).
+- Actinic keratoses are precancerous epidermal lesions on sun-exposed skin. Not every lesion progresses to squamous cell carcinoma (p1456–1458).
 - Melanoma and Merkel cell carcinoma are more aggressive, with greater nodal and distant metastatic potential (p1455).
 
 **Assessment**
@@ -16,7 +16,7 @@ Study summary of Chapter 93; the book and the full chapter are the reference.
 - Suspected melanoma needs complete full-thickness excision with narrow **2-mm** margins or deep saucerization; superficial shaving can prevent accurate depth measurement (p1467).
 
 **Management & drugs**
-- Isolated actinic keratoses: liquid-nitrogen cryotherapy. High-risk keratinocyte cancers commonly require Mohs surgery with margin control (pp1460–1462). Table 93-2 includes the **eyelid** among high-risk facial sites for both basal and squamous cell carcinoma.
+- Isolated actinic keratoses: liquid-nitrogen cryotherapy. High-risk keratinocyte cancers are usually treated with Mohs micrographic surgery or surgical excision with comprehensive margin control (pp1460–1462). Table 93-2 includes the **eyelid** among high-risk facial sites for both basal and squamous cell carcinoma.
 - Topical fluorouracil: for actinic keratoses, once daily for up to **4 weeks**; imiquimod: twice weekly for **16 weeks**. Both can cause irritation, dryness and burning (p1461).
 - The **5%** formulations can treat selected biopsy-confirmed low-risk superficial basal cell cancers; their cancer dosing differs from actinic-keratosis dosing (p1461). For advanced basal cell carcinoma, the book lists **vismodegib and sonidegib** as systemic options (p1462).
 
@@ -49,7 +49,7 @@ Compare the lower-lid BCC in Figure 93-2 with the chest lesion in Figure 93-3. T
 
 Figures 93-5 through 93-7 show three routes to the same diagnostic concern. One SCC is an ulcerated cheek nodule with a central keratin core, another is a crusted lesion on the dorsum of a sun-damaged hand, and another is an ulcerated scalp plaque with raised edges. Look for firmness, tenderness, bleeding, ulceration and rapid growth; a chronic wound is not reassurance. Figure 93-8 shows a keratoacanthoma: a flesh-colored nodule with a central crater of keratin. The growth can take only **4–6 weeks**. Some involute, but the course of an individual lesion cannot be predicted and its resemblance to invasive SCC explains why excision is commonly chosen (p1459–1460).
 
-September 2024 Q8 tests the next step when an older adult presents with a new suspicious lesion. Choosing a definitive local treatment from a photograph alone would discard the information that changes management: whether cancer is present, the histologic subtype and the likelihood of occult extension. Arrange referral for a biopsy adequate to establish what the lesion is. Neither the patient's advanced age nor uncertainty about a future reconstruction resolves the diagnostic question. Discuss definitive treatment, including the possibility of observation for a suitable low-risk lesion, after its biology and the person's wishes are clear (p1457–1462, p1471).
+When an older adult presents with a new lesion suspicious for keratinocyte carcinoma, choosing a definitive local treatment from appearance alone discards the information that changes management: whether cancer is present, the histologic subtype and the likelihood of occult extension. Arrange referral for a biopsy adequate to establish what the lesion is. Neither the patient's advanced age nor uncertainty about a future reconstruction resolves the diagnostic question. Discuss definitive treatment, including the possibility of observation for a suitable low-risk lesion, after its biology and the person's wishes are clear (p1457–1462, p1471).
 
 ### Read the risk table before choosing a local treatment
 
@@ -67,13 +67,13 @@ A worked example on p1470 is a **6-mm** ulcerated nodular BCC of the lower nose.
 
 ### When a biopsy-proven BCC needs systemic assessment
 
-June 2023 Q42 links the histology to the drug class. Vismodegib and sonidegib inhibit the hedgehog pathway in advanced BCC. A lower-eyelid BCC is the keyed case because of the type of tumor and its difficult location. A readily resectable eyelid BCC can still be managed locally. Systemic assessment becomes relevant for metastatic disease or locally advanced BCC for which suitable surgery or radiation is unavailable. The reported vismodegib response rates of approximately **33%** in metastatic and **48%** in locally advanced disease are objective responses in different groups. They are neither complete clearance rates nor outcomes of Mohs surgery (p1460, p1462–1463).
+Vismodegib and sonidegib inhibit the hedgehog pathway in advanced BCC. A difficult site such as the lower eyelid—or tumor recurrence—marks a high-risk lesion, yet a readily resectable eyelid BCC can still be managed locally. Systemic therapy is indicated for metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for radiation. The reported vismodegib response rates of approximately **33%** in metastatic and **48%** in locally advanced disease are objective responses in different groups (sonidegib: **15%** metastatic, **43%** locally advanced). They are neither complete clearance rates nor outcomes of Mohs surgery (p1460, p1462–1463).
 
 Taste disturbance, muscle spasm and weight loss can make treatment especially burdensome when reserve is limited. Ask how symptoms affect meals, weight, walking and usual activities rather than recording toxicity solely as present or absent. Review concomitant medication, particularly interacting CYP3A inhibitors when considering sonidegib. The population studied does not permit confident estimates for every frail older patient. Follow-up after keratinocyte carcinoma has more than one purpose: look for local recurrence, a new primary and, particularly for SCC, regional lymphadenopathy. The chapter estimates **30%–50%** develop another primary keratinocyte carcinoma within five years. SCC recurrence often occurs during the first two years, whereas BCC recurrence can be later (p1458, p1463).
 
 ### Recognizing melanoma across the photographed variants
 
-June 2025 Q29 asks what makes a lesion suspicious for melanoma. In Table 93-3 asymmetry means that folding the lesion along an imaginary center line would leave unlike halves. An irregular, ragged or poorly defined outline, uneven pigment and evolution strengthen concern. Compare the lesion with the patient's own pattern of nevi: a single outlier can matter more than size alone. Figure 93-9 shows the classic combination of asymmetric shape, irregular border, several colors and a diameter exceeding the usual **6-mm** warning value. That threshold has limited sensitivity. Waiting for every small changing lesion to exceed it risks delaying evaluation (p1464).
+In Table 93-3, asymmetry means that folding the lesion along an imaginary center line would leave unlike halves. An irregular, ragged or poorly defined outline, uneven pigment and evolution strengthen concern. Compare the lesion with the patient's own pattern of nevi: a single outlier can matter more than size alone. Figure 93-9 shows the classic combination of asymmetric shape, irregular border, several colors and a diameter exceeding the usual **6-mm** warning value. That threshold has limited sensitivity. Waiting for every small changing lesion to exceed it risks delaying evaluation (p1464).
 
 Figure 93-10 provides the corrective to relying on brown or black pigment: this amelanotic melanoma is a pink nodule on the leg. Figures 93-11 through 93-13 show superficial spreading melanomas. One small early lesion already has an irregular shape and edge, while the following examples have Breslow depths of **3.5 mm** and **1.1 mm** respectively. Breslow thickness is a microscopic measurement of vertical invasion. It is not the width of the surface patch, and comparing two photographs cannot establish which is deeper. A history of change and a full-thickness biopsy resolve different parts of the problem (p1465, p1467).
 
@@ -104,7 +104,7 @@ For Merkel cell carcinoma, distinguish local from regional nodal or distant dise
 ## Exam traps
 
 - The diameter clue is neither a biopsy threshold nor a reliable exclusion criterion. Assess asymmetry, contrast with other nevi and change over time (p1464).
-- The lower-eyelid BCC that points toward hedgehog inhibition in the exam still needs assessment of operability and radiation options (p1460–1463).
+- A high-risk site (such as the lower eyelid) or recurrent BCC does not alone establish candidacy for hedgehog inhibition; confirm metastatic disease or locally advanced inoperable BCC in a patient who is not a candidate for radiation (p1460, p1462–1463).
 - Do not confuse the narrow initial diagnostic margin for suspected melanoma with the definitive excision margin determined by Breslow depth (p1467).
 - A solitary red nodule can represent amelanotic melanoma or Merkel cell carcinoma, and a black patch on a sole can be acral melanoma (p1465–1470).
 - Basal cell carcinoma rarely metastasizes but can cause local morbidity; morpheaform lesions may extend beyond visible borders and recur (p1458).
@@ -132,7 +132,7 @@ For Merkel cell carcinoma, distinguish local from regional nodal or distant dise
 
 **4. Which appearance should raise concern for cutaneous SCC?**
 
-<details><summary>Answer</summary>A firm hyperkeratotic pink or red papule, nodule or plaque, sometimes tender, bleeding or ulcerated. (p1459–1460)</details>
+<details><summary>Answer</summary>A firm hyperkeratotic pink or red papule, nodule or plaque, sometimes tender, bleeding or ulcerated. (p1459)</details>
 
 **5. Why might a crateriform lesion that grows over weeks be excised?**
 
@@ -144,7 +144,7 @@ For Merkel cell carcinoma, distinguish local from regional nodal or distant dise
 
 **7. When is systemic vismodegib relevant?**
 
-<details><summary>Answer</summary>For metastatic or locally advanced inoperable BCC when usual local approaches are unsuitable. Site and recurrence prompt careful assessment of these conditions. (p1462)</details>
+<details><summary>Answer</summary>For metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for radiation therapy. Site and recurrence prompt careful assessment of operability and radiation suitability. (p1462)</details>
 
 **8. What toxicities can limit hedgehog inhibitors?**
 

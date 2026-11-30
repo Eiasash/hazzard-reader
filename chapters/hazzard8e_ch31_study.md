@@ -12,23 +12,23 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 <span data-exam-ids="mcq-4c3fda6b97055d09bfccf60c" data-reader-metadata="exam"></span>
 
-**What reaches the lung matters.** Aspiration means that material passes below the true vocal folds. Saliva carrying oral bacteria can cause infection even when the patient eats only puréed food or receives tube feeding. A weak cough or diminished sensation may hide the event. Poor oral hygiene in the June 2025 vignette identifies a modifiable risk alongside persistent airway vulnerability after stroke (pp. 438, 445–446, 451).
+**What reaches the lung matters.** Aspiration means that material passes below the true vocal folds. Saliva carrying oral bacteria can cause infection even when the patient eats only puréed food or receives tube feeding. A weak cough or diminished sensation may hide the event. Poor oral hygiene is a modifiable risk factor alongside persistent airway vulnerability after stroke (pp. 438, 445–446, 451).
 
 **A practical prevention plan.** Help the patient clean the teeth and oral mucosa and clean dentures separately. Hazzard’s pneumonia chapter describes mechanical cleaning twice daily and assessment of the mouth weekly. Oral care may reduce pneumonia, although a randomized trial in high-risk nursing home residents did not show a clear benefit. Watch the patient’s level of alertness at meals. An antipsychotic given before feeding can impair attention or swallowing movements. A PEG leaves aspiration of saliva and reflux possible. Preventive amoxicillin does not address either mechanism (Table 31-5, p. 446, and ch. 105, pp. 1690–1691). [Swallowing chapter’s oral hygiene discussion](?chapter=31#ch31-oral-care).
 
 ## Choosing a feeding route in advanced dementia
 
-**Start with what feeding is meant to achieve.** Ask what the person values, whether assistance allows comfortable intake, and how much nutrition and fluid they actually receive. A swallowing study can identify a safer consistency. It cannot determine whether placing a tube fits the person’s goals. Nasogastric tubes may cause agitation or nasal injury. Gastrostomy carries local infection risk. Either route can bring diarrhea or pressure injuries, and a tube cannot prevent aspiration of secretions (p. 451).
+**Start with what feeding is meant to achieve.** Ask what the person values, whether assistance allows comfortable intake, and how much nutrition and fluid they actually receive. A swallowing study can identify a safer consistency. It cannot determine whether placing a tube fits the person’s goals. Nasogastric tubes may cause agitation, nasal irritation, or sinus infection. Gastrostomy carries infection risk (cellulitis, fasciitis, and bacteremia). Either route can bring diarrhea or pressure injuries with slower healing of existing sores, and a tube cannot prevent aspiration of secretions (p. 451).
 
-**The comparison in 2020 Q42.** A distressed patient may pull at a tube, leading to sedating medication or physical restraint. In advanced dementia, tube feeding has not shown reliable improvement in nutritional status, aspiration pneumonia, survival or pressure-injury healing. Offer careful hand feeding and adjust positioning, pace and assistance to preserve comfort. The American Geriatrics Society’s recommendation addresses advanced dementia. Other causes of transient dysphagia call for their own assessment (p. 451). [AGS Choosing Wisely, recommendation 1](https://doi.org/10.1111/jgs.12226).
+**Tube feeding versus assisted hand feeding.** A distressed patient may pull at a tube, leading to sedating medication or physical restraint. In advanced dementia, tube feeding has not shown reliable improvement in nutritional status, aspiration pneumonia, survival or pressure-injury healing. Offer careful hand feeding and adjust positioning, pace and assistance to preserve comfort. The American Geriatrics Society’s recommendation addresses advanced dementia. Other causes of transient dysphagia call for their own assessment (p. 451). [AGS Choosing Wisely, recommendation 1](https://doi.org/10.1111/jgs.12226).
 
 ## Fatigable chewing and diplopia
 
 <span data-practice-ids="mcq-5ca3f594502cdce2347b4070 mcq-f2448541fe026f7c28b9ebe5" data-reader-metadata="exam"></span>
 
-**Localize the weakness.** Table 31-3 includes myasthenia gravis among the neurologic causes of dysphagia (p. 445). Harrison describes fatigable jaw weakness that becomes apparent with prolonged chewing, especially meat. Ask about ptosis or double vision, fluctuation over the day and improvement with rest. June 2023 Q27 adds proximal weakness and dysarthria. In June 2025 Q78, weight loss first draws attention to the patient, but the combination of chewing difficulty and diplopia directs the examination to the neuromuscular junction.
+**Localize the weakness.** Table 31-3 includes myasthenia gravis among the neurologic causes of dysphagia (p. 445). Fatigable jaw weakness that becomes apparent with prolonged chewing—especially meat—together with ptosis, diplopia, dysarthria, or proximal muscle weakness that fluctuates over the day and improves with rest points to a neuromuscular junction disorder, even when weight loss is the presenting complaint.
 
-**What the related Harrison questions test.** Order serum acetylcholine receptor antibodies. Antibodies are found in roughly 85% of generalized myasthenia and about half of purely ocular presentations. A positive result in this setting strongly supports the diagnosis. A negative result leaves room for further antibody testing or electrodiagnostic confirmation (Harrison 21e, ch. 448, pp. 3510–3511, Table 448-1, and 22e, ch. 459, pp. 3626–3627, Table 459-1).
+**Initial diagnostic evaluation.** Order serum acetylcholine receptor antibodies. Antibodies are found in roughly 85% of generalized myasthenia and about half of purely ocular presentations. A positive result in this setting strongly supports the diagnosis. A negative result leaves room for further antibody testing or electrodiagnostic confirmation (Harrison 21e, ch. 448, pp. 3510–3511, Table 448-1, and 22e, ch. 459, pp. 3626–3627, Table 459-1).
 
 ## Swallowing mechanics, localization and assessment
 
@@ -74,7 +74,7 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 - Free-water protocols require oral care and careful selection; small studies in ambulatory, cognitively intact rehabilitation patients cannot establish safety for all older adults (p450).
 - Promote oral hygiene and review medication formulations and dysphagia-provoking drugs. Pills taken lying down or with too little fluid can damage the esophagus (p451).
 
-**Exam traps**
+**Clinical pitfalls**
 - A swallowing test is only one part of a feeding decision; autonomy, dignity, quality of life and tube-related harms matter (p451).
 - The chapter finds no evidence that feeding tubes prolong survival in dementia with dysphagia, and favors approaches such as hand feeding in that population (p451).
 

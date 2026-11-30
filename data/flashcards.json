@@ -13947,8 +13947,8 @@
   {
     "id": "ch16-study-12",
     "chapter": "16",
-    "front": "What drainage method did the exam select for a neurogenic bladder after paraplegia?",
-    "back": "Intermittent catheterization when practical. It avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see p232).",
+    "front": "Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?",
+    "back": "Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).",
     "questionIds": [],
     "recallKeys": [
       "16s:12"
@@ -14404,7 +14404,7 @@
     "id": "ch103-study-2",
     "chapter": "103",
     "front": "What symptoms should accompany the pain history in suspected fibromyalgia?",
-    "back": "Ask about fatigue, unrefreshing sleep, cognitive symptoms, mood and the effect of symptoms on function. (p1643–1645)",
+    "back": "Ask about fatigue, unrefreshing sleep, cognitive symptoms, mood and the effect of symptoms on function. (p1643–1646)",
     "questionIds": [],
     "recallKeys": [
       "103s:2"
@@ -14482,14 +14482,14 @@
     "id": "ch103-study-8",
     "chapter": "103",
     "front": "How do the authors start duloxetine in an older adult?",
-    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1649)",
+    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1647, p1649)",
     "questionIds": [],
     "recallKeys": [
       "103s:8"
     ],
     "fromRecall": true,
-    "anchor": "p1649",
-    "page": 1649
+    "anchor": "p1647",
+    "page": 1647
   },
   {
     "id": "ch103-study-9",
@@ -14534,7 +14534,7 @@
     "id": "ch103-study-12",
     "chapter": "103",
     "front": "What finding supports a myofascial trigger point?",
-    "back": "A palpable nodule in a taut muscle band that reproduces the usual local or referred pain. Pressure may also elicit a local twitch. (p1654, p1656–1658)",
+    "back": "A palpable nodule in a taut muscle band that reproduces the usual local or referred pain. Stimulation (such as snapping palpation or needling) may also elicit a local twitch response. (p1654, p1656–1658)",
     "questionIds": [],
     "recallKeys": [
       "103s:12"
@@ -14560,14 +14560,14 @@
     "id": "ch103-study-14",
     "chapter": "103",
     "front": "What perpetuating factors should be sought before repeating local treatment?",
-    "back": "Consider abnormal mechanics, limited joint motion, postural strain, muscle weakness or a leg-length discrepancy. (p1657–1659)",
+    "back": "Consider abnormal mechanics, limited joint motion, postural strain, muscle weakness or a leg-length discrepancy. (p1656–1657, p1660, p1662–1664)",
     "questionIds": [],
     "recallKeys": [
       "103s:14"
     ],
     "fromRecall": true,
-    "anchor": "p1657",
-    "page": 1657
+    "anchor": "p1656",
+    "page": 1656
   },
   {
     "id": "ch103-study-15",
@@ -14820,7 +14820,7 @@
     "id": "ch93-study-4",
     "chapter": "93",
     "front": "Which appearance should raise concern for cutaneous SCC?",
-    "back": "A firm hyperkeratotic pink or red papule, nodule or plaque, sometimes tender, bleeding or ulcerated. (p1459–1460)",
+    "back": "A firm hyperkeratotic pink or red papule, nodule or plaque, sometimes tender, bleeding or ulcerated. (p1459)",
     "questionIds": [],
     "recallKeys": [
       "93s:4"
@@ -14859,7 +14859,7 @@
     "id": "ch93-study-7",
     "chapter": "93",
     "front": "When is systemic vismodegib relevant?",
-    "back": "For metastatic or locally advanced inoperable BCC when usual local approaches are unsuitable. Site and recurrence prompt careful assessment of these conditions. (p1462)",
+    "back": "For metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for radiation therapy. Site and recurrence prompt careful assessment of operability and radiation suitability. (p1462)",
     "questionIds": [],
     "recallKeys": [
       "93s:7"
@@ -15145,7 +15145,7 @@
     "id": "ch84-study-14",
     "chapter": "84",
     "front": "What must be excluded before neostigmine is considered?",
-    "back": "Mechanical obstruction. Review contraindications such as bradycardia and recent infarction and monitor closely if given. (p1311)",
+    "back": "Mechanical intestinal or urinary obstruction (as well as neostigmine hypersensitivity). Review relative contraindications such as bradycardia and recent infarction and monitor closely if given. (p1311)",
     "questionIds": [],
     "recallKeys": [
       "84s:14"
@@ -15613,7 +15613,7 @@
     "id": "ch34-study-5",
     "chapter": "34",
     "front": "What does the Hearing Handicap Inventory assess?",
-    "back": "How hearing difficulty affects everyday emotional and social functioning, complementing objective assessment (p493).",
+    "back": "A subjective self-report questionnaire (HHIE-S) assessing perceived hearing handicap in everyday life, complementing quantitative audiometry (p493).",
     "questionIds": [],
     "recallKeys": [
       "34s:5"
@@ -15626,14 +15626,14 @@
     "id": "ch34-study-6",
     "chapter": "34",
     "front": "Which middle-ear measures complement pure-tone audiometry?",
-    "back": "Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (p492–493).",
+    "back": "Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (p489, p493).",
     "questionIds": [],
     "recallKeys": [
       "34s:6"
     ],
     "fromRecall": true,
-    "anchor": "p492",
-    "page": 492
+    "anchor": "p489",
+    "page": 489
   },
   {
     "id": "ch34-study-7",
@@ -15781,8 +15781,8 @@
   {
     "id": "ch64-study-4",
     "chapter": "64",
-    "front": "How should the May exam's accepted Alzheimer answer be interpreted?",
-    "back": "It received credit alongside normal pressure hydrocephalus. Large cohort studies reported an association with dementia, whereas two large autopsy studies found no association with Alzheimer-specific pathology (p997).",
+    "front": "How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?",
+    "back": "Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP/ACT and NACC) found no association with Alzheimer-specific neuropathology (p997).",
     "questionIds": [],
     "recallKeys": [
       "64s:4"
@@ -15924,16 +15924,15 @@
   {
     "id": "ch64-study-15",
     "chapter": "64",
-    "front": "In the DICE item cross-listed to this chapter, which step includes checking for constipation?",
-    "back": "Investigate. Describe characterizes the behavior, Create builds a plan, and Evaluate checks implementation and response (Chapter 60, p924).",
+    "front": "What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS scheme?",
+    "back": "A single pathognomonic cortical lesion is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT distribution features indicate low CTE (corresponding to stages I–II), and 5 or more indicate high CTE (stages III–IV) (p1001, p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:15"
     ],
     "fromRecall": true,
-    "anchor": "p924",
-    "page": 924,
-    "readChapter": "60"
+    "anchor": "p1001",
+    "page": 1001
   },
   {
     "id": "ch70-study-1",
@@ -15965,7 +15964,7 @@
     "id": "ch70-study-3",
     "chapter": "70",
     "front": "Which admission-history finding is a day-one consultation trigger?",
-    "back": "More than one admission for the same reason during recent months in a patient with life-threatening or life-limiting illness (p1082).",
+    "back": "More than one admission for the same reason in the last several months in a patient with life-threatening or life-limiting illness (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:3"
@@ -15977,8 +15976,8 @@
   {
     "id": "ch70-study-4",
     "chapter": "70",
-    "front": "How should opioid-requiring pain and delirium in the exam be interpreted?",
-    "back": "Both received credit. The figure refers to difficulty controlling distressing physical or psychological symptoms, so assess severity and response (p1082).",
+    "front": "When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?",
+    "back": "When physical or psychological symptoms are difficult to control; a diagnosis or opioid prescription alone does not establish uncontrolled distress, so assess symptom severity and response to treatment (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:4"
@@ -16290,7 +16289,7 @@
     "id": "ch86-study-13",
     "chapter": "86",
     "front": "Why is lipase valuable when acute pancreatitis presents late?",
-    "back": "It remains elevated for longer than amylase. Both are typically at least three times normal during acute pancreatitis (p1348).",
+    "back": "It remains elevated for longer than amylase. Both are typically at least three times the upper limit of normal during acute pancreatitis (p1348).",
     "questionIds": [],
     "recallKeys": [
       "86s:13"
@@ -16459,7 +16458,7 @@
     "id": "ch91-study-11",
     "chapter": "91",
     "front": "Which paraneoplastic syndromes suggest SCLC?",
-    "back": "SIADH, ectopic ACTH production causing Cushing syndrome, and Lambert–Eaton myasthenic syndrome (p1424).",
+    "back": "SIADH, Cushing syndrome, and Eaton–Lambert (Lambert–Eaton) myasthenic syndrome (p1424).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
@@ -16718,7 +16717,7 @@
   {
     "id": "ch10-study-1",
     "chapter": "10",
-    "front": "Which four abilities are assessed in the September 2024 item?",
+    "front": "Which four abilities are required to make a capable decision?",
     "back": "Understanding, appreciation, reasoning and expressing a choice (p151–152).",
     "questionIds": [],
     "recallKeys": [
@@ -16875,7 +16874,7 @@
     "id": "ch10-study-13",
     "chapter": "10",
     "front": "How should an uncertain period of incapacity be approached?",
-    "back": "Use interim decision support and an appropriate surrogate while treating reversible problems and reassessing potential recovery (p155).",
+    "back": "Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).",
     "questionIds": [],
     "recallKeys": [
       "10s:13"
@@ -16940,7 +16939,7 @@
     "id": "ch23-study-3",
     "chapter": "23",
     "front": "What forms of unintentional prescription misuse should be sought?",
-    "back": "Taking more than intended, confusion between medicines, duplicate use and continued exposure after the original indication changes (p319).",
+    "back": "Accidentally taking more than intended, mixing up medications (not knowing what a drug is prescribed for or combining prescriptions, OTC drugs and dietary supplements), borrowing or stockpiling medications, and harms from overprescription or potentially inappropriate prescribing (p319, p321).",
     "questionIds": [],
     "recallKeys": [
       "23s:3"
@@ -16952,8 +16951,8 @@
   {
     "id": "ch23-study-4",
     "chapter": "23",
-    "front": "What is the priority medicine in the exam's list of four psychoactive drugs?",
-    "back": "Regular clonazepam. Reassess its indication, cumulative sedative risks and potential dependence when planning dose reduction (p318–321).",
+    "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine and scheduled clonazepam, which medication is the top priority to taper or stop?",
+    "back": "Scheduled clonazepam (a long-acting benzodiazepine). Reassess its indication, cumulative sedative and fall risks, and potential physical dependence when planning gradual dose reduction (p318–321, p324; see also Ch. 11, p169).",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
@@ -17018,7 +17017,7 @@
     "id": "ch23-study-9",
     "chapter": "23",
     "front": "Which withdrawal syndromes warrant particular attention to the care setting?",
-    "back": "Alcohol and benzodiazepine withdrawal can require inpatient or closely monitored specialty care because of complication risks (p324).",
+    "back": "Alcohol and benzodiazepine withdrawal require inpatient or closely monitored specialty care because of higher complication risks (p324).",
     "questionIds": [],
     "recallKeys": [
       "23s:9"
@@ -17901,8 +17900,8 @@
   {
     "id": "ch33-study-2",
     "chapter": "33",
-    "front": "What qualification belongs with the older exam answer about acuity loss?",
-    "back": "High-contrast acuity usually declines only modestly in healthy aging; marked loss merits investigation, and low contrast or glare can worsen measured performance substantially (p471).",
+    "front": "How does visual acuity change in healthy aging compared with ocular disease?",
+    "back": "High-contrast visual acuity declines only modestly in healthy aging, so a substantial high-contrast loss merits evaluation for ocular disease; however, reduced illumination, low contrast or surrounding glare produces drastic age-related acuity losses even without eye disease (p471).",
     "questionIds": [],
     "recallKeys": [
       "33s:2"
@@ -18097,7 +18096,7 @@
     "id": "ch35-study-2",
     "chapter": "35",
     "front": "What distinguishes a sexual difficulty from a diagnosable interest/arousal disorder?",
-    "back": "The chapter's criteria include persistent symptoms for approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
+    "back": "The chapter's criteria require at least 3 of 6 symptoms persisting for approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
     "questionIds": [],
     "recallKeys": [
       "35s:2"
@@ -18240,14 +18239,14 @@
     "id": "ch35-study-13",
     "chapter": "35",
     "front": "What cautions does the chapter attach to testosterone?",
-    "back": "Use in women is off-label, some androgenic effects can be irreversible, and safety in older women is uncertain (p523).",
+    "back": "Use in women is off-label, some androgenic effects can be irreversible, and safety in older women is uncertain (p513, p523).",
     "questionIds": [],
     "recallKeys": [
       "35s:13"
     ],
     "fromRecall": true,
-    "anchor": "p523",
-    "page": 523
+    "anchor": "p513",
+    "page": 513
   },
   {
     "id": "ch35-study-14",
@@ -18955,14 +18954,14 @@
     "id": "ch56-study-8",
     "chapter": "56",
     "front": "Why do soluble amyloid species matter?",
-    "back": "Oligomers may adversely affect neurons even when the quantity of deposited plaques poorly explains cognitive symptoms (p839–840).",
+    "back": "Oligomers may adversely affect neurons even when the quantity of deposited plaques poorly explains cognitive symptoms (p840).",
     "questionIds": [],
     "recallKeys": [
       "56s:8"
     ],
     "fromRecall": true,
-    "anchor": "p839",
-    "page": 839
+    "anchor": "p840",
+    "page": 840
   },
   {
     "id": "ch56-study-9",
@@ -19019,8 +19018,8 @@
   {
     "id": "ch56-study-13",
     "chapter": "56",
-    "front": "Which exercise effects did the older exam ask about?",
-    "back": "The chapter associates exercise with reduced brain-volume loss and stimulation of neurogenesis, as well as cardiovascular benefit (p848).",
+    "front": "Which brain-protective effects does Table 56-4 attribute to physical exercise?",
+    "back": "The chapter associates exercise with improved cardiovascular functions, reduced brain-volume loss and stimulation of neurogenesis (p848).",
     "questionIds": [],
     "recallKeys": [
       "56s:13"
@@ -19033,7 +19032,7 @@
     "id": "ch56-study-14",
     "chapter": "56",
     "front": "What role does the chapter give intellectual and outdoor activity?",
-    "back": "Potential stimulation of neurogenesis and synaptic plasticity. Cognitive activity has a broader rationale than relief of isolation alone (p848–849).",
+    "back": "Stimulation of neurogenesis, stimulation of synaptic plasticity and increased brain capacity (p848–849).",
     "questionIds": [],
     "recallKeys": [
       "56s:14"
@@ -19072,14 +19071,14 @@
     "id": "ch1-study-10",
     "chapter": "1",
     "front": "Why does antioxidant activity alone fail to establish an anti-aging treatment?",
-    "back": "Damage and stress responses interact with many pathways, and antioxidants have not reliably lengthened lifespan in the models reviewed (p10–12).",
+    "back": "Damage and stress responses involve multiple pathways; antioxidant administration to mice or people does not extend lifespan (and may in some circumstances increase mortality), and most mouse strains with increased ROS defenses do not live longer, with the exception of mitochondrial catalase overexpression (p12–13).",
     "questionIds": [],
     "recallKeys": [
       "1s:10"
     ],
     "fromRecall": true,
-    "anchor": "p10",
-    "page": 10
+    "anchor": "p12",
+    "page": 12
   },
   {
     "id": "ch1-study-15",

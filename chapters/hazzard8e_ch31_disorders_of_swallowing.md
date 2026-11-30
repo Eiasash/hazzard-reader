@@ -172,13 +172,11 @@ Material can penetrate into the upper airway in normal individuals if the bolus 
 
 *TABLE 31-3 ■ NEUROLOGIC DISORDERS CAUSING DYSPHAGIA*
 
-Because cognitive function and/or communication may be impaired, it is important for the practitioner to note the warning signs associated with dysphagia and risk of aspiration (Table 31-4). The entire eating process, which includes self-feeding (transferring food from the table to the mouth) in addition to swallowing, is affected in patients with dementia.
-
 ![Table 31-4](hazzard8e_ch31_table-31-4_p445.webp)
 
 *TABLE 31-4 ■ WARNING SIGNS ASSOCIATED WITH DYSPHAGIA AND ASPIRATION RISK*
 
-The inability to eat safely is one of the most life-threatening impairments for these patients frequently leading to pneumonia onset. Between 50% and 75% of patients who have had a recent acute stroke develop eating and swallowing problems, with ensuing complications of malnutrition and pneumonia. Brainstem or bilateral hemispheric strokes predictably produce dysphagia, but unilateral lesions also can contribute to dysphagia.
+Because cognitive function and/or communication may be impaired, it is important for the practitioner to note the warning signs associated with dysphagia and risk of aspiration (Table 31-4). The entire eating process, which includes self-feeding (transferring food from the table to the mouth) in addition to swallowing, is affected in patients with dementia. The inability to eat safely is one of the most life-threatening impairments for these patients frequently leading to pneumonia onset. Between 50% and 75% of patients who have had a recent acute stroke develop eating and swallowing problems, with ensuing complications of malnutrition and pneumonia. Brainstem or bilateral hemispheric strokes predictably produce dysphagia, but unilateral lesions also can contribute to dysphagia.
 
 A host of common problems involving the head and neck can directly damage the effector muscles of swallowing and increase the risk for dysphagia. Head and neck injury, carcinoma, complex infections, thyroid conditions, and diabetes are associated with age-related dysphagia. Although vertebral osteophytes are common, these bony growths alone rarely cause dysphagia. Dysphagia more commonly results from the presence of osteophytes in conjunction with neuromuscular weakness or discoordination.
 
@@ -190,31 +188,27 @@ Sometimes dysphagia can be a direct consequence of a treatment provided for anot
 
 Older adults are much more likely to be taking medications for multiple medical conditions. These medications can influence salivary flow, intestinal peristalsis, cognition, or psychomotor status, thereby interfering with normal oropharyngoesophageal function or altering airway protection. More than 2000 drugs can cause xerostomia or reduced salivary flow via anticholinergic mechanisms. The list is extensive and can include common antidepressants, antihistamines, antipsychotics, and antihypertensive agents. Likewise, delirium-promoting drugs can produce adverse consequences through either anticholinergic or other central mind-altering effects. Certain agents can directly relax the LES and increase acid reflux and esophageal problems. Finally several psychotropic drugs can produce delayed neuromuscular responses or extrapyramidal effects, thereby influencing the tongue and bulbar musculature. Table 31-5 provides a partial list of these agents and how they can contribute to dysphagia.
 
+![Table 31-5](hazzard8e_ch31_table-31-5_p446.webp)
+
+*TABLE 31-5 ■ MECHANISMS BY WHICH COMMON MEDICATIONS CONTRIBUTE TO DYSPHAGIA*
+
 An altered level of attention and cognition may also produce special concerns with regard to safe eating and swallowing. Delirium is frequently underrecognized and undertreated in both hospital and institutional settings. In general, testing an inattentive adult for dysphagia results in the poorest evaluation. If swallowing is assessed during one of these episodes, aspiration is likely to occur. If a staff member at a hospital or nursing home feeds a patient during one of these intervals, the outcome may be disastrous.
 
 Several different treatments can either directly or indirectly damage swallowing effector organs as described previously. Head and neck cancer surgeries, some spinal cord surgeries, thyroid surgeries, and any intervention that can jeopardize the recurrent laryngeal nerve may result in dysphagia. A number of chemotherapy and radiotherapy regimes can cause oropharyngeal injury. The prospective outcome of dysphagia should be incorporated into the risk-benefit discussions of these procedures.
 
 ### Symptoms
 
-Medical history plays a critical role in establishing a diagnosis of dysphagia (Table 31-6). A detailed history can elucidate the proper diagnosis in some dysphagic adults and is an important first step in the evaluation process.
-
-![Table 31-5](hazzard8e_ch31_table-31-5_p446.webp)
-
-*TABLE 31-5 ■ MECHANISMS BY WHICH COMMON MEDICATIONS CONTRIBUTE TO DYSPHAGIA*
-
-Dysphagia may present in a more subtle fashion, without symptoms, but with recurring exacerbations of an underlying disease such as chronic obstructive pulmonary disease.
+Medical history plays a critical role in establishing a diagnosis of dysphagia (Table 31-6). A detailed history can elucidate the proper diagnosis in some dysphagic adults and is an important first step in the evaluation process. Dysphagia may present in a more subtle fashion, without symptoms, but with recurring exacerbations of an underlying disease such as chronic obstructive pulmonary disease.
 
 Patients may initially complain of difficulty swallowing liquids, solid food, or pills. Caregivers or nursing personnel may note such difficulties experienced by the patient including “pocketing” of pills within the oral cavity. The patient may report more effort needed while eating. The patient or the patient’s observant family members may complain of the increased time needed to complete a meal. The patient or the practitioner may identify weight loss without any other localizing explanation. However, clinicians must distinguish these dysphagia or aspiration symptoms from a myriad of other common health problems that may mimic dysphagia in older adults. For example, in frail individuals, depression or early Parkinsonism may be manifested solely by weight loss and slowed eating. Without a complete history, these patients may be sent for a dysphagia work-up before an attempt is made to manage their “root problem.”
 
-Symptoms of esophageal dysphagia include food “hanging up” behind the sternum, neck pain, chest pain, and heartburn. A specific problem with solid food dysphagia suggests a mechanical obstruction. If the symptoms are intermittent, a lower esophageal ring may be present. If the symptoms are progressive, a peptic stricture or carcinoma is more likely.
+Symptoms of esophageal dysphagia include food “hanging up” behind the sternum, neck pain, chest pain, and heartburn. A specific problem with solid food dysphagia suggests a mechanical obstruction. If the symptoms are intermittent, a lower esophageal ring may be present. If the symptoms are progressive, a peptic stricture or carcinoma is more likely. If there are difficulties in ingesting solids and liquids, a neuromuscular or dysmotility etiology must be considered.
 
 <a id="p447"></a>**[p. 447]**
 
 ![Table 31-6](hazzard8e_ch31_table-31-6_p447.webp)
 
 *TABLE 31-6 ■ HISTORICAL DATA USED FOR CLINICAL DIAGNOSIS OF DYSPHAGIA*
-
-If there are difficulties in ingesting solids and liquids, a neuromuscular or dysmotility etiology must be considered.
 
 ## SCREENING ACROSS A CONTINUUM OF CARE SETTINGS
 
@@ -236,23 +230,19 @@ A major function of the swallowing team is to perform a thorough assessment of t
 
 The clinical evaluation is noninstrumental and although often referred to as a “bedside” procedure can be performed in a variety of environmental settings including an outpatient office. It usually involves four types of assessment: (1) history taking; (2) speech and voice assessment; (3) oropharyngeal sensorimotor assessment; and (4) performance on trial swallows. The specific methods and measures preferred and most frequently used by clinicians when working with dysphagia of neurogenic origin, which is frequently the case in older patients, are shown in Table 31-7.
 
-Although a noninstrumental assessment provides a breadth of information, it can only increase the suspicion of aspiration through findings such as increased secretions or a wet and/or gurgly voice quality. Given the possibility of silent aspiration as a result of decreased cognition or diminished sensation in older people, coughing and throat clearing, which are the characteristic signs of aspiration, may be absent. To rule out aspiration with an acceptable level of confidence, an instrumental assessment is often necessary. Moreover, effective dysphagia intervention relies on an accurate diagnosis of the specific pathophysiology. That is, the underlying movement disorder that results in disordered bolus flow in terms of direction, duration, and clearance, must be defined and remediated in order to eliminate or minimize the dysphagia. Most frequently, instrumental methods are necessary to clarify the aspects of the swallowing sequence that must be modified to effect safe and efficient bolus flow. Although clinicians must pursue a complete oropharyngeal and esophageal assessment of many dysphagic patients, this section focuses on oropharyngeal dysphagia, and the reader is referred to Chapter 85 for a discussion of esophageal disorder.
-
-### Instrumental Examination
-
-<span id="ch31-videofluoroscopy"></span>**Oropharyngeal videofluoroscopic swallowing evaluation** An oropharyngeal videofluoroscopic swallowing evaluation, or Modified Barium Swallow (MBS) study, is most commonly used to assess the integrity of the oropharyngeal anatomy, swallowing physiology, and bolus flow. Structural abnormalities and mucosal lesions are identified by the barium that is swallowed and used to outline the soft tissue structures it passes. Perhaps the two greatest strengths of the videofluoroscopic swallow evaluation are that the swallow is recorded in motion and preserved digitally or on videotape for replay. This method permits viewing of the dynamic swallow. All oropharyngeal structures can be examined with regard to their contribution to the coordinated (or uncoordinated) swallow in terms of timing and range of motion. Their impact on bolus flow is made apparent.
-
 ![Table 31-7](hazzard8e_ch31_table-31-7_p448.webp)
 
 *TABLE 31-7 ■ CLINICAL AND BEDSIDE SWALLOWING METHODS AND MEASURES*
 
-Therefore, the specific pathophysiology and its impact on bolus flow are clarified and can be targeted for treatment.
+Although a noninstrumental assessment provides a breadth of information, it can only increase the suspicion of aspiration through findings such as increased secretions or a wet and/or gurgly voice quality. Given the possibility of silent aspiration as a result of decreased cognition or diminished sensation in older people, coughing and throat clearing, which are the characteristic signs of aspiration, may be absent. To rule out aspiration with an acceptable level of confidence, an instrumental assessment is often necessary. Moreover, effective dysphagia intervention relies on an accurate diagnosis of the specific pathophysiology. That is, the underlying movement disorder that results in disordered bolus flow in terms of direction, duration, and clearance, must be defined and remediated in order to eliminate or minimize the dysphagia. Most frequently, instrumental methods are necessary to clarify the aspects of the swallowing sequence that must be modified to effect safe and efficient bolus flow. Although clinicians must pursue a complete oropharyngeal and esophageal assessment of many dysphagic patients, this section focuses on oropharyngeal dysphagia, and the reader is referred to Chapter 85 for a discussion of esophageal disorder.
 
-An oropharyngeal videofluoroscopic swallow study is not designed simply to determine if a patient is aspirating or even why a patient is aspirating or retaining residue. It is designed also to assist a clinician in determining if a patient can safely receive oral nourishment and allows for trials of proposed interventions to maximize efficacy and safety. During the study, the clinician often varies bolus characteristics sufficiently to be able to offer a diet recommendation (such as thickened liquid or semisolid). Additional recommendations may be simple postural adjustments,
+### Instrumental Examination
+
+<span id="ch31-videofluoroscopy"></span>**Oropharyngeal videofluoroscopic swallowing evaluation** An oropharyngeal videofluoroscopic swallowing evaluation, or Modified Barium Swallow (MBS) study, is most commonly used to assess the integrity of the oropharyngeal anatomy, swallowing physiology, and bolus flow. Structural abnormalities and mucosal lesions are identified by the barium that is swallowed and used to outline the soft tissue structures it passes. Perhaps the two greatest strengths of the videofluoroscopic swallow evaluation are that the swallow is recorded in motion and preserved digitally or on videotape for replay. This method permits viewing of the dynamic swallow. All oropharyngeal structures can be examined with regard to their contribution to the coordinated (or uncoordinated) swallow in terms of timing and range of motion. Their impact on bolus flow is made apparent. Therefore, the specific pathophysiology and its impact on bolus flow are clarified and can be targeted for treatment.
+
+An oropharyngeal videofluoroscopic swallow study is not designed simply to determine if a patient is aspirating or even why a patient is aspirating or retaining residue. It is designed also to assist a clinician in determining if a patient can safely receive oral nourishment and allows for trials of proposed interventions to maximize efficacy and safety. During the study, the clinician often varies bolus characteristics sufficiently to be able to offer a diet recommendation (such as thickened liquid or semisolid). Additional recommendations may be simple postural adjustments, such as tucking the chin, which are shown under fluoroscopy to improve direction or efficiency of bolus flow.
 
 <a id="p449"></a>**[p. 449]**
-
-such as tucking the chin, which are shown under fluoroscopy to improve direction or efficiency of bolus flow.
 
 Although videofluoroscopy is the instrumental method most commonly used to assess swallowing, it is limited in the following ways:
 
@@ -280,11 +270,9 @@ Traditionally, interventions for dysphagia in older patients are compensatory in
 
 **Postural adjustments** Postural adjustments are relatively simple to teach to a patient, require little effort to employ, and can eliminate misdirection of bolus flow through biomechanical adjustment. A general postural rule for facilitating safe swallowing is to eat in an upright posture so that the vertical phase of the oropharyngeal swallow capitalizes on gravitational forces at work. For patients with hemiparesis, a common strategy is a head turn toward the hemiparetic side, effectively closing off that side to bolus entry and facilitating bolus transit through the nonparetic pharyngeal channel. If the pathophysiologic condition is the uncoupling of the oral from the pharyngeal phase of the swallow, a simple chin tuck (45 degrees) reduces the speed of bolus passage, thereby giving the neural system time to initiate the pharyngeal and airway protection events prior to bolus entry.
 
-**Food and liquid rate and amounts** Although we live in a “fast food” society, older individuals and especially those with
-
 <a id="p450"></a>**[p. 450]**
 
-dysphagia take longer to eat. Eating an adequate amount of food becomes a challenge not only because of the increased time required to do so but also because fatigue frequently becomes an issue. Typically, smaller amounts per swallow are less likely to enter or block the airway, but in individuals who experience a sensory loss in the mouth or throat, larger amounts of food or liquid may be necessary to trigger a swallow. To promote a safe, efficient swallow in most individuals with swallowing and chewing difficulties, the following recommendations are useful:
+**Food and liquid rate and amounts** Although we live in a “fast food” society, older individuals and especially those with dysphagia take longer to eat. Eating an adequate amount of food becomes a challenge not only because of the increased time required to do so but also because fatigue frequently becomes an issue. Typically, smaller amounts per swallow are less likely to enter or block the airway, but in individuals who experience a sensory loss in the mouth or throat, larger amounts of food or liquid may be necessary to trigger a swallow. To promote a safe, efficient swallow in most individuals with swallowing and chewing difficulties, the following recommendations are useful:
 
 - Eat slowly and allow enough time for a meal.
 - Do not eat or drink when rushed or tired.
