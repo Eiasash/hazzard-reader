@@ -19,9 +19,9 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Setting and perception.** Arrange a quiet, private conversation with seats and minimal interruptions. Ask whom the patient wants present. Before explaining a new diagnosis, ask what the patient understands and listen for a misunderstanding that might make the news hard to interpret (pp. 1101–1102).
 
-**Invitation and knowledge.** Ask how much detail the patient wants and whether someone else should receive information. Give a brief warning that difficult news is coming, use plain language, and pause. A request from a daughter to withhold a diagnosis warrants a conversation about her concerns and a separate inquiry about the patient's preference. Most people in the dementia-disclosure studies wanted to know their diagnosis, including 85% of cognitively impaired respondents. That proportion cannot tell you what an individual wants (pp. 1101–1102).
+**Invitation and knowledge.** Ask how much detail the patient wants and whether someone else should receive information. Give a brief warning that difficult news is coming, use plain language, and pause. A request from a daughter to withhold a diagnosis warrants a conversation about her concerns and a separate inquiry about the patient's preference. Most people in the dementia-disclosure systematic review wanted to know if they had dementia, including 91% of cognitively intact and 85% of cognitively impaired respondents. That proportion cannot tell you what an individual wants (pp. 1101–1102).
 
-**Emotions and strategy.** Name and acknowledge the response before giving more information. End with a summary, questions and a concrete next step. In May 2024 Q67, the final S appears as “Strategy”; the table expands it to strategy and summary. A promise to tell the patient later leaves that last step unfinished (p. 1102, Table 72-3).
+**Emotions and strategy.** Name and acknowledge the response before giving more information. End with a summary, questions and a concrete next step. The final S stands for strategy and summary—summarizing the conversation, answering questions, and developing a clear plan for what comes next. A promise to tell the patient later leaves that last step unfinished (p. 1102, Table 72-3).
 
 ## Israeli context — החלטות רפואיות, סוף החיים ותיעדוף
 
@@ -55,7 +55,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 <span data-practice-ids="mcq-494727bd6d0b833fa37bea32" data-reader-metadata="exam"></span>
 
-**ההצעה הישראלית משנת 2020.** בהמלצות הוועדה למצב של מחסור קיצוני נבחנו התפקוד לפני המחלה ומחלות הרקע. רק במועמדים דומים בשני ההיבטים הוצע להיעזר גם בגיל ביולוגי. הוועדה לא הציעה גיל כרונולוגי כתנאי לפסילה, והדגישה שימשיכו טיפול אישי ומקל גם במטופל שלא יקבל הנשמה. זו ההצעה ההיסטורית שנבחנה בשאלה. Hazzard דן בנפרד בשיקולי צדק, במניעת אפליה ובצוות תיעדוף שאינו הצוות המטפל (עמ׳ 1109–1110). [המאמר המקורי, Specific Triage Criteria, ותרשים 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7272988/).
+**ההצעה הישראלית משנת 2020.** בהמלצות הוועדה למצב של מחסור קיצוני נבחנו התפקוד לפני המחלה ומחלות הרקע. רק במועמדים דומים בשני ההיבטים הוצע להיעזר גם בגיל ביולוגי. הוועדה לא הציעה גיל כרונולוגי כתנאי לפסילה, והדגישה שימשיכו טיפול אישי ומקל גם במטופל שלא יקבל הנשמה. Hazzard דן בנפרד בשיקולי צדק, במניעת אפליה ובצוות תיעדוף שאינו הצוות המטפל (עמ׳ 1109–1110). [המאמר המקורי, Specific Triage Criteria, ותרשים 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7272988/).
 
 ### בטיחות בנהיגה וחובת הדיווח בישראל
 
@@ -67,7 +67,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Start with the patient’s voice.** When a decision must be made for someone else, identify the authorized surrogate, check for prior instructions and ask what mattered to the patient. Known wishes guide substituted judgment. When they are unknown, compare the probable benefits and burdens in the patient’s best interests. Relatives often experience distress when asked to choose a procedure without an explanation of its probable outcome. A clinician can offer a recommendation grounded in the patient’s goals (pp. 1102–1103).
 
-**Make “everything” concrete.** Would dialysis make it possible to get home, or might it mean permanent nursing care and three trips a week for treatment? Would a feeding tube be temporary, and what would recovery have to look like for longer treatment to be worthwhile? In advanced illness an antibiotic can prolong life yet add adverse effects, resistant organisms or discomfort. Discuss symptom relief under either choice. In the chapter’s US ethics framework, withholding and withdrawing unwanted treatment have the same ethical standing. Israeli law distinguishes continuous treatment from the start of a new cycle (p. 1103).
+**Make “everything” concrete.** Would dialysis make it possible to get home, or might it mean permanent nursing care and three trips a week for treatment? Would a feeding tube be temporary, and what would recovery have to look like for longer treatment to be worthwhile? In some patients with advanced serious illness, antimicrobials carry substantial risks and burdens—including resistant organisms, *C. difficile* infection, and, in one prospective study of advanced dementia and pneumonia, increased discomfort—while studies conflict on whether antibiotics provide symptomatic benefit in advanced dementia. Discuss symptom relief under either choice. In the chapter’s US ethics framework, withholding and withdrawing unwanted treatment have the same ethical standing. Israeli law distinguishes continuous treatment from the start of a new cycle (p. 1103).
 
 ## Relief of refractory suffering
 
@@ -81,7 +81,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Driving and home safety.** A person with cognitive or visual impairment may rely on driving for social contact and groceries. Ask about functional change and medication effects, discuss alternatives, document counseling and check the applicable reporting law. The reporting examples in the chapter concern US jurisdictions. When cognitive decline affects household safety around firearms, ask about access and risk, involve the patient and family as appropriate, and plan safe storage or removal (pp. 1106–1108, Tables 72-5 and 72-6).
 
-**Sexual consent in long-term care.** Establish who is involved, what contact each person wants, their understanding of the activity and ability to refuse or stop, and any signs of coercion. Family may help identify preferences or risks. Consent to sexual activity must come from each participant. A facility can support privacy and safe contact while protecting residents from unwanted contact (pp1108–1109, Tables 72-7 and 72-8).
+**Sexual consent in long-term care.** Establish who is involved, what contact each person wants, their understanding of the activity and ability to refuse or stop, and any signs of coercion. Family may help identify preferences or risks. Consent to sexual activity must come from each participant. A facility can support privacy and safe contact while protecting residents from unwanted contact (pp. 1108–1109, Tables 72-7 and 72-8).
 
 **Resource allocation.** Under genuine scarcity, justice requires transparent criteria, an interdisciplinary triage team distinct from the treating team, and review of decisions. A fixed upper age cutoff misses individual variation in short-term prognosis. Long-term life-expectancy rules can penalize shorter life expectancy driven by social determinants of health, and a “life-years saved” rule withholds resources by age group rather than individual differences. Continue to ask what treatment the person wants, without pressuring anyone to decline care to free resources (pp. 1109–1110).
 
@@ -104,7 +104,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 - Palliative sedation is a last-resort response to refractory distress in terminal illness with comfort-focused goals, after interdisciplinary evaluation (p1105).
 - Sedation should be titrated to the minimum depth needed to relieve distress, last only for the actual or expected duration of symptoms, and be used when it is not expected to shorten life; existential suffering alone remains controversial and needs specialist assessment (pp1105–1106).
 
-**Safety, systems & exam traps**
+**Safety, systems & key clinical caveats**
 - Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (pp1098, 1106–1107).
 - Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097, p1100).
 - Under resource scarcity, use transparent allocation principles and triage committees; the chapter rejects excluding patients solely by age (pp1098, 1109–1110).
