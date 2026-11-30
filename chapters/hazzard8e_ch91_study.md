@@ -51,7 +51,7 @@ The trial population had enough fitness to enter a screening study, and very old
 
 A central tumor can obstruct a bronchus, producing cough, hemoptysis, dyspnea or recurrent pneumonia beyond the obstruction. Hoarseness or stridor can indicate effects on nearby structures. A superior sulcus tumor at the lung apex can cause shoulder or arm pain, brachial plexus dysfunction or Horner syndrome; a patient with prominent shoulder symptoms may not emphasize the chest. Distant spread may first become apparent through symptoms from brain, bone, liver, adrenal or contralateral lung. The clinical task is to distinguish effects of the primary lesion, regional invasion, distant metastasis and systemic tumor effects, since these lead to different tests and interventions (p1423–1424).
 
-Paraneoplastic syndromes can precede or dominate the pulmonary complaint. Hazzard specifically associates small-cell histology with inappropriate antidiuretic hormone secretion, ectopic Cushing syndrome and Lambert–Eaton myasthenic syndrome. In that item the combination of proximal weakness, difficulty rising and reduced reflexes in a patient with SCLC makes a neuromuscular junction disorder plausible. The additional keyed findings are orthostatic symptoms and dry mouth, indicating autonomic involvement. Antibodies to acetylcholine receptors point to a different junctional disorder; a thyroid clue or remote travel history fits the clinical pattern less well. The autonomic details come from the linked exam, while the tumor association is explicit in the chapter (p1424).
+Paraneoplastic syndromes can precede or dominate the pulmonary complaint. Hazzard specifically associates small-cell histology with inappropriate antidiuretic hormone secretion (SIADH), Cushing syndrome and Eaton–Lambert reverse myasthenia (Lambert–Eaton myasthenic) syndrome, and notes that hypercoagulability commonly leads to venous thromboembolic disease in advanced lung cancer (p1424).
 
 ### Use diagnostic tissue efficiently
 
@@ -63,7 +63,7 @@ Stage then guides treatment intent. In the book's eighth-edition Table 91-1, sta
 
 ### Local treatment and consolidation in NSCLC
 
-For potentially resectable early NSCLC, first ask whether the patient can tolerate the required extent of resection. Baseline lung function, comorbidity and ability to recover determine the clinical significance of an anatomically successful operation. The chapter describes lobectomy as a usual approach for fit patients and discusses more limited resections when reserve is insufficient. Stereotactic body radiation focuses a high dose on a defined primary over relatively few fractions, offering local control without a major operation for selected medically inoperable patients. A high local-control rate should not be equated with the same overall survival in populations with different surgical fitness (p1425).
+For potentially resectable early NSCLC, first ask whether the patient can tolerate the required extent of resection. Baseline lung function, comorbidity and ability to recover determine the clinical significance of an anatomically successful operation. The chapter prefers lobectomy for fit patients, noting that more limited resections (segmentectomy or wedge resection) are associated with increased local recurrence and decreased survival. Stereotactic body radiation focuses a high dose on a defined primary over relatively few fractions, offering local control without a major operation for selected medically inoperable patients. A high local-control rate should not be equated with the same overall survival in populations with different surgical fitness (p1425).
 
 > Current practice (not the book): In CALGB 140503, sublobar resection was noninferior to lobectomy for disease-free survival in selected patients with peripheral, node-negative NSCLC ≤2 cm after intraoperative nodal confirmation. In completely resected stage IB–IIIA NSCLC with an EGFR exon 19 deletion or exon 21 L858R mutation, ADAURA showed an overall-survival benefit from adjuvant osimertinib. [CALGB 140503, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10036605/) · [ADAURA, 2023](https://pubmed.ncbi.nlm.nih.gov/37272535/).
 
@@ -93,7 +93,7 @@ For nonsquamous tumors without an actionable driver, Table 91-3 illustrates a pl
 
 The atezolizumab, bevacizumab, carboplatin and paclitaxel row illustrates a different combination in nonsquamous disease. Bevacizumab adds bleeding, hypertension, proteinuria, thrombosis and wound-healing concerns to the burden of chemotherapy and immunotherapy. The immune component can produce pneumonitis, colitis, hepatitis, endocrinopathy, nephritis or, less commonly, myocarditis and myositis. Dyspnea, diarrhea, weakness or confusion during therapy therefore merit assessment of treatment toxicity alongside infection, other illness and tumor progression. The absence of routine cytotoxic chemotherapy does not make an immune or targeted regimen a low-burden default (p1427–1431).
 
-After initial control, maintenance therapy aims to prolong control at a tolerable cost. In the PARAMOUNT older subgroup, maintenance pemetrexed reduced risk of progression without demonstrating an overall-survival advantage in that subgroup. At relapse, options depend on prior treatment, reserve and goals; the book discusses docetaxel and the addition of ramucirumab, a VEGF-receptor antibody. Maintenance treatment, second-line therapy and treatment beyond objective progression are different decisions. Before each one, ask what symptomatic or time benefit is expected and which adverse effects could cost the patient independence (p1430–1431).
+After initial control, maintenance therapy aims to prolong control at a tolerable cost. In the PARAMOUNT older subgroup, maintenance pemetrexed reduced risk of progression without demonstrating an overall-survival advantage in that subgroup. At relapse, options depend on prior treatment, reserve and goals; the book discusses docetaxel and the addition of ramucirumab, a VEGF-receptor antibody. Maintenance treatment, second-line therapy and treatment beyond objective progression are different decisions. Before each one, ask what symptomatic or time benefit is expected and which adverse effects could cost the patient independence (p1431).
 
 ### Small-cell disease: limited field, extensive spread and relapse
 
@@ -114,7 +114,7 @@ In addition to the reported survival difference, depressive symptoms were less c
 ## Exam traps
 
 - A positive screening CT is not the same as a high probability of cancer after diagnostic evaluation; check the denominator of each false-positive statistic (p1422).
-- Hazzard associates Lambert–Eaton syndrome with SCLC; the 2026 related item cites Harrison and tests the accompanying autonomic features (p1424).
+- Small-cell lung cancer is associated with paraneoplastic SIADH, Cushing syndrome and Eaton–Lambert (Lambert–Eaton) myasthenic syndrome; do not conflate hypertrophic pulmonary osteoarthropathy with hypercalcemia in squamous cell carcinoma (p1424).
 - In PACIFIC, do not reverse the durvalumab and placebo progression-free survival medians as the printed sentence does (p1426).
 - High PD-L1 expression and a targetable driver are distinct results. Interpret them with histology and the population studied (p1427–1430).
 - A 20% relative reduction in lung cancer deaths in NLST is neither a positive scan's predictive value nor a survival gain for an individual (p1422).
@@ -169,7 +169,7 @@ In addition to the reported survival difference, depressive symptoms were less c
 
 **11. Which paraneoplastic syndromes suggest SCLC?**
 
-<details><summary>Answer</summary>SIADH, ectopic ACTH production causing Cushing syndrome, and Lambert–Eaton myasthenic syndrome (p1424).</details>
+<details><summary>Answer</summary>SIADH, Cushing syndrome, and Eaton–Lambert (Lambert–Eaton) myasthenic syndrome (p1424).</details>
 
 **12. What treatment backbone is described for limited-stage SCLC?**
 

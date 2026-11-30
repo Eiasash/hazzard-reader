@@ -16,7 +16,7 @@ Mark S. Lachs, Tony Rosen
 
 - Elder mistreatment is significantly underrecognized by clinicians and underreported to the authorities.
 
-#### Key Clinical Points
+#### Key Clinical Point
 
 1. Though researchers have described potential risk factors and are working to identify forensic markers associated with elder mistreatment, a high index of clinical suspicion in all encounters with geriatric patients and routine screening are currently the best tools physicians have to identify this often subtle geriatric syndrome.
 
@@ -49,9 +49,7 @@ Another challenge in conceptualizing and defining elder mistreatment is how to i
 
 ## EPIDEMIOLOGY
 
-However it is defined, elder mistreatment is common. Recent prevalence studies, conducted in different countries, suggest that as many as 10% of community-dwelling older adults suffer from abuse, neglect, or exploitation each year. Multiple smaller studies suggest that nearly 50% of dementia sufferers are victims of mistreatment by
-
-caregivers. Psychological/emotional abuse (4.6%–13%), financial mistreatment (3.5%–6.6%), and neglect (5.1%–5.4%) are most commonly reported, with physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) reported less frequently.
+However it is defined, elder mistreatment is common. Recent prevalence studies, conducted in different countries, suggest that as many as 10% of community-dwelling older adults suffer from abuse, neglect, or exploitation each year. Multiple smaller studies suggest that nearly 50% of dementia sufferers are victims of mistreatment by caregivers. Psychological/emotional abuse (4.6%–13%), financial mistreatment (3.5%–6.6%), and neglect (5.1%–5.4%) are most commonly reported, with physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) reported less frequently.
 
 Unfortunately, despite its frequency, research suggests that as few as 1 in 24 cases of elder mistreatment is identified by the authorities. Victims may be unable to report abuse due to isolation, severe illness, or dementia, or may be reluctant to report due to fear of reprisal, guilt, desire to protect the abuser, cultural beliefs, or fear of institutionalization. Many older adults who suffer from abuse endure it for years before having it discovered. For others, it may not be until after they have died that their morbidity and early death are considered to be due to abuse. Both of these scenarios lead to delays in identification and intervention.
 
@@ -70,9 +68,7 @@ facto or designated care providers to frail older adults and are, therefore, mor
 
 Studies suggest that women represent two-thirds of elder mistreatment victims. Also, in cultures where women have inferior social status, older women are at high risk of neglect through abandonment when they are widowed, and their property is seized. While current research suggests that older adults with lower socioeconomic status are at greater risk for mistreatment, studies evaluating race and ethnicity have been contradictory. A particularly contentious area has been spawned by the “dependency theory” of mistreatment, which holds that mistreatment occurs when the victim becomes inordinately dependent on the caregiver for a variety of medical and nonmedical needs. Again, studies show an inconsistent relationship between functional disability in an older adult and elder mistreatment. In fact, a more consistent finding in the literature is the converse—the perpetrator is often dependent on the older adult victim for financial support and housing. Characteristically, an adult child unable to achieve independence is reliant on the older person for these needs.
 
-Inconsistencies in findings from risk factor research may be related to the heterogeneous nature of elder mistreatment cases. Older adult protective services workers and clinicians experienced in elder mistreatment know that the term elder mistreatment subsumes many situations—abusive spousal relationships that have “aged,” caregivers to dementia patients who lash out in frustration, and physically abusive adult children with poorly managed mental health or substance abuse problems are but a few examples. Epidemiologic studies that attempt to discern risk factors without acknowledging this reality probably are measuring
-
-an “average” effect, thus possibly missing important sets of risk factors among subgroups of abused or neglected older populations.
+Inconsistencies in findings from risk factor research may be related to the heterogeneous nature of elder mistreatment cases. Older adult protective services workers and clinicians experienced in elder mistreatment know that the term elder mistreatment subsumes many situations—abusive spousal relationships that have “aged,” caregivers to dementia patients who lash out in frustration, and physically abusive adult children with poorly managed mental health or substance abuse problems are but a few examples. Epidemiologic studies that attempt to discern risk factors without acknowledging this reality probably are measuring an “average” effect, thus possibly missing important sets of risk factors among subgroups of abused or neglected older populations.
 
 Whatever risk factors are identified in previous and future research should not foster a complacency wherein an absence or paucity of such factors causes the clinician to lower his or her guard. Elder mistreatment crosses all ethnic and socioeconomic boundaries. A high index of clinical suspicion is critical for identification.
 
@@ -92,9 +88,7 @@ Discerning the underlying causes of elder mistreatment is essential in fashionin
 
 For a variety of reasons, the identification of elder mistreatment is one of the most difficult clinical challenges in geriatric medicine. First, many highly prevalent chronic diseases in older adults may have clinical manifestations that mimic abuse. If elder abuse is present, the clinician may ascribe those findings to chronic disease rather than family violence. Conversely, the clinician may erroneously attribute findings from another disease to elder mistreatment. Second, the setting in which an elder mistreatment evaluation occurs is often quite challenging. The assessment may be hurried (eg, the emergency department is the often-chaotic environment where acute injuries are evaluated). The presence of the suspected abuser only adds pressure to what is already likely to be a stressful encounter. The perpetrator, and also the victim, may have incentives to actively conceal the mistreatment from the clinician. Lastly, the competent identification and management of mistreatment may create significant additional work and propel the clinician into a world that he or she is likely to be unfamiliar with—a world that includes mandatory reporting statutes, adult protective service workers, and a criminal justice system with a vocabulary that is foreign to many medical professionals. Given these educational, emotional, and systemic obstacles, it is not surprising that elder mistreatment often is missed or unreported in the context of “customary care.” In fact, research suggests that only 1.4% of cases reported to Adult Protective Services (APS) come from physicians, and, in a survey of APS workers, of 17 occupational groups, physicians were among the least helpful in reporting abuse.
 
-Elder abuse forensics is a recent area of intense and growing focus. Of particular interest has been whether there are diagnostic and/or clinical signs and symptoms of abuse presentations, either during life or at autopsy, that are highly specific for elder mistreatment, as have been identified in child abuse (eg, shaken baby syndrome and bucket-handle metaphyseal fracture). Researchers have begun to search for physical injury patterns associated with abuse. Research has shown that physical abuse and assault-related injuries most commonly occur on the head/face, neck, and upper extremities. One study showed that, in comparison to other older adults, victims of physical abuse have bruises that are more often large (> 5 cm) and more commonly on the face, lateral right arm, or posterior torso. Physical abuse victims are much more likely than older adults presenting to the emergency department after a fall to have injuries to the left cheek/zygoma, neck, or ears. Additionally, physical elder abuse victims are more likely to have maxillofacial/dental/neck injuries combined with no
-
-injuries or their upper or lower extremity injuries. Medical and laboratory markers potentially suggestive of elder mistreatment have been suggested by experts, including malnutrition, dehydration, alterations in status of chronic illness, hypothermia/hyperthermia, rhabdomyolysis, and toxicologic findings, but these have not yet been systematically evaluated.
+Elder abuse forensics is a recent area of intense and growing focus. Of particular interest has been whether there are diagnostic and/or clinical signs and symptoms of abuse presentations, either during life or at autopsy, that are highly specific for elder mistreatment, as have been identified in child abuse (eg, shaken baby syndrome and bucket-handle metaphyseal fracture). Researchers have begun to search for physical injury patterns associated with abuse. Research has shown that physical abuse and assault-related injuries most commonly occur on the head/face, neck, and upper extremities. One study showed that, in comparison to other older adults, victims of physical abuse have bruises that are more often large (> 5 cm) and more commonly on the face, lateral right arm, or posterior torso. Physical abuse victims are much more likely than older adults presenting to the emergency department after a fall to have injuries to the left cheek/zygoma, neck, or ears. Additionally, physical elder abuse victims are more likely to have maxillofacial/dental/neck injuries combined with no injuries or their upper or lower extremity injuries *[sic]*. Medical and laboratory markers potentially suggestive of elder mistreatment have been suggested by experts, including malnutrition, dehydration, alterations in status of chronic illness, hypothermia/hyperthermia, rhabdomyolysis, and toxicologic findings, but these have not yet been systematically evaluated.
 
 Until rigorous research identifies reliable forensic markers, clinicians need to consider elder mistreatment in the differential diagnosis of many or most of the clinical presentations they encounter. Fractures may result from osteoporosis or force or both. Depression may be related to neurotransmitter imbalances or a hopeless abusive environment. Malnutrition may be the result of any number of chronic illnesses inexorably worsening, or from the withholding of sustenance.
 
@@ -123,9 +117,7 @@ Interview of the suspected abuser is a tricky and potentially dangerous undertak
 
 Elder abuse and neglect are morbid and mortal. Mistreatment is associated with adverse health outcomes for victims, including significant increases in emergency department usage, hospitalization, dementia, depression, and nursing home placement. Also, research has shown that mistreatment victims have a threefold risk of death compared to nonabused controls. Thus, intervention is critical.
 
-Unfortunately, there are no randomized trials of reasonable quality addressing interventions for elder mistreatment. The clinician confronted with a confirmed case
-
-of elder abuse is best served by a resourceful approach that combines experience, clinical judgment, and local resources. One developing trend is large interdisciplinary groups who convene regularly to discuss cases of mistreatment, not only for the purpose of planning intervention, but also to consider case-by-case forensics, cross train disciplines, and provide general support to one another in this difficult field. However, there is no evidence-based evaluation of this strategy.
+Unfortunately, there are no randomized trials of reasonable quality addressing interventions for elder mistreatment. The clinician confronted with a confirmed case of elder abuse is best served by a resourceful approach that combines experience, clinical judgment, and local resources. One developing trend is large interdisciplinary groups who convene regularly to discuss cases of mistreatment, not only for the purpose of planning intervention, but also to consider case-by-case forensics, cross train disciplines, and provide general support to one another in this difficult field. However, there is no evidence-based evaluation of this strategy.
 
 Whatever the approach to intervention, a dogmatic or algorithmic strategy to address all elder mistreatment cases is likely misguided. A rigid, inflexible approach ignores the enormous heterogeneity of the entity, including the type(s) of mistreatment being concurrently perpetrated, the underlying mechanisms, patient comorbidities, caregiver burden issues, and the available resources (both familial and community) that can be brought to bear on the issue. A more sensible approach may be the multipronged strategy increasingly used to treat other geriatric syndromes that have multifactorial etiologies. The paradigm may be a useful one in that elder mistreatment can be likened to geriatric syndromes. That is, there may be multiple “host” and environmental contributors; decompensation may be accelerated by other medical and social problems; and some of the contributors may be more remediable than others. The elder physical abuse victim with severe chronic obstructive pulmonary disease and an abusive schizophrenic child-caregiver will need an entirely different series of interventions than the spouse with progressive dementia who has suffered lifelong domestic violence that is now worsening.
 
@@ -142,9 +134,7 @@ The first step in confronting any confirmed case of family violence is ensuring 
 
 Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
-<span id="ch48-aps" data-reader-metadata="exam"></span>violence (Table 48-4). What are the specific steps the victim should take if the perpetrator of mistreatment becomes acutely violent? Options include calling the local police department, accessing shelters, emergency department use/hospital admission, or respite care in some evolved systems of long-term care. Additionally, in most states, cases of elder abuse must be reported to adult protective services agencies. This typically results in a home visit to adjudicate the veracity of such a report. State protective service agencies vary widely with respect to their caseloads and
-
-available resources; ideally a coordinated approach that brings to bear their expertise and resources in collaboration with the physician and multidisciplinary team produces the best response.
+<span id="ch48-aps" data-reader-metadata="exam"></span>violence (Table 48-4). What are the specific steps the victim should take if the perpetrator of mistreatment becomes acutely violent? Options include calling the local police department, accessing shelters, emergency department use/hospital admission, or respite care in some evolved systems of long-term care. Additionally, in most states, cases of elder abuse must be reported to adult protective services agencies. This typically results in a home visit to adjudicate the veracity of such a report. State protective service agencies vary widely with respect to their caseloads and available resources; ideally a coordinated approach that brings to bear their expertise and resources in collaboration with the physician and multidisciplinary team produces the best response.
 
 <span id="ch48-capacity" data-reader-metadata="exam"></span>The safety plan paradigm will have limited utility in many cases of elder mistreatment, however, because of victim frailty and/or cognitive impairment that limits the use of self-protective behaviors. Frequently, clinicians find themselves in the predicament of caring for an elder mistreatment victim who lacks capacity. In these cases, the
 
@@ -163,9 +153,7 @@ One of the most frustrating situations for professionals working with victims of
 
 In general, the physician who suspects elder abuse would do well to employ the same creative strategies he or she uses to manage a variety of clinical problems in older adults. There may be local social services agencies in the community who provide an array of services such as meals on wheels or friendly visit. These services could represent a new resource for the patient, but also additional “eyes and ears” to ascertain what the home situation is like. A local adult day care referral might also enable a more detailed ongoing evaluation of a client while decompressing a stressful caregiving situation. A financial management program for the patient with cognitive impairment can shed light on the possibility of financial exploitation. The physician need not diagnose elder abuse while these useful services are being proffered.
 
-Physicians should strive to provide trauma-informed care to potential elder abuse and neglect victims. This involves
-
-recognizing and being sensitive to the deep impact of stressful and traumatic experiences on a patient’s physical and mental health. Elder abuse or neglect, which may occur every day for years, may cause depression, anxiety, or post-traumatic stress disorder, as may other life experiences. Practicing trauma-informed care involves maximizing a victim’s choice and control and trying to minimize re-traumatization through treatment. Delivering trauma-informed care includes specific strategies: emphasizing the intention to maintain a patient’s privacy and confidentiality, asking permission before touching a potential victim, limiting how much a victim has to talk about the mistreatment, and avoiding words such as violence/abuse/neglect/mistreatment/criminal behavior if the victim does not initially conceive of what has occurred in this way. Physicians should also use a trauma-informed approach when treating cognitively impaired patients, as they may also be profoundly impacted by current or previous traumatic exposures.
+Physicians should strive to provide trauma-informed care to potential elder abuse and neglect victims. This involves recognizing and being sensitive to the deep impact of stressful and traumatic experiences on a patient’s physical and mental health. Elder abuse or neglect, which may occur every day for years, may cause depression, anxiety, or post-traumatic stress disorder, as may other life experiences. Practicing trauma-informed care involves maximizing a victim’s choice and control and trying to minimize re-traumatization through treatment. Delivering trauma-informed care includes specific strategies: emphasizing the intention to maintain a patient’s privacy and confidentiality, asking permission before touching a potential victim, limiting how much a victim has to talk about the mistreatment, and avoiding words such as violence/abuse/neglect/mistreatment/criminal behavior if the victim does not initially conceive of what has occurred in this way. Physicians should also use a trauma-informed approach when treating cognitively impaired patients, as they may also be profoundly impacted by current or previous traumatic exposures.
 
 ## SPECIAL SITUATIONS
 
@@ -185,51 +173,45 @@ Elder mistreatment is a prevalent problem with many potential manifestations. Th
 
 ## FURTHER READING
 
-Acierno R, Hernandez MA, Amstadter AB, et al. Prevalence
+Acierno R, Hernandez MA, Amstadter AB, et al. Prevalence and correlates of emotional, physical, sexual, and financial abuse and potential neglect in the United States: the National Elder Mistreatment Study. *Am J Public Health.* 2010;100:292–297.
 
-and correlates of emotional, physical, sexual, and financial abuse and potential neglect in the United States: the National Elder Mistreatment Study. Am J Public Health. 2010;100:292–297. Bonnie J, Wallace RB, eds. Elder Mistreatment: Abuse, Neglect,
+Bonnie J, Wallace RB, eds. *Elder Mistreatment: Abuse, Neglect, and Exploitation in an Aging America.* Washington, DC: National Academy of Sciences Press; 2003.
 
-and Exploitation in an Aging America. Washington, DC: National Academy of Sciences Press; 2003. Dong XQ. Elder abuse: systematic review and implications
+Dong XQ. Elder abuse: systematic review and implications for practice. *J Am Geriatr Soc.* 2015;63(6):1214–1238.
 
-for practice. J Am Geriatr Soc. 2015;63(6):1214–1238. Lachs MS, Pillemer KA. Elder abuse. Lancet. 2004;304:
+Lachs MS, Pillemer KA. Elder abuse. *Lancet.* 2004;304:1236–1272.
 
-1236–1272. Lachs MS, Pillemer KA. Elder abuse. N Engl J Med. 2015;
+Lachs MS, Pillemer KA. Elder abuse. *N Engl J Med.* 2015;373(20):1947–1956.
 
-373(20):1947–1956. Lachs MS, Teresi JA, Ramirez M, et al. The prevalence
+Lachs MS, Teresi JA, Ramirez M, et al. The prevalence of resident-to-resident elder mistreatment in nursing homes. *Ann Intern Med.* 2016;165(4):229–236.
 
-of resident-to-resident elder mistreatment in nursing homes. Ann Intern Med. 2016;165(4):229–236. Lachs MS, Williams C, O’Brien S, et al. Risk factors for
+Lachs MS, Williams C, O’Brien S, et al. Risk factors for reported elder abuse and neglect: a nine-year observational study. *Gerontologist.* 1997;37:469–474.
 
-reported elder abuse and neglect: a nine-year observational study. Gerontologist. 1997;37:469–474. Lachs MS, Williams CS, O’Brien S, et al. The mortality of
+Lachs MS, Williams CS, O’Brien S, et al. The mortality of elder mistreatment. *JAMA.* 1998;280:428–432.
 
-elder mistreatment. JAMA. 1998;280:428–432. Laumann EO, Leitsch SA, Waite LJ. Elder mistreatment in
+Laumann EO, Leitsch SA, Waite LJ. Elder mistreatment in the United States: prevalence estimates from a nationally representative study. *J Gerontol B Psychol Sci Soc Sci.* 2008;63(4):S248–S250.
 
-the United States: prevalence estimates from a nationally representative study. J Gerontol B Psychol Sci Soc Sci. 2008;63(4):S248–S250.
+Mosqueda L, Burnight K, Gironda MW, Moore AA, Robinson J, Olsen B. The abuse intervention model: a pragmatic approach to intervention for elder mistreatment. *J Am Geriatr Soc.* 2016;64(9):1879–1883.
 
-Mosqueda L, Burnight K, Gironda MW, Moore AA,
+National Center for Elder Abuse. *The Elder Justice Roadmap: A Stakeholder Initiative to Respond to an Emerging Health, Justice, Financial, and Social Crisis.* [https://www.justice.gov/file/852856/download](<https://www.justice.gov/file/852856/download>). Accessed June 3, 2021.
 
-Robinson J, Olsen B. The abuse intervention model: a pragmatic approach to intervention for elder mistreatment. J Am Geriatr Soc. 2016;64(9):1879–1883. National Center for Elder Abuse. The Elder Justice Roadmap: A Stakeholder Initiative to Respond to an Emerging Health, Justice, Financial, and Social Crisis. [https://www.justice.gov/file/852856/download](<https://www.justice.gov/file/852856/download>). Accessed June 3, 2021. Pillemer K, Burnes D, Riffin C, Lachs MS. Elder abuse:
+Pillemer K, Burnes D, Riffin C, Lachs MS. Elder abuse: global situation, risk factors, and prevention strategies. *Gerontologist.* 2016;56(Suppl 2):S194–205.
 
-global situation, risk factors, and prevention strategies. Gerontologist. 2016;56(Suppl 2):S194–205. Pillemer K, Finkelhor D. The prevalence of elder abuse: a
+Pillemer K, Finkelhor D. The prevalence of elder abuse: a random sample survey. *Gerontologist.* 1988;28:51–57.
 
-random sample survey. Gerontologist. 1988;28:51–57. Rosen T, LoFaso VM, Bloemen EM, et al. Identifying
+Rosen T, LoFaso VM, Bloemen EM, et al. Identifying injury patterns associated with physical elder abuse: analysis of legally adjudicated cases. *Ann Emerg Med.* 2020;76(3):266–276.
 
-injury patterns associated with physical elder abuse: analysis of legally adjudicated cases. Ann Emerg Med. 2020;76(3):266–276. Rosen T, Pillemer K, Lachs M. Resident-to-resident aggres-
+Rosen T, Pillemer K, Lachs M. Resident-to-resident aggression in long-term care facilities: an understudied problem. *Aggress Violent Behav.* 2008;13(2):77–87.
 
-sion in long-term care facilities: an understudied problem. Aggress Violent Behav. 2008;13(2):77–87. Under the Radar: New York State Elder Abuse Prevalence
-
-Study: Self-Reported Prevalence and Documented Case Surveys 2012. [https://ocfs.ny.gov/main/reports/Under%20the%20Radar%2005%2012%2011%20final%20report.pdf](<https://elderabuse.weill.cornell.edu/sites/default/files/undertheradar051211.pdf> "Original New York elder-abuse prevalence study, author-hosted copy"). Accessed June 3, 2021.
+Under the Radar: New York State Elder Abuse Prevalence Study: Self-Reported Prevalence and Documented Case Surveys 2012. [https://ocfs.ny.gov/main/reports/Under%20the%20Radar%2005%2012%2011%20final%20report.pdf](<https://elderabuse.weill.cornell.edu/sites/default/files/undertheradar051211.pdf> "Original New York elder-abuse prevalence study, author-hosted copy"). Accessed June 3, 2021.
 
 <a id="p727"></a>**[p. 727]**
 
-Wiglesworth A, Austin R, Corona M, et al. Bruising as a
+Wiglesworth A, Austin R, Corona M, et al. Bruising as a marker of physical elder abuse. *J Am Geriatr Soc.* 2009;57(7):1191–1196.
 
-marker of physical elder abuse. J Am Geriatr Soc. 2009; 57(7):1191–1196. Wiglesworth A, Mosqueda L, Burnight K, et al. Findings
+Wiglesworth A, Mosqueda L, Burnight K, et al. Findings from an elder abuse forensic center. *Gerontologist.* 2006;46:277–283.
 
-from an elder abuse forensic center. Gerontologist. 2006; 46:277–283.
-
-Yaffe MJ, Wolfson C, Lithwick M, Weiss D. Development
-
-and validation of a tool to improve physician identification of elder abuse: the Elder Abuse Suspicion Index (EASI). J Elder Abuse Negl. 2008;20:276–300.
+Yaffe MJ, Wolfson C, Lithwick M, Weiss D. Development and validation of a tool to improve physician identification of elder abuse: the Elder Abuse Suspicion Index (EASI). *J Elder Abuse Negl.* 2008;20:276–300.
 
 <a id="p728"></a>**[p. 728]**
 
@@ -237,7 +219,7 @@ and validation of a tool to improve physician identification of elder abuse: the
 
 <span id="ch48-il-interview" data-reader-metadata="exam"></span>**כשהמטופלת משתתקת בנוכחות המלווה.** פחד, אי־נוחות במחיצת המטפל וסירוב לדבר מצדיקים שיחה בפרטיות. הרופא בודק מיד, בשפת המטופלת וללא מלווים לפי שיקול דעתו. העובד הסוציאלי שומע את המעורבים ומתעד את הדברים. רושמים מה המטופלת אמרה ומה השתנה כשהמלווה יצא, בלי להסיק מזה לבדו מי פגע בה. [חוזר מנכ״ל 22/03, סעיפים 8.1–8.4 ונספח 1ב, עמ׳ 6 ו־8](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=8).
 
-<span id="ch48-il-report" data-reader-metadata="exam"></span>**מתי חלה חובת הדיווח של הצוות?** בודקים אם האדם יכול לדאוג לצורכי מחייתו, לבריאותו ולשלומו. גיל, מחלה או מוגבלות עשויים לפגוע ביכולת הזאת. כשבמסגרת התפקיד יש יסוד סביר לחשוב שאחראי עבר בחסר ישע עבירה מהמנויות בחוק, ובהן הזנחה, מדווחים בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה. מסבירים למטופל ומבקשים לשתפו. החובה אינה תלויה בהסכמתו. חוק העונשין, סעיפים 368א ו־368ד(ב),(ח), עמ׳ 57–58 בקובץ · [חוזר מנכ״ל 22/03, סעיף 8.5, עמ׳ 6](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=6).
+<span id="ch48-il-report" data-reader-metadata="exam"></span>**מתי חלה חובת הדיווח של הצוות?** בודקים אם האדם יכול לדאוג לצורכי מחייתו, לבריאותו ולשלומו. גיל, מחלה או מוגבלות עשויים לפגוע ביכולת הזאת. כשבמסגרת התפקיד יש יסוד סביר לחשוב שאחראי עבר בחסר ישע עבירה מהמנויות בחוק, ובהן הזנחה, מדווחים בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה. מסבירים למטופל ומבקשים לשתפו. החובה אינה תלויה בהסכמתו. חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד(ב),(ח) · [חוזר מנכ״ל 22/03, סעיף 8.5, עמ׳ 6](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=6).
 
 <span id="ch48-il-discharge" data-practice-ids="mcq-e8ba38432f0a33923c977eb3" data-reader-metadata="exam"></span>**הזנחה ותכנון השחרור.** כאשר טיפול חיוני לא ניתן בבית, בודקים מי אמור לספקו, מה החולה מסוגלת לעשות בעצמה ומי זמין לעזור. בחשד לפגיעה בידי האחראי לחסר ישע מפעילים את מסלול הדיווח. את השחרור מתאמים עם פקידת הסעד והצוות המטפל. הסכמת המטופלת לתיאום עם שירותי הרווחה בהמשך הטיפול נבדלת מחובת הדיווח הראשונית. [חוזר מנכ״ל 22/03, סעיפים 8.2–8.5 ו־10, עמ׳ 6, ונספח 1ד, עמ׳ 9](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=6).
 
