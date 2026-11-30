@@ -32,18 +32,32 @@ window.HazzardMemoryAids = (() => {
         }
         section.append(list);
       }
-      const citation = document.createElement('p'); citation.className = 'memory-aid-source';
-      const page=document.createElement('a');
-      page.href='?chapter='+chapter.replace(/s$/,'')+'#p'+String(aid.page).match(/\d+/)[0];
-      page.textContent='Hazzard 8e · printed p'+aid.page;citation.append(page);
-      section.append(citation);
-      if (aid.tested?.questionId) {
+      const pageMatch = aid.page ? String(aid.page).match(/\d+/) : null;
+      if (pageMatch) {
+        const citation = document.createElement('p'); citation.className = 'memory-aid-source';
+        const page = document.createElement('a');
+        page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
+        page.textContent = 'Hazzard 8e · printed p' + aid.page;
+        citation.append(page);
+        section.append(citation);
+      } else if (aid.source) {
+        const citation = document.createElement('p'); citation.className = 'memory-aid-source';
+        citation.textContent = aid.source;
+        section.append(citation);
+      }
+      const testedItems = Array.isArray(aid.tested) ? aid.tested.filter(t => t?.questionId) : (aid.tested?.questionId ? [aid.tested] : []);
+      if (testedItems.length) {
         const tested = document.createElement('p'); tested.className = 'memory-aid-source';
-        const question = document.createElement('a');
-        question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(aid.tested.questionId));
-        question.textContent = HazzardEvidence.label(aid.tested);
-        if (onStudyPage) question.addEventListener('click',()=>history.replaceState({...history.state,hazzardStudyMode:'notes',hazzardAidReturn:{scroll:document.querySelector('#readerScroll').scrollTop,question:aid.tested.questionId}},''));
-        tested.append('Tested: ', question); section.append(tested);
+        tested.append('Tested: ');
+        testedItems.forEach((item, i) => {
+          if (i) tested.append(' · ');
+          const question = document.createElement('a');
+          question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(item.questionId));
+          question.textContent = HazzardEvidence.label(item);
+          if (onStudyPage) question.addEventListener('click', () => history.replaceState({...history.state, hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}, ''));
+          tested.append(question);
+        });
+        section.append(tested);
       }
       if (aid.note) {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
