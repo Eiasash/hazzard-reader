@@ -29,10 +29,10 @@ window.HazzardStats=(()=>{
     const f=s.flags?.ok?s.flags.value.flags[q.id]:null;
     return !!(f?.hidden&&f.scopes.includes('chapter:'+chapter));
   }
-  function chapterMeasure(ch,evidence,m,lawIds=null){
-    const chKey=String(ch).replace(/s$/,'');
-    const ids=new Set((chKey==='law'&&lawIds?lawIds:HazzardEvidence.studyIds(evidence,chKey)).map(M().currentId));
-    const available=m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q)&&(ids.has(q.id)||(chKey!=='law'&&String(q.chapter)===chKey))&&!flaggedInChapter(m.s,q,chKey));
+  function chapterMeasure(ch,evidence,m,lawIds=null,articleIds=null){
+    const chKey=/^(?:\d+|law)s$/.test(String(ch))?String(ch).slice(0,-1):String(ch);
+    const ids=new Set((chKey==='law'&&lawIds?lawIds:chKey==='articles'&&articleIds?articleIds:HazzardEvidence.studyIds(evidence,chKey)).map(M().currentId));
+    const available=m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q)&&(ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(q.chapter)===chKey))&&!flaggedInChapter(m.s,q,chKey));
     const liveIds=new Set(m.questions.map(q=>q.id));
     const done=available.filter(q=>liveIds.has(q.id)&&m.answered(q));
     const clean=m.ready?done.filter(m.clean).length:0;
@@ -150,10 +150,10 @@ window.HazzardStats=(()=>{
   // Last-week cram: the same rank per chapter and for the Israeli law block (its Weak spots collection).
   // Scored rows (5+ answers) first, then the rest; the given exam-yield order breaks ties. Read fresh each call.
   async function cramOrder(ids){
-    const [{stats,evidence,law}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
+    const [{stats,evidence,law,articles}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
     if(!m.ready)throw Error('The answer record is unavailable.');
     const official=officialPool(m),live=new Set(m.questions.map(q=>q.id));
-    return ids.map((id,order)=>{const members=new Set((id==='law'?law||[]:HazzardEvidence.studyIds(evidence,id)).map(M().currentId));return weakMeasure(m,live,official.filter(q=>members.has(q.id)),{id,order});})
+    return ids.map((id,order)=>{const members=new Set((id==='law'?law||[]:id==='articles'?articles||[]:HazzardEvidence.studyIds(evidence,id)).map(M().currentId));return weakMeasure(m,live,official.filter(q=>members.has(q.id)),{id,order});})
       .sort((a,b)=>(b.answered>=5)-(a.answered>=5)||b.risk-a.risk||a.order-b.order);
   }
   function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';
@@ -202,7 +202,7 @@ window.HazzardStats=(()=>{
       host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+section('overview',"How you're doing",overview(m))+(weak?section('weak','Weak spots',weak):'')+(papers?disclosure('sittings','Exam sittings',papers):'')+(results?disclosure('simulations','Simulation and mock scores',results):'')+'</div>';
       groupFigures(host);host.onclick=null;dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
   }
-  async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():{stats:await files(),law:null},m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law);return count(r,r.total);}catch{return 'record unavailable';}}
+  async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
   return {get active(){return active;},open,close,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
 })();

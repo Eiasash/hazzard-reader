@@ -9,7 +9,7 @@ window.HazzardPracticeDirectory = (() => {
   const prepared=new Map(),memberships=new Map();
   function chapterIds(chapter){
     if(!memberships.has(chapter)){
-      const request=HazzardStudyHome.libraryStats().then(data=>new Set([...(data.evidence.currentChapters[chapter]||[]),...(chapter==='law'?data.law||[]:[])]))
+      const request=HazzardStudyHome.libraryStats().then(data=>new Set([...(data.evidence.currentChapters[chapter]||[]),...(chapter==='law'?data.law||[]:chapter==='articles'?data.articles||[]:[])]))
         .catch(error=>{memberships.delete(chapter);throw error;});
       memberships.set(chapter,request);
     }
@@ -93,10 +93,17 @@ window.HazzardPracticeDirectory = (() => {
     const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
     more.hidden=true;
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
-    const links=element('div','directory-tools');const link=(label,href)=>{const a=element('a','',label);a.href=href;links.append(a);};
+    const links=element('div','directory-tools');const link=(label,href)=>{const a=element('a','',label);a.href=href;links.append(a);return a;};
+    let startLink=null,filtersLink=null;
+    const syncLinks=()=>{
+      if(!filtersLink)return;
+      if(!resume)startLink.href='?chapter=bank&startPractice=1&source='+encodeURIComponent(kind);
+      filtersLink.href='?chapter=bank&openFilters=1&source='+encodeURIComponent(kind);
+    };
     if(chapter==='bank'){
-      link(resume?'Resume practice':'Start practice','?chapter=bank&practiceResume=1');
-      link('Practice filters','?chapter=bank&practiceResume=1&openFilters=1');
+      startLink=link(resume?'Resume practice':'Start practice',resume?HazzardMCQ.practiceURL():'?chapter=bank&startPractice=1&source='+encodeURIComponent(kind));
+      filtersLink=link('Practice filters','?chapter=bank&openFilters=1&source='+encodeURIComponent(kind));
+      syncLinks();
     }
     page.append(title,search,types);if(links.childElementCount)page.append(links);page.append(count,list,more);host.replaceChildren(page);
     const remember=()=>{
@@ -109,6 +116,7 @@ window.HazzardPracticeDirectory = (() => {
     const draw=async()=>{
       const ticket=++drawTurn;
       for(const b of types.children)b.setAttribute('aria-pressed',String(b.dataset.kind===kind));
+      syncLinks();
       try{
         if(term.trim()){count.textContent='Searching…';await prepareSearch(rows,term);}
         if(ticket!==drawTurn||signal.aborted)return;

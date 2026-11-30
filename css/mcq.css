@@ -138,8 +138,8 @@
 /* Plain, scrollable phone statistics; no chart runtime. */
 #statsViewport{position:absolute;inset:0;z-index:8;overflow:auto;background:var(--page);font-family:var(--ui);overscroll-behavior:contain;padding:48px 0 32px}
 .stats-page{max-width:760px;margin:auto;overflow-wrap:anywhere}
-.stats-section{scroll-margin-top:calc(var(--active-header-height,48px) + 8px);margin:var(--s3) 0;padding-top:var(--s2);border-top:1px solid var(--line,#ccc)}
-.stats-section article{padding:var(--s1) 0;border-bottom:1px solid var(--line,#ddd)}
+.stats-section{scroll-margin-top:calc(var(--active-header-height,48px) + 8px);margin:var(--s3) 0;padding-top:var(--s2);border-top:1px solid var(--rule)}
+.stats-section article{padding:var(--s1) 0;border-bottom:1px solid var(--rule)}
 .stats-section h3{margin:0;font-size:1em}.stats-section h2{margin:var(--s1) 0 var(--s2)}.stats-section p{margin:var(--s1) 0}
 .stats-actions,.mcq-confidence{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
 .stats-actions a,.stats-actions button{min-height:44px;display:inline-flex;align-items:center;padding:6px 10px;font:inherit}
@@ -222,7 +222,7 @@ a.stats-sitting{color:inherit;text-decoration:none;min-height:44px}a.stats-sitti
 /* The reader range marks and toolbar also annotate visible answer keys. */
 .mcq-explanation .hl-range[data-marked]{background:var(--mark-colour);color:var(--hl-ink);border-radius:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation .hl-range[data-answer-highlight]{cursor:pointer}
-body.mark-bar-open #mcqViewport{padding-bottom:calc(68px*var(--fs,1))}
+/* Floating #markBar never alters #mcqViewport geometry. */
 body.answer-mark-bar-open #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--answer-mark-bar-height,100px))}
 
 /* The live action row occupies flow space and follows the question viewport. */
@@ -324,7 +324,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #copy .exam-links a{text-decoration:underline;text-underline-offset:2px}
 #copy .exam-links :is(a,button):is(:focus-visible,:hover){background:var(--exam-soft);outline:1px solid var(--exam)}
 #copy .exam-count{display:inline;vertical-align:baseline;margin-inline-start:.3em;color:var(--accent)}
-#copy .exam-count .exam-count-toggle{display:inline-flex;width:auto;min-block-size:28px;min-inline-size:44px;padding:2px 4px;vertical-align:baseline;border:0;background:transparent;box-shadow:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
+#copy .exam-count .exam-count-toggle{display:inline-flex;width:auto;min-block-size:44px;min-inline-size:44px;padding:2px 4px;vertical-align:baseline;border:0;background:transparent;box-shadow:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
 #copy .exam-count .exam-count-toggle[aria-expanded=true]{background:var(--exam-soft)}
 .exam-count .exam-location-alias{display:inline-block;inline-size:0;block-size:0}
 :is(#copy,#tableViewer) .exam-count-list:not([hidden]){display:block;inline-size:100%;min-inline-size:0;margin-block:4px 8px;white-space:normal}

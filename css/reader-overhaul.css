@@ -59,8 +59,6 @@
   #reader .chapter-nav.endcap {grid-template-columns:minmax(0,1fr)}
   #reader .chapter-nav.endcap>button {grid-column:1;text-align:start}
   #reader .chapter-nav .nav-empty {display:none}
-  #reader.page:has(#copy.points-left) {padding-left:50px}
-  #reader.page:has(#copy.points-right) {padding-right:50px}
 }
 /* Chapter mode belongs to the chapter; dialogs and practice keep their own headers. */
 body:not(.nav-page-open):not(.flashcards-open) {

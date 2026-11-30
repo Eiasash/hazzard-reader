@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v372",
+      "date": "2026-11-30",
+      "changes": [
+        "Multi-tab highlight merge and freeze recovery, immediate auto-numbering and Restart at 1, tappable links inside marks, standalone Required articles view, keyboard and visual selection fixes in practice and exam simulations, pre-sized question images, and cold-load and offline caching improvements."
+      ]
+    },
+    {
       "version": "v371",
       "date": "2026-11-30",
       "changes": [

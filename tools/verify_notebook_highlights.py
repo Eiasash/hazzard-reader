@@ -17,7 +17,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 def check(notebook, root, output):
     storage = json.loads(notebook.read_text(encoding="utf-8"))["storage"]
     chapters = {key.split(":")[1]: json.loads(raw)
-                for key, raw in storage.items() if re.fullmatch(r"stage-a-highlights-v1:(?:\d+s?|laws?)", key)}
+                for key, raw in storage.items() if re.fullmatch(r"stage-a-highlights-v1:(?:\d+s?|laws?|articles)", key)}
     marks = json.loads(storage.get("hazzard-answer-highlights-v1", '{"items":{}}'))["items"]
     active = {key: mark for key, mark in marks.items() if not mark["removed"]}
     report = {"chapters": {}, "answers": {}, "failures": []}
@@ -52,7 +52,8 @@ def check(notebook, root, output):
                 if records:
                     page.locator('#appTabs [data-tab="notebook"]').click()
                     page.evaluate("()=>HazzardRouter.settled()")
-                    current = page.locator(f'details[data-notebook-chapter="{chapter.removesuffix("s")}"]')
+                    base_ch = chapter if chapter == "articles" else chapter.removesuffix("s")
+                    current = page.locator(f'details[data-notebook-chapter="{base_ch}"]')
                     if not current.evaluate("group=>group.open"):
                         current.locator(":scope > summary").click()
                     rows = current.locator(f'[data-notebook-view="{chapter}"] [data-notebook-mark]')

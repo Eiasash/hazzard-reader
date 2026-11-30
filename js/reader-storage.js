@@ -25,7 +25,7 @@ window.HazzardStorage = (() => {
   const REMOVALS_KEY='hazzard-removals-v1',REMOVALS_MAX=5000,REMOVALS_AGE=365*86400000;
   const emptyRemovals=()=>({version:1,bookmarks:{},generatedFlags:{},highlights:{}});
   const removalTimes=v=>isRecord(v)&&Object.values(v).every(at=>Number.isFinite(at)&&at>=0);
-  function validRemovals(v){return isRecord(v)&&v.version===1&&Object.keys(v).every(k=>['version','bookmarks','generatedFlags','highlights'].includes(k))&&removalTimes(v.bookmarks)&&removalTimes(v.generatedFlags)&&isRecord(v.highlights)&&Object.entries(v.highlights).every(([chapter,entries])=>/^(?:\d+s?|laws?|mock|bank)$/.test(chapter)&&removalTimes(entries)&&Object.keys(entries).every(k=>/^m:u\d+$/.test(k)||k.startsWith('r:')));}
+  function validRemovals(v){return isRecord(v)&&v.version===1&&Object.keys(v).every(k=>['version','bookmarks','generatedFlags','highlights'].includes(k))&&removalTimes(v.bookmarks)&&removalTimes(v.generatedFlags)&&isRecord(v.highlights)&&Object.entries(v.highlights).every(([chapter,entries])=>/^(?:\d+s?|laws?|articles|mock|bank)$/.test(chapter)&&removalTimes(entries)&&Object.keys(entries).every(k=>/^m:u\d+$/.test(k)||k.startsWith('r:')));}
   const bookmarkSignature=b=>JSON.stringify([b.chapter,b.unit??null,b.snippet??null,b.ratio]);
   const rangeSignature=m=>'r:'+JSON.stringify([m.text,m.prefix||'',m.suffix||'']);
   const addTime=m=>Number.isFinite(m?.at)?m.at:0;
@@ -81,12 +81,12 @@ window.HazzardStorage = (() => {
     valid=isRecord(value)&&value.version===1&&value.chapterId===key.slice('stage-a-highlights-v1:'.length)&&isRecord(value.marks)&&Object.entries(value.marks).every(([id,m])=>/^u\d+$/.test(id)&&validHighlight(m))
       &&(value.history===undefined||Array.isArray(value.history)&&value.history.every(m=>/^u\d+$/.test(m.id)&&validHighlight(m)))
       &&(value.ranges===undefined||isRecord(value.ranges)&&Object.entries(value.ranges).every(([id,m])=>/^r[\w-]*$/.test(id)&&validHighlight(m)&&(m.prefix===undefined||typeof m.prefix==='string')&&(m.suffix===undefined||typeof m.suffix==='string')));
-  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
+  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|articles|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
   else if(key===BOOKMARK_KEY)valid=Array.isArray(value)&&value.every(place);
   else if(key===MOCK_KEY)valid=progress(value)&&stringList(value.ids);
-  else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws)$/.test(id)&&progress(p)));
+  else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));
-  else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
+  else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws|articles):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
   else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value);
   else if(key===HazzardFlashcards.KEY)valid=HazzardFlashcards.valid(value);
   else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
@@ -222,6 +222,59 @@ window.HazzardStorage = (() => {
       return value;
     }catch{return null;}
   }
+  function cleanHighlightItem(m,allowBounds=false){
+    if(!isRecord(m)||!validHighlight(m))return null;
+    const copy={...m};
+    if(copy.number===null||copy.number===0||copy.number===false)delete copy.number;
+    if(allowBounds){
+      if(copy.prefix!==undefined&&typeof copy.prefix!=='string')delete copy.prefix;
+      if(copy.suffix!==undefined&&typeof copy.suffix!=='string')delete copy.suffix;
+    }
+    return copy;
+  }
+  function mergeHighlightStore(current,incoming){
+    const merged={...incoming,...current,version:1,chapterId:current.chapterId||incoming.chapterId,marks:{...(current.marks||{})}};
+    if(current.ranges||incoming.ranges)merged.ranges={...(current.ranges||{})};
+    if(current.history||incoming.history)merged.history=[...(current.history||[])];
+    const keepHistory=m=>{
+      if(merged.marks[m.id]?.text===m.text)return;
+      const history=merged.history??=[],i=history.findIndex(x=>x.id===m.id&&x.text===m.text);
+      if(i<0)history.push(m);else if(addTime(m)>addTime(history[i]))history[i]=m;
+    };
+    for(const [id,mark] of Object.entries(incoming.marks||{})){
+      if(!Object.hasOwn(merged.marks,id))merged.marks[id]=mark;
+      else{const old=merged.marks[id];if(addTime(mark)>addTime(old)){merged.marks[id]=mark;if(old.text!==mark.text)keepHistory({id,...old});}else if(old.text!==mark.text)keepHistory({id,...mark});}
+    }
+    for(const mark of incoming.history||[])keepHistory(mark);
+    for(const [id,mark] of Object.entries(incoming.ranges||{})){
+      const same=Object.keys(merged.ranges).find(k=>rangeSignature(merged.ranges[k])===rangeSignature(mark));
+      if(same!==undefined){if(addTime(mark)>addTime(merged.ranges[same]))merged.ranges[same]=mark;continue;}
+      let target=id,n=1;while(Object.hasOwn(merged.ranges,target))target=id+'-restored-'+n++;
+      merged.ranges[target]=mark;
+    }
+    return merged;
+  }
+  function repairHighlight(key,raw){
+    if(!raw)return null;
+    try{
+      const parsed=JSON.parse(raw);
+      if(!isRecord(parsed))return null;
+      const chapterId=key.slice('stage-a-highlights-v1:'.length);
+      const marks={},ranges={},history=[];
+      if(isRecord(parsed.marks))for(const [id,m] of Object.entries(parsed.marks)){
+        const clean=cleanHighlightItem(m,false);if(/^u\d+$/.test(id)&&clean)marks[id]=clean;
+      }
+      if(isRecord(parsed.ranges))for(const [id,m] of Object.entries(parsed.ranges)){
+        const clean=cleanHighlightItem(m,true);if(/^r[\w-]*$/.test(id)&&clean)ranges[id]=clean;
+      }
+      if(Array.isArray(parsed.history))for(const m of parsed.history){
+        const clean=cleanHighlightItem(m,false);if(clean&&/^u\d+$/.test(clean.id))history.push(clean);
+      }
+      const value={version:1,chapterId,marks,...(Object.keys(ranges).length?{ranges}:{}),...(history.length||Array.isArray(parsed.history)?{history}:{})};
+      validateNotebookValue(key,value);
+      return value;
+    }catch{return null;}
+  }
   function protect(key){
     const spec=protectedStore(key);if(!spec)return false;
     const raw=localStorage.getItem(key);
@@ -233,8 +286,15 @@ window.HazzardStorage = (() => {
     if(key===PLACE_KEY){
       const fixed=repairPlace(raw);
       if(fixed){
-        preserveUnreadable(key,raw);
-        localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;
+        try{preserveUnreadable(key,raw);}catch{}
+        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
+      }
+    }
+    if(highlightKey(key)){
+      const fixed=repairHighlight(key,raw);
+      if(fixed){
+        try{preserveUnreadable(key,raw);}catch{}
+        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
       }
     }
     if(unreadable.get(key)?.raw!==raw){
@@ -280,6 +340,19 @@ window.HazzardStorage = (() => {
     if(!protect(PLACE_KEY))return false;
     const row=await snapshotFor(PLACE_KEY);
     return row&&recoverPlace(row.storage[PLACE_KEY]);
+  }
+  async function recoverLocalHighlight(key){
+    if(!highlightKey(key)||!protect(key))return false;
+    const row=await snapshotFor(key);
+    if(!row||!validRaw(key,row.storage[key]))return false;
+    const blocked=unreadable.get(key);
+    try{preserveUnreadable(key,blocked.raw);}catch{}
+    const merged=mergeHighlightStore(blocked.value,JSON.parse(row.storage[key]));
+    validateNotebookValue(key,merged);
+    localStorage.setItem(key,JSON.stringify(merged));
+    unreadable.delete(key);
+    status.restored++;
+    return true;
   }
   async function restoreSnapshot(key){
     if(!protect(key))return;
@@ -398,7 +471,7 @@ window.HazzardStorage = (() => {
     const payload=JSON.stringify(storage),at=Date.now();
     if(payload===queuedPayload&&!preserveInvalid)return tail;
     queuedPayload=payload;
-    tail=tail.then(async()=>{
+    const writeRow=async()=>{
       if(!db)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
       const digest=await hash(storage);
       await new Promise((resolve,reject)=>{
@@ -408,7 +481,8 @@ window.HazzardStorage = (() => {
       });
       await indexSnapshots();
       status.snapshotAt=at;status.error='';notify();
-    }).catch(error=>{if(queuedPayload===payload)queuedPayload=null;status.error=error.message||'Automatic local snapshot failed.';notify();});
+    };
+    tail=tail.then(()=>navigator.locks?.request?navigator.locks.request(DB_NAME,writeRow):writeRow()).catch(error=>{if(queuedPayload===payload)queuedPayload=null;status.error=error.message||'Automatic local snapshot failed.';notify();});
     return tail;
   }
   const ready=(async()=>{
@@ -419,6 +493,9 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       const restoredKeys=new Set();
+      for(const key of [...unreadable.keys()]){
+        if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
+      }
       if(latest){
         status.snapshotAt=latest.at;if(queuedPayload===null)queuedPayload=JSON.stringify(latest.storage);
         // Restore only absent or invalid values. Valid empty marks/grades are
@@ -454,7 +531,11 @@ window.HazzardStorage = (() => {
       try{if(await recoverLocalPlace())dispatchEvent(new Event('hazzard-place-recovered'));}
       catch(error){status.error=error.message;}
     }
-    snapshot();
+    if(highlightKey(event.key)&&protect(event.key)){
+      try{if(await recoverLocalHighlight(event.key))dispatchEvent(new CustomEvent('hazzard-highlight-recovered',{detail:event.key}));}
+      catch(error){status.error=error.message;}
+    }
+    if(!document.hidden)snapshot();
   });
   return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
 })();
