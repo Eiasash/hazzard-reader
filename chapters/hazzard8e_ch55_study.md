@@ -6,7 +6,7 @@ Identify the task the person wants to regain, the help it requires and the barri
 
 ## Goals and functional evaluation
 
-**Five timed rises from a chair** test lower-extremity strength. <a href="?chapter=55#book-table-55-1">Table 55-1</a> links that attribute to walking and stair climbing. Gait speed measures dynamic performance, progressively narrower standing positions challenge static balance, and life-space records where the person actually moved in the preceding month (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
+**Five timed rises from a chair** test lower-extremity strength. <a href="?chapter=55#book-table-55-1">Table 55-1</a> links that attribute to walking and stair climbing. Gait speed assesses dynamic balance (and predicts falls, morbidity, and mortality), progressively narrower standing positions challenge static balance, and life-space records where the person actually moved in the preceding month (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
 
 SPPB (gait speed + chair stands + balance): worse scores → falls, NH placement, mortality; UAB Life-Space Assessment = mobility over the preceding month (<a href="?chapter=55#p820">p820</a>).
 
@@ -16,7 +16,7 @@ Barthel mobility items: **10** items scored **0/5/10/15** for a total potential 
 
 FIM has **18** items: **13** motor and **5** cognitive. Score each item from **1** (total assistance) to **7** (complete independence) ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15)).
 
-In the December 2021 Q56 exam table, transfers, walking and stairs rose from level 3 to **level 6** (modified independence). Problem-solving remained at **level 2** and memory rose only to level 3. The patient could do more physically while still needing supervision for safety and help with several self-care tasks ([FIM scoring note](?chapter=55#ch55-fim-safety)).
+Evaluate individual FIM items rather than only the total score when planning discharge: a patient whose transfers, walking, and stairs rise from level 3 to **level 6** (modified independence) while problem-solving remains at **level 2** and memory at **level 3** has gained physical mobility while still needing supervision for safety and assistance with self-care ([FIM scoring note](?chapter=55#ch55-fim-safety)).
 
 A diagnosis identifies the disease. A functional history identifies the task that has become difficult and the circumstances in which it fails. Two patients who cannot walk the same distance may be limited by dyspnea or by pain on loading a joint. The impairment, intervention and suitable destination can differ (<a href="?chapter=55#p818">p818</a>–<a href="?chapter=55#p820">820</a>).
 
@@ -26,7 +26,9 @@ Nagi model (1960s): active pathology → impairment → functional limitation �
 
 WHO ICF (2001): biopsychosocial — body functions/structures, activities, participation (<a href="?chapter=55#p818">p818</a>).
 
-**US Medicare inpatient rehabilitation** includes 24-hour rehabilitation nursing and generally **3 hours of therapy per day on at least 5 days/week**, or **15 hours in 7 consecutive days** in documented cases. Multiple therapy disciplines participate, including PT or OT (<a href="?chapter=55#p822">p822</a>; [CMS inpatient rehabilitation criteria](https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/inpatient-rehabilitation-hospitals)).
+**US Medicare inpatient rehabilitation** requires an interdisciplinary team of skilled nurses and therapists, daily physician visits, 24-hour rehabilitation nursing, a qualifying case mix (≥1 of 13 conditions such as stroke, burns, or neurologic disorders), and a **minimum of 3 hours of therapy daily** (<a href="?chapter=55#p822">p822</a>).
+
+> Current practice (not the book): CMS coverage generally specifies at least 3 hours of therapy per day on at least 5 days/week, or 15 hours over 7 consecutive days in documented cases, across multiple therapy disciplines including PT or OT — [CMS inpatient rehabilitation criteria](https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/inpatient-rehabilitation-hospitals).
 
 SNF: 24-hr nursing, no required minimum therapy intensity (<a href="?chapter=55#p822">p822</a>).
 
@@ -38,15 +40,15 @@ Home health ("homebound"): face-to-face encounter **within 90 days before or 30 
 
 A **pick-up walker** provides bilateral support on a stationary frame. The patient can unload a leg completely, which explains the choice before a unilateral amputee has a prosthesis. Lifting the frame for each step costs strength and coordination and slows gait (<a href="?chapter=55#p828">p828</a>, <a href="?chapter=55#book-table-55-5">Table 55-5</a>).
 
-A **two-wheeled walker** advances more easily and permits a smoother gait. Its fixed wheels make turns less smooth than a rollator's, but two wheels give more stability than four. The table lists Parkinson disease as a situation in which it may help. June 2023 described freezing and backward falls (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
+A **two-wheeled walker** advances more easily and permits a smoother gait. Its fixed wheels make turns less smooth than a rollator's, but two wheels give more stability than four. Table 55-5 lists deconditioning and Parkinson disease (where freezing and backward instability favor greater stability than a freely rolling four-wheeled frame) as situations in which it may be beneficial (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
 **<a href="?chapter=55#book-table-55-5">Table 55-5</a>** (<a href="?chapter=55#p828">p828</a>): power wheelchair needs cognitive ability to operate safely (controls don't require intact UEs) — may be beneficial in neurologic disease (high-level SCI, MS, ALS) or multiple-limb amputation; rollator is good for outside walking because of large wheels and has a seat for resting.
 
 A **four-wheeled rollator** turns easily, negotiates outdoor surfaces and provides a seat. For a patient limited by exertional dyspnea, the chance to sit and recover matters. The price of that mobility is less stability and the need to coordinate the hand brakes before sitting or standing (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
-A **straight cane** widens the base of support and provides sensory feedback through the hand. Advance the cane with the involved leg, holding it in the opposite hand. The June 2026 patient had left hip abductor weakness and needed minimal help with balance, making a single point in the right hand appropriate. A quad cane accepts more weight and can help in hemiparesis, but its heavier, wider base may catch the foot or fit poorly on a stair (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
+A **straight cane** widens the base of support and provides sensory feedback through the hand. Advance the cane with the involved leg, holding it in the opposite hand. For example, in mild left hip abductor weakness needing minimal balance assistance without major weight transfer, a single-point cane in the right hand is appropriate. A quad cane accepts more weight and can help in hemiparesis, but its heavier, wider base may catch the foot or fit poorly on a stair (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
-**Stairs reverse the sequence.** Ascend first with the uninvolved leg while the cane and involved leg support from below. Descend first with the cane and involved leg, keeping the stronger leg above to control lowering. For a right ankle fracture, identify which leg leads on descent (<a href="?chapter=55#p827">p827</a>).
+**Stairs reverse the sequence.** Ascend first with the uninvolved leg while the cane and involved leg support from below. Descend first with the cane and involved leg, keeping the stronger leg above to control lowering. For a right ankle fracture, the left (uninvolved) leg leads going up stairs, and the cane with the right (involved) leg leads going down (<a href="?chapter=55#p827">p827</a>).
 
 Interdisciplinary rehab team includes easily-forgotten members: chaplain/spiritual care provider (spiritual support to patient and family) and dietician (assesses nutritional status, alters diet to maximize nutrition) (**<a href="?chapter=55#book-table-55-4">Table 55-4</a>**, <a href="?chapter=55#p823">p823</a>).
 
@@ -64,13 +66,13 @@ The team should set a measurable activity goal with the patient and family. Exer
 
 ## Rehabilitation after fracture or surgery
 
-Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach. For a repaired hip fracture, fracture stability determines loading, and the chapter favors weight bearing as tolerated when feasible (<a href="?chapter=55#p832">p832</a>).
+Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach (<a href="?chapter=55#p832">p832</a>).
 
-After a **traditional posterolateral hip replacement**, crossing the legs, excessive flexion and rotating the leg may increase the risk of early dislocation. A raised toilet seat reduces the flexion required to sit down. May 2024 tested crossing the legs. Knee replacement calls for a different early task: controlling pain and swelling so that movement and quadriceps work can restore range (<a href="?chapter=55#p832">p832</a>).
+After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
 
 **PAD with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
 
-> **Current practice: Walking training for claudication.** supervised exercise alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks. [2024 ACC/AHA PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
+> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
 
 Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
 
@@ -82,7 +84,7 @@ Adapt the environment as well as the person. A bathing aid, an appropriate toile
 
 ### Cardiac rehabilitation and medical stability
 
-The patient in June 2023 had reduced ejection fraction but no active congestion. Exercise can address peripheral muscle conditioning as well as cardiovascular adaptations, reducing exercise intolerance and improving daily function. Hazzard calls for controlled fluid status and clinical stability for at least three to four weeks before starting exercise in heart failure. A remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
+In clinically stable heart failure with reduced ejection fraction and no active congestion, exercise induces peripheral and central adaptations (active-muscle vasodilation, decreased sympathetic activation, and higher peak cardiac output, heart rate, and stroke volume) that reduce exercise intolerance and improve daily function without adversely affecting left ventricular function. Hazzard calls for clinical stability with controlled fluid status for at least 3 to 4 weeks before starting exercise; a remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
 
 Heart failure: stable **at least 3 to 4 weeks** before starting; CR → **28%** lower mortality/hospitalization, **29%** lower death rate, peak VO2 **+15% to 30%**, symptoms/ADLs/well-being **+15% to 50%**; QoL gains seen as early as **2 months** (<a href="?chapter=55#p830">p830</a>).
 
@@ -96,19 +98,19 @@ Lower extremity amputation: **60% to 80%** get phantom limb pain; **~10%** of th
 
 ### Stroke recovery and readiness to participate
 
-In apraxia, the patient understands the instruction and has recovered strength but cannot execute a learned action ([Stroke Rehabilitation Clinician Handbook p15](?chapter=62#ch62-praxis)). A different pattern appears in [Figure 4](?chapter=bank&q=mcq-5323c51583402673a5d61738). Transfers and communication improved, while walking and stairs stayed at the lowest FIM score. A continuing weight-bearing restriction explains this pattern. The chart measures performance and does not identify the fracture.
+In apraxia, the patient understands the instruction and has recovered strength but cannot execute a learned action ([Stroke Rehabilitation Clinician Handbook p15](?chapter=62#ch62-praxis)). When tracking FIM profiles over time, substantial gains in transfers, self-care, and cognition alongside persistently minimal scores (level 1) in locomotion and stairs point to an ongoing physical restriction such as non-weight-bearing precautions (e.g., after an acetabular fracture) rather than cognitive or communicative failure.
 
-After stroke, inability to swallow safely and inability to communicate are separate barriers to rehabilitation. Aspiration can be silent in up to one-third of **patients with dysphagia**. Absence of coughing therefore cannot establish safe swallowing. The 2020 paper tested the denominator, alongside rates of incontinence, depression and shoulder pain (<a href="?chapter=55#p831">p831</a>).
+After stroke, inability to swallow safely and inability to communicate are separate barriers to rehabilitation. Aspiration can be silent in up to one-third of **patients with dysphagia**. Absence of coughing therefore cannot establish safe swallowing. Note the denominator: silent aspiration occurs in up to one-third of patients with dysphagia, not all stroke survivors (<a href="?chapter=55#p831">p831</a>).
 
 Bladder incontinence **50% to 70%** month 1, back to general-population levels by **6 months** (<a href="?chapter=55#p831">p831</a>).
 
 Shoulder pain **34% to 84%**; depression **15% to 70%** (<a href="?chapter=55#p831">p831</a>).
 
-When tone and motor control change in the hemiplegic shoulder, positioning protects the joint from subluxation and early range-of-motion work helps prevent contracture. Those are separate aims of the treatment in 2020 Q50. The page supports positioning without naming a particular sling (<a href="?chapter=55#p831">p831</a>).
+When tone and motor control change in the hemiplegic shoulder, proper positioning protects the joint from subluxation and early range-of-motion exercises help prevent contractures and spasticity; there is also some evidence that electrical stimulation can improve hemiplegic shoulder pain for up to 6 months after treatment (<a href="?chapter=55#p831">p831</a>).
 
 Stroke: rehab can begin as early as **24 to 48 hours** poststroke once the patient is medically stable (<a href="?chapter=55#p831">p831</a>).
 
-Cognitive impairment calls for an assessment of ability to learn and follow instructions. A reversible acute problem such as delirium can delay that assessment. June 2022 Q33 contrasts a patient who can follow simple commands with patients whose current illness or participation limits effective treatment. Establish what the patient could do before the event and reassess after stabilization (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
+Cognitive impairment calls for an assessment of ability to learn and follow instructions; it does not by itself exclude rehabilitation when a patient can follow simple commands (using existing skills and interventions that do not require carryover). Reversible acute conditions such as delirium, acute joint infection, or uncontrolled bony metastases delay referral until resolved — establish premorbid function and reassess after stabilization (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
 
 Strength: **60% to 80%** of max lifting ability; older beginners start at **~40% to 50%** (<a href="?chapter=55#p824">p824</a>).
 
@@ -196,7 +198,7 @@ At discharge, residual impairments can limit activity and expose the patient to 
 
 <details class="study-self-check" data-check-key="55s:recall-10"><summary>What therapy-intensity requirement distinguishes a Medicare-certified inpatient rehab facility from a skilled nursing facility?</summary>
 
-A US Medicare inpatient rehabilitation facility generally provides 3 hours of therapy on at least 5 days/week, or 15 hours over 7 consecutive days in documented cases. A skilled nursing facility has no equivalent fixed session-intensity requirement (<a href="?chapter=55#p822">p822</a>, CMS inpatient rehabilitation coverage criteria).
+Hazzard states that a Medicare-certified inpatient rehabilitation hospital provides intensive therapy with a minimum of 3 hours of therapy daily (plus daily physician visits, 24-hour rehab nursing, interdisciplinary team, and qualifying case mix), whereas a skilled nursing facility has no requirements for intensity or duration of therapy sessions (<a href="?chapter=55#p822">p822</a>). Under CMS coverage criteria, this is generally 3 hours/day on at least 5 days/week or 15 hours over 7 consecutive days in documented cases.
 
 </details>
 

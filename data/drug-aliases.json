@@ -13420,7 +13420,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "Biguanide Oral Agents • Metformin • Metformin ER Dose lines, in printed order • 500–"
+          "quote": "DISADVANTAGES Biguanide • Metformin • Metformin ER Oral • 500–1000",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -13437,7 +13439,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "Biguanide Oral Agents • Metformin • Metformin ER Dose lines, in printed order • 500–1000 mg BID • Max 2500 mg"
+          "quote": "Biguanide • Metformin • Metformin ER Oral • 500–1000 mg BID • Max",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
@@ -14467,7 +14471,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "Sulfonylureas Oral Glipizide ‖ 2.5–10 mg qd BID Glyburide ‖ 2.5–20 mg qd Glimepiride ‖ 1–4 mg qd Gliclazideᵃ"
+          "quote": "• Glipizide • Glyburide • Glimepiride • Gliclazidea",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -14479,7 +14485,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "Sulfonylureas Oral Glipizide ‖ 2.5–10 mg qd BID Glyburide ‖ 2.5–20 mg qd Glimepiride ‖ 1–4 mg qd Gliclazideᵃ ‖ 40 mg qd–160 mg BID •"
+          "quote": "• Glipizide • Glyburide • Glimepiride • Gliclazidea Oral • 2.5–10",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -14491,7 +14499,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "‖ 2.5–10 mg qd BID Glyburide ‖ 2.5–20 mg qd Glimepiride ‖ 1–4 mg qd Gliclazideᵃ ‖ 40 mg qd–160 mg BID • ↑ Insulin secretion from pancreatic"
+          "quote": "• Glyburide • Glimepiride • Gliclazidea Oral • 2.5–10 mg qd BID •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "israeliBrands": [
@@ -14657,7 +14667,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "‖ 2.5–20 mg qd Glimepiride ‖ 1–4 mg qd Gliclazideᵃ ‖ 40 mg qd–160 mg BID • ↑ Insulin secretion from pancreatic β-cells • ↓ Microvascular"
+          "quote": "Glimepiride • Gliclazidea Oral • 2.5–10 mg qd BID • 2.5–20 mg qd •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -14672,7 +14684,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "DPP-4 inhibitors Oral Sitagliptin ‖ 100 mg qd Saxagliptin ‖ 2.5 5 mg qd Vildagliptina ‖ 50"
+          "quote": "DPP-4 inhibitors • Sitagliptin • Saxagliptin • Vildagliptina",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -14684,7 +14698,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "DPP-4 inhibitors Oral Sitagliptin ‖ 100 mg qd Saxagliptin ‖ 2.5 5 mg qd Vildagliptina ‖ 50 mg qd BID Linagliptin"
+          "quote": "inhibitors • Sitagliptin • Saxagliptin • Vildagliptina • Linagliptin",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "israeliBrands": [
@@ -15473,7 +15489,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "DPP-4 inhibitors Oral Sitagliptin ‖ 100 mg qd Saxagliptin ‖ 2.5 5 mg qd Vildagliptina ‖ 50 mg qd BID Linagliptin ‖ 5 mg qd Alogliptinc"
+          "quote": "Sitagliptin • Saxagliptin • Vildagliptina • Linagliptin • Alogliptinc",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -15485,7 +15503,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "‖ 100 mg qd Saxagliptin ‖ 2.5 5 mg qd Vildagliptina ‖ 50 mg qd BID Linagliptin ‖ 5 mg qd Alogliptinc ‖ 25 mg qd • ↑ Insulin secretion"
+          "quote": "Saxagliptin • Vildagliptina • Linagliptin • Alogliptinc Oral • 100 mg",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "ocrAliases": [
@@ -15711,7 +15731,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "‖ 2.5 5 mg qd Vildagliptina ‖ 50 mg qd BID Linagliptin ‖ 5 mg qd Alogliptinc ‖ 25 mg qd • ↑ Insulin secretion (glucose-dependent)"
+          "quote": "• Linagliptin • Alogliptinc Oral • 100 mg qd • 2.5 5 mg",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "questionExclusions": [
@@ -15939,12 +15961,16 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "dose adjustment (sitagliptin, saxagliptin, alogliptin) • ? ↑ risk of pancreatitis • ? ↑ Heart failure hospitalization • Higher cost"
+          "quote": "Linagliptin • Alogliptinc Oral • 100 mg qd • 2.5 5 mg qd • 50 mg qd",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "DPP-4 inhibitors Oral Sitagliptin ‖ 100 mg qd Saxagliptin ‖ 2.5 5 mg qd Vildagliptina ‖ 50 mg qd BID Linagliptin ‖ 5"
+          "quote": "Linagliptin • Alogliptinc Oral • 100 mg qd • 2.5 5 mg qd • 50 mg qd",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "ocrAliases": [
@@ -15962,7 +15988,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "GLP-1 receptor agonists Injection Agents • Exenatide • Exenatide extended release • Liraglutide •"
+          "quote": "• Higher cost GLP-1 receptor agonists • Exenatide • Exenatide extended release •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ]
     },
@@ -15974,7 +16002,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "GLP-1 receptor agonists Injection Agents • Exenatide • Exenatide extended release • Liraglutide • Dulaglutide • Lixisenatide •"
+          "quote": "agonists • Exenatide • Exenatide extended release • Liraglutide",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
@@ -15996,7 +16026,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "• Exenatide • Exenatide extended release • Liraglutide • Dulaglutide • Lixisenatide • Semaglutide • Insulin glargine/lixisenatide"
+          "quote": "release • Liraglutide • Dulaglutide • Lixisenatide • Semaglutide",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
@@ -16060,7 +16092,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "• Exenatide extended release • Liraglutide • Dulaglutide • Lixisenatide • Semaglutide • Insulin glargine/lixisenatide • Insulin degludec"
+          "quote": "Liraglutide • Dulaglutide • Lixisenatide • Semaglutide • Insulin",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         }
       ],
       "israeliBrands": [
@@ -16112,12 +16146,16 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "extended release • Liraglutide • Dulaglutide • Lixisenatide • Semaglutide • Insulin glargine/lixisenatide • Insulin degludec/liraglutide"
+          "quote": "Dulaglutide • Lixisenatide • Semaglutide • Insulin glargine/",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "GLP-1 receptor agonists Injection Agents • Exenatide • Exenatide extended release • Liraglutide • Dulaglutide • Lixisenatid"
+          "quote": "Dulaglutide • Lixisenatide • Semaglutide • Insulin glargine/",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
@@ -16179,7 +16217,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "GLP-1 receptor agonists Injection Agents • Exenatide • Exenatide extended release • Liraglutide • Dulaglutide • Lixisenatid"
+          "quote": "• Semaglutide • Insulin glargine/ lixisenatide • Insulin",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",
@@ -16407,7 +16447,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "SGLT-2 inhibitors Oral Canagliflozin ‖ 100–300 mg qd Empagliflozin ‖ 10–25 mg qd Dapagliflozin"
+          "quote": "DISADVANTAGES SGLT-2 inhibitors • Canagliflozin • Empagliflozin •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -16424,7 +16466,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "SGLT-2 inhibitors Oral Canagliflozin ‖ 100–300 mg qd Empagliflozin ‖ 10–25 mg qd Dapagliflozin ‖ 5–10 mg qd Ertugliflozin"
+          "quote": "inhibitors • Canagliflozin • Empagliflozin • Dapagliflozin •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -16441,7 +16485,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "2 inhibitors Oral Canagliflozin ‖ 100–300 mg qd Empagliflozin ‖ 10–25 mg qd Dapagliflozin ‖ 5–10 mg qd Ertugliflozin ‖ 5–15 mg qd • ↓ Glucose"
+          "quote": "• Empagliflozin • Dapagliflozin • Ertugliflozin Oral •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ],
       "israeliBrands": [
@@ -16628,7 +16674,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "‖ 100–300 mg qd Empagliflozin ‖ 10–25 mg qd Dapagliflozin ‖ 5–10 mg qd Ertugliflozin ‖ 5–15 mg qd • ↓ Glucose reabsorption by the kidney"
+          "quote": "• Dapagliflozin • Ertugliflozin Oral • 100–300 mg qd •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ],
       "israeliBrands": [
@@ -16921,12 +16969,16 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "‖ 10–25 mg qd Dapagliflozin ‖ 5–10 mg qd Ertugliflozin ‖ 5–15 mg qd • ↓ Glucose reabsorption by the kidney • ↑ Urinary glucose excretion"
+          "quote": "• Ertugliflozin Oral • 100–300 mg qd • 10–25 mg qd • 5–10",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         },
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "SGLT-2 inhibitors Oral Canagliflozin ‖ 100–300 mg qd Empagliflozin ‖ 10–25 mg qd Dapagliflozin ‖ 5–10 mg qd Ertuglifl"
+          "quote": "• Ertugliflozin Oral • 100–300 mg qd • 10–25 mg qd • 5–10",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -16942,7 +16994,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Thiazolidinediones Oral Pioglitazone ‖ 15–45 mg qd Rosiglitazoneᵇ ‖ 2–8 mg qd or divided BID"
+          "quote": "(with meals) Thiazolidinediones • Pioglitazone • Rosiglitazoneb Oral •",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -16954,7 +17008,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Thiazolidinediones Oral Pioglitazone ‖ 15–45 mg qd Rosiglitazoneᵇ ‖ 2–8 mg qd or divided BID • ↑ Insulin sensitivity"
+          "quote": "• Pioglitazone • Rosiglitazoneb Oral • 15–45 mg qd • 2–8",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ],
       "israeliBrands": [
@@ -17164,7 +17220,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Oral Pioglitazone ‖ 15–45 mg qd Rosiglitazoneᵇ ‖ 2–8 mg qd or divided BID • ↑ Insulin sensitivity • Minimal hypoglycemia"
+          "quote": "• Rosiglitazoneb Oral • 15–45 mg qd • 2–8 mg qd or divided",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17177,7 +17235,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "α-Glucosidase inhibitors Oral Agents • Acarbose • Miglitol Dose lines, in printed order • 25–100 mg"
+          "quote": "• Higher cost α-Glucosidase inhibitors • Acarbose • Miglitol Oral • 25–100 mg TID",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17189,7 +17249,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "α-Glucosidase inhibitors Oral Agents • Acarbose • Miglitol Dose lines, in printed order • 25–100 mg TID with meals • 25–100"
+          "quote": "inhibitors • Acarbose • Miglitol Oral • 25–100 mg TID with meals",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ],
       "israeliBrands": [
@@ -17241,7 +17303,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Glucosidase inhibitors Oral Agents • Acarbose • Miglitol Dose lines, in printed order • 25–100 mg TID with meals • 25–100 mg TID with"
+          "quote": "• Acarbose • Miglitol Oral • 25–100 mg TID with meals • 25–100 mg",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17254,7 +17318,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Meglitinides Oral Repaglinide ‖ 0.5–4 mg QAC Nateglinide ‖ 60–120 mg QAC • ↑ Insulin secretion"
+          "quote": "• ? ↑ MI Meglitinides • Repaglinide • Nateglinide Oral • 0.5–4 mg",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17266,7 +17332,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Meglitinides Oral Repaglinide ‖ 0.5–4 mg QAC Nateglinide ‖ 60–120 mg QAC • ↑ Insulin secretion from pancreatic"
+          "quote": "• Repaglinide • Nateglinide Oral • 0.5–4 mg QAC • 60–120",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ],
       "israeliBrands": [
@@ -17337,7 +17405,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Meglitinides Oral Repaglinide ‖ 0.5–4 mg QAC Nateglinide ‖ 60–120 mg QAC • ↑ Insulin secretion from pancreatic β-cells • ↓ Postprandial"
+          "quote": "Repaglinide • Nateglinide Oral • 0.5–4 mg QAC • 60–120 mg QAC • ↑",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17350,7 +17420,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Amylin-like Injection Pramlintideᶜ ‖ 60–120 μg SC QAC • ↓ Glucagon secretion • Slows gastric"
+          "quote": "cost Amylin-like • Pramlintidec Injection • 60–120 μg SC QAC",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17362,7 +17434,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Amylin-like Injection Pramlintideᶜ ‖ 60–120 μg SC QAC • ↓ Glucagon secretion • Slows gastric emptying • ↑ Satiety"
+          "quote": "Amylin-like • Pramlintidec Injection • 60–120 μg SC QAC • ↓ Glucagon",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17375,7 +17449,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Bile acid sequestrant Oral Colesevelamᵈ ‖ 3750 mg qd (or 1875 mg BID) with meals • Unclear • ? ↓"
+          "quote": "• Higher cost Bile acid sequestrant • Colesevelamd Oral • 3750 mg qd (or 1875",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17387,7 +17463,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Bile acid sequestrant Oral Colesevelamᵈ ‖ 3750 mg qd (or 1875 mg BID) with meals • Unclear • ? ↓ Hepatic glucose"
+          "quote": "sequestrant • Colesevelamd Oral • 3750 mg qd (or 1875 mg BID) with",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17400,7 +17478,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Dopamine-2 agonist Oral Bromocriptine, immediate-release formᶜ ‖ 1.6–4.8 mg QAM • Modulates hypothalamic"
+          "quote": "• Higher cost Dopamine-2 agonist • Bromocriptine, immediate-release formc",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17412,7 +17492,9 @@
         {
           "chapter": "99",
           "page": 1578,
-          "quote": "Dopamine-2 agonist Oral Bromocriptine, immediate-release formᶜ ‖ 1.6–4.8 mg QAM • Modulates hypothalamic regulation"
+          "quote": "agonist • Bromocriptine, immediate-release formc Oral • 1.6–4.8 mg",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1578.png"
         }
       ]
     },
@@ -17559,7 +17641,9 @@
         {
           "chapter": "99",
           "page": 1577,
-          "quote": "• Semaglutide • Insulin glargine/lixisenatide • Insulin degludec/liraglutide 100/3.6 Dose lines, in printed order • 5–10 μg SC bid • 2 mg SC"
+          "quote": "• Insulin degludec/ liraglutide 100/3.6 Injection • 5–10 μg SC",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch99_table99-11_p1577.png"
         },
         {
           "chapter": "99",

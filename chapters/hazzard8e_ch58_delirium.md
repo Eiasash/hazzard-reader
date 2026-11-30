@@ -96,7 +96,7 @@ Major precipitating factors identified in validated predictive models include me
 
 In 30% or more of delirium cases, use of one or more specific medications contributes to its development. While medications often incite delirium, they are also the most common remediable cause of delirium. The most common culprit medications have psychoactive effects, such as sedative hypnotics, anxiolytics, narcotics, and medications with anticholinergic activity (Table 58-2). In previous studies, use of any psychoactive medication was associated with a fourfold increased risk of delirium; use of two or more psychoactive medications was associated with a fivefold increased risk. Sedative-hypnotic drugs are associated with a 3- to 12-fold increased risk of delirium; narcotics with a threefold risk; and anticholinergic drugs with a 5- to 12-fold risk. The incidence of delirium, similar to other adverse drug events, increases in direct proportion to the number of medications prescribed because of the effects of the medications themselves and the increased risk of drug–drug and drug–disease interactions. Suboptimal medication management, ranging from inappropriate use to overuse of psychoactive medications, occurs commonly in older adults, suggesting that many <a id="p883"></a>**[p. 883]** cases of delirium and related adverse drug events may be preventable.
 
-**Table 58-2 — Medications associated with inducing or worsening of delirium (american geriatrics society beers criteria, 2019)**  *(printed 883)*
+**Table 58-2 — Medications associated with inducing or worsening of delirium (American Geriatrics Society Beers Criteria, 2019)**  *(printed 883)*
 
 - <span id="ch58-muscarinic-drugs" data-reader-metadata="exam"></span>Anticholinergics (including antihistamines, antiparkinsonian agents, skeletal muscle relaxants, tricyclic antidepressants and paroxetine, antimuscarinics, antispasmodics, antiemetics including prochlorperazine and promethazine)
 - Antipsychotics (chronic and as-needed use)
@@ -271,7 +271,7 @@ The long-term care population represents a high-risk group for delirium, with a 
 
 ## Further Reading
 
-American Geriatrics Society 2019 Beers Criteria Update Expert Panel. American Geriatrics Society 2019 updated Beers criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2019;67;674–694.
+American Geriatrics Society 2019 Beers Criteria Update Expert Panel. American Geriatrics Society 2019 updated Beers criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2019;67:674–694.
 
 American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed. Washington, DC: American Psychiatric Association; 2013.
 

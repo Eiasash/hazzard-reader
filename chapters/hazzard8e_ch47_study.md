@@ -10,9 +10,9 @@ UI = any involuntary leakage of urine (<a href="?chapter=47#p699">p699</a>).
 
 Any UI in community-dwelling older adults: **~35%** of women, **~22%** of men (<a href="?chapter=47#p699">p699</a>).
 
-Daily UI: **~12%** of women, **~5%** of men (<a href="?chapter=47#p699">p699</a>).
+Daily UI (community-dwelling): **~12%** of women, **~5%** of men (<a href="?chapter=47#p699">p699</a>).
 
-First urge to void: **150–350 mL**; normal bladder capacity: **300–600 mL** (<a href="?chapter=47#p701">p701</a>).
+First urge to void (variable, generally): **150–350 mL**; normal bladder capacity: **300–600 mL** (<a href="?chapter=47#p701">p701</a>).
 
 <a href="?chapter=47#book-figure-47-1">Figure 47-1</a>
 
@@ -20,9 +20,9 @@ First urge to void: **150–350 mL**; normal bladder capacity: **300–600 mL** 
 
 ### Abrupt leakage and medication review
 
-**Distinguish three drug mechanisms by the story.** A new dry cough followed immediately by leakage suggests ACE-inhibitor–precipitated stress incontinence. Review enalapril and select an appropriate replacement. A person taking donepezil may instead develop frequency and irresistible urgency through increased cholinergic activity. Oxybutynin reduces detrusor contraction. New constipation, fullness and 380 mL remaining after a void point to retention, especially in a man with BPH. Stop the antimuscarinic and assess drainage. Reducing a necessary diuretic would not restore contraction (<a href="?chapter=47#p702">pp. 702</a>–<a href="?chapter=47#p705">705</a>, <a href="?chapter=47#book-table-47-4">Tables 47-4</a> and <a href="?chapter=47#book-table-47-5">47-5</a>).
+**Distinguish three drug mechanisms by the story.** A new dry cough followed immediately by leakage suggests ACE-inhibitor–precipitated stress incontinence. Review enalapril and select an appropriate replacement. A person taking donepezil may instead develop frequency and irresistible urgency through increased cholinergic activity. Oxybutynin reduces detrusor contraction. New constipation, suprapubic fullness and a high postvoid residual (eg, > 200 mL) point to retention, especially in a man with BPH. Stop the antimuscarinic and assess drainage. Reducing a necessary diuretic would not restore contraction (<a href="?chapter=47#p702">pp. 702</a>–<a href="?chapter=47#p704">704</a>, <a href="?chapter=47#p707">707</a>, <a href="?chapter=47#book-table-47-4">Tables 47-4</a> and <a href="?chapter=47#book-table-47-5">47-5</a>).
 
-**Identify increased production as well as a weak bladder.** Hyperglycemia can cause osmotic diuresis. Hypercalcemia, loop diuretics and nighttime mobilization of dependent edema may also produce more urine than the person can manage. Hypocalcemia was the exception in May 2024. Peripheral arterial disease was the exception in June 2025, which distinguished it from venous edema or fluid overload. Atrophic vaginitis produces local irritation, while a new access barrier or delirium can cause acute leakage despite previously effective continence (<a href="?chapter=47#p701">pp. 701</a>–<a href="?chapter=47#p703">703</a>, <a href="?chapter=47#book-table-47-3">Tables 47-3</a> and <a href="?chapter=47#book-table-47-4">47-4</a>).
+**Identify increased production as well as a weak bladder.** Hyperglycemia can cause osmotic diuresis. Hypercalcemia, loop diuretics and nighttime mobilization of dependent edema may also produce more urine than the person can manage. Hypercalcemia (not hypocalcemia) causes polyuria, and venous insufficiency with dependent edema or fluid overload (not peripheral arterial disease) drives nighttime mobilization of fluid. Atrophic vaginitis produces local irritation, while a new access barrier or delirium can cause acute leakage despite previously effective continence (<a href="?chapter=47#p701">pp. 701</a>–<a href="?chapter=47#p703">703</a>, <a href="?chapter=47#book-table-47-3">Tables 47-3</a> and <a href="?chapter=47#book-table-47-4">47-4</a>).
 
 Meds that worsen continence (<a href="?chapter=47#book-table-47-4">Table 47-4</a>, <a href="?chapter=47#p703">p703</a>): diuretics (polyuria), anticholinergics (retention/overflow), sedatives, narcotics, alpha-agonists (retention), alpha-blockers (urethral relaxation), cholinesterase inhibitors (frequency/urgency), **ACE inhibitors (cough → stress leakage)**, calcium channel blockers (may contribute to retention; edema → nocturia), gabapentin/pregabalin/glitazones (edema → nocturia).
 
@@ -38,7 +38,7 @@ Hazzard technically defines constipation as **fewer than three bowel movements p
 
 Causes listed (<a href="?chapter=47#book-table-47-15">Table 47-15</a>): fecal impaction, constipation, laxative overuse/abuse, neurologic disorders (dementia, stroke, spinal cord disease), colorectal disorders (diarrheal illness, diabetic autonomic neuropathy, rectal sphincter damage); hyperosmotic enteral feedings — diluting or slow continuous infusion is sometimes helpful (<a href="?chapter=47#p716">p716</a>).
 
-**Interpret urine testing in context.** Urinalysis can identify blood, glucose or evidence of inflammation during the evaluation of new symptoms. A clinically well resident with long-standing stable incontinence and leukocytes discovered on a routine test gains no benefit from antibiotics merely for pyuria or bacteriuria. Reassess for new localizing or systemic features if the clinical situation changes (<a href="?chapter=47#p705">p. 705</a>).
+**Interpret urine testing in context.** Urinalysis can identify blood, glucose or evidence of inflammation during the evaluation of new symptoms. A clinically well resident with long-standing stable incontinence and leukocytes discovered on a routine test gains no benefit from antibiotics merely for pyuria or bacteriuria. Reassess for new localizing or systemic features if the clinical situation changes (<a href="?chapter=47#p702">pp. 702</a>, <a href="?chapter=47#p705">705</a>).
 
 Stress: leak with ↑ intra-abdominal pressure (cough/laugh/exercise); urethral/pelvic-floor weakness.
 
@@ -54,7 +54,7 @@ High PVR ("overflow"): obstruction, acontractile bladder, or drug effect.
 
 **Pitfall.** When “overactive bladder” started on an antimuscarinic that then worsens with high PVR → stop the anticholinergic (drug-induced overflow), don't add another agent.
 
-**Pitfall.** Diarrhea with abdominal distension/reduced output in a demented elder → think fecal impaction (laxatives), not infection.
+**Pitfall.** Diarrhea with abdominal distension/reduced output in a demented elder → think fecal impaction (disimpaction/laxatives), not infection.
 
 ## Clinical evaluation
 
@@ -66,11 +66,11 @@ High PVR ("overflow"): obstruction, acontractile bladder, or drug effect.
 
 **Aging changes the likelihood of a finding.** Involuntary contractions occur in 40% to 75% of older incontinent patients and also occur in some continent adults. The combination of a sudden contraction and slow transfer to the toilet often produces the actual leak. Residual volume tends to rise, functional capacity can fall, and the association of childbirth with incontinence weakens in older women (<a href="?chapter=47#p701">p. 701</a>).
 
-**An almost permanently wet man with hesitancy needs an emptying assessment.** Prostatic obstruction, weak detrusor contraction and medication effects can all leave urine behind. Check symptoms, medications, examination and urinalysis. Culture selectively when infection is suspected. Measure the residual promptly by ultrasound. Urinalysis with culture and a bladder scan answer different diagnostic questions. Cystoscopy or urodynamics is reserved for an indication such as hematuria, unresolved mechanism or planning an intervention. <cite class="study-locator">The sitting cites <a href="?chapter=47#p703">pp. 703</a>, <a href="?chapter=47#p705">705</a> and <a href="?chapter=47#p707">707</a> and names <a href="?chapter=47#book-table-47-5">Table 47-5</a>, which is printed on <a href="?chapter=47#p704">p. 704</a> (<a href="?chapter=47#p703">pp. 703</a>–<a href="?chapter=47#p708">708</a>).</cite>
+**An almost permanently wet man with hesitancy needs an emptying assessment.** Prostatic obstruction, weak detrusor contraction and medication effects can all leave urine behind. Check symptoms, medications, examination and urinalysis. Culture selectively when infection is suspected. Measure the residual promptly by ultrasound. Urinalysis with culture and a bladder scan answer different diagnostic questions. Cystoscopy or urodynamics is reserved for an indication such as hematuria, unresolved mechanism or planning an intervention. (<a href="?chapter=47#p703">pp. 703</a>–<a href="?chapter=47#p705">705</a>, <a href="?chapter=47#p707">707</a>–<a href="?chapter=47#p708">708</a>, <a href="?chapter=47#book-table-47-5">Tables 47-5</a> and <a href="?chapter=47#book-table-47-6">47-6</a>).
 
 Basic work-up for all: history ± bladder diary, exam, urinalysis, PVR when at risk (<a href="?chapter=47#book-table-47-6">Table 47-6</a>, <a href="?chapter=47#p705">p705</a>).
 
-Refer for urologic/gynecologic/urodynamic evaluation if: PVR **≥ 200 mL**, difficulty passing a 14-French catheter, recurrent symptomatic UTI (**≥ 2** episodes/12 mo), hematuria, marked prolapse, marked prostatic enlargement/suspected cancer, recent (6–12 mo) pelvic/urinary-tract surgery or irradiation, or failed behavioral/drug trial (<a href="?chapter=47#book-table-47-7">Table 47-7</a>, <a href="?chapter=47#p708">p708</a>).
+Refer for urologic/gynecologic/urodynamic evaluation if: PVR **≥ 200 mL**, difficulty passing a 14-French catheter, recurrent symptomatic UTI (**≥ 2** episodes/12 mo), hematuria (**≥ 3** RBCs/hpf without infection), marked prolapse, marked prostatic enlargement/suspected cancer, recent (6–12 mo) pelvic/urinary-tract surgery or irradiation, or failed behavioral/drug trial (<a href="?chapter=47#book-table-47-7">Table 47-7</a>, <a href="?chapter=47#p708">p708</a>).
 
 **Urgency plus weak emptying can mimic prostatic obstruction.** The detrusor contracts involuntarily during filling but generates insufficient force during emptying. A low flow rate alone cannot distinguish weak contraction from a narrowed outlet. In frail men with neurologic disease considering prostate surgery, filling cystometry and a pressure-flow study can clarify what surgery could correct. Parkinson disease and spinal cord injury are examples in Chapter 38 (Ch. 47, <a href="?chapter=47#p701">pp. 701</a>, <a href="?chapter=47#p703">703</a>–<a href="?chapter=47#p704">704</a>, and Ch. 38, <a href="?chapter=38#p562">p. 562</a>).
 
@@ -78,7 +78,7 @@ Refer for urologic/gynecologic/urodynamic evaluation if: PVR **≥ 200 mL**, dif
 
 **For patients able to learn, match the exercise to the event.** With stress leakage, teach a pelvic-floor squeeze before a cough or lift. Leakage during a standing cough with the bladder about half full supports stress incontinence. Delayed leakage can follow a cough-triggered bladder contraction. With urgency, rapid pelvic contractions, urge suppression and a diary form part of bladder training. In mixed incontinence, begin with the symptoms that bother the patient most. Local vaginal estrogen can help when atrophic symptoms are present and may take months to have an effect (<a href="?chapter=47#p705">pp. 705</a>, <a href="?chapter=47#p709">709</a>–<a href="?chapter=47#p710">710</a>, <a href="?chapter=47#p714">714</a>).
 
-Gross bladder distention (**≥ 500 mL**) is detectable on abdominal exam (<a href="?chapter=47#p705">p705</a>).
+Gross bladder distention (eg, **≥ 500 mL**) should be easily detected on abdominal exam (<a href="?chapter=47#p705">p705</a>).
 
 Cough stress test: bladder filled to about half-capacity (**~200 mL**), standing position most sensitive (<a href="?chapter=47#p705">p705</a>).
 
@@ -88,7 +88,7 @@ PVR interpretation: **PVR < 100 mL** without straining generally reflects adequa
 
 **A diary can guide the caregiver as well as the patient.** Record voids, wet episodes, fluids and circumstances to find a workable toileting pattern. Someone who can transfer but cannot initiate toileting may benefit from assistance at fixed daytime intervals. Habit training tailors the schedule to an individual’s usual voids. Prompted voiding adds wet/dry checks, offers to toilet and praise. A three-day trial can identify responders. After knee surgery, moving the commode closer and facilitating transfers can address the barrier immediately (<a href="?chapter=47#p707">pp. 707</a>–<a href="?chapter=47#p711">711</a>, <a href="?chapter=47#book-table-47-9">Tables 47-9</a> and <a href="?chapter=47#book-table-47-10">47-10</a>).
 
-Prompted voiding: offer toileting every **2 hours** in the day; **25%–40%** of nursing home residents respond, identified with a **3-day trial** (<a href="?chapter=47#p710">p710</a>).
+Prompted voiding: offer toileting every **2 hours** in the day; **25%–40%** of nursing home residents respond, identified with a **3-day trial** (<a href="?chapter=47#p710">pp. 710</a>–<a href="?chapter=47#p711">711</a>, <a href="?chapter=47#book-table-47-10">Table 47-10</a>).
 
 **Persistent retention needs an emptying plan.** An alpha blocker can reduce smooth-muscle tone at the prostatic outlet in BPH without correcting fixed obstruction or weak contractility. Document the residual, assess renal or infectious consequences and discuss drainage and possible removal of a confirmed obstruction. A bladder relaxant can worsen high-residual leakage. Among patients who do not need ongoing drainage, a retrial after temporary catheterization is often possible (<a href="?chapter=47#p707">pp. 707</a>–<a href="?chapter=47#p709">709</a>, <a href="?chapter=47#p711">711</a>, <a href="?chapter=47#p714">714</a>–<a href="?chapter=47#p715">715</a>).
 
@@ -114,7 +114,7 @@ Oxybutynin (antimuscarinic) 2.5–5 mg tid — dry mouth, blurry vision, ↑ int
 
 Vaginal estrogen ring — 1 ring every 3 months, for atrophic-vaginitis-related urgency UI; <a href="?chapter=47#book-table-47-12">Table 47-12</a> (<a href="?chapter=47#p712">p712</a>) lists a history of gynecologic cancer as a contraindication and breast cancer as a relative contraindication.
 
-> **Current practice: Vaginal estrogen after cancer.** cancer type and treatment matter. After inadequate relief with nonhormonal treatment, selected breast-cancer survivors may choose low-dose vaginal estrogen after a risk–benefit discussion. For patients taking an aromatase inhibitor, involve the oncologist in that decision. [ACOG clinical consensus, 2021](https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2021/12/treatment-of-urogenital-symptoms-in-individuals-with-a-history-of-estrogen-dependent-breast-cancer). See [AGS Beers 2023 required-article card](?chapter=laws&lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023) for systemic versus low-dose vaginal estrogen and the breast-cancer discussion qualification (<a href="?chapter=laws&amp;lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023">Table 2</a>, <a href="?chapter=laws&amp;lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023">p2061</a>)
+> **Current practice: Vaginal estrogen after cancer.** Cancer type and treatment matter. After inadequate relief with nonhormonal treatment, selected breast-cancer survivors may choose low-dose vaginal estrogen after a risk–benefit discussion. For patients taking an aromatase inhibitor, involve the oncologist in that decision. [ACOG clinical consensus, 2021](https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2021/12/treatment-of-urogenital-symptoms-in-individuals-with-a-history-of-estrogen-dependent-breast-cancer). See [AGS Beers 2023 required-article card](?chapter=laws&lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023) for systemic versus low-dose vaginal estrogen and the breast-cancer discussion qualification (<a href="?chapter=laws&amp;lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023">Table 2</a>, <a href="?chapter=laws&amp;lawCard=ima-article-beers-2023#law-card-ima-article-beers-2023">p2061</a>).
 
 Tamsulosin (alpha blocker, for men) 0.4–0.8 mg qd — less effect on blood pressure (greater blood pressure effects at the 0.8 mg dose) (<a href="?chapter=47#book-table-47-12">Table 47-12</a>, <a href="?chapter=47#p713">p713</a>).
 
@@ -132,7 +132,7 @@ Botulinum toxin A (cystoscopic): early trial results suggest the effect lasts ab
 
 Chronic indwelling catheter: reserve for urinary retention causing overflow incontinence/infections/renal dysfunction that can't be corrected or managed with intermittent catheterization, poorly healing wounds/pressure sores where urine adds moisture, terminally ill or severely impaired patients for whom bed/clothing changes are uncomfortable, or patient preference (<a href="?chapter=47#book-table-47-13">Table 47-13</a>, <a href="?chapter=47#p715">p715</a>).
 
-**Pitfall.** <a href="?chapter=47#book-table-47-12">Table 47-12</a> (<a href="?chapter=47#p712">pp712</a>–<a href="?chapter=47#p713">713</a>) spells "Solifenancin" (sic) for solifenacin; the intended generic name is solifenacin.
+**Pitfall.** <a href="?chapter=47#book-table-47-12">Table 47-12</a> (<a href="?chapter=47#p712">p712</a>) spells "Solifenancin" (sic) for solifenacin; the intended generic name is solifenacin.
 
 **Pitfall.** <a href="?chapter=47#book-table-47-12">Table 47-12</a> lists drug names and doses for the US market at publication (<a href="?chapter=47#p712">p712</a>–<a href="?chapter=47#p713">713</a>); local availability may differ.
 
@@ -156,7 +156,7 @@ Chronic indwelling catheter: reserve for urinary retention causing overflow inco
 
 - Pelvic floor exercises: eg, three sets daily of **15** contractions, building from **3 to 10 seconds** (<a href="?chapter=47#p709">p709</a>).
 
-- Prompted voiding every **2 hours** during the day; **25% to 40%** of nursing home residents respond, identified by a **3-day** trial (<a href="?chapter=47#p711">p711</a>).
+- Prompted voiding every **2 hours** during the day; **25% to 40%** of nursing home residents respond, identified by a **3-day** trial (<a href="?chapter=47#p710">pp. 710</a>–<a href="?chapter=47#p711">711</a>).
 
 - Mirabegron **25–50 mg** once daily (<a href="?chapter=47#book-table-47-12">Table 47-12</a>, <a href="?chapter=47#p712">p712</a>).
 
@@ -210,7 +210,7 @@ Chronic indwelling catheter: reserve for urinary retention causing overflow inco
 
 <details class="study-self-check" data-check-key="47s:recall-12"><summary>What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?</summary>
 
-25%–40% respond well; identified with a 3-day trial of the intervention (<a href="?chapter=47#p710">p710</a>).
+25%–40% respond well; identified with a 3-day trial of the intervention (<a href="?chapter=47#p710">p710</a>, <a href="?chapter=47#book-table-47-10">Table 47-10</a>; <a href="?chapter=47#p711">p711</a>).
 
 </details>
 
@@ -218,7 +218,7 @@ Chronic indwelling catheter: reserve for urinary retention causing overflow inco
 
 <details class="study-self-check" data-check-key="47s:recall-13"><summary>What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?</summary>
 
-Roughly 60%–70% reduction; a 2- to 4-week trial is needed before concluding a drug has failed (<a href="?chapter=47#p711">p711</a>).
+Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (<a href="?chapter=47#p711">p711</a>).
 
 </details>
 

@@ -9776,7 +9776,7 @@
     "id": "ch47-study-recall-12",
     "chapter": "47",
     "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
-    "back": "25%–40% respond well; identified with a 3-day trial of the intervention (p710).",
+    "back": "25%–40% respond well; identified with a 3-day trial of the intervention (p710, Table 47-10; p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-12"
@@ -9789,7 +9789,7 @@
     "id": "ch47-study-recall-13",
     "chapter": "47",
     "front": "What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?",
-    "back": "Roughly 60%–70% reduction; a 2- to 4-week trial is needed before concluding a drug has failed (p711).",
+    "back": "Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-13"
@@ -9802,7 +9802,7 @@
     "id": "ch55-study-recall-10",
     "chapter": "55",
     "front": "What therapy-intensity requirement distinguishes a Medicare-certified inpatient rehab facility from a skilled nursing facility?",
-    "back": "A US Medicare inpatient rehabilitation facility generally provides 3 hours of therapy on at least 5 days/week, or 15 hours over 7 consecutive days in documented cases. A skilled nursing facility has no equivalent fixed session-intensity requirement (p822, CMS inpatient rehabilitation coverage criteria).",
+    "back": "Hazzard states that a Medicare-certified inpatient rehabilitation hospital provides intensive therapy with a minimum of 3 hours of therapy daily (plus daily physician visits, 24-hour rehab nursing, interdisciplinary team, and qualifying case mix), whereas a skilled nursing facility has no requirements for intensity or duration of therapy sessions (p822). Under CMS coverage criteria, this is generally 3 hours/day on at least 5 days/week or 15 hours over 7 consecutive days in documented cases.",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-10"
@@ -9840,8 +9840,8 @@
   {
     "id": "ch58-study-recall-14",
     "chapter": "58",
-    "front": "In postacute/nursing-home admissions, what fraction of patients meet full CAM criteria for delirium at admission, and what fraction of those admitted with delirium are still delirious a month later?",
-    "back": "16% meet full CAM criteria on admission; of those with delirium, over 50% are still delirious 1 month later (p890).",
+    "front": "In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?",
+    "back": "16% met full CAM criteria on admission (another 50% had signs of subsyndromal delirium); of those admitted with delirium, over 50% were still delirious 1 month later (p890).",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-14"
@@ -9892,7 +9892,7 @@
   {
     "id": "ch60-study-recall-15",
     "chapter": "60",
-    "front": "Benzodiazepines are used in what proportion of AD patients despite weak efficacy evidence, and which ones are preferred if used?",
+    "front": "Benzodiazepines are used in what proportion of AD patients despite limited efficacy evidence, and which ones are preferred if used?",
     "back": "8.5% to 20%; short-acting preferred, and glucuronidated agents — oxazepam, temazepam, or lorazepam — are preferable with complex medical comorbidities (p931).",
     "questionIds": [],
     "recallKeys": [
@@ -9945,7 +9945,7 @@
     "id": "ch63-study-recall-2",
     "chapter": "63",
     "front": "How does the typical MMSE decline rate in DLB compare to AD?",
-    "back": "DLB declines faster: about 4–5 points/year vs about 3 points/year in AD (p984).",
+    "back": "DLB often declines faster: a drop of 4–5 points/year is common vs 3 points/year typical for AD (p984).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-2"
@@ -10085,52 +10085,52 @@
     "page": 1370
   },
   {
-    "id": "ch99-study-recall-6",
+    "id": "ch99-study-recall-1",
     "chapter": "99",
     "front": "What are the approximate prevalences of diabetes and of prediabetes among US adults 65 and older?",
-    "back": "~27% diabetes, ~50% prediabetes (p1562).",
+    "back": "About 27% diabetes and nearly 50% (47% in Figure 99-1) prediabetes (p1562).",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-6"
+      "99s:recall-1"
     ],
     "fromRecall": true,
     "anchor": "p1562",
     "page": 1562
   },
   {
-    "id": "ch99-study-recall-7",
+    "id": "ch99-study-recall-2",
     "chapter": "99",
-    "front": "What eGFR and albuminuria values define diabetic kidney disease?",
-    "back": "Usually eGFR <60 mL/min/1.73m² and/or albuminuria >30 mg/g creatinine (p1562).",
+    "front": "What eGFR and albuminuria values usually define diabetic kidney disease?",
+    "back": "Usually eGFR <60 mL/min/1.73 m² and/or albuminuria >30 mg/g creatinine (p1562).",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-7"
+      "99s:recall-2"
     ],
     "fromRecall": true,
     "anchor": "p1562",
     "page": 1562
   },
   {
-    "id": "ch99-study-recall-9",
+    "id": "ch99-study-recall-3",
     "chapter": "99",
     "front": "Which guideline provides the \"Good/Intermediate/Poor health\" framework for individualizing glycemic targets in older adults, and which US standards mirror it?",
     "back": "The 2019 Endocrine Society guideline (Table 99-6); a similar framework appears in the ADA 2021 Standards of Care (p1570).",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-9"
+      "99s:recall-3"
     ],
     "fromRecall": true,
     "anchor": "p1570",
     "page": 1570
   },
   {
-    "id": "ch99-study-recall-13",
+    "id": "ch99-study-recall-4",
     "chapter": "99",
-    "front": "Which long-acting sulfonylurea does Hazzard single out for prolonged hypoglycemia?",
-    "back": "Glyburide, because of its long action (p1579). Current practice: the 2023 AGS Beers Criteria advise avoiding sulfonylureas as first- or second-line unless there are substantial barriers to safer agents. If one is needed, prefer a short-acting agent such as glipizide over glyburide or glimepiride.",
+    "front": "Which long-acting sulfonylurea does Hazzard single out as not recommended in older adults because of prolonged hypoglycemia?",
+    "back": "Glyburide, because of its long half-life (p1579). Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding sulfonylureas as first- or second-line unless substantial barriers limit safer agents; if one is needed, prefer a short-acting agent such as glipizide over glyburide or glimepiride.",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-13"
+      "99s:recall-4"
     ],
     "fromRecall": true,
     "anchor": "p1579",
@@ -10361,7 +10361,7 @@
     "id": "ch57-study-recall-8",
     "chapter": "57",
     "front": "What fraction of patients diagnosed with MCI progress to AD, and over what time frame?",
-    "back": "In the longitudinal studies cited, up to 80% progressed to AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while 15–40% may revert to normal on later testing (p869).",
+    "back": "Longitudinal research cited in the book suggests 80% will develop AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while as many as 15–40% may revert to normal on later testing (p869).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-8"
@@ -10400,7 +10400,7 @@
     "id": "ch57-study-recall-16",
     "chapter": "57",
     "front": "Which features separate corticobasal syndrome from Alzheimer disease early on?",
-    "back": "Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early, in contrast to AD (p874).",
+    "back": "Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early per text (p874), in contrast to AD (though Table 57-3, p865, lists early recent memory in CBS as variable and potentially severe).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-16"
@@ -11253,7 +11253,7 @@
     "id": "ch105-study-recall-6",
     "chapter": "105",
     "front": "What are the sensitivity/specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
-    "back": "Sensitivity >60%, specificity >90%; it stays positive for about 3 months after resolution of the pneumonia (p1685).",
+    "back": "Sensitivity >60%, specificity >90%; it stays positive until 3 months after resolution of the pneumonia (p1685).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-6"
@@ -11409,14 +11409,14 @@
     "id": "ch108-study-recall-5",
     "chapter": "108",
     "front": "Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?",
-    "back": "Rapid antigen/ELISA tests are insensitive in older adults (sensitivity as low as 20%), so a negative result does not exclude infection. RT-PCR is more than 90–95% sensitive and is the preferred test (p1733, p1735).",
+    "back": "Rapid antigen/ELISA tests are insensitive in older adults (sensitivity as low as 20%, p1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Points, p1733) and over 95% sensitive and specific (p1735), and is the preferred test.",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1733",
-    "page": 1733
+    "anchor": "p1734",
+    "page": 1734
   },
   {
     "id": "ch108-study-recall-6",
@@ -11574,7 +11574,7 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. NICE NG222, recommendations 1.4.16–1.4.18, 2022.",
+    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. NICE NG222, recommendations 1.4.16–1.4.18, 2022.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
@@ -11966,7 +11966,7 @@
     "id": "ch77-study-recall-3",
     "chapter": "77",
     "front": "What defines the cardioinhibitory type of vasovagal response, and at what age is dual-chamber pacing considered reasonable for recurrent vasovagal syncope with spontaneous pauses?",
-    "back": "A cardioinhibitory vasovagal response may produce a pause ≥3 seconds or a heart rate <40/min for more than 10 seconds. Dual-chamber pacing may be reasonable in selected patients over 40 with recurrent vasovagal syncope and documented prolonged spontaneous pauses (p1194).",
+    "back": "A cardioinhibitory vasovagal response may produce a pause ≥3 seconds or a heart rate <40/min for more than 10 seconds. Dual-chamber pacing may be reasonable for patients older than 40 with recurrent vasovagal syncope and spontaneous pauses (p1194).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-3"
@@ -14131,7 +14131,7 @@
     "id": "ch39-study-11",
     "chapter": "39",
     "front": "What determines how symptomatic hyponatremia appears?",
-    "back": "Both the magnitude and speed of the sodium fall matter. Interpret mental-status change against the patient's usual cognition. (p586–587)",
+    "back": "Both the magnitude and speed of the sodium fall matter. Interpret mental-status change against the patient's usual cognition. (p586)",
     "questionIds": [],
     "recallKeys": [
       "39s:11"
@@ -14300,7 +14300,7 @@
     "id": "ch85-study-9",
     "chapter": "85",
     "front": "Which factors can conceal H. pylori during testing?",
-    "back": "Recent antibiotics or acid suppression and gastric atrophy can lower test sensitivity. Consider which part of the stomach was biopsied (p1327).",
+    "back": "Recent antibiotics or acid suppression and gastric atrophy can lower test sensitivity. Consider which part of the stomach was biopsied (p1327–1328).",
     "questionIds": [],
     "recallKeys": [
       "85s:9"
@@ -15249,7 +15249,7 @@
     "id": "ch90-study-7",
     "chapter": "90",
     "front": "What needs evaluation when a weight-bearing bone metastasis becomes painful?",
-    "back": "Risk of impending fracture. Arrange timely orthopedic or radiation assessment alongside pain management. (p1416)",
+    "back": "Risk of impending fracture. Arrange immediate surgical and radiation consultation alongside pain management. (p1416)",
     "questionIds": [],
     "recallKeys": [
       "90s:7"
@@ -15431,7 +15431,7 @@
     "id": "ch69-study-6",
     "chapter": "69",
     "front": "How can an activity-based breathlessness scale improve assessment?",
-    "back": "It connects the symptom to a concrete task, such as walking on a hill or dressing, and helps show the effect on function. (p1074)",
+    "back": "It connects the symptom to a concrete task, such as walking up a slight hill or undressing, and helps show the effect on function. (p1074)",
     "questionIds": [],
     "recallKeys": [
       "69s:6"
