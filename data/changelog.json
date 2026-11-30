@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v370",
+      "date": "2026-11-30",
+      "changes": [
+        "Link round across all 108 chapters: repaired 33 unmatched exam passage anchors and Asked labels, fixed table/figure anchor indexing so book links land on the table or figure rather than inline prose mentions, moved 14 misplaced table/figure images to their printed pages, aligned chapter Exams counts with Study past-exam lists, and repaired 10 flashcard deep links."
+      ]
+    },
+    {
       "version": "v369",
       "date": "2026-11-30",
       "changes": [
