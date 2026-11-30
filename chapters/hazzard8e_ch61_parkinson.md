@@ -40,8 +40,8 @@ There are numerous causes of parkinsonism, almost all of which becoming increasi
 **Table 61-1 — Classification of the parkinsonian states**  *(printed 936)*
 
 - Primary parkinsonism (Parkinson disease)
-- Sporadic
-- Known genetic etiology (see Table 61-2)
+    - Sporadic
+    - Known genetic etiology (see Table 61-2)
 - Secondary parkinsonism (environmental etiology)
     - Drugs
         - Dopamine receptor blockers (most commonly antipsychotic medications)
