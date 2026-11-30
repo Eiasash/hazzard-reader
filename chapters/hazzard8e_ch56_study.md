@@ -64,11 +64,11 @@ Microglia contribute to synapse remodeling and surveillance; they do not simply 
 
 ### Energy metabolism and transmitter systems
 
-Neurons depend on continuous energy supply. The chapter describes modest metabolic changes during typical aging and larger, regionally selective abnormalities in Alzheimer disease. Enzyme changes in Alzheimer brain tissue include the pyruvate dehydrogenase complex, alpha-ketoglutarate dehydrogenase and cytochrome c oxidase. Mitochondria must generate ATP, handle calcium and respond to oxidative stress while moving to where the cell needs energy. Altered morphology and accumulated damage can expose a loss of reserve under metabolic stress. A metabolic abnormality measured in disease tissue, however, should not be presented as an inevitable change of the same magnitude in every older adult (p840–842).
+Neurons depend on continuous energy supply. The chapter describes modest metabolic changes during typical aging and larger, regionally selective abnormalities in Alzheimer disease. Enzyme changes in Alzheimer brain tissue include the pyruvate dehydrogenase complex, alpha-ketoglutarate dehydrogenase and cytochrome c oxidase. Mitochondria must generate ATP, handle calcium and respond to oxidative stress while moving to where the cell needs energy. Altered morphology and accumulated damage can expose a loss of reserve under metabolic stress. A metabolic abnormality measured in disease tissue, however, should not be presented as an inevitable change of the same magnitude in every older adult (p840–841).
 
 Cholinergic projections from the basal forebrain support learning and memory. Age can affect choline transport, acetylcholine synthesis and release, or coupling of the receptor to its intracellular signaling system. The deficits described in Alzheimer disease are greater and partly different in quality. Declines in striatal dopamine, transporter levels, receptor binding and downstream coupling may contribute to motor vulnerability and sensitivity to dopamine-blocking drugs. This distinction helps explain why a new medication can have a marked motor effect in an older patient without implying that expected aging is equivalent to Parkinson disease (p842).
 
-Noradrenergic and serotonergic projections from brainstem nuclei influence many cortical and subcortical areas. The amino-acid transmitters glutamate and GABA supply excitatory and inhibitory signaling, respectively. Changes in release, reuptake, receptor function and the ability to buffer the consequences of excitation can disturb their balance. A change in an individual transmitter is only one part of a network response. Motor slowing, impaired attention and memory complaints do not identify the responsible transmitter without other clinical evidence (p842–843).
+Noradrenergic and serotonergic projections from brainstem nuclei influence many cortical and subcortical areas. The amino-acid transmitters glutamate and GABA supply excitatory and inhibitory signaling, respectively. Changes in release, reuptake, receptor function and the ability to buffer the consequences of excitation can disturb their balance. A change in an individual transmitter is only one part of a network response. Motor slowing, impaired attention and memory complaints do not identify the responsible transmitter without other clinical evidence (p842).
 
 ### Stress hormones, trophic signals and disposal of damaged material
 
@@ -94,7 +94,7 @@ Epigenetic regulation changes expression without changing the inherited DNA sequ
 
 ### Counseling about physical and cognitive activity, food and vascular risk
 
-The earlier exam question asks which recommendation fits Table 56-4. The book links **physical exercise** to improved cardiovascular function, reduced volume loss and stimulation of neurogenesis. It also links intellectual and outdoor activity to neurogenesis, plasticity and brain capacity. The correct response in the earlier paper concerned physical activity. The alternative that intellectual activity merely relieves loneliness misses the neural mechanisms considered in the book; the alternative focusing only on cardiovascular death misses the relevance of vascular risks to brain health (p848–849).
+Table 56-4 summarizes preventive measures to protect the aging brain. **Physical exercise** is linked to improved cardiovascular functions, reduced volume loss and stimulation of neurogenesis. **Intellectual and outdoor activities** are linked to stimulation of neurogenesis, synaptic plasticity and increased brain capacity—supporting brain function directly rather than merely relieving loneliness. **Correction of existing medical conditions** such as hypercholesterolemia, dyslipidemias, diabetes and hypertension is relevant to cerebrovascular and cognitive health, not only cardiovascular mortality (p836, p838, p848–849).
 
 Table 56-4 discusses dietary patterns rich in fruit and vegetables and modest energy intake, attention to hypertension, lipids and diabetes, and minimizing environmental stress. Evidence ranges from population associations to controlled animal studies. Dietary restriction preserved selected structural and metabolic measures in some animal models, which does not establish a particular calorie prescription for an older person at risk of weight or muscle loss. Low folate, elevated homocysteine and vascular or cognitive outcomes can be linked epidemiologically while the benefit of giving a supplement to an unselected population remains a different question. Phytochemicals may act through adaptive responses as well as antioxidant chemistry. These mechanisms do not define a therapeutic supplement dose (p848–849).
 
@@ -116,8 +116,6 @@ A low CSF amyloid-beta 42 concentration and a positive amyloid scan can coexist 
 - Lower CSF amyloid-beta 42 and a higher plaque burden on imaging can occur together; the two measures sample different compartments (p850).
 - A longevity result in a mouse model or a diet association in a cohort does not establish a hormone, nutrient or drug dose for preventing human dementia (p845–849).
 - Genes and biomarker ratios change the interpretation of risk or pathology. Neither replaces the assessment of everyday independence (p835–837, p846, p850).
-
-
 - Gray-matter loss alone does not distinguish normal aging from mild cognitive impairment or dementia (p835–837).
 - Synaptic loss is possible without a substantial loss of total neurons in memory-related regions (p838–839).
 - Animal results on caloric restriction, neurogenesis or hormonal signaling cannot establish a human prevention prescription (p843, p848–849).
@@ -154,7 +152,7 @@ A low CSF amyloid-beta 42 concentration and a positive amyloid scan can coexist 
 
 **8. Why do soluble amyloid species matter?**
 
-<details><summary>Answer</summary>Oligomers may adversely affect neurons even when the quantity of deposited plaques poorly explains cognitive symptoms (p839–840).</details>
+<details><summary>Answer</summary>Oligomers may adversely affect neurons even when the quantity of deposited plaques poorly explains cognitive symptoms (p840).</details>
 
 **9. What cellular energy problem can increase vulnerability with age?**
 
@@ -172,13 +170,13 @@ A low CSF amyloid-beta 42 concentration and a positive amyloid scan can coexist 
 
 <details><summary>Answer</summary>The material is sequestered within an autophagosome, which fuses with a lysosome for degradation (p844).</details>
 
-**13. Which exercise effects did the older exam ask about?**
+**13. Which brain-protective effects does Table 56-4 attribute to physical exercise?**
 
-<details><summary>Answer</summary>The chapter associates exercise with reduced brain-volume loss and stimulation of neurogenesis, as well as cardiovascular benefit (p848).</details>
+<details><summary>Answer</summary>The chapter associates exercise with improved cardiovascular functions, reduced brain-volume loss and stimulation of neurogenesis (p848).</details>
 
 **14. What role does the chapter give intellectual and outdoor activity?**
 
-<details><summary>Answer</summary>Potential stimulation of neurogenesis and synaptic plasticity. Cognitive activity has a broader rationale than relief of isolation alone (p848–849).</details>
+<details><summary>Answer</summary>Stimulation of neurogenesis, stimulation of synaptic plasticity and increased brain capacity (p848–849).</details>
 
 **15. How should Alzheimer biomarkers be interpreted in an older adult?**
 

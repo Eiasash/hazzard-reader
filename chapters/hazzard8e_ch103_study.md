@@ -26,9 +26,7 @@ Study summary of Chapter 103; the book and the full chapter are the reference.
 ### Sorting widespread pain, sleep disturbance and focal muscle pain
 
 - Ask what else accompanies widespread pain. Fatigue, waking unrefreshed and cognitive complaints help characterize fibromyalgia. Review changes in drugs, sleep, mood and activity, and examine for synovitis, weakness or other findings that need a different workup. Rheumatic disease and fibromyalgia can coexist (p1643–1646).
-- Figure 103-2 uses the older screening rule of a widespread pain index **at least 7** with a symptom-severity score **at least 5**, or an index of **3–6** with a severity score **at least 9**, with symptoms at a similar level for **at least 3 months**. The later revision adds a generalized pain requirement and explicitly permits another diagnosis. Neither survey substitutes for the clinical assessment (p1643–1644, p1652).
-
-> Current practice (not the book): The 2016 fibromyalgia criteria require generalized pain in at least four of five regions, symptoms for at least three months, and WPI ≥7 with symptom severity ≥5 or WPI 4–6 with severity ≥9. Fibromyalgia can be diagnosed in the presence of another disorder. [Wolfe et al., 2016 revised criteria](https://pubmed.ncbi.nlm.nih.gov/27916278/).
+- Figures 103-1 and 103-2 print the 2010/2011 screening rule as a widespread pain index **at least 7** with a symptom-severity score **at least 5**, or an index of **3–6** with a severity score **at least 9**, with symptoms at a similar level for **at least 3 months** (p1645, p1652). Table 103-1 lists **WPI 4–6** with **SSS ≥ 9** for both the 2011 modified criteria and the 2016 revision; the 2016 revision also requires generalized pain in **at least 4 of 5** body regions and explicitly permits fibromyalgia regardless of other diagnoses. Neither survey substitutes for the clinical assessment (p1643–1646, p1652).
 - Table 103-4 describes shorter total sleep, frequent waking, alpha activity intruding into slow-wave sleep and deficient REM sleep. The patient may describe exhaustion despite a long time in bed. Ask about apnea, restless legs and periodic limb movements and pursue sleep testing when indicated (p1649).
 - Distinguish the authors' initial drug choice from the overall treatment plan. Severe widespread pain may justify a trial of duloxetine alongside activity and education. The narrative starts at **20 mg/day** and increases gradually to **60 mg/day**. This starting dose for older patients differs from the **30–60 mg/day** range in the medication table. Review orthostatic symptoms and tolerability before increasing (p1649, p1653).
 - Palpate for a taut band and ask whether pressure reproduces the patient's usual pain, locally or at a referred site. A brief local twitch may be elicited. Look for biomechanical factors such as restricted hip motion or leg-length discrepancy that can perpetuate symptoms after temporary relief of a trigger point (p1654, p1656–1658).
@@ -47,13 +45,13 @@ Figure 103-1 shows how the historical self-report survey was scored. Count painf
 
 The criteria have changed because tender points, pain distribution and symptom burden measure different things. Earlier classification emphasized widespread pain and tenderness at specified points. Later surveys use a pain-region count together with severity of fatigue, waking unrefreshed and difficulty thinking, and allow screening without performing the old tender-point examination. A count of tender points describes elicited tenderness; it is not the same as counting discrete regions of spontaneous pain or eliciting a patient's characteristic referred pain from a trigger point (Table 103-1, p1643–1646).
 
-As a worked example, the older algorithm in Figure 103-2 allows substantial symptom severity to matter even when fewer painful sites are endorsed. A patient with an index in its lower qualifying range needs a higher symptom-severity score than someone with widespread pain at more sites. Both must have the requisite persistence of symptoms. The later generalized-pain requirement helps avoid classifying a severe but regional pain syndrome as fibromyalgia merely because fatigue and sleep symptoms are prominent. The AAPT screen described in the chapter requires pain in **6 of 9 regions** with at least moderate fatigue or sleep disturbance. Do not combine the cutoff from one system with the symptom list from another (p1644, p1646, p1652).
+As a worked example, the older algorithm in Figure 103-2 allows substantial symptom severity to matter even when fewer painful sites are endorsed. A patient with an index in its lower qualifying range needs a higher symptom-severity score than someone with widespread pain at more sites. Both must have the requisite persistence of symptoms. The later generalized-pain requirement helps avoid classifying a severe but regional pain syndrome as fibromyalgia merely because fatigue and sleep symptoms are prominent. The AAPT screen described in the chapter requires pain in **at least 6 of 9 regions** with moderate-to-severe fatigue or sleep disturbance for **at least 3 months**. Do not combine the cutoff from one system with the symptom list from another (p1644, p1646, p1652).
 
 A positive result prompts clinical assessment. Ask how the symptoms vary over time, how often the person sleeps poorly, whether a medication change preceded their onset and what daily task is affected. A patient with high symptom severity and new joint swelling still needs a joint examination. The revised survey's allowance for another diagnosis is particularly important in geriatrics: coexisting osteoarthritis or inflammatory disease can contribute to some pain without explaining all the fatigue, sleep disruption and widespread sensitivity (p1643–1647).
 
 ### Sleep, mood and alternative explanations for widespread symptoms
 
-The historical sleep question is answered by distinguishing waking from specific abnormalities of sleep architecture. Table 103-4 describes frequent awakenings, reduced overall sleep, intrusions of alpha activity into normally slow-wave deep sleep, and REM deficiency. A patient can spend a long time in bed yet wake feeling unrested. Reduced REM duration is the tested direction; an increase in the proportion of REM sleep is not the point of the table. Ask about unrefreshing sleep in terms the patient can recognize without expecting them to describe their own stages of sleep (p1649).
+Evaluating sleep in fibromyalgia requires distinguishing simple wakefulness from specific abnormalities of sleep architecture. Table 103-4 describes frequent awakenings, reduced overall sleep time, intrusions of alpha activity into normally slow-wave deep sleep, and REM deficiency (reduced REM sleep, which is considered restorative). A patient can spend a long time in bed yet wake feeling unrested. Ask about unrefreshing sleep in terms the patient can recognize without expecting them to describe their own stages of sleep (p1649).
 
 Sleep apnea, restless legs and periodic limb movements occur with increased frequency and have their own clinical implications. Ask about observed interruptions in breathing, distressing leg symptoms and sleep interruption. Use sleep testing when indicated instead of assigning all nocturnal symptoms to fibromyalgia. Education about a regular sleep schedule, a restful environment and caffeine use is relevant, but cannot substitute for evaluation of a suspected primary sleep disorder. Better sleep may make activity and participation easier even when pain intensity changes relatively little (p1649).
 
@@ -65,7 +63,7 @@ The differential in Table 103-5 is useful when symptoms are being attributed too
 
 Education should make the reason for treatment understandable. A drug may reduce pain enough to permit activity, while exercise itself helps conditioning, function and well-being. Set a goal the patient can evaluate: completing a shopping trip, sleeping well enough to walk the next morning, or returning to a regular activity. Figure 103-3 illustrates the Fibromyalgia Impact Questionnaire, which tracks more than a pain rating. At follow-up, check whether a lower pain score is accompanied by a useful gain or instead by dizziness, daytime somnolence or a fall (p1647–1649, p1652–1655).
 
-The chapter's preference for an SNRI over a tricyclic in many older patients is an argument about adverse effects, not an instruction to prescribe one for every newly diagnosed patient. Duloxetine may help pain and mood. Increase it slowly enough to identify intolerance, and consider blood pressure, postural symptoms and hepatic disease. Table 103-7 includes nausea and diarrhea among its adverse effects. If the patient with severe generalized pain in the exam vignette needs a drug, these features help explain why duloxetine is a reasonable choice. Education and a graded activity plan remain part of the same treatment decision (p1647, p1649, p1653).
+The chapter's preference for an SNRI over a tricyclic in many older patients is an argument about adverse effects, not an instruction to prescribe one for every newly diagnosed patient. Duloxetine may help pain and mood. Increase it slowly enough to identify intolerance, and consider blood pressure, postural symptoms and hepatic disease. Table 103-7 includes nausea and diarrhea among its adverse effects. When a patient with severe generalized fibromyalgia pain needs a medication, these features help explain why duloxetine is a reasonable choice. Education and a graded activity plan remain part of the same treatment decision (p1647, p1649, p1653).
 
 Pregabalin may improve pain and sleep, but sedation and dizziness can erase a gain in function. Kidney function affects gabapentinoid dosing. The chapter distinguishes trial doses, the medication table's suggested range and the authors' practice of cautious bedtime initiation. Gabapentin is discussed with less certain fibromyalgia evidence; reported clinical benefit at a low dose is not evidence that the population-level effect is as well established as for pregabalin. If a patient cannot walk safely the morning after titration, review the drug before prescribing an additional treatment for the fall risk (p1649, p1653).
 
@@ -112,7 +110,7 @@ The response to exercise also needs interpretation. A flare after unfamiliar act
 
 ### Follow response without treating the same trigger indefinitely
 
-Table 103-11 and Figure 103-6 put local treatment in a wider plan. Begin with education, stretching or self-massage, activity pacing and correction of perpetuating factors. Consider local heat or ice and an appropriate walking aid or other adaptation. A therapist can teach technique or add manual release when self-management alone is insufficient. The decision point in the algorithm is **at least 30% less pain plus meaningful functional improvement**. Less pain without better use of the affected region should lead to a review of the diagnosis, treatment burden and remaining obstacles (p1662–1663).
+Table 103-11 and Figure 103-6 put local treatment in a wider plan. Begin with education, stretching or self-massage, activity pacing and correction of perpetuating factors. Consider local heat or ice and an appropriate walking aid or other adaptation. A therapist can teach technique or add manual release when self-management alone is insufficient. The decision point in the algorithm is **at least 30% less pain and significantly improved function**. Less pain without better use of the affected region should lead to a review of the diagnosis, treatment burden and remaining obstacles (p1662–1663).
 
 When conservative measures have not restored function, the chapter describes dry needling and trigger-point injection by experienced clinicians. The treatment is directed at a clinically active trigger point and accompanied by a home program. The chapter does not find an added benefit of local anesthetic over dry needling in the comparison summarized in Table 103-11. Evidence for adding corticosteroid is uncertain, and it introduces local and systemic risk. Botulinum toxin can cause weakness and is expensive. These are reasons to reassess after a trial rather than move automatically through increasingly invasive procedures (p1662–1664).
 
@@ -148,7 +146,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **2. What symptoms should accompany the pain history in suspected fibromyalgia?**
 
-<details><summary>Answer</summary>Ask about fatigue, unrefreshing sleep, cognitive symptoms, mood and the effect of symptoms on function. (p1643–1645)</details>
+<details><summary>Answer</summary>Ask about fatigue, unrefreshing sleep, cognitive symptoms, mood and the effect of symptoms on function. (p1643–1646)</details>
 
 **3. Does a positive fibromyalgia screening score establish the diagnosis?**
 
@@ -172,7 +170,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **8. How do the authors start duloxetine in an older adult?**
 
-<details><summary>Answer</summary>Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1649)</details>
+<details><summary>Answer</summary>Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1647, p1649)</details>
 
 **9. Why might an SNRI be chosen before a tricyclic antidepressant?**
 
@@ -188,7 +186,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **12. What finding supports a myofascial trigger point?**
 
-<details><summary>Answer</summary>A palpable nodule in a taut muscle band that reproduces the usual local or referred pain. Pressure may also elicit a local twitch. (p1654, p1656–1658)</details>
+<details><summary>Answer</summary>A palpable nodule in a taut muscle band that reproduces the usual local or referred pain. Stimulation (such as snapping palpation or needling) may also elicit a local twitch response. (p1654, p1656–1658)</details>
 
 **13. Why might myofascial pain resemble radiculopathy?**
 
@@ -196,7 +194,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **14. What perpetuating factors should be sought before repeating local treatment?**
 
-<details><summary>Answer</summary>Consider abnormal mechanics, limited joint motion, postural strain, muscle weakness or a leg-length discrepancy. (p1657–1659)</details>
+<details><summary>Answer</summary>Consider abnormal mechanics, limited joint motion, postural strain, muscle weakness or a leg-length discrepancy. (p1656–1657, p1660, p1662–1664)</details>
 
 **15. Which approach does the chapter emphasize for myofascial functional recovery?**
 

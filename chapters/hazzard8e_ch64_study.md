@@ -11,7 +11,7 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 
 **Chronic traumatic encephalopathy**
 - CTE is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).
-- Exposures include contact sports, military blast and repeated physical abuse; the amount/duration of exposure matters (p997, p999).
+- Exposures include contact sports, military blast and repeated physical abuse; the amount/duration of exposure matters (p997, p999–1000).
 - The characteristic lesion is irregular perivascular phosphorylated tau in neurons and neurites at cortical sulcal depths (p997, p1004).
 - Purely astrocytic perivascular tau, including age-related tau astrogliopathy, does not meet the pathological definition of CTE (p1004).
 - Early CTE need not contain amyloid; amyloid deposition may appear with aging alongside the tau pathology (p1004).
@@ -26,15 +26,13 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 
 ### What the dementia cohorts actually measured
 
-May 2024 Q63 accepted both Alzheimer disease and normal pressure hydrocephalus. That discussion describes a broader association with subsequent dementia after injuries of varying severity. In a pooled cohort of **7130 participants**, a history of TBI with loss of consciousness did not correlate with a clinical Alzheimer diagnosis or Alzheimer neuropathological change at autopsy. An independent series of **more than 4000** autopsies also found no association with Alzheimer pathology. That discussion does not present normal pressure hydrocephalus as a result of those studies (p997).
+Large cohort studies indicate that TBIs of all severities (mild, moderate, and severe) are a risk factor for subsequent dementia, even though TBI was historically considered a risk factor for Alzheimer disease. In a pooled cohort of **7130 participants** (ROSMAP and ACT), a history of TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy. An independent autopsy series of **more than 4000** participants (NACC) likewise found no association between TBI and Alzheimer neuropathological change or Alzheimer disease–related dementias (p997).
 
 The exposure and the outcome determine what a comparison means. A single severe injury can leave lasting axonal and white-matter damage. Repeated impacts, including ones without a recognized concussion, have a separate association with CTE. An epidemiologic diagnosis of dementia and a specific microscopic lesion are different outcomes (p997–999).
 
 ### Following the tau distribution
 
 Look for phosphorylated tau in **neurons** around a small vessel deep in a cortical sulcus. The earliest lesions are focal. With greater pathological burden, lesions appear at multiple sulcal depths and extend into neighboring superficial cortex. More advanced stages involve the medial temporal lobe and other regions. Staging describes distribution at examination; it cannot establish when an individual patient's symptoms began or how rapidly they will progress (p1000–1005).
-
-<cite class="study-locator">The map also assigns May 2024 Q66 to this chapter because the exam's chapter column says 64. Its cited page is in Chapter 60.</cite> In DICE, first describe the episode, then investigate causes such as pain, medication effects or constipation. Create a plan with the patient and caregiver, then evaluate whether it was tried and helped. Constipation belongs to **Investigate** (Chapter 60, p924).
 
 ### Describe the injury before asking what it predicts
 
@@ -44,7 +42,7 @@ Then describe the interval after injury. Persistent difficulty beginning at the 
 
 ### Dementia after TBI and what the autopsy studies measured
 
-<cite class="study-locator">May 2024 Q63 captures an important tension between an exam key and its cited page. Both Alzheimer disease and normal-pressure hydrocephalus received credit.</cite> The opening of Chapter 64 describes a relationship between prior TBI and dementia but emphasizes uncertainty about the responsible pathology. In a pooled group of **7,130** participants from the Religious Orders Study, Memory and Aging Project and Adult Changes in Thought, TBI with loss of consciousness did not predict clinical Alzheimer dementia or Alzheimer neuropathological change at autopsy. This is a result about particular outcomes in particular cohorts. It neither reverses the broader dementia association nor demonstrates that hydrocephalus was the mechanism (p997).
+The opening of Chapter 64 describes a relationship between prior TBI and dementia while emphasizing uncertainty about the responsible pathology. In a pooled group of **7,130** participants from the Religious Orders Study, Memory and Aging Project (ROSMAP) and Adult Changes in Thought (ACT), TBI with loss of consciousness did not predict clinical Alzheimer dementia or Alzheimer neuropathological change at autopsy. This result applies to specific Alzheimer endpoints in those cohorts and does not negate the broader association between TBI and all-cause dementia (p997).
 
 A second study examined **more than 4,000** autopsies from the National Alzheimer's Coordinating Center. The investigators assessed neuritic plaques with CERAD measures and neurofibrillary pathology with Braak staging. They did not find a TBI association with the Alzheimer changes studied; several other examined lesions, including hippocampal sclerosis and amyloid angiopathy, also showed no association in that sample. When explaining the result, specify whether the outcome is a diagnosis made during life, the microscopic changes typical of Alzheimer disease, or all-cause dementia. Those three endpoints need not behave alike (p997).
 
@@ -65,8 +63,6 @@ The findings also depended on which cohort and endpoint were examined. In the RO
 The observed syndrome can include problems in behavior, mood, cognition and movement. Earlier symptoms described include headache, loss of concentration, short-term memory trouble and mood change. Later findings can include impaired judgment, paranoia, parkinsonism, gait difficulty or visuospatial problems. The authors describe behavioral and mood presentations more often in younger patients and cognitive and motor findings more prominently in older adults. Neither the age pattern nor any one symptom is sufficiently specific to identify CTE during life (p997, p1000).
 
 At the visit, characterize these domains separately. Changes in planning or impulse control may be more evident from an informant's description than from a memory complaint. Examination for parkinsonism, language change, fasciculations or other motor-neuron findings can point toward alternative or coexisting disease. Neuropsychological testing can describe strengths and weaknesses in attention, learning, language and visuospatial function. Laboratory tests and brain imaging can investigate other explanations. A structural scan, an abnormal cognitive test, amyloid or tau PET, or a CSF result cannot by itself demonstrate the necessary microscopic arrangement of neuronal tau around a vessel in a cortical sulcus (p997, p1000, p1004–1005).
-
-In the related May 2024 behavioral-management item, the practical task is to investigate a new behavior. Establish what the patient actually does, what preceded it, how the patient and caregiver are affected and whether there has been a change in the environment. During **Investigate**, consider pain, constipation, illness or a medication effect. The next task is to create a plan and then evaluate its implementation and effect. A caregiver who can describe the precipitating circumstances may help find a reversible cause even when the underlying dementia diagnosis remains uncertain. The DICE teaching is located in Chapter 60 on printed p924; it is a related exam item rather than a diagnostic criterion from Chapter 64 (p924, p1000).
 
 ### Read the histology in order: cell, vessel and cortical location
 
@@ -106,8 +102,6 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 - The number of recognized concussions can underestimate repetitive impact exposure and was not the measure associated with stage in the donation study (p999–1000).
 - A single diagnostic lesion can establish CTE at autopsy. The low/high feature count describes its extent (p1001, p1004).
 - Perivascular astrocytic tau alone and superficial cortical tangles alone each lack a required feature of the defining neuronal lesion (p997, p1004).
-- In the exam's DICE example, constipation belongs to investigation of a contributor; the mnemonic comes from Chapter 60 (p924).
-
 
 **Clinical implications & exam traps**
 - Do not equate all post-TBI dementia with either Alzheimer pathology or CTE; distinguish single injury from repetitive impact exposure (p997–999).
@@ -133,9 +127,9 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 <details><summary>Answer</summary>Neither a clinical Alzheimer diagnosis nor Alzheimer pathology at autopsy was associated with this exposure in that cohort (p997).</details>
 
-**4. How should the May exam's accepted Alzheimer answer be interpreted?**
+**4. How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?**
 
-<details><summary>Answer</summary>It received credit alongside normal pressure hydrocephalus. Large cohort studies reported an association with dementia, whereas two large autopsy studies found no association with Alzheimer-specific pathology (p997).</details>
+<details><summary>Answer</summary>Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP/ACT and NACC) found no association with Alzheimer-specific neuropathology (p997).</details>
 
 **5. Which injury history is associated with CTE?**
 
@@ -177,6 +171,6 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 <details><summary>Answer</summary>Brains entering such series are selected. The observed frequency does not supply a population denominator (p998).</details>
 
-**15. In the DICE item cross-listed to this chapter, which step includes checking for constipation?**
+**15. What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS scheme?**
 
-<details><summary>Answer</summary>Investigate. Describe characterizes the behavior, Create builds a plan, and Evaluate checks implementation and response (Chapter 60, p924).</details>
+<details><summary>Answer</summary>A <strong>single pathognomonic cortical lesion</strong> is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT distribution features indicate <strong>low CTE</strong> (corresponding to stages I–II), and 5 or more indicate <strong>high CTE</strong> (stages III–IV) (p1001, p1004).</details>

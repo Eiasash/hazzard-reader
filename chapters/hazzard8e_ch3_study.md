@@ -6,17 +6,17 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 ## What the exams asked
 
-- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis and intracellular killing decline with age. Baseline inflammatory cytokines and the proportion of memory T cells follow different patterns (p50). [December 2021 Q20](?chapter=3#asked-chapter).
+- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis and intracellular killing decline with age. Baseline inflammatory cytokines and the proportion of memory T cells follow different patterns (p50–52, p56). [December 2021 Q20](?chapter=3#asked-chapter).
 
 ## Neutrophil recruitment and clearance
 
 <span data-practice-ids="mcq-464ec512c4048c136965e84e"></span>
 
-**Chemotaxis** is directed movement toward a chemical signal. Older neutrophils follow this gradient less effectively, so fewer may reach a focus of infection or a healing wound promptly. This was the change tested in December 2021. Once a neutrophil reaches a bacterium, engulfing it by **phagocytosis** and killing it inside the cell are separate functions. Both also decline. [Neutrophil function, p50](?chapter=3#ch3-neutrophil-chemotaxis).
+**Chemotaxis** is directed movement toward a chemical signal. Older neutrophils follow this gradient less effectively, so fewer may reach a focus of infection or a healing wound promptly. Once a neutrophil reaches a bacterium, engulfing it by **phagocytosis** and killing it inside the cell are separate functions. Both also decline. [Neutrophil function, p50](?chapter=3#ch3-neutrophil-chemotaxis).
 
 Resolution requires dying neutrophils to be cleared by macrophages. In the human skin model described in the chapter, clearance of apoptotic neutrophils was slower in older adults. Thus inflammation can persist at a site even when recruitment and bacterial killing are less effective. [Resolution of inflammation, p51](?chapter=3#ch3-neutrophil-clearance).
 
-**Two other choices in the same question refer to different compartments.** Circulating inflammatory mediators such as IL-6 and TNF tend to rise at rest. A dendritic cell may produce less additional cytokine in response to a new stimulus despite this higher baseline. In the adaptive compartment, the involuting thymus releases fewer naïve T cells and the proportion of antigen-experienced memory T cells rises. The ability to respond to a new antigen may therefore decline even while memory cells become more numerous (p47, p50–52, p55–57).
+**Other innate and adaptive compartments shift in the opposite direction.** Circulating inflammatory mediators such as IL-6 and TNF-α tend to rise at rest. A dendritic cell may produce less additional cytokine in response to a new stimulus despite this higher baseline. In the adaptive compartment, the involuting thymus releases fewer naïve T cells and the proportion of antigen-experienced memory T cells rises. The ability to respond to a new antigen may therefore decline even while memory cells become more numerous (p47, p50–52, p55–57).
 
 ## Hematopoiesis and innate immune signaling
 
@@ -53,7 +53,7 @@ Resolution requires dying neutrophils to be cleared by macrophages. In the human
 
 **Immune aging is not uniform suppression**
 - Immunosenescence combines low-grade baseline inflammation with impaired responses to acute stimuli; responses to new antigens are often more impaired than memory responses (p47).
-- Hematopoietic stem-cell numbers may increase while differentiation and self-renewal deteriorate; output shifts toward myeloid cells at the expense of lymphoid progenitors (p47-48).
+- Hematopoietic stem-cell numbers may increase while differentiation and repopulation deteriorate; output shifts toward myeloid cells at the expense of lymphoid progenitors (p47-48).
 - Innate cells recognize pathogens and activate antigen presentation. Aging alters neutrophil, monocyte, dendritic-cell and natural-killer-cell functions, with both impaired responses and persistent inflammation (p48-52).
 - Inflammaging involves raised inflammatory mediators and associations with mortality and age-related illness; associations do not prove that every mediator is a causal treatment target (p47, p50).
 

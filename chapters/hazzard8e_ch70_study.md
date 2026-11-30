@@ -10,12 +10,12 @@ Study summary of Chapter 70; the book and the full chapter are the reference.
 - Geriatrics and palliative care share attention to multimorbidity, dementia, disability, caregivers and the person's community context (p1078).
 
 **Assessment & care plan**
-- Clarify values and preferences through advance care planning; address pain, nonpain symptoms, function, cognition and caregiver needs (p1078).
+- Clarify values and preferences through advance care planning; address pain, nonpain symptoms, function, cognition and caregiver needs (p1078, p1084).
 - Reassess needs as function and care setting change. An interprofessional team and consistent communication can support continuity (p1078–1079).
 - Practical support includes adaptive devices, home modifications, caregiver education and access to medication and community resources (p1078, p1084).
 
 **Across settings**
-- Inpatient teams provide symptom expertise, prognostic support, family communication and links to community services (p1080). For a patient with a life-limiting condition, Figure 70-3 lists **more than one admission for the same reason in recent months**, a complex home situation or care transition, and failure to thrive as day-1 triggers. On subsequent days, it lists **ICU stay over seven days**, clarification of goals or resuscitation preferences, and help with prognosis. Difficult symptoms and a “No” to “Would you be surprised if the patient died in the next 12 months?” apply at either stage (p1082).
+- Inpatient teams provide symptom expertise, prognostic support, family communication and links to community services (p1080). For a patient with a life-threatening or life-limiting condition, Figure 70-3 lists **more than one admission for the same reason in the last several months**, a complex home environment or transition across care settings, and failure to thrive as day-1 triggers. On subsequent days, it lists **ICU length of stay over 7 days**, clarification of goals of care or resuscitation preference, and assistance with prognostication. Difficult-to-control physical or psychological symptoms and a “No” to “Would you be surprised if the patient passed away in 12 mo?” apply at either stage (p1082).
 - Outpatient clinics permit earlier relationships and follow-up after inpatient consultation; access still depends on mobility and available assistance (p1083).
 - Home-based care can reach seriously ill patients who do not qualify for hospice. Completely homebound patients have approximately **40%** mortality over **2 years** in cited data (p1084).
 - An ideal home model integrates primary and palliative care, respite, spiritual support and **24/7** clinician access for crises (p1084).
@@ -23,7 +23,7 @@ Study summary of Chapter 70; the book and the full chapter are the reference.
 
 ### Applying the inpatient consultation figure
 
-May 2024 Q84 presents a patient with life-limiting illness on the day of admission. Of the choices, repeat admission for the same problem a month earlier directly matches the recurrent-admission box. Pain requiring opioids and delirium also received credit. The figure's actual symptom criterion is difficulty controlling physical or psychological symptoms: ask how much distress remains and what the primary team has already tried. Chronological age by itself is not one of the figure's criteria (p1082).
+On hospital admission day 1 for a patient with a life-threatening or life-limiting condition, more than one admission for the same reason in the last several months is an explicit consultation trigger in Figure 70-3A. The figure's symptom criterion is difficulty controlling physical or psychological symptoms: neither opioid use alone nor a diagnosis such as delirium establishes uncontrolled distress by itself, so assess how much suffering remains and how the patient is responding to primary management. Chronological age by itself is not one of the figure's criteria (p1082).
 
 Look beyond symptoms on the first day. An unsustainable home situation or a difficult transition may be the reason specialist input is needed. The figure uses functional decline, anorexia and weight loss as signs of failure to thrive. On later hospital days, a prolonged ICU stay, uncertainty about resuscitation or need for prognostic discussion can signal a different reason for consultation. Ask the surprise question at either time (p1082).
 
@@ -33,9 +33,9 @@ A clinic can see a patient receiving disease-directed treatment and build a rela
 
 Home visits can reveal whether medicines, equipment and caregiver help are actually available. The ideal described includes after-hours crisis support and respite. Studies of home programs reported better symptom or utilization outcomes, including fewer emergency visits and hospital admissions; overall survival did not differ in the comparison discussed. Local staff and payment arrangements affect which services are available (p1084).
 
-**Hospice & exam traps**
+**Hospice & care-continuity pitfalls**
 - Hospice is a holistic philosophy addressing medical, emotional, spiritual and family needs in life-limiting illness (p1085).
-- Most older adults' late-life care occurs in the community, while specialist palliative access remains concentrated in hospitals and hospice (p1079).
+- Most older adults' late-life care occurs in the community, while specialist palliative access remains concentrated in hospitals and hospice (p1077, p1079).
 - A hospital consultation alone does not create longitudinal care; transitions need shared goals, follow-up and continued caregiver support (p1078–1079, p1086).
 - Uncertain prognosis and ongoing restorative treatment do not erase palliative needs; the chapter advocates integrating care earlier across the trajectory (p1084–1086).
 
@@ -45,7 +45,7 @@ The opening case follows an older adult with heart failure, impaired cognition, 
 
 After a fall causes a hip fracture, surgery and rehabilitation address a real functional goal. Delirium, pain and a more apparent cognitive impairment reveal other needs. A hospital or rehabilitation team can contribute by treating symptoms, explaining what recovery might look like, asking which living arrangement the patient values and assessing whether her daughter can sustain the proposed assistance. The later improvement after moving into a supportive home environment is a reminder that frailty does not make every loss irreversible. It also does not remove the need to prepare for recurrent decline (p1077–1078).
 
-Figure 70-1 shows why both specialties belong in this case. Geriatrics brings attention to gait, frailty, safety, cognition and transitions. Palliative care brings focused assessment of suffering, serious-illness conversations, spiritual support and bereavement care. Functional outcomes, medication management, advance care planning and decisional capacity sit in the overlap. In practice the clinician should ask who can address each unmet need locally. The patient need not be sent through two entirely separate assessments simply because a symptom or decision falls within both fields (p1078).
+Figure 70-1 shows why both specialties belong in this case. Geriatrics brings attention to frailty assessment, geriatric syndromes, transitions of care, elder abuse/neglect and driving safety. Palliative care brings pain/symptom management, spiritual assessment, serious-illness communication, quality of life, hospice qualification and bereavement support. Functional outcomes, advance care planning, medication management and decisional capacity sit in the overlap. In practice the clinician should ask who can address each unmet need locally. The patient need not be sent through two entirely separate assessments simply because a symptom or decision falls within both fields (p1078).
 
 A goals discussion is useful before the patient faces an emergency decision. Ask what a good day currently looks like, what losses would be especially difficult, who should help make decisions, and how much burden the patient would accept to regain a valued ability. Record the account in terms that the next team can use. “Wants to get better” does not distinguish the wish to walk to the table from willingness to undergo prolonged invasive treatment. Ask again when illness or function changes: a preference formed before living with a disability may change after the patient experiences it (p1078–1079, p1082).
 
@@ -63,11 +63,11 @@ Medication management is one example of a decision that spans the continuum. Rep
 
 A hospital team may control an acute infection or fracture while still struggling with pain, breathlessness, agitation, uncertainty about prognosis or disagreement about discharge. The specialist consultation can focus on the unresolved problem and on communication among clinicians, the patient and the family. It can also help identify a service that will actually be able to continue care after discharge. The consultation works alongside the treating team. Calling specialists does not transfer the primary team's responsibility to treat reversible illness, explain decisions or act on the plan (p1080–1082).
 
-The admission-day panel in Figure 70-3 starts with life-threatening or life-limiting illness. The question then is whether there are additional needs: difficult physical or psychological symptoms, repeated admissions for the same problem in recent months, an especially complex home situation or transition, or failure to thrive manifested by decline in function, anorexia or weight loss. Answering “No, I would not be surprised” to the **12-month** surprise question also prompts consideration. These are consultation triggers. No single trigger establishes imminent death or prescribes a particular ceiling of treatment (p1082).
+The admission-day panel in Figure 70-3 starts with life-threatening or life-limiting illness. The question then is whether there are additional needs: difficult-to-control physical or psychological symptoms, more than one admission for the same reason in the last several months, a complex home environment or transition across care settings, or failure to thrive manifested by functional decline, anorexia or weight loss. Answering “No, I would not be surprised” to the **12-month** surprise question also prompts consideration. These are consultation triggers. No single trigger establishes imminent death or prescribes a particular ceiling of treatment (p1082).
 
-Use the exam alternatives to test the difference. A recent admission for the same problem directly signals recurrence. Delirium can cause profound distress and interfere with communication or safe discharge; pain can remain uncontrolled despite opioids. Both scenarios may justify specialist help, and the item accepted them. To apply the figure clinically, ask what remains difficult to control and how the patient and team are coping. Opioid use alone describes a treatment; it does not describe its effectiveness. Age alone describes neither symptom burden nor the complexity of the decision (p1082).
+Distinguish unconditional triggers from context-dependent symptoms. A recent repeat admission for the same reason directly signals recurrence. Delirium can cause profound distress and interfere with communication or safe discharge, and pain can remain uncontrolled despite opioids; either warrants specialist input when difficult to control. To apply the figure clinically, ask what remains difficult to control and how the patient and team are coping. Opioid use alone describes a treatment rather than its effectiveness, and chronological age alone describes neither symptom burden nor decision complexity (p1082).
 
-On later hospital days, the figure prompts a different review. In a prolonged ICU course of **more than 7 days**, the immediate lifesaving question may have given way to uncertainty about the likelihood and quality of recovery. The primary team may need help clarifying prognosis, goals or resuscitation preferences. Refractory symptoms and the surprise question remain relevant. The timing distinction matters in an exam: a later-course example cannot be used as a literal observation on the day a new patient arrives, even though another admission-day trigger may already be present (p1082).
+On later hospital days, the figure prompts a different review. In a prolonged ICU course of **more than 7 days**, the immediate lifesaving question may have given way to uncertainty about the likelihood and quality of recovery. The primary team may need help clarifying prognosis, goals or resuscitation preferences. Refractory symptoms and the surprise question remain relevant. Separating day-1 triggers from subsequent-day triggers helps teams distinguish admission-day indicators from needs that emerge during a prolonged hospital course (p1082).
 
 Prepare for a family meeting by clarifying what each clinician has told the patient and how much the patient and family wish to know. A relative may understand “rehabilitation” to mean expected return to the old baseline, while clinicians use it to mean a trial of therapy with uncertain benefit. Identify that discrepancy before the next transfer. A useful discussion leaves the recipient with a shared description of current function, achievable aims, the uncertainty that remains and the planned response if recovery does not proceed as hoped (p1081–1083).
 
@@ -81,11 +81,11 @@ If the expected improvement does not occur, reconvene with the person and family
 
 ### Outpatient clinics and home-based programs
 
-A clinic makes possible an ongoing relationship before a serious crisis occurs. The patient can bring concerns that are easy to ignore during a short disease-focused appointment: distressing symptoms between treatments, fears about losing independence, caregiver exhaustion or uncertainty about what to expect. When palliative and disease-specialty services communicate, the same clinician need not reconstruct the entire treatment history at every visit. Clinic follow-up after an inpatient consultation also allows the plan to be adjusted in light of how the patient actually functions outside hospital (p1082–1083).
+A clinic makes possible an ongoing relationship before a serious crisis occurs. The patient can bring concerns that are easy to ignore during a short disease-focused appointment: distressing symptoms between treatments, fears about losing independence, caregiver exhaustion or uncertainty about what to expect. When palliative and disease-specialty services communicate, the same clinician need not reconstruct the entire treatment history at every visit. Clinic follow-up after an inpatient consultation also allows the plan to be adjusted in light of how the patient actually functions outside hospital (p1083).
 
 Figure 70-4 distinguishes community models by where and how the service reaches the patient. Consider an ambulatory patient who can attend specialty visits with a relative, a patient in a facility receiving skilled therapy, and someone confined to the house. A referral to the same building does not give all three equal access. Before choosing a model, ask whether transport and a companion are available, how a plan will be implemented in the home and whether there is anyone to call after the clinic closes. A clinic that works well during daytime appointments may still leave an evening crisis uncovered (p1083–1084).
 
-Home-based palliative care can reach patients with advanced illness who do not meet hospice eligibility or who continue treatments inconsistent with a hospice election. This describes the high needs of a population; it cannot be substituted for an individual estimate of survival. Assess not only symptoms but also how the patient obtains food, medication and equipment, whether stairs or the bathroom create a barrier, and who can safely assist when the usual caregiver is absent (p1084).
+Home-based palliative care can reach patients with advanced illness who do not meet hospice eligibility or who continue treatments inconsistent with a hospice election. Completely homebound patients have an approximately **40%** 2-year mortality; this describes the high needs of a population and cannot be substituted for an individual estimate of survival. Assess not only symptoms but also how the patient obtains food, medication and equipment, whether stairs or the bathroom create a barrier, and who can safely assist when the usual caregiver is absent (p1084).
 
 A visit can make mismatches visible. The medication list may assume a complex dosing schedule that a person with memory impairment cannot carry out. A walker that was appropriate on a wide unit may be difficult to maneuver around furniture. A daughter prepared to help in the evening may be unavailable during work hours. The plan can combine simplification of medicines, assistive devices, environmental adaptations, caregiver coaching and community services. The value lies in addressing the actual barrier to comfort or function, rather than merely recording that the patient has the necessary prescription or equipment (p1077–1079, p1084).
 
@@ -105,10 +105,10 @@ Hospice adds a philosophy of holistic care and a defined service model. In the U
 
 Late referral limits the time available for symptom management, preparation and caregiver support. The chapter reports a **median hospice length of service of 18 days** and describes particularly short enrollments near death. A patient who would have valued home support may therefore remain dependent on repeated acute-care visits until very late. Revisit hospice when prognosis and preferences fit, but keep addressing symptoms and function while eligibility or readiness is uncertain. In the opening trajectory, home support, rehabilitation, long-term care and hospice each answer a different need at a different time (p1077–1078, p1084–1086).
 
-## Exam traps
+## Common clinical pitfalls
 
 - Difficult symptoms can prompt a palliative consultation on admission. An opioid prescription alone does not establish that symptoms are difficult to manage (p1082).
-- A person receiving restorative care or lacking a clear hospice prognosis can still benefit from palliative care at home (p1083–1085).
+- A person receiving restorative care or lacking a clear hospice prognosis can still benefit from palliative care at home or in long-term care (p1083–1085).
 
 ## Past exam questions
 
@@ -126,11 +126,11 @@ Late referral limits the time available for symptom management, preparation and 
 
 **3. Which admission-history finding is a day-one consultation trigger?**
 
-<details><summary>Answer</summary>More than one admission for the same reason during recent months in a patient with life-threatening or life-limiting illness (p1082).</details>
+<details><summary>Answer</summary>More than one admission for the same reason in the last several months in a patient with life-threatening or life-limiting illness (p1082).</details>
 
-**4. How should opioid-requiring pain and delirium in the exam be interpreted?**
+**4. When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?**
 
-<details><summary>Answer</summary>Both received credit. The figure refers to difficulty controlling distressing physical or psychological symptoms, so assess severity and response (p1082).</details>
+<details><summary>Answer</summary>When physical or psychological symptoms are <strong>difficult to control</strong>; a diagnosis or opioid prescription alone does not establish uncontrolled distress, so assess symptom severity and response to treatment (p1082).</details>
 
 **5. Which changes illustrate failure to thrive in the admission figure?**
 
