@@ -10,7 +10,7 @@ Study summary of Chapter 2; the book and the full chapter are the reference.
 - Improved survival and declining birth rates reshape age distributions; population aging differs across countries and historical periods (p23-25).
 - Interpret remaining life expectancy at a specified age separately from life expectancy at birth; survival curves reflect changing mortality across the lifespan (p25-26).
 - Distinguish age effects, period effects shared during an event, and birth-cohort effects from shared historical exposure (p26-27).
-- The dependency ratio compares conventional working/nonworking age groups; it does not establish an individual's actual work or economic dependence (p27).
+- The dependency ratio compares conventional working/nonworking age groups; it does not establish an individual's actual work or economic dependence (p27-28).
 - US older populations are becoming more diverse. Aggregate survival gains coexist with racial, ethnic and socioeconomic differences in morbidity and disability (p27).
 
 **Disease burden, function and cognition**
@@ -66,11 +66,11 @@ Multimorbidity counts coexisting chronic conditions without designating one prim
 
 ### What service and prescription data can and cannot show
 
-Figure 2-9 shows prescription use over a defined recent period by age. The chapter reports that about **two-thirds** of adults aged **65 or older** used at least **three drugs**, and **40%** used at least **five**. Medication count reflects disease burden and care processes and can flag interaction or treatment burden, but does not by itself demonstrate inappropriate prescribing. It also matters whether a survey counts prescriptions dispensed, medicines reported as taken or all products actually used. Those measures need not identify the same people (p31–32).
+Figure 2-9 shows prescription use over a defined recent period by age. The chapter reports that about **two-thirds** of adults aged **65 or older** used at least **three drugs**, and **40%** used at least **five** (Figure 2-9 prints **68%** and **41%**). Medication count reflects disease burden and care processes and can flag interaction or treatment burden, but does not by itself demonstrate inappropriate prescribing. It also matters whether a survey counts prescriptions dispensed, medicines reported as taken or all products actually used. Those measures need not identify the same people (p32).
 
 Table 2-5 reports visits, not unique patients. In the **2016** US data, people aged **75 or older** had **547 outpatient visits per 100 people per year**, and **54% of visits** were for chronic problems. This does not imply that 547 percent of patients visited or that every patient had the same frequency. A subgroup with very frequent visits can increase the average while another subgroup faces serious access barriers. Table 2-6 uses the first-listed diagnosis for hospitalizations, so it does not enumerate every disease contributing to each admission (p32–33).
 
-Figures 2-10 and 2-11 deal with different measures. The cardiovascular figure plots prevalent heart failure, stroke and coronary disease by age and sex. The cancer figure shows incidence rates for particular cancers in men and women by age. High prevalence may reflect many long-term survivors, whereas a high incidence rate refers to new events over time. Sensory impairments show why neither death nor hospitalization captures the full clinical burden: untreated hearing or visual loss can restrict communication, mobility and participation while never becoming the first-listed reason for hospital admission (p32–35).
+Figures 2-10 and 2-11 deal with different measures. The cardiovascular figure plots prevalent heart failure, stroke and coronary disease by age and sex. The cancer figure shows incidence rates for particular cancers in men and women by age. High prevalence may reflect many long-term survivors, whereas a high incidence rate refers to new events over time. Sensory impairments show why neither death nor hospitalization captures the full clinical burden: untreated hearing or visual loss can restrict communication, mobility and participation while never becoming the first-listed reason for hospital admission (p33–35).
 
 ### Measuring function and following transitions
 
@@ -80,7 +80,7 @@ The Short Physical Performance Battery samples standing balance, usual walking a
 
 Figure 2-12 compares disability status across Medicare beneficiaries by age, sex and racial or ethnic group and includes institutional care. Figure 2-13 separates prevalent mobility disability from incidence in people who were initially nondisabled and from subsequent transitions. These denominators matter. Higher prevalence can result from more new cases, a lower probability of recovery, or survival with disability for a longer interval. A cross-sectional survey cannot reveal which of these pathways explains the difference (p34–36).
 
-In a US cohort aged 50–64 at onset of ADL impairment, **2 years** later **4% had died**, **9% had declined further**, **50% remained impaired** and **37% had recovered**. Thus a disability count is a snapshot of movement into, through and out of impaired states. Death is an alternative outcome, not merely a person missing from follow-up. If only survivors are examined, the apparent probability of recovery will be conditional on surviving, and may differ from the probability the original patient or cohort would want to know (p36–37).
+In a US cohort aged 50–64 at onset of ADL impairment, **2 years** later **4% had died**, **9% had declined further**, **50% remained impaired** and **37% had recovered**. Thus a disability count is a snapshot of movement into, through and out of impaired states. Death is an alternative outcome, not merely a person missing from follow-up. If only survivors are examined, the apparent probability of recovery will be conditional on surviving, and may differ from the probability the original patient or cohort would want to know (p37).
 
 The disablement pathway moves from disease or injury to an impairment, an altered capacity to perform a task and potentially a restriction in everyday activities. Both the person and the environment modify each step. A stroke can produce an abrupt change; accumulating disease and reduced reserve can produce gradual loss. Figure 2-14 follows contrasting patterns of disability near death and shows why the approach to a medically similar endpoint need not look alike. Planning for a person with longstanding severe dependence differs from planning for someone who had little disability until a final rapid decline (p36–37).
 
@@ -88,9 +88,9 @@ Figure 2-15 relates the number of chronic conditions to predicted limitations ac
 
 ### Cognition and biomarkers in population studies
 
-A brief cognitive instrument samples selected domains; results depend on the tasks, education, language, sensory function and severity range represented. A ceiling effect can mask differences among people at a higher level of function. Clinical dementia involves more than a low screening score, and a diagnosis recorded in an administrative database reflects recognition and coding as well as disease. A study using face-to-face assessment can therefore yield a different estimate from a claims analysis without either being a simple arithmetic error (p39–40).
+A brief cognitive instrument samples selected domains; results depend on the tasks, education, language, sensory function and severity range represented. A ceiling effect can mask differences among people at a higher level of function. Clinical dementia involves more than a low screening score, and a diagnosis recorded in an administrative database reflects recognition and coding as well as disease. A study using face-to-face assessment can therefore yield a different estimate from a claims analysis without either being a simple arithmetic error (p40).
 
-Figure 2-17 pools age- and sex-specific dementia prevalence from European cohorts. The shape of the curve shows the importance of age structure: a sample containing more very old participants can have higher overall prevalence even if each age-specific rate matches another sample. Survival after diagnosis also matters. A cross-sectional difference between women and men is not, on its own, evidence of a difference in incidence. For an individual with fluctuating attention or sensory impairment, a population prevalence does not substitute for assessing the immediate clinical presentation (p39–40).
+Figure 2-17 pools age- and sex-specific dementia prevalence from European cohorts. The shape of the curve shows the importance of age structure: a sample containing more very old participants can have higher overall prevalence even if each age-specific rate matches another sample. Survival after diagnosis also matters. A cross-sectional difference between women and men is not, on its own, evidence of a difference in incidence. For an individual with fluctuating attention or sensory impairment, a population prevalence does not substitute for assessing the immediate clinical presentation (p40).
 
 A biomarker can indicate exposure, a biological response, disease or prognosis. A marker associated with age is not automatically a cause of aging or a validated surrogate for disability or survival. Composite measures combine information across several systems; physiological tests, imaging and molecular profiles capture different aspects of reserve or pathology. An epigenetic clock trained to estimate chronological age can predict what it was trained to predict without proving that a treatment which changes its value prolongs healthy life. Look for longitudinal prediction of meaningful outcomes and independent validation (p40–42).
 
@@ -104,15 +104,11 @@ Education, income, neighborhood resources, discrimination and social networks in
 
 When comparing decline across racial or ethnic groups, ask which exposures, social conditions, migration histories and health-care barriers are represented by the categories used. Marginalization and structural disadvantage can operate over the life course, and groups include substantial variation within them. A population association can identify a need for equitable intervention without predicting an individual's abilities or preferences. In a clinical assessment, ask what obstacle actually limits participation; in a population study, define the exposure and denominator clearly enough to distinguish that obstacle from differences in age, case finding and survival (p31, p42–44).
 
-## Exam traps
+## Common pitfalls
 
 - Life expectancy at birth and remaining life expectancy after reaching an older age have different denominators (p25–26).
 - A large number of people with a disease can reflect longer survival after onset as well as new cases (p36).
 - A transition into disability may be followed by recovery. Cross-sectional prevalence does not show the direction of change (p36–37).
-
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
 ## Recall drill
 
@@ -130,7 +126,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. Why use remaining life expectancy for someone already aged 65?**
 
-<details><summary>Answer</summary>That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p25–26)</details>
+<details><summary>Answer</summary>That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p25)</details>
 
 **5. How does a cohort effect differ from a period effect?**
 
@@ -162,7 +158,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **12. How do progressive and catastrophic disability differ?**
 
-<details><summary>Answer</summary>One develops gradually. The other can begin suddenly after an acute event such as a stroke. (p37)</details>
+<details><summary>Answer</summary>Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p37)</details>
 
 **13. Why repeat functional assessment after an episode of disability?**
 
@@ -170,7 +166,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **14. Why interpret a near-perfect cognitive screening score cautiously?**
 
-<details><summary>Answer</summary>A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p39–40)</details>
+<details><summary>Answer</summary>A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p40)</details>
 
 **15. How can a neighborhood change disability without changing a diagnosis?**
 

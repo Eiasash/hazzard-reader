@@ -10,7 +10,7 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 - Chronologic age does not define a uniform psychosocial stage. Culture, prior experience, biology and available resources shape aging and responses to loss (p65-67).
 - Social integration and satisfying relationships support meaning and well-being; low social activity and loneliness are associated with worse health and function (p68).
 - Loneliness is perceived isolation, distinct from simply counting contacts. Explore relationship quality as well as network size (p68).
-- Families remain central sources of long-term support. Caregiving depends on patient needs, family resources, relationships and the wider social setting (p69).
+- Families remain central sources of long-term support. Caregiving depends on patient needs, family resources, relationships and the wider social setting (p69–70).
 
 **Stress and emotional life**
 - Prolonged stress can overwhelm regulatory capacity and affect decision making and physical health. Assess both major events and continuing strain (p70-71).
@@ -24,7 +24,7 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 - Community agencies, villages and naturally occurring retirement communities may support independence; volunteer activity and lifelong learning can promote engagement (p76-77).
 - Sensory, physical or cognitive barriers may hinder informed decisions without removing interest in participating. Ask whether patients feel informed (p78-79).
 - Quality of life extends beyond health status; meaningful goals and valuation of life should guide care alongside functional assessment (p79).
-- Advance planning clarifies values and future preferences. Persistent grief or existential distress may need targeted help; dignity therapy may support meaning near end of life (p79-80).
+- Advance planning clarifies values and future preferences. Persistent grief or existential distress may need targeted help; dignity therapy may support meaning near end of life (p80).
 - Include mood, social support, finances, home safety, caregivers, burden, spirituality and decision-making arrangements in comprehensive geriatric assessment (p80).
 
 ### Interpreting a smaller social network
@@ -33,7 +33,7 @@ Socioemotional selectivity theory starts from the person's perception of time. W
 
 Selection, optimization and compensation describe another way to preserve well-being. A person chooses the activities that matter most, invests limited energy in them and finds ways around losses. Physical disability still matters: in the Women's Health and Aging Study, depressed mood was reported in **13%** of women with moderate functional limitations and **29%** of women with ADL difficulty who received personal assistance. Those observations should prompt assessment of mood and support without assuming how any individual feels (p72–73).
 
-Dignity therapy gives a person with life-limiting illness an opportunity to recount accomplishments and experiences. The resulting narrative can be edited with the person and shared as they wish. Its aim is meaning near the end of life, a different task from selecting medical interventions in advance care planning (p79–80).
+Dignity therapy gives a person with life-limiting illness an opportunity to recount accomplishments and experiences. The resulting narrative can be edited with the person and shared as they wish. Its aim is meaning near the end of life, a different task from selecting medical interventions in advance care planning (p80).
 
 ### Chronological age, social time and resilience
 
@@ -79,13 +79,13 @@ Figures 4-5 and 4-6 place housing and transportation alongside accessible outdoo
 
 Figure 4-7 presents a range of home, community and residential supports. At home, skilled health services address different needs from homemaking, personal care, meal delivery or social visiting. A person who needs help with bathing may not require constant nursing care, and a person requiring clinical monitoring may also need food and practical help. Assess who will provide each component, its frequency and affordability, and what happens if a caregiver becomes unavailable. The least restrictive feasible option depends on this combination, not on housing preference alone (p74–76).
 
-Villages and naturally occurring retirement communities illustrate two different routes to coordinated services. A village can organize members and arrange practical support or activities across a neighborhood. A naturally occurring retirement community develops as residents already living in a place age together, creating a concentration of needs and opportunities to provide services. Neither label ensures that a particular person can afford membership, has access to transport or will be comfortable seeking help. Evaluate the actual supports and their reach, then connect the person to the aging services network where needed (p75–77).
+Villages and naturally occurring retirement communities illustrate two different routes to coordinated services. A village can organize members and arrange practical support or activities across a neighborhood. A naturally occurring retirement community develops as residents already living in a place age together, creating a concentration of needs and opportunities to provide services. Neither label ensures that a particular person can afford membership, has access to transport or will be comfortable seeking help. Evaluate the actual supports and their reach, then connect the person to the aging services network where needed (p75–76).
 
 ### Engagement and transitions in family or work roles
 
 Volunteering can provide a purposeful role, social contact, cognitive stimulation and activity. Figure 4-8 proposes pathways through which these features might support physical, psychological and cognitive functioning. Participation also requires enough health, mobility and support to begin, so volunteers in an observational comparison may already differ from nonparticipants. To apply the finding, choose a role the patient values and can sustain. An opportunity that demands travel or stamina beyond present capacity can exclude precisely those who would appreciate the connection (p76–77).
 
-Lifelong learning can support identity and social engagement even outside paid employment. Ask whether the person seeks new knowledge, contact with peers, an opportunity to teach or simply a routine reason to leave the house. Different activities meet those aims. Sensory access, cost, transport and provision for disability determine whether an apparently available course or group can function as a real opportunity. Meaningful engagement is better assessed by what the person gains from participation than by the number of scheduled activities (p76–77).
+Lifelong learning can support identity and social engagement even outside paid employment. Ask whether the person seeks new knowledge, contact with peers, an opportunity to teach or simply a routine reason to leave the house. Different activities meet those aims. Sensory access, cost, transport and provision for disability determine whether an apparently available course or group can function as a real opportunity. Meaningful engagement is better assessed by what the person gains from participation than by the number of scheduled activities (p77).
 
 Retirement is a change in income, time structure, identity and relationships. Its effect depends partly on voluntariness, timing, resources and the availability of valued replacement roles. Someone leaving an exhausting job by choice may experience relief; someone forced to stop work after illness may lose income, ordinary social contact and a valued sense of competence at once. Before attributing symptoms to “retirement,” identify which of those changes was difficult and whether work-like structure, learning, volunteering or practical financial support would address it (p77–78).
 
@@ -101,7 +101,7 @@ In health-care decisions the barrier may be communication rather than lack of in
 
 Health-related quality of life captures limitations attributable to health; valuation of life asks about the person's continuing attachment to life itself. A person can report worse walking or greater dependence while still placing high value on relationships, future events, beliefs or contributions to others. An outsider cannot infer how much life is valued from a count of impairments. In a treatment discussion, separate the question of how an intervention changes function from whether that change is acceptable in light of what makes life worthwhile to this person (p79).
 
-Advance planning gives an opportunity to articulate those values before a crisis. Practical questions about who will speak for the person, where they wish to be and what burdens are acceptable belong alongside choices about particular interventions. The chapter also describes dignity therapy, a brief guided reflection on meaningful achievements and experiences that can be shared with family. It addresses meaning and legacy rather than completing a treatment order. A patient may benefit from one, both or neither, depending on their wishes and the nature of the distress (p79–80).
+Advance planning gives an opportunity to articulate those values before a crisis. Practical questions about who will speak for the person, where they wish to be and what burdens are acceptable belong alongside choices about particular interventions. The chapter also describes dignity therapy, a brief guided reflection on meaningful achievements and experiences that can be shared with family. It addresses meaning and legacy rather than completing a treatment order. A patient may benefit from one, both or neither, depending on their wishes and the nature of the distress (p80).
 
 During comprehensive geriatric assessment, connect psychosocial history to the observed problem. For unintentional weight loss, ask about grief, poverty, isolation, ability to shop and cook, substance use and depressive symptoms as well as bodily disease. For repeated falls, ask what happens when the person needs help, whether fear has narrowed activity and whether the home permits safe movement. Document the person who can reliably provide help, the caregiver's own limits and the patient's priorities. These findings move psychosocial assessment from a generic inventory to explanations and interventions the patient may actually use (p80).
 
@@ -135,7 +135,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **5. What shapes how much help an older parent receives?**
 
-<details><summary>Answer</summary>The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (p69)</details>
+<details><summary>Answer</summary>The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (p69–70)</details>
 
 **6. What is resilience in the chapter's account of stress?**
 
@@ -155,7 +155,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **10. How might a village or community program support aging in place?**
 
-<details><summary>Answer</summary>By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (p75–77)</details>
+<details><summary>Answer</summary>By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (p75–76)</details>
 
 **11. Which circumstances make adjustment to retirement easier?**
 
@@ -163,7 +163,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **12. Why ask a surviving spouse about events before the death?**
 
-<details><summary>Answer</summary>Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (p78–79)</details>
+<details><summary>Answer</summary>Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (p78–80)</details>
 
 **13. What should be checked when a patient appears disengaged from a decision?**
 

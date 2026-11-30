@@ -2,25 +2,21 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 
 # Chapter 37 Study: Sexuality, Sexual Function, and the Aging Man
 
-## What the exams asked
+## High-yield clinical priorities
 
-<cite class="study-locator">The earlier exam-yield ranking counted seven questions under this chapter. The published references for all seven point elsewhere. September 2024 Q50 cites Chapter 47, p. 712, where the drug table begins. The [finasteride row continues on p. 713](?chapter=47#p713). June 2025 Q89 cites Chapter 97, pp. 1533–1534, for a [contraindication to testosterone](?chapter=97#p1534). No 2020–2026 exam question cites Chapter 37 directly.</cite>
-
-The following cues come from this chapter’s **practice questions**.
-
-- New erectile difficulty with exertional chest discomfort calls for a [cardiovascular assessment](?chapter=37#ch37-vascular). In diabetes, consider the [duration of disease and neurovascular complications](?chapter=37#ch37-diabetes).
-- Separate [changes in ejaculate volume and recovery time](?chapter=37#p549) from [erectile difficulty after bereavement](?chapter=37#ch37-bereavement).
-- Distinguish the [fluctuating course in multiple sclerosis](?chapter=37#ch37-neurologic) from [persistent vascular or autonomic injury in renal failure and hypoxemia in COPD](?chapter=37#ch37-systemic).
-- Review [medicines associated with sexual dysfunction](?chapter=37#ch37-drugs), especially when symptoms begin after a prescription change.
-- Explain [sildenafil and the nitrate interaction](?chapter=37#ch37-nitrates) and identify [locally administered alprostadil](?chapter=37#ch37-local) when nitrates must continue.
-- Connect androgen deprivation in prostate cancer to [loss of desire](?chapter=37#ch37-androgen). Distinguish [confirmed symptomatic hypogonadism](?chapter=37#ch37-diagnosis) from a single low value in a man with obesity and [suspected sleep apnea](?chapter=44#p647).
+- Treat new erectile dysfunction in men under age 70 as a sentinel sign of [occult cardiovascular disease](?chapter=37#ch37-vascular), and screen all men with newly diagnosed erectile dysfunction for [diabetes mellitus](?chapter=37#ch37-diabetes).
+- Separate normal age-related [changes in the male sexual response cycle](?chapter=37#p549) from [performance anxiety and bereavement ("widower’s syndrome")](?chapter=37#ch37-bereavement).
+- Distinguish the [relapsing-remitting course in multiple sclerosis](?chapter=37#ch37-neurologic) from [vascular/autonomic injury in renal failure and reduced cavernosal nitric oxide in hypoxemic COPD](?chapter=37#ch37-systemic).
+- Review [medication classes associated with sexual dysfunction](?chapter=37#ch37-drugs), lifestyle contributors, and reversible conditions before starting direct therapy.
+- Counsel on [PDE-5 inhibitor precautions, especially the nitrate contraindication](?chapter=37#ch37-nitrates), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
+- Connect androgen deprivation therapy to [loss of libido](?chapter=37#ch37-androgen), and confirm [symptomatic hypogonadism with at least two low morning testosterone levels](?chapter=37#ch37-diagnosis) while evaluating reversible contributors such as obesity and [suspected obstructive sleep apnea](?chapter=44#p647).
 
 ## Summary
 
 **Assessment and context**
 
-- Initiate a respectful discussion and assess the particular concern: erection, desire, performance anxiety or orgasm/ejaculation (p549, p551).
-- Explore partner and psychological factors, depression, vascular disease, diabetes and medication effects (p550-551).
+- Initiate a respectful discussion and assess the particular concern: erection, desire, performance anxiety or orgasm/ejaculation (pp. 547, 549–551).
+- Explore partner and psychological factors, depression, vascular disease, diabetes and medication effects (pp. 547, 550–551).
 - Erectile dysfunction commonly has vascular or neurologic causes; low testosterone is not its universal explanation (p547, p550-551).
 
 Ask what has changed for the patient and what he would like to regain. Loss of desire, inability to maintain rigidity and delayed climax can all produce the complaint “sex is different.” They lead to different investigations. With permission, a partner can help clarify onset, the effects of illness and whether the problem occurs in particular situations (pp. 549–551).
@@ -29,11 +25,11 @@ Ask what has changed for the patient and what he would like to regain. Loss of d
 
 An erection requires both arterial inflow and trapping of blood within the corpora. Atherosclerosis limits inflow. Chronic hypoxia can also replace cavernosal smooth muscle with connective tissue, so expansion no longer compresses the draining venules adequately. This explains how a man can achieve initial tumescence yet lose rigidity (p. 550, Table 37-2).
 
-**Chest discomfort changes the priority.** Diabetes, hypertension, smoking and dyslipidemia increase both coronary and penile vascular risk. The association between new erectile dysfunction and previously unrecognized vascular disease is especially informative below age 70. In the practice case the man already has exertional symptoms (p550, Figure 37-2).
+**Chest discomfort changes the priority.** Diabetes, hypertension, smoking and hyperlipidemia increase both coronary and penile vascular risk. The association between new erectile dysfunction and occult cardiovascular disease is particularly strong below age 70, and Hazzard recommends appropriate screening and treatment for cardiovascular disease in men under age 70 presenting with erectile dysfunction; exertional chest discomfort prioritizes cardiac evaluation before erectile-dysfunction therapy (p. 550, Figure 37-2).
 
 > Current practice (not the book): Evaluate possible ischemia and exercise tolerance before treatment. Patients at intermediate or indeterminate cardiovascular risk need exercise stress testing before resuming sexual activity; if they cannot exercise, pharmacologic stress imaging can help reclassify their risk. [EAU, 2026, Figure 5.3, adapted from Princeton IV](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction).
 
-**Diabetes affects two pathways.** Autonomic neuropathy can impair initiation of the response while vascular injury limits blood supply. Age, diabetes duration and evidence of complications predict erectile difficulty better than the degree of hyperglycemia. A markedly elevated HbA1c matters for diabetes care, but it cannot identify the cause on its own. Erectile difficulty sometimes prompts the first diagnosis of diabetes (p. 550).
+**Diabetes affects two pathways.** Autonomic neuropathy can impair initiation of the response while vascular injury limits blood supply. Age, diabetes duration, autonomic neuropathy and other diabetic complications appear to predict erectile difficulty better than the severity of hyperglycemia. Erectile difficulty is sometimes the first symptom of diabetes, so all men with newly diagnosed erectile dysfunction should be evaluated for possible diabetes (p. 550).
 
 ## Sorting out the cause
 
@@ -45,7 +41,7 @@ An erection requires both arterial inflow and trapping of blood within the corpo
 
 > Current practice (not the book): A small uncontrolled series found improved erection scores during testosterone treatment of hypogonadal men receiving dialysis. Causation is uncertain. [Skiba et al., 2022](https://pubmed.ncbi.nlm.nih.gov/36014950/).
 
-**Medication chronology.** Ask about baseline function, then align the onset of symptoms with new prescriptions or dose changes. SSRIs, venlafaxine, tricyclic antidepressants, beta blockers, diuretics, antiandrogens and chronic opioids can contribute. In the practice case, starting sertraline six months earlier matters alongside bereavement, diabetes and antihypertensive use (p. 551).
+**Medication chronology.** Ask about baseline function, then align the onset of symptoms with new prescriptions or dose changes. SSRIs, venlafaxine, tricyclic antidepressants, beta blockers, diuretics, antiandrogens and chronic opioids can contribute. Sexual adverse effects are largely medication class effects and are unlikely to precipitate symptomatic erectile dysfunction in a man with no prior erectile problems, but may unmask clinically significant dysfunction in men with mild preexisting erectile dysfunction (p. 551).
 
 **Endocrine and urologic clues.** Hypothyroidism tends toward delayed ejaculation and hyperthyroidism toward premature ejaculation. Recovery can take months after thyroid function normalizes. Lower urinary tract symptoms and erectile difficulty often coexist. Radical prostate surgery and pelvic irradiation can impair erections, whereas transurethral resection for benign enlargement seldom causes erectile dysfunction. Nerve preservation improves the chance of retaining potency. Penile fibrosis in Peyronie disease is another structural clue (p. 551).
 
@@ -62,7 +58,7 @@ For someone who smokes or drinks heavily, the history identifies a potentially r
 
 > Current practice (not the book): The product labels permit sildenafil, vardenafil, tadalafil and avanafil with or without food. High-fat meals can delay absorption of some agents. Counsel about timing and prohibit concurrent nitrates. [Sildenafil US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
 
-  > Current practice (not the book): Avanafil may be taken with or without food. A high-fat meal can delay peak concentration. [FDA prescribing information, 2022, §§2.2, 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202276s020lbl.pdf).
+> Current practice (not the book): Avanafil may be taken with or without food. A high-fat meal can delay peak concentration. [FDA prescribing information, 2022, §§2.2, 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202276s020lbl.pdf).
 - These agents are contraindicated with nitrates; caution with alpha blockers because of hypotension. Headache, flushing and dyspepsia are common (p552).
 
 > Current practice (not the book): Alongside nitrates, guanylate cyclase stimulators such as riociguat are contraindicated with PDE-5 inhibitors because of hypotension. [Sildenafil US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
@@ -115,6 +111,28 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 
 בשיחה על קשר חדש חשוב להסביר שגם בגיל מבוגר אפשר להידבק בזיהומים המועברים במגע מיני. קונדום מסייע בהפחתת הסיכון. אם הופיעו כאב, גרד או רגישות באיברי המין, משרד הבריאות ממליץ לפנות לבדיקה רפואית. ראו בסעיף ״מין בטוח בגיל המבוגר״. [משרד הבריאות, מיניות בגיל השלישי](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
 
-## Exam questions
+## Recall drill
 
-No past-exam questions are currently linked to this chapter.
+**1. Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?**
+
+<details><summary>Answer</summary>Four changes in Table 37-1: <strong>decreased penile rigidity</strong>, <strong>less well-defined sense of impending orgasm</strong>, <strong>shortening of the ejaculatory event and orgasmic phase</strong>, and <strong>increased occurrence of resolution without ejaculation</strong> (p. 549, Table 37-1).</details>
+
+**2. Who can give surrogate consent for sexual relations in a nursing home resident with dementia?**
+
+<details><summary>Answer</summary><strong>No one</strong>—there are no surrogate decision makers for sexual relations. Capacity to consent must be assessed individually and involves <strong>knowledge, capacity, and voluntariness</strong> (p. 549).</details>
+
+**3. What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?**
+
+<details><summary>Answer</summary>Screen and treat for <strong>occult cardiovascular disease</strong> (ED is a sentinel symptom, especially below age 70) and evaluate for possible <strong>diabetes mellitus</strong>, the most common single disease causing ED (p. 550, Figure 37-2).</details>
+
+**4. How do end-stage renal disease and hypoxemic COPD differ in response to systemic therapy for erectile dysfunction?**
+
+<details><summary>Answer</summary>In renal failure, <strong>neither hemodialysis nor testosterone replacement</strong> has been shown to improve ED. In hypoxemic COPD, low PaO2 reduces cavernosal nitric oxide and <strong>oxygen therapy may improve erectile function</strong> in some men (p. 551).</details>
+
+**5. Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?**
+
+<details><summary>Answer</summary><strong>Sildenafil and vardenafil</strong> must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with PDE-6 to cause a <strong>“blue haze”</strong>; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than <strong>30 minutes</strong> (p. 552).</details>
+
+**6. What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?**
+
+<details><summary>Answer</summary>Diagnosis requires <strong>symptoms and signs of testosterone deficiency</strong> plus <strong>consistently low morning (preferably fasting) serum testosterone on at least two occasions</strong>. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for ED), but <strong>does not improve sexual function in eugonadal men</strong> (pp. 552–553).</details>

@@ -14,7 +14,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 
 **History and the life course**
 - Colonialism, slavery, segregation and later policies can have lasting health effects. Understand mistrust as potentially reflecting trust that institutions have not earned (p98-99).
-- The developmental life-course view emphasizes sensitive periods; the structural view emphasizes cumulative, socially patterned exposures and weathering (p100).
+- The developmental life-course view emphasizes critical periods or developmental windows; the structural view emphasizes cumulative, socially patterned exposures and weathering (p100).
 - Older Indigenous, LGBT+, incarcerated, immigrant and rural populations may face distinct and intersecting barriers; individual assessment remains necessary (p99-100).
 
 **Translate assessment into action**
@@ -22,9 +22,9 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 - Invite discussion of discrimination and prior care experiences; also recognize coping strategies, strengths and health-promoting behaviors (p101-102).
 - Use the patient's terms and pronouns, accessible communication and appropriate language services. Cultural knowledge should not become stereotyping (p100, p102).
 - Include family, friends and supports chosen by the patient; avoid restrictive definitions of family or imposing clinician preferences (p102).
-- Organizational/policy approaches include workforce diversity, integrated health and community services, funding and evaluation of local outcomes (p102-103).
+- Organizational/policy approaches include workforce diversity, integrated health and community services, expanded funding, implicit bias/antiracist/cultural competency training, and structured local screening and follow-up (p102-103).
 - Community services may meet nutritional, housing, counseling, safety and financial needs, but availability, quality and access vary; check actual local resources before referral (p104).
-- Assess consequences of clinical decisions such as stopping driving, including isolation and transport access. Work with the patient to connect medical recommendations with practical support (p104-105).
+- Avoid assumptions about marital status or chosen supports when addressing sensitive decisions such as driving cessation; ask whom the patient wants involved and connect safety recommendations with practical transport support (p104-105).
 
 ### Applying the social ecological model to a fall
 
@@ -44,7 +44,7 @@ Figure 6-1 uses falls to distinguish a *domain* from a *level of action*. Educat
 
 ### Follow a plausible pathway rather than using identity as an explanation
 
-Figure 6-2 is the National Institute on Aging research framework. Its environmental column includes residential segregation, geographic access, toxins, income, education and health services. The sociocultural column includes social norms, discrimination, family and workplace stress, bias and loneliness. The behavioral column includes coping, resilience, social support and health practices. The biological column includes physiological stress responses, inflammation and cellular processes. All are interpreted over the life course. A group label at the top of the diagram identifies a dimension along which experiences may differ. It does not provide the biological mechanism by which a particular patient developed an illness (p97–98).
+Figure 6-2 is the National Institute on Aging research framework. Its environmental column includes residential segregation, geographic access, toxins, income, education and health services. The sociocultural column includes social norms, institutional racism, family and workplace stress, bias and loneliness. The behavioral column includes coping, resilience, social support, discrimination and health practices. The biological column includes physiological stress responses, inflammation and cellular processes. All are interpreted over the life course. A group label at the top of the diagram identifies a dimension along which experiences may differ. It does not provide the biological mechanism by which a particular patient developed an illness (p97–98).
 
 For example, repeated relocation may disrupt access to a regular clinician, socially supportive relationships, medications and a place to exercise. The resulting change in blood pressure, mobility or mood can be recorded as a biological or clinical outcome. The diagram encourages asking how that endpoint came about and which part of the sequence can be changed. Observing that an outcome is more common in one group cannot establish which pathway operated, and a proposed stress mechanism should not be treated as proof about a particular individual. Information about opportunities, exposures and the patient's account is necessary to move beyond the association (p96–100).
 
@@ -62,7 +62,7 @@ The chapter's U.S. population figures illustrate why a uniform older-adult profi
 
 Figure 6-4 spans infancy, childhood, early and middle adulthood, and late adulthood. The illustrative foci move from family and education to occupation and retirement. Environmental quality, housing, psychological stress, income, social connectedness and health-care access can operate over different parts of that sequence. The diagram places outcomes such as maternal and fetal health, disease burden, functional capacity and life expectancy on different time scales. Arrows indicate that onset and duration vary; they are not a timetable requiring every person to experience a fixed exposure at a fixed age (p100–101).
 
-The developmental life-course perspective emphasizes critical or sensitive periods during which an exposure may have long-lasting consequences. An adverse exposure during fetal development or infancy may affect health long after the immediate exposure has ended. The structural perspective asks why harmful and protective exposures recur unevenly over a lifetime. Housing insecurity, hazardous employment, restricted access to education and difficulty obtaining care can accumulate rather than acting as isolated events. The weathering hypothesis links chronic exposure to such structural disadvantage with a greater burden of disease. The two perspectives answer different questions about *when* an exposure matters and *why* it remains concentrated (p100–101).
+The developmental life-course perspective emphasizes critical periods or developmental windows during which an exposure may have long-lasting consequences. An adverse exposure during fetal development or infancy may affect health long after the immediate exposure has ended. The structural perspective asks why harmful and protective exposures recur unevenly over a lifetime. Housing insecurity, hazardous employment, restricted access to education and difficulty obtaining care can accumulate rather than acting as isolated events. The weathering hypothesis links chronic exposure to such structural disadvantage with a greater burden of disease. The two perspectives answer different questions about *when* an exposure matters and *why* it remains concentrated (p100–101).
 
 A life history can also reveal health-promoting resources. Long-standing relationships, community organizations, spiritual practices and strategies learned during prior adversity may help an older adult manage illness or maintain independence. Asking only about deficits can miss the person who provides transport, the group that shares meals or the coping routine that sustains activity. Ask what has helped the patient address similar problems before and which support they want involved now. Recognizing resilience does not imply that an individual should be left to compensate for a remediable structural barrier (p97, p100–103).
 
@@ -72,7 +72,7 @@ The chapter describes Indigenous communities affected by displacement, historica
 
 For LGBT+ older adults, family-of-choice relationships may be central to daily help, care decisions and safety. Earlier discrimination and restrictions on benefits may influence whether someone feels safe disclosing a relationship. Ask who matters to the person, which names or pronouns they use and who may receive information. A marriage entry, emergency contact or next-of-kin field cannot answer each of those questions. Invite the chosen supporter with the patient's permission and give the patient space to speak privately when needed. The same open approach can benefit people who do not use any particular identity label (p98–102, p104–105).
 
-Older incarcerated adults face barriers during imprisonment and after release. The chapter notes that studies often use **age 50** as the threshold for older prisoners, reflecting an earlier burden of chronic disease and disability; this is not a universal biological threshold for old age. A person may need mental health care, accessible accommodation or nursing-home-level support after release while facing barriers to admission, benefits or housing. The applicable question is whether an actual transition plan can provide those services. Counting an eligible referral as completed can conceal the very barrier the team hoped to address (p100, p103–104).
+Older incarcerated adults face barriers during imprisonment and after release. The chapter notes that **age 50** is often cited as the cutoff point for older age among incarcerated persons, as incarceration may accelerate aging by **10 to 15 years**; this is not a universal biological threshold for old age. A person may need mental health care, accessible accommodation or nursing-home-level support after release while facing barriers to admission, benefits or housing. The applicable question is whether an actual transition plan can provide those services. Counting an eligible referral as completed can conceal the very barrier the team hoped to address (p100, p103–104).
 
 ### Use a life story to choose one useful action
 
@@ -92,7 +92,7 @@ Before introducing a screening template, decide who asks the questions, where pa
 
 Table 6-2 presents U.S. examples with different functions. Area Agencies on Aging are local or regional coordinating centers focused on older adults, described in the chapter as serving people aged **60 or older**. Aging and Disability Resource Centers can connect people to long-term services and benefits. A meal program can address food access while also providing social contact or an opportunity for someone to notice deterioration. A senior center offers a different kind of connection. Adult day services can provide supervision, activity and respite, but program hours, transport, level of medical support and payment requirements can determine whether attendance is feasible (p104).
 
-Home-based approaches such as CAPABLE connect the older adult's own functional goals with changes in the home and health care. PACE in the U.S. framework described coordinates care for eligible people aged **55 or older** who would otherwise require nursing-home-level care, with a designated network and limited local availability. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
+Home-based approaches such as CAPABLE connect the older adult's own functional goals with changes in the home and health care for low-income older adults. PACE in the U.S. framework described coordinates care for eligible people aged **55 or older** who would otherwise require nursing-home-level care, with a designated network and limited local availability. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
 
 ### The driving case: address safety and preserve the relationship needed to make it possible
 
@@ -126,7 +126,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **3. What does pursuing health equity require beyond describing a difference?**
 
-<details><summary>Answer</summary>Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p97–98)</details>
+<details><summary>Answer</summary>Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p98)</details>
 
 **4. How can a housing hazard involve more than one level of influence?**
 
@@ -144,9 +144,9 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>Restrictions on credit and homeownership shaped where people could live, accumulated household wealth and access to neighborhood opportunities. (p99)</details>
 
-**8. How does the weathering hypothesis complement a sensitive-period explanation?**
+**8. How does the weathering hypothesis complement a critical-period explanation?**
 
-<details><summary>Answer</summary>Weathering emphasizes accumulated exposure to structural disadvantage. The developmental view emphasizes the importance of timing during vulnerable life stages. (p100)</details>
+<details><summary>Answer</summary>Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p100)</details>
 
 **9. How can an open-ended life story reveal a current health barrier?**
 
@@ -158,7 +158,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **11. What else should be elicited alongside discrimination and health risks?**
 
-<details><summary>Answer</summary>Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p101–102)</details>
+<details><summary>Answer</summary>Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p102)</details>
 
 **12. How should the clinician establish who belongs in a conversation about care?**
 
@@ -168,10 +168,10 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (p103–104)</details>
 
-**14. When advising someone to stop driving, what consequences should be anticipated?**
+**14. When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?**
 
-<details><summary>Answer</summary>Loss of independent access to appointments, food and social contacts. Ask about chosen supports and workable transportation alternatives. (p104–105)</details>
+<details><summary>Answer</summary>Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (p104–105)</details>
 
 **15. Give an organizational intervention that a single bedside referral cannot accomplish.**
 
-<details><summary>Answer</summary>Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (p101–104)</details>
+<details><summary>Answer</summary>Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (p102–103)</details>

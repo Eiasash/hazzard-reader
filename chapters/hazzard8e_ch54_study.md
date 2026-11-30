@@ -17,7 +17,7 @@ Study summary of Chapter 54; the book and the full chapter are the reference.
 - During weight loss, exercise attenuates muscle and bone loss but may not eliminate it (p810).
 - Weight-bearing activity may help bone health; fracture-trial evidence has limitations, including potential publication bias (p810-811).
 - Physical activity is associated with lower cancer risk; exercise can benefit people living with cancer (p811).
-- Cognitive trial results are mixed, with modest positive effects overall and substantial heterogeneity in dementia studies (p812).
+- Cognitive trial results are mixed, with moderate positive effects overall and substantial heterogeneity in dementia studies (p812).
 - Sleep, mood, Parkinson disease and stroke-related function may also benefit from appropriately selected programs (p811-813).
 
 **Prescribe and progress safely**
@@ -85,7 +85,7 @@ Physical activity before cancer and activity after cancer diagnosis address diff
 
 Depressed mood can reduce the willingness or energy to initiate activity. Exercise programs may improve depressive symptoms, but the practical challenge is designing one the person can begin and repeat. Ask which activity is accessible and valued, what available support would make participation easier and how a small functional gain might reinforce the next session. Changes in mood, attendance and physical capacity should be assessed separately, since the patient may improve in one domain before another (p811–812).
 
-Cognitive studies differ in whether participants were cognitively intact, at risk of decline or already living with dementia, and in the exercise components and cognitive outcomes used. The chapter reports modest favorable findings overall with substantial heterogeneity. An association between activity and subsequent dementia risk does not establish that beginning a particular program reverses established dementia. In a person with impaired learning or judgment, adapt instruction, supervision and the environment so that the exercise can actually be performed and assess function as well as cognitive-test results (p811–812, p814).
+Cognitive studies differ in whether participants were cognitively intact, at risk of decline or already living with dementia, and in the exercise components and cognitive outcomes used. The chapter reports moderate positive effects overall with substantial heterogeneity. An association between activity and subsequent dementia risk does not establish that beginning a particular program reverses established dementia. In a person with impaired learning or judgment, adapt instruction, supervision and the environment so that the exercise can actually be performed and assess function as well as cognitive-test results (p811–812, p814).
 
 Sleep quality can also change with regular exercise. The studies described assess such outcomes as sleep quality, duration or onset, rather than treating all sleep complaints as a single condition. Consider whether the patient can sustain a daytime activity schedule, how the activity interacts with fatigue and whether a separate sleep disorder requires attention. A person who reports feeling better rested may become more active in daily life even without a dramatic change on a laboratory test. Define which outcome will count as improvement before interpreting the response (p812).
 
@@ -107,7 +107,7 @@ For strength, the printed table lists **8–10 activities** using the major musc
 
 Balance training progressively alters what the person must control. Narrow the base from a two-foot stance to semitandem and tandem positions; add controlled turns or tandem walking to challenge the center of mass dynamically. Heel and toe stands challenge postural muscles. Reducing reliance on visual cues represents another challenge and calls for a safe environment and appropriate support. These exercises answer a different need from achieving a weekly aerobic-minute target and should be explicitly considered in people with mobility limitations or recurrent falls (p813).
 
- Build duration and intensity gradually, check footwear and the surface used, and allow an activity to be modified if pain or imbalance develops. Review medicines and food intake in relation to the planned activity with the treating team. The chapter gives no general medication dose change that applies to everyone beginning exercise (p813–814).
+Build duration and intensity gradually, check footwear and the surface used, and allow an activity to be modified if pain or imbalance develops. Review medicines and food intake in relation to the planned activity with the treating team. The chapter gives no general medication dose change that applies to everyone beginning exercise (p813–814).
 
 Finally, make the plan specific enough to follow. Ask where the activity will occur, which days are realistic, who can assist if needed, and how the patient will know when to progress. A patient unable to sustain the population target can still benefit from tolerable activity maintained over time. Record a feasible starting dose and the next functional milestone, such as a longer walk without stopping or the ability to rise more easily. Revisit both the exercise and the obstacle if the patient cannot follow the prescription, rather than interpreting lack of attendance as lack of physiological potential (p814).
 
@@ -125,7 +125,7 @@ Finally, make the plan specific enough to follow. Ask where the activity will oc
 
 **2. What forms of exercise address different limitations?**
 
-<details><summary>Answer</summary>Aerobic exercise builds endurance, resistance work targets strength and power, and balance work addresses stability (p805–808, p814).</details>
+<details><summary>Answer</summary>Aerobic exercise builds endurance, resistance work targets strength and power, and balance work addresses stability (p805–808, p813–814).</details>
 
 **3. Which group in LIFE showed the larger reduction in mobility disability?**
 
@@ -157,11 +157,11 @@ Finally, make the plan specific enough to follow. Ask where the activity will oc
 
 **10. What is known about cognition and exercise in dementia?**
 
-<details><summary>Answer</summary>Trial results are heterogeneous; pooled effects may be modest and the best exercise dose is uncertain (p812).</details>
+<details><summary>Answer</summary>A meta-analysis of 16 trials in dementia found a significant positive effect (with moderate positive effects overall across cognitive studies), though substantial heterogeneity urges caution and optimal duration and intensity remain uncertain (p812).</details>
 
 **11. What is the usual adult activity target cited here?**
 
-<details><summary>Answer</summary>The chapter cites <strong>150 minutes per week</strong> of activity at moderate intensity. Adapt this when chronic disease limits capacity (p805, p814).</details>
+<details><summary>Answer</summary>The chapter cites a target of <strong>150 minutes per week</strong> (Table 54-3: <strong>150–300 min/wk</strong> moderate-intensity, <strong>75–150 min/wk</strong> vigorous-intensity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).</details>
 
 **12. How should exercise intensity be judged in an older adult with low reserve?**
 

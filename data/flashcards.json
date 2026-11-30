@@ -16613,8 +16613,8 @@
   {
     "id": "ch66-study-8",
     "chapter": "66",
-    "front": "Which class best fits persistent generalized anxiety in the older exam resident after limited psychotherapy benefit?",
-    "back": "An SSRI, represented by citalopram in the choices. The chapter also discusses SNRIs and continuing appropriate psychotherapy (p1033–1034).",
+    "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
+    "back": "An SSRI or SNRI, alongside appropriate psychotherapy, after reviewing potentially aggravating medications (p1033–1034).",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
@@ -17108,7 +17108,7 @@
     "id": "ch36-study-1",
     "chapter": "36",
     "front": "What should a gynecologic history establish after a previous operation?",
-    "back": "The indication, the organs removed or retained, and whether symptoms such as pain, prolapse or incontinence resolved (p527–528).",
+    "back": "The indication, the organs removed or retained, and whether symptoms such as pain, prolapse or incontinence resolved (p527–528, p537).",
     "questionIds": [],
     "recallKeys": [
       "36s:1"
@@ -17277,7 +17277,7 @@
     "id": "ch36-study-14",
     "chapter": "36",
     "front": "Which complications of prolapse prompt specialty referral?",
-    "back": "Persistent ulceration, bleeding, retention associated with recurrent infection, or hydronephrosis (p544).",
+    "back": "Nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent UTIs, or hydronephrosis (p544).",
     "questionIds": [],
     "recallKeys": [
       "36s:14"
@@ -17589,7 +17589,7 @@
     "id": "ch29-study-8",
     "chapter": "29",
     "front": "What proportion had loss of independence in the surgical cohort?",
-    "back": "About 60% at discharge. The estimate belongs to that cohort and time point (p402).",
+    "back": "60% overall at discharge (rising from 50% at ages 65–74 to 84% at 85 and older); the estimate belongs to that cohort and time point (p402).",
     "questionIds": [],
     "recallKeys": [
       "29s:8"
@@ -17654,7 +17654,7 @@
     "id": "ch29-study-13",
     "chapter": "29",
     "front": "Can a person report improved quality of life despite a complication?",
-    "back": "Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402–403).",
+    "back": "Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402).",
     "questionIds": [],
     "recallKeys": [
       "29s:13"
@@ -17706,7 +17706,7 @@
     "id": "ch32-study-2",
     "chapter": "32",
     "front": "Which structures should be inspected when screening a patient who wears dentures?",
-    "back": "Remove the denture and inspect the gums, palate, tongue, cheeks, floor of mouth and lips as well as any remaining teeth (p459, p465).",
+    "back": "Remove the denture and inspect the gums, hard and soft palate, uvula, tongue, cheeks, floor of mouth and lips as well as any remaining teeth (p459, p465).",
     "questionIds": [],
     "recallKeys": [
       "32s:2"
@@ -17823,14 +17823,14 @@
     "id": "ch32-study-11",
     "chapter": "32",
     "front": "When should a persistent oral lesion be biopsied?",
-    "back": "When it has not healed within 2 to 3 weeks after suspected causes have been removed (p461).",
+    "back": "When it has not healed within 2 to 3 weeks after suspected causes have been removed (p460–461).",
     "questionIds": [],
     "recallKeys": [
       "32s:11"
     ],
     "fromRecall": true,
-    "anchor": "p461",
-    "page": 461
+    "anchor": "p460",
+    "page": 460
   },
   {
     "id": "ch32-study-12",
@@ -18275,6 +18275,84 @@
     "page": 509
   },
   {
+    "id": "ch37-study-1",
+    "chapter": "37",
+    "front": "Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?",
+    "back": "Four changes in Table 37-1: decreased penile rigidity, less well-defined sense of impending orgasm, shortening of the ejaculatory event and orgasmic phase, and increased occurrence of resolution without ejaculation (p. 549, Table 37-1).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p549",
+    "page": 549
+  },
+  {
+    "id": "ch37-study-2",
+    "chapter": "37",
+    "front": "Who can give surrogate consent for sexual relations in a nursing home resident with dementia?",
+    "back": "No one—there are no surrogate decision makers for sexual relations. Capacity to consent must be assessed individually and involves knowledge, capacity, and voluntariness (p. 549).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p549",
+    "page": 549
+  },
+  {
+    "id": "ch37-study-3",
+    "chapter": "37",
+    "front": "What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?",
+    "back": "Screen and treat for occult cardiovascular disease (ED is a sentinel symptom, especially below age 70) and evaluate for possible diabetes mellitus, the most common single disease causing ED (p. 550, Figure 37-2).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p550",
+    "page": 550
+  },
+  {
+    "id": "ch37-study-4",
+    "chapter": "37",
+    "front": "How do end-stage renal disease and hypoxemic COPD differ in response to systemic therapy for erectile dysfunction?",
+    "back": "In renal failure, neither hemodialysis nor testosterone replacement has been shown to improve ED. In hypoxemic COPD, low PaO2 reduces cavernosal nitric oxide and oxygen therapy may improve erectile function in some men (p. 551).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p551",
+    "page": 551
+  },
+  {
+    "id": "ch37-study-5",
+    "chapter": "37",
+    "front": "Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?",
+    "back": "Sildenafil and vardenafil must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with PDE-6 to cause a “blue haze”; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than 30 minutes (p. 552).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p552",
+    "page": 552
+  },
+  {
+    "id": "ch37-study-6",
+    "chapter": "37",
+    "front": "What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?",
+    "back": "Diagnosis requires symptoms and signs of testosterone deficiency plus consistently low morning (preferably fasting) serum testosterone on at least two occasions. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for ED), but does not improve sexual function in eugonadal men (pp. 552–553).",
+    "questionIds": [],
+    "recallKeys": [
+      "37s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p552",
+    "page": 552
+  },
+  {
     "id": "ch54-study-1",
     "chapter": "54",
     "front": "Why may a small increase in strength noticeably change independence?",
@@ -18291,7 +18369,7 @@
     "id": "ch54-study-2",
     "chapter": "54",
     "front": "What forms of exercise address different limitations?",
-    "back": "Aerobic exercise builds endurance, resistance work targets strength and power, and balance work addresses stability (p805–808, p814).",
+    "back": "Aerobic exercise builds endurance, resistance work targets strength and power, and balance work addresses stability (p805–808, p813–814).",
     "questionIds": [],
     "recallKeys": [
       "54s:2"
@@ -18395,7 +18473,7 @@
     "id": "ch54-study-10",
     "chapter": "54",
     "front": "What is known about cognition and exercise in dementia?",
-    "back": "Trial results are heterogeneous; pooled effects may be modest and the best exercise dose is uncertain (p812).",
+    "back": "A meta-analysis of 16 trials in dementia found a significant positive effect (with moderate positive effects overall across cognitive studies), though substantial heterogeneity urges caution and optimal duration and intensity remain uncertain (p812).",
     "questionIds": [],
     "recallKeys": [
       "54s:10"
@@ -18408,7 +18486,7 @@
     "id": "ch54-study-11",
     "chapter": "54",
     "front": "What is the usual adult activity target cited here?",
-    "back": "The chapter cites 150 minutes per week of activity at moderate intensity. Adapt this when chronic disease limits capacity (p805, p814).",
+    "back": "The chapter cites a target of 150 minutes per week (Table 54-3: 150–300 min/wk moderate-intensity, 75–150 min/wk vigorous-intensity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).",
     "questionIds": [],
     "recallKeys": [
       "54s:11"
@@ -18824,7 +18902,7 @@
     "id": "ch71-study-13",
     "chapter": "71",
     "front": "What outcomes should be discussed when a family asks about a feeding tube in advanced dementia?",
-    "back": "Careful hand feeding yields similar or sometimes better survival, aspiration, function and comfort outcomes in the evidence discussed (p1094).",
+    "back": "Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).",
     "questionIds": [],
     "recallKeys": [
       "71s:13"
@@ -18837,14 +18915,14 @@
     "id": "ch71-study-14",
     "chapter": "71",
     "front": "What does SPIKES provide during disclosure of bad news?",
-    "back": "A sequence for setting, perception, invitation, knowledge, empathy and a shared summary or strategy (p1095).",
+    "back": "A sequence for setup, perception, invitation, knowledge, empathize and summarize and strategize (p1094–1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:14"
     ],
     "fromRecall": true,
-    "anchor": "p1095",
-    "page": 1095
+    "anchor": "p1094",
+    "page": 1094
   },
   {
     "id": "ch71-study-15",
@@ -19136,14 +19214,14 @@
     "id": "ch40-study-4",
     "chapter": "40",
     "front": "Which processes are included among the interacting hallmarks?",
-    "back": "Examples are altered metabolism, molecular damage, disrupted protein maintenance, inflammation, stem-cell changes and senescence (p594).",
+    "back": "All eight hallmarks/pillars interact: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells/regeneration (p593–594).",
     "questionIds": [],
     "recallKeys": [
       "40s:4"
     ],
     "fromRecall": true,
-    "anchor": "p594",
-    "page": 594
+    "anchor": "p593",
+    "page": 593
   },
   {
     "id": "ch40-study-5",
@@ -19448,7 +19526,7 @@
     "id": "ch18-study-13",
     "chapter": "18",
     "front": "What result and population limit extrapolation from Project RED?",
-    "back": "Emergency visits fell, rehospitalization did not fall significantly, and the average participant was 50 years old (p258).",
+    "back": "Emergency visits fell, rehospitalization did not fall significantly, and the average participant was 50 years old (p258–259).",
     "questionIds": [],
     "recallKeys": [
       "18s:13"
@@ -19487,7 +19565,7 @@
     "id": "ch25-study-1",
     "chapter": "25",
     "front": "Where does most work of chronic disease management take place?",
-    "back": "In the patient's daily life, usually outside the clinic, often with help from family or other care partners (p345–346).",
+    "back": "At home in the patient's daily life, done by the patient alone or with a family member or care partner (p345).",
     "questionIds": [],
     "recallKeys": [
       "25s:1"
@@ -19526,33 +19604,33 @@
     "id": "ch25-study-4",
     "chapter": "25",
     "front": "What is self-efficacy in this context?",
-    "back": "Confidence in the ability to carry out a particular self-management behavior (p347, p351).",
+    "back": "Confidence in the ability to manage a chronic disease and accomplish and maintain a behavior change despite challenges or barriers (p346–347).",
     "questionIds": [],
     "recallKeys": [
       "25s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p347",
-    "page": 347
-  },
-  {
-    "id": "ch25-study-5",
-    "chapter": "25",
-    "front": "Why might education alone fail to change health behavior?",
-    "back": "Knowledge does not guarantee confidence, practical skills, access or help to carry out the plan (p346–350, p354–355).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:5"
     ],
     "fromRecall": true,
     "anchor": "p346",
     "page": 346
   },
   {
+    "id": "ch25-study-5",
+    "chapter": "25",
+    "front": "Why might education alone fail to change health behavior?",
+    "back": "Knowledge does not guarantee confidence, practical skills, access or help to carry out the plan (p347, p354–355).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p347",
+    "page": 347
+  },
+  {
     "id": "ch25-study-6",
     "chapter": "25",
     "front": "Which outcomes improved in the arthritis self-management program described?",
-    "back": "Self-efficacy and self-management behavior improved; general health status may also improve (p351).",
+    "back": "Self-efficacy and self-management behaviors improved; general health status may also improve, and it has been reported to be associated with cost savings (p351).",
     "questionIds": [],
     "recallKeys": [
       "25s:6"
@@ -19578,27 +19656,27 @@
     "id": "ch25-study-8",
     "chapter": "25",
     "front": "What becomes a central aim in a patient with serious, life-limiting disease?",
-    "back": "Relief of urgent symptoms and care fitted to the person's goals, with advance planning and caregiver support (p350).",
+    "back": "Relief of urgent symptoms and care fitted to the person's goals, with advance care planning and caregiver support (p349–350).",
     "questionIds": [],
     "recallKeys": [
       "25s:8"
     ],
     "fromRecall": true,
-    "anchor": "p350",
-    "page": 350
+    "anchor": "p349",
+    "page": 349
   },
   {
     "id": "ch25-study-9",
     "chapter": "25",
     "front": "How may cognition affect heart-failure self-management?",
-    "back": "Cognitive impairment can compromise confidence, day-to-day self-care and ability to manage worsening disease (p353–354).",
+    "back": "Cognitive impairment predicted poor self-care ability, self-care maintenance, disease management and self-confidence, contributing to poor engagement, worse health outcomes and increased mortality (p354).",
     "questionIds": [],
     "recallKeys": [
       "25s:9"
     ],
     "fromRecall": true,
-    "anchor": "p353",
-    "page": 353
+    "anchor": "p354",
+    "page": 354
   },
   {
     "id": "ch25-study-10",
@@ -19617,7 +19695,7 @@
     "id": "ch25-study-11",
     "chapter": "25",
     "front": "How much time can health care consume in the example for multimorbidity?",
-    "back": "On average 2 hours per day for health-related tasks and 2 hours per health care facility visit, including travel, waiting and care, for patients and family caregivers (p355).",
+    "back": "2 hours per day for self-care plus an additional 2 hours per health care facility visit, including travel, waiting and care, for patients and family caregivers (p355).",
     "questionIds": [],
     "recallKeys": [
       "25s:11"
@@ -19669,7 +19747,7 @@
     "id": "ch25-study-15",
     "chapter": "25",
     "front": "What are the elements of the VA Whole Health approach described here?",
-    "back": "The person, self-care, professional care and the surrounding community are considered together (p356, p358).",
+    "back": "Me (the person), self-care, professional care and the surrounding community are considered together (p356, p358–359).",
     "questionIds": [],
     "recallKeys": [
       "25s:15"
@@ -19721,14 +19799,14 @@
     "id": "ch14-study-4",
     "chapter": "14",
     "front": "How can a hospital apply ACE when its older patients are scattered across wards?",
-    "back": "An interdisciplinary consultation model brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p197)",
+    "back": "An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)",
     "questionIds": [],
     "recallKeys": [
       "14s:4"
     ],
     "fromRecall": true,
-    "anchor": "p197",
-    "page": 197
+    "anchor": "p194",
+    "page": 194
   },
   {
     "id": "ch14-study-5",
@@ -19747,14 +19825,14 @@
     "id": "ch14-study-6",
     "chapter": "14",
     "front": "Which delirium outcomes did the HELP comparison improve?",
-    "back": "Patients spent fewer days delirious and had fewer episodes. Severity and recurrence did not fall in that comparison. (p199)",
+    "back": "Delirium incidence fell by 40%, and patients spent fewer days delirious with fewer total episodes. Severity and recurrence did not fall in that comparison. (p198–199)",
     "questionIds": [],
     "recallKeys": [
       "14s:6"
     ],
     "fromRecall": true,
-    "anchor": "p199",
-    "page": 199
+    "anchor": "p198",
+    "page": 198
   },
   {
     "id": "ch14-study-7",
@@ -19851,7 +19929,7 @@
     "id": "ch14-study-14",
     "chapter": "14",
     "front": "What distinguishes home-based primary care from a single home safety assessment?",
-    "back": "It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202–203)",
+    "back": "It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202)",
     "questionIds": [],
     "recallKeys": [
       "14s:14"
@@ -20046,7 +20124,7 @@
     "id": "ch12-study-14",
     "chapter": "12",
     "front": "What did staff training change in the Providence example?",
-    "back": "The clinics reported more screening for falls and cognitive impairment and more fall-risk interventions. These were implementation outcomes. (p177)",
+    "back": "Fall-risk and cognitive impairment screening doubled, fall-risk interventions quadrupled, patients were more likely to engage in What Matters conversations, high-risk medication prescribing decreased by 3% when seen by a fellow, and hospitalizations fell by 2%–7% at participating clinics. (p177)",
     "questionIds": [],
     "recallKeys": [
       "12s:14"
@@ -20071,8 +20149,8 @@
   {
     "id": "ch24-study-1",
     "chapter": "24",
-    "front": "What information belongs in a supplement history in addition to the name?",
-    "back": "Ask what the patient hopes to treat, which preparation and amount they take, what benefit they perceive and what other medicines or supplements they use. (p331–332)",
+    "front": "What belongs in an integrative health and supplement history in addition to prescription drug names?",
+    "back": "Ask specifically about herbal medicines and dietary supplements alongside prescription drugs to weigh anticipated benefit against polypharmacy and drug–supplement interactions; broaden the history with illness representation, sources of stress and support, health behaviors, motivational stage, spiritual or cultural beliefs, and current or past complementary therapies and providers (Table 24-1). (p331–332)",
     "questionIds": [],
     "recallKeys": [
       "24s:1"
@@ -20124,14 +20202,14 @@
     "id": "ch24-study-5",
     "chapter": "24",
     "front": "Why review anticoagulants when discussing ginkgo?",
-    "back": "Ginkgo may increase bleeding risk. The mixed cognitive evidence involves particular extracts and doses. (p334–335)",
+    "back": "Although clinical trials have not reported bleeding complications, in vitro antiplatelet-activating-factor activity and case reports raise bleeding concerns; use cautiously with bleeding disorders, aspirin, NSAIDs, warfarin, or other anticoagulants. (p335)",
     "questionIds": [],
     "recallKeys": [
       "24s:5"
     ],
     "fromRecall": true,
-    "anchor": "p334",
-    "page": 334
+    "anchor": "p335",
+    "page": 335
   },
   {
     "id": "ch24-study-6",
@@ -20332,7 +20410,7 @@
     "id": "ch19-study-6",
     "chapter": "19",
     "front": "How does risk adjustment affect a benchmark?",
-    "back": "It takes underlying illness and expected spending into account, reducing the disincentive to care for patients with complex needs. (p274)",
+    "back": "It takes underlying illness and expected spending into account, reducing the disincentive to care for patients with complex needs. (p274–275)",
     "questionIds": [],
     "recallKeys": [
       "19s:6"
@@ -20462,7 +20540,7 @@
     "id": "ch20-study-1",
     "chapter": "20",
     "front": "What can a social worker add when clinicians and relatives disagree about discharge?",
-    "back": "Explore the patient's goals and actual supports, facilitate communication and mediate disagreement while advocating for the patient's needs. (p277–278, p280–281)",
+    "back": "Explore the patient's goals and actual supports, facilitate communication and mediate disagreement while advocating for the patient's needs. (p277–279, p280–281)",
     "questionIds": [],
     "recallKeys": [
       "20s:1"
@@ -20488,14 +20566,14 @@
     "id": "ch20-study-3",
     "chapter": "20",
     "front": "What does a group add for someone caring for a relative with dementia?",
-    "back": "Education about the illness, contact with peers facing similar issues and support in coping with its effects. (p277–278)",
+    "back": "Education about the illness, contact with peers facing similar issues and support in coping with its effects. (p278)",
     "questionIds": [],
     "recallKeys": [
       "20s:3"
     ],
     "fromRecall": true,
-    "anchor": "p277",
-    "page": 277
+    "anchor": "p278",
+    "page": 278
   },
   {
     "id": "ch20-study-4",
@@ -20514,7 +20592,7 @@
     "id": "ch20-study-5",
     "chapter": "20",
     "front": "Why follow up after making a referral?",
-    "back": "Cost, lack of information, stigma or access barriers may prevent use. Confirm what happened and adjust the arrangement if it failed. (p278–279)",
+    "back": "Cost, lack of information, stigma or access barriers may prevent use. Confirm what happened and adjust the arrangement if it failed. (p278–279, p282)",
     "questionIds": [],
     "recallKeys": [
       "20s:5"
@@ -20527,7 +20605,7 @@
     "id": "ch20-study-6",
     "chapter": "20",
     "front": "Which concerns become more apparent during a home visit?",
-    "back": "Home conditions, practical safety, caregiver demands, finances, medication use and how the patient adapts to illness in daily life. (p279)",
+    "back": "Home conditions, practical safety, caregiver demands, finances, medication use and how the patient adapts to illness in daily life. (p279–280)",
     "questionIds": [],
     "recallKeys": [
       "20s:6"
@@ -20540,7 +20618,7 @@
     "id": "ch20-study-7",
     "chapter": "20",
     "front": "How can a community social worker reach people beyond those receiving individual counseling?",
-    "back": "Through community education, consultation, group programs, service development and work on local policy. (pp279–280)",
+    "back": "Through community education, consultation, group programs, service development and work on policy and practice standards. (p279–280)",
     "questionIds": [],
     "recallKeys": [
       "20s:7"
@@ -20592,14 +20670,14 @@
     "id": "ch20-study-11",
     "chapter": "20",
     "front": "Why ask an immigrant about language and personal history instead of inferring needs from nationality?",
-    "back": "Experiences vary with language proficiency, reasons for migration, resources and time spent in the country. Those details change what help is accessible. (p281–282)",
+    "back": "Experiences vary with language proficiency, reasons for migration, resources and time spent in the country. Those details change what help is accessible. (p282)",
     "questionIds": [],
     "recallKeys": [
       "20s:11"
     ],
     "fromRecall": true,
-    "anchor": "p281",
-    "page": 281
+    "anchor": "p282",
+    "page": 282
   },
   {
     "id": "ch20-study-12",
@@ -20618,7 +20696,7 @@
     "id": "ch20-study-13",
     "chapter": "20",
     "front": "Which warning signs might prompt assessment of neglect?",
-    "back": "Poor nutrition or hygiene, pressure wounds, inadequate access to medical care or unsafe living conditions. Explore circumstances, safety and available support. (p283–284)",
+    "back": "Poor nutrition or hygiene, pressure wounds, inadequate access to medical care or unsanitary living conditions. Explore circumstances, safety and available support. (p283–284)",
     "questionIds": [],
     "recallKeys": [
       "20s:13"
@@ -20696,20 +20774,20 @@
     "id": "ch21-study-4",
     "chapter": "21",
     "front": "Why ask about leftover antibiotics?",
-    "back": "Some respondents saved them for a future illness or another person. Ask how they intend to use or dispose of them and explain appropriate use. (p288–289)",
+    "back": "Some respondents saved them for a future illness or another person. Ask how they intend to use or dispose of them and explain appropriate use. (p289)",
     "questionIds": [],
     "recallKeys": [
       "21s:4"
     ],
     "fromRecall": true,
-    "anchor": "p288",
-    "page": 288
+    "anchor": "p289",
+    "page": 289
   },
   {
     "id": "ch21-study-5",
     "chapter": "21",
     "front": "Which topics were less often discussed than opioid dosing frequency?",
-    "back": "Adverse effects, when to reduce the dose, overdose and addiction. Include storage and disposal of leftovers in the conversation. (p289–290)",
+    "back": "Side effects, when to reduce the amount, risk of addiction, risk of overdose and what to do with leftover pills. Include safe storage and disposal in the conversation. (p289)",
     "questionIds": [],
     "recallKeys": [
       "21s:5"
@@ -20722,7 +20800,7 @@
     "id": "ch21-study-6",
     "chapter": "21",
     "front": "What can the marijuana poll tell a clinician about pain treatment?",
-    "back": "What respondents believed about pain relief and whether they disclosed use. It cannot establish the efficacy of an analgesic. (p290)",
+    "back": "Self-reported medical use, whether a primary provider had asked about use, willingness to discuss it and beliefs about pain relief. It cannot establish the efficacy of an analgesic. (p290)",
     "questionIds": [],
     "recallKeys": [
       "21s:6"
@@ -20799,8 +20877,8 @@
   {
     "id": "ch21-study-12",
     "chapter": "21",
-    "front": "What are the three forms of everyday ageism discussed?",
-    "back": "Ageist messages in the environment, ageism in interactions and ageist beliefs a person comes to hold about themself. (p295)",
+    "front": "What are the three categories of everyday ageism discussed?",
+    "back": "Exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (personally held beliefs about aging and older people), spanning nine specific forms. (p295)",
     "questionIds": [],
     "recallKeys": [
       "21s:12"
@@ -20917,7 +20995,7 @@
     "id": "ch13-study-6",
     "chapter": "13",
     "front": "Which income group was missing from the survey?",
-    "back": "No low-income country responded. Generalizing findings to its health systems therefore requires care. (p181)",
+    "back": "No low-income countries responded (0 of 28). Generalizing findings to low-income health systems therefore requires care. (p181)",
     "questionIds": [],
     "recallKeys": [
       "13s:6"
@@ -20956,7 +21034,7 @@
     "id": "ch13-study-9",
     "chapter": "13",
     "front": "What denominator and model underlie the Royal College workforce estimate?",
-    "back": "Two per 100,000 people aged 75 or older, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183)",
+    "back": "Two per 100,000 people aged 75 or older, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183–186)",
     "questionIds": [],
     "recallKeys": [
       "13s:9"
@@ -20982,7 +21060,7 @@
     "id": "ch13-study-11",
     "chapter": "13",
     "front": "What is the most common setting for specialist geriatric practice in the survey?",
-    "back": "Hospital practice, often concentrated in larger urban or academic hospitals. (p186)",
+    "back": "Hospital practice, often concentrated in larger urban or academic hospitals. (p186–187)",
     "questionIds": [],
     "recallKeys": [
       "13s:11"
@@ -21008,7 +21086,7 @@
     "id": "ch13-study-13",
     "chapter": "13",
     "front": "What does interRAI contribute to comparisons of care?",
-    "back": "Common assessments support comparisons of function, service use, outcomes and quality across sites and settings. (p181)",
+    "back": "Common assessments support comparisons of service use, clinical outcomes, medication use, quality issues, and caseloads across sites, settings, and nations. (p181)",
     "questionIds": [],
     "recallKeys": [
       "13s:13"
@@ -21086,7 +21164,7 @@
     "id": "ch2-study-4",
     "chapter": "2",
     "front": "Why use remaining life expectancy for someone already aged 65?",
-    "back": "That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p25–26)",
+    "back": "That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p25)",
     "questionIds": [],
     "recallKeys": [
       "2s:4"
@@ -21190,7 +21268,7 @@
     "id": "ch2-study-12",
     "chapter": "2",
     "front": "How do progressive and catastrophic disability differ?",
-    "back": "One develops gradually. The other can begin suddenly after an acute event such as a stroke. (p37)",
+    "back": "Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p37)",
     "questionIds": [],
     "recallKeys": [
       "2s:12"
@@ -21216,14 +21294,14 @@
     "id": "ch2-study-14",
     "chapter": "2",
     "front": "Why interpret a near-perfect cognitive screening score cautiously?",
-    "back": "A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p39–40)",
+    "back": "A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p40)",
     "questionIds": [],
     "recallKeys": [
       "2s:14"
     ],
     "fromRecall": true,
-    "anchor": "p39",
-    "page": 39
+    "anchor": "p40",
+    "page": 40
   },
   {
     "id": "ch2-study-15",
@@ -21294,7 +21372,7 @@
     "id": "ch4-study-5",
     "chapter": "4",
     "front": "What shapes how much help an older parent receives?",
-    "back": "The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (p69)",
+    "back": "The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (p69–70)",
     "questionIds": [],
     "recallKeys": [
       "4s:5"
@@ -21359,7 +21437,7 @@
     "id": "ch4-study-10",
     "chapter": "4",
     "front": "How might a village or community program support aging in place?",
-    "back": "By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (p75–77)",
+    "back": "By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (p75–76)",
     "questionIds": [],
     "recallKeys": [
       "4s:10"
@@ -21385,7 +21463,7 @@
     "id": "ch4-study-12",
     "chapter": "4",
     "front": "Why ask a surviving spouse about events before the death?",
-    "back": "Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (p78–79)",
+    "back": "Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (p78–80)",
     "questionIds": [],
     "recallKeys": [
       "4s:12"
@@ -21541,7 +21619,7 @@
     "id": "ch5-study-9",
     "chapter": "5",
     "front": "Why distinguish cause-specific rates from percentages of all deaths?",
-    "back": "The percentage depends on competing causes and the population's age distribution. Age-adjusted rates allow a different comparison. (p88–90)",
+    "back": "The percentage depends on competing causes and the population's age distribution. Age-adjusted rates allow a different comparison. (p88–89)",
     "questionIds": [],
     "recallKeys": [
       "5s:9"
@@ -21606,7 +21684,7 @@
     "id": "ch5-study-14",
     "chapter": "5",
     "front": "What is the health-survival paradox?",
-    "back": "Women tend to survive longer while often reporting more symptoms, functional limitations and health-service use than men. (p92–93)",
+    "back": "Women tend to survive longer while experiencing more physical illness, functional limitations, and health-service use than men. (p92–93)",
     "questionIds": [],
     "recallKeys": [
       "5s:14"
@@ -21619,7 +21697,7 @@
     "id": "ch5-study-15",
     "chapter": "5",
     "front": "Why examine variation between US counties when considering sex and longevity?",
-    "back": "Income, education, behavior and access to care vary geographically and can change the size and trajectory of the gap within one country. (p90–92)",
+    "back": "Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (p90–92)",
     "questionIds": [],
     "recallKeys": [
       "5s:15"
@@ -21658,14 +21736,14 @@
     "id": "ch6-study-3",
     "chapter": "6",
     "front": "What does pursuing health equity require beyond describing a difference?",
-    "back": "Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p97–98)",
+    "back": "Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p98)",
     "questionIds": [],
     "recallKeys": [
       "6s:3"
     ],
     "fromRecall": true,
-    "anchor": "p97",
-    "page": 97
+    "anchor": "p98",
+    "page": 98
   },
   {
     "id": "ch6-study-4",
@@ -21722,8 +21800,8 @@
   {
     "id": "ch6-study-8",
     "chapter": "6",
-    "front": "How does the weathering hypothesis complement a sensitive-period explanation?",
-    "back": "Weathering emphasizes accumulated exposure to structural disadvantage. The developmental view emphasizes the importance of timing during vulnerable life stages. (p100)",
+    "front": "How does the weathering hypothesis complement a critical-period explanation?",
+    "back": "Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p100)",
     "questionIds": [],
     "recallKeys": [
       "6s:8"
@@ -21762,14 +21840,14 @@
     "id": "ch6-study-11",
     "chapter": "6",
     "front": "What else should be elicited alongside discrimination and health risks?",
-    "back": "Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p101–102)",
+    "back": "Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p102)",
     "questionIds": [],
     "recallKeys": [
       "6s:11"
     ],
     "fromRecall": true,
-    "anchor": "p101",
-    "page": 101
+    "anchor": "p102",
+    "page": 102
   },
   {
     "id": "ch6-study-12",
@@ -21800,8 +21878,8 @@
   {
     "id": "ch6-study-14",
     "chapter": "6",
-    "front": "When advising someone to stop driving, what consequences should be anticipated?",
-    "back": "Loss of independent access to appointments, food and social contacts. Ask about chosen supports and workable transportation alternatives. (p104–105)",
+    "front": "When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?",
+    "back": "Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (p104–105)",
     "questionIds": [],
     "recallKeys": [
       "6s:14"
@@ -21814,13 +21892,13 @@
     "id": "ch6-study-15",
     "chapter": "6",
     "front": "Give an organizational intervention that a single bedside referral cannot accomplish.",
-    "back": "Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (p101–104)",
+    "back": "Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (p102–103)",
     "questionIds": [],
     "recallKeys": [
       "6s:15"
     ],
     "fromRecall": true,
-    "anchor": "p101",
-    "page": 101
+    "anchor": "p102",
+    "page": 102
   }
 ]

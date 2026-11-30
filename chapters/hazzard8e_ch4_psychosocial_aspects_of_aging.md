@@ -66,11 +66,7 @@ Third, life is finite. Whatever is to be achieved or experienced in life has to 
 
 Fourth, genetic endowment is a limiting factor on biology and behavior. Although the potential behavioral repertoire of humans is vast, function in a given domain is often constrained by genetic makeup.
 
-In this view of development, the accumulated resilience or adaptive capacity of individuals will vary as a function of the individual’s location in the life course. Behavioral resources and psychological reserves may be greater at older ages because of accumulated life experiences, acquisition of skills, and increased knowledge. The type and intensity of biological pathways activated by stressful encounters
-
-<a id="p67"></a>**[p. 67]**
-
-as well as the manifestation of overt disease will also vary as a function of the individual’s position in the life course.
+In this view of development, the accumulated resilience or adaptive capacity of individuals will vary as a function of the individual’s location in the life course. Behavioral resources and psychological reserves may be greater at older ages because of accumulated life experiences, acquisition of skills, and increased knowledge. The type and intensity of biological pathways activated by stressful encounters <a id="p67"></a>**[p. 67]** as well as the manifestation of overt disease will also vary as a function of the individual’s position in the life course.
 
 ## PSYCHOSOCIAL FACTORS, HEALTH, AND QUALITY OF LIFE
 
@@ -80,15 +76,13 @@ Environmental and social resources and constraints include multiple indicators k
 
 Psychological influences include positive factors, such as optimism, self-esteem, mastery, and control, as well as negative effects, such as depressive symptoms and perceived stress. The effects of psychological and social/environmental factors on health are mediated by health behaviors and biological pathways, such as the central nervous system and endocrine response. Although the causal links between these groups of variables are still debated (hence no arrows are shown in the figure), all are clearly important contributors to health and quality of life.
 
-### The Biology of Psychosocial Aging
-
-Biological changes are relevant to psychosocial aging. Late-life depression (LLD) may stem from inflammatory and hormonal abnormalities. LLD is often associated with greater chronicity, relapse, resistance to treatment, and suicide risk, <a id="p68"></a>**[p. 68]** as compared to depression in younger adults.
-
 ![Figure 4-2](hazzard8e_ch4_figure-4-2_p67.webp)
 
 *FIGURE 4-2. Psychosocial factors and health and quality of life.*
 
-It may also be comorbid with dementia and hence points to the need to evaluate cognitive status. In women, the perimenopausal transition, but not necessarily the postmenopausal stage, can be associated with depression, resulting from declining and fluctuating estrogen levels. Among people undergoing chronic stress, chronically elevated serum cortisol can generate a proinflammatory milieu and accelerate the aging process, a phenomenon known as inflammaging.
+### The Biology of Psychosocial Aging
+
+Biological changes are relevant to psychosocial aging. Late-life depression (LLD) may stem from inflammatory and hormonal abnormalities. LLD is often associated with greater chronicity, relapse, resistance to treatment, and suicide risk, <a id="p68"></a>**[p. 68]** as compared to depression in younger adults. It may also be comorbid with dementia and hence points to the need to evaluate cognitive status. In women, the perimenopausal transition, but not necessarily the postmenopausal stage, can be associated with depression, resulting from declining and fluctuating estrogen levels. Among people undergoing chronic stress, chronically elevated serum cortisol can generate a proinflammatory milieu and accelerate the aging process, a phenomenon known as inflammaging.
 
 Age-related decline in melatonin secretion from the pineal gland at night may explain sleep disturbances among older adults. Poor sleep hygiene may contribute to increased irritability, poor mood, and elevated dementia risk in this population. The declining functional status of organ systems associated with the aging process, including, for example, diastolic heart failure, may limit activities and therefore socialization. Reduced vision and hearing may also contribute to reduced social interaction.
 
@@ -132,21 +126,17 @@ The widely held belief that contemporary families do not provide care for their 
 
 Four forms of support are exchanged across generations: (1) emotional support: the expression of empathy, caring, concern, and love; (2) instrumental support: provision or direct assistance in instrumental activities (eg, transportation, shopping, cooking, cleaning, yard work, and house repair) or personal self-maintenance care, such as help with bathing, dressing, and feeding; (3) informational and organizational support: support in decision making, care coordination and management, and financial management; and (4) financial support: income transfers.
 
-Overall, the exchange of support has a positive effect on a care recipient. However, receiving instrumental support may have a mixed effect on functional status.
-
-Greater frequency of instrumental support may increase the risk of subsequent disability. Furthermore, receipt of instrumental support may lead to feelings of helplessness, perceptions of low mastery and autonomy, and reduced self-efficacy and sense of control.
+Overall, the exchange of support has a positive effect on a care recipient. However, receiving instrumental support may have a mixed effect on functional status. Greater frequency of instrumental support may increase the risk of subsequent disability. Furthermore, receipt of instrumental support may lead to feelings of helplessness, perceptions of low mastery and autonomy, and reduced self-efficacy and sense of control.
 
 The extent to which support is given, received, or exchanged between adult children and aging parents depends on several factors, some related to the adult children, others to the aging parents, others to the relationship between adult children and aging parents, and still others to the larger contexts governing relationships. Figure 4-3 displays the many factors involved in predicting parental support, described here.
-
-**Characteristics of the adult child** Findings regarding gender differences in filial norms toward older parents are mixed. While sons and daughters seem equally committed to provide care to aging parents, gender differences are apparent for specific types of support. Adult sons are more likely to provide financial and instrumental support, while adult daughters are more likely to provide personal care, complete household chores, and offer social support.
-
-Another predictor is income or more generally, social class, as it affects both the need and the availability of support. Financially and educationally advantaged families can more easily purchase care on the private market, thereby <a id="p70"></a>**[p. 70]** diminishing their sense of obligation to provide care themselves.
 
 ![Figure 4-3](hazzard8e_ch4_figure-4-3_p69.webp)
 
 *FIGURE 4-3. Conceptual framework for understanding factors affecting parental support.*
 
-Lower-income families are less likely to purchase services and express stronger filial obligation.
+**Characteristics of the adult child** Findings regarding gender differences in filial norms toward older parents are mixed. While sons and daughters seem equally committed to provide care to aging parents, gender differences are apparent for specific types of support. Adult sons are more likely to provide financial and instrumental support, while adult daughters are more likely to provide personal care, complete household chores, and offer social support.
+
+Another predictor is income or more generally, social class, as it affects both the need and the availability of support. Financially and educationally advantaged families can more easily purchase care on the private market, thereby <a id="p70"></a>**[p. 70]** diminishing their sense of obligation to provide care themselves. Lower-income families are less likely to purchase services and express stronger filial obligation.
 
 Marital disruption and remarriage have a major impact on parental support and filial obligation. Divorce disrupts the exchange of support between parents and children. Some research suggests that divorced children feel less filial obligation. Additionally, divorce affects the amount of resources available to help family members and breaks ties that may be important for the needs of their parents. In addition, divorces and remarriages may increase the number of potential care recipients per adult child by adding stepparents and other step relatives. Having more kin as potential care receivers may diminish the amount of care given by each one. Widowed and divorced parents receive more help than married parents.
 
@@ -172,11 +162,7 @@ Yet a robust finding from a variety of research settings has shown that older ad
 
 ### Stressful Life Events
 
-Stressful life events have been linked to poor mental and physical health in individuals of all ages. Researchers interested in the relationship between stress and health have generally pursued two strategies to assess life event stressors. Major life events such as illness and death of a loved one are often assessed using checklists or interviews to gauge
-
-<a id="p71"></a>**[p. 71]**
-
-the frequency and intensity of these types of experiences. Daily hassles, on the other hand, are the bothers and challenges of day-to-day living and are measured with structured self-report or interviewer-administered instruments.
+Stressful life events have been linked to poor mental and physical health in individuals of all ages. Researchers interested in the relationship between stress and health have generally pursued two strategies to assess life event stressors. Major life events such as illness and death of a loved one are often assessed using checklists or interviews to gauge <a id="p71"></a>**[p. 71]** the frequency and intensity of these types of experiences. Daily hassles, on the other hand, are the bothers and challenges of day-to-day living and are measured with structured self-report or interviewer-administered instruments.
 
 Compared to younger persons, older individuals experience fewer life events overall, although they experience more events involving loss, particularly those associated with declining health and deaths of friends and loved ones. Younger individuals report more hassles in the domains of finances, work, home maintenance, personal life, and family and friends, whereas older men and women report more hassles in domains reflecting social issues, home maintenance, and health. Overall, for both younger and older individuals, daily hassles are more potent determinants of physical and psychological well-being than major life stressors.
 
@@ -230,6 +216,10 @@ One theory advanced to explain these changes in emotional experience with age an
 
 *TABLE 4-2 ■ AFFECTIVE EXPERIENCE, WOMEN’S HEALTH AND AGING STUDY I, BY AGE GROUP*
 
+![Table 4-3](hazzard8e_ch4_table-4-3_p73.webp)
+
+*TABLE 4-3 ■ AFFECTIVE EXPERIENCE, WOMEN’S HEALTH AND AGING STUDY I, BY DISABILITY STATUS*
+
 A related theory of psychosocial aging suggests that emotional change is part of a more general “selection, optimization, compensation” process. Older people become expert in managing depleted resources. Successful aging requires selecting domains to focus limited resources, optimizing investments of time, energy, and emotion to maximize gains, and compensating for losses. Minimizing losses in the emotional domain is consistent with socioemotional selectivity.
 
 ## ENVIRONMENTS TO SUPPORT PSYCHOSOCIAL HEALTH
@@ -240,35 +230,29 @@ Aging in place refers to the ability to remain in one’s home and community eve
 
 Successful aging in place relies on the availability of supportive physical, social, and economic elements within the infrastructure of cities, towns, and communities. Since such elements may benefit other age groups, it is common to refer to communities that make a focused effort to increase safety and accessibility as age-friendly cities or livable communities. A report from the Stanford University Center on Longevity and MetLife Mature Market Institute provides a summary of the most important elements of a livable community required for successful aging in place. These elements, depicted in Figure 4-5, identify the <a id="p74"></a>**[p. 74]** economic, social, and environmental supports that sustain older adults in their communities, including:
 
-![Table 4-3](hazzard8e_ch4_table-4-3_p73.webp)
-
-*TABLE 4-3 ■ AFFECTIVE EXPERIENCE, WOMEN’S HEALTH AND AGING STUDY I, BY DISABILITY STATUS*
+- Accessible and affordable housing options and availability of home modification services to adapt the home environment to the needs of an aging individual.
+- Availability of appropriate transportation options to ensure accessibility to and from the community and mobility within the community, along with safe walking conditions (ie, well-maintained sidewalks, benches, and parks). Communities ensure safe driving by providing protected left-turns, reasonable signage, and adequate lighting. Safe walking and driving conditions promote independence of older adults, an important contributor to health and well-being.
+- Availability of a wide range of supports and services and opportunities to participate in community life, including health care services, supportive services, groceries with healthy food options, and opportunities for flexible employment, volunteering, recreation, and socialization.
 
 ![Figure 4-5](hazzard8e_ch4_figure-4-5_p74.webp)
 
 *FIGURE 4-5. Aging in place, characteristics of livable communities. (Reproduced with permission from Liveable Community Indicators for Sustainable Aging in Place. March, 2013. MetLife Mature Market Institute.)*
 
-- Accessible and affordable housing options and availability of home modification services to adapt the home environment to the needs of an aging individual.
-- Availability of appropriate transportation options to ensure accessibility to and from the community and mobility within the community, along with safe walking conditions (ie, well-maintained sidewalks, benches, and parks). Communities ensure safe driving by providing protected left-turns, reasonable signage, and adequate lighting. Safe walking and driving conditions promote independence of older adults, an important contributor to health and well-being.
-- Availability of a wide range of supports and services and opportunities to participate in community life, including health care services, supportive services, groceries with healthy food options, and opportunities for flexible employment, volunteering, recreation, and socialization.
-
 The World Health Organization (WHO) has developed a guide for age-friendly cities, which includes similar elements, as depicted in Figure 4-6. Both the MetLife and WHO models recognize that the physical, social, and economic environment is critical, but that successful aging in place also requires adequate individual resources, such as availability of supportive care, either through paid in-home services or from family or other informal caregivers.
-
-### Long-Term Care: In-Home and Community-Based Services and Supportive Housing
-
-Long-term care encompasses a wide spectrum of personal care services provided to individuals who need continual support. One end of the spectrum of services is informal care provided at home by a family member, typically a spouse or adult child. On the other end is around-the-clock care provided by trained clinical teams in a skilled nursing facility. Between the two we find a variety of services that vary in the intensity, location, and cost of care.
-
-The different options available to an older adult at home, in the community, and if needed, in residential settings are shown in Figure 4-7. Options for supportive care in the home include paid in-home health care, provided by nurses and allied health professionals, as well as homemaker and personal assistance services, provided by paraprofessionals. Other in-home services include home-delivered meals, social visiting from neighborhood organizations or programs such as the Senior Corps Companions, and support for medical equipment, such as oxygen, lymphedema <a id="p75"></a>**[p. 75]** support, adjustable beds and chairs, lifts, and respiratory devices.
 
 ![Figure 4-6](hazzard8e_ch4_figure-4-6_p74.webp)
 
 *FIGURE 4-6. Aging in place: age-friendly domains. (Reproduced with permission from World Health Organization, 2007. Global Age-Friendly Cities: A Guide. Geneva, Switzerland: WHO Press; 2007.)*
 
+### Long-Term Care: In-Home and Community-Based Services and Supportive Housing
+
+Long-term care encompasses a wide spectrum of personal care services provided to individuals who need continual support. One end of the spectrum of services is informal care provided at home by a family member, typically a spouse or adult child. On the other end is around-the-clock care provided by trained clinical teams in a skilled nursing facility. Between the two we find a variety of services that vary in the intensity, location, and cost of care.
+
+The different options available to an older adult at home, in the community, and if needed, in residential settings are shown in Figure 4-7. Options for supportive care in the home include paid in-home health care, provided by nurses and allied health professionals, as well as homemaker and personal assistance services, provided by paraprofessionals. Other in-home services include home-delivered meals, social visiting from neighborhood organizations or programs such as the Senior Corps Companions, and support for medical equipment, such as oxygen, lymphedema <a id="p75"></a>**[p. 75]** support, adjustable beds and chairs, lifts, and respiratory devices. Home modification to address mobility limitation may also be considered an in-home service. Community supports for aging in place include adult day care, congregate meals, senior center programming, and transportation services. These services in the home and the community are designed to help older adults to age in place by addressing their needs as well as the needs of informal family caregivers.
+
 ![Figure 4-7](hazzard8e_ch4_figure-4-7_p75.webp)
 
 *FIGURE 4-7. Long-term care: home, community, and residential settings.*
-
-Home modification to address mobility limitation may also be considered an in-home service. Community supports for aging in place include adult day care, congregate meals, senior center programming, and transportation services. These services in the home and the community are designed to help older adults to age in place by addressing their needs as well as the needs of informal family caregivers.
 
 The services range in intensity and frequency. Some provide a solution to a specific problem and thus support older adults who are otherwise independent. For example, home-delivered meals, or “Meals on Wheels,” cover one-third of the daily nutrition needs of older adults. Subsidized transportation services may allow otherwise independent adults to get to and from medical appointments. Other services may provide a more intensive level of services for individuals who need a more comprehensive set of supports, such as home health aides for personal care or adult day programs for people with mild to moderate dementia. Given adequate assessment and care management, individuals with nursing home-equivalent needs can be maintained in their homes. Indeed, care management services provided through Medicaid and Administration on Community Living Title IIID funds often require that these older adults be “nursing facility clinically eligible” (NFCE).
 
@@ -298,13 +282,11 @@ Civic engagement is the process by which individuals actively participate in the
 
 Volunteering is associated with positive outcomes across a number of domains. In the psychosocial domain, volunteering is associated with a reduction in depressive symptoms and improvements in life satisfaction and social support. Volunteering is also associated with better overall health, reduced functional limitations, and lower mortality risk. Experience Corps was a major randomized controlled trial to assess the health effects of volunteering. This program places groups of older adults in public elementary schools to work with children in kindergarten through third grade as tutors and teacher’s aids. Each volunteer serves about 15 hours per week, usually over 3 to 4 days, throughout the school year. Volunteers work with students to promote reading and arithmetic skills, as well as problem-solving and conflict resolution. The program aims to improve children’s academic performance, for example, by boosting school attendance, graduation rates, and performance on standardized tests; but it also aims to improve older adult outcomes by simultaneously enhancing psychosocial, physical, and cognitive well-being. Experience Corps was hypothesized to promote these outcomes through specific pathways, as shown in Figure 4-8, and demonstrated benefit in a number of domains.
 
-While less research is available on the effects of volunteering for cognitive functioning, a randomized controlled trial of group volunteering in elementary schools, Experience Corps, showed improvements in cognitive function. While postretirement volunteer activities show positive effects on health and well-being, these activities are also <a id="p77"></a>**[p. 77]** important for generative reasons: While helping those in need, this kind of engagement taps into broader prosocial or altruistic interests, which in itself is satisfying and may offer psychological reward (the so-called “positive glow” associated with helping others).
+While less research is available on the effects of volunteering for cognitive functioning, a randomized controlled trial of group volunteering in elementary schools, Experience Corps, showed improvements in cognitive function. While postretirement volunteer activities show positive effects on health and well-being, these activities are also <a id="p77"></a>**[p. 77]** important for generative reasons: While helping those in need, this kind of engagement taps into broader prosocial or altruistic interests, which in itself is satisfying and may offer psychological reward (the so-called “positive glow” associated with helping others). Benefits to older volunteers increased if volunteer opportunities have a prosocial component and if people feel they are appreciated for their contribution.
 
 ![Figure 4-8](hazzard8e_ch4_figure-4-8_p77.webp)
 
 *FIGURE 4-8. Causal pathways through which volunteering may support psychosocial, physical, and cognitive functioning. (Reproduced with permission from Fried LP, Carlson MC, Freedman M, et al: A social model for health promotion for an aging population: initial evidence on the Experience Corps model. J Urban Health. 2004;81(1):64–78.)*
-
-Benefits to older volunteers increased if volunteer opportunities have a prosocial component and if people feel they are appreciated for their contribution.
 
 Another important effort to promote volunteerism among older adults is the Senior Corps program. Senior Corps, funded by the US Corporation for National and Community Service, provides aid to senior citizens while promoting a sense of community. There are about 360,000 volunteers in the program nationwide each year. Senior Corps focuses on helping individuals aged 55+ to become mentors, coaches, or companions to people in need, and in this way contribute their job skills and expertise to the community. Senior Corps has three flagship programs, including (1) Senior Companions, in which volunteers provide assistance and friendship to adults who have difficulty with daily living tasks, as well as support to family caregivers by providing respite; (2) RSVP, which connects interested seniors to service opportunities, such as organizing neighborhood watch programs, tutoring or mentoring disadvantaged children, and teaching English to immigrants; and (3) Foster Grandparents, in which older volunteers tutor children, serve as mentors to at-risk teenagers and young mothers, help with care for premature infants and children with disabilities, and work with abused or neglected children.
 
@@ -316,11 +298,7 @@ Another important model is the Osher Lifelong Learning Institutes (OLLI). The Os
 
 ## LIFE EVENTS AND TRANSITIONS
 
-Older adults face many life transitions or changes in roles related to age and declining health. A key age-related transition is retirement. Major health-related transitions include bereavement due to loss of a spouse or partner and
-
-<a id="p78"></a>**[p. 78]**
-
-the onset of caregiving when a spouse or partner experiences declines in health.
+Older adults face many life transitions or changes in roles related to age and declining health. A key age-related transition is retirement. Major health-related transitions include bereavement due to loss of a spouse or partner and <a id="p78"></a>**[p. 78]** the onset of caregiving when a spouse or partner experiences declines in health.
 
 ### Retirement
 
@@ -348,11 +326,7 @@ The demands of caring for grandchildren have negative effects on the well-being 
 
 Cognitive, physical, and sensory limitations in older adults often limit informed decision making in medical encounters. Yet older adults continue to show interest in making informed health care choices, and patient-centered care will require innovations that promote engagement of older adults in care decisions. It is valuable to ask if older adults feel they are adequately informed about their health care choices and to identify the psychosocial correlates of “informed care.”
 
-In one large cohort of very old adults (mean age 86), participants were considered “informed” about their healthcare choices if they reported that (1) a health care professional checked to see that they understood their condition and care, and (2) the health care professional gave them
-
-<a id="p79"></a>**[p. 79]**
-
-enough or more than enough information about their medical condition. Participants reported on their most recent medical encounter. By this standard, three-quarters of participants met criteria for informed care. Participants who met criteria for informed care were less likely to report depressed mood.
+In one large cohort of very old adults (mean age 86), participants were considered “informed” about their healthcare choices if they reported that (1) a health care professional checked to see that they understood their condition and care, and (2) the health care professional gave them <a id="p79"></a>**[p. 79]** enough or more than enough information about their medical condition. Participants reported on their most recent medical encounter. By this standard, three-quarters of participants met criteria for informed care. Participants who met criteria for informed care were less likely to report depressed mood.
 
 ## PSYCHOSOCIAL ASPECTS OF QUALITY OF LIFE AND VALUATION OF LIFE
 
@@ -370,11 +344,7 @@ In contrast to health-related QOL, environment-related QOL may remain high throu
 
 Dying in America has changed markedly in the past quarter century and continues to evolve as the population ages, treatment of chronic disease becomes more effective, and clinicians, policymakers, and the public refine practices related to end-of-life care. “Dying” can be considered a new, emerging stage of the life course: Unlike dying in the past, dying now can be protracted (as with cancer), planned, involve new awareness and self-definition, and require particular developmental psychosocial tasks and challenges. Older adults with life-limiting illness and their caregivers face an increasing array of treatment choices at the end-of-life as well as an expansion in settings for receiving care, including hospice (which mostly involves in-home services). Half of the deaths in the United States involve hospice care, with the predominant arrangement involving hospice services delivered in homes. However, this care is usually implemented only a few days before death, preventing patients and families from receiving the full benefit of hospice. In 2015, 1.6 million people received hospice care in the United States, and 33% were age 85 and older.
 
-As hospice becomes the predominant model for endof-life care, it is important to monitor its psychosocial costs and benefits. Use of hospice services is associated with greater satisfaction with quality of dying, better quality of care at the end-of-life, and less conflict in decisions regarding care and treatment. On the other hand, use of hospice also involves greater investment of time and effort on the part of family members, as evidenced by the higher proportion of caregivers who administer medications and report taking time off from work during end-of-life care compared to caregivers who do not make use of hospice. Despite this greater involvement in end-of-life care, caregivers who
-
-<a id="p80"></a>**[p. 80]**
-
-make use of hospice do not report a greater prevalence of depressed mood, anxiety, or postdeath persistent grief, suggesting that involvement in hospice buffers the negative impact of greater involvement in end-of-life care.
+As hospice becomes the predominant model for end-of-life care, it is important to monitor its psychosocial costs and benefits. Use of hospice services is associated with greater satisfaction with quality of dying, better quality of care at the end-of-life, and less conflict in decisions regarding care and treatment. On the other hand, use of hospice also involves greater investment of time and effort on the part of family members, as evidenced by the higher proportion of caregivers who administer medications and report taking time off from work during end-of-life care compared to caregivers who do not make use of hospice. Despite this greater involvement in end-of-life care, caregivers who <a id="p80"></a>**[p. 80]** make use of hospice do not report a greater prevalence of depressed mood, anxiety, or postdeath persistent grief, suggesting that involvement in hospice buffers the negative impact of greater involvement in end-of-life care.
 
 Aggressive treatment at the end-of-life remains common among older adults. An analysis of nearly 30,000 Surveillance, Epidemiology, and End Results (SEER) patients aged 65+ (all with a cancer diagnosis), for example, showed an increase in aggressive cancer care near the end-of-life, as indicated by the proportion starting a new chemotherapy regimen within 30 or 14 days of death; the proportion with more than one emergency department visit, more than 14 days in hospital, or an intensive care unit (ICU) admission in the last month of life; or the proportion of hospice patients with length of stay fewer than 3 days. Nearly 20% continued to receive chemotherapy in the last 2 weeks of life. More generally, analyses of Medicare claims show a decline in the likelihood of dying in an acute care hospital but a high prevalence of 30% for use of the ICU during the last month of life.
 
@@ -382,7 +352,7 @@ Aggressive interventions before death are declining in people with advanced deme
 
 > **[sic]** A feeding tube delivers enteral nutrition into the gastrointestinal tract. Parenteral nutrition is given intravenously. [ASPEN, Nutrition Support Therapy](https://nutritioncare.org/about/what-we-do/nutrition-support/what-is-nutrition-support-therapy/).
 
-Defining advance care planning is challenging. A consensus statement did not emerge until 2017: “Advance care planning is a process that supports adults at any age or stage of health in understanding and sharing their personal values, life goals, and preferences regarding future medical care. The goal of advance care planning is to help ensure that people receive medical care that is consistent with their values, goals and preferences during serious and chronic illness.” In partnership with health care professionals, families face the challenge of limiting inappropriate care for older adults who are dying or who are unlikely to benefit from aggressive hospital interventions because of frailty or multimorbidity. The high risk of death in late ages (8%–10% per year in people age 85+ and over 30% per year for people aged 90+) suggests that clarifying preferences for end-oflife treatment should be a priority for the very old. Yet “the talk,” discussion of end-of-life treatment preferences among older people and their families, is often difficult. Older people are more likely to initiate such discussions than their adult children. Adult children may resist such discussions and are often more in favor of aggressive treatment at the end-of-life than parents. Older adults completing POLST are less likely to receive aggressive treatment at the end of life in nursing homes but not in admissions through the emergency room.
+Defining advance care planning is challenging. A consensus statement did not emerge until 2017: “Advance care planning is a process that supports adults at any age or stage of health in understanding and sharing their personal values, life goals, and preferences regarding future medical care. The goal of advance care planning is to help ensure that people receive medical care that is consistent with their values, goals and preferences during serious and chronic illness.” In partnership with health care professionals, families face the challenge of limiting inappropriate care for older adults who are dying or who are unlikely to benefit from aggressive hospital interventions because of frailty or multimorbidity. The high risk of death in late ages (8%–10% per year in people age 85+ and over 30% per year for people aged 90+) suggests that clarifying preferences for end-of-life treatment should be a priority for the very old. Yet “the talk,” discussion of end-of-life treatment preferences among older people and their families, is often difficult. Older people are more likely to initiate such discussions than their adult children. Adult children may resist such discussions and are often more in favor of aggressive treatment at the end-of-life than parents. Older adults completing POLST are less likely to receive aggressive treatment at the end of life in nursing homes but not in admissions through the emergency room.
 
 Deaths are challenging for survivors as well. Estimates suggest that 9% to 25% of older people are unable to recover from the emotional challenges of the death of a loved one and develop persistent or complicated grief. DSM-V has defined this complex bereavement disorder as a trauma or stress-related condition lasting 6 or 12 months after the death. In older adults, complicated grief is associated with disability, cognitive impairment, and suicidal thinking. New measures are available now to assess persistent grief, such as the Inventory of Complicated Grief, and a number of trials have shown that psychotherapy targeted to complicated grief is more effective than standard grief-focused interpersonal psychotherapy.
 
