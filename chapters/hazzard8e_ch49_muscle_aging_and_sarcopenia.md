@@ -76,9 +76,7 @@ The term “sarcopenia” is derived from the Greek words for “poverty of fles
 
 is also more relevant than mass, except for diseases linked to reduced distensibility, a property that is not relevant for most skeletal muscles.
 
-Building on this evidence, six expert consensus definitions were published from 2010 to 2014 by different groups and organizations: some working groups of the European Society for Clinical Nutrition (ESPEN), the European Working Group on Sarcopenia in Older People (EWGSOP, nurtured by the European Geriatric
-
-Medicine Society and ESPEN), an International Working Group on Sarcopenia (IWGS), a group around the Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD), the Asian Working Group for Sarcopenia (AWGS), and the US Foundation of the National Institutes of Health (FNIH) (Table 49-2). Although not equivalent, all definitions added functional measures to muscle mass estimates, were widely accepted by the scientific community, and triggered an increase in research that confirmed that defining
+Building on this evidence, six expert consensus definitions were published from 2010 to 2014 by different groups and organizations: some working groups of the European Society for Clinical Nutrition (ESPEN), the European Working Group on Sarcopenia in Older People (EWGSOP, nurtured by the European Geriatric Medicine Society and ESPEN), an International Working Group on Sarcopenia (IWGS), a group around the Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD), the Asian Working Group for Sarcopenia (AWGS), and the US Foundation of the National Institutes of Health (FNIH) (Table 49-2). Although not equivalent, all definitions added functional measures to muscle mass estimates, were widely accepted by the scientific community, and triggered an increase in research that confirmed that defining
 
 <a id="p732"></a>**[p. 732]**
 
@@ -92,9 +90,7 @@ In recent years, measures and estimations of muscle mass have gradually lost cre
 
 <span id="ch49-strength-and-mass" data-reader-metadata="exam"></span>The first update came from the EWGSOP (EWGSOP2) in 2019. This advanced definition opted to move muscle strength to the first parameter to be measured when sarcopenia is suspected, with muscle mass used as confirmation of the involvement of muscle in strength loss. In fact, the EWGSOP2 proposes the use of the term “suspected sarcopenia” for patients with low muscle strength when muscle mass has not been measured. It also suggests alternative use of measures of muscle quality (both in terms of muscle composition and in the ability of muscle mass volume to deliver strength) to replace muscle mass. For the EWGSOP2, low physical performance (defined as the full body ability to move or endure, as measured with walking or chair standing tests) is a marker of severity of sarcopenia that increases the risk of adverse outcomes. There is some evidence than mild or moderate sarcopenia may respond to some treatments that could be insufficient to tackle severe sarcopenia. This group also includes the concept of case finding (already suggested by the SSCWD group) by clinical symptoms or questionnaires with the aim to improve the detection of sarcopenia in clinical settings.
 
-The AWGS (whose first definition was identical to the EWGSOP with distinct cutoff points for Asian
-
-populations) also published an updated version in 2020, where case-finding is also the first diagnostic step, albeit the algorithm, instruments or suspicion depend on the clinical setting (community vs other care settings). In specialized settings, muscle strength would be the first measure, followed by physical performance and muscle mass. However, this definition still requires impairments in either muscle mass and function to define sarcopenia, and in both to consider it severe.
+The AWGS (whose first definition was identical to the EWGSOP with distinct cutoff points for Asian populations) also published an updated version in 2020, where case-finding is also the first diagnostic step, albeit the algorithm, instruments or suspicion depend on the clinical setting (community vs other care settings). In specialized settings, muscle strength would be the first measure, followed by physical performance and muscle mass. However, this definition still requires impairments in either muscle mass and function to define sarcopenia, and in both to consider it severe.
 
 Finally, the FNIH group, now named Sarcopenia Definition and Outcomes Consortium (SDOC), recently published an international expert panel position on 13 statements on the putative components of a sarcopenia definition. They confirmed by new analyses of available epidemiologic databases that low muscle strength is associated with physical performance (slowness) and that both low grip strength and low gait speed independently predict falls, self-reported mobility limitation, hip fractures, and mortality in community-dwelling older adults. On the other hand, they found again that lean mass measured by DXA was not associated with incident adverse health-related outcomes in community-dwelling older adults with or without adjustment for body size. This group recommends that low grip strength and usual gait speed should be included in the definition of sarcopenia, while low muscle mass (measured by DXA) should not be included. The evolution of definitions of sarcopenia is depicted in Figure 49-2.
 
@@ -112,9 +108,7 @@ differences in the prevalence of sarcopenia in males and females. However, the p
 
 Many risk factors for sarcopenia have been described. The association with age is probably related to long-term lifestyle. Protein intake has been shown to be related to muscle mass and function in epidemiological studies. People in the lowest quartile of protein intake show a higher age-related loss of muscle mass that those in the upper quartile. A slight deficit in protein intake, when sustained for many years, may have a strong impact on muscle mass and function in old age. Low levels of vitamin D, omega 3 fatty acids, and some micronutrients (magnesium, selenium) may also be associated with impaired muscle function, although evidence is still weak. Dietary patterns are also important to muscle health. Good adherence to a Mediterranean diet or having high scores in other measures of healthy eating (usually involving higher intake of fruits, vegetables, fatty fish, or whole grains) are also related to better muscle function and reduced disability than less healthy diets.
 
-Low physical activity and sedentariness are usually considered risk factors for sarcopenia, but evidence is weak, as no robust long-term studies have shown an association between lifetime physical activity and exercise and muscle health. Chronic diseases may also be a risk factor for sarcopenia, especially when they limit mobility or appropriate nutrition in old age. Low-grade inflammation has been shown to be associated with sarcopenia. When inflammation is severe, sarcopenia blends into cachexia. Diabetes mellitus is also an established risk factor of sarcopenia; sarcopenia is more common in persons with diabetes compared to those without. On the other hand, sarcopenia may contribute to the development and progression of diabetes through
-
-altered glucose disposal due to low muscle mass and intramuscular adipose tissue accumulation.
+Low physical activity and sedentariness are usually considered risk factors for sarcopenia, but evidence is weak, as no robust long-term studies have shown an association between lifetime physical activity and exercise and muscle health. Chronic diseases may also be a risk factor for sarcopenia, especially when they limit mobility or appropriate nutrition in old age. Low-grade inflammation has been shown to be associated with sarcopenia. When inflammation is severe, sarcopenia blends into cachexia. Diabetes mellitus is also an established risk factor of sarcopenia; sarcopenia is more common in persons with diabetes compared to those without. On the other hand, sarcopenia may contribute to the development and progression of diabetes through altered glucose disposal due to low muscle mass and intramuscular adipose tissue accumulation.
 
 Obesity and sarcopenia are also related, in a construct named sarcopenic obesity. Patients with sarcopenic obesity have high adiposity and low lean mass. However, this condition is still ill defined, as some patients may have adequate muscle mass (compared with standard population measures) but have muscle strength that is unable to move an increased total body mass. There is an initiative under the auspice of ESPEN to propose a definition of sarcopenic obesity that may advance the field, expected to be released in 2022.
 
@@ -134,13 +128,11 @@ Finally, the relation between bones and muscles is currently being explored. Bot
 
 ## DIAGNOSIS OF SARCOPENIA IN CLINICAL PRACTICE
 
-Awaiting a global consensus on the definition of sarcopenia, clinicians will probably opt to choose one of the most recent definitions and use it in their practice. The diagnosis
+Awaiting a global consensus on the definition of sarcopenia, clinicians will probably opt to choose one of the most recent definitions and use it in their practice. The diagnosis of sarcopenia using any modern definition is relatively straightforward and requires measurement of a combination of muscle mass, muscle strength, and physical performance. All definitions use at least two of these three, suggesting different cutoff points depending on the measure used and the population.
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
 *Table 49-3, printed p. 734.*
-
-of sarcopenia using any modern definition is relatively straightforward and requires measurement of a combination of muscle mass, muscle strength, and physical performance. All definitions use at least two of these three, suggesting different cutoff points depending on the measure used and the population.
 
 ### Screening
 
@@ -166,9 +158,7 @@ or other physical measures). If grip strength is below the reference values for 
 
 The second step may be measuring muscle mass, although all experts do not agree on the need of having a muscle mass measure to diagnose sarcopenia. As mentioned, this is because all available measures are in fact estimations of muscle mass based on a number of presumptions that depend on the technique, results have a high inter- and intra-rater variability, cutoff points are inconsistent and a low muscle mass has not been consistently shown to be linked to adverse outcomes. Also, a low muscle mass may be due to malnutrition or cachexia and thus not directly caused by sarcopenia. Being said, an estimation of muscle mass would help linking low muscle strength to a muscle problem. More accurate techniques, such as the creatine dilution test are in development to measure active muscle mass. If more consistent links with outcomes are shown, they may help solve the limitations of available methods in the near future.
 
-The most widely used methods to estimate muscle mass in practice at present are dual energy X-ray absorptiometry (DXA) and bioimpedance absorptiometry (BIA). The first has the widest evidence and definitions usually refer to it when defining cutoff points. It has the advantage that bone mineral density can be measured simultaneously. Usually, appendicular lean mass (skeletal muscle in the extremities) is measured, and in most cases adjustment for height is added to define cutoff values. BIA is useful as a bedside test; but as BIA equations and cut points are population- and device-specific, there is a lack of standardization that limits its accuracy. CT and MRI can also estimate muscle mass, usually by a cross-sectional image of the psoas muscle or the thigh. As such images are obtained routinely in some conditions and disciplines (surgery, oncology), they may be helpful in these settings, although
-
-the link to outcomes is still to be defined in larger populations. Ultrasound has also been proposed as a simple alternative to measure muscle mass in clinical practice, and a standardization of measures (the SARCUS project) has been proposed by a European Geriatric Medicine Society working group, but it still lacks validated cutoff points for major muscles. Finding a very low muscle mass with any of these techniques, together with a low grip strength, would make sarcopenia very likely, while measures closer to the cutoff points used (that depend on gender, population, and method) may be more equivocal.
+The most widely used methods to estimate muscle mass in practice at present are dual energy X-ray absorptiometry (DXA) and bioimpedance absorptiometry (BIA). The first has the widest evidence and definitions usually refer to it when defining cutoff points. It has the advantage that bone mineral density can be measured simultaneously. Usually, appendicular lean mass (skeletal muscle in the extremities) is measured, and in most cases adjustment for height is added to define cutoff values. BIA is useful as a bedside test; but as BIA equations and cut points are population- and device-specific, there is a lack of standardization that limits its accuracy. CT and MRI can also estimate muscle mass, usually by a cross-sectional image of the psoas muscle or the thigh. As such images are obtained routinely in some conditions and disciplines (surgery, oncology), they may be helpful in these settings, although the link to outcomes is still to be defined in larger populations. Ultrasound has also been proposed as a simple alternative to measure muscle mass in clinical practice, and a standardization of measures (the SARCUS project) has been proposed by a European Geriatric Medicine Society working group, but it still lacks validated cutoff points for major muscles. Finding a very low muscle mass with any of these techniques, together with a low grip strength, would make sarcopenia very likely, while measures closer to the cutoff points used (that depend on gender, population, and method) may be more equivocal.
 
 Muscle quality is a widely used term for an ill-defined concept. It may refer at least to two different concepts: (1) the relation between muscle strength and muscle mass (ie, the amount of strength delivered by each muscle mass unit) or (2) some observable characteristics of the muscle, either macroscopically or microscopically (such as inter- or intramuscular adiposity, or the rates between different muscle fiber types). Quality may prove to be a relevant concept, but as yet is not sufficiently defined for use in clinical practice. An estimation of fat infiltration or muscle heterogeneity in imaging (CT, MRI, or ultrasounds), if shown to be relevant to outcomes, would be a simple and useful approach to define a muscle problem as the cause of low muscle strength.
 
@@ -188,13 +178,11 @@ Most of the proposed diagnostic measures are (physical) biomarkers of sarcopenia
 
 ### Underlying Causes
 
-Once sarcopenia has been confirmed, a systematic approach that includes a comprehensive geriatric assessment is recommended to search for potential underlying causes. Frequent causes of sarcopenia are described in Table 49-5. Most older patients will have more than one associated condition, and not all may be treatable. However, understanding the full picture of the individual patient will be
+Once sarcopenia has been confirmed, a systematic approach that includes a comprehensive geriatric assessment is recommended to search for potential underlying causes. Frequent causes of sarcopenia are described in Table 49-5. Most older patients will have more than one associated condition, and not all may be treatable. However, understanding the full picture of the individual patient will be helpful when deciding a therapeutic approach. When no evident cause of a gradual-onset chronic sarcopenia is present in an older person, age-associated (primary) sarcopenia is diagnosed, and further exploration of long-term habits that may have led to sarcopenia is appropriate.
 
 ![Table 49-5](hazzard8e_ch49_table-49-5_p736.webp)
 
 *Table 49-5, printed p. 736.*
-
-helpful when deciding a therapeutic approach. When no evident cause of a gradual-onset chronic sarcopenia is present in an older person, age-associated (primary) sarcopenia is diagnosed, and further exploration of long-term habits that may have led to sarcopenia is appropriate.
 
 ## DIFFERENTIAL DIAGNOSIS WITH CACHEXIA, MALNUTRITION, AND FRAILTY
 
@@ -222,9 +210,7 @@ A recommendation to increase physical activity and reduce sedentariness in usual
 
 ### Nutrition
 
-The evidence about nutrition interventions in treating sarcopenia is less consistent, with only conditional or weak recommendations in the clinical practice guideline. However, some recommendations can be made. Protein intake is key to muscle health, and the recommendations for protein intake in older people have recently been raised from the former 0.8 g per kg of body weight per day to 1–1.2 g in healthy older adults, and up to 1.5 g in disease. Most older persons do not reach these targets, so a careful review of patient food intake by an expert nutritionist is needed
-
-to consistently increase protein intake. This approach has been shown to be feasible and effective in a large multicenter randomized controlled trial. When the required levels of protein intake cannot be reached with usual food, the use of high protein nutritional supplements may be considered (usually in the form of oral nutritional supplements rather than protein-only supplements).
+The evidence about nutrition interventions in treating sarcopenia is less consistent, with only conditional or weak recommendations in the clinical practice guideline. However, some recommendations can be made. Protein intake is key to muscle health, and the recommendations for protein intake in older people have recently been raised from the former 0.8 g per kg of body weight per day to 1–1.2 g in healthy older adults, and up to 1.5 g in disease. Most older persons do not reach these targets, so a careful review of patient food intake by an expert nutritionist is needed to consistently increase protein intake. This approach has been shown to be feasible and effective in a large multicenter randomized controlled trial. When the required levels of protein intake cannot be reached with usual food, the use of high protein nutritional supplements may be considered (usually in the form of oral nutritional supplements rather than protein-only supplements).
 
 Some individual nutrients may also be useful to improve muscle mass and function. The essential amino acid leucine and its metabolite beta-hydroxy beta-methylbutyric acid (HMB) have shown some effects in improving muscle mass and function in randomized controlled trials, although it is not yet clear which individuals benefit most. Mild sarcopenia seems to respond better. Trials have usually included leucine and HMB in full oral supplements, so the effect of leucine and HMB in isolated forms in older people is unknown. There is also some evidence supporting the use of fish oil–derived n-3 (omega-3) polyunsaturated fatty acids (PUFA) and creatine. Vitamin D has not been shown to improve muscle function in sarcopenic patients. It may be useful in improving muscle function in persons with severe vitamin D deficiency.
 
@@ -248,50 +234,44 @@ There is still no agreement on what intermediate and final outcomes should be ex
 
 ## FURTHER READING
 
-Beaudart C, Zaaria M, Pasleau F, Reginster J-Y, Bruyère O.
+Beaudart C, Zaaria M, Pasleau F, Reginster J-Y, Bruyère O. Health outcomes of sarcopenia: a systematic review and meta-analysis. *PloS One*. 2017;12:e0169548.
 
-Health outcomes of sarcopenia: a systematic review and meta-analysis. PloS One. 2017;12:e0169548. Bhasin S, Travison TG, Manini TM, et al. Sarcopenia
+Bhasin S, Travison TG, Manini TM, et al. Sarcopenia definition: the position statements of the sarcopenia definition and outcomes consortium. *J Am Geriatr Soc*. 2020;68:1410–1418.
 
-definition: the position statements of the sarcopenia definition and outcomes consortium. J Am Geriatr Soc. 2020;68:1410–1418. Bruyère O, Beaudart C, Ethgen O, Reginster J-Y, Locquet M.
+Bruyère O, Beaudart C, Ethgen O, Reginster J-Y, Locquet M. The health economics burden of sarcopenia: a systematic review. *Maturitas*. 2019;119:61–69.
 
-The health economics burden of sarcopenia: a systematic review. Maturitas. 2019;119:61–69. Buckinx F, Landi F, Cesari M, et al. Pitfalls in the measure-
+Buckinx F, Landi F, Cesari M, et al. Pitfalls in the measurement of muscle mass: a need for a reference standard. *J Cachexia Sarcopenia Muscle*. 2018;9:269–278.
 
-ment of muscle mass: a need for a reference standard. J Cachexia Sarcopenia Muscle. 2018;9:269–278. Calvani R, Picca A, Cesari M, et al. Biomarkers for sarcope-
+Calvani R, Picca A, Cesari M, et al. Biomarkers for sarcopenia: reductionism vs. complexity. *Curr Protein Pept Sci*. 2018;19:639–642.
 
-nia: reductionism vs. complexity. Curr Protein Pept Sci. 2018;19:639–642. Chen LK, Woo J, Assantachai P, et al. Asian Working
+Chen LK, Woo J, Assantachai P, et al. Asian Working Group for Sarcopenia: 2019 consensus update on sarcopenia diagnosis and treatment. *J Am Med Dir Assoc*. 2020;21:300–307.e2.
 
-Group for Sarcopenia: 2019 consensus update on sarcopenia diagnosis and treatment. J Am Med Dir Assoc. 2020;21:300–307.e2. Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised
+Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. *Age Ageing*. 2019;48:16–31.
 
-European consensus on definition and diagnosis. Age Ageing. 2019;48:16–31. De Spiegeleer A, Beckwee D, Bautmans I, Petrovic M.
+De Spiegeleer A, Beckwee D, Bautmans I, Petrovic M. Pharmacological interventions to improve muscle mass, muscle strength and physical performance in older people: an umbrella review of systematic reviews and meta-analyses. *Drugs Aging*. 2018;35:719–734.
 
-Pharmacological interventions to improve muscle mass, muscle strength and physical performance in older people: an umbrella review of systematic reviews and meta-analyses. Drugs Aging. 2018;35:719–734. Dent E, Morley JE, Cruz-Jentoft AJ, et al. International
+Dent E, Morley JE, Cruz-Jentoft AJ, et al. International clinical practice guidelines for sarcopenia (ICFSR): screening, diagnosis and management. *J Nutr Health Aging*. 2018;22:1148–1161.
 
-clinical practice guidelines for sarcopenia (ICFSR): screening, diagnosis and management. J Nutr Health Aging. 2018;22:1148–1161. Dodds RM, Syddall HE, Cooper R, et al. Grip strength
+Dodds RM, Syddall HE, Cooper R, et al. Grip strength across the life course: normative data from twelve British studies. *PloS One*. 2014;9:e113637.
 
-across the life course: normative data from twelve British studies. PloS One. 2014;9:e113637. Evans WJ, Hellerstein M, Orwoll E, Cummings S, Cawthon
+Evans WJ, Hellerstein M, Orwoll E, Cummings S, Cawthon PM. D3-creatine dilution and the importance of accuracy in the assessment of skeletal muscle mass. *J Cachexia Sarcopenia Muscle*. 2019;10:14–21.
 
-PM. D3-creatine dilution and the importance of accuracy in the assessment of skeletal muscle mass. J Cachexia Sarcopenia Muscle. 2019;10:14–21. Frontera WR, Zayas AR, Rodriguez N. Aging of human
+Frontera WR, Zayas AR, Rodriguez N. Aging of human muscle: understanding sarcopenia at the single muscle cell level. *Phys Med Rehabil Clin N Am*. 2012;23:201–207, xiii.
 
-muscle: understanding sarcopenia at the single muscle cell level. Phys Med Rehabil Clin N Am. 2012;23: 201–207, xiii. Ida S, Kaneko R, Murata K. SARC-F for screening of
+Ida S, Kaneko R, Murata K. SARC-F for screening of sarcopenia among older adults: a meta-analysis of screening test accuracy. *J Am Med Dir Assoc*. 2018;19:685–689.
 
-sarcopenia among older adults: a meta-analysis of screening test accuracy. J Am Med Dir Assoc. 2018;19: 685–689. Manini TM, Clark BC. Dynapenia and aging: an update.
+Manini TM, Clark BC. Dynapenia and aging: an update. *J Gerontol A Biol Sci Med Sci*. 2012;67:28–40.
 
-J Gerontol A Biol Sci Med Sci. 2012;67:28–40. Pavasini R, Guralnik J, Brown JC, et al. Short physical per-
-
-formance battery and all-cause mortality: systematic review and meta-analysis. BMC Med. 2016;14:215.
+Pavasini R, Guralnik J, Brown JC, et al. Short physical performance battery and all-cause mortality: systematic review and meta-analysis. *BMC Med*. 2016;14:215.
 
 <a id="p739"></a>**[p. 739]**
 
-Perkisas S, Baudry S, Bauer J, et al. Application of ultrasound
+Perkisas S, Baudry S, Bauer J, et al. Application of ultrasound for muscle assessment in sarcopenia: towards standardized measurements. *Eur Geriatr Med*. 2018;9:739–757.
 
-for muscle assessment in sarcopenia: towards standardized measurements. Eur Geriatr Med. 2018;9:739–757. Roberts HC, Denison HJ, Martin HJ, et al. A review of the
+Roberts HC, Denison HJ, Martin HJ, et al. A review of the measurement of grip strength in clinical and epidemiological studies: towards a standardised approach. *Age Ageing*. 2011;40:423–429.
 
-measurement of grip strength in clinical and epidemiological studies: towards a standardised approach. Age Ageing. 2011;40:423–429. Rosenberg IH. Sarcopenia: origins and clinical relevance.
+Rosenberg IH. Sarcopenia: origins and clinical relevance. *J Nutr*. 1997;127:990S–991S.
 
-J Nutr. 1997;127:990S–991S.
+Sayer AA, Syddall H, Martin H, Patel H, Baylis D, Cooper C. The developmental origins of sarcopenia. *J Nutr Health Aging*. 2008;12:427–432.
 
-Sayer AA, Syddall H, Martin H, Patel H, Baylis D, Cooper C.
-
-The developmental origins of sarcopenia. J Nutr Health Aging. 2008;12:427–432. Yoshimura Y, Wakabayashi H, Yamada M, Kim H,
-
-Harada A, Arai H. Interventions for treating sarcopenia: a systematic review and meta-analysis of randomized controlled studies. J Am Med Dir Assoc. 2017;18: 553.e1–553.e16.
+Yoshimura Y, Wakabayashi H, Yamada M, Kim H, Harada A, Arai H. Interventions for treating sarcopenia: a systematic review and meta-analysis of randomized controlled studies. *J Am Med Dir Assoc*. 2017;18:553.e1–553.e16.

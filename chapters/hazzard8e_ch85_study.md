@@ -25,7 +25,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 
 ### Reflux despite acid suppression
 
-For May 2024 Q73, trace each drug to its mechanism. Amlodipine is a calcium-channel blocker and can lower sphincter pressure, so gastric contents can still reflux during PPI treatment. Table 85-2 places nitrates, theophylline, benzodiazepines, dopaminergic agents, tricyclic antidepressants and anticholinergics in this same column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids and alendronate appear in the direct mucosal-injury column. Ibuprofen, prednisone and aspirin can therefore matter clinically even though the question asks specifically about sphincter pressure (p1316).
+When evaluating drug-aggravated GERD, trace each medication to its mechanism in Table 85-2. Calcium-channel blockers (such as amlodipine) reduce lower esophageal sphincter (LES) pressure, allowing gastric contents to keep refluxing even during PPI therapy; nitroderivates (nitrates), theophylline, benzodiazepines, dopaminergics, tricyclic antidepressants, and anticholinergics appear in the same reduced-LES-pressure column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids, and alendronate instead appear in the direct esophageal mucosal-injury column and should be reviewed separately as causes of pill-induced or mucosal damage (p1316).
 
 An older person with dysphagia, anemia or unintentional weight loss needs investigation even if heartburn is mild. Endoscopy assesses erosions, a stricture, Barrett esophagus or another mucosal lesion. A contrast study can delineate a ring, narrowing or impaired movement, and videofluoroscopy can help localize swallowing dysfunction. A response to empiric acid suppression cannot identify which lesion is present (p1317–1318).
 
@@ -45,7 +45,7 @@ Think of the esophagus as a tube that must both prevent reflux and clear materia
 
 Figures 85-1 and 85-2 describe different directions of association in a series of **840 people with endoscopically identified reflux esophagitis**. Typical symptoms such as heartburn and acid regurgitation became less prominent with age, while dysphagia, anorexia, anemia and weight loss became more common. From the youngest to oldest groups, heartburn/reflux fell from 76% to 24%, while vomiting rose from 4% to 30%. Table 85-3 also lists chronic cough, hoarseness and noncardiac chest pain among atypical presentations (p1317–1318). These are observations in patients with established disease. A new loss of weight or swallowing difficulty cannot safely be diagnosed as reflux simply because both occurred in the study. Ask whether solids, liquids or both cause difficulty, whether intake has changed and whether anemia or bleeding accompanies the complaint (p1317–1318).
 
-A persistent symptom during high-dose PPI therapy does not answer the May 2024 Q73 mechanism question. Suppressing gastric acid changes the acidity of what refluxes; it does not directly restore sphincter pressure or prevent every episode of reflux. Amlodipine can allow more reflux by lowering that pressure. The patient's simultaneous NSAID, aspirin and steroid exposures matter because mucosal injury can compound the symptoms and raise concern about a different lesion. Review any continued indication for each drug and how tablets are taken. A pill that remains in contact with mucosa can injure it by a mechanism independent of reflux (p1316–1318).
+Persistent symptoms during high-dose PPI therapy require separating drugs that promote reflux via lower LES pressure from drugs that directly injure the esophageal mucosa. Suppressing gastric acid changes the acidity of what refluxes; it does not directly restore sphincter pressure or prevent every episode of reflux, so a calcium-channel blocker or other LES-relaxing drug can allow ongoing reflux. Concurrent NSAID, aspirin, or corticosteroid exposures can also compound symptoms through direct mucosal injury and raise concern for another lesion. Review any continued indication for each drug and how tablets are taken: a pill that remains in contact with mucosa can injure it by a mechanism independent of reflux (p1316–1318).
 
 ### What each investigation contributes
 
@@ -63,7 +63,7 @@ Read the dose key in Figure 85-9 as half / standard / double amounts: omeprazole
 
 Figure 85-9 separates healing therapy from maintenance and shows standard, reduced and higher doses. Table 85-4 identifies relapse factors such as a long history, severe baseline erosions, a large hiatus hernia and persistent symptoms even after healing. Figure 85-8 shows 12-month remission in 95% who continued maintenance versus 33% who stopped after six months (p1321). The chapter gives a **70% to 90% annual relapse rate** after stopping an effective antisecretory regimen, an estimate about recurrence in reflux disease rather than a reason to continue treatment without an indication. A symptomatic patient with uncomplicated nonerosive disease and a patient with prior severe esophagitis, stricture or Barrett esophagus may reasonably reach different maintenance decisions (p1319, p1321–1322).
 
-Review the original indication, response, current risks and patient goals when renewing a long-term PPI. Observational studies cited in the chapter associate use with fractures and enteric infection, and the text discusses possible effects on mineral or vitamin absorption. Association does not quantify an individual patient's excess risk or establish that the drug caused a subsequent fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or NSAID exposure can be substantial. In the earlier exam vignettes, prolonged esomeprazole exposure is the relevant association with *C. difficile*, and fracture risk is the recognized skeletal concern; malignant transformation of Barrett esophagus is not presented as an established PPI consequence (p1322–1324).
+Review the original indication, response, current risks and patient goals when renewing a long-term PPI. Observational studies cited in the chapter associate use with fractures and enteric infection, and the text discusses possible effects on mineral or vitamin absorption. Association does not quantify an individual patient's excess risk or establish that the drug caused a subsequent fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or NSAID exposure can be substantial. Among the long-term PPI associations reviewed, enteric infection (especially *C. difficile*, roughly twofold risk) and hip, wrist, or spine fractures (higher with multiple daily doses or therapy for 1 year or longer) are key concerns, whereas long-term PPI use is not associated with neoplastic degeneration in Barrett esophagus—observational meta-analyses instead associated it with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia (p1322–1324).
 
 Role of surgery depends on the problem and the patient's reserve. The chapter discusses referral for medical treatment failure, complications that cannot be controlled endoscopically, and substantial dysphagia or aspiration in association with a large hernia. A difficult symptom needs diagnostic clarification before an operation becomes the answer. Distinguish relief of reflux from evaluation of dysplasia in Barrett esophagus, which requires a decision specific to the mucosal finding. Comorbidity and the expertise of the treating center enter the balance for an older surgical candidate (p1324).
 
@@ -149,13 +149,13 @@ Book images cited by past exams. Tap an image to zoom.
 
 ## Recall drill
 
-**1. Which drug class in the refractory-heartburn question reduces LES pressure?**
+**1. Which antihypertensive drug class in Table 85-2 promotes GERD by reducing LES pressure?**
 
-<details><summary>Answer</summary>Calcium-channel blockers, represented by amlodipine. A PPI suppresses acid production but does not restore sphincter tone (p1316).</details>
+<details><summary>Answer</summary>Calcium-channel blockers (e.g., amlodipine). A PPI suppresses acid production but does not restore sphincter tone (p1316).</details>
 
-**2. Where do aspirin, ibuprofen and prednisone appear in the drug table?**
+**2. Where do aspirin, NSAIDs, and corticosteroids appear in Table 85-2?**
 
-<details><summary>Answer</summary>In the direct mucosal-injury group. The question asks about reduced sphincter pressure (p1316).</details>
+<details><summary>Answer</summary>In the direct esophageal mucosal-injury column (alongside potassium salts, ferrous sulfate, and alendronate), rather than the reduced-LES-pressure column (p1316).</details>
 
 **3. Which other drugs can promote reflux by reducing LES pressure?**
 
@@ -187,7 +187,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **10. Why choose a breath or fecal antigen test over antibody testing to check eradication?**
 
-<details><summary>Answer</summary>The former assess ongoing infection. Antibody testing has poorer accuracy for this purpose. The book advises waiting at least a month after therapy (p1327).</details>
+<details><summary>Answer</summary>The former detect active infection, whereas serology cannot distinguish active from past infection and has poorer accuracy in older adults. The book advises waiting at least 1 month after therapy (p1327–1328).</details>
 
 **11. How may upper GI bleeding present without obvious hematemesis?**
 
@@ -207,4 +207,4 @@ Book images cited by past exams. Tap an image to zoom.
 
 **15. What links autoimmune atrophic gastritis to pernicious anemia?**
 
-<details><summary>Answer</summary>Loss of corpus/fundus parietal-cell function reduces acid and intrinsic-factor production. Histology of the involved mucosa supports the diagnosis (p1335).</details>
+<details><summary>Answer</summary>Autoantibodies against parietal cells and against intrinsic factor cause achlorhydria and pernicious anemia, respectively, with corpus/fundus mucosal atrophy on endoscopic biopsy establishing the diagnosis (p1335).</details>
