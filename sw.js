@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v371'; // On-demand reading and question data.
+const CACHE_VERSION = 'v372'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
@@ -192,6 +192,38 @@ self.addEventListener('message', event => {
     return;
   }
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
+  if(event.data?.type==='HAZZARD_WARM_VISITED'&&Array.isArray(event.data.urls)){
+    event.waitUntil((async()=>{
+      const cache=await openShellCache(),scope=self.registration.scope;
+      for(const raw of event.data.urls){
+        try{
+          const u=new URL(raw,scope);if(!u.href.startsWith(scope))continue;
+          const clean=u.origin+u.pathname;
+          if(!(await cache.match(clean))){
+            const resp=await fetch(clean,{cache:'force-cache'});
+            if(resp.ok&&resp.type==='basic')await cache.put(clean,resp);
+          }
+        }catch{}
+      }
+    })());
+    return;
+  }
+  if(event.data?.type==='HAZZARD_WARM_VISITED'&&Array.isArray(event.data.urls)){
+    event.waitUntil((async()=>{
+      const cache=await openShellCache(),scope=self.registration.scope;
+      for(const raw of event.data.urls){
+        try{
+          const u=new URL(raw,scope);if(!u.href.startsWith(scope))continue;
+          const clean=u.origin+u.pathname;
+          if(!(await cache.match(clean))){
+            const resp=await fetch(clean,{cache:'force-cache'});
+            if(resp.ok&&resp.type==='basic')await cache.put(clean,resp);
+          }
+        }catch{}
+      }
+    })());
+    return;
+  }
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
     event.waitUntil(offlineStatus().then(() => self.skipWaiting()));
@@ -225,6 +257,11 @@ self.addEventListener('fetch', event => {
     // Serve one complete release, online as well as offline. Network-first
     // navigation could otherwise mix a new shell with an interrupted update.
     const cached = await cache.match(req.mode === 'navigate' ? SHELL_URL : req, { ignoreSearch: true });
-    return cached || fetch(req);
+    if (cached) return cached;
+    const resp = await fetch(req);
+    if (resp.ok && resp.type === 'basic' && req.mode !== 'navigate' && (lookup.pathname.startsWith(appPath + 'chapters/') || lookup.pathname.startsWith(appPath + 'data/'))) {
+      cache.put(lookup.origin + lookup.pathname, resp.clone()).catch(() => {});
+    }
+    return resp;
   })());
 });

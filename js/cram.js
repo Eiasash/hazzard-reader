@@ -24,7 +24,7 @@ window.HazzardCram = (() => {
       json('data/law-cards.json'),
       json('data/law-card-layout.json').catch(() => ({}))
     ]).then(([data, layout]) => ({
-      cards: data.cards.filter(c => !/^ima-/.test(c.id)),
+      cards: data.cards.filter(c => !c.companionOf && c.id !== 'ima-harrison-22e' && !/^not read/i.test(c.coverage || '') && !c.id.startsWith('ima-harrison-') && !c.articleItem && c.bullets?.some(t => String(t).trim())),
       layout: layout || {}
     })).catch(error => { lawPromise = null; throw error; });
   }

@@ -40,7 +40,7 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
 #desk .resume-card h2 {font:680 var(--type-heading)/1.22 var(--ui);letter-spacing:-.01em;margin:0;color:var(--ink)}
 #desk .resume-card .meta {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:400 var(--type-control)/1.4 var(--ui);color:var(--muted);margin:5px 0 0}
 #desk .resume-actions {display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:3px}
-#desk .resume-actions a {display:inline-flex;align-items:center;width:auto;min-height:36px;padding:2px 0;text-decoration:underline;text-underline-offset:.2em;background:transparent;border:0;color:var(--accent);font:620 var(--type-control)/1.25 var(--ui)}
+#desk .resume-actions a {display:inline-flex;align-items:center;width:auto;min-height:44px;padding:2px 0;text-decoration:underline;text-underline-offset:.2em;background:transparent;border:0;color:var(--accent);font:620 var(--type-control)/1.25 var(--ui)}
 #desk [hidden] {display:none!important}
 #desk :is(.home-daily,.home-coverage) {margin:0;padding:12px 0 5px;background:transparent;border:0;border-block-end:1px solid var(--rule);border-radius:0}
 #desk :is(.home-daily,.home-coverage)>h2 {font:680 var(--type-subhead)/1.3 var(--ui);margin:0 0 6px}
@@ -52,7 +52,7 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
 #desk .home-shortcuts a:last-child {border-block-end:0}
 #desk .home-shortcuts span {color:var(--accent);font-size:var(--type-heading)}
 #desk .home-coverage .meta {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
-#desk .home-actions a {display:inline-flex;align-items:center;min-height:36px;color:var(--accent);font-size:var(--type-control)}
+#desk .home-actions a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:var(--type-control)}
 #desk .home-meter {padding-block:4px}
 #desk .home-meter progress {accent-color:var(--accent)}
 #desk #homeBackup {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui)}

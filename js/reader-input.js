@@ -4,6 +4,9 @@ function browserSelectsReaderText(){return document.documentElement.classList.co
 function isReaderControl(target){
   return !!target?.closest?.('input,textarea,select,option,button,a[href],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),[role="link"],dialog,[role="dialog"],#panel');
 }
+function isStandaloneControl(target){
+  return !!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),dialog,[role="dialog"],#panel');
+}
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
   const holdDelay=450;
   let timer;
@@ -12,16 +15,19 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   }
   function start(event,point,type){
     cancel();
-    if(browserSelectsReaderText()||(isReaderControl(event.target)&&!event.target.closest?.('[data-marked]')))return;
+    if(browserSelectsReaderText()||isStandaloneControl(event.target))return;
     const stroke=begin({target:event.target,button:type==='touch'?0:event.button,
       clientX:point.clientX,clientY:point.clientY,pointerId:point.identifier??event.pointerId,
       preventDefault:()=>event.preventDefault()});
     if(!stroke)return;
     stroke.type=type;stroke.startedAt=event.timeStamp;state.stroke=stroke;
-    if(type!=='touch'){event.preventDefault();event.target.setPointerCapture(event.pointerId);}
+    const onLink=!!event.target.closest?.('a[href],[role="link"]');
+    if(type!=='touch'&&!onLink){event.preventDefault();event.target.setPointerCapture(event.pointerId);}
     if(stroke.word)timer=setTimeout(()=>{
       if(state.stroke!==stroke||stroke.moved)return;
-      stroke.selecting=true;paint(stroke.range);
+      stroke.selecting=true;
+      if(type!=='touch')try{event.target.setPointerCapture?.(stroke.id);}catch{}
+      paint(stroke.range);
     },holdDelay);
   }
   function extend(s,x,y){
@@ -61,12 +67,12 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     cancel();
     if(s.selecting){
       // Chrome still clicks after mouse/pen release. That click belongs to
-      // the saved stroke and must not open the editor.
+      // the saved stroke and must not open the editor or follow a link.
       strokeClick=s.type!=='touch';commit(s);
     }
-    else if(!s.moved&&s.hit){
+    else if(!s.moved&&s.hit&&!event.target.closest?.('a[href],[role="link"]')){
       if(event.cancelable)event.preventDefault();
-      openerTarget=event.target;edit(...s.hit);
+      openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
     }
   }
   // Dismissal owns the whole contact, including the compatibility click.
@@ -92,10 +98,10 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     event.stopImmediatePropagation();
   },{capture:true,passive:false});
   document.addEventListener('click',event=>{
-    if(isReaderControl(event.target)){dismissedContact=false;openerTarget=null;strokeClick=false;if(outside(event.target))close();return;}
     if(strokeClick&&event.detail!==0){
       strokeClick=false;event.preventDefault();event.stopImmediatePropagation();return;
     }
+    if(isReaderControl(event.target)){dismissedContact=false;openerTarget=null;strokeClick=false;if(outside(event.target))close();return;}
     if(openerTarget&&event.detail!==0&&(openerTarget===event.target||openerTarget.contains?.(event.target))){
       openerTarget=null;event.preventDefault();event.stopImmediatePropagation();return;
     }
@@ -128,14 +134,9 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
 }
 
 // Edit canonical character intervals once, before repainting any DOM fragments.
+// Dragging over already-marked text highlights the dragged span cleanly rather than erasing a hole.
 function planHighlightStroke(text,start,end,items){
   const hits=items.filter(m=>m.start<end&&m.end>start).sort((a,b)=>a.start-b.start||a.end-b.end);
-  let cursor=start,covered=true;
-  for(const hit of hits){
-    if(hit.start>cursor&&text.slice(cursor,hit.start).trim())covered=false;
-    cursor=Math.max(cursor,hit.end);
-  }
-  covered=covered&&cursor>=end;
   const pieces=[],consumed=[];
   for(const hit of hits){
     let kept=false;
@@ -147,135 +148,75 @@ function planHighlightStroke(text,start,end,items){
     }
     if(!kept)consumed.push(hit);
   }
-  return {hits,pieces,consumed,paint:!covered};
+  return {hits,pieces,consumed,paint:true};
 }
 
-// Section identity is derived from the printed headings. Keep existing
-// record IDs and use the shorter selection first when two start at the same word.
-function chapterPointOrder(items){
-  const order=new Map(),sections=new Map();
-  for(const item of items.filter(i=>i.mark.number).sort((a,b)=>a.start-b.start||a.end-b.end||a.id.localeCompare(b.id))){
-    const group=item.group??null;
-    const number=(sections.get(group)||0)+1;
-    sections.set(group,number);order.set(item.id,number);
-  }
-  return order;
+function orderedNumberedItems(items){
+  return items.filter(i=>i.mark.number).sort((a,b)=>a.start-b.start||a.end-b.end||String(a.id).localeCompare(String(b.id)));
 }
-function numberPlacedPoints(items,stamp){
-  const order=chapterPointOrder(items);
+function nextPointNumber(items,start,end=start){
+  const sorted=orderedNumberedItems(items);
+  let prev=null;
+  for(const item of sorted){
+    if(item.start<start||(item.start===start&&item.end<=end))prev=item;
+    else break;
+  }
+  return prev?(Number(prev.mark.number)||0)+1:1;
+}
+function restartPointsFrom(items,targetId,stamp){
+  const sorted=orderedNumberedItems(items);
+  const idx=sorted.findIndex(i=>i.id===targetId);
+  if(idx<0)return false;
   let changed=false;
-  for(const {id,mark} of items){
-    const number=order.get(id);
-    if(number&&mark.number!==number){mark.number=number;changed=true;if(stamp)mark[stamp]=Math.max(Date.now(),(mark[stamp]||0)+1);}
+  for(let k=idx;k<sorted.length;k++){
+    if(k>idx&&sorted[k].mark.restart)break;
+    const nextNum=k-idx+1,wantRestart=k===idx,m=sorted[k].mark;
+    if(m.number!==nextNum||Boolean(m.restart)!==wantRestart){
+      m.number=nextNum;
+      if(wantRestart)m.restart=true;else delete m.restart;
+      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+      changed=true;
+    }
   }
   return changed;
 }
-function displayPointOrder(root){
-  let number=0;
-  for(const marker of root.querySelectorAll('[data-mark-key][data-point]'))marker.dataset.point=String(++number);
+function clearPointBadges(root){
+  if(!root)return;
+  for(const badge of root.querySelectorAll('.point-badge[data-reader-metadata="point-label"]'))badge.remove();
 }
-function installPointRail(main,openMark){
-  const rails=new Map();let frame=0;
-  const schedule=()=>{if(!frame)frame=requestAnimationFrame(layout);};
-  const resized=new ResizeObserver(schedule);
-  function layout(){
-    frame=0;
-    for(const [root] of rails)if(!root.isConnected){resized.unobserve(root);rails.delete(root);}
-    for(const root of main.querySelectorAll('#copy,.mcq-explanation')){
-      let rail=rails.get(root);
-      // These lists carry their printed ordinals. The marked words still open their point editor.
-      const markers=[...root.querySelectorAll('[data-mark-key][data-point]')].filter(marker=>!marker.closest('ol.clinical-point-list'));
-      // Reserve space only on the starting side that actually carries point labels.
-      const blocks=new Map(),styles=new Map(),sides=new Set();
-      for(const marker of markers){
-        const block=marker.closest('p,li,td,th,h1,h2,h3,h4,figcaption,blockquote')||root;
-        blocks.set(marker,block);
-        if(!styles.has(block))styles.set(block,getComputedStyle(block));
-        sides.add(styles.get(block).direction==='rtl'?'right':'left');
-      }
-      const resizeRail=['left','right'].some(side=>root.classList.contains('points-'+side)!==sides.has(side));
-      if(resizeRail){
-        for(const side of ['left','right'])root.classList.toggle('points-'+side,sides.has(side));
-        schedule();continue;
-      }
-      if(!markers.length&&!rail)continue;
-      if(!rail){
-        rail=document.createElement('div');rail.className='point-rail';rail.dataset.readerMetadata='point-labels';
-        rail.addEventListener('click',event=>{const badge=event.target.closest('button[data-mark-id]');if(badge)openMark(badge.dataset.kind,badge.dataset.markId);});
-        root.append(rail);rails.set(root,rail);resized.observe(root);
-      }
-      const origin=rail.getBoundingClientRect(),lines=[],seen=new Set();
-      const scale=parseFloat(getComputedStyle(root).getPropertyValue('--fs'))||1;
-      const size=44;
-      for(const marker of markers){
-        const id=marker.dataset.markKey,number=marker.dataset.point;
-        if(seen.has(id)||marker.closest('[hidden]'))continue;
-        // A closed details can retain layout rectangles. Only its summary is painted.
-        let folded=false;
-        for(let details=marker.closest('details:not([open])');details;details=details.parentElement?.closest('details:not([open])')){
-          if(!details.querySelector(':scope > summary')?.contains(marker)){folded=true;break;}
-        }
-        if(folded)continue;
-        const walker=document.createTreeWalker(marker,NodeFilter.SHOW_TEXT);
-        let glyph;
-        while(walker.nextNode()){
-          const node=walker.currentNode,index=node.data.search(/\S/u);
-          if(index<0||node.parentElement.closest('[hidden]'))continue;
-          const first=document.createRange();first.setStart(node,index);first.setEnd(node,index+1);
-          const rect=first.getBoundingClientRect();if(rect.height){glyph=rect;break;}
-        }
-        if(!glyph)continue;
-        seen.add(id);
-        const block=blocks.get(marker),style=styles.get(block),rtl=style.direction==='rtl';
-        const rect=root.id==='copy'?origin:block.getBoundingClientRect();
-        const edge=rtl?rect.right:rect.left;
-        const middle=glyph.top-origin.top+glyph.height/2;
-        let line=lines.at(-1);
-        if(!line||line.block!==block||Math.abs(line.middle-middle)>3){
-          line={block,middle,edge,rtl,buttons:[],height:size};
-          lines.push(line);
-        }
-        const badge=document.createElement('button');badge.type='button';badge.className='point-badge';
-        badge.dataset.number=number;const chip=document.createElement("span");chip.textContent=number;badge.append(chip);
-        badge.dataset.markId=id;badge.dataset.kind=marker.dataset.answerHighlight?'answer':marker.dataset.recordKind||(marker.dataset.range?'ranges':'marks');
-        const ink=marker.dataset.pointInk||marker.dataset.marked;
-        badge.dataset.ink=ink;badge.dataset.side=rtl?'right':'left';
-        badge.setAttribute('aria-label','Edit point '+number);badge.style.setProperty('--badge-ink','var(--hl-'+ink+')');
-        line.buttons.push(badge);
-      }
-      const port=root.closest('#readerScroll,#mcqViewport')?.getBoundingClientRect();
-      const view=window.visualViewport;
-      const leftLimit=Math.max(port?.left??0,view?.offsetLeft??0)+2;
-      const rightLimit=Math.min(port?.right??innerWidth,(view?.offsetLeft??0)+(view?.width??document.documentElement.clientWidth))-2;
-      const fragment=document.createDocumentFragment();
-      for(const line of lines){
-        const group=document.createElement('div');group.className='point-badge-line';group.dir=line.rtl?'rtl':'ltr';
-        const gap=3;
-        const room=line.rtl?rightLimit-line.edge-gap:line.edge-leftLimit-gap;
-        const digits=Math.max(...line.buttons.map(b=>b.textContent.length));
-        const width=Math.max(1,Math.min(room,Math.max(size,(digits*8+6)*scale)));
-        const x=line.rtl?line.edge+gap:line.edge-gap-width;
-        group.style.width=width+'px';
-        group.style.left=(Math.max(leftLimit,Math.min(x,rightLimit-width))-origin.left)+'px';
-        group.style.setProperty('--point-height',line.height+'px');
-        group.append(...line.buttons);fragment.append(group);line.element=group;
-      }
-      // Same-line points share a margin row. If a crowded row wraps, keep the
-      // following labels clear without moving any of the chapter's text.
-      const bottom={};
-      for(const line of lines.sort((a,b)=>a.middle-b.middle)){
-        const height=line.height*line.buttons.length+Math.max(0,line.buttons.length-1);
-        const side=line.rtl?'right':'left',top=Math.max(0,line.middle-height/2,bottom[side]??-Infinity);
-        line.element.style.top=top+'px';bottom[side]=top+height+1;
-      }
-      rail.replaceChildren(fragment);
+function syncPointBadges(root){
+  if(!root)return;
+  const seen=new Set(),wanted=new Set();
+  for(const marker of root.querySelectorAll('[data-mark-key][data-point]')){
+    const id=marker.dataset.markKey,number=marker.dataset.point;
+    if(!id||!number||seen.has(id))continue;
+    seen.add(id);wanted.add(marker);
+    const ink=marker.dataset.pointInk||marker.dataset.marked||'yellow';
+    let badge=marker.querySelector(':scope > .point-badge[data-reader-metadata="point-label"]');
+    if(!badge){
+      badge=document.createElement('span');
+      badge.className='point-badge';
+      badge.dataset.readerMetadata='point-label';
+      badge.setAttribute('aria-hidden','true');
+      marker.prepend(badge);
     }
+    if(badge.textContent!==String(number))badge.textContent=String(number);
+    badge.dataset.number=String(number);
+    badge.dataset.ink=ink;
+    badge.style.setProperty('--badge-ink','var(--hl-'+ink+')');
   }
+  for(const badge of root.querySelectorAll('.point-badge[data-reader-metadata="point-label"]')){
+    if(!wanted.has(badge.parentElement))badge.remove();
+  }
+}
+function installPointRail(main){
+  let frame=0;
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;for(const root of main.querySelectorAll('#copy,.mcq-explanation'))syncPointBadges(root);});};
   new MutationObserver(records=>{
-    if(records.some(r=>!r.target.closest?.('.point-rail')&&
-      (r.type==='attributes'||[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&!n.matches('.point-rail,.point-badge')))))schedule();
-  }).observe(main,{subtree:true,childList:true,attributes:true,attributeFilter:['data-point','data-point-ink','data-marked','open','hidden']});
-  addEventListener('resize',schedule);document.fonts?.ready.then(schedule);schedule();
+    if(records.some(r=>!r.target.closest?.('.point-badge')&&
+      (r.type==='attributes'||[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&!n.classList.contains('point-badge')))))schedule();
+  }).observe(main,{subtree:true,childList:true,attributes:true,attributeFilter:['data-point','data-point-ink','data-marked']});
+  schedule();
 }
 
 // DOM markers remain the tap targets. Paint the whole saved range once so

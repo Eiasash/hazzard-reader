@@ -24,8 +24,7 @@
 /* Reserve the update action's row, including when a sheet is open. */
 body:has(#readerUpdateButton:not([hidden])){--update-gap:60px}
 body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
-body.mark-bar-open:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap) + 49px)}
-body:has(#readerUpdateButton:not([hidden])) #markBar{bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
+/* Floating #markBar sits above or below the active word without shrinking #readerViewport. */
 #panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
 #panel[open] .dialog-head{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:0;flex:none;height:auto;min-height:44px}
@@ -77,18 +76,18 @@ body:has(#readerUpdateButton:not([hidden])) #markBar{bottom:calc(var(--vv-bottom
 /* One fixed footer. Question actions stay in their question, so the six
    destinations (including Text and Notebook) remain reachable there. */
 #bottomSlot {position:fixed;inset-inline:0;bottom:var(--vv-bottom-gap,0px);z-index:9;background:var(--surface)}
-#bottomSlot :is(#appTabs,#markBar,#examBar) {position:static;inset:auto;margin:0;width:100%;transform:none}
-#bottomSlot [hidden] {display:none!important}
+#bottomSlot :is(#appTabs,#examBar) {position:static;inset:auto;margin:0;width:100%;transform:none}
+#bottomSlot [hidden],#markBar[hidden] {display:none!important}
 #bottomSlot:has(#examBar:not([hidden])) #appTabs {display:none}
 body:has(#panel[open]) #bottomSlot #examBar {display:none}
 body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
-#markBar:not([hidden]) {display:flex;align-items:center;justify-content:space-evenly;padding:4px 8px max(4px,env(safe-area-inset-bottom));min-height:48px}
+#markBar:not([hidden]) {position:fixed;z-index:12;inset:auto;top:var(--mark-bar-top,auto);bottom:var(--mark-bar-bottom,calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px) + 8px));left:max(8px,calc(var(--vv-left,0px) + (var(--vv-width,100vw) - min(calc(460px * var(--fs,1)),calc(var(--vv-width,100vw) - 16px))) / 2));width:min(calc(460px * var(--fs,1)),calc(var(--vv-width,100vw) - 16px));display:flex;align-items:center;justify-content:space-evenly;padding:6px 8px;min-height:48px;background:var(--surface);border:1px solid var(--control);border-radius:12px;box-shadow:0 4px 18px rgb(0 0 0 / .18)}
 #highlightEditor {width:100%;font:500 var(--type-label)/1.3 var(--ui)}
-#highlightEditor .mark-tools {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr) minmax(0,.85fr) minmax(0,1fr);gap:4px}
-#highlightEditor .mark-tools>[data-select-reader-text] {grid-column:1 / -1;order:1}
+#highlightEditor .mark-tools {display:flex;flex-wrap:wrap;gap:4px}
+#highlightEditor .mark-tools>button {flex:1 1 auto;min-width:0;padding:4px 6px}
+#highlightEditor .mark-tools>[data-select-reader-text] {flex:1 1 100%;order:1}
 @media(min-width:680px){
-  #highlightEditor .mark-tools {grid-template-columns:repeat(4,auto) minmax(0,1fr)}
-  #highlightEditor .mark-tools>[data-select-reader-text] {grid-column:auto;order:0}
+  #highlightEditor .mark-tools>[data-select-reader-text] {flex:1 1 auto;order:0}
 }
 .reader-selection-hint {display:flex;align-items:center;justify-content:center;gap:8px;padding:3px 8px;background:var(--surface);color:var(--ink);border-top:1px solid var(--rule);font:500 var(--type-label)/1.3 var(--ui)}
 .reader-selection-hint button,.mcq-explanation :is(h3,h2,.mcq-explanation-head) [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
@@ -105,7 +104,7 @@ body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
   #highlightEditor .mark-tools{gap:2px}
   #highlightEditor #markNote{height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
 }
-body.keyboard-open #bottomSlot #markBar:not([hidden]) {display:flex!important;padding:2px 6px max(2px,env(safe-area-inset-bottom))}
+body.keyboard-open #markBar:not([hidden]) {display:flex!important;padding:4px 6px}
 body.keyboard-open #highlightEditor {max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
 body.keyboard-open #highlightEditor .mark-palette {flex-wrap:nowrap;gap:4px;padding-bottom:2px}
 body.keyboard-open #highlightEditor #inkStyle {flex:0 1 11rem;width:auto;min-width:0}
@@ -113,8 +112,7 @@ body.keyboard-open #highlightEditor #penNumbers {flex:1 1 0;min-width:0;white-sp
 body.keyboard-open #highlightEditor .mark-tools {gap:2px}
 body.keyboard-open #highlightEditor:has(#markNote:not([hidden])) .mark-tools>[data-select-reader-text] {display:none}
 body.keyboard-open #highlightEditor #markNote {height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
-body.keyboard-open.mark-bar-open {--tabs-height:inherit}
-html body.keyboard-open.mark-bar-open #readerViewport {inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height,0px))}
+/* Keyboard viewport sizing stays independent of floating #markBar. */
 .mcq-page>.mcq-docked-actions {position:static}
 .mcq-page:has(>.mcq-docked-actions) .mcq-citations {padding-block-end:var(--s2)}
 body.mark-bar-open #mcqViewport {padding-bottom:0}
@@ -129,13 +127,10 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 #reader.page {padding-inline:max(var(--gutter),calc(32px * var(--fs,1)))}
 .mcq-explanation {padding-inline-start:max(var(--gutter),calc(30px * var(--fs,1)))}
 #copy,.mcq-explanation {position:relative}
-.point-rail {position:absolute;inset:0 0 auto;height:0;pointer-events:none;z-index:1}
-.point-badge-line {position:absolute;display:flex;flex-direction:column;gap:1px;align-items:stretch}
-.point-badge {position:static;flex:none;pointer-events:auto;cursor:pointer;min-inline-size:0;max-inline-size:100%;min-block-size:0;height:var(--point-height);padding:0;box-sizing:border-box;
-  border:1px solid color-mix(in srgb,var(--badge-ink) 64%,var(--muted));border-radius:5px;
-  font:700 var(--type-label)/1.25 var(--ui);font-variant-numeric:tabular-nums;text-align:center;
-  background:var(--badge-ink);color:var(--hl-ink)}
-.point-badge:focus-visible {outline:2px solid var(--accent);outline-offset:1px}
+.point-badge {display:inline-flex;align-items:center;justify-content:center;min-inline-size:calc(16px * var(--fs,1));height:calc(17px * var(--fs,1));padding:0 calc(4px * var(--fs,1));margin-inline-end:calc(3px * var(--fs,1));box-sizing:border-box;
+  border:1px solid color-mix(in srgb,var(--badge-ink) 64%,var(--muted));border-radius:calc(4px * var(--fs,1));
+  font:700 calc(11px * var(--fs,1))/1 var(--ui);font-variant-numeric:tabular-nums;vertical-align:text-bottom;
+  background:var(--badge-ink);color:var(--hl-ink);user-select:none;-webkit-user-select:none}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 #highlightEditor .mark-palette {display:flex;align-items:center;justify-content:space-between;gap:4px;padding-bottom:3px}
 #markBar #penNumbers {display:flex;flex:1 1 auto;min-width:0;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
@@ -152,7 +147,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 @media(prefers-reduced-motion:reduce){#bottomSlot{transition:none}}
 #bottomSlot.is-collapsed {transform:translateY(100%);visibility:hidden;pointer-events:none}
 body:is(.reading-bars-hidden,.top-bar-hidden) #chapterHeader {transform:translateY(-100%);visibility:hidden;pointer-events:none}
-body:not(.mark-bar-open):not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
+body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
 body:is(.reading-bars-hidden,.top-bar-hidden) #mcqViewport {inset-block-start:0}
 body:is(.reading-bars-hidden,.top-bar-hidden) #findBar {visibility:hidden;pointer-events:none}
@@ -197,7 +192,7 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 #chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
 #chapterHeader.study-header #chapterHeaderTitle{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;align-content:center;white-space:normal;text-wrap:balance;overflow:hidden;font:650 var(--type-control)/1.2 var(--ui)}
 #chapterHeader.study-header .chapter-switch:not([hidden]){flex:0 0 auto!important;width:auto;gap:0}
-body:has(dialog:modal,.question-search:not([hidden]),.mcq-question-menu:popover-open,#highlightEditor:not([hidden])) #chapterHeader .chapter-switch{display:none}
+body:has(dialog:modal,.question-search:not([hidden]),.mcq-question-menu:popover-open) #chapterHeader .chapter-switch{display:none}
 #chapterHeader.study-header .chapter-switch button{flex:none!important;min-width:44px;width:auto!important;padding:3px 2px}
 @media(max-width:375px){
   #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){padding-inline:0!important;gap:0}
@@ -278,10 +273,12 @@ body:is(.reading-bars-hidden,.bottom-bar-hidden) #mcqViewport:has(.mcq-page>.mcq
 button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:block;font:400 .85em/1.35 var(--ui);white-space:normal}
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
-#markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;padding-block-end:env(safe-area-inset-bottom,0px);color:var(--muted);font:500 var(--type-label)/1.25 var(--ui)}
+#markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;color:var(--ink);font:500 var(--type-label)/1.25 var(--ui)}
+body>#markUndoToast:not([hidden]){position:fixed;z-index:11;inset:auto;left:50%;transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px) + var(--update-gap,0px) + 8px);width:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);padding:0 8px 0 14px;background:var(--surface);border:1px solid var(--control);border-radius:999px;box-shadow:0 3px 12px rgb(0 0 0 / .16)}
+body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px)}
 #highlightEditor:has(>#markUndoToast:not([hidden])){display:flex;flex-direction:column}
-#highlightEditor>#markUndoToast{order:-1}
-#markUndoToast button{min-block-size:44px;min-inline-size:44px;padding:2px 6px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}
+#highlightEditor>#markUndoToast{order:-1;color:var(--muted)}
+#markUndoToast button{min-block-size:44px;min-inline-size:44px;padding:2px 8px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}
 
 @media(max-width:450px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs [data-tab="tools"]{font-size:var(--type-label);min-inline-size:0;padding-inline:0}
@@ -362,7 +359,7 @@ body.nav-page-open:has(#panel[data-current-pane=tools]) #chapterHeader #settings
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
 .chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;text-align:start}
 .library-row .reading-toggle {white-space:nowrap;color:var(--accent);background:transparent}
