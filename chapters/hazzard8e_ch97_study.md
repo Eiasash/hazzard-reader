@@ -139,7 +139,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 - The standard cosyntropin test measures peak serum cortisol at 30 or 60 minutes; the traditional, assay-dependent threshold is **18 μg/dL** (500 nmol/L), and p1531 misprints the unit as mg/dL ([Endocrine Society, recommendation 2.1](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency)).
   > Current practice (not the book): peak cortisol below 500 nmol/L (18 μg/dL, assay dependent) at 30 or 60 min indicates adrenal insufficiency — Endocrine Society primary adrenal insufficiency guideline, 2016.
 - The chapter reports incidental adrenal masses in **about 4%** of high-resolution abdominal CT scans and greater malignancy risk above **4 cm**. Its printed low-attenuation cutoff for excluding malignancy and pheochromocytoma is **<10 HU** (p1532). [Current practice note](#current-adrenal-hu).
-- Primary hyperaldosteronism affects **5–10%** of hypertensive patients; workup = plasma aldosterone:renin ratio, withdraw **spironolactone for 4 weeks** before testing when safe and feasible; primary hyperaldosteronism suggested by aldosterone **>10 ng/dL** with renin activity **<1 ng/mL/hr** (p1532–1533).
+- Primary hyperaldosteronism affects **5–10%** of hypertensive patients; workup = plasma aldosterone:renin ratio, withdraw **spironolactone for 4 weeks** before testing when safe and feasible; primary hyperaldosteronism suggested by aldosterone **>10 ng/dL** with renin activity **<1 ng/mL/hr** (p1533).
 
 > Current practice (not the book): The 2025 Endocrine Society guideline conditionally suggests screening people with hypertension for primary aldosteronism using aldosterone and renin. Interpret results in the context of potassium, medications and pretest probability. [Endocrine Society primary aldosteronism guideline, 2025](https://pubmed.ncbi.nlm.nih.gov/40658480/).
 - Pheochromocytoma incidence **<5 per million/year** but appears to be more common after age 50 (p1533).
@@ -192,7 +192,7 @@ Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a
 
 <details><summary>Answer</summary>
 
-Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (pages 1532–1533).
+Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (p1533).
 
 </details>
 
@@ -200,7 +200,7 @@ Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pre
 
 <details><summary>Answer</summary>
 
-Baseline total testosterone <275 ng/dL; testosterone dosed to a target of 500–800 ng/dL (p1534–1535).
+Baseline total testosterone <275 ng/dL; testosterone dosed to a target of 500–800 ng/dL (p1534).
 
 </details>
 
