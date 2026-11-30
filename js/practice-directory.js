@@ -9,7 +9,7 @@ window.HazzardPracticeDirectory = (() => {
   const prepared=new Map(),memberships=new Map();
   function chapterIds(chapter){
     if(!memberships.has(chapter)){
-      const request=HazzardStudyHome.libraryStats().then(data=>new Set(data.evidence.currentChapters[chapter]||[]))
+      const request=HazzardStudyHome.libraryStats().then(data=>new Set([...(data.evidence.currentChapters[chapter]||[]),...(chapter==='law'?data.law||[]:[])]))
         .catch(error=>{memberships.delete(chapter);throw error;});
       memberships.set(chapter,request);
     }
@@ -66,7 +66,10 @@ window.HazzardPracticeDirectory = (() => {
     for(const row of missing)row.q=byId.get(row.id);
   }
   function startStems(){
-    return firstStems ||= fetch('data/mcq/directory-start.json').then(r=>r.ok?r.json():null).catch(()=>null);
+    if(firstStems)return firstStems;
+    const path='data/mcq/directory-start.json',early=window.HazzardEarlyFetch?.get(path);
+    window.HazzardEarlyFetch?.delete(path);
+    return firstStems=(early||fetch(path)).then(r=>r.ok?r.json():null).catch(()=>null);
   }
   function ordered(rows) {
     return [...rows].sort((a,b) => Number(b.kind==='past')-Number(a.kind==='past') ||
@@ -88,6 +91,7 @@ window.HazzardPracticeDirectory = (() => {
     const title=element('h1',chapter==='bank'?'practice-sr-title':'',chapter==='bank'?'Browse questions':'Chapter questions');
     const search=element('input','directory-search');search.type='search';search.autocomplete='off';search.placeholder='Search questions, drugs or chapters';search.setAttribute('aria-label',search.placeholder);search.value=term;
     const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
+    more.hidden=true;
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
     const links=element('div','directory-tools');const link=(label,href)=>{const a=element('a','',label);a.href=href;links.append(a);};
     if(chapter==='bank'){

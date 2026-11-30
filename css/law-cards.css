@@ -19,7 +19,7 @@
 
 .law-lessons .law-lesson { margin-block: 1.25rem; }
 .law-lesson > h2 { margin:0 0 .4em; border-top:1px solid var(--rule); padding-top:.6em; }
-.law-sources > summary,.law-source-index > summary { color:var(--accent); min-height:44px; align-content:center; cursor:pointer; font:600 1rem/1.5 var(--ui); }
+.law-sources > summary,.law-source-index > summary { color:var(--accent); min-height:44px; align-content:center; cursor:pointer; font:600 var(--type-control)/1.5 var(--ui); }
 .law-sources p,.law-source-index li { margin:.3em 0; text-align:start; unicode-bidi:plaintext; }
 .law-sources p[dir="rtl"],.law-card-source[dir="rtl"] { direction:rtl; text-align:right; }
 .law-source-index li a { display:inline-flex;min-height:44px;align-items:center; }

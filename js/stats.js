@@ -4,7 +4,8 @@ window.HazzardTopicCategories = Object.freeze([{"id":"cognition","name":"Cogniti
 window.HazzardStats=(()=>{
   const M=()=>HazzardMCQ;
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  let active=false,filesPromise;
+  let active=false,openTicket=0,filesPromise;
+  function close(){active=false;openTicket++;}
   async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable');return r.json();}
   function files(){
     if(!filesPromise){
@@ -42,10 +43,11 @@ window.HazzardStats=(()=>{
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
     const eligible=q=>!q.retired&&!M().retired(q.id)&&!s.bad.value?.[q.id]?.bad&&!(q.kind!=='past'&&!s.settings.value?.includeStandout&&M().standoutHidden(q.id));
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
-    const questions=all.filter(eligible).filter(q=>{const a=s.answers.value?.[q.id];return !changes.has(q.id)||a?.checked!==true||!Number.isInteger(a.selected)||a.at>=changes.get(q.id);});
+    const changedAt=q=>q.content_changed?changes.get(q.id):undefined;
+    const questions=all.filter(eligible).filter(q=>{const a=s.answers.value?.[q.id],c=changedAt(q);return !c||a?.checked!==true||!Number.isInteger(a.selected)||a.at>=c;});
     const answered=q=>{const a=s.answers.value?.[q.id];return a?.checked===true&&Number.isInteger(a.selected);};
     const clean=q=>{
-      const a=s.answers.value[q.id],r=s.review.value[q.id],changed=changes.get(q.id);
+      const a=s.answers.value[q.id],r=s.review.value[q.id],changed=changedAt(q);
       const rawEvents=s.log.ok?(s.log.value?.[q.id]||[]):[];
       if(!changed){
         const events=rawEvents.filter(e=>!e[5]);
@@ -195,12 +197,12 @@ window.HazzardStats=(()=>{
   }
   const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);
   function week(at){const d=day(at),n=Date.parse(d+'T12:00:00Z');return new Date(n-new Date(n).getUTCDay()*86400000).toISOString().slice(0,10);}
-  async function open(viewport){active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Statistics');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Loading\u2026</p></div>';
-    try{const data=await files(),m=model(data),weak=weakTopics(data,m);const papers=sittings(m),results=simulations(m);
+  async function open(viewport){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Statistics');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Loading\u2026</p></div>';
+    try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);const papers=sittings(m),results=simulations(m);
       host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+section('overview',"How you're doing",overview(m))+(weak?section('weak','Weak spots',weak):'')+(papers?disclosure('sittings','Exam sittings',papers):'')+(results?disclosure('simulations','Simulation and mock scores',results):'')+'</div>';
-      groupFigures(host);host.onclick=null;dispatchEvent(new Event('hazzard-saved-change'));}catch{host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
+      groupFigures(host);host.onclick=null;dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():{stats:await files(),law:null},m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
+  return {get active(){return active;},open,close,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
 })();

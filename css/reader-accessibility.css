@@ -20,7 +20,7 @@
 #copy :is(ul,ol):has(>li[dir=rtl]):not(:has(>li:not([dir=rtl]))) { direction:rtl; }
 #copy :is(ul,ol):has(>li[dir=rtl]):has(>li:not([dir=rtl])) { padding-inline-end:var(--s6); }
 #readerScroll, .has-exam-return #readerScroll, #mcqViewport {
-  scroll-padding-block-start: calc(var(--active-header-height, 0px) + 8px);
+  scroll-padding-block-start: calc(var(--reading-top-clearance, var(--active-header-height, 48px)) + 8px);
 }
 :where(button, input:not([type=checkbox],[type=radio]), select, [role=button]):not(.point-badge, [data-mark-key]) {
   min-block-size: 44px;
@@ -46,8 +46,8 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 .mcq-options[dir=ltr] .mcq-option, .mcq-options[dir=rtl] .mcq-option { direction: inherit; text-align: start; }
 #chapterCompanion { display: none; }
 @media (min-width: 1200px) {
-  body:has(#chapterCompanion:not([hidden])) { --companion-width: clamp(250px, 23vw, 380px); }
-  body.with-section-outline:has(#chapterCompanion:not([hidden])) #readerViewport {
+  html[data-initial-chapter] body, body:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) { --companion-width: clamp(250px, 23vw, 380px); }
+  html[data-initial-chapter]:not([data-reading-companion]) #readerViewport, body.with-section-outline:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) #readerViewport {
     inline-size: calc(var(--vv-width,100vw) - var(--reader-outline-width) - var(--companion-width));
   }
   #chapterCompanion:not([hidden]) {
@@ -63,7 +63,7 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   body:is(.reading-bars-hidden,.top-bar-hidden) #chapterCompanion:not([hidden]) {
     inset-block-start: 0;
   }
-  #chapterCompanion h2 { margin: 0 0 .65em; font:650 1.15rem/1.3 var(--reading); }
+  #chapterCompanion h2 { margin: 0 0 .65em; font:650 var(--type-subhead)/1.3 var(--reading); }
   #chapterCompanion p { font:400 var(--body)/1.6 var(--reading); }
   #chapterCompanion a { display: inline-flex; min-height: 44px; align-items: center; }
 }

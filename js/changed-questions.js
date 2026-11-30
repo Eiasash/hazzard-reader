@@ -9,7 +9,7 @@ window.HazzardChanged = (() => {
   const V124 = [{"id":"mcq-43761011f77f560c94410e12","label":"Practice · גבר בן 84 מגיע לאחר תאונת דרכים במהירות גבוהה עם LOC קצר. GCS 15, CT מראה contusions פרונטליים ","changedAt":"2026-10-06T20:24:13.990099+00:00","release":"v124"},{"id":"mcq-c8c88cc2225f0a98231bf72c","label":"Practice · גבר בן 79 עם סרטן ערמונית מתקדם מקומית, מטופל ב-leuprolide במשך 18 חודשים, מגיע עם עייפות מתקדמ","changedAt":"2026-10-06T20:24:13.990099+00:00","release":"v124"},{"id":"mcq-b975360f46b8bec87f69614e","label":"Practice · אישה בת 66, בריאה, ללא היסטוריה של דיספלזיה צווארית. בעשר השנים האחרונות עברה שלושה בדיקות ציטו","changedAt":"2026-10-06T20:24:13.990099+00:00","release":"v124"},{"id":"mcq-bcbeeb1e0c00b60d0ecb4bb6","label":"Practice · גבר בן 81 עם sleep apnea (AHI 42) סובל מ-hypertension שאינו נשלט למרות שלושה תרופות (SBP 155/92","changedAt":"2026-10-06T20:24:13.990099+00:00","release":"v124"},{"id":"mcq-e15324e6415c508d547c3c58","label":"Practice · אישה בת 76 עם hypertension ו-osteoarthritis מתלוננת על התעוררות בשעה 3 לפנות בוקר בכל לילה במשך","changedAt":"2026-10-06T20:24:13.990099+00:00","release":"v124"}];
   const V125 = [{"id":"mcq-fd72a920f8d1af02df86fb17","label":"Practice · גבר בן 83 עם COPD מתקדם על 3L חמצן ביתי, דמנציה מתונה, ו-failure to thrive מאושפז עם aspiration","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"},{"id":"mcq-9fb5129af3039d03c380796e","label":"Practice · גבר בן 75 עם COPD, דיכאון, וכאב גב תחתון כרוני מתחיל שיקום ריאתי. הוא עוזב לאחר 2 מפגשים ואומר ","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"},{"id":"mcq-c8b71dab412201b1d909fee3","label":"Practice · גבר בן 72 עם סרטן לבלב גרורתי שאובחן לאחרונה, החל לקבל morphine SR 30mg BID לשליטה בכאב. במעקב ","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"}];
   const V126 = [{"id":"mcq-76ef27c0b80f3e395cea4759","label":"Practice · מתי רופא רשאי לגלות מידע רפואי לגורם שלישי ללא הסכמת החולה?","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-57f3e3ab49d029a8cd7fa2d6","label":"Practice · אישה בת 79 עם AF חדש (CHA2DS2-VASc 4) ו-CKD שלב 3b (eGFR 38) מתחילה טיפול ב-amiodarone לשליטה ב","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-20720facc0f100136614f57d","label":"Practice · מטופל בן 74 עם פצע לחץ Stage 3 בעקב ימין. איזה דרישה תזונתית יומית יש לשאוף אליה לצורך ריפוי הפ","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-0474eab0e99f726628457c27","label":"Practice · גבר בן 68 מגיע עם עייפות, ירידה בחשק המיני וטסטוסטרון נמוך. בבדיקה: Hct 52%, אין ממצאים אחרים. ","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-411da01898d72ad18483f50e","label":"Practice · אישה בת 77 עם mild cognitive impairment, יתר לחץ דם, ואוסטאוארתריטיס מגיעה למעקב שגרתי. בתה מדו","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"}];
-  let data, loading;
+  let data, loading, refreshTicket = 0;
   function pending(entries, answers) {
     const latest = new Map();
     for (const entry of entries) {
@@ -35,14 +35,17 @@ window.HazzardChanged = (() => {
     }).catch(error => { data = null; loading = null; throw error; });
   }
   async function refresh() {
+    const ticket = ++refreshTicket;
     const host = document.getElementById('changedQuestions');
     const settingsVisible = !document.querySelector('[data-pane="tools"]')?.hidden || !document.querySelector('[data-pane="backup"]')?.hidden || !!document.getElementById('appearanceStatus')?.open;
     if (!host || (document.getElementById('desk')?.hidden !== false && document.querySelector('[data-pane="practice"]')?.hidden !== false && !settingsVisible)) return;
     try {
       const entries = await load();
       await HazzardMCQ.loadAliases();
+      if (ticket !== refreshTicket) return;
       const pendingEntries = pending(entries, answers());
       const bank = new Map(pendingEntries.length ? (await HazzardStudyHome.catalog()).map(q=>[q.id,q]) : []);
+      if (ticket !== refreshTicket) return;
       const questions = pendingEntries.filter(entry=>{
         const q=bank.get(entry.id);
         return q?.content_changed && !q.retired && !HazzardMCQ.bad(q.id) && !HazzardMCQ.excluded(q.id) && !HazzardMCQ.standoutHidden(q.id);

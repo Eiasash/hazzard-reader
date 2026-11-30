@@ -108,13 +108,20 @@ window.HazzardSimulation = (() => {
     s.status='submitting';s.commit={answers:answerUpdates,review:reviewUpdates,logs};s.at=Math.max(now,s.at+1);v.at=s.at;v.history[s.id]=result;
     write(v);return finish(v);
   }
+  let checkTimer=0;
+  function syncClock(){
+    let active=false;
+    try{const st=read().session?.status;active=st==='running'||st==='submitting';}catch{}
+    if(active&&!checkTimer)checkTimer=setInterval(check,1000);
+    else if(!active&&checkTimer){clearInterval(checkTimer);checkTimer=0;}
+  }
   async function check(){
     if(checking)return;checking=true;
     try{const s=read().session;if(s?.status==='submitting'||s?.status==='running'&&Date.now()>=s.deadline)await submit(true);backgroundError='';}
     catch(e){backgroundError=e.message;dispatchEvent(new Event('hazzard-simulation-error'));}
-    finally{checking=false;}
+    finally{checking=false;syncClock();}
   }
-  function startClock(){check();setInterval(check,1000);addEventListener('pageshow',check);document.addEventListener('visibilitychange',()=>{if(!document.hidden)check();});addEventListener('storage',e=>{if(e.key===KEY||e.key===null)check();});}
+  function startClock(){check();syncClock();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',()=>{check();syncClock();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();syncClock();}});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
   function mount({viewport,readerScroll,onShow,onHeader,openImage}){
     const lifetime=new AbortController();
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
@@ -151,7 +158,7 @@ window.HazzardSimulation = (() => {
     function practiceIds(s){const list=questions(s,all);return s.ids.filter((id,i)=>s.flags.includes(id)||(scored(list[i],s.sitting)&&!scoreAccepted(list[i],s.sitting).includes(s.answers[id])));}
     function resultHTML(v){
       const r=v.history[v.session.id],practice=practiceIds(v.session);
-      return '<section class="practice-result"><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p><p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+      return '<section class="practice-result"><h1 class="practice-sr-title">Exam simulation result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p><p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (r.sitting==='2022-Jun-Basic'?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
         '<div class="practice-result-actions"><button class="primary" data-sim="review">Review answers ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+appealHTML(v.session)+historyHTML(v);
     }
@@ -165,8 +172,8 @@ window.HazzardSimulation = (() => {
         else delete host.dataset.timedExam;
         if(controller.active)onHeader?.(s?.status==='submitted'&&!setup?(reviewing?'Exam answers':'Exam result'):'Exam simulation',!!s&&!setup&&(s.status!=='submitted'||reviewing));
         if(s&&!setup&&!readySittings.has(s.sitting)){
-          host.innerHTML='<div class="mcq-page" role="status">Opening sitting…</div>';
-          loadSitting(s.sitting,all).then(render).catch(e=>{host.innerHTML='<div class="mcq-page"><p role="alert">'+esc(e.message)+'</p><button data-sim="load">Try again</button></div>';});
+          host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Exam simulation</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
+          loadSitting(s.sitting,all).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(e.message)+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
         if(!s||setup)html=setupHTML(v);
@@ -174,7 +181,7 @@ window.HazzardSimulation = (() => {
         else if(s.status==='submitted'&&!reviewing)html=resultHTML(v);
         else{
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
-          html='<div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+(!done?'<button data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'">Leave exam</button>':'')+'<button data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
+          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Exam simulation')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+(!done?'<button data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'">Leave exam</button>':'')+'<button data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
             (gridOpen?'<section class="sim-navigator" aria-label="Question navigator"><p>● Answered · ○ Unanswered · ⚑ Flagged for later</p><div class="sim-grid">'+s.ids.map((qid,i)=>'<button data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(s.answers[qid]!==undefined?'answered':'unanswered')+(s.flags.includes(qid)?', flagged for later':'')+'" class="'+(s.answers[qid]!==undefined?'sim-answered':'')+'">'+(i+1)+'<small>'+(s.answers[qid]!==undefined?'●':'○')+(s.flags.includes(qid)?' ⚑':'')+'</small></button>').join('')+'</div></section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'"><p class="meta">'+(isScored?'Scored question':'Not scored')+(feedback&&q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>'+
             (!done?'<button data-sim="flag" aria-pressed="'+s.flags.includes(id)+'">'+(s.flags.includes(id)?'⚑ Flagged for later':'Flag for later')+'</button>':'')+

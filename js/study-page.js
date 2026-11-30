@@ -75,13 +75,13 @@ window.HazzardStudyPage = (() => {
   }
 
   function foldPractice(copy,register) {
-    const prefixRe=/^\s*(?:current practice(?:\s*\(not the book\))?|current guidance(?:\s*\(separate from the book\))?|current clinical distinction)\s*[:.]\s*/i;
+    const prefixRe=/^\s*(?:current practice(?:\s*\(not the book\)|\s*[—–-]\s*[^:\n]+)?|current guidance(?:\s*\(separate from the book\))?|current clinical distinction)\s*[:.]\s*/i;
     if(structured(copy)){
       for(const note of copy.querySelectorAll('.note')){
         if(note.closest('.study-current-practice'))continue;
         const firstP=note.querySelector(':scope > p');
         const title=firstP&&[...firstP.querySelectorAll(':scope > strong, :scope > span > strong')].find(s=>!s.closest(generated));
-        if(title&&/^Current practice(?:\s*\(not the book\))?:/i.test(title.textContent.trim())){
+        if(title&&/^Current (?:practice|guidance|clinical distinction)(?:\s*\([^)]+\)|\s*[—–-]\s*[^:\n]+)?\s*[:.]/i.test(title.textContent.trim())){
           const details=practiceDisclosure();
           details.firstElementChild.textContent=title.textContent.trim().replace(/[:.\s]+$/,'');
           title.hidden=true;note.before(details);details.append(note);
@@ -98,10 +98,11 @@ window.HazzardStudyPage = (() => {
     const labelled = /(?:current practice\s*\(not the book\)|current guidance\s*\(separate from the book\)|current clinical distinction)\s*[:.]/i;
     for (const paragraph of copy.querySelectorAll('p,li')) {
       if (paragraph.closest(generated + ',summary,.study-current-practice,.study-inline-body') || paragraph.querySelector('p,li')) continue;
-      const at = sourceText(paragraph).search(labelled);
+      const text = sourceText(paragraph), inCallout = paragraph.parentElement.matches('.note,blockquote');
+      const at = inCallout && prefixRe.test(text) ? 0 : text.search(labelled);
       if (at < 0) continue;
       if (at > 0) { foldInline(paragraph, labelled, register); continue; }
-      const note = paragraph.parentElement.matches('.note,blockquote') && paragraph.parentElement.childElementCount === 1 ? paragraph.parentElement : paragraph;
+      const note = inCallout && paragraph.parentElement.childElementCount === 1 ? paragraph.parentElement : paragraph;
       const details = practiceDisclosure();
       if (note.tagName === 'LI') {
         details.append(...note.childNodes);
