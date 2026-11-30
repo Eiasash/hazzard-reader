@@ -6,7 +6,7 @@ Margaret A. Drickamer, Sarah Stoneking
 
 > September 2024 Q77 cites the capacity assessment on p151.
 
-> **Source and method.** Printed pages 151-156, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
+> **Source and method.** Printed pages 151-155, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
 
 <a id="p151"></a>**[p. 151]**
 
@@ -28,7 +28,7 @@ All clinicians should be sufficiently familiar with the principles and processes
 
 2. Critical cortical functions involved in decision making include immediate memory, language, and executive function.
 
-3. Decisional incapacity is task-specific and may be time-limited. Therefore, decisionmaking capacity may fall along a spectrum and the ability of an individual to make decisions often needs to be thought of in flexible terms.
+3. Decisional incapacity is task-specific and may be time-limited. Therefore, decision-making capacity may fall along a spectrum and the ability of an individual to make decisions often needs to be thought of in flexible terms.
 
 4. An assent-consent model of surrogate decision making is key to decision making in patients who retain the ability to participate in decisions but do not have full decision-making capacity.
 
@@ -36,9 +36,7 @@ Autonomy is defined as self-determination (see also Chapter 72). Respect for ind
 
 Paternalism is defined as limiting an individual’s autonomy in order either to prevent that individual from doing harm to themselves (or others) or to prevent the person from missing a substantial benefit. The circumstances under which paternalism is acceptable are not defined by the action the individual may wish to undertake, or by the probable untoward consequences of an action, but rather by the individual’s ability to make decisions. In other words, our wish to protect an individual from doing themselves harm does not justify paternalism; we cannot prevent an individual from doing things that may cause them harm (ie, drinking alcohol in excess, hang gliding). We can only justify intervention if we judge that an individual lacks the capacity to make decisions. In such a case, we are responsible for protecting the person and society from the possible harm of a decision made by an individual who lacks the ability to understand the consequences.
 
-This chapter will focus on those individuals who have cognitive impairment or a clouded sensorium (fixed brain lesions, dementia, or delirium) and will not discuss the competence of individuals whose decisional capacity may be impaired by psychiatric illness. When patients
-
-are cognitively impaired, clinicians have an obligation to respect their rights, to protect their persons, and to consider the safety of the public. This often requires careful balancing of conflicting imperatives.
+This chapter will focus on those individuals who have cognitive impairment or a clouded sensorium (fixed brain lesions, dementia, or delirium) and will not discuss the competence of individuals whose decisional capacity may be impaired by psychiatric illness. When patients are cognitively impaired, clinicians have an obligation to respect their rights, to protect their persons, and to consider the safety of the public. This often requires careful balancing of conflicting imperatives.
 
 ## ELEMENTS OF DECISIONAL CAPACITY
 
@@ -82,11 +80,9 @@ Even when the court has been asked to act, 75% to 85% of the time the court appo
 
 The clinician’s assessment of an individual’s ability to make decisions is conducted in two different ways; specific testing can measure cognitive dysfunction and observing the person’s decision-making process can demonstrate his or her inability to complete the decision-making task capably. The clinician needs to first understand the cognitive processes involved in decisional capacity. These processes can be understood both as discrete neuropsychiatric functions and as contributors to the holistic process of making decisions.
 
-Cortical functions involved in decision making include immediate memory and language. Immediate
+Cortical functions involved in decision making include immediate memory and language. Immediate memory is defined as the ability to remember rehearsed or consolidated materials. Language abilities are those that affect comprehension and the ability to produce the intended words when expressing one’s thoughts in both spoken and written communication. The ability to understand language is highly correlated with an individual’s ability to comprehend the information needed to make a decision. Problems with expressive language ability from cortical lesions can lead to statements by the individual that misrepresent his or her thoughts (ie, through misuse of words, word substitutions, or paraphasic errors).
 
-memory is defined as the ability to remember rehearsed or consolidated materials. Language abilities are those that affect comprehension and the ability to produce the intended words when expressing one’s thoughts in both spoken and written communication. The ability to understand language is highly correlated with an individual’s ability to comprehend the information needed to make a decision. Problems with expressive language ability from cortical lesions can lead to statements by the individual that misrepresent his or her thoughts (ie, through misuse of words, word substitutions, or paraphasic errors).
-
-Frontal lobe functions involved in the process of making capable decisions include the abilities to concentrate, express oneself, use abstract reasoning, initiate actions, solve problems, monitor one’s behavior, and use judgment. The frontal lobe is responsible for filtering out both internal and external stimuli that interfere with the individual’s ability to concentrate and to understand instructions or explanations. It helps the individual organize information, apply it to themselves and initiate action as well as to selfmonitor. Frontal lobe problems can interfere with all four steps in decision making; understanding, applying reasoning, and the ability to make a decision.
+Frontal lobe functions involved in the process of making capable decisions include the abilities to concentrate, express oneself, use abstract reasoning, initiate actions, solve problems, monitor one’s behavior, and use judgment. The frontal lobe is responsible for filtering out both internal and external stimuli that interfere with the individual’s ability to concentrate and to understand instructions or explanations. It helps the individual organize information, apply it to themselves and initiate action as well as to self-monitor. Frontal lobe problems can interfere with all four steps in decision making; understanding, applying reasoning, and the ability to make a decision.
 
 ### Traditional Mental Status Tools
 
@@ -100,7 +96,7 @@ The legal definition of voluntarism is when there is no evidence that the indivi
 
 <a id="p154"></a>**[p. 154]**
 
-is coercion Asking an individual why they are making the decision that they can help to clarify inducements, but the problem of “undue” influence is still a judgement.
+is coercion *[sic — coercion.]* Asking an individual *why* they are making the decision that they *[sic — they are]* can help to clarify inducements, but the problem of “undue” influence is still a judgement.
 
 Psychologically based influences on decision making include emotional distress, life history, pain and suffering, genuineness, coherence with other life decisions, and experiences of power relationships. Any of these may influence a person in the moment of decision making in ways that can change their decision. Their choice might be different if these issues were to be directly addressed.
 
@@ -108,7 +104,7 @@ Of profound importance is the context of and quality of the interaction during t
 
 ## CAPACITY TO MAKE SPECIFIC DECISIONS
 
-Decisional incapacity is task-specific and may be timelimited. Although one may be adjudicated to be either incompetent or competent in the two broad legal categories of person and finance, the ability of an individual to participate in decisions needs to be thought of in more flexible terms. We will discuss incapacity in matters of person (medical decisions and ability for self-care), finance, wills, advance directives, and research.
+Decisional incapacity is task-specific and may be time-limited. Although one may be adjudicated to be either incompetent or competent in the two broad legal categories of person and finance, the ability of an individual to participate in decisions needs to be thought of in more flexible terms. We will discuss incapacity in matters of person (medical decisions and ability for self-care), finance, wills, advance directives, and research.
 
 ### Medical Decisions
 
@@ -118,7 +114,7 @@ Documentation of a formal cognitive test score is not necessary in most cases; a
 
 ### Problems of Self-Care
 
-Geriatricians are often confronted with situations where a patient demonstrates an inability to care for self or to accept the help needed to remain be safe in their present environment. To differentiate issues of cognitive impairment versus denial, a formal assessment of decision-making ability may be necessary. A person’s tendency to be “eccentric” is not always easily distinguishable from dangerous behaviors stemming from increasing cognitive impairment and an inability to make decisions around self-care. Gross impairment of cortical function, especially short-term memory, can pose problems for day-to-day function. More subtle, but of high impact, is frontal lobe dysfunction. The inability to plan, initiate action, monitor one’s behavior, and self-correct are essential to being able to care for oneself. A combination of findings on frontal lobe testing and demonstrated inability to care for oneself is often sufficient evidence for action, especially in combination with an inability to accept a level of care that would keep them safe. Patients who demonstrate an inability to perform functions such as organizing their medications or safely preparing meals (IADL functions) and have the need for the help that will obviate these problems (eg, home care, Meals-on-Wheels) may be regarded as having intact decision making with respect to resolving these issues.
+Geriatricians are often confronted with situations where a patient demonstrates an inability to care for self or to accept the help needed to remain be *[sic — remain]* safe in their present environment. To differentiate issues of cognitive impairment versus denial, a formal assessment of decision-making ability may be necessary. A person’s tendency to be “eccentric” is not always easily distinguishable from dangerous behaviors stemming from increasing cognitive impairment and an inability to make decisions around self-care. Gross impairment of cortical function, especially short-term memory, can pose problems for day-to-day function. More subtle, but of high impact, is frontal lobe dysfunction. The inability to plan, initiate action, monitor one’s behavior, and self-correct are essential to being able to care for oneself. A combination of findings on frontal lobe testing and demonstrated inability to care for oneself is often sufficient evidence for action, especially in combination with an inability to accept a level of care that would keep them safe. Patients who demonstrate an inability to perform functions such as organizing their medications or safely preparing meals (IADL functions) and have the need for the help that will obviate these problems (eg, home care, Meals-on-Wheels) may be regarded as having intact decision making with respect to resolving these issues.
 
 A reasonable approach in this scenario would involve a structured assessment where the patient must demonstrate an ability to understand and appreciate a known functional problem; understand and appreciate the practicality, risks, and benefits of potential options; choose an option; and explain how this choice is preferable to the other options not chosen.
 
@@ -136,7 +132,7 @@ The ability to make a last will and testament is felt to be retained even after 
 
 what he or she is doing with the estate and to express some logic behind choices is usually sufficient evidence of capability.
 
-The ability to grant someone durable POA for health is similar, in that a patient can indicate who they would be best for this and why they have chosen that person. A Living Will, on the other hand, deals with hypothetical situations that can often be hard even for cognitively intact individuals to fully understand and conceptualize. The clinician must also recognize that even very cognitively impaired individuals may still be able to portray wishes and desires (see “Consent Versus Assent”)
+The ability to grant someone durable POA for health is similar, in that a patient can indicate who they *[sic — who they think]* would be best for this and why they have chosen that person. A Living Will, on the other hand, deals with hypothetical situations that can often be hard even for cognitively intact individuals to fully understand and conceptualize. The clinician must also recognize that even very cognitively impaired individuals may still be able to portray wishes and desires (see “Consent Versus Assent”)
 
 ### Temporary Loss of Decisional Capacity
 

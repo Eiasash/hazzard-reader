@@ -29,7 +29,7 @@ Study summary of Chapter 23; the book and the full chapter are the reference.
 
 ### Recognizing a hazardous prescription
 
-June 2026 Q10 asks which medicine to review first in an alert older adult taking venlafaxine, mirtazapine, quetiapine and regular clonazepam. The keyed priority is clonazepam. Normal orientation on one examination does not remove the risks of continued benzodiazepine exposure. Ask why it was started, whether it still helps and how it is actually taken. Clarify falls, confusion and other sedative use. Taking prescribed medication can lead to dependence without showing that the patient has a substance use disorder (p318–321).
+When an alert older adult takes multiple psychoactive drugs—such as venlafaxine, mirtazapine, quetiapine and regular clonazepam—the regularly scheduled benzodiazepine warrants first-priority review for dose reduction or discontinuation. Normal orientation on one examination does not remove the risks of continued benzodiazepine exposure. Ask why it was started, whether it still helps and how it is actually taken. Clarify falls, confusion and other sedative use. Taking prescribed medication can lead to dependence without showing that the patient has a substance use disorder (p318–321).
 
 > Current practice (not the book): When regular benzodiazepine use makes physical dependence likely, plan a supervised taper adapted to symptoms and the original indication. Abrupt discontinuation can cause serious withdrawal. [Joint Clinical Practice Guideline on Benzodiazepine Tapering, 2025](https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering).
 
@@ -63,7 +63,7 @@ Table 23-2 identifies factors to explore, including insomnia, chronic pain, lone
 
 Age-related changes in body composition can increase alcohol exposure for a given intake. A lipophilic sedative can have a longer duration of action, particularly if it or its metabolites are long acting. Central nervous system sensitivity, sensory impairment and poorer balance can compound a pharmacokinetic change. Thus a dose taken uneventfully for years can now contribute to a fall, confusion or a driving problem. Add other medicines and substances to the timeline. Alcohol plus a benzodiazepine can increase injury and cognitive risk, while opioids and sedatives can combine to suppress respiration, especially in a person with sleep apnea or pulmonary disease (p320–321, p325–326).
 
-The June 2026 question is a medication-prioritization problem. Venlafaxine, mirtazapine and quetiapine also warrant individual review, but the listed regularly administered benzodiazepine, clonazepam, is the keyed priority for reduction or cessation. Before choosing a plan, establish the present indication, actual schedule, duration, previous attempts to reduce it and use of other sedatives. A benzodiazepine taken several times daily cannot safely be treated as an occasional unused medicine when discussing withdrawal. Avoid assigning an addiction diagnosis merely because physical dependence is possible. Coordinate reduction with treatment of the underlying anxiety, sleep problem or other indication (p318–321, p324; see also Chapter 11, p169).
+Prioritizing deprescribing in a patient taking multiple psychoactive drugs requires weighing each agent's immediate hazard. Antidepressants (such as venlafaxine or mirtazapine) and antipsychotics (such as quetiapine) also warrant individual review, but a regularly administered long-acting benzodiazepine such as clonazepam is the top priority for reduction or cessation. Before choosing a plan, establish the present indication, actual schedule, duration, previous attempts to reduce it and use of other sedatives. A benzodiazepine taken several times daily cannot safely be treated as an occasional unused medicine when discussing withdrawal. Avoid assigning an addiction diagnosis merely because physical dependence is possible. Coordinate reduction with treatment of the underlying anxiety, sleep problem or other indication (p318–321, p324; see also Chapter 11, p169).
 
 A medication reconciliation should include where each prescription came from, whether another clinician recently changed it and how the patient measures the dose. Table 23-3 specifically includes antihypertensives, antiplatelets, anticoagulants, CNS depressants, NSAIDs and serotonin reuptake inhibitors among drugs to consider when evaluating substance-related risk. Those classes do not all interact by the same mechanism. For example, worsening balance or hypotension makes a fall more likely, while anticoagulation changes its potential consequences. Ask about the combined effect on the patient's day rather than looking only for a drug interaction that would appear as an abnormal routine laboratory result (p320–321).
 
@@ -127,11 +127,11 @@ Tobacco treatment also benefits from an active offer of medication plus support.
 
 **3. What forms of unintentional prescription misuse should be sought?**
 
-<details><summary>Answer</summary>Taking more than intended, confusion between medicines, duplicate use and continued exposure after the original indication changes (p319).</details>
+<details><summary>Answer</summary>Accidentally taking more than intended, mixing up medications (not knowing what a drug is prescribed for or combining prescriptions, OTC drugs and dietary supplements), borrowing or stockpiling medications, and harms from overprescription or potentially inappropriate prescribing (p319, p321).</details>
 
-**4. What is the priority medicine in the exam's list of four psychoactive drugs?**
+**4. In an alert older adult taking venlafaxine, mirtazapine, quetiapine and scheduled clonazepam, which medication is the top priority to taper or stop?**
 
-<details><summary>Answer</summary>Regular clonazepam. Reassess its indication, cumulative sedative risks and potential dependence when planning dose reduction (p318–321).</details>
+<details><summary>Answer</summary><strong>Scheduled clonazepam</strong> (a long-acting benzodiazepine). Reassess its indication, cumulative sedative and fall risks, and potential physical dependence when planning gradual dose reduction (p318–321, p324; see also Ch. 11, p169).</details>
 
 **5. How can alcohol and a benzodiazepine together affect an older patient?**
 
@@ -151,7 +151,7 @@ Tobacco treatment also benefits from an active offer of medication plus support.
 
 **9. Which withdrawal syndromes warrant particular attention to the care setting?**
 
-<details><summary>Answer</summary>Alcohol and benzodiazepine withdrawal can require inpatient or closely monitored specialty care because of complication risks (p324).</details>
+<details><summary>Answer</summary>Alcohol and benzodiazepine withdrawal require inpatient or closely monitored specialty care because of higher complication risks (p324).</details>
 
 **10. Which AUD medicine can precipitate opioid withdrawal?**
 

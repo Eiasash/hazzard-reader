@@ -31,7 +31,7 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 
 ### Localizing pain, dryness and loss of interest
 
-- Genitourinary syndrome of menopause can involve burning, itching and painful penetration together with urgency, dysuria or recurrent urinary infections. Reduced lubrication, higher vaginal pH and fewer lactobacilli accompany menopausal tissue change. Consider irritant dermatitis, infection, a vulvar dermatosis and dysplasia or cancer when findings suggest another cause (Ch 36, pp531–534).
+- Genitourinary syndrome of menopause can involve burning, itching and painful penetration together with urgency, dysuria or recurrent urinary infections. Reduced lubrication, higher vaginal pH and fewer lactobacilli accompany menopausal tissue change. Consider irritant dermatitis, infection, a vulvar dermatosis and dysplasia or cancer when findings suggest another cause (p513; Ch 36, pp531–534).
 - Ask whether symptoms occur with every partner and type of stimulation and whether function was previously satisfactory. The interest/arousal criteria reproduced in the book include clinically significant personal distress and a duration of approximately **6 months**. An encounter frequency or a partner's concern alone cannot establish the diagnosis (p519).
 - Explore pain with permission. A cotton swab may help localize vulvar tenderness, although its specificity has been questioned. Examination can help the patient understand her anatomy; graded dilators can illustrate capacity and help selected patients regain comfort (p521–523).
 - If condoms are used, discuss lubrication and technique together. The chapter recommends water- or silicone-based products for this purpose and notes that oil can reduce condom effectiveness. Water-based products can dry quickly and may need to be reapplied (p509).
@@ -107,8 +107,6 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 - A medication's appearance in the list of possible associations does not establish causality in an individual woman (p521).
 - Lubricants used at the time of activity and regularly scheduled moisturizers address different aspects of dryness (p522).
 - A local hormone treatment for painful GSM is not a general treatment for primary interest/arousal disorder (p513, p523).
-
-
 - Menopause does not remove the need for an STI risk assessment when exposure is possible (p509–510).
 - Pain can secondarily reduce desire. Treating the pain and reassessing interest may clarify the presenting complaint (p523).
 - Systemic DHEA supplements and intravaginal prasterone have different evidence and uses (p523).
@@ -121,7 +119,7 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 
 **2. What distinguishes a sexual difficulty from a diagnosable interest/arousal disorder?**
 
-<details><summary>Answer</summary>The chapter's criteria include persistent symptoms for approximately <strong>6 months</strong> with clinically significant personal distress and assessment of competing causes (p519).</details>
+<details><summary>Answer</summary>The chapter's criteria require <strong>at least 3 of 6</strong> symptoms persisting for approximately <strong>6 months</strong> with clinically significant personal distress and assessment of competing causes (p519).</details>
 
 **3. How do acquired and lifelong symptoms differ?**
 
@@ -165,7 +163,7 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 
 **13. What cautions does the chapter attach to testosterone?**
 
-<details><summary>Answer</summary>Use in women is off-label, some androgenic effects can be irreversible, and safety in older women is uncertain (p523).</details>
+<details><summary>Answer</summary>Use in women is off-label, some androgenic effects can be irreversible, and safety in older women is uncertain (p513, p523).</details>
 
 **14. How can management of orgasm difficulty vary with its pattern?**
 

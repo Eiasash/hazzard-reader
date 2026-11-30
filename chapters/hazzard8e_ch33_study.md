@@ -6,7 +6,7 @@ Study summary of Chapter 33; the book and the full chapter are the reference.
 
 **Recognize functional vision loss**
 - Normal aging can reduce accommodation, contrast sensitivity and light/dark adaptation while increasing glare sensitivity (pp471–472). Under high contrast, visual acuity in older people without visual impairment shows only a **modest decline**; low light, lower contrast and glare produce much greater losses (p471, Table 33-1).
-- Macular disease commonly impairs central vision; glaucoma can cause peripheral field loss, and cataract affects acuity, glare and contrast (p473, Table 33-2).
+- Macular disease commonly impairs central vision; glaucoma can cause peripheral field loss, and cataract affects acuity, glare and contrast (p473–474, Table 33-2).
 - Assess task performance, not acuity alone: field loss, contrast, glare, visual perception and lighting all matter (p475, p478).
 - Rehabilitation may help with better-eye acuity below **20/50**, field loss despite intact acuity, reduced contrast or adaptation difficulties (p475).
 
@@ -15,7 +15,7 @@ Study summary of Chapter 33; the book and the full chapter are the reference.
 **Assess and refer**
 - Obtain the person's goals for reading, mobility, medication use, household activities and social participation (p475-476).
 - Arrange low-vision eye assessment and task-specific device prescription, plus certified rehabilitation professionals for training and environmental assessment (p474-475).
-- Evaluate acuity and contrast sensitivity; the book recommends the Pelli-Robson chart for practical contrast testing (p475).
+- Evaluate acuity and contrast sensitivity; the book recommends the Pelli-Robson chart for practical contrast testing (p474–475).
 - Ask about emotional adjustment, depression and family strain; offer counseling or support-group referral when needed (p475).
 - Functional assessment should occur in relevant settings and include real daily tasks and safety (p477-478).
 
@@ -30,7 +30,7 @@ Study summary of Chapter 33; the book and the full chapter are the reference.
 
 ### Why the examination and the patient's experience can differ
 
-- The older exam on visual aging asks which change should prompt a search for disease. Reduced accommodation, difficulty distinguishing dark colors and slow adaptation to darkness can accompany aging. A substantial loss of high-contrast acuity calls for evaluation. Healthy aging can still produce a modest decline on that chart (p471–472).
+- Reduced accommodation, difficulty distinguishing dark colors and slow adaptation to darkness can accompany healthy aging. A substantial loss of high-contrast visual acuity calls for evaluation for ocular disease, although healthy aging can still produce a modest decline on a high-contrast chart (p471–472).
 - In one sample of **900** older observers, median acuity at age **82** was **20/30** with high contrast. Low contrast yielded **20/55** in bright conditions and **20/120** at low luminance; with glare, low-contrast acuity was **20/160**. Ask about signs, steps or faces in the lighting where the person actually struggles (p471).
 - A central scotoma can impair face recognition and reading. A person may adopt a preferred retinal locus away from the fovea. Training in eccentric viewing and appropriate use of magnification can improve the task even though the scotoma persists (p473, p482).
 - With peripheral field loss, a person may identify a small object straight ahead yet miss an obstacle to the side. Teach scanning and movement through the person's own environment; ask relatives which conditions trigger hesitation (p473–474, p479, p485).
@@ -47,7 +47,7 @@ Table 33-1 connects each change to the kind of difficulty a patient reports. Los
 
 Increased scattering of light alters visual quality. A bright window, headlights or a glossy table can obscure a target despite ample total light. During a transition between outdoor and indoor illumination, slower adaptation can briefly make an otherwise navigable space unsafe. Ask when hesitancy begins and whether it improves after waiting. Difficulty discriminating dark colors or pastels also has an immediate practical consequence: two shirts that are distinct in daylight can look identical when selected in a dim cupboard. The book discusses directed lighting, filters or a brimmed hat and allowing time to adapt. These address distinct problems; additional overhead light alone may make the glare component worse (p471–472).
 
-The attentional visual field describes how far someone can detect and process rapidly presented information while attention is divided. It is not identical to the sensory field measured using stationary test lights. A crowded intersection, signs emerging at the edge of view and simultaneous traffic demands stress that attentional field more than looking for a single light. Reading also requires attention, coordinated eye movements and finding the next line. Older adults can retain accuracy while reading more slowly; print size, spacing and contrast can improve the task. The older exam about a pathologic change uses the contrast between these changes of normal aging and a marked acuity deficit. The age-82 measurements above show exactly why illumination and contrast must be specified before comparing acuities (p471–472).
+The attentional visual field describes how far someone can detect and process rapidly presented information while attention is divided. It is not identical to the sensory field measured using stationary test lights. A crowded intersection, signs emerging at the edge of view and simultaneous traffic demands stress that attentional field more than looking for a single light. Reading also requires attention, coordinated eye movements and finding the next line. Older adults can retain accuracy while reading more slowly; print size, spacing and contrast can improve the task. Unlike these expected changes of normal aging, a marked loss of high-contrast acuity points toward ocular disease; the age-82 measurements above show exactly why illumination and contrast must be specified before comparing acuities (p471–472).
 
 ### Predict the rehabilitation problem from the disease pattern
 
@@ -85,7 +85,7 @@ Table 33-7 groupings prevent a common error: treating every difficulty as a requ
 
 Use contrast at the relevant boundary. Place utensils on a background of a different tone, mark the front edge of a step or select a contrasting switch plate. Busy patterns can hide a small target despite good overall lighting. Shadows may help when they reveal the shape of a step but can obscure a curb if they cross it in the wrong direction. Color helps when it covers a sufficiently large area and contrasts with its background. Add texture or a raised marker to a dial so identification works by touch as well as sight. Store similar cans or clothing in a consistent order rather than requiring repeated identification through a lens (p482–484).
 
-Clear predictable pathways are as important as individual markers. Keep doors fully open or closed and return chairs under the table. Avoid relocating familiar furniture without telling the person. Table 33-8 shows how to introduce an unfamiliar room: start at a recognizable point such as the doorway, describe where important surfaces and objects lie, and guide the person around the space and back to the same reference point. A clock-face or compass description works only if the person finds it intuitive. An audible machine, familiar smell or bright window can supplement tactile and visual landmarks. Confirm that the person can independently find the chair, exit, toilet and route back (p482–485).
+Clear predictable pathways are as important as individual markers. Keep doors fully open or closed and return chairs under the table. Avoid relocating familiar furniture without telling the person. Table 33-8 shows how to introduce an unfamiliar room: start at a recognizable point such as the doorway, describe where important surfaces and objects lie, and guide the person around the space and back to the same reference point. A clock-face or compass description works only if the person finds it intuitive. An audible machine, familiar smell or bright window can supplement tactile and visual landmarks. Confirm that the person can independently find the chair, exit, toilet and route back (p482–484).
 
 ### Support adaptation, access and autonomy at the end of life
 
@@ -113,9 +113,9 @@ For a medication-management goal, observe the entire sequence in the usual envir
 
 <details><summary>Answer</summary>Reduced accommodation, poorer dark adaptation, greater glare sensitivity and difficulty discriminating some colors (p471–472).</details>
 
-**2. What qualification belongs with the older exam answer about acuity loss?**
+**2. How does visual acuity change in healthy aging compared with ocular disease?**
 
-<details><summary>Answer</summary>High-contrast acuity usually declines only modestly in healthy aging; marked loss merits investigation, and low contrast or glare can worsen measured performance substantially (p471).</details>
+<details><summary>Answer</summary>High-contrast visual acuity declines only modestly in healthy aging, so a substantial high-contrast loss merits evaluation for ocular disease; however, reduced illumination, low contrast or surrounding glare produces drastic age-related acuity losses even without eye disease (p471).</details>
 
 **3. How did lighting change measured acuity in the age-82 sample?**
 

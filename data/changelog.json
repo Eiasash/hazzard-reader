@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v367",
+      "date": "2026-11-30",
+      "changes": [
+        "Full book-check pass on 20 chapters (1, 3, 10, 16, 23, 31, 33–35, 38, 48, 50, 56, 64, 70, 84, 86, 91, 93, 103): Read, Study, Test-yourself, 153 practice questions, and expanded Cram memory aids including NEJM 2024 hearing loss, NEJM 2021 mobility assessment, AGS Choosing Wisely 2014, and Israeli MoH/legal circulars."
+      ]
+    },
+    {
       "version": "v366",
       "date": "2026-11-30",
       "changes": [
