@@ -37,8 +37,8 @@
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
 #drugLetters[hidden] {display:none}
 #drugLetters button {display:inline-block;vertical-align:top;padding:0;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;border:0;background:transparent;color:var(--accent);font-weight:650}
-.drug-index .drug-letter-heading {font:650 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-top:2.5em}
-#copy.drug-index details.drug-entry {padding:0}
+.drug-index .drug-letter-heading {font:650 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
+#copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;min-height:44px}
 .drug-entry>summary::after {top:50%;transform:translateY(-50%)}
 .drug-row-caption {display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.45em;color:var(--muted);font-size:var(--type-small)}
@@ -48,8 +48,8 @@
 #copy.drug-index .drug-body a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;padding:4px 0;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
 #copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
-#chapterHeader .library-header #drugSearch{font-size:clamp(14px,var(--type-control),16px)}
+#chapterHeader .library-header #drugSearch{font-size:var(--type-control)}
 @media(max-width:380px){
   #chapterHeader .library-header{gap:6px}
-  #chapterHeader .library-header #drugSearch{padding-inline:6px;font-size:14px}
+  #chapterHeader .library-header #drugSearch{padding-inline:6px;font-size:var(--type-control)}
 }

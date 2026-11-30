@@ -179,18 +179,27 @@ window.HazzardSections = (() => {
     const strip=document.createElement('button');strip.type='button';strip.id='readerSectionStrip';strip.dataset.panel='contents';
     strip.setAttribute('aria-controls','panel');strip.setAttribute('aria-haspopup','dialog');scroll.before(strip);
     const sections=rows.filter(row=>row.level>1);
-    let frame=0;
+    let frame=0,cachedOffsets=null,cachedViewHeight=0;
+    function invalidate(){cachedOffsets=null;queue();}
     function update(){
       frame=0;if(!copy.isConnected||scroll.inert||!document.body.classList.contains('reader-section-mode'))return;
-      const view=scroll.getBoundingClientRect(),lead=Math.min(96,view.height/4);
+      if(!cachedOffsets){
+        const view=scroll.getBoundingClientRect(),y=scroll.scrollTop;
+        cachedViewHeight=view.height;
+        cachedOffsets=[];
+        for(const row of sections){
+          const h=row.heading,box=h.getBoundingClientRect();
+          if(!box.width||!box.height||(h.checkVisibility&&!h.checkVisibility({visibilityProperty:true})))continue;
+          cachedOffsets.push({row,top:box.top-view.top+y,bottom:box.bottom-view.top+y});
+        }
+      }
+      const scrollY=scroll.scrollTop,lead=Math.min(96,cachedViewHeight/4);
       let previous=null,leading=null;
-      for(const row of sections){
-        const h=row.heading,box=h.getBoundingClientRect();
-        if(!box.width||!box.height||(h.checkVisibility&&!h.checkVisibility({visibilityProperty:true})))continue;
-        if(box.bottom<=view.top){previous=row;continue;}
+      for(const item of cachedOffsets){
+        if(item.bottom<=scrollY){previous=item.row;continue;}
         // Prefer the heading already visible at the start of the reading area,
         // even before its top passes the strip. Otherwise stay with the prose.
-        if(box.top<=view.top+lead)leading=row;
+        if(item.top<=scrollY+lead)leading=item.row;
         break;
       }
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
@@ -202,10 +211,10 @@ window.HazzardSections = (() => {
       strip.title=active;strip.setAttribute('aria-label','Sections · '+active);
     }
     function queue(){if(!frame)frame=requestAnimationFrame(update);}
-    refreshHeading=queue;
-    scroll.addEventListener('scroll',queue,{passive:true});copy.addEventListener('toggle',queue,true);copy.addEventListener('load',queue,true);
-    const sizing=new ResizeObserver(queue);sizing.observe(copy);sizing.observe(scroll);
-    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',queue,true);copy.removeEventListener('load',queue,true);strip.remove();});
+    refreshHeading=invalidate;
+    scroll.addEventListener('scroll',queue,{passive:true});copy.addEventListener('toggle',invalidate,true);copy.addEventListener('load',invalidate,true);
+    const sizing=new ResizeObserver(invalidate);sizing.observe(copy);sizing.observe(scroll);
+    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);strip.remove();});
     queue();
     release=()=>{for(const dispose of disposers)dispose();};
     {

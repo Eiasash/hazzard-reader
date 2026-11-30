@@ -1421,21 +1421,22 @@ window.HazzardMCQ = (() => {
       return reviewMode?'Review':'Question bank';
     }
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
+    const statusBanners=(reviewLink=true)=>(flagToast?'<div class="mcq-flag-toast" role="status"><span>'+escape(flagToast.message)+'</span>'+(flagToast.id?'<button data-undo-flag="'+flagToast.id+'">Undo</button>':'')+'</div>':'')+(notice?'<p class="meta" role="status">'+escape(notice)+(reviewLink?' <a href="?chapter=bank#flags">Review flags</a>':'')+'</p>':'');
     function header(list){
-      if(redoMode)return storageAlertHTML();
+      if(redoMode)return storageAlertHTML()+statusBanners();
       if(mockMode&&paper){
         if(paper.finished){
-          if(!reviewingPaper)return storageAlertHTML();
+          if(!reviewingPaper)return storageAlertHTML()+statusBanners();
           const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
           return storageAlertHTML()+'<h1 class="practice-sr-title">Mock answers</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span></div>'+
             (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
-            '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to score</button><button class="quiet" data-mcq="builder">Paper settings</button></div>';
+            '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to score</button><button class="quiet" data-mcq="builder">Paper settings</button></div>'+statusBanners();
         }
         const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
         const timed=timedRun();if(!timed&&paperConfirm==='leave')paperConfirm=null;
-        return storageAlertHTML()+'<div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span>'+(timed?'<span class="mock-clock" data-mock-clock role="timer" aria-label="Time remaining">'+HazzardPlan.clock(timeLeft())+' left</span>':'')+'</div>'+
-          (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="end-paper" aria-expanded="'+(paperConfirm==='end')+'">End paper</button><button class="quiet" data-sim="exit" data-mcq="leave-ask" aria-expanded="'+(paperConfirm==='leave')+'">Leave paper</button></div>':'<button class="quiet" data-mcq="builder">Paper settings</button>')+
-          (paperConfirm?'<section class="sim-confirm" aria-label="'+(paperConfirm==='leave'?'Leave paper':'End paper')+'">'+(paperConfirm==='leave'?'<h2>Leave this paper?</h2><p>Your answers are kept and the clock keeps running. Resume from Mock builder.</p><button data-mcq="leave-paper">Leave</button> ':'<p>End the paper now? '+(list.length-answered)+' unanswered.</p><button class="primary" data-mcq="finish-paper">End and show score</button> ')+'<button data-mcq="keep-paper">Keep going</button></section>':'');
+        return storageAlertHTML()+'<h1 class="practice-sr-title">Mock paper</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span>'+(timed?'<span class="mock-clock" data-mock-clock role="timer" aria-label="Time remaining">'+HazzardPlan.clock(timeLeft())+' left</span>':'')+'</div>'+
+          (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="end-paper" aria-expanded="'+(paperConfirm==='end')+'">End paper</button><button class="quiet" data-mcq="leave-ask" data-sim="exit" aria-expanded="'+(paperConfirm==='leave')+'">Leave paper</button></div>':'<button class="quiet" data-mcq="builder">Paper settings</button>')+
+          (paperConfirm?'<section class="sim-confirm" aria-label="'+(paperConfirm==='leave'?'Leave paper':'End paper')+'">'+(paperConfirm==='leave'?'<h2>Leave this paper?</h2><p>Your answers are kept and the clock keeps running. Resume from Mock builder.</p><button data-mcq="leave-paper">Leave</button> ':'<p>End the paper now? '+(list.length-answered)+' unanswered.</p><button class="primary" data-mcq="finish-paper">End and show score</button> ')+'<button data-mcq="keep-paper">Keep going</button></section>':'')+statusBanners();
       }
       if(reviewMode){
         const done=list.filter(q=>reviewBatch?.answers[q.id]?.checked).length;
@@ -1445,10 +1446,10 @@ window.HazzardMCQ = (() => {
         return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">Review</h1><p class="meta">'+scope+'</p>'+
           (list.length?'<p class="review-progress"><strong>Question '+Math.min(position+1,list.length)+' of '+list.length+'</strong><span>'+done+' answered · '+Math.max(0,list.length-done)+' remaining</span></p><progress max="'+list.length+'" value="'+done+'" aria-label="Review session progress"></progress>':'')+
           '<details class="review-intervals"><summary>Review intervals</summary><p>'+intervals+' days. A wrong or Unsure answer returns tomorrow and moves back one interval. A correct answer without Unsure moves to the next interval.</p></details></div>'+
-          (notice?'<p role="status">'+escape(notice)+'</p>':'');
+          statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
-        return storageAlertHTML();
+        return storageAlertHTML()+(chapter==='law'?'<p class="meta mcq-law-note">Israeli law: past-exam items and Israeli-law practice are the target; Hazzard practice items use US law.</p>':'')+statusBanners();
       }
       const collection=bankMode&&(flagsView||savedView||missedOnly);
       // Saved and weak-topic drills are a fixed set: progress instead of the bank's tabs and filters.
@@ -1458,7 +1459,7 @@ window.HazzardMCQ = (() => {
       const collectionControls=collection?'<header class="collection-head"><h1 class="practice-sr-title">'+name+'</h1><p class="meta">'+count+(count===1?' item':' items')+'</p><nav aria-label="Revision collections">'+
         tab('missed','Missed',missedOnly&&!flagsView&&!savedView)+tab('flags','Flags',flagsView)+tab('saved','Saved',savedView)+tab('','Question bank',false)+
         '</nav>'+(missedOnly&&!flagsView&&!savedView?'<div class="mcq-collection-filters"><button type="button" data-mcq="missed-filters" aria-expanded="'+bankFiltersOpen+'">Filters</button></div>':'')+'</header>':'';
-      if(collection&&(flagsView||savedView||!bankFiltersOpen))return storageAlertHTML()+collectionControls;
+      if(collection&&(flagsView||savedView||!bankFiltersOpen))return storageAlertHTML()+collectionControls+statusBanners();
       const title=bankMode?collectionName():mockMode?'Mock paper'+(paper.retry?' · Retry missed':''):'Exam questions';
       let html=storageAlertHTML()+(collectionControls||'<div class="mcq-heading"><div><p class="eyebrow">'+(bankMode?(drill?'PRACTICE':'ALL BANK TOPICS'):mockMode?'PRACTICE':chapter==='law'?'ISRAELI LAW · STUDY':'CHAPTER '+chapter+' · STUDY')+'</p><h1>'+title+'</h1></div></div>');
       if(drill){
@@ -1490,8 +1491,7 @@ window.HazzardMCQ = (() => {
       if(filter==='law'||chapter==='law')html+='<p class="meta mcq-law-note">'+(chapter==='law'?'Israeli law: past-exam items and Israeli-law practice are the target; Hazzard practice items use US law.':LAW_NOTE)+'</p>';
       if(collections.topicFallbacks[chapter])html+='<p class="meta mcq-topic-fallback">Practice questions by topic: '+escape(collections.topicFallbacks[chapter].name)+'. Official past questions link to their source pages when available.</p>';
 
-      if(flagToast)html+='<div class="mcq-flag-toast" role="status"><span>'+escape(flagToast.message)+'</span>'+(flagToast.id?'<button data-undo-flag="'+flagToast.id+'">Undo</button>':'')+'</div>';
-      if(notice)html+='<p class="meta" role="status">'+escape(notice)+' <a href="?chapter=bank#flags">Review flags</a></p>';
+      html+=statusBanners();
       return html;
     }
     function score(list){
@@ -1710,14 +1710,20 @@ window.HazzardMCQ = (() => {
         await migrateSaved();
         if(lifetime.signal.aborted)return;
         let toc;
+        const lawChapter=chapter==='law';
         const chapterData=/^\d+$/.test(chapter)&&window.HazzardHomeSummary?await HazzardEvidence.forChapter(chapter):null;
-        const compactBank=bankMode&&window.HazzardHomeSummary;
+        const compactBank=(bankMode||lawChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
-          const context=await HazzardStudyHome.reviewContext();
+          const [context]=await Promise.all([HazzardStudyHome.reviewContext(),lawChapter?loadAliases():null]);
           ({toc,topics,collections}=context);
-          const assigned=chapterIds&&new Set(chapterIds);
-          items=assigned?context.catalog.filter(q=>assigned.has(q.id)||q.chapter===chapter):context.catalog;
+          if(lawChapter){
+            const lawSet=new Set(collections.israeliLawEthics.ids);
+            items=context.catalog.filter(q=>q.chapter==='law'||lawSet.has(q.id));
+          }else{
+            const assigned=chapterIds&&new Set(chapterIds);
+            items=assigned?context.catalog.filter(q=>assigned.has(q.id)||q.chapter===chapter):context.catalog;
+          }
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,questions:{...chapterData?.questions}};
         }else if(reviewMode){
@@ -1729,8 +1735,8 @@ window.HazzardMCQ = (() => {
         bookChapters=toc.chapters;
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
         const studyOnly=!!evidence.study[chapter]?.studyOnly;
-        if(!chapterIds&&!compactBank&&!reviewMode)[items]=await Promise.all([studyOnly||readOnlyChapter?Promise.resolve([]):(bankMode||mockMode||/^\d+$/.test(chapter)?HazzardQuestionData.catalog():json('data/mcq/'+chapter+'.json')),loadAliases()]);
-        if(!chapterIds&&!bankMode&&!mockMode){const all=await HazzardQuestionData.catalog(),canonical=new Map(all.map(q=>[q.id,q]));items=/^\d+$/.test(chapter)?all.filter(q=>String(q.chapter)===chapter):items.map(q=>canonical.get(q.id)||q);}
+        if(!chapterIds&&!compactBank&&!reviewMode)[items]=await Promise.all([studyOnly||readOnlyChapter?Promise.resolve([]):(bankMode||mockMode||lawChapter||/^\d+$/.test(chapter)?HazzardQuestionData.catalog():json('data/mcq/'+chapter+'.json')),loadAliases()]);
+        if(!chapterIds&&!compactBank&&!bankMode&&!mockMode){const all=await HazzardQuestionData.catalog(),canonical=new Map(all.map(q=>[q.id,q])),lawSet=lawChapter?new Set(collections.israeliLawEthics.ids):null;items=lawChapter?all.filter(q=>String(q.chapter)==='law'||lawSet.has(q.id)):/^\d+$/.test(chapter)?all.filter(q=>String(q.chapter)===chapter):items.map(q=>canonical.get(q.id)||q);}
         if(!chapterIds&&!compactBank&&(evidence.study[chapter]||readOnlyChapter)){
           const ids=new Set(HazzardEvidence.studyIds(evidence,chapter)),all=await HazzardQuestionData.catalog();
           items=[...new Map([...all.filter(q=>ids.has(q.id)||drillTier(q)&&String(q.chapter)===chapter),...items.filter(q=>q.kind==='practice'&&(!q.sourceChecked||String(q.chapter)===chapter))].map(q=>[q.id,q])).values()];
@@ -1913,10 +1919,18 @@ window.HazzardMCQ = (() => {
         render();if(!isMock)saveView();host.querySelector('[data-multi="'+name+'"]').open=true;host.scrollTop=y;
         host.querySelector('[data-select="'+name+'"][value="'+value+'"]').focus({preventScroll:true});return;
       }
-      if(name==='track'){track=activeTrack=value;level=[];year=[];position=0;rebuildAnswered();render();host.scrollTop=0;return;}
-      if(name==='source'){filter=normalizeSource(value);year=[];level=[];}else if(name==='sort'){sort=value;if(sort==='shuffled'&&seed===undefined)seed=newSeed();}
+      if(name==='track'){
+        track=activeTrack=value;level=[];
+        const validYears=new Set(items.filter(q=>q.kind==='past'&&matchesTrack(q)).map(q=>q.t.slice(0,4)));
+        year=choicesOf(year).filter(y=>validYears.has(y));
+        position=0;rebuildAnswered();render();saveView();host.scrollTop=0;return;
+      }
+      if(name==='source'){
+        filter=normalizeSource(value);level=[];
+        if(!sourceHasPapers())year=[];
+      }else if(name==='sort'){sort=value;if(sort==='shuffled'&&seed===undefined)seed=newSeed();}
       if(name==='source'||name==='sort'&&sort==='shuffled')rebuildAnswered();
-      position=0;render();host.scrollTop=0;
+      position=0;render();saveView();host.scrollTop=0;
     });
     listen(host,'click',event=>{
       const link=event.target.closest('.mcq-citations a[href]');
@@ -1936,7 +1950,7 @@ window.HazzardMCQ = (() => {
       }
       if(button.dataset.quick){clearFlagToast();changeQuick((missedOnly?'missed':quick)===button.dataset.quick?'all':button.dataset.quick);return;}
       if(action==='skip-answered'){skipAnswered=!skipAnswered;const y=host.scrollTop;render();host.scrollTop=y;host.querySelector('[data-mcq="skip-answered"]')?.focus({preventScroll:true});return;}
-      if(action==='quick-official'){pinnedQuestionId=null;flushErrorRule();filter=filter==='past'?'all':'past';position=0;rebuildAnswered();render();host.scrollTop=0;return;}
+      if(action==='quick-official'){pinnedQuestionId=null;flushErrorRule();filter=filter==='past'?'all':'past';position=0;rebuildAnswered();render();saveView();host.scrollTop=0;return;}
       if(action==='toggle-filters'){
         bankFiltersOpen=!bankFiltersOpen;button.setAttribute('aria-expanded',String(bankFiltersOpen));
         host.querySelector('#mcq-filter-panel').hidden=!bankFiltersOpen;return;

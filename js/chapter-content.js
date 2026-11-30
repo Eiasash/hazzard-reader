@@ -341,6 +341,13 @@ function presentChapter(copy,chapter,title){
     prior.append(...h1.childNodes);full.dataset.readerMetadata='canonical-title';full.textContent=title;h1.append(prior,full);
   }
   h1.classList.add('chapter-canonical-title');
+  let prevHeadingLevel=1;
+  for(const heading of copy.querySelectorAll('h1,h2,h3,h4,h5,h6')){
+    if(heading.closest('[data-reader-metadata]'))continue;
+    const rawLevel=Number(heading.tagName[1]),effective=Math.min(rawLevel,prevHeadingLevel+1);
+    if(effective<rawLevel){heading.setAttribute('role','heading');heading.setAttribute('aria-level',String(effective));}
+    prevHeadingLevel=effective;
+  }
   for(const image of copy.querySelectorAll('p>img:only-child')){
     const p=image.parentElement;if(p.textContent.trim()||p.closest('figure,table,button,a'))continue;
     const figure=document.createElement('figure'),next=p.nextElementSibling;

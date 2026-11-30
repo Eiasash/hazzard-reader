@@ -5,7 +5,11 @@
 window.HazzardCram = (() => {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   let numbersPromise = null, lawPromise = null, manifestPromise = null, ticket = 0;
-  const json = path => fetch(path).then(r => { if (!r.ok) throw Error('unavailable'); return r.json(); });
+  const json = path => {
+    const early = window.HazzardEarlyFetch?.get(path);
+    window.HazzardEarlyFetch?.delete(path);
+    return (early || fetch(path)).then(r => { if (!r.ok) throw Error('unavailable'); return r.json(); });
+  };
   function keyNumbers() {
     return numbersPromise ||= json('data/cram-key-numbers.json').then(rows => {
       if (!Array.isArray(rows)) throw Error('invalid');
@@ -68,7 +72,9 @@ window.HazzardCram = (() => {
     for (const c of cards) {
       const details = document.createElement('details'); details.className = 'cram-card';
       const summary = document.createElement('summary');
-      const titleBdi = document.createElement('bdi'); titleBdi.dir = 'auto';
+      const heTitle = (String(c.title || '').match(/[א-ת]/g) || []).length > (String(c.title || '').match(/[A-Za-z]/g) || []).length;
+      if (heTitle) { details.dir = 'rtl'; summary.dir = 'rtl'; summary.lang = 'he'; }
+      const titleBdi = document.createElement('bdi'); titleBdi.dir = heTitle ? 'rtl' : 'auto';
       titleBdi.textContent = c.title;
       window.HazzardChapterContent?.formatHebrewReferences?.(titleBdi);
       window.HazzardLawCards?.isolateLocators?.(titleBdi);
@@ -116,6 +122,10 @@ window.HazzardCram = (() => {
       if (onStudyPage) box.id = 'memory-aids';
       const summary = document.createElement('summary'); summary.textContent = 'Memory aids · ' + aids.length;
       const body = document.createElement('div'); body.className = 'memory-aids-body';
+      if (onStudyPage) {
+        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.textContent = 'Memory aids';
+        body.append(sr);
+      }
       body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
       box.append(summary, body);
       frag.append(box);
@@ -131,8 +141,8 @@ window.HazzardCram = (() => {
     const body = document.createElement('div'); body.className = 'study-cram-body';
     panel.append(summary, body);
     async function fill() {
-      const [numbers, aidData] = await Promise.all([keyNumbers(), HazzardMemoryAids.load()]);
-      const row = numbers.get(chapter), aids = aidData.chapters[study] || [];
+      const [numbers, aids] = await Promise.all([keyNumbers(), HazzardMemoryAids.forChapter(study)]);
+      const row = numbers.get(chapter);
       if (!row && !aids.length) return false;
       body.replaceChildren(chapterBody(chapter, row, aids, true));
       return true;
