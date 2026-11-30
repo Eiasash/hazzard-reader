@@ -93,7 +93,7 @@ Use the same functional approach when choosing how extensive a periodontal plan 
 
 ### Applying the examination in community and institutional care
 
-Begin with good illumination and removal of an appliance. Inspect the lips and corners of the mouth, retract the cheeks, and examine gums, remaining teeth and visible roots. Ask the patient to protrude and move the tongue so that the sides, undersurface and floor can be seen. Inspect the hard and soft palate and uvula. Record the site, approximate extent, color, tenderness and relation to dental or prosthetic surfaces of a lesion for referral. Note a broken or loose tooth, purulent focus, swelling or abscess. Communicate urgent concerns directly and state what the patient can or cannot eat or tolerate while waiting for definitive care (p464–465).
+Begin with good illumination and removal of an appliance. Inspect the lips and corners of the mouth, retract the cheeks, and examine gums, remaining teeth and visible roots. Ask the patient to protrude and move the tongue so that the sides, undersurface and floor can be seen. Inspect the hard and soft palate and uvula. Record the site, approximate extent, color, tenderness and relation to dental or prosthetic surfaces of a lesion for referral. Note a broken or loose tooth, purulent focus, swelling or abscess. Communicate urgent concerns directly and state what the patient can or cannot eat or tolerate while waiting for definitive care (p465).
 
 Access changes the disease that clinicians see. The chapter's US analyses distinguish income, dental coverage, demographic group and receipt of care. A patient who rarely attends a dental practice can have untreated disease because of transport, cost or care dependency despite valuing their oral health. Ask whether preventive and restorative treatment are feasible and whether help is needed for travel, consent or daily maintenance. Population averages on tooth loss and care use describe inequalities in exposure and access; they do not justify assuming that a particular person will decline treatment. Prevention before functional decline can reduce the burden when dependence develops (p463–465).
 
@@ -107,11 +107,11 @@ The priorities in Table 32-7 include freedom from oral pain and infection, safe 
 - **Figure 32-3** shows visible gingival and periodontal disease. Inspect the gum line, then assess mobility and attachment; an inflamed-looking margin cannot on its own establish how much supporting bone has been lost (p456).
 - **Table 32-4** separates xerogenic drugs, chemotherapy or head/neck radiotherapy, local gland obstruction, trauma or tumor, and systemic causes including dehydration, diabetes and Sjögren syndrome. **Figure 32-4** shows candidiasis at the lateral tongue; **Figure 32-5** shows a palatal denture scar in a patient with xerostomia. Remove the plate before deciding that all soreness is infectious (p457–459).
 - **Figure 32-7** compares all older respondents with those reporting fair/poor health. The latter more often have untreated decay or fewer than **20 teeth** and report embarrassment, food avoidance or pain. **Figure 32-8** stratifies US dental care and decay by income: below **200% of the federal poverty level**, untreated caries rose from **18% to 25%** between the survey periods; at or above that level it fell from **16% to 14%**. These are group comparisons, not an estimate of treatment benefit (p463–464).
-- **Figure 32-9** separates oral/pharyngeal cancer incidence from death rates by sex and racial or ethnic group in US data for **2013–2018**. Among men, White men had the highest incidence but Black men the highest death rate. The incidence graph alone cannot identify the group most likely to die from the disease (p464–465).
+- **Figure 32-9** separates oral/pharyngeal cancer incidence from death rates by sex and racial or ethnic group in US data for **2013–2018**. Among men, White men had the highest incidence but Black men the highest death rate. The incidence graph alone cannot identify the group most likely to die from the disease (p463, p465).
 
 ## Exam traps
 
-- Healthy aging can change gland structure while resting salivary output remains largely preserved (p457).
+- Healthy aging can change gland structure while salivary output remains largely preserved (p457).
 - An edentulous patient still needs inspection of the mucosa beneath dentures (p459).
 - A plausible mechanical cause does not close the assessment of an ulcer that persists after the cause has been removed (p461).
 
@@ -123,7 +123,7 @@ The priorities in Table 32-7 include freedom from oral pain and infection, safe 
 
 **2. Which structures should be inspected when screening a patient who wears dentures?**
 
-<details><summary>Answer</summary>Remove the denture and inspect the gums, palate, tongue, cheeks, floor of mouth and lips as well as any remaining teeth (p459, p465).</details>
+<details><summary>Answer</summary>Remove the denture and inspect the gums, hard and soft palate, uvula, tongue, cheeks, floor of mouth and lips as well as any remaining teeth (p459, p465).</details>
 
 **3. How do gingivitis and periodontitis differ on examination?**
 
@@ -159,7 +159,7 @@ The priorities in Table 32-7 include freedom from oral pain and infection, safe 
 
 **11. When should a persistent oral lesion be biopsied?**
 
-<details><summary>Answer</summary>When it has not healed within <strong>2 to 3 weeks</strong> after suspected causes have been removed (p461).</details>
+<details><summary>Answer</summary>When it has not healed within <strong>2 to 3 weeks</strong> after suspected causes have been removed (p460–461).</details>
 
 **12. Which assessment should precede cancer therapy?**
 

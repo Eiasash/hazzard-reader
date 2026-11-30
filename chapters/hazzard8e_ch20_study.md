@@ -7,12 +7,12 @@ Study summary of Chapter 20; the book and the full chapter are the reference.
 **What social workers contribute**
 - Social workers assess social problems, support coping, mediate conflict and obtain resources for patients and families; geriatric expertise is not universal among social workers (p277).
 - Direct work includes counseling, therapy, education and groups. Support groups can help caregivers understand illness and cope with its effects (p277-278).
-- Linkage work connects patients with services and addresses lack of information, access barriers, stigma and fears about accepting help (p278).
+- Linkage work connects patients with services and addresses lack of information, access barriers, stigma and fears about accepting help (p278, p282).
 - Case management assesses needs, coordinates delivery and reassesses whether services remain useful as circumstances change (p278-279).
 
 **Match help to the setting**
-- Home care addresses adaptation, caregiving, safety, finances, medication misuse, abuse and end-of-life issues; services vary across agencies (p279).
-- Community agencies combine direct support, mental health care, education, service development and policy roles (p280).
+- Home care addresses adaptation, caregiving, safety, finances, medication misuse, abuse and end-of-life issues; services vary across agencies (p279-280).
+- Community agencies combine direct support, mental health care, education, service development and policy roles (p279-280).
 - Social work in nursing homes and assisted living involves psychosocial assessment, adjustment support, resident advocacy and work with families and staff; assisted living does not require a staff social worker, and roles vary more than in skilled nursing facilities (p280).
 - In acute care, social workers screen for risk, counsel patients and families, and help plan discharge (p280-281).
 - Hospice/palliative social work addresses loss, family communication, psychosocial and spiritual needs, transitions and bereavement (p281).
@@ -68,7 +68,7 @@ Long-term residential care introduces a different source of distress: an institu
 
 During hospital discharge planning, the social worker assesses caregiving needs, available support, financial barriers and the home environment. Determine the previous living situation, what has changed functionally, whether a caregiver is willing and able to help, and which equipment or services can actually be obtained. If relatives disagree about destination, assess whether the disagreement concerns safety, finances, values or an unrealistic assumption about the help one person can provide. Placement, home support and rehabilitation are distinct options. A safe move requires communication with the agency or team receiving the patient (p280–281).
 
-Hospice and palliative settings bring anticipatory loss, family communication, spiritual concerns, practical planning and bereavement to the foreground. Table 20-3 includes helping patients and families understand options, express preferences and access needed support. Someone may wish to remain at home while a partner fears being unable to manage symptoms overnight. Both positions should be heard. Explore what assistance is available and whether it addresses the specific concern. A preference for dying at home is meaningful without being sufficient proof that such a plan is safe or sustainable (p281).
+Hospice and palliative settings bring anticipatory loss, family communication, spiritual concerns, practical planning and bereavement to the foreground. Table 20-3 outlines core hospice social work services—psychosocial support, advocating for patient wishes, activating social supports, locating resources and facilitating transitions between levels of care—and notes that **80%** of patients endorse wishing to die at home. Someone may wish to remain at home while a partner fears being unable to manage symptoms overnight. Both positions should be heard. Explore what assistance is available and whether it addresses the specific concern. A preference for dying at home is meaningful without being sufficient proof that such a plan is safe or sustainable (p281).
 
 ### Culture, poverty and relationships that services can overlook
 
@@ -96,7 +96,7 @@ The chapter emphasizes that detection can take repeated contacts. A brief encoun
 
 When cognition declines, assess function in its usual context. Who manages meals, appointments and money? Which errors are new, and what support is already compensating for them? Education can help family members interpret disease-related behavior, while practical planning addresses safety, caregiver stress and future decision making. A person may need help with complex arrangements yet still express priorities about daily care, relationships and place of residence. Tailor support to the current stage and revisit the plan as abilities and caregiver resources change (p284).
 
-Table 20-5 brings together conditions that can complicate assessment, including dementia, depression, anxiety, substance use and longstanding severe mental illness or developmental disability. The chapter gives a general depression prevalence of about **5%**, but rates up to **44%** in some homebound and socially isolated populations. These are estimates for different groups, not two competing answers about a patient's diagnosis. Depression may present with cognitive and affective concerns and anxiety as restlessness or trouble concentrating. Ask about onset, distress and functional change before attributing the presentation to age or dementia (p284–285).
+Table 20-5 brings together conditions that can complicate assessment, including dementia, depression, anxiety, substance use and longstanding severe mental illness or developmental disability. The chapter gives a general depression prevalence of **5%**, but rates up to **44%** in some homebound and socially isolated populations. These are estimates for different groups, not two competing answers about a patient's diagnosis. Depression may present with cognitive and affective concerns and anxiety as restlessness or trouble concentrating. Ask about onset, distress and functional change before attributing the presentation to age or dementia (p284–285).
 
 Alcohol, prescribed psychoactive agents and other substances deserve sensitive, specific questioning. Widowhood, retirement, isolation, pain and disability can change both substance use and its consequences. Falls or confusion may be the first visible problem. A person may be using prescribed medicines for a genuine symptom while experiencing harm from a combination, particularly when alcohol or other sedatives are involved. Communicate the concrete exposure and harm to the medical team and assess the social or emotional issue the person is trying to manage. This permits a safer plan without dismissing the original symptom (p284–285).
 
@@ -104,7 +104,7 @@ Across these situations, good follow-up tests whether the intervention changed t
 
 ## Exam traps
 
-- A named service may be inaccessible because of transportation, eligibility, stigma or fear of losing control (p278–279).
+- A named service may be inaccessible because of transportation, eligibility, stigma or fear of losing control (p278–279, p282).
 - A warning sign of neglect prompts assessment. It does not by itself identify who caused it (p283–284).
 - People can share an ethnic background and differ substantially in language, resources, migration history and preferences (p281–282).
 
@@ -116,7 +116,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **1. What can a social worker add when clinicians and relatives disagree about discharge?**
 
-<details><summary>Answer</summary>Explore the patient's goals and actual supports, facilitate communication and mediate disagreement while advocating for the patient's needs. (p277–278, p280–281)</details>
+<details><summary>Answer</summary>Explore the patient's goals and actual supports, facilitate communication and mediate disagreement while advocating for the patient's needs. (p277–279, p280–281)</details>
 
 **2. How does direct counseling differ from brokerage?**
 
@@ -124,7 +124,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **3. What does a group add for someone caring for a relative with dementia?**
 
-<details><summary>Answer</summary>Education about the illness, contact with peers facing similar issues and support in coping with its effects. (p277–278)</details>
+<details><summary>Answer</summary>Education about the illness, contact with peers facing similar issues and support in coping with its effects. (p278)</details>
 
 **4. A patient needs rehabilitation, psychotherapy and transportation. Which role coordinates the whole plan?**
 
@@ -132,15 +132,15 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **5. Why follow up after making a referral?**
 
-<details><summary>Answer</summary>Cost, lack of information, stigma or access barriers may prevent use. Confirm what happened and adjust the arrangement if it failed. (p278–279)</details>
+<details><summary>Answer</summary>Cost, lack of information, stigma or access barriers may prevent use. Confirm what happened and adjust the arrangement if it failed. (p278–279, p282)</details>
 
 **6. Which concerns become more apparent during a home visit?**
 
-<details><summary>Answer</summary>Home conditions, practical safety, caregiver demands, finances, medication use and how the patient adapts to illness in daily life. (p279)</details>
+<details><summary>Answer</summary>Home conditions, practical safety, caregiver demands, finances, medication use and how the patient adapts to illness in daily life. (p279–280)</details>
 
 **7. How can a community social worker reach people beyond those receiving individual counseling?**
 
-<details><summary>Answer</summary>Through community education, consultation, group programs, service development and work on local policy. (pp279–280)</details>
+<details><summary>Answer</summary>Through community education, consultation, group programs, service development and work on policy and practice standards. (p279–280)</details>
 
 **8. What should be established before relying on a family discharge plan?**
 
@@ -156,7 +156,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **11. Why ask an immigrant about language and personal history instead of inferring needs from nationality?**
 
-<details><summary>Answer</summary>Experiences vary with language proficiency, reasons for migration, resources and time spent in the country. Those details change what help is accessible. (p281–282)</details>
+<details><summary>Answer</summary>Experiences vary with language proficiency, reasons for migration, resources and time spent in the country. Those details change what help is accessible. (p282)</details>
 
 **12. Why might someone entering residential care conceal a long-standing relationship?**
 
@@ -164,7 +164,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **13. Which warning signs might prompt assessment of neglect?**
 
-<details><summary>Answer</summary>Poor nutrition or hygiene, pressure wounds, inadequate access to medical care or unsafe living conditions. Explore circumstances, safety and available support. (p283–284)</details>
+<details><summary>Answer</summary>Poor nutrition or hygiene, pressure wounds, inadequate access to medical care or unsanitary living conditions. Explore circumstances, safety and available support. (p283–284)</details>
 
 **14. What does a dementia assessment need beyond a cognitive test?**
 

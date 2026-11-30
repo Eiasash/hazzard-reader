@@ -81,7 +81,7 @@ This outcome varied with age within that study: **50% at ages 65–74**, **67% a
 
 Identify the preoperative cognitive baseline and discuss it with someone who knows the patient. New fluctuating inattention after surgery calls for assessment for delirium rather than a conclusion that a long-term dementia has suddenly declared itself. The chapter emphasizes that perioperative care changes can prevent up to **40%** of delirium in some settings. This is a prevention estimate, not a forecast that forty percent of all surgical patients become delirious. A study measuring cumulative delirium incidence answers a different question (p402).
 
-In a cohort of older patients after elective major noncardiac surgery, **24%** developed delirium and **8.3%** a major postoperative complication. Delirium was associated with longer stay, institutional discharge or readmission, and the combination of delirium with a major complication identified a particularly vulnerable group. Neither outcome is simply a synonym for the other. A patient with an uncomplicated operation can still have clinically consequential delirium, while someone with a surgical complication may remain cognitively clear. Check for both, and tell the next team if delirium affected the interpretation of current function (p402).
+In a large cohort of patients aged 70 or older undergoing major orthopedic, vascular, or abdominal surgery, **24%** developed delirium and **8.3%** a major postoperative complication. Delirium was associated with longer stay, institutional discharge or readmission, and the combination of delirium with a major complication identified a particularly vulnerable group. Neither outcome is simply a synonym for the other. A patient with an uncomplicated operation can still have clinically consequential delirium, while someone with a surgical complication may remain cognitively clear. Check for both, and tell the next team if delirium affected the interpretation of current function (p402).
 
 Longer-term postoperative cognitive change requires a baseline, an interval and a definition of decline. A test in the immediate postoperative period can be affected by delirium or transient illness. Later testing can identify persistence or improvement but must be interpreted in the context of the underlying disease, preexisting impairment and intercurrent events. The studies reviewed do not establish that an early episode of delirium and all later cognitive decline represent one continuous process in every patient. Families often want a binary forecast; explain which change has been observed and which part of the trajectory is still uncertain (p402).
 
@@ -143,7 +143,7 @@ Finally, compare the expected course *with and without* surgery in terms the pat
 
 **8. What proportion had loss of independence in the surgical cohort?**
 
-<details><summary>Answer</summary>About <strong>60%</strong> at discharge. The estimate belongs to that cohort and time point (p402).</details>
+<details><summary>Answer</summary><strong>60%</strong> overall at discharge (rising from 50% at ages 65–74 to 84% at 85 and older); the estimate belongs to that cohort and time point (p402).</details>
 
 **9. How did readmission for another illness affect recovery in SAGES?**
 
@@ -163,7 +163,7 @@ Finally, compare the expected course *with and without* surgery in terms the pat
 
 **13. Can a person report improved quality of life despite a complication?**
 
-<details><summary>Answer</summary>Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402–403).</details>
+<details><summary>Answer</summary>Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402).</details>
 
 **14. What can time at home add to a survival estimate?**
 

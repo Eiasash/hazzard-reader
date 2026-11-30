@@ -116,7 +116,7 @@ The growth of the older population has led to an increase in the non-working-age
 
 ![Figure 2-4](hazzard8e_ch2_figure-2-4_p28.webp)
 
-*FIGURE 2-4. Protected number of men living per 100 women at 65, 85, and 100 years and older. (Data from Vespa J, Medina L, Armstrong DM. Demographic Turning Points for the United States: Population Projections for 2020 to 2060. Current Population Reports, P25-1144. Washington DC: US Census Bureau; 2020.)*
+*FIGURE 2-4. Protected number of men living per 100 women at 65, 85, and 100 years and older. (Data from Vespa J, Medina L, Armstrong DM. Demographic Turning Points for the United States: Population Projections for 2020 to 2060. Current Population Reports, P25-1144. Washington DC: US Census Bureau; 2020.)* *[sic — the figure's own title gives "Projected"]*
 
 Among those 65 and older, 22% of men, and 14% of women remained in the labor force in 2016 in the United States. These numbers decreased with age; only 3.7% of men and 1.5% of women age 85 and older remained in the labor force.
 
@@ -136,6 +136,8 @@ Recent estimates from the National Vital Statistics Report (Table 2-3) have impl
 
 *TABLE 2-3 ■ LEADING CAUSES OF DEATH AMONG PERSONS 65 YEARS AND OLDER IN 2017*
 
+> *[sic — Table 2-3 prints "24" for the death rate (per 100,000) of "All other causes (residual)", duplicating the percentage column; the listed total (4,065) minus the 10 named causes (3,074) gives 991 per 100,000.]*
+
 The risk of nonintentional accidents and falls that result in death can be partially a consequence of sensory and functional decline. Thus the leading causes of death have overlapping and underlying causal risk factors.
 
 Notably, a quarter of older adult deaths could not be ascribed to a single cause. This highlights the challenges of mortality ascertainment among the segment of the population with the highest burden of chronic conditions. Additionally, the all-other cause category includes deaths subject to social stigma, such as “diseases of despair”: alcohol-related liver disease, controlled substance overdose, and suicide. The rate of diseases of despair among adults aged 65 increased from 45 to 57 deaths per 100,000 from 2009 to 2019, according to Centers for Disease Control and Prevention data.
@@ -146,7 +148,7 @@ Mortality rates declined by 21% among all ages between 1935 and 2017. The reduct
 
 The elevated prevalence of chronic conditions in older adults corresponds to the patterning of older adult mortality. As observed in Figure 2-6, the mortality rates increase for the leading causes of death with advancing age. As the most striking example, the estimated Alzheimer’s mortality is less than 1 per 100,000 among people younger than 65 and 350 per 100,000 among people between the ages of 80 and 84. The only leading cause not following a consistent age-gradient is death related to accidents. Fatal accidents appear highest among people in their early to mid-80s and second highest among people in their mid to late 50s, with modest declines between the sixth and seventh decades. The most common type of accident also varies between the middle aged (vehicular) and the oldest old (falls).
 
-Figure 2-7 illustrates how cancer mortality rates peaked among the oldest old of both sexes at the turn of the twenty-first century. Men were disproportionately affected. In 1990, there were more than 500 cancer-related deaths per million men among both the 75 to 84 and 85+ age groups. Partially a consequence of better prevention of fatal events such as heart failure and stroke, more men seem to be surviving until oldest age in order to die from advanced-stage cancer. This is among the many factors, now partially understood, that account for the 33% increase in cancer mortality among men aged at least 85 between 1950 and 2016. More research is needed to determine much of this disparity is due to sex hormone differences or to gender differences in health behaviors such as preventative screening.
+Figure 2-7 illustrates how cancer mortality rates peaked among the oldest old of both sexes at the turn of the twenty-first century. Men were disproportionately affected. In 1990, there were more than 500 cancer-related deaths per million *[sic — the book's own Figure 2-7, p. 30, gives deaths per 100,000 population]* men among both the 75 to 84 and 85+ age groups. Partially a consequence of better prevention of fatal events such as heart failure and stroke, more men seem to be surviving until oldest age in order to die from advanced-stage cancer. This is among the many factors, now partially understood, that account for the 33% increase in cancer mortality among men aged at least 85 between 1950 and 2016. More research is needed to determine much of this disparity is due to sex hormone differences or to gender differences in health behaviors such as preventative screening.
 
 ## CHRONIC HEALTH CONDITIONS
 
@@ -201,6 +203,8 @@ Based on data from the National Hospital Discharge Survey, heart disease is the 
 ![Table 2-6](hazzard8e_ch2_table-2-6_p33.webp)
 
 *TABLE 2-6 ■ THE 10 LEADING CAUSES OF HOSPITALIZATION IN PERSONS AGED 65 AND OLDER, FIRST LISTED DIAGNOSIS IN UNITED STATES, 2010*
+
+> *[sic — Table 2-6 numbers Pneumonia (153) as 2 and Cerebrovascular disease (164) as 3 despite the higher rate for cerebrovascular disease; the text on p. 32 lists cerebrovascular disease before pneumonia.]*
 
 These statistics not only represent a high burden of morbidity for patients, but a high cost to the health care system, which highlights the importance of prevention for these conditions.
 
@@ -264,27 +268,23 @@ Regardless of the model used, it is important to understand that disability is n
 
 Finally, the dynamic process of disability can occur over different timescales. Often there is a distinction made between catastrophic disability, with the sudden onset of disability, such as after an acute event such as a stroke, and progressive disability, which can develop slowly over time. The Precipitating Events Project is one study that has illuminated the time scale of disability onset by contacting participants aged 70 and older monthly. By assessing individuals frequently, study investigators were able to describe disability onset using a more granular timescale than is usually evaluated in large-scale epidemiologic investigations. The investigators reported five different trajectories of disability in the last year of life, illustrated in Figure 2-14, highlighting the heterogeneity of this process: persistent severe disability, progressive disability, accelerated disability, catastrophic disability, and no disability.
 
-### Risk Factors for Disability <a id="p38"></a>**[p. 38]** obstructive pulmonary disease, diabetes, cancer, depression, dementia, and sensory impairments.
-
-Data from earlier discussion illustrate differences in disability by age, sex, and race/ethnicity. We next turn to risk factors for disability and poor functional health. Many chronic conditions are risk factors for disability, including cardiovascular disease, heart failure, osteoarthritis, chronic
-
 ![Figure 2-14](hazzard8e_ch2_figure-2-14_p37.webp)
 
 *FIGURE 2-14. Trajectories of disability in the last year of life among 383 decedents. The severity of disability is indicated by the mean number of activities of daily living in which the subjects had disability. (Reproduced with permission from Kurrle S, Cameron ID, Maier AB. Trajectories of disability in the last year of life. N Engl J Med. 2010;363[3]:294.)*
 
-Moreover, the presence and burden of disability and functional limitations increases notably with the number of chronic conditions (Figure 2-15). This figure demonstrates the prevalence of up to 19 functional limitations (Figure 2-15A) and 7 ADL/ IADL (Figure 2-15B) rises sharply with the number of chronic conditions. This graph also illustrates the higher burden of functional limitation and disability among women and those aged 75 and older.
+### Risk Factors for Disability
 
-A healthy lifestyle can not only prevent disease but disability as well. There is a substantial body of work that has demonstrated that no smoking, healthy diet, and physical activity can all reduce the risk of disability. In 2014, investigators in the Lifestyle Interventions and Independence for Elders (LIFE) study found that <a id="p39"></a>**[p. 39]** a structured, moderate-intensity physical activity program reduced the risk for major mobility disability by about 20% over 2.6 years.
+Data from earlier discussion illustrate differences in disability by age, sex, and race/ethnicity. We next turn to risk factors for disability and poor functional health. Many chronic conditions are risk factors for disability, including cardiovascular disease, heart failure, osteoarthritis, chronic <a id="p38"></a>**[p. 38]** obstructive pulmonary disease, diabetes, cancer, depression, dementia, and sensory impairments. Moreover, the presence and burden of disability and functional limitations increases notably with the number of chronic conditions (Figure 2-15). This figure demonstrates the prevalence of up to 19 functional limitations (Figure 2-15A) and 7 ADL/ IADL (Figure 2-15B) rises sharply with the number of chronic conditions. This graph also illustrates the higher burden of functional limitation and disability among women and those aged 75 and older.
 
 ![Figure 2-15](hazzard8e_ch2_figure-2-15_p38.webp)
 
 *FIGURE 2-15. Predicted mean number of limitations by the number of chronic conditions, stratified by sex and age group. Abbreviations: ADL, activities of daily living; IADL, instrumental activities of daily living. (Reproduced with permission from Jindai K, Nielson CM, Vorderstrasse BA, et al. Multimorbidity and Functional Limitations Among Adults 65 or Older, NHANES 2005–2012, Prev Chronic Dis. 2016;13:E151.)*
 
+A healthy lifestyle can not only prevent disease but disability as well. There is a substantial body of work that has demonstrated that no smoking, healthy diet, and physical activity can all reduce the risk of disability. In 2014, investigators in the Lifestyle Interventions and Independence for Elders (LIFE) study found that <a id="p39"></a>**[p. 39]** a structured, moderate-intensity physical activity program reduced the risk for major mobility disability by about 20% over 2.6 years. The intervention included aerobic, resistance, and flexibility training activities in a center and at home. The study targeted adults at risk for disability, demonstrating that disability is to some extent preventable.
+
 ![Figure 2-16](hazzard8e_ch2_figure-2-16_p39.webp)
 
 *FIGURE 2-16. Estimated number of men and women with activities of daily living (ADLs) disability (need for help of another person) with and without an additional diagnosis of dementia according to age, Tuscany, Italy, 1999. (Data from three large population-based epidemiologic studies in the Tuscany population, the Italian Longitudinal Study on Aging, JCARE Dicomano, and InCHIANTI. The original analyses and population estimates are from Istituto Nazionale di Statistica: National Statistical Institute of Italy, 1999, www.istat.it.)*
-
-The intervention included aerobic, resistance, and flexibility training activities in a center and at home. The study targeted adults at risk for disability, demonstrating that disability is to some extent preventable.
 
 Cognitive impairment and poor functional health are interrelated and often follow similar epidemiologic patterns. Figure 2-16 illustrates the number of men and women with disability with and without dementia in three population-based studies in the Tuscany region of Italy in 1999. One can see that these conditions are similarly distributed across the age spectrum in men and women. The dip in the number of people living with a disability in these studies with and without dementia among persons around 80 years of age is due to the low birthrate during and shortly after World War I. Dementia is a determinant of limitations in IADLs, such as paying bills or shopping, where problems in memory can limit an individual’s ability to complete these tasks. Dementia is also a risk factor for other types of functional limitations and disability, and conversely, functional limitation is also a risk factor for dementia. The bidirectional relationship between cognitive and physical function is an important active area of research. The potential clinical implication is that patients with limitations in one domain may be more likely to develop limitations in another.
 
@@ -312,13 +312,13 @@ The gold standard for clinical Alzheimer disease and dementia diagnosis is throu
 
 The prevalence of mild cognitive impairment increases with age; a recent systematic review found that the prevalence of mild cognitive impairment was 6.7% for ages 60 to 64, 8.4% for 65 to 69 years, 10% for 70 to 74 years, 15% for 75 to 79 years, and 25% for 80 to 84 years. The epidemiology of dementia follows a similar pattern with age. Figure 2-17 illustrates the increase in dementia cases with age. Notably, women have more dementia than men after the mid-70s. These data were obtained from a pooled study of 11 European population-based studies. Incidence rates of dementia were 2.4 per 1000 person-years in adults aged 65 to 69, 5.5 in 70 to 74 years, 16 in 75 to 79 years, 31 in 80 to 84 years, 49 in 85 to 89 years, and 70 per 1000 person years in those aged 90+. Risk factors for cognitive impairment and dementia include lower educational attainment, cardiovascular disease, hypertension, diabetes, obesity, and apolipoprotein ε-4 genotype.
 
-## BIOMARKERS
-
-Biomarkers measure aspects of biologic processes in blood or urine or with physiologic monitoring or imaging. Associations of biomarkers with outcomes can indicate the level of risk or inform on biologic underpinnings. While many biomarkers have been studied for specific diseases, interest is turning to biomarkers of the aging process itself. A biomarker of aging is conceptualized along two main <a id="p41"></a>**[p. 41]** dimensions: first as a marker or set of markers that captures the state of one or more fundamental aging hallmarks and second, markers that can predict outcomes at least as well, if not better than, chronological age.
-
 ![Figure 2-17](hazzard8e_ch2_figure-2-17_p40.webp)
 
 *FIGURE 2-17. Pooled prevalence of dementia by sex and age in 11 pooled cohort studies in eight European countries. (Reproduced with permission from Lobo A, Launer LJ, Fratiglioni L, et al. Prevalence of dementia and major subtypes in Europe: a collaborative study of population-based cohorts. Neurologic Diseases in the Elderly Research Group. Neurology. 2000;54[11 Suppl 5]:S4–S9.)*
+
+## BIOMARKERS
+
+Biomarkers measure aspects of biologic processes in blood or urine or with physiologic monitoring or imaging. Associations of biomarkers with outcomes can indicate the level of risk or inform on biologic underpinnings. While many biomarkers have been studied for specific diseases, interest is turning to biomarkers of the aging process itself. A biomarker of aging is conceptualized along two main <a id="p41"></a>**[p. 41]** dimensions: first as a marker or set of markers that captures the state of one or more fundamental aging hallmarks and second, markers that can predict outcomes at least as well, if not better than, chronological age.
 
 Hallmarks of aging include inflammation, mitochondrial dysfunction, protein misfolding, impaired autophagy, and telomere shortening, among others. These have proven to be challenging to measure in epidemiologic studies, as they often require fresh blood or tissue. However, there is hope that new markers that more closely reflect aging biology could be useful to track aging over time and ultimately to assess responses to preventive measures that promote healthy aging.
 
@@ -356,13 +356,11 @@ Epidemiology can support the study of aging by identifying modifiable risk facto
 
 Health behavior can precipitate or slow functional decline among older adults. Studies conducted among twins and family members indicate that, for the first eight decades of life, environmental factors are stronger predictors than genetics of health and survival. Surveillance from the Centers for Disease Control and Prevention (Table 2-7) indicates that adults aged at least 65 have a lower likelihood of reported binge drinking and smoking compared with middle-aged adults. Potentially due to increased need of medical care, older adults are the age group that reports regular routine checkups and immunization. Over the life course, the effect of behavior on disability and lifespan appears to attenuate. The updated framework for biomedical research involves contextualizing patterns of health behavior with social circumstances. Further research needs to identify the ideal interplay of modifiable lifestyle and environmental factors that grant older adults more disability-free life-years.
 
-A plurality of randomized controlled trials among older adult populations target specific health behaviors to slow disease progression or reduce the incidence of functional decline. Smoking abstention or cessation, regular physical activity, and healthy diet are certainly recommended for the preservation of older adult health and independence.
-
 ![Table 2-7](hazzard8e_ch2_table-2-7_p42.webp)
 
 *TABLE 2-7 ■ BEHAVIORAL RISK FACTORS IN MIDDLE-AGED AND OLDER PERSONS, UNITED STATES, 2018*
 
-However, the associations between individual behaviors and health outcomes appear to weaken among older adult populations in observational data as well as in randomized trials. Compared to those assigned to health education control groups, older adult participants engaging in behavioral intervention arms commonly experience modest reduction in the incidence of transient or permanent impairment over follow-up. The smaller than expected differences in incident mobility limitation between trial
+A plurality of randomized controlled trials among older adult populations target specific health behaviors to slow disease progression or reduce the incidence of functional decline. Smoking abstention or cessation, regular physical activity, and healthy diet are certainly recommended for the preservation of older adult health and independence. However, the associations between individual behaviors and health outcomes appear to weaken among older adult populations in observational data as well as in randomized trials. Compared to those assigned to health education control groups, older adult participants engaging in behavioral intervention arms commonly experience modest reduction in the incidence of transient or permanent impairment over follow-up. The smaller than expected differences in incident mobility limitation between trial
 
 <a id="p43"></a>**[p. 43]**
 

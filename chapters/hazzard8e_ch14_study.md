@@ -6,13 +6,13 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 
 **Choose a model that fits**
 - Define the local problem, population, patient goals, team and payment environment; measure baseline outcomes and implementation fidelity (p191-194).
-- Models aim to preserve function and quality of life in the least restrictive safe setting; sustaining and spreading them requires leadership, resources and outcome feedback (p191, p203-204).
+- Models aim to preserve function and quality of life in the least restrictive safe setting; sustaining and spreading them requires leadership, resources and outcome feedback (p191, p203-205).
 
 **Hospital and perioperative care**
-- ACE combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-197).
+- ACE combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
 - HELP addresses cognition, sleep, mobility, vision, hearing and hydration; the described target is age **70+** with at least one delirium risk factor (p198).
 - NICHE develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
-- Hospital VA STRIDE provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199).
+- Hospital VA STRIDE provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
 - AGS CoCare: Ortho co-manages hip fractures; GSV sets geriatric surgical standards; POSH coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**
@@ -23,7 +23,7 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 - CAPABLE combines occupational therapy, nursing and home repairs to improve function and support aging in place (p203).
 - UCLA dementia care uses specialist-supported nurse-practitioner co-management to support patients and caregivers; Gerofit offers exercise for eligible older veterans (p203).
 - Fit services to patient abilities and exclusion criteria; similar program names do not imply identical populations or evidence (p199, p202-203).
-- Sustain the model with an advisory team including a patient, outcome reporting, staff development and plans for dissemination (p204).
+- Sustain the model with an advisory team including a patient, outcome reporting, staff development and plans for dissemination (p204-205).
 
 ### What the outcome tells you
 
@@ -39,7 +39,7 @@ Specify the population before selecting the intervention. Frequent falls among c
 
 Table 14-2 distinguishes a best-practice model, quality improvement and research. A model organizes care for a defined population using a set of components. A local improvement project starts with a specific gap and changes a process while following outcomes over time. Research aims to answer a question that extends beyond the immediate service. All three require attention to who receives the intervention and how consistently it was delivered. A project can appear ineffective because no one implemented its key component, or appear effective because the population changed between baseline and follow-up (p192–193).
 
-Table 14-3 addresses payment. Under fee-for-service arrangements a clinician may be paid for a face-to-face visit while team discussion, follow-up calls or contact with a caregiver generate little direct reimbursement. A prepaid or integrated organization may benefit directly when avoidable institutional care falls. The same model can thus improve outcomes in two places and be financially sustainable in only one. State whose costs are counted, when the benefit appears and whether the organization asked to pay for the team is the one that receives the savings (p192–194).
+Table 14-3 addresses payment. Under fee-for-service arrangements a clinician may be paid for a face-to-face visit while team discussion, follow-up calls or contact with a caregiver generate little direct reimbursement. A prepaid or integrated organization may benefit directly when avoidable institutional care falls. The same model can thus improve outcomes in two places and be financially sustainable in only one. State whose costs are counted, when the benefit appears and whether the organization asked to pay for the team is the one that receives the savings (p193–194).
 
 ### Acute Care for Elders: a unit, an assessment and a way of working
 
@@ -61,7 +61,7 @@ A trained interdisciplinary team identifies eligible patients, and a specialist 
 
 NICHE has a different point of entry. The organization develops nurses with geriatric expertise, including geriatric resource nurses who can support colleagues and disseminate evidence-based care across units. Its effect is mediated by the nursing workforce and by clinical processes, not by admitting every patient to a special ward or scheduling a volunteer visit. For a hospital with widespread gaps in geriatric nursing practice, this may address the mechanism more directly than a small specialist unit. Assess whether staff retain the skills and whether bedside practice changes (p199).
 
-The VA hospital STRIDE program addresses mobility during an acute admission. A physical therapist assesses gait and balance; a trained assistant then supervises daily walking and monitors safety. The book's exclusions include a bed-rest order, chest pain or angina, a new neurological deficit, inability to follow a simple command or inability to walk. This is not a list of people who can never benefit from rehabilitation. It defines who was suitable for this particular supervised walking protocol. The alternative for someone outside it is an individualized assessment (p199–200).
+The VA hospital STRIDE program addresses mobility during an acute admission. A physical therapist assesses gait and balance; a trained assistant then supervises daily walking and monitors safety. The book's exclusions include admission from a nursing home, planned surgery, a bed-rest order, chest pain or angina pectoris, a new neurologic deficit, inability to follow a one-step command or inability to walk. This is not a list of people who can never benefit from rehabilitation. It defines who was suitable for this particular supervised walking protocol. The alternative for someone outside it is an individualized assessment (p199–200).
 
 Initial hospital STRIDE comparisons found the approach feasible and participants less likely than similar controls to be discharged to skilled nursing care. The prevention mechanism is early mobilization rather than a new diagnostic test. If a local version is staffed only intermittently and most patients miss their walks, a lack of benefit does not resolve the question about the original intervention. Measure completed assessments and walks as well as outcomes such as discharge destination. Keep this hospital service distinct from the outpatient fall-injury trial also named STRIDE (p199–200, p202).
 
@@ -81,11 +81,11 @@ PACE addresses another population: people aged **55 or older** who meet the stat
 
 For a patient who has fallen at home, STEADI begins by identifying fall risk, assessing modifiable contributors and intervening on the findings. A positive screen is the beginning, not the intervention. If the patient is unsteady when standing, the action could involve review of blood pressure, medicines, gait, vision or exercise needs according to the assessment. Outpatient STRIDE used a nurse-led approach to multifactorial fall-injury prevention. Its target is community fall injury and its trial outcomes must be distinguished from the discharge outcomes of the hospital walking program (p202).
 
-The community STRIDE cluster-randomized trial did **not** find a statistically significant reduction in the first adjudicated serious fall injury. That is a more specific endpoint than “any fall,” improved balance or increased confidence. Its nurse and primary clinician still identified issues such as postural hypotension, hazardous medications, gait impairment, sensory problems and environmental obstacles, then drew up an individualized plan and followed it. The practical lesson is to act on an identified risk while describing honestly what the trial demonstrated. The negative primary endpoint neither proves every component ineffective nor justifies claiming a demonstrated reduction in serious first injuries (p202).
+The community STRIDE cluster-randomized trial did **not** find a statistically significant reduction in the first adjudicated serious fall injury. That is a more specific endpoint than “any fall,” improved balance or increased confidence. Its nurse and primary clinician still identified issues such as postural hypotension, hazardous medications, gait impairment, sensory problems and environmental obstacles, then drew up an individualized plan and followed it. The practical lesson is to act on an identified risk while describing honestly what the trial demonstrated. The negative primary endpoint neither proves every component ineffective nor justifies claiming a demonstrated reduction in serious first injuries (note that Table 14-4 on p. 196 mistakenly lists a "significantly lower rate of a first adjudicated serious fall injury," contradicting the chapter text on p. 202) (p196, p202).
 
 ### What must be brought to the home?
 
-Home-based primary care is longitudinal primary care for people whose serious chronic disability makes office-based visits difficult or inadequate. It differs from a short home assessment followed by a report. The team can review the interaction between diseases, medicines, function, the caregiver and the physical setting over time. If a patient keeps missing visits because leaving the house requires assistance that is unavailable, scheduling the same office visit more frequently does not solve the access problem. Follow whether home delivery enables timely assessment across subsequent changes in condition (p202–203).
+Home-based primary care is longitudinal primary care for people whose serious chronic disability makes office-based visits difficult or inadequate. It differs from a short home assessment followed by a report. The team can review the interaction between diseases, medicines, function, the caregiver and the physical setting over time. If a patient keeps missing visits because leaving the house requires assistance that is unavailable, scheduling the same office visit more frequently does not solve the access problem. Follow whether home delivery enables timely assessment across subsequent changes in condition (p202).
 
 Independence at Home illustrates targeted enrollment and aligned incentives. The book describes fee-for-service Medicare beneficiaries with **at least two chronic conditions**, assistance needed with **at least two basic ADLs**, and a nonelective hospitalization plus acute or subacute rehabilitation in the preceding **12 months**. The first home visit is described as occurring within **24–72 hours** of discharge. These criteria identify a complex group at risk during transition. The model adds longitudinal accountability across settings and quality-linked payment; it is more than an isolated postdischarge check (p202–203).
 
@@ -101,11 +101,11 @@ Gerofit targets selected older veterans for exercise and health promotion. The c
 
 Start by establishing the local problem and who owns it. If the concern is discharge disability, collect functional outcomes before introducing a mobility or acute-care model. If the concern is caregiver breakdown, admission counts alone may be too late and too nonspecific to reveal benefit. Involve direct-care staff, leaders and patients or caregivers early enough to choose an outcome they value. Then train the people who will actually deliver the intervention, document the essential components and agree on how to distinguish an incomplete rollout from a fully delivered but ineffective intervention (p191–194, p203–204).
 
-Sustainability is a different question from an initially successful pilot. An enthusiastic clinician or temporary grant can make a service work briefly, but the chapter describes the need for leadership, an advisory group including a patient, an ongoing workforce plan and regular outcome reports. When proposing expansion, identify which functions have to be preserved and which can be adapted to local resources. A volunteer-supported delirium program, a prepaid comprehensive service and a home-repair intervention have very different requirements. Reusing the name without funding or staffing the defining components does not reproduce the model (p198–204).
+Sustainability is a different question from an initially successful pilot. An enthusiastic clinician or temporary grant can make a service work briefly, but the chapter describes the need for leadership, an advisory group including a patient, an ongoing workforce plan and regular outcome reports. When proposing expansion, identify which functions have to be preserved and which can be adapted to local resources. A volunteer-supported delirium program, a prepaid comprehensive service and a home-repair intervention have very different requirements. Reusing the name without funding or staffing the defining components does not reproduce the model (p198–205).
 
 ## Exam traps
 
-- A consultation can bring ACE methods to an ordinary ward. The dedicated unit also changes the ward environment and daily routines (p194–197).
+- A consultation can bring ACE methods to an ordinary ward. The dedicated unit also changes the ward environment and daily routines (p194–198).
 - Distinguish a fall-risk screen from an intervention that actually addresses the patient's identified risks (p202).
 - PACE enrollment requires safe community living with program support at enrollment even though nursing-home-level care is needed (p201).
 
@@ -129,7 +129,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. How can a hospital apply ACE when its older patients are scattered across wards?**
 
-<details><summary>Answer</summary>An interdisciplinary consultation model brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p197)</details>
+<details><summary>Answer</summary>An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)</details>
 
 **5. Which risks does HELP address besides impaired cognition?**
 
@@ -137,7 +137,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **6. Which delirium outcomes did the HELP comparison improve?**
 
-<details><summary>Answer</summary>Patients spent fewer days delirious and had fewer episodes. Severity and recurrence did not fall in that comparison. (p199)</details>
+<details><summary>Answer</summary>Delirium incidence fell by <strong>40%</strong>, and patients spent fewer days delirious with fewer total episodes. Severity and recurrence did not fall in that comparison. (p198–199)</details>
 
 **7. Which model develops nursing expertise through resource nurses?**
 
@@ -169,7 +169,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **14. What distinguishes home-based primary care from a single home safety assessment?**
 
-<details><summary>Answer</summary>It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202–203)</details>
+<details><summary>Answer</summary>It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202)</details>
 
 **15. A model produces little change after transfer to a new hospital. What should be checked before dismissing it?**
 

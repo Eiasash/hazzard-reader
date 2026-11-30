@@ -80,9 +80,7 @@ Aging represents the major shared risk factor for death from most chronic diseas
 
 #### Some Challenges
 
-The term “geriatric syndrome” has been used to capture the unifying features of distinct and disparate clinical conditions that do not fit into discrete disease
-
-categories. Research into common geriatric syndromes has shown that no single risk factor typically determines their onset. Instead, in the case of conditions as varied and complex as delirium, falls, incontinence, and frailty, multiple coexisting risk factors need to be considered, with each individual risk factor contributing only modestly to the overall risk of such conditions. Given the nature of this type of multifactorial complexity, it has been difficult to envision a path from basic mechanistic studies to interventions with the potential to prevent or slow the progression of these complex conditions.
+The term “geriatric syndrome” has been used to capture the unifying features of distinct and disparate clinical conditions that do not fit into discrete disease categories. Research into common geriatric syndromes has shown that no single risk factor typically determines their onset. Instead, in the case of conditions as varied and complex as delirium, falls, incontinence, and frailty, multiple coexisting risk factors need to be considered, with each individual risk factor contributing only modestly to the overall risk of such conditions. Given the nature of this type of multifactorial complexity, it has been difficult to envision a path from basic mechanistic studies to interventions with the potential to prevent or slow the progression of these complex conditions.
 
 #### Early Insights
 
@@ -100,17 +98,11 @@ The observation that multifactorial risk profiles often include both predisposin
 *FIGURE 40-4. The evolving view of multifactorial complexity and hallmarks of biological aging in geriatric syndromes and clinical diseases.*
 
 
-Therefore, interventions such as exercise and physical activity may result in functional improvements across diverse outcomes because they target shared risk factors for different conditions or geriatric syndromes. Such approaches offer a path to treating individuals with multiple morbidities. Moreover, evidence that some combinations of risk factors may influence each other and mediate their downstream effects via common shared pathways
-
-opens the possibility of targeting such points of risk factor synergism.
+Therefore, interventions such as exercise and physical activity may result in functional improvements across diverse outcomes because they target shared risk factors for different conditions or geriatric syndromes. Such approaches offer a path to treating individuals with multiple morbidities. Moreover, evidence that some combinations of risk factors may influence each other and mediate their downstream effects via common shared pathways opens the possibility of targeting such points of risk factor synergism.
 
 #### The Path to Geroscience
 
-The pathophysiology of many conditions, particularly those that are inherited, can be viewed along a traditional linear model in which a single or one major predominant risk factor results in disordered physiology which then progresses to overt clinical disease
-
-<a id="p597"></a>**[p. 597]**
-
-(Figure 40-4A). In the case of some inherited conditions, onset of disease is inevitable and independent of lifestyle factors with its full manifestations becoming evident at birth or even in utero. In the case of many other conditions, even those that are attributable to a single gene mutation, the onset and progression of physiological and clinical manifestations is highly sensitive to varied lifestyle factors. For example, while phenylketonuria (PKU), an inborn error of metabolism that results in decreased metabolism of the amino acid phenylalanine, is not currently treatable, if diagnosed early in life, functional declines and disease can be fully averted by controlling phenylalanine in the diet.
+The pathophysiology of many conditions, particularly those that are inherited, can be viewed along a traditional linear model in which a single or one major predominant risk factor results in disordered physiology which then progresses to overt clinical disease <a id="p597"></a>**[p. 597]** (Figure 40-4A). In the case of some inherited conditions, onset of disease is inevitable and independent of lifestyle factors with its full manifestations becoming evident at birth or even in utero. In the case of many other conditions, even those that are attributable to a single gene mutation, the onset and progression of physiological and clinical manifestations is highly sensitive to varied lifestyle factors. For example, while phenylketonuria (PKU), an inborn error of metabolism that results in decreased metabolism of the amino acid phenylalanine, is not currently treatable, if diagnosed early in life, functional declines and disease can be fully averted by controlling phenylalanine in the diet.
 
 However, in spite of its simplicity and appeal, this linear model does not apply to most adult chronic diseases since the etiology of such conditions is typically multifactorial. Such multifactorial complexity is particularly important when seeking to understand and manage geriatric syndromes. While extremely heterogeneous, geriatric syndromes share a number of overarching features. First, these conditions are highly prevalent in frail older adults with a substantial impact on function, independence, and quality of life. Second, clinical features and functional effects of any given geriatric syndrome often involve multiple different and even distant organ systems, defying and challenging traditional organ and discipline-based boundaries. Third, the underlying etiology and pathophysiology of all geriatric syndromes is highly multifactorial with each single risk factor contributing only modestly to the overall risk of such conditions. Moreover, this multifactorial complexity is further enhanced by temporal factors whereby multiple different chronic predisposing risk factors collectively enhance the future risk of these conditions, while other more acute precipitating factors can subsequently induce declines in function and the emergence of a clinical diagnosis of a specific geriatric syndrome (see Figure 40-4B).
 
@@ -132,16 +124,12 @@ While hallmarks of aging generally have broad effects on aging-related condition
 
 ### Basic and Preclinical Research in Support of Geroscience
 
-A broad range of preclinical studies has established the feasibility of geroscience-guided treatments in animal models. For example, mouse studies have clearly established a role for low-dose rapamycin (mTOR inhibitor) in extending both lifespan and healthspan. In other studies, drugs with senolytic properties (such as dasatinib and quercetin, which kill potentially harmful senescent cells) also increase lifespan and improve a broad variety of physiological measures including mobility performance and cognitive
-
-<a id="p598"></a>**[p. 598]**
+A broad range of preclinical studies has established the feasibility of geroscience-guided treatments in animal models. For example, mouse studies have clearly established a role for low-dose rapamycin (mTOR inhibitor) in extending both lifespan and healthspan. In other studies, drugs with senolytic properties (such as dasatinib and quercetin, which kill potentially harmful senescent cells) also increase lifespan and improve a broad variety of physiological measures including mobility performance and cognitive <a id="p598"></a>**[p. 598]** function, while also improving geriatric syndromes such as frailty, sarcopenia, and late-life osteoporosis (Figure 40-5).
 
 ![Figure 40-5](hazzard8e_ch40_figure-40-5_p598.webp)
 
 *FIGURE 40-5. Categories of geroscience-guided interventions.*
 
-
-function, while also improving geriatric syndromes such as frailty, sarcopenia, and late-life osteoporosis (Figure 40-5).
 
 ### Types of Geroscience Interventions Based on Preclinical Studies
 
@@ -149,18 +137,14 @@ One way to assess the likelihood of successful translation of a geroscience-base
 
 > *[sic — This sentence names seven individual agents plus a rapamycin–metformin combination. The eighth regimen is a combination, and the list does not establish that metformin alone prolonged lifespan.]*
 
-### Senotherapeutics as an Example of Geroscience Discovery-to-Translation
-
-Progress has been made toward targeting fundamental aging processes, and multiple interventions are currently being explored, especially cellular senescence. Senolytic agents
-
 ![Table 40-3](hazzard8e_ch40_table-40-3_p598.webp)
 
 *TABLE 40-3 ■ PRECLINICAL EVIDENCE FOR GEROSCIENCE-BASED INTERVENTIONS*
 
 
-<a id="p599"></a>**[p. 599]**
+### Senotherapeutics as an Example of Geroscience Discovery-to-Translation
 
-were first described on the basis of their inhibition of senescent cell apoptotic pathways. In preclinical models, clearance of senescent cells improves age-related phenotypes, such as chronic diseases, poor resilience, and geriatric syndromes including frailty. Interventions that genetically or pharmacologically remove senescent cells in animal models of aging offer proof-of-concept that they can be translated to human conditions associated with aging, especially those with heavy senescent cell burden. There are many potential interventions proposed to intervene in primary aging processes that may be distinct from cellular senescence; however, these processes are not necessarily mutually exclusive, and in fact may be interdependent. This suggests that any intervention that targets a single fundamental aging process could affect multiple processes that impact aging. Translation of promising pharmacologic senolytic agents has begun with assessments of safety and target engagement, and these early studies will provide lessons for future geroscience-based interventions.
+Progress has been made toward targeting fundamental aging processes, and multiple interventions are currently being explored, especially cellular senescence. Senolytic agents <a id="p599"></a>**[p. 599]** were first described on the basis of their inhibition of senescent cell apoptotic pathways. In preclinical models, clearance of senescent cells improves age-related phenotypes, such as chronic diseases, poor resilience, and geriatric syndromes including frailty. Interventions that genetically or pharmacologically remove senescent cells in animal models of aging offer proof-of-concept that they can be translated to human conditions associated with aging, especially those with heavy senescent cell burden. There are many potential interventions proposed to intervene in primary aging processes that may be distinct from cellular senescence; however, these processes are not necessarily mutually exclusive, and in fact may be interdependent. This suggests that any intervention that targets a single fundamental aging process could affect multiple processes that impact aging. Translation of promising pharmacologic senolytic agents has begun with assessments of safety and target engagement, and these early studies will provide lessons for future geroscience-based interventions.
 
 Human studies using such approaches include evidence that a rapamycin analogue administered to community-dwelling older adults improves influenza vaccine responses, while also enhancing general immune responses and decreasing rate of reported infections. A randomized controlled trial of 25% calorie restriction in nonobese adults, CALERIE, showed that dietary restriction is safe and well tolerated, and can improve clinical measures of aging-related diseases as well as biomarkers of aging. Also, the intermittent use of a combination of two senolytics (dasatinib and quercetin) has been shown to be well-tolerated and safe in an open-label pilot study in individuals with idiopathic pulmonary fibrosis, a chronic, ultimately fatal, condition driven mostly by cellular senescence. As a result of these encouraging findings, examples of relevant clinical trials currently underway include studies testing dasatinib and quercetin for Alzheimer disease, while another senolytic called fisetin is being studied for frailty. Many other studies are about to begin recruitment.
 
@@ -189,39 +173,28 @@ These general principles of translational geroscience serve to identify and targ
 
 ### Framework for Geroscience-Based Clinical Trials
 
-Conceptually, two categories of clinical trial approaches for geroscience-based therapies have emerged—those aimed at prolonging healthspan and those focused on improving
-
-<a id="p600"></a>**[p. 600]**
+Conceptually, two categories of clinical trial approaches for geroscience-based therapies have emerged—those aimed at prolonging healthspan and those focused on improving <a id="p600"></a>**[p. 600]** resilience (Figure 40-7). In the first approach, expected declines in healthspan due to progressive loss of physiological and physical function, as well as accumulation of multiple chronic diseases and geriatric syndromes, are targeted to avoid resultant disability and dependence. The advantages of this strategy are that, if successful, it would have high clinical impact on multimorbidity and quality of life, leverage known pathophysiology, and be suited to various interventions. Weaknesses include the difficulty in separating effects of an intervention on a single disease from an underlying effect on primary aging and the challenge of conducting mechanistic studies with multifactorial conditions.
 
 ![Figure 40-7](hazzard8e_ch40_figure-40-7_p600.webp)
 
 *FIGURE 40-7. Extending healthspan and enhancing resilience with interventions that target aging. (Reproduced with permission from Newman JC, Milman S, Hashmi SK, et al. Strategies and challenges in clinical trials targeting human aging. J Gerontol A Biol Sci Med Sci. 2016;71(11):1424–1434.)*
 
 
-resilience (Figure 40-7). In the first approach, expected declines in healthspan due to progressive loss of physiological and physical function, as well as accumulation of multiple chronic diseases and geriatric syndromes, are targeted to avoid resultant disability and dependence. The advantages of this strategy are that, if successful, it would have high clinical impact on multimorbidity and quality of life, leverage known pathophysiology, and be suited to various interventions. Weaknesses include the difficulty in separating effects of an intervention on a single disease from an underlying effect on primary aging and the challenge of conducting mechanistic studies with multifactorial conditions.
-
 In the second approach, the effects of an acute event that cause sudden, severe morbidity and functional dependence is targeted to optimize recovery to prior functioning and independence. Resiliency, or rebound after an acute event to prior baseline functional and health status, is difficult to achieve in older, frail individuals. In this approach, the goal would be to evaluate interventions that would minimize common physiological stressors such as surgery, trauma, or myocardial infarction. A successful intervention would reduce the severity of consequences in older individuals, including longer recovery times, higher risk of death, and lower likelihood of recovery to baseline function and independence. Strengths of this strategy include the focus on acute events that cause the most disability (eg, trauma) and the potential to evaluate short-term, high-impact outcomes for high-incident acutely deleterious events (eg, 30-day survival after myocardial infarction). Weaknesses are the likely heterogeneity of a specific stressor and the population or circumstances of the acute event as well as the greater possibly for harm associated with very serious stressors.
 
 ### Outcome Measures
 
-There are many potential outcome measures that capture aspects of fundamental aging processes and clinical measurements related to multimorbidity and physical function that would support the major predictions of the geroscience hypothesis. Several endorsements have been made
-
-for the following outcome measures in clinical trials of geroscience-based therapies: (1) mortality; (2) active life expectancy or expected disability-free survival; (3) markers of geriatric syndromes including gait speed, frailty indices, assessments of physical and cognitive functions, and activities of daily living; (4) accumulation of age-related diseases and co-occurrence with disabilities and geriatric syndromes; (5) composite outcomes from subsets of chronic diseases; and (6) other outcomes, including the rate of accumulation of new, age-related diseases, as well as indices of multimorbidity, such as the Charlson Comorbidity Index. Consideration for grouping chronic diseases with shared risk factors and underlying mechanisms into the same categories has been proposed in order to distinguish that an intervention is effective in slowing the aging process rather than having an effect related to a particular shared mechanistic pathway. Additional potential clinical outcome measures are listed in Table 40-4.
+There are many potential outcome measures that capture aspects of fundamental aging processes and clinical measurements related to multimorbidity and physical function that would support the major predictions of the geroscience hypothesis. Several endorsements have been made for the following outcome measures in clinical trials of geroscience-based therapies: (1) mortality; (2) active life expectancy or expected disability-free survival; (3) markers of geriatric syndromes including gait speed, frailty indices, assessments of physical and cognitive functions, and activities of daily living; (4) accumulation of age-related diseases and co-occurrence with disabilities and geriatric syndromes; (5) composite outcomes from subsets of chronic diseases; and (6) other outcomes, including the rate of accumulation of new, age-related diseases, as well as indices of multimorbidity, such as the Charlson Comorbidity Index. Consideration for grouping chronic diseases with shared risk factors and underlying mechanisms into the same categories has been proposed in order to distinguish that an intervention is effective in slowing the aging process rather than having an effect related to a particular shared mechanistic pathway. Additional potential clinical outcome measures are listed in Table 40-4.
 
 Outcome measures for geroscience clinical trials should be designed to evaluate time to onset of a new, age-related chronic disease as well as to assess major age-related functional outcomes (mobility, cognitive function, or activities of daily living limitation) and biomarkers of aging as secondary and tertiary outcomes (see biomarkers section on next page). Key features of this design are a primary clinical outcome that represents diverse disease families that are not expected to share etiologic mechanisms except as related to primary aging processes. The secondary outcome related to functional changes is only partially explained by multimorbidity and so key aspects of physical decline likely also reflect fundamental aging.
 
 ### Populations
 
-Geroscience-based clinical trials must adopt a geriatric-centric design so as to not arbitrarily exclude individuals with coexisting chronic diseases or those who reside in diverse settings, to assure appropriate functional outcome measures, and to avoid focusing on interventions that target only single disease states. These principles optimize
-
-<a id="p601"></a>**[p. 601]**
+Geroscience-based clinical trials must adopt a geriatric-centric design so as to not arbitrarily exclude individuals with coexisting chronic diseases or those who reside in diverse settings, to assure appropriate functional outcome measures, and to avoid focusing on interventions that target only single disease states. These principles optimize <a id="p601"></a>**[p. 601]** the generalizability of study findings for typical geriatric patients with multiple coexisting conditions, support patient preferences involving function and independence, acknowledge aging as a major risk factor for multimorbidity, and help to validate geroscience-guided therapies in multiple residential and other settings.
 
 ![Table 40-4](hazzard8e_ch40_table-40-4_p601.webp)
 
 *TABLE 40-4 ■ OUTCOME MEASURES FOR CLINICAL TRIALS ON TRANSLATIONAL GEROSCIENCE*
-
-
-the generalizability of study findings for typical geriatric patients with multiple coexisting conditions, support patient preferences involving function and independence, acknowledge aging as a major risk factor for multimorbidity, and help to validate geroscience-guided therapies in multiple residential and other settings.
 
 Aging studies centered on geroscience-based interventions must be broadly inclusive to capture the heterogeneity of the aging population with respect to gender, race and ethnicity, genetics, socioeconomic status, physical functioning, comorbidities, disabilities, and complex physiology. Exclusion based on very old age or multiple comorbidities would limit those who would most likely benefit from geroscience interventions. Design strategies that may increase statistical power and clinical benefit include stratification by function, comorbidities, or surrogate biomarkers, as well as targeting patients at higher risk for the primary outcome. These approaches may also decrease the time to carry out the study and increase the likelihood of detecting an effect of the intervention. Caveats must be considered for inclusion of individuals with many major morbidities and/or profound functional impairment with limited life expectancy to avoid futile intervention or possible harm. Conversely, recruitment of older individuals lacking any age-related conditions and disabilities could minimize detection of new onset disease or disability during the prescribed study period.
 
@@ -233,24 +206,18 @@ As highlighted previously, there is no single accepted endpoint for clinical tri
 
 Importantly, biomarkers for clinical trials must have a strong statistical link to the desired outcome. Though biomarkers might lie on the causal pathway, primary interest is identifying biomarkers that move in a direction after intervention to predict clinical outcomes. In other words, biomarkers for geroscience trials reflect the interaction between the change in underlying biology and the change in clinical endpoint (healthspan, lifespan). For example, dysregulated inflammatory signaling and chronic low-grade inflammation is a pillar of biological aging that is strongly associated with mortality and multiple age-related health events. Interventions targeting specific inflammatory pathways, such as anakinra (interleukin [IL]-1 receptor antagonist), canakinumab (human anti-IL-1β monoclonal antibody that neutralizes IL-1β signaling), and tocilizumab (monoclonal IL-6 receptor antibody), are successfully used in the treatment of inflammatory disease. Yet there is little evidence that specifically targeting these inflammatory signaling pathways confer direct benefit on lifespan or aging per se in the absence of underlying disease. This does not diminish the importance of chronic inflammation in aging biology or etiology of chronic disease, nor does this limit utility as a biomarker for intervention effect. Many geroscience-guided interventions that robustly extend lifespan and healthspan broadly affect sources of systemic chronic inflammation that precede and predict health indicators and mortality in model organisms and humans. Thus, inflammatory biomarkers reflect the interaction between a change in underlying aging biology and change in organismal health.
 
-This concept is counter to biomarker development and validation in the context of specific disease. For example, serum high low-density lipoprotein cholesterol (LDL-C) is a biomarker for atherosclerotic heart disease. Elevated
+This concept is counter to biomarker development and validation in the context of specific disease. For example, serum high low-density lipoprotein cholesterol (LDL-C) is a biomarker for atherosclerotic heart disease. Elevated <a id="p602"></a>**[p. 602]** LDL-C is related to higher coronary heart disease risk, and interventions that lower LDL-C also lower the risk of heart disease. The link is so well established that new drugs can be approved on the basis of their cholesterol-lowering properties rather than proving a reduction in heart disease risk. The strength of LDL-C as a biomarker for heart disease is based on its causal role in the promotion of atherosclerosis.
 
-<a id="p602"></a>**[p. 602]**
+The search for biomarkers of longevity or use in clinical trials in geroscience is complicated by the fact that no single pathway or mechanism that leads to long life has been identified. Nevertheless, it is possible to propose criteria for biomarkers such that if they were positively affected by a treatment, one would expect life or health extension with some confidence (Table 40-5).
 
 ![Table 40-5](hazzard8e_ch40_table-40-5_p602.webp)
 
 *TABLE 40-5 ■ CRITERIA FOR BIOMARKERS OF AGING IN CLINICAL TRIALS*
 
 
-LDL-C is related to higher coronary heart disease risk, and interventions that lower LDL-C also lower the risk of heart disease. The link is so well established that new drugs can be approved on the basis of their cholesterol-lowering properties rather than proving a reduction in heart disease risk. The strength of LDL-C as a biomarker for heart disease is based on its causal role in the promotion of atherosclerosis.
-
-The search for biomarkers of longevity or use in clinical trials in geroscience is complicated by the fact that no single pathway or mechanism that leads to long life has been identified. Nevertheless, it is possible to propose criteria for biomarkers such that if they were positively affected by a treatment, one would expect life or health extension with some confidence (Table 40-5).
-
 Collaborative efforts to develop and validate biomarkers of aging for use in clinical research and practice are underway. Several candidate biomarkers outlined below reflect underlying cellular and molecular aging pathways, are associated with long-term mortality, and show association with multiple age-related conditions and outcomes other than mortality. The latter criteria are most difficult to meet. Longitudinal assessment of biomarkers not implicated in specific disease pathways are infrequently measured clinically or in large cohort studies; this greatly limits evaluation of sensitivity to change and association of change in biomarker with change in outcome risk. In order to meet the final criteria, “evidence of mediation in the context of effective intervention,” there must first be: (1) an accepted outcome for a geroscience trial, and (2) an intervention that is proven effective at changing the risk of that outcome. The field is making strides to meet these challenges. Aging outcomes trials are in progress, and interventions are under investigation that could one day demonstrate efficacy. Such investigations will provide needed validation of biomarkers of aging for use in clinical trials targeting aging biology.
 
-Importantly, use of a panel of biomarkers is considered collectively to examine an intervention’s effects on multiple aging pathways. Many options are possible to construct a multivariable score of blood-based biomarkers of biological age: statistical modeling or principal component analyses, or a simple rank-based biomarker index. For example, in the Cardiovascular Health Study, an index of five circulating biomarkers was constructed; the hazard ratio for mortality per point of the biomarker index was
-
-1.30 (95% confidence interval 1.25–1.34) and attenuated the association of age on mortality by 25%. Investigations testing the utility of biomarker indices in clinical trials and association with outcomes such as multimorbidity and physiologic function are underway.
+Importantly, use of a panel of biomarkers is considered collectively to examine an intervention’s effects on multiple aging pathways. Many options are possible to construct a multivariable score of blood-based biomarkers of biological age: statistical modeling or principal component analyses, or a simple rank-based biomarker index. For example, in the Cardiovascular Health Study, an index of five circulating biomarkers was constructed; the hazard ratio for mortality per point of the biomarker index was 1.30 (95% confidence interval 1.25–1.34) and attenuated the association of age on mortality by 25%. Investigations testing the utility of biomarker indices in clinical trials and association with outcomes such as multimorbidity and physiologic function are underway.
 
 Another class of biomarker strategy uses multisystem physiologic, phenotypic, and clinical measures to calculate a composite score representing biologic age that differs in older cohorts compared with a reference population. Examples include homeostatic dysregulation, phenotypic age, and Klemera-Doubal methods, which include measures that might not be associated with chronological age when considered independently, but considered collectively in each of these models, may represent a meaningful biomarker of biological age. For example, several groups have applied the Klemera-Doubal method that takes biochemical measures and uses a reference population to calculate what an individual’s predicted chronologic age would be. This method was used in a post-hoc analysis of the CALERIE trial, which showed that caloric restriction for 2 years reduced the advancement of physiologic age compared to control participants.
 
@@ -258,62 +225,52 @@ Aging is associated with changes to DNA including distinct patterns of DNA methy
 
 ## COUNSELING PATIENTS ON “ANTI-AGING” THERAPIES
 
-Aging is a uniquely universal human experience that looms large in popular and commercial culture. Geroscience is a new field, and some of the early interventions being studied include repurposed drugs or over-the-counter agents that may be implicated in aging mechanisms. Common sense clinical judgment should prevail when providers are asked about using such substances ahead of rigorous clinical data and FDA approvals. A plausible link to mechanisms of aging does not mean an intervention will be effective or risk-free. Unregulated
-
-<a id="p603"></a>**[p. 603]**
-
-clinics are not the same thing as carefully controlled and regulated clinical trials. Attempting to reverse the many ways our bodies change as we age is not always appropriate or helpful, as some changes may be adaptive, or represent consequences rather than causes of aging. Providers and consumers should remember that most investigational drugs and therapies fail, and that typically older adults are at greater risk for harm by the misuse of medications or procedures.
+Aging is a uniquely universal human experience that looms large in popular and commercial culture. Geroscience is a new field, and some of the early interventions being studied include repurposed drugs or over-the-counter agents that may be implicated in aging mechanisms. Common sense clinical judgment should prevail when providers are asked about using such substances ahead of rigorous clinical data and FDA approvals. A plausible link to mechanisms of aging does not mean an intervention will be effective or risk-free. Unregulated <a id="p603"></a>**[p. 603]** clinics are not the same thing as carefully controlled and regulated clinical trials. Attempting to reverse the many ways our bodies change as we age is not always appropriate or helpful, as some changes may be adaptive, or represent consequences rather than causes of aging. Providers and consumers should remember that most investigational drugs and therapies fail, and that typically older adults are at greater risk for harm by the misuse of medications or procedures.
 
 ## BARRIERS TO RAPID PROGRESS IN GEROSCIENCE AND A PATH FORWARD
 
-Despite the rapidly growing scientific foundation of geroscience, and the promise for transforming the health and health care of older adults, translational
-
-progress has been slow. Many of these barriers are related to the newness of the field. Geroscience is a new branch of translational research requiring a unique combination of expertise in geriatric medicine, biology of aging, clinical research methods, and clinical research in older adults that few investigators possess. In spite of these challenges, the geroscience approach holds promise as a means of leveraging advances in the biology of aging to make tangible strides toward improving human health with aging. Geriatricians and other clinicians who are fully focused on the care of older adults will need to acquire and maintain content expertise in geroscience and in the use of geroscience-guided therapies in order to optimally function as specialists and providers.
+Despite the rapidly growing scientific foundation of geroscience, and the promise for transforming the health and health care of older adults, translational progress has been slow. Many of these barriers are related to the newness of the field. Geroscience is a new branch of translational research requiring a unique combination of expertise in geriatric medicine, biology of aging, clinical research methods, and clinical research in older adults that few investigators possess. In spite of these challenges, the geroscience approach holds promise as a means of leveraging advances in the biology of aging to make tangible strides toward improving human health with aging. Geriatricians and other clinicians who are fully focused on the care of older adults will need to acquire and maintain content expertise in geroscience and in the use of geroscience-guided therapies in order to optimally function as specialists and providers.
 
 ## FURTHER READING
 
-Burch JB, Augustine AD, Frieden LA, et al. Advances in
+Burch JB, Augustine AD, Frieden LA, et al. Advances in geroscience: impact on healthspan and chronic disease. *J Gerontol A Biol Sci Med Sci.* 2014;69 Suppl 1:S1–S3.
 
-geroscience: impact on healthspan and chronic disease. J Gerontol A Biol Sci Med Sci. 2014;69 Suppl 1:S1–S3. Campisi J, Kapahi P, Lithgow GJ, Melov S, Newman JC,
+Campisi J, Kapahi P, Lithgow GJ, Melov S, Newman JC, Verdin E. From discoveries in ageing research to therapeutics for healthy ageing. *Nature.* 2019;571(7764):183–192.
 
-Verdin E. From discoveries in ageing research to therapeutics for healthy ageing. Nature. 2019;571(7764): 183–192. Hickson LJ, Langhi Prata LGP, Bobart SA, et al. Senolytics
+Hickson LJ, Langhi Prata LGP, Bobart SA, et al. Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of dasatinib plus quercetin in individuals with diabetic kidney disease. *EBio Medicine.* 2019;47:446–456.
 
-decrease senescent cells in humans: preliminary report from a clinical trial of dasatinib plus quercetin in individuals with diabetic kidney disease. EBio Medicine. 2019;47:446–456. Inouye SK, Studenski S, Tinetti ME, Kuchel GA. Geriatric
+Inouye SK, Studenski S, Tinetti ME, Kuchel GA. Geriatric syndromes: clinical, research, and policy implications of a core geriatric concept. *J Am Geriatr Soc.* 2007;55(5):780–791.
 
-syndromes: clinical, research, and policy implications of a core geriatric concept. J Am Geriatr Soc. 2007; 55(5): 780–791. Justice J, Miller JD, Newman JC, et al. Frameworks for
+Justice J, Miller JD, Newman JC, et al. Frameworks for proof-of-concept clinical trials of interventions that target fundamental aging processes. *J Gerontol A Biol Sci Med Sci.* 2016;71(11):1415–1423.
 
-proof-of-concept clinical trials of interventions that target fundamental aging processes. J Gerontol A Biol Sci Med Sci. 2016;71(11):1415–1423. Justice JN, Niedernhofer L, Robbins PD, et al. Development
+Justice JN, Niedernhofer L, Robbins PD, et al. Development of clinical trials to extend healthy lifespan. *Cardiovasc Endocrinol Metab.* 2018a;7(4):80–83.
 
-of clinical trials to extend healthy lifespan. Cardiovasc Endocrinol Metab. 2018a;7(4):80–83. Justice JN, Ferrucci L, Newman AB, et al. A framework
+Justice JN, Ferrucci L, Newman AB, et al. A framework for selection of blood-based biomarkers for geroscience-guided clinical trials: report from the TAME Biomarkers Workgroup. *Geroscience.* 2018b;40(5-6):419–436.
 
-for selection of blood-based biomarkers for geroscience-guided clinical trials: report from the TAME Biomarkers Workgroup. Geroscience. 2018b;40(5-6): 419–436. Justice JN, Nambiar AM, Tchkonia T, et al. Senolytics in
+Justice JN, Nambiar AM, Tchkonia T, et al. Senolytics in idiopathic pulmonary fibrosis: results from a first-in-human, open-label, pilot study. *EBio Medicine.* 2019;40:554–563.
 
-idiopathic pulmonary fibrosis: results from a first-inhuman, open-label, pilot study. EBio Medicine. 2019;40: 554–563. Kennedy BK, Berger SL, Brunet A, et al. Geroscience: link-
+Kennedy BK, Berger SL, Brunet A, et al. Geroscience: linking aging to chronic disease. *Cell.* 2014;159(4):709–713.
 
-ing aging to chronic disease. Cell. 2014;159(4):709–713.
+Kulkarni AS, Gubbi S, Barzilai N. Benefits of metformin in attenuating the hallmarks of aging. *Cell Metab.* 2020;32(1):15–30.
 
-Kulkarni AS, Gubbi S, Barzilai N. Benefits of metfor-
+Lopez-Otin C, Blasco MA, Partridge L, Serrano M, Kroemer G. The hallmarks of aging. *Cell.* 2013;153(6):1194–1217.
 
-min in attenuating the hallmarks of aging. Cell Metab. 2020;32(1):15–30. Lopez-Otin C, Blasco MA, Partridge L, Serrano M,
+Mannick JB, Del Giudice G, Lattanzi M, et al. mTOR inhibition improves immune function in the elderly. *Sci Transl Med.* 2014;6(268):268ra179.
 
-Kroemer G. The hallmarks of aging. Cell. 2013;153(6): 1194–1217. Mannick JB, Del Giudice G, Lattanzi M, et al. mTOR
+Mannick JB, Morris M, Hockey HP, et al. TORC1 inhibition enhances immune function and reduces infections in the elderly. *Sci Transl Med.* 2018;10(449):eaaq1564.
 
-inhibition improves immune function in the elderly. Sci Transl Med. 2014;6(268):268ra179. Mannick JB, Morris M, Hockey HP, et al. TORC1 inhibi-
+Miller RA. Extending life: scientific prospects and political obstacles. *Milbank Q.* 2002;80(1):155–174.
 
-tion enhances immune function and reduces infections in the elderly. Sci Transl Med. 2018;10(449):eaaq1564. Miller RA. Extending life: scientific prospects and political
+Newman JC, Milman S, Hashmi SK, et al. Strategies and challenges in clinical trials targeting human aging. *J Gerontol A Biol Sci Med Sci.* 2016;71(11):1424–1434.
 
-obstacles. Milbank Q. 2002;80(1):155–174. Newman JC, Milman S, Hashmi SK, et al. Strategies and
+Newman JC, Sokoloski JL, Robbins PD, et al. Creating the next generation of translational geroscientists. *J Am Geriatr Soc.* 2019;67(9):1934–1939.
 
-challenges in clinical trials targeting human aging. J Gerontol A Biol Sci Med Sci. 2016;71(11):1424–1434. Newman JC, Sokoloski JL, Robbins PD, et al. Creating the
+Pignolo RJ, Passos JF, Khosla S, Tchkonia T, Kirkland JL. Reducing senescent cell burden in aging and disease. *Trends Mol Med.* 2020;26(7):630–638.
 
-next generation of translational geroscientists. J Am Geriatr Soc. 2019;67(9):1934–1939. Pignolo RJ, Passos JF, Khosla S, Tchkonia T, Kirkland JL.
+Sanders JL, Arnold AM, Boudreau RM, et al. Association of biomarker and physiologic indices with mortality in older adults: cardiovascular health study. *J Gerontol A Biol Sci Med Sci.* 2019;74(1):114–120.
 
-Reducing senescent cell burden in aging and disease. Trends Mol Med. 2020;26(7):630–638. Sanders JL, Arnold AM, Boudreau RM, et al. Association
+Tinetti ME, Inouye SK, Gill TM, Doucette JT. Shared risk factors for falls, incontinence, and functional dependence. Unifying the approach to geriatric syndromes. *JAMA.* 1995;273(17):1348–1353.
 
-of biomarker and physiologic indices with mortality in older adults: cardiovascular health study. J Gerontol A Biol Sci Med Sci. 2019;74(1):114–120. Tinetti ME, Inouye SK, Gill TM, Doucette JT. Shared risk
-
-factors for falls, incontinence, and functional dependence. Unifying the approach to geriatric syndromes. JAMA. 1995;273(17):1348–1353. Xu M, Pirtskhalava T, Farr JN, et al. Senolytics improve
-
-physical function and increase lifespan in old age. Nat Med. 2018;24(8):1246–1256.
+Xu M, Pirtskhalava T, Farr JN, et al. Senolytics improve physical function and increase lifespan in old age. *Nat Med.* 2018;24(8):1246–1256.
 
 <a id="p604"></a>**[p. 604]**

@@ -18,7 +18,7 @@ Study summary of Chapter 21; the book and the full chapter are the reference.
 - Dental coverage/costs affect access. Explain why a requested test or treatment may provide little benefit rather than assuming patients want more care (p292).
 
 **Access, decisions and daily life**
-- Telehealth and patient portals can improve access but technical barriers, privacy, examination limits and unequal uptake matter (p293).
+- Telehealth and patient portals can improve access but technical barriers, privacy, examination limits and unequal uptake matter (p293–294).
 - Discuss expected health-care costs around retirement. In the poll, 13% of adults aged 50–64 went without medical care because of cost in the prior year. Some postponed retirement to retain employer-sponsored coverage (p294).
 - Advance planning links care to values and chosen decision makers (pp294–295).
 - Screen for food insecurity and connect with assistance. Emergency plans should address supplies, evacuation and communication (p296-297).
@@ -61,7 +61,7 @@ For medical cannabis, October 2017 respondents reported both experience and opin
 
 ### Symptoms people do not necessarily volunteer
 
-Among adults **65–80**, **40%** reported current sexual activity and **76%** agreed that sex could be important to a romantic relationship at any age. Yet **17%** had discussed sexual health with a health professional in the preceding two years; among those who had discussed it, **60%** initiated the conversation themselves. A patient who does not raise a concern is not necessarily uninterested. Offer privacy and neutral wording, ask whether function or a medication effect has changed, and respect a preference to decline. Do not infer sexual activity, partnership or preferences from age or the presence of illness (p290–291).
+Among adults **65–80**, **40%** reported current sexual activity and **76%** agreed that sex is an important part of a romantic relationship at any age. Yet **17%** had discussed sexual health with a health professional in the preceding two years; among those who had discussed it, **60%** initiated the conversation themselves. A patient who does not raise a concern is not necessarily uninterested. Offer privacy and neutral wording, ask whether function or a medication effect has changed, and respect a preference to decline. Do not infer sexual activity, partnership or preferences from age or the presence of illness (p290–291).
 
 In the women's continence survey, **46%** reported urinary leakage in the preceding year. Now change the denominator: among those with leakage, **41%** considered it a problem, **31%** leaked almost daily and **34%** had spoken to a doctor. Bother, frequency and disclosure measure different things. A woman can have frequent leakage she has incorporated into her routines, or have infrequent accidents that prevent travel or social activity. Ask about timing, practical effects and interest in treatment rather than deciding from frequency alone how problematic it is (p291–292).
 
@@ -71,7 +71,7 @@ Dental and oral health affect eating, appearance, social comfort and ability to 
 
 ### More care, less care or the right explanation?
 
-The chapter's overuse questions explore whether patients perceive low-value testing and treatment and how they react when a clinician explains the decision. A patient requesting imaging may be communicating fear that a diagnosis is being missed; refusing a test without addressing that fear need not reassure them. Likewise, a patient declining a recommended investigation may be concerned about cost, discomfort, uncertain benefit or what will happen after an abnormal result. Ask what the patient hopes the test will establish and explain how the result would or would not alter management. These conversations are as relevant to avoiding unnecessary services as to completing important ones (p292–293).
+The chapter's overuse questions explore older adults' perspectives on low-value medications, tests and procedures: only **14%** agreed that "more is usually better," while **25%** agreed their own provider and **54%** agreed providers in general often recommend unneeded services, challenging the assumption that patient preferences drive overuse. A patient requesting imaging may be communicating fear that a diagnosis is being missed; refusing a test without addressing that fear need not reassure them. Likewise, a patient declining a recommended investigation may be concerned about cost, discomfort, uncertain benefit or what will happen after an abnormal result. Ask what the patient hopes the test will establish and explain how the result would or would not alter management. These conversations are as relevant to avoiding unnecessary services as to completing important ones (p292).
 
 Telehealth illustrates the difference between access and preference. In May **2019**, **14%** of respondents said their providers offered telehealth, rising to **62%** in June **2020**. The proportion who had ever used it rose from **4% to 30%**. During the early pandemic, some appointments were available only remotely or were converted from in-person visits. Increased use thus reflected both availability and circumstances. Satisfaction with avoiding travel does not establish that someone prefers a remote visit for a new physical symptom that requires examination (p293).
 
@@ -87,7 +87,7 @@ Advance care planning involves at least three related tasks: clarifying preferen
 
 ### Daily life can make an otherwise reasonable plan impossible
 
-Table 21-2 divides everyday ageism into messages about aging, interpersonal experiences and beliefs people have internalized (p294-295). Examples include hearing that older people cannot learn technology, experiencing condescension or assuming a health problem is unavoidable because of age. A clinical conversation can reinforce those messages if a new symptom is explained by age without evaluation. Ask the patient directly what they want to try and what support would help. Survey associations between greater reported ageism and poorer health should not be interpreted as proof of the direction of causation in any particular encounter (p295–296).
+Table 21-2 divides nine forms of everyday ageism into three categories: exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (p295). Examples include hearing that older people cannot learn technology, experiencing condescension or assuming a health problem is unavoidable because of age. A clinical conversation can reinforce those messages if a new symptom is explained by age without evaluation. Ask the patient directly what they want to try and what support would help. Survey associations between greater reported ageism and poorer health should not be interpreted as proof of the direction of causation in any particular encounter (p295–296).
 
 Food insecurity is a household resource problem, not simply a patient's food preference. In the poll **14%** reported household food insecurity over the previous year; among that group **42%** reported severe food insecurity. Insecure households more often reported fair or poor physical and mental health. A dietary plan may be medically sensible and financially impossible. Ask whether food ran short or the household could obtain enough of the foods recommended, and what transport, community assistance or practical changes may help. An adequate weight or a household that sometimes purchases fresh food does not settle the question of reliable access (p296).
 
@@ -106,7 +106,7 @@ The built-environment questions clarify why identical public-health advice was n
 ### What the poll figures actually compare
 
 - **Figure 21-2** asks about approaching a clinician *if a serious condition might respond* to medical cannabis. **44%** said definitely, **26%** probably, **17%** were unsure and **13%** said no. It measures willingness to ask under that condition, distinct from both current use and belief in pain relief (p290).
-- **Figure 21-3** reports that **76%** of adults aged 65–80 valued sex in a romantic relationship at any age. Among those **in a romantic relationship, 54%** were sexually active. **Figure 21-4** shows strategies reported by women managing leakage: **59%** pads or protective garments, **38%** pelvic-floor exercise, **16%** limiting fluids and **15%** changing clothing choices to conceal accidents. Ask which strategies the patient uses; this is a description of behavior, not a recommendation to restrict fluids (p291).
+- **Figure 21-3** reports that **76%** of adults aged 65–80 agreed sex is an important part of a romantic relationship at any age, and among those **in a romantic relationship, 54%** were currently sexually active (note: the p290 prose reverses this wording as "54% of those are in a romantic relationship," whereas Figure 21-3 on p291 states the relationship denominator). **Figure 21-4** shows strategies reported by women managing leakage: **59%** pads or protective garments, **38%** pelvic-floor exercise, **16%** limiting fluids and **15%** changing clothing choices to conceal accidents. Ask which strategies the patient uses; this is a description of behavior, not a recommendation to restrict fluids (p290–291).
 - **Figure 21-5** separates concerns about remote visits. In June 2020, **75%** cited the inability to perform an examination, **67%** perceived lower quality, **45%** less personal connection, **25%** difficulty seeing or hearing clinicians and **24%** privacy. A technical fix alone will not answer a patient who needs examination (p293).
 - **Figure 21-7** compares food-insecure and food-secure respondents. In that order, **45% versus 14%** reported fair/poor physical health, **24% versus 5%** fair/poor mental health and **43% versus 20%** fair/poor diet. **Figure 21-8** measures separate preparations: **55%** had a seven-day food and water supply, **44%** had local emergency alerts and **40%** had discussed evacuation with family or a friend (p296–297).
 - **Figure 21-9** describes pet owners: **79%** reported reduced stress, **73%** a sense of purpose, **65%** greater connection and **64%** help being active. **Figure 21-10** compares October 2018 with March–June 2020: lack of companionship rose from **34% to 41%**, perceived isolation **27% to 56%**, and infrequent contacts **28% to 46%**. These three indicators are related, but someone with frequent contact can still feel lonely (p298–299).
@@ -137,15 +137,15 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. Why ask about leftover antibiotics?**
 
-<details><summary>Answer</summary>Some respondents saved them for a future illness or another person. Ask how they intend to use or dispose of them and explain appropriate use. (p288–289)</details>
+<details><summary>Answer</summary>Some respondents saved them for a future illness or another person. Ask how they intend to use or dispose of them and explain appropriate use. (p289)</details>
 
 **5. Which topics were less often discussed than opioid dosing frequency?**
 
-<details><summary>Answer</summary>Adverse effects, when to reduce the dose, overdose and addiction. Include storage and disposal of leftovers in the conversation. (p289–290)</details>
+<details><summary>Answer</summary>Side effects, when to reduce the amount, risk of addiction, risk of overdose and what to do with leftover pills. Include safe storage and disposal in the conversation. (p289)</details>
 
 **6. What can the marijuana poll tell a clinician about pain treatment?**
 
-<details><summary>Answer</summary>What respondents believed about pain relief and whether they disclosed use. It cannot establish the efficacy of an analgesic. (p290)</details>
+<details><summary>Answer</summary>Self-reported medical use, whether a primary provider had asked about use, willingness to discuss it and beliefs about pain relief. It cannot establish the efficacy of an analgesic. (p290)</details>
 
 **7. Which two urinary-leakage estimates have different denominators?**
 
@@ -167,9 +167,9 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>Among respondents aged 50–64, <strong>13%</strong> had gone without medical care because of cost in the previous year. Employer insurance also influenced retirement decisions. (p294)</details>
 
-**12. What are the three forms of everyday ageism discussed?**
+**12. What are the three categories of everyday ageism discussed?**
 
-<details><summary>Answer</summary>Ageist messages in the environment, ageism in interactions and ageist beliefs a person comes to hold about themself. (p295)</details>
+<details><summary>Answer</summary>Exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (personally held beliefs about aging and older people), spanning nine specific forms. (p295)</details>
 
 **13. What is the financial dimension of food insecurity?**
 
