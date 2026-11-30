@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v369",
+      "date": "2026-11-30",
+      "changes": [
+        "Round 5 audit on 45 chapters: verified 928 practice questions and Test-yourself answers against Hazzard 8e pages, and added exam-cited Cram blocks (Beers 2023 & 2025 alternatives, Choosing Wisely 2014, Chen 2022 corrected BP time-to-benefit, NEJM 2017 hip fracture, Gait/Falls/PD 2020, NEJM 2021 mobility, and Israeli law/MoH/Brookdale updates)."
+      ]
+    },
+    {
       "version": "v368",
       "date": "2026-11-30",
       "changes": [

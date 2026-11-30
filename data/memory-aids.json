@@ -1371,6 +1371,192 @@
         ],
         "note": "Each concept can often be discussed individually in 5 minutes or less over longitudinal care or around clinical transitions (p114). Up to 70% of older adults lose decision-making capacity prior to death and require surrogates (p111).",
         "source": "Hazzard 8e, Tables 7-3 and 7-4, printed pages 113–115"
+      },
+      {
+        "title": "Israeli Dying Patient Act, 2005 (חוק החולה הנוטה למות) — not from Hazzard",
+        "mnemonic": "6 mo dying, 2 wk final; capable refuses all; final-stage keeps fluids unless harmful; never stop continuous, may withhold next cyclic",
+        "groups": [
+          {
+            "title": "Definitions, presumptions and thresholds (§§2–8, 12, 57)",
+            "items": [
+              "Sole clinical considerations (§2): the dying patient's medical condition, wishes, and degree of suffering.",
+              "Dying patient (§8(a)): determined by the responsible physician (רופא אחראי — department/unit director or designated specialist in an institution, or HMO district physician/designee in community; §3) after consulting treating specialists and, where possible, the personal physician (§8(c)), when an incurable medical problem limits life expectancy to 6 months or less even with medical treatment.",
+              "Final-stage patient (§8(b)): a dying patient with failure of several vital organ systems whose life expectancy is 2 weeks or less even with medical treatment.",
+              "Presumption of wish to live (§4): every person is presumed to want to continue living unless proven otherwise beyond reasonable doubt.",
+              "Presumption of competence (§§3, 6–7, 12): anyone aged 17 or older not declared legally incompetent is presumed cognitively, intellectually, and mentally capable. Removing a dying patient from this presumption requires a reasoned, documented medical decision by the responsible physician after consulting the care team, relevant specialists, and if possible the personal physician (§7); capacity, medical status, and wishes must be reassessed periodically (§12).",
+              "Close person (אדם קרוב, §3): someone the responsible physician finds meets BOTH criteria — (1) family or emotional closeness and devotion to the patient, AND (2) deep familiarity based on continuous, ongoing contact before or during medical care.",
+              "Guardian / temporary decision maker exclusion (§57): a court-appointed guardian or temporary decision maker under the Patient's Rights Law has no authority to represent a patient in matters governed by the Dying Patient Act (except where a guardian who is also a close person states the patient's wishes under §5(c)(2)/§14(c)(2), or under minor/ward provisions)."
+            ]
+          },
+          {
+            "title": "Wishes, withholding vs withdrawing, food/fluids and emergencies (§§5, 13–23)",
+            "items": [
+              "Capable dying patient (§§5(a), 15): current explicit wishes govern; advance directives apply only when the patient is BOTH a dying patient AND incapacitated (§§30–31). If a capable dying patient refuses life-prolonging care (chemotherapy, routine drugs, food, fluids), respect the refusal (§15(a)); clinicians must make a reasonable effort to persuade the patient to accept oxygen, food and fluids (even artificially), routine care for concurrent/background illnesses, and palliative care, without forcing them (§15(b)).",
+              "Incapacitated dying patient with significant suffering (§16): once validly determined not to want life prolonged (via advance directives, POA, ethics committee, or — if absent — responsible physician's decision considering an explicit declaration by a close person or a close-person guardian; §5(b)–(c)), withhold treatments tied to the incurable condition (tests, surgery, CPR, ventilation, chemotherapy, radiation, dialysis). Ancillary care (טיפול נלווה — routine care for unrelated/background illnesses, palliative care, AND food and fluids even artificially) MUST NOT be withheld even if previously refused (§16(b)).",
+              "Incapacitated final-stage patient (≤2 weeks) with significant suffering (§17): withhold all medical treatments including ancillary care (food/tube feeding, routine drugs) per the patient's determined wishes; HOWEVER, fluids (even artificially) MUST still be given UNLESS the responsible physician determines that fluids cause suffering or harm to the patient.",
+              "Prohibited acts vs cyclic treatments & timer (§§3, 19–21): active euthanasia (§19), assisted suicide (§20), and stopping a continuous life-sustaining treatment (טיפול רפואי רציף) that may cause death (§21) are prohibited even for a capable patient. It IS permitted not to renew a continuous treatment that stopped unintentionally/lawfully, AND permitted not to renew a cyclic treatment (טיפול רפואי מחזורי — naturally intermittent such as dialysis, OR pre-planned via approved technological means/timer to operate cyclically; §§3, 21).",
+              "Emergencies & palliative care (§18, §23): in a dying patient emergency, treat per Patient's Rights Law §15(3) unless known to have refused (§18(a)); in a final-stage emergency, life-saving treatment may be withheld unless known to want treatment (§18(b)). The responsible physician must ensure all possible palliative care to relieve pain and suffering even if it carries reasonable risk to life (§23(a))."
+            ]
+          },
+          {
+            "title": "Advance directives, Dying-Patient POA and registry (§§30–44)",
+            "items": [
+              "Eligibility & medical explanation (§§30–32, 37(d)): any capable person (aged ≥17, even while healthy) may sign written advance directives (First Schedule) and/or appoint a Dying-Patient POA (Second Schedule; may name a substitute proxy). Before signing advance directives — or a POA referencing specific conditions/treatments — a non-dying person receives medical explanation from a physician or registered nurse; a person already declared a dying patient must receive it from a specialist physician (§32(a)–(b)).",
+              "Witnesses (§§33(a), 38(a)): signed before 2 witnesses with no financial or other personal interest who are not the proxy (one witness may be the medical information provider).",
+              "Validity, expiry and renewal (§§34, 39, 44): valid for 5 years (or shorter if specified) and renewable for additional periods up to 5 years each (Third Schedule); the MoH registry sends reminders at least every 5 years (§44(c)). Expired or non-compliant directives/POA are NOT binding, but the responsible physician MUST review them and may consider them under §5(c)/§14(c) when ascertaining wishes (§34(b), §39(b)).",
+              "Combining, conflict and revocation (§§42–43): later directives or POA supersede earlier ones; revocation uses Fourth Schedule before 2 witnesses (or orally with 1 witness in an emergency in favor of living, §43(b)). If an advance directive and POA conflict without a priority clause, the advance directive prevails — unless the POA was signed significantly later, in which case the institutional committee decides (§42(c))."
+            ]
+          },
+          {
+            "title": "Institutional and National Ethics Committees (§§22, 45–52)",
+            "items": [
+              "Institutional committee (§§45–47): appointed by facility director (with National Committee chair consultation and MoH DG approval) comprising 3 non-treating specialist physicians, 1 non-treating psychiatrist, 1 registered nurse, 1 social worker or clinical psychologist, 1 philosophy/ethics academic, 1 jurist qualified as district judge, and 1 religious representative matching the patient's faith where possible. Quorum: ≥5 members including jurist, 1 physician, and 2 non-physicians; urgent partial panel: ≥3 members (1 physician, 1 nurse/SW/psychologist, 1 academic/jurist/clergy; §45(e), §47(d)).",
+              "Jurisdiction & status quo (§§22, 47): resolves disputes or doubts regarding competence, wish to live, dying/final-stage status, close-person status, unclear directives (§35), proxy challenges (§40), directive-vs-POA priority (§42(c)), minors (§28), and wards (§29). While a dispute is referred to the committee, maintain life using non-continuous treatment if possible (§22).",
+              "National committee (§§50–52): appointed by MoH DG (24 members: 4 from each of 6 disciplines; panels of 6, one from each discipline; all 6 required for validity). Hears institutional-committee deadlocks, exceptional/principled referrals, and appeals of institutional committee decisions (§51)."
+            ]
+          }
+        ],
+        "source": "Israeli Dying Patient Act, 2005 (חוק החולה הנוטה למות, התשס\"ו–2005), §§2–8, 12–23, 30–47, 50–52, 57",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 21,
+            "questionId": "mcq-9356163afe4cd0cf36ad01a6"
+          },
+          {
+            "sitting": "2020",
+            "number": 61,
+            "questionId": "mcq-25977eff884454c1df2ec0a8"
+          },
+          {
+            "sitting": "2020",
+            "number": 64,
+            "questionId": "mcq-5ad0bdc999886ea23dd577f8"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 8,
+            "questionId": "mcq-1491a19270cfe5e385a4c663"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 33,
+            "questionId": "mcq-4f69e7c2f0d4c3517a8f1e6b"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 95,
+            "questionId": "mcq-09467962fb342d44fd6b55fc"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 22,
+            "questionId": "mcq-558754bdd0a7904a5c8cdd50"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 86,
+            "questionId": "mcq-ece2bd90f12d03c630b999f9"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 38,
+            "questionId": "mcq-e72e8a76b8db84bd613defc5"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 37,
+            "questionId": "mcq-a5af01dd00d786e51c85ce5b"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 52,
+            "questionId": "mcq-347194b95c71c6d4fcbb34f4"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 93,
+            "questionId": "mcq-7fbd59a824fc038d8fdb2a37"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 95,
+            "questionId": "mcq-8ceb825522dee040d6bc0a79"
+          }
+        ],
+        "note": "Non-Hazzard Israeli statutory source. Always confirm BOTH thresholds before applying Dying Patient Act directives or POA: (1) formal determination of dying-patient status (≤6 months, incurable) by the responsible physician AND (2) loss of decision-making capacity."
+      },
+      {
+        "title": "Israeli Legal Capacity & Guardianship Law, 1962: Enduring POA & Urgent Activation — not from Hazzard",
+        "mnemonic": "General EPOA = trained lawyer; Medical-only EPOA = any lawyer/MD/RN/SW/psychologist; Urgent hospital = show EPOA + commit to activate + attach confirmation within 5 days",
+        "groups": [
+          {
+            "title": "Enduring POA (ייפוי כוח מתמשך) vs Medical-Only POA (§§32א–32יז)",
+            "items": [
+              "Scope & eligibility (§§32א–32ה, 32יג(ג)): any capable adult (aged ≥18) may appoint one or more individual proxies (aged ≥18, not a corporation, serving ≤3 non-relatives, not paid medical/nursing/social/rehab providers, not the certifying lawyer/clinician; §32ג) for personal matters (includes health unless explicitly excluded), medical-only matters, and/or property matters. Multiple proxies act jointly by default unless specified jointly and severally (§32ד); a substitute proxy may be named (§32ה).",
+              "Execution & witnessing (§32יד, §32טו): a general enduring POA (personal/property) MUST be signed before a lawyer who completed mandatory Guardian General training and has no personal interest (§32יד(א)). A medical-only enduring POA (ייפוי כוח רפואי, Form D / טופס ד') may be signed before ANY lawyer (no special training needed) OR a licensed physician, registered nurse, social worker, or registered psychologist (§32טו(א); MoH/Guardian General 2023 circular, p. 1).",
+              "Deposit & reminders (§32יז, §32כא(ב)): deposit with the Guardian General (האפוטרופוס הכללי) is a prerequisite for activation; an undeposited medical-only POA remains valid for 1 year (and continues if activated within that year; §32יז(ב)). The Guardian General sends reminders every 3 years until activation (§32כא(ב)); if multiple EPOAs cover the same matter, the latest deposited governs (§32יז(ג)).",
+              "Psychiatric exception (§32ו(ג)(2), §32טו(ב)): a medical POA covers community psychiatric care and hospital information; authorizing consent to psychiatric examination, treatment, or hospitalization against the principal's contemporaneous objection requires explicit authorization signed also before a psychiatrist and is capped at 48 hours of hospitalization (invalid if the principal currently has capacity)."
+            ]
+          },
+          {
+            "title": "Standard activation, capacity and patient objection (§§32ח–32י, 32יט–32כ, 32לא)",
+            "items": [
+              "Activation trigger (§32יט(א), §32א): enters into force when the principal ceases to be able to understand the matter (מסוגל להבין בדבר — unable to understand a specific matter and make decisions regarding it), including acute delirium, coma, or severe cognitive/medical incapacity preventing informed consent to an urgent procedure (such as tracheostomy after prolonged ICU ventilation, urgent surgery, or dialysis catheter). Dementia, age, hearing loss, or hospitalization alone do not activate an EPOA if the patient can understand the decision.",
+              "Proof & standard procedure (§32י, §32יט(א),(ג),(ד)): default proof of incapacity is an expert opinion (חוות דעת מומחה), unless the principal set another method in the EPOA (which may NEVER rely on the proxy's sole discretion; §32יט(ג)). Before notifying the Guardian General, the proxy notifies the principal, any named informed person (אדם מיודע), and the relative or facility director where the principal lives (§32יט(ד)). Standard activation requires submitting the proxy's declaration (plus expert opinion if required) to the Guardian General and obtaining formal confirmation (§32י, §32יט(א)(2); typically within ~3 business days). Only property EPOAs may be set to start while the principal still understands (§32יט(ב)).",
+              "Autonomy & contemporaneous objection (§32ח, §32ט, §32כ, §32לא): activation does not strip legal capacity (§32כ). The proxy must consult the principal, explain options simply, follow advance instructions in the EPOA (§32לא), and in a substantive personal or medical matter MUST NOT act against the principal's contemporaneous objection (§32ט(ה), §32לא(ד)(2))."
+            ]
+          },
+          {
+            "title": "Urgent hospital activation without prior Guardian General approval (MoH & Guardian General Circular, 07.08.2023)",
+            "items": [
+              "Exceptional urgent pathway: formal Guardian General activation confirmation remains the standard route (דרך המלך), but in urgent, exceptional hospital cases where immediate medical treatment is needed (e.g., urgent subdural hematoma drainage or limb amputation) and waiting for administrative confirmation is not possible, clinicians may accept the proxy's consent BEFORE Guardian General approval if: (1) relevant treating physicians determine the principal cannot give informed consent, (2) the medical treatment is urgently required, and (3) activating the EPOA aligns with the patient's wishes in the document.",
+              "Required documentation & joint proxies: the proxy must present the EPOA document and commit to act promptly with the Guardian General to obtain formal activation confirmation. If multiple proxies must act jointly, obtain consent and commitment from ALL joint proxies. Document a copy of the EPOA and the commitment in the medical record, and assist the proxy by providing the required medical certificates on the patient's condition.",
+              "Follow-up timeframe: Guardian General confirmation is usually received within 3 business days; after 5 days, attach the formal activation confirmation to the chart OR document the explanation for any delay."
+            ]
+          },
+          {
+            "title": "Relation to the Dying Patient Act, 2005 (§32ו(ב)(5), §32לג)",
+            "items": [
+              "Strict statutory separation: an enduring POA (general or medical-only) does NOT empower a proxy to act or execute advance directives on matters governed by the Dying Patient Act, 2005 (§32ו(ב)(5), §32לג).",
+              "Clinical document selection: for an incapacitated patient who is NOT a dying patient (life expectancy >6 months or acute reversible critical illness such as ICU sepsis needing tracheostomy, acute subdural hematoma, or ischemic limb needing amputation), activate the Enduring POA / Medical POA under the Legal Capacity & Guardianship Law — not a Dying Patient Act directive. Covering both non-terminal and end-of-life care requires signing both documents separately (Guardian General Guide, p. 12)."
+            ]
+          }
+        ],
+        "source": "Israeli Legal Capacity & Guardianship Law, 1962 (חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב–1962), §§32א–32לג; Guardian General Guide (06.07.2021); MoH & Guardian General Circular on Urgent Hospital Activation (07.08.2023)",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 61,
+            "questionId": "mcq-25977eff884454c1df2ec0a8"
+          },
+          {
+            "sitting": "2020",
+            "number": 66,
+            "questionId": "mcq-46770db589a259ce0b35d4b0"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 22,
+            "questionId": "mcq-30ca809d5327e7a3f40fa96f"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 5,
+            "questionId": "mcq-34851c7f12c60ea021445215"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 15,
+            "questionId": "mcq-2420c29631c2ef60e0dcfac5"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 38,
+            "questionId": "mcq-e72e8a76b8db84bd613defc5"
+          }
+        ],
+        "note": "Non-Hazzard Israeli statutory and Ministry of Health source. Confirm whether the patient meets Dying Patient Act criteria (≤6 months incurable) or non-terminal incapacity before choosing between a Dying-Patient POA/directive and an Enduring POA."
       }
     ],
     "8s": [
@@ -1634,6 +1820,38 @@
           "number": 27,
           "questionId": "mcq-d197b64bdd5cccc4cb77d9b4"
         }
+      },
+      {
+        "title": "Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard",
+        "mnemonic": "Chair stand = arms crossed over chest, chair behind; 4-stage balance; Gait speed (+0.1 m/s -> 12% lower mortality, HR 0.88); TUG 3 m",
+        "groups": [
+          {
+            "title": "Mobility testing techniques (2023-Jun Q50 & NEJM 2021)",
+            "items": [
+              "Chair stand test: evaluates lower-limb strength by rising from a chair without pushing off; identified by the chair immediately behind the patient and arms crossed over the chest so the legs perform the work of standing.",
+              "Four-stage balance test: assesses the ability to hold progressively harder standing positions as foot placement changes.",
+              "Gait speed measurement: requires walking a measured distance while the examiner times the walk.",
+              "Timed Up and Go (TUG): timed sequence of standing from a chair, walking 3 meters, turning, returning, and sitting (distinct from a chair rise alone)."
+            ]
+          },
+          {
+            "title": "Clinical impact & age-friendly health systems (James et al. reply, NEJM 2021)",
+            "items": [
+              "Mobility assessment and responding to abnormal findings with appropriate investigations, differential diagnosis, and treatments are equally important; detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and prevent falls, frailty, and death.",
+              "Observational data suggest that a 0.1 m/s improvement in gait speed is associated with a 12% reduction in mortality risk (HR 0.88; 95% CI 0.87–0.90).",
+              "Completing a validated mobility assessment and applying evidence-based treatments are key to individualizing care and quality measures in an age-friendly health system."
+            ]
+          }
+        ],
+        "note": "Facts are drawn strictly from the text-only NEJM 2021 author reply (PMC9671394) and the official 2023-Jun Q50 explanation; video stills from NEJMvcm2009406 are not included in the XML.",
+        "source": "James et al., Mobility Assessment in Older Adults, N Engl J Med 2021 (doi:10.1056/NEJMvcm2009406; reply doi:10.1056/NEJMc2115294)",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 50,
+            "questionId": "mcq-04264ad2870fe33fb2ff62e0"
+          }
+        ]
       }
     ],
     "9s": [
@@ -3096,6 +3314,38 @@
           "number": 97,
           "questionId": "mcq-65c8bffe42c22e000a778db8"
         }
+      },
+      {
+        "title": "Brookdale Statistical Yearbook (65+ in Israel): ED & Hospital Utilization — not from Hazzard",
+        "mnemonic": "ED visits 65+ = 23.3% of all visits, ~2.5x from 65-74 (419.0) to 85+ (1,046.8/1,000), 22.2% 30-day return; 2023 general admissions 369/1,000 (283 to 588 by age), 38.8% of all admissions, internal medicine #1 (44.0%), mean stay 4.7 d (longest: BMT, acute geriatrics, COVID ICU)",
+        "groups": [
+          {
+            "title": "Emergency department visits (Table 2.21 — 2022 MoH data, unchanged across 2025 and 2024 Yearbooks)",
+            "items": [
+              "Share and volume: adults 65+ accounted for 23.3% of all general-hospital ED visits (672.4 thousand of 2,884.2 thousand; excludes childbirth visits; repeat visits by the same person are counted separately).",
+              "Age gradient per 1,000 population: 559.5 overall for 65+ (vs 300.0 general population), rising approximately 2.5-fold with age from 419.0 (ages 65-74) to 712.3 (ages 75-84) to 1,046.8 (ages 85+).",
+              "30-day ED return visits (within 1 month of ED discharge to any general hospital): 22.2% of visits among 65+ (21.1% at 65-74, 22.9% at 75-84, 23.1% at 85+) vs 17.5% in the general population."
+            ]
+          },
+          {
+            "title": "General hospital admissions — 2025 Yearbook (2023 data, printed pp. 133-134, Tables 2.22-2.26) vs cited 2024 Yearbook (2022 data, printed pp. 135-136)",
+            "items": [
+              "Admission rate per 1,000 (discharges excluding obstetrics and intra-hospital transfers, Table 2.22): 369 overall for 65+ in 2023 (vs 126 general population), rising sharply with age from 283 (65-74) to 433 (75-84) to 588 (85+). Changed from cited 2024 Yearbook (2022 data): 377 overall for 65+, rising from 282 (65-74) to 449 (75-84) to 660 (85+). Long-term trend since 2000 (494) is downward, with a sharp 2020 dip (349) and partial rebound remaining below 2019.",
+              "Share of all general hospital admissions (Table 2.23): in 2023, ages 65+ generated 38.8% of all general admissions while representing 12.7% of the population; ages 75+ generated 22.1% of admissions (5.6% of population). Changed from cited 2024 Yearbook (2022 data): 38.2% of admissions for 12.4% of population at 65+, and 20.4% for 5.3% at 75+.",
+              "Most frequent department for 65+ admissions (Table 2.25): internal medicine led at 44.0% in 2023 (followed by general surgery 15.4%, orthopedics 6.3%, urology 4.3%; acute geriatrics accounted for 3.5%). Changed from cited 2024 Yearbook (2022 data): internal medicine was 41.2%. Excluding geriatrics, 65+ share was especially high in COVID-19, vascular surgery, internal medicine, and ophthalmology (Table 2.24; ophthalmology added to narrative in 2025).",
+              "Average length of stay (Table 2.26): 4.7 days across all general departments for 65+ in 2023 (vs 3.7 days general population; general surgery 3.6 days). Longest average stays for 65+ were bone marrow transplant (18.1 days), acute geriatrics (9.8 days), and COVID-19 ICU (6.9 days). Changed from cited 2024 Yearbook (2022 data): 4.9 days overall for 65+ (bone marrow transplant 18.0, acute geriatrics 10.0, COVID-19 ICU 7.9, general surgery 3.4)."
+            ]
+          }
+        ],
+        "note": "Key distinctions: hospital admission rates rise sharply with age rather than staying flat from 65 to 85+; internal medicine (not geriatrics) accounts for the largest share of 65+ admissions; and general surgery does not have the longest stay (bone marrow transplant, acute geriatrics, and COVID-19 ICU are longest).",
+        "source": "Myers-JDC-Brookdale Institute, 65+ in Israel Statistical Yearbook 2025 (printed pp. 133-134, Tables 2.21-2.26) and cited 2024 edition (printed pp. 135-136)",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 24,
+            "questionId": "mcq-c67df43fb4f95364375f911d"
+          }
+        ]
       }
     ],
     "16s": [
@@ -3544,101 +3794,173 @@
         "source": "Hazzard 8e, Table 17-2, printed pages 243–246"
       },
       {
-        "title": "Israeli exam supplement (not in Hazzard 8e): Functional classification & complex nursing criteria",
+        "title": "Israeli MoH Geriatric Functional Classification & Complex Nursing Criteria (Procedure 0.2.1, 2019; Circular 4/2010) — not from Hazzard",
         "mnemonic": "תשוש = walks+continent+partial ADL → רווחה; תשוש נפש = walks+wanders+unsafe 24h; סיעוד מורכב = (סיעודי/תשוש נפש) + PU stg 3–4 / IV / dialysis / tracheostomy",
-        "page": "237",
         "groups": [
           {
-            "title": "Frail (תשוש) vs. Nursing (סיעודי) — partial ADL dependence & Welfare pathway (MoH Procedure 0.2.1)",
+            "title": "Frail (תשוש) vs. Nursing (סיעודי) — partial ADL dependence & Welfare pathway (Procedure 0.2.1, 2019, Defs. 4–5)",
             "items": [
-              "Assess actual post-stabilization or post-rehabilitation function first: an adult who walks independently (with or without a walker), transfers independently, is continent, and is oriented, needing only partial help in bathing/dressing and complex IADLs, is classified as Frail (תשוש) — placement is requested through local municipal Welfare / Ministry of Welfare social services (מחלקה לשירותים חברתיים / משרד הרווחה) or privately (tested: 2025-Jun Q13, 2026-Jun Q96)",
-              "Medical complexity alone does NOT make a mobile, oriented patient Complex Nursing: chronic dialysis 3×/wk (2026-Jun Q96) or deep venous leg ulcers with fibrin and social neglect (2025-Jun Q13) require a medical plan, but without baseline permanent Nursing or Mentally Frail status the patient remains Frail (תשוש); deep venous ulcers are also NOT stage 3–4 pressure injuries",
-              "Standard Nursing (סיעודי) applies to severe, permanent physical ADL dependence or bedbound/wheelchair-dependent status (e.g., bedbound for 2 years or wheelchair-dependent with assisted transfers) without an added complex medical burden (tested: 2023-Jun Q14, 2024-May Q76)",
-              "Do not assign permanent placement classification based on unresolved acute delirium, and a rehabilitation trial is NOT mandatory in every case (assess rehab potential individually; chronic 2-year bedbound status does not require a mandatory rehab trial) (tested: 2020 Q79, 2023-Jun Q14)"
+              "Frail (תשוש, Procedure 0.2.1 Def. 4): a person whose reduced function requires only partial help in daily activities (e.g., walks independently with or without a walker, transfers independently, is continent and oriented, needing partial help in bathing/dressing and complex IADLs) — placement is requested through the municipal Welfare / Social Services department (מחלקה לשירותים חברתיים / משרד הרווחה) or privately",
+              "Medical complexity alone does NOT classify a mobile, oriented Frail patient as Complex Nursing: chronic dialysis 3x/wk or deep venous leg ulcers with fibrin and social neglect require ongoing medical care, but without permanent Nursing or Mentally Frail baseline status the patient remains Frail (תשוש); venous leg ulcers are also NOT stage 3–4 pressure injuries",
+              "Standard Nursing (סיעודי, Procedure 0.2.1 Def. 5): requires BOTH (a) poor health and function from chronic disease or permanent physical/mental impairment needing prolonged skilled medical follow-up in a medical setting AND (b) at least one of: bedbound or wheelchair-bound, incontinent of sphincters, or walking with difficulty only due to pathology/disease complications — without an added complex medical burden",
+              "Temporary decline & rehabilitation trials: never classify a patient permanently as Nursing or Mentally Frail on the basis of temporary functional status such as unresolved acute delirium (Circular 26/2010 §3 Clarification 1); a rehabilitation trial is assessed individually and is NOT mandatory in every case (e.g., chronic 2-year bedbound baseline)"
             ]
           },
           {
-            "title": "Mentally frail (תשוש נפש) vs. Psychiatric disability (נכה נפש) (Procedure 0.2.1; Circular 26/2010)",
+            "title": "Mentally frail (תשוש נפש) vs. Psychiatric disability (נכה נפש) (Procedure 0.2.1, 2019, Defs. 6, 11; Circular 26/2010)",
             "items": [
-              "Mentally frail (תשוש נפש) describes an AMBULATORY adult with chronic cognitive impairment (dementia) causing substantial daily functional impairment and a 24-hour need for guidance and supervision — classic exam features include wandering and getting lost or unable to return to the ward, stove fires, eating spoiled food, and refusing/neglecting bathing and dressing (tested: 2020 Q27, 2022-Jun Q8)",
-              "High-yield exam distractors for תשוש נפש: independent ambulation INCREASES wandering danger rather than excluding dementia placement; a numeric MMSE score alone (e.g., 18/30) does NOT define the ward; bedbound + incontinent + shouting on antipsychotics points to physical Nursing (סיעודי); mere disorientation while cooperative does not prove 24-hour supervision need; acute cognitive worsening with visual hallucinations requires ruling out delirium first (tested: 2020 Q27, 2022-Jun Q8, 2023-Jun Q14)",
-              "Psychiatric disability (נכה נפש) vs. dementia: a person with long-standing schizophrenia who is independent in basic ADLs (BADL), works in sheltered employment, and needs IADL guidance and housing once aging parents can no longer help is classified as נכה נפש — NOT תשוש נפש or תשוש (tested: 2024-Sep Q47)",
-              "Mental health rehabilitation pathway: evaluate eligibility and patient preference for community psychiatric rehabilitation via the Mental Health Rehabilitation Basket committee (וועדת סל שיקום), which can provide supported housing and employment (tested: 2024-Sep Q47)"
+              "Mentally frail (תשוש נפש, Procedure 0.2.1 Def. 6 — for placement in a mentally frail ward): an AMBULATORY patient with significant cognitive decline (memory, orientation, intellect) requiring full help in daily activities (bathing, dressing, eating, toileting/incontinence), mobility guidance, and 24-hour safety supervision — classic manifestations include wandering and getting lost, stove fires, eating spoiled food, and neglecting hygiene",
+              "Key distinctions for תשוש נפש: independent ambulation INCREASES wandering risk rather than excluding mentally frail placement; a numeric MMSE score alone (e.g., 18/30) does NOT define the ward; a bedbound, incontinent patient belongs in standard Nursing (סיעודי) rather than a mentally frail ward; acute confusion or visual hallucinations require ruling out delirium before permanent classification",
+              "Psychiatric disability (נכה נפש, Procedure 0.2.1 Def. 11): a person with daily functional disability due to psychiatric illness — for example, long-standing schizophrenia with independent BADLs and sheltered employment who needs IADL guidance and housing once aging parents can no longer assist is classified as נכה נפש, NOT תשוש נפש or תשוש",
+              "Mental health rehabilitation pathway: evaluate eligibility and patient preference for community psychiatric rehabilitation via the Mental Health Rehabilitation Basket committee (וועדת סל שיקום), which provides supported housing and employment services"
             ]
           },
           {
-            "title": "Complex nursing (סיעודי מורכב) — two-layer rule, pressure injuries & catheters (Circular 4/2010; Procedure 2.3.13)",
+            "title": "Complex nursing (סיעודי מורכב) — two-layer rule, qualifying burdens & exclusions (Procedure 0.2.1 Def. 7; Circular 4/2010 §4–5; Procedure 2.3.13)",
             "items": [
-              "Two-layer requirement for Complex Nursing (סיעודי מורכב): (1) permanent Nursing (סיעודי) or Mentally Frail (תשוש נפש) baseline status, PLUS (2) high medical/nursing care burden requiring skilled staff — such as a stage 3–4 pressure injury, prolonged IV infusion, chronic dialysis, or ongoing tracheostomy care (Circular 4/2010 §4–5; tested: 2023-Jun Q14, 2024-Sep Q58, 2025-Jun Q13, 2026-Jun Q96)",
-              "Findings that do NOT qualify for Complex Nursing on their own: a stage ≤2 pressure injury, an indwelling urinary catheter alone, or chronic bedbound status without added medical burden — all fit a standard Nursing ward (מחלקה סיעודית) (tested: 2023-Jun Q14)",
-              "Step-down after wound improvement: when a previously nursing-ward patient admitted to complex nursing for a stage 3 sacral pressure injury improves (wound becomes superficial, no remaining complex medical burden, near prior wheelchair/assisted-transfer baseline), transfer back to a standard Nursing ward (מחלקה סיעודית); assisted walking practice to maintain mobility can occur in a nursing ward and does not justify inpatient rehabilitation (tested: 2024-May Q76)",
-              "Facility escalation & staging nuance: when a >stage 2 pressure injury develops inside a nursing facility, notify the district health bureau (לשכת הבריאות הנפתית) to decide jointly whether on-site care is feasible or transfer to complex nursing is required (Procedure 2.3.13 §6.5.2); note that clinically a healing stage 3–4 pressure injury retains its original stage in documentation rather than being downstaged"
+              "Two-layer requirement (Circular 4/2010 §4.1–4.3; Procedure 0.2.1 Def. 7): (1) permanent Nursing (סיעודי) or Mentally Frail (תשוש נפש) baseline status, PLUS (2) high medical/nursing care burden requiring skilled staff — specifically: unstable nursing patient needing continuous monitoring (not general hospital), stage 3–4 pressure injury, prolonged IV fluids/medications, qualifying respiratory care, chronic peritoneal or hemodialysis, active malignancy treatment (transfusions, pleural drains, pain control until stabilized, IV meds, chemo/radiotherapy), or repeated blood transfusions >1x/month after workup",
+              "Findings that do NOT qualify for Complex Nursing on their own (Circular 4/2010 §5(א)): a stage 1–2 pressure injury, an indwelling urinary catheter alone, or chronic bedbound status without added complex medical burden — all fit a standard Nursing ward (מחלקה סיעודית)",
+              "Additional Circular 4/2010 §5 exclusions from Complex Nursing: subacute patients who are not permanently nursing/mentally frail (§5(ב)), patients actively undergoing weaning after prolonged ventilation (§5(ג)), any patient with rehabilitation potential (§5(ד)), patients requiring ongoing prolonged mechanical ventilation (§5(ה)), and patients who can be cared for at home (§5(ו))",
+              "Step-down & facility escalation: once a stage 3–4 pressure injury improves to superficial with no remaining complex medical burden and function returns near baseline wheelchair/assisted-transfer status, transfer back to a standard Nursing ward (assisted walking maintenance does not justify inpatient rehabilitation); when a >stage 2 pressure injury develops inside a nursing facility, notify the district health bureau (לשכת הבריאות הנפתית) to decide jointly on on-site care vs. transfer to complex nursing (Procedure 2.3.13 §6.5.2)"
             ]
           },
           {
-            "title": "Airway & ventilation: tracheostomy after weaning vs. chronic ventilation (Circular 4/2010)",
+            "title": "Airway & ventilation: tracheostomy after weaning vs. active weaning & chronic ventilation (Circular 4/2010 §4.3.4, §5(ג, ה); Procedure 0.2.1 Def. 10)",
             "items": [
-              "Ventilator dependence and airway care are distinct criteria under Circular 4/2010: ongoing tracheostomy care (§4.3.4) is listed separately from frequent suctioning burden (§5(ג, ה))",
-              "Tracheostomy after weaning from prolonged mechanical ventilation: a nursing-dependent patient (needs help bathing/dressing, walks only a few steps with walker + aide, urinary incontinence) with a tracheostomy — EVEN WITHOUT needing suctioning — qualifies for Complex Nursing (מחלקה לסיעוד מורכב), NOT a standard nursing or subacute ward (tested: 2024-Sep Q58)",
-              "Chronic Mechanical Ventilation ward (מחלקה למונשמים כרוניים): reserved for patients who still require prolonged mechanical ventilation; once weaned from the ventilator, a tracheostomy alone does not indicate a chronic ventilated ward (tested: 2024-Sep Q58)"
+              "Circular 4/2010 §4.3.4 lists three SEPARATE respiratory criteria for Complex Nursing: (א) ongoing nursing and medical care such as tracheostomy, (ב) non-invasive ventilation without tracheostomy via BiPAP, and (ג) close care with high nursing burden such as inhalations or suctioning >1x/day or blood oxygen monitoring each shift",
+              "Tracheostomy after weaning from prolonged ventilation: a permanently nursing-dependent patient (needs help bathing/dressing, walks only a few steps with walker and aide, urinary incontinence) with a tracheostomy qualifies for Complex Nursing under §4.3.4(א) EVEN WITHOUT needing suctioning — NOT a standard nursing or subacute ward",
+              "Exclusions under Circular 4/2010 §5(ג, ה) & Chronic Mechanical Ventilation (Procedure 0.2.1 Def. 10): patients currently in the weaning process after prolonged ventilation (§5(ג)) or still requiring prolonged mechanical ventilation via machine (§5(ה); transferred from a general hospital after >=1 month and >=3 failed weaning attempts) do NOT belong in Complex Nursing and require a licensed Chronic Mechanical Ventilation ward (מחלקה להנשמה ממושכת)"
             ]
           }
         ],
-        "note": "Israeli national guidelines supplement from Chapter 17 Study/Read notes (NOT part of the US Hazzard 8e textbook). Always check the two-layer rule for complex nursing: permanent Nursing or Mentally Frail dependence MUST be present first before dialysis, stage 3–4 pressure injuries, or tracheostomy triggers סיעודי מורכב.",
-        "source": "Chapter 17 Israeli Context notes (not in Hazzard 8e): MoH Procedure 0.2.1, Circular 4/2010, Circular 26/2010, Procedure 2.3.13",
-        "tested": {
-          "sitting": "2026-Jun",
-          "number": 96,
-          "questionId": "mcq-f236daa600ddb2c31e2d699f"
-        }
+        "note": "Verified against Israeli MoH Procedure 0.2.1 (ed. 5, Nov 2019), Circular 4/2010 (Feb 2010), Circular 26/2010 (Oct 2010), and Procedure 2.3.13 (not part of Hazzard 8e). Always check the two-layer rule for Complex Nursing: permanent Nursing or Mentally Frail status must be present first.",
+        "source": "Israeli MoH Procedure 0.2.1 (2019), Circular 4/2010 (2010), Circular 26/2010 (2010), Procedure 2.3.13",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 27,
+            "questionId": "mcq-08f6970a2d4d053f15197beb"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 8,
+            "questionId": "mcq-e67fa2aa6374604736fbf3dd"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 14,
+            "questionId": "mcq-693f1143542d4d4e9cf87a06"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 76,
+            "questionId": "mcq-ab246d8a80dcfd2a5a047994"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 47,
+            "questionId": "mcq-3743629a1b555477421d2cd9"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 58,
+            "questionId": "mcq-a02930b506592f438ff8cb02"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 13,
+            "questionId": "mcq-ff5dff1131122d86e4378271"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 96,
+            "questionId": "mcq-f236daa600ddb2c31e2d699f"
+          }
+        ]
       },
       {
-        "title": "Israeli exam supplement (not in Hazzard 8e): Placement authority, financing, health-fund duties & community LTC",
+        "title": "Israeli MoH Placement Authority, Financing & Health-Fund Obligations (Circular 26/2010; Circular 4/2009; Procedure 0.4.4; Brookdale 2018) — not from Hazzard",
         "mnemonic": "Hospital geriatrician classifies; ONLY District Geriatrician approves קוד; Chronic vent = Pulm/Resp ICU; Rehab & Complex Nursing = קופ״ח; Brookdale 30.2% welfare vs 16.2% סיעוד",
-        "page": "237",
         "groups": [
           {
-            "title": "Clinical authority to classify status & approve a MoH Code (Circular 26/2010)",
+            "title": "Clinical authority to classify status & approve a MoH Code (Circular 26/2010 §3–4, 2010)",
             "items": [
-              "General hospital discharge workflow: when a patient cannot return home, the ward physician requests the appropriate specialist consultation and involves social work; an internal medicine specialist alone CANNOT determine Nursing (סיעודי) or Complex Nursing (סיעודי מורכב) status (tested: 2020 Q79, 2021-Dec Q42, 2023-Jun Q86)",
-              "Hospital geriatrician authority: a board-certified geriatrician is authorized to determine Nursing (סיעודי), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב) status on behalf of the hospital when no MoH Code is involved, and to recommend Nursing or Mentally Frail status when applying for a Code (tested: 2020 Q79, 2021-Dec Q42, 2022-Jun Q96)",
-              "Ministry of Health Code (קוד) medical eligibility: ONLY a Ministry of Health District Geriatrician (גריאטר מחוזי) can approve medical eligibility for a Nursing or Mentally Frail Code; the hospital geriatrician documents the clinical recommendation and the request is forwarded to the district health bureau (tested: 2020 Q79, 2021-Dec Q42, 2023-Jun Q86)",
-              "Rehabilitation & Chronic Ventilation authority: Rehabilitation (שיקומי) status may be determined by EITHER a geriatrician OR a rehabilitation (PM&R) specialist; Chronic Mechanical Ventilation (מונשם כרוני) EXCEEDS a geriatrician’s authority alone and requires a respiratory ICU and/or pulmonology specialist (מומחה בטיפול נמרץ נשימתי ו/או במחלות ריאה) (tested: 2022-Jun Q96, 2023-Jun Q86)"
+              "General hospital discharge workflow (Circular 26/2010 §4.1–4.6): applies to adult inpatients in a general hospital (not community residents) who cannot return home; the ward physician requests the authorized specialist consultation and involves hospital social work in parallel — an internal medicine specialist alone CANNOT determine Nursing, Complex Nursing, or Rehabilitation status",
+              "Hospital geriatrician vs. District Geriatrician (Circular 26/2010 §3 Table & §4.1): a board-certified geriatrician is authorized to determine Nursing (סיעודי), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב) status on behalf of the hospital when no MoH Code is involved; ONLY a Ministry of Health District Geriatrician (גריאטר מחוזי) can approve medical eligibility for a MoH Code (קוד), after the hospital forwards the recommendation",
+              "Rehabilitation, Subacute & Chronic Ventilation authority (Circular 26/2010 §3 Table): Rehabilitation (שיקומי) may be determined by EITHER a geriatrician OR a rehabilitation (PM&R) specialist; Subacute (תת-אקוטי) may be determined by any treating physician (geriatrician consultation recommended); Chronic Mechanical Ventilation (מונשם כרוני) EXCEEDS a geriatrician's authority and requires a respiratory ICU and/or pulmonology specialist (מומחה בטיפול נמרץ נשימתי ו/או ריאות)",
+              "Dispute resolution & IV return rule (Circular 26/2010 §4.8–4.9, §5.4; Circular 4/2009 §6.8): insurer-hospital disputes for non-rehab patients go to the MoH District Geriatrician (decision within 2 working days, then Head of Geriatrics Division); rehab disputes go either to an inpatient rehabilitation assessment or a mutually agreed geriatrician/PM&R second opinion; a nursing resident needing continued IV therapy may return to their original nursing facility ONLY if it holds MoH authorization for acute IV therapy"
             ]
           },
           {
-            "title": "Institutional financing matrix — who pays for each framework (MoH Brochure & Classification Table)",
+            "title": "Institutional financing matrix & rehabilitation timelines (MoH Financing Brochure; Circular 4/2009)",
             "items": [
-              "Nursing (סיעודי) and Mentally Frail (תשוש נפש) under MoH Code: medical-functional classification precedes financial means testing, which assesses income and financial documents of BOTH the patient (and spouse) AND adult children to set family copayment (tested: 2020 Q85)",
-              "Inpatient Rehabilitation (מחלקה שיקומית): funded by the Health Fund (קופת חולים) with NO daily patient or family copayment (tested: 2020 Q85)",
-              "Complex Nursing (מחלקה לסיעוד מורכב): responsibility of the Health Fund (קופת חולים) under its applicable copayment rules — NOT funded by the Ministry of Health (tested: 2020 Q85)",
-              "Frail (מחלקה לתשושים / מעון לזקנים): placement assistance is through the local authority Welfare / Social Services department (אגף הרווחה ברשות המקומית / משרד הרווחה) or private pay — NOT shared with the district health bureau (tested: 2020 Q85, 2026-Jun Q96)"
+              "Nursing (סיעודי) and Mentally Frail (תשוש נפש) under MoH Code: medical-functional classification precedes financial means testing, which assesses income and financial documents of BOTH the patient (and spouse) AND adult children to set family copayment",
+              "Inpatient Rehabilitation (מחלקה שיקומית, Circular 4/2009 §4.1, §6.5–6.6, §7, §9.2): funded by the Health Fund (קופת חולים) under the National Health Insurance Law with NO daily patient/family copayment; hospital notifies insurer >=2 working days before discharge and insurer responds within 2 working days; mandatory inpatient rehab indications include FIM <75 or Barthel <16 post-stroke, non-weight-bearing (unless consented to optimal community rehab), or inadequate home support; minimum inpatient stay is >=14 days orthopedic and >=25 days neurologic unless justified shorter",
+              "Complex Nursing (מחלקה לסיעוד מורכב): responsibility of the Health Fund (קופת חולים) under its applicable copayment rules — NOT funded by the Ministry of Health",
+              "Frail (מחלקה לתשושים / מעון לזקנים): placement assistance is through the local municipal Welfare / Social Services department (אגף הרווחה ברשות המקומית / משרד הרווחה) or private pay — NOT funded via the district health bureau"
             ]
           },
           {
             "title": "Health-fund (קופת חולים) obligations for institutionalized residents (Procedure 0.4.4; Circular 8/2011)",
             "items": [
-              "Retained health-basket rights: residing in a geriatric nursing hospital or mentally-frail ward does NOT cancel membership in the patient’s health fund (קופת חולים); facility staff provide daily care, issue referrals, and assist in coordinating rights with the health fund (tested: 2022-Jun Q58, 2023-Jun Q90)",
-              "Medications, specialist consultations & catheter supplies: for a resident in a mentally-frail ward with urinary retention started on Duodart, needing Foley drainage bags/basket consumables and a urology visit, the Health Fund (קופת חולים) funds ALL THREE — NOT the facility or family privately (tested: 2023-Jun Q90)",
-              "Personal medical devices — hearing aids: a resident in a geriatric nursing hospital who needs a hearing aid is funded by the Health Fund (קופת חולים) per health-basket eligibility (explicitly listed in Procedure 0.4.4 §4.2.5 and §6) — NOT by the Ministry of Health, the nursing facility, or the family solely due to institutional residence (tested: 2022-Jun Q58)"
+              "Retained health-basket rights: residing in a geriatric nursing hospital or mentally frail ward does NOT cancel membership in the resident's health fund (קופת חולים); facility staff deliver daily care, issue referrals, and assist in coordinating rights with the health fund",
+              "Medications, specialist consultations & catheter supplies: for a resident in a mentally frail ward with urinary retention started on Duodart who needs Foley drainage bags/basket consumables and a urology consultation, the Health Fund (קופת חולים) funds ALL THREE — NOT the facility or family privately",
+              "Personal medical devices — hearing aids: a resident in a geriatric nursing hospital who needs a hearing aid is funded by the Health Fund (קופת חולים) according to health-basket eligibility (Procedure 0.4.4 §4.2.5 and §6) — NOT by the Ministry of Health, the nursing facility, or the family solely because of institutional residence"
             ]
           },
           {
             "title": "Community LTC nursing benefit (גמלת סיעוד) & Brookdale 2018 historical figures",
             "items": [
-              "National Insurance LTC benefit (ביטוח לאומי — גמלת סיעוד): for residents at or above retirement age living in the community who need ADL help or supervision and meet residence, income, and eligibility criteria; can be tailored as services, cash, or a permitted combination, and does NOT finance stays in nursing or mentally-frail wards",
-              "Brookdale 2018 historical figure (65+ in Israel): 30.2% (~283,200 older adults; exam answer ~30%) were registered with municipal social services departments (מחלקות לשירותים חברתיים) — a SEPARATE indicator from LTC nursing benefit eligibility (tested: 2020 Q89)",
-              "Brookdale 2018 distractor traps (2020 Q89): LTC nursing benefit (חוק סיעוד) eligibility was reported at 16.2% in the eligible community age group (NOT 42%), roughly ~2% resided in institutional settings overall (NOT 8% in nursing/mentally-frail facilities), and 4.9% received the cold-region heating grant (NOT 1%)"
+              "National Insurance LTC benefit (ביטוח לאומי — גמלת סיעוד): for community-dwelling residents at or above retirement age who need ADL help or supervision and meet residence, income, and eligibility criteria; may be provided as services, cash, or a permitted combination, and does NOT finance stays in nursing or mentally frail wards",
+              "Brookdale 2018 historical figure (65+ in Israel): 30.2% (~283,200 older adults, rounded to ~30%) were registered with municipal social services departments (מחלקות לשירותים חברתיים) — a SEPARATE indicator from LTC nursing benefit eligibility",
+              "Other Brookdale 2018 benchmarks: LTC nursing benefit (חוק סיעוד) eligibility was 16.2% in the eligible community age group (not 42%), roughly ~2% resided in institutional settings overall (not 8% in nursing/mentally frail facilities), and 4.9% received the cold-region heating grant (not 1%)"
             ]
           }
         ],
-        "note": "Israeli national guidelines supplement from Chapter 17 Study/Read notes (NOT part of the US Hazzard 8e textbook). Brookdale 2018 figures (30.2% social services registration vs. 16.2% LTC benefit) are historical survey benchmarks tested in 2020 Q89 and measure two distinct indicators.",
-        "source": "Chapter 17 Israeli Context notes (not in Hazzard 8e): MoH Circular 26/2010, Procedure 0.4.4, Circular 8/2011, MoH Financing Brochure, BTL, Brookdale 2018",
-        "tested": {
-          "sitting": "2023-Jun",
-          "number": 86,
-          "questionId": "mcq-971cda5e21170c33b0d0b53a"
-        }
+        "note": "Verified against Israeli MoH Circular 26/2010 (Oct 2010), Circular 4/2009 (Jan 2009), Procedure 0.4.4, Circular 8/2011, MoH Financing Brochure, BTL, and Brookdale 2018 (not part of Hazzard 8e). Brookdale 2018 figures (30.2% social services registration vs. 16.2% LTC benefit) are historical survey benchmarks measuring two distinct indicators.",
+        "source": "Israeli MoH Circular 26/2010 (2010), Circular 4/2009 (2009), Procedure 0.4.4, Circular 8/2011, MoH Financing Brochure, BTL, Brookdale 2018",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 79,
+            "questionId": "mcq-64017e896e68192670a11fe2"
+          },
+          {
+            "sitting": "2020",
+            "number": 85,
+            "questionId": "mcq-9af80dd50d3021366172470f"
+          },
+          {
+            "sitting": "2020",
+            "number": 89,
+            "questionId": "mcq-265a3f4cda33cedc748cb1e7"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 42,
+            "questionId": "mcq-914ae4da60a23fa3609f9656"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 58,
+            "questionId": "mcq-f5025ceee46f239e675bf3b4"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 96,
+            "questionId": "mcq-ddef9cf1f78256b78075c984"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 86,
+            "questionId": "mcq-971cda5e21170c33b0d0b53a"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 90,
+            "questionId": "mcq-4b44b39c5b0c8af6453401f9"
+          }
+        ]
       }
     ],
     "18s": [
@@ -4543,6 +4865,118 @@
         ],
         "note": "SPRINT showed lower all-cause mortality with systolic BP <120 mmHg in high-risk adults (eg, >75 years), but applying intensive targets without weighing frailty, falls, and setting can cause harm (p. 307).",
         "source": "Hazzard 8e, Table 22-3, printed pages 307–309, 315"
+      },
+      {
+        "title": "AGS Beers Criteria 2023 & 2025 Safer Alternatives (updating 2019) — not from Hazzard",
+        "mnemonic": "Avoid initial warfarin/rivaroxaban, primary-prevention aspirin, all sulfonylureas, benzos/Z-drugs, strong anticholinergics, >=3 CNS drugs (incl SMRs), PPIs >8 wk; prefer apixaban, CBT-I, non-SU diabetes drugs",
+        "groups": [
+          {
+            "title": "2023 AGS Beers Criteria — Table 2 (Avoid in most older adults) & Box 1 anticoagulants",
+            "items": [
+              "Anticoagulants (Box 1, Table 2, pp. 2057–2058, 2064): avoid starting warfarin as initial therapy for nonvalvular AF or VTE unless DOACs are contraindicated or inaccessible (long-term users with well-controlled INR >70% TTR may continue); avoid rivaroxaban for long-term NVAF/VTE in favor of safer DOACs such as apixaban (higher major and GI bleeding with rivaroxaban; once-daily adherence is a special exception); use dabigatran with caution (Table 4)",
+              "Aspirin for primary prevention (Table 2, p. 2057): avoid initiating aspirin for primary prevention of cardiovascular disease; consider deprescribing in older adults already taking it for primary prevention (secondary prevention in established CVD remains indicated)",
+              "Cardiovascular agents (Table 2, pp. 2058–2059): avoid clonidine as first-line hypertension therapy (CNS effects, bradycardia, orthostatic hypotension; avoid other central alpha-agonists for HTN); avoid non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) for HTN; avoid immediate-release nifedipine; avoid amiodarone first-line for AF unless HF or substantial LVH; avoid digoxin first-line for AF or HF and avoid doses >0.125 mg/day (use caution withdrawing in HFrEF)",
+              "Sulfonylureas and sliding-scale insulin (Table 2, p. 2061): avoid ALL sulfonylureas (short- and long-acting: glipizide, gliclazide, glimepiride, glyburide/glibenclamide) as first- or second-line monotherapy or add-on (higher CV events, all-cause mortality, and hypoglycemia; if barriers require a sulfonylurea, choose short-acting glipizide over long-acting glyburide/glimepiride); avoid sliding-scale short/rapid-acting insulin without concurrent basal or long-acting insulin",
+              "CNS and anticholinergics (Table 2, pp. 2057, 2059–2060, 2063): avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine; exception: acute severe allergy), strong anticholinergic antidepressants (amitriptyline, nortriptyline, imipramine, clomipramine, desipramine, doxepin >6 mg/day, paroxetine; low-dose doxepin <=6 mg/day has placebo-like safety), antiparkinsonian anticholinergics (benztropine, trihexyphenidyl), antipsychotics (except FDA-approved schizophrenia, bipolar disorder, Parkinson disease psychosis, adjunctive MDD, or short-term antiemetic; avoid for dementia/delirium unless documented nonpharmacologic options failed and/or substantial harm to self/others, with periodic deprescribing attempts), benzodiazepines (all; exceptions: seizures, REM sleep behavior disorder, benzo/ethanol withdrawal, severe GAD, periprocedural anesthesia), Z-drugs (zolpidem, eszopiclone, zaleplon), barbiturates, and musculoskeletal skeletal muscle relaxants (cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine; excludes spasticity drugs baclofen/tizanidine)",
+              "GI, pain, and endocrine (Table 2, pp. 2061–2063): avoid scheduled PPIs >8 weeks unless high-risk (chronic NSAIDs or oral steroids), erosive esophagitis, Barrett esophagus, pathologic hypersecretion, or failed discontinuation/H2RA trial (risks: C. difficile, bone loss/fractures, pneumonia, GI malignancies); avoid metoclopramide except gastroparesis <=12 wk; avoid chronic oral non-COX-2 NSAIDs (and short-term scheduled NSAIDs with steroids, anticoagulants, or antiplatelets) without gastroprotection; avoid indomethacin, ketorolac, meperidine, oral mineral oil, megestrol, desmopressin for nocturia, and initiating systemic (oral/transdermal) estrogens (low-dose intravaginal estrogen is acceptable for vaginal symptoms or recurrent UTIs)"
+            ]
+          },
+          {
+            "title": "2023 AGS Beers Criteria — Tables 3–7 (Disease interactions, Caution, DDIs, Renal, Anticholinergics)",
+            "items": [
+              "Table 3 drug-disease interactions (pp. 2065–2067): Heart failure — avoid cilostazol and dextromethorphan-quinidine, avoid diltiazem/verapamil in HFrEF, avoid NSAIDs/COX-2/pioglitazone/dronedarone in symptomatic HF (caution if asymptomatic); Syncope — avoid AChEIs, non-selective peripheral alpha-1 blockers, tertiary TCAs, chlorpromazine/olanzapine; Delirium — avoid anticholinergics, antipsychotics, benzodiazepines, oral/parenteral corticosteroids, H2RAs (cimetidine, famotidine, nizatidine), Z-drugs, and all opioids; Dementia — avoid anticholinergics, chronic/persistent PRN antipsychotics, benzos, Z-drugs; Falls/fractures — avoid anticholinergics, SSRIs/SNRIs/TCAs, antiepileptics (except seizures/mood), antipsychotics, benzos (shorter-acting not safer), Z-drugs, opioids (except severe acute pain); Parkinson disease — avoid metoclopramide, prochlorperazine, promethazine, and antipsychotics EXCEPT clozapine, pimavanserin, quetiapine",
+              "Table 4 use with caution (p. 2068): dabigatran (higher GI/major bleeding vs apixaban); prasugrel and ticagrelor especially >=75 y (consider 5 mg prasugrel); SIADH/hyponatremia agents — mirtazapine, SSRIs, SNRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol (monitor sodium closely when starting or changing doses); dextromethorphan-quinidine; TMP-SMX with ACEI/ARB/ARNI and decreased CrCl (hyperkalemia); SGLT2 inhibitors (monitor for urogenital infections especially women in month 1, and euglycemic diabetic ketoacidosis)",
+              "Table 5 drug-drug interactions (pp. 2070–2071): avoid >=3 CNS-active drugs from antiepileptics (including gabapentinoids), antidepressants (TCAs/SSRIs/SNRIs), antipsychotics, benzodiazepines, Z-drugs, opioids, and skeletal muscle relaxants; avoid opioids + benzodiazepines (overdose/respiratory depression) and opioids + gabapentin/pregabalin (except cross-tapering or opioid-sparing with caution); avoid >=2 anticholinergics; avoid >=2 RAS inhibitors or RAS inhibitor + K-sparing diuretic in CKD Stage >=3a; avoid lithium + ACEI/ARB/ARNI or loop diuretic; avoid phenytoin + TMP-SMX; avoid theophylline + cimetidine or ciprofloxacin; avoid warfarin + amiodarone, ciprofloxacin, macrolides (excluding azithromycin), TMP-SMX, or SSRIs (monitor INR closely if co-prescribed)",
+              "Table 6 renal thresholds (pp. 2072–2073) & Table 7 strong anticholinergics (p. 2074): levetiracetam <=80 (reduce); baclofen eGFR <60 (avoid — encephalopathy); gabapentin/pregabalin <60 (reduce); dofetilide <60 (reduce 20–59, avoid <20); H2RAs cimetidine/famotidine/nizatidine <50 (reduce); rivaroxaban <50 (reduce 15–50 per label, avoid <15); edoxaban 15–50 (reduce, avoid <15 or >95); CrCl <30 avoid — nitrofurantoin, dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, all NSAIDs, probenecid, ER tramadol; CrCl <30 reduce — ciprofloxacin, enoxaparin, IR tramadol, colchicine, TMP-SMX (reduce 15–29, avoid <15); Table 7 advises caution for all bladder antimuscarinics (oxybutynin has the strongest evidence for adverse cognitive effects)"
+            ]
+          },
+          {
+            "title": "2025 AGS Beers Safer Alternatives (companion paper to 2023 Beers)",
+            "items": [
+              "Insomnia & anxiety (Table 3, pp. 9–10, 18–19): CBT-I (in-person or digital) is first-line for chronic insomnia (sleep hygiene alone is ineffective); if CBT-I fails, safer short-term options are low-dose doxepin (<=6 mg), dual orexin receptor antagonists (daridorexant, lemborexant, suvorexant), or ramelteon; insufficient evidence for trazodone, mirtazapine, or melatonin; for anxiety, psychotherapy first-line, then escitalopram, sertraline, venlafaxine, duloxetine, or buspirone",
+              "Diabetes & weight loss (Table 1, pp. 6, 18): instead of sulfonylureas, maximize tolerated metformin first-line, then SGLT2 inhibitors (HF/ASCVD/CKD), GLP-1 receptor agonists (obesity/ASCVD/CKD), or DPP-4 inhibitors; replace sliding-scale insulin with basal insulin (plus preprandial bolus if needed); instead of megestrol for involuntary weight loss, use feeding assistance, review appetite-suppressing drugs, appealing foods, social support, and calorie-dense supplements (consider mirtazapine only if depressed)",
+              "Pain, GERD, delirium/BPSD, & GU (Tables 1–5, pp. 4–17): for chronic pain, nonpharmacologic care first (exercise, PT, CBT), then acetaminophen, topical NSAIDs (diclofenac gel), capsaicin, or lidocaine for nociceptive pain, and SNRIs or gabapentinoids (never combined with opioids) for neuropathic pain; for GERD, lifestyle measures, alginate for breakthrough (separate other meds by 2 h), and nighttime H2RAs instead of PPIs >8 wk; for delirium, multicomponent nonpharmacologic care (AGS CoCare: HELP) with no routine drug therapy; for BPSD, evaluate reversible triggers and nonpharmacologic care first; for OAB/GSM/recurrent UTI, prefer beta-3 agonists over bladder antimuscarinics and low-dose vaginal estrogen first-line for recurrent UTIs in older women; for allergic rhinitis/pruritus, prefer 2nd/3rd-generation antihistamines (fexofenadine least sedating), nasal sprays, or emollients"
+            ]
+          },
+          {
+            "title": "What Changed from 2019 AGS Beers Criteria to 2023 AGS Beers Criteria",
+            "items": [
+              "Anticoagulants (2019 -> 2023): warfarin added to Table 2 (avoid initiating for NVAF/VTE); rivaroxaban moved from Table 4 (use with caution >=75 y in 2019) to Table 2 (avoid for long-term NVAF/VTE in 2023); apixaban CrCl <25 mL/min restriction removed from Table 6 given ESRD safety data; dabigatran retained in Table 4 caution",
+              "Aspirin & sulfonylureas (2019 -> 2023): aspirin for primary prevention moved from Table 4 (caution >=70 y for CVD and colorectal cancer in 2019) to Table 2 (avoid initiating for primary CVD prevention in older adults; consider deprescribing in current users); sulfonylureas expanded from long-acting only (chlorpropamide, glimepiride, glyburide in 2019) to ALL sulfonylureas (including short-acting glipizide and gliclazide) as first- or second-line therapy in 2023",
+              "CNS, delirium, falls, & DDIs (2019 -> 2023): all opioids added to Table 3 Delirium (replacing meperidine-only mention in 2019; H2RAs cimetidine/famotidine/nizatidine remain in Delirium while ranitidine was removed due to US market withdrawal — note H2RAs were removed from Dementia in 2019, not Delirium); anticholinergics added to Table 3 Falls/fractures; skeletal muscle relaxants added to Table 5 >=3 CNS-active drugs (evidence raised to High); lithium + ARBs/ARNIs and warfarin + SSRIs added to Table 5; antipsychotic rationale adds dementia-independent mortality risk, expands FDA-approved exceptions to Parkinson disease psychosis and adjunctive MDD, and advises periodic deprescribing attempts",
+              "Cardiovascular, renal, Table 4, & Table 8 removals (2019 -> 2023): ticagrelor and SGLT2 inhibitors added to Table 4 caution; dextromethorphan-quinidine added to Table 3 Heart failure; baclofen (avoid if eGFR <60 mL/min) added to Table 6 and NSAIDs <30 mL/min moved from Table 3 to Table 6; PPI rationale adds pneumonia and GI malignancies; Table 8 removed low-use/unmarketed US drugs (e.g., chlorpropamide, methyldopa, reserpine, ranitidine, rosiglitazone) from Tables 2–7 while explicitly stating they remain PIMs per the 2019 criteria"
+            ]
+          }
+        ],
+        "note": "Beers Criteria identify potentially inappropriate medications (not absolute contraindications), do not apply to hospice or end-of-life care, and should guide shared decision-making alongside safer nonpharmacologic and pharmacologic alternatives.",
+        "source": "2023 AGS Beers Criteria (J Am Geriatr Soc. 2023;71:2052–2081), 2025 AGS Beers Alternatives Panel (J Am Geriatr Soc. 2025;1–21), updating 2019 AGS Beers Criteria (J Am Geriatr Soc. 2019;67:674–694)",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 10,
+            "questionId": "mcq-a542a3a627e208dabd1e6265"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 76,
+            "questionId": "mcq-1003c2e78dcf195a31c9d5a2"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 84,
+            "questionId": "mcq-2d928ababba95770cc9cd5c7"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 21,
+            "questionId": "mcq-13327a29535d18ffb684c32a"
+          },
+          {
+            "sitting": "2020",
+            "number": 19,
+            "questionId": "mcq-96e73d093ad671f5ad7ae40e"
+          }
+        ]
+      },
+      {
+        "title": "AGS Choosing Wisely 2014 (Ten Things Physicians and Patients Should Question) — not from Hazzard",
+        "mnemonic": "No tubes/antipsychotics/restraints in dementia-delirium; no HbA1c <7.5, benzos, ASB antibiotics, unassessed ChEIs, blind cancer screening, appetite drugs, or unreviewed Rx",
+        "groups": [
+          {
+            "title": "Items 1–5 (released February 21, 2013)",
+            "items": [
+              "1. Percutaneous feeding tubes in advanced dementia: do not recommend; offer oral assisted hand-feeding instead — at least as good for death, aspiration pneumonia, functional status, and comfort, whereas tube feeding is associated with agitation, increased physical and chemical restraints, and worsening pressure ulcers",
+              "2. Antipsychotics for BPSD: do not use as first choice — provide limited benefit with serious harms including stroke and premature death; limit to cases where nonpharmacologic measures have failed and the patient poses an imminent threat to self or others",
+              "3. Tight glycemic control (HbA1c <7.5%): avoid using medications to achieve HbA1c <7.5% in most adults aged 65 and older — tight control consistently increases hypoglycemia without proven benefit; reasonable targets are 7.0%–7.5% (healthy, long life expectancy), 7.5%–8.0% (moderate comorbidity, life expectancy <10 y), and 8.0%–9.0% (multiple morbidities, shorter life expectancy)",
+              "4. Benzodiazepines and sedative-hypnotics: do not use as first choice for insomnia, agitation, or delirium — motor vehicle accidents, falls, and hip fractures leading to hospitalization and death can more than double; reserve for alcohol withdrawal/delirium tremens or severe generalized anxiety disorder unresponsive to other therapies",
+              "5. Antimicrobials for asymptomatic bacteriuria: do not treat bacteriuria in older adults unless specific urinary tract symptoms are present — no benefit and increased adverse antimicrobial effects (exception: screen and treat before urologic procedures where mucosal bleeding is anticipated)"
+            ]
+          },
+          {
+            "title": "Items 6–10 (released February 27, 2014)",
+            "items": [
+              "6. Cholinesterase inhibitors in dementia: do not prescribe without periodic assessment for perceived cognitive benefits and adverse GI effects — discuss cognitive, functional, and behavioral goals beforehand alongside nonpharmacologic care; consider discontinuing if goals are not attained after a reasonable trial (e.g., 12 weeks); benefits beyond 1 year are not well established",
+              "7. Cancer screening (breast, colorectal, PSA prostate): do not recommend without considering life expectancy and risks of testing, overdiagnosis, and overtreatment — about 1,000 screened to prevent 1 breast or colorectal cancer death in 10 years (1,055 screened and 37 treated to avoid 1 prostate cancer death in 11 years); patients with life expectancy <10 years face immediate harms with little chance of benefit",
+              "8. Appetite stimulants and high-calorie supplements for anorexia/cachexia: avoid prescription appetite stimulants or high-calorie supplements; instead optimize social supports, provide feeding assistance, and clarify goals — supplements raise weight without improving QoL, mood, function, or survival; megestrol increases thrombosis, fluid retention, and death (1 in 12 gains weight, 1 in 23 dies); mirtazapine lacks evidence for appetite/weight gain without depression",
+              "9. Prescribing without drug regimen review: do not prescribe a medication without conducting a drug regimen review — identifies high-risk drugs, interactions, drugs continued beyond indication, unnecessary drugs, and underuse; annual medication review is a quality indicator in vulnerable older adults",
+              "10. Physical restraints in hospitalized older adults with delirium: avoid physical restraints for behavioral symptoms — little evidence of effectiveness, worsens agitation and delirium, and causes serious injury or death; use restraint-free care (treat causes of discomfort, try reorientation once only, hide unnecessary IVs/monitors, avoid short-term memory questions, frequent family contact, continuous observation); reserve only as a very last resort and discontinue as early as possible"
+            ]
+          }
+        ],
+        "note": "Hazzard Chapter 22 cites the glycemic-target recommendation (p. 315); the full AGS Choosing Wisely Ten Things list spans feeding, BPSD, delirium, polypharmacy, cancer screening, and anorexia across geriatric care.",
+        "source": "American Geriatrics Society, Choosing Wisely: Ten Things Physicians and Patients Should Question (2013–2014)",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 42,
+            "questionId": "mcq-0763892c4fe5cc16609cece1"
+          },
+          {
+            "sitting": "2020",
+            "number": 92,
+            "questionId": "mcq-5f5bd52885b3e44f366df72b"
+          }
+        ]
       }
     ],
     "23s": [
@@ -5220,6 +5654,128 @@
         ],
         "note": "",
         "source": "Hazzard 8e, Table 26-5, printed pages 366–368"
+      },
+      {
+        "title": "Israeli Guardianship, Supported Decision-Making, Temporary Decision-Maker & Urgent Enduring POA (MoH / Justice Ministry) — not from Hazzard",
+        "mnemonic": "Least-restrictive ladder: Capable patient -> Supporter (assists, NEVER decides) -> Enduring POA (trained lawyer; medical-only by MD/SW/psych/RN/any lawyer) -> Temporary Decision-Maker (6 mo, urgent care, SW + director) -> Court Guardian (5 specialist fields certify)",
+        "groups": [
+          {
+            "title": "Medical guardianship & specialist certificate (MoH Circular 10/2006; Legal Capacity Law §§33–33A)",
+            "items": [
+              "Before requesting guardianship, rule out reversible acute confusion (e.g., delirium/uremia) and verify no deposited enduring POA or less-restrictive alternative exists; under §33A the court will not appoint a guardian if a deposited enduring POA covers the matter or a less-restrictive tool (such as supported decision-making) suffices.",
+              "Circular 10/2006 governs non-urgent guardianship in long-term/institutional care (urgent tracks are handled separately); the institutional or district health office social worker coordinates the filing, and a caring relative is preferred over a guardianship corporation.",
+              "Five specialist fields may issue the medical certificate (Annex 1, §9.3.1): geriatrics, psychiatry, neurology, family medicine, or internal medicine (preferably in the specialty relevant to the underlying illness and familiar with the patient).",
+              "Certificate contents (§9.3.2): plain Hebrew understandable to non-physicians, English and Hebrew diagnosis, history and exam, cognitive/behavioral status (concentration, orientation to time and place), urgency and risk of delay, patient insight, recommended duration, and recommendations."
+            ]
+          },
+          {
+            "title": "Temporary medical decision-maker (Patient's Rights Law §§14A–14C, 2024; MoH Directive 15.02.2024)",
+            "items": [
+              "2024 statutory alternative to urgent court guardianship for an adult needing urgent medical treatment (excluding psychiatric hospitalization/ward, and distinct from §15(3) life-threatening emergency care by 3 physicians) who cannot give informed consent even with accessibility accommodations.",
+              "Workflow: a specialist physician at the treating institution certifies urgency and incapacity; the institution's social worker verifies no active medical guardian or active POA, obtains the candidate's written declaration (Annex A), and secures written approval (Annex B) from the institution director or designee (in an HMO, the district physician or designee).",
+              "Who receives temporary approval (§14B): if a deposited enduring POA (not yet confirmed active) or advance guardianship directive (§35A) exists, approval goes to the named person (while guiding them to complete activation with the Guardian General). Otherwise, statutory family priority applies: spouse -> adult child -> parent -> adult sibling (family may agree on one or more acting jointly or jointly-and-severally, or depart from priority with consent of higher and same-tier relatives; family disagreement requires court referral).",
+              "Validity and safeguards: valid for 6 months across hospital and community treatments, provided clinicians re-verify incapacity before every treatment and reassess capacity before discharge; 24-hour freeze on notice of intent to petition a court; expires automatically upon court filing, guardian appointment, or enduring POA activation."
+            ]
+          },
+          {
+            "title": "Enduring Power of Attorney (EPOA) & medical-only POA (Legal Capacity Law §§32A–32LG; Justice Ministry Guide)",
+            "items": [
+              "General, financial, or personal EPOA (§32יד): adult principal (age 18+) with capacity must sign before a lawyer who completed mandatory Guardian General training and has no personal interest; neither the drafting lawyer nor paid medical/social/nursing/rehabilitation/housing providers (unless a relative for housing) may serve as agent. Deposit with the Guardian General is mandatory for validity (§32יז(א)), free of charge, with 3-year reminders until activation.",
+              "Medical-only enduring POA (Form D, §32טו): may be executed before any lawyer (special training not required) OR a licensed physician, social worker, registered psychologist, or registered nurse (one qualified professional suffices, plus agent's signed consent). If NOT deposited with the Guardian General, it remains valid for 1 year (and continues if activated within that year, §32יז(ב)).",
+              "Exclusions and limits: does NOT cover Dying Patient Act 2005 directives (requires a separate form, §32ו(ב)(5)); psychiatric hospitalization or treatment against contemporaneous objection requires explicit authorization signed also before a psychiatrist (valid up to 48 hours of admission, §32ו(ג)(2)); for substantial medical/personal matters an agent cannot override the principal's current objection (§32ט(ה)); multiple agents act jointly by default unless jointly-and-severally is specified.",
+              "Standard activation (§32יט): takes effect when the principal ceases to understand the matter; default trigger is an expert medical opinion unless the principal specified another method, and NEVER the agent's sole discretion. Agent must notify the principal and designated informed persons (plus caregiver or facility director if applicable) and submit a declaration to the Guardian General for confirmation. (Property EPOA only may optionally start immediately as a regular agency until incapacity.)"
+            ]
+          },
+          {
+            "title": "Urgent hospital activation of enduring POA (Joint MoH & Guardian General Directive, 07.08.2023)",
+            "items": [
+              "Always assess the patient first: if the patient can understand and consent to the procedure, the patient decides even when an enduring POA exists.",
+              "Standard activation via Guardian General confirmation usually takes up to 3 business days; in exceptional urgent hospital cases where treatment cannot wait, clinicians may rely on the named agent's consent immediately if treating physicians determine the patient lacks capacity, the procedure is urgently needed, and activation matches the patient's wishes in the EPOA.",
+              "Required documentation: agent presents the EPOA and signs a written commitment to promptly obtain formal activation from the Guardian General (if multiple agents act jointly, all must consent and sign); file a copy of the EPOA and commitment in the chart, supply needed medical certificates, and after 5 days attach Guardian General confirmation or document the reason for delay."
+            ]
+          },
+          {
+            "title": "Supported decision-making (Legal Capacity Law §67ב; Justice Ministry Supporter Guide)",
+            "items": [
+              "Court-appointed supporter for an adult who has difficulty deciding alone but CAN make decisions with tailored support (plain language, accessibility accommodations, mediation).",
+              "Permitted roles (§67ב(א)–(ב)): obtain information from institutions on the person's behalf, explain information, alternatives, and consequences in plain language, help communicate the person's choices to third parties, and carry out authorized actions at the person's request to implement decisions the person has already made.",
+              "Absolute statutory boundary (§67ב(ג)): a supporter NEVER makes decisions for the person and cannot sign informed consent for surgery or make new medical/financial decisions as a surrogate.",
+              "If progressive dementia renders the person unable to decide even with support, the supporter cannot informally expand authority; the court must be notified of the material change and a lawful surrogate pathway (EPOA, temporary medical decision-maker, or guardianship) must be used."
+            ]
+          }
+        ],
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 3,
+            "questionId": "mcq-2a733ae05cc2358d92d04f65"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 91,
+            "questionId": "mcq-7425037b62dd263eb00a7790"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 46,
+            "questionId": "mcq-ecd64ab60c729ac9474151bc"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 89,
+            "questionId": "mcq-9976242ecf825d241593f4bd"
+          }
+        ],
+        "note": "Telephone consent by a family member is not a legal substitute for these mechanisms; true life-threatening emergencies follow Patient's Rights Law §15(3) (three physicians for First-Schedule treatments if circumstances permit).",
+        "source": "Legal Capacity & Guardianship Law 1962 (§§32A–32LG, 33–33A, 67B); Patient's Rights Law 1996 (§§14A–14C, 15(3)); MoH Circular 10/2006; Joint MoH/Guardian General Directive (07.08.2023); MoH Directive (15.02.2024); Justice Ministry EPOA & SDM Guides"
+      },
+      {
+        "title": "Israeli Mandatory Medical Reporting of Fitness to Drive (Traffic Ordinance §12B & MoH Circular 6/2023) — not from Hazzard",
+        "mnemonic": "16+ and Chronic/Sudden risk -> Report MARVAD (overrides secrecy); Acute/temporary -> Warn & wait (NO report); O2 while driving, dementia with judgment loss, last-seizure details -> Report",
+        "groups": [
+          {
+            "title": "Statutory mandate, confidentiality & physician duties (Traffic Ordinance §12B; Circular 6/2023 §§1–7)",
+            "items": [
+              "MoH Director General Circular 6/2023 (17.07.2023) replaced Circulars 35/2009, 61/1998, and 37/1994 to curb over-reporting, clarify chronic reportable conditions, emphasize clinical judgment, and establish electronic reporting.",
+              "Traffic Ordinance §12B: any treating physician who diagnoses a condition in a patient aged 16 years or older and believes driving may endanger the patient or others MUST report to MARVAD (Medical Institute for Road Safety, the authorized medical body under §55A).",
+              "Mandatory reporting overrides medical confidentiality without patient consent (Patient's Rights Law 1996 §20(a)(2), statutory disclosure duty).",
+              "Required clinical steps (§7): warn the driver of the danger and advise stopping driving until MARVAD evaluation, counsel on sedating medication side effects and temporary instability, inform the driver of their personal duty under Traffic Regulation 13(b) to notify the Licensing Authority by registered mail of cardiac, neurologic, orthopedic, visual, or hearing limitations, and document the warning and concern in the medical record.",
+              "Reporting does NOT automatically revoke the license (§5, §7.4–7.5): MARVAD conducts medical/psychological/psychiatric/substance assessment and recommends to the Ministry of Transport Licensing Authority revocation (full or class-specific), restrictions, vehicle adaptations, or immediate suspension when risk is imminent."
+            ]
+          },
+          {
+            "title": "Reportable chronic/sudden-incapacitation states vs non-reportable acute states (Circular 6/2023 §§8–12 & Annex A)",
+            "items": [
+              "Report ONLY chronic/permanent conditions causing actual functional or cognitive impairment OR substantial risk of sudden incapacitation (syncope, hypoglycemia, vertigo, seizure, severe arrhythmia), applying individualized judgment by severity, prognosis, compensation, occupation, and license class (A motorcycle, B private, C/E commercial/truck, D public/bus; C and D are professional).",
+              "Early diagnosis without functional limitation or driving risk is NOT an indication to report (§11) — e.g., early multiple sclerosis or neuromuscular disease with intact function.",
+              "Do NOT report acute/temporary conditions (§9) — instead advise temporary driving abstinence until clinically stable and note it in the discharge summary. Non-reportable examples: transient drowsiness when initiating a medication (e.g., pregabalin) until adaptation, non-severe short-term arrhythmia awaiting definitive treatment/recovery, acute cardiac event with good prognosis and rapid return to baseline, and typical vasovagal syncope in private Class B drivers only.",
+              "Key reportable neurologic/cognitive & orthopedic conditions (Annex A): significant cognitive impairment affecting orientation or judgment (e.g., dementia with frontal/judgment deficits, especially in commercial/truck drivers) or persistent confusional state with deterioration risk; epilepsy/seizures (MUST report date of last seizure, suspected etiology, and current therapy, §13); syncope/vertigo/imbalance; stroke/brain injury/tumor/hydrocephalus with permanent deficit (hemiparesis, ataxia, slow reaction, neglect, visual-field loss, proprioception); Huntington/chorea, advanced MS, ALS, severe Parkinson or Parkinson with cognitive decline, SMA, severe neuropathy (CIDP, severe GBS); permanent motor/orthopedic impairments preventing safe control of steering wheel or pedals (amputation, contracture, right foot drop, severe neck/limb ROM or hand grip limitation).",
+              "Key reportable respiratory, cardiac, metabolic, visual & psychiatric conditions (Annex A): respiratory failure requiring supplemental oxygen DURING driving; uncontrolled excessive daytime sleepiness; uncontrolled moderate-to-severe OSA (e.g., not controlled on CPAP); severe uncontrolled arrhythmia; advanced heart failure (NYHA III–IV; include LVEF/NYHA); symptomatic hypoglycemia unawareness; cancer impairing judgment or general function; uncorrectable visual acuity or visual-field loss; active psychiatric illness impairing judgment/psychosis, major depression or suicide attempt, psychoactive drug/medication abuse, hazardous alcohol use, or illicit drug abuse (excluding medical cannabis in a private driver)."
+            ]
+          },
+          {
+            "title": "Submission channels & age-based license renewal (Circular 6/2023 §§13–15)",
+            "items": [
+              "Submit complete details (full clinician/patient identifiers, workup, exam findings, and specific markers such as last seizure date) — incomplete forms are returned unreviewed.",
+              "Report via the electronic MARVAD portal (go.gov.il/marvad12b; portal form replaced printed Annex A per 24.08.2023 update) or encrypted email to reports_marvad@moh.gov.il.",
+              "Older-driver renewal (§15): apply the same §12B medical criteria and clinical judgment when filling out Ministry of Transport age-based renewal forms."
+            ]
+          }
+        ],
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 91,
+            "questionId": "mcq-892e75ca458f60b67b249129"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 85,
+            "questionId": "mcq-b057a2ce63d661c48b469edf"
+          }
+        ],
+        "note": "Chronic oxygen use only at night does not automatically meet the criterion — clarify whether oxygen is required while driving; permanent right foot drop or uncompensated pedal limitation warrants MARVAD evaluation for vehicle adaptations.",
+        "source": "Traffic Ordinance §12B & §55A; Traffic Regulation 13(b); Patient's Rights Law 1996 §20(a)(2); MoH Director General Circular 6/2023 (17.07.2023) & Portal Form Update (24.08.2023); MoH Appendix 12B"
       }
     ],
     "27s": [
@@ -8815,6 +9371,40 @@
           "number": 1,
           "questionId": "mcq-ff953c4f5cde2966a8ac98cc"
         }
+      },
+      {
+        "title": "Gait, Falls, and Parkinson Disease (Swanson & Robinson, Med Clin North Am 2020) — not from Hazzard",
+        "mnemonic": "Age 60+ rehab; decline starts 4th decade; 22% women / 15% men caregiver-dependent; 45.3% ≥75 disabled; sensory ataxia = broad base + foot-watching",
+        "groups": [
+          {
+            "title": "Geriatric rehabilitation principles & disability burden (p. 327)",
+            "items": [
+              "Geriatric rehabilitation applies and expands standard rehabilitation tools and strategies to individuals who have achieved old age, defined chronologically as age 60 years and older",
+              "Normal aging is characterized by synergistic decline of anatomic and physiologic reserve across organ systems, beginning during the fourth decade of life and sometimes progressing to frailty, amplified by deconditioning",
+              "Disability epidemiology: 22% of elderly women and 15% of elderly men depend on caregivers for basic self-care and mobility tasks, and 45.3% of those aged 75 years and older are functionally disabled",
+              "Multidisciplinary model: aims to maximize self-care, mobility, and communication; uncomplicated conditions with minimal functional disability may be effectively treated by a single discipline, whereas increasing clinical complexity requires a multidisciplinary team",
+              "Compensatory fall strategies and caregivers: aging-related gait and balance disorders leading to increased fall risk can be compensated with exercise interventions, durable medical equipment, and environmental modifications; caregiver training is an essential component of geriatric rehabilitation"
+            ]
+          },
+          {
+            "title": "Neuropathic sensory-ataxic gait vs differential patterns (official 2021-Dec Q61)",
+            "items": [
+              "Advanced diabetic neuropathy (sensory ataxia): distal loss of position sense makes foot placement uncertain, producing a broad-based gait in which the patient continuously watches her feet to compensate and loses balance when required to look away",
+              "Advanced Parkinson disease: characterized by small steps, freezing, and difficulty initiating movement rather than visual compensation for lost proprioception",
+              "Motor cortical stroke: typically leaves asymmetric weakness or circumduction, where watching the feet cannot replace lost motor power",
+              "Cervical root compression: a single cervical root lesion affects an arm distribution rather than gait (unlike cervical spinal cord disease)"
+            ]
+          }
+        ],
+        "note": "Only page 1 (p. 327) of Swanson & Robinson (Med Clin North Am 2020;104:327-343) is available in the local exam-cited PDF; geriatric rehabilitation principles come from p. 327, while the sensory-ataxic gait differentiation reflects the official 2021-Dec Q61 explanation (cross-referenced to Hazzard 8e, pp. 635-636 and 670).",
+        "source": "Swanson & Robinson, Med Clin North Am 2020;104:327–343",
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 61,
+            "questionId": "mcq-7a1406b4b7eebfa0139f33f4"
+          }
+        ]
       }
     ],
     "44s": [
@@ -8991,6 +9581,50 @@
           "number": 22,
           "questionId": "mcq-940e1a2218bb564522f838ea"
         }
+      },
+      {
+        "title": "AGS Beers Criteria 2023 & 2025 Safer Alternatives (Sleep & Insomnia, updating 2019) — not from Hazzard",
+        "mnemonic": "Avoid benzos, Z-drugs, 1st-gen antihistamines, doxepin >6 mg, barbiturates; CBT-I first (not sleep hygiene alone); short-term safer drugs: doxepin <=6 mg, DORAs, ramelteon; NOT trazodone/mirtazapine/melatonin",
+        "groups": [
+          {
+            "title": "2023 AGS Beers Criteria: Sleep & Insomnia PIMs (Tables 2 & 5)",
+            "items": [
+              "Benzodiazepines (all short-, intermediate-, and long-acting): Avoid (Strong, Moderate). Older adults have heightened sensitivity and slower metabolism of long-acting agents; all increase cognitive impairment, delirium, falls, fractures, MVCs, and physical dependence, and concomitant opioids risk fatal respiratory depression. Appropriate exceptions include REM sleep behavior disorder, seizure disorders, benzodiazepine or ethanol withdrawal, severe GAD, and periprocedural anesthesia.",
+              "Z-drugs / nonbenzodiazepine benzodiazepine receptor agonist hypnotics (eszopiclone, zaleplon, zolpidem): Avoid (Strong, Moderate). Adverse events mirror benzodiazepines (delirium, falls, fractures, increased ED visits/hospitalizations, MVCs) with minimal improvement in sleep latency and duration.",
+              "First-generation antihistamines (e.g., diphenhydramine, doxylamine, hydroxyzine): Avoid (Strong, Moderate). Highly anticholinergic, reduced clearance with age, rapid tolerance as a hypnotic; confusion, dry mouth, constipation, and cumulative anticholinergic burden linked to falls, delirium, and dementia.",
+              "Doxepin >6 mg/day (and other strongly anticholinergic antidepressants): Avoid (Strong, High) due to anticholinergic, sedating, and orthostatic effects; low-dose doxepin (<=6 mg/day) has a safety profile comparable to placebo.",
+              "Barbiturates (butalbital, phenobarbital, primidone): Avoid (Strong, High). High physical dependence, tolerance to sleep benefits, and high overdose risk at low doses.",
+              "CNS-active polypharmacy (Table 5): Avoid concurrent use of >=3 CNS-active drugs (antiepileptics including gabapentinoids, antidepressants [TCAs, SSRIs, SNRIs], antipsychotics, benzodiazepines, Z-drugs, opioids, and skeletal muscle relaxants) due to falls and fracture risk (Strong, High)."
+            ]
+          },
+          {
+            "title": "2025 AGS Alternatives Panel: Safer Insomnia Management",
+            "items": [
+              "First step: Assess and minimize underlying contributors to sleep disruption (sleep environment, pain, interfering medications or substances, obstructive sleep apnea).",
+              "First-line therapy: Cognitive behavioral therapy for insomnia (CBT-I) delivered by a trained clinician or via digital CBT-I (evidence supports both). Core components are sleep restriction, stimulus control, cognitive therapy, relaxation, and sleep hygiene — sleep hygiene alone is not effective for chronic insomnia.",
+              "Short-term safer pharmacologic options (via shared decision-making if CBT-I alone fails): low-dose doxepin (<=6 mg; 3 or 6 mg), dual orexin receptor antagonists (daridorexant, lemborexant, suvorexant), and ramelteon. Safer does not mean completely safe, and formal evidence-based efficacy/safety guidelines in older adults are lacking.",
+              "Not recommended for insomnia disorder: Insufficient evidence to recommend trazodone, mirtazapine, or melatonin (guidelines do not recommend them at any adult age; OTC melatonin also lacks FDA oversight of content, purity, and dose)."
+            ]
+          },
+          {
+            "title": "What Changed Since the 2019 AGS Beers Criteria (cited in 2020 Q56)",
+            "items": [
+              "Unchanged from 2019 to 2023: Avoid recommendations and rationales for Z-drugs (minimal gain in sleep latency/duration with benzodiazepine-like harms), benzodiazepines, first-generation antihistamines, doxepin >6 mg/day, and barbiturates.",
+              "Removed from Table 2 in 2023 due to low US use or US market withdrawal (Table 8 — still PIMs if encountered): flurazepam, quazepam, older barbiturates (amobarbital, butobarbital, mephobarbital, pentobarbital, secobarbital), and low-use first-generation antihistamines (carbinoxamine, clemastine, dexchlorpheniramine, etc.).",
+              "Added in 2023 (Table 5): Skeletal muscle relaxants were added to the >=3 CNS-active drugs fall/fracture interaction alongside benzodiazepines and Z-drugs; benzodiazepine rationale language was updated to emphasize abuse/misuse/addiction and fatal opioid co-prescribing.",
+              "Added in 2025 (AGS Alternatives companion): Explicit first-line endorsement of both clinician-delivered and digital CBT-I, explicit short-term drug alternatives (low-dose doxepin <=6 mg, DORAs daridorexant/lemborexant/suvorexant, ramelteon), and explicit warning against routine trazodone, mirtazapine, or melatonin."
+            ]
+          }
+        ],
+        "note": "",
+        "source": "AGS 2023 Updated Beers Criteria (JAGS 2023;71:2052–2081, Tables 2, 5, 8) & AGS 2025 Alternatives to Beers Criteria Medications (JAGS 2025), updating 2019 AGS Beers Criteria (JAGS 2019;67:674–694)",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 56,
+            "questionId": "mcq-b7bab775e701c6dacdbdbbcc"
+          }
+        ]
       }
     ],
     "45s": [
@@ -11119,6 +11753,117 @@
           "number": 33,
           "questionId": "mcq-aef3c629ece2ab30b9a741de"
         }
+      },
+      {
+        "title": "Management of Acute Hip Fracture (Bhandari & Swiontkowski, NEJM 2017) — not from Hazzard",
+        "mnemonic": "Garden I-II fix; Garden III-IV >=65 replace; unstable IT or subtrochanteric nail; operate <=48 h",
+        "groups": [
+          {
+            "title": "Anatomy, Garden types, and 1-year burden (pp. 2053-2056, Figs. 1-2)",
+            "items": [
+              "Intracapsular (femoral neck; ~1/3 nondisplaced) vs extracapsular (intertrochanteric or subtrochanteric, 5 cm below lesser trochanter); femoral-neck and intertrochanteric fractures occur with similar frequency",
+              "Garden femoral-neck types: I-II = nondisplaced or impacted; III-IV = displaced",
+              "Outcomes despite surgery: 1-month mortality approaches 10%, 1-year mortality reaches 36%, and at 1 year among previously community-dwelling survivors 11% are bedridden, 16% are in long-term care, and 80% use a walking aid",
+              "Nonmodifiable short- and intermediate-term mortality risk factors: age, male sex, socioeconomic deprivation, coexisting conditions, dementia, and nursing home residency"
+            ]
+          },
+          {
+            "title": "Operative timing and nonoperative risk (p. 2057)",
+            "items": [
+              "Surgery is recommended unless intraoperative death risk is prohibitive; nonoperative treatment had 4x 1-year and 3x 2-year mortality in a single-center study",
+              "Nonoperative bed rest carried 3.8x 30-day mortality (73% absolute risk) vs early mobilization, whereas mortality did not differ significantly between operative care and nonoperative care with early mobilization — mobilize early even if too sick for surgery",
+              "Guidelines recommend surgery within 48 hours of the fracture; in an observational meta-analysis (4,208 patients, adjusted for ASA score, age, and sex), surgery <=24 hours after admission was associated with lower mortality (RR 0.81, 95% CI 0.68-0.96, P = 0.01) and lower unadjusted pneumonia, though sicker patients are more likely to wait",
+              "HIP ATTACK pilot tested accelerated surgery <=6 hours (major complications 30% vs 47%, P = 0.20; definitive trial ongoing as of 2017)"
+            ]
+          },
+          {
+            "title": "Surgical implant selection by fracture pattern (Figure 3, pp. 2054, 2056-2060)",
+            "items": [
+              "Nondisplaced femoral neck (Garden I-II) or age <=60 yr: internal fixation with multiple cancellous screws or a sliding hip screw (FAITH trial overall 2-year reoperation 17.5% vs 17.4%, RR 1.04; subgroup analysis favored sliding hip screw for basicervical, displaced, or vertically oriented fractures)",
+              "Displaced femoral neck (Garden III-IV, age >=65 yr fragility fracture): arthroplasty is preferred over internal fixation (lower reoperation RR 0.23; fixation reoperation 10%-48.8% from nonunion 18.5% or AVN 9.7%), though arthroplasty has higher infection risk (RR 1.81) and dislocation risk",
+              "Total hip arthroplasty (THA) vs hemiarthroplasty: Figure 3 favors THA if healthy, cognitively intact, and independently ambulatory, and hemiarthroplasty if cognitively impaired or limited in ambulation; pooled 2017 trials showed better hip function at 12-48 months and lower reoperation with THA (RR 0.57, mainly unblinded trials), but higher dislocation risk (9% vs 3%, RR 2.53; HEALTH trial ongoing as of 2017)",
+              "Intertrochanteric fractures: stable -> sliding hip screw (similar functional outcome to nail and more cost-effective); unstable (large posteromedial fragment) or reverse-oblique -> intramedullary nail (improved mobility in 8-RCT meta-analysis)",
+              "Subtrochanteric fractures (and atypical bisphosphonate-associated femur fractures): intramedullary nail is standard, lowering nonunion and reoperation vs extramedullary plate and screws (1-year mortality and overall function are similar)"
+            ]
+          },
+          {
+            "title": "Perioperative and secondary fracture care (p. 2060)",
+            "items": [
+              "Comprehensive interdisciplinary care on a geriatric ward significantly improves mobility, ADLs, and quality of life compared with usual orthopedic-ward care",
+              "Provide early aggressive mobilization, venous thromboprophylaxis, antibiotic prophylaxis, calcium and vitamin D supplementation, and DXA bone-density assessment",
+              "Encourage prompt bisphosphonate initiation after hip fracture to reduce subsequent fractures; bisphosphonates have not been shown to impair fracture healing"
+            ]
+          }
+        ],
+        "note": "Subsequent HEALTH trial (NEJM 2019) and AAOS 2021 updates on THA vs hemiarthroplasty and cemented stems are summarized on the Study page.",
+        "source": "Bhandari M, Swiontkowski M. Management of Acute Hip Fracture. N Engl J Med 2017;377:2053-2062 (not from Hazzard)",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 25,
+            "questionId": "mcq-85ecd5f34b95bd4208559b25"
+          },
+          {
+            "sitting": "2020",
+            "number": 57,
+            "questionId": "mcq-75d3bab7b0cbdfbc7293b06a"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 58,
+            "questionId": "mcq-5b3939c33f45491551d8ea87"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 60,
+            "questionId": "mcq-03f2d251e63e4dd9a8c4925b"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 82,
+            "questionId": "mcq-5b0c5d8693a2a6b69ff477c9"
+          }
+        ]
+      },
+      {
+        "title": "Functional Independence Measure (FIM) in Inpatient Rehabilitation (2011) — not from Hazzard",
+        "mnemonic": "18 items (13 motor + 5 cognitive), 1-7 scale = burden of care; check motor-cognitive gap",
+        "groups": [
+          {
+            "title": "Scale structure and domains (pp. 112-113, Table 1)",
+            "items": [
+              "18-item, 7-level ordinal scale (1 = dependence to 7 = independence) measuring burden of care (type and amount of assistance needed for basic life activities)",
+              "13 motor items: eating, grooming, bathing, dressing uppers, dressing lowers, bladder, bowel, toileting, bed/chair/wheelchair transfer, toilet transfer, tub/shower transfer, walk/wheelchair, and stairs",
+              "5 cognitive items: comprehension, expression, problem solving, social interaction, and memory",
+              "Mandated by CMS inside the IRF-PAI (since 2002) for Medicare inpatient rehabilitation reimbursement and outcomes; valid across disciplines and in adults older than 80 years"
+            ]
+          },
+          {
+            "title": "Clinical interpretation and outcomes (pp. 113-114)",
+            "items": [
+              "FIM change per day = (discharge score minus admission score) divided by length of stay; motor subscore predicts length of stay, care hours, and discharge disposition",
+              "Read motor and cognitive subscores separately rather than relying on the total alone: high motor independence paired with low cognitive scores signals safety and supervision needs",
+              "Self-report correlates well with in-person scoring when cognition is intact (r = 0.828); in cognitive impairment, proxy ratings agree well on total and motor FIM but lower on cognitive FIM"
+            ]
+          },
+          {
+            "title": "Scoring pitfalls and limitations (pp. 114-115)",
+            "items": [
+              "Reflects what the patient actually performs (lowest documented independence), so fall-reduction or no-lift policies (e.g., mandatory nighttime supervision = score 5) can artificially lower scores",
+              "Distance and stair thresholds blunt responsiveness: scoring >2 requires walking 150 ft or climbing 12-14 stairs; the household exception scores 5 for independent ambulation >=50 ft or 6-8 stairs, creating two meanings for level 5 (supervision/setup vs limited-distance independence)",
+              "A single pre-discharge bladder or bowel spill can drop that item to 1 despite real clinical gain; report concrete functional descriptors (such as distance walked) alongside FIM"
+            ]
+          }
+        ],
+        "note": "Designed to improve on the 10-item Barthel Index (0-100); UDSMR and eRehabData databases do not share subscriber lists, limiting interfacility comparison.",
+        "source": "Cournan M. Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation. Rehabil Nurs 2011;36(3):111-117 (not from Hazzard)",
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 56,
+            "questionId": "mcq-d77dd3b1ab1dbb492058f5df"
+          }
+        ]
       }
     ],
     "54s": [
@@ -17387,6 +18132,61 @@
         ],
         "note": "",
         "source": "Hazzard 8e, Table 77-10, printed pages 1206–1207"
+      },
+      {
+        "title": "AGS Beers Criteria 2023 & 2025 Safer Alternatives (Arrhythmias & Anticoagulation, updating 2019) — not from Hazzard",
+        "mnemonic": "Avoid starting warfarin; avoid long-term rivaroxaban (prefer apixaban/edoxaban); dabigatran caution & avoid CrCl <30; amiodarone not 1st-line unless HF/LVH; digoxin not 1st-line & <=0.125 mg/d",
+        "groups": [
+          {
+            "title": "Anticoagulation in NVAF/VTE (2023 Tables 2 & 4, Box 1; 2025 Safer Alternatives Table 2)",
+            "items": [
+              "Warfarin (Table 2, Avoid initiating): Avoid starting warfarin as initial therapy for nonvalvular AF (NVAF) or VTE unless DOACs are contraindicated or substantial barriers exist (higher major and intracranial bleeding with similar or lower effectiveness); continuing long-term warfarin may be reasonable if INR is well controlled (>70% time in therapeutic range) without adverse effects",
+              "Rivaroxaban (Table 2, Avoid): Avoid for long-term treatment of NVAF or VTE in favor of safer alternatives, particularly apixaban or edoxaban (higher major and GI bleeding); may be reasonable in special situations such as when once-daily dosing is necessary for adherence (all DOACs carry lower intracranial hemorrhage risk than warfarin)",
+              "Dabigatran (Table 4, Use with caution): Use caution when selecting over other DOACs (such as apixaban) for long-term NVAF or VTE because of higher GI bleeding vs warfarin and higher GI and major bleeding vs apixaban; avoid if CrCl <30 mL/min",
+              "2025 Safer Alternatives (Table 2): Prefer safer DOACs (apixaban, edoxaban) with indication-specific dosing — full dose preferred for most AF patients (reduce only for renal dysfunction or label criteria); for long-term VTE consider dose reduction after 6 months (e.g., apixaban 2.5 mg twice daily); in NVAF with moderate-to-high stroke risk and high bleeding risk on oral anticoagulants, consider percutaneous LAA occlusion or surgical LAA ligation/removal"
+            ]
+          },
+          {
+            "title": "Rate- and rhythm-control drugs (2023 Tables 2 & 3; 2025 Safer Alternatives Table 2)",
+            "items": [
+              "Amiodarone (Table 2): Avoid as first-line therapy for AF unless the patient has heart failure or substantial left ventricular hypertrophy (greater extracardiac and organ toxicities than other antiarrhythmics)",
+              "Dronedarone (Tables 2 & 3): Avoid in permanent AF or severe/recently decompensated HF (Table 2) and in symptomatic HF (Table 3); use caution in NYHA class I–II HFrEF (e.g., LVEF <=35%) or asymptomatic HF",
+              "Digoxin (Table 2): Avoid as first-line therapy for AF or HF; if used for AF or HF, avoid dosages >0.125 mg/day (further reduction may be needed in Stage 4–5 CKD; use caution discontinuing in long-term HFrEF users)",
+              "Non-dihydropyridine CCBs — diltiazem, verapamil (Table 3): Avoid in HFrEF due to fluid retention and HF exacerbation",
+              "2025 Safer Alternatives (Table 2): For AF rate control, use beta-blockers first-line (or diltiazem/verapamil if LVEF >40%), or AV nodal ablation with permanent pacemaker; for AF rhythm control, dofetilide and sotalol are preferred for many older adults (require inpatient initiation and specialist referral), or dronedarone, flecainide, or propafenone only if normal LV function without CAD/prior MI or structural heart disease/LVH, plus catheter ablation or surgical Maze procedure"
+            ]
+          },
+          {
+            "title": "Renal thresholds and key interactions (2023 Tables 5 & 6)",
+            "items": [
+              "Dabigatran (Table 6): Avoid when CrCl <30 mL/min (label dose for CrCl 15–30 mL/min rests only on pharmacokinetic data); adjust dose if CrCl >30 mL/min with interacting drugs",
+              "Rivaroxaban (Table 6): Avoid if CrCl <15 mL/min; reduce dose if CrCl 15–50 mL/min per indication-specific product label",
+              "Edoxaban (Table 6): Reduce dose if CrCl 15–50 mL/min; avoid if CrCl <15 or >95 mL/min",
+              "Dofetilide (Table 6): Reduce dose if CrCl 20–59 mL/min; avoid if CrCl <20 mL/min (QTc prolongation and torsades de pointes)",
+              "Apixaban (Table 6): Removed from Table 6 in 2023 based on evidence supporting safe use in ESRD (still verify indication, renal function, and label dosing criteria)",
+              "Warfarin drug interactions (Table 5): Avoid concurrent amiodarone, ciprofloxacin, macrolides (excluding azithromycin), trimethoprim-sulfamethoxazole, or SSRIs when possible (monitor INR closely if co-prescribed); avoid concurrent oral NSAIDs (Table 2)"
+            ]
+          },
+          {
+            "title": "What changed from the 2019 AGS Beers Criteria",
+            "items": [
+              "Warfarin: Newly added to Table 2 in 2023 (avoid initiating for NVAF/VTE); not in 2019 Table 2",
+              "Rivaroxaban: Upgraded from 2019 Table 4 (use with caution in adults >=75 for VTE/AF) to 2023 Table 2 (avoid for long-term NVAF/VTE); Table 6 changed from split NVAF vs VTE renal rules to indication-specific label dosing for CrCl 15–50 mL/min (avoid <15)",
+              "Dabigatran: Remained in Table 4 (use with caution) and Table 6 (avoid CrCl <30 mL/min, same renal cutoff as 2019), while Table 4 broadened from adults >=75 in 2019 to older adults generally for long-term NVAF/VTE",
+              "Apixaban: Removed from Table 6 in 2023 (2019 advised avoiding when CrCl <25 mL/min)",
+              "Dronedarone: 2023 added caution for milder HFrEF (NYHA I–II, e.g., LVEF <=35%) alongside avoiding in permanent AF or severe/recently decompensated HF; warfarin Table 5 interactions added SSRIs"
+            ]
+          }
+        ],
+        "note": "Avoid in the Beers Criteria means avoid except under unusual circumstances through shared decision-making, not an absolute contraindication unless stated on the drug label.",
+        "source": "AGS Beers Criteria 2023 (J Am Geriatr Soc. 2023;71:2052–2081, Tables 2–6 & Box 1) & 2025 AGS Alternatives Panel (J Am Geriatr Soc. 2025, Table 2), updating 2019 AGS Beers Criteria",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 30,
+            "questionId": "mcq-102e4ab82b9fd8d644e4dbbb"
+          }
+        ]
       }
     ],
     "78s": [
@@ -17779,34 +18579,46 @@
         }
       },
       {
-        "title": "Time to clinical benefit (Chen 2022) & Israeli geriatric HTN guideline thresholds (not in Hazzard 8e)",
-        "mnemonic": "Chen 2022 (≥60 y): 1 MACE/100 in 34.4 mo (~3 y), 1/200 in 19.1 mo; Israel 65–79: start ≥140/90 → <130/80; ≥80/frail: start ≥160 → 140–150 (caution DBP <60)",
-        "page": "1219",
+        "title": "Time to Clinical Benefit of Intensive Blood Pressure Lowering (Chen et al., JAMA Intern Med 2022, corrected) — not from Hazzard",
+        "mnemonic": "6 trials, 27,414 pts ≥60 y (mean 70): MACE HR 0.79; ARR 1/500 = 9.1 mo, 1/200 = 19.1 mo, 1/100 = 34.4 mo (~3 y); Erratum swapped 100 & 200 → 200 & 100; >3 y likely benefit, <1 y likely harm",
         "groups": [
           {
-            "title": "Time to clinical benefit of intensive BP lowering — Chen et al., JAMA Intern Med 2022 (study.md)",
+            "title": "Study design, overall MACE reduction & corrected time-to-benefit estimates",
             "items": [
-              "Pooled analysis of 6 randomized BP-target trials enrolling 27,414 adults aged ≥60 years (mean age 70; included patients with and without diabetes): intensive BP lowering reduced major adverse cardiovascular events (MACE) by 21% (HR 0.79)",
-              "Time-to-benefit thresholds: preventing 1 MACE per 500 patients took an estimated 9.1 months; 1 MACE per 200 took 19.1 months; and 1 MACE per 100 patients took 34.4 months (95% CI 22.7–59.8; approximately 3 years)",
-              "Clinical application: no fixed 5-year life-expectancy cutoff is warranted; weigh expected time to benefit against early titration harms (no time-to-harm estimate was calculated, and adults >80 y were underrepresented)"
+              "Secondary analysis of individual patient data from 6 randomized treat-to-target blood pressure trials (original data from SPRINT and ACCORD BP; reconstructed Kaplan-Meier data from Cardio-Sis, JATOS, VALISH, and STEP; PubMed searched through October 15, 2021) enrolling 27,414 adults aged 60 years and older with hypertension (mean age 70 years; 56.3% women; included patients with and without diabetes)",
+              "Intensive BP lowering (systolic BP target below 140 mm Hg) reduced major adverse cardiovascular events (MACE — broadly including myocardial infarction, stroke, and cardiovascular mortality) by 21% (HR 0.79, 95% CI 0.71–0.88, P < 0.001)",
+              "Time to benefit (TTB) across all 6 trials (Table 2): preventing 1 MACE per 500 patients (ARR 0.002) required 9.1 months (95% CI 4.0–20.6); preventing 1 MACE per 200 patients (ARR 0.005) required 19.1 months (95% CI 10.9–34.2); preventing 1 MACE per 100 patients (ARR 0.01) required 34.4 months (95% CI 22.7–59.8; approximately 3 years)",
+              "Published erratum (July 5, 2022; JAMA Intern Med 2022, doi:10.1001/jamainternmed.2022.2852, PMID 35788824, PMC9257672): the original May 9, 2022 online and June 2022 print Key Points Findings paragraph inverted '100 and 200 patients' and was corrected to '200 and 100 patients' — confirming 19.1 months to avoid 1 MACE per 200 patients and 34.4 months to avoid 1 MACE per 100 patients"
             ]
           },
           {
-            "title": "Israeli Hypertension Society & Geriatrics Association position paper (study.md)",
+            "title": "Target-BP subgroups & sensitivity analyses (Figure 2 & Table 3)",
             "items": [
-              "Age 65–79 years: treatment initiation threshold ≥140/90 mm Hg in office (or ≥135 systolic / ≥85 diastolic on home or daytime ambulatory monitoring), targeting <130/80 mm Hg if tolerated; measure standing BP as well; at age 75 with ~165/90, a RAS blocker plus CCB combination may be considered depending on comorbidities",
-              "Age ≥80 years without CKD, heart disease, or prior stroke: systolic initiation threshold 160 mm Hg (summary table 140–160 depending on frailty and comorbidities) with initial target 140–150 mm Hg (130–139 mm Hg may be considered if well tolerated; use particular caution if DBP <60 mm Hg); generally initiate with 1 drug and titrate gradually",
-              "Functional stratification at ≥80 y: independent daily walkers without dementia may follow an approach similar to ages 65–79; partial dependence needing daily assistance favors starting at SBP >160 toward 140–150; severe dependence with cognitive decline relies on symptoms, comorbidities, and polypharmacy; with orthostatic hypotension, guide therapy by standing BP and consider gradual deprescribing"
+              "Target SBP <140 vs <150/160 mm Hg (JATOS and VALISH): no statistically significant MACE reduction (HR 0.92, 95% CI 0.69–1.22, P = 0.57)",
+              "Target SBP <130 vs <150/140 mm Hg (STEP and Cardio-Sis): significant MACE reduction (HR 0.69, 95% CI 0.57–0.84, P < 0.001), with TTB of 2.2 months (ARR 0.002), 7.6 months (ARR 0.005), and 20.4 months (ARR 0.01)",
+              "Target SBP <120 vs <140 mm Hg (SPRINT and ACCORD BP): significant MACE reduction (HR 0.82, 95% CI 0.71–0.94, P = 0.005), with consistently longer TTB than the <130 subgroup — 18.0 months (ARR 0.002), 26.3 months (ARR 0.005), and 37.7 months (ARR 0.01) — possibly reflecting early aggressive-lowering harms",
+              "Sensitivity analyses showed little change from overall estimates: excluding the diabetes-only trial (ACCORD BP) gave TTB of 8.8, 17.7, and 31.2 months (confirming benefit was not limited to patients with diabetes); excluding trials with kidney outcomes in MACE gave 10.6, 20.6, and 35.3 months"
+            ]
+          },
+          {
+            "title": "Clinical life-expectancy framework & study limitations",
+            "items": [
+              "Life-expectancy guidance: intensive BP lowering may be appropriate for some adults aged 60 years and older with a life expectancy greater than 3 years, whereas harms may outweigh benefits for those with a life expectancy of less than 1 year; no fixed 5-year survival cutoff is warranted, and decisions must incorporate patient values and preferences",
+              "No time-to-harm estimate: immediate adverse events (hypotension, syncope, injurious falls, electrolyte abnormalities, acute kidney injury) could not be modeled for time to harm in this dataset; a prior SPRINT report noted serious adverse events with target SBP <120 mm Hg appeared 9 months earlier than MACE reduction",
+              "Underrepresentation of adults over 80 years: patients older than 80 years were traditionally excluded or underrepresented in the included trials, leaving uncertainty in TTB estimates for that age group",
+              "Methodologic limitations: reconstructed survival curves lacked patient-level covariates (such as sex, race/ethnicity, and baseline cardiovascular risk) to test shorter TTB in higher-risk patients, and comparator targets and MACE definitions varied across trials"
             ]
           }
         ],
-        "note": "This block summarizes external exam-linked evidence and Israeli clinical guidance from the Study page that are not contained in Hazzard 8e Chapter 79.",
-        "source": "Study page external sources: Chen et al., JAMA Intern Med 2022; Israeli Hypertension Society & Israeli Geriatrics Association position paper",
-        "tested": {
-          "sitting": "2023-Jun",
-          "number": 9,
-          "questionId": "mcq-7faf3ea2990c59570295210c"
-        }
+        "note": "Published erratum note: always pair 19.1 months with 200 patients (ARR 0.005) and 34.4 months (~3 years) with 100 patients (ARR 0.01); the original June 2022 Key Points transposed those two denominators before correction on July 5, 2022.",
+        "source": "Chen et al., JAMA Intern Med 2022;182(6):660–667 (doi:10.1001/jamainternmed.2022.1657), as corrected July 5, 2022 (doi:10.1001/jamainternmed.2022.2852, PMC9257672)",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 9,
+            "questionId": "mcq-7faf3ea2990c59570295210c"
+          }
+        ]
       }
     ],
     "80s": [
@@ -18693,6 +19505,48 @@
           "number": 39,
           "questionId": "mcq-7bd5c333fb742a1192c41f33"
         }
+      },
+      {
+        "title": "Israeli Dying Patient Act 2005: Dialysis Withholding & Withdrawal — not from Hazzard",
+        "mnemonic": "Dying ≤6 mo / Final ≤2 wk; Presume life & capacity (≥17 y); Cyclic (dialysis) may not renew, Continuous never stop; Palliative duty (§23)",
+        "groups": [
+          {
+            "title": "Core thresholds, presumptions & sole considerations (§§2–8)",
+            "items": [
+              "Sole considerations in determining care for a dying patient are medical condition, the patient's wish, and degree of suffering (§2)",
+              "Dying patient (חולה הנוטה למות): incurable medical condition with life expectancy ≤6 months even with treatment, determined by the responsible physician after consulting treating specialists and, when possible, the personal physician (§8(a), (c)); final-stage patient (חולה בשלב סופי): failure of multiple vital organ systems with life expectancy ≤2 weeks even with treatment (§8(b))",
+              "Presumption of will to live (§4): every person is presumed to want to continue living unless proved otherwise beyond reasonable doubt",
+              "Presumption of capacity (§§3, 6–7): a person aged ≥17 who is able to express wishes and has not been declared legally incompetent (פסול דין) is presumed competent to make medical decisions; overriding capacity requires a reasoned, documented decision by the responsible physician after consulting caregivers, relevant specialists, and when possible the personal physician"
+            ]
+          },
+          {
+            "title": "Cyclic vs. continuous treatment & dialysis withholding/non-renewal (§§3, 15–17, 19–21)",
+            "items": [
+              "Cyclic treatment (טיפול רפואי מחזורי, §3): treatment given intermittently with a clear practical boundary between the end of one cycle and start of the next (or technologically pre-planned as cyclic), contrasted with continuous treatment (טיפול רפואי רציף)",
+              "Section 21 rule: stopping a continuous treatment likely to cause death is prohibited regardless of capacity; however, non-renewal of a cyclic treatment (such as hemodialysis) — or non-renewal of a continuous treatment interrupted unintentionally or lawfully — is permitted subject to §§15–18; active euthanasia (§19) and assisted suicide (§20) are strictly prohibited",
+              "Competent dying patient (§§5(a), 15): an explicit wish not to prolong life must be respected directly by withholding treatment without appointing a proxy; caregivers must still make a reasonable effort to persuade the patient to accept oxygen, food and fluids (even artificially), routine care for concurrent or background illnesses, and palliative care (§15(b))",
+              "Incompetent dying patient with significant suffering (§§5(b)–(c), 16): when a wish not to prolong life is established (valid advance directives, proxy decision, institutional/national committee, or in their absence responsible physician decision considering an explicit statement of a close person or close-person guardian), withhold treatments linked to the incurable condition — dialysis is explicitly enumerated in §16(a) alongside resuscitation, ventilation, surgery, chemotherapy, and radiation; accompanying care (unrelated routine care, palliative care, food and fluids even artificially) must NOT be withheld (§16(b))",
+              "Incompetent final-stage patient (≤2 weeks, §17): withhold all treatment including accompanying care per wish, EXCEPT fluids (even artificially) cannot be withheld unless the responsible physician determines fluids cause suffering or harm"
+            ]
+          },
+          {
+            "title": "Palliative duty, advance directives, proxies & disputes (§§22–23, 30–39, 47, 56)",
+            "items": [
+              "Mandatory palliative care (§23): the responsible physician must ensure everything possible is done to relieve pain and suffering (even at reasonable risk to life) using analgesics and psychological, nursing, and environmental care, and support family well-being",
+              "Advance directives & power of attorney (§§30–39): a competent adult may execute written advance directives or appoint a proxy (מיופה כוח) before two disinterested witnesses for future incompetence as a dying patient; both remain valid for up to 5 years and are renewable for additional 5-year periods (§§34, 39)",
+              "Disputes & conscientious objection (§§22, 47, 56): pending institutional committee resolution of a dispute, maintain life using non-continuous treatment if possible (§22); a clinician who objects on conscience or clinical judgment transfers care to another clinician (§56)"
+            ]
+          }
+        ],
+        "note": "A competent patient decides directly without a proxy (and retains informed-consent refusal rights referenced via the Patients' Rights Act 1996, §3); clinically, any request to stop dialysis still requires verifying decisional capacity, ruling out depression or remediable burdens, involving family as desired, and organizing palliative/hospice care (Hazzard 8e, pp. 1296–1297).",
+        "source": "Israeli Dying Patient Act 2005 (חוק החולה הנוטה למות, תשס\"ו-2005, updated 21-01-2024)",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 39,
+            "questionId": "mcq-7bd5c333fb742a1192c41f33"
+          }
+        ]
       }
     ],
     "84s": [

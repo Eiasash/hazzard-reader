@@ -98,6 +98,7 @@ Standard secondary-hypertension guidelines developed for younger patients also a
 
 **Targets & management**
 - For ambulatory community-living older adults, p1223 summarizes the goal as **130 mm Hg**. Pages 1220 and 1225, and the 2017 guideline, specify **below 130** if average systolic pressure is at least 130. Substantial comorbidity or limited life expectancy calls for individualized judgment.
+  > Current practice (not the book): In pooled individual-patient data from six BP-target trials (n = 27,414, age ≥60, mean 70), intensive BP lowering reduced MACE by 21% (HR 0.79) and prevented 1 MACE per 200 patients in 19.1 months and 1 per 100 in 34.4 months (95% CI 22.7–59.8; a July 2022 erratum corrected a Key Points transposition of 100 and 200 patients), supporting consideration when life expectancy exceeds 3 years and caution when it is under 1 year — Chen et al., JAMA Intern Med 2022 (corrected).
 - SPRINT compared systolic targets below **120** versus **140 mm Hg**. In participants at least **75**, intensive treatment reduced the primary cardiovascular outcome by **34%** and all-cause mortality by **33%** (p1223).
 - Support sodium reduction, weight management and physical activity; lifestyle changes remain useful alongside medication (p1224).
 - Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).
