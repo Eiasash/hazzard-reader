@@ -60,6 +60,8 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 
 **Absorption versus clearance.** Drug absorption is largely unchanged with aging. Changes in lean body mass and fat affect distribution, while reduced CYP450 oxidative hepatic metabolism and declining renal function can reduce clearance. Because clinical factors such as disease, concomitant medications, organ function and individual sensitivity produce substantial variability, pharmacologic principles alone should not be applied dogmatically; short half-life benzodiazepines and Z-drugs (eg, zolpidem) may carry a fall-related injury risk similar to that of long half-life benzodiazepines (p302–303).
 
+> Current practice (not the book): For chronic insomnia, offer cognitive behavioral therapy for insomnia (in-person or digital CBT-I) as first-line care rather than benzodiazepines or Z-drugs; if short-term medication is needed after CBT-I fails, low-dose doxepin (<=6 mg), dual orexin receptor antagonists, or ramelteon are safer options, whereas trazodone, mirtazapine, and melatonin lack sufficient evidence — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
+
 **More body fat, larger distribution.** With advancing age, older people have less lean body mass and greater fat stores, so highly lipid-soluble benzodiazepines have an increased volume of distribution. Together with reduced CYP450 metabolism and declining renal function, these age-related pharmacokinetic changes have substantial impact on the clearance of many medications commonly used in older adults (p302–303).
 
 **Risk depends on the indication.** For nursing-home residents with dementia, reserve antipsychotics for situations in which the benefit clearly outweighs the risk, such as behavior posing a **risk to the resident or others**. Reassess the need and consider dose reduction or discontinuation (p308). Review the reason for prolonged acid suppression, including erosive esophagitis. Beers advises avoiding scheduled proton-pump inhibitors beyond eight weeks unless an ongoing indication warrants maintenance ([AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)).
@@ -76,9 +78,13 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 
 **Overuse, omission and misuse can coexist.** START highlights potentially beneficial therapies that may have been omitted. STOPP and Beers prompt review of potentially inappropriate exposure. Ask whether the trial population resembles the patient, whether the benefit can accrue within the patient’s expected lifespan and whether that outcome matters to the patient. A drug count alone cannot distinguish beneficial polypharmacy from excessive treatment (p303–304, p306–309).
 
+> Current practice (not the book): Updating the 2019 Beers Criteria cited in the chapter, the 2023 update adds avoidance of initiating warfarin (NVAF/VTE), rivaroxaban for long-term NVAF/VTE, aspirin for primary cardiovascular prevention, and all sulfonylureas, adds skeletal muscle relaxants to >=3 CNS-active drugs and opioids to delirium, avoids baclofen when eGFR <60 mL/min, and removes the apixaban CrCl <25 mL/min restriction — AGS Beers Criteria, 2023.
+
 **Monitoring is part of the prescription.** In the nursing-home study described in the chapter, preventable adverse events often arose during ordering or monitoring. Check kidney function when choosing a renally cleared drug, assess for bleeding with anticoagulation and ask about new confusion or oversedation with psychoactive treatment. Care transitions and changes in preferences are reasons to repeat the review (p308–313).
 
 **Plan a feasible regimen.** Align dosing times where possible, use the minimum effective dose and agree on what to monitor after a drug is reduced or stopped. For limited life expectancy, distinguish symptom relief now from prevention whose benefit may arrive later. Tight glucose control may expose a frail older adult to hypoglycemia, so treatment goals include health status and remaining life expectancy (p313–315).
+
+> Current practice (not the book): Avoid all sulfonylureas (both short- and long-acting) as first- or second-line therapy because of cardiovascular events, all-cause mortality, and hypoglycemia, and avoid sliding-scale insulin without basal insulin; safer alternatives include metformin, SGLT2 inhibitors, GLP-1 receptor agonists, or DPP-4 inhibitors — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
 
 ## Israeli context — סקירת תרופות וזכאות בקהילה בישראל
 

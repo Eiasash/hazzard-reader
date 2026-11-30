@@ -234,7 +234,7 @@ Hazzard says surgical LVRS should be avoided when **FEV1 or DLCO is <20% predict
 
 <details data-recall-key="81s:recall-13"><summary>Answer</summary>
 
-BODE Index score > 5, and FEV1 and DLCO both < 25% predicted, among other criteria (PaCO2 > 50 mmHg, PaO2 < 60 mmHg, pulmonary hypertension/cor pulmonale, ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year) (p1258–1259).
+BODE Index score > 5, and FEV1 and DLCO both < 25% predicted, among other criteria (PaCO2 > 50 mmHg, PaO2 < 60 mmHg, pulmonary hypertension/cor pulmonale, ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year) (p1258).
 
 </details>
 
