@@ -8,16 +8,16 @@ Personal, phone-first study site for *Hazzard's Geriatric Medicine and Gerontolo
 
 - **108 chapters** with Read pages and **108 Study pages** for summaries and drills.
 - **Israeli law block** (`?chapter=law`, study `?chapter=laws`, Hebrew): end-of-life and patient rights, legal capacity and guardianship, enduring power of attorney, Ministry of Health circulars, geriatric-hospital procedures and Brookdale data.
-- **Question bank:** 800 official past-paper questions and 2,097 practice questions, including 60 retired practice questions that are not served.
+- **Question bank:** official past papers (exam simulation draws only on these) and practice questions; retired questions are never served.
 - Highlights and saved places are collected in the **Notebook**; reading position is saved per chapter and restored when reopened.
 - **Small/Medium/Large** text sizes, Chapter/Study links and previous/next chapter navigation.
 - Works offline after **Text & appearance** shows **offline ready**.
 
 ## How it was checked
 
-The original 32 chapters were reviewed against the book (two-way text diff plus page images), every study page was read against the book twice, and every crop was compared full-size with its page. Outside audits on 25 Sep: Codex (two rounds, 89 findings, 87 confirmed and fixed), Gemini (no usable findings).
+The original 32 chapters were reviewed against the book (two-way text diff plus page images), every study page was read against the book twice, and every crop was compared full-size with its page.
 
-The 40 v86/v87/v88/v89 additions are fast builds from the marked book, with rendered table/figure checks; they are not lane-reviewed.
+The remaining chapters are fast builds from the marked book, with rendered table/figure checks; they are not lane-reviewed.
 
 Conventions on the pages:
 - *[sic — the book's own …]* marks a book misprint that the book itself contradicts elsewhere (e.g. units).
