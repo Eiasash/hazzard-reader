@@ -45,7 +45,7 @@ window.HazzardStudyHome = (() => {
   function readingCoverage(chapters, keys) {
     const finished = completedChapters(keys);
     for (const [id, kind, pattern] of [
-      ['homeRead', 'chapter', /^(?:\d+|law)$/], ['homeStudied', 'study', /^(?:\d+s|laws)$/]
+      ['homeRead', 'chapter', /^(?:\d+|law|articles)$/], ['homeStudied', 'study', /^(?:\d+s|laws)$/]
     ]) {
       const entries = chapters.filter(c => c.kind === kind && pattern.test(c.number));
       meter(id, finished && entries.filter(c => finished.has(String(c.number))).length, entries.length);
@@ -83,17 +83,17 @@ window.HazzardStudyHome = (() => {
       const changes=data.changes.map(([id,date])=>({id:typeof id==='number'?catalog[id].id:id,changedAt:data.changeDates[date]}));
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true]))}};
-      return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law)};
+      return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[])};
     }).catch(error=>{window.HazzardEarlyFetch?.delete(window.HazzardHomeSummary);homeSummary=null;throw error;});
   }
   function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
   async function libraryStats(){
     if(window.HazzardHomeSummary){
       const home=await summary();
-      return {stats:{all:home.catalog,changes:home.changes},evidence:home.evidence,law:home.law};
+      return {stats:{all:home.catalog,changes:home.changes},evidence:home.evidence,law:home.law,articles:home.articles};
     }
     const [stats,evidence,meta]=await Promise.all([HazzardStats.files(),HazzardEvidence.load(),HazzardMCQ.preload()]);
-    return {stats,evidence,law:meta[3].israeliLawEthics.ids};
+    return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
   }
   async function refresh(chapters, keys) {
     const ticket = ++generation;
@@ -120,7 +120,7 @@ window.HazzardStudyHome = (() => {
     shortcut.hidden=!(official>0);
     element('officialCount').textContent=official==null?'Queue unavailable':officialLeft===0&&official>0?' Done for today ('+official+' due)':official>officialLeft?' '+officialLeft+' today ('+official+' due)':official?' '+official+' due':'None due today';
     if(official>0)shortcut.href='?chapter=bank&review=1&queue=official';else shortcut.removeAttribute('href');
-    element('homeReview').hidden=due===0&&!status?.doneToday;
+    element('homeReview').hidden=false;
     element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
       status?.completedToday ? (due > 0 ? 'Done for today · ' + due + ' due later' : 'Done for today') :
       status?.doneToday > 0 ? status.remainingToday + ' left today (' + due + ' due)' :

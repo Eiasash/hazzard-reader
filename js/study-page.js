@@ -263,16 +263,17 @@ window.HazzardStudyPage = (() => {
     for(const note of copy.querySelectorAll('cite.study-locator')){
       const paragraph=note.closest('p,li');if(!paragraph)continue;
       const sources=paragraph.closest('.law-lesson')?.querySelector(':scope > .law-sources');
-      if(sources){
+      const standalone=![...paragraph.childNodes].some(n=>!(n.nodeType===1&&n.matches('cite.study-locator,[data-reader-metadata]'))&&n.textContent.trim());
+      if(sources&&standalone){
         sources.append(note);
         if(!paragraph.textContent.trim())paragraph.hidden=true;
-      }else if(note!==paragraph.lastElementChild||note.nextSibling?.textContent.trim()){
+      }else if(!sources&&(note!==paragraph.lastElementChild||note.nextSibling?.textContent.trim())){
         paragraph.append(note);
       }
     }
   }
   function mount(copy, chapter) {
-    if (!copy || !/^(?:\d+s|laws)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
+    if (!copy || !/^(?:\d+s|laws|articles)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
     separateSourceLines(copy);
     copy.classList.add('study-page');
     if(structured(copy)){mountStructured(copy);return;}

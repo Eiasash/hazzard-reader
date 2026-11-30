@@ -91,15 +91,17 @@ window.HazzardLawCards = (() => {
         if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
-        link.href = '?chapter=laws&lawCard=' + encodeURIComponent(card.id) + '#law-card-' + encodeURIComponent(card.id);
+        link.href = sourceURL(card.id, true);
         link.textContent = 'Study: ' + card.title;
         line.append(link); citations.append(line);
       }
       if (studyOnly || host.querySelector('.law-question-links,.mcq-source-text a[data-law-source]')) return;
       const links = document.createElement('div'); links.className = 'exam-evidence law-question-links';
+      const articleSet = new Set(data.articles?.cards || []);
       for (const card of [...data.cards, ...(data.articles?.cards || [])].filter(c => teaches(c) && !isHarrisonCard(c) && (c.imaItem || c.articleItem || c.citedInPastPapers || c.questions.some(q => q.id === id && q.showBasis)) && c.questions.some(q => q.id === id))) {
         const link = document.createElement('a'); link.dir = 'auto';
-        link.href = '?chapter=laws&lawCard=' + encodeURIComponent(card.id) + '#law-card-' + encodeURIComponent(card.id);
+        const isArticle = !!card.articleItem || articleSet.has(card);
+        link.href = isArticle ? '?chapter=articles#law-card-' + encodeURIComponent(card.id) : '?chapter=laws#law-card-' + encodeURIComponent(card.id);
         link.textContent = card.id.startsWith('valve-') ? 'Study: ' + card.title : (card.articleItem ? 'IMA article ' + card.articleItem : card.imaItem ? 'IMA ' + card.imaItem : 'Cited source') + ' · ' + card.title;
         const question=card.questions.find(q=>q.id===id);
         const base=citations?.querySelector('.mcq-source-text');
@@ -116,7 +118,30 @@ window.HazzardLawCards = (() => {
   function teaches(card){
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
   }
-  function sourceURL(id){return '?chapter=laws&lawCard='+encodeURIComponent(id)+'#law-card-'+encodeURIComponent(id);}
+  function sourceURL(id,harrison=false){return harrison?'?chapter=articles&lawCard='+encodeURIComponent(id)+'#law-card-'+encodeURIComponent(id):'?chapter=articles#law-card-'+encodeURIComponent(id);}
+  function shortLocator(raw,isClinical=false){
+    if(!isClinical)return null;
+    let s=String(raw||'').trim();
+    if(!s||/^(?:I{1,3}[ab]?|[123])\s*\/\s*[A-C]/i.test(s)||/^sic\b/i.test(s))return null;
+    if(!/(?:\bBox\b|\bTables?\b|\bFig(?:ure)?s?\.?|\bpp?\.?\s*[ES]?\d|\bp\d|\be\d|\bSection\b|\bsection\b|\bsections\b|\bitem\b|\brecommendation)/i.test(s))return null;
+    s=s.replace(/^(?:AGS Beers 2023|Harrison 2[012]e),\s*/,'');
+    const out=[];
+    for(let p of s.split(';')){
+      p=p.trim();
+      if(!p||/^(?:Definition|Ungraded\b.*)$/i.test(p))continue;
+      p=p.replace(/^[A-Z0-9\s/&–—-]+(?:[—–-]\s*[^,;]+)?,\s*(?=(?:Box|Tables?|Fig(?:ure)?s?\.?|pp?\.|Section|sec\.))/,'');
+      if(/^[A-Z][A-Z0-9\s/&–—-]+$/.test(p)||/^[A-Z]{3,}\b.*[—–-]/.test(p))continue;
+      p=p.replace(/\s*\/\s*PDF\s+pp?\.?\s*[\d–\-,\s]+/gi,'');
+      p=p.replace(/\bPDF\s+(?=pp?\.)/gi,'');
+      p=p.replace(/^chapter\s+(?=pp?\.)/i,'');
+      p=p.replace(/\bRecommendation (Tables?)\b/g,'Rec. $1');
+      p=p.replace(/\brecommendations\b/g,'recs.').replace(/\brecommendation\b/g,'rec.');
+      p=p.replace(/^(Box\s+[\w–-]+),\s*(Tables?\s+[\w–-]+)$/,'$1; $2');
+      p=p.replace(/^[\s,;]+|[\s,;]+$/g,'');
+      if(p&&!out.includes(p))out.push(p);
+    }
+    return '('+(out.length?out.join('; '):s)+')';
+  }
   // Ingest file names are not titles. A source line shows its citation; a file
   // name is read as words only when nothing else on the line identifies it.
   const FILE_END=/\.(?:pdf|html?|xml|docx?)\s*$/i;
@@ -172,25 +197,39 @@ window.HazzardLawCards = (() => {
     }
     return details.childElementCount>1?details:null;
   }
-  function lesson(card,layout){
+  function formatBulletPart(part,isClinical){
+    const hasExt=/\.(?:pdf|html?|xml|docx?)\b/iu;
+    let cleaned=hasExt.test(part)?part.replace(/\[([^\]]+)\]/gu,(m,inner)=>hasExt.test(inner)?'['+withoutFiles(inner)+']':m):part;
+    if(isClinical){
+      cleaned=cleaned.replace(/\s*\[([^\]]+)\](\s*)$/u,(m,inner,tail)=>{
+        const short=shortLocator(inner,true);
+        return short?' '+short+tail:m;
+      });
+    }
+    return cleaned;
+  }
+  function lesson(card,layout,isClinical=false){
     const section=document.createElement('section');section.id='law-card-'+card.id;section.className='law-lesson';
     const heading=document.createElement('h2');cardText(heading,card.studyTitle||card.title,layout);section.append(heading);
     const list=document.createElement('ul');for(const text of new Set(card.bullets)){
       if(!text.trim())continue;
       const li=document.createElement('li');
+      const priorPlain=text.replace(/<cite class="study-locator">[\s\S]*?<\/cite>/g,'').replace(/\s+/g,' ').trim();
       for(const part of text.split(/(<cite class="study-locator">[^<]+<\/cite>)/g)){
         if(!part)continue;
         if(part.startsWith('<cite class="study-locator">')){
           const note=document.createElement('cite');note.className='study-locator';
-          const text=withoutFiles(part.slice('<cite class="study-locator">'.length,-'</cite>'.length));
-          note.dir=primaryDir(text);
-          cardText(note,text,layout);isolateLocators(note);li.append(note);
+          let loc=withoutFiles(part.slice('<cite class="study-locator">'.length,-'</cite>'.length));
+          if(isClinical)loc=formatBulletPart(loc,true);
+          note.dir=primaryDir(loc);
+          cardText(note,loc,layout);isolateLocators(note);li.append(note);
         }else{
-          const hasExt=/\.(?:pdf|html?|xml|docx?)\b/iu;
-          const cleaned=hasExt.test(part)?part.replace(/\[([^\]]+)\]/gu,(m,inner)=>hasExt.test(inner)?'['+withoutFiles(inner)+']':m):part;
+          const cleaned=formatBulletPart(part,isClinical);
           cardText(li,cleaned,layout);isolateLocators(li);
         }
       }
+      const nextPlain=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('cite.study-locator,[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
+      if(isClinical&&priorPlain&&nextPlain&&priorPlain!==nextPlain)li.dataset.priorBullet=priorPlain;
       list.append(li);
     }
     section.append(list);
@@ -200,42 +239,80 @@ window.HazzardLawCards = (() => {
   }
   function sourceIndex(cards,selected){
     const details=document.createElement('details'),heading=document.createElement('summary');
-    details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Clinical sources';details.append(heading);
+    details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Harrison chapters (P005)';details.append(heading);
     details.addEventListener('toggle',()=>{
       if(!details.open||details.childElementCount>1)return;
       const list=document.createElement('ul');
       for(const card of cards){
         if(card.id===selected)continue;
-        const li=document.createElement('li'),a=document.createElement('a');a.href=sourceURL(card.id);a.textContent=card.studyTitle||card.title;li.append(a);list.append(li);
+        const li=document.createElement('li'),a=document.createElement('a');a.href=sourceURL(card.id,true);a.textContent=card.studyTitle||card.title;li.append(a);list.append(li);
       }
       details.append(list);
     });
     return details;
   }
-  async function decorate(copy,selected='',saved={}){
-    if(copy.dataset.chapterId!=='laws'||copy.querySelector('.law-lessons'))return;
-    const data=await read(),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
-    let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
-    const clinical=c=>isHarrisonCard(c)||!!c.articleItem||data.articles.cards.includes(c);
-    const extra=all.filter(c=>teaches(c)&&clinical(c));
-    const focus=requested&&teaches(requested)&&clinical(requested)?requested:null;
-    const wrap=document.createElement('div');wrap.className='law-lessons';copy.dataset.lawSource=selected;
-    const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
-    for(const card of all){
-      if(!teaches(card))continue;
-      const show=focus?card.id===focus.id:!clinical(card);
-      if(!show&&!quotes.some(q=>card.bullets.some(t=>t.replace(/<\/?cite\b[^>]*>/g,'').includes(q))))continue;
-      const section=lesson(card,data.layout);section.hidden=!show;
-      for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
-      wrap.append(section);
+  function bulletAliases(copy,chapter='articles'){
+    const out=[];
+    for(const li of copy.querySelectorAll('.law-lesson li[data-prior-bullet]')){
+      const unitId=li.dataset.unit||li.querySelector('[data-unit]')?.dataset.unit;
+      const oldStr=li.dataset.priorBullet;
+      const cur=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
+      if(!unitId||!cur||oldStr===cur)continue;
+      let pre=0;while(pre<oldStr.length&&pre<cur.length&&oldStr[pre]===cur[pre])pre++;
+      let suf=0;while(suf<oldStr.length-pre&&suf<cur.length-pre&&oldStr[oldStr.length-1-suf]===cur[cur.length-1-suf])suf++;
+      out.push({chapter,id:unitId,old:oldStr,new:cur,edits:[[pre,oldStr.length-suf,pre,cur.length-suf]]});
     }
-    if(focus){
-      const back=document.createElement('a');back.href='?chapter=laws';back.textContent='Israeli law';back.dataset.readerMetadata='source';wrap.prepend(back);
-    }else if(extra.length)wrap.append(sourceIndex(extra));
+    return out;
+  }
+  let cachedArticleCorpus=null;
+  async function matchesClinicalText(quote){
+    const q=String(quote||'').replace(/\s+/g,' ').trim();
+    if(!q)return false;
+    if(!cachedArticleCorpus){
+      const data=await read();
+      const clinicalCards=[...data.articles.cards,...data.cards.filter(isHarrisonCard)];
+      const lawOnlyCards=data.cards.filter(c=>!isHarrisonCard(c));
+      const flatten=cards=>cards.flatMap(c=>[c.title,c.studyTitle||'',...(c.bullets||[]).map(b=>b.replace(/<\/?cite\b[^>]*>/g,'').replace(/\s+/g,' ').trim()),...(c.bullets||[]).map(b=>formatBulletPart(b.replace(/<\/?cite\b[^>]*>/g,''),true).replace(/\s+/g,' ').trim())]).filter(Boolean);
+      cachedArticleCorpus={clinical:flatten(clinicalCards),law:flatten(lawOnlyCards)};
+    }
+    return cachedArticleCorpus.clinical.some(t=>t.includes(q))&&!cachedArticleCorpus.law.some(t=>t.includes(q));
+  }
+  async function decorate(copy,selected='',saved={}){
+    const cid=copy.dataset.chapterId;
+    if((cid!=='laws'&&cid!=='articles')||copy.querySelector('.law-lessons'))return;
+    const data=await read(),articleSet=new Set(data.articles.cards),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
+    let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
+    const clinical=c=>isHarrisonCard(c)||!!c.articleItem||articleSet.has(c);
+    const wrap=document.createElement('div');wrap.className='law-lessons';copy.dataset.lawSource=selected;
+    if(cid==='laws'){
+      for(const card of data.cards){
+        if(!teaches(card)||clinical(card))continue;
+        const section=lesson(card,data.layout,false);
+        for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
+        wrap.append(section);
+      }
+    }else{
+      const orderedArticles=[...data.articles.cards].sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
+      const harrison=data.cards.filter(c=>teaches(c)&&isHarrisonCard(c));
+      const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
+      const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
+      for(const card of [...orderedArticles,...harrison]){
+        if(!teaches(card))continue;
+        const isH=isHarrisonCard(card);
+        const show=focus?card.id===focus.id:!isH;
+        if(!show&&!quotes.some(q=>card.bullets.some(t=>t.replace(/<\/?cite\b[^>]*>/g,'').includes(q)||formatBulletPart(t.replace(/<\/?cite\b[^>]*>/g,''),true).includes(q))))continue;
+        const section=lesson(card,data.layout,true);section.hidden=!show;
+        for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
+        wrap.append(section);
+      }
+      if(focus){
+        const back=document.createElement('a');back.href='?chapter=articles';back.textContent='Required articles';back.dataset.readerMetadata='source';wrap.prepend(back);
+      }else if(harrison.length)wrap.append(sourceIndex(harrison));
+    }
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);
     isolateLocators(copy);
   }
 
 
-  return {decorate, questionLinks, isolateLocators};
+  return {decorate, questionLinks, isolateLocators, bulletAliases, matchesClinicalText};
 })();

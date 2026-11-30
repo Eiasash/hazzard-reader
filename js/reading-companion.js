@@ -6,6 +6,12 @@ window.HazzardRouter=(()=>{
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
   }
   function canonical(url){
+    const lawCard=url.searchParams.get('lawCard')||'';
+    if(url.searchParams.get('chapter')==='laws'&&/^(?:ima-article-|cited-(?!moh-)|valve-|ima-harrison-)/.test(lawCard)){
+      url.searchParams.set('chapter','articles');
+      if(!lawCard.startsWith('ima-harrison-'))url.searchParams.delete('lawCard');
+      if(!url.hash)url.hash='#law-card-'+encodeURIComponent(lawCard);
+    }
     if(url.searchParams.get('chapter')==='bank'&&url.hash==='#saved'){
       url.search='?tab=notebook';url.hash='';
     }

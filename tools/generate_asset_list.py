@@ -36,16 +36,23 @@ for image_path in sorted((ROOT / 'chapters').iterdir()):
             if image_path.name in printed_captions:
                 dimensions.append(1)
             image_sizes[image_path.name] = dimensions
+mcq_image_sizes = {}
+mcq_images_dir = ROOT / 'data/mcq/images'
+if mcq_images_dir.exists():
+    for image_path in sorted(mcq_images_dir.iterdir()):
+        if image_path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp'}:
+            with Image.open(image_path) as image:
+                mcq_image_sizes[image_path.name] = list(image.size)
 index_path = ROOT / 'index.html'
 with index_path.open(encoding='utf-8', newline='') as source:
     html = source.read()
-html, count = re.subn(r'const imageSizes=\{[^\n]+\};',
-    'const imageSizes=' + json.dumps(image_sizes, separators=(',', ':')) + ';', html)
+html, count = re.subn(r'const imageSizes=\{[^\n]+\};(?:window\.HazzardQuestionImages=\{[^\n]+\};)?',
+    'const imageSizes=' + json.dumps(image_sizes, separators=(',', ':')) + ';window.HazzardQuestionImages=' + json.dumps(mcq_image_sizes, separators=(',', ':')) + ';', html)
 if count != 1:
     raise ValueError(f'Expected one chapter image-size map, found {count}')
 with index_path.open('w', encoding='utf-8', newline='') as target:
     target.write(html)
-print(f'Generated dimensions for {len(image_sizes)} chapter images')
+print(f'Generated dimensions for {len(image_sizes)} chapter images and {len(mcq_image_sizes)} question images')
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
 references = json.loads((ROOT / 'data/mcq/exam-references.json').read_text(encoding='utf-8'))
 years = sorted({q['sitting'][:4] for q in references['questions'].values()}, reverse=True)

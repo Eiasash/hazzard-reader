@@ -14,10 +14,19 @@ def generate():
         [str(e["number"]), (ROOT / "chapters" / e["file"]).read_text(encoding="utf-8")]
         for e in manifest["chapters"]
     ]
-    javascript = r"""entries => {
+    law_cards = json.loads((ROOT / "data/law-cards.json").read_text(encoding="utf-8"))
+    law_layout = json.loads((ROOT / "data/law-card-layout.json").read_text(encoding="utf-8"))
+    javascript = r"""async ([entries, lawCards, lawLayout]) => {
+      window.fetch = async url => {
+        if (String(url).includes('law-card-layout.json')) return {ok: true, json: async () => lawLayout};
+        if (String(url).includes('law-cards.json')) return {ok: true, json: async () => lawCards};
+        throw new Error('Unexpected fetch: ' + url);
+      };
       const {renderMarkdown, smoothPageMarkers, searchText, searchBlocks} = HazzardChapterContent;
-      return entries.map(([id, markdown]) => {
-        const root = document.createElement('div');
+      const out = [];
+      for (const [id, markdown] of entries) {
+        const root = document.createElement('article');
+        root.dataset.chapterId = id;
         root.innerHTML = renderMarkdown(markdown,id);
         const prompts = /^(?:\d+s|laws)$/.test(id) ? HazzardFlashcards.recallBlocks(root,id).map(({answer,prompt,summary,key}) => {
           const norm = s=>s.replace(/[*_]+/g,'').replace(/\s+/g,' ').trim();
@@ -49,9 +58,11 @@ def generate():
         const pages = [...root.querySelectorAll('[id]')].filter(e=>/^p\d+$/.test(e.id)).map(e=>Number(e.id.slice(1)));
         HazzardChapterContent.formatReadEndMatter(root,id);
         HazzardFlashcards.foldRecall(root,id,{});
+        if (id === 'laws' || id === 'articles') await HazzardLawCards.decorate(root, '', {});
         smoothPageMarkers(root);
-        return [id, searchBlocks(root).map(searchText), prompts, pages];
-      });
+        out.push([id, searchBlocks(root).map(searchText), prompts, pages]);
+      }
+      return out;
     }"""
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True, channel="chrome")
@@ -59,8 +70,10 @@ def generate():
             page = browser.new_page()
             page.add_script_tag(path=str(ROOT / "js/marked.min.js"))
             page.add_script_tag(path=str(ROOT / "js/chapter-content.js"))
+            page.add_script_tag(path=str(ROOT / "js/exam-evidence.js"))
+            page.add_script_tag(path=str(ROOT / "js/law-cards.js"))
             page.add_script_tag(path=str(ROOT / "js/flashcards.js"))
-            rows = page.evaluate(javascript, entries)
+            rows = page.evaluate(javascript, [entries, law_cards, law_layout])
         finally:
             browser.close()
     publish([row for _,_,prompts,_ in rows for row in prompts],

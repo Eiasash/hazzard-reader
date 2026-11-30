@@ -37,8 +37,9 @@ window.HazzardChanged = (() => {
   async function refresh() {
     const ticket = ++refreshTicket;
     const host = document.getElementById('changedQuestions');
-    const settingsVisible = !document.querySelector('[data-pane="tools"]')?.hidden || !document.querySelector('[data-pane="backup"]')?.hidden || !!document.getElementById('appearanceStatus')?.open;
-    if (!host || (document.getElementById('desk')?.hidden !== false && document.querySelector('[data-pane="practice"]')?.hidden !== false && !settingsVisible)) return;
+    const panelOpen = !!document.getElementById('panel')?.open;
+    const settingsVisible = panelOpen && (!document.querySelector('[data-pane="tools"]')?.hidden || !document.querySelector('[data-pane="backup"]')?.hidden || !!document.getElementById('appearanceStatus')?.open);
+    if (!host || (!(panelOpen && document.querySelector('[data-pane="practice"]')?.hidden === false) && !settingsVisible)) return;
     try {
       const entries = await load();
       await HazzardMCQ.loadAliases();

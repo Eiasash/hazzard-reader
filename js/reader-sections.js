@@ -52,22 +52,22 @@ window.HazzardSections = (() => {
   }
 
   async function officialCounts(copy, chapter, rows) {
-    const base = chapter.replace(/s$/, '');
-    const law = base === 'law';
-    const [data, catalog, lawIds] = await Promise.all([
+    const base = /^(?:\d+|law)s$/.test(chapter) ? chapter.slice(0, -1) : chapter;
+    const special = base === 'law' || base === 'articles';
+    const [data, catalog, specialIds] = await Promise.all([
       HazzardEvidence.load(), HazzardQuestionData.catalog(),
-      law ? HazzardMCQ.preload().then(([, , , collections]) => collections.israeliLawEthics.ids) : []
+      special ? HazzardMCQ.preload().then(([, , , collections]) => base === 'law' ? collections.israeliLawEthics.ids : (collections.suppliedArticles?.ids || [])) : []
     ]);
     const official = new Set(catalog.filter(q => q.kind === 'past' && !q.retired && data.questions[q.id]).map(q => q.id));
-    const members = new Set(law ? lawIds : HazzardEvidence.studyIds(data, base));
+    const members = new Set(special ? specialIds : HazzardEvidence.studyIds(data, base));
     const title = rows.find(row => row.heading.tagName === 'H1');
     const byHeading = new Map(rows.map(row => [row.heading, row]));
     const badges = new Map(), linked = new Map(), printed = new Map(), cited = new Map();
     const pages = new Map();
     for (const id of official) {
       const entry = data.questions[id];
-      if (!law && entry.chapters.includes(base)) members.add(id);
-      if (law || entry.status !== 'resolved' || Number(entry.sitting.slice(0, 4)) < 2023) continue;
+      if (!special && entry.chapters.includes(base)) members.add(id);
+      if (special || entry.status !== 'resolved' || Number(entry.sitting.slice(0, 4)) < 2023) continue;
       for (const source of entry.pages) {
         if (!source.available || String(source.readerChapter || source.chapter) !== base) continue;
         members.add(id);
@@ -76,7 +76,7 @@ window.HazzardSections = (() => {
       }
     }
 
-    const legacyStudy = chapter !== base && !law && !copy.querySelector('[data-exam-ids],[data-exam-page]');
+    const legacyStudy = chapter !== base && !special && !copy.querySelector('[data-exam-ids],[data-exam-page]');
     const scan = [headings, cardTitles, 'a[href*="q="]', 'a[id^="p"]'];
     if (legacyStudy) scan.push('p,li');
     let section = title;
@@ -140,7 +140,7 @@ window.HazzardSections = (() => {
     document.getElementById('readerSectionOutline')?.remove();
     document.querySelector('[data-pane="contents"] .section-picker-list')?.remove();
     const chapter = copy.dataset.chapterId;
-    if (!/^(?:\d+s?|laws?)$/.test(chapter) || copy.dataset.notLoaded) return;
+    if (!/^(?:\d+s?|laws?|articles)$/.test(chapter) || copy.dataset.notLoaded) return;
     const nodes = sectionNodes(copy);
     if (!nodes.length) return;
     land = landOnHeading;
@@ -204,7 +204,7 @@ window.HazzardSections = (() => {
       }
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
       const canonical=copy.dataset.canonicalTitle||copy.querySelector('h1')?.innerText||'Sections';
-      const base=chapter.replace(/s$/,''),chapterLabel=(base==='law'?'':base+' · ')+canonical;
+      const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,chapterLabel=(base==='law'||base==='articles'?'':base+' · ')+canonical;
       if(trigger.textContent!==chapterLabel)trigger.textContent=chapterLabel;
       trigger.title=canonical;trigger.setAttribute('aria-label','Sections · '+chapterLabel+(selected?' · Current section: '+active:''));
       if(strip.textContent!==active)strip.textContent=active;
