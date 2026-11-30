@@ -50,9 +50,7 @@ Key points in the gynecologic history and physical examination are listed in Tab
 
 <a id="p528"></a>**[p. 528]**
 
-Diethylstilbestrol (DES) is an often-forgotten cancer risk factor that should be assessed. It was synthesized in 1938 and prescribed to pregnant women until 1971 in the United States and the early 1980s in some European countries. An estimated 5 to 10 million women worldwide took DES during pregnancy. An increased breast cancer
-
-risk has been seen in both women who received DES and their female fetuses exposed in utero (DES daughters). The increased risk of vaginal clear cell adenocarcinoma and cervical neoplasia in DES daughters continues into the fifth decade, but little is known about epidemiology of these conditions in advanced age.
+Diethylstilbestrol (DES) is an often-forgotten cancer risk factor that should be assessed. It was synthesized in 1938 and prescribed to pregnant women until 1971 in the United States and the early 1980s in some European countries. An estimated 5 to 10 million women worldwide took DES during pregnancy. An increased breast cancer risk has been seen in both women who received DES and their female fetuses exposed in utero (DES daughters). The increased risk of vaginal clear cell adenocarcinoma and cervical neoplasia in DES daughters continues into the fifth decade, but little is known about epidemiology of these conditions in advanced age.
 
 ### Physical Examination
 
@@ -78,9 +76,7 @@ The American College of Obstetricians and Gynecologists (ACOG) is unique in clea
 
 While numerous studies address breast cancer, less is known about the epidemiology of benign breast disease in older women, but it may represent a significant number of primary care encounters. The breast is a complex structure subject to many pathologic conditions, both intrinsic and extrinsic. These may involve skin, connective tissue, ligaments, nerves, vasculature, lymphatics, and muscles in addition to mammary ducts and alveoli.
 
-A clinical breast examination begins with inspection to evaluate overall symmetry and presence of skin changes
-
-such as erythema, swelling, and bulging or retraction of the nipple and areola. Palpation should include axillary, supraclavicular, and infraclavicular lymph nodes. Pertinent positive and negative findings should be documented, ideally in all patients, but especially if there is any breast complaint. Symptomatic problems can be categorized as a lump, pain, nipple discharge, or inflammation and should be evaluated and appropriately documented.
+A clinical breast examination begins with inspection to evaluate overall symmetry and presence of skin changes such as erythema, swelling, and bulging or retraction of the nipple and areola. Palpation should include axillary, supraclavicular, and infraclavicular lymph nodes. Pertinent positive and negative findings should be documented, ideally in all patients, but especially if there is any breast complaint. Symptomatic problems can be categorized as a lump, pain, nipple discharge, or inflammation and should be evaluated and appropriately documented.
 
 ### Breast Lump
 
@@ -92,11 +88,7 @@ Mastalgia is common and rarely indicates pathology. The prevalence of breast pai
 
 Symptoms may be unilateral or bilateral, intermittent, or persistent, sharp, or aching. Only half of women with significant breast pain seek medical attention. Cancer uncommonly presents with breast pain, and mastalgia is not an indication for a diagnostic mammogram. Focal persistent pain may be associated with cancer in 1% to 3% of patients, but primarily in younger women. If focal persistent pain is concerning, a diagnostic mammogram and ultrasound can adequately rule out cancer, or the patient may be referred.
 
-Pain sources intrinsic to the breast include fibrocystic disease, duct ectasia, trauma, sclerosing adenosis, and stretching of Cooper ligaments. Conditions external to the
-
-<a id="p530"></a>**[p. 530]**
-
-breast but perceived as breast pain include costochondritis (Tietze syndrome), cervical radiculopathy, intercostal neuralgia, thrombophlebitis of the thoracoepigastric vein (Mondor disease), herpes zoster, angina, cholecystitis, and hiatal hernia. The affected breast(s) should be palpated to differentiate breast from chest wall pain. If findings are negative and mammographic screening is current, the patient can be offered reassurance and follow up. Interference with activities such as physical contact, sexual activity, exercising, and sleeping may indicate a need for more aggressive pain management, starting with a well-fitted brassiere with good support and nonsteroidal anti-inflammatory drugs or acetaminophen. Prescription pharmacologic agents for mastalgia have side effects and are supported by limited data. Danazol is the only FDA-approved medication for mastalgia. Tamoxifen has also shown efficacy. However, both of these medications come with significant side effects and are targeted for the treatment of cyclic breast pain, which should not be found in the older population.
+Pain sources intrinsic to the breast include fibrocystic disease, duct ectasia, trauma, sclerosing adenosis, and stretching of Cooper ligaments. Conditions external to the <a id="p530"></a>**[p. 530]** breast but perceived as breast pain include costochondritis (Tietze syndrome), cervical radiculopathy, intercostal neuralgia, thrombophlebitis of the thoracoepigastric vein (Mondor disease), herpes zoster, angina, cholecystitis, and hiatal hernia. The affected breast(s) should be palpated to differentiate breast from chest wall pain. If findings are negative and mammographic screening is current, the patient can be offered reassurance and follow up. Interference with activities such as physical contact, sexual activity, exercising, and sleeping may indicate a need for more aggressive pain management, starting with a well-fitted brassiere with good support and nonsteroidal anti-inflammatory drugs or acetaminophen. Prescription pharmacologic agents for mastalgia have side effects and are supported by limited data. Danazol is the only FDA-approved medication for mastalgia. Tamoxifen has also shown efficacy. However, both of these medications come with significant side effects and are targeted for the treatment of cyclic breast pain, which should not be found in the older population.
 
 ### Nipple Discharge
 
@@ -104,9 +96,7 @@ Breasts are secretory organs and discharge is a common symptom. Important nipple
 
 ### Breast Inflammation
 
-Inflammatory conditions intrinsic to the breast include duct ectasia, fat necrosis, a ruptured inflammatory cyst, an inflammatory abscess due to obstructed ducts, idiopathic
-
-granulomatous mastitis, foreign body, radiation, and inflammatory carcinoma. Smoking, diabetes, and rheumatoid arthritis predispose to abscesses. The most common pathogen is Staphylococcus aureus. Risk factors for methicillin-resistant S aureus include diabetes and residence in long-term care. Most abscesses respond well to drainage and antibiotics. Consultation should be obtained for recurrent or persistent abscess. Conditions extrinsic to the breast that may present with inflammation include metastatic lung cancer, Wegener granulomatosis, sarcoidosis, and other skin diseases.
+Inflammatory conditions intrinsic to the breast include duct ectasia, fat necrosis, a ruptured inflammatory cyst, an inflammatory abscess due to obstructed ducts, idiopathic granulomatous mastitis, foreign body, radiation, and inflammatory carcinoma. Smoking, diabetes, and rheumatoid arthritis predispose to abscesses. The most common pathogen is Staphylococcus aureus. Risk factors for methicillin-resistant S aureus include diabetes and residence in long-term care. Most abscesses respond well to drainage and antibiotics. Consultation should be obtained for recurrent or persistent abscess. Conditions extrinsic to the breast that may present with inflammation include metastatic lung cancer, Wegener granulomatosis, sarcoidosis, and other skin diseases.
 
 ## PELVIC PAIN
 
@@ -114,11 +104,7 @@ Perceived “pelvic” pain may arise from any component between the umbilicus a
 
 Older women rarely experience the same type of chronic pelvic pain (≥ 6 months) that plagues women in their reproductive years, with “cross-talk” between pelvic organ structures, pelvic tension myalgia, and central sensitization. POP is a more common ailment in the geriatric population and may cause low back or pelvic pain. Pelvic floor repair with synthetic mesh may result in chronic pain. More likely etiologies of chronic pelvic pain involve the gastrointestinal and musculoskeletal systems. The abdomen, low back, and hips should be evaluated. Myofascial pain with trigger points in the lower abdomen is a particularly notorious pelvic pain impostor. This occurs in 30% of patients with chronic abdominal pain, frequently misrepresented as visceral or functional pain. A finding of myofascial trigger points with the Carnett test (increased point tenderness with partial sit-up tensing the abdominal muscles) does not completely rule out internal causes of pain, but initial treatment of this will clarify the etiology.
 
-Following evaluation of the abdomen, back, bony pelvis, and hips, the pelvic examination should proceed slowly, assessing sensation and tenderness from external to internal. Urethra, bladder, and pelvic musculature can be sequentially palpated. If abdominal pain or tenderness
-
-<a id="p531"></a>**[p. 531]**
-
-is present, begin the “bimanual” examination of the uterus and ovaries using only the vaginal hand. After assessing cervical, uterine, and adnexal tenderness without abdominal palpation, proceed to bimanual evaluation. If the cause is unknown, repeating the examination at subsequent visits is valuable, as the findings typically vary somewhat. Vulvovaginal pain examination is addressed below.
+Following evaluation of the abdomen, back, bony pelvis, and hips, the pelvic examination should proceed slowly, assessing sensation and tenderness from external to internal. Urethra, bladder, and pelvic musculature can be sequentially palpated. If abdominal pain or tenderness <a id="p531"></a>**[p. 531]** is present, begin the “bimanual” examination of the uterus and ovaries using only the vaginal hand. After assessing cervical, uterine, and adnexal tenderness without abdominal palpation, proceed to bimanual evaluation. If the cause is unknown, repeating the examination at subsequent visits is valuable, as the findings typically vary somewhat. Vulvovaginal pain examination is addressed below.
 
 ## VULVAR AND VAGINAL ISSUES
 
@@ -146,9 +132,7 @@ Lichen simplex chronicus is characterized as an eczematoid disease of hyperkerat
 
 ### Lichen Sclerosus
 
-Lichen sclerosus is a chronic inflammatory disease that can occur at any age, its highest prevalence being after menopause. It may have an autoimmune etiology and is frequently associated with other autoimmune disorders. Pruritus is characteristic, but it may be asymptomatic. Typical lesions are porcelain white papules and plaques, often with areas of ecchymosis or purpura. Perianal involvement can create the classic “figure of eight” appearance. In more advanced cases, vulvar architecture is lost, with labial fusion, clitoral hood phimosis, and fissures. Scarring may lead to introital narrowing. The malignant potential of lichen sclerosus is debated but may be as high as 4% to 5%. Biopsy confirmation of the diagnosis and visual inspection at least annually are advisable. Treatment is necessary only to control symptoms. Typical regimens involve moderate strength topical glucocorticoids for at least 4 weeks, then tapering to a lower dosing frequency. A subsequent maintenance regimen of
-
-daily or twice-daily emollient may reduce the frequency of symptomatic flares. Estrogen has little or no effect on lichen sclerosus but can improve the resilience of unaffected areas, and estrogen cream can serve as an emollient.
+Lichen sclerosus is a chronic inflammatory disease that can occur at any age, its highest prevalence being after menopause. It may have an autoimmune etiology and is frequently associated with other autoimmune disorders. Pruritus is characteristic, but it may be asymptomatic. Typical lesions are porcelain white papules and plaques, often with areas of ecchymosis or purpura. Perianal involvement can create the classic “figure of eight” appearance. In more advanced cases, vulvar architecture is lost, with labial fusion, clitoral hood phimosis, and fissures. Scarring may lead to introital narrowing. The malignant potential of lichen sclerosus is debated but may be as high as 4% to 5%. Biopsy confirmation of the diagnosis and visual inspection at least annually are advisable. Treatment is necessary only to control symptoms. Typical regimens involve moderate strength topical glucocorticoids for at least 4 weeks, then tapering to a lower dosing frequency. A subsequent maintenance regimen of daily or twice-daily emollient may reduce the frequency of symptomatic flares. Estrogen has little or no effect on lichen sclerosus but can improve the resilience of unaffected areas, and estrogen cream can serve as an emollient.
 
 ### Lichen Planus
 
@@ -162,11 +146,7 @@ The differential diagnosis of genital ulceration includes sexually transmitted d
 
 Vulvar carcinoma is a rare malignancy and represents less than 5% of all cancers in the female genital tract. However, even though vulvar carcinoma remains uncommon, the incidence is increasing with an estimated 6020 new cases of vulvar carcinoma diagnosed in the United States annually and an estimated 1150 deaths from the disease. The average age of diagnosis is 68.7 with 70% of vulvar cancer diagnoses occurring in women over the age of 60.
 
-Squamous cell carcinomas (SCC) of the vulva are the most common histologic subtype, accounting for 90% of vulvar cancers. There are two distinct pathways involving the pathogenesis of SCC of the vulva and its precursor lesion, vulvar intraepithelial neoplasia (VIN). In the past, VIN included grades 1 to 3, but the nomenclature has recently changed, and VIN now refers only to high-grade lesions of
-
-<a id="p533"></a>**[p. 533]**
-
-the vulva. Human papillomavirus (HPV)-associated VIN, also referred to as usual type VIN, occurs more frequently in younger women and is mostly associated with the carcinogenic HPV genotypes, most commonly HPV 16. HPV-independent VIN, or differentiated VIN, occurs more frequently in older women and is associated with chronic inflammation that is secondary to underlying dermatologic conditions such as lichen sclerosus or lichen planus. The HPV-associated VIN develops slowly and then will spontaneously regress. On the other hand, the HPV-independent VIN is more likely to progress rapidly to invasive squamous cell cancer. Presentation is often with vulvar burning or pruritus.
+Squamous cell carcinomas (SCC) of the vulva are the most common histologic subtype, accounting for 90% of vulvar cancers. There are two distinct pathways involving the pathogenesis of SCC of the vulva and its precursor lesion, vulvar intraepithelial neoplasia (VIN). In the past, VIN included grades 1 to 3, but the nomenclature has recently changed, and VIN now refers only to high-grade lesions of <a id="p533"></a>**[p. 533]** the vulva. Human papillomavirus (HPV)-associated VIN, also referred to as usual type VIN, occurs more frequently in younger women and is mostly associated with the carcinogenic HPV genotypes, most commonly HPV 16. HPV-independent VIN, or differentiated VIN, occurs more frequently in older women and is associated with chronic inflammation that is secondary to underlying dermatologic conditions such as lichen sclerosus or lichen planus. The HPV-associated VIN develops slowly and then will spontaneously regress. On the other hand, the HPV-independent VIN is more likely to progress rapidly to invasive squamous cell cancer. Presentation is often with vulvar burning or pruritus.
 
 Vulvar cancer is surgically staged. The presence or absence of lymph node metastasis is the most important prognostic factor for women with this disease. Five-year survival in the absence of nodal metastasis is 91% compared to only 57% for patients with node-positive disease.
 
@@ -178,27 +158,21 @@ To evaluate vulvar or vaginal pain, the perineum from the mons pubis to the anus
 
 Vulvodynia is chronic vulvar pain that persists for greater than 3 to 6 months in the absence of another clinically identifiable condition. In 2015, the ISSVD updated vulvar pain classifications into two categories: (1) vulvar pain caused by a specific disorder (infection, inflammation, neoplasm, trauma, hormonal deficiency, neurologic disease, or iatrogenic etiology) and (2) vulvodynia, defined as vulvar pain of at least 3 months’ duration, without an identifiable cause. While the true prevalence of vulvodynia is unknown, estimated prevalence is between 10% and 16% over a woman’s lifetime and tends to be more common in older patients. Women may have both a specific disorder and vulvodynia and may require concurrent or sequential management since vulvodynia is a diagnosis of exclusion.
 
-Vulvodynia may be provoked, unprovoked, or both, and generalized or localized. “Localized provoked vulvodynia” denotes the condition formerly termed vulvar
-
-vestibulitis. The suffix “itis” is technically inaccurate as inflammation is not usually present. Pain located specifically in the vestibule is referred to as vestibulodynia. This is not particularly associated with aging or atrophy. This condition is poorly understood and may be frustrating for patients and can be difficult to treat. After ruling out known causes of discomfort (infection, dermatitis, genitourinary syndrome, post herpetic neuralgia, etc.), the approach to continued vulvodynia generally must be multimodal and often interdisciplinary to address physical as well as psychosocial causes and effects. Pelvic floor physical therapy, cognitive behavioral therapy, couples’ therapy, and/or sexual therapy all may be utilized depending on the specific attributes of a woman’s pain and setting in which it occurs. Neuropathy is thought to be one of the many components and may be addressed using antidepressants that modulate serotonin and norepinephrine as well as low-dose tricyclic antidepressants; however, evidence for the most appropriate agent, dose, and duration are limited and often extrapolated from experience with other chronic pain syndromes. Similarly, other agents such as gabapentin, pregabalin, and carbamazepine may be used as adjunct treatment with physical and cognitive therapies. Topical estrogen is appropriate to ensure that tissue atrophy is not a contributing factor. Glucocorticoid or lidocaine topical preparations rarely improve symptoms for long duration but are reasonable to try both for the effect of their active ingredients and emollient properties. Persistent symptoms may require coordination of care with a pain management specialist.
+Vulvodynia may be provoked, unprovoked, or both, and generalized or localized. “Localized provoked vulvodynia” denotes the condition formerly termed vulvar vestibulitis. The suffix “itis” is technically inaccurate as inflammation is not usually present. Pain located specifically in the vestibule is referred to as vestibulodynia. This is not particularly associated with aging or atrophy. This condition is poorly understood and may be frustrating for patients and can be difficult to treat. After ruling out known causes of discomfort (infection, dermatitis, genitourinary syndrome, post herpetic neuralgia, etc.), the approach to continued vulvodynia generally must be multimodal and often interdisciplinary to address physical as well as psychosocial causes and effects. Pelvic floor physical therapy, cognitive behavioral therapy, couples’ therapy, and/or sexual therapy all may be utilized depending on the specific attributes of a woman’s pain and setting in which it occurs. Neuropathy is thought to be one of the many components and may be addressed using antidepressants that modulate serotonin and norepinephrine as well as low-dose tricyclic antidepressants; however, evidence for the most appropriate agent, dose, and duration are limited and often extrapolated from experience with other chronic pain syndromes. Similarly, other agents such as gabapentin, pregabalin, and carbamazepine may be used as adjunct treatment with physical and cognitive therapies. Topical estrogen is appropriate to ensure that tissue atrophy is not a contributing factor. Glucocorticoid or lidocaine topical preparations rarely improve symptoms for long duration but are reasonable to try both for the effect of their active ingredients and emollient properties. Persistent symptoms may require coordination of care with a pain management specialist.
 
 Unlike the vulva, the vagina is rarely an isolated source of pain unless the patient is sexually active. Simple postmenopausal vaginal atrophy is usually asymptomatic, but dyspareunia is common. Dyspareunia evaluation is guided by historical factors such as past sexual experiences, exact symptoms during intercourse, and examination. The anterior, lateral, and posterior vaginal walls and apex should be inspected and palpated as separately as possible. Atrophic vaginitis considerations are presented below. Patients with presumed atrophic vaginitis that has not responded to estrogen frequently have an unrecognized vulvar condition. Isolated vaginal pain in the absence of intercourse should prompt consideration of surrounding organs and structures, including the pelvic floor musculature and urinary and gastrointestinal tracts.
 
 ### Vaginitis, Vaginosis, and Vaginal Discharge
 
-Symptoms of vaginitis, vaginosis, and vaginal discharge overlap with each other and with those of vulvar conditions. A true bacterial vaginitis is uncommon in the absence of an underlying epithelial disorder. Bacterial vaginosis incidence increases with age, but only requires treatment for bothersome symptoms or planned vaginal surgery. Yeast infection incidence declines with age, but antibiotics, diabetes, immune suppression, and estrogen therapy are risk factors. Trichomonas can be carried asymptomatically and occur recurrently without partner treatment. Coexistence
-
-<a id="p534"></a>**[p. 534]**
-
-with bacterial vaginosis is common. Either estrogen initiation or replacement of vaginal prolapse with a pessary may cause benign white discharge from an increase in epithelial turnover. Desquamative inflammatory vaginitis is an uncommon cause of discharge, burning, and dyspareunia, and may be a manifestation of erosive lichen planus. Rare causes of purulent malodorous discharge include an enterovaginal fistula secondary to diverticulitis, inflammatory bowel disease, or prior surgery.
+Symptoms of vaginitis, vaginosis, and vaginal discharge overlap with each other and with those of vulvar conditions. A true bacterial vaginitis is uncommon in the absence of an underlying epithelial disorder. Bacterial vaginosis incidence increases with age, but only requires treatment for bothersome symptoms or planned vaginal surgery. Yeast infection incidence declines with age, but antibiotics, diabetes, immune suppression, and estrogen therapy are risk factors. Trichomonas can be carried asymptomatically and occur recurrently without partner treatment. Coexistence <a id="p534"></a>**[p. 534]** with bacterial vaginosis is common. Either estrogen initiation or replacement of vaginal prolapse with a pessary may cause benign white discharge from an increase in epithelial turnover. Desquamative inflammatory vaginitis is an uncommon cause of discharge, burning, and dyspareunia, and may be a manifestation of erosive lichen planus. Rare causes of purulent malodorous discharge include an enterovaginal fistula secondary to diverticulitis, inflammatory bowel disease, or prior surgery.
 
 Evaluation of vaginal discharge in younger and older women is largely the same except for vaginal bleeding. Any history of a brown or red discharge necessitates endometrial evaluation. Physical examination is essential to evaluate vaginal discharge as findings often differ from the presumption based on history. With aging and estrogen deficiency, vaginal pH rises, providing a less hospitable environment for both lactobacilli and yeast. However, vaginal candidiasis still occurs and stereotypically is accompanied by symptoms of odorless, thick, white discharge and pruritis. The vulva may be involved with erythema, excoriations, and satellite lesions. On microscopy, pseudohyphae are diagnostic. In contrast, bacterial vaginosis causes a thin, malodorous, gray discharge that on microscopy demonstrates clue cells, which are squamous epithelial cells surrounded by bacteria. If microscopy is not available, commercial tests are available for bacterial vaginosis and Trichomonas vaginalis, and yeast can be cultured. A trichomoniasis diagnosis should prompt sexually transmitted infection screening and treatment of partner(s). Current recommendations for detection and treatment of sexually transmitted diseases are maintained on the website of the Centers for Disease Control and Prevention ([www.cdc.gov/std/default.htm](<https://www.cdc.gov/sti/> "CDC information about sexually transmitted infections.")).
 
 Vaginal atrophy due to hypoestrogenism involves several changes including mucosal thinning; loss of rugae, elasticity, and distensibility; an increase in subepithelial connective tissue and vaginal pH (> 4.5); and reduced secretions which collectively contribute to genitourinary syndrome of menopause. Changes in the vaginal microbiome predispose to urinary tract infections (UTIs). Atrophic “vaginitis” is poorly defined apart from simple atrophy, but is usually diagnosed when symptoms (dryness, itching, irritation, burning, dyspareunia, irritative voiding) or signs (pale, thin, shiny vaginal mucosa, telangiectasias, petechiae, patches of inflammation, discharge) are present (Figure 36-3). A cytologic maturation index would reveal 60% to 100% parabasal cells but is not necessary for the diagnosis.
 
-Low-dose topical estrogen remains the preferred treatment for atrophic vaginitis in most women. It is the most proven for symptom relief, and there are several delivery options, via ring, tablet, capsule, or cream. Examples of low- and moderate-dose vaginal estrogen therapies are listed in Table 36-3. The ring can remain in the vagina for 3 months, releasing 6 to 9 μg of estradiol daily. Tablets containing 10 μg of estradiol may be inserted nightly for 2 weeks, then twice a week indefinitely. Daily use is required initially to stimulate mucosal remodeling, because the very
+Low-dose topical estrogen remains the preferred treatment for atrophic vaginitis in most women. It is the most proven for symptom relief, and there are several delivery options, via ring, tablet, capsule, or cream. Examples of low- and moderate-dose vaginal estrogen therapies are listed in Table 36-3. The ring can remain in the vagina for 3 months, releasing 6 to 9 μg of estradiol daily. Tablets containing 10 μg of estradiol may be inserted nightly for 2 weeks, then twice a week indefinitely. Daily use is required initially to stimulate mucosal remodeling, because the very low maintenance dose alone is not sufficient. The dose and absorption of both the ring and the tablet are specific and well-studied. Serum estradiol rises briefly in the first 24 hours then remains within the postmenopausal range.
 
-low maintenance dose alone is not sufficient. The dose and absorption of both the ring and the tablet are specific and well-studied. Serum estradiol rises briefly in the first 24 hours then remains within the postmenopausal range. Exact low dosage is difficult to achieve with creams, but cream has other advantages. The vehicle soothes the mucosa. Creams are often the least costly approach. The amounts needed to treat atrophic vaginitis are smaller than the lowest measurements on the applicator; using an estimated 1/4 to 1/2 g twice weekly is reasonable. Some women find fingertip application of a pea- or chocolate chip–size amount placed into the vagina easier than inserting an applicator.
+Exact low dosage is difficult to achieve with creams, but cream has other advantages. The vehicle soothes the mucosa. Creams are often the least costly approach. The amounts needed to treat atrophic vaginitis are smaller than the lowest measurements on the applicator; using an estimated 1/4 to 1/2 g twice weekly is reasonable. Some women find fingertip application of a pea- or chocolate chip–size amount placed into the vagina easier than inserting an applicator.
 
 The lower urinary tract is also estrogen sensitive, as estrogen receptors are found in the bladder and urethra. The symptoms of dysuria, urethral discomfort, overactive bladder (OAB, consisting of urinary urgency, frequency, urgency urinary incontinence, nocturia), hematuria, UTIs, and UI are associated with aging. Estrogen has been a mainstay of treatment in urinary tract symptoms. There is a role for transvaginal estrogen in preventing recurrent UTIs.
 
@@ -216,9 +190,7 @@ Other non-estrogen therapies are less reliable in reducing dyspareunia and irrit
 
 ### Vaginal Cancer
 
-Vaginal cancer accounts for 1% or less of female genital tract cancers. Metastatic disease of the vagina is more common than primary vaginal cancer, notably from cancers of the endometrium, cervix, vulva, ovary, breast, rectum, and kidney. The most common primary vaginal cancer is SCC, but adenocarcinoma, sarcoma, melanoma, and others occur. Vaginal SCC is often preceded by vaginal intraepithelial neoplasia, which is associated with concomitant cervical or vulvar neoplasia in about 50% of cases. It is usually
-
-asymptomatic and not easily visible, but induration may be palpable. Two-thirds of cases occur in the upper vagina. Risk factors for primary vaginal cancer are the same as those for cervical cancer, including prior gynecologic cancer and radiation therapy. Bleeding, discharge, pain, and urinary or rectal complaints are presenting symptoms. Survival drops precipitously beyond stage II.
+Vaginal cancer accounts for 1% or less of female genital tract cancers. Metastatic disease of the vagina is more common than primary vaginal cancer, notably from cancers of the endometrium, cervix, vulva, ovary, breast, rectum, and kidney. The most common primary vaginal cancer is SCC, but adenocarcinoma, sarcoma, melanoma, and others occur. Vaginal SCC is often preceded by vaginal intraepithelial neoplasia, which is associated with concomitant cervical or vulvar neoplasia in about 50% of cases. It is usually asymptomatic and not easily visible, but induration may be palpable. Two-thirds of cases occur in the upper vagina. Risk factors for primary vaginal cancer are the same as those for cervical cancer, including prior gynecologic cancer and radiation therapy. Bleeding, discharge, pain, and urinary or rectal complaints are presenting symptoms. Survival drops precipitously beyond stage II.
 
 ## CERVIX UTERI
 
@@ -238,9 +210,7 @@ It is usually within the endocervical canal in older women and not visible. Its 
 
 ### Cervical Cancer
 
-Worldwide, cervical cancer is the most common gynecologic cancer and the fourth most common cancer overall in women. Most incident cases and 87% of cervical cancer-related deaths occur in less-developed countries due to the lack of access to appropriate screening and treatment of preinvasive disease. In the United States, there are an estimated 12,820 cervical cancer diagnoses and 4210 deaths annually. The risk of cervical cancer increases with age, and the case-fatality rate is higher in older women. While women over age 65 years represent approximately 14% of the US female population, more than 20% of new cervical cancer cases and a disproportionate amount of
-
-cervical cancer deaths are in this age group. Most of these are in unscreened or inadequately screened women. Threefourths of cervical cancers are SCC; the remaining adeno-, adenosquamous, and clear cell carcinomas have higher mortality rates. In older women only half to two-thirds of cervical cancers are associated with HPV. Postcoital bleeding may occur at an early stage, but other symptoms (pain and bowel or bladder symptoms) are absent. Radical hysterectomy is the primary treatment for early-stage cervical cancer. Radiation therapy is used for locally advanced disease, as adjunctive treatment, when surgery is not an option, and along with chemotherapy for palliation.
+Worldwide, cervical cancer is the most common gynecologic cancer and the fourth most common cancer overall in women. Most incident cases and 87% of cervical cancer-related deaths occur in less-developed countries due to the lack of access to appropriate screening and treatment of preinvasive disease. In the United States, there are an estimated 12,820 cervical cancer diagnoses and 4210 deaths annually. The risk of cervical cancer increases with age, and the case-fatality rate is higher in older women. While women over age 65 years represent approximately 14% of the US female population, more than 20% of new cervical cancer cases and a disproportionate amount of cervical cancer deaths are in this age group. Most of these are in unscreened or inadequately screened women. Three-fourths of cervical cancers are SCC; the remaining adeno-, adenosquamous, and clear cell carcinomas have higher mortality rates. In older women only half to two-thirds of cervical cancers are associated with HPV. Postcoital bleeding may occur at an early stage, but other symptoms (pain and bowel or bladder symptoms) are absent. Radical hysterectomy is the primary treatment for early-stage cervical cancer. Radiation therapy is used for locally advanced disease, as adjunctive treatment, when surgery is not an option, and along with chemotherapy for palliation.
 
 ### Cervical Cancer Screening (Table 36-4)
 
@@ -256,9 +226,7 @@ Cervical cancer screening has evolved from microscopy of exfoliated cells in the
 
 The ACOG, American Society for Colposcopy and Cervical Pathology (ASCCP), the United States Preventive Services Task Force (USPSTF), the American Cancer Society (ACS), and other organizations recommend discontinuing cervical screening after appropriate criteria are met. The criteria include that the patient should be age 65 or older, low risk, and have had adequate negative screening. Adequate is defined as three consecutive negative cervical cytology tests or two negative cytologic tests with negative HPV co-testing in the past 10 years, the most recent of which was within the past 5 years. Ideally the final test would include HPV genotyping. Women older than 65 should continue with screening until these criteria are met. Screening should continue for at least 25 years after documented regression or treatment of a precancerous lesion, even if this extends after age 65. Having a new sexual partner after age 65 does not necessitate additional screening.
 
-Screening of women who have undergone a total hysterectomy (corpus et cervix uteri) is not recommended unless the hysterectomy was performed for dysplasia, for cancer or the woman is a DES daughter. The positive predictive value of vaginal cuff cytology after hysterectomy for benign disease is approximately zero. Many women do not know whether their hysterectomy was total or
-
-supracervical (corpus alone). This can be determined at the initial pelvic examination. If a cervix is unexpectedly discovered, adequate screening should be performed before discontinuation.
+Screening of women who have undergone a total hysterectomy (corpus et cervix uteri) is not recommended unless the hysterectomy was performed for dysplasia, for cancer or the woman is a DES daughter. The positive predictive value of vaginal cuff cytology after hysterectomy for benign disease is approximately zero. Many women do not know whether their hysterectomy was total or supracervical (corpus alone). This can be determined at the initial pelvic examination. If a cervix is unexpectedly discovered, adequate screening should be performed before discontinuation.
 
 Risk factors for cervical cancer include an abnormal Pap smear within the past decade, a history of moderate or severe CIN (CIN 2 or 3) within the past 25 years; a history of cervical, vaginal, or vulvar cancer; immune suppression; and DES exposure in utero. These groups are excluded from major society guidelines for lengthening screening intervals and discontinuation, but without sufficient alternative recommendations. As mentioned earlier, screening should continue for at least 25 years following successful treatment for CIN 2+. Women infected with human immunodeficiency virus (HIV) should continue annual screening indefinitely. Other causes of immune suppression including solid organ transplant, autoimmune disorders, treatment with glucocorticoids, and chronic antineoplastic therapies are not addressed. The relevance of DES exposure in utero to cervical or vaginal cancer risk in advanced age is uncertain. Although ACOG recommends continuing annual internal pelvic examinations indefinitely in DES daughters, it does not specifically address cervical or vaginal cytology.
 
@@ -270,11 +238,9 @@ Both the uterus and leiomyomata (fibroids) typically decrease in size after meno
 
 ### Uterine Cancer
 
-Endometrial cancer is the most common gynecologic malignancy in developed countries and the second most common in developing countries. The mortality rate has been declining slowly, but more than 10,000 women still die annually in the United States of this disease. An estimated 61,380 new cases of uterine cancer are diagnosed annually in the United States, and 10,920 women die per year because of this disease. Patients 65 and older account for 44.3% of new endometrial cancer diagnoses and 66.6% of endometrial cancer deaths. Incidence rates in Europe and North America have risen since the 1980s, possibly related to increases in obesity and life expectancy with a concomitant decrease in birth rates. Ninety percent of uterine cancers originate in the endometrium. Three-fourths are type I endometrioid adenocarcinoma. Type II is more aggressive and characterized by clear cell and papillary serous tumor
+Endometrial cancer is the most common gynecologic malignancy in developed countries and the second most common in developing countries. The mortality rate has been declining slowly, but more than 10,000 women still die annually in the United States of this disease. An estimated 61,380 new cases of uterine cancer are diagnosed annually in the United States, and 10,920 women die per year because of this disease. Patients 65 and older account for 44.3% of new endometrial cancer diagnoses and 66.6% of endometrial cancer deaths. Incidence rates in Europe and North America have risen since the 1980s, possibly related to increases in obesity and life expectancy with a concomitant decrease in birth rates. Ninety percent of uterine cancers originate in the endometrium. Three-fourths are type I endometrioid adenocarcinoma. Type II is more aggressive and characterized by clear cell and papillary serous tumor <a id="p538"></a>**[p. 538]** histology. Papillary serous carcinoma accounts for only 10% of uterine cancers but 40% of uterine cancer deaths.
 
-<a id="p538"></a>**[p. 538]**
-
-histology. Papillary serous carcinoma accounts for only 10% of uterine cancers but 40% of uterine cancer deaths. Type I endometrial cancer is associated with traditional risk factors related to estrogen abundance and inadequate progestin. It tends to present at an earlier stage and younger age than does type II. Risk factors include early menarche and late menopause, obesity, chronic anovulation, type 2 diabetes, hypertension, and nulliparity. Pregnancy, lactation, hormonal contraceptives (including a progesterone-releasing intrauterine device), and postmenopausal hormone therapy with continuous (not intermittent) progestins are protective historical factors. Pathogenesis and risk factors for type II endometrial cancer are less well understood. Although the effect size of risk and protective factors is stronger in most studies for type I cancer than for type II, the factors are surprisingly similar. Risk factors include body mass index, early menarche, and diabetes; protective factors are higher parity, oral contraceptive use, and cigarette smoking.
+Type I endometrial cancer is associated with traditional risk factors related to estrogen abundance and inadequate progestin. It tends to present at an earlier stage and younger age than does type II. Risk factors include early menarche and late menopause, obesity, chronic anovulation, type 2 diabetes, hypertension, and nulliparity. Pregnancy, lactation, hormonal contraceptives (including a progesterone-releasing intrauterine device), and postmenopausal hormone therapy with continuous (not intermittent) progestins are protective historical factors. Pathogenesis and risk factors for type II endometrial cancer are less well understood. Although the effect size of risk and protective factors is stronger in most studies for type I cancer than for type II, the factors are surprisingly similar. Risk factors include body mass index, early menarche, and diabetes; protective factors are higher parity, oral contraceptive use, and cigarette smoking.
 
 Endometrial cancer is the most common sentinel cancer in Lynch syndrome, an autosomal dominant condition caused by germline mutations in mismatch repair genes. Lynch syndrome accounts for 2% to 5% of endometrial cancers and is more associated with younger age and type I histomorphology. The question of universal versus selective genetic screening in endometrial cancer patients remains to be resolved. The 2014 Clinical Practice Statement from the Society for Gynecologic Oncology (SGO) recommends that “all women who are diagnosed with endometrial cancer should undergo systematic clinical screening for Lynch syndrome (review of personal and family history) and/or molecular screening. Molecular screening of endometrial cancers for Lynch syndrome is the preferred strategy when resources are available.”
 
@@ -284,9 +250,7 @@ Malignant lesions of the myometrium include leiomyosarcoma and other sarcomatoid
 
 ### Approach to Vaginal Bleeding
 
-Abnormal vaginal bleeding occurs in up to 20% of postmenopausal women, 10% to 20% of the time due to
-
-endometrial hyperplasia or neoplasia. Studies invariably analyze “postmenopausal” as one group, so these statistics misrepresent the risks in older women. Older women bleed less often, but older age increases the risk of malignancy and of a higher-grade cancer. Although most women with postmenopausal bleeding will be referred to a gynecologist, a focused history and examination will ensure the best referral. A rectal polyp, urethral mucosal prolapse, vulvovaginal pathology, or neglected pessary may be discovered.
+Abnormal vaginal bleeding occurs in up to 20% of postmenopausal women, 10% to 20% of the time due to endometrial hyperplasia or neoplasia. Studies invariably analyze “postmenopausal” as one group, so these statistics misrepresent the risks in older women. Older women bleed less often, but older age increases the risk of malignancy and of a higher-grade cancer. Although most women with postmenopausal bleeding will be referred to a gynecologist, a focused history and examination will ensure the best referral. A rectal polyp, urethral mucosal prolapse, vulvovaginal pathology, or neglected pessary may be discovered.
 
 All pelvic bleeding sources should be investigated, including hematuria, hematochezia, vulvovaginal pathology, and trauma (Table 36-5). The external genitalia, vagina, and cervix are inspected for ulcerations, atrophy, abrasions, polyps, etc. If the cervix appears normal, screening with both cytology and HPV genotyping (co-testing) is advisable unless recently performed.
 
@@ -310,9 +274,7 @@ No guidelines have been established for the evaluation of vaginal bleeding in fr
 
 Menopause occurs when the ovary ceases its cyclic reproductive function and shrinks to an average volume of less than 4 cm<sup>3</sup>. It continues to be an important source of androgen production, but not of estrogen. Functional cysts, normally associated with development of mature ova, still occur often after menopause. These generally resolve without intervention. Benign lesions are overwhelmingly epithelial tumors, usually cystadenomas. Tumors may also arise from stromal or germ cells, but most of these occur at younger ages. An endometrioma may persist indefinitely and is unlikely to grow or become newly symptomatic in older women.
 
-Transvaginal ultrasound is the preferred imaging study for adnexal masses. Magnetic resonance imaging (MRI) is best suited to clarify the malignant potential if ultrasound is unreliable or cannot be performed transvaginally. When extraovarian disease is suspected or needs to be ruled out, computed tomography (CT) scan is the most reliable technique. Ultrasonography may be useful even when the adnexal mass was discovered on another imaging study, sometimes adding information that better characterizes the ovaries and uterus. For cysts that will be followed,
-
-it is best to measure size over time with the same imaging modality, and ultrasound is less expensive.
+Transvaginal ultrasound is the preferred imaging study for adnexal masses. Magnetic resonance imaging (MRI) is best suited to clarify the malignant potential if ultrasound is unreliable or cannot be performed transvaginally. When extraovarian disease is suspected or needs to be ruled out, computed tomography (CT) scan is the most reliable technique. Ultrasonography may be useful even when the adnexal mass was discovered on another imaging study, sometimes adding information that better characterizes the ovaries and uterus. For cysts that will be followed, it is best to measure size over time with the same imaging modality, and ultrasound is less expensive.
 
 Simple cysts less than 10-cm diameter will resolve spontaneously in half of older patients, indicating they were functional cysts. Most of the persistent ones eventually excised are benign epithelial tumors. Complex ovarian masses, with loculations or solid components, comprise 3% of postmenopausal adnexal masses. These are more concerning for neoplasia, but up to half may also resolve spontaneously. If an asymptomatic simple cyst is smaller than 10-cm diameter on transvaginal ultrasound and the serum CA-125 is not elevated, the usual plan is to repeat these studies in 3 to 6 months. Indications for urgent gynecologic consultation include size greater than or equal to 10 cm, complex components, or an elevated CA-125.
 
@@ -320,11 +282,7 @@ Simple cysts less than 10-cm diameter will resolve spontaneously in half of olde
 
 Ovarian cancer is the deadliest of the gynecologic cancers and is the fifth leading cause of cancer death in women in the United States. Approximately 1 in 70 women will be diagnosed with ovarian cancer in their lifetime. In 2020, an estimated 21,750 women were diagnosed with ovarian cancer in the United States, and 13,940 died from this disease. The median age at diagnosis is 63. The age-specific incidence peaks at age 80 to 84, and subsequently plateaus. Survival rates are poor primarily because of diagnosis at advanced stage. Initial symptoms are nonspecific, such as abdominal or pelvic pain, bloating, urinary complaints, and constipation. It is now appreciated that early-stage cancers are often symptomatic. In retrospect, most ovarian cancer patients have had symptoms for several months prior to diagnosis. While a transvaginal ultrasound and CA-125 blood test perform poorly as screening tests in low-risk women, they are useful to rule out ovarian cancer when abdominal, pelvic, gastrointestinal, or urinary symptoms are present. Early evaluation of symptoms has not been proven to improve survival, but some evidence suggests it identifies more women with completely resectable disease. Genetic testing is evolving rapidly. It is now thought that approximately 25% of ovarian cancers have a germline mutation.
 
-Most ovarian malignancies in older women are epithelial. The paradigm of epithelial ovarian cancer pathogenesis has undergone radical changes in the past decade. Rather than arising from the ovarian cortex, most cancers are likely derived from the fallopian tube or the endometrium. Epithelial ovarian cancers are now divided into two broad categories. The relatively indolent type I tumors are comprised of low-grade serous, low-grade endometrioid, clear cell, and mucinous carcinomas, and Brenner tumors. Type II tumors are high-grade serous, high-grade endometrioid, and other aggressive carcinomas. While these new distinctions have few direct implications for geriatrics practice, they have expanded preventive surgical strategies. ACOG recommends performing incidental bilateral salpingectomy whenever possible. Older women already routinely undergo bilateral salpingo-oophorectomy incidental to abdominal
-
-<a id="p540"></a>**[p. 540]**
-
-hysterectomy, but not routinely during vaginal surgery. This should be considered in preoperative planning, but there are inadequate data to fully inform this decision.
+Most ovarian malignancies in older women are epithelial. The paradigm of epithelial ovarian cancer pathogenesis has undergone radical changes in the past decade. Rather than arising from the ovarian cortex, most cancers are likely derived from the fallopian tube or the endometrium. Epithelial ovarian cancers are now divided into two broad categories. The relatively indolent type I tumors are comprised of low-grade serous, low-grade endometrioid, clear cell, and mucinous carcinomas, and Brenner tumors. Type II tumors are high-grade serous, high-grade endometrioid, and other aggressive carcinomas. While these new distinctions have few direct implications for geriatrics practice, they have expanded preventive surgical strategies. ACOG recommends performing incidental bilateral salpingectomy whenever possible. Older women already routinely undergo bilateral salpingo-oophorectomy incidental to abdominal <a id="p540"></a>**[p. 540]** hysterectomy, but not routinely during vaginal surgery. This should be considered in preoperative planning, but there are inadequate data to fully inform this decision.
 
 Surgery is indicated for most women with ovarian cancer, even in advanced age, both for staging and improved survival with optimal tumor debulking. Treatment outcomes are better on average when the initial surgery is performed by a gynecologic oncologist rather than a general gynecologist, due to more complete staging and debulking. Having one surgery for diagnosis and partial treatment, then a subsequent one to finish the staging and treatment is associated with worse outcomes. This may have implications for referrals from a geriatrics practice.
 
@@ -332,15 +290,13 @@ Surgery is indicated for most women with ovarian cancer, even in advanced age, b
 
 ### Menopause
 
-Menopause is defined as 12 months of amenorrhea secondary to cessation of ovulation. This can also be attained by surgical oophorectomy, chemotherapy, or radiation. The transition to menopause referred to as the perimenopause begins approximately 4 years prior to the last menstrual period and starts with irregular cycles during which time estrogen levels can be normal or elevated. Progesterone and estradiol levels decrease with an increase in folliclestimulating hormone (FSH) levels. The postmenopausal estradiol levels are usually less than 20 pg/mL, while FSH is most often more than 70 mU/mL. Symptoms attributed to menopause include vasomotor (hot flushes and night sweats), vaginal atrophy (pruritis, dryness, and dyspareunia), UI, sleeping difficulty, depression, anxiety, mood changes, cognitive decline, and somatic complaints. Migraine prevalence may also increase in perimenopausal women due to estrogen fluctuations. Therefore, consideration of hormone therapy and the alternatives is important for symptom management and quality of life.
+Menopause is defined as 12 months of amenorrhea secondary to cessation of ovulation. This can also be attained by surgical oophorectomy, chemotherapy, or radiation. The transition to menopause referred to as the perimenopause begins approximately 4 years prior to the last menstrual period and starts with irregular cycles during which time estrogen levels can be normal or elevated. Progesterone and estradiol levels decrease with an increase in follicle-stimulating hormone (FSH) levels. The postmenopausal estradiol levels are usually less than 20 pg/mL, while FSH is most often more than 70 mU/mL. Symptoms attributed to menopause include vasomotor (hot flushes and night sweats), vaginal atrophy (pruritis, dryness, and dyspareunia), UI, sleeping difficulty, depression, anxiety, mood changes, cognitive decline, and somatic complaints. Migraine prevalence may also increase in perimenopausal women due to estrogen fluctuations. Therefore, consideration of hormone therapy and the alternatives is important for symptom management and quality of life.
 
 ### Hormone Therapy
 
 Estrogen and estrogen plus progestin hormone therapy (HT) following menopause has a complex constellation of statistically small benefits and risks, and symptoms can often be managed with nonhormonal alternatives. Estrogen therapy is by far the most effective treatment for vasomotor symptoms of menopause. However, the use of systemic estrogen has been complicated by the results of the Women’s Health Initiative (WHI), which found that the use of systemic estrogen alone increased the risk of stroke (relative risk 1.39), while the addition of progestin increased the risk of coronary events (relative risk 1.28), breast cancer (relative risk 1.26), and pulmonary embolism (relative risk 2.13). The absolute risk of these events is much lower in younger premenopausal women.
 
-While initiation of HT after age 65 is contraindicated, continuation of HT taken since menopause should be decided on an individualized basis. The ACOG and the North American Menopause Society (NAMS) recommend
-
-that the lowest effective dose of systemic estrogen (plus progestin if uterus is present) should be used and estrogen replacement not be used for disease prevention. The marginal risk of continuation is very small. However, given the association with stroke and cardiovascular events, most women over age 65 will choose to discontinue HT. The issue then becomes how to discontinue without suffering excessive menopausal symptoms.
+While initiation of HT after age 65 is contraindicated, continuation of HT taken since menopause should be decided on an individualized basis. The ACOG and the North American Menopause Society (NAMS) recommend that the lowest effective dose of systemic estrogen (plus progestin if uterus is present) should be used and estrogen replacement not be used for disease prevention. The marginal risk of continuation is very small. However, given the association with stroke and cardiovascular events, most women over age 65 will choose to discontinue HT. The issue then becomes how to discontinue without suffering excessive menopausal symptoms.
 
 Four randomized trials studying fewer than 300 women have evaluated abrupt discontinuation versus tapering over 2 weeks, 4 weeks, 4 months, and 6 months. Overall successful discontinuation rates were similar, but symptoms were generally greater in the abrupt discontinuation groups. Roughly half of women tolerate sudden cessation but do better with ongoing clinical support for up to 3 years. Others experience unacceptable vasomotor symptoms, insomnia, irritability, short-term memory loss, or fatigue and resume HT. Anecdotally, tapering over an even longer time would yield greater success with fewer symptoms. Unless urgent, this can be done as slowly as necessary, reducing the dose every few months or annually. When the lowest commercially available dose has been reached, the taper can be continued dropping one weekly dose at a time once a month or as tolerated. Vasomotor symptoms can also be ameliorated with nonhormonal medications. Paroxetine, clonidine, and gabapentin have all shown efficacy in symptom management; however, paroxetine is the only nonhormonal agent with FDA approval for this indication. These may be trialed as initial therapy or as management after discontinuation of hormonal therapy. Each of these drugs have significant side effects in the older population.
 
@@ -348,11 +304,7 @@ Occasionally an older woman not taking estrogen experiences new-onset vasomotor 
 
 ## UROGYNECOLOGIC AND PELVIC FLOOR SUPPORT ISSUES
 
-POP, UI, and UTI are very common gynecologic problems experienced by older women. Incontinence and infection are covered in more detail elsewhere. This section will focus on several specific conditions common in urogynecology and female urology including POP as well as bladder and urethral disorders such as IC, urethral caruncle, urethral
-
-<a id="p541"></a>**[p. 541]**
-
-cancer, urethral stricture, and urethral diverticulum. Urinary incontinence is discussed in Chapter 47.
+POP, UI, and UTI are very common gynecologic problems experienced by older women. Incontinence and infection are covered in more detail elsewhere. This section will focus on several specific conditions common in urogynecology and female urology including POP as well as bladder and urethral disorders such as IC, urethral caruncle, urethral <a id="p541"></a>**[p. 541]** cancer, urethral stricture, and urethral diverticulum. Urinary incontinence is discussed in Chapter 47.
 
 ### Urethral Disorders
 
@@ -368,9 +320,7 @@ Urethral diverticulum results from an outpouching of tissue in the urethra assoc
 
 ### Interstitial Cystitis and Painful Bladder Syndrome
 
-Interstitial cystitis (IC), also called painful bladder syndrome (PBS), is a chronic condition of the bladder typically associated with a constellation of symptoms including urinary urgency, frequency, and pelvic pain. It is generally diagnosed in women in their 30s or 40s but must
-
-be chronically managed throughout a woman’s lifetime as there is no cure. Patients generally experience worse pain with bladder filling, which is relieved at least temporarily by voiding. Pain is a hallmark symptom and helps to differentiate the condition from overactive bladder (OAB) and other forms of lower urinary tract dysfunction. The exact etiology of IC is unknown although theories include autoimmune components, direct chemical irritants in the urine, effects from inflammatory mediators, and defects in the bladder epithelial barrier layer. Other conditions that should be ruled out in cases of possible IC include bladder cancer, bladder carcinoma in situ, UTI, and bladder stones. Continued symptoms in the context of persistent negative urine cultures should prompt the clinician to consider IC.
+Interstitial cystitis (IC), also called painful bladder syndrome (PBS), is a chronic condition of the bladder typically associated with a constellation of symptoms including urinary urgency, frequency, and pelvic pain. It is generally diagnosed in women in their 30s or 40s but must be chronically managed throughout a woman’s lifetime as there is no cure. Patients generally experience worse pain with bladder filling, which is relieved at least temporarily by voiding. Pain is a hallmark symptom and helps to differentiate the condition from overactive bladder (OAB) and other forms of lower urinary tract dysfunction. The exact etiology of IC is unknown although theories include autoimmune components, direct chemical irritants in the urine, effects from inflammatory mediators, and defects in the bladder epithelial barrier layer. Other conditions that should be ruled out in cases of possible IC include bladder cancer, bladder carcinoma in situ, UTI, and bladder stones. Continued symptoms in the context of persistent negative urine cultures should prompt the clinician to consider IC.
 
 Diagnosis can be made based on clinical symptoms and ruling out other etiologies. Cystoscopy with hydrodistension of the bladder under anesthesia is a useful diagnostic tool and may also be therapeutic for many patients. Reduced bladder capacity and mucosal changes including petechial hemorrhage are commonly seen in cases of IC. Ulcerations of the bladder mucosa occur less commonly but may represent more severe disease. Cystoscopy also offers the clinician the opportunity to visually examine the bladder to rule out other serious conditions such as bladder cancer, particularly in older women where the rates of bladder cancer increase compared to young women. Bladder wash cytology and biopsies may also be used to help aid in the diagnosis of bladder cancer. Patients may be treated for IC or PBS without cystoscopic confirmation of the condition, but in older patients it is wise to eliminate other potential pathologies. Referral to Urology is indicated if a patient has persistent or progressive symptoms not adequately managed with conservative therapy.
 
@@ -404,9 +354,7 @@ Rectal prolapse involves protrusion of the rectum through the anal sphincter wit
 
 *FIGURE 36-4. Anterior and sagittal views of a cystocele. Note the increasing size of a cystocele (A) and that it can cause angulation of the urethra and contribute to symptoms of voiding difficulty and urinary retention (B).*
 
-Several different systems have been designed to grade the degree of POP based on anatomic changes. The
-
-Baden-Walker system was commonly used in clinical practice, and classifies the degree of prolapse based on whether it extends beyond the midpoint of the vagina or beyond the vaginal introitus, when it is more likely to become symptomatic. The POP-Q system is more commonly used in research settings but is also useful in a simplified approach in defining the leading edge of the prolapse.
+Several different systems have been designed to grade the degree of POP based on anatomic changes. The Baden-Walker system was commonly used in clinical practice, and classifies the degree of prolapse based on whether it extends beyond the midpoint of the vagina or beyond the vaginal introitus, when it is more likely to become symptomatic. The POP-Q system is more commonly used in research settings but is also useful in a simplified approach in defining the leading edge of the prolapse.
 
 <a id="p544"></a>**[p. 544]**
 
@@ -420,9 +368,7 @@ It includes multiple anatomic measurements in relation to the vaginal introitus.
 
 Most treatments are aimed at reducing the prolapse back into the vaginal canal and correcting vaginal anatomy (see Table 36-6). Ulcerations of the vaginal epithelium may respond to topical estrogen therapy. Barrier compounds may also be helpful to reduce tissue irritation.
 
-Treatment of POP may be surgical or nonsurgical and depends to some degree on the amount of bother experienced by the patient. It also depends on overall health status, and goals of therapy. The main conditions necessitating definitive treatment or specialist referral include nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent UTIs, and hydronephrosis. If none of these are present and the patient is not particularly bothered by her symptoms, then reassurance and observation are appropriate. Application of estrogen cream once or twice a week is advisable for preventive care and can help
-
-reduce tissue irritation and ulceration. Some patients may find comfort in using supportive underwear.
+Treatment of POP may be surgical or nonsurgical and depends to some degree on the amount of bother experienced by the patient. It also depends on overall health status, and goals of therapy. The main conditions necessitating definitive treatment or specialist referral include nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent UTIs, and hydronephrosis. If none of these are present and the patient is not particularly bothered by her symptoms, then reassurance and observation are appropriate. Application of estrogen cream once or twice a week is advisable for preventive care and can help reduce tissue irritation and ulceration. Some patients may find comfort in using supportive underwear.
 
 ### Nonsurgical Treatment of POP and UI
 
@@ -440,7 +386,7 @@ The use of a pessary has been considered an excellent option for nonsurgical man
 
 ![Figure 36-7](hazzard8e_ch36_figure-36-7_p545.webp)
 
-*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)*
+*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)* *[sic — the figure illustrates POP-Q anatomic staging landmarks rather than treatment]*
 
 The risk factors for a failed fitting include a large genital hiatus and a short vaginal length. Pessaries provide pelvic organ support within the vaginal vault. There are two categories of pessaries for POP: support pessaries and space-filling pessaries. The ring pessary (with a diaphragm) is one of the most used support pessaries while the Gellhorn pessary is a commonly used space-filling pessary. Most women who have a stage II or stage III prolapse are successfully fitted with ring pessaries while women with stage IV prolapse usually require a Gellhorn pessary.
 
@@ -450,17 +396,11 @@ Ideal follow-up for pessaries should be tailored to the patient. Some patients c
 
 ### Surgeries
 
-Surgical management of POP includes either reconstructive or obliterative procedures. Reconstructive options aim to reduce the prolapse and reestablish normal vaginal anatomy. Examples include anterior and posterior colporrhaphy and enterocele repair. Prolapse of the vaginal apex
-
-may require more advanced repair techniques including vaginal, abdominal, laparoscopic, or robotic approaches to the vaginal apex. For example, one can perform a vaginal uterosacral or sacrospinous ligament fixation, in which the apex of the vagina is sutured to a fixed point in the pelvis. In some cases, mesh or other supporting material is needed to perform this type of repair such as sacrocolpopexy. Potential complications include mesh erosion through the vaginal wall or other surrounding structures. Colpocleisis is an obliterative procedure in which the prolapse is reduced and the vagina is essentially closed to prevent recurrence. For a specialist, it is technically straightforward and may offer an option for older women with substantial comorbidity who may not be good candidates for more involved reconstructive procedures. However, patients need to be carefully counseled that penetrative sexual activity will not be possible after colpocleisis. Studies have shown that in carefully selected patients, satisfaction rates are high with low rates of regret regarding the procedure. Rectal prolapse is typically treated surgically with either reduction, fixation, or excision of the prolapsed portion of the rectum. Treatments to prevent chronic constipation are indicated after all types of POP repair to avoid significant straining with bowel movements and prevent prolapse recurrence.
+Surgical management of POP includes either reconstructive or obliterative procedures. Reconstructive options aim to reduce the prolapse and reestablish normal vaginal anatomy. Examples include anterior and posterior colporrhaphy and enterocele repair. Prolapse of the vaginal apex may require more advanced repair techniques including vaginal, abdominal, laparoscopic, or robotic approaches to the vaginal apex. For example, one can perform a vaginal uterosacral or sacrospinous ligament fixation, in which the apex of the vagina is sutured to a fixed point in the pelvis. In some cases, mesh or other supporting material is needed to perform this type of repair such as sacrocolpopexy. Potential complications include mesh erosion through the vaginal wall or other surrounding structures. Colpocleisis is an obliterative procedure in which the prolapse is reduced and the vagina is essentially closed to prevent recurrence. For a specialist, it is technically straightforward and may offer an option for older women with substantial comorbidity who may not be good candidates for more involved reconstructive procedures. However, patients need to be carefully counseled that penetrative sexual activity will not be possible after colpocleisis. Studies have shown that in carefully selected patients, satisfaction rates are high with low rates of regret regarding the procedure. Rectal prolapse is typically treated surgically with either reduction, fixation, or excision of the prolapsed portion of the rectum. Treatments to prevent chronic constipation are indicated after all types of POP repair to avoid significant straining with bowel movements and prevent prolapse recurrence.
 
 ## SUMMARY
 
-Although gynecologic issues comprise a small part of geriatric care, large impacts can be made on function and quality of life. A thorough personal and family history will guide cancer prevention and detection. An initial pelvic examination will provide the basis for understanding symptoms and anticipating problems, potentially for years to come. Querying problems in a systematic fashion addressing all potential gynecologic concerns will encourage the patient to voice symptoms when they arise. Persistence in addressing incontinence and pelvic floor issues can help maintain physical activity and prevent isolation. Ensuring adequate
-
-<a id="p546"></a>**[p. 546]**
-
-cervical cancer screening, early recognition of endometrial and vulvar cancer, and early investigation of abdominopelvic complaints to rule out ovarian cancer will reduce disease burden. Proactive assessment of pelvic floor conditions may also impact quality of life.
+Although gynecologic issues comprise a small part of geriatric care, large impacts can be made on function and quality of life. A thorough personal and family history will guide cancer prevention and detection. An initial pelvic examination will provide the basis for understanding symptoms and anticipating problems, potentially for years to come. Querying problems in a systematic fashion addressing all potential gynecologic concerns will encourage the patient to voice symptoms when they arise. Persistence in addressing incontinence and pelvic floor issues can help maintain physical activity and prevent isolation. Ensuring adequate <a id="p546"></a>**[p. 546]** cervical cancer screening, early recognition of endometrial and vulvar cancer, and early investigation of abdominopelvic complaints to rule out ovarian cancer will reduce disease burden. Proactive assessment of pelvic floor conditions may also impact quality of life.
 
 ## ACKNOWLEDGMENT
 
@@ -470,80 +410,60 @@ Karen L. Miller and Tomas L. Griebling contributed to this chapter in the 7th ed
 
 ### General
 
-Meyer I, Howard TF, Smith HJ, Kim KH, Richter HE. Gyne-
+Meyer I, Howard TF, Smith HJ, Kim KH, Richter HE. Gynecologic disorders in the older woman. In: Rosenthal R, Zenilman M, Katlic M (eds). *Principles and Practice of Geriatric Surgery*. Cham: Springer; 2020.
 
-cologic disorders in the older woman. In: Rosenthal R, Zenilman M, Katlic M (eds). Principles and Practice of Geriatric Surgery. Cham: Springer; 2020. The 2017 hormone therapy position statement of The North
-
-American Menopause Society. Menopause. 2017;24(7): 728–753.
+The 2017 hormone therapy position statement of The North American Menopause Society. *Menopause*. 2017;24(7):728–753.
 
 ### Breast
 
-ACOG Practice Bulletin No. 164. Diagnosis and Man-
-
-agement of Benign Breast Disorders. Obstet Gynecol. 2016;127(6):e141–e56.
+ACOG Practice Bulletin No. 164. Diagnosis and Management of Benign Breast Disorders. *Obstet Gynecol*. 2016;127(6):e141–e56.
 
 ### Pain
 
-ACOG Practice Bulletin No. 218. Chronic pelvic pain.
+ACOG Practice Bulletin No. 218. Chronic pelvic pain. *Obstet Gynecol*. 2020;135(3):e98–e109.
 
-Obstet Gynecol. 2020;135(3):e98–e109. Lindsetmo RO, Stulberg J. Chronic abdominal wall
-
-pain—a diagnostic challenge for the surgeon. Am J Surg. 2009;198(1):129–134.
+Lindsetmo RO, Stulberg J. Chronic abdominal wall pain—a diagnostic challenge for the surgeon. *Am J Surg*. 2009;198(1):129–134.
 
 ### Vulva
 
-ACOG Practice Bulletin No. 224. Diagnosis and Man-
+ACOG Practice Bulletin No. 224. Diagnosis and Management of Vulvar Skin Disorders. *Obstet Gynecol*. 2020;136(1):e1–e14.
 
-agement of Vulvar Skin Disorders. Obstet Gynecol. 2020;136(1):e1–e14. The 2020 genitourinary syndrome of menopause position
+The 2020 genitourinary syndrome of menopause position statement of the North American Menopause Society. *Menopause*. 2020;27(9):976–992.
 
-statement of the North American Menopause Society. Menopause. 2020;27(9):976–992. Bornstein J, Bogliatto F, Haefner HK, et al. The 2015 Inter-
+Bornstein J, Bogliatto F, Haefner HK, et al. The 2015 International Society for the Study of Vulvovaginal Disease (ISSVD) terminology of vulvar squamous intraepithelial lesions. *J Low Genit Tract Dis*. 2016;20(1):11–14.
 
-national Society for the Study of Vulvovaginal Disease (ISSVD) terminology of vulvar squamous intraepithelial lesions. J Low Genit Tract Dis. 2016;20(1):11–14. Gerfus KB, Lee AW, Baradaran N, et al. Pathophysiology,
+Gerfus KB, Lee AW, Baradaran N, et al. Pathophysiology, clinical manifestations, and treatment of lichen sclerosus: a systematic review. *Urology*. 2020;135:11–19.
 
-clinical manifestations, and treatment of lichen sclerosus: a systematic review. Urology. 2020;135:11–19. Marnach ML, Torgerson RR. Vulvovaginal issues in mature
-
-women. Mayo Clin Proc.; 2017;92(3):449–454.
+Marnach ML, Torgerson RR. Vulvovaginal issues in mature women. *Mayo Clin Proc.*; 2017;92(3):449–454.
 
 ### Vagina
 
-ACOG Practice Bulletin No. 215. Vaginitis in nonpregnant
+ACOG Practice Bulletin No. 215. Vaginitis in nonpregnant patients. *Obstet Gynecol*. 2020;135(1):e1–e17.
 
-patients. Obstet Gynecol. 2020;135(1):e1–e17.
-
-Shifren JL. Genitourinary syndrome of menopause. Clin
-
-Obstet Gynecol. 2018;61(3):508–516.
+Shifren JL. Genitourinary syndrome of menopause. *Clin Obstet Gynecol*. 2018;61(3):508–516.
 
 ### Cervix
 
-Malagon T, Kulasingam S, Mayrand MH, et al. Age at
+Malagon T, Kulasingam S, Mayrand MH, et al. Age at last screening and remaining lifetime risk of cervical cancer in older, unvaccinated, HPV-negative women: a modelling study. *Lancet Oncol*. 2018;19(12):1569–1578.
 
-last screening and remaining lifetime risk of cervical cancer in older, unvaccinated, HPV-negative women: a modelling study. Lancet Oncol. 2018;19(12): 1569–1578. Perkins RB, Guido RS, Castle PE, et al. 2019 ASCCP Risk-
-
-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors. J Low Genit Tract Dis. 2020;24(2):102–131.
+Perkins RB, Guido RS, Castle PE, et al. 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors. *J Low Genit Tract Dis*. 2020;24(2):102–131.
 
 ### Uterus/Bleeding
 
-ACOG Practice Bulletin No. 149. Endometrial cancer.
+ACOG Practice Bulletin No. 149. Endometrial cancer. *Obstet Gynecol*. 2015;125(4):1006–1026.
 
-Obstet Gynecol. 2015;125(4):1006–1026. SGO Clinical Practice Statement. Screening for Lynch
-
-syndrome in endometrial cancer. March 2014. [https://www.sgo.org/clinical-practice/guidelines/screening-for-lynch-syndrome-in-endometrial-cancer/](<https://www.sgo.org/wp-content/uploads/2016/10/2016-SGO-Genetics-Toolkit3.pdf> "The 2014 statement has moved. The Society of Gynecologic Oncology genetics toolkit covers Lynch syndrome screening."). Accessed December 12, 2020.
+SGO Clinical Practice Statement. Screening for Lynch syndrome in endometrial cancer. March 2014. [https://www.sgo.org/clinical-practice/guidelines/screening-for-lynch-syndrome-in-endometrial-cancer/](<https://www.sgo.org/wp-content/uploads/2016/10/2016-SGO-Genetics-Toolkit3.pdf> "The 2014 statement has moved. The Society of Gynecologic Oncology genetics toolkit covers Lynch syndrome screening."). Accessed December 12, 2020.
 
 ### Ovary/Adnexal Mass
 
-ACOG Practice Bulletin No. 174. Evaluation and man-
+ACOG Practice Bulletin No. 174. Evaluation and management of adnexal masses. *Obstet Gynecol*. 2016;174:e1–e17.
 
-agement of adnexal masses. Obstet Gynecol. 2016;174: e1–e17. ACOG Practice Bulletin No. 182. Hereditary breast and
-
-ovarian cancer. Obstet Gynecol. 2017;182:e1–e17.
+ACOG Practice Bulletin No. 182. Hereditary breast and ovarian cancer. *Obstet Gynecol*. 2017;182:e1–e17.
 
 ### Urogynecological Issues
 
-ACOG Practice Bulletin No. 214. Pelvic organ prolapse.
+ACOG Practice Bulletin No. 214. Pelvic organ prolapse. *Obstet Gynecol*. 2019;134(5):e126–e142.
 
-Obstet Gynecol. 2019;134(5):e126–e142. Bump RC, Mattiasson A, Bø K, et al. The standardization
+Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. *Am J Obstet Gynecol*. 1996;175(1):10–17.
 
-of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175(1): 10–17. De Albuquerque Coelho SC, de Castro EB, Juliato CR.
-
-Female pelvic organ prolapse using pessaries: systematic review. Int Urogynecol J. 2016;27(12):1797–1803.
+De Albuquerque Coelho SC, de Castro EB, Juliato CR. Female pelvic organ prolapse using pessaries: systematic review. *Int Urogynecol J*. 2016;27(12):1797–1803.

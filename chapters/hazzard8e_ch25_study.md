@@ -7,7 +7,7 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 **Self-management is part of clinical care**
 - Patients manage most chronic illness at home; clinicians and systems must support knowledge, skills and practical capacity (p345-346).
 - Core skills include problem solving, decisions, resource use, partnership, tailoring and action; tasks include medical, emotional and role management (p346).
-- Support draws on behavioral models and organized chronic care: education alone is only one component (p347-350).
+- Support draws on behavioral models and organized chronic care: education alone is only one component (p347–349).
 - Options include individual/group education, coaching, care management and technology; match the approach to patient needs and available support (p350-352).
 
 **Match the model to the person**
@@ -15,22 +15,22 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 - Symptom-focused and palliative approaches may fit advanced illness; intermediate complexity often requires explicit trade-offs among goals (p350).
 - Disease-specific interventions can improve selected outcomes, but effects and outcome measures vary; evidence for multimorbidity support is less developed (p351-354).
 - Housing, food, finances, access, trust and culture shape the ability to self-manage; community resources and tailored support matter (p354-355).
-- Applying multiple guidelines can create drug–drug, drug–disease and disease–disease harms, alongside treatment burden (p355).
+- Applying multiple guidelines can create drug–drug, drug–disease and disease–disease harms, alongside treatment burden (p350, p355).
 - The book describes **2 hours/day** of self-care plus another **2 hours/visit** including travel, waiting and care at the facility for patients with multiple chronic conditions and caregivers (p355).
 
 **Care around priorities**
 - Ask what outcomes matter and what treatments the patient is willing and able to undertake; independence and meaningful activities may outweigh disease targets (p355-356).
 - Patient Priorities Care identifies values, actionable outcome goals, care preferences and the main issue to address (p356, p358).
 - Use priorities to decide which treatments to start, continue or stop; serial trials can clarify benefit, burden and trade-offs (p356, p358).
-- VA Whole Health combines the person, self-care, professional care and community; the approach can apply beyond veterans (p356, p358).
+- VA Whole Health combines the person, self-care, professional care and community; the approach can apply beyond veterans (p356, p358–359).
 - Coordinate across clinicians and involve care partners. Revisit decisions as health, capacity and priorities change (p356-358).
 
 ### Translate a priority into a manageable plan
 
 - Separate the daily work of chronic illness into medical tasks, emotional challenges and changes in family or social roles. A patient who knows the medication schedule may still need help managing grief, asking for resources or adapting the schedule to what happens at home (p346).
-- The chapter's arthritis self-management program uses trained facilitators and teaches skills such as pain coping and communication with clinicians. Its reported gains include confidence and self-management behavior, with less certain effects on general health status (p347, p351).
+- The chapter's arthritis self-management program uses trained facilitators and teaches skills such as pain coping and communication with clinicians. Its reported gains include confidence and self-management behavior, with less certain effects on general health status (p351).
 - Distinguish a desired outcome from a care preference. In the chapter's case, attending church and feeling less tired are outcomes; willingness to undertake extra visits, tests or medication changes helps determine which plan is feasible. Agree on a realistic goal with a time frame, make a change and reassess its effect on that activity (p356–358).
-- Cognitive impairment can make complex heart-failure self-care difficult. Check whether the person or caregiver can carry out the necessary steps. When clinicians across specialties give conflicting instructions, bring the plan back to the patient's main goal and the total workload (p353–356).
+- Cognitive impairment can make complex heart-failure self-care difficult. Check whether the person or caregiver can carry out the necessary steps. When clinicians across specialties give conflicting instructions, bring the plan back to the patient's main goal and the total workload (p352, p354–358).
 
 ### The work done between visits
 
@@ -42,7 +42,7 @@ The chapter separates medical management from emotional management and managemen
 
 ### Behavior theories describe different barriers
 
-Table 25-1 compares four approaches. In the Health Belief Model, perceived susceptibility and seriousness, expected benefits, barriers and cues to action shape behavior. A patient may believe a preventive treatment works but regard its likely benefit as too remote relative to the work it requires today. The stages-of-change model asks whether a person is considering a change, preparing for it, acting or maintaining it. The useful conversation differs between someone who has not decided to change and someone who already wants to act but cannot get supplies (p347–348).
+Table 25-1 compares four approaches. In the Health Belief Model, perceived susceptibility and perceived severity, perceived benefits and barriers, cues to action and self-efficacy (a recent addition) shape behavior (the text links it to primary prevention on p347, whereas Table 25-1 lists secondary prevention on p348). A patient may believe a preventive treatment works but regard its likely benefit as too remote relative to the work it requires today. The stages-of-change model asks whether a person is considering a change, preparing for it, acting or maintaining it. The useful conversation differs between someone who has not decided to change and someone who already wants to act but cannot get supplies (p347–348).
 
 Social cognitive theory emphasizes observation, reinforcement, self-control and confidence in performing the specific behavior. Having done part of a task successfully can be a better starting point than general encouragement to be more independent. The social ecological model extends the analysis to the household, organization, neighborhood and policy environment. A person can have the skill and motivation to follow a food or activity plan and still lack affordable food, accessible transport or a safe place to exercise. These frameworks suggest different interventions; the obstacle identified in the patient's account determines which one fits (p347–349).
 
@@ -68,7 +68,7 @@ Diabetes programs illustrate why device use or attendance is only an intermediat
 
 The Arthritis Self-Management Program developed by Lorig uses trained facilitators and social cognitive theory. Participants practice coping with pain, communicating with clinicians and managing exercise, nutrition and medicines. The reported gains in self-efficacy and self-management behavior are clearer than the evidence about general health status. The broader Chronic Disease Self-Management Program applies transferable skills to several diagnoses, including cardiac and pulmonary disease. In a patient with both arthritis and heart failure, one useful outcome could be an achievable activity plan rather than two separate sets of instructions about exercise (p351–352).
 
-Heart failure exposes the limits of a single-disease approach. The chapter reports that **fewer than 5%** of heart-failure patients have heart failure alone; many have **five to six comorbidities**, sometimes including cognitive impairment. A plan to respond to weight, edema or breathlessness involves memory, interpretation, physical ability and access to help. COPD support similarly may combine education, coaching, monitoring and coordination. Stroke or depression can add communication, motivational or functional limitations. A program's disease label does not show whether it addressed these barriers or trained the person who actually helps at home (p352–354).
+Heart failure exposes the limits of a single-disease approach. The chapter reports that **fewer than 5%** of heart-failure patients have heart failure alone; most have **five to six comorbidities**, often including cognitive impairment. A plan to respond to weight, edema or breathlessness involves memory, interpretation, physical ability and access to help. COPD support similarly may combine education, coaching, monitoring and coordination. Stroke or depression can add communication, motivational or functional limitations. A program's disease label does not show whether it addressed these barriers or trained the person who actually helps at home (p352–354).
 
 ### How to read the evidence on support and technology
 
@@ -84,7 +84,7 @@ Table 25-4 makes the workload visible. Count not only tablets but refills, monit
 
 Consider interactions at three levels. A drug for one problem can worsen another condition; two drugs can interact; and one disease can make another disease's self-management task impossible. For example, a person may understand the need for monitoring but be unable to read the display or climb the steps to the clinic. The caregiver doing the transport may also be the person preparing meals and assisting with medicines. A missed appointment can reflect competing obligations rather than unwillingness. Ask about cost, trust, food, housing, transport and the local services actually available before interpreting that absence (p353–355, p357–358).
 
-For a culturally and linguistically diverse population, translation alone may leave major barriers untouched. Ask what the family already does, who shares treatment decisions, which instructions conflict with work or caregiving, and what sources of support they trust. An intervention can be adapted without assuming that everyone from the same community has the same preferences. A person with limited digital access may benefit from a telephone contact, an accessible in-person visit or community support. Follow the referral through to a usable resource rather than counting the recommendation as successful delivery of care (p353–355).
+For a culturally and linguistically diverse population, translation alone may leave major barriers untouched. Ask what the family already does, who shares treatment decisions, which instructions conflict with work or caregiving, and what sources of support they trust. An intervention can be adapted without assuming that everyone from the same community has the same preferences. A person with limited digital access may benefit from a telephone contact, an accessible in-person visit or community support. Follow the referral through to a usable resource rather than counting the recommendation as successful delivery of care (p354–355).
 
 ### Reconstructing a plan in the chapter's case
 
@@ -103,13 +103,14 @@ Coordinate access to physical therapy, fall prevention, community or faith-based
 Figure 25-3 distinguishes values, achievable health-outcome goals, care preferences and the one thing a person most wants addressed. “Independence” is a value; getting from the door to a particular meeting is an observable outcome. Willingness to undergo another test or accept a daily monitoring task is a care preference. Document these distinctions so a second clinician can understand why an otherwise reasonable treatment was started, deferred or stopped. Revisit the goal and trade-offs after a change in health, a new caregiving constraint or a disappointing trial (p355–358).
 
 Figure 25-2 presents the VA Whole Health approach in terms of the person, self-care, professional care and community. A coach can help a person express their purpose and identify shared goals for a personalized health plan. The options discussed extend beyond conventional appointments to exercise, nutrition, pain management and selected complementary approaches. Patient Priorities Care and Whole Health both start from what the person wants to be able to do. The practical test is whether the agreed plan relieves a real obstacle, fits the work the household can undertake and is followed by a reassessment that can change the next decision (p356, p358–359).
-The Patient Priorities Care comparison in a large private practice included primary care clinicians and cardiologists and was **nonrandomized**. Relative to usual care, participants reported a greater reduction in treatment burden, and the reported odds ratio for deprescribing was **2.05**. This supports testing whether an existing treatment contributes to a patient's goals; it does not identify which drug should be withdrawn in the next patient or demonstrate improved survival (p358).
+
+The Patient Priorities Care comparison in a large private practice included primary care clinicians and cardiologists and was **nonrandomized**. Relative to usual care, participants reported a greater reduction in treatment burden (β = −5.0; p = .01), and the reported odds ratio for deprescribing was **2.05** (1.43–2.95). This supports testing whether an existing treatment contributes to a patient's goals; it does not identify which drug should be withdrawn in the next patient or demonstrate improved survival (p358).
 
 ## Exam traps
 
 - Do not equate improved disease markers, reduced service use, reduced daily treatment workload and better quality of life (p351–355).
 - A person can have adequate motivation and still lack affordable food, transport, equipment or an accessible professional response (p353–355).
-- The case patient's HbA1c range describes his starting position; it is not an exam target for every person with multimorbidity (p357).
+- The case patient's HbA1c range describes his starting position; it is not a universal glycemic target for every person with multimorbidity (p357).
 - A medication-change trial loses its meaning when another clinician reverses it without knowing the goal, observation interval or result (p357–358).
 - Confidence in performing a task, knowing the facts and having practical resources to carry it out are different parts of self-management (p346–349, p354–355).
 - A disease-specific program may improve one measure without demonstrating the same benefit in a frail, multimorbid population (p349–354).
@@ -119,7 +120,7 @@ The Patient Priorities Care comparison in a large private practice included prim
 
 **1. Where does most work of chronic disease management take place?**
 
-<details><summary>Answer</summary>In the patient's daily life, usually outside the clinic, often with help from family or other care partners (p345–346).</details>
+<details><summary>Answer</summary>At home in the patient's daily life, done by the patient alone or with a family member or care partner (p345).</details>
 
 **2. What are the three broad types of self-management task?**
 
@@ -131,15 +132,15 @@ The Patient Priorities Care comparison in a large private practice included prim
 
 **4. What is self-efficacy in this context?**
 
-<details><summary>Answer</summary>Confidence in the ability to carry out a particular self-management behavior (p347, p351).</details>
+<details><summary>Answer</summary>Confidence in the ability to manage a chronic disease and accomplish and maintain a behavior change despite challenges or barriers (p346–347).</details>
 
 **5. Why might education alone fail to change health behavior?**
 
-<details><summary>Answer</summary>Knowledge does not guarantee confidence, practical skills, access or help to carry out the plan (p346–350, p354–355).</details>
+<details><summary>Answer</summary>Knowledge does not guarantee confidence, practical skills, access or help to carry out the plan (p347, p354–355).</details>
 
 **6. Which outcomes improved in the arthritis self-management program described?**
 
-<details><summary>Answer</summary>Self-efficacy and self-management behavior improved; general health status may also improve (p351).</details>
+<details><summary>Answer</summary>Self-efficacy and self-management behaviors improved; general health status may also improve, and it has been reported to be associated with cost savings (p351).</details>
 
 **7. When are single-disease guidelines more readily applicable?**
 
@@ -147,11 +148,11 @@ The Patient Priorities Care comparison in a large private practice included prim
 
 **8. What becomes a central aim in a patient with serious, life-limiting disease?**
 
-<details><summary>Answer</summary>Relief of urgent symptoms and care fitted to the person's goals, with advance planning and caregiver support (p350).</details>
+<details><summary>Answer</summary>Relief of urgent symptoms and care fitted to the person's goals, with advance care planning and caregiver support (p349–350).</details>
 
 **9. How may cognition affect heart-failure self-management?**
 
-<details><summary>Answer</summary>Cognitive impairment can compromise confidence, day-to-day self-care and ability to manage worsening disease (p353–354).</details>
+<details><summary>Answer</summary>Cognitive impairment predicted poor self-care ability, self-care maintenance, disease management and self-confidence, contributing to poor engagement, worse health outcomes and increased mortality (p354).</details>
 
 **10. What social factors deserve assessment before labeling a plan unsuccessful?**
 
@@ -159,7 +160,7 @@ The Patient Priorities Care comparison in a large private practice included prim
 
 **11. How much time can health care consume in the example for multimorbidity?**
 
-<details><summary>Answer</summary>On average <strong>2 hours per day</strong> for health-related tasks and <strong>2 hours per health care facility visit</strong>, including travel, waiting and care, for patients and family caregivers (p355).</details>
+<details><summary>Answer</summary><strong>2 hours per day</strong> for self-care plus an additional <strong>2 hours per health care facility visit</strong>, including travel, waiting and care, for patients and family caregivers (p355).</details>
 
 **12. What makes an outcome goal actionable?**
 
@@ -175,7 +176,7 @@ The Patient Priorities Care comparison in a large private practice included prim
 
 **15. What are the elements of the VA Whole Health approach described here?**
 
-<details><summary>Answer</summary>The person, self-care, professional care and the surrounding community are considered together (p356, p358).</details>
+<details><summary>Answer</summary>Me (the person), self-care, professional care and the surrounding community are considered together (p356, p358–359).</details>
 
 ## Past exam questions
 

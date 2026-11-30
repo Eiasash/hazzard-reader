@@ -24,7 +24,7 @@ Older adults are living longer, and with more chronic diseases, than ever before
 
 #### Key Clinical Points
 
-1. Data suggest patients and families generally desire to have open conversations with their medical providers around their goals of care, treatment preferences, and end-oflife wishes.
+1. Data suggest patients and families generally desire to have open conversations with their medical providers around their goals of care, treatment preferences, and end-of-life wishes.
 
 2. Conversations around goals, values, and treatment preferences should be held over time, as a patient’s health status and/or perspectives evolve.
 
@@ -34,9 +34,7 @@ Effective communication with patients and families can have a number of benefits
 
 Studies consistently confirm the majority of patients facing advanced illness desire to have honest conversations about their goals, values, and end-of-life care with their providers. A recent systematic review of advance care planning in older adults found between 61% and 91% of older individuals wanted to discuss their end-of-life care with their providers. Benefits cited by patients included assurance their wishes would be respected, an opportunity to address important medical care and treatment issues before cognitive impairment or being physically unwell occurred, and to assist loved ones with decision making. They felt this responsibility to begin the discussion lies with physicians, they wanted to have the conversation in an open and honest manner, and preferred these conversations began early in their illness course.
 
-However, despite the fact that communication around advanced illness is not only beneficial but also desired by
-
-most patients, this communication often remains inadequate. In studies, only an estimated 2% to 29% of frail older adults have discussed some form of end-of-life plans with a health care professional. In general, these discussions are often dominated by the clinician—in one study of 60 recorded patient-internist advance directive discussions, physicians spent 70% of the time talking and initiated more detailed discussions about patients values and goals less than 33% of the time. There are a number of challenges to effective communication that may contribute to the gaps described above. Potential barriers and suggested solutions are presented in Table 71-1.
+However, despite the fact that communication around advanced illness is not only beneficial but also desired by most patients, this communication often remains inadequate. In studies, only an estimated 2% to 29% of frail older adults have discussed some form of end-of-life plans with a health care professional. In general, these discussions are often dominated by the clinician—in one study of 60 recorded patient-internist advance directive discussions, physicians spent 70% of the time talking and initiated more detailed discussions about patients values and goals less than 33% of the time. There are a number of challenges to effective communication that may contribute to the gaps described above. Potential barriers and suggested solutions are presented in Table 71-1.
 
 In this chapter, we will provide an approach as well as key skills to prepare providers for having important
 
@@ -56,17 +54,19 @@ It is likely that patients’ goals and preferences will shift over time as thei
 
 ### Step 1: Prepare
 
-In the outpatient setting, if possible, it is optimal to ensure an adequate amount of protected clinic time to
-
-have the conversation. Encourage the patient to bring family or caregivers with them that they would like to hear and/or participate in the conversation. Clarify medical treatment options and prognostic information with other providers engaged in the patient’s care prior to the visit. In the inpatient setting, it is important to arrange for a private place to have the conversation and again, invite key family members, caregivers, and health care providers (eg, consulting MDs, bedside nurses, chaplains, etc) based on the patient’s preferences. Prior to the conversation, meet briefly with the participating health care providers (premeeting) to agree upon an agenda, prognosis, suggested treatment course, etc.
+In the outpatient setting, if possible, it is optimal to ensure an adequate amount of protected clinic time to have the conversation. Encourage the patient to bring family or caregivers with them that they would like to hear and/or participate in the conversation. Clarify medical treatment options and prognostic information with other providers engaged in the patient’s care prior to the visit. In the inpatient setting, it is important to arrange for a private place to have the conversation and again, invite key family members, caregivers, and health care providers (eg, consulting MDs, bedside nurses, chaplains, etc) based on the patient’s preferences. Prior to the conversation, meet briefly with the participating health care providers (premeeting) to agree upon an agenda, prognosis, suggested treatment course, etc.
 
 ### Step 2: Clarify Patient’s Understanding of Illness and Preferences for Information/Decision Making
 
-Any conversation around advanced illness requires that the provider first assess the patient’s understanding of their illness. If the patient is unable to participate in the conversation, the same process should be undertaken with the patient’s family and/or designated medical decision maker, depending on the circumstances. This step, using open-ended questions, facilitates the provider’s ability to successfully provide education around the patient’s illness, discuss treatment options based on a shared understanding of the patient’s condition, and avoid potential misunderstandings (Table 71-2). Next, the patient’s preferences for information and medical decision making should be clarified. This is critical because while most patients desire information about their illness and want to be involved in decision making, a significant minority do not. Asking these questions (and then proceeding accordingly) will build the patient’s trust and empower them in these conversations (Table 71-3).
+Any conversation around advanced illness requires that the provider first assess the patient’s understanding of their illness. If the patient is unable to participate in the conversation, the same process should be undertaken with the patient’s family and/or designated medical decision maker, depending on the circumstances. This step, using open-ended questions, facilitates the provider’s ability to successfully provide education around the patient’s illness, discuss treatment options based on a shared understanding of the patient’s condition, and avoid potential misunderstandings (Table 71-2).
+
+Next, the patient’s preferences for information and medical decision making should be clarified. This is critical because while most patients desire information about their illness and want to be involved in decision making, a significant minority do not. Asking these questions (and then proceeding accordingly) will build the patient’s trust and empower them in these conversations (Table 71-3).
 
 ### Step 3: Education and Exploration
 
-Step 3 involves patient education and exploration of patients’ hopes and values to facilitate medical decision making. Once you have a sense of the amount of information the patient desires, the foundational communication skill ASK-TELL-ASK can be useful for providing patient education. You’ve already done the first “ASK” in step 2, by eliciting the patient’s understanding of their illness. The provider should next “TELL” the patient in straightforward language the information they are hoping to
+Step 3 involves patient education and exploration of patients’ hopes and values to facilitate medical decision making.
+
+Once you have a sense of the amount of information the patient desires, the foundational communication skill ASK-TELL-ASK can be useful for providing patient education. You’ve already done the first “ASK” in step 2, by eliciting the patient’s understanding of their illness. The provider should next “TELL” the patient in straightforward language the information they are hoping to
 
 ![Table 71-2](hazzard8e_ch71_table-71-2_p1090.webp)
 
@@ -78,9 +78,9 @@ Step 3 involves patient education and exploration of patients’ hopes and value
 
 *TABLE 71-3 ■ SUGGESTED LANGUAGE FOR ELICITING A PATIENT’S PREFERENCES FOR INFORMATION AND MEDICAL DECISION MAKING*
 
-convey (eg, help them better understand their illness, treatment preferences, difficult news, etc) in short, digestible chunks. The second “TELL” is an additional check for understanding or perspective. An easy way to ask is, “To make sure I was explaining things clearly, can you summarize what I just said?” This ASK-TELL-ASK cycle is often repeated several times during the same conversation, to ensure information is provided in a sensitive manner in digestible pieces. Understanding a patient’s hopes and values can help the provider provide sound medical advice in line with what is most important to the patient. A list of suggested questions is given in Table 71-4.
+convey (eg, help them better understand their illness, treatment preferences, difficult news, etc) in short, digestible chunks. The second “TELL” *[sic — in the ASK-TELL-ASK sequence, the check for understanding is the second “ASK”]* is an additional check for understanding or perspective. An easy way to ask is, “To make sure I was explaining things clearly, can you summarize what I just said?” This ASK-TELL-ASK cycle is often repeated several times during the same conversation, to ensure information is provided in a sensitive manner in digestible pieces.
 
-> *[sic — In the Ask–Tell–Ask sequence the check for understanding is the second Ask. Table 71-8 p1095 prints the 10–15-second pause.]* [Hazzard Ch71, pp1091, 1095](?chapter=71#p1091).
+Understanding a patient’s hopes and values can help the provider provide sound medical advice in line with what is most important to the patient. A list of suggested questions is given in Table 71-4.
 
 ![Table 71-4](hazzard8e_ch71_table-71-4_p1091.webp)
 
@@ -92,7 +92,7 @@ Providers often focus on the details of medical care and miss emotional cues. Re
 
 ### Step 5: Guide Decision Making
 
-Every conversation is different and in many cases, exploring hopes, values, and emotions can be extremely beneficial, even without a specific medical decision to make. If there are decisions to make, the next step involves providing options to the patient that are consistent with what has been found out is important to them. Providers do not need to identify every possible option, particularly those that are inconsistent with the patient’s expressed goals. Information should be given in small chunks and jargon should be avoided. Again, using Ask-Tell-Ask can allow for frequent stops to check for comprehension and provide clarifications or corrections if necessary. In many situations, based on what is understood about the patient’s decisionmaking preferences from step 2, providers can ask for permission to provide a recommendation based on the patient’s values and what is known about the medical circumstances. Many patients and families may need time and multiple discussions before they can make big changes in care or decisions, for example, to enroll in hospice or decide whether to go into a nursing home.
+Every conversation is different and in many cases, exploring hopes, values, and emotions can be extremely beneficial, even without a specific medical decision to make. If there are decisions to make, the next step involves providing options to the patient that are consistent with what has been found out is important to them. Providers do not need to identify every possible option, particularly those that are inconsistent with the patient’s expressed goals. Information should be given in small chunks and jargon should be avoided. Again, using Ask-Tell-Ask can allow for frequent stops to check for comprehension and provide clarifications or corrections if necessary. In many situations, based on what is understood about the patient’s decision-making preferences from step 2, providers can ask for permission to provide a recommendation based on the patient’s values and what is known about the medical circumstances. Many patients and families may need time and multiple discussions before they can make big changes in care or decisions, for example, to enroll in hospice or decide whether to go into a nursing home.
 
 ![Table 71-5](hazzard8e_ch71_table-71-5_p1091.webp)
 
@@ -112,17 +112,20 @@ To close the conversation, the provider should summarize any decisions that were
 
 ## STRATEGIES TO ADDRESS COMMUNICATION CHALLENGES WITH OLDER ADULTS
 
-Communicating with older adults can come with a unique set of challenges. Specific age-related issues (eg, hearing and/or vision loss, decline in memory, slower processing of information) alongside psychosocial factors related to aging (eg, loss of identity, lessening of power/influence of one’s life, and separation from family and friends) can impact communication. Studies have found in general, providers spend less time and take more of a paternal approach with older patients. Older patients may withhold information
-
-about symptoms or conditions the patient considers “normal for their age,” such as pain—potentially hindering successful management of these important issues.
+Communicating with older adults can come with a unique set of challenges. Specific age-related issues (eg, hearing and/or vision loss, decline in memory, slower processing of information) alongside psychosocial factors related to aging (eg, loss of identity, lessening of power/influence of one’s life, and separation from family and friends) can impact communication. Studies have found in general, providers spend less time and take more of a paternal approach with older patients. Older patients may withhold information about symptoms or conditions the patient considers “normal for their age,” such as pain—potentially hindering successful management of these important issues.
 
 ### Hearing
 
 Hearing loss is the third most common chronic condition reported by older adults.
 
-Although older adults can compensate to a certain extent by devoting more cognitive effort to comprehension, this practice may limit the patient’s ability to encode information into long-term memory, draw interferences, and follow complex conversations. Tips for communicating with patients with hearing loss include the following:
+Although older adults can compensate to a certain extent by devoting more cognitive effort to comprehension, this practice may limit the patient’s ability to encode information into long-term memory, draw interferences *[sic — inferences]*, and follow complex conversations. Tips for communicating with patients with hearing loss include the following:
 
-• Increase volume of speech slightly, speak a bit slower, and present information as clearly as possible. • Avoid shouting as speaking loudly raises the pitch of the voice, making it difficult for patients with hearing impairment to understand. • Keep good eye contact and sit directly facing the patient so the patient can supplement what they hear with lip reading. Keep lips at the patient’s face level. • Minimize use of the computer if possible. • Make sure the meeting space is as quiet as possible. Close the door to noisy hallways. Turn off background music and TVs. • Make use of pocket-talkers and encourage the patient to use their hearing aides, when available.
+- Increase volume of speech slightly, speak a bit slower, and present information as clearly as possible.
+- Avoid shouting as speaking loudly raises the pitch of the voice, making it difficult for patients with hearing impairment to understand.
+- Keep good eye contact and sit directly facing the patient so the patient can supplement what they hear with lip reading. Keep lips at the patient’s face level.
+- Minimize use of the computer if possible.
+- Make sure the meeting space is as quiet as possible. Close the door to noisy hallways. Turn off background music and TVs.
+- Make use of pocket-talkers and encourage the patient to use their hearing aides *[sic — aids]*, when available.
 
 ### Memory Loss and Dementia
 
@@ -136,21 +139,19 @@ this understanding. This finding demonstrates the need for providers to, over ti
 
 In situations where a medical decision does need to be made by a surrogate decision maker for a patient with advanced dementia (or a patient who otherwise lacks capacity), the following communication approach is recommended. First, background information should be obtained, including reviewing the patient’s advance directive with the surrogate decision maker, if available, and assessing what conversations the surrogate decision maker has had with the patient previously regarding their values and treatment preferences. This information may be sufficient to make some medical decisions, and in most situations, preferences on an advance directive should be honored.
 
-When further discussion is needed, the next decisionmaking step relies on substituted judgment—asking what the patient would have wanted if he or she could tell us. Time spent with the surrogate decision maker reflecting on the patient’s values (eg, what brought the patient pleasure of life, what did quality of life mean to them) can be invaluable in aiding with complex medical decisions. These include deceptively simple questions like, “Tell us about your mother.” We recommend, for this step, bringing the patient’s “voice” into the decision-making process; for example, “What would your mother choose if she could tell us?” or “Knowing your mother, what do you think would be most important to her right now?” An appeal to substituted judgment may remove some of the burden, by framing the decision as the patient’s own choice rather than the surrogate’s.
+When further discussion is needed, the next decision-making step relies on substituted judgment—asking what the patient would have wanted if he or she could tell us. Time spent with the surrogate decision maker reflecting on the patient’s values (eg, what brought the patient pleasure of life, what did quality of life mean to them) can be invaluable in aiding with complex medical decisions. These include deceptively simple questions like, “Tell us about your mother.” We recommend, for this step, bringing the patient’s “voice” into the decision-making process; for example, “What would your mother choose if she could tell us?” or “Knowing your mother, what do you think would be most important to her right now?” An appeal to substituted judgment may remove some of the burden, by framing the decision as the patient’s own choice rather than the surrogate’s.
 
 When there is no reasonable basis on which to interpret how a patient would have made a medical decision, decisions should be made that are in the best interest of the patient. That is, the best path to promote the well-being of the patient as a unique person, in the context of their relationships, values, religion and spiritual beliefs, and culture. Providers should encourage surrogates to weigh the harms and benefit of various treatment options, including pain and suffering, the degree of and potential of benefit, and any impairments that will result from the treatment in question. Provider treatment recommendations, based on your understanding of the patient’s values, can be very helpful here—and are encouraged. When best interest standards apply, the question becomes, “What do you think is best for your mother?” Occasionally, conflicts between what providers and surrogates feel is best to do arise, including questioning whether the surrogate is truly making decisions in the patient’s best interest. Providers are encouraged to consult with their medical center’s administration regarding next steps in these difficult, ethical situations.
 
 ### Engaging the Supportive Network
 
-Older patients may have formal or informal caregivers as well as family and friends who form a part of their support network. Engaging patient-identified supports is
-
-key to promoting fruitful discussions. Family members and caregivers often accompany older adults to medical appointments. It is particularly important that caregivers (specifically, surrogate decision makers) be present for key conversations regarding an older adult’s goals of care so they too can understand the patient’s preferences. However, a common occurrence is that caregivers of older adults may unintentionally (or intentionally) fall into a pattern of “speaking for” the older patient. Sometimes, but not always, this is due to difficulties in communication including hearing or vision problems or memory impairment.
+Older patients may have formal or informal caregivers as well as family and friends who form a part of their support network. Engaging patient-identified supports is key to promoting fruitful discussions. Family members and caregivers often accompany older adults to medical appointments. It is particularly important that caregivers (specifically, surrogate decision makers) be present for key conversations regarding an older adult’s goals of care so they too can understand the patient’s preferences. However, a common occurrence is that caregivers of older adults may unintentionally (or intentionally) fall into a pattern of “speaking for” the older patient. Sometimes, but not always, this is due to difficulties in communication including hearing or vision problems or memory impairment.
 
 Although it is sometimes necessary for a caregiver to provide supplemental information, it should not serve as a substitute for direct communication between the older adult patient and provider. Maintain direct eye contact with the patient, allow extra time for the patient to answer questions, and avoid speaking in the third person about the patient. To help establish the patient’s sense of autonomy and participation in their health care, continually attempt to redirect the conversation back to the patient if you find the caregiver is tending to talk over the patient.
 
 ### Prognostic Uncertainty
 
-As mentioned in the introduction, older adults are living longer, with more chronic conditions that affect their quality of life and prognosis. When it comes to prognosticating, this population can be more challenging to the provider than, for instance, patients with a more predictable, terminal illness such as metastatic cancer. Prognostic uncertainty may heighten providers’ hesitancy to discuss prognosis with these complex patients. However we know these conversations are important, and desired by patients. In one study of frail older patients with a mean age of 73, a life-limiting illness, and a need for assistance in at least one instrumental activity of daily living, over half of the patients whose physician had never discussed prognosis reported wanting to discuss it. While providers often consider prognosis conversations as important to medical decision making (including, but not limited to, chronic disease management, cancer screening, initiation of dialysis, and advance care planning), many older adults find this information helpful in determining life choices (eg, financial decisions, longterm care and housing, and quality-of-life considerations like spending time with family). Using prognostic indexes, many of which can be found on the user-friendly E-Prognosis website (www.eprognosis.com), can help inform your estimates alongside the clinical picture for your individual patient. Additional techniques for approaching conversations where prognostic uncertainty is present are summarized in Table 71-7.
+As mentioned in the introduction, older adults are living longer, with more chronic conditions that affect their quality of life and prognosis. When it comes to prognosticating, this population can be more challenging to the provider than, for instance, patients with a more predictable, terminal illness such as metastatic cancer. Prognostic uncertainty may heighten providers’ hesitancy to discuss prognosis with these complex patients. However we know these conversations are important, and desired by patients. In one study of frail older patients with a mean age of 73, a life-limiting illness, and a need for assistance in at least one instrumental activity of daily living, over half of the patients whose physician had never discussed prognosis reported wanting to discuss it. While providers often consider prognosis conversations as important to medical decision making (including, but not limited to, chronic disease management, cancer screening, initiation of dialysis, and advance care planning), many older adults find this information helpful in determining life choices (eg, financial decisions, long-term care and housing, and quality-of-life considerations like spending time with family). Using prognostic indexes, many of which can be found on the user-friendly E-Prognosis website (www.eprognosis.com), can help inform your estimates alongside the clinical picture for your individual patient. Additional techniques for approaching conversations where prognostic uncertainty is present are summarized in Table 71-7.
 
 ## SPECIAL SITUATIONS
 
@@ -164,9 +165,7 @@ Difficult news is defined as any news that drastically and negatively alters the
 
 *TABLE 71-7 ■ ADDRESSING PROGNOSTIC UNCERTAINTY*
 
-we often associate discussing difficult news with the practice of oncology, all providers, regardless of specialty, are called upon to discuss difficult news with patients. Difficult news may relate to a diagnosis (eg, terminal, chronic, cancer, etc), prognosis, test results significant for disease progression, a bad outcome, or even medical mistakes. For older adults, difficult news may come in the form of a loss of independence, such as being deemed unsafe to continue driving a car or, requiring a higher level of care that will force the patient to move from their home of many years. It is important to remember that (1) most patients want to know difficult news (in studies, 75–90%) and (2) how a patient responds to news is influenced by a patient’s perspective, life experiences, occupation, personality and coping skills, religion, and social support. It is also important to recognize that a patient’s desire for medical information and a family’s desire to disclose such information (eg, the difficult news of a new cancer diagnosis) is influenced by a number of factors including, but not limited to, culture, ethnicity, religion, and past experiences with illness. Asking specifically about your patient’s preferences regarding how much information they want to know about their health,
-
-diagnosis, and treatment options and also how they prefer to make medical decisions is key to providing person-centered medical care.
+we often associate discussing difficult news with the practice of oncology, all providers, regardless of specialty, are called upon to discuss difficult news with patients. Difficult news may relate to a diagnosis (eg, terminal, chronic, cancer, etc), prognosis, test results significant for disease progression, a bad outcome, or even medical mistakes. For older adults, difficult news may come in the form of a loss of independence, such as being deemed unsafe to continue driving a car or, requiring a higher level of care that will force the patient to move from their home of many years. It is important to remember that (1) most patients want to know difficult news (in studies, 75–90%) and (2) how a patient responds to news is influenced by a patient’s perspective, life experiences, occupation, personality and coping skills, religion, and social support. It is also important to recognize that a patient’s desire for medical information and a family’s desire to disclose such information (eg, the difficult news of a new cancer diagnosis) is influenced by a number of factors including, but not limited to, culture, ethnicity, religion, and past experiences with illness. Asking specifically about your patient’s preferences regarding how much information they want to know about their health, diagnosis, and treatment options and also how they prefer to make medical decisions is key to providing person-centered medical care.
 
 When difficult news is communicated in an effective manner, it can have an important impact on patient satisfaction and decreasing patient anxiety and depression. Discussing difficult news poorly can not only negatively impact patient outcomes, but can also have short-term (eg, anxiety) and long-term (eg, feelings of failure, regret, identification, higher rate of “burn-out”) effects on the provider. Challenges to discussing difficult news include providing information consistent with the patient’s understanding of their disease, concerns about taking away patient hope, and addressing emotion. A useful roadmap for discussing difficult news uses the acronym SPIKES (Table 71-8). The GUIDE framework from VitalTalk (www.vitaltalk.org) can also be useful.
 
@@ -190,11 +189,11 @@ when the patient’s cognition is intact enough to express their own preferences
 
 ### End-of-Life Preferences
 
-As older adults with advanced illness reach the end of their life it is important to be sure that the patients’ wishes regarding resuscitation and ICU care are confirmed and documented. A recent study from Teno et al. found an evolving trend toward less in-hospital care, more deaths at home and in assisted living facilities, and fewer transitions of care among Medicare beneficiaries near the end of life. Equally if not more important is ensuring patients’ wishes, including desire for hospitalization, hopes for what the end of their life would look like, and preferred place of death are discussed. Patient preferences should be revisited as their health status evolves as patient preferences for medical care change over time. When possible, it is critically important to ensure surrogate decision makers are present for
+As older adults with advanced illness reach the end of their life it is important to be sure that the patients’ wishes regarding resuscitation and ICU care are confirmed and documented. A recent study from Teno et al. found an evolving trend toward less in-hospital care, more deaths at home and in assisted living facilities, and fewer transitions of care among Medicare beneficiaries near the end of life. Equally if not more important is ensuring patients’ wishes, including desire for hospitalization, hopes for what the end of their life would look like, and preferred place of death are discussed. Patient preferences should be revisited as their health status evolves as patient preferences for medical care change over time. When possible, it is critically important to ensure surrogate decision makers are present for these important conversations so they are aware of the patient’s wishes and appreciate nuisances *[sic — nuances]* of patient’s preferences that may go uncaptured on advance care planning documents. Suggested language for exploring a patient’s end-of-life preferences, beyond resuscitation, is given as following:
 
-these important conversations so they are aware of the patient’s wishes and appreciate nuisances of patient’s preferences that may go uncaptured on advance care planning documents. Suggested language for exploring a patient’s end-of-life preferences, beyond resuscitation, is given as following:
-
-• “If you were close to the end of your life, what would be most important to you?” • “Do you have a sense of where you would prefer to be at the end of your life?” • “Some patients feel strongly they’d like to die at home, while others don’t have a preference. Do you?”
+- “If you were close to the end of your life, what would be most important to you?”
+- “Do you have a sense of where you would prefer to be at the end of your life?”
+- “Some patients feel strongly they’d like to die at home, while others don’t have a preference. Do you?”
 
 ## CONCLUSION
 
@@ -204,34 +203,17 @@ Effective communication with older adults with advanced illness requires a diver
 
 ## FURTHER READING
 
-AGS Choosing Wisely Workgroup. American Geriatrics
-
-Society identifies five things that healthcare providers and patients should question. J Am Geriatr Soc. 2013; 61(4):622–631. Back AL, Arnold RM, Baile WF, Tulsky JA, Fryer-Edwards
-
-K. Approaching difficult communication tasks in oncology. CA Cancer J Clin. 2005;55(3):164–177. Back AL, Arnold RM, Tulsky JA. Mastering Communication
-
-with Seriously Ill Patients: Balancing Honesty with Empathy and Hope. Cambridge, MN: Cambridge University Press; 2009. Clayton JM, Hancock KM, Butow PN, et al. Clinical prac-
-
-tice guidelines for communicating prognosis and endof-life issues with adults in the advanced stages of a life-limiting illness, and their caregivers. Med J Aust 2007;186:S77, S79, S83–108. Fischer R, Ury W, Patton B. Getting to Yes: Negotiating
-
-Agreement Without Giving In. New York, NY: Penguin Books; 1981. Mitchell SL, Teno JM, Kiely DK, et al. The clinical course of
-
-advanced dementia. N Engl J Med. 2009;361(16): 1529–1538. Ritchie CS, Roth DL, Allman RM. Living with an
-
-aging parent: “It was a beautiful invitation.” JAMA. 2011;306(7):746–753.
-
-Smith AK, Williams BA, Lo B. Discussing overall progno-
-
-sis with the very elderly. N Engl J Med. 2011;365(23): 2149–2151. Sulmasy DP, Snyder L. Substituted interests and best judg-
-
-ments: an integrated model of surrogate decision making. JAMA. 2010 3;304(17):1946–1947. Teno JM, Gozalo P, Trivedi AN, et al. Site of death, place
-
-of care, and health care transitions among US Medicare beneficiaries, 2000-2015. JAMA. 2018;320(3):264–271. The Gerontological Society of America. Communicating
-
-with Older Adults, An Evidence-Based Review of What Really Works. Washington, DC; 2012. van Vliet LM, Lindenberger E, van Weert JC. Communica-
-
-tion with older, seriously ill patients. Clin Geriatr Med. 2015;31(2):219–230. von Gunten CF, Ferris FD, Emanuel LL. The patient-
-
-physician relationship. Ensuring competency in end-oflife care: communication and relational skills. JAMA. 2000;284(23):3051–3057. Widera EW, Rosenfeld KE, Fromme EK, Sulmasy DP,
-
-Arnold RM. Approaching patients and family members who hope for a miracle. J Pain Symptom Manage. 2011;42(1):119–125.
+- AGS Choosing Wisely Workgroup. American Geriatrics Society identifies five things that healthcare providers and patients should question. *J Am Geriatr Soc*. 2013;61(4):622–631.
+- Back AL, Arnold RM, Baile WF, Tulsky JA, Fryer-Edwards K. Approaching difficult communication tasks in oncology. *CA Cancer J Clin*. 2005;55(3):164–177.
+- Back AL, Arnold RM, Tulsky JA. *Mastering Communication with Seriously Ill Patients: Balancing Honesty with Empathy and Hope*. Cambridge, MN: Cambridge University Press; 2009.
+- Clayton JM, Hancock KM, Butow PN, et al. Clinical practice guidelines for communicating prognosis and end-of-life issues with adults in the advanced stages of a life-limiting illness, and their caregivers. *Med J Aust* 2007;186:S77, S79, S83–108.
+- Fischer R, Ury W, Patton B. *Getting to Yes: Negotiating Agreement Without Giving In*. New York, NY: Penguin Books; 1981.
+- Mitchell SL, Teno JM, Kiely DK, et al. The clinical course of advanced dementia. *N Engl J Med*. 2009;361(16):1529–1538.
+- Ritchie CS, Roth DL, Allman RM. Living with an aging parent: “It was a beautiful invitation.” *JAMA*. 2011;306(7):746–753.
+- Smith AK, Williams BA, Lo B. Discussing overall prognosis with the very elderly. *N Engl J Med*. 2011;365(23):2149–2151.
+- Sulmasy DP, Snyder L. Substituted interests and best judgments: an integrated model of surrogate decision making. *JAMA*. 2010 3;304(17):1946–1947.
+- Teno JM, Gozalo P, Trivedi AN, et al. Site of death, place of care, and health care transitions among US Medicare beneficiaries, 2000-2015. *JAMA*. 2018;320(3):264–271.
+- The Gerontological Society of America. *Communicating with Older Adults, An Evidence-Based Review of What Really Works*. Washington, DC; 2012.
+- van Vliet LM, Lindenberger E, van Weert JC. Communication with older, seriously ill patients. *Clin Geriatr Med*. 2015;31(2):219–230.
+- von Gunten CF, Ferris FD, Emanuel LL. The patient-physician relationship. Ensuring competency in end-of-life care: communication and relational skills. *JAMA*. 2000;284(23):3051–3057.
+- Widera EW, Rosenfeld KE, Fromme EK, Sulmasy DP, Arnold RM. Approaching patients and family members who hope for a miracle. *J Pain Symptom Manage*. 2011;42(1):119–125.

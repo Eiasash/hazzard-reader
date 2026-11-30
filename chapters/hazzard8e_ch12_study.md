@@ -8,13 +8,13 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 - Age-friendly care integrates **4Ms**: What Matters, Medication, Mentation and Mobility across care settings (p172).
 - Apply them together to shift attention toward function, wellness and the person's goals; isolated disease plans can conflict (p172).
 - High-functioning teams need shared purpose, clear roles, communication, mutual respect and recognition of each member's expertise (p171-172).
-- Include older adults, families and caregivers as partners; the approach aims to improve experience, population health and cost of care (p172).
+- Include older adults, families and caregivers as partners; the approach aims to improve experience, population health and cost of care (p171–172).
 
 **Translate each element into care**
 - What Matters: elicit and document specific health-outcome goals and care preferences, including end-of-life care, and use them consistently across providers (p172-173).
 - For “What Matters” conversations, ask about preferred language and form of address, literacy, cultural beliefs and the desired role of family (Table 12-1, p174). The book lists hearing examinations separately among measures to maintain mobility (p176).
 - Medication: prescribe when needed, review affordability and understanding, and avoid interference with mentation, mobility or patient priorities (p174-175).
-- Physicians report limited time, poor awareness of medication harms, and concern about withdrawal or patient criticism as barriers to deprescribing. Review medicines with the team and involve the patient and caregiver (p174).
+- Primary care physicians report limited time, poor awareness of medication harms, and concern about withdrawal or patient criticism as barriers to deprescribing. Review medicines with the team and involve the patient and caregiver (p174).
 - Computerized support and STOPP/START can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
 
 > Current practice (not the book): Version 3 contains 133 STOPP criteria for potentially inappropriate treatment and 57 START criteria for possible omissions, including new START sections for coagulation and renal disease. Apply them to indication, prognosis, function and patient preference. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/).
@@ -87,9 +87,9 @@ A positive depression screen identifies a need to ask more, not an established d
 
 ### Mobility as a daily outcome
 
-Find out what movement matters to the person: standing from the bed, transferring to a chair, walking outdoors, reaching the toilet or keeping up with a chosen social activity. Describe baseline ability, aids and assistance, then determine what has changed. A requirement to move safely each day is different from merely recording whether the patient has fallen in the previous year. Mobility can be limited by a painful chronic disease, reduced balance or strength, visual problems, low mood, cognitive impairment, medication effects or hazards in the environment. Several may be present in the same patient (p175–176).
+Find out what movement matters to the person: standing from the bed, transferring to a chair, walking outdoors, reaching the toilet or keeping up with a chosen social activity. Describe baseline ability, aids and assistance, then determine what has changed. A requirement to move safely each day is different from merely recording whether the patient has fallen in the previous year. Mobility can be limited by a painful chronic disease, reduced balance or strength, visual problems, low mood, cognitive impairment, medication effects or hazards in the environment. Several may be present in the same patient (p173, p176).
 
-Exercise can support balance, gait and strength when it fits the person and setting. A group class may increase participation for someone who values social contact. A home program may be more realistic if transport is difficult and a caregiver can assist. Check vision, hearing, footwear and the medications that affect alertness or postural stability. The chapter uses a benzodiazepine as an example of a sedative associated with falls. Link that fact to the patient's actual walking difficulty and review the indication; it does not supply a universal drug discontinuation schedule. Arrange follow-up to find out whether the chosen change improved function (p176).
+Exercise can support balance, gait and strength when it fits the person and setting. A group class may increase participation for someone who values social contact. A home program may be more realistic if transport is difficult and a caregiver can assist. Check vision, hearing, environmental hazards and the medications that affect alertness or postural stability. The chapter uses a benzodiazepine as an example of a sedative associated with falls. Link that fact to the patient's actual walking difficulty and review the indication; it does not supply a universal drug discontinuation schedule. Arrange follow-up to find out whether the chosen change improved function (p176).
 
 ### Interpreting the Hartford and Providence examples
 
@@ -171,7 +171,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **14. What did staff training change in the Providence example?**
 
-<details><summary>Answer</summary>The clinics reported more screening for falls and cognitive impairment and more fall-risk interventions. These were implementation outcomes. (p177)</details>
+<details><summary>Answer</summary>Fall-risk and cognitive impairment screening doubled, fall-risk interventions quadrupled, patients were more likely to engage in What Matters conversations, high-risk medication prescribing decreased by 3% when seen by a fellow, and hospitalizations fell by 2%–7% at participating clinics. (p177)</details>
 
 **15. Which routine primary care encounter can bring the elements together?**
 
