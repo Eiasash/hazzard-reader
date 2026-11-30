@@ -78,6 +78,8 @@ Healthy humans have excess physiologic capacity not tapped during most daily act
 
 *FIGURE 54-2. Theoretical relationship between physical fitness and functional status. The curvilinear relationship shows a threshold effect: above the threshold level of fitness, functional status is normal; below it, function is impaired. A curvilinear relationship implies that the benefit from exercise depends on the target group. Three hypothetical exercise studies are shown. Each study produces the same absolute improvement in fitness. In the frail adults of study 1, exercise produces a large improvement in functional status. In the healthy adults of study 3, no benefit on functional status is seen. Study 2 shows intermediate benefits. (Data from Buchner DM, Larson EB, Wagner EH, et al. Evidence for a non-linear relationship between leg strength and gait speed. Age Ageing. 1996;25[5]:386–391.)*
 
+> *[sic — The figure legend prints "Study 1: Healthy adults" for the green dot; the book's own caption identifies healthy adults as Study 3.]*
+
 Indeed, the relationship between leg strength and walking speed is nonlinear. This nonlinear relationship is intuitive: if strength was linearly related to walking speed, highly trained weightlifters would walk ridiculously fast (16–30 km/h) because they are several times as strong as normal adults, who walk at around 5–8 km/h. That is, above a certain threshold level of adequate physiologic reserve, function is normal; below the threshold, function is impaired (Figure 54-2). The exact shape of the curve depends on the task and the physiologic capacity of interest. Figure 54-2 may oversimplify the situation because most tasks have multiple physiologic determinants that may interact to affect behavioral ability.
 
 To illustrate the concept of thresholds, consider that in steady-state measures of oxygen consumption, walking on a level grade at 5 km/h requires 3.2 METs (1 MET = 3.5 mL O<sub>2</sub>/kg/min). With illness or inactivity, aerobic capacity may fall below the 3.2 METs required for walking. Because exercise can increase aerobic capacity, it should improve walking in this situation. However, aerobic exercise would not affect ability to walk at 5 km/h in adults whose aerobic capacity already exceeds 3.2 METs.
@@ -94,25 +96,23 @@ A number of common geriatric disorders can be improved with exercise, although m
 
 Although the mortality rates attributable to cardiovascular diseases (CVD) have declined, CVD burden in older adults remains high. There is a consistent, independent inverse relationship between aerobic fitness and physical activity levels and CVD mortality. Both short bouts and longer continuous sessions of physical activity are equally effective for reducing coronary heart disease (CHD) risk, provided the total energy expended is similar. Although a dose response has been demonstrated in some studies, even low to moderate physical activity can reduce risk for CVD mortality, with no additional protection from participating in more vigorous activities.
 
-In contrast to the overwhelming evidence of the benefit of aerobic exercise to reduce CVD risk, few data exist <a id="p808"></a>**[p. 808]** on the association between strength training and CVD risk.
+In contrast to the overwhelming evidence of the benefit of aerobic exercise to reduce CVD risk, few data exist <a id="p808"></a>**[p. 808]** on the association between strength training and CVD risk. Strength training is generally associated with reduced CVD mortality; however, the relationship may be J-shaped, with low to moderate levels (1–50 minutes per week) associated with the lowest risk of CVD mortality.
 
 ![Table 54-1](hazzard8e_ch54_table-54-1_p808.webp)
 
 *TABLE 54-1 ■ EXERCISE EFFECTS IN COMMON GERIATRIC DISORDERS*
 
-Strength training is generally associated with reduced CVD mortality; however, the relationship may be J-shaped, with low to moderate levels (1–50 minutes per week) associated with the lowest risk of CVD mortality.
-
 Similar to physical activity, fitness has been reported as being at least as good a predictor of both overall and CVD-related death as blood pressure, obesity, smoking, or diabetes. Because of the reported benefit of increasing physical activity and fitness levels on CVD risk, aerobic exercise and strength training are typically prescribed for older adults with CVD as part of a comprehensive cardiac rehabilitation program to increase aerobic capacity, improve CVD risk factors, prevent disease progression, and reduce the risk for future cardiovascular events and death. In fact, individuals with stable coronary artery disease randomized to exercise training improved their aerobic capacity and had a higher event-free survival (reduced repeat revascularization and hospitalizations) than those receiving percutaneous coronary intervention.
 
 Both aerobic exercise and strength training improve aerobic exercise capacity to a similar degree in patients with CHD, and the improvements are enhanced when the two exercise modalities are combined. Aerobic exercise and strength training are also beneficial in improving exercise tolerance and quality of life in other CVD patient populations including heart failure (see Chapter 76) and peripheral arterial disease (PAD, see Chapter 78). Supervised aerobic exercise training is associated with reduced mortality (35%) and hospital readmission (28%) in patients with chronic heart failure. In patients with PAD, any physical activity greater than light intensity is associated with reduced mortality compared to no physical activity or only light-intensity activities. Because walking is effective in improving absolute claudication distance (ACD), guidelines recommend that individuals with PAD participate in a supervised walking program that gradually increases speed and distance as an initial noninvasive approach, using walking claudication pain—either onset of pain, or mild to moderate or maximal level tolerable—for prescribing exercise intensity. Other modes of exercise also improve ACD. However, the data are insufficient, particularly with regard to resistance training, to make any clinical recommendations. Thus, there is a need for further definitive, large clinical trials of alternative or complementary exercise interventions for PAD in older adults.
-
-Exercise training programs in CVD patients have numerous physiologic effects on the cardiovascular system and CVD risk factors (Table 54-2). Improvements in VO<sub>2max</sub> of 15% to 25% are driven by either central <a id="p809"></a>**[p. 809]** (ie, improved myocardial oxygenation, enhanced left ventricular function) and/or peripheral adaptations, depending on the population.
 
 ![Table 54-2](hazzard8e_ch54_table-54-2_p808.webp)
 
 *TABLE 54-2 ■ EFFECTS OF EXERCISE TRAINING ON THE CARDIOVASCULAR SYSTEM AND CARDIOVASCULAR RISK FACTORS*
 
-For example, in coronary artery disease (CAD) and heart failure patients, those with depressed left ventricular function may not show cardiac adaptations, but rather, the improvements in VO<sub>2max</sub> are largely attributed to improvements in maximal arteriovenous oxygen difference due to improved mitochondrial oxidative enzymatic capacity.
+> *[sic — Table 54-2 prints "Reduced apolipoprotein A-I"; apolipoprotein A-I is the principal protein of HDL-C and typically increases with exercise, whereas apolipoprotein B decreases.]*
+
+Exercise training programs in CVD patients have numerous physiologic effects on the cardiovascular system and CVD risk factors (Table 54-2). Improvements in VO<sub>2max</sub> of 15% to 25% are driven by either central <a id="p809"></a>**[p. 809]** (ie, improved myocardial oxygenation, enhanced left ventricular function) and/or peripheral adaptations, depending on the population. For example, in coronary artery disease (CAD) and heart failure patients, those with depressed left ventricular function may not show cardiac adaptations, but rather, the improvements in VO<sub>2max</sub> are largely attributed to improvements in maximal arteriovenous oxygen difference due to improved mitochondrial oxidative enzymatic capacity.
 
 In addition to improving multiple CVD risk factors, exercise training programs reduce arterial stiffness and improve vascular endothelial function in patients with CVD, measures that are important for overall vascular homeostasis. In general, aerobic exercise training programs improve vascular function in older adults independent of disease state. However, there are noted sex differences between the magnitude of improvement with exercise training, with near restoration of endothelial function to youthful levels in healthy older men, but attenuated or minimal improvements in postmenopausal women not on estrogen-based hormone therapy. Exercise training may also increase circulating bone marrow derived endothelial progenitor cells (EPCs) and improve EPC function. EPCs facilitate vascular repair and vasculogenesis, and are reduced in CVD patients. Other potential mechanisms of exercise training on CVD could be related to regression of coronary artery stenosis and formation of collateral vessels, resulting in enhanced myocardial perfusion.
 
@@ -130,11 +130,7 @@ Aerobic exercise training programs effectively lower blood pressure in older adu
 
 There is limited and inconsistent data on the effect of strength training on blood pressure in older hypertensive adults. Excessive blood pressure elevations can occur during high-intensity resistance training, especially if associated with Valsalva. However, with low- to moderate-intensity strength training and proper breathing techniques, this is not a concern. Overall, progressive resistance training results in a 3 mm Hg decrease in both systolic and diastolic blood pressure. However, the effect of resistance training on systolic blood pressure in adults older than 50 years and on systolic and diastolic blood pressures in hypertensives is less and not significant. Given the small number of studies available in hypertensive older adults, additional research is warranted to provide recommendations on the effect of resistance training for blood pressure reduction in hypertensive older adults.
 
-The mechanisms underlying the blood pressure lowering effects of exercise in hypertensive adults are not completely understood, although changes in body composition, sympathetic nervous system activity, peripheral vascular resistance, and insulin levels have all been postulated. For example, weight loss alone or combined with exercise provides a greater blood pressure lowering effect than exercise alone. Aerobic exercise training decreases arterial stiffness and improves endothelial function in hypertensive adults. However, whether the decreases in blood pressure with
-
-<a id="p810"></a>**[p. 810]**
-
-exercise are due to improvements in arterial stiffness and endothelial function, or vice versa, are unclear.
+The mechanisms underlying the blood pressure lowering effects of exercise in hypertensive adults are not completely understood, although changes in body composition, sympathetic nervous system activity, peripheral vascular resistance, and insulin levels have all been postulated. For example, weight loss alone or combined with exercise provides a greater blood pressure lowering effect than exercise alone. Aerobic exercise training decreases arterial stiffness and improves endothelial function in hypertensive adults. However, whether the decreases in blood pressure with <a id="p810"></a>**[p. 810]** exercise are due to improvements in arterial stiffness and endothelial function, or vice versa, are unclear.
 
 ### Obesity
 
@@ -152,11 +148,7 @@ The effects of exercise on bone mass have been estimated by comparing athletes w
 
 Although both weight-bearing aerobic exercise and resistance exercise can increase bone mass in older women and men, increases in BMD appear to require a vigorous level of exercise, which supports the contention that the osteogenic response to exercise is attenuated with aging. In postmenopausal women, exercise may increase BMD by up to 5%, as compared to no-exercise controls, but average increases generally are only 1% to 3%. These modest increases may reflect difficulty reaching the strain threshold needed for bone remodeling to occur due to decreased muscle mass and strength, declines in hormones and growth factors that affect the sensitivity of bone to strain, and/or insufficient calcium and vitamin D.
 
-There is also evidence that exercise can prevent fractures. Results from prospective cohort studies, such as the Nurses’ Health Study and the Study of Osteoporotic Fractures, suggest that the risk for hip fracture is reduced by approximately 50% in the most physically active quintile of the population. In evaluating the potential benefit of
-
-<a id="p811"></a>**[p. 811]**
-
-simple walking activity, the Nurses’ Health Study found a dose-response benefit for both duration and speed of walking, such that more hours per week spent walking and fast walking speed conferred reduced fracture risk. Even hours per week spent standing was inversely related to hip fracture incidence. Perhaps most importantly, changes in physical activity for several years were related to hip fracture incidence in the expected manner: decreases in physical activity were associated increased risk and vice versa. Such findings suggest that any type of ambulatory physical activity may confer skeletal benefits and that increased physical activity should be advocated at any age as a strategy to reduce fracture risk.
+There is also evidence that exercise can prevent fractures. Results from prospective cohort studies, such as the Nurses’ Health Study and the Study of Osteoporotic Fractures, suggest that the risk for hip fracture is reduced by approximately 50% in the most physically active quintile of the population. In evaluating the potential benefit of <a id="p811"></a>**[p. 811]** simple walking activity, the Nurses’ Health Study found a dose-response benefit for both duration and speed of walking, such that more hours per week spent walking and fast walking speed conferred reduced fracture risk. Even hours per week spent standing was inversely related to hip fracture incidence. Perhaps most importantly, changes in physical activity for several years were related to hip fracture incidence in the expected manner: decreases in physical activity were associated increased risk and vice versa. Such findings suggest that any type of ambulatory physical activity may confer skeletal benefits and that increased physical activity should be advocated at any age as a strategy to reduce fracture risk.
 
 The low frequency of fractures makes well-designed, adequately powered randomized controlled trials extremely expensive. Very few exercise trials have included fractures as an outcome, or reported fractures as an observation. Analysis of 11 exercise intervention studies that reported fractures found that exercise reduced the risk of overall fracture by approximately 50% and vertebral fracture by approximately 40% compared to controls, although the authors urged caution due to the strong likelihood of publication bias. The Erlangen Fitness and Osteoporosis Prevention Study compared fracture incidence among 137 postmenopausal osteopenic women either participating in a supervised exercise intervention (two group and two home sessions per week), or a sedentary control group for 12 years. Although fewer fractures occurred in the exercise group, the difference between groups did not reach statistical significance.
 
@@ -180,11 +172,7 @@ As for treatment for clinical depression, structured, mixed exercise programs re
 
 ### Impaired Cognition
 
-There may be a positive effect of exercise on cognition. Numerous cross-sectional and longitudinal studies including the Nurse’s Health Study and the Mayo Clinic Study
-
-<a id="p812"></a>**[p. 812]**
-
-on Aging have found an association between higher levels of physical activity and both better cognitive test scores and reduced risk of cognitive impairment and dementia. Among 1200 older adults in the Framingham Study, a hazard ratio of 0.55 was found for incident all-cause dementia after 10 years of follow-up in participants reporting moderate to heavy physical activity compared to less active participants. Among those in the lowest quintile of physical activity, the hazard ratio for incident dementia was 1.45.
+There may be a positive effect of exercise on cognition. Numerous cross-sectional and longitudinal studies including the Nurse’s Health Study and the Mayo Clinic Study <a id="p812"></a>**[p. 812]** on Aging have found an association between higher levels of physical activity and both better cognitive test scores and reduced risk of cognitive impairment and dementia. Among 1200 older adults in the Framingham Study, a hazard ratio of 0.55 was found for incident all-cause dementia after 10 years of follow-up in participants reporting moderate to heavy physical activity compared to less active participants. Among those in the lowest quintile of physical activity, the hazard ratio for incident dementia was 1.45.
 
 Results from exercise intervention studies have been mixed, although the balance of evidence supports moderate positive effects of exercise training on cognition in both cognitively normal and cognitively impaired individuals. In older adults without known cognitive impairment, 8 of 11 studies using aerobic exercise interventions found positive effects on cognitive function that coincided with improvements in maximal oxygen uptake (VO<sub>2max</sub>). A meta-analysis of 16 trials in older patients with dementia found a significant positive effect on cognitive function with exercise training, although the authors emphasized caution given the substantial heterogeneity between trials.
 
@@ -206,11 +194,7 @@ It should also be recognized that there may be a reciprocal relationship: poor s
 
 Exercise is associated with reduced mortality rate and with improvements in functional mobility and activities of daily living in individuals with Parkinson disease (see Chapter 61). Though data are limited, controlled trials of both resistance and aerobic training in individuals with Parkinson disease have demonstrated improvements in mobility, gait, and quality of life. The intensity of exercise required to realize benefits in Parkinson disease is an area of active investigation, as some studies have found greater improvements with a higher dose of exercise, while others have not.
 
-Despite impaired force production and increased fatigability, individuals with Parkinson disease are able to participate safely and effectively in high-intensity resistance exercise, and appear to derive benefits similar to those in neurologically healthy adults. In one study, 12 weeks of high-force eccentric resistance training in adults with Parkinson disease was associated with a 6% increase in muscle hypertrophy, a 24% increase in torque, and an 18% improvement in 6-minute walk
-
-<a id="p813"></a>**[p. 813]**
-
-time compared to a standard exercise program. Aerobic exercise interventions—mainly treadmill exercise—consistently improve gait, mobility, and quality of life.
+Despite impaired force production and increased fatigability, individuals with Parkinson disease are able to participate safely and effectively in high-intensity resistance exercise, and appear to derive benefits similar to those in neurologically healthy adults. In one study, 12 weeks of high-force eccentric resistance training in adults with Parkinson disease was associated with a 6% increase in muscle hypertrophy, a 24% increase in torque, and an 18% improvement in 6-minute walk <a id="p813"></a>**[p. 813]** time compared to a standard exercise program. Aerobic exercise interventions—mainly treadmill exercise—consistently improve gait, mobility, and quality of life.
 
 ### Stroke
 
@@ -226,13 +210,11 @@ The prevalence of asymptomatic coronary artery disease is higher in older compar
 
 In older patients with diabetes mellitus, careful attention to the possibility of exercise-induced hypoglycemia is critical because of the sustained improvement in insulin sensitivity for 24 to 48 hours following vigorous exercise. Meticulous foot care and supportive, well-fitted shoes are also important for the exercising diabetic patient. Patients with proliferative retinopathy should avoid anaerobic (specifically isometric) exercise, such as power lifting, because of the increased ocular and systemic pressure occurring with the Valsalva maneuver.
 
-In the past, a pre-exercise assessment, including a complete history and physical examination, and an exercise stress test were recommended for adults older than 60 before vigorous exercise. Such an evaluation is expensive and could present a significant barrier to exercise. Furthermore, there are little data to substantiate this recommendation. Current recommendations suggest that asymptomatic individuals who plan to exercise at moderate intensity do <a id="p814"></a>**[p. 814]** not need screening before initiating an activity program.
-
 ![Table 54-3](hazzard8e_ch54_table-54-3_p813.webp)
 
 *TABLE 54-3 ■ SUMMARY OF PHYSICAL ACTIVITY RECOMMENDATIONS FOR OLDER ADULTS*
 
-The geriatric medicine axiom of “start low and go slow” should be applied to beginning a safe physical activity program. It is appropriate for patients to notify their health care providers of their intent to begin an exercise program, because adjustments in medications or dosages may be necessary. The health care provider can also work with the individual to tailor the exercise program to the individual’s abilities and be a source of ongoing support and encouragement.
+In the past, a pre-exercise assessment, including a complete history and physical examination, and an exercise stress test were recommended for adults older than 60 before vigorous exercise. Such an evaluation is expensive and could present a significant barrier to exercise. Furthermore, there are little data to substantiate this recommendation. Current recommendations suggest that asymptomatic individuals who plan to exercise at moderate intensity do <a id="p814"></a>**[p. 814]** not need screening before initiating an activity program. The geriatric medicine axiom of “start low and go slow” should be applied to beginning a safe physical activity program. It is appropriate for patients to notify their health care providers of their intent to begin an exercise program, because adjustments in medications or dosages may be necessary. The health care provider can also work with the individual to tailor the exercise program to the individual’s abilities and be a source of ongoing support and encouragement.
 
 ## RECOMMENDATIONS
 
@@ -249,7 +231,7 @@ Changes in lifestyle are difficult to maintain at any age, and recidivism rates 
 Dr. Robert Schwartz and Dr. Wendy Kohrt wrote this chapter in the 6th edition, and Dr. Edward Melanson contributed to the 7th edition chapter. Some material from the previous versions has been retained in this edition. The authors also gratefully acknowledge the advice and encouragement of Drs. Schwartz and Kohrt in the preparation of this chapter.
 
 ## FURTHER READING
-- Billinger S, Arena R, Bernhardt J, et al. *Physical* activity and exercise recommendations for stroke survivors. A statement for healthcare professionals from the American Heart Association/American *Stroke* Association. *Stroke*. 2014;45(8):2532–2553.
+- Billinger S, Arena R, Bernhardt J, et al. Physical activity and exercise recommendations for stroke survivors. A statement for healthcare professionals from the American Heart Association/American Stroke Association. *Stroke*. 2014;45(8):2532–2553.
 
 - Bottaro M, Machado SN, Nogueira W, Scales R, Veloso J. Effect of high versus low-velocity resistance training on muscular fitness and functional performance in older men. *Eur J Appl Physiol*. 2007;99:257–264.
 
@@ -283,7 +265,7 @@ Dr. Robert Schwartz and Dr. Wendy Kohrt wrote this chapter in the 6th edition, a
 
 - Tanaka H, Seals DR. Endurance exercise performance in masters athletes: age-associated changes and underlying physiologic mechanisms. *J Physiol*. 2008;586(1):55–63.
 
-- US Department of Health and Human Services. *Physical* *Activity Guidelines for Americans*, 2nd edition. Washington, DC: US Department of Health and Human Services; 2018.
+- US Department of Health and Human Services. *Physical Activity Guidelines for Americans*, 2nd edition. Washington, DC: US Department of Health and Human Services; 2018.
 
 - Villareal DT, Chode S, Parimi N, et al. Weight loss, exercise, or both and physical function in obese older adults. *N Engl J Med*. 2011;364:1218–1229.
 
@@ -291,4 +273,4 @@ Dr. Robert Schwartz and Dr. Wendy Kohrt wrote this chapter in the 6th edition, a
 
 - Williams MA, Haskell WL, Ades PA, et al. Resistance exercise in individuals with and without cardiovascular disease: 2007 update. *Circulation*. 2007;116:572–584.
 
-- Zoico E, Di Francesco V, Guralnik JM, et al. *Physical* disability and muscular strength in relation to obesity and different body composition indexes in a sample of healthy elderly women. *Int J Obes Relat Metab Disord*. 2004;28:234–241.
+- Zoico E, Di Francesco V, Guralnik JM, et al. Physical disability and muscular strength in relation to obesity and different body composition indexes in a sample of healthy elderly women. *Int J Obes Relat Metab Disord*. 2004;28:234–241.

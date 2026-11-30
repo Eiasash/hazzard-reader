@@ -20,10 +20,10 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 **Models and vulnerable groups**
 - CTI and TCM combine home follow-up with self-management support; the chapter reports about one-third fewer rehospitalizations, with effects lasting up to **180 days** (p258).
 - Home-visit programs depend on willingness to accept home support and geographic reach; alternatives include telephone-based coordination (p258).
-- Project RED reduced emergency visits but did not significantly reduce rehospitalizations in its trial; its younger study population limits extrapolation (p258).
-- INTERACT supports nursing-home recognition, assessment and communication of clinical change; implementation and measured effects vary (p259).
+- Project RED reduced emergency visits but did not significantly reduce rehospitalizations in its trial; its younger study population limits extrapolation (p258–259).
+- INTERACT supports nursing-home recognition, assessment and communication of clinical change; data suggest it can decrease rehospitalizations in engaged facilities that fully implement the tools (p259).
 - Cognitive impairment increases vulnerability during transitions. Communicate baseline cognition and behavioral symptoms to the receiving team and weigh the benefit of transfer against the harm of an unfamiliar setting (p253, p257, p259–260).
-- Discuss goals and advance planning near end of life; earlier planning may reduce burdensome transitions. Adapt education and caregiver support to dementia severity (p259-260).
+- Discuss goals and advance planning near end of life; earlier planning may reduce burdensome transitions. Adapt education and caregiver support to dementia severity (p259–261).
 
 ### Make the receiving team's first day safe
 
@@ -82,7 +82,7 @@ Figure 18-2 shows a transitional care nurse working with a patient and family to
 
 A patient who refuses a home visit, lives outside the service area or lacks practical access to the team may still benefit from a different model. In C-TraC, a nurse case manager combines structured in-hospital contacts with postdischarge calls and links to the clinicians on either side of the transfer. Preliminary results suggested about one-third fewer **30-day** rehospitalizations among participants. The authors call for more rigorous evaluation. Project RED emphasizes inpatient preparation, instructions and education. Its trial reduced emergency visits without a significant rehospitalization reduction. Distinguish the outcome measured, the age and risk of the sample, and how much contact continued after discharge (p258).
 
-INTERACT addresses a different transition: a nursing-home resident becoming acutely unwell and potentially going to hospital. Its tools support early recognition of change, structured assessment and communication, and review of transfers. Effective use requires that staff recognize the change and have timely access to a clinician and appropriate treatment on site. One site with on-site nurse practitioners implementing key components reported a **30% reduction** in all-cause hospitalization. Results have varied with implementation. A lower transfer rate alone cannot tell whether appropriate acute treatment was delivered; the relevant question is which transfers can safely be avoided and what happens to residents who stay (p259).
+INTERACT addresses a different transition: a nursing-home resident becoming acutely unwell and potentially going to hospital. Its tools support early recognition of change, structured assessment and communication, and review of transfers. Effective use requires that staff recognize the change and have timely access to a clinician and appropriate treatment on site. One site with on-site nurse practitioners implementing key components reported a **30% reduction** in all-cause hospitalization. Data suggest INTERACT tools can decrease rehospitalizations in engaged facilities that implement the interventions fully. A lower transfer rate alone cannot tell whether appropriate acute treatment was delivered; the relevant question is which transfers can safely be avoided and what happens to residents who stay (p259).
 
 ### A dementia diagnosis is not a discharge instruction
 
@@ -159,7 +159,7 @@ Table 18-8 describes resources with different purposes: caregiver discharge-plan
 
 **13. What result and population limit extrapolation from Project RED?**
 
-<details><summary>Answer</summary>Emergency visits fell, rehospitalization did not fall significantly, and the average participant was <strong>50 years</strong> old (p258).</details>
+<details><summary>Answer</summary>Emergency visits fell, rehospitalization did not fall significantly, and the average participant was <strong>50 years</strong> old (p258–259).</details>
 
 **14. What is the purpose of INTERACT in a nursing home?**
 

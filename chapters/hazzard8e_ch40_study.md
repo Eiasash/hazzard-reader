@@ -15,7 +15,7 @@ Study summary of Chapter 40; the book and the full chapter are the reference.
 - Dasatinib plus quercetin has early human pilot evidence in specific conditions; this does not establish routine treatment for aging (p599).
 - CALERIE studied **25% calorie restriction** in nonobese adults, reporting improvements in disease-risk measures and aging biomarkers (p599).
 - Healthspan trials target gradual accumulation of disease and disability; resilience trials target recovery after stressors such as surgery or myocardial infarction (p599-600).
-- Measure clinically meaningful function, independence, disease accumulation and survival; biomarkers may be secondary outcomes (p600).
+- Measure clinically meaningful function, independence, disease accumulation and survival; biomarkers may be secondary or tertiary outcomes (p600).
 - Include heterogeneous older adults, chronic conditions and care settings. Limited life expectancy and severe impairment require careful consideration of the chance to benefit within the study period (p600-601).
 
 **Biomarkers and counseling**
@@ -126,7 +126,7 @@ The major barriers are practical as well as biological. Clinical studies need an
 
 **4. Which processes are included among the interacting hallmarks?**
 
-<details><summary>Answer</summary>Examples are altered metabolism, molecular damage, disrupted protein maintenance, inflammation, stem-cell changes and senescence (p594).</details>
+<details><summary>Answer</summary>All eight hallmarks/pillars interact: <strong>macromolecular damage</strong>, <strong>altered metabolism</strong>, <strong>proteostasis</strong>, <strong>inflammation</strong>, <strong>stress adaptation</strong>, <strong>epigenetics</strong>, <strong>cellular senescence</strong>, and <strong>stem cells/regeneration</strong> (p593–594).</details>
 
 **5. What did the mouse rapamycin studies establish in their model?**
 

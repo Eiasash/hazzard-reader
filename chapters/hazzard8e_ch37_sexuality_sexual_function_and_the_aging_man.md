@@ -100,13 +100,11 @@ Inability to reach climax or resolution of climax without ejaculation can occur.
 
 ### Erectile Dysfunction
 
-**Etiologies** Table 37-2 lists the major etiologies of ED. Vascular disease, which includes both atherosclerotic arterial occlusive disease and corpora cavernosal venous leak, is the most common cause of ED.
+**Etiologies** Table 37-2 lists the major etiologies of ED. Vascular disease, which includes both atherosclerotic arterial occlusive disease and corpora cavernosal venous leak, is the most common cause of ED. The likely mechanism is that penile hypoxia leads to replacement of corpora smooth muscle by connective tissue, which results in impaired cavernosal expandability and inability to compress subtunical venules.
 
 ![Table 37-2](hazzard8e_ch37_table-37-2_p550.webp)
 
 *TABLE 37-2 ■ MAJOR ETIOLOGIES OF ERECTILE DYSFUNCTION*
-
-The likely mechanism is that penile hypoxia leads to replacement of corpora smooth muscle by connective tissue, which results in impaired cavernosal expandability and inability to compress subtunical venules.
 
 <span id="ch37-vascular"></span>Cardiovascular disease (CVD) and ED share etiologies. Diabetes mellitus, hypertension, hyperlipidemia, and smoking are major risk factors for both ED and CVD. The penis is a high blood flow system during erectile function, so ED may be an early sign of vascular inadequacy on the basis of atherosclerosis. Numerous studies suggest that ED is one of the sentinel symptoms of occult CVD, particularly in men under the age of 70 (see Figure 37-2). It is recommended that men under the age of 70 presenting with ED should be provided appropriate screening and treatment for CVD.
 
@@ -132,7 +130,7 @@ Peyronie disease, where fibrosis of the penile corpora cavernosa occurs, also ca
 
 A number of lifestyle factors have been associated with the development of ED. Obesity alone is associated with a 20% increased risk of developing erectile problems. Weight loss may improve erectile function in obese patients. Smoking also can cause ED, both from direct effects of nicotine on penile smooth muscle and from longer-term effects on accelerating atherosclerosis. Heavy alcohol consumption (> 3 drinks/day) is associated with ED. Physical activity alone, regardless of weight, can improve or delay development of ED.
 
-<span id="ch37-drugs"></span>A large number of medications have produced adverse drug events reports involving male sexual dysfunction, usually ED. By and large, the effects on sexual function are medication class effects, based on mechanisms of action. The more common medications that have been reported to be associated with ED are beta blockers, diuretics, antiandrogens, opioids (chronic use), and antidepressents, particularly the SSRIs, venlafaxine, and the tricyclics. It is unlikely that medications would precipitate symptomatic ED in a man who had absolutely no erectile problems prior to initiating the medication, but for men with mild preexisting ED, these medications may precipitate clinically significant ED.
+<span id="ch37-drugs"></span>A large number of medications have produced adverse drug events reports involving male sexual dysfunction, usually ED. By and large, the effects on sexual function are medication class effects, based on mechanisms of action. The more common medications that have been reported to be associated with ED are beta blockers, diuretics, antiandrogens, opioids (chronic use), and antidepressants, particularly the SSRIs, venlafaxine, and the tricyclics. It is unlikely that medications would precipitate symptomatic ED in a man who had absolutely no erectile problems prior to initiating the medication, but for men with mild preexisting ED, these medications may precipitate clinically significant ED.
 
 ### Evaluation of Sexual Dysfunction
 
@@ -158,7 +156,7 @@ have similar efficacy. Tadalafil has a longer duration of action and avanafil ma
 
 <span id="ch37-local"></span>Intracavernous injections with prostaglandin E1 (PGE1) or a PDE-5 inhibitor, with or without intracavernosal co-injection of an α-adrenergic blocker, have efficacy of 65% to 90%. Side effects include mild local pain (10%–15%), penile fibrosis, prolonged erections, and rhinitis. PGE1 (Alprostadil) also can be delivered via urethral insertion, followed by vigorous penile massage to assist with medication delivery. Reported efficacy is between 45% and 65% and side effects include mild pain, minor urethral bleeding, dizziness, and lowered blood pressure; there is a rare risk of anterior optic neuropathy.
 
-> *[sic — Alprostadil is a local prostaglandin E1 treatment. Its injection label describes penile pain, prolonged erection, priapism and fibrosis. Oral PDE5 inhibitors are a separate treatment class. The adverse effects and routes in the printed paragraph should not be interchanged.]* [FDA Caverject prescribing information](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4dec1dbd-c63b-4a1b-81cb-c8d29696cc40).
+> *[sic — the book’s own Table 37-3, p. 552, lists papaverine (a PDE inhibitor, not a PDE-5 inhibitor) ± phentolamine and alprostadil (PGE1) for intracavernous injection. Alprostadil is a local prostaglandin E1 treatment whose injection label describes penile pain, prolonged erection, priapism, and fibrosis; rhinitis and rare anterior optic neuropathy are adverse effects associated with oral PDE-5 inhibitors and should not be interchanged with local PGE1 routes.]* [FDA Caverject prescribing information](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4dec1dbd-c63b-4a1b-81cb-c8d29696cc40).
 
 Vacuum erection devices consist of a vacuum cylinder connected to a pump to create controlled negative pressure, and one or more constriction rings that go at the base of the penis after vacuum-induced engorgement has occurred. Intercourse occurs with rings in place, but the ring should not be left on for more than 30 minutes. Erection satisfactory for intercourse occurs in 75% to 90% of users. Overall satisfaction rate is 65% to 70% if the method is chosen and used, but only about 12% of men select the vacuum device as an initial choice of therapy. Side effects or reasons for dissatisfaction include pain, inconvenience, and premature loss of rigidity. There are few contraindications to its use, but if on anticoagulants, these devices should be used with care.
 

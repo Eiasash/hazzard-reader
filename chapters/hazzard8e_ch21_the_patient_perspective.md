@@ -48,12 +48,10 @@ Despite widespread concerns about developing dementia and engagement in strategi
 
 ![Table 21-1](hazzard8e_ch21_table-21-1_p288.webp)
 
-*TABLE 21-1 ■ NATIONAL POLL ON HEALTHY AGING, RESPONDENT DEMOGRAPHICS (n = 2023)a*
+*TABLE 21-1 ■ NATIONAL POLL ON HEALTHY AGING, RESPONDENT DEMOGRAPHICS (n = 2023)<sup>a</sup>*
 
 
-it, just 5% of all adults aged 50 to 64, and 10% among those with a family history of dementia, reported having ever discussed dementia prevention with their physician. Such conversations could be vital opportunities for older adults to have their concerns addressed by using more evidence-based approaches to preventing or delaying cognitive decline. For example, there is such evidence for regular
-
-physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss. In contrast, no major research studies support the effectiveness of supplements to enhance memory. The poll findings suggest that many adults aged 50 to 64 could benefit from discussing these strategies with their doctors to address their concerns about future memory loss.
+it, just 5% of all adults aged 50 to 64, and 10% among those with a family history of dementia, reported having ever discussed dementia prevention with their physician. Such conversations could be vital opportunities for older adults to have their concerns addressed by using more evidence-based approaches to preventing or delaying cognitive decline. For example, there is such evidence for regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss. In contrast, no major research studies support the effectiveness of supplements to enhance memory. The poll findings suggest that many adults aged 50 to 64 could benefit from discussing these strategies with their doctors to address their concerns about future memory loss.
 
 ### Medication Review
 
@@ -107,9 +105,7 @@ As an increasing number of US states have legalized marijuana, there has been an
 
 One in five older adults (21%) reported that their primary health care provider has asked whether they use marijuana. As shown in Figure 21-2, 70% of respondents expressed an interest in speaking to their provider about uses of marijuana for medical purposes and only 13% expressed no interest in doing so.
 
-When asked about the benefits of medical marijuana, 31% felt that marijuana definitely provides pain relief, another 38% believed it probably does, 27% were unsure, while 4% said they believed marijuana does not provide pain relief. When comparing marijuana with prescription medications for treating pain, 48% indicated that they felt prescription pain medication was more effective than marijuana, 14% thought marijuana was more effective, and 38% said they considered marijuana and prescription pain medication to have about the same effectiveness. About half of respondents (53%) thought the government should develop rules to standardize medical marijuana dosing and
-
-64% felt the government should fund research to study the health effects of marijuana.
+When asked about the benefits of medical marijuana, 31% felt that marijuana definitely provides pain relief, another 38% believed it probably does, 27% were unsure, while 4% said they believed marijuana does not provide pain relief. When comparing marijuana with prescription medications for treating pain, 48% indicated that they felt prescription pain medication was more effective than marijuana, 14% thought marijuana was more effective, and 38% said they considered marijuana and prescription pain medication to have about the same effectiveness. About half of respondents (53%) thought the government should develop rules to standardize medical marijuana dosing and 64% felt the government should fund research to study the health effects of marijuana.
 
 These findings suggest that more screening as well as rigorous studies on the health effects and safety of marijuana use may be needed, especially in older adults.
 
@@ -119,7 +115,7 @@ Romantic relationships are important to well-being and quality of life at any ag
 
 Two in five (40%) adults aged 65 to 80 indicated that they are currently sexually active, and 54% of those are in a romantic relationship (Figure 21-3). Sexual activity decreased with age (46% age 65–70, 39% age 71–75, and 25% age 76–80). Most older adults (76%) agreed that sex is an important part of a romantic relationship at any age (see Figure 21-3). Yet only 17% reported speaking with their health care provider about their sexual health in the past 2 years. Of those who had talked with their health care provider, 60% initiated the conversation themselves.
 
-> **[sic]** The poll found that 40% of all respondents were sexually active. Among respondents in a romantic relationship, 54% were sexually active. [University of Michigan National Poll on Healthy Aging, 2018](https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/lets-talk-about-sex).
+> **[sic]** The book’s own Figure 21-3 (p. 291) gives “54% of those in a romantic relationship reported they are currently sexually active” (40% of all respondents aged 65–80 were sexually active). [University of Michigan National Poll on Healthy Aging, 2018](https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/lets-talk-about-sex).
 
 Clinicians should inquire about and offer opportunities to discuss sexual health with their older patients, regardless of age or health status. Raising the topic can help older adults to better understand and address issues related to this important component of overall health and quality of life. A more detailed discussion of this topic is provided in Chapter 35 (women’s sexuality) and Chapter 37 (men’s sexuality).
 
@@ -136,9 +132,7 @@ Although urinary incontinence is common among older women, embarrassment about u
 
 that incontinence is a normal part of aging may prevent women from seeking treatment. In March 2018, the NPHA asked women aged 50 to 80 about their experiences with urinary incontinence and related discussions with their doctors.
 
-Nearly half of older women (46%) reported urinary incontinence in the past year. Of women reporting urinary
-
-incontinence, 41% described leakage as a problem, and 31% had leakage episodes almost daily. The most common strategies used to manage urinary incontinence are summarized in Figure 21-4. Overall, 34% of older women who experienced incontinence said they spoke to their doctor about urinary leakage (28% for those aged 50–64 and 44% among those aged 65–80). Women who viewed incontinence as a
+Nearly half of older women (46%) reported urinary incontinence in the past year. Of women reporting urinary incontinence, 41% described leakage as a problem, and 31% had leakage episodes almost daily. The most common strategies used to manage urinary incontinence are summarized in Figure 21-4. Overall, 34% of older women who experienced incontinence said they spoke to their doctor about urinary leakage (28% for those aged 50–64 and 44% among those aged 65–80). Women who viewed incontinence as a
 
 ![Figure 21-4](hazzard8e_ch21_figure-21-4_p291.webp)
 
@@ -183,11 +177,11 @@ Conventional wisdom has suggested that patients’ preferences drive overuse of 
 
 As COVID-19 began to spread across the United States in early 2020, health systems made rapid and sweeping changes to how care was delivered. These changes and the risk of COVID-19 required many older adults to have appointments with their health care providers through telehealth rather than in-person visits. In May 2019 and June 2020, the NPHA asked adults aged 50 to 80 about their use of and perspectives on telehealth.
 
-In May 2019, 14% of older adults said that their health care providers offered telehealth visits, compared to 62% in June 2020. Similarly, the percentage of older adults who had ever participated in a telehealth visit rose dramatically from 4% in May 2019 to 30% in June 2020. In June 2020, 30% of older adults with a telehealth visit said that video or phone visits were the only options available when scheduling their appointment. Nearly half (46%) indicated that in-person visits were canceled or rescheduled to telehealth visits by their health care provider. Fear of COVID-19 led 15% to request or reschedule an in-person appointment as a telehealth visit.
+In May 2019, 14% of older adults said that their health care providers offered telehealth visits, compared to 62% in June 2020. Similarly, the percentage of older adults who had ever participated in a telehealth visit rose dramatically from 4% in May 2019 to 30% in June 2020.
 
-Poll results demonstrate that the availability, use, and interest all increased substantially over 1 year, as did the personal use of and comfort with video-conferencing technologies commonly used in telehealth visits. As more older adults experienced telehealth visits, some
+In June 2020, 30% of older adults with a telehealth visit said that video or phone visits were the only options available when scheduling their appointment. Nearly half (46%) indicated that in-person visits were canceled or rescheduled to telehealth visits by their health care provider. Fear of COVID-19 led 15% to request or reschedule an in-person appointment as a telehealth visit.
 
-perceived concerns, including privacy and communication with health care providers, diminished. Perceptions about the overall convenience of telehealth visits also increased.
+Poll results demonstrate that the availability, use, and interest all increased substantially over 1 year, as did the personal use of and comfort with video-conferencing technologies commonly used in telehealth visits. As more older adults experienced telehealth visits, some perceived concerns, including privacy and communication with health care providers, diminished. Perceptions about the overall convenience of telehealth visits also increased.
 
 As use of telehealth continues to increase, clinicians should be aware of the challenges and concerns some older patients have with virtual visits, as summarized in Figure 21-5. Importantly, while the vast majority of older adults who had a telehealth visit reported that the technology was easy to use, some older adults have limited experience and comfort with technology and may need additional support. Furthermore, some older adults were concerned about the quality of care compared to in-person visits and about not being able to get a physical examination. Until these concerns are addressed, some older adults may be hesitant to seek health care in this format.
 
@@ -224,7 +218,7 @@ In the previous year, 11% of adults aged 50 to 64 reported thinking about going 
 
 Adults aged 50 to 64 also reported making decisions about the timing of their retirement based on health insurance–related considerations. In the past year, 14% reported keeping a job specifically to have health insurance through their employer and 11% delayed or considered delaying retirement specifically to have employer-sponsored health insurance. Overall, 19% either kept a job, considered delaying retirement, or delayed retirement to keep their employer-sponsored health insurance.
 
-Clinicians and patients should discuss the outof-pocket costs of health care which can help to inform decisions about health insurance options and the timing, choice, and appropriateness of health care services.
+Clinicians and patients should discuss the out-of-pocket costs of health care which can help to inform decisions about health insurance options and the timing, choice, and appropriateness of health care services.
 
 ### Advance Care Planning
 
@@ -255,9 +249,7 @@ Two in five older adults (40%) reported often or sometimes experiencing three or
 
 Older adults who reported experiencing three or more forms of everyday ageism in their day-to-day lives had worse physical and mental health than those who reported fewer forms of ageism. For example, older adults who reported three or more forms of ageism were less likely to rate their overall physical health as excellent or very good compared to those reporting fewer forms (34% vs 49%). Older adults who experienced more forms of ageism were also more likely to have a chronic health condition such as diabetes or heart disease than those reporting fewer forms (71% vs 60%). Those who regularly experienced three or more forms of ageism were less likely than people who reported fewer forms to rate their mental health as excellent or very good (61% vs 80%) and more likely to report symptoms of depression (49% vs 22%).
 
-Notably, older adults with positive views on aging reported experiencing fewer forms of everyday ageism and
-
-better physical and mental health. Clinicians should be aware of how negative stereotypes, prejudice, and discrimination toward older people affect health and well-being and be part of efforts to challenge it and highlight
+Notably, older adults with positive views on aging reported experiencing fewer forms of everyday ageism and better physical and mental health. Clinicians should be aware of how negative stereotypes, prejudice, and discrimination toward older people affect health and well-being and be part of efforts to challenge it and highlight
 
 ![Table 21-2](hazzard8e_ch21_table-21-2_p295.webp)
 
@@ -333,9 +325,7 @@ Most caregivers (85%) reported they find caregiving rewarding (45% very rewardin
 
 More than a quarter of caregivers (27%) reported delaying or not doing things they should do for their health; 66% said caregiving interferes with their ability to take good care of themselves, go to the doctor when they have a health problem, spend time with family and friends, take care of everyday responsibilities, and/or keep up with work duties. Nearly three in four dementia caregivers (73%) had not used caregiving resources in the past year, and among those, 41% expressed an interest in using them.
 
-These findings suggest that there are opportunities to provide more support to dementia caregivers. A first step in
-
-meeting their needs is that health care providers should ask about caregiving responsibilities as a routine part of clinical care. As the population ages and the number of available caregivers is unlikely to keep pace, it is critically important to ensure that resources to support dementia caregivers are readily available and accessible.
+These findings suggest that there are opportunities to provide more support to dementia caregivers. A first step in meeting their needs is that health care providers should ask about caregiving responsibilities as a routine part of clinical care. As the population ages and the number of available caregivers is unlikely to keep pace, it is critically important to ensure that resources to support dementia caregivers are readily available and accessible.
 
 ### Loneliness
 
@@ -358,9 +348,7 @@ Feeling a lack of companionship some of the time or often during the first 3 mon
 
 > **[sic]** The second comparison describes mental health in both groups. The repeated words “physical health” in its reference group conflict with that comparison.
 
-This poll demonstrates that a greater proportion of adults aged 50 to 80 felt a lack of companionship, felt socially isolated, and had infrequent contact with others from outside their home during the early months of the pandemic than in 2018 when those numbers were already worrisomely high. Loneliness and limited social contact during the pandemic were strongly associated with depressive symptoms and overall mental health among older adults. In addition, these results suggest that those who engage in healthy
-
-behaviors less frequently experience more loneliness than those who have a healthier lifestyle (eg, get regular exercise and enough sleep). Supporting patients in maintaining connections and initiating or maintaining healthy behaviors can have wide ranging health benefits and can be protective during times of stress and uncertainty.
+This poll demonstrates that a greater proportion of adults aged 50 to 80 felt a lack of companionship, felt socially isolated, and had infrequent contact with others from outside their home during the early months of the pandemic than in 2018 when those numbers were already worrisomely high. Loneliness and limited social contact during the pandemic were strongly associated with depressive symptoms and overall mental health among older adults. In addition, these results suggest that those who engage in healthy behaviors less frequently experience more loneliness than those who have a healthier lifestyle (eg, get regular exercise and enough sleep). Supporting patients in maintaining connections and initiating or maintaining healthy behaviors can have wide ranging health benefits and can be protective during times of stress and uncertainty.
 
 ### Built Environment
 
@@ -378,9 +366,7 @@ The characteristics of homes and neighborhoods can affect an individual’s abil
 
 ## CONCLUSION
 
-Since 2017, the University of Michigan NPHA has provided a unique vehicle to amplify the voices of US adults aged 50 to 80 and identify and share opportunities to improve their health and health care. The findings summarized in this chapter come from a selection of prior NPHA reports. Several common themes emerge from these reports, such as the vital importance of older adults’ primary care providers as trusted sources of information and guidance. While there are many existing time constraints during
-
-clinical encounters, particularly in geriatric medicine, the poll results highlight topics that are important to many patients but not always discussed by health care providers, such as sexual health, emergency preparedness, and the cost of prescription medications. Additionally, a number of factors outside of the walls of the health care system, such as social connections and the built environment, influence older adults’ day-to-day well-being and are important for clinicians to consider during encounters with older patients. In these and other contexts, there remain persistent disparities by education, income, and race/ethnicity, and recent trends in technology use (eg, patient portals and telehealth) have the potential to increase health inequities. Taken together, the findings of the NPHA highlight critically important and timely opportunities for clinicians and policymakers to improve health care delivery, support health care access and decision making, and address social aspects of health for older US adults to optimize their overall well-being.
+Since 2017, the University of Michigan NPHA has provided a unique vehicle to amplify the voices of US adults aged 50 to 80 and identify and share opportunities to improve their health and health care. The findings summarized in this chapter come from a selection of prior NPHA reports. Several common themes emerge from these reports, such as the vital importance of older adults’ primary care providers as trusted sources of information and guidance. While there are many existing time constraints during clinical encounters, particularly in geriatric medicine, the poll results highlight topics that are important to many patients but not always discussed by health care providers, such as sexual health, emergency preparedness, and the cost of prescription medications. Additionally, a number of factors outside of the walls of the health care system, such as social connections and the built environment, influence older adults’ day-to-day well-being and are important for clinicians to consider during encounters with older patients. In these and other contexts, there remain persistent disparities by education, income, and race/ethnicity, and recent trends in technology use (eg, patient portals and telehealth) have the potential to increase health inequities. Taken together, the findings of the NPHA highlight critically important and timely opportunities for clinicians and policymakers to improve health care delivery, support health care access and decision making, and address social aspects of health for older US adults to optimize their overall well-being.
 
 ## ACKNOWLEDGMENTS
 

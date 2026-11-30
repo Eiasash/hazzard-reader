@@ -45,7 +45,7 @@ Start with the indication for each previous operation. Hysterectomy does not by 
 
 Table 36-1 contrasts two approaches to the same concerns. Someone who can describe her symptoms may distinguish urgency from difficulty initiating urination and can explain how sexual pain affects her. For someone with substantial cognitive impairment, ask what she can report and supplement it with observations: new staining of the bra or underwear, guarding during perineal care, a change in pad use, infrequent hard stools or a change in behavior during toileting. Establish which examinations are tolerable and what question each one answers. A low yield from routine internal examination in an asymptomatic person is different from an examination prompted by bleeding, a new mass or pain (p527–529).
 
-Figure 36-1 makes one cross-system cause visible. A large rectal fecal impaction occupies space in the pelvis and can compress the bladder, urethra and adjacent tissues. A patient reporting new urinary symptoms as well as abdominal discomfort may need an examination for impaction rather than repeated empiric treatment for infection. Similarly, when pain persists after a gynecologic operation, verify the original diagnosis and the course of symptoms. The temporary relationship to surgery does not identify the organ now responsible for pain (p528–531).
+Figure 36-1 makes one cross-system cause visible. A large rectal fecal impaction occupies space in the pelvis and can compress the bladder, urethra and adjacent tissues. A patient reporting new urinary symptoms as well as abdominal discomfort may need an examination for impaction rather than repeated empiric treatment for infection. Similarly, when pain persists after a gynecologic operation, verify the original diagnosis and the course of symptoms. The temporal relationship to surgery does not identify the organ now responsible for pain (p527–531).
 
 ### Symptoms in the breast and pelvis: identify a lesion that needs investigation
 
@@ -112,8 +112,7 @@ Reconstructive procedures restore the supported vaginal canal and can use vagina
 - A negative screening history does not replace biopsy of a visibly abnormal cervix or assessment of postmenopausal bleeding (p536–539).
 - A low-dose local estradiol ring and a systemic vaginal estrogen ring have different exposure profiles (p536, Table 36-3).
 - A caruncle, hematuria or rectal bleeding can mimic vaginal staining; identifying one possible source does not exclude a concurrent endometrial cause (p538–539).
-- Rectocele and enterocele may both produce posterior bulging; only the latter contains small intestine (p544).
-
+- Rectocele and enterocele may both produce posterior bulging; only the latter contains small intestine (p542, p544).
 - A thin endometrium on an earlier scan does not settle new or recurrent bleeding (p539).
 - A pelvic mass in a symptomatic patient requires evaluation; screening an asymptomatic, average-risk woman with CA-125 is a different question (p527, p539).
 - Systemic hormone therapy and low-dose vaginal estrogen have different indications, exposures and risk considerations (p534–535, p540).
@@ -126,7 +125,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **1. What should a gynecologic history establish after a previous operation?**
 
-<details><summary>Answer</summary>The indication, the organs removed or retained, and whether symptoms such as pain, prolapse or incontinence resolved (p527–528).</details>
+<details><summary>Answer</summary>The indication, the organs removed or retained, and whether symptoms such as pain, prolapse or incontinence resolved (p527–528, p537).</details>
 
 **2. What else can cause pelvic pain when examination of the reproductive organs is unrevealing?**
 
@@ -178,7 +177,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **14. Which complications of prolapse prompt specialty referral?**
 
-<details><summary>Answer</summary>Persistent ulceration, bleeding, retention associated with recurrent infection, or hydronephrosis (p544).</details>
+<details><summary>Answer</summary>Nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent UTIs, or hydronephrosis (p544).</details>
 
 **15. Who may need closer follow-up after pessary fitting?**
 

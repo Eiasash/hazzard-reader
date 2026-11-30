@@ -13,7 +13,7 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 **Values, emotion and decisions**
 - Explore hopes, worries, meaning and acceptable quality of life before matching treatments to goals (p1091).
 - Respond to emotion with NURSE: name, understand, respect, support and explore (p1091).
-- Explain options in relation to the person's priorities, check understanding and offer a recommendation when helpful (p1091-1092).
+- Explain options in relation to the person's priorities, check understanding and offer a recommendation with permission when helpful (p1091-1092).
 - Summarize the plan, next steps and goals; reassure the person that care and support will continue (p1092).
 - Acknowledge prognostic uncertainty, use ranges and distinguish population estimates from an individual's course (p1093-1094).
 
@@ -24,9 +24,9 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 - With incapacity, review prior wishes; use substituted judgment when possible and best interests when preferences cannot reasonably be established (p1093).
 
 **Difficult situations**
-- SPIKES structures difficult news: setting, perception, invitation, knowledge, empathy, then summary/strategy (p1095).
-- Explain the expected course and feeding options in advanced dementia; the chapter finds tube feeding does not improve survival, aspiration or pressure-injury outcomes (p1094).
-- Discuss resuscitation, intensive care and transitions in light of the patient’s goals. Table 71-6 gives examples of offering hospice or symptom-focused care at home (p1092); Table 71-8 describes how to discuss difficult news and agree on next steps (p1095).
+- SPIKES structures difficult news: setup, perception, invitation, knowledge, empathize, and summarize and strategize (p1094–1095).
+- Explain the expected course and feeding options in advanced dementia; careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, functional and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).
+- Discuss resuscitation, intensive care and transitions in light of the patient’s goals (p1095). Table 71-6 gives examples of offering hospice or symptom-focused care at home (p1092); Table 71-8 describes how to discuss difficult news and agree on next steps (p1095).
 - Document and revisit preferences as illness and circumstances change (p1095).
 
 ### What to say when the conversation stalls
@@ -100,7 +100,7 @@ The empathy step makes room for that reaction before the team discusses another 
 
 Feeding difficulty in advanced dementia may include refusal, dysphagia or repeated aspiration. Explain that it can reflect progression of the disease and may worsen. Ask what the family hopes a tube would accomplish. They may hope for longer survival, prevention of aspiration, closure of a pressure injury or relief from the distress of seeing a relative eat less. Each hope leads to a specific discussion of evidence and an alternative plan. The chapter compares careful hand feeding with tube feeding in *advanced dementia*, generally involving profound functional impairment and limited speech. Do not apply that comparison to every patient with dysphagia from any cause (p1094–1095).
 
-In the evidence reviewed, tube feeding offered no improvement in survival, aspiration pneumonia, function or comfort compared with careful hand feeding. It was associated with burdens such as agitation, restraints, emergency visits, hospitalization and pressure ulcers. Describe how hand feeding can continue in a way attentive to the patient's comfort and cues. A family hearing only that a tube will not be inserted may understandably interpret the plan as withholding all food or support. Asking them to explain the proposed care in their own words can uncover that misunderstanding immediately (p1094–1095).
+In the evidence reviewed, tube feeding offered no improvement in survival, aspiration pneumonia, function or comfort compared with careful hand feeding, and it appeared to carry higher risks of agitation, physical and chemical restraints, emergency visits, hospitalization and pressure ulcers. Describe how hand feeding can continue in a way attentive to the patient's comfort and cues. A family hearing only that a tube will not be inserted may understandably interpret the plan as withholding all food or support. Asking them to explain the proposed care in their own words can uncover that misunderstanding immediately (p1094–1095).
 
 In the proxy study, feeding decisions were recalled by **27%** and infection decisions by **21%**. Discuss predictable problems early enough for supporters to think about a future episode outside an emergency. In the nursing-home study described, understanding the prognosis and likely complications of advanced dementia was associated with fewer burdensome interventions near death. This association supports honest education; its purpose is to facilitate a choice consistent with the patient, not to secure a preselected answer. At the end of life, document preferences about resuscitation, intensive care or transfer together with the reasoning and positive care plan, and revisit them if health or preferences change (p1092–1095).
 
@@ -166,11 +166,11 @@ Ask about the preferred place of care or death separately from a decision about 
 
 **13. What outcomes should be discussed when a family asks about a feeding tube in advanced dementia?**
 
-<details><summary>Answer</summary>Careful hand feeding yields similar or sometimes better survival, aspiration, function and comfort outcomes in the evidence discussed (p1094).</details>
+<details><summary>Answer</summary>Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).</details>
 
 **14. What does SPIKES provide during disclosure of bad news?**
 
-<details><summary>Answer</summary>A sequence for setting, perception, invitation, knowledge, empathy and a shared summary or strategy (p1095).</details>
+<details><summary>Answer</summary>A sequence for setup, perception, invitation, knowledge, empathize and summarize and strategize (p1094–1095).</details>
 
 **15. What should the patient leave the meeting knowing?**
 

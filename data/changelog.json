@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v368",
+      "date": "2026-11-30",
+      "changes": [
+        "Full book-check pass on 23 chapters (2, 4–6, 12–14, 18–21, 24–25, 28–29, 32, 36–37, 40–41, 54, 66, 71): Read, Study, Test-yourself, 115 practice questions, and full Cram memory aids including Brookdale 65+ in Israel (2025 & 2024 editions)."
+      ]
+    },
+    {
       "version": "v367",
       "date": "2026-11-30",
       "changes": [

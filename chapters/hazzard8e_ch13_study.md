@@ -59,7 +59,7 @@ Figure 13-2A asks whether qualification requires a defined period in a certified
 
 Table 13-1 has separate columns for whether certified training is required, the entry route, a standard examination, number of programs, disciplines with other certification, training output and number of geriatricians per 100,000 people aged 65 or older. Do not substitute one column for another. A large national training program can operate across multiple sites. A country with many positions can report one centrally organized program. An entry referring to people at all levels of training cannot be assumed to count graduates in a single year. The table itself sometimes records this qualification in a cell that might otherwise look like an annual number (p183–186).
 
-Several comparisons make the distinctions concrete. Australia reported one program with **250 positions at multiple sites**, three years of advanced training after internal medicine and no standard qualifying examination in the relevant column. Cuba also reported a single multisite program, but a combined medicine/geriatrics route and an examination. Finland reported **5 years after medical school**, while Germany reported **18 months** after several possible prior specialties. Japan reported two to three years after internal medicine or other specialties and **273 programs**. These are examples of how respondents defined training; the program count cannot be interpreted as a direct measure of national expertise or of the intensity of a trainee's clinical experience (p183–184).
+Several comparisons make the distinctions concrete. Australia reported one program with **250 positions at multiple sites**, three years of advanced training after internal medicine and no standard qualifying examination in the relevant column. Cuba also reported a single multisite program, but a combined medicine/geriatrics route and an examination. Finland reported **5 years after medical school**, while Germany reported **18 months** after several possible prior specialties. Japan reported two to three years after internal medicine and other specialties and **273 programs**. These are examples of how respondents defined training; the program count cannot be interpreted as a direct measure of national expertise or of the intensity of a trainee's clinical experience (p183–184).
 
 The historical Israel row is particularly instructive because the book also describes a role in assessing functional eligibility. The table lists **2 years** after internal or family medicine or a combined internal medicine/geriatrics route, a standardized exam, **20** programs, **50** trainees per year in the reported output column and **over 100 per 100,000 aged 65 or older**. The U.S. row instead reports **1 year** following internal or family medicine, an exam, **158** programs, **262** trained annually and **14 per 100,000 aged 65 or older**. The United Kingdom row gives a combined route and a single program in its program-count column, with **750** in the training-output column. These are the chapter's survey values rather than present-day credentialing requirements. Distinct training structures, reporting conventions and workforce roles limit direct comparison (p184, p186).
 
@@ -105,7 +105,6 @@ National organization also differs outside hospitals. The chapter describes a co
 - Nearly 90% of survey respondents reported defined training. The separate standardized-exam bar is closer to three-fifths (p181–182).
 - A multisite national training program, an individual training position and an annual graduate are not equivalent units in Table 13-1 (p183–186).
 - Settings and payment methods could have multiple responses. A country's hospital, home-care and salary entries do not describe three mutually exclusive groups of patients (p186–188).
-
 - A country's reported training program does not establish how many trained specialists are available outside academic centers (p181, p186).
 - A workforce figure for people aged 75 or older cannot be compared directly with a table using people aged 65 or older (p181, p183).
 - The international survey describes respondents at the time of the chapter. Low-income countries were not represented (p181).
@@ -138,7 +137,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **6. Which income group was missing from the survey?**
 
-<details><summary>Answer</summary>No low-income country responded. Generalizing findings to its health systems therefore requires care. (p181)</details>
+<details><summary>Answer</summary>No low-income countries responded (0 of 28). Generalizing findings to low-income health systems therefore requires care. (p181)</details>
 
 **7. What does the nearly 90% figure describe?**
 
@@ -150,7 +149,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **9. What denominator and model underlie the Royal College workforce estimate?**
 
-<details><summary>Answer</summary><strong>Two per 100,000 people aged 75 or older</strong>, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183)</details>
+<details><summary>Answer</summary><strong>Two per 100,000 people aged 75 or older</strong>, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183–186)</details>
 
 **10. Why can the same number of specialists imply different access to care?**
 
@@ -158,7 +157,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **11. What is the most common setting for specialist geriatric practice in the survey?**
 
-<details><summary>Answer</summary>Hospital practice, often concentrated in larger urban or academic hospitals. (p186)</details>
+<details><summary>Answer</summary>Hospital practice, often concentrated in larger urban or academic hospitals. (p186–187)</details>
 
 **12. Who commonly provides medical care to residents of long-term care facilities?**
 
@@ -166,7 +165,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **13. What does interRAI contribute to comparisons of care?**
 
-<details><summary>Answer</summary>Common assessments support comparisons of function, service use, outcomes and quality across sites and settings. (p181)</details>
+<details><summary>Answer</summary>Common assessments support comparisons of service use, clinical outcomes, medication use, quality issues, and caseloads across sites, settings, and nations. (p181)</details>
 
 **14. Which country example illustrates compatible home and long-term care assessments?**
 
