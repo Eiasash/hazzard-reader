@@ -46,11 +46,11 @@
 [data-pane="contents"] .section-exam-count { padding-inline-end: 5px; }
 #readerSectionOutline { display: none; }
 @media (min-width: 1200px) {
-  body.with-section-outline { --reader-outline-width: clamp(196px, 17vw, 256px); }
-  body.with-section-outline #readerViewport {
+  html[data-initial-chapter] body, body.with-section-outline { --reader-outline-width: clamp(196px, 17vw, 256px); }
+  html[data-initial-chapter] #readerViewport, body.with-section-outline #readerViewport {
     inset-inline-start: calc(var(--vv-left, 0px) + var(--reader-outline-width));
   }
-  body.with-section-outline:not(.with-reading-companion) #readerViewport {
+  html[data-initial-chapter]:not([data-reading-companion]) #readerViewport, body.with-section-outline:not(.with-reading-companion) #readerViewport {
     inline-size: calc(var(--vv-width, 100vw) - var(--reader-outline-width));
   }
   #readerSectionOutline:not([hidden]) {

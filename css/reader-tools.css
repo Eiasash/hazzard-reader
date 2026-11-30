@@ -26,7 +26,7 @@ body:has(#readerUpdateButton:not([hidden])){--update-gap:60px}
 body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
 body.mark-bar-open:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap) + 49px)}
 body:has(#readerUpdateButton:not([hidden])) #markBar{bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
-#panel[open]{translate:0 calc(-1 * var(--update-gap,0px))}
+#panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
 #panel[open] .dialog-head{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:0;flex:none;height:auto;min-height:44px}
 #panel[open] #panelTitle{grid-column:1;min-width:0;overflow-wrap:anywhere}
@@ -250,7 +250,9 @@ body.nav-page-open #bottomSlot{z-index:10}
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px);padding-block-start:0}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
 #bottomSlot #resumeNotice{position:absolute;inset-inline:0;bottom:100%;display:block;pointer-events:none;text-align:center;padding:4px 10px;border-block-start:1px solid var(--rule);background:var(--surface);color:var(--muted);font:550 var(--type-label)/1.3 var(--ui)}
-#readerViewport>#readerScroll{margin-block-start:0;padding-block-start:var(--active-header-height,var(--header-fallback-height,46px));padding-block-end:var(--tabs-height,52px)}
+#readerViewport>#readerScroll{margin-block-start:0;padding-block-start:var(--reading-top-clearance,var(--active-header-height,var(--header-fallback-height,46px)));padding-block-end:var(--tabs-height,52px)}
+body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearance:calc(var(--active-header-height,48px) + var(--find-clearance,0px))}
+#findBar{top:var(--active-header-height,48px)}
 #readerScroll>#reader{padding-top:var(--s4)}
 
 #panel[open][data-primary=true][data-current-pane=tools]>[data-pane=tools]{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px}
@@ -266,9 +268,9 @@ body.nav-page-open,body.flashcards-open{overflow:hidden}
 
 /* Keep scroll extents stable while the bars disappear. Otherwise a short
    card can scroll 20px, grow by 52px and immediately snap back to the top. */
-body #flashcardView:not([hidden]){inset-block-end:var(--vv-bottom-gap,0px);padding-block-end:calc(20px + var(--tabs-height))}
+body #flashcardView:not([hidden]){inset-block-end:var(--vv-bottom-gap,0px);padding-block-end:calc(20px + var(--tabs-height) + var(--update-gap,0px))}
 body #panel[open][data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px);padding-block-start:0;padding-block-end:0}
-body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-block-start:calc(var(--vv-top,0px) + 50px);padding-block-end:calc(12px + var(--tabs-height))}
+body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-block-start:calc(var(--vv-top,0px) + 50px);padding-block-end:calc(12px + var(--tabs-height) + var(--update-gap,0px))}
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #readerScroll{padding-block-end:var(--tabs-height)}
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #mcqViewport:not(:has(.mcq-page>.mcq-docked-actions)){padding-block-end:calc(var(--tabs-height) + 16px)}
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #mcqViewport:has(.mcq-page>.mcq-docked-actions){padding-block-end:0}
@@ -276,13 +278,25 @@ body:is(.reading-bars-hidden,.bottom-bar-hidden) #mcqViewport:has(.mcq-page>.mcq
 button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:block;font:400 .85em/1.35 var(--ui);white-space:normal}
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
-#markUndoToast:not([hidden]){display:flex;min-block-size:34px;align-items:center;justify-content:center;gap:8px;padding-block-end:env(safe-area-inset-bottom,0px);color:var(--muted);font:500 var(--type-label)/1.25 var(--ui)}
+#markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;padding-block-end:env(safe-area-inset-bottom,0px);color:var(--muted);font:500 var(--type-label)/1.25 var(--ui)}
 #highlightEditor:has(>#markUndoToast:not([hidden])){display:flex;flex-direction:column}
 #highlightEditor>#markUndoToast{order:-1}
-#markUndoToast button{min-block-size:34px;min-inline-size:44px;padding:2px 6px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}
+#markUndoToast button{min-block-size:44px;min-inline-size:44px;padding:2px 6px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}
 
 @media(max-width:450px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs [data-tab="tools"]{font-size:var(--type-label);min-inline-size:0;padding-inline:0}
+  #bottomSlot #appTabs button>span:not(.review-due-count){max-inline-size:100%;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:280px){
+  #bottomSlot #appTabs button,#bottomSlot #appTabs button>span:not(.review-due-count){font-size:calc(11px * var(--fs,1));white-space:normal;line-height:1.05}
+}
+@media(max-width:420px){
+  #highlightEditor .mark-palette,body.keyboard-open #highlightEditor .mark-palette{flex-wrap:wrap}
+  #highlightEditor #inkStyle,#markBar #inkStyle{flex:1 1 8.5rem;min-width:0;max-width:100%}
+  #highlightEditor .mark-tools button{min-width:0;padding-inline:4px}
+}
+@media(max-width:300px){
+  #highlightEditor .mark-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 .mcq-review-back{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
@@ -343,13 +357,13 @@ body.nav-page-open:has(#panel[data-current-pane=tools]) #chapterHeader #settings
 .he-locator bdi[dir="ltr"],[dir="rtl"] [data-bidi-edge="both"] {white-space:nowrap}
 
 /* Printed annotations and personal highlights have independent controls. */
-.reading-copy mark {background:transparent;color:inherit;text-decoration:underline dotted #996c16;text-decoration-thickness:2px;text-underline-offset:.18em}
+.reading-copy mark {background:transparent;color:inherit;text-decoration:underline dotted var(--printed-mark,#996c16);text-decoration-thickness:2px;text-underline-offset:.18em}
 .printed-mark-legend {font:500 var(--type-small)/1.4 var(--ui);color:var(--muted);margin:.65em 0 .25em}
-.printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted #996c16}
+.printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:99;inset-inline:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--tabs-height,52px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
-body>.reader-selection-hint[hidden]{display:none}
+body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
 .chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;text-align:start}
 .library-row .reading-toggle {white-space:nowrap;color:var(--accent);background:transparent}
 

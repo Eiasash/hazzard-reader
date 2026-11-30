@@ -1,6 +1,10 @@
-const CACHE_VERSION = 'v370'; // On-demand reading and question data.
+const CACHE_VERSION = 'v371'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
+let shellCachePromise = null;
+function openShellCache() {
+  return shellCachePromise ||= caches.open(SHELL_CACHE).catch(err => { shellCachePromise = null; throw err; });
+}
 const SHELL_URL = './index.html';
 const LIST_URL = './asset-list.json';
 const READY_URL = './.offline-ready';
@@ -217,7 +221,7 @@ self.addEventListener('fetch', event => {
   const appPath=new URL(self.registration.scope).pathname;
   if(req.mode==='navigate'&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
   event.respondWith((async () => {
-    const cache = await caches.open(SHELL_CACHE);
+    const cache = await openShellCache();
     // Serve one complete release, online as well as offline. Network-first
     // navigation could otherwise mix a new shell with an interrupted update.
     const cached = await cache.match(req.mode === 'navigate' ? SHELL_URL : req, { ignoreSearch: true });

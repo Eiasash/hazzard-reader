@@ -379,5 +379,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {refreshDue(); if (isShowing()) render();});
   }
 
-  return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, flush: () => pendingGrade};
+  return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, card: id => loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
 })();
