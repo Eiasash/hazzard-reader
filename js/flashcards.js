@@ -317,7 +317,7 @@ window.HazzardFlashcards = (() => {
   }
   function install(copy,chapter,open,resize,expand){
     openView=open;onResize=resize;
-    if(chapter.endsWith('s')&&!copy.querySelector('.study-flashcards')){
+    if(/^(?:\d+|law)s$/.test(chapter)&&!copy.querySelector('.study-flashcards')){
       const entry=buttonFor(chapter.slice(0,-1));entry.className='study-flashcards';
       entry.dataset.readerMetadata='flashcards';entry.textContent=chapter==='laws'?'Practice law flashcards':'Practice chapter flashcards';
       const slot=copy.querySelector('[data-study-flashcards]');if(slot){const group=slot.closest('details');if(group){group.before(entry);slot.remove();}else slot.replaceWith(entry);}

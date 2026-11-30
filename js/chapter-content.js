@@ -329,7 +329,7 @@ function presentChapter(copy,chapter,title){
   if(copy.dataset.chapterPresentation||!title)return;
   const h1=copy.querySelector('h1');if(!h1)return;
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
-  const base=chapter.replace(/s$/,''),nativeLaw=base==='law';
+  const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';
   if(prefix){
     let left=prefix.length;const walk=document.createTreeWalker(h1,NodeFilter.SHOW_TEXT),pieces=[];

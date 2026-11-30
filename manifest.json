@@ -579,6 +579,13 @@
       "textLayout": "data/chapter-layout/laws.json"
     },
     {
+      "number": "articles",
+      "title": "Required articles",
+      "file": "required_articles.md",
+      "kind": "chapter",
+      "description": "IMA P005-2026 required journal articles and cited clinical guidelines"
+    },
+    {
       "number": "15s",
       "title": "Emergency Department Care — Study",
       "file": "hazzard8e_ch15_study.md",

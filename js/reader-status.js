@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v371', RELEASED = '30.11.2026';
+  const VERSION = 'v372', RELEASED = '30.11.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -81,18 +81,26 @@
       starting=(async()=>{
         const prior=await sw.getRegistration();
         const slowNet=!manual&&isSlowNet();
+        if(!prior&&!manual){
+          if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
+          await new Promise(r=>setTimeout(r,1200));
+          if(!navigator.onLine)return;
+        }
         const reg=await sw.register('sw.js');
         if(reg!==registration){
           registration=reg;
           reg.addEventListener('updatefound',()=>watch(reg.installing));
         }
         watch(reg.installing);
+        const readyReg=await sw.ready.catch(()=>null);
+        const warmUrls=[...new Set(performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.startsWith(location.origin)&&/\/(?:chapters|data)\//.test(u)))];
+        if(warmUrls.length)(sw.controller||readyReg?.active)?.postMessage({type:'HAZZARD_WARM_VISITED',urls:warmUrls});
         requestStatus();
         const shellCache=await window.caches?.open('hazzard-shell-'+VERSION+'-sources').catch(()=>null);
         const readyReceipt=await shellCache?.match('./.offline-ready').then(r=>r?.ok?r.json():null).catch(()=>null);
         const alreadyReady=!!(readyReceipt?.complete&&readyReceipt.version===VERSION);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
-          if(!manual){
+          if(prior&&!manual){
             if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
             await new Promise(r=>setTimeout(r,1200));
             if(!navigator.onLine||complete||reg.waiting)return;
