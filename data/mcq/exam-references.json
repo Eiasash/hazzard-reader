@@ -5202,7 +5202,7 @@
           "chapter": "92",
           "available": true,
           "anchor": "exam-p1446-mcq-f9a24fcda06002dc5dd9baca",
-          "passage": "Palliative Care Pancreatic cancer patients may require treatment of biliary and gastric outl"
+          "passage": "Pancreatic cancer patients may require treatment of biliary and gastric outlet obstruction,"
         }
       ],
       "tables": [],
@@ -5488,7 +5488,7 @@
           "chapter": "84",
           "available": true,
           "anchor": "exam-p1311-mcq-e4acb3e9acd387f3ab55774a",
-          "passage": "Management Initial management of acute colonic pseudoobstruction involves correcting reversi"
+          "passage": "Management Initial management of acute colonic pseudo-obstruction involves correcting revers"
         },
         {
           "page": 1361,
@@ -5644,8 +5644,9 @@
           "page": 912,
           "chapter": "59",
           "available": true,
+          "imageFile": "hazzard8e_ch59_table59-7_p912.png",
           "anchor": "exam-p912-mcq-432e69e7294ba1333bbb87f6",
-          "passage": "Table 59-7 — FDA-approved medications for the treatment of Alzheimer disease, reproduced as "
+          "passage": "Table 59-7"
         },
         {
           "page": 913,
@@ -6371,9 +6372,9 @@
           "page": 1549,
           "chapter": "98",
           "available": true,
-          "rangeText": "Confusion",
+          "imageFile": "hazzard8e_ch98_table98-3_p1549.png",
           "anchor": "exam-p1549-mcq-7f4a3ed0b5c9a81e1780006a",
-          "passage": "Confusion"
+          "passage": "Table 98-3"
         }
       ],
       "tables": [
@@ -6513,7 +6514,7 @@
           "chapter": "65",
           "available": true,
           "anchor": "exam-p1018-mcq-8ba7d7954ed6189c4c1f69cc",
-          "passage": "Several factors are associated with increased risk of suicide (see Figure 65-3 ), including "
+          "passage": "Several factors are associated with increased risk of suicide (see Figure 65-3), including male"
         }
       ],
       "tables": [],
@@ -6582,7 +6583,7 @@
       ],
       "tables": [],
       "chapters": [
-        "83"
+        "80"
       ],
       "bankChapter": "80",
       "referenceNote": "The IMA list prints pp1280–1281 in Chapter 83. The respiratory physiology supporting the key is in Chapter 80 on p1231.",
@@ -6641,8 +6642,9 @@
           "page": 637,
           "chapter": "43",
           "available": true,
+          "imageFile": "hazzard8e_ch43_table43-2_p637.png",
           "anchor": "exam-p637-mcq-041747d2188be93271d452d3",
-          "passage": "The Timed Up and Go Test (TUG) measures the time taken for a person to rise from a chair, wa"
+          "passage": "Table 43-2"
         }
       ],
       "tables": [],
@@ -7385,10 +7387,9 @@
           "page": 1150,
           "chapter": "75",
           "available": true,
-          "contextPage": 1149,
-          "rangeText": "Velocity (m/s)",
+          "imageFile": "hazzard8e_ch75_table75-1_p1150.png",
           "anchor": "exam-p1150-mcq-76fb4ce0edbbab9f1ac529f2",
-          "passage": "Velocity (m/s)"
+          "passage": "Table 75-1"
         },
         {
           "page": 1152,
@@ -7467,8 +7468,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-7269ecbc837c5195db734120",
-          "passage": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "passage": "Table 42-2"
         }
       ],
       "tables": [
@@ -7644,9 +7646,9 @@
           "page": 1675,
           "chapter": "104",
           "available": true,
-          "rangeText": "Other (pulmonary emboli, drug fever)",
+          "imageFile": "hazzard8e_ch104_table104-2_p1675.png",
           "anchor": "exam-p1675-mcq-69627e46d0dee853a8d53e0e",
-          "passage": "Other (pulmonary emboli, drug fever)"
+          "passage": "Table 104-2"
         },
         {
           "page": 1676,
@@ -8597,7 +8599,7 @@
           "chapter": "92",
           "available": true,
           "anchor": "exam-p1448-mcq-20e54ddaf7f4529fefdbae47",
-          "passage": "Treatment—Primary Liver Cancer Treatment options for older adults with HCC restricted to the"
+          "passage": "Treatment options for older adults with HCC restricted to the liver include liver resection,"
         },
         {
           "page": 1449,
@@ -8659,8 +8661,9 @@
           "page": 1187,
           "chapter": "76",
           "available": true,
+          "rangeText": "Mortality did not differ between groups, but patients randomized to candesartan experienced a significant 16% reduction in the risk of hospitalization for heart failure and 29% fewer total heart failure admissions.",
           "anchor": "exam-p1187-mcq-edd8a3bd4e1d30138e1e61de",
-          "passage": "differ between groups, but patients randomized to candesartan experienced a significant 16% "
+          "passage": "Mortality did not differ between groups, but patients randomized to candesartan experienced a significant 16% reduction in the risk of hospitalization for heart failure and 29% fewer total heart failure admissions."
         }
       ],
       "tables": [],
@@ -9107,8 +9110,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-441ff6c6aea9f3c3b5d0348a",
-          "passage": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "passage": "Table 42-2"
         },
         {
           "page": 621,
@@ -9353,6 +9357,7 @@
           "page": 876,
           "chapter": "57",
           "available": true,
+          "rangeText": "palliative care often consists largely of hospice care",
           "anchor": "exam-p876-mcq-fd46d1f8dfade18bbb3c4376",
           "passage": "palliative care often consists largely of hospice care"
         }
@@ -9485,7 +9490,7 @@
           "chapter": "69",
           "available": true,
           "anchor": "exam-p1073-mcq-04041334b8bb59711f917744",
-          "passage": "Evaluation of Dyspnea (Breathlessness) Due to the high rates of COPD and heart failure in ol"
+          "passage": "Due to the high rates of COPD and heart failure in older adults, along with an array of other"
         },
         {
           "page": 1074,
@@ -9729,9 +9734,9 @@
           "page": 1140,
           "chapter": "74",
           "available": true,
-          "rangeText": "Clopidogrel, a thienopyridine that inhibits ADPdependent platelet aggregation",
+          "rangeText": "Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation",
           "anchor": "exam-p1140-mcq-50a8d3094541c315ba9859cf",
-          "passage": "Clopidogrel, a thienopyridine that inhibits ADPdependent platelet aggregation"
+          "passage": "Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation"
         }
       ],
       "tables": [],
@@ -9898,8 +9903,9 @@
           "page": 653,
           "chapter": "44",
           "available": true,
+          "imageFile": "hazzard8e_ch44_table44-2_p653.png",
           "anchor": "exam-p653-mcq-b279e83e228404a30ed965fe",
-          "passage": "Lyrica"
+          "passage": "Table 44-2"
         }
       ],
       "tables": [
@@ -10153,9 +10159,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
-          "rangeText": "10 lb lost unintentionally in prior year",
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-7444d692ff82667f2d542ca2",
-          "passage": "10 lb lost unintentionally in prior year"
+          "passage": "Table 42-2"
         }
       ],
       "tables": [
@@ -10339,8 +10345,9 @@
           "page": 1463,
           "chapter": "93",
           "available": true,
+          "rangeText": "For BCCs in patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors.",
           "anchor": "exam-p1463-mcq-03212a29c6c5136df49162da",
-          "passage": "patients with limited life expectancy, some providers also consider active surveillance appr"
+          "passage": "For BCCs in patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors."
         }
       ],
       "tables": [],
@@ -10638,9 +10645,9 @@
           "page": 637,
           "chapter": "43",
           "available": true,
-          "rangeText": "A test time > 10 sec to complete eight alternating steps indicates an impaired performance.",
+          "imageFile": "hazzard8e_ch43_table43-2_p637.png",
           "anchor": "exam-p637-mcq-a95e9c5ca09aca36f108c948",
-          "passage": "The Alternate Step Test measures the ability of patients to alternatively place their left"
+          "passage": "Table 43-2"
         }
       ],
       "tables": [
@@ -12896,7 +12903,7 @@
           "chapter": "92",
           "available": true,
           "anchor": "exam-p1438-mcq-e43d0fa9a584161a9b6e8a68",
-          "passage": "Risk Factors of CRC Most older adults have no clearly defined risk factors for the developme"
+          "passage": "Most older adults have no clearly defined risk factors for the development of CRC beyond the"
         }
       ],
       "tables": [],
@@ -13753,6 +13760,8 @@
           "page": 880,
           "chapter": "58",
           "available": true,
+          "contextPage": 879,
+          "rangeText": "Dementia is the underlying risk factor in up to two-thirds of cases of delirium",
           "anchor": "exam-p880-mcq-b14f606286b7110d9c822ade",
           "passage": "Dementia is the underlying risk factor in up to two-thirds of cases of delirium"
         },
@@ -13781,6 +13790,7 @@
           "page": 883,
           "chapter": "58",
           "available": true,
+          "rangeText": "Delirium and dementia frequently coexist",
           "anchor": "exam-p883-mcq-b14f606286b7110d9c822ade",
           "passage": "Delirium and dementia frequently coexist"
         },
@@ -13788,6 +13798,7 @@
           "page": 884,
           "chapter": "58",
           "available": true,
+          "rangeText": "patients who develop delirium are at increased risk for development of dementia",
           "anchor": "exam-p884-mcq-b14f606286b7110d9c822ade",
           "passage": "patients who develop delirium are at increased risk for development of dementia"
         }
@@ -13942,8 +13953,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-e1593b4c91f0875d66348128",
-          "passage": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "passage": "Table 42-2"
         }
       ]
     },
@@ -14013,8 +14025,9 @@
           "page": 1117,
           "chapter": "73",
           "available": true,
+          "rangeText": "Diffuse foci of fibrosis are seen microscopically in the myocardium owing to an increase in interstitial collagen",
           "anchor": "exam-p1117-mcq-9cd512aa5d4da9861ca5104a",
-          "passage": "endothelin (ET) effects, reactive oxidation species, inflammation, advanced glycosylation en"
+          "passage": "Diffuse foci of fibrosis are seen microscopically in the myocardium owing to an increase in interstitial collagen"
         }
       ],
       "tables": [],
@@ -15256,9 +15269,9 @@
           "page": 1675,
           "chapter": "104",
           "available": true,
-          "rangeText": "Vancomycin prophylaxis is also be effective.",
+          "rangeText": "Vancomycin prophylaxis is also be [sic] effective.",
           "anchor": "exam-p1675-mcq-1eb064d03b4a7940c7ca9ab5",
-          "passage": "Vancomycin prophylaxis is also be effective."
+          "passage": "Vancomycin prophylaxis is also be [sic] effective."
         }
       ],
       "tables": [],
@@ -15814,8 +15827,9 @@
           "page": 147,
           "chapter": "9",
           "available": true,
+          "rangeText": "The Babinski sign is dorsiflexion of the great toe with plantar stimulation.",
           "anchor": "exam-p147-mcq-c9d51b9f2f9b51f0a157938b",
-          "passage": "Pathologic and Primitive Reflexes The Babinski sign is dorsiflexion of the great toe with pl"
+          "passage": "The Babinski sign is dorsiflexion of the great toe with plantar stimulation."
         }
       ],
       "tables": [],
@@ -16511,7 +16525,7 @@
           "chapter": "43",
           "available": true,
           "anchor": "exam-p636-mcq-3929e741ee0d01c333a58865",
-          "passage": "inconsistent across studies but the most recent and comprehensive systematic review found th"
+          "passage": "Results of studies into use of antihypertensive medications have been conflicting and have a"
         }
       ],
       "tables": [],
@@ -16689,9 +16703,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
-          "rangeText": "Grip strength: lowest 20%",
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-5243aa556e0d2320e60b280e",
-          "passage": "Grip strength: lowest 20%"
+          "passage": "Table 42-2"
         }
       ],
       "tables": [
@@ -17930,8 +17944,9 @@
           "page": 620,
           "chapter": "42",
           "available": true,
+          "imageFile": "hazzard8e_ch42_table42-2.png",
           "anchor": "exam-p620-mcq-0e6d84b15f6cc59dec2289b4",
-          "passage": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "passage": "Table 42-2"
         }
       ],
       "tables": [
@@ -18165,7 +18180,6 @@
       ],
       "tables": [],
       "chapters": [
-        "61",
         "59"
       ],
       "referenceNote": "IMA names Chapter 59 and pp. 945-946. Those pages are in Chapter 61 and concern Parkinson therapy. The dementia drug and cardiac reasoning are given separately in the explanation.",
@@ -19517,9 +19531,9 @@
           "page": 1161,
           "chapter": "75",
           "available": true,
-          "rangeText": "Clindamycin OR Cephalexin",
+          "imageFile": "hazzard8e_ch75_table75-14_p1161.png",
           "anchor": "exam-p1161-mcq-de92a386e0ddf092e78f5d24",
-          "passage": "Clindamycin OR Cephalexin"
+          "passage": "Table 75-14"
         }
       ],
       "tables": [
@@ -21351,8 +21365,9 @@
           "page": 1172,
           "chapter": "76",
           "available": true,
+          "rangeText": "In hospitalized patients, iatrogenic volume overload is also an important precipitant of heart failure.",
           "anchor": "exam-p1172-mcq-6109da3d3d42107aafeb13c6",
-          "passage": "bradyarrhythmias in this population. In hospitalized patients, iatrogenic volume overload is a"
+          "passage": "In hospitalized patients, iatrogenic volume overload is also an important precipitant of heart failure."
         },
         {
           "page": 1173,
@@ -21486,7 +21501,6 @@
           "page": 1673,
           "chapter": "104",
           "available": true,
-          "contextPage": 1674,
           "imageFile": "hazzard8e_ch104_table104-1_p1673.png",
           "anchor": "exam-p1673-mcq-f487d5826d3f57bd7350d653",
           "passage": "Table 104-1"
@@ -21495,9 +21509,9 @@
           "page": 1675,
           "chapter": "104",
           "available": true,
-          "rangeText": "Vancomycin prophylaxis is also be effective.",
+          "rangeText": "Vancomycin prophylaxis is also be [sic] effective.",
           "anchor": "exam-p1675-mcq-f487d5826d3f57bd7350d653",
-          "passage": "Vancomycin prophylaxis is also be effective."
+          "passage": "Vancomycin prophylaxis is also be [sic] effective."
         }
       ],
       "tables": [
@@ -24043,12 +24057,11 @@
         "mcq-704a1bc1d1352115cfd1c494",
         "mcq-7a90308e12b3ad9cc1b6f81a",
         "mcq-592ed9671a2804086a3079b9",
-        "mcq-7c399ddd1ed048f9ccb52dbf",
-        "mcq-987cf6b109f3fe9f8d976b83"
+        "mcq-7c399ddd1ed048f9ccb52dbf"
       ],
       "before": 45,
-      "past": 26,
-      "resolved": 20,
+      "past": 25,
+      "resolved": 19,
       "fallback": 3,
       "practice": 39,
       "chapterLinked": 3
@@ -24471,7 +24484,6 @@
         "mcq-9534df35cf56acbc6bcb3f35",
         "mcq-7e475d72d1c6b9b8c726614b",
         "mcq-7bd5c333fb742a1192c41f33",
-        "mcq-5687d58f50abb0a5affaee3d",
         "mcq-7f71419177e54d446b41de5d",
         "mcq-eb4176cd70d5d177aafe8cc6",
         "mcq-39fad91c5b4510f05efdb072",
@@ -24482,8 +24494,8 @@
         "mcq-28b6d2af7cf87462379ebe90"
       ],
       "before": 19,
-      "past": 13,
-      "resolved": 10,
+      "past": 12,
+      "resolved": 9,
       "fallback": 2,
       "practice": 13,
       "chapterLinked": 1

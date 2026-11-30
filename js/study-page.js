@@ -192,7 +192,8 @@ window.HazzardStudyPage = (() => {
     }
     for(const caption of copy.querySelectorAll('p>strong,p>b')){
       const text=caption.textContent.trim(),match=text.match(label);
-      if(match&&(/^[^—■]+\s*[—■]/.test(text)||text.toLowerCase()===match[0].toLowerCase()))anchor(caption.parentElement,match);
+      const startsParent=!!caption.parentElement.textContent.trim().match(label);
+      if(match&&(/^[^—■]+\s*[—■]/.test(text)||startsParent))anchor(startsParent?caption.parentElement:caption,match);
     }
     for(const el of copy.querySelectorAll('caption,h2,h3,h4,h5,p,dt')){
       if(el.closest('[data-reader-metadata],figure,blockquote,.note'))continue;

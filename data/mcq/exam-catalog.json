@@ -6305,7 +6305,7 @@
         "bankChapter": "92",
         "passages": {
           "1445": "Adults with resected pancreas cancer or locally unresectable pancreas cancer may benefit fro",
-          "1446": "Palliative Care Pancreatic cancer patients may require treatment of biliary and gastric outl"
+          "1446": "Pancreatic cancer patients may require treatment of biliary and gastric outlet obstruction,"
         }
       }
     },
@@ -6677,7 +6677,7 @@
         ],
         "passages": {
           "1310": "Acute colonic pseudo-obstruction Acute colonic pseudo-obstruction, also known as Ogilvie syn",
-          "1311": "Management Initial management of acute colonic pseudoobstruction involves correcting reversi",
+          "1311": "Management Initial management of acute colonic pseudo-obstruction involves correcting revers",
           "1361": {
             "text": "Hypokalemia should be excluded in cases of colonic pseudo-obstruction and sigmoid volvulus",
             "rangeText": "Hypokalemia should be excluded in cases of colonic pseudo-obstruction and sigmoid volvulus"
@@ -6859,7 +6859,10 @@
           915
         ],
         "passages": {
-          "912": "Table 59-7 — FDA-approved medications for the treatment of Alzheimer disease, reproduced as ",
+          "912": {
+            "text": "Table 59-7",
+            "imageFile": "hazzard8e_ch59_table59-7_p912.png"
+          },
           "913": "Table 59-7",
           "914": "Table 59-7 (continued) — FDA-approved medications for the treatment of Alzheimer disease, re",
           "910": "Acetylcholinesterase inhibitors (AChEIs) are the mainstay of therapy for AD. AChEIs increase"
@@ -7704,8 +7707,8 @@
         ],
         "passages": {
           "1549": {
-            "text": "Confusion",
-            "rangeText": "Confusion"
+            "text": "Table 98-3",
+            "imageFile": "hazzard8e_ch98_table98-3_p1549.png"
           }
         }
       }
@@ -7850,7 +7853,7 @@
         ],
         "passages": {
           "1013": "Figure 65-3",
-          "1018": "Several factors are associated with increased risk of suicide (see Figure 65-3 ), including "
+          "1018": "Several factors are associated with increased risk of suicide (see Figure 65-3), including male"
         },
         "citationOnly": [
           1017
@@ -7920,6 +7923,9 @@
         "citationOnly": [
           1280,
           1281
+        ],
+        "chapters": [
+          "80"
         ]
       },
       "chapter": "80",
@@ -7979,7 +7985,10 @@
           637
         ],
         "passages": {
-          "637": "The Timed Up and Go Test (TUG) measures the time taken for a person to rise from a chair, wa"
+          "637": {
+            "text": "Table 43-2",
+            "imageFile": "hazzard8e_ch43_table43-2_p637.png"
+          }
         }
       }
     },
@@ -8780,9 +8789,8 @@
             "rangeText": "Asymptomatic patients with severe aortic stenosis undergoing other cardiac surgery"
           },
           "1150": {
-            "text": "Velocity (m/s)",
-            "rangeText": "Velocity (m/s)",
-            "contextPage": 1149
+            "text": "Table 75-1",
+            "imageFile": "hazzard8e_ch75_table75-1_p1150.png"
           }
         }
       }
@@ -8859,7 +8867,10 @@
           "42-2"
         ],
         "passages": {
-          "620": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "620": {
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
+          }
         }
       }
     },
@@ -9094,8 +9105,8 @@
         ],
         "passages": {
           "1675": {
-            "text": "Other (pulmonary emboli, drug fever)",
-            "rangeText": "Other (pulmonary emboli, drug fever)"
+            "text": "Table 104-2",
+            "imageFile": "hazzard8e_ch104_table104-2_p1675.png"
           },
           "1676": {
             "text": "and deep venous thrombosis with or without recurrent pulmonary emboli occasionally causes the syndrome.",
@@ -10348,7 +10359,7 @@
           "92"
         ],
         "passages": {
-          "1448": "Treatment—Primary Liver Cancer Treatment options for older adults with HCC restricted to the",
+          "1448": "Treatment options for older adults with HCC restricted to the liver include liver resection,",
           "1449": {
             "text": "lenvatinib. Second-line therapy for HCC now includes regorafenib for those for whom sorafeni",
             "contextPage": 1448,
@@ -10415,7 +10426,10 @@
           "76"
         ],
         "passages": {
-          "1187": "differ between groups, but patients randomized to candesartan experienced a significant 16% ",
+          "1187": {
+            "text": "Mortality did not differ between groups, but patients randomized to candesartan experienced a significant 16% reduction in the risk of hospitalization for heart failure and 29% fewer total heart failure admissions.",
+            "rangeText": "Mortality did not differ between groups, but patients randomized to candesartan experienced a significant 16% reduction in the risk of hospitalization for heart failure and 29% fewer total heart failure admissions."
+          },
           "1186": "β-Blockers β-Blockers have little or no direct effect on diastolic function, but theoretical",
           "1188": "SGLT2 inhibitors have been investigated in two large trials, DELIVER (evaluating dapagliflozin"
         },
@@ -10972,7 +10986,10 @@
             "text": "the phenotype of frailty was defined by five characteristics",
             "rangeText": "the phenotype of frailty was defined by five characteristics"
           },
-          "620": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES",
+          "620": {
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
+          },
           "621": {
             "text": "Table 42-3",
             "imageFile": "hazzard8e_ch42_table42-3_p621.png"
@@ -11291,7 +11308,10 @@
           "57"
         ],
         "passages": {
-          "876": "palliative care often consists largely of hospice care"
+          "876": {
+            "text": "palliative care often consists largely of hospice care",
+            "rangeText": "palliative care often consists largely of hospice care"
+          }
         }
       }
     },
@@ -11447,7 +11467,7 @@
         ],
         "bankChapter": "69",
         "passages": {
-          "1073": "Evaluation of Dyspnea (Breathlessness) Due to the high rates of COPD and heart failure in ol",
+          "1073": "Due to the high rates of COPD and heart failure in older adults, along with an array of other",
           "1074": "In patients with COPD and hypoxia, long-term oxygen therapy increases QoL and prolongs survi"
         }
       }
@@ -11795,8 +11815,8 @@
         ],
         "passages": {
           "1140": {
-            "text": "Clopidogrel, a thienopyridine that inhibits ADPdependent platelet aggregation",
-            "rangeText": "Clopidogrel, a thienopyridine that inhibits ADPdependent platelet aggregation"
+            "text": "Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation",
+            "rangeText": "Clopidogrel, a thienopyridine that inhibits ADP-dependent platelet aggregation"
           }
         }
       }
@@ -11979,7 +11999,10 @@
             "text": "There are two accepted classes of medications that can be used for first-line treatment of RLS",
             "rangeText": "considering the use of α2δ calcium channel ligands as first-line agents"
           },
-          "653": "Lyrica"
+          "653": {
+            "text": "Table 44-2",
+            "imageFile": "hazzard8e_ch44_table44-2_p653.png"
+          }
         }
       }
     },
@@ -12277,8 +12300,8 @@
         ],
         "passages": {
           "620": {
-            "text": "10 lb lost unintentionally in prior year",
-            "rangeText": "10 lb lost unintentionally in prior year"
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
           }
         }
       }
@@ -12462,7 +12485,10 @@
           "1459": "Clinical presentation A majority of cutaneous SCCs (80%) develop in chronically sun-exposed ",
           "1460": "macule), and BCC. Any lesion suspicious for cancer, including persistent ulcers, should be b",
           "1461": "Topical chemotherapy (5-fluorouracil, imiquimod) The two main topical chemotherapeutic agent",
-          "1463": "patients with limited life expectancy, some providers also consider active surveillance appr"
+          "1463": {
+            "text": "For BCCs in patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors.",
+            "rangeText": "For BCCs in patients with limited life expectancy, some providers also consider active surveillance appropriate when lesions are in low-risk areas without other risk factors."
+          }
         },
         "citationOnly": [
           1455,
@@ -12856,8 +12882,8 @@
         ],
         "passages": {
           "637": {
-            "text": "The Alternate Step Test measures the ability of patients to alternatively place their left",
-            "rangeText": "A test time > 10 sec to complete eight alternating steps indicates an impaired performance."
+            "text": "Table 43-2",
+            "imageFile": "hazzard8e_ch43_table43-2_p637.png"
           }
         }
       }
@@ -15970,7 +15996,10 @@
           "9"
         ],
         "passages": {
-          "147": "Pathologic and Primitive Reflexes The Babinski sign is dorsiflexion of the great toe with pl"
+          "147": {
+            "text": "The Babinski sign is dorsiflexion of the great toe with plantar stimulation.",
+            "rangeText": "The Babinski sign is dorsiflexion of the great toe with plantar stimulation."
+          }
         }
       }
     },
@@ -16759,7 +16788,7 @@
         "passages": {
           "634": "Both community and institutional studies have demonstrated consistent associations between m",
           "635": "Table 43-1",
-          "636": "inconsistent across studies but the most recent and comprehensive systematic review found th"
+          "636": "Results of studies into use of antihypertensive medications have been conflicting and have a"
         }
       }
     },
@@ -16964,8 +16993,8 @@
         ],
         "passages": {
           "620": {
-            "text": "Grip strength: lowest 20%",
-            "rangeText": "Grip strength: lowest 20%"
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
           }
         }
       }
@@ -18392,7 +18421,10 @@
           "42-2"
         ],
         "passages": {
-          "620": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES"
+          "620": {
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
+          }
         }
       }
     },
@@ -18817,7 +18849,7 @@
         ],
         "bankChapter": "92",
         "passages": {
-          "1438": "Risk Factors of CRC Most older adults have no clearly defined risk factors for the developme"
+          "1438": "Most older adults have no clearly defined risk factors for the development of CRC beyond the"
         }
       }
     },
@@ -19713,10 +19745,20 @@
           884
         ],
         "passages": {
-          "880": "Dementia is the underlying risk factor in up to two-thirds of cases of delirium",
+          "880": {
+            "contextPage": 879,
+            "text": "Dementia is the underlying risk factor in up to two-thirds of cases of delirium",
+            "rangeText": "Dementia is the underlying risk factor in up to two-thirds of cases of delirium"
+          },
           "882": "Dementia or cognitive impairment",
-          "883": "Delirium and dementia frequently coexist",
-          "884": "patients who develop delirium are at increased risk for development of dementia"
+          "883": {
+            "text": "Delirium and dementia frequently coexist",
+            "rangeText": "Delirium and dementia frequently coexist"
+          },
+          "884": {
+            "text": "patients who develop delirium are at increased risk for development of dementia",
+            "rangeText": "patients who develop delirium are at increased risk for development of dementia"
+          }
         }
       }
     },
@@ -19867,7 +19909,10 @@
           620
         ],
         "passages": {
-          "620": "TABLE 42-2 ■ CRITERIA FOR FRAILTY SYNDROME ACCORDING TO FRIED AND COLLEAGUES",
+          "620": {
+            "text": "Table 42-2",
+            "imageFile": "hazzard8e_ch42_table42-2.png"
+          },
           "617": "These characteristics can be considered as the common beacon at the confluence of all frailt",
           "618": "TABLE 42-1 ■ CHARACTERISTICS OF FRAILTY"
         },
@@ -19954,7 +19999,10 @@
         ],
         "bankChapter": "73",
         "passages": {
-          "1117": "endothelin (ET) effects, reactive oxidation species, inflammation, advanced glycosylation en",
+          "1117": {
+            "text": "Diffuse foci of fibrosis are seen microscopically in the myocardium owing to an increase in interstitial collagen",
+            "rangeText": "Diffuse foci of fibrosis are seen microscopically in the myocardium owing to an increase in interstitial collagen"
+          },
           "1116": "Table 73-1"
         }
       }
@@ -21274,8 +21322,8 @@
         ],
         "passages": {
           "1675": {
-            "text": "Vancomycin prophylaxis is also be effective.",
-            "rangeText": "Vancomycin prophylaxis is also be effective."
+            "text": "Vancomycin prophylaxis is also be [sic] effective.",
+            "rangeText": "Vancomycin prophylaxis is also be [sic] effective."
           }
         }
       }
@@ -21603,7 +21651,6 @@
           "59"
         ],
         "chapters": [
-          "61",
           "59"
         ],
         "citationOnly": [
@@ -23617,8 +23664,8 @@
         ],
         "passages": {
           "1161": {
-            "text": "Clindamycin OR Cephalexin",
-            "rangeText": "Clindamycin OR Cephalexin"
+            "text": "Table 75-14",
+            "imageFile": "hazzard8e_ch75_table75-14_p1161.png"
           }
         }
       }
@@ -26526,7 +26573,10 @@
           1178
         ],
         "passages": {
-          "1172": "bradyarrhythmias in this population. In hospitalized patients, iatrogenic volume overload is a",
+          "1172": {
+            "text": "In hospitalized patients, iatrogenic volume overload is also an important precipitant of heart failure.",
+            "rangeText": "In hospitalized patients, iatrogenic volume overload is also an important precipitant of heart failure."
+          },
           "1173": "The physical findings in older heart failure patients may be nonspecific or atypical. The clas",
           "1175": {
             "text": "new-onset heart failure. Class I studies are defined as those that are indicated in most patie",
@@ -26664,12 +26714,11 @@
         ],
         "passages": {
           "1675": {
-            "text": "Vancomycin prophylaxis is also be effective.",
-            "rangeText": "Vancomycin prophylaxis is also be effective."
+            "text": "Vancomycin prophylaxis is also be [sic] effective.",
+            "rangeText": "Vancomycin prophylaxis is also be [sic] effective."
           },
           "1673": {
             "text": "Table 104-1",
-            "contextPage": 1674,
             "imageFile": "hazzard8e_ch104_table104-1_p1673.png"
           }
         }

@@ -123,13 +123,13 @@ There is now a strong body of evidence to support interventions for preventing f
 
 Most activities of daily life require concurrent motor execution together with attention and additional executive function skills, for example, inhibition and task switching. Crossing a busy road, walking while talking on a mobile phone, and walking through crowded malls are some examples. Several small trials have been conducted to investigate whether exercise training combined with cognitive function training can reduce falls in older adults. Some of these have examined the roles of exergames (performed on balance boards, step mats [see example in **Figure 43-2** ] or using virtual reality technology). The findings from these studies indicate exergame training can improve physical and cognitive factors associated with falls in older people and are equivalent to traditional exercise interventions in their effect on fall-risk factors. Research is underway to determine whether such training can also prevent falls.
 
-Exercise as a single intervention in certain high-risk populations, however, may not be an effective fall prevention strategy. Systematic review findings indicate that while exercise interventions are effective among <a id="p639"></a>**[p. 639]** people with Parkinson disease and those with cognitive impairment, they do not reduce fall rates among long-term stroke survivors or older people recently discharged from hospital.
-
 **Table 43-3 — Examples of effective exercise fall prevention strategies**
 
 ![Table 43-3](hazzard8e_ch43_table43-3_p638.png)
 
 > *Table 43-3 reproduced as a page image (printed p. 638).*
+
+Exercise as a single intervention in certain high-risk populations, however, may not be an effective fall prevention strategy. Systematic review findings indicate that while exercise interventions are effective among <a id="p639"></a>**[p. 639]** people with Parkinson disease and those with cognitive impairment, they do not reduce fall rates among long-term stroke survivors or older people recently discharged from hospital.
 
 ![Figure 43-2](hazzard8e_ch43_figure43-2.png)
 
