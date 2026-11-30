@@ -12,7 +12,7 @@ Neuropsychiatric symptoms (NPS) occur in up to **98%** of dementia patients over
 
 New late-life NPS lasting **over 6 months**, without dementia and not explained by another psychiatric disorder = mild behavioral impairment (MBI) (<a href="?chapter=60#p919">p919</a>).
 
-NPS are associated with higher mortality, faster cognitive decline and institutional placement (<a href="?chapter=60#p919">pp. 919</a>–<a href="?chapter=60#p920">920</a>).
+NPS are associated with higher mortality, accelerated disease progression (progressing more rapidly from mild to severe dementia), and institutional placement (<a href="?chapter=60#p919">p919</a>).
 
 **Get the time course from someone who knows the person.** Years of decline with wandering or social disinhibition can fit dementia. Marked new sleepiness over two days or rapidly changing agitation warrants an assessment for delirium, including attention, arousal, medication changes, pain and acute illness. Profound sadness and suicidal thoughts require separate urgent assessment. Use examination and focused tests to investigate plausible causes. The NPI-Q can describe symptoms and caregiver distress but cannot identify their cause. Hazzard <a href="?chapter=60#p920">pp. 920</a>–<a href="?chapter=60#p923">923</a>.
 
@@ -26,7 +26,7 @@ NPS are associated with higher mortality, faster cognitive decline and instituti
 
 ### Separate major depression, apathy and medication toxicity
 
-Crying, withdrawal, irritability and new anxiety can represent depression, but apathy and cognitive decline can produce overlapping symptoms. Check duration, functional effect, enjoyment, sleep, appetite and suicidal thoughts with the patient and informant. A screening score signals the need for assessment. An SSRI such as escitalopram can target a depressive disorder when medication is warranted. Donepezil targets symptomatic Alzheimer disease. The June 2023 item accepted both choices. Antidepressant benefit for depression specifically in dementia is inconsistent, and NICE favors psychological approaches for mild to moderate depression in mild to moderate dementia. Hazzard <a href="?chapter=60#p923">pp. 923</a>, <a href="?chapter=60#p928">928</a>–<a href="?chapter=60#p931">931</a>. NICE NG97, recommendations 1.7.11–1.7.12.
+Crying, withdrawal, irritability and new anxiety can represent depression, but apathy and cognitive decline can produce overlapping symptoms. Check duration, functional effect, enjoyment, sleep, appetite and suicidal thoughts with the patient and informant. A screening score signals the need for assessment. An SSRI such as escitalopram can target a depressive disorder when medication is warranted, while donepezil targets symptomatic Alzheimer disease. Antidepressant benefit for depression specifically in dementia is inconsistent, and NICE favors psychological approaches for mild to moderate depression in mild to moderate dementia. Hazzard <a href="?chapter=60#p923">pp. 923</a>, <a href="?chapter=60#p928">928</a>–<a href="?chapter=60#p931">931</a>. NICE NG97, recommendations 1.7.11–1.7.12.
 
 **Rule out delirium first** for any acute or fluctuating change in cognition/behavior (<a href="?chapter=60#p923">p923</a>).
 
@@ -44,11 +44,11 @@ Medication review is essential: the anticholinergic-risk/delirium med list (**<a
 
 New-onset acute NPS work-up: CBC, chem panel, LFTs, UA/culture; consider TSH, B12, folate, tox screen, ECG; chest x-ray if respiratory signs; imaging particularly if focal signs; EEG if seizure suspected; CSF rarely needed — indicated if meningitis/encephalitis suspected (<a href="?chapter=60#p922">p922</a>). Interpret urine findings in context. With delirium and bacteriuria alone, and no urinary symptoms, fever or hemodynamic instability, assess other causes and observe rather than treating bacteriuria. [IDSA, recommendation V.1](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/).
 
-SSRIs and SNRIs can lower serum sodium through inappropriate antidiuretic hormone secretion. Consider the drug and other contributors if new confusion or gait instability follows initiation. Both mirtazapine and bupropion were accepted as lower-risk options in the September item. Neither guarantees normal sodium. Mirtazapine can increase appetite and daytime sleepiness, even at a low dose. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.
+SSRIs and SNRIs can lower serum sodium through inappropriate antidiuretic hormone secretion. Consider the drug and other contributors if new confusion or gait instability follows initiation. Mirtazapine and bupropion are lower-risk options for hyponatremia than SSRIs and SNRIs (neither lists hyponatremia/SIADH in <a href="?chapter=60#book-table-60-9">Table 60-9</a>), though neither guarantees normal sodium. Mirtazapine can increase appetite and daytime sleepiness, even at a low dose. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.
 
 **Read the ECG from the beginning of QRS to the end of T.** Citalopram prolongs ventricular repolarization in a dose-dependent manner. <a href="?chapter=60#book-table-60-9">Table 60-9</a> gives a maximum of 20 mg daily above age 60. Hypokalemia and other QT-prolonging drugs increase concern. Hazzard describes improved agitation, lower caregiver stress, better ADL performance and less rescue lorazepam with citalopram in CitAD (<a href="?chapter=60#p929">p929</a>).
 
-> **Current practice: Citalopram benefits and QT effects.** the published CitAD trial found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day. ADL performance and rescue lorazepam use did **not** differ significantly. [CitAD trial, 2014, Table 2](https://pubmed.ncbi.nlm.nih.gov/24549548/) · [S-CitAD trial, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12951298/).
+> **Current practice: Citalopram benefits and QT effects.** The published CitAD trial found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day. ADL performance and rescue lorazepam use did **not** differ significantly. [CitAD trial, 2014, Table 2](https://pubmed.ncbi.nlm.nih.gov/24549548/) · [S-CitAD trial, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12951298/).
 
 **Lithium and a new thiazide.** Sodium loss can reduce renal lithium clearance. New tremor, falls, altered consciousness or clonus warrant prompt evaluation of lithium level, electrolytes and kidney function. A routine urine toxicology screen does not measure lithium. For agitation in Alzheimer disease, the completed Lit-AD trial found no significant advantage over placebo on its primary agitation and aggression measure. Hazzard <a href="?chapter=60#p931">p. 931</a>. [Lithium prescribing information, sections 5.1 and 7.1](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7dc9c6d2-6d9a-49e4-a8ab-437b0ed5f84e&type=display) · [Lit-AD results](https://pubmed.ncbi.nlm.nih.gov/34059401/)
 
@@ -58,7 +58,9 @@ Get a reliable informant history — the patient often cannot self-report accura
 
 During a difficult bath, ask the caregiver to describe the moment that went wrong, what preceded it, what the person did and how each responded. **Investigate** means looking for a cause that can change: painful movement, constipation, cold, fear, loss of privacy, unfamiliar instructions or a medication effect. **Create** a plan with the person, caregiver and team: try a familiar time, offer a choice, give one instruction at a time and pause when fear rises. **Evaluate** asks both whether the plan was tried and whether distress decreased. If the plan was impractical, find out why. Hazzard <a href="?chapter=60#p924">p. 924</a>, <a href="?chapter=60#book-table-60-4">Table 60-4</a>.
 
-The June 2025 bathing vignette cites the International Psychogeriatric Association article. Its cycle is Investigate, Plan and Act. It discusses DICE as a compatible method. Someone who can still be reassured during dressing or bathing gives the team a reason to investigate that interaction before adding a sedative. See <a href="?chapter=bank&amp;q=mcq-9fd9a6436651576bca84dab2">Figure 1</a> and the Investigation section of the IPA consensus article, and Hazzard <a href="?chapter=60#p924">pp. 924</a>–<a href="?chapter=60#p926">926</a> for related teaching.
+Someone who can still be reassured during dressing or bathing warrants investigation of that care interaction before adding a sedative (Hazzard <a href="?chapter=60#p924">pp. 924</a>–<a href="?chapter=60#p926">926</a>).
+
+> Current practice (not the book): The IPA consensus algorithm uses a repeating Investigate–Plan–Act cycle (compatible with DICE), keeps psychosocial care continuous across all settings, and organizes pharmacotherapy into four panels: circadian/nocturnal (trazodone, suvorexant/lemborexant, melatonin), mild–moderate/mood (citalopram), moderate–severe non-emergent (atypical antipsychotics; then carbamazepine, gabapentin, prazosin, dextromethorphan-quinidine, or nabilone), and severe threat of harm (IM olanzapine/aripiprazole/lorazepam or ECT) — IPA Agitation Consensus Algorithm (Cummings et al., 2023).
 
 **Support the caregiver as part of the intervention.** In-home occupational assessment shows which tasks the person can do with cues and which require supervision. Identify who can relieve a caregiver who is losing sleep. A respite service provides substitute care for a defined period. A safety plan for someone who wanders must work even when the person cannot ask for help. Hazzard <a href="?chapter=60#p924">pp. 924</a>–<a href="?chapter=60#p926">926</a>, <a href="?chapter=60#book-table-60-5">Tables 60-5</a> and <a href="?chapter=60#book-table-60-6">60-6</a>.
 
@@ -84,7 +86,9 @@ No significant benefit after a **4-week period** → taper and withdraw; reasses
 
 > **Current practice: Clozapine in Lewy body dementia.** The DLB Consortium cites benefit in Parkinson disease psychosis. Efficacy and tolerability in DLB itself remain unestablished. [Fourth consensus report, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/).
 
-**Recognize drug-specific harms.** In dementia, antipsychotic exposure increases mortality, including cardiovascular deaths. Haloperidol has substantial extrapyramidal risk, can lower the seizure threshold and can cause orthostatic hypotension. Olanzapine can increase appetite, weight and glucose, with antimuscarinic effects at higher doses. Quetiapine can cause sedation, orthostasis and antimuscarinic effects at higher doses. The June 2022 anticholinergic item gave credit for every choice. It supplies no reliable potency ranking. Hazzard <a href="?chapter=60#p927">pp. 927</a>–<a href="?chapter=60#p928">928</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>.
+**Recognize drug-specific harms.** In dementia, antipsychotic exposure increases mortality, including cardiovascular deaths. Haloperidol has substantial extrapyramidal risk, can lower the seizure threshold and can cause orthostatic hypotension. Olanzapine can increase appetite, weight and glucose, with antimuscarinic effects at higher doses. Quetiapine can cause sedation, orthostasis and antimuscarinic effects at higher doses. <a href="?chapter=60#book-table-60-8">Table 60-8</a> lists anticholinergic effects at higher doses for both olanzapine and quetiapine without ranking potency across antipsychotics, whereas AGS Beers Criteria 2023 Table 7 classifies olanzapine, clozapine, chlorpromazine, and perphenazine as strong anticholinergics. Hazzard <a href="?chapter=60#p927">pp. 927</a>–<a href="?chapter=60#p928">928</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>.
+
+> Current practice (not the book): AGS Beers Criteria 2023 strongly recommend avoiding antipsychotics in dementia or delirium unless documented nonpharmacologic options fail and/or substantial harm is threatened (with periodic deprescribing attempts), and avoiding antipsychotics in Parkinson disease except clozapine, pimavanserin, and quetiapine; Beers 2023 also added opioids to delirium triggers, anticholinergics to falls/fractures, dextromethorphan-quinidine to heart failure, and skeletal muscle relaxants to ≥3 CNS-active drugs (evidence raised to high), while the 2025 Alternatives companion emphasizes multicomponent nonpharmacologic care (e.g., HELP for delirium, CBT-I for insomnia) and notes brexpiprazole (AD agitation) and pimavanserin (PD psychosis) still carry the dementia mortality boxed warning — AGS Beers Criteria 2023 & AGS Alternatives 2025.
 
 Risperidone **0.25–1 mg**/day — most effective for psychosis and agitation per AHRQ review; dose-dependent EPS, ↑cerebrovascular risk (<a href="?chapter=60#p928">p928</a>).
 
@@ -110,9 +114,9 @@ Nortriptyline — therapeutic window **50–150 ng/mL**; anticholinergic effects
 
 For significant delirium-related agitation requiring short-term medication, the chapter gives these low PRN doses at six-hour intervals (<a href="?chapter=60#p923">p923</a>). Haloperidol **0.25–0.5 mg** orally (IV only with appropriate monitoring), quetiapine **12.5–25 mg** orally, olanzapine **2.5 mg** orally or **1.25–2.5 mg** IM, or risperidone **0.25–0.5 mg orally**. There is no approved IV risperidone formulation.
 
-> **Current practice: Risperidone route.** risperidone is not given IV; Risperdal Consta is IM only — "Do not administer intravenously" — Risperdal Consta prescribing information (Janssen).
+> **Current practice: Risperidone route.** Risperidone is not given IV; Risperdal Consta is IM only — "Do not administer intravenously" — Risperdal Consta prescribing information (Janssen).
 
-Citalopram — initial **5–10** mg, max **20** mg/day; CitAD trial showed benefit for agitation, but QTc prolongation and worsened cognition may limit its use (<a href="?chapter=60#p929">p929</a>).
+Citalopram — initial **5–10** mg, max **20** mg/day (>60 years); CitAD trial showed benefit for agitation, but QTc prolongation and worsened cognition may limit its use (<a href="?chapter=60#p929">p929</a>).
 
 Sertraline — initial **25** mg, max **200** mg/day; despite early promise, not shown superior to placebo for depression in dementia (<a href="?chapter=60#p929">p929</a>).
 
@@ -132,7 +136,7 @@ Desipramine — the other preferred TCA in <a href="?chapter=60#book-table-60-9"
 
 TCAs overall are limited by a high adverse-event burden compared to SSRIs/SNRIs (<a href="?chapter=60#p930">p930</a>).
 
-Benzodiazepines are used in **8.5% to 20%** of AD patients despite weak efficacy evidence; avoid, except emergencies (severe agitation with risk of harm) or failure of alternative pharmacologic interventions; if used, sparingly, short-acting preferred; glucuronidated agents (oxazepam, temazepam, lorazepam) preferable with complex medical comorbidities — no active metabolites (<a href="?chapter=60#p931">p931</a>).
+Benzodiazepines are used in **8.5% to 20%** of AD patients despite limited efficacy evidence; avoid, except emergencies (severe agitation with risk of harm) or failure of alternative pharmacologic interventions; if used, sparingly, short-acting preferred; glucuronidated agents (oxazepam, temazepam, lorazepam) preferable with complex medical comorbidities — no active metabolites (<a href="?chapter=60#p931">p931</a>).
 
 Meta-analyses: donepezil, galantamine, and memantine beat placebo in reducing emergence of NPS (modest vs neuroleptics); AChI + memantine combination beats monotherapy and placebo; not first-line for acute NPS of moderate or greater severity, but reasonable for chronic NPS (<a href="?chapter=60#p931">p931</a>).
 
@@ -146,7 +150,6 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 **Pitfall.** The chapter's own text lists cholinesterase-inhibitor side effects as "eight loss" — a printing error for "weight loss" (correctly spelled in <a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>); <a href="?chapter=60#p931">p931</a> uses the misspelling.
 
-**Pitfall.** The 2026 exam paper misspells drug names (OLAZAPINE, Quentapine, Bopropion) — these are Olanzapine, Quetiapine, and Bupropion; don't let the spelling throw you.
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
 
@@ -166,9 +169,9 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 - Olanzapine **2.5–10 mg**; haloperidol **0.5–5** mg; clozapine **6.25–75 mg**, weekly blood draws for agranulocytosis in the first **6 months** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>).
 
-- Citalopram initial **5–10** mg, max **20** mg daily; QTc prolongation at doses **> 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- Citalopram initial **5–10** mg, max **20** mg daily (>60 years); QTc prolongation at doses **> 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
 
-- Sertraline initial **25** mg, max **200** mg daily (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- Sertraline initial **25** mg, max **200** mg daily (>60 years) (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
 
 ## Israeli context
 
@@ -228,7 +231,7 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a783600c347387919b4a077a"><span>December 2021 Q37</span> Lithium toxicity</a> <a class="study-source-link" href="?chapter=60#p931" aria-label="8e teaching passage, p931">p931</a></p>
 
-<details class="study-self-check" data-check-key="60s:recall-15"><summary>Benzodiazepines are used in what proportion of AD patients despite weak efficacy evidence, and which ones are preferred if used?</summary>
+<details class="study-self-check" data-check-key="60s:recall-15"><summary>Benzodiazepines are used in what proportion of AD patients despite limited efficacy evidence, and which ones are preferred if used?</summary>
 
 **8.5% to 20%**; short-acting preferred, and glucuronidated agents — oxazepam, temazepam, or lorazepam — are preferable with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
