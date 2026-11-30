@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v366",
+      "date": "2026-11-30",
+      "changes": [
+        "Full book-check pass on 10 chapters (30, 49, 62, 67, 72, 73, 85, 95, 96, 100): Read, Study, Test-yourself, 153 practice questions, and expanded Cram memory aids including Stroke Rehab Handbook 2020, VasCog-2 2025, Israel COVID-19 guidelines, Israeli end-of-life/guardianship laws, and AGS Choosing Wisely."
+      ]
+    },
+    {
       "version": "v365",
       "date": "2026-11-30",
       "changes": [

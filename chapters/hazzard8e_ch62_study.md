@@ -10,7 +10,7 @@ Start with the distribution and timing of the deficit. Localize the lesion, dist
 
 An abrupt focal deficit demands urgent assessment even if it resolves. Under the tissue-based definition, a matching acute diffusion-weighted MRI lesion means infarction. Recurrent risk is concentrated early (<a href="?chapter=62#p953">pp953</a>–<a href="?chapter=62#p957">957</a>).
 
-The ABCD² thresholds in Hazzard are **age >60 years** (1 point) and **presenting BP >140/90** (1 point). Unilateral weakness scores 2, isolated speech disturbance 1, duration 10–59 minutes 1 or ≥60 minutes 2, and diabetes 1 (<a href="?chapter=62#p957">p957</a>). Applying the original validated criteria to the four presentations in [June 2022 Q91](?chapter=bank&q=mcq-c659381a9b8442881efcb5a1) gives scores of **3, 7, 4 and 5**, respectively.
+The ABCD² thresholds in Hazzard are **age >60 years** (1 point) and **presenting BP >140/90** (1 point). Unilateral weakness scores 2, isolated speech disturbance 1, duration 10–59 minutes 1 or ≥60 minutes 2, and diabetes 1; a score **≥4** represents an elevated risk for recurrence (<a href="?chapter=62#p957">p957</a>).
 
 > **Current practice: ABCD² thresholds and urgency of referral.** The original validated score gives a point for **age ≥60** and a point for **systolic BP ≥140 or diastolic BP ≥90**. NICE advises against using ABCD² to determine urgency of referral. [Johnston et al., 2007](https://doi.org/10.1016/S0140-6736(07)60150-0), [NICE NG128, 1.1.6](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations).
 
@@ -34,7 +34,7 @@ An MCA stem occlusion may combine dense contralateral weakness and sensory loss 
 
 <span data-study-phrase="speech">At the bedside, ask for a spontaneous sentence, give a simple command, and ask the patient to repeat a phrase.</span> Halting speech with reasonably preserved comprehension and poor repetition fits Broca aphasia. Fluent speech with preserved comprehension but strikingly poor repetition points toward conduction aphasia. Wernicke aphasia impairs comprehension despite fluent output. In global aphasia, both speech production and comprehension are severely affected. A single invented word carries less localizing weight than the whole language examination (Stroke Rehabilitation Clinician Handbook 2020, ch. 1, <a href="?chapter=62#ch62-aphasia">pp11</a>–<a href="?chapter=62#ch62-aphasia">14</a>).
 
-A dominant-hemisphere stroke can cause apraxia. Ask the person to pantomime using a familiar tool, allowing for weakness, comprehension and sensation. Someone who knows what is being asked may still be unable to organize the learned gesture. Anosognosia means unawareness of a deficit. Astereognosis means inability to identify a familiar object by touch despite preserved elementary sensation. Neither is synonymous with apraxia (May 2024 atlas, <a href="?chapter=62#ch62-praxis">Figure 5</a>, handbook <a href="?chapter=62#ch62-praxis">pp9</a>–<a href="?chapter=62#ch62-praxis">11</a>, <a href="?chapter=62#ch62-praxis">15</a>).
+A dominant-hemisphere stroke can cause apraxia. Ask the person to pantomime using a familiar tool, allowing for weakness, comprehension and sensation. Someone who knows what is being asked may still be unable to organize the learned gesture. Anosognosia means unawareness of a deficit. Astereognosis means inability to identify a familiar object by touch despite preserved elementary sensation. Neither is synonymous with apraxia (Stroke Rehabilitation Clinician Handbook 2020, ch. 1, <a href="?chapter=62#ch62-praxis">pp9</a>–<a href="?chapter=62#ch62-praxis">11</a>, <a href="?chapter=62#ch62-praxis">15</a>).
 
 ### Crossed signs and visual fields
 
@@ -68,9 +68,9 @@ In large hemispheric or cerebellar infarcts, edema can threaten life. Declining 
 
 ### Antithrombotic treatment
 
-Aspirin **50–325 mg/day** is commonly used after noncardioembolic ischemic stroke or TIA when appropriate. Consider bleeding history and the post-thrombolysis restriction (<a href="?chapter=62#p970">pp970</a>–<a href="?chapter=62#p971">971</a>). Short dual antiplatelet treatment can reduce early recurrence after selected minor ischemic strokes or high-risk TIAs. Prolonged treatment raises bleeding risk; after lacunar stroke long-term aspirin plus clopidogrel increased bleeding and death without superior prevention (<a href="?chapter=62#p973">p973</a>).
+Aspirin **50–325 mg/day** is commonly used after noncardioembolic ischemic stroke or TIA when appropriate. Consider bleeding history and the post-thrombolysis restriction (<a href="?chapter=62#p970">pp970</a>–<a href="?chapter=62#p971">971</a>). Short dual antiplatelet treatment can reduce early recurrence after selected minor ischemic strokes or high-risk TIAs. Prolonged treatment raises bleeding risk; after lacunar stroke long-term aspirin plus clopidogrel increased bleeding and death without superior prevention (<a href="?chapter=62#p971">p971</a>, <a href="?chapter=62#p973">p973</a>).
 
-AF usually calls for anticoagulation when safe after infarction. Empiric anticoagulation for embolic stroke of undetermined source did not outperform aspirin. NAVIGATE ESUS found excess major bleeding with rivaroxaban (<a href="?chapter=62#p974">p974</a>).
+AF usually calls for anticoagulation when safe after infarction. Empiric anticoagulation for embolic stroke of undetermined source did not outperform aspirin. NAVIGATE ESUS found excess major bleeding with rivaroxaban (<a href="?chapter=62#p973">pp973</a>–<a href="?chapter=62#p974">974</a>).
 
 ### Vascular risk and stenosis
 
@@ -108,9 +108,9 @@ Worsening stupor is a sign of both early and delayed hydrocephalus (<a href="?ch
 
 Clarify the patient's pre-stroke function, goals and acceptable outcomes when discussing decompression, ventilatory support, feeding and rehabilitation (<a href="?chapter=62#p974">pp974</a>, <a href="?chapter=62#p976">976</a>–<a href="?chapter=62#p979">979</a>).
 
-Plan recovery around the tasks that matter to the patient, with physical, occupational and speech-language assessment as indicated. Swallowing problems, aspiration, immobility, pressure injury, spasticity, shoulder problems and depression interfere with progress. For DVT prevention, the printed regimen uses subcutaneous heparin or pneumatic compression followed by **ambulation as soon as possible** (<a href="?chapter=62#p970">p970</a>).
+Plan recovery around the tasks that matter to the patient, with physical, occupational and speech-language assessment as indicated. Swallowing problems, aspiration, immobility, pressure injury, spasticity, shoulder problems and depression interfere with progress; three recovery trials showed oral fluoxetine did not improve functional outcome and increased bone fractures, so it is not recommended routinely for motor recovery (<a href="?chapter=62#p975">p975</a>). For DVT prevention, the printed regimen uses subcutaneous heparin or pneumatic compression followed by **ambulation as soon as possible** (<a href="?chapter=62#p970">p970</a>).
 
-> **Current practice: early mobilization and fluoxetine.** High-dose mobilization within the first 24 hours after acute ischemic stroke can worsen outcomes. Routine fluoxetine for motor recovery has not improved functional outcome and increases fracture risk. [AHA/ASA acute ischemic stroke guideline, 2026, Rehabilitation](https://doi.org/10.1161/STR.0000000000000513).
+> **Current practice: early mobilization.** High-dose mobilization within the first 24 hours after acute ischemic stroke can worsen outcomes. [AHA/ASA acute ischemic stroke guideline, 2026, Rehabilitation](https://doi.org/10.1161/STR.0000000000000513).
 
 ## Key numbers
 
