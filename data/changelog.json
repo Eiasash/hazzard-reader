@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v364",
+      "date": "2026-11-30",
+      "changes": [
+        "Checked all 800 official subspecialty explanations against Hazzard 8e scans and Israeli law sources, fixing 240 explanations (facts, citations, option rationales, source talk, and 11 Update lines for newer Lancet, Beers, ADA 2026, and Chen erratum editions)."
+      ]
+    },
+    {
       "version": "v363",
       "date": "2026-11-30",
       "changes": [
