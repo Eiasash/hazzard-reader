@@ -54,11 +54,11 @@ This aging of the population has important implications for family structures, t
 
 ### Global Aging
 
-The aging of the population is a global phenomenon. Figure 2-1 illustrates the increase in the percentage of the population age 65 and older from 2010 to 2050 in all six regions of the world. The highest current and projected percentage of 65 and older adults is in Europe, with North America, Latin America/Caribbean, Asia, and Oceania not far behind. Africa has the lowest percentage of older adults, but this number is expected to nearly double <a id="p25"></a>**[p. 25]** from 2010 to 2050.
-
 ![Figure 2-1](hazzard8e_ch2_figure-2-1_p24.webp)
 
 *FIGURE 2-1. Percentage of population age 65 and older in 2010 and projected for 2030 and 2050. (Data from US Census Bureau, International Data Base.)*
+
+The aging of the population is a global phenomenon. Figure 2-1 illustrates the increase in the percentage of the population age 65 and older from 2010 to 2050 in all six regions of the world. The highest current and projected percentage of 65 and older adults is in Europe, with North America, Latin America/Caribbean, Asia, and Oceania not far behind. Africa has the lowest percentage of older adults, but this number is expected to nearly double <a id="p25"></a>**[p. 25]** from 2010 to 2050.
 
 Latin America/Caribbean and Asia also have high projected growth in the population age 65 and older; the percentage is expected to double from 2010 to 2050. Nine of the top 10 countries with the oldest populations are in Europe, although Japan tops the list. The percentage of the population that is aged 65 and older depends on both the change in life expectancy as well as the fertility rate. Life expectancy is increasing globally, and fertility rates are falling. Older adults are living longer and thus comprise a larger proportion of the population. Dropping fertility rates can also lead to a relatively greater proportion of older adults by decreasing the number of children entering the population. Europe has the lowest fertility rate of 1.6 children per woman, whereas Africa has the highest fertility rate of 4.7 children per woman.
 
@@ -70,11 +70,11 @@ Survival curves are commonly used to illustrate the proportion of a population t
 
 *FIGURE 2-2. Survival curves for US population. (Data from Arias E. United States life tables, 2009. Natl Vital Stat Rep. 2014;62[7]:1–63.)*
 
-While the above survival curves are based on observed data, life tables project the life expectancy for a given birth cohort. These projections assume that period-specific death rates apply to the future. While there may be deviations from this assumption, this method evaluates the long-range implications of the contemporary death rates. Table 2-2 illustrates the life expectancy projections at birth, 65, 75, and 85 years for men and women, and across race and Hispanic ethnicity. Notably, the older age groups in 2017 have a higher expected age at death compared with those born in 2017. This is because survival to older age represents a selected group of individuals who are more likely to continue to survive. For example, those who are 85 years in 2017 represent a selected group who have already exceeded the median life expectancy for the population, so it is not surprising that this group represent a healthy survivor group with an additional life expectancy of another 5.9 years for men and 7 years for women. In developed countries, women have a greater projected life expectancy than men. At any given age, including preconception, women have lower mortality rates than men. Many explanations for the female survival advantage have been proposed including genetics, hormones, lower rates of smoking and alcohol <a id="p26"></a>**[p. 26]** use, greater health-seeking behavior, differences in occupational hazards, and others.
-
 ![Table 2-2](hazzard8e_ch2_table-2-2_p25.webp)
 
 *TABLE 2-2 ■ LIFE EXPECTANCY IN 2017 (YEARS)*
+
+While the above survival curves are based on observed data, life tables project the life expectancy for a given birth cohort. These projections assume that period-specific death rates apply to the future. While there may be deviations from this assumption, this method evaluates the long-range implications of the contemporary death rates. Table 2-2 illustrates the life expectancy projections at birth, 65, 75, and 85 years for men and women, and across race and Hispanic ethnicity. Notably, the older age groups in 2017 have a higher expected age at death compared with those born in 2017. This is because survival to older age represents a selected group of individuals who are more likely to continue to survive. For example, those who are 85 years in 2017 represent a selected group who have already exceeded the median life expectancy for the population, so it is not surprising that this group represent a healthy survivor group with an additional life expectancy of another 5.9 years for men and 7 years for women. In developed countries, women have a greater projected life expectancy than men. At any given age, including preconception, women have lower mortality rates than men. Many explanations for the female survival advantage have been proposed including genetics, hormones, lower rates of smoking and alcohol <a id="p26"></a>**[p. 26]** use, greater health-seeking behavior, differences in occupational hazards, and others.
 
 Also apparent in Table 2-2 are the striking disparities in life expectancy by race; non-Hispanic Black men born in 2017 are projected to live 4.5 fewer years than their non-Hispanic White counterparts, and non-Hispanic Black women are projected to live 2.7 fewer years than non-Hispanic White women. These disparities reflect the unequal conditions in which people live, as well as the related racial disparities in chronic conditions. Hispanic adults have a longer life expectancy than non-Hispanic White and non-Hispanic Black populations. Various hypotheses have been proposed to explain this difference, commonly referred to as the Hispanic paradox. The most common potential explanations are (1) the healthy migrant effect, which suggests that Hispanic immigrants are in better health compared with their non-migrating peers; (2) the “salmon effect”, which posits that US residents of Hispanic origin may return to their birth country to die or when ill; and (3) differences in culture, including family structure, lifestyle behaviors, and social networks.
 
@@ -122,15 +122,15 @@ Among those 65 and older, 22% of men, and 14% of women remained in the labor for
 
 Temporal trends demonstrate that the years spent working and in retirement have changed dramatically. Based on estimates from the Organization for Economic Cooperation and Development (OECD), in 1960, men in developed countries could expect to spend 46 years in the labor force and about 1 year in retirement. By 2005, years in the labor force had decreased to 36, whereas years in retirement had increased to 14. The striking increase in the number of years people can expect to live after retirement are primarily driven by the gains in life expectancy. There was a trend toward earlier retirement near the end of the twentieth century, although this trend has slowed or reversed in recent years.
 
+![Figure 2-5](hazzard8e_ch2_figure-2-5_p28.webp)
+
+*FIGURE 2-5. Percent distribution of the U.S. population aged 65 and older by race and ethnicity, 2017, 2020, 2030, 2040, 2050, 2060. (Data from the US Census Bureau, 2017 National Populations Projections Tables: Main Series. [https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html](<https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html>).)*
+
 ## MORTALITY
 
 ### Leading Causes of Death
 
 Recent estimates from the National Vital Statistics Report (Table 2-3) have implications for primary, secondary, and tertiary disease prevention. Approximately a third of all deaths in 2017 can be directly associated with chronic dysregulation of cardiovascular, renal, and endocrine systems. Pneumonia, the lone infectious disease that causes death, includes bacterial, fungal, or viral diseases acquired in community or health care settings. Furthermore, pneumonia has a higher fatality rate among those with conditions including chronic obstructive pulmonary disease; the resultant organ damage among pneumonia survivors may <a id="p29"></a>**[p. 29]** precipitate further life-threatening health events.
-
-![Figure 2-5](hazzard8e_ch2_figure-2-5_p28.webp)
-
-*FIGURE 2-5. Percent distribution of the U.S. population aged 65 and older by race and ethnicity, 2017, 2020, 2030, 2040, 2050, 2060. (Data from the US Census Bureau, 2017 National Populations Projections Tables: Main Series. [https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html](<https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html>).)*
 
 ![Table 2-3](hazzard8e_ch2_table-2-3_p29.webp)
 
@@ -194,11 +194,11 @@ A common consequence is that people with multiple chronic conditions are often g
 
 Another way to appreciate the burden of chronic conditions in older adults is to examine health care utilization. Table 2-5 illustrates that adults 75 years and older have the highest rate of ambulatory care visits of any age group based on data from the 2016 National Ambulatory Medical Care Survey. Among every 100 adults 75 years and older, there is an average of 547 outpatient medical visits per year, or between five and six visits per person. This is about double what is observed in midlife, where the average rates are 205 per 100 persons per year for adults aged 25 to 44, and 302 per 100 persons per year for adults aged 45 to 64. Also notable is that over half of visits in adults 75 years and older are for a chronic condition, whereas this proportion is progressively smaller in younger age groups. The most common conditions reported at ambulatory care visits are hypertension, hyperlipidemia, arthritis, diabetes, and cancer.
 
-Based on data from the National Hospital Discharge Survey, heart disease is the top cause of hospitalization in persons aged 65 and older and accounts for nearly 600 hospitalizations per 10,000 people per year (Table 2-6). Among the different types of heart disease, heart failure results in the highest burden of hospitalizations, due to the recurrent nature of this condition. After heart disease, the most common causes of hospitalization are cerebrovascular disease, pneumonia, cancer, fractures, osteoarthritis, septicemia, and <a id="p33"></a>**[p. 33]** urinary tract infections, which all have rates that exceed 100 hospitalizations per 10,000 people per year.
-
 ![Table 2-5](hazzard8e_ch2_table-2-5_p32.webp)
 
 *TABLE 2-5 ■ OUTPATIENT MEDICAL VISITS AND REASONS FOR THE VISIT<sup>a</sup> ACCORDING TO AGE GROUP, UNITED STATES, 2016*
+
+Based on data from the National Hospital Discharge Survey, heart disease is the top cause of hospitalization in persons aged 65 and older and accounts for nearly 600 hospitalizations per 10,000 people per year (Table 2-6). Among the different types of heart disease, heart failure results in the highest burden of hospitalizations, due to the recurrent nature of this condition. After heart disease, the most common causes of hospitalization are cerebrovascular disease, pneumonia, cancer, fractures, osteoarthritis, septicemia, and <a id="p33"></a>**[p. 33]** urinary tract infections, which all have rates that exceed 100 hospitalizations per 10,000 people per year.
 
 ![Table 2-6](hazzard8e_ch2_table-2-6_p33.webp)
 
@@ -254,13 +254,13 @@ These inequities reflect the unequal conditions in which persons from different 
 
 Figure 2-13A shows similar patterning for the prevalence of mobility disability, defined as self-reported inability to walk 1/2 mile or climb a flight of stairs without assistance. Women have a higher prevalence of mobility disability, and the prevalence increases with age for both women and men. The subsequent panels allow us to examine prevalence in the setting of the dynamics of disability and death. Prevalence is a function of incidence (Figure 2-13B), or new cases of mobility limitation, as well as death (Figure 2-13C) and recovery (Figure 2-13D). The incidence rate of new mobility limitation increases with age for both women and men (Figure 2-13B), but the differences are not as great as for prevalence. This is explained by evaluating the subsequent graphs; Figure 2-13C demonstrates that women living with a disability have lower mortality rates than men, thus contributing to greater prevalence at a given age. Men are slightly more likely to recover from mobility disability than women, although recovery declines in both groups by age (Figure 2-13D).
 
-### Dynamics of Disability
-
-One of the foundational models of disability, known as the Disablement Process, was first published in 1994 by Lois Verbrugge and Alan Jette. In this model, pathology or disease can lead to impairments, described as dysfunctions or structural abnormalities in specific body systems. This, in turn, can lead to functional limitations, which is a restriction in a basic physical or mental action. Last in the sequence of events is disability, which is defined as difficulty doing activities of daily life. This Disablement Process model also acknowledges the role of the environment, risk factors, and person factors such as behavior and psychosocial attributes. An alternative model was presented in 2002 by the World Health Organization to describe the <a id="p37"></a>**[p. 37]** International Classification of Functioning, Disability, and Health (ICF).
-
 ![Figure 2-13](hazzard8e_ch2_figure-2-13_p36.webp)
 
 *FIGURE 2-13. Women’s and men’s prevalence of mobility disability (A), 1-year incidence among nondisabled persons (B), and 1-year mortality (C) and recovery (D) among disabled persons, by age. Established populations for the epidemiologic study of older persons. (Reproduced with permission from Leveille SG, Penninx BW, et al. Sex differences in the prevalence of mobility disability in old age: the dynamics of incidence, recovery, and mortality. J Gerontol B Psychol Sci Soc Sci. 2000;55[1]:S41–S50.)*
+
+### Dynamics of Disability
+
+One of the foundational models of disability, known as the Disablement Process, was first published in 1994 by Lois Verbrugge and Alan Jette. In this model, pathology or disease can lead to impairments, described as dysfunctions or structural abnormalities in specific body systems. This, in turn, can lead to functional limitations, which is a restriction in a basic physical or mental action. Last in the sequence of events is disability, which is defined as difficulty doing activities of daily life. This Disablement Process model also acknowledges the role of the environment, risk factors, and person factors such as behavior and psychosocial attributes. An alternative model was presented in 2002 by the World Health Organization to describe the <a id="p37"></a>**[p. 37]** International Classification of Functioning, Disability, and Health (ICF).
 
 This model presents a biopsychosocial model of disability, which is viewed as an interaction between the features of a person and the context in which they live. Much like the Disablement Process, the ICF model also posits levels of functioning that encompass health conditions, impairments, activity limitations, and participation restriction. However, there is increased focus on level of health, as well as a distinction between an individual’s capacity and performance, which is what a person does in their environment.
 

@@ -4,7 +4,7 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 
 ## What the exams asked
 
-- New urinary urgency during rivastigmine treatment and the pairs of drugs that signal a prescribing cascade — [June 2023 Q79 and Q98](?chapter=22#exam-mcq-6e143cb30a2a136307230c2d).
+- New urinary urgency during rivastigmine treatment and the pairs of drugs that signal a prescribing cascade — [June 2023 Q79 and June 2023 Q98](?chapter=22#exam-mcq-6e143cb30a2a136307230c2d).
 - Reassessing digoxin when renal function or hydration changes — [June 2026 Q80](?chapter=22#exam-mcq-6394b74a1a69f2de3bcda7b2).
 - Choosing a drug to deprescribe when an older patient takes several psychoactive agents — [June 2026 Q10](?chapter=22#exam-mcq-a542a3a627e208dabd1e6265).
 - Initial anticoagulant choice in nonvalvular atrial fibrillation or venous thromboembolism — [June 2025 Q84](?chapter=22#exam-mcq-2d928ababba95770cc9cd5c7).
@@ -12,7 +12,7 @@ Study summary of Chapter 22 - Medication Prescribing and De-Prescribing; the boo
 - Absorption with aging and distribution of a lipid-soluble benzodiazepine — [2020 Q18 and December 2021 Q50](?chapter=22#asked-chapter).
 - Recognizing a cascade when a drug follows a new symptom — [June 2022 Q20](?chapter=22#asked-chapter).
 - Exceptions to antipsychotic avoidance and the indication for prolonged acid suppression — [2020 Q19 and June 2022 Q21](?chapter=22#asked-chapter).
-- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83 and June 2022 Q37 and Q81](?chapter=22#asked-chapter).
+- Fever and neutropenia after clozapine, arthritis after hydralazine, and adverse effects associated with long-term proton-pump inhibitors — [December 2021 Q83, June 2022 Q37, and June 2022 Q81](?chapter=22#asked-chapter).
 
 ## A new symptom after a new prescription
 

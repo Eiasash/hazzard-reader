@@ -178,12 +178,6 @@ is increasingly recognized as a common problem in older patients and in those wi
 
 **Pharmacologic therapies** There is an explosion of new drugs available for the treatment of RA. In particular, the number of biological response modifiers available to clinicians has expanded considerably, and many more are in the late stages of clinical development. The success of these agents, which target soluble inflammatory proteins, T cells, and B cells, suggests that targeting the downstream mediators may be sufficient to modulate the disease. The mechanism of action, monitoring considerations, and common side effects of conventional synthetic disease-modifying antirheumatic drugs (csDMARDs), targeted synthetic DMARDs (tsDMARDs), and biologic DAMRDs (bDMARDs) are summarized in **Table 101-4** .
 
-The gradualism of the “pyramid approach” to RA treatment in the 1980s has been replaced with the widespread “treat-to-target” approach that aims to suppress RA
-
-<a id="p1615"></a>**[p. 1615]**
-
-disease activity as completely and as soon as possible once the diagnosis is confirmed. This change in philosophy is, in part, a result of the recognition that joint damage occurs much sooner than was previously believed. Results of well-designed clinical trials have persuaded many that this new standard is attainable with more aggressive and early initiation of drug regimens. The 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis provides updated recommendations for the pharmacologic management of RA, taking into consideration current disease activity, prior therapies used, and the presence of comorbidities **(Table 101-5)** . For DMARD-naïve RA patients with moderate-to-high disease activity, methotrexate monotherapy is recommended over other csDMARD (as dual or triple therapy), bDMARD, or tsDMARD therapy. Oral methotrexate is recommended at initiation, and those not at target may switch to subcutaneous methotrexate for better bioavailability. For RA patients not at target despite maximal tolerated methotrexate use, addition of bDMARD or tsDMARD is recommended, over triple therapy of methotrexate, hydroxychloroquine, and sulfasalazine. If patients have inadequate response to a bDMARD or tsDMARD, they may switch to a different class of biologic-modifying DMARD.
-
 **Table 101-4 — Pharmacotherapy agents for the management of RA (continued)**
 
 | MEDICATION | MECHANISM/BENEFITS | SIDE EFFECTS/ADVERSE EVENTS/CONSIDERATIONS |
@@ -205,6 +199,12 @@ disease activity as completely and as soon as possible once the diagnosis is con
 ![Table 101-4](hazzard8e_ch101_table101-4_p1614.png)
 
 > *Table 101-4 as printed (p. 1614). The side-effect bullets in the TNF-inhibitor row span all five TNF inhibitors in the printed table.*
+
+The gradualism of the “pyramid approach” to RA treatment in the 1980s has been replaced with the widespread “treat-to-target” approach that aims to suppress RA
+
+<a id="p1615"></a>**[p. 1615]**
+
+disease activity as completely and as soon as possible once the diagnosis is confirmed. This change in philosophy is, in part, a result of the recognition that joint damage occurs much sooner than was previously believed. Results of well-designed clinical trials have persuaded many that this new standard is attainable with more aggressive and early initiation of drug regimens. The 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis provides updated recommendations for the pharmacologic management of RA, taking into consideration current disease activity, prior therapies used, and the presence of comorbidities **(Table 101-5)** . For DMARD-naïve RA patients with moderate-to-high disease activity, methotrexate monotherapy is recommended over other csDMARD (as dual or triple therapy), bDMARD, or tsDMARD therapy. Oral methotrexate is recommended at initiation, and those not at target may switch to subcutaneous methotrexate for better bioavailability. For RA patients not at target despite maximal tolerated methotrexate use, addition of bDMARD or tsDMARD is recommended, over triple therapy of methotrexate, hydroxychloroquine, and sulfasalazine. If patients have inadequate response to a bDMARD or tsDMARD, they may switch to a different class of biologic-modifying DMARD.
 
 **Table 101-4 — Pharmacotherapy agents for the management of RA (continued)**
 
@@ -464,12 +464,6 @@ Polypharmacy and iatrogenic diseases are important geriatric issues. Medications
 
 ## Drug-Induced Lupus
 
-More than 100 drugs have now been implicated in DIL ( **Table 101-10** ), although a much smaller number have a strong association. The average age of onset is between 50 and 70 years. However, specific criteria for the diagnosis of DIL have not been established. Compared to the idiopathic
-
-<a id="p1625"></a>**[p. 1625]**
-
-disease, patients with “classical” DIL have a milder illness and a more restricted autoantibody profile. Antihistone antibodies are present in high frequencies in DIL associated with drugs such as procainamide or hydralazine but are not as frequently seen in patients with drugs such as minocycline or anti-TNF agents. The incidence of DIL has been estimated to be approximately 15,000 to 20,000 per year, with between 30,000 and 50,000 patients currently affected in the United States.
-
 ![Table 101-10](hazzard8e_ch101_table101-10_p1624.png)
 
 **Table 101-10 — Drugs implicated in drug-induced lupus**
@@ -479,6 +473,12 @@ disease, patients with “classical” DIL have a milder illness and a more rest
 Drugs with the strongest associations are in italic.
 
 _Data from Yung RL, Richardson BC. Drug-induced rheumatic syndromes. Bull Rheum Dis. 2002;51(4):1._
+
+More than 100 drugs have now been implicated in DIL ( **Table 101-10** ), although a much smaller number have a strong association. The average age of onset is between 50 and 70 years. However, specific criteria for the diagnosis of DIL have not been established. Compared to the idiopathic
+
+<a id="p1625"></a>**[p. 1625]**
+
+disease, patients with “classical” DIL have a milder illness and a more restricted autoantibody profile. Antihistone antibodies are present in high frequencies in DIL associated with drugs such as procainamide or hydralazine but are not as frequently seen in patients with drugs such as minocycline or anti-TNF agents. The incidence of DIL has been estimated to be approximately 15,000 to 20,000 per year, with between 30,000 and 50,000 patients currently affected in the United States.
 
 Procainamide (procainamide-induced lupus, PIL) and hydralazine (hydralazine-induced lupus, HIL) are drugs historically associated with DIL and are well-defined DIL models. Patients with DIL are usually older and more likely to be men, reflecting the age and sex of the population receiving these drugs. One-third of patients receiving procainamide for more than a year will develop symptoms, and almost all will become ANA-positive after 2 years. In contrast, fewer than 20% of hydralazine-treated patients will develop DIL. The risk for developing HIL is dose-dependent and is highest in patients taking more than 200 mg/day and in those who have taken more than 100 g cumulative dose. Compared to patients with idiopathic lupus, patients with PIL and HIL have fewer renal, neuropsychiatric, and skin manifestations. Pleuropulmonary complaints are particularly common in PIL, while immune cytopenias are uncommon in DIL in general. By definition, all patients with DIL are ANA-positive (mostly homogenous pattern). More than 90% of patients with PIL and HIL have antihistone antibodies, and 20% to 40% are RF-positive.
 
