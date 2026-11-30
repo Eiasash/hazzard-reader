@@ -192,7 +192,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **12. Can ocular involvement still warrant antiviral treatment after three days?**
 
-<details><summary>Answer</summary>Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727–1728)</details>
+<details><summary>Answer</summary>Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727)</details>
 
 **13. What acyclovir regimen is listed for immunocompetent adults with cranial nerve involvement?**
 
