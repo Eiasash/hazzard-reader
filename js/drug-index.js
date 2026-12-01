@@ -92,10 +92,11 @@ window.HazzardDrugs = (() => {
       'Nicotine replacement':['Varenicline','Bupropion']
     };
     function summaryKey(node){return (node?.textContent||'').replace(/\s*·\s*\d+$/,'').trim();}
-    const entriesById=new Map(),populatedRows=new WeakSet();
+    const entriesById=new Map(),populatedRows=new WeakSet(),rowPromises=new WeakMap();
+    let suppressRemember=false;
     function populateRow(row){
-      if(populatedRows.has(row))return;
-      const entry=entriesById.get(row.dataset.drugId);if(!entry)return;
+      if(populatedRows.has(row))return rowPromises.get(row)||Promise.resolve();
+      const entry=entriesById.get(row.dataset.drugId);if(!entry)return Promise.resolve();
       populatedRows.add(row);
       const body=row.querySelector(':scope > .drug-body');
       const pCount=Number(entry.passages)||0;
@@ -104,7 +105,7 @@ window.HazzardDrugs = (() => {
       loading.style.minHeight=Math.min(Math.max(window.innerHeight||640,480),Math.max(140,est))+'px';
       body.replaceChildren(loading);
       const saved=history.state?.hazzardDrugState?.drugId===entry.id?history.state.hazzardDrugState:null;
-      loadEntry(entry).then(item=>{
+      const promise=loadEntry(entry).then(item=>{
         if(!row.isConnected)return;
         body.replaceChildren();detailsFor(item,body,saved);
         if(saved){
@@ -120,7 +121,9 @@ window.HazzardDrugs = (() => {
             });
           }
         }
-      }).catch(error=>{populatedRows.delete(row);if(row.isConnected)body.textContent=error.message;});
+      }).catch(error=>{populatedRows.delete(row);rowPromises.delete(row);if(row.isConnected)body.textContent=error.message;});
+      rowPromises.set(row,promise);
+      return promise;
     }
     results.addEventListener('click',event=>{
       const summary=event.target.closest('details.drug-entry > summary');
@@ -138,8 +141,8 @@ window.HazzardDrugs = (() => {
       const row=event.target;
       if(!row.isConnected||!row.matches?.('details.drug-entry'))return;
       const id=row.dataset.drugId;
-      if(row.open){remember(id);populateRow(row);}
-      else if(new URL(location.href).searchParams.get('drug')===id)remember('');
+      if(row.open){if(!suppressRemember)remember(id);populateRow(row);}
+      else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
     function detailsFor(entry, body, saved = null) {
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
@@ -445,6 +448,34 @@ window.HazzardDrugs = (() => {
     input.oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);};
     input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
     paintFilter();
+    copy._drugsFlush=()=>{pendingFlush?.();};
+    copy._drugsRestore=async(openKeys)=>{
+      pendingFlush?.();
+      if(!Array.isArray(openKeys)||!openKeys.length)return;
+      const wanted=new Set(openKeys),drugIds=new Set();
+      for(const k of openKeys){
+        if(k.startsWith('#drug-'))drugIds.add(k.slice(6));
+        else if(k.startsWith('ds:')||k.startsWith('dsub:'))drugIds.add(k.split(':')[1]);
+      }
+      if(!drugIds.size)return;
+      suppressRemember=true;
+      const waits=[];
+      try{
+        for(const id of drugIds){
+          const row=results.querySelector('details.drug-entry[data-drug-id="'+CSS.escape(id)+'"]');
+          if(!row)continue;
+          row.open=true;
+          waits.push(populateRow(row).then(()=>{
+            if(!row.isConnected)return;
+            for(const d of row.querySelectorAll('.drug-body details')){
+              const key=d.dataset.drugSection?('ds:'+id+':'+d.dataset.drugSection):('dsub:'+id+':'+summaryKey(d.querySelector(':scope > summary')));
+              if(wanted.has(key))d.open=true;
+            }
+          }));
+        }
+        await Promise.all(waits);
+      }finally{suppressRemember=false;}
+    };
     await open();
   }
   let lookupNames;
@@ -464,5 +495,7 @@ window.HazzardDrugs = (() => {
       scrollTop: scroller?.scrollTop || 0
     };
   }
-  return {mount,search,counts,routeKey,getState};
+  function flush(host){host?._drugsFlush?.();}
+  async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
+  return {mount,search,counts,routeKey,getState,flush,restorePlace};
 })();
