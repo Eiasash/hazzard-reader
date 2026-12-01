@@ -30,10 +30,6 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 > Current practice (not the book): An ABI (ankle-brachial index) of 0.90 or lower is abnormal. Diabetes and kidney disease can produce noncompressible arteries and a misleadingly high ABI, prompting toe pressure or toe–brachial testing. [2024 ACC/AHA PAD guideline, section 3.1](https://doi.org/10.1016/j.jacc.2024.02.013).
 
-## Lipid lowering in later life
-
-**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention part of this GRS (Geriatrics Review Syllabus) question (p. 1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
-
 ## Carotid stenosis after a TIA or an incidental bruit
 
 <span data-exam-ids="mcq-0248cf414c0e282383f0c986" data-exam-read-page="1213" data-reader-metadata="exam"></span>
@@ -54,18 +50,6 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 > Current practice (not the book): CREST-2 subsequently studied high-grade stenosis without recent symptoms in two parallel trials at experienced centers. At four years, the composite outcome was 2.8% with transfemoral stenting plus medical management versus 6.0% with medical management alone. The corresponding endarterectomy comparison was 3.7% versus 5.3% and was statistically inconclusive. Procedural harm occurred early. The trials did not randomize patients between the two procedures. [CREST-2, primary outcomes and Table 2](https://doi.org/10.1056/NEJMoa2508800).
 
-## Abdominal aortic aneurysm
-
-**Detect and measure it.** Most abdominal aneurysms arise below the renal arteries and are silent. Smoking, age and a first-degree family history raise suspicion. A normal abdominal examination can miss a small aneurysm. Ultrasound is the usual screening and surveillance method. CTA defines the aortic neck and iliac access for repair. MRI is an alternative when other imaging is unsuitable. Control blood pressure and vascular risk, support smoking cessation, and encourage appropriate aerobic activity. Doxycycline did not slow expansion of small aneurysms. The chapter recommends screening abdominal ultrasound for men older than **65 years** with any smoking history, men older than **55 years** with a family history, and women at age **65 years** with a family history or smoking history (pp. 1214–1215).
-
-**Schedule imaging by size and symptoms.** Table 78-2 (p1216) presents weak SVS (Society for Vascular Surgery) recommendations based on low-quality evidence and lists three years for 3.0–3.9 cm, one year for 4.0–4.9 cm and six months for 5.0–5.4 cm. These are intervals for an asymptomatic aneurysm. New abdominal or back pain potentially attributable to an aneurysm needs prompt assessment regardless of the scheduled interval. Sudden severe pain or hemodynamic instability raises concern for rupture (pp. 1215–1216).
-
-> Current practice (not the book): ACC/AHA starts six-monthly surveillance at 5.0 cm in men and 4.5 cm in women. [2022 ACC/AHA aortic disease guideline, section 6.4.3.2](https://doi.org/10.1016/j.jacc.2022.08.004).
-
-**Decide when repair offers a gain.** Maximal diameter predicts rupture and drives the elective decision: yearly rupture risk is **0% to 0.5%** for aneurysms smaller than **4 cm**, **0.5% to 1.5%** for **4.0 to 4.9 cm**, **1% to 11%** for **5 to 5.9 cm**, **11% to 22%** for **6 to 6.9 cm**, and **30%** for aneurysms larger than **7 cm**. Hazzard considers elective repair in good surgical candidates with diameters **greater than 5.5 cm in men or 5 cm in women**, or expansion **greater than 0.50 cm in 6 months**, noting an elective repair mortality risk of approximately **1% to 2%** for both endovascular and open repair. Endovascular repair requires suitable landing zones and access. It offers less postoperative pain, a shorter hospital stay and lower 30-day mortality, with long-term imaging recommended for changing morphology of the residual aneurysm. Open repair may suit unfavorable anatomy, but major surgery and possible suprarenal clamping increase physiological and renal stress (pp. 1210, 1215–1216).
-
-> Current practice (not the book): ACC/AHA recommends repair at **≥5.5 cm in men or ≥5.0 cm in women**, or for attributable symptoms; growth **≥0.5 cm in six months** may justify repair. [2022 ACC/AHA aortic disease guideline, section 6.5.5.3](https://doi.org/10.1016/j.jacc.2022.08.004).
-
 ## Bilateral gaiter pigmentation and venous duplex
 
 <span data-exam-ids="mcq-ee6477061bffbce186548a21" data-exam-read-page="1216" data-reader-metadata="exam"></span>
@@ -77,6 +61,22 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 **Choose a test that shows the mechanism.** Venous duplex images the veins and uses Doppler to determine the direction and duration of flow. Reflux lasting at least half a second in a superficial venous segment is significant by the chapter's criterion. ANCA (antineutrophil cytoplasmic antibody) testing investigates selected vasculitic syndromes and troponin measures myocardial injury. Neither identifies venous reflux. CT venography can investigate suspected proximal obstruction, such as extrinsic compression, when duplex and clinical findings suggest it (p. 1217).
 
 **Match treatment to perfusion.** Elevation at rest reduces hydrostatic pressure. Compression counters venous hypertension and supports ulcer healing when arterial inflow is adequate. Assess arterial perfusion before strong compression when pulses are reduced, ischemic pain is present or disease is mixed. A venous ulcer with superficial reflux warrants assessment for early endovenous ablation in addition to compression. Compared with deferring ablation, early treatment accelerates healing and increases ulcer-free time (p. 1217).
+
+## Lipid lowering in later life
+
+**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention part of this GRS (Geriatrics Review Syllabus) question (p. 1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
+
+## Abdominal aortic aneurysm
+
+**Detect and measure it.** Most abdominal aneurysms arise below the renal arteries and are silent. Smoking, age and a first-degree family history raise suspicion. A normal abdominal examination can miss a small aneurysm. Ultrasound is the usual screening and surveillance method. CTA defines the aortic neck and iliac access for repair. MRI is an alternative when other imaging is unsuitable. Control blood pressure and vascular risk, support smoking cessation, and encourage appropriate aerobic activity. Doxycycline did not slow expansion of small aneurysms. The chapter recommends screening abdominal ultrasound for men older than **65 years** with any smoking history, men older than **55 years** with a family history, and women at age **65 years** with a family history or smoking history (pp. 1214–1215).
+
+**Schedule imaging by size and symptoms.** Table 78-2 (p1216) presents weak SVS (Society for Vascular Surgery) recommendations based on low-quality evidence and lists three years for 3.0–3.9 cm, one year for 4.0–4.9 cm and six months for 5.0–5.4 cm. These are intervals for an asymptomatic aneurysm. New abdominal or back pain potentially attributable to an aneurysm needs prompt assessment regardless of the scheduled interval. Sudden severe pain or hemodynamic instability raises concern for rupture (pp. 1215–1216).
+
+> Current practice (not the book): ACC/AHA starts six-monthly surveillance at 5.0 cm in men and 4.5 cm in women. [2022 ACC/AHA aortic disease guideline, section 6.4.3.2](https://doi.org/10.1016/j.jacc.2022.08.004).
+
+**Decide when repair offers a gain.** Maximal diameter predicts rupture and drives the elective decision: yearly rupture risk is **0% to 0.5%** for aneurysms smaller than **4 cm**, **0.5% to 1.5%** for **4.0 to 4.9 cm**, **1% to 11%** for **5 to 5.9 cm**, **11% to 22%** for **6 to 6.9 cm**, and **30%** for aneurysms larger than **7 cm**. Hazzard considers elective repair in good surgical candidates with diameters **greater than 5.5 cm in men or 5 cm in women**, or expansion **greater than 0.50 cm in 6 months**, noting an elective repair mortality risk of approximately **1% to 2%** for both endovascular and open repair. Endovascular repair requires suitable landing zones and access. It offers less postoperative pain, a shorter hospital stay and lower 30-day mortality, with long-term imaging recommended for changing morphology of the residual aneurysm. Open repair may suit unfavorable anatomy, but major surgery and possible suprarenal clamping increase physiological and renal stress (pp. 1210, 1215–1216).
+
+> Current practice (not the book): ACC/AHA recommends repair at **≥5.5 cm in men or ≥5.0 cm in women**, or for attributable symptoms; growth **≥0.5 cm in six months** may justify repair. [2022 ACC/AHA aortic disease guideline, section 6.5.5.3](https://doi.org/10.1016/j.jacc.2022.08.004).
 
 ## Summary
 

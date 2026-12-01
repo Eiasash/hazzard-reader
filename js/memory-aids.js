@@ -70,7 +70,11 @@ window.HazzardMemoryAids = (() => {
         const page = document.createElement('a');
         page.className = 'pg-cite cram-cite';
         page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
-        page.textContent = 'Hazzard 8e · printed p' + aid.page;
+        // A long page list ("p1278, 1289–1294, 1296–1297") may wrap only between its parts.
+        ('Hazzard 8e · printed p' + aid.page).split(/(?<=,) /).forEach((part, i) => {
+          if (i) page.append(' ');
+          const token = document.createElement('span'); token.className = 'cite-token'; token.textContent = part; page.append(token);
+        });
         citation.append(page);
         section.append(citation);
       } else if (aid.source) {

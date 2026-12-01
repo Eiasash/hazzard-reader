@@ -2351,11 +2351,11 @@ function resolveUnitQuotes(saved,index,pieces){
   for(const entry of entries){
     const unit=matched.get(entry);
     if(unit){
-      const newText=highlightText(unit);
-      const moved=!entry.inherited&&(unit.id!==entry.id||newText!==entry.mark.text||entry.fromHistory);
+      // The saved quote is never rewritten: a near-match or alias re-attach is display only.
+      const moved=!entry.inherited&&(unit.id!==entry.id||entry.fromHistory);
       const activeId=moved?unit.id:entry.id;
-      const activeMark=moved?{...entry.mark,text:newText}:entry.mark;
-      if(moved)unitMoves.push({oldId:entry.id,newId:unit.id,newText,mark:activeMark,fromHistory:entry.fromHistory,historyItem:entry.historyItem||null});
+      const activeMark=entry.mark;
+      if(moved)unitMoves.push({oldId:entry.id,newId:unit.id,mark:activeMark,fromHistory:entry.fromHistory,historyItem:entry.historyItem||null});
       placedUnits.set(activeId,unit);unit.marked=true;unit.record=activeMark;unit.colour=activeMark.colour;paintUnit(unit);
       for(const part of unit.parts)part.dataset.savedUnit=activeId;
     }
@@ -2503,17 +2503,13 @@ function restoreHighlights(persistOrder=true){
         if(moved.size){highlightHistory=highlightHistory.filter(m=>!moved.has(m.id+'|'+m.text));syncUnplacedNoticeState();updateStorageNotice();}
       }).catch(()=>{});
     }
-    const rangeMoves=[];
+    // A range re-attached by a tolerant match is shown where it lands; its saved quote stays as it was.
     for(const [id,m] of ranges){
       const ix=m.bookText?bookIndex:legacyIndex;
       const res=placeRange(id,m,ix,pieces);
-      if(!res.placed){
-        if(!inheritedLawIds.has('ranges:'+id))unplacedRanges.push({id,...m});
-      }else if(res.relocated&&!inheritedLawIds.has('ranges:'+id)&&m.bookText){
-        rangeMoves.push({id,m,ix,start:res.start,end:res.end});
-      }
+      if(!res.placed&&!inheritedLawIds.has('ranges:'+id))unplacedRanges.push({id,...m});
     }
-    if((unitMoves.length||rangeMoves.length)&&!highlightLoadFailed&&!HazzardStorage.blockedKeys().includes(highlightStorageKey)){
+    if(unitMoves.length&&!highlightLoadFailed&&!HazzardStorage.blockedKeys().includes(highlightStorageKey)){
       let maxExistingAt=0;
       for(const m of Object.values(saved.marks||{}))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
       for(const m of (saved.history||[]))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
@@ -2562,18 +2558,6 @@ function restoreHighlights(persistOrder=true){
       for(const [id,m] of ranges){
         if(inheritedLawIds.has('ranges:'+id))continue;
         nextRanges[id]=m;
-      }
-      for(const rm of rangeMoves){
-        const q=rangeQuote(rm.ix,rm.start,rm.end);
-        if(q){
-          const oldSig=HazzardStorage.removals.rangeSignature(rm.m);
-          const updated={...rm.m,...q,at:relocatedAt};
-          const newSig=HazzardStorage.removals.rangeSignature(updated);
-          if(oldSig!==newSig)tombstoneKeys.push(oldSig);
-          nextRanges[rm.id]=updated;
-          const live=rangeMarks.get(rm.id);
-          if(live)rangeMarks.set(rm.id,{...live,...q,at:relocatedAt});
-        }
       }
       const nextSaved={version:1,chapterId:cid,marks:nextMarks,...(nextHistory.length?{history:nextHistory}:{}),...(Object.keys(nextRanges).length?{ranges:nextRanges}:{})};
       const writeOpts=tombstoneKeys.length?{relocationRemovals:{chapterId:cid,keys:tombstoneKeys,at:tombstoneAt}}:{skipRemovals:true};
@@ -5970,6 +5954,8 @@ function foldFrontEditorialNotes(root=copy,id=cid){
   }
 }
 async function decorateArticle(){
+// Units are registered by now; show the topic order before the Cram, evidence and practice decorations.
+if(/^\d+s$/.test(cid))HazzardStudyPage.applyTopicOrder(copy,cid);
 HazzardChapterContent.formatReadEndMatter(copy,cid);
 if(/^(?:\d+s|laws|articles)$/.test(cid))HazzardStudyPage.foldPractice(copy,part=>{
   const unit=unitMap.get(part.dataset.unit);

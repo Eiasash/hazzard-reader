@@ -181,6 +181,16 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - Clopidogrel: if interruption is appropriate, platelet function generally recovers over **five to seven days** (2024 AHA/ACC perioperative guideline; <a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
 
+## Israeli context
+
+ההנחיות של הר״י מדצמבר 2024 מציעות לאתר בני 75 ומעלה עם אחד או יותר מהמאפיינים המפורטים, ובהם ירידה קוגניטיבית, ירידה משמעותית בתפקוד או בניידות, ירידה משמעותית במשקל, הפרעת בליעה או אספירציות, ריבוי מחלות או תרופות, ומועמדות לניתוח גדול. אפשר להיעזר ב־FRAIL או ב־CFS. הכירורג מפנה להערכה גריאטרית כשמזוהה סיכון מוגבר, בהתחשב בהיקף הניתוח ובזמן שנותר עד לביצועו. [הר״י, עמ׳ 4–5, סעיפים 3–4](https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=4)
+
+לקראת האשפוז בודקים את רשימת התרופות ואת הסיכון לדליריום. מסבירים למטופל ולמשפחה מה צפוי ומתאמים עם הצוות איזון כאב, שמירה על מחזור שינה וערות, ניידות מוקדמת, שימוש במשקפיים ובמכשירי שמיעה והוצאת צנתרים כשאין בהם עוד צורך. לפי הממצאים שוקלים פיזיותרפיה מקדימה, מערבים דיאטנית, מתכננים את התמיכה לאחר השחרור ומתעדים אילו תוצאות חשובות למטופל. [הר״י, עמ׳ 5–6, סעיפים 5.1–5.7](https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=5)
+
+בהדסה עין כרם מבקשים להביא למרפאת טרום ניתוח סיכום מרופא המשפחה עם רשימת תרופות עדכנית ואת תוצאות הבדיקות שכבר התבקשו. במהלך הביקור מתקיימים הערכה של רופא מהמחלקה המנתחת, הערכת מרדים והדרכה סיעודית. הצוות מתאים את התרופות ומזמין בדיקות או ייעוצים נוספים לפי הצורך. [הדסה עין כרם, ״מה צריך להביא לביקור במרפאה?״ ו״מה קורה ביום הביקור במרפאה?״](https://he.hadassah.org.il/anesthesia/pre-operation-enkarem/)
+
+*Hazzard’s Geriatric Medicine and Gerontology, 8e, Chapter 27 (printed <a href="?chapter=27#p371">pages 371</a>–<a href="?chapter=27#p382">382</a>).*
+
 ## Test yourself
 
 <details class="study-self-check" data-check-key="27s:recall-2"><summary>What weight-loss thresholds prompt further nutritional evaluation?</summary>
@@ -220,15 +230,5 @@ Elective surgery should ideally wait at least 3 months after a deep vein thrombo
 No. The chapter reports that off-pump bypass seems to have lower short-term cognitive decline than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (<a href="?chapter=27#p380">p380</a>).
 
 </details>
-
-## Israeli context
-
-ההנחיות של הר״י מדצמבר 2024 מציעות לאתר בני 75 ומעלה עם אחד או יותר מהמאפיינים המפורטים, ובהם ירידה קוגניטיבית, ירידה משמעותית בתפקוד או בניידות, ירידה משמעותית במשקל, הפרעת בליעה או אספירציות, ריבוי מחלות או תרופות, ומועמדות לניתוח גדול. אפשר להיעזר ב־FRAIL או ב־CFS. הכירורג מפנה להערכה גריאטרית כשמזוהה סיכון מוגבר, בהתחשב בהיקף הניתוח ובזמן שנותר עד לביצועו. [הר״י, עמ׳ 4–5, סעיפים 3–4](https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=4)
-
-לקראת האשפוז בודקים את רשימת התרופות ואת הסיכון לדליריום. מסבירים למטופל ולמשפחה מה צפוי ומתאמים עם הצוות איזון כאב, שמירה על מחזור שינה וערות, ניידות מוקדמת, שימוש במשקפיים ובמכשירי שמיעה והוצאת צנתרים כשאין בהם עוד צורך. לפי הממצאים שוקלים פיזיותרפיה מקדימה, מערבים דיאטנית, מתכננים את התמיכה לאחר השחרור ומתעדים אילו תוצאות חשובות למטופל. [הר״י, עמ׳ 5–6, סעיפים 5.1–5.7](https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=5)
-
-בהדסה עין כרם מבקשים להביא למרפאת טרום ניתוח סיכום מרופא המשפחה עם רשימת תרופות עדכנית ואת תוצאות הבדיקות שכבר התבקשו. במהלך הביקור מתקיימים הערכה של רופא מהמחלקה המנתחת, הערכת מרדים והדרכה סיעודית. הצוות מתאים את התרופות ומזמין בדיקות או ייעוצים נוספים לפי הצורך. [הדסה עין כרם, ״מה צריך להביא לביקור במרפאה?״ ו״מה קורה ביום הביקור במרפאה?״](https://he.hadassah.org.il/anesthesia/pre-operation-enkarem/)
-
-*Hazzard’s Geriatric Medicine and Gerontology, 8e, Chapter 27 (printed <a href="?chapter=27#p371">pages 371</a>–<a href="?chapter=27#p382">382</a>).*
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

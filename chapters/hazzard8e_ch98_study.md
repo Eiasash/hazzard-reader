@@ -54,21 +54,6 @@ An apparently normal prior history favors destructive thyroiditis but does not p
 
 A high TSH with normal free T4 requires a different decision. Confirm a first TSH of 4.5–14.9 mU/L in one to three months and a first TSH of at least 15 mU/L in one to two weeks. In adults aged at least 65, Figure 98-4 recommends treatment for persistent TSH of at least 10 mU/L, consideration at 7.0–9.9 mU/L and observation for lower persistent elevations. At the milder end, a randomized trial did not demonstrate improvement in fatigue or thyroid symptoms in older adults. Cardiovascular associations behind the thresholds do not prove that treatment prevents those events (pp1553–1554, Figure 98-4).
 
-## Drugs and factors altering levothyroxine absorption and metabolism
-<a id="p1553"></a>
-
-Hazzard 8e, Table 98-7, p.1553 · [Read source](?chapter=98#p1553)
-
-> - *Decreased levothyroxine absorption*
->   - Increased GI tract binding of levothyroxine: iron (as supplements and in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine
->   - Proton pump inhibitors
->   - Small intestinal diseases: celiac disease, *Helicobacter pylori*-associated gastritis, atrophic gastritis, Crohn disease, short bowel
-> - *Increased levothyroxine metabolism*: phenobarbital, carbamazepine, phenytoin, rifampin
-> - *Increased thyroid-binding globulin*: estrogens, hepatitis
-> - *Decreased thyroid-binding globulin*: androgen use, progressive liver failure, nephrotic syndrome, severe systemic illness
-
-[May 2024 Q24](?chapter=bank&q=mcq-73208d3bcb5312abed0b44aa)
-
 ## Thyroid nodules and the decision to aspirate
 
 <span data-exam-ids="mcq-6593d3a8fd894eded1a95488" data-reader-metadata="exam"></span>Use dedicated thyroid ultrasound to assess lesion size in three dimensions, margins, shape, echogenicity, intranodular vascularity, calcification pattern and cervical lymph nodes. High-risk nodule characteristics listed in the book include hypoechogenicity, irregular margins, taller-than-wide shape, intranodular vascularity and microcalcifications. A palpable and an incidental nonpalpable nodule of equal size have the same risk of malignancy. Multiple nodules carry the same risk as a solitary nodule, so assess each lesion on its own features (p1555).
@@ -229,6 +214,21 @@ Fine-needle aspiration is indicated for solid hypoechoic nodules **1 cm or large
 Median survival for anaplastic thyroid carcinoma is about 5 months. Radioactive iodine has no effect on medullary thyroid carcinoma because the C-cells do not contain the sodium-iodide symporter (NIS) (p1556).
 
 </details>
+
+## Drugs and factors altering levothyroxine absorption and metabolism
+<a id="p1553"></a>
+
+Hazzard 8e, Table 98-7, p.1553 · [Read source](?chapter=98#p1553)
+
+> - *Decreased levothyroxine absorption*
+>   - Increased GI tract binding of levothyroxine: iron (as supplements and in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine
+>   - Proton pump inhibitors
+>   - Small intestinal diseases: celiac disease, *Helicobacter pylori*-associated gastritis, atrophic gastritis, Crohn disease, short bowel
+> - *Increased levothyroxine metabolism*: phenobarbital, carbamazepine, phenytoin, rifampin
+> - *Increased thyroid-binding globulin*: estrogens, hepatitis
+> - *Decreased thyroid-binding globulin*: androgen use, progressive liver failure, nephrotic syndrome, severe systemic illness
+
+[May 2024 Q24](?chapter=bank&q=mcq-73208d3bcb5312abed0b44aa)
 
 ## Israeli context — נטילת אלטרוקסין ומעקב
 

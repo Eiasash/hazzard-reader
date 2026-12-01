@@ -32,7 +32,7 @@ Crying, withdrawal, irritability and new anxiety can represent depression, but a
 
 Depression affects up to **50%** of dementia patients and may go undetected — in dementia it is more likely to present with agitation, irritability, and anxiety (<a href="?chapter=60#p923">p923</a>).
 
-Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease compared with **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia. Visual hallucinations are more common in dementia with Lewy bodies than in Alzheimer disease and may be the most clinically useful feature distinguishing the two (<a href="?chapter=60#p923">p923</a>–<a href="?chapter=60#p924">924</a>).
+Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease compared with **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia. Visual hallucinations are more common in dementia with Lewy bodies than in Alzheimer disease and may be the most clinically useful feature distinguishing the two (<a href="?chapter=60#p923">pp. 923</a>–<a href="?chapter=60#p924">924</a>).
 
 For an older adult with major depression, mild anxiety and ischemic heart disease, sertraline is a reasonable first drug. It has little anticholinergic activity. Bupropion may be activating, and comorbid kidney disease calls for dose caution. Amitriptyline adds orthostasis and anticholinergic and cardiac effects. An antipsychotic is a poor initial choice for uncomplicated major depression. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>.
 

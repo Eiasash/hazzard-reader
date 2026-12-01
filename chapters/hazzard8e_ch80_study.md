@@ -11,22 +11,6 @@ Study summary of Chapter 80 - Respiratory System and Selected Pulmonary Disorder
 - Explain the benefit of nintedanib and distinguish it from oxygen for hypoxemia. [June 2026 Basic Q131, related treatment passage](?chapter=80#exam-p1231-mcq-d8222a690714331a4dd2ad76). The printed pages 1232–1233 include the CT figure and supportive care. The drug discussion is on p1231.
 - Counsel a patient about gastrointestinal effects and what antifibrotics can achieve. [June 2025 Basic Q119](?chapter=80#exam-p1231-mcq-86b262840f3c7de29023078e).
 
-## Elastin, airway clearance and immune defense
-
-**Aging & physiology**
-
-<span data-exam-ids="mcq-b51ad3fe1826ffb8741047b1" data-exam-read-page="1230" data-reader-metadata="exam"></span>
-
-- Fewer naive T cells, impaired ciliary clearance and altered extracellular matrix increase vulnerability to infection and stress (p1230).
-
-Less elastin and proportionately more collagen in the extracellular matrix reduce the ability of lung tissue to return to its previous shape. In the conducting airways, less effective ciliary beating slows the transport of mucus and inhaled particles. These are separate defects: recoil helps empty the lungs, while airway cilia move secretions toward the pharynx (p1230).
-
-Repeated antigen exposure expands the pool of memory T cells. As naïve T cells become fewer, responses to unfamiliar antigens are less effective. Less efficient clearance can coexist with greater innate inflammation and oxidative injury. This explains why June 2026 Q42 pairs the true change in elastin with distractors that reverse the changes in memory cells, ciliary movement and diffusion (pp1230–1231).
-
-- Senescence limits tissue repair; a persistent senescence-associated secretory phenotype promotes inflammation and fibrosis (p1230).
-
-Senescent cells stop dividing and resist apoptosis. A short-lived secretory response can help wound healing, but persistent signaling sustains inflammation and fibrosis. Oxidative stress, mitochondrial injury, DNA damage and telomere shortening all favor senescence. Accelerated cell turnover or an inherited short-telomere syndrome can further limit the reserve for tissue repair (pp1229–1230).
-
 ## Airflow, trapped air and gas transfer
 
 **Assessment**
@@ -58,6 +42,22 @@ Spirometry cannot measure the air that never leaves the lungs. Gas dilution or b
 - Diffusing capacity declines with capillary loss and ventilation–perfusion mismatch (p1231).
 
 DLCO (diffusing capacity of the lung for carbon monoxide) estimates gas transfer using a small inhaled concentration of carbon monoxide and its uptake into blood. Loss of pulmonary capillary surface reduces uptake. Differences in regional ventilation and perfusion further impair efficient gas exchange. A healthy older person may have a lower expected DLCO than a young adult. A low TLC with a low DLCO and progressive exertional symptoms suggests parenchymal disease (p1231).
+
+## Elastin, airway clearance and immune defense
+
+**Aging & physiology**
+
+<span data-exam-ids="mcq-b51ad3fe1826ffb8741047b1" data-exam-read-page="1230" data-reader-metadata="exam"></span>
+
+- Fewer naive T cells, impaired ciliary clearance and altered extracellular matrix increase vulnerability to infection and stress (p1230).
+
+Less elastin and proportionately more collagen in the extracellular matrix reduce the ability of lung tissue to return to its previous shape. In the conducting airways, less effective ciliary beating slows the transport of mucus and inhaled particles. These are separate defects: recoil helps empty the lungs, while airway cilia move secretions toward the pharynx (p1230).
+
+Repeated antigen exposure expands the pool of memory T cells. As naïve T cells become fewer, responses to unfamiliar antigens are less effective. Less efficient clearance can coexist with greater innate inflammation and oxidative injury. This explains why June 2026 Q42 pairs the true change in elastin with distractors that reverse the changes in memory cells, ciliary movement and diffusion (pp1230–1231).
+
+- Senescence limits tissue repair; a persistent senescence-associated secretory phenotype promotes inflammation and fibrosis (p1230).
+
+Senescent cells stop dividing and resist apoptosis. A short-lived secretory response can help wound healing, but persistent signaling sustains inflammation and fibrosis. Oxidative stress, mitochondrial injury, DNA damage and telomere shortening all favor senescence. Accelerated cell turnover or an inherited short-telomere syndrome can further limit the reserve for tissue repair (pp1229–1230).
 
 ## Recognizing and treating idiopathic pulmonary fibrosis
 

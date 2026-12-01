@@ -110,6 +110,16 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 
 - ACIP (Advisory Council on Immunization Practices): adults older than **65** receive PCV13 followed in **6 to 12 months** by PPSV23 (<a href="?chapter=11#p165">p165</a>).
 
+## Israeli context
+
+**בדיקות סקר בקהילה.** בבדיקה לאיתור סרטן המעי הגס באוכלוסייה בסיכון רגיל, משרד הבריאות מתאר בדיקת דם סמוי בצואה אחת לשנה מגיל 50 ועד 75, במסגרת הסל דרך קופות החולים. תוצאה חיובית מובילה להפניה לקולונוסקופיה. סיפור משפחתי מצריך התאמה פרטנית של המעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיף דם סמוי בצואה](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
+
+**ממוגרפיה ושמיעה.** סל הבריאות כולל ממוגרפיה אחת לשנתיים לנשים בגילים 50–74, דרך קופת החולים. משרד הבריאות מציין שהחיוב תלוי בזכאות לביקור במכון; מכבי מפרסמת בדיקת סקר ללא השתתפות עצמית במסלולים מסוימים. [מכבי, זכאות לממוגרפיית סקר](https://www.maccabi4u.co.il/eligibilites/1806/?id=1401). מישוש גוש חדש מצריך בירור רפואי מיידי. בבירור ירידה בשמיעה מתוארת תחילה בדיקה אצל רופא המשפחה. לפי הממצאים אפשר להפנות לאף־אוזן־גרון ובהמשך למכון שמיעה לבדיקה אצל קלינאי תקשורת. בדיקות שמיעה אבחנתיות כלולות בסל. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיפי ממוגרפיה ובדיקת שמיעה, 23.09.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
+
+**פנאומוקוק.** מפברואר 2025 משתמשים בישראל ב־PCV20 לחיסון מבוגרים. הוא מומלץ מגיל 65 ומגיל 18 בקבוצות סיכון, ובהן מחלת ריאה כרונית. לרוב מספיקה מנה אחת. לאחר PCV13 או PPV23 נותנים אותה לפחות שנה אחרי המנה האחרונה. אחרי השתלת מח עצם יש לוח נפרד. [משרד הבריאות, תדריך החיסונים, עדכון מאי 2025, סעיפים 7.3–8](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_330_Pneumo.pdf#page=7) · [המעבר ל־PCV20, ינואר 2025](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf).
+
+**שלבקת חוגרת ושפעת.** שינגריקס ניתן בשתי מנות. משרד הבריאות ממליץ עליו מעל גיל 50 ומציין זכאות בסל מגיל 65 וכן מגיל 18 למדוכאי חיסון בקבוצת סיכון, בהשתתפות עצמית. לקבלת החיסון נדרשים מרשם והפניה מרופא המשפחה. חיסון נגד שפעת מומלץ בכל עונה. [משרד הבריאות, חיסון נגד שלבקת חוגרת, סעיפי שינגריקס ושימו לב, 19.11.2025](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/) · [איזה חיסונים מתאימים לי, סעיף חיסון נגד מחלת השפעת](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/)
+
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96c14291d2e808ba8a7b3d45"><span>June 2022 Q29</span> Time to benefit from screening</a> <a class="study-source-link" href="?chapter=11#p161" aria-label="8e teaching passage, p161">p161</a></p>
@@ -121,15 +131,5 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6a3a4989b7a53b19593f44a7"><span>June 2023 Q85</span> Pneumococcal vaccination in COPD</a> <a class="study-source-link" href="?chapter=11#p165" aria-label="exam reference, p165">p165</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing</a> <a class="study-source-link" href="?chapter=11#p169" aria-label="exam reference, p169">p169</a></p>
-
-## Israeli context
-
-**בדיקות סקר בקהילה.** בבדיקה לאיתור סרטן המעי הגס באוכלוסייה בסיכון רגיל, משרד הבריאות מתאר בדיקת דם סמוי בצואה אחת לשנה מגיל 50 ועד 75, במסגרת הסל דרך קופות החולים. תוצאה חיובית מובילה להפניה לקולונוסקופיה. סיפור משפחתי מצריך התאמה פרטנית של המעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיף דם סמוי בצואה](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
-
-**ממוגרפיה ושמיעה.** סל הבריאות כולל ממוגרפיה אחת לשנתיים לנשים בגילים 50–74, דרך קופת החולים. משרד הבריאות מציין שהחיוב תלוי בזכאות לביקור במכון; מכבי מפרסמת בדיקת סקר ללא השתתפות עצמית במסלולים מסוימים. [מכבי, זכאות לממוגרפיית סקר](https://www.maccabi4u.co.il/eligibilites/1806/?id=1401). מישוש גוש חדש מצריך בירור רפואי מיידי. בבירור ירידה בשמיעה מתוארת תחילה בדיקה אצל רופא המשפחה. לפי הממצאים אפשר להפנות לאף־אוזן־גרון ובהמשך למכון שמיעה לבדיקה אצל קלינאי תקשורת. בדיקות שמיעה אבחנתיות כלולות בסל. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיפי ממוגרפיה ובדיקת שמיעה, 23.09.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
-
-**פנאומוקוק.** מפברואר 2025 משתמשים בישראל ב־PCV20 לחיסון מבוגרים. הוא מומלץ מגיל 65 ומגיל 18 בקבוצות סיכון, ובהן מחלת ריאה כרונית. לרוב מספיקה מנה אחת. לאחר PCV13 או PPV23 נותנים אותה לפחות שנה אחרי המנה האחרונה. אחרי השתלת מח עצם יש לוח נפרד. [משרד הבריאות, תדריך החיסונים, עדכון מאי 2025, סעיפים 7.3–8](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_330_Pneumo.pdf#page=7) · [המעבר ל־PCV20, ינואר 2025](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf).
-
-**שלבקת חוגרת ושפעת.** שינגריקס ניתן בשתי מנות. משרד הבריאות ממליץ עליו מעל גיל 50 ומציין זכאות בסל מגיל 65 וכן מגיל 18 למדוכאי חיסון בקבוצת סיכון, בהשתתפות עצמית. לקבלת החיסון נדרשים מרשם והפניה מרופא המשפחה. חיסון נגד שפעת מומלץ בכל עונה. [משרד הבריאות, חיסון נגד שלבקת חוגרת, סעיפי שינגריקס ושימו לב, 19.11.2025](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/) · [איזה חיסונים מתאימים לי, סעיף חיסון נגד מחלת השפעת](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

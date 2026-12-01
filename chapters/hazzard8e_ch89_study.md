@@ -9,6 +9,20 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 - **Breast cancer risk.** Which increases risk among late menarche, multiple births, alcohol use and underweight? [September 2024 Q41](?chapter=89#exam-p1396-mcq-e761fdbaf9a3e692c91a5d37)
 - **Routine mammography after 75.** How would you explain to an asymptomatic 84-year-old what screening can and cannot be expected to achieve? [2020 Q7, chapter-level reference](?chapter=89#asked-chapter)
 
+## Treatment toxicities that distinguish the drugs
+
+<span data-exam-ids="mcq-6b33c388396f05e09b68141c" data-exam-read-page="1404" data-reader-metadata="exam"></span>
+
+**Cystitis during cyclophosphamide treatment.** Cyclophosphamide is an alkylating agent. Exposure of the bladder lining to its metabolites can produce dysuria and hematuria, alongside separate risks of marrow suppression and nausea. In the 77-year-old with metastatic breast cancer, cystitis identifies the drug more specifically than fatigue or nausea would. Methotrexate can cause mucositis, renal injury and occasionally marrow suppression, which can lower the platelet count (p. 1404, Table 89-4).
+
+<span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
+
+**A fall in left ventricular function during trastuzumab treatment.** Trastuzumab targets HER2 (human epidermal growth factor receptor 2) and can cause cardiomyopathy or an infusion reaction. Paclitaxel more characteristically causes peripheral neuropathy, hypersensitivity reactions and marrow suppression. The characteristic hand-foot toxicity among the cytotoxic agents in this table belongs to capecitabine (p. 1404, Table 89-4).
+
+> Current practice (not the book): Assess left ventricular function before trastuzumab and at intervals during therapy. [Herceptin prescribing information, sections 2.1 and 5.1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=492dbdb2-077e-4064-bff3-372d6af0a7a2).
+
+**Read the endocrine rows by drug class.** Letrozole, anastrozole and exemestane reduce estrogen synthesis. Hot flashes, arthralgia and bone mineral density loss matter particularly in someone who falls or has osteoporosis. Tamoxifen blocks estrogen action in breast tissue and carries rare thrombotic and endometrial risks. Megestrol can cause weight gain and gastrointestinal symptoms. These patterns separate endocrine treatment from the marrow and bladder toxicity of cyclophosphamide (p. 1404, Table 89-4).
+
 ## Who is at risk, and who benefits from screening?
 
 <span data-exam-ids="mcq-e761fdbaf9a3e692c91a5d37" data-exam-read-page="1396" data-reader-metadata="exam"></span>
@@ -46,20 +60,6 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 **Metastatic disease needs a systemic plan and a symptom plan.** For hormone receptor-positive disease without a rapidly progressive or life-threatening presentation, start with an endocrine-based approach. HER2-positive disease also requires a HER2-directed treatment assessment. An aromatase inhibitor and a CDK4/6 (cyclin-dependent kinase 4/6) inhibitor are one option, with drug-specific monitoring for cytopenias or diarrhea. A visceral crisis can require a faster response. Endocrine-resistant or triple-negative disease may require cytotoxic treatment. Sequential single agents can reduce toxicity in the palliative setting. A patient who declines chemotherapy may still choose endocrine treatment (pp. 1403–1404).
 
 **Treat painful bone lesions and protect the skeleton.** Palliative radiation can relieve focal metastatic pain. Bisphosphonates or denosumab inhibit osteoclasts and reduce skeletal-related events such as fractures. Those interventions have different aims and can both be considered while systemic therapy is discussed (pp. 1403–1404).
-
-## Treatment toxicities that distinguish the drugs
-
-<span data-exam-ids="mcq-6b33c388396f05e09b68141c" data-exam-read-page="1404" data-reader-metadata="exam"></span>
-
-**Cystitis during cyclophosphamide treatment.** Cyclophosphamide is an alkylating agent. Exposure of the bladder lining to its metabolites can produce dysuria and hematuria, alongside separate risks of marrow suppression and nausea. In the 77-year-old with metastatic breast cancer, cystitis identifies the drug more specifically than fatigue or nausea would. Methotrexate can cause mucositis, renal injury and occasionally marrow suppression, which can lower the platelet count (p. 1404, Table 89-4).
-
-<span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
-
-**A fall in left ventricular function during trastuzumab treatment.** Trastuzumab targets HER2 (human epidermal growth factor receptor 2) and can cause cardiomyopathy or an infusion reaction. Paclitaxel more characteristically causes peripheral neuropathy, hypersensitivity reactions and marrow suppression. The characteristic hand-foot toxicity among the cytotoxic agents in this table belongs to capecitabine (p. 1404, Table 89-4).
-
-> Current practice (not the book): Assess left ventricular function before trastuzumab and at intervals during therapy. [Herceptin prescribing information, sections 2.1 and 5.1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=492dbdb2-077e-4064-bff3-372d6af0a7a2).
-
-**Read the endocrine rows by drug class.** Letrozole, anastrozole and exemestane reduce estrogen synthesis. Hot flashes, arthralgia and bone mineral density loss matter particularly in someone who falls or has osteoporosis. Tamoxifen blocks estrogen action in breast tissue and carries rare thrombotic and endometrial risks. Megestrol can cause weight gain and gastrointestinal symptoms. These patterns separate endocrine treatment from the marrow and bladder toxicity of cyclophosphamide (p. 1404, Table 89-4).
 
 ## Survivorship, prevention and access
 

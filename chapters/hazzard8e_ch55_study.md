@@ -90,6 +90,22 @@ The team should set a measurable activity goal with the patient and family. Exer
 
 <a href="?chapter=55#book-table-55-4">Table 55-4</a>
 
+## Rehabilitation after fracture or surgery
+
+Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach (<a href="?chapter=55#p832">p832</a>).
+
+After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
+
+**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
+
+> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
+
+Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
+
+Adapt the environment as well as the person. A bathing aid, an appropriate toilet seat or a device for dressing may restore independence in a specific task. Assess whether the patient can operate it and whether it fits at home. Electronic controls and communication aids can help when movement or speech limits participation (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p829">829</a>).
+
+<div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
+
 ## Cardiac, vascular and stroke rehabilitation
 
 ### Cardiac rehabilitation and medical stability
@@ -195,22 +211,6 @@ Motor recovery classically traverses the **seven Brunnstrom stages** (Handbook C
 **Post-stroke depression (PSD)** (major and minor) affects **23% to 40%** of survivors (major depression in **9% to 37%** during the first **6 months**, **5% to 16%** in year 2, and **19% to 21%** thereafter across **1,725** patients), arising mostly within **2 years** and presenting more with **lethargy, hypochondriac concerns, and behavioral disturbance** than guilt or self-blame (Handbook Ch. 7, pp. 10–11). PSD explains **5% to 48%** of variance in functional outcomes, worsens cognition and social withdrawal, and increases mortality and caregiver depression; risk factors include female sex, prior depression, stroke severity/ADL dependence, cognitive impairment, and social isolation, while lesion laterality remains inconclusive overall (one meta-analysis found left-hemisphere strokes more depressed early in hospital and right-hemisphere strokes more depressed later in the community) (Handbook Ch. 7, pp. 11–14). Because unassisted clinician recognition is inaccurate (**33% to 48%** accuracy, **40%** physician sensitivity compared with **88%** with HADS and **98%** with PHQ-9, with **3:1** false-to-true positives), **all stroke patients require formal screening** via **GDS-30** (**above 11**; **11 to 20** mild, **21 to 30** moderate-to-severe), **PHQ-9** (**above 10**: **80%** sensitivity, **73%** specificity), or **HADS** (**8/9** or **10/11**), or observer scales **SAD-Q** (**above 15**) and **ADRS** (**above 9**) in aphasia (Handbook Ch. 7, pp. 14–15). **Selective serotonin reuptake inhibitors (SSRIs)** (sertraline, citalopram, escitalopram, fluoxetine) are effective with fewer adverse effects in older adults than heterocyclics (nortriptyline), while **methylphenidate** offers faster onset (**2 to 10 days** compared with **2 to 4 weeks**, supported by one **21**-patient trial). Pooled analysis of **8** prevention randomized controlled trials showed lower post-stroke depression odds with prophylactic antidepressants (**odds ratio 0.34**; **1-year** course **0.31**; SSRIs **0.37**), and in the **118**-patient FLAME trial, fluoxetine **20 mg/day** for **90 days** reduced depression (**7%** with fluoxetine compared with **29%** with placebo) and raised Fugl-Meyer motor scores (**54** compared with **35**), although routine prophylaxis remains debated and SSRIs carry bleeding, hyponatremia, and seizure cautions (Handbook Ch. 3, p. 50; Ch. 7, pp. 16–23). Strong **social support** (marriage and larger social networks) predicts discharge home and better recovery (**65%** higher Barthel scores in severe stroke with high compared with low support in **46** patients), whereas poor family functioning accounts for **28%** of rehospitalization variance (Handbook Ch. 7, pp. 30–31).
 
 Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [September 2024 Q48](?chapter=bank&q=mcq-f8e2b002ef51e8ed9620074a) · [September 2024 Q36](?chapter=bank&q=mcq-de35ec8f8613614fad033467) · [June 2023 Q76](?chapter=bank&q=mcq-87d97d9a7a60602c31a10797) · [June 2023 Q48](?chapter=bank&q=mcq-04094d640ab7256b38fe0c81) · [June 2023 Q5](?chapter=bank&q=mcq-1c216c76c7ca78a420618afe) · [June 2022 Q83](?chapter=bank&q=mcq-76c3fe4d0034388d48825975)
-
-## Rehabilitation after fracture or surgery
-
-Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach (<a href="?chapter=55#p832">p832</a>).
-
-After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
-
-**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
-
-> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
-
-Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
-
-Adapt the environment as well as the person. A bathing aid, an appropriate toilet seat or a device for dressing may restore independence in a specific task. Assess whether the patient can operate it and whether it fits at home. Electronic controls and communication aids can help when movement or speech limits participation (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p829">829</a>).
-
-<div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
 
 ## Key numbers
 

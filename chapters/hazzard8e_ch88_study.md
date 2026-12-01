@@ -11,37 +11,11 @@ Study summary of Chapter 88; the book and the full chapter are the reference.
 - Decide who is likely to benefit from screening and when a pancreatic cancer family history calls for genetic risk assessment. [June 2022 Q7](?chapter=88#asked-chapter) · [Read the screening discussion](?chapter=88#ch88-screening).
 - Counsel an independent older man about cognition during androgen deprivation for metastatic prostate cancer. [June 2022 Q75](?chapter=88#asked-chapter) · [Read the hormonal therapy discussion](?chapter=88#ch88-androgen).
 
-## Screening and androgen deprivation
-
-**Who can benefit from screening?** In June 2022 Q7, a 72-year-old woman with diabetes remains a candidate for mammography. BRCA carrier status is unnecessary for routine screening. A 90-year-old man is beyond the age for routine PSA screening, and a 77-year-old woman with end-stage heart failure is unlikely to live long enough to benefit from colorectal screening. Both parents having had pancreatic cancer merits a pedigree and hereditary-risk assessment. The chapter recommends considering functional status, comorbidity and life expectancy when judging likely screening benefit (pp1384–1385).
-> Current practice (not the book): USPSTF (US Preventive Services Task Force) recommends biennial mammography at ages 40–74. Under the CAPS family-history criterion, the affected relatives must be on the same side or be first-degree relatives of each other; two unrelated parents alone do not satisfy either condition. A pathogenic variant can change surveillance eligibility. [USPSTF mammography recommendation](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening) · [CAPS, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7295005/).
-
-**What to discuss before androgen deprivation.** Treatment can suppress metastatic prostate cancer, relieve symptoms and lower PSA. Most patients eventually progress. Loss of androgen signaling can affect sexual function, muscle and bone, and memory. Ask about baseline cognition and follow changes in daily function (Ch 88 p1390 and Ch 90 pp1416–1417).
-> Current practice (not the book): Some observational cohorts found more subsequent dementia diagnoses after treatment, a possible risk worth discussing with the man in June 2022 Q75. The association cannot predict whether he will develop dementia. [SEER (Surveillance, Epidemiology, and End Results)–Medicare cohort, 2019](https://pubmed.ncbi.nlm.nih.gov/31268539/).
-
 ## AML (acute myelogenous leukemia) arising after myelodysplasia
 
 <span data-exam-ids="mcq-68050a5cca6b5c86ca5a1754" data-reader-metadata="exam"></span>
 
 In an older patient with AML, ask about a previous myelodysplastic syndrome (MDS). The antecedent disorder points to a malignant clone that evolved over time and helps explain resistance to conventional induction. Deletions involving the long arms of chromosomes 5 and 7 are more frequent, another unfavorable feature. In the studies summarized here, blasts from older patients underwent less apoptosis after cytarabine and daunorubicin, and marrow expression of RAS and TNF (tumor necrosis factor) pathways was increased. June 2025 Q5 turns each of those directions around except for the frequent history of MDS (pp. 1385–1386).
-
-## How geriatric assessment changes cancer care
-
-ECOG (Eastern Cooperative Oncology Group) measures activity and time spent confined to bed or a chair. An active patient can still fall, lose weight, forget medicines or lack anyone to call during treatment. A multidomain assessment identifies what can change: a review of sedating drugs, help with transport, nutritional support or physical therapy. Tumor stage and expected treatment benefit remain part of the same decision. Inflammatory and epigenetic markers are under study; no individual biomarker reliably substitutes for clinical assessment of functional age (pp. 1386–1388).
-
-**Separate screening, prediction and treatment.** Tools such as G8 identify who should receive a full assessment. CARG (Cancer and Aging Research Group) combines age-related and treatment factors to estimate severe chemotherapy toxicity. CRASH (Chemotherapy Risk Assessment Scale for High-Age Patients) estimates hematologic and nonhematologic toxicity separately. A score helps discuss risk; an intervention requires someone to act on the individual findings and follow the patient (pp. 1388–1389, Table 88-2).
-
-> Current practice (not the book): ASCO recommends geriatric assessment for adults aged 65 or older receiving systemic cancer treatment. Use identified vulnerabilities to guide management and referrals, including function, falls, cognition, nutrition, social support and polypharmacy. [ASCO geriatric oncology guideline, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12803700/).
-
-**Two geriatric-assessment trials.** The 41-practice trial involving **718 patients** reduced serious toxicity by **20 percentage points** with assessment-guided recommendations. Hazzard reports **620 randomized patients** and a **10% reduction** in chemotherapy toxicity in the trial with multidisciplinary implementation (p1388).
-> Current practice (not the book): GAP70+ provided oncologists with a geriatric assessment summary and tailored recommendations for adults aged 70 or older with advanced incurable cancer and at least one impairment. Grade 3–5 toxicity over three months occurred in 51% versus 71% with usual care. In GAIN, a single-center team implemented interventions for adults aged 65 or older starting chemotherapy for solid tumors. Usual-care oncologists received the assessment results. Among 605 eligible patients, grade 3 or higher toxicity occurred in 50.5% versus 60.6%, a difference of 10.1 percentage points. These absolute differences apply to their respective trial populations. [GAP70+, primary results](https://pubmed.ncbi.nlm.nih.gov/34741815/) · [GAIN, primary results](https://pmc.ncbi.nlm.nih.gov/articles/PMC8485211/).
-
-## Persistent nausea in advanced cancer
-
-<span data-exam-ids="mcq-765f7737231c2578f2a85a38" data-reader-metadata="exam"></span>
-
-Hazzard lists metoclopramide, haloperidol and 5-HT3 antagonists among options for cancer treatment-related nausea. Prevention, bowel assessment and small, frequent, low-fat meals are part of the chapter’s approach (pp1391–1392).
-> Current practice (not the book): Persistent nausea after ondansetron and metoclopramide calls for reassessment of its cause and a change in symptom treatment. Haloperidol is a dopamine antagonist used for nausea in advanced cancer. Review QT and extrapyramidal risks, especially if other dopamine blockers are still prescribed. Passage of flatus and the absence of constipation do not support adding lactulose for the symptom described. Review bowel function, medicines, hydration and signs of obstruction as the illness evolves. [MASCC advanced-cancer antiemetic guidance](https://pubmed.ncbi.nlm.nih.gov/34398289/)
 
 ## Depression during cancer treatment
 
@@ -55,6 +29,32 @@ Hazzard lists metoclopramide, haloperidol and 5-HT3 antagonists among options fo
 
 **Palliation during active treatment.** Ask about symptoms proactively. Some cancer trials found a survival benefit when symptoms were identified and treated early, in addition to improved quality of life. For fatigue, first look for a contributor such as anemia, depression, pain or medication. Tailor activity to function. The chapter includes antidepressants, modafinil, corticosteroids and methylphenidate among pharmacologic approaches to cancer fatigue, and says nonpharmacologic approaches are used more often (pp1391–1392).
 > Current practice (not the book): At the end of life, a short course of corticosteroids may be offered if there are no contraindications, with ongoing assessment of benefits and risks. ASCO (American Society of Clinical Oncology)/SIO advises against routine psychostimulants and against wakefulness agents for cancer-related fatigue; the recommendation against wakefulness agents is strong during active treatment and conditional after treatment or in advanced cancer. During active treatment the guideline also advises against antidepressants solely for fatigue. [ASCO–SIO fatigue guideline, Tables 3–5](https://doi.org/10.1200/JCO.24.00541).
+
+## Persistent nausea in advanced cancer
+
+<span data-exam-ids="mcq-765f7737231c2578f2a85a38" data-reader-metadata="exam"></span>
+
+Hazzard lists metoclopramide, haloperidol and 5-HT3 antagonists among options for cancer treatment-related nausea. Prevention, bowel assessment and small, frequent, low-fat meals are part of the chapter’s approach (pp1391–1392).
+> Current practice (not the book): Persistent nausea after ondansetron and metoclopramide calls for reassessment of its cause and a change in symptom treatment. Haloperidol is a dopamine antagonist used for nausea in advanced cancer. Review QT and extrapyramidal risks, especially if other dopamine blockers are still prescribed. Passage of flatus and the absence of constipation do not support adding lactulose for the symptom described. Review bowel function, medicines, hydration and signs of obstruction as the illness evolves. [MASCC advanced-cancer antiemetic guidance](https://pubmed.ncbi.nlm.nih.gov/34398289/)
+
+## Screening and androgen deprivation
+
+**Who can benefit from screening?** In June 2022 Q7, a 72-year-old woman with diabetes remains a candidate for mammography. BRCA carrier status is unnecessary for routine screening. A 90-year-old man is beyond the age for routine PSA screening, and a 77-year-old woman with end-stage heart failure is unlikely to live long enough to benefit from colorectal screening. Both parents having had pancreatic cancer merits a pedigree and hereditary-risk assessment. The chapter recommends considering functional status, comorbidity and life expectancy when judging likely screening benefit (pp1384–1385).
+> Current practice (not the book): USPSTF (US Preventive Services Task Force) recommends biennial mammography at ages 40–74. Under the CAPS family-history criterion, the affected relatives must be on the same side or be first-degree relatives of each other; two unrelated parents alone do not satisfy either condition. A pathogenic variant can change surveillance eligibility. [USPSTF mammography recommendation](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening) · [CAPS, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7295005/).
+
+**What to discuss before androgen deprivation.** Treatment can suppress metastatic prostate cancer, relieve symptoms and lower PSA. Most patients eventually progress. Loss of androgen signaling can affect sexual function, muscle and bone, and memory. Ask about baseline cognition and follow changes in daily function (Ch 88 p1390 and Ch 90 pp1416–1417).
+> Current practice (not the book): Some observational cohorts found more subsequent dementia diagnoses after treatment, a possible risk worth discussing with the man in June 2022 Q75. The association cannot predict whether he will develop dementia. [SEER (Surveillance, Epidemiology, and End Results)–Medicare cohort, 2019](https://pubmed.ncbi.nlm.nih.gov/31268539/).
+
+## How geriatric assessment changes cancer care
+
+ECOG (Eastern Cooperative Oncology Group) measures activity and time spent confined to bed or a chair. An active patient can still fall, lose weight, forget medicines or lack anyone to call during treatment. A multidomain assessment identifies what can change: a review of sedating drugs, help with transport, nutritional support or physical therapy. Tumor stage and expected treatment benefit remain part of the same decision. Inflammatory and epigenetic markers are under study; no individual biomarker reliably substitutes for clinical assessment of functional age (pp. 1386–1388).
+
+**Separate screening, prediction and treatment.** Tools such as G8 identify who should receive a full assessment. CARG (Cancer and Aging Research Group) combines age-related and treatment factors to estimate severe chemotherapy toxicity. CRASH (Chemotherapy Risk Assessment Scale for High-Age Patients) estimates hematologic and nonhematologic toxicity separately. A score helps discuss risk; an intervention requires someone to act on the individual findings and follow the patient (pp. 1388–1389, Table 88-2).
+
+> Current practice (not the book): ASCO recommends geriatric assessment for adults aged 65 or older receiving systemic cancer treatment. Use identified vulnerabilities to guide management and referrals, including function, falls, cognition, nutrition, social support and polypharmacy. [ASCO geriatric oncology guideline, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12803700/).
+
+**Two geriatric-assessment trials.** The 41-practice trial involving **718 patients** reduced serious toxicity by **20 percentage points** with assessment-guided recommendations. Hazzard reports **620 randomized patients** and a **10% reduction** in chemotherapy toxicity in the trial with multidisciplinary implementation (p1388).
+> Current practice (not the book): GAP70+ provided oncologists with a geriatric assessment summary and tailored recommendations for adults aged 70 or older with advanced incurable cancer and at least one impairment. Grade 3–5 toxicity over three months occurred in 51% versus 71% with usual care. In GAIN, a single-center team implemented interventions for adults aged 65 or older starting chemotherapy for solid tumors. Usual-care oncologists received the assessment results. Among 605 eligible patients, grade 3 or higher toxicity occurred in 50.5% versus 60.6%, a difference of 10.1 percentage points. These absolute differences apply to their respective trial populations. [GAP70+, primary results](https://pubmed.ncbi.nlm.nih.gov/34741815/) · [GAIN, primary results](https://pmc.ncbi.nlm.nih.gov/articles/PMC8485211/).
 
 ## Summary
 

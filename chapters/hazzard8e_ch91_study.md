@@ -25,14 +25,6 @@ Study summary of Chapter 91; the book and the full chapter are the reference.
 - Introduce palliative care early and clarify treatment goals (pp1421, 1432). In the randomized study of metastatic NSCLC, early palliative care was associated with median overall survival of **11.6 months versus 8.9 months** with standard care alone.
 - Assess function, cognition, nutrition, comorbidity, medications and psychosocial support; chronological age and performance status alone incompletely describe fitness (p1433).
 
-### Estimate the benefit of screening before investigating the finding
-
-Lung cancer is common at ages when chronic lung disease, cardiovascular disease and functional limitations affect the choice of treatment. The book gives a median age at diagnosis of **71 years**. Tobacco is the major modifiable risk, but the absence of a smoking history does not exclude a primary lung tumor. In the United States about **13%** of patients with lung cancer in the estimates cited were never-smokers, disproportionately women. Some such tumors carry actionable alterations. Smoking history is valuable for risk assessment and cessation counseling; it cannot substitute for histology or molecular testing once cancer is diagnosed (p1421–1422).
-
-Compare the trials using the actual comparator. NLST compared annual low-dose CT with chest radiographs, whereas NELSON compared four CT screening rounds with no screening. NELSON reported a **24% relative reduction** in lung cancer mortality among the men studied. The mean false-positive rate per round was **23.3%** in NLST and **10.4%** in NELSON. These rates describe screening rounds. The observation that more than **96%** of positive NLST screens proved false uses *positive screens* as its denominator. The two statistics can both be true. Over three NLST rounds, **1.8%** of participants without cancer underwent an invasive procedure after a positive result (p1422).
-
-The trial population had enough fitness to enter a screening study, and very old adults were underrepresented. Discuss what would happen after a positive scan: repeated imaging, a possible biopsy, and the feasibility of potentially curative treatment. Someone unable to tolerate either resection or focal radiotherapy can incur the burden of workup without receiving the benefit for which screening was offered. Screening an asymptomatic person is distinct from evaluating persistent hemoptysis, postobstructive pneumonia or unexplained weight loss. A screening eligibility rule cannot rule out a diagnostic evaluation when there are symptoms (p1421–1424).
-
 ### Separating screening evidence from staging
 
 In the US NLST, participants were **55 to 74 years** old, had smoked at least **30 pack-years**, and were current smokers or had stopped within **15 years**. The original relative reduction in lung cancer deaths was **20%** with annual low-dose CT versus chest radiographs; a later analysis estimated **16%**. Many positive screens proved benign. A frail patient with major competing illness may face an invasive workup without living long enough to benefit (p1422).
@@ -42,6 +34,18 @@ The book cites an older US screening recommendation. Eligibility for screening i
 > Current practice (not the book): The US Preventive Services Task Force (USPSTF) recommends annual low-dose CT at ages 50–80 with at least 20 pack-years for current smokers or those who quit within 15 years. Stop when illness substantially limits life expectancy or the ability or willingness to undergo curative lung surgery. [USPSTF, 2021](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening).
 
 > Current practice (not the book): For curative-intent NSCLC, NICE omits dedicated brain imaging in asymptomatic clinical stage I disease, advises contrast CT in stage II with MRI for suspected metastases, and contrast MRI in stage III. Neurologic symptoms warrant separate evaluation. [NICE NG122, 2019, recommendations 1.2.24–27](https://www.nice.org.uk/guidance/ng122/chapter/diagnosis-and-staging).
+
+### Matching treatment to what the patient can tolerate
+
+A solitary nodule in an operable patient may be resectable; a suspicious mediastinal node can instead provide tissue and change the stage. In metastatic NSCLC, histology, driver alterations and immune biomarkers influence drug choice. Ask about pre-existing functional limitations, how much toxicity the patient would accept and what support is available at home. A trial that enrolled fit older adults may tell little about someone dependent in daily activities (p1424–1427, p1433).
+
+### Estimate the benefit of screening before investigating the finding
+
+Lung cancer is common at ages when chronic lung disease, cardiovascular disease and functional limitations affect the choice of treatment. The book gives a median age at diagnosis of **71 years**. Tobacco is the major modifiable risk, but the absence of a smoking history does not exclude a primary lung tumor. In the United States about **13%** of patients with lung cancer in the estimates cited were never-smokers, disproportionately women. Some such tumors carry actionable alterations. Smoking history is valuable for risk assessment and cessation counseling; it cannot substitute for histology or molecular testing once cancer is diagnosed (p1421–1422).
+
+Compare the trials using the actual comparator. NLST compared annual low-dose CT with chest radiographs, whereas NELSON compared four CT screening rounds with no screening. NELSON reported a **24% relative reduction** in lung cancer mortality among the men studied. The mean false-positive rate per round was **23.3%** in NLST and **10.4%** in NELSON. These rates describe screening rounds. The observation that more than **96%** of positive NLST screens proved false uses *positive screens* as its denominator. The two statistics can both be true. Over three NLST rounds, **1.8%** of participants without cancer underwent an invasive procedure after a positive result (p1422).
+
+The trial population had enough fitness to enter a screening study, and very old adults were underrepresented. Discuss what would happen after a positive scan: repeated imaging, a possible biopsy, and the feasibility of potentially curative treatment. Someone unable to tolerate either resection or focal radiotherapy can incur the burden of workup without receiving the benefit for which screening was offered. Screening an asymptomatic person is distinct from evaluating persistent hemoptysis, postobstructive pneumonia or unexplained weight loss. A screening eligibility rule cannot rule out a diagnostic evaluation when there are symptoms (p1421–1424).
 
 ### Symptoms suggest a location or mechanism, not a histologic diagnosis
 
@@ -56,10 +60,6 @@ A solitary pulmonary nodule is a radiologic finding. Its size, margin, growth an
 Choose a target whose result will change the plan. A sample from a suspicious mediastinal node can establish cancer and document nodal spread in one procedure. Similarly, a safely accessible distant lesion can establish metastatic extent. Request enough material to distinguish SCLC from NSCLC, determine NSCLC subtype and preserve the opportunity for biomarker testing if systemic therapy is contemplated. Lung adenocarcinoma and squamous carcinoma differ in their treatment options. A small diagnostic specimen should not be exhausted by tests that add little while clinically decisive molecular results remain unavailable (p1422–1425).
 
 Stage then guides treatment intent. In the book's eighth-edition Table 91-1, stage I NSCLC is localized, node negative and potentially curable. Stage II includes selected node-negative tumors and disease involving regional N1 nodes. Stage III encompasses more extensive locoregional disease, particularly mediastinal nodal involvement, and not all such tumors are resectable. Distant spread puts disease into stage IV, even when the thoracic primary appears small. The table reports five-year survival of **53% to 60%** for stage II, **13% to 36%** for stage III, and **under 10%** for stage IV in the cohorts it summarizes. These are historical group estimates, and a targetable alteration, treatment response, and competing illness change the course for a particular individual (p1423–1427).
-
-### Matching treatment to what the patient can tolerate
-
-A solitary nodule in an operable patient may be resectable; a suspicious mediastinal node can instead provide tissue and change the stage. In metastatic NSCLC, histology, driver alterations and immune biomarkers influence drug choice. Ask about pre-existing functional limitations, how much toxicity the patient would accept and what support is available at home. A trial that enrolled fit older adults may tell little about someone dependent in daily activities (p1424–1427, p1433).
 
 ### Local treatment and consolidation in NSCLC
 

@@ -29,17 +29,17 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 > Current practice (not the book): Seizures, coma or other severe neurologic symptoms from hyponatremia require urgent hypertonic saline regardless of volume status. The European emergency regimen starts with 150 mL of 3% saline over 20 minutes, with immediate reassessment and sodium measurement. Aim initially for a rise of about 5 mmol/L. Monitor closely and limit subsequent correction, particularly in patients at risk for osmotic demyelination. [Society for Endocrinology, emergency guidance, 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf).
 - Hypernatremia requires treating ongoing water loss or water deprivation while replacing the water deficit. In hypotension with compromised circulation, start **0.9% saline** first to restore intravascular volume, then switch to a more hypotonic fluid. The chapter advises **limiting** the serum sodium decrease to approximately **8 to 10 mEq/L per 24 hours** (though some suggest **50%** of the water deficit can be safely corrected in the first 24 hours) (p588).
 
-**Drugs & exam traps**
-- Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).
-- A blood urea nitrogen (BUN)-to-creatinine ratio above **20:1** may reflect low muscle mass rather than volume depletion, whereas low protein intake can mask the expected rise (p589).
-- Older adults may have reduced sensation of bladder filling (p589). Anticholinergic drugs may provoke cognitive change, constipation, dry mouth and urinary retention; disease and aging-related susceptibility both contribute (p590).
-
 ### Which compensatory response is lost?
 
 - An older adult can maintain a normal resting measurement but tolerate a smaller disturbance. With cold exposure, perception of cold, shivering intensity, heat production and vasoconstriction can all diminish. After a fall with prolonged immobility, impaired shivering explains failure to generate heat even in the absence of extreme outdoor temperatures (p581–583).
 - The direction of the hormonal response depends on the stimulus. Hyperosmolality can evoke a greater vasopressin response, whereas the response to volume depletion can be impaired. A smaller plasma volume, reduced thirst and limited renal concentration make a given water loss more consequential. Reduced free-water excretion can also predispose to hyponatremia when intake is excessive (p581, p586).
 - In a hypotensive patient with infection, poor intake and marked hypernatremia, compromised circulation is the immediate threat. Restore perfusion with isotonic saline before replacing the residual free-water deficit with more hypotonic fluid. Reassess sodium during correction because the appropriate fluid changes as intravascular volume recovers (p588).
 - Bladder filling may produce less warning and the detrusor may generate lower pressure. Outlet obstruction increases the chance of decompensation. In this setting an anticholinergic may precipitate retention even when its intended effect was relief of urgency (p581, p589–590).
+
+**Drugs & exam traps**
+- Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).
+- A blood urea nitrogen (BUN)-to-creatinine ratio above **20:1** may reflect low muscle mass rather than volume depletion, whereas low protein intake can mask the expected rise (p589).
+- Older adults may have reduced sensation of bladder filling (p589). Anticholinergic drugs may provoke cognitive change, constipation, dry mouth and urinary retention; disease and aging-related susceptibility both contribute (p590).
 
 ### Reading physiological reserve as a response to a challenge
 A stable laboratory value is the end result of regulation. It tells little about how much effort was required to maintain it, how quickly a deviation would be detected or how much capacity remains to respond to a second disturbance. For June 2026 Q57, homeostenosis means a narrowing in the range of challenges a person can tolerate while maintaining or recovering internal balance. Resting values can look ordinary. A fever, cold room, interruption to water access or new medication can unmask the reduced reserve. The exam distinction is between the level observed before the disturbance and the ability of the system to adjust afterward (p575–576, p580).
