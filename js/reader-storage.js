@@ -78,7 +78,7 @@ window.HazzardStorage = (() => {
   }
   const removals={key:REMOVALS_KEY,empty:emptyRemovals,valid:validRemovals,read:readRemovals,merge:mergeRemovals,apply:applyRemovals,bookmarkSignature,rangeSignature,addTime};
   function validateNotebookValue(key,value){
-  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed));
+  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed))&&(p.sheetOpen===undefined||stringList(p.sheetOpen))&&(p.sheetClosed===undefined||stringList(p.sheetClosed))&&(p.sheetAt===undefined||Number.isFinite(p.sheetAt));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
   if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error('Removal records could not be read. Saved data kept.');return;}
   let valid=false;
@@ -217,6 +217,16 @@ window.HazzardStorage = (() => {
     const newer=(a,b)=>(!a||(b&&b.at>a.at))?b:a;
     const chapters={...incoming.chapters,...local.chapters};
     for(const id of Object.keys(incoming.chapters||{}))chapters[id]=newer(local.chapters?.[id],incoming.chapters[id]);
+    // Sections sheet choices carry their own time (sheetAt) and merge by it, apart from the reading position.
+    for(const id of Object.keys(incoming.chapters||{})){
+      const a=local.chapters?.[id],b=incoming.chapters[id];if(!a||!b)continue;
+      const sheetTime=p=>Number.isFinite(p.sheetAt)?p.sheetAt:(p.sheetOpen||p.sheetClosed?0:-1);
+      const src=sheetTime(b)>sheetTime(a)?b:a,pick=chapters[id];
+      if(pick===src||sheetTime(src)<0)continue;
+      const next={...pick};delete next.sheetOpen;delete next.sheetClosed;delete next.sheetAt;
+      for(const k of ['sheetOpen','sheetClosed','sheetAt'])if(src[k]!==undefined)next[k]=src[k];
+      chapters[id]=next;
+    }
     return {...incoming,...local,chapters,last:newer(local.last,incoming.last)};
   }
   function repairPlace(raw){

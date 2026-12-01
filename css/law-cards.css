@@ -22,4 +22,8 @@
 .law-sources > summary,.law-source-index > summary { color:var(--accent); min-height:44px; align-content:center; cursor:pointer; font:600 var(--type-control)/1.5 var(--ui); }
 .law-sources p,.law-source-index li { margin:.3em 0; text-align:start; unicode-bidi:plaintext; }
 .law-sources p[dir="rtl"],.law-card-source[dir="rtl"] { direction:rtl; text-align:right; }
-.law-source-index li a { display:inline-flex;min-height:44px;align-items:center; }
+/* Block link (not inline-flex) so the list bullet sits on the first line of a wrapped title. */
+#copy .law-source-index li a[href] { display:block;width:fit-content;max-width:100%;box-sizing:border-box;min-height:44px;padding-block:.45em;padding-block:max(0px,calc((44px - 1lh) / 2)); }
+.law-source-index > .law-source-edition { margin:.8em 0 .1em; font:640 var(--type-control)/1.3 var(--ui); }
+.law-source-index > .law-source-list { margin-block:0 .4em; }
+.law-sources > .law-source-questions-line { margin-top:-.1em; color:var(--muted); font:400 var(--type-small)/1.5 var(--ui); }

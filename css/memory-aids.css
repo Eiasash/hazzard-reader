@@ -34,25 +34,18 @@
   font-size: 1em !important;
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a[href] {
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: flex-start;
-  min-inline-size: 44px !important;
-  min-block-size: 44px !important;
-  max-inline-size: 100%;
-  vertical-align: middle;
-  margin-block: -6px;
-  padding-inline: 6px;
-  box-sizing: border-box;
-  white-space: normal;
-  overflow-wrap: anywhere;
-  text-align: start;
+  display: inline !important;
+  min-inline-size: 0 !important;
+  min-block-size: 0 !important;
+  vertical-align: baseline;
+  font-size: 1em !important;
+  margin: 0;
+  padding-inline: 0;
+  padding-block: 2px;
+  white-space: nowrap;
 }
-:is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite:only-child {
-  justify-content: flex-start;
-  margin-block: 0;
-  padding-inline: 0 8px;
-}
+/* "Hazzard 8e · printed pNNN" and "Tested: ..." lines: citation size, like a.cite-line. */
+:is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: 0.65em; }
 #reader #copy .study-question-row .study-source-link {
   display: inline-flex !important;
   align-items: center;

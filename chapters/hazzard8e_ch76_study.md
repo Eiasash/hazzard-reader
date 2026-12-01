@@ -295,7 +295,7 @@ Five-year survival is **less than 50%** for older adults with established heart 
 
 - Transitioning from an ACE inhibitor to sacubitril/valsartan requires at least a **36-hour** washout to reduce angioedema risk (<a href="?chapter=76#p1180">p1180</a>).
 
-- Spironolactone (**12.5 to 50 mg** daily) and eplerenone (**25 to 50 mg** daily) are indicated in HFrEF with NYHA class II to IV symptoms and an ejection fraction of **35% or less** (or **40% or less** after myocardial infarction) and are contraindicated at a serum creatinine of **2.5 mg/dL or higher** or preexisting hyperkalemia (<a href="?chapter=76#p1181">p1181</a>).
+- Spironolactone (**12.5 to 50 mg** daily) and eplerenone (**25 to 50 mg** daily) are indicated in heart failure with NYHA class II to IV symptoms and an ejection fraction of **35% or less**, and in heart failure with an ejection fraction of **40% or less** following myocardial infarction; they are contraindicated at a serum creatinine of **2.5 mg/dL or higher** or preexisting hyperkalemia (<a href="?chapter=76#p1181">p1181</a>).
 
 - In the overall DIG trial in HFrEF, digoxin reduced heart failure hospitalizations by **28%** without reducing overall mortality (**34.8%** with digoxin compared with **35.1%** with placebo), whereas subsequent DIG analyses suggest that low dosages achieving serum concentrations of **0.5 to 0.9 ng/mL** may be associated with improved survival and fewer all-cause hospitalizations (<a href="?chapter=76#p1182">p1182</a>).
 

@@ -239,10 +239,22 @@ body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashc
 body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) .inline-cite-group a[href] {
   font-size:1em!important;
 }
+/* A cite group never breaks inside itself ("pp." alone at a line end). A long group
+   (.cite-wrap, set by wrapInlineCitations) may break only between its parts. */
+.inline-cite-group,.inline-cite-group a[href] {white-space:nowrap!important}
+.inline-cite-group.cite-wrap,.inline-cite-group.cite-wrap a[href] {white-space:normal!important}
+.inline-cite-group .cite-token {white-space:nowrap}
 body #copy p > a.cite-line[href] {
   font-size:0.65em;padding-block:2px;
 }
+/* Study "Tested: ..." / "Source: ... Tested: ..." lines: the whole line at citation size. */
+body #copy :is(p,li).study-tested-line {font-size:0.65em}
+body #copy :is(p,li).study-tested-line :is(a[href],.inline-cite-group) {font-size:1em!important}
+body #copy :is(p,li):not(.study-tested-line) .tested-sitting {font-size:0.65em}
+/* Current-practice and figure source links: one small size for every link in the list
+   (a URL with "#page=" no longer turns one of them into an inline page cite). */
 #copy .clinical-sources a[href] {
+  font-size:0.65em;line-height:1.4;
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }
 #mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 6px;font:550 calc(13px * var(--fs,1))/1.15 var(--ui);white-space:nowrap}

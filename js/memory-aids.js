@@ -83,14 +83,26 @@ window.HazzardMemoryAids = (() => {
       if (testedItems.length) {
         const tested = document.createElement('p'); tested.className = 'memory-aid-source';
         tested.append('Tested: ');
-        testedItems.forEach((item, i) => {
-          if (i) tested.append(' · ');
-          const question = document.createElement('a');
-          question.className = 'cram-cite';
-          question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(item.questionId));
-          question.textContent = HazzardEvidence.label(item);
-          if (onStudyPage) question.addEventListener('click', () => history.replaceState({...history.state, hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}, ''));
-          tested.append(question);
+        // One sitting label per sitting: "June 2025: Q30, Q54 · 2020: Q42".
+        const bySitting = new Map();
+        for (const item of testedItems) {
+          const full = HazzardEvidence.label(item), sitting = full.replace(/\s*Q\d+$/, '');
+          if (!bySitting.has(sitting)) bySitting.set(sitting, []);
+          bySitting.get(sitting).push(item);
+        }
+        [...bySitting].forEach(([sitting, items], g) => {
+          if (g) tested.append(' · ');
+          tested.append(sitting + ': ');
+          items.forEach((item, i) => {
+            if (i) tested.append(', ');
+            const question = document.createElement('a');
+            question.className = 'cram-cite';
+            question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(item.questionId));
+            question.textContent = 'Q' + item.number;
+            question.setAttribute('aria-label', HazzardEvidence.label(item));
+            if (onStudyPage) question.addEventListener('click', () => history.replaceState({...history.state, hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}, ''));
+            tested.append(question);
+          });
         });
         section.append(tested);
       }
