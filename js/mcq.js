@@ -201,12 +201,28 @@ window.HazzardMCQ = (() => {
       if(bar)sizeActionBar(bar);
     }
   });
+  const wideActions = matchMedia('(min-width: 900px)');
   function positionActionBar(page,bar){
     const host=page.closest('#mcqViewport');
-    bar.classList.add('mcq-docked-actions');page.append(bar);
+    const question=page.querySelector('.mcq-question'),options=question?.querySelector('.mcq-options');
+    bar.classList.add('mcq-docked-actions');
+    if(wideActions.matches&&question&&options){
+      options.after(bar);
+      dockSizes.disconnect();
+      host.style.removeProperty('--actions-left');
+      host.style.removeProperty('--actions-width');
+      host.style.removeProperty('--actions-bottom');
+      host.style.removeProperty('--dock-height');
+      return;
+    }
+    page.append(bar);
     dockSizes.disconnect();dockSizes.observe(host.parentElement);dockSizes.observe(bar);
     sizeActionBar(bar);
   }
+  wideActions.addEventListener('change',()=>{
+    const bar=document.querySelector('#mcqViewport:not([hidden]) .mcq-docked-actions'),page=bar?.closest('.mcq-page');
+    if(page&&bar)positionActionBar(page,bar);
+  });
   function dockActions(host){
     const page=host.querySelector('.mcq-page'),bar=page?.querySelector('.mcq-actions,.sim-actions');
     if(!bar)return;
@@ -216,6 +232,13 @@ window.HazzardMCQ = (() => {
     const flags=page.querySelector('[data-sim="flag"]');if(flags)bar.append(flags);
     const save=page.querySelector('[data-revision="questions"]');
     if(save){const saved=save.getAttribute('aria-pressed')==='true';save.textContent=saved?'Saved':'Save';save.setAttribute('aria-label',saved?'Remove saved question':'Save question');}
+    if(page.querySelector('.mcq-options')&&!bar.querySelector('.mcq-key-hints')){
+      const isSim=bar.classList.contains('sim-actions');
+      const hasUnsure=!isSim&&!!page.querySelector('[data-mcq="unsure"]');
+      const hints=document.createElement('p');hints.className='mcq-key-hints';hints.setAttribute('aria-hidden','true');
+      hints.textContent='Keys: 1–4 answer · ←/→ or Enter move'+(isSim?' · F flag':hasUnsure?' · U unsure':'');
+      bar.append(hints);
+    }
     if(host.classList.contains('mcq-bank')){
       positionActionBar(page,bar);return;
     }
@@ -919,12 +942,12 @@ window.HazzardMCQ = (() => {
     const params=new URL(location.href).searchParams;
     const officialReview=reviewMode&&params.get('queue')==='official';
     let bankFiltersOpen=params.has('openFilters'),arrivalShown=false;
-    const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash;
+    const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash&&!history.state?.mcqView&&!history.state?.hazzardTabReturn;
     const arrivalId=bankMode&&params.get('answerHighlight');
     const directoryPick=!mockMode&&!reviewMode&&params.get('from')==='questions'&&params.has('q');
     const browsing=!mockMode&&!reviewMode&&!redoMode&&!params.has('q')&&!location.hash&&
       (params.has('browse')||!['session','sitting','practiceResume','openFilters','startPractice','focus','quick','statsFilter','saved'].some(k=>params.has(k))&&
-        (!bankMode||!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id));
+        (!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&!(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing))));
     let directoryRows=null,directoryRemember;
     function directoryURL(){
       const url=new URL(location.href);
@@ -933,6 +956,7 @@ window.HazzardMCQ = (() => {
     }
     let savedView=bankMode&&location.hash==='#saved',savedOnly=bankMode&&new URL(location.href).searchParams.get('saved')==='1';
     let sitting=params.get('sitting')||'',sessionIds=params.has('session')?[...new Set(params.get('session').split(',').filter(id=>/^mcq-[a-f0-9]{24}$/.test(id)))]:null;
+    const retrySession=sessionIds!==null&&params.get('retry')==='1';
     let quick=params.get('focus')==='weak'?'weak':['unanswered','missed','unsure'].includes(params.get('quick'))?params.get('quick'):'all',quickIds=null;
     const scoped=()=>!!sitting||sessionIds!==null||params.has('statsFilter')||savedOnly;
     const specialScope=()=>scoped()||quick!=='all';
@@ -1034,7 +1058,7 @@ window.HazzardMCQ = (() => {
       if(!loaded||!controller.active||viewport.hidden||restoringView||!(bankMode||mockMode))return;
       const screen=practiceScreen(),q=visible()[position];
       if(reviewMode)return;
-      rememberPractice(screen,{id:q?.id||null,scroll:host.scrollTop,...(mockMode?{building,articleSelected}:{}),...(['saved','saved-practice','flags','changed'].includes(screen)?{view:viewState()}:{}),...(missedOnly||redoMode?{missedIds:missedIds?[...missedIds]:null,redoIds:[...redoIds],retryAnswers:Object.fromEntries(retryAnswers)}:{})});
+      rememberPractice(screen,{id:q?.id||null,scroll:host.scrollTop,...(screen==='bank'?{quick,skipAnswered,bankFiltersOpen,sessionTopics}:{}),...(mockMode?{building,articleSelected}:{}),...(['saved','saved-practice','flags','changed'].includes(screen)?{view:viewState()}:{}),...(missedOnly||redoMode?{missedIds:missedIds?[...missedIds]:null,redoIds:[...redoIds],retryAnswers:Object.fromEntries(retryAnswers)}:{})});
     }
     function saveView(){
       if(host.querySelector('[data-unavailable-question]'))return;
@@ -1043,7 +1067,7 @@ window.HazzardMCQ = (() => {
       if(!loaded||!controller.active||viewport.hidden||restoringView||redoMode||savedView)return;
       if(sessionIds!==null){
         const cur=visible()[position];
-        try{history.replaceState({...history.state,sessionView:{sessionKey:params.get('session'),id:cur?.id||null,scroll:Math.max(0,host.scrollTop),lastAnswer}},'');}catch{}
+        try{history.replaceState({...history.state,sessionView:{sessionKey:params.get('session'),id:cur?.id||null,scroll:Math.max(0,host.scrollTop),lastAnswer,retryAnswers:retrySession?[...retryAnswers]:null}},'');}catch{}
         return;
       }
       if(savedOnly){
@@ -1056,7 +1080,7 @@ window.HazzardMCQ = (() => {
       const view=viewState();if(!view)return;
       try{
         const url=new URL(location.href);if((bankMode||directoryPick)&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
-        history.replaceState({...history.state,mcqView:{...view,missedIds:missedIds?[...missedIds]:null,retryAnswers:[...retryAnswers],lastAnswer}},'',url);
+        history.replaceState({...history.state,mcqView:{...view,quick,skipAnswered,bankFiltersOpen,sessionTopics,missedIds:missedIds?[...missedIds]:null,retryAnswers:[...retryAnswers],lastAnswer}},'',url);
         // Restoring a legacy view must not migrate or overwrite its saved bytes.
         if(bankMode&&!flagsView&&!missedOnly&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
       }catch{notice='Your progress could not be saved. Keep this page open.';}
@@ -1065,10 +1089,14 @@ window.HazzardMCQ = (() => {
       if(reviewMode||redoMode||savedOnly)return false;
       if(!validView(view))return false;
       ({filter,topic,sort,seed,missedOnly,flagsView}=view);restoredViewUnchanged=true;if(bankMode&&view.sortChosen!==true&&sort==='source')sort='shuffled';if(sort==='shuffled'&&seed===undefined)seed=newSeed();year=choicesOf(view.year);level=choicesOf(view.level);
+      if(['all','weak','unanswered','missed','unsure'].includes(view.quick))quick=view.quick;
+      if(typeof view.skipAnswered==='boolean')skipAnswered=view.skipAnswered;
+      if(typeof view.bankFiltersOpen==='boolean')bankFiltersOpen=view.bankFiltersOpen;
+      if(Array.isArray(view.sessionTopics))sessionTopics=view.sessionTopics;
       lastAnswer=view.lastAnswer||null;
       if(Array.isArray(view.missedIds))missedIds=new Set(view.missedIds.map(currentId));
       if(Array.isArray(view.retryAnswers))for(const[id,a]of view.retryAnswers)retryAnswers.set(currentId(id),a);
-      rebuildAnswered();answeredIds.delete(currentId(view.id));
+      rebuildQuick();rebuildAnswered();answeredIds.delete(currentId(view.id));
       const found=visible().findIndex(q=>q.id===currentId(view.id));position=Math.max(0,found);
       return found>=0;
     }
@@ -1174,6 +1202,204 @@ window.HazzardMCQ = (() => {
       if(q.keySource)html+='<p class="meta">'+escape(q.keySource)+'</p>';
       return html+'</details>';
     }
+    function withExamBack(href){
+      if(!href)return '';
+      const u=new URL(href,location.href);
+      if(!u.searchParams.has('examBack'))u.searchParams.set('examBack','1');
+      return u.pathname+u.search+u.hash;
+    }
+    function resolveReadingTargets(q){
+      if(!q)return null;
+      const ref=evidence.questions[q.id],practice=practicePage(q);
+      const pageUrl=p=>window.HazzardEvidence?.pageURL?HazzardEvidence.pageURL(p):('?chapter='+encodeURIComponent(p.readerChapter||p.chapter)+'&examBack=1#'+encodeURIComponent(p.anchor||(p.page?'p'+p.page:'')));
+      let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
+      const refPage=ref?.pages?.find(p=>p.available),supportPage=!refPage?ref?.supportPages?.find(p=>p.available):null,targetPage=refPage||supportPage;
+      if(targetPage){
+        readChapter=String(targetPage.readerChapter||targetPage.chapter);
+        readPage=targetPage.page;
+        readAnchor=targetPage.anchor||('p'+targetPage.page);
+        readHref=pageUrl(targetPage);
+        readLabel=(refPage?'Open book passage · p. ':'Teaching passage · p. ')+readPage;
+        isBookPage=true;
+      }else if(practice&&!practice.chapterStart){
+        readChapter=String(practice.chapter);
+        readPage=practice.page;
+        readAnchor='p'+practice.page;
+        readHref=pageUrl({chapter:readChapter,page:readPage,anchor:readAnchor});
+        readLabel='Open book passage · p. '+readPage;
+        isBookPage=true;
+      }else if(ref?.relatedTeaching?.length){
+        const t=ref.relatedTeaching[0];
+        readChapter=String(t.chapter);
+        readPage=Number(t.page||0);
+        readAnchor=t.anchor;
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1#'+encodeURIComponent(t.anchor);
+        readLabel='Teaching passage · '+t.label;
+        hasRelatedTeaching=true;
+      }else if(ref&&['title-8e','topic-8e','chapter-only'].includes(ref.status)&&ref.chapters?.[0]){
+        readChapter=String(ref.chapters[0]);
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
+        readLabel='Read chapter '+readChapter;
+        isChapterOnly=true;
+      }else if(practice&&practice.chapterStart){
+        readChapter=String(practice.chapter);
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
+        readLabel='Read chapter '+readChapter;
+        isChapterOnly=true;
+      }
+      const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
+      const studyCandidates=q.requiredCard?[]:(readChapter&&/^\d+$/.test(readChapter)?[readChapter,...assigned]:assigned);
+      let studyHref='',studyLabel='Study summary';
+      for(const c of studyCandidates){
+        if(evidence.study[c]){studyHref='?chapter='+encodeURIComponent(c+'s')+'&examBack=1';break;}
+      }
+      if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
+        readHref='?chapter=law&examBack=1';readLabel='Open law text';
+        if(!studyHref&&evidence.study.law)studyHref='?chapter=laws&examBack=1';
+      }
+      if(!studyHref&&(q.chapter==='articles'||articleIds.has(q.id)))studyHref='?chapter=articles&examBack=1';
+      return {readHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,studyHref,studyLabel};
+    }
+    function readingBarHTML(targets){
+      if(!targets||(!targets.readHref&&!targets.studyHref))return '';
+      return '<div class="mcq-explanation-reading" data-reader-metadata="reading-bar" dir="ltr" lang="en">'+
+        (targets.readHref?'<a class="mcq-ref-pill" data-standalone-link href="'+escape(targets.readHref)+'">'+escape(targets.readLabel||'Open book passage')+'</a>':'')+
+        (targets.studyHref?'<a class="mcq-ref-pill mcq-ref-study" data-standalone-link href="'+escape(targets.studyHref)+'">'+escape(targets.studyLabel||'Study summary')+'</a>':'')+
+        '</div>';
+    }
+    function decorateExplanationReferences(section,targets){
+      if(!section)return;
+      const mixed=section.querySelector('.mcq-mixed');
+      const refPara=mixed&&[...mixed.querySelectorAll('p')].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
+      if(!refPara)return;
+      refPara.classList.add('mcq-ref-bar');
+      if(targets?.readHref){
+        let link=refPara.querySelector('a.mcq-ref-link');
+        if(!link){
+          link=document.createElement('a');
+          link.className='mcq-ref-link';
+          link.setAttribute('data-standalone-link','');
+          const span=document.createElement('span');
+          span.className='mcq-ref-link-text';
+          span.append(...refPara.childNodes);
+          link.append(span);
+          refPara.prepend(link);
+        }
+        link.href=targets.readHref;
+      }
+      if(targets?.studyHref&&!refPara.querySelector('a.mcq-ref-study')){
+        const study=document.createElement('a');
+        study.className='mcq-ref-study';
+        study.setAttribute('data-standalone-link','');
+        study.dataset.readerMetadata='ref-links';
+        study.href=targets.studyHref;
+        study.textContent='Study passage';
+        refPara.append(study);
+      }
+    }
+    function enhanceCardReadingLinks(content,q){
+      const expl=content.querySelector('.mcq-explanation');
+      if(!expl)return;
+      const cardLink=content.querySelector('.mcq-citations .mcq-source-text a[data-law-source], .mcq-citations .law-question-links a');
+      const harrisonLink=content.querySelector('.mcq-citations .mcq-harrison-study a');
+      if(!cardLink&&!harrisonLink)return;
+      const currentTargets=resolveReadingTargets(q)||{};
+      const cardReadHref=cardLink?withExamBack(cardLink.getAttribute('href')):'';
+      const cardStudyHref=harrisonLink?withExamBack(harrisonLink.getAttribute('href')):'';
+      const upgraded={...currentTargets};
+      if(cardReadHref&&(!currentTargets.readHref||currentTargets.readHref==='?chapter=law&examBack=1'||currentTargets.isChapterOnly)){
+        upgraded.readHref=cardReadHref;
+        upgraded.readLabel=cardLink.dataset.lawSource?'Open cited source':(cardLink.textContent.trim()||'Open cited source');
+      }
+      if(cardStudyHref&&(!currentTargets.studyHref||currentTargets.studyHref==='?chapter=articles&examBack=1')){
+        upgraded.studyHref=cardStudyHref;
+        upgraded.studyLabel='Study summary';
+      }
+      if(!upgraded.readHref&&cardStudyHref){
+        upgraded.readHref=cardStudyHref;
+        upgraded.readLabel='Study summary';
+      }
+      let bar=expl.querySelector('.mcq-explanation-reading');
+      if(!bar&&(upgraded.readHref||upgraded.studyHref)){
+        const head=expl.querySelector('.mcq-explanation-head');
+        if(head){
+          head.insertAdjacentHTML('afterend',readingBarHTML(upgraded));
+          bar=expl.querySelector('.mcq-explanation-reading');
+        }
+      }else if(bar){
+        const readPill=bar.querySelector('a.mcq-ref-pill:not(.mcq-ref-study)');
+        if(readPill&&upgraded.readHref){readPill.href=upgraded.readHref;if(upgraded.readLabel)readPill.textContent=upgraded.readLabel;}
+        const studyPill=bar.querySelector('a.mcq-ref-study');
+        if(studyPill&&upgraded.studyHref)studyPill.href=upgraded.studyHref;
+        else if(!studyPill&&upgraded.studyHref){
+          const s=document.createElement('a');s.className='mcq-ref-pill mcq-ref-study';s.setAttribute('data-standalone-link','');s.href=upgraded.studyHref;s.textContent=upgraded.studyLabel||'Study summary';bar.append(s);
+        }
+      }
+      const existingRefLink=expl.querySelector('.mcq-ref-bar a.mcq-ref-link');
+      if(existingRefLink&&upgraded.readHref)existingRefLink.href=upgraded.readHref;
+      else decorateExplanationReferences(expl,upgraded);
+    }
+    function syncCompanionMetadata(q){
+      const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
+      if(targets&&(targets.isBookPage||targets.hasRelatedTeaching)&&targets.readChapter){
+        host.dataset.currentReadHref='?chapter='+encodeURIComponent(targets.readChapter)+'#'+encodeURIComponent(targets.readPage?'p'+targets.readPage:targets.readAnchor);
+        host.dataset.currentChapter=targets.readChapter;
+        if(targets.readPage)host.dataset.currentPage=String(targets.readPage);else delete host.dataset.currentPage;
+        if(targets.readAnchor)host.dataset.currentAnchor=targets.readAnchor;else delete host.dataset.currentAnchor;
+      }else{
+        delete host.dataset.currentReadHref;
+        delete host.dataset.currentChapter;
+        delete host.dataset.currentPage;
+        delete host.dataset.currentAnchor;
+      }
+      document.dispatchEvent(new CustomEvent('hazzard-question-change'));
+    }
+    function revealExplanationOnAnswer(){
+      const questionId=host.querySelector('[data-bank-id]')?.dataset.bankId;
+      requestAnimationFrame(()=>{
+        if(lifetime.signal.aborted||host.hidden||!host.isConnected)return;
+        if(host.querySelector('[data-bank-id]')?.dataset.bankId!==questionId)return;
+        const explanation=host.querySelector('.mcq-explanation');
+        if(!explanation)return;
+        const zoom=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
+        const hostRect=host.getBoundingClientRect();
+        let visibleTop=hostRect.top;
+        const headerEl=document.getElementById('chapterHeader');
+        if(headerEl){
+          const hr=headerEl.getBoundingClientRect();
+          if(hr.height>0&&hr.bottom>visibleTop&&hr.top<hostRect.bottom)visibleTop=Math.max(visibleTop,hr.bottom);
+        }
+        const stickyNav=host.querySelector('.mcq-page > nav.mcq-filters');
+        if(stickyNav&&getComputedStyle(stickyNav).position==='sticky'){
+          const sr=stickyNav.getBoundingClientRect();
+          if(sr.height>0&&sr.bottom>visibleTop&&sr.top<=visibleTop+2)visibleTop=Math.max(visibleTop,sr.bottom);
+        }
+        let visibleBottom=hostRect.bottom;
+        const vv=window.visualViewport;
+        if(vv)visibleBottom=Math.min(visibleBottom,vv.offsetTop+vv.height);
+        const tabs=document.getElementById('appTabs');
+        if(tabs&&!tabs.hidden&&getComputedStyle(tabs).display!=='none'){
+          const tr=tabs.getBoundingClientRect();
+          if(tr.height>0&&tr.top<visibleBottom&&tr.bottom>visibleTop)visibleBottom=Math.min(visibleBottom,tr.top);
+        }
+        const dock=host.querySelector('.mcq-docked-actions');
+        if(dock){
+          const pos=getComputedStyle(dock).position;
+          if(pos==='fixed'||pos==='sticky'){
+            const dr=dock.getBoundingClientRect();
+            if(dr.height>0&&dr.top<visibleBottom)visibleBottom=Math.min(visibleBottom,dr.top);
+          }
+        }
+        const firstContent=explanation.querySelector('.mcq-mixed > p, .mcq-mixed > h1, .mcq-mixed > h2, .mcq-mixed > h3, .mcq-mixed > ul, .mcq-mixed > ol, .mcq-mixed > div, .mcq-explanation-reading, .mcq-explanation-head')||explanation;
+        const neededBottom=firstContent.getBoundingClientRect().top+44*zoom;
+        if(neededBottom<=visibleBottom)return;
+        const neededDelta=neededBottom-visibleBottom;
+        const chosen=host.querySelector('.mcq-options .mcq-option.selected')||host.querySelector('.mcq-options .mcq-option');
+        const maxDelta=chosen?Math.max(0,chosen.getBoundingClientRect().top-(visibleTop+8*zoom)):neededDelta;
+        const delta=Math.min(neededDelta,maxDelta)/zoom;
+        if(delta>1){host.scrollTop+=delta;saveView();}
+      });
+    }
     function sync(){
       if(lifetime.signal.aborted)return;
       if(recoveringPlace&&!HazzardStorage.blockedKeys().includes(PLACE_KEY)&&readPracticePlace()){controller.active=false;HazzardRouter.go(practiceURL(),{replace:true});return;}
@@ -1232,13 +1458,15 @@ window.HazzardMCQ = (() => {
       }catch{storageError='Your answer was not saved. Keep this page open and choose Save again.';if(mockMode)paperPending=true;}
     }
     function tabView(){
+      if(browsing){directoryRemember?.();return {browsing:true,directory:history.state?.hazzardDirectory||null};}
       return {id:visible()[position]?.id,position,track,quick,filter,year,level,topic,sessionTopics,sort,seed,
-        skipAnswered,missedOnly,flagsView,savedView,savedOnly,maskSavedAnswers,building,reviewingPaper,articleSelected};
+        skipAnswered,bankFiltersOpen,missedOnly,flagsView,savedView,savedOnly,maskSavedAnswers,building,reviewingPaper,articleSelected};
     }
     function restoreTabView(v){
-      if(!v)return;
+      if(!v||v.browsing)return;
       track=activeTrack=v.track;quick=v.quick;filter=v.filter;year=v.year;level=v.level;
       topic=v.topic;sessionTopics=v.sessionTopics||null;sort=v.sort;seed=v.seed;skipAnswered=v.skipAnswered;
+      if(typeof v.bankFiltersOpen==='boolean')bankFiltersOpen=v.bankFiltersOpen;
       missedOnly=v.missedOnly;flagsView=v.flagsView;savedView=v.savedView;savedOnly=v.savedOnly;
       maskSavedAnswers=!!v.maskSavedAnswers;building=v.building;reviewingPaper=!!v.reviewingPaper;articleSelected=v.articleSelected;
       rebuildQuick();rebuildAnswered();
@@ -1246,9 +1474,9 @@ window.HazzardMCQ = (() => {
       const list=visible(),index=v.id?list.findIndex(row=>row.id===currentId(v.id)):-1;
       position=index>=0?index:Math.max(0,Math.min(v.position||0,list.length));
     }
-    const controller={active:false,tabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},sync,save,remember:()=>{flushErrorRule();saveView();},
+    const controller={active:false,tabView,restoreTabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();document.dispatchEvent(new CustomEvent('hazzard-question-change'));},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},sync,save,remember:()=>{flushErrorRule();saveView();},
       show(source){const norm=normalizeSource(source||'');if(['past','practice','all','law','articles','drill'].includes(norm)){filter=norm;position=0;history.replaceState({...history.state,mcqView:null},'');}if(!bankMode&&!mockMode)history.replaceState({...history.state,hazzardStudyMode:"questions"},'');controller.active=true;host.hidden=false;readerScroll.style.visibility='hidden';readerScroll.inert=true;onShow();if(!loaded)return load();else{const place=savedView?readPracticePlace():null;if(place?.screen==='saved')restoringView=true;rebuildAnswered();render();if(restoringView&&place)restoreScroll(place);}},
-      notes(){if(bankMode||mockMode)return;flushErrorRule();history.replaceState({...history.state,hazzardStudyMode:"notes"},'');saveView();lastAnswer=null;controller.active=false;host.hidden=true;window.HazzardAnswerHighlights?.attach(null);readerScroll.style.visibility='';readerScroll.inert=false;onNotes();}
+      notes(){if(bankMode||mockMode)return;flushErrorRule();history.replaceState({...history.state,hazzardStudyMode:"notes"},'');saveView();lastAnswer=null;controller.active=false;host.hidden=true;window.HazzardAnswerHighlights?.attach(null);readerScroll.style.visibility='';readerScroll.inert=false;onNotes();document.dispatchEvent(new CustomEvent('hazzard-question-change'));}
     };
     const search=HazzardQuestionSearch.mount({host,
       getItems:async (all,chapterQuery)=>{
@@ -1329,13 +1557,44 @@ window.HazzardMCQ = (() => {
       }catch{return '<h2>Answer looks wrong</h2><p role="alert">Answer flags could not be read; existing flags kept.</p>';}
     }
     function savedCount(){const saved=readSaved();return Object.entries(saved.questions).filter(([id,r])=>r.saved&&!retired(id)&&!excluded(id)&&!bad(id)&&!standoutHidden(id)).length;}
+    function savedList(){
+      const saved=readSaved(),byId=new Map(items.map(q=>[q.id,q]));
+      const savedQs=Object.entries(saved.questions)
+        .filter(([id,r])=>r.saved&&!retired(id)&&!excluded(id)&&!bad(id)&&!standoutHidden(id))
+        .sort((a,b)=>(b[1].at||0)-(a[1].at||0))
+        .map(([id])=>byId.get(currentId(id)))
+        .filter(q=>q&&!q.retired);
+      const savedTopics=Object.entries(saved.topics)
+        .filter(([,r])=>r.saved)
+        .sort((a,b)=>(b[1].at||0)-(a[1].at||0));
+      let html=revisionStatus();
+      if(savedQs.length){
+        html+='<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practice saved questions ('+savedQs.length+')</button></div>';
+        html+=savedQs.map(q=>{
+          const script=questionScript(q);
+          const stem=Array.from(String(q.q||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
+          const topicNames=membership(q).map(t=>topics[t]||'').filter(Boolean).join(' · ');
+          const chapterNote=/^\d+$/.test(String(q.chapter||''))?' · Ch '+q.chapter:'';
+          return '<section class="mcq-saved-row"><div class="mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+escape(stem.slice(0,180).join(''))+(stem.length>180?'…':'')+'</div><p class="meta">'+escape(sourceLabel(q))+(topicNames?' · '+escape(topicNames):'')+escape(chapterNote)+'</p><div class="mcq-saved-row-actions"><a href="?chapter=bank&amp;q='+encodeURIComponent(q.id)+'">Open</a><button type="button" class="quiet" data-revision="questions" data-revision-ids="'+escape(currentId(q.id))+'" data-revision-remove="">Remove</button></div></section>';
+        }).join('');
+      }
+      if(savedTopics.length){
+        html+='<h2>Saved topics ('+savedTopics.length+')</h2>'+savedTopics.map(([id])=>'<section class="mcq-saved-row"><div class="mcq-saved-row-actions"><button type="button" class="quiet" data-saved-topic="'+escape(id)+'">'+escape(topics[Number(id)]||'Topic '+id)+'</button><button type="button" class="quiet" data-revision="topics" data-revision-ids="'+escape(id)+'" data-revision-remove="">Remove</button></div></section>').join('');
+      }
+      if(!savedQs.length&&!savedTopics.length){
+        html+='<div class="practice-empty"><h2>No saved questions yet</h2><p class="meta">Save questions while practicing to review them here.</p><div class="practice-result-actions"><a href="?chapter=bank&amp;browse=1">Browse the question bank</a></div></div>';
+      }
+      return html;
+    }
     function flagsList(){
       const byId=new Map(items.map(q=>[q.id,q])),entries=activeFlags().sort((a,b)=>b[1].at-a[1].at);
-      return (badList(byId)+(entries.length?'<h2>Topic flags</h2>'+entries.map(([id,f])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><div class="mcq-mixed" dir="auto">'+rich(q?q.q:'Question no longer in the current bank')+'</div><p class="meta">'+escape(f.scopes.map(scopeLabel).join(' · '))+'</p><button class="quiet" data-undo-flag="'+id+'">Undo flag</button></section>';}).join(''):'')+answerFlagsList(byId))||'<p>No flagged questions.</p>';
+      const intro='<p class="meta">Bad-question, wrong-answer, and wrong-topic reports. Personal exam review flags stay inside Exam simulation.</p>';
+      const body=badList(byId)+(entries.length?'<h2>Topic flags</h2>'+entries.map(([id,f])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><div class="mcq-mixed" dir="auto">'+rich(q?q.q:'Question no longer in the current bank')+'</div><p class="meta">'+escape(f.scopes.map(scopeLabel).join(' · '))+'</p><button class="quiet" data-undo-flag="'+id+'">Undo flag</button></section>';}).join(''):'')+answerFlagsList(byId);
+      return intro+(body||'<p>No reported questions.</p>');
     }
     function paperId(q){return paper.ids.filter(id=>currentId(id)===q.id).sort((a,b)=>(paper.answers[b]?.at??-1)-(paper.answers[a]?.at??-1))[0]||q.id;}
     function badList(byId){try{const entries=Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).sort((a,b)=>b[1].at-a[1].at);if(!entries.length)return badStatus();return '<h2>Bad question ('+entries.length+')</h2>'+entries.map(([id,r])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><p dir="auto">'+escape(q?.q.slice(0,180)||id)+'</p><p class="meta">'+escape(q?sourceLabel(q):'Unavailable question')+' \u00b7 '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short'}).format(r.at)+'</p><a href="?chapter=bank&amp;q='+id+'">Open</a> <button data-bad="'+id+'">Unflag</button></section>';}).join('')+badStatus();}catch{return '<h2>Bad question</h2><p>unavailable</p>';}}
-    function stateFor(q){const saved=redoMode?(retryAnswers.get(q.id)||empty()):reviewMode?(reviewBatch?.answers[q.id]||empty()):mockMode?(paper.answers[paperId(q)]||empty()):missedOnly?(retryAnswers.get(q.id)||empty()):(savedOnly&&maskSavedAnswers)?(savedRetryAnswers.get(q.id)||empty()):(answers.get(q.id)||empty());return saved.checked&&q.sourceChecked?.changedAt&&saved.at<Date.parse(q.sourceChecked.changedAt)?{...saved,checked:false,olderVersion:true}:saved;}
+    function stateFor(q){const saved=redoMode?(retryAnswers.get(q.id)||empty()):reviewMode?(reviewBatch?.answers[q.id]||empty()):mockMode?(paper.answers[paperId(q)]||empty()):(missedOnly||retrySession)?(retryAnswers.get(q.id)||empty()):(savedOnly&&maskSavedAnswers)?(savedRetryAnswers.get(q.id)||empty()):(answers.get(q.id)||empty());return saved.checked&&q.sourceChecked?.changedAt&&saved.at<Date.parse(q.sourceChecked.changedAt)?{...saved,checked:false,olderVersion:true}:saved;}
     listen(host,'click',event=>{
       if(event.target.closest('[data-directory-back]')&&history.state?.hazzardDirectoryBack){event.preventDefault();history.back();return;}
       if(!event.target.closest('[data-review-back]'))return;
@@ -1363,7 +1622,7 @@ window.HazzardMCQ = (() => {
       if(host.hidden||!host.getClientRects().length||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable=true]')||document.querySelector('dialog[open]'))return;
       const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
       const arrow=!e.target.closest('.mcq-lab-scroll,.table-scroll');
-      const action=e.key.toLowerCase()==='u'?'unsure':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
+      const action=e.key.toLowerCase()==='u'?'unsure':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-option]')[choiceIdx]:action?host.querySelector('[data-mcq="'+action+'"]'):null;
       if(button&&!button.disabled&&button.getClientRects().length){e.preventDefault();button.click();}
     });
@@ -1430,15 +1689,16 @@ window.HazzardMCQ = (() => {
     }
     function collectionName(){
       if(savedView)return 'Saved questions';
-      if(flagsView)return 'Flagged questions';
+      if(flagsView)return 'Reported flags';
       if(missedOnly)return 'Missed questions';
       if(savedOnly)return 'Saved questions';
+      if(retrySession)return 'Today\u2019s mistakes';
       if(params.has('weakDrill'))return 'Weak-topic drill';
       if(redoMode)return 'Updated questions';
       return reviewMode?'Review':'Question bank';
     }
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
-    const statusBanners=(reviewLink=true)=>(flagToast?'<div class="mcq-flag-toast" role="status"><span>'+escape(flagToast.message)+'</span>'+(flagToast.id?'<button data-undo-flag="'+flagToast.id+'">Undo</button>':'')+'</div>':'')+(notice?'<p class="meta" role="status">'+escape(notice)+(reviewLink?' <a href="?chapter=bank#flags">Review flags</a>':'')+'</p>':'');
+    const statusBanners=(reviewLink=true)=>(flagToast?'<div class="mcq-flag-toast" role="status"><span>'+escape(flagToast.message)+'</span>'+(flagToast.id?'<button data-undo-flag="'+flagToast.id+'">Undo</button>':'')+'</div>':'')+(notice?'<p class="meta" role="status">'+escape(notice)+(reviewLink?' <a href="?chapter=bank#flags">Review reported flags</a>':'')+'</p>':'');
     function header(list){
       if(redoMode)return storageAlertHTML()+statusBanners();
       if(mockMode&&paper){
@@ -1470,11 +1730,11 @@ window.HazzardMCQ = (() => {
       }
       const collection=bankMode&&(flagsView||savedView||missedOnly);
       // Saved and weak-topic drills are a fixed set: progress instead of the bank's tabs and filters.
-      const drill=bankMode&&!collection&&(savedOnly||params.has('weakDrill'));
+      const drill=bankMode&&!collection&&(savedOnly||retrySession||params.has('weakDrill'));
       const name=collectionName(),count=savedView?savedCount():flagsView?flagCount():list.length;
-      const tab=(id,label,active)=>'<a href="'+(id==='saved'?'?tab=notebook':'?chapter=bank'+(id?'#'+id:'&amp;browse=1'))+'"'+(active?' aria-current="page"':'')+'>'+label+'</a>';
+      const tab=(id,label,active)=>'<a href="?chapter=bank'+(id?'#'+id:'&amp;browse=1')+'"'+(active?' aria-current="page"':'')+'>'+label+'</a>';
       const collectionControls=collection?'<header class="collection-head"><h1 class="practice-sr-title">'+name+'</h1><p class="meta">'+count+(count===1?' item':' items')+'</p><nav aria-label="Revision collections">'+
-        tab('missed','Missed',missedOnly&&!flagsView&&!savedView)+tab('flags','Flags',flagsView)+tab('saved','Saved',savedView)+tab('','Question bank',false)+
+        tab('missed','Missed',missedOnly&&!flagsView&&!savedView)+tab('saved','Saved',savedView)+tab('flags','Reported flags',flagsView)+tab('','Question bank',false)+
         '</nav>'+(missedOnly&&!flagsView&&!savedView?'<div class="mcq-collection-filters"><button type="button" data-mcq="missed-filters" aria-expanded="'+bankFiltersOpen+'">Filters</button></div>':'')+'</header>':'';
       if(collection&&(flagsView||savedView||!bankFiltersOpen))return storageAlertHTML()+collectionControls+statusBanners();
       const title=bankMode?collectionName():mockMode?'Mock paper'+(paper.retry?' · Retry missed':''):'Exam questions';
@@ -1484,7 +1744,7 @@ window.HazzardMCQ = (() => {
         const toggleBtn=savedOnly&&list.length?' <button type="button" class="quiet" data-mcq="toggle-saved-answers" aria-pressed="'+maskSavedAnswers+'">'+(maskSavedAnswers?'Show my answers':'Hide my answers')+'</button>':'';
         html+='<p class="meta mcq-drill-progress"><span>Question '+Math.min(position+1,list.length)+' of '+list.length+(topicsLine?' · '+escape(topicsLine):'')+'</span>'+toggleBtn+'</p>';
       }
-      if(bankMode&&!collection&&!drill)html+='<div class="mcq-view-links"><button class="quiet" data-mcq="questions" aria-pressed="true">Questions</button><button class="quiet" data-mcq="flags" aria-pressed="false">Flags ('+flagCount()+')</button><button class="quiet" data-mcq="saved" aria-pressed="false">Saved ('+savedCount()+')</button></div>';
+      if(bankMode&&!collection&&!drill)html+='<div class="mcq-view-links"><button class="quiet" data-mcq="questions" aria-pressed="true">Questions</button><button class="quiet" data-mcq="saved" aria-pressed="false">Saved ('+savedCount()+')</button><button class="quiet" data-mcq="flags" aria-pressed="false">Reported flags ('+flagCount()+')</button></div>';
       if(bankMode&&!flagsView&&!savedView){
         if(scoped()&&!drill)html+='<div class="mcq-session-controls">'+(sitting?'<strong>'+escape(HazzardEvidence.sittingLabel(sitting))+' · paper order</strong>':sessionIds!==null?'<strong>'+(params.has('weakDrill')?'Weak-topic drill':params.has('sectionPractice')?'Section practice':'Simulation practice')+' · '+sessionIds.length+' questions</strong>':'')+(sitting||sessionIds!==null?'<a href="?chapter=bank">All bank questions</a>':'')+'</div>';
         const sittings=[...new Set(items.filter(q=>q.kind==='past'&&matchesTrack(q)).map(q=>q.t))].sort().reverse();
@@ -1589,12 +1849,13 @@ window.HazzardMCQ = (() => {
       if(!hasMarks)return false;
       const wrap=host.querySelector('[data-unavailable-question] .mcq-question')||host.querySelector('[data-unavailable-question]');
       if(!wrap)return false;
-      const script=questionScript(q),order=q.o.map((_,i)=>i);
+      const script=questionScript(q),order=q.o.map((_,i)=>i),targets=resolveReadingTargets(q);
       const section=document.createElement('section');
       section.className='mcq-explanation';section.dir='auto';section.lang=questionScript({q:q.explanation}).lang;
-      section.innerHTML='<div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q);
+      section.innerHTML='<div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div>'+readingBarHTML(targets)+'<div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q);
       const backLink=wrap.querySelector(':scope > a[href]');
       if(backLink)backLink.before(section);else wrap.append(section);
+      decorateExplanationReferences(section,targets);
       window.HazzardAnswerHighlights?.attach(section,q,order);
       const selector=arrivalId?'[data-answer-highlight="'+CSS.escape(arrivalId)+'"]':'[data-answer-highlight]';
       const mark=section.querySelector(selector);
@@ -1632,7 +1893,7 @@ window.HazzardMCQ = (() => {
       requestAnimationFrame(savePracticePlace);
       // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
       if(mockMode){if(!building&&timedRun())host.dataset.timedExam=location.href;else delete host.dataset.timedExam;}
-      if(mockMode&&building){if(controller.active)onHeader?.('Mock builder',false);renderBuilder();return;}
+      if(mockMode&&building){syncCompanionMetadata(null);if(controller.active)onHeader?.('Mock builder',false);renderBuilder();return;}
       const list=visible();position=Math.min(position,reviewMode?list.length:Math.max(0,list.length-1));const q=list[position];
       const searchable=savedView?Object.values(readSaved().questions).some(record=>record.saved):flagsView?flagCount()>0:!!list.length;
       if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Mock answers':'Mock result'):'Mock paper'):null,loaded&&!reviewMode&&!redoMode&&!paper?.finished&&!timedRun()&&searchable);
@@ -1642,6 +1903,7 @@ window.HazzardMCQ = (() => {
       }
       const content=host.querySelector('.mcq-question');
       if(bankMode&&!reviewMode&&(savedView||flagsView)&&!bankStemsLoaded){
+        syncCompanionMetadata(null);
         content.innerHTML='<p role="status">Loading saved question text…</p>';
         HazzardQuestionData.catalog().then(catalog=>{
           if(turn!==bodyTurn||lifetime.signal.aborted)return;
@@ -1651,19 +1913,35 @@ window.HazzardMCQ = (() => {
         });
         return;
       }
-      if(bankMode&&savedView){HazzardRouter.go('?tab=notebook',{replace:true});return;}
-      if(!reviewMode&&bankMode&&flagsView){content.innerHTML=flagsList();return;}
+      if(!reviewMode&&bankMode&&savedView){syncCompanionMetadata(null);content.innerHTML=savedList();return;}
+      if(!reviewMode&&bankMode&&flagsView){syncCompanionMetadata(null);content.innerHTML=flagsList();return;}
       if(reviewMode&&(!q||position===list.length)){
+        syncCompanionMetadata(null);
         const moreDue=list.length?(officialReview?HazzardReview.officialDue(items):HazzardReview.catalogDue(items)).length:0;
         const moreBtn=moreDue>0?'<button type="button" class="primary" data-mcq="review-more">Review '+Math.min(HazzardReview.dailySize(),moreDue)+' more</button> ':'';
-        content.innerHTML='<div class="practice-empty"><h2>'+(!list.length?'Nothing due today':'Review complete')+'</h2>'+(moreDue>0?'<p class="meta">'+moreDue+' more due question'+(moreDue===1?'':'s')+' waiting.</p>':'')+'<div class="practice-result-actions">'+moreBtn+'<a href="?chapter=bank&amp;browse=1">Browse the question bank</a></div></div>';
+        let nextNote='',mistakesBtn='';
+        if(!list.length){
+          const nextDue=HazzardReview.nextDueDate(items,officialReview);
+          if(nextDue){
+            const tomorrow=HazzardReview.plus(HazzardReview.day(),1);
+            const label=nextDue===tomorrow?'tomorrow':nextDue.slice(8,10)+'.'+nextDue.slice(5,7)+'.'+nextDue.slice(0,4);
+            nextNote='<p class="meta">Next scheduled review: '+label+'.</p>';
+          }
+          const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
+          const todaysMistakeIds=HazzardReview.todaysMistakes(mistakesPool);
+          if(todaysMistakeIds.length){
+            mistakesBtn='<button type="button" class="primary" data-mcq="review-todays-mistakes">Review today\u2019s mistakes ('+todaysMistakeIds.length+')</button> ';
+          }
+        }
+        content.innerHTML='<div class="practice-empty"><h2>'+(!list.length?'Nothing due today':'Review complete')+'</h2>'+(moreDue>0?'<p class="meta">'+moreDue+' more due question'+(moreDue===1?'':'s')+' waiting.</p>':'')+nextNote+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'<a href="?chapter=bank&amp;browse=1">Browse the question bank</a></div></div>';
         return;
       }
-      if(redoMode&&!q){content.innerHTML='<div class="practice-empty"><h2>No updated questions left to practice</h2><a href="?practice=1">Return to Practice</a></div>';return;}
-      if(!q){content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open study notes</button>':'');return;}
-      if(mockMode&&paper.finished&&!reviewingPaper){content.innerHTML=score(list);return;}
+      if(redoMode&&!q){syncCompanionMetadata(null);content.innerHTML='<div class="practice-empty"><h2>No updated questions left to practice</h2><a href="?practice=1">Return to Practice</a></div>';return;}
+      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open study notes</button>':'');return;}
+      if(mockMode&&paper.finished&&!reviewingPaper){syncCompanionMetadata(null);content.innerHTML=score(list);return;}
       pinnedQuestionId=q.id;
       if(!HazzardQuestionData.ready(q)){
+        syncCompanionMetadata(null);
         content.innerHTML='<p role="status">Loading question...</p>';
         HazzardQuestionData.hydrate([q]).then(()=>{if(turn===bodyTurn){render(true);if(restoringView)restoreScroll(resumePlace||viewState());}}).catch(error=>{
           if(turn!==bodyTurn)return;
@@ -1671,6 +1949,8 @@ window.HazzardMCQ = (() => {
         });return;
       }
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
+      const targets=resolveReadingTargets(q);
+      syncCompanionMetadata(q);
       const state=stateFor(q),review=HazzardReview.read().items[q.id],canUndo=!reviewingPaper&&!timedRun()&&lastAnswer?.id===q.id&&(lastAnswer.kind==='unsure'||lastAnswer.at===state.at&&state.checked),accepted=q.accepted||[q.c],correct=state.checked&&accepted.includes(state.selected),script=questionScript(q),letters=script.letters,order=optionOrder(q,bankMode);content.dataset.bankId=q.id;
       const savedArrival=arrivalId&&window.HazzardAnswerHighlights.items().some(m=>m.id===arrivalId&&m.questionId===q.id);
       const paperReview=mockMode&&!!paper?.finished&&reviewingPaper;
@@ -1687,8 +1967,9 @@ window.HazzardMCQ = (() => {
         (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
         '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>'<div class="mcq-option-row'+(crossed.has(q.id,i)?' is-crossed':'')+'"><button class="mcq-option '+(state.checked&&state.selected===i?'selected ':'')+(shown&&accepted.includes(i)?'correct ':'')+(shown&&state.checked&&state.selected===i&&!correct?'wrong':'')+'" data-option="'+i+'" aria-pressed="'+(state.checked&&state.selected===i)+'" '+(lockOptions?'disabled':'')+'><span class="mcq-choice-id"><span class="mcq-letter">'+(letters[display]||String(display+1))+'</span>'+(shown&&(accepted.includes(i)||(state.checked&&state.selected===i))?'<span class="mcq-answer-mark">'+(accepted.includes(i)?'✓':'✕')+'</span>':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button><button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed.has(q.id,i)+'" aria-label="'+(crossed.has(q.id,i)?'Restore':'Cross out')+' option '+(letters[display]||String(display+1))+'" '+(lockOptions?'hidden':'')+' >'+(crossed.has(q.id,i)?'Restore':'Cross out')+'</button></div>').join('')+'</div>'+
         '<div class="mcq-actions">'+(state.checked&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!stateFor(other).checked)?'disabled':'')+'>Next unanswered</button>':'')+'<button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+((reviewMode&&!state.checked||!mockMode&&!reviewMode&&nextPosition(list)<0)?'disabled':'')+'>'+(mockMode&&position===list.length-1?(paperReview?'Back to score':'End paper'):'Next')+'</button></div>'+
-        (shown?'<p class="mcq-result '+resultClass+'" dir="'+script.dir+'" lang="'+script.lang+'" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="ltr">Options shuffled. Official paper order: answer '+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+(shown&&!redoMode?errorLogHTML(q,correct,review):'')+(timedRun()?'':citationHTML(q));
+        (shown?'<p class="mcq-result '+resultClass+'" dir="'+script.dir+'" lang="'+script.lang+'" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="ltr">Options shuffled. Official paper order: answer '+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div>'+readingBarHTML(targets)+'<div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+(shown&&!redoMode?errorLogHTML(q,correct,review):'')+(timedRun()?'':citationHTML(q));
       for(const image of content.querySelectorAll('img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to finish downloading the reader.'}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
+      decorateExplanationReferences(content.querySelector('.mcq-explanation'),targets);
       if((state.checked||savedArrival)&&!mockMode)window.HazzardAnswerHighlights?.attach(content.querySelector('.mcq-explanation'),q,order);
       if(savedArrival&&!arrivalShown){
         const mark=content.querySelector('[data-answer-highlight="'+CSS.escape(arrivalId)+'"]');
@@ -1697,7 +1978,7 @@ window.HazzardMCQ = (() => {
           setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
         });}
       }
-      if(shown)HazzardLawCards.questionLinks(content,q.id,q,mockMode);
+      if(shown)Promise.resolve(HazzardLawCards.questionLinks(content,q.id,q,mockMode)).then(()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id)enhanceCardReadingLinks(content,q);});
       dockActions(host);
       saveView();
     }
@@ -1708,7 +1989,7 @@ window.HazzardMCQ = (() => {
     function renderBuilder(){
       const filtersOpen=!!host.querySelector('.mock-extra[open]'),sourcesOpen=!!host.querySelector('.mock-sources[open]');
       const pool=builderPool(),years=[...new Set(items.filter(q=>q.kind==='past').map(q=>q.t.slice(0,4)))].sort().reverse();
-      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><h1 class="practice-sr-title">Mock builder</h1><h2>Paper length</h2><div class="mcq-filters">'+[25,50,100].map(n=>'<button type="button" data-length="'+n+'" aria-pressed="'+(settings.length===n)+'">'+n+'</button>').join('')+'</div><details class="mock-extra mock-sources"'+(sourcesOpen?' open':'')+'><summary>Question sources</summary><div class="mcq-source-choices">'+sourceChoices().map(([id,label])=>'<button data-source="'+id+'" aria-pressed="'+(id==='law'?lawSelected():id==='articles'?articleSelected:id==='drill'?drillSelected:id==='practice'?generatedSelected:settings.sources.includes(id))+'">'+label+'</button>').join('')+'</div>'+(lawSelected()?'<p class="meta mcq-law-note">'+LAW_NOTE+'</p>':'')+'</details><details class="mock-extra"'+(filtersOpen?' open':'')+'><summary>Topic and exam filters</summary><div class="mcq-bank-filters">'+selection('mock-topic',settings.topic,[['all','All topics'],...topicChoices()],'Topic')+multiSelection('mock-year',settings.year,[['all','All years'],...years.map(y=>[y,y])],'Past-exam year')+multiSelection('mock-level',settings.level,[['all','All levels'],['Subspec','Subspecialty']],'Past-exam level')+'</div></details><p class="mcq-pool-count" role="status">'+(pool.length<settings.length?'Only '+pool.length+' matching questions are available; this paper will use all '+pool.length+'.':pool.length+' matching questions · '+settings.length+' will be drawn at random.')+'</p>'+'<h2>Questions</h2><div class="mcq-filters" role="group" aria-label="Which questions">'+[['all','All'],['unanswered','Not answered yet'],['weak','Missed or unsure']].map(([id,label])=>'<button type="button" data-mock-status="'+id+'" aria-pressed="'+(mockStatus===id)+'">'+label+'</button>').join('')+'</div><h2>Timing</h2><div class="mcq-filters" role="group" aria-label="Timing">'+[['untimed','Untimed'],['timed','Exam pace · 2.4 min a question']].map(([id,label])=>'<button type="button" data-mock-timing="'+id+'" aria-pressed="'+(mockTiming===id)+'">'+label+'</button>').join('')+'</div>'+(mockTiming==='timed'?'<p class="meta">Answers and explanations show when the paper ends.</p>':'')+'<button data-mcq="start" class="primary" '+(!pool.length?'disabled':'')+'>Start paper</button>'+(paper?' <button data-mcq="resume">'+(paper.finished?'View latest result':'Resume current paper')+'</button>':'')+storageAlertHTML()+'</div>';
+      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page mock-builder"><h1 class="practice-sr-title">Mock builder</h1><h2>Paper length</h2><div class="mcq-filters">'+[25,50,100].map(n=>'<button type="button" data-length="'+n+'" aria-pressed="'+(settings.length===n)+'">'+n+'</button>').join('')+'</div><details class="mock-extra mock-sources"'+(sourcesOpen?' open':'')+'><summary>Question sources</summary><div class="mcq-source-choices">'+sourceChoices().map(([id,label])=>'<button data-source="'+id+'" aria-pressed="'+(id==='law'?lawSelected():id==='articles'?articleSelected:id==='drill'?drillSelected:id==='practice'?generatedSelected:settings.sources.includes(id))+'">'+label+'</button>').join('')+'</div>'+(lawSelected()?'<p class="meta mcq-law-note">'+LAW_NOTE+'</p>':'')+'</details><details class="mock-extra"'+(filtersOpen?' open':'')+'><summary>Topic and exam filters</summary><div class="mcq-bank-filters">'+selection('mock-topic',settings.topic,[['all','All topics'],...topicChoices()],'Topic')+multiSelection('mock-year',settings.year,[['all','All years'],...years.map(y=>[y,y])],'Past-exam year')+multiSelection('mock-level',settings.level,[['all','All levels'],['Subspec','Subspecialty']],'Past-exam level')+'</div></details><p class="mcq-pool-count" role="status">'+(pool.length<settings.length?'Only '+pool.length+' matching questions are available; this paper will use all '+pool.length+'.':pool.length+' matching questions · '+settings.length+' will be drawn at random.')+'</p>'+'<h2>Questions</h2><div class="mcq-filters" role="group" aria-label="Which questions">'+[['all','All'],['unanswered','Not answered yet'],['weak','Missed or unsure']].map(([id,label])=>'<button type="button" data-mock-status="'+id+'" aria-pressed="'+(mockStatus===id)+'">'+label+'</button>').join('')+'</div><h2>Timing</h2><div class="mcq-filters" role="group" aria-label="Timing">'+[['untimed','Untimed'],['timed','Exam pace · 2.4 min a question']].map(([id,label])=>'<button type="button" data-mock-timing="'+id+'" aria-pressed="'+(mockTiming===id)+'">'+label+'</button>').join('')+'</div>'+(mockTiming==='timed'?'<p class="meta">Answers and explanations show when the paper ends.</p>':'')+storageAlertHTML()+'<div class="mock-builder-actions"><button data-mcq="start" class="primary" '+(!pool.length?'disabled':'')+'>Start paper</button>'+(paper?'<button data-mcq="resume">'+(paper.finished?'View latest result':'Resume current paper')+'</button>':'')+'</div></div>';
     }
     function newPaper(){
       const chosen=shuffle(builderPool()).slice(0,settings.length);if(!chosen.length)return;
@@ -1718,8 +1999,9 @@ window.HazzardMCQ = (() => {
       if(mockTiming==='timed')try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE);}catch{storageError='The paper clock could not start. The paper is untimed.';}
       const builderURL=new URL(location.href);builderURL.searchParams.delete('run');builderURL.searchParams.set('n','builder');
       const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
-      if(url.href===location.href)history.replaceState(history.state,'',builderURL);
-      history.pushState({...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},'',url);
+      if(url.href===location.href){if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(builderURL,history.state,true);else history.replaceState(history.state,'',builderURL);}
+      if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(url,{...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},false);
+      else history.pushState({...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},'',url);
     }
     async function load(){
       if(busy)return;busy=true;host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="status">Loading questions…</p></div>';
@@ -1791,8 +2073,11 @@ window.HazzardMCQ = (() => {
         }
         if(mockMode&&new URL(location.href).searchParams.get('n')!=='builder'&&history.state?.mcqMockView){building=history.state.mcqMockView.building;articleSelected=history.state.mcqMockView.articleSelected;}
         let view=history.state?.mcqView;
-        const tabVisit=history.state?.hazzardTabReturn?history.state.hazzardPracticeTab:null;
-        const target=(bankMode||directoryPick)&&!reviewMode&&!tabVisit&&!(history.state?.hazzardTabReturn&&view?.id)?new URL(location.href).searchParams.get('q'):null;
+        const rawTarget=(bankMode||directoryPick)&&!reviewMode?new URL(location.href).searchParams.get('q'):null;
+        const snapMcq=history.state?.hazzardSnapshot?.mcq;
+        const snapMatchesTarget=!rawTarget||(snapMcq?.id&&currentId(snapMcq.id)===currentId(rawTarget));
+        const tabVisit=(history.state?.hazzardTabReturn?history.state.hazzardPracticeTab:null)||(snapMcq&&!snapMcq.browsing&&snapMatchesTarget?snapMcq:null);
+        const target=(bankMode||directoryPick)&&!reviewMode&&!tabVisit&&!(history.state?.hazzardTabReturn&&view?.id)?rawTarget:null;
         if(bankMode&&!reviewMode&&!redoMode&&!specialScope()&&!freshCollection&&!location.hash){
           // The browser may restore a question URL before its history entry.
           // Reuse its saved view only when it belongs to this exact question.
@@ -1813,6 +2098,12 @@ window.HazzardMCQ = (() => {
         if(!samePlace&&(redoMode||explicitMissed||freshCollection))crossed.clear();
         if(samePlace){
           if(resumePlace.screen==='missed'){try{view=JSON.parse(localStorage.getItem(VIEW_KEY));}catch{view=null;}}
+          if(resumePlace.screen==='bank'){
+            if(['all','weak','unanswered','missed','unsure'].includes(resumePlace.quick))quick=resumePlace.quick;
+            if(typeof resumePlace.skipAnswered==='boolean')skipAnswered=resumePlace.skipAnswered;
+            if(typeof resumePlace.bankFiltersOpen==='boolean')bankFiltersOpen=resumePlace.bankFiltersOpen;
+            if(Array.isArray(resumePlace.sessionTopics))sessionTopics=resumePlace.sessionTopics;
+          }
           if(resumePlace.view&&!reviewMode&&!redoMode)view=resumePlace.view;
           if(redoMode&&resumePlace.redoIds)redoIds=new Set(resumePlace.redoIds.map(currentId));
           if(resumePlace.missedIds)missedIds=new Set(resumePlace.missedIds.map(currentId));
@@ -1860,6 +2151,7 @@ window.HazzardMCQ = (() => {
         if(sessionViewState?.id){
           const n=visible().findIndex(q=>q.id===currentId(sessionViewState.id));
           if(n>=0){position=n;lastAnswer=sessionViewState.lastAnswer||null;}
+          if(retrySession&&Array.isArray(sessionViewState.retryAnswers))for(const [id,a] of sessionViewState.retryAnswers)retryAnswers.set(currentId(id),a);
         }
         restoreTabView(tabVisit);
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
@@ -1880,12 +2172,14 @@ window.HazzardMCQ = (() => {
         }
         else{
           const rv=reviewMode?history.state?.reviewView:null;
+          const hasSnapScroll=snapMcq&&!snapMcq.browsing&&snapMatchesTarget&&Number.isFinite(snapMcq.scrollTop);
           if(rv&&visible()[position]?.id===rv.id){lastAnswer=rv.lastAnswer||null;restoringView=true;}
           if(sessionViewState&&Number.isFinite(sessionViewState.scroll))restoringView=true;
           if(savedDrillState&&Number.isFinite(savedDrillState.scroll))restoringView=true;
-          if(samePlace)restoringView=true;
+          if(samePlace||hasSnapScroll)restoringView=true;
           render();
-          if(samePlace)restoreScroll(resumePlace);
+          if(hasSnapScroll)restoreScroll({scroll:snapMcq.scrollTop});
+          else if(samePlace)restoreScroll(resumePlace);
           else if(restored)restoreScroll(view);
           else if(restoringView&&rv)restoreScroll(rv);
           else if(restoringView&&sessionViewState&&Number.isFinite(sessionViewState.scroll))restoreScroll(sessionViewState);
@@ -1894,7 +2188,7 @@ window.HazzardMCQ = (() => {
       }catch(error){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(error.message||'Questions could not be loaded.')+'</p><button data-mcq="load">Reload questions</button>'+(!bankMode&&!mockMode?' <button data-mcq="notes">'+(readOnlyChapter?'Read':'Study')+'</button>':'')+'</div>';}
       finally{busy=false;}
     }
-    function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(missedOnly)retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
+    function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(missedOnly||retrySession)retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
     listen(host,'scroll',()=>{clearTimeout(viewTimer);viewTimer=setTimeout(saveView,200);},{passive:true});
     listen(host,'toggle',event=>{
       const errLog=event.target.dataset?.errorLog;
@@ -1954,10 +2248,10 @@ window.HazzardMCQ = (() => {
       position=0;render();saveView();host.scrollTop=0;
     });
     listen(host,'click',event=>{
-      const link=event.target.closest('.mcq-citations a[href]');
+      const link=event.target.closest('.mcq-citations a[href], .mcq-explanation a[href]');
       if(link&&host.contains(link)){
         const url=new URL(link.href,location.href),ch=url.searchParams.get('chapter');
-        if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();openPreview(url.href,host,link);return;}
+        if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();saveView();save();openPreview(url.href,host,link);return;}
       }
       const button=event.target.closest('button');if(!button||!host.contains(button)||button.disabled)return;
       const action=button.dataset.mcq;
@@ -1990,14 +2284,20 @@ window.HazzardMCQ = (() => {
         render();host.scrollTop=0;
         return;
       }
+      if(action==='review-todays-mistakes'&&reviewMode){
+        flushErrorRule();pinnedQuestionId=null;crossed.clear();
+        const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
+        const mistakeIds=HazzardReview.todaysMistakes(mistakesPool);
+        if(mistakeIds.length)HazzardRouter.go(sessionURL(mistakeIds)+'&retry=1');
+        return;
+      }
       restoredViewUnchanged=false;
       if(['flags','questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;clearFlagToast();}
       if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&button.dataset.page===undefined&&!['undo','unsure','save'].includes(action))lastAnswer=null;
       if(action==='missed-filters'){bankFiltersOpen=!bankFiltersOpen;render();host.querySelector('[data-mcq="missed-filters"]')?.focus({preventScroll:true});return;}
       if(action==='notes'){controller.notes();return;}if(action==='retry-body'){render();return;}
       if(action==='load'){load();return;}if(action==='save'){save();render();return;}
-      if(action==='saved'){flushErrorRule();HazzardRouter.go('?tab=notebook');return;}
-      if(['flags','questions'].includes(action)){flagsView=action==='flags';savedView=action==='saved';if(action==='questions'){savedOnly=false;rebuildAnswered();}const url=new URL(location.href);url.hash=savedView?'saved':flagsView?'flags':'';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
+      if(['flags','questions','saved'].includes(action)){flagsView=action==='flags';savedView=action==='saved';missedOnly=false;if(action==='questions'){savedOnly=false;rebuildAnswered();}const url=new URL(location.href);url.hash=savedView?'saved':flagsView?'flags':'';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
       if(action==='practice-saved'){savedOnly=true;savedView=flagsView=missedOnly=false;track=activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];quick='all';quickIds=null;sort='source';position=0;const url=new URL(location.href);url.hash='';url.searchParams.delete('q');url.searchParams.set('saved','1');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
       if(button.dataset.savedTopic!==undefined){savedOnly=savedView=flagsView=missedOnly=false;filter='all';sessionTopics=null;topic=[button.dataset.savedTopic];year=[];level=[];position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';url.searchParams.delete('saved');url.searchParams.delete('q');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
       if(button.dataset.unflagAnswer){changeAnswerFlag(button.dataset.unflagAnswer,Number(button.dataset.flagAt));return;}
@@ -2024,9 +2324,13 @@ window.HazzardMCQ = (() => {
         const builderURL=new URL(location.href);builderURL.searchParams.delete('run');builderURL.searchParams.set('n','builder');
         const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
         if(!paper.finished){
-          if(url.href===location.href)history.replaceState(history.state,'',builderURL);
-          history.pushState({...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},'',url);
-        }else history.replaceState({...history.state,mcqReviewingPaper:false},'',url);
+          if(url.href===location.href){if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(builderURL,history.state,true);else history.replaceState(history.state,'',builderURL);}
+          if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(url,{...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},false);
+          else history.pushState({...history.state,hazzardPreviousURL:builderURL.href,mcqReviewingPaper:false},'',url);
+        }else{
+          if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(url,{...history.state,mcqReviewingPaper:false},true);
+          else history.replaceState({...history.state,mcqReviewingPaper:false},'',url);
+        }
         render();host.scrollTop=0;return;
       }
       if(button.dataset.filter){pinnedQuestionId=null;flushErrorRule();filter=button.dataset.filter;position=0;render();host.scrollTop=0;return;}
@@ -2039,7 +2343,7 @@ window.HazzardMCQ = (() => {
       if(button.dataset.page){
         const ref=evidence.questions[q.id],locations=ref?[...ref.pages,...(ref.supportPages||[])]:[];
         const p=locations.find(source=>source.page===Number(button.dataset.page)&&source.available)||practicePage(q);
-        if(p){flushErrorRule();saveView();const url=new URL(location.href);url.search='';url.searchParams.set('chapter',p.readerChapter||p.chapter);url.searchParams.set('examBack','1');url.hash=p.anchor||'p'+p.page;openPreview(url.href,host,button);}
+        if(p){flushErrorRule();saveView();save();const url=new URL(location.href);url.search='';url.searchParams.set('chapter',p.readerChapter||p.chapter);url.searchParams.set('examBack','1');url.hash=p.anchor||'p'+p.page;openPreview(url.href,host,button);}
         return;
       }
       if(action==='generated-flag'&&generated(q)){
@@ -2076,7 +2380,7 @@ window.HazzardMCQ = (() => {
         try{HazzardReview.set(q.id,undo.previousReview);if(reviewMode){if(undo.previousBatchAnswer)reviewBatch.answers[q.id]=undo.previousBatchAnswer;else delete reviewBatch.answers[q.id];HazzardReview.rememberToday(reviewBatch);}}catch{storageError='Review Undo could not be saved.';render();return;}
         const restored={...(undo.previousAnswer||empty()),at};
         pendingLogs.delete(q.id);if(undo.log)pendingUndos.set(q.id,undo.log);answers.set(q.id,restored);pending.set(q.id,restored);
-        if(missedOnly){if(undo.previousRetry)retryAnswers.set(q.id,undo.previousRetry);else retryAnswers.delete(q.id);}
+        if(missedOnly||retrySession){if(undo.previousRetry)retryAnswers.set(q.id,undo.previousRetry);else retryAnswers.delete(q.id);}
         if(mockMode){if(undo.previousPaperAnswer)paper.answers[undo.paperId]={...undo.previousPaperAnswer,at};else delete paper.answers[undo.paperId];position=undo.position;paper.finished=undo.finished;paperPending=true;}
         save();lastAnswer=null;render();host.querySelector('[data-option="0"]')?.focus({preventScroll:true});return;
       }
@@ -2151,6 +2455,7 @@ window.HazzardMCQ = (() => {
         savedRetryAnswers.set(q.id,retryState);
         const y=host.scrollTop;render();host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
+        revealExplanationOnAnswer();
         return;
       }
       const accepted=q.accepted||[q.c],isCorrect=accepted.includes(chosenIndex);
@@ -2171,7 +2476,9 @@ window.HazzardMCQ = (() => {
         }
         if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);
         answers.set(q.id,nextState);retryAnswers.set(q.id,nextState);appendLog(log);
-        render();HazzardChanged.refresh();host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});return;
+        const y=host.scrollTop;render();host.scrollTop=y;HazzardChanged.refresh();host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
+        revealExplanationOnAnswer();
+        return;
       }
       let baseStore,previousAnswer,previousReview;
       const rawStore=localStorage.getItem(KEY),rawReview=localStorage.getItem(HazzardReview.KEY),rawPaper=mockMode?localStorage.getItem(PAPER_KEY):null;
@@ -2212,12 +2519,13 @@ window.HazzardMCQ = (() => {
       }
       if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);
       answers.set(q.id,nextState);
-      if(missedOnly)retryAnswers.set(q.id,nextState);
+      if(missedOnly||retrySession)retryAnswers.set(q.id,nextState);
       if(savedOnly&&maskSavedAnswers)savedRetryAnswers.set(q.id,nextState);
       appendLog(log);
       if(reviewMode){reviewBatch.answers[q.id]=nextState;HazzardReview.rememberToday(reviewBatch);}
       lastAnswer={...undo,at:nextState.at,log};const y=host.scrollTop;render();host.scrollTop=y;
       host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
+      revealExplanationOnAnswer();
     });
     listen(window,'hazzard-practice-settings-change',()=>{({generatedSelected,drillSelected}=readSettings());if(loaded){if(hiddenTarget&&!standoutHidden(hiddenTarget)){const id=hiddenTarget;hiddenTarget=null;notice='';jump(id);}else{const y=host.scrollTop;render();host.scrollTop=y;}}});
     listen(window,'hazzard-option-order-change',()=>{if(loaded&&controller.active){const y=host.scrollTop;render();host.scrollTop=y;}});
@@ -2257,7 +2565,7 @@ window.HazzardAnswerHighlights = (() => {
   function regionIndex(root,region,optionIndex){
     if(region==='option'&&!root.querySelector('.mcq-option-explanation[data-option-index="'+optionIndex+'"] .mcq-option-reason'))return null;
     const ix=bridge().textIndex(root,n=>{
-      if(n.parentElement.closest('.mcq-source-note,.mcq-explanation-icon,[data-answer-heading],[data-prior-excerpt]'))return false;
+      if(n.parentElement.closest('.mcq-source-note,.mcq-explanation-icon,[data-answer-heading],[data-prior-excerpt],[data-reader-metadata]'))return false;
       const block=n.parentElement.closest('.mcq-option-explanation');
       return region==='option'?!!block&&Number(block.dataset.optionIndex)===optionIndex&&!!n.parentElement.closest('.mcq-option-reason'):!block;
     });
@@ -2384,44 +2692,49 @@ window.HazzardAnswerHighlights = (() => {
     }
     return points;
   }
-  function changeRegion(value,mark,colour,erase=false){
+  function changeRegion(value,mark,colour){
     const source=indexedRegions(canonicalRoot(current.q),current.q),hit=locatePassage(current.q,source,mark);
-    if(!hit)return false;
-    const {start,end,option}=hit,text=source.find(r=>r.option===option).ix.s,items=[];
+    if(!hit)return {changed:false};
+    const {start,end,option}=hit,regionIx=source.find(r=>r.option===option).ix,text=regionIx.s,items=[];
     for(const [id,item] of Object.entries(value.items)){
       if(item.removed||item.questionId!==mark.questionId)continue;
       const found=locatePassage(current.q,source,item);
       if(found&&found.option===option)items.push({id,mark:item,start:found.start,end:found.end});
     }
-    const plan=planHighlightStroke(text,start,end,items),now=Date.now();
-    for(const hit of plan.hits)value.items[hit.id]={...hit.mark,removed:true,updatedAt:Math.max(now,hit.mark.updatedAt+1)};
+    const plan=planHighlightStroke(text,start,end,items,{colour,numbered:Boolean(mark.number),sameBlock:sameBlockForIndex(regionIx)}),now=Date.now();
+    if(plan.noChange){
+      if(plan.openItem){
+        const choices=(plan.choices||[plan.openItem]).map(i=>['answer',i.id]);
+        return {changed:false,open:plan.openItem.id,choices};
+      }
+      return {changed:false};
+    }
+    for(const item of plan.consumed)value.items[item.id]={...item.mark,removed:true,updatedAt:Math.max(now,item.mark.updatedAt+1)};
     function put(left,right,fields,id='a'+crypto.randomUUID()){
       const {optionIndex:previousOption,...rest}=fields;
       value.items[id]={...rest,questionId:mark.questionId,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
         text:text.slice(left,right),prefix:text.slice(Math.max(0,left-48),left),suffix:text.slice(right,right+48),
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
+      return id;
     }
-    for(const piece of plan.pieces){
-      put(piece.start,piece.end,piece.inherit?piece.source.mark:{colour:piece.source.mark.colour},piece.inherit?piece.source.id:undefined);
+    let pts=null,regionOffset=0;
+    if(mark.number){
+      pts=questionPoints(value);
+      for(const opt of [null,...current.order]){if(opt===option)break;const r=source.find(x=>x.option===opt)?.ix;if(r)regionOffset+=r.s.length+1;}
     }
-    if(!erase&&plan.paint){
-      const fields={colour},notes=[...new Set(plan.consumed.map(i=>i.mark.note).filter(Boolean))];
-      if(notes.length)fields.note=notes.join('\n');
-      const consumedPoint=plan.consumed.find(i=>i.mark.number)?.mark;
-      if(consumedPoint){fields.number=consumedPoint.number;if(consumedPoint.restart)fields.restart=true;}
-      else if(mark.number){
-        const pts=questionPoints(value);
-        let regionOffset=0;
-        for(const opt of [null,...current.order]){if(opt===option)break;const r=source.find(x=>x.option===opt)?.ix;if(r)regionOffset+=r.s.length+1;}
-        fields.number=nextPointNumber(pts,regionOffset+start,regionOffset+end);
-      }
-      put(start,end,fields);
+    for(const piece of plan.create){
+      const fields={colour};
+      if(piece.notes.length)fields.note=piece.notes.join('\n');
+      if(mark.number)fields.number=nextPointNumber(pts,regionOffset+piece.start,regionOffset+piece.end);
+      const id=put(piece.start,piece.end,fields);
+      if(mark.number)pts.push({id,mark:value.items[id],start:regionOffset+piece.start,end:regionOffset+piece.end});
     }
-    return true;
+    return {changed:true};
   }
   function saveSelection(colour,mark){
     if(!mark||!available()||mark.questionId!==current.q.id)return false;
-    const value=read(),before=structuredClone(value.items);if(!changeRegion(value,mark,colour))return false;
+    const value=read(),before=structuredClone(value.items),res=changeRegion(value,mark,colour);
+    if(!res?.changed)return res?.open?{open:res.open,choices:res.choices}:false;
     write(value);return undoAnswerChange(before,value);
   }
   function attach(root,q,order){
@@ -2512,7 +2825,7 @@ window.HazzardAnswerHighlights = (() => {
       value.items[id]=next;
       write(value);return before?undoAnswerChange(before,value):null;
     }
-    if(!changeRegion(value,mark,mark.colour,true))value.items[id]={...mark,removed:true,updatedAt:Math.max(Date.now(),mark.updatedAt+1)};
+    value.items[id]={...mark,removed:true,updatedAt:Math.max(Date.now(),mark.updatedAt+1)};
     write(value);return undoAnswerChange(before,value);
   }
   function restartAtOne(id,original){

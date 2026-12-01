@@ -53,3 +53,13 @@
   #chapterHeader .library-header{gap:6px}
   #chapterHeader .library-header #drugSearch{padding-inline:6px;font-size:var(--type-control)}
 }
+.drug-destinations{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:calc(4px * var(--fs,1));padding:calc(2px * var(--fs,1)) 0}
+.drug-dest-pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-inline-size:0;padding:calc(4px * var(--fs,1)) calc(4px * var(--fs,1));border:1px solid var(--accent);border-radius:calc(12px * var(--fs,1));background:var(--accent-soft);color:var(--accent);font:600 calc(11.5px * var(--fs,1))/1.15 var(--ui);text-align:center;white-space:normal}
+#copy.drug-index details.drug-links{margin:0;padding:0}
+#copy.drug-index .drug-body ul{padding-inline-start:0}
+.drug-body details[data-drug-section="chapter"]:has(.drug-more-passages[aria-expanded="false"]) .drug-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:calc(4px * var(--fs,1))}
+.drug-body details[data-drug-section="chapter"]:has(.drug-more-passages[aria-expanded="false"]) li{margin-bottom:calc(4px * var(--fs,1))}
+.drug-body .drug-links>summary{padding:calc(6px * var(--fs,1)) 0}
+.drug-more-passages{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-inline-size:44px;margin:calc(2px * var(--fs,1)) 0 calc(6px * var(--fs,1));padding:calc(4px * var(--fs,1)) calc(10px * var(--fs,1));border:1px solid var(--control);border-radius:calc(8px * var(--fs,1));background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.2 var(--ui)}
+.drug-body .drug-links>summary{scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
+.drug-body details[data-drug-section]{scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
