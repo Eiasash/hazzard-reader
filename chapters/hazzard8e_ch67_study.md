@@ -46,14 +46,6 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Idiopathic pulmonary fibrosis.** Distinguish disease-modifying treatment of fibrosis from relief of distress. Antifibrotics can slow functional decline. Assess cough, breathlessness, planning and caregiver support from diagnosis and involve a specialist palliative team if needs exceed the usual team's resources. [NICE QS79, pp. 19–21](?chapter=67#ch67-ipf).
 
-## Israeli context — דמנציה, הזנה והקלה על סבל
-
-**את מי הגדיר החוק?** קביעה של חולה הנוטה למות דורשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים גם אם יינתן טיפול. בשלב הסופי נדרשים גם כשל של כמה מערכות חיוניות ותוחלת חיים של עד שבועיים. דמנציה כשלעצמה אינה מספיקה לקביעה. המלצות המותב עוסקות בחולה עם קיהיון שהוגדר כך לפי החוק. [חוק החולה הנוטה למות, סעיף 8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [המלצות המותב, עמ׳ 1–2](https://www.gov.il/he/pages/peg-dementia).
-
-**בחירת דרך ההאכלה.** המותב מעדיף האכלה פומית כל עוד היא מתאימה מבחינה רפואית ותזונתית. מערבים קלינאית תקשורת ותזונאית, מתאימים את מרקם המזון ומאפשרים זמן להאכלה זהירה. כאשר לא ניתן להאכיל ולהשקות דרך הפה במידה הראויה חולה עם קיהיון הנוטה למות, המותב מנחה לספק מזון ונוזלים בדרך המתאימה למצב, לרבות השלמת נוזלים בעירוי, הזנה בזונדה או ב־PEG (percutaneous endoscopic gastrostomy) (עמ׳ 6, סעיף ח). אם נדרשת דרך הזנה ממושכת והיא אפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה משיקולי נוחות. זונדה זמנית עשויה להתאים עד לקבלת החלטה. המותב ממליץ להימנע מהתקנת PEG בזמן מחלה חריפה בחולה זה ובשלב הסופי. הרופא האחראי מתעד את ההחלטה ואת נימוקיה. [החלטות א–י, עמ׳ 5–6](https://www.gov.il/he/pages/peg-dementia).
-
-**השלב הסופי וטיפול מקל.** בחולה הנוטה למות שאינו כשיר, סובל סבל משמעותי ונקבע לפי החוק שאינו רוצה בהארכת חייו, סעיף 16 מבחין בין טיפול במחלה חשוכת המרפא לבין טיפול נלווה. כל עוד לא הוגדר בשלב הסופי, אין להימנע מטיפול נלווה, ובכללו מזון ונוזלים גם באמצעים מלאכותיים. אם הוגדר בשלב הסופי ומתקיימים אותם תנאים, סעיף 17 מורה להימנע בהתאם לרצונו גם מטיפול נלווה, למעט נוזלים. יש להמשיך מתן נוזלים גם באמצעים מלאכותיים, אלא אם הרופא האחראי קבע שהנוזלים גורמים סבל או נזק. סעיף 23 מחייב לעשות ככל האפשר להקל על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 16(ב), 17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
-
 ## Hospice, frailty and care for the whole person
 
 **Primary and specialist care.** Any clinician can treat common symptoms, coordinate care, discuss future decisions and support caregivers. Complex or refractory needs justify interprofessional specialist involvement. Services can include medications for the terminal illness, equipment, respite and bereavement support (pp1045–1047).
@@ -127,6 +119,24 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 <details><summary>Answer</summary>Give a time range or best-case, worst-case and most common scenarios; support emotional reactions with empathy and therapeutic silence. (p. 1052)</details>
 
+## Past-paper questions on this chapter
+
+- [June 2023 Q23 — mcq-795f2687afa4d5918ddb65de](?chapter=bank&q=mcq-795f2687afa4d5918ddb65de)
+- [June 2026 Q62 — mcq-4ec2512c26a7775166980a4b](?chapter=bank&q=mcq-4ec2512c26a7775166980a4b)
+- [June 2025 Q38 — mcq-caa086c8705cdeb3606c5536](?chapter=bank&q=mcq-caa086c8705cdeb3606c5536)
+- [June 2025 Q63 — mcq-8b2cfa55422f88f802142d29](?chapter=bank&q=mcq-8b2cfa55422f88f802142d29)
+- [2020 Q70 · Israeli feeding recommendations](?chapter=bank&q=mcq-e30d5b23a9f65b0c495739e2)
+- [December 2021 Q96 · physical symptoms in advanced dementia](?chapter=bank&q=mcq-a7281baa9e47a1ae8a80819e)
+- [June 2022 Q10 · idiopathic pulmonary fibrosis](?chapter=bank&q=mcq-541d754d4b0be259fbc19247)
+
+## Israeli context — דמנציה, הזנה והקלה על סבל
+
+**את מי הגדיר החוק?** קביעה של חולה הנוטה למות דורשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים גם אם יינתן טיפול. בשלב הסופי נדרשים גם כשל של כמה מערכות חיוניות ותוחלת חיים של עד שבועיים. דמנציה כשלעצמה אינה מספיקה לקביעה. המלצות המותב עוסקות בחולה עם קיהיון שהוגדר כך לפי החוק. [חוק החולה הנוטה למות, סעיף 8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [המלצות המותב, עמ׳ 1–2](https://www.gov.il/he/pages/peg-dementia).
+
+**בחירת דרך ההאכלה.** המותב מעדיף האכלה פומית כל עוד היא מתאימה מבחינה רפואית ותזונתית. מערבים קלינאית תקשורת ותזונאית, מתאימים את מרקם המזון ומאפשרים זמן להאכלה זהירה. כאשר לא ניתן להאכיל ולהשקות דרך הפה במידה הראויה חולה עם קיהיון הנוטה למות, המותב מנחה לספק מזון ונוזלים בדרך המתאימה למצב, לרבות השלמת נוזלים בעירוי, הזנה בזונדה או ב־PEG (percutaneous endoscopic gastrostomy) (עמ׳ 6, סעיף ח). אם נדרשת דרך הזנה ממושכת והיא אפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה משיקולי נוחות. זונדה זמנית עשויה להתאים עד לקבלת החלטה. המותב ממליץ להימנע מהתקנת PEG בזמן מחלה חריפה בחולה זה ובשלב הסופי. הרופא האחראי מתעד את ההחלטה ואת נימוקיה. [החלטות א–י, עמ׳ 5–6](https://www.gov.il/he/pages/peg-dementia).
+
+**השלב הסופי וטיפול מקל.** בחולה הנוטה למות שאינו כשיר, סובל סבל משמעותי ונקבע לפי החוק שאינו רוצה בהארכת חייו, סעיף 16 מבחין בין טיפול במחלה חשוכת המרפא לבין טיפול נלווה. כל עוד לא הוגדר בשלב הסופי, אין להימנע מטיפול נלווה, ובכללו מזון ונוזלים גם באמצעים מלאכותיים. אם הוגדר בשלב הסופי ומתקיימים אותם תנאים, סעיף 17 מורה להימנע בהתאם לרצונו גם מטיפול נלווה, למעט נוזלים. יש להמשיך מתן נוזלים גם באמצעים מלאכותיים, אלא אם הרופא האחראי קבע שהנוזלים גורמים סבל או נזק. סעיף 23 מחייב לעשות ככל האפשר להקל על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 16(ב), 17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
+
 ## המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: התקנת PEG בחולה עם קיהיון הנוטה למות — not from Hazzard
 
 *מקור מחוץ להזארד (not from Hazzard) — משרד הבריאות, מינהל הרפואה, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות מיום **11.8.2016** (ז׳ אב תשע״ו): PEG לחולה עם קיהיון [דמנציה, שיטיון] שהוא נוטה למות (עמ׳ 1–6, החלטות א׳–י׳), וחוק החולה הנוטה למות, התשס״ו-2005 (סעיפים 2, 8, 16(ב), 17).*
@@ -154,13 +164,3 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 - **איסור מוחלט על התקנת PEG (החלטה ט׳):** **בכל מקרה אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה עם קיהיון בשלב הסופי כהגדרתו בחוק**, משום שהוכח שהפעולה מסכנת את חייו (עמ׳ 6).
 
 שאלות בחינה מקושרות: [2020 שאלה 70](?chapter=bank&q=mcq-e30d5b23a9f65b0c495739e2)
-
-## Past-paper questions on this chapter
-
-- [June 2023 Q23 — mcq-795f2687afa4d5918ddb65de](?chapter=bank&q=mcq-795f2687afa4d5918ddb65de)
-- [June 2026 Q62 — mcq-4ec2512c26a7775166980a4b](?chapter=bank&q=mcq-4ec2512c26a7775166980a4b)
-- [June 2025 Q38 — mcq-caa086c8705cdeb3606c5536](?chapter=bank&q=mcq-caa086c8705cdeb3606c5536)
-- [June 2025 Q63 — mcq-8b2cfa55422f88f802142d29](?chapter=bank&q=mcq-8b2cfa55422f88f802142d29)
-- [2020 Q70 · Israeli feeding recommendations](?chapter=bank&q=mcq-e30d5b23a9f65b0c495739e2)
-- [December 2021 Q96 · physical symptoms in advanced dementia](?chapter=bank&q=mcq-a7281baa9e47a1ae8a80819e)
-- [June 2022 Q10 · idiopathic pulmonary fibrosis](?chapter=bank&q=mcq-541d754d4b0be259fbc19247)

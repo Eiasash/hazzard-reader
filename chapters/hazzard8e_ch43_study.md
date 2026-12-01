@@ -102,6 +102,18 @@ In residential aged care facilities, single-component interventions have general
 
 Hazzard reports no significant reduction in **fractures (n = 5,451)** or **serious fall injuries (n = 9,803)** in two primary-care trials (<a href="?chapter=43#p641">p641</a>). *[sic — the primary reports give the reverse enrollment figures: PreFIT, 9,803 participants (fractures); STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders), 5,451 (serious fall injuries).]* Direct delivery and uptake of the intervention may matter when implementing prevention through existing services. [PreFIT](https://doi.org/10.1056/NEJMoa2001500) · [STRIDE](https://doi.org/10.1056/NEJMoa2002183).
 
+### Geriatric Rehabilitation Principles (Swanson & Robinson, 2020) — not from Hazzard
+
+*Not from Hazzard — Source: Swanson R, Robinson KM. Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease. Med Clin North Am 2020;104:327–343 (p. 327; only the opening preview page is held locally, while pages 328–343 are not held).*
+
+Geriatric rehabilitation applies and expands standard rehabilitation tools and strategies to adults who have reached old age, defined chronologically as **age 60 years and older** (p. 327). Normal aging involves a synergistic decline of anatomic and physiologic reserve across organ systems that begins during the **fourth decade** of life, can progress to frailty over subsequent decades, and is amplified by deconditioning (p. 327).
+
+The resulting disability burden is substantial: **22%** of older women and **15%** of older men depend on caregivers to perform basic self-care and mobility tasks, and **45.3%** of adults aged **75 years and older** are functionally disabled (p. 327).
+
+Geriatric rehabilitation uses a multidisciplinary model of assessment and treatment aimed at maximizing self-care, mobility, and communication. Uncomplicated conditions with minimal functional disability may be managed effectively by a single discipline, whereas increasing clinical complexity requires a multidisciplinary team (p. 327). Aging-related gait and balance disorders that raise fall risk can be compensated with exercise interventions, durable medical equipment, and environmental modifications, and caregiver training is an essential component of geriatric rehabilitation (p. 327). (Neuropathic sensory-ataxic gait and visual compensation by watching the feet are taught in the Risk factors section above, <a href="?chapter=43#p635">p635</a>–<a href="?chapter=43#p636">636</a>.)
+
+Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
+
 ## Key numbers
 
 - Prospective studies in residential aged care facilities report fall incidence rates between **30% and 56%** (<a href="?chapter=43#p633">p633</a>).
@@ -125,18 +137,6 @@ Hazzard reports no significant reduction in **fractures (n = 5,451)** or **serio
 משרד הבריאות השיק את התוכנית הלאומית למניעת נפילות בשנת 2017. בקהילה האיתור מתחיל בבירור על נפילות קודמות, קושי בהליכה והפרעה בשיווי המשקל. התוכנית כוללת בירור גורמי סיכון אישיים ובהם טיפול תרופתי, ביקורי בית לבדיקת בטיחות ושירותי שיקום לאחר נפילה. [משרד הבריאות, ״התוכנית הלאומית למניעת נפילות״, סעיף ״יישום התכנית למניעת נפילות״, 20.11.2025](https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/national-program/)
 
 אצל מי שנפל בדרך לשירותים בלילה, בודקים את המסלול מחדר השינה: מפנים רהיטים וחוטים, מסירים שטיחים או מקבעים אותם, ודואגים לתאורת לילה ולמנורה בהישג יד ליד המיטה. בחדר הרחצה אפשר להיעזר במרפאה בעיסוק או בפיזיותרפיסט לבחירת המיקום של ידיות האחיזה במקלחון ולצד האסלה. [משרד הבריאות, ״סביבה בטוחה בבית למניעת נפילות״, סעיפי חדר הרחצה, הסלון וחדרי השינה והתאורה, 20.11.2025](https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/home-safety/safe-home/)
-
-## Geriatric Rehabilitation Principles (Swanson & Robinson, 2020) — not from Hazzard
-
-*Not from Hazzard — Source: Swanson R, Robinson KM. Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease. Med Clin North Am 2020;104:327–343 (p. 327; only the opening preview page is held locally, while pages 328–343 are not held).*
-
-Geriatric rehabilitation applies and expands standard rehabilitation tools and strategies to adults who have reached old age, defined chronologically as **age 60 years and older** (p. 327). Normal aging involves a synergistic decline of anatomic and physiologic reserve across organ systems that begins during the **fourth decade** of life, can progress to frailty over subsequent decades, and is amplified by deconditioning (p. 327).
-
-The resulting disability burden is substantial: **22%** of older women and **15%** of older men depend on caregivers to perform basic self-care and mobility tasks, and **45.3%** of adults aged **75 years and older** are functionally disabled (p. 327).
-
-Geriatric rehabilitation uses a multidisciplinary model of assessment and treatment aimed at maximizing self-care, mobility, and communication. Uncomplicated conditions with minimal functional disability may be managed effectively by a single discipline, whereas increasing clinical complexity requires a multidisciplinary team (p. 327). Aging-related gait and balance disorders that raise fall risk can be compensated with exercise interventions, durable medical equipment, and environmental modifications, and caregiver training is an essential component of geriatric rehabilitation (p. 327). (Neuropathic sensory-ataxic gait and visual compensation by watching the feet are taught in the Risk factors section above, <a href="?chapter=43#p635">p635</a>–<a href="?chapter=43#p636">636</a>.)
-
-Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 
 ## Test yourself
 

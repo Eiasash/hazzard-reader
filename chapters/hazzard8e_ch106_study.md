@@ -49,7 +49,6 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 <a id="p1711"></a>
 - For most older men with simple cystitis, **7 days** of therapy is adequate if symptoms respond promptly within **72 hours**, while carefully assessing for extension beyond the bladder. (pp1710–1711)
 
-
 ### Deciding when a positive culture should change care
 
 - In someone with no compatible symptoms, diabetes, residence in long-term care, chronic catheterization and planned elective nonurologic surgery are among the settings in which Table 106-2 advises against screening or treating bacteriuria. Endoscopic urologic procedures that injure mucosa are the important exception. The book advises a preprocedure culture, targeted treatment for one or two doses, and starting **30 to 60 minutes** before the procedure (p1703, p1707–1708).
@@ -148,8 +147,7 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 
 [Earlier sittings, chapter-level mapping](?chapter=106#asked-chapter) — 2022-Jun Q69, 2021-Dec Q16, 2021-Dec Q88, 2020 Q24, 2020 Q46.
 
-## Table 106-2 — book image
-
+## Diagnostic criteria for symptomatic urinary tract infection — book image
 ![Hazzard 8e, Table 106-2, p.1703](hazzard8e_ch106_table106-2_p1703.png)
 
 [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db)

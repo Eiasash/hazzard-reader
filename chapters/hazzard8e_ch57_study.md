@@ -13,8 +13,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - Comprehension, vocabulary, and basic syntax remain preserved in normal aging. **Spontaneous word finding** ("tip-of-the-tongue," aided by cues) and **semantic fluency** ("name animals") decline, whereas **phonemic fluency** ("words starting with F") stays stable (<a href="?chapter=57#p855">p855</a>–<a href="?chapter=57#p856">p856</a>).
 - Simple visuospatial copy stays intact, whereas reaction time slows and mental rotation or complex copy tasks can still worsen even when speed is controlled for (<a href="?chapter=57#p856">p856</a>).
 
-## Common medical conditions, mood, drugs, delirium, and cognition (Table 57-2, Figure 57-1)
-
+## Common medical conditions, mood, drugs, delirium, and cognition
 - Among United States adults aged **65 years and older**, medical conditions linked to cognitive impairment are highly prevalent (**Figure 57-1**, <a href="?chapter=57#p856">p856</a>): **hypertension (70%)**, **chronic kidney disease (38%)**, **diabetes (27%)**, **thyroid disease (25%)**, **coronary artery disease (17%)**, **sleep apnea (14%)**, **depression (10% to 15%)**, and **chronic obstructive pulmonary disease (COPD; 10%)**.
 - Coronary artery disease is linked to subtle cognitive deficits even without stroke (cognitive impairment exceeded **60%** in nonstroke Cardiovascular Health Study enrollees). **Postoperative cognitive decline (POCD)** after cardiac surgery appears in **30% to 70%** of patients at hospital discharge and persists in **15% to 25%** at **12-month** follow-up (<a href="?chapter=57#p859">p859</a>).
 - Midlife hypertension is a major modifiable risk factor for Alzheimer disease and vascular dementia; blood pressure often falls just before Alzheimer disease onset, so antihypertensives should be titrated gradually to avoid cerebral hypoperfusion (<a href="?chapter=57#p859">p859</a>).
@@ -29,8 +28,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - In **Table 57-2** (<a href="?chapter=57#p857">p857</a>–<a href="?chapter=57#p858">p858</a>), coronary artery disease, type 2 diabetes, and CKD are linked to **Alzheimer disease, vascular dementia, and Parkinson disease**; hypertension, cardiac surgery, COPD, and sleep apnea are listed for **Alzheimer disease and vascular dementia only**; nutritional deficiency is listed for **Alzheimer disease and Wernicke–Korsakoff syndrome**; and thyroid disease is listed for **Alzheimer disease** alone.
 - Table 57-2 notes that treatment can improve several condition-related deficits (antihypertensives, antidiabetic therapy, dialysis or transplant, oxygen therapy in COPD, continuous positive airway pressure in sleep apnea, and thyroid replacement, with limited evidence for cardiac rehabilitation and improvement often occurring during year 1 after cardiac surgery). However, **vitamin B12 and vitamin D deficits may persist** despite supplementation, and some patients with thyroid disease **do not return to cognitive baseline** (<a href="?chapter=57#p857">p857</a>–<a href="?chapter=57#p858">p858</a>).
 
-## Differentiating dementia types (Table 57-3, <a href="?chapter=57#p863">p863</a>–<a href="?chapter=57#p866">p866</a>)
-
+## Differentiating dementia types (<a href="?chapter=57#p863">p863</a>–<a href="?chapter=57#p866">p866</a>)
 <span data-exam-page="864"></span>
 
 <span data-exam-page="865"></span>

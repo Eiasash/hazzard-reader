@@ -53,14 +53,6 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 
 **The marrow environment changes too.** With age, stem cells shift from the relatively quiescent periendosteal arteriolar niche toward the sinusoidal niche that favors myeloid production. Mesenchymal stromal cells increasingly differentiate toward fat and provide less osteoblast support. Altered adrenergic signals also promote myeloid skewing. Inflammaging is persistent, low-grade systemic inflammation. Senescent T cells proliferate poorly yet can produce inflammatory signals. IL-1 (interleukin-1) favors myeloid differentiation, and IL-6 (interleukin-6) promotes platelet production. These changes help explain how chronic inflammation and weak protective immunity can coexist (pp. 1478–1480, Figure 94-5 and Table 94-1).
 
-## Israeli context
-
-**פענוח בדיקות הברזל.** בהנחיה הישראלית למבוגרים מיוני 2025 מומלץ לפרש את ספירת הדם יחד עם הפריטין ורוויית הטרנספרין. בזמן דלקת הפריטין יכול לעלות אף שיש מעט ברזל זמין לייצור כדוריות. לכן גם במטופל עם מחלת כליות חשוב לברר דימום, דלקת, המוליזה ומחלת מח עצם לפי הממצאים לפני שמייחסים את האנמיה לחסר באריתרופויאטין. [אבחון, מניעה וטיפול בחסר ברזל, עמ׳ 6–7, טבלה 2 ועמ׳ 12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
-
-**מה משנים בטיפול.** ברזל פומי מתאים לרוב המטופלים. ההנחיה מבחינה בין מלחי ברזל שאפשר ליטול יום כן ויום לא לבין ברזל סוכרוזומאלי שניטל מדי יום. אי־סבילות, תת־ספיגה או תגובה לא מספקת מצדיקות לשקול ברזל תוך־ורידי. יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל. במחלת כליות כרונית ההנחיה ממליצה בדרך כלל להימנע מהתחלת אריתרופויאטין כאשר ההמוגלובין מעל 10 גרם לדציליטר, תוך התחשבות בתסמינים ובסיכון האישי. [ההנחיה הישראלית, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
-
-**בירור בגיל המבוגר.** המערך ההמטולוגי באיכילוב מדגיש שאנמיה חדשה בגיל מבוגר יכולה להיות ביטוי למחלה דלקתית או ממאירה. לפי ההקשר הקליני אפשר להיעזר בהפטוגלובין ובבדיקת קומבס בחשד להמוליזה, או בגסטרוסקופיה ובקולונוסקופיה בחשד לאיבוד דם ממערכת העיכול. [איכילוב, ״אנמיה בגיל המבוגר״, ״אנמיה – אבחון״ ו״אנמיה – טיפול״, 19.11.2024](https://www.tasmc.org.il/health/hematology/anemia/).
-
 ## Summary
 
 **Hematopoietic aging**
@@ -96,3 +88,11 @@ Four past-exam questions are linked to this chapter.
 - [June 2022 Q59](?chapter=bank&q=mcq-b64b2a93425c5569d9a155e6)
 - [June 2022 Q68](?chapter=bank&q=mcq-e3641c7ad953ca3a3d403746)
 - [2020 Q41](?chapter=bank&q=mcq-e8b485ecde3675dc9786a734)
+
+## Israeli context
+
+**פענוח בדיקות הברזל.** בהנחיה הישראלית למבוגרים מיוני 2025 מומלץ לפרש את ספירת הדם יחד עם הפריטין ורוויית הטרנספרין. בזמן דלקת הפריטין יכול לעלות אף שיש מעט ברזל זמין לייצור כדוריות. לכן גם במטופל עם מחלת כליות חשוב לברר דימום, דלקת, המוליזה ומחלת מח עצם לפי הממצאים לפני שמייחסים את האנמיה לחסר באריתרופויאטין. [אבחון, מניעה וטיפול בחסר ברזל, עמ׳ 6–7, טבלה 2 ועמ׳ 12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+
+**מה משנים בטיפול.** ברזל פומי מתאים לרוב המטופלים. ההנחיה מבחינה בין מלחי ברזל שאפשר ליטול יום כן ויום לא לבין ברזל סוכרוזומאלי שניטל מדי יום. אי־סבילות, תת־ספיגה או תגובה לא מספקת מצדיקות לשקול ברזל תוך־ורידי. יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל. במחלת כליות כרונית ההנחיה ממליצה בדרך כלל להימנע מהתחלת אריתרופויאטין כאשר ההמוגלובין מעל 10 גרם לדציליטר, תוך התחשבות בתסמינים ובסיכון האישי. [ההנחיה הישראלית, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+
+**בירור בגיל המבוגר.** המערך ההמטולוגי באיכילוב מדגיש שאנמיה חדשה בגיל מבוגר יכולה להיות ביטוי למחלה דלקתית או ממאירה. לפי ההקשר הקליני אפשר להיעזר בהפטוגלובין ובבדיקת קומבס בחשד להמוליזה, או בגסטרוסקופיה ובקולונוסקופיה בחשד לאיבוד דם ממערכת העיכול. [איכילוב, ״אנמיה בגיל המבוגר״, ״אנמיה – אבחון״ ו״אנמיה – טיפול״, 19.11.2024](https://www.tasmc.org.il/health/hematology/anemia/).

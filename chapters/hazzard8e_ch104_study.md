@@ -94,12 +94,6 @@ In clinically stable patients with suspected prosthetic device or prosthetic joi
 
 Key empiric regimens in Table 104-1 (<a href="?chapter=104#p1672">pp1672</a>–<a href="?chapter=104#p1673">1673</a>) include: for **inpatient community-acquired pneumonia**, ceftriaxone or ceftaroline plus azithromycin or clarithromycin (or a respiratory fluoroquinolone; giving the first dose within **6 hours** improves survival, and **5 to 7 days** is effective); for **native-valve infective endocarditis**, vancomycin plus ceftriaxone (or gentamicin or daptomycin in severe penicillin allergy), and for **prosthetic-valve or device endocarditis**, vancomycin plus gentamicin with or without rifampin; for **catheter-associated urosepsis**, a third-generation cephalosporin plus ampicillin or vancomycin (with early catheter exchange); for **septic shock with no obvious focus**, vancomycin plus a carbapenem or piperacillin-tazobactam; and for **outpatient bacterial diarrhea**, a fluoroquinolone only after excluding Shiga toxin (antibiotics are avoided when Shiga toxin is positive because of hemolytic uremic syndrome risk).
 
-## Israeli context
-
-**טיפול בזיהום בקלוסטרידיואידס דיפיצילה בסורוקה.** בהנחיית בית החולים מומלץ להפסיק אנטיביוטיקה שאינה נחוצה. בחשד לזיהום חמור מתחילים טיפול בטרם קבלת תוצאת המעבדה. במחלה פולמיננטית ההנחיה המקומית משלבת ונקומיצין דרך הפה עם מטרונידזול דרך הווריד. בחשד למגה־קולון טוקסי פונים להדמיה ולייעוץ כירורגי. [המרכז הרפואי סורוקה, הנחיות אנטיביוטיות, עדכון 22.11.2023, ״בירור נדרש״ ו״טיפול במחלה קשה פולמיננטית״](https://soroka.dag.anova.co.il/2018/05/02/gastrointestinal-infections/).
-
-**חיסון פנאומוקוק בגיל מבוגר.** משרד הבריאות ממליץ על חיסון לבני 65 ומעלה וגם לצעירים יותר עם מחלות רקע המעלות את הסיכון. החיסון זמין לאורך השנה בקופות החולים. בהנחיית אגף האפידמיולוגיה מיום 07.01.2025 נקבע שפרבנר 20 יחליף את פרבנר 13 אצל הגורמים המחסנים החל מיום 01.02.2025. [משרד הבריאות, חיסון נגד פנאומוקוקוס, 19.11.2025, ״למה כדאי להתחסן״](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/) · [אגף האפידמיולוגיה, הנחיה 08700425, עמ׳ 1](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf).
-
 ## Summary
 
 **Why older adults get infected more, and present differently**
@@ -248,3 +242,9 @@ Infections **35%**, inflammatory disorders **28%**, malignancy **19%**, other ca
 High-dose influenza vaccine, adjuvanted recombinant zoster vaccine, and mRNA-based SARS-CoV-2 vaccines (p1668, p1676).
 
 </details>
+
+## Israeli context
+
+**טיפול בזיהום בקלוסטרידיואידס דיפיצילה בסורוקה.** בהנחיית בית החולים מומלץ להפסיק אנטיביוטיקה שאינה נחוצה. בחשד לזיהום חמור מתחילים טיפול בטרם קבלת תוצאת המעבדה. במחלה פולמיננטית ההנחיה המקומית משלבת ונקומיצין דרך הפה עם מטרונידזול דרך הווריד. בחשד למגה־קולון טוקסי פונים להדמיה ולייעוץ כירורגי. [המרכז הרפואי סורוקה, הנחיות אנטיביוטיות, עדכון 22.11.2023, ״בירור נדרש״ ו״טיפול במחלה קשה פולמיננטית״](https://soroka.dag.anova.co.il/2018/05/02/gastrointestinal-infections/).
+
+**חיסון פנאומוקוק בגיל מבוגר.** משרד הבריאות ממליץ על חיסון לבני 65 ומעלה וגם לצעירים יותר עם מחלות רקע המעלות את הסיכון. החיסון זמין לאורך השנה בקופות החולים. בהנחיית אגף האפידמיולוגיה מיום 07.01.2025 נקבע שפרבנר 20 יחליף את פרבנר 13 אצל הגורמים המחסנים החל מיום 01.02.2025. [משרד הבריאות, חיסון נגד פנאומוקוקוס, 19.11.2025, ״למה כדאי להתחסן״](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/) · [אגף האפידמיולוגיה, הנחיה 08700425, עמ׳ 1](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf).

@@ -26,7 +26,6 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 - Recombinant zoster vaccine combines viral glycoprotein antigen with an adjuvant and helps prevent zoster and postherpetic neuralgia (p1728).
 - Do not equate absence of rash with absence of zoster, or viral suppression with cure of HIV (p1719, p1726).
 
-
 ### Earlier recognition of HIV and ongoing geriatric care
 
 - Take a sexual and exposure history without assuming age or partnership excludes HIV. Recurrent pneumonia, oral candidiasis, zoster, peripheral neuropathy or unexplained cytopenias can justify diagnostic testing. Ask explicitly about previous testing, since patients may assume routine blood work included it (p1720).
@@ -129,8 +128,7 @@ The book describes a **0.5 mL intramuscular** dose, with two doses ordinarily **
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 107-1 — book image
-
+## Antiviral therapy for herpes zoster — book image
 <a id="p1727"></a>
 
 ![Hazzard 8e, Table 107-1, p.1727](hazzard8e_ch107_table107-1_p1727.png)

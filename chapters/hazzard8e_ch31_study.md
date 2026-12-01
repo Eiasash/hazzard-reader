@@ -22,6 +22,33 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 **Tube feeding versus assisted hand feeding.** A distressed patient may pull at a tube, leading to sedating medication or physical restraint. In advanced dementia, tube feeding has not shown reliable improvement in nutritional status, aspiration pneumonia, survival or pressure-injury healing. Offer careful hand feeding and adjust positioning, pace and assistance to preserve comfort. The American Geriatrics Society’s recommendation addresses advanced dementia. Other causes of transient dysphagia call for their own assessment (p. 451). [AGS Choosing Wisely, recommendation 1](https://doi.org/10.1111/jgs.12226).
 
+### AGS Choosing Wisely (2014): Feeding Tubes in Advanced Dementia — not from Hazzard
+
+*Not from Hazzard — Source: American Geriatrics Society (AGS). Choosing Wisely: Ten Things Physicians and Patients Should Question, Recommendation 1 (Items 1–5 released February 21, 2013; Items 6–10 released February 27, 2014).*
+
+#### Core recommendation, comparative outcomes, and documented harms
+
+Recommendation **1** of the American Geriatrics Society *Choosing Wisely* list states: **"Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding"** (AGS 2013/2014, p. 1). The guiding principle is that **food is the preferred nutrient**.
+
+Evidence synthesized by the AGS (citing Finucane et al., JAMA 1999; Teno et al., JAGS 2011; Palecek et al., JAGS 2010 on comfort feeding only; and Hanson et al., JAGS 2011 on feeding decision aids) demonstrates that **careful hand-feeding** in patients with severe dementia is **at least as good as tube-feeding** across **four** core clinical outcomes (p. 1, p. 3):
+
+- **Death (survival)**
+- **Aspiration pneumonia**
+- **Functional status**
+- **Patient comfort**
+
+Rather than improving these outcomes, percutaneous tube-feeding in advanced dementia is documented to be associated with **three major harms** (p. 1):
+
+- **Agitation**
+- **Increased use of physical and chemical restraints**
+- **Worsening pressure ulcers**
+
+#### Related nutritional guidance (Recommendation 8)
+
+In related Recommendation **8** (released **February 27, 2014**), the AGS advises clinicians to **avoid prescription appetite stimulants or high-calorie supplements** for anorexia or cachexia in older adults and instead **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2). High-calorie supplements increase weight without proven benefit for quality of life, mood, functional status, or survival. **Megestrol acetate** yields minimal weight gain with no improvement in quality of life or survival while increasing thrombotic events, fluid retention, and mortality—among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies—and both megestrol acetate and cyproheptadine appear on the AGS Beers Criteria to avoid. **Mirtazapine** may increase appetite and weight when treating depression, but lacks evidence for weight gain in the absence of depression (p. 2).
+
+Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
+
 ## Fatigable chewing and diplopia
 
 <span data-practice-ids="mcq-5ca3f594502cdce2347b4070 mcq-f2448541fe026f7c28b9ebe5" data-reader-metadata="exam"></span>
@@ -45,14 +72,6 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 **A safer test swallow is one outcome.** In Parkinson disease or dementia, honey-thick liquid reduced aspiration during testing more often than nectar-thick liquid or chin-down posture. The three-month comparison of chin-down posture with thickened liquids did not show a significant difference in pneumonia incidence. Ask whether a patient likes and drinks enough of the prescribed liquid. Free-water protocols couple intensive oral hygiene with plain water between meals while retaining thickened liquids during meals. Early studies involved selected ambulatory rehabilitation patients with intact cognition (p. 450).
 
 > Current practice (not the book): Thicker liquids can reduce aspiration during instrumental testing without demonstrating a lower pneumonia rate. In a randomized trial, dehydration occurred in 6% assigned thickened liquids versus 2% assigned chin-down posture. Monitor intake, hydration and patient preferences when choosing a swallowing strategy. [Robbins et al., Annals of Internal Medicine, 2008](https://pubmed.ncbi.nlm.nih.gov/18378947/).
-
-## Israeli context · הפרעות בליעה במערכת הבריאות בישראל
-
-**איך מעבירים הנחיית מרקם?** משרד הבריאות אימץ מינוח אחיד של IDDSI. קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. לדוגמה, רמה 0 מציינת משקה דליל ורמה 6 מציינת מזון רך וחתוך. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. [משרד הבריאות, 09.05.2021, סעיפים 4–8 ונספח 1](https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf).
-
-**מה בודקים ליד המיטה?** אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה. בסוף הארוחה בודקים אם נותר מזון בפה. התקדמות למרקם אחר מצריכה הערכה חוזרת. [משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf).
-
-**דמנציה בחולה שהוגדר על פי החוק כנוטה למות.** כאשר המטופל יכול לקבל די מזון ונוזלים בבטחה דרך הפה, המותב מעדיף דרך זו. דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, ומתאימים את המזון ואת קצב ההאכלה למטופל. הרופא האחראי מתעד את ההחלטה ונימוקיה. אם האכלה פומית אינה מספקת, המותב מונה עירוי, זונדה זמנית או PEG. כשדרך חלופית נדרשת ואפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה. עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק. לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. [המלצות המותב הארצי, החלטות ד–ט, עמ׳ 5–6](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
 
 ## Summary
 
@@ -82,43 +101,23 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 31-5 — book image
-
+## Medications contributing to dysphagia — book image
 <a id="p446"></a>
 
 ![Hazzard 8e, Table 31-5, p.446](hazzard8e_ch31_table31-5_p446.png)
 
 [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c)
 
-## AGS Choosing Wisely (2014): Feeding Tubes in Advanced Dementia — not from Hazzard
-
-*Not from Hazzard — Source: American Geriatrics Society (AGS). Choosing Wisely: Ten Things Physicians and Patients Should Question, Recommendation 1 (Items 1–5 released February 21, 2013; Items 6–10 released February 27, 2014).*
-
-### Core recommendation, comparative outcomes, and documented harms
-
-Recommendation **1** of the American Geriatrics Society *Choosing Wisely* list states: **"Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding"** (AGS 2013/2014, p. 1). The guiding principle is that **food is the preferred nutrient**.
-
-Evidence synthesized by the AGS (citing Finucane et al., JAMA 1999; Teno et al., JAGS 2011; Palecek et al., JAGS 2010 on comfort feeding only; and Hanson et al., JAGS 2011 on feeding decision aids) demonstrates that **careful hand-feeding** in patients with severe dementia is **at least as good as tube-feeding** across **four** core clinical outcomes (p. 1, p. 3):
-
-- **Death (survival)**
-- **Aspiration pneumonia**
-- **Functional status**
-- **Patient comfort**
-
-Rather than improving these outcomes, percutaneous tube-feeding in advanced dementia is documented to be associated with **three major harms** (p. 1):
-
-- **Agitation**
-- **Increased use of physical and chemical restraints**
-- **Worsening pressure ulcers**
-
-### Related nutritional guidance (Recommendation 8)
-
-In related Recommendation **8** (released **February 27, 2014**), the AGS advises clinicians to **avoid prescription appetite stimulants or high-calorie supplements** for anorexia or cachexia in older adults and instead **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2). High-calorie supplements increase weight without proven benefit for quality of life, mood, functional status, or survival. **Megestrol acetate** yields minimal weight gain with no improvement in quality of life or survival while increasing thrombotic events, fluid retention, and mortality—among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies—and both megestrol acetate and cyproheptadine appear on the AGS Beers Criteria to avoid. **Mirtazapine** may increase appetite and weight when treating depression, but lacks evidence for weight gain in the absence of depression (p. 2).
-
-Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
-
 ## Exam questions
 
 Question citing Table 31-5
 
 - [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c)
+
+## Israeli context · הפרעות בליעה במערכת הבריאות בישראל
+
+**איך מעבירים הנחיית מרקם?** משרד הבריאות אימץ מינוח אחיד של IDDSI. קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. לדוגמה, רמה 0 מציינת משקה דליל ורמה 6 מציינת מזון רך וחתוך. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. [משרד הבריאות, 09.05.2021, סעיפים 4–8 ונספח 1](https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf).
+
+**מה בודקים ליד המיטה?** אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה. בסוף הארוחה בודקים אם נותר מזון בפה. התקדמות למרקם אחר מצריכה הערכה חוזרת. [משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf).
+
+**דמנציה בחולה שהוגדר על פי החוק כנוטה למות.** כאשר המטופל יכול לקבל די מזון ונוזלים בבטחה דרך הפה, המותב מעדיף דרך זו. דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, ומתאימים את המזון ואת קצב ההאכלה למטופל. הרופא האחראי מתעד את ההחלטה ונימוקיה. אם האכלה פומית אינה מספקת, המותב מונה עירוי, זונדה זמנית או PEG. כשדרך חלופית נדרשת ואפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה. עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק. לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. [המלצות המותב הארצי, החלטות ד–ט, עמ׳ 5–6](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).

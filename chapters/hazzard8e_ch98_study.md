@@ -69,12 +69,6 @@ The chapter distinguishes asymptomatic screening from evaluating a clinical susp
 After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then every **2–5 years**, with repeat FNA for suspicious changes or significant growth. After two benign FNAs, additional aspirations are unnecessary (p1556). Papillary carcinoma is the common follicular-cell cancer and can be more aggressive in older people. Extent of surgery, TSH suppression and postoperative radioiodine depend on risk. Medullary cancer arises from C cells, which lack the sodium-iodide symporter, so radioactive iodine has no therapeutic effect. A rapidly growing neck mass can be anaplastic carcinoma or thyroid lymphoma. Lymphoma often arises with Hashimoto disease and requires a large-needle or surgical biopsy because treatment differs (p1556).
 > Current practice (not the book): ATA recommendation 23 uses the ultrasound pattern. A highly suspicious nodule needs repeat ultrasound and US-guided aspiration within 12 months. For low or intermediate suspicion, repeat ultrasound at 12–24 months. For very low suspicion, any repeat scan should be at least 24 months later. New suspicious features or significant growth may warrant reassessment. After two benign US-guided aspirates, cancer surveillance of that nodule can stop. A large nodule may still need review if it causes pressure symptoms ([ATA 2015, recommendation 23](https://doi.org/10.1089/thy.2015.0020)). The August 2025 ATA update split scope and covers confirmed differentiated thyroid cancer only, so the 2015 recommendation still applies to benign-nodule ultrasound follow-up ([ATA DTC guideline, Aug 2025](https://pubmed.ncbi.nlm.nih.gov/40844370/)).
 
-## Israeli context — נטילת אלטרוקסין ומעקב
-
-לפי העלון הישראלי לאלטרוקסין, נוטלים את הטבלייה על קיבה ריקה עם כוס מים, רצוי לפני ארוחת הבוקר. כשערכי TSH משתנים, כדאי לברר אם המטופל נוטל גם ברזל, סידן או תרופה להפחתת חומציות הקיבה. העלון מציין שאזומפרזול ותרופות נוספות מקבוצת מעכבי משאבת הפרוטונים עלולים להפחית את ספיגת הלבותירוקסין, ומנחה לעקוב אחר תפקודי התריס ולשקול התאמת מינון. [מאגר התרופות של משרד הבריאות, אלטרוקסין 50 ו־100 מק״ג, ינואר 2024, סעיף 2 ״אינטראקציות/תגובות בין תרופתיות״ וסעיף 3 ״צורת הנטילה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)
-
-אם הוחלף תכשיר הלבותירוקסין, העלון מנחה לבצע את ההחלפה בייעוץ רפואי אישי ולעקוב אחר המצב הקליני ובדיקות הדם בתקופת המעבר. לפני שינוי מינון על סמך תוצאה מפתיעה, מבררים גם על נטילת ביוטין, כולל תוספים לשיער ולציפורניים. הביוטין עלול לשבש את בדיקת המעבדה ולגרום לתוצאה גבוהה או נמוכה, בהתאם לשיטת הבדיקה. [מאגר התרופות של משרד הבריאות, אלטרוקסין, ינואר 2024, סעיף 2 ״לפני השימוש בתרופה״ ו״אזהרות מיוחדות הנוגעות לשימוש בתרופה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)
-
 ## Summary
 
 ### Physiology & normal aging changes
@@ -221,11 +215,10 @@ Median survival for anaplastic thyroid carcinoma is about 5 months. Radioactive 
 
 </details>
 
-## Table 98-7
-
+## Drugs and factors altering levothyroxine absorption and metabolism
 <a id="p1553"></a>
 
-Hazzard 8e, p.1553 · [Read source](?chapter=98#p1553)
+Hazzard 8e, Table 98-7, p.1553 · [Read source](?chapter=98#p1553)
 
 > - *Decreased levothyroxine absorption*
 >   - Increased GI tract binding of levothyroxine: iron (as supplements and in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine
@@ -236,3 +229,9 @@ Hazzard 8e, p.1553 · [Read source](?chapter=98#p1553)
 > - *Decreased thyroid-binding globulin*: androgen use, progressive liver failure, nephrotic syndrome, severe systemic illness
 
 [May 2024 Q24](?chapter=bank&q=mcq-73208d3bcb5312abed0b44aa)
+
+## Israeli context — נטילת אלטרוקסין ומעקב
+
+לפי העלון הישראלי לאלטרוקסין, נוטלים את הטבלייה על קיבה ריקה עם כוס מים, רצוי לפני ארוחת הבוקר. כשערכי TSH משתנים, כדאי לברר אם המטופל נוטל גם ברזל, סידן או תרופה להפחתת חומציות הקיבה. העלון מציין שאזומפרזול ותרופות נוספות מקבוצת מעכבי משאבת הפרוטונים עלולים להפחית את ספיגת הלבותירוקסין, ומנחה לעקוב אחר תפקודי התריס ולשקול התאמת מינון. [מאגר התרופות של משרד הבריאות, אלטרוקסין 50 ו־100 מק״ג, ינואר 2024, סעיף 2 ״אינטראקציות/תגובות בין תרופתיות״ וסעיף 3 ״צורת הנטילה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)
+
+אם הוחלף תכשיר הלבותירוקסין, העלון מנחה לבצע את ההחלפה בייעוץ רפואי אישי ולעקוב אחר המצב הקליני ובדיקות הדם בתקופת המעבר. לפני שינוי מינון על סמך תוצאה מפתיעה, מבררים גם על נטילת ביוטין, כולל תוספים לשיער ולציפורניים. הביוטין עלול לשבש את בדיקת המעבדה ולגרום לתוצאה גבוהה או נמוכה, בהתאם לשיטת הבדיקה. [מאגר התרופות של משרד הבריאות, אלטרוקסין, ינואר 2024, סעיף 2 ״לפני השימוש בתרופה״ ו״אזהרות מיוחדות הנוגעות לשימוש בתרופה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)

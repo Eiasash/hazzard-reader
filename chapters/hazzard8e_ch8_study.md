@@ -30,6 +30,18 @@ Instruments support rather than replace clinical judgment. Individual clinician 
 
 <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>
 
+### Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
+
+*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults. N Engl J Med. 2021;385:e76 (doi:10.1056/NEJMvcm2009406; Authors' Reply, N Engl J Med 2021;385(21):e76, doi:10.1056/NEJMc2115294, PMC9671394).*
+
+#### Bedside mobility tests and clinical impact
+
+Structured mobility assessment provides an accessible clinical framework for detecting early gait and balance changes that should trigger further diagnostic evaluation and management (James et al. 2021). Key bedside components include evaluating lower-limb strength with the **chair stand test** (rising from a chair immediately behind the patient with arms crossed over the chest so the legs perform the work without pushing off), testing progressively more challenging static foot positions in the **four-stage balance test**, timing **gait speed** over a measured distance, and timing the **Timed Up and Go** sequence (standing from a chair, walking **3 meters**, turning, returning, and sitting).
+
+In their published reply, James, Schwartz, and Orkaby emphasize that performing a validated mobility assessment and responding to abnormal findings with appropriate investigations, differential diagnosis, and evidence-based treatments are equally important. Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death. Citing observational survival data (Studenski et al., JAMA 2011), they note that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**). Completing validated mobility assessments and acting on abnormal results with evidence-based interventions are central to individualizing care and measuring quality within an age-friendly health system (James et al. 2021, Authors' Reply).
+
+Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
+
 ## Cognition, mood and sensory loss
 
 ### Hearing, vision and decisions about screening
@@ -109,18 +121,6 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 **מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
 
 **מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
-
-## Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
-
-*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults. N Engl J Med. 2021;385:e76 (doi:10.1056/NEJMvcm2009406; Authors' Reply, N Engl J Med 2021;385(21):e76, doi:10.1056/NEJMc2115294, PMC9671394).*
-
-### Bedside mobility tests and clinical impact
-
-Structured mobility assessment provides an accessible clinical framework for detecting early gait and balance changes that should trigger further diagnostic evaluation and management (James et al. 2021). Key bedside components include evaluating lower-limb strength with the **chair stand test** (rising from a chair immediately behind the patient with arms crossed over the chest so the legs perform the work without pushing off), testing progressively more challenging static foot positions in the **four-stage balance test**, timing **gait speed** over a measured distance, and timing the **Timed Up and Go** sequence (standing from a chair, walking **3 meters**, turning, returning, and sitting).
-
-In their published reply, James, Schwartz, and Orkaby emphasize that performing a validated mobility assessment and responding to abnormal findings with appropriate investigations, differential diagnosis, and evidence-based treatments are equally important. Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death. Citing observational survival data (Studenski et al., JAMA 2011), they note that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**). Completing validated mobility assessments and acting on abnormal results with evidence-based interventions are central to individualizing care and measuring quality within an age-friendly health system (James et al. 2021, Authors' Reply).
-
-Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
 
 ## Test yourself
 

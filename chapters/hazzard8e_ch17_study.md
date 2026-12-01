@@ -14,40 +14,6 @@ All 16 official questions linked to this chapter concern Israeli services, clini
 - Distinguish psychiatric rehabilitation from dementia placement, and tracheostomy care after weaning from long-term mechanical ventilation — [September 2024 Q47](?chapter=17#ch17-il-mental), [September 2024 Q58](?chapter=17#ch17-il-airway).
 - Recognize partial ADL dependence despite leg wounds or dialysis and identify the social-services pathway — [June 2025 Q13](?chapter=17#ch17-il-function), [June 2026 Q96](?chapter=17#ch17-il-function).
 
-## Israeli context (not in Hazzard) — מה המטופל צריך, לאן פונים ומי משלם
-
-### סיווג תפקודי והצורך בהשגחה
-
-<span data-practice-ids="mcq-ff5dff1131122d86e4378271 mcq-f236daa600ddb2c31e2d699f" data-reader-metadata="exam"></span>
-
-מתחילים בתפקוד הרגיל ושואלים מה השתנה. עזרה חלקית ברחצה ובלבוש עם מעברים עצמאיים, הליכה ושליטה בסוגרים מכוונת למסלול תשושים. מטופל עצמאי יחסית הזקוק לדיאליזה קבועה נדרש לטיפול רפואי מתמשך, אך בלי סיעודיות או תשישות נפש קבועה בסיס הסיווג לסיעוד מורכב חסר. גם כיבים ורידיים עמוקים והזנחה חברתית אצל אדם נייד ומתמצא אינם הופכים את הכיב לפצע לחץ או את המטופל לסיעודי מורכב. להשמה של תשוש פונים לרווחה ברשות המקומית. [נוהל 0.2.1, הגדרות 4–7, עמ׳ 2–3](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf) · [טבלת משרד הבריאות, שורת ״תשוש״](https://www.gov.il/BlobFolder/reports/nohospitalizationclassifications/he/units_public_health_NoHospitalizationClassifications.pdf).
-
-תשוש נפש עשוי להתהלך בכוחות עצמו ולמרות זאת להזדקק להכוונה ולהשגחה לאורך היממה. שוטטות, אי־יכולת לשוב הביתה והזנחת הרחצה מדגימות את ההשלכות התפקודיות. לא מסווגים לצמיתות על סמך בלבול חריף או ציון במבחן קוגניטיבי בלבד. [נוהל 0.2.1, הגדרה 6, עמ׳ 2](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf) · [חוזר 26/2010, סעיף 3, הבהרה 1](https://www.gov.il/BlobFolder/policy/mr26-2010/he/files_circulars_mr_mr26_2010.pdf).
-
-### הממצאים שמשנים את מסגרת האשפוז
-
-<span data-practice-ids="mcq-693f1143542d4d4e9cf87a06 mcq-ab246d8a80dcfd2a5a047994 mcq-a02930b506592f438ff8cb02" data-reader-metadata="exam"></span>
-
-בסיעוד מורכב נדרשים שני רבדים. הראשון הוא סיעודיות או תשישות נפש קבועה. השני הוא עומס רפואי וסיעודי שמצריך צוות מיומן, למשל פצע לחץ בדרגה 3–4, עירוי תוך־ורידי ממושך או דיאליזה קבועה. לאחר שפצע משתפר בוחנים את צורכי הטיפול הנוכחיים ואת היכולת להשתקם. כשמתפתח במוסד פצע לחץ מעל דרגה 2, מעדכנים את לשכת הבריאות הנפתית. המוסד והלשכה מחליטים יחד אם אפשר להמשיך לטפל בו במקום או שיש להעבירו לסיעוד מורכב. [משרד הבריאות, נוהל 2.3.13, מהדורה 2, סעיף 6.5.2, עמ׳ 3](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf#page=3) ריתוק או צנתר ללא עומס נוסף עשויים להתאים למחלקה סיעודית. [חוזר 4/2010, סעיפים 4–5, עמ׳ 2–3](https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf).
-
-הטיפול בטרכאוסטום יכול להמשיך לאחר שהמטופל נגמל מהמכונה. בחוזר מופיעות בנפרד התוויה של טיפול קבוע בטרכאוסטום והתוויות הנוגעות לעומס כגון שאיבות תכופות. אדם שעדיין זקוק להנשמה מלאכותית ממושכת זקוק למחלקה המורשית לכך. [חוזר 4/2010, סעיפים 4.3.4, 5(ג, ה)](https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf).
-
-### הסמכות הקלינית, הקוד וביטוח הבריאות
-
-<span data-practice-ids="mcq-971cda5e21170c33b0d0b53a mcq-4b44b39c5b0c8af6453401f9" data-reader-metadata="exam"></span>
-
-כשמטופל אינו יכול לחזור לביתו אחרי אשפוז, רופא המחלקה מזמין יועץ מתאים ומערב עבודה סוציאלית. גריאטר יכול לקבוע סיעודי, תשוש נפש או סיעודי מורכב מטעם בית החולים. בקוד נדרשת קביעת הזכאות הרפואית של הגריאטר המחוזי. מומחה בשיקום או בגריאטריה מוסמך להגדיר שיקומי, ומומחה בטיפול נמרץ נשימתי או במחלות ריאה מוסמך להגדיר מונשם כרוני. [חוזר 26/2010, סעיפים 3, 4.1–4.6, עמ׳ 2–3](https://www.gov.il/BlobFolder/policy/mr26-2010/he/files_circulars_mr_mr26_2010.pdf).
-
-באשפוז בקוד, הסיווג קודם לבדיקת הכנסות המטופל והמשפחה, ובכלל זה הילדים הבגירים. השיקום הרפואי באשפוז ממומן בידי הקופה. גם דייר במחלקה ממושכת שומר על זכויותיו בסל. כשהוא זקוק למכשיר שמיעה או לתרופה, לציוד רפואי ולבדיקת אורולוג, המוסד מתאם עם הקופה. [מידע למטופל ולמשפחתו, שלבים א–ב](https://www.gov.il/BlobFolder/servicequestionnaire/assistance-in-financing-nursing-hospitalization/he/services_nursing-hospitalization_GeriatricHospitalizationBrochure.pdf) · [טבלת המימון, שורת ״שיקומי״](https://www.gov.il/BlobFolder/reports/nohospitalizationclassifications/he/units_public_health_NoHospitalizationClassifications.pdf) · [נוהל 0.4.4, סעיפים 4.2 ו־5–6](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-4-4/he/files_circulars_ng_0_4_4.pdf).
-
-### שירותים בקהילה ונתונים היסטוריים
-
-<span data-practice-ids="mcq-3743629a1b555477421d2cd9" data-reader-metadata="exam"></span>
-
-אדם עם סכיזופרניה ותיקה שעובד במסגרת מוגנת ועצמאי בטיפול העצמי עשוי להזדקק לעזרה בדיור כאשר הוריו אינם יכולים להמשיך לסייע. בודקים זכאות ורצון בשירותי שיקום בבריאות הנפש. הבקשה נבדקת בוועדת סל שיקום, ויכולה לכלול דיור ותעסוקה. [משרד הבריאות, זכאות ותהליך קבלת סל שיקום](https://me.health.gov.il/mental-health/therapy-rehabilitation/rehabilitation/rehabilitation-basket/about/).
-
-אדם בגיל הפרישה המבקש עזרה בבית פונה לביטוח הלאומי. נבדקים תלות בפעולות בסיסיות או צורך בהשגחה, מקום המגורים, ההכנסה ויתר תנאי הזכאות. ניתן להתאים שירותים או תשלום כספי לפי כללי הגמלה. בנתוני ברוקדייל (2018), 30.2% היו רשומים במחלקות לשירותים חברתיים, ואילו שורת הזכאים לגמלת סיעוד דיווחה על 16.2% בקבוצת הגיל הרלוונטית. אלה נתונים היסטוריים ושני מדדים נפרדים. [ביטוח לאומי, תנאים 1–5](https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx) · [בחירת סל שירותים](https://www.btl.gov.il/Benefits/Long_Term_Care/Pages/default.aspx) · [ברוקדייל 2018, עמ׳ 2, 13](https://brookdale.jdc.org.il/wp-content/uploads/2018/02/MJB-Facts_and_Figures_Elderly-65_in_Israel-2018_Hebrew.pdf).
-
 ## US care models — match the service to the missing help
 
 Ask who is available when the patient bathes, takes medications or transfers at night. Personal help may come from family or a paid aide. Skilled home health adds nursing or therapy for a defined need. A patient may need both. A visit for wound care or therapy leaves other hours uncovered (<a href="?chapter=17#p237">p237</a>–<a href="?chapter=17#p239">p239</a>, Table 17-1).
@@ -104,6 +70,44 @@ Video visits, store-and-forward transmission of images for later review, and rem
 - Cost-effectiveness depends on who receives services and the payment system; meeting previously unmet needs may increase service use (<a href="?chapter=17#p245">p245</a>).
 - Telemedicine can improve access and outcomes in some situations; study methods and comparisons with in-person care vary (<a href="?chapter=17#p245">p245</a>).
 - Broader implementation needs coordinated financing, workforce, and technology, while retaining quality and patient-centered goals (<a href="?chapter=17#p246">p246</a>).
+
+## Exam questions
+
+Sixteen past-exam questions are linked by topic to the Israeli services discussed in this chapter’s teaching notes.
+
+## Israeli context (not in Hazzard) — מה המטופל צריך, לאן פונים ומי משלם
+
+### סיווג תפקודי והצורך בהשגחה
+
+<span data-practice-ids="mcq-ff5dff1131122d86e4378271 mcq-f236daa600ddb2c31e2d699f" data-reader-metadata="exam"></span>
+
+מתחילים בתפקוד הרגיל ושואלים מה השתנה. עזרה חלקית ברחצה ובלבוש עם מעברים עצמאיים, הליכה ושליטה בסוגרים מכוונת למסלול תשושים. מטופל עצמאי יחסית הזקוק לדיאליזה קבועה נדרש לטיפול רפואי מתמשך, אך בלי סיעודיות או תשישות נפש קבועה בסיס הסיווג לסיעוד מורכב חסר. גם כיבים ורידיים עמוקים והזנחה חברתית אצל אדם נייד ומתמצא אינם הופכים את הכיב לפצע לחץ או את המטופל לסיעודי מורכב. להשמה של תשוש פונים לרווחה ברשות המקומית. [נוהל 0.2.1, הגדרות 4–7, עמ׳ 2–3](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf) · [טבלת משרד הבריאות, שורת ״תשוש״](https://www.gov.il/BlobFolder/reports/nohospitalizationclassifications/he/units_public_health_NoHospitalizationClassifications.pdf).
+
+תשוש נפש עשוי להתהלך בכוחות עצמו ולמרות זאת להזדקק להכוונה ולהשגחה לאורך היממה. שוטטות, אי־יכולת לשוב הביתה והזנחת הרחצה מדגימות את ההשלכות התפקודיות. לא מסווגים לצמיתות על סמך בלבול חריף או ציון במבחן קוגניטיבי בלבד. [נוהל 0.2.1, הגדרה 6, עמ׳ 2](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf) · [חוזר 26/2010, סעיף 3, הבהרה 1](https://www.gov.il/BlobFolder/policy/mr26-2010/he/files_circulars_mr_mr26_2010.pdf).
+
+### הממצאים שמשנים את מסגרת האשפוז
+
+<span data-practice-ids="mcq-693f1143542d4d4e9cf87a06 mcq-ab246d8a80dcfd2a5a047994 mcq-a02930b506592f438ff8cb02" data-reader-metadata="exam"></span>
+
+בסיעוד מורכב נדרשים שני רבדים. הראשון הוא סיעודיות או תשישות נפש קבועה. השני הוא עומס רפואי וסיעודי שמצריך צוות מיומן, למשל פצע לחץ בדרגה 3–4, עירוי תוך־ורידי ממושך או דיאליזה קבועה. לאחר שפצע משתפר בוחנים את צורכי הטיפול הנוכחיים ואת היכולת להשתקם. כשמתפתח במוסד פצע לחץ מעל דרגה 2, מעדכנים את לשכת הבריאות הנפתית. המוסד והלשכה מחליטים יחד אם אפשר להמשיך לטפל בו במקום או שיש להעבירו לסיעוד מורכב. [משרד הבריאות, נוהל 2.3.13, מהדורה 2, סעיף 6.5.2, עמ׳ 3](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf#page=3) ריתוק או צנתר ללא עומס נוסף עשויים להתאים למחלקה סיעודית. [חוזר 4/2010, סעיפים 4–5, עמ׳ 2–3](https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf).
+
+הטיפול בטרכאוסטום יכול להמשיך לאחר שהמטופל נגמל מהמכונה. בחוזר מופיעות בנפרד התוויה של טיפול קבוע בטרכאוסטום והתוויות הנוגעות לעומס כגון שאיבות תכופות. אדם שעדיין זקוק להנשמה מלאכותית ממושכת זקוק למחלקה המורשית לכך. [חוזר 4/2010, סעיפים 4.3.4, 5(ג, ה)](https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf).
+
+### הסמכות הקלינית, הקוד וביטוח הבריאות
+
+<span data-practice-ids="mcq-971cda5e21170c33b0d0b53a mcq-4b44b39c5b0c8af6453401f9" data-reader-metadata="exam"></span>
+
+כשמטופל אינו יכול לחזור לביתו אחרי אשפוז, רופא המחלקה מזמין יועץ מתאים ומערב עבודה סוציאלית. גריאטר יכול לקבוע סיעודי, תשוש נפש או סיעודי מורכב מטעם בית החולים. בקוד נדרשת קביעת הזכאות הרפואית של הגריאטר המחוזי. מומחה בשיקום או בגריאטריה מוסמך להגדיר שיקומי, ומומחה בטיפול נמרץ נשימתי או במחלות ריאה מוסמך להגדיר מונשם כרוני. [חוזר 26/2010, סעיפים 3, 4.1–4.6, עמ׳ 2–3](https://www.gov.il/BlobFolder/policy/mr26-2010/he/files_circulars_mr_mr26_2010.pdf).
+
+באשפוז בקוד, הסיווג קודם לבדיקת הכנסות המטופל והמשפחה, ובכלל זה הילדים הבגירים. השיקום הרפואי באשפוז ממומן בידי הקופה. גם דייר במחלקה ממושכת שומר על זכויותיו בסל. כשהוא זקוק למכשיר שמיעה או לתרופה, לציוד רפואי ולבדיקת אורולוג, המוסד מתאם עם הקופה. [מידע למטופל ולמשפחתו, שלבים א–ב](https://www.gov.il/BlobFolder/servicequestionnaire/assistance-in-financing-nursing-hospitalization/he/services_nursing-hospitalization_GeriatricHospitalizationBrochure.pdf) · [טבלת המימון, שורת ״שיקומי״](https://www.gov.il/BlobFolder/reports/nohospitalizationclassifications/he/units_public_health_NoHospitalizationClassifications.pdf) · [נוהל 0.4.4, סעיפים 4.2 ו־5–6](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-4-4/he/files_circulars_ng_0_4_4.pdf).
+
+### שירותים בקהילה ונתונים היסטוריים
+
+<span data-practice-ids="mcq-3743629a1b555477421d2cd9" data-reader-metadata="exam"></span>
+
+אדם עם סכיזופרניה ותיקה שעובד במסגרת מוגנת ועצמאי בטיפול העצמי עשוי להזדקק לעזרה בדיור כאשר הוריו אינם יכולים להמשיך לסייע. בודקים זכאות ורצון בשירותי שיקום בבריאות הנפש. הבקשה נבדקת בוועדת סל שיקום, ויכולה לכלול דיור ותעסוקה. [משרד הבריאות, זכאות ותהליך קבלת סל שיקום](https://me.health.gov.il/mental-health/therapy-rehabilitation/rehabilitation/rehabilitation-basket/about/).
+
+אדם בגיל הפרישה המבקש עזרה בבית פונה לביטוח הלאומי. נבדקים תלות בפעולות בסיסיות או צורך בהשגחה, מקום המגורים, ההכנסה ויתר תנאי הזכאות. ניתן להתאים שירותים או תשלום כספי לפי כללי הגמלה. בנתוני ברוקדייל (2018), 30.2% היו רשומים במחלקות לשירותים חברתיים, ואילו שורת הזכאים לגמלת סיעוד דיווחה על 16.2% בקבוצת הגיל הרלוונטית. אלה נתונים היסטוריים ושני מדדים נפרדים. [ביטוח לאומי, תנאים 1–5](https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx) · [בחירת סל שירותים](https://www.btl.gov.il/Benefits/Long_Term_Care/Pages/default.aspx) · [ברוקדייל 2018, עמ׳ 2, 13](https://brookdale.jdc.org.il/wp-content/uploads/2018/02/MJB-Facts_and_Figures_Elderly-65_in_Israel-2018_Hebrew.pdf).
 
 ## סיווג תפקודי גריאטרי ואמות מידה לסיעוד מורכב (נוהל 0.2.1; חוזר 4/2010) — not from Hazzard
 
@@ -167,7 +171,3 @@ Video visits, store-and-forward transmission of images for later review, and rem
 **גמלת סיעוד בקהילה ונתוני ברוקדייל (2018):** תושב שהגיע לגיל פרישה המתגורר בקהילה ונזקק לעזרה בפעולות יומיום או להשגחה פונה ל**מוסד לביטוח לאומי** לבדיקת זכאות ל**גמלת סיעוד** (הניתנת בשירותים, בכסף או בשילוב מותר, ואינה מממנת אשפוז במחלקות סיעודיות או תשושי נפש). בנתוני שנתון מכון מאיירס־ג׳וינט־ברוקדייל (**2018**, בני **65+** בישראל) יש להבחין בין שני מדדים נפרדים: **30.2%** (כ־**283,200** קשישים, כ־**30%**) היו **רשומים במחלקות לשירותים חברתיים**, לעומת **16.2%** בלבד שהיו **זכאים לגמלת סיעוד** בקבוצת הגיל הזכאית בקהילה (ולא 42%); כ־**2%** התגוררו במסגרות מוסדיות בכלל (ולא 8% במוסדות סיעודיים), ו־**4.9%** קיבלו מענק חימום לאזורי קור (ולא 1%).
 
 שאלות בחינה מקושרות: [2020 שאלה 79](?chapter=bank&q=mcq-64017e896e68192670a11fe2) · [2020 שאלה 85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [2020 שאלה 89](?chapter=bank&q=mcq-265a3f4cda33cedc748cb1e7) · [דצמבר 2021 שאלה 42](?chapter=bank&q=mcq-914ae4da60a23fa3609f9656) · [יוני 2022 שאלה 58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [יוני 2022 שאלה 96](?chapter=bank&q=mcq-ddef9cf1f78256b78075c984) · [יוני 2023 שאלה 86](?chapter=bank&q=mcq-971cda5e21170c33b0d0b53a) · [יוני 2023 שאלה 90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9)
-
-## Exam questions
-
-Sixteen past-exam questions are linked by topic to the Israeli services discussed in this chapter’s teaching notes.

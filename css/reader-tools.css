@@ -428,17 +428,21 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
   box-shadow: 0 1px 4px rgb(0 0 0 / .22);
 }
 
-/* Keep inline page-citation links flowing naturally in prose without stray spaces, with generous vertical tap area. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link) {
+/* Keep inline page-citation links flowing naturally in prose at 65% size with a 40px tap height. */
+:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
   vertical-align: baseline;
+  font-size: 0.65em;
   margin: 0;
   padding-inline: 0;
-  padding-block: 10px;
+  padding-block: max(15px, calc((40px - 1em) / 2));
   white-space: normal;
   overflow-wrap: break-word;
+}
+:is(#reader #copy, #mcqViewport) .inline-cite-group a[href] {
+  font-size: 1em !important;
 }
 :is(#mcqViewport, #reader #copy) :is(.mcq-ref-link, .mcq-ref-pill, .mcq-page-link) {
   display: inline-flex;

@@ -78,6 +78,16 @@ The chapter's preventive table also illustrates why vaccination and prophylactic
 
 > Current practice (not the book): Exclude active tuberculosis before treating latent infection. CDC and the National Tuberculosis Coalition of America preferentially recommend short rifamycin-based regimens when suitable. Interactions with other medicines may affect the choice. [CDC latent tuberculosis treatment guidance, 2025](https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html).
 
+<a id="p231"></a>
+
+![Hazzard 8e, Table 16-6, p.231](hazzard8e_ch16_table16-6_p231.png)
+
+<a id="p232"></a>
+
+![Hazzard 8e, Table 16-6, p.232](hazzard8e_ch16_table16-6_p232.png)
+
+[June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675)
+
 ### Detecting a change, monitoring on site and arranging transfer
 
 The hospital–nursing home interface works in both directions. A recently hospitalized patient can reach the facility before all information or pending results do. A resident sent back to hospital may arrive without a reliable baseline, the medication list or the actual reason staff were worried. Some transfers are necessary and lifesaving. Others follow a delayed response to a change that could have been assessed earlier, or a misunderstanding of what the facility can offer and what the resident wants (p230–233).
@@ -104,17 +114,67 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 - Long-term care is not simply hospital medicine delivered in another building: assessment and daily support are inherently interdisciplinary (p222–224).
 - Autonomy issues also affect residents who retain capacity; advocate for everyday preferences and quality of life, not only formal end-of-life decisions (p234).
 
-## Screening, health maintenance and prevention for long-stay residents — Table 16-6 (pp231–232)
+## Past exam questions
 
-<a id="p231"></a>
+- [June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675) — Printed page 232.
 
-![Hazzard 8e, Table 16-6, p.231](hazzard8e_ch16_table16-6_p231.png)
+## Recall drill
 
-<a id="p232"></a>
+**1. What distinguishes short-stay from long-stay goals?**
 
-![Hazzard 8e, Table 16-6, p.232](hazzard8e_ch16_table16-6_p232.png)
+<details><summary>Answer</summary>After an acute illness, stabilization and recovery of sufficient function to return home may be realistic. Long-stay care often emphasizes maintaining abilities, comfort and quality of life (p224, p227).</details>
 
-[June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675)
+**2. Who may detect an important change before the clinician sees the resident?**
+
+<details><summary>Answer</summary>Direct-care staff who know the resident's usual mobility, intake and behavior. Include their observations in the assessment (p221, p223).</details>
+
+**3. What makes an interdisciplinary plan actionable?**
+
+<details><summary>Answer</summary>Specify the problem, the goal agreed with the resident, the intervention, the responsible team members and a review date (p225).</details>
+
+**4. Why document function on entry as well as diagnoses?**
+
+<details><summary>Answer</summary>A baseline allows the team to distinguish established impairments from relocation effects or a new and potentially reversible decline (p226).</details>
+
+**5. What should a pharmacist check in the transferred medication list?**
+
+<details data-recall-key="16s:6"><summary>Answer</summary>Reconcile the list and check indications, interactions with other drugs or diseases, stop dates and the planned monitoring (p227).</details>
+
+**6. Which nutrition intervention may be missed when weight falls?**
+
+<details data-recall-key="16s:7"><summary>Answer</summary>Review intake, food preferences and whether a restrictive diet is both unnecessary and unappetizing (p227).</details>
+
+**7. What is a reasonable therapy goal when further gains are unlikely?**
+
+<details data-recall-key="16s:8"><summary>Answer</summary>Preserve current abilities. Environmental changes may support function or allow discharge even when recovery is limited (p227).</details>
+
+**8. What proportion of people admitted from hospital are readmitted within a month in the chapter's figures?**
+
+<details data-recall-key="16s:9"><summary>Answer</summary>About one in five within <strong>30 days</strong> (p230).</details>
+
+**9. Why can a hospital transfer permanently alter baseline function?**
+
+<details data-recall-key="16s:10"><summary>Answer</summary>Bed rest can cause deconditioning and loss of transfer or walking ability. Delirium, devices, infection and pressure injuries can compound the decline (p230).</details>
+
+**10. What does INTERACT add when an acute illness develops?**
+
+<details data-recall-key="16s:11"><summary>Answer</summary>Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).</details>
+
+**11. Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?**
+
+<details data-recall-key="16s:12"><summary>Answer</summary>Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).</details>
+
+**12. Should chronic catheter use itself trigger continuous antibiotic prophylaxis?**
+
+<details data-recall-key="16s:13"><summary>Answer</summary>No. The prophylaxis row specifically advises against continuous antibiotics in chronically catheterized residents (p232).</details>
+
+**13. Why discuss goals before an acute illness?**
+
+<details data-recall-key="16s:14"><summary>Answer</summary>Advance planning allows the resident or proxy to consider whether treatment on site, hospitalization or comfort care fits the resident's preferences and likely benefit (p232–234).</details>
+
+**14. Where does autonomy enter routine long-term care?**
+
+<details data-recall-key="16s:15"><summary>Answer</summary>Residents with capacity may choose daily routines and voice preferences about care. When capacity is impaired, involve the appropriate surrogate and continue to attend to the resident's wishes (p234).</details>
 
 ## הגדרות מצב תפקודי וסמכות קביעת סטטוס בבית חולים כללי (נוהל 0.2.1 וחוזר 26/2010) — not from Hazzard
 
@@ -218,65 +278,3 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 - **כיבוד מרשמים והפניות, מרפאה מתאמת ומיצוי זכויות (סעיפים 3.1, 5–6, עמ׳ 1–2).** קופת החולים חייבת **לכבד מרשמים והפניות של רופאי המוסד הסיעודי ללא אישור מקדים** של מוקד או רופא מחוזי בכל מקרה שבו רופא קופה ראשוני בקהילה אינו נדרש לאישור כזה (סעיף 5.1). לשירות המחייב אישור פונה המוסד אל **המרפאה המתאמת (המרפאה הווירטואלית)** של הקופה במחוז (סעיפים 3.1, 5.2). באי־הסכמה פונים (רצוי בכתב) לאגף לגריאטריה או לגריאטר המחוזי (סעיף 5.3). השירות הסוציאלי של המוסד נדרש לפעול באופן אקטיבי למיצוי מלוא זכויות הדייר בקופת החולים (סעיף 6).
 
 שאלות בחינה מקושרות: [2020 שאלה 85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [יוני 2022 שאלה 58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [יוני 2023 שאלה 90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9)
-
-## Past exam questions
-
-- [June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675) — Printed page 232.
-
-## Recall drill
-
-**1. What distinguishes short-stay from long-stay goals?**
-
-<details><summary>Answer</summary>After an acute illness, stabilization and recovery of sufficient function to return home may be realistic. Long-stay care often emphasizes maintaining abilities, comfort and quality of life (p224, p227).</details>
-
-**2. Who may detect an important change before the clinician sees the resident?**
-
-<details><summary>Answer</summary>Direct-care staff who know the resident's usual mobility, intake and behavior. Include their observations in the assessment (p221, p223).</details>
-
-**3. What makes an interdisciplinary plan actionable?**
-
-<details><summary>Answer</summary>Specify the problem, the goal agreed with the resident, the intervention, the responsible team members and a review date (p225).</details>
-
-**4. Why document function on entry as well as diagnoses?**
-
-<details><summary>Answer</summary>A baseline allows the team to distinguish established impairments from relocation effects or a new and potentially reversible decline (p226).</details>
-
-**5. What should a pharmacist check in the transferred medication list?**
-
-<details data-recall-key="16s:6"><summary>Answer</summary>Reconcile the list and check indications, interactions with other drugs or diseases, stop dates and the planned monitoring (p227).</details>
-
-**6. Which nutrition intervention may be missed when weight falls?**
-
-<details data-recall-key="16s:7"><summary>Answer</summary>Review intake, food preferences and whether a restrictive diet is both unnecessary and unappetizing (p227).</details>
-
-**7. What is a reasonable therapy goal when further gains are unlikely?**
-
-<details data-recall-key="16s:8"><summary>Answer</summary>Preserve current abilities. Environmental changes may support function or allow discharge even when recovery is limited (p227).</details>
-
-**8. What proportion of people admitted from hospital are readmitted within a month in the chapter's figures?**
-
-<details data-recall-key="16s:9"><summary>Answer</summary>About one in five within <strong>30 days</strong> (p230).</details>
-
-**9. Why can a hospital transfer permanently alter baseline function?**
-
-<details data-recall-key="16s:10"><summary>Answer</summary>Bed rest can cause deconditioning and loss of transfer or walking ability. Delirium, devices, infection and pressure injuries can compound the decline (p230).</details>
-
-**10. What does INTERACT add when an acute illness develops?**
-
-<details data-recall-key="16s:11"><summary>Answer</summary>Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).</details>
-
-**11. Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?**
-
-<details data-recall-key="16s:12"><summary>Answer</summary>Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).</details>
-
-**12. Should chronic catheter use itself trigger continuous antibiotic prophylaxis?**
-
-<details data-recall-key="16s:13"><summary>Answer</summary>No. The prophylaxis row specifically advises against continuous antibiotics in chronically catheterized residents (p232).</details>
-
-**13. Why discuss goals before an acute illness?**
-
-<details data-recall-key="16s:14"><summary>Answer</summary>Advance planning allows the resident or proxy to consider whether treatment on site, hospitalization or comfort care fits the resident's preferences and likely benefit (p232–234).</details>
-
-**14. Where does autonomy enter routine long-term care?**
-
-<details data-recall-key="16s:15"><summary>Answer</summary>Residents with capacity may choose daily routines and voice preferences about care. When capacity is impaired, involve the appropriate surrogate and continue to attend to the resident's wishes (p234).</details>

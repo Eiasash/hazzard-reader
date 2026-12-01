@@ -5866,6 +5866,7 @@ for(const link of copy.querySelectorAll('a[href]')){
   const block=link.closest('p,li,td,th,dd,blockquote,figcaption');
   if(block&&link.textContent.trim()&&block.textContent.trim()===link.textContent.trim())link.dataset.standaloneLink='';
 }
+HazzardChapterContent.wrapInlineCitations(copy);
 if(copy.querySelector('[data-point]'))syncPointBadges(copy);
 }
 const inspectedPointStores=new Map();

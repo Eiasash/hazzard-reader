@@ -82,12 +82,6 @@ Exam topics link to the marked chapter and the corresponding questions.
 
 **A focal mass and a systemic protein disorder need different investigations.** Biopsy a suspected solitary plasmacytoma and examine marrow and imaging for disease elsewhere. Local radiation can be curative, with follow-up for progression to myeloma. In AL amyloidosis a small clone produces pathogenic light chains. Proteinuria, cardiomyopathy, neuropathy, macroglossia or periorbital purpura can provide clues. Confirm amyloid in tissue and type the deposit because a coincidental monoclonal protein can accompany a different amyloid. Cardiac involvement strongly affects prognosis, and treatment targets the plasma-cell clone (p. 1506).
 
-## Israeli context
-
-**מהפניה לבירור המטולוגי.** באיכילוב רופא המשפחה או מחלקת האשפוז יכולים להפנות מטופל חדש למרפאה ההמטולוגית. לאחר תשאול ובדיקה גופנית הצוות בוחר בדיקות לפי השאלה הקלינית. במעבדה הצמודה אפשר לבצע משטח דם ואפיון תאים ב־FACS לצורך אבחון לוקמיה, וכן בדיקות של חלבוני הנסיוב לאבחון מיאלומה ולמעקב אחריה. [איכילוב, ״יחידות ומרפאות המטולוגיה״, הסעיף ״על הטיפול והצוות״](https://www.tasmc.org.il/unit-index-page/internalmed/hematology/ambulatory/).
-
-**לימפומה ומיאלומה בגיל המבוגר.** באיכילוב פועלת מרפאה משותפת להמטולוגיה ולגריאטריה המיועדת למטופלים מבוגרים עם לימפומה או מיאלומה. ההערכה מתייחסת למחלות הרקע, לתרופות הקבועות, לתפקוד ולקוגניציה, וכן לקשיים חברתיים וכלכליים. המידע מסייע לצוות לבחור טיפול המתאים למטופל ולתכנן תמיכה במהלך הטיפול. [איכילוב, ״יחידות ומרפאות המטולוגיה״, הסעיף ״המטולוגיה לגיל המבוגר״](https://www.tasmc.org.il/unit-index-page/internalmed/hematology/ambulatory/).
-
 ## Summary
 
 ### Definition & diagnosis
@@ -154,8 +148,13 @@ Exam topics link to the marked chapter and the corresponding questions.
 - [May 2024 Q85 — mcq-d7ef5d7a467c8ade6436f4f5](?chapter=bank&q=mcq-d7ef5d7a467c8ade6436f4f5)
 - [June 2026 Q99 — mcq-c0958b48b6b8fb43106b759b](?chapter=bank&q=mcq-c0958b48b6b8fb43106b759b)
 
-## Table 95-1 — book image
-
+## MDS prognostic scoring — book image
 ![Hazzard 8e, Table 95-1, p.1485](hazzard8e_ch95_table95-1_p1485.png)
 
 [May 2024 Q12](?chapter=bank&q=mcq-834756aabc08598d8f45a7f5)
+
+## Israeli context
+
+**מהפניה לבירור המטולוגי.** באיכילוב רופא המשפחה או מחלקת האשפוז יכולים להפנות מטופל חדש למרפאה ההמטולוגית. לאחר תשאול ובדיקה גופנית הצוות בוחר בדיקות לפי השאלה הקלינית. במעבדה הצמודה אפשר לבצע משטח דם ואפיון תאים ב־FACS לצורך אבחון לוקמיה, וכן בדיקות של חלבוני הנסיוב לאבחון מיאלומה ולמעקב אחריה. [איכילוב, ״יחידות ומרפאות המטולוגיה״, הסעיף ״על הטיפול והצוות״](https://www.tasmc.org.il/unit-index-page/internalmed/hematology/ambulatory/).
+
+**לימפומה ומיאלומה בגיל המבוגר.** באיכילוב פועלת מרפאה משותפת להמטולוגיה ולגריאטריה המיועדת למטופלים מבוגרים עם לימפומה או מיאלומה. ההערכה מתייחסת למחלות הרקע, לתרופות הקבועות, לתפקוד ולקוגניציה, וכן לקשיים חברתיים וכלכליים. המידע מסייע לצוות לבחור טיפול המתאים למטופל ולתכנן תמיכה במהלך הטיפול. [איכילוב, ״יחידות ומרפאות המטולוגיה״, הסעיף ״המטולוגיה לגיל המבוגר״](https://www.tasmc.org.il/unit-index-page/internalmed/hematology/ambulatory/).

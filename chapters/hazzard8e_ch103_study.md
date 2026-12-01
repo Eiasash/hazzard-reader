@@ -22,7 +22,6 @@ Study summary of Chapter 103; the book and the full chapter are the reference.
 - Gabapentin: the authors report clinical benefit at **100–600 mg/day** despite inconclusive fibromyalgia evidence; sedation and dizziness also limit use (p1649).
 - Milnacipran has approved fibromyalgia efficacy, but these authors do not prescribe it in older adults because of insufficient age-specific data (pp1647, 1649).
 
-
 ### Sorting widespread pain, sleep disturbance and focal muscle pain
 
 - Ask what else accompanies widespread pain. Fatigue, waking unrefreshed and cognitive complaints help characterize fibromyalgia. Review changes in drugs, sleep, mood and activity, and examine for synovitis, weakness or other findings that need a different workup. Rheumatic disease and fibromyalgia can coexist (p1643–1646).
@@ -125,8 +124,7 @@ The two syndromes meet again during follow-up. Someone with predominantly region
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 103-4 — book image
-
+## Fibromyalgia and widespread pain treatments — book image
 <a id="p1649"></a>
 
 ![Hazzard 8e, Table 103-4, p.1649](hazzard8e_ch103_table103-4_p1649.png)

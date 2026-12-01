@@ -133,8 +133,7 @@ Autoimmune atrophic gastritis can remain clinically quiet for years. The patholo
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 85-2 — book image
-
+## Medications causing pill esophagitis — book image
 <a id="p1316"></a>
 
 ![Hazzard 8e, Table 85-2, p.1316](hazzard8e_ch85_table85-2_p1316.png)

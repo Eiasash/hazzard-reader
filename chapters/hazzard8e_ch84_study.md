@@ -24,7 +24,6 @@ Study summary of Chapter 84; the book and the full chapter are the reference.
 - Suspected colonic ischemia warrants CT-based assessment and close monitoring, together with hemodynamic stabilization, optimization of cardiac function, and bowel rest. Broad-spectrum antibiotics are used for moderate or severe cases (p1310).
 - Acute colonic pseudo-obstruction often follows severe illness, abdominal surgery, or orthopedic surgery of the hip, pelvis or knee; distinguish it from mechanical obstruction. Cecal diameter at least **12 cm** marks megacolon and increased concern for perforation (p1310). Correct reversible contributors, including electrolyte disturbances (p1311).
 
-
 ### Long-standing colitis and postoperative abdominal distention
 
 - The surveillance decision concerns chronic inflammation in the colon. Both the extent and persistence of inflammation matter. Crohn colitis can carry a risk comparable to ulcerative colitis. The chapter cites cumulative colorectal cancer risks in UC (ulcerative colitis) of **2% after 10 years** and **18% after 30 years**. A patient with long-standing colonic disease is therefore assessed for surveillance even if currently well. A retained rectal stump after subtotal colectomy still needs attention (p1309).

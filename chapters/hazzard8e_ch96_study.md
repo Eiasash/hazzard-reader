@@ -40,7 +40,6 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 - Warfarin requires parenteral anticoagulant overlap for at least **5 days** and until INR is above **2.0** for at least **24 hours**; therapeutic INR is **2.0–3.0** (p1520).
 - Warfarin requires close INR monitoring because older adults may be more sensitive and have more food and drug interactions. Direct oral anticoagulants (DOACs) are effective in carefully selected older adults (p1509, p1520).
 
-
 ### Working from the presentation to the test
 
 - After excessive bleeding at an operation, ask about previous operations, trauma and spontaneous bruising. An isolated prolonged aPTT with a normal PT and platelet count changes the differential. In factor XI deficiency the history can be quiet until a surgical challenge. Vitamin K deficiency more often prolongs PT, while advanced DIC can prolong both tests (p1511–1513).
@@ -134,16 +133,14 @@ Consider bleeding risk independently. Active peptic ulceration, platelets below 
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Figure 96-3 — book image
-
+## Evaluation of thrombocytopenia — book image
 <a id="p1514"></a>
 
 ![Hazzard 8e, Figure 96-3, p.1514](hazzard8e_ch96_figure96-3_p1514.png)
 
 [June 2026 Q12](?chapter=bank&q=mcq-3906ed2ba944bc31f884ba0c)
 
-## Table 96-2 — book image
-
+## Coagulation screening tests — book image
 <a id="p1513"></a>
 
 ![Hazzard 8e, Table 96-2, p.1513](hazzard8e_ch96_table96-2_p1513.png)

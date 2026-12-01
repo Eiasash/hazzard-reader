@@ -28,14 +28,6 @@ Treating the heart failure addresses the immediate harm. A discharge plan must a
 
 When a dehydrated older adult with dementia presents with hypernatremia, renal impairment and marked hyperglycemia, improved alertness after fluids does not resolve the need for inpatient care. A prolonged lapse in follow-up, poor general condition and dependence on the accompanying guardian raise concern about how food, fluids and treatment have been provided. Reassess the patient directly as alertness improves. Identify unmet needs, document observed findings and record who supplied each part of the history. A guardian’s signature cannot resolve the clinical need for admission or the safety concern. The site of care, protection measures and reporting each require a decision. [Israeli hospital protection procedure, §9](?chapter=48#ch48-il-protection) · [ED team coordination, Ch. 15, p. 213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe).
 
-## Israeli context
-
-**זיהוי ותיעוד.** בהתעמרות נפשית ייתכנו השפלה, ענישה ובידוד. פחד בנוכחות המטפל או סירוב לדבר מחייבים בירור רגיש. בהזנחה עשויים להופיע התייבשות, תת־תזונה, היגיינה ירודה או מחסור בתרופות. מזמינים מיד רופא ועובד סוציאלי, מתעדים את השיחות והממצאים ובודקים פניות קודמות. הנוהל ממליץ לשקול צילום של הפגיעות לאחר קבלת הסכמה. [חוזר מנכ״ל 22/03, סעיפים 8.1–8.7, עמ׳ 6 ונספח 1, עמ׳ 8–9](?chapter=48#ch48-il-interview).
-
-**למי מדווחים ומתי.** חסר ישע הוא מי שאינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו בשל גיל, מחלה, מוגבלות או סיבה אחרת. מבררים בפועל את יכולת האדם לדאוג לעצמו ואת אחריות המטפל. אם במסגרת תפקידו של איש המקצוע יש יסוד סביר לחשוב שאחראי עבר בחסר ישע עבירה מהמנויות בחוק, מדווחים בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה. חשוב לשתף את המטופל גם כאשר חובת הדיווח אינה תלויה בהסכמתו. [חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד(ב),(ח)](?chapter=48#ch48-il-report) (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).
-
-**אשפוז ושחרור.** כשיש חשד להתעמרות ונדרש אשפוז עקב הפגיעה, הנוהל קובע אשפוז ל־24 שעות לפחות או נקיטת אמצעי הגנה מיידיים אחרים, בנוסף לדיווח. בוחנים בנפרד את הצורך הרפואי באשפוז. מתאמים את השחרור עם פקיד הסעד והצוות המטפל. סעיף 10.2 עוסק בהודעה לשירותי הרווחה בהמשך הטיפול ובהסכמת המטופל או באמצעות פקיד הסעד. [חוזר מנכ״ל 22/03, סעיפים 8.5 ו־9–10, עמ׳ 6](?chapter=48#ch48-il-protection).
-
 ## Recognizing the different forms
 
 Mistreatment can involve a breach of trust or targeting because of age or disability. A single household may combine threats, theft, inadequate food and physical injury. Ask who was responsible for the unmet need, what help was available and whether the person could obtain it. Deliberate withholding and a caregiver who cannot meet demands may leave similar findings but require different support. A history of intimate partner violence may long predate either partner’s disability. [Definitions and examples, pp. 719–720](?chapter=48#p719).
@@ -85,6 +77,22 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 - Consider neglect and failures of care planning, as well as staff abuse (p725).
 - Resident-to-resident verbal, physical and sexual mistreatment also occurs; institutional safeguards do not eliminate the need for vigilance (p726).
 
+## Exam questions
+
+<cite class="study-locator">Three past-exam questions link to this topic through the Israeli procedure, and June 2026 Q28 also cites Chapter 15, page 213.</cite>
+
+- [June 2022 Q60](?chapter=bank&q=mcq-e3c3ec0e57070e39c010d2fe)
+- [June 2023 Q82](?chapter=bank&q=mcq-e8ba38432f0a33923c977eb3)
+- [June 2026 Q28](?chapter=bank&q=mcq-632ba530eb4611e16d60adfe)
+
+## Israeli context
+
+**זיהוי ותיעוד.** בהתעמרות נפשית ייתכנו השפלה, ענישה ובידוד. פחד בנוכחות המטפל או סירוב לדבר מחייבים בירור רגיש. בהזנחה עשויים להופיע התייבשות, תת־תזונה, היגיינה ירודה או מחסור בתרופות. מזמינים מיד רופא ועובד סוציאלי, מתעדים את השיחות והממצאים ובודקים פניות קודמות. הנוהל ממליץ לשקול צילום של הפגיעות לאחר קבלת הסכמה. [חוזר מנכ״ל 22/03, סעיפים 8.1–8.7, עמ׳ 6 ונספח 1, עמ׳ 8–9](?chapter=48#ch48-il-interview).
+
+**למי מדווחים ומתי.** חסר ישע הוא מי שאינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו בשל גיל, מחלה, מוגבלות או סיבה אחרת. מבררים בפועל את יכולת האדם לדאוג לעצמו ואת אחריות המטפל. אם במסגרת תפקידו של איש המקצוע יש יסוד סביר לחשוב שאחראי עבר בחסר ישע עבירה מהמנויות בחוק, מדווחים בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה. חשוב לשתף את המטופל גם כאשר חובת הדיווח אינה תלויה בהסכמתו. [חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד(ב),(ח)](?chapter=48#ch48-il-report) (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).
+
+**אשפוז ושחרור.** כשיש חשד להתעמרות ונדרש אשפוז עקב הפגיעה, הנוהל קובע אשפוז ל־24 שעות לפחות או נקיטת אמצעי הגנה מיידיים אחרים, בנוסף לדיווח. בוחנים בנפרד את הצורך הרפואי באשפוז. מתאמים את השחרור עם פקיד הסעד והצוות המטפל. סעיף 10.2 עוסק בהודעה לשירותי הרווחה בהמשך הטיפול ובהסכמת המטופל או באמצעות פקיד הסעד. [חוזר מנכ״ל 22/03, סעיפים 8.5 ו־9–10, עמ׳ 6](?chapter=48#ch48-il-protection).
+
 ## חוזר מנכ״ל משרד הבריאות 22/03: נוהל טיפול בזקנים נפגעי התעמרות — not from Hazzard
 
 *מקור מחוץ להזארד (not from Hazzard) — משרד הבריאות, חוזר המנהל הכללי מס׳ **22/03** מיום כ״ד בחשון תשס״ד (**19.11.03**): נוהל טיפול בזקנים נפגעי התעמרות (חתום בידי ד״ר בעז לב; [כרטיס קריאה נדרשת](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)).*
@@ -120,11 +128,3 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 - **שחרור מבית החולים והמשך טיפול (סעיפים 10.1–10.2, עמ׳ 6):** **שחרור הזקן מבית החולים ייעשה בעצה אחת עם פקיד הסעד ועם הצוות המטפל.** מסירת הודעה לשירותי הרווחה בקהילה להמשך מעקב תיעשה בתיאום עם הזקן ובהסכמתו (או באמצעות פקיד הסעד).
 
 שאלות בחינה מקושרות: [יוני 2022 שאלה 60](?chapter=bank&q=mcq-e3c3ec0e57070e39c010d2fe) · [יוני 2023 שאלה 82](?chapter=bank&q=mcq-e8ba38432f0a33923c977eb3) · [יוני 2026 שאלה 28](?chapter=bank&q=mcq-632ba530eb4611e16d60adfe)
-
-## Exam questions
-
-<cite class="study-locator">Three past-exam questions link to this topic through the Israeli procedure, and June 2026 Q28 also cites Chapter 15, page 213.</cite>
-
-- [June 2022 Q60](?chapter=bank&q=mcq-e3c3ec0e57070e39c010d2fe)
-- [June 2023 Q82](?chapter=bank&q=mcq-e8ba38432f0a33923c977eb3)
-- [June 2026 Q28](?chapter=bank&q=mcq-632ba530eb4611e16d60adfe)

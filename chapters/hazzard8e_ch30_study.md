@@ -69,17 +69,25 @@ Before prescribing weight loss, ask whether a weight-related condition is limiti
 
 **Different settings, different goals.** After hip fracture, oral supplementation in undernourished patients can reduce complications. Dyspnea, systemic inflammation and early satiety contribute to poor intake in COPD. In nursing homes, fortified favorites, snacks and assisted meals can stabilize weight. For advanced dementia, Hazzard describes the American Geriatrics Society preference for assisted oral feeding. Tube feeding has not demonstrated better survival or protection against aspiration or pressure injury and may increase agitation and the use of restraints. [Special issues, p. 435](?chapter=30#ch30-dementia).
 
-## Israeli context
+### AGS Choosing Wisely Recommendations on Nutrition, Feeding Tubes, and Appetite Stimulants (2014) — not from Hazzard
 
-**הזנה לאחר אירוע מוחי.** חוזר מינהל הרפואה 41/2014 קושר את ההחלטה להזין בצינור לסיקור סיכון, הערכה תזונתית והערכת בליעה לפי הצורך. הדיאטנית קובעת תוכנית אישית הכוללת גם נוזלים וקצב הזנה, תוך התייחסות מפורשת למניעת תסמונת חידוש הזנה. כשמטופל עובר עם זונדה חדשה מאשפוז כללי להמשך טיפול, חוות דעת קלינאית תקשורת על הבליעה ועל פוטנציאל השיקום נדרשת לפני ההעברה או בתוך שבוע בקהילה. [חוזר 41/2014, סעיפים 5.1–5.6, 6.2, 8.2 ו־9.3](https://www.gov.il/BlobFolder/policy/mr41-2014/he/files_circulars_mr_mr41_2014.pdf).
+*Not from Hazzard — Source: American Geriatrics Society (AGS), Choosing Wisely: Ten Things Physicians and Patients Should Question (Items 1–5 released February 21, 2013; Items 6–10 released February 27, 2014), Items 1, 8, and 9.*
 
-**האכלה בדמנציה מתקדמת.** משרד הבריאות ממליץ להתאים את המרקם לטעם וליכולת הבליעה, להושיב כשהמטופל ערני, לאפשר זמן בין כפות ולשים לב לכאב או למצוקה. אין לכפות פתיחת פה. שיעול בזמן הארוחה מצדיק פנייה לצוות המטפל והערכת בליעה לפי הצורך. [משרד הבריאות, לפני הארוחה, בזמן הארוחה ולאחריה, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/dementia-nutrition/advanced-nutrition/).
+#### Item 8 — Avoid prescription appetite stimulants or high-calorie supplements for anorexia or cachexia
 
-**הנחיות האיגודים בישראל.** ההנחיה הקלינית הישראלית ממליצה על אכילה דרך הפה בכל שלבי הדמנציה ועל דיון מוקדם עם המטופל כשהוא כשיר. בקשיי בליעה מתקדמים דנים עם המשפחה וצוות רב־מקצועי בתועלת, בסבל הכרוך בכל דרך וברצון המטופל ובערכיו. [טיפול בדמנציה ומניעתה, הר״י, פברואר 2023, עמ׳ 20](https://www.gov.il/BlobFolder/generalpage/dementia-registry/he/units_malbam_clinical_117_DementiaTreatment_israel2023.pdf).
+Unintentional weight loss is common in medically ill or frail older adults, yet the American Geriatrics Society advises **against** prescribing appetite stimulants or high-calorie supplements to treat anorexia or cachexia (AGS Choosing Wisely 2014, Item 8, p. 2). Instead, clinicians should **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2).
 
-**ההקשר המשפטי בישראל.** המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן. לפי החלטות המותב, לחולה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי ובתיעוד הנימוקים והוריות הנגד. כשהזנה פומית אינה מספקת, המותב מתאר נסיבות לשקילת חלופה ואף PEG. אין להתקין PEG בחולה עם דמנציה הנוטה למות בעת מחלה חריפה. בחולה עם דמנציה בשלב סופי כהגדרתו בחוק, ההנחיה להימנע מהתקנת PEG חלה גם בהיעדר מחלה חריפה. אין להחיל את הניסוח האמריקאי ככלל משפטי גורף בישראל. [המלצות המותב, עמ׳ 1–2 ו־5–6, החלטות א–י](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
+Although **high-calorie supplements** can increase body weight in older adults, there is **no evidence** that they improve other clinically important outcomes such as quality of life, mood, functional status, or survival (p. 2). **Megestrol acetate** produces only minimal gains in appetite and weight, offers no improvement in quality of life or survival, and increases the risk of thrombotic events, fluid retention, and death: among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies (p. 2). The **2012 AGS Beers Criteria** list both **megestrol acetate** and **cyproheptadine** as medications to avoid in older adults (p. 2). Systematic reviews of **cannabinoids**, dietary polyunsaturated fatty acids (**DHA and EPA**), **thalidomide**, and **anabolic steroids** found inadequate evidence of efficacy and safety for weight gain (p. 2). **Mirtazapine** is likely to increase appetite and weight when prescribed for depression, but there is little evidence supporting its use to stimulate appetite or weight gain in the absence of depression (p. 2).
 
-**תזונה ומניעה.** משרד הבריאות ממליץ על דפוס אכילה ים־תיכוני המבוסס בעיקר על מזון צמחי, עם דגים ופחות בשר מעובד. במחקר הישראלי DIRECT PLUS נבדקו במשך 18 חודשים מדדי MRI של ניוון מוחי. בניתוח המשתתפים מגיל 50 נמצא הבדל בחלק מהמדדים לטובת ההתערבות הים־תיכונית, והבדלים בולטים יותר בקבוצת התזונה הירוקה. אוכלוסיית המחקר הייתה ברובה גברים עם השמנה בטנית או הפרעת שומנים. אלה מדדי הדמיה, והמחקר לא בחן הפחתה באבחנות חדשות של דמנציה. [משרד הבריאות, תזונה למניעת דמנציה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/prevention/preventive-diet/) · [DIRECT PLUS, Results, Figures 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9071484/).
+#### Item 9 — Conduct a drug regimen review before prescribing
+
+Clinicians should **not prescribe a medication without conducting a drug regimen review** (AGS Choosing Wisely 2014, Item 9, p. 2). Because older adults disproportionately use prescription and nonprescription drugs, polypharmacy reduces adherence and raises the risk of adverse drug reactions, cognitive impairment, falls, and functional decline. A structured medication review identifies high-risk medications, drug interactions, drugs continued beyond their indication, unnecessary medications (including appetite-suppressing agents), and medication underuse, reducing overall medication burden; an **annual medication review** is a quality indicator for prescribing in vulnerable older adults (p. 2).
+
+#### Item 1 — Avoid percutaneous feeding tubes in advanced dementia
+
+Clinicians should **not recommend percutaneous feeding tubes in patients with advanced dementia**, and should instead offer **oral assisted feeding** (AGS Choosing Wisely 2014, Item 1, p. 1). Careful hand-feeding in severe dementia is at least as good as tube feeding for the outcomes of **death, aspiration pneumonia, functional status, and patient comfort**, and **food is the preferred nutrient** (p. 1). Tube feeding is associated with **agitation, increased use of physical and chemical restraints, and worsening pressure ulcers** (p. 1).
+
+Tested: [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
 
 ## Summary
 
@@ -107,29 +115,21 @@ Before prescribing weight loss, ask whether a weight-related condition is limiti
 - Mirtazapine lacks high-quality evidence for weight gain without depression. Routine micronutrient supplements have no demonstrated benefit without deficiency or high deficiency risk (p406, p429).
 - Low albumin does not prove inadequate feeding, and obesity does not exclude malnutrition (p406, p423).
 
-## AGS Choosing Wisely Recommendations on Nutrition, Feeding Tubes, and Appetite Stimulants (2014) — not from Hazzard
-
-*Not from Hazzard — Source: American Geriatrics Society (AGS), Choosing Wisely: Ten Things Physicians and Patients Should Question (Items 1–5 released February 21, 2013; Items 6–10 released February 27, 2014), Items 1, 8, and 9.*
-
-### Item 8 — Avoid prescription appetite stimulants or high-calorie supplements for anorexia or cachexia
-
-Unintentional weight loss is common in medically ill or frail older adults, yet the American Geriatrics Society advises **against** prescribing appetite stimulants or high-calorie supplements to treat anorexia or cachexia (AGS Choosing Wisely 2014, Item 8, p. 2). Instead, clinicians should **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2).
-
-Although **high-calorie supplements** can increase body weight in older adults, there is **no evidence** that they improve other clinically important outcomes such as quality of life, mood, functional status, or survival (p. 2). **Megestrol acetate** produces only minimal gains in appetite and weight, offers no improvement in quality of life or survival, and increases the risk of thrombotic events, fluid retention, and death: among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies (p. 2). The **2012 AGS Beers Criteria** list both **megestrol acetate** and **cyproheptadine** as medications to avoid in older adults (p. 2). Systematic reviews of **cannabinoids**, dietary polyunsaturated fatty acids (**DHA and EPA**), **thalidomide**, and **anabolic steroids** found inadequate evidence of efficacy and safety for weight gain (p. 2). **Mirtazapine** is likely to increase appetite and weight when prescribed for depression, but there is little evidence supporting its use to stimulate appetite or weight gain in the absence of depression (p. 2).
-
-### Item 9 — Conduct a drug regimen review before prescribing
-
-Clinicians should **not prescribe a medication without conducting a drug regimen review** (AGS Choosing Wisely 2014, Item 9, p. 2). Because older adults disproportionately use prescription and nonprescription drugs, polypharmacy reduces adherence and raises the risk of adverse drug reactions, cognitive impairment, falls, and functional decline. A structured medication review identifies high-risk medications, drug interactions, drugs continued beyond their indication, unnecessary medications (including appetite-suppressing agents), and medication underuse, reducing overall medication burden; an **annual medication review** is a quality indicator for prescribing in vulnerable older adults (p. 2).
-
-### Item 1 — Avoid percutaneous feeding tubes in advanced dementia
-
-Clinicians should **not recommend percutaneous feeding tubes in patients with advanced dementia**, and should instead offer **oral assisted feeding** (AGS Choosing Wisely 2014, Item 1, p. 1). Careful hand-feeding in severe dementia is at least as good as tube feeding for the outcomes of **death, aspiration pneumonia, functional status, and patient comfort**, and **food is the preferred nutrient** (p. 1). Tube feeding is associated with **agitation, increased use of physical and chemical restraints, and worsening pressure ulcers** (p. 1).
-
-Tested: [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
-
 ## Exam questions
 
 Two questions below cite passages in Chapter 30 that directly teach their answers.
 
 - [June 2023 Q41](?chapter=bank&q=mcq-9133456e88257f8d41edd4d4)
 - [September 2024 Q91](?chapter=bank&q=mcq-7b26cdc007e22b5187d35b3b)
+
+## Israeli context
+
+**הזנה לאחר אירוע מוחי.** חוזר מינהל הרפואה 41/2014 קושר את ההחלטה להזין בצינור לסיקור סיכון, הערכה תזונתית והערכת בליעה לפי הצורך. הדיאטנית קובעת תוכנית אישית הכוללת גם נוזלים וקצב הזנה, תוך התייחסות מפורשת למניעת תסמונת חידוש הזנה. כשמטופל עובר עם זונדה חדשה מאשפוז כללי להמשך טיפול, חוות דעת קלינאית תקשורת על הבליעה ועל פוטנציאל השיקום נדרשת לפני ההעברה או בתוך שבוע בקהילה. [חוזר 41/2014, סעיפים 5.1–5.6, 6.2, 8.2 ו־9.3](https://www.gov.il/BlobFolder/policy/mr41-2014/he/files_circulars_mr_mr41_2014.pdf).
+
+**האכלה בדמנציה מתקדמת.** משרד הבריאות ממליץ להתאים את המרקם לטעם וליכולת הבליעה, להושיב כשהמטופל ערני, לאפשר זמן בין כפות ולשים לב לכאב או למצוקה. אין לכפות פתיחת פה. שיעול בזמן הארוחה מצדיק פנייה לצוות המטפל והערכת בליעה לפי הצורך. [משרד הבריאות, לפני הארוחה, בזמן הארוחה ולאחריה, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/dementia-nutrition/advanced-nutrition/).
+
+**הנחיות האיגודים בישראל.** ההנחיה הקלינית הישראלית ממליצה על אכילה דרך הפה בכל שלבי הדמנציה ועל דיון מוקדם עם המטופל כשהוא כשיר. בקשיי בליעה מתקדמים דנים עם המשפחה וצוות רב־מקצועי בתועלת, בסבל הכרוך בכל דרך וברצון המטופל ובערכיו. [טיפול בדמנציה ומניעתה, הר״י, פברואר 2023, עמ׳ 20](https://www.gov.il/BlobFolder/generalpage/dementia-registry/he/units_malbam_clinical_117_DementiaTreatment_israel2023.pdf).
+
+**ההקשר המשפטי בישראל.** המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן. לפי החלטות המותב, לחולה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי ובתיעוד הנימוקים והוריות הנגד. כשהזנה פומית אינה מספקת, המותב מתאר נסיבות לשקילת חלופה ואף PEG. אין להתקין PEG בחולה עם דמנציה הנוטה למות בעת מחלה חריפה. בחולה עם דמנציה בשלב סופי כהגדרתו בחוק, ההנחיה להימנע מהתקנת PEG חלה גם בהיעדר מחלה חריפה. אין להחיל את הניסוח האמריקאי ככלל משפטי גורף בישראל. [המלצות המותב, עמ׳ 1–2 ו־5–6, החלטות א–י](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
+
+**תזונה ומניעה.** משרד הבריאות ממליץ על דפוס אכילה ים־תיכוני המבוסס בעיקר על מזון צמחי, עם דגים ופחות בשר מעובד. במחקר הישראלי DIRECT PLUS נבדקו במשך 18 חודשים מדדי MRI של ניוון מוחי. בניתוח המשתתפים מגיל 50 נמצא הבדל בחלק מהמדדים לטובת ההתערבות הים־תיכונית, והבדלים בולטים יותר בקבוצת התזונה הירוקה. אוכלוסיית המחקר הייתה ברובה גברים עם השמנה בטנית או הפרעת שומנים. אלה מדדי הדמיה, והמחקר לא בחן הפחתה באבחנות חדשות של דמנציה. [משרד הבריאות, תזונה למניעת דמנציה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/prevention/preventive-diet/) · [DIRECT PLUS, Results, Figures 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9071484/).

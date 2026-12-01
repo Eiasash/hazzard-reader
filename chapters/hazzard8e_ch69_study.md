@@ -26,7 +26,6 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 - In hypoxic COPD, long-term oxygen therapy improves quality of life and prolongs survival. Bilevel noninvasive ventilation can also improve quality of life and prolong survival in selected patients with COPD. In a cited trial of nasal cannula–delivered air versus oxygen (median age 65), no difference in dyspnea relief was found when patients were not hypoxic, whereas two studies of hypoxic cancer patients noted more benefit from oxygen (p1074).
 - Noninvasive ventilation may help selected patients, but mask intolerance and anxiety can cause discontinuation (p1074).
 
-
 ### Finding the source of distress and choosing a tolerable intervention
 
 - Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with undressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074).

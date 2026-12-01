@@ -136,7 +136,7 @@ Reserve chronic indwelling catheters for urinary retention causing overflow inco
 
 **Pitfall.** <a href="?chapter=47#book-table-47-12">Table 47-12</a> lists drug names and doses for the US market at publication (<a href="?chapter=47#p712">p712</a>–<a href="?chapter=47#p713">713</a>); local availability may differ.
 
-<div hidden data-study-aid="Drugs worsening continence (Table 47-4)" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Drugs worsening continence" data-reader-metadata="study-aid"></div>
 
 ## Key numbers
 

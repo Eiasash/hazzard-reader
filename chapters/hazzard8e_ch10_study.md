@@ -47,8 +47,7 @@ Two obligations can pull in different directions: respecting self-determination 
 
 Start with the patient's own account before supplying the answer. “What do you think is happening?” identifies misconceptions and the language the patient uses. Then explain the choices in a form the person can hear and understand. Avoid medical shorthand and check whether a hearing, language or literacy barrier has interfered. Ask again at the end of the discussion what the patient understands and expects. A change after clarification may indicate that the first explanation was inadequate, rather than a fundamental inability to decide (p151–152).
 
-### Taking Table 10-1 from labels to evidence
-
+### Taking the four capacity elements from labels to evidence
 Understanding includes comprehending the information, retaining it long enough for discussion and recognizing the relationship between an intervention and its possible outcome. It is possible to remember the name of an operation without understanding what it will change. Ask the patient to explain the illness, the purpose of the proposed intervention and the consequence of declining it in their own words. Repeating the consent form word for word can conceal an inability to make that link. Use follow-up questions rather than rewarding familiarity with a clinical term (p152).
 
 Appreciation asks what those facts mean *to this person*. Imagine a patient who correctly says that untreated infection can worsen and treatment can help, but insists that the positive finding could not possibly concern them. Explore why. They may reasonably dispute an uncertain result or have misunderstood who was tested. Alternatively, they may be unable to recognize any connection to their own circumstances despite a clear explanation. The informative evidence is the patient's response to clarification, not the mere fact that the clinician and patient disagree (p151–152).
@@ -114,6 +113,72 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 - Remembering the facts of a proposed treatment does not show that the person appreciates their personal implications (p152).
 - A refusal, a risky choice or a preference to delegate is not itself evidence of incapacity (p151–152).
 - Clinical capacity for a particular task can fluctuate, and a court's legal determination is a separate question (p152–155).
+
+## Past exam questions
+
+- [September 2024 Q77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae) — Printed page 151.
+
+## Recall drill
+
+**1. Which four abilities are required to make a capable decision?**
+
+<details><summary>Answer</summary>Understanding, appreciation, reasoning and expressing a choice (p151–152).</details>
+
+**2. Which question tests understanding?**
+
+<details><summary>Answer</summary>Ask the patient to explain the condition, available options and likely consequences in their own words (p152).</details>
+
+**3. How do you move from understanding to appreciation?**
+
+<details><summary>Answer</summary>Ask how the described risks, benefits and outcomes would affect this individual personally (p152).</details>
+
+**4. How can a patient show reasoning while declining the clinician's recommendation?**
+
+<details><summary>Answer</summary>Compare the options and explain how their consequences fit a consistent personal or religious priority (p152).</details>
+
+**5. What must the assessment establish about the patient's choice?**
+
+<details><summary>Answer</summary>That the patient can communicate a decision. A person with capacity may also choose to delegate decision making (p152).</details>
+
+**6. Why clarify hearing and language before reaching a conclusion?**
+
+<details><summary>Answer</summary>A failure of communication can look like poor understanding. Present the information so the patient can access it and then reassess (p152).</details>
+
+**7. Where do memory, language and frontal executive functions fit?**
+
+<details><summary>Answer</summary>They enable comprehension, retention, comparison and communication. They are underlying abilities rather than substitutes for the four criteria (p151–153).</details>
+
+**8. Can a screening score establish capacity for a particular decision?**
+
+<details><summary>Answer</summary>No cutoff settles the question. Evaluate the abilities needed for the actual decision under consideration (p153–154).</details>
+
+**9. Why ask a patient why they are making a choice in private when appropriate?**
+
+<details><summary>Answer</summary>The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the circumstances (p153–154).</details>
+
+**10. Does inability to manage bills establish incapacity to consent to medical treatment?**
+
+<details><summary>Answer</summary>No. These require different abilities. Look for observed financial errors and examine capacity for the treatment separately (p154).</details>
+
+**11. What belongs in documentation of a treatment decision?**
+
+<details><summary>Answer</summary>The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and the expressed choice (p154).</details>
+
+**12. What arrangement can suffice when financial capacity is impaired?**
+
+<details><summary>Answer</summary>A previously authorized power of attorney or appropriate assistance may make formal guardianship unnecessary, depending on circumstances (p153–154).</details>
+
+**13. How should an uncertain period of incapacity be approached?**
+
+<details><summary>Answer</summary>Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).</details>
+
+**14. How do substituted judgment and best interests differ?**
+
+<details><summary>Answer</summary>Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155).</details>
+
+**15. How can an individual participate even if unable to give full consent?**
+
+<details><summary>Answer</summary>Seek assent and attend to preferences or distress, alongside the surrogate's informed decision; cooperation may be essential to the intervention (p155).</details>
 
 ## ייפוי כוח מתמשך, ייפוי כוח רפואי והפעלה דחופה בבית חולים — not from Hazzard
 
@@ -195,69 +260,3 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 - **חובות שוטפות ומניעת ניגוד עניינים (תקנות 10(ח),(י), 15).** התומך מקיים פגישות קבועות בתדירות של **פעם אחת בחודש לפחות** (אלא אם קבע בית המשפט אחרת) ומתעד פגישות והחלטות מהותיות. פעולות משפטיות בין מקבל ההחלטות לבין התומך או קרוביו — ובהן הסכמים, **פתיחת חשבון בנק משותף או צירוף לחשבון**, **מינוי התומך למיופה כוח מתמשך** ושכר תומך — **טעונות אישור מראש של בית המשפט** (תקנה 15(א), למעט חריגים מוגדרים לבן זוג ולתומך קרוב לפי תקנה 15(ב)).
 
 שאלות בחינה מקושרות: [יוני 2026 שאלה 89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
-
-## Past exam questions
-
-- [September 2024 Q77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae) — Printed page 151.
-
-## Recall drill
-
-**1. Which four abilities are required to make a capable decision?**
-
-<details><summary>Answer</summary>Understanding, appreciation, reasoning and expressing a choice (p151–152).</details>
-
-**2. Which question tests understanding?**
-
-<details><summary>Answer</summary>Ask the patient to explain the condition, available options and likely consequences in their own words (p152).</details>
-
-**3. How do you move from understanding to appreciation?**
-
-<details><summary>Answer</summary>Ask how the described risks, benefits and outcomes would affect this individual personally (p152).</details>
-
-**4. How can a patient show reasoning while declining the clinician's recommendation?**
-
-<details><summary>Answer</summary>Compare the options and explain how their consequences fit a consistent personal or religious priority (p152).</details>
-
-**5. What must the assessment establish about the patient's choice?**
-
-<details><summary>Answer</summary>That the patient can communicate a decision. A person with capacity may also choose to delegate decision making (p152).</details>
-
-**6. Why clarify hearing and language before reaching a conclusion?**
-
-<details><summary>Answer</summary>A failure of communication can look like poor understanding. Present the information so the patient can access it and then reassess (p152).</details>
-
-**7. Where do memory, language and frontal executive functions fit?**
-
-<details><summary>Answer</summary>They enable comprehension, retention, comparison and communication. They are underlying abilities rather than substitutes for the four criteria (p151–153).</details>
-
-**8. Can a screening score establish capacity for a particular decision?**
-
-<details><summary>Answer</summary>No cutoff settles the question. Evaluate the abilities needed for the actual decision under consideration (p153–154).</details>
-
-**9. Why ask a patient why they are making a choice in private when appropriate?**
-
-<details><summary>Answer</summary>The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the circumstances (p153–154).</details>
-
-**10. Does inability to manage bills establish incapacity to consent to medical treatment?**
-
-<details><summary>Answer</summary>No. These require different abilities. Look for observed financial errors and examine capacity for the treatment separately (p154).</details>
-
-**11. What belongs in documentation of a treatment decision?**
-
-<details><summary>Answer</summary>The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and the expressed choice (p154).</details>
-
-**12. What arrangement can suffice when financial capacity is impaired?**
-
-<details><summary>Answer</summary>A previously authorized power of attorney or appropriate assistance may make formal guardianship unnecessary, depending on circumstances (p153–154).</details>
-
-**13. How should an uncertain period of incapacity be approached?**
-
-<details><summary>Answer</summary>Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).</details>
-
-**14. How do substituted judgment and best interests differ?**
-
-<details><summary>Answer</summary>Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155).</details>
-
-**15. How can an individual participate even if unable to give full consent?**
-
-<details><summary>Answer</summary>Seek assent and attend to preferences or distress, alongside the surrogate's informed decision; cooperation may be essential to the intervention (p155).</details>

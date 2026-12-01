@@ -90,6 +90,12 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 - Alpha blockers relieve symptoms more rapidly than 5-alpha-reductase inhibitors, whereas 5-alpha-reductase inhibitors have evidence for reducing the risk of urinary retention and prostate surgery (p566–567).
 - Prostate size, obstruction and symptom severity correlate weakly; a high symptom score does not itself diagnose obstruction (p555, p562).
 
+## Exam questions
+
+Past-exam questions linked to this chapter (1):
+
+- [May 2024 Q68](?chapter=bank&q=mcq-e2d127b4b2b341b7154a9425)
+
 ## Israeli context
 
 **מה מודדים בבירור אורודינמי?** במדריך מכבי מוסבר שבשלב המילוי מודדים לחצים ושואלים את הנבדק אילו תחושות הוא חש. כשהשלפוחית מלאה, הוא מתבקש להשתין למתקן שמודד את עוצמת הזרם ואת נפח השתן. בתשאול על תסמינים אפשר להיעזר גם ביומן שבו המטופל מתעד את זמני ההשתנה וקשיים כגון זרם שנפסק ומתחדש. [מכבי שירותי בריאות, הגדלה שפירה של הערמונית, 08.02.2022, סעיפי האבחון ״ניהול יומן״ ו״בדיקת אורודינמיקה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
@@ -97,9 +103,3 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 **מתי לפנות בדחיפות?** לפי מכבי, דם בשתן מחייב פנייה דחופה לרופא. חוסר יכולת פתאומי להטיל שתן, במיוחד עם כאב בבטן התחתונה ושלפוחית תפוחה, מתאים לאצירת שתן חריפה. מצב זה מחייב פנייה דחופה לחדר מיון, שם אפשר לנקז את השלפוחית בצנתר. [מכבי שירותי בריאות, ״סימפטומים״ ו״סיבוכים – אצירת שתן חריפה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
 
 **סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם. לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
-
-## Exam questions
-
-Past-exam questions linked to this chapter (1):
-
-- [May 2024 Q68](?chapter=bank&q=mcq-e2d127b4b2b341b7154a9425)

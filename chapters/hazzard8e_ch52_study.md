@@ -64,12 +64,6 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 
 **Match surgery to the distribution.** Varus malalignment with predominantly medial knee disease can be treated by a high tibial osteotomy that shifts load toward a healthier compartment. Unicompartmental replacement can suit localized disease and allow faster initial recovery, but has a higher revision rate. For symptomatic multicompartment disease, total replacement addresses all involved compartments. Comorbidities influence the likely magnitude of benefit and complication risk. For thumb-base OA, trapeziectomy is the usual surgical choice after unsuccessful conservative care. For proximal interphalangeal (PIP) hand joints, silicone-implant arthroplasty is the procedure of choice **except** at the **second PIP joint**, where arthrodesis is preferred; arthrodesis also trades motion for pain relief and stability at the distal interphalangeal (DIP) and first metatarsophalangeal (MTP) joints (pp. 789–790).
 
-## Israeli context
-
-**הסבר למטופלים.** משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר. פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה. השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק. ראו בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״. [משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
-
-**מה אפשר להציע בשיחה במרפאה.** בסעיף ״פיזיותרפיה״ מוסבר שאפשר לעבוד על שימור טווח התנועה ועל חיזוק השרירים שסביב המפרק. בסעיף ״ניתוחים״ מתוארת האפשרות לשקול החלפת מפרק כאשר הטיפול השמרני אינו מספיק. זהו דף מידע לציבור העוסק בכמה סוגי דלקת מפרקים. את בחירת התרופה והמינון יש להתאים למפרק הכואב ולמחלות הרקע. [משרד הבריאות, ״הטיפול בדלקת מפרקים״, תתי־הסעיפים ״פיזיותרפיה״ ו״ניתוחים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
-
 ## Summary
 
 **Epidemiology & burden**
@@ -189,3 +183,9 @@ Hazzard advises against more than **three injections in six months** and describ
 Approximately 25% failure rate at 10 years for high tibial osteotomy; trapeziectomy is the procedure of choice for first CMC joint OA (p789–790).
 
 </details>
+
+## Israeli context
+
+**הסבר למטופלים.** משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר. פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה. השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק. ראו בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״. [משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
+
+**מה אפשר להציע בשיחה במרפאה.** בסעיף ״פיזיותרפיה״ מוסבר שאפשר לעבוד על שימור טווח התנועה ועל חיזוק השרירים שסביב המפרק. בסעיף ״ניתוחים״ מתוארת האפשרות לשקול החלפת מפרק כאשר הטיפול השמרני אינו מספיק. זהו דף מידע לציבור העוסק בכמה סוגי דלקת מפרקים. את בחירת התרופה והמינון יש להתאים למפרק הכואב ולמחלות הרקע. [משרד הבריאות, ״הטיפול בדלקת מפרקים״, תתי־הסעיפים ״פיזיותרפיה״ ו״ניתוחים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
