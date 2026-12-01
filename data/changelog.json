@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v379",
+      "date": "2026-12-01",
+      "changes": [
+        "Aligned the desktop side-passage panel with the reading line across Study and Read pages, filtering out hidden disclosures and page stubs."
+      ]
+    },
+    {
       "version": "v378",
       "date": "2026-12-01",
       "changes": [

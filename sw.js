@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v378'; // On-demand reading and question data.
+const CACHE_VERSION = 'v379'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
