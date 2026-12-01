@@ -109,7 +109,7 @@ window.HazzardSimulation = (() => {
       if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
       if(!scored(q,s.sitting))return;
       total++;const right=selected!==null&&q.accepted.includes(selected);if(selected!==null&&scoreAccepted(q,s.sitting).includes(selected))correct++;
-      const previous=review.items[q.id];
+      const previous=HazzardReview.withGradeTime(review.items[q.id],normal.answers[q.id]);
       if(selected!==null&&(!right||previous))reviewUpdates.items[q.id]=HazzardReview.result(previous,{correct:right,unsure:previous?.unsure||false},at);
     });
     const result={sitting:s.sitting,at:ended,correct,total,timeMs:Math.max(0,ended-s.startedAt),automatic:automatic||now>=s.deadline};
