@@ -43,11 +43,15 @@ window.HazzardStats=(()=>{
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
     const eligible=q=>!q.retired&&!M().retired(q.id)&&!s.bad.value?.[q.id]?.bad&&!(q.kind!=='past'&&!s.settings.value?.includeStandout&&M().standoutHidden(q.id));
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
-    const changedAt=q=>q.content_changed?changes.get(q.id):undefined;
+    const changedAt=q=>{
+      const at=changes.get(q.id);
+      return q.content_changed&&!HazzardChanged.wordingOnly(q.id,at)?at:undefined;
+    };
     const questions=all.filter(eligible).filter(q=>{const a=s.answers.value?.[q.id],c=changedAt(q);return !c||a?.checked!==true||!Number.isInteger(a.selected)||a.at>=c;});
     const answered=q=>{const a=s.answers.value?.[q.id];return a?.checked===true&&Number.isInteger(a.selected);};
     const clean=q=>{
-      const a=s.answers.value[q.id],r=s.review.value[q.id],changed=changedAt(q);
+      const a=HazzardChanged.priorAnswer(q,s.answers.value[q.id]),r=s.review.value[q.id],changed=changedAt(q);
+      if(!a?.checked)return false;
       const rawEvents=s.log.ok?(s.log.value?.[q.id]||[]):[];
       if(!changed){
         const events=rawEvents.filter(e=>!e[5]);
@@ -192,7 +196,7 @@ window.HazzardStats=(()=>{
     }).join('');
   }
   function simulations(m){const rows=[],s=m.s;let warning='';if(s.simulation.ok)for(const r of Object.values(s.simulation.value.history))rows.push({at:r.at,label:'Simulation \u00b7 '+HazzardEvidence.sittingLabel(r.sitting),correct:r.correct,total:r.total});else warning+='<p>Simulations unavailable</p>';
-    if(!s.paper.ok)warning+='<p>Current mock unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:p.at||s.paper.value.at,label:'Current mock \u00b7 last saved',correct:list.filter(({q,a})=>q&&a?.checked&&q.accepted.includes(a.selected)).length,total:p.ids.length});}
+    if(!s.paper.ok)warning+='<p>Current mock unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:p.at||s.paper.value.at,label:'Current mock \u00b7 last saved',correct:list.filter(({q,a})=>{if(!q)return false;const prior=HazzardChanged.priorAnswer(q,a);return prior?.checked&&q.accepted.includes(prior.selected);}).length,total:p.ids.length});}
     return warning+(rows.length?rows.sort((a,b)=>b.at-a.at).map(r=>'<p>'+esc(r.label)+' \u00b7 '+date(r.at)+'<br><strong>'+r.correct+' / '+r.total+'</strong> \u00b7 includes questions seen before</p>').join(''):'');
   }
   const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);
