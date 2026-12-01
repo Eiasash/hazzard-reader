@@ -7,13 +7,13 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 - **Steroids in illness.** What instructions should an older patient with an inadequate cosyntropin response take home, and what should a woman on prednisone 5 mg daily for rheumatoid arthritis do when febrile? [June 2023 Q21](?chapter=97#exam-p1532-mcq-76624b03e2c62f9093ab0142) · [June 2026 Q20](?chapter=97#exam-p1532-mcq-0dd3353be9d7e981544cb1cf) · [Fracture prevention in chronic steroid users](?chapter=51#exam-p769-mcq-0dd3353be9d7e981544cb1cf).
 - **Steroid-related shock and adrenal testing.** A prednisone user becomes hypotensive after a hip fracture. Another patient has weight loss, orthostasis, hyponatremia and hyperkalemia. When should hydrocortisone precede testing, and when would a stimulated cortisol clarify the diagnosis? [June 2022 Q9, chapter-level teaching](?chapter=97#asked-chapter) · [2020 Q78, chapter-level teaching](?chapter=97#asked-chapter).
 - **Cushing syndrome.** Which exposure accounts for more glucocorticoid excess than pituitary or adrenal tumors? [June 2025 Q68](?chapter=97#exam-p1530-mcq-755606bb446afd8eb85ee844).
-- **Hypercalcemia.** Which PTH pattern fits myeloma, which fits tertiary hyperparathyroidism in renal disease, and which cognitive or muscular symptoms can primary disease produce? [May 2024 Q48](?chapter=97#exam-p1538-mcq-d0fbd7b7469793665d39657d) · [June 2023 Basic Q136](?chapter=97#exam-p1538-mcq-dda6ac411f9ab187b0ed6d34) · [June 2023 Basic Q119](?chapter=97#exam-p1537-mcq-cbefe6f6ea86d7a584e4cf49).
+- **Hypercalcemia.** Which PTH (parathyroid hormone) pattern fits myeloma, which fits tertiary hyperparathyroidism in renal disease, and which cognitive or muscular symptoms can primary disease produce? [May 2024 Q48](?chapter=97#exam-p1538-mcq-d0fbd7b7469793665d39657d) · [June 2023 Basic Q136](?chapter=97#exam-p1538-mcq-dda6ac411f9ab187b0ed6d34) · [June 2023 Basic Q119](?chapter=97#exam-p1537-mcq-cbefe6f6ea86d7a584e4cf49).
 - **Parathyroid surgery.** Which renal finding warrants surgery, and why does a T-score of minus 2.1 alone fall short? [September 2024 Q99](?chapter=97#exam-p1539-mcq-22e94436a9815853eed097a3) · [June 2025 Basic Q122](?chapter=97#exam-p1539-mcq-474c586de9e8dcfbda4ad496).
 - **Testosterone.** Which comorbidity makes replacement unsafe in a man with weakness and a low result? [June 2025 Q89](?chapter=97#exam-p1534-mcq-f4c9254576a742f22bfe7d34).
 - **Drug-induced prolactin elevation.** Which antipsychotic removes the dopaminergic brake on prolactin? [June 2023 Basic Q118](?chapter=97#exam-p1528-mcq-d12eab8258f56c4efbb24244).
 - **Potassium and aldosterone.** Which endocrine disorder usually causes renal potassium loss, and why can thrombocytosis produce a serum potassium of 6.4? [May 2024 Q55](?chapter=97#exam-p1533-mcq-f7f1da57f641c281b8dd1d40) · [Serum versus plasma potassium](?chapter=82#exam-p1271-mcq-f7f1da57f641c281b8dd1d40).
 - **Paget disease.** What distinguishes symptomatic pagetic bone from simple low bone density? [May 2024 Q79](?chapter=97#exam-p1541-mcq-f37f1403dad31e7fe082843a).
-- **Water and salt conservation.** How can declining aldosterone and a blunted renal response to ADH predispose an older adult to dehydration? [2020 Q76, chapter-level teaching](?chapter=97#asked-chapter).
+- **Water and salt conservation.** How can declining aldosterone and a blunted renal response to ADH (antidiuretic hormone) predispose an older adult to dehydration? [2020 Q76, chapter-level teaching](?chapter=97#asked-chapter).
 
 ## Cortisol deficiency at the bedside
 
@@ -25,11 +25,11 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-76624b03e2c62f9093ab0142" data-exam-read-page="1532" data-reader-metadata="exam"></span>
 
-**Replace a basal need, then plan for stress.** The chapter commonly uses hydrocortisone 15–20 mg daily in older patients, with the larger dose on waking and any smaller dose at lunchtime. Late dosing may cause insomnia. Its plan for fever of 101.5°F (about 38.6°C) or higher is three times the maintenance dose for three days. If vomiting prevents oral dosing, use the emergency hydrocortisone injection and seek urgent medical attention. Severe illness or major surgery requires parenteral stress coverage. Teach the patient and caregiver, arrange a steroid alert and check that the emergency kit is usable (pp. 1531–1532, Table 97-3).
+**Replace a basal need, then plan for stress.** The chapter commonly uses hydrocortisone 15–20 mg daily in older patients, with the larger dose on waking and any smaller dose at lunchtime. Late dosing may cause insomnia. Its plan for fever of 38.6 °C (101.5 °F) or higher is three times the maintenance dose for three days. If vomiting prevents oral dosing, use the emergency hydrocortisone injection and seek urgent medical attention. Severe illness or major surgery requires parenteral stress coverage. Teach the patient and caregiver, arrange a steroid alert and check that the emergency kit is usable (pp. 1531–1532, Table 97-3).
 
 <span data-exam-ids="mcq-0dd3353be9d7e981544cb1cf" data-exam-read-page="1532" data-reader-metadata="exam"></span>
 
-**Low-dose chronic prednisone still suppresses the HPA axis.** Daily prednisone as low as 5 mg can be supraphysiologic in older adults (p. 1530) and suppress the ability to mount a stress response during prolonged therapy (>1 month on p. 1532; ≥3 months in Key Clinical Points, p. 1526). In Hazzard, patients taking ≤10 mg prednisone daily (or ≤1 mg dexamethasone) still require sick-day increases, whereas those on >10 mg prednisone daily do not (p. 1532). Under current guidance (not the book), a stable outpatient taking less than 10 mg/day who develops a minor febrile illness and can absorb tablets may temporarily need 10 mg prednisone daily, generally for two to five days until well, using an individualized plan; hemodynamic instability or repeated vomiting requires urgent parenteral coverage [ESE and Endocrine Society, glucocorticoid-induced adrenal insufficiency, Table 8](https://doi.org/10.1210/clinem/dgae250). In patients on chronic glucocorticoids, also assess fracture risk separately and maintain adequate calcium intake (pp. 769, 1530–1532).
+**Low-dose chronic prednisone still suppresses the HPA (hypothalamic-pituitary-adrenal) axis.** Daily prednisone as low as 5 mg can be supraphysiologic in older adults (p. 1530) and suppress the ability to mount a stress response during prolonged therapy (>1 month on p. 1532; ≥3 months in Key Clinical Points, p. 1526). In Hazzard, patients taking ≤10 mg prednisone daily (or ≤1 mg dexamethasone) still require sick-day increases, whereas those on >10 mg prednisone daily do not (p. 1532). Under current guidance (not the book), a stable outpatient taking less than 10 mg/day who develops a minor febrile illness and can absorb tablets may temporarily need 10 mg prednisone daily, generally for two to five days until well, using an individualized plan; hemodynamic instability or repeated vomiting requires urgent parenteral coverage [ESE and Endocrine Society, glucocorticoid-induced adrenal insufficiency, Table 8](https://doi.org/10.1210/clinem/dgae250). In patients on chronic glucocorticoids, also assess fracture risk separately and maintain adequate calcium intake (pp. 769, 1530–1532).
 
 **Major physiologic stress can precipitate adrenal crisis.** In a patient on chronic glucocorticoids (or with cushingoid findings suggesting exogenous exposure) who develops shock after major trauma such as a hip fracture, suspected adrenal crisis requires immediate treatment without waiting for stimulation testing: give IV hydrocortisone and isotonic fluid, assess for bleeding and other causes of traumatic shock, and continue stress-dose glucocorticoid coverage (pp. 1531–1532; [Endocrine Society, adrenal crisis, recommendation 4.1](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency)). Mild hyperglycemia does not explain shock. By contrast, in a stable outpatient with persistent weakness and orthostatic hypotension, there is time to test adrenal reserve (pp. 1531–1532).
 
@@ -39,7 +39,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-755606bb446afd8eb85ee844" data-exam-read-page="1531" data-reader-metadata="exam"></span>
 
-**Take a route-by-route exposure history.** Ask about oral, injected, inhaled and topical treatments and nonprescription products. Review whether the dose can be reduced while keeping the underlying illness controlled. Abrupt withdrawal may expose ACTH suppression. An endogenous cortisol-secreting adrenal tumor or ACTH-producing pituitary tumor is much less common and warrants endocrine assessment when exposure does not explain the phenotype (pp. 1530–1532).
+**Take a route-by-route exposure history.** Ask about oral, injected, inhaled and topical treatments and nonprescription products. Review whether the dose can be reduced while keeping the underlying illness controlled. Abrupt withdrawal may expose ACTH (adrenocorticotropic hormone) suppression. An endogenous cortisol-secreting adrenal tumor or ACTH-producing pituitary tumor is much less common and warrants endocrine assessment when exposure does not explain the phenotype (pp. 1530–1532).
 
 ## Hypercalcemia, PTH and the decision for surgery
 
@@ -61,7 +61,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-22e94436a9815853eed097a3" data-exam-read-page="1539" data-reader-metadata="exam"></span>
 
-**Evaluate skeletal and preference indications separately.** Table 97-10 lists serum total calcium more than 1 mg/dL above the upper limit of normal, skeletal involvement (DXA T-score <−2.5 at the lumbar spine, total hip/femoral neck, or radius, or a clinical or radiographic vertebral compression fracture, especially with minimal trauma), and renal involvement. Osteopenia alone (e.g., T-score >−2.5) does not meet the DXA threshold, whereas a fragility vertebral fracture qualifies independently of the T-score. Symptoms or informed patient preference after a discussion of risks, potential benefits and alternatives may also favor surgery (pp. 1538–1539, Table 97-10).
+**Evaluate skeletal and preference indications separately.** Table 97-10 lists serum total calcium more than 1 mg/dL above the upper limit of normal, skeletal involvement (DXA [dual energy x-ray absorptiometry] T-score <−2.5 at the lumbar spine, total hip/femoral neck, or radius, or a clinical or radiographic vertebral compression fracture, especially with minimal trauma), and renal involvement. Osteopenia alone (e.g., T-score >−2.5) does not meet the DXA threshold, whereas a fragility vertebral fracture qualifies independently of the T-score. Symptoms or informed patient preference after a discussion of risks, potential benefits and alternatives may also favor surgery (pp. 1538–1539, Table 97-10).
 
 <span data-exam-ids="mcq-474c586de9e8dcfbda4ad496" data-exam-read-page="1539" data-reader-metadata="exam"></span>
 
@@ -75,7 +75,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-f4c9254576a742f22bfe7d34" data-exam-read-page="1533" data-reader-metadata="exam"></span>
 
-**Confirm both parts of the diagnosis.** Weakness, depressed mood or reduced libido alone are nonspecific. Look for compatible symptoms or signs plus low testosterone on at least two separate mornings, preferably fasting. Concurrent illness and medications can lower testosterone transiently. With altered SHBG or a borderline total result, obtain an accurate free testosterone measurement or validated calculation. High gonadotropins favor testicular failure, whereas low or inappropriately normal levels suggest central or functional suppression (pp. 1533–1534).
+**Confirm both parts of the diagnosis.** Weakness, depressed mood or reduced libido alone are nonspecific. Look for compatible symptoms or signs plus low testosterone on at least two separate mornings, preferably fasting. Concurrent illness and medications can lower testosterone transiently. With altered SHBG (sex hormone-binding globulin) or a borderline total result, obtain an accurate free testosterone measurement or validated calculation. High gonadotropins favor testicular failure, whereas low or inappropriately normal levels suggest central or functional suppression (pp. 1533–1534).
 
 <span data-exam-ids="mcq-f4c9254576a742f22bfe7d34" data-exam-read-page="1534" data-reader-metadata="exam"></span>
 
@@ -109,7 +109,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 **Treat pain and preserve function.** Consider zoledronic acid for active, symptomatic Paget disease. Correct hypocalcemia or vitamin D deficiency, check renal function and use the labeled 5 mg IV dose over at least 15 minutes only if appropriate. The Paget formulation is contraindicated below creatinine clearance 35 mL/min or with acute renal impairment. Provide gait aids, physical therapy, hearing evaluation or orthopedic referral according to the site and functional effects (p. 1542). [Zoledronic acid prescribing information, sections 2.6–2.9 and 4](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9b3737-9ce6-4a89-b76e-6aab79eba9cf).
 
-**Use 25-hydroxyvitamin D to assess stores.** PTH can maintain calcitriol despite depleted stores. Limited sun exposure, malabsorption, impaired kidney function and enzyme-inducing drugs all affect vitamin D balance. Severe deficiency can cause osteomalacia, proximal weakness, falls and fractures. For established severe deficiency the chapter offers daily replacement or a limited high-dose weekly course followed by maintenance. Hypercalciuria can precede overt toxicity. Hazzard describes the historical AGS high-risk target as above 30 ng/mL. The [original AGS consensus](https://doi.org/10.1111/jgs.12631) calls 30 ng/mL the minimum goal. The IOM general-population threshold answers a different question. Contemporary prevention guidance does not set a universal screening threshold for healthy adults (pp. 1539–1540). [Endocrine Society, 2024 guideline communication](https://doi.org/10.1210/clinem/dgae322).
+**Use 25-hydroxyvitamin D to assess stores.** PTH can maintain calcitriol despite depleted stores. Limited sun exposure, malabsorption, impaired kidney function and enzyme-inducing drugs all affect vitamin D balance. Severe deficiency can cause osteomalacia, proximal weakness, falls and fractures. For established severe deficiency the chapter offers daily replacement or a limited high-dose weekly course followed by maintenance. Hypercalciuria can precede overt toxicity. Hazzard describes the historical AGS (American Geriatrics Society) high-risk target as above 30 ng/mL. The [original AGS consensus](https://doi.org/10.1111/jgs.12631) calls 30 ng/mL the minimum goal. The IOM (Institute of Medicine) general-population threshold answers a different question. Contemporary prevention guidance does not set a universal screening threshold for healthy adults (pp. 1539–1540). [Endocrine Society, 2024 guideline communication](https://doi.org/10.1210/clinem/dgae322).
 
 **After menopause.** Ovarian estrogen production falls. Bone density declines most rapidly in the first three to five years, then more slowly. Ask about low-trauma fractures, height loss and family history, and assess fracture risk. Across endocrine disorders, choose replacement doses with declining clearance, multimorbidity, functional goals and treatment burden in mind (pp. 1525–1527, 1536).
 
@@ -134,7 +134,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 ### Adrenal
 - **Cushing syndrome: the most common cause in older patients is iatrogenic** (supraphysiologic corticosteroid dosing) (p1526, p1530).
 - **Adrenal insufficiency: the most common cause is rapid discontinuation of chronic glucocorticoid therapy** (p1526, p1531).
-- Adrenal insufficiency sick-day rule: **triple the daily hydrocortisone dose (~60 mg)** for 3 days with fever ≥**101.5°F**; give **100 mg IM hydrocortisone** if oral intake is impossible (p1526, p1531–1532).
+- Adrenal insufficiency sick-day rule: **triple the daily hydrocortisone dose (~60 mg)** for 3 days with fever **≥38.6 °C (101.5 °F)**; give **100 mg IM hydrocortisone** if oral intake is impossible (p1526, p1531–1532).
 - Usual glucocorticoid replacement: **15–20 mg hydrocortisone/day in divided doses**, avoiding late-afternoon/evening dosing (insomnia risk) (p1531).
 - The standard cosyntropin test measures peak serum cortisol at 30 or 60 minutes; the traditional, assay-dependent threshold is **18 μg/dL** (500 nmol/L), and p1531 misprints the unit as mg/dL ([Endocrine Society, recommendation 2.1](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency)).
   > Current practice (not the book): peak cortisol below 500 nmol/L (18 μg/dL, assay dependent) at 30 or 60 min indicates adrenal insufficiency — Endocrine Society primary adrenal insufficiency guideline, 2016.
@@ -148,8 +148,8 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 - Male hypogonadism diagnosis needs symptoms/signs **plus** a **consistently low morning testosterone on ≥2 occasions** (p1533).
 - Testosterone Trials (T Trials): **790 men**, average age **72**, baseline testosterone **<275 ng/dL**, treated to target **500–800 ng/dL** — improved sexual function and hemoglobin/anemia, no cognitive benefit, and increased erythrocytosis and PSA/urologic referrals (p1534–1535).
 - Monitor hematocrit at baseline, 3–6 months, then yearly; **hematocrit >54%** → reduce or stop testosterone (p1535–1536).
-- PSA/DRE screening on testosterone therapy is **not recommended in men ≥70 years** or those with life expectancy <10 years (p1536).
-- Contraindications to testosterone: active prostate or breast cancer; use caution with PSA **>4.0 ng/mL**, hematocrit **>50**, severe LUTS (IPSS **>19**), or recent MI/stroke (p1534).
+- PSA/DRE (digital rectal examination) screening on testosterone therapy is **not recommended in men ≥70 years** or those with life expectancy <10 years (p1536).
+- Contraindications to testosterone: active prostate or breast cancer; use caution with PSA **>4.0 ng/mL**, hematocrit **>50**, severe LUTS (lower urinary tract symptoms; IPSS [International Prostate Symptom Score] **>19**), or recent MI/stroke (p1534).
 - Reversible causes of functional hypogonadism to screen for before treating: obesity; medications (opioids, glucocorticoids, megestrol); hyperprolactinemia (usually drug-induced); malnutrition/energy deficit; chronic systemic illness (eg, malignancy); organ failure (lung, heart, liver, kidney) (Table 97-5, p1534).
 
 - Hematocrit >50 is the caution threshold before starting testosterone (p1534) but >54 is the threshold to stop/reduce it during treatment (p1535–1536) — these are not the same number.
@@ -157,8 +157,8 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 ### Calcium, Parathyroid, Vitamin D
 - Primary hyperparathyroidism etiology: single adenoma **80%**, diffuse hyperplasia **10–15%**, multiple adenomas **<5%**, carcinoma **<1%** (p1536).
 - Incidence peaks at **6.3 per 1000 person-years** at age **65–74**; women:men **2:1** (p1536).
-- Parathyroidectomy indications: serum calcium **>1 mg/dL above ULN**, DXA T-score **<−2.5**, creatinine clearance **<60 mL/min**, or 24-hour urine calcium **>400 mg/24h** (p1526 KCP, p1538–1539).
-- Hypercalcemia causes split by PTH status: **PTH-dependent** (common: primary hyperparathyroidism; uncommon: tertiary hyperparathyroidism, lithium, familial hypocalciuric hypercalcemia, ectopic PTH) vs **PTH-independent** (common: malignancy — osteolytic or PTHrP-humoral — and 1,25(OH)₂-vitamin D-mediated lymphoma; uncommon: thiazides, AKI, parenteral nutrition, immobilization with malignancy/Paget, granulomatous disease, hyperthyroidism/adrenal insufficiency, vitamin D/A toxicity, milk-alkali, hyperproteinemia) (Table 97-9, p1538).
+- Parathyroidectomy indications: serum calcium **>1 mg/dL above ULN (upper limit of normal)**, DXA T-score **<−2.5**, creatinine clearance **<60 mL/min**, or 24-hour urine calcium **>400 mg/24h** (p1526 KCP, p1538–1539).
+- Hypercalcemia causes split by PTH status: **PTH-dependent** (common: primary hyperparathyroidism; uncommon: tertiary hyperparathyroidism, lithium, familial hypocalciuric hypercalcemia, ectopic PTH) vs **PTH-independent** (common: malignancy — osteolytic or PTHrP (PTH-related peptide)-humoral — and 1,25(OH)₂-vitamin D-mediated lymphoma; uncommon: thiazides, AKI, parenteral nutrition, immobilization with malignancy/Paget, granulomatous disease, hyperthyroidism/adrenal insufficiency, vitamin D/A toxicity, milk-alkali, hyperproteinemia) (Table 97-9, p1538).
 - **Vitamin D thresholds differ within the chapter.** Key Clinical Point 2 defines deficiency in older patients as serum 25-hydroxyvitamin D **<30 ng/mL** (p1526). Page 1539 separately reports AGS sufficiency **>30 ng/mL** for frail, high-risk older adults and IOM sufficiency **>20 ng/mL**, insufficiency **12–20 ng/mL**, and deficiency **<12 ng/mL**.
 - Vitamin D deficiency prevalence **40–50%** in community-dwelling older adults (p1539).
 - Treatment: mild-moderate deficiency → vitamin D2/D3 **800–1000 IU/day**; severe deficiency → vitamin D3 **2000 IU/day for 6–12 months**, or vitamin D2 **50,000 IU weekly for 8–12 weeks** then vitamin D3 800–1000 IU daily (p1540).
@@ -167,7 +167,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 ### Paget Disease
 - Prevalence **2–3%** in persons **55+** in the US, predominantly White people, slightly more men (p1541).
 - Distribution: pelvis **~70%**, lumbar spine/proximal femur **~50%**, skull **~40%**, proximal tibia/humerus **~30%** (p1541).
-- Serum alkaline phosphatase is elevated in **90%** of patients; normal/near-normal AP does not exclude monostotic disease (p1542).
+- Serum alkaline phosphatase (AP) is elevated in **90%** of patients; normal/near-normal AP does not exclude monostotic disease (p1542).
 - Treatment of choice: **zoledronic acid 5 mg IV** over 15–20 minutes, often a single dose sustaining remission **5–6 years**; contraindicated if creatinine clearance **<35 mL/min** (p1542).
 
 ## Recall
@@ -176,7 +176,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <details><summary>Answer</summary>
 
-Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a fever ≥101.5°F; give 100 mg IM hydrocortisone if oral intake is not possible (p1526, p1531–1532).
+Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a fever ≥38.6 °C (101.5 °F); give 100 mg IM hydrocortisone if oral intake is not possible (p1526, p1531–1532).
 
 </details>
 

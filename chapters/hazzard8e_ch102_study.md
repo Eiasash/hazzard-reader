@@ -30,7 +30,7 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 - Distinguishing test: neurogenic claudication is **worse on treadmill, relieved on bicycle** (spinal flexion increases canal diameter); vascular claudication is bad on **both** (p1636).
 - MRI is the standard imaging modality; CT gives more detail than plain films but is a **poor modality for soft tissue**; CT myelography is infrequently used routinely but can help with lumbar deformity (eg, scoliosis) or patients unable to tolerate MRI (p1636).
 
-## Mechanical low back pain & DISH
+## Mechanical low back pain (LBP) & DISH (diffuse idiopathic skeletal hyperostosis)
 - A good deal of back pain in younger individuals is probably caused by displacement of the outer annulus fibrosis or inner nucleus pulposus; **herniation of the nucleus pulposus is less common beyond age 55** as the nucleus loses water content (p1633).
 - Mechanical LBP: intermittent, sharp, comes on/subsides rapidly, worse going from supine to sitting or with bending; weakness of L4, L5, S1-innervated muscles (Table 102-4, p1633).
 - Diffuse idiopathic skeletal hyperostosis (DISH): flowing calcification along **≥ 4 contiguous vertebral bodies**, preserved disc height, no apophyseal ankylosis — often mislabeled as disc degeneration/osteoarthritis; **no therapy needed** (p1633, p1639).
@@ -41,7 +41,7 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 
 - History clues (Table 102-5, p1634): **abrupt onset** suggests intervertebral disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain; an **insidious onset with a progressive, nonpositional course** suggests tumor, infection, nonspinal visceral pain, degenerative disc disease or osteoarthritis. Positional pain on lying-to-sitting or bending suggests mechanical low back pain; pain on standing and walking, relieved with sitting, suggests lumbar spinal stenosis; nonpositional pain suggests tumor or infection.
 - Severe pain in any position, aggravated even by rolling over in bed and coming on abruptly, suggests a vertebral compression fracture. Pain worse going from sitting to standing, with a limp or radiation to the groin, indicates possible hip disease (p1634).
-- Passive hip ROM benchmarks: **40°** abduction before the pelvis tilts, **> 100°** flexion, **50°–60°** external rotation, **20°** internal rotation (p1634).
+- Passive hip ROM (range of motion) benchmarks: **40°** abduction before the pelvis tilts, **> 100°** flexion, **50°–60°** external rotation, **20°** internal rotation (p1634).
 - L4/L5 tested via hip abduction (gluteus medius), foot dorsiflexion (tibialis anterior), and great toe extension (extensor hallucis longus); L5/S1 tested via hip extension and foot eversion (p1634–1635; Figures 102-2 and 102-3).
 
 <span data-exam-page="1636"></span>
@@ -58,7 +58,7 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 - Vertebral augmentation (vertebroplasty/kyphoplasty): evidence is low quality; one nonrandomized kyphoplasty study (pain > 1 year) of **40** treated vs **20** control patients showed fewer new fractures and better pain scores at **1 year**; reserve for persistent severe pain despite conservative therapy (p1638).
 
 > Current practice (not the book): Sham-controlled trials do not support routine vertebroplasty for osteoporotic compression fractures. Evidence for kyphoplasty against sham is more limited. Reassess analgesia, function and the diagnosis when pain persists. [ASBMR vertebral augmentation Task Force, 2019](https://pubmed.ncbi.nlm.nih.gov/30677181/).
-- Lumbar spinal stenosis: conservative therapy first (PT, analgesics, ± epidural steroid injection); a **400**-patient RCT found **minimal/no short-term benefit** of epidural steroids plus lidocaine over lidocaine alone; SPORT trial (younger patients, average age in the 40s) showed surgical benefit from 3 months sustained to **2 years**, but by **8-year** follow-up **52%** of the nonoperative arm had crossed over to surgery (p1639).
+- Lumbar spinal stenosis: conservative therapy first (PT, analgesics, ± epidural steroid injection); a **400**-patient RCT found **minimal/no short-term benefit** of epidural steroids plus lidocaine over lidocaine alone; SPORT (Spine Patient Outcomes Research Trial) trial (younger patients, average age in the 40s) showed surgical benefit from 3 months sustained to **2 years**, but by **8-year** follow-up **52%** of the nonoperative arm had crossed over to surgery (p1639).
 
 > Current practice (not the book): The chapter gives the SPORT participants’ average age as the 40s [sic]. In the lumbar stenosis study, mean baseline age was 65.5 years in the randomized cohort and 63.9 in the observational cohort. Crossover complicates interpretation of the long-term treatment comparison. [Lurie et al., SPORT, Table 1, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4288009/).
 - Surgical complication rates for lumbar decompression: **1.8% to 18%** (wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, nonunion) (p1639).

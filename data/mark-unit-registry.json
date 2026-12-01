@@ -19836,9 +19836,6 @@
       "rest-tremor-bradykinesia-and-rigidity|Rest tremor, bradykinesia and rigidity": [
         "u271"
       ],
-      "what-levodopa-and-dat-imaging-can-tell-you|What levodopa and DaT imaging can tell you": [
-        "u272"
-      ],
       "treating-motor-symptoms|Treating motor symptoms": [
         "u273"
       ],
@@ -20471,6 +20468,9 @@
       ],
       "copy|June 2022 Q89 Agonist adverse effects p944": [
         "u412"
+      ],
+      "what-levodopa-and-dat-dopamine-transporter-imaging-can-tell-you|What levodopa and DaT (dopamine transporter) imaging can tell you": [
+        "u272"
       ]
     },
     "sequenceOffsets": [
@@ -34683,9 +34683,6 @@
       "copy|NPPV/BPAP for acute COPD exacerbation with acute hypercarbia (PaCO2 >45–50 mm Hg) and respiratory acidosis (no contraindications) reduces intubation, LOS, and mortality (p1257).": [
         "u39"
       ],
-      "surgical-amp-ltot|Surgical & LTOT": [
-        "u40"
-      ],
       "copy|LTOT indicated for resting PaO2 ≤55 mm Hg or SpO2 ≤88% (daily use ≥16 h/day improves survival) (Table 81-11, p1256).": [
         "u41"
       ],
@@ -35033,6 +35030,9 @@
       ],
       "copy|Cognitive impairment can make an inhaler hard to use correctly and should inform device selection (p1248, p1255).": [
         "u233"
+      ],
+      "surgical-amp-ltot-long-term-oxygen-therapy|Surgical & LTOT (long-term oxygen therapy)": [
+        "u40"
       ]
     },
     "sequenceOffsets": [
@@ -40327,9 +40327,6 @@
       "seizures-after-stroke|Seizures after stroke": [
         "u197"
       ],
-      "aneurysmal-subarachnoid-hemorrhage|Aneurysmal subarachnoid hemorrhage": [
-        "u198"
-      ],
       "recovery-and-goals-of-care|Recovery and goals of care": [
         "u199"
       ],
@@ -40696,6 +40693,9 @@
       ],
       "copy|After a negative CT performed within six hours of symptom onset and reported by a radiologist, NICE advises against routine LP.": [
         "u260"
+      ],
+      "aneurysmal-subarachnoid-hemorrhage-sah|Aneurysmal subarachnoid hemorrhage (SAH)": [
+        "u198"
       ]
     },
     "maxId": 307,
@@ -42090,9 +42090,6 @@
       "deficits-function-and-clinical-scales|Deficits, function and clinical scales": [
         "u207"
       ],
-      "grading-dependence-with-the-clinical-frailty-scale|Grading dependence with the Clinical Frailty Scale": [
-        "u68"
-      ],
       "choosing-an-instrument-before-tavi|Choosing an instrument before TAVI": [
         "u69"
       ],
@@ -42640,6 +42637,9 @@
       ],
       "copy|June 2022 Q12 Frailty at dialysis initiation p628": [
         "u262"
+      ],
+      "grading-dependence-with-the-clinical-frailty-scale-cfs|Grading dependence with the Clinical Frailty Scale (CFS)": [
+        "u68"
       ]
     },
     "maxId": 270,
@@ -56288,9 +56288,6 @@
       "copy|AML has a distinctly worse prognosis in older adults: poor-prognosis karyotypes (5q-, 7q-), antecedent MDS, chemo-resistance pathways, and lower apoptosis of leukemic blasts after ara-C/daunorubicin (p1385–1386).": [
         "u13"
       ],
-      "cga-amp-chemotherapy-toxicity-risk-tools|CGA & Chemotherapy-Toxicity Risk Tools": [
-        "u14"
-      ],
       "copy|ECOG performance status (0 = perfect health, 5 = death) alone is not sufficient in geriatric oncology — a comprehensive geriatric assessment (CGA) adds substantial prognostic/functional information even in patients with a good ECOG PS (p1387–1388).": [
         "u15"
       ],
@@ -56599,6 +56596,9 @@
       ],
       "copy|Surgery: healing can be compromised at every phase, including inflammatory and proliferative responses and collagen remodeling. The chapter reports that geriatric comanagement can improve 90-day postoperative mortality (pp1388–1389).Current practice (not the book): The retrospective cohort of cancer surgery patients aged ≥75 found an association with lower 90-day mortality. Original surgical cohort.": [
         "u23"
+      ],
+      "cga-comprehensive-geriatric-assessment-amp-chemotherapy-toxicity-risk-tools|CGA (Comprehensive Geriatric Assessment) & Chemotherapy-Toxicity Risk Tools": [
+        "u14"
       ]
     },
     "maxId": 194,
@@ -103336,9 +103336,6 @@
         "u100",
         "u101"
       ],
-      "ra-definition-amp-classification|RA — definition & classification": [
-        "u44"
-      ],
       "ra-epidemiology|RA — epidemiology": [
         "u45"
       ],
@@ -103452,6 +103449,9 @@
       ],
       "copy|ACR COVID-19 vaccination guidance, version 5, 2023.": [
         "u121"
+      ],
+      "ra-rheumatoid-arthritis-definition-amp-classification|RA (rheumatoid arthritis) — definition & classification": [
+        "u44"
       ]
     },
     "sequenceOffsets": [
@@ -103564,9 +103564,6 @@
       ],
       "copy|MRI is the standard imaging modality; CT gives more detail than plain films but is a poor modality for soft tissue; CT myelography is infrequently used routinely but can help with lumbar deformity (eg, scoliosis) or patients unable to tolerate MRI (p1636).": [
         "u20"
-      ],
-      "mechanical-low-back-pain-amp-dish|Mechanical low back pain & DISH": [
-        "u21"
       ],
       "copy|A good deal of back pain in younger individuals is probably caused by displacement of the outer annulus fibrosis or inner nucleus pulposus; herniation of the nucleus pulposus is less common beyond age 55 as the nucleus loses water content (p1633).": [
         "u22"
@@ -103757,6 +103754,9 @@
       ],
       "copy|Lurie et al., SPORT, Table 1, 2015.": [
         "u89"
+      ],
+      "mechanical-low-back-pain-lbp-amp-dish-diffuse-idiopathic-skeletal-hyperostosis|Mechanical low back pain (LBP) & DISH (diffuse idiopathic skeletal hyperostosis)": [
+        "u21"
       ]
     },
     "sequenceOffsets": [
@@ -114176,9 +114176,6 @@
       "more-care-less-care-or-the-right-explanation|More care, less care or the right explanation?": [
         "u299"
       ],
-      "emergency-care-insurance-decisions-and-advance-planning|Emergency care, insurance decisions and advance planning": [
-        "u300"
-      ],
       "daily-life-can-make-an-otherwise-reasonable-plan-impossible|Daily life can make an otherwise reasonable plan impossible": [
         "u46"
       ],
@@ -114894,6 +114891,9 @@
       ],
       "copy|It describes self-reported isolation during the early pandemic compared with before it. Individual experiences varied, including respondents reporting no change. (p299)": [
         "u293"
+      ],
+      "emergency-care-and-advance-planning|Emergency care and advance planning": [
+        "u300"
       ]
     },
     "maxId": 300,

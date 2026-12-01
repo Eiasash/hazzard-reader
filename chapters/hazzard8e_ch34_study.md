@@ -8,7 +8,7 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 
 - Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
 - Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination (p495).
-- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). PTA4 ≥60 dB with inadequate aided speech understanding warrants referral to a cochlear implant center.
+- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). PTA4 (four-frequency pure-tone average) ≥60 dB with inadequate aided speech understanding warrants referral to a cochlear implant center.
 
 ## Family history and assessment
 
@@ -16,7 +16,7 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 
 Ask whether conversation becomes unintelligible in company and whether the patient avoids social situations. The short Hearing Handicap Inventory for the Elderly (HHIE-S) assesses perceived functional difficulty. A typical gradual bilateral history supports a presumptive clinical diagnosis after checking for other causes. Chapter 45 lists a whispered-voice test or an audioscope for bedside hearing screening (p673). Otoscopy can reveal obstructing wax (chapter 45, p673), and pure-tone audiometry (chapter 34, p493) measures each ear’s thresholds across frequencies and helps distinguish sensorineural from conductive causes; a clinic screen alone cannot confirm the type or degree of loss (p493).
 
-> Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology evaluation (ideally within 3 days) because earlier glucocorticoids may improve hearing recovery; red flags requiring ENT referral also include ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, and fluctuating or asymmetric hearing. Bedside tests (whispered voice, finger rub) have widely varying accuracy, and the 2021 USPSTF found insufficient evidence to screen asymptomatic adults ≥50 years — [Lin, NEJM 2024, pp1506–1507, 1511](https://doi.org/10.1056/NEJMcp2306778).
+> Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology evaluation (ideally within 3 days) because earlier glucocorticoids may improve hearing recovery; red flags requiring ENT referral also include ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, and fluctuating or asymmetric hearing. Bedside tests (whispered voice, finger rub) have widely varying accuracy, and the 2021 USPSTF (US Preventive Services Task Force) found insufficient evidence to screen asymptomatic adults ≥50 years — [Lin, NEJM 2024, pp1506–1507, 1511](https://doi.org/10.1056/NEJMcp2306778).
 
 ## Recognizing speech in noise
 

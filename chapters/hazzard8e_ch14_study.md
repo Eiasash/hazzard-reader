@@ -9,18 +9,17 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 - Models aim to preserve function and quality of life in the least restrictive safe setting; sustaining and spreading them requires leadership, resources and outcome feedback (p191, p203-205).
 
 **Hospital and perioperative care**
-- ACE combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
-- HELP addresses cognition, sleep, mobility, vision, hearing and hydration; the described target is age **70+** with at least one delirium risk factor (p198).
-- NICHE develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
-- Hospital VA STRIDE provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
-- AGS CoCare: Ortho co-manages hip fractures; GSV sets geriatric surgical standards; POSH coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
+- ACE (Acute Care for Elders) combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
+- HELP (Hospital Elder Life Program) addresses cognition, sleep, mobility, vision, hearing and hydration; the described target is age **70+** with at least one delirium risk factor (p198).
+- NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
+- Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
+- AGS (American Geriatrics Society) CoCare: Ortho co-manages hip fractures; GSV (Geriatric Surgery Verification) sets geriatric surgical standards; POSH (Perioperative Optimization of Senior Health) coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**
-- GRACE combines primary care with nurse-practitioner/social-worker support for low-income older adults (p200-201).
-- PACE requires age **55+**, state-certified nursing-home eligibility, residence in the service area and ability to remain safely in the community with services (p201).
-- STEADI screens, assesses modifiable fall risks and intervenes; outpatient STRIDE is a separate nurse-led fall-injury prevention model (p202).
+- GRACE (Geriatric Resources for Assessment and Care of Elders) combines primary care with nurse-practitioner/social-worker support for low-income older adults (p200-201).
+- STEADI (Stopping Elderly Accidents, Death and Injuries) screens, assesses modifiable fall risks and intervenes; outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders) is a separate nurse-led fall-injury prevention model (p202).
 - Home-Based Primary Care serves severe disabling chronic illness; Independence at Home targets high-risk, high-cost patients with limited mobility and coordinated longitudinal care (p202-203).
-- CAPABLE combines occupational therapy, nursing and home repairs to improve function and support aging in place (p203).
+- CAPABLE (Community Aging in Place—Advancing Better Living for Elders) combines occupational therapy, nursing and home repairs to improve function and support aging in place (p203).
 - UCLA dementia care uses specialist-supported nurse-practitioner co-management to support patients and caregivers; Gerofit offers exercise for eligible older veterans (p203).
 - Fit services to patient abilities and exclusion criteria; similar program names do not imply identical populations or evidence (p199, p202-203).
 - Sustain the model with an advisory team including a patient, outcome reporting, staff development and plans for dissemination (p204-205).
@@ -77,8 +76,6 @@ GRACE was designed for low-income older adults receiving primary care. A nurse p
 
 The chapter describes the low-income entry criterion as income below **200% of the federal poverty level**, alongside the published program's other eligibility conditions. Outcomes differed by baseline risk, and utilization-related savings in the high-risk group appeared by the second year. This is a useful warning about evaluation periods. A first-year budget that includes startup and staff time but no time for altered use to emerge may underestimate value. Conversely, expected future savings are not cash that a fee-for-service clinic can automatically use to pay its social worker today (p200–201).
 
-PACE addresses another population: people aged **55 or older** who meet the state's nursing-home-level-of-care requirement, live within the service area and can safely remain in the community with program support. The apparently contradictory criteria identify the purpose of the model. The person has substantial long-term-care needs but can receive coordinated services without current institutional placement. The interdisciplinary program assumes broad responsibility for services and uses its payment structure to coordinate them. A primary-care consultation alone cannot provide the same package of care (p201).
-
 For a patient who has fallen at home, STEADI begins by identifying fall risk, assessing modifiable contributors and intervening on the findings. A positive screen is the beginning, not the intervention. If the patient is unsteady when standing, the action could involve review of blood pressure, medicines, gait, vision or exercise needs according to the assessment. Outpatient STRIDE used a nurse-led approach to multifactorial fall-injury prevention. Its target is community fall injury and its trial outcomes must be distinguished from the discharge outcomes of the hospital walking program (p202).
 
 The community STRIDE cluster-randomized trial did **not** find a statistically significant reduction in the first adjudicated serious fall injury. That is a more specific endpoint than “any fall,” improved balance or increased confidence. Its nurse and primary clinician still identified issues such as postural hypotension, hazardous medications, gait impairment, sensory problems and environmental obstacles, then drew up an individualized plan and followed it. The practical lesson is to act on an identified risk while describing honestly what the trial demonstrated. The negative primary endpoint neither proves every component ineffective nor justifies claiming a demonstrated reduction in serious first injuries (note that Table 14-4 on p. 196 mistakenly lists a "significantly lower rate of a first adjudicated serious fall injury," contradicting the chapter text on p. 202) (p196, p202).
@@ -86,10 +83,6 @@ The community STRIDE cluster-randomized trial did **not** find a statistically s
 ### What must be brought to the home?
 
 Home-based primary care is longitudinal primary care for people whose serious chronic disability makes office-based visits difficult or inadequate. It differs from a short home assessment followed by a report. The team can review the interaction between diseases, medicines, function, the caregiver and the physical setting over time. If a patient keeps missing visits because leaving the house requires assistance that is unavailable, scheduling the same office visit more frequently does not solve the access problem. Follow whether home delivery enables timely assessment across subsequent changes in condition (p202).
-
-Independence at Home illustrates targeted enrollment and aligned incentives. The book describes fee-for-service Medicare beneficiaries with **at least two chronic conditions**, assistance needed with **at least two basic ADLs**, and a nonelective hospitalization plus acute or subacute rehabilitation in the preceding **12 months**. The first home visit is described as occurring within **24–72 hours** of discharge. These criteria identify a complex group at risk during transition. The model adds longitudinal accountability across settings and quality-linked payment; it is more than an isolated postdischarge check (p202–203).
-
-> Current practice (not the book): The Independence at Home demonstration ended in December 2023. CMS began its eight-year GUIDE dementia model in 2024. The model supports care coordination, caregiver education and qualifying respite services. [CMS GUIDE model, 2024](https://www.cms.gov/priorities/innovation/innovation-models/guide).
 
 CAPABLE begins with the activities the older adult wants to regain. An occupational therapist observes the task and the home, a nurse addresses limiting symptoms or medication problems, and a worker makes practical modifications. A person who cannot safely bathe may be limited simultaneously by pain, an awkward transfer and lack of a stable handhold. A prescription for exercise without a safer environment, or an installed handhold without training and attention to pain, may not restore bathing. The combined intervention targets that mismatch between the person's ability and the demands of the home (p203).
 
@@ -107,7 +100,6 @@ Sustainability is a different question from an initially successful pilot. An en
 
 - A consultation can bring ACE methods to an ordinary ward. The dedicated unit also changes the ward environment and daily routines (p194–198).
 - Distinguish a fall-risk screen from an intervention that actually addresses the patient's identified risks (p202).
-- PACE enrollment requires safe community living with program support at enrollment even though nursing-home-level care is needed (p201).
 
 ## Past exam questions
 
@@ -129,7 +121,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. How can a hospital apply ACE when its older patients are scattered across wards?**
 
-<details><summary>Answer</summary>An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)</details>
+<details><summary>Answer</summary>An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE [Mobile Acute Care of the Elderly]) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)</details>
 
 **5. Which risks does HELP address besides impaired cognition?**
 
@@ -155,22 +147,18 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>A nurse practitioner and social worker work with primary care and the interdisciplinary team to plan care for low-income older adults. (p200–201)</details>
 
-**11. What are the four PACE enrollment criteria?**
+**11. Which steps distinguish STEADI from advice simply to be careful?**
 
-<details><summary>Answer</summary>Age <strong>55 or older</strong>, residence in the service area, state certification of nursing-home-level need and ability to remain safely in the community with PACE services. (p201)</details>
+<details data-recall-key="14s:12"><summary>Answer</summary>Screen for risk, assess contributors such as gait, medication or home hazards, then intervene on the modifiable findings. (p202)</details>
 
-**12. Which steps distinguish STEADI from advice simply to be careful?**
+**12. Which program pairs home modifications with nursing and occupational therapy?**
 
-<details><summary>Answer</summary>Screen for risk, assess contributors such as gait, medication or home hazards, then intervene on the modifiable findings. (p202)</details>
+<details data-recall-key="14s:13"><summary>Answer</summary>CAPABLE. Repairs or adaptations target the daily tasks the person wants to manage at home. (p196, p203)</details>
 
-**13. Which program pairs home modifications with nursing and occupational therapy?**
+**13. What distinguishes home-based primary care from a single home safety assessment?**
 
-<details><summary>Answer</summary>CAPABLE. Repairs or adaptations target the daily tasks the person wants to manage at home. (p196, p203)</details>
+<details data-recall-key="14s:14"><summary>Answer</summary>It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202)</details>
 
-**14. What distinguishes home-based primary care from a single home safety assessment?**
+**14. A model produces little change after transfer to a new hospital. What should be checked before dismissing it?**
 
-<details><summary>Answer</summary>It provides ongoing medical care and coordination for patients with severe disabling chronic illness who have difficulty accessing office-based care. (p202)</details>
-
-**15. A model produces little change after transfer to a new hospital. What should be checked before dismissing it?**
-
-<details><summary>Answer</summary>Check the fit with the local population and whether core components were delivered. Review baseline and follow-up measures with the people delivering and receiving care. (p191–194, p204)</details>
+<details data-recall-key="14s:15"><summary>Answer</summary>Check the fit with the local population and whether core components were delivered. Review baseline and follow-up measures with the people delivering and receiving care. (p191–194, p204)</details>

@@ -5,12 +5,12 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 ## Summary
 
 **TBI & later-life disease**
-- TBI is heterogeneous: characterize severity, loss of consciousness, amnesia, frequency, injury mechanism and associated hemorrhage or other damage (p997).
+- TBI (traumatic brain injury) is heterogeneous: characterize severity, loss of consciousness, amnesia, frequency, injury mechanism and associated hemorrhage or other damage (p997).
 - TBI of varying severity is associated with later dementia, but the underlying pathology is not established as simply Alzheimer disease (p997).
 - A cited study found **44%** greater subsequent Parkinson diagnosis risk after TBI than after nonbrain trauma in middle-aged/older patients; severity and frequency influenced risk (p999).
 
 **Chronic traumatic encephalopathy**
-- CTE is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).
+- CTE (chronic traumatic encephalopathy) is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).
 - Exposures include contact sports, military blast and repeated physical abuse; the amount/duration of exposure matters (p997, p999–1000).
 - The characteristic lesion is irregular perivascular phosphorylated tau in neurons and neurites at cortical sulcal depths (p997, p1004).
 - Purely astrocytic perivascular tau, including age-related tau astrogliopathy, does not meet the pathological definition of CTE (p1004).
@@ -20,13 +20,13 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 - Behavioral, cognitive, dementia and motor presentations are nonspecific; no imaging, laboratory or cognitive test definitively diagnoses CTE during life (p997).
 - Definitive diagnosis requires postmortem neuropathology; clinical symptoms or exposure history alone cannot establish it (p1005).
 
-> Current practice (not the book): CTE is a neuropathological diagnosis. The NINDS traumatic encephalopathy syndrome criteria are intended for research and do not establish CTE in a living person. [NINDS consensus criteria, 2021](https://pubmed.ncbi.nlm.nih.gov/33722990/).
+> Current practice (not the book): CTE is a neuropathological diagnosis. The NINDS (National Institute of Neurological Disorders and Stroke) traumatic encephalopathy syndrome criteria are intended for research and do not establish CTE in a living person. [NINDS consensus criteria, 2021](https://pubmed.ncbi.nlm.nih.gov/33722990/).
 - Pathology generally becomes more extensive over time, involving medial temporal and deep brain structures; some individuals have an indolent course even at advanced age (p1004–1005).
 - Coexisting disease can contribute to symptom progression; TBI may also cause axonal loss, white-matter degeneration and persistent inflammation (p998–999, p1005).
 
 ### What the dementia cohorts actually measured
 
-Large cohort studies indicate that TBIs of all severities (mild, moderate, and severe) are a risk factor for subsequent dementia, even though TBI was historically considered a risk factor for Alzheimer disease. In a pooled cohort of **7130 participants** (ROSMAP and ACT), a history of TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy. An independent autopsy series of **more than 4000** participants (NACC) likewise found no association between TBI and Alzheimer neuropathological change or Alzheimer disease–related dementias (p997).
+Large cohort studies indicate that TBIs of all severities (mild, moderate, and severe) are a risk factor for subsequent dementia, even though TBI was historically considered a risk factor for Alzheimer disease. In a pooled cohort of **7130 participants** (ROSMAP [Religious Orders Study, Memory and Aging Project] and ACT [Adult Changes in Thought]), a history of TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy. An independent autopsy series of **more than 4000** participants (NACC [National Alzheimer's Coordinating Center]) likewise found no association between TBI and Alzheimer neuropathological change or Alzheimer disease–related dementias (p997).
 
 The exposure and the outcome determine what a comparison means. A single severe injury can leave lasting axonal and white-matter damage. Repeated impacts, including ones without a recognized concussion, have a separate association with CTE. An epidemiologic diagnosis of dementia and a specific microscopic lesion are different outcomes (p997–999).
 
@@ -44,11 +44,11 @@ Then describe the interval after injury. Persistent difficulty beginning at the 
 
 The opening of Chapter 64 describes a relationship between prior TBI and dementia while emphasizing uncertainty about the responsible pathology. In a pooled group of **7,130** participants from the Religious Orders Study, Memory and Aging Project (ROSMAP) and Adult Changes in Thought (ACT), TBI with loss of consciousness did not predict clinical Alzheimer dementia or Alzheimer neuropathological change at autopsy. This result applies to specific Alzheimer endpoints in those cohorts and does not negate the broader association between TBI and all-cause dementia (p997).
 
-A second study examined **more than 4,000** autopsies from the National Alzheimer's Coordinating Center. The investigators assessed neuritic plaques with CERAD measures and neurofibrillary pathology with Braak staging. They did not find a TBI association with the Alzheimer changes studied; several other examined lesions, including hippocampal sclerosis and amyloid angiopathy, also showed no association in that sample. When explaining the result, specify whether the outcome is a diagnosis made during life, the microscopic changes typical of Alzheimer disease, or all-cause dementia. Those three endpoints need not behave alike (p997).
+A second study examined **more than 4,000** autopsies from the National Alzheimer's Coordinating Center. The investigators assessed neuritic plaques with CERAD (Consortium to Establish a Registry for Alzheimer's Disease) measures and neurofibrillary pathology with Braak staging. They did not find a TBI association with the Alzheimer changes studied; several other examined lesions, including hippocampal sclerosis and amyloid angiopathy, also showed no association in that sample. When explaining the result, specify whether the outcome is a diagnosis made during life, the microscopic changes typical of Alzheimer disease, or all-cause dementia. Those three endpoints need not behave alike (p997).
 
 Small studies after a single moderate or severe injury provide a different type of evidence. In one series of **39** survivors examined **1–47 years** after injury, amyloid plaques were denser than in controls. Among participants aged 60 or younger at death, tangles were more frequent than in age-matched controls and tended to appear in an unusual superficial and sulcal distribution. An imaging study in **nine** people after severe TBI also found increased amyloid tracer accumulation, in a pattern different from that of the Alzheimer comparison group. These results justify asking where deposits occur as well as whether they are present. Neither a positive tracer image nor the presence of tangles alone identifies CTE (p998).
 
-The chapter's individual long-term survivors illustrate why tissue findings may resist a single disease label. Reported findings included severe atrophy, white-matter degeneration, diffuse amyloid plaques, amyloid angiopathy and unusual distributions of tau. One individual also had atypical alpha-synuclein and TDP-43 findings. Even with superficial tangles suggestive of CTE, the diagnostic perivascular lesion was absent in the described cases. A report can accurately identify multiple abnormalities while leaving uncertain which one drove the patient's symptoms. Assigning a familiar label to every stain would give an unjustified impression of diagnostic certainty (p998).
+The chapter's individual long-term survivors illustrate why tissue findings may resist a single disease label. Reported findings included severe atrophy, white-matter degeneration, diffuse amyloid plaques, amyloid angiopathy and unusual distributions of tau. One individual also had atypical alpha-synuclein and TDP-43 (TAR DNA-binding protein 43) findings. Even with superficial tangles suggestive of CTE, the diagnostic perivascular lesion was absent in the described cases. A report can accurately identify multiple abnormalities while leaving uncertain which one drove the patient's symptoms. Assigning a familiar label to every stain would give an unjustified impression of diagnostic certainty (p998).
 
 ### Axons, inflammation and parkinsonism
 
@@ -115,7 +115,7 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 ## Recall drill
 
-**1. Which features should be documented when characterizing a TBI?**
+**1. Which features should be documented when characterizing a TBI (traumatic brain injury)?**
 
 <details><summary>Answer</summary>Severity, Glasgow Coma Scale, duration of loss of consciousness and amnesia, frequency, mechanism, focal or diffuse injury, and accompanying lesions (p997).</details>
 
@@ -131,7 +131,7 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 <details><summary>Answer</summary>Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP/ACT and NACC) found no association with Alzheimer-specific neuropathology (p997).</details>
 
-**5. Which injury history is associated with CTE?**
+**5. Which injury history is associated with CTE (chronic traumatic encephalopathy)?**
 
 <details><summary>Answer</summary>Repetitive head impacts, including repeated subconcussive impacts that produce no recognized concussion (p997, p999).</details>
 
@@ -171,6 +171,6 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 <details><summary>Answer</summary>Brains entering such series are selected. The observed frequency does not supply a population denominator (p998).</details>
 
-**15. What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS scheme?**
+**15. What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS (National Institute of Neurological Disorders and Stroke) scheme?**
 
-<details><summary>Answer</summary>A <strong>single pathognomonic cortical lesion</strong> is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT distribution features indicate <strong>low CTE</strong> (corresponding to stages I–II), and 5 or more indicate <strong>high CTE</strong> (stages III–IV) (p1001, p1004).</details>
+<details><summary>Answer</summary>A <strong>single pathognomonic cortical lesion</strong> is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT (neurofibrillary tangle) distribution features indicate <strong>low CTE</strong> (corresponding to stages I–II), and 5 or more indicate <strong>high CTE</strong> (stages III–IV) (p1001, p1004).</details>

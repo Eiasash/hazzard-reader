@@ -2,17 +2,17 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 # Chapter 101 Study: Rheumatoid Arthritis and Other Autoimmune Diseases
 
-## RA — definition & classification
+## RA (rheumatoid arthritis) — definition & classification
 
 <span data-exam-page="1608"></span>
 
-- 2010 ACR/EULAR criteria (**Table 101-1**): joint involvement + serology + acute-phase reactants + duration; **score > 6** = definite RA (p1608)
+- 2010 ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) criteria (**Table 101-1**): joint involvement + serology + acute-phase reactants + duration; **score > 6** = definite RA (p1608)
   > Current practice (not the book): the original 2010 ACR/EULAR criteria require a score of ≥6/10 (a score of exactly 6 qualifies) — Aletaha et al., Arthritis Rheum 2010, Table 3.
 - Entry criterion: at least **1** joint with definite clinical synovitis, not better explained by another disease (Table 101-1, p1608)
-- Table 101-1 domain points (p1608): joints — 1 large **0**, 1–3 large **1**, 1–3 small **2**, 4–10 small **3**, >10 joints (at least 1 small) **5**; serology — negative RF and ACPA **0**, low-positive **2**, high-positive **3**; acute-phase reactants — normal **0**, abnormal CRP or ESR **1**; duration — <6 weeks **0**, **≥6 weeks** **1**
+- Table 101-1 domain points (p1608): joints — 1 large **0**, 1–3 large **1**, 1–3 small **2**, 4–10 small **3**, >10 joints (at least 1 small) **5**; serology — negative RF (rheumatoid factor) and ACPA (anti-citrullinated protein antibodies) **0**, low-positive **2**, high-positive **3**; acute-phase reactants — normal **0**, abnormal CRP or ESR **1**; duration — <6 weeks **0**, **≥6 weeks** **1**
   > *[sic — the 2010 ACR/EULAR table scores 2–10 large joints as one point; the book's "1–3 large joints" row overlaps its zero-point row.]* [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046)
 - Criteria cohorts had mean age **46–58 yr** — usefulness for diagnosing **LORA (late-onset RA, >60 yr)** is unvalidated (p1607)
-- Anti-CCP: **70–78%** sensitive, **88–96%** specific for RA — more specific than IgM RF, and unlike RF does not rise with normal aging (p1608)
+- Anti-CCP (anticyclic citrullinated peptide): **70–78%** sensitive, **88–96%** specific for RA — more specific than IgM (immunoglobulin M) RF, and unlike RF does not rise with normal aging (p1608)
 - Anti-CCP antibodies are as sensitive (**70%–78%**) as IgM RF in early and fully established disease, and more specific (p1608)
 
 ## RA — epidemiology
@@ -28,8 +28,8 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Acute onset, **oligoarticular (2–6 joints)**, large/proximal joints, systemic symptoms (weight loss), absent nodules, sicca common, high ESR, often RF-negative
 - As in younger patients, patients with LORA who are seropositive for RF have more severe clinical disease, more bony erosions on x-ray, worse functional outcome and increased mortality (p1610)
 - Erythrocyte sedimentation rate (ESR) normally increases with age, especially in women; elevated ESR is also more common in LORA (p1610)
-- **RS3PE** syndrome: remitting seronegative symmetric synovitis with pitting edema; older men **2–3:1**, negative RF/ANA, responds to low-dose prednisone (p1610–1611)
-- In one small study, anti-CCP **65%** positive in LORA vs **0%** in PMR or healthy older adults — may be useful to separate LORA from PMR (p1611)
+- **RS3PE** syndrome: remitting seronegative symmetric synovitis with pitting edema; older men **2–3:1**, negative RF/ANA (antinuclear antibody), responds to low-dose prednisone (p1610–1611)
+- In one small study, anti-CCP **65%** positive in LORA vs **0%** in PMR (polymyalgia rheumatica) or healthy older adults — may be useful to separate LORA from PMR (p1611)
 
 ## RA — evaluation
 
@@ -41,13 +41,13 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 ## RA — pharmacotherapy (Table 101-4, Table 101-5)
 
-- Methotrexate monotherapy = first-line for DMARD-naïve moderate-high activity, started **without short- or long-term glucocorticoids** (2021 ACR guideline) (p1615, p1616)
-- Hydroxychloroquine dose **5 mg/kg**; **annual ocular screening**, preferably with OCT — avoid in macular degeneration/inoperable dense cataracts (p1614)
+- Methotrexate monotherapy = first-line for DMARD (disease-modifying antirheumatic drug)-naïve moderate-high activity, started **without short- or long-term glucocorticoids** (2021 ACR guideline) (p1615, p1616)
+- Hydroxychloroquine dose **5 mg/kg**; **annual ocular screening**, preferably with OCT (optical coherence tomography) — avoid in macular degeneration/inoperable dense cataracts (p1614)
 
 > Current practice (not the book): Use actual body weight when calculating hydroxychloroquine dose and generally stay at or below 5 mg/kg/day. Baseline retinal assessment and subsequent screening depend on duration, kidney function and other toxicity risks. OCT and wide-pattern fundus autofluorescence are core screening methods in the updated recommendations. [AAO hydroxychloroquine retinopathy recommendations, 2025 revision](https://pubmed.ncbi.nlm.nih.gov/41232611/).
-- Biologic/tsDMARD added if not at target on max-tolerated methotrexate, preferred over triple csDMARD therapy (p1615, p1616)
+- Biologic/tsDMARD (targeted synthetic DMARD) added if not at target on max-tolerated methotrexate, preferred over triple csDMARD (conventional synthetic DMARD) therapy (p1615, p1616)
 
-> Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for patients with an inadequate response or intolerance to at least one TNF blocker. The boxed warnings address major cardiovascular events, cancer, thrombosis and death. Discuss these risks before treatment, particularly in older adults with cardiovascular risk, a smoking history or malignancy risk. [FDA JAK-inhibitor safety communication, 2021](https://www.fda.gov/safety/medical-product-safety-information/janus-kinase-jak-inhibitors-drug-safety-communication-fda-requires-warnings-about-increased-risk).
+> Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for patients with an inadequate response or intolerance to at least one TNF (tumor necrosis factor) blocker. The boxed warnings address major cardiovascular events, cancer, thrombosis and death. Discuss these risks before treatment, particularly in older adults with cardiovascular risk, a smoking history or malignancy risk. [FDA JAK (Janus kinase)-inhibitor safety communication, 2021](https://www.fda.gov/safety/medical-product-safety-information/janus-kinase-jak-inhibitors-drug-safety-communication-fda-requires-warnings-about-increased-risk).
 
 ## RA — biologics safety & steroids
 
@@ -57,7 +57,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 <span data-exam-page="1617"></span>
 
-- TB screening (skin test or IGRA + CXR) required before anticytokine therapy; anti-TNF associated with **~4×** malignancy rate in one meta-analysis (p1617)
+- TB screening (skin test or IGRA [interferon-gamma release assay] + CXR [chest x-ray]) required before anticytokine therapy; anti-TNF associated with **~4×** malignancy rate in one meta-analysis (p1617)
 
 <span data-exam-page="1619"></span>
 
@@ -73,8 +73,8 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - Patients with LOL may be more prone to cytopenias, serositis and interstitial pneumonitis than younger-onset patients (p1621)
 - LOL diagnostic delay averages **2–3 years**; female:male ratio **4:1** in LOL vs **9:1** in younger-onset lupus (p1621)
-- LOL symptom frequencies (**Table 101-8**): arthritis/arthralgia **60%**, rash **47%**, cytopenias **45%**, interstitial pneumonitis **41%**, serositis **32%**, glomerulonephritis only **24%** — milder, less classic disease than YOL (p1621)
-- **Belimumab** (anti-BAFF) was the first lupus drug in its class to receive FDA approval in **2011**. Hazzard dates the expanded indication for active lupus nephritis to **2021**. Voclosporin, an oral calcineurin inhibitor, also received FDA approval for adult active lupus nephritis with background immunosuppression, with its role in older patients untested (pp1621–1622).
+- LOL symptom frequencies (**Table 101-8**): arthritis/arthralgia **60%**, rash **47%**, cytopenias **45%**, interstitial pneumonitis **41%**, serositis **32%**, glomerulonephritis only **24%** — milder, less classic disease than YOL (younger-onset lupus) (p1621)
+- **Belimumab** (anti-BAFF [B-lymphocyte activating factor]) was the first lupus drug in its class to receive FDA approval in **2011**. Hazzard dates the expanded indication for active lupus nephritis to **2021**. Voclosporin, an oral calcineurin inhibitor, also received FDA approval for adult active lupus nephritis with background immunosuppression, with its role in older patients untested (pp1621–1622).
   > Current practice (not the book): the US supplemental approval for belimumab in adult active lupus nephritis was issued in **December 2020**. [FDA approval letter, 2020](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/125370Orig1s073_761043Orig1s013ltr.pdf).
 
 ## Sjögren syndrome
@@ -93,19 +93,19 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - >100 drugs implicated; incidence **~15,000–20,000/yr**, **30,000–50,000** affected in the US (p1624–1625)
 - Procainamide: **1/3** of patients on it >1 yr develop symptoms, almost all ANA+ by 2 yr; hydralazine: **<20%** develop DIL, risk dose-dependent (**>200 mg/day** or **>100 g** cumulative) (p1625)
-- >90% of PIL/HIL patients have antihistone antibodies; IFN-α causes autoimmunity in up to **19%** of treated patients (p1625)
+- >90% of PIL (procainamide-induced lupus)/HIL (hydralazine-induced lupus) patients have antihistone antibodies; IFN-α (interferon-α) causes autoimmunity in up to **19%** of treated patients (p1625)
 
 ## Rheumatic syndromes & cancer
 
 - **Hypertrophic osteoarthropathy** = most common malignancy-associated rheumatic syndrome, almost always from metastatic **lung cancer** in the Western world (p1625)
-- Methotrexate-associated lymphoma: **~50%** harbor EBV genome, often regresses on drug cessation (p1626)
-- Azathioprine or cyclosporin A in RA → **2×** lymphoma risk; renal transplant on cyclosporin A → **50-fold** increased NHL risk (p1626)
+- Methotrexate-associated lymphoma: **~50%** harbor EBV (Epstein-Barr virus) genome, often regresses on drug cessation (p1626)
+- Azathioprine or cyclosporin A in RA → **2×** lymphoma risk; renal transplant on cyclosporin A → **50-fold** increased NHL (non-Hodgkin lymphoma) risk (p1626)
 - Aromatase inhibitors: as many as **half** of women get subjective joint achiness or pain, rarely frank arthritis (p1626–1627)
 
 ## COVID-19 and rheumatic disease (Table 101-11)
 
 - Historical vaccine schedule in this edition: mRNA vaccines were preferred to J&J, and an extra dose at least 28 days after completing the two-dose mRNA primary series was advised for immunosuppressed patients (p1627)
-- Rituximab: vaccinate **2–4 weeks before** next anticipated dose; most other agents held **1–2 weeks** post-vaccination if disease activity allows — but the Task Force reached **no consensus** on interrupting TNF/IL-6R/IL-1R/IL-17/IL-12,23/IL-23 inhibitors around vaccination (Table 101-11, p1628)
+- Rituximab: vaccinate **2–4 weeks before** next anticipated dose; most other agents held **1–2 weeks** post-vaccination if disease activity allows — but the Task Force reached **no consensus** on interrupting TNF/IL (interleukin)-6R/IL-1R/IL-17/IL-12,23/IL-23 inhibitors around vaccination (Table 101-11, p1628)
 
 > Current practice (not the book): For COVID-19 vaccination, ACR guidance timing varies by drug and disease activity. The panel did not reach consensus on holding TNF inhibitors or other cytokine inhibitors. Coordinate rituximab timing separately; a class-wide pause is inappropriate. [ACR COVID-19 vaccination guidance, version 5, 2023](https://pubmed.ncbi.nlm.nih.gov/36345691/).
 

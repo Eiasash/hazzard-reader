@@ -569,7 +569,7 @@ Practicing your exercises
 **Table 87-7 — Patient education<sup>a</sup> (continued)**
 
 - Either lie on your side with your lower leg straight and your upper leg bent toward your waist or squat.
-- Gently but firmly insert the suppository, narrow end first, into the rectum using a finger. Push far enough (approximately 1 inch) so that it does not come out again.
+- Gently but firmly insert the suppository, narrow end first, into the rectum using a finger. Push far enough (approximately 1 inch [2.5 cm]) so that it does not come out again.
 - You may find your body wanting to push out the suppository. Close your legs and keep still for a few minutes.
 - Try not to empty your bowels for at least 10–20 min.
 
@@ -633,7 +633,7 @@ The recommended daily fiber intake is 20 to 35 g per day with patients starting 
 
 ### Fluids
 
-A randomized controlled trial in adults aged 18 to 50 with chronic constipation showed that the beneficial effect of increased dietary fiber was significantly enhanced by increasing fluid intake to 1.5 to 2 L daily. This level of fluid intake is often not practical or acceptable to frail older patients, many of whom restrict fluid intake because of overactive bladder symptoms. Upping fluid intake by two 8-ounce beverages a day for 5 weeks in dependent nursing home residents significantly increased bowel movement frequency and reduced laxative use. This “hydration program” used a colorful beverage cart and four beverage choices to stimulate residents’ interest in drinking. Caffeine is known to increase both bowel and bladder smooth muscle activity, though its impact on constipation in older people is not documented.
+A randomized controlled trial in adults aged 18 to 50 with chronic constipation showed that the beneficial effect of increased dietary fiber was significantly enhanced by increasing fluid intake to 1.5 to 2 L daily. This level of fluid intake is often not practical or acceptable to frail older patients, many of whom restrict fluid intake because of overactive bladder symptoms. Upping fluid intake by two 8-ounce (240-mL) beverages a day for 5 weeks in dependent nursing home residents significantly increased bowel movement frequency and reduced laxative use. This “hydration program” used a colorful beverage cart and four beverage choices to stimulate residents’ interest in drinking. Caffeine is known to increase both bowel and bladder smooth muscle activity, though its impact on constipation in older people is not documented.
 
 ### Physical Activity
 

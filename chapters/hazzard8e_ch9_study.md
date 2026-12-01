@@ -36,7 +36,7 @@ Aphasias (<a href="?chapter=9#book-table-9-4">Table 9-4</a>, <a href="?chapter=9
 
 Attention and memory: a normal forward digit span is **seven** digits, fewer than **five** abnormal; a normal backward span is **five**, fewer than **three** abnormal. (<a href="?chapter=9#p139">p139</a>, <a href="?chapter=9#p141">p141</a>).
 
-Informant tools: the AD8 asks eight questions about change; endorsement of **two** or more items suggests cognitive dysfunction and should trigger formal evaluation (<a href="?chapter=9#p141">p141</a>).
+Informant tools: the AD8 (Eight-Item Interview to Differentiate Aging and Dementia) asks eight questions about change; endorsement of **two** or more items suggests cognitive dysfunction and should trigger formal evaluation (<a href="?chapter=9#p141">p141</a>).
 
 Hallucinations are nondelusional when the patient recognizes them as unreal. They occur with ocular and structural brain disorders and in Charles Bonnet syndrome; well-formed visual hallucinations (children, furry animals) are a prominent early sign of dementia with Lewy bodies, less well-formed ones occur in moderate to severe Alzheimer disease (<a href="?chapter=9#p141">p141</a>).
 

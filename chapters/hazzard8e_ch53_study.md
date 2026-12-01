@@ -38,9 +38,7 @@ When a previously independent patient asks whether he will walk as before, separ
 
 <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> times the best observed recovery in each domain. Mood, cognition and upper-extremity activities generally reach their peak near four months. Balance and gait reach a plateau near nine months. Lower-extremity activities and instrumental tasks can continue to improve to about a year. These are typical trajectories. They do not imply that a patient with ongoing early limitation will remain at that level (<a href="?chapter=53#p800">p800</a>).
 
-Match rehabilitation to functional loss, endurance, ability to participate and home support. For US acute inpatient rehabilitation, Hazzard describes the ability to participate in **at least 3 hours of therapy per day** and input from **at least two rehabilitation disciplines**, such as PT and OT (<a href="?chapter=53#p800">p800</a>).
-
-> **Current practice: Inpatient therapy intensity.** CMS generally requires intensive therapy 3 hours/day on at least 5 days/week or, in documented cases, 15 hours within 7 consecutive days, with multiple disciplines including PT or OT. [CMS inpatient rehabilitation criteria](https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/inpatient-rehabilitation-hospitals).
+Match rehabilitation to functional loss, endurance, ability to participate and home support. For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing).
 
 Lower-limb function may improve over a year; depression can improve within about half a year. The figure places the typical depression plateau near four months. The preceding page describes symptom reports through six months. Even transient depressive symptoms can accompany poorer functional recovery. Ask about mood, delirium, medications, poor intake and isolation when function stalls (<a href="?chapter=53#p799">pp. 799</a>–<a href="?chapter=53#p801">801</a>).
 
@@ -66,7 +64,7 @@ Replete vitamin D before starting a bisphosphonate; check the level during admis
 
 Match the day's needed activities to the patient's actual performance and home layout. A person who can walk on level ground but cannot climb stairs needs sleeping, toileting and washing facilities on an accessible floor, or reliable help and a different plan. Occupational or physical therapy can assess the home. The receiving team needs the current plan for mobility, chronic conditions, pain, prophylaxis and secondary fracture prevention (<a href="?chapter=53#p798">pp. 798</a>, <a href="?chapter=53#p800">800</a>–<a href="?chapter=53#p802">802</a>).
 
-The chapter describes a US bundled payment spanning 90 postoperative days. Postacute care and readmissions often account for more cost than the initial hospitalization, which gives hospitals an incentive to coordinate transitions and support safe return home. During the COVID-19 pandemic, active respiratory symptoms were associated with poor outcomes and telemedicine helped maintain contact during isolation (<a href="?chapter=53#p793">pp. 793</a>, <a href="?chapter=53#p798">798</a>–<a href="?chapter=53#p799">799</a>).
+During the COVID-19 pandemic, active respiratory symptoms were associated with poor outcomes and telemedicine helped maintain contact during isolation (<a href="?chapter=53#p793">pp. 793</a>, <a href="?chapter=53#p798">798</a>–<a href="?chapter=53#p799">799</a>).
 
 <a href="?chapter=53#book-figure-53-5">Figure 53-5</a>
 

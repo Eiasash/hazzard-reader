@@ -110,7 +110,7 @@ window.HazzardCram = (() => {
     return window.marked.parse(prepared);
   }
   // One chapter body for Cram and the Study page panel: Key numbers, then memory aids collapsed.
-  function chapterBody(chapter, row, aids, onStudyPage, includeNumbers = true) {
+  function renderChapterBody(host, chapter, row, aids, onStudyPage, includeNumbers = true) {
     const frag = document.createDocumentFragment();
     const showNumbers = !!(row && includeNumbers);
     if (showNumbers) {
@@ -140,7 +140,8 @@ window.HazzardCram = (() => {
         frag.append(box);
       }
     }
-    return frag;
+    host.replaceChildren(frag);
+    window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
   }
   // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
   // When the Study page already has its own Key numbers section, avoid repeating those bullets here.
@@ -162,7 +163,7 @@ window.HazzardCram = (() => {
       const row = includeNumbers ? numbers.get(chapter) : null;
       if (!row && !aids.length) return false;
       summary.textContent = row ? 'Cram: key numbers and memory aids' : 'Cram: memory aids · ' + aids.length;
-      body.replaceChildren(chapterBody(chapter, row, aids, true, includeNumbers));
+      renderChapterBody(body, chapter, row, aids, true, includeNumbers);
       return true;
     }
     try {
@@ -235,7 +236,7 @@ window.HazzardCram = (() => {
         } else slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
         return;
       }
-      slot.replaceChildren(chapterBody(r.id, r.row, r.aids, false));
+      renderChapterBody(slot, r.id, r.row, r.aids, false);
       slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
     }, true);
     if (snap) {
@@ -255,7 +256,7 @@ window.HazzardCram = (() => {
                 }
               }
               else {
-                slot.replaceChildren(chapterBody(r.id, r.row, r.aids, false));
+                renderChapterBody(slot, r.id, r.row, r.aids, false);
                 slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
               }
             }

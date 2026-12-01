@@ -8,9 +8,9 @@ Distinguish a new kidney injury from chronic loss of filtration. Urgency depends
 
 A single abnormal creatinine cannot establish chronicity. Compare previous values and look for albuminuria, blood or casts on urine testing and structural changes on imaging persisting for more than three months. Albuminuria and reduced filtration each convey prognostic information. In the US estimate quoted, 47% of adults over 70 met CKD criteria, compared with about 11.5% in the general population. Most were identified by filtration or albuminuria, long before symptoms of kidney failure (<a href="?chapter=83#p1278">p1278</a>–<a href="?chapter=83#p1279">1279</a>).
 
-CKD criteria: eGFR **<60 mL/min/1.73 m²** (normal young-adult GFR **~125**), albuminuria (ACR **>30 mg/g**), hematuria (any degree), urinary casts, or imaging abnormality — any persisting **>3 months** (<a href="?chapter=83#p1278">p1278</a>).
+CKD criteria: eGFR **<60 mL/min/1.73 m²** (normal young-adult GFR **~125**), albuminuria (ACR [albumin-to-creatinine ratio] **>30 mg/g**), hematuria (any degree), urinary casts, or imaging abnormality — any persisting **>3 months** (<a href="?chapter=83#p1278">p1278</a>).
 
-Review blood pressure, cardiovascular risk, diabetes control, medication doses, nephrotoxic exposures and episodes of AKI. In proteinuric disease, a single ACE inhibitor or ARB can lower pressure and protein loss. Combining them increases complications. In diabetes, consider kidney-protective therapy alongside glucose control. Weigh dietary protein restriction against frailty and unintentional weight loss. If phosphate remains elevated despite dietary changes, use a binder with meals. Correct low vitamin D when present and assess persistent secondary hyperparathyroidism separately. Progressive decline, significant albuminuria, red-cell casts, persistent potassium abnormalities or difficult hypertension are reasons for earlier nephrology involvement and planning (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>, <a href="?chapter=83#p1286">1286</a>, <a href="?chapter=83#p1290">1290</a>).
+Review blood pressure, cardiovascular risk, diabetes control, medication doses, nephrotoxic exposures and episodes of AKI. In proteinuric disease, a single ACE (angiotensin-converting enzyme) inhibitor or ARB (angiotensin receptor blocker) can lower pressure and protein loss. Combining them increases complications. In diabetes, consider kidney-protective therapy alongside glucose control. Weigh dietary protein restriction against frailty and unintentional weight loss. If phosphate remains elevated despite dietary changes, use a binder with meals. Correct low vitamin D when present and assess persistent secondary hyperparathyroidism separately. Progressive decline, significant albuminuria, red-cell casts, persistent potassium abnormalities or difficult hypertension are reasons for earlier nephrology involvement and planning (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>, <a href="?chapter=83#p1286">1286</a>, <a href="?chapter=83#p1290">1290</a>).
 
 CKD is usually asymptomatic until GFR falls to roughly **15–20 mL/min/1.73 m²** (<a href="?chapter=83#p1278">p1278</a>).
 
@@ -18,27 +18,27 @@ US CKD prevalence **~11.5%** overall (4.8% stages 1–2, 6.7% stages 3–5) but 
 
 BP target in CKD: **SBP 120–130**, **DBP <90** (<a href="?chapter=83#p1279">p1279</a>); goal of **<130/80** for diabetes + CKD (<a href="?chapter=83#p1286">p1286</a>).
 
-> **Current practice: Blood pressure targets in CKD.** KDIGO suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD. A routine unstandardized clinic reading is not equivalent. Choose a less intensive target when symptomatic orthostasis, frailty or limited life expectancy warrants it. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+> **Current practice: Blood pressure targets in CKD.** KDIGO (Kidney Disease: Improving Global Outcomes) suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD. A routine unstandardized clinic reading is not equivalent. Choose a less intensive target when symptomatic orthostasis, frailty or limited life expectancy warrants it. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
-ACEI/ARB (RAS blockade) is the mainstay in diabetes when DN is suspected; **combining ACEI+ARB is generally not advised** (↑ complications) (<a href="?chapter=83#p1279">p1279</a>).
+ACEI (angiotensin-converting enzyme inhibitor)/ARB (RAS [renin-angiotensin system] blockade) is the mainstay in diabetes when DN (diabetic nephropathy) is suspected; **combining ACEI+ARB is generally not advised** (↑ complications) (<a href="?chapter=83#p1279">p1279</a>).
 
-SGLT2 inhibitors and GLP-1 receptor agonists reduce CKD-progression risk in diabetics; benefit in nondiabetics is still emerging (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>).
+SGLT2 (sodium-glucose cotransporter-2) inhibitors and GLP-1 (glucagon-like peptide-1) receptor agonists reduce CKD-progression risk in diabetics; benefit in nondiabetics is still emerging (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>).
 
-> **Current practice: SGLT2 inhibitors in CKD.** KDIGO recommends an SGLT2 inhibitor in CKD with T2D and eGFR ≥20 mL/min/1.73 m². For adults with CKD, including those without diabetes, strong indications include eGFR ≥20 with urine ACR ≥200 mg/g, or heart failure irrespective of albuminuria. Once started, continue below eGFR 20 if tolerated until kidney replacement therapy. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+> **Current practice: SGLT2 inhibitors in CKD.** KDIGO recommends an SGLT2 inhibitor in CKD with T2D (type 2 diabetes) and eGFR ≥20 mL/min/1.73 m². For adults with CKD, including those without diabetes, strong indications include eGFR ≥20 with urine ACR ≥200 mg/g, or heart failure irrespective of albuminuria. Once started, continue below eGFR 20 if tolerated until kidney replacement therapy. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
 Statins (± ezetimibe) recommended once eGFR **<60** (<a href="?chapter=83#p1280">p1280</a>).
 
-Low-protein diet (0.5–0.6 g/kg/d) or very-low (0.3–0.4 g/kg/d) — some evidence it may reduce progression to ESKD in **CKD stage 4–5**; in nondiabetic CKD stage ≤3 it does not appear to reduce progression (<a href="?chapter=83#p1280">p1280</a>).
+Low-protein diet (0.5–0.6 g/kg/d) or very-low (0.3–0.4 g/kg/d) — some evidence it may reduce progression to ESKD (end-stage kidney disease) in **CKD stage 4–5**; in nondiabetic CKD stage ≤3 it does not appear to reduce progression (<a href="?chapter=83#p1280">p1280</a>).
 
 > **Current practice: Protein targets in frail patients with CKD.** Protein restriction must be individualized in older adults with CKD. KDIGO generally suggests 0.8 g/kg/day in CKD G3–G5, but frailty or sarcopenia can favor higher protein and energy targets. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
 Discuss dialysis preferences once eGFR falls **<~20** (<a href="?chapter=83#p1280">p1280</a>).
 
-Nephrology referral triggers (KCP list, <a href="?chapter=83#p1278">p1278</a>): AKI, red cell casts, refractory HTN, K⁺ abnormalities, recurrent/extensive stones, hereditary kidney disease, **CKD stage 4–5**, severely increased albuminuria. K/DIGO's own restated list (<a href="?chapter=83#p1290">p1290</a>) phrases the GFR trigger as **GFR <30** instead.
+Nephrology referral triggers (KCP [Key Clinical Points] list, <a href="?chapter=83#p1278">p1278</a>): AKI, red cell casts, refractory HTN, K⁺ abnormalities, recurrent/extensive stones, hereditary kidney disease, **CKD stage 4–5**, severely increased albuminuria. K/DIGO's own restated list (<a href="?chapter=83#p1290">p1290</a>) phrases the GFR trigger as **GFR <30** instead.
 
 **Phosphate binders** (calcium acetate, sevelamer, lanthanum carbonate) — for hyperphosphatemia not controlled by diet alone (<a href="?chapter=83#p1280">p1280</a>).
 
-**Calcitriol** (active vitamin D analog) — for PTH unresponsive to plain vitamin D supplementation; caution: hypercalcemia and hyperphosphatemia (<a href="?chapter=83#p1280">p1280</a>).
+**Calcitriol** (active vitamin D analog) — for PTH (parathyroid hormone) unresponsive to plain vitamin D supplementation; caution: hypercalcemia and hyperphosphatemia (<a href="?chapter=83#p1280">p1280</a>).
 
 ## Acute kidney injury
 
@@ -50,7 +50,7 @@ For an intrinsic lesion, look for evidence of damage within the parenchyma. Hemo
 
 Categorized prerenal / intrarenal / postrenal (<a href="?chapter=83#book-table-83-1">Table 83-1</a>, <a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
-CI-AKI (contrast-induced) risk factors: old age, CKD, diabetes, heart failure, volume depletion, other nephrotoxins (<a href="?chapter=83#p1282">p1282</a>).
+CI-AKI (contrast-induced acute kidney injury) risk factors: old age, CKD, diabetes, heart failure, volume depletion, other nephrotoxins (<a href="?chapter=83#p1282">p1282</a>).
 
 Check the previous creatinine, course of urine output, medications, urine sediment and the possibility of obstruction. NSAIDs reduce the kidney's ability to maintain inflow during volume depletion. ACE inhibitors and ARBs reduce pressure on the outflow side of the glomerulus. With poor intake, an SGLT2 inhibitor's osmotic diuresis may add to fluid loss despite its long-term kidney benefits. Escitalopram more characteristically raises concern for hyponatremia (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1283">1283</a> and empagliflozin and escitalopram prescribing information).
 
@@ -68,15 +68,15 @@ Definition: proteinuria **>3 g/day** + hypoalbuminemia + edema + dyslipidemia (<
 
 **Diabetic nephropathy** is the leading cause of nephrotic syndrome in the general US adult population. In older adults who actually undergo biopsy for isolated nephrotic syndrome, membranous disease accounts for about 30–40% and minimal change disease for about 15%. Typical diabetic nephropathy is often diagnosed without biopsy. A rapid fall in filtration, unusually early heavy proteinuria or absence of expected diabetic microvascular disease should prompt consideration of another disorder. This selection explains why the most common clinical cause and most common biopsy finding differ (<a href="?chapter=83#p1285">p1285</a>–<a href="?chapter=83#p1286">1286</a>).
 
-IgA nephropathy is the most common primary GN worldwide; **30–40%** progress to ESKD within 20 years; ESKD incidence is almost **2×** higher in patients **older than 50** (<a href="?chapter=83#p1283">p1283</a>).
+IgA (immunoglobulin A) nephropathy is the most common primary GN (glomerulonephritis) worldwide; **30–40%** progress to ESKD within 20 years; ESKD incidence is almost **2×** higher in patients **older than 50** (<a href="?chapter=83#p1283">p1283</a>).
 
-Postinfectious GN (PIGN): hematuria + proteinuria **10–14 days** post-infection; hypocomplementemia in **>70%**; **~50%** need acute dialysis; only **~20%** achieve complete recovery, **~30%** progress to ESKD (<a href="?chapter=83#p1283">p1283</a>).
+Postinfectious glomerulonephritis (PIGN): hematuria + proteinuria **10–14 days** post-infection; hypocomplementemia in **>70%**; **~50%** need acute dialysis; only **~20%** achieve complete recovery, **~30%** progress to ESKD (<a href="?chapter=83#p1283">p1283</a>).
 
-RPGN classification — <a href="?chapter=83#book-table-83-2">Table 83-2</a> (<a href="?chapter=83#p1284">p1284</a>).
+RPGN (rapidly progressive glomerulonephritis) classification — <a href="?chapter=83#book-table-83-2">Table 83-2</a> (<a href="?chapter=83#p1284">p1284</a>).
 
 Corticosteroids are the mainstay; cyclophosphamide for crescentic/proliferative disease or life-threatening complications (<a href="?chapter=83#p1284">p1284</a>–<a href="?chapter=83#p1285">1285</a>); rituximab is roughly **equivalent potency** to cyclophosphamide (<a href="?chapter=83#p1285">p1285</a>).
 
-Most common biopsy findings in older adults with NS: membranous nephropathy (MN) + minimal change disease (MCD) + amyloidosis = **~60%** combined — MCD **~15%**, MN **~30–40%** of biopsies (<a href="?chapter=83#p1285">p1285</a>).
+Most common biopsy findings in older adults with NS (nephrotic syndrome): membranous nephropathy (MN) + minimal change disease (MCD) + amyloidosis = **~60%** combined — MCD **~15%**, MN **~30–40%** of biopsies (<a href="?chapter=83#p1285">p1285</a>).
 
 Amyloidosis found on **~10%** of biopsies done for presumed idiopathic NS (<a href="?chapter=83#p1285">p1285</a>).
 
@@ -86,7 +86,7 @@ Treatment: RAS blockade for proteinuria; sodium restriction **<2 g/day** + loop 
 
 Accelerated kidney-function loss occurs in a significant proportion of patients once eGFR falls **<45 mL/min/1.73 m²** (<a href="?chapter=83#p1286">p1286</a>).
 
-ACEI/ARB, SGLT2i, and GLP-1 RA all delay CKD→ESKD progression; BP goal **<130/80** (<a href="?chapter=83#p1286">p1286</a>).
+ACEI/ARB, SGLT2i, and GLP-1 RA (receptor agonist) all delay CKD→ESKD progression; BP goal **<130/80** (<a href="?chapter=83#p1286">p1286</a>).
 
 ## Interstitial and renovascular disease
 
@@ -102,7 +102,7 @@ In acute interstitial nephritis, corticosteroids may improve outcomes if started
 
 Rarely, airway involvement in an acute hypersensitivity reaction can cause bronchospasm (<a href="?chapter=83#p1287">p1287</a>).
 
-Suspect renovascular disease when hypertension is difficult to control or renal function deteriorates unexpectedly. Duplex ultrasound can identify a stenosis, but finding an anatomic lesion does not prove it determines the patient's pressure. A renal vein renin ratio of at least 1.5 favors a pressure response to intervention, with substantial uncertainty for an individual. Medical therapy is first-line for stable disease. CORAL found no overall benefit from adding revascularization. Rapid deterioration with bilateral disease or a solitary functioning kidney warrants a different assessment from stable unilateral narrowing (<a href="?chapter=83#p1287">p1287</a>–<a href="?chapter=83#p1289">1289</a>).
+Suspect renovascular disease when hypertension is difficult to control or renal function deteriorates unexpectedly. Duplex ultrasound can identify a stenosis, but finding an anatomic lesion does not prove it determines the patient's pressure. A renal vein renin ratio of at least 1.5 favors a pressure response to intervention, with substantial uncertainty for an individual. Medical therapy is first-line for stable disease. CORAL (Cardiovascular Outcomes in Renal Atherosclerotic Lesions) found no overall benefit from adding revascularization. Rapid deterioration with bilateral disease or a solitary functioning kidney warrants a different assessment from stable unilateral narrowing (<a href="?chapter=83#p1287">p1287</a>–<a href="?chapter=83#p1289">1289</a>).
 
 Prevalence **2–3%** of general hypertensive population; up to **40%** of refractory hypertension (<a href="?chapter=83#p1287">p1287</a>).
 
@@ -162,15 +162,15 @@ Conventional center hemodialysis requires repeated travel and reliable vascular 
 
 **~60%** of US ESKD patients have nausea/vomiting at the time dialysis is initiated (<a href="?chapter=83#p1291">p1291</a>).
 
-Conventional hemodialysis: **3×/week**, **~4 h**/session; access options are AV fistula (best outcomes), AV graft, or temporary catheter (high bacteremia rates) (<a href="?chapter=83#p1291">p1291</a>–<a href="?chapter=83#p1292">1292</a>).
+Conventional hemodialysis: **3×/week**, **~4 h**/session; access options are AV (arteriovenous) fistula (best outcomes), AV graft, or temporary catheter (high bacteremia rates) (<a href="?chapter=83#p1291">p1291</a>–<a href="?chapter=83#p1292">1292</a>).
 
-Peritoneal dialysis: continuous cyclic or nocturnal PD preferred in long-term care (<a href="?chapter=83#p1293">p1293</a>).
+Peritoneal dialysis (PD): continuous cyclic or nocturnal PD preferred in long-term care (<a href="?chapter=83#p1293">p1293</a>).
 
 Renal anemia typically reflects inadequate erythropoietin and a hypoproliferative marrow. Check for iron deficiency and bleeding, especially when indices differ from the usual normocytic pattern. During erythropoietin treatment, increasing red-cell production can exhaust previously sufficient iron stores. Cardiovascular mortality remains high on dialysis, so assess for active disease and address conventional vascular risks, anemia and fluid overload in the context of the patient's goals (<a href="?chapter=83#p1294">p1294</a>). Iron status matters when interpreting the hemoglobin response to erythropoietin.
 
 Anemia in CKD is typically normochromic and normocytic and develops around GFR **35 mL/min**. Hazzard prints a conservative hemoglobin target “near **11.5 mg/dL**” (<a href="?chapter=83#p1294">p1294</a>). *[sic — hemoglobin is measured in g/dL here.]*
 
-> **Current practice: Hemoglobin target with an ESA.** in adults receiving an ESA, target hemoglobin **below 11.5 g/dL**. [KDIGO 2026, recommendation 3.3.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
+> **Current practice: Hemoglobin target with an ESA (erythropoiesis-stimulating agent).** in adults receiving an ESA, target hemoglobin **below 11.5 g/dL**. [KDIGO 2026, recommendation 3.3.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
 
 Hazzard describes ferritin **<500 ng/mL** or transferrin saturation **<30%** under its historical “functional iron deficiency” wording (<a href="?chapter=83#p1294">p1294</a>).
 
