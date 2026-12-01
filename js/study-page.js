@@ -229,8 +229,8 @@ window.HazzardStudyPage = (() => {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
   function hasNumbers(copy) {
-    return !!copy?.querySelector('.study-numbers') ||
-      [...(copy?.querySelectorAll(':scope > h2') || [])].some(h => sourceText(h) === 'Key numbers');
+    return !!copy?.querySelector('#study-key-numbers,.study-numbers') ||
+      [...(copy?.querySelectorAll('h2') || [])].some(h => !h.closest('[data-reader-metadata]') && /^key numbers$/i.test(sourceText(h)));
   }
   function mountNumbers(copy) {
     const numbers=[...copy.querySelectorAll(':scope > h2')].find(h=>sourceText(h)==='Key numbers');

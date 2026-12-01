@@ -146,6 +146,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
+      if (node.closest('.sr-only,[hidden]')) return false;
       if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram');
     });
@@ -405,7 +406,7 @@ window.HazzardSections = (() => {
         const badge = document.createElement('span');
         badge.className = 'sections-recent-badge';
         badge.textContent = 'Study';
-        link.append(badge);
+        link.append(' ', badge);
       }
       li.append(link);
       list.append(li);
