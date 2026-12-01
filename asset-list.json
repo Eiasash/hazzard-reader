@@ -1,5 +1,5 @@
 {
-  "version": "v377",
+  "version": "v378",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6048,8 +6048,8 @@
     },
     {
       "url": "./css/site.css",
-      "sha256": "df19e40c545ec7225855e62346cfa1418282bf6755fdc70422901c27dafc1b7a",
-      "bytes": 8892
+      "sha256": "023fa3dc678ffb290c452faa93da9f726ce8240361eb1889c10352e3ea136561",
+      "bytes": 8941
     },
     {
       "url": "./css/study-plan.css",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "186e5d61f9517b40066753267825a246f1cfd3ae0f46337a8c41e5e113c5ef7b",
-      "bytes": 97159
+      "sha256": "71a56c9a89aa2d5c642838c815505efd2e93a9585f9b586031fd94a6a0121357",
+      "bytes": 97346
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,7 +10503,7 @@
     },
     {
       "url": "./index.html",
-      "sha256": "0559ca6012c1203aab0901c59b99da1c97a04614b5b825ac5529d71c0ebb17ca",
+      "sha256": "bc6c561191e61ce229912d36c5d89087998e8dee283ad1eb58c598513b674116",
       "bytes": 465176
     },
     {
@@ -10603,7 +10603,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "71964e6f7e38a28995970fe125fed6ff8416f5b97023939ebdf9c11d5478052b",
+      "sha256": "9f11886e172b7f53fd374fd54faf84db74eff35e7e1e547b5a674f32e1271fc3",
       "bytes": 12055
     },
     {
