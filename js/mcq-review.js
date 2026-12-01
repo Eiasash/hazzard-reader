@@ -10,7 +10,7 @@ window.HazzardReview = (() => {
   const blank=()=>({active:false,unsure:false,step:0,due:null,at:0});
   const empty=()=>({version:1,items:{},seed:null,settings:{size:30,at:0},batch:null,batchAt:0});
   function valid(v){
-    return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,r])=>idOK(id)&&record(r)&&typeof r.active==='boolean'&&typeof r.unsure==='boolean'&&Number.isInteger(r.step)&&r.step>=0&&r.step<STEPS.length&&(r.active?dateOK(r.due):r.due===null)&&stamp(r.at))&&
+    return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,r])=>idOK(id)&&record(r)&&typeof r.active==='boolean'&&typeof r.unsure==='boolean'&&Number.isInteger(r.step)&&r.step>=0&&r.step<STEPS.length&&(r.active?dateOK(r.due):r.due===null)&&stamp(r.at)&&(r.gradedAt===undefined||stamp(r.gradedAt)))&&
       (v.seed===null||record(v.seed)&&stamp(v.seed.at)&&Number.isInteger(v.seed.count)&&v.seed.count>=0)&&record(v.settings)&&[10,30,50].includes(v.settings.size)&&stamp(v.settings.at)&&stamp(v.batchAt)&&
       (v.batch===null||record(v.batch)&&dateOK(v.batch.day)&&Array.isArray(v.batch.ids)&&v.batch.ids.length<=50&&new Set(v.batch.ids).size===v.batch.ids.length&&v.batch.ids.every(idOK)&&Number.isInteger(v.batch.position)&&v.batch.position>=0&&v.batch.position<=v.batch.ids.length&&HazzardMCQ.validStore({version:1,answers:v.batch.answers})&&Object.keys(v.batch.answers).every(id=>v.batch.ids.includes(id)));
   }
@@ -33,12 +33,23 @@ window.HazzardReview = (() => {
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Unreadable review queue');return canonical(v);}
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||r.at>=items[id].at)items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error('Review queue could not be saved');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
-  function effectiveDue(dueStr,atStamp,today=day()){
+  // Older review rows have no grade timestamp. Their checked answer supplies it.
+  function withGradeTime(r,answer){
+    if(!r)return null;
+    return r.gradedAt!==undefined?r:{...r,gradedAt:answer?.checked?answer.at:0};
+  }
+  function examDayAnswers(today){
+    return window.HazzardPlan?.examDate()===today?HazzardMCQ.readStore().answers:{};
+  }
+  function effectiveDue(dueStr,atStamp,today=day(),gradedAt=atStamp){
     if(!dueStr||!window.HazzardPlan)return dueStr;
     const exam=HazzardPlan.examDate();
     if(!exam||exam<today)return dueStr;
     // A grade on the exam day completes today's review; do not immediately offer it again.
-    if(exam===today && atStamp>0 && day(atStamp)===today)return plus(today,1);
+    if(exam===today){
+      if(gradedAt>0&&day(gradedAt)===today)return plus(today,1);
+      if(atStamp>0&&day(atStamp)===today&&dueStr>today)return today;
+    }
     const last=plus(exam,-2);
     if(dueStr<=last)return dueStr;
     const origin=atStamp>0?day(atStamp):null;
@@ -52,12 +63,14 @@ window.HazzardReview = (() => {
     }
     return last;
   }
-  function due(v=read(),today=day(),includeHidden=false){return Object.entries(v.items).map(([id,r])=>{const s=scheduled(r);return [id,s.active?{...s,due:effectiveDue(s.due,s.at,today)}:s];}).filter(([id,r])=>!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today).sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);}
+  function due(v=read(),today=day(),includeHidden=false){
+    const answers=examDayAnswers(today);
+    return Object.entries(v.items).map(([id,r])=>{const s=scheduled(r);return [id,s.active?{...s,due:effectiveDue(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt)}:s];}).filter(([id,r])=>!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today).sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);}
   // A due question answered right outside Review counts as its review.
-  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&effectiveDue(r.due,r.at,today)<=today;}
+  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&effectiveDue(r.due,r.at,today,r.gradedAt??0)<=today;}
   function result(previous,{correct,unsure,review=false},now=Date.now()){
     const counts=review||isDue(previous,day(now));
-    const r={...scheduled(previous||blank()),unsure,at:Math.max(now,(previous?.at||0)+1)};
+    const r={...scheduled(previous||blank()),unsure,gradedAt:now,at:Math.max(now,(previous?.at||0)+1)};
     if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
     // With an exam date set, a longer interval stops just before the exam.
     if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
@@ -77,9 +90,9 @@ window.HazzardReview = (() => {
     const items={...v.items},today=day(now);
     let count=0;
     for(const q of all){
-      const a=answers[q.id];
+      const a=HazzardChanged.priorAnswer(q,answers[q.id]);
       if(a?.checked&&!q.accepted.includes(a.selected)&&!items[q.id]){
-        items[q.id]={active:true,unsure:false,step:0,due:plus(day(a.at||now),1),at:now};
+        items[q.id]={active:true,unsure:false,step:0,due:plus(day(a.at||now),1),at:now,gradedAt:a.at};
         count++;
       }
     }
@@ -115,8 +128,10 @@ window.HazzardReview = (() => {
     const size=dailySize(), yesterday=plus(today,-1), review=read();
     const answers=HazzardMCQ.readStore().answers, byId=new Map(all.map(q=>[q.id,q]));
     const fresh=dueIds.filter(id=>{
-      const r=review.items[id], a=answers[id];
-      return r && day(r.at)===yesterday && (r.unsure || (a?.checked && !byId.get(id)?.accepted?.includes(a.selected)));
+      const r=review.items[id],q=byId.get(id);
+      if(!r||!q||day(r.at)!==yesterday)return false;
+      const a=HazzardChanged.priorAnswer(q,answers[id]);
+      return r.unsure||(a?.checked&&!q.accepted.includes(a.selected));
     });
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
@@ -236,12 +251,13 @@ window.HazzardReview = (() => {
     }catch{return null;}
     const today=day(now);
     const live=new Set(all.filter(q=>!q.retired&&(!official||q.kind==='past')).map(q=>HazzardMCQ.currentId(q.id)));
+    const answers=examDayAnswers(today);
     let earliest=null;
     for(const [id,r] of Object.entries(v.items)){
       if(!live.has(id)||HazzardMCQ.retired(id)||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id)||HazzardMCQ.standoutHidden(id))continue;
       const s=scheduled(r);
       if(!s.active||typeof s.due!=='string')continue;
-      const eff=effectiveDue(s.due,s.at,today);
+      const eff=effectiveDue(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt);
       if(eff>today&&(!earliest||eff<earliest))earliest=eff;
     }
     return earliest;
@@ -256,9 +272,11 @@ window.HazzardReview = (() => {
     const wrong=new Map(),corrected=new Set();
     try{
       const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
-      for(const [id,a] of Object.entries(HazzardMCQ.currentAnswers(saved.answers))){
+      for(const [id,stored] of Object.entries(HazzardMCQ.currentAnswers(saved.answers))){
         const q=byId.get(id);
-        if(!q||!a?.checked||!Number.isInteger(a.selected))continue;
+        if(!q)continue;
+        const a=HazzardChanged.priorAnswer(q,stored);
+        if(!a?.checked)continue;
         if(!Number.isFinite(a.at)||day(a.at)!==today)continue;
         const accepted=q.accepted||[q.c];
         if(!accepted.includes(a.selected))wrong.set(id,a.at);
@@ -279,5 +297,5 @@ window.HazzardReview = (() => {
     }catch{}
     return [...wrong.entries()].filter(([id])=>!corrected.has(id)||wrong.has(id)).sort((a,b)=>b[1]-a[1]).map(([id])=>id);
   }
-  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
+  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
 })();

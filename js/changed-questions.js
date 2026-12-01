@@ -98,6 +98,7 @@ window.HazzardChanged = (() => {
     'mcq-eaa88420df0f2fcfcc539e79',
     'mcq-efb709ce7d9951952073fc93',
   ]) optionalThrough.set(id, Date.parse('2026-11-30T07:00:00+00:00'));
+  const wordingOnly = (id, changedAt) => changedAt <= (optionalThrough.get(id) ?? 0);
   function pending(entries, answers, optional = false) {
     const latest = new Map();
     for (const entry of entries) {
@@ -107,8 +108,7 @@ window.HazzardChanged = (() => {
     }
     return [...latest.values()].filter(q => {
       const answer = answers[q.id];
-      const wordingOnly = q.at <= (optionalThrough.get(q.id) ?? 0);
-      return wordingOnly === optional && !!(answer?.checked && Number.isInteger(answer.selected) && Number.isFinite(answer.at) && answer.at < q.at);
+      return wordingOnly(q.id, q.at) === optional && !!(answer?.checked && Number.isInteger(answer.selected) && Number.isFinite(answer.at) && answer.at < q.at);
     }).sort((a,b)=>a.label.localeCompare(b.label,'en',{numeric:true}));
   }
   const reorderedKeys = new Map([
@@ -117,9 +117,11 @@ window.HazzardChanged = (() => {
     ['mcq-38e4e7a93de1d3642f3d9d86',2]
   ]);
   function priorAnswer(q, answer) {
-    const changedAt = Date.parse(q.sourceChecked?.changedAt);
+    // Compact chapter annotations carry only IDs and accepted indexes.
+    const changedAt = q.sourceChecked?.changedAt ? Date.parse(q.sourceChecked.changedAt)
+      : reorderedKeys.has(q.id) ? optionalThrough.get(q.id) : NaN;
     if (!answer?.checked || !(answer.at < changedAt)) return answer;
-    if (!(changedAt <= (optionalThrough.get(q.id) ?? 0))) return {...answer,checked:false,olderVersion:true};
+    if (!wordingOnly(q.id, changedAt)) return {...answer,checked:false,olderVersion:true};
     if (!reorderedKeys.has(q.id)) return answer;
     // Distractors were rewritten. Only the old key has a known current equivalent.
     if (answer.selected === reorderedKeys.get(q.id)) return {...answer,selected:q.c ?? q.accepted[0]};
@@ -279,5 +281,5 @@ window.HazzardChanged = (() => {
     }
     return result;
   }
-  return {legacy, pending, priorAnswer, load, answers, refresh};
+  return {legacy, pending, priorAnswer, wordingOnly, load, answers, refresh};
 })();

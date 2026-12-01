@@ -316,18 +316,18 @@ window.HazzardLawCards = (() => {
 
   let harrisonIndex;
   async function searchHarrison(query) {
+    const terms = HazzardSearchTerms.compile(query);
+    if (!terms.text) return [];
     if (!harrisonIndex) {
       const {cards} = await read();
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
         const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
         return {title:card.studyTitle || card.title, href:sourceURL(card.id, true),
-          passages:[card.title,...bullets].map(text => ({text, words:HazzardSearchTerms.normalize(text)}))};
+          passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])].map(text => ({text, search:HazzardSearchTerms.prepare(text)}))};
       });
     }
-    const phrase = HazzardSearchTerms.normalize(query);
-    if (!phrase) return [];
     return harrisonIndex.flatMap(card => {
-      const passage = card.passages.find(p => (' ' + p.words + ' ').includes(' ' + phrase + ' '));
+      const passage = card.passages.find(p => terms.test(p.search));
       return passage ? [{title:card.title, href:card.href, text:passage.text}] : [];
     });
   }

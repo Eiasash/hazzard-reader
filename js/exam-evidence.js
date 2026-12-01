@@ -567,8 +567,10 @@ window.HazzardEvidence = (() => {
       function record(ids){
         let answered=0,missed=0;
         for(const id of ids){
-          const a=answers?.[id],keys=accepted[id];
-          if(keys && a?.checked===true && Number.isInteger(a.selected)){
+          const keys=accepted[id];
+          if(!keys)continue;
+          const a=HazzardChanged.priorAnswer({id,accepted:keys},answers?.[id]);
+          if(a?.checked){
             answered++;
             if(!keys.includes(a.selected))missed++;
           }

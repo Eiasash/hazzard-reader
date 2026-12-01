@@ -85,9 +85,11 @@ window.HazzardFlashcards = (() => {
   function missedRanks(cards, questions) {
     const missed = new Set(), topics = new Set(), chaptersWithMisses = new Set();
     const answers = HazzardMCQ.readStore().answers;
-    for (const [id, answer] of Object.entries(answers)) {
+    for (const [id, stored] of Object.entries(answers)) {
       const q = questions.get(id);
-      if (!q || !answer.checked || !Number.isInteger(answer.selected) || q.accepted.includes(answer.selected)) continue;
+      if (!q) continue;
+      const answer = HazzardChanged.priorAnswer(q, stored);
+      if (!answer?.checked || q.accepted.includes(answer.selected)) continue;
       missed.add(id);
       HazzardMCQ.membership(q).forEach(topic => {if (Number.isInteger(topic)) topics.add(topic);});
       if (q.chapter != null) chaptersWithMisses.add(String(q.chapter));
