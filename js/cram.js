@@ -241,33 +241,51 @@ window.HazzardCram = (() => {
       slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
     }, true);
     if (snap) {
-      if (Array.isArray(snap.openChapters)) {
-        for (const id of snap.openChapters) {
-          const d = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
-          if (d) {
-            d.open = true;
-            const slot = d.querySelector(':scope > .cram-chapter');
-            const r = byId.get(id);
-            if (slot && !slot.dataset.rendered && r) {
-              slot.dataset.rendered = '1';
-              if (id === 'law') {
-                if (lawRes.status === 'fulfilled') {
-                  renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
-                  slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open the study page</a></p>');
-                }
+      const openIds = new Set();
+      if (Array.isArray(snap.openChapters)) for (const id of snap.openChapters) openIds.add(id);
+      if (Array.isArray(snap.open)) {
+        for (const key of snap.open) {
+          if (key.startsWith('cram:')) openIds.add(key.slice(5).split(':')[0]);
+        }
+      }
+      const openNested = Array.isArray(snap.open) ? new Set(snap.open) : null;
+      for (const id of openIds) {
+        const d = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
+        if (d) {
+          d.open = true;
+          const slot = d.querySelector(':scope > .cram-chapter');
+          const r = byId.get(id);
+          if (slot && !slot.dataset.rendered && r) {
+            slot.dataset.rendered = '1';
+            if (id === 'law') {
+              if (lawRes.status === 'fulfilled') {
+                renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
+                slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open the study page</a></p>');
               }
-              else {
-                renderChapterBody(slot, r.id, r.row, r.aids, false);
-                slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
-              }
+            } else {
+              renderChapterBody(slot, r.id, r.row, r.aids, false);
+              slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
+            }
+          }
+          if (openNested && slot) {
+            if (openNested.has('cram:' + id + ':aids')) {
+              const aidsBox = slot.querySelector('details.memory-aids');
+              if (aidsBox) aidsBox.open = true;
+            }
+            for (const sub of slot.querySelectorAll('details.cram-card')) {
+              const title = sub.querySelector(':scope > summary')?.textContent.trim().slice(0, 48) || '';
+              if (title && openNested.has('cram:' + id + ':' + title)) sub.open = true;
             }
           }
         }
       }
-      if (Number.isFinite(snap.scrollTop)) {
-        pane.scrollTop = snap.scrollTop;
-        requestAnimationFrame(() => { if (pane.isConnected) pane.scrollTop = snap.scrollTop; });
-      }
+      const applyScroll = () => {
+        if (!pane.isConnected) return;
+        if (Number.isFinite(snap.scrollTop)) pane.scrollTop = snap.scrollTop;
+        else if (Number.isFinite(snap.ratio) && snap.ratio > 0) pane.scrollTop = snap.ratio * Math.max(0, pane.scrollHeight - pane.clientHeight);
+      };
+      applyScroll();
+      requestAnimationFrame(applyScroll);
     }
   }
   return {render, studyPanel};

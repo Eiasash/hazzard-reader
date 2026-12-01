@@ -67,13 +67,18 @@ window.HazzardStorage = (() => {
         const old=before.marks[id]||(before.history||[]).find(m=>m.id===id);
         if(!Object.entries(next.marks).some(([nextId,m])=>!Object.hasOwn(before.marks,nextId)&&m.text===old.text&&addTime(m)===addTime(old)))put(records,'m:'+id);
       }
-      const ranges=new Set(Object.values(next.ranges||{}).map(rangeSignature));for(const m of Object.values(before.ranges||{}))if(!ranges.has(rangeSignature(m)))put(records,rangeSignature(m));
+      const ranges=new Set(Object.values(next.ranges||{}).map(rangeSignature));
+      for(const [id,m] of Object.entries(before.ranges||{})){
+        const nextSame=next.ranges?.[id];
+        if(nextSame&&addTime(nextSame)===addTime(m))continue;
+        if(!ranges.has(rangeSignature(m)))put(records,rangeSignature(m));
+      }
     }
     return changed?JSON.stringify(mergeRemovals(out,null)):null;
   }
   const removals={key:REMOVALS_KEY,empty:emptyRemovals,valid:validRemovals,read:readRemovals,merge:mergeRemovals,apply:applyRemovals,bookmarkSignature,rangeSignature,addTime};
   function validateNotebookValue(key,value){
-  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string');
+  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
   if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error('Removal records could not be read. Saved data kept.');return;}
   let valid=false;
@@ -81,7 +86,7 @@ window.HazzardStorage = (() => {
     valid=isRecord(value)&&value.version===1&&value.chapterId===key.slice('stage-a-highlights-v1:'.length)&&isRecord(value.marks)&&Object.entries(value.marks).every(([id,m])=>/^u\d+$/.test(id)&&validHighlight(m))
       &&(value.history===undefined||Array.isArray(value.history)&&value.history.every(m=>/^u\d+$/.test(m.id)&&validHighlight(m)))
       &&(value.ranges===undefined||isRecord(value.ranges)&&Object.entries(value.ranges).every(([id,m])=>/^r[\w-]*$/.test(id)&&validHighlight(m)&&(m.prefix===undefined||typeof m.prefix==='string')&&(m.suffix===undefined||typeof m.suffix==='string')));
-  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|articles|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
+  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|articles|drugs|cram|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
   else if(key===BOOKMARK_KEY)valid=Array.isArray(value)&&value.every(place);
   else if(key===MOCK_KEY)valid=progress(value)&&stringList(value.ids);
   else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
@@ -516,10 +521,21 @@ window.HazzardStorage = (() => {
     }
     notify();
   })();
-  function setItem(key,raw){
+  function setItem(key,raw,opts){
     if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
-    const change=removalChange(key,raw),protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
+    let change=null;
+    if(opts?.relocationRemovals){
+      const {chapterId,keys:rKeys,at:rAt}=opts.relocationRemovals;
+      if(chapterId&&Array.isArray(rKeys)&&rKeys.length&&Number.isFinite(rAt)){
+        const out=readRemovals(),records=out.highlights[chapterId]||={};
+        for(const rk of rKeys)records[rk]=Math.max(records[rk]??-1,rAt);
+        change=JSON.stringify(mergeRemovals(out,null));
+      }
+    }else if(!opts?.skipRemovals){
+      change=removalChange(key,raw);
+    }
+    const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
     if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else localStorage.setItem(REMOVALS_KEY,change);}
     try{localStorage.setItem(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)localStorage.removeItem(REMOVALS_KEY);else localStorage.setItem(REMOVALS_KEY,previous);}throw error;}
     if(owns(key))snapshot();
