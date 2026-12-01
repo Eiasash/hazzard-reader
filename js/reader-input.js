@@ -49,6 +49,12 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
       }
       extend(s,point.clientX,point.clientY);return;
     }
+    if(s.type==='mouse'){
+      if(Math.hypot(dx,dy)<5)return;
+      clearTimeout(timer);s.moved=true;
+      if(s.word){s.selecting=true;try{event.target.setPointerCapture?.(s.id);}catch{}extend(s,point.clientX,point.clientY);return;}
+      return;
+    }
     if(Math.hypot(dx,dy)<8)return;
     clearTimeout(timer);s.moved=true;
     if(s.type!=='touch'){s.scroller.scrollTop=s.scroll-dy;if(s.table)s.table.scrollLeft=s.left-dx;}
@@ -72,17 +78,18 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     }
     else if(!s.moved&&s.hit&&!event.target.closest?.('a[href],[role="link"]')){
       if(event.cancelable)event.preventDefault();
-      openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
+      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
     }
   }
   // Dismissal owns the whole contact, including the compatibility click.
   // Let the browser pan on touchmove; a tap must not fall through to a link,
   // another mark, or a destination tab after the footer changes underneath it.
-  let dismissedContact=false,strokeClick=false,openerTarget=null;
+  let dismissedContact=false,strokeClick=false,openerTarget=null,openedMarkAt=0;
   const outside=target=>state.mark&&!target.closest?.('#markBar');
   document.addEventListener('pointerdown',event=>{
     if(!event.isPrimary||event.button!==0)return;
     dismissedContact=false;strokeClick=false;openerTarget=null;
+    if(event.pointerType==='mouse'&&event.timeStamp-openedMarkAt<400&&event.target.closest?.('[data-marked],[data-mark-key]'))return;
     if(!outside(event.target))return;
     if(isReaderControl(event.target)){close();return;}
     dismissedContact=true;close();
@@ -119,6 +126,13 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   main.addEventListener('touchcancel',cancel);
   main.addEventListener('pointerdown',event=>{
     if(event.pointerType!=='touch'&&event.isPrimary&&event.button===0)start(event,event,event.pointerType);
+  });
+  main.addEventListener('dblclick',event=>{
+    if(browserSelectsReaderText()||isReaderControl(event.target)||event.button!==0)return;
+    if(event.target.closest?.('[data-marked],[data-mark-key]'))return;
+    const stroke=begin({target:event.target,button:0,clientX:event.clientX,clientY:event.clientY,pointerId:0,preventDefault:()=>{}});
+    if(!stroke?.word)return;
+    stroke.type='mouse';stroke.selecting=true;stroke.range=stroke.word;commit(stroke);
   });
   function ownsPointer(event){return event.pointerType!=='touch'&&state.stroke?.id===event.pointerId;}
   main.addEventListener('pointermove',event=>{if(ownsPointer(event))move(event,event);});

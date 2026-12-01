@@ -479,7 +479,7 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-flashcards-change',refreshDue);
     addEventListener('storage',e=>{if(!e.key||e.key===KEY)refreshDue();});
     document.addEventListener('keydown',e=>{
-      if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable=true]'))return;
+      if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable]:not([contenteditable="false"])'))return;
       if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&e.key.toLowerCase()==='z'&&lastUndo){e.preventDefault();e.stopPropagation();element('flashcardUndoBtn')?.click();return;}
       if(e.metaKey||e.ctrlKey)return;
       if(e.key===' '&&!e.target.closest?.('button,summary,a')){e.preventDefault();toggleAnswer();}

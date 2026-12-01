@@ -275,7 +275,7 @@ window.HazzardDrugs = (() => {
       function brandRows(brands){
         const list=el('ul');
         for(const brand of brands){
-          const row=el('li'),link=el('a',brand.name);link.href=brand.sourceUrl;
+          const row=el('li'),link=el('a',brand.name);link.href=brand.sourceUrl;if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
           if(brand.hebrewName)link.append(' · ',el('bdi',brand.hebrewName));
           row.append(link);
           if(brand.registrations?.length>1){
@@ -283,7 +283,7 @@ window.HazzardDrugs = (() => {
             details.append(el('summary','Registrations ('+brand.registrations.length+')'),registrations);
             for(const reg of brand.registrations){
               const li=el('li'),source=el('a',[reg.registrationNumber,reg.form,...reg.routes].filter(Boolean).join(' · '));
-              source.href=reg.sourceUrl;li.append(source);registrations.append(li);
+              source.href=reg.sourceUrl;if(/^https?:\/\//i.test(reg.sourceUrl||'')){source.target='_blank';source.rel='noopener noreferrer';}li.append(source);registrations.append(li);
             }
             row.append(details);
           }
@@ -308,6 +308,7 @@ window.HazzardDrugs = (() => {
       if(entry.classSource){
         const link=el('a',entry.classSource.label);
         link.href=entry.classSource.url;
+        if(/^https?:\/\//i.test(entry.classSource.url||'')){link.target='_blank';link.rel='noopener noreferrer';}
         sources.append(link);
       }
       for (const s of entry.sources) {
