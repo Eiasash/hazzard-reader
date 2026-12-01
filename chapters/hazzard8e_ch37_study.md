@@ -8,7 +8,7 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 - Separate normal age-related [changes in the male sexual response cycle](?chapter=37#p549) from [performance anxiety and bereavement ("widower’s syndrome")](?chapter=37#ch37-bereavement).
 - Distinguish the [relapsing-remitting course in multiple sclerosis](?chapter=37#ch37-neurologic) from [vascular/autonomic injury in renal failure and reduced cavernosal nitric oxide in hypoxemic COPD](?chapter=37#ch37-systemic).
 - Review [medication classes associated with sexual dysfunction](?chapter=37#ch37-drugs), lifestyle contributors, and reversible conditions before starting direct therapy.
-- Counsel on [PDE-5 inhibitor precautions, especially the nitrate contraindication](?chapter=37#ch37-nitrates), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
+- Counsel on [PDE-5 (phosphodiesterase-5) inhibitor precautions, especially the nitrate contraindication](?chapter=37#ch37-nitrates), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
 - Connect androgen deprivation therapy to [loss of libido](?chapter=37#ch37-androgen), and confirm [symptomatic hypogonadism with at least two low morning testosterone levels](?chapter=37#ch37-diagnosis) while evaluating reversible contributors such as obesity and [suspected obstructive sleep apnea](?chapter=44#p647).
 
 ## Summary
@@ -27,7 +27,7 @@ An erection requires both arterial inflow and trapping of blood within the corpo
 
 **Chest discomfort changes the priority.** Diabetes, hypertension, smoking and hyperlipidemia increase both coronary and penile vascular risk. The association between new erectile dysfunction and occult cardiovascular disease is particularly strong below age 70, and Hazzard recommends appropriate screening and treatment for cardiovascular disease in men under age 70 presenting with erectile dysfunction; exertional chest discomfort prioritizes cardiac evaluation before erectile-dysfunction therapy (p. 550, Figure 37-2).
 
-> Current practice (not the book): Evaluate possible ischemia and exercise tolerance before treatment. Patients at intermediate or indeterminate cardiovascular risk need exercise stress testing before resuming sexual activity; if they cannot exercise, pharmacologic stress imaging can help reclassify their risk. [EAU, 2026, Figure 5.3, adapted from Princeton IV](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction).
+> Current practice (not the book): Evaluate possible ischemia and exercise tolerance before treatment. Patients at intermediate or indeterminate cardiovascular risk need exercise stress testing before resuming sexual activity; if they cannot exercise, pharmacologic stress imaging can help reclassify their risk. [EAU (European Association of Urology), 2026, Figure 5.3, adapted from Princeton IV](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction).
 
 **Diabetes affects two pathways.** Autonomic neuropathy can impair initiation of the response while vascular injury limits blood supply. Age, diabetes duration, autonomic neuropathy and other diabetic complications appear to predict erectile difficulty better than the severity of hyperglycemia. Erectile difficulty is sometimes the first symptom of diabetes, so all men with newly diagnosed erectile dysfunction should be evaluated for possible diabetes (p. 550).
 

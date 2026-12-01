@@ -5,7 +5,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 ## Summary
 
 **Presentation & diagnosis**
-- GERD and ulcers may present with anemia, anorexia, vomiting or weight loss rather than typical pain; mild symptoms can accompany severe esophagitis. Figure 85-2 includes **dysphagia** among nonspecific presentations of reflux esophagitis in older adults (pp1315–1318).
+- GERD (gastroesophageal reflux disease) and ulcers may present with anemia, anorexia, vomiting or weight loss rather than typical pain; mild symptoms can accompany severe esophagitis. Figure 85-2 includes **dysphagia** among nonspecific presentations of reflux esophagitis in older adults (pp1315–1318).
 - The chapter advises great caution with empiric PPI diagnosis in older adults and generally favors endoscopic evaluation rather than relying on symptom response (p1315, p1317).
 - Peptic ulcer risk reflects H. pylori, mucosa-damaging drugs and impaired mucosal defenses; review NSAIDs and antithrombotic exposure (p1315).
 
@@ -17,7 +17,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - The chapter describes PPI-based antibiotic combinations and notes greater eradication with **14** versus **7 days**, while acknowledging no studies specifically evaluating the clinical usefulness of two-week triple therapy in older patients at the time of publication (p1328).
 
 **Upper GI bleeding**
-- UGIB originates proximal to the ligament of Treitz; it may cause hematemesis, melena, hematochezia or occult blood loss/anemia (p1331).
+- UGIB (upper gastrointestinal bleeding) originates proximal to the ligament of Treitz; it may cause hematemesis, melena, hematochezia or occult blood loss/anemia (p1331).
 - Assess hemodynamics immediately and resuscitate as needed; review previous bleeding, ulcerogenic drugs, anticoagulants, blood count and coagulation studies (p1332–1333).
 - The book's transfusion threshold is hemoglobin at most **8 g/dL**; it also advises transfusion above that level with volume depletion or severe comorbidity (p1333).
 - Pre-endoscopy omeprazole/pantoprazole **80 mg IV bolus**, then **8 mg/hour**, may reduce endoscopic treatment requirements but does not improve final clinical outcomes (p1333).
@@ -33,7 +33,7 @@ An older person with dysphagia, anemia or unintentional weight loss needs invest
 
 The book describes PPI-based clarithromycin triple therapy, including regimens as short as **7 days**, and reports improved clearance with longer treatment (p1328). Treatment history and susceptibility matter when applying these older trial results.
 
-> Current practice (not the book): In North America, when susceptibility is unknown, the ACG recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
+> Current practice (not the book): In North America, when susceptibility is unknown, the ACG (American College of Gastroenterology) recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
 
 The book's higher hemoglobin threshold belongs to its discussion of stabilization. Active blood loss, perfusion and comorbid disease guide immediate assessment alongside the measured value (p1332–1333).
 
@@ -109,7 +109,7 @@ Endoscopy provides diagnosis, predicts risk and permits treatment. In Figure 85-
 
 Assess suspected variceal hemorrhage on its own pathway. The chapter describes early use of a vasoactive agent such as somatostatin, octreotide or terlipressin when variceal bleeding is suspected. Endoscopic band ligation and management of underlying portal hypertension address a different mechanism from clipping an ulcer vessel. In a patient at high risk of liver failure or recurrent hemorrhage, a portosystemic shunt may be considered in an appropriate specialist setting. For recurrent variceal hemorrhage, the book makes repeated variceal banding the treatment of choice and calls beta-blocker secondary prophylaxis not established; orthostasis, fatigue and affective disturbance may constrain beta-blockade in a frail older person (p1333–1335).
 
-> Current practice (not the book): For secondary prophylaxis after esophageal variceal bleeding, combine a nonselective beta-blocker with endoscopic variceal ligation when tolerated. Reassess beta-blockade if hypotension or kidney injury develops. Rebleeding despite combination therapy warrants consideration of TIPS. [Baveno VII consensus, 2022](https://doi.org/10.1016/j.jhep.2021.12.022).
+> Current practice (not the book): For secondary prophylaxis after esophageal variceal bleeding, combine a nonselective beta-blocker with endoscopic variceal ligation when tolerated. Reassess beta-blockade if hypotension or kidney injury develops. Rebleeding despite combination therapy warrants consideration of TIPS (trans-jugular intrahepatic portosystemic shunt). [Baveno VII consensus, 2022](https://doi.org/10.1016/j.jhep.2021.12.022).
 
 ### Predicting recurrence and preventing the next bleed
 

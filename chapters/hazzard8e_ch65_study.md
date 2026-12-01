@@ -8,7 +8,7 @@ Interpret symptoms and impairment together. A screening score prompts assessment
 
 ### Reading a PHQ-9 when the score and the story differ
 
-The PHQ-9 asks about nine symptoms over two weeks. For severity, add the frequency points for all nine responses (0–3 each). For the provisional diagnosis in <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, count questions 1–8 only when present on more than half the days or nearly every day. Count any endorsement of item 9 and ask about safety directly. A report of marked impairment on the separate functional question warrants investigation even when few symptoms meet the frequency threshold (<a href="?chapter=65#p1009">p1009</a>–<a href="?chapter=65#p1013">1013</a>).
+The PHQ-9 (Patient Health Questionnaire-9) asks about nine symptoms over two weeks. For severity, add the frequency points for all nine responses (0–3 each). For the provisional diagnosis in <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, count questions 1–8 only when present on more than half the days or nearly every day. Count any endorsement of item 9 and ask about safety directly. A report of marked impairment on the separate functional question warrants investigation even when few symptoms meet the frequency threshold (<a href="?chapter=65#p1009">p1009</a>–<a href="?chapter=65#p1013">1013</a>).
 
 **Social isolation** (objective — network size, contact frequency) vs **loneliness** (subjective — perceived inadequacy of connection) are distinct but closely related constructs; loneliness is fundamentally related to depression, whereas some isolation (living alone, selectivity) may reflect capability and preference and need not signify a problem (<a href="?chapter=65#p1009">p1009</a>).
 
@@ -46,7 +46,7 @@ Even in "gold standard" collaborative care: **<50%** of patients achieve a depre
 
 Structured psychotherapy trials run **~3 months**; if no improvement by **1–2 months**, consider switching modality (<a href="?chapter=65#p1014">p1014</a>).
 
-Antidepressants do **not** show benefit for minor/subsyndromal depression despite it having similar health/QOL impact to major depression — don't reflexively medicate mild cases (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
+Antidepressants do **not** show benefit for minor/subsyndromal depression despite it having similar health/QOL (quality of life) impact to major depression — don't reflexively medicate mild cases (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
 
 Review adherence, time on treatment, adverse effects, interacting medicines, and the diagnosis before calling a drug ineffective. When a low starting dose is tolerated without full benefit (for example, sertraline 50 mg without improvement or escitalopram 5 mg with only early partial improvement), gradual up-titration with reassessment allows an adequate single-agent trial before switching or adding a second medicine. No single dose is a universal therapeutic threshold; starting at a lower dose and titrating up over multiple visits improves adherence even when reaching the same eventual dose. Ask explicitly about side effects—especially sexual dysfunction—because patients may otherwise stop treatment without explaining why (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=65#p1014">p1014</a>–<a href="?chapter=65#p1015">1015</a>).
 
@@ -64,15 +64,15 @@ In some nursing home populations, **almost half** of residents are prescribed an
 
 **Pitfall.** Subsyndromal depression has real health/QOL impact but antidepressants show no proven benefit for it — don't assume "some symptoms = start a drug" (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
 
-**Pitfall.** No trial has found medications more effective than ECT, and older patients seem even more responsive to it than younger adults — contrary to its negative-press reputation (<a href="?chapter=65#p1014">p1014</a>).
+**Pitfall.** No trial has found medications more effective than ECT (electroconvulsive therapy), and older patients seem even more responsive to it than younger adults — contrary to its negative-press reputation (<a href="?chapter=65#p1014">p1014</a>).
 
 ## Drug effects and discontinuation
 
-Match the adverse effect to the agent. Paroxetine carries strong anticholinergic burden (2023 AGS Beers Criteria: avoid) and increases delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement. Citalopram has less anticholinergic activity but can prolong the QT interval in a dose-related fashion (predisposing to torsades de pointes). Both citalopram and escitalopram—along with other SSRIs, SNRIs, mirtazapine, and TCAs—can cause SIADH or hyponatremia (monitor sodium when starting or changing doses). Combining tramadol with venlafaxine raises concern for serotonin toxicity because both enhance serotonergic signaling, and serotonin syndrome is also possible with citalopram (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>; 2023 AGS Beers Criteria, Tables 2 and 4; FDA prescribing information, citalopram and venlafaxine).
+Match the adverse effect to the agent. Paroxetine carries strong anticholinergic burden (2023 AGS [American Geriatrics Society] Beers Criteria: avoid) and increases delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement. Citalopram has less anticholinergic activity but can prolong the QT interval in a dose-related fashion (predisposing to torsades de pointes). Both citalopram and escitalopram—along with other SSRIs, SNRIs, mirtazapine, and TCAs (tricyclic antidepressants)—can cause SIADH (syndrome of inappropriate ADH secretion) or hyponatremia (monitor sodium when starting or changing doses). Combining tramadol with venlafaxine raises concern for serotonin toxicity because both enhance serotonergic signaling, and serotonin syndrome is also possible with citalopram (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>; 2023 AGS Beers Criteria, Tables 2 and 4; FDA prescribing information, citalopram and venlafaxine).
 
 Ask what will happen if the drug helps, and when it should be reviewed if it does not. Repeated episodes or clear recurrence following prior discontinuation favor longer treatment. Review benefit, falls, hyponatremia and other adverse effects even after years of stability. Taper in steps when discontinuation is appropriate and assess symptoms as the dose falls. Vivid dreams, insomnia, vertigo, gastrointestinal upset or sensory disturbances emerging after a reduction suggest withdrawal. Compare their timing and character with the previous depressive episode before deciding to restart long-term therapy (<a href="?chapter=65#p1015">p1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
-DSM-5 defines major depression as an "episode" — expected to improve over time even without treatment, which complicates decisions about indefinite maintenance therapy (<a href="?chapter=65#p1015">p1015</a>).
+DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition) defines major depression as an "episode" — expected to improve over time even without treatment, which complicates decisions about indefinite maintenance therapy (<a href="?chapter=65#p1015">p1015</a>).
 
 Hazzard gives **2–4 weeks** as a rough taper for most SSRIs, SNRIs and mirtazapine. It gives **several months** for tricyclics (<a href="?chapter=65#p1016">p1016</a>).
 
@@ -106,7 +106,7 @@ A suicidal patient introduces medicolegal concerns — protecting the patient's 
 
 Ask directly about thoughts, intent, a plan, prior behavior and access to means. A wish to die may express unbearable pain, hopelessness, a desire for contact or imminent intent. Take the statement seriously and explore it during this encounter. Seek collateral information, reduce access to lethal means with appropriate support and arrange emergency evaluation for imminent danger. Treat pain and isolation at the same time: uncontrolled pain is a significant factor in suicidal ideation and a risk factor for completed suicide, particularly in older men, and in cancer pain severity correlates with depression. A discussion of care goals and symptom relief can proceed alongside the safety assessment (<a href="?chapter=65#p1013">p1013</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>; ch88 <a href="?chapter=88#p1392">p1392</a>).
 
-Suicide/safety checklist (<a href="?chapter=65#book-figure-65-3">Fig 65-3</a>) is triggered by **PHQ Q9 ≥1**, **MADRS Q10 ≥3**, or **QIDS-SR Q12 ≥1** (<a href="?chapter=65#p1013">p1013</a>).
+Suicide/safety checklist (<a href="?chapter=65#book-figure-65-3">Fig 65-3</a>) is triggered by **PHQ (Patient Health Questionnaire) Q9 ≥1**, **MADRS (Montgomery-Asberg Depression Rating Scale) Q10 ≥3**, or **QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Q12 ≥1** (<a href="?chapter=65#p1013">p1013</a>).
 
 Structured assessment: suicidal thoughts, intent, plan, behavior; risk factors (hopelessness, impulsivity, isolation, prior attempts, recent psychiatric discharge, access to means) vs protective factors (reasons for living, supports); document firearm status and an action plan (<a href="?chapter=65#p1013">p1013</a>).
 
@@ -176,7 +176,7 @@ Medically complex, cognitively impaired, or bipolar/psychotic-feature depression
 
 <details class="study-self-check" data-check-key="65s:recall-5"><summary>What three screening-tool thresholds trigger the suicide/safety risk factor checklist?</summary>
 
-PHQ Question 9 ≥1, MADRS Question 10 ≥3, or QIDS-SR Question 12 ≥1 (<a href="?chapter=65#p1013">p1013</a>).
+PHQ (Patient Health Questionnaire) Question 9 ≥1, MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 ≥3, or QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Question 12 ≥1 (<a href="?chapter=65#p1013">p1013</a>).
 
 </details>
 
@@ -196,7 +196,7 @@ PHQ Question 9 ≥1, MADRS Question 10 ≥3, or QIDS-SR Question 12 ≥1 (<a hre
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e7a9b86ecadd6d67e6f524b1"><span>June 2025 Q31</span> ECT safety in later life</a> <a class="study-source-link" href="?chapter=65#p1014" aria-label="exam reference, p1014">p1014</a></p>
 
-<details class="study-self-check" data-check-key="65s:recall-9"><summary>What is the typical initial ECT course (frequency and duration), and what happens to short-term memory loss?</summary>
+<details class="study-self-check" data-check-key="65s:recall-9"><summary>What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?</summary>
 
 The average initial course in Hazzard is **3–6 treatments per week for 2–4 weeks**. Short-term memory loss almost always resolves within a few weeks after the course ends (<a href="?chapter=65#p1014">p1014</a>).
 > [Current practice note](#current-practice-1)

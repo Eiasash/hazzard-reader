@@ -6,7 +6,7 @@ Identify the tissue injury and relieve the load first. Stage, perfusion, exudate
 
 ## Tissue injury and risk
 
-PI = localized skin/soft-tissue damage over a bony prominence or device; sacrum and heels are the most common sites (<a href="?chapter=46#p679">p679</a>).
+PI (pressure injury) = localized skin/soft-tissue damage over a bony prominence or device; sacrum and heels are the most common sites (<a href="?chapter=46#p679">p679</a>).
 
 **~70%** of PI occur in people **>65y**; prevalence **9–22%** in nursing-home (NH) residents, **5–32%** in hospitalized patients (<a href="?chapter=46#p679">p679</a>).
 
@@ -40,7 +40,7 @@ General turning interval **q2–3h** (<a href="?chapter=46#p683">p683</a>); RCT 
 
 Position at **30°** side-lying; chairbound patients repositioned **hourly** (shift weight **q15min**), hip flexion **90°** (<a href="?chapter=46#p684">p684</a>).
 
-Standard mattress **4-inch** viscoelastic foam; OR risk = surgery **>3h**, ASA **≥3**, or prone position (<a href="?chapter=46#p684">p684</a>).
+Standard mattress **10-cm (4-inch)** viscoelastic foam; OR risk = surgery **>3h**, ASA (American Society of Anesthesiologists) **≥3**, or prone position (<a href="?chapter=46#p684">p684</a>).
 
 Prophylactic silicone foam dressings (critical care patients) cut heel PI (**3%** vs **12%**) and sacral PI (**1%** vs **5%**), NNT **10** (<a href="?chapter=46#p685">p685</a>).
 
@@ -64,7 +64,7 @@ A purple buttock lesion can represent extensive damage before the skin opens. In
 
 Early work suggests ultrasound may detect damage before clinical signs: **~80%** with abnormal images had no documented erythema (<a href="?chapter=46#p686">p686</a>).
 
-**Who needs assistance?** Ask whether the patient can change position enough to unload the affected site. The Norton scale rates physical condition, mental condition, activity, mobility and incontinence. Activity concerns getting up or walking, whereas mobility concerns the ability to change body position. Lower scores indicate greater vulnerability. Braden evaluates six risk domains. Both approaches should lead to action such as offloading, help with mobility or moisture protection. Hazzard describes risk assessment on admission, with reassessment each shift in acute care or when the clinical condition changes (<a href="?chapter=46#p682">pp. 682</a>–<a href="?chapter=46#p683">683</a>). [Norton scale, AHRQ Tool 3E](https://www.ahrq.gov/patient-safety/settings/hospital/resource/pressureulcer/tool/pu7b.html)
+**Who needs assistance?** Ask whether the patient can change position enough to unload the affected site. The Norton scale rates physical condition, mental condition, activity, mobility and incontinence. Activity concerns getting up or walking, whereas mobility concerns the ability to change body position. Lower scores indicate greater vulnerability. Braden evaluates six risk domains. Both approaches should lead to action such as offloading, help with mobility or moisture protection. Hazzard describes risk assessment on admission, with reassessment each shift in acute care or when the clinical condition changes (<a href="?chapter=46#p682">pp. 682</a>–<a href="?chapter=46#p683">683</a>). [Norton scale, AHRQ (Agency for Healthcare Research and Quality) Tool 3E](https://www.ahrq.gov/patient-safety/settings/hospital/resource/pressureulcer/tool/pu7b.html)
 
 **Prevent heel and sacral injury after stroke or sepsis.** Support the calf so the heel floats, and confirm that it stays clear of the mattress. A pillow can work for prevention if it stays in place. For an established heel wound the chapter favors a heel-offloading device because pillows collapse or move. A thin padded heel protector reduces rubbing but may leave pressure unchanged. In bed, a 30-degree side tilt unloads the sacrum. Keep head elevation as low as the patient's condition allows to reduce sliding and shear. In the chair, address posture and foot support, help dependent patients change position hourly and encourage those who can to shift weight every 15 minutes (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p685">685</a>, <a href="?chapter=46#p690">690</a>).
 
@@ -78,7 +78,7 @@ Early work suggests ultrasound may detect damage before clinical signs: **~80%**
 
 Thermography: in one NH study, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within **7 days**; capacitance devices read in **3–8 seconds** (<a href="?chapter=46#p686">p686</a>).
 
-**Pitfall.** **Pressure injury staging.** The chapter uses the 2016 NPIAP revision (<a href="?chapter=46#p686">p686</a>).
+**Pitfall.** **Pressure injury staging.** The chapter uses the 2016 NPIAP (National Pressure Injury Advisory Panel) revision (<a href="?chapter=46#p686">p686</a>).
 
 > **Current practice: Positioning and pressure redistribution.** Individualize the turn angle and support surface. A 30° lateral tilt may need adjustment to 40° with a higher BMI. Keep the head of the bed ≤30° when the clinical situation permits. Use small weight shifts if full turns are unsafe. [International Pressure Injury Guideline, fourth edition, repositioning](https://www.internationalguideline.com/repositioning) · [Support surfaces](https://www.internationalguideline.com/surfaces).
 
@@ -124,7 +124,7 @@ Avoid on clean/healing PI (fibroblast-toxic in vitro): povidone-iodine, iodophor
 
 **A white, waterlogged edge calls for more absorption.** Wound fluid supports epithelial migration when confined to the bed. When it pools on surrounding skin it produces maceration, including during autolysis. Increasing absorptive capacity can protect the margins while maintaining a moist bed. Alginate ropes or pads fit draining cavities and undermined areas. They handle moderate to heavy exudate and need a secondary cover. They can dry out when drainage is scant. Hydrofibers also absorb moderate to heavy drainage and are available in ribbon form. For a heavily draining infected full-thickness wound, a silver-containing alginate or hydrofiber adds local antimicrobial activity to fluid control (<a href="?chapter=46#p693">pp. 693</a>–<a href="?chapter=46#p695">695</a>, <a href="?chapter=46#p697">697</a>, <a href="?chapter=46#book-table-46-2">Table 46-2</a>).
 
-Ground metronidazole on the wound bed for odor when debridement isn't possible; antiseptics in full-thickness PI — cadexomer iodine/silver/honey/PHMB dressings reduce bioburden; mupirocin is effective against MRSA (<a href="?chapter=46#p697">p697</a>).
+Ground metronidazole on the wound bed for odor when debridement isn't possible; antiseptics in full-thickness PI — cadexomer iodine/silver/honey/PHMB (polyhexamethylene biguanide) dressings reduce bioburden; mupirocin is effective against MRSA (methicillin-resistant Staphylococcus aureus) (<a href="?chapter=46#p697">p697</a>).
 
 **The ankle wound after debridement.** Persistent purulence and exposed bone warrant reassessment even if systemic antibiotics have started. Silver alginate addresses the continuing local drainage and microbial burden. Continue the evaluation for bone infection. Negative pressure can reduce wound volume after debridement and selected infected wounds can receive instillation therapy. (<a href="?chapter=46#p694">pp. 694</a>, <a href="?chapter=46#p696">696</a>–<a href="?chapter=46#p697">697</a>, <a href="?chapter=46#book-table-46-2">Table 46-2</a>).
 
@@ -142,7 +142,7 @@ Healing targets: **30–35 kcal/kg** calories, **1.3–1.5 g/kg** protein/day; h
 
 Megestrol acetate (Megace): never shown effective as an appetite stimulant in older/NH patients; has steroidal side effects (<a href="?chapter=46#p692">p692</a>).
 
-**Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition. Tube feeding therefore carries respiratory and gastrointestinal complications—including both diarrhea and constipation—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p. 692</a>). [ESPEN guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
+**Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition. Tube feeding therefore carries respiratory and gastrointestinal complications—including both diarrhea and constipation—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p. 692</a>). [ESPEN (European Society for Clinical Nutrition) guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
 
 One retrospective study: air-fluidized beds healed fastest: **5.2 cm²/wk** vs **1.5 cm²/wk** (pressure-reduction) vs **1.8 cm²/wk** (low-air-loss) (<a href="?chapter=46#p692">p692</a>).
 
@@ -152,11 +152,11 @@ Keeping the wound covered and moist reduces adherence and trauma during a dressi
 
 **<a href="?chapter=46#book-table-46-2">Table 46-2</a>**: pain-reducing dressing categories are hydrocolloids (<a href="?chapter=46#p693">p693</a>), plus hydrogels (cooling effect), alginates, and hydrofibers (<a href="?chapter=46#p694">p694</a>) — composite, transparent-film, wound-filler, and generic foam dressings list no pain-relief use in the table, though the pain-management text also lists polymeric membrane foams and soft silicone dressings as reducing removal trauma and pain (<a href="?chapter=46#p697">p697</a>).
 
-Oral MSSA/strep: cephalexin, cefadroxil, dicloxacillin, clindamycin. Oral MRSA: clindamycin, amoxicillin+doxycycline, or TMP-SMX (<a href="?chapter=46#p697">p697</a>).
+Oral MSSA/strep: cephalexin, cefadroxil, dicloxacillin, clindamycin. Oral MRSA: clindamycin, amoxicillin+doxycycline, or TMP-SMX (trimethoprim-sulfamethoxazole) (<a href="?chapter=46#p697">p697</a>).
 
 Parenteral empiric: cefazolin, ceftriaxone, clindamycin; vancomycin may be required for MRSA; metronidazole/carbapenem/beta-lactamase inhibitor for anaerobes (<a href="?chapter=46#p697">p697</a>).
 
-> **Current practice: Antibiotic coverage in deep wound infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. If doxycycline is combined with a beta-lactam, their coverage is complementary. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity. [IDSA skin and soft-tissue infection guideline, 2014](https://pubmed.ncbi.nlm.nih.gov/24947530/).
+> **Current practice: Antibiotic coverage in deep wound infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. If doxycycline is combined with a beta-lactam, their coverage is complementary. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity. [IDSA (Infectious Diseases Society of America) skin and soft-tissue infection guideline, 2014](https://pubmed.ncbi.nlm.nih.gov/24947530/).
 
 EMLA cream (lidocaine **2.5%** + prilocaine **2.5%**) or opioids/NSAIDs **30 min** pre-procedure for severe wound pain (<a href="?chapter=46#p697">p697</a>); EMLA cut venous-wound pain scores by **21 mm** (<a href="?chapter=46#p698">p698</a>).
 
@@ -166,9 +166,9 @@ Reconsider the treatment plan if no healing signs in **2 weeks** (<a href="?chap
 
 **75%** of stage 2 PI heal within **60 days**; only **17%** of stage 3/4 PI do (<a href="?chapter=46#p689">p689</a>).
 
-PUSH scores wound area **0–10** (zero for a closed wound plus ten positive-size bands), exudate **0–3**, and tissue type **0–4** (<a href="?chapter=46#p689">p689</a>–<a href="?chapter=46#p690">690</a>, <a href="?chapter=46#book-figure-46-3">Figure 46-3</a>; NPIAP PUSH Tool 3.0).
+PUSH (Pressure Ulcer Scale for Healing tool) scores wound area **0–10** (zero for a closed wound plus ten positive-size bands), exudate **0–3**, and tissue type **0–4** (<a href="?chapter=46#p689">p689</a>–<a href="?chapter=46#p690">690</a>, <a href="?chapter=46#book-figure-46-3">Figure 46-3</a>; NPIAP PUSH Tool 3.0).
 
-BWAT: **13** characteristics, each scored **1–5**, total range **13–65** (<a href="?chapter=46#p689">p689</a>).
+BWAT (Bates-Jensen Wound Assessment Tool): **13** characteristics, each scored **1–5**, total range **13–65** (<a href="?chapter=46#p689">p689</a>).
 
 Goal = comfort, not healing; treat odor with topical metronidazole; give analgesia **30–40 min** before repositioning (<a href="?chapter=46#p698">p698</a>).
 

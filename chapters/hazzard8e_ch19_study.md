@@ -6,16 +6,12 @@ Study summary of Chapter 19; the book and the full chapter are the reference.
 
 **Value and risk**
 - Value means patient health outcomes relative to costs. Quality targets alone may miss patient preferences or sustainability (p263).
-- Choosing Wisely identifies services that offer little benefit, may harm patients, incur unnecessary costs or waste resources. The AGS lists 10 treatments to avoid. These lists are one component of a broader effort to reduce low-value care (p264, Table 19-1).
+- Choosing Wisely identifies services that offer little benefit, may harm patients, incur unnecessary costs or waste resources. The AGS (American Geriatrics Society) lists 10 treatments to avoid. These lists are one component of a broader effort to reduce low-value care (p264, Table 19-1).
 - Common elements: financial risk sharing, quality measurement, care coordination and population health management (p264-266).
 - Upside risk rewards performance; downside risk permits losses. Bundles cover an episode; capitation pays per person. Quality thresholds help prevent withholding beneficial care (p265).
 
 **Models in the United States**
-- Medicare Advantage receives risk-adjusted capitation. Institutional special-needs plans serve institutional-level needs; equivalent plans extend this approach into the community (p267).
-- PACE: **55 or older**, state-certified nursing-home level of care, living in its service area and able to live safely in the community at enrollment; provides integrated medical and long-term support (p270).
-- Medicare hospice requires certification of a life expectancy of six months or less and election of the hospice benefit; its daily payment varies with the level of care (p270).
-- Medical homes coordinate comprehensive, accessible primary care; ACOs span wider provider networks and share savings or risk (p271).
-- Hospital value-based purchasing/readmission programs, MIPS and SNF value-based purchasing tie payment to selected performance measures. Bundled programs extend accountability across an episode and postacute care (p271-272).
+- Medical homes coordinate comprehensive, accessible primary care; ACOs (accountable care organizations) span wider provider networks and share savings or risk (p271).
 
 **Measure what matters**
 - Donabedian: structure, process and outcomes. Separate intermediate markers from outcomes patients experience, including pain, function and continence (p272-273).
@@ -69,15 +65,11 @@ Attribution defines the population. Under a retrospective arrangement a benefici
 
 ### Distinguish the US programs by enrollment and responsibility
 
-Under Medicare Advantage, the chapter describes private plans receiving risk-adjusted capitated payment for covered Medicare services. The plan can use network design and coordinated care to manage that responsibility. An institutional special-needs plan targets a group residing in or expected to need an institution over the period specified by the program. The institutional-equivalent variant applies an institutional level of need to people living in the community. The distinction is about residence and eligibility as well as medical complexity; a person does not become a nursing-home resident merely by meeting a level-of-care criterion (p267–268).
+For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 
-PACE integrates medical and long-term support for selected community residents aged **55 or older** who are certified as requiring nursing-home-level care and can safely remain in the program's service area with its support. The model's breadth matters. A change in transportation, adult day services, personal care or access to a clinician can prevent a hospital or facility admission. The chapter reports that only about **7%** of participants nationally resided in a nursing home despite the initial level-of-care requirement. Enrollment eligibility and subsequent place of residence are different outcomes (p267–268, p270).
-
-Hospice also coordinates care but around a different population and goal. The chapter's Medicare description requires certification of terminal illness with expected survival of **6 months or less**, election of comfort-oriented hospice services and a signed election. Payment is based on the day and varies with the level of care. It is not simply a bill for each individual home visit. A person with substantial palliative needs who is not electing hospice can still benefit from symptom management or advance care planning in other models; high need for support and hospice eligibility are not identical (p270).
+Hospice also coordinates care but around a different population and goal. A person with substantial palliative needs who is not electing hospice can still benefit from symptom management or advance care planning in other models; high need for support and hospice eligibility are not identical (p270). For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
 
 A patient-centered medical home emphasizes accessible, comprehensive, coordinated primary care. An accountable care organization extends accountability to a broader network and to spending and quality for an attributed population. A practice can deliver medical-home functions while participating in an ACO, and an ACO may operate over underlying fee-for-service claims. In the latter arrangement, meeting savings and quality conditions can lead to a shared payment. Do not infer from the word “accountable” that every constituent practitioner is individually paid a single capitated sum (p271).
-
-Table 19-3 also separates hospital-level programs, clinician performance payment, skilled nursing facility incentives and episode-based arrangements. A hospital readmission measure examines events after discharge; a value-based purchasing program combines selected performance domains; a clinician measure may concern professional services; and a surgical episode can incorporate postacute cost. Compare each program's accountable party, population, measurement period, financial consequence and intended quality outcome. The percentages and implementation dates in the book refer to the program periods described, not a universal penalty for every provider or year (p269, p271–272).
 
 ### Measure structure, process, outcomes and patient experience
 
@@ -90,8 +82,6 @@ Define a measure before interpreting a percentage. Who belongs in the denominato
 Multimorbidity changes the benefit–burden balance. An older adult taking multiple medicines may face conflicting recommendations for separate diseases, interactions, adverse effects and several appointments. A disease-specific target that benefits many middle-aged patients over years can have a different net effect in someone with limited life expectancy or marked vulnerability to treatment harm. Ask which important outcome the target predicts, how long it takes for benefit to appear and what the patient experiences in the meantime. An agreed individualized plan can be high value even when it differs from a generic process target (p273–274).
 
 Consider how a team would evaluate an intervention to prevent hospital readmission. It might first count eligible patients who received coordinated follow-up, then ask whether unplanned readmissions changed over the specified interval. It should also ask whether patients could reach help when they needed it, whether functional status or symptom control worsened, and whether more care was simply shifted to families or another institution. An improvement in a single count can otherwise conceal a change in destination or a new barrier to appropriate care (p265–266, p272–274).
-
-Similarly, a plan enrolling people with nursing-home-level needs should expect substantial use of long-term support. In PACE, the program continues to coordinate care and pays for nursing-home care if an enrolled person comes to need it. Therefore a move to a facility does not by itself mean the program abandoned coordination or failed to improve value. The more informative questions are whether the person's needs changed, whether safe community support remained possible, what the patient preferred and whether care in either setting achieved the intended goals. The same utilization event may signify appropriate care for one participant and an avoidable gap for another (p270).
 
 ### Risk adjustment, inequity and implementation
 
@@ -139,38 +129,26 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>It takes underlying illness and expected spending into account, reducing the disincentive to care for patients with complex needs. (p274–275)</details>
 
-**7. What distinguishes an institutional special-needs plan from its community counterpart?**
+**7. What is the organizational difference between a medical home and an ACO?**
 
-<details><summary>Answer</summary>One serves people in institutions. The equivalent plan applies a similar approach to people in the community with institutional-level needs. (p267)</details>
+<details data-recall-key="19s:10"><summary>Answer</summary>The medical home organizes primary care. An ACO brings providers together with responsibility for the quality and cost of care for an attributed population. (p271)</details>
 
-**8. Who qualifies for PACE in the chapter's US example?**
+**8. How can an ACO know which patients it will be accountable for before the year begins?**
 
-<details><summary>Answer</summary>People <strong>55 or older</strong> who live in the service area, meet state criteria for nursing-home-level care and can live safely in the community with program support. (p270)</details>
+<details data-recall-key="19s:11"><summary>Answer</summary>Prospective attribution uses past care to assign patients in advance. Retrospective attribution identifies them after the performance year. (p271)</details>
 
-**9. Which elements establish the Medicare hospice election described in the book?**
+**9. Can an ACO that bills individual visits still share savings?**
 
-<details><summary>Answer</summary>Certification of a terminal prognosis of <strong>6 months or less</strong>, choice of comfort-focused care and a signed election of the benefit. (p270)</details>
+<details data-recall-key="19s:12"><summary>Answer</summary>Yes. The chapter describes fee-for-service billing with additional accountability for quality and spending on the attributed population. (p271)</details>
 
-**10. What is the organizational difference between a medical home and an ACO?**
+**10. What does Donabedian's framework ask about a service?**
 
-<details><summary>Answer</summary>The medical home organizes primary care. An ACO brings providers together with responsibility for the quality and cost of care for an attributed population. (p271)</details>
+<details data-recall-key="19s:13"><summary>Answer</summary>How care is organized and resourced, what clinicians actually do and what outcomes follow: structure, process and outcomes. (p272–273)</details>
 
-**11. How can an ACO know which patients it will be accountable for before the year begins?**
+**11. Why is continence a different kind of endpoint from blood pressure?**
 
-<details><summary>Answer</summary>Prospective attribution uses past care to assign patients in advance. Retrospective attribution identifies them after the performance year. (p271)</details>
+<details data-recall-key="19s:14"><summary>Answer</summary>The patient can experience continence directly. Blood pressure is an intermediate clinical measure related to the risk of future health outcomes. (p273)</details>
 
-**12. Can an ACO that bills individual visits still share savings?**
+**12. Why might a uniformly applied hospital penalty fall disproportionately on safety-net facilities?**
 
-<details><summary>Answer</summary>Yes. The chapter describes fee-for-service billing with additional accountability for quality and spending on the attributed population. (p271)</details>
-
-**13. What does Donabedian's framework ask about a service?**
-
-<details><summary>Answer</summary>How care is organized and resourced, what clinicians actually do and what outcomes follow: structure, process and outcomes. (p272–273)</details>
-
-**14. Why is continence a different kind of endpoint from blood pressure?**
-
-<details><summary>Answer</summary>The patient can experience continence directly. Blood pressure is an intermediate clinical measure related to the risk of future health outcomes. (p273)</details>
-
-**15. Why might a uniformly applied hospital penalty fall disproportionately on safety-net facilities?**
-
-<details><summary>Answer</summary>Patients' health, complexity and social context influence measured outcomes. Incomplete adjustment can make comparisons and financial penalties inequitable. (p269, p274–275)</details>
+<details data-recall-key="19s:15"><summary>Answer</summary>Patients' health, complexity and social context influence measured outcomes. Incomplete adjustment can make comparisons and financial penalties inequitable. (p269, p274–275)</details>

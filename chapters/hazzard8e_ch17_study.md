@@ -50,14 +50,13 @@ All 16 official questions linked to this chapter concern Israeli services, clini
 
 ## US care models — match the service to the missing help
 
-Ask who is available when the patient bathes, takes medications or transfers at night. Personal help may come from family or a paid aide. Skilled home health adds nursing or therapy for a defined need. A patient may need both. In the US chapter, Medicare skilled home health requires homebound status and a skilled need. A visit for wound care or therapy leaves other hours uncovered (pp237–239, Table 17-1).
+Ask who is available when the patient bathes, takes medications or transfers at night. Personal help may come from family or a paid aide. Skilled home health adds nursing or therapy for a defined need. A patient may need both. A visit for wound care or therapy leaves other hours uncovered (pp237–239, Table 17-1).
 
 Adult day care fills a daytime gap while the person keeps the same residence. Social programs provide supervised activities. Medical programs can also give medication and monitor the patient. Assisted living brings services into an apartment, adult foster care involves moving into a family home, and a continuing care retirement community offers different residential care levels as needs change. Ask about preferences, practical caregiver capacity and local availability before deciding on a move (p240, Table 17-1).
 
-PACE uses a day health center to deliver comprehensive medical, personal, social and rehabilitative care. Hazzard describes the participants as **dually eligible for Medicare and Medicaid and certified as needing nursing-home-level care** (pp238–239, Table 17-1). A coordinated plan can address medication supervision, transport and caregiver respite. A day center alone is an incomplete discharge plan for someone who needs help with every evening transfer. The chapter reports reduced institutionalization, less hospital use, lower mortality, no significant effect on Medicare costs, and increased Medicaid costs (pp243–244, Table 17-2).
-> Current practice (not the book): Medicare lists age ≥55, service-area residence, state certification of nursing-home-level need, and safe community living with PACE support. Participants without Medicaid can face premiums. [Medicare, PACE eligibility and costs](https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE).
+PACE (Program of All-Inclusive Care for the Elderly) uses a day health center to deliver comprehensive medical, personal, social and rehabilitative care. A coordinated plan can address medication supervision, transport and caregiver respite. A day center alone is an incomplete discharge plan for someone who needs help with every evening transfer. The chapter reports reduced institutionalization, less hospital use, lower mortality, no significant effect on Medicare costs, and increased Medicaid costs (pp243–244, Table 17-2).
 
-After fracture or stroke, assess rehabilitation needs now and plan continuing support in parallel. A skilled nursing facility (SNF) can provide short-term skilled rehabilitation when transfers and mobility remain unsafe at home. Reassess function and home help before discharge. The number of covered benefit days is not a prescription for length of stay. A Medicaid home- and community-based services waiver may provide ongoing personal support, subject to state eligibility and program capacity (pp238–242). [Medicare, Skilled nursing facility care](https://www.medicare.gov/coverage/skilled-nursing-facility-care) · [Medicaid, 1915(c) waivers, eligibility and covered services](https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities/home-community-based-services-1915c).
+After fracture or stroke, assess rehabilitation needs now and plan continuing support in parallel. A skilled nursing facility (SNF) can provide short-term skilled rehabilitation when transfers and mobility remain unsafe at home. Reassess function and home help before discharge. For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing).
 
 ## Home visits, transitions and outcomes
 
@@ -65,7 +64,7 @@ Use two questions to identify a model. How long will the team stay involved, and
 
 Hospital at home supplies acute hospital-level treatment with medical and nursing oversight. Substitution starts directly from the emergency department. Transfer moves an admitted patient home while hospital-level needs continue. In selected patients, studies found lower costs and fewer complications. Rehabilitation at home instead substitutes postacute skilled therapy for a rehabilitation stay. Transitional care supports the handover with medication review, education and follow-up. Community paramedicine may assess an urgent call or make a planned postdischarge visit (pp239, 242–244, Tables 17-1 and 17-2).
 
-Preventive visits seek risks in relatively independent adults. CAPABLE brings an occupational therapist, nurse and handyperson to address functional goals set by the older adult. MIND at Home connects families affected by dementia to a dementia-care team through a community worker. A preventive assessment, a home modification and ongoing dementia coordination each solve a different problem (pp238–241, 243–244).
+Preventive visits seek risks in relatively independent adults. CAPABLE (Community Aging in Place, Advancing Better Living for Elders) brings an occupational therapist, nurse and handyperson to address functional goals set by the older adult. MIND (Maximizing Independence) at Home connects families affected by dementia to a dementia-care team through a community worker. A preventive assessment, a home modification and ongoing dementia coordination each solve a different problem (pp238–241, 243–244).
 
 Unpaid caregivers deliver much of the help. Care can cost them wages, health and future retirement income even when no bill is submitted. A consumer-directed program can pay a chosen helper, sometimes a relative, while giving the patient responsibility for arranging the work. Expansion can also reveal previously unmet needs and increase spending. Interpret cost comparisons in light of the population, comparator, outcomes and payer. Studies of selected patients do not give a universal threshold for safe home care (pp241–245).
 
@@ -74,7 +73,7 @@ Video visits, transmission of images for later review and remote measurements ca
 ## Summary
 
 **Match home care to need**
-- LTSS covers personal, nursing and social support; home-based medical care adds clinician-delivered care. Terminology overlaps (p237).
+- LTSS (long-term services and support) covers personal, nursing and social support; home-based medical care adds clinician-delivered care. Terminology overlaps (p237).
 - Most people needing long-term care prefer remaining in the community; unpaid family and friends provide much of the care (p237, p241).
 - Consider function, cognition, chronic illness, goals, caregiver capacity and local services when selecting a model (p237-241).
 - Episodic models include skilled home health, transitional care, rehabilitation and hospital at home; longitudinal models include primary care, co-management, integrated medical/social care and PACE (p238-241).
@@ -83,7 +82,7 @@ Video visits, transmission of images for later review and remote measurements ca
 **Delivery and payment**
 - Home-based primary care targets complex, often homebound patients; hospital at home substitutes acute hospital-level treatment for selected patients (p238, p243).
 - PACE integrates medical, social and functional care for eligible nursing-home-level patients; home palliative/hospice care addresses serious illness and symptoms (p238-239).
-- In the United States, funding varies across Medicare, Medicaid, private payment and local resources; coverage of skilled care differs from ongoing personal assistance (p239-242).
+- For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 - Caregiver work has substantial indirect costs: lost earnings, productivity, health effects and future social-insurance losses (p241).
 
 **Evidence and implementation**

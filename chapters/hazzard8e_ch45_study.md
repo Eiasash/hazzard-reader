@@ -22,7 +22,7 @@ In the young: peak incidence age **10–30**, mostly vasovagal. Older adults: mo
 
 Cardiac causes responsible for about **one-third** of syncope cases in older patients (<a href="?chapter=45#p667">p667</a>)
 
-**<a href="?chapter=45#book-table-45-1">Table 45-1</a>** causes of syncope: cardiac = structural heart disease, myocardial dysfunction, or arrhythmia (**bradyarrhythmia incl. AV block**, or tachyarrhythmia); noncardiac = neurologic, neurally mediated, respiratory, or vascular (<a href="?chapter=45#p667">p667</a>)
+**<a href="?chapter=45#book-table-45-1">Table 45-1</a>** causes of syncope: cardiac = structural heart disease, myocardial dysfunction, or arrhythmia (**bradyarrhythmia incl. AV [atrioventricular] block**, or tachyarrhythmia); noncardiac = neurologic, neurally mediated, respiratory, or vascular (<a href="?chapter=45#p667">p667</a>)
 
 ## Mechanisms of syncope
 
@@ -30,7 +30,7 @@ Cardiac causes responsible for about **one-third** of syncope cases in older pat
 
 **After a meal, compare blood pressure against the pre-meal baseline.** A systolic blood pressure decline of at least 20 mm Hg within 2 hours of starting a meal meets the chapter definition of postprandial hypotension, without requiring a change in posture. Blood pools in the splanchnic circulation, reducing venous return to the heart, while older adults—especially those with hypertension, autonomic insufficiency, diabetes, or Parkinson disease—may fail to adequately increase sympathetic activity, heart rate, and vascular resistance. The vasodilatory effects of insulin and gut peptides released after a meal (including neurotensin and vasoactive intestinal peptide) may also contribute. Postprandial and orthostatic hypotension may or may not coexist (<a href="?chapter=45#p668">p. 668</a>).
 
-PPH definition: **≥20 mmHg** systolic drop within **2 hours** of starting a meal (<a href="?chapter=45#p668">p668</a>)
+PPH (postprandial hypotension) definition: **≥20 mmHg** systolic drop within **2 hours** of starting a meal (<a href="?chapter=45#p668">p668</a>)
 
 **On standing, the baroreflex normally restores pressure.** Pooling in the legs and splanchnic circulation reduces ventricular filling. Less stretch at the carotid sinus and aortic arch triggers sympathetic activation and vagal withdrawal. With age, baroreflex sensitivity falls and the heart and resistance vessels respond less effectively. A patient can be volume depleted without a large rise in pulse. Renal sodium conservation and thirst can also diminish. Long-standing hypertension can shift the cerebral autoregulatory range upward, so an abrupt drop can cause symptoms even at a pressure that appears acceptable (<a href="?chapter=45#p666">pp. 666</a>–<a href="?chapter=45#p668">668</a>).
 
@@ -44,7 +44,7 @@ PPH prevalence: **24% to 36%** of nursing home residents; **23%** of older adult
 
 **Match management to the documented orthostatic drop.** When standing reproduces symptoms alongside a diagnostic fall in blood pressure (≥20 mm Hg systolic and/or ≥10 mm Hg diastolic), review the full medication regimen and withdraw, substitute, or reduce culprit drugs—which is often the only necessary intervention in older adults. Assess for diuretics, vasodilators (particularly nitrates and alpha blockers), beta-blockers, antipsychotics, and antidepressants, and measure blood pressure during activities that may have precipitated syncope. Pair medication review with nonpharmacologic measures for orthostatic hypotension (<a href="?chapter=45#p668">pp. 668</a>, <a href="?chapter=45#p671">671</a>–<a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>).
 
-Drugs that can contribute to OH include antipsychotics, antidepressants such as MAOIs and TCAs (p. 668 prints "antipsychotics (particularly MAO inhibitors and tricyclic antidepressants)" [sic — MAOIs and tricyclics are antidepressants]), diuretics, beta-blockers, nitrates, and alpha-blockers. Combined alpha and beta blockade is especially dangerous; because older adults are effectively partially beta-blocked by age-related baroreflex impairment, adding an alpha blocker (such as terazosin or tamsulosin) can precipitate OH and syncope (<a href="?chapter=45#p668">p668</a>)
+Drugs that can contribute to OH (orthostatic hypotension) include antipsychotics, antidepressants such as MAOIs (monoamine oxidase inhibitors) and TCAs (tricyclic antidepressants) (p. 668 prints "antipsychotics (particularly MAO inhibitors and tricyclic antidepressants)" [sic — MAOIs and tricyclics are antidepressants]), diuretics, beta-blockers, nitrates, and alpha-blockers. Combined alpha and beta blockade is especially dangerous; because older adults are effectively partially beta-blocked by age-related baroreflex impairment, adding an alpha blocker (such as terazosin or tamsulosin) can precipitate OH and syncope (<a href="?chapter=45#p668">p668</a>)
 
 **Either pressure component can meet the threshold.** A fall from 130/80 to 125/65 includes a diastolic decline of 15 mm Hg despite little change in systolic pressure. Prefer a resting supine baseline followed by pressure and pulse at one and three minutes standing, with assistance when needed. Ask when symptoms occur. A fall of at least 20 mm Hg systolic or 10 mm Hg diastolic supports classical OH. Heat and straining can aggravate it. The chapter describes sleeping with the head raised **30–45 degrees** as potentially helpful (<a href="?chapter=45#p667">pp. 667</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>).
 
@@ -52,11 +52,11 @@ Drugs that can contribute to OH include antipsychotics, antidepressants such as 
 
 OH definition: **≥20 mmHg** systolic and/or **≥10 mmHg** diastolic drop on standing, usually measured immediately and after a short delay (eg, at **1 and 3 minutes**) (<a href="?chapter=45#p667">p667</a>)
 
-CSH definition: asystole **≥3 sec** (cardioinhibitory) and/or systolic BP fall **>50 mmHg** (vasodepressor) during carotid sinus massage (<a href="?chapter=45#p669">p669</a>)
+CSH (carotid sinus hypersensitivity) definition: asystole **≥3 sec** (cardioinhibitory) and/or systolic BP fall **>50 mmHg** (vasodepressor) during carotid sinus massage (<a href="?chapter=45#p669">p669</a>)
 
 Massage technique: done sequentially on each side; recommended duration **5 to 10 sec**; maximal HR fall usually occurs within **5 sec** of onset (<a href="?chapter=45#p669">p669</a>)
 
-The chapter calls an abnormal massage response CSH and uses CSS when carotid sinus stimulation produces syncope; vasovagal syncope or OH may coexist in **one-third** of CSH patients; about **half** of CSS patients sustain an injury/fracture during episodes (<a href="?chapter=45#p669">p669</a>)
+The chapter calls an abnormal massage response CSH and uses CSS (carotid sinus syndrome) when carotid sinus stimulation produces syncope; vasovagal syncope or OH may coexist in **one-third** of CSH patients; about **half** of CSS patients sustain an injury/fracture during episodes (<a href="?chapter=45#p669">p669</a>)
 
 ## History and differential diagnosis
 
@@ -76,13 +76,13 @@ The chapter calls an abnormal massage response CSH and uses CSS when carotid sin
 
 ## Vertigo and dizziness
 
-**Rolling over in bed and standing up test different systems.** Repeated, brief attacks on rolling in bed, looking up or lying back suggest BPPV. In posterior-canal disease, Dix–Hallpike testing elicits a characteristic transient upbeating, torsional nystagmus. The chapter describes a short latency and fatigue with repetition. Epley repositioning then uses gravity to guide particles from the posterior canal back to the utricle. After the maneuver, the book advises avoiding lying flat for **24–48 hours**, or using a cervical collar (<a href="?chapter=45#p670">pp. 670</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p674">674</a>, <a href="?chapter=45#p676">676</a>, <a href="?chapter=45#book-figure-45-1">Figures 45-1</a> and <a href="?chapter=45#book-figure-45-2">45-2</a>).
+**Rolling over in bed and standing up test different systems.** Repeated, brief attacks on rolling in bed, looking up or lying back suggest BPPV (benign paroxysmal positional vertigo). In posterior-canal disease, Dix–Hallpike testing elicits a characteristic transient upbeating, torsional nystagmus. The chapter describes a short latency and fatigue with repetition. Epley repositioning then uses gravity to guide particles from the posterior canal back to the utricle. After the maneuver, the book advises avoiding lying flat for **24–48 hours**, or using a cervical collar (<a href="?chapter=45#p670">pp. 670</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p674">674</a>, <a href="?chapter=45#p676">676</a>, <a href="?chapter=45#book-figure-45-1">Figures 45-1</a> and <a href="?chapter=45#book-figure-45-2">45-2</a>).
 
 > **Current practice: Care after a repositioning maneuver.** The guideline strongly recommends against postprocedural postural restrictions after posterior-canal repositioning and recommends against routinely treating BPPV with vestibular suppressants. [AAO-HNSF BPPV guideline, statements 4b and 6](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/).
 
 **Auditory features and attack duration help narrow the differential.** Always assess the frequency, duration, and precipitating factors of dizzy episodes. Episodic attacks lasting more than 120 minutes to 2 days suggest Ménière disease or recurrent vestibulopathy, and audiometry is indicated for fluctuating or gradual hearing loss: both Ménière disease and acoustic neuroma cause sensorineural loss, greater in lower frequencies in Ménière disease and in higher frequencies (often unilaterally) in acoustic neuroma. An absent corneal reflex—especially with unilateral hearing loss, tinnitus, and cerebellar signs—also suggests acoustic neuroma (<a href="?chapter=45#p670">pp. 670</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p674">674</a>).
 
-> **Current practice: Stroke assessment for persistent vertigo.** **Continuous acute vertigo needs a stroke assessment.** An adult in the emergency department with new persistent continuous dizziness and spontaneous nystagmus has a different presentation from brief positional spells. In this setting a clinician trained in HINTS examines head impulse, nystagmus and skew and checks hearing. Central or equivocal findings warrant MRI/MRA. Without nystagmus, assess gait severity. A normal head CT cannot reliably exclude posterior circulation ischemia. Brief position-triggered attacks call for positional testing. [Society for Academic Emergency Medicine, GRACE-3, recommendations 2–7 and 11–13](https://www.saem.org/publications/grace/grace-3).
+> **Current practice: Stroke assessment for persistent vertigo.** **Continuous acute vertigo needs a stroke assessment.** An adult in the emergency department with new persistent continuous dizziness and spontaneous nystagmus has a different presentation from brief positional spells. In this setting a clinician trained in HINTS examines head impulse, nystagmus and skew and checks hearing. Central or equivocal findings warrant MRI/MRA (magnetic resonance angiogram). Without nystagmus, assess gait severity. A normal head CT cannot reliably exclude posterior circulation ischemia. Brief position-triggered attacks call for positional testing. [Society for Academic Emergency Medicine, GRACE-3, recommendations 2–7 and 11–13](https://www.saem.org/publications/grace/grace-3).
 
 **Chronic disequilibrium often has several treatable contributors.** Look at vision, hearing, proprioception, strength, gait, mood and the medicines that affect alertness or blood pressure. Correct sensory deficits and reversible systemic illness. For persistent vestibular symptoms, supervised exercises use coordinated head, eye and body movements to retrain balance. Continuing sedating suppressants such as meclizine or diazepam can delay compensation and increase falls (<a href="?chapter=45#p670">pp. 670</a>–<a href="?chapter=45#p671">671</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p676">676</a>).
 
@@ -92,7 +92,7 @@ Presence of heart disease independently predicts cardiac syncope: sensitivity **
 
 BNP **≥300 pg/mL** or NT-proBNP **>156 pg/mL** independently associated with major adverse cardiovascular events (MACE) after ED syncope evaluation (<a href="?chapter=45#p671">p671</a>)
 
-Cardiac arrhythmias evident in up to **50%** of patients with EF <40%; atrial fibrillation in **1 in 5** men older than 80 (<a href="?chapter=45#p671">p671</a>)
+Cardiac arrhythmias evident in up to **50%** of patients with EF (ejection fraction) <40%; atrial fibrillation in **1 in 5** men older than 80 (<a href="?chapter=45#p671">p671</a>)
 
 24-hour ambulatory ECG/Holter: diagnostic yield only **1% to 2%** in unselected populations (<a href="?chapter=45#p671">p671</a>–<a href="?chapter=45#p672">672</a>)
 
@@ -110,13 +110,13 @@ Epley canalith repositioning maneuver (<a href="?chapter=45#book-figure-45-2">Fi
 
 Cardioinhibitory CSS: dual-chamber cardiac pacing abolishes syncope in **85% to 90%** of patients (<a href="?chapter=45#p675">p675</a>)
 
-On <a href="?chapter=45#p675">p675</a> the chapter lists ICD indications as syncope due to VT with EF **<35%**, syncope with previous MI, and VT induced during electrophysiologic testing. It also states an ICD should be considered for recurrent VT syncope with EF **>35%** when drug therapy and catheter ablation have failed or could not be performed.
+On <a href="?chapter=45#p675">p675</a> the chapter lists ICD (implantable cardiac defibrillator) indications as syncope due to VT (ventricular tachycardia) with EF **<35%**, syncope with previous MI, and VT induced during electrophysiologic testing. It also states an ICD should be considered for recurrent VT syncope with EF **>35%** when drug therapy and catheter ablation have failed or could not be performed.
 
-> **Current practice: Defibrillator after myocardial infarction.** After prior MI, unexplained syncope with inducible sustained monomorphic VT on electrophysiologic study is an ICD indication. A history of MI alone does not establish this indication. [ESC syncope guideline, 2018](https://doi.org/10.1093/eurheartj/ehy037).
+> **Current practice: Defibrillator after myocardial infarction.** After prior MI, unexplained syncope with inducible sustained monomorphic VT on electrophysiologic study is an ICD indication. A history of MI alone does not establish this indication. [ESC (European Society of Cardiology) syncope guideline, 2018](https://doi.org/10.1093/eurheartj/ehy037).
 
 For severe forms of OH or postprandial hypotension, <a href="?chapter=45#p675">p675</a> lists morning caffeine **250 mg**, oral fludrocortisone **0.1–0.5 mg daily**, oral midodrine **2.5–10 mg three times daily**, and subcutaneous octreotide 30 minutes before a meal. The printed octreotide dose is **50 mg [sic — the study used 50 micrograms, not milligrams]**. [Jansen et al., 1989](https://pubmed.ncbi.nlm.nih.gov/2646315/).
 
-> **Current practice: Drug treatment of neurogenic orthostatic hypotension.** Droxidopa is an option in symptomatic neurogenic orthostatic hypotension and can worsen supine hypertension. Pyridostigmine may raise upright pressure with less effect on supine pressure, although benefit may be modest. Fludrocortisone is contraindicated in heart failure and should be used cautiously, if at all, in supine hypertension. [AHA orthostatic hypotension statement, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
+> **Current practice: Drug treatment of neurogenic orthostatic hypotension.** Droxidopa is an option in symptomatic neurogenic orthostatic hypotension and can worsen supine hypertension. Pyridostigmine may raise upright pressure with less effect on supine pressure, although benefit may be modest. Fludrocortisone is contraindicated in heart failure and should be used cautiously, if at all, in supine hypertension. [AHA (American Heart Association) orthostatic hypotension statement, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
 
 > **Current practice: Fludrocortisone dose.** When drug treatment is appropriate, fludrocortisone is generally dosed at **0.05–0.2 mg/day**. Monitor potassium, edema and supine blood pressure and avoid it in heart failure. Avoid midodrine near bedtime. [OH review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10024337/) · [AHA scientific statement, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
 

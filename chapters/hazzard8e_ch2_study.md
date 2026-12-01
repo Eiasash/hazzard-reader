@@ -152,7 +152,7 @@ When comparing decline across racial or ethnic groups, ask which exposures, soci
 
 <details><summary>Answer</summary>Shopping is an instrumental activity that combines mobility, planning and community access. Dressing is a basic self-care task. (p33)</details>
 
-**11. What three types of performance does the SPPB sample?**
+**11. What three types of performance does the SPPB (Short Physical Performance Battery) sample?**
 
 <details><summary>Answer</summary>Standing balance, gait speed over <strong>4 meters</strong> and repeated chair stands as a measure of lower-extremity strength. (p34)</details>
 

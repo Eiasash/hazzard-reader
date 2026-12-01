@@ -19,7 +19,6 @@ Study summary of Chapter 21; the book and the full chapter are the reference.
 
 **Access, decisions and daily life**
 - Telehealth and patient portals can improve access but technical barriers, privacy, examination limits and unequal uptake matter (p293–294).
-- Discuss expected health-care costs around retirement. In the poll, 13% of adults aged 50–64 went without medical care because of cost in the prior year. Some postponed retirement to retain employer-sponsored coverage (p294).
 - Advance planning links care to values and chosen decision makers (pp294–295).
 - Screen for food insecurity and connect with assistance. Emergency plans should address supplies, evacuation and communication (p296-297).
 - Pets may support companionship and activity but also create cost, mobility or fall concerns; dementia caregivers may need more support and training (p297-298).
@@ -77,11 +76,9 @@ Telehealth illustrates the difference between access and preference. In May **20
 
 Ask about the task and the technology. A video review of a stable treatment plan may save a lengthy journey, whereas a physical finding may be difficult to evaluate remotely. Hearing, vision, language, bandwidth, devices, privacy and the availability of help at the time of the visit all influence feasibility. Patient portals can provide access to test results, messages and appointment information, but an unactivated account is not necessarily a refusal of digital care. Determine whether the patient knows how to use it and whether another communication route is needed. Keep a workable telephone option when a portal becomes a barrier to timely advice (p293–294).
 
-### Emergency care, insurance decisions and advance planning
+### Emergency care and advance planning
 
 In June 2020, **26%** of adults aged 50–80 reported an emergency department visit during the preceding two years. The reported proportions were higher in the older age stratum and among people rating their physical or mental health as fair or poor. These are utilization descriptions. A visit may reflect an acute emergency, direction from a clinician, difficulty obtaining timely outpatient care or uncertainty about which symptom is dangerous. Ask what led to the visit and what the patient understood on discharge. A message saying “avoid the ED” cannot replace an accessible plan for the next urgent change (p294).
-
-Among adults nearing Medicare age, continuity of insurance can influence work and retirement decisions as well as use of medical services. Others faced uncertainty about costs or went without care. Ask specifically about an upcoming change in eligibility, prescription access, dental care and out-of-pocket costs. A patient who cannot afford the next refill may not raise this during a visit focused on laboratory results. Connect the person with informed advice about their own coverage rather than treating figures from this US survey as a universal entitlement (p292, p294).
 
 Advance care planning involves at least three related tasks: clarifying preferences, sharing them with people likely to participate in a decision and documenting how decisions should be made if the person cannot speak for themselves. A discussion with family, identification of a surrogate and an accessible written directive are not equivalent accomplishments. Figure 21-6 asks about these separate activities. Explore whom the person trusts and whether that individual knows their values. An advance directive stored somewhere inaccessible may be less useful at a crisis than expected, while prior conversations can help a surrogate apply preferences to an unfamiliar situation (p294–295).
 
@@ -163,22 +160,18 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>A service can be available while technology, privacy or the need for an examination makes a visit difficult to use. (p293)</details>
 
-**11. What did the poll find about costs before Medicare age?**
+**11. What are the three categories of everyday ageism discussed?**
 
-<details><summary>Answer</summary>Among respondents aged 50–64, <strong>13%</strong> had gone without medical care because of cost in the previous year. Employer insurance also influenced retirement decisions. (p294)</details>
+<details data-recall-key="21s:12"><summary>Answer</summary>Exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (personally held beliefs about aging and older people), spanning nine specific forms. (p295)</details>
 
-**12. What are the three categories of everyday ageism discussed?**
+**12. What is the financial dimension of food insecurity?**
 
-<details><summary>Answer</summary>Exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (personally held beliefs about aging and older people), spanning nine specific forms. (p295)</details>
+<details data-recall-key="21s:13"><summary>Answer</summary>Difficulty obtaining food because money is short. Ask about access to food and use of assistance programs. (p296)</details>
 
-**13. What is the financial dimension of food insecurity?**
+**13. Which emergency-preparedness question matters particularly for electrically powered medical equipment?**
 
-<details><summary>Answer</summary>Difficulty obtaining food because money is short. Ask about access to food and use of assistance programs. (p296)</details>
+<details data-recall-key="21s:14"><summary>Answer</summary>Ask about backup power. In the relevant poll subgroup, only <strong>25%</strong> reported an alternative source. (p297)</details>
 
-**14. Which emergency-preparedness question matters particularly for electrically powered medical equipment?**
+**14. How should the 2020 finding on isolation be interpreted?**
 
-<details><summary>Answer</summary>Ask about backup power. In the relevant poll subgroup, only <strong>25%</strong> reported an alternative source. (p297)</details>
-
-**15. How should the 2020 finding on isolation be interpreted?**
-
-<details><summary>Answer</summary>It describes self-reported isolation during the early pandemic compared with before it. Individual experiences varied, including respondents reporting no change. (p299)</details>
+<details data-recall-key="21s:15"><summary>Answer</summary>It describes self-reported isolation during the early pandemic compared with before it. Individual experiences varied, including respondents reporting no change. (p299)</details>

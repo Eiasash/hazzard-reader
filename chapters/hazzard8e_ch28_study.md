@@ -8,7 +8,7 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 - Match general, regional/neuraxial or monitored anesthesia care to the procedure, comorbidities and patient preferences (p384).
 - Older adults are more sensitive to anesthetics and opioids; age-adjust dosing and monitor depth, ventilation, circulation and temperature (p383-385).
 - Avoid excessive depth and hypotension while preventing awareness; processed EEG may supplement clinical monitoring (p383-385).
-- In general, keep BP within **20%** of baseline with systolic BP at least **100 mm Hg** and MAP at least **65 mm Hg**; older patients, especially with hypertension, may need substantially higher targets (p388).
+- In general, keep BP within **20%** of baseline with systolic BP at least **100 mm Hg** and MAP (mean arterial pressure) at least **65 mm Hg**; older patients, especially with hypertension, may need substantially higher targets (p388).
 - Regional techniques can improve analgesia and reduce opioid use, but the book finds no conclusive superiority for major postoperative outcomes (p388).
 - Anticoagulants require coordinated planning for neuraxial placement, catheter removal and medication resumption (p388).
 
@@ -16,14 +16,14 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 - Delirium and longer-term cognitive dysfunction can coexist but are distinct; their relationship and anesthetic causation remain uncertain (p390-391).
 - Prevention emphasizes orientation, mobilization, sleep, sensory aids and adequate pain control; no preventive pharmaceutical is recommended in the chapter (p384, p396).
 
-> Current practice (not the book): Neither spinal nor general anesthesia has shown a consistent delirium advantage for hip fracture surgery. Consider perioperative dexmedetomidine selectively, weighing bradycardia and hypotension. Maintain the non-drug prevention measures. [ASA perioperative care advisory for older adults, 2025](https://www.ovid.com/jnls/anesthesiology/fulltext/10.1097/aln.0000000000005172~2025-american-society-of-anesthesiologists-practice-advisory).
+> Current practice (not the book): Neither spinal nor general anesthesia has shown a consistent delirium advantage for hip fracture surgery. Consider perioperative dexmedetomidine selectively, weighing bradycardia and hypotension. Maintain the non-drug prevention measures. [ASA (American Society of Anesthesiologists) perioperative care advisory for older adults, 2025](https://www.ovid.com/jnls/anesthesiology/fulltext/10.1097/aln.0000000000005172~2025-american-society-of-anesthesiologists-practice-advisory).
 - For monitored sedation, the book discusses reduced doses of propofol, ketamine or dexmedetomidine and avoidance of benzodiazepines; continuously monitor breathing because light sedation can deepen rapidly (p388).
 - Review anticholinergic and other high-risk drugs; dose details and agent-specific cautions are in the source tables (p386-387, p392).
 
 **Cardiac procedures and goals**
 - Cardiac operations have procedure-specific hemodynamic and monitoring needs; off-pump benefits remain uncertain overall, with possible benefit in geriatric subgroup analyses (p384, p392-393).
-- TAVR may use sedation or general anesthesia; inability to lie still/flat, imaging needs or complications may require conversion (p393-394).
-- Clarify the device indication and whether the patient is pacemaker-dependent. Plan for ICD interference and rescue during the procedure (p396).
+- TAVR (transcatheter aortic valve replacement) may use sedation or general anesthesia; inability to lie still/flat, imaging needs or complications may require conversion (p393-394).
+- Clarify the device indication and whether the patient is pacemaker-dependent. Plan for ICD (implantable cardioverter defibrillator) interference and rescue during the procedure (p396).
 - Do not automatically suspend an Allow Natural Death order. Discuss and document acceptable interventions, goals and the period of any modification with the patient and perioperative team (p395-396).
 
 ### Why the same anesthetic dose can have a different effect
@@ -74,7 +74,7 @@ Table 28-2 gives approximate ranges for older surgical patients. Delirium is lis
 
 Ask about pre-existing changes in concentration, learning and daily function before surgery. Postoperative delirium develops acutely, often fluctuates and requires a search for precipitating causes. Delayed neurocognitive recovery and postoperative neurocognitive disorder describe cognitive changes assessed on longer time scales. An older person can have both cognitive impairment at baseline and a superimposed postoperative episode. Without baseline information it is difficult to separate a pre-existing limitation from a new decline. Tell the recovery team what the patient could do before admission and what constitutes a meaningful change to them (p389–391).
 
-Studies asking whether a particular technique prevents delirium must be read with their comparators. In ENGAGES, older adults undergoing major surgery received EEG-guided anesthesia or usual care. The book reports delirium in **26%** versus **23%**, respectively, without a significant benefit from the guided strategy. Other studies the chapter discusses raised the possibility of benefit from avoiding excessive depth. A monitor can inform titration and reveal a cerebral response to anesthetic without guaranteeing prevention of delirium. Similarly, regional anesthesia and general anesthesia are broad labels: sedation depth, underlying risk and postoperative care can differ within either arm of a comparison (p389–391).
+Studies asking whether a particular technique prevents delirium must be read with their comparators. In ENGAGES (Electroencephalography Guidance of Anesthesia), older adults undergoing major surgery received EEG-guided anesthesia or usual care. The book reports delirium in **26%** versus **23%**, respectively, without a significant benefit from the guided strategy. Other studies the chapter discusses raised the possibility of benefit from avoiding excessive depth. A monitor can inform titration and reveal a cerebral response to anesthetic without guaranteeing prevention of delirium. Similarly, regional anesthesia and general anesthesia are broad labels: sedation depth, underlying risk and postoperative care can differ within either arm of a comparison (p389–391).
 
 ### Constructing a prevention and recovery plan
 

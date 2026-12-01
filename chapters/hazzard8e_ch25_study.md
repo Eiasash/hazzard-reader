@@ -22,7 +22,7 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 - Ask what outcomes matter and what treatments the patient is willing and able to undertake; independence and meaningful activities may outweigh disease targets (p355-356).
 - Patient Priorities Care identifies values, actionable outcome goals, care preferences and the main issue to address (p356, p358).
 - Use priorities to decide which treatments to start, continue or stop; serial trials can clarify benefit, burden and trade-offs (p356, p358).
-- VA Whole Health combines the person, self-care, professional care and community; the approach can apply beyond veterans (p356, p358–359).
+- VA (Veterans Affairs) Whole Health combines the person, self-care, professional care and community; the approach can apply beyond veterans (p356, p358–359).
 - Coordinate across clinicians and involve care partners. Revisit decisions as health, capacity and priorities change (p356-358).
 
 ### Translate a priority into a manageable plan
@@ -92,7 +92,7 @@ The case on p357 concerns an 80-year-old man with diabetes, hypertension and sta
 
 The book lists his actual regimen so the reader can see the workload. His glucose-lowering medicines are metformin **500 mg twice daily**, glyburide **10 mg twice daily** and insulin glargine **15 units nightly**. He also takes aspirin **81 mg daily**, furosemide **40 mg twice daily**, extended-release metoprolol **100 mg daily**, lisinopril **10 mg twice daily**, spironolactone **25 mg daily** and atorvastatin **80 mg daily**. Tamsulosin **0.4 mg nightly** and acetaminophen **650 mg twice daily** add symptom-directed treatment. These doses describe this patient's starting list. Read it alongside his fatigue, fall concerns, glucose checks, foot care, weighing and travel to multiple specialists. The clinical question is what can safely be simplified while preserving the outcomes he values (p357–358).
 
-> Current practice (not the book): Avoid sulfonylureas as first- or second-line monotherapy or add-on therapy unless substantial barriers prevent the use of safer, more effective agents. If one is needed, prefer a short-acting drug such as glipizide; glyburide and glimepiride pose a greater risk of prolonged hypoglycemia, especially relevant when reviewing concomitant basal insulin. [AGS Beers Criteria, 2023, Table 2](https://doi.org/10.1111/jgs.18372).
+> Current practice (not the book): Avoid sulfonylureas as first- or second-line monotherapy or add-on therapy unless substantial barriers prevent the use of safer, more effective agents. If one is needed, prefer a short-acting drug such as glipizide; glyburide and glimepiride pose a greater risk of prolonged hypoglycemia, especially relevant when reviewing concomitant basal insulin. [AGS (American Geriatrics Society) Beers Criteria, 2023, Table 2](https://doi.org/10.1111/jgs.18372).
 
 The primary clinician tried reducing a beta-blocker and later insulin, but different specialists increased the treatments again. The case does not establish that either drug is the cause of fatigue or should always be stopped. It shows why a monitored trial is uninterpretable when the reason for it, intended outcome and follow-up are not shared. Identify the main activity the patient wants to regain, review the likely benefits and burdens of each intervention, agree who will coordinate changes and communicate the rationale. A trial also needs a stopping or restart decision if symptoms worsen or the hoped-for benefit does not appear (p357–358).
 

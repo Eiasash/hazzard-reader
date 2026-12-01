@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v373'; // On-demand reading and question data.
+const CACHE_VERSION = 'v374'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
@@ -8,7 +8,7 @@ function openShellCache() {
 const SHELL_URL = './index.html';
 const LIST_URL = './asset-list.json';
 const READY_URL = './.offline-ready';
-const CORE_SHELL_RE = /^\.\/(?:index\.html|manifest\.json|app\.webmanifest|css\/|js\/|icons\/|data\/(?:changelog|home-question-summary|drug-lookup|flashcard-due-index|mcq\/(?:id-aliases|topics|collections))\.json$)/;
+const CORE_SHELL_RE = /^\.\/(?:index\.html|manifest\.json|app\.webmanifest|css\/|js\/|icons\/|data\/(?:changelog|abbreviations|home-question-summary|drug-lookup|flashcard-due-index|mcq\/(?:id-aliases|topics|collections))\.json$)/;
 let navBusyUntil = 0;
 function noteNavBusy(busy) {
   navBusyUntil = busy ? Date.now() + 8000 : Date.now() + 1500;

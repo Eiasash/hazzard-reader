@@ -24,6 +24,21 @@ window.HazzardMemoryAids = (() => {
     }
     return byChapter.get(chapter);
   }
+  function appendRichText(parent, value) {
+    const str = String(value || '');
+    const re = /\[([^\]]+)\]\((\?chapter=[^)]+)\)/g;
+    let last = 0, m;
+    while ((m = re.exec(str))) {
+      if (m.index > last) parent.append(str.slice(last, m.index));
+      const link = document.createElement('a');
+      link.className = 'cram-cite';
+      link.href = m[2];
+      link.textContent = m[1];
+      parent.append(link);
+      last = m.index + m[0].length;
+    }
+    if (last < str.length) parent.append(str.slice(last));
+  }
   // One renderer for the Study page and Last-week cram.
   function render(chapter, aids, onStudyPage) {
     const fragment = document.createDocumentFragment();
@@ -44,7 +59,7 @@ window.HazzardMemoryAids = (() => {
         }
         const list = document.createElement('ul');
         for (const text of group.items) {
-          const item = document.createElement('li'); item.textContent = text; list.append(item);
+          const item = document.createElement('li'); appendRichText(item, text); list.append(item);
         }
         section.append(list);
       }
@@ -79,7 +94,7 @@ window.HazzardMemoryAids = (() => {
       }
       if (aid.note) {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
-        note.textContent = aid.note; section.append(note);
+        appendRichText(note, aid.note); section.append(note);
       }
       fragment.append(section);
     }

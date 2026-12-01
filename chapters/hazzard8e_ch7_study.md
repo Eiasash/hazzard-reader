@@ -49,9 +49,9 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 **Before ordering, p. 112, Table 7-1.** Estimate the probability of disease before the test and ask how much the result could move it. Will it change a diagnosis, prognosis or treatment the patient wants? Age and comorbidity can change accuracy, competing risks and ability to complete a test. A treadmill test cannot answer the question if severe gait impairment prevents sufficient exercise.
 
-**A positive carotid Doppler after a TIA, pp. 112–113, Table 7-2.** First ask whether the patient would accept endarterectomy and could benefit from it. Cognitive and functional limitations can reduce the chance of completing recovery. In the book's review of symptomatic patients with 70%–99% stenosis, Doppler and noncontrast MRA both had 84% specificity. False positives therefore matter if the next step is invasive angiography or surgery. Explain both the risk of investigating and the stroke that effective treatment might prevent.
+**A positive carotid Doppler after a TIA, pp. 112–113, Table 7-2.** First ask whether the patient would accept endarterectomy and could benefit from it. Cognitive and functional limitations can reduce the chance of completing recovery. In the book's review of symptomatic patients with 70%–99% stenosis, Doppler and noncontrast MRA (magnetic resonance angiography) both had 84% specificity. False positives therefore matter if the next step is invasive angiography or surgery. Explain both the risk of investigating and the stroke that effective treatment might prevent.
 
-> Current practice (not the book): Use noninvasive carotid imaging to assess symptomatic stenosis in patients who could benefit from intervention. When endarterectomy is being considered, corroborate duplex stenosis estimates with CTA, MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies between noninvasive tests. [ESVS carotid guidelines, 2023, recommendations 2 and 5](https://doi.org/10.1016/j.ejvs.2022.04.011).
+> Current practice (not the book): Use noninvasive carotid imaging to assess symptomatic stenosis in patients who could benefit from intervention. When endarterectomy is being considered, corroborate duplex stenosis estimates with CTA (computed tomographic angiography), MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies between noninvasive tests. [ESVS carotid guidelines, 2023, recommendations 2 and 5](https://doi.org/10.1016/j.ejvs.2022.04.011).
 
 ## Shared decisions and planning for loss of capacity
 
@@ -59,7 +59,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 **The sequence of an advance care planning conversation, pp. 113–114, Table 7-3.** Ask permission and check readiness. Identify a trusted person who could speak for the patient, explore previous experiences of serious illness and unacceptable outcomes, then document the discussion where it can be retrieved. Ask how much discretion the surrogate should have. Revisit the plan after a new diagnosis, functional decline or a change in care setting.
 
-**From values to orders, p. 113.** Someone may be able to say that comfort and communication matter while struggling to choose among interventions. Explain what the likely outcomes of each intervention mean for those goals. For serious life-limiting illness, including advanced frailty, the book describes voluntary U.S. discussions of specific life-sustaining treatments and the possible use of a portable POLST order in participating states.
+**From values to orders, p. 113.** Someone may be able to say that comfort and communication matter while struggling to choose among interventions. Explain what the likely outcomes of each intervention mean for those goals. For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04) and [Enduring Power of Attorney & urgent surrogate decision-maker](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
 **Preparing patients and families, pp. 114–115, Table 7-4.** A family meeting may help when there are several participants or strong emotions. The Serious Illness Conversation Guide offers a sequence for clinicians. PREPARE illustrates steps patients and surrogates can explore before a visit, and the Stanford Letter Project offers ways to express wishes in their own words. Ask how language, spiritual beliefs, family relationships and practical barriers shape this person's decisions. A group identity cannot predict an individual's wishes.
 
@@ -83,9 +83,8 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 - Explore prognosis and help patients identify feasible goals when their preferred outcome cannot be achieved (p113).
 
 **Advance care planning**
-- ACP is an iterative process: explore values, identify a surrogate and translate preferences into care plans (p113).
+- ACP (advance care planning) is an iterative process: explore values, identify a surrogate and translate preferences into care plans (p113).
 - Document discussions through advance directives, clinical records or appropriate portable medical orders (p113).
-- For serious life-limiting illness, including advanced frailty, voluntary discussion of life-sustaining treatment preferences may lead to a POLST form in U.S. settings where available (p113).
 - Revisit planning across care settings and illness changes; use communication tools and account for family, cultural, spiritual and religious values (p114–115).
 
 ## Key numbers

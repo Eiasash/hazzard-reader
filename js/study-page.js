@@ -304,13 +304,145 @@ window.HazzardStudyPage = (() => {
       mergeRepeats(copy);
     }
     tagPageCitations(copy);
-    if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
-      const numbers = copy.querySelector('#study-key-numbers');
-      if (numbers) {
-        numbers.open = true;
-        requestAnimationFrame(() => numbers.scrollIntoView({block: 'start'}));
+      if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
+        const numbers = copy.querySelector('#study-key-numbers');
+        if (numbers) {
+          numbers.open = true;
+          requestAnimationFrame(() => numbers.scrollIntoView({block: 'start'}));
+        }
       }
     }
-  }
-  return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording};
-})();
+    let abbrPromise = null, tipEl = null, activeAbbr = null, tipListenersInstalled = false;
+    function loadAbbreviations() {
+      return abbrPromise ||= fetch('data/abbreviations.json').then(r => {
+        if (!r.ok) throw Error('unavailable');
+        return r.json();
+      }).catch(err => { abbrPromise = null; throw err; });
+    }
+    function hideAbbrTip() {
+      if (tipEl) tipEl.hidden = true;
+      if (activeAbbr) { activeAbbr.removeAttribute('aria-describedby'); activeAbbr = null; }
+    }
+    function showAbbrTip(target) {
+      const expansion = target?.dataset?.abbr;
+      if (!expansion) return;
+      if (activeAbbr === target && tipEl && !tipEl.hidden) { hideAbbrTip(); return; }
+      if (!tipEl) {
+        tipEl = document.createElement('div');
+        tipEl.id = 'abbrTip';
+        tipEl.setAttribute('role', 'tooltip');
+        tipEl.dataset.readerMetadata = 'abbr-tip';
+        tipEl.hidden = true;
+        document.body.append(tipEl);
+      }
+      if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
+      activeAbbr = target;
+      target.setAttribute('aria-describedby', 'abbrTip');
+      tipEl.textContent = target.textContent.replace(/s$/, '') + ' — ' + expansion;
+      tipEl.hidden = false;
+      tipEl.style.left = '8px';
+      tipEl.style.top = '8px';
+      const rect = target.getBoundingClientRect(), tipRect = tipEl.getBoundingClientRect();
+      const vw = window.visualViewport?.width || window.innerWidth;
+      const vh = window.visualViewport?.height || window.innerHeight;
+      const left = Math.max(8, Math.min(vw - tipRect.width - 8, rect.left + rect.width / 2 - tipRect.width / 2));
+      const preferAbove = rect.top - tipRect.height - 8 >= 54;
+      const top = preferAbove ? rect.top - tipRect.height - 6 : Math.min(vh - tipRect.height - 8, rect.bottom + 6);
+      tipEl.style.left = Math.round(left) + 'px';
+      tipEl.style.top = Math.round(Math.max(8, top)) + 'px';
+    }
+    function ensureAbbrListeners() {
+      if (tipListenersInstalled) return;
+      tipListenersInstalled = true;
+      document.addEventListener('click', event => {
+        if (document.body.classList.contains('marking')) { hideAbbrTip(); return; }
+        const abbr = event.target?.closest?.('abbr.study-abbr');
+        if (!abbr || abbr.closest('[data-marked],a,button,summary')) {
+          if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
+          return;
+        }
+        event.stopPropagation();
+        showAbbrTip(abbr);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && tipEl && !tipEl.hidden) { hideAbbrTip(); return; }
+        if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.('abbr.study-abbr') && !document.body.classList.contains('marking')) {
+          event.preventDefault();
+          showAbbrTip(event.target);
+        }
+      });
+      document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
+      window.addEventListener('resize', hideAbbrTip, {passive: true});
+    }
+    async function decorateAbbreviations(root, chapter, options = {}) {
+      if (!root) return;
+      ensureAbbrListeners();
+      let dict;
+      try { dict = await loadAbbreviations(); } catch { return; }
+      const ch = String(chapter || '').replace(/s$/, '');
+      const normAbbr = s => s.replace(/[₀-₉]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48));
+      const defs = new Map(Object.entries(dict.global || {}).map(([k, v]) => [normAbbr(k), v]));
+      for (const [k, v] of Object.entries(dict.perChapter?.[ch] || {})) defs.set(normAbbr(k), v);
+      // Also learn explicit ABBR (expansion) or expansion (ABBR) written on this page itself.
+      const fullText = root.textContent || '';
+      for (const m of fullText.matchAll(/\b([A-Z][A-Za-z0-9₀-₉–-]{1,10})s?\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
+        const ab = normAbbr(m[1]), ex = m[2].trim();
+        if (/[A-Z].*[A-Z]/.test(ab) && ex.split(/\s+/).length >= 2 && !/^(?:see|eg|ie|fig|table|ch|pp?\b)/i.test(ex)) {
+          if (!defs.has(ab)) defs.set(ab, ex);
+        }
+      }
+      if (!defs.size) return;
+      const skipSelector = options.allowMetadata
+        ? 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only'
+        : 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only,[data-reader-metadata]';
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode(n) {
+          return !n.data.trim() || n.parentElement?.closest(skipSelector) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      const textNodes = [];
+      while (walker.nextNode()) textNodes.push(walker.currentNode);
+      const seen = new Set();
+      const tokenRe = /\b([A-Z][A-Za-z0-9₀-₉–-]{1,10})(s?)\b/gu;
+      for (const node of textNodes) {
+        const text = node.data;
+        if (!/[A-Z]/.test(text)) continue;
+        let last = 0, frag = null;
+        tokenRe.lastIndex = 0;
+        let m;
+        while ((m = tokenRe.exec(text))) {
+          const rawAb = m[1], ab = normAbbr(rawAb), plural = m[2], exp = defs.get(ab);
+          if (!exp) continue;
+          const after = text.slice(m.index + m[0].length);
+          const before = text.slice(0, m.index);
+          const followedByExpansion = /^\s*[\(\[]\s*[A-Za-z]/.test(after) && after.slice(0, 110).toLowerCase().includes(exp.slice(0, Math.min(12, exp.length)).toLowerCase());
+          const insideParenAfterExpansion = /\(\s*$/.test(before) && before.slice(-110).toLowerCase().includes(exp.slice(0, Math.min(12, exp.length)).toLowerCase());
+          if (followedByExpansion || insideParenAfterExpansion) {
+            seen.add(ab);
+            continue;
+          }
+          if (!seen.has(ab) && !options.wrapFirst) {
+            seen.add(ab);
+            continue;
+          }
+          seen.add(ab);
+          frag ||= document.createDocumentFragment();
+          if (m.index > last) frag.append(text.slice(last, m.index));
+          const el = document.createElement('abbr');
+          el.className = 'study-abbr';
+          el.tabIndex = 0;
+          el.title = exp;
+          el.dataset.abbr = exp;
+          el.textContent = rawAb;
+          frag.append(el);
+          if (plural) frag.append(plural);
+          last = m.index + m[0].length;
+        }
+        if (frag) {
+          if (last < text.length) frag.append(text.slice(last));
+          node.replaceWith(frag);
+        }
+      }
+    }
+    return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip};
+  })();
