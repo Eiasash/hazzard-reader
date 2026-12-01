@@ -338,26 +338,47 @@ window.HazzardStudyPage = (() => {
       if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
       activeAbbr = target;
       target.setAttribute('aria-describedby', 'abbrTip');
-      tipEl.textContent = target.textContent.replace(/s$/, '') + ' — ' + expansion;
+      tipEl.textContent = target.textContent + ' — ' + expansion;
       tipEl.hidden = false;
       tipEl.style.left = '8px';
       tipEl.style.top = '8px';
       const rect = target.getBoundingClientRect(), tipRect = tipEl.getBoundingClientRect();
-      const vw = window.visualViewport?.width || window.innerWidth;
-      const vh = window.visualViewport?.height || window.innerHeight;
-      const left = Math.max(8, Math.min(vw - tipRect.width - 8, rect.left + rect.width / 2 - tipRect.width / 2));
-      const preferAbove = rect.top - tipRect.height - 8 >= 54;
-      const top = preferAbove ? rect.top - tipRect.height - 6 : Math.min(vh - tipRect.height - 8, rect.bottom + 6);
+      const vv = window.visualViewport;
+      const vvLeft = vv?.offsetLeft || 0, vvTop = vv?.offsetTop || 0;
+      const vw = vv?.width || window.innerWidth, vh = vv?.height || window.innerHeight;
+      const headerBottom = Math.max(vvTop + 8, (document.getElementById('chapterHeader')?.getBoundingClientRect().bottom || 48) + 6);
+      const bottomSlotH = document.getElementById('bottomSlot')?.offsetHeight || 52;
+      const maxTop = Math.max(headerBottom, vvTop + vh - bottomSlotH - tipRect.height - 8);
+      const left = Math.max(vvLeft + 8, Math.min(vvLeft + vw - tipRect.width - 8, rect.left + rect.width / 2 - tipRect.width / 2));
+      const preferAbove = rect.top - tipRect.height - 6 >= headerBottom;
+      const top = preferAbove ? rect.top - tipRect.height - 6 : Math.min(maxTop, rect.bottom + 6);
       tipEl.style.left = Math.round(left) + 'px';
-      tipEl.style.top = Math.round(Math.max(8, top)) + 'px';
+      tipEl.style.top = Math.round(Math.max(headerBottom, top)) + 'px';
+    }
+    const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a,button,summary') || !!el.querySelector('[data-marked]');
+    function showAbbrHover(target) {
+      const expansion = target?.dataset?.abbr;
+      if (!expansion || activeAbbr === target && tipEl && !tipEl.hidden) return;
+      if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
+      activeAbbr = null;
+      showAbbrTip(target);
     }
     function ensureAbbrListeners() {
       if (tipListenersInstalled) return;
       tipListenersInstalled = true;
-      document.addEventListener('click', event => {
-        if (document.body.classList.contains('marking')) { hideAbbrTip(); return; }
+      document.addEventListener('pointerover', event => {
+        if (event.pointerType !== 'mouse') return;
         const abbr = event.target?.closest?.('abbr.study-abbr');
-        if (!abbr || abbr.closest('[data-marked],a,button,summary')) {
+        if (abbr && !isMarkedAbbr(abbr)) showAbbrHover(abbr);
+      });
+      document.addEventListener('pointerout', event => {
+        if (event.pointerType !== 'mouse') return;
+        const abbr = event.target?.closest?.('abbr.study-abbr');
+        if (abbr && abbr === activeAbbr && (!event.relatedTarget || !abbr.contains(event.relatedTarget))) hideAbbrTip();
+      });
+      document.addEventListener('click', event => {
+        const abbr = event.target?.closest?.('abbr.study-abbr');
+        if (!abbr || isMarkedAbbr(abbr)) {
           if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
           return;
         }
@@ -365,12 +386,17 @@ window.HazzardStudyPage = (() => {
         showAbbrTip(abbr);
       });
       document.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && tipEl && !tipEl.hidden) { hideAbbrTip(); return; }
-        if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.('abbr.study-abbr') && !document.body.classList.contains('marking')) {
+        if (event.key === 'Escape' && tipEl && !tipEl.hidden) {
+          event.preventDefault();
+          event.stopPropagation();
+          hideAbbrTip();
+          return;
+        }
+        if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.('abbr.study-abbr') && !isMarkedAbbr(event.target)) {
           event.preventDefault();
           showAbbrTip(event.target);
         }
-      });
+      }, true);
       document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
       window.addEventListener('resize', hideAbbrTip, {passive: true});
     }
@@ -383,11 +409,27 @@ window.HazzardStudyPage = (() => {
       const normAbbr = s => s.replace(/[₀-₉]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48));
       const defs = new Map(Object.entries(dict.global || {}).map(([k, v]) => [normAbbr(k), v]));
       for (const [k, v] of Object.entries(dict.perChapter?.[ch] || {})) defs.set(normAbbr(k), v);
-      // Also learn explicit ABBR (expansion) or expansion (ABBR) written on this page itself.
+      // Learn explicit ABBR (expansion) only when initials genuinely match the expansion words.
+      const matchesInitials = (ab, ex) => {
+        const chars = ab.replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+        if (chars.length < 2) return false;
+        const words = ex.toLowerCase().split(/[\s/'–—-]+/).filter(w => w && !/^(?:of|the|in|on|to|for|and|with|by|at|a|an)$/.test(w));
+        if (words.length < 2 || !words[0].startsWith(chars[0])) return false;
+        let wi = 0;
+        for (let ci = 0; ci < chars.length; ci++) {
+          let found = false;
+          while (wi < words.length) {
+            if (words[wi][0] === chars[ci]) { found = true; wi++; break; }
+            wi++;
+          }
+          if (!found) return false;
+        }
+        return true;
+      };
       const fullText = root.textContent || '';
       for (const m of fullText.matchAll(/\b([A-Z][A-Za-z0-9₀-₉–-]{1,10})s?\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
         const ab = normAbbr(m[1]), ex = m[2].trim();
-        if (/[A-Z].*[A-Z]/.test(ab) && ex.split(/\s+/).length >= 2 && !/^(?:see|eg|ie|fig|table|ch|pp?\b)/i.test(ex)) {
+        if (/[A-Z].*[A-Z]/.test(ab) && !/^(?:see|eg|ie|fig|table|ch|pp?\b|not\b|should\b)/i.test(ex) && matchesInitials(ab, ex)) {
           if (!defs.has(ab)) defs.set(ab, ex);
         }
       }
@@ -431,7 +473,6 @@ window.HazzardStudyPage = (() => {
           const el = document.createElement('abbr');
           el.className = 'study-abbr';
           el.tabIndex = 0;
-          el.title = exp;
           el.dataset.abbr = exp;
           el.textContent = rawAb;
           frag.append(el);

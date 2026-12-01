@@ -69,7 +69,7 @@ window.HazzardEvidence = (() => {
       }
     }
     const record=document.createElement('span');record.className='chapter-exams-record';record.textContent=' \u00b7 '+await HazzardStats.chapter(chapter,data);link.append(record);
-    if (open) link.onclick = event => {event.preventDefault();open();};
+    if (open) link.onclick = event => {if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();open();};
     return link;
   }
   const questionURL = id => '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(id));

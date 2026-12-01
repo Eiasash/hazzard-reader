@@ -126,6 +126,7 @@ window.HazzardChanged = (() => {
   let syncingPracticeDue=false;
   async function syncPracticeDue(){
     if(syncingPracticeDue||!window.HazzardReview?.batchStatus||!window.HazzardStudyHome?.catalog)return;
+    if(!reviewLink?.closest('[open]')&&localStorage.getItem(HazzardReview.KEY)===null&&localStorage.getItem(HazzardMCQ.KEY)===null)return;
     syncingPracticeDue=true;
     try{
       const status=HazzardReview.batchStatus(await HazzardStudyHome.catalog());

@@ -168,7 +168,12 @@ window.HazzardReview = (() => {
           return;
         }
       }
-      const persisted={day:batchDay,ids,position,answers:cleanBatchAnswers(ids,rawAnswers)};
+      const incomingAns=cleanBatchAnswers(ids,rawAnswers),priorAns=v.batch?.day===batchDay?cleanBatchAnswers(ids,v.batch.answers):{};
+      const mergedAns={...priorAns};
+      for(const [qid,ans] of Object.entries(incomingAns)){
+        if(!mergedAns[qid]||(ans?.at??0)>=(mergedAns[qid]?.at??0))mergedAns[qid]=ans;
+      }
+      const persisted={day:batchDay,ids,position,answers:mergedAns};
       if(!v.batch||JSON.stringify(v.batch)!==JSON.stringify(persisted)){
         v.batch=persisted;
         v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);

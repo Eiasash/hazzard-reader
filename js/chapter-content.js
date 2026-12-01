@@ -54,7 +54,7 @@ function smoothPageMarkers(copy){
 }
 
 const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
-function searchBlocks(root){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>!n.closest('[data-reader-metadata]')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
+function searchBlocks(root){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function textKey(value){
   let hash=2166136261;
