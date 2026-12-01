@@ -437,7 +437,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
   font-size: 0.65em;
   margin: 0;
   padding-inline: 0;
-  padding-block: max(15px, calc((40px - 1em) / 2));
+  padding-block: 2px;
   white-space: normal;
   overflow-wrap: break-word;
 }
