@@ -92,6 +92,7 @@ for chapter in manifest['chapters']:
     paths.add(name)
 mcq_index = json.loads((ROOT / 'data/mcq/index.json').read_text(encoding='utf-8'))
 paths.add('js/changed-questions.js')
+paths.add('data/abbreviations.json')
 paths.update({'js/flashcards.js', 'css/flashcards.css', 'data/flashcards.json'})
 paths.add('js/stats.js')
 paths.add('js/study-home.js')

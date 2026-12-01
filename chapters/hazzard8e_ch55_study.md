@@ -8,7 +8,7 @@ Identify the task the person wants to regain, the help it requires and the barri
 
 **Five timed rises from a chair** test lower-extremity strength. <a href="?chapter=55#book-table-55-1">Table 55-1</a> links that attribute to walking and stair climbing. Gait speed assesses dynamic balance (and predicts falls, morbidity, and mortality), progressively narrower standing positions challenge static balance, and life-space records where the person actually moved in the preceding month (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
 
-SPPB (gait speed + chair stands + balance): worse scores → falls, NH placement, mortality; UAB Life-Space Assessment = mobility over the preceding month (<a href="?chapter=55#p820">p820</a>).
+SPPB (Short Physical Performance Battery; gait speed + chair stands + balance): worse scores → falls, NH (nursing home) placement, mortality; UAB (University of Alabama at Birmingham) Life-Space Assessment = mobility over the preceding month (<a href="?chapter=55#p820">p820</a>).
 
 Assess rehab potential after acute illness resolves — delirium, hemodynamic instability, occult fracture, acute infection may delay referral to rehabilitation (<a href="?chapter=55#p821">p821</a>).
 
@@ -24,15 +24,9 @@ A diagnosis identifies the disease. A functional history identifies the task tha
 
 Nagi model (1960s): active pathology → impairment → functional limitation → disability (<a href="?chapter=55#p818">p818</a>).
 
-WHO ICF (2001): biopsychosocial — body functions/structures, activities, participation (<a href="?chapter=55#p818">p818</a>).
+WHO ICF (International Classification of Functioning, Disability, and Health, 2001): biopsychosocial — body functions/structures, activities, participation (<a href="?chapter=55#p818">p818</a>).
 
-**US Medicare inpatient rehabilitation** requires an interdisciplinary team of skilled nurses and therapists, daily physician visits, 24-hour rehabilitation nursing, a qualifying case mix (≥1 of 13 conditions such as stroke, burns, or neurologic disorders), and a **minimum of 3 hours of therapy daily** (<a href="?chapter=55#p822">p822</a>).
-
-> Current practice (not the book): CMS coverage generally specifies at least 3 hours of therapy per day on at least 5 days/week, or 15 hours over 7 consecutive days in documented cases, across multiple therapy disciplines including PT or OT — [CMS inpatient rehabilitation criteria](https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/inpatient-rehabilitation-hospitals).
-
-SNF: 24-hr nursing, no required minimum therapy intensity (<a href="?chapter=55#p822">p822</a>).
-
-Home health ("homebound"): face-to-face encounter **within 90 days before or 30 days after** start; recertified **every 60 days** (<a href="?chapter=55#p822">p822</a>).
+For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing).
 
 ## The rehabilitation team and mobility aids
 
@@ -42,7 +36,7 @@ A **pick-up walker** provides bilateral support on a stationary frame. The patie
 
 A **two-wheeled walker** advances more easily and permits a smoother gait. Its fixed wheels make turns less smooth than a rollator's, but two wheels give more stability than four. Table 55-5 lists deconditioning and Parkinson disease (where freezing and backward instability favor greater stability than a freely rolling four-wheeled frame) as situations in which it may be beneficial (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
-**<a href="?chapter=55#book-table-55-5">Table 55-5</a>** (<a href="?chapter=55#p828">p828</a>): power wheelchair needs cognitive ability to operate safely (controls don't require intact UEs) — may be beneficial in neurologic disease (high-level SCI, MS, ALS) or multiple-limb amputation; rollator is good for outside walking because of large wheels and has a seat for resting.
+**<a href="?chapter=55#book-table-55-5">Table 55-5</a>** (<a href="?chapter=55#p828">p828</a>): power wheelchair needs cognitive ability to operate safely (controls don't require intact UEs [upper extremities]) — may be beneficial in neurologic disease (high-level SCI [spinal cord injury], MS [multiple sclerosis], ALS [amyotrophic lateral sclerosis]) or multiple-limb amputation; rollator is good for outside walking because of large wheels and has a seat for resting.
 
 A **four-wheeled rollator** turns easily, negotiates outdoor surfaces and provides a seat. For a patient limited by exertional dyspnea, the chance to sit and recover matters. The price of that mobility is less stability and the need to coordinate the hand brakes before sitting or standing (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
@@ -52,13 +46,11 @@ A **straight cane** widens the base of support and provides sensory feedback thr
 
 Interdisciplinary rehab team includes easily-forgotten members: chaplain/spiritual care provider (spiritual support to patient and family) and dietician (assesses nutritional status, alters diet to maximize nutrition) (**<a href="?chapter=55#book-table-55-4">Table 55-4</a>**, <a href="?chapter=55#p823">p823</a>).
 
-MIRE: **890-nm**, **30-min × 3/week × 12 treatments**. Most studies showed no improvement in sensation over placebo (<a href="?chapter=55#p826">p826</a>).
+MIRE (monochromatic infrared energy): **890-nm**, **30-min × 3/week × 12 treatments**. Most studies showed no improvement in sensation over placebo (<a href="?chapter=55#p826">p826</a>).
 
-"Cool" pool **<90°F** for heat-intolerant patients (e.g., MS) (<a href="?chapter=55#p826">p826</a>).
+"Cool" pool **<32.2 °C (90 °F)** for heat-intolerant patients (e.g., MS) (<a href="?chapter=55#p826">p826</a>).
 
 Canes: opposite the involved leg; "up with the good, down with the bad" on stairs (<a href="?chapter=55#p827">p827</a>).
-
-Diabetes and severe diabetic foot disease: Medicare covers **one pair** of therapeutic shoes and inserts or shoe modifications **each year** (<a href="?chapter=55#p829">p829</a>).
 
 The team should set a measurable activity goal with the patient and family. Exercise to improve strength or range is most useful when it serves a task such as rising from a chair, reaching a shelf or transferring into a bath. Persistent symptoms after a session prompt reconsideration of its dose (<a href="?chapter=55#p822">p822</a>–<a href="?chapter=55#p825">825</a>).
 
@@ -70,9 +62,9 @@ Early mobilization after hip fracture limits deconditioning and the complication
 
 After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
 
-**PAD with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
+**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
 
-> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
+> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
 
 Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
 
@@ -86,7 +78,7 @@ Adapt the environment as well as the person. A bathing aid, an appropriate toile
 
 In clinically stable heart failure with reduced ejection fraction and no active congestion, exercise induces peripheral and central adaptations (active-muscle vasodilation, decreased sympathetic activation, and higher peak cardiac output, heart rate, and stroke volume) that reduce exercise intolerance and improve daily function without adversely affecting left ventricular function. Hazzard calls for clinical stability with controlled fluid status for at least 3 to 4 weeks before starting exercise; a remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
 
-Heart failure: stable **at least 3 to 4 weeks** before starting; CR → **28%** lower mortality/hospitalization, **29%** lower death rate, peak VO2 **+15% to 30%**, symptoms/ADLs/well-being **+15% to 50%**; QoL gains seen as early as **2 months** (<a href="?chapter=55#p830">p830</a>).
+Heart failure: stable **at least 3 to 4 weeks** before starting; CR (cardiac rehabilitation) → **28%** lower mortality/hospitalization, **29%** lower death rate, peak VO2 (oxygen consumption) **+15% to 30%**, symptoms/ADLs/well-being **+15% to 50%**; QoL (quality of life) gains seen as early as **2 months** (<a href="?chapter=55#p830">p830</a>).
 
 In Parkinsonism, auditory rhythm or visual cues can reduce freezing for some patients. In osteoarthritis, strengthening can improve function and reduce pain, but the exercise that provokes pain should be modified or avoided. Following amputation, previous walking ability, the energy demands of prosthetic gait and capacity to learn matter when planning mobility (<a href="?chapter=55#p830">p830</a>–<a href="?chapter=55#p832">832</a>).
 
@@ -114,17 +106,17 @@ Cognitive impairment calls for an assessment of ability to learn and follow inst
 
 Strength: **60% to 80%** of max lifting ability; older beginners start at **~40% to 50%** (<a href="?chapter=55#p824">p824</a>).
 
-Aerobic: usually **≥20 minutes** at **50% to 80%** VO2max; beginners start with **5 to 10 minutes**; needs **three to five times per week** (<a href="?chapter=55#p824">p824</a>).
+Aerobic: usually **≥20 minutes** at **50% to 80%** VO2max (maximal oxygen consumption); beginners start with **5 to 10 minutes**; needs **three to five times per week** (<a href="?chapter=55#p824">p824</a>).
 
 Flexibility: **at least 90 degrees** knee flexion for stairs; **120 to 150 degrees** shoulder flexion/abduction to reach overhead (<a href="?chapter=55#p825">p825</a>).
 
-CIMT: **4 to 6 hours/day** forced use of affected limb; greater upper-extremity motor gains than conventional treatment, but the between-group differences were not significant at 6 months (<a href="?chapter=55#p825">p825</a>).
+CIMT (constraint-induced movement therapy): **4 to 6 hours/day** forced use of affected limb; greater upper-extremity motor gains than conventional treatment, but the between-group differences were not significant at 6 months (<a href="?chapter=55#p825">p825</a>).
 
-Sarcopenia: **60% to 80% of 1RM**, **two to three times a week** (<a href="?chapter=55#p832">p832</a>).
+Sarcopenia: **60% to 80% of 1RM (one-repetition maximum)**, **two to three times a week** (<a href="?chapter=55#p832">p832</a>).
 
 Pulmonary: exercise **three times a week or more**, target moderate dyspnea (<a href="?chapter=55#p829">p829</a>).
 
-Post-THA (posterolateral): may need to avoid **more than 90 degrees** hip flexion early (<a href="?chapter=55#p832">p832</a>).
+Post-THA (total hip arthroplasty, posterolateral): may need to avoid **more than 90 degrees** hip flexion early (<a href="?chapter=55#p832">p832</a>).
 
 At discharge, residual impairments can limit activity and expose the patient to further complications of inactivity. A transition to feasible community exercise extends the gains of a time-limited rehabilitation episode (<a href="?chapter=55#p832">p832</a>–<a href="?chapter=55#p833">833</a>).
 
@@ -196,12 +188,6 @@ At discharge, residual impairments can limit activity and expose the patient to 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cb821058a8ec2093841fd0cb"><span>June 2026 Q35</span> Testing ability to climb stairs</a> <a class="study-source-link" href="?chapter=55#p820" aria-label="exam reference, p820">p820</a></p>
 
-<details class="study-self-check" data-check-key="55s:recall-10"><summary>What therapy-intensity requirement distinguishes a Medicare-certified inpatient rehab facility from a skilled nursing facility?</summary>
-
-Hazzard states that a Medicare-certified inpatient rehabilitation hospital provides intensive therapy with a minimum of 3 hours of therapy daily (plus daily physician visits, 24-hour rehab nursing, interdisciplinary team, and qualifying case mix), whereas a skilled nursing facility has no requirements for intensity or duration of therapy sessions (<a href="?chapter=55#p822">p822</a>). Under CMS coverage criteria, this is generally 3 hours/day on at least 5 days/week or 15 hours over 7 consecutive days in documented cases.
-
-</details>
-
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9e41920180218015f9a52e2c"><span>2020 Q23</span> Support from a quad cane</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="8e teaching passage, p827">p827</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f36a867b1cc82a728769c382"><span>June 2022 Q34</span> Which hand holds the cane?</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="8e teaching passage, p827">p827</a></p>
@@ -212,7 +198,7 @@ Hazzard states that a Medicare-certified inpatient rehabilitation hospital provi
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e494106a09620abcbc2a7e06"><span>June 2025 Q94</span> Occupational therapy for ADLs</a> <a class="study-source-link" href="?chapter=55#p823" aria-label="Related teaching, p823">p823</a></p>
 
-<details class="study-self-check" data-check-key="55s:recall-7"><summary>What is the MIRE protocol, and how did sensation after treatment compare with placebo?</summary>
+<details class="study-self-check" data-check-key="55s:recall-7"><summary>What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?</summary>
 
 890-nm near-infrared light pads, 30-minute sessions, three times a week, 12 treatments total; the majority of studies show it is no more effective than placebo in improving sensation (studies are conflicting) (<a href="?chapter=55#p826">p826</a>).
 

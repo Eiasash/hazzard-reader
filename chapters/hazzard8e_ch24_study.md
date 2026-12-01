@@ -10,12 +10,12 @@ Study summary of Chapter 24; the book and the full chapter are the reference.
 
 **Supplements: evidence and cautions**
 - Vitamin D has bone benefit in institutionalized older adults; cognitive and other benefits remain uncertain. Magnesium evidence varies by indication (p332).
-- Fish oil: **1000–2000 mg/day** EPA/DHA is discussed for potential cardiovascular benefit, but trials conflict; no convincing Alzheimer-treatment benefit (p332, p334).
-- Coenzyme Q10: **100 mg three times daily** improved outcomes in one moderate–severe reduced-EF heart-failure trial as an adjunct to standard treatment; well tolerated (p334).
+- Fish oil: **1000–2000 mg/day** EPA (eicosapentaenoic acid)/DHA (docosahexaenoic acid) is discussed for potential cardiovascular benefit, but trials conflict; no convincing Alzheimer-treatment benefit (p332, p334).
+- Coenzyme Q10: **100 mg three times daily** improved outcomes in one moderate–severe reduced-EF (ejection fraction) heart-failure trial as an adjunct to standard treatment; well tolerated (p334).
 - Ginkgo: **240 mg/day** standardized extract may help selected cognitive symptoms; evidence conflicts. Use cautiously with bleeding disorders or anticoagulants (p334-335).
-- Vitamin E does not prevent MCI progression; some high-dose meta-analyses suggest increased mortality (p335).
-- Glucosamine/chondroitin: generally not recommended for osteoarthritis in the guidance; hand-OA chondroitin is a conditional exception, **800 mg/day** in one trial (p335).
-- SAM-e: **200–1600 mg/day** in divided doses depending on indication/route; empty-stomach absorption and possible mania matter (p335-336).
+- Vitamin E does not prevent MCI (mild cognitive impairment) progression; some high-dose meta-analyses suggest increased mortality (p335).
+- Glucosamine/chondroitin: generally not recommended for osteoarthritis in the guidance; hand-OA (osteoarthritis) chondroitin is a conditional exception, **800 mg/day** in one trial (p335).
+- SAM-e (S-adenosylmethionine): **200–1600 mg/day** in divided doses depending on indication/route; empty-stomach absorption and possible mania matter (p335-336).
 - Melatonin: start **0.3–2 mg** immediate release **1 hour** before bed; long-term adverse-effect evidence is limited (p336).
 - Valerian: **300–900 mg** standardized extract before bed; effects may take weeks, studies conflict, and severe liver disease warrants caution (p336-337).
 - Black cohosh: studied Remifemin **20 mg once or twice daily**; heterogeneous evidence, uncertain long-term safety and caution when estrogen is contraindicated (p337).
@@ -32,7 +32,7 @@ Check who was enrolled, what exact product they took, what it was compared with 
 
 For difficulty sleeping, the book describes starting immediate-release melatonin about an hour before bed and notes uncertainty about prolonged use. The formulation, indication and timing matter when interpreting a patient's report of benefit (p336).
 
-> Current practice (not the book): For chronic insomnia disorder, the guideline favors cognitive behavioral therapy for insomnia and suggests against melatonin or valerian. [VA/DoD chronic insomnia guideline, recommendations 8 and 14, 2025](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf).
+> Current practice (not the book): For chronic insomnia disorder, the guideline favors cognitive behavioral therapy for insomnia and suggests against melatonin or valerian. [VA (Veterans Affairs)/DoD chronic insomnia guideline, recommendations 8 and 14, 2025](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf).
 
 When falls are the concern, the case integrates physical therapy, home safety and review of sedating medicines with movement-based options. Someone who asks about a supplement for balance may also have a modifiable drug exposure or a home hazard (p339, p343).
 
@@ -48,7 +48,7 @@ Table 24-1 broadens the history. Ask what the patient thinks is causing the prob
 
 The chapter describes U.S. dietary supplements as a category distinct from approved medicines for specific diseases. Nonbinding manufacturing guidelines and serious-adverse-event reporting do not establish clinical benefit before a product is sold. A brand name can encompass preparations with different constituent amounts or extracts. Record dose, formulation, indication, frequency and perceived effect alongside other medicines. This is particularly important for a person taking anticoagulants, psychoactive drugs or multiple products with overlapping ingredients. An interaction may affect risk even when the supplement itself has little evidence of efficacy for the advertised use (p331–333).
 
-Table 24-2 lists resources for different questions. The NIH Office of Dietary Supplements provides ingredient information, while NCCIH covers complementary approaches more broadly. The Natural Medicines Database offers a comprehensive resource on dietary supplements, herbal medicines, and complementary therapies. Independent testing can help distinguish contents or quality but does not prove a treatment works. Other entries help locate movement programs, instructors, credentialed practitioners or integrative clinical centers. In practice, separate four questions: what is in the product, what clinical outcome has been tested, what adverse effects or combinations matter here, and whether an appropriate practitioner or feasible program is available (p332–333).
+Table 24-2 lists resources for different questions. The NIH Office of Dietary Supplements provides ingredient information, while NCCIH (National Center for Complementary and Integrative Health) covers complementary approaches more broadly. The Natural Medicines Database offers a comprehensive resource on dietary supplements, herbal medicines, and complementary therapies. Independent testing can help distinguish contents or quality but does not prove a treatment works. Other entries help locate movement programs, instructors, credentialed practitioners or integrative clinical centers. In practice, separate four questions: what is in the product, what clinical outcome has been tested, what adverse effects or combinations matter here, and whether an appropriate practitioner or feasible program is available (p332–333).
 
 ### Cardiovascular and nutritional products: specify the population and endpoint
 
@@ -96,14 +96,14 @@ Ayurveda groups individualized dietary, exercise, lifestyle and other treatments
 
 ### Apply the framework to the chapter's independence goal
 
-In the clinical case, an older woman living after a stroke wants to remain independent in the community. A Timed Up and Go of **15 seconds**, a MoCA of **24/30**, mild depressive symptoms and limited social support raise different questions. Ask whether a proposed intervention addresses a limiting function, whether she can carry it out, and whether solving one problem will worsen another. Figure 24-3 connects physical therapy and a home-safety assessment to fall risk, tai chi to movement and social participation, and review of sedating medicines to gait and frailty. Nutritional support, assessment of orthostasis, psychotherapy and community services each target other identified barriers (p331, p342–343).
+In the clinical case, an older woman living after a stroke wants to remain independent in the community. A Timed Up and Go of **15 seconds**, a MoCA (Montreal Cognitive Assessment) of **24/30**, mild depressive symptoms and limited social support raise different questions. Ask whether a proposed intervention addresses a limiting function, whether she can carry it out, and whether solving one problem will worsen another. Figure 24-3 connects physical therapy and a home-safety assessment to fall risk, tai chi to movement and social participation, and review of sedating medicines to gait and frailty. Nutritional support, assessment of orthostasis, psychotherapy and community services each target other identified barriers (p331, p342–343).
 
 The figure also illustrates a decision to remove rather than add treatment. Nonessential vitamin E and the sedating burden of gabapentin deserve review; fish oil was discussed but the patient elected not to add it in the context of polypharmacy. The team can follow change in gait, confidence, independence and willingness to continue the plan over time. A patient who needs fewer burdensome medicines and can again participate in a meaningful activity has reached an outcome more relevant to her original request than simply increasing the number of “integrative” treatments prescribed (p342–343).
 
 ## Exam traps
 
 - A within-group improvement in yoga participants is not evidence of superiority to an active exercise control (p338).
-- CoQ10 heart-failure data cited here are adjunctive in reduced-EF disease; formulation and population matter for interpretation (p334).
+- CoQ10 (coenzyme Q10) heart-failure data cited here are adjunctive in reduced-EF disease; formulation and population matter for interpretation (p334).
 - Compare dose of active EPA/DHA, not total fish-oil capsule mass; prevention of cardiovascular events and treatment of depression or dementia are separate endpoints (p332, p334).
 - The upper melatonin dose quoted in the book is not its suggested starting dose; the current chronic-insomnia recommendation is separately labeled (p336).
 - A result with a standardized botanical extract applies most directly to that preparation, dose and indication (p334–335, p337).

@@ -9,7 +9,7 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 - **Authority to determine terminal status.** Which physician can make the determination for a hospitalized patient? [June 2023 Q84 · Israeli law](?chapter=72#ch72-il-authority).
 - **Evidence of the patient's wishes.** Who decides whether to withhold dialysis if a patient with advanced dementia cannot express a choice? [June 2023 Q87 · Israeli law](?chapter=72#ch72-il-close-person).
 - **Decision-making capacity.** Distinguish the four decision-making abilities from the cognitive functions that make them possible. [September 2024 Q77 · related ethics and Israeli law](?chapter=72#ch72-il-capacity) · [cited passage in Chapter 10, p. 151](?chapter=10#exam-p151-mcq-3cb7ddba4d5a84d56620fbae).
-- **ICD shocks at the end of life.** Separate a future rescue shock from continuous pacing and ventilation. [June 2025 Q59 · Israeli law and device guidance](?chapter=72#ch72-il-icd).
+- **ICD (implantable cardioverter-defibrillator) shocks at the end of life.** Separate a future rescue shock from continuous pacing and ventilation. [June 2025 Q59 · Israeli law and device guidance](?chapter=72#ch72-il-icd).
 - **Severe hyperkalemia in terminal illness.** The emergency rule changes once the patient meets the statutory definition of the final stage. [June 2022 Q31 · chapter head](?chapter=72#asked-chapter) · [Israeli law](?chapter=72#ch72-il-emergency).
 - **Scarce ventilators.** In the Israeli committee’s 2020 proposal, what comes before biological age? [2020 Q75 · chapter head](?chapter=72#asked-chapter) · [committee criteria](?chapter=72#ch72-il-triage).
 
@@ -79,7 +79,9 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Moral distress.** The clinician believes a course of action is wrong but feels constrained to continue it. Repeated experiences can leave moral residue and contribute to burnout or leaving practice. A team discussion can identify what distresses each member. Institutional barriers require a response from organizational leaders (pp. 1099–1101, Table 72-2 and Figure 72-1).
 
-**Driving and home safety.** A person with cognitive or visual impairment may rely on driving for social contact and groceries. Ask about functional change and medication effects, discuss alternatives, document counseling and check the applicable reporting law. The reporting examples in the chapter concern US jurisdictions. When cognitive decline affects household safety around firearms, ask about access and risk, involve the patient and family as appropriate, and plan safe storage or removal (pp. 1106–1108, Tables 72-5 and 72-6).
+**Driving and home safety.** A person with cognitive or visual impairment may rely on driving for social contact and groceries. Ask about functional change and medication effects, discuss alternatives, document counseling and check the applicable reporting law. When cognitive decline affects household safety around firearms, ask about access and risk, involve the patient and family as appropriate, and plan safe storage or removal (pp. 1106–1108, Tables 72-5 and 72-6).
+
+For the Israeli rules, see [driver health-reporting obligation — MoH circular 6/2023](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
 
 **Sexual consent in long-term care.** Establish who is involved, what contact each person wants, their understanding of the activity and ability to refuse or stop, and any signs of coercion. Family may help identify preferences or risks. Consent to sexual activity must come from each participant. A facility can support privacy and safe contact while protecting residents from unwanted contact (pp. 1108–1109, Tables 72-7 and 72-8).
 
@@ -105,7 +107,6 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 - Sedation should be titrated to the minimum depth needed to relieve distress, last only for the actual or expected duration of symptoms, and be used when it is not expected to shorten life; existential suffering alone remains controversial and needs specialist assessment (pp1105–1106).
 
 **Safety, systems & key clinical caveats**
-- Driving concerns involve confidentiality, patient safety and public safety; the chapter notes that reporting obligations vary by US state (pp1098, 1106–1107).
 - Moral distress occurs when clinicians feel compelled to provide care they believe wrong; unresolved conflict can lead to burnout (p1097, p1100).
 - Under resource scarcity, use transparent allocation principles and triage committees; the chapter rejects excluding patients solely by age (pp1098, 1109–1110).
 - Dementia does not automatically settle capacity, disclosure preferences or treatment goals; these require individualized assessment (p1099, p1101–1103).

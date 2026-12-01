@@ -15,7 +15,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 **History and the life course**
 - Colonialism, slavery, segregation and later policies can have lasting health effects. Understand mistrust as potentially reflecting trust that institutions have not earned (p98-99).
 - The developmental life-course view emphasizes critical periods or developmental windows; the structural view emphasizes cumulative, socially patterned exposures and weathering (p100).
-- Older Indigenous, LGBT+, incarcerated, immigrant and rural populations may face distinct and intersecting barriers; individual assessment remains necessary (p99-100).
+- Older Indigenous, LGBT+ (lesbian, gay, bisexual, and transgender), incarcerated, immigrant and rural populations may face distinct and intersecting barriers; individual assessment remains necessary (p99-100).
 
 **Translate assessment into action**
 - Ask about education, work, income, housing, transport, food, safety, social support and health-care access. Life-story prompts can make screening more meaningful (p101-103).
@@ -92,7 +92,7 @@ Before introducing a screening template, decide who asks the questions, where pa
 
 Table 6-2 presents U.S. examples with different functions. Area Agencies on Aging are local or regional coordinating centers focused on older adults, described in the chapter as serving people aged **60 or older**. Aging and Disability Resource Centers can connect people to long-term services and benefits. A meal program can address food access while also providing social contact or an opportunity for someone to notice deterioration. A senior center offers a different kind of connection. Adult day services can provide supervision, activity and respite, but program hours, transport, level of medical support and payment requirements can determine whether attendance is feasible (p104).
 
-Home-based approaches such as CAPABLE connect the older adult's own functional goals with changes in the home and health care for low-income older adults. PACE in the U.S. framework described coordinates care for eligible people aged **55 or older** who would otherwise require nursing-home-level care, with a designated network and limited local availability. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
+Home-based approaches such as CAPABLE (Community Aging in Place—Advancing Better Living for Elders) connect the older adult's own functional goals with changes in the home and health care for low-income older adults. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
 
 ### The driving case: address safety and preserve the relationship needed to make it possible
 
@@ -105,7 +105,6 @@ A more informative discussion would still name the specific safety concern. Ask 
 - A population difference requires investigation of the relevant social and structural mechanisms before attributing causation (p97–99).
 - A protective community network can coexist with housing or economic disadvantage. Ask about existing strengths as well as unmet needs (p97, p101–103).
 - A documented spouse, a chosen supporter and a person authorized to receive information need not be the same individual (p102, p104–105).
-- PACE and adult day services differ in eligibility, scope, provider arrangement and local availability (p104, Table 6-2).
 - The level of an intervention and the domain of a determinant are different: housing can be addressed at individual, community or policy level (p95–97).
 - Historical disadvantage can accumulate across a lifetime and across generations (p98–100).
 - A referral entered into the chart cannot establish that a patient obtained the service (p103–104).

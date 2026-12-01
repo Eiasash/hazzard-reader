@@ -74,7 +74,7 @@ Another early human example is a rapamycin analogue studied in community-dwellin
 
 ### Three clinical questions that require different trial designs
 
-Figure 40-5 groups clinical tests of aging-directed interventions by the outcome they aim to change: geriatric syndromes, multimorbidity or resilience after a stressor (p598). One question is whether an intervention delays accumulation of chronic disease. Figure 40-6 illustrates a hypothetical shift toward later morbidity at a given incidence, rather than a measured treatment effect (p599). Here meaningful outcomes include time to a newly diagnosed age-related condition, time to a second or third disease, or survival without disease or disability. Follow-up must be long enough for these events to occur. If an intervention is already effective against one component of a composite, inspect results for the individual components. A favorable composite driven entirely by diabetes, for example, would not establish comparable effects on mobility, cancer or cognitive decline. The chapter describes TAME as a trial design intended to address the translational and regulatory problem, not as completed efficacy evidence (p599–601).
+Figure 40-5 groups clinical tests of aging-directed interventions by the outcome they aim to change: geriatric syndromes, multimorbidity or resilience after a stressor (p598). One question is whether an intervention delays accumulation of chronic disease. Figure 40-6 illustrates a hypothetical shift toward later morbidity at a given incidence, rather than a measured treatment effect (p599). Here meaningful outcomes include time to a newly diagnosed age-related condition, time to a second or third disease, or survival without disease or disability. Follow-up must be long enough for these events to occur. If an intervention is already effective against one component of a composite, inspect results for the individual components. A favorable composite driven entirely by diabetes, for example, would not establish comparable effects on mobility, cancer or cognitive decline. The chapter describes TAME (Targeting Aging by Metformin) as a trial design intended to address the translational and regulatory problem, not as completed efficacy evidence (p599–601).
 
 A second question asks whether an intervention prevents or improves a geriatric syndrome. Choose direct measures of the relevant domain, such as mobility, gait speed, cognition, frailty or ability to perform daily activities. A patient may notice improved endurance without crossing a threshold for a new diagnosis. If the person already has severe disability, the endpoint might need to capture meaningful improvement or preservation rather than first onset of impairment. Conversely, a very healthy participant may have little room for measured improvement during short follow-up. Match the measurement to baseline function and to the aspect of healthspan that the intervention is expected to change (p599–601).
 
@@ -130,7 +130,7 @@ The major barriers are practical as well as biological. Clinical studies need an
 
 **5. What did the mouse rapamycin studies establish in their model?**
 
-<details><summary>Answer</summary>Rapamycin inhibition of mTOR could extend both survival and healthspan in the experiments discussed (p597–598).</details>
+<details><summary>Answer</summary>Rapamycin inhibition of mTOR (mammalian target of rapamycin) could extend both survival and healthspan in the experiments discussed (p597–598).</details>
 
 **6. What did early human studies of a rapamycin analogue measure?**
 

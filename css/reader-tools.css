@@ -492,3 +492,6 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 #markBar #inkStyle{flex:0 1 12.5rem;width:auto;min-width:0;min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:6px;padding-inline:6px}
 
 #copy cite.study-locator {display:block;color:var(--muted);font:500 var(--type-small)/1.45 var(--ui);margin-block:.25em}
+abbr.study-abbr {text-decoration:underline dotted var(--control);text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer}
+body.marking abbr.study-abbr {cursor:inherit}
+#abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:500 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}

@@ -234,6 +234,7 @@ window.HazzardFlashcards = (() => {
         context.textContent = 'Study reference · ' + card.studyReference.label;
       } else context.removeAttribute('href');
       setRevealed(!!session.revealed);
+      window.HazzardStudyPage?.decorateAbbreviations?.(article, card.chapter, {allowMetadata: true, wrapFirst: true});
       for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!session.revealed;
       if (focus) question.focus();
     } else {

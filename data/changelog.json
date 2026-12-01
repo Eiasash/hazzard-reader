@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v374",
+      "date": "2026-12-01",
+      "changes": [
+        "Removed US health-system coverage and regulatory rules (with pointers to Israeli law and Ministry of Health cards where applicable), spelled out book abbreviations at first appearance with tap-to-expand on later mentions across Study, Cram and drills, and converted imperial temperatures, weights, lengths and volumes to metric."
+      ]
+    },
+    {
       "version": "v373",
       "date": "2026-12-01",
       "changes": [
