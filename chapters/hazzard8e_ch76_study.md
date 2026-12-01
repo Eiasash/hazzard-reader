@@ -69,7 +69,7 @@ In CHARM-Preserved, candesartan showed no mortality reduction; the chapter text 
 
 > Current practice (not the book): Hazzard describes HF hospitalizations as offset by acute coronary admissions in the ancillary DIG study. In the original analysis neither the composite primary endpoint nor the HF hospitalization difference over full follow-up was statistically significant. Avoid assuming a survival benefit. [Ancillary DIG trial, 2006](https://pubmed.ncbi.nlm.nih.gov/16864724/).
 
-SGLT2 inhibition can cause genital yeast infections, urinary tract infections, urinary frequency, renal dysfunction/volume depletion, and—rarely, though more common in older adults—diabetic ketoacidosis and amputation. An early fall in eGFR can reflect the expected hemodynamic change, whereas hypotension with poor intake calls for assessment for true volume depletion or kidney injury. By contrast, hypomagnesemia is a classic electrolyte disturbance of loop or thiazide diuretics rather than SGLT2 inhibitors (pp1181–1182; Ch 109, p1578).
+SGLT2 inhibition can cause genital yeast infections, urinary tract infections, urinary frequency, renal dysfunction/volume depletion, and—rarely, though more common in older adults—diabetic ketoacidosis and amputation. An early fall in eGFR can reflect the expected hemodynamic change, whereas hypotension with poor intake calls for assessment for true volume depletion or kidney injury. By contrast, hypomagnesemia is a classic electrolyte disturbance of loop or thiazide diuretics rather than SGLT2 inhibitors (pp1181–1182; Ch 99, p1578).
 
 ## Devices, prognosis and the treatment decision
 

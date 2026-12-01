@@ -670,7 +670,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v376</small>
+  <small id="settingsVersion">Version v377</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -1706,7 +1706,8 @@ function colourLabel(value){return value==='green'?'Red underline':value[0].toUp
 let lastReadingAnchor=null,anchorFrame=0,anchorWidth=innerWidth,resizeGuardUntil=0;
 function readingTopEdge(){
   const v=readerScroll.getBoundingClientRect();
-  return Math.max(0,v.top,!chapterHeader.classList.contains('is-collapsed')?chapterHeader.getBoundingClientRect().bottom:0,!findBar.hidden?findBar.getBoundingClientRect().bottom:0);
+  const hdrBottom=!chapterHeader.classList.contains('is-collapsed')?Math.max(chapterHeader.getBoundingClientRect().bottom,(window.visualViewport?.offsetTop||0)+chapterHeader.offsetHeight):0;
+  return Math.max(0,v.top,hdrBottom,!findBar.hidden?findBar.getBoundingClientRect().bottom:0);
 }
 function visibleReadingAnchor(){
   if(readerScroll.scrollTop<1||readerScroll.inert||$('#reader').hidden||document.querySelector('dialog:modal'))return null;
@@ -2179,7 +2180,11 @@ function resolveUnitQuotes(saved,index,pieces){
       for(const span of rangeMarks.get(id).spans)span.dataset.recordKind='marks';
       continue;
     }
-    if(!unit&&registered&&highlightAliases?.some(a=>a.chapter===cid&&a.id===id&&a.old===mark.text&&a.new===highlightText(registered)))unit=registered;
+    if(!unit&&highlightAliases?.length){
+      const hits=highlightAliases.filter(a=>a.chapter===cid&&a.old===mark.text&&highlightText(unitMap.get(a.id)||{text:''})===a.new);
+      const hit=hits.find(a=>a.id===id)||(hits.length===1?hits[0]:null);
+      if(hit)unit=unitMap.get(hit.id);
+    }
     if(!unit){highlightHistory.push({id,...mark});continue;}
     placedUnits.set(id,unit);unit.marked=true;unit.record=mark;unit.colour=mark.colour;paintUnit(unit);
     for(const part of unit.parts)part.dataset.savedUnit=id;
@@ -2326,7 +2331,7 @@ function shortMarkContext(parts,index,start,end,text){
   if(!pre&&!suf)return '';
   return (pre?'…'+pre+' ':'')+'['+word+']'+(suf?' '+suf+'…':'');
 }
-function notebookPlacements(root,units,items){
+function notebookPlacements(root,units,items,aliases=[]){
   const index=bookTextIndex(root),anchored=new Map([...root.querySelectorAll('[data-mark-key]')].map(n=>[n.dataset.markKey,n]));
   const ranges=new Map();
   for(const span of root.querySelectorAll('[data-range]')){const key=span.dataset.range;if(!ranges.has(key))ranges.set(key,[]);ranges.get(key).push(span);}
@@ -2341,7 +2346,7 @@ function notebookPlacements(root,units,items){
     const parts=fragments.filter(n=>root.contains(n)&&!n.closest('[data-reader-metadata],.exam-page-badge'));
     let start=-1,end=-1;
     if(parts.length){const range=document.createRange();range.setStartBefore(parts[0]);range.setEndAfter(parts.at(-1));({start,end}=bookOffsets(index,range));}
-    if(start<0){const match=exactBookQuote(index.s,item);if(match.at>=0&&!match.ambiguous){start=match.at;end=start+item.text.length;}}
+    if(start<0){const resolved=resolveRangeInIndex(item,index,root.dataset.chapterId,units,aliases);if(resolved){({start,end}=resolved);}}
     if(start<0){unplaced.push(item);continue;}
     const contextHint=!item.prefix&&!item.suffix?shortMarkContext(parts,index,start,end,item.text):'';
     const displayLines=notebookLineBreaks(parts,item.text);
@@ -2359,18 +2364,23 @@ function notebookPlacements(root,units,items){
   return sections;
 }
 async function notebookSections(ch,items){
-  if(ch===cid&&readingPage)return notebookPlacements(copy,unitMap,items);
+  if(ch===cid&&readingPage)return notebookPlacements(copy,unitMap,items,highlightAliases);
   const cached=articleCache.get(ch);
-  if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items);
-  const [root,registry]=await Promise.all([chapterArticle(ch,true),chapterMarkUnits(ch)]);
+  if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items,cached.highlightAliases);
+  const [root,registry,rawAliases]=await Promise.all([
+    chapterArticle(ch,true),
+    chapterMarkUnits(ch),
+    (/^\d+s?$/.test(ch) ? HazzardEvidence.forChapter(ch).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>[])
+  ]);
   if(root.dataset.notLoaded)throw Error('Chapter unavailable');
   const saved=JSON.parse(localStorage.getItem('stage-a-highlights-v1:'+ch)||'{}'),units=new Map();
   HazzardStudyPage.prepareWording(root,saved);HazzardFlashcards.foldRecall?.(root,ch,saved);
   if(ch==='laws'||ch==='articles')await HazzardLawCards.decorate(root,'',saved);
   smoothPageMarkers(root);await registerUnits(root,units,registry,[],true);
+  const aliases=ch==='articles'&&window.HazzardLawCards?.bulletAliases?[...(rawAliases||[]),...HazzardLawCards.bulletAliases(root,'articles')]:(rawAliases||[]);
   await macroYield();
   HazzardChapterContent.formatReadEndMatter(root,ch);HazzardStudyPage.mount(root,ch);
-  return notebookPlacements(root,units,items);
+  return notebookPlacements(root,units,items,aliases);
 }
 async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
   if(!items.length)return;
@@ -3388,7 +3398,7 @@ function exactBookQuote(text,m){
   }
   return {at,score,ambiguous};
 }
-function placeRange(id,m,ix,pieces){
+function resolveRangeInIndex(m,ix,chapterId,units,aliases){
   const prefix=m.prefix||'',suffix=m.suffix||'';
   const exact=exactBookQuote(ix.s,m);
   let best=exact.at,length=m.text.length,bestScore=exact.score,ambiguous=exact.ambiguous;
@@ -3398,24 +3408,34 @@ function placeRange(id,m,ix,pieces){
     if(score>bestScore){best=target;length=lengthAfter;bestScore=score;ambiguous=false;}
     else if(score===bestScore&&(best!==target||length!==lengthAfter))ambiguous=true;
   }
-  if(!m.text.length)return false;
+  if(!m.text.length)return null;
   // Only exact, published wording aliases for the current numbered sentence may
   // relocate an old selection. Keep the original quote and context in storage.
   if(bestScore<prefix.length+suffix.length || best<0){
-    for(const alias of highlightAliases||[]){
-      if(alias.chapter!==cid)continue;
-      const unit=unitMap.get(alias.id);
+    for(const alias of aliases||[]){
+      if(alias.chapter!==chapterId)continue;
+      const unit=units.get(alias.id);
       if(!unit||highlightText(unit)!==alias.new)continue;
-      let start=ix.nodes.findIndex(n=>n.parentElement.closest('[data-unit]')?.dataset.unit===alias.id);
+      let start=-1;
+      for(const part of unit.parts||[]){
+        if(!ix.root.contains(part))continue;
+        const w=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let n;
+        while(n=w.nextNode()){const off=ix.first.get(n);if(off!==undefined){start=off;break;}}
+        if(start>=0)break;
+      }
+      if(start<0)start=ix.nodes.findIndex(n=>n.parentElement.closest('[data-unit]')?.dataset.unit===alias.id);
       if(start<0)continue;
       if(ix.s[start]===' ')start++;
       if(!ix.s.startsWith(alias.new,start))continue;
       const previous=ix.s.slice(0,start)+alias.old+ix.s.slice(start+alias.new.length);
-      if(m.text===alias.old){consider(previous,start,start,alias.new.length);continue;}
+      if(m.text===alias.old){
+        if((prefix.length||suffix.length)&&alias.old.length<24&&bookContextScore(previous,start,m)<Math.min(6,prefix.length+suffix.length))continue;
+        consider(previous,start,start,alias.new.length);continue;
+      }
       if(alias.old.length!==alias.new.length&&!alias.edits)continue;
       function mapOffset(offset,end){
         if(offset<0)return start+offset;
-        if(offset>=alias.old.length)return start+alias.new.length+offset-alias.old.length;
+        if(offset>alias.old.length)return start+alias.new.length+offset-alias.old.length;
         let delta=0;
         for(const [oldStart,oldEnd,newStart,newEnd] of alias.edits||[]){
           if(offset<oldStart)break;
@@ -3429,6 +3449,11 @@ function placeRange(id,m,ix,pieces){
       const low=Math.max(0,start-m.text.length+1),high=start+alias.old.length;
       for(let at=previous.indexOf(m.text,low);at!==-1&&at<high;at=previous.indexOf(m.text,at+1)){
         const left=at-start,right=left+m.text.length;
+        const preNeed=Math.min(prefix.length,Math.max(0,left));
+        const sufNeed=Math.min(suffix.length,Math.max(0,alias.old.length-right));
+        if(preNeed>0&&previous.slice(at-preNeed,at)!==prefix.slice(prefix.length-preNeed))continue;
+        if(sufNeed>0&&previous.slice(at+m.text.length,at+m.text.length+sufNeed)!==suffix.slice(0,sufNeed))continue;
+        if(!preNeed&&!sufNeed&&(prefix.length||suffix.length)&&alias.old.length<24&&bookContextScore(previous,at,m)<Math.min(6,prefix.length+suffix.length))continue;
         const moved=alias.movedPhrases?.find(([from,to])=>left>=from&&right<=to);
         const begin=moved?start+moved[2]:mapOffset(left,false);
         const end=moved?start+moved[3]:mapOffset(right,true);
@@ -3436,8 +3461,12 @@ function placeRange(id,m,ix,pieces){
       }
     }
   }
-  if(best<0||ambiguous)return false;
-  const spans=wrapIndexRange(ix,best,best+length,id,m.colour,pieces);rangeMarks.set(id,{...m,spans});return true;
+  return best<0||ambiguous?null:{start:best,end:best+length};
+}
+function placeRange(id,m,ix,pieces){
+  const resolved=resolveRangeInIndex(m,ix,cid,unitMap,highlightAliases);
+  if(!resolved)return false;
+  const spans=wrapIndexRange(ix,resolved.start,resolved.end,id,m.colour,pieces);rangeMarks.set(id,{...m,spans});return true;
 }
 function unwrapRange(id){const r=rangeMarks.get(id);if(!r)return;for(const sp of r.spans){const p=sp.parentNode;if(!p)continue;sp.replaceWith(...sp.childNodes);p.normalize()}rangeMarks.delete(id)}
 // Use the same normalized characters for creating and restoring a range.
@@ -5228,9 +5257,11 @@ function landAtRoute(url,state,back,snap=null){
         if(location.href!==url.href)return;
         const pg=!cid.endsWith('s')&&card?.page?document.getElementById('p'+card.page):null;
         if(rawParts.length&&pg){
+          const unitBlock=rawParts[0].closest('p,li,td,th');
+          const sameBlockAsPage=!!(unitBlock&&unitBlock===pg.closest('p,li,td,th'));
           const markers=[...copy.querySelectorAll('.pg[data-page]')].filter(m=>m.compareDocumentPosition(rawParts[0])&Node.DOCUMENT_POSITION_FOLLOWING);
           const unitPage=Number(markers.at(-1)?.dataset.page||0);
-          if(unitPage&&Math.abs(unitPage-Number(card.page))<=1){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);return;}
+          if(sameBlockAsPage||unitPage===Number(card.page)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);return;}
         }else if(rawParts.length&&!pg){
           setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);return;
         }
@@ -5256,8 +5287,12 @@ function landAtRoute(url,state,back,snap=null){
     }
   }
   else if(h){
-    let t=document.getElementById(h);
+    let t=document.getElementById(h),fallbackLanding=false;
     if(!t&&/^book-(?:table|figure)-\d+-\d+[a-z]$/i.test(h))t=document.getElementById(h.slice(0,-1));
+    if(!t&&h.startsWith('exam-')){
+      const pm=h.match(/(?:^|-)p(\d+)(?:-|$)/);
+      if(pm){t=document.getElementById('p'+pm[1]);if(t)fallbackLanding=true;}
+    }
     const examBack=history.state?.examReturn;
     if(t){
       if(chapterInfo().contains(t))showChapterInfo();
@@ -5267,7 +5302,7 @@ function landAtRoute(url,state,back,snap=null){
         if(examBack?.anchor===h && Number.isFinite(examBack.offset)){
           const offset=t.getBoundingClientRect().top-readerScroll.getBoundingClientRect().top;
           readerScroll.scrollBy({top:offset-examBack.offset,behavior:'instant'});
-        }else if(/^p\d+$/.test(h))landOnMatch(t);
+        }else if(fallbackLanding||/^p\d+$/.test(h))landOnMatch(t);
         else if(!HazzardSections.jump(h)){if(/^book-/.test(h))landOnMatch(t);else{HazzardStudyPage.reveal(t);t.scrollIntoView();}}
       },60);
       done=true;

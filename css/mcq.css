@@ -373,8 +373,14 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .mcq-explanation-reading { display:flex; flex-wrap:wrap; align-items:center; gap:calc(6px * var(--fs,1)); margin:calc(4px * var(--fs,1)) 0 calc(8px * var(--fs,1)); max-inline-size:100%; }
 .mcq-ref-pill { display:inline-flex; align-items:center; justify-content:flex-start; text-align:start; min-height:calc(44px * var(--fs,1)); max-inline-size:100%; box-sizing:border-box; padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1)); border:1px solid var(--accent); border-radius:calc(18px * var(--fs,1)); background:var(--accent-soft); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; white-space:normal; overflow-wrap:anywhere; }
 .mcq-ref-pill.mcq-ref-study { border-color:var(--control); background:var(--page); color:var(--ink); }
+.mcq-ref-more { display:inline-flex; flex-wrap:wrap; align-items:center; gap:calc(6px * var(--fs,1)); max-inline-size:100%; }
+.mcq-ref-more > summary.mcq-ref-more-toggle { cursor:pointer; list-style:none; border-color:var(--control); background:var(--surface); color:var(--accent); }
+.mcq-ref-more > summary.mcq-ref-more-toggle::-webkit-details-marker { display:none; }
+.mcq-ref-more-list { display:flex; flex-wrap:wrap; align-items:center; gap:calc(6px * var(--fs,1)); max-inline-size:100%; }
 .mcq-explanation .mcq-ref-bar { display:flex; flex-wrap:wrap; align-items:center; gap:calc(4px * var(--fs,1)) calc(10px * var(--fs,1)); margin-top:calc(8px * var(--fs,1)); padding-top:calc(6px * var(--fs,1)); border-top:1px solid var(--rule); max-inline-size:100%; }
+.mcq-explanation .mcq-ref-line { flex:1 1 100%; min-inline-size:0; max-inline-size:100%; color:var(--muted); font:400 var(--type-label)/1.55 var(--ui); overflow-wrap:anywhere; }
 .mcq-explanation .mcq-ref-link { display:inline-flex; align-items:center; justify-content:flex-start; text-align:start; min-width:44px; min-height:calc(44px * var(--fs,1)); max-inline-size:100%; box-sizing:border-box; padding:calc(6px * var(--fs,1)) 0; color:var(--accent); font:600 var(--type-label)/1.4 var(--ui); text-decoration:underline; text-underline-offset:2px; white-space:normal; overflow-wrap:anywhere; }
+.mcq-explanation .mcq-ref-line .mcq-ref-link-inline { padding:calc(4px * var(--fs,1)) 0; vertical-align:baseline; }
 .mcq-explanation .mcq-ref-study { display:inline-flex; align-items:center; justify-content:flex-start; text-align:start; min-height:calc(44px * var(--fs,1)); max-inline-size:100%; box-sizing:border-box; padding:calc(6px * var(--fs,1)) calc(10px * var(--fs,1)); border:1px solid var(--control); border-radius:calc(16px * var(--fs,1)); background:var(--page); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; white-space:normal; overflow-wrap:anywhere; }
 
 /* Saved-question list inside the bank. */
