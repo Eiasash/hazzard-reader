@@ -87,7 +87,8 @@ for chapter in manifest['chapters']:
     name = f'data/mark-units/{chapter_id}.json'
     path = ROOT / name
     path.parent.mkdir(exist_ok=True)
-    path.write_text(json.dumps(registry[chapter_id], ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
+    text = json.dumps(registry[chapter_id], ensure_ascii=False, separators=(',', ':')) + '\n'
+    if not path.is_file() or path.read_bytes() != text.encode('utf-8'): path.write_text(text, encoding='utf-8', newline='\n')
     chapter['markUnits'] = name
     paths.add(name)
 mcq_index = json.loads((ROOT / 'data/mcq/index.json').read_text(encoding='utf-8'))
