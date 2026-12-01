@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v387",
+      "date": "2026-12-01",
+      "changes": [
+        "Every chapter's Study page now teaches its Cram topics in full from the primary Hazzard, required-article, and Israeli law sources, with run-on statistic lines rewritten into plain sentences."
+      ]
+    },
+    {
       "version": "v386",
       "date": "2026-12-01",
       "changes": [

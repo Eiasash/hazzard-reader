@@ -722,7 +722,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/16s.json",
-      "drillCount": 4
+      "drillCount": 4,
+      "textLayout": "data/chapter-layout/16s.json"
     },
     {
       "number": "39s",
@@ -1779,7 +1780,8 @@
       "file": "hazzard8e_ch2_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/2s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/2s.json"
     },
     {
       "number": "3",

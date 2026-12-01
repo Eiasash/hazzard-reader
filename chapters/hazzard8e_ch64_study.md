@@ -7,11 +7,11 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 **TBI & later-life disease**
 - TBI (traumatic brain injury) is heterogeneous: characterize severity, loss of consciousness, amnesia, frequency, injury mechanism and associated hemorrhage or other damage (p997).
 - TBI of varying severity is associated with later dementia, but the underlying pathology is not established as simply Alzheimer disease (p997).
-- A cited study found **44%** greater subsequent Parkinson diagnosis risk after TBI than after nonbrain trauma in middle-aged/older patients; severity and frequency influenced risk (p999).
+- A cited study found a **44%** higher risk of a subsequent Parkinson disease diagnosis after TBI than after nonbrain trauma in middle-aged and older patients, and greater injury severity or frequency further increased risk (p999).
 
 **Chronic traumatic encephalopathy**
 - CTE (chronic traumatic encephalopathy) is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).
-- Exposures include contact sports, military blast and repeated physical abuse; the amount/duration of exposure matters (p997, p999–1000).
+- Exposures include contact sports, military blast, and repeated physical abuse, and the amount and duration of exposure matter (p997, p999–1000).
 - The characteristic lesion is irregular perivascular phosphorylated tau in neurons and neurites at cortical sulcal depths (p997, p1004).
 - Purely astrocytic perivascular tau, including age-related tau astrogliopathy, does not meet the pathological definition of CTE (p1004).
 - Early CTE need not contain amyloid; amyloid deposition may appear with aging alongside the tau pathology (p1004).
@@ -56,7 +56,9 @@ Axonal injury occurs across injury severities. Long after a moderate or severe T
 
 When interpreting the Parkinson data, pay attention to who acted as the comparator. The reported **44% higher risk** was for a later Parkinson diagnosis among middle-aged and older patients with TBI compared with people who had sustained trauma outside the brain. It is a relative difference between groups, not a 44% absolute chance of Parkinson disease. Severity and repeated injury strengthened the association. Recall bias remains possible, and early movement impairment may itself make an injury more likely. Those limitations matter particularly when a fall and a Parkinson diagnosis occur close together in later life (p999).
 
-The findings also depended on which cohort and endpoint were examined. In the ROSMAP/ACT analysis, loss of consciousness for **less than an hour** was associated with a higher risk of cortical Lewy bodies, while loss for **more than an hour** was associated with cerebral microinfarcts. In the ACT cohort, the longer-duration exposure was also associated with a clinical Parkinson diagnosis. Do not turn these observations into a duration rule for diagnosing Parkinson disease after trauma. The national autopsy series described on p997 did not reproduce every association with Lewy pathology. Different case definitions and outcomes help explain why both results appear in the same chapter (p997, p999).
+The findings also depended on which cohort and endpoint were examined. In the pooled ROSMAP and ACT analysis, loss of consciousness for **less than an hour** was associated with a higher risk of cortical Lewy bodies, while loss for **more than an hour** was associated with cerebral microinfarcts. In the ACT cohort, the longer-duration exposure was also associated with a clinical Parkinson diagnosis. Do not turn these observations into a duration rule for diagnosing Parkinson disease after trauma. The national autopsy series described on p997 did not reproduce every association with Lewy pathology. Different case definitions and outcomes help explain why both results appear in the same chapter (p997, p999).
+
+Repetitive head impacts from contact sports also carry a dose-related association with neocortical Lewy body disease, which in turn is linked to parkinsonism and dementia. In the Framingham Heart Study community cohort, years of contact sports play were associated with neocortical Lewy body disease with an odds ratio of **1.30 per year** (p = **0.012**). In a pooled receiver operating characteristic analysis adjusting for age, sex, and *APOE* ε4 allele status, playing **more than 8 years** best predicted neocortical Lewy body disease with an odds ratio of **6.24** (95% confidence interval **1.5 to 25**, p = **0.011**) (p999).
 
 ### Evaluating a living patient with a repetitive-impact history
 
@@ -100,7 +102,7 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 - A cohort association with all-cause dementia does not identify Alzheimer neuropathology in an individual (p997–998).
 - Keep the nonbrain-trauma comparator when quoting the reported increase in Parkinson diagnosis after TBI (p999).
 - The number of recognized concussions can underestimate repetitive impact exposure and was not the measure associated with stage in the donation study (p999–1000).
-- A single diagnostic lesion can establish CTE at autopsy. The low/high feature count describes its extent (p1001, p1004).
+- A single diagnostic lesion can establish CTE at autopsy. The low-versus-high feature count describes its extent (p1001, p1004).
 - Perivascular astrocytic tau alone and superficial cortical tangles alone each lack a required feature of the defining neuronal lesion (p997, p1004).
 
 **Clinical implications & exam traps**
@@ -129,7 +131,7 @@ When someone already has dementia, an additional microscopic diagnosis need not 
 
 **4. How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?**
 
-<details><summary>Answer</summary>Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP/ACT and NACC) found no association with Alzheimer-specific neuropathology (p997).</details>
+<details><summary>Answer</summary>Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP and ACT, and NACC) found no association with Alzheimer-specific neuropathology (p997).</details>
 
 **5. Which injury history is associated with CTE (chronic traumatic encephalopathy)?**
 

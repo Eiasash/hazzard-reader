@@ -58,7 +58,7 @@ A high TSH with normal free T4 requires a different decision. Confirm a first TS
 
 <span data-exam-ids="mcq-6593d3a8fd894eded1a95488" data-reader-metadata="exam"></span>Use dedicated thyroid ultrasound to assess lesion size in three dimensions, margins, shape, echogenicity, intranodular vascularity, calcification pattern and cervical lymph nodes. High-risk nodule characteristics listed in the book include hypoechogenicity, irregular margins, taller-than-wide shape, intranodular vascularity and microcalcifications. A palpable and an incidental nonpalpable nodule of equal size have the same risk of malignancy. Multiple nodules carry the same risk as a solitary nodule, so assess each lesion on its own features (p1555).
 
-A solid nodule meeting the Table 98-8 size criteria (≥1 cm solid and hypoechoic, or ≥1.5 cm isoechoic or hyperechoic solid) in a patient without low TSH warrants ultrasound-guided FNA (fine-needle aspiration), especially with high-risk features such as microcalcifications. A purely cystic lesion or a nodule <1 cm does not require FNA. If TSH is low, a radionuclide thyroid scan establishes whether the nodule is functioning. A functioning "hot" nodule rarely harbors malignancy and does not require cytologic evaluation. For indeterminate aspirates (AUS/FLUS), molecular testing can refine risk. Even a cytologically benign nodular goiter may need surgery if it compresses the trachea or esophagus (pp1555–1556, Table 98-8).
+A solid nodule meeting the Table 98-8 size criteria (at least **1 cm** if solid and hypoechoic, or at least **1.5 cm** if isoechoic or hyperechoic and solid) in a patient without low TSH warrants ultrasound-guided fine-needle aspiration (FNA), especially when high-risk features such as microcalcifications are present. A purely cystic lesion or a nodule smaller than **1 cm** does not require FNA. If TSH is low, a radionuclide thyroid scan establishes whether the nodule is functioning. A functioning "hot" nodule rarely harbors malignancy and does not require cytologic evaluation. For indeterminate aspirates (AUS/FLUS), molecular testing can refine risk. Even a cytologically benign nodular goiter may need surgery if it compresses the trachea or esophagus (pp1555–1556, Table 98-8).
 
 ## Additional decisions across the chapter
 
@@ -81,43 +81,43 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 - T4 is the major secreted hormone, at **11×** the secretion rate of T3; only **0.04%** of T4 and **0.4%** of T3 circulate free (biologically active) — the rest is protein-bound (TBG, prealbumin, albumin) (p1545).
 - Free T4 is preferred over total T4 for assessment, since binding-protein levels vary (p1545).
 - TSH gradually **rises** with normal aging in euthyroid people without thyroid disease — this is NOT occult thyroid failure (free T4 stays normal) (p1546).
-- With age: T4 production falls **80→60 μg/day**, T3 production falls **30→20 μg/day**, and T4 half-life rises from **7 to 9 days** by age 80+. TBG concentration does **not** change with age (p1546).
-- Reference range shifts with age: upper limit of normal TSH is **3.6 mIU/L** at age 20-29 vs **7.5 mIU/L** at 80+ — the reference range may differ between older and younger people (p1554).
+- With normal aging, T4 production falls from **80 to 60 μg/day**, T3 production falls from **30 to 20 μg/day**, and the half-life of T4 rises from **7 to 9 days** by age **80 and older**, while TBG concentration does **not** change with age (p1546).
+- The upper limit of normal TSH shifts with age from **3.6 mIU/L** at ages **20 to 29** to **7.5 mIU/L** at age **80 and older** in populations free of thyroid disease (p1554).
 
 ### Drugs, nonthyroidal illness
-- Amiodarone is **37%** organic iodide by weight (p1547); can cause thyrotoxicosis from a destructive thyroiditis (treat with corticosteroids) or from increased hormone production in underlying nodular disease/Graves (treat with methimazole) — often hard to distinguish, so both may be given initially — or hypothyroidism in Hashimoto glands. In most cases amiodarone should not be stopped (p1547-1548).
+- Amiodarone is **37%** organic iodide by weight (p1547). It can cause thyrotoxicosis either through destructive thyroiditis (treated acutely with corticosteroids) or through increased hormone production in underlying nodular disease or Graves disease (treated with methimazole)—and because the two are often hard to distinguish initially, both may be started together—or hypothyroidism in patients with Hashimoto disease. In most cases amiodarone should not be stopped (pp1547–1548).
 - High-dose corticosteroids and dopamine can each suppress TSH without true thyroid dysfunction — relevant in hospitalized patients (p1548).
 - Nonthyroidal illness ("euthyroid sick") syndrome: low T3 first, then low free T4, then mild low TSH in the sickest patients; the full abnormal constellation carries **80%** mortality (p1548). Do not treat with thyroid hormone.
 
 ### Hyperthyroidism
-- Overt hyperthyroidism = low TSH + elevated free T4 or T3; prevalence **1-2%** in older people (p1549).
+- Overt hyperthyroidism is defined by a low TSH with elevated free T4 or T3 and has a prevalence of **1% to 2%** in older adults (p1549).
 - In older overtly hyperthyroid patients, only **3 of 19** signs reach 50% prevalence: tachycardia (**71%**), fatigue (**56%**), weight loss (**50%**) (two exceed 50%; Table 98-3, p1549) — classic hyperadrenergic signs (tremor, sweating, heat intolerance, nervousness) are far less common than in the young. "**Apathetic hyperthyroidism**" — goiter and ophthalmopathy often absent (p1549).
-- Methimazole is preferred over PTU (propylthiouracil; longer half-life, fewer adverse effects); PTU carries a fulminant hepatic failure risk. Skin reactions occur in **4-6%**, agranulocytosis in **0.1-0.5%** (p1550).
+- Methimazole is preferred over propylthiouracil (PTU) because it has a longer half-life and fewer adverse effects, whereas PTU carries a risk of fulminant hepatic failure. Skin reactions occur in **4% to 6%** of patients and agranulocytosis in **0.1% to 0.5%** (p1550).
 - With antithyroid drugs, even in good candidates (Graves with mild-moderate hyperthyroidism and a small gland), recurrence exceeds **60%** (p1550).
 - Radioactive iodine: stop antithyroid drugs 3-5 days before; observe contact precautions for **5 days** after treatment (p1550).
-- Subclinical hyperthyroidism = low TSH, normal free T4/T3; prevalence **1-6%**, persistence **>50%** on repeat testing. Repeat thyroid testing in **3–6 months**. For older adults with persistent subclinical hyperthyroidism, the treatment goal is biochemical euthyroidism (p1551).
+- Subclinical hyperthyroidism is defined by a low TSH with normal free T4 and T3, has a prevalence of **1% to 6%**, and persists in **more than 50%** of patients on repeat testing in **3 to 6 months**. For older adults with persistent subclinical hyperthyroidism, the treatment goal is biochemical euthyroidism (p1551).
   > Current practice (not the book): For adults aged 65 and older with endogenous subclinical hyperthyroidism, the ATA recommends treatment when TSH stays below 0.1 mU/L, and consideration of treatment when it remains at or above 0.1 mU/L but below the lower reference limit. Consider symptoms, cardiac disease and osteoporosis. [ATA recommendations 73 and 75](https://doi.org/10.1089/thy.2016.0229).
 
 ### Hypothyroidism
-- Overt hypothyroidism = high TSH + low free T4; prevalence **1-2%**. T3 is not useful for assessing hypothyroidism (p1551).
+- Overt hypothyroidism is defined by a high TSH with low free T4 and has a prevalence of **1% to 2%** in older adults; T3 is not useful for assessing hypothyroidism (p1551).
 - Only **2 of 24** signs exceed 50% prevalence in older hypothyroid patients: fatigue (**68%**) and weakness (**53%**) (p1551).
 - Full replacement dose in older adults is **lower** than the young-adult **1.6 μg/kg/day**. Hazzard gives **25- and 50-μg tablets** as reasonable starting doses in older adults (p1552).
   > Current practice (not the book): ATA section 4b recommends **12.5–25 μg/day** initially in patients with known CAD, with gradual titration to symptoms and TSH. [ATA, section 4b](https://doi.org/10.1089/thy.2014.0028).
-- TSH testing usually occurs **6 weeks** after initiation (6 half-lives); older patients may need **7-8 weeks** to reach steady state. Target TSH is upper-normal, up to **4-6 mU/L** in those >80 (p1552).
-- IV levothyroxine dose = **75%** of the oral dose (p1552).
-- Missing **1 dose/week** on a 112 μg daily regimen drops the effective average dose to 96 μg — check adherence before assuming disease progression when TSH varies (p1552).
+- TSH is usually checked **6 weeks** after starting levothyroxine (six half-lives), though older patients may need **7 to 8 weeks** to reach steady state; target TSH toward the upper-normal range, up to **4 to 6 mU/L** in patients older than **80 years** (p1552).
+- The intravenous levothyroxine dose is **75%** of the oral dose (p1552).
+- Missing **1 dose per week** on a **112-μg** daily regimen lowers the effective average dose to **96 μg/day**, so check adherence before assuming disease progression when TSH fluctuates (p1552).
 - Up to **40%** of older adults on thyroid hormone replacement have a low TSH (iatrogenic overreplacement) — risk mirrors endogenous hyperthyroidism (AF, bone loss) (p1552).
-- Subclinical hypothyroidism = high TSH, normal free T4; prevalence **4%** general population, **~10%** at 65+. Retest in **1-3 months** if TSH **4.5–14.9 mIU/mL** in the text, or **1–2 weeks** if **≥15.0 mIU/mL** (p1553). *[sic — Figure 98-4 on p1554 gives the clinical unit mU/L.]*
-- TSH **≥10 mIU/L** predicts CV (cardiovascular) mortality, CHD (coronary heart disease), and heart failure; TSH **≥7 mIU/L** predicts CV mortality (p1553). Per Figure 98-4, treat if TSH is persistently **≥10.0 mU/L** (age ≥65); consider treatment at **7.0-9.9 mU/L** (p1553). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
+- Subclinical hypothyroidism (high TSH with normal free T4) affects **4%** of the general population and about **10%** of adults aged **65 years or older**. Retest in **1 to 3 months** if the initial TSH is **4.5 to 14.9 mIU/mL** in the text, or in **1 to 2 weeks** if **15.0 mIU/mL or higher** (p1553). *[sic — Figure 98-4 on p1554 gives the clinical unit mU/L.]*
+- A TSH of **10 mIU/L or higher** predicts cardiovascular mortality, coronary heart disease, and heart failure, while a TSH of **7 mIU/L or higher** predicts cardiovascular mortality (p1553). Per Figure 98-4 for adults aged **65 years or older**, treat if TSH is persistently **10.0 mU/L or higher** and consider treatment at **7.0 to 9.9 mU/L** (p1553). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
 
 ### Thyroid nodules & cancer
 - **50%** of thyroid glands have a nodule at autopsy; malignancy is present in **7-9%** of thyroid nodules, higher in men than women. Evaluation does not differ by age; nonpalpable nodules carry the same risk as palpable nodules of the same size, and multiple nodules the same risk as a solitary nodule (p1555).
-- FNA indicated: nodules **≥1 cm** solid + hypoechoic; **≥1.5 cm** isoechoic/hyperechoic solid; abnormal cervical lymph nodes. FNA **or observation**: mixed cystic-solid or spongiform nodules **≥2 cm**. FNA not required: purely cystic nodules or nodules **<1 cm**; low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (Table 98-8, p1555).
+- Fine-needle aspiration is indicated for solid hypoechoic nodules **1 cm or larger**, isoechoic or hyperechoic solid nodules **1.5 cm or larger**, and abnormal cervical lymph nodes. Either FNA or observation is reasonable for mixed cystic-solid or spongiform nodules **2 cm or larger**. FNA is not required for purely cystic nodules or nodules **smaller than 1 cm**; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (Table 98-8, p1555).
 
-- Thyroid cancer incidence peaks at age **65-69** (**29.6/100,000**); 5-year survival is **98%** (age 50-64), **97%** (65-74), **88%** (75+) (p1556).
+- Thyroid cancer incidence peaks at ages **65 to 69** (**29.6 per 100,000**), and 5-year survival is **98%** at ages **50 to 64**, **97%** at ages **65 to 74**, and **88%** at age **75 and older** (p1556).
 - Lobectomy (instead of total thyroidectomy) is an option for tumors **1-4 cm** without extrathyroidal extension or node involvement (p1556).
-- **Anaplastic** thyroid carcinoma: mean age at diagnosis **65**; median survival only **5 months** — worst-prognosis thyroid cancer (p1556).
-- Medullary thyroid carcinoma: RAI (radioactive iodine) has no effect (C-cells lack NIS [sodium-iodide symporter]); all patients need *RET* germline testing (p1556).
+- **Anaplastic** thyroid carcinoma carries the worst prognosis among thyroid cancers, with a mean age at diagnosis of **65 years** and a median survival of only **5 months** (p1556).
+- In medullary thyroid carcinoma, radioactive iodine has no effect because C-cells lack the sodium-iodide symporter, and all patients require *RET* germline testing (p1556).
 
 ### Book misprint
 - The book's own **"Hypothyroidism"** section heading (p1551) is immediately followed by the sentence "Overt **hyper**thyroidism is defined as a high TSH with low free T4 concentrations" — a misprint under the hypothyroidism heading. Read it as **hypothyroidism**; do not let a quick skim flip the diagnosis in your head.
@@ -201,7 +201,7 @@ Up to 40%. Risks mirror endogenous hyperthyroidism, most notably atrial fibrilla
 
 <details><summary>Answer</summary>
 
-Treat if TSH is persistently ≥10.0 mU/L; consider treatment if TSH is 7.0-9.9 mU/L (p1553-1554). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
+Treat if TSH is persistently **10.0 mU/L or higher**, and consider treatment if TSH is **7.0 to 9.9 mU/L** (pp1553–1554). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
 
 </details>
 
@@ -209,7 +209,7 @@ Treat if TSH is persistently ≥10.0 mU/L; consider treatment if TSH is 7.0-9.9 
 
 <details><summary>Answer</summary>
 
-FNA indicated: nodules ≥1 cm that are solid and hypoechoic, ≥1.5 cm isoechoic/hyperechoic solid, or abnormal cervical lymph nodes. FNA or observation: mixed cystic-solid or spongiform nodules ≥2 cm. FNA not required: purely cystic nodules or nodules <1 cm; low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).
+Fine-needle aspiration is indicated for solid hypoechoic nodules **1 cm or larger**, isoechoic or hyperechoic solid nodules **1.5 cm or larger**, or abnormal cervical lymph nodes. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules **2 cm or larger**. FNA is not required for purely cystic nodules or nodules **smaller than 1 cm**; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).
 
 </details>
 

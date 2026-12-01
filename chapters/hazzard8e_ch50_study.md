@@ -10,7 +10,7 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 
 **Assessment**
 - Evaluate cardiopulmonary, musculoskeletal, neurologic and psychological contributors; use gait speed, the short physical performance battery or Timed Up and Go as appropriate (p741).
-- Triage into nonambulatory, ambulatory or vigorous mobility. Nonambulatory assessment emphasizes bed movement/transfers; more able patients need progressively challenging walking tasks (p751–752).
+- Triage into nonambulatory, ambulatory, or vigorous mobility. Nonambulatory assessment emphasizes bed movement and transfers, whereas more able patients need progressively challenging walking tasks (p751–752).
 - Usual walking speed should generally be at least **1 m/s**; the chapter illustrates a **4-m** walk in under **4 seconds** (p750).
 - Gait aid use, speed below **1 m/s**, short steps or asymmetry indicate a need for closer assessment (p751).
 - For apparently normal walkers, higher-level tests include a **30-second** single-foot stand, tandem walking or over **450–500 m** in **6 minutes** (p751).
@@ -18,7 +18,7 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 
 **Management**
 - Address impairments while practicing mobility tasks; combine strength, balance, endurance and flexibility training as needed (p755).
-- Use assistive/orthotic devices, environmental adaptations and caregiver training to improve stability, participation and weight-bearing pain (p741, p755).
+- Use assistive and orthotic devices, environmental adaptations, and caregiver training to improve stability, participation, and weight-bearing pain (p741, p755).
 - Deconditioning is almost always present as a consequence of reduced mobility and inactivity and is treatable in many sick or frail older adults. General conditioning and progressively complex walking practice may help (p755).
 
 
@@ -34,7 +34,7 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 
 Start with an activity the person wants to do. “I can no longer get to my usual place of worship” gives a better starting point than “my legs are weak.” Ask about getting out of a chair, reaching the door, negotiating the steps, boarding transport and walking from the stop. The limiting point could be painful loading of one knee, breathlessness after a short distance, fear on an uneven pavement or the absence of a handrail. Each would produce the same loss of participation and a different treatment plan. Table 50-1 uses the International Classification of Functioning, Disability and Health to separate these observations. Strength and joint motion describe body structures, transfers and walking describe body functions, daily tasks such as bathing or cooking describe activities, and returning to a valued role (such as working, volunteering or attending spiritual gatherings) describes participation (p741–742).
 
-Ask how the activity is accomplished as well as whether it is possible. Someone who still shops but now uses a trolley for support and takes a rest before walking home has already adapted. A yes/no independence question can conceal that loss of reserve. Conversely, an inability to shop alone may chiefly reflect inaccessible transport. To set a goal, establish the walking or transfer requirement, the help available, and what would count as a worthwhile improvement for this particular person. Maintaining a safe independent toilet transfer can profoundly affect care needs even when community walking is no longer attainable (p742–743, p750–751).
+Ask how the activity is accomplished as well as whether it is possible. Someone who still shops but now uses a trolley for support and takes a rest before walking home has already adapted. A yes-or-no independence question can conceal that loss of reserve. Conversely, an inability to shop alone may chiefly reflect inaccessible transport. To set a goal, establish the walking or transfer requirement, the help available, and what would count as a worthwhile improvement for this particular person. Maintaining a safe independent toilet transfer can profoundly affect care needs even when community walking is no longer attainable (p742–743, p750–751).
 
 ### Choosing a measure and interpreting disagreement between measures
 
@@ -94,7 +94,7 @@ Table 50-8 gives examples of how an examination changes action. Check visual fie
 
 A light touch on a stable surface can improve balance through sensory information even when it supports little weight. A cane can therefore help a person with sensory loss, while a different patient may need a device primarily to unload a painful joint. Consider range-of-motion work for contracture, strengthening for loss of force and repeated practice of the actual transfer or turn. Split-belt treadmill work after stroke is one way of practicing more symmetrical stepping. For body-weight-supported treadmill approaches the chapter notes that well-delivered physical therapy can offer similar benefit. Select the treatment for the limiting task and reassess its effect on that task (p754–755).
 
-Table 50-9 moves the assessment into the person's usual environment. Ask about depression, fear, support, transport, cost and the physical barriers at home. A ramp or handrail may permit participation immediately, while walking and strengthening are being developed. An unnecessary lift chair or a helper who performs every transfer can instead remove the very activity needed to retain strength. For the person unable to walk, practice rolling, scooting, sitting or standing when feasible. Train the helper in safe transfers, consider appropriate seating or transfer equipment, and protect skin exposed to pressure. When movement would add suffering in a person who is actively dying, the chapter makes comfort the relevant goal (p750, p753, p755–756).
+Table 50-9 moves the assessment into the person's usual environment. Ask about depression, fear, support, transport, cost and the physical barriers at home. A ramp or handrail may permit participation immediately, while walking and strengthening are being developed. An unnecessary lift chair or a helper who performs every transfer can instead remove the very activity needed to retain strength. For the person unable to walk, practice rolling, scooting, sitting or standing when feasible. Train the helper in safe transfers, consider appropriate seating or transfer equipment, and protect skin exposed to pressure. Absolute bed rest is almost never indicated—muscle strength can decline **1% to 5% per day** of enforced bed rest (p746)—and early mobilization, including walking, is feasible even in the intensive care unit and reduces ICU delirium; only when movement would add suffering in a person who is actively dying does the chapter make comfort alone the goal (p746, p750, p753, p755–756).
 
 ## Exam traps
 
@@ -121,6 +121,18 @@ Book images cited by past exams. Tap an image to zoom.
 ![Hazzard 8e, Table 50-2, p.744](hazzard8e_ch50_table50-2_p744.png)
 
 [September 2024 Q28](?chapter=bank&q=mcq-e04066f84a3a95a8b9aab699) · [June 2025 Q51](?chapter=bank&q=mcq-0e7c860e8f2e9076d408c9f1)
+
+## Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
+
+*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults (Authors' Reply to O'Neill). N Engl J Med. 2021;385(21):e76 (doi:10.1056/NEJMc2115294, PMC9671394; referencing NEJM Videos in Clinical Medicine, doi:10.1056/NEJMvcm2009406).*
+
+### Clinical importance of structured mobility assessment and gait-speed prognosis
+
+In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
+
+Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
+
+Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
 
 ## Past exam questions
 

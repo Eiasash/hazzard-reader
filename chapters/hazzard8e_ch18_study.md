@@ -6,12 +6,12 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 
 **Why transitions fail**
 - Transitions move responsibility between teams or settings; fragmentation, resource differences and poor communication create safety risks (p249-252).
-- Medication discrepancies/errors occur in **30–50%** of patients after hospitalization; pending tests and changes in function or diet can also be lost (p250).
+- Medication discrepancies and errors occur in **30% to 50%** of patients after hospitalization, and pending tests or changes in function or diet can also be lost (p250).
 - Match the receiving setting to clinical, functional and social needs; postacute services differ in staffing, capability and payment (p251-253).
 - Involve patients and caregivers early, especially when cognition limits learning or recall. Elicit goals, preferences and practical capacity (p255).
 
 **Make the handoff usable**
-- Prepare patients/caregivers to manage medications, attend follow-up, recognize worsening symptoms and know whom to contact (p256).
+- Prepare patients and caregivers to manage medications, attend follow-up, recognize worsening symptoms, and know whom to contact (p256).
 - Reinforce simple, tailored education before and after discharge. Involve caregivers and observe the patient performing the task over time to check understanding (Table 18-5, p256).
 - Communicate promptly with the receiving team. Include diagnoses, treatments, pending results, medication changes, functional needs, goals and follow-up responsibilities (p253, p256-257).
 - Reconcile actual current use with intended prescriptions: obtain lists, compare, resolve discrepancies, then communicate the final plan (p257).

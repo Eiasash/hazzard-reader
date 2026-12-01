@@ -10,25 +10,25 @@ Study summary of Chapter 24; the book and the full chapter are the reference.
 
 **Supplements: evidence and cautions**
 - Vitamin D has bone benefit in institutionalized older adults; cognitive and other benefits remain uncertain. Magnesium evidence varies by indication (p332).
-- Fish oil: **1000–2000 mg/day** EPA (eicosapentaenoic acid)/DHA (docosahexaenoic acid) is discussed for potential cardiovascular benefit, but trials conflict; no convincing Alzheimer-treatment benefit (p332, p334).
-- Coenzyme Q10: **100 mg three times daily** improved outcomes in one moderate–severe reduced-EF (ejection fraction) heart-failure trial as an adjunct to standard treatment; well tolerated (p334).
-- Ginkgo: **240 mg/day** standardized extract may help selected cognitive symptoms; evidence conflicts. Use cautiously with bleeding disorders or anticoagulants (p334-335).
+- For fish oil, **1,000 to 2,000 mg/day** of combined eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) is discussed for potential cardiovascular benefit, though trials conflict and there is no convincing benefit for treating Alzheimer disease (p332, p334).
+- Coenzyme Q10 at **100 mg three times daily** improved outcomes as an adjunct to standard therapy in one trial of moderate to severe heart failure with reduced ejection fraction, and it was well tolerated (p334).
+- Standardized ginkgo extract at **240 mg/day** may help selected cognitive symptoms, although evidence conflicts. Use it cautiously in patients with bleeding disorders or those taking anticoagulants (p334–335).
 - Vitamin E does not prevent MCI (mild cognitive impairment) progression; some high-dose meta-analyses suggest increased mortality (p335).
-- Glucosamine/chondroitin: generally not recommended for osteoarthritis in the guidance; hand-OA (osteoarthritis) chondroitin is a conditional exception, **800 mg/day** in one trial (p335).
-- SAM-e (S-adenosylmethionine): **200–1600 mg/day** in divided doses depending on indication/route; empty-stomach absorption and possible mania matter (p335-336).
-- Melatonin: start **0.3–2 mg** immediate release **1 hour** before bed; long-term adverse-effect evidence is limited (p336).
-- Valerian: **300–900 mg** standardized extract before bed; effects may take weeks, studies conflict, and severe liver disease warrants caution (p336-337).
-- Black cohosh: studied Remifemin **20 mg once or twice daily**; heterogeneous evidence, uncertain long-term safety and caution when estrogen is contraindicated (p337).
-- Saw palmetto: **160 mg twice daily**; formulation-dependent, conflicting results, usually mild adverse effects (p337).
+- Glucosamine and chondroitin are generally not recommended for osteoarthritis in the cited guidance; chondroitin for hand osteoarthritis was listed as a conditional exception based on one trial using **800 mg/day** (p335).
+- S-adenosylmethionine (SAM-e) is dosed at **200 to 1,600 mg/day** in divided doses depending on indication and route. Absorption on an empty stomach and the risk of precipitating mania are important considerations (p335–336).
+- For melatonin, the book describes starting **0.3 to 2 mg** of immediate-release melatonin **1 hour** before bedtime, while noting that evidence on long-term adverse effects is limited (p336).
+- For valerian, the chapter describes **300 to 900 mg** of standardized extract before bedtime. Any effect may take weeks, studies conflict, and severe liver disease warrants caution (p336–337).
+- Black cohosh has been studied as Remifemin **20 mg once or twice daily**, with heterogeneous evidence, uncertain long-term safety, and a caution when estrogen is contraindicated (p337).
+- Saw palmetto is typically studied at **160 mg twice daily**, with formulation-dependent, conflicting results and usually mild adverse effects (p337).
 
 **Movement and manual approaches**
-- Tai chi reduces falls in meta-analyses; yoga and meditation may help selected physical/psychological outcomes, with variable evidence (p338-340).
+- Tai chi reduces falls in meta-analyses, while yoga and meditation may help selected physical and psychological outcomes, with variable evidence (p338–340).
 - Acupuncture has its strongest evidence for chronic pain; chiropractic evidence in older adults is more limited, and cervical manipulation has rare serious risks (p340-341).
 - Ayurveda and Traditional Chinese Medicine combine multiple approaches; align any chosen modality with the person's goals and conventional care (p342).
 
 ### Interpreting a supplement study
 
-Check who was enrolled, what exact product they took, what it was compared with and which outcome was measured. Trials of EPA alone and mixed EPA/DHA can involve different patients, doses and comparators. Cognitive and cardiovascular outcomes are separate questions (p332, p334).
+Check who was enrolled, what exact product they took, what it was compared with and which outcome was measured. Trials of EPA alone and trials of combined EPA and DHA can involve different patients, doses, and comparators. Cognitive and cardiovascular outcomes are separate questions (p332, p334).
 
 For difficulty sleeping, the book describes starting immediate-release melatonin about an hour before bed and notes uncertainty about prolonged use. The formulation, indication and timing matter when interpreting a patient's report of benefit (p336).
 
@@ -54,13 +54,13 @@ Table 24-2 lists resources for different questions. The NIH Office of Dietary Su
 
 Older adults may have less dietary vitamin D, less skin synthesis and less sun exposure. The chapter's support for skeletal benefit in institutionalized older adults is narrower than a claim about cognition, mood or every community-dwelling adult. Observational links between deficiency and cognitive performance do not show that supplements restore cognition. Similarly, magnesium intake is associated with blood pressure in observational work, but intervention studies have not shown consistent benefit for hypertension. Serum magnesium may poorly reflect intracellular and bone stores. The book discusses more favorable evidence for migraine prevention and uncertainty in osteoporosis; it directs readers elsewhere for a full treatment discussion of multivitamins. A mineral's physiological importance alone does not establish an indication for additional supplementation (p332).
 
-For fish oil, distinguish EPA alone from products combining EPA and DHA. Consider whether the study enrolled people receiving statins, what their baseline cardiovascular risk was, whether the placebo was mineral or olive oil, and whether the outcome was infarction, all major cardiovascular events, cancer or cognition. In VITAL the **840-mg** omega-3 regimen did not reduce major cardiovascular events or cancer over the **5-year** follow-up summarized. The chapter discusses possible benefit for some coronary outcomes at higher doses and mentions **1000–2000 mg/day** of EPA/DHA as a dose considered by the authors. It does not establish that every product with “fish oil” on its label delivers this amount of active fatty acids or prevents cardiovascular events in an individual patient (p332, p334).
+For fish oil, distinguish EPA alone from products combining EPA and DHA. Consider whether the study enrolled people receiving statins, what their baseline cardiovascular risk was, whether the placebo was mineral or olive oil, and whether the outcome was infarction, all major cardiovascular events, cancer or cognition. In VITAL the **840-mg** omega-3 regimen did not reduce major cardiovascular events or cancer over the **5-year** follow-up summarized. The chapter discusses possible benefit for some coronary outcomes at higher doses and mentions **1,000 to 2,000 mg/day** of combined EPA and DHA as a dose considered by the authors. It does not establish that every product with “fish oil” on its label delivers this amount of active fatty acids or prevents cardiovascular events in an individual patient (p332, p334).
 
 > Current practice (not the book): The EMA identified a dose-dependent increase in atrial fibrillation with omega-3-acid ethyl esters in people with cardiovascular disease or risk factors. The risk was greatest at 4 g/day. [EMA pharmacovigilance committee, 2023](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023). A 2026 comprehensive VITAL overview (1 g/day [840 mg EPA+DHA], median 5.3 years) confirmed neutral primary major cardiovascular (HR 0.92) and cancer endpoints and no atrial fibrillation increase at 1 g/day, while noting secondary reductions in myocardial infarction (HR 0.72), percutaneous coronary intervention (HR 0.78), recurrent heart-failure hospitalization (HR 0.86), and autoimmune disease (HR 0.82), particularly with low baseline fish intake; routine supplementation for healthy adults remains unsupported ([VITAL comprehensive results, J Nutr, Nov 2026](https://pubmed.ncbi.nlm.nih.gov/43033966/)).
 
 The depression and cognition literature asks still different questions. The chapter describes mixed depression results in older adults, differences in the EPA:DHA ratio, and a possible signal at doses above **1.5 g** in some studies. Evidence of benefit for treatment of Alzheimer disease was unconvincing. A patient who reports better mood on a product has described a meaningful experience, but that experience cannot answer whether the same product prevents cognitive decline. An added supplement can be unnecessary even when a potential benefit remains biologically plausible, as the patient and team decide in the case at the end of the chapter (p334, p342–343).
 
-Coenzyme Q10 participates in mitochondrial energy production; statins can lower its synthesis. The chapter reviews reports of improved statin-associated muscle symptoms, including a meta-analysis using doses ranging from **100 to 600 mg/day** for approximately one to three months. That literature cannot supply the optimal dose or duration for every patient. The separate heart-failure trial used **100 mg three times daily** in moderate to severe heart failure with *reduced* ejection fraction as an adjunct to standard therapy. Major cardiovascular events were fewer at two years in that trial. Do not transfer that result to prevention in asymptomatic adults or assume it applies to preserved-EF heart failure simply because both are called heart failure (p334).
+Coenzyme Q10 participates in mitochondrial energy production; statins can lower its synthesis. The chapter reviews reports of improved statin-associated muscle symptoms, including a meta-analysis using doses ranging from **100 to 600 mg/day** for approximately one to three months. That literature cannot supply the optimal dose or duration for every patient. The separate heart-failure trial used **100 mg three times daily** in moderate to severe heart failure with *reduced* ejection fraction as an adjunct to standard therapy. Major cardiovascular events were fewer at two years in that trial. Do not transfer that result to prevention in asymptomatic adults or assume it applies to heart failure with preserved ejection fraction simply because both are called heart failure (p334).
 
 ### Memory, osteoarthritis and mood: distinguish symptomatic relief from prevention
 
@@ -86,7 +86,7 @@ Yoga combines postures, breathing and attention, with differing emphasis across 
 
 Tai chi links weight transfer, controlled movement, balance, attention and breathing. Meta-analyses cited in the chapter reported reductions in falls of roughly **20%–45%**. In a study of people at high risk, a twice-weekly program over **24 weeks** reduced falls by **58%** compared with stretching. Those estimates belong to specific programs and ambulatory populations. Training may address reduced strength, impaired proprioception, coordination and fear of falling at the same time. A person with orthostatic symptoms, sedating medication or a dangerous home environment still needs evaluation of those contributors alongside practice. Consider the support needed to attend and continue the class (p339, p343).
 
-Meditation includes several attentional practices; mindfulness-based programs often combine more than silent meditation. Some studies report improvements in anxiety, depressive symptoms, fatigue or pain-related outcomes, but populations, program intensity and comparators differ. The chapter notes reduced anxiety for at least 6 months in adults with cancer and blood-pressure reductions of **7/4 mmHg** in hypertension (particularly striking in patients over age 70), while cautioning that many studies have small sample sizes, heterogeneous designs, varied clinical outcomes and unclear adherence. Specify whether the goal is reduced distress, less fatigue or relief of pain. Patient preference, cultural fit, willingness to practice and the ability to follow the instruction influence whether even a well-studied program can help this individual (p339–340).
+Meditation includes several attentional practices; mindfulness-based programs often combine more than silent meditation. Some studies report improvements in anxiety, depressive symptoms, fatigue or pain-related outcomes, but populations, program intensity and comparators differ. The chapter notes reduced anxiety for at least 6 months in adults with cancer and blood-pressure reductions of **7 mm Hg systolic and 4 mm Hg diastolic** in hypertension (particularly striking in patients over age 70), while cautioning that many studies have small sample sizes, heterogeneous designs, varied clinical outcomes, and unclear adherence. Specify whether the goal is reduced distress, less fatigue or relief of pain. Patient preference, cultural fit, willingness to practice and the ability to follow the instruction influence whether even a well-studied program can help this individual (p339–340).
 
 ### Manual therapies and whole medical systems
 
@@ -105,8 +105,8 @@ The figure also illustrates a decision to remove rather than add treatment. None
 ## Exam traps
 
 - A within-group improvement in yoga participants is not evidence of superiority to an active exercise control (p338).
-- CoQ10 (coenzyme Q10) heart-failure data cited here are adjunctive in reduced-EF disease; formulation and population matter for interpretation (p334).
-- Compare dose of active EPA/DHA, not total fish-oil capsule mass; prevention of cardiovascular events and treatment of depression or dementia are separate endpoints (p332, p334).
+- Coenzyme Q10 heart-failure data cited here are adjunctive in heart failure with reduced ejection fraction; formulation and population matter for interpretation (p334).
+- Compare the dose of active EPA and DHA rather than total fish-oil capsule mass; prevention of cardiovascular events and treatment of depression or dementia are separate endpoints (p332, p334).
 - The upper melatonin dose quoted in the book is not its suggested starting dose; the current chronic-insomnia recommendation is separately labeled (p336).
 - A result with a standardized botanical extract applies most directly to that preparation, dose and indication (p334–335, p337).
 - Improvement in symptoms of established disease and prevention of new disease require different trial outcomes (p334–335).
@@ -124,7 +124,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **2. Which details can explain disagreement between two fish-oil trials?**
 
-<details><summary>Answer</summary>The population, baseline treatment, EPA versus EPA/DHA, dose, duration, placebo and outcome measured all affect interpretation. (p332, p334)</details>
+<details><summary>Answer</summary>The population, baseline treatment, EPA alone versus combined EPA and DHA, dose, duration, placebo, and outcome measured all affect interpretation. (p332, p334)</details>
 
 **3. What did VITAL find for major cardiovascular events and cancer?**
 

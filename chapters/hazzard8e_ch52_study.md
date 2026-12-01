@@ -18,7 +18,7 @@ Study summary of Chapter 52; the book and the full chapter are the reference.
 
 **From history to radiograph.** A patient with knee OA may first notice sharp pain on the stairs that settles at rest. After sitting, the joint takes time to loosen. Morning stiffness usually clears within half an hour. Look for joint-line tenderness, crepitus on active movement, a cool effusion and instability. A film showing loss of tibiofemoral joint space and marginal osteophytes agrees with that history. Subchondral sclerosis and cysts may accompany cartilage loss. A radiographic abnormality alone cannot tell you which knee hurts or how far a patient can walk (pp. 781–783, Figure 52-1).
 
-**The hand photograph.** Bony enlargement at distal interphalangeal joints produces Heberden nodes, while proximal interphalangeal enlargements are Bouchard nodes. Thumb-base OA may square off the hand and make turning a key or opening a jar difficult. Excess body weight is associated with OA even at the hand, which does not bear body weight during walking. That association explains the 2020 risk-factor question. Age is the strongest overall risk factor and obesity is the strongest modifiable one. A strong family history is common in generalized nodal OA. Look for asymmetric narrowing, marginal osteophytes and, in erosive hand OA, central erosions with a gull-wing outline (pp. 779–783, Figure 52-2).
+**The hand photograph.** Bony enlargement at distal interphalangeal joints produces Heberden nodes, while proximal interphalangeal enlargements are Bouchard nodes. Thumb-base OA may square off the hand and make turning a key or opening a jar difficult. Excess body weight is associated with OA even at the hand, which does not bear body weight during walking. That association explains the 2020 risk-factor question. Age is the strongest overall risk factor and obesity is the strongest modifiable one. A strong family history is common in generalized nodal OA. Look for asymmetric narrowing, marginal osteophytes, and—in erosive hand OA—central erosions with a gull-wing outline; involvement of **more than two** metacarpophalangeal joints suggests a different type of arthritis other than OA (pp. 779–783, Figure 52-2).
 
 **When a previous OA diagnosis is insufficient.** Persistent warmth or synovitis, morning stiffness lasting **more than one hour** and pain improving with activity suggest another process. Aspirate an unexplained acute, hot effusion. OA fluid usually has fewer than 2,000 white cells per cubic millimeter. A higher count shifts the differential toward inflammatory or infectious arthritis. Microscopy can identify crystals and culture investigates infection. Crystals do not exclude infection. Reserve inflammatory blood tests for a clinical suspicion of another condition. MRI can show meniscal damage, subchondral changes and synovitis before plain films become abnormal, but is seldom needed to diagnose OA (pp. 781–783).
 
@@ -36,7 +36,7 @@ Study summary of Chapter 52; the book and the full chapter are the reference.
 
 **Separate upper gastrointestinal protection from kidney and heart safety.** A topical NSAID such as diclofenac is an early choice for one painful knee. It is also an option for hand OA and for symptomatic foot OA in the chapter. The hip lies too deep for reliable benefit. Oral NSAIDs can help when several joints hurt or a topical trial fails, but older age, anticoagulation and glucocorticoids magnify gastrointestinal bleeding risk. A PPI lowers the upper GI risk of a nonselective NSAID. COX-2 (cyclooxygenase-2) selectivity also reduces some GI toxicity. Neither strategy prevents renal injury, hypertension or fluid retention. Avoid systemic NSAIDs in stage IV or V CKD. NSAIDs can worsen heart failure by reducing renal sodium and water excretion and attenuating treatment response (pp. 787–788 and ch. 76, p. 1173).
 
-**Cardiovascular risk.** Patients with cardiovascular disease are at increased risk for cardiovascular adverse events (eg, myocardial infarct or stroke) associated with NSAIDs, particularly with the use of diclofenac. Concomitant low-dose aspirin and a nonselective NSAID (eg, ibuprofen) may render aspirin less effective for cardioprotection and stroke prevention. Prescribe a COX-2 selective agent with caution to patients with cardiovascular risk factors, as it may increase the risk of myocardial infarct, stroke and other related conditions (p788).
+**Cardiovascular risk.** Patients with cardiovascular disease are at increased risk for cardiovascular adverse events (such as myocardial infarction or stroke) associated with NSAIDs, particularly diclofenac. Concomitant low-dose aspirin and a nonselective NSAID (such as ibuprofen) may render aspirin less effective for cardioprotection and stroke prevention. Prescribe a COX-2 selective agent with caution to patients with cardiovascular risk factors, as it may increase the risk of myocardial infarct, stroke and other related conditions (p788).
 
 <span data-exam-ids="mcq-df7cdf261f46a089b090d1a5" data-reader-metadata="exam"></span>
 
@@ -62,7 +62,7 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 
 **Build a plan around function.** Education, pacing and a progressive home program help a person manage symptoms between visits. Start with mobility and isometric work if joint motion is too painful, then progress resistance, balance and aerobic conditioning. Aquatic exercise can make movement possible with severe deconditioning. Occupational therapy can adapt grips, writing tools and meal preparation. Ask what remains difficult after treatment. Persistent pain and lost function despite an adequate conservative trial justify discussing surgery if the patient is fit and wishes to proceed (pp. 784–790).
 
-**Match surgery to the distribution.** Varus malalignment with predominantly medial knee disease can be treated by a high tibial osteotomy that shifts load toward a healthier compartment. Unicompartmental replacement can suit localized disease and allow faster initial recovery, but has a higher revision rate. For symptomatic multicompartment disease, total replacement addresses all involved compartments. Comorbidities influence the likely magnitude of benefit and complication risk. For thumb-base OA, trapeziectomy is the usual surgical choice after unsuccessful conservative care. Arthrodesis can trade motion for pain relief and stability at selected joints, including the DIP (distal interphalangeal) and first MTP (pp. 789–790).
+**Match surgery to the distribution.** Varus malalignment with predominantly medial knee disease can be treated by a high tibial osteotomy that shifts load toward a healthier compartment. Unicompartmental replacement can suit localized disease and allow faster initial recovery, but has a higher revision rate. For symptomatic multicompartment disease, total replacement addresses all involved compartments. Comorbidities influence the likely magnitude of benefit and complication risk. For thumb-base OA, trapeziectomy is the usual surgical choice after unsuccessful conservative care. For proximal interphalangeal (PIP) hand joints, silicone-implant arthroplasty is the procedure of choice **except** at the **second PIP joint**, where arthrodesis is preferred; arthrodesis also trades motion for pain relief and stability at the distal interphalangeal (DIP) and first metatarsophalangeal (MTP) joints (pp. 789–790).
 
 ## Israeli context
 
@@ -73,45 +73,45 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 ## Summary
 
 **Epidemiology & burden**
-- The chapter estimates **~240 million** people worldwide with symptomatic OA and **≥32 million** in the US. In the data it cites, OA ranked **third for years lived with disability** in the US and was the most common cause of mobility limitation in older adults (p779).
+- The chapter estimates **approximately 240 million** people worldwide and **at least 32 million** in the United States have symptomatic osteoarthritis. In the data it cites, osteoarthritis ranked **third for years lived with disability** in the United States and was the most common cause of mobility limitation in older adults (p779).
 - **1 in 2** lifetime risk of developing symptomatic knee OA (p779).
-- Hip or knee OA carries **20% excess mortality** vs those without it (p779).
-- Radiographic OA (adults >60): hand **20%–40%**, knee **30%–40%**. Symptomatic OA in the cited populations: hand **13%–26%**, knee **10%–14%**, hip (≥45) **~10%**, foot (>50) **17%** — disabling in **9.5%** (p779).
-- Economic burden: **~$65 billion** lost wages, **>$100 billion** medical costs annually in the US (p779).
+- Hip or knee osteoarthritis carries **20% excess mortality** compared with adults without it (p779).
+- Among adults older than **60** years, radiographic osteoarthritis affects **20% to 40%** at the hand and **30% to 40%** at the knee. In the cited populations, symptomatic osteoarthritis affects **13% to 26%** at the hand, **10% to 14%** at the knee, approximately **10%** at the hip among adults aged **45** years or older, and **17%** at the foot among adults older than **50** years (disabling in **9.5%**) (p779).
+- The estimated United States economic burden is **approximately $65 billion** in lost wages and **more than $100 billion** in medical costs annually (p779).
 
 **Risk factors**
-- Obesity is the strongest *modifiable* risk factor; reducing weight from obese to normal is *estimated* to cut knee OA incidence by **21%** (men) / **33%** (women) (p780).
+- Obesity is the strongest *modifiable* risk factor; reducing weight from obese to normal is *estimated* to cut knee osteoarthritis incidence by **21%** in men and **33%** in women (p780).
 - Genetics: **90** genome-wide significant OA risk loci reported in the studies available to the chapter; COL2A1 (type II collagen) is among the implicated genes (p780).
-- **Table 52-1 — Secondary causes of OA**: anatomical abnormalities, metabolic/endocrine (diabetes mellitus, hemochromatosis, acromegaly, hyperparathyroidism, ochronosis), crystal deposition disease (gout, pseudogout), inflammatory arthritis, trauma, and others (avascular necrosis, neuropathic Charcot joints) (p780).
+- **Table 52-1 — Secondary causes of OA** include anatomical abnormalities, metabolic and endocrine disorders (diabetes mellitus, hemochromatosis, acromegaly, hyperparathyroidism, ochronosis), crystal deposition disease (gout, pseudogout), inflammatory arthritis, trauma, and other causes (avascular necrosis, neuropathic Charcot joints) (p780).
 
 **Diagnosis**
 - OA is diagnosed *clinically*; radiographs are not required to make the diagnosis (p782).
-- ACR classification criteria: age **>50**, **<30 min** morning stiffness, crepitus, bony enlargement/tenderness, normal inflammatory labs, radiographic osteophytes — for classification, not required for diagnosis (p781).
-- Synovial fluid WBC **<2000 cells/mm³** is consistent with OA; **>2000 cells/mm³** suggests inflammatory or infectious arthritis (p783).
+- American College of Rheumatology classification criteria—used for research classification rather than required for diagnosis—include age **older than 50** years, **less than 30 minutes** of morning stiffness, crepitus, bony enlargement or tenderness, normal inflammatory laboratory results, and radiographic osteophytes (p781).
+- A synovial fluid white blood cell count of **less than 2,000 cells/mm³** is consistent with osteoarthritis, whereas **greater than 2,000 cells/mm³** suggests inflammatory or infectious arthritis (p783).
 - OA-related lumbar spinal stenosis: symptoms relieved by *forward* bending (walking uphill, leaning on a shopping cart), worsened by *backward* bending (p782).
 
 **Nonpharmacologic management**
-- A physical therapy regimen (strengthening + neuromuscular training) improves symptoms in **two-thirds** of patients with advanced knee OA (p784).
-- Cane: use in the hand **opposite** the affected hip/knee; fit to the level of the greater trochanter; elbow bend ~**15°–20°** when walking (p787).
-- Weight-loss target: **>5%** loss achieved within a **20-week** period (p786).
+- A physical therapy regimen combining strengthening and neuromuscular training improves symptoms in **two-thirds** of patients with advanced knee osteoarthritis (p784).
+- Hold a cane in the hand **opposite** the affected hip or knee, fitted to the level of the greater trochanter, targeting approximately **15° to 20°** of elbow flexion when walking (p787).
+- A realistic initial weight-loss target is **more than 5%** body-weight loss achieved within a **20-week** period (p786).
 - Heat and cold (cryotherapy): each limited to **20-minute** intervals (p787).
 
 **Pharmacologic management**
-- Topical NSAIDs are first-line, *before* oral NSAIDs, for hand/knee/foot OA; not recommended for hip OA (joint depth precludes efficacy) (p787).
+- Topical NSAIDs are first-line therapy *before* oral NSAIDs for hand, knee, and foot osteoarthritis, but are not recommended for hip osteoarthritis because joint depth precludes efficacy (p787).
 - Topical capsaicin: **0.03%** is better tolerated than **0.08%**; no demonstrated benefit in hip OA (p787).
 
-- Avoid NSAIDs if **CKD stage IV or V** (eGFR **<30 cc/min**) (p788).
+- Avoid systemic NSAIDs in **CKD stage IV or V** (estimated glomerular filtration rate **less than 30 cc/min**) (p788).
 
 > Current practice (not the book): Avoid chronic oral nonselective NSAIDs in older adults unless alternatives have failed and gastroprotection is feasible. Avoid NSAIDs with CrCl <30 mL/min and in symptomatic heart failure. Gastroprotection reduces gastrointestinal risk but does not prevent renal injury or fluid retention. [AGS Beers Criteria, Tables 2, 3 and 6, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
-- ACR/AF and OARSI recommend **against** glucosamine or chondroitin sulfate for knee/hip OA (p788). Bisphosphonates showed no efficacy for pain or function, and TNF (tumor necrosis factor) inhibitors/IL-1 (interleukin-1) receptor antagonists were not efficacious for erosive OA and are not recommended (p788); the ACR/AF figure lists all three as strongly recommended against (Figure 52-5, p786).
+- ACR/AF and OARSI recommend **against** glucosamine or chondroitin sulfate for knee or hip osteoarthritis (p788). Bisphosphonates showed no efficacy for pain or function, and tumor necrosis factor (TNF) inhibitors and interleukin-1 (IL-1) receptor antagonists were not efficacious for erosive osteoarthritis and are not recommended (p788); the ACR/AF figure lists all three as strongly recommended against (Figure 52-5, p786).
 - Intra-articular glucocorticoids may relieve pain for up to **2 months**. Hazzard discourages more than **three injections in six months** (p789).
   > Current practice (not the book): repeat injections are individualized. EULAR (European League Against Rheumatism) describes a customary limit of **3–4 per joint per year**, while acknowledging limited evidence for a precise safe frequency (EULAR intra-articular therapy recommendations, 2021).
 
 **Surgery & prevention**
-- High tibial osteotomy: **~25%** failure rate at 10 years (p789).
-- Total joint replacement: **20%–30%** of patients not satisfied post-op; max improvement at **3–6 months**, plateauing by **9–12 months**; implants typically last **≥15 years** (p789).
-- First CMC (carpometacarpal) (thumb base) OA → **trapeziectomy** is the procedure of choice (p790).
-- Prevention: **≥150 min** moderate-intensity or **≥75 min** vigorous-intensity aerobic activity per week (Physical Activity Guidelines for Americans) (p790).
+- High tibial osteotomy has an **approximately 25%** failure rate at **10 years** (p789).
+- After total joint replacement, **20% to 30%** of patients are not satisfied; maximal improvement occurs within **3 to 6 months** and plateaus by **9 to 12 months**, and implants typically last **15 years or more** (p789).
+- For first carpometacarpal (CMC, thumb-base) osteoarthritis after failed conservative care, **trapeziectomy** is the surgical procedure of choice (p790).
+- For prevention, the Physical Activity Guidelines for Americans recommend **at least 150 minutes** of moderate-intensity or **at least 75 minutes** of vigorous-intensity aerobic activity per week (p790).
 
 ## Recall
 
@@ -123,7 +123,7 @@ The chapter reports at least 32 million people in the US and about 240 million w
 
 </details>
 
-**3. By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence, in men vs. women?**
+**3. By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence, in men compared with women?**
 
 <details><summary>Answer</summary>
 
@@ -135,7 +135,7 @@ An estimated 21% in men and 33% in women (p780).
 
 <details><summary>Answer</summary>
 
-Age >50 years, <30 minutes of morning stiffness, crepitus, bony enlargement/tenderness on exam, normal inflammatory labs, OA-consistent synovial fluid and negative rheumatoid factor, and radiographic osteophytes (p781).
+Age older than 50 years, less than 30 minutes of morning stiffness, crepitus, bony enlargement or tenderness on examination, normal inflammatory laboratory tests, osteoarthritis-consistent synovial fluid and negative rheumatoid factor, and radiographic osteophytes (p781).
 
 </details>
 
@@ -143,7 +143,7 @@ Age >50 years, <30 minutes of morning stiffness, crepitus, bony enlargement/tend
 
 <details><summary>Answer</summary>
 
-Symptoms are relieved by bending slightly forward (eg, walking uphill or leaning on a shopping cart) and worsened by bending backward (eg, walking downhill) (p782).
+Symptoms are relieved by bending slightly forward (such as walking uphill or leaning on a shopping cart) and worsened by bending backward (such as walking downhill) (p782).
 
 </details>
 

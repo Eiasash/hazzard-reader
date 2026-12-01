@@ -42,6 +42,8 @@ DaT SPECT (single-photon emission computed tomography) demonstrates nigrostriata
 
 Severe early orthostatic hypotension, bladder or erectile dysfunction, cerebellar signs and nocturnal stridor suggest MSA. Median onset is in the **sixth decade** and mean time from diagnosis to severe disability is **about five years** (<a href="?chapter=61#p942">pp942</a>–<a href="?chapter=61#p943">943</a>). Early falls and loss of downward gaze favor PSP. Asymmetric rigidity or dystonia with limb myoclonus, apraxia, cortical sensory loss or an alien limb favors corticobasal syndrome (<a href="?chapter=61#book-table-61-3">Table 61-3</a>, <a href="?chapter=61#p940">p940</a>; <a href="?chapter=61#book-table-61-4">Table 61-4</a>, <a href="?chapter=61#p941">p941</a>).
 
+Also screen for secondary parkinsonism from dopamine receptor blockers (antipsychotics, metoclopramide), dopamine depleters (reserpine), toxins (manganese, carbon monoxide, MPTP, cyanide), vascular or lacunar infarcts, brain tumors, head trauma, or normal pressure hydrocephalus (<a href="?chapter=61#book-table-61-1">Table 61-1</a>, <a href="?chapter=61#p936">p936</a>; <a href="?chapter=61#book-table-61-3">Table 61-3</a>, <a href="?chapter=61#p940">p940</a>). Supportive MRI patterns include the sagittal **hummingbird sign** in PSP, the axial brainstem **hot cross bun sign** in MSA, and focal parietofrontal atrophy in corticobasal syndrome (<a href="?chapter=61#book-table-61-4">Table 61-4</a>, <a href="?chapter=61#p941">p941</a>). In MSA, nocturnal laryngeal stridor from vocal fold hypokinesia can be acutely life-threatening; annual otolaryngology follow-up and nasal continuous positive airway pressure (CPAP) may help (<a href="?chapter=61#p943">p943</a>). Under the **2017** criteria, **probable DLB** requires progressive dementia plus **at least two of four** core features—parkinsonism, cognitive fluctuations, REM sleep behavior disorder, or recurrent visual hallucinations (a positive DaT SPECT, polysomnography-confirmed REM sleep behavior disorder, or sympathetic denervation on myocardial scintigraphy can substitute for one core criterion)—and carries marked neuroleptic sensitivity (<a href="?chapter=61#book-table-61-4">Table 61-4</a>, <a href="?chapter=61#p941">pp941</a>–<a href="?chapter=61#p942">942</a>).
+
 <div hidden data-study-aid="Four MDS supportive criteria" data-reader-metadata="study-aid"></div>
 
 ## Treating motor symptoms
@@ -100,6 +102,14 @@ Attention and executive function are often impaired (<a href="?chapter=61#p942">
 
 Presyncope with an abnormal ECG in a patient taking donepezil should prompt consideration of bradycardia from cholinesterase inhibition (Chapter 59, <a href="?chapter=59#p912">p912</a>). Distinguish it from adverse effects and motor fluctuations of antiparkinsonian drugs (<a href="?chapter=61#p945">pp945</a>–<a href="?chapter=61#p946">946</a>).
 
+### Managing depression, insomnia, restless legs, fatigue, dementia, and autonomic symptoms
+
+Depression in PD can be treated with selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), bupropion, tricyclic antidepressants (nortriptyline has fewer anticholinergic effects than amitriptyline), low-dose mirtazapine when insomnia coexists (printed as an SNRI, *sic*; mirtazapine is a central presynaptic alpha-2 adrenergic antagonist), electroconvulsive therapy, or cognitive behavioral therapy (<a href="?chapter=61#book-table-61-7">Table 61-7</a>, <a href="?chapter=61#p947">p947</a>).
+
+Sleep-onset insomnia responds to low-dose hypnotics or sedating antidepressants such as low-dose mirtazapine or trazodone, or low-dose bedtime quetiapine when dementia causes nighttime neurobehavioral disturbance. Sleep-maintenance insomnia is more common and often reflects nocturnal levodopa wearing-off (treated with bedtime or extended-release levodopa or a longer-acting dopamine agonist) or bladder dysfunction (<a href="?chapter=61#p947">p947</a>). Restless legs syndrome and periodic leg movements of sleep are estimated to be **twice as common** in PD as in matched populations; evaluate and supplement iron when deficient, and use low-dose dopamine agonists or levodopa (or gabapentin, clonazepam, or low-dose opioids when dopaminergic response is poor) (<a href="?chapter=61#p948">p948</a>). Distinguish fatigue from excessive daytime sleepiness: address depression or poor sleep first, and consider modafinil or liberalizing caffeine when needed (<a href="?chapter=61#p948">p948</a>).
+
+In Parkinson disease dementia, cholinesterase inhibitors (donepezil and rivastigmine) improve cognitive symptoms across disease stages, though efficacy is limited by central nervous system bioavailability, and patients carry a particularly high risk of delirium (<a href="?chapter=61#p948">p948</a>). Orthostatic hypotension (from PD, dopaminergic drugs, or early MSA) can be treated with fludrocortisone, midodrine, or droxidopa (<a href="?chapter=61#p948">p948</a>). Constipation (aggravated by anticholinergic drugs) responds to dietary fiber and dried fruits, polyethylene glycol (printed as "polypropylene glycol," *sic*), or lubiprostone, and keeping patients "on" with levodopa can relieve off-related bloating (<a href="?chapter=61#p948">p948</a>). Adherence to a Mediterranean diet is inversely associated with prodromal PD features and disease risk, and specialist care from a neurologist is associated with reduced mortality (<a href="?chapter=61#p948">pp948</a>–<a href="?chapter=61#p949">949</a>).
+
 ### Surgery and device-assisted treatment
 
 Deep brain stimulation of the subthalamic nucleus or globus pallidus internus was FDA-approved in **2002**. Consider it for disabling fluctuations, dyskinesia or medication-refractory tremor. A good levodopa response helps predict which motor features improve, with refractory tremor an exception. Significant speech or gait deficits, cognitive difficulties, or depression with suicidal ideation reduce suitability. Postural instability and other axial deficits do not improve reliably (<a href="?chapter=61#p949">p949</a>).
@@ -124,14 +134,14 @@ Exercise, gait training and physical therapy support mobility. Ask about falls, 
 
 - Levodopa is safer than a dopamine agonist in patients older than **70 years** (<a href="?chapter=61#p944">p944</a>).
 
-- Wearing-off: an adequate levodopa dose does not last at least **6 hours** (<a href="?chapter=61#p944">p944</a>).
+- Wearing-off means an adequate levodopa dose does not last at least **6 hours** (<a href="?chapter=61#p944">p944</a>).
 
-- Entacapone: each **200-mg** tablet is taken simultaneously with levodopa (<a href="?chapter=61#p944">p944</a>).
+- Entacapone is taken as a **200-mg** tablet simultaneously with each levodopa dose (<a href="?chapter=61#p944">p944</a>).
 
-- PD psychosis: quetiapine starting at **25 mg** at bedtime, or pimavanserin **17 mg** once or twice daily (<a href="?chapter=61#p946">p946</a>).
+- For Parkinson disease psychosis, printed options are quetiapine starting at **25 mg** at bedtime or pimavanserin **17 mg** once or twice daily (<a href="?chapter=61#p946">p946</a>).
   > Current practice (not the book): For hallucinations and delusions in Parkinson disease psychosis, the US regimen is 34 mg once daily without titration, or 10 mg once daily with a strong CYP3A4 inhibitor. [Nuplazid prescribing information, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b).
 
-- REM sleep behavior disorder: bedtime clonazepam **0.5–2 mg**; melatonin is less effective (<a href="?chapter=61#p947">p947</a>).
+- For REM sleep behavior disorder, bedtime clonazepam **0.5 to 2 mg** is the mainstay, while melatonin is less effective (<a href="?chapter=61#p947">p947</a>).
 
 ## Israeli context
 
@@ -189,7 +199,7 @@ In PDD, established motor parkinsonism begins more than one year before dementia
 
 <details class="study-self-check" data-check-key="61s:recall-11"><summary>Which ergot dopamine agonists carry a fibrosis risk, and which one has been withdrawn from the US market?</summary>
 
-Pergolide, bromocriptine, and cabergoline carry fibrosis risk (cardiac valvulopathy, retroperitoneal/pleuropulmonary/pericardial fibrosis); pergolide has been withdrawn from the US market (<a href="?chapter=61#p944">p944</a>).
+Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy and retroperitoneal, pleuropulmonary, or pericardial fibrosis, and pergolide has been withdrawn from the US market (<a href="?chapter=61#p944">p944</a>).
 
 </details>
 
