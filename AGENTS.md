@@ -5,3 +5,13 @@ Run the release storage comparison through `tools/release_update.py`. It compare
 Produce release handoffs with `tools/write_release_report.py --branch BRANCH --tested-head SHA --body BODY --output REPORT`. The writer obtains the PR number and head from GitHub. Use `--hold "specific reason"` for a held release.
 
 Use everyday or clinical language for reader controls. A first-time reader should be able to identify the screen, its actions and the way back from the interface itself. Clarify ambiguous controls and remove instructions made redundant by the clearer label. List each renamed or removed label in the release report.
+
+## Review guidelines
+
+Report what can cost the reader study time, saved work or correct teaching; skip style and refactoring suggestions.
+- Saved data: any change that could alter, drop or duplicate existing localStorage values (highlights, notes, answers, review dates, places) through an update, offline reload or backup restore. Storage keys never change.
+- Official questions: stems, choices, keys, accepted sets, IDs and order never change. Practice wording changes carry content_changed and sourceChecked.
+- Book text: the Read chapters (chapters/*.md that are not *_study.md, and the chapterNNTemplate blocks in index.html) stay as printed; corrections go beside them, never into them. Study and Cram must keep the book's qualifiers (may, some, up to, in one study) and the population each number belongs to.
+- Numbers and units in Study, Cram, flashcards and rationales must match the cited page or guideline.
+- Highlights: anything that changes sentence boundaries in a served chapter or Study page shifts saved highlights.
+- Phone use: text cut off, sideways overflow at 360-412 px, Hebrew order broken, controls a reader cannot find.
