@@ -78,7 +78,7 @@ window.HazzardStorage = (() => {
   }
   const removals={key:REMOVALS_KEY,empty:emptyRemovals,valid:validRemovals,read:readRemovals,merge:mergeRemovals,apply:applyRemovals,bookmarkSignature,rangeSignature,addTime};
   function validateNotebookValue(key,value){
-  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open));
+  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
   if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error('Removal records could not be read. Saved data kept.');return;}
   let valid=false;
@@ -524,7 +524,18 @@ window.HazzardStorage = (() => {
   function setItem(key,raw,opts){
     if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
-    const change=opts?.skipRemovals?null:removalChange(key,raw),protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
+    let change=null;
+    if(opts?.relocationRemovals){
+      const {chapterId,keys:rKeys,at:rAt}=opts.relocationRemovals;
+      if(chapterId&&Array.isArray(rKeys)&&rKeys.length&&Number.isFinite(rAt)){
+        const out=readRemovals(),records=out.highlights[chapterId]||={};
+        for(const rk of rKeys)records[rk]=Math.max(records[rk]??-1,rAt);
+        change=JSON.stringify(mergeRemovals(out,null));
+      }
+    }else if(!opts?.skipRemovals){
+      change=removalChange(key,raw);
+    }
+    const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
     if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else localStorage.setItem(REMOVALS_KEY,change);}
     try{localStorage.setItem(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)localStorage.removeItem(REMOVALS_KEY);else localStorage.setItem(REMOVALS_KEY,previous);}throw error;}
     if(owns(key))snapshot();
