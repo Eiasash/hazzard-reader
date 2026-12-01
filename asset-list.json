@@ -1,5 +1,5 @@
 {
-  "version": "v372",
+  "version": "v373",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -5993,13 +5993,13 @@
     },
     {
       "url": "./css/drug-index.css",
-      "sha256": "1c4090a9bd014fdbb686ae99c6e7384898a0a477295403872b6cf8a4db4a9062",
-      "bytes": 4932
+      "sha256": "6b1e202c93383517df0ed2bf0c0a9a3374cad3104cab5deab06d7f5fb0eb029b",
+      "bytes": 6669
     },
     {
       "url": "./css/flashcards.css",
-      "sha256": "e3d0383b4c83af15146ed530d5615297c0f15bfb8180d9b6de649319c6185265",
-      "bytes": 1239
+      "sha256": "d1f6491924e08f0385f225f8a0268fc7fca30e03877d58d0db1480d8345bfe20",
+      "bytes": 1832
     },
     {
       "url": "./css/law-cards.css",
@@ -6008,38 +6008,38 @@
     },
     {
       "url": "./css/mcq.css",
-      "sha256": "ffb9a3f55700ea4755f0fe70dfd0200785fc5c603a63de3803c6fa1629e2bba0",
-      "bytes": 43445
+      "sha256": "eef9eaceb97421b1a407425d3fde9b606309dde2dbab2f0600cd664897722f1f",
+      "bytes": 48213
     },
     {
       "url": "./css/memory-aids.css",
-      "sha256": "83e9344e581903dffd1b319fb234913a50991b58af1dde6b9395c7d23fe7b980",
-      "bytes": 1520
+      "sha256": "ac604f92e3e59057cab6c92e65be533381f480e27becb8b28d1c45b885567c70",
+      "bytes": 2827
     },
     {
       "url": "./css/practice.css",
-      "sha256": "c6a1dcc0d9d9e93d79b3e88f92bb74e423df85b081d92bd5d3de8b9fbe3b8f63",
-      "bytes": 27598
+      "sha256": "18cbb450e34b219bbaca761b1db2d2dde9fda41507dae6965f9b4bee36166f10",
+      "bytes": 32583
     },
     {
       "url": "./css/reader-accessibility.css",
-      "sha256": "510a020d6c3c624786f95caeb760439065aae8a94ea1dec9a400349df0ea6f94",
-      "bytes": 12724
+      "sha256": "ae6250394d6985e159792532086ac675d949721999f0d33e87515475e1299867",
+      "bytes": 12775
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "0066fc4f800a455f413762e6ee4b8f4c9e4f89b7d3246b39a804acc4fe03623d",
-      "bytes": 33050
+      "sha256": "1a52fc40ae8180de900d71f0b2ae57ba27390869f4080c694649f23f62f49b9e",
+      "bytes": 32441
     },
     {
       "url": "./css/reader-sections.css",
-      "sha256": "3db54036d136615cf92c9c937106dccbf0a6889d49e4450da77d49bdbcf34d15",
-      "bytes": 4296
+      "sha256": "63db517e0b87ca5a49a5cf39906d1f5191f2be8c9f70594a5def14015330962b",
+      "bytes": 6978
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "dca11907872f36c5b897f9edc8b28cdf1cfbaeb5083ecb3f73f862ae75e69772",
-      "bytes": 33855
+      "sha256": "9e9232b5b45ea17dcf2250b0a58240895c1df833990440043ea5131d32c3b655",
+      "bytes": 38396
     },
     {
       "url": "./css/reading-companion.css",
@@ -6048,8 +6048,8 @@
     },
     {
       "url": "./css/site.css",
-      "sha256": "23eb9857e394461d981df96a0fbc2cc46d1083ae21882cc5936b3c653d75caff",
-      "bytes": 7507
+      "sha256": "fa11e230f142cfc7c1141024c30afa9bec7e45a42e3c055e13283893461e6ebc",
+      "bytes": 7426
     },
     {
       "url": "./css/study-plan.css",
@@ -6058,8 +6058,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "c3d9c687ecdfe91911f74d7b65182e69f70cabd397224a0e48c57cbee3a2136d",
-      "bytes": 94858
+      "sha256": "69fa6d7c502ec12afead4e95b5029a073ad9cb9ef9e4710a7a8ef21a6613aa99",
+      "bytes": 95397
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10498,8 +10498,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "b53d5603943fddb8ff6acecaa8f903882279c826af339436053d9643e9ed4166",
-      "bytes": 422921
+      "sha256": "31dceeaca42d20dcf46203ef88291a0c28c1cef7df1f2429071f2895e9818684",
+      "bytes": 449538
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10513,38 +10513,38 @@
     },
     {
       "url": "./js/chapter-content.js",
-      "sha256": "abba493d63577988b698fc346854af2c0c84a15b6f76aeb3949b821a7e198d27",
-      "bytes": 26114
+      "sha256": "0f91fa311d12aeafcba1629eeba506be5a10c3efefa95474e1f93bf5f4e28f67",
+      "bytes": 27926
     },
     {
       "url": "./js/cram.js",
-      "sha256": "aabc46d8ba8737b8d33fd5a27a5598519553a4c929ac8eb6515ad36c1a4e302c",
-      "bytes": 13278
+      "sha256": "3d73efd0b99da7c1035fa8d35b9895dcc36ac30ff805b71a832d59373b00a440",
+      "bytes": 15838
     },
     {
       "url": "./js/drug-index.js",
-      "sha256": "21f76faea4a5ae40bcf72aea71ee266e2d3611f9c1acf78c67af103c154707cb",
-      "bytes": 22962
+      "sha256": "fad19c8bb5c68e8d3ce03d52e47fd6f3cd6a7b2df4eb437dc649708b997726d4",
+      "bytes": 26090
     },
     {
       "url": "./js/exam-evidence.js",
-      "sha256": "c8522611911e03126c0fc832c8d9e58c423335c725fad6855add9fa4b500412a",
-      "bytes": 34860
+      "sha256": "319adfc760c84133d0018d72121ab552c73f738804ede2f5e84fefc88dbcd294",
+      "bytes": 35671
     },
     {
       "url": "./js/exam-simulation.js",
-      "sha256": "63d46459fbee3737397f99ab6ca9c361e96c7a9a73d0079267ca87159e9c3f84",
-      "bytes": 63172
+      "sha256": "967fbdf221c7f5b68ce484dbcca804d46d2ac802ab5faac003d557021db9b9de",
+      "bytes": 69262
     },
     {
       "url": "./js/flashcards.js",
-      "sha256": "e18b959bcee6deeb08e1d0a4f43af82df3829a597167ecf5d17fef935fac584b",
-      "bytes": 22390
+      "sha256": "01ecc84c8a3add4b0b08733770eac492f5ab88fd9c34f49254c7e00966570bee",
+      "bytes": 28781
     },
     {
       "url": "./js/law-cards.js",
-      "sha256": "17bc475dd5e2f2d847f5efab6f78812e6646c16c30dabc48aba6474bdc85a230",
-      "bytes": 20215
+      "sha256": "7b36b0dd2f073c7edd75f5ee60046cb2ac768f8fcd02c574b4a9b67eaf5067a9",
+      "bytes": 20302
     },
     {
       "url": "./js/marked.min.js",
@@ -10553,23 +10553,23 @@
     },
     {
       "url": "./js/mcq-review.js",
-      "sha256": "20bad6e26053463dcd12e13fce908169d22a48ab45dac2168c329851168407cb",
-      "bytes": 13595
+      "sha256": "aa72c2add062a243e39438788f71277c35fefe321cb5d0364e06c06f3b9de0a2",
+      "bytes": 16262
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "f3fecd76e3853980194dc5c577508b828cd99a41d24ace8873c6d2aef290b2a8",
-      "bytes": 226335
+      "sha256": "f8ae65038c4f52e20520f58dc60a6352278359a9cebcc73ebbb622791878af05",
+      "bytes": 247021
     },
     {
       "url": "./js/memory-aids.js",
-      "sha256": "22ed9e4ee75f252c70fc14cfa93e769ab0823c83c8ce67c1194f6bafebf34a70",
-      "bytes": 5620
+      "sha256": "05c8587b9717865f2c0dc7632842a206820517208eb4970c03200798b8e62362",
+      "bytes": 5809
     },
     {
       "url": "./js/practice-directory.js",
-      "sha256": "120cd8569006e51f3d2b22ffeea9300a33e13ee8d601a3c8854a0a3d0acf4384",
-      "bytes": 10240
+      "sha256": "e6a3fc4b7ea03e56477df8ed8a2c031dc58c833255108e69889b19e82a573903",
+      "bytes": 10290
     },
     {
       "url": "./js/question-data.js",
@@ -10578,8 +10578,8 @@
     },
     {
       "url": "./js/question-search.js",
-      "sha256": "a3bb7994875a938544b0ef15af7baade385fb0e993156b3fd85cba2153f85a6d",
-      "bytes": 6892
+      "sha256": "a07b8e4bd8108711500ce1e8bb619e47f05e4b9c8da0ee1577b3e0742874beab",
+      "bytes": 7100
     },
     {
       "url": "./js/reader-debug.js",
@@ -10588,17 +10588,17 @@
     },
     {
       "url": "./js/reader-input.js",
-      "sha256": "3b616ae08b274529720d780b8ca231cfe60d8a4acee5700eca6041cbfcbe8f9f",
-      "bytes": 13407
+      "sha256": "da660eee7f1b8f66e62eabe9f745ff71c7c11123bda99bf558eef8c7029140af",
+      "bytes": 17443
     },
     {
       "url": "./js/reader-sections.js",
-      "sha256": "074953a9074983a975d4313b70c8013f4b0299154fae27609b64d7f663255ff1",
-      "bytes": 14356
+      "sha256": "9eccdb27c32168cc16c55197dc0a6cbd01c0b29af35fc72e077e280cfc99872a",
+      "bytes": 29237
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "a7cd5f2dda1836123b06d11b8955de5a5f82e179ec5297394faa648c2e242d81",
+      "sha256": "fbfa9e32a60b29062966ee58bce6483603a2dda5efc6c29a60f1b0a6822e4db5",
       "bytes": 12055
     },
     {
@@ -10608,13 +10608,13 @@
     },
     {
       "url": "./js/reader-whats-new.js",
-      "sha256": "42c2b9846a1b11efcdd69520ad9543e5119aa3cba7a91fd296ad157cfa97b1e4",
-      "bytes": 3385
+      "sha256": "7fa7d78a23000fb34c5941343fb96a32aa502d4161c26df9945b9990f7037e8a",
+      "bytes": 3414
     },
     {
       "url": "./js/reading-companion.js",
-      "sha256": "51e54ee806d2a0d117a0dd1eab298e5e805849df666eed07fff1307c75f886a1",
-      "bytes": 3821
+      "sha256": "5f8b02e597aa7ef03bbaef347afd5eb1dd9ddb6c4ae3a3f3004eedba561a45a3",
+      "bytes": 10432
     },
     {
       "url": "./js/search-terms.js",
@@ -10628,8 +10628,8 @@
     },
     {
       "url": "./js/stats.js",
-      "sha256": "1d58a0619a2336ec07b7c3748880ca80023004cdc054b0cb3c6a5ca54e8fced7",
-      "bytes": 21303
+      "sha256": "be6eb1bcab5431354d9842587135014a6df1ac8d4c80fe6ba755d3b5917b0eb0",
+      "bytes": 22242
     },
     {
       "url": "./js/study-home.js",
@@ -10638,8 +10638,8 @@
     },
     {
       "url": "./js/study-page.js",
-      "sha256": "eda876f290d679d8051345f3004357f6f167e666b471fe2392ab0ac146e1f7f2",
-      "bytes": 15429
+      "sha256": "197a945c13f11e463538d9ce7442595e2fd7358a6b5bf994dd9072e234e137a5",
+      "bytes": 16282
     },
     {
       "url": "./js/study-plan.js",

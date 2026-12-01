@@ -325,6 +325,38 @@ function presentHeadingCase(copy,chapter){
     }
   }
 }
+function findFirstBookProse(copy){
+  const firstPage=copy.querySelector('a.pg[data-page]');
+  for(const el of copy.children){
+    if(el.matches('h1,[data-reader-metadata],.read-highlight-tip,.read-editorial-notes,.front-practice-note,.note,.read-opening-page-source,.printed-mark-legend'))continue;
+    if(el.matches('h2,h3'))return el;
+    if(!el.matches('p'))continue;
+    if(firstPage&&(el.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
+    const clone=el.cloneNode(true);
+    clone.querySelectorAll('[data-reader-metadata],a.pg').forEach(n=>n.remove());
+    if(clone.textContent.trim())return el;
+  }
+  return null;
+}
+function foldFrontPracticeNotes(copy,chapter){
+  if(!/^\d+$/.test(String(chapter))||copy.querySelector('.front-practice-note'))return;
+  const boundary=findFirstBookProse(copy)||copy.querySelector('a.pg[data-page]');
+  if(!boundary)return;
+  for(const note of [...copy.querySelectorAll(':scope > .note')]){
+    if(!(note.compareDocumentPosition(boundary)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
+    const text=note.textContent.trim();
+    const guidance=/^(?:current (?:practice|guidance|clinical distinction))\b/i.test(text);
+    if(!guidance&&text.length<=140)continue;
+    const details=document.createElement('details'),summary=document.createElement('summary');
+    details.className='front-practice-note';
+    summary.dataset.readerMetadata='front-note';
+    summary.textContent=/^current\s+guidance\b/i.test(text)?'Current guidance note (not the book)'
+      :/^current\s+clinical\s+distinction\b/i.test(text)?'Current clinical distinction (not the book)'
+      :guidance?'Current practice note (not the book)'
+      :'Note before chapter text';
+    note.before(details);details.append(summary,note);
+  }
+}
 function presentChapter(copy,chapter,title){
   if(copy.dataset.chapterPresentation||!title)return;
   const h1=copy.querySelector('h1');if(!h1)return;
@@ -396,6 +428,7 @@ function presentChapter(copy,chapter,title){
       details.open=!!details.querySelector('[data-marked],[data-mark-key]');
     }
   }
+  foldFrontPracticeNotes(copy,chapter);
 }
 return {formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel};
 })();

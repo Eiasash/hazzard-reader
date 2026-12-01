@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v373",
+      "date": "2026-12-01",
+      "changes": [
+        "One-tap Back and Forward trail with preserved scroll position and filters across every screen, right-edge fast-scroll handle, expandable Sections sheet and chapter-tab swipes, Settings in the bottom bar and searchable Notebook in the header, overlapping same-colour highlight merge, auto-revealed explanations with direct book-passage links, exam-yield All flashcards with grade Undo, and desktop/phone study and simulation ergonomics."
+      ]
+    },
+    {
       "version": "v372",
       "date": "2026-11-30",
       "changes": [

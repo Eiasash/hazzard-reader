@@ -64,3 +64,27 @@
 
 #panel[open][data-current-pane="flashcards"][data-expanded="true"] { height: auto; }
 #flashcardBack { white-space: pre-line; }
+
+.flashcard-undo:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5em;
+  margin-block: .35em .5em;
+  padding: .2em .65em;
+  border: 1px solid var(--rule);
+  border-radius: calc(10px * var(--fs, 1));
+  background: var(--surface);
+  font-size: var(--type-label);
+}
+
+.flashcard-undo button {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding: .3em .85em;
+  font: 650 var(--type-label)/1.2 var(--ui);
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: calc(8px * var(--fs, 1));
+}

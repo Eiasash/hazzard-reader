@@ -133,22 +133,123 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   return cancel;
 }
 
-// Edit canonical character intervals once, before repainting any DOM fragments.
-// Dragging over already-marked text highlights the dragged span cleanly rather than erasing a hole.
-function planHighlightStroke(text,start,end,items){
-  const hits=items.filter(m=>m.start<end&&m.end>start).sort((a,b)=>a.start-b.start||a.end-b.end);
-  const pieces=[],consumed=[];
-  for(const hit of hits){
-    let kept=false;
-    for(let [left,right] of [[hit.start,Math.min(hit.end,start)],[Math.max(hit.start,end),hit.end]]){
-      while(left<right&&/\s/.test(text[left]))left++;
-      while(left<right&&/\s/.test(text[right-1]))right--;
-      if(left>=right||!/[\p{L}\p{N}\p{M}\p{S}]/u.test(text.slice(left,right)))continue;
-      pieces.push({start:left,end:right,source:hit,inherit:!kept});kept=true;
+const READER_BLOCK_SELECTOR='p,li,td,th,h1,h2,h3,h4,h5,h6,dt,dd,blockquote,caption,figcaption,pre,.mcq-option-reason,.note';
+function sameBlockForIndex(ix){
+  if(!ix?.nodes?.length)return null;
+  const blockOf=pos=>{
+    const node=ix.nodes[pos];
+    if(!node)return null;
+    const el=node.nodeType===3?node.parentElement:node;
+    return el?.closest?.(READER_BLOCK_SELECTOR)||el?.closest?.('#copy,.mcq-explanation')||ix.root||null;
+  };
+  return (a,b)=>{
+    const blockA=blockOf(a),blockB=blockOf(b);
+    return !!(blockA&&blockA===blockB);
+  };
+}
+
+function trimHighlightSpan(text,left,right){
+  while(left<right&&/\s/.test(text[left]))left++;
+  while(left<right&&/\s/.test(text[right-1]))right--;
+  if(left>=right||!/[\p{L}\p{N}\p{M}\p{S}]/u.test(text.slice(left,right)))return null;
+  return [left,right];
+}
+
+function subtractHighlightIntervals(text,span,blockers){
+  let parts=[span];
+  for(const b of blockers){
+    if(b.end<=b.start)continue;
+    const next=[];
+    for(const [s,e] of parts){
+      if(b.end<=s||b.start>=e){next.push([s,e]);continue;}
+      if(s<b.start){const left=trimHighlightSpan(text,s,b.start);if(left)next.push(left);}
+      if(b.end<e){const right=trimHighlightSpan(text,b.end,e);if(right)next.push(right);}
     }
-    if(!kept)consumed.push(hit);
+    parts=next;
+    if(!parts.length)break;
   }
-  return {hits,pieces,consumed,paint:true};
+  return parts;
+}
+
+// Edit canonical character intervals once, before repainting any DOM fragments.
+// Plain same-colour highlights merge when overlapping or touching in the same block;
+// numbered or different-colour highlights stay protected and only the outside part is marked.
+function planHighlightStroke(text,start,end,items,options={}){
+  if(end<start)[start,end]=[end,start];
+  const initial=trimHighlightSpan(text,start,end);
+  if(!initial)return {consumed:[],create:[],openItem:null,choices:[],noChange:true};
+  const {colour,numbered=false,sameBlock=null}=options;
+  const sorted=items.filter(m=>m&&m.end>m.start).slice().sort((a,b)=>a.start-b.start||a.end-b.end);
+  const protectedItems=[],mergeableItems=[];
+  for(const item of sorted){
+    if(!numbered&&!item.protected&&!item.mark?.number&&colour!==undefined&&item.mark?.colour===colour){
+      mergeableItems.push(item);
+    }else{
+      protectedItems.push(item);
+    }
+  }
+  const hitProtected=protectedItems.filter(p=>p.start<initial[1]&&p.end>initial[0]);
+  const unprotected=subtractHighlightIntervals(text,initial,protectedItems);
+  if(!unprotected.length){
+    return {consumed:[],create:[],openItem:hitProtected[0]||null,choices:hitProtected,noChange:true};
+  }
+  const touches=(aStart,aEnd,bStart,bEnd)=>{
+    if(aStart<bEnd&&aEnd>bStart)return true;
+    const leftEnd=Math.min(aEnd,bEnd),rightStart=Math.max(aStart,bStart);
+    const gap=text.slice(leftEnd,rightStart);
+    if(!/^\s*$/.test(gap))return false;
+    return sameBlock?sameBlock(leftEnd-1,rightStart):!/[\r\n]/.test(gap);
+  };
+  const available=new Set(mergeableItems);
+  const rawResults=[];
+  for(const piece of unprotected){
+    let [curStart,curEnd]=piece;
+    const group=[];
+    let grew=true;
+    while(grew){
+      grew=false;
+      for(const item of [...available]){
+        if(!touches(curStart,curEnd,item.start,item.end))continue;
+        available.delete(item);
+        group.push(item);
+        curStart=Math.min(curStart,item.start);
+        curEnd=Math.max(curEnd,item.end);
+        grew=true;
+      }
+    }
+    const cleanSpans=subtractHighlightIntervals(text,[curStart,curEnd],protectedItems);
+    cleanSpans.forEach(([s,e],idx)=>{
+      rawResults.push({start:s,end:e,group:idx===0?group:[]});
+    });
+  }
+  rawResults.sort((a,b)=>a.start-b.start||a.end-b.end);
+  const mergedResults=[];
+  for(const entry of rawResults){
+    const prev=mergedResults[mergedResults.length-1];
+    if(prev&&touches(prev.start,prev.end,entry.start,entry.end)&&!protectedItems.some(p=>p.start<Math.max(prev.end,entry.end)&&p.end>Math.min(prev.start,entry.start))){
+      prev.end=Math.max(prev.end,entry.end);
+      prev.group.push(...entry.group);
+    }else{
+      mergedResults.push({start:entry.start,end:entry.end,group:[...entry.group]});
+    }
+  }
+  const consumedSet=new Set(),create=[];
+  let unchangedMatch=null;
+  for(const entry of mergedResults){
+    const group=[...new Set(entry.group)].sort((a,b)=>a.start-b.start||a.end-b.end);
+    if(group.length===1&&entry.start===group[0].start&&entry.end===group[0].end){
+      unchangedMatch||=group[0];
+      continue;
+    }
+    for(const item of group)consumedSet.add(item);
+    const notes=[...new Set(group.map(i=>i.mark?.note).filter(n=>typeof n==='string'&&n.trim().length>0))];
+    create.push({start:entry.start,end:entry.end,notes});
+  }
+  if(!consumedSet.size&&!create.length){
+    const openItem=unchangedMatch||hitProtected[0]||null;
+    return {consumed:[],create:[],openItem,choices:openItem?[openItem]:[],noChange:true};
+  }
+  return {consumed:[...consumedSet],create,openItem:null,choices:[],noChange:false};
 }
 
 function orderedNumberedItems(items){

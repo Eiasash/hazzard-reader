@@ -1,6 +1,21 @@
-/* One URL describes the visible surface. Browser history supplies Back and Forward. */
+/* One URL describes the visible surface. Unified session trail powers Back, Forward and browser history. */
 window.HazzardRouter=(()=>{
-  let activate,leave,tail=Promise.resolve(),generation=0;
+  let activate,leave,capture,tail=Promise.resolve(),generation=0,traversing=false;
+  const TRAIL_KEY='hazzard-nav-trail:'+location.pathname;
+  const MAX_ENTRIES=100;
+  function makeId(){return 't'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+  let trail={sessionId:makeId(),cursor:0,entries:[]};
+  try{
+    const saved=JSON.parse(sessionStorage.getItem(TRAIL_KEY)||'null');
+    if(saved&&typeof saved.sessionId==='string'&&Array.isArray(saved.entries)&&saved.entries.length&&Number.isInteger(saved.cursor)){
+      trail=saved;
+      trail.cursor=Math.max(0,Math.min(trail.entries.length-1,trail.cursor));
+    }
+  }catch{}
+  function persistTrail(){
+    try{sessionStorage.setItem(TRAIL_KEY,JSON.stringify(trail));}catch{}
+    dispatchEvent(new CustomEvent('hazzard-trail-change',{detail:{canBack:canBack(),canForward:canForward(),cursor:trail.cursor,length:trail.entries.length}}));
+  }
   function owns(url){
     const path=s=>s.replace(/\/index\.html$/,'/');
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
@@ -12,25 +27,93 @@ window.HazzardRouter=(()=>{
       if(!lawCard.startsWith('ima-harrison-'))url.searchParams.delete('lawCard');
       if(!url.hash)url.hash='#law-card-'+encodeURIComponent(lawCard);
     }
-    if(url.searchParams.get('chapter')==='bank'&&url.hash==='#saved'){
-      url.search='?tab=notebook';url.hash='';
-    }
     if(url.searchParams.get('review')==='1'&&(!url.searchParams.has('chapter')||url.searchParams.get('chapter')==='bank')){
       if(!url.searchParams.has('chapter')){const prior=new URLSearchParams(url.search);url.search='';url.searchParams.set('chapter','bank');for(const [key,value] of prior)url.searchParams.append(key,value);}
       if(url.searchParams.get('queue')==='today')url.searchParams.delete('queue');
     }
     return url;
   }
+  function ensureInitialEntry(){
+    const currentUrl=location.href;
+    const stateRef=history.state?.hazzardTrail;
+    if(stateRef&&stateRef.sessionId===trail.sessionId&&trail.entries[stateRef.index]?.id===stateRef.id){
+      trail.cursor=stateRef.index;
+      trail.entries[trail.cursor].url=currentUrl;
+    }else if(trail.entries.length&&trail.entries[trail.cursor]?.url===currentUrl){
+      const entry=trail.entries[trail.cursor];
+      history.replaceState({...history.state,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id:entry.id}},'',currentUrl);
+    }else if(trail.entries.length){
+      trail.entries=trail.entries.slice(0,trail.cursor+1);
+      const id=makeId();
+      trail.entries.push({id,url:currentUrl,snapshot:null});
+      if(trail.entries.length>MAX_ENTRIES)trail.entries.splice(0,trail.entries.length-MAX_ENTRIES);
+      trail.cursor=trail.entries.length-1;
+      history.replaceState({...history.state,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id}},'',currentUrl);
+    }else{
+      const id=makeId();
+      trail={sessionId:trail.sessionId||makeId(),cursor:0,entries:[{id,url:currentUrl,snapshot:null}]};
+      history.replaceState({...history.state,hazzardTrail:{sessionId:trail.sessionId,index:0,id}},'',currentUrl);
+    }
+    persistTrail();
+  }
+  function saveCurrentSnapshot(explicitUrl){
+    if(!trail.entries.length)return null;
+    const entry=trail.entries[trail.cursor];
+    if(!entry)return null;
+    try{
+      const snap=capture?.(explicitUrl||entry.url||location.href);
+      if(snap){
+        entry.snapshot=snap;
+        persistTrail();
+      }
+      return snap||null;
+    }catch{return null;}
+  }
+  function recordTransition(targetUrl,state={},replace=false){
+    const href=typeof targetUrl==='string'?new URL(targetUrl,location.href).href:targetUrl.href;
+    if(!trail.entries.length)ensureInitialEntry();
+    if(replace){
+      const entry=trail.entries[trail.cursor];
+      entry.url=href;
+      if(state?.hazzardSnapshot)entry.snapshot=state.hazzardSnapshot;
+      const nextState={...state,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id:entry.id}};
+      history.replaceState(nextState,'',href);
+      persistTrail();
+      return nextState;
+    }
+    const outgoing=trail.entries[trail.cursor];
+    const snap=saveCurrentSnapshot(outgoing?.url||location.href);
+    if(outgoing){
+      try{
+        history.replaceState({...history.state,hazzardSnapshot:snap||history.state?.hazzardSnapshot||null,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id:outgoing.id}},'');
+      }catch{}
+    }
+    trail.entries=trail.entries.slice(0,trail.cursor+1);
+    const id=makeId();
+    trail.entries.push({id,url:href,snapshot:state?.hazzardSnapshot||null});
+    if(trail.entries.length>MAX_ENTRIES){
+      const drop=trail.entries.length-MAX_ENTRIES;
+      trail.entries.splice(0,drop);
+    }
+    trail.cursor=trail.entries.length-1;
+    const nextState={...state,hazzardPreviousURL:outgoing?.url||location.href,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id}};
+    history.pushState(nextState,'',href);
+    persistTrail();
+    return nextState;
+  }
+  function commitUI(targetUrl,state={},replace=false){
+    return recordTransition(targetUrl,state,replace);
+  }
   const navChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
   function signalBusy(busy){
     try{navChannel?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy});}catch{}
     try{navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy});}catch{}
   }
-  function render(url,state,back=false,force=false){
+  function render(url,state,back=false,force=false,snapshot=null){
     const request=++generation;
     signalBusy(true);
     tail=tail.catch(()=>{}).then(()=>{
-      if(request===generation)return activate(url,state,back,()=>request===generation,force);
+      if(request===generation)return activate(url,state,back,()=>request===generation,force,snapshot);
     }).catch(error=>{
       if(request!==generation)return;
       document.dispatchEvent(new CustomEvent('reader-route-error',{detail:error}));
@@ -41,25 +124,88 @@ window.HazzardRouter=(()=>{
     const host=document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])');
     const exit=host?.querySelector('[data-sim="exit"]');
     if(!exit||url.href===host.dataset.timedExam)return false;
-    if(back)history.pushState({hazzardPreviousURL:url.href},'',host.dataset.timedExam);
+    if(back)history.pushState({...history.state,hazzardPreviousURL:url.href},'',host.dataset.timedExam);
     if(exit.getAttribute('aria-expanded')!=='true')exit.click();
     return true;
+  }
+  function isTransientSheetUrl(href){
+    try{
+      const u=new URL(href,location.href);
+      return u.searchParams.get('panel')==='contents';
+    }catch{return false;}
   }
   function go(href,{replace=false,state={},force=false}={}){
     const url=new URL(href,location.href);
     if(!owns(url)){location.assign(url.href);return;}
     canonical(url);
     if(!activate||askToLeaveExam(url))return tail;
+    if(!replace&&isTransientSheetUrl(location.href)&&!isTransientSheetUrl(url.href))replace=true;
     if(!force&&url.href===location.href)return tail;
+    let activeState=history.state;
     if(url.href!==location.href){
       leave?.();
-      history[replace?'replaceState':'pushState']({...state,hazzardPreviousURL:replace?history.state?.hazzardPreviousURL:location.href},'',url);
+      activeState=recordTransition(url,state,replace);
+    }else if(state&&Object.keys(state).length){
+      activeState=recordTransition(url,{...history.state,...state},true);
     }
-    return render(url,history.state,false,force);
+    return render(url,activeState,false,force,activeState?.hazzardSnapshot||null);
   }
-  function start(onRoute,onLeave){
-    activate=onRoute;leave=onLeave;
-    addEventListener('popstate',()=>{const url=new URL(location.href);if(!askToLeaveExam(url,true))render(url,history.state,true);});
+  function canBack(){
+    if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return false;
+    return trail.cursor>0;
+  }
+  function canForward(){
+    if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return false;
+    return trail.cursor<trail.entries.length-1;
+  }
+  function back(){
+    const host=document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])');
+    if(host){host.querySelector('[data-sim="exit"]')?.click();return;}
+    if(trail.cursor<=0)return;
+    leave?.();
+    saveCurrentSnapshot(trail.entries[trail.cursor]?.url);
+    traversing=true;
+    history.back();
+  }
+  function forward(){
+    if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return;
+    if(trail.cursor>=trail.entries.length-1)return;
+    leave?.();
+    saveCurrentSnapshot(trail.entries[trail.cursor]?.url);
+    traversing=true;
+    history.forward();
+  }
+  function start(onRoute,onLeave,onCapture){
+    activate=onRoute;leave=onLeave;capture=onCapture;
+    ensureInitialEntry();
+    addEventListener('popstate',()=>{
+      const url=new URL(location.href);
+      if(askToLeaveExam(url,true)){traversing=false;return;}
+      if(!traversing&&trail.entries[trail.cursor]){
+        saveCurrentSnapshot(trail.entries[trail.cursor].url);
+      }
+      traversing=false;
+      const ref=history.state?.hazzardTrail;
+      let snap=history.state?.hazzardSnapshot||null;
+      if(ref&&ref.sessionId===trail.sessionId){
+        const idx=trail.entries.findIndex(e=>e.id===ref.id);
+        if(idx>=0){
+          trail.cursor=idx;
+          snap=trail.entries[idx].snapshot||snap;
+        }else if(Number.isInteger(ref.index)&&ref.index>=0&&ref.index<trail.entries.length){
+          trail.cursor=ref.index;
+          snap=trail.entries[ref.index].snapshot||snap;
+        }
+      }else{
+        const matchIdx=trail.entries.findIndex((e,i)=>i!==trail.cursor&&e.url===url.href);
+        if(matchIdx>=0){
+          trail.cursor=matchIdx;
+          snap=trail.entries[matchIdx].snapshot||snap;
+        }
+      }
+      persistTrail();
+      render(url,history.state,true,false,snap);
+    });
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
       if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||
@@ -68,7 +214,8 @@ window.HazzardRouter=(()=>{
       if(!owns(url)||!url.search&&!url.hash)return;
       event.preventDefault();go(url);
     });
-    return render(new URL(location.href),history.state);
+    const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
+    return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length})};
 })();

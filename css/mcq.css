@@ -16,6 +16,8 @@
 .exam-evidence{display:inline-flex;flex-wrap:wrap;gap:3px;max-width:100%;vertical-align:middle;margin:2px 4px;font:600 var(--type-small)/1.25 var(--ui)}
 .exam-evidence a{display:inline-flex;align-items:center;min-height:44px;padding:4px 7px;border:1px solid var(--exam);border-radius:7px;background:var(--exam-soft);color:var(--exam);text-decoration:none;box-sizing:border-box}
 .exam-return{flex:0 0 auto;z-index:5;padding:4px 12px;background:var(--page);border-top:1px solid var(--rule)}
+body:not(.reading-bars-hidden):not(.bottom-bar-hidden) #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
+#readerViewport.has-exam-return>#readerScroll{padding-block-end:calc(16px * var(--fs,1))}
 .exam-return button{min-height:44px;font:600 var(--type-label) var(--ui)}
 .has-exam-return #readerScroll{scroll-padding-top:calc(var(--active-header-height,48px) + 8px)}
 .mcq-jump{margin:5px 0 10px;font:var(--type-label)/1.4 var(--ui)}
@@ -366,3 +368,37 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .nb-short-context { color:var(--muted); font-weight:400; }
 .read-highlight-tip { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 10px; padding:8px 12px; border:1px solid var(--rule); border-radius:8px; background:var(--surface); color:var(--muted); font:500 var(--type-label)/1.4 var(--ui); }
 .read-highlight-tip button { flex:none; min-height:44px; min-width:44px; padding:4px 10px; border:1px solid var(--control); border-radius:7px; background:var(--page); color:var(--ink); font:600 var(--type-small)/1.2 var(--ui); }
+
+/* Direct book/study reading bar and Reference line links inside explanations. */
+.mcq-explanation-reading { display:flex; flex-wrap:wrap; align-items:center; gap:calc(6px * var(--fs,1)); margin:calc(4px * var(--fs,1)) 0 calc(8px * var(--fs,1)); }
+.mcq-ref-pill { display:inline-flex; align-items:center; min-height:calc(44px * var(--fs,1)); box-sizing:border-box; padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1)); border:1px solid var(--accent); border-radius:calc(18px * var(--fs,1)); background:var(--accent-soft); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; }
+.mcq-ref-pill.mcq-ref-study { border-color:var(--control); background:var(--page); color:var(--ink); }
+.mcq-explanation .mcq-ref-bar { display:flex; flex-wrap:wrap; align-items:center; gap:calc(4px * var(--fs,1)) calc(10px * var(--fs,1)); margin-top:calc(8px * var(--fs,1)); padding-top:calc(6px * var(--fs,1)); border-top:1px solid var(--rule); }
+.mcq-explanation .mcq-ref-link { display:inline-flex; align-items:center; min-height:calc(44px * var(--fs,1)); box-sizing:border-box; padding:calc(6px * var(--fs,1)) 0; color:var(--accent); font:600 var(--type-label)/1.4 var(--ui); text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere; }
+.mcq-explanation .mcq-ref-study { display:inline-flex; align-items:center; min-height:calc(44px * var(--fs,1)); box-sizing:border-box; padding:calc(6px * var(--fs,1)) calc(10px * var(--fs,1)); border:1px solid var(--control); border-radius:calc(16px * var(--fs,1)); background:var(--page); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; white-space:nowrap; }
+
+/* Saved-question list inside the bank. */
+.mcq-saved-actions { margin:calc(8px * var(--fs,1)) 0 calc(12px * var(--fs,1)); }
+.mcq-saved-actions button { min-height:calc(44px * var(--fs,1)); width:100%; padding:calc(8px * var(--fs,1)) calc(14px * var(--fs,1)); border:1px solid var(--accent); border-radius:calc(8px * var(--fs,1)); background:var(--accent); color:var(--page); font:650 var(--type-control)/1.3 var(--ui); }
+.mcq-saved-row-actions { display:flex; flex-wrap:wrap; align-items:center; gap:calc(8px * var(--fs,1)); margin-top:calc(4px * var(--fs,1)); }
+
+/* Mock builder keeps Start paper visible above the bottom tabs at Large text. */
+#mcqViewport .mcq-page.mock-builder { padding-top:calc(10px * var(--fs,1)); padding-bottom:0; }
+#mcqViewport .mcq-page.mock-builder:has([data-mcq="start"]) h2 { margin:calc(10px * var(--fs,1)) 0 calc(4px * var(--fs,1)); }
+#mcqViewport .mcq-page.mock-builder .mock-extra { margin:calc(6px * var(--fs,1)) 0; }
+#mcqViewport .mcq-page.mock-builder .mcq-pool-count { margin:calc(6px * var(--fs,1)) 0; }
+.mock-builder-actions { position:sticky; bottom:0; z-index:3; display:flex; flex-wrap:wrap; gap:calc(8px * var(--fs,1)); margin:calc(10px * var(--fs,1)) calc(-1 * var(--gutter,16px)) 0; padding:calc(8px * var(--fs,1)) var(--gutter,16px) calc(10px * var(--fs,1)); background:var(--page); border-top:1px solid var(--rule); }
+#mcqViewport .mcq-page .mock-builder-actions > [data-mcq="start"],
+#mcqViewport .mcq-page .mock-builder-actions > [data-mcq="resume"] { margin-top:0; flex:1 1 auto; min-height:calc(44px * var(--fs,1)); padding:calc(8px * var(--fs,1)) calc(14px * var(--fs,1)); }
+
+.mcq-key-hints { display:none; }
+@media (min-width:900px) {
+  #readerViewport #mcqViewport .mcq-page:has(>.mcq-docked-actions) { padding-block-end:calc(24px * var(--fs,1)); }
+  #readerViewport #mcqViewport .mcq-page > .mcq-docked-actions,
+  #readerViewport #mcqViewport .mcq-docked-actions { position:static; left:auto; width:auto; bottom:auto; margin:calc(12px * var(--fs,1)) 0 calc(4px * var(--fs,1)); padding:calc(8px * var(--fs,1)) 0; border-top:1px solid var(--rule); background:transparent; justify-content:flex-start; flex-wrap:wrap; }
+  #readerViewport #mcqViewport .mcq-docked-actions > button { flex:0 1 auto; min-width:calc(88px * var(--fs,1)); padding:calc(6px * var(--fs,1)) calc(16px * var(--fs,1)); }
+  #readerViewport #mcqViewport .mcq-bank .mcq-docked-actions > [data-mcq="next"] { flex:0 1 auto; min-width:calc(112px * var(--fs,1)); }
+  #readerViewport #mcqViewport .mcq-key-hints { display:block; flex:0 0 100%; margin:calc(4px * var(--fs,1)) 0 0; font:400 var(--type-small)/1.4 var(--ui); color:var(--muted); }
+  .mock-builder-actions { position:static; margin-inline:0; padding-inline:0; background:transparent; }
+  #mcqViewport .mcq-page .mock-builder-actions > button { flex:0 1 auto; min-width:calc(140px * var(--fs,1)); }
+}
