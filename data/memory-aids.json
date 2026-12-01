@@ -608,7 +608,7 @@
           {
             "title": "Neutrophils and Macrophage Efferocytosis (pp. 50–51, Table 3-2)",
             "items": [
-              "Human neutrophils (short in vivo lifespan of about 5 days) show age-related declines across four key functions: chemotaxis (directed migration), phagocytosis and intracellular bacterial killing, neutrophil extracellular trap (NET (neutrophil extracellular traps)) formation, and signal transduction (GM-CSF (granulocyte-macrophage colony-stimulating factor) antiapoptotic signaling and TREM-1 (triggering receptor expressed on myeloid cells-1) signaling for cytokines/ROS).",
+              "Human neutrophils (short in vivo lifespan of about 5 days) show age-related declines across four key functions: chemotaxis (directed migration), phagocytosis and intracellular bacterial killing, neutrophil extracellular trap (NET) formation, and signal transduction (GM-CSF (granulocyte-macrophage colony-stimulating factor) antiapoptotic signaling and TREM-1 (triggering receptor expressed on myeloid cells-1) signaling for cytokines/ROS).",
               "Impaired chemotaxis may delay neutrophil recruitment to infection/wounds and also impair neutrophil egress, potentially prolonging local inflammation.",
               "In a human skin blister model of sterile inflammation, macrophage clearance of apoptotic neutrophils (efferocytosis) was diminished in older adults and associated with elevated macrophage p38 MAP kinase activation; an oral p38 inhibitor restored efferocytosis and inflammatory resolution in vivo."
             ]
@@ -2559,7 +2559,7 @@
             "title": "Herpes zoster vaccination: RZV vs. ZVL (p. 165)",
             "items": [
               "Herpes zoster reactivation carries a 30% lifetime risk and causes significant morbidity from postherpetic neuralgia (PHN) and ophthalmic zoster",
-              "Two-dose recombinant zoster vaccine (RZV (recombinant zoster vaccination)) in adults ≥70 y: 91% efficacy for preventing herpes zoster AND 91% for preventing PHN; ACIP recommends 2-dose RZV for adults ≥50 y, INCLUDING those who previously received live ZVL",
+              "Two-dose recombinant zoster vaccine (RZV) in adults ≥70 y: 91% efficacy for preventing herpes zoster AND 91% for preventing PHN; ACIP recommends 2-dose RZV for adults ≥50 y, INCLUDING those who previously received live ZVL",
               "One-dose live zoster vaccine (ZVL) in adults ≥70 y: 38% efficacy for herpes zoster and 67% for PHN (0.1% vaccine vs. 0.4% control); Hazzard 8e notes ZVL remained recommended in adults ≥60 y at publication",
               "Reactions: local injection-site reactions occur in 9% of RZV recipients vs. 1% of ZVL recipients; serious adverse reactions are rare"
             ]
@@ -3264,7 +3264,7 @@
             "title": "Why a geriatric ED model (pp. 207–208, Figure 15-1)",
             "items": [
               "By 2060 the US population over 65 will more than double and over 85 triple; the rapid single-complaint model of emergency medicine is ineffective for older adults",
-              "Geriatric ED Guidelines (ACEP (American College of Emergency Physicians), AGS, SAEM, 2013) underpin ACEP Geriatric ED Accreditation (GEDA (Geriatric Emergency Department Accreditation), launched 2018, nearly 300 EDs); hospitals must show quality improvement with transdisciplinary coordination; GEDC (Geriatric Emergency Department Collaborative) is a learning network; Silver Book II summarizes acute care of frail older people",
+              "Geriatric ED Guidelines (ACEP (American College of Emergency Physicians), AGS, SAEM, 2013) underpin ACEP Geriatric ED Accreditation (GEDA, launched 2018, nearly 300 EDs); hospitals must show quality improvement with transdisciplinary coordination; GEDC (Geriatric Emergency Department Collaborative) is a learning network; Silver Book II summarizes acute care of frail older people",
               "Physical environment alone is inadequate — staffing, geriatric-focused education and protocols for delirium, falls, frailty and polypharmacy matter more; a hospital-wide catheter policy is not a geriatric protocol unless adapted; a pharmacist in or available to the ED is encouraged"
             ]
           },
@@ -5029,7 +5029,7 @@
           {
             "title": "US Utilization and Nondisclosure (pp. 329–331)",
             "items": [
-              "In the 2012 National Health Interview Survey (NHIS (National Health Interview Surveys)), approximately 30% of US adults aged 65 and older reported using a complementary health approach; although lower than ages 18–44 or 45–64, use among older adults has risen consistently.",
+              "In the 2012 National Health Interview Survey (NHIS), approximately 30% of US adults aged 65 and older reported using a complementary health approach; although lower than ages 18–44 or 45–64, use among older adults has risen consistently.",
               "In 2017, yoga was most popular among all adults, whereas meditation was more common than yoga and chiropractic manipulation among older adults; non-Hispanic White adults reported use more often than Hispanic and non-Hispanic Black adults.",
               "Most common reasons for use among US adults are back and neck pain, joint pain or stiffness, colds, depression, and anxiety; over half believed complementary approaches help when combined with conventional care.",
               "Approximately half of patients using complementary approaches do not disclose use to their clinicians (often because clinicians do not ask or patients doubt clinician knowledge).",
@@ -5914,7 +5914,7 @@
             "items": [
               "Beyond standard GA monitors, patients with reduced ventricular function or severe valve disease often receive a preinduction radial arterial line (beat-to-beat BP detection during induction vasodilation), TEE (Transesophageal echocardiography) after intubation (real-time ventricular/valvular imaging at head of bed without disrupting the sterile field; superior image quality to TTE (transthoracic echocardiography)), and right internal jugular central venous access (introducer for PA catheter in selected CPB cases).",
               "Clinically significant CAD affects an estimated 30% of adults >75 years vs 8% of those <65 years; benefits of CABG over PCI (percutaneous intervention) are less well-defined at >=75 years, and older patients more often have left main/multivessel disease, LV dysfunction, frailty, and cognitive impairment.",
-              "Off-pump CABG (OPCAB (off-pump coronary artery bypass)) avoids CPB and ascending aortic manipulation (potentially better neurologic outcomes): no clear general-population superiority over on-pump CABG, though subgroup analyses suggest improved outcomes in geriatric patients.",
+              "Off-pump CABG (OPCAB) avoids CPB and ascending aortic manipulation (potentially better neurologic outcomes): no clear general-population superiority over on-pump CABG, though subgroup analyses suggest improved outcomes in geriatric patients.",
               "Minimally invasive left-thoracotomy OPCAB has a smaller incision than sternotomy but often produces higher pain scores and requires one-lung ventilation (unsuitable for severe lung disease); hybrid revascularization pairs off-pump LAD grafting with PCI for other high-grade lesions to limit GA time."
             ]
           },
@@ -6866,7 +6866,7 @@
             "title": "Central & Scattered Retinal Disease: AMD & Diabetic Retinopathy (p. 473, Table 33-2)",
             "items": [
               "Four most prevalent age-related causes of visual impairment in the US: macular degeneration, diabetic retinopathy, glaucoma, and cataract (p. 470).",
-              "Age-related macular degeneration (AMD): metamorphopsia (distorted/wavy images), relative scotomas, and dense central scotomas; reduces visual acuity and contrast sensitivity; bilateral central scotomas typically lead to a preferred retinal locus (PRL (preferred retinal locus or loci)) as primary fixation reference.",
+              "Age-related macular degeneration (AMD): metamorphopsia (distorted/wavy images), relative scotomas, and dense central scotomas; reduces visual acuity and contrast sensitivity; bilateral central scotomas typically lead to a preferred retinal locus (PRL) as primary fixation reference.",
               "AMD daily-life impact: difficulty reading print, inability to recognize faces (causing social withdrawal), impaired distance/depth cues affecting safe mobility, and loss of color and contrast sensitivity.",
               "Diabetic retinopathy: macular edema blurs foveal vision; retinal hemorrhages and/or laser treatments produce scattered central, peripheral, and midperipheral scotomas; retinal detachment causes larger field loss; can progress to total blindness.",
               "Diabetic retinopathy distinctive symptoms: fluctuating vision as macular swelling rises/subsides or with bleeding; sudden vision loss after hemorrhage described as smoky vision, a dropped veil, or black/red strings across the field of view."
@@ -7095,7 +7095,7 @@
             "title": "Clinical audiologic tests and threshold definition (pp. 489, 493)",
             "items": [
               "Four most common clinical assessment methods: pure-tone audiometry (frequency-specific thresholds), tympanometry and acoustic (stapedius) reflex (middle-ear integrity), and word recognition scores (both peripheral and central processing).",
-              "Passive sound-evoked tests suitable for infants, incapacitated patients, and animals: auditory brainstem response (ABR (Auditory brain stem response); auditory pathway integrity) and otoacoustic emissions (outer hair cell integrity).",
+              "Passive sound-evoked tests suitable for infants, incapacitated patients, and animals: auditory brainstem response (ABR; auditory pathway integrity) and otoacoustic emissions (outer hair cell integrity).",
               "Subjective screening starts with asking 'Do you have a hearing problem?' or a questionnaire such as the Hearing Handicap Inventory for the Elderly-Short (HHIE-S), followed by quantitative audiometry.",
               "ASHA and the American Academy of Audiology define audiometric hearing loss at a threshold shift of >=25 dB at any frequency between 250 Hz and 8000 Hz (note unilateral loss >=25 dB may go unnoticed if the better ear compensates)."
             ]
@@ -8139,7 +8139,7 @@
             "items": [
               "Laser procedures provide better coagulation and are generally preferable when anticoagulation cannot be stopped",
               "Laser enucleation (HoLEP, ThuLEP): transurethral en-bloc transition-zone excision with bladder morcellation; steep learning curve; similar IPSS/QoL to TURP, lower transfusion risk, likely more durable; handles any gland size and serves as an endoscopic option for large prostates (>80 mL) with outcomes similar to open prostatectomy",
-              "GreenLight photovaporization (PVP (photovaporization of the prostate), 532-nm hemoglobin-absorbed laser): vaporizes tissue so NO specimen remains for pathology; multicenter RCT (n = 269, 24 mo) showed noninferiority to TURP with similar UI and reoperation rates, shorter catheterization and hospital stay; AUA recommends considering PVP for high bleeding risk (heparin, warfarin, clopidogrel, DOACs) due to lower transfusion rates",
+              "GreenLight photovaporization of the prostate (PVP, 532-nm hemoglobin-absorbed laser): vaporizes tissue so NO specimen remains for pathology; multicenter RCT (n = 269, 24 mo) showed noninferiority to TURP with similar UI and reoperation rates, shorter catheterization and hospital stay; AUA recommends considering PVP for high bleeding risk (heparin, warfarin, clopidogrel, DOACs) due to lower transfusion rates",
               "Simple prostatectomy (open, laparoscopic, or robot-assisted): reserved for large/very large glands (>60 mL); open procedures now <5% of benign prostatectomies; RCT of laparoscopic simple prostatectomy vs B-TURP showed similar transfusion, reoperation, UI, and IPSS at 36 months"
             ]
           },
@@ -8147,7 +8147,7 @@
             "title": "Minimally invasive procedures & prevention (pp. 569–570)",
             "items": [
               "Prostatic urethral lift (PUL): transprostatic suture implants widen urethra in office without general anesthesia or tissue removal; vs TURP, TURP gave greater symptom relief (91% vs 73% with ≥30% IPSS drop at 1 y; 6-point greater IPSS drop and better Qmax at 2 y), whereas PUL preserved ejaculation and erectile function (ejaculatory bother improved 40% at 1 y), with similar 2-year harms and reoperation rates; limited long-term data",
-              "Transurethral incision of prostate (TUIP (Transurethral incision of the prostate)): small glands (<30 mL), local anesthesia, shorter operative time and less bleeding than TURP, similar 1-year symptom efficacy, only 8% needed TURP by 2 years in a select series",
+              "Transurethral incision of prostate (TUIP): small glands (<30 mL), local anesthesia, shorter operative time and less bleeding than TURP, similar 1-year symptom efficacy, only 8% needed TURP by 2 years in a select series",
               "TUNA (radiofrequency needle ablation): lower and less durable efficacy than TURP; microwave thermotherapy (TUMT): modest improvement inferior to TURP, sham, and terazosin",
               "Urethral stents: permanent absorbable stents (20%–30% failure; encrustation, pain, infection) and nonabsorbable temporary stents (migration, UTI, stricture, encrustation); reserve only for high-risk recurrent AUR unfit for surgery or unsuitable for indwelling catheter; thermotherapy and urethral stents are NO LONGER recommended for BPH-related LUTS due to lack of efficacy",
               "Prevention: observational data suggest physical activity, diet low in meat/fat and high in vegetables/micronutrients, moderate alcohol, weight loss, glycemic control, and lipid control may help, but NO intervention trials support them"
@@ -12632,7 +12632,7 @@
           {
             "title": "FTLD movement syndromes & FTLD palliative care (pp. 865, 874, Table 57-3)",
             "items": [
-              "FTD–motor neuron disease (FTD-MND (Frontotemporal dementia with motor neuron disease)): rapidly progressive with death typically 3–5 years after onset; variable onset averaging 35–75 years; bvFTD-like cognitive/psychiatric symptoms + upper/lower motor neuron signs (muscle wasting, paraparesis, fasciculations, abnormal reflexes); early bulbar involvement causes dysphagia and pseudobulbar affect (uncontrollable laughing/tearfulness) (p. 874)",
+              "FTD–motor neuron disease (FTD-MND): rapidly progressive with death typically 3–5 years after onset; variable onset averaging 35–75 years; bvFTD-like cognitive/psychiatric symptoms + upper/lower motor neuron signs (muscle wasting, paraparesis, fasciculations, abnormal reflexes); early bulbar involvement causes dysphagia and pseudobulbar affect (uncontrollable laughing/tearfulness) (p. 874)",
               "Progressive supranuclear palsy (PSP): frequently misdiagnosed as PD (Lewy bodies only in a minority); core vertical supranuclear gaze palsy (may not appear early) + early postural instability with falls; early mental/psychomotor slowing, broad executive dysfunction, impaired verbal fluency, apathy/disinhibition, visuospatial deficits, and milder memory impairment than AD (pp. 865, 874)",
               "Corticobasal syndrome (CBS): primary clinical phenotype of corticobasal degeneration (abnormal tau + focal asymmetric frontoparietal atrophy); mean onset early 60s; progressive asymmetric motor signs (tremor, incoordination, rigidity, myoclonus), higher prevalence of alien limb syndrome, unilateral apraxia (most commonly ideomotor; Table 57-3 notes possible procedural impairment), slowed verbal fluency/language and executive deficits, and apathy/personality change/disinhibition/irritability; memory is typically well preserved early per text (p. 874; though may worsen later, and Table 57-3, p. 865, lists early recent memory as \"Variable, may be severe\" and recognition as \"Variable\")",
               "FTLD palliative care: early caregiver education and safety planning for impulsivity (driving, finances, scams); early psychiatry (some evidence SSRIs help behavioral symptoms); early speech-language pathology (communication strategies, augmentative/alternative devices, dysarthria/dysphagia) for PPA, PSP, CBS, and FTD-MND; physical therapy for early motor dysfunction (p. 874)"
@@ -13421,7 +13421,7 @@
           {
             "title": "Clinical course & complications (CASCADE & SPREAD studies)",
             "items": [
-              "Global Deterioration Scale (GDS (Geriatric Depression Scale)) stage 7 features: profound memory deficits (unable to recognize family), minimal verbal ability, unable to ambulate independently, unable to perform any ADLs, and urinary/fecal incontinence",
+              "Global Deterioration Scale (GDS) stage 7 features: profound memory deficits (unable to recognize family), minimal verbal ability, unable to ambulate independently, unable to perform any ADLs, and urinary/fecal incontinence",
               "CASCADE prospective cohort (N=323 nursing home residents, 18 mo): median survival 1.3 years; most common clinical complications were eating problems (86%), febrile episodes (53%), and pneumonia (41%)",
               "Six-month all-cause mortality after suspected pneumonia is 50%; ~50% receive a pneumonia diagnosis in the last 2 weeks of life; >90% of health care proxies state comfort is the primary goal of care"
             ]
@@ -14321,7 +14321,7 @@
               "Stroke is the 5th leading cause of US death and single most important cause of disability; 1 in 6 CVD (cardiovascular disease) deaths, 1 stroke every 40 seconds, 1 death every 4 minutes; ~66% of hospitalized stroke patients are >=65 years and 17% of all strokes occur at age >=85 years (incidence projected to more than double by 2050, largest rise in >=75 years)",
               "Sex pattern: predominance in men aged 60–79 years, while women are slightly more affected at age >=80 years; older adults have worse overall prognosis, yet aggressive reperfusion and secondary prevention have improved outcomes even in those >=85 years",
               "Noncontrast head CT is the hyperacute modality of choice: ~100% sensitive for acute ICH and ~90% sensitive for acute SAH, but much less sensitive for acute ischemia (may not show infarction for 12–14 hours; posterior fossa and superficial cortical infarcts obscured by bone artifact); ASPECTS (Alberta Stroke Program Early CT Score) scores 10 MCA regions (<6 associated with worse prognosis)",
-              "Urgent head-and-neck CTA (CT angiography) is mandatory in the acute phase to identify parent vessel pathology and large-vessel occlusion (LVO (large vessel occlusion)) for mechanical thrombectomy; MRI with DWI (diffusion-weighted imaging) is the gold standard for identifying acute infarcts accurately, and SWI (susceptibility-weighted imaging)/GRE (gradient recalled echo) identifies subacute hemorrhagic infarcts and chronic microbleeds"
+              "Urgent head-and-neck CTA (CT angiography) is mandatory in the acute phase to identify parent vessel pathology and large-vessel occlusion (LVO) for mechanical thrombectomy; MRI with DWI (diffusion-weighted imaging) is the gold standard for identifying acute infarcts accurately, and SWI (susceptibility-weighted imaging)/GRE (gradient recalled echo) identifies subacute hemorrhagic infarcts and chronic microbleeds"
             ]
           },
           {
@@ -14336,7 +14336,7 @@
             "title": "Five ischemic subtypes & mechanisms (pp. 954, 957–962, Table 62-1)",
             "items": [
               "Etiologic distribution: (1) large-artery atherosclerosis 25% (requires >50% lumen stenosis in supplying extra- or intracranial artery), (2) small-vessel lacunar 25%, (3) cardioembolic 20% (up to ~40% in older adults), (4) cryptogenic 25% (up to 30% in p. 962 text), (5) other 5%",
-              "Ethnic predilections: African-Americans have higher rates of lacunar and intracranial atherosclerotic stroke; Asians have higher frequency of intracranial atherosclerosis (ICAD); Caucasians have higher predilection for extracranial atherosclerosis (ECAD (Extracranial atherosclerotic disease))",
+              "Ethnic predilections: African-Americans have higher rates of lacunar and intracranial atherosclerotic stroke; Asians have higher frequency of intracranial atherosclerosis (ICAD); Caucasians have higher predilection for extracranial atherosclerosis (ECAD)",
               "Large-artery predilection sites (4): ICA (internal carotid artery) origin (most common anterior site, posterior wall at CCA (common carotid artery) bifurcation), carotid siphon, MCA stem, and vertebrobasilar junction; mechanisms = artery-to-artery embolism (ulcerated ICA plaque can embolize at 50%–70% stenosis, though less commonly than with severe stenosis, and rarely with lesser narrowing), thrombus propagation, and hypoperfusion (border-zone infarcts when collaterals fail; circle of Willis is incompetent in 70% of population)",
               "Lacunar infarcts: small noncortical lesions up to 1.5–2 cm from occlusion of a single penetrating artery due to mid/distal lipohyalinosis or proximal atherothrombosis at the perforator origin (embolism is less often the cause); multiple recurrent lacunes associate with white matter disease and cognitive decline/dementia",
               "Cardioembolic stroke: sudden deficit peaking soon after onset; wedge-shaped cortical-subcortical infarcts with smaller emboli; AF affects >30 million worldwide, raises stroke risk 3- to 5-fold, rises 5%/year in prevalence after age 65, and accounts for up to 40% of ischemic strokes in the oldest old; Table 62-1 definite sources where anticoagulation is standard (LV (left ventricular)/LA thrombi, rheumatic valve, mechanical valve, AF, nonbacterial thrombotic endocarditis) vs hazardous (bacterial endocarditis, atrial myxoma) vs possible sources (MAC, LV dysfunction/DCM, post-MI, LA spontaneous echo contrast, PFO (Patent foramen ovale), atrial septal aneurysm, valvular strands) and ascending aortic mobile plaque >=4 mm"
@@ -14502,8 +14502,8 @@
             "title": "Carotid stenosis, ICAD & cardioembolic/other prevention (pp. 971–974)",
             "items": [
               "Symptomatic carotid stenosis (NASCET (North American Symptomatic Carotid Endarterectomy Trial)): high benefit from CEA for 70%–99% stenosis; modest benefit for 50%–69% (1.5%/year ARR -> individualize by center surgical risk and withhold if life expectancy <5 years); defer CEA after severe/extensive strokes; for small strokes, early revascularization within 2 weeks is preferable",
-              "CEA vs carotid stenting (CAS (Carotid artery stenting)): EVA-3S and SPACE (>60% symptomatic) showed lower 30-day stroke/MI with CEA; SAPPHIRE (high surgical risk) showed equivalence; CREST (Carotid Revascularization Endarterectomy versus Stent Trial) showed similar 4-year composite outcomes, with higher 30-day stroke in CAS, higher 30-day MI in CEA, and age crossover around 70 years (p = 0.02: CAS better <70 y, CEA better >70 y)",
-              "Asymptomatic carotid stenosis (no ipsilateral stroke/TIA in 6 months): routine revascularization not well established vs modern intensive medical therapy; individualize case by case (Hazzard Ch 81 pp. 1213–1214 historically favors CEA for fit patients with >70%–80% stenosis and >5 y survival; note CREST-2 NEJM 2026 later found CAS, not CEA, improved 4-y outcomes over intensive medical therapy)",
+              "CEA vs carotid stenting (CAS): EVA-3S and SPACE (>60% symptomatic) showed lower 30-day stroke/MI with CEA; SAPPHIRE (high surgical risk) showed equivalence; CREST (Carotid Revascularization Endarterectomy versus Stent Trial) showed similar 4-year composite outcomes, with higher 30-day stroke in CAS, higher 30-day MI in CEA, and age crossover around 70 years (p = 0.02: CAS better <70 y, CEA better >70 y)",
+              "Asymptomatic carotid stenosis (no ipsilateral stroke/TIA in 6 months): routine revascularization not well established vs modern intensive medical therapy; individualize case by case (Hazzard Ch 78 pp. 1213–1214 historically favors CEA for fit patients with >70%–80% stenosis and >5 y survival; note CREST-2 NEJM 2026 later found CAS, not CEA, improved 4-y outcomes over intensive medical therapy)",
               "Symptomatic severe ICAD (>70%, SAMMPRIS (Stenting and Aggressive Medical Management for Preventing Recurrent Stroke in Intracranial Stenosis)): stopped early because Wingspan stenting caused higher stroke/death than intensive medical therapy alone (aspirin 325 mg + clopidogrel 75 mg x90 days, high-dose statin targeting LDL-C <70 mg/dL, tight BP control, lifestyle); warfarin no better than aspirin",
               "Cardioembolic & special causes: nonvalvular AF -> warfarin (INR 2–3) cuts embolism ~70% vs aspirin; DOACs (dabigatran, rivaroxaban, apixaban, edoxaban) noninferior with significantly lower ICH (net therapeutic benefit despite higher GI bleeding); anticoagulation relatively contraindicated in infective endocarditis and LA myxoma; CHF in sinus rhythm with LVEF <35% (WARCEF (Warfarin versus Aspirin in Reduced Cardiac Ejection Fraction)) showed no net warfarin benefit over aspirin; PFO closure trials enrolled age 18–60 with high-risk PFO; CVST (cerebral venous sinus thrombosis) -> early UFH (unfractionated heparin)/LMWH (often even with baseline ICH) then oral anticoagulation 3–6 mo; cervical dissection -> short-term antiplatelet or anticoagulation; GCA -> early glucocorticoids + immunomodulators (e.g., tocilizumab)"
             ]
@@ -14518,7 +14518,7 @@
             ]
           }
         ],
-        "note": "Chapter 62 (p. 973) notes awaiting CREST-2 for asymptomatic carotid stenosis, whereas Chapter 81 (pp. 1213–1214) reflects earlier CEA criteria (>70%–80% stenosis, >5-year life expectancy); CREST-2 (NEJM 2026) later showed stenting, not CEA, added 4-year benefit over intensive medical therapy.",
+        "note": "Chapter 62 (p. 973) notes awaiting CREST-2 for asymptomatic carotid stenosis, whereas Chapter 78 (pp. 1213–1214) reflects earlier CEA criteria (>70%–80% stenosis, >5-year life expectancy); CREST-2 (NEJM 2026) later showed stenting, not CEA, added 4-year benefit over intensive medical therapy.",
         "source": "Hazzard 8e, printed pages 970–975, 978–979",
         "tested": [
           {
@@ -15484,7 +15484,7 @@
             "title": "Age-Related Vulnerability and Antipsychotic Risks (pp. 1027–1028)",
             "items": [
               "Aging lowers total body water and muscle mass while increasing relative adipose tissue (larger volume of distribution and slower elimination), lowers hepatic protein synthesis (more free drug), increases blood-brain barrier permeability, and reduces dopamine synthesis, dopaminergic neurons, and D2 receptor density, increasing extrapyramidal symptoms (EPS) and fall risk.",
-              "No medication from any class is FDA-approved for behavioral and psychological symptoms of dementia (BPSD (behavioral or psychological symptoms of dementia)) including psychosis; the FDA warns of increased cerebrovascular adverse events and mortality in older adults with neurocognitive disorders treated with both atypical and typical antipsychotics.",
+              "No medication from any class is FDA-approved for behavioral and psychological symptoms of dementia (BPSD) including psychosis; the FDA warns of increased cerebrovascular adverse events and mortality in older adults with neurocognitive disorders treated with both atypical and typical antipsychotics.",
               "In a 2-year outpatient study of 332 adults older than 40 comparing aripiprazole, olanzapine, quetiapine, and risperidone, 1-year cumulative metabolic syndrome incidence was 36%, serious and nonserious adverse events occurred in 51%, symptoms did not significantly improve, and over half discontinued within 6 months (52% due to side effects, 26% due to lack of efficacy)."
             ]
           },
@@ -18235,7 +18235,7 @@
               "Prepare with a minimum 5-minute rest seated with feet on the floor, correct cuff size, and proper instrument; NEVER diagnose hypertension from a single elevated reading because BP variability is high in older adults (pp. 1219, 1222)",
               "Overdiagnosis is substantial: up to one-third of patients already taking antihypertensives at SHEP enrollment failed to meet entry BP criteria once medications were withdrawn (p. 1222)",
               "Base diagnosis on the average of a minimum of 9 BP readings obtained across 3 separate office visits, OR on 24-hour ambulatory BP monitoring (ABPM) or home BP monitoring (pp. 1219, 1222)",
-              "Automated office BP (AOBP (automated office blood pressure)) devices record unattended readings over several minutes and average them, avoiding auscultatory limitations (hearing Korotkoff sounds, training requirements, device calibration) (p. 1222)"
+              "Automated office BP (AOBP) devices record unattended readings over several minutes and average them, avoiding auscultatory limitations (hearing Korotkoff sounds, training requirements, device calibration) (p. 1222)"
             ]
           },
           {
@@ -19355,7 +19355,7 @@
             "items": [
               "Physical examination and tests of liver function are unaffected by aging: any abnormality should be evaluated for disease rather than dismissed as normal aging (p. 1302).",
               "Likely diagnoses shift with age (Table 84-4, p. 1302): rectal bleeding shifts from hemorrhoids, IBD, or colonic polyp in younger patients to diverticulosis, vascular ectasia, or colon cancer in older patients (text p. 1301 also cites ischemic colitis); constipation shifts from IBS to an obstructing lesion; anal stricture shifts from IBD to neoplasm or radiation-induced injury.",
-              "Colonoscopy is safe, well tolerated, and relatively high yield even in patients older than 80 years (pp. 1299, 1302). Standard polyethylene glycol-based lavage solutions (PEG-ELS (polyethylene glycol–based lavage solutions)) achieve satisfactory cleansing in >95% of cases; split-dose regimens (part given 6 to 8 hours before the procedure) are recommended.",
+              "Colonoscopy is safe, well tolerated, and relatively high yield even in patients older than 80 years (pp. 1299, 1302). Standard polyethylene glycol-based lavage solutions (PEG-ELS) achieve satisfactory cleansing in >95% of cases; split-dose regimens (part given 6 to 8 hours before the procedure) are recommended.",
               "Sodium phosphate osmotic laxative preparations should NOT be used in older adults because they cause significant fluid shifts, electrolyte abnormalities, phosphate nephropathy, and renal failure (p. 1302).",
               "Sedation for colonoscopy (benzodiazepine plus narcotic, or propofol) requires small incremental doses and close cardiopulmonary monitoring due to increased sensitivity in older adults (p. 1302).",
               "Other modalities (p. 1302): endoscopic ultrasound (usually no sedation) evaluates rectal wall, anal sphincters, and pelvic floor in fecal incontinence and stages rectal malignancy with FNA; wireless capsule endoscopy evaluates obscure GI bleeding/iron-deficiency anemia (commonly angioectasias and ulcers); single-contrast barium enema detects strictures, fistula, obstruction, or diverticulitis whereas double-contrast detects polyps/mucosal lesions; CT colonography matches optical colonoscopy detection rates for polyps >5 mm."
@@ -20045,8 +20045,8 @@
             "items": [
               "Incidental pancreatic cysts appear on 1% of abdominal CTs; ASGE guidelines advise diagnostic evaluation regardless of size using imaging and EUS-FNA for cytology, CEA, and amylase.",
               "Pseudocyst (and congenital/simple cyst): post-pancreatitis, NO malignant potential, inflammatory cells, cyst amylase >250 U/L, cyst CEA <192 ng/mL.",
-              "Serous cystadenoma (SCN (serous cystadenomas)): ~30% of cystic neoplasms, most common in women >70 years; hypodense cysts with central scar, EXTREMELY LOW malignant potential, glycogen-containing cells, cyst amylase <250 U/L, cyst CEA <10 ng/mL.",
-              "Mucinous cystic neoplasm (MCN (mucinous cystic neoplasms)): peripheral calcification, NO duct communication, malignancy risk up to 20%, mucin-producing cells/possible dysplasia, amylase <250 U/L, CEA >192 ng/mL -> surgical resection in fit older patients.",
+              "Serous cystadenoma (SCN): ~30% of cystic neoplasms, most common in women >70 years; hypodense cysts with central scar, EXTREMELY LOW malignant potential, glycogen-containing cells, cyst amylase <250 U/L, cyst CEA <10 ng/mL.",
+              "Mucinous cystic neoplasm (MCN): peripheral calcification, NO duct communication, malignancy risk up to 20%, mucin-producing cells/possible dysplasia, amylase <250 U/L, CEA >192 ng/mL -> surgical resection in fit older patients.",
               "IPMN: irregular, polycystic, COMMUNICATES with pancreatic duct; mucin-producing cells/possible dysplasia, amylase <250 U/L, CEA >192 ng/mL. Malignancy risk is 50% for main-duct IPMN (resect if healthy enough) vs 10% for branch-duct IPMN (resect or serial imaging per guidelines)."
             ]
           }
@@ -23215,7 +23215,7 @@
             "items": [
               "Age ≥50 (90% >60), female-to-male 2:1; incidence 50/100,000/yr (>50 yr), prevalence 600/100,000; GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients (presenting symptom in 25%)",
               "Symmetric neck and proximal limb-girdle aching (≥1 month): shoulder pain (75%–90%) is more common than hip pain (50%–70%); mild symmetric nonerosive polyarthritis (hands, wrists, knees) in one-third; constitutional symptoms in one-third (high fever uncommon); RS3PE-like dorsal hand pitting edema in up to 8%",
-              "Labs: ESR (>40, often up to 100 mm/h) or CRP elevated in ≥80%–90%; normochromic normocytic anemia in two-thirds; abnormal LFTs in up to one-third; RF and ANA negative; CK normal (EMG (Electromyography Electromyogram) shows inflammatory myopathy only on rare occasions)"
+              "Labs: ESR (>40, often up to 100 mm/h) or CRP elevated in ≥80%–90%; normochromic normocytic anemia in two-thirds; abnormal LFTs in up to one-third; RF and ANA negative; CK normal (EMG (electromyography) shows inflammatory myopathy only on rare occasions)"
             ]
           },
           {
@@ -23464,7 +23464,7 @@
               "Subcutaneous nodules, mild and stable pulmonary disease, OR nonalcoholic fatty liver disease without LFT abnormality or fibrosis: methotrexate recommended over alternative [printed: 'alterative' twice] DMARDs (p. 1616)",
               "NYHA class III or IV heart failure (inadequate response to csDMARDs) OR developing HF while on a TNF inhibitor: add or switch to a non-TNF inhibitor bDMARD or tsDMARD (p. 1616)",
               "Lymphoproliferative disorder: rituximab recommended over other DMARDs; persistent hypogammaglobulinemia without infection at target: continue rituximab; hepatitis B infection: prophylactic antiviral therapy recommended over frequent monitoring (p. 1616)",
-              "Serious infection within previous 12 months: add csDMARD over b/tsDMARD if not at target and avoid initiating/escalating glucocorticoids; nontuberculous mycobacterial (NTM (Nontuberculosis mycobacterial)) lung disease: add csDMARD over b/tsDMARD, use lowest possible glucocorticoid dose (discontinue if possible), and prefer abatacept over other b/tsDMARDs (p. 1616)"
+              "Serious infection within previous 12 months: add csDMARD over b/tsDMARD if not at target and avoid initiating/escalating glucocorticoids; nontuberculous mycobacterial (NTM) lung disease: add csDMARD over b/tsDMARD, use lowest possible glucocorticoid dose (discontinue if possible), and prefer abatacept over other b/tsDMARDs (p. 1616)"
             ]
           },
           {
@@ -24136,7 +24136,7 @@
           {
             "title": "Antibiotic & culture stewardship and end-of-life care (pp. 1668, 1670–1671, Fig. 104-2)",
             "items": [
-              "LTC residents — especially those with indwelling devices (urinary catheters, G-tubes) and marked functional impairment — have some of the highest rates of multidrug-resistant organism (MDRO (multidrug resistant organism)) colonization and infection; residing in a higher-antibiotic-use LTC facility increases an individual resident's risk of antibiotic-related adverse events (CDI, non-CDI diarrhea, MDRO colonization/infection, allergic reactions, general adverse drug events) over 2 years even if that resident never received antibiotics (Fig. 104-2, p. 1670)",
+              "LTC residents — especially those with indwelling devices (urinary catheters, G-tubes) and marked functional impairment — have some of the highest rates of multidrug-resistant organism (MDRO) colonization and infection; residing in a higher-antibiotic-use LTC facility increases an individual resident's risk of antibiotic-related adverse events (CDI, non-CDI diarrhea, MDRO colonization/infection, allergic reactions, general adverse drug events) over 2 years even if that resident never received antibiotics (Fig. 104-2, p. 1670)",
               "Culture stewardship (Key Clinical Point 3): almost universally, cultures should NOT be obtained from skin surface swabs (e.g., pressure ulcers) or urine in the presence of a long-term indwelling catheter — they will always be positive, do not correlate with infection, and should NOT guide antibiotic selection; system approaches (e.g., CDC LTC stewardship resources) and preset culture criteria markedly reduce unnecessary antibiotic use (pp. 1668, 1671)",
               "End-of-life care: since 1998, the AMA Council of Ethical and Judicial Affairs has included antibiotics as 'life-sustaining' treatment to address in advance directives; antibiotics may be palliative when symptoms stem from readily reversible infection (e.g., severe, painful oral or esophageal candidiasis), whereas limiting diagnostic testing is prudent when it will not alter longer-term outcomes or symptom relief achievable by other measures (e.g., antipyretics) (p. 1671)"
             ]
@@ -24826,7 +24826,7 @@
               "Adjuvanted recombinant zoster vaccine (RZV; Shingrix) prevents both herpes zoster and PHN; contains two components: recombinant VZV surface glycoprotein E (gE) antigen plus the AS01B adjuvant system (monophosphoryl lipid A [MPL] and QS-21 saponin in a liposomal formulation) that strongly potentiates immunity by enhancing the innate immune response to the antigen (p. 1728)",
               "ZOE-50 (median follow-up 3.2 y) and ZOE-70 (median follow-up 3.7 y) tested 2 doses given 2 months apart in >30,000 immunocompetent community-dwelling older adults: text VE (p. 1728) was 97% (95% CI 89.6–99.3) in ages 50–59 y, 97% (95% CI 90.1–99.7) in ages 60–69 y, and 91% (95% CI 86.8–94.5) pooled in ages ≥70 y; VE was 98% (90.9–99.8) in year 1 and ≥85% (69.0–93.4) over the remaining 3 years in ages ≥70 y (p. 1728)",
               "Figure 107-4 pooled VE prints 97.2% (50–59 y), 96.6% (60–69 y), 91.3% (70–79 y), and 91.4% (80+ y) [sic - cited FDA ZOE-50 table gives 97.2% overall, 96.6% for 50–59 y, and 97.4% for 60–69 y] (p. 1729)",
-              "Secondary frailty-index (FI (frailty index)) analysis of ZOE-50/ZOE-70 showed VE consistently >90% across all frailty strata with robust postdose-2 antibodies: nonfrail (FI ≤0.08) 96% (95% CI 91.6–98.2), prefrail (FI 0.08–0.25) 90% (84.4–94.4), and frail (FI ≥0.25) 90% (75.4–97.0) (p. 1729)"
+              "Secondary frailty-index (FI) analysis of ZOE-50/ZOE-70 showed VE consistently >90% across all frailty strata with robust postdose-2 antibodies: nonfrail (FI ≤0.08) 96% (95% CI 91.6–98.2), prefrail (FI 0.08–0.25) 90% (84.4–94.4), and frail (FI ≥0.25) 90% (75.4–97.0) (p. 1729)"
             ]
           },
           {
