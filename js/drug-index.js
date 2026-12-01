@@ -9,6 +9,7 @@ window.HazzardDrugs = (() => {
     if (className) node.className = className;
     return node;
   };
+  const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
   function counts(passages,questions){
     return passages+(passages===1?' passage':' passages')+' · '+questions+(questions===1?' question':' questions');
   }
@@ -365,7 +366,7 @@ window.HazzardDrugs = (() => {
       if(!data)return;
       clearTimeout(pumpTimer);pumpTimer=0;
       const ticket=++renderTicket;pendingFlush=null;
-      const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
+      const query=HazzardSearchTerms.compile(drugQuery(input.value)),index=query.text?terms():null;
       const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id))));
       const selectedID=new URL(location.href).searchParams.get('drug');
       const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
@@ -448,7 +449,7 @@ window.HazzardDrugs = (() => {
   }
   let lookupNames;
   async function search(query){
-    const match=HazzardSearchTerms.compile(query),{entries}=await load();
+    const match=HazzardSearchTerms.compile(drugQuery(query)),{entries}=await load();
     lookupNames ||= entries.map(entry=>({entry,names:[entry.name,...entry.aliases].map(HazzardSearchTerms.prepare)}));
     return lookupNames.map(({entry,names})=>({entry,rank:Math.min(...names.map(match.rank)),nameRank:match.rank(names[0])}))
       .filter(hit=>Number.isFinite(hit.rank)).sort((a,b)=>a.rank-b.rank||a.nameRank-b.nameRank).slice(0,10).map(hit=>hit.entry);

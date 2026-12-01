@@ -648,7 +648,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <div class="library-search"><input id="chapterSearch" type="search" aria-label="Search chapters, drugs and questions" placeholder="Chapter, title or drug" autocomplete="off"><label class="chapter-sort-field" for="chapterSortSelect">Sort by <select id="chapterSortSelect"><option value="number">Chapter number</option><option value="title">Title A–Z</option><option value="yield">Exam yield</option><option value="recent">Last used</option><option value="weak">Study next</option></select></label><p id="chapterSortStatus" role="status" hidden></p></div>
   <a id="libraryDrugs" class="library-drugs" href="?chapter=drugs">Browse all drugs</a>
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
-  <p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
+  <details id="harrisonResults" class="library-result-group" hidden><summary>Harrison lessons</summary><ul class="rows"></ul></details><p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
 </div>
 </main><div id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom">↓</button></div><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
@@ -675,7 +675,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
   </div>
-  <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="date"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote">Optional. When set, no review is scheduled after it.</p></div>
+  <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="date"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote">Optional. Set an exam date to limit Daily Review and flashcard intervals.</p></div>
 
 
 <div id="readerLinks" hidden></div>
@@ -898,8 +898,8 @@ const orderedChapters=manifestChapters.filter(c=>c.kind==='chapter'||c.studyOnly
   return an&&bn?Number(ax)-Number(bx):an?-1:bn?1:nonNumericRank(ax)-nonNumericRank(bx)||ax.localeCompare(bx);
 });
 // Common Hebrew topic names also used in these chapters’ study pages.
-const excludedSyllabusChapters=new Set(['2','3','4','5','6','34','62']);
-const chapterSearchNames={'42':'שבריריות','43':'נפילות','58':'דליריום','59':'דמנציה','61':'פרקינסון','99':'סוכרת','law':'חוק ישראל ברוקדייל','articles':'מאמרים P005 Beers AA IWG VASCOG'};
+const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
+const chapterSearchNames={'42':'שבריריות','43':'נפילות TUG timed up and go','46':'פצעי לחץ','47':'אי נקיטת שתן urinary incontinence','51':'אוסטאופורוזיס','55':'FIM functional independence measure','76':'אי ספיקת לב','79':'יתר לחץ דם','58':'דליריום CAM confusion assessment method','59':'דמנציה DLB normal pressure hydrocephalus dementia with lewy bodies','61':'פרקינסון','99':'סוכרת','law':'חוק ישראל ברוקדייל','articles':'מאמרים P005 Beers AA IWG VASCOG'};
 for(const entry of orderedChapters){
   const id=String(entry.number),li=document.createElement('li');li.className='library-row';
   const name=document.createElement('a');name.className='chapter-name';name.dataset.chapter=entry.studyOnly?id+'s':id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);const context=document.createElement('span'),label=document.createElement('strong');context.className='chapter-row-context';context.textContent=isSpecialChapter(id)?'':id+' ·';label.className='chapter-row-title';label.textContent=entry.title;name.append(context,label);name.title=entry.title;li.append(name);
@@ -3128,10 +3128,18 @@ function passagePage(ticket,query,order,offset=0){
     passageWorker.postMessage({ticket,query,offset,order,bounds:config.bounds});
   });
 }
+const clinicalAliases = {
+  'פצעי לחץ':'pressure injuries','אי ספיקת לב':'heart failure','יתר לחץ דם':'hypertension',
+  'אי נקיטת שתן':'urinary incontinence','אוסטאופורוזיס':'osteoporosis',
+  cam:'confusion assessment method',tug:'timed up and go',dlb:'dementia with lewy bodies',fim:'functional independence measure'
+};
 async function searchChapters(){
   stopPassageSearch();
-  const ticket=++searchTicket,q=$('#chapterSearch').value.trim().toLowerCase(),status=$('#chapterSearchStatus'),results=$('#chapterResults');
-  const match=HazzardSearchTerms.compile(q),chapterNumber=match.chapter||(/^\d+$/.test(q)?String(Number(q)):null);
+  const ticket=++searchTicket,rawQuery=$('#chapterSearch').value.trim().toLowerCase(),status=$('#chapterSearchStatus'),results=$('#chapterResults');
+  const q=clinicalAliases[HazzardSearchTerms.normalize(rawQuery)] || rawQuery;
+  const lessons=$('#harrisonResults');
+  lessons.hidden=true;lessons.open=false;lessons.lastElementChild.replaceChildren();
+  const match=HazzardSearchTerms.compile(rawQuery),chapterNumber=match.chapter||(/^\d+$/.test(q)?String(Number(q)):null);
   const passageGroup=$('#chapterPassageGroup'),questionGroup=$('#bankSearchGroup');
   results.replaceChildren();results.hidden=!q;status.hidden=!q;$('#bankSearchResults').replaceChildren();
   passageGroup.open=false;questionGroup.open=false;passageGroup.hidden=questionGroup.hidden=true;questionGroup.ontoggle=null;
@@ -3153,11 +3161,11 @@ async function searchChapters(){
     li.hidden=!!q&&(chapterNumber?li.dataset.chapterRow!==chapterNumber:!match.test(li.dataset.search));
     if(!li.hidden)titles++;
   }
-  if(q)status.before(chapterRows);else questionGroup.after(chapterRows);
+  if(q)drugMatches.before(chapterRows);else questionGroup.after(chapterRows);
   $('#noChapters').hidden=true;
   if(!q||chapterNumber){status.hidden=true;if(chapterNumber)$('#noChapters').hidden=titles>0;return;}
   status.textContent='Searching…';
-  const words=HazzardQuestionSearch.normalize(q).split(' ');
+  const words=HazzardQuestionSearch.normalize(rawQuery).split(' ');
   const loadBank=()=>bankSearchIndex().then(rows=>{
     if(ticket!==searchTicket)return {count:0};
     const hits=rows.filter(row=>words.every(word=>row.text.includes(word)));
@@ -3232,9 +3240,17 @@ async function searchChapters(){
     chapterArrived=null;failed=!!loaded.failed?.length;
   }
   passageGroup.hidden=!(total??matched);passageGroup.querySelector('summary').textContent='Book passages ('+(total??matched)+')';
-  const bankResult=await loadBank();if(ticket!==searchTicket)return;
-  status.textContent=[failed?'Some book passages could not be searched.':'',bankResult.failed?'Question search unavailable.':''].filter(Boolean).join(' ');status.hidden=!status.textContent;
-  $('#noChapters').hidden=found>0||titles>0||bankResult.count>0||!drugMatches.hidden;
+  const [bankResult,harrison] = await Promise.all([loadBank(),HazzardLawCards.searchHarrison(q).catch(()=>null)]);
+  if(ticket!==searchTicket)return;
+  for(const hit of harrison || []){
+    const row=document.createElement('li'),link=document.createElement('a'),label=document.createElement('strong'),snippet=document.createElement('small');
+    link.href=hit.href;label.textContent=hit.title;snippet.textContent=hit.text;
+    link.append(label,snippet);row.append(link);lessons.lastElementChild.append(row);
+  }
+  lessons.hidden=!harrison?.length;
+  lessons.firstElementChild.textContent='Harrison lessons ('+(harrison?.length || 0)+')';
+  status.textContent=[failed?'Some book passages could not be searched.':'',bankResult.failed?'Question search unavailable.':'',harrison===null?'Harrison search unavailable.':''].filter(Boolean).join(' ');status.hidden=!status.textContent;
+  $('#noChapters').hidden=found>0||titles>0||bankResult.count>0||!drugMatches.hidden||!lessons.hidden;
 }
 $('#chapterSearch').addEventListener('focus',()=>{
   // Download the indexes while the resident types the first query.
@@ -3626,24 +3642,46 @@ function dismissMarkBar(restoreFocus=false){
 function persistBook(saved){
   writeHighlights(saved);resyncHighlights();
 }
-let pendingNoteSave=null,pendingNoteTimer=0;
-function flushPendingNote(){
-  if(!pendingNoteSave)return;
-  clearTimeout(pendingNoteTimer);pendingNoteTimer=0;
-  const job=pendingNoteSave;pendingNoteSave=null;
+// Unwritten edits belong to this tab. Keep them across navigation while local storage is full.
+const draftSessionKey=HazzardAnswerHighlights.KEY;
+let noteDrafts=new Map(),pendingNoteTimer=0;
+try{noteDrafts=new Map(JSON.parse(sessionStorage.getItem(draftSessionKey)||'[]'));}catch{}
+function stashNoteDrafts(){
   try{
-    if(job.kind==='answer'){
-      HazzardAnswerHighlights.edit(job.id,{note:job.note},job.prior);
-      if(activeMark&&activeMark.kind==='answer'&&activeMark.id===job.id)activeMark.mark=HazzardAnswerHighlights.read().items[job.id];
-    }else{
-      const saved=readHighlights(job.storageKey);
-      if(saved[job.kind]?.[job.id]){
-        Object.assign(saved[job.kind][job.id],{note:job.note,at:Math.max(Date.now(),(saved[job.kind][job.id].at||0)+1)});
+    if(noteDrafts.size)sessionStorage.setItem(draftSessionKey,JSON.stringify([...noteDrafts]));
+    else sessionStorage.removeItem(draftSessionKey);
+  }catch{/* The open tab still holds the drafts for backup. */}
+}
+function applyNoteDraft(store,job){
+  const entry=job.kind==='answer'?store.items?.[job.id]:store[job.kind]?.[job.id];
+  if(!entry||entry.removed)throw Error('The original highlight is unavailable. Your note is still in this tab.');
+  const timestamp=job.kind==='answer'?'updatedAt':'at';
+  entry.note=job.note;entry[timestamp]=Math.max(job.at,(entry[timestamp]||0)+1);
+  return entry;
+}
+function flushPendingNote(){
+  if(!noteDrafts.size)return;
+  clearTimeout(pendingNoteTimer);pendingNoteTimer=0;
+  for(const [key,job] of noteDrafts){
+    try{
+      if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error('Highlight storage needs recovery.');
+      let mark;
+      if(job.kind==='answer'){
+        HazzardAnswerHighlights.edit(job.id,{note:job.note},job.prior);
+        mark=HazzardAnswerHighlights.read().items[job.id];
+      }else{
+        const saved=readHighlights(job.storageKey);
+        mark=applyNoteDraft(saved,job);
         writeHighlights(saved,job.storageKey);
-        if(activeMark&&activeMark.kind===job.kind&&activeMark.id===job.id)activeMark.mark=saved[job.kind][job.id];
       }
+      if(activeMark?.kind===job.kind&&activeMark.id===job.id&&readEditableStore(job.kind,job.id).storageKey===job.storageKey)activeMark.mark=mark;
+      noteDrafts.delete(key);
+    }catch(e){
+      highlightSaveFailed=true;updateStorageNotice();
+      flash('Note pending. Free space, then leave the note to retry, or back up the notebook.',6000);
     }
-  }catch(e){highlightSaveFailed=true;updateStorageNotice();flash(e.message,6000);}
+  }
+  stashNoteDrafts();
 }
 addEventListener('pagehide',flushPendingNote);
 addEventListener('freeze',flushPendingNote);
@@ -3706,7 +3744,9 @@ function showMark(kind,id,mark){
   $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));$('#pointChip').title=mark.number?'Remove this point number':'Number in reading order';
   $('#pointRestart').hidden=!mark.number;
   selectInk(mark.colour);
-  if(noteField.value!==(mark.note||''))noteField.value=mark.note||'';
+  const draft=noteDrafts.get([readEditableStore(kind,id).storageKey,kind,id].join('|'));
+  const note=draft?.note ?? mark.note ?? '';
+  if(noteField.value!==note)noteField.value=note;
   positionMarkBar();requestAnimationFrame(positionMarkBar);
 }
 const overlappingMarks=document.createElement('select');overlappingMarks.hidden=true;overlappingMarks.setAttribute('aria-label','Choose a highlight here');
@@ -3763,16 +3803,10 @@ function modifyMark(fields){
     const {kind,id,mark}=activeMark;
     if(undoAction&&fields&&!Object.hasOwn(fields,'colour'))clearMarkUndo();
     if(noteOnly){
-      if(kind==='answer'){
-        const prior=pendingNoteSave?.kind==='answer'&&pendingNoteSave.id===id?pendingNoteSave.prior:structuredClone(mark);
-        activeMark.mark={...mark,note:fields.note};
-        pendingNoteSave={kind,id,note:fields.note,prior};
-      }else{
-        const {storageKey:targetKey}=readEditableStore(kind,id);
-        if(HazzardStorage.blockedKeys().includes(targetKey))throw Error('This highlight changed. Reopen it to edit.');
-        activeMark.mark={...mark,note:fields.note};
-        pendingNoteSave={kind,id,note:fields.note,storageKey:targetKey};
-      }
+      const {storageKey}=readEditableStore(kind,id),key=[storageKey,kind,id].join('|');
+      const prior=noteDrafts.get(key)?.prior || structuredClone(mark);
+      noteDrafts.set(key,{kind,id,storageKey,note:fields.note,prior,at:Date.now()});
+      activeMark.mark={...mark,note:fields.note};
       clearTimeout(pendingNoteTimer);pendingNoteTimer=setTimeout(flushPendingNote,200);
       return;
     }
@@ -4926,6 +4960,10 @@ function validDeviceFileValue(key,raw){
 function downloadableNotebook(){
   const file=captureNotebook();
   for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
+  for(const job of noteDrafts.values()){
+    const store=JSON.parse(file.storage[job.storageKey]);
+    applyNoteDraft(store,job);file.storage[job.storageKey]=JSON.stringify(store);
+  }
   return file;
 }
 function captureNotebook(){
@@ -4955,6 +4993,7 @@ function notebookStatus(message){if(!panel.open||panel.dataset.currentPane!=='to
 $('#backupNotebook').onclick=()=>{
   try{
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
+    flushPendingNote();
     const file=downloadableNotebook(),backupAt=String(Date.now());
     file.storage[LAST_BACKUP_KEY]=backupAt;
     const url=URL.createObjectURL(new Blob([JSON.stringify(file,null,2)],{type:'application/json'})),link=document.createElement('a');

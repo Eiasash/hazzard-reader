@@ -198,13 +198,14 @@ window.HazzardFlashcards = (() => {
       const todayStr=HazzardReview.day();
       const rawKnowDue=HazzardReview.plus(todayStr,HazzardReview.STEPS[knownStep]);
       const cappedKnowDue=window.HazzardPlan?HazzardPlan.capDue(rawKnowDue,todayStr):rawKnowDue;
-      const knowDays=window.HazzardPlan?Math.max(1,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
-      pane.querySelector('[data-flash-grade="know"]').textContent='Know · '+(knowDays===1?'tomorrow':knowDays+' days');
-      pane.querySelector('[data-flash-grade="again"]').textContent='Again · tomorrow';
+      const knowDays=window.HazzardPlan?Math.max(0,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
+      pane.querySelector('[data-flash-grade="know"]').textContent='Know · '+(knowDays===0?'done for today':knowDays===1?'tomorrow':knowDays+' days');
+      pane.querySelector('[data-flash-grade="again"]').textContent=knowDays===0?'Again · done for today':'Again · tomorrow';
       const grade = saved === 'again' ? ' · Again' : saved === 'know' ? ' · Know' : '';
       const rank = session.missed?.[card.id];
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
-      element('flashcardCount').textContent = 'Chapter ' + card.chapter + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
+      const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
+      element('flashcardCount').textContent = 'Chapter ' + card.chapter + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
       question.textContent = card.front;
       const [printed,...practice]=card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
       const back=element('flashcardBack');back.replaceChildren();
@@ -341,7 +342,7 @@ window.HazzardFlashcards = (() => {
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
         const dayStr=HazzardReview.day(at);
         const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
-        const due=value==='again'||!window.HazzardPlan?rawDue:HazzardPlan.capDue(rawDue,dayStr);
+        const due=window.HazzardPlan?HazzardPlan.capDue(rawDue,dayStr):rawDue;
         HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{grade:value,at,step,due}}})));refreshDue();
         return {id, position: active.position, label: gradeLabel, prior, writtenAt: at};
       };

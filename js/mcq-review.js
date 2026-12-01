@@ -37,6 +37,8 @@ window.HazzardReview = (() => {
     if(!dueStr||!window.HazzardPlan)return dueStr;
     const exam=HazzardPlan.examDate();
     if(!exam||exam<today)return dueStr;
+    // A grade on the exam day completes today's review; do not immediately offer it again.
+    if(exam===today && atStamp>0 && day(atStamp)===today)return plus(today,1);
     const last=plus(exam,-2);
     if(dueStr<=last)return dueStr;
     const origin=atStamp>0?day(atStamp):null;
@@ -56,12 +58,19 @@ window.HazzardReview = (() => {
   function result(previous,{correct,unsure,review=false},now=Date.now()){
     const counts=review||isDue(previous,day(now));
     const r={...scheduled(previous||blank()),unsure,at:Math.max(now,(previous?.at||0)+1)};
-    if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
+    if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
     // With an exam date set, a longer interval stops just before the exam.
     if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
     return r;
   }
-  function set(id,value){const v=read();id=HazzardMCQ.currentId(id);v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};return write(v);}
+  function set(id,value,batchAnswer=null){
+    const v=read();id=HazzardMCQ.currentId(id);
+    v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};
+    if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id)){
+      v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
+    }
+    return write(v);
+  }
   // An older notebook can display its first review day before opening a review.
   function initialQueue(v, all, answers, now=Date.now()){
     if(v.seed)return v;
@@ -103,7 +112,17 @@ window.HazzardReview = (() => {
   }
   function nextBatch(all, official=false){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
-    return {scope,day:today,ids:dueIds.slice(0,dailySize()),totalDue:dueIds.length,position:0,answers:{}};
+    const size=dailySize(), yesterday=plus(today,-1), review=read();
+    const answers=HazzardMCQ.readStore().answers, byId=new Map(all.map(q=>[q.id,q]));
+    const fresh=dueIds.filter(id=>{
+      const r=review.items[id], a=answers[id];
+      return r && day(r.at)===yesterday && (r.unsure || (a?.checked && !byId.get(id)?.accepted?.includes(a.selected)));
+    });
+    // Leave a place for an older due item even on a day with a full batch of new misses.
+    const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
+    const selected=new Set(priority);
+    const ids=priority.concat(dueIds.filter(id=>!selected.has(id))).slice(0,size);
+    return {scope,day:today,ids,totalDue:dueIds.length,position:0,answers:{}};
   }
   function todayBatch(all, official=false){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';

@@ -69,7 +69,8 @@ window.HazzardPlan = (() => {
   }
   // Review dates land no later than two days before the exam, never before tomorrow.
   function capDue(due, today) {
-    const exam = examDate(); if (!exam || typeof due !== 'string' || exam <= today) return due;
+    const exam = examDate(); if (!exam || typeof due !== 'string' || exam < today) return due;
+    if (exam === today) return exam;
     const last = HazzardReview.plus(exam, -2), tomorrow = HazzardReview.plus(today, 1);
     if (due <= last) return due;
     return last > tomorrow ? last : tomorrow;
@@ -109,7 +110,7 @@ window.HazzardPlan = (() => {
     const value = examDate() || '', left = daysLeft();
     if (document.activeElement !== input) input.value = value;
     clear.hidden = !value;
-    note.textContent = !value ? 'Optional. When set, no review is scheduled after it.' : left === 0 ? 'Exam is today.' : left !== null ? left + (left === 1 ? ' day' : ' days') + ' left. No review is scheduled after this date.' : 'This date has passed. Reviews follow their normal intervals.';
+    note.textContent = (value ? left === null ? 'Exam date has passed. ' : left === 0 ? 'Exam is today. ' : left + (left === 1 ? ' day left. ' : ' days left. ') : 'Optional. ') + 'Daily Review and flashcards aim to finish two days before the exam. Nearer the exam, the next review is tomorrow or exam day, whichever comes first. An exam-day grade finishes that item for the day. Normal intervals resume after the exam.';
   }
   addEventListener('DOMContentLoaded', () => {
     const input = document.getElementById('examDateInput'); if (!input) return;

@@ -314,5 +314,23 @@ window.HazzardLawCards = (() => {
   }
 
 
-  return {decorate, questionLinks, isolateLocators, bulletAliases, matchesClinicalText};
+  let harrisonIndex;
+  async function searchHarrison(query) {
+    if (!harrisonIndex) {
+      const {cards} = await read();
+      harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
+        const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
+        return {title:card.studyTitle || card.title, href:sourceURL(card.id, true),
+          passages:[card.title,...bullets].map(text => ({text, words:HazzardSearchTerms.normalize(text)}))};
+      });
+    }
+    const phrase = HazzardSearchTerms.normalize(query);
+    if (!phrase) return [];
+    return harrisonIndex.flatMap(card => {
+      const passage = card.passages.find(p => (' ' + p.words + ' ').includes(' ' + phrase + ' '));
+      return passage ? [{title:card.title, href:card.href, text:passage.text}] : [];
+    });
+  }
+
+  return {searchHarrison, decorate, questionLinks, isolateLocators, bulletAliases, matchesClinicalText};
 })();
