@@ -91,6 +91,12 @@ Ask separately about pain and denture use after transition to a facility. A staf
 
 Use the same functional approach when choosing how extensive a periodontal plan should be. Healing may take longer in an older patient, but favorable long-term results are possible. The condition of the supporting tissues, medical illness, smoking, capacity for daily cleaning and the value of the tooth in chewing matter more than a chronological cutoff. Discuss whether retaining or extracting a tooth would improve the specific problem the patient raised, and how the surviving or replacement teeth will be maintained after treatment (p456–457).
 
+### Bullous pemphigoid and mucous membrane pemphigoid
+
+In an older adult, intense itching and tense blisters on raised, urticarial skin suggest **bullous pemphigoid**. The split beneath the epidermis leaves a sturdy blister roof. Look in the mouth for erosions, even when most lesions are on the skin. Eye involvement has been reported and is rare. When erosions predominantly affect the mouth or conjunctiva, consider **mucous membrane pemphigoid**, which can scar the conjunctiva and impair vision.
+
+Source: Harrison 21e, chapter 59, pp401–404. Ocular involvement in bullous pemphigoid: [Kridin and Bergman, JAMA Dermatology](https://doi.org/10.1001/jamadermatol.2018.5049). Tested: [June 2022 Q100](?chapter=bank&q=mcq-b53c26359f2994f24955cccd) and [September 2024 Q69](?chapter=bank&q=mcq-2035d983cbbeddc401646b0e).
+
 ### Applying the examination in community and institutional care
 
 Begin with good illumination and removal of an appliance. Inspect the lips and corners of the mouth, retract the cheeks, and examine gums, remaining teeth and visible roots. Ask the patient to protrude and move the tongue so that the sides, undersurface and floor can be seen. Inspect the hard and soft palate and uvula. Record the site, approximate extent, color, tenderness and relation to dental or prosthetic surfaces of a lesion for referral. Note a broken or loose tooth, purulent focus, swelling or abscess. Communicate urgent concerns directly and state what the patient can or cannot eat or tolerate while waiting for definitive care (p465).

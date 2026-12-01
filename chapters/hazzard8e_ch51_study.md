@@ -144,7 +144,7 @@ Hazzard limits **teriparatide and abaloparatide to 2 years** because animal stud
 
 New thigh or groin pain after several years of bisphosphonate exposure warrants femur radiographs for a possible incomplete atypical femoral fracture. Look for a transverse or short oblique lesion of the lateral cortex in the subtrochanteric region or shaft, sometimes with local cortical thickening. Symptoms can precede a complete fracture. If plain films are unrevealing and suspicion persists, MRI may identify a stress injury. The absolute risk is low compared with the number of usual fragility fractures prevented (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
-**AFF (atypical femoral fracture)**: **3.2–50 per 100,000** person-years on bisphosphonates; **>100 per 100,000** with long-term use (<a href="?chapter=51#p777">p777</a>). Hazzard states that **fracture precedes pain in most cases**. New groin or thigh pain warrants femur radiographs for an atypical femoral fracture; a bone scan or MRI may be needed (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
+**AFF (atypical femoral fracture)**: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>). Hazzard states that **fracture precedes pain in most cases**. New groin or thigh pain warrants femur radiographs for an atypical femoral fracture; a bone scan or MRI may be needed (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
 > **Current practice: Prodromal thigh pain.** FDA bisphosphonate labeling notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture. [Alendronate prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d).
 
@@ -178,7 +178,7 @@ A SARC-F score ≥ 4 (out of 10) is predictive; SARC-F assesses Strength, Assist
 
 - Glucocorticoids: bone loss typically in the first **6 months**, usually with **≥7.5 mg/d** for longer than **3 months** (<a href="?chapter=51#p769">p769</a>).
 
-- Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; **>100 per 100,000** with long-term use (<a href="?chapter=51#p777">p777</a>).
+- Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>).
 
 ## Israeli context
 

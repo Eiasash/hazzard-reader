@@ -15,6 +15,8 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Anti-CCP (anticyclic citrullinated peptide): **70–78%** sensitive, **88–96%** specific for RA — more specific than IgM (immunoglobulin M) RF, and unlike RF does not rise with normal aging (p1608)
 - Anti-CCP antibodies are as sensitive (**70%–78%**) as IgM RF in early and fully established disease, and more specific (p1608)
 
+- A synovial white-cell count above **2,000/µL** suggests inflammatory or infectious arthritis ([p783](?chapter=52#p783)). Chapter 101 prints 2,000–20,000/mL, equivalent to only 2–20/µL ([p1608](?chapter=101#p1608)).
+
 ## RA — epidemiology
 
 - US/Western prevalence **~0.8%**; **0.2–0.3%** China/Japan/Greece/Africa; up to **7%** in some American-Indian/Alaska Native populations (p1608)
@@ -99,7 +101,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - **Hypertrophic osteoarthropathy** = most common malignancy-associated rheumatic syndrome, almost always from metastatic **lung cancer** in the Western world (p1625)
 - Methotrexate-associated lymphoma: **~50%** harbor EBV (Epstein-Barr virus) genome, often regresses on drug cessation (p1626)
-- Azathioprine or cyclosporin A in RA → **2×** lymphoma risk; renal transplant on cyclosporin A → **50-fold** increased NHL (non-Hodgkin lymphoma) risk (p1626)
+- RA patients taking azathioprine or cyclosporin A had **twice** the lymphoma risk of controls with RA. Non-Hodgkin lymphoma incidence was **50-fold** higher in renal transplant recipients, particularly those receiving cyclosporin A (p1626)
 - Aromatase inhibitors: as many as **half** of women get subjective joint achiness or pain, rarely frank arthritis (p1626–1627)
 
 ## COVID-19 and rheumatic disease (Table 101-11)

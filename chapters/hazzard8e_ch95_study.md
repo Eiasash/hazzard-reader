@@ -19,7 +19,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 
 <span data-exam-ids="mcq-c0958b48b6b8fb43106b759b" data-reader-metadata="exam"></span>
 
-**Two patients with similar marrow findings may have different outcomes.** MDS causes ineffective blood production and can progress to AML (acute myeloid leukemia). Marrow blasts and cytogenetic abnormalities help estimate the risk posed by the clone. The Clinical Frailty Scale adds information about overall survival. Among older adults treated nonintensively for MDS or AML, needing help with basic activities of daily living was independently associated with shorter survival. Splenic enlargement is not a prognostic variable in MDS. Separate these patient-level predictors from the variables that actually earn points in the marrow score (pp. 1483–1485, Tables 95-1 and 95-3).
+**Two patients with similar marrow findings may have different outcomes.** MDS causes ineffective blood production and can progress to AML (acute myeloid leukemia). Marrow blasts and cytogenetic abnormalities help estimate the risk posed by the clone. The Clinical Frailty Scale adds information about overall survival: choose one of nine grades ([Figure 8-2, p124](?chapter=8#book-figure-8-2)); Table 95-3 prints “9-item.” Among older adults treated nonintensively for MDS or AML, needing help with basic activities of daily living was independently associated with shorter survival. Splenic enlargement is not a prognostic variable in MDS. Separate these patient-level predictors from the variables that actually earn points in the marrow score (pp. 1483–1485, Tables 95-1 and 95-3).
 
 <span data-exam-ids="mcq-834756aabc08598d8f45a7f5" data-reader-metadata="exam"></span>
 

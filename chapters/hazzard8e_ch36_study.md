@@ -169,7 +169,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **12. What distinction does the book make about systemic hormone use after 65?**
 
-<details><summary>Answer</summary>It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. See the separate current-practice qualification above (p540).</details>
+<details><summary>Answer</summary>It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment.</details>
 
 **13. When may prolapse be observed?**
 

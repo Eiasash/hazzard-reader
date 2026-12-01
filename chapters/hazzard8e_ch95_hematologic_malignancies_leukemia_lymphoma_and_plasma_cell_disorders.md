@@ -94,6 +94,8 @@ Patients in the higher-risk IPSS categories are more likely to experience morbid
 
 *Table 95-3, printed p. 1485.*
 
+*[sic — the book’s own [Figure 8-2, p124](?chapter=8#book-figure-8-2), gives nine grades; the clinician selects one.]*
+
 <a id="p1486"></a>**[p. 1486]**
 
 ![Table 95-4](hazzard8e_ch95_table-95-4_p1486.webp)
