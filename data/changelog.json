@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v380",
+      "date": "2026-12-01",
+      "changes": [
+        "Rewrote the Chapter 55 Cram line on cardiac rehabilitation so each mortality figure says which group and time point it belongs to."
+      ]
+    },
+    {
       "version": "v379",
       "date": "2026-12-01",
       "changes": [
