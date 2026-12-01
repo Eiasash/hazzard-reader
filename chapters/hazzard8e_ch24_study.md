@@ -19,7 +19,7 @@ Study summary of Chapter 24; the book and the full chapter are the reference.
 - For melatonin, the book describes starting **0.3 to 2 mg** of immediate-release melatonin **1 hour** before bedtime, while noting that evidence on long-term adverse effects is limited (p336).
 - For valerian, the chapter describes **300 to 900 mg** of standardized extract before bedtime. Any effect may take weeks, studies conflict, and severe liver disease warrants caution (p336–337).
 - Black cohosh has been studied as Remifemin **20 mg once or twice daily**, with heterogeneous evidence, uncertain long-term safety, and a caution when estrogen is contraindicated (p337).
-- Saw palmetto is typically studied at **160 mg twice daily**, with formulation-dependent, conflicting results and usually mild adverse effects (p337).
+- Saw palmetto is usually dosed at **160 mg twice daily**, with formulation-dependent, conflicting results and usually mild adverse effects (p337).
 
 **Movement and manual approaches**
 - Tai chi reduces falls in meta-analyses, while yoga and meditation may help selected physical and psychological outcomes, with variable evidence (p338–340).

@@ -152,9 +152,62 @@ window.HazzardSections = (() => {
     });
   }
 
+  // Sub-sections and the Cram card titles fold under their parent row. Closed by default,
+  // except the group holding the current section; the reader's own choices are kept in
+  // this chapter's place record (hazzard-place-v1) beside the page's other disclosures.
+  const PLACE_KEY = 'hazzard-place-v1';
+  let groupChapter = '', groupOpen = new Set(), groupClosed = new Set(), activeGroupKey = null;
+  const groupKey = row => row.heading.matches('#chapter-cram > summary,#memory-aids > summary') ? 'cram' : 'sec:' + row.title.replace(/\s+/g, ' ').trim().slice(0, 48);
+  function readPlaces() { try { const v = JSON.parse(localStorage.getItem(PLACE_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch { return null; } }
+  function loadGroupState(chapter) {
+    groupChapter = chapter; activeGroupKey = null;
+    const p = readPlaces()?.chapters?.[chapter];
+    groupOpen = new Set(Array.isArray(p?.sheetOpen) ? p.sheetOpen : []);
+    groupClosed = new Set(Array.isArray(p?.sheetClosed) ? p.sheetClosed : []);
+  }
+  function groupPlaceFields(chapter) {
+    if (chapter !== groupChapter) return {};
+    return {...(groupOpen.size ? {sheetOpen: [...groupOpen]} : {}), ...(groupClosed.size ? {sheetClosed: [...groupClosed]} : {})};
+  }
+  function saveGroupState() {
+    const all = readPlaces(), entry = all?.chapters?.[groupChapter];
+    if (!entry) return; // the next place save carries the choice (placeFields)
+    delete entry.sheetOpen; delete entry.sheetClosed;
+    Object.assign(entry, groupPlaceFields(groupChapter));
+    try { (window.HazzardStorage?.setItem || localStorage.setItem.bind(localStorage))(PLACE_KEY, JSON.stringify(all)); } catch {}
+  }
+  function setGroupOpen(group, open) {
+    group.classList.toggle('is-open', open);
+    group.querySelector(':scope > .section-group-head > .section-group-toggle')?.setAttribute('aria-expanded', String(open));
+    const main = group.querySelector(':scope > .section-group-head > [data-group-toggle]');
+    if (main) main.setAttribute('aria-expanded', String(open));
+    const kids = group.querySelector(':scope > .section-group-children');
+    if (kids) kids.hidden = !open;
+  }
+  function applyGroups(root) {
+    for (const group of root?.querySelectorAll('.section-group') || []) {
+      const key = group.dataset.groupKey;
+      setGroupOpen(group, groupOpen.has(key) || (key === activeGroupKey && !groupClosed.has(key)));
+    }
+  }
+  function toggleGroup(event) {
+    const btn = event.target.closest('.section-group-toggle,[data-group-toggle]');
+    if (!btn) return;
+    const group = btn.closest('.section-group'), key = group?.dataset.groupKey;
+    if (!key) return;
+    event.preventDefault();
+    const open = !group.classList.contains('is-open');
+    if (open) { groupOpen.add(key); groupClosed.delete(key); } else { groupClosed.add(key); groupOpen.delete(key); }
+    saveGroupState();
+    for (const root of document.querySelectorAll('.section-picker-list,#readerSectionOutline > ul')) {
+      for (const g of root.querySelectorAll('.section-group')) if (g.dataset.groupKey === key) setGroupOpen(g, open);
+    }
+  }
+
   function makeList(rows, existing = new Map(), copyLang = '') {
-    const list = document.createDocumentFragment();
+    const flat = document.createDocumentFragment();
     const chapterTitle=rows.find(row=>row.heading.tagName==='H1');
+    const items = [];
     for (const row of rows) {
       if(row===chapterTitle){existing.get(row.heading.id)?.remove();continue;}
       const item = existing.get(row.heading.id) || document.createElement('li');
@@ -173,10 +226,38 @@ window.HazzardSections = (() => {
       button.replaceChildren(name, count);
       item.className = row.level > 2 ? 'section-nested' : '';
       item.replaceChildren(button);
-      list.append(item);
+      items.push({row, item, button});
       row.counts.push(count);
     }
-    return list;
+    for (let i = 0; i < items.length; i++) {
+      const {row, item, button} = items[i];
+      const kids = [];
+      if (row.level <= 2) while (i + 1 < items.length && items[i + 1].row.level > 2) kids.push(items[++i]);
+      if (!kids.length) { flat.append(item); continue; }
+      const key = groupKey(row), cram = key === 'cram';
+      const head = document.createElement('div'), toggle = document.createElement('button'), nested = document.createElement('ul');
+      head.className = 'section-group-head';
+      toggle.type = 'button';
+      toggle.className = 'section-group-toggle';
+      toggle.setAttribute('aria-label', (cram ? 'Cram cards' : 'Sub-sections') + ' of ' + row.title);
+      if (cram) {
+        // The Cram group is one row that opens to its card titles.
+        delete button.dataset.jump;
+        button.dataset.groupToggle = '';
+        toggle.tabIndex = -1;
+        toggle.setAttribute('aria-hidden', 'true');
+      }
+      nested.className = 'section-group-children';
+      nested.dir = item.dir;
+      for (const kid of kids) nested.append(kid.item);
+      head.append(toggle, button);
+      item.className = 'section-group';
+      item.dataset.groupKey = key;
+      item.replaceChildren(head, nested);
+      flat.append(item);
+      setGroupOpen(item, false);
+    }
+    return flat;
   }
 
   async function officialCounts(copy, chapter, rows) {
@@ -453,9 +534,11 @@ window.HazzardSections = (() => {
       if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
     }
     const {bar: chapterBar, syncActive: syncChapterBar} = buildChapterBar(copy, chapter);
+    loadGroupState(chapter);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     picker.append(makeList(rows, existing, copy.lang));
+    picker.addEventListener('click', toggleGroup);
     pane.prepend(chapterBar);
     list.before(picker);
 
@@ -486,13 +569,24 @@ window.HazzardSections = (() => {
     let frame=0,cachedOffsets=null,cachedViewHeight=0,activeHeadingId=null;
     function markActiveButtons(headingId) {
       activeHeadingId = headingId;
+      let groupNow = null;
       for (const btn of picker.querySelectorAll('.reader-section-link')) {
         const isCurrent = !!headingId && btn.dataset.jump === headingId;
         btn.classList.toggle('is-active', isCurrent);
-        if (isCurrent) btn.setAttribute('aria-current', 'location');
+        if (isCurrent) {
+          btn.setAttribute('aria-current', 'location');
+          const group = btn.closest('.section-group');
+          // Cram stays closed unless one of its cards is the current place.
+          groupNow = group && !(group.dataset.groupKey === 'cram' && btn.closest('.section-group-head')) ? group.dataset.groupKey : null;
+        }
         else btn.removeAttribute('aria-current');
       }
+      const groupChanged = groupNow !== activeGroupKey;
+      activeGroupKey = groupNow;
       const outline = document.getElementById('readerSectionOutline');
+      if (outline && groupChanged && groupNow && !groupClosed.has(groupNow)) {
+        for (const g of outline.querySelectorAll('.section-group')) if (g.dataset.groupKey === groupNow) setGroupOpen(g, true);
+      }
       if (outline) {
         let activeOutlineBtn = null;
         for (const btn of outline.querySelectorAll('.reader-section-link')) {
@@ -566,6 +660,7 @@ window.HazzardSections = (() => {
             allChaptersWrap.before(recentSection);
           }
           markActiveButtons(activeHeadingId);
+          applyGroups(picker);
           requestAnimationFrame(() => {
             const activeBtn = picker.querySelector('.reader-section-link.is-active');
             if (activeBtn) activeBtn.scrollIntoView({block: 'nearest'});
@@ -588,6 +683,7 @@ window.HazzardSections = (() => {
       label.textContent = 'Sections';
       outline.setAttribute('aria-labelledby', label.id);
       links.append(makeList(rows, new Map(), copy.lang));
+      links.addEventListener('click', toggleGroup);
       const infoSrc = document.getElementById('chapterInfoButton');
       const outlineInfo = document.createElement('button');
       outlineInfo.type = 'button';
@@ -635,5 +731,5 @@ window.HazzardSections = (() => {
       }
     }
   }
-  return {loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
+  return {loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump,placeFields:groupPlaceFields};
 })();

@@ -674,7 +674,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v387</small>
+  <small id="settingsVersion">Version v388</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -3923,12 +3923,133 @@ function resolveRangeInIndex(m,ix,chapterId,units,aliases){
     }
   }
   if(best>=0&&!ambiguous)return {start:best,end:best+length,relocated:false};
-  return resolveRangeFallback(m,ix);
+  return resolveRangeFallback(m,ix)||resolveRangeBySentence(m,ix,units);
+}
+// Last resort when a rewrite removed the exact quote: the sentence (or two adjacent
+// sentences) with the best word overlap that still holds every number of the quote.
+// Display only: the saved quote and context stay as they are in storage.
+const FUZZY_STOP=new Set('the of and a an in to for with on at by or is are be as from that this it its was were has have had than into vs versus'.split(' '));
+const FUZZY_NUMWORDS={one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10',eleven:'11',twelve:'12',half:'1/2',third:'1/3',quarter:'1/4'};
+function fuzzyNormal(s){
+  return stripSicText(s).toLowerCase().replace(/[‐-―−]/g,'-').replace(/(\d),(\d{3})\b/g,'$1$2').replace(/mm\s+hg/g,'mmhg')
+    .replace(/\b(one|two|three)[-\s]+(third|quarter)s?\b/g,(_,a,b)=>({one:'1',two:'2',three:'3'})[a]+'/'+(b==='third'?'3':'4'));
+}
+function fuzzyTokens(s,candidate){
+  const t=fuzzyNormal(s),words=new Set(),nums=new Set(),list=[];
+  const re=/\d+\/\d+|\d+(?:\.\d+)?|[a-z\u0590-\u05ff]+/g;let x;
+  while(x=re.exec(t)){
+    let w=x[0],kind='w';
+    if(/^\d/.test(w))kind='n';
+    else if(FUZZY_NUMWORDS[w]&&candidate){nums.add(FUZZY_NUMWORDS[w]);}
+    if(kind==='w'){
+      if(w.length<2||FUZZY_STOP.has(w))continue;
+      if(w.length>3&&/[^s]s$/.test(w))w=w.slice(0,-1);
+      words.add(w);
+    }else{
+      nums.add(w);
+      if(candidate&&w.includes('.'))nums.add(w.split('.')[0]);
+    }
+    list.push({w,at:x.index,end:x.index+x[0].length});
+  }
+  return {words,nums,list,text:t};
+}
+function sentenceUnitsIn(ix,units){
+  if(ix._sentences&&ix._sentenceUnits===units)return ix._sentences;
+  const out=[];
+  for(const unit of units.values()){
+    // One candidate per contiguous run of the unit's text (a unit can repeat elsewhere).
+    const runs=[];
+    for(const part of unit.parts||[]){
+      if(!ix.root.contains(part))continue;
+      const w=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let n;
+      while(n=w.nextNode()){
+        const f=ix.first.get(n);if(f===undefined)continue;
+        let k=f;while(k<ix.nodes.length&&ix.nodes[k]===n)k++;
+        runs.push([f,k]);
+      }
+    }
+    runs.sort((a,b)=>a[0]-b[0]);
+    const merged=[];
+    for(const r of runs){const last=merged.at(-1);if(last&&r[0]-last[1]<=2)last[1]=Math.max(last[1],r[1]);else merged.push([...r]);}
+    for(let [start,end] of merged){
+      while(start<end&&ix.s[start]===' ')start++;
+      while(end>start&&ix.s[end-1]===' ')end--;
+      if(end>start&&end-start<=900){const raw=ix.s.slice(start,end);out.push({start,end,raw,tok:fuzzyTokens(raw,true)});}
+    }
+  }
+  out.sort((a,b)=>a.start-b.start);
+  ix._sentenceUnits=units;
+  return ix._sentences=out;
+}
+function resolveRangeBySentence(m,ix,units){
+  const q=fuzzyTokens(m.text||'',false);
+  const qTerms=[...q.words,...q.nums];
+  if(!qTerms.length||!units?.size)return null;
+  const sents=sentenceUnitsIn(ix,units);if(!sents.length)return null;
+  const pre=fuzzyTokens(String(m.prefix||'').slice(-60),false),suf=fuzzyTokens(String(m.suffix||'').slice(0,60),false);
+  const preTerms=[...pre.words,...pre.nums],sufTerms=[...suf.words,...suf.nums],ctxCount=preTerms.length+sufTerms.length;
+  const pool=list=>{const t={words:new Set(),nums:new Set(),raw:''};for(const p of list)if(p){for(const w of p.tok.words)t.words.add(w);for(const n of p.tok.nums)t.nums.add(n);t.raw+=' '+p.raw;}return t;};
+  // An abbreviation of 3-5 capitals in the quote also matches its spelled-out words (MCI = mild cognitive impairment).
+  const acr=new Map();
+  for(const a of stripSicText(m.text).match(/\b[A-Z]{3,5}\b/g)||[])acr.set(a.toLowerCase(),new RegExp('\\b'+[...a.toLowerCase()].map(c=>c+'[a-z]*').join('[\\s-]+')+'\\b','gi'));
+  const short=q.words.size+q.nums.size<3;
+  const has=(tok,t)=>tok.words.has(t)||tok.nums.has(t)||(acr.has(t)&&tok.raw!==undefined&&(acr.get(t).lastIndex=0,acr.get(t).test(tok.raw)));
+  const cands=[];
+  const consider=(i,j)=>{
+    const tok=pool(sents.slice(i,j+1));
+    for(const n of q.nums)if(!tok.nums.has(n))return;
+    const shared=qTerms.filter(t=>has(tok,t)).length;
+    if(short?shared<qTerms.length:(shared<2||shared/qTerms.length<0.5))return;
+    // Saved prefix is read against this sentence and the one before it, the suffix against this one and the next.
+    const before=pool([sents[i-1],sents[i]]),after=pool([sents[j],sents[j+1]]);
+    const ctxScore=ctxCount?(preTerms.filter(t=>has(before,t)).length+sufTerms.filter(t=>has(after,t)).length)/ctxCount:0;
+    const score=(short?ctxScore:shared/qTerms.length+0.5*ctxScore)-(j>i?0.12:0);
+    cands.push({i,j,score,ctx:ctxScore});
+  };
+  for(let i=0;i<sents.length;i++){consider(i,i);if(i+1<sents.length)consider(i,i+1);}
+  if(!cands.length)return null;
+  cands.sort((a,b)=>b.score-a.score);
+  const best=cands[0],rival=cands.find(c=>c.j<best.i||c.i>best.j);
+  if(rival&&best.score-rival.score<0.08)return null;
+  let start=sents[best.i].start,end=sents[best.j].end;
+  // Narrow to the stretch that carries the quote's words when it is clearly shorter.
+  const raw=ix.s.slice(start,end).toLowerCase(),want=new Set(qTerms),hits=[];
+  for(const x of raw.matchAll(/\d+\/\d+|\d+(?:\.\d+)?|[a-z\u0590-\u05ff]+/g)){
+    let w=x[0];
+    if(!/^\d/.test(w)&&w.length>3&&/[^s]s$/.test(w))w=w.slice(0,-1);
+    if(want.has(w)||(FUZZY_NUMWORDS[w]&&q.nums.has(FUZZY_NUMWORDS[w])))hits.push({w:FUZZY_NUMWORDS[w]&&!want.has(w)?FUZZY_NUMWORDS[w]:w,at:x.index,end:x.index+x[0].length});
+  }
+  for(const [a,re] of acr)if(!hits.some(h=>h.w===a))for(const x of raw.matchAll(re))hits.push({w:a,at:x.index,end:x.index+x[0].length});
+  hits.sort((a,b)=>a.at-b.at);
+  if(raw.length===end-start&&hits.length){
+    // Shortest stretch that still holds every distinct quote term found in the sentence.
+    const need=new Set(hits.map(h=>h.w)),count=new Map();let lo=0,have=0,bestLo=0,bestHi=hits.length-1;
+    for(let hi=0;hi<hits.length;hi++){
+      const w=hits[hi].w;count.set(w,(count.get(w)||0)+1);if(count.get(w)===1)have++;
+      while(have===need.size){
+        if(hits[hi].end-hits[lo].at<hits[bestHi].end-hits[bestLo].at){bestLo=lo;bestHi=hi;}
+        const v=hits[lo].w;count.set(v,count.get(v)-1);if(!count.get(v))have--;lo++;
+      }
+    }
+    let s=start+hits[bestLo].at,e=start+hits[bestHi].end;
+    while(e<end&&/[%\w]/.test(ix.s[e]))e++;
+    if(e-s<0.75*(end-start)){start=s;end=e;}
+  }
+  return end>start?{start,end,relocated:false,fuzzy:true}:null;
 }
 function placeRange(id,m,ix,pieces){
-  const resolved=resolveRangeInIndex(m,ix,cid,unitMap,highlightAliases);
+  let resolved=resolveRangeInIndex(m,ix,cid,unitMap,highlightAliases);
   if(!resolved)return {placed:false,relocated:false};
-  const spans=wrapIndexRange(ix,resolved.start,resolved.end,id,m.colour,pieces);
+  let spans=wrapIndexRange(ix,resolved.start,resolved.end,id,m.colour,pieces);
+  if(!spans.length&&!resolved.fuzzy){
+    // The matched words already sit inside another saved highlight (a rewrite can leave the
+    // same words in a recap line): use the sentence match instead when it paints elsewhere.
+    const alt=resolveRangeBySentence(m,ix,unitMap);
+    if(alt&&(alt.end<=resolved.start||alt.start>=resolved.end)){
+      const altSpans=wrapIndexRange(ix,alt.start,alt.end,id,m.colour,pieces);
+      if(altSpans.length){spans=altSpans;resolved=alt;}
+    }
+  }
   let fallbackNodes=null;
   if(!spans.length){
     const seen=new Set();
@@ -4813,7 +4934,7 @@ function anchorUnit(){
 function currentPlace(){
   const u=anchorUnit(),span=Math.max(1,readerScroll.scrollHeight-readerScroll.clientHeight);
   const open=captureOpenDisclosures(copy),closed=captureClosedDisclosures(copy);
-  return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now(),...(open.length?{open}:{}),...(closed.length?{closed}:{})};
+  return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now(),...(open.length?{open}:{}),...(closed.length?{closed}:{}),...(window.HazzardSections?.placeFields?.(cid)||{})};
 }
 function showResumeNotice(){
   if(history.state?.readerResumeNotice===cid)return;
@@ -5864,7 +5985,11 @@ if(/^(?:\d+s|articles)$/.test(cid))await HazzardStudyPage.decorateAbbreviations(
 for(const link of copy.querySelectorAll('a[href]')){
   try{const u=new URL(link.getAttribute('href'),location.href);if(/^https?:$/i.test(u.protocol)&&u.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer';}}catch{}
   const block=link.closest('p,li,td,th,dd,blockquote,figcaption');
-  if(block&&link.textContent.trim()&&block.textContent.trim()===link.textContent.trim())link.dataset.standaloneLink='';
+  if(block&&link.textContent.trim()&&block.textContent.trim()===link.textContent.trim()){
+    link.dataset.standaloneLink='';
+    // A book page, table or figure reference on its own line under a paragraph is a citation, sized like the in-text ones.
+    if(/^\d+s$/.test(cid)&&block.tagName==='P'&&!block.closest('.memory-aid-source,.clinical-sources,.study-question-row,nav,.rows,[data-reader-metadata]')&&/[?&]chapter=\d+[^#]*#(?:p\d+|book-(?:figure|table)-)/.test(link.getAttribute('href')||''))link.classList.add('cite-line');
+  }
 }
 HazzardChapterContent.wrapInlineCitations(copy);
 if(copy.querySelector('[data-point]'))syncPointBadges(copy);

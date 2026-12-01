@@ -29,18 +29,6 @@ Study summary of Chapter 66; the book and the full chapter are the reference.
 - Distinguish longstanding personality patterns from active illness; treat comorbid disorders and target functional problems (p1039–1040).
 - Successful aging can coexist with illness, so care should support adaptation, resilience, physical and cognitive activity, and social connection (p1040–1041).
 
-### Persistent worry in a resident with mild dementia
-
-Generalized anxiety often presents as worries about health, family or finances that are difficult to control. Restlessness, poor concentration and sleep disruption can accompany the worry. Establish the time course and baseline with both patient and caregivers. Ask whether pain, cardiopulmonary disease, an activating medication or withdrawal explains a new change before diagnosing a primary anxiety disorder (p1031–1033).
-
-When persistent worry and distress continue despite initial group or supportive psychotherapy, an SSRI (such as citalopram) or an SNRI is the cornerstone pharmacological choice, typically combined with ongoing psychotherapy. Benzodiazepines (such as oxazepam) can impair cognition and balance or produce dependence, antipsychotics (such as quetiapine) carry substantial adverse-effect and mortality risks in dementia, and cognitive enhancers do not target primary generalized anxiety. Review potentially aggravating medication before adding another. The book's interval for maximal SSRI effect does not describe the time to first improvement (p1027–1028, p1033–1034).
-
-> Current practice (not the book): Citalopram has dose-dependent QT effects. US prescribing information limits the dose to 20 mg once daily after age 60 and calls for attention to QT-prolonging co-medications, potassium and magnesium. [Celexa prescribing information, 2023](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177).
-
-### Sorting new psychosis by its time course
-
-Ask for an informant's account of prior function and the onset of changes. An abrupt, fluctuating illness demands evaluation for delirium. Psychosis emerging during a mood episode differs from a longstanding psychotic disorder. Delusional disorder can consist of persistent delusions without the disorganized speech, behavior or prominent hallucinations associated with schizophrenia. Consider medications, sensory limitations and medical illness throughout the evaluation (p1025–1027).
-
 ### Who appears in the epidemiologic figures
 
 Figure 66-1 describes a demographic projection for the United States, not the prevalence of mental illness. Its bars show **49.2 million** people aged 65 or older in 2016, **15%** of the population, and project **94.7 million**, **23%**, for 2060. The caption separately quotes a projection of 92 million. Both communicate an expanding need for care; the values are projections from the material. Figure 66-2 describes living arrangements in 2012. Living with a partner was reported for **72% of men and 49% of women**, while **21% of men and 34% of women** lived alone (the p1021 text separately cites 2019 Administration on Aging data showing **28%** living alone overall: **19%** of men and **35%** of women). A household category does not determine whether an individual feels lonely or can obtain help (p1021–1023).
@@ -58,6 +46,10 @@ Distinguish social isolation, which can be described by contacts and activities,
 Begin with the change being evaluated, its time course and an informant's account of usual function. A brief cognitive screen can identify people who need further assessment. The Mini-Cog, Memory Impairment Screen and GPCOG (General Practitioner Assessment of Cognition) can be used in that role; broader assessments such as MMSE, MoCA (Montreal Cognitive Assessment) and SLUMS (St. Louis University Mental Status Examination) sample multiple domains. A score can change because of attention, language, education, hearing, mood or acute illness. Choose a test the patient can actually perform, record relevant limitations and ask how the finding relates to managing medicines, finances and other activities (p1025–1026).
 
 Choose symptom-specific tools when the history suggests them: PHQ-9 (Patient Health Questionnaire-9) for depression, GAD-7 for anxiety, and measures targeted to mania or trauma-related symptoms when appropriate. Formal neuropsychological testing can characterize a pattern that a short screen cannot resolve. Imaging and other tests address particular differential diagnoses. The immediate question in a newly confused or psychotic older adult is whether attention and awareness have changed acutely and fluctuate. A single clear period or a pre-existing dementia diagnosis should not end the investigation of delirium. Review medical illness and substances, including recent prescriptions, dose changes and withdrawal (p1025–1027).
+
+### Sorting new psychosis by its time course
+
+Ask for an informant's account of prior function and the onset of changes. An abrupt, fluctuating illness demands evaluation for delirium. Psychosis emerging during a mood episode differs from a longstanding psychotic disorder. Delusional disorder can consist of persistent delusions without the disorganized speech, behavior or prominent hallucinations associated with schizophrenia. Consider medications, sensory limitations and medical illness throughout the evaluation (p1025–1027).
 
 ### Psychotic syndromes and diagnostic error
 
@@ -86,6 +78,14 @@ Ask about both distress and the behavior that prevents distress. A person who ne
 In generalized anxiety, persistent difficult-to-control worry spans different issues and can disturb sleep and concentration. A specific phobia centers on a particular stimulus or situation. Panic attacks are discrete episodes; a first episode with chest or respiratory symptoms in an older adult still requires evaluation for medical causes. Agoraphobic avoidance reflects fear of situations from which escape or help would be difficult. Obsessions and repetitive compulsions, or intrusive trauma memories and avoidance, point to different syndromes. The patient may have had these problems for decades without treatment, or a new illness, medication or loss may have changed their expression (p1032–1034).
 
 Psychotherapy, especially cognitive-behavioral and exposure approaches when suitable, and SSRIs or SNRIs are central options for persistent syndromes. The chapter gives about **half the younger adult starting dose** as the initial geriatric principle. Its **6–12 months** refers to maximal SSRI antianxiety effect at a therapeutic dose; it does not justify postponing early review for response, falls, hyponatremia, bleeding or interaction with other drugs. Buspirone is discussed for generalized anxiety with a gradual response over **2–4 weeks**. Gabapentin and pregabalin are discussed as possible alternatives in selected patients. TCAs can add anticholinergic effects or problematic cardiovascular effects. Benzodiazepines can impair cognition and balance and can lead to dependence (p1033–1034).
+
+### Persistent worry in a resident with mild dementia
+
+Generalized anxiety often presents as worries about health, family or finances that are difficult to control. Restlessness, poor concentration and sleep disruption can accompany the worry. Establish the time course and baseline with both patient and caregivers. Ask whether pain, cardiopulmonary disease, an activating medication or withdrawal explains a new change before diagnosing a primary anxiety disorder (p1031–1033).
+
+When persistent worry and distress continue despite initial group or supportive psychotherapy, an SSRI (such as citalopram) or an SNRI is the cornerstone pharmacological choice, typically combined with ongoing psychotherapy. Benzodiazepines (such as oxazepam) can impair cognition and balance or produce dependence, antipsychotics (such as quetiapine) carry substantial adverse-effect and mortality risks in dementia, and cognitive enhancers do not target primary generalized anxiety. Review potentially aggravating medication before adding another. The book's interval for maximal SSRI effect does not describe the time to first improvement (p1027–1028, p1033–1034).
+
+> Current practice (not the book): Citalopram has dose-dependent QT effects. US prescribing information limits the dose to 20 mg once daily after age 60 and calls for attention to QT-prolonging co-medications, potassium and magnesium. [Celexa prescribing information, 2023](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177).
 
 ### Sorting the sleep complaint before prescribing
 

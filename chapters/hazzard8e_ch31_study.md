@@ -8,6 +8,22 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 - In advanced dementia, how do the burdens of tube feeding compare with careful hand feeding? [2020 Q42 · chapter-level association, AGS (American Geriatrics Society) Choosing Wisely](?chapter=31#asked-chapter) · [Feeding decisions on p. 451](?chapter=31#ch31-feeding).
 - **Related Harrison questions.** Dysphagia with fatigable ptosis or diplopia points to a neuromuscular cause. The antibody test belongs to Harrison. The swallowing chapter lists myasthenia gravis in its differential. [June 2023 Q27 · Table 31-3](?chapter=31#ch31-neuromuscular) · [June 2025 Q78 · Table 31-3](?chapter=31#ch31-neuromuscular).
 
+## Swallowing mechanics, localization and assessment
+
+**Physiology and reserve.** The tongue gathers a lubricated bolus and propels it posteriorly. Pharyngeal propulsion, three redundant levels of sphincteric airway protection (aryepiglottic folds, false vocal folds, and the **true vocal folds** as the last line of defense), and opening of the upper esophageal sphincter must then be coordinated with a brief pause in breathing. Healthy aging can slow closure and reduce maximum tongue pressure while sufficient pressure for an ordinary swallow is preserved. Acute stroke (**50% to 75%** of patients with a recent acute stroke develop eating or swallowing problems), frailty, delirium, or a drying medication may use up that reserve, and dysphagia is reported in **55% to 86%** of older patients hospitalized for pneumonia. Functional warning signs include longer meals, retained food, dehydration, weight loss and recurrent chest infections (pp. 437–445).
+
+**Ask where the failure occurs.** Trouble starting a swallow, nasal regurgitation, pocketing or a wet voice points toward an oral or pharyngeal problem. Food hanging up behind the sternum suggests an esophageal cause. Intermittent solid-food symptoms can reflect a ring. Progressive difficulty with solids raises concern for stricture or malignancy. Trouble with both solids and liquids raises a motility disorder. Review oral health, dentures, alertness and medication effects, particularly anticholinergic dry mouth and antipsychotic motor effects (pp. 444–447).
+
+**Choose the test that answers the clinical question.** A trained clinician can assess history, speech and voice, oral movement and selected trial swallows. The absence of coughing during a bedside trial cannot exclude silent aspiration. Videofluoroscopy shows the timing, direction and clearance of a barium bolus and lets the team test posture or texture. FEES (fiberoptic endoscopic evaluation of swallowing) can be repeated at the bedside with real food and can show secretions and residue, although pharyngeal constriction briefly obscures the swallow itself. Include nutritional intake, respiratory events and the patient’s quality of life when judging success (pp. 438–439, 447–449).
+
+## Fatigable chewing and diplopia
+
+<span data-practice-ids="mcq-5ca3f594502cdce2347b4070 mcq-f2448541fe026f7c28b9ebe5" data-reader-metadata="exam"></span>
+
+**Localize the weakness.** Table 31-3 includes myasthenia gravis among the neurologic causes of dysphagia (p. 445). Fatigable jaw weakness that becomes apparent with prolonged chewing—especially meat—together with ptosis, diplopia, dysarthria, or proximal muscle weakness that fluctuates over the day and improves with rest points to a neuromuscular junction disorder, even when weight loss is the presenting complaint.
+
+**Initial diagnostic evaluation.** Order serum acetylcholine receptor antibodies. Antibodies are found in roughly 85% of generalized myasthenia and about half of purely ocular presentations. A positive result in this setting strongly supports the diagnosis. A negative result leaves room for further antibody testing or electrodiagnostic confirmation (Harrison 21e, ch. 448, pp. 3510–3511, Table 448-1, and 22e, ch. 459, pp. 3626–3627, Table 459-1).
+
 ## Aspiration pneumonia and oral care
 
 <span data-exam-ids="mcq-4c3fda6b97055d09bfccf60c" data-reader-metadata="exam"></span>
@@ -15,6 +31,14 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 **What reaches the lung matters.** Aspiration means that material passes below the true vocal folds. Saliva carrying oral bacteria can cause infection even when the patient eats only puréed food or receives tube feeding. A weak cough or diminished sensation may hide the event. Poor oral hygiene is a modifiable risk factor alongside persistent airway vulnerability after stroke (pp. 438, 445–446, 451).
 
 **A practical prevention plan.** Help the patient clean the teeth and oral mucosa and clean dentures separately. Hazzard’s pneumonia chapter describes mechanical cleaning twice daily and assessment of the mouth weekly. Oral care may reduce pneumonia, although a randomized trial in high-risk nursing home residents did not show a clear benefit. Watch the patient’s level of alertness at meals. An antipsychotic given before feeding can impair attention or swallowing movements. A PEG (percutaneous endoscopic gastrostomy) leaves aspiration of saliva and reflux possible. Preventive amoxicillin does not address either mechanism (Table 31-5, p. 446, and ch. 105, pp. 1690–1691). [Swallowing chapter’s oral hygiene discussion](?chapter=31#ch31-oral-care).
+
+## Compensation, exercise and drinking water
+
+**Match the adjustment to the deficit.** With unilateral pharyngeal weakness, turning the head toward the weaker side directs the bolus through the stronger side. A **45-degree chin tuck** slows bolus passage and may help selected patients with delayed airway protection. Check the effect of the maneuver for that individual. A change in posture, bolus size, or viscosity can work during the meal, whereas rehabilitative strengthening programs aim to remodel underlying swallowing function—evidence-based protocols in older adults include systematic tongue strengthening (**8 weeks**), expiratory muscle strength training (**5 weeks**), and supine head-lift neck exercises (**6 weeks**) (pp. 449–450).
+
+**A safer test swallow is one outcome.** In Parkinson disease or dementia, honey-thick liquid reduced aspiration during testing more often than nectar-thick liquid or chin-down posture. The three-month comparison of chin-down posture with thickened liquids did not show a significant difference in pneumonia incidence. Ask whether a patient likes and drinks enough of the prescribed liquid. Free-water protocols couple intensive oral hygiene with plain water between meals while retaining thickened liquids during meals. Early studies involved selected ambulatory rehabilitation patients with intact cognition (p. 450).
+
+> Current practice (not the book): Thicker liquids can reduce aspiration during instrumental testing without demonstrating a lower pneumonia rate. In a randomized trial, dehydration occurred in 6% assigned thickened liquids versus 2% assigned chin-down posture. Monitor intake, hydration and patient preferences when choosing a swallowing strategy. [Robbins et al., Annals of Internal Medicine, 2008](https://pubmed.ncbi.nlm.nih.gov/18378947/).
 
 ## Choosing a feeding route in advanced dementia
 
@@ -48,30 +72,6 @@ Rather than improving these outcomes, percutaneous tube-feeding in advanced deme
 In related Recommendation **8** (released **February 27, 2014**), the AGS advises clinicians to **avoid prescription appetite stimulants or high-calorie supplements** for anorexia or cachexia in older adults and instead **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2). High-calorie supplements increase weight without proven benefit for quality of life, mood, functional status, or survival. **Megestrol acetate** yields minimal weight gain with no improvement in quality of life or survival while increasing thrombotic events, fluid retention, and mortality—among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies—and both megestrol acetate and cyproheptadine appear on the AGS Beers Criteria to avoid. **Mirtazapine** may increase appetite and weight when treating depression, but lacks evidence for weight gain in the absence of depression (p. 2).
 
 Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
-
-## Fatigable chewing and diplopia
-
-<span data-practice-ids="mcq-5ca3f594502cdce2347b4070 mcq-f2448541fe026f7c28b9ebe5" data-reader-metadata="exam"></span>
-
-**Localize the weakness.** Table 31-3 includes myasthenia gravis among the neurologic causes of dysphagia (p. 445). Fatigable jaw weakness that becomes apparent with prolonged chewing—especially meat—together with ptosis, diplopia, dysarthria, or proximal muscle weakness that fluctuates over the day and improves with rest points to a neuromuscular junction disorder, even when weight loss is the presenting complaint.
-
-**Initial diagnostic evaluation.** Order serum acetylcholine receptor antibodies. Antibodies are found in roughly 85% of generalized myasthenia and about half of purely ocular presentations. A positive result in this setting strongly supports the diagnosis. A negative result leaves room for further antibody testing or electrodiagnostic confirmation (Harrison 21e, ch. 448, pp. 3510–3511, Table 448-1, and 22e, ch. 459, pp. 3626–3627, Table 459-1).
-
-## Swallowing mechanics, localization and assessment
-
-**Physiology and reserve.** The tongue gathers a lubricated bolus and propels it posteriorly. Pharyngeal propulsion, three redundant levels of sphincteric airway protection (aryepiglottic folds, false vocal folds, and the **true vocal folds** as the last line of defense), and opening of the upper esophageal sphincter must then be coordinated with a brief pause in breathing. Healthy aging can slow closure and reduce maximum tongue pressure while sufficient pressure for an ordinary swallow is preserved. Acute stroke (**50% to 75%** of acute stroke patients develop eating or swallowing problems), frailty, delirium, or a drying medication may use up that reserve, and dysphagia is reported in **55% to 86%** of older patients hospitalized for pneumonia. Functional warning signs include longer meals, retained food, dehydration, weight loss and recurrent chest infections (pp. 437–445).
-
-**Ask where the failure occurs.** Trouble starting a swallow, nasal regurgitation, pocketing or a wet voice points toward an oral or pharyngeal problem. Food hanging up behind the sternum suggests an esophageal cause. Intermittent solid-food symptoms can reflect a ring. Progressive difficulty with solids raises concern for stricture or malignancy. Trouble with both solids and liquids raises a motility disorder. Review oral health, dentures, alertness and medication effects, particularly anticholinergic dry mouth and antipsychotic motor effects (pp. 444–447).
-
-**Choose the test that answers the clinical question.** A trained clinician can assess history, speech and voice, oral movement and selected trial swallows. The absence of coughing during a bedside trial cannot exclude silent aspiration. Videofluoroscopy shows the timing, direction and clearance of a barium bolus and lets the team test posture or texture. FEES (fiberoptic endoscopic evaluation of swallowing) can be repeated at the bedside with real food and can show secretions and residue, although pharyngeal constriction briefly obscures the swallow itself. Include nutritional intake, respiratory events and the patient’s quality of life when judging success (pp. 438–439, 447–449).
-
-## Compensation, exercise and drinking water
-
-**Match the adjustment to the deficit.** With unilateral pharyngeal weakness, turning the head toward the weaker side directs the bolus through the stronger side. A **45-degree chin tuck** slows bolus passage and may help selected patients with delayed airway protection. Check the effect of the maneuver for that individual. A change in posture, bolus size, or viscosity works during the meal, whereas rehabilitative strengthening programs aim to remodel underlying swallowing function—evidence-based protocols in older adults include systematic tongue strengthening (**8 weeks**), expiratory muscle strength training (**5 weeks**), and supine head-lift neck exercises (**6 weeks**) (pp. 449–450).
-
-**A safer test swallow is one outcome.** In Parkinson disease or dementia, honey-thick liquid reduced aspiration during testing more often than nectar-thick liquid or chin-down posture. The three-month comparison of chin-down posture with thickened liquids did not show a significant difference in pneumonia incidence. Ask whether a patient likes and drinks enough of the prescribed liquid. Free-water protocols couple intensive oral hygiene with plain water between meals while retaining thickened liquids during meals. Early studies involved selected ambulatory rehabilitation patients with intact cognition (p. 450).
-
-> Current practice (not the book): Thicker liquids can reduce aspiration during instrumental testing without demonstrating a lower pneumonia rate. In a randomized trial, dehydration occurred in 6% assigned thickened liquids versus 2% assigned chin-down posture. Monitor intake, hydration and patient preferences when choosing a swallowing strategy. [Robbins et al., Annals of Internal Medicine, 2008](https://pubmed.ncbi.nlm.nih.gov/18378947/).
 
 ## Summary
 

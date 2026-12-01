@@ -21,6 +21,18 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 
 Ask what has changed for the patient and what he would like to regain. Loss of desire, inability to maintain rigidity and delayed climax can all produce the complaint “sex is different.” They lead to different investigations. With permission, a partner can help clarify onset, the effects of illness and whether the problem occurs in particular situations (pp. 549–551).
 
+## Sexuality, aging and the care setting
+
+- Many men remain sexually active into late life; changes in health, partners and social circumstances affect activity as well as physiology (p547-549).
+
+Figure 37-1 counts partnered activity during the preceding year. Nearly 40% of men aged 75–80 in the studies reported such activity. An absent or unwell partner can explain a fall in frequency even when desire and physical capability persist. In Table 37-1, arousal and the interval to ejaculation lengthen, ejaculate volume and the force of contractions fall, and detumescence can be quicker. The refractory interval before another response becomes longer. Ask which changes are distressing to the individual (pp. 547–549).
+
+**Inclusive history.** Older gay, bisexual and transgender people may encounter discrimination, especially when moving to residential care. Ask about partners and practices without assuming either, discuss prevention of sexually transmitted infections, and invite the patient to identify whom he wants involved in health decisions (pp. 547–549).
+
+- In long-term care, support privacy and intimacy while assessing consent and capacity for the particular situation (p549).
+
+In dementia, desire may persist while recognition, memory or the relationship with a caregiving partner changes. Ask about both partners’ experiences. Capacity to consent requires attention to understanding and voluntary participation in this encounter. A family member’s approval cannot substitute for a participant’s consent. Protect others from unwanted contact and provide privacy for consensual intimacy. If behavior is intrusive, try redirection, modifying triggers and supporting caregivers. The chapter reports no controlled drug trials for this behavior (p. 549).
+
 ## New erectile dysfunction and cardiovascular risk
 
 An erection requires both arterial inflow and trapping of blood within the corpora. Atherosclerosis limits inflow. Chronic hypoxia can also replace cavernosal smooth muscle with connective tissue, so expansion no longer compresses the draining venules adequately. This explains how a man can achieve initial tumescence yet lose rigidity (p. 550, Table 37-2).
@@ -83,7 +95,7 @@ Testosterone relates more consistently to libido than to erections in older men.
 
 **One low result with snoring and obesity.** Repeat morning testosterone, assess the cause if persistently low, and investigate the snoring and disturbed sleep. Obesity can suppress gonadotropins and testosterone and can alter sex hormone–binding globulin. Weight reduction may help. The book advises caution with testosterone in untreated obstructive sleep apnea (Ch 97 p1534). [Sleep evaluation, p. 647](?chapter=44#p647) · [Reversible causes and precautions, p. 1534](?chapter=97#p1534)
 
-> Current practice (not the book): Defer testosterone in untreated severe obstructive sleep apnea. [Endocrine Society, recommendation 2.2](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
+> Current practice (not the book): Defer testosterone in untreated severe obstructive sleep apnea. [Endocrine Society, 2018, recommendation 2.2](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
 
 - Testosterone can modestly improve desire, activity and erectile function in hypogonadal men; it does not improve these outcomes in eugonadal men (p553).
 
@@ -92,18 +104,6 @@ Testosterone relates more consistently to libido than to erections in older men.
 - The chapter directs detailed testosterone evaluation and prescribing to the endocrine chapter; it supplies no universal dose here (p552-553).
 
 In the Testosterone Trials, men had symptoms and two low morning levels. In the sexual-function trial, one year of treatment improved desire, activity and erections, although the improvement in erections was smaller than that usually seen with PDE5 inhibitors. A trial entry threshold or a concentration used in an experimental suppression study should not be treated as a universal prescribing threshold (pp. 552–553).
-
-## Sexuality, aging and the care setting
-
-- Many men remain sexually active into late life; changes in health, partners and social circumstances affect activity as well as physiology (p547-549).
-
-Figure 37-1 counts partnered activity during the preceding year. Nearly 40% of men aged 75–80 in the studies reported such activity. An absent or unwell partner can explain a fall in frequency even when desire and physical capability persist. In Table 37-1, arousal and the interval to ejaculation lengthen, ejaculate volume and the force of contractions fall, and detumescence can be quicker. The refractory interval before another response becomes longer. Ask which changes are distressing to the individual (pp. 547–549).
-
-**Inclusive history.** Older gay, bisexual and transgender people may encounter discrimination, especially when moving to residential care. Ask about partners and practices without assuming either, discuss prevention of sexually transmitted infections, and invite the patient to identify whom he wants involved in health decisions (pp. 547–549).
-
-- In long-term care, support privacy and intimacy while assessing consent and capacity for the particular situation (p549).
-
-In dementia, desire may persist while recognition, memory or the relationship with a caregiving partner changes. Ask about both partners’ experiences. Capacity to consent requires attention to understanding and voluntary participation in this encounter. A family member’s approval cannot substitute for a participant’s consent. Protect others from unwanted contact and provide privacy for consensual intimacy. If behavior is intrusive, try redirection, modifying triggers and supporting caregivers. The chapter reports no controlled drug trials for this behavior (p. 549).
 
 ## Recall drill
 

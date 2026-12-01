@@ -59,6 +59,18 @@ Distinguish basic indoor mobility from higher-level outdoor mobility. In the est
 
 A person who reports no mobility concern can still have a slow measured walk. In the studies summarized, performance predicted later ADL difficulty, hospitalization and mortality even among initially nondisabled people. Poor baseline performance was associated with roughly twice the hospitalization risk over **4 years** in one population study. Slowing may reflect interacting illness, inactivity or declining reserve. For follow-up, record the method and compare the person's trajectory with their previous performance. The pooled relationship between speed and survival provides prognostic information; it cannot tell the clinician how much longer this individual will live after walking faster on a test (p745–746).
 
+### Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
+
+*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults (Authors' Reply to O'Neill). N Engl J Med. 2021;385(21):e76 (doi:10.1056/NEJMc2115294, PMC9671394; referencing NEJM Videos in Clinical Medicine, doi:10.1056/NEJMvcm2009406).*
+
+#### Clinical importance of structured mobility assessment and gait-speed prognosis
+
+In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
+
+Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
+
+Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
+
 ### What the footprints and joint movements reveal
 
 Figure 50-1 follows weight transfer across the gait cycle. At initial contact, controlled ankle and knee movement accepts the load. During stance, the hip abductors steady the pelvis over the supporting limb. Late stance brings hip extension and ankle push-off; during swing the foot must clear the ground and advance until it can take weight again. Watch when the abnormality occurs. Failure to control the foot as it meets the floor produces a slap, whereas inadequate clearance during swing can produce a drag. Both can involve weak dorsiflexors, but the phase in which the difficulty is seen guides the examination (p747, p753).
@@ -79,18 +91,6 @@ Table 50-4 puts pace, distance and activity side by side. At roughly **0.67 m/s*
 
 Table 50-5 illustrates an energy-based classification. Its most limited level requires help to move from bed or chair; the next uses a wheelchair indoors but transfers independently. That difference determines whether another person must be available for the transfer. At a higher level the person may manage a block, sometimes with a cane, while at still higher levels sustained walking becomes feasible. At the vigorous end the example is at least **30 minutes** at a vigorous pace above **4 METs (metabolic equivalents)**. Distance, pace and duration together describe reserve more usefully than a single unqualified statement that a patient “walks” (p750).
 
-### Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
-
-*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults (Authors' Reply to O'Neill). N Engl J Med. 2021;385(21):e76 (doi:10.1056/NEJMc2115294, PMC9671394; referencing NEJM Videos in Clinical Medicine, doi:10.1056/NEJMvcm2009406).*
-
-#### Clinical importance of structured mobility assessment and gait-speed prognosis
-
-In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
-
-Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
-
-Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
-
 ### Working backward from an abnormal task
 
 Figure 50-4 sorts the first visit by demonstrated ability and the potential for improvement. For someone who arrives in a wheelchair, first establish what happens when they attempt to rise with appropriate assistance. For an ambulatory patient, inspect speed, symmetry, step length and the need for a device. For an apparently vigorous patient, ask about more demanding activities and test the limitation that prompted the visit. Decide with the person whether the aim is restoration, compensation or both. The onset and course, a reversible impairment, the ability to take part in practice and the patient's preferences all affect that choice (p751–752).
@@ -105,7 +105,7 @@ Table 50-8 gives examples of how an examination changes action. Check visual fie
 
 A light touch on a stable surface can improve balance through sensory information even when it supports little weight. A cane can therefore help a person with sensory loss, while a different patient may need a device primarily to unload a painful joint. Consider range-of-motion work for contracture, strengthening for loss of force and repeated practice of the actual transfer or turn. Split-belt treadmill work after stroke is one way of practicing more symmetrical stepping. For body-weight-supported treadmill approaches the chapter notes that well-delivered physical therapy can offer similar benefit. Select the treatment for the limiting task and reassess its effect on that task (p754–755).
 
-Table 50-9 moves the assessment into the person's usual environment. Ask about depression, fear, support, transport, cost and the physical barriers at home. A ramp or handrail may permit participation immediately, while walking and strengthening are being developed. An unnecessary lift chair or a helper who performs every transfer can instead remove the very activity needed to retain strength. For the person unable to walk, practice rolling, scooting, sitting or standing when feasible. Train the helper in safe transfers, consider appropriate seating or transfer equipment, and protect skin exposed to pressure. Absolute bed rest is almost never indicated—muscle strength can decline **1% to 5% per day** of enforced bed rest (p746)—and early mobilization, including walking, is feasible even in the intensive care unit and reduces ICU delirium; only when movement would add suffering in a person who is actively dying does the chapter make comfort alone the goal (p746, p750, p753, p755–756).
+Table 50-9 moves the assessment into the person's usual environment. Ask about depression, fear, support, transport, cost and the physical barriers at home. A ramp or handrail may permit participation immediately, while walking and strengthening are being developed. An unnecessary lift chair or a helper who performs every transfer can instead remove the very activity needed to retain strength. For the person unable to walk, practice rolling, scooting, sitting or standing when feasible. Train the helper in safe transfers, consider appropriate seating or transfer equipment, and protect skin exposed to pressure. Absolute bed rest is almost never indicated—muscle strength can decline **1% to 5% per day** of enforced bed rest (p746)—and early mobilization, including walking, is feasible even in the intensive care unit and is associated with reduced ICU delirium; when movement would add suffering in a person who is actively dying, the chapter suggests an exception to routine mobilization and makes comfort the relevant goal (p746, p750, p753, p755–756).
 
 ## Exam traps
 

@@ -17,27 +17,11 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - The chapter describes PPI-based antibiotic combinations and notes greater eradication with **14** versus **7 days**, while acknowledging no studies specifically evaluating the clinical usefulness of two-week triple therapy in older patients at the time of publication (p1328).
 
 **Upper GI bleeding**
-- Upper gastrointestinal bleeding (UGIB) originates proximal to the ligament of Treitz and may present with hematemesis, melena, hematochezia, or occult blood loss causing anemia (p1331).
+- Upper gastrointestinal bleeding (UGIB) originates proximal to the ligament of Treitz and may present with hematemesis, melena, hematochezia, or occult blood loss or anemia (p1331).
 - Assess hemodynamics immediately and resuscitate as needed; review previous bleeding, ulcerogenic drugs, anticoagulants, blood count and coagulation studies (p1332–1333).
 - The book's transfusion threshold is hemoglobin at most **8 g/dL**; it also advises transfusion above that level with volume depletion or severe comorbidity (p1333).
 - Pre-endoscopy intravenous omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
 - After endoscopic hemostasis of high-risk ulcer stigmata, the chapter describes **72 hours** of IV PPI; cited meta-analysis found oral and IV therapy similarly effective (p1333).
-
-### Reflux despite acid suppression
-
-When evaluating drug-aggravated GERD, trace each medication to its mechanism in Table 85-2. Calcium-channel blockers (such as amlodipine) reduce lower esophageal sphincter (LES) pressure, allowing gastric contents to keep refluxing even during PPI therapy; nitroderivates (nitrates), theophylline, benzodiazepines, dopaminergics, tricyclic antidepressants, and anticholinergics appear in the same reduced-LES-pressure column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids, and alendronate instead appear in the direct esophageal mucosal-injury column and should be reviewed separately as causes of pill-induced or mucosal damage (p1316).
-
-An older person with dysphagia, anemia or unintentional weight loss needs investigation even if heartburn is mild. Endoscopy assesses erosions, a stricture, Barrett esophagus or another mucosal lesion. A contrast study can delineate a ring, narrowing or impaired movement, and videofluoroscopy can help localize swallowing dysfunction. A response to empiric acid suppression cannot identify which lesion is present (p1317–1318).
-
-### Ulcer treatment and bleeding decisions
-
-The book describes PPI-based clarithromycin triple therapy, including regimens as short as **7 days**, and reports improved clearance with longer treatment (p1328). Treatment history and susceptibility matter when applying these older trial results.
-
-> Current practice (not the book): In North America, when susceptibility is unknown, the ACG (American College of Gastroenterology) recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
-
-The book's higher hemoglobin threshold belongs to its discussion of stabilization. Active blood loss, perfusion and comorbid disease guide immediate assessment alongside the measured value (p1332–1333).
-
-> Current practice (not the book): For hospitalized patients with overt upper gastrointestinal bleeding, the ACG suggests a restrictive red-cell transfusion threshold of 7 g/dL. [American College of Gastroenterology, 2021](https://pubmed.ncbi.nlm.nih.gov/33929377/).
 
 ### When reflux is severe but heartburn is modest
 
@@ -46,6 +30,12 @@ Think of the esophagus as a tube that must both prevent reflux and clear materia
 Figures 85-1 and 85-2 describe different directions of association in a series of **840 people with endoscopically identified reflux esophagitis**. Typical symptoms such as heartburn and acid regurgitation became less prominent with age, while dysphagia, anorexia, anemia and weight loss became more common. From the youngest to oldest age groups, heartburn and acid reflux fell from **76% to 24%**, while vomiting rose from **4% to 30%**. Table 85-3 also lists chronic cough, hoarseness and noncardiac chest pain among atypical presentations (p1317–1318). These are observations in patients with established disease. A new loss of weight or swallowing difficulty cannot safely be diagnosed as reflux simply because both occurred in the study. Ask whether solids, liquids or both cause difficulty, whether intake has changed and whether anemia or bleeding accompanies the complaint (p1317–1318).
 
 Persistent symptoms during high-dose PPI therapy require separating drugs that promote reflux via lower LES pressure from drugs that directly injure the esophageal mucosa. Suppressing gastric acid changes the acidity of what refluxes; it does not directly restore sphincter pressure or prevent every episode of reflux, so a calcium-channel blocker or other LES-relaxing drug can allow ongoing reflux. Concurrent NSAID, aspirin, or corticosteroid exposures can also compound symptoms through direct mucosal injury and raise concern for another lesion. Review any continued indication for each drug and how tablets are taken: a pill that remains in contact with mucosa can injure it by a mechanism independent of reflux (p1316–1318).
+
+### Reflux despite acid suppression
+
+When evaluating drug-aggravated GERD, trace each medication to its mechanism in Table 85-2. Calcium-channel blockers (such as amlodipine) reduce lower esophageal sphincter (LES) pressure, allowing gastric contents to keep refluxing even during PPI therapy; nitroderivates (nitrates), theophylline, benzodiazepines, dopaminergics, tricyclic antidepressants, and anticholinergics appear in the same reduced-LES-pressure column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids, and alendronate instead appear in the direct esophageal mucosal-injury column and should be reviewed separately as causes of pill-induced or mucosal damage (p1316).
+
+An older person with dysphagia, anemia or unintentional weight loss needs investigation even if heartburn is mild. Endoscopy assesses erosions, a stricture, Barrett esophagus or another mucosal lesion. A contrast study can delineate a ring, narrowing or impaired movement, and videofluoroscopy can help localize swallowing dysfunction. A response to empiric acid suppression cannot identify which lesion is present (p1317–1318).
 
 ### What each investigation contributes
 
@@ -63,7 +53,7 @@ In Figure 85-9, daily half, standard, and double PPI doses are: omeprazole **10 
 
 Figure 85-9 separates healing therapy from maintenance and shows standard, reduced and higher doses. Table 85-4 identifies relapse factors such as a long history, severe baseline erosions, a large hiatus hernia and persistent symptoms even after healing. Figure 85-8 shows 12-month remission in 95% who continued maintenance versus 33% who stopped after six months (p1321). The chapter gives a **70% to 90% annual relapse rate** after stopping an effective antisecretory regimen, an estimate about recurrence in reflux disease rather than a reason to continue treatment without an indication. A symptomatic patient with uncomplicated nonerosive disease and a patient with prior severe esophagitis, stricture or Barrett esophagus may reasonably reach different maintenance decisions (p1319, p1321–1322).
 
-Review the original indication, response, current risks and patient goals when renewing a long-term PPI. Observational studies cited in the chapter associate use with fractures and enteric infection, and the text discusses possible effects on mineral or vitamin absorption. Association does not quantify an individual patient's excess risk or establish that the drug caused a subsequent fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or NSAID exposure can be substantial. Among long-term PPI associations, enteric infection (especially *C. difficile*, roughly **twofold** risk, and bacterial diarrhea, **threefold** risk) and hip, wrist, or spine fractures (higher with multiple daily doses or therapy for **1 year or longer**) are key concerns, whereas meta-analyses show no increased hospitalization for community-acquired pneumonia and observational meta-analyses associate long-term PPI use with lower rather than higher risk of esophageal adenocarcinoma or high-grade dysplasia in Barrett esophagus. Concomitant omeprazole or esomeprazole with clopidogrel is discouraged because of competitive CYP2C19 inhibition (pantoprazole, rabeprazole, and lansoprazole are not contraindicated). Overutilization is widespread: up to **36%** of PPI users in one study had no documented appropriate indication, and up to **50%** of hospital-initiated PPIs in older adults may be continued after discharge without a clear indication (p1322–1324).
+Review the original indication, response, current risks and patient goals when renewing a long-term PPI. Observational studies cited in the chapter associate use with fractures and enteric infection, and the text discusses possible effects on mineral or vitamin absorption. Association does not quantify an individual patient's excess risk or establish that the drug caused a subsequent fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or NSAID exposure can be substantial. Among long-term PPI associations, enteric infection (especially *C. difficile*, roughly **twofold** risk, and bacterial diarrhea, **threefold** risk in one large population-based study) and hip, wrist, or spine fractures (higher with multiple daily doses or therapy for **1 year or longer**) are key concerns, whereas meta-analyses show no increased hospitalization for community-acquired pneumonia and observational meta-analyses associate long-term PPI use with lower rather than higher risk of esophageal adenocarcinoma or high-grade dysplasia in Barrett esophagus. Concomitant omeprazole or esomeprazole with clopidogrel is discouraged because of competitive CYP2C19 inhibition (pantoprazole, rabeprazole, and lansoprazole are not contraindicated, but safety evidence is lacking and caution is warranted). Overutilization is widespread: up to **36%** of PPI users in one study had no documented appropriate indication, and in other studies as many as **50%** of PPIs prescribed during hospitalization (frequent especially in older adults) may be continued after discharge without a clear indication (p1322–1324).
 
 Role of surgery depends on the problem and the patient's reserve. The chapter discusses referral for medical treatment failure, complications that cannot be controlled endoscopically, and substantial dysphagia or aspiration in association with a large hernia. A difficult symptom needs diagnostic clarification before an operation becomes the answer. Distinguish relief of reflux from evaluation of dysplasia in Barrett esophagus, which requires a decision specific to the mucosal finding. Comorbidity and the expertise of the treating center enter the balance for an older surgical candidate (p1324).
 
@@ -78,6 +68,16 @@ Figure 85-11 distinguishes esophageal, gastric and duodenal-bulb sites. In Figur
 H. pylori and mucosal injury from NSAIDs or aspirin are major causes and can coexist. Figure 85-15 shows both exposures in 26.8% of gastric and 16.8% of duodenal ulcers in the series (p1326). Figure 85-16 compares NSAID or aspirin users with nonusers: gastric ulcers occurred in **20%** of users versus **7.5%** of nonusers, and duodenal ulcers occurred in **21%** of users versus **12%** of nonusers (p1327). Prostaglandins contribute to mucosal defenses; inhibiting cyclooxygenase can undermine those defenses, while aspirin's platelet effect contributes to the consequences of bleeding. Enteric coating or the absence of prior pain does not establish a protected gastric mucosa. Establish which agent is used, dose and frequency, use of nonprescription analgesics, prior ulcer or bleed, and whether anti-inflammatory treatment remains necessary. A patient with a prior bleeding ulcer who must continue an NSAID has a different need for protection from someone with no ongoing exposure (p1325–1327, p1329–1331).
 
 Endoscopy localizes and characterizes the lesion, permits histology and helps identify H. pylori. Gastric ulcers may require biopsy to distinguish benign ulceration from malignancy. A radiographic study cannot replace tissue evaluation where cancer is a concern. If there has been recent bleeding or acid suppression, an initial negative H. pylori result can be falsely reassuring. Review which tests were performed, when antibiotics or a PPI were last taken and which gastric regions were sampled. The chance of missing patchy infection can increase in atrophic mucosa or when sampling is limited to one region (p1326–1328).
+
+### Ulcer treatment and bleeding decisions
+
+The book describes PPI-based clarithromycin triple therapy, including regimens as short as **7 days**, and reports improved clearance with longer treatment (p1328). Treatment history and susceptibility matter when applying these older trial results.
+
+> Current practice (not the book): In North America, when susceptibility is unknown, the ACG (American College of Gastroenterology) recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
+
+The book's higher hemoglobin threshold belongs to its discussion of stabilization. Active blood loss, perfusion and comorbid disease guide immediate assessment alongside the measured value (p1332–1333).
+
+> Current practice (not the book): For hospitalized patients with overt upper gastrointestinal bleeding, the ACG suggests a restrictive red-cell transfusion threshold of 7 g/dL. [American College of Gastroenterology, 2021](https://pubmed.ncbi.nlm.nih.gov/33929377/).
 
 ### H. pylori: establish active infection and document clearance
 
@@ -123,7 +123,7 @@ For secondary prevention, ask why aspirin was prescribed. The book advises early
 
 ### Unexplained iron or vitamin B12 deficiency
 
-Autoimmune atrophic gastritis can remain clinically quiet for years. The pathological process affects the corpus and fundus, replacing functioning gastric mucosa with atrophic or metaplastic tissue. Parietal-cell injury reduces acid secretion; antibodies to intrinsic factor compromise vitamin B12 absorption. Refractory iron deficiency can also bring the patient to attention. A person with early satiety or reflux-like symptoms may be producing little acid, making indefinite empiric acid suppression a poor substitute for explaining the symptoms. Autoimmune atrophic gastritis is three times more common in women than in men (**3:1** ratio), rises in prevalence from **2.5%** in the third decade to **12%** in the eighth decade, and accounts for about **20% to 30%** of refractory iron-deficiency anemia and vitamin B12 deficiency. Gastrin and pepsinogen measurements can support assessment, but definitive diagnosis rests on endoscopic biopsy of the gastric corpus and fundus. Management includes **3-year** endoscopic surveillance for early gastric cancer, screening for concomitant autoimmune disorders (especially thyroiditis and diabetes), parenteral vitamin B12 supplementation, and avoiding inappropriate PPI therapy (p1335).
+Autoimmune atrophic gastritis can remain clinically quiet for years. The pathological process affects the corpus and fundus, replacing functioning gastric mucosa with atrophic or metaplastic tissue. Parietal-cell injury reduces acid secretion; antibodies to intrinsic factor compromise vitamin B12 absorption. Refractory iron deficiency can also bring the patient to attention. A person with early satiety or reflux-like symptoms may be producing little acid, making indefinite empiric acid suppression a poor substitute for explaining the symptoms. Autoimmune atrophic gastritis is three times more common in women than in men (**3:1** ratio), rises in prevalence from **2.5%** in the third decade to **12%** in the eighth decade, and has been reported in about **20% to 30%** of cases of refractory iron-deficiency anemia and vitamin B12 deficiency. Gastrin and pepsinogen measurements can support assessment, but definitive diagnosis rests on endoscopic biopsy of the gastric corpus and fundus. Management includes suggested endoscopic surveillance at **3-year** intervals for early gastric cancer, screening for concomitant autoimmune disorders (especially thyroiditis and diabetes), parenteral vitamin B12 supplementation, and avoiding inappropriate PPI therapy (p1335).
 
 ## Exam traps
 - Cirrhosis does not prove variceal bleeding: more than **50%** of UGIB in cirrhosis is nonvariceal in the population described on p1332.
@@ -133,7 +133,7 @@ Autoimmune atrophic gastritis can remain clinically quiet for years. The patholo
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Medications causing pill esophagitis — book image
+## Drugs that may increase the risk of severe GERD — book image
 <a id="p1316"></a>
 
 ![Hazzard 8e, Table 85-2, p.1316](hazzard8e_ch85_table85-2_p1316.png)
@@ -190,7 +190,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **11. How may upper GI bleeding present without obvious hematemesis?**
 
-<details><summary>Answer</summary>Melena, hematochezia with acute bleeding, or occult blood loss presenting as anemia (p1331).</details>
+<details><summary>Answer</summary>Melena, hematochezia with acute bleeding, or occult blood loss or anemia (p1331).</details>
 
 **12. What is assessed immediately when bleeding is suspected?**
 

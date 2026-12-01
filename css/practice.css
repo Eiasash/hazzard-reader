@@ -239,6 +239,9 @@ body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashc
 body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) .inline-cite-group a[href] {
   font-size:1em!important;
 }
+body #copy p > a.cite-line[href] {
+  font-size:0.65em;padding-block:2px;
+}
 #copy .clinical-sources a[href] {
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }

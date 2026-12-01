@@ -15,11 +15,11 @@ Study summary of Chapter 56; the book and the full chapter are the reference.
 - Hyperphosphorylated tau forms tangles; amyloid oligomers may be toxic. Synaptic loss and tangles correlate with memory deficits better than plaque burden (p839-840).
 - Mitochondrial dysfunction, reduced energy availability, oxidative stress and senescent microglia can increase neuronal vulnerability (p840-841).
 - Cholinergic deficits are more severe in Alzheimer disease; dopaminergic changes may contribute to susceptibility to extrapyramidal drug effects (p842).
-- Chronic stress and glucocorticoids may increase hippocampal vulnerability. Clinical findings do not convincingly show estrogen treatment prevents Alzheimer disease or enhances cognition (p843).
+- Glucocorticoids, including stress-induced rises, may increase hippocampal vulnerability. Clinical findings do not convincingly show estrogen treatment prevents Alzheimer disease or enhances cognition (p843).
 - The balance between neurotrophins and their receptors, together with selective autophagy, influences neuronal survival and protein clearance, and clinical translation requires disease-specific approaches (p843–845).
 
 **Genes, prevention and measurement**
-- IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the brain also regulates lifespan through neuroendocrine pathways in animal models (p845-847).
+- IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the chapter also asks whether the brain regulates lifespan through neuroendocrine pathways, with evidence from animal models (p845-847).
 - Progeroid syndromes are diseases, not proven replicas of normal aging. Epigenetic and glymphatic mechanisms remain active research areas (p846-848).
 - Exercise, cognitive activity, diet, vascular-risk correction and reduced environmental stress may protect brain health; animal dietary-restriction findings are not established human prescriptions (pp848–849). Table 56-4 attributes reduced brain-volume loss and stimulation of neurogenesis to physical exercise (p848).
 - Whether physical and cognitive training complement each other is unclear, although some studies report complementary improvements (p849).

@@ -90,29 +90,13 @@ The team should set a measurable activity goal with the patient and family. Exer
 
 <a href="?chapter=55#book-table-55-4">Table 55-4</a>
 
-## Rehabilitation after fracture or surgery
-
-Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach (<a href="?chapter=55#p832">p832</a>).
-
-After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
-
-**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
-
-> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
-
-Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
-
-Adapt the environment as well as the person. A bathing aid, an appropriate toilet seat or a device for dressing may restore independence in a specific task. Assess whether the patient can operate it and whether it fits at home. Electronic controls and communication aids can help when movement or speech limits participation (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p829">829</a>).
-
-<div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
-
 ## Cardiac, vascular and stroke rehabilitation
 
 ### Cardiac rehabilitation and medical stability
 
 In clinically stable heart failure with reduced ejection fraction and no active congestion, exercise induces peripheral and central adaptations (active-muscle vasodilation, decreased sympathetic activation, and higher peak cardiac output, heart rate, and stroke volume) that reduce exercise intolerance and improve daily function without adversely affecting left ventricular function. Hazzard calls for clinical stability with controlled fluid status for at least 3 to 4 weeks before starting exercise; a remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
 
-Before starting exercise in heart failure, patients must be clinically stable with controlled fluid status for **at least 3 to 4 weeks**. Cardiac rehabilitation improves peak oxygen consumption (VO2) by **15% to 30%** and improves shortness of breath, activities of daily living, anxiety, depression, and general well-being by **15% to 50%** each, with quality-of-life gains appearing as early as **2 months**. Exercise training also yields a **28%** reduction in total mortality and hospitalization and a **29%** reduction in the death rate (<a href="?chapter=55#p830">p830</a>).
+Before starting exercise in heart failure, patients must be clinically stable with controlled fluid status for **at least 3 to 4 weeks**. In heart failure trials, cardiac rehabilitation improvements in peak oxygen consumption (VO2) have ranged from **15% to 30%**, and improvements in shortness of breath, activities of daily living, anxiety, depression, and general well-being have ranged from **15% to 50%** each, with quality-of-life gains seen as early as **2 months** after starting the exercise program. Exercise training also yields a **28%** reduction in total mortality and hospitalization and a **29%** reduction in the death rate (<a href="?chapter=55#p830">p830</a>).
 
 In Parkinsonism, auditory rhythm or visual cues can reduce freezing for some patients. In osteoarthritis, strengthening can improve function and reduce pain, but the exercise that provokes pain should be modified or avoided. Following amputation, previous walking ability, the energy demands of prosthetic gait and capacity to learn matter when planning mobility (<a href="?chapter=55#p830">p830</a>–<a href="?chapter=55#p832">832</a>).
 
@@ -142,11 +126,11 @@ Cognitive impairment calls for an assessment of ability to learn and follow inst
 
 Optimal resistance for strength training is **60% to 80%** of maximal lifting ability, whereas most older beginners should start at **about 40% to 50%** of maximal capacity until movement patterns are mastered (<a href="?chapter=55#p824">p824</a>).
 
-Aerobic capacity training is usually performed for **at least 20 minutes** at **50% to 80%** of maximal oxygen consumption (**3 to 5 times per week**), while older beginners may start with **5 to 10 minutes** of continuous activity at a lower intensity (<a href="?chapter=55#p824">p824</a>).
+Aerobic capacity training is usually performed for **at least 20 minutes** at **50% to 80%** of maximal oxygen consumption and needs to be performed **3 to 5 times per week** to achieve benefits, while older beginners may start with **5 to 10 minutes** of continuous activity at a lower intensity (<a href="?chapter=55#p824">p824</a>).
 
 Functional flexibility requires **at least 90 degrees** of knee flexion to use stairs with a reciprocal gait and **120 to 150 degrees** of shoulder flexion and abduction to reach overhead (<a href="?chapter=55#p825">p825</a>).
 
-Constraint-induced movement therapy (CIMT) forces use of the affected limb for **4 to 6 hours per day** and produced greater upper-extremity motor gains than conventional treatment in a Cochrane review, although between-group differences were not significant at **6 months** (<a href="?chapter=55#p825">p825</a>).
+Constraint-induced movement therapy (CIMT) forces use of the affected limb for **4 to 6 hours per day** and produced greater upper-extremity motor gains than conventional treatment in people after stroke in a Cochrane review, although between-group differences were not significant at **6 months** (<a href="?chapter=55#p825">p825</a>).
 
 For sarcopenia and deconditioning, muscle mass and strength increase when resistance training loads the muscle at **60% to 80%** of one-repetition maximum (**1RM**), performed **2 to 3 times a week** (<a href="?chapter=55#p832">p832</a>).
 
@@ -212,11 +196,27 @@ Motor recovery classically traverses the **seven Brunnstrom stages** (Handbook C
 
 Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [September 2024 Q48](?chapter=bank&q=mcq-f8e2b002ef51e8ed9620074a) · [September 2024 Q36](?chapter=bank&q=mcq-de35ec8f8613614fad033467) · [June 2023 Q76](?chapter=bank&q=mcq-87d97d9a7a60602c31a10797) · [June 2023 Q48](?chapter=bank&q=mcq-04094d640ab7256b38fe0c81) · [June 2023 Q5](?chapter=bank&q=mcq-1c216c76c7ca78a420618afe) · [June 2022 Q83](?chapter=bank&q=mcq-76c3fe4d0034388d48825975)
 
+## Rehabilitation after fracture or surgery
+
+Early mobilization after hip fracture limits deconditioning and the complications of bed rest. Fracture stability determines permissible loading after repair. When feasible, weight bearing as tolerated is easier for older adults to achieve than touchdown loading. After total hip replacement, rehabilitation emphasizes strengthening and gait training, with dislocation precautions appropriate to the surgical approach (<a href="?chapter=55#p832">p832</a>).
+
+After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
+
+**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
+
+> Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
+
+Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
+
+Adapt the environment as well as the person. A bathing aid, an appropriate toilet seat or a device for dressing may restore independence in a specific task. Assess whether the patient can operate it and whether it fits at home. Electronic controls and communication aids can help when movement or speech limits participation (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p829">829</a>).
+
+<div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
+
 ## Key numbers
 
 - Only about **one-third** of eligible patients participate in cardiac rehabilitation, and only **12%** participated in a cohort of more than **600,000** Medicare patients hospitalized for acute coronary syndrome, percutaneous coronary intervention, or coronary artery bypass graft surgery (<a href="?chapter=55#p830">p830</a>).
 
-- In that Medicare cohort, initial mortality was **2.3%** among cardiac rehabilitation participants compared with **5.3%** among nonparticipants, and **5-year** mortality was **16%** for participants compared with **25%** for nonparticipants (<a href="?chapter=55#p830">p830</a>).
+- In that Medicare cohort, mortality was **2.3%** among cardiac rehabilitation participants compared with **5.3%** among nonparticipants, and **5-year** mortality was **16%** for participants compared with **25%** for nonparticipants (<a href="?chapter=55#p830">p830</a>).
 
 - The Functional Independence Measure (FIM) comprises **18** items scored from **1** (total assistance) to **7** (complete independence), where level **6** indicates modified independence ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15); [FIM scoring note](?chapter=55#ch55-fim-safety)).
 

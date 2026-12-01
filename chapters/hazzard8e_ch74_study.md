@@ -10,6 +10,14 @@ Study summary of Chapter 74 - Coronary Heart Disease and Dyslipidemia; the book 
 - Combine two complementary antiplatelet agents with procedural anticoagulation for an 85-year-old undergoing PCI (percutaneous coronary intervention) for MI — [September 2024 Basic Q101](?chapter=74#exam-p1140-mcq-92fb4b43790e0815a2591e91).
 - Choose discharge therapy after NSTEMI and stenting when EF (ejection fraction) is 45%, pulse is below 60 and blood pressure is controlled — [2020 Q55, chapter-level link](?chapter=74#asked-chapter).
 
+## From silent plaque to acute coronary syndrome
+
+Subclinical coronary disease is common well before the first recognized event. Age-related arterial stiffening raises systolic pressure, while impaired filling and high end-diastolic pressure can compromise diastolic coronary flow. Individual plaques often become more fibrotic and calcified, yet the total number of lesions increases. Plaque disruption can activate platelets and coagulation, abruptly reducing blood supply. In-hospital myocardial infarction mortality rises sharply with age—from **less than 1%** below age 50 to about **2.5%** at ages 60 to 69, **4%** at ages 70 to 79, and **8%** at age 80 or older—and **more than two-thirds** of myocardial infarction patients older than **65** fail to reach an emergency department within **6 hours** of symptom onset (with the REACT study finding an extra **14 minutes** of prehospital delay per decade of age starting at age 30) (pp1133–1136).
+
+LDL, total cholesterol and triglycerides generally rise through middle and early old age. A later fall in cholesterol can accompany malnutrition, inflammation or frailty, and healthier survivors also influence comparisons across age groups. A low current LDL therefore does not erase a history of coronary disease. ApoB (apolipoprotein B)-containing particles and lipoprotein(a) provide additional information about atherogenic burden, while LDL remains a major treatment target (pp1134–1135).
+
+A rise or fall in troponin with at least one value above the 99th percentile indicates acute myocardial injury; diagnosing infarction also requires evidence of ischemia. In type 1 MI a coronary plaque event leads to thrombosis. In type 2 MI anemia, sepsis, tachyarrhythmia, hypoxia or another stressor disrupts the oxygen supply–demand balance. Treat the precipitating illness and assess underlying coronary risk. Antithrombotic and invasive strategies appropriate for acute plaque thrombosis may add harm when the primary problem is bleeding or severe illness (pp1136, 1138–1140).
+
 ## Stable chest pressure and the choice of test
 
 <span data-exam-ids="mcq-fa33b286f3d03d33e2242529" data-practice-ids="mcq-a51ab6842992792d49b949f4 mcq-33c500aadbee2b4e641b06a1" data-reader-metadata="exam"></span>
@@ -65,14 +73,6 @@ Beta blockers reduce myocardial oxygen demand and slow the heart, prolonging dia
 
 > Current practice (not the book): STAREE enrolled community-dwelling adults aged at least 70 without clinical cardiovascular disease, diabetes or dementia. Atorvastatin 40 mg reduced major cardiovascular events over a median 5.9 years. The trial did not show a significant improvement in disability-free survival. [STAREE trial, 2026](https://pubmed.ncbi.nlm.nih.gov/42670961/).
 
-## From silent plaque to acute coronary syndrome
-
-Subclinical coronary disease is common well before the first recognized event. Age-related arterial stiffening raises systolic pressure, while impaired filling and high end-diastolic pressure can compromise diastolic coronary flow. Individual plaques often become more fibrotic and calcified, yet the total number of lesions increases. Plaque disruption can activate platelets and coagulation, abruptly reducing blood supply. In-hospital myocardial infarction mortality rises sharply with age—from **less than 1%** below age 50 to about **2.5%** at ages 60 to 69, **4%** at ages 70 to 79, and **8%** at age 80 or older—and **more than two-thirds** of myocardial infarction patients older than **65** fail to reach an emergency department within **6 hours** of symptom onset (with the REACT study finding an extra **14 minutes** of prehospital delay per decade of age starting at age 30) (pp1133–1136).
-
-LDL, total cholesterol and triglycerides generally rise through middle and early old age. A later fall in cholesterol can accompany malnutrition, inflammation or frailty, and healthier survivors also influence comparisons across age groups. A low current LDL therefore does not erase a history of coronary disease. ApoB (apolipoprotein B)-containing particles and lipoprotein(a) provide additional information about atherogenic burden, while LDL remains a major treatment target (pp1134–1135).
-
-A rise or fall in troponin with at least one value above the 99th percentile indicates acute myocardial injury; diagnosing infarction also requires evidence of ischemia. In type 1 MI a coronary plaque event leads to thrombosis. In type 2 MI anemia, sepsis, tachyarrhythmia, hypoxia or another stressor disrupts the oxygen supply–demand balance. Treat the precipitating illness and assess underlying coronary risk. Antithrombotic and invasive strategies appropriate for acute plaque thrombosis may add harm when the primary problem is bleeding or severe illness (pp1136, 1138–1140).
-
 ## Revascularization, frailty and recovery
 
 <span data-practice-ids="mcq-96eb6727b86c119ebda68c71 mcq-a319097e2793cc5213edb7ad" data-reader-metadata="exam"></span>
@@ -118,7 +118,7 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Noninvasive stress-test selection — book image
+### Noninvasive stress-test selection — book image
 <a id="p1139"></a>
 
 ![Hazzard 8e, Figure 74-5, p.1139](hazzard8e_ch74_figure74-5_p1139.png)

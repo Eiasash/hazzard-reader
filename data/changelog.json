@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v388",
+      "date": "2026-12-01",
+      "changes": [
+        "Study and Cram lines rewritten in v387 get back the book's qualifiers, populations and comparators; sections follow the book's topic order with Israeli material last; highlights on reworded lines show again; the Sections sheet folds sub-sections and Cram cards under their headings."
+      ]
+    },
+    {
       "version": "v387",
       "date": "2026-12-01",
       "changes": [
