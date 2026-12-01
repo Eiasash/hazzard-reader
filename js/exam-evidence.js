@@ -133,6 +133,17 @@ window.HazzardEvidence = (() => {
       else if(node.tagName==='IMG')node.before(marker);
       else node.prepend(marker);
     }
+    function findRangeTextOffset(haystack,needle){
+      const direct=haystack.indexOf(needle);
+      if(direct>=0)return direct;
+      const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+      const pattern=esc(needle).replace(/(°F|\blb\b|\boz\b|\bft\b|\bin\.?|\bmg\/dL\b|\bmm\s*Hg\b)/gi,'$1(?:\\s*[\\(\\[]\\s*[^\\)\\]]{1,28}[\\)\\]])?');
+      if(pattern!==esc(needle)){
+        const m=new RegExp(pattern).exec(haystack);
+        if(m)return m.index;
+      }
+      return -1;
+    }
     let active,step=0;
     for(const node of copy.querySelectorAll('a.pg,a[id^="p"],p,li,td,th,img,h2,h3,h4,h5,h6')){
       if(++step%100===0)await new Promise(r=>setTimeout(r,0));
@@ -147,13 +158,17 @@ window.HazzardEvidence = (() => {
           const rest=after.toString().trimStart();
           for(let i=active.length-1;i>=0;i--){
             const p=active[i];
-            if(p.rangeText&&rest.includes(p.rangeText)){
+            if(p.rangeText&&findRangeTextOffset(rest,p.rangeText)>=0){
               const ix=window.HazzardHighlighter.textIndex(block);
-              for(let at=ix.s.indexOf(p.rangeText);at>=0;at=ix.s.indexOf(p.rangeText,at+1)){
+              let at=findRangeTextOffset(ix.s,p.rangeText);
+              while(at>=0){
                 const boundary=document.createRange();
                 boundary.setStart(ix.nodes[at],ix.offs[at]);boundary.collapse(true);
-                if(boundary.compareBoundaryPoints(Range.START_TO_START,after)<0)continue;
-                place(p,block,boundary);active.splice(i,1);break;
+                if(boundary.compareBoundaryPoints(Range.START_TO_START,after)>=0){
+                  place(p,block,boundary);active.splice(i,1);break;
+                }
+                const next=findRangeTextOffset(ix.s.slice(at+1),p.rangeText);
+                at=next>=0?at+1+next:-1;
               }
               continue;
             }
@@ -176,10 +191,10 @@ window.HazzardEvidence = (() => {
         if(p.imageFile){
           if(node.tagName!=='IMG'||(node.dataset.src||node.getAttribute('src')||'').split('/').pop()!==p.imageFile)continue;
         }else if(p.rangeText){
-          if(!text.includes(p.rangeText))continue;
+          if(findRangeTextOffset(text,p.rangeText)<0)continue;
           // During reflow a printed page marker can sit inside a paragraph.
           // Land at the verified words on that page, also in the question preview.
-          const indexed=window.HazzardHighlighter.textIndex(node),at=indexed.s.indexOf(p.rangeText);
+          const indexed=window.HazzardHighlighter.textIndex(node),at=findRangeTextOffset(indexed.s,p.rangeText);
           if(at<0)continue;
           boundary=document.createRange();
           boundary.setStart(indexed.nodes[at],indexed.offs[at]);
@@ -187,6 +202,19 @@ window.HazzardEvidence = (() => {
         }else if(text!==p.passage&&!(p.passage.length>=90&&(text.startsWith(p.passage)||headedText.startsWith(p.passage))))continue;
         active.splice(index,1);
         place(p,node,boundary);
+      }
+    }
+    for(const list of wanted.values()){
+      for(const p of list){
+        if(copy.querySelector('[id="'+CSS.escape(p.anchor)+'"]'))continue;
+        const pg=copy.querySelector('[id="p'+p.page+'"]');
+        if(pg){
+          const alias=document.createElement('span');
+          alias.id=p.anchor;alias.className='exam-passage-target';
+          if(p.printed){alias.dataset.examIds=p.id;alias.dataset.examReadPage=String(p.page);}
+          alias.dataset.readerMetadata='exam';
+          pg.after(alias);
+        }
       }
     }
   }
@@ -579,35 +607,113 @@ window.HazzardEvidence = (() => {
     button.onclick = () => { if (window.HazzardRouter?.canBack?.()) HazzardRouter.back(); else history.back(); };
     bar.append(button);viewport.append(bar);viewport.classList.add('has-exam-return');
   }
-  const NON_HAZZARD_SOURCE_RE=/\b(?:Harrison|Beers|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|Blood|Haematologica|BMJ|FDA|AGS|ATS|ASRA|NICE|WHS|WHO|AHA|ESC|GOLD|KDIGO|NPIAP|USPSTF|ASCO|ESPEN|Brookdale|VasCog)\b/i;
-  const HAZZARD_CONTINUATION_RE=/^(?:and\s+)?(?:pp?\.?\s*\d|pages?\s*\d|ch(?:apter)?\.?\s*\d|tables?\s+\d+[-–]\d+|fig(?:ure)?s?\.?\s*\d+[-–]\d+|\u05e2\u05de[\u05f3']?\s*\d|\u05e4\u05e8\u05e7\s*\d)/i;
-  function splitReferenceClauses(rest){
+  const NON_HAZZARD_SOURCE_RE=/\b(?:Harrison|Beers|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|Blood|Haematologica|BMJ|FDA|AGS|ATS|ASRA|NICE|WHS|WHO|AHA|ESC|GOLD|KDIGO|NPIAP|USPSTF|ASCO|ESPEN|Brookdale|VasCog|ADA|CDC|ACR|EULAR|Endocrine\s+Society|Warden|JAMDA|Stroke\s+Rehab|DSM-5|STEP-HFpEF|Choosing\s+Wisely|IDSA|ACG|AAN|APA|AUA|MASCC|AHRQ|EAU)\b|\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05de\u05e9\u05e8\u05d3\s+\u05d4\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea/i;
+  const HAZZARD_CONTINUATION_RE=/^(?:and\s+|also\s+)?(?:pp?\.?\s*\d|pages?\s*\d|ch(?:apter)?\.?\s*\d|tables?\s+\d+[-–]\d+|fig(?:ure)?s?\.?\s*\d+[-–]\d+|\u05e2\u05de[\u05f3']?\s*\d|\u05e4\u05e8\u05e7\s*\d)/i;
+  const HAZZARD_HEAD_RE=/(?:\bHazzard(?:\s*,?\s*(?:8e|8th\s*ed\.?|7e|7th\s*ed\.?))?|\u05d4\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?)/i;
+  function splitReferenceClausesWithSpans(rest,baseOffset=0){
     const parts=[];let start=0;
     for(let i=0;i<rest.length;i++){
       const ch=rest[i];
-      if(ch===';'){parts.push(rest.slice(start,i));start=i+1;continue;}
+      if(ch===';'||ch==='\u00b7'){parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;}
+      if(ch===','&&i+1<rest.length&&/^\s+\u05d5?(?:\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc)(?=\s|$)/.test(rest.slice(i+1))){
+        parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;
+      }
       if(ch==='.'&&i+1<rest.length&&/\s/.test(rest[i+1])){
         const after=rest.slice(i+1).replace(/^\s+/,'');
-        if(!/^[A-Z\u05d0-\u05ea]/.test(after))continue;
+        if(!/^[A-Z0-9\u05d0-\u05ea]/.test(after))continue;
         const prevWord=(rest.slice(start,i).match(/([A-Za-z.]+)$/)?.[1]||'').toLowerCase();
-        if(['p','pp','ch','fig','ed','al'].includes(prevWord))continue;
-        parts.push(rest.slice(start,i));start=i+1;
+        if(['p','pp','ch','fig','ed','al','vs','no','dr','st'].includes(prevWord))continue;
+        parts.push({start:baseOffset+start,end:baseOffset+i+1,text:rest.slice(start,i+1)});start=i+1;
       }
     }
-    parts.push(rest.slice(start));
+    parts.push({start:baseOffset+start,end:baseOffset+rest.length,text:rest.slice(start)});
     return parts;
+  }
+  function splitReferenceLine(text){
+    const raw=String(text||'');
+    const lm=raw.match(/^((?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*)([^\n]+)/u);
+    if(!lm)return null;
+    const prefixLen=lm[1].length,line=lm[2];
+    const hMatch=line.match(HAZZARD_HEAD_RE);
+    if(!hMatch||/(?:7e|7th|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7)/i.test(hMatch[0]))return null;
+    const segs=splitReferenceClausesWithSpans(line.slice(hMatch.index+hMatch[0].length),hMatch.index+hMatch[0].length);
+    let endIdx=hMatch.index+hMatch[0].length;
+    for(let i=0;i<segs.length;i++){
+      const part=segs[i].text.trim();
+      if(i===0){endIdx=segs[i].end;continue;}
+      if(HAZZARD_CONTINUATION_RE.test(part)&&!NON_HAZZARD_SOURCE_RE.test(part))endIdx=segs[i].end;
+      else break;
+    }
+    const start=prefixLen+hMatch.index;
+    let end=prefixLen+endIdx;
+    while(end>start&&/\s/.test(raw[end-1]))end--;
+    const beforeBody=raw.slice(prefixLen,start).trim();
+    const afterBody=raw.slice(end).replace(/^[\s.;,\u00b7]+|[\s.;,\u00b7]+$/g,'');
+    return {start,end,before:raw.slice(0,start),hazzard:raw.slice(start,end),after:raw.slice(end),isMixed:Boolean(beforeBody||afterBody)};
+  }
+  function linkifyReferenceParagraph(refPara,refHref){
+    if(!refPara||!refHref)return null;
+    const existing=refPara.querySelector('a.mcq-ref-link');
+    if(existing){existing.href=refHref;return existing;}
+    const studyBtn=refPara.querySelector(':scope > a.mcq-ref-study');
+    if(studyBtn)studyBtn.remove();
+    const split=splitReferenceLine(refPara.textContent);
+    const link=document.createElement('a');
+    link.className='mcq-ref-link';
+    link.setAttribute('data-standalone-link','');
+    link.href=refHref;
+    const linkText=document.createElement('span');
+    linkText.className='mcq-ref-link-text';
+    if(!split||!split.isMixed){
+      linkText.append(...refPara.childNodes);
+      link.append(linkText);
+      refPara.prepend(link);
+    }else{
+      link.classList.add('mcq-ref-link-inline');
+      const beforeFrag=document.createDocumentFragment(),midFrag=document.createDocumentFragment(),afterFrag=document.createDocumentFragment();
+      let pos=0;
+      const partition=(node,bTarget,mTarget,aTarget)=>{
+        if(node.nodeType===Node.TEXT_NODE){
+          const txt=node.data,nStart=pos,nEnd=pos+txt.length;
+          pos=nEnd;
+          if(nEnd<=split.start){bTarget.append(document.createTextNode(txt));return;}
+          if(nStart>=split.end){aTarget.append(document.createTextNode(txt));return;}
+          if(nStart<split.start)bTarget.append(document.createTextNode(txt.slice(0,split.start-nStart)));
+          const mA=Math.max(0,split.start-nStart),mB=Math.min(txt.length,split.end-nStart);
+          if(mB>mA)mTarget.append(document.createTextNode(txt.slice(mA,mB)));
+          if(nEnd>split.end)aTarget.append(document.createTextNode(txt.slice(split.end-nStart)));
+          return;
+        }
+        if(node.nodeType===Node.ELEMENT_NODE){
+          const bClone=node.cloneNode(false),mClone=node.cloneNode(false),aClone=node.cloneNode(false);
+          for(const child of [...node.childNodes])partition(child,bClone,mClone,aClone);
+          if(bClone.childNodes.length)bTarget.append(bClone);
+          if(mClone.childNodes.length)mTarget.append(mClone);
+          if(aClone.childNodes.length)aTarget.append(aClone);
+        }
+      };
+      for(const child of [...refPara.childNodes])partition(child,beforeFrag,midFrag,afterFrag);
+      linkText.append(midFrag);
+      link.append(linkText);
+      const lineSpan=document.createElement('span');
+      lineSpan.className='mcq-ref-line';
+      lineSpan.append(beforeFrag,link,afterFrag);
+      refPara.replaceChildren(lineSpan);
+    }
+    if(studyBtn)refPara.append(studyBtn);
+    return link;
   }
   function parseHazzardReference(text,tocChapters=[]){
     const raw=String(text||'');
     const lineMatch=raw.match(/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*([^\n]+)/mu);
     const line=lineMatch?lineMatch[1]:raw;
-    const hMatch=line.match(/(?:\bHazzard(?:\s*,?\s*(?:8e|8th\s*ed\.?|7e|7th\s*ed\.?))?|\u05d4\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?)/i);
+    const hMatch=line.match(HAZZARD_HEAD_RE);
     if(!hMatch)return null;
     if(/(?:7e|7th|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7)/i.test(hMatch[0]))return null;
-    const segments=splitReferenceClauses(line.slice(hMatch.index+hMatch[0].length));
+    const segments=splitReferenceClausesWithSpans(line.slice(hMatch.index+hMatch[0].length));
     const kept=[];
     for(let i=0;i<segments.length;i++){
-      const part=segments[i].trim();
+      const part=segments[i].text.trim();
       if(i===0){kept.push(part);continue;}
       if(HAZZARD_CONTINUATION_RE.test(part)&&!NON_HAZZARD_SOURCE_RE.test(part))kept.push(part);
       else break;
@@ -771,5 +877,5 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

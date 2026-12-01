@@ -427,8 +427,9 @@ window.HazzardStudyPage = (() => {
         return true;
       };
       const fullText = root.textContent || '';
-      for (const m of fullText.matchAll(/(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,12})s?\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
-        const ab = normAbbr(m[1]), ex = m[2].trim();
+      for (const m of fullText.matchAll(/(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,13})\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
+        const raw = normAbbr(m[1]), ex = m[2].trim();
+        const ab = raw.length >= 3 && raw.endsWith('s') && !matchesInitials(raw, ex) && matchesInitials(raw.slice(0, -1), ex) ? raw.slice(0, -1) : raw;
         if (/[A-Z].*[A-Z]/.test(ab) && !/^(?:see|eg|ie|fig|table|ch|pp?\b|not\b|should\b)/i.test(ex) && matchesInitials(ab, ex)) {
           if (!defs.has(ab)) defs.set(ab, ex);
         }
@@ -483,7 +484,7 @@ window.HazzardStudyPage = (() => {
         }
         return info;
       };
-      const tokenRe = /(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,12})(s?)(?![A-Za-z0-9₀-₉–-])/gu;
+      const tokenRe = /(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,13})(?![A-Za-z0-9₀-₉–-])/gu;
       for (const node of textNodes) {
         const text = node.data;
         if (!/[A-Z]/.test(text)) continue;
@@ -493,18 +494,25 @@ window.HazzardStudyPage = (() => {
         tokenRe.lastIndex = 0;
         let m;
         while ((m = tokenRe.exec(text))) {
-          const rawAb = m[1], ab = normAbbr(rawAb), plural = m[2], exp = defs.get(ab);
+          const rawTok = m[1], exactAb = normAbbr(rawTok);
+          let ab = exactAb, exp = defs.get(exactAb), isPlural = false;
+          if (!exp && rawTok.length >= 3 && rawTok.endsWith('s')) {
+            const singAb = normAbbr(rawTok.slice(0, -1));
+            const singExp = defs.get(singAb);
+            if (singExp) { ab = singAb; exp = singExp; isPlural = true; }
+          }
           if (!exp) continue;
           const absStart = nodeStart + m.index;
           const absEnd = absStart + m[0].length;
           const beforeBlock = blockInfo.full.slice(0, absStart);
           const afterBlock = blockInfo.full.slice(absEnd);
-          if (isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) continue;
+          if (!isPlural && isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) continue;
           const normExp = normPhrase(exp);
           const expPrefix = normExp.slice(0, Math.min(12, normExp.length));
+          const initAb = !isPlural && ab.length >= 3 && ab.endsWith('s') ? ab.slice(0, -1) : ab;
           const parenAfter = afterBlock.match(/^\s*[\(\[]\s*([A-Za-z][^)\]]{1,110})[\)\]]/);
           const followedByExpansion = Boolean(
-            parenAfter && (normPhrase(parenAfter[1]).includes(expPrefix) || matchesInitials(ab, parenAfter[1]))
+            parenAfter && (normPhrase(parenAfter[1]).includes(expPrefix) || matchesInitials(initAb, parenAfter[1]))
           );
           const normBeforeTail = normPhrase(beforeBlock.slice(-120));
           let insideParenAfterExpansion = false;
@@ -514,7 +522,7 @@ window.HazzardStudyPage = (() => {
             } else {
               const tailWords = beforeBlock.replace(/[\(\[]\s*$/, '').trim().slice(-100).split(/\s+/);
               for (let k = Math.min(tailWords.length, 8); k >= 2; k--) {
-                if (matchesInitials(ab, tailWords.slice(-k).join(' '))) { insideParenAfterExpansion = true; break; }
+                if (matchesInitials(initAb, tailWords.slice(-k).join(' '))) { insideParenAfterExpansion = true; break; }
               }
             }
           }
@@ -525,9 +533,8 @@ window.HazzardStudyPage = (() => {
           el.className = 'study-abbr';
           el.tabIndex = 0;
           el.dataset.abbr = exp;
-          el.textContent = rawAb;
+          el.textContent = rawTok;
           frag.append(el);
-          if (plural) frag.append(plural);
           last = m.index + m[0].length;
         }
         if (frag) {
@@ -537,7 +544,8 @@ window.HazzardStudyPage = (() => {
       }
     }
     const CHAPTER_RANGES=[[3,22],[23,46],[47,64],[65,82],[83,94],[95,108],[109,116],[117,132],[133,150],[151,156],[157,170],[171,178],[179,190],[191,206],[207,220],[221,236],[237,248],[249,262],[263,276],[277,286],[287,300],[301,316],[317,328],[329,344],[345,360],[361,370],[371,382],[383,398],[399,404],[405,436],[437,452],[453,468],[469,488],[489,502],[503,526],[527,546],[547,554],[555,574],[575,592],[593,604],[605,614],[615,632],[633,642],[643,664],[665,678],[679,698],[699,718],[719,728],[729,740],[741,758],[759,778],[779,792],[793,804],[805,816],[817,834],[835,852],[853,878],[879,892],[893,918],[919,934],[935,952],[953,980],[981,996],[997,1006],[1007,1020],[1021,1044],[1045,1054],[1055,1070],[1071,1076],[1077,1088],[1089,1096],[1097,1114],[1115,1132],[1133,1148],[1149,1164],[1165,1192],[1193,1208],[1209,1218],[1219,1228],[1229,1234],[1235,1266],[1267,1276],[1277,1298],[1299,1314],[1315,1336],[1337,1352],[1353,1380],[1381,1394],[1395,1408],[1409,1420],[1421,1434],[1435,1454],[1455,1472],[1473,1482],[1483,1508],[1509,1524],[1525,1544],[1545,1558],[1559,1588],[1589,1606],[1607,1628],[1629,1642],[1643,1666],[1667,1678],[1679,1698],[1699,1718],[1719,1732],[1733,1740]];
-    const EXT_SOURCE_RE=/\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[\u2013-]SIO|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05d7\u05d5\u05e7/i;
+    const EXT_SOURCE_RE=/\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[\u2013-]SIO|Choosing\s+Wisely|Handbook|Yearbook|Infographic|AHA\/ASA|ADA|ESC|EACTS|Studenski|Swanson|Robinson|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05d7\u05d5\u05e7/i;
+    const HAZZARD_WORD_RE=/(?:\bHazzard\b|\u05d4\u05d6\u05d0\u05e8\u05d3|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3)/i;
     function sentenceStartBefore(text,end){
       for(let i=end-2;i>=0;i--){
         const ch=text[i];
@@ -556,15 +564,23 @@ window.HazzardStudyPage = (() => {
       const clause=slice.slice(cut);
       if(!EXT_SOURCE_RE.test(clause))return false;
       const lastExt=Math.max(...[...clause.matchAll(new RegExp(EXT_SOURCE_RE.source,'gi'))].map(m=>m.index));
-      const lastHaz=[...clause.matchAll(/\bHazzard\b/gi)].pop()?.index??-1;
+      const lastHaz=[...clause.matchAll(new RegExp(HAZZARD_WORD_RE.source,'gi'))].pop()?.index??-1;
       return lastExt>lastHaz;
+    }
+    function hasExplicitHazzardAttribution(text,index){
+      const sent=text.slice(sentenceStartBefore(text,index),index);
+      const hazMatches=[...sent.matchAll(new RegExp(HAZZARD_WORD_RE.source,'gi'))];
+      if(!hazMatches.length)return false;
+      const afterHaz=sent.slice(hazMatches.at(-1).index);
+      if(/\b(?:7e|7th)\b|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7/i.test(afterHaz))return false;
+      return !EXT_SOURCE_RE.test(afterHaz);
     }
     function linkifyCitations(root,chapter,options={}){
       const base=String(chapter||'').replace(/s$/,'');
       if(!root||!/^\d+$/.test(base))return;
       const ownIdx=Number(base)-1;
       if(ownIdx<0||ownIdx>=CHAPTER_RANGES.length)return;
-      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,[data-non-hazzard="1"]';
+      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,.memory-aid-source';
       const skipSelector=options.allowCram?skipBase+',[data-reader-metadata]:not([data-reader-metadata="cram-panel"])':skipBase+',[data-reader-metadata]';
       const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
         acceptNode(n){
@@ -582,9 +598,16 @@ window.HazzardStudyPage = (() => {
         a.textContent=text;
         return a;
       };
+      const chapterForPage=(a,b)=>{
+        if(b<a||b-a>35)return null;
+        const idx=CHAPTER_RANGES.findIndex(([lo,hi])=>a>=lo&&b<=hi);
+        return idx>=0?String(idx+1):null;
+      };
       for(const node of textNodes){
         const text=node.data;
+        const inNonHazzard=Boolean(node.parentElement?.closest('[data-non-hazzard="1"]'));
         const block=node.parentElement?.closest('p,li,td,th,dd,dt,h3,h4,blockquote,.memory-aid');
+        if(inNonHazzard&&!HAZZARD_WORD_RE.test(block?.textContent||text))continue;
         const blockPrefix=(()=>{
           if(!block)return '';
           let out='';
@@ -598,7 +621,8 @@ window.HazzardStudyPage = (() => {
         while((m=citeRe.exec(text))){
           const fullStart=blockPrefix.length+m.index;
           const fullText=blockPrefix+text;
-          if(clauseHasExternalSource(fullText,fullStart))continue;
+          const explicitHaz=hasExplicitHazzardAttribution(fullText,fullStart);
+          if(inNonHazzard?!explicitHaz:clauseHasExternalSource(fullText,fullStart))continue;
           if(m[1]){
             // Multi-object list e.g. Tables 8-1 & 8-2 or Figures 50-1 to 50-3
             const kind=/^t/i.test(m[1])?'table':'figure';
@@ -651,20 +675,25 @@ window.HazzardStudyPage = (() => {
             const targetCh=useQual?String(qualCh):base;
             let validCount=0;
             const spans=segs.map(s=>{
-              const ok=s.a>=allowedRange[0]&&s.b<=allowedRange[1]&&s.b>=s.a&&s.b-s.a<=35;
+              let ok=s.a>=allowedRange[0]&&s.b<=allowedRange[1]&&s.b>=s.a&&s.b-s.a<=35;
+              let ch=targetCh;
+              if(!ok&&!useQual&&explicitHaz){
+                const resolvedCh=chapterForPage(s.a,s.b);
+                if(resolvedCh){ok=true;ch=resolvedCh;}
+              }
               if(ok)validCount++;
-              return {...s,ok};
+              return {...s,ok,ch};
             });
             if(!validCount)continue;
             frag||=document.createDocumentFragment();
             if(m.index>last)frag.append(text.slice(last,m.index));
             if(spans.length===1&&spans[0].ok){
-              frag.append(makeLink('?chapter='+targetCh+'#p'+spans[0].a,m[0],true));
+              frag.append(makeLink('?chapter='+spans[0].ch+'#p'+spans[0].a,m[0],true));
             }else{
               let subLast=0;
               const prefix=m[0].slice(0,listOffset);
               if(spans[0].ok){
-                frag.append(makeLink('?chapter='+targetCh+'#p'+spans[0].a,prefix+spans[0].text,true));
+                frag.append(makeLink('?chapter='+spans[0].ch+'#p'+spans[0].a,prefix+spans[0].text,true));
                 subLast=spans[0].end;
               }else{
                 frag.append(prefix);
@@ -672,7 +701,7 @@ window.HazzardStudyPage = (() => {
               for(let i=(spans[0].ok?1:0);i<spans.length;i++){
                 const sp=spans[i];
                 if(sp.start>subLast)frag.append(listStr.slice(subLast,sp.start));
-                if(sp.ok)frag.append(makeLink('?chapter='+targetCh+'#p'+sp.a,sp.text,true));
+                if(sp.ok)frag.append(makeLink('?chapter='+sp.ch+'#p'+sp.a,sp.text,true));
                 else frag.append(sp.text);
                 subLast=sp.end;
               }
@@ -689,7 +718,36 @@ window.HazzardStudyPage = (() => {
     }
     function findStudyTarget(copy,studyQ,studyP){
       if(!copy)return null;
-      const wrap=el=>el?.closest('.memory-aid,li,p,details.study-self-check,.study-question-row')||el;
+      const itemMentionsPage=(el,p)=>{
+        if(!(p>0))return false;
+        for(const a of el.querySelectorAll('a[href*="#p"]')){
+          const m=(a.getAttribute('href')||'').match(/#p(\d+)\b/);
+          if(m&&Number(m[1])===p)return true;
+        }
+        for(const pm of el.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
+          const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
+          if(a<=p&&p<=b)return true;
+        }
+        return false;
+      };
+      const resolveMemoryAid=(aid,p)=>{
+        if(!aid)return null;
+        if(p>0){
+          const lis=[...aid.querySelectorAll('li')].filter(li=>itemMentionsPage(li,p));
+          if(lis.length===1)return lis[0];
+        }
+        return aid.querySelector('h3')||aid;
+      };
+      const wrap=el=>{
+        if(!el)return null;
+        const aid=el.closest('.memory-aid');
+        if(aid){
+          const li=el.closest('li');
+          if(li&&aid.contains(li))return li;
+          return resolveMemoryAid(aid,studyP);
+        }
+        return el.closest('li,p,details.study-self-check,.study-question-row')||el;
+      };
       if(studyQ){
         const matchesQ=el=>{
           if((el.dataset?.examIds||'').split(/\s+/).includes(studyQ))return true;
@@ -711,7 +769,7 @@ window.HazzardStudyPage = (() => {
           if(aid.matches(skip))continue;
           for(const seg of aid.dataset.studyPages.split(',')){
             const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
-            if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1])return aid;
+            if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1])return resolveMemoryAid(aid,studyP);
           }
         }
         for(const link of copy.querySelectorAll('a[href*="#p"]')){
@@ -720,11 +778,8 @@ window.HazzardStudyPage = (() => {
           if(m&&Number(m[1])===studyP)return wrap(link);
         }
         for(const block of copy.querySelectorAll('li,p,.memory-aid')){
-          if(block.closest(skip)||block.querySelector('li,p'))continue;
-          for(const pm of block.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
-            const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
-            if(a<=studyP&&studyP<=b)return wrap(block);
-          }
+          if(block.closest(skip)||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
+          if(itemMentionsPage(block,studyP))return wrap(block);
         }
       }
       return null;

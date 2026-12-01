@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v377",
+      "date": "2026-12-01",
+      "changes": [
+        "Restored saved highlights across reworded Study passages, excluded annulled official questions from mock scoring, aligned flashcard passages, split mixed-source and long question citations, fixed missing-anchor and Study-passage landings, linked Hazzard references inside external Cram cards, enabled plural abbreviation tooltips, and corrected Study chapter numbers and doubled expansions."
+      ]
+    },
+    {
       "version": "v376",
       "date": "2026-12-01",
       "changes": [
