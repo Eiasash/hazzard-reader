@@ -28,6 +28,8 @@ Ask what the patient was doing when the pressure began, what relieved it and whe
 
 Anatomic and functional tests answer different questions. CT angiography displays luminal narrowing. A functional study asks whether flow meets demand during stress. In the older PROMISE (Prospective Multicenter Imaging Study for Evaluation of Chest Pain) participants described in the chapter, functional testing stratified later cardiovascular death or MI more effectively than a positive CT stenosis criterion. In an older patient with no symptoms, a baseline ECG may reveal a silent prior MI, but routine imaging or stress testing solely to find subclinical disease is generally discouraged (pp1137–1138).
 
+> Current practice (not the book): In 10-year PROMISE follow-up (median 10.6 years), initial coronary CT angiography and initial stress testing yielded similar all-cause mortality (14.3% vs 14.5%; HR 0.98) and cardiovascular mortality (HR 0.84, 95% CI 0.67–1.05), with no interaction by age (<60 vs ≥60 years); across the full cohort, any abnormal CT angiography (including mild nonobstructive CAD) predicted higher 10-year mortality (adjusted HR 1.99–3.44), whereas on stress testing only severe abnormality predicted mortality (HR 1.45). [PROMISE 10-year follow-up, JAMA Cardiol, Oct 2025](https://pubmed.ncbi.nlm.nih.gov/40864459/).
+
 ## Antiplatelet therapy and anticoagulation
 
 <span data-exam-ids="mcq-50a8d3094541c315ba9859cf" data-practice-ids="mcq-842bf1469714cd818d12049a mcq-0f75891e9431555b7ea18a0f" data-reader-metadata="exam"></span>
@@ -76,6 +78,8 @@ A rise or fall in troponin with at least one value above the 99th percentile ind
 <span data-practice-ids="mcq-96eb6727b86c119ebda68c71 mcq-a319097e2793cc5213edb7ad" data-reader-metadata="exam"></span>
 
 **Stable angina.** An angiographic stenosis alone does not establish who benefits from intervention. Start with symptom control, secondary prevention and practical assistance with medication use. In ISCHEMIA (International Study of Comparative Health Effectiveness with Medical and Invasive Approaches), an initial invasive approach did not improve the composite cardiovascular outcome or survival compared with initial medical treatment in the selected stable population with EF at least 35%. Patients with frequent angina had more symptom relief with revascularization. Left-main disease, multivessel disease with poor ventricular function, and persistent disabling angina are different decisions. Anatomy, myocardial viability, goals and procedural risk enter the choice between PCI and CABG (pp1138, 1144–1145).
+
+> Current practice (not the book): In ISCHEMIA-EXTEND (median 9-year follow-up), 11-year all-cause mortality (25.8% invasive vs 26.9% conservative; adjusted HR 0.97) and cardiovascular mortality (15.8% vs 17.1%; adjusted HR 0.88, 95% CI 0.75–1.02) did not differ significantly between routine initial invasive and conservative strategies. [ISCHEMIA-EXTEND, JAMA, Nov 2026](https://pubmed.ncbi.nlm.nih.gov/42998244/).
 
 **Acute MI.** In STEMI (ST-segment elevation MI), open the culprit artery promptly. Timely primary PCI is preferred when available. If timely PCI is impossible, fibrinolysis may help an eligible patient in the treatment window, but intracranial bleeding risk increases with age. For NSTEMI assess ventricular function and recurrent ischemic risk. The chapter's trials favor early angiography in many high-risk older adults. Consider renal reserve, bleeding, frailty and the outcomes the patient wants when choosing an invasive or ischemia-driven strategy (pp1143–1147).
 
