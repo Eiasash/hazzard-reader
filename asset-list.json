@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "9807ad0e20e4666f500492d50fc84f6f778beb55745840b35bda9fce1e3b88ab",
-      "bytes": 523496
+      "sha256": "e9aae3666883c1a9218c07e50247e44ba9968d318c7737d646feb0ac0bc5746a",
+      "bytes": 526573
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10608,8 +10608,8 @@
     },
     {
       "url": "./js/reader-storage.js",
-      "sha256": "245e0dd586abaff43aa6081812616974679c6ed34241726d484709a99dc80a41",
-      "bytes": 37890
+      "sha256": "c5d6dbc6bd39d48ba04aa9b2e65a67a7534b677a2943b3200155a4a05e1447fe",
+      "bytes": 38371
     },
     {
       "url": "./js/reader-whats-new.js",
