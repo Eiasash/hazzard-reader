@@ -1378,8 +1378,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch27_study.md",
-      "sha256": "f406e417f028f3ee33601af3dc9ac126cdf357f193ebff992f02e566b7b32387",
-      "bytes": 36269
+      "sha256": "4025d57156c061729b7d5044c768d29ac66edbe54d0bacb507ceef14e7a5451a",
+      "bytes": 36272
     },
     {
       "url": "./chapters/hazzard8e_ch27_table-27-1_p372.webp",
@@ -6013,13 +6013,13 @@
     },
     {
       "url": "./css/memory-aids.css",
-      "sha256": "7e6108ef2bde3c377320bad16f5e78937b0a59980760aa7b75484e247fadf3d6",
-      "bytes": 3050
+      "sha256": "b43b347c87c84d41d7726dd9a349cbce4984e7f43b83226677c6a7869ee3badd",
+      "bytes": 3020
     },
     {
       "url": "./css/practice.css",
-      "sha256": "9ee22b68c6905804813a4c0e8d9fa3874c0572a40aca2db31d449450bbe6c146",
-      "bytes": 33698
+      "sha256": "23e1940dfc2c31ae2120d447833f9168afa27c86b1b31454fd3ea347f8ecacd5",
+      "bytes": 33669
     },
     {
       "url": "./css/reader-accessibility.css",
@@ -6038,8 +6038,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "3e1f72a1e7552fcbde3f40c7619de400dcc132074a0edef772844204f47b3254",
-      "bytes": 40013
+      "sha256": "12690ba8019158adfe484c25a6b381007354faf07f9b19de7f800dee0d837137",
+      "bytes": 39983
     },
     {
       "url": "./css/reading-companion.css",
