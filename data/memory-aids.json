@@ -1670,7 +1670,7 @@
               "Mini-Mental State Examination (MMSE, 7 to 10 minutes; sensitivity 88%, specificity 94%): most widely studied worldwide and required for some drug reimbursements, but has education, age, language, and culture bias, a ceiling effect in highly educated patients, requires in-person testing, and is proprietary (must be purchased unless administered from memory) (pp. 121–122, Table 8-4)",
               "Montreal Cognitive Assessment (MoCA, 10 to 15 minutes; sensitivity 94%, specificity 94%): designed for mild cognitive impairment (MCI), tests multiple domains, multiple languages plus blind and telephone versions available, but lacks general-practice studies, has education bias when 12 years or less of education, and requires paid certification (pp. 121–122, Table 8-4)",
               "Rowland Universal Dementia Assessment Scale (RUDAS, 10 minutes; sensitivity 89%, specificity 98%): developed for culturally and linguistically diverse populations and easily translated, but requires in-person administration for visuospatial orientation and education adjustment on cube drawing if limited or no schooling (pp. 121–122, Table 8-4)",
-              "Hospitalized older adults: assess mental status on admission and periodically because of high delirium risk, interpreting findings relative to baseline and clinical context; Confusion Assessment Method (CAM, with ICU version) evaluates acute change or fluctuating course, inattention, disorganized thinking, and altered level of consciousness; Ultra Brief 2-item bedside screen asks days of the week backward and what day of the week it is; reassess cognition several weeks after delirium resolves (pp. 122–123)"
+              "Hospitalized older adults: assess mental status on admission and periodically because of high delirium risk, interpreting findings relative to baseline and clinical context; Confusion Assessment Method (CAM, with ICU version) evaluates acute change or fluctuating course, inattention, disorganized thinking, and altered level of consciousness; Ultra Brief 2-item bedside screen asks for today’s weekday and the months backward from December (Table 58-3, p884; p123 prints days backward); reassess cognition several weeks after delirium resolves (pp. 122–123)"
             ]
           },
           {
@@ -3951,7 +3951,7 @@
       },
       {
         "title": "Postacute Care Continuum: Clinical Settings & Staffing",
-        "mnemonic": "Intensive rehab (daily/frequent MD + multi-therapy) vs Skilled nursing (24h nursing, slower pace) vs Assisted living vs Hospice (24/7 symptom support)",
+        "mnemonic": "Intensive rehab (daily/frequent MD + multi-therapy) vs Skilled nursing (24h nursing, slower pace) vs Assisted living vs Hospice (nurse or physician available or on call 24/7; custodial care excluded outside the inpatient unit)",
         "page": "251–253",
         "groups": [
           {
@@ -3960,7 +3960,7 @@
               "Extended complex hospital care: multidisciplinary care for medically complex patients (e.g., prolonged mechanical ventilation) with daily physician visits.",
               "Inpatient rehabilitation: intensive multidisciplinary rehabilitation (RN, OT, PT, SLP, SW) typically for acute orthopedic or neurologic injury with frequent physician oversight.",
               "Skilled nursing and institutional long-term care: 24-hour nursing support for patients with significant deficits in activities of daily living (ADLs) who require slower-paced rehabilitation or ongoing custodial nursing care.",
-              "Assisted living & hospice: assisted living offers group residential support with minimal on-site nursing; hospice provides 24/7 interdisciplinary palliative symptom control at home or in an inpatient unit.",
+              "Assisted living & hospice: assisted living offers group residential support with minimal on-site nursing; hospice provides palliative care at home or in an inpatient unit, with a nurse or physician available or on call around the clock. It excludes custodial care outside the inpatient unit.",
               "For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing). For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009)."
             ]
           }
@@ -5673,7 +5673,7 @@
             "items": [
               "Frailty phenotype (5 domains) — strongly associated with postoperative delirium",
               "FRAIL Scale (5 domains) — postoperative delirium; mortality and complications in emergency surgery",
-              "Edmonton Frail Scale (17 deficits) — postoperative complications (weakly to moderately discriminative for mortality)",
+              "Edmonton Frail Scale (11 scored prompts, maximum 17 points; Table 27-2 prints “17 deficits”) — postoperative complications (weakly to moderately discriminative for mortality)",
               "Clinical Frailty Scale (9-point) — mortality and discharge not to home"
             ]
           },
@@ -9676,7 +9676,7 @@
             "title": "Risk screening & reassessment cadence (pp. 682–684)",
             "items": [
               "Severely restricted mobility is the most important risk factor across all populations and a necessary condition for pressure injury; in one monitored geriatric study, 0% of patients with more than 50 nocturnal movements developed a pressure injury, compared with 90% of those with 20 or fewer movements per night (p. 682).",
-              "Braden Pressure Sore Risk Assessment scores six risk areas to target interventions (outperforming clinical judgment alone, especially at moderate risk); reassess acute-care patients every shift, home-health patients weekly for 4 weeks and then every other week, and nursing home residents weekly for 4 weeks and then quarterly (or with clinical change, p. 683).",
+              "Braden Pressure Sore Risk Assessment scores six risk areas to target interventions (outperforming clinical judgment alone, especially at moderate risk); reassess acute-care patients every shift, home-health patients weekly for 4 weeks and then every other week depending on their condition and visit frequency, and nursing home residents weekly for 4 weeks and then quarterly or with a change in condition (p. 683).",
               "High-risk hospital and surgical flags — age older than 75 years, age older than 65 years scheduled for surgery of 3 hours or longer, hospital transport more than 1 hour, found down for a prolonged time, nursing home admission or readmission, and intraoperative hypotension (p. 682); intensive care unit sepsis, surgery 8 hours or longer, or long-term vasopressors (p. 683); operating room surgery exceeding 3 hours, American Society of Anesthesiologists (ASA) score of 3 or higher, or prone positioning (p. 684)."
             ]
           },
@@ -10969,12 +10969,12 @@
             ]
           },
           {
-            "title": "BMD (p. 771)",
+            "title": "BMD and turnover markers (pp. 771–772)",
             "items": [
               "DXA preferred (lower cost and radiation, better reproducibility than QCT); peripheral densitometry predicts fractures over the next 12 months",
               "Measure bone mineral density (BMD) in postmenopausal women younger than 65 years with risk factors, all women older than 65 years, patients with a minimal-trauma fracture starting treatment (baseline), and perimenopausal women or older men starting long-term corticosteroids; wait about 2 years between tests for monitoring",
               "In a study of more than 200,000 postmenopausal women, screening found previously undetected low bone mineral density (BMD) in about 50% (including 7% with osteoporosis), and another study showed screening reduced hip fracture incidence by 36%. In the Study of Osteoporotic Fractures (SOF), 54% of hip fractures occurred in women with a T-score better than −2.5; at age 80, the 10-year fracture risk is more than twice that at age 50 with the same T-score",
-              "Turnover markers are not recommended for screening or diagnosis; resorption markers can be rechecked as early as 6 weeks to assess response"
+              "Turnover markers are not recommended for screening or diagnosis; resorption markers can be rechecked as early as 6 weeks after starting therapy to assess response (p772)"
             ]
           }
         ],
@@ -11042,7 +11042,7 @@
             "title": "ONJ, atypical femoral fracture and holidays (pp. 776–777)",
             "items": [
               "Osteonecrosis of the jaw (ONJ) is exposed necrotic maxillofacial bone that does not heal within 8 weeks. It is very rare at osteoporosis doses (estimated incidence 0.001% to 0.01%, and 0.02% to 0.06% with oral bisphosphonates in postmenopausal osteoporosis); a dental checkup should not delay treatment",
-              "Atypical femoral fractures (AFFs) occur in the subtrochanteric or diaphyseal lateral cortex with a transverse or short oblique configuration and cortical thickening. The absolute risk on bisphosphonates is 3.2 to 50 cases per 100,000 person-years, rising to more than 100 per 100,000 person-years with long-term use; obtain an x-ray for groin or thigh pain (fracture precedes pain in most cases per the book), and note that risk falls rapidly after stopping",
+              "Atypical femoral fractures (AFFs) occur in the subtrochanteric or diaphyseal lateral cortex with a transverse or short oblique configuration and cortical thickening. The absolute risk on bisphosphonates is 3.2 to 50 cases per 100,000 person-years, and may exceed 100 per 100,000 person-years with long-term use; obtain an x-ray for groin or thigh pain (fracture precedes pain in most cases per the book), and note that risk falls rapidly after stopping",
               "Consider a drug holiday after 3 to 5 years of antiresorptive therapy for patients at moderate or low risk; high-risk patients may benefit from treatment beyond 5 years (in pooled extension trials, fracture rates were 9.3% to 11% with 6 or more years of bisphosphonates compared with 8.0% to 8.8% after switching to placebo)"
             ]
           }
@@ -11943,7 +11943,8 @@
             "items": [
               "Assess rehab potential when acute medical illness has resolved — Table 55-2 reasons for possible delay: delirium or altered LOC (unable to cooperate/learn), hemodynamic instability (unsafe for certain exercises), occult fracture and bony metastasis (weightbearing/resistance could worsen or cause fracture), acute infections (eg, bladder infection, pneumonia), acute skin or joint infection (fatigue, pain, muscle splinting), acute inflammatory disease (resistive exercises may impair recovery), and acute orthopedic conditions (joint instability)",
               "Table 55-3 modifiers: cognitive impairment (more limited goals; use existing skills and interventions not requiring carryover), long-standing disability (compensatory strategies or deconditioning), limited motivation (well-defined measurable steps), prior rehab for same problem (limited unless new decline), terminal illness (reduce caregiver burden and discomfort), extreme mild/severe disability, social/cultural circumstances, and malnutrition (unable to build muscle until improved)",
-              "Clinical setting features (p. 822): Inpatient rehabilitation hospital provides an interdisciplinary team, daily physician visits, and 24-h rehabilitation nursing for intensive therapy; skilled nursing provides 24-h nursing with less frequent physician visits and slower-paced therapy; home rehabilitation delivers intermittent nursing and therapy at home. For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing)."
+              "Clinical setting features (p. 822): Inpatient rehabilitation hospital provides an interdisciplinary team, daily physician visits, and 24-h rehabilitation nursing for intensive therapy; skilled nursing provides 24-h nursing with less frequent physician visits and slower-paced therapy; home rehabilitation delivers intermittent nursing and therapy at home. For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing).",
+              "Current practice (AHA/ASA 2026): After stroke, offer an inpatient rehabilitation facility (IRF) over a skilled nursing facility (SNF) when the patient qualifies, to improve function and the chance of discharge to the community (class 1, B-NR). When home is unsafe, an SNF can help if the patient cannot access or qualify for an IRF (class 2a, C-LD) or still needs care after an IRF stay (class 2a, C-EO). [Richards et al., section 2.1, p e523](https://doi.org/10.1161/STR.0000000000000536)."
             ]
           },
           {
@@ -11987,6 +11988,7 @@
               "Can begin as early as 24 to 48 hours poststroke once medically stable; organized inpatient interdisciplinary rehab or stroke unit care improves outcomes including reduced odds of death",
               "Dysphagia & aspiration: aspiration can be silent in up to one-third of patients with dysphagia; communication disorders (including aphasia) occur in one-third of patients (worse prognosis with advanced age or delayed treatment)",
               "Bladder incontinence: 50% to 70% during the first month, returning to general-population levels by 6 months (manage with timed voiding schedules and monitoring postvoid residuals)",
+              "Current practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual to plan bladder care (class 1, B-NR). [Richards et al., section 3.3, p e530](https://doi.org/10.1161/STR.0000000000000536).",
               "Hemiplegic shoulder pain: affects 34% to 84% poststroke (major risk factors: advanced age, changes in muscle tone) — treat with proper positioning to avoid joint subluxation and early ROM exercises to prevent contractures and spasticity; some evidence electrical stimulation improves pain for up to 6 months",
               "Poststroke depression: 15% to 70% depending on the study; has a significant negative effect on rehab and several antidepressants are associated with improvement"
             ]
@@ -13077,7 +13079,7 @@
       },
       {
         "title": "AD epidemiology, genetics (APOE vs. familial), risk factors & neuropathology",
-        "mnemonic": "Age 3–17–32%; PSEN1 78% (14) > APP 18% (21) > PSEN2 4% (1); APOE4 (19): 1→4×, 2→12×",
+        "mnemonic": "Age 3–17–32%; PSEN1 78% (14) > APP 18% (21) > PSEN2 4% (1); APOE4 (19): at least one copy, 4× risk; two copies, 12×",
         "page": "894–899",
         "groups": [
           {
@@ -13092,7 +13094,7 @@
             "title": "Genetics: familial mutations vs. APOE susceptibility (pp. 895, 897–898, 906)",
             "items": [
               "Familial younger-onset Alzheimer disease (under 65 years, typically presenting in the late 40s or early 50s and clinically indistinguishable from late-onset disease) accounts for 1% to 5% of all cases. More than 250 known mutations across PSEN1 (chromosome 14, about 200 mutations, 78% of familial mutations), APP (chromosome 21, about 33 mutations, about 18% of younger-onset autosomal dominant cases), and PSEN2 (chromosome 1, about 22 mutations, about 4% of familial mutations) explain approximately 40% of familial cases and 0.5% of Alzheimer disease overall.",
-              "Apolipoprotein E (APOE, chromosome 19; alleles ε2, ε3, ε4) is the only established susceptibility gene consistently linked to late-onset Alzheimer disease: one ε4 copy increases risk 4-fold and two copies increase risk 12-fold, whereas ε2 confers protection (pp. 895, 898).",
+              "Apolipoprotein E (APOE, chromosome 19; alleles ε2, ε3, ε4) is the only established susceptibility gene consistently linked to late-onset Alzheimer disease: at least one ε4 copy increases risk 4-fold and two copies increase risk 12-fold, whereas ε2 confers protection (pp. 895, 898).",
               "Framingham study by age 85: 55% of ε4 homozygotes, 27% of ε4 heterozygotes, and 9% of noncarriers developed AD; ε4 alone is neither necessary nor sufficient to cause AD (pp. 895, 898)",
               "Genetic testing for APOE ε4 is NOT recommended in routine clinical practice; PSEN1/PSEN2/APP testing should be reserved for specialists evaluating suspected familial AD (p. 906)"
             ]
@@ -14442,7 +14444,7 @@
       },
       {
         "title": "Acute ischemic stroke reperfusion: IV thrombolysis, thrombectomy & post-reperfusion care",
-        "mnemonic": "IVT 0.9 mg/kg (10% bolus, 1h) <=4.5h, BP <180/105 x24h; MT 0–8h NNT 2.6, DAWN 6–24h, DEFUSE-3 6–16h",
+        "mnemonic": "IV alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 1h) <=4.5h, BP <180/105 x24h; MT 0–8h NNT 2.6, DAWN 6–24h, DEFUSE-3 6–16h",
         "page": "964–970, 974",
         "groups": [
           {
@@ -14457,7 +14459,7 @@
             "items": [
               "Standard IV alteplase dose: 0.9 mg/kg (10% immediate bolus, 90% over 1 hour; US label max 90 mg); earlier treatment yields better outcomes (minimize door-to-needle time); age alone does NOT negate benefit in older adults (NINDS)",
               "In the NINDS trial (within 3 hours), intravenous alteplase produced a 12% absolute increase in good outcome despite a 6% risk of symptomatic intracranial hemorrhage (sICH, more than half fatal). In ECASS (European Cooperative Acute Stroke Study) III (3 to 4.5 hours; mean 3 hours 59 minutes), alteplase gave a 7.2% absolute increase in modified Rankin score 0 to 1 at 90 days, with similar mortality and sICH in 2.4% vs 0.3% with placebo (ECASS III excluded patients older than 80 years, severe stroke, and prior stroke with diabetes, but American Heart Association/American Stroke Association (AHA/ASA) guidelines recommend individualized risk-benefit assessment rather than rigid exclusion)",
-              "Extended-window and wake-up intravenous thrombolysis (about 20% of strokes occur during sleep): in WAKE-UP (magnetic resonance imaging DWI-FLAIR mismatch, last-known-well (LKW) more than 4.5 hours earlier, median National Institutes of Health Stroke Scale (NIHSS) 6), alteplase achieved an excellent outcome in 53.3% vs 41.8% in controls (p = 0.02). In EXTEND (computed tomography or magnetic resonance perfusion core-perfusion mismatch at 4.5 to 9 hours or from midpoint of sleep), alteplase achieved an excellent 90-day outcome in 35.4% vs 29.5% with placebo (p = 0.04; sICH 6.2% vs 0.9%)",
+              "Extended-window and wake-up intravenous thrombolysis (about 20% of strokes occur during sleep): in WAKE-UP (magnetic resonance imaging DWI-FLAIR mismatch, last-known-well (LKW) more than 4.5 hours earlier, median National Institutes of Health Stroke Scale (NIHSS) 6), alteplase achieved an excellent outcome in 53.3% vs 41.8% in controls (p = 0.02). In EXTEND (computed tomography or magnetic resonance perfusion core-perfusion mismatch at 4.5 to 9 hours or from midpoint of sleep), alteplase achieved an excellent 90-day outcome in 35.4% vs 29.5% with placebo (p = 0.04; sICH 6.2% vs 0.9%). Current practice (AHA/ASA 2026): When a patient is ineligible for thrombectomy and automated perfusion imaging shows salvageable brain tissue, IV thrombolysis can improve functional outcome in patients who awaken with stroke symptoms within 9 hours of the midpoint of sleep or present 4.5–9 hours after they were last known well.",
               "In the PRISMS trial of nondisabling minor stroke, intravenous alteplase showed no benefit over aspirin, so the American Heart Association/American Stroke Association (AHA/ASA) recommends against intravenous thrombolysis for nondisabling deficits",
               "sICH after IVT management: rapid procoagulants (cryoprecipitate, PCC, and/or tranexamic acid) + neurosurgical, hematologic, and neurocritical care support; tenecteplase (TNK) has higher fibrin specificity and longer half-life allowing single-bolus administration"
             ]
@@ -14466,7 +14468,7 @@
             "title": "Mechanical thrombectomy (MT) & malignant edema (pp. 968–969, 974)",
             "items": [
               "Early-window mechanical thrombectomy (5-trial meta-analysis, 1,287 patients, anterior large-vessel occlusion (LVO) of the internal carotid artery (ICA) or M1 within 0 to 6 hours, or up to 8 hours in ESCAPE and REVASCAT): 71% achieved successful recanalization, and 46% vs 26.5% achieved functional independence at 90 days, with a number needed to treat (NNT) of 2.6; benefit persists across all adult age groups including octogenarians",
-              "Extended-window mechanical thrombectomy (tissue-based selection): DAWN (6 to 24 hours since last-known-well (LKW), 207 patients) achieved 90-day functional independence in 49% vs 13% with medical management, and DEFUSE 3 (6 to 16 hours since LKW, 182 patients) achieved 41% vs 15%. Collateral failure is unpredictable, so favorable mismatch never justifies delaying thrombectomy",
+              "Extended-window mechanical thrombectomy (tissue-based selection): DAWN (6 to 24 hours since last-known-well (LKW), 207 patients) achieved 90-day functional independence in 49% vs 13% with medical management, and DEFUSE 3 (6 to 16 hours since LKW, 182 patients) achieved 41% vs 15%. Collateral failure is unpredictable, so favorable mismatch never justifies delaying thrombectomy. Current practice (AHA/ASA 2026): For late-window thrombectomy, studies found similar rates of functional independence with selection by noncontrast CT (with or without CT angiography) and by CT perfusion. Perfusion imaging can help when immediately available.",
               "Malignant cerebral edema: hemicraniectomy for nondominant malignant middle cerebral artery (MCA) infarction prevents severe dependency or death in patients younger than 60 years and increases survival without severe disability in those aged 61 years or older (though most older survivors still need assistance with bodily needs); cerebellar infarcts larger than 2 to 3 cm with clinical deterioration warrant decompressive posterior fossa craniectomy"
             ]
           },
@@ -14476,11 +14478,11 @@
               "After intravenous thrombolysis, maintain blood pressure below 180/105 mm Hg for at least 24 hours (intravenous labetalol or nicardipine infusion, avoiding abrupt swings), obtain a 24-hour computed tomography or magnetic resonance imaging scan to rule out intracranial hemorrhage, and withhold antithrombotics and pharmacologic deep venous thrombosis (DVT) prophylaxis until the 24-hour scan excludes hemorrhage",
               "When no reperfusion therapy is given, allow permissive hypertension with systolic blood pressure up to 220 mm Hg for the first 24 to 48 hours, then gently lower toward 160 to 180 mm Hg over 24 to 72 hours while monitoring the neurologic exam closely",
               "Glucose management (Stroke Hyperglycemia Insulin Network Effort (SHINE) trial, 1,151 patients): intensive intravenous insulin (80 to 130 mg/dL) showed no benefit over standard subcutaneous insulin (80 to 179 mg/dL), so routine intensive glucose lowering is not recommended",
-              "Medical complications: formal swallow evaluation before any oral intake if dysarthria, aphasia, cough, or aspiration; avoid hyperthermia; DVT prophylaxis with subcutaneous heparin or pneumatic compression boots + early mobilization (note: AHA/ASA 2026 advises against high-dose mobilization within the first 24 hours)"
+              "Medical complications: screen swallowing before oral intake. After acute ischemic stroke, if the patient fails the bedside swallow screen or neurologic deficits prevent participation, either flexible endoscopic evaluation of swallowing (FEES) or videofluoroscopy is reasonable to assess aspiration risk and dysphagia severity. Avoid hyperthermia; DVT prophylaxis with subcutaneous heparin or pneumatic compression boots + early mobilization (note: AHA/ASA 2026 advises against high-dose mobilization within the first 24 hours)"
             ]
           }
         ],
-        "note": "Current practice updates (not in Hazzard 8e): AHA/ASA 2026 includes tenecteplase 0.25 mg/kg (maximum 25 mg) as an intravenous thrombolytic alternative within 4.5 hours, expands mechanical thrombectomy eligibility to selected large-core and basilar-occlusion strokes, and advises against very-early high-dose mobilization within 24 hours.",
+        "note": "Current practice updates (not in Hazzard 8e): AHA/ASA 2026 includes tenecteplase 0.25 mg/kg (maximum 25 mg) as an intravenous thrombolytic alternative within 4.5 hours, expands mechanical thrombectomy eligibility to selected large-core and basilar-occlusion strokes, and advises against very-early high-dose mobilization within 24 hours. Trial evidence for late-window thrombectomy in selected large anterior-circulation infarcts is limited in people over 80, those with renal failure, refractory hypertension (systolic ≥185 or diastolic ≥110 mm Hg), an illness that confounds neurologic assessment, or life expectancy under 3 months. AHA/ASA correction, Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530.",
         "source": "Hazzard 8e, Figures 62-3 to 62-5, printed pages 964–970, 974",
         "tested": []
       },
@@ -14980,7 +14982,7 @@
           {
             "title": "Progressive supranuclear palsy — PSP (4R-tau; pp. 982, 990, 992–993)",
             "items": [
-              "Epidemiology and motor hallmarks — prevalence is around 1 in 100,000 overall and 7 in 100,000 among people older than 55 years (diagnosis in the 6th to 7th decade; survival 6 to 10 years); 60% present with early falls (pivoting on turns and tending to fall backward), axial rigidity exceeds appendicular rigidity, dysphagia occurs in 46% within the first 5 years, and bradykinesia is seen in only about 1/4 of autopsy-proven cases.",
+              "Epidemiology and motor hallmarks — prevalence is around 1 in 100,000 overall and 7 in 100,000 among people older than 55 years (diagnosis in the 6th to 7th decade; survival 6 to 10 years); in the initial descriptions of PSP, 60% presented with early falls (pivoting on turns and tending to fall backward), axial rigidity exceeds appendicular rigidity, dysphagia occurs in 46% within the first 5 years, and bradykinesia is seen in only about 1/4 of autopsy-proven cases.",
               "Ocular hallmark — vertical supranuclear gaze palsy (downward gaze palsy more specific than upward because mild vertical limitation is normal with aging) with preserved vertical oculocephalic reflex early; square wave jerks, saccadic latency/hypometria (command > pursuit), decreased blink rate, furrowed brow",
               "Cognition, MRI & therapy — verbal fluency/executive dysfunction with retained verbal and visual memory; apathy, compulsions, utilization behavior; differing from FTD, insomnia, depression, and anxiety are often seen; MRI dorsal midbrain atrophy + dilated third ventricle (hummingbird sign); levodopa helps some patients but loses efficacy"
             ]
@@ -15934,8 +15936,8 @@
               "In chronic pain, functional impact on mobility, mood, and fatigue may be more meaningful than pain intensity alone; multidimensional tools evaluate intensity, life interference, and treatment history",
               "PEG scale (3 questions: Pain intensity, interference on Enjoyment in life, and General activity): concise tool that can be administered regularly to evaluate treatment benefit and pain control",
               "Geriatric Pain Measure-Short Form (12 questions): assesses pain intensity and interference with ambulation, social engagement, task completion, and sleep; uses simpler yes/no questions and gauges ADL impact",
-              "Brief Pain Inventory-Short Form (BPI-SF; 15 questions): evaluates pain intensity (listed as 0 to 100 in Table 68-4), location, interference with life/ADLs, and current treatments/medications; helpful for assessing fall risk",
-              "McGill Pain Questionnaire (78 words in 20 categories; extensively studied, may discriminate between pain types, but long and difficult to score) and WOMAC (41 items in 5 domains: pain, stiffness, physical, social, and emotional function; specific for arthritis, difficult to use)"
+              "Brief Pain Inventory-Short Form (BPI-SF; 15 questions): evaluates pain intensity on a 0 to 10 scale (Table 68-4 prints 0 to 100), location, interference with life/ADLs, and current treatments/medications; helpful for assessing fall risk",
+              "McGill Pain Questionnaire (78 words in 20 categories; extensively studied, may discriminate between pain types, but long and difficult to score) and WOMAC (24 questions on arthritis pain, stiffness and physical function; Table 68-4 prints 41 items in five domains)"
             ]
           }
         ],
@@ -17520,7 +17522,7 @@
               "Table 75-15 anticoagulation targets (risk factors are atrial fibrillation, prior thromboembolism, left ventricular dysfunction with ejection fraction below 30%, or a hypercoagulable condition): for mechanical aortic valves, target international normalized ratio (INR) 2 to 3 (or 2.5 to 3.5 with risk factors; certain valves such as On-X allow INR 1.5 to 2.0 with aspirin after 3 months) plus aspirin 75 to 325 mg daily; for mechanical mitral valves, target INR 2.5 to 3.5 (with or without risk factors) plus aspirin 75 to 325 mg daily; and for bioprosthetic aortic or mitral valves, target INR 2 to 3 for 3 months plus aspirin 75 to 100 mg daily (if risk factors are present, maintain ongoing INR 2 to 3 for aortic and 2.5 to 3.5 for mitral plus aspirin 75 to 100 mg daily) (pp. 1161–1162)",
               "Annual thromboembolism risk is about 1% to 2% per year for anticoagulated mechanical valves compared with about 0.7% per year for unanticoagulated bioprosthetic valves, and is lower in the aortic than the mitral position regardless of valve type (pp. 1161–1162)",
               "Supratherapeutic international normalized ratio (INR) and bleeding: hemorrhage risk rises when INR exceeds 5. For INR 5 to 10 without active bleeding, hold warfarin and give oral vitamin K 1 to 2.5 mg while checking INR daily until below 5, then resume adjusted warfarin. For active bleeding or emergency procedures, intravenous fresh frozen plasma is preferred over vitamin K because vitamin K complicates reanticoagulation and increases hypercoagulable risk (pp. 1161–1162)",
-              "Temporary perioperative interruption: for a mechanical aortic valve without risk factors, hold warfarin 48 to 72 hours preoperatively and restart within 24 hours postoperatively without heparin bridging. For a mechanical mitral valve or a mechanical aortic valve with high-risk factors, bridge with heparin when the international normalized ratio (INR) falls below 2 (hold heparin 4 to 6 hours preoperatively and restart as soon as bleeding risk permits) (p. 1162)"
+              "Hazzard’s perioperative regimen: for a mechanical aortic valve without risk factors, hold warfarin 48 to 72 hours preoperatively and restart within 24 hours postoperatively without heparin bridging. For a mechanical mitral valve or a mechanical aortic valve with high-risk factors, bridge with heparin when the international normalized ratio (INR) falls below 2 (hold heparin 4 to 6 hours preoperatively and restart as soon as bleeding risk permits) (p. 1162). Current practice: CHEST suggests against routine bridging. In the corrected CHEST table, a mechanical mitral valve without additional stroke risk factors carries moderate perioperative thromboembolic risk. The factors are atrial fibrillation, previous stroke or TIA, prior valve thrombosis, rheumatic heart disease, hypertension, diabetes, heart failure and age ≥75. Use this empirical classification as a starting point and weigh the individual patient and procedure. Chest 2023;164:267, doi:10.1016/j.chest.2023.05.019."
             ]
           },
           {
@@ -21997,7 +21999,7 @@
           {
             "title": "Patient-level predictors beyond marrow score (pp. 1484–1485, Table 95-3)",
             "items": [
-              "Clinical Frailty Scale (9-item descriptive scale based on physician judgment) and MDS-specific frailty indices (42-item DAFI and 15-item DAFI weighted toward labs, fatigue, food preparation assistance, and 4-m walk time) predict overall survival (Table 95-3)",
+              "Clinical Frailty Scale (the clinician chooses one of nine grades, Figure 8-2, p124; Table 95-3 prints “9-item”) and MDS-specific frailty indices (42-item DAFI and 15-item DAFI weighted toward labs, fatigue, food preparation assistance, and 4-m walk time) predict overall survival (Table 95-3)",
               "ADL dependence and high fatigue rating independently associated with shorter survival in nonintensively treated MDS/AML (p. 1484); IADL dependence, impaired cognition, or mobility limitation associated with higher likelihood of early therapy discontinuation (p. 1485)"
             ]
           },
@@ -23379,7 +23381,7 @@
           {
             "title": "Pathophysiology, genetics, microbiome & aging effects (pp. 1608–1610, Fig. 101-2)",
             "items": [
-              "T-cell activation and recruitment to synovium drive pannus [printed: 'panus'] formation, localized osteoporosis, bony erosions, and periarticular destruction; inflammatory synovial fluid WBC is typically 2,000–20,000 cells/mL; mediators include IL-1, IL-6, IL-13, IL-15, TNF (tumor necrosis factor), metalloproteinases (stromelysin, collagenases, gelatinases), TGF-β, G-CSF, and activated complement (pp. 1608–1609)",
+              "T-cell activation and recruitment to synovium drive pannus [printed: 'panus'] formation, localized osteoporosis, bony erosions, and periarticular destruction; synovial WBC above 2,000/µL suggests inflammatory or infectious arthritis (p783). Chapter 101 prints 2,000–20,000/mL, equivalent to only 2–20/µL (p1608); mediators include IL-1, IL-6, IL-13, IL-15, TNF (tumor necrosis factor), metalloproteinases (stromelysin, collagenases, gelatinases), TGF-β, G-CSF, and activated complement (pp. 1608–1609)",
               "Genetics: HLA-DRB1 'shared epitope' sequences (QRRAA or QKRAA); HLA-DRB1 allele 04 (DR4) marks increased susceptibility and severe disease; more than 50 genetic susceptibility loci identified by genome-wide association studies (GWAS) (p. 1609)",
               "Infection and dysbiosis: transient RA-like illness can follow parvovirus B19, EBV, or HTLV-1; oral/intestinal microbiome dysbiosis ('inflammaging') contributes — Porphyromonas gingivalis (periodontal disease) expresses peptidyl-arginine deiminase (citrullination enzyme) linked to RA autoantibody formation and joint inflammation (p. 1609)",
               "Immune pathways & aging: classically Th1-mediated plus Th17 (IL-23/IL-17, though targeting IL-23/IL-17 had only modest success in RA), costimulatory molecules (CD28, CD60 [printed wording]), JAK signaling (target of tofacitinib), and B cells (cytokines IL-6/IL-17 beyond autoantibodies); age-related thymic decline, enhanced IL-6/TNF-α/IL-1, obesity, and gut microbiota changes may heighten late-life susceptibility (pp. 1609–1610)"

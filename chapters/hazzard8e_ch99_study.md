@@ -257,7 +257,7 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 - Diabetes diagnostic thresholds (confirm on a separate day): A1C **≥6.5%**, fasting plasma glucose **≥126 mg/dL** (≥8-hour fast), or 2-hour OGTT **≥200 mg/dL**; prediabetes is A1C **5.7%–6.4%**, FPG **100–125 mg/dL**, or 2-hour OGTT **140–199 mg/dL** (<a href="?chapter=99#p1560">p1560</a>).
 
-- Among US adults aged **≥65**, total diabetes prevalence is about **27%** (about **20%** of people meeting diabetes criteria are undiagnosed) and prediabetes is nearly **50%**; diabetic kidney disease (usually eGFR **<60 mL/min/1.73 m²** and/or albuminuria **>30 mg/g**) affects about **50%** (<a href="?chapter=99#p1562">p1562</a>).
+- Among US adults aged **≥65**, total diabetes prevalence is about **27%** (about **20%** of people meeting diabetes criteria are undiagnosed) and prediabetes is nearly **50%**; diabetic kidney disease (usually eGFR **<60 mL/min/1.73 m²** and/or albuminuria **>30 mg/g**) affects about **50% of people with diabetes older than 65** (<a href="?chapter=99#p1562">p1562</a>).
 
 - In the Diabetes Prevention Program, lifestyle intervention reduced progression to diabetes by **>70%** over **3 years** in adults older than **60**, achieving **5% to 7%** weight loss (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>).
 

@@ -11709,15 +11709,15 @@
     "id": "ch75-study-recall-14",
     "chapter": "75",
     "front": "Before elective surgery, how long can warfarin be held preoperatively in a patient with a mechanical aortic valve and no risk factors, and when is it restarted — with or without heparin bridging?",
-    "back": "Hazzard gives a 48–72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
+    "back": "Hazzard gives a 48–72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. In the corrected CHEST table, a mechanical mitral valve without additional stroke risk factors carries moderate perioperative thromboembolic risk. The factors are atrial fibrillation, previous stroke or TIA, prior valve thrombosis, rheumatic heart disease, hypertension, diabetes, heart failure and age ≥75. Use this empirical classification as a starting point and weigh the individual patient and procedure. Correction, Chest 2023;164:267. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
     ],
     "fromRecall": true,
     "answerSource": {
-      "label": "CHEST 2022",
-      "href": "https://doi.org/10.1016/j.chest.2022.07.025"
+      "label": "Correction, Chest 2023;164:267",
+      "href": "https://doi.org/10.1016/j.chest.2023.05.019"
     },
     "studyReference": {
       "anchor": "current-practice-2",
@@ -17192,7 +17192,7 @@
     "id": "ch36-study-12",
     "chapter": "36",
     "front": "What distinction does the book make about systemic hormone use after 65?",
-    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. See the separate current-practice qualification above (p540).",
+    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment.",
     "questionIds": [],
     "recallKeys": [
       "36s:12"
@@ -18037,7 +18037,7 @@
     "id": "ch35-study-2",
     "chapter": "35",
     "front": "What distinguishes a sexual difficulty from a diagnosable interest/arousal disorder?",
-    "back": "The chapter's criteria require at least 3 of 6 symptoms persisting for approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
+    "back": "The chapter's criteria require at least 3 of 6 symptoms persisting for a minimum of approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
     "questionIds": [],
     "recallKeys": [
       "35s:2"

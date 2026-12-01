@@ -34,7 +34,7 @@ AD = most common neurodegenerative disorder / cause of dementia in older adults.
 
 AD is the most common dementia in the United States, accounting for **50–90%** of all dementia cases (<a href="?chapter=59#p907">p907</a>).
 
-*APOE* ε4: **one copy → 4× risk, two copies → 12× risk** of AD (<a href="?chapter=59#p895">p895</a>). Framingham: **55%** of ε4 homozygotes vs **27%** heterozygotes vs **9%** noncarriers developed AD by age 85 (<a href="?chapter=59#p895">p895</a>). ε2 allele is protective.
+*APOE* ε4: **at least one copy → 4× risk, two copies → 12× risk** of AD (<a href="?chapter=59#p895">p895</a>). Framingham: **55%** of ε4 homozygotes vs **27%** heterozygotes vs **9%** noncarriers developed AD by age 85 (<a href="?chapter=59#p895">p895</a>). ε2 allele is protective.
 
 Hallmarks: amyloid (Aβ) plaques + neurofibrillary tangles (tau); neuritic plaques = subset with dystrophic neurites.
 
@@ -142,7 +142,7 @@ When pneumonia occurs, consider relief of suffering and possible prolongation of
 
 - Age is the strongest risk factor: AD prevalence about **3%** at 65–74, **17%** at 75–84 and **32%** at 85 and older (<a href="?chapter=59#p894">p894</a>).
 
-- APOE ε4: one copy increases AD risk **fourfold**, two copies **12-fold** (<a href="?chapter=59#p895">p895</a>).
+- APOE ε4: at least one copy increases AD risk **fourfold**, two copies **12-fold** (<a href="?chapter=59#p895">p895</a>).
 
 - PSEN1 accounts for **78%** of familial AD mutations (<a href="?chapter=59#p897">p897</a>).
 

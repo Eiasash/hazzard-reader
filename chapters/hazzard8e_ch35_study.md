@@ -32,7 +32,7 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 ### Localizing pain, dryness and loss of interest
 
 - Genitourinary syndrome of menopause can involve burning, itching and painful penetration together with urgency, dysuria or recurrent urinary infections. Reduced lubrication, higher vaginal pH and fewer lactobacilli accompany menopausal tissue change. Consider irritant dermatitis, infection, a vulvar dermatosis and dysplasia or cancer when findings suggest another cause (p513; Ch 36, pp531–534).
-- Ask whether symptoms occur with every partner and type of stimulation and whether function was previously satisfactory. The interest/arousal criteria reproduced in the book include clinically significant personal distress and a duration of approximately **6 months**. An encounter frequency or a partner's concern alone cannot establish the diagnosis (p519).
+- Ask whether symptoms occur with every partner and type of stimulation and whether function was previously satisfactory. The interest/arousal criteria reproduced in the book include clinically significant personal distress and a minimum duration of approximately **6 months**. An encounter frequency or a partner's concern alone cannot establish the diagnosis (p519).
 - Explore pain with permission. A cotton swab may help localize vulvar tenderness, although its specificity has been questioned. Examination can help the patient understand her anatomy; graded dilators can illustrate capacity and help selected patients regain comfort (p521–523).
 - If condoms are used, discuss lubrication and technique together. The chapter recommends water- or silicone-based products for this purpose and notes that oil can reduce condom effectiveness. Water-based products can dry quickly and may need to be reapplied (p509).
 
@@ -82,7 +82,7 @@ Use Table 35-10 to distinguish individual and relationship histories. Ask how th
 
 ### What the diagnostic criteria require
 
-Table 35-8 separates interest/arousal, orgasmic and genitopelvic pain/penetration disorders. For interest/arousal disorder, the table requires at least **three** manifestations among reduced interest, thoughts, initiation or receptivity, excitement or pleasure, response to cues and genital or nongenital sensations. Some items specify occurrence in nearly all encounters, approximately **75%–100%**. Symptoms should persist for approximately **6 months**, cause clinically significant personal distress and not be better explained by severe relationship distress, another condition, a substance or medication. Low frequency of sexual activity is not one of those diagnostic thresholds (p519).
+Table 35-8 separates interest/arousal, orgasmic and genitopelvic pain/penetration disorders. For interest/arousal disorder, the table requires at least **three** manifestations among reduced interest, thoughts, initiation or receptivity, excitement or pleasure, response to cues and genital or nongenital sensations. Some items specify occurrence in nearly all encounters, approximately **75%–100%**. Symptoms should persist for a minimum of approximately **6 months**, cause clinically significant personal distress and not be better explained by severe relationship distress, another condition, a substance or medication. Low frequency of sexual activity is not one of those diagnostic thresholds (p519).
 
 In orgasmic disorder, marked delay, infrequency or absence of orgasm, or markedly reduced intensity, occurs on almost all occasions in the relevant context. The duration and personal-distress requirements still apply. Determine whether the problem is lifelong or acquired and generalized or situational; a woman may be able to orgasm in some circumstances and not others. Genitopelvic pain/penetration disorder instead includes difficulty with penetration, pain, marked anticipatory fear or pelvic floor tightening. Pain can secondarily reduce desire, and anticipation of recurrent pain can become a barrier even after the original tissue problem has improved. Evaluate the mechanisms separately (p519–520, p522–523).
 
@@ -119,7 +119,7 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 
 **2. What distinguishes a sexual difficulty from a diagnosable interest/arousal disorder?**
 
-<details><summary>Answer</summary>The chapter's criteria require <strong>at least 3 of 6</strong> symptoms persisting for approximately <strong>6 months</strong> with clinically significant personal distress and assessment of competing causes (p519).</details>
+<details><summary>Answer</summary>The chapter's criteria require <strong>at least 3 of 6</strong> symptoms persisting for a minimum of approximately <strong>6 months</strong> with clinically significant personal distress and assessment of competing causes (p519).</details>
 
 **3. How do acquired and lifelong symptoms differ?**
 

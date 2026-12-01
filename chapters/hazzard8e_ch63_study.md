@@ -93,7 +93,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 <span data-exam-page="992"></span>
 
 - **Prevalence 1/100,000 overall**, rising to **7/100,000 after age 55** (p992).
-- **Falls as the first symptom in 60%**; downward vertical gaze palsy is more specific than upward (mild vertical gaze limitation is normal with aging), with **oculocephalic reflex preserved early in disease** (p992).
+- **Falls were the first symptom in 60% in the initial descriptions of PSP**; downward vertical gaze palsy is more specific than upward (mild vertical gaze limitation is normal with aging), with **oculocephalic reflex preserved early in disease** (p992).
 - **Dysphagia in 46% within the first 5 years**; **bradykinesia in only ~25%** of autopsy-confirmed cases (p992).
 - **Survival 6–10y** from diagnosis; levodopa helps some patients but efficacy wanes (p992).
 - Eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy is critical for diagnosis. Square wave jerks and both latency and hypometria of eye movements are often seen, typically greater with command (saccadic movements) than pursuit; decreased blink rate and furrowed brow may be noticed (p992).
@@ -194,6 +194,6 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - ALS has only **50%** survival at **3 years**; about **15%** of FTLD patients develop ALS and about **50%** of ALS patients develop FTLD-type cognitive and behavioral symptoms (<a href="?chapter=63#p991">p991</a>).
 
-- PSP prevalence rises from **1 in 100,000** overall to **7 in 100,000** after age **55**; **60%** present with falls and **46%** develop dysphagia in the first **5 years** (<a href="?chapter=63#p992">p992</a>).
+- PSP prevalence rises from **1 in 100,000** overall to **7 in 100,000** after age **55**; in the initial descriptions of PSP, **60%** presented with falls. Dysphagia develops in **46%** in the first **5 years** (<a href="?chapter=63#p992">p992</a>).
 
 - Epilepsy affects **10% to 22%** of AD patients across studies; mild TBI (concussion) is defined by GCS **13 to 15**, loss of consciousness **<30 minutes**, and posttraumatic amnesia **<24 hours** (<a href="?chapter=63#p994">pp994–995</a>).
