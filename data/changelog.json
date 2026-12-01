@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v384",
+      "date": "2026-12-01",
+      "changes": [
+        "Every reading view (Read, Study, Israeli law, Required articles, Drugs, and Cram) now reopens at your saved place with open disclosures kept, shifted highlights re-attach by text automatically with a single non-repeating notice for unplaced marks, and dark fast-scroll arrows, option labels, inline links, and citation brackets are cleaner."
+      ]
+    },
+    {
       "version": "v383",
       "date": "2026-12-01",
       "changes": [

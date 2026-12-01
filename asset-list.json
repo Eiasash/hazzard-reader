@@ -1,5 +1,5 @@
 {
-  "version": "v383",
+  "version": "v384",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6008,18 +6008,18 @@
     },
     {
       "url": "./css/mcq.css",
-      "sha256": "ef98fa41dea529dfe3bc2c62e283eb86b8d95de0cece2595d6d51517b7b2ed14",
-      "bytes": 49353
+      "sha256": "126880bb001bc4d2593c30bfe4861ecb0b614bbb6fe64f5c457b862f9930c468",
+      "bytes": 49360
     },
     {
       "url": "./css/memory-aids.css",
-      "sha256": "84db52ea5dab9df1e7baaf615fa53fd9cd62e5d9c77b46bb9249a1099253ea20",
-      "bytes": 3000
+      "sha256": "b6cd7006c5ec6a0b70f3a8356df4f9b9810c97bf4fbe3d0766e3856f0ff7a2f5",
+      "bytes": 2906
     },
     {
       "url": "./css/practice.css",
-      "sha256": "51c5c5ac044d97e7a2ef0d3d041ef0bdaeab7dc82694d411a1a7c6331f254492",
-      "bytes": 33225
+      "sha256": "bfbacf844a370beadf61bda48fe0fb2f8c187dac26083941af939f783b0a2138",
+      "bytes": 33316
     },
     {
       "url": "./css/reader-accessibility.css",
@@ -6038,8 +6038,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "9555ee07338c2a3e0ac4f657192c914e175d25caeb4131b312624cce661077de",
-      "bytes": 39758
+      "sha256": "045002d89092fd9f8145d913ecf8c5e5c8ebc192e7b0e3f6b084a1bdbf4e1cf4",
+      "bytes": 39836
     },
     {
       "url": "./css/reading-companion.css",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "f7b3e4c7d789716eaa2e806eda13cf259601e644b2376e4f479dca5ac055b8ef",
-      "bytes": 98732
+      "sha256": "be6168989fa86ef3b533f63dad67f76c5b1001bedcc6cd06db1b208021d96ef7",
+      "bytes": 99176
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "afc760560f78be0680234355c3b4e91b9c197bb883e5ded0f6d2f23f36c56e1d",
-      "bytes": 496955
+      "sha256": "9807ad0e20e4666f500492d50fc84f6f778beb55745840b35bda9fce1e3b88ab",
+      "bytes": 523496
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10523,13 +10523,13 @@
     },
     {
       "url": "./js/cram.js",
-      "sha256": "e2fbe098dc25b19052b8fcc5841d8a5f5922382ab8eb989d2853d587d902b038",
-      "bytes": 16010
+      "sha256": "e5137abe6da4fb649c5c5a80365e0b43aadaf908679c19aa0adb73bace6ae948",
+      "bytes": 16979
     },
     {
       "url": "./js/drug-index.js",
-      "sha256": "3b775d3144785ca65ef821220cdc9c0e7486f9191ec79f552c2a4867b3b7be79",
-      "bytes": 26517
+      "sha256": "d5eedfd0a4bafa19d18b042b9975d5260ef6aa02ef7dcb95e0e358b135c7c24d",
+      "bytes": 28112
     },
     {
       "url": "./js/exam-evidence.js",
@@ -10598,18 +10598,18 @@
     },
     {
       "url": "./js/reader-sections.js",
-      "sha256": "c86d627e0c2046616094ed696a7c1050a4ebba9bfc9ae7530273725ff21068f4",
-      "bytes": 31112
+      "sha256": "cb666d9734c459ebd021e213d11afbdd10c86c8e395b48a67ed560d1bdfc5f58",
+      "bytes": 31120
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "3ec9fc79798eb2a07dade5a063c9eac94129a4b6711f238ef81fecd668dc7535",
+      "sha256": "f772a981568c505048ef6ba048e6e67ddd9c8e15081976d6d6f63efe2b026309",
       "bytes": 12055
     },
     {
       "url": "./js/reader-storage.js",
-      "sha256": "767bc5269e07085bddcb4beb729d32878534ecb47c9978a1dfb0c4834834f141",
-      "bytes": 37673
+      "sha256": "245e0dd586abaff43aa6081812616974679c6ed34241726d484709a99dc80a41",
+      "bytes": 37890
     },
     {
       "url": "./js/reader-whats-new.js",

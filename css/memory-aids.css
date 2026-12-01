@@ -17,21 +17,17 @@
 .study-cram .cram-numbers table{display:block;max-width:100%;overflow-x:auto}
 .study-cram .memory-aids,.cram-chapter .memory-aids{margin:12px 0}
 .study-cram button{min-height:44px}
-/* Beat practice.css inline link override so page-citation links keep 44x44 touch targets without inflating line height. */
+/* Keep inline citation links flowing naturally inside running text without horizontal gaps or line breaks, while expanding vertical tap target. */
 :is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]) {
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: center;
-  min-inline-size: 44px !important;
-  min-block-size: 44px !important;
-  max-inline-size: 100%;
-  vertical-align: middle;
-  margin-block: -10px;
-  padding-inline: 6px;
-  box-sizing: border-box;
+  display: inline !important;
+  min-inline-size: 0 !important;
+  min-block-size: 0 !important;
+  vertical-align: baseline;
+  margin: 0;
+  padding-inline: 0;
+  padding-block: 10px;
   white-space: normal;
-  overflow-wrap: anywhere;
-  text-align: start;
+  overflow-wrap: break-word;
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a[href] {
   display: inline-flex !important;
