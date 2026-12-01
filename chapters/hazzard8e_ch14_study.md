@@ -10,13 +10,13 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 
 **Hospital and perioperative care**
 - ACE (Acute Care for Elders) combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
-- HELP (Hospital Elder Life Program) addresses cognition, sleep, mobility, vision, hearing and hydration; the described target is age **70+** with at least one delirium risk factor (p198).
+- HELP (Hospital Elder Life Program) addresses cognition, sleep, mobility, vision, hearing, and hydration; the described target is adults aged **70 or older** with at least one delirium risk factor (p198).
 - NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
 - Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
 - AGS (American Geriatrics Society) CoCare: Ortho co-manages hip fractures; GSV (Geriatric Surgery Verification) sets geriatric surgical standards; POSH (Perioperative Optimization of Senior Health) coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**
-- GRACE (Geriatric Resources for Assessment and Care of Elders) combines primary care with nurse-practitioner/social-worker support for low-income older adults (p200-201).
+- GRACE (Geriatric Resources for Assessment and Care of Elders) combines primary care with nurse practitioner and social worker support for low-income older adults (p200–201).
 - STEADI (Stopping Elderly Accidents, Death and Injuries) screens, assesses modifiable fall risks and intervenes; outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders) is a separate nurse-led fall-injury prevention model (p202).
 - Home-Based Primary Care serves severe disabling chronic illness; Independence at Home targets high-risk, high-cost patients with limited mobility and coordinated longitudinal care (p202-203).
 - CAPABLE (Community Aging in Place—Advancing Better Living for Elders) combines occupational therapy, nursing and home repairs to improve function and support aging in place (p203).
@@ -123,7 +123,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. How can a hospital apply ACE when its older patients are scattered across wards?**
 
-<details><summary>Answer</summary>An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE [Mobile Acute Care of the Elderly]) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)</details>
+<details><summary>Answer</summary>An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE, or MACE, meaning Mobile Acute Care of the Elderly) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)</details>
 
 **5. Which risks does HELP address besides impaired cognition?**
 

@@ -221,6 +221,7 @@ window.HazzardFlashcards = (() => {
         appendAnswerText(note, text, card.answerSource);
         back.append(note);
       }
+      window.HazzardChapterContent?.wrapInlineCitations?.(back);
       const source = element('flashcardSource'), sourceChapter = card.readChapter || card.chapter;
       const sourceURL = new URL(location.href);
       sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});

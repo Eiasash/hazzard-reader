@@ -10,7 +10,7 @@ Depression, anxiety, apathy, hallucinations and disinhibition can emerge before 
 
 Neuropsychiatric symptoms (NPS) occur in up to **98%** of dementia patients over the course of illness (<a href="?chapter=60#p919">p919</a>); depression, apathy, and anxiety are the most common NPS in dementia (<a href="?chapter=60#p919">p919</a>).
 
-New late-life NPS lasting **over 6 months**, without dementia and not explained by another psychiatric disorder = mild behavioral impairment (MBI) (<a href="?chapter=60#p919">p919</a>).
+New late-life neuropsychiatric symptoms lasting **more than 6 months** without dementia and not explained by another concurrent psychiatric disorder define mild behavioral impairment (MBI) (<a href="?chapter=60#p919">p919</a>).
 
 NPS are associated with higher mortality, accelerated disease progression (progressing more rapidly from mild to severe dementia), and institutional placement (<a href="?chapter=60#p919">p919</a>).
 
@@ -18,7 +18,7 @@ NPS are associated with higher mortality, accelerated disease progression (progr
 
 **Ask what the hallucination means to this patient.** Formed visions of people or animals, cognitive fluctuations, parkinsonism and dream enactment favor dementia with Lewy bodies. A calm person seeing something others cannot see may need reassurance and observation. Distressing or dangerous symptoms need further evaluation. Review agents such as amantadine that can worsen hallucinations. Donepezil or another cholinesterase inhibitor may help cognition and hallucinations. Dopamine-blocking antipsychotics can cause profound rigidity or a severe sensitivity reaction. Hazzard <a href="?chapter=60#p923">pp. 923</a>–<a href="?chapter=60#p924">924</a>, <a href="?chapter=60#p928">928</a> and <a href="?chapter=63#p984">984</a>.
 
-4 NPS domains: affective/motivational, psychotic, disturbances of basic drives (sleep/eating), and disinhibited/socially inappropriate behavior.
+Neuropsychiatric symptoms fall into four broad domains: affective or motivational symptoms, psychotic symptoms, disturbances of basic drives such as sleeping and eating, and disinhibited or socially inappropriate behavior (<a href="?chapter=60#p919">p919</a>).
 
 <a href="?chapter=60#book-table-60-6">Table 60-6</a>
 
@@ -28,23 +28,23 @@ NPS are associated with higher mortality, accelerated disease progression (progr
 
 Crying, withdrawal, irritability and new anxiety can represent depression, but apathy and cognitive decline can produce overlapping symptoms. Check duration, functional effect, enjoyment, sleep, appetite and suicidal thoughts with the patient and informant. A screening score signals the need for assessment. An SSRI such as escitalopram can target a depressive disorder when medication is warranted, while donepezil targets symptomatic Alzheimer disease. Antidepressant benefit for depression specifically in dementia is inconsistent, and NICE favors psychological approaches for mild to moderate depression in mild to moderate dementia. Hazzard <a href="?chapter=60#p923">pp. 923</a>, <a href="?chapter=60#p928">928</a>–<a href="?chapter=60#p931">931</a>. NICE NG97, recommendations 1.7.11–1.7.12.
 
-**Rule out delirium first** for any acute or fluctuating change in cognition/behavior (<a href="?chapter=60#p923">p923</a>).
+**Rule out delirium first** whenever an older adult develops an acute or fluctuating change in cognition or behavior (<a href="?chapter=60#p923">p923</a>).
 
 Depression affects up to **50%** of dementia patients and may go undetected — in dementia it is more likely to present with agitation, irritability, and anxiety (<a href="?chapter=60#p923">p923</a>).
 
-Psychosis occurs in **20% to 30%** of AD (Alzheimer disease) patients vs **over 50%** of DLB (dementia with Lewy bodies)/Parkinson disease dementia patients; visual hallucinations (more common in DLB) may be the most clinically useful feature to distinguish DLB from AD (<a href="?chapter=60#p923">p923</a>–<a href="?chapter=60#p924">924</a>).
+Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease compared with **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia. Visual hallucinations are more common in dementia with Lewy bodies than in Alzheimer disease and may be the most clinically useful feature distinguishing the two (<a href="?chapter=60#p923">pp. 923</a>–<a href="?chapter=60#p924">924</a>).
 
 For an older adult with major depression, mild anxiety and ischemic heart disease, sertraline is a reasonable first drug. It has little anticholinergic activity. Bupropion may be activating, and comorbid kidney disease calls for dose caution. Amitriptyline adds orthostasis and anticholinergic and cardiac effects. An antipsychotic is a poor initial choice for uncomplicated major depression. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>.
 
 **Think in mechanisms.** Confusion with urinary retention suggests muscarinic blockade: paroxetine stands out among commonly used SSRIs, while escitalopram has relatively little anticholinergic activity. Amitriptyline and promethazine also add substantial burden. New confusion alone might reflect hyponatremia. Agitation accompanied by clonus, hyperreflexia and autonomic disturbance instead suggests serotonin toxicity, which can occur with citalopram especially alongside another serotonergic drug. Hazzard <a href="?chapter=60#p922">pp. 922</a>, <a href="?chapter=60#p929">929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-3">Tables 60-3</a> and <a href="?chapter=60#book-table-60-9">60-9</a>. AGS (American Geriatrics Society) Beers Criteria 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Table 7</a>.
 
-NPI (Neuropsychiatric Inventory) = most-used research tool for NPS; NPI-Q = brief clinic version, measures **12 NPS** domains plus informant distress (<a href="?chapter=60#p922">p922</a>).
+The Neuropsychiatric Inventory (NPI) is the most widely used research tool for neuropsychiatric symptoms, and the brief clinical informant questionnaire (NPI-Q) measures **12** symptom domains along with informant distress (<a href="?chapter=60#p922">p922</a>).
 
-Medication review is essential: the anticholinergic-risk/delirium med list (**<a href="?chapter=60#book-table-60-3">Table 60-3</a>**, <a href="?chapter=60#p922">p922</a>) includes non-obvious agents **digoxin** and **furosemide** alongside the classic anticholinergics (TCAs [tricyclic antidepressants], diphenhydramine/hydroxyzine/promethazine, oxybutynin, scopolamine).
+Medication review is essential because the anticholinergic and delirium-risk list (**<a href="?chapter=60#book-table-60-3">Table 60-3</a>**, <a href="?chapter=60#p922">p922</a>) includes non-obvious agents—**digoxin**, **furosemide**, metoclopramide, ranitidine, dipyridamole, and theophylline—alongside classic anticholinergics such as tricyclic antidepressants, diphenhydramine, hydroxyzine, promethazine, oxybutynin, and scopolamine.
 
-New-onset acute NPS work-up: CBC, chem panel, LFTs (liver function tests), UA/culture; consider TSH, B12, folate, tox screen, ECG; chest x-ray if respiratory signs; imaging particularly if focal signs; EEG if seizure suspected; CSF rarely needed — indicated if meningitis/encephalitis suspected (<a href="?chapter=60#p922">p922</a>). Interpret urine findings in context. With delirium and bacteriuria alone, and no urinary symptoms, fever or hemodynamic instability, assess other causes and observe rather than treating bacteriuria. [IDSA (Infectious Diseases Society of America), recommendation V.1](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/).
+For acute new-onset neuropsychiatric symptoms, obtain a complete blood count, metabolic panel, liver function tests, and urinalysis with culture. Consider thyroid-stimulating hormone, vitamin B12, folate, toxicology screening, and an ECG, plus a chest radiograph for respiratory signs, brain imaging particularly for focal neurologic findings, an EEG if seizures are suspected, and cerebrospinal fluid examination only if meningitis or encephalitis is suspected (<a href="?chapter=60#p922">p922</a>). Interpret urine findings in context. With delirium and bacteriuria alone, and no urinary symptoms, fever or hemodynamic instability, assess other causes and observe rather than treating bacteriuria. [IDSA (Infectious Diseases Society of America), recommendation V.1](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/).
 
-SSRIs and SNRIs can lower serum sodium through inappropriate antidiuretic hormone secretion. Consider the drug and other contributors if new confusion or gait instability follows initiation. Mirtazapine and bupropion are lower-risk options for hyponatremia than SSRIs and SNRIs (neither lists hyponatremia/SIADH [syndrome of inappropriate ADH secretion] in <a href="?chapter=60#book-table-60-9">Table 60-9</a>), though neither guarantees normal sodium. Mirtazapine can increase appetite and daytime sleepiness, even at a low dose. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.
+SSRIs and SNRIs can lower serum sodium through inappropriate antidiuretic hormone secretion. Consider the drug and other contributors if new confusion or gait instability follows initiation. Mirtazapine and bupropion carry lower risk of hyponatremia than SSRIs and SNRIs (neither lists hyponatremia or SIADH in <a href="?chapter=60#book-table-60-9">Table 60-9</a>), though neither guarantees normal sodium. Mirtazapine can increase appetite and daytime sleepiness, even at a low dose. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.
 
 **Read the ECG from the beginning of QRS to the end of T.** Citalopram prolongs ventricular repolarization in a dose-dependent manner. <a href="?chapter=60#book-table-60-9">Table 60-9</a> gives a maximum of 20 mg daily above age 60. Hypokalemia and other QT-prolonging drugs increase concern. Hazzard describes improved agitation, lower caregiver stress, better ADL performance and less rescue lorazepam with citalopram in CitAD (Citalopram for Agitation in Alzheimer's Disease) (<a href="?chapter=60#p929">p929</a>).
 
@@ -64,13 +64,38 @@ Someone who can still be reassured during dressing or bathing warrants investiga
 
 **Support the caregiver as part of the intervention.** In-home occupational assessment shows which tasks the person can do with cues and which require supervision. Identify who can relieve a caregiver who is losing sleep. A respite service provides substitute care for a defined period. A safety plan for someone who wanders must work even when the person cannot ask for help. Hazzard <a href="?chapter=60#p924">pp. 924</a>–<a href="?chapter=60#p926">926</a>, <a href="?chapter=60#book-table-60-5">Tables 60-5</a> and <a href="?chapter=60#book-table-60-6">60-6</a>.
 
-**Nonpharmacologic interventions are first-line** — exception is emergency situations where the safety of the patient or others is compromised (eg, severe agitation) (<a href="?chapter=60#p925">p925</a>).
+**Nonpharmacologic interventions are first-line**, except in emergencies where the safety of the patient or others is compromised, such as severe agitation (<a href="?chapter=60#p925">p925</a>).
 
-Psychotropics only after nonpharmacologic approaches fail, EXCEPT 3 cases: clear-cut major depression; psychosis causing/risking harm; aggression causing/risking harm (<a href="?chapter=60#p925">p925</a>).
+Use psychotropic medications only after nonpharmacologic approaches fail, with **three** exceptions: clear-cut major depression, psychosis causing or risking harm to self or others, and aggression causing or risking harm to self or others (<a href="?chapter=60#p925">p925</a>).
 
-Psychotropics are routinely prescribed despite safety/efficacy concerns: in newly admitted nursing-home residents, only **12%** of new admissions got nonpharmacologic treatment in the first 3 months, while **71%** received at least one psychotropic (<a href="?chapter=60#p927">p927</a>).
+Psychotropic drugs remain widely overused despite safety and efficacy concerns: in one study of newly admitted nursing home residents, only **12%** received nonpharmacologic treatment during the first **3 months**, whereas **71%** received at least one psychotropic medication (<a href="?chapter=60#p927">p927</a>).
 
 <div hidden data-study-aid="DICE steps" data-reader-metadata="study-aid"></div>
+
+### IPA Agitation Consensus Algorithm (Cummings et al., 2023) — not from Hazzard
+
+*Not from Hazzard — Source: Cummings J, Sano M, Auer S, et al. Reduction and Prevention of Agitation in Persons with Neurocognitive Disorders: An International Psychogeriatric Association Consensus Algorithm. International Psychogeriatrics. 2024;36(4):251–262 (epub 2023; doi:10.1017/S104161022200103X).*
+
+#### The Investigate–Plan–Act (IPA) cycle and psychosocial care across settings
+
+Agitation occurs in up to **70%** of patients over the course of Alzheimer disease dementia and becomes more likely as cognitive impairment deepens; since **2015**, **65%** of agitation clinical trials specifying a diagnostic definition have used the International Psychogeriatric Association (IPA) criteria (Cummings et al. 2023, Introduction). To reduce cross-national practice variation and operationalize its consensus definition, the IPA Agitation Workgroup recommends a repeating **Investigate, Plan, and Act (IPA)** cycle anchored in shared decision-making with the patient, care partner, and interdisciplinary team (Cummings et al. 2023, Results, Figure 1). This cycle aligns with structured care frameworks such as **DICE** (Describe, Investigate, Create, and Evaluate), **TREA** (Treatment Routes for Exploring Agitation, treating agitation as an expression of an unmet need), **TIME** (Targeted Interdisciplinary Model for Evaluation and Treatment of Neuropsychiatric Symptoms), and **ABC** (Antecedents–Behavior–Consequences) analysis (Cummings et al. 2023, Results).
+
+Every episode begins with systematic investigation before prescribing. Clinicians should review medications that precipitate or mimic agitation—anticholinergics causing delirium, dopamine blockers causing akathisia or neuroleptic malignant syndrome, serotonergic agents causing serotonin syndrome, benzodiazepines and opioids causing sedation and falls, and stimulants causing hyperarousal—and evaluate for infection, organ failure, pain, depression manifesting as agitation, substance withdrawal (alcohol, benzodiazepines, opioids, cannabis, nicotine), and restless legs syndrome driving nocturnal agitation (Cummings et al. 2023, Integrating Pharmacologic Interventions). For non-urgent agitation and prevention of recurrence, optimizing the dose and adherence of cholinesterase inhibitors and memantine is an important background step, although cholinesterase inhibitors are generally ineffective for acute or severe agitation (Cummings et al. 2023, Integrating Pharmacologic Interventions).
+
+Psychosocial interventions are first-line for non-urgent agitation and continue alongside pharmacotherapy when drugs are required. At **home**, a meta-analysis of **23** randomized controlled trials of family-caregiver psychosocial interventions (Brodaty et al., 2012) reduced neuropsychiatric symptoms (**effect size 0.34**) and benefited family caregivers (**effect size 0.15**)—comparable to pharmacotherapy without drug adverse effects—with multicomponent, tailored home interventions and regular follow-up performing best (Cummings et al. 2023, Agitation in the Home). In **nursing homes**, systematic review evidence (Livingston et al., 2014) shows that person-centered care, communication skills training, and **dementia care mapping (DCM)** reduce agitation both immediately and for up to **6 months**, alongside group recreation, massage and touch therapy, music therapy, and multisensory (**snoezelen**) therapy for physically aggressive behavior; by contrast, **aromatherapy and light therapy show limited or no effect** (Cummings et al. 2023, Agitation in the Home and Nursing Home).
+
+Management adapts to acute and end-of-life venues. In the **emergency department (ED)**—where studies found **26%** of patients older than **70 years** cognitively impaired (**10%** delirious) and **8.3%** delirious in another cohort, predominantly hypoactive and frequently unrecognized—urgent delirium screening with the Confusion Assessment Method (**CAM**), **ADEPT**, or the Delirium Triage Screen (**DTS**) and evaluation for life-threatening medical illness are mandatory, paired with multicomponent delirium prevention (re-orientation with familiar objects, hydration, nutrition, oxygenation, sleep hygiene, medication review, and bowel and bladder care) (Cummings et al. 2023, Agitation in the ED). In **hospice**, where underlying causes are often untreatable and workup or adverse drug effects may cause more harm than agitation, goals shift to comfort, alertness, and control of pain, nausea, and dyspnea; low-risk psychosocial care (music therapy, therapeutic touch) is recommended first, with morphine for pain-driven agitation and delta-9-tetrahydrocannabinol (dronabinol) or cannabidiol sometimes considered (Cummings et al. 2023, Agitation in Hospice and Panels 1–4).
+
+#### Pharmacologic Panels 1–4 and escalation pathways
+
+When psychosocial measures alone are inadequate—or concurrently in urgent situations—the IPA algorithm organizes pharmacotherapy into **four** clinical panels (Figure 2), applying lowest effective doses, ongoing safety monitoring, shared decision-making, and periodic withdrawal attempts after several months of symptom control (Cummings et al. 2023, Integrating Pharmacologic Interventions):
+
+- **Panel 1 — Nocturnal or circadian agitation ("sundowning"):** Trazodone is a common initial option; dual orexin receptor antagonists (**suvorexant** and **lemborexant**) have improved insomnia in Alzheimer disease trials; and melatonin has mixed evidence and may warrant a trial in selected cases. Avoid benzodiazepine hypnotics because of sedation, falls, and fractures. If Panel 1 fails, escalate to **Panel 3**.
+- **Panel 2 — Mild-to-moderate agitation or agitation with prominent mood features:** **Citalopram** is the best-studied agent (in CitAD, patients with milder dementia and moderate agitation responded best, though worsening cognition and QT prolongation occurred at the studied **30 mg/day** dose). Evidence for **mirtazapine** is mixed, with a randomized trial (SYMBAD) showing no agitation benefit and preliminary evidence of increased mortality. If Panel 2 fails, escalate to **Panel 3**.
+- **Panel 3 — Moderate-to-severe agitation without imminent threat of harm:** **Atypical antipsychotics** are most commonly used; **risperidone**, **olanzapine**, **aripiprazole**, and **brexpiprazole** reduced agitation in double-blind placebo-controlled trials, whereas evidence for quetiapine is mixed. In dementia with Lewy bodies, dopamine-blocking antipsychotics can severely worsen parkinsonism and should be avoided as first-line therapy; **pimavanserin** (approved for Parkinson disease psychosis) avoids extrapyramidal effects and reduced agitation in Alzheimer disease psychosis when psychosis responded. If antipsychotics are ineffective or insufficient, second-line options include **carbamazepine** or **gabapentin** (most studies show no benefit for **valproic acid**, and low-dose **lithium** did not reduce agitation in a randomized trial), **prazosin** (alpha-1 blocker), **dextromethorphan-quinidine** (positive phase 2 sequential parallel trial), or **nabilone** (synthetic cannabinoid; sedation more common than placebo). Panel 3 agents may be used sequentially or cautiously combined.
+- **Panel 4 — Extreme agitation with imminent threat of harm to self or others:** When oral therapy is impossible or too slow, fast-acting **intramuscular olanzapine** or **intramuscular aripiprazole** (supported by controlled trials) or short-term **intramuscular lorazepam** as an alternative may be warranted with shared decision-making. If these fail or cause unacceptable side effects, **electroconvulsive therapy (ECT)** can be considered (supported by case series and retrospective data). Once agitation resolves at least partially, step down to **Panel 3**.
+
+Tested: [June 2025 Q40](?chapter=bank&q=mcq-9fd9a6436651576bca84dab2)
 
 ## Medicines, benefits and harms
 
@@ -80,7 +105,7 @@ Clarify the target: a distressing delusion, repeated physical injuries or an imm
 
 **Define success and when to stop.** For example, fewer episodes of hitting during necessary care with preserved wakefulness is a meaningful response. Start one medication at a low dose and titrate toward the minimum effective dose. Watch gait, alertness, orthostatic symptoms, stiffness, cognition and function. After four weeks at an adequate dose without significant benefit, taper and withdraw. Assess at least monthly during tapering and for at least four months afterward. For ongoing treatment, NICE calls for reassessment at least every six weeks. Continue behavioral care throughout. Hazzard <a href="?chapter=60#p926">pp. 926</a>–<a href="?chapter=60#p928">928</a>, <a href="?chapter=60#book-table-60-7">Table 60-7</a>.
 
-No significant benefit after a **4-week period** → taper and withdraw; reassess at least monthly while tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
+If an antipsychotic shows no significant benefit after a **4-week** trial, taper and withdraw it, and reassess symptoms at least monthly during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
 
 **Clozapine, 6.25–75 mg/day.** Hazzard calls clozapine a good option for psychotic symptoms in DLB because it has a low risk of extrapyramidal effects. Neutropenia or agranulocytosis limits its use. The table specifies weekly blood draws during the first **6 months** (<a href="?chapter=60#p928">p928</a>).
 
@@ -90,25 +115,25 @@ No significant benefit after a **4-week period** → taper and withdraw; reasses
 
 > Current practice (not the book): AGS Beers Criteria 2023 strongly recommend avoiding antipsychotics in dementia or delirium unless documented nonpharmacologic options fail and/or substantial harm is threatened (with periodic deprescribing attempts), and avoiding antipsychotics in Parkinson disease except clozapine, pimavanserin, and quetiapine; Beers 2023 also added opioids to delirium triggers, anticholinergics to falls/fractures, dextromethorphan-quinidine to heart failure, and skeletal muscle relaxants to ≥3 CNS-active drugs (evidence raised to high), while the 2025 Alternatives companion emphasizes multicomponent nonpharmacologic care (e.g., HELP [Hospital Elder Life Program] for delirium, CBT-I [cognitive behavioral therapy for insomnia] for insomnia) and notes brexpiprazole (AD agitation) and pimavanserin (PD [Parkinson disease] psychosis) still carry the dementia mortality boxed warning — AGS Beers Criteria 2023 & AGS Alternatives 2025.
 
-Risperidone **0.25–1 mg**/day — most effective for psychosis and agitation per AHRQ (Agency for Healthcare Research and Quality) review; dose-dependent EPS (extrapyramidal symptoms), ↑cerebrovascular risk (<a href="?chapter=60#p928">p928</a>).
+Risperidone (**0.25 to 1 mg** daily) was the most effective antipsychotic for psychosis and agitation in an Agency for Healthcare Research and Quality (AHRQ) review, but carries dose-dependent extrapyramidal symptoms and elevated cerebrovascular risk (<a href="?chapter=60#p928">p928</a>).
 
-Olanzapine **2.5–10 mg**/day — most effective for agitation per AHRQ review; sedation, weight gain, glucose effects (<a href="?chapter=60#p928">p928</a>).
+Olanzapine (**2.5 to 10 mg** daily) was most effective for agitation in the AHRQ review, with sedation, weight gain, and adverse glucose effects (<a href="?chapter=60#p928">p928</a>).
 
-Quetiapine **12.5–150 mg**/day — sedation, orthostatic hypotension; with clozapine, less likely than other antipsychotics to worsen parkinsonian symptoms (<a href="?chapter=60#p928">p928</a>).
+Quetiapine (**12.5 to 150 mg** daily) causes sedation and orthostatic hypotension, and along with clozapine is less likely than other antipsychotics to worsen parkinsonian symptoms (<a href="?chapter=60#p928">p928</a>).
 
-Aripiprazole **5–10 mg**/day — most effective for overall NPS per AHRQ review; lower EPS, nausea (<a href="?chapter=60#p928">p928</a>).
+Aripiprazole (**5 to 10 mg** daily) was most effective for overall neuropsychiatric symptoms in the AHRQ review, with lower extrapyramidal risk and possible nausea (<a href="?chapter=60#p928">p928</a>).
 
-Haloperidol **0.5–5** mg/day — high EPS risk; should not be a first-line neuroleptic in nonemergent situations (<a href="?chapter=60#p928">p928</a>). Retrospective cohorts: higher mortality than risperidone, olanzapine, aripiprazole, ziprasidone, or quetiapine (<a href="?chapter=60#p927">p927</a>).
+Haloperidol (**0.5 to 5 mg** daily) carries high extrapyramidal risk and should not be used as a first-line neuroleptic in nonemergent situations (<a href="?chapter=60#p928">p928</a>). In retrospective cohorts, haloperidol was associated with higher all-cause mortality than risperidone, olanzapine, aripiprazole, ziprasidone, or quetiapine (<a href="?chapter=60#p927">p927</a>).
 
-Pimavanserin **34 mg**/day — FDA-approved for Parkinson disease psychosis; confusion, edema, hypotension (<a href="?chapter=60#p928">p928</a>)
+Pimavanserin (**34 mg** daily) is FDA-approved for Parkinson disease psychosis and can cause confusion, peripheral edema, and hypotension (<a href="?chapter=60#p928">p928</a>).
 
 > **Current practice: Reconciling the Parkinson psychosis doses.** Table 60-8 agrees with the current US dose. Chapter 61 gives an older 17-mg schedule on [p946](?chapter=61#p946). The current dose is 34 mg **once daily**, reduced to 10 mg once daily with a strong CYP3A4 inhibitor. [Nuplazid label, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b).
 
 > **Current practice: Brexpiprazole indications.** Brexpiprazole is approved for agitation associated with dementia due to Alzheimer’s disease, excluding as-needed (PRN) use; the class boxed warning covers increased mortality in older patients with dementia-related psychosis, and the drug is not approved for dementia-related psychosis without Alzheimer-associated agitation - AGS Alternatives 2025, <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">Table 3</a> footnote e, article p12; [FDA prescribing information, boxed warning and §1](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/205422s009lbl.pdf).
 
-Paroxetine — anticholinergic properties, should be avoided in older adults (<a href="?chapter=60#p930">p930</a>); anticholinergic effects may increase delirium risk, and may cause withdrawal effects due to short half-life (<a href="?chapter=60#p929">p929</a>).
+Paroxetine has strong anticholinergic properties and should be avoided in older adults (<a href="?chapter=60#p930">p930</a>); its anticholinergic activity can increase delirium risk, and its short half-life can cause withdrawal symptoms (<a href="?chapter=60#p929">p929</a>).
 
-Nortriptyline — therapeutic window **50–150 ng/mL**; anticholinergic effects, hypotension, sedation (<a href="?chapter=60#p929">p929</a>).
+Nortriptyline has a therapeutic serum window of **50 to 150 ng/mL** and causes anticholinergic effects, hypotension, and sedation (<a href="?chapter=60#p929">p929</a>).
 
 **US approvals after publication.** Brexpiprazole was approved in 2023 for agitation associated with dementia due to Alzheimer disease and carries the antipsychotic boxed mortality warning. In 2026 the FDA approved extended-release dextromethorphan with bupropion for the same indication. Both are scheduled treatments. These indications do not generalize to isolated wandering or all types of dementia. [FDA brexpiprazole approval](https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-agitation-symptoms-associated-dementia-due-alzheimers-disease) · [FDA Auvelity label, sections 1.2 and 2.3](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf)
 
@@ -116,9 +141,9 @@ For significant delirium-related agitation requiring short-term medication, the 
 
 > **Current practice: Risperidone route.** Risperidone is not given IV; Risperdal Consta is IM only — "Do not administer intravenously" — Risperdal Consta prescribing information (Janssen).
 
-Citalopram — initial **5–10** mg, max **20** mg/day (>60 years); CitAD trial showed benefit for agitation, but QTc prolongation and worsened cognition may limit its use (<a href="?chapter=60#p929">p929</a>).
+Citalopram is started at **5 to 10 mg** daily with a maximum of **20 mg** daily above age **60**; although the CitAD trial showed benefit for agitation, QTc prolongation and worsened cognition may limit its use (<a href="?chapter=60#p929">p929</a>).
 
-Sertraline — initial **25** mg, max **200** mg/day; despite early promise, not shown superior to placebo for depression in dementia (<a href="?chapter=60#p929">p929</a>).
+Sertraline is started at **25 mg** daily up to a maximum of **200 mg** daily; despite early promise, larger trials did not show it to be superior to placebo for depression in dementia (<a href="?chapter=60#p929">p929</a>).
 
 Escitalopram is the S-enantiomer of citalopram. Hazzard describes S-CitAD (Escitalopram for agitation in Alzheimer's disease) as ongoing at press time (<a href="?chapter=60#p930">p930</a>).
 
@@ -128,21 +153,21 @@ Mirtazapine — sedating at lower doses; in the sleep pilot, 8 received mirtazap
 
 > **Current practice: Mirtazapine for agitation.** In SYMBAD, mirtazapine did not improve agitation more than placebo in dementia. More deaths occurred in the mirtazapine group, an exploratory safety signal. Avoid using it solely as a presumed safer treatment for agitation. [SYMBAD trial, 2021](https://pubmed.ncbi.nlm.nih.gov/34688369/).
 
-Bupropion — avoid with a history of seizures or psychotic symptoms (<a href="?chapter=60#p930">p930</a>).
+Avoid bupropion in patients with a history of seizures or psychotic symptoms (<a href="?chapter=60#p930">p930</a>).
 
-Desipramine — the other preferred TCA in <a href="?chapter=60#book-table-60-9">Table 60-9</a>; therapeutic window **150–300 ng/mL** (higher than nortriptyline's — don't conflate the two), similar side-effect profile (<a href="?chapter=60#p929">p929</a>).
+Desipramine is the other preferred tricyclic antidepressant in <a href="?chapter=60#book-table-60-9">Table 60-9</a>, with a therapeutic serum window of **150 to 300 ng/mL** (higher than nortriptyline's **50 to 150 ng/mL**) and a similar adverse-effect profile (<a href="?chapter=60#p929">p929</a>).
 
 > **Current practice: Secondary-amine tricyclics in older adults.** Nortriptyline and desipramine are strongly anticholinergic antidepressants that the 2023 Beers Criteria strongly recommend avoiding in older adults. Sedation and orthostatic hypotension are additional concerns when considering either agent in dementia. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
-TCAs overall are limited by a high adverse-event burden compared to SSRIs/SNRIs (<a href="?chapter=60#p930">p930</a>).
+Overall, tricyclic antidepressants are limited by a high adverse-event burden compared with SSRIs and SNRIs (<a href="?chapter=60#p930">p930</a>).
 
-Benzodiazepines are used in **8.5% to 20%** of AD patients despite limited efficacy evidence; avoid, except emergencies (severe agitation with risk of harm) or failure of alternative pharmacologic interventions; if used, sparingly, short-acting preferred; glucuronidated agents (oxazepam, temazepam, lorazepam) preferable with complex medical comorbidities — no active metabolites (<a href="?chapter=60#p931">p931</a>).
+Benzodiazepines are prescribed to **8.5% to 20%** of patients with Alzheimer disease despite limited evidence of benefit. Avoid them except in emergencies (severe agitation with risk of harm) or when alternative drug treatments fail; if needed, use short-acting agents sparingly, preferring glucuronidated drugs without active metabolites (oxazepam, temazepam, or lorazepam) in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
-Meta-analyses: donepezil, galantamine, and memantine beat placebo in reducing emergence of NPS (modest vs neuroleptics); AChI (cholinesterase inhibitors) + memantine combination beats monotherapy and placebo; not first-line for acute NPS of moderate or greater severity, but reasonable for chronic NPS (<a href="?chapter=60#p931">p931</a>).
+In meta-analyses, donepezil, galantamine, and memantine reduced the emergence of neuropsychiatric symptoms compared with placebo (with modest effects compared with antipsychotics), and combining a cholinesterase inhibitor with memantine outperformed monotherapy and placebo. These agents are not first-line for acute neuropsychiatric symptoms of moderate or greater severity, but are reasonable for chronic symptoms (<a href="?chapter=60#p931">p931</a>).
 
 Methylphenidate improved apathy in AD in randomized trials; modafinil did not in one small RCT (<a href="?chapter=60#p931">p931</a>).
 
-A Cochrane review found low-certainty evidence that melatonin doses **up to 10 mg** may have little or no sleep benefit (<a href="?chapter=60#p931">p931</a>); one small trial of melatonin **3 mg** helped agitation/sundowning (<a href="?chapter=60#p932">p932</a>); ramelteon showed no sleep benefit (<a href="?chapter=60#p932">p932</a>).
+A Cochrane review found low-certainty evidence that melatonin doses **up to 10 mg** may offer little or no sleep benefit (<a href="?chapter=60#p931">p931</a>), although one small trial of **3 mg** helped agitation and sundowning, and ramelteon showed no sleep benefit (<a href="?chapter=60#p932">p932</a>).
 
 Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is ineffective and poorly tolerated; carbamazepine helped in one small trial but is a potent enzyme inducer with marrow-toxicity risk (<a href="?chapter=60#p930">p930</a>).
 
@@ -150,8 +175,39 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 **Pitfall.** The chapter's own text lists cholinesterase-inhibitor side effects as "eight loss" — a printing error for "weight loss" (correctly spelled in <a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>); <a href="?chapter=60#p931">p931</a> uses the misspelling.
 
-
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
+
+### AGS Beers Criteria 2023 & 2025 Safer Alternatives for Psychoactive Drugs — not from Hazzard
+
+*Not from Hazzard — Source: 2023 American Geriatrics Society Beers Criteria Update Expert Panel, Journal of the American Geriatrics Society. 2023;71(7):2052–2081; AGS Beers Criteria Alternatives Panel (Steinman MA et al.), Journal of the American Geriatrics Society. 2025 (doi:10.1111/jgs.19500); compared against the 2019 AGS Beers Criteria, Journal of the American Geriatrics Society. 2019;67(4):674–694.*
+
+#### 2023 AGS Beers Criteria: psychoactive PIMs, disease interactions, and drug interactions
+
+The AGS Beers Criteria apply to adults aged **65 years and older** in all ambulatory, acute, and institutionalized settings **except hospice and end-of-life care**, and identify **potentially** (not definitely) inappropriate medications to guide shared decision-making and deprescribing (AGS Beers 2023, pp. 2069, 2074, 2078, Table 11).
+
+- **Antipsychotics (first- and second-generation; Tables 2 and 3, pp. 2059–2060, 2066):** **Strongly avoid** (moderate evidence) except for FDA-approved indications (schizophrenia, bipolar disorder, Parkinson disease psychosis, adjunctive major depressive disorder, or short-term antiemetic use). In dementia or delirium, avoid unless **documented nonpharmacologic options** have failed (or are not possible in delirium) and/or the patient threatens substantial harm to self or others, and attempt **periodic deprescribing** to assess ongoing need and lowest effective dose. Antipsychotics increase stroke, accelerate cognitive decline, and raise mortality in dementia, with additional evidence of increased mortality **independent of dementia**.
+- **Parkinson disease (Tables 2 and 3, pp. 2059, 2067):** **Strongly avoid** (moderate evidence) all antipsychotics **except clozapine, pimavanserin, and quetiapine** (less likely to worsen parkinsonism), dopamine-blocking antiemetics (**metoclopramide, prochlorperazine, promethazine**), and strongly anticholinergic antiparkinsonians (**oral benztropine, trihexyphenidyl**—which are also not recommended for antipsychotic-induced extrapyramidal symptoms).
+- **Benzodiazepines and Z-drugs (eszopiclone, zaleplon, zolpidem; Tables 2 and 3, pp. 2060, 2066–2067):** **Strongly avoid** (moderate evidence) because of cognitive impairment, delirium, falls, fractures, motor vehicle crashes, physical dependence, and fatal overdose with opioids; **shorter-acting benzodiazepines are not safer than long-acting agents** for falls and fractures, and Z-drugs cause similar harms with minimal sleep gain. Narrow benzodiazepine exceptions are seizure disorders, REM sleep behavior disorder, benzodiazepine or ethanol withdrawal, severe generalized anxiety disorder, and periprocedural anesthesia.
+- **Strong anticholinergics (Tables 2, 3, 5, and 7, pp. 2059, 2066, 2070, 2074):** **Strongly avoid** strongly anticholinergic antidepressants (**amitriptyline, amoxapine, clomipramine, desipramine, doxepin above 6 mg/day** [at **6 mg/day or less**, doxepin has a safety profile comparable to placebo], **imipramine, nortriptyline, and paroxetine**; high evidence), antipsychotics (**chlorpromazine, clozapine, olanzapine, perphenazine**), first-generation antihistamines, urinary antimuscarinics (**oxybutynin** has the strongest evidence for adverse cognitive effects, though all warrant caution), benztropine, trihexyphenidyl, cyclobenzaprine, and orphenadrine. **Strongly avoid** concurrent use of **two or more** anticholinergics (moderate evidence: cognitive decline, delirium, falls, and fractures).
+- **Central nervous system (CNS)-active polypharmacy and high-risk interactions (Tables 4, 5, and 6, pp. 2068, 2070–2071, 2073):** **Strongly avoid** concurrent use of **three or more CNS-active drugs** (**high evidence**) across **seven** classes: antiepileptics (including gabapentinoids), antidepressants (TCAs, SSRIs, SNRIs), antipsychotics, benzodiazepines, Z-drugs, opioids, and skeletal muscle relaxants. **Strongly avoid** opioids combined with benzodiazepines and opioids combined with gabapentin or pregabalin (severe sedation, respiratory depression, and death; moderate evidence). Under **Table 4 (Use with Caution)**, monitor serum sodium closely with SSRIs, SNRIs, TCAs, mirtazapine, antipsychotics, carbamazepine, oxcarbazepine, diuretics, and tramadol (SIADH or hyponatremia), and use **dextromethorphan-quinidine** with caution (limited efficacy for dementia behavioral symptoms, falls, drug interactions, and heart failure; Table 3 also strongly advises avoiding it in heart failure). Under **Table 5**, avoid **lithium** with ACE inhibitors, ARBs, ARNIs, or loop diuretics (lithium toxicity), and avoid **warfarin with SSRIs** when possible (bleeding; monitor INR closely). Under **Table 6**, avoid **baclofen** when eGFR is **below 60 mL/min** (encephalopathy).
+
+#### 2025 AGS Safer Alternatives companion: CNS and neuropsychiatric conditions
+The **2025** AGS companion panel (19 interprofessional members) provides first-line nonpharmacologic and safer pharmacologic alternatives for **21** common conditions across **30** Table 2 criteria plus opioid–benzodiazepine and opioid–gabapentinoid interactions (AGS Alternatives 2025, pp. 2–3, 9–12, 18–19):
+
+- **Agitation or aggression in dementia (Table 3, pp. 11–12):** Evaluate medical, medication, and environmental triggers (pain, constipation, urinary retention, acute illness) and use **nonpharmacologic strategies first-line**, modifying them as dementia progresses. Reserve antipsychotics for risk of harm to self or others after discussing risks with surrogate decision-makers, at the lowest dose for the shortest duration alongside nonpharmacologic care. Footnote e stresses that **brexpiprazole** (the only FDA-approved atypical antipsychotic for Alzheimer disease agitation) and **pimavanserin** (the only FDA-approved atypical antipsychotic for Parkinson disease psychosis) **still carry the boxed mortality warning** in older adults with dementia.
+- **Delirium (Table 3, p. 11; Section 3.6, p. 19):** **No pharmacologic treatment is recommended routinely** in any population. First-line prevention and management rely on multicomponent nonpharmacologic programs such as the **AGS CoCare: HELP** (Hospital Elder Life Program). Reserve short-term (hours to days) antipsychotics or sedatives strictly for severe refractory disturbances posing substantial harm risk, with documented risk discussion and safeguards against prolonged use.
+- **Insomnia (Table 3, p. 9; Section 3.5, pp. 18–19):** **Cognitive behavioral therapy for insomnia (CBT-I)**—in-person or digital—is first-line for chronic insomnia (**sleep hygiene alone is not effective**). When CBT-I alone fails, safer (not completely safe) short-term pharmacologic options with evidence are **low-dose doxepin (3 or 6 mg)**, **dual orexin receptor antagonists** (daridorexant, lemborexant, suvorexant), and **ramelteon**. Guidelines **do not recommend trazodone, mirtazapine, or melatonin** for insomnia disorder because of insufficient evidence (and supplements such as melatonin lack FDA purity and dose oversight).
+- **Anxiety, Parkinson disease, and tardive dyskinesia (Table 3, pp. 10, 12):** Because new late-life anxiety disorders are uncommon, rule out medical illness, major depression, substance misuse, and drug effects, then use diagnosis-tailored psychotherapy first-line (CBT, acceptance and commitment therapy, mindfulness-based stress reduction, or imagery rehearsal therapy for nightmares). Safer medications include **escitalopram, sertraline, venlafaxine, duloxetine, buspirone, or pregabalin** for generalized anxiety disorder (and **prazosin** for PTSD nightmares), noting Beers fall risk with SSRIs and SNRIs and avoiding gabapentinoids with opioids. For **tardive dyskinesia**, avoid benztropine and trihexyphenidyl (ineffective); deprescribe offending dopamine blockers (metoclopramide, haloperidol) and consider FDA-approved **valbenazine** or **deutetrabenazine** if persistent and distressing. For **Parkinson disease**, start exercise and physical therapy at diagnosis with levodopa/carbidopa first-line (or rasagiline if mild).
+
+#### Key psychoactive updates from the 2019 to the 2023 AGS Beers Criteria
+
+Because some older board questions reference the **2019** criteria, note the exact **2019 to 2023** psychoactive revisions (AGS Beers 2023, Tables 8–10, pp. 2075–2077; AGS Beers 2019):
+
+- **Antipsychotics and Parkinson disease:** In **2019**, Beers **removed aripiprazole** as a Parkinson-safe exception and **added pimavanserin** alongside clozapine and quetiapine (retained in **2023**). In **2023**, Beers added evidence of antipsychotic mortality **independent of dementia**, expanded Table 2 FDA-approved exceptions to list Parkinson disease psychosis and adjunctive major depression, and added explicit requirements for **documented** nonpharmacologic failure and **periodic deprescribing attempts**.
+- **Delirium, falls or fractures, and heart failure (Table 3):** **2023 added all opioids** to delirium triggers (2019 listed only meperidine), **added anticholinergics** to history of falls or fractures, **lowered antidepressant fall and fracture evidence** from High (2019) to Moderate (2023), and **added dextromethorphan-quinidine** to heart failure (Tables 3 and 4).
+- **Drug interactions and removals (Tables 5 and 8):** **2023 added skeletal muscle relaxants** to the three-or-more CNS-active drugs criterion and **raised evidence to High** across all combinations, added **ARBs and ARNIs** alongside ACE inhibitors for lithium toxicity, added **SSRIs** to warfarin interactions, and expanded dual-anticholinergic harms to include delirium and falls or fractures (2019 listed cognitive decline). Low-use or unavailable US drugs moved to Table 8 (such as protriptyline, trimipramine, loxapine, trifluoperazone, thioridazine, flurazepam, quazepam, older barbiturates, and ranitidine) **remain potentially inappropriate** if prescribed outside the United States.
+
+Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [September 2024 Q94](?chapter=bank&q=mcq-4641bad3c4f4169ea022ed51) · [2020 Q19](?chapter=bank&q=mcq-96e73d093ad671f5ad7ae40e) · [2020 Q56](?chapter=bank&q=mcq-b7bab775e701c6dacdbdbbcc)
 
 ## Key numbers
 
@@ -165,13 +221,13 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 - Psychotic symptoms occur in **20% to 30%** of patients with AD and in over **50%** of patients with DLB or Parkinson disease dementia (<a href="?chapter=60#p923">p923</a>).
 
-- Antipsychotic with no significant response after a **4-week** period: taper and withdraw; assess at least every month during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
+- When an antipsychotic shows no significant response after **4 weeks**, taper and withdraw it, and reassess at least monthly during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
 
-- Olanzapine **2.5–10 mg**; haloperidol **0.5–5** mg; clozapine **6.25–75 mg**, weekly blood draws for agranulocytosis in the first **6 months** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>).
+- Daily neuropsychiatric symptom doses in <a href="?chapter=60#book-table-60-8">Table 60-8</a> include olanzapine **2.5 to 10 mg**, haloperidol **0.5 to 5 mg**, and clozapine **6.25 to 75 mg** (with weekly blood draws for agranulocytosis during the first **6 months**) (<a href="?chapter=60#p928">p928</a>).
 
-- Citalopram initial **5–10** mg, max **20** mg daily (>60 years); QTc prolongation at doses **> 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- For patients older than **60 years**, citalopram starts at **5 to 10 mg** daily with a maximum of **20 mg** daily because QTc prolongation occurs at doses **above 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
 
-- Sertraline initial **25** mg, max **200** mg daily (>60 years) (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- For patients older than **60 years**, sertraline starts at **25 mg** daily with a maximum of **200 mg** daily (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
 
 ## Israeli context
 
@@ -187,7 +243,7 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 <details class="study-self-check" data-check-key="60s:recall-4"><summary>How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?</summary>
 
-**20% to 30%** in AD; **over 50%** in DLB/Parkinson disease dementia (<a href="?chapter=60#p923">p923</a>).
+Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease and in **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia (<a href="?chapter=60#p923">p923</a>).
 
 </details>
 
@@ -233,7 +289,7 @@ Anticonvulsants ("mood stabilizers") are generally disappointing: valproate is i
 
 <details class="study-self-check" data-check-key="60s:recall-15"><summary>Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?</summary>
 
-**8.5% to 20%**; short-acting preferred, and glucuronidated agents — oxazepam, temazepam, or lorazepam — are preferable with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
+Benzodiazepines are used in **8.5% to 20%** of patients with Alzheimer disease; if unavoidable, short-acting glucuronidated agents without active metabolites—oxazepam, temazepam, or lorazepam—are preferred in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
 </details>
 

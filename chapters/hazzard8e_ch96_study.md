@@ -6,7 +6,7 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 
 **Hemostasis & risk**
 - Hemostasis progresses from platelet plug formation through coagulation, endogenous anticoagulant regulation and fibrinolysis (p1509–1510).
-- Aging increases both bleeding and venous thrombosis risk. Acquired disorders and platelet number/function abnormalities are important causes of bleeding (p1509–1510).
+- Aging increases both bleeding and venous thrombosis risk. Acquired disorders and abnormalities of platelet number or function are important causes of bleeding (p1509–1510).
 - Annual VTE (venous thromboembolism) incidence is approximately **2–3 per 1000** overall and **7 per 1000** after **70** (p1515).
 
 **Prolonged PT or aPTT (Table 96-2)**
@@ -19,13 +19,13 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 **Thrombocytopenia (Table 96-3, Figure 96-3)**
 - Causes in older adults: decreased production (B12 or folate deficiency, myelodysplastic syndrome, marrow failure or infiltration, medications, alcohol, infection), increased destruction (immune thrombocytopenia, SLE [systemic lupus erythematosus], antiphospholipid syndrome, HIT [heparin-induced thrombocytopenia], drug-induced thrombocytopenia, infection, DIC, mechanical prosthetic valve, TTP [thrombotic thrombocytopenic purpura]), sequestration or other (chronic liver disease, hypersplenism, spurious, dilutional) (Table 96-3, p1513).
 - ITP (immune thrombocytopenia) is isolated thrombocytopenia below **100 × 10⁹/L**; incidence **2 to 5 per 100,000**, increasing with age. Petechiae, purpura and epistaxis usually appear below **30 × 10⁹/L** (p1514).
-- Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults and is usually evident within the first week of the causative drug. Figure 96-3 sorts it by onset: **<24 h**, immune-mediated by preexisting antibodies; **3–10 days**, immune-mediated anamnestic response; **>2 weeks**, nonimmune myelosuppression or immune-mediated primary alloimmunization. Table 96-4 lists trimethoprim/sulfamethoxazole among definite or probable causes (p1514).
+- Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults and is usually evident within the first week of the causative drug. Figure 96-3 classifies onset as **less than 24 hours** (immune-mediated by preexisting antibodies), **3 to 10 days** (immune-mediated anamnestic response), or **more than 2 weeks** (nonimmune myelosuppression or immune-mediated primary alloimmunization). Table 96-4 lists trimethoprim-sulfamethoxazole among definite or probable causes (p1514).
 - HIT: antibodies to platelet factor 4 increase platelet activation and consumption and raise the risk of both arterial and venous thrombosis; use validated tools such as the 4T score with serologic or functional testing (p1514–1515).
 
 **Thrombosis risk (p1516)**
 - Virchow triad: endothelial injury, impaired flow (stasis) and hypercoagulability. Factor V Leiden is the most common inherited thrombophilia, prevalence **5%** in unselected White populations, with a **three- to fivefold** VTE risk; prothrombin G20210A gives about a **threefold** risk (p1516).
 - Acquired thrombophilias in older adults include antiphospholipid syndrome, HIT, hormone replacement therapy, myeloproliferative neoplasms and malignancy. Antiphospholipid syndrome needs persistent antiphospholipid antibodies with arterial or venous thrombosis or pregnancy complications; antibodies can also cause thrombocytopenia. Repeat an initial positive test after at least **12 weeks**; routine screening is not recommended (p1516).
-- Malignancy carries a **four- to sevenfold** VTE risk, up to **20%** of all VTEs. Some anticancer therapies are prothrombotic (eg, lenalidomide, cisplatin, L-asparaginase). Polycythemia vera and essential thrombocythemia, especially with JAK2 (Janus kinase-2) V617F, are associated with arterial, venous and splanchnic thrombosis (p1516).
+- Malignancy carries a **four- to sevenfold** venous thromboembolism risk and accounts for up to **20%** of all cases. Some anticancer therapies are prothrombotic (such as lenalidomide, cisplatin, and L-asparaginase). Polycythemia vera and essential thrombocythemia, especially with JAK2 (Janus kinase-2) V617F, are associated with arterial, venous and splanchnic thrombosis (p1516).
 
 **Diagnosis**
 - Clinical findings alone do not establish DVT: combine pretest probability, laboratory testing and imaging. Wells is the best-validated and most-used DVT prediction model (p1517).
@@ -35,16 +35,15 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 
 **Management & drugs**
 - For newly diagnosed primary ITP within **3 months**, platelets below **30 × 10⁹/L** and no or minor mucocutaneous bleeding: prednisone **0.5–2.0 mg/kg/day** or dexamethasone **40 mg/day for 4 days** (p1514).
-- With corticosteroids, monitor particularly for hypertension/hyperglycemia and insomnia, depression, gastric irritation, myopathy or osteoporosis (p1514).
+- With corticosteroids, monitor particularly for hypertension and hyperglycemia as well as insomnia, depression, gastric irritation, myopathy, and osteoporosis (p1514).
 - Anticoagulants reduce VTE recurrence and mortality; choose treatment and duration by balancing recurrence against bleeding risk (p1515).
 - Warfarin requires parenteral anticoagulant overlap for at least **5 days** and until INR is above **2.0** for at least **24 hours**; therapeutic INR is **2.0–3.0** (p1520).
-- Warfarin requires close INR monitoring because older adults may be more sensitive and have more food/drug interactions. DOACs (direct oral anticoagulants) are effective in carefully selected older adults (p1509, p1520).
-
+- Warfarin requires close INR monitoring because older adults may be more sensitive and have more food and drug interactions. Direct oral anticoagulants (DOACs) are effective in carefully selected older adults (p1509, p1520).
 
 ### Working from the presentation to the test
 
 - After excessive bleeding at an operation, ask about previous operations, trauma and spontaneous bruising. An isolated prolonged aPTT with a normal PT and platelet count changes the differential. In factor XI deficiency the history can be quiet until a surgical challenge. Vitamin K deficiency more often prolongs PT, while advanced DIC can prolong both tests (p1511–1513).
-- A sudden low platelet count after starting trimethoprim/sulfamethoxazole fits drug-induced thrombocytopenia. A fall at **3–10 days** points to an anamnestic immune response in Figure 96-3. This differs from platelet activation in HIT, where a falling count can herald an arterial or venous clot (p1514–1515).
+- A sudden low platelet count after starting trimethoprim-sulfamethoxazole fits drug-induced thrombocytopenia. A fall at **3 to 10 days** points to an anamnestic immune response in Figure 96-3. This differs from platelet activation in HIT, where a falling count can herald an arterial or venous clot (p1514–1515).
 - Recurrent ischemic events with otherwise unexplained thrombocytopenia warrant considering antiphospholipid syndrome. Look for persistent antibodies in the appropriate clinical setting. Thrombocytopenia may accompany the syndrome even though thrombosis is its characteristic vascular complication (p1516).
 - For suspected PE in an outpatient aged **50 years** or older with a suitable pretest probability, the book describes an age-adjusted D-dimer cutoff of **age × 10 µg/L** for assays with a conventional **500 µg/L** cutoff. A positive value is nonspecific. V/Q (ventilation-perfusion) scanning can help when severe renal insufficiency or contrast allergy limits CTPA (p1519).
   > Current practice (not the book): The ADJUST-DVT prospective study assessed an age-adjusted D-dimer cutoff in outpatients aged 50 or older with non-high clinical probability of DVT, using a validated assay and diagnostic pathway while still imaging high-probability cases — [ADJUST-DVT, 2026](https://pubmed.ncbi.nlm.nih.gov/41490105/).
@@ -72,7 +71,7 @@ Read Table 96-3 by asking where platelets went. An additional cytopenia, a histo
 
 Primary ITP is a diagnosis of exclusion. The count may be very low in a patient with surprisingly little bleeding. Review the CBC, reticulocytes, metabolic profile and peripheral smear, and assess for secondary causes, including HIV and hepatitis C. The smear may show occasional large platelets. A marrow examination is more relevant when other unexplained cytopenias accompany the low platelet count. An isolated low count plus mucocutaneous bleeding fits ITP but must be reconciled with the medication history and timing. The chapter's initial steroid regimens above apply to newly diagnosed primary ITP with no or minor mucocutaneous bleeding, not a universal emergency regimen for a major hemorrhage (p1513–1515).
 
-Combining the medication list in Table 96-4 with the timing branches in Figure 96-3 guides evaluation of suspected drug-induced thrombocytopenia. For example, trimethoprim/sulfamethoxazole can cause immune platelet loss: an abrupt count decline and petechiae emerging after **3–10 days** of exposure fit the immune-mediated anamnestic response branch. Preexisting alloantibodies or autoantibodies are the explanation Figure 96-3 gives for onset in **under 24 hours**, whereas nonimmune myelosuppression and immune-mediated primary alloimmunization fall in the **over 2 weeks** branch. Table 96-4 also implicates drugs as diverse as vancomycin, piperacillin, quinine, phenytoin, furosemide and several glycoprotein IIb/IIIa inhibitors. Presence on the list supports an exposure history; it does not establish causation for every patient receiving that agent (p1514).
+Combining the medication list in Table 96-4 with the timing branches in Figure 96-3 guides evaluation of suspected drug-induced thrombocytopenia. For example, trimethoprim-sulfamethoxazole can cause immune platelet loss: an abrupt count decline and petechiae emerging after **3 to 10 days** of exposure fit the immune-mediated anamnestic response branch. Preexisting alloantibodies or autoantibodies are the explanation Figure 96-3 gives for onset in **under 24 hours**, whereas nonimmune myelosuppression and immune-mediated primary alloimmunization fall in the **over 2 weeks** branch. Table 96-4 also implicates drugs as diverse as vancomycin, piperacillin, quinine, phenytoin, furosemide and several glycoprotein IIb/IIIa inhibitors. Presence on the list supports an exposure history; it does not establish causation for every patient receiving that agent (p1514).
 
 Heparin is the important exception to the intuition that a fall in platelets is primarily a bleeding event. Antibodies involving platelet factor 4 activate and consume platelets while driving thrombosis. In a recently operated, septic patient, there may be plausible alternative explanations for thrombocytopenia. A new DVT occurring with the decline shifts concern toward HIT. Assess the timing and extent of the fall, thrombosis and alternative causes with a clinical prediction tool and interpret antibody or functional tests in that context (p1514–1515).
 
@@ -92,7 +91,7 @@ Figure 96-4 begins the unlikely pathway with D-dimer. If negative, stop the DVT 
 
 ### Suspected PE: the probability cutoff and the imaging question differ
 
-In Table 96-6, signs or symptoms of DVT and an alternative diagnosis being less likely than PE each earn **3 points**. A pulse over **100/min**, immobilization or surgery in the previous four weeks, and previous VTE each earn **1.5**. Hemoptysis and active cancer each earn **1**. In this two-level model a score **over 4** makes PE likely; exactly four remains in the unlikely group. A recent hip operation, tachycardia and hemoptysis should raise suspicion even if the person is normotensive. The Wells model estimates the probability of PE. PESI (Pulmonary Embolism Severity Index) and simplified PESI instead estimate short-term mortality in someone with PE and help inform whether outpatient treatment is feasible (p1518–1519).
+In Table 96-6, signs or symptoms of DVT and an alternative diagnosis being less likely than PE each earn **3 points**. A heart rate over **100 beats per minute**, immobilization or surgery in the previous 4 weeks, and previous VTE each earn **1.5** points. Hemoptysis and active cancer each earn **1**. In this two-level model a score **over 4** makes PE likely; exactly four remains in the unlikely group. A recent hip operation, tachycardia and hemoptysis should raise suspicion even if the person is normotensive. The Wells model estimates the probability of PE. PESI (Pulmonary Embolism Severity Index) and simplified PESI instead estimate short-term mortality in someone with PE and help inform whether outpatient treatment is feasible (p1518–1519).
 
 A chest radiograph helps identify pneumonia or pneumothorax. It is often normal in acute PE. A pleural-based wedge may suggest infarction, and focal oligemia can mark decreased perfusion, but neither is required. CTPA can assess right ventricular dilation and detect alternative causes of symptoms. When contrast cannot be given, interpret the V/Q result alongside the chest film and pretest probability. In the evidence cited, a high clinical probability paired with a high-probability scan gave a **96%** likelihood of PE; low clinical and low scan probability together gave **4%**. A normal perfusion scan essentially excluded PE, whereas a nondiagnostic scan requires another step (p1519).
 
@@ -116,9 +115,9 @@ For urgent reversal, protamine reverses UFH and only partly reverses LMWH. Vitam
 
 ### Prevention in a hospitalized medical patient
 
-Table 96-10 gives **3 points** each for active malignancy, prior VTE, immobilization for at least three days or known thrombophilia. Recent surgery or trauma adds **2**. Age at least 70, cardiac or respiratory failure, acute ischemic stroke or myocardial infarction, acute infection or rheumatologic disease, BMI over 30 and active hormone treatment each add **1**. A total of **4 or more** marks high VTE risk. Because high VTE risk requires a cumulative score of **4 or more**, age ≥70 alone (1 point) does not reach the threshold; combinations such as active malignancy (3 points) or recent surgery/trauma (2 points) with additional risk factors push the total into the high-risk range. This score addresses prophylaxis in a medical inpatient, not diagnosis of a swollen leg (p1522).
+Table 96-10 gives **3 points** each for active malignancy, prior VTE, immobilization for at least three days or known thrombophilia. Recent surgery or trauma adds **2**. Age at least 70, cardiac or respiratory failure, acute ischemic stroke or myocardial infarction, acute infection or rheumatologic disease, BMI over 30 and active hormone treatment each add **1**. A total of **4 or more** marks high VTE risk. Because high VTE risk (associated with a **32-fold** higher VTE incidence than a score below 4) requires a cumulative score of **4 or more**, age **70** years or older alone (**1** point) does not reach the threshold; combinations such as active malignancy (**3** points) or recent surgery or trauma (**2** points) with additional risk factors push the total into the high-risk range. This score addresses prophylaxis in a medical inpatient, not diagnosis of a swollen leg (p1522).
 
-Consider bleeding risk independently. Active peptic ulceration, platelets below **50 k/µL** or age over **85** may weigh against pharmacologic prophylaxis in the chapter. Intermittent pneumatic compression or graduated stockings can be used when bleeding risk precludes medication, and mechanical measures can accompany drug prophylaxis in selected high-risk surgical settings. Choice of a regimen still depends on the indication: the chapter lists low-dose UFH, LMWH, fondaparinux and certain oral agents for specific prophylactic settings rather than assigning a single preventive drug to every positive Padua score (p1522).
+Consider bleeding risk independently. Active peptic ulceration, platelets below **50,000/µL**, or age over **85** may weigh against pharmacologic prophylaxis in the chapter. Intermittent pneumatic compression or graduated stockings can be used when bleeding risk precludes medication, and mechanical measures can accompany drug prophylaxis in selected high-risk surgical settings. Choice of a regimen still depends on the indication: the chapter lists low-dose UFH, LMWH, fondaparinux and certain oral agents for specific prophylactic settings rather than assigning a single preventive drug to every positive Padua score (p1522).
 
 ## Common pitfalls
 
@@ -127,23 +126,21 @@ Consider bleeding risk independently. Active peptic ulceration, platelets below 
 - In drug-induced thrombocytopenia the delayed branch includes both nonimmune marrow suppression and primary alloimmunization (p1514).
 - The Padua score stratifies prophylaxis need in hospitalized medical patients. It cannot confirm acute VTE or quantify bleeding risk (p1522).
 
-- Uncomplicated DVT can generally be treated at home, but comorbid illness, bleeding risk or inadequate financial/home support may warrant admission (p1519).
+- Uncomplicated DVT can generally be treated at home, but comorbid illness, bleeding risk, or inadequate financial or home support may warrant admission (p1519).
 - More sensitive CT detection of subsegmental PE has not been accompanied by a corresponding mortality decline; detection does not alone establish clinical significance (p1519).
 
 ## Exam-cited book images
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Figure 96-3 — book image
-
+## Evaluation of thrombocytopenia — book image
 <a id="p1514"></a>
 
 ![Hazzard 8e, Figure 96-3, p.1514](hazzard8e_ch96_figure96-3_p1514.png)
 
 [June 2026 Q12](?chapter=bank&q=mcq-3906ed2ba944bc31f884ba0c)
 
-## Table 96-2 — book image
-
+## Coagulation screening tests — book image
 <a id="p1513"></a>
 
 ![Hazzard 8e, Table 96-2, p.1513](hazzard8e_ch96_table96-2_p1513.png)

@@ -54,7 +54,7 @@ Sirtuins are another proposed link between nutrient availability and the handlin
 
 Nutrient signals alter growth and cell maintenance. Insulin and IGF signaling affect FoxO transcription factors, while TOR regulates protein translation. Inhibition of TOR by rapamycin can extend survival in experimental animals. This supports a role for nutrient sensing in aging. It does not establish a human longevity treatment (<a href="?chapter=1#p7">p7</a>–<a href="?chapter=1#p9">9</a>, <a href="?chapter=1#p17">p17</a>).
 
-Insulin/IGF signaling and FoxO connect nutrient availability with stress resistance; effects vary by tissue and organism (<a href="?chapter=1#p7">p7</a>-<a href="?chapter=1#p8">8</a>).
+Insulin and IGF (insulin-like growth factor) signaling act through FoxO transcription factors to connect nutrient availability with stress resistance, though effects vary by tissue and organism (<a href="?chapter=1#p7">p7</a>–<a href="?chapter=1#p8">8</a>).
 
 TOR regulates growth, translation and protein quality control; autophagy removes damaged material (<a href="?chapter=1#p8">p8</a>-<a href="?chapter=1#p9">9</a>).
 

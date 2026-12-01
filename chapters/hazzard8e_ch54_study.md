@@ -21,7 +21,7 @@ Study summary of Chapter 54; the book and the full chapter are the reference.
 - Sleep, mood, Parkinson disease and stroke-related function may also benefit from appropriately selected programs (p811-813).
 
 **Prescribe and progress safely**
-- The chapter cites a target of **150 min/week**; if chronic conditions prevent this, remain as active as abilities allow (p814).
+- The chapter cites a target of **150 minutes per week**; if chronic conditions prevent this, remain as active as abilities allow (p814).
 - Include balance exercise for people at risk of falls and judge effort relative to the person's fitness (p814).
 - Begin with tolerable activity and progress gradually; less intense activity maintained over time can still produce benefits (p814).
 - Overuse injuries of soft tissues are the most common exercise injuries. Increase duration and intensity gradually (p813–814).
@@ -32,7 +32,7 @@ Study summary of Chapter 54; the book and the full chapter are the reference.
 
 ### Match the training stimulus to the limiting task
 
-- In the LIFE (Lifestyle Interventions and Independence for Elders) study of frail adults aged **70–89**, a structured, moderate-intensity activity program reduced mobility disability compared with health education. The reported hazard ratio was **0.75** in participants with lower baseline function and **0.95** in those with moderate impairment. The primary trial found no statistically significant interaction by baseline SPPB (Short Physical Performance Battery) (P = 0.19); the overall HR for major mobility disability was 0.82. [Pahor et al., Figure 4, 2014](https://jamanetwork.com/journals/jama/fullarticle/1875328). Starting reserve helps explain why equal gains can have unequal effects on daily life (p807).
+- In the LIFE (Lifestyle Interventions and Independence for Elders) study of frail adults aged **70–89**, a structured, moderate-intensity activity program reduced mobility disability compared with health education. The reported hazard ratio was **0.75** in participants with lower baseline function and **0.95** in those with moderate impairment. The primary trial found no statistically significant interaction by baseline SPPB (Short Physical Performance Battery) (P = 0.19), and the overall hazard ratio for major mobility disability was 0.82. [Pahor et al., Figure 4, 2014](https://jamanetwork.com/journals/jama/fullarticle/1875328). Starting reserve helps explain why equal gains can have unequal effects on daily life (p807).
 - With peripheral arterial disease, supervised walking that gradually increases speed and distance can improve how far the patient walks before claudication limits activity. The pain threshold and tolerance help set training intensity (p808).
 - In people with stage 1 hypertension the chapter reports reductions of **4–10 mm Hg** systolic and **3–8 mm Hg** diastolic with sufficient aerobic exercise volume. Evidence was less clear for stage 2 or resistant hypertension. These estimates describe groups, not an expected fall for each patient (p809).
 
@@ -97,13 +97,12 @@ After stroke, residual weakness, low conditioning and prolonged inactivity can l
 
 For a stroke survivor who has become inactive, break the desired task into its limitations before labeling the program a failure. If impaired balance makes sustained walking unsafe, a supervised or adapted endurance activity can address deconditioning while balance and strengthening work address the barrier to walking itself. When the person returns, reassess safe distance, fatigue and the amount of assistance required. A gain in training capacity that has not yet translated to outdoor walking may still reveal which remaining limitation needs treatment. The same approach applies in Parkinson disease, where a patient may gain endurance before improving the postural control required for a crowded or unfamiliar environment (p812–814).
 
-### Translating Table 54-3 into an individual prescription
-
-The chapter's endurance target is **150–300 minutes/week** at moderate intensity, **75–150 minutes/week** at vigorous intensity or an equivalent combination. Table 54-3 describes moderate exercise for at least **30 minutes/day** in bouts of at least **10 minutes** and vigorous exercise for **20–30 minutes/day** or more. Distinguish the weekly volume from the workload of a particular session. In a deconditioned patient, a pace that seems easy to a trained clinician may represent a substantial relative effort. Adjust intensity to the participant's fitness, symptoms and goals (p813–814).
+### Translating exercise guidelines into an individual prescription
+The chapter's endurance target is **150 to 300 minutes per week** at moderate intensity, **75 to 150 minutes per week** at vigorous intensity, or an equivalent combination. Table 54-3 describes moderate exercise for at least **30 minutes per day** in bouts of at least **10 minutes** and vigorous exercise for **20 to 30 minutes per day** or more. Distinguish the weekly volume from the workload of a particular session. In a deconditioned patient, a pace that seems easy to a trained clinician may represent a substantial relative effort. Adjust intensity to the participant's fitness, symptoms and goals (p813–814).
 
 > Current practice (not the book): Moderate-to-vigorous activity accumulated in bouts of any duration contributes to the health benefit of total activity. Short bouts can count toward the weekly total. [US Physical Activity Guidelines Advisory Committee scientific report, 2018](https://odphp.health.gov/sites/default/files/2019-09/PAG_Advisory_Committee_Report.pdf).
 
-For strength, the printed table lists **8–10 activities** using the major muscle groups, **8–12 repetitions** at moderate to vigorous intensity on at least **2 days/week**. Flexibility work uses sustained static stretches of major muscle groups at moderate intensity on at least **2 days/week**. These are targets to tailor, not the requirement for a first session after prolonged illness. In a very frail patient, strength or balance work may need to precede sustained walking, simply to make the endurance component feasible and safe (p813–814).
+For strength, the printed table lists **8 to 10 activities** using the major muscle groups, **8 to 12 repetitions** at moderate to vigorous intensity on at least **2 days per week**. Flexibility work uses sustained static stretches of major muscle groups at moderate intensity on at least **2 days per week**. These are targets to tailor, not the requirement for a first session after prolonged illness. In a very frail patient, strength or balance work may need to precede sustained walking, simply to make the endurance component feasible and safe (p813–814).
 
 Balance training progressively alters what the person must control. Narrow the base from a two-foot stance to semitandem and tandem positions; add controlled turns or tandem walking to challenge the center of mass dynamically. Heel and toe stands challenge postural muscles. Reducing reliance on visual cues represents another challenge and calls for a safe environment and appropriate support. These exercises answer a different need from achieving a weekly aerobic-minute target and should be explicitly considered in people with mobility limitations or recurrent falls (p813).
 
@@ -129,7 +128,7 @@ Finally, make the plan specific enough to follow. Ask where the activity will oc
 
 **3. Which group in LIFE showed the larger reduction in mobility disability?**
 
-<details><summary>Answer</summary>The group with lower baseline physical function. Its reported hazard ratio was <strong>0.75</strong> versus <strong>0.95</strong> for moderate impairment (p807). The interaction test in the original trial was not statistically significant (P = 0.19).</details>
+<details><summary>Answer</summary>The group with lower baseline physical function. Its reported hazard ratio was <strong>0.75</strong> in the lower-function group compared with <strong>0.95</strong> in the moderate-impairment group (p807). The interaction test in the original trial was not statistically significant (P = 0.19).</details>
 
 **4. Which walking program does the chapter describe for peripheral arterial disease?**
 
@@ -161,7 +160,7 @@ Finally, make the plan specific enough to follow. Ask where the activity will oc
 
 **11. What is the usual adult activity target cited here?**
 
-<details><summary>Answer</summary>The chapter cites a target of <strong>150 minutes per week</strong> (Table 54-3: <strong>150–300 min/wk</strong> moderate-intensity, <strong>75–150 min/wk</strong> vigorous-intensity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).</details>
+<details><summary>Answer</summary>The chapter cites a target of <strong>150 minutes per week</strong> (Table 54-3: <strong>150 to 300 minutes per week</strong> of moderate-intensity activity, <strong>75 to 150 minutes per week</strong> of vigorous-intensity activity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).</details>
 
 **12. How should exercise intensity be judged in an older adult with low reserve?**
 

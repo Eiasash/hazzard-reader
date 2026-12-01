@@ -6,23 +6,23 @@ Decide whether the episode was loss of consciousness, vertigo or imbalance. Post
 
 ## Defining syncope and dizziness
 
-Syncope: transient loss of consciousness 2° cerebral hypoperfusion, with unresponsiveness/loss of postural tone and spontaneous, complete recovery (<a href="?chapter=45#p665">p665</a>)
+Syncope is a transient loss of consciousness caused by cerebral hypoperfusion, marked by unresponsiveness and loss of postural tone with spontaneous, complete recovery (<a href="?chapter=45#p665">p665</a>).
 
-Dizziness: abnormal perception of the body's relationship to space; 4 subtypes — vertigo, presyncope, disequilibrium, and other (<a href="?chapter=45#p665">p665</a>, <a href="?chapter=45#p670">p670</a>)
+Dizziness is an abnormal perception of the body's relationship to space, classified into **4** subtypes: vertigo, presyncope, disequilibrium, and other (<a href="?chapter=45#p665">p665</a>, <a href="?chapter=45#p670">p670</a>).
 
-Syncope lifetime prevalence up to **47%** in healthy adults; **3%** of ED visits (<a href="?chapter=45#p665">p665</a>)
+Syncope has a lifetime prevalence of up to **47%** in healthy adults and accounts for **3%** of emergency department (ED) visits (<a href="?chapter=45#p665">p665</a>).
 
-Incidence **0.6%/yr**, rising to **2% to 6%/yr** in older adults (<a href="?chapter=45#p665">p665</a>)
+The overall incidence of syncope is **0.6% per year**, increasing to **2% to 6% per year** in older adults (<a href="?chapter=45#p665">p665</a>).
 
-1-yr outcomes after ED syncope visit: **7%** mortality, **16%** recurrence needing hospitalization, **6.0%** device insertion (<a href="?chapter=45#p665">p665</a>)
+In a 1-year meta-analysis of outcomes after an emergency department visit for syncope, mortality was **7%**, recurrence requiring hospitalization was **16%**, and cardiac device insertion occurred in **6.0%** of patients (<a href="?chapter=45#p665">p665</a>).
 
-Syncope = **7th** most common reason for ED admission in patients >65; **1%** of all hospital admissions; estimated to cost the US **$2.4 billion**/yr; up to **40%** remain unexplained despite inpatient workup (<a href="?chapter=45#p665">p665</a>–<a href="?chapter=45#p666">666</a>)
+Syncope is the **seventh** most common reason for emergency admission in patients older than **65** years and accounts for **1%** of all hospital admissions. Syncope-related hospitalizations are estimated to cost the United States **$2.4 billion** annually, and up to **40%** of cases remain unexplained despite extensive inpatient evaluation (<a href="?chapter=45#p665">p665</a>–<a href="?chapter=45#p666">666</a>).
 
-In the young: peak incidence age **10–30**, mostly vasovagal. Older adults: more likely to have cardiovascular causes (<a href="?chapter=45#p666">p666</a>)
+In younger people, peak incidence occurs between ages **10 and 30** years and is mostly neurally mediated (vasovagal). Older adults are more likely to have cardiovascular causes of syncope (<a href="?chapter=45#p666">p666</a>).
 
-Cardiac causes responsible for about **one-third** of syncope cases in older patients (<a href="?chapter=45#p667">p667</a>)
+Cardiac causes account for about **one-third** of syncope cases in older patients (<a href="?chapter=45#p667">p667</a>).
 
-**<a href="?chapter=45#book-table-45-1">Table 45-1</a>** causes of syncope: cardiac = structural heart disease, myocardial dysfunction, or arrhythmia (**bradyarrhythmia incl. AV [atrioventricular] block**, or tachyarrhythmia); noncardiac = neurologic, neurally mediated, respiratory, or vascular (<a href="?chapter=45#p667">p667</a>)
+**<a href="?chapter=45#book-table-45-1">Table 45-1</a>** divides syncope into cardiac and noncardiac causes. Cardiac causes include structural heart disease, myocardial dysfunction, and arrhythmias (**bradyarrhythmias including atrioventricular [AV] block**, or tachyarrhythmias), while noncardiac causes include neurologic, neurally mediated, respiratory, and vascular conditions (<a href="?chapter=45#p667">p667</a>).
 
 ## Mechanisms of syncope
 
@@ -30,19 +30,21 @@ Cardiac causes responsible for about **one-third** of syncope cases in older pat
 
 **After a meal, compare blood pressure against the pre-meal baseline.** A systolic blood pressure decline of at least 20 mm Hg within 2 hours of starting a meal meets the chapter definition of postprandial hypotension, without requiring a change in posture. Blood pools in the splanchnic circulation, reducing venous return to the heart, while older adults—especially those with hypertension, autonomic insufficiency, diabetes, or Parkinson disease—may fail to adequately increase sympathetic activity, heart rate, and vascular resistance. The vasodilatory effects of insulin and gut peptides released after a meal (including neurotensin and vasoactive intestinal peptide) may also contribute. Postprandial and orthostatic hypotension may or may not coexist (<a href="?chapter=45#p668">p. 668</a>).
 
-PPH (postprandial hypotension) definition: **≥20 mmHg** systolic drop within **2 hours** of starting a meal (<a href="?chapter=45#p668">p668</a>)
+Postprandial hypotension (PPH) is defined as a decline of at least **20 mm Hg** in systolic blood pressure within **2 hours** of the start of a meal (<a href="?chapter=45#p668">p668</a>).
 
 **On standing, the baroreflex normally restores pressure.** Pooling in the legs and splanchnic circulation reduces ventricular filling. Less stretch at the carotid sinus and aortic arch triggers sympathetic activation and vagal withdrawal. With age, baroreflex sensitivity falls and the heart and resistance vessels respond less effectively. A patient can be volume depleted without a large rise in pulse. Renal sodium conservation and thirst can also diminish. Long-standing hypertension can shift the cerebral autoregulatory range upward, so an abrupt drop can cause symptoms even at a pressure that appears acceptable (<a href="?chapter=45#p666">pp. 666</a>–<a href="?chapter=45#p668">668</a>).
 
-Standing pools **500 to 1000 cc** of blood in legs/splanchnic bed → ↓ venous return → baroreflex response (increased sympathetic outflow, decreased vagal tone) limits the BP fall (<a href="?chapter=45#p666">p666</a>)
+Standing upright pools **500 to 1000 cc** of blood in the lower extremities and splanchnic circulation, which reduces venous return to the heart. Normally, the baroreflex responds by increasing sympathetic outflow and decreasing vagal activity to limit the fall in blood pressure (<a href="?chapter=45#p666">p666</a>).
 
-Aging blunts this defense: ↓ baroreflex sensitivity, defective β-adrenergic signal transduction → diminished HR response to standing/exercise (<a href="?chapter=45#p666">p666</a>)
+Aging blunts this defense by lowering baroreflex sensitivity and impairing beta-adrenergic receptor signal transduction, resulting in a diminished heart-rate response to standing or exercise (<a href="?chapter=45#p666">p666</a>).
 
-Older adults also lose blood volume: ↓ renin/aldosterone, ↑ atrial natriuretic peptide, ↓ thirst response, often plus diuretics (<a href="?chapter=45#p666">p666</a>)
+Older adults are also prone to reduced blood volume because of lower plasma renin and aldosterone, higher atrial natriuretic peptide, a diminished thirst response to hyperosmolality, and frequent concurrent diuretic therapy (<a href="?chapter=45#p666">p666</a>).
 
-PPH prevalence: **24% to 36%** of nursing home residents; **23%** of older adults admitted to a geriatric hospital with syncope/falls; found in **50%** of older adults with unexplained syncope (<a href="?chapter=45#p668">p668</a>)
+Postprandial hypotension occurs in **24% to 36%** of nursing home residents, in **23%** of older adults admitted to a geriatric hospital with syncope or falls, and in **50%** of older adults with unexplained syncope (<a href="?chapter=45#p668">p668</a>).
 
-**Match management to the documented orthostatic drop.** When standing reproduces symptoms alongside a diagnostic fall in blood pressure (≥20 mm Hg systolic and/or ≥10 mm Hg diastolic), review the full medication regimen and withdraw, substitute, or reduce culprit drugs—which is often the only necessary intervention in older adults. Assess for diuretics, vasodilators (particularly nitrates and alpha blockers), beta-blockers, antipsychotics, and antidepressants, and measure blood pressure during activities that may have precipitated syncope. Pair medication review with nonpharmacologic measures for orthostatic hypotension (<a href="?chapter=45#p668">pp. 668</a>, <a href="?chapter=45#p671">671</a>–<a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>).
+**Match management to the documented orthostatic drop.** When standing reproduces symptoms alongside a diagnostic fall in blood pressure (at least **20 mm Hg** systolic, at least **10 mm Hg** diastolic, or both), review the full medication regimen and withdraw, substitute, or reduce culprit drugs—which is often the only necessary intervention in older adults. Assess for diuretics, vasodilators (particularly nitrates and alpha blockers), beta-blockers, antipsychotics, and antidepressants, and measure blood pressure during activities that may have precipitated syncope. Pair medication review with nonpharmacologic measures for orthostatic hypotension (<a href="?chapter=45#p668">pp. 668</a>, <a href="?chapter=45#p671">671</a>–<a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>).
+
+**Dysautonomia and multiple systems atrophy (MSA).** Central neurodegenerative disorders (multiple systems atrophy, Parkinson disease, Lewy body dementia, multiple strokes, myelopathy, and brainstem lesions) and peripheral autonomic neuropathies (diabetes, amyloidosis, paraneoplastic or autoimmune disease, vitamin B12 deficiency, alcohol, and chemotherapy) impair cardioacceleratory and vasoconstrictor compensation, causing orthostatic hypotension alongside defective sweating, erectile dysfunction, urinary incontinence, and bowel disturbances. In **multiple systems atrophy**, resting plasma norepinephrine is usually normal but fails to rise on standing or tilting; unlike Parkinson disease and Lewy body dementia, MSA lacks hallucinations and cognitive deficits and shows a poor or absent response to an adequate trial of levodopa (<a href="?chapter=45#p668">p668</a>). Paradoxically, while acute antihypertensive dosing worsens orthostatic hypotension in older adults with hypertension, chronic treatment of hypertension may improve blood pressure regulation, reduce orthostatic hypotension risk, and increase cerebral blood flow (<a href="?chapter=45#p668">p668</a>).
 
 Drugs that can contribute to OH (orthostatic hypotension) include antipsychotics, antidepressants such as MAOIs (monoamine oxidase inhibitors) and TCAs (tricyclic antidepressants) (p. 668 prints "antipsychotics (particularly MAO inhibitors and tricyclic antidepressants)" [sic — MAOIs and tricyclics are antidepressants]), diuretics, beta-blockers, nitrates, and alpha-blockers. Combined alpha and beta blockade is especially dangerous; because older adults are effectively partially beta-blocked by age-related baroreflex impairment, adding an alpha blocker (such as terazosin or tamsulosin) can precipitate OH and syncope (<a href="?chapter=45#p668">p668</a>)
 
@@ -50,13 +52,13 @@ Drugs that can contribute to OH (orthostatic hypotension) include antipsychotics
 
 > **Current practice: Head-of-bed elevation.** **How to interpret the angle.** In patients with severe autonomic impairment and supine hypertension, overnight pressure diuresis can worsen morning OH. The American Heart Association notes that the steep whole-bed tilt used in small studies can be impractical or unsafe. That angle should not be prescribed routinely to a frail patient transferring out of bed at night. Individualize fluid, sodium and compression measures, especially with cardiac or renal disease. [American Heart Association scientific statement, nocturnal hypertension and Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
 
-OH definition: **≥20 mmHg** systolic and/or **≥10 mmHg** diastolic drop on standing, usually measured immediately and after a short delay (eg, at **1 and 3 minutes**) (<a href="?chapter=45#p667">p667</a>)
+Orthostatic hypotension (OH) is defined as a decline of at least **20 mm Hg** in systolic blood pressure, at least **10 mm Hg** in diastolic blood pressure, or both when moving from supine or sitting to standing, usually measured immediately and after a short delay such as at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>).
 
-CSH (carotid sinus hypersensitivity) definition: asystole **≥3 sec** (cardioinhibitory) and/or systolic BP fall **>50 mmHg** (vasodepressor) during carotid sinus massage (<a href="?chapter=45#p669">p669</a>)
+Carotid sinus hypersensitivity (CSH) is defined during carotid sinus massage as asystole lasting **3 seconds or longer** (cardioinhibitory), a fall in systolic blood pressure exceeding **50 mm Hg** (vasodepressor), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
 
-Massage technique: done sequentially on each side; recommended duration **5 to 10 sec**; maximal HR fall usually occurs within **5 sec** of onset (<a href="?chapter=45#p669">p669</a>)
+Carotid sinus massage is performed sequentially on each side of the neck with blood pressure and heart rate monitoring for **5 to 10 seconds**, and the maximal fall in heart rate usually occurs within **5 seconds** of onset. Do not perform carotid sinus massage in patients with any history or evidence of carotid occlusion or heart block, carotid bruits, or a recent cerebrovascular event or myocardial infarction (<a href="?chapter=45#p669">p669</a>).
 
-The chapter calls an abnormal massage response CSH and uses CSS (carotid sinus syndrome) when carotid sinus stimulation produces syncope; vasovagal syncope or OH may coexist in **one-third** of CSH patients; about **half** of CSS patients sustain an injury/fracture during episodes (<a href="?chapter=45#p669">p669</a>)
+The chapter calls an abnormal massage response carotid sinus hypersensitivity (CSH) and uses carotid sinus syndrome (CSS) when carotid sinus stimulation produces syncope. Vasovagal syncope or orthostatic hypotension may coexist in **one-third** of patients with CSH, and about **half** of patients with CSS sustain an injury, including a fracture, during symptomatic episodes (<a href="?chapter=45#p669">p669</a>).
 
 ## History and differential diagnosis
 
@@ -66,9 +68,9 @@ The chapter calls an abnormal massage response CSH and uses CSS (carotid sinus s
 
 **Hemorrhage and volume depletion can present as syncope or a fall.** History should specifically assess risk factors for acute gastrointestinal bleeding, and blood studies can help identify dehydration and hemorrhage or anemia—keeping in mind that in older adults, a postural heart-rate increase is not a reliable indicator of hypovolemia because of baroreflex impairment. Warm environments can aggravate orthostatic hypotension but do not account for anemia or persistent hemodynamic instability. Persistently abnormal vital signs, signs and symptoms of volume depletion, gastrointestinal bleeding or an acute drop in hematocrit to less than 30, serious ECG findings, exertional, supine, or sitting syncope, or suspected structural heart disease are high-risk features warranting hospitalization (<a href="?chapter=45#p667">pp. 667</a>–<a href="?chapter=45#p668">668</a>, <a href="?chapter=45#p671">671</a>–<a href="?chapter=45#p673">673</a>).
 
-**Evaluate the ECG and medication list together for arrhythmic risk.** Both long QT syndrome and ventricular tachycardia are cardiac causes of syncope (Table 45-1), and a baseline ECG should be obtained in all syncopal patients. Prolonged QT, ventricular arrhythmias, fascicular block, repetitive sinoatrial block or sinus pauses, slow atrial fibrillation (<40 bpm), persistent bradycardia (<40 bpm), and a Brugada pattern on ECG are high-risk findings that warrant hospital admission (<a href="?chapter=45#p667">pp. 667</a>, <a href="?chapter=45#p671">671</a>, <a href="?chapter=45#p673">673</a>).
+**Evaluate the ECG and medication list together for arrhythmic risk.** Both long QT syndrome and ventricular tachycardia are cardiac causes of syncope (Table 45-1), and a baseline ECG should be obtained in all syncopal patients. Prolonged QT, ventricular arrhythmias, fascicular block, repetitive sinoatrial block or sinus pauses, slow atrial fibrillation (below **40** beats per minute), persistent bradycardia (below **40** beats per minute), and a Brugada pattern on ECG are high-risk findings that warrant hospital admission (<a href="?chapter=45#p667">pp. 667</a>, <a href="?chapter=45#p671">671</a>, <a href="?chapter=45#p673">673</a>).
 
-**Use tests that could capture the suspected mechanism.** Start with history, an eyewitness account when available, medication review, examination, an ECG and postural measurements. A suspicious murmur or known/suspected structural heart disease warrants echocardiography. Match rhythm-monitor duration to event frequency: a 24-hour Holter has low yield (1% to 2% in unselected populations), whereas an implantable loop recorder is recommended early in unexplained syncope to capture symptom–rhythm correlation. Because tilt studies have many false positives, reserve them for unexplained syncope, evaluating neurohumoral responses to posture change, or assessing therapeutic interventions. EEG or brain imaging has low yield in syncope without focal neurologic signs (<a href="?chapter=45#p671">pp. 671</a>–<a href="?chapter=45#p672">672</a>).
+**Use tests that could capture the suspected mechanism.** Start with history, an eyewitness account when available, medication review, examination, an ECG and postural measurements. A suspicious murmur or known or suspected structural heart disease warrants echocardiography. Match rhythm-monitor duration to event frequency: a 24-hour Holter has low yield (1% to 2% in unselected populations), whereas an implantable loop recorder is recommended early in unexplained syncope to capture symptom–rhythm correlation. Because tilt studies have many false positives, reserve them for unexplained syncope, evaluating neurohumoral responses to posture change, or assessing therapeutic interventions. EEG or brain imaging has low yield in syncope without focal neurologic signs (<a href="?chapter=45#p671">pp. 671</a>–<a href="?chapter=45#p672">672</a>).
 
 **A neck trigger suggests a different reflex.** Head turning, tight neckwear, or neck fibrosis from prior radiotherapy can precipitate bradycardia, hypotension, or both. When no other cause is identified and contraindications are excluded, monitored carotid sinus massage is performed sequentially on each side. An abnormal hemodynamic response during massage defines carotid sinus hypersensitivity (with or without symptoms), whereas syncope resulting from carotid sinus stimulation defines carotid sinus syndrome. For symptomatic cardioinhibitory carotid sinus syndrome, the book calls dual-chamber pacing the treatment of choice (<a href="?chapter=45#p669">pp. 669</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>).
 
@@ -84,33 +86,35 @@ The chapter calls an abnormal massage response CSH and uses CSS (carotid sinus s
 
 > **Current practice: Stroke assessment for persistent vertigo.** **Continuous acute vertigo needs a stroke assessment.** An adult in the emergency department with new persistent continuous dizziness and spontaneous nystagmus has a different presentation from brief positional spells. In this setting a clinician trained in HINTS examines head impulse, nystagmus and skew and checks hearing. Central or equivocal findings warrant MRI/MRA (magnetic resonance angiogram). Without nystagmus, assess gait severity. A normal head CT cannot reliably exclude posterior circulation ischemia. Brief position-triggered attacks call for positional testing. [Society for Academic Emergency Medicine, GRACE-3, recommendations 2–7 and 11–13](https://www.saem.org/publications/grace/grace-3).
 
-**Chronic disequilibrium often has several treatable contributors.** Look at vision, hearing, proprioception, strength, gait, mood and the medicines that affect alertness or blood pressure. Correct sensory deficits and reversible systemic illness. For persistent vestibular symptoms, supervised exercises use coordinated head, eye and body movements to retrain balance. Continuing sedating suppressants such as meclizine or diazepam can delay compensation and increase falls (<a href="?chapter=45#p670">pp. 670</a>–<a href="?chapter=45#p671">671</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p676">676</a>).
+**Central versus peripheral nystagmus, balance signs, and drug-induced dizziness.** On physical examination, central vestibular lesions produce vertical nystagmus that is not suppressed by visual fixation, whereas peripheral lesions produce horizontal or rotatory nystagmus that is suppressed by visual fixation. A positive Romberg sign with eyes closed points to a proprioceptive or vestibular deficit and signals dependence on vision, while a wide-based stance that improves with minimal handheld examiner assistance suggests proprioceptive loss or peripheral neuropathy (<a href="?chapter=45#p673">p673</a>). Many medications cause dizziness through distinct mechanisms: antihypertensives (especially calcium channel blockers, nitrates, and hydralazine) lower blood pressure; loop diuretics cause volume depletion and ototoxicity; antiarrhythmics, anticonvulsants, and anxiolytics act directly on the central nervous system; tricyclic antidepressants, antihistamines, and cold preparations cause sedation and anticholinergic effects; and aminoglycosides (toxic to both kidneys and vestibular system), macrolides, vancomycin analogs, and nonsteroidal anti-inflammatory drugs (NSAIDs) cause ototoxicity, particularly in impaired renal function (<a href="?chapter=45#p671">p671</a>). Baseline laboratory screening includes hematocrit, hemoglobin A1c, metabolic panel, thyroid function tests, and vitamin B12 levels, and MRI is preferred over CT when stroke or a cerebellopontine angle tumor is suspected (<a href="?chapter=45#p674">p674</a>).
+
+**Chronic disequilibrium often has several treatable contributors.** Look at vision, hearing, proprioception, strength, gait, mood, and medicines that affect alertness or blood pressure; separate single-vision glasses may help because bifocal lenses can worsen dizziness while walking. Correct sensory deficits and reversible systemic illness. For persistent vestibular symptoms, supervised exercises use coordinated head, eye, and body movements to retrain balance. Continuing sedating suppressants such as meclizine, scopolamine, or diazepam can delay compensation and increase falls (<a href="?chapter=45#p670">pp. 670</a>–<a href="?chapter=45#p671">671</a>, <a href="?chapter=45#p673">673</a>–<a href="?chapter=45#p676">676</a>).
 
 ## Evaluation and management
 
-Presence of heart disease independently predicts cardiac syncope: sensitivity **95%**, specificity **45%** (<a href="?chapter=45#p671">p671</a>)
+The presence of heart disease independently predicts a cardiac cause of syncope, with a sensitivity of **95%** and a specificity of **45%** (<a href="?chapter=45#p671">p671</a>).
 
-BNP **≥300 pg/mL** or NT-proBNP **>156 pg/mL** independently associated with major adverse cardiovascular events (MACE) after ED syncope evaluation (<a href="?chapter=45#p671">p671</a>)
+An abnormal troponin, a B-type natriuretic peptide (BNP) of **300 pg/mL or higher**, or an N-terminal pro-BNP (NT-proBNP) **greater than 156 pg/mL** is independently associated with major adverse cardiovascular events after an emergency department syncope evaluation (<a href="?chapter=45#p671">p671</a>).
 
-Cardiac arrhythmias evident in up to **50%** of patients with EF (ejection fraction) <40%; atrial fibrillation in **1 in 5** men older than 80 (<a href="?chapter=45#p671">p671</a>)
+Cardiac arrhythmias are evident in up to **50%** of patients with an ejection fraction below **40%**, and atrial fibrillation occurs in **1 in 5** men older than **80** years (<a href="?chapter=45#p671">p671</a>).
 
-24-hour ambulatory ECG/Holter: diagnostic yield only **1% to 2%** in unselected populations (<a href="?chapter=45#p671">p671</a>–<a href="?chapter=45#p672">672</a>)
+A 24-hour ambulatory ECG (Holter monitor) has a diagnostic yield of only **1% to 2%** in unselected syncope populations (<a href="?chapter=45#p671">p671</a>–<a href="?chapter=45#p672">672</a>).
 
-In a review of 2106 patients ≥65 admitted after syncope, postural BP was measured in only **38%** of episodes, yet had the highest diagnostic yield of any test: affected diagnosis **18%–26%**, management **25%–30%**, and determined etiology **15%–21%** (<a href="?chapter=45#p672">p672</a>)
+In a review of **2106** patients aged **65** years and older admitted after syncope, postural blood pressure was measured in only **38%** of episodes, yet it had the highest diagnostic yield of any test, affecting diagnosis in **18% to 26%**, management in **25% to 30%**, and determination of etiology in **15% to 21%** (<a href="?chapter=45#p672">p672</a>).
 
-~**10%** of ED syncope patients have a serious outcome within **7 to 30 days** of the visit (<a href="?chapter=45#p673">p673</a>)
+Approximately **10%** of patients presenting to the emergency department with syncope experience a serious outcome within **7 to 30 days** of the visit (<a href="?chapter=45#p673">p673</a>).
 
-Dix-Hallpike maneuver (<a href="?chapter=45#book-figure-45-1">Figure 45-1</a>) BPPV criteria: latency **1 to 5 sec** between maneuver completion and onset, nystagmus/vertigo lasting **10–20 sec**, and fatigability (decreasing intensity) with repeated testing (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>)
+On the Dix-Hallpike maneuver (<a href="?chapter=45#book-figure-45-1">Figure 45-1</a>), diagnostic criteria for benign paroxysmal positional vertigo (BPPV) are rotatory nystagmus with vertigo, a latency of **1 to 5 seconds** between maneuver completion and onset, paroxysmal vertigo and nystagmus lasting **10 to 20 seconds**, and fatigability (decreasing intensity) with repeated testing (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>).
 
 **Episode duration.** Spells under **1 minute** suggest BPPV, **20–120 minutes** suggests TIA or migraine, and **over 120 minutes through 2 days** suggests Ménière disease or recurrent vestibulopathy (<a href="?chapter=45#p670">p670</a>).
 
 > **Current practice: Ménière episode duration.** The Bárány criteria use **20 minutes–12 hours** for definite Ménière disease and up to **24 hours** for probable disease, with accompanying auditory criteria. [Bárány Society, 2015](https://pubmed.ncbi.nlm.nih.gov/25882471/).
 
-Epley canalith repositioning maneuver (<a href="?chapter=45#book-figure-45-2">Figure 45-2</a>): each of the 5 head positions held **approximately 10 to 15 sec** or until vertigo subsides (<a href="?chapter=45#p676">p676</a>)
+During the five-position Epley canalith repositioning maneuver (<a href="?chapter=45#book-figure-45-2">Figure 45-2</a>), each head position is held for **approximately 10 to 15 seconds** or until vertigo subsides (<a href="?chapter=45#p676">p676</a>).
 
-Cardioinhibitory CSS: dual-chamber cardiac pacing abolishes syncope in **85% to 90%** of patients (<a href="?chapter=45#p675">p675</a>)
+In symptomatic cardioinhibitory carotid sinus syndrome, dual-chamber cardiac pacing abolishes syncope in **85% to 90%** of patients (<a href="?chapter=45#p675">p675</a>).
 
-On <a href="?chapter=45#p675">p675</a> the chapter lists ICD (implantable cardiac defibrillator) indications as syncope due to VT (ventricular tachycardia) with EF **<35%**, syncope with previous MI, and VT induced during electrophysiologic testing. It also states an ICD should be considered for recurrent VT syncope with EF **>35%** when drug therapy and catheter ablation have failed or could not be performed.
+On <a href="?chapter=45#p675">p675</a>, the chapter lists implantable cardiac defibrillator (ICD) indications as syncope due to ventricular tachycardia with an ejection fraction **less than 35%**, syncope with previous myocardial infarction, and ventricular tachycardia induced during electrophysiologic testing. It also states an ICD should be considered for recurrent ventricular tachycardia syncope with an ejection fraction **greater than 35%** when drug therapy and catheter ablation have failed or could not be performed.
 
 > **Current practice: Defibrillator after myocardial infarction.** After prior MI, unexplained syncope with inducible sustained monomorphic VT on electrophysiologic study is an ICD indication. A history of MI alone does not establish this indication. [ESC (European Society of Cardiology) syncope guideline, 2018](https://doi.org/10.1093/eurheartj/ehy037).
 
@@ -120,25 +124,25 @@ For severe forms of OH or postprandial hypotension, <a href="?chapter=45#p675">p
 
 > **Current practice: Fludrocortisone dose.** When drug treatment is appropriate, fludrocortisone is generally dosed at **0.05–0.2 mg/day**. Monitor potassium, edema and supine blood pressure and avoid it in heart failure. Avoid midodrine near bedtime. [OH review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10024337/) · [AHA scientific statement, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
 
-High-risk features include persistently abnormal vital signs, GI bleed or acute change in hematocrit to <30, volume depletion, acute coronary syndrome, implantable cardiac device dysfunction, valvular heart disease, previously undiagnosed cardiac murmur, family history of sudden death, new-onset dyspnea/CHF features, prolonged QT or other conduction disease, ventricular arrhythmias, slow AF (<40 bpm), persistent bradycardia (<40 bpm), Brugada pattern on ECG, syncope during exertion/supine/sitting, or immediate onset of palpitations following syncope (<a href="?chapter=45#p673">p673</a>).
+High-risk features warranting hospitalization include persistently abnormal vital signs, gastrointestinal bleeding or an acute change in hematocrit to **less than 30**, volume depletion, acute coronary syndrome, implantable cardiac device dysfunction, valvular heart disease, a previously undiagnosed cardiac murmur, family history of sudden death, new-onset dyspnea or congestive heart failure features, prolonged QT or other conduction disease, ventricular arrhythmias, slow atrial fibrillation (below **40** beats per minute), persistent bradycardia (below **40** beats per minute), a Brugada pattern on ECG, syncope during exertion or while supine or sitting, and immediate onset of palpitations following syncope. Patients with recurrent symptoms, no observer at home, or inability to seek help should also be hospitalized for at least **24 hours** of observation (<a href="?chapter=45#p673">p673</a>).
 
 ## Key numbers
 
-- Dizziness prevalence **4% to 30%** in persons ≥65, higher in females (<a href="?chapter=45#p666">p666</a>)
+- Dizziness prevalence is **4% to 30%** in adults aged **65** years or older and is higher in women (<a href="?chapter=45#p666">p666</a>).
 
-- Vestibular rehabilitation: improvement usually seen after **6 to 8 weeks** (<a href="?chapter=45#p676">p676</a>)
+- With vestibular rehabilitation, symptom improvement is usually seen after **6 to 8 weeks** (<a href="?chapter=45#p676">p676</a>).
 
-- Orthostatic hypotension: a **20 mm Hg** or greater decline in systolic BP and/or **10 mm Hg** or greater decline in diastolic BP on standing, usually measured immediately and at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>)
+- Orthostatic hypotension is a decline of **20 mm Hg** or greater in systolic blood pressure, **10 mm Hg** or greater in diastolic blood pressure, or both on standing, usually measured immediately and at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>).
 
-- Postprandial hypotension: a **20 mm Hg** or greater decline in systolic BP within **2 hours** of the start of a meal (<a href="?chapter=45#p668">p668</a>)
+- Postprandial hypotension is a decline of **20 mm Hg** or greater in systolic blood pressure within **2 hours** of the start of a meal (<a href="?chapter=45#p668">p668</a>).
 
-- OH: sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>)
+- For orthostatic hypotension, the chapter notes that sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>).
 
 - Episodic dizziness less than **1 minute** suggests BPPV, **20 to 120 minutes** TIA or migraine, more than **120 minutes to 2 days** Meniere disease or recurrent vestibulopathy (<a href="?chapter=45#p670">p670</a>)
 
-- Dix-Hallpike in BPPV: latency of **1 to 5 seconds**, vertigo and nystagmus lasting **10–20 seconds**, fatigable on repetition (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>)
+- On the Dix-Hallpike maneuver in BPPV, vertigo and rotatory nystagmus begin after a latency of **1 to 5 seconds**, last **10 to 20 seconds**, and fatigue on repeated testing (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>).
 
-- High-risk syncope: gastrointestinal bleed or acute change in hematocrit to less than **30** (<a href="?chapter=45#p673">p673</a>)
+- High-risk syncope features include gastrointestinal bleeding or an acute drop in hematocrit to less than **30** (<a href="?chapter=45#p673">p673</a>).
 
 ## Israeli context
 

@@ -5,7 +5,7 @@ Study summary of Chapter 80 - Respiratory System and Selected Pulmonary Disorder
 ## What the exams asked
 
 - Distinguish the air left after a quiet breath from the air left after maximal expiration. [June 2022 Q40, chapter-level reference](?chapter=80#asked-chapter) · [September 2024 Q39, residual volume](?chapter=80#exam-p1231-mcq-e2505429368dfde81cea15ac).
-- Predict first-second emptying and the FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) ratio. [June 2023 Q67, related pulmonary passage](?chapter=80#exam-p1231-mcq-5687d58f50abb0a5affaee3d) · [May 2024 Q28, ratio](?chapter=80#exam-p1231-mcq-122d9fc74517c768b3d882c2). Pages 1280–1281 concern kidney disease.
+- Predict first-second emptying and the FEV1/FVC (forced expiratory volume in 1 second to forced vital capacity) ratio. [June 2023 Q67, related pulmonary passage](?chapter=80#exam-p1231-mcq-5687d58f50abb0a5affaee3d) · [May 2024 Q28, ratio](?chapter=80#exam-p1231-mcq-122d9fc74517c768b3d882c2). Pages 1280–1281 concern kidney disease.
 - Identify which aging change affects recoil, and why the ciliary, T-cell and gas-transfer alternatives run in the opposite direction. [June 2026 Q42, elastin](?chapter=80#exam-p1230-mcq-b51ad3fe1826ffb8741047b1) · [gas transfer](?chapter=80#exam-p1231-mcq-b51ad3fe1826ffb8741047b1).
 - Recognize probable pulmonary fibrosis from progressive dyspnea, fine crackles and interstitial change on a chest radiograph. Choose the drug that slows deterioration. [December 2021 Q34, chapter-level reference](?chapter=80#asked-chapter).
 - Explain the benefit of nintedanib and distinguish it from oxygen for hypoxemia. [June 2026 Basic Q131, related treatment passage](?chapter=80#exam-p1231-mcq-d8222a690714331a4dd2ad76). The printed pages 1232–1233 include the CT figure and supportive care. The drug discussion is on p1231.
@@ -101,17 +101,9 @@ In severe COVID-19, impaired adaptive clearance may coexist with excessive innat
 
 - Avoid tobacco and pollution; address vaccination, healthy weight, cardiovascular disease and osteoporosis. Consider oxygen supplementation if hypoxic (p1229, p1232–1233).
 
-Truncal obesity adds to the work of the diaphragm. Vertebral fractures can shorten the thorax and further limit expansion. Manage heart failure or other cardiac contributors to exertional symptoms. The chapter discusses influenza, pneumococcal disease and COVID-19 as preventable causes of additional lung injury (pp1232–1233).
+Truncal obesity adds to the work of the diaphragm. Vertebral fractures can shorten the thorax and further limit expansion. Manage heart failure or other cardiac contributors to exertional symptoms. The chapter recommends vaccinations against influenza, pneumococcal pneumonia (specifically the 13-valent and 23-valent vaccines), and COVID-19 to prevent additional lung injury (pp1232–1233).
 
-- Consider pulmonary/cardiac rehabilitation after acute illness in patients with chronic cardiopulmonary disease; recovery may otherwise be slow and incomplete (p1233).
-
-## Israeli context
-
-**שיקום ריאות בקהילה.** משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה, חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה ומושתלי ריאה. הסדנאות כלולות בסל וממומנות על ידי הקופה, לעיתים עם השתתפות עצמית סמלית. אפשר לבקש הפניה מרופא המשפחה או מרופא מומחה. גם סדנה המתקיימת בבית חולים יכולה להיות אמבולטורית. [משרד הבריאות, שיקום ריאות, 24.11.2026, ״זכאות לשיקום ריאות״ ו״קבלת השירות״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/).
-
-**מה קורה בשיקום.** הצוות מעריך את תפקודי הריאה, מרחק ההליכה ואיכות החיים. בהתאם לתוצאות הוא מתאים אימון אירובי ואימון התנגדות בפיקוח ומשלב הדרכה על התלקחות, תזונה ותמיכה נפשית. תוכנית טיפוסית כוללת שניים עד שלושה מפגשים בשבוע במשך שמונה עד שנים עשר שבועות. בהערכה החוזרת מתאימים את העומס להתקדמות ולתסמינים. [משרד הבריאות, ״תוכנית הטיפול המקיפה בשיקום ריאות״ ו״קבלת השירות״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/).
-
-**בירור של מחלה אינטרסטיציאלית.** במכון לרפואת ריאות באיכילוב פועלת יחידה רב־תחומית לאבחון ולטיפול בסוגים שונים של פיברוזיס ריאתי. מרפאת הריאות מקבלת הפניות מהקהילה ומבית החולים. היחידה הפיזיולוגית מבצעת בדיקות תפקודי ריאה כחלק מבירור קוצר נשימה ושיעול. [איכילוב, ״תחומי המומחיות והשירותים במכון״ ו״תחומי פעילות ויחידות רפואיות״](https://www.tasmc.org.il/unit-index-page/internalmed/pulmonary/).
+- Consider pulmonary or cardiac rehabilitation after acute illness in patients with chronic cardiopulmonary disease, because recovery may otherwise be slow and incomplete (p1233).
 
 ## Exam questions
 
@@ -125,3 +117,11 @@ Eight past-exam questions are linked to this chapter.
 - [June 2022 Q40](?chapter=bank&q=mcq-72e3ae0b41e7da23ee8ad9df)
 - [June 2025 Basic Q119](?chapter=bank&q=mcq-86b262840f3c7de29023078e)
 - [June 2026 Basic Q131](?chapter=bank&q=mcq-d8222a690714331a4dd2ad76)
+
+## Israeli context
+
+**שיקום ריאות בקהילה.** משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה, חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה ומושתלי ריאה. הסדנאות כלולות בסל וממומנות על ידי הקופה, לעיתים עם השתתפות עצמית סמלית. אפשר לבקש הפניה מרופא המשפחה או מרופא מומחה. גם סדנה המתקיימת בבית חולים יכולה להיות אמבולטורית. [משרד הבריאות, שיקום ריאות, 24.11.2026, ״זכאות לשיקום ריאות״ ו״קבלת השירות״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/).
+
+**מה קורה בשיקום.** הצוות מעריך את תפקודי הריאה, מרחק ההליכה ואיכות החיים. בהתאם לתוצאות הוא מתאים אימון אירובי ואימון התנגדות בפיקוח ומשלב הדרכה על התלקחות, תזונה ותמיכה נפשית. תוכנית טיפוסית כוללת שניים עד שלושה מפגשים בשבוע במשך שמונה עד שנים עשר שבועות. בהערכה החוזרת מתאימים את העומס להתקדמות ולתסמינים. [משרד הבריאות, ״תוכנית הטיפול המקיפה בשיקום ריאות״ ו״קבלת השירות״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/).
+
+**בירור של מחלה אינטרסטיציאלית.** במכון לרפואת ריאות באיכילוב פועלת יחידה רב־תחומית לאבחון ולטיפול בסוגים שונים של פיברוזיס ריאתי. מרפאת הריאות מקבלת הפניות מהקהילה ומבית החולים. היחידה הפיזיולוגית מבצעת בדיקות תפקודי ריאה כחלק מבירור קוצר נשימה ושיעול. [איכילוב, ״תחומי המומחיות והשירותים במכון״ ו״תחומי פעילות ויחידות רפואיות״](https://www.tasmc.org.il/unit-index-page/internalmed/pulmonary/).

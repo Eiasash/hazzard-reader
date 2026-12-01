@@ -10,11 +10,11 @@ Interpret symptoms and impairment together. A screening score prompts assessment
 
 The PHQ-9 (Patient Health Questionnaire-9) asks about nine symptoms over two weeks. For severity, add the frequency points for all nine responses (0–3 each). For the provisional diagnosis in <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, count questions 1–8 only when present on more than half the days or nearly every day. Count any endorsement of item 9 and ask about safety directly. A report of marked impairment on the separate functional question warrants investigation even when few symptoms meet the frequency threshold (<a href="?chapter=65#p1009">p1009</a>–<a href="?chapter=65#p1013">1013</a>).
 
-**Social isolation** (objective — network size, contact frequency) vs **loneliness** (subjective — perceived inadequacy of connection) are distinct but closely related constructs; loneliness is fundamentally related to depression, whereas some isolation (living alone, selectivity) may reflect capability and preference and need not signify a problem (<a href="?chapter=65#p1009">p1009</a>).
+**Social isolation** (an objective measure of network size and contact frequency) and **loneliness** (the subjective sense that social connection is inadequate) are distinct but closely related constructs. Loneliness is fundamentally tied to depression, whereas some forms of isolation—such as living alone or being selective about relationships—may reflect capability and personal preference rather than a problem (<a href="?chapter=65#p1009">p1009</a>).
 
 Ask which core symptom qualifies. Five or more qualifying symptoms including low mood or loss of interest, with impaired function, support evaluation for a major episode. The minor-depression row uses two to four qualifying symptoms with a core symptom and impairment. The chronic-depression row specifically requires three to four qualifying symptoms, low mood (item 2), a two-year history, and impairment. Severity scores and diagnostic counts serve different purposes. A total of 10 or more generally warrants assessment for major depression, and following the score over visits can reveal which symptoms have improved (<a href="?chapter=65#p1010">p1010</a>–<a href="?chapter=65#p1012">1012</a>).
 
-PHQ-9 scoring: **0–4** = no/insignificant symptoms, **5–9** = mild/subsyndromal depression, **≥10** = typically correlates with major depression and warrants further evaluation and clinical intervention (<a href="?chapter=65#p1009">p1009</a>, <a href="?chapter=65#p1012">p1012</a>).
+On the PHQ-9, scores of **0 to 4** indicate no or clinically insignificant symptoms, scores of **5 to 9** indicate mild and generally subsyndromal depression, and scores of **10 or higher** typically correlate with major depression and warrant further evaluation and clinical intervention (<a href="?chapter=65#p1009">p1009</a>, <a href="?chapter=65#p1012">p1012</a>).
 
 <a href="?chapter=65#book-figure-65-2">Figure 65-2</a> combines symptom count, depressed mood or loss of interest, duration and functional impairment to guide diagnostic assessment. Its chronic-depression row specifies mood symptoms for two years. On <a href="?chapter=65#p1011">p1011</a>, Figure 65-2 labels 15–19 “Moderate” and a score of 20 “Severe”, whereas the [Kroenke PHQ-9 validation study](https://doi.org/10.1046/j.1525-1497.2001.016009606.x) defines **10–14** as moderate, **15–19** as moderately severe, and **20–27** as severe. The score supports evaluation and does not independently diagnose major depression.
 
@@ -32,7 +32,7 @@ Emotional distress after a loss of social role can present with mild symptoms (e
 
 Two weeks of yearning after a spouse’s death can occur in acute grief. Ask whether self-worth and the capacity to enjoy contact are preserved or whether worthlessness, pervasive anhedonia, hopelessness or suicidal thoughts suggest an additional depressive episode. Female sex is associated with vulnerability to prolonged grief, but acute symptoms two weeks after a loss do not establish prolonged grief disorder; in adults, DSM-5-TR requires at least 12 months after the death (ch66 <a href="?chapter=66#p1024">p1024</a>; American Psychiatric Association, [Prolonged Grief Disorder](https://www.psychiatry.org/patients-families/prolonged-grief-disorder/)).
 
-**~5%** of older adults meet criteria for major depression — lower than in other age groups; new-onset depression peaks in middle age; among older adults, greater age brings a similar likelihood of becoming depressed but a **higher likelihood of remaining depressed** (<a href="?chapter=65#p1007">p1007</a>).
+About **5%** of older adults meet criteria for major depression, a lower prevalence than in younger age groups, and new-onset depression peaks in middle age. Among older adults, advancing age brings a similar likelihood of becoming depressed but a **higher likelihood of remaining depressed** (<a href="?chapter=65#p1007">p1007</a>).
 
 Depression is **not** a normal part of aging; normalizing it in older patients is misguided and unproductive (<a href="?chapter=65#p1007">p1007</a>).
 
@@ -42,11 +42,11 @@ Depression is **not** a normal part of aging; normalizing it in older patients i
 
 Begin with the indication. People with major depression may choose a drug, structured psychotherapy or another suitable intervention. Trials in mild or subsyndromal depression show little evidence of a drug benefit. In depression with dementia, check for a measurable improvement before adding to long-term polypharmacy. Placebo-group improvement can be considerable, especially in less severe episodes. Improvement after a prescription can reflect time, clinical contact, expectation and a drug effect. The book cites about six to eight weeks for a measurable antidepressant effect. Continue to check symptoms and safety during that interval (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1014">1014</a>–<a href="?chapter=65#p1015">1015</a>).
 
-Even in "gold standard" collaborative care: **<50%** of patients achieve a depression response (≥50% symptom reduction) at 6 months, **<1/3** achieve remission — **two-thirds remain effectively depressed**; between-clinic response rates ranged from **<10%** to **>80%** (<a href="?chapter=65#p1012">p1012</a>).
+Even in "gold standard" real-world collaborative care, **fewer than 50%** of patients achieve a depression response (at least a **50%** symptom reduction) at **6 months**, and **fewer than one-third** achieve remission, leaving **two-thirds** effectively depressed; across clinics, response rates ranged from **below 10%** to **above 80%** (<a href="?chapter=65#p1012">p1012</a>).
 
-Structured psychotherapy trials run **~3 months**; if no improvement by **1–2 months**, consider switching modality (<a href="?chapter=65#p1014">p1014</a>).
+Structured short-term psychotherapy typically runs for **about 3 months**; if there is no improvement after **1 to 2 months**, consider switching to another modality (<a href="?chapter=65#p1014">p1014</a>).
 
-Antidepressants do **not** show benefit for minor/subsyndromal depression despite it having similar health/QOL (quality of life) impact to major depression — don't reflexively medicate mild cases (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
+Antidepressants do **not** show evidence of benefit for minor or subsyndromal depression, even though it impairs health and quality of life similarly to major depression, so avoid reflexively medicating mild cases (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
 
 Review adherence, time on treatment, adverse effects, interacting medicines, and the diagnosis before calling a drug ineffective. When a low starting dose is tolerated without full benefit (for example, sertraline 50 mg without improvement or escitalopram 5 mg with only early partial improvement), gradual up-titration with reassessment allows an adequate single-agent trial before switching or adding a second medicine. No single dose is a universal therapeutic threshold; starting at a lower dose and titrating up over multiple visits improves adherence even when reaching the same eventual dose. Ask explicitly about side effects—especially sexual dysfunction—because patients may otherwise stop treatment without explaining why (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=65#p1014">p1014</a>–<a href="?chapter=65#p1015">1015</a>).
 
@@ -58,11 +58,11 @@ Patients often don't volunteer side effects (especially sexual dysfunction) unle
 
 Placebo responses in antidepressant trials are often quite large, especially in less severe depression, and some meta-analyses suggest that actual drug effects beyond placebo occur only in more severe cases; because there is no fixed standard dosage across patients, dosing should be individualized based on response, safety, side effects, and interactions (<a href="?chapter=65#p1014">p1014</a>–<a href="?chapter=65#p1015">1015</a>).
 
-Antidepressants do **not generally work in dementia**-associated depression; favor behavioral/caregiver-support interventions instead (<a href="?chapter=65#p1015">p1015</a>).
+Antidepressants do **not generally work in dementia**-associated depression; favor behavioral and caregiver-support interventions instead (<a href="?chapter=65#p1015">p1015</a>).
 
 In some nursing home populations, **almost half** of residents are prescribed an antidepressant — far exceeding actual depression prevalence estimates (<a href="?chapter=65#p1015">p1015</a>).
 
-**Pitfall.** Subsyndromal depression has real health/QOL impact but antidepressants show no proven benefit for it — don't assume "some symptoms = start a drug" (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
+**Pitfall.** Subsyndromal depression carries real health and quality-of-life impact, yet antidepressants have no proven benefit for it, so do not assume that mild symptoms automatically justify starting a drug (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
 
 **Pitfall.** No trial has found medications more effective than ECT (electroconvulsive therapy), and older patients seem even more responsive to it than younger adults — contrary to its negative-press reputation (<a href="?chapter=65#p1014">p1014</a>).
 
@@ -80,7 +80,7 @@ Hazzard states that **fluoxetine does not require tapering** because of its long
 
 > <span id="current-practice-2" data-reader-metadata="navigation"></span>**Current practice: Individualized antidepressant taper.** Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. [NICE NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
 
-Discontinuation symptoms (sweating, chills, dizziness, **flu-like symptoms**, GI upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, shock-like sensations) can be confused with relapse/lack of efficacy — misdiagnosis may lead to unnecessary tests, useless treatments, and increased costs (<a href="?chapter=65#p1015">p1015</a>–<a href="?chapter=65#p1016">1016</a>).
+Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">pp. 1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
 **Pitfall.** Fluoxetine is the one antidepressant that breaks the "always taper slowly" rule (<a href="?chapter=65#p1016">p1016</a>).
 
@@ -100,17 +100,17 @@ Plan beyond the acute response because benefit can diminish, even during medicat
 
 ### Suicide risk and immediate protection
 
-Ask caregivers experiencing insomnia about exhaustion and suicidal thinking. <a href="?chapter=65#book-figure-65-3">Figure 65-3</a> lists insomnia and acute/chronic stressors (such as caregiving, finances, and grief) among suicide risk factors, alongside protective factors such as reasons for living, supports, and responsibility to others. Explore what caregiving means to the person, how they sleep, and whether respite care or social support services can help; protective factors do not cancel an expression of suicidal intent (<a href="?chapter=65#p1013">p1013</a>–<a href="?chapter=65#p1014">1014</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>).
+Ask caregivers experiencing insomnia about exhaustion and suicidal thinking. <a href="?chapter=65#book-figure-65-3">Figure 65-3</a> lists insomnia and acute or chronic stressors (such as caregiving, finances, and grief) among suicide risk factors, alongside protective factors such as reasons for living, supports, and responsibility to others. Explore what caregiving means to the person, how they sleep, and whether respite care or social support services can help; protective factors do not cancel an expression of suicidal intent (<a href="?chapter=65#p1013">p1013</a>–<a href="?chapter=65#p1014">1014</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>).
 
 A suicidal patient introduces medicolegal concerns — protecting the patient's safety and ensuring the provider **documents fully** (**<a href="?chapter=65#book-table-65-1">Table 65-1</a>**, <a href="?chapter=65#p1017">p1017</a>).
 
 Ask directly about thoughts, intent, a plan, prior behavior and access to means. A wish to die may express unbearable pain, hopelessness, a desire for contact or imminent intent. Take the statement seriously and explore it during this encounter. Seek collateral information, reduce access to lethal means with appropriate support and arrange emergency evaluation for imminent danger. Treat pain and isolation at the same time: uncontrolled pain is a significant factor in suicidal ideation and a risk factor for completed suicide, particularly in older men, and in cancer pain severity correlates with depression. A discussion of care goals and symptom relief can proceed alongside the safety assessment (<a href="?chapter=65#p1013">p1013</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>; ch88 <a href="?chapter=88#p1392">p1392</a>).
 
-Suicide/safety checklist (<a href="?chapter=65#book-figure-65-3">Fig 65-3</a>) is triggered by **PHQ (Patient Health Questionnaire) Q9 ≥1**, **MADRS (Montgomery-Asberg Depression Rating Scale) Q10 ≥3**, or **QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Q12 ≥1** (<a href="?chapter=65#p1013">p1013</a>).
+The suicide and safety checklist (<a href="?chapter=65#book-figure-65-3">Figure 65-3</a>) is triggered by a **PHQ Question 9 score of 1 or higher**, a **Montgomery-Asberg Depression Rating Scale (MADRS) Question 10 score of 3 or higher**, or a **Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) Question 12 score of 1 or higher** (<a href="?chapter=65#p1013">p1013</a>).
 
-Structured assessment: suicidal thoughts, intent, plan, behavior; risk factors (hopelessness, impulsivity, isolation, prior attempts, recent psychiatric discharge, access to means) vs protective factors (reasons for living, supports); document firearm status and an action plan (<a href="?chapter=65#p1013">p1013</a>).
+Perform a structured assessment covering suicidal thoughts, intent, plan, and behavior, weighing risk factors (hopelessness, impulsivity, isolation, prior attempts, recent psychiatric discharge, and access to lethal means) against protective factors (reasons for living and quality of supports), and document firearm status and an explicit action plan (<a href="?chapter=65#p1013">p1013</a>).
 
-Assess whether a plan is formulated/rehearsed and whether means (especially firearms) are accessible — removing access can decrease immediate risk (<a href="?chapter=65#p1018">p1018</a>).
+Assess whether a plan has been formulated or rehearsed and whether lethal means (especially firearms) are accessible, because removing access can decrease immediate risk (<a href="?chapter=65#p1018">p1018</a>).
 
 Simple human presence (sitting down, eye contact, asking "what else is going on?") is probably the most important way to ensure older patients can express themselves (<a href="?chapter=65#p1017">p1017</a>).
 
@@ -126,21 +126,21 @@ During follow-up, ask about stressors and arrange practical help, respite or a c
 
 **<a href="?chapter=65#book-table-65-1">Table 65-1</a>** (<a href="?chapter=65#p1017">p1017</a>) catalogs challenges clinicians face treating depressed older patients — emotional toll (feeling drained, like a failure), practical friction (patients' "pulling teeth" pace, bottomless needs, family members wanting to explain at length what they've observed), and slow response (weeks to months) — the chapter frames "caring for the caregiver" (including the clinician) as part of good care (<a href="?chapter=65#p1016">p1016</a>).
 
-Medically complex, cognitively impaired, or bipolar/psychotic-feature depression may be best suited for geriatric psychiatry subspecialty referral; most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">p1018</a>–<a href="?chapter=65#p1019">1019</a>).
+Depression that is medically complex, accompanied by cognitive impairment, or marked by bipolar or psychotic features may be best suited for geriatric psychiatry subspecialty referral, while most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">pp. 1018</a>–<a href="?chapter=65#p1019">1019</a>).
 
 ## Key numbers
 
-- In primary care, **~5%** of older adults have clinically significant depression; about half are recognized/diagnosed; of those, only **1 in 5** get guideline-concordant care — so only **~10%** of depressed older adults get "adequate" care (<a href="?chapter=65#p1012">p1012</a>).
+- In primary care, about **5%** of older adults have clinically significant depression; about half are recognized and diagnosed, and of those only about **1 in 5** receives guideline-concordant care, meaning only about **10%** of depressed older adults receive "adequate" care (<a href="?chapter=65#p1012">p1012</a>).
 
-- Largest geriatric depression treatment trial: **51%** of patients preferred counseling/psychotherapy vs **38%** preferring antidepressants (<a href="?chapter=65#p1014">p1014</a>).
+- In the largest geriatric depression treatment trial to date, **51%** of older adults preferred counseling or psychotherapy compared with **38%** who preferred antidepressants (<a href="?chapter=65#p1014">p1014</a>).
 
-- PHQ-9: scores of **5 to 9** indicate mild depression, generally subsyndromal; **10 or higher** typically correlates with major depression and warrants further evaluation (<a href="?chapter=65#p1012">p1012</a>).
+- On the PHQ-9, scores of **5 to 9** indicate mild, generally subsyndromal depression, whereas scores of **10 or higher** typically correlate with major depression and warrant further evaluation (<a href="?chapter=65#p1012">p1012</a>).
 
 - Most antidepressants take **6 to 8 weeks** to have a measurable effect (<a href="?chapter=65#p1014">p1014</a>).
 
-- ECT: response rates over **80%** and remission rates over **60%** in most studies; short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>).
+- Electroconvulsive therapy achieves response rates over **80%** and remission rates over **60%** in most studies, and short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>).
 
-- Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**; tricyclics require several months; fluoxetine does not require tapering (<a href="?chapter=65#p1016">p1016</a>).
+- Most SSRIs, SNRIs, and mirtazapine are tapered over **2 to 4 weeks**, tricyclics require several months, and Hazzard states that fluoxetine does not require tapering (<a href="?chapter=65#p1016">p1016</a>).
 
 ## Israeli context
 
@@ -176,7 +176,7 @@ Medically complex, cognitively impaired, or bipolar/psychotic-feature depression
 
 <details class="study-self-check" data-check-key="65s:recall-5"><summary>What three screening-tool thresholds trigger the suicide/safety risk factor checklist?</summary>
 
-PHQ (Patient Health Questionnaire) Question 9 ≥1, MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 ≥3, or QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Question 12 ≥1 (<a href="?chapter=65#p1013">p1013</a>).
+A PHQ (Patient Health Questionnaire) Question 9 score of **1 or higher**, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of **3 or higher**, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of **1 or higher** triggers the checklist (<a href="?chapter=65#p1013">p1013</a>).
 
 </details>
 

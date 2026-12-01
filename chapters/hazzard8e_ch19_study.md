@@ -14,7 +14,7 @@ Study summary of Chapter 19; the book and the full chapter are the reference.
 - Medical homes coordinate comprehensive, accessible primary care; ACOs (accountable care organizations) span wider provider networks and share savings or risk (p271).
 
 **Measure what matters**
-- Donabedian: structure, process and outcomes. Separate intermediate markers from outcomes patients experience, including pain, function and continence (p272-273).
+- Donabedian's framework evaluates structure, process, and outcomes. Separate intermediate markers from outcomes patients experience directly, including pain, function, and continence (p272–273).
 - Outcome comparisons need appropriate risk adjustment. Multimorbidity, drug interactions and competing recommendations complicate disease-specific measures in older adults (p273-274).
 - Improvement depends on local implementation, leadership and context; there is no universally successful recipe (p274).
 - Measurement itself consumes resources. Hospital programs may disproportionately penalize safety-net hospitals and those treating complex patients. Evaluate risk adjustment, quality outcomes and spending together (Table 19-3, p269; p274–275).

@@ -430,5 +430,76 @@ function presentChapter(copy,chapter,title){
   }
   foldFrontPracticeNotes(copy,chapter);
 }
-return {formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel};
+// Wrap parenthetical inline citation groups like (p699) or (p895, 900-905) or (Table 55-1, p820)
+// in one span so surrounding parentheses shrink together with the 65% inline citation link.
+function wrapInlineCitations(root){
+  if(!root)return;
+  const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source';
+  const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.mcq-explanation-text,.provenance-ref,#flashcardBack,h2,h3,h4';
+  const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?)\b/giu;
+  const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
+  const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button]):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
+  const blocks=[];
+  if(root.nodeType===1&&root.matches?.(blockSel)&&!root.closest(skipBlock))blocks.push(root);
+  if(root.querySelectorAll){
+    for(const el of root.querySelectorAll(blockSel)){
+      if(!el.closest(skipBlock)&&!el.querySelector('p,li,td,th,dd,dt,blockquote,figcaption'))blocks.push(el);
+    }
+  }
+  for(const block of blocks){
+    if(!block.querySelector('a[href]'))continue;
+    const links=[...block.querySelectorAll('a[href]')].filter(isInlineLink);
+    if(!links.length)continue;
+    const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+    const segs=[];let full='';
+    while(walker.nextNode()){
+      const n=walker.currentNode;
+      if(n.parentElement?.closest('.inline-cite-group,script,style,'+skipBlock))continue;
+      segs.push({node:n,start:full.length,end:full.length+n.data.length});
+      full+=n.data;
+    }
+    if(!full.includes('(')||!full.includes(')'))continue;
+    const locate=pos=>{
+      for(const s of segs){if(pos>=s.start&&pos<s.end)return [s.node,pos-s.start];}
+      return null;
+    };
+    // Collect balanced (...) pairs inside this block (innermost-first so nested citations wrap cleanly).
+    const pairs=[];const stack=[];
+    for(let i=0;i<full.length;i++){
+      if(full[i]==='(')stack.push(i);
+      else if(full[i]===')'&&stack.length){
+        const open=stack.pop();
+        pairs.push([open,i]);
+      }
+    }
+    pairs.sort((a,b)=>b[0]-a[0]);
+    for(const [open,close] of pairs){
+      const st=locate(open),en=locate(close);
+      if(!st||!en||!block.contains(st[0])||!block.contains(en[0]))continue;
+      if(st[0].parentElement?.closest('.inline-cite-group')||en[0].parentElement?.closest('.inline-cite-group'))continue;
+      // Never wrap across a partial highlight <mark> boundary.
+      if(st[0].parentElement?.closest('mark')!==en[0].parentElement?.closest('mark'))continue;
+      const range=document.createRange();
+      try{range.setStart(st[0],st[1]);range.setEnd(en[0],en[1]+1);}catch{continue;}
+      // Must contain at least one inline citation link, and share safe non-heading ancestors.
+      const frag=range.cloneContents();
+      const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
+      if(!innerLinks.length)continue;
+      if(frag.querySelector('.inline-cite-group,button,input,details,summary'))continue;
+      for(const a of innerLinks)a.remove();
+      const rest=frag.textContent.replace(glueWords,'').replace(heGlue,'').replace(/[\s\d.,;:/–—−\-·+&()\[\]'’"״׳ו]/gu,'');
+      if(rest.length>3)continue;
+      // Allow sibling spans belonging to the same mark-unit (same data-unit ID); extractContents preserves data-unit on split pieces.
+      const u1=st[0].parentElement?.closest('span[data-unit]'),u2=en[0].parentElement?.closest('span[data-unit]');
+      if((u1?.dataset?.unit||null)!==(u2?.dataset?.unit||null))continue;
+      const span=document.createElement('span');
+      span.className='inline-cite-group';
+      try{
+        span.append(range.extractContents());
+        range.insertNode(span);
+      }catch{}
+    }
+  }
+}
+return {formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
 })();

@@ -15,13 +15,13 @@ Study summary of Chapter 20; the book and the full chapter are the reference.
 - Community agencies combine direct support, mental health care, education, service development and policy roles (p279-280).
 - Social work in nursing homes and assisted living involves psychosocial assessment, adjustment support, resident advocacy and work with families and staff; assisted living does not require a staff social worker, and roles vary more than in skilled nursing facilities (p280).
 - In acute care, social workers screen for risk, counsel patients and families, and help plan discharge (p280-281).
-- Hospice/palliative social work addresses loss, family communication, psychosocial and spiritual needs, transitions and bereavement (p281).
+- Hospice and palliative social work addresses loss, family communication, psychosocial and spiritual needs, transitions, and bereavement (p281).
 
 **Vulnerability and assessment**
-- Explore culture and within-group differences rather than assuming shared needs. Poverty, immigration/language barriers, discrimination and sexual or gender identity can affect access and trust (p281-283).
+- Explore culture and within-group differences rather than assuming shared needs. Poverty, immigration and language barriers, discrimination, and sexual or gender identity can affect access and trust (p281–283).
 - In the United States, more than **50%** of people living with HIV are **50 or older**; late testing may leave newly diagnosed older adults facing more immediate challenges (p283).
 - Abuse may require repeated contacts to detect. Reporting duties and procedures vary locally; assess risk and work with protective services when indicated (p283-284).
-- Cognitive assessment includes function, living conditions, family dynamics, resources and legal/advance-planning needs; provide stage-appropriate dementia support (p284).
+- Cognitive assessment includes function, living conditions, family dynamics, resources, and legal and advance-planning needs, paired with stage-appropriate dementia support (p284).
 - Mental illness and substance misuse can impair independence. Do not automatically attribute symptoms to age, dementia or depression; consider isolation, pain and losses (p285).
 
 ### From identifying a need to getting help that lasts

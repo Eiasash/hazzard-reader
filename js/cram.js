@@ -142,6 +142,7 @@ window.HazzardCram = (() => {
     }
     host.replaceChildren(frag);
     window.HazzardStudyPage?.linkifyCitations?.(host, chapter, {allowCram: true});
+    window.HazzardChapterContent?.wrapInlineCitations?.(host);
     window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
   }
   // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
