@@ -141,7 +141,7 @@ window.HazzardPracticeDirectory = (() => {
         a.href=url.href;a.dataset.questionId=q.id;
         const labels=[heading(q)];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
         if(saved.questions[q.id]?.saved)labels.push('Saved');
-        const answer=answers.get(q.id);if(answer?.checked&&!(q.sourceChecked?.changedAt&&answer.at<Date.parse(q.sourceChecked.changedAt)))labels.push(q.accepted.includes(answer.selected)?'Answered':'Missed');
+        const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)labels.push(q.accepted.includes(answer.selected)?'Answered':'Missed');
         meta.textContent=labels.join(' · ');a.append(text,meta);li.append(a);frag.append(li);
       }
       list.replaceChildren(frag);more.hidden=filtered.length<=limit;
