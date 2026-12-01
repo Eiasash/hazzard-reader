@@ -10,7 +10,95 @@ window.HazzardChanged = (() => {
   const V125 = [{"id":"mcq-fd72a920f8d1af02df86fb17","label":"Practice · גבר בן 83 עם COPD מתקדם על 3L חמצן ביתי, דמנציה מתונה, ו-failure to thrive מאושפז עם aspiration","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"},{"id":"mcq-9fb5129af3039d03c380796e","label":"Practice · גבר בן 75 עם COPD, דיכאון, וכאב גב תחתון כרוני מתחיל שיקום ריאתי. הוא עוזב לאחר 2 מפגשים ואומר ","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"},{"id":"mcq-c8b71dab412201b1d909fee3","label":"Practice · גבר בן 72 עם סרטן לבלב גרורתי שאובחן לאחרונה, החל לקבל morphine SR 30mg BID לשליטה בכאב. במעקב ","changedAt":"2026-10-06T20:43:38.103426+00:00","release":"v125"}];
   const V126 = [{"id":"mcq-76ef27c0b80f3e395cea4759","label":"Practice · מתי רופא רשאי לגלות מידע רפואי לגורם שלישי ללא הסכמת החולה?","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-57f3e3ab49d029a8cd7fa2d6","label":"Practice · אישה בת 79 עם AF חדש (CHA2DS2-VASc 4) ו-CKD שלב 3b (eGFR 38) מתחילה טיפול ב-amiodarone לשליטה ב","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-20720facc0f100136614f57d","label":"Practice · מטופל בן 74 עם פצע לחץ Stage 3 בעקב ימין. איזה דרישה תזונתית יומית יש לשאוף אליה לצורך ריפוי הפ","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-0474eab0e99f726628457c27","label":"Practice · גבר בן 68 מגיע עם עייפות, ירידה בחשק המיני וטסטוסטרון נמוך. בבדיקה: Hct 52%, אין ממצאים אחרים. ","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"},{"id":"mcq-411da01898d72ad18483f50e","label":"Practice · אישה בת 77 עם mild cognitive impairment, יתר לחץ דם, ואוסטאוארתריטיס מגיעה למעקב שגרתי. בתה מדו","changedAt":"2026-10-06T21:03:52.926243+00:00","release":"v126"}];
   let data, loading, refreshTicket = 0;
-  function pending(entries, answers) {
+  // Wording-only revisions. Later revisions are evaluated independently.
+  const optionalThrough = new Map();
+  for (const id of [
+    'mcq-39f070cf34c2f6e0e9b2eff0',
+  ]) optionalThrough.set(id, Date.parse('2026-11-27T14:52:58+00:00'));
+  for (const id of [
+    'mcq-0b4352830f41f6f12b4d704c',
+    'mcq-1fee4daec71777346e589718',
+    'mcq-43761011f77f560c94410e12',
+  ]) optionalThrough.set(id, Date.parse('2026-11-27T15:26:20+00:00'));
+  for (const id of [
+    'mcq-0c729c0be03c0ef5873d498a',
+  ]) optionalThrough.set(id, Date.parse('2026-11-27T22:02:11+00:00'));
+  for (const id of [
+    'mcq-238976b0d84f94072a9bf892',
+    'mcq-23973a673bff6e4a4c7e8ff3',
+    'mcq-3f4f49d3d1e37d5e167f4d08',
+    'mcq-8f3d01f4ba2bf67b814c2d3b',
+  ]) optionalThrough.set(id, Date.parse('2026-11-28T04:30:00+00:00'));
+  for (const id of [
+    'mcq-e0371fb89eb1523da1dbadad',
+    'mcq-e178afc89a241666af2a9a09',
+  ]) optionalThrough.set(id, Date.parse('2026-11-28T23:33:51+02:00'));
+  for (const id of [
+    'mcq-6d506de3c9c92a6743c5bcb7',
+  ]) optionalThrough.set(id, Date.parse('2026-11-29T13:30:00Z'));
+  for (const id of [
+    'mcq-a02648331e069b6697be74e6',
+    'mcq-b9cfe975945e567aec1a9319',
+  ]) optionalThrough.set(id, Date.parse('2026-11-29T16:00:00Z'));
+  for (const id of [
+    'mcq-0c53b0f7cf2a143c6536201f',
+    'mcq-180ae8517c7788df09cb3019',
+    'mcq-80af17de0530297934e55de3',
+    'mcq-af2fdd9ff0535b0616d65ba1',
+    'mcq-b83c554d92e49df6d52e90e7',
+  ]) optionalThrough.set(id, Date.parse('2026-11-29T18:00:00Z'));
+  for (const id of [
+    'mcq-2ea805f1f3bcb2411282f7b7',
+    'mcq-bf6b65669c6fe9c597811d38',
+    'mcq-fe286e3590b1475618e15f43',
+  ]) optionalThrough.set(id, Date.parse('2026-11-30T02:00:00+00:00'));
+  for (const id of [
+    'mcq-d33e4de1fa7e53a02bcdebd4',
+  ]) optionalThrough.set(id, Date.parse('2026-11-30T02:30:00+00:00'));
+  for (const id of [
+    'mcq-240525f04ec8fe2e72e6f4ae',
+    'mcq-b405bff777bf6fa7c48f0506',
+  ]) optionalThrough.set(id, Date.parse('2026-11-30T03:30:00+00:00'));
+  for (const id of [
+    'mcq-3768240064f33676df07868d',
+    'mcq-5435ddf7ed1349907da90cee',
+  ]) optionalThrough.set(id, Date.parse('2026-11-30T05:30:00+00:00'));
+  for (const id of [
+    'mcq-000e3bc2c71fd81d1d8a9358',
+    'mcq-0350f0f5e0b6e07d6e9aa92a',
+    'mcq-0a63208e45116303a0b0cff2',
+    'mcq-18d239ef13a64967abc304a0',
+    'mcq-22f8c245f3b416b238fa20f9',
+    'mcq-3257955bfab5d377d4bceb50',
+    'mcq-38e4e7a93de1d3642f3d9d86',
+    'mcq-483ba137e7521258bd3c1d68',
+    'mcq-4b12b2b09f6a219dc0a66d76',
+    'mcq-4e03d91f3d20389c18cf0016',
+    'mcq-59bd21808d801f559981972a',
+    'mcq-6e25b4e577a28afb4e4b15c3',
+    'mcq-7bc64cabbc6021884c23286e',
+    'mcq-7bf411a96e3acdf70aaa07bd',
+    'mcq-7df5e60ef29f2d2f8e77c991',
+    'mcq-8277b7ab882c6da157061cc6',
+    'mcq-827b974b0fd4183a6fda5d95',
+    'mcq-84400a2f0127124768d2d946',
+    'mcq-8ed6c384a6d2158995ac8e76',
+    'mcq-a132dcb6466e825db60524c4',
+    'mcq-a9c76ae88b71901e2543a753',
+    'mcq-ab72006e3e7d075045bdfef5',
+    'mcq-c3651b79a2bff9be9d6167d3',
+    'mcq-c89cbd99f0f30325b1a3514f',
+    'mcq-caddbeea0c2ddb05d26e2f22',
+    'mcq-cecbbd93588a6256c38193db',
+    'mcq-d24d9fe781fca54fa69502c0',
+    'mcq-d92ff85c8ea558635f9c9190',
+    'mcq-dfbcc1e7f5f986311e45a0ec',
+    'mcq-e28447616f635d907504906c',
+    'mcq-e98497a1250e0ae6cd89ec5b',
+    'mcq-eaa88420df0f2fcfcc539e79',
+    'mcq-efb709ce7d9951952073fc93',
+  ]) optionalThrough.set(id, Date.parse('2026-11-30T07:00:00+00:00'));
+  function pending(entries, answers, optional = false) {
     const latest = new Map();
     for (const entry of entries) {
       const at = Date.parse(entry.changedAt);
@@ -19,8 +107,23 @@ window.HazzardChanged = (() => {
     }
     return [...latest.values()].filter(q => {
       const answer = answers[q.id];
-      return !!(answer?.checked && Number.isInteger(answer.selected) && Number.isFinite(answer.at) && answer.at < q.at);
+      const wordingOnly = q.at <= (optionalThrough.get(q.id) ?? 0);
+      return wordingOnly === optional && !!(answer?.checked && Number.isInteger(answer.selected) && Number.isFinite(answer.at) && answer.at < q.at);
     }).sort((a,b)=>a.label.localeCompare(b.label,'en',{numeric:true}));
+  }
+  const reorderedKeys = new Map([
+    ['mcq-0350f0f5e0b6e07d6e9aa92a',1],
+    ['mcq-caddbeea0c2ddb05d26e2f22',0],
+    ['mcq-38e4e7a93de1d3642f3d9d86',2]
+  ]);
+  function priorAnswer(q, answer) {
+    const changedAt = Date.parse(q.sourceChecked?.changedAt);
+    if (!answer?.checked || !(answer.at < changedAt)) return answer;
+    if (!(changedAt <= (optionalThrough.get(q.id) ?? 0))) return {...answer,checked:false,olderVersion:true};
+    if (!reorderedKeys.has(q.id)) return answer;
+    // Distractors were rewritten. Only the old key has a known current equivalent.
+    if (answer.selected === reorderedKeys.get(q.id)) return {...answer,selected:q.c ?? q.accepted[0]};
+    return {...answer,selected:null,previouslyMissed:true};
   }
   const legacy=()=>[...V115,...V116,...V120,...V121,...V122,...V123,...V124,...V125,...V126];
   async function load() {
@@ -44,13 +147,14 @@ window.HazzardChanged = (() => {
       const entries = await load();
       await HazzardMCQ.loadAliases();
       if (ticket !== refreshTicket) return;
-      const pendingEntries = pending(entries, answers());
-      const bank = new Map(pendingEntries.length ? (await HazzardStudyHome.catalog()).map(q=>[q.id,q]) : []);
+      const saved = answers(), pendingEntries = pending(entries, saved), optionalEntries = pending(entries, saved, true);
+      const bank = new Map(pendingEntries.length || optionalEntries.length ? (await HazzardStudyHome.catalog()).map(q=>[q.id,q]) : []);
       if (ticket !== refreshTicket) return;
-      const questions = pendingEntries.filter(entry=>{
+      const eligible = entry=>{
         const q=bank.get(entry.id);
         return q?.content_changed && !q.retired && !HazzardMCQ.bad(q.id) && !HazzardMCQ.excluded(q.id) && !HazzardMCQ.standoutHidden(q.id);
-      });
+      };
+      const questions = pendingEntries.filter(eligible), optional = optionalEntries.filter(eligible);
       const label = 'Updated questions: ' + questions.length + ' to redo';
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
       const details = document.createElement('details'), summary = document.createElement('summary');
@@ -91,7 +195,7 @@ window.HazzardChanged = (() => {
       details.addEventListener('toggle',populateList);
       if(details.open)populateList();
       details.append(list);
-      if(!questions.length){host.replaceChildren();host.hidden=true;return;}
+      if(!questions.length && !optional.length){host.replaceChildren();host.hidden=true;return;}
       host.hidden=false;
       const row = document.createElement('a');
       row.className = 'sim-entry changed-run';
@@ -101,8 +205,15 @@ window.HazzardChanged = (() => {
         row.href = '?chapter=bank&redo=1&q=' + encodeURIComponent(questions[0].id);
         count.textContent = questions.length + ' to redo';
       }
-      row.append(title, count); host.replaceChildren(row);
-      if (questions.length) host.append(details);
+      host.replaceChildren();
+      if (questions.length) { row.append(title, count); host.append(row, details); }
+      if (optional.length) {
+        const link = document.createElement('a');
+        link.className = 'sim-entry';
+        link.href = '?chapter=bank&redo=optional';
+        link.textContent = 'Optional practice · ' + optional.length + ' wording updates';
+        host.append(link);
+      }
     } catch {
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Updated questions could not be read.';
       host.textContent = 'Updated questions could not be read. ';
@@ -168,5 +279,5 @@ window.HazzardChanged = (() => {
     }
     return result;
   }
-  return {legacy, pending, load, answers, refresh};
+  return {legacy, pending, priorAnswer, load, answers, refresh};
 })();

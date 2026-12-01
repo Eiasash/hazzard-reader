@@ -4764,16 +4764,17 @@
       "title": "Harrison 22e ch. 50 - Unintentional Weight Loss",
       "direction": "ltr",
       "citedInPastPapers": true,
-      "coverage": "Not read - page not identified",
-      "editionNotice": "Harrison 22e; printed page numbers. P005-2026: Basic candidates.",
-      "provenance": "Citation recorded without an invented source summary.",
+      "coverage": "Selected teaching points",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "provenance": "Selected points from the assigned chapter.",
       "bullets": [
-        "Not read: the record identifies this chapter but supplies no exact, edition-confirmed page for it. No clinical summary has been inferred from the question or its answer."
+        "Document the change against earlier measured weights. Unintentional loss of more than 5% of body weight over 6–12 months is clinically important. [p.314]",
+        "Ask who obtains and prepares food, and screen for isolation, depression and cognitive decline. Each can impair intake even when food is available. [p.315]"
       ],
       "sources": [
         {
           "document": "Harrison's Principles of Internal Medicine, 22nd edition",
-          "locator": "Not read: no exact cited page identified."
+          "locator": "Ch. 50, pp. 314, 315"
         }
       ],
       "questions": [
@@ -4783,8 +4784,7 @@
           "number": null,
           "reference": "Hazzard Ch 31 — DISORDERS OF SWALLOWING · Harrison Ch 50 — Unintentional Weight Loss"
         }
-      ],
-      "provenanceOnly": true
+      ]
     },
     {
       "id": "ima-harrison-22e-ch51",
@@ -10043,6 +10043,158 @@
       ],
       "questions": [],
       "studyTitle": "הגבלה פיזית לצורך טיפול רפואי"
+    },
+    {
+      "id": "ima-harrison-22e-ch14",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 14 - Pain: Pathophysiology and Management",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Pain from an innocuous stimulus is allodynia. An exaggerated response to a painful stimulus is hyperalgesia. [p.93]",
+        "With suspected neuropathic pain, look for sensory loss or allodynia in the distribution of a damaged nerve. Both pain and sensory loss can occur in the same area. [p.99]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 14, pp. 93, 99"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch16",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 16 - Abdominal Pain",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Parietal peritoneal inflammation produces steady, localized pain. Movement or pressure on the affected region makes it worse. [p.110]",
+        "Mesenteric ischemia can cause severe abdominal pain before peritoneal findings appear. A relatively quiet examination early in the illness is insufficient reassurance. [p.111]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 16, pp. 110, 111"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch20",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 20 - Fever",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Fever raises the hypothalamic temperature set point. The patient can feel cold and shiver while core temperature is rising toward the new target. [p.134]",
+        "Hyperthermia raises body temperature without raising the set point. Antipyretics lower a fever by reducing prostaglandin E2 at the thermoregulatory center. [p.136]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 20, pp. 134, 136"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch39",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 39 - Dyspnea",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Dyspnea is the patient's experience of breathing discomfort. Describe it separately from observed respiratory distress, such as retractions. [p.267]",
+        "Ask whether lying flat brings on breathlessness. Orthopnea occurs with heart failure, but obesity-related diaphragmatic limitation and asthma can also cause it. [p.270]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 39, pp. 267, 270"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch40",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 40 - Cough",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "A cough that persists longer than eight weeks is chronic. Ask about medications, especially ACE inhibitors, as well as upper airway symptoms and reflux. [p.273]",
+        "A chest radiograph is part of the initial evaluation of most chronic coughs. A normal film still leaves asthma, reflux and upper airway causes in the differential. [p.273]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 40, pp. 273"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch120",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 120 - Disorders of Platelets and Vessel Wall",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Confirm an unexpected low platelet count on a peripheral blood smear. Platelets clumped in the collection tube can give a falsely low automated count. [p.921]",
+        "In thrombocytopenia, inspect the skin and oral mucosa for petechiae and bleeding. Review the other blood cell lines and the smear before attributing an isolated low count to immune thrombocytopenia. [p.924]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 120, pp. 921, 924"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch243",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 243 - Approach to the Patient with Possible Cardiovascular Disease",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Begin with the history and examination. Ask what activity brings on symptoms and how this compares with the patient's previous exercise tolerance. [p.1842]",
+        "In chest pain, establish the symptom pattern before interpreting angiography. Finding a coronary obstruction alone does not establish that it caused the presenting symptom. [p.1843]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 243, pp. 1842, 1843"
+        }
+      ]
+    },
+    {
+      "id": "ima-harrison-22e-ch388",
+      "direction": "ltr",
+      "questions": [],
+      "title": "Harrison 22e ch. 388 - Approach to the Patient with Endocrine Disorders",
+      "editionNotice": "Harrison 22e · P005-2026 Basic track",
+      "coverage": "Selected teaching points",
+      "provenance": "Selected points from the assigned chapter.",
+      "bullets": [
+        "Interpret a hormone concentration in the context of its feedback loop. A pituitary hormone value within the laboratory range can be inappropriate for the concentration of its target-gland hormone. [p.2977]",
+        "When a single hormone measurement is inconclusive, dynamic testing can assess the response to stimulation or suppression. Choose the test according to the suspected hormone deficiency or excess. [p.2980]"
+      ],
+      "sources": [
+        {
+          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
+          "locator": "Ch. 388, pp. 2977, 2980"
+        }
+      ]
     }
   ],
   "requiredReading": {
