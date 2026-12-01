@@ -1,14 +1,139 @@
 /* The outline follows the rendered edition, including the Study disclosures. */
 window.HazzardSections = (() => {
   const headings = 'h1,h2,h3,h4,h5,h6';
-  const cardTitles = '.law-cards > summary,.law-card > summary,#memory-aids > summary';
-  let targets, land,refreshHeading=()=>{};
+  const cardTitles = '.law-cards > summary,.law-card > summary,#memory-aids > summary,#chapter-cram > summary';
+  let targets, land, refreshHeading = () => {}, gesturesInstalled = false, dragState = null;
+
+  function setSheetExpanded(panel, expanded) {
+    if (!panel) return;
+    panel.dataset.expanded = String(Boolean(expanded));
+    const btn = document.getElementById('panelExpand');
+    if (btn) {
+      btn.setAttribute('aria-expanded', String(Boolean(expanded)));
+      btn.setAttribute('aria-label', expanded ? 'Collapse panel' : 'Expand panel');
+    }
+    window.dispatchEvent(new Event('resize'));
+  }
+
+  function closeSheet() {
+    document.getElementById('closePanel')?.click();
+  }
+
+  function installSheetGestures() {
+    if (gesturesInstalled) return;
+    const panel = document.getElementById('panel');
+    if (!panel) return;
+    gesturesInstalled = true;
+
+    const isContents = () => panel.open && panel.dataset.currentPane === 'contents' && panel.dataset.primary !== 'true';
+    const contentsPane = () => panel.querySelector('[data-pane="contents"]');
+
+    panel.addEventListener('touchstart', event => {
+      dragState = null;
+      if (!isContents() || event.touches.length !== 1) return;
+      const t = event.touches[0];
+      const pane = contentsPane();
+      dragState = {
+        inHeader: !!event.target.closest?.('.dialog-head'),
+        pane,
+        startX: t.clientX,
+        startY: t.clientY,
+        startTime: performance.now(),
+        startScrollTop: pane ? pane.scrollTop : 0,
+        wasExpanded: panel.dataset.expanded === 'true',
+        axisLocked: null
+      };
+    }, {passive: true});
+
+    panel.addEventListener('touchmove', event => {
+      if (!dragState || !isContents() || event.touches.length !== 1) { dragState = null; return; }
+      const t = event.touches[0];
+      const dx = t.clientX - dragState.startX;
+      const dy = t.clientY - dragState.startY;
+      if (!dragState.axisLocked && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+        dragState.axisLocked = Math.abs(dy) >= Math.abs(dx) * 1.1 ? 'y' : 'x';
+      }
+      if (dragState.axisLocked === 'x') { dragState = null; return; }
+      if (dragState.axisLocked === 'y') {
+        if (dragState.inHeader && event.cancelable) event.preventDefault();
+        else if (dragState.startScrollTop <= 2 && dy > 0 && event.cancelable) event.preventDefault();
+      }
+    }, {passive: false});
+
+    panel.addEventListener('touchend', event => {
+      const drag = dragState;
+      dragState = null;
+      if (!drag || !isContents()) return;
+      const t = event.changedTouches?.[0];
+      if (!t) return;
+      const dx = t.clientX - drag.startX;
+      const dy = t.clientY - drag.startY;
+      const dt = Math.max(1, performance.now() - drag.startTime);
+      if (Math.abs(dy) < 36 || Math.abs(dy) <= Math.abs(dx) * 1.2) return;
+      if (dy <= -36) {
+        if (drag.inHeader || !drag.wasExpanded || (drag.pane && drag.pane.scrollTop <= 2)) {
+          if (!drag.wasExpanded) {
+            setSheetExpanded(panel, true);
+            if (event.cancelable) event.preventDefault();
+          }
+        }
+      } else if (dy >= 36) {
+        if (drag.inHeader || drag.startScrollTop <= 2) {
+          if (drag.wasExpanded) {
+            const fullDismissThrow = dy >= 360 && dy / dt >= 1.8;
+            if (fullDismissThrow) closeSheet();
+            else setSheetExpanded(panel, false);
+          } else {
+            closeSheet();
+          }
+          if (event.cancelable) event.preventDefault();
+        }
+      }
+    }, {passive: false});
+
+    panel.addEventListener('touchcancel', () => { dragState = null; }, {passive: true});
+
+    let pointerDrag = null;
+    panel.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'touch' || event.button !== 0 || !isContents()) return;
+      if (!event.target.closest?.('.dialog-head')) return;
+      pointerDrag = {
+        startX: event.clientX,
+        startY: event.clientY,
+        startTime: performance.now(),
+        wasExpanded: panel.dataset.expanded === 'true'
+      };
+    });
+    panel.addEventListener('pointerup', event => {
+      if (!pointerDrag || event.pointerType === 'touch') { pointerDrag = null; return; }
+      const drag = pointerDrag;
+      pointerDrag = null;
+      if (!isContents()) return;
+      const dx = event.clientX - drag.startX;
+      const dy = event.clientY - drag.startY;
+      const dt = Math.max(1, performance.now() - drag.startTime);
+      if (Math.abs(dy) < 36 || Math.abs(dy) <= Math.abs(dx) * 1.2) return;
+      if (dy <= -36 && !drag.wasExpanded) {
+        setSheetExpanded(panel, true);
+      } else if (dy >= 36) {
+        if (drag.wasExpanded) {
+          const fullDismissThrow = dy >= 360 && dy / dt >= 1.8;
+          if (fullDismissThrow) closeSheet();
+          else setSheetExpanded(panel, false);
+        } else {
+          closeSheet();
+        }
+      }
+    });
+  }
 
   function jump(id) {
-    const heading = targets?.get(id);
+    const heading = targets?.get(id) || (id === 'chapter-cram' || id === 'study-key-numbers' ? document.getElementById(id) : null);
     if (!heading) return false;
+    if (heading.tagName === 'DETAILS') heading.open = true;
     if (heading.tagName === 'SUMMARY' && heading.parentElement?.tagName === 'DETAILS') heading.parentElement.open = true;
     const cram = heading.closest('.study-cram'); if (cram) cram.open = true;
+    const numbers = heading.closest('.study-numbers'); if (numbers) numbers.open = true;
     land(heading);
     if (!heading.matches('summary,[tabindex]')) {
       heading.tabIndex = -1;
@@ -20,8 +145,10 @@ window.HazzardSections = (() => {
 
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
-    return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node =>
-      !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids'));
+    return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
+      if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
+      return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram');
+    });
   }
 
   function makeList(rows, existing = new Map(), copyLang = '') {
@@ -93,7 +220,7 @@ window.HazzardSections = (() => {
         continue;
       }
       if (!section || (node.closest('[data-reader-metadata]') &&
-          !node.closest('.exam-evidence,.law-cards') && !node.matches('a.pg'))) continue;
+          !node.closest('.exam-evidence,.law-cards,#memory-aids,#chapter-cram') && !node.matches('a.pg'))) continue;
       if (node.matches('a[href*="q="]')) {
         const url = new URL(node.href);
         const id = url.searchParams.get('q');
@@ -132,15 +259,167 @@ window.HazzardSections = (() => {
     }
   }
 
+  const baseId = id => id === 'laws' ? 'law' : id === 'articles' ? 'articles' : String(id || '').replace(/s$/, '');
+
+  function buildChapterBar(copy, chapter) {
+    const base = baseId(chapter);
+    const study = base === 'law' ? 'laws' : base === 'articles' ? 'articles' : base + 's';
+    const rowEl = document.querySelector('#chapterRows [data-chapter-row="' + CSS.escape(base) + '"]');
+    const hasRead = base !== 'articles' && (chapter === base || !!rowEl?.querySelector('.library-read'));
+    const hasStudy = base === 'articles' || chapter === study || !!rowEl?.querySelector('.library-study');
+    const hasQuestions = hasStudy;
+    const hasCram = (/^\d+$/.test(base) && hasStudy) || !!copy.querySelector('#chapter-cram,#study-key-numbers');
+
+    const bar = document.createElement('nav');
+    bar.className = 'sections-chapter-bar';
+    bar.setAttribute('aria-label', 'This chapter');
+
+    function syncActive() {
+      const params = new URLSearchParams(location.search);
+      const inQuestions = params.get('view') === 'questions';
+      const inCram = !inQuestions && chapter === study && (location.hash === '#chapter-cram' || location.hash === '#study-key-numbers');
+      const activeKey = inQuestions ? 'questions' : inCram ? 'cram' : (chapter === study ? 'study' : 'read');
+      for (const el of bar.children) {
+        if (el.dataset.sectionView === activeKey) el.setAttribute('aria-current', 'page');
+        else el.removeAttribute('aria-current');
+      }
+    }
+
+    function addLink(key, label, href) {
+      const link = document.createElement('a');
+      link.className = 'sections-view-pill';
+      link.dataset.sectionView = key;
+      link.href = href;
+      link.textContent = label;
+      link.addEventListener('click', event => {
+        const target = new URL(link.href, location.href);
+        const current = new URL(location.href);
+        current.searchParams.delete('panel');
+        if (target.search === current.search && target.hash === current.hash) {
+          event.preventDefault();
+          closeSheet();
+        }
+      });
+      bar.append(link);
+    }
+
+    if (hasRead) addLink('read', 'Read', '?chapter=' + encodeURIComponent(base));
+    if (hasStudy) addLink('study', 'Study', '?chapter=' + encodeURIComponent(study));
+    if (hasQuestions) addLink('questions', 'Questions', '?chapter=' + encodeURIComponent(study) + '&view=questions');
+    if (hasCram) {
+      const params = new URLSearchParams(location.search);
+      const onStudyNow = params.get('view') !== 'questions' && chapter === study;
+      const localTarget = copy.querySelector('#chapter-cram') ? 'chapter-cram' : (copy.querySelector('#study-key-numbers') ? 'study-key-numbers' : null);
+      if (onStudyNow && localTarget) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'sections-view-pill';
+        btn.dataset.sectionView = 'cram';
+        btn.dataset.jump = localTarget;
+        btn.textContent = 'Cram';
+        bar.append(btn);
+      } else {
+        addLink('cram', 'Cram', '?chapter=' + encodeURIComponent(study) + '#chapter-cram');
+      }
+    }
+    syncActive();
+    return {bar, syncActive};
+  }
+
+  const RECENT_SESSION_KEY = 'hazzard-recent-chapters-v1';
+  function rememberOpenedChapter(chapter) {
+    if (!/^(?:\d+s?|laws?|articles)$/.test(chapter)) return;
+    try {
+      const list = JSON.parse(sessionStorage.getItem(RECENT_SESSION_KEY) || '[]');
+      const filtered = Array.isArray(list) ? list.filter(x => x && baseId(x.chapter) !== baseId(chapter)) : [];
+      filtered.unshift({chapter, at: Date.now()});
+      sessionStorage.setItem(RECENT_SESSION_KEY, JSON.stringify(filtered.slice(0, 12)));
+    } catch {}
+  }
+
+  function buildRecentChapters(currentBase) {
+    const byBase = new Map();
+    const consider = (chapterStr, at, fallbackTitle) => {
+      if (typeof chapterStr !== 'string' || !Number.isFinite(at)) return;
+      if (['mock', 'bank', 'home', 'drugs'].includes(chapterStr)) return;
+      const base = baseId(chapterStr);
+      if (!base || base === currentBase) return;
+      const rowEl = document.querySelector('#chapterRows [data-chapter-row="' + CSS.escape(base) + '"]');
+      if (!rowEl) return;
+      const prev = byBase.get(base);
+      if (!prev || at > prev.at) {
+        const rowTitle = rowEl.querySelector('.chapter-row-title')?.textContent?.trim();
+        byBase.set(base, {
+          base,
+          chapter: chapterStr,
+          at,
+          title: rowTitle || fallbackTitle || ('Chapter ' + base)
+        });
+      }
+    };
+    try {
+      const sessionList = JSON.parse(sessionStorage.getItem(RECENT_SESSION_KEY) || '[]');
+      if (Array.isArray(sessionList)) {
+        for (const item of sessionList) if (item) consider(item.chapter, item.at, '');
+      }
+    } catch {}
+    try {
+      const raw = localStorage.getItem('hazzard-place-v1');
+      const places = raw ? JSON.parse(raw) : null;
+      const chapters = places?.chapters;
+      if (chapters && typeof chapters === 'object') {
+        for (const [key, entry] of Object.entries(chapters)) {
+          if (!entry || ['mock', 'bank', 'home', 'drugs'].includes(key)) continue;
+          consider(entry.chapter, entry.at, entry.title);
+        }
+      }
+    } catch {}
+    const recent = [...byBase.values()].sort((a, b) => b.at - a.at).slice(0, 5);
+    if (!recent.length) return null;
+
+    const section = document.createElement('section');
+    section.className = 'sections-recent';
+    section.setAttribute('aria-label', 'Recent chapters');
+    const heading = document.createElement('h3');
+    heading.textContent = 'Recent chapters';
+    const list = document.createElement('ul');
+    list.className = 'sections-recent-list';
+    for (const item of recent) {
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.className = 'sections-recent-link';
+      link.href = '?chapter=' + encodeURIComponent(item.chapter);
+      const name = document.createElement('bdi');
+      name.textContent = (item.base === 'law' || item.base === 'articles') ? item.title : (item.base + ' · ' + item.title);
+      link.append(name);
+      if (item.chapter !== item.base && item.base !== 'articles') {
+        const badge = document.createElement('span');
+        badge.className = 'sections-recent-badge';
+        badge.textContent = 'Study';
+        link.append(badge);
+      }
+      li.append(link);
+      list.append(li);
+    }
+    section.append(heading, list);
+    return section;
+  }
+
   let loadCounts=()=>{};
   let release=()=>{};
   function mount({copy, scroll, landOnHeading}) {
+    installSheetGestures();
     release();release=()=>{};targets=new Map();loadCounts=()=>{};refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
     document.getElementById('readerSectionOutline')?.remove();
-    document.querySelector('[data-pane="contents"] .section-picker-list')?.remove();
+    const pane = document.querySelector('[data-pane="contents"]');
+    pane.querySelector('.sections-chapter-bar')?.remove();
+    pane.querySelector('.section-picker-list')?.remove();
+    pane.querySelector('.sections-recent')?.remove();
+    pane.querySelector('.sections-all-chapters')?.remove();
     const chapter = copy.dataset.chapterId;
     if (!/^(?:\d+s?|laws?|articles)$/.test(chapter) || copy.dataset.notLoaded) return;
+    rememberOpenedChapter(chapter);
     const nodes = sectionNodes(copy);
     if (!nodes.length) return;
     land = landOnHeading;
@@ -157,17 +436,32 @@ window.HazzardSections = (() => {
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
       return {heading, level, title: level===1?name.textContent.trim():HazzardChapterContent.headingLabel(name.textContent.trim(),chapter), ids: new Set(), counts: []};
     });
-    const pane = document.querySelector('[data-pane="contents"]');
     pane.dataset.title = 'Sections';
     const list = pane.querySelector('.rows');
     const existing = new Map();
     for (const button of list.querySelectorAll('button[data-jump]')) {
       if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
     }
+    const {bar: chapterBar, syncActive: syncChapterBar} = buildChapterBar(copy, chapter);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     picker.append(makeList(rows, existing, copy.lang));
+    pane.prepend(chapterBar);
     list.before(picker);
+
+    const currentBase = baseId(chapter);
+    let recentSection = buildRecentChapters(currentBase);
+    const allChaptersWrap = document.createElement('div');
+    allChaptersWrap.className = 'sections-all-chapters';
+    const allChaptersBtn = document.createElement('button');
+    allChaptersBtn.type = 'button';
+    allChaptersBtn.className = 'sections-all-chapters-btn';
+    allChaptersBtn.dataset.view = 'library';
+    allChaptersBtn.textContent = 'All chapters';
+    allChaptersWrap.append(allChaptersBtn);
+    if (recentSection) pane.append(recentSection);
+    pane.append(allChaptersWrap);
+
     const trigger = document.getElementById('chapterHeaderTitle');
     trigger.dataset.sections = 'Sections';
     trigger.setAttribute('aria-label', 'Sections, ' + trigger.textContent);
@@ -179,7 +473,25 @@ window.HazzardSections = (() => {
     const strip=document.createElement('button');strip.type='button';strip.id='readerSectionStrip';strip.dataset.panel='contents';
     strip.setAttribute('aria-controls','panel');strip.setAttribute('aria-haspopup','dialog');scroll.before(strip);
     const sections=rows.filter(row=>row.level>1);
-    let frame=0,cachedOffsets=null,cachedViewHeight=0;
+    let frame=0,cachedOffsets=null,cachedViewHeight=0,activeHeadingId=null;
+    function markActiveButtons(headingId) {
+      activeHeadingId = headingId;
+      for (const btn of picker.querySelectorAll('.reader-section-link')) {
+        const isCurrent = !!headingId && btn.dataset.jump === headingId;
+        btn.classList.toggle('is-active', isCurrent);
+        if (isCurrent) btn.setAttribute('aria-current', 'location');
+        else btn.removeAttribute('aria-current');
+      }
+      const outline = document.getElementById('readerSectionOutline');
+      if (outline) {
+        for (const btn of outline.querySelectorAll('.reader-section-link')) {
+          const isCurrent = !!headingId && btn.dataset.jump === headingId;
+          btn.classList.toggle('is-active', isCurrent);
+          if (isCurrent) btn.setAttribute('aria-current', 'location');
+          else btn.removeAttribute('aria-current');
+        }
+      }
+    }
     function invalidate(){cachedOffsets=null;queue();}
     function update(){
       frame=0;if(!copy.isConnected||scroll.inert||!document.body.classList.contains('reader-section-mode'))return;
@@ -203,6 +515,7 @@ window.HazzardSections = (() => {
         break;
       }
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
+      markActiveButtons(selected?.heading?.id || null);
       const canonical=copy.dataset.canonicalTitle||copy.querySelector('h1')?.innerText||'Sections';
       const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,chapterLabel=(base==='law'||base==='articles'?'':base+' · ')+canonical;
       if(trigger.textContent!==chapterLabel)trigger.textContent=chapterLabel;
@@ -216,6 +529,36 @@ window.HazzardSections = (() => {
     const sizing=new ResizeObserver(invalidate);sizing.observe(copy);sizing.observe(scroll);
     disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);strip.remove();});
     queue();
+    {
+      const panelEl = document.getElementById('panel');
+      let wasContentsOpen = false;
+      const syncOnSheetOpen = () => {
+        const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
+        if (openNow && !wasContentsOpen) {
+          syncChapterBar();
+          const freshRecent = buildRecentChapters(currentBase);
+          if (recentSection) {
+            if (freshRecent) { recentSection.replaceWith(freshRecent); recentSection = freshRecent; }
+            else { recentSection.remove(); recentSection = null; }
+          } else if (freshRecent) {
+            recentSection = freshRecent;
+            allChaptersWrap.before(recentSection);
+          }
+          markActiveButtons(activeHeadingId);
+          requestAnimationFrame(() => {
+            const activeBtn = picker.querySelector('.reader-section-link.is-active');
+            if (activeBtn) activeBtn.scrollIntoView({block: 'nearest'});
+          });
+        }
+        wasContentsOpen = openNow;
+      };
+      if (panelEl) {
+        const panelObserver = new MutationObserver(syncOnSheetOpen);
+        panelObserver.observe(panelEl, {attributes: true, attributeFilter: ['open', 'data-current-pane']});
+        disposers.push(() => panelObserver.disconnect());
+        syncOnSheetOpen();
+      }
+    }
     release=()=>{for(const dispose of disposers)dispose();};
     {
       const outline = document.createElement('nav'), label = document.createElement('h2'), links = document.createElement('ul');

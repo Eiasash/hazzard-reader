@@ -56,8 +56,17 @@ window.HazzardFlashcards = (() => {
     }
     return records;
   }
-  let dataset, bank, pane, session, requested, catalog, lookup, onResize;
+  let dataset, bank, pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
   let currentRequest = 0, saving = false, pendingGrade = Promise.resolve();
+  function loadYieldOrder() {
+    return manifestPromise ||= (window.HazzardEarlyFetch?.get('manifest.json') || fetch('manifest.json'))
+      .then(async response => {
+        if (!response.ok) throw Error('Manifest unavailable');
+        const data = await response.json();
+        return Array.isArray(data.examYieldOrder) ? data.examYieldOrder.map(String) : [];
+      })
+      .catch(() => { manifestPromise = null; return []; });
+  }
   function loadCards() {
     return dataset ||= fetch('data/flashcards.json').then(async response => {
       if (!response.ok) throw Error('Flashcards could not load. Reconnect or update the offline copy.');
@@ -97,7 +106,48 @@ window.HazzardFlashcards = (() => {
   const isShowing = () => pane && !pane.hidden && document.body.classList.contains('flashcards-open');
   const element = id => pane.querySelector('#' + id);
   function saveSession() {
-    history.replaceState({...history.state, hazzardFlashcards: session}, '');
+    if (!session) return;
+    const cardId = session.ids[session.position] || null;
+    const snapshot = {...session, cardId, scrollTop: pane?.scrollTop || 0};
+    const url = new URL(location.href);
+    if (url.searchParams.get('tab') === 'flashcards') {
+      if (session.scope && session.scope !== 'all') url.searchParams.set('scope', session.scope);
+      else url.searchParams.delete('scope');
+      if (session.order && session.order !== 'all') url.searchParams.set('order', session.order);
+      else url.searchParams.delete('order');
+      if (cardId) url.searchParams.set('card', cardId);
+      else url.searchParams.delete('card');
+      history.replaceState({...history.state, hazzardFlashcards: snapshot}, '', url);
+    } else {
+      history.replaceState({...history.state, hazzardFlashcards: snapshot}, '');
+    }
+  }
+  function getState() {
+    const cur = session || history.state?.hazzardFlashcards;
+    if (!cur) return null;
+    const cardId = cur.cardId || cur.ids?.[cur.position] || null;
+    return {
+      scope: cur.scope || 'all',
+      order: cur.order || 'all',
+      ids: Array.isArray(cur.ids) ? cur.ids.slice() : undefined,
+      position: cur.position || 0,
+      cardId,
+      revealed: !!cur.revealed,
+      scrollTop: pane?.scrollTop || cur.scrollTop || 0
+    };
+  }
+  function restoreState(state) {
+    if (!state || typeof state !== 'object') return;
+    requested = {
+      scope: state.scope || 'all',
+      order: state.order || 'all',
+      ids: Array.isArray(state.ids) ? state.ids.slice() : undefined,
+      position: Number.isInteger(state.position) ? state.position : 0,
+      cardId: state.cardId || null,
+      revealed: !!state.revealed,
+      scrollTop: Number.isFinite(state.scrollTop) ? state.scrollTop : null
+    };
+    if (isShowing()) return show();
   }
 
   function showError(message) {
@@ -197,33 +247,69 @@ window.HazzardFlashcards = (() => {
       element('flashcardRestart').hidden=!session.ids.length;
       if (focus) element('flashcardDone').focus();
     }
+    const undoBar = element('flashcardUndo');
+    if (undoBar) {
+      const showUndo = !!lastUndo && session.ids[lastUndo.position] === lastUndo.id;
+      undoBar.hidden = !showUndo;
+      if (showUndo) element('flashcardUndoText').textContent = 'Graded: ' + lastUndo.label;
+    }
     onResize();
   }
 
   async function show() {
     const request = ++currentRequest;
-    const next = requested || history.state?.hazzardFlashcards || {scope: 'all', order: 'all'};
+    const isRequested = !!requested;
+    const params = new URL(location.href).searchParams;
+    const urlDefault = {
+      scope: params.get('scope') || 'all',
+      order: ['all', 'due', 'missed'].includes(params.get('order')) ? params.get('order') : 'all',
+      cardId: params.get('card') || null
+    };
+    const next = requested || history.state?.hazzardFlashcards || urlDefault;
     requested = null;
+    if (isRequested) lastUndo = null;
     session = null;
     element('flashcardCount').textContent = 'Opening flashcards…';
     element('flashcardArticle').hidden = element('flashcardCompletion').hidden = true;
+    const undoBar = element('flashcardUndo');
+    if (undoBar) undoBar.hidden = true;
     element('flashcardError').hidden = true;
     try {
-      const [cards, questions] = await Promise.all([loadCards(), next.order === 'missed' ? loadBank() : null, HazzardStorage.ready]);
+      const [cards, questions, yieldOrder] = await Promise.all([
+        loadCards(),
+        next.order === 'missed' ? loadBank() : null,
+        loadYieldOrder(),
+        HazzardStorage.ready
+      ]);
       if (request !== currentRequest || !isShowing()) return;
       catalog = cards;
       lookup = new Map(cards.map(card => [card.id, card]));
+      const yieldMap = new Map(yieldOrder.map((ch, i) => [String(ch), i]));
+      const yieldRank = chapter => {
+        const key = String(chapter || '');
+        if (yieldMap.has(key)) return yieldMap.get(key);
+        if (key === 'law' || key === 'laws') return yieldMap.size;
+        if (key === 'articles') return yieldMap.size + 1;
+        return yieldMap.size + 2;
+      };
+      const cardOrder = new Map(cards.map((card, i) => [card.id, i]));
       const grades=gradesFor(cards),today=HazzardReview.day();
       const deck=cards.filter(card=>(next.scope==='all'||card.chapter===next.scope)&&(next.order!=='due'||(grades[card.id]&&dueDay(grades[card.id])<=today)||next.ids?.includes(card.id)));
       const inDeck = new Set(deck.map(card => card.id));
       const ranks = questions ? missedRanks(deck, questions) : new Map();
       const gradeRank = id => grades[id]?.grade === 'again' ? 0 : grades[id]?.grade === 'know' ? 2 : 1;
       const ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
-        .sort((a, b) => (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id)).map(card => card.id);
+        .sort((a, b) => (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
+      let position = Math.min(next.position || 0, ids.length);
+      if (next.cardId && ids[position] !== next.cardId) {
+        const found = ids.indexOf(next.cardId);
+        if (found >= 0) position = found;
+      }
       session = {scope: next.scope, order: next.order, ids, missed: Object.fromEntries(ranks),
-        position: Math.min(next.position || 0, ids.length), revealed: !!next.revealed};
+        position, revealed: !!next.revealed};
       saveSession();
       render(true);
+      if (Number.isFinite(next.scrollTop)) requestAnimationFrame(() => { if (pane && isShowing()) pane.scrollTop = next.scrollTop; });
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';
@@ -232,6 +318,7 @@ window.HazzardFlashcards = (() => {
   }
 
   function restart(order, ids) {
+    lastUndo = null;
     requested = {scope: session?.scope || history.state?.hazzardFlashcards?.scope || 'all', order, ids};
     show();
   }
@@ -240,6 +327,7 @@ window.HazzardFlashcards = (() => {
     const active = session, id = active?.ids[active.position];
     if (!id || saving || !session.revealed) return;
     saving = true;
+    const gradeLabel = pane.querySelector('[data-flash-grade="' + value + '"]')?.textContent?.trim() || (value === 'know' ? 'Know' : 'Again');
     const buttons = [...pane.querySelectorAll('[data-flash-grade]')];
     buttons.forEach(button => {button.disabled = true;});
     try {
@@ -247,16 +335,18 @@ window.HazzardFlashcards = (() => {
       const write = () => {
         if (HazzardStorage.blockedKeys().includes(KEY)) throw Error('Flashcard progress is unreadable. Restore it in the notebook before grading.');
         const saved = progress();
+        const prior = saved.cards[id] ? {...saved.cards[id]} : null;
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
         const dayStr=HazzardReview.day(at);
         const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
         const due=value==='again'||!window.HazzardPlan?rawDue:HazzardPlan.capDue(rawDue,dayStr);
         HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{grade:value,at,step,due}}})));refreshDue();
+        return {id, position: active.position, label: gradeLabel, prior, writtenAt: at};
       };
-      if (navigator.locks?.request) await navigator.locks.request(KEY, write);
-      else write();
+      const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
       if (active !== session || !isShowing()) return;
+      lastUndo = undoRecord;
       active.position++;
       active.revealed = false;
       saveSession();
@@ -265,7 +355,46 @@ window.HazzardFlashcards = (() => {
       showError(error.message || 'The grade could not be saved. Free some storage and try again.');
     } finally {
       saving = false;
-      buttons.forEach(button => {button.disabled = false;});
+      buttons.forEach(button => {button.disabled = !session?.revealed;});
+    }
+  }
+
+  async function undoGrade() {
+    const active = session, undo = lastUndo;
+    if (!active || !undo || saving) return;
+    saving = true;
+    const undoBtn = element('flashcardUndoBtn');
+    const buttons = [...pane.querySelectorAll('[data-flash-grade]')];
+    if (undoBtn) undoBtn.disabled = true;
+    buttons.forEach(button => {button.disabled = true;});
+    try {
+      const write = () => {
+        if (HazzardStorage.blockedKeys().includes(KEY)) throw Error('Flashcard progress is unreadable. Restore it in the notebook before undoing.');
+        const saved = progress();
+        const current = saved.cards[undo.id];
+        if (current && current.at !== undo.writtenAt) throw Error('This card was updated in another tab.');
+        const cards = {...saved.cards};
+        if (undo.prior) cards[undo.id] = {...undo.prior};
+        else delete cards[undo.id];
+        const next = {version: 1, cards};
+        if (!valid(next)) throw Error('The grade could not be undone.');
+        HazzardStorage.setItem(KEY, JSON.stringify(next));
+        refreshDue();
+      };
+      if (navigator.locks?.request) await navigator.locks.request(KEY, write);
+      else write();
+      if (active !== session || !isShowing()) return;
+      lastUndo = null;
+      active.position = Math.max(0, Math.min(undo.position, active.ids.length - 1));
+      active.revealed = true;
+      saveSession();
+      render(true);
+    } catch (error) {
+      showError(error.message || 'The grade could not be undone.');
+    } finally {
+      saving = false;
+      if (undoBtn) undoBtn.disabled = false;
+      buttons.forEach(button => {button.disabled = !session?.revealed;});
     }
   }
 
@@ -334,6 +463,7 @@ window.HazzardFlashcards = (() => {
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
     pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
+      '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
       '<div id="flashcardBack"></div><div class="flashcard-sources"><a id="flashcardSource"></a><a id="flashcardContext" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
@@ -348,10 +478,13 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-flashcards-change',refreshDue);
     addEventListener('storage',e=>{if(!e.key||e.key===KEY)refreshDue();});
     document.addEventListener('keydown',e=>{
-      if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.metaKey||e.ctrlKey||e.target.closest('input,select,textarea,[contenteditable=true]'))return;
-      if(e.key===' '&&!e.target.closest('button,summary,a')){e.preventDefault();toggleAnswer();}
+      if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable=true]'))return;
+      if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&e.key.toLowerCase()==='z'&&lastUndo){e.preventDefault();e.stopPropagation();element('flashcardUndoBtn')?.click();return;}
+      if(e.metaKey||e.ctrlKey)return;
+      if(e.key===' '&&!e.target.closest?.('button,summary,a')){e.preventDefault();toggleAnswer();}
       if(session?.revealed&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}
-    });
+    },true);
+    element('flashcardUndoBtn').addEventListener('click',()=>{if(!saving&&lastUndo)pendingGrade=undoGrade();});
     const row = document.createElement('li');
     const launch=buttonFor('all'),name=document.createElement('strong'),detail=document.createElement('small');
     name.textContent='Flashcards';detail.textContent='Recall and grade one card at a time';launch.replaceChildren(name,detail);row.append(launch);
@@ -379,5 +512,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {refreshDue(); if (isShowing()) render();});
   }
 
-  return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, card: id => loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
+  return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, getState, restoreState, card: id => loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
 })();

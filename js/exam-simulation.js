@@ -127,13 +127,74 @@ window.HazzardSimulation = (() => {
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
 
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Exam simulation');viewport.append(host);
-    let all=[],loaded=false,busy=false,error='',setup=false,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240';
+    let all=[],loaded=false,busy=false,error='',setup=false,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240',examRefs=null;
     const place=HazzardMCQ.readPracticePlace();let restoringPlace=true;
     function remember(){if(!loaded||!controller.active||viewport.hidden||restoringPlace)return;const session=read().session;HazzardMCQ.rememberPractice('simulation',{id:session?.ids[session.position]||null,scroll:host.scrollTop,sessionId:session?.id||null,setup,reviewing,gridOpen});}
     listen(host,'scroll',remember,{passive:true});
-    listen(host,'click',e=>{if(!e.target.closest('[data-cross]'))queueMicrotask(remember);});
+    listen(host,'click',e=>{if(e.target.closest('a[href]'))remember();else if(!e.target.closest('[data-cross]'))queueMicrotask(remember);});
     listen(window,'pagehide',remember);listen(document,'visibilitychange',()=>{if(document.hidden)remember();});
     const controller={active:false,dispose(){this.active=false;lifetime.abort();search.dispose();clearInterval(clock);host.remove();},search(){search.open();},get hasUnsaved(){try{return read().session?.status==='submitting';}catch{return true;}},save(){check();},remember,sync(){if(loaded)render();},show(){controller.active=true;host.hidden=false;readerScroll.style.visibility='hidden';readerScroll.inert=true;onShow();if(!loaded)return load();else render();}};
+    function ensureRefs(){
+      if(examRefs||!window.HazzardEvidence?.references)return;
+      HazzardEvidence.references().then(data=>{examRefs=data;if(loaded&&!busy&&reviewing){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{});
+    }
+    function nextFlaggedIndex(s){
+      if(!s?.flags?.length)return -1;
+      const n=s.ids.length;
+      for(let offset=1;offset<=n;offset++){const idx=(s.position+offset)%n;if(s.flags.includes(s.ids[idx]))return idx;}
+      return -1;
+    }
+    function scrollGridToCurrent(){
+      requestAnimationFrame(()=>{
+        const current=host.querySelector('.sim-grid [aria-current="step"], .sim-grid [aria-current="true"]');
+        if(current)current.scrollIntoView({block:'center'});
+      });
+    }
+    function reviewTargetFor(q){
+      const refEntry=examRefs?.questions?.[HazzardMCQ.currentId(q.id)]||examRefs?.questions?.[q.id];
+      const firstPage=refEntry?.pages?.find(p=>p.available)||refEntry?.supportPages?.find(p=>p.available);
+      if(firstPage){
+        return {href:'?chapter='+encodeURIComponent(firstPage.readerChapter||firstPage.chapter)+'&examBack=1#'+encodeURIComponent(firstPage.anchor||('p'+firstPage.page)),label:'Open page '+firstPage.page,page:firstPage.page,chapter:firstPage.readerChapter||firstPage.chapter,refEntry};
+      }
+      if(refEntry&&['title-8e','topic-8e','chapter-only'].includes(refEntry.status)&&refEntry.chapters?.length){
+        const ch=refEntry.chapters[0];
+        return {href:'?chapter='+encodeURIComponent(ch)+'&examBack=1&chapterTop=1',label:'Read chapter '+ch,chapter:ch,refEntry};
+      }
+      const pageMatch=String(q.ref||'').match(/\bpp?\.?\s*(\d+)\b/i);
+      if(pageMatch&&/^\d+$/.test(String(q.chapter||''))){
+        const page=Number(pageMatch[1]);
+        return {href:'?chapter='+encodeURIComponent(q.chapter)+'&examBack=1#p'+page,label:'Open page '+page,page,chapter:String(q.chapter),refEntry};
+      }
+      return {href:null,label:'',refEntry};
+    }
+    function linkifyReviewReferences(q){
+      const exp=host.querySelector('.mcq-explanation');
+      if(!exp)return;
+      const target=reviewTargetFor(q);
+      if(target.href){
+        for(const p of exp.querySelectorAll('p')){
+          const text=p.textContent.trim();
+          if(!/^(?:Reference|אסמכתא) · /u.test(text)||p.querySelector('a[href]'))continue;
+          const a=document.createElement('a');
+          a.href=target.href;a.className='mcq-ref-link';a.dataset.standaloneLink='1';a.textContent=text;
+          p.replaceChildren(a);
+        }
+      }
+      const sourceEl=host.querySelector('.mcq-source');
+      if(sourceEl&&target.href&&!sourceEl.querySelector('a[href]')){
+        const wrap=document.createElement('div');wrap.className='sim-review-links';
+        const link=document.createElement('a');link.href=target.href;link.className='mcq-page-link';link.dataset.standaloneLink='1';link.textContent=target.label;
+        wrap.append(link);
+        const studyChapter=target.chapter&&examRefs?.study?.[target.chapter]?target.chapter:(/^\d+$/.test(String(q.chapter||''))&&examRefs?.study?.[String(q.chapter)]?String(q.chapter):null);
+        if(studyChapter){
+          const studyLink=document.createElement('a');studyLink.href='?chapter='+encodeURIComponent(studyChapter+'s');studyLink.className='mcq-page-link';studyLink.dataset.standaloneLink='1';studyLink.textContent='Study: Chapter '+studyChapter;
+          wrap.append(studyLink);
+        }
+        sourceEl.prepend(wrap);
+      }
+      const qEl=host.querySelector('.mcq-question');
+      if(qEl&&window.HazzardLawCards?.questionLinks)HazzardLawCards.questionLinks(qEl,q.id,q,false);
+    }
     async function load(){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';try{await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();const resume=place?.screen==='simulation'&&place.sessionId===(read().session?.id||null);if(resume){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}render();search.restore();await Promise.all([...host.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));requestAnimationFrame(()=>{if(resume)host.scrollTop=place.scroll;restoringPlace=false;remember();});}catch(e){error=e.message;host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}}
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
       getItems:async(_all,chapterQuery)=>{const s=read().session;if(!loaded||!s)throw Error('Start or resume a simulation to search its paper.');const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,label:label(s.sitting)+' · Q'+q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
@@ -168,8 +229,10 @@ window.HazzardSimulation = (() => {
       window.HazzardAnswerHighlights?.attach(null);
       try{
         const v=read(),s=v.session;let html='';
+        const wasTimed=host.hasAttribute('data-timed-exam');
         if(s?.status==='running'&&!setup)host.dataset.timedExam=location.href;
         else delete host.dataset.timedExam;
+        const isTimed=host.hasAttribute('data-timed-exam');
         if(controller.active)onHeader?.(s?.status==='submitted'&&!setup?(reviewing?'Exam answers':'Exam result'):'Exam simulation',!!s&&!setup&&(s.status!=='submitted'||reviewing));
         if(s&&!setup&&!readySittings.has(s.sitting)){
           host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Exam simulation</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
@@ -180,22 +243,26 @@ window.HazzardSimulation = (() => {
         else if(s.status==='submitting')html='<h1>Saving submission…</h1><p>Your submitted answers are locked. Retrying the answer and review saves.</p><button data-sim="retry">Retry save</button>';
         else if(s.status==='submitted'&&!reviewing)html=resultHTML(v);
         else{
+          if(s.status==='submitted'&&reviewing)ensureRefs();
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
-          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Exam simulation')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+(!done?'<button data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'">Leave exam</button>':'')+'<button data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
-            (gridOpen?'<section class="sim-navigator" aria-label="Question navigator"><p>● Answered · ○ Unanswered · ⚑ Flagged for later</p><div class="sim-grid">'+s.ids.map((qid,i)=>'<button data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(s.answers[qid]!==undefined?'answered':'unanswered')+(s.flags.includes(qid)?', flagged for later':'')+'" class="'+(s.answers[qid]!==undefined?'sim-answered':'')+'">'+(i+1)+'<small>'+(s.answers[qid]!==undefined?'●':'○')+(s.flags.includes(qid)?' ⚑':'')+'</small></button>').join('')+'</div></section>':'')+
+          const flaggedSet=new Set(s.flags),flaggedCount=s.ids.filter(qid=>flaggedSet.has(qid)).length,unansweredCount=s.ids.filter(qid=>s.answers[qid]===undefined).length;
+          const visibleSlots=s.ids.map((qid,i)=>({qid,i})).filter(({qid})=>gridFilter==='flagged'?flaggedSet.has(qid):gridFilter==='unanswered'?s.answers[qid]===undefined:true);
+          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Exam simulation')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button type="button" data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered'+(flaggedCount?' · '+flaggedCount+' flagged for review':'')+'</span>'+(!done?'<button type="button" data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'">Leave exam</button>':'')+(flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+'<button type="button" data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
+            (gridOpen?'<section class="sim-navigator" aria-label="Question navigator"><div class="sim-nav-header"><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter question list"><button type="button" data-sim-grid-filter="all" aria-pressed="'+(gridFilter==='all')+'">All ('+s.ids.length+')</button><button type="button" data-sim-grid-filter="flagged" aria-pressed="'+(gridFilter==='flagged')+'">Flagged ('+flaggedCount+')</button><button type="button" data-sim-grid-filter="unanswered" aria-pressed="'+(gridFilter==='unanswered')+'">Unanswered ('+unansweredCount+')</button></div>'+(flaggedCount?'<button type="button" class="sim-next-flagged" data-sim="next-flagged">Next flagged</button>':'')+'</div>'+(gridFilter==='flagged'?'<p class="sim-nav-heading">Flagged for review ('+flaggedCount+')</p>':gridFilter==='unanswered'?'<p class="sim-nav-heading">Unanswered ('+unansweredCount+')</p>':'<p>● Answered · ○ Unanswered · ⚑ Flagged for review</p>')+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(({qid,i})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(s.answers[qid]!==undefined?'answered':'unanswered')+(flaggedSet.has(qid)?', flagged for review':'')+'" class="'+(s.answers[qid]!==undefined?'sim-answered':'')+(flaggedSet.has(qid)?' sim-flagged':'')+'">'+(i+1)+'<small>'+(s.answers[qid]!==undefined?'●':'○')+(flaggedSet.has(qid)?' ⚑':'')+'</small></button>').join('')+'</div>':'<p class="meta">No '+(gridFilter==='flagged'?'questions flagged for review.':'unanswered questions.')+'</p>')+'</section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'"><p class="meta">'+(isScored?'Scored question':'Not scored')+(feedback&&q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>'+
-            (!done?'<button data-sim="flag" aria-pressed="'+s.flags.includes(id)+'">'+(s.flags.includes(id)?'⚑ Flagged for later':'Flag for later')+'</button>':'')+
+            (!done?'<button type="button" data-sim="flag" aria-pressed="'+flaggedSet.has(id)+'">'+(flaggedSet.has(id)?'⚑ Flagged for review':'⚑ Flag for review')+'</button>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+(q.images||[]).map((url,i)=>HazzardMCQ.questionImageHTML(url,i)).join('')+
-            '<div class="mcq-options" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'" role="group" aria-label="Answer options">'+q.o.map((option,i)=>{const crossed=HazzardMCQ.crossed.has(q.id,i),letter=HazzardMCQ.questionScript(q).letters[i];return '<div class="mcq-option-row'+(crossed?' is-crossed':'')+'">'+'<button data-choice="'+i+'" class="mcq-option '+(choice===i?'selected ':'')+(feedback&&accepted.includes(i)?'correct ':feedback&&choice===i?'wrong':'')+'" aria-pressed="'+(choice===i)+'" '+(done?'disabled':'')+'><span class="mcq-letter">'+HazzardMCQ.questionScript(q).letters[i]+'</span><span class="mcq-mixed" dir="auto" lang="'+HazzardMCQ.questionScript({q:option}).lang+'">'+HazzardMCQ.rich(option)+'</span></button>'+'<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed+'" aria-label="'+(crossed?'Restore option ':'Cross out option ')+letter+'" '+(done?'hidden':'')+'>'+(crossed?'Restore':'Cross out')+'</button></div>';}).join('')+'</div>'+
+            '<div class="mcq-options" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'" role="group" aria-label="Answer options">'+q.o.map((option,i)=>{const crossed=HazzardMCQ.crossed.has(q.id,i),letter=HazzardMCQ.questionScript(q).letters[i];return '<div class="mcq-option-row'+(crossed?' is-crossed':'')+'">'+'<button type="button" data-choice="'+i+'" class="mcq-option '+(choice===i?'selected ':'')+(feedback&&accepted.includes(i)?'correct ':feedback&&choice===i?'wrong':'')+'" aria-pressed="'+(choice===i)+'" '+(done?'disabled':'')+'><span class="mcq-letter">'+HazzardMCQ.questionScript(q).letters[i]+'</span><span class="mcq-mixed" dir="auto" lang="'+HazzardMCQ.questionScript({q:option}).lang+'">'+HazzardMCQ.rich(option)+'</span></button>'+'<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed+'" aria-label="'+(crossed?'Restore option ':'Cross out option ')+letter+'" '+(done?'hidden':'')+'>'+(crossed?'Restore':'Cross out')+'</button></div>';}).join('')+'</div>'+
             (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?'<p class="mcq-result">'+(!isScored?'Not scored':choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+' · Key: '+accepted.map(i=>HazzardMCQ.questionScript(q).letters[i]).join(', ')+'</p>'+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+'<section class="mcq-explanation" dir="auto" lang="'+HazzardMCQ.questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+HazzardMCQ.questionScript(q).dir+'"><h2 dir="'+HazzardMCQ.questionScript(q).dir+'">'+(HazzardMCQ.questionScript(q).lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+HazzardMCQ.explanationHTML(q,q.o.map((_,i)=>i))+'</div>'+HazzardMCQ.explanationReviewHTML(q)+'</section><p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'<br>'+esc(q.keySource||'')+'</p>':'')+
-            '<div class="sim-actions"><button data-sim="prev" '+(s.position===0?'disabled':'')+'>Prev</button><button data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next</button>'+(!done?'<button data-sim="submit">Submit exam</button>':'')+'</div>'+
-            (exitAttempt===s.id&&!done?'<section class="sim-confirm" aria-label="Exit simulation"><h2>Leave this exam?</h2><p>Keep your answers and flags with the timer running, or discard this attempt.</p><button data-sim="keep-exit">Save and leave</button> <button data-sim="discard-exit">Discard this attempt</button></section>':'')+
-            (confirmSubmit&&!done?'<section class="sim-confirm" role="region" aria-label="Confirm submission"><p>Submit now? '+(s.ids.length-count)+' unanswered. Answers will be locked.</p><button data-sim="confirm">Submit and show score</button> <button data-sim="cancel">Continue exam</button></section>':'')+'</div>';
+            '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>Prev</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next</button>'+(!done?'<button type="button" data-sim="submit">Submit exam</button>':'')+'</div>'+
+            (exitAttempt===s.id&&!done?'<section class="sim-confirm" aria-label="Exit simulation"><h2>Leave this exam?</h2><p>Keep your answers and flags with the timer running, or discard this attempt.</p><button type="button" data-sim="keep-exit">Save and leave</button> <button type="button" data-sim="discard-exit">Discard this attempt</button></section>':'')+
+            (confirmSubmit&&!done?'<section class="sim-confirm" role="region" aria-label="Confirm submission"><p>Submit now? '+(s.ids.length-count)+' unanswered. Answers will be locked.</p><button type="button" data-sim="confirm">Submit and show score</button> <button type="button" data-sim="cancel">Continue exam</button></section>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
         HazzardMCQ.dockActions(host);
+        if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
-        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
+        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
         tick();requestAnimationFrame(remember);
       }catch(e){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(e.message)+'</p></div>';}
     }
@@ -219,6 +286,7 @@ window.HazzardSimulation = (() => {
         const row=b.closest('.mcq-option-row'),question=b.closest('.mcq-question');if(!row||!question||b.hidden||row.querySelector('[data-choice]')?.disabled)return;
         const crossed=HazzardMCQ.crossed.toggle(question.dataset.bankId,Number(b.dataset.cross));row.classList.toggle('is-crossed',crossed);b.textContent=crossed?'Restore':'Cross out';b.setAttribute('aria-pressed',String(crossed));b.setAttribute('aria-label',(crossed?'Restore option ':'Cross out option ')+row.querySelector('.mcq-letter').textContent);return;
       }
+      if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;if(gridOpen)scrollGridToCurrent();return;}
       if(!action&&b.dataset.choice===undefined&&b.dataset.slot===undefined&&b.dataset.image===undefined)return;
       try{
         error='';if(['result','review','setup','resume'].includes(action))history.replaceState({...history.state,hazzardSimulationSearch:false},'');if(action==='load'){await load();return;}
@@ -230,6 +298,7 @@ window.HazzardSimulation = (() => {
         else if(action==='review'){reviewing=true;edit(s=>{s.position=0;},true);}
         else if(action==='result')reviewing=false;
         else if(action==='grid')gridOpen=!gridOpen;
+        else if(action==='next-flagged'){const idx=nextFlaggedIndex(read().session);if(idx>=0){edit(s=>{s.position=idx;},true);gridOpen=false;}}
         else if(action==='submit'){confirmSubmit=true;exitAttempt=null;}
         else if(action==='exit'){const id=read().session?.id;exitAttempt=exitAttempt===id?null:id;confirmSubmit=false;}
         else if(action==='keep-exit'||action==='discard-exit'){
@@ -251,18 +320,19 @@ window.HazzardSimulation = (() => {
         else if(b.dataset.slot!==undefined){edit(s=>{s.position=Number(b.dataset.slot);},true);gridOpen=false;}
         else if(action==='next'||action==='prev')edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);
         render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
+        if(action==='grid'&&gridOpen)scrollGridToCurrent();
         if(action==='submit'||action==='exit')host.querySelector('.sim-confirm')?.scrollIntoView({block:'center'});
       }catch(e){error=e.message;render();}finally{busy=false;}
     });
     listen(document,'keydown',e=>{
-      if(host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable=true]')||document.querySelector('dialog[open]'))return;
+      if(host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable=true]')||document.querySelector('dialog[open]'))return;
       if(e.key==='Escape'&&(confirmSubmit||exitAttempt||gridOpen)){
         e.preventDefault();confirmSubmit=false;exitAttempt=null;gridOpen=false;render();return;
       }
       if(!host.querySelector('.mcq-options'))return;
       const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
-      const arrow=!e.target.closest('.mcq-lab-scroll,.table-scroll');
-      const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
+      const arrow=!e.target.closest?.('.mcq-lab-scroll,.table-scroll');
+      const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest?.('a,button,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-choice]')[choiceIdx]:action?host.querySelector('[data-sim="'+action+'"]'):null;
       if(button&&!button.disabled&&button.getClientRects().length){e.preventDefault();button.click();}
     });

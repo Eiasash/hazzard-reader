@@ -228,10 +228,14 @@ window.HazzardStudyPage = (() => {
   function structured(copy) {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
+  function hasNumbers(copy) {
+    return !!copy?.querySelector('.study-numbers') ||
+      [...(copy?.querySelectorAll(':scope > h2') || [])].some(h => sourceText(h) === 'Key numbers');
+  }
   function mountNumbers(copy) {
     const numbers=[...copy.querySelectorAll(':scope > h2')].find(h=>sourceText(h)==='Key numbers');
     if(!numbers)return null;
-    const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';
+    const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';box.id='study-key-numbers';
     numbers.before(box);summary.append(numbers);box.append(summary);
     let next=box.nextElementSibling;
     while(next&&!next.matches('h2,.chapter-nav,.study-group,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]')){
@@ -272,23 +276,41 @@ window.HazzardStudyPage = (() => {
       }
     }
   }
+  function tagPageCitations(copy) {
+    for (const link of copy.querySelectorAll('a[href*="#p"]')) {
+      const href = link.getAttribute('href') || '';
+      if (/^#p\d+$/.test(link.hash) || /#p\d+$/.test(href)) {
+        link.classList.add('pg-cite');
+      }
+    }
+  }
   function mount(copy, chapter) {
     if (!copy || !/^(?:\d+s|laws|articles)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
     separateSourceLines(copy);
     copy.classList.add('study-page');
-    if(structured(copy)){mountStructured(copy);return;}
-    // Native disclosures keep the visual, keyboard and quote orders identical.
-    // Clinical headings and their teaching remain at their published position.
-    for(const heading of [...copy.querySelectorAll(':scope > h2')]){
-      const group=family(sourceText(heading));
-      if(!group)continue;
-      const details=document.createElement('details'),summary=document.createElement('summary');
-      details.className='study-group';details.dataset.studyGroup=group;
-      details.open=group==='summary';heading.before(details);summary.append(heading);details.append(summary);
-      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]'))details.append(details.nextSibling);
+    if(structured(copy)){mountStructured(copy);}
+    else{
+      // Native disclosures keep the visual, keyboard and quote orders identical.
+      // Clinical headings and their teaching remain at their published position.
+      for(const heading of [...copy.querySelectorAll(':scope > h2')]){
+        const group=family(sourceText(heading));
+        if(!group)continue;
+        const details=document.createElement('details'),summary=document.createElement('summary');
+        details.className='study-group';details.dataset.studyGroup=group;
+        details.open=group==='summary';heading.before(details);summary.append(heading);details.append(summary);
+        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]'))details.append(details.nextSibling);
+      }
+      mountNumbers(copy);
+      mergeRepeats(copy);
     }
-    mountNumbers(copy);
-    mergeRepeats(copy);
+    tagPageCitations(copy);
+    if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
+      const numbers = copy.querySelector('#study-key-numbers');
+      if (numbers) {
+        numbers.open = true;
+        requestAnimationFrame(() => numbers.scrollIntoView({block: 'start'}));
+      }
+    }
   }
-  return {mount, reveal, foldPractice, indexBookObjects, structured, prepareWording, needsPriorWording};
+  return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording};
 })();

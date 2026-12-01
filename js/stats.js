@@ -197,12 +197,30 @@ window.HazzardStats=(()=>{
   }
   const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);
   function week(at){const d=day(at),n=Date.parse(d+'T12:00:00Z');return new Date(n-new Date(n).getUTCDay()*86400000).toISOString().slice(0,10);}
-  async function open(viewport){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Statistics');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Loading\u2026</p></div>';
+  function detailKey(d){return d.id||(d.className||'details')+':'+(d.querySelector('summary')?.textContent.trim().slice(0,48)||'');}
+  function captureState(){
+    const host=document.getElementById('statsViewport');
+    if(!host||host.hidden)return null;
+    return {scrollTop:host.scrollTop,openDetails:[...host.querySelectorAll('details[open]')].map(detailKey)};
+  }
+  function restoreState(snap){
+    const host=document.getElementById('statsViewport');
+    if(!host||!snap)return;
+    if(Array.isArray(snap.openDetails)&&snap.openDetails.length){
+      const openSet=new Set(snap.openDetails);
+      for(const d of host.querySelectorAll('details'))if(openSet.has(detailKey(d)))d.open=true;
+    }
+    if(Number.isFinite(snap.scrollTop)){
+      host.scrollTop=snap.scrollTop;
+      requestAnimationFrame(()=>{if(host.isConnected)host.scrollTop=snap.scrollTop;});
+    }
+  }
+  async function open(viewport,snap=null){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Statistics');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Loading\u2026</p></div>';
     try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);const papers=sittings(m),results=simulations(m);
       host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+section('overview',"How you're doing",overview(m))+(weak?section('weak','Weak spots',weak):'')+(papers?disclosure('sittings','Exam sittings',papers):'')+(results?disclosure('simulations','Simulation and mock scores',results):'')+'</div>';
-      groupFigures(host);host.onclick=null;dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
+      groupFigures(host);host.onclick=null;if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder};
 })();

@@ -73,14 +73,23 @@ window.HazzardEvidence = (() => {
     return link;
   }
   const questionURL = id => '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(id));
+  function pageURL(page) {
+    if (!page) return '';
+    const chapter = page.readerChapter || page.chapter;
+    if (!chapter) return '';
+    const url = new URL(location.href);
+    url.search = '';
+    url.searchParams.set('chapter', chapter);
+    url.searchParams.set('examBack', '1');
+    url.hash = page.anchor || (page.page ? 'p' + page.page : '');
+    return url.pathname + url.search + url.hash;
+  }
   function openPage(page, view) {
     // The source history entry holds its own view, including Study/mock context.
     // A browser Back never writes an answer or changes a saved paper's identity.
     history.replaceState({...history.state, mcqView: view}, '');
-    const url = new URL(location.href);
-    url.search = ''; url.searchParams.set('chapter', page.readerChapter || page.chapter);
-    url.searchParams.set('examBack', '1'); url.hash = page.anchor || 'p' + page.page;
-    HazzardRouter.go(url);
+    const href = pageURL(page);
+    if (href) HazzardRouter.go(new URL(href, location.href));
   }
   const rebuilt = new Set(['1','3','7','8','11','15','17','22','26','27','30','31','34','37','38','42','43','44','45','46','47','48','49','51','52','53','55','57','58','59','60','61','62','63','65','67','68','72','74','75','76','77','78','79','80','81','82','83','87','88','89','94','95','97','98','99','100','101','102','104','105','106']);
   const isRebuilt = chapter => rebuilt.has(String(chapter));
@@ -416,13 +425,14 @@ window.HazzardEvidence = (() => {
     if(chapterOnly.length)labelAt(copy.querySelector('h1'),chapterOnly,'Chapter reference without a matching printed passage','cited-chapter','Cited');
     if(related.length)labelAt(copy.querySelector('h1'),related,'Exam questions related by topic; their bibliography is shown with the question','related-exams','Related exam');
     copy.addEventListener('click',event=>{
-      const link=event.target.closest('.exam-links a,.section-practice a');
+      const link=event.target.closest('.exam-links a,.exam-count a,.section-practice a,.read-exam-attempt-link,.study-question-row a[href*="chapter=bank"]');
       if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-      const group=link.closest('.exam-links,.section-practice'),scroller=document.getElementById('readerScroll');
-      const url=new URL(location.href);url.hash=group.id;
+      const group=link.closest('.exam-links,.exam-count,.section-practice,.read-inline-question,.study-question-row')||link,scroller=document.getElementById('readerScroll');
+      const anchorId=group.id||group.closest('[id]')?.id||'';
+      const url=new URL(location.href);if(anchorId)url.hash=anchorId;
       const offset=group.getBoundingClientRect().top-scroller.getBoundingClientRect().top;
-      const expanded=group.querySelector('button[aria-expanded="true"]')!==null;
-      history.replaceState({...history.state,hazzardReaderY:scroller.scrollTop,examReturn:{anchor:group.id,offset,expanded}},'',url);
+      const expanded=group.querySelector('button[aria-expanded="true"]')!==null||Boolean(group.closest('details[open]'));
+      history.replaceState({...history.state,hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},'',url);
     });
     if(study&&!compact){
       // Older Study notes cite their pages inline. Attach links to the first
@@ -557,10 +567,17 @@ window.HazzardEvidence = (() => {
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();},{signal});
   }
   function backControl(viewport) {
-    if (new URL(location.href).searchParams.get('examBack') !== '1') return;
+    const existing = viewport.querySelector(':scope > .exam-return');
+    if (new URL(location.href).searchParams.get('examBack') !== '1') {
+      existing?.remove();
+      viewport.classList.remove('has-exam-return');
+      return;
+    }
+    if (existing) return;
     const bar = document.createElement('div');bar.className = 'exam-return';
-    const button = document.createElement('button');button.textContent = 'Back to question';
-    button.onclick = () => history.back();bar.append(button);viewport.append(bar);viewport.classList.add('has-exam-return');
+    const button = document.createElement('button');button.type = 'button';button.textContent = 'Back to question';
+    button.onclick = () => { if (window.HazzardRouter?.canBack?.()) HazzardRouter.back(); else history.back(); };
+    bar.append(button);viewport.append(bar);viewport.classList.add('has-exam-return');
   }
-  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references, label, questionURL, openPage, decorate, addPassages, backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references, label, questionURL, pageURL, openPage, decorate, addPassages, backControl,studyIds,counts,citationLine,isRebuilt};
 })();

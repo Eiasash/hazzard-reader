@@ -11,7 +11,7 @@
     try { seen = localStorage.getItem(KEY) || ''; } catch {}
     button.textContent = 'What’s new';
     const unread = !!version() && seen !== version();
-    const gear = document.querySelector('#settingsGear');
+    const gear = document.querySelector('#appTabs [data-tab="tools"], #settingsGear');
     if (gear) {
       gear.classList.toggle('has-new-release', unread);
       gear.setAttribute('aria-label', unread ? 'Settings (new update notes)' : 'Settings');

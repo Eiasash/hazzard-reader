@@ -21,7 +21,7 @@ window.HazzardQuestionSearch = (() => {
       for(const q of matches.slice(start,limit)){
         const button=document.createElement('button'),label=document.createElement('strong'),preview=document.createElement('span');button.type='button';
         label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';button.append(label,preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
-        button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{history.pushState({...history.state,hazzardQuestionSearch:null},'');hide();});};frag.append(button);
+        button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();});};frag.append(button);
       }
       const first=frag.firstElementChild;shown=start+frag.childElementCount;
       more.remove();results.append(frag);if(shown<matches.length)results.append(more);
@@ -67,7 +67,7 @@ window.HazzardQuestionSearch = (() => {
     input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;shown=0;results.replaceChildren();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});all.addEventListener('change',()=>{restoring=false;shown=0;results.scrollTop=0;remember();render();});results.addEventListener('scroll',remember,{passive:true});
     screen.querySelector('button').onclick=close;screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
-    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}history.pushState({...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,scroll:0}},'');restore();input.focus({preventScroll:true});}};
+    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
   }
   return {mount,normalize};
 })();
