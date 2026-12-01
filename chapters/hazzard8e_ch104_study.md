@@ -8,13 +8,13 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 - **Recurrence after clinical recovery.** What changes with age, and should a patient without diarrhea receive preventive oral vancomycin during treatment for pneumonia? [June 2025 Q36](?chapter=104#exam-p1675-mcq-9314de1137fde9d2d0386670) · [June 2026 Q97](?chapter=104#exam-p1675-mcq-1eb064d03b4a7940c7ca9ab5).
 - **Severe pneumonia after a hospital stay.** Which IV drugs cover the likely resistant pathogens when that coverage is warranted, and what would oral vancomycin add? [June 2023 Basic Q115](?chapter=104#exam-p1673-mcq-f487d5826d3f57bd7350d653) · [Recurrence-prevention passage](?chapter=104#exam-p1675-mcq-f487d5826d3f57bd7350d653).
 - **Fever of unknown origin.** Why consider giant cell arteritis, where does venous thrombosis enter the differential, and how does the autoimmune contribution differ from that in younger adults? [December 2021 Q18, chapter-level teaching](?chapter=104#asked-chapter) · [May 2024 Q7](?chapter=104#exam-p1676-mcq-69627e46d0dee853a8d53e0e) · [June 2026 Q81](?chapter=104#exam-p1675-mcq-c8b02247f79a908e51cd5f6b).
-- **TB testing after BCG.** Why can the skin test be positive, and why can a positive IGRA alone never distinguish latent from active disease? [June 2025 Q58](?chapter=104#exam-p1675-mcq-cb2418301a941a2746f83dca) · [BCG cross-reactivity in Chapter 105](?chapter=105#exam-p1693-mcq-cb2418301a941a2746f83dca) · [Interpretation of a positive IGRA](?chapter=105#exam-p1694-mcq-cb2418301a941a2746f83dca).
+- **TB testing after BCG (bacillus Calmette-Guerin).** Why can the skin test be positive, and why can a positive IGRA (interferon-γ release assay) alone never distinguish latent from active disease? [June 2025 Q58](?chapter=104#exam-p1675-mcq-cb2418301a941a2746f83dca) · [BCG cross-reactivity in Chapter 105](?chapter=105#exam-p1693-mcq-cb2418301a941a2746f83dca) · [Interpretation of a positive IGRA](?chapter=105#exam-p1694-mcq-cb2418301a941a2746f83dca).
 - **Vaccine response and prevention.** Which nutritional deficits correlate with weaker responses, and what should an 85-year-old moving to long-term care do when prior pneumococcal vaccination cannot be confirmed? [December 2021 Q55, chapter-level teaching](?chapter=104#asked-chapter) · [2020 Q35, chapter-level teaching](?chapter=104#asked-chapter).
 
 ## C. difficile at three different clinical encounters
 
-**New diarrhea on an antibiotic.** Ask about the number and consistency of stools, laxatives, abdominal pain and recent antimicrobial exposure. A positive stool toxin with new diarrhea fits active disease. In the stable patient on cefuroxime, discontinue unnecessary cefuroxime and give an oral CDI agent. The book’s first-line agent is **oral vancomycin**. Table 104-1 describes fidaxomicin as equivalent for cure with fewer recurrences, with cost limiting its use. Stopping cefuroxime alone leaves active CDI untreated (p1672).
-> Current practice (not the book): For initial nonfulminant CDI, fidaxomicin 200 mg orally twice daily for 10 days is preferred when feasible. Oral vancomycin is an acceptable alternative. For recurrence, standard or extended-pulsed fidaxomicin is preferred over standard-course vancomycin. Vancomycin taper/pulse or a standard course remains an option for a first recurrence. Fulminant CDI follows a different vancomycin-based regimen. [IDSA/SHEA focused update, 2021, recommendations I–II and Table 1](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/).
+**New diarrhea on an antibiotic.** Ask about the number and consistency of stools, laxatives, abdominal pain and recent antimicrobial exposure. A positive stool toxin with new diarrhea fits active disease. In the stable patient on cefuroxime, discontinue unnecessary cefuroxime and give an oral CDI (C. difficile infection) agent. The book’s first-line agent is **oral vancomycin**. Table 104-1 describes fidaxomicin as equivalent for cure with fewer recurrences, with cost limiting its use. Stopping cefuroxime alone leaves active CDI untreated (p1672).
+> Current practice (not the book): For initial nonfulminant CDI, fidaxomicin 200 mg orally twice daily for 10 days is preferred when feasible. Oral vancomycin is an acceptable alternative. For recurrence, standard or extended-pulsed fidaxomicin is preferred over standard-course vancomycin. Vancomycin taper/pulse or a standard course remains an option for a first recurrence. Fulminant CDI follows a different vancomycin-based regimen. [IDSA (Infectious Diseases Society of America)/SHEA (Society for Healthcare Epidemiology of America) focused update, 2021, recommendations I–II and Table 1](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/).
 
 **Shock changes the route and urgency.** The older man with five watery stools has a pressure of 82/45 mmHg, leukocytosis and kidney injury. Hypotension is enough to recognize fulminant CDI. Table 104-1 lists oral or rectal vancomycin plus IV metronidazole for ileus or toxic megacolon, with early surgical consultation (p1673).
 
@@ -38,7 +38,7 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-f487d5826d3f57bd7350d653" data-exam-read-page="1673" data-reader-metadata="exam"></span>
 
-**Two weeks after discharge.** Confusion, tachypnea and hypotension require immediate sepsis assessment and effective treatment. For severe hospital-acquired pneumonia, Table 104-1 combines IV vancomycin with an antipseudomonal beta-lactam (cefepime, piperacillin–tazobactam, or meropenem), adding azithromycin or levofloxacin if legionellosis is suspected (p. 1673). Oral vancomycin is poorly absorbed and provides no treatment for MRSA pneumonia. In current clinical practice, pneumonia developing after discharge is evaluated as community-onset: review previous respiratory isolates, parenteral antibiotics during the prior 90 days and local resistance risks before assigning MRSA or Pseudomonas coverage, ensure severe community-acquired pneumonia regimens include atypical coverage, collect appropriate specimens and reassess broad treatment as results arrive (pp. 1672–1673). [ATS/IDSA, 1 October 2019, recommendations 9–11 and Table 4](https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults).
+**Two weeks after discharge.** Confusion, tachypnea and hypotension require immediate sepsis assessment and effective treatment. For severe hospital-acquired pneumonia, Table 104-1 combines IV vancomycin with an antipseudomonal beta-lactam (cefepime, piperacillin–tazobactam, or meropenem), adding azithromycin or levofloxacin if legionellosis is suspected (p. 1673). Oral vancomycin is poorly absorbed and provides no treatment for MRSA (methicillin-resistant S. aureus) pneumonia. In current clinical practice, pneumonia developing after discharge is evaluated as community-onset: review previous respiratory isolates, parenteral antibiotics during the prior 90 days and local resistance risks before assigning MRSA or Pseudomonas coverage, ensure severe community-acquired pneumonia regimens include atypical coverage, collect appropriate specimens and reassess broad treatment as results arrive (pp. 1672–1673). [ATS (American Thoracic Society)/IDSA, 1 October 2019, recommendations 9–11 and Table 4](https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults).
 
 <span data-exam-ids="mcq-f487d5826d3f57bd7350d653" data-exam-read-page="1675" data-reader-metadata="exam"></span>
 
@@ -60,8 +60,8 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-c8b02247f79a908e51cd5f6b" data-exam-read-page="1676" data-reader-metadata="exam"></span>
 
-**Investigate clues to arteritis promptly.** Headache, jaw claudication or visual symptoms are important, but isolated fever with persistently high inflammatory markers can be the presenting feature. Hazzard discusses temporal artery biopsy even without classic cranial symptoms when the ESR is elevated. History, examination, medication review, basic laboratory studies, appropriate cultures and chest radiography come first in undifferentiated FUO. Cross-sectional imaging can reveal occult infection or malignancy. FDG-PET/CT can localize large-vessel inflammation, and corticosteroid administration for more than a few days can markedly reduce the sensitivity of both 18F-FDG-PET/CT and temporal artery biopsy (p. 1676).
-> Current practice (not the book): A negative cranial PET alone cannot exclude GCA when clinical suspicion persists. Arrange additional imaging or temporal artery biopsy as appropriate. If GCA is strongly suspected, particularly with visual ischemia, begin treatment urgently without waiting for imaging or biopsy. [EULAR imaging recommendations, principles A and C](https://ard.bmj.com/content/83/6/741).
+**Investigate clues to arteritis promptly.** Headache, jaw claudication or visual symptoms are important, but isolated fever with persistently high inflammatory markers can be the presenting feature. Hazzard discusses temporal artery biopsy even without classic cranial symptoms when the ESR is elevated. History, examination, medication review, basic laboratory studies, appropriate cultures and chest radiography come first in undifferentiated FUO (fever of unknown origin). Cross-sectional imaging can reveal occult infection or malignancy. FDG-PET/CT (fluorodeoxyglucose positron emission tomography/computed tomography) can localize large-vessel inflammation, and corticosteroid administration for more than a few days can markedly reduce the sensitivity of both 18F-FDG-PET/CT and temporal artery biopsy (p. 1676).
+> Current practice (not the book): A negative cranial PET alone cannot exclude GCA when clinical suspicion persists. Arrange additional imaging or temporal artery biopsy as appropriate. If GCA is strongly suspected, particularly with visual ischemia, begin treatment urgently without waiting for imaging or biopsy. [EULAR (European League Against Rheumatism) imaging recommendations, principles A and C](https://ard.bmj.com/content/83/6/741).
 
 ## Tuberculosis testing and atypical presentation
 
@@ -92,30 +92,28 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 ## Summary
 
 **Why older adults get infected more, and present differently**
-- Comorbidity is the single most important infection risk factor with age; innate immunity (skin/mucociliary barriers, PMN migration/killing) slows, and adaptive immunity loses naive T-cell diversity — collectively "immune senescence" (p1667–1668)
+- Comorbidity is the single most important infection risk factor with age; innate immunity (skin/mucociliary barriers, PMN [polymorphonuclear neutrophil] migration/killing) slows, and adaptive immunity loses naive T-cell diversity — collectively "immune senescence" (p1667–1668)
 - Vaccine response decline starts as early as the **third/fourth decade**, but disability-adjusted life-years lost to vaccine-preventable illness show a major inflection point at about **age 70** (p1668)
 - The chapter reports protein-energy malnutrition in **30–60%** of hospitalized adults over 65 and reduced vaccine responses in outpatients with **albumin 3.0–3.5 g/dL** (p1668).
   > Current practice (not the book): Inflammation can lower albumin. Serum albumin alone cannot diagnose or grade malnutrition. [ASPEN position paper](https://doi.org/10.1002/ncp.10588)
-- Fever is **absent in up to one-third** of older adults with serious infection — lower baseline temperature plus a blunted febrile response means many never reach the fever threshold of **≥100.4°F/38°C** (p1669)
+- Fever is **absent in up to one-third** of older adults with serious infection — lower baseline temperature plus a blunted febrile response means many never reach the fever threshold of **≥38 °C (100.4 °F)** (p1669)
 - Hazzard says that, **almost universally**, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671).
-  > Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible. If the catheter is replaced, culture urine from the freshly placed catheter. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341).
+  > Current practice (not the book): For suspected symptomatic CAUTI (catheter-associated UTI), IDSA advises culture before antibiotics when feasible. If the catheter is replaced, culture urine from the freshly placed catheter. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341).
 
 **Antibiotic dosing and stewardship principles**
 - "Start low, go slow" does **NOT** apply to antibiotic dosing — full initial (even loading) doses are critical, with later doses adjusted for renal/hepatic function (KCP #2, p1667; detail p1670)
 - Any regimen needing **more than twice-daily** dosing is linked to reduced adherence (p1670)
 - Just living in a high-antibiotic-use long-term care facility raises an individual resident's risk of an antibiotic-related adverse event, **even if that resident never received antibiotics** (p1670, Figure 104-2)
-- Hazzard describes US Medicare Part D coverage for home OPAT and difficulty securing reimbursement for both antibiotics and the necessary equipment, sometimes influencing discharge placement (p1670).
-  > Current practice (not the book): Medicare Part B covers qualifying home infusion drugs, equipment and services. Actual coverage depends on the drug, equipment and benefit. [Medicare, home infusion coverage](https://www.medicare.gov/coverage/home-infusion-therapy-services-equipment-supplies).
 
 **Sepsis, endocarditis, prosthetic device infection**
 - Early (30-day) sepsis mortality is **50% higher** in adults >65 than in younger adults (p1671)
 - Sepsis survivors >65 (in one study): moderate-severe cognitive impairment rises from **6%** (prehospitalization baseline) to nearly **17%** after hospitalization; about **40%** need long-term care placement afterward vs only **15%** of survivors <65 (p1671)
-- Infective endocarditis in older adults: fever **55%** and leukocytosis **25%** (vs **80%/60%** in younger adults) — a much blunter presentation; TEE improves diagnostic yield **45%** over TTE (p1671)
+- Infective endocarditis in older adults: fever **55%** and leukocytosis **25%** (vs **80%/60%** in younger adults) — a much blunter presentation; TEE (transesophageal echocardiography) improves diagnostic yield **45%** over TTE (transthoracic echocardiography) (p1671)
 - Prosthetic device infection: **skin flora** (coagulase-negative staph, *S aureus*, diphtheroids) predominate in **early (<60 day)** infections; **late (>60 day)** infections are more likely due to asymptomatic bacteremia seeding the implant, with a wider array of organisms including GI/GU sources — but staphylococci still predominate (p1671, p1674)
 - Evidence for prophylaxis in PJ (prosthetic joint) patients is even weaker than for prosthetic valves; the historical discussion describes considering antibiotic prophylaxis for PJs deemed **"high risk"** — placed within **2 years**, or in immunosuppressed patients (including diabetes, rheumatoid arthritis, malnourishment), or with prior joint infection (p1674–1675)
-  > <span id="current-practice-1" data-reader-metadata="navigation"></span>Current practice (not the book): in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA clinical practice guideline, 2015.
+  > <span id="current-practice-1" data-reader-metadata="navigation"></span>Current practice (not the book): in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA (American Dental Association) clinical practice guideline, 2015.
 - Age alone should **not** be a reason to withhold curative therapy for device infection — function at baseline and the likely long-term outcome should drive the decision (KCP #4, p1668; detail p1674)
-- Empiric regimen for acute bacterial meningitis: ampicillin + ceftriaxone + vancomycin (vancomycin covers a small percentage of ceftriaxone-resistant *S pneumoniae*; give dexamethasone with or before antibiotics); severe penicillin allergy: vancomycin + aztreonam + TMP-SMX (p1672, Table 104-1)
+- Empiric regimen for acute bacterial meningitis: ampicillin + ceftriaxone + vancomycin (vancomycin covers a small percentage of ceftriaxone-resistant *S pneumoniae*; give dexamethasone with or before antibiotics); severe penicillin allergy: vancomycin + aztreonam + TMP-SMX (trimethoprim-sulfamethoxazole) (p1672, Table 104-1)
 
 **GI infections and *C difficile***
 
@@ -124,13 +122,13 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 **Tuberculosis**
 - Older adults present atypically — more nonspecific dizziness/pain/"dullness" than classic fever/night sweats/hemoptysis; more widespread (vs isolated upper-lobe) infiltrates (p1675)
-- The chapter cites approximate sensitivities of **70% for TST** and **75% for IGRA** in the older populations discussed (p1675). IGRA needs one blood draw and previous BCG does not cause a positive IGRA. Neither test distinguishes latent infection from active disease. [CDC, latent TB infection](https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html)
+- The chapter cites approximate sensitivities of **70% for TST (tuberculin skin test)** and **75% for IGRA** in the older populations discussed (p1675). IGRA needs one blood draw and previous BCG does not cause a positive IGRA. Neither test distinguishes latent infection from active disease. [CDC, latent TB infection](https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html)
 
 **Fever of unknown origin (FUO)**
-- Classic definition: temperature **>101°F (38.3°C)** for **≥3 weeks**, undiagnosed after **1 week** of evaluation (p1675)
+- Classic definition: temperature **>38.3 °C (101 °F)** for **≥3 weeks**, undiagnosed after **1 week** of evaluation (p1675)
 - A cause is found in **~90%** of cases; about **one-third** are treatable infections (intraabdominal abscess, endocarditis, TB, occult osteomyelitis) (p1675)
-- Autoimmune disease causes nearly **one in four** FUOs in adults >60 (vs SLE-predominant in young adults, essentially absent in the older cohort) — replaced by **GCA** and polyarteritis nodosa; GCA alone accounts for nearly **one in six** FUOs ≥60 (KCP #5, p1668; detail p1675)
-- **Table 104-2** breakdown of FUO causes: infections **35%**, inflammatory disorders **28%** (temporal arteritis/PMR **19%**, polyarteritis nodosa **6%**), malignancy **19%**, other causes (pulmonary emboli, drug fever) **5%**, no diagnosis **13%** (p1675)
+- Autoimmune disease causes nearly **one in four** FUOs in adults >60 (vs SLE [systemic lupus erythematosus]-predominant in young adults, essentially absent in the older cohort) — replaced by **GCA** and polyarteritis nodosa; GCA alone accounts for nearly **one in six** FUOs ≥60 (KCP #5, p1668; detail p1675)
+- **Table 104-2** breakdown of FUO causes: infections **35%**, inflammatory disorders **28%** (temporal arteritis/PMR [polymyalgia rheumatica] **19%**, polyarteritis nodosa **6%**), malignancy **19%**, other causes (pulmonary emboli, drug fever) **5%**, no diagnosis **13%** (p1675)
 - Several small studies estimate 18F-FDG uptake in the temporal, maxillary, or vertebral arteries occurs in **64–82%** of GCA patients, with very high specificity. Hazzard reports that some authors concluded temporal artery biopsy may be avoided in patients with absent 18F-FDG uptake in the cranial arteries (p1676).
   > Current practice (not the book): With persistent clinical suspicion after negative imaging, pursue additional imaging or biopsy. Strong suspicion, particularly with ischemic symptoms, warrants urgent treatment. [EULAR, principles A and C](https://ard.bmj.com/content/83/6/741).
 
@@ -192,7 +190,7 @@ PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthri
 
 </details>
 
-**7. What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT for refractory relapse?**
+**7. What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?**
 
 <details data-recall-key="104s:recall-10"><summary>Answer</summary>
 
@@ -212,7 +210,7 @@ IGRA is preferred after BCG because the vaccine does not cause a positive blood 
 
 <details data-recall-key="104s:recall-12"><summary>Answer</summary>
 
-Temperature >101°F (38.3°C) for at least 3 weeks, undiagnosed after 1 week of medical evaluation (p1675).
+Temperature >38.3 °C (101 °F) for at least 3 weeks, undiagnosed after 1 week of medical evaluation (p1675).
 
 </details>
 

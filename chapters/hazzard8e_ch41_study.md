@@ -22,7 +22,7 @@ Study summary of Chapter 41; the book and the full chapter are the reference.
 - Consider stopping burdensome, harmful or goal-discordant care; weigh lag time to benefit against the expected course (p613).
 - Deprescribing candidates include drugs without a valid indication, duplication, interactions, excessive dose, adverse effects or unfavorable benefit/cost (p611).
 - Agree a taper/stop plan and monitor the consequences; patient and family preferences guide selection (p611).
-- Explicit tools such as Beers and STOPP/START help, but do not replace individualized judgment (p610-611).
+- Explicit tools such as Beers and STOPP (Screening Tool of Older People’s Prescriptions)/START (Screening Tool to Alert to the Right Treatment) help, but do not replace individualized judgment (p610-611).
 - Coordinate across clinicians to reduce redundant testing and conflicting recommendations; evidence for care-management programs is mixed (p612, p614).
 - Resolve disagreements around shared patient goals, offer alternatives and revisit decisions when appropriate (p613).
 

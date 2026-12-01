@@ -20904,7 +20904,9 @@
         "text": "\nReference · Hazzard 8e, p. 1052, Table 67-4."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "US health-system rule; not examined in the Israeli board"
   },
   {
     "id": "mcq-5b3d02f7a411a9e6864e2e44",
@@ -30145,7 +30147,9 @@
       {
         "text": "\nReference · Hazzard 8e, p. 1046. CMS, Medicare Benefit Policy Manual, ch. 9, §20.1."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "US health-system rule; not examined in the Israeli board"
   },
   {
     "id": "mcq-9e7eddcbdf67f83af6ca4bec",
@@ -149312,7 +149316,9 @@
       {
         "text": "\nReference · Hazzard 8e, pp. 1046, 1049. CMS, Medicare Benefit Policy Manual, ch. 9, §20.1."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "US health-system rule; not examined in the Israeli board"
   },
   {
     "id": "mcq-0e8c0fbe832f044acabf3d06",
@@ -154270,7 +154276,9 @@
         "text": "\nReference · Hazzard 8e, pp. 1251, 1255, 1260."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "US health-system rule; not examined in the Israeli board"
   },
   {
     "id": "mcq-705251b245d671c5c32f492d",
@@ -256526,7 +256534,9 @@
       {
         "text": "\nReference · Hazzard 8e, p. 1049. CMS, Medicare Benefit Policy Manual, ch. 9, §20.1."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "US health-system rule; not examined in the Israeli board"
   },
   {
     "id": "mcq-a704076fdccd2728f9149140",

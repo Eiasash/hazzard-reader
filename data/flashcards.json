@@ -246,7 +246,7 @@
   {
     "id": "ch59-mci-independence",
     "chapter": "59",
-    "front": "A patient takes longer to pay bills and keeps lists but still manages independently. What separates MCI from dementia?",
+    "front": "A patient takes longer to pay bills and keeps lists but still manages independently. What separates MCI (mild cognitive impairment) from dementia?",
     "back": "MCI requires a cognitive change with objective impairment for age and education while independence is preserved. If cognitive problems make another person take over complex daily tasks, reconsider the functional diagnosis. Hazzard 8e, p. 896.",
     "page": 896,
     "anchor": "hl-u994",
@@ -302,7 +302,7 @@
   {
     "id": "ch59-progression-rate",
     "chapter": "59",
-    "front": "Does an MCI diagnosis predict that dementia will develop within a year?",
+    "front": "Does an MCI (mild cognitive impairment) diagnosis predict that dementia will develop within a year?",
     "back": "No. The studies summarized in the chapter found that approximately 12–15% progressed to dementia each year. The group rate supports longitudinal follow-up, not a deadline for an individual patient. Hazzard 8e, p. 907.",
     "page": 907,
     "anchor": "hl-u1313",
@@ -328,7 +328,7 @@
     "id": "ch59-familial-genes",
     "chapter": "59",
     "front": "Several generations developed Alzheimer disease at relatively young ages. Which genes are implicated, and which accounts for most familial mutations described?",
-    "back": "APP, PSEN1 and PSEN2 can harbor disease-causing variants. About 78% of the familial mutations described were in PSEN1. That percentage refers to familial mutations, not to all Alzheimer cases. Hazzard 8e, p. 897.",
+    "back": "APP (amyloid precursor protein), PSEN1 and PSEN2 can harbor disease-causing variants. About 78% of the familial mutations described were in PSEN1. That percentage refers to familial mutations, not to all Alzheimer cases. Hazzard 8e, p. 897.",
     "page": 897,
     "anchor": "hl-u1058",
     "questionIds": [
@@ -367,7 +367,7 @@
     "id": "ch59-lewy-pattern",
     "chapter": "59",
     "front": "Fluctuating alertness, formed visual hallucinations and spontaneous parkinsonism occur together. Which dementia pattern fits?",
-    "back": "Dementia with Lewy bodies. The combination is more informative than isolated forgetfulness. Ask about REM sleep behavior symptoms and examine the motor signs. Hazzard 8e, p. 908.",
+    "back": "Dementia with Lewy bodies. The combination is more informative than isolated forgetfulness. Ask about REM (rapid eye movement) sleep behavior symptoms and examine the motor signs. Hazzard 8e, p. 908.",
     "page": 908,
     "anchor": "hl-u884",
     "questionIds": [
@@ -422,7 +422,7 @@
     "id": "ch59-presymptomatic",
     "chapter": "59",
     "front": "Why does Down syndrome change the interpretation of Alzheimer biomarkers before cognitive symptoms appear?",
-    "back": "Trisomy 21 increases APP gene dosage and confers very high lifetime risk of Alzheimer pathology. The IWG framework distinguishes this presymptomatic situation from an otherwise healthy biomarker-positive individual at uncertain clinical risk. Hazzard 8e, p. 900.",
+    "back": "Trisomy 21 increases APP (amyloid precursor protein) gene dosage and confers very high lifetime risk of Alzheimer pathology. The IWG framework distinguishes this presymptomatic situation from an otherwise healthy biomarker-positive individual at uncertain clinical risk. Hazzard 8e, p. 900.",
     "page": 900,
     "anchor": "hl-u1137",
     "questionIds": [
@@ -449,7 +449,7 @@
     "id": "ch59-achei-benefit",
     "chapter": "59",
     "front": "What is a realistic treatment goal when starting a cholinesterase inhibitor for established Alzheimer dementia?",
-    "back": "Some patients improve, while many show no obvious improvement. Stabilization or slower symptomatic decline may still matter. These drugs have not been shown to prevent MCI from progressing to dementia. Hazzard 8e, p. 911.",
+    "back": "Some patients improve, while many show no obvious improvement. Stabilization or slower symptomatic decline may still matter. These drugs have not been shown to prevent MCI (mild cognitive impairment) from progressing to dementia. Hazzard 8e, p. 911.",
     "page": 911,
     "anchor": "hl-u1409",
     "questionIds": [
@@ -491,7 +491,7 @@
     "id": "ch59-memantine-stage",
     "chapter": "59",
     "front": "What symptomatic treatment is an option in moderate-to-severe Alzheimer disease when cholinesterase inhibition causes bradycardia or intolerable nausea?",
-    "back": "Memantine, an NMDA receptor antagonist, can be used as the initial agent in this situation. The evidence described for moderate-to-severe disease does not extend to isolated MCI. Hazzard 8e, p. 911.",
+    "back": "Memantine, an NMDA (N-methyl-D-aspartate) receptor antagonist, can be used as the initial agent in this situation. The evidence described for moderate-to-severe disease does not extend to isolated MCI (mild cognitive impairment). Hazzard 8e, p. 911.",
     "page": 911,
     "anchor": "hl-u1428",
     "questionIds": [
@@ -550,7 +550,7 @@
     "id": "ch59-sprint-mind",
     "chapter": "59",
     "front": "What cognitive outcome was reduced by the intensive blood-pressure strategy in SPRINT-MIND?",
-    "back": "Incident MCI was significantly reduced. The result does not establish a statistically significant reduction in probable dementia itself. Be specific about which outcome the trial measured. Hazzard 8e, p. 915.",
+    "back": "Incident MCI (mild cognitive impairment) was significantly reduced. The result does not establish a statistically significant reduction in probable dementia itself. Be specific about which outcome the trial measured. Hazzard 8e, p. 915.",
     "page": 915,
     "anchor": "hl-u1476",
     "questionIds": [
@@ -660,7 +660,7 @@
   {
     "id": "ch61-action-tremor",
     "chapter": "61",
-    "front": "Tremor is prominent while writing or lifting a spoon, with little tremor in a supported limb at rest. How does this contrast with typical PD?",
+    "front": "Tremor is prominent while writing or lifting a spoon, with little tremor in a supported limb at rest. How does this contrast with typical PD (Parkinson disease)?",
     "back": "Essential tremor usually appears with posture or action. PD tremor often begins asymmetrically at rest. Mixed patterns can occur. A beta blocker such as propranolol is an established option for limb essential tremor (AAN essential-tremor guideline). Hazzard 8e, p. 940.",
     "page": 940,
     "anchor": "hl-u761",
@@ -689,8 +689,8 @@
   {
     "id": "ch61-dat-spect",
     "chapter": "61",
-    "front": "What does low striatal uptake on a dopamine-transporter SPECT scan demonstrate?",
-    "back": "It supports loss of presynaptic nigrostriatal terminals and helps distinguish degenerative parkinsonism from essential tremor. It cannot by itself separate PD from MSA, PSP or dementia with Lewy bodies. Hazzard 8e, p. 941.",
+    "front": "What does low striatal uptake on a dopamine-transporter SPECT (single-photon emission computed tomography) scan demonstrate?",
+    "back": "It supports loss of presynaptic nigrostriatal terminals and helps distinguish degenerative parkinsonism from essential tremor. It cannot by itself separate PD (Parkinson disease) from MSA (multiple system atrophy), PSP (progressive supranuclear palsy) or dementia with Lewy bodies. Hazzard 8e, p. 941.",
     "page": 941,
     "anchor": "hl-u769",
     "questionIds": [
@@ -712,7 +712,7 @@
     "id": "ch61-atypical-signs",
     "chapter": "61",
     "front": "How do early falls with downgaze impairment differ from a markedly asymmetric rigid limb with apraxia?",
-    "back": "The first combination favors progressive supranuclear palsy. Corticobasal syndrome can cause asymmetric rigidity, dystonia, cortical sensory loss or an alien limb. Both patterns suggest an alternative to typical PD. Hazzard 8e, p. 943.",
+    "back": "The first combination favors progressive supranuclear palsy. Corticobasal syndrome can cause asymmetric rigidity, dystonia, cortical sensory loss or an alien limb. Both patterns suggest an alternative to typical PD (Parkinson disease). Hazzard 8e, p. 943.",
     "page": 943,
     "anchor": "hl-u816",
     "questionIds": [
@@ -723,7 +723,7 @@
   {
     "id": "ch61-nigral-pathology",
     "chapter": "61",
-    "front": "What lesions connect dopamine loss to the motor syndrome of PD?",
+    "front": "What lesions connect dopamine loss to the motor syndrome of PD (Parkinson disease)?",
     "back": "Dopaminergic neurons are lost in the substantia nigra pars compacta, and misfolded alpha-synuclein accumulates in Lewy bodies. Loss of nigrostriatal input impairs movement. Hazzard 8e, p. 938.",
     "page": 938,
     "anchor": "hl-u710",
@@ -745,7 +745,7 @@
   {
     "id": "ch61-exposure-risk",
     "chapter": "61",
-    "front": "How should manganese, smoking and caffeinated coffee be interpreted in studies of PD risk?",
+    "front": "How should manganese, smoking and caffeinated coffee be interpreted in studies of PD (Parkinson disease) risk?",
     "back": "Manganese and some other occupational exposures have been associated with increased risk; smoking and caffeinated coffee have inverse associations. These observations do not establish a protective prescription. Hazzard 8e, p. 937.",
     "page": 937,
     "anchor": "hl-u685",
@@ -756,7 +756,7 @@
   {
     "id": "ch61-atypical-prevalence",
     "chapter": "61",
-    "front": "What is the denominator in the estimate that PSP, MSA and corticobasal syndrome together occur at roughly 5–10%?",
+    "front": "What is the denominator in the estimate that PSP (progressive supranuclear palsy), MSA (multiple system atrophy) and corticobasal syndrome together occur at roughly 5–10%?",
     "back": "Their combined prevalence is roughly 5–10% of the prevalence of Parkinson disease. It is not the proportion of every cause of parkinsonism. Dementia with Lewy bodies is more common than these other atypical syndromes. Hazzard 8e, p. 938.",
     "page": 938,
     "anchor": "hl-u707",
@@ -817,7 +817,7 @@
     "id": "ch61-wearing-off",
     "chapter": "61",
     "front": "Levodopa works well, but stiffness reliably returns before the next tablet. What has changed, and how can coverage be extended?",
-    "back": "This is end-of-dose wearing-off. Shortening the interval or adding a COMT inhibitor can extend benefit. Entacapone increases levodopa exposure, so monitor for dyskinesia. Hazzard 8e, p. 945.",
+    "back": "This is end-of-dose wearing-off. Shortening the interval or adding a COMT (catechol-O-methyltransferase) inhibitor can extend benefit. Entacapone increases levodopa exposure, so monitor for dyskinesia. Hazzard 8e, p. 945.",
     "page": 945,
     "anchor": "hl-u891",
     "questionIds": [
@@ -865,7 +865,7 @@
   {
     "id": "ch61-depression",
     "chapter": "61",
-    "front": "Does low mood in PD automatically call for a lower levodopa dose?",
+    "front": "Does low mood in PD (Parkinson disease) automatically call for a lower levodopa dose?",
     "back": "No. Depression can be part of PD and can precede motor symptoms. Assess mood, functional effects and suicidality separately from dose-related hallucinations or drowsiness. Hazzard 8e, p. 947.",
     "page": 947,
     "anchor": "hl-u969",
@@ -877,8 +877,8 @@
   {
     "id": "ch61-rem-dreams",
     "chapter": "61",
-    "front": "Why can vivid dream enactment injure a bed partner in PD?",
-    "back": "REM sleep behavior disorder involves loss of normal REM muscle atonia, allowing dream-related movement. Make the sleep environment safe. The chapter discusses melatonin and clonazepam for troublesome episodes. Hazzard 8e, p. 947.",
+    "front": "Why can vivid dream enactment injure a bed partner in PD (Parkinson disease)?",
+    "back": "REM (Rapid eye movement) sleep behavior disorder involves loss of normal REM muscle atonia, allowing dream-related movement. Make the sleep environment safe. The chapter discusses melatonin and clonazepam for troublesome episodes. Hazzard 8e, p. 947.",
     "page": 947,
     "anchor": "hl-u997",
     "questionIds": [
@@ -888,7 +888,7 @@
   {
     "id": "ch61-constipation",
     "chapter": "61",
-    "front": "Is longstanding constipation in PD simply a consequence of reduced mobility?",
+    "front": "Is longstanding constipation in PD (Parkinson disease) simply a consequence of reduced mobility?",
     "back": "It can reflect autonomic involvement and may precede motor diagnosis. Review contributing medicines, especially anticholinergics, as well as the person’s activity and bowel regimen. Hazzard 8e, p. 948.",
     "page": 948,
     "anchor": "hl-u1031",
@@ -899,7 +899,7 @@
   {
     "id": "ch61-dbs-selection",
     "chapter": "61",
-    "front": "Which PD features identify a better candidate for deep brain stimulation?",
+    "front": "Which PD (Parkinson disease) features identify a better candidate for deep brain stimulation?",
     "back": "Disabling levodopa-responsive fluctuations or dyskinesia and medication-refractory tremor may improve. Axial symptoms unresponsive to levodopa usually persist. Prominent cognitive or psychiatric difficulties reduce suitability. Hazzard 8e, p. 949.",
     "page": 949,
     "anchor": "hl-u1055",
@@ -911,7 +911,7 @@
   {
     "id": "ch61-dbs-target",
     "chapter": "61",
-    "front": "Where is stimulation delivered in PD, and what improvement is sought?",
+    "front": "Where is stimulation delivered in PD (Parkinson disease), and what improvement is sought?",
     "back": "The electrode targets the subthalamic nucleus or internal globus pallidus. Stimulation can reduce disabling off time or dyskinesia in appropriately selected patients. Hazzard 8e, p. 949.",
     "page": 949,
     "anchor": "hl-u1052",
@@ -1017,7 +1017,7 @@
     "id": "ch22-clonazepam-review",
     "chapter": "22",
     "front": "In an older patient taking several psychoactive medicines with falls, why review clonazepam even if a shorter-acting sedative is available?",
-    "back": "Benzodiazepines can impair cognition and balance, and shorter-acting agents can also cause fall-related injury. Review the indication and dependence before planning a taper. AGS Beers 2023, Table 2. Hazzard 8e, p. 303.",
+    "back": "Benzodiazepines can impair cognition and balance, and shorter-acting agents can also cause fall-related injury. Review the indication and dependence before planning a taper. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 303.",
     "page": 303,
     "anchor": "hl-u100",
     "questionIds": [
@@ -1033,7 +1033,7 @@
     "id": "ch22-anticoagulant-initiation",
     "chapter": "22",
     "front": "Which oral anticoagulant class is generally preferred when initiating stroke prevention in eligible older patients with nonvalvular atrial fibrillation?",
-    "back": "A direct oral anticoagulant. Kidney function, bleeding risk and contraindications guide the specific choice. The 2023 Beers advice addresses starting therapy for AF or VTE. Continuing well-controlled warfarin raises a different decision. AGS Beers 2023, Table 2. Hazzard 8e, p. 1202.\nCurrent practice (not the book): For long-term nonvalvular AF or VTE treatment, Beers advises choosing a safer anticoagulant over rivaroxaban. Use caution with dabigatran when another DOAC is suitable. AGS Beers Criteria, 2023, Box 1 and Tables 2 and 4.",
+    "back": "A direct oral anticoagulant. Kidney function, bleeding risk and contraindications guide the specific choice. The 2023 Beers advice addresses starting therapy for AF or VTE. Continuing well-controlled warfarin raises a different decision. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1202.\nCurrent practice (not the book): For long-term nonvalvular AF or VTE treatment, Beers advises choosing a safer anticoagulant over rivaroxaban. Use caution with dabigatran when another DOAC is suitable. AGS Beers Criteria, 2023, Box 1 and Tables 2 and 4.",
     "page": 1202,
     "anchor": "hl-u302",
     "questionIds": [
@@ -1049,7 +1049,7 @@
     "id": "ch22-clonidine",
     "chapter": "22",
     "front": "Which centrally acting antihypertensive deserves review in an older patient with dizziness, bradycardia or near-syncope?",
-    "back": "Clonidine. Central alpha agonists can cause CNS effects, bradycardia and orthostatic hypotension. The Beers recommendation is to avoid clonidine as first-line hypertension treatment. AGS Beers 2023, Table 2. Hazzard 8e, p. 1225.",
+    "back": "Clonidine. Central alpha agonists can cause CNS effects, bradycardia and orthostatic hypotension. The Beers recommendation is to avoid clonidine as first-line hypertension treatment. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1225.",
     "page": 1225,
     "anchor": "hl-u190",
     "questionIds": [
@@ -1065,7 +1065,7 @@
     "id": "ch22-antipsychotic-indication",
     "chapter": "22",
     "front": "Why does the antipsychotic caution for behavioral symptoms of dementia not automatically apply to treatment of bipolar disorder?",
-    "back": "Bipolar disorder is an established indication for certain antipsychotics. For dementia-related behavioral symptoms, assess triggers and try non-drug measures first unless harm warrants treatment. The indication changes the benefit–risk balance. AGS Beers 2023, Table 2. Hazzard 8e, p. 1027.",
+    "back": "Bipolar disorder is an established indication for certain antipsychotics. For dementia-related behavioral symptoms, assess triggers and try non-drug measures first unless harm warrants treatment. The indication changes the benefit–risk balance. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1027.",
     "page": 1027,
     "anchor": "hl-u261",
     "questionIds": [
@@ -1081,7 +1081,7 @@
     "id": "ch22-ppi-maintenance",
     "chapter": "22",
     "front": "Is eight weeks a universal stopping point for proton-pump inhibitors?",
-    "back": "No. Reassess the indication. Severe erosive esophagitis and other high-risk indications can justify maintenance. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS Beers 2023, Table 2. Hazzard 8e, p. 1320.",
+    "back": "No. Reassess the indication. Severe erosive esophagitis and other high-risk indications can justify maintenance. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
     "page": 1320,
     "anchor": "hl-u174",
     "questionIds": [
@@ -1201,7 +1201,7 @@
     "id": "ch1-longevity-genes",
     "chapter": "1",
     "front": "Which three candidate gene regions were enriched among long-lived people in the studies described in the chapter?",
-    "back": "FOXO3A, APOE and SIRT3. KITLG was the exception among the exam choices. An association with longevity does not show that a variant slows aging. Hazzard 8e, p. 19.",
+    "back": "FOXO3A, APOE (Apolipoprotein E) and SIRT3. KITLG was the exception among the exam choices. An association with longevity does not show that a variant slows aging. Hazzard 8e, p. 19.",
     "page": 19,
     "anchor": "hl-u508",
     "questionIds": [
@@ -1212,7 +1212,7 @@
     "id": "ch1-replicated-longevity",
     "chapter": "1",
     "front": "Which candidate longevity association replicated most consistently, and why might it influence lifespan?",
-    "back": "APOE variants replicated across multiple studies. Their effects on cardiovascular and Alzheimer disease risk can influence age at death. FOXO3A participates in insulin/IGF signaling and SIRT3 regulates mitochondrial metabolism. Hazzard 8e, p. 19.",
+    "back": "APOE (Apolipoprotein E) variants replicated across multiple studies. Their effects on cardiovascular and Alzheimer disease risk can influence age at death. FOXO3A participates in insulin/IGF (insulin/insulin-like growth factor) signaling and SIRT3 regulates mitochondrial metabolism. Hazzard 8e, p. 19.",
     "page": 19,
     "anchor": "hl-u513",
     "questionIds": [
@@ -1258,7 +1258,7 @@
   {
     "id": "ch58-cam-pattern",
     "chapter": "58",
-    "front": "Which CAM pattern identifies delirium, including in a patient with established dementia?",
+    "front": "Which CAM (Confusion Assessment Method) pattern identifies delirium, including in a patient with established dementia?",
     "back": "Acute change or fluctuation and inattention must accompany either disorganized thinking or altered arousal. Drowsiness alternating with agitation and failure of an attention task can satisfy the criteria despite retained orientation. Hazzard 8e, p. 884.",
     "page": 884,
     "anchor": "exam-mcq-db4fae1b49abb4c1cb9d0127",
@@ -1271,7 +1271,7 @@
   {
     "id": "ch58-missing-baseline",
     "chapter": "58",
-    "front": "A drowsy patient is disoriented after hip fracture and fails months backward. What prevents completing CAM?",
+    "front": "A drowsy patient is disoriented after hip fracture and fails months backward. What prevents completing CAM (Confusion Assessment Method)?",
     "back": "The missing information is whether these findings began acutely or fluctuated. Ask family or ward staff for the previous state. A failed cognitive screen gives a reason to assess further. Hazzard 8e, p. 884.",
     "page": 884,
     "anchor": "exam-mcq-8c8695c6e0e9292f086c2501",
@@ -1282,7 +1282,7 @@
   {
     "id": "ch58-ub2-sequence",
     "chapter": "58",
-    "front": "Which two errors can trigger the next stage of the Ultra-Brief CAM?",
+    "front": "Which two errors can trigger the next stage of the Ultra-Brief CAM (Confusion Assessment Method)?",
     "back": "Ask the weekday and months backward. An error on either item makes UB-2 positive and prompts the 3D-CAM assessment. The screen alone does not diagnose delirium. Hazzard 8e, p. 884.",
     "page": 884,
     "anchor": "exam-mcq-e0b0fade0816cdb5edd41071",
@@ -1306,7 +1306,7 @@
   {
     "id": "ch58-lucid-cam",
     "chapter": "58",
-    "front": "How can a morning short CAM be negative when 4AT and UB-2 are positive?",
+    "front": "How can a morning short CAM (Confusion Assessment Method) be negative when 4AT and UB-2 are positive?",
     "back": "Seven correct months backward support preserved attention at that visit. Fluctuation still scores on 4AT, and a wrong weekday makes UB-2 positive. Repeat the clinical evaluation if the syndrome fluctuates. Hazzard 8e, p. 884.",
     "page": 884,
     "anchor": "exam-mcq-e0b0fade0816cdb5edd41071",
@@ -1703,7 +1703,7 @@
   {
     "id": "ch99-healthy-ada2020",
     "chapter": "99",
-    "front": "In ADA 2020, what fasting glucose, A1C and blood-pressure targets fit an independent older adult with intact cognition and few chronic conditions?",
+    "front": "In ADA (American Diabetes Association) 2020, what fasting glucose, A1C and blood-pressure targets fit an independent older adult with intact cognition and few chronic conditions?",
     "back": "Fasting 90–130 mg/dL, A1C below 7.5% and BP below 140/90 mmHg. A fasting ceiling of 150 is the healthy group's bedtime ceiling. ADA 2020 Table 12.1 supplies the BP value and Hazzard Table 99-6 supplies the parallel fasting and A1C targets. Hazzard 8e, p. 1571.",
     "page": 1571,
     "anchor": "diabetes-targets",
@@ -1716,7 +1716,7 @@
     "id": "ch99-poor-health",
     "chapter": "99",
     "front": "What A1C ceiling and fasting range does Table 99-6 give a nursing-home resident with advanced dementia who takes a glucose-lowering drug with low hypoglycemia risk?",
-    "back": "Hazzard’s table gives A1C below 8.5% and fasting glucose 100–180 mg/dL for this exam scenario. For current care in very complex or poor health, avoid relying on A1C: use glucose patterns and symptoms to avoid hypoglycemia and symptomatic hyperglycemia. Hazzard 8e, p. 1571; ADA 2026, Table 13.2.",
+    "back": "Hazzard’s table gives A1C below 8.5% and fasting glucose 100–180 mg/dL for this exam scenario. For current care in very complex or poor health, avoid relying on A1C: use glucose patterns and symptoms to avoid hypoglycemia and symptomatic hyperglycemia. Hazzard 8e, p. 1571; ADA (American Diabetes Association) 2026, Table 13.2.",
     "page": 1571,
     "anchor": "diabetes-targets",
     "questionIds": [
@@ -1772,7 +1772,7 @@
     "id": "ch99-screening",
     "chapter": "99",
     "front": "How does prediabetes change the screening interval after age 65?",
-    "back": "Consider yearly testing for prediabetes or high risk, including overweight, inactivity, hypertension or CVD. Lower-risk older adults may be retested in two to three years. Age 65 is not a stopping rule. Hazzard 8e, p. 1561.",
+    "back": "Consider yearly testing for prediabetes or high risk, including overweight, inactivity, hypertension or CVD (cardiovascular disease). Lower-risk older adults may be retested in two to three years. Age 65 is not a stopping rule. Hazzard 8e, p. 1561.",
     "page": 1561,
     "anchor": "diabetes-screening",
     "questionIds": [
@@ -1806,7 +1806,7 @@
   {
     "id": "ch99-dpp",
     "chapter": "99",
-    "front": "For a patient over 65 with prediabetes, what did the DPP show about lifestyle, metformin and the amount of weight loss needed?",
+    "front": "For a patient over 65 with prediabetes, what did the DPP (Diabetes Prevention Program) show about lifestyle, metformin and the amount of weight loss needed?",
     "back": "Lifestyle intervention was more effective than metformin in the older group. In participants over 60, progression fell by more than 70% versus control during three years with about 5%–7% weight loss. An advantage persisted in long follow-up. Hazzard 8e, p. 1566.",
     "page": 1566,
     "anchor": "diabetes-dpp-followup",
@@ -1831,7 +1831,7 @@
     "id": "ch99-cognitive-interval",
     "chapter": "99",
     "front": "When should an older adult with diabetes receive repeat cognitive screening after a normal versus borderline initial result in Hazzard?",
-    "back": "Hazzard gives two to three years after a normal screen and annual follow-up after a borderline screen. A positive screen warrants diagnostic assessment. In current care, ADA recommends screening initially and annually from age 65, with additional assessment when needed. Hazzard 8e, p. 1568; ADA 2026, recommendation 13.3.",
+    "back": "Hazzard gives two to three years after a normal screen and annual follow-up after a borderline screen. A positive screen warrants diagnostic assessment. In current care, ADA (American Diabetes Association) recommends screening initially and annually from age 65, with additional assessment when needed. Hazzard 8e, p. 1568; ADA 2026, recommendation 13.3.",
     "page": 1568,
     "anchor": "diabetes-cognitive-screen",
     "questionIds": [
@@ -1891,7 +1891,7 @@
     "id": "ch99-metformin-boundary",
     "chapter": "99",
     "front": "Does A1C 7% justify continuing metformin at eGFR 18? What changes at a stable eGFR of 32?",
-    "back": "Stop metformin below eGFR 30 mL/min/1.73 m² because it can accumulate. At 32, review the dose, monitor kidney function and assess acute illness or hypoperfusion. A1C cannot establish renal safety. Hazzard 8e, p. 1577.\nCurrent practice (not the book): The FDA advises against starting metformin at eGFR 30–45. For a patient already taking it, reassess benefits and risks when eGFR falls below 45, and discontinue below 30 mL/min/1.73 m². The ADA/KDIGO consensus recommends limiting ongoing treatment to 1,000 mg/day at eGFR 30–44. FDA, 2016; ADA/KDIGO, 2022.",
+    "back": "Stop metformin below eGFR 30 mL/min/1.73 m² because it can accumulate. At 32, review the dose, monitor kidney function and assess acute illness or hypoperfusion. A1C cannot establish renal safety. Hazzard 8e, p. 1577.\nCurrent practice (not the book): The FDA advises against starting metformin at eGFR 30–45. For a patient already taking it, reassess benefits and risks when eGFR falls below 45, and discontinue below 30 mL/min/1.73 m². The ADA (American Diabetes Association)/KDIGO consensus recommends limiting ongoing treatment to 1,000 mg/day at eGFR 30–44. FDA, 2016; ADA/KDIGO, 2022.",
     "page": 1577,
     "anchor": "diabetes-metformin-table",
     "questionIds": [
@@ -1933,7 +1933,7 @@
   {
     "id": "ch99-glp1-endpoint",
     "chapter": "99",
-    "front": "Which endpoint did Hazzard attribute to selected GLP-1 agonists in the question that also offered SGLT2 kidney protection?",
+    "front": "Which endpoint did Hazzard attribute to selected GLP-1 (glucagon-like peptide-1) agonists in the question that also offered SGLT2 kidney protection?",
     "back": "Liraglutide, semaglutide and dulaglutide reduced cardiovascular events. That endpoint differs from a general claim of heart-failure symptom relief. SGLT2 inhibition slows CKD progression. Hazzard 8e, p. 1577.\nCurrent practice (not the book): In FLOW, semaglutide reduced major kidney outcomes in adults with type 2 diabetes and CKD. STEP-HFpEF found improved symptoms and physical function in people with obesity-related HFpEF. These are population- and drug-specific findings. FLOW, 2024; STEP-HFpEF, 2023 and 2024.",
     "page": 1577,
     "anchor": "diabetes-glp1-table",
@@ -1958,7 +1958,7 @@
     "id": "ch99-sglt2-adverse",
     "chapter": "99",
     "front": "Which adverse effects distinguish SGLT2 inhibitors from the hypomagnesemia distractor?",
-    "back": "Genital mycosis, polyuria, volume depletion or orthostatic hypotension and rare DKA fit. Acute renal dysfunction may accompany poor perfusion despite long-term kidney protection. Hazzard 8e, p. 1578.",
+    "back": "Genital mycosis, polyuria, volume depletion or orthostatic hypotension and rare DKA (diabetic ketoacidosis) fit. Acute renal dysfunction may accompany poor perfusion despite long-term kidney protection. Hazzard 8e, p. 1578.",
     "page": 1578,
     "anchor": "diabetes-sglt2-table",
     "questionIds": [
@@ -2038,7 +2038,7 @@
   {
     "id": "ch99-small-prandial-doses",
     "chapter": "99",
-    "front": "How can ADA 2022 simplify a regimen of basal insulin plus 6 units of rapid insulin before each meal?",
+    "front": "How can ADA (American Diabetes Association) 2022 simplify a regimen of basal insulin plus 6 units of rapid insulin before each meal?",
     "back": "Figure 13.1 permits stopping prandial doses of 10 units or less and adding a suitable noninsulin agent while monitoring. Hazzard describes the joint use of basal insulin and daytime noninsulin therapy. Hazzard 8e, p. 1582.",
     "page": 1582,
     "anchor": "diabetes-regimen-simplification",
@@ -2061,7 +2061,7 @@
   {
     "id": "ch99-dka-hhs",
     "chapter": "99",
-    "front": "Which mechanism distinguishes DKA from HHS when both cause dehydration and altered consciousness?",
+    "front": "Which mechanism distinguishes DKA (diabetic ketoacidosis) from HHS when both cause dehydration and altered consciousness?",
     "back": "Severe insulin deficiency causes lipolysis and ketoacid production in DKA. HHS features extreme osmotic water loss and renal dysfunction with little ketosis. Marked ketonemia helps distinguish DKA from lactate accumulation in a low-flow illness. Hazzard 8e, p. 1585.",
     "page": 1585,
     "anchor": "diabetes-ketoacidosis",
@@ -2130,7 +2130,7 @@
     "id": "ch46-norton-domains",
     "chapter": "46",
     "front": "Which five observations make up the Norton pressure-ulcer risk scale, and what does a lower score mean?",
-    "back": "Physical condition, mental condition, activity, mobility and incontinence. Lower scores mean greater risk. Distinguish walking or getting out of bed from the ability to change position. The page covers risk-directed action. AHRQ’s Norton form, Tool 3E, supplies the five items. (p. 683)",
+    "back": "Physical condition, mental condition, activity, mobility and incontinence. Lower scores mean greater risk. Distinguish walking or getting out of bed from the ability to change position. The page covers risk-directed action. AHRQ (Agency for Healthcare Research and Quality)’s Norton form, Tool 3E, supplies the five items. (p. 683)",
     "page": 683,
     "anchor": "topic46-norton",
     "questionIds": [
@@ -2573,7 +2573,7 @@
   {
     "id": "ch76-arni",
     "chapter": "76",
-    "front": "When replacing an ACE inhibitor in HFrEF, how did sacubitril/valsartan compare with enalapril, and when can it start?",
+    "front": "When replacing an ACE (angiotensin-converting enzyme) inhibitor in HFrEF, how did sacubitril/valsartan compare with enalapril, and when can it start?",
     "back": "It reduced cardiovascular death or HF hospitalization, with less renal impairment and severe hyperkalemia but more hypotension in PARADIGM-HF. Wait at least 36 hours after the last ACE inhibitor dose. Hazzard 8e, p. 1180.",
     "page": 1180,
     "anchor": "exam-p1180-mcq-65f1b2348078e99a77093d23",
@@ -2606,7 +2606,7 @@
   {
     "id": "ch76-mra-discharge",
     "chapter": "76",
-    "front": "After an HFrEF admission, what must be checked before starting spironolactone, and does the drug require a fixed four-cup daily fluid limit?",
+    "front": "After an HFrEF admission, what must be checked before starting spironolactone, and does the drug require a fixed 960-mL (four-cup) daily fluid limit?",
     "back": "Check eGFR and potassium before treatment and during titration. Guideline thresholds for initiation are eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L. Tailor fluid intake to congestion and sodium rather than a fixed cup count. See also Table 76-8, p. 1177, and AHA/ACC/HFSA 2022, §7.3.3. Hazzard 8e, p. 1181.",
     "page": 1181,
     "anchor": "exam-p1181-mcq-777d91eb7840ca302219d066",
@@ -2641,7 +2641,7 @@
     "id": "ch76-hfp-dig",
     "chapter": "76",
     "front": "Does an early signal for fewer HF admissions make digoxin routine therapy for HFpEF?",
-    "back": "No. The ancillary DIG trial showed no survival benefit and the complete follow-up did not demonstrate a significant HF admission reduction. Adjunctive rate control in AF is a separate indication. Hazzard 8e, p. 1188.",
+    "back": "No. The ancillary DIG (Digitalis Investigation Group) trial showed no survival benefit and the complete follow-up did not demonstrate a significant HF admission reduction. Adjunctive rate control in AF is a separate indication. Hazzard 8e, p. 1188.",
     "page": 1188,
     "anchor": "ch76-hfpef-digoxin",
     "questionIds": [
@@ -2664,7 +2664,7 @@
     "id": "ch76-crt",
     "chapter": "76",
     "front": "Which patient has the clearest standard indication for resynchronization therapy?",
-    "back": "A patient with persistent NYHA II, III or ambulatory IV symptoms despite therapy, EF at or below 35%, sinus rhythm, LBBB and QRS at least 150 ms. CRT synchronizes ventricular contraction. A low EF alone is insufficient. Hazzard 8e, p. 1184.",
+    "back": "A patient with persistent NYHA (New York Heart Association) II, III or ambulatory IV symptoms despite therapy, EF at or below 35%, sinus rhythm, LBBB and QRS at least 150 ms. CRT (cardiac resynchronization therapy) synchronizes ventricular contraction. A low EF alone is insufficient. Hazzard 8e, p. 1184.",
     "page": 1184,
     "anchor": "exam-p1184-mcq-61c1dacfc6182349c975f40d",
     "questionIds": [
@@ -2676,7 +2676,7 @@
     "id": "ch76-lvad",
     "chapter": "76",
     "front": "What intervention can improve quality of life and survival in selected patients with advanced systolic HF, repeated admissions and no electrical dyssynchrony?",
-    "back": "A durable LVAD supplies forward flow and can be destination therapy. Comorbidity, function, ability to manage the device, family support and patient goals determine whether evaluation leads to implantation. Hazzard 8e, p. 1189.",
+    "back": "A durable LVAD (left ventricular assist device) supplies forward flow and can be destination therapy. Comorbidity, function, ability to manage the device, family support and patient goals determine whether evaluation leads to implantation. Hazzard 8e, p. 1189.",
     "page": 1189,
     "anchor": "exam-p1189-mcq-78efef2ee60d19f031350bbc",
     "questionIds": [
@@ -2698,7 +2698,7 @@
   {
     "id": "ch65-phq-severity",
     "chapter": "65",
-    "front": "A patient has a PHQ-9 of 11. What does it measure, and what should happen next?",
+    "front": "A patient has a PHQ-9 (Patient Health Questionnaire-9) of 11. What does it measure, and what should happen next?",
     "back": "The total measures the burden of symptoms over two weeks. A result of 10 or more calls for clinical evaluation for major depression. Check core symptoms, functional impairment and safety, and use a repeat measure to track change. Hazzard 8e, p. 1012.",
     "page": 1012,
     "anchor": "ch65-phq-score",
@@ -2709,7 +2709,7 @@
   {
     "id": "ch65-phq-frequency",
     "chapter": "65",
-    "front": "A PHQ-9 shows reduced interest, fatigue and poor appetite on several days, item 9 zero, and marked functional difficulty. How many symptoms qualify for the diagnostic algorithm?",
+    "front": "A PHQ-9 (Patient Health Questionnaire-9) shows reduced interest, fatigue and poor appetite on several days, item 9 zero, and marked functional difficulty. How many symptoms qualify for the diagnostic algorithm?",
     "back": "Zero. The total is 3. Items 1–8 count toward the diagnosis at a frequency of more than half the days or nearly every day. Functional impairment calls for assessment even with a minimal score. Hazzard 8e, p. 1011.",
     "page": 1011,
     "anchor": "exam-p1011-mcq-92a6c079601ca0714a4342c5",
@@ -2754,7 +2754,7 @@
   {
     "id": "ch65-subthreshold",
     "chapter": "65",
-    "front": "A woman with mild dementia is tearful about losing her family role, still enjoys visits and declines medication. Her PHQ-9 is 5. How would you respond?",
+    "front": "A woman with mild dementia is tearful about losing her family role, still enjoys visits and declines medication. Her PHQ-9 (Patient Health Questionnaire-9) is 5. How would you respond?",
     "back": "Explore the loss, support valued activity and arrange reassessment. Routine antidepressant treatment has no demonstrated benefit for subsyndromal illness. Include her preferences and assess safety. Hazzard 8e, p. 1012.",
     "page": 1012,
     "anchor": "exam-p1012-mcq-2375b0f8bb50a6874cdcb40d",
@@ -2849,7 +2849,7 @@
   {
     "id": "ch65-ect-outcomes",
     "chapter": "65",
-    "front": "A family asks whether remission is likely after ECT for severe late-life depression. How do response, remission and maintenance differ?",
+    "front": "A family asks whether remission is likely after ECT (electroconvulsive therapy) for severe late-life depression. How do response, remission and maintenance differ?",
     "back": "Most trials cited reported response above 80% and remission above 60%. Improvement can fade, so assess for relapse and arrange continuation treatment when needed. Older adults often respond particularly well. Hazzard 8e, p. 1014.",
     "page": 1014,
     "anchor": "exam-p1014-mcq-c58814aafe2a948f65c12bd7",
@@ -3337,7 +3337,7 @@
     "id": "ch83-dual-blockade",
     "chapter": "83",
     "front": "In CKD with hypertension and albuminuria, what treatment addresses both blood pressure and urinary protein loss?",
-    "back": "Use an ACE inhibitor or an ARB. Combining both increases complications. Albuminuria helps guide the choice of agent. Hazzard 8e, p. 1279.",
+    "back": "Use an ACE inhibitor or an ARB (angiotensin receptor blockers). Combining both increases complications. Albuminuria helps guide the choice of agent. Hazzard 8e, p. 1279.",
     "page": 1279,
     "anchor": "ch83-ras-blockade",
     "questionIds": [
@@ -3349,7 +3349,7 @@
     "id": "ch83-phosphate-control",
     "chapter": "83",
     "front": "A patient with CKD remains hyperphosphatemic on a low-phosphate diet. What targets absorption of dietary phosphate?",
-    "back": "An oral phosphate binder such as calcium acetate or sevelamer lowers the amount absorbed. Correct vitamin D deficiency and assess persistent PTH elevation separately. Hazzard 8e, p. 1280.\nCurrent practice (not the book): In adults with CKD G3a–G5D receiving phosphate-lowering treatment, KDIGO suggests restricting the dose of calcium-based binders. Use serial calcium, phosphate and PTH measurements to guide selection. KDIGO CKD–MBD guideline, 2017, recommendation 4.1.6.",
+    "back": "An oral phosphate binder such as calcium acetate or sevelamer lowers the amount absorbed. Correct vitamin D deficiency and assess persistent PTH (parathyroid hormone) elevation separately. Hazzard 8e, p. 1280.\nCurrent practice (not the book): In adults with CKD G3a–G5D receiving phosphate-lowering treatment, KDIGO suggests restricting the dose of calcium-based binders. Use serial calcium, phosphate and PTH measurements to guide selection. KDIGO CKD–MBD guideline, 2017, recommendation 4.1.6.",
     "page": 1280,
     "anchor": "ch83-phosphate-binders",
     "questionIds": [
@@ -3361,7 +3361,7 @@
     "id": "ch83-stable-renal-stenosis",
     "chapter": "83",
     "front": "Which treatment is the starting point for stable unilateral atherosclerotic renal artery stenosis?",
-    "back": "Medical management of hypertension and vascular risk. In CORAL, routine revascularization did not improve overall outcomes. A renin ratio that favors response does not guarantee benefit. Hazzard 8e, p. 1289.",
+    "back": "Medical management of hypertension and vascular risk. In CORAL (Cardiovascular Outcomes in Renal Atherosclerotic Lesions), routine revascularization did not improve overall outcomes. A renin ratio that favors response does not guarantee benefit. Hazzard 8e, p. 1289.",
     "page": 1289,
     "anchor": "ch83-stenting",
     "questionIds": [
@@ -3421,7 +3421,7 @@
     "id": "ch62-mca-hemisphere",
     "chapter": "62",
     "readChapter": "62",
-    "front": "A right-handed patient has left weakness and ignores the left half of a meal. How would a comparable dominant-hemisphere MCA infarct differ?",
+    "front": "A right-handed patient has left weakness and ignores the left half of a meal. How would a comparable dominant-hemisphere MCA (middle cerebral artery) infarct differ?",
     "back": "Right MCA injury can impair attention to the left. A dominant left MCA infarct can impair language and cause right weakness. A visual field defect may occur with injury on either side. Hazzard 8e, p. 958.",
     "page": 958,
     "anchor": "ch62-mca-attention",
@@ -3436,7 +3436,7 @@
     "chapter": "62",
     "readChapter": "62",
     "front": "Which artery links leg-predominant weakness, reduced initiative and new urinary incontinence?",
-    "back": "The ACA supplies medial frontal cortex, including the leg motor area and circuits involved in initiation and continence. Bilateral injury can weaken both legs. Hazzard 8e, p. 958.",
+    "back": "The ACA (Anterior cerebral artery) supplies medial frontal cortex, including the leg motor area and circuits involved in initiation and continence. Bilateral injury can weaken both legs. Hazzard 8e, p. 958.",
     "page": 958,
     "anchor": "exam-p958-mcq-87d97d9a7a60602c31a10797",
     "questionIds": [
@@ -3461,7 +3461,7 @@
     "chapter": "62",
     "readChapter": "62",
     "front": "A stroke survivor follows commands, produces only a few effortful words and cannot repeat a sentence. Which aphasia is most likely?",
-    "back": "Broca-type nonfluent aphasia. Poor repetition with fluent output and good comprehension would favor conduction aphasia. Stroke Rehabilitation Clinician Handbook 2020, pp. 11–14. Related MCA territory in Hazzard 8e, p. 958.",
+    "back": "Broca-type nonfluent aphasia. Poor repetition with fluent output and good comprehension would favor conduction aphasia. Stroke Rehabilitation Clinician Handbook 2020, pp. 11–14. Related MCA (middle cerebral artery) territory in Hazzard 8e, p. 958.",
     "page": 958,
     "anchor": "ch62-aphasia",
     "questionIds": [
@@ -3510,7 +3510,7 @@
     "chapter": "62",
     "readChapter": "62",
     "front": "Which mechanism should repeated spontaneous lobar hemorrhages in an older adult suggest?",
-    "back": "CAA weakens small cortical and leptomeningeal vessels. Multiple lobar microbleeds support it. Deep putaminal, thalamic, pontine or cerebellar hemorrhage more often reflects hypertensive arteriopathy. Hazzard 8e, pp. 975–976.",
+    "back": "CAA (cerebral amyloid angiopathy) weakens small cortical and leptomeningeal vessels. Multiple lobar microbleeds support it. Deep putaminal, thalamic, pontine or cerebellar hemorrhage more often reflects hypertensive arteriopathy. Hazzard 8e, pp. 975–976.",
     "page": 976,
     "anchor": "ch62-caa",
     "questionIds": [
@@ -3533,7 +3533,7 @@
     "id": "ch62-delayed-hydrocephalus",
     "chapter": "62",
     "readChapter": "62",
-    "front": "Two weeks after SAH, gait, bladder control and cognition deteriorate. What complication links the findings?",
+    "front": "Two weeks after SAH (subarachnoid hemorrhage), gait, bladder control and cognition deteriorate. What complication links the findings?",
     "back": "Delayed communicating hydrocephalus. Compare ventricular size with earlier imaging. In an appropriate communicating pattern, temporary drainage can help assess response before permanent diversion. Hazzard 8e, p. 978. NICE NG228, recommendations 1.3.3–1.3.5.",
     "page": 978,
     "anchor": "exam-p978-mcq-452a5972839367e2dbab3541",
@@ -3985,7 +3985,7 @@
   {
     "id": "ch42-clinical-frailty-scale",
     "chapter": "42",
-    "front": "How does help with bathing and shoes plus all outside errands affect the CFS grade? What else must you ask a wheelchair user?",
+    "front": "How does help with bathing and shoes plus all outside errands affect the CFS (Clinical Frailty Scale) grade? What else must you ask a wheelchair user?",
     "back": "Help with both basic and instrumental activities fits CFS 6. For CFS 7 assess whether the person depends completely on others for personal care. Wheelchair use alone gives insufficient information. Hazzard 8e, p. 621.",
     "page": 621,
     "anchor": "exam-p621-mcq-9f480bcc831187d54db7aa64",
@@ -4097,7 +4097,7 @@
   {
     "id": "ch74-clopidogrel-nstemi",
     "chapter": "74",
-    "front": "Which addition to aspirin after NSTEMI reduced cardiovascular death, MI or stroke, and why does it help?",
+    "front": "Which addition to aspirin after NSTEMI (non-ST–segment elevation MI) reduced cardiovascular death, MI or stroke, and why does it help?",
     "back": "Clopidogrel blocks platelet P2Y12 signaling, complementing aspirin. In CURE the relative reduction in the composite outcome was about 20%. Hazzard 8e, p. 1140.",
     "page": 1140,
     "anchor": "exam-p1140-mcq-50a8d3094541c315ba9859cf",
@@ -4120,7 +4120,7 @@
   {
     "id": "ch74-pci-drugs",
     "chapter": "74",
-    "front": "For an 85-year-old undergoing PCI during acute MI, what roles must the antithrombotic regimen cover?",
+    "front": "For an 85-year-old undergoing PCI (percutaneous coronary intervention) during acute MI, what roles must the antithrombotic regimen cover?",
     "back": "Aspirin and a P2Y12 inhibitor limit platelet aggregation, and a parenteral anticoagulant limits clot propagation. Examples include heparin with ticagrelor or enoxaparin with clopidogrel, each with aspirin. Hazzard 8e, p. 1140.",
     "page": 1140,
     "anchor": "exam-p1140-mcq-92fb4b43790e0815a2591e91",
@@ -4131,7 +4131,7 @@
   {
     "id": "ch74-discharge-ramipril",
     "chapter": "74",
-    "front": "After NSTEMI and stenting, EF is 45%, pulse 58 and BP 116/80. With DAPT and a statin already prescribed, which addition addresses ventricular dysfunction without further rate slowing?",
+    "front": "After NSTEMI (non-ST–segment elevation MI) and stenting, EF (ejection fraction) is 45%, pulse 58 and BP 116/80. With DAPT (dual antiplatelet therapy) and a statin already prescribed, which addition addresses ventricular dysfunction without further rate slowing?",
     "back": "Ramipril, with blood pressure, potassium and creatinine follow-up. The low resting rate argues against adding a beta blocker immediately. Related Hazzard 8e, p. 1143.",
     "page": 1143,
     "anchor": "ch74-postmi-ace",
@@ -4178,7 +4178,7 @@
     "id": "ch81-ics-bone",
     "chapter": "81",
     "front": "Which systemic adverse effect matters when an older adult uses high-dose inhaled fluticasone for years?",
-    "back": "Accelerated bone mineral loss and increased fracture risk have been observed above 1000 micrograms/day or equivalent. Review osteoporosis prevention and the continuing indication for ICS. Hazzard 8e, p1253.",
+    "back": "Accelerated bone mineral loss and increased fracture risk have been observed above 1000 micrograms/day or equivalent. Review osteoporosis prevention and the continuing indication for ICS (inhaled corticosteroids). Hazzard 8e, p1253.",
     "page": 1253,
     "anchor": "exam-p1253-mcq-0a8fce186272773039f15df2",
     "questionIds": [
@@ -4200,7 +4200,7 @@
     "id": "ch81-winter-testing",
     "chapter": "81",
     "front": "A patient with mild-to-moderate COPD is hospitalized in winter without recent antibiotics or hospitalization. How do the available tests change care?",
-    "back": "Use a molecular influenza test in hospital. When influenza is suspected, start empiric oseltamivir while the result is pending. Rhinovirus PCR alone cannot exclude bacterial coinfection. Routine sputum cultures and procalcitonin-directed antibiotics have limitations. June 2025 accepted culture, influenza testing and procalcitonin. Hazzard 8e, pp1259–1261.",
+    "back": "Use a molecular influenza test in hospital. When influenza is suspected, start empiric oseltamivir while the result is pending. Rhinovirus PCR (polymerase chain reaction) alone cannot exclude bacterial coinfection. Routine sputum cultures and procalcitonin-directed antibiotics have limitations. June 2025 accepted culture, influenza testing and procalcitonin. Hazzard 8e, pp1259–1261.",
     "page": 1259,
     "anchor": "exam-p1259-mcq-1f85de60d97070cafa120390",
     "questionIds": [
@@ -4232,7 +4232,7 @@
   {
     "id": "ch81-fixed-ratio",
     "chapter": "81",
-    "front": "Why can a post-bronchodilator FEV₁/FVC below 0.70 overclassify COPD late in life?",
+    "front": "Why can a post-bronchodilator FEV₁/FVC (forced vital capacity) below 0.70 overclassify COPD late in life?",
     "back": "The ratio falls with normal aging and reduced elastic recoil. The fixed threshold can classify results below 0.70 that still fall within the age-adjusted reference range. Interpret with symptoms, exposures and spirometric quality. Hazzard 8e, pp1236–1237.",
     "page": 1236,
     "anchor": "exam-p1236-mcq-e53fe32921107e7f9d4490f5",
@@ -4358,7 +4358,7 @@
     "id": "ch98-amiodarone-diagnose",
     "chapter": "98",
     "front": "A patient develops cold intolerance, constipation and weight gain after starting amiodarone. Which test comes first?",
-    "back": "Measure TSH and use free T4 to classify an abnormal result. Amiodarone can impair thyroid hormone secretion, especially with underlying Hashimoto disease. TBG or thyroid imaging cannot establish functional status. Hazzard 8e, pp. 1547–1548.",
+    "back": "Measure TSH and use free T4 to classify an abnormal result. Amiodarone can impair thyroid hormone secretion, especially with underlying Hashimoto disease. TBG (thyroxine-binding globulin) or thyroid imaging cannot establish functional status. Hazzard 8e, pp. 1547–1548.",
     "page": 1547,
     "anchor": "exam-p1547-mcq-9bddccff96cb66a3829e208c",
     "questionIds": [
@@ -4369,7 +4369,7 @@
     "id": "ch98-tsh-suppressing-drugs",
     "chapter": "98",
     "front": "Which directly lowers pituitary TSH: prednisone, lithium, sertraline or tamoxifen?",
-    "back": "High-dose prednisone can suppress TSH. Lithium alters thyroid hormone release, sertraline increases hormone metabolism and tamoxifen raises TBG. The exam accepted lithium too. Hazzard 8e, p. 1547, Table 98-1.",
+    "back": "High-dose prednisone can suppress TSH. Lithium alters thyroid hormone release, sertraline increases hormone metabolism and tamoxifen raises TBG (thyroxine-binding globulin). The exam accepted lithium too. Hazzard 8e, p. 1547, Table 98-1.",
     "page": 1547,
     "anchor": "exam-p1547-mcq-cb89f90016ad0e9c97dcff99",
     "questionIds": [
@@ -4437,7 +4437,7 @@
     "id": "ch98-nodule-fna",
     "chapter": "98",
     "front": "Which needs aspiration: a 2-cm solid nodule with microcalcifications, a pure cyst, or a functioning hot nodule?",
-    "back": "The solid suspicious nodule meets criteria for ultrasound-guided FNA. Simple cysts and functioning hot nodules ordinarily do not need diagnostic cytology. Assess each lesion in a multinodular gland on its own features. Hazzard 8e, p. 1555, Table 98-8.",
+    "back": "The solid suspicious nodule meets criteria for ultrasound-guided FNA (fine-needle aspiration). Simple cysts and functioning hot nodules ordinarily do not need diagnostic cytology. Assess each lesion in a multinodular gland on its own features. Hazzard 8e, p. 1555, Table 98-8.",
     "page": 1555,
     "anchor": "ch98-fna-pattern",
     "questionIds": [
@@ -4494,7 +4494,7 @@
     "id": "ch51-vertebral-secondary-prevention",
     "chapter": "51",
     "front": "A fall from standing height causes an L2 fracture in an 84-year-old with a prior T-score of −1.5. What changes in management?",
-    "back": "Add fracture-prevention medication such as a bisphosphonate. A vertebral fragility fracture supports treatment regardless of the earlier DXA. Continue appropriate nutrition and falls prevention. Hazzard 8e, pp. 768, 773–775.\nCurrent practice (not the book): Very-high fracture risk warrants specialist assessment for initial anabolic therapy followed by an antiresorptive. Recent vertebral fracture, multiple vertebral fractures and very low BMD are reasons for referral; the treatment choice also depends on the individual’s risk and contraindications. NOGG 2024 guideline, published 2025.",
+    "back": "Add fracture-prevention medication such as a bisphosphonate. A vertebral fragility fracture supports treatment regardless of the earlier DXA. Continue appropriate nutrition and falls prevention. Hazzard 8e, pp. 768, 773–775.\nCurrent practice (not the book): Very-high fracture risk warrants specialist assessment for initial anabolic therapy followed by an antiresorptive. Recent vertebral fracture, multiple vertebral fractures and very low BMD (bone mineral density) are reasons for referral; the treatment choice also depends on the individual’s risk and contraindications. NOGG 2024 guideline, published 2025.",
     "page": 774,
     "anchor": "exam-p774-mcq-3bde7ff46a9992e97fc59c24",
     "questionIds": [
@@ -4550,7 +4550,7 @@
     "id": "ch51-missed-injections",
     "chapter": "51",
     "front": "Two scheduled osteoporosis injections were missed. Several new vertebral compression fractures followed. Which drug fits?",
-    "back": "Denosumab. It is given every six months and is not retained in bone. Interruption can produce rapid loss of BMD and multiple vertebral fractures. Plan antiresorptive cover before stopping. Hazzard 8e, pp. 774, 776.",
+    "back": "Denosumab. It is given every six months and is not retained in bone. Interruption can produce rapid loss of BMD (bone mineral density) and multiple vertebral fractures. Plan antiresorptive cover before stopping. Hazzard 8e, pp. 774, 776.",
     "page": 776,
     "anchor": "exam-p776-mcq-b9e9379a1932f5609365e505",
     "questionIds": [
@@ -4757,7 +4757,7 @@
     "id": "ch75-savr-with-cabg",
     "chapter": "75",
     "front": "An older adult has symptomatic severe aortic stenosis and three-vessel coronary disease that requires bypass. Why can surgery be preferable?",
-    "back": "SAVR and coronary bypass can be performed in one operation. Previous chest irradiation instead tends to favor TAVR, provided anatomy and access are suitable. Hazzard 8e, p. 1153.",
+    "back": "SAVR (surgical aortic valve replacement) and coronary bypass can be performed in one operation. Previous chest irradiation instead tends to favor TAVR (Transcatheter aortic valve replacement), provided anatomy and access are suitable. Hazzard 8e, p. 1153.",
     "page": 1153,
     "anchor": "exam-p1153-mcq-4f72edde12c83ecaea816428",
     "questionIds": [
@@ -4767,7 +4767,7 @@
   {
     "id": "ch75-pacing-versus-recovery",
     "chapter": "75",
-    "front": "Which complication is more common after TAVR than after surgical replacement despite a generally faster recovery?",
+    "front": "Which complication is more common after TAVR (Transcatheter aortic valve replacement) than after surgical replacement despite a generally faster recovery?",
     "back": "Permanent pacemaker implantation. Paravalvular leak and vascular complications are also more frequent after TAVR in the comparisons reported in this chapter. Hazzard 8e, p. 1153.",
     "page": 1153,
     "anchor": "exam-p1153-mcq-6773688c3c44df05d7ecb0b5",
@@ -4789,7 +4789,7 @@
   {
     "id": "ch75-surgical-risk",
     "chapter": "75",
-    "front": "Which listed factor is relatively favorable before SAVR: male sex, renal insufficiency, right heart failure, or concomitant mitral surgery?",
+    "front": "Which listed factor is relatively favorable before SAVR (surgical aortic valve replacement): male sex, renal insufficiency, right heart failure, or concomitant mitral surgery?",
     "back": "Male sex in the reported surgical cohorts. Renal insufficiency, right heart failure and additional mitral surgery predict higher operative risk. Estimate risk for the individual. Hazzard 8e, p. 1152.",
     "page": 1152,
     "anchor": "exam-p1152-mcq-92f1bc01da4974c018371e81",
@@ -4846,7 +4846,7 @@
   {
     "id": "ch87-lactulose",
     "chapter": "87",
-    "front": "What distinguishes lactulose from PEG and the stimulant laxatives?",
+    "front": "What distinguishes lactulose from PEG (polyethylene glycol) and the stimulant laxatives?",
     "back": "Lactulose reaches the colon as a poorly absorbed disaccharide. Bacterial fermentation contributes to osmosis and gas. PEG retains water without fermentation, while senna and bisacodyl increase propulsion. Hazzard 8e teaching, Table 87-9, pp1373–1374.",
     "page": 1373,
     "anchor": "ch87-lactulose",
@@ -4890,7 +4890,7 @@
   {
     "id": "ch87-peg-evidence",
     "chapter": "87",
-    "front": "Which of PEG, lactulose, psyllium and bisacodyl has the strongest evidence in the chapter’s comparison?",
+    "front": "Which of PEG (polyethylene glycol), lactulose, psyllium and bisacodyl has the strongest evidence in the chapter’s comparison?",
     "back": "PEG has level one evidence for adults. Lactulose and psyllium have level two evidence. Evidence specifically in frail nursing-home residents is more limited. Hazzard 8e, p1372.",
     "page": 1372,
     "anchor": "exam-p1372-mcq-0b3a1e91eb40ee076419243b",
@@ -4989,7 +4989,7 @@
   {
     "id": "ch88-aml-after-mds",
     "chapter": "88",
-    "front": "An older adult has newly diagnosed AML. Which feature of the marrow history points to adverse biology?",
+    "front": "An older adult has newly diagnosed AML (Acute myelogenous leukemia). Which feature of the marrow history points to adverse biology?",
     "back": "Antecedent myelodysplastic syndrome. AML evolving from a prior clonal disorder is often accompanied by adverse cytogenetics and treatment resistance. Hazzard 8e, pp. 1385–1386.",
     "page": 1385,
     "anchor": "exam-p1385-mcq-68050a5cca6b5c86ca5a1754",
@@ -5058,7 +5058,7 @@
     "id": "ch44-taper-and-cbt",
     "chapter": "44",
     "front": "After years of nightly brotizolam, an older patient increases the dose and falls. What addresses both withdrawal risk and insomnia?",
-    "back": "Agree on a supervised gradual taper and begin CBT-I. Abrupt cessation can precipitate withdrawal, and replacing the drug with another sedative leaves the causes of chronic insomnia untreated. Hazzard 8e, p. 659.",
+    "back": "Agree on a supervised gradual taper and begin CBT-I (Cognitive behavioral therapy for insomnia). Abrupt cessation can precipitate withdrawal, and replacing the drug with another sedative leaves the causes of chronic insomnia untreated. Hazzard 8e, p. 659.",
     "page": 659,
     "anchor": "ch44-hypnotic-falls",
     "questionIds": [
@@ -5116,7 +5116,7 @@
   {
     "id": "ch44-rls-treatment",
     "chapter": "44",
-    "front": "Which of magnesium, tramadol, pregabalin and carbidopa/levodopa is absent from the RLS treatment table?",
+    "front": "Which of magnesium, tramadol, pregabalin and carbidopa/levodopa is absent from the RLS (Restless legs syndrome) treatment table?",
     "back": "Magnesium. Pregabalin can treat persistent RLS, levodopa is reserved for intermittent symptoms because of augmentation, and opioids are options for refractory disease. Listing in the table does not imply routine initial use. Hazzard 8e, pp. 652–653, Table 44-2.",
     "page": 653,
     "anchor": "exam-p653-mcq-b279e83e228404a30ed965fe",
@@ -5128,7 +5128,7 @@
     "id": "ch44-dream-enactment",
     "chapter": "44",
     "front": "A 65-year-old shouts and strikes her partner while dreaming. What future neurological diagnosis can this precede?",
-    "back": "REM sleep behavior disorder can precede Parkinson disease or another synucleinopathy. Loss of REM muscle atonia permits dream enactment. Ask about injuries and confirm the sleep phenotype on polysomnography. Hazzard 8e, pp. 653–655.",
+    "back": "REM (Rapid eye movement) sleep behavior disorder can precede Parkinson disease or another synucleinopathy. Loss of REM muscle atonia permits dream enactment. Ask about injuries and confirm the sleep phenotype on polysomnography. Hazzard 8e, pp. 653–655.",
     "page": 654,
     "anchor": "exam-p654-mcq-eebcff8ec2efad1443c4bb06",
     "questionIds": [
@@ -5138,7 +5138,7 @@
   {
     "id": "ch44-parkinson-nightmares",
     "chapter": "44",
-    "front": "Parkinson disease, hyposmia and nightmares prompt questions about witnessed dream enactment. Which offered drug addresses RBD?",
+    "front": "Parkinson disease, hyposmia and nightmares prompt questions about witnessed dream enactment. Which offered drug addresses RBD (REM sleep behavior disorder)?",
     "back": "Melatonin. The AASM recommendation is for immediate-release melatonin. Circadin, named in the option, is prolonged-release and its efficacy is uncertain. Address environmental safety as well. Hazzard 8e, p. 655.",
     "page": 655,
     "anchor": "exam-p655-mcq-4c92bbd3cca86626e195a256",
@@ -5172,7 +5172,7 @@
     "id": "ch44-injurious-rbd",
     "chapter": "44",
     "front": "A man with Parkinson disease taking bupropion falls from bed during a dream and fractures his hip. What intervention targets the sleep disorder?",
-    "back": "Improve bedroom safety and consider immediate-release melatonin for RBD. Bupropion is not among the typical antidepressant precipitants. The prolonged-release brand in the exam has weaker evidence. Hazzard 8e, p. 655.",
+    "back": "Improve bedroom safety and consider immediate-release melatonin for RBD (REM sleep behavior disorder). Bupropion is not among the typical antidepressant precipitants. The prolonged-release brand in the exam has weaker evidence. Hazzard 8e, p. 655.",
     "page": 655,
     "anchor": "exam-p655-mcq-0e047bf953f0e6f426a35fb0",
     "questionIds": [
@@ -5207,7 +5207,7 @@
     "id": "ch49-quantity-force-performance",
     "chapter": "49",
     "front": "Which bedside test estimates muscle quantity, and which tests instead measure force and whole-body performance?",
-    "back": "Bioelectrical impedance analysis (BIA) estimates lean tissue using a device- and population-specific equation. Grip dynamometry measures force, while SPPB combines walking, balance and chair rises. The examination cites p. 732. The instruments are described on pp. 734–735.",
+    "back": "Bioelectrical impedance analysis (BIA (bioimpedance absorptiometry)) estimates lean tissue using a device- and population-specific equation. Grip dynamometry measures force, while SPPB (Short Physical Performance Battery) combines walking, balance and chair rises. The examination cites p. 732. The instruments are described on pp. 734–735.",
     "page": 735,
     "anchor": "exam-p735-mcq-a476927383fb7c173d729ef2",
     "questionIds": [
@@ -5218,7 +5218,7 @@
   {
     "id": "ch49-sppb-independence",
     "chapter": "49",
-    "front": "Why would you order the SPPB when evaluating sarcopenia?",
+    "front": "Why would you order the SPPB (Short Physical Performance Battery) when evaluating sarcopenia?",
     "back": "It tests standing balance, usual walking speed and repeated chair rises. Poor performance helps grade severity once sarcopenia is confirmed. Barthel and FIM address independence, while Timed Up and Go assesses mobility. Hazzard 8e, pp. 735–736 and Table 50-2, pp. 743–744.",
     "page": 735,
     "anchor": "exam-p735-mcq-e04066f84a3a95a8b9aab699",
@@ -5453,7 +5453,7 @@
     "chapter": "95",
     "page": 1485,
     "anchor": "exam-p1485-mcq-c0958b48b6b8fb43106b759b",
-    "front": "Which MDS findings describe the clone and which tell you about the patient’s reserve?",
+    "front": "Which MDS (Myelodysplastic syndromes) findings describe the clone and which tell you about the patient’s reserve?",
     "back": "Marrow blasts and cytogenetics describe disease risk. ADL dependence and clinical frailty add survival information. Spleen size is outside the MDS measures in this question. Hazzard 8e, pp. 1483–1485, Table 95-3.",
     "questionIds": [
       "mcq-c0958b48b6b8fb43106b759b"
@@ -5464,7 +5464,7 @@
     "chapter": "95",
     "page": 1485,
     "anchor": "exam-p1485-mcq-834756aabc08598d8f45a7f5",
-    "front": "What neutrophil count contributes half a point to the revised MDS prognostic score?",
+    "front": "What neutrophil count contributes half a point to the revised MDS (Myelodysplastic syndromes) prognostic score?",
     "back": "An absolute count below 800 per microliter, equivalent to 0.8 billion per liter. IPSS-R also weighs cytogenetics, marrow blasts, hemoglobin and platelets. Hazzard 8e, p. 1485, Table 95-1; original IPSS-R, Table 3.",
     "questionIds": [
       "mcq-834756aabc08598d8f45a7f5"
@@ -5486,7 +5486,7 @@
     "chapter": "95",
     "page": 1502,
     "anchor": "exam-p1502-mcq-bd9893fe8c4027b4668a863e",
-    "front": "An asymptomatic patient has a monoclonal IgG. What distinguishes non-IgM MGUS?",
+    "front": "An asymptomatic patient has a monoclonal IgG. What distinguishes non-IgM MGUS (monoclonal gammopathy of undetermined significance)?",
     "back": "Serum M-protein below 30 g/L and fewer than 10% clonal marrow plasma cells, without attributable organ injury or amyloidosis. Relate any anemia or renal impairment to its cause. Hazzard 8e, pp. 1502–1503, Table 95-14.",
     "questionIds": [
       "mcq-bd9893fe8c4027b4668a863e"
@@ -5500,7 +5500,7 @@
     "chapter": "95",
     "page": 1492,
     "anchor": "exam-p1492-mcq-d7ef5d7a467c8ade6436f4f5",
-    "front": "Which complication of CLL can cause new anemia despite continuing erythropoiesis?",
+    "front": "Which complication of CLL (Chronic lymphocytic leukemia) can cause new anemia despite continuing erythropoiesis?",
     "back": "Autoimmune hemolytic anemia. Reticulocytes assess the marrow response and the direct Coombs test detects red-cell-bound antibody or complement. Look for corroborating evidence of hemolysis. Hazzard 8e, p. 1492.",
     "questionIds": [
       "mcq-d7ef5d7a467c8ade6436f4f5"
@@ -5523,7 +5523,7 @@
     "page": 1490,
     "anchor": "ch95-cll-film",
     "front": "A well older man has marked lymphocytosis, mature lymphocytes, a smudge cell and otherwise preserved counts. What is the next step?",
-    "back": "Arrange outpatient hematology assessment and peripheral-blood flow cytometry for suspected CLL. Isolated lymphocytosis does not itself require cytoreduction or marrow biopsy. Hazzard 8e, pp. 1490–1491.",
+    "back": "Arrange outpatient hematology assessment and peripheral-blood flow cytometry for suspected CLL (Chronic lymphocytic leukemia). Isolated lymphocytosis does not itself require cytoreduction or marrow biopsy. Hazzard 8e, pp. 1490–1491.",
     "questionIds": [
       "mcq-bdd5fcf0889facd18a58bee9"
     ],
@@ -6143,7 +6143,7 @@
     "id": "ch67-painad",
     "chapter": "67",
     "front": "A resident with advanced dementia becomes restless during wound dressing. How can you assess pain when self-report fails?",
-    "back": "Observe breathing, vocalization, facial expression, body language and consolability with PAINAD. Compare behavior at rest, during wound care and after analgesia. Hazzard 8e, pp. 1048, 1059.",
+    "back": "Observe breathing, vocalization, facial expression, body language and consolability with PAINAD (Pain Assessment in Advanced Dementia). Compare behavior at rest, during wound care and after analgesia. Hazzard 8e, pp. 1048, 1059.",
     "page": 1048,
     "anchor": "exam-p1048-mcq-795f2687afa4d5918ddb65de",
     "questionIds": [
@@ -6222,18 +6222,6 @@
     "sourceLabel": "Read · NICE QS79, p. 21"
   },
   {
-    "id": "ch67-hospice",
-    "chapter": "67",
-    "front": "In US Medicare, who initially certifies hospice prognosis, and what prognosis is required?",
-    "back": "The hospice physician and a designated attending physician, if present, certify a life expectancy of six months or less on the normal course of the illness. LCD indicators inform the estimate. Hazzard 8e, p. 1046, and CMS Medicare Benefit Policy Manual, ch. 9, §20.1.",
-    "page": 1046,
-    "anchor": "ch67-hospice",
-    "questionIds": [
-      "mcq-4ec2588aabe3af775206f353",
-      "mcq-62ca800059668ecc4185efea"
-    ]
-  },
-  {
     "id": "ch67-frailty",
     "chapter": "67",
     "front": "How does rehabilitation differ in early and end-stage frailty?",
@@ -6268,20 +6256,6 @@
     ],
     "recallKeys": [
       "67s:recall-14"
-    ]
-  },
-  {
-    "id": "ch67-american-directives",
-    "chapter": "67",
-    "front": "How do a US health care proxy, living will and POLST differ?",
-    "back": "A health care proxy document names the person who may decide when the patient loses capacity. A living will states future treatment wishes after loss of capacity. POLST carries actionable current treatment orders between settings. Hazzard 8e, p. 1052, Table 67-4.",
-    "page": 1052,
-    "anchor": "ch67-acp",
-    "questionIds": [
-      "mcq-fbaf9e3019b3dc8782080787"
-    ],
-    "recallKeys": [
-      "67s:recall-15"
     ]
   },
   {
@@ -6321,8 +6295,8 @@
     "chapter": "77",
     "page": 1206,
     "anchor": "exam-p1206-mcq-eea29e0984ea5088b834d159",
-    "front": "Does EF 35% with NYHA III symptoms six months after MI support a primary-prevention ICD?",
-    "back": "Yes, after appropriate medical therapy and the applicable recovery intervals, if meaningful survival beyond a year is expected. A separate secondary-prevention indication can follow a VF arrest without a reversible cause, even at a higher EF. Hazzard 8e, pp. 1206–1207.",
+    "front": "Does EF 35% with NYHA (New York Heart Association) III symptoms six months after MI support a primary-prevention ICD (implantable cardioverter-defibrillator)?",
+    "back": "Yes, after appropriate medical therapy and the applicable recovery intervals, if meaningful survival beyond a year is expected. A separate secondary-prevention indication can follow a VF (ventricular fibrillation) arrest without a reversible cause, even at a higher EF. Hazzard 8e, pp. 1206–1207.",
     "questionIds": [
       "mcq-eea29e0984ea5088b834d159"
     ]
@@ -6354,7 +6328,7 @@
     "chapter": "77",
     "page": 1201,
     "anchor": "exam-p1201-mcq-cdc9bd78706bb7538460a9ec",
-    "front": "Which listed drug can maintain sinus rhythm after admission with NYHA IV heart failure: flecainide, propafenone, amiodarone or dronedarone?",
+    "front": "Which listed drug can maintain sinus rhythm after admission with NYHA (New York Heart Association) IV heart failure: flecainide, propafenone, amiodarone or dronedarone?",
     "back": "Amiodarone. Class Ic agents are unsuitable in significant structural disease, and dronedarone can increase mortality after decompensation or in advanced symptomatic heart failure. Hazzard 8e, p. 1201, Table 77-6.",
     "questionIds": [
       "mcq-cdc9bd78706bb7538460a9ec"
@@ -6366,7 +6340,7 @@
     "page": 1202,
     "anchor": "exam-p1202-mcq-ef2bb73ec06eb89fbd6291e8",
     "front": "A 73-year-old woman with AF, hypertension and diabetes has what CHA₂DS₂-VASc score and historical annual stroke estimate?",
-    "back": "Four points: one each for age 65–74, hypertension, diabetes and female sex. Table 77-7A estimates 4% per year for this score. Hazzard 8e, p. 1202.\nCurrent practice (not the book): The 2024 ESC guideline uses CHA₂DS₂-VA, omitting sex. This patient scores 3. Oral anticoagulation is recommended at ≥2 and should be considered at 1. ESC AF guideline, 2024.",
+    "back": "Four points: one each for age 65–74, hypertension, diabetes and female sex. Table 77-7A estimates 4% per year for this score. Hazzard 8e, p. 1202.\nCurrent practice (not the book): The 2024 ESC (European Society of Cardiology) guideline uses CHA₂DS₂-VA, omitting sex. This patient scores 3. Oral anticoagulation is recommended at ≥2 and should be considered at 1. ESC AF guideline, 2024.",
     "questionIds": [
       "mcq-ef2bb73ec06eb89fbd6291e8"
     ]
@@ -6432,7 +6406,7 @@
     "chapter": "77",
     "page": 1203,
     "anchor": "exam-p1203-mcq-52e0e246a50af6e23d65cdc9",
-    "front": "Which permits consideration of a DOAC for AF: severe native aortic stenosis, a mechanical aortic valve, or severe mitral stenosis?",
+    "front": "Which permits consideration of a DOAC (direct oral anticoagulants) for AF: severe native aortic stenosis, a mechanical aortic valve, or severe mitral stenosis?",
     "back": "Severe native aortic stenosis can permit a DOAC such as apixaban. The other two valve conditions call for a vitamin K antagonist. Dialysis additionally rules out dabigatran in the exam scenario. Hazzard 8e, p. 1203, Table 77-8.",
     "questionIds": [
       "mcq-52e0e246a50af6e23d65cdc9"
@@ -6576,7 +6550,7 @@
   {
     "id": "ch38-daily-tadalafil",
     "chapter": "38",
-    "front": "A man has both erectile dysfunction and BPH-related urinary symptoms. Which daily PDE-5 inhibitor has US approval for the urinary indication?",
+    "front": "A man has both erectile dysfunction and BPH-related urinary symptoms. Which daily PDE-5 (phosphodiesterase type 5) inhibitor has US approval for the urinary indication?",
     "back": "Tadalafil 5 mg once daily. Trials also evaluated sildenafil and vardenafil for urinary symptoms, but neither shares this US indication. Hazzard 8e, p. 567.",
     "page": 567,
     "anchor": "ch38-tadalafil",
@@ -6589,7 +6563,7 @@
     "id": "ch38-adding-tadalafil",
     "chapter": "38",
     "front": "A man already on tamsulosin asks whether adding tadalafil is likely to bring a meaningful extra urinary symptom benefit. What did the trials in Chapter 38 show?",
-    "back": "The pooled additional improvement was about 1.7 IPSS points, below the three-point threshold used in that analysis. Erectile benefit is a separate goal. Both drugs can lower blood pressure. Hazzard 8e, p. 568.",
+    "back": "The pooled additional improvement was about 1.7 IPSS (International Prostate Symptom Score) points, below the three-point threshold used in that analysis. Erectile benefit is a separate goal. Both drugs can lower blood pressure. Hazzard 8e, p. 568.",
     "page": 568,
     "anchor": "ch38-combination",
     "questionIds": [
@@ -6625,7 +6599,7 @@
   {
     "id": "ch38-bipolar-irrigant",
     "chapter": "38",
-    "front": "Why does bipolar TURP carry less risk of classic TURP syndrome than monopolar resection?",
+    "front": "Why does bipolar TURP (transurethral resection of the prostate) carry less risk of classic TURP syndrome than monopolar resection?",
     "back": "The bipolar circuit permits isotonic saline irrigation. Absorption of hypotonic fluid with classic monopolar resection can dilute serum sodium and cause volume overload. Hazzard 8e, p. 568.",
     "page": 568,
     "anchor": "ch38-bipolar",
@@ -6637,7 +6611,7 @@
   {
     "id": "ch38-durability-after-turp",
     "chapter": "38",
-    "front": "Do years of good flow after TURP guarantee that the operation will never be needed again?",
+    "front": "Do years of good flow after TURP (transurethral resection of the prostate) guarantee that the operation will never be needed again?",
     "back": "No. Relief generally persists but can diminish with time. Average reoperation rates in the chapter were about 1% to 2% per year. TURP leaves some prostate tissue in place. Hazzard 8e, p. 568.",
     "page": 568,
     "anchor": "ch38-turp-outcomes",
@@ -6650,7 +6624,7 @@
     "id": "ch38-vaporization-and-bleeding",
     "chapter": "38",
     "front": "When discussing GreenLight laser vaporization with a man at high bleeding risk, what benefit and tissue trade-off matter?",
-    "back": "Coagulation during vaporization lowers transfusion risk compared with TURP. All treated tissue is vaporized, leaving no specimen for histopathology. In the multicenter trial the need for reoperation was similar at two years. Hazzard 8e, p. 569.",
+    "back": "Coagulation during vaporization lowers transfusion risk compared with TURP (transurethral resection of the prostate). All treated tissue is vaporized, leaving no specimen for histopathology. In the multicenter trial the need for reoperation was similar at two years. Hazzard 8e, p. 569.",
     "page": 569,
     "anchor": "ch38-vaporization",
     "questionIds": [
@@ -6661,7 +6635,7 @@
   {
     "id": "ch38-lift-or-resection",
     "chapter": "38",
-    "front": "How do prostatic urethral lift and TURP compare for a man who values ejaculation as well as symptom relief?",
+    "front": "How do prostatic urethral lift and TURP (transurethral resection of the prostate) compare for a man who values ejaculation as well as symptom relief?",
     "back": "TURP produced greater symptom and flow improvements in the comparative trial. The lift retracts tissue with implants and better preserved ejaculation. The choice depends on which outcome matters more to him. Hazzard 8e, p. 569.",
     "page": 569,
     "anchor": "ch38-lift",
@@ -6701,7 +6675,7 @@
     "page": 1225,
     "anchor": "exam-p1225-mcq-7559bbef5d36d19293f61fdb",
     "front": "How does the chapter initially manage uncomplicated hypertension at 135/85 in an independent 68-year-old?",
-    "back": "This is stage 1. Begin exercise, reasonable sodium restriction and weight reduction if overweight, then reassess. In this lower-risk scenario the chapter allows six months before considering medication. Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3.\nCurrent practice (not the book): For persistent stage 1 hypertension, start medication with lifestyle treatment in US patients with CVD, prior stroke, diabetes, CKD or PREVENT 10-year CVD risk ≥7.5%. With lower risk, add medication if pressure remains ≥130/80 after 3–6 months of lifestyle intervention. AHA/ACC, 2025.",
+    "back": "This is stage 1. Begin exercise, reasonable sodium restriction and weight reduction if overweight, then reassess. In this lower-risk scenario the chapter allows six months before considering medication. Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3.\nCurrent practice (not the book): For persistent stage 1 hypertension, start medication with lifestyle treatment in US patients with CVD (cardiovascular disease), prior stroke, diabetes, CKD or PREVENT 10-year CVD risk ≥7.5%. With lower risk, add medication if pressure remains ≥130/80 after 3–6 months of lifestyle intervention. AHA/ACC, 2025.",
     "questionIds": [
       "mcq-7559bbef5d36d19293f61fdb"
     ]
@@ -6762,7 +6736,7 @@
     "chapter": "79",
     "page": 1223,
     "anchor": "ch79-sprint-cohort",
-    "front": "Does a slow gait rule out benefit from intensive pressure lowering, and can SPRINT be applied directly to advanced dementia?",
+    "front": "Does a slow gait rule out benefit from intensive pressure lowering, and can SPRINT (Systolic Blood Pressure Intervention Trial) be applied directly to advanced dementia?",
     "back": "Benefit persisted across gait speed and frailty in the enrolled ambulatory older group. Nursing-home residents, people with dementia and those with standing systolic pressure below 110 were excluded. Discuss priorities and treatment burden individually. Hazzard 8e, pp. 1222–1223.",
     "questionIds": [
       "mcq-8c9797591f63ff3d23bc45b1",
@@ -7551,8 +7525,8 @@
     "chapter": "30",
     "page": 421,
     "anchor": "ch30-eye",
-    "front": "What did the original AREDS antioxidant and mineral combination achieve?",
-    "back": "It slowed progression in selected people with established macular degeneration. It was not primary prevention of AMD or cataracts. Hazzard 8e, p. 421.",
+    "front": "What did the original AREDS (Age-Related Eye Disease Study) antioxidant and mineral combination achieve?",
+    "back": "It slowed progression in selected people with established macular degeneration. It was not primary prevention of AMD (age-related macular degeneration) or cataracts. Hazzard 8e, p. 421.",
     "questionIds": [
       "mcq-a9b5a2e89f069fcb6e72a8ee"
     ]
@@ -7608,7 +7582,7 @@
     "page": 429,
     "anchor": "ch30-route",
     "front": "When oral intake is inadequate but some gastrointestinal function remains, what role can partial enteral feeding play?",
-    "back": "Enteral nutrients help maintain gut function. Use a tolerated enteral contribution and consider supplemental PN if a persistent deficit and nutritional risk justify it. Hazzard 8e, pp. 429 and 432.",
+    "back": "Enteral nutrients help maintain gut function. Use a tolerated enteral contribution and consider supplemental PN (parenteral nutrition) if a persistent deficit and nutritional risk justify it. Hazzard 8e, pp. 429 and 432.",
     "questionIds": [
       "mcq-b483ced0e13e178f995d0855",
       "mcq-e4fc9a27c99fc92d7fe46ffe"
@@ -7784,7 +7758,7 @@
     "page": 1532,
     "anchor": "exam-p1532-mcq-76624b03e2c62f9093ab0142",
     "front": "An 85-year-old has a low stimulated cortisol. Which instruction applies during a significant fever whether his deficiency is primary or central?",
-    "back": "Increase glucocorticoid coverage. The chapter specifies tripling the usual dose at fever of 101.5°F or higher, reviewing the situation if still unwell after three days. Vomiting or instability warrants emergency parenteral treatment. Hazzard 8e, pp. 1531–1532, Table 97-3.",
+    "back": "Increase glucocorticoid coverage. The chapter specifies tripling the usual dose at fever of 38.6 °C (101.5 °F) or higher, reviewing the situation if still unwell after three days. Vomiting or instability warrants emergency parenteral treatment. Hazzard 8e, pp. 1531–1532, Table 97-3.",
     "questionIds": [
       "mcq-76624b03e2c62f9093ab0142"
     ]
@@ -7817,7 +7791,7 @@
     "chapter": "97",
     "page": 1531,
     "anchor": "ch97-primary-adrenal-signs",
-    "front": "Weight loss, orthostasis, sodium 124 and potassium 5.4 suggest which response to ACTH?",
+    "front": "Weight loss, orthostasis, sodium 124 and potassium 5.4 suggest which response to ACTH (adrenocorticotropic hormone)?",
     "back": "An inadequate stimulated cortisol response. Hyperkalemia and orthostasis favor accompanying aldosterone deficiency in primary adrenal failure. Secondary failure generally spares aldosterone. Related Hazzard 8e, pp. 1531–1532.",
     "questionIds": [
       "mcq-bbadbe9e5282d5e1d70af0eb",
@@ -7831,7 +7805,7 @@
     "page": 1530,
     "anchor": "exam-p1530-mcq-755606bb446afd8eb85ee844",
     "front": "What is the commonest cause of Cushing syndrome in an older person, and why is abrupt correction hazardous?",
-    "back": "Prescribed glucocorticoids can cause proximal weakness, bruising and fragile bone. Prolonged exposure suppresses ACTH. Sudden withdrawal can expose cortisol deficiency, especially during infection or injury. Hazzard 8e, pp. 1530–1532.",
+    "back": "Prescribed glucocorticoids can cause proximal weakness, bruising and fragile bone. Prolonged exposure suppresses ACTH (adrenocorticotropic hormone). Sudden withdrawal can expose cortisol deficiency, especially during infection or injury. Hazzard 8e, pp. 1530–1532.",
     "questionIds": [
       "mcq-755606bb446afd8eb85ee844",
       "mcq-2a4c33efd5c2e9a7d2ead2f2",
@@ -7844,7 +7818,7 @@
     "chapter": "97",
     "page": 1538,
     "anchor": "exam-p1538-mcq-d0fbd7b7469793665d39657d",
-    "front": "An older inpatient has confusion, calcium 11.5, creatinine 3 and PTH below normal. Which mechanism fits, and how does tertiary disease differ?",
+    "front": "An older inpatient has confusion, calcium 11.5, creatinine 3 and PTH (parathyroid hormone) below normal. Which mechanism fits, and how does tertiary disease differ?",
     "back": "Myeloma can cause osteolytic hypercalcemia and kidney injury. PTH is appropriately suppressed. Tertiary hyperparathyroidism follows longstanding secondary disease and produces autonomous PTH despite hypercalcemia. Hazzard 8e, pp. 1536–1538, Table 97-9.",
     "questionIds": [
       "mcq-d0fbd7b7469793665d39657d",
@@ -7857,7 +7831,7 @@
     "page": 1537,
     "anchor": "exam-p1537-mcq-cbefe6f6ea86d7a584e4cf49",
     "front": "Which is more characteristic of primary hyperparathyroidism in an older adult: cognitive decline, distal weakness or diarrhea?",
-    "back": "Chronic hypercalcemia may worsen cognition and mood. Weakness is typically proximal and constipation is more characteristic than diarrhea. Seek other explanations and confirm calcium and intact PTH before attributing symptoms. Hazzard 8e, pp. 1537–1538.",
+    "back": "Chronic hypercalcemia may worsen cognition and mood. Weakness is typically proximal and constipation is more characteristic than diarrhea. Seek other explanations and confirm calcium and intact PTH (parathyroid hormone) before attributing symptoms. Hazzard 8e, pp. 1537–1538.",
     "questionIds": [
       "mcq-cbefe6f6ea86d7a584e4cf49",
       "mcq-060e84167055750806ba94e0"
@@ -8000,7 +7974,7 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "exam-p1605-mcq-6a914458cacf7c8f2fe7390b",
-    "front": "Sudden visual decline and jaw claudication suggest GCA, but the first temporal artery biopsy is negative. What now?",
+    "front": "Sudden visual decline and jaw claudication suggest GCA (giant cell arteritis), but the first temporal artery biopsy is negative. What now?",
     "back": "Treat threatened vision immediately with high-dose glucocorticoids and consider IV pulse therapy. A biopsy can miss skip lesions. Review the specimen, consider the opposite artery if cranial suspicion remains high, and use vascular imaging when further evidence is needed. Hazzard 8e, pp. 1604–1605.",
     "questionIds": [
       "mcq-6a914458cacf7c8f2fe7390b"
@@ -8011,7 +7985,7 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "exam-p1605-mcq-0aa5f686e3b59340f14db1f7",
-    "front": "When should tocilizumab be introduced in a patient with newly diagnosed GCA?",
+    "front": "When should tocilizumab be introduced in a patient with newly diagnosed GCA (giant cell arteritis)?",
     "back": "Consider early use alongside glucocorticoids when steroid toxicity, relapse or prolonged treatment is a substantial concern. IL-6 receptor blockade helps maintain remission during tapering. Urgent glucocorticoids remain necessary when vision is threatened. Hazzard 8e, p. 1605.",
     "questionIds": [
       "mcq-0aa5f686e3b59340f14db1f7"
@@ -8022,8 +7996,8 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "ch100-classification",
-    "front": "Which temporal artery findings belong to the 1990 classification criteria for GCA?",
-    "back": "Tenderness on palpation of the artery or diminished pulse, and characteristic biopsy with mononuclear or granulomatous arteritis. Giant cells may be present. The laboratory item was ESR of at least 50 mm/hour. Clinical classification required three of five items. Hazzard 8e, p. 1605, Table 100-5.\nCurrent practice (not the book): The 2022 ACR/EULAR classification criteria require age ≥50 at diagnosis. A positive temporal-artery biopsy or ultrasound halo carries five points. Classify at a total of ≥6 after vasculitis is diagnosed and mimics excluded. These are research classification criteria. ACR/EULAR, 2022.",
+    "front": "Which temporal artery findings belong to the 1990 classification criteria for GCA (giant cell arteritis)?",
+    "back": "Tenderness on palpation of the artery or diminished pulse, and characteristic biopsy with mononuclear or granulomatous arteritis. Giant cells may be present. The laboratory item was ESR of at least 50 mm/hour. Clinical classification required three of five items. Hazzard 8e, p. 1605, Table 100-5.\nCurrent practice (not the book): The 2022 ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) classification criteria require age ≥50 at diagnosis. A positive temporal-artery biopsy or ultrasound halo carries five points. Classify at a total of ≥6 after vasculitis is diagnosed and mimics excluded. These are research classification criteria. ACR/EULAR, 2022.",
     "questionIds": [
       "mcq-186034b9ada01a15d0310a5d"
     ],
@@ -8034,7 +8008,7 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
-    "front": "A patient has prolonged morning stiffness and struggles to get dressed. Which pattern favors PMR?",
+    "front": "A patient has prolonged morning stiffness and struggles to get dressed. Which pattern favors PMR (polymyalgia rheumatica)?",
     "back": "Bilateral shoulder-girdle aching is more common than hip-girdle pain. Movement hurts, but strength is usually preserved. Low-grade fever can accompany the syndrome. Hazzard 8e, p. 1601.",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
@@ -8045,7 +8019,7 @@
     "chapter": "100",
     "page": 1600,
     "anchor": "ch100-pmr-age",
-    "front": "Who typically develops PMR, and what peripheral joint involvement is compatible with it?",
+    "front": "Who typically develops PMR (polymyalgia rheumatica), and what peripheral joint involvement is compatible with it?",
     "back": "Women are affected about twice as often as men, and roughly 90% of cases occur after 60. Mild symmetric nonerosive synovitis can involve hands, wrists and knees. Related Hazzard 8e teaching, pp. 1600–1601.",
     "questionIds": [
       "mcq-12c69c59f425d3c5e2eb601a"
@@ -8057,8 +8031,8 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "ch100-pmr-labs",
-    "front": "Which finding fits PMR in a patient with shoulder stiffness, elevated CRP, positive RF and an abnormal EMG?",
-    "back": "A negative ANA fits, but is nonspecific. RF positivity suggests checking for elderly-onset rheumatoid arthritis. In PMR, CK is usually normal and inflammatory EMG changes are rare. Microcytosis needs a separate explanation. Related Hazzard 8e teaching, p. 1601.",
+    "front": "Which finding fits PMR (polymyalgia rheumatica) in a patient with shoulder stiffness, elevated CRP, positive RF and an abnormal EMG (Electromyography Electromyogram)?",
+    "back": "A negative ANA fits, but is nonspecific. RF positivity suggests checking for elderly-onset rheumatoid arthritis. In PMR, CK (creatine kinase) is usually normal and inflammatory EMG changes are rare. Microcytosis needs a separate explanation. Related Hazzard 8e teaching, p. 1601.",
     "questionIds": [
       "mcq-d9237aba5608ead24fbab02e"
     ],
@@ -8069,7 +8043,7 @@
     "chapter": "100",
     "page": 1592,
     "anchor": "exam-p1592-mcq-b278a02fd7eb7f2e75f74912",
-    "front": "Dorsal knuckle erythema, loss of function and CK of 1,235 occur in an older patient. What should EMG and biopsy show?",
+    "front": "Dorsal knuckle erythema, loss of function and CK (creatine kinase) of 1,235 occur in an older patient. What should EMG (Electromyography Electromyogram) and biopsy show?",
     "back": "Dermatomyositis commonly yields a proximal myopathic EMG. Biopsy may show perifascicular atrophy and mononuclear cells around vessels. A history of cancer strengthens the need for a directed malignancy evaluation. Hazzard 8e, pp. 1590–1593.",
     "questionIds": [
       "mcq-b278a02fd7eb7f2e75f74912"
@@ -8081,7 +8055,7 @@
     "page": 1598,
     "anchor": "ch100-statin-risk",
     "front": "Which concurrent drug matters when a stroke rehabilitation patient starts high-dose atorvastatin?",
-    "back": "Amiodarone can increase exposure to a statin metabolized by CYP3A4. Ask about interacting drugs and distinguish new muscle weakness or CK elevation from aches with normal CK. Symptoms can begin months after starting treatment. Related Hazzard 8e teaching, p. 1598.",
+    "back": "Amiodarone can increase exposure to a statin metabolized by CYP3A4. Ask about interacting drugs and distinguish new muscle weakness or CK (creatine kinase) elevation from aches with normal CK. Symptoms can begin months after starting treatment. Related Hazzard 8e teaching, p. 1598.",
     "questionIds": [
       "mcq-775eea0fe2be25460871ab1d"
     ],
@@ -8092,7 +8066,7 @@
     "chapter": "100",
     "page": 1598,
     "anchor": "ch100-statin-ck",
-    "front": "A patient taking a statin has myalgia and CK 12 times the upper limit of normal. What action is indicated?",
+    "front": "A patient taking a statin has myalgia and CK (creatine kinase) 12 times the upper limit of normal. What action is indicated?",
     "back": "Stop the statin. The chapter specifies withdrawal above ten times the upper limit. Assess the severity and follow CK and strength. Persistent abnormalities raise the possibility of anti-HMGCR-associated necrotizing myopathy. Hazzard 8e, p. 1598.",
     "questionIds": [
       "mcq-13a6c8cd041ebb025c0829f4",
@@ -8105,7 +8079,7 @@
     "page": 1598,
     "anchor": "ch100-colchicine",
     "front": "Why review the colchicine dose in an older patient with gout and reduced kidney function?",
-    "back": "Renal impairment increases neuromuscular toxicity even with daily prophylactic dosing. Tailor the dose or interval to renal function. Look for new proximal weakness and increased CK. Hazzard 8e, p. 1598.",
+    "back": "Renal impairment increases neuromuscular toxicity even with daily prophylactic dosing. Tailor the dose or interval to renal function. Look for new proximal weakness and increased CK (creatine kinase). Hazzard 8e, p. 1598.",
     "questionIds": [
       "mcq-d545b51c475b1d54ee9006f6"
     ]
@@ -8115,8 +8089,8 @@
     "chapter": "100",
     "page": 1597,
     "anchor": "ch100-steroid",
-    "front": "A patient receiving prolonged prednisone has weak hip flexors and a normal CK. What addresses the myopathy?",
-    "back": "Coordinate a steroid taper and begin reconditioning exercise. Steroid-related type II fiber atrophy commonly occurs without CK elevation or inflammatory EMG findings. Hazzard 8e, p. 1597.",
+    "front": "A patient receiving prolonged prednisone has weak hip flexors and a normal CK (creatine kinase). What addresses the myopathy?",
+    "back": "Coordinate a steroid taper and begin reconditioning exercise. Steroid-related type II fiber atrophy commonly occurs without CK elevation or inflammatory EMG (Electromyography Electromyogram) findings. Hazzard 8e, p. 1597.",
     "questionIds": [
       "mcq-7a9040756ef9905402192678"
     ]
@@ -8214,7 +8188,7 @@
     "chapter": "45",
     "page": 673,
     "anchor": "ch45-risk-ecg",
-    "front": "An unconscious patient taking amiodarone, escitalopram, levofloxacin and rivaroxaban has a twisting polymorphic VT. Which drug is the exception?",
+    "front": "An unconscious patient taking amiodarone, escitalopram, levofloxacin and rivaroxaban has a twisting polymorphic VT (ventricular tachycardia). Which drug is the exception?",
     "back": "Rivaroxaban, a factor Xa inhibitor. The other three drugs can prolong QT. The strip shows torsades morphology and the chapter identifies ventricular arrhythmia and prolonged QT as high-risk findings. Related Hazzard 8e, p. 673.",
     "questionIds": [
       "mcq-1dfbf73e2dc873a06712d01b"
@@ -8226,7 +8200,7 @@
     "chapter": "45",
     "page": 670,
     "anchor": "ch45-vertigo-pattern",
-    "front": "A patient reports dizziness for a year. Which feature of each spell favors BPPV over Ménière disease or vestibular schwannoma?",
+    "front": "A patient reports dizziness for a year. Which feature of each spell favors BPPV (benign paroxysmal positional vertigo) over Ménière disease or vestibular schwannoma?",
     "back": "A brief attack triggered by rolling over or looking up favors BPPV. Fluctuating auditory symptoms with spontaneous attacks suggest Ménière disease. Progressive asymmetric hearing loss suggests schwannoma. Related Hazzard 8e, pp. 670, 673–674.",
     "questionIds": [
       "mcq-96ca17572f1dc65de0f78ebe"
@@ -8261,7 +8235,7 @@
     "chapter": "45",
     "page": 676,
     "anchor": "ch45-epley",
-    "front": "What do the Dix–Hallpike test and the Epley maneuver each accomplish for posterior-canal BPPV?",
+    "front": "What do the Dix–Hallpike test and the Epley maneuver each accomplish for posterior-canal BPPV (benign paroxysmal positional vertigo)?",
     "back": "Dix–Hallpike provokes brief torsional upbeating nystagmus and vertigo. Epley moves canaliths from the posterior canal into the utricle to resolve that abnormal stimulus. Hazzard 8e, pp. 673–674, 676, Figures 45-1 and 45-2.",
     "questionIds": [
       "mcq-0843216d1d80b289ce4c2fe0"
@@ -8343,22 +8317,11 @@
   {
     "id": "ch48-easi",
     "chapter": "48",
-    "front": "Practice · An older patient needs help with shopping. Does that response alone make EASI positive?",
+    "front": "Practice · An older patient needs help with shopping. Does that response alone make EASI (Elder Abuse Suspicion Index) positive?",
     "back": "The first question establishes dependence. A positive response to any of questions 2 through 6 warrants further assessment. This primary-care instrument was validated in cognitively intact adults and cannot exclude abuse when negative. Hazzard 8e, pp. 722–723, Figure 48-1.",
     "page": 723,
     "anchor": "ch48-easi",
     "questionIds": []
-  },
-  {
-    "id": "ch48-unsafe-cohabitation",
-    "chapter": "48",
-    "front": "US practice · A trusted caregiver has stolen money. What has to be settled before assuming the patient can continue living with him?",
-    "back": "Assess immediate danger and continuing access to the patient’s money, involve APS, and arrange practical protection. If staying there cannot be made safe, arrange another safe setting. Ask the patient about preferences and assess capacity for each decision. Hazzard 8e, pp. 723–725.",
-    "page": 724,
-    "anchor": "ch48-aps",
-    "questionIds": [
-      "mcq-66cfb59089803f7958244223"
-    ]
   },
   {
     "id": "ch78-claudication-training",
@@ -8433,7 +8396,7 @@
     "chapter": "78",
     "page": 1211,
     "anchor": "ch78-pad-medical",
-    "front": "How does statin initiation differ between an 86-year-old smoker without known vascular disease and a 79-year-old with atherosclerotic PAD?",
+    "front": "How does statin initiation differ between an 86-year-old smoker without known vascular disease and a 79-year-old with atherosclerotic PAD (Peripheral arterial disease)?",
     "back": "PAD is clinical atherosclerotic disease and merits secondary prevention. At 86 without known disease, weigh potential primary-prevention benefit against life expectancy, treatment burden and preferences. The examination cites GRS Cardiovascular Disease. Related Hazzard 8e, p. 1211, and 2026 ACC/AHA Dyslipidemia Guideline, section 4.2.8.3.",
     "questionIds": [
       "mcq-8c6249eede6e862a64792745"
@@ -8445,7 +8408,7 @@
     "page": 1211,
     "anchor": "ch78-pad-medical",
     "front": "Which medication can improve persistent walking-limited claudication, and which cardiac condition excludes it?",
-    "back": "Cilostazol inhibits phosphodiesterase III and can improve walking distance. Avoid it in heart failure of any severity. Continue exercise and vascular prevention. Hazzard 8e, p. 1211, with correction from the 2024 ACC/AHA PAD guideline, section 5.7.",
+    "back": "Cilostazol inhibits phosphodiesterase III and can improve walking distance. Avoid it in heart failure of any severity. Continue exercise and vascular prevention. Hazzard 8e, p. 1211, with correction from the 2024 ACC/AHA PAD (Peripheral arterial disease) guideline, section 5.7.",
     "questionIds": [
       "mcq-d27afce187bf131c421e9848"
     ]
@@ -8466,7 +8429,7 @@
     "chapter": "78",
     "page": 1215,
     "anchor": "ch78-aneurysm-size",
-    "front": "Which anatomical measurement drives elective AAA repair decisions, and what else can shorten the timetable?",
+    "front": "Which anatomical measurement drives elective AAA (abdominal aortic aneurysms) repair decisions, and what else can shorten the timetable?",
     "back": "Maximal aneurysm diameter predicts rupture. Usual repair thresholds are 5.5 cm for men and 5.0 cm for women. Symptoms attributable to the aneurysm or rapid growth can justify earlier intervention. Hazzard 8e, pp. 1215–1216. 2022 ACC/AHA Aortic Disease Guideline, section 6.5.5.3.",
     "questionIds": [
       "mcq-18e6cc1491ac1b1ca673da7c",
@@ -8478,7 +8441,7 @@
     "chapter": "78",
     "page": 1215,
     "anchor": "ch78-aneurysm-symptoms",
-    "front": "A man with a 4.8-cm asymptomatic AAA has annual ultrasounds. What changes the timing?",
+    "front": "A man with a 4.8-cm asymptomatic AAA (abdominal aortic aneurysms) has annual ultrasounds. What changes the timing?",
     "back": "New abdominal or back pain potentially attributable to the aneurysm prompts immediate clinical reassessment and appropriate imaging. Ultrasound is preferred for routine follow-up. A stable small aneurysm does not call for stopping aerobic activity or starting doxycycline. Hazzard 8e, pp. 1215–1216, Table 78-2.",
     "questionIds": [
       "mcq-7b7a470a6281026e784dd2dd"
@@ -8498,7 +8461,7 @@
   {
     "id": "ch80-first-second-volume",
     "chapter": "80",
-    "front": "What happens to FEV1 during healthy aging?",
+    "front": "What happens to FEV1 (forced expiratory volume in 1 second) during healthy aging?",
     "back": "It falls. Loss of recoil and earlier closure of the small airways reduce the volume expelled in the first second. The pulmonary teaching is on Hazzard 8e, p1231. The 2023 bibliography prints kidney pages 1280–1281.",
     "page": 1231,
     "anchor": "exam-p1231-mcq-5687d58f50abb0a5affaee3d",
@@ -8509,7 +8472,7 @@
   {
     "id": "ch80-ratio-with-age",
     "chapter": "80",
-    "front": "Why does FEV1/FVC normally decline with age even if total lung capacity is preserved?",
+    "front": "Why does FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) normally decline with age even if total lung capacity is preserved?",
     "back": "FEV1 falls proportionately more than FVC. Opposing changes in lung recoil and the chest wall keep TLC relatively stable. Interpret an individual ratio against age-appropriate reference limits. Hazzard 8e, p1231.",
     "page": 1231,
     "anchor": "exam-p1231-mcq-122d9fc74517c768b3d882c2",
@@ -8521,7 +8484,7 @@
     "id": "ch80-residual-volume",
     "chapter": "80",
     "front": "Which volume rises as small airways close earlier during forced expiration?",
-    "back": "Residual volume increases because more air is trapped after maximal expiration. Less air is available for expiration, so FVC tends to fall. Hazzard 8e, p1231.",
+    "back": "Residual volume increases because more air is trapped after maximal expiration. Less air is available for expiration, so FVC (forced vital capacity) tends to fall. Hazzard 8e, p1231.",
     "page": 1231,
     "anchor": "exam-p1231-mcq-e2505429368dfde81cea15ac",
     "questionIds": [
@@ -8543,7 +8506,7 @@
     "id": "ch80-fibrosis-presentation",
     "chapter": "80",
     "front": "An older nonsmoker has insidious dyspnea, fine crackles and interstitial markings on chest radiography. What diagnosis and treatment do these clues suggest?",
-    "back": "Consider idiopathic pulmonary fibrosis, evaluate other causes, and characterize the pattern on high-resolution CT. Nintedanib can slow loss of FVC in established IPF. Hazzard 8e, pp1231–1232. The December 2021 question supplies a chest radiograph.",
+    "back": "Consider idiopathic pulmonary fibrosis, evaluate other causes, and characterize the pattern on high-resolution CT. Nintedanib can slow loss of FVC (forced vital capacity) in established IPF. Hazzard 8e, pp1231–1232. The December 2021 question supplies a chest radiograph.",
     "page": 1231,
     "anchor": "ch80-ipf-presentation",
     "questionIds": [
@@ -8554,7 +8517,7 @@
     "id": "ch80-nintedanib-endpoint",
     "chapter": "80",
     "front": "Which measurable benefit can be expected of nintedanib in idiopathic pulmonary fibrosis?",
-    "back": "A slower rate of loss of FVC. Existing scar persists and breathlessness may continue. Oxygen treats hypoxemia. The treatment paragraph is on Hazzard 8e, p1231. The 2026 examination prints pp1232–1233.",
+    "back": "A slower rate of loss of FVC (forced vital capacity). Existing scar persists and breathlessness may continue. Oxygen treats hypoxemia. The treatment paragraph is on Hazzard 8e, p1231. The 2026 examination prints pp1232–1233.",
     "page": 1231,
     "anchor": "exam-p1231-mcq-d8222a690714331a4dd2ad76",
     "questionIds": [
@@ -8700,7 +8663,7 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "exam-p1480-mcq-5967f5970f29d909cde6fe19",
-    "front": "A patient with pneumonia has hemoglobin of 8.3 g/dL, high ferritin, low transferrin and creatinine of 1.9 mg/dL. What must you establish before prescribing an ESA?",
+    "front": "A patient with pneumonia has hemoglobin of 8.3 g/dL, high ferritin, low transferrin and creatinine of 1.9 mg/dL. What must you establish before prescribing an ESA (Erythropoiesis-stimulating agents)?",
     "back": "Confirm persistent CKD-related anemia and address reversible causes, including inflammation. The exam favors renal anemia with an ESA. A single creatinine cannot establish chronicity. Hazzard 8e, p. 1480, and KDIGO 2026, Figure 5.",
     "questionIds": [
       "mcq-5967f5970f29d909cde6fe19"
@@ -8711,7 +8674,7 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-workup",
-    "front": "An independent patient with stable CKD has hemoglobin of 11.1 g/dL and no anemia symptoms. Start an ESA?",
+    "front": "An independent patient with stable CKD has hemoglobin of 11.1 g/dL and no anemia symptoms. Start an ESA (Erythropoiesis-stimulating agents)?",
     "back": "Monitor the trend and finish assessing correctable causes. An ESA is usually unnecessary at this hemoglobin in stable nondialysis CKD. GRS, Nephrology, Chronic Kidney Disease. Related Hazzard 8e evaluation, p. 1480.",
     "questionIds": [
       "mcq-b64b2a93425c5569d9a155e6"
@@ -8850,7 +8813,7 @@
     "page": 1479,
     "anchor": "ch94-inflammaging",
     "front": "How can an older patient have impaired adaptive immunity and persistent inflammatory signaling at the same time?",
-    "back": "Inflammaging is systemic, chronic, low-grade inflammation. Senescent T cells proliferate poorly yet may activate inflammatory pathways. In the marrow, IL-1 favors myeloid differentiation and IL-6 promotes platelet production. Hazzard 8e, p. 1479.",
+    "back": "Inflammaging is systemic, chronic, low-grade inflammation. Senescent T cells proliferate poorly yet may activate inflammatory pathways. In the marrow, IL-1 (interleukin-1) favors myeloid differentiation and IL-6 promotes platelet production. Hazzard 8e, p. 1479.",
     "questionIds": [
       "mcq-cbfe7f3cff9bc361d44a5610"
     ]
@@ -8883,7 +8846,7 @@
     "page": 1673,
     "anchor": "ch104-shock-cdi",
     "front": "Toxin-positive diarrhea, creatinine 2 mg/dL and blood pressure 82/45 mmHg. Which finding changes the route of CDI therapy?",
-    "back": "Hypotension indicates fulminant CDI. Give enteral vancomycin with IV metronidazole and resuscitate. If ileus interferes with delivery, consider rectal vancomycin. Assess early for surgical complications. Hazzard 8e, p. 1673, Table 104-1, and SHEA/IDSA Table 1.",
+    "back": "Hypotension indicates fulminant CDI. Give enteral vancomycin with IV metronidazole and resuscitate. If ileus interferes with delivery, consider rectal vancomycin. Assess early for surgical complications. Hazzard 8e, p. 1673, Table 104-1, and SHEA (Society for Healthcare Epidemiology of America)/IDSA (Infectious Diseases Society of America) Table 1.",
     "questionIds": [
       "mcq-2f8468da786ef8f8b77c15fe"
     ]
@@ -8894,7 +8857,7 @@
     "page": 1672,
     "anchor": "ch104-stable-cdi",
     "front": "A stable 87-year-old develops diarrhea and a positive stool toxin on cefuroxime. Is stopping cefuroxime sufficient?",
-    "back": "Stop unnecessary cefuroxime and treat the active CDI. Oral vancomycin is suitable among the offered drugs. Fidaxomicin is preferred when feasible for initial nonfulminant CDI. Hazzard 8e, p. 1672, Table 104-1, and SHEA/IDSA 2021.",
+    "back": "Stop unnecessary cefuroxime and treat the active CDI. Oral vancomycin is suitable among the offered drugs. Fidaxomicin is preferred when feasible for initial nonfulminant CDI. Hazzard 8e, p. 1672, Table 104-1, and SHEA (Society for Healthcare Epidemiology of America)/IDSA (Infectious Diseases Society of America) 2021.",
     "questionIds": [
       "mcq-a7798f290b31f35764fbf6d8"
     ]
@@ -9056,7 +9019,7 @@
   {
     "id": "ch57-bvftd-early",
     "chapter": "57",
-    "front": "What dominates the early picture of behavioral variant FTLD?",
+    "front": "What dominates the early picture of behavioral variant FTLD (frontotemporal lobar dementia)?",
     "back": "A prominent decline in social cognition and behavior and/or executive dysfunction, with at least three of disinhibition, apathy, lost empathy, compulsive behavior and hyperorality. Formal testing and the MMSE may be normal early. Hazzard 8e, p. 873.",
     "page": 873,
     "anchor": "p873",
@@ -9068,7 +9031,7 @@
   {
     "id": "ch57-ppa-pathology",
     "chapter": "57",
-    "front": "Which pathology goes with each PPA variant?",
+    "front": "Which pathology goes with each PPA (progressive aphasia) variant?",
     "back": "Although not consistent in every case: agrammatic PPA is often associated with tau, logopenic PPA with Alzheimer pathology, semantic PPA with TDP-43. Hazzard 8e, p. 873.",
     "page": 873,
     "anchor": "p873",
@@ -9101,7 +9064,7 @@
   {
     "id": "ch57-pdd-one-year",
     "chapter": "57",
-    "front": "How does the chapter separate PDD from DLB?",
+    "front": "How does the chapter separate PDD (Parkinson disease dementia) from DLB (dementia with Lewy bodies)?",
     "back": "Printed wording (Hazzard 8e, p. 870): dementia developing after a year of established parkinsonian motor symptoms is PDD. The DLB sentence describes motor symptoms after dementia and adds “or within one year of motor symptom onset” without naming the event in the parenthesis. Standard one-year rule: use DLB when dementia precedes parkinsonism or begins within one year of motor onset; use PDD for later dementia in established PD (DLB Consortium, 2017).",
     "page": 870,
     "anchor": "p870",
@@ -9149,7 +9112,7 @@
   {
     "id": "ch63-dlb-fluctuations",
     "chapter": "63",
-    "front": "Which cognitive pattern is a core feature of DLB?",
+    "front": "Which cognitive pattern is a core feature of DLB (dementia with Lewy bodies)?",
     "back": "Fluctuating cognition with prominent variations in attention and alertness, alongside recurrent visual hallucinations and spontaneous parkinsonism (Table 63-3). The MMSE typically drops four to five points a year, faster than the three points typical of AD. Hazzard 8e, p. 984.",
     "page": 984,
     "anchor": "p984",
@@ -9161,7 +9124,7 @@
   {
     "id": "ch63-dlb-cholinesterase",
     "chapter": "63",
-    "front": "Which drug class should patients with DLB be tried on?",
+    "front": "Which drug class should patients with DLB (dementia with Lewy bodies) be tried on?",
     "back": "Cholinesterase inhibitors; responses often exceed those in AD, including fewer hallucinations. Levodopa can be used if indicated once fluctuation and hallucinations are stabilized; atypical neuroleptics only cautiously if behavior becomes intolerable. Hazzard 8e, p. 984.\nCurrent practice (not the book): People with DLB may have a severe antipsychotic sensitivity reaction. Avoid antipsychotics whenever feasible. Low-dose quetiapine is often considered when severe symptoms make treatment necessary, but controlled evidence of benefit in DLB is limited. DLB Consortium, 2017.",
     "page": 984,
     "anchor": "p984",
@@ -9174,7 +9137,7 @@
   {
     "id": "ch63-rbd-synuclein",
     "chapter": "63",
-    "front": "How common is REM sleep behavior disorder in DLB, PD and MSA?",
+    "front": "How common is REM (rapid eye movement) sleep behavior disorder in DLB (dementia with Lewy bodies), PD and MSA (multiple system atrophy)?",
     "back": "About 85% of DLB, 15% of Parkinson disease and 60% of MSA. It is common to the α-synuclein disorders and is a core DLB feature. Hazzard 8e, p. 983.",
     "page": 983,
     "anchor": "p983",
@@ -9212,7 +9175,7 @@
   {
     "id": "ch63-psp-eye-movements",
     "chapter": "63",
-    "front": "What eye findings mark PSP?",
+    "front": "What eye findings mark PSP (progressive supranuclear palsy)?",
     "back": "Vertical supranuclear gaze palsy (downward more specific), with the oculocephalic reflex preserved early; square wave jerks and saccadic latency and hypometria, greater with command than pursuit. Hazzard 8e, p. 992.",
     "page": 992,
     "anchor": "p992",
@@ -9223,7 +9186,7 @@
   {
     "id": "ch63-psp-hummingbird",
     "chapter": "63",
-    "front": "What imaging finding does Table 63-5 give for PSP?",
+    "front": "What imaging finding does Table 63-5 give for PSP (progressive supranuclear palsy)?",
     "back": "Dorsal midbrain atrophy with a dilated third ventricle, the hummingbird sign; history buzz words are early falls, impaired vertical gaze and axial rigidity; pathology is tau. Hazzard 8e, p. 993.",
     "page": 993,
     "anchor": "p993",
@@ -9234,7 +9197,7 @@
   {
     "id": "ch63-postconcussive",
     "chapter": "63",
-    "front": "What characterizes postconcussive syndrome after mild TBI?",
+    "front": "What characterizes postconcussive syndrome after mild TBI (Traumatic brain injury)?",
     "back": "Headache, dizziness, sleep disturbance, irritability, anxiety, depression, subtle personality change and cognitive complaints in 30% to 80%. The book states that injury severity does not directly correlate with its development; treatment is supportive. Hazzard 8e, p. 995.",
     "page": 995,
     "anchor": "p995",
@@ -9324,7 +9287,7 @@
     "id": "ch82-hyperkalemia-susceptibility",
     "chapter": "82",
     "front": "Why are older patients more susceptible to hyperkalemia?",
-    "back": "Lower kidney function and muscle mass, altered muscle ion regulation, lower renin and aldosterone, and drugs such as ACE inhibitors, ARBs and potassium-sparing diuretics. Hazzard 8e, p. 1270.",
+    "back": "Lower kidney function and muscle mass, altered muscle ion regulation, lower renin and aldosterone, and drugs such as ACE (angiotensin-converting enzyme) inhibitors, ARBs and potassium-sparing diuretics. Hazzard 8e, p. 1270.",
     "page": 1270,
     "anchor": "p1270",
     "questionIds": [
@@ -9348,7 +9311,7 @@
   {
     "id": "ch101-acr-eular",
     "chapter": "101",
-    "front": "What do the 2010 ACR/EULAR RA criteria combine?",
+    "front": "What do the 2010 ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) RA (rheumatoid arthritis) criteria combine?",
     "back": "Joint involvement, serology, acute-phase reactants and symptom duration (Table 101-1); the cohorts had mean ages of 46–58, so their use in late-onset RA is not validated. Hazzard 8e, pp. 1607–1608.",
     "page": 1608,
     "anchor": "p1608",
@@ -9359,8 +9322,8 @@
   {
     "id": "ch101-lora-pattern",
     "chapter": "101",
-    "front": "What clinical pattern does Table 101-2 give for late-onset RA?",
-    "back": "More equal sex ratio, acute onset, oligoarticular large proximal joints, systemic features, absent nodules, high ESR and often negative RF. Hazzard 8e, p. 1610.",
+    "front": "What clinical pattern does Table 101-2 give for late-onset RA (rheumatoid arthritis)?",
+    "back": "More equal sex ratio, acute onset, oligoarticular large proximal joints, systemic features, absent nodules, high ESR and often negative RF (rheumatoid factor). Hazzard 8e, p. 1610.",
     "page": 1610,
     "anchor": "p1610",
     "questionIds": [
@@ -9370,7 +9333,7 @@
   {
     "id": "ch101-lora-seropositive",
     "chapter": "101",
-    "front": "What does RF seropositivity mean in late-onset RA?",
+    "front": "What does RF (rheumatoid factor) seropositivity mean in late-onset RA (rheumatoid arthritis)?",
     "back": "As in younger patients, more severe disease, more erosions, worse function and increased mortality. Hazzard 8e, p. 1610.",
     "page": 1610,
     "anchor": "p1610",
@@ -9381,8 +9344,8 @@
   {
     "id": "ch101-tb-before-anti-tnf",
     "chapter": "101",
-    "front": "What testing precedes anticytokine therapy in RA?",
-    "back": "Tuberculosis skin testing or an interferon-γ release assay and a chest x-ray, because tuberculosis usually reflects reactivation of latent infection. Hazzard 8e, p. 1617.\nCurrent practice (not the book): Check hepatitis B status before a biologic DMARD, including anti-TNF therapy. HBsAg, anti-HBc and anti-HBs guide prophylaxis or monitoring with the appropriate specialist. Assess latent tuberculosis separately. EULAR, 2022 (published 2023).",
+    "front": "What testing precedes anticytokine therapy in RA (rheumatoid arthritis)?",
+    "back": "Tuberculosis skin testing or an interferon-γ release assay and a chest x-ray, because tuberculosis usually reflects reactivation of latent infection. Hazzard 8e, p. 1617.\nCurrent practice (not the book): Check hepatitis B status before a biologic DMARD, including anti-TNF (tumor necrosis factor) therapy. HBsAg, anti-HBc and anti-HBs guide prophylaxis or monitoring with the appropriate specialist. Assess latent tuberculosis separately. EULAR (European League Against Rheumatism), 2022 (published 2023).",
     "page": 1617,
     "anchor": "p1617",
     "questionIds": [
@@ -9500,7 +9463,7 @@
     "id": "ch105-hcap-definition",
     "chapter": "105",
     "front": "Which exposures met Hazzard’s historical definition of health care–associated pneumonia?",
-    "back": "Hospitalization for ≥2 days in the past 90 days, nursing-home or extended-care residence, home infusion, dialysis in the past 30 days, home wound care, or a family member with a multidrug-resistant pathogen (p1682). Current practice: ATS/IDSA retired HCAP as a trigger for broad-spectrum treatment. For community-acquired pneumonia, assess severity and locally validated MRSA or Pseudomonas risk factors (2019, question 11).",
+    "back": "Hospitalization for ≥2 days in the past 90 days, nursing-home or extended-care residence, home infusion, dialysis in the past 30 days, home wound care, or a family member with a multidrug-resistant pathogen (p1682). Current practice: ATS/IDSA retired HCAP as a trigger for broad-spectrum treatment. For community-acquired pneumonia, assess severity and locally validated MRSA (methicillin-resistant SA) or Pseudomonas risk factors (2019, question 11).",
     "page": 1682,
     "anchor": "p1682",
     "questionIds": [
@@ -9535,7 +9498,7 @@
     "id": "ch105-admission-criteria",
     "chapter": "105",
     "front": "Which severity scores mark the need for admission?",
-    "back": "PSI class III or higher, or CURB-65 of 2 or more; a short-stay unit suits CURB-65 of 2 or PSI III. Hazzard 8e, p. 1687.\nCurrent practice (not the book): ATS/IDSA prefers the PSI together with clinical judgment to guide the inpatient/outpatient decision. Ability to take oral treatment, functional impairment and home support can change the decision even at a low score. ATS/IDSA, 2019, question 6.",
+    "back": "PSI (Pneumonia Severity Index) class III or higher, or CURB-65 of 2 or more; a short-stay unit suits CURB-65 of 2 or PSI III. Hazzard 8e, p. 1687.\nCurrent practice (not the book): ATS/IDSA prefers the PSI together with clinical judgment to guide the inpatient/outpatient decision. Ability to take oral treatment, functional impairment and home support can change the decision even at a low score. ATS/IDSA, 2019, question 6.",
     "page": 1687,
     "anchor": "p1687",
     "questionIds": [
@@ -9571,7 +9534,7 @@
     "id": "ch105-tst-bcg",
     "chapter": "105",
     "front": "What causes a false-positive tuberculin skin test, and what can IGRA not tell you?",
-    "back": "Nontuberculous mycobacteria and BCG vaccination. IGRA cannot separate past from current infection or latent from active TB. Hazzard 8e, p. 1693.",
+    "back": "Nontuberculous mycobacteria and BCG (bacillus Calmette-Guerin) vaccination. IGRA cannot separate past from current infection or latent from active TB. Hazzard 8e, p. 1693.",
     "page": 1693,
     "anchor": "p1693",
     "questionIds": [
@@ -9590,7 +9553,7 @@
   {
     "id": "ch106-cauti-definition",
     "chapter": "106",
-    "front": "What defines CAUTI in the chapter?",
+    "front": "What defines CAUTI (Catheter-associated UTI) in the chapter?",
     "back": "A catheter carrier with compatible signs or symptoms (fever, rigors, clear-cut delirium without another cause, suprapubic or flank pain, pelvic pain), or urinary symptoms within 48 hours of removal, together with at least 10^5 cfu/mL in a single catheter specimen. Hazzard 8e, p. 1700.",
     "page": 1700,
     "anchor": "p1700",
@@ -9615,7 +9578,7 @@
   {
     "id": "ch106-no-uti-workup",
     "chapter": "106",
-    "front": "In a PALTC resident without urinary signs or symptoms, which changes should not prompt a UTI evaluation?",
+    "front": "In a PALTC (postacute/long-term care) resident without urinary signs or symptoms, which changes should not prompt a UTI evaluation?",
     "back": "Behavioral change (other than delirium), functional decline, falls, anorexia or a change in the character of the urine. Hazzard 8e, p. 1705. Odor or color may change with hydration, diet or medicines.",
     "page": 1705,
     "anchor": "p1705",
@@ -9629,7 +9592,7 @@
   {
     "id": "ch106-mrsa-in-urine",
     "chapter": "106",
-    "front": "What should MRSA in an older adult's urine prompt you to consider?",
+    "front": "What should MRSA (methicillin-resistant S aureus) in an older adult's urine prompt you to consider?",
     "back": "Staphylococcal bacteremia as a potential source; urinary infection can be hematogenous, especially when S aureus grows without an indwelling catheter. Hazzard 8e, pp. 1702, 1707.",
     "page": 1707,
     "anchor": "p1707",
@@ -9641,7 +9604,7 @@
     "id": "ch106-ltcf-organisms",
     "chapter": "106",
     "front": "Which organisms cause UTI in long-term care residents?",
-    "back": "E coli remains most frequent, followed by Proteus, Klebsiella, Enterococcus, Staphylococcus and Pseudomonas; Acinetobacter, Candida and MRSA are less common. More than one organism appears in 10% to 25% of bacteriuric residents. Hazzard 8e, p. 1707.",
+    "back": "E coli remains most frequent, followed by Proteus, Klebsiella, Enterococcus, Staphylococcus and Pseudomonas; Acinetobacter, Candida and MRSA (methicillin-resistant S aureus) are less common. More than one organism appears in 10% to 25% of bacteriuric residents. Hazzard 8e, p. 1707.",
     "page": 1707,
     "anchor": "p1707",
     "questionIds": [
@@ -9652,7 +9615,7 @@
     "id": "ch106-complicated-uti-drugs",
     "chapter": "106",
     "front": "Why are nitrofurantoin and fosfomycin wrong for complicated UTI?",
-    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, resistance risk and local susceptibility. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA complicated UTI guideline, 2025.",
+    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, resistance risk and local susceptibility. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA (Infectious Diseases Society of America) complicated UTI guideline, 2025.",
     "page": 1711,
     "anchor": "p1711",
     "questionIds": [
@@ -9676,8 +9639,8 @@
   {
     "id": "ch81-gold-abe",
     "chapter": "81",
-    "front": "In the current GOLD framework, which exacerbation history puts a patient in group E, and when may initial triple therapy be appropriate?",
-    "back": "One or more moderate or severe exacerbations in the previous 12 months puts a patient in E. Start LABA plus LAMA in most group B or E patients. In group E, consider adding ICS at blood eosinophils ≥300 cells/µL; concomitant asthma calls for ICS. Hazzard 8e, pp1253–1254, uses the earlier ABCD groups. Current practice: GOLD 2027, assessment and initial treatment, PDF pp56 and 79.",
+    "front": "In the current GOLD (Global Initiative for Obstructive Lung Disease) framework, which exacerbation history puts a patient in group E, and when may initial triple therapy be appropriate?",
+    "back": "One or more moderate or severe exacerbations in the previous 12 months puts a patient in E. Start LABA plus LAMA (long-acting muscarinic antagonists) in most group B or E patients. In group E, consider adding ICS (inhaled corticosteroids) at blood eosinophils ≥300 cells/µL; concomitant asthma calls for ICS. Hazzard 8e, pp1253–1254, uses the earlier ABCD groups. Current practice: GOLD 2027, assessment and initial treatment, PDF pp56 and 79.",
     "page": 1253,
     "anchor": "p1253",
     "questionIds": []
@@ -9698,7 +9661,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "15-ft walk time; abnormal = slowest 20%, stratified by gender and height (p620).",
+    "back": "4.6-m (15-ft) walk time; abnormal = slowest 20%, stratified by gender and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -9799,22 +9762,9 @@
     "page": 711
   },
   {
-    "id": "ch55-study-recall-10",
-    "chapter": "55",
-    "front": "What therapy-intensity requirement distinguishes a Medicare-certified inpatient rehab facility from a skilled nursing facility?",
-    "back": "Hazzard states that a Medicare-certified inpatient rehabilitation hospital provides intensive therapy with a minimum of 3 hours of therapy daily (plus daily physician visits, 24-hour rehab nursing, interdisciplinary team, and qualifying case mix), whereas a skilled nursing facility has no requirements for intensity or duration of therapy sessions (p822). Under CMS coverage criteria, this is generally 3 hours/day on at least 5 days/week or 15 hours over 7 consecutive days in documented cases.",
-    "questionIds": [],
-    "recallKeys": [
-      "55s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p822",
-    "page": 822
-  },
-  {
     "id": "ch55-study-recall-7",
     "chapter": "55",
-    "front": "What is the MIRE protocol, and how did sensation after treatment compare with placebo?",
+    "front": "What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?",
     "back": "890-nm near-infrared light pads, 30-minute sessions, three times a week, 12 treatments total; the majority of studies show it is no more effective than placebo in improving sensation (studies are conflicting) (p826).",
     "questionIds": [],
     "recallKeys": [
@@ -9827,7 +9777,7 @@
   {
     "id": "ch58-study-recall-3",
     "chapter": "58",
-    "front": "What are the CAM's sensitivity and specificity?",
+    "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
     "back": "Sensitivity 94–100%, specificity 90–95% (p880).",
     "questionIds": [],
     "recallKeys": [
@@ -9853,7 +9803,7 @@
   {
     "id": "ch59-study-recall-3",
     "chapter": "59",
-    "front": "In the Framingham study, what percentage of APOE ε4 homozygotes developed AD by age 85, versus noncarriers?",
+    "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease) by age 85, versus noncarriers?",
     "back": "55% of ε4 homozygotes vs. 9% of noncarriers (27% for heterozygotes) (p895).",
     "questionIds": [],
     "recallKeys": [
@@ -9879,7 +9829,7 @@
   {
     "id": "ch60-study-recall-4",
     "chapter": "60",
-    "front": "How common are psychotic symptoms in AD versus in dementia with Lewy bodies or Parkinson disease dementia?",
+    "front": "How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?",
     "back": "20% to 30% in AD; over 50% in DLB/Parkinson disease dementia (p923).",
     "questionIds": [],
     "recallKeys": [
@@ -9892,7 +9842,7 @@
   {
     "id": "ch60-study-recall-15",
     "chapter": "60",
-    "front": "Benzodiazepines are used in what proportion of AD patients despite limited efficacy evidence, and which ones are preferred if used?",
+    "front": "Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?",
     "back": "8.5% to 20%; short-acting preferred, and glucuronidated agents — oxazepam, temazepam, or lorazepam — are preferable with complex medical comorbidities (p931).",
     "questionIds": [],
     "recallKeys": [
@@ -9905,7 +9855,7 @@
   {
     "id": "ch61-study-recall-8",
     "chapter": "61",
-    "front": "What is the \"1-year rule\" used to distinguish PDD from DLB?",
+    "front": "What is the \"1-year rule\" used to distinguish PDD (Parkinson disease dementia) from DLB (dementia with Lewy bodies)?",
     "back": "In PDD, established motor parkinsonism begins more than one year before dementia. Dementia before, together with, or within one year after parkinsonism fits the DLB timing convention (p939, DLB Consortium 2017).",
     "questionIds": [],
     "recallKeys": [
@@ -9931,7 +9881,7 @@
   {
     "id": "ch63-study-recall-1",
     "chapter": "63",
-    "front": "What is the \"1-year rule\" used to separate DLB from PDD?",
+    "front": "What is the \"1-year rule\" used to separate DLB (dementia with Lewy bodies) from PDD (Parkinson disease dementia)?",
     "back": "Ch 63, p984, prints “predate parkinsonism by 12 months” as the research criterion. This conflicts with the timing described in Ch 57, p870. There, DLB includes dementia preceding or occurring within one year of parkinsonism, and PDD describes dementia after a year of established motor PD. Current practice (not the book): DLB is diagnosed when dementia occurs before or concurrently with parkinsonism; the 1-year rule between onset of dementia and parkinsonism is kept for research DLB-vs-PDD distinction — DLB Consortium (McKeith et al.), 2017.",
     "questionIds": [],
     "recallKeys": [
@@ -9944,7 +9894,7 @@
   {
     "id": "ch63-study-recall-2",
     "chapter": "63",
-    "front": "How does the typical MMSE decline rate in DLB compare to AD?",
+    "front": "How does the typical MMSE decline rate in DLB compare to AD (Alzheimer disease)?",
     "back": "DLB often declines faster: a drop of 4–5 points/year is common vs 3 points/year typical for AD (p984).",
     "questionIds": [],
     "recallKeys": [
@@ -9957,7 +9907,7 @@
   {
     "id": "ch63-study-recall-9",
     "chapter": "63",
-    "front": "What proportion of nfvPPA cases show TDP-43 pathology versus tau pathology at autopsy?",
+    "front": "What proportion of nfvPPA (nonfluent variant primary progressive aphasia) cases show TDP-43 (TAR DNA binding protein 43) pathology versus tau pathology at autopsy?",
     "back": "About 20% show TDP-43 (usually type A); the majority show tau pathology (CBD most common, then PSP, then Pick) (p988).",
     "questionIds": [],
     "recallKeys": [
@@ -9970,7 +9920,7 @@
   {
     "id": "ch63-study-recall-11",
     "chapter": "63",
-    "front": "What is the approximate 3-year survival in ALS, and what is the most common cause of death?",
+    "front": "What is the approximate 3-year survival in ALS (amyotrophic lateral sclerosis), and what is the most common cause of death?",
     "back": "About 50% survival at 3 years; aspiration or respiratory failure is the most common cause of death (p991).",
     "questionIds": [],
     "recallKeys": [
@@ -9983,7 +9933,7 @@
   {
     "id": "ch63-study-recall-13",
     "chapter": "63",
-    "front": "In PSP, is downward or upward vertical gaze palsy more diagnostically specific, and why?",
+    "front": "In PSP (progressive supranuclear palsy), is downward or upward vertical gaze palsy more diagnostically specific, and why?",
     "back": "Downward gaze palsy is more specific, because mild vertical gaze limitation is normal with aging (p992).",
     "questionIds": [],
     "recallKeys": [
@@ -10360,7 +10310,7 @@
   {
     "id": "ch57-study-recall-8",
     "chapter": "57",
-    "front": "What fraction of patients diagnosed with MCI progress to AD, and over what time frame?",
+    "front": "What fraction of patients diagnosed with MCI (mild cognitive impairment) progress to AD (Alzheimer disease), and over what time frame?",
     "back": "Longitudinal research cited in the book suggests 80% will develop AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while as many as 15–40% may revert to normal on later testing (p869).",
     "questionIds": [],
     "recallKeys": [
@@ -10412,7 +10362,7 @@
   {
     "id": "ch57-study-recall-17",
     "chapter": "57",
-    "front": "Which PPA variant preserves single-word repetition while sentence repetition fails, and why?",
+    "front": "Which PPA (primary progressive aphasia) variant preserves single-word repetition while sentence repetition fails, and why?",
     "back": "Logopenic aphasia. The hypothesized mechanism is a short-term working memory deficit; single-word repetition needs minimal working memory (p874).",
     "questionIds": [],
     "recallKeys": [
@@ -10438,7 +10388,7 @@
   {
     "id": "ch68-study-recall-9",
     "chapter": "68",
-    "front": "Which two HLA alleles should prompt genotype screening before starting carbamazepine, and why?",
+    "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
     "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated SJS/TEN. HLA-A31:01 is associated with several carbamazepine hypersensitivity reactions and occurs across multiple ancestries. Hazzard groups the two alleles together geographically [sic], whereas CPIC describes different population distributions (p1065, CPIC).",
     "questionIds": [],
     "recallKeys": [
@@ -10625,7 +10575,7 @@
     "id": "ch97-study-recall-3",
     "chapter": "97",
     "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
-    "back": "Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a fever ≥101.5°F; give 100 mg IM hydrocortisone if oral intake is not possible (p1526, p1531–1532).",
+    "back": "Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a fever ≥38.6 °C (101.5 °F); give 100 mg IM hydrocortisone if oral intake is not possible (p1526, p1531–1532).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-3"
@@ -11119,7 +11069,7 @@
     "id": "ch104-study-recall-8",
     "chapter": "104",
     "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current US guidance differ?",
-    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA clinical practice guideline, 2015.",
+    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA (American Dental Association) clinical practice guideline, 2015.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
@@ -11148,7 +11098,7 @@
   {
     "id": "ch104-study-recall-10",
     "chapter": "104",
-    "front": "What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT for refractory relapse?",
+    "front": "What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
     "back": "About 15% develop symptomatic CDI; FMT success rate is 80–90% (p1675).",
     "questionIds": [],
     "recallKeys": [
@@ -11162,7 +11112,7 @@
     "id": "ch104-study-recall-12",
     "chapter": "104",
     "front": "What is the classic definition of fever of unknown origin (FUO)?",
-    "back": "Temperature >101°F (38.3°C) for at least 3 weeks, undiagnosed after 1 week of medical evaluation (p1675).",
+    "back": "Temperature >38.3 °C (101 °F) for at least 3 weeks, undiagnosed after 1 week of medical evaluation (p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-12"
@@ -11434,7 +11384,7 @@
   {
     "id": "ch108-study-recall-7",
     "chapter": "108",
-    "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose (SD-IIV4), and what were the results of the zanamivir-vs-rimantadine nursing-home prophylaxis trial?",
+    "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the zanamivir-vs-rimantadine nursing-home prophylaxis trial?",
     "back": "HD-IIV4 contains 4× the antigen dose per component and generates higher antibody levels/effectiveness in older adults. In the RCT, zanamivir chemoprophylaxis cut influenza risk to 3% vs. 8% with rimantadine (p = 0.038) (p1735).",
     "questionIds": [],
     "recallKeys": [
@@ -11527,7 +11477,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute/long-term care sector despite its small share of cases?",
-    "back": "The CFS was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. The postacute/LTC sector accounted for over a quarter (>25%) of deaths despite only about 2% of total confirmed cases (as of November 2020) (p1739).",
+    "back": "The CFS (Clinical Frailty Scale) was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. The postacute/LTC sector accounted for over a quarter (>25%) of deaths despite only about 2% of total confirmed cases (as of November 2020) (p1739).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
@@ -11540,7 +11490,7 @@
     "id": "ch65-study-recall-5",
     "chapter": "65",
     "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
-    "back": "PHQ Question 9 ≥1, MADRS Question 10 ≥3, or QIDS-SR Question 12 ≥1 (p1013).",
+    "back": "PHQ (Patient Health Questionnaire) Question 9 ≥1, MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 ≥3, or QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Question 12 ≥1 (p1013).",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-5"
@@ -11552,7 +11502,7 @@
   {
     "id": "ch65-study-recall-9",
     "chapter": "65",
-    "front": "What is the typical initial ECT course (frequency and duration), and what happens to short-term memory loss?",
+    "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
     "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice: ECT frequency and duration. ECT is commonly given 2–3 times weekly, often for 6–12 treatments. Some patients experience longer-lasting gaps in autobiographical memory. American Psychiatric Association, What Is Electroconvulsive Therapy?.",
     "questionIds": [],
     "recallKeys": [
@@ -11660,7 +11610,7 @@
     "id": "ch75-study-recall-7",
     "chapter": "75",
     "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do LV end-systolic and progressive LV enlargement affect referral for surgery?",
-    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
+    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF (left ventricular ejection fraction) ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
@@ -12934,7 +12884,7 @@
     "id": "ch67-study-recall-7",
     "chapter": "67",
     "front": "What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?",
-    "back": "An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD may help assessment. (p. 1048)",
+    "back": "An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD (Pain Assessment in Advanced Dementia) may help assessment. (p. 1048)",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-7"
@@ -13180,8 +13130,8 @@
   {
     "id": "ch95-study-recall-7",
     "chapter": "95",
-    "front": "What is critical for successful oral TKI treatment of CML?",
-    "back": "Daily adherence and careful response monitoring; PCR provides sensitive monitoring, and comorbid cardiac/thrombotic risks inform drug selection. (p. 1490)",
+    "front": "What is critical for successful oral TKI (tyrosine kinase inhibitor) treatment of CML?",
+    "back": "Daily adherence and careful response monitoring; PCR (polymerase chain reaction) provides sensitive monitoring, and comorbid cardiac/thrombotic risks inform drug selection. (p. 1490)",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-7"
@@ -13428,7 +13378,7 @@
     "id": "ch50-study-4",
     "chapter": "50",
     "front": "What does the Timed Up and Go include besides walking?",
-    "back": "Rising from the chair, turning after walking ten feet, returning to the chair and sitting down. (p744)",
+    "back": "Rising from the chair, turning after walking 3 m (ten feet), returning to the chair and sitting down. (p744)",
     "questionIds": [],
     "recallKeys": [
       "50s:4"
@@ -13848,19 +13798,6 @@
     "questionIds": [],
     "recallKeys": [
       "16s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p226",
-    "page": 226
-  },
-  {
-    "id": "ch16-study-5",
-    "chapter": "16",
-    "front": "When does the US assessment schedule described here require a new comprehensive MDS?",
-    "back": "At admission, after a major change and annually, with selected sections updated quarterly (p226).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:5"
     ],
     "fromRecall": true,
     "anchor": "p226",
@@ -14690,7 +14627,7 @@
     "id": "ch107-study-9",
     "chapter": "107",
     "front": "When might the clinical appearance alone be insufficient?",
-    "back": "An atypical eruption, suspected organ involvement or a need to distinguish recurrent HSV from zoster can justify confirmatory testing. (p1727)",
+    "back": "An atypical eruption, suspected organ involvement or a need to distinguish recurrent HSV (herpes simplex virus) from zoster can justify confirmatory testing. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:9"
@@ -15742,7 +15679,7 @@
   {
     "id": "ch64-study-1",
     "chapter": "64",
-    "front": "Which features should be documented when characterizing a TBI?",
+    "front": "Which features should be documented when characterizing a TBI (traumatic brain injury)?",
     "back": "Severity, Glasgow Coma Scale, duration of loss of consciousness and amnesia, frequency, mechanism, focal or diffuse injury, and accompanying lesions (p997).",
     "questionIds": [],
     "recallKeys": [
@@ -15794,7 +15731,7 @@
   {
     "id": "ch64-study-5",
     "chapter": "64",
-    "front": "Which injury history is associated with CTE?",
+    "front": "Which injury history is associated with CTE (chronic traumatic encephalopathy)?",
     "back": "Repetitive head impacts, including repeated subconcussive impacts that produce no recognized concussion (p997, p999).",
     "questionIds": [],
     "recallKeys": [
@@ -15924,8 +15861,8 @@
   {
     "id": "ch64-study-15",
     "chapter": "64",
-    "front": "What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS scheme?",
-    "back": "A single pathognomonic cortical lesion is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT distribution features indicate low CTE (corresponding to stages I–II), and 5 or more indicate high CTE (stages III–IV) (p1001, p1004).",
+    "front": "What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS (National Institute of Neurological Disorders and Stroke) scheme?",
+    "back": "A single pathognomonic cortical lesion is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT (neurofibrillary tangle) distribution features indicate low CTE (corresponding to stages I–II), and 5 or more indicate high CTE (stages III–IV) (p1001, p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:15"
@@ -16939,7 +16876,7 @@
     "id": "ch23-study-3",
     "chapter": "23",
     "front": "What forms of unintentional prescription misuse should be sought?",
-    "back": "Accidentally taking more than intended, mixing up medications (not knowing what a drug is prescribed for or combining prescriptions, OTC drugs and dietary supplements), borrowing or stockpiling medications, and harms from overprescription or potentially inappropriate prescribing (p319, p321).",
+    "back": "Accidentally taking more than intended, mixing up medications (not knowing what a drug is prescribed for or combining prescriptions, OTC (over-the-counter) drugs and dietary supplements), borrowing or stockpiling medications, and harms from overprescription or potentially inappropriate prescribing (p319, p321).",
     "questionIds": [],
     "recallKeys": [
       "23s:3"
@@ -19227,7 +19164,7 @@
     "id": "ch40-study-5",
     "chapter": "40",
     "front": "What did the mouse rapamycin studies establish in their model?",
-    "back": "Rapamycin inhibition of mTOR could extend both survival and healthspan in the experiments discussed (p597–598).",
+    "back": "Rapamycin inhibition of mTOR (mammalian target of rapamycin) could extend both survival and healthspan in the experiments discussed (p597–598).",
     "questionIds": [],
     "recallKeys": [
       "40s:5"
@@ -19799,7 +19736,7 @@
     "id": "ch14-study-4",
     "chapter": "14",
     "front": "How can a hospital apply ACE when its older patients are scattered across wards?",
-    "back": "An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)",
+    "back": "An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE [Mobile Acute Care of the Elderly]) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)",
     "questionIds": [],
     "recallKeys": [
       "14s:4"
@@ -19885,19 +19822,6 @@
     "fromRecall": true,
     "anchor": "p200",
     "page": 200
-  },
-  {
-    "id": "ch14-study-11",
-    "chapter": "14",
-    "front": "What are the four PACE enrollment criteria?",
-    "back": "Age 55 or older, residence in the service area, state certification of nursing-home-level need and ability to remain safely in the community with PACE services. (p201)",
-    "questionIds": [],
-    "recallKeys": [
-      "14s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p201",
-    "page": 201
   },
   {
     "id": "ch14-study-12",
@@ -20420,45 +20344,6 @@
     "page": 274
   },
   {
-    "id": "ch19-study-7",
-    "chapter": "19",
-    "front": "What distinguishes an institutional special-needs plan from its community counterpart?",
-    "back": "One serves people in institutions. The equivalent plan applies a similar approach to people in the community with institutional-level needs. (p267)",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p267",
-    "page": 267
-  },
-  {
-    "id": "ch19-study-8",
-    "chapter": "19",
-    "front": "Who qualifies for PACE in the chapter's US example?",
-    "back": "People 55 or older who live in the service area, meet state criteria for nursing-home-level care and can live safely in the community with program support. (p270)",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p270",
-    "page": 270
-  },
-  {
-    "id": "ch19-study-9",
-    "chapter": "19",
-    "front": "Which elements establish the Medicare hospice election described in the book?",
-    "back": "Certification of a terminal prognosis of 6 months or less, choice of comfort-focused care and a signed election of the benefit. (p270)",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p270",
-    "page": 270
-  },
-  {
     "id": "ch19-study-10",
     "chapter": "19",
     "front": "What is the organizational difference between a medical home and an ACO?",
@@ -20862,19 +20747,6 @@
     "page": 293
   },
   {
-    "id": "ch21-study-11",
-    "chapter": "21",
-    "front": "What did the poll find about costs before Medicare age?",
-    "back": "Among respondents aged 50–64, 13% had gone without medical care because of cost in the previous year. Employer insurance also influenced retirement decisions. (p294)",
-    "questionIds": [],
-    "recallKeys": [
-      "21s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p294",
-    "page": 294
-  },
-  {
     "id": "ch21-study-12",
     "chapter": "21",
     "front": "What are the three categories of everyday ageism discussed?",
@@ -21254,7 +21126,7 @@
   {
     "id": "ch2-study-11",
     "chapter": "2",
-    "front": "What three types of performance does the SPPB sample?",
+    "front": "What three types of performance does the SPPB (Short Physical Performance Battery) sample?",
     "back": "Standing balance, gait speed over 4 meters and repeated chair stands as a measure of lower-extremity strength. (p34)",
     "questionIds": [],
     "recallKeys": [

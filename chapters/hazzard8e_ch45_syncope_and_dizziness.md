@@ -244,7 +244,7 @@ The treatment of OH and postprandial hypotension (PPH) starts with nonpharmacolo
 
 > **Safety correction to the printed dose on p. 675.** The study used octreotide **50 micrograms** subcutaneously before an oral glucose load in recumbent older participants. The milligram dose in the sentence below is a 1,000-fold unit error. This small study was not a routine prescribing regimen. [Jansen et al., Journal of Clinical Endocrinology & Metabolism, 1989](https://pubmed.ncbi.nlm.nih.gov/2646315/).
 
-Pharmacologic treatment for severe forms of OH and PPH includes caffeine consumption, 250 mg (2 cups brewed) in the morning, fludrocortisone 0.1 to 0.5 mg po daily, midodrine 2.5 to 10 mg po TID, and octreotide <del>50 mg</del> subQ, 30 minutes pre-meal.
+Pharmacologic treatment for severe forms of OH and PPH includes caffeine consumption, 250 mg (2 cups [480 mL] brewed) in the morning, fludrocortisone 0.1 to 0.5 mg po daily, midodrine 2.5 to 10 mg po TID, and octreotide <del>50 mg</del> subQ, 30 minutes pre-meal.
 
 <span id="ch45-reflex-pacing" data-reader-metadata="exam"></span>For patients with symptomatic cardioinhibitory CSS, atrioventricular sequential (dual chamber) cardiac pacing is the treatment of choice. With appropriate pacing, syncope is abolished in 85% to 90% of patients. For vasodepressor CSS, a recent small randomized controlled trial showed benefit from the alpha-agonist midodrine. Surgical denervation of the carotid sinus may be a treatment option in refractory situations.
 

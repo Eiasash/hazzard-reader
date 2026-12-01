@@ -14,7 +14,7 @@ Kidney aging affects both structure and function. Baseline homeostasis is usuall
 
 Hypertension and diabetes accelerate age-related changes. Increasing survival into old age contributes to the growing number receiving kidney replacement therapy, beyond greater willingness to offer treatment (<a href="?chapter=82#p1267">p1267</a>).
 
-The US data report ESKD treatment initiation of approximately **1.27 per 1000** at ages **65–69**, **1.43 per 1000** at **70–75**, and a peak of **1.82 per 1000** at **80–84**. Over the preceding **10 years**, replacement therapy increased **35%** in those **75 or older** and **43%** in those **older than 80** (<a href="?chapter=82#p1267">p1267</a>).
+The US data report ESKD (end-stage kidney disease) treatment initiation of approximately **1.27 per 1000** at ages **65–69**, **1.43 per 1000** at **70–75**, and a peak of **1.82 per 1000** at **80–84**. Over the preceding **10 years**, replacement therapy increased **35%** in those **75 or older** and **43%** in those **older than 80** (<a href="?chapter=82#p1267">p1267</a>).
 
 **Human kidney mass and size eventually decline; rat kidney weight increases throughout life.** Animal findings cannot simply be applied to humans. This page places peak human mass/size in the **fourth decade**; the later gross-anatomy paragraph places maximum weight/volume in the **third decade** (<a href="?chapter=82#p1267">p1267</a>; <a href="?chapter=82#p1271">p1271</a>). The shared conclusion is subsequent loss of renal mass, predominantly cortex (<a href="?chapter=82#p1271">p1271</a>).
 
@@ -28,7 +28,7 @@ Lost nephrons leave tubular degeneration/interstitial fibrosis; remaining tubule
 
 Greater transmitted pressure pulsatility may injure the renal microvasculature. Consider renal embolization when an older person with extensive vascular disease develops accelerated functional loss, particularly if embolization is evident elsewhere (<a href="?chapter=82#p1273">p1273</a>).
 
-Genetic and environmental factors both matter. Rat strains differ markedly in susceptibility. Human familial variation and APOL1 variants associated with recent African ancestry support inherited susceptibility to several nondiabetic kidney diseases. Hypertension and diabetes are the commonest environmental disease accelerators (<a href="?chapter=82#p1273">p1273</a>).
+Genetic and environmental factors both matter. Rat strains differ markedly in susceptibility. Human familial variation and APOL1 (apoL1) variants associated with recent African ancestry support inherited susceptibility to several nondiabetic kidney diseases. Hypertension and diabetes are the commonest environmental disease accelerators (<a href="?chapter=82#p1273">p1273</a>).
 
 <a id="p1274"></a>**[<a href="?chapter=82#p1274">p. 1274</a>]**
 
@@ -40,9 +40,9 @@ Hyperfiltration is a proposed pressure-injury mechanism, largely supported by re
 
 <a id="p1275"></a>**[<a href="?chapter=82#p1275">p. 1275</a>]**
 
-ACE inhibition reduces efferent arteriolar vasoconstriction/intraglomerular pressure. Its benefit in underlying disease does not establish prevention of normal age-related change. The chapter prioritizes preserving residual function with blood-pressure control, management of lipids/glycemia/weight, avoidance of nephrotoxins, and adjustment of renally cleared medicines (<a href="?chapter=82#p1275">p1275</a>).
+ACE (angiotensin-converting enzyme) inhibition reduces efferent arteriolar vasoconstriction/intraglomerular pressure. Its benefit in underlying disease does not establish prevention of normal age-related change. The chapter prioritizes preserving residual function with blood-pressure control, management of lipids/glycemia/weight, avoidance of nephrotoxins, and adjustment of renally cleared medicines (<a href="?chapter=82#p1275">p1275</a>).
 
-The book states a systolic target **<120 mm Hg**, and recommends a regimen including an ACE inhibitor or ARB, particularly with albuminuria, while stressing that these drugs do not substitute for blood-pressure control. It reports kidney and cardiovascular benefit of SGLT2 inhibitors in diabetic kidney disease already treated with ACE inhibition (<a href="?chapter=82#p1275">p1275</a>).
+The book states a systolic target **<120 mm Hg**, and recommends a regimen including an ACE inhibitor or ARB (angiotensin receptor blocker), particularly with albuminuria, while stressing that these drugs do not substitute for blood-pressure control. It reports kidney and cardiovascular benefit of SGLT2 (sodium-glucose cotransporter-2) inhibitors in diabetic kidney disease already treated with ACE inhibition (<a href="?chapter=82#p1275">p1275</a>).
 
 Older-donor kidneys have shorter graft life, partly because ischemia/reperfusion and subsequent stresses may amplify pre-existing structural changes. Nevertheless, recipients of such kidneys on average still do better than people remaining on dialysis (<a href="?chapter=82#p1275">p1275</a>).
 
@@ -68,7 +68,7 @@ The book's Cockcroft–Gault calculation is creatinine clearance = **[(140 − a
 
 Figure 82-1 shows the relationship between serum creatinine and calculated creatinine clearance as a curve, not a straight line. At every age the clearance falls most steeply at the low end of the creatinine range and flattens as creatinine rises. An early small rise in creatinine therefore marks a far larger loss of clearance than the same rise at higher values (Figure 82-1, <a href="?chapter=82#p1268">p1268</a>).
 
-Declining filtration also impairs salt/water excretion: replacement fluids require care to avoid extracellular overload. The book notes that the original MDRD formula was derived from community-dwelling volunteers aged **18–70**, was not validated in very old/frail people, and differs materially from other methods at advanced age and weight extremes (<a href="?chapter=82#p1268">p1268</a>).
+Declining filtration also impairs salt/water excretion: replacement fluids require care to avoid extracellular overload. The book notes that the original MDRD (Modification of Diet in Renal Disease) formula was derived from community-dwelling volunteers aged **18–70**, was not validated in very old/frail people, and differs materially from other methods at advanced age and weight extremes (<a href="?chapter=82#p1268">p1268</a>).
 
 <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>
 
@@ -78,7 +78,7 @@ Declining filtration also impairs salt/water excretion: replacement fluids requi
 
 The book calls iothalamate clearance the gold standard but expensive/impractical routinely. It favors **24-hour urine creatinine clearance** over formula estimates in the very old/frail, while explicitly noting that tubular creatinine secretion makes clearance **overestimate GFR**. It describes CKD-EPI as more accurate than original MDRD and cystatin C as avoiding the problem of reduced creatinine production (<a href="?chapter=82#p1269">p1269</a>).
 
-> **Current practice: Estimating GFR with low muscle mass.** KDIGO recommends race-free eGFR estimation using an equation validated in the relevant population. Use combined creatinine–cystatin C estimation when creatinine alone may be unreliable and the result will change a clinical decision, including dosing in sarcopenia or frailty. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+> **Current practice: Estimating GFR with low muscle mass.** KDIGO (Kidney Disease: Improving Global Outcomes) recommends race-free eGFR estimation using an equation validated in the relevant population. Use combined creatinine–cystatin C estimation when creatinine alone may be unreliable and the result will change a clinical decision, including dosing in sarcopenia or frailty. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
 CKD requires kidney damage or reduced function for **3 or more months**. Kidney failure means GFR **<15 mL/min** or need for kidney replacement therapy. Damage, primarily proteinuria in this discussion, can coexist with preserved filtration (<a href="?chapter=82#p1269">p1269</a>).
 
@@ -102,7 +102,7 @@ Older volunteers have reduced ability to modulate medullary oxygenation, increas
 
 <a id="p1270"></a>**[<a href="?chapter=82#p1270">p. 1270</a>]**
 
-Concentrating impairment may reflect tubular defects or altered ADH response; the mechanism is uncertain. Reduced urine acidification limits acid-load excretion. Declines in glucose/amino-acid transport parallel GFR loss and are attributed to lost nephrons rather than intrinsic tubular aging. Increased nephrotoxic susceptibility requires attention to antibiotic selection/dosing and iodinated contrast (<a href="?chapter=82#p1270">p1270</a>).
+Concentrating impairment may reflect tubular defects or altered ADH (antidiuretic hormone) response; the mechanism is uncertain. Reduced urine acidification limits acid-load excretion. Declines in glucose/amino-acid transport parallel GFR loss and are attributed to lost nephrons rather than intrinsic tubular aging. Increased nephrotoxic susceptibility requires attention to antibiotic selection/dosing and iodinated contrast (<a href="?chapter=82#p1270">p1270</a>).
 
 Most body potassium is intracellular in skeletal muscle, so serum potassium incompletely reflects stores, especially under stress. Serum concentration depends on **renal handling and transmembrane shifts**. Insulin/glucagon, adrenergic stimulation, acid–base balance, and osmolality regulate shifts (<a href="?chapter=82#p1270">p1270</a>).
 

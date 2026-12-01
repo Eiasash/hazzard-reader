@@ -160,7 +160,7 @@
       "kind": "study",
       "description": "Identify the task the person wants to regain, the help it requires and the barrier to doing it safely. Those findings guide the device, team and setting.",
       "markUnits": "data/mark-units/55s.json",
-      "drillCount": 2,
+      "drillCount": 1,
       "textLayout": "data/chapter-layout/55s.json"
     },
     {
@@ -648,7 +648,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/67s.json",
-      "drillCount": 8,
+      "drillCount": 7,
       "textLayout": "data/chapter-layout/67s.json"
     },
     {
@@ -722,7 +722,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/16s.json",
-      "drillCount": 15
+      "drillCount": 4
     },
     {
       "number": "39s",
@@ -1674,7 +1674,7 @@
       "file": "hazzard8e_ch14_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/14s.json",
-      "drillCount": 15
+      "drillCount": 10
     },
     {
       "number": "12",
@@ -1719,7 +1719,7 @@
       "file": "hazzard8e_ch19_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/19s.json",
-      "drillCount": 15
+      "drillCount": 6
     },
     {
       "number": "20",
@@ -1749,7 +1749,7 @@
       "file": "hazzard8e_ch21_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/21s.json",
-      "drillCount": 15
+      "drillCount": 10
     },
     {
       "number": "13",

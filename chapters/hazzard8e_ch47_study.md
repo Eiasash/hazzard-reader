@@ -6,7 +6,7 @@ Separate a storage symptom from impaired emptying. Use the history, examination 
 
 ## Bladder function and continence
 
-UI = any involuntary leakage of urine (<a href="?chapter=47#p699">p699</a>).
+UI (urinary incontinence) = any involuntary leakage of urine (<a href="?chapter=47#p699">p699</a>).
 
 Any UI in community-dwelling older adults: **~35%** of women, **~22%** of men (<a href="?chapter=47#p699">p699</a>).
 
@@ -20,7 +20,7 @@ First urge to void (variable, generally): **150–350 mL**; normal bladder capac
 
 ### Abrupt leakage and medication review
 
-**Distinguish three drug mechanisms by the story.** A new dry cough followed immediately by leakage suggests ACE-inhibitor–precipitated stress incontinence. Review enalapril and select an appropriate replacement. A person taking donepezil may instead develop frequency and irresistible urgency through increased cholinergic activity. Oxybutynin reduces detrusor contraction. New constipation, suprapubic fullness and a high postvoid residual (eg, > 200 mL) point to retention, especially in a man with BPH. Stop the antimuscarinic and assess drainage. Reducing a necessary diuretic would not restore contraction (<a href="?chapter=47#p702">pp. 702</a>–<a href="?chapter=47#p704">704</a>, <a href="?chapter=47#p707">707</a>, <a href="?chapter=47#book-table-47-4">Tables 47-4</a> and <a href="?chapter=47#book-table-47-5">47-5</a>).
+**Distinguish three drug mechanisms by the story.** A new dry cough followed immediately by leakage suggests ACE (angiotensin-converting enzyme)-inhibitor–precipitated stress incontinence. Review enalapril and select an appropriate replacement. A person taking donepezil may instead develop frequency and irresistible urgency through increased cholinergic activity. Oxybutynin reduces detrusor contraction. New constipation, suprapubic fullness and a high postvoid residual (eg, > 200 mL) point to retention, especially in a man with BPH (benign prostate hyperplasia). Stop the antimuscarinic and assess drainage. Reducing a necessary diuretic would not restore contraction (<a href="?chapter=47#p702">pp. 702</a>–<a href="?chapter=47#p704">704</a>, <a href="?chapter=47#p707">707</a>, <a href="?chapter=47#book-table-47-4">Tables 47-4</a> and <a href="?chapter=47#book-table-47-5">47-5</a>).
 
 **Identify increased production as well as a weak bladder.** Hyperglycemia can cause osmotic diuresis. Hypercalcemia, loop diuretics and nighttime mobilization of dependent edema may also produce more urine than the person can manage. Hypercalcemia (not hypocalcemia) causes polyuria, and venous insufficiency with dependent edema or fluid overload (not peripheral arterial disease) drives nighttime mobilization of fluid. Atrophic vaginitis produces local irritation, while a new access barrier or delirium can cause acute leakage despite previously effective continence (<a href="?chapter=47#p701">pp. 701</a>–<a href="?chapter=47#p703">703</a>, <a href="?chapter=47#book-table-47-3">Tables 47-3</a> and <a href="?chapter=47#book-table-47-4">47-4</a>).
 
@@ -48,7 +48,7 @@ Mixed: stress + urgency, common in older women.
 
 Functional: cognitive/mobility barrier; these patients may also have lower GU tract abnormalities, most commonly detrusor overactivity (<a href="?chapter=47#p704">p704</a>).
 
-High PVR ("overflow"): obstruction, acontractile bladder, or drug effect.
+High PVR (postvoid residual) ("overflow"): obstruction, acontractile bladder, or drug effect.
 
 **Pitfall.** New cough + stress leakage on an ACE inhibitor → stop/switch the ACE inhibitor, not start an antimuscarinic.
 
@@ -104,7 +104,7 @@ Bladder-retraining protocol after catheter removal — *if the patient is having
 
 Oxybutynin (antimuscarinic) 2.5–5 mg tid — dry mouth, blurry vision, ↑ intraocular pressure, delirium, constipation (<a href="?chapter=47#p712">p712</a>); patients with dementia must be followed for drug-induced delirium (<a href="?chapter=47#p713">p713</a>).
 
-> **Current practice: Choosing an overactive bladder drug.** For an older person with delirium or dementia, avoid strongly anticholinergic bladder drugs when possible. US-labeled vibegron is a beta-3 agonist, 75 mg once daily, also approved for men with persistent overactive bladder on BPH drug therapy. Its label includes warnings for urinary retention and angioedema and does not list a hypertension warning. Discuss cognition, bladder emptying, other medications and patient preference. [FDA prescribing information, revised 2025, §§1–2, 5, 7–8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8) · [AGS Beers Criteria, 2023, Tables 3, 5, and 7](https://doi.org/10.1111/jgs.18372) · [AUA/SUFU, 2024, statements 16–18](https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf#page=24).
+> **Current practice: Choosing an overactive bladder drug.** For an older person with delirium or dementia, avoid strongly anticholinergic bladder drugs when possible. US-labeled vibegron is a beta-3 agonist, 75 mg once daily, also approved for men with persistent overactive bladder on BPH drug therapy. Its label includes warnings for urinary retention and angioedema and does not list a hypertension warning. Discuss cognition, bladder emptying, other medications and patient preference. [FDA prescribing information, revised 2025, §§1–2, 5, 7–8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8) · [AGS (American Geriatrics Society) Beers Criteria, 2023, Tables 3, 5, and 7](https://doi.org/10.1111/jgs.18372) · [AUA (American Urological Association)/SUFU, 2024, statements 16–18](https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf#page=24).
 
 **Mirabegron:** <a href="?chapter=47#book-table-47-12">Table 47-12</a> gives **25–50 mg once daily**, with a **maximum of 25 mg/day** for CrCl **15–20 mL/min** or reduced hepatic function (<a href="?chapter=47#p712">p712</a>). Beta-3 agonists can elevate blood pressure; <a href="?chapter=47#p714">p714</a> advises against their use with **uncontrolled hypertension**.
 
@@ -114,7 +114,7 @@ Oxybutynin (antimuscarinic) 2.5–5 mg tid — dry mouth, blurry vision, ↑ int
 
 Vaginal estrogen ring — 1 ring every 3 months, for atrophic-vaginitis-related urgency UI; <a href="?chapter=47#book-table-47-12">Table 47-12</a> (<a href="?chapter=47#p712">p712</a>) lists a history of gynecologic cancer as a contraindication and breast cancer as a relative contraindication.
 
-> **Current practice: Vaginal estrogen after cancer.** Cancer type and treatment matter. After inadequate relief with nonhormonal treatment, selected breast-cancer survivors may choose low-dose vaginal estrogen after a risk–benefit discussion. For patients taking an aromatase inhibitor, involve the oncologist in that decision. [ACOG clinical consensus, 2021](https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2021/12/treatment-of-urogenital-symptoms-in-individuals-with-a-history-of-estrogen-dependent-breast-cancer). See [AGS Beers 2023 required-article card](?chapter=articles#law-card-ima-article-beers-2023) for systemic versus low-dose vaginal estrogen and the breast-cancer discussion qualification (<a href="?chapter=articles#law-card-ima-article-beers-2023">Table 2</a>, <a href="?chapter=articles#law-card-ima-article-beers-2023">p2061</a>).
+> **Current practice: Vaginal estrogen after cancer.** Cancer type and treatment matter. After inadequate relief with nonhormonal treatment, selected breast-cancer survivors may choose low-dose vaginal estrogen after a risk–benefit discussion. For patients taking an aromatase inhibitor, involve the oncologist in that decision. [ACOG (American College of Obstetricians and Gynecologists) clinical consensus, 2021](https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2021/12/treatment-of-urogenital-symptoms-in-individuals-with-a-history-of-estrogen-dependent-breast-cancer). See [AGS Beers 2023 required-article card](?chapter=articles#law-card-ima-article-beers-2023) for systemic versus low-dose vaginal estrogen and the breast-cancer discussion qualification (<a href="?chapter=articles#law-card-ima-article-beers-2023">Table 2</a>, <a href="?chapter=articles#law-card-ima-article-beers-2023">p2061</a>).
 
 Tamsulosin (alpha blocker, for men) 0.4–0.8 mg qd — less effect on blood pressure (greater blood pressure effects at the 0.8 mg dose) (<a href="?chapter=47#book-table-47-12">Table 47-12</a>, <a href="?chapter=47#p713">p713</a>).
 

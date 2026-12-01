@@ -46,19 +46,19 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 
 **Benzodiazepines (eg, clonazepam).** Highly lipid-soluble benzodiazepines have an increased volume of distribution in older adults, who may also be more sensitive to their effects exclusive of pharmacokinetic changes (Ch 22, pp302–303). When reviewing long-term benzodiazepine therapy, check the original indication and duration: chronic sedative-hypnotic use may cause physical dependence and withdrawal on discontinuation (Ch 11, p169). Ch 23, p319, gives **13%** as the estimated prevalence of benzodiazepine **use** in older adults.
 
-> Current practice (not the book): benzodiazepines increase cognitive and fall risks in older adults; assess the indication and applicable exceptions — AGS Beers Criteria 2023, Table 2.
+> Current practice (not the book): benzodiazepines increase cognitive and fall risks in older adults; assess the indication and applicable exceptions — AGS (American Geriatrics Society) Beers Criteria 2023, Table 2.
 
 <span data-exam-ids="mcq-2d928ababba95770cc9cd5c7"></span>
 
 **Anticoagulant initiation versus continuation.** The 2023 Beers criteria generally favor starting a direct oral anticoagulant for eligible older adults with nonvalvular atrial fibrillation or venous thromboembolism. Warfarin brings greater major bleeding risk and generally comparable or lower effectiveness. Alternatives can be contraindicated or inaccessible. An older patient already doing well on warfarin raises a separate continuation decision (AGS Beers 2023, Table 2, p2057).
 
-> Current practice (not the book): For long-term treatment of nonvalvular atrial fibrillation or VTE in older adults, the Beers panel advises avoiding rivaroxaban when a safer anticoagulant such as apixaban is suitable. Observational comparisons found greater major and gastrointestinal bleeding with rivaroxaban. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
+> Current practice (not the book): For long-term treatment of nonvalvular atrial fibrillation or VTE (venous thromboembolism) in older adults, the Beers panel advises avoiding rivaroxaban when a safer anticoagulant such as apixaban is suitable. Observational comparisons found greater major and gastrointestinal bleeding with rivaroxaban. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
 <span data-exam-ids="mcq-1003c2e78dcf195a31c9d5a2"></span>
 
 **Clonidine during hypertension treatment.** Central alpha agonists may cause bradycardia, orthostatic hypotension and adverse CNS effects—an important consideration when an older patient on antihypertensive therapy develops dizziness or near-syncope. The Beers recommendation is to avoid clonidine as first-line treatment for hypertension, though adverse-effect profiles differ across antihypertensive classes (AGS Beers 2023, Table 2, p2058).
 
-**Absorption versus clearance.** Drug absorption is largely unchanged with aging. Changes in lean body mass and fat affect distribution, while reduced CYP450 oxidative hepatic metabolism and declining renal function can reduce clearance. Because clinical factors such as disease, concomitant medications, organ function and individual sensitivity produce substantial variability, pharmacologic principles alone should not be applied dogmatically; short half-life benzodiazepines and Z-drugs (eg, zolpidem) may carry a fall-related injury risk similar to that of long half-life benzodiazepines (p302–303).
+**Absorption versus clearance.** Drug absorption is largely unchanged with aging. Changes in lean body mass and fat affect distribution, while reduced CYP450 (cytochrome P450) oxidative hepatic metabolism and declining renal function can reduce clearance. Because clinical factors such as disease, concomitant medications, organ function and individual sensitivity produce substantial variability, pharmacologic principles alone should not be applied dogmatically; short half-life benzodiazepines and Z-drugs (eg, zolpidem) may carry a fall-related injury risk similar to that of long half-life benzodiazepines (p302–303).
 
 > Current practice (not the book): For chronic insomnia, offer cognitive behavioral therapy for insomnia (in-person or digital CBT-I) as first-line care rather than benzodiazepines or Z-drugs; if short-term medication is needed after CBT-I fails, low-dose doxepin (<=6 mg), dual orexin receptor antagonists, or ramelteon are safer options, whereas trazodone, mirtazapine, and melatonin lack sufficient evidence — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
 
@@ -70,13 +70,13 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 
 **Consider the specific adverse effect.** Characteristic drug–adverse-effect pairings include fever and neutropenia with clozapine, new joint symptoms and suspected pericardial inflammation with hydralazine, and fractures, enteric infection or interstitial nephritis with prolonged proton-pump inhibitor use. Identifying an exposure focuses the examination and laboratory investigation, although exposure alone does not prove drug causation (Hazzard p928, p1287, p1322–1323, p1624–1625).
 
-**Hydralazine and drug-induced lupus.** Hydralazine and procainamide are the drugs historically associated with drug-induced lupus (DIL) and are well-defined DIL models. Fewer than **20%** of hydralazine-treated patients will develop DIL; the risk is dose-dependent and highest above **200 mg/day** or more than **100 g** cumulative dose. By definition, all patients with DIL are ANA-positive, and more than **90%** with hydralazine-induced lupus have antihistone antibodies (Hazzard p1625).
+**Hydralazine and drug-induced lupus.** Hydralazine and procainamide are the drugs historically associated with drug-induced lupus (DIL) and are well-defined DIL models. Fewer than **20%** of hydralazine-treated patients will develop DIL; the risk is dose-dependent and highest above **200 mg/day** or more than **100 g** cumulative dose. By definition, all patients with DIL are ANA (antinuclear antibody)-positive, and more than **90%** with hydralazine-induced lupus have antihistone antibodies (Hazzard p1625).
 
 ## Completing the medication review
 
 **What is actually taken?** Include prescribed drugs, over-the-counter products, supplements, actual doses and what has been stopped or never dispensed. For example, ask about ginkgo when reviewing warfarin because the combination can increase bleeding risk. A list transferred from hospital cannot reveal omitted purchases or cost-related underuse unless someone asks (p302, p311, p313).
 
-**Overuse, omission and misuse can coexist.** START highlights potentially beneficial therapies that may have been omitted. STOPP and Beers prompt review of potentially inappropriate exposure. Ask whether the trial population resembles the patient, whether the benefit can accrue within the patient’s expected lifespan and whether that outcome matters to the patient. A drug count alone cannot distinguish beneficial polypharmacy from excessive treatment (p303–304, p306–309).
+**Overuse, omission and misuse can coexist.** START (Screening Tool to Alert to Right Treatment) highlights potentially beneficial therapies that may have been omitted. STOPP (Screening Tool of Older Persons potentially inappropriate Prescriptions) and Beers prompt review of potentially inappropriate exposure. Ask whether the trial population resembles the patient, whether the benefit can accrue within the patient’s expected lifespan and whether that outcome matters to the patient. A drug count alone cannot distinguish beneficial polypharmacy from excessive treatment (p303–304, p306–309).
 
 > Current practice (not the book): Updating the 2019 Beers Criteria cited in the chapter, the 2023 update adds avoidance of initiating warfarin (NVAF/VTE), rivaroxaban for long-term NVAF/VTE, aspirin for primary cardiovascular prevention, and all sulfonylureas, adds skeletal muscle relaxants to >=3 CNS-active drugs and opioids to delirium, avoids baclofen when eGFR <60 mL/min, and removes the apixaban CrCl <25 mL/min restriction — AGS Beers Criteria, 2023.
 
@@ -84,7 +84,7 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 
 **Plan a feasible regimen.** Align dosing times where possible, use the minimum effective dose and agree on what to monitor after a drug is reduced or stopped. For limited life expectancy, distinguish symptom relief now from prevention whose benefit may arrive later. Tight glucose control may expose a frail older adult to hypoglycemia, so treatment goals include health status and remaining life expectancy (p313–315).
 
-> Current practice (not the book): Avoid all sulfonylureas (both short- and long-acting) as first- or second-line therapy because of cardiovascular events, all-cause mortality, and hypoglycemia, and avoid sliding-scale insulin without basal insulin; safer alternatives include metformin, SGLT2 inhibitors, GLP-1 receptor agonists, or DPP-4 inhibitors — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
+> Current practice (not the book): Avoid all sulfonylureas (both short- and long-acting) as first- or second-line therapy because of cardiovascular events, all-cause mortality, and hypoglycemia, and avoid sliding-scale insulin without basal insulin; safer alternatives include metformin, SGLT2 (sodium-glucose cotransporter-2) inhibitors, GLP-1 (glucagon-like peptide-1) receptor agonists, or DPP-4 (dipeptidyl peptidase-4) inhibitors — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
 
 ## Israeli context — סקירת תרופות וזכאות בקהילה בישראל
 
@@ -120,7 +120,7 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 **Drug cautions & clinical pitfalls**
 - NSAIDs can cause gastrointestinal bleeding and renal impairment; for osteoarthritis consider exercise/weight reduction, and acetaminophen before NSAIDs when medication is needed (p312).
 
-> Current practice (not the book): For knee osteoarthritis, offer a topical NSAID before considering an oral NSAID. If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time. [ACR/Arthritis Foundation osteoarthritis guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/).
+> Current practice (not the book): For knee osteoarthritis, offer a topical NSAID before considering an oral NSAID. If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time. [ACR (American College of Rheumatology)/Arthritis Foundation osteoarthritis guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/).
 - Tolerating a drug does not prove ongoing benefit. Long-term digoxin with normal systolic function illustrates potential risk without benefit (p312–313).
 - Trial participants may poorly represent frail, multimorbid older adults and older women. Inappropriate prescribing includes omission of beneficial therapy, not only excessive medication (p309, p315).
 

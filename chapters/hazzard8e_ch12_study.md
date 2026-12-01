@@ -15,7 +15,7 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 - For “What Matters” conversations, ask about preferred language and form of address, literacy, cultural beliefs and the desired role of family (Table 12-1, p174). The book lists hearing examinations separately among measures to maintain mobility (p176).
 - Medication: prescribe when needed, review affordability and understanding, and avoid interference with mentation, mobility or patient priorities (p174-175).
 - Primary care physicians report limited time, poor awareness of medication harms, and concern about withdrawal or patient criticism as barriers to deprescribing. Review medicines with the team and involve the patient and caregiver (p174).
-- Computerized support and STOPP/START can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
+- Computerized support and STOPP (Screening Tool of Older Person’s potentially inappropriate Prescriptions)/START (Screening Tool of Alert doctors to the Right Treatment) can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
 
 > Current practice (not the book): Version 3 contains 133 STOPP criteria for potentially inappropriate treatment and 57 START criteria for possible omissions, including new START sections for coagulation and renal disease. Apply them to indication, prognosis, function and patient preference. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/).
 - Mentation: prevent, identify and manage delirium, dementia and depression. Dementia is not normal aging (p175).
@@ -44,8 +44,6 @@ The age-friendly framework gives a shared clinical vocabulary to the people who 
 The Institute for Healthcare Improvement's Triple Aim brings together patient experience, population health and per-person cost. A useful intervention can affect all three, but the measures are not interchangeable. Asking patients what mattered to them measures whether the conversation happened. Reporting less burden or achieving a personal activity is an outcome from the patient's perspective. Reducing a hospital stay or avoiding an unnecessary test changes resource use. State which result was measured in an implementation example and whether there was a comparison group before claiming better health or lower costs (p172–173, p176–177).
 
 The chapter gives the historical scale of the initiative and a growth target. Participation in an initiative is evidence of adoption, not proof that every older person in a participating organization receives an integrated plan on every encounter. A hospital, primary care clinic and home-based service may all work toward the same goals but need different workflows. A nurse seeing a patient several times daily may detect a change in attention; a community clinician who knows the baseline can interpret its novelty; family may know why the activity lost matters. The shared framework is meant to connect those observations across visits and settings (p171–173, p175–177).
-
-> Current practice (not the book): The US Medicare inpatient quality reporting programme introduced mandatory Age Friendly Hospital Measure attestation for calendar-year 2025 reporting and fiscal-year 2027 payment determination. It assesses hospital structures for goals, medications, frailty, social vulnerability and leadership. [CMS Hospital IQR measures, 2025](https://qualitynet.cms.gov/inpatient/iqr/measures).
 
 ### Team skills that make the clinical work possible
 

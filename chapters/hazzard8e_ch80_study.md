@@ -5,7 +5,7 @@ Study summary of Chapter 80 - Respiratory System and Selected Pulmonary Disorder
 ## What the exams asked
 
 - Distinguish the air left after a quiet breath from the air left after maximal expiration. [June 2022 Q40, chapter-level reference](?chapter=80#asked-chapter) · [September 2024 Q39, residual volume](?chapter=80#exam-p1231-mcq-e2505429368dfde81cea15ac).
-- Predict first-second emptying and the FEV1/FVC ratio. [June 2023 Q67, related pulmonary passage](?chapter=80#exam-p1231-mcq-5687d58f50abb0a5affaee3d) · [May 2024 Q28, ratio](?chapter=80#exam-p1231-mcq-122d9fc74517c768b3d882c2). Pages 1280–1281 concern kidney disease.
+- Predict first-second emptying and the FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) ratio. [June 2023 Q67, related pulmonary passage](?chapter=80#exam-p1231-mcq-5687d58f50abb0a5affaee3d) · [May 2024 Q28, ratio](?chapter=80#exam-p1231-mcq-122d9fc74517c768b3d882c2). Pages 1280–1281 concern kidney disease.
 - Identify which aging change affects recoil, and why the ciliary, T-cell and gas-transfer alternatives run in the opposite direction. [June 2026 Q42, elastin](?chapter=80#exam-p1230-mcq-b51ad3fe1826ffb8741047b1) · [gas transfer](?chapter=80#exam-p1231-mcq-b51ad3fe1826ffb8741047b1).
 - Recognize probable pulmonary fibrosis from progressive dyspnea, fine crackles and interstitial change on a chest radiograph. Choose the drug that slows deterioration. [December 2021 Q34, chapter-level reference](?chapter=80#asked-chapter).
 - Explain the benefit of nintedanib and distinguish it from oxygen for hypoxemia. [June 2026 Basic Q131, related treatment passage](?chapter=80#exam-p1231-mcq-d8222a690714331a4dd2ad76). The printed pages 1232–1233 include the CT figure and supportive care. The drug discussion is on p1231.
@@ -23,11 +23,11 @@ Study summary of Chapter 80 - Respiratory System and Selected Pulmonary Disorder
 
 From a maximal inspiration the patient blows out as hard and completely as possible. FEV1 is the volume out in the first second. FVC is the volume of the entire forced breath. Weaker recoil and earlier airway closure disproportionately reduce early emptying. A smaller fraction of the breath therefore leaves in the first second.
 
-> Current practice (not the book): Compare the patient's ratio with its age-appropriate lower limit and interpret it alongside symptoms and exposures before diagnosing airway disease. [ERS/ATS lung function interpretation standard, limits of normal and airflow obstruction](https://doi.org/10.1183/13993003.01499-2021).
+> Current practice (not the book): Compare the patient's ratio with its age-appropriate lower limit and interpret it alongside symptoms and exposures before diagnosing airway disease. [ERS (European Respiratory Society)/ATS (American Thoracic Society) lung function interpretation standard, limits of normal and airflow obstruction](https://doi.org/10.1183/13993003.01499-2021).
 
 <span data-exam-ids="mcq-e2505429368dfde81cea15ac" data-exam-read-page="1231" data-reader-metadata="exam"></span>
 
-Residual volume (RV) is what remains after the hardest possible expiration. When the lung loses recoil, small airways close earlier and trap gas. RV rises and there is correspondingly less air available for the vital capacity maneuver. Functional residual capacity (FRC) is measured at the end of quiet breathing. A loss of inward recoil can shift that resting volume upward, the choice in June 2022 Q40. Full inflation is a third condition: reduced inward recoil favors a higher TLC, while vertebral height loss and stiffer rib joints restrict expansion (Ch 80 pp1230–1231; Ch 81 p1237 on increased RV and FRC).
+Residual volume (RV) is what remains after the hardest possible expiration. When the lung loses recoil, small airways close earlier and trap gas. RV rises and there is correspondingly less air available for the vital capacity maneuver. Functional residual capacity (FRC) is measured at the end of quiet breathing. A loss of inward recoil can shift that resting volume upward, the choice in June 2022 Q40. Full inflation is a third condition: reduced inward recoil favors a higher TLC (total lung capacity), while vertebral height loss and stiffer rib joints restrict expansion (Ch 80 pp1230–1231; Ch 81 p1237 on increased RV and FRC).
 
 The size and detection of the FRC change vary by population. [Quiet and maximal expiration in older and younger adults, Table II](https://www.jci.org/articles/view/104825).
 
@@ -41,7 +41,7 @@ Spirometry cannot measure the air that never leaves the lungs. Gas dilution or b
 
 - Diffusing capacity declines with capillary loss and ventilation–perfusion mismatch (p1231).
 
-DLCO estimates gas transfer using a small inhaled concentration of carbon monoxide and its uptake into blood. Loss of pulmonary capillary surface reduces uptake. Differences in regional ventilation and perfusion further impair efficient gas exchange. A healthy older person may have a lower expected DLCO than a young adult. A low TLC with a low DLCO and progressive exertional symptoms suggests parenchymal disease (p1231).
+DLCO (diffusing capacity of the lung for carbon monoxide) estimates gas transfer using a small inhaled concentration of carbon monoxide and its uptake into blood. Loss of pulmonary capillary surface reduces uptake. Differences in regional ventilation and perfusion further impair efficient gas exchange. A healthy older person may have a lower expected DLCO than a young adult. A low TLC with a low DLCO and progressive exertional symptoms suggests parenchymal disease (p1231).
 
 ## Elastin, airway clearance and immune defense
 
@@ -61,7 +61,7 @@ Senescent cells stop dividing and resist apoptosis. A short-lived secretory resp
 
 ## Recognizing and treating idiopathic pulmonary fibrosis
 
-- IPF is more common after **60**; consider it with insidious progressive exertional dyspnea, cough and basal fine crackles (p1231).
+- IPF (idiopathic pulmonary fibrosis) is more common after **60**; consider it with insidious progressive exertional dyspnea, cough and basal fine crackles (p1231).
 
 - IPF usually reduces total lung capacity and diffusing capacity. Chest CT may show the usual interstitial pneumonia pattern: reticulation, honeycombing and traction bronchiectasis (p1231).
 
@@ -75,7 +75,7 @@ In December 2021 Q34, a 70-year-old lifelong nonsmoker develops slowly progressi
 
 The benefit of nintedanib is slower progression of restriction in lung function studies. It does not imply that dyspnea will promptly improve or that existing scar disappears. Because IPF is primarily fibrotic, treatment centers on antifibrotics rather than chronic steroids or other immunosuppressants (p1231). Preventive antibiotics do not treat fibrosis.
 
-> Current practice (not the book): Oxygen corrects hypoxemia, but the mortality evidence for long-term oxygen in severely hypoxemic COPD cannot simply be applied to IPF. [ATS guideline on home oxygen, Question 4](https://doi.org/10.1164/rccm.202009-3608ST). ATS strongly recommends long-term oxygen for at least 15 hours/day for interstitial lung disease with severe chronic resting hypoxemia. The recommendation rests on very low-certainty evidence in ILD; direct COPD mortality trial data do not establish mortality benefit in IPF. [ATS home oxygen guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/).
+> Current practice (not the book): Oxygen corrects hypoxemia, but the mortality evidence for long-term oxygen in severely hypoxemic COPD cannot simply be applied to IPF. [ATS guideline on home oxygen, Question 4](https://doi.org/10.1164/rccm.202009-3608ST). ATS strongly recommends long-term oxygen for at least 15 hours/day for interstitial lung disease (ILD) with severe chronic resting hypoxemia. The recommendation rests on very low-certainty evidence in ILD; direct COPD mortality trial data do not establish mortality benefit in IPF. [ATS home oxygen guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/).
 
 <span data-exam-ids="mcq-86b262840f3c7de29023078e" data-exam-read-page="1231" data-reader-metadata="exam"></span>
 

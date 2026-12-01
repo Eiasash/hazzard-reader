@@ -8,9 +8,9 @@ A low-trauma fracture can change treatment even when bone density alone does not
 
 ### When a fracture changes the treatment decision
 
-A fall from standing height sufficient to fracture a vertebra identifies skeletal fragility even when the previous DXA showed only low bone mass. A low-trauma L2 fracture changes the decision: this patient needs secondary prevention alongside nutrition and fall assessment. An oral bisphosphonate is reasonable when the patient can follow its administration instructions. A yearly infusion is an alternative when swallowing or adherence is a problem and renal function permits. <a href="?chapter=51#book-table-51-5">Table 51-5</a> gives the available regimens (<a href="?chapter=51#p768">pp768</a>, <a href="?chapter=51#p773">773</a>–<a href="?chapter=51#p776">776</a>).
+A fall from standing height sufficient to fracture a vertebra identifies skeletal fragility even when the previous DXA (dual-energy x-ray absorptiometry) showed only low bone mass. A low-trauma L2 fracture changes the decision: this patient needs secondary prevention alongside nutrition and fall assessment. An oral bisphosphonate is reasonable when the patient can follow its administration instructions. A yearly infusion is an alternative when swallowing or adherence is a problem and renal function permits. <a href="?chapter=51#book-table-51-5">Table 51-5</a> gives the available regimens (<a href="?chapter=51#p768">pp768</a>, <a href="?chapter=51#p773">773</a>–<a href="?chapter=51#p776">776</a>).
 
-DXA compares mineral density with a young-adult reference mean (<a href="?chapter=51#p759">p759</a>). Read the T-score rather than the age-matched Z-score on an older adult's report; for example, an L2–L4 T-score of −3.5 has already crossed the −2.5 threshold (<a href="?chapter=51#p760">p760</a>). Alendronate 70 mg weekly is a treatment dose (<a href="?chapter=51#p774">p774</a>); extra calcium alone cannot supply the antifracture benefit (<a href="?chapter=51#p772">p772</a>). Hazzard lists fragility fractures of the **wrist, vertebrae or hip** as sufficient to trigger therapy without BMD testing, though a baseline BMD can still help monitor adherence and response (<a href="?chapter=51#p768">p768</a>).
+DXA compares mineral density with a young-adult reference mean (<a href="?chapter=51#p759">p759</a>). Read the T-score rather than the age-matched Z-score on an older adult's report; for example, an L2–L4 T-score of −3.5 has already crossed the −2.5 threshold (<a href="?chapter=51#p760">p760</a>). Alendronate 70 mg weekly is a treatment dose (<a href="?chapter=51#p774">p774</a>); extra calcium alone cannot supply the antifracture benefit (<a href="?chapter=51#p772">p772</a>). Hazzard lists fragility fractures of the **wrist, vertebrae or hip** as sufficient to trigger therapy without BMD (bone mineral density) testing, though a baseline BMD can still help monitor adherence and response (<a href="?chapter=51#p768">p768</a>).
 
 > **Current practice: Fracture treatment regardless of BMD.** BHOF recommends treatment after hip or vertebral fracture regardless of BMD. After a distal forearm fracture it recommends treatment with low bone mass and individualization with normal BMD. [BHOF Clinician’s Guide, secondary fracture prevention](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/).
 
@@ -24,13 +24,13 @@ Repeat fracture risk in the first year after a fracture: **20%** (<a href="?chap
 
 ### Connecting bone biology to prevention
 
-Osteocytes respond to mechanical loading. Osteoblast-lineage cells regulate osteoclast development through RANK ligand, and its decoy receptor osteoprotegerin limits that signal. Resorption and formation normally replace bone in coupled cycles. With advancing age, fewer bone-forming cells and a shift of marrow progenitors toward adipocytes reduce replacement of resorbed bone. Loss of estrogen accelerates remodeling at menopause. Sex-steroid loss and secondary disorders contribute in older men as well (<a href="?chapter=51#p760">pp760</a>–<a href="?chapter=51#p768">768</a>).
+Osteocytes respond to mechanical loading. Osteoblast-lineage cells regulate osteoclast development through RANK (receptor activator of nuclear factor kappa-B) ligand, and its decoy receptor osteoprotegerin limits that signal. Resorption and formation normally replace bone in coupled cycles. With advancing age, fewer bone-forming cells and a shift of marrow progenitors toward adipocytes reduce replacement of resorbed bone. Loss of estrogen accelerates remodeling at menopause. Sex-steroid loss and secondary disorders contribute in older men as well (<a href="?chapter=51#p760">pp760</a>–<a href="?chapter=51#p768">768</a>).
 
 <a href="?chapter=51#book-table-51-1">Table 51-1</a> on <a href="?chapter=51#p760">p760</a> prints **normal >−1**, **osteopenia ≤1 but >−2.5** *[sic — the upper bound lacks a minus sign]*, **osteoporosis ≤−2.5**, and severe osteoporosis **≤−2.5 plus a fragility fracture**.
 
 > **Current practice: DXA diagnostic thresholds.** Standard DXA interpretation uses normal **≥−1.0**, low bone mass **below −1.0 and above −2.5**, and osteoporosis **≤−2.5**. [Bone Health and Osteoporosis Foundation](https://www.bonehealthandosteoporosis.org/patients/diagnosis-information/bone-density-examtesting/).
 
-**54 million** Americans at risk of fracture; **~10 million** have osteoporosis, **43 million** have low bone mass (NOF 2018) (<a href="?chapter=51#p760">p760</a>).
+**54 million** Americans at risk of fracture; **~10 million** have osteoporosis, **43 million** have low bone mass (NOF [National Osteoporosis Foundation] 2018) (<a href="?chapter=51#p760">p760</a>).
 
 Women: **>250,000** hip + **>500,000** spine fractures/year. Men: **250,000** fractures/year, **75,000** hip (<a href="?chapter=51#p760">p760</a>).
 
@@ -62,21 +62,21 @@ Estrogen & androgen both **inhibit bone resorption and stimulate bone formation*
 
 ## Assessment and secondary causes
 
-After an unexpected compression fracture or markedly low density, ask what can be reversed. Excess thyroid hormone accelerates remodeling, so the hyperthyroidism row pairs the diagnosis with TSH and thyroxine. Hyperparathyroidism points instead to calcium and PTH, myeloma to a blood count and protein electrophoresis, and androgen-deprivation history or suspected male hypogonadism to endocrine assessment, including bioavailable testosterone and prolactin. Female sex helps estimate baseline risk. It is not a secondary illness. Distinguish a brief prednisone burst from cumulative exposure, and assess secondary causes of osteoporosis (<a href="?chapter=51#p768">pp768</a>–<a href="?chapter=51#p769">769</a>, <a href="?chapter=51#book-table-51-3">Table 51-3</a>).
+After an unexpected compression fracture or markedly low density, ask what can be reversed. Excess thyroid hormone accelerates remodeling, so the hyperthyroidism row pairs the diagnosis with TSH and thyroxine. Hyperparathyroidism points instead to calcium and PTH (parathyroid hormone), myeloma to a blood count and protein electrophoresis, and androgen-deprivation history or suspected male hypogonadism to endocrine assessment, including bioavailable testosterone and prolactin. Female sex helps estimate baseline risk. It is not a secondary illness. Distinguish a brief prednisone burst from cumulative exposure, and assess secondary causes of osteoporosis (<a href="?chapter=51#p768">pp768</a>–<a href="?chapter=51#p769">769</a>, <a href="?chapter=51#book-table-51-3">Table 51-3</a>).
 
 Secondary-cause workup: primary hyperparathyroidism → ionized calcium + PTH; Paget disease → alkaline phosphatase; glucocorticoid use → medical history (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#p769">p769</a>).
 
 Prednisone can reduce osteoblast activity and increase osteoclast-mediated resorption, with bone loss often beginning within six months of starting therapy. The chapter describes an association with ≥7.5 mg/day for more than three months. Age, fracture history and BMD help determine the need for pharmacologic prevention (<a href="?chapter=51#p769">p769</a>). Chronic steroid exposure may suppress the adrenal stress response (Ch 97 <a href="?chapter=97#p1532">p1532</a>).
 
-> **Current practice: Assessment during glucocorticoid therapy.** ACR recommends fracture-risk assessment in adults receiving prednisone-equivalent **≥2.5 mg/day for >3 months**. The ESE/Endocrine Society guidance distinguishes oral stress dosing in minor illness from parenteral coverage when vomiting or hemodynamic instability is present. [ACR glucocorticoid-induced osteoporosis recommendations](https://doi.org/10.1002/acr.25240) · [ESE/Endocrine Society 2024, recommendation 3.1 and Table 8](https://doi.org/10.1210/clinem/dgae250).
+> **Current practice: Assessment during glucocorticoid therapy.** ACR (American College of Rheumatology) recommends fracture-risk assessment in adults receiving prednisone-equivalent **≥2.5 mg/day for >3 months**. The ESE/Endocrine Society guidance distinguishes oral stress dosing in minor illness from parenteral coverage when vomiting or hemodynamic instability is present. [ACR glucocorticoid-induced osteoporosis recommendations](https://doi.org/10.1002/acr.25240) · [ESE/Endocrine Society 2024, recommendation 3.1 and Table 8](https://doi.org/10.1210/clinem/dgae250).
 
-Key clinical risk factors: **age** (the single most critical contributor), current smoking, body weight **< 127 lb**, corticosteroid use **> 3 months**, prior fracture, family history (<a href="?chapter=51#book-table-51-4">Table 51-4</a>) (<a href="?chapter=51#p769">p769</a>).
+Key clinical risk factors: **age** (the single most critical contributor), current smoking, body weight **<57.6 kg (<127 lb)**, corticosteroid use **> 3 months**, prior fracture, family history (<a href="?chapter=51#book-table-51-4">Table 51-4</a>) (<a href="?chapter=51#p769">p769</a>).
 
 **FRAX**: estimates 10-year absolute fracture risk; major limitation — **does not include falls** (<a href="?chapter=51#p770">p770</a>).
 
 **Garvan tool**: includes history of previous falls; gives **5- and 10-year** risk (<a href="?chapter=51#p770">p770</a>).
 
-**<a href="?chapter=51#book-figure-51-7">Figure 51-7</a>** algorithm: combines fall/fracture/age/SARC-F screening with DXA + ALM to jointly diagnose osteoporosis and sarcopenia (<a href="?chapter=51#p770">p770</a>).
+**<a href="?chapter=51#book-figure-51-7">Figure 51-7</a>** algorithm: combines fall/fracture/age/SARC-F (Strength, Assistance with walking, Rising from a chair, Climbing stairs, and Falls) screening with DXA + ALM (appendicular lean mass) to jointly diagnose osteoporosis and sarcopenia (<a href="?chapter=51#p770">p770</a>).
 
 **SARC-F** score **≥ 4** predicts clinically important sarcopenia (~95% specificity) (<a href="?chapter=51#p771">p771</a>).
 
@@ -84,7 +84,7 @@ Fall-risk red flags: can't hold a **semi-tandem stand 10 seconds**; gait speed *
 
 DXA is preferred; in >200,000 postmenopausal women screened in primary care, ~**50%** had previously undetected low BMD (**7%** osteoporosis); BMD screening reduced hip-fracture incidence by **36%** in another study (<a href="?chapter=51#p771">p771</a>).
 
-> **Current practice: Who to screen for osteoporosis.** The USPSTF recommends screening women aged 65 or older and postmenopausal women younger than 65 whose clinical risk assessment indicates increased risk. Evidence is insufficient to recommend for or against screening men. This applies to adults without known osteoporosis or a fragility fracture. [USPSTF, 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening).
+> **Current practice: Who to screen for osteoporosis.** The USPSTF (US Preventive Services Task Force) recommends screening women aged 65 or older and postmenopausal women younger than 65 whose clinical risk assessment indicates increased risk. Evidence is insufficient to recommend for or against screening men. This applies to adults without known osteoporosis or a fragility fracture. [USPSTF, 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening).
 
 10-year fracture probability in an 80-year-old is **>2×** that of a 50-year-old at the same T-score (<a href="?chapter=51#p771">p771</a>).
 
@@ -118,7 +118,7 @@ The date of the last dose can identify the drug. Two missed denosumab injections
 
 **Denosumab** 60 mg SC every 6 months (dose per <a href="?chapter=51#book-table-51-5">Table 51-5</a>, <a href="?chapter=51#p774">p774</a> — the chapter's own prose on <a href="?chapter=51#p776">p776</a> prints "60 μg," a book table-vs-text discrepancy, see chapter note): **40%** ↓ hip, **68%** ↓ vertebral, **20%** ↓ nonvertebral fracture; antifracture effect declines to pretreatment levels **12 months** after stopping, and fracture risk rises markedly in those with prior vertebral fracture (<a href="?chapter=51#p776">p776</a>).
 
-> **Current practice: Denosumab, advanced CKD and stopping treatment.** Plan antiresorptive follow-on before stopping or delaying denosumab. The US boxed warning identifies severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m²), especially dialysis or CKD–mineral and bone disorder. Before treatment, a clinician experienced in CKD-MBD should assess mineral and bone status and correct hypocalcemia. Ensure appropriate calcium and activated vitamin D. In advanced CKD monitor serum calcium weekly for the first month and monthly thereafter. Most severe events occurred 2–10 weeks after injection, especially weeks 2–5. [FDA boxed warning, 2024](https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease) · [Prolia label, §§2.2 and 5.1, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88).
+> **Current practice: Denosumab, advanced CKD and stopping treatment.** Plan antiresorptive follow-on before stopping or delaying denosumab. The US boxed warning identifies severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m²), especially dialysis or CKD–mineral and bone disorder (CKD-MBD). Before treatment, a clinician experienced in CKD-MBD should assess mineral and bone status and correct hypocalcemia. Ensure appropriate calcium and activated vitamin D. In advanced CKD monitor serum calcium weekly for the first month and monthly thereafter. Most severe events occurred 2–10 weeks after injection, especially weeks 2–5. [FDA boxed warning, 2024](https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease) · [Prolia label, §§2.2 and 5.1, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88).
 
 **Teriparatide 20 micrograms SC daily** reduced vertebral and nonvertebral fractures by **65% and 53%**, respectively, in the trial (<a href="?chapter=51#p774">pp774</a>,<a href="?chapter=51#p776">776</a>). <a href="?chapter=51#book-table-51-5">Table 51-5</a> limits therapy to **24 months** because of the osteosarcoma signal in rats; <a href="?chapter=51#p776">p776</a> likewise says **no longer than two years**.
 
@@ -144,7 +144,7 @@ Hazzard limits **teriparatide and abaloparatide to 2 years** because animal stud
 
 New thigh or groin pain after several years of bisphosphonate exposure warrants femur radiographs for a possible incomplete atypical femoral fracture. Look for a transverse or short oblique lesion of the lateral cortex in the subtrochanteric region or shaft, sometimes with local cortical thickening. Symptoms can precede a complete fracture. If plain films are unrevealing and suspicion persists, MRI may identify a stress injury. The absolute risk is low compared with the number of usual fragility fractures prevented (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
-**AFF**: **3.2–50 per 100,000** person-years on bisphosphonates; **>100 per 100,000** with long-term use (<a href="?chapter=51#p777">p777</a>). Hazzard states that **fracture precedes pain in most cases**. New groin or thigh pain warrants femur radiographs for an atypical femoral fracture; a bone scan or MRI may be needed (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
+**AFF (atypical femoral fracture)**: **3.2–50 per 100,000** person-years on bisphosphonates; **>100 per 100,000** with long-term use (<a href="?chapter=51#p777">p777</a>). Hazzard states that **fracture precedes pain in most cases**. New groin or thigh pain warrants femur radiographs for an atypical femoral fracture; a bone scan or MRI may be needed (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
 > **Current practice: Prodromal thigh pain.** FDA bisphosphonate labeling notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture. [Alendronate prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d).
 
@@ -154,13 +154,13 @@ Raloxifene's demonstrated fracture benefit is vertebral. Zoledronic acid can cau
 
 > **Current practice: Zoledronic acid trial results.** HORIZON reported the unrounded placebo mortality of **13.3%** versus **9.6%** with zoledronic acid. US labeling contraindicates the osteoporosis infusion in acute renal impairment or CrCl <35 mL/min. [HORIZON Recurrent Fracture Trial](https://pubmed.ncbi.nlm.nih.gov/17878149/).
 
-**ONJ**: very rare at osteoporosis dosing, **0.001%–0.01%** (<a href="?chapter=51#p776">p776</a>); in postmenopausal women on oral bisphosphonates specifically, **0.02%–0.06%** — a dental check should *not* delay treatment (<a href="?chapter=51#p777">p777</a>).
+**ONJ (osteonecrosis of the jaw)**: very rare at osteoporosis dosing, **0.001%–0.01%** (<a href="?chapter=51#p776">p776</a>); in postmenopausal women on oral bisphosphonates specifically, **0.02%–0.06%** — a dental check should *not* delay treatment (<a href="?chapter=51#p777">p777</a>).
 
 A SARC-F score ≥ 4 (out of 10) is predictive; SARC-F assesses Strength, Assistance with walking, Rising from a chair, Climbing stairs, and Falls (<a href="?chapter=51#p771">p771</a>).
 
 ## Key numbers
 
-- SOF cohort: **54%** of women who suffered a hip fracture had a hip T-score *better* than −2.5 at baseline — **BMD alone under-captures risk**; age matters more (<a href="?chapter=51#p771">p771</a>).
+- SOF (Study of Osteoporotic Fractures) cohort: **54%** of women who suffered a hip fracture had a hip T-score *better* than −2.5 at baseline — **BMD alone under-captures risk**; age matters more (<a href="?chapter=51#p771">p771</a>).
 
 - High-dose vitamin D **bolus** dosing (500,000 IU/year or 60,000 IU/month) **increases fall risk** — avoid (<a href="?chapter=51#p773">p773</a>).
 

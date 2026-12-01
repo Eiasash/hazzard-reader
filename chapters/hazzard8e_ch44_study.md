@@ -8,7 +8,7 @@ Identify whether the main complaint is breathing, an urge to move, dream enactme
 
 **Sleep latency** is the time from trying to sleep until sleep begins. **Wake after sleep onset** adds up the time awake after sleep first begins. Both can increase with age. The second change is visible in <a href="?chapter=44#book-figure-44-1">Figure 44-1</a> as more time awake during the sleep period. Sleep efficiency is time asleep divided by time in bed. Remaining in bed for the same duration while spending more of it awake therefore lowers efficiency. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>, <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>.
 
-Sleep cycles alternate between NREM and REM roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and skeletal muscles are normally quiet. The book notes that whether REM sleep changes with aging is less clear. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>.
+Sleep cycles alternate between NREM (nonrapid eye movement) and REM (rapid eye movement) roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and skeletal muscles are normally quiet. The book notes that whether REM sleep changes with aging is less clear. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">pp. 643</a>–<a href="?chapter=44#p644">644</a>.
 
 Sleep cycles roughly every **90 minutes**; N3 (slow-wave) sleep declines from early adulthood, more so in men; sleep efficiency falls with age (<a href="?chapter=44#p643">p643</a>).
 
@@ -16,27 +16,27 @@ Poor sleep tracks with comorbidity burden more than chronological age; excessive
 
 ## Sleep-disordered breathing
 
-The book diagnoses sleep-disordered breathing at **AHI >15/hour**, or **>5/hour** with significant symptoms or related comorbidities. **AHI >30/hour** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
+The book diagnoses sleep-disordered breathing (SDB) at **AHI (apnea hypopnea index) >15/hour**, or **>5/hour** with significant symptoms or related comorbidities. **AHI >30/hour** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
 
-> **Current practice: Apnea diagnostic thresholds.** Adult obstructive sleep apnea can be diagnosed with **≥15 obstructive respiratory events/hour**, or **≥5/hour** with relevant symptoms or comorbidities. Severe OSA begins at **AHI ≥30/hour** (ICSD-3-TR, VA/DoD 2025 guideline, Appendix F).
+> **Current practice: Apnea diagnostic thresholds.** Adult obstructive sleep apnea (OSA) can be diagnosed with **≥15 obstructive respiratory events/hour**, or **≥5/hour** with relevant symptoms or comorbidities. Severe OSA begins at **AHI ≥30/hour** (ICSD-3-TR, VA [Veterans Affairs]/DoD 2025 guideline, Appendix F).
 
 Age-dependent SDB risk factors (<a href="?chapter=44#book-table-44-1">Table 44-1</a>, <a href="?chapter=44#p646">p646</a>): ↑BMI/central obesity, ↓muscle tension, altered airway anatomy, ↑airway collapsibility, ↓thyroid function, ↓lung volume.
 
 Moderate-to-severe SDB estimated in **6%** of women, **13%** of men in a 2007–2010 cohort of middle-aged adults; OSA underdiagnosed, especially in women (<a href="?chapter=44#p646">p646</a>).
 
-CSA is **two to three times** more prevalent at age 65–90 vs 39–64; an estimated upwards of **50%** of stable heart-failure patients have some form of SDB (<a href="?chapter=44#p646">p646</a>).
+CSA (central sleep apnea) is **two to three times** more prevalent at age 65–90 vs 39–64; an estimated upwards of **50%** of stable heart-failure patients have some form of SDB (<a href="?chapter=44#p646">p646</a>).
 
-Neck circumference **> 17 inches** (men) / **> 16 inches** (women) predicts SDB, less so in elderly; Friedman palate positions **III and IV** = high OSA risk (<a href="?chapter=44#p647">p647</a>).
+Neck circumference **>43 cm (>17 inches)** (men) / **>41 cm (>16 inches)** (women) predicts SDB, less so in elderly; Friedman palate positions **III and IV** = high OSA risk (<a href="?chapter=44#p647">p647</a>).
 
-Peripheral arterial tone–based home devices are not validated for central apneas and should not be used with alpha-blockers or atrial fibrillation; HSAT only for high pretest probability without significant cardiopulmonary comorbidity; a negative HSAT does not rule out OSA (<a href="?chapter=44#p648">p648</a>–<a href="?chapter=44#p649">649</a>).
+Peripheral arterial tone–based home devices are not validated for central apneas and should not be used with alpha-blockers or atrial fibrillation; HSAT (home sleep apnea test) only for high pretest probability without significant cardiopulmonary comorbidity; a negative HSAT does not rule out OSA (<a href="?chapter=44#p648">p648</a>–<a href="?chapter=44#p649">649</a>).
 
-CPAP pressure usually **5 to 20 cm H2O**; observational studies found it well tolerated above age 80 and in mild-moderate dementia (<a href="?chapter=44#p649">p649</a>).
+CPAP (continuous positive airway pressure) pressure usually **5 to 20 cm H2O**; observational studies found it well tolerated above age 80 and in mild-moderate dementia (<a href="?chapter=44#p649">p649</a>).
 
 An estimated **50% to 70%** of all adult patients remain CPAP-adherent at 1 year (<a href="?chapter=44#p649">p649</a>).
 
-Hazzard reports greater mortality with ASV for central sleep apnea in heart failure with **EF <45%** and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>).
+Hazzard reports greater mortality with ASV (adaptive servo-ventilation) for central sleep apnea in heart failure with **EF (ejection fraction) <45%** and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>).
 
-> **Current practice: Adaptive servo-ventilation in heart failure.** SERVE-HF found increased mortality with its ASV device in symptomatic chronic heart failure, **LVEF ≤45%** and predominantly central sleep apnea. Any consideration of ASV in HFrEF requires an experienced center, shared decision-making and close follow-up ([SERVE-HF](https://pubmed.ncbi.nlm.nih.gov/26323938/), AASM 2025 central sleep apnea guideline).
+> **Current practice: Adaptive servo-ventilation in heart failure.** SERVE-HF found increased mortality with its ASV device in symptomatic chronic heart failure, **LVEF (left ventricular ejection fraction) ≤45%** and predominantly central sleep apnea. Any consideration of ASV in HFrEF (heart failure with reduced ejection fraction) requires an experienced center, shared decision-making and close follow-up ([SERVE-HF](https://pubmed.ncbi.nlm.nih.gov/26323938/), AASM (American Academy of Sleep Medicine) 2025 central sleep apnea guideline).
 
 Hypoglossal nerve stimulation trials limited to highly selected CPAP-intolerant patients with BMI **less than 32 kg/m2**; cohort of **62** patients aged 65–80 showed benefit (<a href="?chapter=44#p650">p650</a>).
 
@@ -44,15 +44,15 @@ Hypoglossal nerve stimulation trials limited to highly selected CPAP-intolerant 
 
 ## Restless legs and periodic limb movement
 
-Restless legs syndrome (RLS) produces an urge to move while awake. Sitting or lying still brings it on, movement relieves it, and late afternoon or evening is typically worst. Ask about iron deficiency, kidney disease and exacerbating medications. In contrast, periodic limb movements occur during sleep. They can accompany RLS and several other sleep disorders. Frequent movements on a recording warrant a PLMD diagnosis only when they explain clinically significant sleep or daytime impairment and other causes have been excluded. Hazzard 8e, <a href="?chapter=44#p651">pp. 651</a>–<a href="?chapter=44#p652">652</a>.
+Restless legs syndrome (RLS) produces an urge to move while awake. Sitting or lying still brings it on, movement relieves it, and late afternoon or evening is typically worst. Ask about iron deficiency, kidney disease and exacerbating medications. In contrast, periodic limb movements occur during sleep. They can accompany RLS and several other sleep disorders. Frequent movements on a recording warrant a PLMD (periodic limb movement disorder) diagnosis only when they explain clinically significant sleep or daytime impairment and other causes have been excluded. Hazzard 8e, <a href="?chapter=44#p651">pp. 651</a>–<a href="?chapter=44#p652">652</a>.
 
 RLS is estimated to affect up to **8%** of older adults; **1.5 to 2 times** more common in women; **two to five times** more prevalent in chronic renal failure (<a href="?chapter=44#p651">p651</a>).
 
-PLMS last **0.5–10 seconds**, occur **5–90 seconds** apart and comprise **at least four** consecutive movements. Hazzard requires **at least 15 movements per hour** in addition to the clinical criteria for PLMD (<a href="?chapter=44#p651">pp651</a>–<a href="?chapter=44#p652">652</a>).
+PLMS (periodic leg movements in sleep) last **0.5–10 seconds**, occur **5–90 seconds** apart and comprise **at least four** consecutive movements. Hazzard requires **at least 15 movements per hour** in addition to the clinical criteria for PLMD (<a href="?chapter=44#p651">pp651</a>–<a href="?chapter=44#p652">652</a>).
 
 > **Current practice: Periodic limb movement disorder.** The AASM adult PLMD definition uses **>15/hour** with clinically significant sleep disturbance or daytime dysfunction unexplained by another disorder, in the absence of sleep disorders strongly associated with periodic limb movements (such as RLS, untreated obstructive sleep apnea, REM sleep behavior disorder or narcolepsy). [AASM RLS guideline, Introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/).
 
-PLMS coexist with RLS (**80%–90%**), RBD (**70%**), narcolepsy (**45%–65%**) — PLMD is a diagnosis of exclusion (<a href="?chapter=44#p651">p651</a>).
+PLMS coexist with RLS (**80%–90%**), RBD (REM sleep behavior disorder) (**70%**), narcolepsy (**45%–65%**) — PLMD is a diagnosis of exclusion (<a href="?chapter=44#p651">p651</a>).
 
 Hazzard recommends iron for RLS when ferritin is **<75 μg/L**. It describes evidence for IV iron in moderate-to-severe RLS with ferritin **<300 μg/L**, although IV iron is usually reserved for malabsorption (<a href="?chapter=44#p652">p652</a>).
 
@@ -76,7 +76,7 @@ A bed partner may describe shouting, punching or kicking in sleep. In REM sleep 
 
 Parkinson disease, hyposmia and constipation make the clinical context especially suggestive. Nightmares alone are insufficient to diagnose RBD. Ask what the patient physically did during the dream and obtain a bed-partner history. A hip fracture after falling out of bed gives a concrete treatment goal. Lower the bed, remove hazards close to the sleeper, pad sharp furniture and protect the bed partner. If medication is needed, the book favors melatonin in many older adults because clonazepam can worsen sedation and balance. Bupropion is an exception among the antidepressants commonly implicated as precipitants. Hazzard 8e, <a href="?chapter=44#p654">pp. 654</a>–<a href="?chapter=44#p655">655</a>.
 
-In selected longitudinal cohorts, up to **90%** of people presenting with isolated RBD developed a clinically evident synucleinopathy (Parkinson, Lewy body dementia, MSA) over **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
+In selected longitudinal cohorts, up to **90%** of people presenting with isolated RBD developed a clinically evident synucleinopathy (Parkinson, Lewy body dementia, MSA [multiple system atrophy]) over **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
 
 Hazzard lists melatonin and clonazepam as the two major pharmacologic treatments for REM sleep behavior disorder, without specifying a melatonin formulation (<a href="?chapter=44#p655">p655</a>).
 
@@ -94,7 +94,7 @@ NREM parasomnias can involve behaviors during incomplete awakening. Ask about ti
 
 ## Circadian timing and insomnia
 
-**Escalating hypnotic use.** A hypnotic can shorten the wait for sleep yet worsen next-day balance. In a patient taking brotizolam nightly for years, review falls and dependence, agree on a gradual taper and offer CBT-I during withdrawal. CBT-I addresses the association between bed and wakefulness, inadequate sleep pressure and anxious beliefs about sleep. Simply switching hypnotics leaves these factors untreated. The 2019 AGS Beers criteria describe limited improvement in latency and duration with Z-drugs and clinically important risks of delirium, falls and fractures. Hazzard 8e, <a href="?chapter=44#p659">pp. 659</a>–<a href="?chapter=44#p662">662</a>. [Benzodiazepine deprescribing guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC5951648/) · [AGS Beers criteria, 2019, Table 2](https://doi.org/10.1111/jgs.15767)
+**Escalating hypnotic use.** A hypnotic can shorten the wait for sleep yet worsen next-day balance. In a patient taking brotizolam nightly for years, review falls and dependence, agree on a gradual taper and offer CBT-I (cognitive behavioral therapy for insomnia) during withdrawal. CBT-I addresses the association between bed and wakefulness, inadequate sleep pressure and anxious beliefs about sleep. Simply switching hypnotics leaves these factors untreated. The 2019 AGS (American Geriatrics Society) Beers criteria describe limited improvement in latency and duration with Z-drugs and clinically important risks of delirium, falls and fractures. Hazzard 8e, <a href="?chapter=44#p659">pp. 659</a>–<a href="?chapter=44#p662">662</a>. [Benzodiazepine deprescribing guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC5951648/) · [AGS Beers criteria, 2019, Table 2](https://doi.org/10.1111/jgs.15767)
 
 > Current practice (not the book): The 2023 AGS Beers Criteria retain avoiding benzodiazepines and Z-drugs (adding skeletal muscle relaxants to the ≥3 CNS-active drug interaction and removing low-use flurazepam, quazepam, and older barbiturates from Table 2 though they remain potentially inappropriate); the 2025 AGS Alternatives panel recommends in-person or digital CBT-I first-line (sleep hygiene alone is ineffective), lists short-term low-dose doxepin (≤6 mg), dual orexin receptor antagonists (daridorexant, lemborexant, suvorexant), or ramelteon as potentially safer options if CBT-I fails, and finds insufficient evidence for trazodone, mirtazapine, or melatonin — AGS Beers Criteria, 2023 / AGS Alternatives, 2025.
 
@@ -138,7 +138,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization; C
 
 ## Key numbers
 
-- PLMS seen on PSG in up to **45%** of older adults, often not clinically significant (<a href="?chapter=44#p652">p652</a>).
+- PLMS seen on PSG (polysomnography) in up to **45%** of older adults, often not clinically significant (<a href="?chapter=44#p652">p652</a>).
 
 - Stimulus control: get out of bed if not asleep within **20 minutes** (<a href="?chapter=44#p662">p662</a>).
 

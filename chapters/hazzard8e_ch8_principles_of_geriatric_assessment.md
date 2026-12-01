@@ -74,7 +74,7 @@ Visual impairment is a common and often underreported problem in the older popul
 
 and the vast majority of older persons require eyeglasses. Visual impairment has been associated with increased risk of falls, functional and cognitive decline, immobility, and depression. The high rates of vision disorders and their associated sequelae, the brevity of the screening process, and the treatments available for visual impairment justify screening for visual impairment. However, the revised 2016 US Preventive Services Task Force (USPSTF) guidelines concluded that there is insufficient evidence to determine whether screening older adults for vision impairment improves functional outcomes.
 
-The standard method of screening for problems with visual acuity is the Snellen eye chart, which requires the patient to stand 20 ft from the chart and read letters, using corrective lenses. Patients fail the screen if they are unable to read all the letters on the 20/40 line with their eyeglasses (best corrected vision). A home-printable vision screening test for telemedicine has been validated.
+The standard method of screening for problems with visual acuity is the Snellen eye chart, which requires the patient to stand 20 ft (6 m) from the chart and read letters, using corrective lenses. Patients fail the screen if they are unable to read all the letters on the 20/40 line with their eyeglasses (best corrected vision). A home-printable vision screening test for telemedicine has been validated.
 
 ### Hearing Impairment
 
@@ -86,11 +86,11 @@ A simple alternative is based on the patient’s own subjective report of hearin
 
 “Do you have difficulty hearing?” An affirmative answer is then considered to be a positive test for hearing loss, and patients should be referred to an audiologist.
 
-Another alternative is the whispered voice test, which is administered by whispering three to six random words (numbers, words, or letters) at a set distance (6, 8, 12, or 24 inches) from the person’s ear and then asking the patient to repeat the words. The examiner should be positioned behind the person to prevent speech reading and the opposite ear should be covered or occluded during the examination. Patients fail the screening if they are unable to repeat half of the whispered words correctly.
+Another alternative is the whispered voice test, which is administered by whispering three to six random words (numbers, words, or letters) at a set distance (6, 8, 12, or 24 inches [15, 20, 30, or 61 cm]) from the person’s ear and then asking the patient to repeat the words. The examiner should be positioned behind the person to prevent speech reading and the opposite ear should be covered or occluded during the examination. Patients fail the screening if they are unable to repeat half of the whispered words correctly.
 
 There are several screening questionaries for hearing loss including the Hearing Handicap Inventory for the Elderly— Screening Version (HHIE-S), the Hearing Self-Assessment Questionnaire (HSAQ), and the Revised Five Minute hearing test. These screening tests are all self-administered and contain about 10 to 15 items. Although these questionnaires are brief and easy to administer, their accuracy for detecting mild hearing loss is inferior to audiometry.
 
-A 2011 review of the evidence on screening of hearing loss in older adults found that inquiring about self-perceived hearing loss or the whisper test at 2 ft had similar rates of detecting hearing loss as the tone-emitting otoscope or formal hearing questionnaire. The most recent USPSTF review of screening concluded that there is insufficient evidence to formally recommend hearing screening for this population.
+A 2011 review of the evidence on screening of hearing loss in older adults found that inquiring about self-perceived hearing loss or the whisper test at 2 ft (60 cm) had similar rates of detecting hearing loss as the tone-emitting otoscope or formal hearing questionnaire. The most recent USPSTF review of screening concluded that there is insufficient evidence to formally recommend hearing screening for this population.
 
 ### Malnutrition/Weight Loss (See Also Chapter 30)
 
@@ -212,7 +212,7 @@ Many older adults live on fixed incomes, and the rising costs of medical expense
 
 ![Table 8-5](hazzard8e_ch8_table-8-5_p125.webp)
 
-*Table 8-5 — printed p. 125.* *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
+*Table 8-5 — printed p. 125.* *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft [4.6 m]), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
 
 clinicians feel uncomfortable assessing the economic status of their patients, inquiring about financial stress including food insecurities may prompt referral to social work or other agencies and help prevent the associated poor health outcomes.
 

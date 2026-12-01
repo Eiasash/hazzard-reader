@@ -48,19 +48,17 @@ Ask about pain, mobility and injury mechanism, and examine skin, scalp, mouth, e
 
 The Elder Abuse Suspicion Index (EASI) comprises five patient questions and one clinician observation. In cognitively intact primary-care patients, sensitivity was 47% and specificity 75%. The first question establishes dependence for activities. The prose says one or more positive responses raises suspicion (p722). Figure 48-1 specifies **a “yes” on one or more of questions 2 through 6** (p723). A patient can need help with shopping and medications while receiving excellent care. Low sensitivity also means a negative screen leaves room for clinical concern. [Figure 48-1, p. 723](?chapter=48#ch48-easi).
 
-> Current practice (not the book): The USPSTF found insufficient evidence to determine the benefits and harms of universal caregiver-abuse screening in older or vulnerable adults. Signs or disclosure of abuse still require assessment and action under local law. [USPSTF, 2025](https://pubmed.ncbi.nlm.nih.gov/40553450/).
+> Current practice (not the book): The USPSTF (US Preventive Services Task Force) found insufficient evidence to determine the benefits and harms of universal caregiver-abuse screening in older or vulnerable adults. Signs or disclosure of abuse still require assessment and action under local law. [USPSTF, 2025](https://pubmed.ncbi.nlm.nih.gov/40553450/).
 
 ## Safety, autonomy and financial exploitation
 
 Identify immediate danger and whether the patient can realistically carry out a safety plan. For someone choosing to remain at home, agree whom to contact, where to go, how to access essential resources (money, keys, identification, important documents), and how to signal that help is needed. Revisit the plan as circumstances change, even if the patient initially declines help. If cognitive or functional impairment prevents self-protection, coordinate practical assistance and assess capacity for the decision at hand. The chapter links mistreatment with hospitalization, depression, loss of independence and excess mortality. It found insufficient randomized evidence for a single intervention applicable to every family. [Safety plan, pp. 723–725](?chapter=48#ch48-safety-plan).
 
-**Financial safeguards in US practice.** Assess the person’s ability to manage money separately from preferences about family contact and living arrangements. Adult Protective Services (APS) can investigate and coordinate financial safeguards and living support. Check for continuing danger before assuming that co-residence is safe. Respite, day services, help managing finances or a safe alternative placement may address different needs. [US response, pp. 724–725](?chapter=48#ch48-aps)
-
-> Current practice (not the book): A representative payee manages designated Social Security benefits; the appointment alone does not cover other accounts. [SSA, representative payee duties and limits](https://www.ssa.gov/payee/faqrep.htm).
+Assess the person’s ability to manage money separately from preferences about family contact and living arrangements. Check for continuing danger before assuming that co-residence is safe. Respite, day services, help managing finances or a safe alternative placement may address different needs.
 
 ## Mistreatment in long-term care
 
-Consider failures to provide or follow an appropriate care plan, as well as acts by staff or other residents. A resident with dementia and behavioral symptoms may be harmed by another resident in a shared space. Ask who witnessed the event, whether supervision met the care plan, and what can prevent repetition. The chapter describes US state ombudsman services for institutional complaints. Assisted-living and residential-care settings may have less supervision despite caring for people with substantial needs, and the chapter reports limited prevalence data for these facilities. [Institutional care, pp. 725–726](?chapter=48#p726).
+Consider failures to provide or follow an appropriate care plan, as well as acts by staff or other residents. A resident with dementia and behavioral symptoms may be harmed by another resident in a shared space. Ask who witnessed the event, whether supervision met the care plan, and what can prevent repetition. Assisted-living and residential-care settings may have less supervision despite caring for people with substantial needs, and the chapter reports limited prevalence data for these facilities. [Institutional care, pp. 725–726](?chapter=48#p726).
 
 ## Summary
 
@@ -78,7 +76,7 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 
 **Safety & response**
 - Establish whether there is immediate danger, then make a practical safety plan even when danger is not immediate (p723–724).
-- In most U.S. states, reporting to adult protective services is required; available services and statutory arrangements vary (p724).
+- For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
 - If the patient lacks capacity, document objective evidence; guardianship may be needed with protective/community services (p724–725).
 - A capable person may choose to remain in an abusive environment: explain escalation risk, review safety options and remain available (p725).
 - Use individualized, trauma-informed management. The chapter reports no good-quality randomized trials establishing an intervention strategy (p723, p725).

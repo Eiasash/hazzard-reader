@@ -11,7 +11,7 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 
 **Assessment & planning**
 - Integrate medical diagnoses with functional, cognitive, behavioral and nutritional status to build an individualized plan (p223).
-- In the US framework described here, the Resident Assessment Instrument and Minimum Data Set support systematic assessment and care planning (p224).
+- For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 - Establish decision-making capacity, preferences, advance directives and an appropriate proxy when needed (p221, p234).
 - Screening and prevention can help many residents, but may offer little benefit near the end of life (p221).
 
@@ -26,13 +26,13 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 
 A short-stay resident recovering from a fracture and a resident receiving continuing assistance may share a ward but need different goals. Record the person's usual function and preferences, what changed around hospitalization, and what help would make returning home possible. A care plan names the specific problem, the resident's goal, who will act, and when the team will review progress. Maintenance of existing abilities can itself be a rehabilitation goal (p224–227).
 
-At admission, nursing observations establish a baseline against which the next shift can judge a change. In the US scheme described, the comprehensive MDS is updated after a major change and annually, with selected items reviewed quarterly. The pharmacist checks medication indications, interactions, monitoring and stop dates. The dietitian assesses intake and preferences, including whether an unappealing restrictive diet is contributing to weight loss (p226–227).
+At admission, nursing observations establish a baseline against which the next shift can judge a change. The pharmacist checks medication indications, interactions, monitoring and stop dates. The dietitian assesses intake and preferences, including whether an unappealing restrictive diet is contributing to weight loss (p226–227).
 
 ### Infection prevention and a change in condition
 
 For a resident with paraplegia who cannot empty the bladder, draining it while limiting infection risk centers on comparing intermittent straight catheterization, when feasible, with leaving a catheter in place. Chronic indwelling drainage increases bacteriuria and other complications. A standing antibiotic prescription, routine surveillance cultures and automatic monthly changes do not address that exposure. Table 16-6 specifically advises against continuous prophylaxis in chronically catheterized residents; Chapter 47 explains the catheter drainage choices in detail (p232; Chapter 47, p715–716).
 
-A new cough or less alert behavior should prompt an examination, vital signs, and comparison with the resident's baseline. The INTERACT pathway helps staff decide whether on-site treatment and monitoring are feasible or acute transfer is needed. Weigh severity, resources, advance care preferences and hazards of hospitalization. At a transfer, communicate the change and what has already been done (p230, p232–233).
+A new cough or less alert behavior should prompt an examination, vital signs, and comparison with the resident's baseline. The INTERACT (Interventions to Reduce Acute Care Transfers) pathway helps staff decide whether on-site treatment and monitoring are feasible or acute transfer is needed. Weigh severity, resources, advance care preferences and hazards of hospitalization. At a transfer, communicate the change and what has already been done (p230, p232–233).
 
 ### Who lives here, and what outcome is the team trying to achieve?
 
@@ -52,9 +52,9 @@ Begin admission assessment by reconstructing a trajectory. What could the person
 
 A fall illustrates why this process cannot be replaced by a disease list. A diagnosis of dementia or arthritis may explain some baseline risk, but not the timing of today's event. Staff may report that the resident became sleepy after a new medication, tried to reach the toilet without assistance, or could no longer see a familiar cue. Ask about injury, acute illness, changes in function, medications and circumstances of the fall. Then make the intervention specific enough for daily care: improve the transfer arrangement, review the new prescription, reassess pain or address the environment as appropriate (p223–227).
 
-The process described for the US facility combines repeated bedside assessments with a standardized instrument. The book text describes an initial physician assessment within **72 hours** (Table 16-4 lists **72 h to 1 wk**), monthly visits during the next **90 days** (periodic visits monthly or every other month), and more frequent review when the clinical situation requires it. Nurses assess the resident on admission and daily and summarize status weekly. The chapter gives **14 days** for completion of the admission MDS, with a new comprehensive evaluation after a major change and selected sections updated quarterly. These are the chapter's US timing examples, not a reason to wait for the next scheduled assessment when a resident deteriorates (p225–227).
+The process described for the US facility combines repeated bedside assessments with a standardized instrument. The book text describes an initial physician assessment within **72 hours** (Table 16-4 lists **72 h to 1 wk**), monthly visits during the next **90 days** (periodic visits monthly or every other month), and more frequent review when the clinical situation requires it. Nurses assess the resident on admission and daily and summarize status weekly. These are the chapter's US timing examples, not a reason to wait for the next scheduled assessment when a resident deteriorates (p225–227).
 
-The MDS is used for identifying problems, directing care planning, calculating aspects of skilled-care reimbursement and deriving quality measures. Distinguish those purposes. A checked item about impaired mobility flags a problem; it does not tell an aide how to transfer the person, explain why mobility declined or settle whether treatment is working. Combine standardized data with the patient's priorities and observations from those providing care. If a resident has a new problem after the assessment, document and address it when it occurs rather than leaving it invisible until the next reporting cycle (p224–227).
+A checked item about impaired mobility flags a problem; it does not tell an aide how to transfer the person, explain why mobility declined or settle whether treatment is working. Combine standardized data with the patient's priorities and observations from those providing care. If a resident has a new problem after the assessment, document and address it when it occurs rather than leaving it invisible until the next reporting cycle (p224–227).
 
 ### Give each discipline a question it can answer
 
@@ -64,7 +64,7 @@ The pharmacist can ask whether each medicine still has an indication, whether it
 
 A useful plan for poor intake identifies a cause to investigate, a resident-centered goal, an intervention and who will review it. Changing the menu will not solve painful swallowing; prescribing a supplement may not solve the inability to open its container. Ask someone to observe a meal and report what helped. Involve the resident in choosing acceptable foods and consider the consequences of a restrictive diet. In advanced illness, the goal may be enjoyment and comfort with eating. Framing every nutritional problem as a requirement to gain weight can drive care away from that goal (p223, p226–227, p234).
 
-The chapter's face sheet in Figure 16-2 and progress-note structure in Table 16-5 serve different needs. A compact face sheet makes stable essentials accessible when the regular clinician is absent: important diagnoses, contacts, the decision maker and relevant care preferences. A problem-oriented progress note shows what changed today. In a SOAP note, distinguish the resident's or staff member's report from objective findings, state the working assessment and specify tests, treatment, surveillance and reassessment. Copying an old problem list into every note makes it difficult for the next shift to tell a new threat from a chronic finding (p228–230).
+The chapter's face sheet in Figure 16-2 and progress-note structure in Table 16-5 serve different needs. A compact face sheet makes stable essentials accessible when the regular clinician is absent: important diagnoses, contacts, the decision maker and relevant care preferences. A problem-oriented progress note shows what changed today. In a SOAP (subjective, objective, assessment, plan) note, distinguish the resident's or staff member's report from objective findings, state the working assessment and specify tests, treatment, surveillance and reassessment. Copying an old problem list into every note makes it difficult for the next shift to tell a new threat from a chronic finding (p228–230).
 
 ### Prevention that fits the resident
 
@@ -94,11 +94,11 @@ Hospital itself has risks. An unfamiliar environment, medication changes, immobi
 
 A recurrent problem calls for analysis of the care process, not simply another instruction to “be careful.” In the US report cited, about **one in three** residents experienced an adverse event in the first **1–2 months** after admission. Examples included medication effects, infection, falls and electrolyte disturbances. For repeated post-admission events, examine what was known at transfer, whether orders were reconciled, how an early change was reported and who reviewed the response. Quality indicators can identify a pattern; direct-care staff help explain the steps that produced it (p221, p230).
 
-QAPI combines quality assurance with performance improvement. The chapter describes following outcomes such as falls, incontinence, adverse drug reactions or skin problems and testing changes to the process responsible. For example, if several medication-related problems occur shortly after hospital transfer, inspect when the medication record reaches the unit and when a pharmacist or clinician can review it. Follow subsequent residents to see whether the revised process actually reduces harm. Leadership must make staff time and support available if a change is to survive beyond an initial improvement project (p228–230).
+QAPI (Quality Assurance and Performance Improvement) combines quality assurance with performance improvement. The chapter describes following outcomes such as falls, incontinence, adverse drug reactions or skin problems and testing changes to the process responsible. For example, if several medication-related problems occur shortly after hospital transfer, inspect when the medication record reaches the unit and when a pharmacist or clinician can review it. Follow subsequent residents to see whether the revised process actually reduces harm. Leadership must make staff time and support available if a change is to survive beyond an initial improvement project (p228–230).
 
 Table 16-7 distinguishes everyday autonomy, decisional capacity, surrogate decisions, judgments about quality of life and the intensity of treatment. A resident who cannot independently manage transfers may still understand and decide about a proposed hospital evaluation. Conversely, someone who can express a preference may need support to understand a complex choice. Establish decision-making ability for the question at hand, involve the resident to the extent possible and identify the appropriate proxy when required. An instruction about resuscitation alone does not answer whether the resident would accept antibiotics, hospitalization, enteral feeding or a comfort-focused plan (p234).
 
-The pandemic section shows how an institutional outbreak reaches beyond infection rates. Facilities faced devastating outbreaks, high resident and staff mortality, PPE and testing shortages, and severe staffing shortages driven by positive tests and minimum **14-day** quarantines. Enduring priorities highlighted in the chapter include requiring an infection preventionist, expanding telemedicine, reducing unnecessary emergency department visits and hospital transfers, deprescribing unnecessary medications, proactive advance directives (including Do Not Hospitalize orders), closer alignment with local hospitals and home health agencies, smaller more homelike designs, and nursing home research networks (p234–235).
+The pandemic section shows how an institutional outbreak reaches beyond infection rates. Facilities faced devastating outbreaks, high resident and staff mortality, PPE (personal protective equipment) and testing shortages, and severe staffing shortages driven by positive tests and minimum **14-day** quarantines. Enduring priorities highlighted in the chapter include requiring an infection preventionist, expanding telemedicine, reducing unnecessary emergency department visits and hospital transfers, deprescribing unnecessary medications, proactive advance directives (including Do Not Hospitalize orders), closer alignment with local hospitals and home health agencies, smaller more homelike designs, and nursing home research networks (p234–235).
 
 ## Exam traps
 - Long-term care is not simply hospital medicine delivered in another building: assessment and daily support are inherently interdisciplinary (p222–224).
@@ -138,46 +138,42 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 
 <details><summary>Answer</summary>A baseline allows the team to distinguish established impairments from relocation effects or a new and potentially reversible decline (p226).</details>
 
-**5. When does the US assessment schedule described here require a new comprehensive MDS?**
+**5. What should a pharmacist check in the transferred medication list?**
 
-<details><summary>Answer</summary>At admission, after a major change and annually, with selected sections updated quarterly (p226).</details>
+<details data-recall-key="16s:6"><summary>Answer</summary>Reconcile the list and check indications, interactions with other drugs or diseases, stop dates and the planned monitoring (p227).</details>
 
-**6. What should a pharmacist check in the transferred medication list?**
+**6. Which nutrition intervention may be missed when weight falls?**
 
-<details><summary>Answer</summary>Reconcile the list and check indications, interactions with other drugs or diseases, stop dates and the planned monitoring (p227).</details>
+<details data-recall-key="16s:7"><summary>Answer</summary>Review intake, food preferences and whether a restrictive diet is both unnecessary and unappetizing (p227).</details>
 
-**7. Which nutrition intervention may be missed when weight falls?**
+**7. What is a reasonable therapy goal when further gains are unlikely?**
 
-<details><summary>Answer</summary>Review intake, food preferences and whether a restrictive diet is both unnecessary and unappetizing (p227).</details>
+<details data-recall-key="16s:8"><summary>Answer</summary>Preserve current abilities. Environmental changes may support function or allow discharge even when recovery is limited (p227).</details>
 
-**8. What is a reasonable therapy goal when further gains are unlikely?**
+**8. What proportion of people admitted from hospital are readmitted within a month in the chapter's figures?**
 
-<details><summary>Answer</summary>Preserve current abilities. Environmental changes may support function or allow discharge even when recovery is limited (p227).</details>
+<details data-recall-key="16s:9"><summary>Answer</summary>About one in five within <strong>30 days</strong> (p230).</details>
 
-**9. What proportion of people admitted from hospital are readmitted within a month in the chapter's figures?**
+**9. Why can a hospital transfer permanently alter baseline function?**
 
-<details><summary>Answer</summary>About one in five within <strong>30 days</strong> (p230).</details>
+<details data-recall-key="16s:10"><summary>Answer</summary>Bed rest can cause deconditioning and loss of transfer or walking ability. Delirium, devices, infection and pressure injuries can compound the decline (p230).</details>
 
-**10. Why can a hospital transfer permanently alter baseline function?**
+**10. What does INTERACT add when an acute illness develops?**
 
-<details><summary>Answer</summary>Bed rest can cause deconditioning and loss of transfer or walking ability. Delirium, devices, infection and pressure injuries can compound the decline (p230).</details>
+<details data-recall-key="16s:11"><summary>Answer</summary>Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).</details>
 
-**11. What does INTERACT add when an acute illness develops?**
+**11. Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?**
 
-<details><summary>Answer</summary>Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).</details>
+<details data-recall-key="16s:12"><summary>Answer</summary>Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).</details>
 
-**12. Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?**
+**12. Should chronic catheter use itself trigger continuous antibiotic prophylaxis?**
 
-<details><summary>Answer</summary>Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).</details>
+<details data-recall-key="16s:13"><summary>Answer</summary>No. The prophylaxis row specifically advises against continuous antibiotics in chronically catheterized residents (p232).</details>
 
-**13. Should chronic catheter use itself trigger continuous antibiotic prophylaxis?**
+**13. Why discuss goals before an acute illness?**
 
-<details><summary>Answer</summary>No. The prophylaxis row specifically advises against continuous antibiotics in chronically catheterized residents (p232).</details>
+<details data-recall-key="16s:14"><summary>Answer</summary>Advance planning allows the resident or proxy to consider whether treatment on site, hospitalization or comfort care fits the resident's preferences and likely benefit (p232–234).</details>
 
-**14. Why discuss goals before an acute illness?**
+**14. Where does autonomy enter routine long-term care?**
 
-<details><summary>Answer</summary>Advance planning allows the resident or proxy to consider whether treatment on site, hospitalization or comfort care fits the resident's preferences and likely benefit (p232–234).</details>
-
-**15. Where does autonomy enter routine long-term care?**
-
-<details><summary>Answer</summary>Residents with capacity may choose daily routines and voice preferences about care. When capacity is impaired, involve the appropriate surrogate and continue to attend to the resident's wishes (p234).</details>
+<details data-recall-key="16s:15"><summary>Answer</summary>Residents with capacity may choose daily routines and voice preferences about care. When capacity is impaired, involve the appropriate surrogate and continue to attend to the resident's wishes (p234).</details>
