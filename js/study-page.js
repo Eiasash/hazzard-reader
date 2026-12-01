@@ -427,13 +427,26 @@ window.HazzardStudyPage = (() => {
         return true;
       };
       const fullText = root.textContent || '';
-      for (const m of fullText.matchAll(/\b([A-Z][A-Za-z0-9₀-₉–-]{1,10})s?\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
+      for (const m of fullText.matchAll(/(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,12})s?\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
         const ab = normAbbr(m[1]), ex = m[2].trim();
         if (/[A-Z].*[A-Z]/.test(ab) && !/^(?:see|eg|ie|fig|table|ch|pp?\b|not\b|should\b)/i.test(ex) && matchesInitials(ab, ex)) {
           if (!defs.has(ab)) defs.set(ab, ex);
         }
       }
       if (!defs.size) return;
+      const isRomanNumeral = ab => /^(?:I{1,3}|IV|V|VI{0,3}|IX|X|XI|XII)$/.test(ab);
+      const ROMAN_CUE_RE = /\b(?:stages?|staging|grades?|grading|class(?:es|ification)?|types?|phases?|levels?|groups?|tiers?|steps?|parts?|sections?|chapters?|volumes?|tables?|figures?|box(?:es)?|appendix|ax[ie]s|categor(?:y|ies)|subsets?|divisions?|zones?|positions?|degrees?|criteri(?:a|on)|scores?|scales?|systems?|patterns?|variants?|subtypes?|forms?|cranial\s+nerves?|nerves?|cn|factors?|complex(?:es)?|ligases?|polymerases?|collagens?|nociceptors?|nyha|gold|ccs|asa|forrest|child[\s-]?pugh|hoehn|yahr|kellgren|lawrence|bosniak|bi-?rads|ti-?rads|pi-?rads|fontaine|rutherford|wagner|braden|npiap|npuap|dsm|icd|ann\s+arbor|rai|binet|durie|salmon|figo|tnm|ajcc|who|riemann|mallampati|hunt|hess|fisher|clavien|dindo|rome|princeton|friedman|psi|clark|mckee|braak|thal|tanner|curb|killip|forrester|ceap)\b\s*(?:\([^)]{0,45}\)\s*)?(?:[:\-–—(\[]\s*)?(?:(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)\b\s*(?:,|\/|–|-|—|\band\b|\bor\b|\bto\b|\bthrough\b|\bambulatory\b)?\s*){0,4}$/i;
+      const ROMAN_PREV_SEQ_RE = /(?:^|[\s(\[/,;:])(?:(?:II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)\b(?:\s*(?:\([^)]{0,45}\)|(?:[^;\n]|(?<=\d)\.(?=\d)){0,30}))?\s*(?:,|\/|–|-|—|\band\b|\bor\b|\bto\b|\bthrough\b)|I\b\s*(?:,|\/|–|-|—|\band\b|\bor\b|\bto\b|\bthrough\b))\s*(?:ambulatory\s+)?$/;
+      const ROMAN_AFTER_RE = /^(?:\s*\([^)]{0,45}\))?\s*(?:[,\/–—-]|\band\b|\bor\b|\bto\b|\bthrough\b)\s*(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)\b/;
+      const isRomanNumeralContext = (beforeBlock, afterBlock) => {
+        const bTail = beforeBlock.slice(-140);
+        const aHead = afterBlock.slice(0, 80);
+        if (ROMAN_CUE_RE.test(bTail) || ROMAN_PREV_SEQ_RE.test(bTail) || ROMAN_AFTER_RE.test(aHead)) return true;
+        if (/\(\s*$/.test(bTail) && /^\s*\)/.test(aHead) && /\((?:I|II|III)\)/.test(beforeBlock.slice(-240))) return true;
+        if (/(?:^|[;\n])\s*\(?\s*$/.test(bTail) && /^\s*(?:\.(?=\s+[A-Z0-9])|\)(?=\s+[A-Z0-9]))/.test(aHead)) return true;
+        return false;
+      };
+      const normPhrase = s => s.replace(/[-–—\s]+/g, ' ').trim().toLowerCase();
       const skipSelector = options.allowMetadata
         ? 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only'
         : 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only,[data-reader-metadata]';
@@ -444,30 +457,68 @@ window.HazzardStudyPage = (() => {
       });
       const textNodes = [];
       while (walker.nextNode()) textNodes.push(walker.currentNode);
-      const seen = new Set();
-      const tokenRe = /\b([A-Z][A-Za-z0-9₀-₉–-]{1,10})(s?)\b/gu;
+      const BLOCK_SEL = 'p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,blockquote,summary,div,section';
+      const CTX_SKIP = 'script,style,code,pre,template,.pg,.sr-only';
+      const blockCache = new Map();
+      const getBlockContext = node => {
+        const block = node.parentElement?.closest(BLOCK_SEL) || root;
+        let info = blockCache.get(block);
+        if (!info) {
+          const offsets = new WeakMap();
+          const parts = [];
+          let len = 0;
+          const bw = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, {
+            acceptNode(n) {
+              return n.parentElement?.closest(CTX_SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+            }
+          });
+          let bn;
+          while ((bn = bw.nextNode())) {
+            offsets.set(bn, len);
+            parts.push(bn.data);
+            len += bn.data.length;
+          }
+          info = { full: parts.join(''), offsets };
+          blockCache.set(block, info);
+        }
+        return info;
+      };
+      const tokenRe = /(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,12})(s?)(?![A-Za-z0-9₀-₉–-])/gu;
       for (const node of textNodes) {
         const text = node.data;
         if (!/[A-Z]/.test(text)) continue;
+        const blockInfo = getBlockContext(node);
+        const nodeStart = blockInfo.offsets.get(node) ?? 0;
         let last = 0, frag = null;
         tokenRe.lastIndex = 0;
         let m;
         while ((m = tokenRe.exec(text))) {
           const rawAb = m[1], ab = normAbbr(rawAb), plural = m[2], exp = defs.get(ab);
           if (!exp) continue;
-          const after = text.slice(m.index + m[0].length);
-          const before = text.slice(0, m.index);
-          const followedByExpansion = /^\s*[\(\[]\s*[A-Za-z]/.test(after) && after.slice(0, 110).toLowerCase().includes(exp.slice(0, Math.min(12, exp.length)).toLowerCase());
-          const insideParenAfterExpansion = /\(\s*$/.test(before) && before.slice(-110).toLowerCase().includes(exp.slice(0, Math.min(12, exp.length)).toLowerCase());
-          if (followedByExpansion || insideParenAfterExpansion) {
-            seen.add(ab);
-            continue;
+          const absStart = nodeStart + m.index;
+          const absEnd = absStart + m[0].length;
+          const beforeBlock = blockInfo.full.slice(0, absStart);
+          const afterBlock = blockInfo.full.slice(absEnd);
+          if (isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) continue;
+          const normExp = normPhrase(exp);
+          const expPrefix = normExp.slice(0, Math.min(12, normExp.length));
+          const parenAfter = afterBlock.match(/^\s*[\(\[]\s*([A-Za-z][^)\]]{1,110})[\)\]]/);
+          const followedByExpansion = Boolean(
+            parenAfter && (normPhrase(parenAfter[1]).includes(expPrefix) || matchesInitials(ab, parenAfter[1]))
+          );
+          const normBeforeTail = normPhrase(beforeBlock.slice(-120));
+          let insideParenAfterExpansion = false;
+          if (/[\(\[]\s*$/.test(beforeBlock)) {
+            if (normBeforeTail.includes(expPrefix)) {
+              insideParenAfterExpansion = true;
+            } else {
+              const tailWords = beforeBlock.replace(/[\(\[]\s*$/, '').trim().slice(-100).split(/\s+/);
+              for (let k = Math.min(tailWords.length, 8); k >= 2; k--) {
+                if (matchesInitials(ab, tailWords.slice(-k).join(' '))) { insideParenAfterExpansion = true; break; }
+              }
+            }
           }
-          if (!seen.has(ab) && !options.wrapFirst) {
-            seen.add(ab);
-            continue;
-          }
-          seen.add(ab);
+          if (followedByExpansion || insideParenAfterExpansion) continue;
           frag ||= document.createDocumentFragment();
           if (m.index > last) frag.append(text.slice(last, m.index));
           const el = document.createElement('abbr');
@@ -485,5 +536,198 @@ window.HazzardStudyPage = (() => {
         }
       }
     }
-    return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip};
+    const CHAPTER_RANGES=[[3,22],[23,46],[47,64],[65,82],[83,94],[95,108],[109,116],[117,132],[133,150],[151,156],[157,170],[171,178],[179,190],[191,206],[207,220],[221,236],[237,248],[249,262],[263,276],[277,286],[287,300],[301,316],[317,328],[329,344],[345,360],[361,370],[371,382],[383,398],[399,404],[405,436],[437,452],[453,468],[469,488],[489,502],[503,526],[527,546],[547,554],[555,574],[575,592],[593,604],[605,614],[615,632],[633,642],[643,664],[665,678],[679,698],[699,718],[719,728],[729,740],[741,758],[759,778],[779,792],[793,804],[805,816],[817,834],[835,852],[853,878],[879,892],[893,918],[919,934],[935,952],[953,980],[981,996],[997,1006],[1007,1020],[1021,1044],[1045,1054],[1055,1070],[1071,1076],[1077,1088],[1089,1096],[1097,1114],[1115,1132],[1133,1148],[1149,1164],[1165,1192],[1193,1208],[1209,1218],[1219,1228],[1229,1234],[1235,1266],[1267,1276],[1277,1298],[1299,1314],[1315,1336],[1337,1352],[1353,1380],[1381,1394],[1395,1408],[1409,1420],[1421,1434],[1435,1454],[1455,1472],[1473,1482],[1483,1508],[1509,1524],[1525,1544],[1545,1558],[1559,1588],[1589,1606],[1607,1628],[1629,1642],[1643,1666],[1667,1678],[1679,1698],[1699,1718],[1719,1732],[1733,1740]];
+    const EXT_SOURCE_RE=/\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[\u2013-]SIO|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05d7\u05d5\u05e7/i;
+    function sentenceStartBefore(text,end){
+      for(let i=end-2;i>=0;i--){
+        const ch=text[i];
+        if(ch==='\n'||ch===';')return i+1;
+        if(ch==='.'&&/\s/.test(text[i+1])){
+          const prev=(text.slice(Math.max(0,i-6),i).match(/([A-Za-z]+)$/)?.[1]||'').toLowerCase();
+          if(['p','pp','ch','fig','ed','al','vs','e','g'].includes(prev))continue;
+          return i+2;
+        }
+      }
+      return 0;
+    }
+    function clauseHasExternalSource(text,index){
+      const slice=text.slice(0,index);
+      const cut=Math.max(slice.lastIndexOf('('),sentenceStartBefore(slice,slice.length));
+      const clause=slice.slice(cut);
+      if(!EXT_SOURCE_RE.test(clause))return false;
+      const lastExt=Math.max(...[...clause.matchAll(new RegExp(EXT_SOURCE_RE.source,'gi'))].map(m=>m.index));
+      const lastHaz=[...clause.matchAll(/\bHazzard\b/gi)].pop()?.index??-1;
+      return lastExt>lastHaz;
+    }
+    function linkifyCitations(root,chapter,options={}){
+      const base=String(chapter||'').replace(/s$/,'');
+      if(!root||!/^\d+$/.test(base))return;
+      const ownIdx=Number(base)-1;
+      if(ownIdx<0||ownIdx>=CHAPTER_RANGES.length)return;
+      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,[data-non-hazzard="1"]';
+      const skipSelector=options.allowCram?skipBase+',[data-reader-metadata]:not([data-reader-metadata="cram-panel"])':skipBase+',[data-reader-metadata]';
+      const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
+        acceptNode(n){
+          if(!n.data.trim()||!/\d/.test(n.data))return NodeFilter.FILTER_REJECT;
+          return n.parentElement?.closest(skipSelector)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      const textNodes=[];
+      while(walker.nextNode())textNodes.push(walker.currentNode);
+      const citeRe=/\b(?:(TABLES|Tables|FIGURES|Figures|FIGS\.?|Figs\.?)\s+(\d{1,3}[-–]\d+[a-z]?(?:\s*(?:,|&|and|to)\s*\d{1,3}[-–]\d+[a-z]?)+)|(TABLE|Table|FIGURE|Figure|FIG\.?|Fig\.?)\s+(\d{1,3})[-–](\d+[a-z]?))\b|\b(?:[Pp]rinted\s+)?(?:pp\.?\s*|p\.\s*|pages?\s+|p(?=\d))(\d{1,4}(?:\s*[–-]\s*\d{1,4})?(?:\s*(?:,|and)\s*\d{1,4}(?:\s*[–-]\s*\d{1,4})?)*)/g;
+      const makeLink=(href,text,isPage)=>{
+        const a=document.createElement('a');
+        a.href=href;
+        if(isPage)a.className='pg-cite';
+        a.textContent=text;
+        return a;
+      };
+      for(const node of textNodes){
+        const text=node.data;
+        const block=node.parentElement?.closest('p,li,td,th,dd,dt,h3,h4,blockquote,.memory-aid');
+        const blockPrefix=(()=>{
+          if(!block)return '';
+          let out='';
+          const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+          let cur;
+          while((cur=w.nextNode())&&cur!==node)out+=cur.data;
+          return out;
+        })();
+        citeRe.lastIndex=0;
+        let last=0,frag=null,m;
+        while((m=citeRe.exec(text))){
+          const fullStart=blockPrefix.length+m.index;
+          const fullText=blockPrefix+text;
+          if(clauseHasExternalSource(fullText,fullStart))continue;
+          if(m[1]){
+            // Multi-object list e.g. Tables 8-1 & 8-2 or Figures 50-1 to 50-3
+            const kind=/^t/i.test(m[1])?'table':'figure';
+            const listStart=m.index+m[0].indexOf(m[2]);
+            const parts=[];
+            let subLast=0,subM;
+            const itemRe=/(\d{1,3})[-–](\d+[a-z]?)/gi;
+            let allValid=true;
+            while((subM=itemRe.exec(m[2]))){
+              const chN=Number(subM[1]);
+              if(chN<1||chN>108){allValid=false;break;}
+              parts.push({start:subM.index,end:subM.index+subM[0].length,ch:String(chN),num:subM[2].toLowerCase(),text:subM[0]});
+            }
+            if(!allValid||!parts.length)continue;
+            frag||=document.createDocumentFragment();
+            if(m.index>last)frag.append(text.slice(last,m.index));
+            frag.append(text.slice(m.index,listStart));
+            for(const p of parts){
+              if(p.start>subLast)frag.append(m[2].slice(subLast,p.start));
+              frag.append(makeLink('?chapter='+p.ch+'#book-'+kind+'-'+p.ch+'-'+p.num,p.text,false));
+              subLast=p.end;
+            }
+            if(subLast<m[2].length)frag.append(m[2].slice(subLast));
+            last=m.index+m[0].length;
+            continue;
+          }
+          if(m[3]){
+            // Single Table/Figure ch-num
+            const chN=Number(m[4]);
+            if(chN<1||chN>108)continue;
+            const kind=/^t/i.test(m[3])?'table':'figure';
+            const ch=String(chN),num=m[5].toLowerCase();
+            frag||=document.createDocumentFragment();
+            if(m.index>last)frag.append(text.slice(last,m.index));
+            frag.append(makeLink('?chapter='+ch+'#book-'+kind+'-'+ch+'-'+num,m[0],false));
+            last=m.index+m[0].length;
+            continue;
+          }
+          if(m[6]){
+            // Page mention / list
+            const sentBefore=fullText.slice(sentenceStartBefore(fullText,fullStart),fullStart);
+            const qualMatches=[...sentBefore.matchAll(/\bCh(?:apter)?\.?\s*(\d{1,3})\b/gi)];
+            const lastQual=qualMatches.pop();
+            const qualCh=lastQual&&Number(lastQual[1])>=1&&Number(lastQual[1])<=108&&!/[)]/.test(sentBefore.slice(lastQual.index))?Number(lastQual[1]):0;
+            const listStr=m[6],listOffset=m[0].length-listStr.length;
+            const segs=[...listStr.matchAll(/(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/g)].map(sm=>({start:sm.index,end:sm.index+sm[0].length,a:Number(sm[1]),b:sm[2]?Number(sm[2]):Number(sm[1]),text:sm[0]}));
+            const fitsRange=(range)=>segs.some(s=>s.a>=range[0]&&s.b<=range[1]&&s.b>=s.a&&s.b-s.a<=35);
+            const useQual=qualCh&&fitsRange(CHAPTER_RANGES[qualCh-1]);
+            const allowedRange=useQual?CHAPTER_RANGES[qualCh-1]:CHAPTER_RANGES[ownIdx];
+            const targetCh=useQual?String(qualCh):base;
+            let validCount=0;
+            const spans=segs.map(s=>{
+              const ok=s.a>=allowedRange[0]&&s.b<=allowedRange[1]&&s.b>=s.a&&s.b-s.a<=35;
+              if(ok)validCount++;
+              return {...s,ok};
+            });
+            if(!validCount)continue;
+            frag||=document.createDocumentFragment();
+            if(m.index>last)frag.append(text.slice(last,m.index));
+            if(spans.length===1&&spans[0].ok){
+              frag.append(makeLink('?chapter='+targetCh+'#p'+spans[0].a,m[0],true));
+            }else{
+              let subLast=0;
+              const prefix=m[0].slice(0,listOffset);
+              if(spans[0].ok){
+                frag.append(makeLink('?chapter='+targetCh+'#p'+spans[0].a,prefix+spans[0].text,true));
+                subLast=spans[0].end;
+              }else{
+                frag.append(prefix);
+              }
+              for(let i=(spans[0].ok?1:0);i<spans.length;i++){
+                const sp=spans[i];
+                if(sp.start>subLast)frag.append(listStr.slice(subLast,sp.start));
+                if(sp.ok)frag.append(makeLink('?chapter='+targetCh+'#p'+sp.a,sp.text,true));
+                else frag.append(sp.text);
+                subLast=sp.end;
+              }
+              if(subLast<listStr.length)frag.append(listStr.slice(subLast));
+            }
+            last=m.index+m[0].length;
+          }
+        }
+        if(frag){
+          if(last<text.length)frag.append(text.slice(last));
+          node.replaceWith(frag);
+        }
+      }
+    }
+    function findStudyTarget(copy,studyQ,studyP){
+      if(!copy)return null;
+      const wrap=el=>el?.closest('.memory-aid,li,p,details.study-self-check,.study-question-row')||el;
+      if(studyQ){
+        const matchesQ=el=>{
+          if((el.dataset?.examIds||'').split(/\s+/).includes(studyQ))return true;
+          if((el.dataset?.practiceIds||'').split(/\s+/).includes(studyQ))return true;
+          if(el.tagName==='A'){
+            try{return new URL(el.getAttribute('href'),location.href).searchParams.get('q')===studyQ;}catch{return (el.getAttribute('href')||'').includes(studyQ);}
+          }
+          return false;
+        };
+        const all=[...copy.querySelectorAll('[data-exam-ids],[data-practice-ids],a[href*="q="]')];
+        const clinical=all.find(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el));
+        if(clinical)return wrap(clinical);
+        const testHit=all.find(el=>!el.closest('.chapter-exam-membership')&&matchesQ(el));
+        if(testHit)return wrap(testHit);
+      }
+      if(studyP>0){
+        const skip='.chapter-exam-membership,.study-current-practice,.note,[data-non-hazzard="1"]';
+        for(const aid of copy.querySelectorAll('.memory-aid[data-study-pages]')){
+          if(aid.matches(skip))continue;
+          for(const seg of aid.dataset.studyPages.split(',')){
+            const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
+            if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1])return aid;
+          }
+        }
+        for(const link of copy.querySelectorAll('a[href*="#p"]')){
+          if(link.closest(skip))continue;
+          const m=(link.getAttribute('href')||'').match(/#p(\d+)\b/);
+          if(m&&Number(m[1])===studyP)return wrap(link);
+        }
+        for(const block of copy.querySelectorAll('li,p,.memory-aid')){
+          if(block.closest(skip)||block.querySelector('li,p'))continue;
+          for(const pm of block.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
+            const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
+            if(a<=studyP&&studyP<=b)return wrap(block);
+          }
+        }
+      }
+      return null;
+    }
+    return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();

@@ -65,6 +65,7 @@ window.HazzardMemoryAids = (() => {
       }
       const pageMatch = aid.page ? String(aid.page).match(/\d+/) : null;
       if (pageMatch) {
+        section.dataset.studyPages = String(aid.page);
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
         const page = document.createElement('a');
         page.className = 'pg-cite cram-cite';
@@ -73,6 +74,7 @@ window.HazzardMemoryAids = (() => {
         citation.append(page);
         section.append(citation);
       } else if (aid.source) {
+        section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
         citation.textContent = aid.source;
         section.append(citation);
