@@ -225,7 +225,7 @@ Resting PaO2 ≤ 55 mm Hg or SpO2 ≤ 88% (or PaO2 ≤ 59/SpO2 ≤ 89% with cor 
 <details data-recall-key="81s:recall-12"><summary>Answer</summary>
 
 Hazzard says surgical LVRS should be avoided when **FEV1 or DLCO is <20% predicted and emphysema is homogeneous** because postoperative mortality is higher (p1258).
-> Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. [Original NETT analysis](https://doi.org/10.1056/NEJMoa11798).
+> Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. [Original NETT analysis](https://doi.org/10.1056/NEJMoa11798). In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. [NETT long-term follow-up, 2014](https://pubmed.ncbi.nlm.nih.gov/25201722/).
 
 </details>
 

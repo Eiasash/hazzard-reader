@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v382",
+      "date": "2026-12-01",
+      "changes": [
+        "Updated non-Hazzard guidelines, drug labels, trial follow-ups, and Israeli law references across Study pages, Cram panels, law/article cards, and question explanations from the currency audit."
+      ]
+    },
+    {
       "version": "v381",
       "date": "2026-12-01",
       "changes": [
