@@ -50,8 +50,7 @@ Table 90-2 combines grade, clinical T category, PSA and the extent of biopsy inv
 
 The intermediate group has at least one of T2b–T2c, grade group 2–3 or PSA **10–20 ng/mL**, in the absence of high- or very high-risk features. Favorable intermediate disease has one intermediate factor, grade group 1 or 2 and fewer than half the cores positive. Two or three intermediate factors, grade group 3, or at least half the cores positive make intermediate disease unfavorable. The table indicates pelvic or abdominal imaging in these groups. It omits bone scan for favorable intermediate disease and recommends it in the unfavorable group when T2 and PSA greater than 10 coexist. High-risk disease includes T3a, grade group 4–5 or PSA above 20. Very-high-risk features include T3b–T4, a primary Gleason pattern 5 or more than four cores with grade group 4 or 5. Both high categories lead to bone scan and pelvic and abdominal staging in this book algorithm (p1413).
 
-### Reading Figure 90-1 with the patient's priorities in view
-
+### Reading the prostate-cancer management pathway with the patient's priorities in view
 The flowchart starts with a positive screening result and separates a negative biopsy from a confirmed tumor. For very-low or low-risk disease, surveillance can precede radical prostatectomy or radiation if the tumor progresses. Intermediate risk more often moves directly toward local treatment. High and very high risk can call for local treatment with androgen deprivation according to modality and risk. Disease confined at diagnosis can still recur biochemically. Selected local recurrences may be amenable to salvage radiation with or without ADT; established metastatic disease shifts the goal toward sustained control and symptom relief. The branches represent possible trajectories and alternatives, not stages every patient must pass through (p1413–1416).
 
 Observation has two distinct intents. In active surveillance the person remains a candidate for curative treatment if later findings indicate progression. Besides the surveillance intervals above, the book cites a PSA doubling time shorter than **3 years**, a repeat biopsy with primary Gleason pattern 4 or 5, and increasing extent or number of involved cores as concerning findings. In watchful waiting, the decision is to treat symptoms if and when they develop; repeated invasive sampling for a curative intervention the patient would decline makes little sense. Both the initial risk of cancer death and the impact of biopsy, urinary adverse effects or the demands of treatment matter to this choice (p1412–1414).
@@ -104,7 +103,6 @@ Radiation can target an especially painful metastasis while systemic therapy con
 - New back pain may precede neurologic signs of cord compression; a normal neurologic examination must not delay definitive imaging (p1416).
 - Suspected cord compression warrants steroids while being evaluated. Pain at a weight-bearing metastasis needs fracture assessment and urgent surgical and radiation oncology consultation (p1416).
 - A survival benefit need not produce a PSA decline: the sipuleucel-T trial improved survival without PSA reduction or better progression-free survival (p1418).
-
 
 ## Past exam questions
 

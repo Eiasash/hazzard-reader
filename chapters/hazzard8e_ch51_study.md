@@ -88,7 +88,7 @@ DXA is the preferred screening modality. In a primary-care study of **more than 
 
 At the same T-score, the 10-year fracture probability in an 80-year-old is **more than twice** that of a 50-year-old (<a href="?chapter=51#p771">p771</a>).
 
-<div hidden data-study-aid="Secondary osteoporosis evaluation groups (Table 51-3)" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Secondary osteoporosis evaluation groups" data-reader-metadata="study-aid"></div>
 
 ## Nutrition and prevention
 

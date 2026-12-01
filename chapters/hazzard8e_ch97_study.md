@@ -113,12 +113,6 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 **After menopause.** Ovarian estrogen production falls. Bone density declines most rapidly in the first three to five years, then more slowly. Ask about low-trauma fractures, height loss and family history, and assess fracture risk. Across endocrine disorders, choose replacement doses with declining clearance, multimorbidity, functional goals and treatment burden in mind (<a href="?chapter=97#p1525">p1525</a>–<a href="?chapter=97#p1527">p1527</a>, <a href="?chapter=97#p1536">p1536</a>).
 
-## Israeli context
-
-**אי־ספיקה אדרנלית בבית ובחדר המיון.** המכון האנדוקריני באיכילוב מדגיש שצריך לתרגל עם המטופל העלאה זמנית של מינון הסטרואיד במחלה חריפה. בדרך כלל מדובר בהכפלה או בשילוש של המנה הקבועה לפי התוכנית האישית. בהקאות חוזרות, באובדן הכרה או בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה. [איכילוב, אי ספיקה אדרנלית, 1.1.2025, סעיף ״טיפול״](https://www.tasmc.org.il/health/endocrinology/adrenal-insufficiency/).
-
-**לאחר כריתת יותרת התריס.** בדף ההדרכה של מחלקת אף־אוזן־גרון בוולפסון מוסבר שנימול עלול להצביע על ירידת סידן לאחר הניתוח. הצוות עשוי להורות על טיפול בסידן. בבית מבצעים בדיקת דם למעקב אחר רמת הסידן בקופת החולים ומביאים את התוצאה לביקורת. נפיחות בצוואר או דימום לאחר הניתוח מצריכים פנייה לחדר מיון. [המרכז הרפואי וולפסון, ״תופעות לוואי או סיבוכים אפשריים״ ו״הנחיות להתנהגות בבית״](https://www.gov.il/BlobFolder/generalpage/explanatory-pages/he/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA%20%D7%95%D7%90%D7%97%D7%A8%D7%99%20%D7%A0%D7%99%D7%AA%D7%95%D7%97%20%D7%A9%D7%9C%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1%20%D7%90%D7%95%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%99%D7%95%D7%AA%D7%A8%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1.pdf).
-
 ## Summary
 
 ### General Principles
@@ -226,3 +220,9 @@ The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical 
 Zoledronic acid 5 mg intravenously (often a single dose) is the treatment of choice; it is contraindicated if creatinine clearance is below 35 mL/min (<a href="?chapter=97#p1542">p1542</a>).
 
 </details>
+
+## Israeli context
+
+**אי־ספיקה אדרנלית בבית ובחדר המיון.** המכון האנדוקריני באיכילוב מדגיש שצריך לתרגל עם המטופל העלאה זמנית של מינון הסטרואיד במחלה חריפה. בדרך כלל מדובר בהכפלה או בשילוש של המנה הקבועה לפי התוכנית האישית. בהקאות חוזרות, באובדן הכרה או בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה. [איכילוב, אי ספיקה אדרנלית, 1.1.2025, סעיף ״טיפול״](https://www.tasmc.org.il/health/endocrinology/adrenal-insufficiency/).
+
+**לאחר כריתת יותרת התריס.** בדף ההדרכה של מחלקת אף־אוזן־גרון בוולפסון מוסבר שנימול עלול להצביע על ירידת סידן לאחר הניתוח. הצוות עשוי להורות על טיפול בסידן. בבית מבצעים בדיקת דם למעקב אחר רמת הסידן בקופת החולים ומביאים את התוצאה לביקורת. נפיחות בצוואר או דימום לאחר הניתוח מצריכים פנייה לחדר מיון. [המרכז הרפואי וולפסון, ״תופעות לוואי או סיבוכים אפשריים״ ו״הנחיות להתנהגות בבית״](https://www.gov.il/BlobFolder/generalpage/explanatory-pages/he/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA%20%D7%95%D7%90%D7%97%D7%A8%D7%99%20%D7%A0%D7%99%D7%AA%D7%95%D7%97%20%D7%A9%D7%9C%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1%20%D7%90%D7%95%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%99%D7%95%D7%AA%D7%A8%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1.pdf).

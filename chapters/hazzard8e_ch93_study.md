@@ -24,7 +24,6 @@ Study summary of Chapter 93; the book and the full chapter are the reference.
 - Definitive melanoma management incorporates depth and nodal assessment; sentinel node biopsy is ideally coordinated with definitive excision when indicated (p1467–1468).
 - Explain surgical recovery, reconstruction, treatment visits and functional demands; age alone should not determine treatment (p1470–1471).
 
-
 ### Choosing biopsy, local surgery or systemic treatment
 
 - A typical actinic keratosis can be assessed clinically. Induration, thickening or failure to respond to treatment raises concern for invasive squamous cell carcinoma (SCC) and warrants biopsy. A firm, sometimes tender hyperkeratotic nodule that bleeds can represent SCC. Even a keratoacanthoma that appears capable of regressing is often excised because its behavior is unpredictable (p1457, p1459–1460).

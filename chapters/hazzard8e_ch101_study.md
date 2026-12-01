@@ -22,8 +22,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Overall, women are affected **2 to 3 times** more often than men, but this **female predominance narrows in late-onset disease** (p1608), where LORA occurs with a roughly equal male-to-female ratio (p1610).
 - Incidence peaks in the **6th to 8th decades** (p1608), while rheumatoid factor prevalence rises with normal aging to approximately **30% by age 90** (p1610).
 
-## LORA clinical pattern (Table 101-2) (p1610)
-
+## LORA clinical pattern (p1610)
 <span data-exam-page="1610"></span>
 
 - Late-onset RA typically presents with acute onset, **oligoarticular disease (2 to 6 joints)** affecting large and proximal joints, systemic complaints such as weight loss, absent rheumatoid nodules, common sicca symptoms, elevated ESR, and frequently negative rheumatoid factor (p1610).
@@ -40,8 +39,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
   > Current practice (not the book): Labcorp identifies Vectra as its laboratory-developed test and states that it lacks FDA clearance or approval. [Labcorp sample report, test 504965, 2022](https://files.labcorp.com/testmenu-d8/sample_reports/504965.pdf).
 - Rheumatoid nodules occur in up to **40%** of seropositive White patients, and pleuritis or pericarditis occurs in **20% to 30%** (usually asymptomatic) (p1613).
 
-## RA — pharmacotherapy (Table 101-4, Table 101-5)
-
+## RA — pharmacotherapy
 - Under the 2021 ACR guideline, methotrexate monotherapy (which inhibits dihydrofolic acid reductase, given with daily folic acid) is strongly recommended as first-line therapy for DMARD-naive moderate-to-high disease activity, started **without short- or long-term glucocorticoids** (pp1614–1616). Leflunomide inhibits pyrimidine synthesis, matches methotrexate in efficacy, and has a **14-day** half-life requiring cholestyramine chelation for rapid clearance (p1614).
 - Hydroxychloroquine is dosed at **5 mg/kg** with **annual ocular screening**, preferably using optical coherence tomography (OCT), and should be avoided in macular degeneration or inoperable dense cataracts (p1614).
 
@@ -90,8 +88,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Dry eye: artificial tears remain the mainstay, preservative-free for long-term use; topical low-dose cyclosporine can be used; punctal occlusion reduces tear drainage. **Anti-TNFs are not recommended** for sicca symptoms in primary Sjögren syndrome. For dry mouth, oral muscarinic agonists (pilocarpine or cevimeline) may help alongside meticulous dental care; for musculoskeletal symptoms, hydroxychloroquine is considered first-line (p1623).
 - Patients with Sjögren syndrome are **44 times** more likely to develop lymphoma than matched controls—almost exclusively B-cell lymphoma, frequently carrying the t(14;18) translocation (p1626).
 
-## Drug-induced lupus (DIL) (Table 101-10)
-
+## Drug-induced lupus (DIL)
 - **More than 100** drugs have been implicated in drug-induced lupus, with an estimated United States incidence of **15,000 to 20,000 cases per year** and **30,000 to 50,000** people affected (pp1624–1625).
 - With procainamide, **one-third** of patients treated for **more than 1 year** develop symptoms and almost all become ANA-positive by **2 years**; with hydralazine, **fewer than 20%** develop drug-induced lupus, with risk highest above **200 mg/day** or **100 g** cumulative dose (p1625).
 - **More than 90%** of patients with procainamide- or hydralazine-induced lupus have antihistone antibodies, and interferon-alpha causes some form of autoimmunity in up to **19%** of treated patients (p1625).
@@ -103,8 +100,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - RA patients taking azathioprine or cyclosporin A had **twice** the lymphoma risk of controls with RA. Non-Hodgkin lymphoma incidence was **50-fold** higher in renal transplant recipients, particularly those receiving cyclosporin A (p1626)
 - Aromatase inhibitors cause subjective joint achiness or pain in as many as **half** of treated women, though rarely frank arthritis (pp1626–1627). Immune checkpoint inhibitors can trigger rheumatic immune-related adverse events (arthritis, myositis, PMR, lupus, vasculitis) or flare preexisting autoimmune disease, usually managed initially with corticosteroids followed by hydroxychloroquine, methotrexate, or cytokine inhibitors if unresponsive (p1627).
 
-## COVID-19 and rheumatic disease (Table 101-11)
-
+## COVID-19 and rheumatic disease
 - Historical vaccine schedule in this edition: mRNA vaccines were preferred to J&J, and an extra dose at least 28 days after completing the two-dose mRNA primary series was advised for immunosuppressed patients (p1627)
 - For COVID-19 vaccination timing (Table 101-11, p1628), patients on rituximab should be vaccinated **2 to 4 weeks before** the next anticipated dose, and most other conventional or targeted agents are held **1 to 2 weeks** after vaccination if disease activity allows; however, the Task Force reached **no consensus** on interrupting TNF, IL-6R, IL-1R, IL-17, IL-12/23, or IL-23 inhibitors around vaccination.
 

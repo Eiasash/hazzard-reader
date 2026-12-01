@@ -105,12 +105,6 @@ Figure 37-1 counts partnered activity during the preceding year. Nearly 40% of m
 
 In dementia, desire may persist while recognition, memory or the relationship with a caregiving partner changes. Ask about both partners’ experiences. Capacity to consent requires attention to understanding and voluntary participation in this encounter. A family member’s approval cannot substitute for a participant’s consent. Protect others from unwanted contact and provide privacy for consensual intimacy. If behavior is intrusive, try redirection, modifying triggers and supporting caregivers. The chapter reports no controlled drug trials for this behavior (p. 549).
 
-## Israeli context
-
-משרד הבריאות מציע לברר עם רופא המשפחה מה השתנה בחיי המין. כאב, מחלת כלי דם, דיכאון או תרופות קבועות עשויים להשפיע יחד. כששוקלים תרופה לזקפה, מומלץ להתייעץ עם הרופא או הרופאה שמכירים את מחלות הרקע ואת הטיפול הקבוע. ראו בסעיפים ״קשיים אפשריים במיניות בגיל המבוגר״ ו״שינויים אופייניים אצל גברים והטיפול בהם״. [משרד הבריאות, מיניות בגיל השלישי, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
-
-בשיחה על קשר חדש חשוב להסביר שגם בגיל מבוגר אפשר להידבק בזיהומים המועברים במגע מיני. קונדום מסייע בהפחתת הסיכון. אם הופיעו כאב, גרד או רגישות באיברי המין, משרד הבריאות ממליץ לפנות לבדיקה רפואית. ראו בסעיף ״מין בטוח בגיל המבוגר״. [משרד הבריאות, מיניות בגיל השלישי](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
-
 ## Recall drill
 
 **1. Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?**
@@ -136,3 +130,9 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 **6. What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?**
 
 <details><summary>Answer</summary>Diagnosis requires <strong>symptoms and signs of testosterone deficiency</strong> plus <strong>consistently low morning (preferably fasting) serum testosterone on at least two occasions</strong>. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for erectile dysfunction), but <strong>does not improve sexual function in eugonadal men</strong> (pp. 552–553).</details>
+
+## Israeli context
+
+משרד הבריאות מציע לברר עם רופא המשפחה מה השתנה בחיי המין. כאב, מחלת כלי דם, דיכאון או תרופות קבועות עשויים להשפיע יחד. כששוקלים תרופה לזקפה, מומלץ להתייעץ עם הרופא או הרופאה שמכירים את מחלות הרקע ואת הטיפול הקבוע. ראו בסעיפים ״קשיים אפשריים במיניות בגיל המבוגר״ ו״שינויים אופייניים אצל גברים והטיפול בהם״. [משרד הבריאות, מיניות בגיל השלישי, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
+
+בשיחה על קשר חדש חשוב להסביר שגם בגיל מבוגר אפשר להידבק בזיהומים המועברים במגע מיני. קונדום מסייע בהפחתת הסיכון. אם הופיעו כאב, גרד או רגישות באיברי המין, משרד הבריאות ממליץ לפנות לבדיקה רפואית. ראו בסעיף ״מין בטוח בגיל המבוגר״. [משרד הבריאות, מיניות בגיל השלישי](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).

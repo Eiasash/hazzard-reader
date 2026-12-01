@@ -230,8 +230,14 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
 
 body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source) a):not([data-standalone-link],[role=button]):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
-  display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
-  padding-block:10px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
+  display:inline!important;vertical-align:baseline;line-height:inherit;font-size:0.65em;
+  padding-block:max(15px,calc((40px - 1em) / 2));padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
+}
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) .inline-cite-group {
+  font-size:0.65em;line-height:inherit;vertical-align:baseline;
+}
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) .inline-cite-group a[href] {
+  font-size:1em!important;
 }
 #copy .clinical-sources a[href] {
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;

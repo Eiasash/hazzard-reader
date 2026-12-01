@@ -25,7 +25,6 @@ Checked against the book.
 
 ![Table 73-1: age-related changes in the anatomy of the heart](hazzard8e_ch73_table73_1_p1116.png)
 
-
 </details>
 
 ### Pacemaker cells, calcium handling, fibrosis, and amyloid
@@ -59,7 +58,6 @@ Checked against the book.
 
 ![Figure 73-1: ventricular wall thickness versus age](hazzard8e_ch73_fig73_1_p1119.png)
 
-
 </details>
 
 ### Annuli, pericardium, atrial septum, and coronaries
@@ -75,7 +73,6 @@ Checked against the book.
 
 ![Figure 73-2: normal indexed mean cardiac valve circumferences versus age](hazzard8e_ch73_fig73_2_p1120.png)
 
-
 </details>
 
 ### Integrated anatomy and cardiovascular physiology
@@ -90,13 +87,11 @@ Checked against the book.
 
 ![Table 73-2: age-related changes in cardiovascular physiology](hazzard8e_ch73_table73_2_p1121.png)
 
-
 </details>
 
 <details data-claim="ch73-study-figure73-3"><summary>Related book source: Figure 73-3 — complete younger and older heart comparison (p1121)</summary>
 
 ![Figure 73-3: both panels comparing cardiac chambers with age](hazzard8e_ch73_fig73_3_p1121.png)
-
 
 </details>
 
@@ -182,14 +177,12 @@ Resting rate is generally unchanged, while maximum exercise rate declines. The b
 No. Expected delayed relaxation should be interpreted against age norms, whereas restrictive or pseudonormal filling suggests disease (p1123). Regional wall-motion abnormalities remain abnormal (p1124, p1127).
 </details>
 
-### Table 73-1 — existing book image
-
+### Age-associated cardiovascular changes — existing book image
 [Hazzard 8e, Table 73-1, p.1116](#p1116)
 
 [June 2023 Q1](?chapter=bank&q=mcq-d852902c476364b525be2fb0) · [May 2024 Q41](?chapter=bank&q=mcq-16df878cdfb1631a3395a00d)
 
-### Table 73-2 — existing book image
-
+### Cardiovascular hemodynamic response to exercise — existing book image
 [Hazzard 8e, Table 73-2, p.1121](#p1121)
 
 [June 2025 Q2](?chapter=bank&q=mcq-f6a934085589d01c76d9730c)

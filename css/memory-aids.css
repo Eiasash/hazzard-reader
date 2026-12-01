@@ -17,17 +17,21 @@
 .study-cram .cram-numbers table{display:block;max-width:100%;overflow-x:auto}
 .study-cram .memory-aids,.cram-chapter .memory-aids{margin:12px 0}
 .study-cram button{min-height:44px}
-/* Keep inline citation links flowing naturally inside running text without horizontal gaps or line breaks, while expanding vertical tap target. */
-:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]) {
+/* Keep inline citation links flowing naturally inside running text at 65% size while preserving a 40px tap height. */
+:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
   vertical-align: baseline;
+  font-size: 0.65em;
   margin: 0;
   padding-inline: 0;
-  padding-block: 10px;
+  padding-block: max(15px, calc((40px - 1em) / 2));
   white-space: normal;
   overflow-wrap: break-word;
+}
+:is(#reader #copy, #panel #cramBody) .inline-cite-group a[href] {
+  font-size: 1em !important;
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a[href] {
   display: inline-flex !important;

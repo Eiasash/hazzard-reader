@@ -21,7 +21,6 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 - Use assistive and orthotic devices, environmental adaptations, and caregiver training to improve stability, participation, and weight-bearing pain (p741, p755).
 - Deconditioning is almost always present as a consequence of reduced mobility and inactivity and is treatable in many sick or frail older adults. General conditioning and progressively complex walking practice may help (p755).
 
-
 ### Matching the mobility test to the clinical question
 
 - The Short Physical Performance Battery (SPPB) combines a timed **4-m** walk, **5** chair rises and **3** standing balance challenges (walking and chair items scored 0–4; balance items scored 0–1 or 2). A total below **10 points** indicates risk of disability, and a **1.0-point** change is a substantial meaningful change. Barthel mobility items cover walking (or wheeling), transfers and stairs (10 items scored 0/5/10/15, total potential score **100**, minimal clinically important difference **9.8 points**) (Table 50-2, p743).
@@ -80,6 +79,18 @@ Table 50-4 puts pace, distance and activity side by side. At roughly **0.67 m/s*
 
 Table 50-5 illustrates an energy-based classification. Its most limited level requires help to move from bed or chair; the next uses a wheelchair indoors but transfers independently. That difference determines whether another person must be available for the transfer. At a higher level the person may manage a block, sometimes with a cane, while at still higher levels sustained walking becomes feasible. At the vigorous end the example is at least **30 minutes** at a vigorous pace above **4 METs (metabolic equivalents)**. Distance, pace and duration together describe reserve more usefully than a single unqualified statement that a patient “walks” (p750).
 
+### Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
+
+*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults (Authors' Reply to O'Neill). N Engl J Med. 2021;385(21):e76 (doi:10.1056/NEJMc2115294, PMC9671394; referencing NEJM Videos in Clinical Medicine, doi:10.1056/NEJMvcm2009406).*
+
+#### Clinical importance of structured mobility assessment and gait-speed prognosis
+
+In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
+
+Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
+
+Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
+
 ### Working backward from an abnormal task
 
 Figure 50-4 sorts the first visit by demonstrated ability and the potential for improvement. For someone who arrives in a wheelchair, first establish what happens when they attempt to rise with appropriate assistance. For an ambulatory patient, inspect speed, symmetry, step length and the need for a device. For an apparently vigorous patient, ask about more demanding activities and test the limitation that prompted the visit. Decide with the person whether the aim is restoration, compensation or both. The onset and course, a reversible impairment, the ability to take part in practice and the patient's preferences all affect that choice (p751–752).
@@ -121,18 +132,6 @@ Book images cited by past exams. Tap an image to zoom.
 ![Hazzard 8e, Table 50-2, p.744](hazzard8e_ch50_table50-2_p744.png)
 
 [September 2024 Q28](?chapter=bank&q=mcq-e04066f84a3a95a8b9aab699) · [June 2025 Q51](?chapter=bank&q=mcq-0e7c860e8f2e9076d408c9f1)
-
-## Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
-
-*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults (Authors' Reply to O'Neill). N Engl J Med. 2021;385(21):e76 (doi:10.1056/NEJMc2115294, PMC9671394; referencing NEJM Videos in Clinical Medicine, doi:10.1056/NEJMvcm2009406).*
-
-### Clinical importance of structured mobility assessment and gait-speed prognosis
-
-In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
-
-Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
-
-Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
 
 ## Past exam questions
 

@@ -23,44 +23,6 @@ Study summary of Chapter 72 - Ethical Issues; the book and the full chapter are 
 
 **Emotions and strategy.** Name and acknowledge the response before giving more information. End with a summary, questions and a concrete next step. The final S stands for strategy and summary—summarizing the conversation, answering questions, and developing a clear plan for what comes next. A promise to tell the patient later leaves that last step unfinished (p. 1102, Table 72-3).
 
-## Israeli context — החלטות רפואיות, סוף החיים ותיעדוף
-
-### סירוב לדיאליזה והערכת היכולת להחליט
-
-<span data-practice-ids="mcq-7bd5c333fb742a1192c41f33 mcq-3cb7ddba4d5a84d56620fbae" data-reader-metadata="exam"></span>
-
-**מול מטופל המבקש להפסיק דיאליזה**, שואלים מה השתנה, מה מכביד עליו ומה הוא מבין שצפוי אם לא יקבל טיפול נוסף. דיכאון, כאב או קושי להגיע ליחידה עשויים להיות בני טיפול. מתעדים את יכולתו לקבל את ההחלטה ואת רצונו, ומשלבים טיפול בתסמינים וליווי. בישראל סעיף 13 לחוק זכויות החולה מעגן הסכמה מדעת לטיפול. לחולה שהוגדר כנוטה למות ושאינו רוצה בהארכת חייו יש הוראות נוספות בדבר סירוב וחידוש מחזור טיפול. [חוק זכויות החולה, סעיף 13](https://www.gov.il/he/pages/zchuyot01) · [חוק החולה הנוטה למות, סעיפים 15 ו־21](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [Hazzard, פרק 83, עמ׳ 1296–1297](?chapter=83#exam-p1296-mcq-7bd5c333fb742a1192c41f33).
-
-**ארבע יכולות בראיון.** מבקשים מהמטופל להסביר את המידע במילותיו (הבנה), לתאר כיצד ההשלכות נוגעות אליו (הפנמה), להשוות בין האפשרויות ולנמק בחירה (שקילה), ולמסור את בחירתו (הבעת החלטה). זיכרון, שפה ותפקודים ניהוליים מסייעים לביצוע המשימה. הדין הישראלי מניח כשרות לפעולות משפטיות אלא אם הוגבלה בחוק או בפסק דין. תומך בקבלת החלטות יכול לסייע בקבלת מידע ובהבנת אפשרויות, וההחלטה עצמה נשארת של האדם. ארבע היכולות הן המסגרת הקלינית המתוארת בפרק 10. [חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2 ו־67ב](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [Hazzard, פרק 10, עמ׳ 151](?chapter=10#exam-p151-mcq-3cb7ddba4d5a84d56620fbae).
-
-**The four abilities in the book's English terms.** There are four necessary elements to making a capable decision: **Understanding**, **Appreciation**, **Reasoning**, and **Expressing a choice** (Chapter 10, p151).
-
-### מי מוסמך לקבוע את מצב החולה ומה עושים כשאין כשרות?
-
-<span data-practice-ids="mcq-77439aa8a979ace4bbc4db8e mcq-b548e0a478043a7ca7d21e89" data-reader-metadata="exam"></span>
-
-**סמכות ופרוגנוזה.** במחלקה פנימית שבה החולה מטופל, המנהל יכול לקבוע את מעמדו. החוק מאפשר גם מינוי של רופא מומחה לשם כך בידי מנהל המוסד, המחלקה או היחידה. בקהילה מדובר ברופא המחוזי של הקופה או במי שמינה. לאחר התייעצות עם המומחים המטפלים וככל האפשר עם הרופא האישי, בודקים אם מדובר במחלה חשוכת מרפא עם תוחלת חיים של עד שישה חודשים גם בטיפול. בשלב הסופי נדרשים כשל של כמה מערכות חיוניות וצפי של עד שבועיים גם בטיפול. הפסקת כימותרפיה כשלעצמה אינה קביעה כזאת. [חוק החולה הנוטה למות, סעיפים 3 ו־8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
-
-**עדות הבת על רצון אביה.** בודקים כשרות ביחס להחלטה. הוצאה מחזקת הכשרות לפי החוק דורשת החלטה מנומקת ומתועדת לאחר התייעצות. מבררים אם ניתנו הנחיות מקדימות, אם מונה מיופה כוח ואם יש החלטת ועדה. בהיעדרם ההחלטה היא של הרופא האחראי, המתחשב בהצהרה מפורשת של אדם קרוב שלפיה החולה אינו רוצה בהארכת חייו. בהיעדר הצהרה כזאת הוא מתחשב בעמדת אפוטרופוס שהוא אדם קרוב, ככל שישנו, בדבר רצון החולה. ההצהרה נוגעת למה שהאב היה רוצה. היא אינה הופכת את הבת אוטומטית למוסמכת לסרב לטיפול בשמו. מבררים אם הדיאליזה קשורה למחלה חשוכת המרפא ואם מתקיימים התנאים להימנעות, בהם סבל משמעותי. [חוק החולה הנוטה למות, סעיפים 3, 5, 7–9, 16 ו־57](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
-
-### טיפול בחירום, שוקים חוזרים והקלה על סבל
-
-<span data-practice-ids="mcq-da1e76694d63f5b833729f75 mcq-c96af8d727732c9078673e23" data-reader-metadata="exam"></span>
-
-**היפרקלמיה בחירום.** בחולה הנוטה למות בחירום חלים כללי הטיפול הדחוף, למעט אם ידוע שנקבע רצונו להימנע מטיפול במצב זה. התמונה מתהפכת כשהרופא האחראי קבע שמדובר בשלב הסופי. אז מותר להימנע מטיפול מציל חיים בחירום, אלא אם ידוע שנקבע רצון החולה לקבלו. מחוץ לחירום, אצל חולה חסר כשרות עם סבל משמעותי שנקבע רצונו להימנע מהארכת חיים, סעיף 16 מבחין בין טיפול הקשור למחלה לבין טיפול נלווה. סעיף 17 חל בשלב הסופי וכולל חריג לנוזלים, שיש לתת אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק. [חוק החולה הנוטה למות, סעיפים 16–18](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
-
-**שוק עתידי לעומת קיצוב רציף.** ניתן לנטרל את השוקים של ICD בהתאם לרצון החולה הנוטה למות. הדבר עשוי לחסוך שוקים מכאיבים בשעות האחרונות, ופעולת הקיצוב יכולה להימשך. אם מטופל תלוי בקיצוב רציף, הפסקתו העלולה להביא למוות כפופה לאיסור על הפסקת טיפול רציף. אותו עיקרון חל על ניתוק מהנשמה רציפה. מתאימים משכך כאב לסבל בפועל, גם כשכרוך בכך סיכון סביר לחיים. [חוק החולה הנוטה למות, סעיפים 19, 21 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [הר״י, כיבוי דפיברילטור מושתל, עמ׳ 3–4](https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf).
-
-### תיעדוף בעת מחסור במנשמים
-
-<span data-practice-ids="mcq-494727bd6d0b833fa37bea32" data-reader-metadata="exam"></span>
-
-**ההצעה הישראלית משנת 2020.** בהמלצות הוועדה למצב של מחסור קיצוני נבחנו התפקוד לפני המחלה ומחלות הרקע. רק במועמדים דומים בשני ההיבטים הוצע להיעזר גם בגיל ביולוגי. הוועדה לא הציעה גיל כרונולוגי כתנאי לפסילה, והדגישה שימשיכו טיפול אישי ומקל גם במטופל שלא יקבל הנשמה. Hazzard דן בנפרד בשיקולי צדק, במניעת אפליה ובצוות תיעדוף שאינו הצוות המטפל (עמ׳ 1109–1110). [המאמר המקורי, Specific Triage Criteria, ותרשים 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7272988/).
-
-### בטיחות בנהיגה וחובת הדיווח בישראל
-
-על פי סעיף 12ב לפקודת התעבורה, אם הרופא מאבחן מחלה באדם שמלאו לו 16 וסבור שבגללה נהיגתו עלולה לסכן אותו או אחרים, עליו לדווח למרב״ד. חוזר המנכ״ל מבחין בין ליקוי מתמשך לבין מגבלה זמנית, שבדרך כלל מחייבת הנחיה להימנע מנהיגה עד להתייצבות ותיעוד ההנחיה. כאשר מדווחים מזהירים את הנהג וממליצים להפסיק לנהוג עד הבדיקה. הדיווח עצמו אינו פוסל מיד את הרישיון. הטופס שבנספח המקורי הוחלף באוגוסט 2023. [חוזר מנכ״ל 6/2023, סעיפים 4–9](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf) · [עדכון הטופס מ־24.8.2023](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf).
-
 ## Capacity, disagreement and surrogate decision-making
 
 **A risky choice can still be a capable one.** The four-box method gathers the medical indications, preferences, quality of life and context. CASES turns that information into an ethics consultation. Clarify the conflict in values, assemble facts and perspectives, synthesize reasonable options and their effects, explain the options to those involved, and support follow-up. A patient declining rehabilitation might fear the facility or need to care for someone at home. Check her understanding of each option, then offer home therapy or other support if she has capacity and chooses home (pp. 1098–1099, Table 72-1).
@@ -111,6 +73,19 @@ For the Israeli rules, see [driver health-reporting obligation — MoH circular 
 - Under resource scarcity, use transparent allocation principles and triage committees; the chapter rejects excluding patients solely by age (pp1098, 1109–1110).
 - Dementia does not automatically settle capacity, disclosure preferences or treatment goals; these require individualized assessment (p1099, p1101–1103).
 
+## Exam questions
+
+Eight past-exam questions link to this chapter by printed citation or related teaching.
+
+- [May 2024 Q67](?chapter=bank&q=mcq-48a5d49ae2033ae5ac32e7a1)
+- [2020 Q75](?chapter=bank&q=mcq-494727bd6d0b833fa37bea32)
+- [June 2022 Q31](?chapter=bank&q=mcq-da1e76694d63f5b833729f75)
+- [June 2023 Q39](?chapter=bank&q=mcq-7bd5c333fb742a1192c41f33)
+- [June 2023 Q84](?chapter=bank&q=mcq-77439aa8a979ace4bbc4db8e)
+- [June 2023 Q87](?chapter=bank&q=mcq-b548e0a478043a7ca7d21e89)
+- [September 2024 Q77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae)
+- [June 2025 Q59](?chapter=bank&q=mcq-c96af8d727732c9078673e23)
+
 ## Israel Ad Hoc COVID-19 Committee Guidelines for Older Persons (2020) — not from Hazzard
 
 *Not from Hazzard — Source: Clarfield AM, Dwolatzky T, Brill S, Press Y, Glick S, Shvartzman P, Doron I. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc. 2020;68(7):1370–1375.*
@@ -135,6 +110,44 @@ Three triage criteria govern allocation (pp. 1372–1374, Figure 1):
 Whenever possible, triage decisions should be supervised by a dedicated **hospital triage team working at arm's length from the ICU treating team**, ideally comprising an **intensivist, geriatrician, palliative care physician, and senior nurse** (p. 1373). Downstream, in the spirit of **beneficence**, every patient not assigned ventilation must continue to receive personal, humane nursing and active palliative care—including symptom relief for dyspnea, hypodermoclysis, and terminal sedation when appropriate—and nursing-home residents must never be deserted to die unattended (pp. 1373–1375). In the spirit of **nonmaleficence** (*Primum Non Nocere*), frail patients with severe comorbidity or end-stage dementia should be actively protected from futile, undignified death on mechanical ventilation (pp. 1370, 1375).
 
 Tested: [2020 Q75](?chapter=bank&q=mcq-494727bd6d0b833fa37bea32)
+
+## Israeli context — החלטות רפואיות, סוף החיים ותיעדוף
+
+### סירוב לדיאליזה והערכת היכולת להחליט
+
+<span data-practice-ids="mcq-7bd5c333fb742a1192c41f33 mcq-3cb7ddba4d5a84d56620fbae" data-reader-metadata="exam"></span>
+
+**מול מטופל המבקש להפסיק דיאליזה**, שואלים מה השתנה, מה מכביד עליו ומה הוא מבין שצפוי אם לא יקבל טיפול נוסף. דיכאון, כאב או קושי להגיע ליחידה עשויים להיות בני טיפול. מתעדים את יכולתו לקבל את ההחלטה ואת רצונו, ומשלבים טיפול בתסמינים וליווי. בישראל סעיף 13 לחוק זכויות החולה מעגן הסכמה מדעת לטיפול. לחולה שהוגדר כנוטה למות ושאינו רוצה בהארכת חייו יש הוראות נוספות בדבר סירוב וחידוש מחזור טיפול. [חוק זכויות החולה, סעיף 13](https://www.gov.il/he/pages/zchuyot01) · [חוק החולה הנוטה למות, סעיפים 15 ו־21](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [Hazzard, פרק 83, עמ׳ 1296–1297](?chapter=83#exam-p1296-mcq-7bd5c333fb742a1192c41f33).
+
+**ארבע יכולות בראיון.** מבקשים מהמטופל להסביר את המידע במילותיו (הבנה), לתאר כיצד ההשלכות נוגעות אליו (הפנמה), להשוות בין האפשרויות ולנמק בחירה (שקילה), ולמסור את בחירתו (הבעת החלטה). זיכרון, שפה ותפקודים ניהוליים מסייעים לביצוע המשימה. הדין הישראלי מניח כשרות לפעולות משפטיות אלא אם הוגבלה בחוק או בפסק דין. תומך בקבלת החלטות יכול לסייע בקבלת מידע ובהבנת אפשרויות, וההחלטה עצמה נשארת של האדם. ארבע היכולות הן המסגרת הקלינית המתוארת בפרק 10. [חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2 ו־67ב](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [Hazzard, פרק 10, עמ׳ 151](?chapter=10#exam-p151-mcq-3cb7ddba4d5a84d56620fbae).
+
+**The four abilities in the book's English terms.** There are four necessary elements to making a capable decision: **Understanding**, **Appreciation**, **Reasoning**, and **Expressing a choice** (Chapter 10, p151).
+
+### מי מוסמך לקבוע את מצב החולה ומה עושים כשאין כשרות?
+
+<span data-practice-ids="mcq-77439aa8a979ace4bbc4db8e mcq-b548e0a478043a7ca7d21e89" data-reader-metadata="exam"></span>
+
+**סמכות ופרוגנוזה.** במחלקה פנימית שבה החולה מטופל, המנהל יכול לקבוע את מעמדו. החוק מאפשר גם מינוי של רופא מומחה לשם כך בידי מנהל המוסד, המחלקה או היחידה. בקהילה מדובר ברופא המחוזי של הקופה או במי שמינה. לאחר התייעצות עם המומחים המטפלים וככל האפשר עם הרופא האישי, בודקים אם מדובר במחלה חשוכת מרפא עם תוחלת חיים של עד שישה חודשים גם בטיפול. בשלב הסופי נדרשים כשל של כמה מערכות חיוניות וצפי של עד שבועיים גם בטיפול. הפסקת כימותרפיה כשלעצמה אינה קביעה כזאת. [חוק החולה הנוטה למות, סעיפים 3 ו־8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
+
+**עדות הבת על רצון אביה.** בודקים כשרות ביחס להחלטה. הוצאה מחזקת הכשרות לפי החוק דורשת החלטה מנומקת ומתועדת לאחר התייעצות. מבררים אם ניתנו הנחיות מקדימות, אם מונה מיופה כוח ואם יש החלטת ועדה. בהיעדרם ההחלטה היא של הרופא האחראי, המתחשב בהצהרה מפורשת של אדם קרוב שלפיה החולה אינו רוצה בהארכת חייו. בהיעדר הצהרה כזאת הוא מתחשב בעמדת אפוטרופוס שהוא אדם קרוב, ככל שישנו, בדבר רצון החולה. ההצהרה נוגעת למה שהאב היה רוצה. היא אינה הופכת את הבת אוטומטית למוסמכת לסרב לטיפול בשמו. מבררים אם הדיאליזה קשורה למחלה חשוכת המרפא ואם מתקיימים התנאים להימנעות, בהם סבל משמעותי. [חוק החולה הנוטה למות, סעיפים 3, 5, 7–9, 16 ו־57](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
+
+### טיפול בחירום, שוקים חוזרים והקלה על סבל
+
+<span data-practice-ids="mcq-da1e76694d63f5b833729f75 mcq-c96af8d727732c9078673e23" data-reader-metadata="exam"></span>
+
+**היפרקלמיה בחירום.** בחולה הנוטה למות בחירום חלים כללי הטיפול הדחוף, למעט אם ידוע שנקבע רצונו להימנע מטיפול במצב זה. התמונה מתהפכת כשהרופא האחראי קבע שמדובר בשלב הסופי. אז מותר להימנע מטיפול מציל חיים בחירום, אלא אם ידוע שנקבע רצון החולה לקבלו. מחוץ לחירום, אצל חולה חסר כשרות עם סבל משמעותי שנקבע רצונו להימנע מהארכת חיים, סעיף 16 מבחין בין טיפול הקשור למחלה לבין טיפול נלווה. סעיף 17 חל בשלב הסופי וכולל חריג לנוזלים, שיש לתת אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק. [חוק החולה הנוטה למות, סעיפים 16–18](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
+
+**שוק עתידי לעומת קיצוב רציף.** ניתן לנטרל את השוקים של ICD בהתאם לרצון החולה הנוטה למות. הדבר עשוי לחסוך שוקים מכאיבים בשעות האחרונות, ופעולת הקיצוב יכולה להימשך. אם מטופל תלוי בקיצוב רציף, הפסקתו העלולה להביא למוות כפופה לאיסור על הפסקת טיפול רציף. אותו עיקרון חל על ניתוק מהנשמה רציפה. מתאימים משכך כאב לסבל בפועל, גם כשכרוך בכך סיכון סביר לחיים. [חוק החולה הנוטה למות, סעיפים 19, 21 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [הר״י, כיבוי דפיברילטור מושתל, עמ׳ 3–4](https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf).
+
+### תיעדוף בעת מחסור במנשמים
+
+<span data-practice-ids="mcq-494727bd6d0b833fa37bea32" data-reader-metadata="exam"></span>
+
+**ההצעה הישראלית משנת 2020.** בהמלצות הוועדה למצב של מחסור קיצוני נבחנו התפקוד לפני המחלה ומחלות הרקע. רק במועמדים דומים בשני ההיבטים הוצע להיעזר גם בגיל ביולוגי. הוועדה לא הציעה גיל כרונולוגי כתנאי לפסילה, והדגישה שימשיכו טיפול אישי ומקל גם במטופל שלא יקבל הנשמה. Hazzard דן בנפרד בשיקולי צדק, במניעת אפליה ובצוות תיעדוף שאינו הצוות המטפל (עמ׳ 1109–1110). [המאמר המקורי, Specific Triage Criteria, ותרשים 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7272988/).
+
+### בטיחות בנהיגה וחובת הדיווח בישראל
+
+על פי סעיף 12ב לפקודת התעבורה, אם הרופא מאבחן מחלה באדם שמלאו לו 16 וסבור שבגללה נהיגתו עלולה לסכן אותו או אחרים, עליו לדווח למרב״ד. חוזר המנכ״ל מבחין בין ליקוי מתמשך לבין מגבלה זמנית, שבדרך כלל מחייבת הנחיה להימנע מנהיגה עד להתייצבות ותיעוד ההנחיה. כאשר מדווחים מזהירים את הנהג וממליצים להפסיק לנהוג עד הבדיקה. הדיווח עצמו אינו פוסל מיד את הרישיון. הטופס שבנספח המקורי הוחלף באוגוסט 2023. [חוזר מנכ״ל 6/2023, סעיפים 4–9](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf) · [עדכון הטופס מ־24.8.2023](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf).
 
 ## חוק החולה הנוטה למות, התשס״ו-2005 — not from Hazzard
 
@@ -192,16 +205,3 @@ Tested: [2020 Q75](?chapter=bank&q=mcq-494727bd6d0b833fa37bea32)
 **מינוי אפוטרופוס באשפוז ממושך במקרים שאינם דחופים** (חוזר מינהל הרפואה **10/2006**, סעיף **9.3**): עו״ס המוסד או לשכת הבריאות מרכז **תעודת רופא מומחה** (בגריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה או רפואה פנימית — הכוללת אבחנה בעברית ובאנגלית, תולדות המחלה, מצב קוגניטיבי והתנהגותי, דחיפות, תובנה ותקופת מינוי מומלצת), **דו״ח סוציאלי** (או תסקיר פקיד סעד לסדרי דין במינוי קבוע), **הסכמות בכתב** של המועמד ושאר בני המשפחה, ו**תצהיר**, ומפנה את המשפחה לבית המשפט לענייני משפחה (ובהיעדר משפחה או שיתוף פעולה — לב״כ היועץ המשפטי לממשלה במשרד הרווחה), בעדיפות לקרוב משפחה מסור לפני תאגיד אפוטרופסות.
 
 שאלות בחינה מקושרות: [ספטמבר 2024 שאלה 77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae) · [יוני 2023 שאלה 87](?chapter=bank&q=mcq-b548e0a478043a7ca7d21e89)
-
-## Exam questions
-
-Eight past-exam questions link to this chapter by printed citation or related teaching.
-
-- [May 2024 Q67](?chapter=bank&q=mcq-48a5d49ae2033ae5ac32e7a1)
-- [2020 Q75](?chapter=bank&q=mcq-494727bd6d0b833fa37bea32)
-- [June 2022 Q31](?chapter=bank&q=mcq-da1e76694d63f5b833729f75)
-- [June 2023 Q39](?chapter=bank&q=mcq-7bd5c333fb742a1192c41f33)
-- [June 2023 Q84](?chapter=bank&q=mcq-77439aa8a979ace4bbc4db8e)
-- [June 2023 Q87](?chapter=bank&q=mcq-b548e0a478043a7ca7d21e89)
-- [September 2024 Q77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae)
-- [June 2025 Q59](?chapter=bank&q=mcq-c96af8d727732c9078673e23)

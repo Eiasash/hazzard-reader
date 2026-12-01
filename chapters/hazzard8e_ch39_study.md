@@ -29,7 +29,6 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 > Current practice (not the book): Seizures, coma or other severe neurologic symptoms from hyponatremia require urgent hypertonic saline regardless of volume status. The European emergency regimen starts with 150 mL of 3% saline over 20 minutes, with immediate reassessment and sodium measurement. Aim initially for a rise of about 5 mmol/L. Monitor closely and limit subsequent correction, particularly in patients at risk for osmotic demyelination. [Society for Endocrinology, emergency guidance, 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf).
 - Hypernatremia requires treating ongoing water loss or water deprivation while replacing the water deficit. In hypotension with compromised circulation, start **0.9% saline** first to restore intravascular volume, then switch to a more hypotonic fluid. The chapter advises **limiting** the serum sodium decrease to approximately **8 to 10 mEq/L per 24 hours** (though some suggest **50%** of the water deficit can be safely corrected in the first 24 hours) (p588).
 
-
 ### Which compensatory response is lost?
 
 - An older adult can maintain a normal resting measurement but tolerate a smaller disturbance. With cold exposure, perception of cold, shivering intensity, heat production and vasoconstriction can all diminish. After a fall with prolonged immobility, impaired shivering explains failure to generate heat even in the absence of extreme outdoor temperatures (p581–583).
@@ -42,8 +41,7 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 - A blood urea nitrogen (BUN)-to-creatinine ratio above **20:1** may reflect low muscle mass rather than volume depletion, whereas low protein intake can mask the expected rise (p589).
 - Older adults may have reduced sensation of bladder filling (p589). Anticholinergic drugs may provoke cognitive change, constipation, dry mouth and urinary retention; disease and aging-related susceptibility both contribute (p590).
 
-### Reading Figure 39-1 as a response to a challenge
-
+### Reading physiological reserve as a response to a challenge
 A stable laboratory value is the end result of regulation. It tells little about how much effort was required to maintain it, how quickly a deviation would be detected or how much capacity remains to respond to a second disturbance. For June 2026 Q57, homeostenosis means a narrowing in the range of challenges a person can tolerate while maintaining or recovering internal balance. Resting values can look ordinary. A fever, cold room, interruption to water access or new medication can unmask the reduced reserve. The exam distinction is between the level observed before the disturbance and the ability of the system to adjust afterward (p575–576, p580).
 
 Figure 39-1 emphasizes several different trajectories. The average of a measurement may shift with age while the spread among individuals also increases. An individual patient's response cannot be inferred from that average. A physiological signal can retain an apparently normal mean yet show increased intraindividual variability while losing physiological complexity (recognizable patterns over time, with increased randomness in signals such as cardiac intervals). A change in the number and coordination of regulatory elements can reduce flexibility before a conventional resting test becomes abnormal. Physiological complexity refers to coordinated variation across multiple time scales; more erratic behavior is not automatically a sign of a healthier, more complex system (p576–578, p580).
@@ -58,8 +56,7 @@ Studies that recruit only older people without detectable chronic disease may de
 
 An organ-specific recommendation may oppose what another system needs. For example, diuresis to relieve congestive symptoms can jeopardize renal perfusion in a person with limited volume reserve. Liberal fluid intake to improve renal perfusion can worsen congestion. Neither plan is adequate without identifying the clinical objective, the competing vulnerability and the response to the intervention. A fall in blood pressure, deterioration in renal measures or worsening breathlessness can be reason to reassess the balance. Integrated assessment asks what each system can still compensate for and which observed change is likely to alter the patient's function (p579).
 
-### Reading Table 39-1 by stimulus, baseline and response
-
+### Reading age-related physiological changes by stimulus, baseline and response
 June 2025 Q19 asks about the direction of selected physiological changes. First identify the stimulus. A hyperosmotic signal may evoke more arginine vasopressin, whereas hypovolemia may evoke less. A fall in effective circulating volume and a rise in serum osmolality are not interchangeable stimuli even when they occur together. Thirst perception declines, as do renal concentrating capacity, free-water excretion and the ability to retain sodium promptly during depletion. Plasma volume is smaller, so a given external fluid loss can create a greater osmotic disturbance. Serum sodium measured in an unstressed person may remain within its usual range (p581, p586).
 
 Next distinguish production of a mediator from the compensatory action. With mental stress the rise or persistence of sympathetic neural activity, norepinephrine and cortisol can be greater. During cold exposure, however, the integrated response includes less cold sensation, shivering, thermogenesis and peripheral vasoconstriction. During heat exposure, sweating, vasodilatation and the ability to raise cardiac output can be impaired. For orthostasis, the basal blood pressure may be similar while frailty, medications, cardiovascular disease and autonomic failure make a challenge less tolerable. The table does not claim that every older adult is hypotensive, unable to sweat, or hypothermic at rest (p581–582).
@@ -119,8 +116,7 @@ An anticholinergic challenge can cause dry mouth, constipation, impaired cogniti
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 39-1 — book image
-
+## Age-related physiological changes — book image
 <a id="p581"></a>
 
 ![Hazzard 8e, Table 39-1, p.581](hazzard8e_ch39_table39-1_p581.png)

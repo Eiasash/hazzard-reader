@@ -56,12 +56,6 @@ ECOG (Eastern Cooperative Oncology Group) measures activity and time spent confi
 **Two geriatric-assessment trials.** The 41-practice trial involving **718 patients** reduced serious toxicity by **20 percentage points** with assessment-guided recommendations. Hazzard reports **620 randomized patients** and a **10% reduction** in chemotherapy toxicity in the trial with multidisciplinary implementation (p1388).
 > Current practice (not the book): GAP70+ provided oncologists with a geriatric assessment summary and tailored recommendations for adults aged 70 or older with advanced incurable cancer and at least one impairment. Grade 3–5 toxicity over three months occurred in 51% versus 71% with usual care. In GAIN, a single-center team implemented interventions for adults aged 65 or older starting chemotherapy for solid tumors. Usual-care oncologists received the assessment results. Among 605 eligible patients, grade 3 or higher toxicity occurred in 50.5% versus 60.6%, a difference of 10.1 percentage points. These absolute differences apply to their respective trial populations. [GAP70+, primary results](https://pubmed.ncbi.nlm.nih.gov/34741815/) · [GAIN, primary results](https://pmc.ncbi.nlm.nih.gov/articles/PMC8485211/).
 
-## Israeli context
-
-**הפניה להערכה גריאטרית.** משרד הבריאות מציין שנפילות חוזרות, ירידה תפקודית חדשה ולא מוסברת, נטילה קבועה של שש תרופות או יותר ואשפוזים חוזרים הם בין המצבים המצדיקים הערכה. ההערכה כוללת תפקוד יומיומי, קוגניציה, תזונה, מצב חברתי ונפשי וסקירת תרופות. השירות כלול בסל הבריאות ובאחריות קופות החולים, וניתן לקבל הפניה מרופא המשפחה. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, סעיף ״הערכה גריאטרית מקיפה״, 18.12.2023](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
-
-**דוגמה ממרפאה אונקוגריאטרית בישראל.** באיכילוב השירות מיועד למטופלים מעל גיל 70 שאובחנו בסרטן. אפשר לערוך הערכה בעת האבחנה, במהלך הטיפול או אחריו כשמופיעים, בין השאר, נפילות, ירידה בתפקוד או בזיכרון, ריבוי תרופות או מחלות רקע מרובות. האונקולוג מקבל מידע המסייע בבחירת סוג הטיפול ומשכו, ורופא המשפחה מקבל המלצות לטיפול במצבים הכרוניים הנלווים. [איכילוב, ״אבחון והערכה במרפאה אונקוגריאטרית״, הסעיפים ״הערכה גריאטרית כוללנית במרפאה האונקוגריאטרית״ ו״תוצאות ההערכה״, 01.10.2024](https://www.tasmc.org.il/unit-index-page/internalmed/oncology/onco-geriatric/).
-
 ## Summary
 
 ### Epidemiology & Aging–Cancer Biology
@@ -196,3 +190,9 @@ Up to 50% develop delirium. Allogeneic SCT was historically limited to patients 
 73% are projected to be 65 or older, and almost 50% are projected to be 75 or older, out of a projected 26 million total survivors (p1393).
 
 </details>
+
+## Israeli context
+
+**הפניה להערכה גריאטרית.** משרד הבריאות מציין שנפילות חוזרות, ירידה תפקודית חדשה ולא מוסברת, נטילה קבועה של שש תרופות או יותר ואשפוזים חוזרים הם בין המצבים המצדיקים הערכה. ההערכה כוללת תפקוד יומיומי, קוגניציה, תזונה, מצב חברתי ונפשי וסקירת תרופות. השירות כלול בסל הבריאות ובאחריות קופות החולים, וניתן לקבל הפניה מרופא המשפחה. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, סעיף ״הערכה גריאטרית מקיפה״, 18.12.2023](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
+
+**דוגמה ממרפאה אונקוגריאטרית בישראל.** באיכילוב השירות מיועד למטופלים מעל גיל 70 שאובחנו בסרטן. אפשר לערוך הערכה בעת האבחנה, במהלך הטיפול או אחריו כשמופיעים, בין השאר, נפילות, ירידה בתפקוד או בזיכרון, ריבוי תרופות או מחלות רקע מרובות. האונקולוג מקבל מידע המסייע בבחירת סוג הטיפול ומשכו, ורופא המשפחה מקבל המלצות לטיפול במצבים הכרוניים הנלווים. [איכילוב, ״אבחון והערכה במרפאה אונקוגריאטרית״, הסעיפים ״הערכה גריאטרית כוללנית במרפאה האונקוגריאטרית״ ו״תוצאות ההערכה״, 01.10.2024](https://www.tasmc.org.il/unit-index-page/internalmed/oncology/onco-geriatric/).

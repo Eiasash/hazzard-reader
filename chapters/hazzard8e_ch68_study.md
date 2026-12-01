@@ -38,7 +38,6 @@ In the biopsychosocial model (<a href="?chapter=68#book-figure-68-1">Figure 68-1
 
 Age-related decreases in gastric secretions and motility can change absorption. Greater fat mass and lower body water, lean mass or albumin alter distribution and the unbound fraction of highly protein-bound drugs. Hepatic blood flow, renal blood flow and filtration may decline. Reduced lung elasticity and increased chest wall rigidity increase vulnerability to respiratory depression.
 
-
 ## Assessment and goals
 
 ### Matching pain assessment to communication
@@ -84,7 +83,6 @@ Enhanced recovery protocols use complementary mechanisms: acetaminophen, NSAIDs 
 **Nausea often improves after the first few days. Constipation commonly persists.** Offer a regular bowel regimen when starting a strong opioid, review bowel frequency and reassess persistent nausea. Advise patients that initiation or a dose increase can impair concentration and driving. Reassess when stable. Physical dependence can produce withdrawal after abrupt cessation. A request for more medication warrants assessment of analgesia, function and misuse risk. Pure agonists have no universal analgesic ceiling, but escalating toxicity or diminishing benefit requires a change in plan. Combination products also carry their nonopioid ingredient's limit (<a href="?chapter=68#p1060">p1060</a>–<a href="?chapter=68#p1062">1062</a>). [NICE CG140, managing side effects of strong opioids](https://www.nice.org.uk/guidance/cg140/chapter/Recommendations).
 
 Opioid-overdose deaths among adults older than **65 years** rose by **7.7%** from **2013 to 2014** (<a href="?chapter=68#p1060">p1060</a>).
-
 
 With **tolerance**, the same dose gives less relief. With **opioid-induced hyperalgesia**, pain may worsen when the opioid is increased or spread beyond the original painful region, even without disease progression. Chronic exposure, particularly at high doses of potent opioids, increases suspicion. Reassess the diagnosis, consider a gradual reduction and follow the response. Distinguish diffuse allodynia during escalation from aches that begin after abrupt withdrawal (<a href="?chapter=68#p1061">p1061</a>).
 

@@ -246,7 +246,6 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 
 ## Test yourself
 
-
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e475d72d1c6b9b8c726614b"><span>June 2022 Q3</span> Drug-associated AKI</a> <a class="study-source-link" href="?chapter=83#p1279" aria-label="8e teaching passage, p1279">p1279</a></p>
 
 <details class="study-self-check" data-check-key="83s:recall-5"><summary>How is AKI classified by urine output, and which category has the best prognosis?</summary>

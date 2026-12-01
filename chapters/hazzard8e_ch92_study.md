@@ -31,7 +31,6 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 - Gemcitabine: liver-enzyme elevation, rarely hemolytic uremic syndrome; FOLFIRINOX: febrile neutropenia and sensory neuropathy are among its toxicities. (p. 1445)
 - Pancreatic palliation may include biliary drainage or stenting for obstruction, microencapsulated lipase for pancreatic insufficiency, and celiac plexus neurolysis for refractory pain (p. 1446).
 
-
 ### Interpreting a colorectal cancer vignette
 
 - A right-sided obstructing or perforated tumor can bring an older patient to surgery acutely. In the studies cited, the distribution of localized, regional and advanced disease at diagnosis was nevertheless similar across ages. Trial participants also had similar performance status and frequency of tumor-related symptoms, although older adults tended to lose more weight. More acute presentations contributed to greater perioperative mortality (p1437).

@@ -34,16 +34,6 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 
 <span data-exam-ids="mcq-54abfb3201d262c46e1c4f83" data-reader-metadata="exam"></span>For an otherwise healthy older person, the chapter gives **1 to 1.2 g of protein per kilogram of body weight daily**. For someone weighing 70 kg, that is 70 to 84 g per day. Illness can raise needs to as much as 1.5 g/kg/day, depending on the clinical situation. Assess habitual meals and total energy intake, especially when training increases energy expenditure. Use a high-protein oral supplement if meals cannot cover the gap. Vitamin D can help with severe deficiency and some nutrition trials suggest effects of omega-3, leucine or HMB (beta-hydroxy beta-methylbutyric acid), but no supplement provides a training stimulus (p737).
 
-## Israeli context
-
-**מה לשאול במרפאה.** משרד הבריאות מציין שקושי לקום מכיסא, לשאת קניות או לעלות במדרגות, לצד האטה בהליכה ועייפות במאמץ קטן, יכולים להצביע על דלדול שריר. אלה שינויים שאפשר לברר באמצעות דוגמאות מחיי היום־יום. [משרד הבריאות, סרקופניה (דלדול שריר), 08.10.2026, ״התסמנים העיקריים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sarcopenia/)
-
-**איך להתאים את האימון.** משרד הבריאות ממליץ על אימוני התנגדות לפחות פעמיים בשבוע בעזרת משקולות, גומיות או משקל הגוף. אפשר למשל לתרגל קימה מישיבה לעמידה ולהיעזר במשענת הכיסא לפי היכולת. בטיפול מומלץ להיעזר בפיזיותרפיסט או בפיזיותרפיסטית להתאמת תוכנית הדרגתית למצב הבריאותי וליכולת, ולקבל ליווי של דיאטנית קלינית להתאמת התזונה. [משרד הבריאות, סרקופניה (דלדול שריר), 08.10.2026, ״מניעת סרקופניה״ ו״הטיפול בסרקופניה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sarcopenia/)
-
-**Full chapter available: [Read Chapter 49](?chapter=49).**
-
-*Muscle aging, sarcopenia assessment and treatment (printed pages 729–739).*
-
 ## Summary
 
 ### Muscle aging and the evolution of sarcopenia
@@ -264,8 +254,17 @@ A gait-speed improvement of more than 0.1 m/s or an SPPB improvement of more tha
 
 </details>
 
-### Table 49-3 — existing book image
-
+### Diagnostic criteria for sarcopenia — existing book image
 [Hazzard 8e, Table 49-3, p.734](?chapter=49#p734)
 
 [September 2024 Q65](?chapter=bank&q=mcq-59f85952926fe582c920abfa)
+
+## Israeli context
+
+**מה לשאול במרפאה.** משרד הבריאות מציין שקושי לקום מכיסא, לשאת קניות או לעלות במדרגות, לצד האטה בהליכה ועייפות במאמץ קטן, יכולים להצביע על דלדול שריר. אלה שינויים שאפשר לברר באמצעות דוגמאות מחיי היום־יום. [משרד הבריאות, סרקופניה (דלדול שריר), 08.10.2026, ״התסמנים העיקריים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sarcopenia/)
+
+**איך להתאים את האימון.** משרד הבריאות ממליץ על אימוני התנגדות לפחות פעמיים בשבוע בעזרת משקולות, גומיות או משקל הגוף. אפשר למשל לתרגל קימה מישיבה לעמידה ולהיעזר במשענת הכיסא לפי היכולת. בטיפול מומלץ להיעזר בפיזיותרפיסט או בפיזיותרפיסטית להתאמת תוכנית הדרגתית למצב הבריאותי וליכולת, ולקבל ליווי של דיאטנית קלינית להתאמת התזונה. [משרד הבריאות, סרקופניה (דלדול שריר), 08.10.2026, ״מניעת סרקופניה״ ו״הטיפול בסרקופניה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sarcopenia/)
+
+**Full chapter available: [Read Chapter 49](?chapter=49).**
+
+*Muscle aging, sarcopenia assessment and treatment (printed pages 729–739).*

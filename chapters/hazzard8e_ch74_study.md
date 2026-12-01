@@ -87,12 +87,6 @@ A rise or fall in troponin with at least one value above the 99th percentile ind
 
 For an older patient undergoing PCI, radial access can reduce access-site bleeding. Contemporary drug-eluting stents offer advantages over bare-metal stents, including fewer repeat interventions in older trial participants. Creatinine alone can conceal impaired clearance in someone with low muscle mass. Estimate clearance in ACS patients aged at least 75 and reassess it during admission and after discharge. Check hearing, cognition, mobility, nutrition, medication burden and caregiving support when discussing expected recovery. Cardiac rehabilitation, smoking cessation and sustainable activity support secondary prevention. When symptom control and remaining at home are the patient's priorities, palliative care can accompany other cardiac treatment (pp1143, 1146–1148).
 
-## Israeli context — שיקום לב לאחר אוטם
-
-לאחר אוטם שריר הלב, צנתור טיפולי או ניתוח מעקפים, שיקום לב נכלל בסל הבריאות. רופא המשפחה או הקרדיולוג יכולים להפנות למכון מוכר. ההערכה במכון כוללת בדיקה רפואית ותפקודית ומבחן מאמץ, ועל פיהם הצוות מתאים תוכנית אימון. למטופלים הזכאים שלושת החודשים הראשונים ניתנים ללא תשלום. המשך במימון חלקי עד שנה תלוי בהנחיות המשרד. [משרד הבריאות, שיקום לב, 24.11.2026, הסעיפים ״תהליך שיקום לב״, ״הפניה לשיקום לב״ ו״זכאות לשיקום לב״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/).
-
-אם קיים קושי להגיע למכון, אפשר לברר התאמה לשיקום מרחוק. התוכנית מתנהלת באמצעות מכון שיקום לב וכוללת פעילות אירובית ואימוני התנגדות בהתאמה אישית, משוב אחת לשבועיים ומעקב אחר יעדים כגון לחץ דם, סוכר ושומני הדם. [משרד הבריאות, שיקום לב, הסעיף ״שיקום לב מרחוק״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/).
-
 ## Summary
 
 **Disease & presentation**
@@ -124,8 +118,7 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Figure 74-5 — book image
-
+## Noninvasive stress-test selection — book image
 <a id="p1139"></a>
 
 ![Hazzard 8e, Figure 74-5, p.1139](hazzard8e_ch74_figure74-5_p1139.png)
@@ -142,3 +135,9 @@ Five past-exam questions cover stress testing, antithrombotic treatment and disc
 - [2020 Q55](?chapter=bank&q=mcq-13e618f70748ac4d528540ae)
 - [June 2023 Basic Q123](?chapter=bank&q=mcq-fa33b286f3d03d33e2242529)
 - [September 2024 Basic Q101](?chapter=bank&q=mcq-92fb4b43790e0815a2591e91)
+
+## Israeli context — שיקום לב לאחר אוטם
+
+לאחר אוטם שריר הלב, צנתור טיפולי או ניתוח מעקפים, שיקום לב נכלל בסל הבריאות. רופא המשפחה או הקרדיולוג יכולים להפנות למכון מוכר. ההערכה במכון כוללת בדיקה רפואית ותפקודית ומבחן מאמץ, ועל פיהם הצוות מתאים תוכנית אימון. למטופלים הזכאים שלושת החודשים הראשונים ניתנים ללא תשלום. המשך במימון חלקי עד שנה תלוי בהנחיות המשרד. [משרד הבריאות, שיקום לב, 24.11.2026, הסעיפים ״תהליך שיקום לב״, ״הפניה לשיקום לב״ ו״זכאות לשיקום לב״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/).
+
+אם קיים קושי להגיע למכון, אפשר לברר התאמה לשיקום מרחוק. התוכנית מתנהלת באמצעות מכון שיקום לב וכוללת פעילות אירובית ואימוני התנגדות בהתאמה אישית, משוב אחת לשבועיים ומעקב אחר יעדים כגון לחץ דם, סוכר ושומני הדם. [משרד הבריאות, שיקום לב, הסעיף ״שיקום לב מרחוק״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/).

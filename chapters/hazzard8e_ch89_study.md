@@ -39,14 +39,6 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 
 **A new lump changes the question.** A new postmenopausal mass, peau d’orange, persistent skin change or suspicious axillary node calls for diagnostic assessment regardless of the routine screening interval. Mammography may miss **up to 15%** of palpable breast cancers (false negatives), so every palpable postmenopausal mass still requires biopsy; yearly clinical breast examination also detects **15%** of cancers missed on screening mammogram. Core biopsy can show invasion and provides tissue for receptor testing. Reassess a benign or inconclusive result that does not explain a suspicious lesion and obtain further tissue as indicated (pp. 1397–1398, Figure 89-3).
 
-## Israeli context
-
-בישראל, אישה בת 50 עד 74 בסיכון ממוצע זכאית לממוגרפיית סקר אחת לשנתיים במסגרת סל הבריאות דרך קופת החולים. בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר, כגון אישה שאמה או אחותה חלתה בסרטן השד. נשאיות של שינוי פתוגני בגן BRCA ותסמונות תורשתיות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 5, 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
-
-בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/).
-
-הדוח הישראלי מדגים את החשיבות של מעקב אחר ההפניה אחרי ממצא חשוד. בשנים 2020–2021, בקרב בנות 50 עד 74 שנכללו במדד, רק 42.1% התחילו בירור בתוך שבועיים, לעומת יעד של 90%. הממצא מתאר את הזמן עד תחילת הבירור באותן שנים. [המרכז הלאומי לבקרת מחלות, פרסום 437, מדד 6א, עמ׳ 27–28](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=27).
-
 ## From biopsy to a local treatment decision
 
 **Establish biology and extent separately.** ER (estrogen receptor) and PR (progesterone receptor) identify patients likely to respond to endocrine therapy. HER2 status determines eligibility for HER2-targeted treatment. Tumor size, nodal involvement and distant metastases determine anatomic stage. In asymptomatic stage I or II disease, extensive metastatic imaging usually adds little. Stage III or inflammatory disease, or bone pain, weight loss or other concerning symptoms, warrants a search for distant spread (p. 1399).
@@ -110,8 +102,7 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Table 89-4 — book image
-
+## Systemic breast cancer drug toxicities — book image
 <a id="p1404"></a>
 
 ![Hazzard 8e, Table 89-4, p.1404](hazzard8e_ch89_table89-4_p1404.png)
@@ -128,3 +119,11 @@ Four past-exam questions are linked to this chapter.
 - [June 2025 Q67](?chapter=bank&q=mcq-6b33c388396f05e09b68141c)
 - [2020 Q7](?chapter=bank&q=mcq-754300e4e14e133ec8506c3d)
 - [June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
+
+## Israeli context
+
+בישראל, אישה בת 50 עד 74 בסיכון ממוצע זכאית לממוגרפיית סקר אחת לשנתיים במסגרת סל הבריאות דרך קופת החולים. בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר, כגון אישה שאמה או אחותה חלתה בסרטן השד. נשאיות של שינוי פתוגני בגן BRCA ותסמונות תורשתיות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 5, 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
+
+בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/).
+
+הדוח הישראלי מדגים את החשיבות של מעקב אחר ההפניה אחרי ממצא חשוד. בשנים 2020–2021, בקרב בנות 50 עד 74 שנכללו במדד, רק 42.1% התחילו בירור בתוך שבועיים, לעומת יעד של 90%. הממצא מתאר את הזמן עד תחילת הבירור באותן שנים. [המרכז הלאומי לבקרת מחלות, פרסום 437, מדד 6א, עמ׳ 27–28](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=27).

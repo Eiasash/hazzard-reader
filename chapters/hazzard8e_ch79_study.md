@@ -60,6 +60,36 @@ Standard secondary-hypertension guidelines developed for younger patients also a
 
 > Current practice (not the book): Extended SPRINT-MIND follow-up supported a reduction in mild cognitive impairment with intensive BP treatment. The probable-dementia endpoint alone did not show a statistically significant reduction. Apply the trial’s eligibility and BP measurement method when interpreting these results. [SPRINT-MIND extended follow-up, 2025](https://pubmed.ncbi.nlm.nih.gov/39819096/).
 
+### Time to Clinical Benefit of Intensive Blood Pressure Lowering (Chen et al., JAMA Intern Med 2022, corrected) — not from Hazzard
+
+*Not from Hazzard — Source: Chen T, Shao F, Chen K, et al. Time to Clinical Benefit of Intensive Blood Pressure Lowering in Patients 60 Years and Older With Hypertension: A Secondary Analysis of Randomized Clinical Trials. JAMA Intern Med. 2022;182(6):660–667 (doi:10.1001/jamainternmed.2022.1657), as corrected July 5, 2022 (doi:10.1001/jamainternmed.2022.2852, PMC9257672).*
+
+#### Study design, overall MACE reduction, and the July 2022 erratum
+
+Harms of intensive blood pressure lowering (such as syncope, falls, hypotension, electrolyte abnormalities, and acute kidney injury) can occur immediately during titration, whereas cardiovascular protection accrues over months to years. To quantify how long an older adult must live to benefit, Chen and colleagues pooled individual participant data from **6** randomized treat-to-target blood pressure trials identified through **October 15, 2021**—original NHLBI datasets from **SPRINT** (7,398 participants aged 60 to 90) and **ACCORD BP** (2,897 participants aged 60 to 79), plus reconstructed Kaplan–Meier individual survival data from **Cardio-Sis** (1,111), **JATOS** (4,418), **VALISH** (3,079), and **STEP** (8,511)—totaling **27,414** adults aged **60 years or older** with hypertension (mean age **70 years**; **56.3%** women; including patients both with and without diabetes) (Chen et al. 2022, Abstract and Table 1).
+
+Across all **6** trials, intensive treatment targeting a systolic blood pressure below **140 mm Hg** significantly reduced major adverse cardiovascular events (MACE, broadly comprising myocardial infarction, stroke, and cardiovascular death) by **21%** (hazard ratio **0.79**, 95% confidence interval **0.71 to 0.88**, P less than 0.001) (Results and Figure 2A). Using Weibull survival curves fitted to individual data, the estimated time to benefit (TTB) was **9.1 months** (95% confidence interval **4.0 to 20.6**) to prevent **1** MACE per **500** patients treated (absolute risk reduction **0.002**), **19.1 months** (95% confidence interval **10.9 to 34.2**) to prevent **1** MACE per **200** patients (absolute risk reduction **0.005**), and **34.4 months** (95% confidence interval **22.7 to 59.8**, roughly **3 years**) to prevent **1** MACE per **100** patients (absolute risk reduction **0.01**) (Results and Table 2).
+
+**Erratum note:** The original May 9, 2022 online and June 2022 print Key Points Findings paragraph inadvertently inverted the denominators as "100 and 200 patients." The **July 5, 2022** published correction (PMC9257672) fixed that sentence to **"200 and 100 patients,"** confirming that **19.1 months** corresponds to avoiding **1** cardiovascular event per **200** patients and **34.4 months** corresponds to avoiding **1** event per **100** patients.
+
+#### Target blood pressure subgroups and sensitivity analyses
+
+When stratified by the intensive systolic blood pressure goal, treatment effect and time to benefit varied substantially (Results, Figure 2, and Table 3):
+
+- **Target below 140 mm Hg versus below 150 or 160 mm Hg (JATOS and VALISH):** no statistically significant reduction in MACE (hazard ratio **0.92**, 95% confidence interval **0.69 to 1.22**, P = 0.57) (Figure 2B).
+- **Target below 130 mm Hg versus below 140 or 150 mm Hg (STEP and Cardio-Sis):** significant **31%** reduction in MACE (hazard ratio **0.69**, 95% confidence interval **0.57 to 0.84**, P less than 0.001), with the shortest time to benefit—**2.2 months** (95% confidence interval **0.9 to 9.2**) for 1 event per 500 patients, **7.6 months** (95% confidence interval **3.3 to 23.5**) for 1 per 200 patients, and **20.4 months** (95% confidence interval **9.8 to 188.6**) for 1 per 100 patients (Figure 2C and Table 3).
+- **Target below 120 mm Hg versus below 140 mm Hg (SPRINT and ACCORD BP):** significant **18%** reduction in MACE (hazard ratio **0.82**, 95% confidence interval **0.71 to 0.94**, P = 0.005), but a consistently longer time to benefit than the below-130 subgroup—**18.0 months** for 1 per 500 patients, **26.3 months** for 1 per 200 patients, and **37.7 months** for 1 per 100 patients—which the authors suggest may reflect higher early cardiovascular risk or immediate hypotension-related harms (such as injurious falls and kidney injury) with aggressive lowering (Figure 2D, Table 3, and Discussion).
+
+Sensitivity analyses produced similar overall estimates: excluding the diabetes-only trial (**ACCORD BP**) yielded times to benefit of **8.8**, **17.7**, and **31.2 months** for absolute risk reductions of **0.002**, **0.005**, and **0.01**, and excluding trials that included kidney outcomes in MACE yielded **10.6**, **20.6**, and **35.3 months** (Table 3).
+
+#### Clinical life-expectancy framework and limitations
+
+Because preventing **1** MACE per **100** older adults requires roughly **34.4 months** (**about 3 years**) and preventing even **1** per **500** requires **9.1 months**, the authors conclude that intensive blood pressure lowering may be appropriate for some hypertensive adults aged **60 years or older** with a life expectancy **greater than 3 years**, whereas harms may outweigh benefits when life expectancy is **less than 1 year** (Discussion and Conclusions). Decisions must still be individualized around patient values, preferences, and baseline cardiovascular risk rather than applying a rigid 5-year cutoff.
+
+Key limitations qualify these estimates (Limitations): adults **older than 80 years** were traditionally excluded or underrepresented in the included trials, leaving uncertainty for octogenarians; reconstructed survival curves lacked patient-level covariates (such as sex, race and ethnicity, and baseline cardiovascular risk) needed to test whether higher-risk patients gain benefit sooner; comparator blood pressure goals and MACE definitions differed across trials; and the dataset could not model time to harm directly—a prior SPRINT analysis found that serious adverse events with a systolic target below **120 mm Hg** appeared **9 months earlier** than the reduction in MACE.
+
+Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
+
 ## Choosing a drug when another condition matters
 
 **Compelling indications and drug-class cautions.** Hazzard reserves beta blockers for compelling indications, specifically secondary prevention after myocardial infarction, coronary artery disease, or selected patients with systolic dysfunction, and lists type 2 diabetes and glucose intolerance among beta-blocker cautions. Table 79-4 recommends ACE inhibitors and ARBs (angiotensin receptor blockers) for CHF and type 2 diabetes (with caution or monitoring in renal insufficiency or renal artery stenosis) and calcium-channel antagonists for systolic hypertension and coronary artery disease (with caution in left ventricular dysfunction) (pp. 1225–1226).
@@ -79,12 +109,6 @@ Standard secondary-hypertension guidelines developed for younger patients also a
 **Establish the pressure you intend to treat.** Allow five minutes seated, feet supported, with the correct cuff. The chapter describes averaging at least nine readings over three office visits, or using home or 24-hour ambulatory measurements. An automated unattended series reduces observer error. High office and lower home readings suggest a white-coat effect. Check supine and standing readings to detect postural hypotension—commonly defined as a systolic drop of **20 mm Hg or more** within the first several minutes of standing—and assess renal function, proteinuria, retinal changes, and evidence of left ventricular hypertrophy when estimating risk (pp. 1222–1223).
 
 **Follow the treated patient.** With very high pressure, acute neurologic, cardiac or aortic injury changes management urgently. In its absence, rapid normalization can impair perfusion. Reduce pressure in stages. When pressure has remained below an individualized goal after lifestyle changes, consider a supervised medication reduction with planned follow-up. In TONE (Trial of Nonpharmacologic Intervention in the Elderly), modest sodium restriction and weight loss reduced the need to restart medication. Home readings, a practical regimen and team follow-up can help distinguish sustained control from missed doses or an inadequate regimen (pp. 1223–1227).
-
-## Israeli context
-
-**בגיל 65–79.** נייר העמדה הישראלי מציין סף להתחלת טיפול של 140/90 ממ״כ במרפאה, או 135 סיסטולי או 85 דיאסטולי במדידות בבית או בניטור בשעות הערות. היעד הוא מתחת ל־130/80 אם הטיפול נסבל. מומלץ למדוד גם בעמידה. בגיל 75 עם מדידות סביב 165/90 אפשר לשקול שילוב של חוסם מערכת הרנין–אנגיוטנסין וחוסם תעלות סידן, תוך התחשבות בתחלואה הנלווית. [החברה הישראלית ליתר לחץ דם והאיגוד לרפואה גריאטרית, ספטמבר 2026, עמ׳ 3–4, 8](https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2708).
-
-**מגיל 80 ובשבריריות.** בגיל 80 ומעלה ללא מחלת כליה, מחלת לב או שבץ קודם, המסמך מציין סף סיסטולי של 160 ממ״כ ויעד התחלתי של 140–150. טבלת הסיכום מציינת סף התחלה של 140–160 בהתאם לשבריריות ולמחלות הרקע. אם הטיפול נסבל אפשר לשקול יעד סיסטולי של 130–139, ולהיזהר במיוחד אם הלחץ הדיאסטולי מתחת ל־60. מתחילים לרוב בתרופה אחת ומעלים מינון בהדרגה. המסמך מבחין גם לפי תפקוד. למטופל המתהלך יום־יום, עצמאי בפעולות הבסיסיות וללא דמנציה אפשר להתאים גישה הדומה לזו של בני 65–79. למי שאיבד חלק מעצמאותו וזקוק לעזרה יומית מוצע להתחיל כשערך הלחץ הסיסטולי מעל 160 ולכוון ל־140–150. באובדן עצמאות משמעותי עם ירידה קוגניטיבית, ההחלטה תלויה בתסמינים, בתחלואה ובריבוי התרופות. בתת־לחץ דם תנוחתי אפשר להנחות את הטיפול לפי המדידה בעמידה ולשקול הפחתה הדרגתית. [נייר העמדה הישראלי, עמ׳ 4–5, 8](https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2708).
 
 ## Summary
 
@@ -115,36 +139,6 @@ Standard secondary-hypertension guidelines developed for younger patients also a
 - SPRINT's dementia reduction was not statistically significant, although mild cognitive impairment was reduced; do not describe definite dementia prevention (p1223).
 - Individual treatment goals still matter even when trials demonstrate benefit in community-dwelling frail subgroups (p1223).
 
-## Time to Clinical Benefit of Intensive Blood Pressure Lowering (Chen et al., JAMA Intern Med 2022, corrected) — not from Hazzard
-
-*Not from Hazzard — Source: Chen T, Shao F, Chen K, et al. Time to Clinical Benefit of Intensive Blood Pressure Lowering in Patients 60 Years and Older With Hypertension: A Secondary Analysis of Randomized Clinical Trials. JAMA Intern Med. 2022;182(6):660–667 (doi:10.1001/jamainternmed.2022.1657), as corrected July 5, 2022 (doi:10.1001/jamainternmed.2022.2852, PMC9257672).*
-
-### Study design, overall MACE reduction, and the July 2022 erratum
-
-Harms of intensive blood pressure lowering (such as syncope, falls, hypotension, electrolyte abnormalities, and acute kidney injury) can occur immediately during titration, whereas cardiovascular protection accrues over months to years. To quantify how long an older adult must live to benefit, Chen and colleagues pooled individual participant data from **6** randomized treat-to-target blood pressure trials identified through **October 15, 2021**—original NHLBI datasets from **SPRINT** (7,398 participants aged 60 to 90) and **ACCORD BP** (2,897 participants aged 60 to 79), plus reconstructed Kaplan–Meier individual survival data from **Cardio-Sis** (1,111), **JATOS** (4,418), **VALISH** (3,079), and **STEP** (8,511)—totaling **27,414** adults aged **60 years or older** with hypertension (mean age **70 years**; **56.3%** women; including patients both with and without diabetes) (Chen et al. 2022, Abstract and Table 1).
-
-Across all **6** trials, intensive treatment targeting a systolic blood pressure below **140 mm Hg** significantly reduced major adverse cardiovascular events (MACE, broadly comprising myocardial infarction, stroke, and cardiovascular death) by **21%** (hazard ratio **0.79**, 95% confidence interval **0.71 to 0.88**, P less than 0.001) (Results and Figure 2A). Using Weibull survival curves fitted to individual data, the estimated time to benefit (TTB) was **9.1 months** (95% confidence interval **4.0 to 20.6**) to prevent **1** MACE per **500** patients treated (absolute risk reduction **0.002**), **19.1 months** (95% confidence interval **10.9 to 34.2**) to prevent **1** MACE per **200** patients (absolute risk reduction **0.005**), and **34.4 months** (95% confidence interval **22.7 to 59.8**, roughly **3 years**) to prevent **1** MACE per **100** patients (absolute risk reduction **0.01**) (Results and Table 2).
-
-**Erratum note:** The original May 9, 2022 online and June 2022 print Key Points Findings paragraph inadvertently inverted the denominators as "100 and 200 patients." The **July 5, 2022** published correction (PMC9257672) fixed that sentence to **"200 and 100 patients,"** confirming that **19.1 months** corresponds to avoiding **1** cardiovascular event per **200** patients and **34.4 months** corresponds to avoiding **1** event per **100** patients.
-
-### Target blood pressure subgroups and sensitivity analyses
-
-When stratified by the intensive systolic blood pressure goal, treatment effect and time to benefit varied substantially (Results, Figure 2, and Table 3):
-
-- **Target below 140 mm Hg versus below 150 or 160 mm Hg (JATOS and VALISH):** no statistically significant reduction in MACE (hazard ratio **0.92**, 95% confidence interval **0.69 to 1.22**, P = 0.57) (Figure 2B).
-- **Target below 130 mm Hg versus below 140 or 150 mm Hg (STEP and Cardio-Sis):** significant **31%** reduction in MACE (hazard ratio **0.69**, 95% confidence interval **0.57 to 0.84**, P less than 0.001), with the shortest time to benefit—**2.2 months** (95% confidence interval **0.9 to 9.2**) for 1 event per 500 patients, **7.6 months** (95% confidence interval **3.3 to 23.5**) for 1 per 200 patients, and **20.4 months** (95% confidence interval **9.8 to 188.6**) for 1 per 100 patients (Figure 2C and Table 3).
-- **Target below 120 mm Hg versus below 140 mm Hg (SPRINT and ACCORD BP):** significant **18%** reduction in MACE (hazard ratio **0.82**, 95% confidence interval **0.71 to 0.94**, P = 0.005), but a consistently longer time to benefit than the below-130 subgroup—**18.0 months** for 1 per 500 patients, **26.3 months** for 1 per 200 patients, and **37.7 months** for 1 per 100 patients—which the authors suggest may reflect higher early cardiovascular risk or immediate hypotension-related harms (such as injurious falls and kidney injury) with aggressive lowering (Figure 2D, Table 3, and Discussion).
-
-Sensitivity analyses produced similar overall estimates: excluding the diabetes-only trial (**ACCORD BP**) yielded times to benefit of **8.8**, **17.7**, and **31.2 months** for absolute risk reductions of **0.002**, **0.005**, and **0.01**, and excluding trials that included kidney outcomes in MACE yielded **10.6**, **20.6**, and **35.3 months** (Table 3).
-
-### Clinical life-expectancy framework and limitations
-
-Because preventing **1** MACE per **100** older adults requires roughly **34.4 months** (**about 3 years**) and preventing even **1** per **500** requires **9.1 months**, the authors conclude that intensive blood pressure lowering may be appropriate for some hypertensive adults aged **60 years or older** with a life expectancy **greater than 3 years**, whereas harms may outweigh benefits when life expectancy is **less than 1 year** (Discussion and Conclusions). Decisions must still be individualized around patient values, preferences, and baseline cardiovascular risk rather than applying a rigid 5-year cutoff.
-
-Key limitations qualify these estimates (Limitations): adults **older than 80 years** were traditionally excluded or underrepresented in the included trials, leaving uncertainty for octogenarians; reconstructed survival curves lacked patient-level covariates (such as sex, race and ethnicity, and baseline cardiovascular risk) needed to test whether higher-risk patients gain benefit sooner; comparator blood pressure goals and MACE definitions differed across trials; and the dataset could not model time to harm directly—a prior SPRINT analysis found that serious adverse events with a systolic target below **120 mm Hg** appeared **9 months earlier** than the reduction in MACE.
-
-Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
-
 ## Exam questions
 
 Past-exam questions linked to this chapter (6):
@@ -155,3 +149,9 @@ Past-exam questions linked to this chapter (6):
 - [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - [June 2023 Basic Q127](?chapter=bank&q=mcq-5c4353506d173329433ddcfd)
 - [June 2023 Basic Q128](?chapter=bank&q=mcq-7559bbef5d36d19293f61fdb)
+
+## Israeli context
+
+**בגיל 65–79.** נייר העמדה הישראלי מציין סף להתחלת טיפול של 140/90 ממ״כ במרפאה, או 135 סיסטולי או 85 דיאסטולי במדידות בבית או בניטור בשעות הערות. היעד הוא מתחת ל־130/80 אם הטיפול נסבל. מומלץ למדוד גם בעמידה. בגיל 75 עם מדידות סביב 165/90 אפשר לשקול שילוב של חוסם מערכת הרנין–אנגיוטנסין וחוסם תעלות סידן, תוך התחשבות בתחלואה הנלווית. [החברה הישראלית ליתר לחץ דם והאיגוד לרפואה גריאטרית, ספטמבר 2026, עמ׳ 3–4, 8](https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2708).
+
+**מגיל 80 ובשבריריות.** בגיל 80 ומעלה ללא מחלת כליה, מחלת לב או שבץ קודם, המסמך מציין סף סיסטולי של 160 ממ״כ ויעד התחלתי של 140–150. טבלת הסיכום מציינת סף התחלה של 140–160 בהתאם לשבריריות ולמחלות הרקע. אם הטיפול נסבל אפשר לשקול יעד סיסטולי של 130–139, ולהיזהר במיוחד אם הלחץ הדיאסטולי מתחת ל־60. מתחילים לרוב בתרופה אחת ומעלים מינון בהדרגה. המסמך מבחין גם לפי תפקוד. למטופל המתהלך יום־יום, עצמאי בפעולות הבסיסיות וללא דמנציה אפשר להתאים גישה הדומה לזו של בני 65–79. למי שאיבד חלק מעצמאותו וזקוק לעזרה יומית מוצע להתחיל כשערך הלחץ הסיסטולי מעל 160 ולכוון ל־140–150. באובדן עצמאות משמעותי עם ירידה קוגניטיבית, ההחלטה תלויה בתסמינים, בתחלואה ובריבוי התרופות. בתת־לחץ דם תנוחתי אפשר להנחות את הטיפול לפי המדידה בעמידה ולשקול הפחתה הדרגתית. [נייר העמדה הישראלי, עמ׳ 4–5, 8](https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2708).

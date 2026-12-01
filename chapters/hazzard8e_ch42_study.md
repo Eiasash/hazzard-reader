@@ -86,8 +86,7 @@ Nearly **60%** of adults older than **70 years** transition between frailty stat
 
 These estimates come from particular populations and instruments, so an estimate for a ward should not be applied directly to an independent person in the community. Frailty is more prevalent at both low and very high BMI. Muscle weakness and slow gait may be present despite stable weight in sarcopenic obesity. A shift from robust to intermediate function is clinically meaningful because state transitions can precede dependence (<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p626">626</a>–<a href="?chapter=42#p627">627</a>).
 
-### Pathophysiology ("onion" model, <a href="?chapter=42#book-figure-42-1">Fig 42-1</a>)
-
+### Pathophysiology ("onion" model)
 In the concentric "onion" model, the outer layer represents clinical presentation (multimorbidity and physical or cognitive impairment), the middle layer represents candidate biomarkers (inflammation, hormones, body composition, and energetics), and the inner layer represents core biological hallmarks of aging (<a href="?chapter=42#p617">p617</a>).
 
 "Inflammaging" refers to chronic mild elevation of interleukin-6 (IL-6) and tumor necrosis factor alpha (TNF-α) even in disease-free older adults (<a href="?chapter=42#p624">p624</a>); accumulating senescent cells releasing senescence-associated secretory phenotype (SASP) molecules may account at least in part for these elevated circulating markers (<a href="?chapter=42#p625">p625</a>).

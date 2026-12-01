@@ -79,10 +79,6 @@ Study summary of Chapter 100 - Myopathies, Polymyalgia Rheumatica, and Giant Cel
 
 **Bent spine or dropped head.** Axial weakness may correct when lying down or with passive extension. Look for primary muscle disease and neurologic causes before attributing it to vertebral kyphosis. Physiotherapy, orthoses and walking aids can improve function. A demonstrable inflammatory cause can change treatment. (p. 1600)
 
-## Israeli context
-
-במכון הראומטולוגי באיכילוב פועל מסלול מהיר לאבחון דלקת עורקים של תאי ענק (GCA). בביקור ראומטולוג בודק את המטופל ומתבצע אולטרסאונד של עורקי הרקה ושל עורקי בית השחי. לפי הצורך מתאמים ביופסיה ונותנים המלצות לטיפול. זהו תיאור השירות באיכילוב. [המרכז הרפואי תל אביב, מרפאה לאבחון מהיר של GCA, סעיף ״הביקור במרפאה״](https://www.tasmc.org.il/unit-index-page/internalmed/rheumatology/gsa-clinic/)
-
 ## Summary
 
 **Myopathy assessment**
@@ -120,3 +116,7 @@ Past-exam questions linked to this chapter (8):
 - [June 2023 Basic Q106](?chapter=bank&q=mcq-1fcd40e8291a57c865060963)
 - [June 2025 Basic Q141](?chapter=bank&q=mcq-0aa5f686e3b59340f14db1f7)
 - [June 2026 Basic Q116](?chapter=bank&q=mcq-6a914458cacf7c8f2fe7390b)
+
+## Israeli context
+
+במכון הראומטולוגי באיכילוב פועל מסלול מהיר לאבחון דלקת עורקים של תאי ענק (GCA). בביקור ראומטולוג בודק את המטופל ומתבצע אולטרסאונד של עורקי הרקה ושל עורקי בית השחי. לפי הצורך מתאמים ביופסיה ונותנים המלצות לטיפול. זהו תיאור השירות באיכילוב. [המרכז הרפואי תל אביב, מרפאה לאבחון מהיר של GCA, סעיף ״הביקור במרפאה״](https://www.tasmc.org.il/unit-index-page/internalmed/rheumatology/gsa-clinic/)

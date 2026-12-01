@@ -95,14 +95,6 @@ For prophylaxis, establish both the cardiac risk and the procedure before choosi
 
 **Choosing the prosthesis.** Mechanical valves trade lifelong anticoagulation and bleeding risk for durability. Bioprostheses deteriorate more slowly in older recipients and their aortic position generally outlasts their mitral position, so many surgeons recommend bioprosthetic aortic valves for patients older than **65 years** and bioprosthetic mitral valves for patients older than **70 years**. A homograft may be useful when endocarditis has destroyed surrounding tissue. A Ross operation substitutes the patient's pulmonary valve for the aortic valve and requires another valve in the pulmonary position. Its complexity and small incremental durability benefit limit its role in older adults. Surgical sutureless valves still require an open approach and bypass (<a href="?chapter=75#p1161">p1161</a>–<a href="?chapter=75#p1163">p1163</a>).
 
-## Israeli context
-
-בעלון של מרכז הלב בוולפסון מתוארת בחירת דרך החלפת המסתם האאורטלי כהחלטה של הצוות הרב־תחומי בשיתוף המטופל. בהיצרות קשה ותסמינית שוקלים את האנטומיה, מחלות הרקע והסיכון הכרוך בניתוח או בצנתור. קוצר נשימה, תעוקה, עייפות והתעלפויות הם תסמינים שכדאי לברר גם כשהמטופל צמצם את פעילותו. [וולפסון, הדרכה לפני השתלת מסתם אאורטלי בצנתור, עמ׳ 1–2](https://www.gov.il/BlobFolder/generalpage/invasive-cardiology-guide/he/הדרכה-לפני%20השתלת%20מסתם%20אאורטלי%20בצנתור.pdf)
-
-לקראת האשפוז בוולפסון מבקשים להביא התחייבות מהקופה ותוצאות בדיקות, להתייעץ על נטילת נוגדי קרישה ותרופות לסוכרת ולעדכן את הצוות על אי־ספיקת כליות. לפי העלון, לאחר ההשתלה המטופל עובר להשגחה בטיפול נמרץ לב. השחרור לרוב בתוך יום עד שלושה ימים לפי מצבו, והביקורת במרפאת המסתמים נקבעת כעבור ארבעה עד שישה שבועות. [וולפסון, ״דגשים לקראת הפעולה״ ו״תהליך ההחלמה וחזרה לשגרה״, עמ׳ 2–3](https://www.gov.il/BlobFolder/generalpage/invasive-cardiology-guide/he/הדרכה-לפני%20השתלת%20מסתם%20אאורטלי%20בצנתור.pdf)
-
-ניתוח מסתמים נכלל בהתוויות לשיקום לב בסל הבריאות. רופא המשפחה או הקרדיולוג מפנה למכון מוכר. בהערכה הראשונה בודקים את המצב הרפואי והתפקודי ומתאימים תוכנית אימון. לפי משרד הבריאות, לזכאים ניתנים שלושה חודשים ללא עלות, ובהמשך ייתכן מימון חלקי עד שנה. [משרד הבריאות, ״שיקום לב״, הסעיפים ״הפניה לשיקום לב״ ו״זכאות לשיקום לב״, 24.11.2026](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/)
-
 ## Summary
 
 **Aortic stenosis (AS)**
@@ -296,11 +288,10 @@ The printed table lists **clindamycin 600 mg orally** or **cephalexin 2 g orally
 
 </details>
 
-## Table 75-2
-
+## Indications for valve replacement in aortic stenosis
 <a id="p1152"></a>
 
-Hazzard 8e, p.1152 · [Read source](?chapter=75#p1152)
+Hazzard 8e, Table 75-2, p.1152 · [Read source](?chapter=75#p1152)
 
 > **Indications for valve replacement in aortic stenosis (excerpt)**
 >
@@ -310,6 +301,12 @@ Hazzard 8e, p.1152 · [Read source](?chapter=75#p1152)
 > - Symptomatic patients with low-flow/low-gradient severe aortic stenosis with left ventricular dysfunction
 > - Symptomatic patients with low-flow/low-gradient severe aortic stenosis and LVEF > 50%, if clinical, hemodynamic, and anatomic data support valve obstruction as the most likely cause of symptoms
 
-
-
 [June 2023 Q97](?chapter=bank&q=mcq-76fb4ce0edbbab9f1ac529f2)
+
+## Israeli context
+
+בעלון של מרכז הלב בוולפסון מתוארת בחירת דרך החלפת המסתם האאורטלי כהחלטה של הצוות הרב־תחומי בשיתוף המטופל. בהיצרות קשה ותסמינית שוקלים את האנטומיה, מחלות הרקע והסיכון הכרוך בניתוח או בצנתור. קוצר נשימה, תעוקה, עייפות והתעלפויות הם תסמינים שכדאי לברר גם כשהמטופל צמצם את פעילותו. [וולפסון, הדרכה לפני השתלת מסתם אאורטלי בצנתור, עמ׳ 1–2](https://www.gov.il/BlobFolder/generalpage/invasive-cardiology-guide/he/הדרכה-לפני%20השתלת%20מסתם%20אאורטלי%20בצנתור.pdf)
+
+לקראת האשפוז בוולפסון מבקשים להביא התחייבות מהקופה ותוצאות בדיקות, להתייעץ על נטילת נוגדי קרישה ותרופות לסוכרת ולעדכן את הצוות על אי־ספיקת כליות. לפי העלון, לאחר ההשתלה המטופל עובר להשגחה בטיפול נמרץ לב. השחרור לרוב בתוך יום עד שלושה ימים לפי מצבו, והביקורת במרפאת המסתמים נקבעת כעבור ארבעה עד שישה שבועות. [וולפסון, ״דגשים לקראת הפעולה״ ו״תהליך ההחלמה וחזרה לשגרה״, עמ׳ 2–3](https://www.gov.il/BlobFolder/generalpage/invasive-cardiology-guide/he/הדרכה-לפני%20השתלת%20מסתם%20אאורטלי%20בצנתור.pdf)
+
+ניתוח מסתמים נכלל בהתוויות לשיקום לב בסל הבריאות. רופא המשפחה או הקרדיולוג מפנה למכון מוכר. בהערכה הראשונה בודקים את המצב הרפואי והתפקודי ומתאימים תוכנית אימון. לפי משרד הבריאות, לזכאים ניתנים שלושה חודשים ללא עלות, ובהמשך ייתכן מימון חלקי עד שנה. [משרד הבריאות, ״שיקום לב״, הסעיפים ״הפניה לשיקום לב״ ו״זכאות לשיקום לב״, 24.11.2026](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/)

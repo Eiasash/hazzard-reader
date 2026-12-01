@@ -62,12 +62,6 @@ In healthy young volunteers, black coffee increased rectosigmoid motility within
 
 Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of coordinated abdominal, rectoanal, and pelvic-floor muscle activity (pelvic floor dyssynergia) can underlie severe straining and rectal outlet delay. The absence of urgency, stains, and leakage supports an evacuation complaint, but the history alone cannot identify a single physiological cause. Examine sphincter tone and pelvic-floor motion on examination. When persistent symptoms warrant it after a fiber and laxative trial, balloon expulsion and anorectal manometry help define the problem, followed by defecography if inconclusive or colonic transit testing if normal. Biofeedback trains coordination when the patient has intact cognition to understand, retain, and practice the maneuvers (<a href="?chapter=87#p1357">p1357</a>–<a href="?chapter=87#p1358">p1358</a>, <a href="?chapter=87#p1364">p1364</a>–<a href="?chapter=87#p1365">p1365</a>, <a href="?chapter=87#p1368">p1368</a>, <a href="?chapter=87#p1370">p1370</a>–<a href="?chapter=87#p1371">p1371</a>).
 
-## Israeli context
-
-**מניעה בבית.** משרד הבריאות ממליץ לשלב בתפריט דגנים מלאים, קטניות, ירקות ופירות, לשתות מים לאורך היום, לקבוע שגרה של ביקור בשירותים ולהתאים את הפעילות הגופנית ליכולת. ההמלצה על שתייה מתחשבת בין השאר במזג האוויר ובפעילות. בדף מומלץ למתן את צריכת הקפאין. אם העצירות נמשכת למרות הצעדים האלה, יש לפנות לרופא המשפחה. [משרד הבריאות, ״עצירות בגיל השלישי״, 31.12.2023, סעיפי המניעה, השתייה והפעילות הגופנית](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/digestive-issues/).
-
-**נאוסטיגמין לעומת מסטינון.** החומר הפעיל במסטינון מחפיות 60 מ״ג הוא פירידוסטיגמין ברומיד. ההתוויה הרשומה בעלון היא מיאסתניה גרביס. התרופה הנזכרת בפרק לטיפול בחסימת מעי גס מדומה שאינה משתפרת בטיפול תומך היא נאוסטיגמין. [עלון מסטינון, אוקטובר 2024, הרכב וסעיף 1](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_19_681206424.pdf).
-
 ## Summary
 
 ### Definition & Epidemiology
@@ -188,3 +182,9 @@ A postvoid residual (PVR) **greater than 100 mL** defined urinary retention; con
 The chapter recommends **20 to 35 g daily** of fiber (starting at **3 to 4 g daily** and titrating upward). A fluid intake of **1.5 to 2 L daily** enhanced the effect of fiber in a randomized controlled trial of adults aged **18 to 50 years**, although this volume is often impractical for frail older adults (<a href="?chapter=87#p1370">p1370</a>).
 
 </details>
+
+## Israeli context
+
+**מניעה בבית.** משרד הבריאות ממליץ לשלב בתפריט דגנים מלאים, קטניות, ירקות ופירות, לשתות מים לאורך היום, לקבוע שגרה של ביקור בשירותים ולהתאים את הפעילות הגופנית ליכולת. ההמלצה על שתייה מתחשבת בין השאר במזג האוויר ובפעילות. בדף מומלץ למתן את צריכת הקפאין. אם העצירות נמשכת למרות הצעדים האלה, יש לפנות לרופא המשפחה. [משרד הבריאות, ״עצירות בגיל השלישי״, 31.12.2023, סעיפי המניעה, השתייה והפעילות הגופנית](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/digestive-issues/).
+
+**נאוסטיגמין לעומת מסטינון.** החומר הפעיל במסטינון מחפיות 60 מ״ג הוא פירידוסטיגמין ברומיד. ההתוויה הרשומה בעלון היא מיאסתניה גרביס. התרופה הנזכרת בפרק לטיפול בחסימת מעי גס מדומה שאינה משתפרת בטיפול תומך היא נאוסטיגמין. [עלון מסטינון, אוקטובר 2024, הרכב וסעיף 1](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_19_681206424.pdf).
