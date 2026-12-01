@@ -159,7 +159,7 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 
 - **Tafamidis** (ATTR cardiac amyloidosis) — meglumine 80 mg daily or “free salt” 61 mg daily [sic — Vyndamax is tafamidis free acid] (not per-mg substitutable); ATTR-ACT: mortality **29.5% vs 42.9%** placebo; cost **~$225,000/year** (p1188).
 
-> Current practice (not the book): Other US-approved disease-modifying options for ATTR cardiomyopathy include acoramidis, a TTR stabilizer, and vutrisiran, a TTR-silencing treatment. Choose therapy with specialist input and attention to indication, route and patient priorities. [Amvuttra US prescribing information, 2025](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3).
+> Current practice (not the book): Alongside tafamidis, US-approved disease-modifying therapies for ATTR cardiomyopathy include the TTR stabilizer acoramidis and the TTR silencer vutrisiran; broadly effective heart-failure therapies (SGLT2 inhibitors and MRAs) also support care. Choose therapy with specialist input and attention to indication, route and patient priorities. [ACC ATTR-CM concise clinical guidance, 2025](https://pubmed.ncbi.nlm.nih.gov/41171219/) · [Amvuttra US prescribing information, 2025](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3).
 
 ### Device Therapy
 - ICD: NYHA II–III HFREF, EF **≤35%** (primary prevention) or post-arrest VT (ventricular tachycardia)/VF (ventricular fibrillation) (secondary); benefit declines with age; patients **≥80y** are **twice as likely** as younger patients to have major implant complications (p1184).
@@ -183,6 +183,8 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 ### Prevention
 - Hypertension treatment reduces HF incidence by **>50%** across multiple trials (p1176).
 - HYVET (Hypertension in the Very Elderly Trial): treating HTN in patients ≥80y → **64%** reduction in incident HF. SPRINT (Systolic Blood Pressure Intervention Trial) intensive arm (<120 mmHg) → **36%** lower rate of acute decompensated HF vs standard (140 mmHg) arm (p1191).
+
+  > Current practice (not the book): In the 2021 SPRINT final report, combining randomized trial and post-trial follow-up (3.88 years) confirmed overall cardiovascular and mortality benefit, but heart-failure rates no longer differed between groups once the trial intervention ended. In 8.8-year observational follow-up (2022), the cardiovascular and all-cause mortality advantages also did not persist as intensive-arm systolic BP rose after the trial. [SPRINT final report, 2021](https://pubmed.ncbi.nlm.nih.gov/34010531/) · [SPRINT longer-term mortality, 2022](https://pubmed.ncbi.nlm.nih.gov/36223105/).
 
 ### Key Distinctions and Nuances
 - **Two EF numbers for HFREF — a general range narrowed to a working cutoff**: the chapter first gives the general literature range ("less than 40% to 50%"), then explicitly adopts **EF <45%** as its working definition for HFREF (**≥45%** for HFPEF) for the rest of the discussion (p1175).

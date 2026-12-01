@@ -10,7 +10,7 @@ A quiet emergency patient may have delirium, abuse or functional decline despite
 
 Rapid evaluation of an isolated acute complaint is insufficient for many older adults. Geriatric emergency care coordinates emergency medicine, geriatrics, therapy, nutrition, inpatient teams, primary care, and community services. Accreditation and shared learning networks support measurable process improvement (<a href="?chapter=15#p207">p207</a>).
 
-> **Current practice: Geriatric emergency department recommendations.** Geriatric ED Guidelines 2.0 evaluates individual clinical recommendations using GRADE. The 2014 consensus document remains a useful description of geriatric emergency-department services. [GED Guidelines 2.0 development, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476112/).
+> **Current practice: Geriatric emergency department recommendations.** Geriatric ED Guidelines 2.0 evaluates individual clinical recommendations using GRADE; its issued ED delirium guideline (all conditional recommendations, very low certainty of evidence) states that the Delirium Triage Screen (DTS) may be used to rule out (not rule in) delirium, 4AT, bCAM, CAM-ICU, mCAM, AMT-4, or RASS may be used to rule delirium in or out, and evidence is insufficient to recommend for or against routine noncontrast head CT in undifferentiated older ED patients with delirium. The 2014 consensus document remains a useful description of geriatric emergency-department services. [GED Guidelines 2.0 development, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476112/) · [GED Guidelines 2.0 Delirium, Feb 2026](https://pubmed.ncbi.nlm.nih.gov/41146403/).
 
 <a id="p208"></a>**[<a href="?chapter=15#p208">p. 208</a>]**
 

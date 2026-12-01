@@ -72,7 +72,7 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 
 ### Definition & Epidemiology
 - **Functional constipation.** Table 87-1 prints at least two features on **>25% of occasions for ≥12 weeks in the last 12 months**, including **≤2 bowel movements/week**, straining, hard stool, incomplete evacuation, blockage or manual maneuvers (p1354).
-  > Current practice (not the book): Rome IV specifies **<3 spontaneous bowel movements/week** for the frequency item, criteria met over the **last 3 months** with onset **≥6 months** earlier, rare loose stools without laxatives and insufficient IBS (irritable bowel syndrome) criteria. [Rome Foundation, C2](https://theromefoundation.org/rome-iv/rome-iv-criteria/).
+  > Current practice (not the book): Rome V (May 2026) renames adult category C2 from functional constipation to **chronic constipation**, while retaining **<3 spontaneous bowel movements/week** for the frequency item, criteria met over the **last 3 months** with onset **≥6 months** earlier, rare loose stools without laxatives and insufficient IBS (irritable bowel syndrome) criteria. [Rome Foundation, Rome V C2](https://theromefoundation.org/rome-v-criteria/) · [Gastroenterology, May 2026](https://pubmed.ncbi.nlm.nih.gov/41713703/).
 - North American prevalence **12-19%**; an estimated **63 million** people in North America meet Rome II criteria for constipation (p1354).
 - In one community study, self-reported constipation in adults 65+: **26%** women, **16%** men; rises to **34%/26%** in the 84+ group (p1354).
 - Normal aging does NOT reduce bowel movement frequency: only **1-7%** of community-dwelling adults across age groups report ≤2 BM (bowel movements)/wk. Among older adults who self-report "constipation," **<10%** actually have ≤2 BM/wk and **>50%** move bowels daily — straining (**65%**) and hard stool (**39%**) drive the complaint, not frequency; **21%** of community-dwelling people 65+ have rectal outlet delay (p1355).
@@ -130,12 +130,12 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 
 ## Recall
 
-**1. What Rome IV threshold and time frame define chronic constipation?**
+**1. What Rome V threshold and time frame define chronic constipation?**
 
 <details><summary>Answer</summary>
 
 Table 87-1 prints at least two features on **>25% of occasions for ≥12 weeks in the last 12 months**, including **≤2 bowel movements/week**, straining, hard stool, incomplete evacuation, blockage or manual maneuvers (p1354).
-> Current practice (not the book): Rome IV uses fewer than three spontaneous bowel movements weekly and the last-three-month/onset-six-month window. [Rome Foundation, C2](https://theromefoundation.org/rome-iv/rome-iv-criteria/).
+> Current practice (not the book): Rome V (May 2026) renames category C2 to **chronic constipation** and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. [Rome Foundation, Rome V C2](https://theromefoundation.org/rome-v-criteria/) · [Gastroenterology, May 2026](https://pubmed.ncbi.nlm.nih.gov/41713703/).
 
 </details>
 

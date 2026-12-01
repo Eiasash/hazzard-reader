@@ -9946,8 +9946,8 @@
   {
     "id": "ch87-study-recall-1",
     "chapter": "87",
-    "front": "What Rome IV threshold and time frame define chronic constipation?",
-    "back": "Table 87-1 prints at least two features on >25% of occasions for ≥12 weeks in the last 12 months, including ≤2 bowel movements/week, straining, hard stool, incomplete evacuation, blockage or manual maneuvers (p1354). Current practice (not the book): Rome IV uses fewer than three spontaneous bowel movements weekly and the last-three-month/onset-six-month window. Rome Foundation, C2.",
+    "front": "What Rome V threshold and time frame define chronic constipation?",
+    "back": "Table 87-1 prints at least two features on >25% of occasions for ≥12 weeks in the last 12 months, including ≤2 bowel movements/week, straining, hard stool, incomplete evacuation, blockage or manual maneuvers (p1354). Current practice (not the book): Rome V (May 2026) renames category C2 to chronic constipation and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -10220,7 +10220,7 @@
     "id": "ch52-study-recall-11",
     "chapter": "52",
     "front": "Which OA drugs do the chapter’s figures recommend against, and where do the two figures disagree?",
-    "back": "Figure 52-5B (p786) recommends against glucosamine, bisphosphonates, TNF inhibitors and IL-1 receptor antagonists for hand, knee and hip OA. It shows a strong recommendation against chondroitin for knee and hip OA, consistent with p788. For hand OA, Figure 52-4 (p785) shows a conditional recommendation for chondroitin, while Figure 52-5B (p786) shows a conditional recommendation against it. Current practice (not the book): the ACR/AF guideline text conditionally recommends chondroitin sulfate for hand OA and strongly recommends against it for knee or hip OA. ACR/AF OA guideline, 2019.",
+    "back": "Figure 52-5B (p786) recommends against glucosamine, bisphosphonates, TNF inhibitors and IL-1 receptor antagonists for hand, knee and hip OA. It shows a strong recommendation against chondroitin for knee and hip OA, consistent with p788. For hand OA, Figure 52-4 (p785) shows a conditional recommendation for chondroitin, while Figure 52-5B (p786) shows a conditional recommendation against it. Current practice (not the book): the 2019 ACR/AF guideline text conditionally recommended chondroitin sulfate for hand OA and strongly recommended against it for knee or hip OA (ACR/AF OA guideline, 2019). The September 2026 ACR OA guideline update reversed the hand-OA exception and now strongly recommends against glucosamine, chondroitin and their combination for knee, hip and hand OA (ACR 2026 OA guideline summary, Sept 2026).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-11"
@@ -10536,7 +10536,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "What FEV1/DLCO and homogeneity findings make a patient a poor candidate for lung volume reduction surgery (LVRS)?",
-    "back": "Hazzard says surgical LVRS should be avoided when FEV1 or DLCO is <20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis.",
+    "back": "Hazzard says surgical LVRS should be avoided when FEV1 or DLCO is <20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -11069,12 +11069,16 @@
     "id": "ch104-study-recall-8",
     "chapter": "104",
     "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current US guidance differ?",
-    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection — ADA (American Dental Association) clinical practice guideline, 2015.",
+    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection. Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the ADA does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "ADA guideline, 2015",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/25569493/"
+    },
     "studyReference": {
       "anchor": "current-practice-1",
       "label": "Current practice note"

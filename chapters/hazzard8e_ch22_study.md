@@ -120,7 +120,7 @@ Normal sinus rhythm at review does not establish that no indication remains. Rev
 **Drug cautions & clinical pitfalls**
 - NSAIDs can cause gastrointestinal bleeding and renal impairment; for osteoarthritis consider exercise/weight reduction, and acetaminophen before NSAIDs when medication is needed (p312).
 
-> Current practice (not the book): For knee osteoarthritis, offer a topical NSAID before considering an oral NSAID. If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time. [ACR (American College of Rheumatology)/Arthritis Foundation osteoarthritis guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/).
+> Current practice (not the book): For knee and hand osteoarthritis, topical NSAIDs are strongly recommended and conditionally preferred before an oral NSAID. If oral treatment is needed, review gastrointestinal, renal and cardiovascular risks and use the lowest effective dose for the shortest time. [ACR 2026 OA guideline summary, Sept 2026](https://rheumatology.org/osteoarthritis-guideline) · [ACR/Arthritis Foundation osteoarthritis guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/).
 - Tolerating a drug does not prove ongoing benefit. Long-term digoxin with normal systolic function illustrates potential risk without benefit (p312–313).
 - Trial participants may poorly represent frail, multimorbid older adults and older women. Inappropriate prescribing includes omission of beneficial therapy, not only excessive medication (p309, p315).
 
