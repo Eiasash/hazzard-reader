@@ -2063,6 +2063,7 @@ function captureRouteSnapshot(explicitUrl){
     readerY:readerScroll.scrollTop,
     readingAnchor:readingReturnAnchor(),
     openDetails:placeCapablePage()?captureOpenDisclosures(copy):[],
+    closedDetails:placeCapablePage()?captureClosedDisclosures(copy):[],
     surfaceY:surface?.scrollTop||0,
     pane:paneName,
     panelExpanded:panel.open&&panel.dataset.expanded==='true',
@@ -2342,7 +2343,7 @@ function resolveUnitQuotes(saved,index,pieces){
   for(const [id,mark] of Object.entries(saved.marks))entries.push({id,mark,fromHistory:false,inherited:inheritedLawIds.has('marks:'+id)});
   for(const item of (saved.history||[])){
     const {id,...mark}=item;
-    entries.push({id,mark,fromHistory:true,inherited:false});
+    entries.push({id,mark,fromHistory:true,historyItem:item,inherited:false});
   }
   const {matched,unmatched}=matchUnitEntries(entries,unitMap,index,retainedMarkIds,highlightAliases,cid);
   const unitMoves=[];
@@ -2354,7 +2355,7 @@ function resolveUnitQuotes(saved,index,pieces){
       const moved=!entry.inherited&&(unit.id!==entry.id||newText!==entry.mark.text||entry.fromHistory);
       const activeId=moved?unit.id:entry.id;
       const activeMark=moved?{...entry.mark,text:newText}:entry.mark;
-      if(moved)unitMoves.push({oldId:entry.id,newId:unit.id,newText,mark:activeMark,fromHistory:entry.fromHistory});
+      if(moved)unitMoves.push({oldId:entry.id,newId:unit.id,newText,mark:activeMark,fromHistory:entry.fromHistory,historyItem:entry.historyItem||null});
       placedUnits.set(activeId,unit);unit.marked=true;unit.record=activeMark;unit.colour=activeMark.colour;paintUnit(unit);
       for(const part of unit.parts)part.dataset.savedUnit=activeId;
     }
@@ -2374,7 +2375,7 @@ function readUnplacedSeen(){try{const v=JSON.parse(localStorage.getItem(UNPLACED
 function writeUnplacedSeen(map){try{localStorage.setItem(UNPLACED_SEEN_KEY,JSON.stringify(map));}catch{}}
 function unplacedItemsSummary(){
   const keys=[];
-  for(const m of highlightHistory)keys.push('m:'+m.id);
+  for(const m of highlightHistory)keys.push('m:'+m.id+':'+(m.text||''));
   for(const m of unplacedRanges)keys.push('r:'+m.id);
   keys.sort();
   return {count:keys.length,sig:keys.join('|')};
@@ -2513,9 +2514,19 @@ function restoreHighlights(persistOrder=true){
       }
     }
     if((unitMoves.length||rangeMoves.length)&&!highlightLoadFailed&&!HazzardStorage.blockedKeys().includes(highlightStorageKey)){
-      const movedFromMarks=new Map(),recoveredHistory=new Set();
+      let maxExistingAt=0;
+      for(const m of Object.values(saved.marks||{}))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
+      for(const m of (saved.history||[]))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
+      for(const m of Object.values(saved.ranges||{}))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
+      const tombstoneAt=Math.max(Date.now(),maxExistingAt+1),relocatedAt=tombstoneAt+1;
+      const movedFromMarks=new Map(),recoveredHistory=new Set(),tombstonedMarkIds=new Set(),tombstoneKeys=[];
       for(const mv of unitMoves){
-        if(mv.fromHistory)recoveredHistory.add(mv.oldId+'|'+mv.mark.at);
+        if(mv.oldId!==mv.newId)tombstonedMarkIds.add(mv.oldId);
+        const stamped={...mv.mark,at:relocatedAt};
+        mv.mark=stamped;
+        const placedUnit=placedUnits.get(mv.newId);
+        if(placedUnit)placedUnit.record=stamped;
+        if(mv.fromHistory)recoveredHistory.add(mv.historyItem);
         else movedFromMarks.set(mv.oldId,mv);
       }
       const nextMarks={},stillUnplaced=[];
@@ -2531,11 +2542,21 @@ function restoreHighlights(persistOrder=true){
       }
       const nextHistory=[];
       for(const item of (saved.history||[])){
-        if(!recoveredHistory.has(item.id+'|'+item.at))nextHistory.push(item);
+        if(!recoveredHistory.has(item))nextHistory.push(item);
       }
       for(const {id,mark} of stillUnplaced){
         if(!Object.hasOwn(nextMarks,id))nextMarks[id]=mark;
         else nextHistory.push({id,...mark});
+      }
+      const unplacedIds=new Set([...stillUnplaced.map(x=>x.id),...nextHistory.map(x=>x.id)]);
+      for(const oldId of tombstonedMarkIds){
+        if(unplacedIds.has(oldId))continue;
+        tombstoneKeys.push('m:'+oldId);
+        if(Object.hasOwn(nextMarks,oldId)&&HazzardStorage.removals.addTime(nextMarks[oldId])<=tombstoneAt){
+          nextMarks[oldId]={...nextMarks[oldId],at:relocatedAt};
+          const liveUnit=placedUnits.get(oldId);
+          if(liveUnit)liveUnit.record=nextMarks[oldId];
+        }
       }
       const nextRanges={};
       for(const [id,m] of ranges){
@@ -2545,14 +2566,19 @@ function restoreHighlights(persistOrder=true){
       for(const rm of rangeMoves){
         const q=rangeQuote(rm.ix,rm.start,rm.end);
         if(q){
-          nextRanges[rm.id]={...rm.m,...q};
+          const oldSig=HazzardStorage.removals.rangeSignature(rm.m);
+          const updated={...rm.m,...q,at:relocatedAt};
+          const newSig=HazzardStorage.removals.rangeSignature(updated);
+          if(oldSig!==newSig)tombstoneKeys.push(oldSig);
+          nextRanges[rm.id]=updated;
           const live=rangeMarks.get(rm.id);
-          if(live)rangeMarks.set(rm.id,{...live,...q});
+          if(live)rangeMarks.set(rm.id,{...live,...q,at:relocatedAt});
         }
       }
       const nextSaved={version:1,chapterId:cid,marks:nextMarks,...(nextHistory.length?{history:nextHistory}:{}),...(Object.keys(nextRanges).length?{ranges:nextRanges}:{})};
+      const writeOpts=tombstoneKeys.length?{relocationRemovals:{chapterId:cid,keys:tombstoneKeys,at:tombstoneAt}}:{skipRemovals:true};
       try{
-        writeHighlights(nextSaved,highlightStorageKey,saved._baseRaw,{skipRemovals:true});
+        writeHighlights(nextSaved,highlightStorageKey,saved._baseRaw,writeOpts);
         saved=nextSaved;
         if(cid==='articles'&&inheritedLawIds.size){
           const fromLaws=legacyArticleSavedMarks();
@@ -4654,7 +4680,7 @@ async function refreshLibraryMarks(){
 
 let loadingRoute=false,restoringDisclosures=false,landedScrollTop=0,placeDirty=false;
 const placeCapablePage=()=>Boolean((readingPage||cid==='drugs')&&!copy.dataset.notLoaded);
-function disclosureKey(d,root=copy){
+function disclosureBaseKey(d){
   if(!d||d.tagName!=='DETAILS')return null;
   if(d.id)return '#'+d.id;
   if(d.dataset.studyGroup)return 'sg:'+d.dataset.studyGroup;
@@ -4673,6 +4699,18 @@ function disclosureKey(d,root=copy){
   const sum=(d.querySelector(':scope > summary')?.textContent||'').replace(/\s+/g,' ').trim().slice(0,48);
   return sum?('dt:'+cls+':'+sum):null;
 }
+function disclosureKeyMap(root=copy){
+  const map=new Map(),counts=new Map(),all=root?[...root.querySelectorAll('details')]:[];
+  const raw=all.map(d=>[d,disclosureBaseKey(d)]);
+  const totals=new Map();
+  for(const [,k] of raw)if(k)totals.set(k,(totals.get(k)||0)+1);
+  for(const [d,k] of raw){
+    if(!k)continue;
+    const n=counts.get(k)||0;counts.set(k,n+1);
+    map.set(d,totals.get(k)>1?(k+'@'+n):k);
+  }
+  return map;
+}
 function markDefaultDisclosures(root=copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
@@ -4682,23 +4720,33 @@ function markDefaultDisclosures(root=copy){
 }
 function captureOpenDisclosures(root=copy){
   if(!root)return [];
-  const out=[],seen=new Set();
-  for(const d of root.querySelectorAll('details[open]')){
-    if(d.dataset.defaultOpen==='1')continue;
-    const k=disclosureKey(d,root);
-    if(k&&!seen.has(k)){seen.add(k);out.push(k);}
+  const keys=disclosureKeyMap(root),out=[],seen=new Set();
+  for(const [d,k] of keys){
+    if(!d.open||d.dataset.defaultOpen==='1')continue;
+    if(!seen.has(k)){seen.add(k);out.push(k);}
   }
   return out;
 }
-function restoreOpenDisclosures(root=copy,openList=null){
+function captureClosedDisclosures(root=copy){
+  if(!root)return [];
+  const keys=disclosureKeyMap(root),out=[],seen=new Set();
+  for(const [d,k] of keys){
+    if(d.open||d.dataset.defaultOpen!=='1')continue;
+    if(!seen.has(k)){seen.add(k);out.push(k);}
+  }
+  return out;
+}
+function restoreOpenDisclosures(root=copy,openList=null,closedList=null){
   if(!root)return;
-  const wanted=new Set(Array.isArray(openList)?openList:[]);
+  const wantedOpen=new Set(Array.isArray(openList)?openList:[]);
+  const wantedClosed=new Set(Array.isArray(closedList)?closedList:[]);
+  const keys=disclosureKeyMap(root);
   restoringDisclosures=true;
   try{
     for(const d of root.querySelectorAll('details')){
-      if(d.dataset.defaultOpen==='1'){d.open=true;continue;}
-      const k=disclosureKey(d,root);
-      d.open=Boolean(k&&wanted.has(k));
+      const k=keys.get(d);
+      if(d.dataset.defaultOpen==='1'){d.open=!(k&&wantedClosed.has(k));continue;}
+      d.open=Boolean(k&&wantedOpen.has(k));
     }
   }finally{restoringDisclosures=false;}
 }
@@ -4758,8 +4806,8 @@ function anchorUnit(){
 }
 function currentPlace(){
   const u=anchorUnit(),span=Math.max(1,readerScroll.scrollHeight-readerScroll.clientHeight);
-  const open=captureOpenDisclosures(copy);
-  return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now(),...(open.length?{open}:{})};
+  const open=captureOpenDisclosures(copy),closed=captureClosedDisclosures(copy);
+  return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now(),...(open.length?{open}:{}),...(closed.length?{closed}:{})};
 }
 function showResumeNotice(){
   if(history.state?.readerResumeNotice===cid)return;
@@ -4836,7 +4884,7 @@ function rememberPlace(force=false){
   const place=currentPlace(),all=readJSON(PLACE_KEY,{});all.chapters||={};
   const previous=all.chapters[cid];
   const sameLast=!readingPage||all.last?.chapter===cid;
-  if(previous?.unit===place.unit&&previous.snippet===place.snippet&&previous.ratio===place.ratio&&sameStringList(previous.open,place.open)&&sameLast){placeDirty=false;return true;}
+  if(previous?.unit===place.unit&&previous.snippet===place.snippet&&previous.ratio===place.ratio&&sameStringList(previous.open,place.open)&&sameStringList(previous.closed,place.closed)&&sameLast){placeDirty=false;return true;}
   all.chapters[cid]=place;
   if(readingPage)all.last=place;
   const saved=writeJSON(PLACE_KEY,all);
@@ -5862,9 +5910,11 @@ async function landAtRoute(url,state,back,snap=null){
   if(closingZoomY!==null){const y=closingZoomY;closingZoomY=null;scrollReadingTo(y);landedScrollTop=readerScroll.scrollTop;return;}
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
   if(back&&savedReaderY!==null&&!state?.examReturn&&(!h||savedReaderY>0||snap?.readingAnchor)){
-    const backOpen=Array.isArray(snap?.openDetails)?snap.openDetails:(readJSON(PLACE_KEY,{}).chapters?.[cid]?.open||null);
+    const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
+    const backOpen=Array.isArray(snap?.openDetails)?snap.openDetails:(savedPlace?.open||null);
+    const backClosed=Array.isArray(snap?.closedDetails)?snap.closedDetails:(savedPlace?.closed||null);
     if(cid==='drugs')await HazzardDrugs.restorePlace(copy,backOpen||[]);
-    else if(backOpen)restoreOpenDisclosures(copy,backOpen);
+    else if(backOpen||backClosed)restoreOpenDisclosures(copy,backOpen,backClosed);
     scrollReadingTo(savedReaderY);landedScrollTop=readerScroll.scrollTop;return;
   }
   copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
@@ -5939,7 +5989,7 @@ async function landAtRoute(url,state,back,snap=null){
         else{scrollReadingTo(0);landedScrollTop=0;}
       }else{scrollReadingTo(0);landedScrollTop=0;}
     }else if(p){
-      restoreOpenDisclosures(copy,p.open||[]);
+      restoreOpenDisclosures(copy,p.open||[],p.closed||[]);
       if(p.ratio>0){goToPlace(p,true);showResumeNotice();}
       else{scrollReadingTo(0);landedScrollTop=0;}
     }else{
@@ -5989,7 +6039,7 @@ function refreshRecoveredReader(key){
     resyncHighlights();refreshSavedPlaces();refreshLibraryMarks();
     if(key===PLACE_KEY){
       const p=readJSON(PLACE_KEY,{}).chapters?.[cid];
-      if(p){if(cid==='drugs')HazzardDrugs.restorePlace(copy,p.open||[]).then(()=>goToPlace(p,true));else{restoreOpenDisclosures(copy,p.open||[]);goToPlace(p,true);}}
+      if(p){if(cid==='drugs')HazzardDrugs.restorePlace(copy,p.open||[]).then(()=>goToPlace(p,true));else{restoreOpenDisclosures(copy,p.open||[],p.closed||[]);goToPlace(p,true);}}
     }
   }
   readerRecovery();
@@ -7041,9 +7091,11 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
       if(restored.hazzardExam&&examPages.length)stepExam(examIndex<0?1:0);
       else if(!state?.hazzardTabReturn)await landAtRoute(url,state,back,activeSnap);
       else if(placeCapablePage()){
-        const tabOpen=Array.isArray(activeSnap?.openDetails)?activeSnap.openDetails:(readJSON(PLACE_KEY,{}).chapters?.[cid]?.open||null);
+        const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
+        const tabOpen=Array.isArray(activeSnap?.openDetails)?activeSnap.openDetails:(savedPlace?.open||null);
+        const tabClosed=Array.isArray(activeSnap?.closedDetails)?activeSnap.closedDetails:(savedPlace?.closed||null);
         if(cid==='drugs')await HazzardDrugs.restorePlace(copy,tabOpen||[]);
-        else if(tabOpen)restoreOpenDisclosures(copy,tabOpen);
+        else if(tabOpen||tabClosed)restoreOpenDisclosures(copy,tabOpen,tabClosed);
       }
       if(!isCurrent())return;
       if(routeChapter==='drugs'){
