@@ -90879,13 +90879,49 @@
     "chapter": "56s",
     "id": "u263",
     "old": "IGF signaling, Klotho and apolipoprotein pathways link aging and cognition; the brain also regulates lifespan through neuroendocrine pathways in animal models (p845-847).",
-    "new": "IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the brain also regulates lifespan through neuroendocrine pathways in animal models (p845-847).",
+    "new": "IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the chapter also asks whether the brain regulates lifespan through neuroendocrine pathways, with evidence from animal models (p845-847).",
     "edits": [
       [
         3,
         3,
         3,
         32
+      ],
+      [
+        80,
+        80,
+        109,
+        139
+      ],
+      [
+        85,
+        90,
+        144,
+        144
+      ],
+      [
+        141,
+        141,
+        195,
+        196
+      ],
+      [
+        142,
+        142,
+        197,
+        198
+      ],
+      [
+        143,
+        143,
+        199,
+        207
+      ],
+      [
+        144,
+        144,
+        208,
+        215
       ]
     ]
   },
@@ -98221,7 +98257,7 @@
     "chapter": "96s",
     "id": "u325",
     "old": "Prolonged PT, normal aPTT: VKA use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC, high-dose heparin. Both prolonged: supratherapeutic anticoagulation, concomitant heparin and VKA, end-stage liver disease, DIC, systemic fibrinolysis, rodenticide poisoning (Table 96-2, p1513).Current practice (not the book): Table 96-2 prints high-dose heparin in the isolated prolonged-PT row [sic]. Unfractionated heparin characteristically prolongs the aPTT, and high concentrations can prolong both aPTT and PT depending on the reagent; an isolated prolonged PT warrants evaluation for vitamin K deficiency or factor VII deficiency — Kamal et al., Mayo Clinic Proceedings, 2007.",
-    "new": "Prolonged PT, normal aPTT: VKA (vitamin K antagonist) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC (disseminated intravascular coagulation), high-dose heparin. Both prolonged: supratherapeutic anticoagulation, concomitant heparin and VKA, end-stage liver disease, DIC, systemic fibrinolysis, rodenticide poisoning (Table 96-2, p1513).Current practice (not the book): Table 96-2 prints high-dose heparin in the isolated prolonged-PT row [sic]. Unfractionated heparin characteristically prolongs the aPTT, and high concentrations can prolong both aPTT and PT depending on the reagent; an isolated prolonged PT warrants evaluation for vitamin K deficiency or factor VII deficiency — Kamal et al., Mayo Clinic Proceedings, 2007.",
+    "new": "Prolonged PT, normal aPTT: VKA (vitamin K antagonist) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC (disseminated intravascular coagulation), high-dose heparin. Both prolonged: supratherapeutic anticoagulation, concomitant heparin and VKA, end-stage liver disease, DIC, systemic fibrinolytic therapy, rodenticide poisoning (Table 96-2, p1513).Current practice (not the book): Table 96-2 prints high-dose heparin in the isolated prolonged-PT row [sic]. Unfractionated heparin characteristically prolongs the aPTT, and high concentrations can prolong both aPTT and PT depending on the reagent; an isolated prolonged PT warrants evaluation for vitamin K deficiency or factor VII deficiency — Kamal et al., Mayo Clinic Proceedings, 2007.",
     "edits": [
       [
         30,
@@ -98234,6 +98270,18 @@
         119,
         142,
         183
+      ],
+      [
+        267,
+        268,
+        331,
+        332
+      ],
+      [
+        269,
+        270,
+        333,
+        342
       ]
     ]
   },

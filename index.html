@@ -3934,7 +3934,9 @@ function resolveRangeInIndex(m,ix,chapterId,units,aliases){
 // the scoring and the narrowing, so a matched "two-thirds" (2/3) is kept in the painted range.
 const FUZZY_STOP=new Set('the of and a an in to for with on at by or is are be as from that this it its was were has have had than into vs versus'.split(' '));
 const FUZZY_NUMWORDS={one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10',eleven:'11',twelve:'12',half:'1/2',third:'1/3',quarter:'1/4',twofold:'2',threefold:'3',fourfold:'4'};
-const FUZZY_UNITS=[[/^\s?(?:%|percent\b)/i,'%'],[/^\s?mm\s?hg\b/i,'mmhg'],[/^\s?mg\/dl\b/i,'mg/dl'],[/^\s?(?:mcg|µg|μg)\b/i,'mcg'],[/^\s?mg\b/i,'mg'],[/^\s?kg\b/i,'kg'],[/^\s?g\b/i,'g'],
+// A compound unit (ng/mL, mmol/L, mL/min/1.73 m²) is one unit with its full span, so a narrowed
+// highlight keeps "0.9 ng/mL" whole; mm Hg likewise.
+const FUZZY_UNITS=[[/^\s?(?:%|percent\b)/i,'%'],[/^\s?mm\s?hg\b/i,'mmhg'],[/^\s?(?:[nmpµμ]?g|mcg|k?g|[mnpµμ]?mol|m?eq|m?i?u|units?|[mdµμ]?l|cells|mosm|kcal|m?m|cm)\/(?:[mdµμ]?l|k?g|min|h|hr|d|day|wk|mo|y|m[²2]|mm[²³]?|mol|hpf|s)(?:\/(?:\d+(?:\.\d+)?\s?m[²2]|min|d|day|h|kg))?(?![a-z])/i,null],[/^\s?(?:mcg|µg|μg)\b/i,'mcg'],[/^\s?mg\b/i,'mg'],[/^\s?kg\b/i,'kg'],[/^\s?g\b/i,'g'],
   [/^\s?(?:ml|mL)\b/,'ml'],[/^\s?dl\b/i,'dl'],[/^\s?mmol\b/i,'mmol'],[/^\s?meq\b/i,'meq'],[/^\s?kcal\b/i,'kcal'],[/^\s?ms\b/i,'ms'],[/^\s?cm\b/i,'cm'],[/^\s?mm\b/i,'mm'],[/^\s?(?:iu|units?)\b/i,'iu'],
   [/^\s?(?:years?|yrs?|y)\b/i,'y'],[/^\s?(?:months?|mo)\b/i,'mo'],[/^\s?(?:weeks?|wk)\b/i,'wk'],[/^\s?(?:days?|d)\b/i,'d'],[/^\s?(?:hours?|hrs?|h)\b/i,'h'],[/^\s?(?:minutes?|min)\b/i,'min'],
   [/^\s?-?fold\b/i,'fold'],[/^\s?(?:times|x)\b/i,'fold']];
@@ -3949,9 +3951,9 @@ function fuzzyTokens(raw,candidate){
     if(x[1]){const v=({one:'1',two:'2',three:'3'})[x[1].toLowerCase()]+'/'+(/^t/i.test(x[2])?'3':'4');list.push({w:v,n:true,at,end});nums.add(v);qty.push({v,unit:''});continue;}
     if(/^\d/.test(w)){
       w=w.replace(/,/g,'');
-      const after=s.slice(end,end+12);let unit='';
-      for(const [r,u] of FUZZY_UNITS)if(r.test(after)){unit=u;break;}
-      list.push({w,n:true,unit,at,end});nums.add(w);qty.push({v:w,unit});
+      const after=s.slice(end,end+20);let unit='',uend=end;
+      for(const [r,u] of FUZZY_UNITS){const hit=r.exec(after);if(hit){unit=u||hit[0].replace(/\s/g,'').toLowerCase().replace(/^μ|^µ/,'mc');uend=end+hit[0].length;break;}}
+      list.push({w,n:true,unit,at,end,uend});nums.add(w);qty.push({v:w,unit});
       if(candidate&&w.includes('.')&&!w.includes('/')){const v=w.split('.')[0];nums.add(v);qty.push({v,unit});}
       continue;
     }
@@ -3992,7 +3994,10 @@ function sentenceUnitsIn(ix,units){
   return ix._sentences=out;
 }
 // A quote quantity is matched by the same number with the same unit, or where either side has no unit.
-const fuzzyQtyMatch=(q,c)=>q.v===c.v&&(q.unit===c.unit||!q.unit||!c.unit);
+const FUZZY_LOCAL=0.25;
+// A compound unit also matches its bare first part (5 mg/kg and 5 mg; 0.9 ng/mL and 0.9 ng),
+// never another compound (5 mg/dL is not 5 mg/kg).
+const fuzzyQtyMatch=(q,c)=>q.v===c.v&&(q.unit===c.unit||!q.unit||!c.unit||((!q.unit.includes('/')||!c.unit.includes('/'))&&q.unit.split('/')[0]===c.unit.split('/')[0]));
 function resolveRangeBySentence(m,ix,units){
   const q=fuzzyTokens(m.text||'',false);
   const qTerms=[...q.words,...q.nums];
@@ -4006,6 +4011,36 @@ function resolveRangeBySentence(m,ix,units){
   for(const a of stripSicText(m.text).match(/\b[A-Z]{3,5}\b/g)||[])acr.set(a.toLowerCase(),new RegExp('\\b'+[...a.toLowerCase()].map(c=>c+'[a-z]*').join('[\\s-]+')+'\\b','gi'));
   const short=qTerms.length<3;
   const has=(tok,t)=>tok.words.has(t)||tok.nums.has(t)||(acr.has(t)&&(acr.get(t).lastIndex=0,acr.get(t).test(tok.raw)));
+  // Local evidence. The saved surroundings inside the quote's own sentence (cut at the sentence ends
+  // in the saved prefix and suffix) name the trial, drug or outcome and usually survive a rewrite of
+  // the quote. The sentence a placement paints must hold at least FUZZY_LOCAL of them, each word
+  // weighted 1/(number of sentences on the page holding it), so SENIORS or eplerenone count far more
+  // than "reduced" or "death". A generic quote ("all-cause death or", "HFrEF with an") is therefore
+  // not moved into another passage; a quote saved as a whole sentence has no such surroundings.
+  if(ix._dfFor!==sents){const df=new Map();for(const st of sents)for(const w of new Set([...st.tok.words,...st.tok.nums]))df.set(w,(df.get(w)||0)+1);ix._df=df;ix._dfFor=sents;}
+  const preRaw=String(m.prefix||'').slice(-60),sufRaw=String(m.suffix||'').slice(0,60);
+  // A sentence end; joined units carry no space ("respite.Behavioral").
+  // "p. 1709" / "pp. 1709" is a page cite, not a sentence end.
+  const stop=/(?<!\bpp?)[.!?]["'”’)\]]*(?:\s+(?=["“(]?[A-Z0-9])|(?=[A-Z])|\s*$)/g;
+  let cut=0;for(const x of preRaw.matchAll(stop))cut=x.index+x[0].length;
+  stop.lastIndex=0;const next=stop.exec(sufRaw),split=next?next.index+next[0].length:sufRaw.length;
+  // Page cites are not evidence ("p896" is not 96), nor are words the saved 48 characters cut through.
+  const cites=/\bpp?\.?\s?\d+(?:\s?[–-]\s?p?\d+)?/gi;
+  let preText=preRaw.slice(cut),sufText=sufRaw.slice(0,split);
+  if(!cut&&preRaw.length>=48)preText=preText.replace(/^\S*/,'');
+  if(/\w$/.test(preText))preText=preText.replace(/\S*$/,'');
+  if(/^[\w.,]/.test(sufText))sufText=sufText.replace(/^\S*/,'');
+  if(split===sufRaw.length)sufText=sufText.replace(/\S*$/,'');
+  const preSame=fuzzyTokens(preText.replace(cites,' '),false),sufSame=fuzzyTokens(sufText.replace(cites,' '),false);
+  const same=[...new Set([...preSame.words,...preSame.nums,...sufSame.words,...sufSame.nums])].filter(t=>ix._df.get(t));
+  const sameWeight=same.reduce((sum,t)=>sum+1/ix._df.get(t),0);
+  // A quote locates itself when two of its own words occur in this one sentence only, or when at
+  // least four of its words match with a rarity weight of 1 or more (vasospasm, develops, days 4-14).
+  // A short fragment ("all-cause death or") always needs its saved surroundings.
+  const selfLocated=tok=>{
+    const hit=qTerms.filter(t=>ix._df.get(t)&&has(tok,t));
+    return hit.filter(t=>ix._df.get(t)===1).length>=2||(hit.length>=4&&hit.reduce((sum,t)=>sum+1/ix._df.get(t),0)>=1);
+  };
   const cands=[];
   const consider=(i,j)=>{
     const tok=pool(sents.slice(i,j+1));
@@ -4035,9 +4070,10 @@ function resolveRangeBySentence(m,ix,units){
   const qPlain=stripSicText(m.text),qLen=qPlain.length;
   const windowOf=c=>{
     const start=sents[c.i].start,end=sents[c.j].end,toks=[];
-    for(let k=c.i;k<=c.j;k++)for(const t of sents[k].tok.list)toks.push({...t,at:t.at+sents[k].start,end:t.end+sents[k].start});
+    for(let k=c.i;k<=c.j;k++)for(const t of sents[k].tok.list)toks.push({...t,at:t.at+sents[k].start,end:(t.uend||t.end)+sents[k].start});
     const want=new Set(qTerms),hits=[];
     toks.forEach((t,k)=>{
+      // A matched quantity spans its unit (0.9 ng/mL, 58 mm Hg), so narrowing cannot cut the unit off.
       if(t.n){const qq=q.qty.find(x=>fuzzyQtyMatch(x,{v:t.w,unit:t.unit}));if(qq)hits.push({w:t.w,n:true,k,at:t.at,end:t.end});else if(t.word&&want.has(t.word))hits.push({w:t.word,k,at:t.at,end:t.end});}
       else if(want.has(t.w))hits.push({w:t.w,k,at:t.at,end:t.end});
     });
@@ -4055,7 +4091,8 @@ function resolveRangeBySentence(m,ix,units){
         const v=hits[lo].w;count.set(v,count.get(v)-1);if(!count.get(v))have--;lo++;
       }
     }
-    return {start,end,toks,hits,s:hits[bestLo].at,e:hits[bestHi].end};
+    // A quantity's unit can reach past a later word hit (0.9 ng/mL holds "ng").
+    return {start,end,toks,hits,s:hits[bestLo].at,e:Math.max(...hits.slice(bestLo,bestHi+1).map(h=>h.end))};
   };
   // A placement must keep the quote's terms reasonably close together: generic words scattered
   // over a long sentence are not the quote (an abbreviated note may expand several-fold).
@@ -4064,10 +4101,22 @@ function resolveRangeBySentence(m,ix,units){
     const w=c.win;if(!w)return false;
     return w.e-w.s<=Math.max(5*qLen,qLen+100);
   };
+  const localEvidence=c=>{
+    if(!same.length)return true;
+    // Read in the sentence(s) the painted stretch lies in, not a second sentence the candidate merely spans.
+    let a=c.i,z=c.j;
+    while(a<z&&sents[a].end<=c.win.s)a++;
+    while(z>a&&sents[z].start>=c.win.e)z--;
+    const local=pool(sents.slice(a,z+1));
+    if(selfLocated(local))return true;
+    return same.reduce((sum,t)=>has(local,t)?sum+1/ix._df.get(t):sum,0)>=FUZZY_LOCAL*sameWeight;
+  };
   const best=cands.find(passes);
   if(!best)return null;
   const rival=cands.find(c=>c!==best&&(c.j<best.i||c.i>best.j)&&best.score-c.score<0.08&&passes(c));
   if(rival)return null;
+  // Without local evidence the highlight stays unplaced (listed in Notebook); it never moves to a weaker candidate.
+  if(!localEvidence(best))return null;
   let {start,end,hits,s,e}=best.win;
   while(e<end&&/[%\w]/.test(ix.s[e]))e++;
   // Narrow only when the painted stretch still holds every matched quantity of the quote.
@@ -4978,7 +5027,7 @@ function currentPlace(){
 // save carries over whatever is stored at that moment, so another tab's newer choice survives.
 function storedSheetFields(p){
   const out={};
-  if(p&&typeof p==='object')for(const k of ['sheetOpen','sheetClosed','sheetAt'])if(p[k]!==undefined)out[k]=p[k];
+  if(p&&typeof p==='object')for(const k of ['sheetOpen','sheetClosed','sheetTimes','sheetAt'])if(p[k]!==undefined)out[k]=p[k];
   return out;
 }
 function showResumeNotice(){
