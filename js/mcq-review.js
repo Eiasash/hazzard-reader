@@ -201,5 +201,59 @@ window.HazzardReview = (() => {
   function remainingToday(all, official=false, now=Date.now()){
     return batchStatus(all,official,now).remainingToday;
   }
-  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,result,set};
+  function nextDueDate(all, official=false, now=Date.now()){
+    let v;
+    try{
+      v=canonical(HazzardMCQ.rawValue(KEY,valid,empty));
+      if(!v.seed){
+        const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
+        v=initialQueue(v,all,HazzardMCQ.currentAnswers(saved.answers),now);
+      }
+    }catch{return null;}
+    const today=day(now);
+    const live=new Set(all.filter(q=>!q.retired&&(!official||q.kind==='past')).map(q=>HazzardMCQ.currentId(q.id)));
+    let earliest=null;
+    for(const [id,r] of Object.entries(v.items)){
+      if(!live.has(id)||HazzardMCQ.retired(id)||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id)||HazzardMCQ.standoutHidden(id))continue;
+      const s=scheduled(r);
+      if(!s.active||typeof s.due!=='string')continue;
+      const eff=effectiveDue(s.due,s.at,today);
+      if(eff>today&&(!earliest||eff<earliest))earliest=eff;
+    }
+    return earliest;
+  }
+  function todaysMistakes(all, now=Date.now()){
+    const todayStr=new Date(now).toDateString();
+    const byId=new Map();
+    for(const q of all){
+      const id=HazzardMCQ.currentId(q.id);
+      if(!q.retired&&!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&!HazzardMCQ.standoutHidden(id))byId.set(id,q);
+    }
+    const wrong=new Map(),corrected=new Set();
+    try{
+      const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
+      for(const [id,a] of Object.entries(HazzardMCQ.currentAnswers(saved.answers))){
+        const q=byId.get(id);
+        if(!q||!a?.checked||!Number.isInteger(a.selected))continue;
+        if(new Date(a.at).toDateString()!==todayStr)continue;
+        const accepted=q.accepted||[q.c];
+        if(!accepted.includes(a.selected))wrong.set(id,a.at);
+        else corrected.add(id);
+      }
+    }catch{}
+    try{
+      const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog);
+      for(const [rawId,entries] of Object.entries(log.items)){
+        const id=HazzardMCQ.currentId(rawId),q=byId.get(id);
+        if(!q||!Array.isArray(entries))continue;
+        const todayAnswers=entries.filter(e=>!e[5]&&e[4]==='answer'&&new Date(e[0]*60000).toDateString()===todayStr);
+        if(!todayAnswers.length)continue;
+        const latest=todayAnswers[todayAnswers.length-1];
+        if(latest[1]==='w')wrong.set(id,Math.max(wrong.get(id)||0,latest[0]*60000));
+        else if(latest[1]==='c'&&!wrong.has(id))corrected.add(id);
+      }
+    }catch{}
+    return [...wrong.entries()].filter(([id])=>!corrected.has(id)||wrong.has(id)).sort((a,b)=>b[1]-a[1]).map(([id])=>id);
+  }
+  return {KEY,STEPS,advance,day,plus,blank,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
 })();

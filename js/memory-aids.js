@@ -52,6 +52,7 @@ window.HazzardMemoryAids = (() => {
       if (pageMatch) {
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
         const page = document.createElement('a');
+        page.className = 'pg-cite cram-cite';
         page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
         page.textContent = 'Hazzard 8e · printed p' + aid.page;
         citation.append(page);
@@ -68,6 +69,7 @@ window.HazzardMemoryAids = (() => {
         testedItems.forEach((item, i) => {
           if (i) tested.append(' · ');
           const question = document.createElement('a');
+          question.className = 'cram-cite';
           question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(item.questionId));
           question.textContent = HazzardEvidence.label(item);
           if (onStudyPage) question.addEventListener('click', () => history.replaceState({...history.state, hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}, ''));
@@ -95,14 +97,17 @@ window.HazzardMemoryAids = (() => {
         const label=aid.title.replace(/\s*\(Table [^)]+\)/i,'');
         line.append(label+' · ',cue,' (');
         const pages=String(aid.page).match(/\d+/g)||[];
-        pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
+        pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
         line.append(')');slot.replaceWith(line);
       }
     }
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
     const aidsBox = panel.querySelector('#memory-aids');
-    if(history.state?.hazzardAidReturn){panel.open=true;if(aidsBox)aidsBox.open=true;}
+    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram') {
+      panel.open = true;
+      if (aidsBox) aidsBox.open = true;
+    }
   }
   return {load, forChapter, render, decorate};
 })();

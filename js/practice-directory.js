@@ -82,7 +82,7 @@ window.HazzardPracticeDirectory = (() => {
     return node;
   }
   function mount(host, rows, {chapter, answers, saved, signal, resume}) {
-    const prior=history.state?.hazzardDirectory || {};
+    const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
     let kind=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'past');
     if(!kinds.some(([key])=>key===kind))kind='past';

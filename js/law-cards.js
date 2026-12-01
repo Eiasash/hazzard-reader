@@ -91,7 +91,7 @@ window.HazzardLawCards = (() => {
         if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
-        link.href = sourceURL(card.id, true);
+        link.href = sourceURL(card.id, true, true);
         link.textContent = 'Study: ' + card.title;
         line.append(link); citations.append(line);
       }
@@ -101,7 +101,7 @@ window.HazzardLawCards = (() => {
       for (const card of [...data.cards, ...(data.articles?.cards || [])].filter(c => teaches(c) && !isHarrisonCard(c) && (c.imaItem || c.articleItem || c.citedInPastPapers || c.questions.some(q => q.id === id && q.showBasis)) && c.questions.some(q => q.id === id))) {
         const link = document.createElement('a'); link.dir = 'auto';
         const isArticle = !!card.articleItem || articleSet.has(card);
-        link.href = isArticle ? '?chapter=articles#law-card-' + encodeURIComponent(card.id) : '?chapter=laws#law-card-' + encodeURIComponent(card.id);
+        link.href = isArticle ? '?chapter=articles&examBack=1#law-card-' + encodeURIComponent(card.id) : '?chapter=laws&examBack=1#law-card-' + encodeURIComponent(card.id);
         link.textContent = card.id.startsWith('valve-') ? 'Study: ' + card.title : (card.articleItem ? 'IMA article ' + card.articleItem : card.imaItem ? 'IMA ' + card.imaItem : 'Cited source') + ' · ' + card.title;
         const question=card.questions.find(q=>q.id===id);
         const base=citations?.querySelector('.mcq-source-text');
@@ -118,7 +118,7 @@ window.HazzardLawCards = (() => {
   function teaches(card){
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
   }
-  function sourceURL(id,harrison=false){return harrison?'?chapter=articles&lawCard='+encodeURIComponent(id)+'#law-card-'+encodeURIComponent(id):'?chapter=articles#law-card-'+encodeURIComponent(id);}
+  function sourceURL(id,harrison=false,examBack=false){const eb=examBack?'&examBack=1':'';return harrison?'?chapter=articles&lawCard='+encodeURIComponent(id)+eb+'#law-card-'+encodeURIComponent(id):'?chapter=articles'+eb+'#law-card-'+encodeURIComponent(id);}
   function shortLocator(raw,isClinical=false){
     if(!isClinical)return null;
     let s=String(raw||'').trim();

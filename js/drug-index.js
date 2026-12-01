@@ -105,7 +105,7 @@ window.HazzardDrugs = (() => {
       const saved=history.state?.hazzardDrugState?.drugId===entry.id?history.state.hazzardDrugState:null;
       loadEntry(entry).then(item=>{
         if(!row.isConnected)return;
-        body.replaceChildren();detailsFor(item,body);
+        body.replaceChildren();detailsFor(item,body,saved);
         if(saved){
           if(Array.isArray(saved.openSummaries)){
             const wanted=new Set(saved.openSummaries);
@@ -113,7 +113,10 @@ window.HazzardDrugs = (() => {
           }
           if(Number.isFinite(saved.scrollTop)){
             const scroller=document.getElementById('readerScroll');
-            requestAnimationFrame(()=>{if(scroller&&row.isConnected)scroller.scrollTop=saved.scrollTop;});
+            requestAnimationFrame(()=>{
+              if(scroller&&row.isConnected)scroller.scrollTop=saved.scrollTop;
+              requestAnimationFrame(()=>{if(scroller&&row.isConnected)scroller.scrollTop=saved.scrollTop;});
+            });
           }
         }
       }).catch(error=>{populatedRows.delete(row);if(row.isConnected)body.textContent=error.message;});
@@ -125,8 +128,10 @@ window.HazzardDrugs = (() => {
       if(!link||link.dataset.drugPageArt||link.origin!==location.origin)return;
       const row=link.closest('.drug-entry');if(!row)return;
       const scroller=document.getElementById('readerScroll');
+      const scrollTop=scroller?.scrollTop||0;
       const openSummaries=[...row.querySelectorAll('.drug-body details[open] > summary')].map(summaryKey);
-      try{history.replaceState({...history.state,hazzardDrugState:{drugId:row.dataset.drugId,openSummaries,scrollTop:scroller?.scrollTop||0}},'');}catch{}
+      const expandedPassages=!!row.querySelector('.drug-more-passages[aria-expanded="true"]');
+      try{history.replaceState({...history.state,hazzardReaderY:scrollTop,hazzardDrugState:{drugId:row.dataset.drugId,drugSearch:input.value.trim(),drugKind:selectedKind,openSummaries,expandedPassages,scrollTop}},'');}catch{}
     });
     results.addEventListener('toggle',event=>{
       const row=event.target;
@@ -135,7 +140,103 @@ window.HazzardDrugs = (() => {
       if(row.open){remember(id);populateRow(row);}
       else if(new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
-    function detailsFor(entry, body) {
+    function detailsFor(entry, body, saved = null) {
+      const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
+      const studyPassages = entry.passages.filter(p => p.kind === 'study');
+      const sectionNodes = new Map();
+      if (chapterPassages.length || studyPassages.length || entry.questions.length) {
+        const destNav = el('div', '', 'drug-destinations');
+        destNav.setAttribute('role', 'navigation');
+        destNav.setAttribute('aria-label', 'Drug destinations');
+        const addJump = (key, labelText) => {
+          const btn = el('button', labelText, 'drug-dest-pill');
+          btn.type = 'button';
+          btn.dataset.drugJump = key;
+          btn.addEventListener('click', () => {
+            const target = sectionNodes.get(key);
+            if (!target) return;
+            target.open = true;
+            requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+          });
+          destNav.append(btn);
+        };
+        if (chapterPassages.length) addJump('chapter', 'Book passages (' + chapterPassages.length + ')');
+        if (studyPassages.length) addJump('study', 'Study summaries (' + studyPassages.length + ')');
+        if (entry.questions.length) addJump('questions', 'Questions (' + entry.questions.length + ')');
+        body.append(destNav);
+      }
+      function renderPassageItem(p) {
+        const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
+        row.append(link);
+        if(p.sourceLocator){
+          if(p.excerpt)row.append(el('p',p.excerpt,'drug-excerpt'));
+          else row.append(el('small',p.pageArt?.length?'Printed page with tables or figures':'Mention on the printed page'));
+          const seenArt=new Map();
+          for(const asset of p.pageArt||[]){
+            const info=artInfo(asset),prev=seenArt.get(info.key);
+            if(!prev||info.rank>prev.rank)seenArt.set(info.key,{asset,label:info.label,rank:info.rank});
+          }
+          for(const {asset,label} of seenArt.values()){
+            const imageLink=el('a','Open '+label);
+            imageLink.href='chapters/'+encodeURIComponent(asset);
+            imageLink.dataset.drugPageArt=label;
+            imageLink.addEventListener('click',event=>{
+              if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||!window.HazzardOpenZoom)return;
+              event.preventDefault();
+              const img=new Image();img.alt=label;
+              img.onload=()=>{img.onload=null;window.HazzardOpenZoom(img);};
+              img.onerror=()=>{location.href=imageLink.href;};
+              img.src=imageLink.href;
+              if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
+            });
+            row.append(imageLink);
+          }
+        }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
+        return row;
+      }
+      for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Study summaries', studyPassages]]) {
+        if (!passages.length) continue;
+        const group = el('details', '', 'drug-links'), summary = el('summary', heading + ' · ' + passages.length);
+        group.dataset.drugSection = type;
+        group.append(summary); group.open = type === 'chapter';
+        const list = el('ul');
+        const canPreview = type === 'chapter' && passages.length > 2;
+        const previewCount = 1;
+        let expanded = !canPreview || !!saved?.expandedPassages;
+        const paintList = () => {
+          list.replaceChildren(...(expanded ? passages : passages.slice(0, previewCount)).map(renderPassageItem));
+        };
+        paintList();
+        group.append(list);
+        if (canPreview) {
+          const toggleBtn = el('button', expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages', 'drug-more-passages');
+          toggleBtn.type = 'button';
+          toggleBtn.setAttribute('aria-expanded', String(expanded));
+          toggleBtn.addEventListener('click', () => {
+            expanded = !expanded;
+            paintList();
+            toggleBtn.setAttribute('aria-expanded', String(expanded));
+            toggleBtn.textContent = expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages';
+          });
+          group.append(toggleBtn);
+        }
+        sectionNodes.set(type, group);
+        body.append(group);
+      }
+      const questions = el('details', '', 'drug-links');
+      questions.dataset.drugSection = 'questions';
+      questions.append(el('summary', 'Questions · ' + entry.questions.length));
+      if (!entry.questions.length) questions.append(el('p', 'No matching question in this bank.'));
+      else {
+        const list = el('ul');
+        for (const q of entry.questions) {
+          const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
+          link.href = HazzardEvidence.questionURL(q.id); row.append(link); if(q.match==='class'||q.match==='member')row.append(el('small',q.match==='class'?'Drug class':'Drug in this class')); list.append(row);
+        }
+        questions.append(list);
+      }
+      sectionNodes.set('questions', questions);
+      body.append(questions);
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
         if(cls){
@@ -202,55 +303,6 @@ window.HazzardDrugs = (() => {
         }
         body.append(panel);
       }
-      for (const [type, heading] of [['chapter', 'Book passages'], ['study', 'Study summaries']]) {
-        const passages = entry.passages.filter(p => p.kind === type);
-        if (!passages.length) continue;
-        const group = el('details', '', 'drug-links'), summary = el('summary', heading + ' · ' + passages.length);
-        group.append(summary); group.open = type === 'chapter';
-        const list = el('ul');
-        for (const p of passages) {
-          const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
-          row.append(link);
-          if(p.sourceLocator){
-            if(p.excerpt)row.append(el('p',p.excerpt,'drug-excerpt'));
-            else row.append(el('small',p.pageArt?.length?'Printed page with tables or figures':'Mention on the printed page'));
-            const seenArt=new Map();
-            for(const asset of p.pageArt||[]){
-              const info=artInfo(asset),prev=seenArt.get(info.key);
-              if(!prev||info.rank>prev.rank)seenArt.set(info.key,{asset,label:info.label,rank:info.rank});
-            }
-            for(const {asset,label} of seenArt.values()){
-              const imageLink=el('a','Open '+label);
-              imageLink.href='chapters/'+encodeURIComponent(asset);
-              imageLink.dataset.drugPageArt=label;
-              imageLink.addEventListener('click',event=>{
-                if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||!window.HazzardOpenZoom)return;
-                event.preventDefault();
-                const img=new Image();img.alt=label;
-                img.onload=()=>{img.onload=null;window.HazzardOpenZoom(img);};
-                img.onerror=()=>{location.href=imageLink.href;};
-                img.src=imageLink.href;
-                if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
-              });
-              row.append(imageLink);
-            }
-          }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
-          list.append(row);
-        }
-        group.append(list); body.append(group);
-      }
-      const questions = el('details', '', 'drug-links');
-      questions.append(el('summary', 'Questions · ' + entry.questions.length));
-      if (!entry.questions.length) questions.append(el('p', 'No matching question in this bank.'));
-      else {
-        const list = el('ul');
-        for (const q of entry.questions) {
-          const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
-          link.href = HazzardEvidence.questionURL(q.id); row.append(link); if(q.match==='class'||q.match==='member')row.append(el('small',q.match==='class'?'Drug class':'Drug in this class')); list.append(row);
-        }
-        questions.append(list);
-      }
-      body.append(questions);
       const sources = el('details', '', 'drug-links drug-sources');
       sources.append(el('summary', 'References'));
       if(entry.classSource){
@@ -400,5 +452,15 @@ window.HazzardDrugs = (() => {
     return lookupNames.map(({entry,names})=>({entry,rank:Math.min(...names.map(match.rank)),nameRank:match.rank(names[0])}))
       .filter(hit=>Number.isFinite(hit.rank)).sort((a,b)=>a.rank-b.rank||a.nameRank-b.nameRank).slice(0,10).map(hit=>hit.entry);
   }
-  return {mount,search,counts,routeKey};
+  function getState() {
+    const url = new URL(location.href);
+    const scroller = document.getElementById('readerScroll');
+    return {
+      drugSearch: url.searchParams.get('drugSearch') || '',
+      drugKind: url.searchParams.get('drugKind') || 'all',
+      drug: url.searchParams.get('drug') || '',
+      scrollTop: scroller?.scrollTop || 0
+    };
+  }
+  return {mount,search,counts,routeKey,getState};
 })();
