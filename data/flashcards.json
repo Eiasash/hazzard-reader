@@ -5,7 +5,7 @@
     "front": "Before fitting a unilateral prosthesis, which walker allows a patient to keep weight off the affected side?",
     "back": "A standard pick-up walker provides stable bilateral support while the patient unloads the limb. The patient needs enough arm strength and coordination to lift and advance the frame. Hazzard 8e, p. 828.",
     "page": 828,
-    "anchor": "hl-u897",
+    "anchor": "hl-u948",
     "questionIds": [
       "mcq-94046bbc8c7e9ec313c279d7"
     ]
@@ -16,7 +16,7 @@
     "front": "A patient with Parkinson disease needs bilateral support but freezing makes lifting a walker for each step difficult. Which design fits?",
     "back": "A two-wheeled rolling walker advances more smoothly than a pick-up frame. Its fixed front wheels trade some ease of turning for greater stability than a four-wheeled rollator. Hazzard 8e, p. 828.",
     "page": 828,
-    "anchor": "hl-u897",
+    "anchor": "hl-u953",
     "questionIds": [
       "mcq-2f6126281b7935fddb54098c"
     ]
@@ -51,7 +51,7 @@
     "front": "When does a quad cane offer more than a straight cane after hemiparesis?",
     "back": "Its wider base accepts more weight and is more stable. It is heavier and can catch the foot or fit poorly on a step. Use it in the hand opposite the weak leg. Hazzard 8e, p. 828.",
     "page": 828,
-    "anchor": "hl-u897",
+    "anchor": "hl-u943",
     "questionIds": [
       "mcq-9e41920180218015f9a52e2c",
       "mcq-f36a867b1cc82a728769c382",
@@ -109,7 +109,7 @@
     "front": "Which occupational-therapy goals remain worthwhile for a patient being discharged to a nursing facility?",
     "back": "Practice feeding, dressing and grooming with suitable aids. Occupational therapy assesses and trains self-care so that the patient can do more of each task in the eventual care setting. Hazzard 8e, p. 823.",
     "page": 823,
-    "anchor": "hl-u896",
+    "anchor": "hl-u511",
     "questionIds": [
       "mcq-e494106a09620abcbc2a7e06"
     ]
@@ -649,7 +649,7 @@
     "front": "Which motor finding is central to diagnosing parkinsonism, and what makes idiopathic Parkinson disease more likely?",
     "back": "Bradykinesia is central. Gradual asymmetric onset, rest tremor and a clear levodopa response support Parkinson disease. Marked postural instability and falls very early in the illness prompt a search for an atypical syndrome. Hazzard 8e, p. 940.",
     "page": 940,
-    "anchor": "hl-u758",
+    "anchor": "hl-u754",
     "questionIds": [
       "mcq-13fabc9f0d6f8fd34d20852e",
       "mcq-a107f1d68006598cfe6fe356",
@@ -663,7 +663,7 @@
     "front": "Tremor is prominent while writing or lifting a spoon, with little tremor in a supported limb at rest. How does this contrast with typical PD (Parkinson disease)?",
     "back": "Essential tremor usually appears with posture or action. PD tremor often begins asymmetrically at rest. Mixed patterns can occur. A beta blocker such as propranolol is an established option for limb essential tremor (AAN essential-tremor guideline). Hazzard 8e, p. 940.",
     "page": 940,
-    "anchor": "hl-u761",
+    "anchor": "hl-u759",
     "questionIds": [
       "mcq-c1a3dda929d99ddfdddc6b5c",
       "mcq-a107f1d68006598cfe6fe356",
@@ -692,7 +692,7 @@
     "front": "What does low striatal uptake on a dopamine-transporter SPECT (single-photon emission computed tomography) scan demonstrate?",
     "back": "It supports loss of presynaptic nigrostriatal terminals and helps distinguish degenerative parkinsonism from essential tremor. It cannot by itself separate PD (Parkinson disease) from MSA (multiple system atrophy), PSP (progressive supranuclear palsy) or dementia with Lewy bodies. Hazzard 8e, p. 941.",
     "page": 941,
-    "anchor": "hl-u769",
+    "anchor": "hl-u766",
     "questionIds": [
       "mcq-592ed9671a2804086a3079b9"
     ]
@@ -703,7 +703,7 @@
     "front": "Which pattern should suggest multiple system atrophy early in a parkinsonian illness?",
     "back": "Severe autonomic dysfunction such as orthostatic symptoms or urinary dysfunction, especially with cerebellar gait or limb ataxia. MSA can include both parkinsonian and cerebellar features. Hazzard 8e, p. 943.",
     "page": 943,
-    "anchor": "hl-u807",
+    "anchor": "hl-u805",
     "questionIds": [
       "mcq-5aff8ef3237b31ebc14818a4"
     ]
@@ -714,7 +714,7 @@
     "front": "How do early falls with downgaze impairment differ from a markedly asymmetric rigid limb with apraxia?",
     "back": "The first combination favors progressive supranuclear palsy. Corticobasal syndrome can cause asymmetric rigidity, dystonia, cortical sensory loss or an alien limb. Both patterns suggest an alternative to typical PD (Parkinson disease). Hazzard 8e, p. 943.",
     "page": 943,
-    "anchor": "hl-u816",
+    "anchor": "hl-u814",
     "questionIds": [
       "mcq-5aff8ef3237b31ebc14818a4",
       "mcq-639704ca0a2e07b231f57fca"
@@ -726,7 +726,7 @@
     "front": "What lesions connect dopamine loss to the motor syndrome of PD (Parkinson disease)?",
     "back": "Dopaminergic neurons are lost in the substantia nigra pars compacta, and misfolded alpha-synuclein accumulates in Lewy bodies. Loss of nigrostriatal input impairs movement. Hazzard 8e, p. 938.",
     "page": 938,
-    "anchor": "hl-u710",
+    "anchor": "hl-u708",
     "questionIds": [
       "mcq-66ccc4806be30db38956eb5f"
     ]
@@ -737,7 +737,7 @@
     "front": "What does substantial posterior putaminal terminal loss at the onset of motor symptoms imply?",
     "back": "By motor onset the chapter describes the loss of “over 60% to 80%” of posterior putaminal dopaminergic terminals (Hazzard 8e, p. 938). In the Braak model nigral involvement is stage 3; olfactory, sleep and autonomic symptoms may precede diagnosis (p. 939).",
     "page": 938,
-    "anchor": "hl-u713",
+    "anchor": "hl-u711",
     "questionIds": [
       "mcq-66ccc4806be30db38956eb5f"
     ]
@@ -748,7 +748,7 @@
     "front": "How should manganese, smoking and caffeinated coffee be interpreted in studies of PD (Parkinson disease) risk?",
     "back": "Manganese and some other occupational exposures have been associated with increased risk; smoking and caffeinated coffee have inverse associations. These observations do not establish a protective prescription. Hazzard 8e, p. 937.",
     "page": 937,
-    "anchor": "hl-u685",
+    "anchor": "hl-u683",
     "questionIds": [
       "mcq-c52415f4d7c73e695361110a"
     ]
@@ -759,7 +759,7 @@
     "front": "What is the denominator in the estimate that PSP (progressive supranuclear palsy), MSA (multiple system atrophy) and corticobasal syndrome together occur at roughly 5–10%?",
     "back": "Their combined prevalence is roughly 5–10% of the prevalence of Parkinson disease. It is not the proportion of every cause of parkinsonism. Dementia with Lewy bodies is more common than these other atypical syndromes. Hazzard 8e, p. 938.",
     "page": 938,
-    "anchor": "hl-u707",
+    "anchor": "hl-u705",
     "questionIds": [
       "mcq-5461c18463aace56c08459fe"
     ]
@@ -770,7 +770,7 @@
     "front": "How has longer exposure to repetitive head impacts in contact sports been linked to later parkinsonism?",
     "back": "Longer exposure was associated with neocortical Lewy body disease, which was itself associated with parkinsonism and dementia. This is an association with pathology and does not predict a specific diagnosis in an individual athlete. Hazzard 8e, p. 999.",
     "page": 999,
-    "anchor": "hl-u76",
+    "anchor": "hl-u99",
     "questionIds": [
       "mcq-5461c18463aace56c08459fe"
     ],
@@ -782,7 +782,7 @@
     "front": "Why combine levodopa with carbidopa or benserazide when motor symptoms impair daily function?",
     "back": "Levodopa supplies a dopamine precursor that reaches the brain. The peripheral decarboxylase inhibitor limits conversion outside the CNS, increasing availability and reducing peripheral adverse effects. Hazzard 8e, p. 943.",
     "page": 943,
-    "anchor": "hl-u831",
+    "anchor": "hl-u829",
     "questionIds": [
       "mcq-991b3e62e78d2629cd03bad6",
       "mcq-7a90308e12b3ad9cc1b6f81a"
@@ -794,7 +794,7 @@
     "front": "What trade-off favors levodopa over a dopamine agonist in many older adults starting symptomatic therapy?",
     "back": "Levodopa provides greater motor benefit and agonists more often cause confusion, hallucinations or psychosis. Dyskinesia and wearing-off occur more often with levodopa in comparative trials. Hazzard 8e, p. 944.",
     "page": 944,
-    "anchor": "hl-u851",
+    "anchor": "hl-u849",
     "questionIds": [
       "mcq-3ed537d091c4ac13b638e895",
       "mcq-991b3e62e78d2629cd03bad6",
@@ -807,7 +807,7 @@
     "front": "New compulsive spending and sudden daytime sleep occur after starting pramipexole. What should be reviewed?",
     "back": "Ask the patient and family about impulse-control behaviors and sleep attacks. These are recognized dopamine agonist effects. Reassess the dose and safety, including driving, and reduce exposure as clinically appropriate. Hazzard 8e, p. 946.",
     "page": 946,
-    "anchor": "hl-u954",
+    "anchor": "hl-u962",
     "questionIds": [
       "mcq-3ed537d091c4ac13b638e895",
       "mcq-16cdb9d2de9f736383dda397"
@@ -819,7 +819,7 @@
     "front": "Levodopa works well, but stiffness reliably returns before the next tablet. What has changed, and how can coverage be extended?",
     "back": "This is end-of-dose wearing-off. Shortening the interval or adding a COMT (catechol-O-methyltransferase) inhibitor can extend benefit. Entacapone increases levodopa exposure, so monitor for dyskinesia. Hazzard 8e, p. 945.",
     "page": 945,
-    "anchor": "hl-u891",
+    "anchor": "hl-u898",
     "questionIds": [
       "mcq-229f23d07885f884509c55bc",
       "mcq-8967c8cfe2bde76fda19ff30",
@@ -832,7 +832,7 @@
     "front": "Irregular dance-like movements appear at peak levodopa benefit. How does dose timing guide management?",
     "back": "Peak-dose dyskinesia reflects high dopaminergic exposure. A smaller individual dose can help, sometimes given more frequently to preserve mobility. Movement at the beginning and end of a dose is a different, diphasic pattern. Hazzard 8e, p. 946.",
     "page": 946,
-    "anchor": "hl-u920",
+    "anchor": "hl-u926",
     "questionIds": [
       "mcq-8967c8cfe2bde76fda19ff30",
       "mcq-704a1bc1d1352115cfd1c494"
@@ -844,7 +844,7 @@
     "front": "Which patients may be considered for intestinal levodopa delivery when frequent tablets fail?",
     "back": "Patients with disabling motor fluctuations despite optimized oral treatment who still respond to levodopa. Continuous delivery can reduce variability when oral doses wear off or their absorption becomes unreliable. Hazzard 8e, p. 945.",
     "page": 945,
-    "anchor": "hl-u893",
+    "anchor": "hl-u900",
     "questionIds": [
       "mcq-229f23d07885f884509c55bc"
     ]
@@ -855,7 +855,7 @@
     "front": "Hallucinations emerge during dopaminergic therapy. What should be reviewed before adding another drug?",
     "back": "Look for delirium and other offending medicines, then reduce the dopaminergic load as motor function permits. Persistent distressing psychosis can require PD-compatible treatment such as quetiapine, pimavanserin or clozapine with blood monitoring. Hazzard 8e, p. 946.",
     "page": 946,
-    "anchor": "hl-u934",
+    "anchor": "hl-u941",
     "questionIds": [
       "mcq-b722617aa8858adb7209c45d",
       "mcq-d1250479506c48ee2bf3b920",
@@ -868,7 +868,7 @@
     "front": "Does low mood in PD (Parkinson disease) automatically call for a lower levodopa dose?",
     "back": "No. Depression can be part of PD and can precede motor symptoms. Assess mood, functional effects and suicidality separately from dose-related hallucinations or drowsiness. Hazzard 8e, p. 947.",
     "page": 947,
-    "anchor": "hl-u969",
+    "anchor": "hl-u980",
     "questionIds": [
       "mcq-d1250479506c48ee2bf3b920",
       "mcq-c422e711b9b76e815a130a7a"
@@ -880,7 +880,7 @@
     "front": "Why can vivid dream enactment injure a bed partner in PD (Parkinson disease)?",
     "back": "REM (Rapid eye movement) sleep behavior disorder involves loss of normal REM muscle atonia, allowing dream-related movement. Make the sleep environment safe. The chapter discusses melatonin and clonazepam for troublesome episodes. Hazzard 8e, p. 947.",
     "page": 947,
-    "anchor": "hl-u997",
+    "anchor": "hl-u1009",
     "questionIds": [
       "mcq-dac49a0a832949e5496bfde8"
     ]
@@ -891,7 +891,7 @@
     "front": "Is longstanding constipation in PD (Parkinson disease) simply a consequence of reduced mobility?",
     "back": "It can reflect autonomic involvement and may precede motor diagnosis. Review contributing medicines, especially anticholinergics, as well as the person’s activity and bowel regimen. Hazzard 8e, p. 948.",
     "page": 948,
-    "anchor": "hl-u1031",
+    "anchor": "hl-u1045",
     "questionIds": [
       "mcq-fb38ffdddc5df94e127de7f1"
     ]
@@ -902,7 +902,7 @@
     "front": "Which PD (Parkinson disease) features identify a better candidate for deep brain stimulation?",
     "back": "Disabling levodopa-responsive fluctuations or dyskinesia and medication-refractory tremor may improve. Axial symptoms unresponsive to levodopa usually persist. Prominent cognitive or psychiatric difficulties reduce suitability. Hazzard 8e, p. 949.",
     "page": 949,
-    "anchor": "hl-u1055",
+    "anchor": "hl-u1067",
     "questionIds": [
       "mcq-5fc8a91de7d78511b9bbba72",
       "mcq-7c399ddd1ed048f9ccb52dbf"
@@ -914,7 +914,7 @@
     "front": "Where is stimulation delivered in PD (Parkinson disease), and what improvement is sought?",
     "back": "The electrode targets the subthalamic nucleus or internal globus pallidus. Stimulation can reduce disabling off time or dyskinesia in appropriately selected patients. Hazzard 8e, p. 949.",
     "page": 949,
-    "anchor": "hl-u1052",
+    "anchor": "hl-u1069",
     "questionIds": [
       "mcq-5fc8a91de7d78511b9bbba72",
       "mcq-7c399ddd1ed048f9ccb52dbf"
@@ -938,7 +938,7 @@
     "front": "Urinary urgency starts after rivastigmine. What should be reviewed before adding a bladder drug?",
     "back": "Reassess the timing, competing causes and benefit of rivastigmine. Cholinesterase inhibitors can precipitate urge incontinence, and a bladder antimuscarinic can add toxicity and oppose their cognitive effect. Hazzard 8e, p. 306.",
     "page": 306,
-    "anchor": "hl-u179",
+    "anchor": "hl-u177",
     "questionIds": [
       "mcq-95f642a729895dc17239d748",
       "mcq-6e143cb30a2a136307230c2d"
@@ -950,7 +950,7 @@
     "front": "Amlodipine is followed by ankle edema and a new loop-diuretic prescription. What sequence should the clinician investigate?",
     "back": "A prescribing cascade. The calcium-channel blocker can cause peripheral edema without heart failure. Reassess the original drug and the cause of swelling before exposing the patient to a second medicine. Hazzard 8e, p. 305.",
     "page": 305,
-    "anchor": "hl-u162",
+    "anchor": "hl-u159",
     "questionIds": [
       "mcq-6e143cb30a2a136307230c2d",
       "mcq-9ede49a4be37835024268ced"
@@ -962,7 +962,7 @@
     "front": "Rigidity develops during dopamine-blocking antipsychotic treatment. What would turn this adverse effect into a prescribing cascade?",
     "back": "Diagnosing a new parkinsonian disease and adding anti-Parkinson medication without reviewing the antipsychotic. Reassess the indication and dose of the possible culprit first. Hazzard 8e, p. 305.",
     "page": 305,
-    "anchor": "hl-u168",
+    "anchor": "hl-u166",
     "questionIds": [
       "mcq-6e143cb30a2a136307230c2d",
       "mcq-9ede49a4be37835024268ced"
@@ -974,7 +974,7 @@
     "front": "A patient on long-term digoxin becomes dehydrated. Why can a previously tolerated dose become unsafe?",
     "back": "Renal impairment or dehydration can increase exposure. Review the original indication, rhythm, systolic function and current toxicity risk before choosing the next dose or supervised withdrawal. Hazzard 8e, p. 313.",
     "page": 313,
-    "anchor": "hl-u385",
+    "anchor": "hl-u378",
     "questionIds": [
       "mcq-6394b74a1a69f2de3bcda7b2"
     ]
@@ -985,7 +985,7 @@
     "front": "Does sinus rhythm alone establish that chronic digoxin can be stopped?",
     "back": "No. Selected residents with preserved ejection fraction and no clinical heart failure stayed stable after withdrawal. Impaired systolic function can make withdrawal harmful, so the indication and ventricular function matter. Hazzard 8e, p. 313.",
     "page": 313,
-    "anchor": "hl-u391",
+    "anchor": "hl-u383",
     "questionIds": [
       "mcq-6394b74a1a69f2de3bcda7b2"
     ]
@@ -996,7 +996,7 @@
     "front": "Which part of pharmacokinetics is generally preserved during normal aging?",
     "back": "Drug absorption is largely preserved. Changes in distribution and in hepatic or renal clearance can nevertheless alter exposure to the same dose. Hazzard 8e, p. 302.",
     "page": 302,
-    "anchor": "hl-u81",
+    "anchor": "hl-u80",
     "questionIds": [
       "mcq-6dd18e86c2b0884c947a0130"
     ]
@@ -1007,7 +1007,7 @@
     "front": "What does increased body fat do to the distribution of a lipid-soluble benzodiazepine?",
     "back": "It increases the volume of distribution. That is distinct from pharmacodynamic sensitivity: an older person can also experience more sedation or impairment at the same exposure. Hazzard 8e, p. 302.",
     "page": 302,
-    "anchor": "hl-u86",
+    "anchor": "hl-u85",
     "questionIds": [
       "mcq-89fe56c9f8817bf5df610ee7",
       "mcq-a542a3a627e208dabd1e6265"
@@ -1019,7 +1019,7 @@
     "front": "In an older patient taking several psychoactive medicines with falls, why review clonazepam even if a shorter-acting sedative is available?",
     "back": "Benzodiazepines can impair cognition and balance, and shorter-acting agents can also cause fall-related injury. Review the indication and dependence before planning a taper. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 303.",
     "page": 303,
-    "anchor": "hl-u100",
+    "anchor": "hl-u99",
     "questionIds": [
       "mcq-a542a3a627e208dabd1e6265",
       "mcq-89fe56c9f8817bf5df610ee7"
@@ -1067,7 +1067,7 @@
     "front": "Why does the antipsychotic caution for behavioral symptoms of dementia not automatically apply to treatment of bipolar disorder?",
     "back": "Bipolar disorder is an established indication for certain antipsychotics. For dementia-related behavioral symptoms, assess triggers and try non-drug measures first unless harm warrants treatment. The indication changes the benefit–risk balance. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1027.",
     "page": 1027,
-    "anchor": "hl-u261",
+    "anchor": "hl-u284",
     "questionIds": [
       "mcq-96e73d093ad671f5ad7ae40e"
     ],
@@ -1083,7 +1083,7 @@
     "front": "Is eight weeks a universal stopping point for proton-pump inhibitors?",
     "back": "No. Reassess the indication. Severe erosive esophagitis and other high-risk indications can justify maintenance. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
     "page": 1320,
-    "anchor": "hl-u174",
+    "anchor": "hl-u171",
     "questionIds": [
       "mcq-13327a29535d18ffb684c32a"
     ],
@@ -1111,7 +1111,7 @@
     "front": "New arthralgia and possible serositis follow hydralazine exposure. Which drug-related syndrome fits?",
     "back": "Drug-induced lupus. The medication history and pattern of joint or serosal inflammation are clues. Antihistone antibodies are common with hydralazine-associated disease. Hazzard 8e, p. 1625.",
     "page": 1625,
-    "anchor": "hl-u862",
+    "anchor": "hl-u877",
     "questionIds": [
       "mcq-55806966640834d88ff96fbd"
     ],
@@ -1123,7 +1123,7 @@
     "front": "Which skeletal risk is associated with prolonged proton-pump inhibitor exposure?",
     "back": "Hip, wrist and spine fractures. The association is greater with higher dose or longer exposure, and the patient’s baseline osteoporosis risk also matters. Hazzard 8e, p. 1322.",
     "page": 1322,
-    "anchor": "hl-u226",
+    "anchor": "hl-u221",
     "questionIds": [
       "mcq-5148c45e20a14edc6b3c205b"
     ],
@@ -1135,7 +1135,7 @@
     "front": "Why ask about acid suppression in an older patient with infectious diarrhea?",
     "back": "Long-term acid suppression is associated with enteric infections, including C. difficile. Reduced gastric acidity changes an important barrier to ingested organisms. Hazzard 8e, p. 1323.",
     "page": 1323,
-    "anchor": "hl-u231",
+    "anchor": "hl-u226",
     "questionIds": [
       "mcq-5148c45e20a14edc6b3c205b"
     ],
@@ -1159,7 +1159,7 @@
     "front": "In animal feeding studies, which macronutrient balance commonly produced the longest survival?",
     "back": "Relatively low protein compared with other macronutrients. Diet composition changed lifespan even when total calorie intake alone could not explain the difference. Hazzard 8e, p. 6.",
     "page": 6,
-    "anchor": "hl-u132",
+    "anchor": "hl-u130",
     "questionIds": [
       "mcq-b50ef7b89d34aea2228e11f4"
     ]
@@ -1170,7 +1170,7 @@
     "front": "Why do methionine-restricted rodents challenge the idea that fewer calories always explain longer survival?",
     "back": "They could consume more calories per gram of lean mass than control animals and still live longer. Restricting one essential amino acid changed survival independently of a simple calorie deficit. Hazzard 8e, p. 7.",
     "page": 7,
-    "anchor": "hl-u163",
+    "anchor": "hl-u159",
     "questionIds": [
       "mcq-b50ef7b89d34aea2228e11f4"
     ]
@@ -1181,7 +1181,7 @@
     "front": "What distinguishes delayed aging in restricted rodents from prevention of one lethal disease?",
     "back": "Changes were delayed across dividing tissues, nondividing cells and extracellular structures. Protection across these different systems supports a shared effect on aging. Hazzard 8e, p. 4.",
     "page": 4,
-    "anchor": "hl-u101",
+    "anchor": "hl-u100",
     "questionIds": [
       "mcq-b50ef7b89d34aea2228e11f4"
     ]
@@ -1192,7 +1192,7 @@
     "front": "If dietary restriction improves blood pressure and lipids in people, has longer human lifespan been demonstrated?",
     "back": "No. Those are measured cardiovascular outcomes. Whether dietary restriction without malnutrition extends human lifespan remains uncertain. The rodent results do not justify protein restriction in an older patient. Hazzard 8e, p. 6.",
     "page": 6,
-    "anchor": "hl-u137",
+    "anchor": "hl-u135",
     "questionIds": [
       "mcq-b50ef7b89d34aea2228e11f4"
     ]
@@ -1203,7 +1203,7 @@
     "front": "Which three candidate gene regions were enriched among long-lived people in the studies described in the chapter?",
     "back": "FOXO3A, APOE (Apolipoprotein E) and SIRT3. KITLG was the exception among the exam choices. An association with longevity does not show that a variant slows aging. Hazzard 8e, p. 19.",
     "page": 19,
-    "anchor": "hl-u508",
+    "anchor": "hl-u483",
     "questionIds": [
       "mcq-f365a90a91b0e154885b1034"
     ]
@@ -1214,7 +1214,7 @@
     "front": "Which candidate longevity association replicated most consistently, and why might it influence lifespan?",
     "back": "APOE (Apolipoprotein E) variants replicated across multiple studies. Their effects on cardiovascular and Alzheimer disease risk can influence age at death. FOXO3A participates in insulin/IGF (insulin/insulin-like growth factor) signaling and SIRT3 regulates mitochondrial metabolism. Hazzard 8e, p. 19.",
     "page": 19,
-    "anchor": "hl-u513",
+    "anchor": "hl-u485",
     "questionIds": [
       "mcq-f365a90a91b0e154885b1034"
     ]
@@ -2745,7 +2745,7 @@
     "front": "Two weeks after losing her spouse, a woman feels intense yearning. Which demographic factor in this history is associated with more severe prolonged grief symptoms, and can prolonged grief disorder be diagnosed now?",
     "back": "Female sex is associated with higher prolonged-grief symptom burden at the population level. Intense yearning two weeks after a death is compatible with acute grief. DSM-5-TR requires at least 12 months after the loss in adults before diagnosing prolonged grief disorder. American Psychiatric Association, Prolonged Grief Disorder, diagnosis and risk factors. Hazzard 8e, p. 1024.",
     "page": 1024,
-    "anchor": "hl-u164",
+    "anchor": "hl-u178",
     "questionIds": [
       "mcq-5b7cd8474f47b3387f03b012"
     ],
@@ -5207,7 +5207,7 @@
     "id": "ch49-quantity-force-performance",
     "chapter": "49",
     "front": "Which bedside test estimates muscle quantity, and which tests instead measure force and whole-body performance?",
-    "back": "Bioelectrical impedance analysis (BIA (bioimpedance absorptiometry)) estimates lean tissue using a device- and population-specific equation. Grip dynamometry measures force, while SPPB (Short Physical Performance Battery) combines walking, balance and chair rises. The examination cites p. 732. The instruments are described on pp. 734–735.",
+    "back": "Bioelectrical impedance analysis (BIA) estimates lean tissue using a device- and population-specific equation. Grip dynamometry measures force, while SPPB (Short Physical Performance Battery) combines walking, balance and chair rises. The examination cites p. 732. The instruments are described on pp. 734–735.",
     "page": 735,
     "anchor": "exam-p735-mcq-a476927383fb7c173d729ef2",
     "questionIds": [

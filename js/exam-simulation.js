@@ -175,10 +175,15 @@ window.HazzardSimulation = (() => {
         for(const p of exp.querySelectorAll('p')){
           const text=p.textContent.trim();
           if(!/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0) \u00b7 /u.test(text)||p.querySelector('a[href]'))continue;
-          const a=document.createElement('a');
-          a.href=target.refLinkHref;a.className='mcq-ref-link';a.dataset.standaloneLink='1';
-          const span=document.createElement('span');span.className='mcq-ref-link-text';span.textContent=text;
-          a.append(span);p.classList.add('mcq-ref-bar');p.replaceChildren(a);
+          p.classList.add('mcq-ref-bar');
+          if(window.HazzardEvidence?.linkifyReferenceParagraph){
+            HazzardEvidence.linkifyReferenceParagraph(p,target.refLinkHref);
+          }else{
+            const a=document.createElement('a');
+            a.href=target.refLinkHref;a.className='mcq-ref-link';a.dataset.standaloneLink='1';
+            const span=document.createElement('span');span.className='mcq-ref-link-text';span.textContent=text;
+            a.append(span);p.replaceChildren(a);
+          }
         }
       }
       const sourceEl=host.querySelector('.mcq-source');
