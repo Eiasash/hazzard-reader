@@ -85,6 +85,7 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
     padding-inline:max(12px,calc((var(--vv-width,100vw) - 1040px)/2))!important;
   }
   #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
+  body #panel[open][data-primary=true] {padding-inline:0}
   #panel[open][data-primary=true]>[data-pane]:not([hidden]) {
     padding-inline:max(var(--gutter),calc((var(--vv-width,100vw) - 960px)/2));
   }

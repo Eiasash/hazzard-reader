@@ -22,7 +22,7 @@ Start with what changed over the last year. Ask whether weight loss was unintent
 
 **A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 4.6-m (15-foot) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, BMI helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
 
-Weight loss: **>4.5 kg (>10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>)
+Weight loss: **>4.5 kg (10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>)
 
 Weakness: grip strength lowest 20% (stratified by gender/BMI) (<a href="?chapter=42#p620">p620</a>)
 
@@ -142,7 +142,7 @@ Transplant: MELD (Model for End-Stage Liver Disease) predicts waitlist mortality
 
 - Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
 
-- Weight loss criterion: **>4.5 kg (>10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- Weight loss criterion: **>4.5 kg (10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
 - Weakness: grip strength in the lowest **20%** by gender and body mass index; slowness: walking time over **4.6 m (15 ft)** in the slowest **20%** by gender and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
