@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v378",
+      "date": "2026-12-01",
+      "changes": [
+        "Fixed Settings and Notebook squeezing into a narrow column on wide desktop screens."
+      ]
+    },
+    {
       "version": "v377",
       "date": "2026-12-01",
       "changes": [
