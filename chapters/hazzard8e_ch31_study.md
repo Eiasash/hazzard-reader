@@ -32,7 +32,7 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 ## Swallowing mechanics, localization and assessment
 
-**Physiology and reserve.** The tongue gathers a lubricated bolus and propels it posteriorly. Pharyngeal propulsion, airway closure and opening of the upper esophageal sphincter must then be coordinated with a brief pause in breathing. Healthy aging can slow closure and reduce maximum tongue pressure while sufficient pressure for an ordinary swallow is preserved. Acute stroke, frailty, delirium or a drying medication may use up that reserve. Functional warning signs include longer meals, retained food, dehydration, weight loss and recurrent chest infections (pp. 437–445).
+**Physiology and reserve.** The tongue gathers a lubricated bolus and propels it posteriorly. Pharyngeal propulsion, three redundant levels of sphincteric airway protection (aryepiglottic folds, false vocal folds, and the **true vocal folds** as the last line of defense), and opening of the upper esophageal sphincter must then be coordinated with a brief pause in breathing. Healthy aging can slow closure and reduce maximum tongue pressure while sufficient pressure for an ordinary swallow is preserved. Acute stroke (**50% to 75%** of acute stroke patients develop eating or swallowing problems), frailty, delirium, or a drying medication may use up that reserve, and dysphagia is reported in **55% to 86%** of older patients hospitalized for pneumonia. Functional warning signs include longer meals, retained food, dehydration, weight loss and recurrent chest infections (pp. 437–445).
 
 **Ask where the failure occurs.** Trouble starting a swallow, nasal regurgitation, pocketing or a wet voice points toward an oral or pharyngeal problem. Food hanging up behind the sternum suggests an esophageal cause. Intermittent solid-food symptoms can reflect a ring. Progressive difficulty with solids raises concern for stricture or malignancy. Trouble with both solids and liquids raises a motility disorder. Review oral health, dentures, alertness and medication effects, particularly anticholinergic dry mouth and antipsychotic motor effects (pp. 444–447).
 
@@ -40,7 +40,7 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 ## Compensation, exercise and drinking water
 
-**Match the adjustment to the deficit.** With unilateral pharyngeal weakness, turning the head toward the weaker side directs the bolus through the stronger side. A chin-down posture may help selected patients with delayed protection. Check the effect of the maneuver for that individual. A change in posture, bolus size or viscosity can work during the meal. A strengthening program aims to change underlying function over repeated sessions (pp. 449–450).
+**Match the adjustment to the deficit.** With unilateral pharyngeal weakness, turning the head toward the weaker side directs the bolus through the stronger side. A **45-degree chin tuck** slows bolus passage and may help selected patients with delayed airway protection. Check the effect of the maneuver for that individual. A change in posture, bolus size, or viscosity works during the meal, whereas rehabilitative strengthening programs aim to remodel underlying swallowing function—evidence-based protocols in older adults include systematic tongue strengthening (**8 weeks**), expiratory muscle strength training (**5 weeks**), and supine head-lift neck exercises (**6 weeks**) (pp. 449–450).
 
 **A safer test swallow is one outcome.** In Parkinson disease or dementia, honey-thick liquid reduced aspiration during testing more often than nectar-thick liquid or chin-down posture. The three-month comparison of chin-down posture with thickened liquids did not show a significant difference in pneumonia incidence. Ask whether a patient likes and drinks enough of the prescribed liquid. Free-water protocols couple intensive oral hygiene with plain water between meals while retaining thickened liquids during meals. Early studies involved selected ambulatory rehabilitation patients with intact cognition (p. 450).
 
@@ -58,19 +58,19 @@ Study summary of Chapter 31 - Disorders of Swallowing; the book and the full cha
 
 **Definition & risk**
 - Dysphagia is difficulty with oral preparation or movement from mouth through esophagus. Presbyphagia describes healthy age-associated changes, not inherently impaired swallowing (p437).
-- Prevalence is near **15%** in community-dwelling/independent groups and upward of **40%** in institutional populations (p437).
+- Prevalence is near **15%** in community-dwelling and independent older adults and upward of **40%** in institutional populations (p437).
 - Reduced reserve becomes clinically important with illness, frailty, altered cognition, medications, tubes or prolonged intubation (p442, p446).
 
 **Assessment**
 - Ask about liquid, solid and pill difficulty, pocketing, prolonged meals and weight loss; distinguish primary swallowing dysfunction from other causes of slow eating (p446).
 - Absence of cough does not exclude silent aspiration. Bedside findings may raise suspicion, but instrumental assessment is often needed (p448).
-- Modified barium swallow shows dynamic anatomy, physiology and bolus flow and permits trials of posture and food/fluid adaptations (p448).
+- Modified barium swallow shows dynamic anatomy, physiology, and bolus flow, and permits trials of posture as well as food and fluid adaptations (p448).
 - FEES is portable and repeatable and permits real food assessment; the swallow itself is briefly obscured by “white-out” (p449).
 - Combine speech-language pathology, dietary, medical and psychosocial input; align recommendations with the patient's goals (p447, p449).
 
 **Management**
 - Compensatory strategies alter bolus flow or environment; rehabilitation targets muscle or neural function. The approaches may be combined (p449).
-- In Parkinson disease/dementia trials, honey-thick fluids reduced immediate aspiration more than nectar-thick or chin-down strategies, but the trial found no significant difference in pneumonia incidence between chin-down and thickened fluids over **3 months** (p450; Robbins et al., PMID 18378947).
+- In trials of older adults with Parkinson disease or dementia, honey-thick fluids reduced immediate aspiration on instrumental testing more than nectar-thick fluids or chin-down posture, but there was no significant difference in pneumonia incidence between chin-down posture and thickened fluids over **3 months** (p450; Robbins et al., PMID 18378947).
 - Free-water protocols require oral care and careful selection; small studies in ambulatory, cognitively intact rehabilitation patients cannot establish safety for all older adults (p450).
 - Promote oral hygiene and review medication formulations and dysphagia-provoking drugs. Pills taken lying down or with too little fluid can damage the esophagus (p451).
 
@@ -89,6 +89,33 @@ Book images cited by past exams. Tap an image to zoom.
 ![Hazzard 8e, Table 31-5, p.446](hazzard8e_ch31_table31-5_p446.png)
 
 [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c)
+
+## AGS Choosing Wisely (2014): Feeding Tubes in Advanced Dementia — not from Hazzard
+
+*Not from Hazzard — Source: American Geriatrics Society (AGS). Choosing Wisely: Ten Things Physicians and Patients Should Question, Recommendation 1 (Items 1–5 released February 21, 2013; Items 6–10 released February 27, 2014).*
+
+### Core recommendation, comparative outcomes, and documented harms
+
+Recommendation **1** of the American Geriatrics Society *Choosing Wisely* list states: **"Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding"** (AGS 2013/2014, p. 1). The guiding principle is that **food is the preferred nutrient**.
+
+Evidence synthesized by the AGS (citing Finucane et al., JAMA 1999; Teno et al., JAGS 2011; Palecek et al., JAGS 2010 on comfort feeding only; and Hanson et al., JAGS 2011 on feeding decision aids) demonstrates that **careful hand-feeding** in patients with severe dementia is **at least as good as tube-feeding** across **four** core clinical outcomes (p. 1, p. 3):
+
+- **Death (survival)**
+- **Aspiration pneumonia**
+- **Functional status**
+- **Patient comfort**
+
+Rather than improving these outcomes, percutaneous tube-feeding in advanced dementia is documented to be associated with **three major harms** (p. 1):
+
+- **Agitation**
+- **Increased use of physical and chemical restraints**
+- **Worsening pressure ulcers**
+
+### Related nutritional guidance (Recommendation 8)
+
+In related Recommendation **8** (released **February 27, 2014**), the AGS advises clinicians to **avoid prescription appetite stimulants or high-calorie supplements** for anorexia or cachexia in older adults and instead **optimize social supports, provide feeding assistance, and clarify patient goals and expectations** (p. 2). High-calorie supplements increase weight without proven benefit for quality of life, mood, functional status, or survival. **Megestrol acetate** yields minimal weight gain with no improvement in quality of life or survival while increasing thrombotic events, fluid retention, and mortality—among patients taking megestrol acetate, **1 in 12** gains weight while **1 in 23** dies—and both megestrol acetate and cyproheptadine appear on the AGS Beers Criteria to avoid. **Mirtazapine** may increase appetite and weight when treating depression, but lacks evidence for weight gain in the absence of depression (p. 2).
+
+Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
 
 ## Exam questions
 

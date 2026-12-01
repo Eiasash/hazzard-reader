@@ -7,7 +7,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 ## Summary
 
 **Separate the concepts**
-- Social determinants are conditions of daily life: education, economic stability, health-care access, neighborhood/environment and social/community context (p95-96).
+- Social determinants are conditions of daily life: education, economic stability, health-care access, neighborhood and built environment, and social and community context (p95–96).
 - Health disparities are differences in outcomes driven by unjust or inequitable conditions. Health equity is an ongoing pursuit of optimal health for all, centering historically disenfranchised people (p97-98).
 - Identity itself does not create disparities. Race is a social construct, not a biologic category; structural forces and discrimination shape exposure and opportunity (p98).
 - Intersectionality considers overlapping identities and systems of disadvantage; avoid treating any group as homogeneous (p98, p100).
@@ -22,7 +22,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 - Invite discussion of discrimination and prior care experiences; also recognize coping strategies, strengths and health-promoting behaviors (p101-102).
 - Use the patient's terms and pronouns, accessible communication and appropriate language services. Cultural knowledge should not become stereotyping (p100, p102).
 - Include family, friends and supports chosen by the patient; avoid restrictive definitions of family or imposing clinician preferences (p102).
-- Organizational/policy approaches include workforce diversity, integrated health and community services, expanded funding, implicit bias/antiracist/cultural competency training, and structured local screening and follow-up (p102-103).
+- Organizational and policy approaches include workforce diversity, integrated health and community services, expanded funding, training in implicit bias, antiracism, and cultural competency, and structured local screening and follow-up (p102–103).
 - Community services may meet nutritional, housing, counseling, safety and financial needs, but availability, quality and access vary; check actual local resources before referral (p104).
 - Avoid assumptions about marital status or chosen supports when addressing sensitive decisions such as driving cessation; ask whom the patient wants involved and connect safety recommendations with practical transport support (p104-105).
 

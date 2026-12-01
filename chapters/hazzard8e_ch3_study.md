@@ -58,8 +58,8 @@ Resolution requires dying neutrophils to be cleared by macrophages. In the human
 - Inflammaging involves raised inflammatory mediators and associations with mortality and age-related illness; associations do not prove that every mediator is a causal treatment target (p47, p50).
 
 **Adaptive immunity**
-- Antigen-receptor rearrangement creates diverse B/T repertoires; antigen selection supports specificity and memory (p52-54, p58).
-- Thymic involution reduces new T-cell output. Fewer naive cells, repertoire contraction and accumulated differentiated/memory cells impair responses to new challenges (p55-57).
+- Antigen-receptor rearrangement creates diverse B-cell and T-cell repertoires, and antigen selection supports specificity and memory (p52–54, p58).
+- Thymic involution reduces new T-cell output. Fewer naive cells, repertoire contraction, and accumulated differentiated and memory cells impair responses to new challenges (p55–57).
 - Human marrow B-cell production appears generally preserved, unlike prominent mouse changes; circulating B-cell numbers, antibody responses and repertoire diversity decline (p58-59).
 
 **Vaccines and investigational approaches in the book**

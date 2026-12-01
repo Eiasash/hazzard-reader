@@ -47,7 +47,7 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 
 **Reserve can fall before resting counts do.** Most blood production at rest comes from downstream progenitors. Quiescent hematopoietic stem cells provide reserve when demand rises. Reduced repopulating capacity can become apparent after hemorrhage, infection or inflammation. Even mild anemia in an older person is associated with falls, lower physical performance, poorer cognition and more hospitalizations. In cohorts that excluded iron deficiency, elevated creatinine, and elevated ESR or CRP, mean hemoglobin remained unchanged across age groups regardless of gender or race (pp. 1473–1474, 1479–1480).
 
-**Clones and lineage choice.** A mutation that gives one stem cell a growth advantage produces a clone. Clonal hematopoiesis of indeterminate potential (CHIP) becomes more common with age and raises relative risk of a myeloid malignancy, yet the majority of CHIP does not evolve into MDS (myelodysplastic syndrome) or AML (acute myeloid leukemia). DNMT3A, TET2 and ASXL1 are frequent drivers. The aging stem-cell pool also favors myeloid output. Greater myeloid representation does not ensure normal myeloid function. Fewer lymphoid progenitors and fewer B cells and naïve T cells limit responses to new infections and immunization (pp. 1474–1476, Figures 94-1 and 94-2).
+**Clones and lineage choice.** A mutation that gives one stem cell a growth advantage produces a clone. Clonal hematopoiesis of indeterminate potential (CHIP) rises in prevalence with age—reaching **15%** in the **70s** and **20%** in the **90s**—and confers a **10-fold** increased relative risk of myeloid malignancies, yet the majority of CHIP does not evolve into MDS (myelodysplastic syndrome) or AML (acute myeloid leukemia). DNMT3A, TET2 and ASXL1 are frequent drivers. The aging stem-cell pool also favors myeloid output. Greater myeloid representation does not ensure normal myeloid function. Fewer lymphoid progenitors and fewer B cells and naïve T cells limit responses to new infections and immunization; about **25%** of older adults have baseline lymphopenia, which is an independent risk factor for mortality (pp. 1474–1476, Figures 94-1 and 94-2).
 
 **Changes inside the stem cell.** Mutations accumulate in long-lived stem cells despite ongoing DNA repair. Altered DNA methylation and histone marks change which genes are expressed. Mitochondrial dysfunction and reactive oxygen species can damage these cells. Noncanonical Wnt5a–Cdc42 signaling contributes to loss of cell polarity. Reversal of some aging features in experimental models suggests a component that can be modified. These experiments do not provide a treatment for anemia in patients (pp. 1476–1478, Figures 94-3 and 94-4).
 
@@ -65,19 +65,19 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 
 **Hematopoietic aging**
 - Aging brings impaired stem-cell function, greater clonal hematopoiesis and myeloid skewing with reduced lymphopoiesis; stress responses and immunity deteriorate (p1473).
-- Intrinsic DNA/epigenetic/metabolic changes interact with the aging marrow niche and chronic inflammation (p1476–1479).
+- Intrinsic DNA, epigenetic, and metabolic changes interact with the aging marrow niche and chronic inflammation (p1476–1479).
 - Defective stress-induced hematopoiesis may be inapparent at baseline; anemia should prompt investigation for underlying disease (p1479–1480).
 
 **Definition & causes**
 - WHO thresholds used here are hemoglobin below **13 g/dL** in men and **12 g/dL** in women (p1479).
 - Anemia affects over **10%** of community-dwelling adults at least **65**, and over **20%** at least **85**; even mild anemia is associated with adverse outcomes (p1479).
-- Consider iron deficiency, inflammation, kidney disease, folate/cobalamin deficiency, myelodysplasia and other hematologic malignancy (p1480).
+- Major causes of anemia across studies include iron deficiency (**12% to 20%**), anemia of chronic inflammation (**6% to 20%**), myelodysplastic syndrome (**9% to 16%**), chronic kidney disease (**4% to 8%**), folate or vitamin B12 deficiency (**0% to 14%**), and other hematologic malignancy (**0% to 2%**) (p1480).
 - Unexplained anemia accounts for **34–44%** in different studies, but more extensive work-up can reveal causes such as insufficient erythropoietin production (p1480).
 
 **Assessment**
-- Initial tests include CBC/differential, reticulocytes, ferritin/iron studies, creatinine, cobalamin, red-cell folate, thyroid and liver tests (p1480).
-- If unrevealing, selectively assess erythropoietin, copper, zinc, inflammatory/hemolysis markers and serum electrophoresis (p1480).
-- Suspected marrow malignancy requires marrow aspiration/biopsy to assess disorders such as myelodysplasia or leukemia (p1480).
+- Initial tests include a complete blood count with differential, reticulocyte count, ferritin and iron studies, creatinine, vitamin B12, red-cell folate, and thyroid and liver function tests (p1480).
+- If initial testing is unrevealing, selectively assess erythropoietin, copper, zinc, inflammatory and hemolysis markers (C-reactive protein, lactate dehydrogenase, and haptoglobin), and serum electrophoresis (p1480).
+- Suspected marrow malignancy requires bone marrow aspiration and biopsy to evaluate for disorders such as myelodysplasia or leukemia (p1480).
 
 **Management & drugs**
 - Oral iron is usually sufficient for iron deficiency. The chapter favors alternate-day dosing because iron-induced hepcidin can inhibit next-day absorption (p1480).

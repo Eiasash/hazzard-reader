@@ -8,28 +8,28 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 
 <span data-exam-page="993"></span>
 
-- Mixed pathology (AD [Alzheimer disease] + vascular + FTLD [frontotemporal lobar degeneration] + Lewy body in one brain) is common with advancing age (p981).
-- **~30% of Parkinson disease (PD) patients develop dementia**; unlike AD, motor symptoms generally predate dementia by many years (p981).
-- Early recurrent falls as a presenting symptom → suspect **PSP (progressive supranuclear palsy)**, vascular dementia, or PD (p981).
-- Prominent early behavior/personality change in the relative absence of amnestic symptoms → suspect **FTD (frontotemporal dementia)** (p982).
-- Vertical gaze abnormality + **preserved oculocephalic reflex** + falls/dysphagia → suggests PSP (p982).
-- Possible bvFTD (behavioral variant frontotemporal dementia) needs **3 of 6** symptoms (early disinhibition, apathy, loss of sympathy/empathy, repetitive motor behaviors, hyperorality, frontal executive deficit with relative visuospatial sparing) (p982).
-- Underlying pathology groups the syndromes: **alpha-synuclein** unites DLB (dementia with Lewy bodies), PDD (Parkinson disease dementia), and MSA (multiple system atrophy); **tau** predominates in PSP, CBD (corticobasal degeneration), and nfvPPA (nonfluent variant primary progressive aphasia); **TDP-43 (TAR DNA binding protein 43)** in svPPA (semantic variant primary progressive aphasia); **tau or TDP-43** (less commonly FUS [fused in sarcoma]) in bvFTD; **amyloid β + tau** in AD and lvPPA (logopenic variety of primary progressive aphasia) (p987; Table 63-5, p993).
+- Mixed pathology—combining Alzheimer disease, vascular disease, frontotemporal lobar degeneration (FTLD), and Lewy body disease in the same brain—is common with advancing age (p981).
+- **About 30% of patients with Parkinson disease (PD) develop dementia**, and unlike Alzheimer disease, motor symptoms generally predate dementia by many years (p981).
+- When early recurrent falls are the presenting symptom, suspect **progressive supranuclear palsy (PSP)**, vascular dementia, or Parkinson disease (p981).
+- Prominent early behavioral or personality change with relatively little memory loss points toward **frontotemporal dementia (FTD)** (p982).
+- A vertical gaze abnormality combined with a **preserved oculocephalic reflex**, falls, and dysphagia suggests PSP (p982).
+- Possible behavioral variant frontotemporal dementia (bvFTD) requires **3 of 6** symptoms: early disinhibition, apathy, loss of sympathy or empathy, repetitive motor behaviors, hyperorality, and frontal executive deficits with relative visuospatial sparing (p982).
+- Underlying pathology groups these syndromes into distinct families: **alpha-synuclein** unites dementia with Lewy bodies (DLB), Parkinson disease dementia (PDD), and multiple system atrophy (MSA). **Tau** predominates in PSP, corticobasal degeneration (CBD), and nonfluent variant primary progressive aphasia (nfvPPA), while **TDP-43 (TAR DNA binding protein 43)** predominates in semantic variant primary progressive aphasia (svPPA). Behavioral variant FTD involves **tau or TDP-43** (less commonly FUS [fused in sarcoma]), and **amyloid beta plus tau** underlies Alzheimer disease and logopenic variant primary progressive aphasia (lvPPA) (p987; Table 63-5, p993).
 
 ## Dementia with Lewy Bodies (DLB)
 
 <span data-exam-page="984"></span>
 
 - Core tetrad (prose): fluctuating cognition, spontaneous parkinsonism, RBD (REM [rapid eye movement] sleep behavior disorder), recurrent visual hallucinations (p983).
-- **Mean onset 75y (range 50–80y)**, slight male predominance (p983).
-- **MMSE can swing up to 50% day-to-day** with fluctuation (p983).
-- **RBD in 85% of DLB** vs **15% PD** vs **60% MSA** — RBD is a core diagnostic feature (p983).
-- **Depression in up to 40%**; **visual hallucinations, misperceptions or (less often) delusional misidentification in ~2/3**; **parkinsonism eventually in up to 70%** (p983).
+- Mean age at onset is **75 years** (range **50 to 80 years**), with a slight male predominance (p983).
+- Cognitive fluctuation can cause Mini-Mental State Examination (MMSE) scores to **swing by up to 50% from day to day** (p983).
+- REM sleep behavior disorder (RBD) occurs in **85%** of patients with DLB, compared with **15%** of patients with Parkinson disease and **60%** of patients with MSA; the prose counts RBD as a core diagnostic feature (p983).
+- **Depression** occurs in up to **40%** of DLB patients, **visual hallucinations, misperceptions, or (less often) delusional misidentification** occur in about **two-thirds**, and **spontaneous parkinsonism** eventually develops in up to **70%** (p983).
 - **Probable DLB:** p984 gives two core features or one core plus one **supportive** feature in the prose. Table 63-3 gives two core features or one core plus at least one **suggestive** feature. The prose includes REM sleep behavior disorder among core features, whereas the table lists it as suggestive (p984).
   > Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT [dopamine transporter] uptake on SPECT [single-photon emission computed tomography]/PET, abnormal MIBG [metaiodobenzylguanidine] scintigraphy, or PSG-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
-- Table 63-3 **supportive features**: repeated falls; transient, unexplained loss of consciousness; severe autonomic dysfunction; systematized delusions; depression; hallucinations in nonvisual modalities; relative preservation of medial temporal lobe structures on CT/MRI; generalized low uptake on SPECT/PET with reduced occipital activity; abnormal MIBG scintigraphy; prominent slow wave activity on EEG with temporal lobe transient sharp waves (Table 63-3, p984).
-- **MMSE decline −4 to −5 pts/yr** is common vs **3 pts/yr typical in AD** — often faster course than AD (p984).
-- In postmortem-confirmed DLB cases, **mean survival ~10y**, disability progressing **~10%/yr** (p983).
+- Table 63-3 lists **supportive features** of DLB: repeated falls, transient unexplained loss of consciousness, severe autonomic dysfunction, systematized delusions, depression, hallucinations in nonvisual modalities, relative preservation of medial temporal lobe structures on CT or MRI, generalized low uptake on SPECT or PET with reduced occipital activity, abnormal MIBG scintigraphy, and prominent slow-wave activity on EEG with temporal lobe transient sharp waves (Table 63-3, p984).
+- The clinical course is often faster than in Alzheimer disease: an **MMSE drop of 4 to 5 points per year** is common in DLB compared with **3 points per year** typical in Alzheimer disease (p984).
+- In postmortem-confirmed DLB cases, **mean survival is approximately 10 years**, with disability progressing by **approximately 10% per year** (p983).
 - **One-year rule in the text:** p984 says the research criteria require cognitive symptoms that “predate parkinsonism by 12 months.” The chapter calls the temporal distinction arbitrary and difficult to apply (pp984–985). Ch 57, p870, describes DLB when dementia precedes or occurs within one year of motor onset, and PDD when dementia develops after a year of established motor PD.
   > Current practice (not the book): DLB is diagnosed when dementia occurs before or concurrently with parkinsonism; the 1-year rule between onset of dementia and parkinsonism is kept for research DLB-vs-PDD distinction — DLB Consortium (McKeith et al.), 2017.
 - Robust cholinesterase-inhibitor response (often better than AD, especially hallucinations); often neuroleptic sensitivity (pp983–984).
@@ -40,96 +40,96 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 
 - Distinguished from DLB primarily by timing: dementia typically arises **years-to-decades after** established motor PD (p984).
 - Ch63 describes functionally impairing cognitive symptoms in **about one-third of older people with PD**. Ch61 reports **about 50% developing dementia within 10 years** of diagnosis (p942). The outcomes and follow-up differ (p985).
-- Possible predictors: older age at motor onset, bradykinesia/non-tremor phenotype, bilateral onset, declining levodopa response, depression, visual hallucinations (p985).
+- Possible predictors of PDD include older age at motor onset, a bradykinesia or non-tremor phenotype, bilateral motor onset, declining levodopa response, depression, and visual hallucinations (p985).
 - DLB typically declines faster than PDD (p985).
 
 ## Multiple System Atrophy (MSA)
 
 <span data-exam-ids="mcq-09dd973c12abe37ee635c2e7 mcq-300e85c3df241e45f364fa87" data-exam-read-page="985"></span>
 
-- **Death within 6–10y; 10-yr survival ~40%** (p985).
+- MSA typically leads to **death within 6 to 10 years**, with an estimated **10-year survival of about 40%** (p985).
 - In older epidemiologic studies MSA **incidence** was about 0.6 per 100,000 person-years, and **prevalence** was 1.86–4.9 per 100,000 people. The chapter reports incidence rising to 6 per 100,000 person-years after age 50, mean onset at 54 years and an approximately 3:1 male predominance (p985).
-- Subtypes: **MSA-P (parkinsonism) ~80%**, **MSA-C (cerebellar) ~20%**; orthostatic-predominant subtype → worse survival (p985).
+- Approximately **80%** of cases present as the parkinsonian subtype (**MSA-P**) and **20%** as the cerebellar subtype (**MSA-C**); the orthostatic-predominant subtype carries worse survival (p985).
 - Diagnostic criteria for the orthostatic component of MSA require a **30 mm Hg systolic drop**, though in practice a **20 mm Hg systolic or 10 mm Hg diastolic drop** without appropriate heart-rate increase is considered significant (p986).
   > Current practice (not the book): In the 2022 MDS (Movement Disorder Society) criteria, neurogenic orthostatic hypotension is a **systolic fall ≥20 mm Hg**, usually accompanied by a **diastolic fall ≥10 mm Hg**, with a blunted heart-rate response. The time window is 3 minutes for clinically established MSA and up to 10 minutes for clinically probable MSA. [Movement Disorder Society MSA criteria, 2022](https://doi.org/10.1002/mds.29005).
-- Suspect an alternative diagnosis if onset **<age 30** or family history present (p986).
-- Sleep complaints: **fragmentation 53%, early waking 33%, insomnia 20%**; RBD up to 60% (p986). Stridor → worse survival/sudden-death risk (p986).
-- MRI: putaminal atrophy/hypointensity; nonspecific **"hot cross bun" sign** in pons (p986).
-- **~1/3 respond to levodopa** in early stages (p986).
+- Suspect an alternative diagnosis if onset occurs **before age 30** or if a family history is present (p986).
+- Common sleep complaints in MSA include **sleep fragmentation in 53%**, **early waking in 33%**, **insomnia in 20%**, and **REM sleep behavior disorder in up to 60%**; nocturnal stridor is associated with decreased survival and sudden-death risk (p986).
+- Brain MRI can show putaminal atrophy or hypointensity and the nonspecific **"hot cross bun" sign** in the pons (p986).
+- **About one-third** of patients with MSA respond to levodopa in the early stages (p986).
 
 ## FTLD spectrum (bvFTD, PPA variants, Pick disease)
-- Focal frontal/anterior-temporal atrophy; brain as light as **750 g** at autopsy (p986).
-- In most centers, **bvFTD accounts for >50%** of FTD cases; pathology **~50% tau, ~50% TDP-43, <10% FUS** (p987).
-- **bvFTD mean onset mid-50s** (p989); depression uncommon (unlike AD) (p989).
+- FTLD causes focal frontal and anterior-temporal atrophy, with brain weight as low as **750 g** at autopsy (p986).
+- In most centers, **bvFTD accounts for more than 50%** of FTD cases; underlying pathology is **nearly half tau**, **a similar proportion TDP-43**, and **less than 10% FUS** (p987).
+- Behavioral variant FTD has a **mean onset in the mid-50s**, and depression is uncommon compared with Alzheimer disease (p989).
 - bvFTD neuropsychological testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory; consequently, the **MMSE score can be quite high** even among patients with marked functional disability. BvFTD patients also display problems with set-shifting, concept formation and abstract reasoning (p989).
-- Both SPECT and FDG-PET (fluorodeoxyglucose positron emission tomography) demonstrate **bilateral frontal hypometabolism/hypoperfusion** in FTD; PET has FDA approval to differentiate FTD from AD (p989).
+- Both SPECT and FDG-PET (fluorodeoxyglucose positron emission tomography) show **bilateral frontal hypometabolism or hypoperfusion** in FTD, and FDG-PET is FDA-approved to differentiate FTD from Alzheimer disease (p989).
 - **Primary progressive aphasia (PPA):** insidious, progressive language impairment is the dominant early deficit and the main initial limitation on daily activities. The book describes an older two-year isolated-language criterion (p987).
   > Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA. [Gorno-Tempini et al., 2011, Table 1](https://pubmed.ncbi.nlm.nih.gov/21325651/).
-  - **nfvPPA**: apraxic/agrammatic speech, preserved single-word comprehension; left-dominant atrophy (inferior frontal/insula/caudate); **~20% TDP pathology (usually TDP-43 type A)** at autopsy, most show tau (CBD > PSP > Pick) (p988).
-  - **svPPA**: fluent but semantically empty speech, surface dyslexia; begins in amygdala/anterior temporal lobe; most behaviorally prominent PPA; often **TDP-43 type C**-positive, tau-negative inclusions at autopsy (p988).
-  - Logopenic PPA = usually an **AD** language presentation; may respond to cholinesterase inhibitors if imaging or other biomarkers confirm AD etiology (p987-988).
-- **Pick disease**: pathologic dx, found in ~**20%** of clinical bvFTD-pattern cases; Pick disease usually 3R-tau; dentate gyrus heavily involved (can be spared in AD) (p989–990).
-- Genetics: **MAPT (microtubule-associated protein tau)** mutation → FTDP-17 (FTD associated with Parkinson disease), **mean onset ~52y** (p990). **GRN (progranulin)** mutation → **up to 11% of sporadic / 25% of familial** FTD; **~10% of carriers remain asymptomatic past age 70**; **>10% show autoimmunity** (p990). **C9orf72** hexanucleotide expansion = the major cause of familial FTD/ALS/FTD-ALS (p990).
+  - **Nonfluent variant PPA (nfvPPA):** features apraxic, agrammatic speech with preserved single-word comprehension and left-dominant atrophy of the inferior frontal cortex, insula, and caudate. At autopsy, **about 20%** show **TDP-43 pathology (usually type A)**, while most show tau pathology (CBD most commonly, followed by PSP and Pick disease) (p988).
+  - **Semantic variant PPA (svPPA):** features fluent but semantically empty speech and surface dyslexia, begins in the amygdala and anterior temporal lobe, is the most behaviorally prominent PPA variant, and often shows **TDP-43 type C–positive**, tau-negative inclusions at autopsy (p988).
+  - **Logopenic variant PPA (lvPPA):** usually represents an **Alzheimer disease** language presentation and may respond to cholinesterase inhibitors when imaging or other biomarkers confirm Alzheimer pathology (pp987–988).
+- **Pick disease** is a pathologic diagnosis found in approximately **20%** of clinical bvFTD cases; it is usually a **3R-tau** pathology that heavily involves the dentate gyrus, a region that can be spared in Alzheimer disease (pp989–990).
+- Major genetic causes of FTD include **MAPT (microtubule-associated protein tau)** mutations causing FTDP-17 (FTD with parkinsonism) with a **mean onset of about 52 years**; **GRN (progranulin)** mutations accounting for **up to 11%** of sporadic FTD and **25%** of familial FTD (with **about 10%** of carriers remaining asymptomatic past age 70 and **more than 10%** showing autoimmunity); and **C9orf72** hexanucleotide repeat expansions, which are the major cause of familial FTD, ALS, and FTD-ALS (p990).
 
 <span data-exam-page="991"></span>
 
-- Treatment: symptomatic only — SSRIs may benefit behavioral symptoms/carbohydrate cravings/compulsions; atypical neuroleptics can be considered if delusions are problematic; **no theoretical basis for cholinesterase inhibitors** (may worsen agitation) (p991).
+- Treatment is symptomatic only: SSRIs may help behavioral symptoms, carbohydrate cravings, and compulsions, and atypical antipsychotics can be considered for problematic delusions, whereas there is **no theoretical basis for cholinesterase inhibitors**, which may worsen agitation (p991).
 
 ## Amyotrophic Lateral Sclerosis (ALS)
-- **Incidence 1–2/100,000/yr; ~5,000 new cases/yr in the United States; nearly 2:1 M:F** (p991).
-- **Bulbar onset in ~25%** (more common in older patients); **pseudobulbar affect in up to 45%** (p991).
-- Mixed upper + lower motor neuron signs; EMG (electromyography) is diagnostic (p991).
+- ALS has an incidence of **1 to 2 per 100,000 people per year** (approximately **5,000** new cases annually in the United States), with a nearly **2:1** male-to-female predominance (p991).
+- **Bulbar onset occurs in about 25%** of ALS cases (more commonly in older patients), and **pseudobulbar affect occurs in up to 45%** (p991).
+- Examination shows mixed upper and lower motor neuron signs, and electromyography (EMG) is diagnostic (p991).
   > Current practice (not the book): ALS diagnosis requires progressive motor impairment, upper and lower motor neuron involvement in the required distribution (or lower motor neuron involvement in at least two body regions), and exclusion of another cause. EMG documents lower motor neuron involvement and helps assess alternatives. [Gold Coast diagnostic criteria, 2020](https://doi.org/10.1016/j.clinph.2020.04.005).
-- **Only 50% survival at 3 years**; aspiration/respiratory failure is the leading cause of death (p991).
-- TDP-43 inclusions link ALS and FTLD: **~15% of FTLD patients develop ALS**; **~50% of ALS patients develop FTLD-type cognitive/behavioral symptoms** (p991).
+- **Only 50%** of patients with ALS survive at **3 years**, and aspiration or respiratory failure is the leading cause of death (p991).
+- Shared TDP-43 inclusions link ALS and FTLD: **about 15%** of FTLD patients develop ALS, and **about 50%** of ALS patients develop FTLD-type cognitive or behavioral symptoms (p991).
 
 ## Corticobasal Degeneration (CBD)
-- **Mean onset mid-60s**; asymmetric parkinsonism + apraxia + cortical sensory loss ± alien limb (pp991–992).
-- Tauopathy sharing a pathology spectrum with FTD/PSP; unlike Pick disease, ballooned neurons are extensive (primary sensory and motor regions); Pick bodies absent (p992).
-- Symptomatic treatment only; levodopa helps a minority; **no theoretical basis for cholinesterase inhibitors** (p992).
+- Corticobasal degeneration has a **mean onset in the mid-60s** and presents with asymmetric parkinsonism, apraxia, cortical sensory loss, and sometimes an alien limb (pp991–992).
+- CBD is a tauopathy sharing a pathologic spectrum with FTD and PSP; unlike Pick disease, ballooned neurons are extensive in primary sensory and motor regions and Pick bodies are absent (p992).
+- Treatment is symptomatic only: levodopa helps only a minority of patients, and there is **no theoretical basis for cholinesterase inhibitors** (p992).
 
 ## Progressive Supranuclear Palsy (PSP)
 
 <span data-exam-page="992"></span>
 
-- **Prevalence 1/100,000 overall**, rising to **7/100,000 after age 55** (p992).
+- Prevalence is **1 per 100,000** overall, rising to **7 per 100,000** after age **55** (p992).
 - **Falls were the first symptom in 60% in the initial descriptions of PSP**; downward vertical gaze palsy is more specific than upward (mild vertical gaze limitation is normal with aging), with **oculocephalic reflex preserved early in disease** (p992).
-- **Dysphagia in 46% within the first 5 years**; **bradykinesia in only ~25%** of autopsy-confirmed cases (p992).
-- **Survival 6–10y** from diagnosis; levodopa helps some patients but efficacy wanes (p992).
+- **Dysphagia develops in 46%** of PSP patients within the first **5 years**, whereas **bradykinesia** occurs in only **about 25%** of autopsy-confirmed cases (p992).
+- **Survival is 6 to 10 years** from diagnosis; levodopa helps some patients initially, but its efficacy wanes (p992).
 - Eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy is critical for diagnosis. Square wave jerks and both latency and hypometria of eye movements are often seen, typically greater with command (saccadic movements) than pursuit; decreased blink rate and furrowed brow may be noticed (p992).
 - Table 63-5: PSP history buzz words are early falls, impaired vertical gaze and axial rigidity; typical imaging is dorsal midbrain atrophy with a dilated third ventricle, the "hummingbird sign" (p993).
 
 ## Spinocerebellar Ataxia (SCA)
-- Heterogeneous, mostly autosomal-dominant trinucleotide-repeat expansions; numbered by discovery order; variable penetrance (p992).
+- Spinocerebellar ataxias are heterogeneous, mostly autosomal-dominant trinucleotide-repeat expansion disorders numbered by order of discovery with variable penetrance; genetic testing identifies **40% to 60%** of familial cases and **less than 25%** of sporadic cases (pp992–993).
 
-## Seizures/epilepsy in older adults
-- New cortical (lobar) hemorrhage → think **cerebral amyloid angiopathy (CAA)**, not hypertension (hypertensive hemorrhages are typically deep) (p994).
-- Metastatic tumors (lung, breast, kidney, colon/rectum, melanoma) are a more common cause of new seizures in older adults than primary brain tumors (p994).
-- **Epilepsy prevalence in AD: 10–22%**; typically complex partial (mesial temporal) seizures — déjà vu, olfactory aura, speech arrest; can occur even with mild or pre-dementia cognitive symptoms (p994).
-- Suitable AEDs (antiepileptic drugs) in older adults (book: "include but are not limited to"; chosen for fewer side effects/interactions): **lamotrigine, levetiracetam, lacosamide, oxcarbazepine** (p994).
+## Seizures and epilepsy in older adults
+- A new cortical (lobar) hemorrhage points to **cerebral amyloid angiopathy (CAA)** rather than hypertension, which typically causes deep hemorrhages; acute post-stroke seizures are generally hemorrhagic, whereas chronic seizures follow both hemorrhagic and ischemic strokes, and autoimmune or paraneoplastic encephalitis causes subacute cognitive or behavioral decline with seizures (pp993–994).
+- Metastatic tumors—most often from lung, breast, kidney, colon, rectum, or melanoma—are a more common cause of new seizures in older adults than primary brain tumors (p994).
+- **Epilepsy affects 10% to 22%** of patients with Alzheimer disease across studies. Seizures are typically complex partial (mesial temporal) events—such as déjà vu, olfactory aura, or speech arrest—and can occur even with mild or pre-dementia cognitive symptoms (p994).
+- Suitable antiepileptic drugs in older adults—chosen for fewer side effects and drug interactions (described by the book as "include but are not limited to")—are **lamotrigine, levetiracetam, lacosamide, and oxcarbazepine** (p994).
   > Current practice (not the book): Oxcarbazepine may cause SIADH (syndrome of inappropriate ADH secretion) or hyponatremia. In older adults check sodium when starting or changing the dose, especially if other medicines also lower sodium. [AGS (American Geriatrics Society) Beers Criteria, Table 4, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
 ## Traumatic Brain Injury (TBI)
 
 <span data-exam-ids="mcq-14a74b272deb47e84ad4ed44" data-exam-read-page="995"></span>
 
-- Penetrating TBI → highest morbidity/mortality; **post-traumatic epilepsy risk >50%** (p994).
+- Penetrating traumatic brain injury carries the highest morbidity and mortality and a **greater than 50%** risk of post-traumatic epilepsy (p994).
 - Falls are the leading cause of nonpenetrating TBI in older adults; subdural hematoma is a common fall complication and can present as subacute cognitive decline (p994).
-- **GCS (Glasgow Coma Scale): mild 13–15, moderate 9–12, severe <9** (p994).
-- Concussion/mild TBI definition: **LOC (loss of consciousness) <30 min**, **PTA (posttraumatic amnesia) <24h** (p994), with an **initial GCS of 13–15** (p995).
-- **Postconcussive syndrome occurs in 30–80%**; headache, dizziness/vertigo, insomnia, irritability, impaired memory/cognition — usually resolves over months but can persist indefinitely (p995).
+- On the **Glasgow Coma Scale (GCS)**, mild injury is scored **13 to 15**, moderate is **9 to 12**, and severe is **below 9** (p994).
+- Mild traumatic brain injury (concussion) is defined by **loss of consciousness lasting less than 30 minutes**, **posttraumatic amnesia lasting less than 24 hours** (p994), and an **initial GCS of 13 to 15** (p995).
+- **Postconcussive syndrome occurs in 30% to 80%** of patients, causing headache, dizziness or vertigo, insomnia, irritability, and impaired memory or cognition; symptoms usually resolve over months but can persist indefinitely (p995).
 - Behavioral symptoms include irritability, anxiety, depression and even subtle personality change. The book states that the severity of injury does not directly correlate with the development of postconcussive syndrome; treatment is supportive (p995).
 
 ## Key drugs mentioned (no specific mg doses are given in this chapter)
-- Patients with DLB should be offered a trial of a **cholinesterase inhibitor** (often better response than AD, esp. hallucinations); **no theoretical basis for use** in bvFTD/CBD, may worsen agitation (p984, p991–992).
-- **Levodopa** — can be used if indicated for parkinsonism in DLB (once hallucinations/fluctuation are controlled), ~1/3 of MSA patients, and some PSP/CBD patients, but efficacy is limited/wanes (p984, p986, p992).
-- **Atypical neuroleptics** — bvFTD delusions if problematic; use with caution/avoid in DLB (neuroleptic sensitivity) (p984, p991).
-- **SSRIs** — bvFTD behavioral symptoms (cravings, compulsions) (p991).
-- **Melatonin / low-dose clonazepam** — RBD in DLB/MSA (p984, p986).
-- **Riluzole** (FDA-approved) — ALS: extends survival, delays need for ventilation (p991).
+- Patients with DLB should be offered a trial of a **cholinesterase inhibitor**, which often yields a better response than in Alzheimer disease (especially for hallucinations); by contrast, there is **no theoretical basis for cholinesterase inhibitors** in bvFTD or CBD, where they may worsen agitation (p984, pp991–992).
+- **Levodopa** can be used when indicated for parkinsonism in DLB (once hallucinations and fluctuations are controlled), in about **one-third** of MSA patients, and in some patients with PSP or CBD, though efficacy is limited and wanes over time (p984, p986, p992).
+- **Atypical antipsychotics** can be considered for problematic delusions in bvFTD, but must be avoided or used with extreme caution in DLB because of severe neuroleptic sensitivity (p984, p991).
+- **SSRIs** may help behavioral symptoms in bvFTD, including carbohydrate cravings and compulsions (p991).
+- **Melatonin or low-dose clonazepam** can be used for REM sleep behavior disorder in DLB and MSA (p984, p986).
+- **Riluzole** is FDA-approved for ALS, extending survival and delaying the need for ventilatory support (p991).
   > Current practice (not the book): Edaravone is available in IV and oral formulations. Tofersen received accelerated US approval for ALS in adults with ALS and a mutation in the SOD1 (superoxide dismutase 1) gene on the basis of a reduction in plasma neurofilament light chain; continued approval may depend on confirmation of clinical benefit. Genotype and treatment burden matter when discussing these drugs. [FDA tofersen label, 2023](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81356b45-1cb7-4eef-88ea-e44cc18b47c5).
-- **Midodrine / fludrocortisone** — MSA orthostatic hypotension (p986).
-- **Botulinum toxin** — CBD dystonic limb, adjunct therapy (p992).
+- **Midodrine or fludrocortisone** can treat orthostatic hypotension in MSA (p986).
+- **Botulinum toxin** is an adjunctive therapy for a dystonic limb in CBD (p992).
 
 ## Recall
 
@@ -146,7 +146,7 @@ Ch 63, p984, prints “predate parkinsonism by 12 months” as the research crit
 
 <details><summary>Answer</summary>
 
-DLB often declines faster: a drop of 4–5 points/year is common vs 3 points/year typical for AD (p984).
+DLB often declines faster than Alzheimer disease: an MMSE drop of **4 to 5 points per year** is common in DLB, compared with **3 points per year** typical for Alzheimer disease (p984).
 
 </details>
 
@@ -196,4 +196,4 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - PSP prevalence rises from **1 in 100,000** overall to **7 in 100,000** after age **55**; in the initial descriptions of PSP, **60%** presented with falls. Dysphagia develops in **46%** in the first **5 years** (<a href="?chapter=63#p992">p992</a>).
 
-- Epilepsy affects **10% to 22%** of AD patients across studies; mild TBI (concussion) is defined by GCS **13 to 15**, loss of consciousness **<30 minutes**, and posttraumatic amnesia **<24 hours** (<a href="?chapter=63#p994">pp994–995</a>).
+- Epilepsy affects **10% to 22%** of patients with Alzheimer disease across studies; mild traumatic brain injury (concussion) is defined by a GCS of **13 to 15**, loss of consciousness **less than 30 minutes**, and posttraumatic amnesia **less than 24 hours** (<a href="?chapter=63#p994">pp994–995</a>).

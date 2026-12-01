@@ -6,45 +6,45 @@ Identify the tissue injury and relieve the load first. Stage, perfusion, exudate
 
 ## Tissue injury and risk
 
-PI (pressure injury) = localized skin/soft-tissue damage over a bony prominence or device; sacrum and heels are the most common sites (<a href="?chapter=46#p679">p679</a>).
+A pressure injury is localized damage to the skin and underlying soft tissue, usually over a bony prominence or related to a medical or other device, with the sacrum and heels being the most common sites (<a href="?chapter=46#p679">p679</a>).
 
-**~70%** of PI occur in people **>65y**; prevalence **9–22%** in nursing-home (NH) residents, **5–32%** in hospitalized patients (<a href="?chapter=46#p679">p679</a>).
+About **70%** of pressure injuries occur in people **older than 65 years**. Prevalence ranges from **9% to 22%** among nursing home residents and from **5% to 32%** among hospitalized patients (<a href="?chapter=46#p679">p679</a>).
 
-Joint Commission estimate: **2.5 million** US acute-care patients treated for PI/year (<a href="?chapter=46#p680">p680</a>); separate annual cost estimate **~$27 billion** (2016) (<a href="?chapter=46#p680">p680</a>).
+The Joint Commission estimates that **2.5 million** patients in US acute-care hospitals are treated for pressure injuries each year, and a separate estimate places annual US costs at **about $27 billion** in **2016** (<a href="?chapter=46#p680">p680</a>).
 
-Pain: of people with PI who are able to report pain, **87%** report pain with dressing changes; only **6%** of those reporting PI pain receive any pain medication (<a href="?chapter=46#p680">p680</a>).
+Among people with pressure injuries who are able to report pain, **87%** report pain with dressing changes, yet only **6%** of those reporting pressure-injury pain receive any pain medication (<a href="?chapter=46#p680">p680</a>).
 
-When PI is the source of bacteremia, mortality is **48%** (<a href="?chapter=46#p680">p680</a>).
+When a pressure injury is the source of bacteremia, overall mortality is **48%** (<a href="?chapter=46#p680">p680</a>).
 
-Hospital-acquired PI: **11%** in-hospital mortality, **15%** mortality at 30 days post-discharge (<a href="?chapter=46#p680">p680</a>).
+Hospital-acquired pressure injury is associated with **11%** in-hospital mortality and **15%** mortality at **30 days** after discharge (<a href="?chapter=46#p680">p680</a>).
 
-NH residents: PI unhealed at 6 months → **64%** mortality vs **11%** if healed (<a href="?chapter=46#p680">p680</a>).
+Among nursing home residents, those whose pressure injury did not heal within **6 months** had a **64%** mortality rate, compared with **11%** among residents whose injury healed within **6 months** (<a href="?chapter=46#p680">p680</a>).
 
-4 mechanisms: direct high-magnitude deformation, capillary-occlusion ischemia, shear-induced ischemia, and reduced tissue tolerance (malnutrition, arterial disease, neuropathy, moisture, prior scar) (<a href="?chapter=46#p682">p682</a>).
+Four pathophysiologic mechanisms drive pressure injuries: high-magnitude pressure causing direct cell deformation, ischemia from capillary occlusion, shear-induced ischemia, and reduced tissue tolerance due to malnutrition, arterial disease, neuropathy, moisture, or prior full-thickness scarring (<a href="?chapter=46#p682">p682</a>).
 
-Muscle cell membranes rupture at **>80%** deformation; **2 h** of strain **>50%** causes irreversible muscle damage (<a href="?chapter=46#p681">p681</a>).
+Single muscle cell membranes consistently rupture at **more than 80%** deformation, and **2 hours** of sustained deformation at strains **higher than 50%** inflicts irreversible damage on whole muscle tissue (<a href="?chapter=46#p681">p681</a>).
 
-Inflammatory/edema changes can occur **2–7 days** before visible skin breakdown (preclinical stage) (<a href="?chapter=46#p681">p681</a>).
+In the preclinical stage, inflammatory changes and tissue edema can occur **2 to 7 days** before visible skin breakdown (<a href="?chapter=46#p681">p681</a>).
 
 ## Assessment and prevention
 
-In one monitored geriatric study, none developed PI with **>50** spontaneous body movements/night vs **90%** PI with **≤20** movements/night (<a href="?chapter=46#p682">p682</a>).
+In one monitored geriatric study, none of the patients with **more than 50** spontaneous body movements per night developed a pressure injury, whereas **90%** of those with **20 or fewer** movements per night developed one (<a href="?chapter=46#p682">p682</a>).
 
-High-risk flags: age **>75y**, age >65 with scheduled surgery **≥3h**, hospital transport time **>1h** (<a href="?chapter=46#p682">p682</a>); ICU surgery **≥8h** (<a href="?chapter=46#p683">p683</a>).
+High-risk screening flags include age **older than 75 years**, age **older than 65 years** with scheduled surgery lasting **3 hours or longer**, and hospital transport time **longer than 1 hour** (<a href="?chapter=46#p682">p682</a>), as well as intensive care unit patients with surgery lasting **8 hours or longer** (<a href="?chapter=46#p683">p683</a>).
 
 Braden scale scores **six** risk domains (<a href="?chapter=46#p683">p683</a>).
 
 Reassess pressure-injury risk every shift in acute care. In home health, reassess weekly for **4 weeks**, then every other week depending on the patient’s condition and visit frequency. In nursing homes, reassess weekly for **4 weeks**, then quarterly and whenever the resident’s condition changes (<a href="?chapter=46#p683">p683</a>).
 
-General turning interval **q2–3h** (<a href="?chapter=46#p683">p683</a>); RCT of **942** NH residents on high-density foam mattresses randomized to q2h/q3h/q4h turning (<a href="?chapter=46#p683">p683</a>) found no significant difference in PI incidence: **2.5%** vs **0.6%** vs **3.1%** (<a href="?chapter=46#p684">p684</a>).
+The general bed-turning interval is **every 2 to 3 hours** depending on the patient and support surface (<a href="?chapter=46#p683">p683</a>). In a randomized controlled trial of **942** nursing home residents on high-density foam mattresses, pressure injury incidence did not differ significantly across turning schedules: **2.5%** with turning every **2 hours**, **0.6%** with turning every **3 hours**, and **3.1%** with turning every **4 hours** (<a href="?chapter=46#p683">p683</a>–<a href="?chapter=46#p684">684</a>).
 
-Position at **30°** side-lying; chairbound patients repositioned **hourly** (shift weight **q15min**), hip flexion **90°** (<a href="?chapter=46#p684">p684</a>).
+In bed, position patients at a **30-degree** side-lying angle; in chairs, reposition at-risk patients **every hour**, encourage those who are able to shift weight **every 15 minutes**, and maintain **90-degree** hip flexion with foot support (<a href="?chapter=46#p684">p684</a>).
 
-Standard mattress **10-cm (4-inch)** viscoelastic foam; OR risk = surgery **>3h**, ASA (American Society of Anesthesiologists) **≥3**, or prone position (<a href="?chapter=46#p684">p684</a>).
+Most institutions use a standard **10-cm (4-inch)** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
 
-Prophylactic silicone foam dressings (critical care patients) cut heel PI (**3%** vs **12%**) and sacral PI (**1%** vs **5%**), NNT **10** (<a href="?chapter=46#p685">p685</a>).
+Among critical care patients, prophylactic silicone foam dressings reduced heel pressure injuries to **3%** compared with **12%** without dressings and reduced sacral pressure injuries to **1%** compared with **5%**, with a number needed to treat (NNT) of **10** to prevent any injury (<a href="?chapter=46#p685">p685</a>).
 
-**<a href="?chapter=46#book-table-46-1">Table 46-1</a>** risk-factor–specific interventions: incontinence/moisture → scheduled toileting/prompted voiding if responsive, check-and-change programs otherwise, plus protective creams; friction/shearing → cornstarch/lubricants between surfaces plus footboards; dry skin → gentle cleansers, moisturize, inspect daily, avoid massaging reddened areas (<a href="?chapter=46#p683">p683</a>).
+Risk-factor–specific prevention in <a href="?chapter=46#book-table-46-1">Table 46-1</a> matches each exposure: for incontinence and excess moisture, use scheduled toileting or prompted voiding if the patient is responsive, routine check-and-change programs otherwise, and protective skin creams; for friction and shearing, use turn or draw sheets, cornstarch or lubricants between surfaces, and footboards to prevent sliding; and for dry skin, use warm water and gentle cleansers, moisturize regularly, inspect the skin daily, and never massage reddened areas (<a href="?chapter=46#p683">p683</a>).
 
 **Pitfall.** **Table heading.** <a href="?chapter=46#book-table-46-1">Table 46-1</a>'s column header reads "PREVENTION INTERVENTONS" (sic, typo in the original) (<a href="?chapter=46#p683">p683</a>).
 
@@ -60,15 +60,15 @@ Source: Harrison 21e, chapter 57, p376. For the brief steroid course, see [DermN
 
 A purple buttock lesion can represent extensive damage before the skin opens. Intense pressure transfers force through the soft tissue to the bone–muscle interface. Ischemic muscle is especially vulnerable to deformation. Persistent maroon, purple or deep red color, a dark wound bed after epidermal separation, or a blood-filled blister suggests **deep tissue pressure injury**. A serum-filled blister can also occur in stage 2. Skin color can obscure erythema, so compare temperature, firmness and tenderness with adjacent tissue. Direct palpation of a deep structure is sufficient for stage 4. Do not assign a shallower new stage as granulation fills a healing wound (<a href="?chapter=46#p681">pp. 681</a>, <a href="?chapter=46#p685">685</a>–<a href="?chapter=46#p688">688</a>, <a href="?chapter=46#book-figure-46-1">Figure 46-1</a>).
 
-**Stage 1**: intact skin, nonblanchable erythema; reversible, though tissues may take **1–3 weeks** to return to normal (<a href="?chapter=46#p686">p686</a>).
+**Stage 1** involves intact skin with localized nonblanchable erythema; it is reversible, although tissues may take **1 to 3 weeks** to return to normal (<a href="?chapter=46#p686">p686</a>).
 
-**Stage 3**: full-thickness, adipose tissue may be visible, without exposed fascia, muscle, tendon, ligament, cartilage or bone (<a href="?chapter=46#p686">p686</a>-<a href="?chapter=46#p687">687</a>, <a href="?chapter=46#book-figure-46-1">Figure 46-1</a>).
+**Stage 3** is full-thickness skin loss in which adipose tissue is visible, without exposed fascia, muscle, tendon, ligament, cartilage, or bone (<a href="?chapter=46#p686">p686</a>–<a href="?chapter=46#p687">687</a>, <a href="?chapter=46#book-figure-46-1">Figure 46-1</a>).
 
-**Stage 4**: full-thickness with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone (<a href="?chapter=46#p686">p686</a>, <a href="?chapter=46#p688">p688</a>, <a href="?chapter=46#book-figure-46-1">Figure 46-1</a>).
+**Stage 4** is full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone (<a href="?chapter=46#p686">p686</a>, <a href="?chapter=46#p688">p688</a>, <a href="?chapter=46#book-figure-46-1">Figure 46-1</a>).
 
-**Deep tissue PI (DTPI)**: discoloration typically follows intense pressure **48–72h** prior (<a href="?chapter=46#p685">p685</a>; **~48h**, <a href="?chapter=46#p686">p686</a>).
+**Deep tissue pressure injury (DTPI)** is almost always preceded by intense pressure **48 to 72 hours** earlier (<a href="?chapter=46#p685">p685</a>; noted as **about 48 hours** earlier on <a href="?chapter=46#p686">p686</a>).
 
-Early work suggests ultrasound may detect damage before clinical signs: **~80%** with abnormal images had no documented erythema (<a href="?chapter=46#p686">p686</a>).
+Early work suggests high-resolution ultrasound may detect tissue damage before clinical signs appear: **nearly 80%** of nursing home residents with abnormal ultrasound images had no documented erythema (<a href="?chapter=46#p686">p686</a>).
 
 **Who needs assistance?** Ask whether the patient can change position enough to unload the affected site. The Norton scale rates physical condition, mental condition, activity, mobility and incontinence. Activity concerns getting up or walking, whereas mobility concerns the ability to change body position. Lower scores indicate greater vulnerability. Braden evaluates six risk domains. Both approaches should lead to action such as offloading, help with mobility or moisture protection. Hazzard describes risk assessment on admission, with reassessment each shift in acute care or when the clinical condition changes (<a href="?chapter=46#p682">pp. 682</a>–<a href="?chapter=46#p683">683</a>). [Norton scale, AHRQ (Agency for Healthcare Research and Quality) Tool 3E](https://www.ahrq.gov/patient-safety/settings/hospital/resource/pressureulcer/tool/pu7b.html)
 
@@ -76,13 +76,13 @@ Early work suggests ultrasound may detect damage before clinical signs: **~80%**
 
 **Which surface helps?** A foam or similar reactive surface redistributes weight by allowing the body to sink in and by supporting its contours. An active alternating-air surface cycles support between air cells, useful at high risk when frequent movement is difficult. A support surface complements assisted turning. The usual interval in bed is two to three hours, adjusted to mobility, clinical condition and surface. In 942 nursing-home residents on high-density foam, injury rates were similar across two-, three- and four-hour schedules. That result cannot prescribe a single interval for a patient in septic shock. For an established stage 3 wound, consider a specialty surface and keep weight off the wound. A retrospective comparison found faster area reduction on air-fluidized beds than on the two comparison surfaces. (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p684">684</a>, <a href="?chapter=46#p689">689</a>–<a href="?chapter=46#p692">692</a>, <a href="?chapter=46#p698">698</a>).
 
-**Stage 2**: partial-thickness, open dermis; should heal in **2–4 weeks** if properly treated (<a href="?chapter=46#p686">p686</a>).
+**Stage 2** is partial-thickness skin loss with exposed dermis and should heal in **2 to 4 weeks** if properly treated (<a href="?chapter=46#p686">p686</a>).
 
-**Unstageable**: full-thickness, depth obscured by slough/eschar (<a href="?chapter=46#p687">p687</a>).
+**Unstageable** pressure injury is full-thickness skin and tissue loss whose depth is obscured by slough or eschar (<a href="?chapter=46#p687">p687</a>).
 
 **Blanchable erythema** pales with gentle pressure and the color returns on release. The chapter describes a flat patch **larger than 1 cm** (<a href="?chapter=46#p686">p686</a>). Size alone does not determine blanchability.
 
-Thermography: in one NH study, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within **7 days**; capacitance devices read in **3–8 seconds** (<a href="?chapter=46#p686">p686</a>).
+In one thermography study of nursing home residents, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within **7 days**. Handheld surface electrical capacitance devices measure subepidermal water content and return readings within **3 to 8 seconds** (<a href="?chapter=46#p686">p686</a>).
 
 **Pitfall.** **Pressure injury staging.** The chapter uses the 2016 NPIAP (National Pressure Injury Advisory Panel) revision (<a href="?chapter=46#p686">p686</a>).
 
@@ -94,23 +94,23 @@ Thermography: in one NH study, areas of blanchable erythema with cooler skin tem
 
 **What determines the pace of debridement?** A large necrotic buttock wound with spreading redness, a purulent collection or sepsis needs prompt source control. Surgical or sharp debridement can rapidly expose the bed, drain a pocket and define concealed tracts. Check perfusion and bleeding risk, including anticoagulants. A stable wound with limited necrosis may instead undergo autolysis, with macrophages and endogenous enzymes working under a moist occlusive dressing. Autolysis is slow and is unsuitable with untreated infection, extensive necrosis, large undermined or tunneled wounds, impaired immunity or severe malnutrition. Topical collagenase is faster than autolysis and may follow sharp debridement. Iodine inhibits collagenase. Wet-to-dry gauze is nonselective and can remove new granulation as well as dead tissue (<a href="?chapter=46#p695">pp. 695</a>–<a href="?chapter=46#p696">696</a>).
 
-**Five** methods: surgical/sharp, mechanical, autolytic, enzymatic, bio-surgical (<a href="?chapter=46#p695">p695</a>).
+**Five** methods of debridement are available: surgical or sharp, mechanical, autolytic, enzymatic, and bio-surgical (<a href="?chapter=46#p695">p695</a>).
 
-Collagenase (enzymatic): iodine inhibits its activity; nanocrystalline silver "can be inhibited when used in combination with collagenase" (<a href="?chapter=46#p696">p696</a>).
+For enzymatic debridement with collagenase, iodine inhibits collagenase activity, and Hazzard notes that nanocrystalline silver "can be inhibited when used in combination with collagenase" (<a href="?chapter=46#p696">p696</a>).
 
 > **Current practice: Silver and collagenase dressings.** Heavy metals such as silver inhibit collagenase activity. If a silver-containing dressing has been used, cleanse the wound thoroughly with normal saline before applying collagenase. [Collagenase Santyl US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b6fbfc6-98fa-46aa-88ef-ab00fbb08ffd).
 
-Surgical repair: complication rate up to **50%**, but **70–80%** healed at discharge; same-site recurrence lower in older patients (**40%**) than younger paraplegics (**>70%**); mortality in older patients ranges from nearly **50% to 68%** (long-term outcomes; <a href="?chapter=46#p695">p695</a>).
+Surgical repair carries a complication rate of **up to 50%**, although **70% to 80%** of surgically treated injuries are healed at hospital discharge. Same-site recurrence is lower in older patients (**40%**) than in younger paraplegic patients (**more than 70%**), while **30%** of older patients develop new injury sites and long-term mortality in older patients ranges from **nearly 50% to 68%** (<a href="?chapter=46#p695">p695</a>).
 
 **Stable eschar on an ischemic heel is an exception.** Dry, adherent, intact eschar without erythema or fluctuance can protect tissue that would not heal after excision. Offload, assess arterial supply and follow for new drainage, bogginess, spreading inflammation or systemic illness. Visual inspection alone cannot establish perfusion; with dry eschar and peripheral arterial disease, management centers on offloading and vascular assessment, whereas debridement, systemic antibiotics, and compression each require their own clinical indication (<a href="?chapter=46#p688">pp. 688</a>–<a href="?chapter=46#p689">689</a>, <a href="?chapter=46#p696">696</a>, <a href="?chapter=46#book-figure-46-1">Figures 46-1</a> and <a href="?chapter=46#book-figure-46-2">46-2</a>).
 
-Maggot (bio-surgical) density **5–8/cm²**; complete debridement **80%** vs **48%** with standard care (<a href="?chapter=46#p696">p696</a>).
+Bio-surgical debridement applies disinfected fly larvae at a typical density of **5 to 8 per cm²**; in comparative controlled studies, complete debridement occurred in **80%** of maggot-treated wounds compared with **48%** with standard debridement therapy (<a href="?chapter=46#p696">p696</a>).
 
 **Colonization, cellulitis and osteomyelitis require different actions.** Chronic wounds can carry bacteria without invasive infection. A routine swab of drainage samples these organisms. If deep infection is suspected, obtain tissue after cleansing or debridement when feasible. Spreading cellulitis, systemic illness or bone infection calls for systemic treatment. An afebrile patient can still have cellulitis and marked inflammatory abnormalities. When bacteremia is suspected, empiric therapy covers aerobic gram-negative rods, gram-positive cocci and anaerobes while reliable cultures are obtained. Narrow therapy when the causative pathogens are identified (<a href="?chapter=46#p693">pp. 693</a>–<a href="?chapter=46#p695">695</a>, <a href="?chapter=46#p697">697</a>).
 
 A nonhealing heel, new severe pain, warmth and elevated CRP merit investigation even with a normal leukocyte count. Visible or palpable rough bone increases suspicion of osteomyelitis. Imaging can show its extent, and bone biopsy for culture and histology can confirm the diagnosis and direct treatment. Assess the need to remove infected bone. For serial follow-up, document area, drainage, tissue and the surrounding skin. Reconsider the plan if there are no signs of improvement in two weeks, and assess a deteriorating wound immediately (<a href="?chapter=46#p688">pp. 688</a>–<a href="?chapter=46#p689">689</a>, <a href="?chapter=46#p695">695</a>). [WHS pressure ulcer guidelines, 3.7–3.8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403384/)
 
-Osteomyelitis in **32%** of stage 4 PI; antibiotic course may be **<6 weeks** if infection is limited to cortical bone (<a href="?chapter=46#p695">p695</a>).
+Osteomyelitis has been reported in **32%** of patients with stage 4 pressure injuries, and antibiotic therapy may require **less than 6 weeks** if infection is limited to cortical bone (<a href="?chapter=46#p695">p695</a>).
 
 <div hidden data-study-aid="Five debridement methods" data-reader-metadata="study-aid"></div>
 
@@ -126,31 +126,31 @@ Hazzard says saline and water should **seldom** be used to cleanse a colonized p
 
 > **Current practice: Wound cleansing.** Choose a pH-balanced, nonirritating, nontoxic cleanser for routine care. Tap water from a reliable source is acceptable. [WHS pressure ulcer guideline, 2023 update, guidelines 3.5 and 4.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403384/).
 
-Avoid on clean/healing PI (fibroblast-toxic in vitro): povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, acetic acid (<a href="?chapter=46#p697">p697</a>).
+Avoid topical povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, and acetic acid on clean, healing pressure injuries because they are toxic to fibroblasts in vitro (<a href="?chapter=46#p697">p697</a>).
 
 **A white, waterlogged edge calls for more absorption.** Wound fluid supports epithelial migration when confined to the bed. When it pools on surrounding skin it produces maceration, including during autolysis. Increasing absorptive capacity can protect the margins while maintaining a moist bed. Alginate ropes or pads fit draining cavities and undermined areas. They handle moderate to heavy exudate and need a secondary cover. They can dry out when drainage is scant. Hydrofibers also absorb moderate to heavy drainage and are available in ribbon form. For a heavily draining infected full-thickness wound, a silver-containing alginate or hydrofiber adds local antimicrobial activity to fluid control (<a href="?chapter=46#p693">pp. 693</a>–<a href="?chapter=46#p695">695</a>, <a href="?chapter=46#p697">697</a>, <a href="?chapter=46#book-table-46-2">Table 46-2</a>).
 
-Ground metronidazole on the wound bed for odor when debridement isn't possible; antiseptics in full-thickness PI — cadexomer iodine/silver/honey/PHMB (polyhexamethylene biguanide) dressings reduce bioburden; mupirocin is effective against MRSA (methicillin-resistant Staphylococcus aureus) (<a href="?chapter=46#p697">p697</a>).
+Applying ground metronidazole to the wound bed controls offensive odor when debridement is not possible. In full-thickness pressure injuries, topical cadexomer iodine, silver, medical-grade honey, and polyhexamethylene biguanide (PHMB) dressings are preferred antiseptics to reduce bioburden, and topical mupirocin is effective against methicillin-resistant *Staphylococcus aureus* (MRSA) (<a href="?chapter=46#p697">p697</a>).
 
 **The ankle wound after debridement.** Persistent purulence and exposed bone warrant reassessment even if systemic antibiotics have started. Silver alginate addresses the continuing local drainage and microbial burden. Continue the evaluation for bone infection. Negative pressure can reduce wound volume after debridement and selected infected wounds can receive instillation therapy. (<a href="?chapter=46#p694">pp. 694</a>, <a href="?chapter=46#p696">696</a>–<a href="?chapter=46#p697">697</a>, <a href="?chapter=46#book-table-46-2">Table 46-2</a>).
 
-Moist dressings re-epithelialize up to **40% faster** than wounds left open to air; hydrocolloid/foam changed **q3–5 days**; PI are typically colonized with **≥10⁵** organisms/mL and may carry this load for long periods without clinical signs of infection (<a href="?chapter=46#p693">p693</a>-<a href="?chapter=46#p694">694</a>).
+Moist wound dressings allow wounds to re-epithelialize up to **40% faster** than wounds left open to air, and hydrocolloid or foam dressings are typically changed **every 3 to 5 days**. Pressure injuries are typically colonized with **10⁵ organisms/mL or more** and may carry this microbial load for prolonged periods without clinical signs of infection (<a href="?chapter=46#p693">p693</a>–<a href="?chapter=46#p694">694</a>).
 
 ### Feed for healing and anticipate complications
 
 **Calculate what the patient needs, then check what reaches the patient.** Hazzard gives 30–35 kcal/kg and 1.3–1.5 g protein/kg per day for healing. A 60-kg patient losing weight therefore needs about 1,800–2,100 kcal and 78–90 g of protein daily at those targets. WHS guideline 2.4 gives a slightly wider protein target of 1.25–1.5 g/kg/day. Address restricted diets, poor dentition, appetite, eating assistance and fluid losses. Use oral energy- and protein-rich food or supplements when feasible. Weight change and actual intake are more informative than using serum albumin alone, which also responds to inflammation (<a href="?chapter=46#p685">pp. 685</a>, <a href="?chapter=46#p692">692</a>). [WHS pressure ulcer guidelines, 2.4–2.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403384/)
 
-Malnutrition/weight loss → **fourfold** higher PI risk; oral nutritional supplements → **25%** relative reduction in incidence (modest evidence) (<a href="?chapter=46#p685">p685</a>).
+Malnutrition and weight loss are associated with a **fourfold** higher risk of developing a pressure injury, and modest evidence supports oral nutritional supplements for a **25%** relative reduction in pressure-injury incidence (<a href="?chapter=46#p685">p685</a>).
 
 **What does zinc evidence mean?** Enriched high-energy, high-protein formulas containing arginine, zinc, antioxidants and micronutrients have shown benefit when given for more than four weeks. That does not isolate the effect of zinc. The indication for zinc depends on the nutritional assessment. Hazzard's evidence concerns the combined supplement. Replace micronutrients for a suspected or confirmed deficiency, and avoid substituting isolated vitamins or minerals for calories and protein (<a href="?chapter=46#p692">p. 692</a>).
 
-Healing targets: **30–35 kcal/kg** calories, **1.3–1.5 g/kg** protein/day; high-energy, high-protein supplements are beneficial, especially with arginine/zinc/antioxidants/micronutrients, when given **>4 weeks** (<a href="?chapter=46#p692">p692</a>).
+Nutritional healing targets are **30 to 35 kcal/kg** of energy and **1.3 to 1.5 g/kg** of protein daily. High-energy, high-protein supplements—especially those containing arginine, zinc, antioxidants, and micronutrients—are beneficial when provided for **more than 4 weeks** (<a href="?chapter=46#p692">p692</a>).
 
-Megestrol acetate (Megace): never shown effective as an appetite stimulant in older/NH patients; has steroidal side effects (<a href="?chapter=46#p692">p692</a>).
+Megestrol acetate (Megace) has never been shown to be effective as an appetite stimulant in older patients or nursing home residents and carries steroidal side effects (<a href="?chapter=46#p692">p692</a>).
 
 **Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition. Tube feeding therefore carries respiratory and gastrointestinal complications—including both diarrhea and constipation—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p. 692</a>). [ESPEN (European Society for Clinical Nutrition) guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
 
-One retrospective study: air-fluidized beds healed fastest: **5.2 cm²/wk** vs **1.5 cm²/wk** (pressure-reduction) vs **1.8 cm²/wk** (low-air-loss) (<a href="?chapter=46#p692">p692</a>).
+In one retrospective multisite comparison study, existing pressure injuries healed fastest on air-fluidized therapy beds at a mean rate of **5.2 cm² per week**, compared with **1.8 cm² per week** on low-air-loss therapy and **1.5 cm² per week** on pressure-reduction support surfaces (<a href="?chapter=46#p692">p692</a>).
 
 ### Reduce pain and odor
 
@@ -158,47 +158,47 @@ Keeping the wound covered and moist reduces adherence and trauma during a dressi
 
 **<a href="?chapter=46#book-table-46-2">Table 46-2</a>**: pain-reducing dressing categories are hydrocolloids (<a href="?chapter=46#p693">p693</a>), plus hydrogels (cooling effect), alginates, and hydrofibers (<a href="?chapter=46#p694">p694</a>) — composite, transparent-film, wound-filler, and generic foam dressings list no pain-relief use in the table, though the pain-management text also lists polymeric membrane foams and soft silicone dressings as reducing removal trauma and pain (<a href="?chapter=46#p697">p697</a>).
 
-Oral MSSA/strep: cephalexin, cefadroxil, dicloxacillin, clindamycin. Oral MRSA: clindamycin, amoxicillin+doxycycline, or TMP-SMX (trimethoprim-sulfamethoxazole) (<a href="?chapter=46#p697">p697</a>).
+For oral therapy of methicillin-sensitive *Staphylococcus* and *Streptococcus*, Hazzard recommends cephalexin, cefadroxil, dicloxacillin, or clindamycin; for suspected MRSA, it lists clindamycin, amoxicillin with doxycycline, or trimethoprim-sulfamethoxazole (<a href="?chapter=46#p697">p697</a>).
 
-Parenteral empiric: cefazolin, ceftriaxone, clindamycin; vancomycin may be required for MRSA; metronidazole/carbapenem/beta-lactamase inhibitor for anaerobes (<a href="?chapter=46#p697">p697</a>).
+For empiric parenteral therapy, cefazolin, ceftriaxone, and clindamycin are generally used; vancomycin may be required for MRSA, and metronidazole, a carbapenem, or a beta-lactamase inhibitor is used when anaerobic infection is suspected (<a href="?chapter=46#p697">p697</a>).
 
 > **Current practice: Antibiotic coverage in deep wound infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. If doxycycline is combined with a beta-lactam, their coverage is complementary. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity. [IDSA (Infectious Diseases Society of America) skin and soft-tissue infection guideline, 2014](https://pubmed.ncbi.nlm.nih.gov/24947530/).
 
-EMLA cream (lidocaine **2.5%** + prilocaine **2.5%**) or opioids/NSAIDs **30 min** pre-procedure for severe wound pain (<a href="?chapter=46#p697">p697</a>); EMLA cut venous-wound pain scores by **21 mm** (<a href="?chapter=46#p698">p698</a>).
+For severe procedural wound pain, options include opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) given **30 minutes** before the procedure and afterward, or topical EMLA cream (lidocaine **2.5%** and prilocaine **2.5%**), which reduced debridement pain scores in chronic venous wounds by **21 mm** on a **100-mm** scale (<a href="?chapter=46#p697">p697</a>–<a href="?chapter=46#p698">698</a>).
 
 When a patient is dying, the aim may be freedom from distress even if closure is unattainable. Topical metronidazole on the bed can reduce offensive odor. An absorbent dressing permits fewer changes, and analgesia 30–40 minutes before repositioning can ease movement. Adjust turns to the patient's tolerance. Consider debridement when it relieves a symptom or drains pus, taking account of the burden and the patient's wishes (<a href="?chapter=46#p696">pp. 696</a>–<a href="?chapter=46#p698">698</a>).
 
 Reconsider the treatment plan if no healing signs in **2 weeks** (<a href="?chapter=46#p689">p689</a>).
 
-**75%** of stage 2 PI heal within **60 days**; only **17%** of stage 3/4 PI do (<a href="?chapter=46#p689">p689</a>).
+Within **60 days**, **75%** of stage 2 pressure injuries heal, whereas only **17%** of stage 3 or 4 pressure injuries heal in the same period (<a href="?chapter=46#p689">p689</a>).
 
 PUSH (Pressure Ulcer Scale for Healing tool) scores wound area **0–10** (zero for a closed wound plus ten positive-size bands), exudate **0–3**, and tissue type **0–4** (<a href="?chapter=46#p689">p689</a>–<a href="?chapter=46#p690">690</a>, <a href="?chapter=46#book-figure-46-3">Figure 46-3</a>; NPIAP PUSH Tool 3.0).
 
-BWAT (Bates-Jensen Wound Assessment Tool): **13** characteristics, each scored **1–5**, total range **13–65** (<a href="?chapter=46#p689">p689</a>).
+The Bates-Jensen Wound Assessment Tool (BWAT) evaluates **13** wound characteristics on a **1 to 5** scale, producing a total score from **13 to 65** (<a href="?chapter=46#p689">p689</a>).
 
-Goal = comfort, not healing; treat odor with topical metronidazole; give analgesia **30–40 min** before repositioning (<a href="?chapter=46#p698">p698</a>).
+In palliative wound care, the goal is comfort rather than healing: treat offensive odor with topical metronidazole and give pain medication **30 to 40 minutes** before repositioning (<a href="?chapter=46#p698">p698</a>).
 
 ## Key numbers
 
-- Healed scar tissue retains only **40%** of native tissue tensile strength → higher future PI risk at old sites (<a href="?chapter=46#p682">p682</a>).
+- Healed scar tissue retains only **40%** of the tensile strength of native tissue, leaving previous full-thickness injury sites at higher risk for future pressure injuries (<a href="?chapter=46#p682">p682</a>).
 
 - **60%** of chronic wounds contain a biofilm (<a href="?chapter=46#p695">p695</a>).
 
-- Healing nutrition: **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein daily (<a href="?chapter=46#p692">p692</a>).
+- Daily nutritional targets for healing are **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein (<a href="?chapter=46#p692">p692</a>).
 
 - High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>).
 
-- Turning in bed every **2 to 3 hours**, depending on the patient and the support surface (<a href="?chapter=46#p683">p683</a>).
+- Turn at-risk patients in bed every **2 to 3 hours**, depending on the individual patient profile and the support surface (<a href="?chapter=46#p683">p683</a>).
 
-- Bed: **30-degree** side-lying position; head of the bed at the lowest elevation consistent with medical conditions (<a href="?chapter=46#p684">p684</a>).
+- In bed, use a **30-degree** side-lying position and keep the head of the bed at the lowest elevation consistent with medical conditions (<a href="?chapter=46#p684">p684</a>).
 
-- Chair: reposition at-risk individuals every hour; those able shift weight every **15 minutes** (<a href="?chapter=46#p684">p684</a>).
+- In chairs, reposition at-risk individuals **every hour**, and encourage those who are able to shift weight **every 15 minutes** (<a href="?chapter=46#p684">p684</a>).
 
-- Osteomyelitis reported in **32%** of stage 4 PI; infection limited to cortical bone may not require a full **6 weeks** of antibiotics (<a href="?chapter=46#p695">p695</a>).
+- Osteomyelitis has been reported in **32%** of patients with stage 4 pressure injuries, and infection limited to cortical bone may not require a full **6 weeks** of antibiotics (<a href="?chapter=46#p695">p695</a>).
 
 - Reconsider the treatments if the wound shows no signs of healing in **2 weeks** (<a href="?chapter=46#p689">p689</a>).
 
-- Pain on movement: pain medication **30 to 40 minutes** before repositioning (<a href="?chapter=46#p698">p698</a>).
+- For pain on movement in palliative care, give pain medication **30 to 40 minutes** before repositioning (<a href="?chapter=46#p698">p698</a>).
 
 ## Israeli context
 
@@ -209,6 +209,36 @@ Goal = comfort, not healing; treat odor with topical metronidazole; give analges
 **בבית חולים גריאטרי.** אצל מטופל בסיכון נבדק מצב העור מדי יום. בפצע קיים מתעדים לפחות אחת לשבוע את הקוטר, דרגת החומרה, תיאור הפצע והטיפול. על התפתחות פצע מעל דרגה 2 יש ליידע את לשכת הבריאות הנפתית. יחד עם הלשכה מחליטים אם אפשר להמשיך במוסד או שיש צורך בהעברה לסיעוד מורכב. [האגף לגריאטריה, נוהל 2.3.13, מהדורה 2 מיום 01.11.2019, עמ׳ 2–3, סעיפים 6.1–6.5](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf)
 
 **בחירת מסגרת.** סיעוד מורכב מתאים בשילוב של פגיעה קשה וקבועה בתפקודי היום־יום, אי־יציבות רפואית וצורך בטיפול ובניטור קבועים. לפי נוהל האגף לגריאטריה 0.2.1 (מהדורה 5, 01.11.2019, סעיף 7), פצע לחץ בדרגה 3–4 (וכן פצע עמוק שעומקו מוסתר על ידי נמק ומעיד על אובדן רקמה בעובי מלא) אצל מטופל סיעודי או תשוש נפש קבוע מהווה קריטריון מוגדר לסיעוד מורכב. חשוב לתעד את התלות ואת צורכי הטיפול בפצע. ירידה זמנית לאחר ניתוח עשויה להתאים לשיקום, והנשמה ממושכת מצריכה מסגרת מתאימה להנשמה. ועדת הסיווג בלשכת הבריאות שוקלת את המצב הרפואי והתפקודי. [משרד הבריאות, איך לבחור מוסד אשפוז סיעודי, סעיף התאמת מוסד אשפוז וטבלת רמת התפקוד](https://me.health.gov.il/older-adult/services-rights/hospitalization/nursing-hospitalization/choosing-a-facility/)
+
+## נוהל האגף לגריאטריה 0.2.1 (2019): הגדרות סיווג מאושפזים וסיעוד מורכב — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — משרד הבריאות, האגף לגריאטריה, נהלי בתי חולים גריאטריים (״נהלי רוחב״), [נוהל 0.2.1 — הגדרת מושגים](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf), מהדורה **5**, עדכון מיום **01.11.2019** (תאריך אישור מקורי **01.07.2007**), עמ׳ 1–4.*
+
+### תנאי הסף ושבעת הקריטריונים למטופל סיעודי־מורכב
+
+הסיווג של מאושפזים בבתי חולים גריאטריים קובע את סוג המחלקה ואת הגורם המממן, ונוהל **0.2.1** יוצר אחידות במינוח המחייב כדי למנוע פירושים שונים למונחים (סעיפים 1–2, עמ׳ 1). **מטופל סיעודי־מורכב** מוגדר כחולה העונה לשני תנאים מצטברים: תחילה, הוא מוגדר כחולה **סיעודי** או **תשוש נפש** באופן קבוע; ובנוסף, הוא נדרש לטיפול ולהשגחה בידי צוות בעל מיומנויות מקצועיות גבוהות עקב עומס טיפולי סיעודי ומצב רפואי המתבטא **בלפחות אחד מ־7 המצבים הבאים** (סעיף 3.1 פריט 7, עמ׳ 3):
+
+1. **חוסר יציבות רפואית במטופל סיעודי:** מטופל סיעודי במצב בלתי יציב הסובל מבעיות רפואיות שאינן מצריכות אשפוז בבית חולים כללי, אך מצריכות טיפול רפואי וניטור רפואי, למעט מטופלים המוגדרים בסעיף **5** בחוזר מינהל רפואה **4/2010** (פריט 7.1, עמ׳ 3).
+2. **פצע לחץ בעור בדרגה 3–4:** הנוהל מגדיר **פצע בדרגה 3** ככיב שטחי עם אובדן העור וחלק מהרקמה התת־עורית, ו**פצע בדרגה 4** ככיב עמוק המגיע עד לרקמת השריר או העצם (פריט 7.2, עמ׳ 3). פצע לחץ בעובי מלא שעומקו מוסתר על ידי רקמה נמקית או גלד (בלתי ניתן לסיווג) משקף פצע בדרגה **3** או **4** ומתאים לקריטריון זה אצל מטופל סיעודי או תשוש נפש קבוע.
+3. **טיפול תוך־ורידי ממושך:** צורך במתן עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך (פריט 7.3, עמ׳ 3).
+4. **בעיות נשימתיות מורכבות:** מצבים נשימתיים הדורשים (א) טיפול סיעודי ורפואי קבוע כגון **טרכאוסטומיה**, (ב) הנשמה ללא טרכאוסטומיה באמצעות מכשיר **BiPAP**, או (ג) טיפול צמוד בעומס טיפולי רב, כגון אינהלציות או סקשן **יותר מפעם ביום** וניטור מצב חמצוני בדם **מדי משמרת** (פריט 7.4, עמ׳ 3).
+5. **דיאליזה קבועה:** מטופל סיעודי הזקוק באופן קבוע לדיאליזה פריטונאלית או להמודיאליזה (פריט 7.5, עמ׳ 3).
+6. **מחלה ממארת בטיפול אקטיבי:** מחלות ממאירות הדורשות טיפול אקטיבי, לרבות עירויי דם, ניקוזים פלאורליים, איזון כאב, מתן תרופות דרך הווריד, כימותרפיה או רדיותרפיה (פריט 7.6, עמ׳ 3).
+7. **עירויי דם חוזרים:** מחלות שבגינן יש לתת עירויי דם חוזרים לתקופה ממושכת בתדירות **העולה על פעם בחודש**, וזאת לאחר השלמת הבירור האבחנתי (פריט 7.7, עמ׳ 3).
+
+### הבחנה בין סיווגי האשפוז הגריאטריים הנוספים
+
+לצד הסיעוד המורכב, הנוהל מפריד בצורה חדה בין שאר סיווגי המאושפזים (סעיף 3.1, פריטים 4–6 ו־8–12, עמ׳ 2–4):
+
+- **מטופל תשוש** (פריט 4, עמ׳ 2): אדם שמפאת תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום.
+- **מטופל סיעודי** (פריט 5, עמ׳ 2): אדם שמתקיימים בו **שני תנאים מצטברים** — (א) מצב בריאותו ותפקודו ירודים כתוצאה ממחלה כרונית או מליקוי קבוע גופני או מנטלי והוא סובל מבעיות רפואיות הדורשות מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת; ו־(ב) מתקיים בו **לפחות אחד מ־3 המצבים**: הוא מרותק למיטה או לכיסא גלגלים, חסר שליטה על הסוגרים, או מתהלך בקושי רק עקב פתולוגיה או סיבוכי מחלות. הזנה יציבה באמצעות גסטרוסטום (PEG) או צנתר שתן קבוע אינם מנויים בין שבעת קריטריוני הסיעוד המורכב ולכן אינם מזכים לבדם בסיווג סיעודי־מורכב.
+- **מטופל תשוש־נפש** (פריט 6, עמ׳ 2; הגדרה לצורך השמה במחלקת תשושי נפש בלבד): מטופל מתהלך הסובל מירידה קוגניטיבית משמעותית במישורי הזיכרון, ההתמצאות והאינטלקט במידה המצריכה עזרה מלאה בפעולות היומיום (רחצה, הלבשה, אכילה, שימוש בשירותים עקב אי־שליטה על הסוגרים), הכוונה בניידות והשגחה על בטיחותו **בכל שעות היממה**.
+- **מטופל שיקומי** (פריט 8, עמ׳ 3): מטופל הזקוק לטיפול שיקומי לחזרה מלאה או חלקית לתפקוד עקב מחלות המלוות בירידה תפקודית, כולל: (1) אירוע מוחי ופגיעות נוירולוגיות שונות, (2) שברים ובעיות אורתופדיות אחרות כגון קטיעות והחלפת מפרקים (כולל חולים עם איסור דריכה), (3) דלקות פרקים עם הפרעות תפקודיות, ו־(4) חולה לאחר מחלה קשה וממושכת עם ירידה תפקודית חמורה (*severe deconditioning*).
+- **מטופל תת־אקוטי** (פריט 9, עמ׳ 4): חולה הנמצא לאחר השלב החריף של מחלה פנימית שהטיפול בה עדיין דורש ניטור וטיפול רפואי, סיעודי ושל שאר מקצועות הבריאות למשך זמן קצר.
+- **מטופל בהנשמה ממושכת** (פריט 10, עמ׳ 4): חולה הזקוק להנשמה מלאכותית ממושכת דרך **טרכאוסטומיה** שהועבר מבית חולים כללי לאחר שהות של **לפחות חודש אחד** ולאחר **לפחות 3 ניסיונות גמילה** שלא צלחו; סיווג זה מיועד למחלקת הנשמה ממושכת ולא למחלקת סיעוד מורכב.
+- **שינוי סטטוס** (פריט 12, עמ׳ 4): שינוי במצב התפקודי של המאושפז המצריך הפניה למסגרת אשפוזית אחרת, כגון מעבר מסיעודי לתשוש־נפש או להיפך, לסיעוד מורכב, לשיקום או למחלקה תת־חריפה.
+
+שאלות בחינה מקושרות: [יוני 2022 שאלה 98](?chapter=bank&q=mcq-fb612354b8ab97a21a687655)
 
 ## Test yourself
 
@@ -224,7 +254,7 @@ Goal = comfort, not healing; treat odor with topical metronidazole; give analges
 
 <details class="study-self-check" data-check-key="46s:recall-12"><summary>What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?</summary>
 
-75% of Stage 2 vs only 17% of Stage 3/4 (<a href="?chapter=46#p689">p689</a>).
+<strong>75%</strong> of stage 2 pressure injuries heal within <strong>60 days</strong>, compared with only <strong>17%</strong> of stage 3 or 4 injuries (<a href="?chapter=46#p689">p689</a>).
 
 </details>
 

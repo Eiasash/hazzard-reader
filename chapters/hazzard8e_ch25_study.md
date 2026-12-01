@@ -8,7 +8,7 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 - Patients manage most chronic illness at home; clinicians and systems must support knowledge, skills and practical capacity (p345-346).
 - Core skills include problem solving, decisions, resource use, partnership, tailoring and action; tasks include medical, emotional and role management (p346).
 - Support draws on behavioral models and organized chronic care: education alone is only one component (p347–349).
-- Options include individual/group education, coaching, care management and technology; match the approach to patient needs and available support (p350-352).
+- Options include individual and group education, coaching, care management, and technology; match the approach to patient needs and available support (p350–352).
 
 **Match the model to the person**
 - Single-disease guidelines fit functional adults resembling trial populations better than people with complex multimorbidity (p349-350).
@@ -16,7 +16,7 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 - Disease-specific interventions can improve selected outcomes, but effects and outcome measures vary; evidence for multimorbidity support is less developed (p351-354).
 - Housing, food, finances, access, trust and culture shape the ability to self-manage; community resources and tailored support matter (p354-355).
 - Applying multiple guidelines can create drug–drug, drug–disease and disease–disease harms, alongside treatment burden (p350, p355).
-- The book describes **2 hours/day** of self-care plus another **2 hours/visit** including travel, waiting and care at the facility for patients with multiple chronic conditions and caregivers (p355).
+- The book describes **2 hours per day** of self-care plus another **2 hours per visit**—including travel, waiting, and care at the facility—for patients with multiple chronic conditions and their caregivers (p355).
 
 **Care around priorities**
 - Ask what outcomes matter and what treatments the patient is willing and able to undertake; independence and meaningful activities may outweigh disease targets (p355-356).
