@@ -219,7 +219,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
 @media(max-width:999px),(pointer:coarse){
   html body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:44px!important;min-block-size:44px!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
-  #copy:not(.drug-index) a[href],#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry),#flashcardView a[href],.mcq-page a[href] {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
+  #copy:not(.drug-index) a[href],#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill),#flashcardView a[href],.mcq-page a[href] {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due,#panel [data-pane="practice"] .practice-routes>li>a {display:grid}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
