@@ -20,7 +20,7 @@ Frailty reflects limited reserve and vulnerability. The physical phenotype inclu
 
 <a id="p373"></a>**[<a href="?chapter=27#p373">p. 373</a>]**
 
-Choose the frailty tool for the outcome and setting: the phenotype is associated with postoperative delirium; Edmonton Frail Scale predicts complications; Clinical Frailty Scale (CFS) is associated with mortality and discharge away from home. Gait speed refines cardiac-surgery risk and identifies patients needing deeper evaluation (<a href="?chapter=27#p373">p373</a>).
+Choose the frailty tool for the outcome and setting: the phenotype is associated with postoperative delirium; the Edmonton Frail Scale predicts complications and scores 11 prompts for a maximum of 17 points (Table 27-2 prints “17 deficits”); Clinical Frailty Scale (CFS) is associated with mortality and discharge away from home. Gait speed refines cardiac-surgery risk and identifies patients needing deeper evaluation (<a href="?chapter=27#p373">p373</a>).
 
 Screen all older surgical patients for malnutrition, including those with obesity. Weight loss **>10% in 6 months** or **>5% in 1 month** warrants further nutritional assessment and a support plan. MNA (Mini Nutritional Assessment) is a validated option. Sarcopenia reduces functional recovery; weight loss also predicts delirium and pulmonary complications (<a href="?chapter=27#p373">p373</a>).
 

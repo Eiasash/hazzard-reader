@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v384",
+      "date": "2026-12-01",
+      "changes": [
+        "Corrected exam teaching on delirium, frailty and risk estimates, clarified first actions in acute care, and updated stroke treatment and rehabilitation guidance."
+      ]
+    },
+    {
       "version": "v383",
       "date": "2026-12-01",
       "changes": [

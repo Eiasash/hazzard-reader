@@ -96,6 +96,8 @@ After stroke, inability to swallow safely and inability to communicate are separ
 
 Bladder incontinence **50% to 70%** month 1, back to general-population levels by **6 months** (<a href="?chapter=55#p831">p831</a>).
 
+> Current practice (AHA/ASA 2026): About **25%** have urinary incontinence at hospital discharge and **16%** at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide the bladder care plan (class 1, level B-NR). [Richards et al., section 3.3, p e530](https://doi.org/10.1161/STR.0000000000000536).
+
 Shoulder pain **34% to 84%**; depression **15% to 70%** (<a href="?chapter=55#p831">p831</a>).
 
 When tone and motor control change in the hemiplegic shoulder, proper positioning protects the joint from subluxation and early range-of-motion exercises help prevent contractures and spasticity; there is also some evidence that electrical stimulation can improve hemiplegic shoulder pain for up to 6 months after treatment (<a href="?chapter=55#p831">p831</a>).
@@ -119,6 +121,18 @@ Pulmonary: exercise **three times a week or more**, target moderate dyspnea (<a 
 Post-THA (total hip arthroplasty, posterolateral): may need to avoid **more than 90 degrees** hip flexion early (<a href="?chapter=55#p832">p832</a>).
 
 At discharge, residual impairments can limit activity and expose the patient to further complications of inactivity. A transition to feasible community exercise extends the gains of a time-limited rehabilitation episode (<a href="?chapter=55#p832">p832</a>–<a href="?chapter=55#p833">833</a>).
+
+## Levels of post-stroke rehabilitation care (AHA/ASA 2026)
+
+*Not from Hazzard. Source: [Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery](https://doi.org/10.1161/STR.0000000000000536), section 2.1, pp e523–e525.*
+
+**Choose the setting by the help the patient needs and the therapy they can tolerate.** For candidates for postacute rehabilitation, coordinated care by a team from several disciplines improves functional independence (class 1, level A). If the patient qualifies for an inpatient rehabilitation facility (IRF), choose it over a skilled nursing facility (SNF) for greater functional gains and a better chance of discharge to the community (class 1, level B-NR, p e523).
+
+**When the patient needs inpatient care**, an IRF provides at least **3 hours of therapy a day on 5 days a week**, rehabilitation nursing and daily physician visits. An SNF offers nursing and therapy with no preset amount of therapy. If the patient cannot return home and does not qualify for an IRF or cannot reach one, an SNF can help them regain function (class 2a, level C-LD). An SNF can also help after an IRF stay if ongoing therapy, medical or personal care needs still prevent a return home (class 2a, level C-EO, pp e523–e524).
+
+**When the patient can return home**, organize outpatient or home rehabilitation around a coordinated team (class 1, level C-LD). For mild to moderate activity limitations, early supported discharge with multidisciplinary services achieves outcomes comparable to hospital-based rehabilitation (class 1, level B-R). Family-led home rehabilitation after early discharge has shown no additional benefit over early discharge alone (class 3, no benefit, level B-R, pp e523–e525).
+
+Among US fee-for-service Medicare beneficiaries discharged after stroke, **35%** had no recorded postacute care, **28%** went to an IRF, **24%** to an SNF and **13%** received home health services. The study did not capture outpatient therapy, so the proportion receiving no rehabilitation may be smaller (p e523).
 
 ## Key numbers
 
