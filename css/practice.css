@@ -235,7 +235,7 @@ body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-prac
 #mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 4px;font:550 var(--type-small)/1.1 var(--ui);white-space:nowrap}
 #changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}
-@media(max-height:460px){
+@media(pointer:coarse) and (max-height:460px){
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) {--tabs-height:0px;padding-block-end:0}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):not(.mark-bar-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #bottomSlot {display:none!important}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open).mark-bar-open:has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #bottomSlot #appTabs {display:none!important}

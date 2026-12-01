@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v375",
+      "date": "2026-12-01",
+      "changes": [
+        "Desktop layout, typography and side-panel overhaul across wide monitors, immediate mouse drag and double-click highlighting, Ctrl+F in-page search including Cram, hover abbreviation tooltips, faster cold Read and Study loads, multi-window answer safety, and full desktop keyboard navigation."
+      ]
+    },
+    {
       "version": "v374",
       "date": "2026-12-01",
       "changes": [

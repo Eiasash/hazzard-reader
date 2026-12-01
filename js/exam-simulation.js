@@ -33,10 +33,18 @@ window.HazzardSimulation = (() => {
   }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
   function merge(a,b){
-    if(!a)return b;
-    const history={...b.history};for(const[id,r]of Object.entries(a.history))if(!history[id]||r.at>=history[id].at)history[id]=r;
+    if(!a)return b;if(!b)return a;
+    const history={...b.history};for(const[id,r]of Object.entries(a.history||{}))if(!history[id]||r.at>=history[id].at)history[id]=r;
     let session=(a.at>=b.at?a:b).session;
-    if(a.session&&b.session&&a.session.id===b.session.id){const rank={running:0,submitting:1,submitted:2};session=rank[a.session.status]===rank[b.session.status]?(a.session.at>=b.session.at?a.session:b.session):rank[a.session.status]>rank[b.session.status]?a.session:b.session;}
+    if(a.session&&b.session&&a.session.id===b.session.id){
+      const rank={running:0,submitting:1,submitted:2};
+      const newer=rank[a.session.status]===rank[b.session.status]?(a.session.at>=b.session.at?a.session:b.session):rank[a.session.status]>rank[b.session.status]?a.session:b.session;
+      const older=newer===a.session?b.session:a.session;
+      if(newer.status==='running'&&older.status==='running'){
+        const idSet=new Set(newer.ids);
+        session={...newer,answers:{...older.answers,...newer.answers},flags:[...new Set([...older.flags,...newer.flags])].filter(id=>idSet.has(id))};
+      }else session=newer;
+    }
     return {version:1,at:Math.max(a.at,b.at),session,history};
   }
   function write(v){if(!valid(v))throw Error('Exam simulation could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
@@ -325,14 +333,14 @@ window.HazzardSimulation = (() => {
       }catch(e){error=e.message;render();}finally{busy=false;}
     });
     listen(document,'keydown',e=>{
-      if(host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable=true]')||document.querySelector('dialog[open]'))return;
+      if(host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
       if(e.key==='Escape'&&(confirmSubmit||exitAttempt||gridOpen)){
         e.preventDefault();confirmSubmit=false;exitAttempt=null;gridOpen=false;render();return;
       }
-      if(!host.querySelector('.mcq-options'))return;
+      if(confirmSubmit||exitAttempt||gridOpen||!host.querySelector('.mcq-options'))return;
       const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
       const arrow=!e.target.closest?.('.mcq-lab-scroll,.table-scroll');
-      const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest?.('a,button,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
+      const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest?.('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-choice]')[choiceIdx]:action?host.querySelector('[data-sim="'+action+'"]'):null;
       if(button&&!button.disabled&&button.getClientRects().length){e.preventDefault();button.click();}
     });

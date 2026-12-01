@@ -897,7 +897,21 @@ window.HazzardMCQ = (() => {
     return p===null||record(p)&&[25,50,100].includes(p.size)&&Array.isArray(p.ids)&&p.ids.length>0&&p.ids.length<=100&&new Set(p.ids).size===p.ids.length&&p.ids.every(id=>/^mcq-[a-f0-9]{24}$/.test(id))&&validStore({version:1,answers:p.answers})&&Object.keys(p.answers).every(id=>p.ids.includes(id))&&typeof p.finished==='boolean'&&typeof p.retry==='boolean'&&Number.isInteger(p.position)&&p.position>=0&&p.position<p.ids.length&&Number.isFinite(p.at);
   }
   function readPaper(){const value=HazzardStorage.readProtected(PAPER_KEY,()=>null);if(value===null)return null;if(!validPaper(value))throw Error('Unreadable saved MCQ paper');return {...value,settings:{...value.settings,topic:value.settings.topic||'all',year:choicesOf(value.settings.year),level:[...new Set(choicesOf(value.settings.level).filter(v=>v!=='unspecified').map(v=>v==='Basic'?'Subspec':v))],sources:[...new Set(value.settings.sources.map(normalizeSource))]}};}
-  function mergePaper(current,incoming){return current.at>=incoming.at?current:incoming;}
+  function mergePaperAnswers(a={},b={}){
+    const out={...a};
+    for(const [id,ans] of Object.entries(b)){
+      if(!out[id]||(ans?.at??0)>=(out[id]?.at??0))out[id]=ans;
+    }
+    return out;
+  }
+  function mergePaper(current,incoming){
+    if(!current)return incoming;if(!incoming)return current;
+    const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
+    if(newer.paper&&older.paper&&newer.paper.ids.length===older.paper.ids.length&&newer.paper.ids.every((id,i)=>id===older.paper.ids[i])){
+      return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+    }
+    return newer;
+  }
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   function shuffledBank(list,seed,law){
     let state=seed>>>0;
@@ -1411,7 +1425,7 @@ window.HazzardMCQ = (() => {
       if(loaded)flushErrorRule();
       if(reviewMode&&items.length){try{reviewBatch=HazzardReview.todayBatch(items,officialReview);if(reviewBatch)position=reviewDisplayPosition();}catch{storageError='Review queue could not be read.';}}
       let flagsError='';try{personal=readFlags();systemPrefs=readSystem();}catch{flagsError='Personal topic flags or source choices could not be read. Existing data has not been overwritten.';}
-      try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){paper=saved.paper;settings=saved.settings;}if(paper)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
+      try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){const wasLoaded=loaded&&!!paper;paper=saved.paper;settings=saved.settings;if(paper&&!wasLoaded)position=paper.position;}else if(paper&&!loaded)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
       catch{storageError='Saved answers could not be read. Existing data has not been overwritten.';}
       for(const [id,a]of pending)answers.set(id,a);
       missedIds=null;
@@ -1447,7 +1461,11 @@ window.HazzardMCQ = (() => {
         if(pending.size){const saved=mergeStore(readStore(false),{version:1,answers:Object.fromEntries(pending)});HazzardStorage.setItem(KEY,JSON.stringify(saved));for(const [id,a] of pending){if(!persistedAnswer(id,a))throw Error('Answer not persisted');answers.set(id,saved.answers[id]);const action=pendingLogs.get(id);if(action){appendLog(action);pendingLogs.delete(id);}const undo=pendingUndos.get(id);if(undo){removeLog(undo);pendingUndos.delete(id);}pending.delete(id);}}
         if(mockMode){
           if(paper)paper.position=position;
-          const value={version:1,settings,paper},stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
+          const stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
+          if(paper&&stored?.paper&&stored.paper.ids.length===paper.ids.length&&stored.paper.ids.every((id,i)=>id===paper.ids[i])&&!paperPending){
+            paper.answers=mergePaperAnswers(stored.paper.answers,paper.answers);
+          }
+          const value={version:1,settings,paper};
           if(savedContent(value)!==savedContent(stored)){
             if(paper&&!(stored?.paper?.finished&&paper.finished))paper.at=Date.now();
             HazzardStorage.setItem(PAPER_KEY,JSON.stringify({...value,at:Date.now()}));
@@ -1619,7 +1637,7 @@ window.HazzardMCQ = (() => {
         host.querySelector('[data-mcq="'+restore+'"]')?.focus({preventScroll:true});
         return;
       }
-      if(host.hidden||!host.getClientRects().length||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable=true]')||document.querySelector('dialog[open]'))return;
+      if(host.hidden||!host.getClientRects().length||paperConfirm||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
       const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
       const arrow=!e.target.closest('.mcq-lab-scroll,.table-scroll');
       const action=e.key.toLowerCase()==='u'?'unsure':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
@@ -1950,11 +1968,11 @@ window.HazzardMCQ = (() => {
       }
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
       const targets=resolveReadingTargets(q);
-      syncCompanionMetadata(q);
       const state=stateFor(q),review=HazzardReview.read().items[q.id],canUndo=!reviewingPaper&&!timedRun()&&lastAnswer?.id===q.id&&(lastAnswer.kind==='unsure'||lastAnswer.at===state.at&&state.checked),accepted=q.accepted||[q.c],correct=state.checked&&accepted.includes(state.selected),script=questionScript(q),letters=script.letters,order=optionOrder(q,bankMode);content.dataset.bankId=q.id;
       const savedArrival=arrivalId&&window.HazzardAnswerHighlights.items().some(m=>m.id===arrivalId&&m.questionId===q.id);
       const paperReview=mockMode&&!!paper?.finished&&reviewingPaper;
       const shown=paperReview||(state.checked&&!timedRun());
+      syncCompanionMetadata(shown?q:null);
       const lockOptions=paperReview||(state.checked&&!timedRun());
       const unsurePressed=isUnsurePressed(q,state,review);
       const resultClass=!state.checked?'wrong':correct?'correct':'wrong';
@@ -2073,11 +2091,11 @@ window.HazzardMCQ = (() => {
         }
         if(mockMode&&new URL(location.href).searchParams.get('n')!=='builder'&&history.state?.mcqMockView){building=history.state.mcqMockView.building;articleSelected=history.state.mcqMockView.articleSelected;}
         let view=history.state?.mcqView;
-        const rawTarget=(bankMode||directoryPick)&&!reviewMode?new URL(location.href).searchParams.get('q'):null;
+        const rawTarget=!mockMode&&!reviewMode?new URL(location.href).searchParams.get('q'):null;
         const snapMcq=history.state?.hazzardSnapshot?.mcq;
         const snapMatchesTarget=!rawTarget||(snapMcq?.id&&currentId(snapMcq.id)===currentId(rawTarget));
         const tabVisit=(history.state?.hazzardTabReturn?history.state.hazzardPracticeTab:null)||(snapMcq&&!snapMcq.browsing&&snapMatchesTarget?snapMcq:null);
-        const target=(bankMode||directoryPick)&&!reviewMode&&!tabVisit&&!(history.state?.hazzardTabReturn&&view?.id)?rawTarget:null;
+        const target=!mockMode&&!reviewMode&&!tabVisit&&!(history.state?.hazzardTabReturn&&view?.id)?rawTarget:null;
         if(bankMode&&!reviewMode&&!redoMode&&!specialScope()&&!freshCollection&&!location.hash){
           // The browser may restore a question URL before its history entry.
           // Reuse its saved view only when it belongs to this exact question.
@@ -2249,7 +2267,7 @@ window.HazzardMCQ = (() => {
     });
     listen(host,'click',event=>{
       const link=event.target.closest('.mcq-citations a[href], .mcq-explanation a[href]');
-      if(link&&host.contains(link)){
+      if(link&&host.contains(link)&&!event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
         const url=new URL(link.href,location.href),ch=url.searchParams.get('chapter');
         if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();saveView();save();openPreview(url.href,host,link);return;}
       }
@@ -2439,6 +2457,10 @@ window.HazzardMCQ = (() => {
         const nextState={selected:chosenIndex,checked:true,at:Math.max(Date.now(),(prev?.at||0)+1)};
         paper.answers[id]=nextState;paper.position=position;
         try{
+          const stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
+          if(stored?.paper&&stored.paper.ids.length===paper.ids.length&&stored.paper.ids.every((x,i)=>x===paper.ids[i])){
+            paper.answers={...mergePaperAnswers(stored.paper.answers,paper.answers),[id]:nextState};
+          }
           const now=Date.now();paper.at=now;
           HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper,at:now}));
           paperPending=false;storageError='';
@@ -2502,8 +2524,9 @@ window.HazzardMCQ = (() => {
         const savedRev=HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:reviewMode}));
         undo.reviewAt=savedRev.items[q.id].at;
         if(mockMode&&paper){
-          const pid=paperId(q),now=Date.now();
-          const nextPaper={...paper,position,at:now,answers:{...paper.answers,[pid]:nextState}};
+          const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
+          const baseAns=stored?.paper&&stored.paper.ids.length===paper.ids.length&&stored.paper.ids.every((x,i)=>x===paper.ids[i])?mergePaperAnswers(stored.paper.answers,paper.answers):paper.answers;
+          const nextPaper={...paper,position,at:now,answers:{...baseAns,[pid]:nextState}};
           HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:nextPaper,at:now}));
           paper=nextPaper;paperPending=false;
         }

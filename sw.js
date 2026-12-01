@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v374'; // On-demand reading and question data.
+const CACHE_VERSION = 'v375'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
@@ -192,22 +192,6 @@ self.addEventListener('message', event => {
     return;
   }
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
-  if(event.data?.type==='HAZZARD_WARM_VISITED'&&Array.isArray(event.data.urls)){
-    event.waitUntil((async()=>{
-      const cache=await openShellCache(),scope=self.registration.scope;
-      for(const raw of event.data.urls){
-        try{
-          const u=new URL(raw,scope);if(!u.href.startsWith(scope))continue;
-          const clean=u.origin+u.pathname;
-          if(!(await cache.match(clean))){
-            const resp=await fetch(clean,{cache:'force-cache'});
-            if(resp.ok&&resp.type==='basic')await cache.put(clean,resp);
-          }
-        }catch{}
-      }
-    })());
-    return;
-  }
   if(event.data?.type==='HAZZARD_WARM_VISITED'&&Array.isArray(event.data.urls)){
     event.waitUntil((async()=>{
       const cache=await openShellCache(),scope=self.registration.scope;
