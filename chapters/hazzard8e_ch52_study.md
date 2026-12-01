@@ -70,7 +70,7 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 - The chapter estimates **approximately 240 million** people worldwide and **at least 32 million** in the United States have symptomatic osteoarthritis. In the data it cites, osteoarthritis ranked **third for years lived with disability** in the United States and was the most common cause of mobility limitation in older adults (p779).
 - **1 in 2** lifetime risk of developing symptomatic knee OA (p779).
 - Hip or knee osteoarthritis carries **20% excess mortality** compared with adults without it (p779).
-- Among adults older than **60** years, radiographic osteoarthritis affects **20% to 40%** at the hand and **30% to 40%** at the knee. In the cited populations, symptomatic osteoarthritis affects **13% to 26%** at the hand, **10% to 14%** at the knee, approximately **10%** at the hip among adults aged **45** years or older, and **17%** at the foot among adults older than **50** years (disabling in **9.5%**) (p779).
+- Among adults older than **60** years in North America, radiographic osteoarthritis affects approximately **20% to 40%** at the hand and **30% to 40%** at the knee. In the cited populations, symptomatic osteoarthritis affects **13% to 26%** at the hand, **10% to 14%** at the knee, approximately **10%** at the hip among adults aged **45** years or older, and, in one study, **17%** at the foot among adults older than **50** years (disabling in **9.5%**) (p779).
 - The estimated United States economic burden is **approximately $65 billion** in lost wages and **more than $100 billion** in medical costs annually (p779).
 
 **Risk factors**
@@ -103,7 +103,7 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 
 **Surgery & prevention**
 - High tibial osteotomy has an **approximately 25%** failure rate at **10 years** (p789).
-- After total joint replacement, **20% to 30%** of patients are not satisfied; maximal improvement occurs within **3 to 6 months** and plateaus by **9 to 12 months**, and implants typically last **15 years or more** (p789).
+- After total joint replacement, **20% to 30%** of patients are not satisfied; maximal improvement is usually seen within **3 to 6 months** and plateaus by **9 to 12 months**, and implants typically last **15 years or more** (p789).
 - For first carpometacarpal (CMC, thumb-base) osteoarthritis after failed conservative care, **trapeziectomy** is the surgical procedure of choice (p790).
 - For prevention, the Physical Activity Guidelines for Americans recommend **at least 150 minutes** of moderate-intensity or **at least 75 minutes** of vigorous-intensity aerobic activity per week (p790).
 

@@ -15,7 +15,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 ## What matters to this patient?
 
-**Competing perspectives, pp. 109–110.** A clinician may see a chance to prolong life with chemotherapy, the patient may value the energy to see family, and a caregiver may struggle to arrange infusions. Ask which benefit would justify which burden. The U.S. legal examples in this chapter illustrate the development of informed choice. For an Israeli proxy or end-of-life directive, use the Israeli provisions above.
+**Competing perspectives, pp. 109–110.** A clinician may see a chance to prolong life with chemotherapy, the patient may value the energy to see family, and a caregiver may struggle to arrange infusions. Ask which benefit would justify which burden. The U.S. legal examples in this chapter illustrate the development of informed choice. For an Israeli proxy or end-of-life directive, use the Israeli provisions below.
 
 **How wording changes choices, p. 110.** Expected utility theory describes a person weighing possible outcomes rationally. Prospect theory describes what people actually tend to do. They often choose certainty when a result is framed as a gain and accept a gamble when it is framed as a loss. Describe equivalent benefits and harms consistently and check whether the patient's preference remains the same.
 
@@ -75,7 +75,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 - In a review of **41** studies (**2,541** symptomatic patients) evaluating noninvasive imaging for **70% to 99%** carotid stenosis, Doppler ultrasound had **89%** sensitivity and **84%** specificity, and noncontrast MRA had **88%** sensitivity and **84%** specificity (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
-- In the same review, contrast-enhanced MRA had **95%** sensitivity and **93%** specificity, CTA had **77%** sensitivity and **95%** specificity, and the lower specificity of MRA may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>, Table 7-2).
+- In the same review, contrast-enhanced MRA had **95%** sensitivity and **93%** specificity, CTA had **77%** sensitivity and **95%** specificity, and the lower specificity of noncontrast MRA may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
 - Individual advance care planning concepts can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).
 

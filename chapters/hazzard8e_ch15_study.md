@@ -26,7 +26,7 @@ A patient who was managing independently yesterday and is now quiet, distractibl
 
 Delirium signals an acute physiological insult. Clinician judgment alone is inadequate for identification. The chapter favors the balance of brevity, accuracy, and ED acceptability of bCAM (brief Confusion Assessment Method), RASS (Richmond Agitation Sedation Scale), and the 4AT; identifying the precipitating illness remains essential (<a href="?chapter=15#p209">p209</a>).
 
-Environmental modifications include soundproof curtains to reduce ambient noise, hearing assistance to improve communication, reclining and padded seating to improve comfort and limit pressure injury, clocks, signs, and staff-name boards to support orientation, nonslip floors, rails, lighting, and commodes to reduce falls, and diurnal lighting to support sleep. Protocols address delirium, dementia and caregiver capacity, abuse, falls, frailty, medication safety, and vulnerability (<a href="?chapter=15#book-table-15-1">Tables 15-1</a> and <a href="?chapter=15#book-table-15-2">15-2</a>, <a href="?chapter=15#p209">p209</a>).
+Environmental modifications include soundproof curtains to reduce ambient noise, hearing assistance to improve communication when hearing is impaired, reclining and padded seating to improve comfort and limit pressure injury, clocks, signs, and staff-name boards to support orientation, nonslip floors, rails, lighting, and commodes to reduce fall risk, and diurnal lighting to support sleep. Protocols address delirium, dementia and caregiver capacity, abuse, falls, frailty, medication safety, and vulnerability (<a href="?chapter=15#book-table-15-1">Tables 15-1</a> and <a href="?chapter=15#book-table-15-2">15-2</a>, <a href="?chapter=15#p209">p209</a>).
 
 Separate baseline vulnerability from the immediate insult. Dementia, sensory impairment and limited mobility can lower the threshold at which an infection, hypoxia, a medication change or pain precipitates delirium. <a href="?chapter=15#book-table-15-3">Table 15-3</a> lists male sex among the baseline factors. Identify and treat a plausible trigger, and pass the time course and observed attention deficit to the receiving team. [Risk factors, p. 210](?chapter=15#exam-p210-mcq-c040b7a76725684cad927088).
 
@@ -78,9 +78,9 @@ Within **ED dementia screening**, even one AMT4 error flags higher risk. A well-
 
 <a id="p212"></a>**[<a href="?chapter=15#p212">p. 212</a>]**
 
-After delirium is excluded, approximately **31%** of emergency department patients older than **65** still have concern for cognitive dysfunction, which is associated with longer stays, falls, admissions, return visits and readmissions, and dissatisfaction. The chapter stresses that proof of emergency department delirium prevention or treatment benefit remains limited, even for plausible orientation and lighting strategies (<a href="?chapter=15#p212">p212</a>).
+After delirium is excluded, approximately **31%** of emergency department patients older than **65** still have concern for cognitive dysfunction, which is associated with longer stays, fall risk, admissions, return visits and readmissions, and dissatisfaction. The chapter stresses that proof of emergency department delirium prevention or treatment benefit remains limited, even for plausible orientation and lighting strategies (<a href="?chapter=15#p212">p212</a>).
 
-On the **Caregiver AD8**, a reliable informant identifies change over the preceding years in judgment, hobbies and interests, repetitive statements, learning appliances or tools, remembering the month or year, handling complex finances, keeping appointments, and consistent thinking or memory problems. Each affirmative response scores **1** point, and a score of **2 or higher** indicates high dementia risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>).
+On the **Caregiver AD8**, a reliable informant identifies change caused by thinking and memory problems over the last several years in judgment, hobbies and interests, repetitive statements, learning appliances or tools, remembering the month or year, handling complex finances, keeping appointments, and consistent thinking or memory problems. Each affirmative response scores **1** point, and a score of **2 or higher** indicates high dementia risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>).
 
 **AMT4:** age, birthday, place and year. **Any error** indicates high dementia risk in this dementia-screening use. This differs from the graded AMT4 subscore within the 4AT (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>; <a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>).
 
@@ -90,7 +90,7 @@ On the **Caregiver AD8**, a reliable informant identifies change over the preced
 
 Informant cAD8 (caregiver-administered Alzheimer’s Disease-8) can be used when the patient is unavailable or uncooperative and assesses **change from baseline**. It avoids the education-related false negatives seen with some performance-based instruments. These tests **do not diagnose dementia**: reported positive likelihood ratios are mostly **1–4**, negative ratios **0.17–0.39**, against imperfect reference standards (<a href="?chapter=15#p213">p213</a>).
 
-**Elder abuse** encompasses physical or psychological harm, financial exploitation, and neglect. Up to **10%** of older adults in the United States experience abuse annually, and as few as **1 in 14** cases are reported, in part because fear of retaliation can suppress disclosure. The chapter describes the Senior Aid Tool as sensitive and reasonably specific, though it still awaits external validation, feasibility assessment, and outcome-impact evaluation (<a href="?chapter=15#p213">p213</a>).
+**Elder abuse** encompasses physical or psychological harm, financial exploitation, and neglect. Up to **10%** of older adults in the United States experience abuse annually, and as few as **1 in 14** cases are reported, and fear of retaliation can suppress disclosure. The chapter describes the Senior Aid Tool as sensitive and reasonably specific, though it still awaits external validation, feasibility assessment, and outcome-impact evaluation (<a href="?chapter=15#p213">p213</a>).
 
 **Falls:** adults older than **65** account for **one-fourth** of trauma admissions. Among community-dwelling adults older than **65**, about **one-third** fall each year, rising to **50%** after age **80**. Within **1 year** after an emergency department evaluation for an initial fall, **36% to 50%** experience a recurrent fall, emergency department revisit, or death (a composite adverse outcome rather than a recurrent-fall rate alone). Risk is multifactorial, and no widely accepted post-ED fall risk instrument exists (<a href="?chapter=15#p213">p213</a>).
 
@@ -118,7 +118,7 @@ A person may fear retaliation or depend on the individual who accompanied them. 
 
 Begin with **AMT4 cognitive assessment**, ask abuse questions, then judge whether the patient can reliably report abuse. If confident, integrate the answers, chief complaint and observations (performing the physical assessment if suspicion remains uncertain); if not confident, perform the physical assessment before forming suspicion (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
 
-Senior Aid abuse questions cover the preceding **6 months**: needing help with bathing, dressing, shopping, banking, or meals and whether that assistance is reliably available; insulting or belittling language; being told one causes too much trouble; threats or emotional harm; coercion to sign papers or misuse money; and attempted physical harm (<a href="?chapter=15#p214">p214</a>).
+Senior Aid abuse questions cover the preceding **6 months**: needing help with bathing, dressing, shopping, banking, or meals and whether that assistance is reliably available; insulting or belittling language from someone close; being told one causes too much trouble; threats or emotional harm from someone close; coercion to sign papers or misuse money; and attempted physical harm by someone close (<a href="?chapter=15#p214">p214</a>).
 
 Physical findings **highly suggestive** of abuse include unusual, multiple, or large bruises, intentional-pattern burns, patterned injuries, suspicious abrasions or lacerations, and neglect. Findings that **may suggest** abuse include dehydration, poorly controlled illness, malnutrition, and tender or swollen areas. Specific concerning circumstances include genital trauma or infection suggesting sexual abuse, concerning fractures, and an unusual delay in seeking help (<a href="?chapter=15#p214">p214</a>).
 
@@ -160,7 +160,7 @@ Geriatric emergency care can use observation units, focused practitioners, or lo
 
 <a id="p219"></a>**[<a href="?chapter=15#p219">p. 219</a>]**
 
-Transitional-care nursing reduced admission and readmission rates in observational studies across three academic hospitals while increasing **72-hour** return visits; specialized geriatric emergency medicine nurses and volunteer models require training, leadership, and quality control. Telemedicine and technology-assisted screening are emerging approaches whose proposed uses still require evaluation. Sustainable care depends on local, collaborative, and patient-centered improvement (<a href="?chapter=15#p219">p219</a>). Further reading on these models continues on <a href="?chapter=15#p220">p220</a>.
+Transitional-care nursing reduced admission and readmission rates in two observational studies across three academic hospitals while increasing **72-hour** return visits; specialized geriatric emergency medicine nurses and volunteer models require training, leadership, and quality control. Telemedicine and technology-assisted screening are emerging approaches whose proposed uses still require evaluation. Sustainable care depends on local, collaborative, and patient-centered improvement (<a href="?chapter=15#p219">p219</a>). Further reading on these models continues on <a href="?chapter=15#p220">p220</a>.
 
 ## Key numbers
 
@@ -175,33 +175,6 @@ Transitional-care nursing reduced admission and readmission rates in observation
 - Up to **10%** of older adults in the United States experience some form of abuse each year; as few as **1 in 14** cases are reported (<a href="?chapter=15#p213">p213</a>).
 
 - Senior Aid abuse questions cover the last **6 months** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
-
-## Israeli context
-
-**שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב. לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים. בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [שנתון ברוקדייל 2024, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).
-
-**חשד להתעמרות בחסר ישע.** בחוזר מנכ״ל 22/03 נדרשת בדיקה רפואית מיידית ויסודית, ביחידות לפי שיקול דעת המטפל ובשפת המטופל. מזמינים מיד עובד סוציאלי ומתעדים את הממצאים ואת השיחה. כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה. אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
-
-## שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי — not from Hazzard
-
-*מקור מחוץ להזארד (not from Hazzard) — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
-
-### ביקורים וביקורים חוזרים במחלקות לרפואה דחופה (נתוני 2022)
-הנתונים בלוח **2.21** (המבוססים על דיווח של **29** בתי חולים לאשפוז כללי לשנת **2022**, ונותרו זהים בשנתונים **2024** ו־**2025**) מתייחסים למספר הפניות שנרשמו במלר״דים ללא ביקורים עקב לידה, כך שאדם שביקר יותר מפעם אחת נספר בכל ביקור. מתוך **2,884.2** אלף ביקורים בכלל האוכלוסייה, בני **65** ומעלה היוו **23.3%** (**672.4** אלף ביקורים: **319.4** אלף גברים ו־**353.1** אלף נשים) (שנתון 2025, עמ׳ 133, 162).
-
-שיעור הביקורים ל־**1,000** נפש בקרב בני **65** ומעלה עמד על **559.5** (לעומת **300.0** בכלל האוכלוסייה), ועלה בחדות עם הגיל — פי **2.5** בקירוב בין קבוצת הגיל הצעירה למבוגרת ביותר: **419.0** בגילי **65–74** (**461.5** בגברים ו־**382.0** בנשים), **712.3** בגילי **75–84** (**764.2** בגברים ו־**671.9** בנשים), ו־**1,046.8** בגיל **85** ומעלה (**1,140.6** בגברים ו־**989.1** בנשים) (שנתון 2025, עמ׳ 133, 162). שיעור **הביקורים החוזרים בתוך 30 ימים** (ביקור חוזר במלר״ד של אחד מבתי החולים בתוך חודש ממועד השחרור ממלר״ד) עמד על **22.2%** בקרב בני **65** ומעלה לעומת **17.5%** בכלל האוכלוסייה, ועלה במתינות עם הגיל: **21.1%** בגילי **65–74**, **22.9%** בגילי **75–84**, ו־**23.1%** בגיל **85** ומעלה (שנתון 2025, עמ׳ 133, 162).
-
-### שיעורי אשפוז כללי וחלקם של בני 65+
-נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים. בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה). בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה). במגמה ארוכת הטווח מאז שנת **2000** (**494** אשפוזים ל־**1,000** בני 65+) שיעורי האשפוז נמצאים במגמת ירידה, עם ירידה חריגה בשנת **2020** (**349** ל־**1,000**) ועלייה חלקית בשנים **2021–2022** שנותרה נמוכה מרמת **2019** (שנתון 2025, עמ׳ 133, 163).
-
-מבחינת חלקם מכלל האשפוזים הכלליים (לוח **2.23**, שנתון 2025, עמ׳ 134, 164), בשנת **2023** בני **65** ומעלה היוו **38.8%** מכלל האשפוזים הכלליים אף שהם מהווים **12.7%** בלבד מהאוכלוסייה, ובני **75** ומעלה היוו **22.1%** מכלל האשפוזים (**5.6%** מהאוכלוסייה), ובני **85** ומעלה היוו **8.0%** מהאשפוזים. בשנתון **2024** (נתוני **2022**, עמ׳ 136) דווח כי בני **65** ומעלה היוו **38.2%** מהאשפוזים (**12.4%** מהאוכלוסייה) ובני **75** ומעלה **20.4%** מהאשפוזים (**5.3%** מהאוכלוסייה; בלוח **2.23** המעודכן בשנתון **2025** עודכן נתון **2022** של בני 75+ ל־**21.6%**).
-
-### התפלגות לפי מחלקות ומשך שהייה ממוצע
-המחלקה השכיחה ביותר לאשפוז בני **65** ומעלה (לוח **2.25**, שנתון 2025, עמ׳ 134, 166) היא **מחלקה פנימית** (ולא גריאטריה חריפה), שהיוותה **44.0%** מכלל אשפוזי בני **65** ומעלה בשנת **2023** (לעומת **41.2%** בשנת **2022** בשנתון 2024). אחריה בשנת **2023** דורגו **כירורגיה כללית** (**15.4%**), **אורתופדיה** (**6.3%**), **אורולוגיה** (**4.3%**), **טיפול נמרץ לב** (**3.8%**), **עיניים** (**3.8%**) ו**גריאטריה חריפה** (**3.5%**; לעומת **3.4%** בשנת **2022**). בבחינת שיעור בני **65** ומעלה מתוך כלל המאושפזים בכל מחלקה (לוח **2.24**, ללא גריאטריה חריפה שבה שיעורם **99.3%**), חלקם גבוה במיוחד במחלקות **קורונה** (**81.8%**), **כירורגית כלי דם** (**64.9%**), **פנימית** (**64.1%**) ו**עיניים** (**62.9%**; בשנתון 2024 צוינו בטקסט קורונה, כירורגית כלי דם ופנימית, וב־2025 נוספה עיניים) (שנתון 2025, עמ׳ 134, 165).
-
-משך **השהייה הממוצעת** של בני **65** ומעלה בכלל המחלקות הכלליות בשנת **2023** היה **4.7 ימים** (לעומת **3.7 ימים** בכלל האוכלוסייה, ו־**4.9 ימים** לעומת **3.8 ימים** בשנת **2022** בשנתון 2024; לוח **2.26**, שנתון 2025, עמ׳ 134, 167). המחלקות שבהן השהייה הממוצעת של בני **65** ומעלה היא **הארוכה ביותר** (ולא כירורגיה כללית, שבה השהייה היא **3.6 ימים** בשנת **2023** ו־**3.4 ימים** בשנת **2022**) הן **השתלת מוח עצם** (**18.1 ימים** ב־2023; **18.0 ימים** ב־2022), **גריאטריה חריפה** (**9.8 ימים** ב־2023; **10.0 ימים** ב־2022) ו**טיפול נמרץ קורונה** (**6.9 ימים** ב־2023; **7.9 ימים** ב־2022) (שנתון 2025, עמ׳ 134, 167; שנתון 2024, עמ׳ 136, 169).
-
-שאלות בחינה מקושרות: [יוני 2026 שאלה 24](?chapter=bank&q=mcq-c67df43fb4f95364375f911d)
 
 ## Test yourself
 
@@ -232,5 +205,32 @@ Not in the evidence reviewed here (<a href="?chapter=15#p214">p214</a>). The Cli
 Education, individual provider feedback and electronic clinical decision support to improve prescribing safety. ED deprescribing findings should be communicated to the patient's usual clinicians (<a href="?chapter=15#p218">p218</a>).
 
 </details>
+
+## Israeli context
+
+**שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב. לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים. בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [שנתון ברוקדייל 2024, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).
+
+**חשד להתעמרות בחסר ישע.** בחוזר מנכ״ל 22/03 נדרשת בדיקה רפואית מיידית ויסודית, ביחידות לפי שיקול דעת המטפל ובשפת המטופל. מזמינים מיד עובד סוציאלי ומתעדים את הממצאים ואת השיחה. כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה. אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
+
+## שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
+
+### ביקורים וביקורים חוזרים במחלקות לרפואה דחופה (נתוני 2022)
+הנתונים בלוח **2.21** (המבוססים על דיווח של **29** בתי חולים לאשפוז כללי לשנת **2022**, ונותרו זהים בשנתונים **2024** ו־**2025**) מתייחסים למספר הפניות שנרשמו במלר״דים ללא ביקורים עקב לידה, כך שאדם שביקר יותר מפעם אחת נספר בכל ביקור. מתוך **2,884.2** אלף ביקורים בכלל האוכלוסייה, בני **65** ומעלה היוו **23.3%** (**672.4** אלף ביקורים: **319.4** אלף גברים ו־**353.1** אלף נשים) (שנתון 2025, עמ׳ 133, 162).
+
+שיעור הביקורים ל־**1,000** נפש בקרב בני **65** ומעלה עמד על **559.5** (לעומת **300.0** בכלל האוכלוסייה), ועלה בחדות עם הגיל — פי **2.5** בקירוב בין קבוצת הגיל הצעירה למבוגרת ביותר: **419.0** בגילי **65–74** (**461.5** בגברים ו־**382.0** בנשים), **712.3** בגילי **75–84** (**764.2** בגברים ו־**671.9** בנשים), ו־**1,046.8** בגיל **85** ומעלה (**1,140.6** בגברים ו־**989.1** בנשים) (שנתון 2025, עמ׳ 133, 162). שיעור **הביקורים החוזרים בתוך 30 ימים** (ביקור חוזר במלר״ד של אחד מבתי החולים בתוך חודש ממועד השחרור ממלר״ד) עמד על **22.2%** בקרב בני **65** ומעלה לעומת **17.5%** בכלל האוכלוסייה, ועלה במתינות עם הגיל: **21.1%** בגילי **65–74**, **22.9%** בגילי **75–84**, ו־**23.1%** בגיל **85** ומעלה (שנתון 2025, עמ׳ 133, 162).
+
+### שיעורי אשפוז כללי וחלקם של בני 65+
+נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים. בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה). בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה). במגמה ארוכת הטווח מאז שנת **2000** (**494** אשפוזים ל־**1,000** בני 65+) שיעורי האשפוז נמצאים במגמת ירידה, עם ירידה חריגה בשנת **2020** (**349** ל־**1,000**) ועלייה חלקית בשנים **2021–2022** שנותרה נמוכה מרמת **2019** (שנתון 2025, עמ׳ 133, 163).
+
+מבחינת חלקם מכלל האשפוזים הכלליים (לוח **2.23**, שנתון 2025, עמ׳ 134, 164), בשנת **2023** בני **65** ומעלה היוו **38.8%** מכלל האשפוזים הכלליים אף שהם מהווים **12.7%** בלבד מהאוכלוסייה, ובני **75** ומעלה היוו **22.1%** מכלל האשפוזים (**5.6%** מהאוכלוסייה), ובני **85** ומעלה היוו **8.0%** מהאשפוזים. בשנתון **2024** (נתוני **2022**, עמ׳ 136) דווח כי בני **65** ומעלה היוו **38.2%** מהאשפוזים (**12.4%** מהאוכלוסייה) ובני **75** ומעלה **20.4%** מהאשפוזים (**5.3%** מהאוכלוסייה; בלוח **2.23** המעודכן בשנתון **2025** עודכן נתון **2022** של בני 75+ ל־**21.6%**).
+
+### התפלגות לפי מחלקות ומשך שהייה ממוצע
+המחלקה השכיחה ביותר לאשפוז בני **65** ומעלה (לוח **2.25**, שנתון 2025, עמ׳ 134, 166) היא **מחלקה פנימית** (ולא גריאטריה חריפה), שהיוותה **44.0%** מכלל אשפוזי בני **65** ומעלה בשנת **2023** (לעומת **41.2%** בשנת **2022** בשנתון 2024). אחריה בשנת **2023** דורגו **כירורגיה כללית** (**15.4%**), **אורתופדיה** (**6.3%**), **אורולוגיה** (**4.3%**), **טיפול נמרץ לב** (**3.8%**), **עיניים** (**3.8%**) ו**גריאטריה חריפה** (**3.5%**; לעומת **3.4%** בשנת **2022**). בבחינת שיעור בני **65** ומעלה מתוך כלל המאושפזים בכל מחלקה (לוח **2.24**, ללא גריאטריה חריפה שבה שיעורם **99.3%**), חלקם גבוה במיוחד במחלקות **קורונה** (**81.8%**), **כירורגית כלי דם** (**64.9%**), **פנימית** (**64.1%**) ו**עיניים** (**62.9%**; בשנתון 2024 צוינו בטקסט קורונה, כירורגית כלי דם ופנימית, וב־2025 נוספה עיניים) (שנתון 2025, עמ׳ 134, 165).
+
+משך **השהייה הממוצעת** של בני **65** ומעלה בכלל המחלקות הכלליות בשנת **2023** היה **4.7 ימים** (לעומת **3.7 ימים** בכלל האוכלוסייה, ו־**4.9 ימים** לעומת **3.8 ימים** בשנת **2022** בשנתון 2024; לוח **2.26**, שנתון 2025, עמ׳ 134, 167). המחלקות שבהן השהייה הממוצעת של בני **65** ומעלה היא **הארוכה ביותר** (ולא כירורגיה כללית, שבה השהייה היא **3.6 ימים** בשנת **2023** ו־**3.4 ימים** בשנת **2022**) הן **השתלת מוח עצם** (**18.1 ימים** ב־2023; **18.0 ימים** ב־2022), **גריאטריה חריפה** (**9.8 ימים** ב־2023; **10.0 ימים** ב־2022) ו**טיפול נמרץ קורונה** (**6.9 ימים** ב־2023; **7.9 ימים** ב־2022) (שנתון 2025, עמ׳ 134, 167; שנתון 2024, עמ׳ 136, 169).
+
+שאלות בחינה מקושרות: [יוני 2026 שאלה 24](?chapter=bank&q=mcq-c67df43fb4f95364375f911d)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

@@ -8,9 +8,9 @@ Distinguish a new kidney injury from chronic loss of filtration. Urgency depends
 
 A single abnormal creatinine cannot establish chronicity. Compare previous values and look for albuminuria, blood or casts on urine testing and structural changes on imaging persisting for more than three months. Albuminuria and reduced filtration each convey prognostic information. In the US estimate quoted, 47% of adults over 70 met CKD criteria, compared with about 11.5% in the general population. Most were identified by filtration or albuminuria, long before symptoms of kidney failure (<a href="?chapter=83#p1278">p1278</a>–<a href="?chapter=83#p1279">1279</a>).
 
-Chronic kidney disease (CKD) is defined by any of the following persisting for **more than 3 months**: an estimated glomerular filtration rate (eGFR) **below 60 mL/min/1.73 m²** (normal young-adult GFR is approximately **125 mL/min/1.73 m²**), albuminuria (urine albumin-to-creatinine ratio **above 30 mg/g**), hematuria of any degree, urinary casts, or structural abnormalities on kidney imaging (<a href="?chapter=83#p1278">p1278</a>). In the KDIGO staging grid (Figure 83-1, <a href="?chapter=83#p1279">p1279</a>), GFR stages are G1 (**90 or higher**), G2 (**60 to 89**), G3a (**45 to 59**), G3b (**30 to 44**), G4 (**15 to 29**), and G5 (**below 15 mL/min/1.73 m²**), while albuminuria stages are A1 (**below 30 mg/g**), A2 (**30 to 300 mg/g**), and A3 (**above 300 mg/g**). On renal ultrasound, enlarged kidneys suggest polycystic kidney disease, infiltrative disease, amyloidosis, diabetic nephropathy, or HIV nephropathy, whereas small echogenic kidneys point to long-standing CKD (<a href="?chapter=83#p1278">pp1278</a>–<a href="?chapter=83#p1279">1279</a>).
+Chronic kidney disease (CKD) is defined by any of the following persisting for **more than 3 months**: an estimated glomerular filtration rate (eGFR) **below 60 mL/min/1.73 m²** (normal young-adult GFR is approximately **125 mL/min/1.73 m²**), albuminuria (urine albumin-to-creatinine ratio **above 30 mg/g**), hematuria of any degree, urinary casts, or structural abnormalities on kidney imaging (<a href="?chapter=83#p1278">p1278</a>). In the KDIGO staging grid (Figure 83-1, <a href="?chapter=83#p1279">p1279</a>), GFR stages are G1 (**90 or higher**), G2 (**60 to 89**), G3a (**45 to 59**), G3b (**30 to 44**), G4 (**15 to 29**), and G5 (**below 15 mL/min/1.73 m²**), while albuminuria stages are A1 (**below 30 mg/g**), A2 (**30 to 300 mg/g**), and A3 (**above 300 mg/g**). On renal ultrasound, enlarged kidneys can be seen in polycystic kidney disease, infiltrative disease, amyloidosis, diabetic nephropathy, or HIV nephropathy, whereas small kidneys can be congenital or due to long-standing CKD and increased echogenicity is seen in long-standing CKD and infiltrative processes (<a href="?chapter=83#p1278">pp1278</a>–<a href="?chapter=83#p1279">1279</a>).
 
-Review blood pressure, cardiovascular risk, diabetes control, medication doses, nephrotoxic exposures and episodes of AKI. In proteinuric disease, a single ACE (angiotensin-converting enzyme) inhibitor or ARB (angiotensin receptor blocker) can lower pressure and protein loss. Combining them increases complications. In diabetes, consider kidney-protective therapy alongside glucose control. Weigh dietary protein restriction against frailty and unintentional weight loss. If phosphate remains elevated despite dietary changes, use a binder with meals. Correct low vitamin D when present and assess persistent secondary hyperparathyroidism separately. Progressive decline, significant albuminuria, red-cell casts, persistent potassium abnormalities or difficult hypertension are reasons for earlier nephrology involvement and planning (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>, <a href="?chapter=83#p1286">1286</a>, <a href="?chapter=83#p1290">1290</a>).
+Review blood pressure, cardiovascular risk, diabetes control, medication doses, nephrotoxic exposures and episodes of AKI. In proteinuric disease, a single ACE (angiotensin-converting enzyme) inhibitor or ARB (angiotensin receptor blocker) can lower pressure and protein loss. Combining them is associated with increased complications. In diabetes, consider kidney-protective therapy alongside glucose control. Weigh dietary protein restriction against frailty and unintentional weight loss. If phosphate remains elevated despite dietary changes, use a binder with meals. Correct low vitamin D when present and assess persistent secondary hyperparathyroidism separately. Progressive decline, significant albuminuria, red-cell casts, persistent potassium abnormalities or difficult hypertension are reasons for earlier nephrology involvement and planning (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>, <a href="?chapter=83#p1286">1286</a>, <a href="?chapter=83#p1290">1290</a>).
 
 CKD is usually asymptomatic until GFR falls below approximately **15 to 20 mL/min/1.73 m²** (<a href="?chapter=83#p1278">p1278</a>).
 
@@ -20,9 +20,9 @@ The textbook blood pressure target in CKD is a **systolic blood pressure of 120 
 
 > **Current practice: Blood pressure targets in CKD.** KDIGO (Kidney Disease: Improving Global Outcomes) suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD. A routine unstandardized clinic reading is not equivalent. Choose a less intensive target when symptomatic orthostasis, frailty or limited life expectancy warrants it. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
-Renin-angiotensin system (RAS) blockade with an angiotensin-converting enzyme inhibitor (ACEI) or angiotensin receptor blocker (ARB) is the mainstay in diabetes when diabetic nephropathy is suspected, whereas **combining an ACEI with an ARB is generally not advised** because it increases complications (<a href="?chapter=83#p1279">p1279</a>).
+Renin-angiotensin system (RAS) blockade with an angiotensin-converting enzyme inhibitor (ACEI) or angiotensin receptor blocker (ARB) is the mainstay in diabetes when diabetic nephropathy is suspected, whereas **combining an ACEI with an ARB is generally not advised** because it is associated with increased complications (<a href="?chapter=83#p1279">p1279</a>).
 
-Sodium-glucose cotransporter-2 (SGLT2) inhibitors and glucagon-like peptide-1 (GLP-1) receptor agonists reduce CKD progression risk in patients with diabetes, while evidence in nondiabetic CKD is still emerging (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>).
+Sodium-glucose cotransporter-2 (SGLT2) inhibitors and glucagon-like peptide-1 (GLP-1) receptor agonists significantly reduce CKD-associated risks and should be considered in patients with type 2 diabetes and CKD, while data on possible benefit in nondiabetic CKD are still emerging (<a href="?chapter=83#p1279">p1279</a>–<a href="?chapter=83#p1280">1280</a>).
 
 > **Current practice: SGLT2 inhibitors in CKD.** KDIGO recommends an SGLT2 inhibitor in CKD with T2D (type 2 diabetes) and eGFR ≥20 mL/min/1.73 m². For adults with CKD, including those without diabetes, strong indications include eGFR ≥20 with urine ACR ≥200 mg/g, or heart failure irrespective of albuminuria. Once started, continue below eGFR 20 if tolerated until kidney replacement therapy. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
@@ -36,9 +36,9 @@ Discuss dialysis preferences once eGFR falls **below approximately 20 mL/min/1.7
 
 Nephrology referral triggers listed in Key Clinical Points (<a href="?chapter=83#p1278">p1278</a>) are acute kidney injury (AKI), urinary red cell casts, refractory hypertension, persistent potassium abnormalities, recurrent or extensive nephrolithiasis, hereditary kidney disease, **CKD stages 4 to 5**, and severely increased albuminuria; the chapter's later K/DIGO list (<a href="?chapter=83#p1290">p1290</a>) states the filtration threshold as **GFR below 30 mL/min/1.73 m²**.
 
-**Phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate) are used for hyperphosphatemia that is not controlled by dietary phosphate restriction alone (<a href="?chapter=83#p1280">p1280</a>).
+**Phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate) may have to be given for hyperphosphatemia that is not controlled by dietary phosphate restriction alone (<a href="?chapter=83#p1280">p1280</a>).
 
-**Calcitriol** (an active vitamin D analog) is reserved with caution for elevated parathyroid hormone (PTH) that does not respond to plain vitamin D supplementation, because it can cause hypercalcemia and hyperphosphatemia (<a href="?chapter=83#p1280">p1280</a>).
+**Calcitriol** (an active vitamin D analog) may be required, with great care, for significantly elevated parathyroid hormone (PTH) that does not respond to plain vitamin D supplementation, because it can cause hypercalcemia and hyperphosphatemia (<a href="?chapter=83#p1280">p1280</a>).
 
 ## Acute kidney injury
 
@@ -70,11 +70,11 @@ Nephrotic syndrome is defined by proteinuria **above 3 g/day** together with hyp
 
 Immunoglobulin A (IgA) nephropathy is the most common primary glomerulonephritis worldwide: approximately **30% to 40%** of patients progress to ESKD within **20 years**, and ESKD incidence is almost **2 times** higher in patients **older than 50 years** (<a href="?chapter=83#p1283">p1283</a>).
 
-Postinfectious glomerulonephritis (PIGN) typically presents with hematuria and proteinuria **10 to 14 days** after an infection, with hypocomplementemia in **more than 70%** of patients; nearly **50%** require acute dialysis, only about **20%** achieve complete recovery, about **50%** have persistent renal dysfunction, and approximately **30%** progress to ESKD (<a href="?chapter=83#p1283">pp1283</a>–<a href="?chapter=83#p1284">1284</a>).
+Postinfectious glomerulonephritis (PIGN) typically presents with hematuria and proteinuria **10 to 14 days** after an infection, with hypocomplementemia in **more than 70%** of patients; nearly **50%** require acute dialysis, only about **20%** achieve complete recovery, about **50%** have persistent renal dysfunction, and approximately **30%** progress to ESKD (<a href="?chapter=83#p1283">p1283</a>).
 
-Rapidly progressive glomerulonephritis (RPGN) is classified into primary crescentic Types I through V, infectious, multisystem, and medication-induced categories in <a href="?chapter=83#book-table-83-2">Table 83-2</a> (<a href="?chapter=83#p1284">p1284</a>).
+Rapidly progressive glomerulonephritis (RPGN) is classified into primary diffuse crescentic glomerulonephritis (including Types I through V) and forms associated with infectious disease, multisystem disease, or medications in <a href="?chapter=83#book-table-83-2">Table 83-2</a> (<a href="?chapter=83#p1284">p1284</a>).
 
-Corticosteroids are the mainstay of glomerulonephritis therapy, cyclophosphamide is used for crescentic or proliferative disease or life-threatening complications (<a href="?chapter=83#p1284">p1284</a>–<a href="?chapter=83#p1285">1285</a>), and rituximab offers roughly **equivalent potency** to cyclophosphamide (<a href="?chapter=83#p1285">p1285</a>).
+Corticosteroids are the mainstay of glomerulonephritis therapy, cyclophosphamide is considered for crescentic or proliferative disease on biopsy or other potentially life-threatening complications (<a href="?chapter=83#p1284">p1284</a>–<a href="?chapter=83#p1285">1285</a>), and rituximab can be considered, with recent studies suggesting roughly **equivalent potency** to cyclophosphamide (<a href="?chapter=83#p1285">p1285</a>).
 
 Among older adults undergoing kidney biopsy for isolated nephrotic syndrome, membranous nephropathy (approximately **30% to 40%**), minimal change disease (approximately **15%**), and amyloidosis together account for roughly **60%** of cases (<a href="?chapter=83#p1285">p1285</a>).
 
@@ -94,7 +94,7 @@ Hematuria and proteinuria with rapidly rising creatinine should raise concern fo
 
 Drug-induced acute interstitial nephritis may follow a new antibiotic, proton pump inhibitor, NSAID or diuretic. A thorough exposure history matters when the presentation is simply a rise in creatinine. Withdraw the suspected drug promptly and follow recovery. For persistent or uncertain cases, biopsy and corticosteroid treatment require judgment about diagnostic certainty, severity and harms (<a href="?chapter=83#p1287">p1287</a>).
 
-Approximately **80%** of older patients with acute interstitial nephritis show partial or complete recovery within **6 months** (<a href="?chapter=83#p1287">p1287</a>).
+In studies, **80%** of older patients with acute interstitial nephritis show partial or complete recovery within **6 months** (<a href="?chapter=83#p1287">p1287</a>).
 
 Most cases in older adults are drug-induced (chiefly antibiotics, proton pump inhibitors, NSAIDs, and diuretics), and stopping the offending drug is the single most important intervention (<a href="?chapter=83#p1287">p1287</a>).
 
@@ -104,17 +104,17 @@ Rarely, airway involvement in an acute hypersensitivity reaction can cause bronc
 
 Suspect renovascular disease when hypertension is difficult to control or renal function deteriorates unexpectedly. Duplex ultrasound can identify a stenosis, but finding an anatomic lesion does not prove it determines the patient's pressure. A renal vein renin ratio of at least 1.5 favors a pressure response to intervention, with substantial uncertainty for an individual. Medical therapy is first-line for stable disease. CORAL (Cardiovascular Outcomes in Renal Atherosclerotic Lesions) found no overall benefit from adding revascularization. Rapid deterioration with bilateral disease or a solitary functioning kidney warrants a different assessment from stable unilateral narrowing (<a href="?chapter=83#p1287">p1287</a>–<a href="?chapter=83#p1289">1289</a>).
 
-Renovascular hypertension accounts for **2% to 3%** of the general hypertensive population and up to **40%** of patients with refractory hypertension (<a href="?chapter=83#p1287">p1287</a>).
+Renovascular hypertension has an estimated prevalence of **2% to 3%** in the general hypertensive population and perhaps as much as **40%** in patients with refractory hypertension (<a href="?chapter=83#p1287">p1287</a>).
 
 Atherosclerosis accounts for almost **90%** of renovascular disease in the geriatric population. Hazzard calls the other cause **“fibrous dysplasia”** in the prose (<a href="?chapter=83#p1287">p1287</a>) and <a href="?chapter=83#book-table-83-3">Table 83-3</a> (<a href="?chapter=83#p1288">p1288</a>).
 
 > **Current practice: Fibromuscular dysplasia.** the accepted vascular diagnosis is **fibromuscular dysplasia**. [International consensus, 2019](https://pubmed.ncbi.nlm.nih.gov/30648921/).
 
-Duplex ultrasound has sensitivity and specificity in the low- to mid-**90%** range for renal artery stenosis (<a href="?chapter=83#p1288">p1288</a>).
+Duplex ultrasound has reported sensitivity and specificity in the low- to mid-**90%** range for renal artery stenosis (<a href="?chapter=83#p1288">p1288</a>).
 
 A selective renal vein renin ratio of **1.5 or higher** between kidneys predicts a beneficial blood pressure response to revascularization, whereas failure to lateralize does *not* predict a negative response, so overall blood pressure response cannot be predicted confidently from renal vein renin testing (<a href="?chapter=83#p1289">p1289</a>).
 
-In the CORAL trial of **947** patients (median follow-up **3.6 years**), renal revascularization showed no benefit over medical management alone (<a href="?chapter=83#p1289">p1289</a>). For bilateral non-occlusive or solitary-kidney stenosis, **75% to 89%** improve after surgical reconstruction, whereas revascularization to preserve renal function is not worthwhile if serum creatinine exceeds **4 mg/dL** (in bilateral occlusion with serum creatinine below **3 mg/dL**, nearly half achieve a creatinine reduction of more than **20%**) (<a href="?chapter=83#p1289">p1289</a>).
+In the CORAL trial of **947** patients (median follow-up **3.6 years**), renal revascularization showed no benefit over medical management alone (<a href="?chapter=83#p1289">p1289</a>). For bilateral non-occlusive or solitary-kidney stenosis, renal function frequently improves after reconstructive surgery in **75% to 89%**, whereas revascularization to preserve renal function is not worthwhile if serum creatinine exceeds **4 mg/dL** (in bilateral occlusion with serum creatinine below **3 mg/dL**, nearly half achieve a creatinine reduction of more than **20%**) (<a href="?chapter=83#p1289">p1289</a>).
 
 Up to **50%** of renal artery stenoses progress over time, at rates of up to **5% per year** (<a href="?chapter=83#p1289">p1289</a>).
 
@@ -124,11 +124,11 @@ Up to **50%** of renal artery stenoses progress over time, at rates of up to **5
 
 An older patient may scratch through the night despite regular hemodialysis. Examine for dry skin or a drug eruption, review dialysis adequacy and phosphate control, correct iron deficiency when present, and protect and moisturize the skin. Low-dose gabapentin can help persistent uremic itch. Reassess for sedation and impaired balance in someone already at risk of falling. Sedating anticholinergic antihistamines add cognitive and functional burden. Reducing dialysis frequency or increasing an analgesic opioid does not address the renal mechanism (<a href="?chapter=83#p1296">p1296</a>).
 
-Uremic pruritus affects up to **40%** of patients with ESKD. Low-dose gabapentin reduces uremic itch on hemodialysis, whereas diphenhydramine and hydroxyzine should be **avoided** because of anticholinergic adverse effects (<a href="?chapter=83#p1296">p1296</a>).
+Uremic pruritus affects up to **40%** of patients with ESKD. Low-dose gabapentin reduces uremic itch on hemodialysis, whereas diphenhydramine and hydroxyzine should be **avoided** if at all possible because of increased anticholinergic adverse events in older adults (<a href="?chapter=83#p1296">p1296</a>).
 
 Phosphate retention and reduced production of active vitamin D stimulate PTH release. Older dialysis patients experience more bone pain and pathological fractures, and older women may have less bone mineral than younger women with similar dialysis duration. These observations do not imply greater hyperphosphatemia or more severe renal osteodystrophy at older ages. Active vitamin D concentrations showed no correlation with age in the group described. Osteoporosis can coexist with renal osteodystrophy. A history of falls alone does not identify the bone disorder or establish an indication for alendronate (<a href="?chapter=83#p1295">p1295</a>).
 
-In secondary hyperparathyroidism, parathyroid hormone (PTH) begins rising by a GFR of approximately **40 mL/min**, and older dialysis patients also have higher vascular and metastatic calcification than younger dialysis patients (<a href="?chapter=83#p1295">p1295</a>).
+In secondary hyperparathyroidism, parathyroid hormone (PTH) can begin rising at a GFR of **40 mL/min**, and older dialysis patients also have a higher incidence of vascular or metastatic calcification than younger dialysis patients (<a href="?chapter=83#p1295">p1295</a>).
 
 Oral pyridoxine (vitamin B6) supplementation at **50 mg/day** may help older dialysis patients with malnutrition (<a href="?chapter=83#p1295">p1295</a>).
 
@@ -138,13 +138,13 @@ For new loss of function, ask who buys food, who prepares it, whether the patien
 
 In a patient with advanced kidney disease, anorexia, fatigue and nausea are familiar manifestations of uremia. Behavioral change, new confusion, unexplained heart failure or loss of function may be the presenting clue in an older adult. Establish the previous cognitive and functional baseline and assess other reversible contributors. When an older adult with advanced CKD (eGFR below 30 mL/min/1.73 m²) develops new agitation or behavioral change, stop metformin below 30 mL/min/1.73 m² and evaluate the behavior systematically for uremia and other reversible causes (<a href="?chapter=83#p1291">p1291</a> and Chapter 99 <a href="?chapter=99#p1577">p1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>).
 
-End-stage kidney disease (kidney failure) is defined by a GFR **below 15 mL/min/1.73 m²** (<a href="?chapter=83#p1289">p1289</a>). Clinical trials comparing earlier dialysis initiation (GFR **10 to 15 mL/min/1.73 m²**) with later initiation (GFR **7 mL/min/1.73 m²**) showed no significant survival benefit (<a href="?chapter=83#p1291">p1291</a>).
+End-stage kidney disease (kidney failure) is defined by a GFR **below 15 mL/min/1.73 m²** (<a href="?chapter=83#p1289">p1289</a>). Clinical trials comparing earlier dialysis initiation (GFR **10 to 15 mL/min/1.73 m²**) with later initiation (GFR **7 mL/min/1.73 m²**) showed no significant benefit (<a href="?chapter=83#p1291">p1291</a>).
 
 Kidney failure is defined by a filtration threshold, while the decision to start dialysis also depends on symptoms, difficult-to-control complications and the patient's goals. When advanced dementia and uremic delirium are hard to distinguish, agree on the purpose and duration of a trial. The chapter allows **3 to 4 weeks** for uremic cognitive symptoms to clear and describes a planned **4- to 6-week** treatment trial with explicit goals. Decide how the team will assess comfort, cognition or a hoped-for activity before treatment starts (<a href="?chapter=83#p1291">p1291</a>, <a href="?chapter=83#p1293">1293</a>–<a href="?chapter=83#p1294">1294</a>).
 
 Among patients **older than 75 years** placed on a kidney-transplant waitlist, the text states that **fewer than 40%** receive a transplant within **5 years**, whereas Figure 83-4 on the same page plots living plus deceased donor transplants reaching approximately **47% to 48%** at **5 years** (<a href="?chapter=83#p1293">p1293</a>).
 
-A time-limited dialysis trial is typically predetermined at **4 to 6 weeks** (<a href="?chapter=83#p1293">p1293</a>). Up to **one-third** of dialysis patients are withdrawn or voluntarily withdraw from dialysis annually (<a href="?chapter=83#p1296">p1296</a>), and comprehensive conservative care with a nutritional approach can provide an additional **6 to 12 months** off dialysis (<a href="?chapter=83#p1294">p1294</a>).
+A time-limited dialysis trial is typically predetermined at **4 to 6 weeks** (<a href="?chapter=83#p1293">p1293</a>). Up to **one-third** of dialysis patients are withdrawn or voluntarily withdraw from dialysis annually (<a href="?chapter=83#p1296">p1296</a>), and a dietary intervention aimed at avoiding dialysis has been shown to provide an additional **6 to 12 months** off dialysis (<a href="?chapter=83#p1294">p1294</a>).
 
 A cognitively intact patient may ask to stop hemodialysis. Begin by asking what has become intolerable. Explore depression, pain, transport burden or loss of independence and assess understanding of the likely consequences. Document decision-making capacity, involve people the patient wants present and arrange symptom and end-of-life care if he chooses withdrawal. Frailty, nursing-home residence, albumin and the clinician's estimate of survival can inform this discussion, but they cannot tell the patient how to value treatment time, function or independence (<a href="?chapter=83#p1296">p1296</a>–<a href="?chapter=83#p1297">1297</a>).
 
@@ -194,7 +194,7 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 
 - NSAID use **doubles** the risk of acute kidney injury in adults **older than 65 years** (<a href="?chapter=83#p1282">p1282</a>).
 
-- Historic untreated CKD progression declined at approximately **7 to 10 mL/min per year** (<a href="?chapter=83#p1290">p1290</a>).
+- Historically, kidney function in untreated chronic nephropathies such as diabetic nephropathy was estimated to decline by **7 to 10 mL/min per year** (<a href="?chapter=83#p1290">p1290</a>).
 
 - Acute kidney injury by urine output: nonoliguric is **above 400 mL/day**, oliguric is **100 to 400 mL/day**, and anuric is **below 100 mL/day**; nonoliguric AKI carries better outcomes (<a href="?chapter=83#p1280">p1280</a>).
 
@@ -209,40 +209,6 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 - **87%** of nursing home residents died or had decreased functional status within the first year of dialysis (<a href="?chapter=83#p1296">p1296</a>).
 
 - 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>; **50%** in Key Clinical Points, <a href="?chapter=83#p1278">p1278</a>).
-
-## Israeli context
-
-בקבלת מטופל למכון דיאליזה בקהילה בוחנים גם את הניידות, הסיכון לנפילות, הכאב והתמיכה המשפחתית. כלי הבקרה של משרד הבריאות בודק אם המטופל ומשפחתו קיבלו הסבר על החלופות, לרבות טיפול פליאטיבי, ואם בוצעה הערכה תזונתית מלאה תוך 45 יום מהקבלה. [משרד הבריאות, כלי בקרה לדיאליזה בקהילה, עדכון 02.06.2026, עמ׳ 16, סעיפים 5.3–5.7](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=16)
-
-אצל מטופל יציב מבחינה מטבולית שנמצא במכון מעל שלושה חודשים, כלי הבקרה בוחן הערכה תזונתית לפחות אחת לשנה וכן כשיש שינוי במצב, חריגה בבדיקות או בקשה של המטופל או המשפחה. אצל מטופל לא יציב נבדקת הערכה חודשית או לפי שיקול דעת התזונאי. בתיעוד בודקים גם יכולת לקנות מזון, לבשל ולאכול, קשיי לעיסה ובליעה וצריכה בפועל. [משרד הבריאות, כלי הבקרה, עמ׳ 17–18, סעיפים 5.18–5.19](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=17)
-
-בהסבר משרד הבריאות על חוק החולה הנוטה למות מובחנים שני מצבים בסוף החיים. כאשר מתקיימים תנאי החוק, אפשר להימנע מחידוש טיפול מחזורי שיש לו נקודת סיום ברורה. אסור להפסיק טיפול רציף אם ההפסקה עלולה להביא למות החולה. כשאדם יכול להביע את רצונו, מבררים אותו ישירות. אצל מטופל המבקש לוותר על דיאליזה חשוב לברר גם את סיבת הבקשה ואת הסבל שאפשר להקל, כפי שמתואר בפרק בעמ׳ 1296–1297. [משרד הבריאות, המתת חסד, 25.05.2026, הסעיפים ״מה החוק לגבי המתת חסד בישראל״ ו״מה מותר ואסור לעשות במקרה של מחלה סופנית״](https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/)
-
-## חוק החולה הנוטה למות (תשס״ו–2005): הימנעות מהתחלת דיאליזה ואי־חידוש טיפול מחזורי — not from Hazzard
-
-*מקור מחוץ להזארד (not from Hazzard) — חוק החולה הנוטה למות, תשס״ו–2005 (נוסח עדכני נכון ליום **21.01.2024**), והמלצות מותב הוועדה הארצית לחוק החולה הנוטה למות (יום **11.08.2016**).*
-
-### הגדרות יסוד, חזקות ומי מוסמך להכריע
-
-סעיף **2** לחוק קובע כי בקביעת הטיפול הרפואי בחולה הנוטה למות, **מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים**. החוק מגדיר שני מצבי קצה באמצעות קביעת רופא אחראי (מנהל מחלקה או יחידה, מומחה שמונה לכך או רופא מחוזי בקופת חולים) לאחר התייעצות עם הרופאים המומחים המטפלים ובמידת האפשר עם הרופא האישי (סעיפים **3**, **8(ג)**): **חולה הנוטה למות** הוא מטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על 6 חודשים** (סעיף **8(א)**); **חולה בשלב סופי** הוא חולה הנוטה למות שכשלו אצלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שבועיים** (סעיף **8(ב)**).
-
-החוק מבוסס על שתי חזקות מרכזיות. לפי **חזקת הרצון לחיות** (סעיף **4**), חזקה על כל אדם שהוא רוצה להוסיף לחיות אלא אם כן הוכח אחרת מעבר לכל ספק סביר. לפי **חזקת הכשרות** (סעיפים **3**, **6**–**7**), כל אדם שמלאו לו **17 שנים**, מסוגל להביע את רצונו ולא הוכרז פסול דין מוחזק ככשיר מבחינה הכרתית, שכלית ונפשית לקבל החלטות רפואיות. הוצאת מטופל מחזקת הכשרות מותרת רק בהחלטה רפואית מנומקת ומתועדת של הרופא האחראי לאחר התייעצות עם המטפלים, רופאים מומחים רלוונטיים ובמידת האפשר הרופא האישי (סעיף **7**).
-
-### טיפול מחזורי לעומת טיפול רציף: מעמד הדיאליזה בחוק
-
-סעיף **3** מבחין בין **טיפול רפואי מחזורי** — טיפול הניתן באופן מחזורי ובהפסקות כך שאפשר להבחין באופן מעשי וברור בין סיום מחזור אחד לתחילת המחזור הבא (או טיפול שתוכנן מראש באמצעים טכנולוגיים להינתן כמחזורי) — לבין **טיפול רפואי רציף**, הניתן מטבעו באופן מתמשך ובלא הפסקות. החוק אוסר באופן מוחלט על המתה במעשה (סעיף **19**) ועל סיוע להתאבדות (סעיף **20**). סעיף **21** אוסר להפסיק **טיפול רפואי רציף** בחולה הנוטה למות אם ההפסקה עלולה להביא למותו, בין שהוא בעל כשרות ובין שאינו בעל כשרות; עם זאת, סעיף **21** **מתיר להימנע מחידוש טיפול רפואי מחזורי** (כגון טיפולי המודיאליזה חוזרים), וכן להימנע מחידוש טיפול רציף שנפסק שלא במכוון או שלא בניגוד לדין, בכפוף לתנאי סימן ג׳ (סעיפים **15**–**18**).
-
-- **חולה הנוטה למות שהוא בעל כשרות (סעיפים 5(א), 15):** יש לכבד את הבעת רצונו המפורשת שלא להאריך את חייו ולהימנע מטיפול רפואי בו ישירות, ללא צורך במיופה כוח (סעיף **15(א)**). עם זאת, על המטפלים לעשות **מאמץ סביר לשכנעו** לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו־זמניות או למחלות רקע, וטיפול מקל (סעיף **15(ב)**).
-- **חולה הנוטה למות שאינו בעל כשרות והסובל סבל משמעותי (סעיפים 5(ב)–(ג), 16):** כאשר נקבע רצונו שלא להאריך את חייו (על פי הנחיות רפואיות מקדימות תקפות, החלטת מיופה כוח, החלטת ועדה מוסדית או ארצית, ובהיעדרם — החלטת רופא אחראי בהתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב), יש להימנע מטיפולים הקשורים לבעייתו חשוכת המרפא — ו**דיאליזה** נמנית במפורש בסעיף **16(א)** לצד בדיקות, ניתוחים, החייאה, הנשמה, כימותרפיה והקרנות. לעומת זאת, **אין להימנע מטיפול נלווה** (טיפולים שגרתיים למחלות רקע או בו־זמניות, טיפול מקל, וכן מזון ונוזלים אף באמצעים מלאכותיים), אף אם רצון החולה היה להימנע מכך (סעיף **16(ב)**; מותב הוועדה הארצית, **2016**, מדגיש כי חריג להזנה ולנוזלים קיים רק עקב הוריית־נגד רפואית או גרימת סבל או נזק, ולא משיקולי ערך חיים או דמנציה כשלעצמה).
-- **חולה בשלב סופי שאינו בעל כשרות (תוחלת חיים של שבועיים או פחות, סעיף 17):** כאשר קיים סבל משמעותי ונקבע רצון שלא להאריך חיים, יש להימנע מכל טיפול רפואי לרבות טיפול נלווה — **למעט מתן נוזלים** (אף באמצעים מלאכותיים), שאין להימנע ממנו אלא אם כן קבע הרופא האחראי שמתן הנוזלים גורם סבל או נזק לחולה.
-
-### חובת הטיפול המקל, הנחיות מקדימות, ייפוי כוח ומחלוקות
-
-סעיף **23(א)** מטיל על הרופא האחראי חובה לגרום לכך שייעשה כל שניתן להקל על כאבו וסבלו של חולה הנוטה למות — **אף אם הדבר כרוך בסיכון סביר לחייו** — באמצעות תרופות, משככי כאבים וטיפול פסיכולוגי, סיעודי וסביבתי, וכן לדאוג לרווחת בני משפחתו במוסד הרפואי (סעיף **23(ב)**).
-
-אדם בעל כשרות רשאי להביע רצונו מראש באמצעות **הנחיות רפואיות מקדימות** או מינוי **מיופה כוח** (או שילוב ביניהם) בכתב בפני **2** עדים חסרי אינטרס (לאחר קבלת מידע רפואי מתאים לפי סעיף **32**), ותוקף כל אחד מהמסמכים עומד על **5 שנים** וניתן להארכה לתקופות נוספות של עד **5 שנים** בכל פעם (סעיפים **30**–**39**). כאשר מתגלעת מחלוקת ופונים ל**ועדה המוסדית** (סעיפים **45**–**47**), סעיף **22** מחייב את הרופא האחראי לשמר את חיי החולה עד להכרעה, ובאמצעות טיפול שאינו רציף ככל שניתן. מטפל המתנגד לתת טיפול או להימנע ממנו מטעמי מצפון, ערכים או שיקול דעת רפואי אינו מחויב לפעול בניגוד להם, ועליו להעביר את הטיפול למטפל אחר בהסדר מתואם מראש עם מנהל המוסד (סעיף **56**).
-
-שאלות בחינה מקושרות: [יוני 2023 שאלה 39](?chapter=bank&q=mcq-7bd5c333fb742a1192c41f33)
 
 ## Test yourself
 
@@ -287,5 +253,39 @@ Around GFR 35 mL/min; a normochromic, normocytic anemia due to inadequate erythr
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb4176cd70d5d177aafe8cc6"><span>May 2024 Q44</span> Uremic pruritus on dialysis</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="exam reference, p1296">p1296</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34b4e39adec6e653936a4380"><span>June 2026 Q33</span> Gabapentin for uremic itch</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="exam reference, p1296">p1296</a></p>
+
+## Israeli context
+
+בקבלת מטופל למכון דיאליזה בקהילה בוחנים גם את הניידות, הסיכון לנפילות, הכאב והתמיכה המשפחתית. כלי הבקרה של משרד הבריאות בודק אם המטופל ומשפחתו קיבלו הסבר על החלופות, לרבות טיפול פליאטיבי, ואם בוצעה הערכה תזונתית מלאה תוך 45 יום מהקבלה. [משרד הבריאות, כלי בקרה לדיאליזה בקהילה, עדכון 02.06.2026, עמ׳ 16, סעיפים 5.3–5.7](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=16)
+
+אצל מטופל יציב מבחינה מטבולית שנמצא במכון מעל שלושה חודשים, כלי הבקרה בוחן הערכה תזונתית לפחות אחת לשנה וכן כשיש שינוי במצב, חריגה בבדיקות או בקשה של המטופל או המשפחה. אצל מטופל לא יציב נבדקת הערכה חודשית או לפי שיקול דעת התזונאי. בתיעוד בודקים גם יכולת לקנות מזון, לבשל ולאכול, קשיי לעיסה ובליעה וצריכה בפועל. [משרד הבריאות, כלי הבקרה, עמ׳ 17–18, סעיפים 5.18–5.19](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=17)
+
+בהסבר משרד הבריאות על חוק החולה הנוטה למות מובחנים שני מצבים בסוף החיים. כאשר מתקיימים תנאי החוק, אפשר להימנע מחידוש טיפול מחזורי שיש לו נקודת סיום ברורה. אסור להפסיק טיפול רציף אם ההפסקה עלולה להביא למות החולה. כשאדם יכול להביע את רצונו, מבררים אותו ישירות. אצל מטופל המבקש לוותר על דיאליזה חשוב לברר גם את סיבת הבקשה ואת הסבל שאפשר להקל, כפי שמתואר בפרק בעמ׳ 1296–1297. [משרד הבריאות, המתת חסד, 25.05.2026, הסעיפים ״מה החוק לגבי המתת חסד בישראל״ ו״מה מותר ואסור לעשות במקרה של מחלה סופנית״](https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/)
+
+## חוק החולה הנוטה למות (תשס״ו–2005): הימנעות מהתחלת דיאליזה ואי־חידוש טיפול מחזורי — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — חוק החולה הנוטה למות, תשס״ו–2005 (נוסח עדכני נכון ליום **21.01.2024**), והמלצות מותב הוועדה הארצית לחוק החולה הנוטה למות (יום **11.08.2016**).*
+
+### הגדרות יסוד, חזקות ומי מוסמך להכריע
+
+סעיף **2** לחוק קובע כי בקביעת הטיפול הרפואי בחולה הנוטה למות, **מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים**. החוק מגדיר שני מצבי קצה באמצעות קביעת רופא אחראי (מנהל מחלקה או יחידה, מומחה שמונה לכך או רופא מחוזי בקופת חולים) לאחר התייעצות עם הרופאים המומחים המטפלים ובמידת האפשר עם הרופא האישי (סעיפים **3**, **8(ג)**): **חולה הנוטה למות** הוא מטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על 6 חודשים** (סעיף **8(א)**); **חולה בשלב סופי** הוא חולה הנוטה למות שכשלו אצלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שבועיים** (סעיף **8(ב)**).
+
+החוק מבוסס על שתי חזקות מרכזיות. לפי **חזקת הרצון לחיות** (סעיף **4**), חזקה על כל אדם שהוא רוצה להוסיף לחיות אלא אם כן הוכח אחרת מעבר לכל ספק סביר. לפי **חזקת הכשרות** (סעיפים **3**, **6**–**7**), כל אדם שמלאו לו **17 שנים**, מסוגל להביע את רצונו ולא הוכרז פסול דין מוחזק ככשיר מבחינה הכרתית, שכלית ונפשית לקבל החלטות רפואיות. הוצאת מטופל מחזקת הכשרות מותרת רק בהחלטה רפואית מנומקת ומתועדת של הרופא האחראי לאחר התייעצות עם המטפלים, רופאים מומחים רלוונטיים ובמידת האפשר הרופא האישי (סעיף **7**).
+
+### טיפול מחזורי לעומת טיפול רציף: מעמד הדיאליזה בחוק
+
+סעיף **3** מבחין בין **טיפול רפואי מחזורי** — טיפול הניתן באופן מחזורי ובהפסקות כך שאפשר להבחין באופן מעשי וברור בין סיום מחזור אחד לתחילת המחזור הבא (או טיפול שתוכנן מראש באמצעים טכנולוגיים להינתן כמחזורי) — לבין **טיפול רפואי רציף**, הניתן מטבעו באופן מתמשך ובלא הפסקות. החוק אוסר באופן מוחלט על המתה במעשה (סעיף **19**) ועל סיוע להתאבדות (סעיף **20**). סעיף **21** אוסר להפסיק **טיפול רפואי רציף** בחולה הנוטה למות אם ההפסקה עלולה להביא למותו, בין שהוא בעל כשרות ובין שאינו בעל כשרות; עם זאת, סעיף **21** **מתיר להימנע מחידוש טיפול רפואי מחזורי** (כגון טיפולי המודיאליזה חוזרים), וכן להימנע מחידוש טיפול רציף שנפסק שלא במכוון או שלא בניגוד לדין, בכפוף לתנאי סימן ג׳ (סעיפים **15**–**18**).
+
+- **חולה הנוטה למות שהוא בעל כשרות (סעיפים 5(א), 15):** יש לכבד את הבעת רצונו המפורשת שלא להאריך את חייו ולהימנע מטיפול רפואי בו ישירות, ללא צורך במיופה כוח (סעיף **15(א)**). עם זאת, על המטפלים לעשות **מאמץ סביר לשכנעו** לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו־זמניות או למחלות רקע, וטיפול מקל (סעיף **15(ב)**).
+- **חולה הנוטה למות שאינו בעל כשרות והסובל סבל משמעותי (סעיפים 5(ב)–(ג), 16):** כאשר נקבע רצונו שלא להאריך את חייו (על פי הנחיות רפואיות מקדימות תקפות, החלטת מיופה כוח, החלטת ועדה מוסדית או ארצית, ובהיעדרם — החלטת רופא אחראי בהתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב), יש להימנע מטיפולים הקשורים לבעייתו חשוכת המרפא — ו**דיאליזה** נמנית במפורש בסעיף **16(א)** לצד בדיקות, ניתוחים, החייאה, הנשמה, כימותרפיה והקרנות. לעומת זאת, **אין להימנע מטיפול נלווה** (טיפולים שגרתיים למחלות רקע או בו־זמניות, טיפול מקל, וכן מזון ונוזלים אף באמצעים מלאכותיים), אף אם רצון החולה היה להימנע מכך (סעיף **16(ב)**; מותב הוועדה הארצית, **2016**, מדגיש כי חריג להזנה ולנוזלים קיים רק עקב הוריית־נגד רפואית או גרימת סבל או נזק, ולא משיקולי ערך חיים או דמנציה כשלעצמה).
+- **חולה בשלב סופי שאינו בעל כשרות (תוחלת חיים של שבועיים או פחות, סעיף 17):** כאשר קיים סבל משמעותי ונקבע רצון שלא להאריך חיים, יש להימנע מכל טיפול רפואי לרבות טיפול נלווה — **למעט מתן נוזלים** (אף באמצעים מלאכותיים), שאין להימנע ממנו אלא אם כן קבע הרופא האחראי שמתן הנוזלים גורם סבל או נזק לחולה.
+
+### חובת הטיפול המקל, הנחיות מקדימות, ייפוי כוח ומחלוקות
+
+סעיף **23(א)** מטיל על הרופא האחראי חובה לגרום לכך שייעשה כל שניתן להקל על כאבו וסבלו של חולה הנוטה למות — **אף אם הדבר כרוך בסיכון סביר לחייו** — באמצעות תרופות, משככי כאבים וטיפול פסיכולוגי, סיעודי וסביבתי, וכן לדאוג לרווחת בני משפחתו במוסד הרפואי (סעיף **23(ב)**).
+
+אדם בעל כשרות רשאי להביע רצונו מראש באמצעות **הנחיות רפואיות מקדימות** או מינוי **מיופה כוח** (או שילוב ביניהם) בכתב בפני **2** עדים חסרי אינטרס (לאחר קבלת מידע רפואי מתאים לפי סעיף **32**), ותוקף כל אחד מהמסמכים עומד על **5 שנים** וניתן להארכה לתקופות נוספות של עד **5 שנים** בכל פעם (סעיפים **30**–**39**). כאשר מתגלעת מחלוקת ופונים ל**ועדה המוסדית** (סעיפים **45**–**47**), סעיף **22** מחייב את הרופא האחראי לשמר את חיי החולה עד להכרעה, ובאמצעות טיפול שאינו רציף ככל שניתן. מטפל המתנגד לתת טיפול או להימנע ממנו מטעמי מצפון, ערכים או שיקול דעת רפואי אינו מחויב לפעול בניגוד להם, ועליו להעביר את הטיפול למטפל אחר בהסדר מתואם מראש עם מנהל המוסד (סעיף **56**).
+
+שאלות בחינה מקושרות: [יוני 2023 שאלה 39](?chapter=bank&q=mcq-7bd5c333fb742a1192c41f33)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

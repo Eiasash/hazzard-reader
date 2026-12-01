@@ -20,19 +20,13 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 - About one in five hospital-to-nursing-home admissions are readmitted within **30 days**; transitions deserve active attention (p230).
 - Hospital transfers can expose residents to delirium, immobility, deconditioning, infections, incontinence, catheter use and pressure injuries (p230).
 - Medication adverse effects and polypharmacy are important transition hazards; medical treatment must fit the resident's broader goals (p222, p230).
-- Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can improve care delivery (p221, p225).
+- Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can help improve care delivery (p221, p225).
 
 ### From admission findings to a plan the team can use
 
 A short-stay resident recovering from a fracture and a resident receiving continuing assistance may share a ward but need different goals. Record the person's usual function and preferences, what changed around hospitalization, and what help would make returning home possible. A care plan names the specific problem, the resident's goal, who will act, and when the team will review progress. Maintenance of existing abilities can itself be a rehabilitation goal (p224–227).
 
 At admission, nursing observations establish a baseline against which the next shift can judge a change. The pharmacist checks medication indications, interactions, monitoring and stop dates. The dietitian assesses intake and preferences, including whether an unappealing restrictive diet is contributing to weight loss (p226–227).
-
-### Infection prevention and a change in condition
-
-For a resident with paraplegia who cannot empty the bladder, draining it while limiting infection risk centers on comparing intermittent straight catheterization, when feasible, with leaving a catheter in place. Chronic indwelling drainage increases bacteriuria and other complications. A standing antibiotic prescription, routine surveillance cultures and automatic monthly changes do not address that exposure. Table 16-6 specifically advises against continuous antibiotic prophylaxis in chronically catheterized residents, and Chapter 47 explains the catheter drainage choices in detail (p232; Chapter 47, p715–716).
-
-A new cough or less alert behavior should prompt an examination, vital signs, and comparison with the resident's baseline. The INTERACT (Interventions to Reduce Acute Care Transfers) pathway helps staff decide whether on-site treatment and monitoring are feasible or acute transfer is needed. Weigh severity, resources, advance care preferences and hazards of hospitalization. At a transfer, communicate the change and what has already been done (p230, p232–233).
 
 ### Who lives here, and what outcome is the team trying to achieve?
 
@@ -87,6 +81,12 @@ The chapter's preventive table also illustrates why vaccination and prophylactic
 ![Hazzard 8e, Table 16-6, p.232](hazzard8e_ch16_table16-6_p232.png)
 
 [June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675)
+
+### Infection prevention and a change in condition
+
+For a resident with paraplegia who cannot empty the bladder, draining it while limiting infection risk centers on comparing intermittent straight catheterization, when feasible, with leaving a catheter in place. Chronic indwelling drainage increases bacteriuria and other complications. A standing antibiotic prescription, routine surveillance cultures and automatic monthly changes do not address that exposure. Table 16-6 specifically advises against continuous antibiotic prophylaxis in chronically catheterized residents, and Chapter 47 explains the catheter drainage choices in detail (p232; Chapter 47, p715–716).
+
+A new cough or less alert behavior should prompt an examination, vital signs, and comparison with the resident's baseline. The INTERACT (Interventions to Reduce Acute Care Transfers) pathway helps staff decide whether on-site treatment and monitoring are feasible or acute transfer is needed. Weigh severity, resources, advance care preferences and hazards of hospitalization. At a transfer, communicate the change and what has already been done (p230, p232–233).
 
 ### Detecting a change, monitoring on site and arranging transfer
 
@@ -199,7 +199,7 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 - **סיעודי מורכב:** מומחה בגריאטריה (סעיף 3).
 - **שיקומי:** מומחה בגריאטריה **או** מומחה בשיקום (סעיף 3).
 - **תת־אקוטי:** כל רופא מטפל, ומומלץ להיעזר במומחה בגריאטריה (סעיף 3, הבהרה 2).
-- **מונשם כרוני (הנשמה ממושכת):** רופא מומחה בטיפול נמרץ נשימתי או מומחה בריאות (או שניהם) — קביעת סטטוס זה אינה בסמכות מומחה בגריאטריה לבדו (סעיף 3).
+- **מונשם כרוני (הנשמה ממושכת):** רופא מומחה בטיפול נמרץ נשימתי או מומחה במחלות ריאה (או שניהם) — קביעת סטטוס זה אינה בסמכות מומחה בגריאטריה לבדו (סעיף 3).
 - **שני כללי יסוד מחייבים (סעיף 3, הבהרות 1 ו־3, עמ׳ 2).** (**1**) **אין להגדיר אדם כסיעודי או כתשוש נפש אם מצבו התפקודי זמני** (כגון בזמן מחלה חריפה או דליריום). (**2**) כאשר הרופא המטפל במחלקה (כגון פנימאי) מגדיר מטופל כשיקומי, כסיעודי או כסיעודי מורכב, **חובה** לקבל אישור או קביעה של מומחה בגריאטריה (או מומחה בשיקום למטופל שיקומי).
 
 ### תהליך השחרור, יישוב מחלוקות וחריגים לשחרור מהמלר״ד (חוזר 26/2010, סעיפים 4–5, עמ׳ 2–4)

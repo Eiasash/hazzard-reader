@@ -6,16 +6,6 @@ Study summary of Chapter 38 - Benign Prostate Disorders; the book and the full c
 
 - In a man with neurologic disease who is considering prostate surgery, when should overactivity during filling and poor emptying be investigated together? [May 2024 Q68 · preoperative urodynamics, p. 562](?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425) · [The same question in the incontinence chapter, p. 701](?chapter=47#exam-p701-mcq-e2d127b4b2b341b7154a9425).
 
-## Before prostate surgery in a man with neurologic disease
-
-<span data-exam-ids="mcq-e2d127b4b2b341b7154a9425" data-reader-metadata="exam"></span>
-
-**Why urgency and retention can coexist.** A detrusor can contract involuntarily while the bladder fills, causing urgency or leakage, yet generate too little sustained pressure to empty the bladder during voiding. A weak stream, residual urine and an enlarged prostate fit more than one mechanism. Resection relieves resistance at the outlet. If impaired contraction also contributes, emptying may improve after obstruction is relieved, but recovery of contractility is uncertain. This distinction changes what benefit a man can expect from surgery (pp. 562, 568, and ch. 47, p. 701).
-
-**Preoperative urodynamic evaluation.** Consider urodynamics in a frail older man, particularly with Parkinson disease or a spinal cord injury, when prostate surgery is being considered and excluding detrusor hyperactivity with impaired contractility matters. Filling cystometry identifies involuntary contractions and assesses contractility and compliance. During voiding, pressure measured together with flow distinguishes high pressure with low flow (outlet obstruction) from low flow with inadequate contraction. A residual measures incomplete emptying but cannot identify its cause. Urodynamics is also recommended after inadequate response to medical therapy, whereas it is not required in the initial evaluation of mild to moderate LUTS (lower urinary tract symptoms) (p. 562). [Read the paragraph](?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425).
-
-- Urodynamics is not routine initially. High bladder pressure with low flow supports obstruction; consider testing after inadequate response or before surgery in selected frail patients (p562).
-
 ## Summary
 
 **Definitions**
@@ -45,6 +35,16 @@ First ask whether the patient woke to void or voided because pain, insomnia or a
 
 Record voiding times and volumes across the full day and night for about three days. The first morning void counts toward nighttime production. In the worked diary the man passes 1,020 mL overnight on one night and his largest single void is 400 mL. Even at that capacity he would have to empty about three times to pass the overnight volume. Treat the contributor to urine production or disrupted sleep before escalating prostate treatment for nocturia (pp. 562–563, Table 38-5).
 
+## Before prostate surgery in a man with neurologic disease
+
+<span data-exam-ids="mcq-e2d127b4b2b341b7154a9425" data-reader-metadata="exam"></span>
+
+**Why urgency and retention can coexist.** A detrusor can contract involuntarily while the bladder fills, causing urgency or leakage, yet generate too little sustained pressure to empty the bladder during voiding. A weak stream, residual urine and an enlarged prostate fit more than one mechanism. Resection relieves resistance at the outlet. If impaired contraction also contributes, emptying may improve after obstruction is relieved, but recovery of contractility is uncertain. This distinction changes what benefit a man can expect from surgery (pp. 562, 568, and ch. 47, p. 701).
+
+**Preoperative urodynamic evaluation.** Consider urodynamics in a frail older man, particularly with Parkinson disease or a spinal cord injury, when prostate surgery is being considered and excluding detrusor hyperactivity with impaired contractility matters. Filling cystometry identifies involuntary contractions and assesses contractility and compliance. During voiding, pressure measured together with flow distinguishes high pressure with low flow (outlet obstruction) from low flow with inadequate contraction. A residual measures incomplete emptying but cannot identify its cause. Urodynamics is also recommended after inadequate response to medical therapy, whereas it is not required in the initial evaluation of mild to moderate LUTS (lower urinary tract symptoms) (p. 562). [Read the paragraph](?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425).
+
+- Urodynamics is not routine initially. High bladder pressure with low flow supports obstruction; consider testing after inadequate response or before surgery in selected frail patients (p562).
+
 ## Watchful waiting and indications for referral
 
 **Management & drugs**
@@ -55,7 +55,7 @@ Active observation suits men with uncomplicated mild to moderate symptoms who pr
 
 Retention, recurrent urinary infection, bladder stones or hematuria warrant prompt urologic assessment. The chapter gives **over 200 mL** as an example of a large residual warranting immediate referral (p563), flags **over 300 mL** in Figure 38-5 (p559), and lists retention with a residual **over 250–300 mL** for prompt referral (p565). New renal impairment or hydronephrosis increases urgency. An incontinent man with a distended bladder can have overflow leakage. A storage drug can worsen the residual (pp. 562–565).
 
-> Current practice (not the book): NICE advises immediate catheterization for acute urinary retention and catheterization for chronic retention with impaired renal function or hydronephrosis. [NICE CG97, section 1.7, treating urinary retention](https://www.nice.org.uk/guidance/cg97/chapter/recommendations#treating-urinary-retention).
+> Current practice (not the book): NICE advises immediate catheterization for acute urinary retention and catheterization for chronic retention with impaired renal function or hydronephrosis. [NICE CG97, 2010, section 1.7, treating urinary retention](https://www.nice.org.uk/guidance/cg97/chapter/recommendations#treating-urinary-retention).
 
 ## Choosing medication by the patient's aim
 

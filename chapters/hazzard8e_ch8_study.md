@@ -66,7 +66,7 @@ The chapter reports PHQ-9 (Patient Health Questionnaire-9) above **10** with **8
 
 > **Current practice: Cornell depression assessment.** In the original Cornell instrument, the clinician rates symptoms using information from the patient and an informant. [Alexopoulos et al., 1988](https://pubmed.ncbi.nlm.nih.gov/3337862/).
 
-**Nutrition, bladder and medications.** Compare current weight with a measured baseline. More than 4% loss in the preceding year prompts evaluation in the office. Look for barriers to obtaining or preparing food. In hospital, observe how much of a meal is eaten because inflammation and acute illness can lower serum albumin (half-life approximately **18 days**, reflecting baseline status, whereas prealbumin has a half-life of approximately **2 days** and better tracks nutritional treatment response). In nursing homes, unintentional weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** triggers malnutrition evaluation. Ask directly about urinary leakage. The 3IQ distinguishes stress, urge and mixed patterns in women through the circumstances of leakage. Reconcile prescription and nonprescription products. A symptom appearing after a new medicine should prompt evaluation of the drug before treating the symptom with another prescription. [Hazzard 8e, pp. 119–121](?chapter=8#ch8-bladder).
+**Nutrition, bladder and medications.** Compare current weight with a measured baseline. More than 4% loss in the preceding year prompts evaluation in the office. Look for barriers to obtaining or preparing food. In hospital, observe how much of a meal is eaten because inflammation and acute illness can lower serum albumin (half-life approximately **18 days**, so it may give an idea of baseline status, whereas prealbumin has a half-life of approximately **2 days** and may better track nutritional treatment response). In US nursing homes, weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** is a Medicare Minimum Data Set trigger for malnutrition. Ask directly about urinary leakage. The 3IQ distinguishes stress, urge and mixed patterns in women through the circumstances of leakage. Reconcile prescription and nonprescription products. A symptom appearing after a new medicine should prompt evaluation of the drug before treating the symptom with another prescription. [Hazzard 8e, pp. 119–121](?chapter=8#ch8-bladder).
 
 > **Current practice: Medication review.** Reconcile medicines against the patient’s goals. STOPP (Screening Tool of Older Person’s potentially inappropriate Prescriptions)/START (Screening Tool of Alert doctors to the Right Treatment) version 3 pairs potentially harmful treatment with important prescribing omissions. The US Beers criteria flag drug–disease and drug–drug interactions. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/) · [AGS (American Geriatrics Society) Beers Criteria, 2023, Tables 2–5](https://doi.org/10.1111/jgs.18372).
 
@@ -116,12 +116,6 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - PHQ-9 score of more than **10**: sensitivity **88%** and specificity **88%** for major depression; Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
 
-## Israeli context
-
-**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
-
-**מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
-
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9f480bcc831187d54db7aa64"><span>June 2026 Q38</span> Grading functional dependence</a> <a class="study-source-link" href="?chapter=8#p124" aria-label="exam reference, p124">p124</a></p>
@@ -131,5 +125,11 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0"><span>June 2023 Q50</span> Recognizing the chair-stand test</a> <a class="study-source-link" href="?chapter=8#p121" aria-label="exam reference, p121">p121</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4"><span>June 2022 Q27</span> Assessment after cancer staging</a> <a class="study-source-link" href="?chapter=8#p128" aria-label="8e teaching passage, p128">p128</a></p>
+
+## Israeli context
+
+**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
+
+**מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

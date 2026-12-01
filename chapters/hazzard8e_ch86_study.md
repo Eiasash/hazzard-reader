@@ -27,18 +27,6 @@ Study summary of Chapter 86; the book and the full chapter are the reference.
 - Chronic pancreatitis: pain, malabsorption and diabetes; enzyme replacement treats malabsorption, and normal enzymes do not exclude disease (p1349).
 - Pancreatic cancer requires staging for vascular invasion and distant metastases. Mucinous cystic neoplasms and main-duct intraductal papillary mucinous neoplasms (IPMN) may warrant surgical resection in fit patients, whereas branch-duct lesions may undergo serial surveillance (p1349–1350).
 
-### A painful gallbladder in a frail patient
-
-Incidental stones are common; a substantial new illness with right-upper-quadrant tenderness warrants a different assessment. Prolonged cystic-duct obstruction causes acute cholecystitis. Ultrasound can show stones, pericholecystic fluid, edema or a sonographic Murphy sign. When the gallbladder fails to fill on a HIDA (hepatoiminodiacetic acid) scan despite opacification of the bile ducts, cystic-duct obstruction is supported. Fever, nausea or vomiting may be absent even with serious inflammation (p1344–1345).
-
-A common-duct stone may cause jaundice, dark urine, pale stools, pancreatitis or ascending cholangitis. Pain, fever and jaundice together suggest cholangitis. Ultrasound is the usual first study, but its reported sensitivity for common-duct stones is only **20% to 38%**; duct dilatation alone is also nonspecific in older people. MRCP can clarify the anatomy, while ERCP can remove a stone or decompress infected bile (p1344–1345).
-
-For a frail, acutely unstable patient with acute cholecystitis, weigh the need for source control against operative risk. Fluids and antibiotics are part of treatment. Gallbladder drainage can provide source control when immediate surgery is unsafe. The book discusses early laparoscopic cholecystectomy for suitable operative candidates (p1346).
-
-### Pancreatic reserve and acute pain
-
-Fat and fibrosis increase with age while pancreatic weight can fall. Bicarbonate output declines, yet frank malabsorption from normal aging alone is unusual. In an older patient with acute pancreatitis, gallstones remain an important cause. In the absence of gallstones or substantial chronic alcohol exposure, investigate other causes including occult malignancy. In chronic pancreatitis, serum enzymes may be normal even in someone with malabsorption (p1348–1349).
-
 ### Interpreting liver tests and pharmacology in an older patient
 
 Liver volume adjusted for body surface area remains similar with age. Functional hepatocyte volume decreases, and hepatic blood flow declines by approximately **35% to 40%** (p1337). Reserve at rest is often sufficient to maintain normal conventional liver chemistries and clotting-factor production. Table 86-1 describes a modest fall in albumin that generally remains within the normal range. A markedly low albumin, jaundice, prolonged coagulation tests or substantially raised liver enzymes therefore deserves a clinical explanation. Consider nutrition and inflammation alongside hepatic synthetic function. The same resting measurements cannot tell whether a patient will regenerate liver after resection or tolerate a serious toxic insult (p1337–1339).
@@ -85,6 +73,14 @@ For HCC (hepatocellular carcinoma) surveillance, the authors describe ultrasound
 
 A dominant biliary stricture in PSC raises two immediate possibilities with overlapping symptoms: impaired drainage with cholangitis, and cholangiocarcinoma. Drainage may be urgent when infection is present while assessment for a tumor proceeds. Tissue diagnosis can be difficult because an infiltrating tumor may be sparsely cellular and inaccessible. For gallbladder malignancy, long-standing stones can be a risk association, but the high prevalence of benign stones makes a stone an unreliable cancer marker by itself. Interpret a mass, progressive obstruction or concerning wall changes in the complete clinical and imaging context (p1343–1344).
 
+### A painful gallbladder in a frail patient
+
+Incidental stones are common; a substantial new illness with right-upper-quadrant tenderness warrants a different assessment. Prolonged cystic-duct obstruction causes acute cholecystitis. Ultrasound can show stones, pericholecystic fluid, edema or a sonographic Murphy sign. When the gallbladder fails to fill on a HIDA (hepatoiminodiacetic acid) scan despite opacification of the bile ducts, cystic-duct obstruction is supported. Fever, nausea or vomiting may be absent even with serious inflammation (p1344–1345).
+
+A common-duct stone may cause jaundice, dark urine, pale stools, pancreatitis or ascending cholangitis. Pain, fever and jaundice together suggest cholangitis. Ultrasound is the usual first study, but its reported sensitivity for common-duct stones is only **20% to 38%**; duct dilatation alone is also nonspecific in older people. MRCP can clarify the anatomy, while ERCP can remove a stone or decompress infected bile (p1344–1345).
+
+For a frail, acutely unstable patient with acute cholecystitis, weigh the need for source control against operative risk. Fluids and antibiotics are part of treatment. Gallbladder drainage can provide source control when immediate surgery is unsafe. The book discusses early laparoscopic cholecystectomy for suitable operative candidates (p1346).
+
 ### Stones, duct imaging and source control
 
 A stone in the gallbladder, a stone obstructing the cystic duct and a stone passing through the common duct create different syndromes. Incidentally detected gallbladder stones do not reliably explain diffuse nonspecific abdominal symptoms. Persistent cystic-duct obstruction can produce localized inflammation with continuous right-upper-quadrant or epigastric pain, sometimes radiating to the back or shoulder. Common-duct obstruction can present with jaundice, dark urine, pale stools and pruritus; adding fever and abdominal pain raises concern for ascending infection. Acalculous cholecystitis is particularly relevant in a severely ill or debilitated patient, where the absence of a stone can delay recognition (p1344–1345).
@@ -98,6 +94,10 @@ For suspected common-duct stones, ultrasound is convenient but its sensitivity i
 Table 86-6 concerns **common-duct** stones specifically. The book gives transabdominal ultrasound sensitivity of **20%–38%** and specificity of **80%–100%**, compared with **94%** sensitivity and **95%** specificity for endoscopic ultrasound. MRCP has reported sensitivity **57%–100%** and specificity **93%–97%** in Table 86-6; the prose on the same page gives **73%–100%**. It is diagnostic. ERCP can treat the obstruction but introduces procedural risks, including pancreatitis. Percutaneous transhepatic access can also be therapeutic and carries bleeding and pain risks (p1345).
 
 In acute cholecystitis complicated by acute pulmonary congestion and atrial fibrillation, the central clinical decision is whether the patient is fit for immediate definitive surgery. Fluids and antimicrobials treat systemic consequences but may not control an infected obstructed gallbladder. Gallbladder drainage (percutaneous cholecystostomy) can provide source control when severe acute illness or comorbidity makes cholecystectomy unsafe, serving as a bridge to surgery or as definitive treatment in select cases. The intervention is chosen because of present physiological risk, not because a diagnosis of dementia by itself excludes surgery. For an appropriate operative candidate, early laparoscopic cholecystectomy is preferable to waiting until complications develop. For asymptomatic uncomplicated stones, the balance is different (p1346).
+
+### Pancreatic reserve and acute pain
+
+Fat and fibrosis increase with age while pancreatic weight can fall. Bicarbonate output declines, yet frank malabsorption from normal aging alone is unusual. In an older patient with acute pancreatitis, gallstones remain an important cause. In the absence of gallstones or substantial chronic alcohol exposure, investigate other causes including occult malignancy. In chronic pancreatitis, serum enzymes may be normal even in someone with malabsorption (p1348–1349).
 
 ### From loss of pancreatic reserve to clinically important disease
 

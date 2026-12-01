@@ -10,29 +10,13 @@ Study summary of Chapter 79 - Hypertension; the book and the full chapter are th
 - Which antihypertensive has a separate indication after myocardial infarction? [June 2022 Q56, chapter-level reference](?chapter=79#asked-chapter). The examination cites the Geriatrics Review Syllabus.
 - How long does it take to prevent one major cardiovascular event per 100 older people treated intensively? [June 2023 Q9, related teaching](?chapter=79#ch79-intensive-time). The estimate comes from six treatment-target trials.
 
-## Choosing initial treatment at 135/85 or 165/90
+## Measurement, physiology and follow-up
 
-<span data-exam-ids="mcq-7559bbef5d36d19293f61fdb" data-exam-read-page="1221" data-reader-metadata="exam"></span>
+**Why systolic and pulse pressures rise.** Stiff large arteries buffer the stroke volume less effectively, raising systolic pressure and widening the systolic–diastolic difference. Reduced baroreceptor sensitivity impairs rapid compensation after standing or a meal. Lower renal sodium excretion promotes volume expansion, and impaired nitric oxide–mediated dilation adds resistance. These mechanisms explain why hypertension and symptomatic postural drops can coexist. In NHANES 2015–2018 data, hypertension affects **more than 65%** of adults aged **65 years or older**, reaching **85%** of women and **84%** of men aged **75 years or older**, with women surpassing men after menopause; in Framingham, nearly **90%** of initially normotensive 55-year-olds developed hypertension over the next **20 to 25 years**. Up to **two-thirds** of older hypertensive patients are salt-sensitive (commonly defined as a rise of **5 mm Hg or more** in mean arterial pressure on high versus low sodium intake), and older hypertensive adults typically have low plasma renin activity, while aldosterone, linked with vascular stiffness, central obesity, blunted baroreflex, endothelial dysfunction, insulin resistance, and sodium sensitivity, may prove to be a unifying factor (pp. 1219–1222).
 
-**Classify the confirmed average.** Table 79-1 gives normal as systolic below 120 **and** diastolic below 80, elevated as 120–129 **and** below 80, stage 1 as 130–139 **or** 80–89, and stage 2 as at least 140 **or** at least 90. Use the higher category if the two numbers differ. An independent 68-year-old at 135/85 falls into stage 1 on both numbers (p. 1221).
+**Establish the pressure you intend to treat.** Allow five minutes seated, feet supported, with the correct cuff. The chapter describes averaging at least nine readings over three office visits, or using home or 24-hour ambulatory measurements. An automated unattended series reduces observer error. High office and lower home readings suggest a white-coat effect. Check supine and standing readings to detect postural hypotension—commonly defined as a systolic drop of **20 mm Hg or more** within the first several minutes of standing—and assess renal function, proteinuria, retinal changes, and evidence of left ventricular hypertrophy when estimating risk (pp. 1222–1223).
 
-<span data-exam-ids="mcq-7559bbef5d36d19293f61fdb" data-exam-read-page="1225" data-reader-metadata="exam"></span>
-
-**Treat the patient with uncomplicated stage 1 hypertension.** For stage 1 hypertension without diabetes, Table 79-3 starts with a six-month trial of exercise, sodium reduction and weight loss if overweight. Continue those measures if a medicine is added. Reassess risk and response: an established cardiovascular or renal indication can change the initial plan, and persistent pressure above the goal can justify a low-dose thiazide-type drug. A monthly reading by itself treats neither excess sodium nor inactivity (pp. 1224–1225).
-
-<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1225" data-reader-metadata="exam"></span>
-
-**Treat sustained stage 2 hypertension.** At 165/90 after months of lifestyle changes, a 75-year-old will usually need two agents from the outset, according to the chapter. Low doses with complementary effects can achieve more pressure reduction while limiting dose-related adverse effects. A thiazide-type diuretic plus an ACE (angiotensin-converting enzyme) inhibitor is one example. Both earlier and later exam cases included osteoporosis: thiazides can improve bone mineral density, so the bone history does not exclude them. Hyponatremia, gout, potassium loss and troublesome urinary frequency can alter that choice (pp. 1225–1226).
-
-<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1224" data-reader-metadata="exam"></span>
-
-**Choose the combination by the individual's other conditions.** Reduction of pressure is the main determinant of vascular benefit. Once the indication to treat is clear, a second agent should fit coexisting illness, adverse effects, cost and the person's ability to take it every day. A long-acting dihydropyridine such as amlodipine is a reasonable initial choice in the older case. Assess ankle edema and standing pressure. Doxazosin carries an orthostatic burden and, in ALLHAT (Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial), more heart-failure admissions than chlorthalidone (pp. 1224–1226).
-
-<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1223" data-reader-metadata="exam"></span>
-
-**Separate a patient's goal from a trial target.** The 2017 US guideline discussed in the chapter recommends a systolic goal below 130 mm Hg for ambulatory community-living adults aged 65 or older with an average systolic pressure of at least 130. The prose on p1223 summarizes the goal as 130 mm Hg; pp1220 and 1225 specify **below 130**. [ACC (American College of Cardiology)/AHA (American Heart Association) 2017, section 10.3.1](https://doi.org/10.1161/HYP.0000000000000065). Age 75 alone does not require a target below 120. When intensification to a seated goal causes weakness, fatigue or light-headedness on standing, reassess supine and standing readings and consider using the upright pressure to guide treatment (p. 1223).
-
-> Current practice (not the book): The 2025 US guideline uses PREVENT 10-year cardiovascular risk, with 7.5% as a risk threshold for medication at average BP ≥130/80 mm Hg. Clinical cardiovascular disease, prior stroke, diabetes and CKD also guide treatment. For lower-risk adults, start with lifestyle measures and reassess persistent elevation. [AHA/ACC BP guideline, 2025](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356).
+**Follow the treated patient.** With very high pressure, acute neurologic, cardiac or aortic injury changes management urgently. In its absence, rapid normalization can impair perfusion. Reduce pressure in stages. When pressure has remained below an individualized goal after lifestyle changes, consider a supervised medication reduction with planned follow-up. In TONE (Trial of Nonpharmacologic Intervention in the Elderly), modest sodium restriction and weight loss reduced the need to restart medication. Home readings, a practical regimen and team follow-up can help distinguish sustained control from missed doses or an inadequate regimen (pp. 1223–1227).
 
 ## When a high diastolic pressure changes the workup
 
@@ -90,6 +74,30 @@ Key limitations qualify these estimates (Limitations): adults **older than 80 ye
 
 Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 
+## Choosing initial treatment at 135/85 or 165/90
+
+<span data-exam-ids="mcq-7559bbef5d36d19293f61fdb" data-exam-read-page="1221" data-reader-metadata="exam"></span>
+
+**Classify the confirmed average.** Table 79-1 gives normal as systolic below 120 **and** diastolic below 80, elevated as 120–129 **and** below 80, stage 1 as 130–139 **or** 80–89, and stage 2 as at least 140 **or** at least 90. Use the higher category if the two numbers differ. An independent 68-year-old at 135/85 falls into stage 1 on both numbers (p. 1221).
+
+<span data-exam-ids="mcq-7559bbef5d36d19293f61fdb" data-exam-read-page="1225" data-reader-metadata="exam"></span>
+
+**Treat the patient with uncomplicated stage 1 hypertension.** For stage 1 hypertension without diabetes, Table 79-3 starts with a six-month trial of exercise, sodium reduction and weight loss if overweight. Continue those measures if a medicine is added. Reassess risk and response: an established cardiovascular or renal indication can change the initial plan, and persistent pressure above the goal can justify a low-dose thiazide-type drug. A monthly reading by itself treats neither excess sodium nor inactivity (pp. 1224–1225).
+
+<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1225" data-reader-metadata="exam"></span>
+
+**Treat sustained stage 2 hypertension.** At 165/90 after months of lifestyle changes, a 75-year-old will usually need two agents from the outset, according to the chapter. Low doses with complementary effects can achieve more pressure reduction while limiting dose-related adverse effects. A thiazide-type diuretic plus an ACE (angiotensin-converting enzyme) inhibitor is one example. Both earlier and later exam cases included osteoporosis: thiazides can improve bone mineral density, so the bone history does not exclude them. Hyponatremia, gout, potassium loss and troublesome urinary frequency can alter that choice (pp. 1225–1226).
+
+<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1224" data-reader-metadata="exam"></span>
+
+**Choose the combination by the individual's other conditions.** Reduction of pressure is the main determinant of vascular benefit. Once the indication to treat is clear, a second agent should fit coexisting illness, adverse effects, cost and the person's ability to take it every day. A long-acting dihydropyridine such as amlodipine is a reasonable initial choice in the older case. Assess ankle edema and standing pressure. Doxazosin carries an orthostatic burden and, in ALLHAT (Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial), more heart-failure admissions than chlorthalidone (pp. 1224–1226).
+
+<span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1223" data-reader-metadata="exam"></span>
+
+**Separate a patient's goal from a trial target.** The 2017 US guideline discussed in the chapter recommends a systolic goal below 130 mm Hg for ambulatory community-living adults aged 65 or older with an average systolic pressure of at least 130. The prose on p1223 summarizes the goal as 130 mm Hg; pp1220 and 1225 specify **below 130**. [ACC (American College of Cardiology)/AHA (American Heart Association) 2017, section 10.3.1](https://doi.org/10.1161/HYP.0000000000000065). Age 75 alone does not require a target below 120. When intensification to a seated goal causes weakness, fatigue or light-headedness on standing, reassess supine and standing readings and consider using the upright pressure to guide treatment (p. 1223).
+
+> Current practice (not the book): The 2025 US guideline uses PREVENT 10-year cardiovascular risk, with 7.5% as a risk threshold for medication at average BP ≥130/80 mm Hg. Clinical cardiovascular disease, prior stroke, diabetes and CKD also guide treatment. For lower-risk adults, start with lifestyle measures and reassess persistent elevation. [AHA/ACC BP guideline, 2025](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356).
+
 ## Choosing a drug when another condition matters
 
 **Compelling indications and drug-class cautions.** Hazzard reserves beta blockers for compelling indications, specifically secondary prevention after myocardial infarction, coronary artery disease, or selected patients with systolic dysfunction, and lists type 2 diabetes and glucose intolerance among beta-blocker cautions. Table 79-4 recommends ACE inhibitors and ARBs (angiotensin receptor blockers) for CHF and type 2 diabetes (with caution or monitoring in renal insufficiency or renal artery stenosis) and calcium-channel antagonists for systolic hypertension and coronary artery disease (with caution in left ventricular dysfunction) (pp. 1225–1226).
@@ -101,14 +109,6 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 > Current practice (not the book): In the Diuretic Comparison Project, switching older veterans from hydrochlorothiazide to chlorthalidone did not reduce major cardiovascular events and caused more hypokalemia. Consider kidney function, electrolytes, blood pressure and treatment response. [Diuretic Comparison Project, 2022](https://pubmed.ncbi.nlm.nih.gov/36516076/).
 
 **Choose a tolerable regimen.** For a patient who accepts oral medication but previously developed thiazide-associated hyponatremia, an ACE inhibitor or ARB may fit if renal function and potassium permit. Dihydropyridine calcium-channel blockers can cause edema. Centrally acting drugs can cause sedation, and direct vasodilators can produce marked orthostasis. An alpha blocker may help urinary obstruction but can worsen standing dizziness. A once-daily regimen, medication review and a follow-up plan matter as much as the initial prescription (pp. 1225–1227).
-
-## Measurement, physiology and follow-up
-
-**Why systolic and pulse pressures rise.** Stiff large arteries buffer the stroke volume less effectively, raising systolic pressure and widening the systolic–diastolic difference. Reduced baroreceptor sensitivity impairs rapid compensation after standing or a meal. Lower renal sodium excretion promotes volume expansion, and impaired nitric oxide–mediated dilation adds resistance. These mechanisms explain why hypertension and symptomatic postural drops can coexist. In NHANES 2015–2018 data, hypertension affects **more than 65%** of adults aged **65 years or older**, reaching **85%** of women and **84%** of men aged **75 years or older**, with women surpassing men after menopause; in Framingham, nearly **90%** of initially normotensive 55-year-olds developed hypertension over the next **20 to 25 years**. Up to **two-thirds** of older hypertensive patients are salt-sensitive (commonly defined as a rise of **5 mm Hg or more** in mean arterial pressure on high versus low sodium intake), and older hypertensive adults typically have low plasma renin activity alongside higher plasma aldosterone—a candidate unifying link across arterial stiffness, central adiposity, blunted baroreflex, endothelial dysfunction, insulin resistance, and sodium sensitivity (pp. 1219–1222).
-
-**Establish the pressure you intend to treat.** Allow five minutes seated, feet supported, with the correct cuff. The chapter describes averaging at least nine readings over three office visits, or using home or 24-hour ambulatory measurements. An automated unattended series reduces observer error. High office and lower home readings suggest a white-coat effect. Check supine and standing readings to detect postural hypotension—commonly defined as a systolic drop of **20 mm Hg or more** within the first several minutes of standing—and assess renal function, proteinuria, retinal changes, and evidence of left ventricular hypertrophy when estimating risk (pp. 1222–1223).
-
-**Follow the treated patient.** With very high pressure, acute neurologic, cardiac or aortic injury changes management urgently. In its absence, rapid normalization can impair perfusion. Reduce pressure in stages. When pressure has remained below an individualized goal after lifestyle changes, consider a supervised medication reduction with planned follow-up. In TONE (Trial of Nonpharmacologic Intervention in the Elderly), modest sodium restriction and weight loss reduced the need to restart medication. Home readings, a practical regimen and team follow-up can help distinguish sustained control from missed doses or an inadequate regimen (pp. 1223–1227).
 
 ## Summary
 
@@ -130,7 +130,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).
 
 **Drugs & cautions**
-- Thiazide-type diuretics, angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and calcium-channel antagonists are first-line options; ACE inhibitors and ARBs are often preferred in patients with diabetes or heart failure (p1225).
+- Thiazide-type diuretics, angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and calcium-channel antagonists are options for initial therapy; ACE inhibitors and ARBs are often used in patients with type 2 diabetes or heart failure (p1225).
 - Beta blockers are not initial therapy solely for hypertension in older adults without a compelling indication (p1225).
 - Monitor supine and upright pressure: treatment-related hypotension may present as weakness or fatigue rather than classic dizziness (p1223).
 

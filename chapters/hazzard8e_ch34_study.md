@@ -18,11 +18,23 @@ Ask whether conversation becomes unintelligible in company and whether the patie
 
 > Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology evaluation (ideally within 3 days) because earlier glucocorticoids may improve hearing recovery; red flags requiring ENT referral also include ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, and fluctuating or asymmetric hearing. Bedside tests (whispered voice, finger rub) have widely varying accuracy, and the 2021 USPSTF (US Preventive Services Task Force) found insufficient evidence to screen asymptomatic adults ≥50 years — [Lin, NEJM 2024, pp1506–1507, 1511](https://doi.org/10.1056/NEJMcp2306778).
 
+## Inner ear, brain and cognition
+
+The basal cochlea encodes high frequencies and the apex low frequencies. Outer hair cells amplify and sharpen mechanical responses; inner hair cells convert movement into signals for auditory nerve fibres. The stria vascularis maintains the ionic gradient that powers transduction. Damage to basal hair cells can produce a sloping audiogram, whereas loss of this gradient can raise thresholds across frequencies. Synaptic or neural loss can impair discrimination even with relatively preserved tone detection. Several lesions can coexist (pp492–497, Figures 34-1 to 34-5).
+
+Hearing loss is associated with faster cognitive decline. Listening effort, social isolation and common pathology are plausible explanations. The chapter describes observational data (p500).
+
+> Current practice (not the book): The later ACHIEVE trial found no difference in three-year cognitive change across its full cohort, with slower decline in a prespecified comparison of higher-risk participants. Offer rehabilitation for communication and participation; the evidence does not promise prevention of dementia for each patient ([ACHIEVE trial, 2023](https://doi.org/10.1016/S0140-6736(23)01406-X); Lin, NEJM 2024, p1511).
+
 ## Recognizing speech in noise
 
 <span id="ch34-study-speech" data-exam-ids="mcq-ca570710752bad38efb708ba" data-exam-read-page="495" data-reader-metadata="exam"></span>A voice can be loud enough to hear while its words are indistinct. Reduced sensitivity at high frequencies obscures voiceless consonants that distinguish one word from another. Table 34-2 places /f/, /k/, /s/, /t/ and /th/ at **3000–8000 Hz** and /c/, /p/, /ch/, /g/, /h/ and /sh/ at **1000–2000 Hz** (p494; note p495 text also lists /p/ with the high-frequency consonants). Words rich in 3000–8000 Hz consonants—such as **ספר (sefer)** (both /s/ and /f/) or English “sick”/“thick” and “three socks”/“free fox”—are therefore lost earlier than words anchored by vowels or /sh/ (e.g., **שלום [shalom]**). Vowels and context can carry a quiet conversation until competing voices mask those remaining cues (pp494–495, Table 34-2).
 
 In Figure 34-5, panel A shows bilateral sloping high-frequency loss, panel B shows a flatter pattern spanning low and high frequencies, and panel C shows a unilateral notch typical of noise exposure. At the same pure-tone threshold, two people can have different speech-in-noise performance. The QuickSIN test measures the signal advantage a listener needs over competing noise. Slower delivery and a quieter room can immediately improve communication (pp495–497).
+
+## Prevention and emerging treatments
+
+Permanent hair-cell loss limits recovery. In mice, apparently transient noise damage can leave lasting synaptic injury, and different strains lose hearing at different ages. Oxidative stress, mitochondrial injury and vascular changes are candidate mechanisms. Their importance differs between animal models and human ageing. Reducing avoidable noise and ototoxic exposures is practical; vitamin supplementation and hair-cell regeneration have no established role in routine treatment of presbycusis. Experimental nerve or brainstem stimulation and regeneration are discussed separately from everyday rehabilitation (pp491, 497–501).
 
 ## Hearing aids and referral for an implant
 
@@ -33,18 +45,6 @@ In Figure 34-5, panel A shows bilateral sloping high-frequency loss, panel B sho
 A digital hearing aid supplies frequency-specific acoustic gain to a functioning cochlea. Figure 34-6 shows improved thresholds through about 3000 Hz in one listener, with limited recovery at the highest frequencies. Understanding speech after implantation takes practice; benefit varies with neural function and cognitive status, and chronological age alone does not rule out benefit (pp499–500).
 
 > Current practice (not the book): Since October 17, 2022 in the United States, FDA-regulated over-the-counter (OTC) hearing aids are available without a clinician intermediary for adults ≥18 years with perceived mild-to-moderate hearing loss (PTA4 generally ≤60 dB, ~90%–95% of persons with hearing loss), whereas prescription hearing aids offer higher output for more severe loss; sudden, unilateral, severe, or red-flag symptoms still require clinical evaluation — [FDA, 2022](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know); [Lin, NEJM 2024, pp1509–1510](https://doi.org/10.1056/NEJMcp2306778).
-
-## Inner ear, brain and cognition
-
-The basal cochlea encodes high frequencies and the apex low frequencies. Outer hair cells amplify and sharpen mechanical responses; inner hair cells convert movement into signals for auditory nerve fibres. The stria vascularis maintains the ionic gradient that powers transduction. Damage to basal hair cells can produce a sloping audiogram, whereas loss of this gradient can raise thresholds across frequencies. Synaptic or neural loss can impair discrimination even with relatively preserved tone detection. Several lesions can coexist (pp492–497, Figures 34-1 to 34-5).
-
-Hearing loss is associated with faster cognitive decline. Listening effort, social isolation and common pathology are plausible explanations. The chapter describes observational data (p500).
-
-> Current practice (not the book): The later ACHIEVE trial found no difference in three-year cognitive change across its full cohort, with slower decline in a prespecified comparison of higher-risk participants. Offer rehabilitation for communication and participation; the evidence does not promise prevention of dementia for each patient ([ACHIEVE trial, 2023](https://doi.org/10.1016/S0140-6736(23)01406-X); Lin, NEJM 2024, p1511).
-
-## Prevention and emerging treatments
-
-Permanent hair-cell loss limits recovery. In mice, apparently transient noise damage can leave lasting synaptic injury, and different strains lose hearing at different ages. Oxidative stress, mitochondrial injury and vascular changes are candidate mechanisms. Their importance differs between animal models and human ageing. Reducing avoidable noise and ototoxic exposures is practical; vitamin supplementation and hair-cell regeneration have no established role in routine treatment of presbycusis. Experimental nerve or brainstem stimulation and regeneration are discussed separately from everyday rehabilitation (pp491, 497–501).
 
 ## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 
@@ -102,6 +102,11 @@ Tested: [June 2026 Q39](?chapter=bank&q=mcq-4c92ab23f4ca6e471480cf69)
 - When aids cannot provide sufficient correction, consider cochlear implantation. The chapter cites benefit when sentence scores in the poorer ear are below **60%** (p499).
 - Hearing aids amplify sound using remaining sensory cells; implants bypass those cells to stimulate the auditory nerve electrically (p499).
 
+**Prevention, drugs & exam traps**
+- Reduce noise, ototoxin and smoking exposure; exercise and healthy diet may help, but the degree to which specific interventions delay presbycusis remains uncertain (p498).
+- Antioxidant results are inconsistent; a small low-frequency benefit from folate in a Dutch study cannot be generalized to restoration of high-frequency hearing (p499).
+- “I hear but cannot understand” may reflect central auditory dysfunction that amplification alone cannot resolve (p499–500).
+
 ### Reading an audiogram alongside the history
 
 The horizontal axis moves from low to high frequencies. The vertical axis runs downward as more intense sound is needed for detection. In the book's bilateral sloping example, low-frequency tones remain audible and higher-frequency thresholds are poor. A person can follow a voice in a quiet room yet miss the consonants that distinguish similar words in a group. A flat loss suggests a different pattern; a unilateral notch calls for an exposure history rather than attribution to age alone (p495–496).
@@ -155,11 +160,6 @@ Improved hearing has immediate value for participation, confidence and communica
 - Aided sentence recognition is measured in percent correct (Hazzard cites **below 60%** in the poorer ear, p499), whereas PTA4 is a pure-tone average in decibels (the 2024 NEJM review cites generally **60 dB or higher** with inadequate aided benefit for cochlear implant referral). Do not substitute one measure for the other.
 - Population heritability describes variation among people; it does not assign an individual's hearing loss to a single cause (p489–491).
 - Increased speaking volume alone may leave high-frequency consonants indistinct; reduce competing sound and allow time for processing (p494–497).
-
-**Prevention, drugs & exam traps**
-- Reduce noise, ototoxin and smoking exposure; exercise and healthy diet may help, but the degree to which specific interventions delay presbycusis remains uncertain (p498).
-- Antioxidant results are inconsistent; a small low-frequency benefit from folate in a Dutch study cannot be generalized to restoration of high-frequency hearing (p499).
-- “I hear but cannot understand” may reflect central auditory dysfunction that amplification alone cannot resolve (p499–500).
 
 ## Past exam questions
 

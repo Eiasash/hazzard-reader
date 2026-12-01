@@ -80,7 +80,7 @@ Hazzard states that **fluoxetine does not require tapering** because of its long
 
 > <span id="current-practice-2" data-reader-metadata="navigation"></span>**Current practice: Individualized antidepressant taper.** Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. [NICE NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
 
-Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">pp. 1015</a>–<a href="?chapter=65#p1016">1016</a>).
+Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">p1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
 **Pitfall.** Fluoxetine is the one antidepressant that breaks the "always taper slowly" rule (<a href="?chapter=65#p1016">p1016</a>).
 
@@ -126,7 +126,7 @@ During follow-up, ask about stressors and arrange practical help, respite or a c
 
 **<a href="?chapter=65#book-table-65-1">Table 65-1</a>** (<a href="?chapter=65#p1017">p1017</a>) catalogs challenges clinicians face treating depressed older patients — emotional toll (feeling drained, like a failure), practical friction (patients' "pulling teeth" pace, bottomless needs, family members wanting to explain at length what they've observed), and slow response (weeks to months) — the chapter frames "caring for the caregiver" (including the clinician) as part of good care (<a href="?chapter=65#p1016">p1016</a>).
 
-Depression that is medically complex, accompanied by cognitive impairment, or marked by bipolar or psychotic features may be best suited for geriatric psychiatry subspecialty referral, while most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">pp. 1018</a>–<a href="?chapter=65#p1019">1019</a>).
+Depression that is medically complex, accompanied by cognitive impairment, or marked by bipolar or psychotic features may be best suited for geriatric psychiatry subspecialty referral, while most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">p1018</a>–<a href="?chapter=65#p1019">1019</a>).
 
 ## Key numbers
 

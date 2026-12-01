@@ -123,7 +123,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 ## Key drugs mentioned (no specific mg doses are given in this chapter)
 - Patients with DLB should be offered a trial of a **cholinesterase inhibitor**, which often yields a better response than in Alzheimer disease (especially for hallucinations); by contrast, there is **no theoretical basis for cholinesterase inhibitors** in bvFTD or CBD, where they may worsen agitation (p984, pp991–992).
 - **Levodopa** can be used when indicated for parkinsonism in DLB (once hallucinations and fluctuations are controlled), in about **one-third** of MSA patients, and in some patients with PSP or CBD, though efficacy is limited and wanes over time (p984, p986, p992).
-- **Atypical antipsychotics** can be considered for problematic delusions in bvFTD, but must be avoided or used with extreme caution in DLB because of severe neuroleptic sensitivity (p984, p991).
+- **Atypical antipsychotics** can be considered for problematic delusions in bvFTD, but in DLB they should be considered only cautiously, if intolerable behavioral disturbances emerge, because patients often have neuroleptic sensitivity (p984, p991).
 - **SSRIs** may help behavioral symptoms in bvFTD, including carbohydrate cravings and compulsions (p991).
 - **Melatonin or low-dose clonazepam** can be used for REM sleep behavior disorder in DLB and MSA (p984, p986).
 - **Riluzole** is FDA-approved for ALS, extending survival and delaying the need for ventilatory support (p991).

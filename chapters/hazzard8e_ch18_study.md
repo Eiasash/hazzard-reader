@@ -105,6 +105,10 @@ Table 18-8 describes resources with different purposes: caregiver discharge-plan
 - Fewer emergency visits did not amount to a significant reduction in rehospitalization in the Project RED trial (p258).
 - Transfer to a higher level of care can itself harm a person with dementia; communicate baseline function and weigh the goals of transfer (p259–260).
 
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.
+
 ## Recall drill
 
 **1. What changes hands in a transition of care?**
@@ -166,7 +170,3 @@ Table 18-8 describes resources with different purposes: caregiver discharge-plan
 **15. What additional information belongs in a transfer involving dementia?**
 
 <details><summary>Answer</summary>Baseline cognition, behavior and function, caregiver and support needs, goals of care and the possible harms of a change in setting (p253, p257, p259–260).</details>
-
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.

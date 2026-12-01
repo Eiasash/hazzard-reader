@@ -32,7 +32,7 @@ Crying, withdrawal, irritability and new anxiety can represent depression, but a
 
 Depression affects up to **50%** of dementia patients and may go undetected — in dementia it is more likely to present with agitation, irritability, and anxiety (<a href="?chapter=60#p923">p923</a>).
 
-Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease compared with **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia. Visual hallucinations are more common in dementia with Lewy bodies than in Alzheimer disease and may be the most clinically useful feature distinguishing the two (<a href="?chapter=60#p923">pp. 923</a>–<a href="?chapter=60#p924">924</a>).
+Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease compared with **more than 50%** of patients with dementia with Lewy bodies or Parkinson disease dementia. Visual hallucinations are more common in dementia with Lewy bodies than in Alzheimer disease and may be the most clinically useful feature distinguishing the two (<a href="?chapter=60#p923">p923</a>–<a href="?chapter=60#p924">924</a>).
 
 For an older adult with major depression, mild anxiety and ischemic heart disease, sertraline is a reasonable first drug. It has little anticholinergic activity. Bupropion may be activating, and comorbid kidney disease calls for dose caution. Amitriptyline adds orthostasis and anticholinergic and cardiac effects. An antipsychotic is a poor initial choice for uncomplicated major depression. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>.
 
@@ -131,7 +131,7 @@ Pimavanserin (**34 mg** daily) is FDA-approved for Parkinson disease psychosis a
 
 > **Current practice: Brexpiprazole indications.** Brexpiprazole is approved for agitation associated with dementia due to Alzheimer’s disease, excluding as-needed (PRN) use; the class boxed warning covers increased mortality in older patients with dementia-related psychosis, and the drug is not approved for dementia-related psychosis without Alzheimer-associated agitation - AGS Alternatives 2025, <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">Table 3</a> footnote e, article p12; [FDA prescribing information, boxed warning and §1](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/205422s009lbl.pdf).
 
-Paroxetine has strong anticholinergic properties and should be avoided in older adults (<a href="?chapter=60#p930">p930</a>); its anticholinergic activity can increase delirium risk, and its short half-life can cause withdrawal symptoms (<a href="?chapter=60#p929">p929</a>).
+Paroxetine has anticholinergic properties and should be avoided in older adults (<a href="?chapter=60#p930">p930</a>); its anticholinergic activity may increase delirium risk, and its short half-life may cause withdrawal symptoms (<a href="?chapter=60#p929">p929</a>).
 
 Nortriptyline has a therapeutic serum window of **50 to 150 ng/mL** and causes anticholinergic effects, hypotension, and sedation (<a href="?chapter=60#p929">p929</a>).
 
@@ -289,7 +289,7 @@ Psychotic symptoms occur in **20% to 30%** of patients with Alzheimer disease an
 
 <details class="study-self-check" data-check-key="60s:recall-15"><summary>Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?</summary>
 
-Benzodiazepines are used in **8.5% to 20%** of patients with Alzheimer disease; if unavoidable, short-acting glucuronidated agents without active metabolites—oxazepam, temazepam, or lorazepam—are preferred in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
+Benzodiazepines are used in **8.5% to 20%** of patients with Alzheimer disease; if used, short-acting preparations are preferred, and agents metabolized by glucuronidation without active metabolites—oxazepam, temazepam, or lorazepam—are preferable in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
 </details>
 

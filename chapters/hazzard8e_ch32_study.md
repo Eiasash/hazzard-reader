@@ -91,7 +91,7 @@ Ask separately about pain and denture use after transition to a facility. A staf
 
 Use the same functional approach when choosing how extensive a periodontal plan should be. Healing may take longer in an older patient, but favorable long-term results are possible. The condition of the supporting tissues, medical illness, smoking, capacity for daily cleaning and the value of the tooth in chewing matter more than a chronological cutoff. Discuss whether retaining or extracting a tooth would improve the specific problem the patient raised, and how the surviving or replacement teeth will be maintained after treatment (p456–457).
 
-### Bullous pemphigoid and mucous membrane pemphigoid
+### Bullous pemphigoid and mucous membrane pemphigoid — not from Hazzard
 
 In an older adult, intense itching and tense blisters on raised, urticarial skin suggest **bullous pemphigoid**. The split beneath the epidermis leaves a sturdy blister roof. Look in the mouth for erosions, even when most lesions are on the skin. Eye involvement has been reported and is rare. When erosions predominantly affect the mouth or conjunctiva, consider **mucous membrane pemphigoid**, which can scar the conjunctiva and impair vision.
 
