@@ -6,7 +6,7 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 
 - Treat new erectile dysfunction in men under age 70 as a sentinel sign of [occult cardiovascular disease](?chapter=37#ch37-vascular), and screen all men with newly diagnosed erectile dysfunction for [diabetes mellitus](?chapter=37#ch37-diabetes).
 - Separate normal age-related [changes in the male sexual response cycle](?chapter=37#p549) from [performance anxiety and bereavement ("widower’s syndrome")](?chapter=37#ch37-bereavement).
-- Distinguish the [relapsing-remitting course in multiple sclerosis](?chapter=37#ch37-neurologic) from [vascular/autonomic injury in renal failure and reduced cavernosal nitric oxide in hypoxemic COPD](?chapter=37#ch37-systemic).
+- Distinguish the [relapsing-remitting course in multiple sclerosis](?chapter=37#ch37-neurologic) from [vascular and autonomic injury in renal failure and reduced cavernosal nitric oxide in hypoxemic COPD](?chapter=37#ch37-systemic).
 - Review [medication classes associated with sexual dysfunction](?chapter=37#ch37-drugs), lifestyle contributors, and reversible conditions before starting direct therapy.
 - Counsel on [PDE-5 (phosphodiesterase-5) inhibitor precautions, especially the nitrate contraindication](?chapter=37#ch37-nitrates), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
 - Connect androgen deprivation therapy to [loss of libido](?chapter=37#ch37-androgen), and confirm [symptomatic hypogonadism with at least two low morning testosterone levels](?chapter=37#ch37-diagnosis) while evaluating reversible contributors such as obesity and [suspected obstructive sleep apnea](?chapter=44#p647).
@@ -15,7 +15,7 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 
 **Assessment and context**
 
-- Initiate a respectful discussion and assess the particular concern: erection, desire, performance anxiety or orgasm/ejaculation (pp. 547, 549–551).
+- Initiate a respectful discussion and assess the particular concern: erection, desire, performance anxiety, or orgasm and ejaculation (pp. 547, 549–551).
 - Explore partner and psychological factors, depression, vascular disease, diabetes and medication effects (pp. 547, 550–551).
 - Erectile dysfunction commonly has vascular or neurologic causes; low testosterone is not its universal explanation (p547, p550-551).
 
@@ -77,7 +77,7 @@ Alprostadil can be injected into the corpora or placed in the urethra. In a man 
 
 **Testosterone**
 
-- Diagnose hypogonadism from compatible symptoms/signs plus consistently low morning, preferably fasting, levels on at least two occasions (p552).
+- Diagnose hypogonadism from compatible symptoms and signs plus consistently low morning, preferably fasting, testosterone levels on at least two occasions (p552).
 
 Testosterone relates more consistently to libido than to erections in older men. Androgen deprivation for advanced prostate cancer deliberately suppresses androgen action, so diminished desire and reduced sexual activity are expected. In contrast, erectile difficulty in a man with preserved desire often calls for a vascular, neurologic or medication evaluation (pp. 550–552).
 
@@ -105,12 +105,6 @@ Figure 37-1 counts partnered activity during the preceding year. Nearly 40% of m
 
 In dementia, desire may persist while recognition, memory or the relationship with a caregiving partner changes. Ask about both partners’ experiences. Capacity to consent requires attention to understanding and voluntary participation in this encounter. A family member’s approval cannot substitute for a participant’s consent. Protect others from unwanted contact and provide privacy for consensual intimacy. If behavior is intrusive, try redirection, modifying triggers and supporting caregivers. The chapter reports no controlled drug trials for this behavior (p. 549).
 
-## Israeli context
-
-משרד הבריאות מציע לברר עם רופא המשפחה מה השתנה בחיי המין. כאב, מחלת כלי דם, דיכאון או תרופות קבועות עשויים להשפיע יחד. כששוקלים תרופה לזקפה, מומלץ להתייעץ עם הרופא או הרופאה שמכירים את מחלות הרקע ואת הטיפול הקבוע. ראו בסעיפים ״קשיים אפשריים במיניות בגיל המבוגר״ ו״שינויים אופייניים אצל גברים והטיפול בהם״. [משרד הבריאות, מיניות בגיל השלישי, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
-
-בשיחה על קשר חדש חשוב להסביר שגם בגיל מבוגר אפשר להידבק בזיהומים המועברים במגע מיני. קונדום מסייע בהפחתת הסיכון. אם הופיעו כאב, גרד או רגישות באיברי המין, משרד הבריאות ממליץ לפנות לבדיקה רפואית. ראו בסעיף ״מין בטוח בגיל המבוגר״. [משרד הבריאות, מיניות בגיל השלישי](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
-
 ## Recall drill
 
 **1. Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?**
@@ -123,11 +117,11 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 
 **3. What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?**
 
-<details><summary>Answer</summary>Screen and treat for <strong>occult cardiovascular disease</strong> (ED is a sentinel symptom, especially below age 70) and evaluate for possible <strong>diabetes mellitus</strong>, the most common single disease causing ED (p. 550, Figure 37-2).</details>
+<details><summary>Answer</summary>Screen and treat for <strong>occult cardiovascular disease</strong> (erectile dysfunction is a sentinel symptom, especially below age 70) and evaluate for possible <strong>diabetes mellitus</strong>, the most common single disease causing erectile dysfunction (p. 550, Figure 37-2).</details>
 
 **4. How do end-stage renal disease and hypoxemic COPD differ in response to systemic therapy for erectile dysfunction?**
 
-<details><summary>Answer</summary>In renal failure, <strong>neither hemodialysis nor testosterone replacement</strong> has been shown to improve ED. In hypoxemic COPD, low PaO2 reduces cavernosal nitric oxide and <strong>oxygen therapy may improve erectile function</strong> in some men (p. 551).</details>
+<details><summary>Answer</summary>In renal failure, <strong>neither hemodialysis nor testosterone replacement</strong> has been shown to improve erectile dysfunction. In hypoxemic COPD, low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide, and <strong>oxygen therapy may improve erectile function</strong> in some men (p. 551).</details>
 
 **5. Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?**
 
@@ -135,4 +129,10 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 
 **6. What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?**
 
-<details><summary>Answer</summary>Diagnosis requires <strong>symptoms and signs of testosterone deficiency</strong> plus <strong>consistently low morning (preferably fasting) serum testosterone on at least two occasions</strong>. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for ED), but <strong>does not improve sexual function in eugonadal men</strong> (pp. 552–553).</details>
+<details><summary>Answer</summary>Diagnosis requires <strong>symptoms and signs of testosterone deficiency</strong> plus <strong>consistently low morning (preferably fasting) serum testosterone on at least two occasions</strong>. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for erectile dysfunction), but <strong>does not improve sexual function in eugonadal men</strong> (pp. 552–553).</details>
+
+## Israeli context
+
+משרד הבריאות מציע לברר עם רופא המשפחה מה השתנה בחיי המין. כאב, מחלת כלי דם, דיכאון או תרופות קבועות עשויים להשפיע יחד. כששוקלים תרופה לזקפה, מומלץ להתייעץ עם הרופא או הרופאה שמכירים את מחלות הרקע ואת הטיפול הקבוע. ראו בסעיפים ״קשיים אפשריים במיניות בגיל המבוגר״ ו״שינויים אופייניים אצל גברים והטיפול בהם״. [משרד הבריאות, מיניות בגיל השלישי, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).
+
+בשיחה על קשר חדש חשוב להסביר שגם בגיל מבוגר אפשר להידבק בזיהומים המועברים במגע מיני. קונדום מסייע בהפחתת הסיכון. אם הופיעו כאב, גרד או רגישות באיברי המין, משרד הבריאות ממליץ לפנות לבדיקה רפואית. ראו בסעיף ״מין בטוח בגיל המבוגר״. [משרד הבריאות, מיניות בגיל השלישי](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/).

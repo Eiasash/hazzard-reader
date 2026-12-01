@@ -311,6 +311,7 @@ window.HazzardLawCards = (() => {
     }
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);
     isolateLocators(copy);
+    window.HazzardChapterContent?.wrapInlineCitations?.(wrap);
   }
 
 

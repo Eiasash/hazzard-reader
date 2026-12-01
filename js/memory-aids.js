@@ -98,6 +98,7 @@ window.HazzardMemoryAids = (() => {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
         appendRichText(note, aid.note); section.append(note);
       }
+      window.HazzardChapterContent?.wrapInlineCitations?.(section);
       fragment.append(section);
     }
     return fragment;
@@ -115,7 +116,7 @@ window.HazzardMemoryAids = (() => {
         line.append(label+' · ',cue,' (');
         const pages=String(aid.page).match(/\d+/g)||[];
         pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
-        line.append(')');slot.replaceWith(line);
+        line.append(')');window.HazzardChapterContent?.wrapInlineCitations?.(line);slot.replaceWith(line);
       }
     }
     const panel = await HazzardCram.studyPanel(copy, chapter);

@@ -5,10 +5,10 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 ## Summary
 
 **Choose and monitor anesthesia**
-- Match general, regional/neuraxial or monitored anesthesia care to the procedure, comorbidities and patient preferences (p384).
+- Match general, regional or neuraxial, or monitored anesthesia care to the procedure, comorbidities, and patient preferences (p384).
 - Older adults are more sensitive to anesthetics and opioids; age-adjust dosing and monitor depth, ventilation, circulation and temperature (p383-385).
 - Avoid excessive depth and hypotension while preventing awareness; processed EEG may supplement clinical monitoring (p383-385).
-- In general, keep BP within **20%** of baseline with systolic BP at least **100 mm Hg** and MAP (mean arterial pressure) at least **65 mm Hg**; older patients, especially with hypertension, may need substantially higher targets (p388).
+- In general, keep blood pressure within **20%** of baseline with systolic blood pressure at least **100 mm Hg** and mean arterial pressure (MAP) at least **65 mm Hg**; older patients, especially those with chronic hypertension, may need substantially higher targets (p388).
 - Regional techniques can improve analgesia and reduce opioid use, but the book finds no conclusive superiority for major postoperative outcomes (p388).
 - Anticoagulants require coordinated planning for neuraxial placement, catheter removal and medication resumption (p388).
 
@@ -22,7 +22,7 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 
 **Cardiac procedures and goals**
 - Cardiac operations have procedure-specific hemodynamic and monitoring needs; off-pump benefits remain uncertain overall, with possible benefit in geriatric subgroup analyses (p384, p392-393).
-- TAVR (transcatheter aortic valve replacement) may use sedation or general anesthesia; inability to lie still/flat, imaging needs or complications may require conversion (p393-394).
+- Transcatheter aortic valve replacement (TAVR) may use sedation or general anesthesia, while inability to lie still or flat, imaging needs, or complications may require conversion (p393–394).
 - Clarify the device indication and whether the patient is pacemaker-dependent. Plan for ICD (implantable cardioverter defibrillator) interference and rescue during the procedure (p396).
 - Do not automatically suspend an Allow Natural Death order. Discuss and document acceptable interventions, goals and the period of any modification with the patient and perioperative team (p395-396).
 
@@ -42,7 +42,7 @@ The term perioperative neurocognitive disorders spans pre-existing cognitive ill
 
 Describe what the operation requires before comparing techniques. Will the patient need to remain immobile for a prolonged period? Must the team control ventilation or obtain transesophageal images? How much postoperative pain is expected, and which interventions would the patient accept if a complication occurred? Then ask how the person functioned before this illness. Baseline cognition, hearing, mobility and ability to lie flat affect both the anesthetic plan and the interpretation of postoperative changes. Geriatric surgical programs bring this information into the operative handoff so that a patient who is normally attentive and independent is recognized when they return to the ward quiet and inattentive (p383–385, p389–392).
 
-Figure 28-1 distinguishes monitored anesthesia care, regional anesthesia, general anesthesia and a combined regional/general approach. General anesthesia may be maintained with an inhaled agent such as isoflurane or sevoflurane, with an intravenous technique, or with a combination. Regional techniques include spinal and epidural blockade, peripheral nerve blocks for a limb and blocks for the trunk. A block can be part of a general anesthetic or provide continuing postoperative analgesia. Knowing the name of a technique is not enough to predict how sedated the patient was, what the airway required or how much postoperative opioid they will need (p384–385, p388).
+Figure 28-1 distinguishes monitored anesthesia care, regional anesthesia, general anesthesia, and a combined regional and general approach. General anesthesia may be maintained with an inhaled agent such as isoflurane or sevoflurane, with an intravenous technique, or with a combination. Regional techniques include spinal and epidural blockade, peripheral nerve blocks for a limb and blocks for the trunk. A block can be part of a general anesthetic or provide continuing postoperative analgesia. Knowing the name of a technique is not enough to predict how sedated the patient was, what the airway required or how much postoperative opioid they will need (p384–385, p388).
 
 ### Intravenous agents: relate the adverse effect to organ reserve
 
@@ -74,13 +74,13 @@ Table 28-2 gives approximate ranges for older surgical patients. Delirium is lis
 
 Ask about pre-existing changes in concentration, learning and daily function before surgery. Postoperative delirium develops acutely, often fluctuates and requires a search for precipitating causes. Delayed neurocognitive recovery and postoperative neurocognitive disorder describe cognitive changes assessed on longer time scales. An older person can have both cognitive impairment at baseline and a superimposed postoperative episode. Without baseline information it is difficult to separate a pre-existing limitation from a new decline. Tell the recovery team what the patient could do before admission and what constitutes a meaningful change to them (p389–391).
 
-Studies asking whether a particular technique prevents delirium must be read with their comparators. In ENGAGES (Electroencephalography Guidance of Anesthesia), older adults undergoing major surgery received EEG-guided anesthesia or usual care. The book reports delirium in **26%** versus **23%**, respectively, without a significant benefit from the guided strategy. Other studies the chapter discusses raised the possibility of benefit from avoiding excessive depth. A monitor can inform titration and reveal a cerebral response to anesthetic without guaranteeing prevention of delirium. Similarly, regional anesthesia and general anesthesia are broad labels: sedation depth, underlying risk and postoperative care can differ within either arm of a comparison (p389–391).
+Studies asking whether a particular technique prevents delirium must be read with their comparators. In ENGAGES (Electroencephalography Guidance of Anesthesia), older adults undergoing major surgery received EEG-guided anesthesia or usual care. The book reports postoperative delirium in **26%** of the EEG-guided group compared with **23%** of the usual-care group, showing no significant benefit from the guided strategy. Other studies the chapter discusses raised the possibility of benefit from avoiding excessive depth. A monitor can inform titration and reveal a cerebral response to anesthetic without guaranteeing prevention of delirium. Similarly, regional anesthesia and general anesthesia are broad labels: sedation depth, underlying risk and postoperative care can differ within either arm of a comparison (p389–391).
 
 ### Constructing a prevention and recovery plan
 
 In Table 28-3 the panels agree on preoperative cognitive screening. Several support multicomponent care and avoiding high-risk medicines. Their recommendations are less consistent for processed EEG monitoring, regional anesthesia and cerebral perfusion measures. Some entries indicate no recommendation or an inability to recommend a strategy. This represents an evidence limitation, not evidence that every useful component must succeed as a stand-alone intervention. Maintain hearing and vision aids, protect sleep, support orientation, mobilize where feasible and address pain, oxygenation and other physiological disturbances (p390–392).
 
-Pain itself can impede sleep, breathing and mobility; excessive sedative or opioid exposure can also impair attention and ventilation. Review what the patient actually received in theatre, recovery and on the ward before adding another agent. Table 28-4 includes diclofenac, ibuprofen, etodolac, meloxicam and naproxen among NSAIDs with gastrointestinal bleeding concerns, particularly at age **75 or older** or with anticoagulants, antiplatelets or corticosteroids. Table 28-4 advises avoiding ketorolac because of risks of gastrointestinal bleeding, peptic ulcer disease and acute renal injury, while indomethacin has particular CNS adverse effects. Gabapentin requires dose reduction with a GFR below **60** in the table and should be avoided in end-stage renal disease; avoid meperidine, particularly in chronic kidney disease because of its metabolite (p392).
+Pain itself can impede sleep, breathing and mobility; excessive sedative or opioid exposure can also impair attention and ventilation. Review what the patient actually received in theatre, recovery and on the ward before adding another agent. Table 28-4 includes diclofenac, ibuprofen, etodolac, meloxicam and naproxen among NSAIDs with gastrointestinal bleeding concerns, particularly at age **75 or older** or with anticoagulants, antiplatelets or corticosteroids. Table 28-4 advises avoiding ketorolac because of risks of gastrointestinal bleeding, peptic ulcer disease, and acute renal injury, while indomethacin has particular central nervous system adverse effects. Gabapentin requires dose reduction when glomerular filtration rate (GFR) is below **60** in the table and should be avoided in end-stage renal disease; meperidine should be avoided, particularly in chronic kidney disease because of its active metabolite (p392).
 
 For postoperative nausea and vomiting, distinguish the proposed agent's antiemetic benefit from its cognitive and motor effects. The table lists ondansetron **4 mg IV every 6 hours**, haloperidol **0.5–1 mg every 6 hours** and metoclopramide **5 mg IV once** as examples, along with propofol and aprepitant for selected circumstances. These are the printed table entries, not an instruction to combine or repeat all of them. The table advises avoiding dexamethasone for postoperative nausea and vomiting, especially doses above **4 mg**, and avoiding or using antipsychotics cautiously because of delirium risk. It advises avoiding diphenhydramine, hydroxyzine, scopolamine, promethazine, prochlorperazine and tricyclic agents because of central anticholinergic effects and oversedation. Review the entire exposure when an older patient becomes inattentive (p392).
 
@@ -148,9 +148,9 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>An additional estimate of depth when usual signals are difficult to interpret, supporting titration while avoiding both excessive anesthesia and awareness (p385).</details>
 
-**7. What general BP targets does the book describe?**
+**7. What general blood pressure targets does the book describe?**
 
-<details><summary>Answer</summary>Within <strong>20%</strong> of baseline, MAP at least <strong>65 mm Hg</strong> and systolic pressure at least <strong>100 mm Hg</strong>. Chronic hypertension may call for higher targets (p388).</details>
+<details><summary>Answer</summary>Within <strong>20%</strong> of baseline, with mean arterial pressure (MAP) at least <strong>65 mm Hg</strong> and systolic blood pressure at least <strong>100 mm Hg</strong>. Chronic hypertension may call for higher targets (p388).</details>
 
 **8. How do spinal and epidural blocks differ anatomically?**
 

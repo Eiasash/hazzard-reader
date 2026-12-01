@@ -8,7 +8,7 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 
 - Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
 - Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination (p495).
-- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). PTA4 (four-frequency pure-tone average) ≥60 dB with inadequate aided speech understanding warrants referral to a cochlear implant center.
+- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). A four-frequency pure-tone average (PTA4) of **60 dB or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
 
 ## Family history and assessment
 
@@ -22,7 +22,7 @@ Ask whether conversation becomes unintelligible in company and whether the patie
 
 <span id="ch34-study-speech" data-exam-ids="mcq-ca570710752bad38efb708ba" data-exam-read-page="495" data-reader-metadata="exam"></span>A voice can be loud enough to hear while its words are indistinct. Reduced sensitivity at high frequencies obscures voiceless consonants that distinguish one word from another. Table 34-2 places /f/, /k/, /s/, /t/ and /th/ at **3000–8000 Hz** and /c/, /p/, /ch/, /g/, /h/ and /sh/ at **1000–2000 Hz** (p494; note p495 text also lists /p/ with the high-frequency consonants). Words rich in 3000–8000 Hz consonants—such as **ספר (sefer)** (both /s/ and /f/) or English “sick”/“thick” and “three socks”/“free fox”—are therefore lost earlier than words anchored by vowels or /sh/ (e.g., **שלום [shalom]**). Vowels and context can carry a quiet conversation until competing voices mask those remaining cues (pp494–495, Table 34-2).
 
-In Figure 34-5, panel A shows bilateral sloping high-frequency loss; in panel B a flatter pattern spans low and high frequencies; panel C shows a unilateral notch typical of noise exposure. At the same pure-tone threshold, two people can have different speech-in-noise performance. The QuickSIN test measures the signal advantage a listener needs over competing noise. Slower delivery and a quieter room can immediately improve communication (pp495–497).
+In Figure 34-5, panel A shows bilateral sloping high-frequency loss, panel B shows a flatter pattern spanning low and high frequencies, and panel C shows a unilateral notch typical of noise exposure. At the same pure-tone threshold, two people can have different speech-in-noise performance. The QuickSIN test measures the signal advantage a listener needs over competing noise. Slower delivery and a quieter room can immediately improve communication (pp495–497).
 
 ## Hearing aids and referral for an implant
 
@@ -46,11 +46,42 @@ Hearing loss is associated with faster cognitive decline. Listening effort, soci
 
 Permanent hair-cell loss limits recovery. In mice, apparently transient noise damage can leave lasting synaptic injury, and different strains lose hearing at different ages. Oxidative stress, mitochondrial injury and vascular changes are candidate mechanisms. Their importance differs between animal models and human ageing. Reducing avoidable noise and ototoxic exposures is practical; vitamin supplementation and hair-cell regeneration have no established role in routine treatment of presbycusis. Experimental nerve or brainstem stimulation and regeneration are discussed separately from everyday rehabilitation (pp491, 497–501).
 
-## Israeli context
+## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 
-**בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
+*Not from Hazzard — Source: Lin FR. Age-Related Hearing Loss. N Engl J Med. 2024;390(16):1505–1512 (doi:10.1056/NEJMcp2306778).*
 
-**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).
+### Epidemiology, risk factors, and the four components of speech perception
+
+Age-related hearing loss results from progressive, irreversible loss of cochlear sensory hair cells (Lin 2024, p. 1505). Prevalence nearly doubles with every decade of life: **more than two-thirds** of adults aged **60 years or older** have clinically significant hearing loss, totaling roughly **72.9 million** people—**1 in 5** persons—in the United States in **2019** (p. 1505, Figure 1). The strongest risk factors are **older age**, **lighter skin color** (reflecting lower protective cochlear melanin), **male sex**, and **noise exposure**, alongside cardiovascular risk factors such as **diabetes**, **smoking**, and **hypertension** that injure cochlear microvasculature (p. 1505). The **2020 Lancet Commission on Dementia** concluded that mid- and late-life hearing loss is the single largest potentially modifiable risk factor for dementia, accounting for **8%** of all dementia cases, hypothesized to act through increased **cognitive load**, **brain atrophy**, and **social isolation** (pp. 1505–1506).
+
+Speech perception depends on **four components** (p. 1506, Table 1): (1) **speech signal quality** (degraded by distance, competing noise, and reverberant high-ceiling rooms with hard surfaces), (2) **conductive hearing** (impaired by complete cerumen impaction or middle-ear effusion from eustachian-tube dysfunction), (3) **sensorineural hearing** (cochlear hair-cell transduction), and (4) **central auditory processing** (cortical decoding aided by lip cues, context, and familiarity). Patients with mild loss commonly blame others for mumbling; with greater loss, speech clarity declines even in quiet and noisy conversations become exhausting because decoding a degraded signal demands heightened cognitive effort (p. 1506).
+
+### Clinical evaluation, ENT red flags, sudden SNHL, and WHO PTA4 grades
+
+Initial primary-care evaluation targets readily treatable conductive causes (**otitis media** and **complete cerumen impaction**) and checks for red flags requiring otolaryngology consultation: **ear drainage**, **abnormal otoscopy**, **unremitting tinnitus**, **vertigo**, **fluctuating or asymmetric hearing**, or **sudden-onset hearing loss** without a conductive cause (p. 1506). **Sudden sensorineural hearing loss** (annual incidence **1 in 10,000**, mostly in adults aged **40 years or older**; acute, painless, unilateral near-complete loss of hearing and speech understanding) requires **urgent otolaryngology evaluation—ideally within 3 days of onset**—because earlier glucocorticoid therapy may improve hearing recovery (pp. 1506–1507).
+
+Bedside screening tests such as the whispered-voice and finger-rub tests show widely varying sensitivity and specificity, and the **2021 US Preventive Services Task Force (USPSTF)** found insufficient evidence to recommend screening asymptomatic adults aged **50 years or older**, leaving testing to clinical judgment in symptomatic or concerned patients (pp. 1507, 1511). Formal audiometry measures thresholds across **125 to 8000 Hz**. The World Health Organization (WHO) summarizes hearing by the **four-frequency pure-tone average (PTA4)**—the mean threshold at **500, 1000, 2000, and 4000 Hz** in the better-hearing ear (also called the **"hearing number,"** now self-testable via smartphone applications at `www.hearingnumber.org`) (p. 1507, Table 2):
+
+- **Below 20 dB:** normal hearing.
+- **20 to below 35 dB:** mild hearing loss (may struggle in background noise).
+- **35 to below 50 dB:** moderate hearing loss (difficulty in quiet and background noise).
+- **50 to below 65 dB:** moderately severe hearing loss (hears raised voices without difficulty, struggles with conversational speech).
+- **65 to below 80 dB:** severe hearing loss (does not hear most conversational speech).
+- **80 to below 95 dB:** profound hearing loss (conversational speech cannot be heard).
+- **95 dB or higher:** complete hearing loss.
+
+### Management by PTA4 range, hearing technologies, and ACHIEVE trial outcomes
+
+No restorative therapy exists for age-related hair-cell loss, and US uptake remains very low—**below 20%** use hearing aids and **below 5%** receive cochlear implants among eligible adults due to stigma, access, cost, and incomplete restoration of peripheral sound encoding (p. 1508). Management pairs interventions across PTA4 ranges (pp. 1508–1511, Figure 2):
+
+- **Any PTA4 level:** hearing protection (distance, lower volume, ear plugs), communication strategies (**face-to-face at arm's length** for lip and facial cues; avoiding reverberant rooms with hard surfaces and high ceilings), and everyday technologies (**Internet calls** such as Skype, Google Voice, WhatsApp, and FaceTime deliver better sound quality than cellular or landline calls; **closed captioning** on television and movies).
+- **Over-the-counter (OTC) hearing aids (PTA4 generally 10 to 60 dB, or 60 dB or lower):** FDA regulations enacted **October 17, 2022** allow adults with perceived mild-to-moderate loss (covering **90% to 95%** of people with hearing loss) to purchase hearing aids without a clinician intermediary; prices currently span **$100 to more than $1,000** per pair and are expected to settle around **$100 to $300** in a mature market (pp. 1509–1510).
+- **Prescription hearing aids (PTA4 20 to 90 dB):** fitted through an audiologist or hearing-instrument specialist, offering higher sound output for more severe loss (typically **$1,000 to more than $8,000** per pair, generally not covered by traditional Medicare) (pp. 1509–1510).
+- **Cochlear implants (PTA4 generally 60 dB or higher in one or both ears):** refer to a cochlear implant center or implant-specialized otolaryngologist when well-fitted hearing aids no longer give adequate benefit for daily communication. Outpatient surgery takes approximately **2 hours**, acclimatization requires **6 to 12 months**, and traditional Medicare and most insurers routinely cover implantation (pp. 1510–1511).
+
+A Cochrane systematic review concluded that hearing aids improve both hearing-specific and general health-related quality of life (pp. 1509, 1511). In the multicenter **ACHIEVE** randomized controlled trial of adults aged **70 to 84 years** comparing hearing aids plus audiologic support against a health-education control over **3 years**, primary analysis of the entire cohort showed no reduction in **3-year** cognitive decline; however, in a prespecified sensitivity analysis of participants at **increased baseline risk** for cognitive decline, hearing intervention reduced **3-year** cognitive decline by **48%** (**−0.211** standard deviation units in the intervention group versus **−0.402** in the control group), whereas lower-risk healthy volunteers showed no effect (p. 1511).
+
+Tested: [June 2026 Q39](?chapter=bank&q=mcq-4c92ab23f4ca6e471480cf69)
 
 ## Summary
 
@@ -63,7 +94,7 @@ Permanent hair-cell loss limits recovery. In mice, apparently transient noise da
 - Ask about speech understanding, especially in noise, rather than only whether sounds are audible. A hearing-handicap questionnaire can identify everyday effects (p489, p493, p500).
 - Pure-tone audiometry, tympanometry, acoustic reflexes and word-recognition testing characterize different aspects of impairment (p489).
 - One cited professional definition uses threshold loss of at least **25 dB** at any frequency between **250 and 8000 Hz**; functional impact also depends on frequency pattern (p493).
-- Sensorineural loss often begins with high-frequency hair-cell damage; a flat audiogram can reflect metabolic/supporting-structure dysfunction (p495).
+- Sensorineural loss often begins with high-frequency hair-cell damage, whereas a flat audiogram can reflect metabolic or supporting-structure dysfunction (p495).
 
 **Management**
 - Tailor digital hearing aids to the audiogram; they can improve hearing and speech discrimination but do not regenerate lost hair cells (p499).
@@ -121,7 +152,7 @@ Improved hearing has immediate value for participation, confidence and communica
 
 - A preserved low-frequency threshold can coexist with disabling high-frequency and speech-in-noise loss (p494–497).
 - A 4-kHz unilateral notch calls for an exposure history; it is not the bilateral, diffuse aging pattern in the adjacent panel (p496).
-- Aided sentence recognition is measured in percent correct (Hazzard cites <60% in the poorer ear, p499), whereas PTA4 is a pure-tone average in decibels (NEJM 2024 cites generally ≥60 dB with inadequate aided benefit for cochlear implant referral). Do not substitute one measure for the other.
+- Aided sentence recognition is measured in percent correct (Hazzard cites **below 60%** in the poorer ear, p499), whereas PTA4 is a pure-tone average in decibels (the 2024 NEJM review cites generally **60 dB or higher** with inadequate aided benefit for cochlear implant referral). Do not substitute one measure for the other.
 - Population heritability describes variation among people; it does not assign an individual's hearing loss to a single cause (p489–491).
 - Increased speaking volume alone may leave high-frequency consonants indistinct; reduce competing sound and allow time for processing (p494–497).
 
@@ -174,7 +205,7 @@ Improved hearing has immediate value for participation, confidence and communica
 
 <details><summary>Answer</summary>The listener needs increasingly intense tones to hear higher pitches. Bilateral sloping loss can impair speech understanding in noise (p496).</details>
 
-**10. Why are words containing /s/ and /f/ (such as “sefer” or “three socks” vs “free fox”) easily misheard in presbycusis?**
+**10. Why are words containing /s/ and /f/ (such as “sefer” or “three socks” versus “free fox”) easily misheard in presbycusis?**
 
 <details><summary>Answer</summary>Their voiceless high-frequency consonants (/f/, /k/, /s/, /t/, /th/) fall in the <strong>3000–8000 Hz</strong> band in Table 34-2, which is lost early in high-frequency presbycusis (p494–495).</details>
 
@@ -197,3 +228,9 @@ Improved hearing has immediate value for participation, confidence and communica
 **15. Can the chapter's association between hearing loss and cognitive decline establish that aids prevent dementia?**
 
 <details><summary>Answer</summary>No. The observational association cannot establish that treating hearing loss prevents dementia (p500).</details>
+
+## Israeli context
+
+**בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
+
+**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).

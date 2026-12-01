@@ -18,14 +18,14 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 - Acknowledge prognostic uncertainty, use ranges and distinguish population estimates from an individual's course (p1093-1094).
 
 **Adapt communication**
-- For hearing loss, face the patient, reduce background noise, speak clearly and slowly, support lip-reading and use hearing aids/amplification (p1092).
+- For hearing loss, face the patient, reduce background noise, speak clearly and slowly, support lip-reading, and use hearing aids or amplification (p1092).
 - For memory difficulty, offer small, separate pieces of information and repeat as needed (p1092).
 - Include supporters while continuing to address the patient directly and allowing time to answer (p1093).
 - With incapacity, review prior wishes; use substituted judgment when possible and best interests when preferences cannot reasonably be established (p1093).
 
 **Difficult situations**
 - SPIKES structures difficult news: setup, perception, invitation, knowledge, empathize, and summarize and strategize (p1094–1095).
-- Explain the expected course and feeding options in advanced dementia; careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, functional and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).
+- Explain the expected course and feeding options in advanced dementia; careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, functional, and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (p1094).
 - Discuss resuscitation, intensive care and transitions in light of the patient’s goals (p1095). Table 71-6 gives examples of offering hospice or symptom-focused care at home (p1092); Table 71-8 describes how to discuss difficult news and agree on next steps (p1095).
 - Document and revisit preferences as illness and circumstances change (p1095).
 
@@ -166,7 +166,7 @@ Ask about the preferred place of care or death separately from a decision about 
 
 **13. What outcomes should be discussed when a family asks about a feeding tube in advanced dementia?**
 
-<details><summary>Answer</summary>Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).</details>
+<details><summary>Answer</summary>Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function, and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (p1094).</details>
 
 **14. What does SPIKES provide during disclosure of bad news?**
 

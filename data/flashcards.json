@@ -9661,7 +9661,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "4.6-m (15-ft) walk time; abnormal = slowest 20%, stratified by gender and height (p620).",
+    "back": "Slowness is tested by timing a 4.6-m (15-foot) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -9674,7 +9674,7 @@
     "id": "ch42-study-recall-14",
     "chapter": "42",
     "front": "What CD4+ T-cell count thresholds are linked to HIV-related frailty risk?",
-    "back": "CD4 <350 cells/mm³ (a marker of advanced HIV disease) is independently associated with a frailty-related phenotype; CD4 <100 cells/mm³ is a further risk factor, as are clinical AIDS and previous opportunistic illnesses (p628).",
+    "back": "A CD4 count below 350 cells/mm³ (a marker of advanced HIV disease) is independently associated with a frailty-related phenotype, and a CD4 count below 100 cells/mm³, clinical AIDS, and previous opportunistic illnesses are additional risk factors (p628).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-14"
@@ -9700,7 +9700,7 @@
     "id": "ch44-study-recall-5",
     "chapter": "44",
     "front": "Below which EF does Hazzard generally advise against ASV for central sleep apnea in heart failure?",
-    "back": "Hazzard reports greater mortality with ASV for central sleep apnea in heart failure with EF <45% and generally advises against ASV in this group (p649). Current practice (not the book): SERVE-HF enrolled patients with LVEF ≤45% in symptomatic chronic heart failure with predominantly central sleep apnea. SERVE-HF found higher mortality with its ASV device in this population. The AASM limits consideration of ASV for central apnea in HFrEF to experienced centers with shared decision-making and close follow-up. AASM 2025, recommendation 4",
+    "back": "Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an ejection fraction below 45% and generally advises against ASV in this group (p649). Current practice (not the book): SERVE-HF enrolled patients with LVEF ≤45% in symptomatic chronic heart failure with predominantly central sleep apnea. SERVE-HF found higher mortality with its ASV device in this population. The AASM limits consideration of ASV for central apnea in HFrEF to experienced centers with shared decision-making and close follow-up. AASM 2025, recommendation 4",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-5"
@@ -9713,7 +9713,7 @@
     "id": "ch44-study-recall-8",
     "chapter": "44",
     "front": "What is \"augmentation\" in RLS pharmacotherapy, and how often does it occur per year on long-acting dopamine agonists?",
-    "back": "Worsening of RLS — earlier onset, increased intensity, and/or spread to arms/trunk; estimated at 2% to 15% per year, more likely with higher dose and longer duration (p652).",
+    "back": "Augmentation is worsening of restless legs syndrome with earlier symptom onset, increased intensity, or spread to the arms or trunk; it occurs in an estimated 2% to 15% of patients per year on long-acting dopamine agonists and is more likely with higher doses and longer duration (p652).",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-8"
@@ -9726,7 +9726,7 @@
     "id": "ch46-study-recall-12",
     "chapter": "46",
     "front": "What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?",
-    "back": "75% of Stage 2 vs only 17% of Stage 3/4 (p689).",
+    "back": "75% of stage 2 pressure injuries heal within 60 days, compared with only 17% of stage 3 or 4 injuries (p689).",
     "questionIds": [],
     "recallKeys": [
       "46s:recall-12"
@@ -9739,7 +9739,7 @@
     "id": "ch47-study-recall-12",
     "chapter": "47",
     "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
-    "back": "25%–40% respond well; identified with a 3-day trial of the intervention (p710, Table 47-10; p711).",
+    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710, Table 47-10; p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-12"
@@ -9765,7 +9765,7 @@
     "id": "ch55-study-recall-7",
     "chapter": "55",
     "front": "What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?",
-    "back": "890-nm near-infrared light pads, 30-minute sessions, three times a week, 12 treatments total; the majority of studies show it is no more effective than placebo in improving sensation (studies are conflicting) (p826).",
+    "back": "The protocol uses 890-nm near-infrared light pads for 30-minute sessions, 3 times a week, for 12 treatments total; although studies are conflicting, the majority show MIRE is no more effective than placebo in improving sensation (p826).",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-7"
@@ -9778,7 +9778,7 @@
     "id": "ch58-study-recall-3",
     "chapter": "58",
     "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
-    "back": "Sensitivity 94–100%, specificity 90–95% (p880).",
+    "back": "The CAM has a sensitivity of 94% to 100% and a specificity of 90% to 95% (p880).",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-3"
@@ -9804,7 +9804,7 @@
     "id": "ch59-study-recall-3",
     "chapter": "59",
     "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease) by age 85, versus noncarriers?",
-    "back": "55% of ε4 homozygotes vs. 9% of noncarriers (27% for heterozygotes) (p895).",
+    "back": "In the Framingham study, 55% of APOE ε4 homozygotes developed Alzheimer disease by age 85, compared with 27% of heterozygotes and 9% of noncarriers (p895).",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-3"
@@ -9817,7 +9817,7 @@
     "id": "ch59-study-recall-11",
     "chapter": "59",
     "front": "What ARIA (amyloid-related imaging abnormality) rate was seen with high-dose aducanumab, and what fraction of those cases were symptomatic?",
-    "back": "Hazzard reports ARIA in 34–36% of high-dose participants. Of those with ARIA, approximately 80% were asymptomatic, so about 20% were symptomatic (p911).",
+    "back": "Hazzard reports ARIA in 34% to 36% of high-dose participants; of those with ARIA, approximately 80% were asymptomatic and about 20% were symptomatic (p911).",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-11"
@@ -9830,7 +9830,7 @@
     "id": "ch60-study-recall-4",
     "chapter": "60",
     "front": "How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?",
-    "back": "20% to 30% in AD; over 50% in DLB/Parkinson disease dementia (p923).",
+    "back": "Psychotic symptoms occur in 20% to 30% of patients with Alzheimer disease and in more than 50% of patients with dementia with Lewy bodies or Parkinson disease dementia (p923).",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-4"
@@ -9843,7 +9843,7 @@
     "id": "ch60-study-recall-15",
     "chapter": "60",
     "front": "Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?",
-    "back": "8.5% to 20%; short-acting preferred, and glucuronidated agents — oxazepam, temazepam, or lorazepam — are preferable with complex medical comorbidities (p931).",
+    "back": "Benzodiazepines are used in 8.5% to 20% of patients with Alzheimer disease; if unavoidable, short-acting glucuronidated agents without active metabolites—oxazepam, temazepam, or lorazepam—are preferred in patients with complex medical comorbidities (p931).",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-15"
@@ -9869,7 +9869,7 @@
     "id": "ch61-study-recall-11",
     "chapter": "61",
     "front": "Which ergot dopamine agonists carry a fibrosis risk, and which one has been withdrawn from the US market?",
-    "back": "Pergolide, bromocriptine, and cabergoline carry fibrosis risk (cardiac valvulopathy, retroperitoneal/pleuropulmonary/pericardial fibrosis); pergolide has been withdrawn from the US market (p944).",
+    "back": "Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy and retroperitoneal, pleuropulmonary, or pericardial fibrosis, and pergolide has been withdrawn from the US market (p944).",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-11"
@@ -9895,7 +9895,7 @@
     "id": "ch63-study-recall-2",
     "chapter": "63",
     "front": "How does the typical MMSE decline rate in DLB compare to AD (Alzheimer disease)?",
-    "back": "DLB often declines faster: a drop of 4–5 points/year is common vs 3 points/year typical for AD (p984).",
+    "back": "DLB often declines faster than Alzheimer disease: an MMSE drop of 4 to 5 points per year is common in DLB, compared with 3 points per year typical for Alzheimer disease (p984).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-2"
@@ -9947,7 +9947,7 @@
     "id": "ch87-study-recall-1",
     "chapter": "87",
     "front": "What Rome V threshold and time frame define chronic constipation?",
-    "back": "Table 87-1 prints at least two features on >25% of occasions for ≥12 weeks in the last 12 months, including ≤2 bowel movements/week, straining, hard stool, incomplete evacuation, blockage or manual maneuvers (p1354). Current practice (not the book): Rome V (May 2026) renames category C2 to chronic constipation and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
+    "back": "Table 87-1 prints at least two features on more than 25% of occasions for at least 12 weeks in the last 12 months, including 2 or fewer bowel movements per week, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (p1354). Current practice (not the book): Rome V (May 2026) renames category C2 to chronic constipation and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -9960,7 +9960,7 @@
     "id": "ch87-study-recall-2",
     "chapter": "87",
     "front": "Roughly what proportion of North Americans have constipation, and how many meet formal criteria?",
-    "back": "12-19% prevalence; about 63 million people in North America meet Rome II criteria (p1354).",
+    "back": "Constipation prevalence in North America is 12% to 19%, and approximately 63 million people meet Rome II criteria (p1354).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-2"
@@ -9972,8 +9972,8 @@
   {
     "id": "ch87-study-recall-5",
     "chapter": "87",
-    "front": "How prolonged is total gut transit time in bedridden/institutionalized older adults with constipation, versus normal?",
-    "back": "6 days to more than 14 days, versus a normal total transit of under 72 hours (p1356).",
+    "front": "How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?",
+    "back": "Total gut transit extends to 6 to more than 14 days in bedridden or institutionalized older adults with constipation, compared with a normal total transit time of under 72 hours (p1356).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-5"
@@ -9986,7 +9986,7 @@
     "id": "ch87-study-recall-8",
     "chapter": "87",
     "front": "What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?",
-    "back": "59% vs 21% in controls (p1360).",
+    "back": "59% of patients with Parkinson disease meet Rome criteria for constipation, compared with 21% of age-matched controls (p1360).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-8"
@@ -9999,7 +9999,7 @@
     "id": "ch87-study-recall-9",
     "chapter": "87",
     "front": "Why must metoclopramide use in older adults be time-limited, and what limit and interruption does Hazzard describe for continuous treatment?",
-    "back": "Older adults are particularly susceptible to potentially irreversible tardive dyskinesia. The book advises avoiding continuous metoclopramide for >12 weeks and encourages a two-week drug holiday or a tolerated dose reduction, with tight glucose control when clinically feasible (p1361). Current practice (not the book): The US boxed warning addresses total treatment exposure; a holiday does not reset the 12-week limit. Reglan prescribing information, Boxed Warning.",
+    "back": "Older adults are particularly susceptible to potentially irreversible tardive dyskinesia. The book advises avoiding continuous metoclopramide for more than 12 weeks and encourages a two-week drug holiday or a tolerated dose reduction, with tight glucose control when clinically feasible (p1361). Current practice (not the book): The US boxed warning addresses total treatment exposure; a holiday does not reset the 12-week limit. Reglan prescribing information, Boxed Warning.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-9"
@@ -10012,7 +10012,7 @@
     "id": "ch87-study-recall-11",
     "chapter": "87",
     "front": "What PVR cutoff and relative risk link constipation to urinary retention in hospitalized older women?",
-    "back": "PVR >100 mL; constipation increased retention risk 4-fold (p1362).",
+    "back": "A postvoid residual (PVR) greater than 100 mL defined urinary retention; constipation increased retention risk 4-fold (p1362).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-11"
@@ -10025,7 +10025,7 @@
     "id": "ch87-study-recall-14",
     "chapter": "87",
     "front": "What daily fiber intake does the chapter recommend, and what fluid intake enhanced fiber's effect in trials?",
-    "back": "Fiber 20-35 g/day (start at 3-4 g/day and titrate); fluid 1.5-2 L/day enhanced fiber's effect in an RCT in adults 18-50, though often impractical for frail older patients (p1370).",
+    "back": "The chapter recommends 20 to 35 g daily of fiber (starting at 3 to 4 g daily and titrating upward). A fluid intake of 1.5 to 2 L daily enhanced the effect of fiber in a randomized controlled trial of adults aged 18 to 50 years, although this volume is often impractical for frail older adults (p1370).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-14"
@@ -10051,7 +10051,7 @@
     "id": "ch99-study-recall-2",
     "chapter": "99",
     "front": "What eGFR and albuminuria values usually define diabetic kidney disease?",
-    "back": "Usually eGFR <60 mL/min/1.73 m² and/or albuminuria >30 mg/g creatinine (p1562).",
+    "back": "Diabetic kidney disease is usually defined by an eGFR below 60 mL/min/1.73 m², albuminuria above 30 mg/g creatinine, or both (p1562).",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-2"
@@ -10154,7 +10154,7 @@
   {
     "id": "ch52-study-recall-3",
     "chapter": "52",
-    "front": "By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence, in men vs. women?",
+    "front": "By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence, in men compared with women?",
     "back": "An estimated 21% in men and 33% in women (p780).",
     "questionIds": [],
     "recallKeys": [
@@ -10168,7 +10168,7 @@
     "id": "ch52-study-recall-5",
     "chapter": "52",
     "front": "What ACR criteria support classifying a patient's joint pain as OA?",
-    "back": "Age >50 years, <30 minutes of morning stiffness, crepitus, bony enlargement/tenderness on exam, normal inflammatory labs, OA-consistent synovial fluid and negative rheumatoid factor, and radiographic osteophytes (p781).",
+    "back": "Age older than 50 years, less than 30 minutes of morning stiffness, crepitus, bony enlargement or tenderness on examination, normal inflammatory laboratory tests, osteoarthritis-consistent synovial fluid and negative rheumatoid factor, and radiographic osteophytes (p781).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-5"
@@ -10181,7 +10181,7 @@
     "id": "ch52-study-recall-7",
     "chapter": "52",
     "front": "How does bending direction affect OA-related lumbar spinal stenosis symptoms?",
-    "back": "Symptoms are relieved by bending slightly forward (eg, walking uphill or leaning on a shopping cart) and worsened by bending backward (eg, walking downhill) (p782).",
+    "back": "Symptoms are relieved by bending slightly forward (such as walking uphill or leaning on a shopping cart) and worsened by bending backward (such as walking downhill) (p782).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-7"
@@ -10259,7 +10259,7 @@
     "id": "ch57-study-recall-1",
     "chapter": "57",
     "front": "In normal aging, which type of intelligence is relatively preserved and which declines?",
-    "back": "Crystallized (verbal) intelligence is relatively preserved; fluid intelligence (flexible reasoning/problem-solving) declines (p853).",
+    "back": "Crystallized (verbal) intelligence is relatively preserved, whereas fluid intelligence (flexible reasoning and problem-solving) declines (p853).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-1"
@@ -10272,7 +10272,7 @@
     "id": "ch57-study-recall-2",
     "chapter": "57",
     "front": "Which aspect of attention holds up well with normal aging, and which may decline?",
-    "back": "Sustained attention (vigilance) is preserved; divided attention (attending to more than one thing at once) may decline, though results are mixed (p854).",
+    "back": "Sustained attention (vigilance) is preserved, whereas divided attention (attending to more than one thing at once) may decline, though results are mixed (p854).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-2"
@@ -10285,7 +10285,7 @@
     "id": "ch57-study-recall-4",
     "chapter": "57",
     "front": "In normal aging, which verbal fluency type declines (semantic or phonemic), and which stays stable?",
-    "back": "Semantic fluency (\"name all the animals you can\") declines; phonemic fluency (\"words starting with F\") generally remains stable (p856).",
+    "back": "Semantic fluency (\"name all the animals you can\") declines, whereas phonemic fluency (\"words starting with F\") generally remains stable (p856).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-4"
@@ -10298,7 +10298,7 @@
     "id": "ch57-study-recall-6",
     "chapter": "57",
     "front": "What proportion of patients show postoperative cognitive decline (POCD) after cardiac surgery at hospital discharge, and at 12 months?",
-    "back": "30-70% at discharge; still present in 15-25% at 12-month follow-up (p859).",
+    "back": "Postoperative cognitive decline is reported in 30% to 70% of patients at hospital discharge and remains present in 15% to 25% at 12-month follow-up (p859).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-6"
@@ -10311,7 +10311,7 @@
     "id": "ch57-study-recall-8",
     "chapter": "57",
     "front": "What fraction of patients diagnosed with MCI (mild cognitive impairment) progress to AD (Alzheimer disease), and over what time frame?",
-    "back": "Longitudinal research cited in the book suggests 80% will develop AD within 5 to 8 years, converting at roughly 10-15%/year vs 1-2%/year in the general population, while as many as 15–40% may revert to normal on later testing (p869).",
+    "back": "Longitudinal research cited in the book suggests 80% will develop Alzheimer disease within 5 to 8 years, converting at roughly 10% to 15% per year compared with 1% to 2% per year in the general population, while as many as 15% to 40% may revert to normal on later testing (p869).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-8"
@@ -10323,8 +10323,8 @@
   {
     "id": "ch57-study-recall-14",
     "chapter": "57",
-    "front": "What percentage of dementia cases does normal pressure hydrocephalus (NPH) make up, and what are its shunt-surgery gait/memory outcomes at 6 months vs 5 years?",
-    "back": "NPH makes up about 6% of dementia cases. In one five-year observational study, at six months after shunting, 83% improve in gait and 46% improve in memory; of surviving shunt cases at 5 years, only 39% remain gait-improved and fewer than 10% still show cognitive improvement (p876).",
+    "front": "What percentage of dementia cases does normal pressure hydrocephalus (NPH) make up, and what are its shunt-surgery gait and memory outcomes at 6 months versus 5 years?",
+    "back": "Normal pressure hydrocephalus makes up about 6% of dementia cases. In one five-year observational study, at 6 months after shunting 83% improved in gait and 46% improved in memory; of surviving shunt cases at 5 years, only 39% remained gait-improved and fewer than 10% still showed cognitive improvement (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-14"
@@ -10337,7 +10337,7 @@
     "id": "ch57-study-recall-15",
     "chapter": "57",
     "front": "What proportion of people living with diagnosed HIV in the US were aged 50 or older in CDC's 2021 data, and how does the chapter distinguish dementia from milder cognitive deficits?",
-    "back": "Over half were 50 or older at the end of 2021 in CDC surveillance. The chapter's treated cohorts had an estimated 2–3% progression to HIV-associated dementia, while milder cognitive deficits were more frequent (50–60%, p876).",
+    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were much more frequent at 50% to 60% (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
@@ -10350,7 +10350,7 @@
     "id": "ch57-study-recall-16",
     "chapter": "57",
     "front": "Which features separate corticobasal syndrome from Alzheimer disease early on?",
-    "back": "Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early per text (p874), in contrast to AD (though Table 57-3, p865, lists early recent memory in CBS as variable and potentially severe).",
+    "back": "Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early per text (p874), in contrast to Alzheimer disease (though Table 57-3, p865, lists early recent memory in CBS as variable and potentially severe).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-16"
@@ -10363,7 +10363,7 @@
     "id": "ch57-study-recall-17",
     "chapter": "57",
     "front": "Which PPA (primary progressive aphasia) variant preserves single-word repetition while sentence repetition fails, and why?",
-    "back": "Logopenic aphasia. The hypothesized mechanism is a short-term working memory deficit; single-word repetition needs minimal working memory (p874).",
+    "back": "Logopenic aphasia. The hypothesized mechanism is a short-term working memory deficit; single-word repetition requires minimal working memory (p874).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-17"
@@ -10376,7 +10376,7 @@
     "id": "ch68-study-recall-4",
     "chapter": "68",
     "front": "Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.",
-    "back": "Peripheral sensitization (inflammatory mediators like histamine/bradykinin lowering nociceptor threshold) causes hyperalgesia and spread of pain; central sensitization (maladaptive CNS plasticity) increases synaptic strength of pain pathways and can produce allodynia, where nonpainful stimuli trigger pain (p1056).",
+    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower nociceptor thresholds, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and can produce allodynia, in which normally nonpainful stimuli trigger pain (p1056).",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-4"
@@ -10402,7 +10402,7 @@
     "id": "ch81-study-recall-1",
     "chapter": "81",
     "front": "What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?",
-    "back": "(1) A fixed FEV1/FVC < 0.70 does not distinguish normal age-related airflow limitation from true COPD-related obstruction (often <0.70 in healthy older never-smokers). (2) FEV1 expressed as %Pred assumes spirometric variability is constant across the adult lifespan, which it is not (p1236, p1243).",
+    "back": "(1) A fixed FEV1/FVC ratio below 0.70 does not distinguish normal age-related airflow limitation from true COPD-related obstruction, because the ratio is often below 0.70 in healthy older never-smokers. (2) Expressing FEV1 as percent predicted assumes that spirometric variability stays constant across the adult lifespan, which is incorrect (p1236, p1243).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-1"
@@ -10415,7 +10415,7 @@
     "id": "ch81-study-recall-2",
     "chapter": "81",
     "front": "At what GLI Z-score threshold is airflow obstruction (LLN) defined, and what does a Z-score of –2.55 signify?",
-    "back": "Z-score < –1.64 defines the lower limit of normal (5th percentile). –2.55 corresponds to the 0.5th percentile and is used as a severity threshold (severe FEV1 Z-score < –2.55), and appears as a marker of resistant-organism risk in exacerbations and of risk for uncontrolled symptoms from advanced COPD (p1236, p1243–1244, p1262).",
+    "back": "A Z-score below −1.64 defines the lower limit of normal (the 5th percentile). A Z-score of −2.55 corresponds to the 0.5th percentile and serves as a severity threshold (severe obstruction is an FEV1 Z-score below −2.55), as well as a marker of resistant-organism risk during exacerbations and of risk for uncontrolled symptoms in advanced COPD (p1236, pp1243–1244, p1262).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-2"
@@ -10428,7 +10428,7 @@
     "id": "ch81-study-recall-3",
     "chapter": "81",
     "front": "What proportion of people with symptoms of chronic bronchitis, and what proportion with physician-diagnosed emphysema/COPD, have normal spirometry?",
-    "back": "Two-thirds of those with chronic-bronchitis symptoms and half of those with physician-diagnosed emphysema/COPD have normal spirometry (no airflow obstruction) — yet remain at risk for poor outcomes (p1235).",
+    "back": "Two-thirds of people with chronic-bronchitis symptoms and half of those with physician-diagnosed emphysema or COPD have normal spirometry without airflow obstruction, yet they remain at risk for poor clinical outcomes (p1235).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-3"
@@ -10454,7 +10454,7 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What eosinophil threshold favors adding inhaled corticosteroid (ICS) to bronchodilator therapy, and what eosinophil level increases ICS-associated pneumonia risk?",
-    "back": "Hazzard reports benefit from ICS/LABA with eosinophils ≥300 cells/mL and high symptom burden plus frequent exacerbations (Group D). ICS-associated pneumonia risk rises with <100 cells/mL, older age, frailty, low BMI or high dose. The chapter discusses ICS withdrawal with <300 cells/mL, particularly <100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD Figure 3.10.",
+    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD Figure 3.10.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
@@ -10471,7 +10471,7 @@
     "id": "ch81-study-recall-7",
     "chapter": "81",
     "front": "What peak inspiratory flow (PIF) does a dry powder inhaler (DPI) require, and which device offers an advantage when PIF is inadequate?",
-    "back": "DPIs require PIF > 45 L/min. A soft-mist inhaler (SMI) needs only a gentle breath, offering an advantage over DPIs and pMDIs for patients with low PIF or poor \"press and breathe\" coordination (p1255).",
+    "back": "Dry powder inhalers (DPIs) require a peak inspiratory flow (PIF) above 45 L/min. A soft-mist inhaler (SMI) needs only a gentle breath, offering an advantage over DPIs and pressurized metered-dose inhalers (pMDIs) for patients with low PIF or poor \"press and breathe\" coordination (p1255).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-7"
@@ -10484,7 +10484,7 @@
     "id": "ch81-study-recall-8",
     "chapter": "81",
     "front": "What MMSE and EXIT-25 cutoffs predict impaired ability to learn inhaler technique?",
-    "back": "MMSE < 24, or EXIT-25 ≥ 15 (also inability to draw intersecting pentagons) (p1255).",
+    "back": "A Mini-Mental Status Examination (MMSE) score below 24, an Executive Interview (EXIT-25) score of 15 or higher, or inability to draw intersecting pentagons predicts impaired ability to learn inhaler technique (p1255).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-8"
@@ -10523,7 +10523,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO2/SpO2 thresholds indicate daily long-term oxygen therapy (LTOT), and how many hours per day are needed for a survival benefit?",
-    "back": "Resting PaO2 ≤ 55 mm Hg or SpO2 ≤ 88% (or PaO2 ≤ 59/SpO2 ≤ 89% with cor pulmonale, pulmonary hypertension, or erythrocytosis). LTOT worn more than 16 hours per day improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
+    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -10536,7 +10536,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "What FEV1/DLCO and homogeneity findings make a patient a poor candidate for lung volume reduction surgery (LVRS)?",
-    "back": "Hazzard says surgical LVRS should be avoided when FEV1 or DLCO is <20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
+    "back": "Hazzard says surgical lung volume reduction surgery should be avoided when FEV1 or DLCO is below 20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -10549,7 +10549,7 @@
     "id": "ch81-study-recall-13",
     "chapter": "81",
     "front": "What BODE Index score threshold, and what FEV1/DLCO percentage, triggers lung transplant referral consideration?",
-    "back": "BODE Index score > 5, and FEV1 and DLCO both < 25% predicted, among other criteria (PaCO2 > 50 mmHg, PaO2 < 60 mmHg, pulmonary hypertension/cor pulmonale, ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year) (p1258).",
+    "back": "Lung transplant referral thresholds include a BODE Index score above 5 and both FEV1 and DLCO below 25% predicted, alongside other criteria such as PaCO2 above 50 mm Hg, PaO2 below 60 mm Hg, pulmonary hypertension or cor pulmonale, and at least 1 hospitalization with acute hypercapnia or at least 3 severe exacerbations in the prior year (p1258).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-13"
@@ -10562,7 +10562,7 @@
     "id": "ch81-study-recall-14",
     "chapter": "81",
     "front": "How does average life expectancy from diagnosis compare between COPD and heart disease?",
-    "back": "14 years for COPD vs 21 years for heart disease (p1262).",
+    "back": "Average life expectancy from diagnosis is 14 years for COPD compared with 21 years for heart disease (p1262).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-14"
@@ -10575,7 +10575,7 @@
     "id": "ch97-study-recall-3",
     "chapter": "97",
     "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
-    "back": "Triple the usual daily hydrocortisone dose (about 60 mg total) for 3 days with a fever ≥38.6 °C (101.5 °F); give 100 mg IM hydrocortisone if oral intake is not possible (p1526, p1531–1532).",
+    "back": "Triple the usual daily hydrocortisone dose (to about 60 mg total) for 3 days when fever is 38.6 °C (101.5 °F) or higher, and give 100 mg intramuscular hydrocortisone if oral intake is not possible (p1526, p1531–p1532).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-3"
@@ -10588,7 +10588,7 @@
     "id": "ch97-study-recall-4",
     "chapter": "97",
     "front": "What serum prolactin range defines \"mild\" hyperprolactinemia that generally does not need treatment, and what should still be checked?",
-    "back": "20–50 ng/mL; check a serum TSH to exclude primary hypothyroidism as the cause (p1525, p1528).",
+    "back": "Mild hyperprolactinemia is 20 to 50 ng/mL; check a serum TSH to exclude primary hypothyroidism as the cause (p1525, p1528).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-4"
@@ -10601,7 +10601,7 @@
     "id": "ch97-study-recall-7",
     "chapter": "97",
     "front": "Which drug can interfere with the aldosterone-to-renin ratio, and what washout can be used when clinically safe?",
-    "back": "Spironolactone for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (p1533).",
+    "back": "Spironolactone interferes with the ratio and should be stopped for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (p1533).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-7"
@@ -10614,7 +10614,7 @@
     "id": "ch97-study-recall-8",
     "chapter": "97",
     "front": "In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?",
-    "back": "Baseline total testosterone <275 ng/dL; testosterone dosed to a target of 500–800 ng/dL (p1534).",
+    "back": "Participants had a baseline morning total testosterone below 275 ng/dL, and testosterone was dosed to a target range of 500 to 800 ng/dL (p1534).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-8"
@@ -10627,7 +10627,7 @@
     "id": "ch97-study-recall-12",
     "chapter": "97",
     "front": "What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do the current renal thresholds differ?",
-    "back": "The book gives serum calcium >1 mg/dL above the upper limit of normal, T-score <−2.5, creatinine clearance <60 mL/min or 24-hour urine calcium >400 mg (pp1526, 1538–1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop uses 24-hour urine calcium >250 mg in women or >300 mg in men and a T-score ≤−2.5 (2022, recommendation 5.1).",
+    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop uses 24-hour urine calcium above 250 mg in women or above 300 mg in men and a T-score of −2.5 or lower (2022, recommendation 5.1).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-12"
@@ -10640,7 +10640,7 @@
     "id": "ch97-study-recall-14",
     "chapter": "97",
     "front": "What is the safe upper limit of daily vitamin D3 intake per the Institute of Medicine, and above what level does early biochemical toxicity appear?",
-    "back": "Safe upper limit 4000 IU/day; early biochemical indications of toxicity have been reported when 25-hydroxyvitamin D exceeded 90 ng/mL (the first indication of over-treatment is hypercalciuria) (p1540).",
+    "back": "The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical indications of toxicity have been reported when 25-hydroxyvitamin D exceeded 90 ng/mL, and the first indication of overtreatment is hypercalciuria (p1540).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-14"
@@ -10653,7 +10653,7 @@
     "id": "ch97-study-recall-15",
     "chapter": "97",
     "front": "What is the treatment of choice for Paget disease, and what renal function cutoff contraindicates it?",
-    "back": "Zoledronic acid 5 mg IV (often a single dose); contraindicated if creatinine clearance <35 mL/min (p1542).",
+    "back": "Zoledronic acid 5 mg intravenously (often a single dose) is the treatment of choice; it is contraindicated if creatinine clearance is below 35 mL/min (p1542).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-15"
@@ -10783,7 +10783,7 @@
     "id": "ch98-study-recall-12",
     "chapter": "98",
     "front": "At what TSH threshold is treatment of subclinical hypothyroidism recommended in a patient aged 65 or older, and at what threshold should it be considered?",
-    "back": "Treat if TSH is persistently ≥10.0 mU/L; consider treatment if TSH is 7.0-9.9 mU/L (p1553-1554). (Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)",
+    "back": "Treat if TSH is persistently 10.0 mU/L or higher, and consider treatment if TSH is 7.0 to 9.9 mU/L (pp1553–1554). (Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-12"
@@ -10796,7 +10796,7 @@
     "id": "ch98-study-recall-14",
     "chapter": "98",
     "front": "What thyroid nodule characteristics indicate FNA is required versus not required (Table 98-8)?",
-    "back": "FNA indicated: nodules ≥1 cm that are solid and hypoechoic, ≥1.5 cm isoechoic/hyperechoic solid, or abnormal cervical lymph nodes. FNA or observation: mixed cystic-solid or spongiform nodules ≥2 cm. FNA not required: purely cystic nodules or nodules <1 cm; low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).",
+    "back": "Fine-needle aspiration is indicated for solid hypoechoic nodules 1 cm or larger, isoechoic or hyperechoic solid nodules 1.5 cm or larger, or abnormal cervical lymph nodes. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules 2 cm or larger. FNA is not required for purely cystic nodules or nodules smaller than 1 cm; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-14"
@@ -10822,7 +10822,7 @@
     "id": "ch101-study-recall-3",
     "chapter": "101",
     "front": "How does the male:female ratio of RA differ between typical (younger-onset) RA and LORA?",
-    "back": "Typical RA affects women 2–3× more than men, but the female predominance narrows in late-onset disease (p1608) — LORA occurs with roughly equal frequency in men and women (p1610).",
+    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with roughly equal frequency in men and women (p1610).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-3"
@@ -10835,7 +10835,7 @@
     "id": "ch101-study-recall-4",
     "chapter": "101",
     "front": "What joint pattern and demographic features characterize LORA (Table 101-2)?",
-    "back": "Acute-onset oligoarticular disease (2–6 joints), involvement of large/proximal joints, systemic symptoms (e.g., weight loss), absence of rheumatoid nodules, common sicca symptoms, and a roughly 1:1 male:female ratio (p1610).",
+    "back": "LORA is characterized by acute-onset oligoarticular disease (2 to 6 joints), involvement of large and proximal joints, systemic symptoms such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and a roughly 1:1 male-to-female ratio (p1610).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-4"
@@ -10848,7 +10848,7 @@
     "id": "ch101-study-recall-5",
     "chapter": "101",
     "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
-    "back": "Remitting seronegative symmetric synovitis with pitting edema — affects older men (2–3:1), RF/ANA negative, high ESR, and generally responds well to low-dose prednisone (p1610–1611).",
+    "back": "RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is RF- and ANA-negative with a high ESR, and generally responds well to low-dose prednisone (pp1610–1611).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-5"
@@ -10861,7 +10861,7 @@
     "id": "ch101-study-recall-8",
     "chapter": "101",
     "front": "At what glucocorticoid doses, and with what relative infection risks, did Medicare beneficiaries over 75 with RA show increased serious-infection rates?",
-    "back": "For Medicare beneficiaries with RA older than 75, p1618 reports 20%, 32% and 47% increased risk of serious infection at ≤5, >5–10 and >10 mg/day, respectively, and 13% risk without glucocorticoids (printed wording). Current practice (not the book): in the source (Medicare RA patients ≥75 y on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted HRs vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.",
+    "back": "For Medicare beneficiaries with RA older than 75 years, p1618 reports 20%, 32%, and 47% increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day, respectively, compared with a 13% risk without glucocorticoids (printed wording). Current practice (not the book): in the source (Medicare RA patients ≥75 y on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted HRs vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-8"
@@ -10900,7 +10900,7 @@
     "id": "ch101-study-recall-12",
     "chapter": "101",
     "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "Schirmer test: less than 5 mm of filter paper wet after 5 minutes. Minor salivary gland biopsy: more than one focus (an aggregate of ≥50 lymphocytes) per 4 mm² of tissue (p1622). Current practice (not the book): 2016 ACR/EULAR primary Sjögren criteria use Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² — Shiboski et al., Arthritis Rheumatol 2017.",
+    "back": "A positive Schirmer test shows less than 5 mm of filter paper wet after 5 minutes, and a positive minor salivary gland biopsy shows more than one focus (an aggregate of at least 50 lymphocytes) per 4 mm² of tissue (p1622). Current practice (not the book): 2016 ACR/EULAR primary Sjögren criteria use Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² — Shiboski et al., Arthritis Rheumatol 2017.",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-12"
@@ -10939,7 +10939,7 @@
     "id": "ch102-study-recall-3",
     "chapter": "102",
     "front": "What historical clue helps differentiate an osteoporotic sacral (insufficiency) fracture, and how often is there a preceding fall?",
-    "back": "Persistent low back/groin/buttock pain with marked tenderness on sacral pressure; about 50% of patients had a preceding fall (p1631).",
+    "back": "Persistent low back, groin, or buttock pain with marked tenderness on direct sacral pressure suggests an osteoporotic sacral insufficiency fracture; about 50% of patients had a preceding fall (p1631).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-3"
@@ -10952,7 +10952,7 @@
     "id": "ch102-study-recall-5",
     "chapter": "102",
     "front": "What is the most common spinal level for lumbar spinal stenosis, and which nerve root is most often affected?",
-    "back": "L4-L5 most common (followed by L3-L4 and L5-S1); lateral recess stenosis there most often causes an L5 radiculopathy (p1632).",
+    "back": "L4–L5 is the most common level (followed by L3–L4 and L5–S1), and lateral recess stenosis at L4–L5 most often causes an L5 radiculopathy (p1632).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-5"
@@ -10978,7 +10978,7 @@
     "id": "ch102-study-recall-9",
     "chapter": "102",
     "front": "What defines diffuse idiopathic skeletal hyperostosis (DISH) radiographically?",
-    "back": "Flowing calcification/ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, with relative preservation of disc height and no apophyseal joint ankylosis (p1633).",
+    "back": "DISH is defined by flowing calcification and ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, with relative preservation of intervertebral disc height and no apophyseal joint ankylosis (p1633).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-9"
@@ -10991,7 +10991,7 @@
     "id": "ch102-study-recall-10",
     "chapter": "102",
     "front": "List the passive hip range-of-motion benchmarks used to help distinguish hip from back pathology.",
-    "back": "40 degrees of abduction before the pelvis tilts, more than 100 degrees of flexion, 50–60 degrees of external rotation, and 20 degrees of internal rotation (p1634).",
+    "back": "Normal passive hip range-of-motion benchmarks are 40 degrees of abduction before the pelvis tilts, more than 100 degrees of flexion, 50 to 60 degrees of external rotation, and 20 degrees of internal rotation (p1634).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-10"
@@ -11004,7 +11004,7 @@
     "id": "ch102-study-recall-15",
     "chapter": "102",
     "front": "What is the reported complication rate range for lumbar decompressive surgery, and name 3 complication types?",
-    "back": "1.8% to 18%; complications include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
+    "back": "Reported surgical complication rates range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-15"
@@ -11042,8 +11042,8 @@
   {
     "id": "ch104-study-recall-6",
     "chapter": "104",
-    "front": "Compare fever and leukocytosis rates in infective endocarditis for older vs younger adults, and state how much TEE improves diagnostic yield over TTE in seniors.",
-    "back": "Older adults: fever 55%, leukocytosis 25% (vs 80%/60% in younger adults) — a blunter presentation. TEE improves diagnostic yield by 45% over TTE in older adults (p1671).",
+    "front": "Compare fever and leukocytosis rates in infective endocarditis for older compared with younger adults, and state how much TEE improves diagnostic yield over TTE in seniors.",
+    "back": "In adults aged 65 years or older, infective endocarditis causes fever in 55% and leukocytosis in 25%, compared with 80% and 60% in younger adults. Transesophageal echocardiography (TEE) improves diagnostic yield by 45% over transthoracic echocardiography (TTE) in older adults (p1671).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-6"
@@ -11056,7 +11056,7 @@
     "id": "ch104-study-recall-7",
     "chapter": "104",
     "front": "What organisms predominate in early (<60 day) vs late (>60 day) prosthetic device infections?",
-    "back": "Early: skin flora — coagulase-negative staphylococci, S aureus, diphtheroids. Late: more likely asymptomatic bacteremia seeding the implant, so a wider array of organisms including GI/GU sources, though skin organisms (staphylococci) still predominate (p1671, p1674).",
+    "back": "Early infections (fewer than 60 days after implantation) are caused mainly by skin flora (coagulase-negative staphylococci, Staphylococcus aureus, and diphtheroids). Late infections (more than 60 days) more often follow asymptomatic bacteremia seeding the implant from a wider array of organisms, including gastrointestinal and genitourinary sources, although staphylococci still predominate (p1671, p1674).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-7"
@@ -11090,7 +11090,7 @@
     "id": "ch104-study-recall-9",
     "chapter": "104",
     "front": "What are the asymptomatic C difficile carriage rates in the community, outpatient-exposed community, and hospital/long-term care settings?",
-    "back": "2% community, 10% community with outpatient healthcare exposure, 20–50% hospital or long-term care (p1675).",
+    "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-9"
@@ -11103,7 +11103,7 @@
     "id": "ch104-study-recall-10",
     "chapter": "104",
     "front": "What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
-    "back": "About 15% develop symptomatic CDI; FMT success rate is 80–90% (p1675).",
+    "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-10"
@@ -11116,7 +11116,7 @@
     "id": "ch104-study-recall-12",
     "chapter": "104",
     "front": "What is the classic definition of fever of unknown origin (FUO)?",
-    "back": "Temperature >38.3 °C (101 °F) for at least 3 weeks, undiagnosed after 1 week of medical evaluation (p1675).",
+    "back": "Classic fever of unknown origin is a temperature above 38.3 °C (101 °F) lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-12"
@@ -11168,7 +11168,7 @@
     "id": "ch105-study-recall-2",
     "chapter": "105",
     "front": "What four items make up the Shorr MDRO risk score, and what does a score of zero mean?",
-    "back": "Recent hospitalization (4 pts), admission from long-term care (3 pts), hemodialysis (2 pts), critical illness (1 pt); a score of 0 carries an 84% negative predictive value for MDRO (p1682).",
+    "back": "The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); a score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-2"
@@ -11180,7 +11180,7 @@
   {
     "id": "ch105-study-recall-3",
     "chapter": "105",
-    "front": "What rates of ESBL-producing Klebsiella were found among pneumonia isolates in the US vs Europe?",
+    "front": "What rates of ESBL-producing Klebsiella were found among pneumonia isolates in the United States versus Europe?",
     "back": "In the cited surveillance study, 20% of isolated Klebsiella spp. in the United States and 35% in Europe were ESBL-producing (p1683).",
     "questionIds": [],
     "recallKeys": [
@@ -11206,8 +11206,8 @@
   {
     "id": "ch105-study-recall-6",
     "chapter": "105",
-    "front": "What are the sensitivity/specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
-    "back": "Sensitivity >60%, specificity >90%; it stays positive until 3 months after resolution of the pneumonia (p1685).",
+    "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
+    "back": "Sensitivity is above 60% and specificity is above 90%, and it remains positive for up to 3 months after resolution of pneumonia (p1685).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-6"
@@ -11220,7 +11220,7 @@
     "id": "ch105-study-recall-8",
     "chapter": "105",
     "front": "What vital-sign criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "HR <100 bpm, RR <24/min, axillary temperature <37.2°C (<98.96°F), systolic BP >90 mm Hg, SpO2 >90%, good awareness and oral tolerance; most stabilize by hospital day 3-4 (up to 7 days if frail) (p1687).",
+    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2°C (below 98.96°F), systolic blood pressure above 90 mm Hg, SpO2 above 90%, baseline awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-8"
@@ -11233,7 +11233,7 @@
     "id": "ch105-study-recall-9",
     "chapter": "105",
     "front": "How is antibiotic treatment failure defined, and what mortality risk does it carry?",
-    "back": "No clinical stability by 3-4 days, or deterioration/respiratory failure/septic shock in the first 72 hours; associated with a fivefold increase in mortality. But in older patients with severe pneumonia or serious comorbidity (eg, severe COPD, untreated heart failure), stability may take longer without implying therapeutic failure (p1690).",
+    "back": "Treatment failure is defined as no clinical stability by 3 to 4 days, or clinical deterioration, respiratory failure, or septic shock in the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity such as severe COPD or untreated heart failure, stability may take longer without implying therapeutic failure (p1690).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-9"
@@ -11259,7 +11259,7 @@
     "id": "ch105-study-recall-12",
     "chapter": "105",
     "front": "Roughly what fraction of the world's population is estimated to be infected with M tuberculosis, and what is the bimodal age pattern of TB incidence?",
-    "back": "About 25% (>1.7 billion people); incidence peaks at 15-35 years and again after 65 years (p1691).",
+    "back": "About 25% of the world's population (more than 1.7 billion people) is infected; incidence peaks at ages 15 to 35 years and again after age 65 years (p1691).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-12"
@@ -11272,7 +11272,7 @@
     "id": "ch105-study-recall-13",
     "chapter": "105",
     "front": "What is the two-step tuberculin test protocol in older adults, and why is it used?",
-    "back": "Older adults have increased cutaneous anergy; if the first TST is negative (induration <10 mm), a second test is done at 2 weeks. A positive result is induration ≥10 mm and an increase of ≥6 mm over the first test (p1693).",
+    "back": "Because older adults have increased cutaneous anergy, if the first tuberculin skin test is negative (induration less than 10 mm), a second test is performed at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-13"
@@ -11285,7 +11285,7 @@
     "id": "ch105-study-recall-14",
     "chapter": "105",
     "front": "What isoniazid hepatotoxicity rate is seen in patients over 65, compared with those under 65?",
-    "back": "Up to 4%-5% in patients >65 years, versus <1% in those <65 years (p1694).",
+    "back": "Isoniazid hepatotoxicity occurs in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-14"
@@ -11298,7 +11298,7 @@
     "id": "ch105-study-recall-15",
     "chapter": "105",
     "front": "At what bilirubin or transaminase thresholds should hepatotoxic TB drugs be stopped?",
-    "back": "Bilirubin ≥3 mg/dL, or transaminases >5x the upper limit of normal (>3x ULN if the patient has symptoms of hepatitis) (p1696).",
+    "back": "Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-15"
@@ -11311,7 +11311,7 @@
     "id": "ch108-study-recall-1",
     "chapter": "108",
     "front": "Roughly how many older US adults die from influenza each year, and which influenza types are clinically relevant?",
-    "back": "About 36,000/year; only types A and B are clinically relevant (type C is not) (p1733).",
+    "back": "About 36,000 older adults per year. Only types A and B are clinically relevant; type C is not (p1733).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-1"
@@ -11324,7 +11324,7 @@
     "id": "ch108-study-recall-2",
     "chapter": "108",
     "front": "What is the biological difference between antigenic \"drift\" and antigenic \"shift,\" and which one carries pandemic risk?",
-    "back": "Drift = annual mutations causing small changes in hemagglutinin (why the vaccine needs yearly reformulation). Shift = recombination of whole RNA segments (the virus has 8) with an animal-origin strain, creating a novel genotype with little/no preexisting immunity — this is the pandemic-risk mechanism (p1733).",
+    "back": "Antigenic drift consists of annual mutations causing small changes in hemagglutinin, which requires yearly vaccine reformulation. Antigenic shift is recombination of whole RNA segments (influenza has 8 segments) with an animal-origin strain, creating a novel genotype with little or no preexisting human immunity and carrying pandemic risk (p1733).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-2"
@@ -11349,8 +11349,8 @@
   {
     "id": "ch108-study-recall-4",
     "chapter": "108",
-    "front": "Compare influenza hospitalization rates in older adults vs. those aged 5–49.",
-    "back": "136–508 per 100,000 in older adults vs. 10–25 per 100,000 in the 5–49 age group (p1734).",
+    "front": "Compare influenza hospitalization rates in older adults with those in people aged 5 to 49 years.",
+    "back": "Influenza hospitalization rates are 136 to 508 per 100,000 in older adults compared with 10 to 25 per 100,000 in people aged 5 to 49 years (p1734).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-4"
@@ -11363,7 +11363,7 @@
     "id": "ch108-study-recall-5",
     "chapter": "108",
     "front": "Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?",
-    "back": "Rapid antigen/ELISA tests are insensitive in older adults (sensitivity as low as 20%, p1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Points, p1733) and over 95% sensitive and specific (p1735), and is the preferred test.",
+    "back": "Rapid antigen and ELISA tests are insensitive in older adults (sensitivity as low as 20%, p1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Points, p1733) and over 95% sensitive and specific (p1735), making it the preferred test.",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-5"
@@ -11375,8 +11375,8 @@
   {
     "id": "ch108-study-recall-6",
     "chapter": "108",
-    "front": "What vaccine-effectiveness range was found for seasons of vaccine/strain match vs. mismatch in the 2014 systematic review?",
-    "back": "38–70% during match seasons, 15–59% during mismatch seasons — described as an important but modest effect (p1735).",
+    "front": "What vaccine-effectiveness range was found for strain-match seasons compared with mismatch seasons in the 2014 systematic review?",
+    "back": "Vaccine effectiveness was 38% to 70% during strain-match seasons and 15% to 59% during mismatch seasons, described as an important but modest effect (p1735).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-6"
@@ -11388,8 +11388,8 @@
   {
     "id": "ch108-study-recall-7",
     "chapter": "108",
-    "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the zanamivir-vs-rimantadine nursing-home prophylaxis trial?",
-    "back": "HD-IIV4 contains 4× the antigen dose per component and generates higher antibody levels/effectiveness in older adults. In the RCT, zanamivir chemoprophylaxis cut influenza risk to 3% vs. 8% with rimantadine (p = 0.038) (p1735).",
+    "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?",
+    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults. In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-7"
@@ -11401,8 +11401,8 @@
   {
     "id": "ch108-study-recall-8",
     "chapter": "108",
-    "front": "Within what time window do neuraminidase inhibitors (zanamivir/oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?",
-    "back": "Treatment reduces clinical severity if given within 48 hours of symptom onset (the book's stated window, not an absolute cutoff — ch105 p1689 adds oseltamivir in severe CAP even after 48 h); about 70–90% effective for prophylaxis (p1736).",
+    "front": "Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?",
+    "back": "Treatment reduces clinical severity if started within 48 hours of symptom onset (the book's stated window, not an absolute cutoff, since Chapter 105, p1689, adds oseltamivir in severe community-acquired pneumonia even after 48 hours). Prophylactic effectiveness is approximately 70% to 90% (p1736).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-8"
@@ -11442,7 +11442,7 @@
     "id": "ch108-study-recall-12",
     "chapter": "108",
     "front": "What is the only licensed antiviral for RSV, and what limits its practical use in older adults?",
-    "back": "Ribavirin — it is aerosolized (hard to deliver via face mask to older adults), teratogenic (a hazard to caregivers/family), and supported by only sparse adult efficacy data; care is otherwise supportive only (p1737).",
+    "back": "Ribavirin is the only licensed RSV antiviral, but it is aerosolized (hard to deliver via face mask to older adults), teratogenic (posing a hazard to caregivers and family members), and supported by only sparse adult efficacy data. Care is otherwise supportive only (p1737).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-12"
@@ -11455,7 +11455,7 @@
     "id": "ch108-study-recall-13",
     "chapter": "108",
     "front": "Which receptor does SARS-CoV-2 use to enter cells, and why does its upper-respiratory-tract tropism matter for transmission?",
-    "back": "The ACE2 receptor. Unlike SARS-CoV/MERS (which replicate mainly in the lower respiratory tract), SARS-CoV-2 achieves high viral loads in the upper respiratory tract, and shedding peaks at the very start of infection — enabling presymptomatic spread; the chapter attributes up to 79% of documented cases to asymptomatic or presymptomatic spread [sic: Li et al. modeled transmission from undocumented infections, which also included mild symptomatic infections; Science 2020] (p1738).",
+    "back": "SARS-CoV-2 enters cells via the ACE2 receptor. Unlike SARS-CoV and MERS-CoV (which replicate mainly in the lower respiratory tract), SARS-CoV-2 achieves high viral loads in the upper respiratory tract, and pharyngeal shedding peaks at the very start of infection, enabling presymptomatic spread. The chapter attributes up to 79% of documented cases to asymptomatic or presymptomatic spread [sic: Li et al. modeled transmission from undocumented infections, which also included mild symptomatic infections; Science 2020] (p1738).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-13"
@@ -11468,7 +11468,7 @@
     "id": "ch108-study-recall-14",
     "chapter": "108",
     "front": "What proportion of COVID-19 patients in one study (mean age 81) presented with atypical symptoms, and what did those look like?",
-    "back": "40% — presenting with falls, generalized weakness, and delirium rather than the classic fever/cough/fatigue/dyspnea picture (p1738).",
+    "back": "Forty percent presented atypically with falls, generalized weakness, and delirium rather than the classic picture of fever, cough, fatigue, and dyspnea (p1738).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-14"
@@ -11480,8 +11480,8 @@
   {
     "id": "ch108-study-recall-15",
     "chapter": "108",
-    "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute/long-term care sector despite its small share of cases?",
-    "back": "The CFS (Clinical Frailty Scale) was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. The postacute/LTC sector accounted for over a quarter (>25%) of deaths despite only about 2% of total confirmed cases (as of November 2020) (p1739).",
+    "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
+    "back": "The Clinical Frailty Scale was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
@@ -11494,7 +11494,7 @@
     "id": "ch65-study-recall-5",
     "chapter": "65",
     "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
-    "back": "PHQ (Patient Health Questionnaire) Question 9 ≥1, MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 ≥3, or QIDS-SR (Quick Inventory of Depressive Symptomatology-Self Scale) Question 12 ≥1 (p1013).",
+    "back": "A PHQ (Patient Health Questionnaire) Question 9 score of 1 or higher, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of 3 or higher, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of 1 or higher triggers the checklist (p1013).",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-5"
@@ -11549,7 +11549,7 @@
     "id": "ch75-study-recall-1",
     "chapter": "75",
     "front": "In patients older than 65, what fraction of aortic stenosis is caused by calcific degeneration of a trileaflet valve, and at what age does a bicuspid valve's stenosis typically present?",
-    "back": "90% of AS in patients over 65 is calcific degeneration of a tricuspid valve; bicuspid-valve stenosis usually presents earlier, in the fourth to sixth decade (p1149).",
+    "back": "Ninety percent of aortic stenosis in patients older than 65 years is caused by calcific degeneration of a tricuspid valve; bicuspid-valve stenosis usually presents earlier, in the fourth to sixth decade (p1149).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-1"
@@ -11562,7 +11562,7 @@
     "id": "ch75-study-recall-2",
     "chapter": "75",
     "front": "Name the classic triad of symptoms once aortic stenosis becomes symptomatic, and rank them by average survival without valve replacement.",
-    "back": "Angina (50% 5-yr survival), syncope (50% 3-yr mortality), and heart failure (~50% mortality at 2 years — the worst prognosis of the three) (p1151).",
+    "back": "The classic triad consists of angina (50% 5-year survival without valve replacement), syncope (50% 3-year mortality), and heart failure (50% mortality at 2 years, which carries the worst prognosis of the three) (p1151).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-2"
@@ -11575,7 +11575,7 @@
     "id": "ch75-study-recall-3",
     "chapter": "75",
     "front": "On exercise testing, what result predicts a poor 2-year symptom-free survival in \"asymptomatic\" severe aortic stenosis, and what are the two survival rates?",
-    "back": "Development of symptoms, failure to generate a 20 mmHg increase in blood pressure, or ST-segment abnormalities predicts a 19% 2-year symptom-free survival, versus 85% if none of these occur (p1151).",
+    "back": "Development of symptoms, failure to generate a 20 mm Hg increase in blood pressure, or ST-segment abnormalities predicts 19% 2-year symptom-free survival, compared with 85% 2-year symptom-free survival if none of these occur (p1151).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-3"
@@ -11588,7 +11588,7 @@
     "id": "ch75-study-recall-4",
     "chapter": "75",
     "front": "What STS risk cutoff defines \"prohibitive\" surgical risk for TAVR consideration, and what is the durability caveat for TAVR valves?",
-    "back": "Hazzard defines prohibitive SAVR risk as STS predicted morbidity and mortality >50% due to comorbidity or serious irreversible conditions. It describes TAVR valve durability beyond five years as unknown (p1153). Current practice (not the book): the NOTION randomized trial subsequently reported 10-year outcomes in lower-risk patients. NOTION follow-up, 2024.",
+    "back": "Hazzard defines prohibitive SAVR risk as an STS predicted risk of morbidity and mortality greater than 50% due to comorbidity or serious irreversible conditions. It describes TAVR valve durability beyond five years as unknown (p1153). Current practice (not the book): the NOTION randomized trial subsequently reported 10-year outcomes in lower-risk patients. NOTION follow-up, 2024.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-4"
@@ -11601,7 +11601,7 @@
     "id": "ch75-study-recall-6",
     "chapter": "75",
     "front": "What annual rate of LV dysfunction, symptoms or death was reported in asymptomatic aortic insufficiency with an end-systolic dimension greater than 50 mm, versus 40–50 mm?",
-    "back": "19%/year if LVESD > 50 mm, versus 6%/year if LVESD is 40–50 mm (p1153).",
+    "back": "Each year, 19% of patients with a left ventricular end-systolic dimension (LVESD) greater than 50 mm develop left ventricular dysfunction, symptoms, or death, compared with 6% per year when LVESD is 40 to 50 mm (p1153).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-6"
@@ -11614,7 +11614,7 @@
     "id": "ch75-study-recall-7",
     "chapter": "75",
     "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do LV end-systolic and progressive LV enlargement affect referral for surgery?",
-    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF (left ventricular ejection fraction) ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
+    "back": "Table 75-6 lists an LVESD greater than 50 mm as a reason to consider surgery and progressive left ventricular dilatation greater than 65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF (left ventricular ejection fraction) ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
@@ -11631,7 +11631,7 @@
     "id": "ch75-study-recall-8",
     "chapter": "75",
     "front": "What mitral valve area range typically corresponds to symptom onset in mitral stenosis, and what is the normal MVA?",
-    "back": "Symptoms usually develop once the valve area falls to 2.5–1.5 cm²; normal MVA is 4.0–5.0 cm² (p1156).",
+    "back": "Symptoms usually develop once the mitral valve area falls to 2.5 to 1.5 cm²; the normal mitral valve area is 4.0 to 5.0 cm² (p1156).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-8"
@@ -11644,7 +11644,7 @@
     "id": "ch75-study-recall-9",
     "chapter": "75",
     "front": "In mitral stenosis, how does 10-year survival compare between patients who remain in sinus rhythm and those who develop atrial fibrillation?",
-    "back": "46% 10-year survival in sinus rhythm versus 25% with atrial fibrillation (p1156).",
+    "back": "Ten-year survival is 46% for patients who remain in sinus rhythm compared with 25% for those with atrial fibrillation (p1156).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-9"
@@ -11683,7 +11683,7 @@
     "id": "ch75-study-recall-12",
     "chapter": "75",
     "front": "Compare operative mortality for mitral valve repair versus replacement, both in the overall population and in a cohort of patients older than 70.",
-    "back": "Overall: 2% (repair) vs 6% (replacement). In a 292-patient cohort older than 70: 0.7% (repair) vs 14% (replacement) in-hospital mortality (p1160).",
+    "back": "Overall perioperative mortality is 2% for mitral valve repair compared with 6% for mitral valve replacement. In a cohort of 292 patients older than 70 years, in-hospital mortality was 0.7% for mitral valve repair compared with 14% for valve replacement (p1160).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-12"
@@ -11696,7 +11696,7 @@
     "id": "ch75-study-recall-13",
     "chapter": "75",
     "front": "What INR range and duration of anticoagulation apply to a bioprosthetic aortic valve without additional risk factors?",
-    "back": "Table 75-15 gives INR 2–3 for the first 3 months plus aspirin 75–100 mg daily after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve it gives INR 2–3, increasing to 2.5–3.5 with thromboembolic risk factors, plus aspirin 75–325 mg daily (p1161). Current practice (not the book): ACC/AHA considers VKA to a target INR of 2.5 for 3–6 months reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. ACC/AHA 2020.",
+    "back": "Table 75-15 gives INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives INR 2 to 3, increasing to 2.5 to 3.5 with thromboembolic risk factors, plus aspirin 75 to 325 mg daily (p1161). Current practice (not the book): ACC/AHA considers VKA to a target INR of 2.5 for 3–6 months reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. ACC/AHA 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-13"
@@ -11709,7 +11709,7 @@
     "id": "ch75-study-recall-14",
     "chapter": "75",
     "front": "Before elective surgery, how long can warfarin be held preoperatively in a patient with a mechanical aortic valve and no risk factors, and when is it restarted — with or without heparin bridging?",
-    "back": "Hazzard gives a 48–72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. In the corrected CHEST table, a mechanical mitral valve without additional stroke risk factors carries moderate perioperative thromboembolic risk. The factors are atrial fibrillation, previous stroke or TIA, prior valve thrombosis, rheumatic heart disease, hypertension, diabetes, heart failure and age ≥75. Use this empirical classification as a starting point and weigh the individual patient and procedure. Correction, Chest 2023;164:267. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
+    "back": "Hazzard gives a 48- to 72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. In the corrected CHEST table, a mechanical mitral valve without additional stroke risk factors carries moderate perioperative thromboembolic risk. The factors are atrial fibrillation, previous stroke or TIA, prior valve thrombosis, rheumatic heart disease, hypertension, diabetes, heart failure and age ≥75. Use this empirical classification as a starting point and weigh the individual patient and procedure. Correction, Chest 2023;164:267. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
@@ -11730,7 +11730,7 @@
     "id": "ch75-study-recall-15",
     "chapter": "75",
     "front": "Which oral regimens does Table 75-14 give for dental endocarditis prophylaxis in an eligible patient with penicillin allergy?",
-    "back": "The printed table lists clindamycin 600 mg PO or cephalexin 2 g PO, given once 1 hour before the procedure (Table 75-14, p1161). Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO 30–60 minutes before the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. AHA prevention card, dental regimens based on the 2021 scientific statement.",
+    "back": "The printed table lists clindamycin 600 mg orally or cephalexin 2 g orally, given once 1 hour before the procedure (Table 75-14, p1161). Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO 30–60 minutes before the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. AHA prevention card, dental regimens based on the 2021 scientific statement.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-15"
@@ -11756,7 +11756,7 @@
     "id": "ch76-study-recall-2",
     "chapter": "76",
     "front": "Of 2014 primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) population aged 85 and up?",
-    "back": "53% were in patients ≥75y; 25% occurred in the 2% of the population aged ≥85y (p1166).",
+    "back": "Among 2014 primary heart failure admissions, 53% occurred in patients aged 75 years or older, and 25% occurred in the 2% of the population aged 85 years or older (p1166).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-2"
@@ -11769,7 +11769,7 @@
     "id": "ch76-study-recall-3",
     "chapter": "76",
     "front": "Name the four principal age-related changes in the cardiovascular system that predispose to heart failure.",
-    "back": "(1) Reduced β-adrenergic responsiveness (receptor desensitization), (2) increased arterial stiffness/afterload, (3) altered left ventricular diastolic filling with increased reliance on atrial contraction, (4) altered mitochondrial energy metabolism under stress (p1166–1170).",
+    "back": "The four principal age-related changes are (1) reduced beta-adrenergic responsiveness from receptor desensitization, (2) increased arterial stiffness and afterload, (3) altered left ventricular diastolic filling with greater reliance on atrial contraction, and (4) altered mitochondrial energy metabolism under stress (p1166–1170).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-3"
@@ -11795,7 +11795,7 @@
     "id": "ch76-study-recall-8",
     "chapter": "76",
     "front": "The chapter gives a general EF range for HFREF, then a narrower working cutoff. What are the two numbers?",
-    "back": "General range: \"less than 40% to 50%.\" Working cutoff adopted for the rest of the chapter's discussion: EF <45% for HFREF (HFPEF is ≥45%) (p1175).",
+    "back": "The general range is \"less than 40% to 50%,\" and the working cutoff adopted for the rest of the chapter is an ejection fraction below 45% for HFrEF and 45% or higher for HFpEF (p1175).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-8"
@@ -11808,7 +11808,7 @@
     "id": "ch76-study-recall-9",
     "chapter": "76",
     "front": "Which three β-blockers are proven, evidence-based agents for HFREF, and what are their target maintenance doses?",
-    "back": "Carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily (p1179).",
+    "back": "The three proven agents and their target doses are carvedilol 25 to 50 mg twice daily, metoprolol succinate 100 to 200 mg once daily, and bisoprolol 10 mg once daily (p1179).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-9"
@@ -11821,7 +11821,7 @@
     "id": "ch76-study-recall-11",
     "chapter": "76",
     "front": "Which renal and potassium findings does Hazzard list as contraindications to an MRA in HFrEF, and what spironolactone dose range does it give?",
-    "back": "Hazzard lists creatinine ≥2.5 mg/dL or preexisting hyperkalemia as contraindications. It calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5–50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3.",
+    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3.",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-11"
@@ -11842,7 +11842,7 @@
     "id": "ch76-study-recall-12",
     "chapter": "76",
     "front": "What target serum digoxin concentration is associated with improved survival in HFREF, and does digoxin reduce mortality?",
-    "back": "0.5–0.9 ng/mL (DIG analyses: low-dose levels in this range may be associated with improved survival); no — digoxin reduced HF hospitalizations in the DIG trial but did not reduce mortality (34.8% vs 35.1%, not different from placebo) (p1182–1183).",
+    "back": "The low target range is 0.5 to 0.9 ng/mL, which subsequent DIG analyses suggest may be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (34.8% with digoxin compared with 35.1% with placebo) (p1182–1183).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-12"
@@ -11855,7 +11855,7 @@
     "id": "ch76-study-recall-13",
     "chapter": "76",
     "front": "At what ejection fraction and QRS duration is cardiac resynchronization therapy (CRT) indicated, and how does its benefit differ from an ICD's?",
-    "back": "The clearest CRT indication is symptomatic NYHA II, III or ambulatory IV HFrEF despite guideline-directed treatment, EF ≤35%, sinus rhythm, LBBB and QRS ≥150 ms. CRT can improve function and survival in selected octogenarians. An ICD prevents arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).",
+    "back": "The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an ejection fraction of 35% or less, sinus rhythm, left bundle branch block, and a QRS duration of 150 ms or longer. CRT can improve function and survival in selected octogenarians, whereas an ICD prevents arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-13"
@@ -11868,7 +11868,7 @@
     "id": "ch76-study-recall-14",
     "chapter": "76",
     "front": "Which drug class was tested in EMPEROR-Preserved, and which outcome drove the trial's composite benefit?",
-    "back": "Empagliflozin, an SGLT2 inhibitor, reduced cardiovascular death or HF hospitalization in EMPEROR-Preserved (n=5,988, EF >40%, HR 0.79, 95% CI 0.69–0.90). Fewer HF hospitalizations drove the result, irrespective of diabetes status (p1188).",
+    "back": "Empagliflozin, an SGLT2 inhibitor, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (5,988 patients with ejection fraction above 40%, hazard ratio 0.79, 95% confidence interval 0.69 to 0.90). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (p1188).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-14"
@@ -11881,7 +11881,7 @@
     "id": "ch76-study-recall-15",
     "chapter": "76",
     "front": "What is the 5-year survival for older adults with established heart failure, and for patients 80 years or older specifically hospitalized with heart failure?",
-    "back": "Less than 50% for older adults generally; fewer than 25% for patients ≥80y hospitalized with heart failure survive more than 5 years (p1190).",
+    "back": "Five-year survival is less than 50% for older adults with established heart failure generally, and fewer than 25% of patients aged 80 years or older hospitalized with heart failure survive more than 5 years (p1190).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-15"
@@ -11894,7 +11894,7 @@
     "id": "ch77-study-recall-1",
     "chapter": "77",
     "front": "In a nursing-home resident, orthostatic hypotension is defined by what blood-pressure drop, and how prevalent is it in frail older nursing-home residents?",
-    "back": "Sustained SBP drop ≥ 20 mmHg or DBP drop ≥ 10 mmHg on standing; up to 50% of frail nursing-home residents (p1193).",
+    "back": "Orthostatic hypotension is defined as a sustained systolic blood pressure drop of at least 20 mm Hg or a diastolic blood pressure drop of at least 10 mm Hg on standing, affecting up to 50% of frail nursing-home residents (p1193).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-1"
@@ -11907,7 +11907,7 @@
     "id": "ch77-study-recall-2",
     "chapter": "77",
     "front": "Name the four subtypes of orthostatic hypotension.",
-    "back": "Initial (immediate, within 15 s), classic (within 3 min), delayed (>3 min), and neurogenic (autonomic-nervous-system dysfunction) (p1194).",
+    "back": "The four subtypes are initial (immediate, within 15 seconds), classic (within 3 minutes), delayed (more than 3 minutes), and neurogenic (driven by autonomic nervous system dysfunction) (p1194).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-2"
@@ -11920,7 +11920,7 @@
     "id": "ch77-study-recall-3",
     "chapter": "77",
     "front": "What defines the cardioinhibitory type of vasovagal response, and at what age is dual-chamber pacing considered reasonable for recurrent vasovagal syncope with spontaneous pauses?",
-    "back": "A cardioinhibitory vasovagal response may produce a pause ≥3 seconds or a heart rate <40/min for more than 10 seconds. Dual-chamber pacing may be reasonable for patients older than 40 with recurrent vasovagal syncope and spontaneous pauses (p1194).",
+    "back": "A cardioinhibitory vasovagal response produces a pause of 3 seconds or longer or a heart rate below 40 beats per minute for more than 10 seconds. Dual-chamber pacing may be reasonable for patients older than 40 years with recurrent vasovagal syncope and spontaneous pauses (p1194).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-3"
@@ -11933,7 +11933,7 @@
     "id": "ch77-study-recall-4",
     "chapter": "77",
     "front": "What carotid sinus massage finding defines carotid sinus hypersensitivity, and what additional feature makes it carotid sinus syndrome?",
-    "back": "A pause ≥ 3 seconds or a systolic BP drop ≥ 50 mmHg during carotid sinus massage; carotid sinus syndrome requires that this be accompanied by symptoms of syncope or presyncope (p1195).",
+    "back": "Carotid sinus hypersensitivity is defined by a pause of at least 3 seconds or a systolic blood pressure drop of at least 50 mm Hg during carotid sinus massage; carotid sinus syndrome requires that these findings be accompanied by symptoms of syncope or presyncope (p1195).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-4"
@@ -11959,7 +11959,7 @@
     "id": "ch77-study-recall-6",
     "chapter": "77",
     "front": "What are the highest-likelihood-to-respond criteria for cardiac resynchronization therapy?",
-    "back": "LVEF ≤ 35%, sinus rhythm, LBBB, QRS ≥ 150 ms, NYHA class II, III, or ambulatory IV (p1199).",
+    "back": "The highest-likelihood criteria are a left ventricular ejection fraction of 35% or lower, sinus rhythm, left bundle branch block, a QRS duration of 150 ms or longer, and NYHA class II, III, or ambulatory class IV symptoms (p1199).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-6"
@@ -11972,7 +11972,7 @@
     "id": "ch77-study-recall-8",
     "chapter": "77",
     "front": "After TAVR, what percentage of patients develop new LBBB, and what percentage develop high-degree AV block?",
-    "back": "New LBBB in 19% to 55%; high-degree AVB in 10% (p1200).",
+    "back": "New left bundle branch block develops in 19% to 55% of patients after TAVR, and high-degree AV block occurs in 10% (p1200).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-8"
@@ -11985,7 +11985,7 @@
     "id": "ch77-study-recall-10",
     "chapter": "77",
     "front": "How many patients were randomized in the CABANA trial, and was catheter ablation superior to antiarrhythmic drugs for the primary composite endpoint?",
-    "back": "2,204 patients; catheter ablation was NOT superior to AAD for the primary endpoint (all-cause mortality, disabling stroke, serious bleeding, or cardiac arrest) at 5 years, though it did reduce AF recurrence and the combined death/cardiovascular-hospitalization secondary endpoint (p1201).",
+    "back": "CABANA randomized 2,204 patients; catheter ablation was not superior to antiarrhythmic drug therapy for the 5-year primary composite endpoint (all-cause mortality, disabling stroke, serious bleeding, or cardiac arrest), although it reduced AF recurrence and the secondary composite of death or cardiovascular hospitalization (p1201).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-10"
@@ -11998,7 +11998,7 @@
     "id": "ch77-study-recall-11",
     "chapter": "77",
     "front": "What CHA2DS2-VASc score threshold triggers anticoagulation in men versus women, and what is the maximum possible score?",
-    "back": "≥ 2 in men or ≥ 3 in women (p1203, Table 77-8); maximum score is 9 (p1202, Table 77-7A).",
+    "back": "Anticoagulation is triggered at a CHA2DS2-VASc score of 2 or higher in men or 3 or higher in women (p1203, Table 77-8); the maximum score is 9 (p1202, Table 77-7A).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-11"
@@ -12011,7 +12011,7 @@
     "id": "ch77-study-recall-12",
     "chapter": "77",
     "front": "On the HAS-BLED score, what ranges represent low versus high bleeding risk?",
-    "back": "0–2 = low risk; 3–9 = high risk (p1202).",
+    "back": "A HAS-BLED score of 0 to 2 indicates low bleeding risk, and a score of 3 to 9 indicates high bleeding risk (p1202).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-12"
@@ -12037,7 +12037,7 @@
     "id": "ch77-study-recall-14",
     "chapter": "77",
     "front": "What was the initial warfarin regimen in the original WATCHMAN studies, and what should follow-up imaging assess before changing antithrombotic therapy?",
-    "back": "Hazzard gives warfarin to INR 2–3 for 45 days, then discontinues warfarin if TEE confirms complete LAA closure. Follow with aspirin and clopidogrel for 6 months, then long-term aspirin (p1203).",
+    "back": "Hazzard describes warfarin targeting an INR of 2 to 3 for 45 days, then stopping warfarin if transesophageal echocardiography confirms complete left atrial appendage closure, followed by aspirin plus clopidogrel for 6 months and then long-term aspirin (p1203).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-14"
@@ -12050,7 +12050,7 @@
     "id": "ch77-study-recall-15",
     "chapter": "77",
     "front": "What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including the required time from MI or revascularization?",
-    "back": "After MI, the book gives >40 days after MI or >90 days after revascularization and, on GDMT, EF ≤35% with NYHA II–III or EF <30% with NYHA I. A separate indication after MI is NSVT with EF ≤40% and inducible sustained monomorphic VT on electrophysiologic study (p1206).",
+    "back": "After myocardial infarction, the book specifies more than 40 days after infarction or more than 90 days after revascularization and, on guideline-directed medical therapy, an ejection fraction of 35% or lower with NYHA class II or III symptoms or an ejection fraction below 30% with NYHA class I symptoms. A separate post-infarction indication is nonsustained VT with an ejection fraction of 40% or lower and inducible sustained monomorphic VT on electrophysiologic study (p1206).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-15"
@@ -12063,7 +12063,7 @@
     "id": "ch83-study-recall-5",
     "chapter": "83",
     "front": "How is AKI classified by urine output, and which category has the best prognosis?",
-    "back": "Nonoliguric (>400 mL/day), oliguric (100–400 mL/day), anuric (<100 mL/day); nonoliguric AKI has the better prognosis (p1280).",
+    "back": "Acute kidney injury is classified as nonoliguric (above 400 mL/day), oliguric (100 to 400 mL/day), and anuric (below 100 mL/day); nonoliguric AKI carries the better prognosis (p1280).",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-5"
@@ -12510,7 +12510,7 @@
     "id": "ch27-study-recall-14",
     "chapter": "27",
     "front": "After DVT/PE, how long should elective surgery ideally wait, and when does the discussed warfarin bridging pathway apply?",
-    "back": "At least 3 months. If delay is impossible, the book describes LMWH bridging while INR is <2.0, stopped 24 hours before surgery and considered again 24–48 hours afterward according to procedure, bleeding, and thrombotic risks (p380).",
+    "back": "Elective surgery should ideally wait at least 3 months after a deep vein thrombosis or pulmonary embolism. If delay is impossible, the book describes low-molecular-weight heparin bridging while the INR is below 2.0, stopped 24 hours before surgery and considered again 24 to 48 hours afterward according to procedure, bleeding, and thrombotic risks (p380).",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-14"
@@ -12523,7 +12523,7 @@
     "id": "ch27-study-recall-12",
     "chapter": "27",
     "front": "Does off-pump bypass eliminate later cognitive decline?",
-    "back": "No. The chapter reports lower short-term decline (21% versus 29%) but similar decline at 6 months (31% versus 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
+    "back": "No. The chapter reports lower short-term cognitive decline with off-pump than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-12"
@@ -12548,8 +12548,8 @@
   {
     "id": "ch49-study-recall-3",
     "chapter": "49",
-    "front": "Which domain is assessed by BIA/DXA, handgrip, and SPPB?",
-    "back": "BIA/DXA estimate muscle mass; handgrip measures strength; SPPB assesses composite physical performance (pp734–736).",
+    "front": "Which domain is assessed by BIA and DXA, handgrip, and SPPB?",
+    "back": "BIA and DXA estimate muscle mass, handgrip measures muscle strength, and SPPB assesses composite physical performance (pp734–736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-3"
@@ -12562,7 +12562,7 @@
     "id": "ch49-study-recall-5",
     "chapter": "49",
     "front": "What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?",
-    "back": "The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is 4/10 or higher (Ch 51, p771). Screening cost-effectiveness has not been established.",
+    "back": "The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is 4 or more out of 10 (Ch 51, p771). Screening cost-effectiveness has not been established.",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-5"
@@ -12576,7 +12576,7 @@
     "id": "ch49-study-recall-6",
     "chapter": "49",
     "front": "Give the EWGSOP2 grip and gait thresholds, and explain the SDOC gait footnote.",
-    "back": "Grip <27 kg in men and <16 kg in women; gait ≤0.8 m/s. The table also displays ≤0.8 m/s for SDOC but explicitly says SDOC does not propose a precise cutoff and this value is based on the 2014 FNIH consensus (Table 49-4, p735).",
+    "back": "EWGSOP2 defines low grip strength as less than 27 kg in men and less than 16 kg in women, and reduced gait speed as 0.8 m/s or slower. Table 49-4 also displays 0.8 m/s or slower for SDOC, but explicitly notes that SDOC does not propose a precise cutoff and that this value is based on the 2014 FNIH consensus (Table 49-4, p735).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-6"
@@ -12602,7 +12602,7 @@
     "id": "ch49-study-recall-9",
     "chapter": "49",
     "front": "What does SPPB add to gait speed, and what can replace a dynamometer when needed?",
-    "back": "SPPB adds balance and sit-to-stand performance reflecting strength/power/endurance. Sit-to-stand can also serve as a strength proxy without a dynamometer; TUG is a physical-performance test (p735–736).",
+    "back": "SPPB adds balance and sit-to-stand performance reflecting strength, power, and endurance. Sit-to-stand can also serve as a strength proxy without a dynamometer, and Timed Up and Go (TUG) is a physical-performance test (p735–736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-9"
@@ -12615,7 +12615,7 @@
     "id": "ch49-study-recall-11",
     "chapter": "49",
     "front": "How do cachexia and physical frailty overlap with, but differ from, sarcopenia?",
-    "back": "Cachexia is severe weight loss/wasting in disease with excess catabolism and inflammation and may coexist with sarcopenia. Frailty overlaps through weight loss, weakness, and slowness, but can arise from nonmuscular disease; mild sarcopenia need not cause frailty (p736).",
+    "back": "Cachexia is severe weight loss and wasting in disease with excess catabolism and inflammation and may coexist with sarcopenia. Frailty overlaps through weight loss, weakness, and slowness, but can arise from nonmuscular disease; mild sarcopenia need not cause frailty (p736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-11"
@@ -12640,8 +12640,8 @@
   {
     "id": "ch49-study-recall-14",
     "chapter": "49",
-    "front": "What limits the conclusions about HMB/leucine and vitamin D?",
-    "back": "HMB/leucine usually appeared within complete supplements; isolated effects and optimal candidates remain uncertain. Vitamin D has not improved function in sarcopenic patients overall, though severe deficiency may be a responsive setting (p737).",
+    "front": "What limits the conclusions about HMB, leucine, and vitamin D?",
+    "back": "HMB and leucine usually appeared within complete supplements, so their isolated effects and optimal candidates remain uncertain. Vitamin D has not improved function in sarcopenic patients overall, though severe deficiency may be a responsive setting (p737).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-14"
@@ -12654,7 +12654,7 @@
     "id": "ch49-study-recall-15",
     "chapter": "49",
     "front": "Which functional changes are clinically relevant when assessing treatment?",
-    "back": "Gait-speed improvement >0.1 m/s or SPPB improvement >1 point. Mass gain alone is insufficient; mobility, daily activities, falls, fatigue, and quality of life matter to patients (p738).",
+    "back": "A gait-speed improvement of more than 0.1 m/s or an SPPB improvement of more than 1 point. Mass gain alone is insufficient; mobility, daily activities, falls, fatigue, and quality of life matter to patients (p738).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-15"
@@ -12680,7 +12680,7 @@
     "id": "ch73-study-recall-3",
     "chapter": "73",
     "front": "What happens to SR calcium storage and release between beats?",
-    "back": "Accumulation, retention, and effective reuptake decrease; spontaneous leak increases, leaving less calcium available for the next contraction and slowing relaxation. The almost 50% reduction in reuptake is from old rat/mouse hearts; reduced SERCA content is also described in humans. (p1117)",
+    "back": "Accumulation, retention, and effective reuptake decrease; spontaneous leak increases, leaving less calcium available for the next contraction and slowing relaxation. The almost 50% reduction in reuptake is from old rat and mouse hearts, and reduced SERCA content is also described in humans. (p1117)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-3"
@@ -12744,8 +12744,8 @@
   {
     "id": "ch73-study-recall-12",
     "chapter": "73",
-    "front": "State the directions of change in PR/QRS/QT, LV relaxation, and aortic impedance.",
-    "back": "PR/QRS/QT lengthen; LV stiffness increases and relaxation decreases; aortic impedance increases as arteries stiffen. (Table 73-2, p1121)",
+    "front": "State the directions of change in PR, QRS, and QT intervals, LV relaxation, and aortic impedance.",
+    "back": "The PR, QRS, and QT intervals lengthen, LV stiffness increases while relaxation decreases, and aortic impedance increases as arteries stiffen. (Table 73-2, p1121)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-12"
@@ -12771,7 +12771,7 @@
     "id": "ch73-study-recall-14",
     "chapter": "73",
     "front": "Can a restrictive filling pattern or new regional wall-motion abnormality be dismissed as normal aging?",
-    "back": "No. Expected delayed relaxation should be interpreted against age norms; restrictive/pseudonormal filling suggests disease (p1123). Regional wall-motion abnormalities remain abnormal (p1124, p1127).",
+    "back": "No. Expected delayed relaxation should be interpreted against age norms, whereas restrictive or pseudonormal filling suggests disease (p1123). Regional wall-motion abnormalities remain abnormal (p1124, p1127).",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-14"
@@ -12875,7 +12875,7 @@
     "id": "ch67-study-recall-6",
     "chapter": "67",
     "front": "What should precede medication for dementia-related behavioral symptoms?",
-    "back": "Identify the behavior and severity, identify and remove physiologic/environmental triggers when possible, and attempt nonpharmacologic interventions. (p. 1047)",
+    "back": "Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p. 1047)",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-6"
@@ -12901,7 +12901,7 @@
     "id": "ch67-study-recall-11",
     "chapter": "67",
     "front": "What domains structure care for multimorbidity?",
-    "back": "Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies/care plans. (p. 1049)",
+    "back": "Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p. 1049)",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-11"
@@ -13109,7 +13109,7 @@
     "id": "ch95-study-recall-3",
     "chapter": "95",
     "front": "Which patients with MDS are more likely to benefit from erythropoietin?",
-    "back": "Those with lower-risk scores, serum erythropoietin <500 mU/mL, low transfusion requirements and a shorter interval from diagnosis to treatment. (p. 1485)",
+    "back": "Those with lower-risk scores, serum erythropoietin below 500 mU/mL, low transfusion requirements, and a shorter interval from diagnosis to treatment. (p. 1485)",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-3"
@@ -13135,7 +13135,7 @@
     "id": "ch95-study-recall-7",
     "chapter": "95",
     "front": "What is critical for successful oral TKI (tyrosine kinase inhibitor) treatment of CML?",
-    "back": "Daily adherence and careful response monitoring; PCR (polymerase chain reaction) provides sensitive monitoring, and comorbid cardiac/thrombotic risks inform drug selection. (p. 1490)",
+    "back": "Daily adherence and careful response monitoring; polymerase chain reaction (PCR) provides sensitive molecular monitoring, and comorbid cardiac and thrombotic risks inform drug selection. (p. 1490)",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-7"
@@ -13239,7 +13239,7 @@
     "id": "ch106-study-recall-7",
     "chapter": "106",
     "front": "What are the different purposes of McGeer and Loeb criteria?",
-    "back": "Original/revised McGeer criteria support nursing-home surveillance; Loeb minimum criteria support clinical antibiotic decisions. (p. 1705)",
+    "back": "Original and revised McGeer criteria support nursing-home surveillance, whereas Loeb minimum criteria guide clinical antibiotic decisions. (p. 1705)",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-7"
@@ -13265,7 +13265,7 @@
     "id": "ch106-study-recall-10",
     "chapter": "106",
     "front": "What TMP/SMX regimen and local-resistance cutoff are given?",
-    "back": "160/800 mg twice daily for 3 days for simple cystitis; avoid empiric use if local uropathogen resistance exceeds 20%. (p. 1708)",
+    "back": "Give trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days for simple cystitis, and avoid empiric use if local uropathogen resistance exceeds 20%. (p. 1708)",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-10"
@@ -13330,7 +13330,7 @@
     "id": "ch106-study-recall-15",
     "chapter": "106",
     "front": "What warning signs prevent a nonspecific presentation from being treated as routine observation alone?",
-    "back": "Fever, rigors/chills, unstable vital signs or new clear-cut delirium warrant evaluation for infection and noninfectious causes; assess whether the presentation is consistent with UTI. (p. 1712)",
+    "back": "Fever, rigors or chills, unstable vital signs, or new clear-cut delirium warrant prompt evaluation for infectious and noninfectious causes to determine whether the presentation is consistent with UTI. (p. 1712)",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-15"
@@ -14319,7 +14319,7 @@
     "id": "ch85-study-15",
     "chapter": "85",
     "front": "What links autoimmune atrophic gastritis to pernicious anemia?",
-    "back": "Autoantibodies against parietal cells and against intrinsic factor cause achlorhydria and pernicious anemia, respectively, with corpus/fundus mucosal atrophy on endoscopic biopsy establishing the diagnosis (p1335).",
+    "back": "Autoantibodies against parietal cells and against intrinsic factor cause achlorhydria and pernicious anemia, respectively, with mucosal atrophy of the gastric corpus and fundus on endoscopic biopsy establishing the diagnosis (p1335).",
     "questionIds": [],
     "recallKeys": [
       "85s:15"
@@ -15723,7 +15723,7 @@
     "id": "ch64-study-4",
     "chapter": "64",
     "front": "How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?",
-    "back": "Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP/ACT and NACC) found no association with Alzheimer-specific neuropathology (p997).",
+    "back": "Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP and ACT, and NACC) found no association with Alzheimer-specific neuropathology (p997).",
     "questionIds": [],
     "recallKeys": [
       "64s:4"
@@ -16438,7 +16438,7 @@
     "id": "ch91-study-14",
     "chapter": "91",
     "front": "What did early specialist palliative care achieve in the metastatic NSCLC trial?",
-    "back": "In addition to usual oncology care it improved quality of life, with median survival of 11.6 versus 8.9 months in the comparison (p1432).",
+    "back": "In addition to usual oncology care it improved quality of life, with a median overall survival of 11.6 months in the early palliative care group compared with 8.9 months with standard care alone (p1432).",
     "questionIds": [],
     "recallKeys": [
       "91s:14"
@@ -17218,7 +17218,7 @@
     "id": "ch36-study-14",
     "chapter": "36",
     "front": "Which complications of prolapse prompt specialty referral?",
-    "back": "Nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent UTIs, or hydronephrosis (p544).",
+    "back": "Nonhealing ulcerations, bleeding, elevated postvoid residual urine volume causing recurrent urinary tract infections, or hydronephrosis (p544).",
     "questionIds": [],
     "recallKeys": [
       "36s:14"
@@ -17321,8 +17321,8 @@
   {
     "id": "ch28-study-7",
     "chapter": "28",
-    "front": "What general BP targets does the book describe?",
-    "back": "Within 20% of baseline, MAP at least 65 mm Hg and systolic pressure at least 100 mm Hg. Chronic hypertension may call for higher targets (p388).",
+    "front": "What general blood pressure targets does the book describe?",
+    "back": "Within 20% of baseline, with mean arterial pressure (MAP) at least 65 mm Hg and systolic blood pressure at least 100 mm Hg. Chronic hypertension may call for higher targets (p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:7"
@@ -18036,7 +18036,7 @@
   {
     "id": "ch35-study-2",
     "chapter": "35",
-    "front": "What distinguishes a sexual difficulty from a diagnosable interest/arousal disorder?",
+    "front": "What distinguishes a sexual difficulty from a diagnosable female sexual interest and arousal disorder?",
     "back": "The chapter's criteria require at least 3 of 6 symptoms persisting for a minimum of approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
     "questionIds": [],
     "recallKeys": [
@@ -18245,7 +18245,7 @@
     "id": "ch37-study-3",
     "chapter": "37",
     "front": "What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?",
-    "back": "Screen and treat for occult cardiovascular disease (ED is a sentinel symptom, especially below age 70) and evaluate for possible diabetes mellitus, the most common single disease causing ED (p. 550, Figure 37-2).",
+    "back": "Screen and treat for occult cardiovascular disease (erectile dysfunction is a sentinel symptom, especially below age 70) and evaluate for possible diabetes mellitus, the most common single disease causing erectile dysfunction (p. 550, Figure 37-2).",
     "questionIds": [],
     "recallKeys": [
       "37s:3"
@@ -18258,7 +18258,7 @@
     "id": "ch37-study-4",
     "chapter": "37",
     "front": "How do end-stage renal disease and hypoxemic COPD differ in response to systemic therapy for erectile dysfunction?",
-    "back": "In renal failure, neither hemodialysis nor testosterone replacement has been shown to improve ED. In hypoxemic COPD, low PaO2 reduces cavernosal nitric oxide and oxygen therapy may improve erectile function in some men (p. 551).",
+    "back": "In renal failure, neither hemodialysis nor testosterone replacement has been shown to improve erectile dysfunction. In hypoxemic COPD, low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide, and oxygen therapy may improve erectile function in some men (p. 551).",
     "questionIds": [],
     "recallKeys": [
       "37s:4"
@@ -18284,7 +18284,7 @@
     "id": "ch37-study-6",
     "chapter": "37",
     "front": "What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?",
-    "back": "Diagnosis requires symptoms and signs of testosterone deficiency plus consistently low morning (preferably fasting) serum testosterone on at least two occasions. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for ED), but does not improve sexual function in eugonadal men (pp. 552–553).",
+    "back": "Diagnosis requires symptoms and signs of testosterone deficiency plus consistently low morning (preferably fasting) serum testosterone on at least two occasions. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for erectile dysfunction), but does not improve sexual function in eugonadal men (pp. 552–553).",
     "questionIds": [],
     "recallKeys": [
       "37s:6"
@@ -18323,7 +18323,7 @@
     "id": "ch54-study-3",
     "chapter": "54",
     "front": "Which group in LIFE showed the larger reduction in mobility disability?",
-    "back": "The group with lower baseline physical function. Its reported hazard ratio was 0.75 versus 0.95 for moderate impairment (p807). The interaction test in the original trial was not statistically significant (P = 0.19).",
+    "back": "The group with lower baseline physical function. Its reported hazard ratio was 0.75 in the lower-function group compared with 0.95 in the moderate-impairment group (p807). The interaction test in the original trial was not statistically significant (P = 0.19).",
     "questionIds": [],
     "recallKeys": [
       "54s:3"
@@ -18427,7 +18427,7 @@
     "id": "ch54-study-11",
     "chapter": "54",
     "front": "What is the usual adult activity target cited here?",
-    "back": "The chapter cites a target of 150 minutes per week (Table 54-3: 150–300 min/wk moderate-intensity, 75–150 min/wk vigorous-intensity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).",
+    "back": "The chapter cites a target of 150 minutes per week (Table 54-3: 150 to 300 minutes per week of moderate-intensity activity, 75 to 150 minutes per week of vigorous-intensity activity, or an equivalent combination); adapt this when chronic conditions limit capacity (p805, p813–814).",
     "questionIds": [],
     "recallKeys": [
       "54s:11"
@@ -18843,7 +18843,7 @@
     "id": "ch71-study-13",
     "chapter": "71",
     "front": "What outcomes should be discussed when a family asks about a feeding tube in advanced dementia?",
-    "back": "Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, ER visits, agitation, restraints and pressure ulcers (p1094).",
+    "back": "Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function, and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (p1094).",
     "questionIds": [],
     "recallKeys": [
       "71s:13"
@@ -19155,7 +19155,7 @@
     "id": "ch40-study-4",
     "chapter": "40",
     "front": "Which processes are included among the interacting hallmarks?",
-    "back": "All eight hallmarks/pillars interact: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells/regeneration (p593–594).",
+    "back": "All eight hallmarks or pillars interact: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells and regeneration (p593–594).",
     "questionIds": [],
     "recallKeys": [
       "40s:4"
@@ -19740,7 +19740,7 @@
     "id": "ch14-study-4",
     "chapter": "14",
     "front": "How can a hospital apply ACE when its older patients are scattered across wards?",
-    "back": "An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE / MACE [Mobile Acute Care of the Elderly]) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)",
+    "back": "An interdisciplinary consultation service (ACE Consult) or mobile team (Mobile ACE, or MACE, meaning Mobile Acute Care of the Elderly) brings ACE review and recommendations to those patients without moving all of them to a dedicated unit. (p194, p197–198)",
     "questionIds": [],
     "recallKeys": [
       "14s:4"
@@ -20091,7 +20091,7 @@
     "id": "ch24-study-2",
     "chapter": "24",
     "front": "Which details can explain disagreement between two fish-oil trials?",
-    "back": "The population, baseline treatment, EPA versus EPA/DHA, dose, duration, placebo and outcome measured all affect interpretation. (p332, p334)",
+    "back": "The population, baseline treatment, EPA alone versus combined EPA and DHA, dose, duration, placebo, and outcome measured all affect interpretation. (p332, p334)",
     "questionIds": [],
     "recallKeys": [
       "24s:2"

@@ -8,13 +8,13 @@ Clarify the operation, baseline reserve and goals before ordering tests. Use the
 
 <a id="p371"></a>**[<a href="?chapter=27#p371">p. 371</a>]**
 
-Older surgical patients are heterogeneous but particularly vulnerable to complications. Assess cognition, function, mobility, nutrition, swallowing, and whether the expected surgical result matches the person's goals. Establishing the true baseline supports realistic expectations, optimization/prehabilitation, and arrangements for recovery or postacute care (<a href="?chapter=27#p371">p371</a>).
+Older surgical patients are heterogeneous but particularly vulnerable to complications. Assess cognition, function, mobility, nutrition, swallowing, and whether the expected surgical result matches the person's goals. Establishing the true baseline supports realistic expectations, preoperative optimization or prehabilitation, and arrangements for recovery or postacute care (<a href="?chapter=27#p371">p371</a>).
 
 Screening tools help identify risk but differ in predictive validity and feasibility. Evidence-based care is more effectively delivered through structured interdisciplinary processes across the whole surgical episode (<a href="?chapter=27#p371">p371</a>).
 
 <a id="p372"></a>**[<a href="?chapter=27#p372">p. 372</a>]**
 
-**Chronologic age alone should not decide surgical eligibility.** Physiologic reserve differs across patients and across organ systems. Avoid presenting surgery simply as a “fix” without explaining its effect on everyday life (<a href="?chapter=27#p372">p372</a>).
+**Chronologic age alone should not decide surgical eligibility.** Nearly **40%** of all surgical procedures are performed on older adults; physiologic reserve differs across patients and organ systems, although among patients **older than 80 years** who suffer any postoperative complication, **30-day** all-cause mortality was **26%** compared with **4%** in those without complications. Avoid presenting surgery simply as a “fix” without explaining its effect on everyday life (<a href="?chapter=27#p372">p372</a>).
 
 Frailty reflects limited reserve and vulnerability. The physical phenotype includes unintentional weight loss, weakness, exhaustion, low activity, and slow gait. Preoperative frailty predicts complications, longer admission, and a greater likelihood of discharge to institutional care (<a href="?chapter=27#p372">p372</a>–<a href="?chapter=27#p373">373</a>).
 
@@ -22,13 +22,13 @@ Frailty reflects limited reserve and vulnerability. The physical phenotype inclu
 
 Choose the frailty tool for the outcome and setting: the phenotype is associated with postoperative delirium; the Edmonton Frail Scale predicts complications and scores 11 prompts for a maximum of 17 points (Table 27-2 prints “17 deficits”); Clinical Frailty Scale (CFS) is associated with mortality and discharge away from home. Gait speed refines cardiac-surgery risk and identifies patients needing deeper evaluation (<a href="?chapter=27#p373">p373</a>).
 
-Screen all older surgical patients for malnutrition, including those with obesity. Weight loss **>10% in 6 months** or **>5% in 1 month** warrants further nutritional assessment and a support plan. MNA (Mini Nutritional Assessment) is a validated option. Sarcopenia reduces functional recovery; weight loss also predicts delirium and pulmonary complications (<a href="?chapter=27#p373">p373</a>).
+Screen all older surgical patients for malnutrition, including those with obesity; about **one-third** of community-dwelling older adults and **86%** of hospitalized older adults are malnourished or at nutritional risk. Weight loss of **more than 10% in 6 months** or **more than 5% in 1 month** warrants further nutritional assessment and a support plan. The Mini Nutritional Assessment (MNA) is a validated screening option. Sarcopenia reduces functional recovery, and weight loss predicts both delirium and pulmonary complications (<a href="?chapter=27#p373">p373</a>).
 
 <a id="p374"></a>**[<a href="?chapter=27#p374">p. 374</a>]**
 
-Ask whether the patient can get out of bed/chair, dress/bathe, prepare meals, and shop. Any inability should prompt a full ADL/IADL assessment. Even dependency in a single ADL and a recent fall are meaningful risk markers (<a href="?chapter=27#p373">p373</a>–<a href="?chapter=27#p374">374</a>).
+Ask whether the patient can get out of a bed or chair, dress and bathe, prepare meals, and shop; any inability should prompt a full assessment of basic and instrumental activities of daily living. Dependency in even **1** basic activity of daily living is associated with **75%** greater odds of postoperative death, and falling even **once** in the **6 months** before elective colorectal or cardiac surgery predicts more complications, higher **30-day** readmissions, and institutional discharge (<a href="?chapter=27#p373">p373</a>–<a href="?chapter=27#p374">374</a>).
 
-Cognitive impairment, dementia, or previous delirium raises postoperative delirium risk. Screen cognition and investigate unexpected deficits; discuss benefits/risks in an understandable way and involve appropriate surrogates. Also assess depression, anxiety, PTSD (posttraumatic stress disorder), alcohol/substance use, and actual psychoactive medication exposure (<a href="?chapter=27#p374">p374</a>).
+Cognitive impairment, dementia, or previous delirium raises postoperative delirium risk. Screen cognition and investigate unexpected deficits, discuss benefits and risks in clear language, and involve appropriate surrogates. Also assess depression, anxiety, posttraumatic stress disorder (PTSD), alcohol and substance use, and actual psychoactive medication exposure (<a href="?chapter=27#p374">p374</a>).
 
 Reduced vascular compliance and a stiff ventricle impair diastolic filling. Fluid loading can cause pulmonary congestion; bleeding or third spacing can markedly reduce pressure through loss of preload. Ischemia further impairs relaxation (<a href="?chapter=27#p374">p374</a>).
 
@@ -38,11 +38,11 @@ Reduced vascular compliance and a stiff ventricle impair diastolic filling. Flui
 
 Ask about prior stroke in addition to evaluating left ventricular function: a history of stroke identifies a patient at increased risk of perioperative major adverse cardiac events. A report of normal systolic function cannot rule out heart failure: a stiff left ventricle may generate high filling pressures with a fluid load, yet lose blood pressure quickly when bleeding or third spacing reduces preload. An LVEF (left ventricular ejection fraction) below 40% is associated with increased risk of death, while heart failure with preserved LVEF also carries higher MACE (major adverse cardiac events) risk than no heart failure (<a href="?chapter=27#p374">pp374</a>–<a href="?chapter=27#p375">375</a>).
 
-**LVEF <40%** is associated with increased death risk. **HF with preserved EF (ejection fraction) also increases MACE compared with no HF**; normal systolic function does not remove risk. The chapter notes that **two-thirds** of older adults with HF have normal systolic function (<a href="?chapter=27#p375">p375</a>).
+A **left ventricular ejection fraction (LVEF) below 40%** is associated with increased risk of death, and **heart failure with preserved ejection fraction also increases major adverse cardiac events (MACE) compared with no heart failure**; normal systolic function does not eliminate risk, as **two-thirds** of older adults with heart failure have normal systolic function (<a href="?chapter=27#p375">p375</a>).
 
-Age **>65 years** independently predicts perioperative stroke, and **a history of stroke predicts MACE** (<a href="?chapter=27#p375">p375</a>).
+Age **older than 65 years** independently predicts perioperative stroke, and **a history of stroke predicts perioperative MACE** (<a href="?chapter=27#p375">p375</a>).
 
-**Pulmonary complications:** aging may reduce elastic recoil/diffusing capacity and cough/gag protection (from neurologic injury or respiratory-muscle weakness); smoking and chronic lung disease add risk. Atelectasis and aspiration are common. An estimated **14%** develop a major pulmonary complication, particularly after abdominal or cardiothoracic procedures. The list includes atelectasis, pneumonia, respiratory failure, chronic-lung-disease exacerbation, bronchospasm, pleural effusion, pneumothorax, and airway obstruction (<a href="?chapter=27#p375">p375</a>).
+**Pulmonary complications:** aging may reduce elastic recoil, diffusing capacity, and cough and gag airway protection (especially with neurologic injury or respiratory muscle weakness), while smoking and chronic lung disease add further risk. Atelectasis and aspiration are common, and an estimated **14%** of older surgical patients develop a major pulmonary complication—particularly after abdominal or cardiothoracic procedures—including atelectasis, pneumonia, respiratory failure, chronic lung disease exacerbation, bronchospasm, pleural effusion, pneumothorax, and airway obstruction (<a href="?chapter=27#p375">p375</a>).
 
 Conduction-system disease increases susceptibility to bradycardia and high-grade atrioventricular block, especially with rate-lowering drugs. The clues to ventricular tachycardia in the chapter are a prior infarct or a low LVEF. About one-quarter to three-tenths of perioperative deaths are attributed to cardiac causes. This is a proportion of deaths, not the probability that a given patient will die. Risk is greatest immediately after the operation, and roughly half of adverse events occur within three weeks. Delirium can prolong the admission and impede functional recovery (<a href="?chapter=27#p375">pp375</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>).
 
@@ -52,7 +52,7 @@ Conduction-system disease increases susceptibility to bradycardia and high-grade
 
 <a href="?chapter=27#book-table-27-3">Table 27-3</a> — physiologic aging and perioperative effects
 
-The original Revised Cardiac Risk Index assigns one point for **preoperative serum creatinine** >2.0 mg/dL (Lee et al., 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>). An 83-year-old with creatinine 2.2 mg/dL meets this criterion. Its other components are ischemic heart disease, heart failure, cerebrovascular disease, insulin treatment and high-risk surgery. Prediabetes and an isolated right bundle-branch block are not index components. Check kidney function separately for drug and fluid management: reduced muscle mass can conceal impaired filtration behind a serum creatinine that appears normal (Hazzard 8e, <a href="?chapter=27#p376">p376</a>). [Lee et al., derivation and validation of the RCRI](https://pubmed.ncbi.nlm.nih.gov/10477528/)
+The original Revised Cardiac Risk Index assigns one point for a **preoperative serum creatinine above 2.0 mg/dL** (Lee et al., 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>). An 83-year-old with creatinine 2.2 mg/dL meets this criterion. Its other components are ischemic heart disease, heart failure, cerebrovascular disease, insulin treatment and high-risk surgery. Prediabetes and an isolated right bundle-branch block are not index components. Check kidney function separately for drug and fluid management: reduced muscle mass can conceal impaired filtration behind a serum creatinine that appears normal (Hazzard 8e, <a href="?chapter=27#p376">p376</a>). [Lee et al., derivation and validation of the RCRI](https://pubmed.ncbi.nlm.nih.gov/10477528/)
 
 | System | Changes with aging | Perioperative implications |
 | --- | --- | --- |
@@ -79,15 +79,15 @@ In the same table, fewer nephrons and reduced sodium and water excretion favor v
 
 **Aspiration risk:** stroke can impair swallowing, esophageal transit, and secretion control. Aging may reduce esophageal peristaltic-wave amplitude and lower-esophageal-sphincter tone, increase **hiatal hernia**, delay gastric emptying, and increase gastroesophageal reflux, all of which may increase perioperative aspiration risk (<a href="?chapter=27#p376">p376</a>).
 
-**Renal function:** glomerular/tubular aging reduces function, accelerated by hypertension, diabetes, and CAD. Low muscle mass reduces creatinine production, so a seemingly reassuring serum creatinine can conceal low clearance. Baseline insufficiency raises volume and acid–base risks (<a href="?chapter=27#p376">p376</a>).
+**Renal function:** glomerular and tubular aging reduces renal function and is accelerated by hypertension, diabetes, and coronary artery disease. Low muscle mass lowers creatinine production, so a seemingly reassuring serum creatinine can conceal low clearance, and baseline insufficiency raises volume and acid–base risks (<a href="?chapter=27#p376">p376</a>).
 
-Dehydration, fluid shifts, hypotension, and hypovolemia predispose to **acute tubular necrosis**, the most frequent postoperative renal-dysfunction cause described here. Drugs and contrast add nephrotoxicity; altered renal/hepatic handling increases drug toxicity (<a href="?chapter=27#p376">p376</a>).
+Dehydration, fluid shifts, hypotension, and hypovolemia predispose to **acute tubular necrosis**, the most frequent cause of postoperative renal dysfunction described here. Drugs and contrast add nephrotoxicity, and altered renal and hepatic handling increases drug toxicity (<a href="?chapter=27#p376">p376</a>).
 
-**Infection:** prolonged devices, ventilation, and hospital stay are important risks. Infections of prosthetic material/devices complicate treatment; prolonged antimicrobial courses may cause nephrotoxicity and increase *C. difficile* risk. Targeted preoperative *S. aureus* decolonization is among evolving prevention strategies (<a href="?chapter=27#p376">p376</a>).
+**Infection:** prolonged indwelling devices, mechanical ventilation, and hospital stay are major risks. Infections of prosthetic material and devices complicate treatment, while prolonged antimicrobial courses can cause nephrotoxicity and increase *Clostridioides difficile* risk; targeted preoperative *Staphylococcus aureus* decolonization is an evolving prevention strategy (<a href="?chapter=27#p376">p376</a>).
 
 **Emergency surgery:** risk is particularly high in older patients because disease may present late or atypically and complications are more frequent. Excessive delay for “optimization” can convert a needed elective procedure into a higher-risk emergency; balance the delay against its consequences (<a href="?chapter=27#p376">p376</a>).
 
-Stress hyperglycemia may increase infectious risk and merits monitoring. Reduced mobility/sensation contributes to pressure injury: use repeated skin assessment and pressure unloading. Explain recovery time, realistic functional outcomes, possible rehabilitation/subacute care, and home support needs with the patient and family (<a href="?chapter=27#p376">p376</a>).
+Stress hyperglycemia may increase infectious risk and merits monitoring. Reduced mobility and sensation contribute to pressure injury, requiring repeated skin assessment and pressure unloading. Explain expected recovery time, realistic functional outcomes, possible rehabilitation or subacute care, and home support needs with the patient and family (<a href="?chapter=27#p376">p376</a>).
 
 **Timing:** preoperative factors predict **7-day mortality** better than anesthesia duration or operator experience. After adjusting for baseline risk, spinal versus general anesthesia does not predict outcome in the account presented here. Social support also affects recovery (<a href="?chapter=27#p376">p376</a>).
 
@@ -99,13 +99,13 @@ Stress hyperglycemia may increase infectious risk and merits monitoring. Reduced
 
 Start with the indication, the drug and the bleeding risk of the operation. The chapter states that rivaroxaban, dabigatran and apixaban **do not require perioperative bridging** because of their relatively short half-lives. The chapter gives an interruption interval of one to four days for the agents it discusses, individualized to renal function, bleeding risk and thrombotic risk (<a href="?chapter=27#p380">p380</a>). Confirm hemostasis before resumption.
 
-A recent DVT or pulmonary embolus changes the timing of elective surgery. Hazzard advises waiting at least **3 months** if possible. When surgery cannot wait, the chapter describes pre- and postoperative LMWH (low-molecular-weight heparin) bridging in a warfarin-treated patient with recent VTE (venous thromboembolism) while **INR <2.0** (<a href="?chapter=27#p380">p380</a>).
+A recent DVT or pulmonary embolus changes the timing of elective surgery. Hazzard advises waiting at least **3 months** if possible. When surgery cannot wait, the chapter describes preoperative and postoperative low-molecular-weight heparin (LMWH) bridging in a warfarin-treated patient with recent venous thromboembolism (VTE) while the **INR is below 2.0** (<a href="?chapter=27#p380">p380</a>).
 
 > **Current practice — Warfarin bridging:** Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk. [AHA/ACC 2024, §7.6](https://doi.org/10.1161/CIR.0000000000001285).
 
 **Anticoagulation: the regimen and qualifications printed in this edition** (<a href="?chapter=27#p380">p380</a>).
 
-**Warfarin, usual INR goal 2.0–3.0:** withhold **4 scheduled doses** to allow INR **<1.5** before surgery; a usual INR **>3.0** may need longer. Check INR on the surgery day. If excessive, the book describes vitamin K **1 mg IV** or **2.5 mg orally**, with further reversal within **24 hours**; for urgent reversal it names fresh frozen plasma. When INR is **<2.0**, consider other prophylactic antithrombotic interventions (<a href="?chapter=27#p380">p380</a>).
+**Warfarin (usual INR goal 2.0 to 3.0):** withhold **4 scheduled doses** to allow the INR to fall **below 1.5** before surgery; patients with a usual INR **above 3.0** may need a longer hold. Measure the INR on the day of surgery. If the INR remains excessive, the book describes vitamin K **1 mg intravenously** or **2.5 mg orally** for further reversal within **24 hours**, and fresh frozen plasma for urgent reversal. While the INR is **below 2.0**, consider other prophylactic antithrombotic measures (<a href="?chapter=27#p380">p380</a>).
 
 > **Current practice: Urgent warfarin reversal.** In warfarin-associated spontaneous intracerebral hemorrhage (ICH) with INR ≥2.0, use four-factor PCC (prothrombin complex concentrate) in preference to fresh frozen plasma for rapid reversal; give IV vitamin K directly after factor replacement. With INR 1.3–1.9, PCC may be reasonable. Distinguish this emergency pathway from a scheduled interruption before elective surgery. [AHA/ASA (American Stroke Association) ICH guideline, 2022](https://doi.org/10.1161/STR.0000000000000407).
 
@@ -113,27 +113,27 @@ Clopidogrel inhibits platelets. Enoxaparin is an anticoagulant and cannot replac
 
 <a id="p377"></a>**[<a href="?chapter=27#p377">p. 377</a>]**
 
-Cancer treatment can worsen preoperative health and add anxiety, increasing delirium/poor-outcome risk. Gather the surgeon's intended outcome, technique-specific risks, and the patient's health goals. Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (<a href="?chapter=27#p376">pp376</a>–<a href="?chapter=27#p377">377</a>).
+Cancer treatment can worsen preoperative health and add anxiety, increasing the risk of delirium and poor outcomes. Gather the surgeon's intended outcome, technique-specific risks, and the patient's health goals. Discuss meaningful possibilities explicitly—such as an ostomy and the lifestyle changes it entails (<a href="?chapter=27#p376">pp376</a>–<a href="?chapter=27#p377">377</a>).
 
 Encourage a companion at visits and coordinate surgeons, medical clinicians, geriatrics, family, and community resources. Communication matters particularly when patients cannot convey history or concerns reliably. Integrated care should begin when surgery is scheduled (<a href="?chapter=27#p377">p377</a>).
 
-**ACS (American College of Surgeons) NSQIP (National Surgical Quality Improvement Program)/AGS (American Geriatrics Society) preoperative framework, <a href="?chapter=27#book-table-27-4">Table 27-4</a>:** assess what matters most (goals/expectations versus possible outcomes); mentation (cognition, capacity, depression, delirium risks); mobility (frailty, baseline function, falls); medication (accurate list, perioperative adjustment, polypharmacy, alcohol/substance dependence); and multimorbidity/multicomplexity (cardiac assessment, pulmonary risks/prevention, nutrition and intervention when severe risk, family/social support, and appropriately targeted diagnostic tests) (<a href="?chapter=27#p377">p377</a>).
+**American College of Surgeons (ACS) NSQIP and American Geriatrics Society (AGS) preoperative framework (<a href="?chapter=27#book-table-27-4">Table 27-4</a>, <a href="?chapter=27#p377">p377</a>):** assess what matters most (goals and expectations compared with possible outcomes); mentation (cognition, decision-making capacity, depression, and delirium risk); mobility (frailty, baseline function, and falls); medication (accurate list, perioperative adjustment, polypharmacy, and alcohol or substance dependence); and multimorbidity and multicomplexity (cardiac assessment, pulmonary risk and prevention, nutritional screening with intervention for severe risk, family and social support, and targeted diagnostic testing).
 
 > **Current practice: Pausing SGLT2 (sodium-glucose cotransporter-2) inhibitors before surgery.** Withhold SGLT2 inhibitors 3–4 days before planned noncardiac surgery to reduce the risk of perioperative ketoacidosis. Review the specific drug and the plan for resumption once oral intake and clinical stability return. [AHA/ACC perioperative guideline, 2024](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/Clinical-Update-Slides/2024-Guideline-for-Perioperative-Cardiovascular-Management-slide-set.pdf).
 
 <a id="p378"></a>**[<a href="?chapter=27#p378">p. 378</a>]**
 
-The postoperative continuation of <a href="?chapter=27#book-table-27-4">Table 27-4</a> addresses delirium/cognition, acute pain, pulmonary complications, falls, nutrition, urinary infection, functional decline, and pressure injury. Repeated practical measures include pain control, a sleep-supportive environment, accessible sensory aids, family participation, early mobilization/PT (physical therapy)/OT (occupational therapy), minimizing catheters/tethers and inappropriate psychoactive drugs, resuming nutrition/dentures, and pressure/friction/shear reduction (<a href="?chapter=27#p378">p378</a>).
+The postoperative continuation of <a href="?chapter=27#book-table-27-4">Table 27-4</a> addresses delirium and cognition, acute pain, pulmonary complications, falls, nutrition, urinary infection, functional decline, and pressure injury. Repeated practical measures include proactive pain control, a sleep-supportive environment, accessible sensory aids, family participation, early mobilization with physical and occupational therapy, minimizing catheters, tethers, and inappropriate psychoactive drugs, resuming nutrition and dentures, and reducing pressure, friction, and shear (<a href="?chapter=27#p378">p378</a>).
 
-Structured interdisciplinary care connects preoperative optimization to hospital care and recovery, organized around what matters most, mentation, mobility, medication, and multimorbidity/multicomplexity (<a href="?chapter=27#p378">p378</a>).
+Structured interdisciplinary care connects preoperative optimization to hospital care and recovery, organized around what matters most, mentation, mobility, medication, and multimorbidity and multicomplexity (<a href="?chapter=27#p378">p378</a>).
 
 <a id="p379"></a>**[<a href="?chapter=27#p379">p. 379</a>]**
 
-Comprehensive geriatric assessment integrates medical, psychological, functional, social, and environmental information into a perioperative plan. Postoperative priorities include anticipatory pain treatment, early mobilization, catheter removal, delirium prevention/recognition, and anticoagulation planning (<a href="?chapter=27#p379">p379</a>).
+Comprehensive geriatric assessment integrates medical, psychological, functional, social, and environmental information into a perioperative plan. Postoperative priorities include anticipatory pain treatment, early mobilization, prompt catheter removal, delirium prevention and recognition, and anticoagulation planning (<a href="?chapter=27#p379">p379</a>).
 
 Ask about pain regularly; scheduled or anticipated-needs analgesia can prevent undertreatment. Bed rest promotes deconditioning, orthostasis, respiratory complications, thrombosis, contractures, constipation, and skin injury. If full mobilization is impossible, use upright positioning and physiotherapy (<a href="?chapter=27#p379">p379</a>).
 
-Delirium may be subtle and fluctuating; obtain repeated nursing/family observations. Dementia, prior delirium, older age, and cognitive decline increase risk. Start with environmental measures and orientation; medication may occasionally be needed for agitation threatening harm. The chapter reserves closely monitored benzodiazepines for alcohol-withdrawal delirium (<a href="?chapter=27#p379">p379</a>).
+Postoperative delirium occurs in **10% to 15%** of older patients undergoing general surgery, **30%** of cardiac surgery patients, and in one study up to **50%** of hip fracture repairs (<a href="?chapter=27#p379">p379</a>). Because delirium may be subtle and fluctuating, obtain repeated observations from nursing staff and family. Dementia, prior delirium, older age, and baseline cognitive decline increase risk. Start with environmental measures and orientation; when medication is required for agitation threatening harm, cautiously titrate high-potency antipsychotics (risperidone, haloperidol, olanzapine, or quetiapine) while avoiding low-potency chlorpromazine and thioridazine, and reserve closely monitored short-acting benzodiazepines for alcohol-withdrawal delirium (<a href="?chapter=27#p379">p379</a>).
 
 ## Postoperative recovery
 
@@ -143,29 +143,29 @@ After a period of reduced use, the shoulder capsule can thicken and become stiff
 
 <a id="p380"></a>**[<a href="?chapter=27#p380">p. 380</a>]**
 
-Postoperative ischemic ECG changes predict events and worse long-term survival. The optimal routine surveillance strategy is undefined; without established CAD the chapter limits surveillance to signs/symptoms of dysfunction. Troponin belongs in suspected-MI evaluation; the significance of an isolated elevation requires context. Consider appropriate medical treatment and opening the infarct-related artery in suitable postoperative patients (<a href="?chapter=27#p379">p379</a>–<a href="?chapter=27#p380">380</a>).
+Postoperative ischemic ECG changes predict events and worse long-term survival. The optimal routine surveillance strategy is undefined; without established coronary artery disease the chapter limits surveillance to signs and symptoms of cardiac dysfunction. Troponin belongs in suspected-MI evaluation; the significance of an isolated elevation requires context. Consider appropriate medical treatment and opening the infarct-related artery in suitable postoperative patients (<a href="?chapter=27#p379">p379</a>–<a href="?chapter=27#p380">380</a>).
 
 > **Current practice: Troponin surveillance after surgery.** After elevated-risk noncardiac surgery, troponin measurement at 24 and 48 hours may be reasonable in selected patients with known cardiovascular disease or symptoms, or aged 65 or older with cardiovascular risk factors. Routine screening after low-risk surgery has no demonstrated benefit. [AHA/ACC perioperative guideline, 2024](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/Clinical-Update-Slides/2024-Guideline-for-Perioperative-Cardiovascular-Management-slide-set.pdf).
 
-**Arrhythmias:** look for infection, hypotension, hypokalemia/hypomagnesemia, and hypoxia. Frequent ventricular ectopy/nonsustained VT (ventricular tachycardia) may affect **more than one-third** of high-risk patients. Prophylactic antiarrhythmics other than beta-blockers are not recommended. Sustained VT warrants cardiology consultation, with or without hemodynamic compromise (<a href="?chapter=27#p380">p380</a>).
+**Arrhythmias:** evaluate for infection, hypotension, hypokalemia, hypomagnesemia, and hypoxia. Frequent ventricular ectopy or nonsustained ventricular tachycardia may affect **more than one-third** of high-risk patients; prophylactic antiarrhythmics other than beta-blockers are not recommended, and sustained ventricular tachycardia warrants cardiology consultation regardless of hemodynamic stability (<a href="?chapter=27#p380">p380</a>).
 
-Approximately **25%** of older patients develop postoperative AF; age and surgery type predict it. Beta-blocker/amiodarone prophylaxis has shown some benefit but is not routinely recommended in this chapter. Transfusion is reserved for symptoms and possibly Hb **<7 g/dL**; small preoperative IV-iron trials before hip/knee replacement reduced postoperative transfusion requirements (<a href="?chapter=27#p380">p380</a>).
+Approximately **25%** of older patients develop postoperative atrial fibrillation, predicted by age and surgery type; beta-blocker and amiodarone prophylaxis have shown some benefit but are not routinely recommended in this chapter. Red-cell transfusion is reserved for symptoms and possibly hemoglobin **below 7 g/dL**, while small trials of preoperative intravenous iron before hip or knee replacement reduced postoperative transfusions (<a href="?chapter=27#p380">p380</a>).
 
 > **Current practice: Postoperative red-cell transfusion thresholds.** In hemodynamically stable hospitalized adults, a restrictive transfusion strategy generally considers transfusion below 7 g/dL. Clinicians may use 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or pre-existing cardiovascular disease. Active bleeding or ischemia requires individual assessment. [AABB international guideline, 2023](https://pubmed.ncbi.nlm.nih.gov/37824153/).
 
-**Cognition:** one study found significant decline in **26%** of patients **>60 years**, **1 week** after abdominal/orthopedic surgery. Older age, more anesthetic exposure, and respiratory/infectious complications were risks. Cardiac bypass can introduce gas/particulate emboli and cerebral infarction; off-pump surgery had less short-term decline (**21% versus 29%**) but similar decline at **6 months (31% versus 38%)**. Include cognitive risk in nonemergency decisions for patients with dementia (<a href="?chapter=27#p380">p380</a>).
+**Cognition:** one study found significant cognitive decline in **26%** of patients **older than 60 years** at **1 week** after intra-abdominal or orthopedic surgery, with risk factors including older age, greater anesthetic exposure, and respiratory or infectious complications. Cardiopulmonary bypass can introduce gas or particulate emboli and cause cerebral infarction; off-pump coronary bypass had lower short-term cognitive decline than on-pump surgery (**21% compared with 29%**), but rates were similar at **6 months** (**31% compared with 38%**). Include cognitive risk when weighing nonemergency surgery in patients with dementia (<a href="?chapter=27#p380">p380</a>).
 
-Stop LMWH **24 hours before** surgery; consider restarting **24–48 hours after**, according to procedure, bleeding risk, and thrombotic risk. This passage is not a blanket bridging rule for everyone taking warfarin (<a href="?chapter=27#p380">p380</a>).
+Stop low-molecular-weight heparin **24 hours before** surgery and consider restarting **24 to 48 hours after** surgery according to procedure, bleeding risk, and thrombotic risk; this passage is not a blanket bridging rule for everyone taking warfarin (<a href="?chapter=27#p380">p380</a>).
 
 <a id="p381"></a>**[<a href="?chapter=27#p381">p. 381</a>]**
 
-Age alone is an inadequate risk estimate. Individual disease burden, baseline function/cognition, and patient goals guide selection, testing, and recovery planning. Minimally invasive approaches may reduce pain/recovery time and possibly operative risk; outcomes relevant to older adults require further study. The remaining page provides acknowledgments and further reading (<a href="?chapter=27#p380">p380</a>–<a href="?chapter=27#p381">381</a>).
+Age alone is an inadequate risk estimate. Individual disease burden, baseline function and cognition, and patient goals guide selection, testing, and recovery planning. Minimally invasive approaches may reduce pain and recovery time and possibly operative risk, although outcomes relevant to older adults require further study. The remaining page provides acknowledgments and further reading (<a href="?chapter=27#p380">p380</a>–<a href="?chapter=27#p381">381</a>).
 
 ## Key numbers
 
-- Combining cardiac risk models with frailty measures improves outcome discrimination. CAD and heart failure remain major concerns: an estimated **25–30%** of perioperative deaths are cardiac. Look for occult as well as overt disease (<a href="?chapter=27#p375">p375</a>).
+- Combining cardiac risk models with frailty measures improves outcome discrimination. Coronary artery disease and heart failure remain major concerns, with an estimated **25% to 30%** of perioperative deaths attributed to cardiac causes; look for occult as well as overt disease (<a href="?chapter=27#p375">p375</a>).
 
-- Postoperative pneumonia in older patients carries **15–20% mortality**. Obtain pulmonary and occupational-exposure history, and explicitly ask about swallowing difficulty or prior aspiration because subtle neurologic deficits may compromise airway protection (<a href="?chapter=27#p375">p375</a>).
+- Postoperative pneumonia in older patients carries **15% to 20% mortality**. Obtain pulmonary and occupational-exposure history, and explicitly ask about swallowing difficulty or prior aspiration because subtle neurologic deficits may compromise airway protection (<a href="?chapter=27#p375">p375</a>).
 
 - Aim to remove urinary catheters by the next morning; consider intermittent catheterization for retention. Avoid use beyond **48 hours** unless retention cannot otherwise be managed, and do not give prophylactic antibiotics solely for a chronic catheter (<a href="?chapter=27#p379">p379</a>).
 
@@ -215,7 +215,7 @@ More than 10% over 6 months or more than 5% over 1 month before surgery; screen 
 
 <details class="study-self-check" data-check-key="27s:recall-14"><summary>After DVT/PE, how long should elective surgery ideally wait, and when does the discussed warfarin bridging pathway apply?</summary>
 
-At least 3 months. If delay is impossible, the book describes LMWH bridging while INR is <2.0, stopped 24 hours before surgery and considered again 24–48 hours afterward according to procedure, bleeding, and thrombotic risks (<a href="?chapter=27#p380">p380</a>).
+Elective surgery should ideally wait at least 3 months after a deep vein thrombosis or pulmonary embolism. If delay is impossible, the book describes low-molecular-weight heparin bridging while the INR is below 2.0, stopped 24 hours before surgery and considered again 24 to 48 hours afterward according to procedure, bleeding, and thrombotic risks (<a href="?chapter=27#p380">p380</a>).
 
 </details>
 
@@ -227,7 +227,7 @@ At least 3 months. If delay is impossible, the book describes LMWH bridging whil
 
 <details class="study-self-check" data-check-key="27s:recall-12"><summary>Does off-pump bypass eliminate later cognitive decline?</summary>
 
-No. The chapter reports lower short-term decline (21% versus 29%) but similar decline at 6 months (31% versus 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (<a href="?chapter=27#p380">p380</a>).
+No. The chapter reports lower short-term cognitive decline with off-pump than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (<a href="?chapter=27#p380">p380</a>).
 
 </details>
 

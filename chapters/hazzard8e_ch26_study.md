@@ -11,7 +11,69 @@ Study summary of Chapter 26; the book and the full chapter are the reference.
 - Which respiratory limitation requires a driving report, and when is a temporary restriction enough? [June 2026 Q85 · Israeli law and guidance](?chapter=26#ch26-oxygen-driving).
 - What can a brother do as a decision supporter when the patient’s dementia progresses? [June 2026 Q89 · Israeli law and guidance](?chapter=26#ch26-supported-decisions).
 
-## Israeli context — סמכות להחליט על טיפול
+## Applying the chapter at the bedside
+
+**A fall with injury does not by itself prove malpractice.** A civil claimant must prove four elements by a **preponderance of the evidence** ("more likely than not"): a professional duty, a departure from the applicable standard, compensable injury, and a causal connection. An unexpected outcome may occur despite reasonable care. Conversely, failing to meet the standard does not prove that the particular loss was caused by that failure. Compensatory damages address economic and noneconomic loss. Punitive damages are awarded only in very rare circumstances for reckless or malicious conduct and are ordinarily not covered by liability insurance (pp. 362–363, Table 26-1).
+
+**What would reasonable care have required?** Professional custom, expert testimony, contemporary evidence, regulatory requirements, accreditation standards and clinical practice guidelines may inform the court. Common practice can fall below an objectively reasonable standard. A validated guideline can support either side of a case. A patient-specific reason for departing from it belongs in the record.
+
+**Valid consent is a conversation.** Explain the problem, expected benefits, reasonably foreseeable risks, alternatives, risks and benefits of refusal, cost implications and level of uncertainty (pp. 364–365, Table 26-3). Elicit questions, check that the person understands, and document voluntary agreement or refusal. Jurisdictions differ in whether professional disclosure custom or what a reasonable patient would need to know determines adequate disclosure. On p365, implied consent is shown by a patient’s demonstrative actions, such as voluntarily submitting to a routine, noninvasive, non-risky intervention. If the patient lacks capacity, seek the authorized surrogate. For intrusive or significantly risky interventions, express consent (spoken or written) is appropriate, and a separate signed form in addition to a progress note should be considered (p365).
+
+**A choice others dislike can still be valid.** Ask the patient to express a choice, explain the reasons, distinguish facts from false assumptions, and describe what the alternatives would mean personally. Tailor the discussion to the actual decision and choose a lucid time when capacity fluctuates. If the patient cannot decide, identify an authorized surrogate and keep the patient involved to the extent possible (pp. 365–366, Table 26-4). For the Israeli rules, see [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker — §§14א–14ב](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07), [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10), and [guardianship in long-term hospitalization — MoH circular 10/2006](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06).
+
+**A proxy, instructions and orders serve different purposes.** A living will describes preferences that can guide the agent. An agent uses the patient's known values to judge what the patient would choose. The book calls this substituted judgment the modern approach whenever realistically feasible, replacing the older best-interests view. Discuss goals in advance, document them and revisit them as illness changes. For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
+
+**Privacy and safety can create competing duties.** Identify the recipient, purpose and legal basis before sharing information. Sharing relevant information within a care team also supports continuity. Patient waivers also release information to payers, quality auditors, and health care surrogates authorized to make decisions; a **judge's court order** compels disclosure, whereas a **clerk-issued subpoena** is merely an administrative, nondiscretionary request (pp. 367–368, Table 26-5). For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12) and [driver health-reporting obligation — MoH circular 6/2023](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+
+## Summary
+
+**Malpractice & standard of care**
+- A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362–363).
+
+**Valid decisions & capacity**
+- Valid medical decisions require voluntariness, adequate information and decision-making capacity (p364).
+- Explain the intervention, risks, benefits, alternatives and refusal; consent is a process, not merely a signed form (p364–365).
+- Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question not covered in this chapter.
+- Capacity is functional and decision-specific, may fluctuate, and may improve with support or a better setting (p365–366).
+- Incapacity does not remove the consent obligation: work with an appropriate surrogate (p365).
+
+**Plan before incapacity**
+- A durable health-care power of attorney names an agent; a living will records treatment instructions (p366).
+
+## Exam questions
+
+Six past questions link to this chapter through Israeli statutes and Ministry instructions, with no direct Hazzard citation.
+
+- [December 2021 Q3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65)
+- [June 2023 Q91](?chapter=bank&q=mcq-892e75ca458f60b67b249129)
+- [June 2025 Q91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790)
+- [June 2026 Q46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc)
+- [June 2026 Q85](?chapter=bank&q=mcq-b057a2ce63d661c48b469edf)
+- [June 2026 Q89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
+
+## אפוטרופסות, קבלת החלטות נתמכת, מקבל החלטות זמני והפעלת ייפוי כוח מתמשך בישראל — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962 (סעיפים 32א–32לג, 33–33א, 67ב); חוק זכויות החולה, התשנ״ו-1996 (סעיפים 14א–14ג, 15(3)); תקנות הכשרות המשפטית והאפוטרופסות (מינוי תומך בקבלת החלטות), ק״ת 11262; חוזר מינהל הרפואה 10/2006; הנחיה משותפת של משרד הבריאות והאפוטרופוס הכללי מיום 7.8.2023; חוזר חטיבת הרפואה מיום 15.2.2024; ומדריכי משרד המשפטים לייפוי כוח מתמשך ולתומך בקבלת החלטות.*
+
+### מדרג החלופות הפחות מגבילות: כשירות, תומך בקבלת החלטות ואפוטרופסות כמוצא אחרון
+
+הדין הישראלי פועל לפי עיקרון **האמצעי הפחות מגביל**: ראשית בודקים אם המטופל עצמו מסוגל להבין את המצב הרפואי ולתת הסכמה מדעת (לאחר שלילת גורמים הפיכים כגון דליריום או אורמיה והנגשת המידע). אם הוא מסוגל להחליט בסיוע — משתמשים ב**קבלת החלטות נתמכת**; אם הפקיד **ייפוי כוח מתמשך** — פועלים לפיו; בטיפול רפואי דחוף ללא כלי קיים — ניתן לאשר במוסד **מקבל החלטות זמני**; ו**מינוי אפוטרופוס** בידי בית המשפט שמור כמוצא אחרון (סעיף **33א** לחוק הכשרות המשפטית והאפוטרופסות). הסכמה טלפונית של בן משפחה אינה תחליף חוקי למסלולים אלה, ובמצב חירום מסכן חיים שאין בו אפשרות לקבל הסכמה חלים כללי סעיף **15(3)** לחוק זכויות החולה (לטיפול שבתוספת הראשונה — הסכמת **3 רופאים** אם הנסיבות מאפשרות).
+
+**קבלת החלטות נתמכת (סעיף 67ב; תקנות ק״ת 11262, תקנות 10–12):** בית המשפט ממנה תומך לבגיר המתקשה להחליט לבדו אך מסוגל לקבל החלטות בעצמו בסיוע תמיכה והנגשה. התומך רשאי לקבל מידע מגורמים ומוסדות עבור האדם, להסביר את המידע והחלופות בשפה פשוטה, לסייע בתקשורת ובהעברת הבחירות, ולבצע פעולות שהוסמך להן למימוש החלטות שהאדם כבר קיבל. הגבול החוקי המוחלט (סעיף **67ב(ג)**): **תומך לעולם אינו מקבל החלטות בשם האדם ואינו מוסמך לחתום במקומו על הסכמה לניתוח או לפעולה רפואית או רכושית**. כאשר החמרת דמנציה מונעת מהאדם להחליט גם עם תמיכה, אסור להרחיב את הצו בעל־פה; על התומך **להודיע לבית המשפט על שינוי מהותי בנסיבות** ולפעול באמצעות כלי ייצוג חוקי (ייפוי כוח, מקבל החלטות זמני או אפוטרופוס).
+
+### ייפוי כוח מתמשך, ייפוי כוח רפואי והפעלה דחופה בבית החולים
+
+- **ייפוי כוח מתמשך לעניינים אישיים, רכושיים או רפואיים (סעיפים 32א–32לג):** בגיר כשיר (גיל **18** ומעלה) חותם בפני **עורך דין שעבר הכשרה ייעודית** של האפוטרופוס הכללי ואין לו עניין אישי במסמך. עורך הדין העורך וכן נותני שירות רפואי, סיעודי, סוציאלי, שיקומי או מגורים בתשלום (למעט קרוב משפחה לעניין מגורים) אינם יכולים להתמנות כמיופי כוח. **הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לתוקף** (סעיף **32יז(א)**), נעשית ללא אגרה, והאפוטרופוס הכללי שולח לממנה תזכורות **אחת ל־3 שנים** עד לכניסה לתוקף.
+- **ייפוי כוח רפואי בלבד (טופס ד׳, סעיפים 32טו, 32יז(ב)):** ניתן לערוך אותו בפני **עורך דין** (גם ללא הכשרה מיוחדת), **רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/ות מוסמכים** — די באיש מקצוע מוסמך אחד בצירוף חתימת הסכמת מיופה הכוח. אם לא הופקד אצל האפוטרופוס הכללי, תוקפו **שנה אחת** (ואם נכנס לתוקף במהלכה — ממשיך לעמוד בתוקפו).
+- **החרגות וגבולות סמכות:** ייפוי כוח מתמשך **אינו חל על החלטות לפי חוק החולה הנוטה למות** (נדרש טופס נפרד לפי החוק, סעיף **32ו(ב)(5)**). הסכמה לאשפוז או טיפול פסיכיאטרי **בניגוד להתנגדות הממנה בשעת המעשה** תקפה רק אם המסמך נחתם במפורש גם **בפני פסיכיאטר** שהסביר את המשמעות (ומוגבלת ל־**48 שעות** אשפוז, סעיף **32ו(ג)(2)**). בעניין **אישי או רפואי מהותי**, מיופה הכוח לא יפעל בניגוד לרצון הממנה אם הוא מתנגד לכך בשעת המעשה (סעיף **32ט(ה)**). כאשר מונו כמה מיופי כוח, הם פועלים יחד כברירת מחדל אלא אם נקבע במפורש שיפעלו יחד ולחוד.
+- **כניסה לתוקף רגילה (סעיף 32יט) והפעלה דחופה בביה״ח (הנחיה משותפת 7.8.2023):** ייפוי הכוח נכנס לתוקף כשהממנה חדל ״להבין בדבר״ — כברירת מחדל על בסיס חוות דעת מומחה אלא אם הממנה קבע דרך אחרת, ו**לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח**. קודם פונים למטופל עצמו: אם הוא מבין ומסוגל להסכים — הוא מחליט גם כשקיים ייפוי כוח. אישור כניסה לתוקף מהאפוטרופוס הכללי מתקבל לרוב בתוך **3 ימי עסקים**. במקרים **דחופים וחריגים** שבהם הטיפול אינו סובל דיחוי והרופאים מתרשמים שהמטופל אינו כשיר וההפעלה תואמת את רצונו, מותר להסתמך זמנית על הצגת ייפוי הכוח ו**התחייבות בכתב של מיופה הכוח** (או כל מיופי הכוח הפועלים יחד) להשלים את ההפעלה בהקדם; מתעדים עותק והתחייבות בתיק, ולאחר **5 ימים** מצרפים את אישור האפוטרופוס הכללי או מתעדים הסבר לעיכוב.
+
+### מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006)
+
+- **מקבל החלטות זמני לעניינים רפואיים (חוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024):** חלופה מהירה למינוי אפוטרופוס בבית המשפט ל**פעולה רפואית דחופה** (לא במחלקה או אשפוז פסיכיאטרי, ובנפרד ממצב חירום לפי סעיף **15(3)**) בבגיר שאינו יכול לתת הסכמה מדעת גם לאחר הנגשה, ואין לו אפוטרופוס רפואי או ייפוי כוח פעיל. **רופא מומחה** במוסד קובע דחיפות וחוסר כשירות; **עו״ס המוסד** מוודא היעדר כלי פעיל, מחתים על הצהרה (נספח א׳) ומקבל אישור בכתב (נספח ב׳) מ**מנהל המוסד או מוסמך מטעמו** (ובקופת חולים — הרופא המחוזי או מוסמך). אם הופקד ייפוי כוח מתמשך שטרם אושרה הפעלתו או מסמך הנחיות מקדימות לאפוטרופוס (סעיף **35א**), האישור הזמני ניתן לאדם שצוין בהם; אחרת חל **מדרג המשפחה בחוק**: **בן/בת זוג**, אחריו **ילד בגיר**, אחריו **הורה** ואחריו **אח/ות בגיר/ה** (בני המשפחה יכולים להסכים על שינוי המדרג או על פעולה יחד / יחד ולחוד; בהיעדר הסכמה פונים לבית המשפט). האישור תקף ל־**6 חודשים** באשפוז ובקהילה, בתנאי ש**בודקים מחדש כשירות לפני כל טיפול** ולפני שחרור; הוא פוקע אוטומטית עם פנייה לבית המשפט, מינוי אפוטרופוס או הפעלת ייפוי כוח, ואינו חל על חוק החולה הנוטה למות (סעיף **57**).
+- **אפוטרופוס באשפוז ממושך (חוזר מינהל הרפואה 10/2006):** עוסק במקרים שאינם דחופים (עדיפות לקרוב משפחה מסור על פני תאגיד אפוטרופסות). **חמישה תחומי מומחיות** מוסמכים להפיק תעודת רופא מומחה (נספח 1, סעיף **9.3.1**): **גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה ורפואה פנימית** (עדיף מומחה בתחום הרלוונטי המכיר את המטופל). התעודה (סעיף **9.3.2**) נכתבת בעברית פשוטה וברורה לכלל הקוראים וכוללת אבחנה בעברית ובאנגלית, תולדות המחלה ומהלך הבדיקה, מצב קוגניטיבי והתנהגותי (ריכוז, התמצאות בזמן ובמקום), מידת הדחיפות והסיכון בעיכוב, מידת התובנה, תקופת מינוי מומלצת וסיכום, בצירוף דו״ח סוציאלי (או תסקיר פקיד סעד לסדרי דין למינוי קבוע), הסכמות בכתב ותצהיר.
+
+שאלות בחינה מקושרות: [דצמבר 2021 שאלה 3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65) · [יוני 2025 שאלה 91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790) · [יוני 2026 שאלה 46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc) · [יוני 2026 שאלה 89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
 
 ### לפני שמבקשים למנות אפוטרופוס
 
@@ -45,7 +107,32 @@ Study summary of Chapter 26; the book and the full chapter are the reference.
 
 החמרת דמנציה מחייבת לשוב ולבדוק את היכולת בתחום הנדון. כשהאח מתקשה להחליט לבדו יש מקום לתמיכה. אם גם עזרה אינה מאפשרת החלטה, אין להרחיב את הצו בעל פה. התומך מודיע לבית המשפט על שינוי מהותי בנסיבות המינוי, והצוות מברר מי מוסמך לפעול לעניין הטיפול. [חוק הכשרות, סעיף 67ב(א)–(ה)](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [תקנות קבלת החלטות נתמכת, תקנות 10–12, ק״ת 11262, עמ׳ 2377–2378](https://olaw.org.il/takanot/takanot-11262.pdf).
 
-## Israeli context — נהיגה, דיווח וסודיות
+## חובת הדיווח הרפואי למרב״ד על כשירות נהיגה (פקודת התעבורה סעיף 12ב וחוזר מנכ״ל 6/2023) — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — פקודת התעבורה (סעיפים 12ב, 55א); תקנות התעבורה (תקנה 13(ב)); חוק זכויות החולה (סעיף 20(א)(2)); חוזר מנכ״ל משרד הבריאות מס׳ 6/2023 מיום **17.7.2023** (החליף את חוזרים 35/2009, 61/1998 ו־37/1994); עדכון הטופס מיום **24.8.2023**; טופס הדיווח המעודכן ונספח מידע 12ב.*
+
+### בסיס חוקי, גבירת החובה על סודיות וחובות הרופא והנהג
+
+לפי **סעיף 12ב לפקודת התעבורה**, כל רופא מטפל המאבחן מחלה באדם ש**מלאו לו 16 שנים** וסבור שבנהיגתו הוא עלול לסכן את עצמו או את זולתו מחמת אותה מחלה, **חייב לדווח** ל**מכון הרפואי לבטיחות בדרכים (מרב״ד)** (״הרופא המוסמך״ לפי סעיף **55א**). חובה חוקית זו **גוברת על חובת הסודיות הרפואית גם ללא הסכמת המטופל** (סעיף **20(א)(2)** לחוק זכויות החולה; חוזר 6/2023 סעיף **4**).
+
+חובות הרופא בעת ההחלטה על דיווח (סעיף **7**): (**1**) **להזהיר את הנהג** בדבר הסכנה שבנהיגתו ולהמליץ על **הפסקת נהיגה עד לבדיקה במרב״ד**; (**2**) להזהיר לגבי תופעות לוואי של תרופות הפוגעות בערנות ולגבי מצבים זמניים עד להתייצבות קלינית; (**3**) **לתעד ברשומה הרפואית** את ההסברים והחשש; ו־(**4**) להבהיר לנהג כי חלה עליו **חובה אישית לפי תקנה 13(ב) לתקנות התעבורה** להודיע מיד ב**מכתב רשום לרשות הרישוי** על מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה. **הדיווח עצמו אינו פוסל מיד את רישיון הנהיגה** (סעיפים **5, 7.4–7.5**): המרב״ד עורך הערכה רפואית, פסיכולוגית, פסיכיאטרית או נרקולוגית וממליץ לרשות הרישוי על המשך נהיגה, הגבלות, אביזרי התאמה, שלילה מלאה או חלקית לפי דרגת רישיון, או התליה מיידית בסיכון מיידי. דרגות הרישיון (נספח 12ב): **A** דו־גלגלי, **B** רכב פרטי, **C ו־E** רכב מסחרי ומשא, **D** רכב ציבורי והסעת נוסעים (**C ו־D** הם רישיונות מקצועיים).
+
+### מצבים כרוניים והתוויות דיווח מול מצבים חדים או זמניים שאינם מחייבים דיווח
+
+חוזר **6/2023** חוקק לצמצום דיווחי־יתר ומחייב **שיקול דעת רפואי פרטני** בהתאם לחומרה, פרוגנוזה, מנגנוני פיצוי, עיסוק ודרגת הרישיון (סעיפים **1, 8–11**):
+- **מדווחים רק על מצבים כרוניים או קבועים** שגורמים בפועל לפגיעה תפקודית או קוגניטיבית או לסיכון ממשי ל**אובדן שליטה פתאומי (sudden incapacitation)** כגון עילפון, היפוגליקמיה, סחרחורת, פרכוס או הפרעת קצב חמורה (סעיפים **8, 11**). **עצם האבחנה בשלב התחלתי ללא הגבלה תפקודית אינה התוויה לדיווח** (למשל טרשת נפוצה או מחלת ניוון שרירים בתחילתן עם תפקוד שמור, סעיף **11**).
+- **אין לדווח על מצבים חדים או זמניים** (סעיף **9**) — אלא להזהיר להימנע מנהיגה עד להתייצבות ולתעד במכתב הסיכום. דוגמאות שאינן מצריכות דיווח: (**1**) תחילת נטילת תרופה עם ישנוניות חולפת עד הסתגלות (כגון תחילת טיפול בפרגבלין); (**2**) הפרעת קצב שאינה חמורה עם השפעה קצרת־טווח עד טיפול דפיניטיבי והחלמה; (**3**) אירוע לבבי עם פרוגנוזה טובה וחזרה מהירה לתפקוד בסיסי; ו־(**4**) **עילפון ואזו־וגאלי טיפוסי בבעלי רישיון רכב פרטי (דרגה B) בלבד**.
+
+**מצבים שכיחים המחייבים דיווח (נספח א׳ וטופס הדיווח המעודכן):**
+- **עצבים ושריר־שלד:** **ליקוי קוגניטיבי משמעותי או דמנציה** הפוגעים בהתמצאות או בשיפוט (במיוחד בנהגי רכב מסחרי ומשאיות) או מצב בלבולי מתמשך עם סיכון להחמרה; **אפילפסיה או פרכוס** (**חובה לפרט תאריך פרכוס אחרון, אטיולוגיה משוערת וטיפול נוכחי**, סעיף **13**); סחרחורות, חוסר שיווי משקל או אובדן הכרה; פגיעה מוחית, שדרתית או פריפרית עם חסר קבוע (שבץ, גידול, חבלת ראש קשה או הידרוצפלוס עם שיתוק או חולשה, אטקסיה, האטת תגובה, נגלקט, פגיעה בשדה הראייה או בפרופריוצפסיה); מחלות מתקדמות (מחלת הנטינגטון או כוריאה, טרשת נפוצה מתקדמת, ALS, מחלת פרקינסון מתקדמת או מלווה בירידה קוגניטיבית, SMA ונוירופתיה קשה כגון CIDP או GBS קשה); וליקויים אורתופדיים או מוטוריים קבועים המונעים תפעול תקין של ההגה או הדוושות (קטיעה, קישיון, **צניחת כף רגל ימין [Rt. Foot drop]**, הגבלת תנועה בראש, בצוואר או בגפיים, או הגבלה באחיזת ההגה).
+- **נשימה ושינה:** **אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה** (להבדיל מחמצן לילי בלבד, שבו מבררים את המצב בזמן נהיגה); ישנוניות יתר יומית לא מאוזנת; **דום נשימה בשינה חמור (AHI מעל 30) או בינוני־קשה** שאינו מאוזן (למשל ללא CPAP) או מלווה בישנוניות יומית.
+- **לבבי, מטבולי, ראייה ונפשי:** הפרעת קצב חמורה לא מאוזנת; אי־ספיקת לב מתקדמת (**NYHA III–IV**, בציון LVEF ו־NYHA); **היפוגליקמיה סימפטומטית ללא מודעות לסימניה**; מחלה סרטנית הפוגעת בשיפוט או בתפקוד הכללי; פגיעה בחדות או בשדה הראייה שאינה ניתנת לתיקון; הפרעה נפשית אקטיבית הפוגעת בשיפוט או פסיכוזה, דיכאון מז׳ורי או ניסיון אובדני, שימוש לרעה בתרופות פסיכואקטיביות, שתייה מופרזת של אלכוהול המסכנת נהיגה, או שימוש לרעה בסמים (בנהג פרטי — למעט קנאביס רפואי לפי הטופס).
+
+### אופן הגשת הדיווח וחידוש רישיון בגיל המבוגר
+
+חובה למלא את **כל הפרטים** (פרטי הרופא והנבדק, ממצאי בדיקה וסיכום בירור) — דיווח חסר מוחזר ללא בחינה (סעיף **13** וטופס הדיווח). הדיווח מוגש ב**טופס האלקטרוני בפורטל המרב״ד** (`https://go.gov.il/marvad12b`, שהחליף את נספח א׳ המודפס בעדכון **24.8.2023**) או בדוא״ל מאובטח (`reports_marvad@moh.gov.il`) (סעיף **14**). בחידוש רישיון נהיגה בגיל המבוגר מפעילים את אותם עקרונות ושיקול דעת של סעיף **12ב** (סעיף **15**).
+
+שאלות בחינה מקושרות: [יוני 2023 שאלה 91](?chapter=bank&q=mcq-892e75ca458f60b67b249129) · [יוני 2026 שאלה 85](?chapter=bank&q=mcq-b057a2ce63d661c48b469edf)
 
 ### נהג ממשיך לנהוג למרות פגיעה בשיפוט
 
@@ -62,43 +149,3 @@ Study summary of Chapter 26; the book and the full chapter are the reference.
 שימוש קבוע בחמצן בשל פיברוזיס ריאתי מתאים לקריטריון של אי־ספיקה נשימתית הדורשת חמצן בזמן נהיגה. אם החמצן ניתן רק בלילה, יש לברר את המצב בפועל בזמן הנהיגה. פרפור עליות שנתגלה סביב ניתוח מחייב בירור יציבות ותסמינים. ישנוניות בתחילת טיפול בפרגבלין מחייבת אזהרה מפני נהיגה כל עוד היא קיימת והערכה מחודשת. צניחת כף רגל מחייבת בדיקת הרכב, הצד הפגוע והיכולת לתפעל את הדוושות. אם נותר ליקוי קבוע או נדרש אביזר התאמה, שוקלים דיווח על פי הסיכון.
 
 בדיווח על אפילפסיה מציינים במפורש את תאריך הפרכוס האחרון ואת הטיפול הנוכחי. כך המרב״ד יכול לשקול יציבות וסיכון לאובדן שליטה, גם כשבדיקת הנהג בין אירועים תקינה. ב־24.08.2023 בוטל הטופס שצורף כנספח א׳ לחוזר. העדכון מפנה לטופס שבפורטל המרב״ד. [חוזר 6/2023, סעיפים 7–13, עמ׳ 3–5](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf) · [עדכון הטופס, 24.08.2023](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf) · [טופס הדיווח המעודכן, תחומי נשימה ועצבים](https://www.gov.il/he/service/medical-fitness-reports-for-drivers).
-
-## Applying the chapter at the bedside
-
-**A fall with injury does not by itself prove malpractice.** A civil claimant must show a professional duty, a departure from the applicable standard, compensable injury and a causal connection. An unexpected outcome may occur despite reasonable care. Conversely, failing to meet the standard does not prove that the particular loss was caused by that failure. Compensatory damages address economic and noneconomic loss. Punitive damages are awarded only in very rare circumstances for reckless or malicious conduct and are ordinarily not covered by liability insurance (pp. 362–363, Table 26-1).
-
-**What would reasonable care have required?** Professional custom, expert testimony, contemporary evidence, regulatory requirements, accreditation standards and clinical practice guidelines may inform the court. Common practice can fall below an objectively reasonable standard. A validated guideline can support either side of a case. A patient-specific reason for departing from it belongs in the record.
-
-**Valid consent is a conversation.** Explain the problem, expected benefits, reasonably foreseeable risks, alternatives, risks and benefits of refusal, cost implications and level of uncertainty (pp. 364–365, Table 26-3). Elicit questions, check that the person understands, and document voluntary agreement or refusal. Jurisdictions differ in whether professional disclosure custom or what a reasonable patient would need to know determines adequate disclosure. On p365, implied consent is shown by a patient’s demonstrative actions, such as voluntarily submitting to a routine, noninvasive, non-risky intervention. If the patient lacks capacity, seek the authorized surrogate. For intrusive or significantly risky interventions, express consent (spoken or written) is appropriate, and a separate signed form in addition to a progress note should be considered (p365).
-
-**A choice others dislike can still be valid.** Ask the patient to express a choice, explain the reasons, distinguish facts from false assumptions, and describe what the alternatives would mean personally. Tailor the discussion to the actual decision and choose a lucid time when capacity fluctuates. If the patient cannot decide, identify an authorized surrogate and keep the patient involved to the extent possible (pp. 365–366, Table 26-4). For the Israeli rules, see [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker — §§14א–14ב](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07), [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10), and [guardianship in long-term hospitalization — MoH circular 10/2006](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06).
-
-**A proxy, instructions and orders serve different purposes.** A living will describes preferences that can guide the agent. An agent uses the patient's known values to judge what the patient would choose. The book calls this substituted judgment the modern approach whenever realistically feasible, replacing the older best-interests view. Discuss goals in advance, document them and revisit them as illness changes. For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
-
-**Privacy and safety can create competing duties.** Identify the recipient, purpose and legal basis before sharing information. Sharing relevant information within a care team also supports continuity. Patient waivers also release information to payers, quality auditors and health care surrogates authorized to make decisions (pp. 367–368, Table 26-5). For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12) and [driver health-reporting obligation — MoH circular 6/2023](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
-
-## Summary
-
-**Malpractice & standard of care**
-- A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362–363).
-
-**Valid decisions & capacity**
-- Valid medical decisions require voluntariness, adequate information and decision-making capacity (p364).
-- Explain the intervention, risks, benefits, alternatives and refusal; consent is a process, not merely a signed form (p364–365).
-- Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question not covered in this chapter.
-- Capacity is functional and decision-specific, may fluctuate, and may improve with support or a better setting (p365–366).
-- Incapacity does not remove the consent obligation: work with an appropriate surrogate (p365).
-
-**Plan before incapacity**
-- A durable health-care power of attorney names an agent; a living will records treatment instructions (p366).
-
-## Exam questions
-
-Six past questions link to this chapter through Israeli statutes and Ministry instructions, with no direct Hazzard citation.
-
-- [December 2021 Q3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65)
-- [June 2023 Q91](?chapter=bank&q=mcq-892e75ca458f60b67b249129)
-- [June 2025 Q91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790)
-- [June 2026 Q46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc)
-- [June 2026 Q85](?chapter=bank&q=mcq-b057a2ce63d661c48b469edf)
-- [June 2026 Q89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)

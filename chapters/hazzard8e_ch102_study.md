@@ -3,25 +3,25 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 # Chapter 102 Study: Back Pain and Spinal Stenosis
 
 ## Epidemiology & classification
-- Prevalence of back pain in older adults ranges **27% to 86%** depending on population/criteria; Israeli cohort: **44%** of 70-year-olds, **58%** of 77-year-olds; Framingham (ages 68–100): **22%** reported back pain on most days (p1629).
-- Second most common reason for a physician visit; annual all-cause costs related to back pain exceed **$350 billion** (p1629).
-- Classification: acute **< 4 weeks**, subacute **4–12 weeks**, chronic **> 3 months** (some definitions **> 6 months**); back pain is typically recurrent/episodic, not constant (p1630).
-- Recurrence risk factors: female sex, depressive symptoms, **two or more** chronic conditions, self-reported arthritis (p1629).
+- Back pain prevalence in older adults ranges from **27% to 86%** depending on the population and diagnostic criteria; in an Israeli cohort, **44%** of 70-year-olds and **58%** of 77-year-olds reported back pain, and in the Framingham cohort (ages **68 to 100**), **22%** reported back pain on most days (p1629).
+- Back pain is the second most common reason for a physician visit, and annual all-cause medical costs related to back pain exceed **$350 billion** (p1629).
+- Back pain is classified as acute (**fewer than 4 weeks**), subacute (**4 to 12 weeks**), or chronic (**more than 3 months**, or **more than 6 months** under some definitions), although it is typically recurrent and episodic rather than constant (p1630).
+- Risk factors for recurrent episodes include female sex, depressive symptoms, **two or more** chronic conditions, and self-reported arthritis (p1629).
 
-## Red-flag / systemic causes (must exclude before calling it "nonspecific")
-- **Tumor**: gradual, progressive, nonpositional pain, worse at night, lasting **> 4 weeks**, with systemic/constitutional symptoms (p1630–1631).
-- **Infection**: can mimic mechanical disc disease; fever **can be absent** in older adults; risk factors include prosthetic valves, indwelling catheters, IV drug use; if osteomyelitis/discitis found, image the **entire neural axis** (cervical, thoracic, lumbar MRI with/without contrast) to rule out noncontiguous infection (p1631).
-- **Vertebral compression fracture (VCF)**: most common osteoporotic fracture type; only **30% to 40%** of all VCFs are symptomatic; pain typically resolves in **4–6 weeks**; **> 20%** of patients with a fracture sustain another fracture within **5 years** (Table 102-2, p1631).
-- **Osteoporotic sacral (insufficiency) fracture**: usually older women; sacral pressure very painful; **~50%** have a preceding fall; pain resolves spontaneously in **4–6 weeks** (p1631).
-- **Sciatica**: pain radiating down one leg below the gluteal fold; in younger adults **50%** have full resolution within **6 weeks**, and abrupt-onset sciatica in older adults has a similarly good natural history; sciatica arising as part of the lumbar spinal stenosis syndrome (gradual progression, shorter and shorter periods of standing/walking) may have a more prolonged, persistent course (p1632).
+## Red-flag and systemic causes (must exclude before calling it "nonspecific")
+- **Tumor:** typically causes gradual, progressive, nonpositional pain that worsens at night, lasts **more than 4 weeks**, and is accompanied by systemic or constitutional symptoms (pp1630–1631).
+- **Infection:** spinal osteomyelitis or discitis can mimic mechanical disc disease, and fever **can be absent** in older adults. Risk factors include prosthetic heart valves, indwelling venous catheters, and intravenous drug use. Once osteomyelitis or discitis is discovered, image the **entire neural axis** (cervical, thoracic, and lumbar MRI with and without contrast) to rule out noncontiguous infection (p1631).
+- **Vertebral compression fracture (VCF):** the most common osteoporotic fracture type, although only **30% to 40%** are symptomatic. Pain typically resolves in **4 to 6 weeks** (though patient counseling on p1638 notes improvement can take several months), and **more than 20%** of patients sustain another fracture within **5 years** (Table 102-2, p1631). Neurologic deficits are rare in uncomplicated osteoporotic VCFs; new dermatomal sensory loss, focal weakness, or clonus suggests retropulsed bone fragments and requires urgent MRI or CT plus urgent spine-surgeon consultation (pp1631, 1635).
+- **Osteoporotic sacral (insufficiency) fracture:** usually affects older women and causes marked tenderness on direct sacral pressure. Approximately **50%** have a preceding fall, and pain usually resolves spontaneously in **4 to 6 weeks** (p1631).
+- **Sciatica:** pain radiating down one leg below the gluteal fold. In younger adults **50%** achieve full resolution within **6 weeks**, and abrupt-onset sciatica in older adults shares a similarly favorable natural history, whereas sciatica developing gradually as part of lumbar spinal stenosis (with progressively shorter standing and walking tolerance) may follow a more prolonged, persistent course (p1632).
 
 ## Lumbar spinal stenosis
 
 <span data-exam-page="1632"></span>
 
-- Congenital stenosis (short pedicles) presents in the **30s–50s**; acquired stenosis is more common, typically **≥ 50 years** (p1632).
-- Most common level: **L4-L5**, followed by **L3-L4** and **L5-S1**; lateral recess stenosis at L4-L5 most often causes an **L5 radiculopathy** (p1632).
-- Classic pattern: symptoms **worse with extension** (standing, walking, downhill) and **relieved with flexion** (sitting, bending forward, leaning on a cart — "shopping cart sign") (Table 102-3, p1632).
+- Congenital stenosis (shortened pedicles) presents in the **30s to 50s**, whereas acquired stenosis is more common and typically presents at age **50 years or older** (p1632).
+- The most common stenotic level is **L4–L5**, followed by **L3–L4** and **L5–S1**; lateral recess stenosis at L4–L5 most often compresses the **L5 nerve root** (p1632).
+- Classic dynamic pattern (Table 102-3, p1632): symptoms are **worse with lumbar extension** (standing, walking, walking downhill, prone lying), which bulges the disc and infolds the ligamentum flavum to narrow the canal, and **relieved with lumbar flexion** (sitting, bending forward, leaning on a walker or grocery cart—"shopping cart sign"), which increases canal volume. Severe bowel or bladder deficits are uncommon and usually accompany perianal sensory loss and high postvoid residual volumes (pp1632–1633).
 - Sciatic-type leg pain on walking is also part of the classic picture, but it may be **incomplete** (eg, calf pain — "pseudoclaudication") (Table 102-3, p1632).
 - The canal, lateral recess and foraminal narrowing is often caused by spondylosis or degenerative arthritis affecting the spine, and has clinical significance only if the typical history of lumbar spinal stenosis is present (p1632).
 - Neurogenic claudication: patients report lower extremity **heaviness, numbness, cramping, burning**, and infrequently weakness; both legs are typically involved, and symptoms rarely follow a dermatomal distribution (p1632).
@@ -32,8 +32,8 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 
 ## Mechanical low back pain (LBP) & DISH (diffuse idiopathic skeletal hyperostosis)
 - A good deal of back pain in younger individuals is probably caused by displacement of the outer annulus fibrosis or inner nucleus pulposus; **herniation of the nucleus pulposus is less common beyond age 55** as the nucleus loses water content (p1633).
-- Mechanical LBP: intermittent, sharp, comes on/subsides rapidly, worse going from supine to sitting or with bending; weakness of L4, L5, S1-innervated muscles (Table 102-4, p1633).
-- Diffuse idiopathic skeletal hyperostosis (DISH): flowing calcification along **≥ 4 contiguous vertebral bodies**, preserved disc height, no apophyseal ankylosis — often mislabeled as disc degeneration/osteoarthritis; **no therapy needed** (p1633, p1639).
+- Mechanical low back pain is intermittent and sharp, starts and subsides rapidly, worsens when moving from supine to sitting or bending, and is accompanied by subtle weakness of L4-, L5-, and S1-innervated muscles (Table 102-4, p1633).
+- Diffuse idiopathic skeletal hyperostosis (DISH) is defined radiographically by flowing calcification along **at least 4 contiguous vertebral bodies** with preserved disc height and no apophyseal joint ankylosis. It is often mislabeled as disc degeneration or osteoarthritis and requires **no therapy** (p1633, p1639).
 
 ## Evaluation
 
@@ -41,30 +41,30 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 
 - History clues (Table 102-5, p1634): **abrupt onset** suggests intervertebral disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain; an **insidious onset with a progressive, nonpositional course** suggests tumor, infection, nonspinal visceral pain, degenerative disc disease or osteoarthritis. Positional pain on lying-to-sitting or bending suggests mechanical low back pain; pain on standing and walking, relieved with sitting, suggests lumbar spinal stenosis; nonpositional pain suggests tumor or infection.
 - Severe pain in any position, aggravated even by rolling over in bed and coming on abruptly, suggests a vertebral compression fracture. Pain worse going from sitting to standing, with a limp or radiation to the groin, indicates possible hip disease (p1634).
-- Passive hip ROM (range of motion) benchmarks: **40°** abduction before the pelvis tilts, **> 100°** flexion, **50°–60°** external rotation, **20°** internal rotation (p1634).
-- L4/L5 tested via hip abduction (gluteus medius), foot dorsiflexion (tibialis anterior), and great toe extension (extensor hallucis longus); L5/S1 tested via hip extension and foot eversion (p1634–1635; Figures 102-2 and 102-3).
+- Passive hip range-of-motion benchmarks are **40 degrees** of abduction before the pelvis tilts, **more than 100 degrees** of flexion, **50 to 60 degrees** of external rotation, and **20 degrees** of internal rotation (p1634).
+- L4–L5 motor strength is tested via hip abduction (gluteus medius), foot dorsiflexion (tibialis anterior), and great toe extension (extensor hallucis longus), while L5–S1 is tested via hip extension (gluteus maximus) and foot eversion (pp1634–1635; Figures 102-2 and 102-3).
 
 <span data-exam-page="1636"></span>
 
-- Imaging red flags (Table 102-7, American College of Radiology, p1636): age **> 70**, recent significant trauma (or milder trauma if age **> 50**), unexplained weight loss/fever, immunosuppression (eg, diabetes), history of cancer, osteoporosis/prolonged glucocorticoid use, progressive/disabling focal neurologic deficits, symptom duration **> 6 weeks**, IV drug use.
-- Imaging is a poor discriminator alone: in asymptomatic patients without back pain, only **36%** of lumbar MRIs read as normal — **52%** showed a disc bulge, **27%** a disc protrusion; in a separate asymptomatic cohort **> 60** years old, **36%** had a herniated nucleus pulposus, **21%** spinal stenosis, **93%** degenerative disc disease (p1636).
-- Classic epidemiology: Kellgren & Lawrence found disc degeneration in **89%** of men and **57%** of women aged 55–64 (p1636).
+- American College of Radiology imaging red flags for systemic disease (Table 102-7, p1636) are age **older than 70 years**, recent significant trauma (or milder trauma if **older than 50 years**), unexplained weight loss or fever, immunosuppression (such as diabetes mellitus), history of cancer, osteoporosis or prolonged glucocorticoid use, progressive or disabling focal neurologic deficits, symptom duration **longer than 6 weeks**, and intravenous drug use.
+- Imaging is a poor standalone discriminator (p1636): among asymptomatic adults without back pain, only **36%** of lumbar MRIs were normal, while **52%** showed a disc bulge and **27%** a disc protrusion. In a separate asymptomatic cohort **older than 60 years**, **36%** had a herniated nucleus pulposus, **21%** had spinal stenosis, and **93%** had degenerative disc disease; in a study of **198** pain-free veterans, **100%** of those older than **65 years** had disc degeneration and desiccation.
+- In the classic Leigh, England epidemiologic study, disc degeneration was present in **89%** of men and **57%** of women aged **55 to 64 years** (p1636).
 
 ## Management
-- Etiology-specific: tumor/infection therapy is straightforward, albeit often difficult; management of VCF, lumbar stenosis, and mechanical LBP is less clear (p1638).
-- VCF: activity modification, analgesics (acetaminophen, NSAIDs, mild opioids, tramadol); calcitonin (**2- to 4-week** course) gives some additional analgesia in the acute stage; complete bed rest not recommended; avoid long-term bracing (p1638).
+- Combine multimodal nonpharmacologic and rehabilitative care (physical and occupational therapy, cognitive behavioral therapy for chronic pain, acupuncture, mindfulness, exercise, tai chi, or yoga) with targeted pharmacotherapy (p1637). Tumor and infection therapy is conceptually straightforward though often challenging, whereas optimal management of vertebral compression fracture, lumbar stenosis, and mechanical low back pain is less clear (p1638).
+- For acute vertebral compression fractures, use activity modification and analgesics (acetaminophen, NSAIDs, mild opioids, or tramadol), and consider a **2- to 4-week** course of calcitonin for additional acute analgesia; complete bed rest is not recommended, and long-term bracing should be avoided (p1638).
 
 > Current practice (not the book): Assess renal, bleeding, cardiovascular and fall risks before prescribing analgesia for an older patient with a new vertebral fracture. The WHO chronic primary low-back-pain guideline discourages routine opioids for chronic primary pain; its recommendations are not an acute fracture regimen. [WHO guideline for chronic primary low back pain, 2023](https://www.who.int/publications/i/item/9789240081789).
-- Vertebral augmentation (vertebroplasty/kyphoplasty): evidence is low quality; one nonrandomized kyphoplasty study (pain > 1 year) of **40** treated vs **20** control patients showed fewer new fractures and better pain scores at **1 year**; reserve for persistent severe pain despite conservative therapy (p1638).
+- Evidence for vertebral augmentation (vertebroplasty or kyphoplasty) is low quality: in one nonrandomized kyphoplasty study of patients with pain lasting **more than 1 year**, **40** treated patients had fewer new fractures and better pain scores at **1 year** than **20** control patients; most experts reserve augmentation for persistent severe pain despite conservative therapy (p1638).
 
 > Current practice (not the book): Sham-controlled trials do not support routine vertebroplasty for osteoporotic compression fractures. Evidence for kyphoplasty against sham is more limited. Reassess analgesia, function and the diagnosis when pain persists. [ASBMR vertebral augmentation Task Force, 2019](https://pubmed.ncbi.nlm.nih.gov/30677181/).
-- Lumbar spinal stenosis: conservative therapy first (PT, analgesics, ± epidural steroid injection); a **400**-patient RCT found **minimal/no short-term benefit** of epidural steroids plus lidocaine over lidocaine alone; SPORT (Spine Patient Outcomes Research Trial) trial (younger patients, average age in the 40s) showed surgical benefit from 3 months sustained to **2 years**, but by **8-year** follow-up **52%** of the nonoperative arm had crossed over to surgery (p1639).
+- For lumbar spinal stenosis, begin with conservative therapy (physical therapy, analgesics, and possibly epidural steroid injection); however, a **400**-patient randomized trial found **minimal or no short-term benefit** from epidural glucocorticoids plus lidocaine compared with lidocaine alone (p1639). In the Spine Patient Outcomes Research Trial (SPORT; described in the text as younger patients with an average age in the 40s), surgical decompression outperformed nonoperative care from **3 months** through **2 years**, although **52%** of the nonoperative arm had crossed over to surgery by **8 years** (p1639).
 
 > Current practice (not the book): The chapter gives the SPORT participants’ average age as the 40s [sic]. In the lumbar stenosis study, mean baseline age was 65.5 years in the randomized cohort and 63.9 in the observational cohort. Crossover complicates interpretation of the long-term treatment comparison. [Lurie et al., SPORT, Table 1, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4288009/).
-- Surgical complication rates for lumbar decompression: **1.8% to 18%** (wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, nonunion) (p1639).
-- Mechanical LBP: isometric abdominal strengthening, back protection maneuvers, lumbar sacral corsets (avoid prolonged use — disuse/deconditioning); spinal fusion reserved for intractable severe LBP with radiographic progressive deformity, dynamic instability, or pars interarticularis defects (p1639).
-- DISH needs no therapy; sacral insufficiency fracture pain resolves in 4–6 weeks with analgesics, and antiresorptive therapy should be started to prevent future fractures; sciatica usually improves without therapy — surgery only if it persists despite conservative trials (p1639–1640).
-- Prevention/risk factors for disabling back pain: female sex, multiple comorbidities (including arthritis), depressive symptoms, poor grip strength (marker of global weakness), hip weakness, obesity (p1640).
+- Complication rates for lumbar decompressive surgery range from **1.8% to 18%** and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).
+- Mechanical low back pain is managed with isometric abdominal strengthening, back-protection maneuvers, and short-term lumbar sacral corsets (avoiding prolonged bracing to prevent disuse and deconditioning); spinal fusion is reserved for intractable severe pain with radiographic progressive deformity, dynamic instability, or pars interarticularis defects (p1639).
+- DISH requires no therapy; osteoporotic sacral insufficiency fracture pain resolves in **4 to 6 weeks** with analgesics alongside antiresorptive therapy for secondary fracture prevention; and spontaneous sciatica usually improves without therapy, reserving surgery for symptoms persisting despite conservative trials (pp1639–1640).
+- Risk factors for disabling back pain include female sex, multiple comorbidities (including arthritis), depressive symptoms, poor grip strength (a marker of global weakness), hip weakness, and obesity (p1640). Building a strong therapeutic alliance rests on **5** core elements: setting realistic expectations, physician availability during flares, mutual tenacity and commitment, mutual respect, and reciprocal warmth (pp1640–1641).
 
 ## Recall
 
@@ -72,7 +72,7 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 
 <details data-recall-key="102s:recall-3"><summary>Answer</summary>
 
-Persistent low back/groin/buttock pain with marked tenderness on sacral pressure; about 50% of patients had a preceding fall (p1631).
+Persistent low back, groin, or buttock pain with marked tenderness on direct sacral pressure suggests an osteoporotic sacral insufficiency fracture; about 50% of patients had a preceding fall (p1631).
 
 </details>
 
@@ -80,7 +80,7 @@ Persistent low back/groin/buttock pain with marked tenderness on sacral pressure
 
 <details data-recall-key="102s:recall-5"><summary>Answer</summary>
 
-L4-L5 most common (followed by L3-L4 and L5-S1); lateral recess stenosis there most often causes an L5 radiculopathy (p1632).
+L4–L5 is the most common level (followed by L3–L4 and L5–S1), and lateral recess stenosis at L4–L5 most often causes an L5 radiculopathy (p1632).
 
 </details>
 
@@ -88,7 +88,7 @@ L4-L5 most common (followed by L3-L4 and L5-S1); lateral recess stenosis there m
 
 <details data-recall-key="102s:recall-6"><summary>Answer</summary>
 
-Extension (standing, walking, walking downhill) worsens symptoms; flexion (sitting, bending forward, leaning on a walker/cart) relieves them — the "shopping cart sign" (p1632).
+Lumbar extension (standing, walking, walking downhill) worsens symptoms, whereas lumbar flexion (sitting, bending forward, or leaning on a walker or cart—"shopping cart sign") relieves them (p1632).
 
 </details>
 
@@ -104,7 +104,7 @@ Beyond age 55, because the nucleus pulposus loses water content with aging (p163
 
 <details data-recall-key="102s:recall-9"><summary>Answer</summary>
 
-Flowing calcification/ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, with relative preservation of disc height and no apophyseal joint ankylosis (p1633).
+DISH is defined by flowing calcification and ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, with relative preservation of intervertebral disc height and no apophyseal joint ankylosis (p1633).
 
 </details>
 
@@ -112,7 +112,7 @@ Flowing calcification/ossification along the anterolateral aspect of at least 4 
 
 <details data-recall-key="102s:recall-10"><summary>Answer</summary>
 
-40 degrees of abduction before the pelvis tilts, more than 100 degrees of flexion, 50–60 degrees of external rotation, and 20 degrees of internal rotation (p1634).
+Normal passive hip range-of-motion benchmarks are 40 degrees of abduction before the pelvis tilts, more than 100 degrees of flexion, 50 to 60 degrees of external rotation, and 20 degrees of internal rotation (p1634).
 
 </details>
 
@@ -120,7 +120,7 @@ Flowing calcification/ossification along the anterolateral aspect of at least 4 
 
 <details data-recall-key="102s:recall-11"><summary>Answer</summary>
 
-Age > 70, recent significant (or milder if age > 50) trauma, unexplained weight loss/fever, immunosuppression (eg, diabetes), history of cancer, osteoporosis/prolonged glucocorticoid use, progressive/disabling focal neurologic deficits, symptom duration > 6 weeks, IV drug use (p1636).
+The Table 102-7 red flags are age older than 70 years, recent significant trauma (or milder trauma if older than 50 years), unexplained weight loss or fever, immunosuppression (such as diabetes), history of cancer, osteoporosis or prolonged glucocorticoid use, progressive or disabling focal neurologic deficits, symptom duration longer than 6 weeks, and intravenous drug use (p1636).
 
 </details>
 
@@ -128,6 +128,6 @@ Age > 70, recent significant (or milder if age > 50) trauma, unexplained weight 
 
 <details data-recall-key="102s:recall-15"><summary>Answer</summary>
 
-1.8% to 18%; complications include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).
+Reported surgical complication rates range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).
 
 </details>

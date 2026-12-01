@@ -537,6 +537,7 @@ window.HazzardMCQ = (() => {
           block.append(icon,content);
         }
       }
+      window.HazzardChapterContent?.wrapInlineCitations?.(box);
       return box.innerHTML;
     };
     // A generic heading is not an answer, but may precede an explicit key.

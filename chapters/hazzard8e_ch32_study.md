@@ -7,14 +7,14 @@ Study summary of Chapter 32; the book and the full chapter are the reference.
 **Examine and prevent**
 - Oral health supports eating, speech, sensation and social interaction; include oral screening in the general assessment (p453-454).
 - Inspect palate, uvula, tongue, cheeks, lips, floor of mouth, gums and teeth with good lighting and retraction (p465).
-- Report infection/abscess promptly; document loose, fractured, decayed or missing teeth and abnormal tissue in dental referrals (p465).
+- Report infection or abscess promptly, and document loose, fractured, decayed, or missing teeth and abnormal tissue in dental referrals (p465).
 - Fluoride, effective brushing and interdental cleaning help prevent caries; adapt brush handles or use electric brushes when disability limits care (p456-457, p466).
 - Periodontitis involves inflammation, infection and loss of the tooth’s attachment apparatus. Destruction may cause bone loss, tooth mobility, pain with eating and tooth loss (p456).
 
 **Dry mouth, senses and mucosa**
-- Salivary hypofunction is not an inevitable consequence of healthy aging. Review medicines, systemic disease and head/neck treatment (p457-458).
+- Salivary hypofunction is not an inevitable consequence of healthy aging. Review medicines, systemic disease, and head and neck treatment (p457–458).
 - Address causative medicines where possible; consider dose modification, alternatives, sugar-free stimulation and saliva substitutes (p458).
-- Pilocarpine **5 mg TID and qhs** or cevimeline **30 mg TID** can help when functional salivary tissue remains (p458).
+- Pilocarpine **5 mg three times daily and at bedtime** or cevimeline **30 mg three times daily** can help when functional salivary tissue remains (p458).
 - Oral moisture can be supported with appropriate sugar-free fluids and gels; keep removable dentures clean and out during sleep (p458).
 - Taste changes in healthy aging are generally modest; medicines and impaired smell can contribute to food complaints (p458-459).
 - Consider malignancy in persistent lesions: biopsy a lesion not healed within **2 to 3 weeks** after removal of suspected causes (p461).
@@ -111,9 +111,9 @@ The priorities in Table 32-7 include freedom from oral pain and infection, safe 
 
 - **Figure 32-1** traces enamel over the crown and cementum over the root, with dentin beneath and the periodontal ligament joining the root to alveolar bone. **Figure 32-2** shows plaque and caries in one patient with dementia and gingival recession in another. Recession exposes the more vulnerable root surface; dementia can make reliable cleaning harder (p455).
 - **Figure 32-3** shows visible gingival and periodontal disease. Inspect the gum line, then assess mobility and attachment; an inflamed-looking margin cannot on its own establish how much supporting bone has been lost (p456).
-- **Table 32-4** separates xerogenic drugs, chemotherapy or head/neck radiotherapy, local gland obstruction, trauma or tumor, and systemic causes including dehydration, diabetes and Sjögren syndrome. **Figure 32-4** shows candidiasis at the lateral tongue; **Figure 32-5** shows a palatal denture scar in a patient with xerostomia. Remove the plate before deciding that all soreness is infectious (p457–459).
-- **Figure 32-7** compares all older respondents with those reporting fair/poor health. The latter more often have untreated decay or fewer than **20 teeth** and report embarrassment, food avoidance or pain. **Figure 32-8** stratifies US dental care and decay by income: below **200% of the federal poverty level**, untreated caries rose from **18% to 25%** between the survey periods; at or above that level it fell from **16% to 14%**. These are group comparisons, not an estimate of treatment benefit (p463–464).
-- **Figure 32-9** separates oral/pharyngeal cancer incidence from death rates by sex and racial or ethnic group in US data for **2013–2018**. Among men, White men had the highest incidence but Black men the highest death rate. The incidence graph alone cannot identify the group most likely to die from the disease (p463, p465).
+- **Table 32-4** separates xerogenic drugs, chemotherapy or head and neck radiotherapy, local gland obstruction, trauma or tumor, and systemic causes including dehydration, diabetes, and Sjögren syndrome. **Figure 32-4** shows candidiasis at the lateral tongue; **Figure 32-5** shows a palatal denture scar in a patient with xerostomia. Remove the plate before deciding that all soreness is infectious (p457–459).
+- **Figure 32-7** compares all older respondents with those reporting fair or poor health. The latter more often have untreated decay or fewer than **20 teeth** and report embarrassment, food avoidance or pain. **Figure 32-8** stratifies US dental care and decay by income: below **200% of the federal poverty level**, untreated caries rose from **18% to 25%** between the survey periods; at or above that level it fell from **16% to 14%**. These are group comparisons, not an estimate of treatment benefit (p463–464).
+- **Figure 32-9** separates oral and pharyngeal cancer incidence from death rates by sex and racial or ethnic group in US data for **2013 to 2018**. Among men, White men had the highest incidence but Black men the highest death rate. The incidence graph alone cannot identify the group most likely to die from the disease (p463, p465).
 
 ## Exam traps
 

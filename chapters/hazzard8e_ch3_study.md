@@ -41,14 +41,6 @@ Resolution requires dying neutrophils to be cleared by macrophages. In the human
 - **COVID-19.** The chapter describes stronger inflammatory responses in severe illness and substantial variation across clinical studies. The original mRNA (messenger RNA) vaccine trials found protection in older participants, with neutralizing antibodies and T-cell responses. Their initial estimates covered the strains and follow-up periods studied (p61–62).
 - **Immune metabolism.** TORC1 (TOR complex 1) integrates nutrient signals that affect protein synthesis. In older volunteers, low-dose inhibition of this pathway improved the antibody response to influenza vaccination. Metformin activates AMP kinase and can inhibit TORC1. Senolytics aim to reduce the burden of senescent cells. The chapter presents these as experimental approaches to immune aging. Genome-wide, single-cell, metabolic and microbiome studies are exploring why older people with similar ages respond differently (p60, p62).
 
-## Israeli context — חיסונים בגיל המבוגר
-
-<div dir="rtl" lang="he">
-<p><strong>שפעת.</strong> משרד הבריאות ממליץ להתחסן מדי שנה. הרכב החיסון מותאם לעונה וההגנה דועכת עם הזמן. ההגנה מתפתחת בתוך כשבועיים, ולכן רצוי להתחסן בתחילת המבצע בקופה, בדרך כלל בספטמבר או באוקטובר. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/flu-vaccine/">משרד הבריאות, חיסון נגד שפעת, 05.11.2026, הסעיף ״המלצות לגבי חיסון נגד מחלת השפעת״</a>.</p>
-<p><strong>שלבקת חוגרת.</strong> שינגריקס ניתן בשתי מנות ומתאים גם למדוכאי חיסון. ההמלצה חלה מעל גיל 50. בסל הבריאות החיסון זמין בהשתתפות עצמית מגיל 65, וכן מגיל 18 למדוכאי חיסון בקבוצות הסיכון. אפשר להתחסן גם לאחר אירוע קודם, לאחר שהנגעים הגלידו. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/">משרד הבריאות, חיסון נגד שלבקת חוגרת, 19.11.2025, הסעיפים ״למה כדאי להתחסן״ ו״חיסון Shingrix נגד שלבקת חוגרת״</a>.</p>
-<p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
-</div>
-
 ## Summary
 
 **Immune aging is not uniform suppression**
@@ -58,8 +50,8 @@ Resolution requires dying neutrophils to be cleared by macrophages. In the human
 - Inflammaging involves raised inflammatory mediators and associations with mortality and age-related illness; associations do not prove that every mediator is a causal treatment target (p47, p50).
 
 **Adaptive immunity**
-- Antigen-receptor rearrangement creates diverse B/T repertoires; antigen selection supports specificity and memory (p52-54, p58).
-- Thymic involution reduces new T-cell output. Fewer naive cells, repertoire contraction and accumulated differentiated/memory cells impair responses to new challenges (p55-57).
+- Antigen-receptor rearrangement creates diverse B-cell and T-cell repertoires, and antigen selection supports specificity and memory (p52–54, p58).
+- Thymic involution reduces new T-cell output. Fewer naive cells, repertoire contraction, and accumulated differentiated and memory cells impair responses to new challenges (p55–57).
 - Human marrow B-cell production appears generally preserved, unlike prominent mouse changes; circulating B-cell numbers, antibody responses and repertoire diversity decline (p58-59).
 
 **Vaccines and investigational approaches in the book**
@@ -73,3 +65,11 @@ Resolution requires dying neutrophils to be cleared by macrophages. In the human
 ## Exam questions
 
 Past-paper questions linked to this chapter appear in the Exam questions tab.
+
+## Israeli context — חיסונים בגיל המבוגר
+
+<div dir="rtl" lang="he">
+<p><strong>שפעת.</strong> משרד הבריאות ממליץ להתחסן מדי שנה. הרכב החיסון מותאם לעונה וההגנה דועכת עם הזמן. ההגנה מתפתחת בתוך כשבועיים, ולכן רצוי להתחסן בתחילת המבצע בקופה, בדרך כלל בספטמבר או באוקטובר. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/flu-vaccine/">משרד הבריאות, חיסון נגד שפעת, 05.11.2026, הסעיף ״המלצות לגבי חיסון נגד מחלת השפעת״</a>.</p>
+<p><strong>שלבקת חוגרת.</strong> שינגריקס ניתן בשתי מנות ומתאים גם למדוכאי חיסון. ההמלצה חלה מעל גיל 50. בסל הבריאות החיסון זמין בהשתתפות עצמית מגיל 65, וכן מגיל 18 למדוכאי חיסון בקבוצות הסיכון. אפשר להתחסן גם לאחר אירוע קודם, לאחר שהנגעים הגלידו. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/">משרד הבריאות, חיסון נגד שלבקת חוגרת, 19.11.2025, הסעיפים ״למה כדאי להתחסן״ ו״חיסון Shingrix נגד שלבקת חוגרת״</a>.</p>
+<p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
+</div>

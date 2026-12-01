@@ -5,11 +5,11 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 ## Summary
 
 **Symptom burden**
-- Multiple nonpain symptoms are common with multimorbidity and may impair function beyond what individual diagnoses predict; screen routinely within geriatric assessment (p1071).
+- More than **90%** of older Americans aged **65 or older** have **two or more** chronic conditions (p1074); multiple nonpain symptoms are common with multimorbidity and may impair function beyond what individual diagnoses predict, so screen routinely within comprehensive geriatric assessment (p1071).
 - A nationally representative study found at least **3** symptoms in **28%** of older adults; higher burden accompanied more falls and reduced physical function (p1071).
 
 **Fatigue assessment**
-- Ask about onset, daily pattern, aggravating/relieving factors and effects on activity and relationships. Review sleep, medications and depression (p1073).
+- Ask about onset, daily pattern, aggravating and relieving factors, and effects on activity and relationships. Review sleep, medications, and depression (p1073).
 - Consider anemia, infection, electrolyte problems, malignancy and other systemic causes; new fatigue can reflect MI or heart failure. Let findings guide investigation (p1073).
 - Fatigability relates perceived fatigue to a defined activity; this can standardize assessment but is harder to use routinely (p1072–1073).
 
@@ -25,7 +25,6 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 - Treat the cause when known, while using a fan, breathing techniques, posture, relaxation, anxiety management and energy conservation (p1074).
 - In hypoxic COPD, long-term oxygen therapy improves quality of life and prolongs survival. Bilevel noninvasive ventilation can also improve quality of life and prolong survival in selected patients with COPD. In a cited trial of nasal cannula–delivered air versus oxygen (median age 65), no difference in dyspnea relief was found when patients were not hypoxic, whereas two studies of hypoxic cancer patients noted more benefit from oxygen (p1074).
 - Noninvasive ventilation may help selected patients, but mask intolerance and anxiety can cause discontinuation (p1074).
-
 
 ### Finding the source of distress and choosing a tolerable intervention
 
@@ -95,7 +94,7 @@ In the advanced-cancer trial of **200** predominantly older patients, mean age *
 
 Address demonstrable obstruction or congestion with disease-directed care, such as a beta-agonist for obstructive pulmonary disease or a diuretic for heart failure. Refractory dyspnea is breathlessness at rest or with minimal activity that persists despite appropriate treatment of the underlying chronic illness. The book finds possible opioid benefit in some patients with advanced illness but notes inconsistent results and underpowered studies. It does not identify oxycodone as the universal drug of choice, and this chapter gives no single opioid dosing schedule applicable to multimorbid older people. Document the activity or sensation the patient wants improved and reassess it during treatment (p1074).
 
-Morphine has active metabolites, and renal impairment increases the risk of accumulation and neurotoxicity. Myoclonus, exaggerated pain or pain from usually innocuous touch after medication escalation warrant reconsideration of the drug. Reduced alertness can itself be unacceptable to someone who wants to converse. Anticipate constipation when prescribing an opioid and plan a bowel regimen. The broader issue is the prescribing cascade: starting one medication for a condition or symptom often leads to side effects that require a second medication to manage or prevent them. The chapter also notes that NSAIDs can aggravate hypertension or heart failure. Review the entire regimen when a new symptom appears (p1074–1075).
+Morphine forms active metabolites, and **morphine-3-glucuronide** accumulates in renal impairment and causes neurotoxicity. Myoclonus, exaggerated pain or pain from usually innocuous touch after medication escalation warrant reconsideration of the drug. Reduced alertness can itself be unacceptable to someone who wants to converse. Anticipate constipation when prescribing an opioid and plan a bowel regimen. The broader issue is the prescribing cascade: starting one medication for a condition or symptom often leads to side effects that require a second medication to manage or prevent them. The chapter also notes that NSAIDs can aggravate hypertension or heart failure. Review the entire regimen when a new symptom appears (p1074–1075).
 
 ### A preference-sensitive decision can change overnight
 

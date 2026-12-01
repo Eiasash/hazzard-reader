@@ -31,8 +31,8 @@ Study summary of Chapter 38 - Benign Prostate Disorders; the book and the full c
 
 **Assessment**
 
-- IPSS (International Prostate Symptom Score)/AUASI (American Urological Association Symptom Index) scores **0–7** are mild, **8–19** moderate and **20–35** severe; symptom bother and quality of life also guide decisions (p559).
-- Examine cognition, mobility, neurologic function, prostate/rectal findings and stool impaction; rectal examination is inaccurate for prostate volume (p561).
+- The International Prostate Symptom Score (IPSS) and American Urological Association Symptom Index (AUASI) use the same 0-to-35 scale: scores of **0 to 7** are mild, **8 to 19** are moderate, and **20 to 35** are severe. Symptom bother and quality of life also guide decisions (p559).
+- Examine cognition, mobility, neurologic function, prostate and rectal findings, and stool impaction, noting that digital rectal examination is inaccurate for estimating prostate volume (p561).
 - Urinalysis is routine; PSA testing follows appropriate cancer-screening decisions rather than automatically accompanying LUTS (p561).
 
 Ask which symptom limits sleep, leaving home, sexual activity or other daily activities. The separate IPSS quality-of-life question is not added to the seven-symptom score. The BPH Impact Index measures the effect on daily life on a scale of 0 to 13. People with similar symptom scores may want different treatment. A slow stream can reflect obstruction or a weak bladder. Review all drugs, including nonprescription cold remedies, and ask about fluid intake, bowel function, sleep and access to a toilet (pp. 558–561, Table 38-2 and Table 38-3).
@@ -64,7 +64,7 @@ Retention, recurrent urinary infection, bladder stones or hematuria warrant prom
 
 Alpha blockade relaxes smooth muscle in the outlet and usually begins to improve symptoms in two to four weeks. Available agents have broadly similar symptom efficacy. Ask about postural symptoms and falls, especially with terazosin or doxazosin. Even the more selective agents can cause hypotension. Review antihypertensive treatment and tell the ophthalmologist about current or previous tamsulosin before cataract surgery (pp. 564–566).
 
-- Finasteride/dutasteride shrink the prostate and reduce progression risk, but symptom improvement can take **6–10 months**; sexual adverse effects are possible (p566–567).
+- Finasteride and dutasteride shrink the prostate and reduce progression risk, but symptom improvement can take **6 to 10 months**, and sexual adverse effects are possible (p566–567).
 - These reductase inhibitors lower PSA by **40–60%** during the first year, complicating interpretation where screening is appropriate (p567).
 
 Finasteride and dutasteride reduce conversion of testosterone to dihydrotestosterone. The longer-term aim in a man with an enlarged gland is to lower the risk of progression, retention and surgery. Sexual adverse effects include reduced libido and erectile difficulty. In trials of combined alpha blockade and reductase inhibition, early relief was attributable chiefly to the alpha blocker. The combination reduced longer-term progression more than either drug alone in selected men, particularly those with larger glands. In CombAT (Combination of Avodart and Tamsulosin), retention or surgery occurred by four years in 4.2% with combination therapy, 5.2% with dutasteride and 12% with tamsulosin (pp. 566–568).
@@ -87,8 +87,14 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 
 **Exam traps**
 
-- Alpha blockers treat symptoms rapidly relative to reductase inhibitors, but the latter have evidence for reducing retention/surgery risk (p566–567).
+- Alpha blockers relieve symptoms more rapidly than 5-alpha-reductase inhibitors, whereas 5-alpha-reductase inhibitors have evidence for reducing the risk of urinary retention and prostate surgery (p566–567).
 - Prostate size, obstruction and symptom severity correlate weakly; a high symptom score does not itself diagnose obstruction (p555, p562).
+
+## Exam questions
+
+Past-exam questions linked to this chapter (1):
+
+- [May 2024 Q68](?chapter=bank&q=mcq-e2d127b4b2b341b7154a9425)
 
 ## Israeli context
 
@@ -97,9 +103,3 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 **מתי לפנות בדחיפות?** לפי מכבי, דם בשתן מחייב פנייה דחופה לרופא. חוסר יכולת פתאומי להטיל שתן, במיוחד עם כאב בבטן התחתונה ושלפוחית תפוחה, מתאים לאצירת שתן חריפה. מצב זה מחייב פנייה דחופה לחדר מיון, שם אפשר לנקז את השלפוחית בצנתר. [מכבי שירותי בריאות, ״סימפטומים״ ו״סיבוכים – אצירת שתן חריפה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
 
 **סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם. לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
-
-## Exam questions
-
-Past-exam questions linked to this chapter (1):
-
-- [May 2024 Q68](?chapter=bank&q=mcq-e2d127b4b2b341b7154a9425)

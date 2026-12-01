@@ -126,7 +126,7 @@ The major barriers are practical as well as biological. Clinical studies need an
 
 **4. Which processes are included among the interacting hallmarks?**
 
-<details><summary>Answer</summary>All eight hallmarks/pillars interact: <strong>macromolecular damage</strong>, <strong>altered metabolism</strong>, <strong>proteostasis</strong>, <strong>inflammation</strong>, <strong>stress adaptation</strong>, <strong>epigenetics</strong>, <strong>cellular senescence</strong>, and <strong>stem cells/regeneration</strong> (p593–594).</details>
+<details><summary>Answer</summary>All eight hallmarks or pillars interact: <strong>macromolecular damage</strong>, <strong>altered metabolism</strong>, <strong>proteostasis</strong>, <strong>inflammation</strong>, <strong>stress adaptation</strong>, <strong>epigenetics</strong>, <strong>cellular senescence</strong>, and <strong>stem cells and regeneration</strong> (p593–594).</details>
 
 **5. What did the mouse rapamycin studies establish in their model?**
 

@@ -46,14 +46,6 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Idiopathic pulmonary fibrosis.** Distinguish disease-modifying treatment of fibrosis from relief of distress. Antifibrotics can slow functional decline. Assess cough, breathlessness, planning and caregiver support from diagnosis and involve a specialist palliative team if needs exceed the usual team's resources. [NICE QS79, pp. 19–21](?chapter=67#ch67-ipf).
 
-## Israeli context — דמנציה, הזנה והקלה על סבל
-
-**את מי הגדיר החוק?** קביעה של חולה הנוטה למות דורשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים גם אם יינתן טיפול. בשלב הסופי נדרשים גם כשל של כמה מערכות חיוניות ותוחלת חיים של עד שבועיים. דמנציה כשלעצמה אינה מספיקה לקביעה. המלצות המותב עוסקות בחולה עם קיהיון שהוגדר כך לפי החוק. [חוק החולה הנוטה למות, סעיף 8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [המלצות המותב, עמ׳ 1–2](https://www.gov.il/he/pages/peg-dementia).
-
-**בחירת דרך ההאכלה.** המותב מעדיף האכלה פומית כל עוד היא מתאימה מבחינה רפואית ותזונתית. מערבים קלינאית תקשורת ותזונאית, מתאימים את מרקם המזון ומאפשרים זמן להאכלה זהירה. כאשר לא ניתן להאכיל ולהשקות דרך הפה במידה הראויה חולה עם קיהיון הנוטה למות, המותב מנחה לספק מזון ונוזלים בדרך המתאימה למצב, לרבות השלמת נוזלים בעירוי, הזנה בזונדה או ב־PEG (percutaneous endoscopic gastrostomy) (עמ׳ 6, סעיף ח). אם נדרשת דרך הזנה ממושכת והיא אפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה משיקולי נוחות. זונדה זמנית עשויה להתאים עד לקבלת החלטה. המותב ממליץ להימנע מהתקנת PEG בזמן מחלה חריפה בחולה זה ובשלב הסופי. הרופא האחראי מתעד את ההחלטה ואת נימוקיה. [החלטות א–י, עמ׳ 5–6](https://www.gov.il/he/pages/peg-dementia).
-
-**השלב הסופי וטיפול מקל.** בחולה הנוטה למות שאינו כשיר, סובל סבל משמעותי ונקבע לפי החוק שאינו רוצה בהארכת חייו, סעיף 16 מבחין בין טיפול במחלה חשוכת המרפא לבין טיפול נלווה. כל עוד לא הוגדר בשלב הסופי, אין להימנע מטיפול נלווה, ובכללו מזון ונוזלים גם באמצעים מלאכותיים. אם הוגדר בשלב הסופי ומתקיימים אותם תנאים, סעיף 17 מורה להימנע בהתאם לרצונו גם מטיפול נלווה, למעט נוזלים. יש להמשיך מתן נוזלים גם באמצעים מלאכותיים, אלא אם הרופא האחראי קבע שהנוזלים גורמים סבל או נזק. סעיף 23 מחייב לעשות ככל האפשר להקל על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 16(ב), 17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
-
 ## Hospice, frailty and care for the whole person
 
 **Primary and specialist care.** Any clinician can treat common symptoms, coordinate care, discuss future decisions and support caregivers. Complex or refractory needs justify interprofessional specialist involvement. Services can include medications for the terminal illness, equipment, respite and bereavement support (pp1045–1047).
@@ -62,7 +54,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 **Why trajectory matters.** A person who reached age 65 in the 2019 US life tables could on average expect nearly 20 more years (Figure 67-1). Years of disability and illness can precede death, and changes of setting late in life can fragment care. In hospice studies, patients enrolled for more than a month tended to experience better outcomes. Prognostic uncertainty should prompt earlier conversations; it need not delay routine relief of distress (pp. 1046–1048).
 
-**Frailty and treatment feasibility.** Before surgery, early frailty can respond to resistance training and correction of nutritional inadequacy. In severe frailty, diminished reserve may limit or reverse the benefit of intensive rehabilitation. Define a functional goal, try an appropriate intervention and revisit goals when the patient does not improve. Modifying the home or arranging help may better preserve an important activity.
+**Frailty staging and treatment feasibility (Table 67-2).** Hazzard structures clinical management across three stages: (**1**) **latent or pre-frail** (**1 to 2** frailty criteria, not clinically apparent without stressors) is most responsive to prevention (minimize precipitants and immobility, use resistance exercise plus aerobic and balance training, prevent nutritional and vitamin D inadequacy, treat depression, and reduce polypharmacy); (**2**) **early or frail** (**3** criteria, presenting with weakness, slowed gait, or low activity) is most responsive to intervention (resistance and strengthening exercise plus stretching, Tai chi, and aerobic exercise, nutritional supplementation—which appears effective only when added to resistance exercise—and preoperative prehabilitation); and (**3**) **end-stage or severe frailty** (**4 to 5** criteria with low cholesterol and albumin levels) represents an irreversible pre-death phase with high **6- to 12-month** mortality and poor treatment response, warranting palliative goals focused on optimizing key abilities, modifying the home, and increasing caregiver support rather than potentially harmful intensive rehabilitation. When in doubt, try a time-limited therapeutic trial and revisit goals if function does not improve (pp. 1048–1049, Table 67-2).
 
 **Diversity and support.** Ask who gives the patient practical and emotional support, what name and pronouns they use, and whom they want involved in decisions. Families of choice can be critical to both care and bereavement. Help the patient document a preferred surrogate within the relevant legal framework. A trained interpreter can better protect the person's voice when family members might omit sensitive information (pp. 1049–1051, Table 67-3).
 
@@ -83,7 +75,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 ### Assessment & planning
 - Prognostication involves estimating, communicating and interpreting prognosis; compare time to benefit with life expectancy. (p. 1050)
-- Clinicians tend to overestimate survival by **3-5-fold**. Combine clinical information, cognition, function and prognostic indices; acknowledge uncertainty. (pp. 1051–1052)
+- Clinicians tend to overestimate survival by **3- to 5-fold**. Combine clinical information, cognition, function, and prognostic indices, and acknowledge uncertainty. (pp. 1051–1052)
 - ACP (advance care planning) is an ongoing conversation. (p. 1052)
 
 ### Management & drugs
@@ -109,7 +101,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 **6. What should precede medication for dementia-related behavioral symptoms?**
 
-<details><summary>Answer</summary>Identify the behavior and severity, identify and remove physiologic/environmental triggers when possible, and attempt nonpharmacologic interventions. (p. 1047)</details>
+<details><summary>Answer</summary>Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p. 1047)</details>
 
 **7. What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?**
 
@@ -121,7 +113,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 **11. What domains structure care for multimorbidity?**
 
-<details><summary>Answer</summary>Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies/care plans. (p. 1049)</details>
+<details><summary>Answer</summary>Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p. 1049)</details>
 
 **14. How can a clinician express prognostic uncertainty?**
 
@@ -136,3 +128,39 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 - [2020 Q70 · Israeli feeding recommendations](?chapter=bank&q=mcq-e30d5b23a9f65b0c495739e2)
 - [December 2021 Q96 · physical symptoms in advanced dementia](?chapter=bank&q=mcq-a7281baa9e47a1ae8a80819e)
 - [June 2022 Q10 · idiopathic pulmonary fibrosis](?chapter=bank&q=mcq-541d754d4b0be259fbc19247)
+
+## Israeli context — דמנציה, הזנה והקלה על סבל
+
+**את מי הגדיר החוק?** קביעה של חולה הנוטה למות דורשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים גם אם יינתן טיפול. בשלב הסופי נדרשים גם כשל של כמה מערכות חיוניות ותוחלת חיים של עד שבועיים. דמנציה כשלעצמה אינה מספיקה לקביעה. המלצות המותב עוסקות בחולה עם קיהיון שהוגדר כך לפי החוק. [חוק החולה הנוטה למות, סעיף 8](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) · [המלצות המותב, עמ׳ 1–2](https://www.gov.il/he/pages/peg-dementia).
+
+**בחירת דרך ההאכלה.** המותב מעדיף האכלה פומית כל עוד היא מתאימה מבחינה רפואית ותזונתית. מערבים קלינאית תקשורת ותזונאית, מתאימים את מרקם המזון ומאפשרים זמן להאכלה זהירה. כאשר לא ניתן להאכיל ולהשקות דרך הפה במידה הראויה חולה עם קיהיון הנוטה למות, המותב מנחה לספק מזון ונוזלים בדרך המתאימה למצב, לרבות השלמת נוזלים בעירוי, הזנה בזונדה או ב־PEG (percutaneous endoscopic gastrostomy) (עמ׳ 6, סעיף ח). אם נדרשת דרך הזנה ממושכת והיא אפשרית מבחינה רפואית, המותב מעדיף PEG על פני זונדה קבועה משיקולי נוחות. זונדה זמנית עשויה להתאים עד לקבלת החלטה. המותב ממליץ להימנע מהתקנת PEG בזמן מחלה חריפה בחולה זה ובשלב הסופי. הרופא האחראי מתעד את ההחלטה ואת נימוקיה. [החלטות א–י, עמ׳ 5–6](https://www.gov.il/he/pages/peg-dementia).
+
+**השלב הסופי וטיפול מקל.** בחולה הנוטה למות שאינו כשיר, סובל סבל משמעותי ונקבע לפי החוק שאינו רוצה בהארכת חייו, סעיף 16 מבחין בין טיפול במחלה חשוכת המרפא לבין טיפול נלווה. כל עוד לא הוגדר בשלב הסופי, אין להימנע מטיפול נלווה, ובכללו מזון ונוזלים גם באמצעים מלאכותיים. אם הוגדר בשלב הסופי ומתקיימים אותם תנאים, סעיף 17 מורה להימנע בהתאם לרצונו גם מטיפול נלווה, למעט נוזלים. יש להמשיך מתן נוזלים גם באמצעים מלאכותיים, אלא אם הרופא האחראי קבע שהנוזלים גורמים סבל או נזק. סעיף 23 מחייב לעשות ככל האפשר להקל על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 16(ב), 17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
+
+## המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: התקנת PEG בחולה עם קיהיון הנוטה למות — not from Hazzard
+
+*מקור מחוץ להזארד (not from Hazzard) — משרד הבריאות, מינהל הרפואה, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות מיום **11.8.2016** (ז׳ אב תשע״ו): PEG לחולה עם קיהיון [דמנציה, שיטיון] שהוא נוטה למות (עמ׳ 1–6, החלטות א׳–י׳), וחוק החולה הנוטה למות, התשס״ו-2005 (סעיפים 2, 8, 16(ב), 17).*
+
+### מסגרת החוק: מזון ונוזלים כצורך חיוני ולא כטיפול במחלה
+
+המנדט של המותב חל על חולה עם קיהיון (דמנציה) שהוגדר לפי חוק החולה הנוטה למות כ**חולה הנוטה למות** (מחלה חשוכת מרפא ותוחלת חיים של עד **6 חודשים** אף בטיפול, סעיף **8(א)**) או כ**חולה בשלב סופי** (כשל של כמה מערכות חיוניות ותוחלת חיים של עד **שבועיים** אף בטיפול, סעיף **8(ב)**) (עמ׳ 1). העיקרון המנחה בחוק הוא ש**מזון ונוזלים אינם טיפול במחלה חשוכת המרפא אלא צורך חיוני לקיום החיים**, והחוק מקנה זכות שווה לחיים לחולה כשיר ולחולה דמנטי כאחד (סעיף **2** — מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים; עמ׳ 2–3).
+
+- **חולה עם קיהיון הנוטה למות (סעיף 16(ב), החלטות א׳, ג׳, י׳):** **חובה לספק מזון ונוזלים, אף באמצעים מלאכותיים**, אלא אם קיימת **הוריית־נגד רפואית ברורה וספציפית** בחולה האינדיבידואלי (סיכונים או סיבוכים רפואיים או סבל משמעותי). אין היתר חוקי להימנע ממזון ונוזלים בגלל שיקולים אתיים או שיפוט איכות חיים על בסיס המצב הקוגניטיבי כשלעצמו, ו**אף רצונו הקודם של החולה עת היה כשיר להימנע מטיפול נלווה אינו גובר על סעיף 16(ב)(2)** (עמ׳ 1–3, 5–6).
+- **חולה עם קיהיון בשלב הסופי (סעיף 17, החלטה ב׳):** ניתן להימנע מטיפול נלווה לרבות מזון בהתאם לרצון החולה שנקבע לפי החוק, אך **חובה להמשיך במתן נוזלים (אף באמצעים מלאכותיים)** אלא אם הרופא האחראי קבע שמתן הנוזלים גורם סבל או נזק לחולה (עמ׳ 2, 5).
+- בכל מצב, **על הרופא האחראי לתעד את ההחלטה ואת נימוקיה הרפואיים בתיק הרפואי** (החלטות א׳, ב׳, ו׳, עמ׳ 5).
+
+### העדפת האכלה פומית, צוות רב־מקצועי ומגבלות הספרות
+
+בחירת דרך ההזנה היא **החלטה רפואית אינדיבידואלית בלבד** לפי מצב החולה, מקום שהייתו, צרכיו ושיקולים רפואיים, המתקבלת בשיתוף **צוות רב־מקצועי** הכולל רופא/ה, אח/ות, מטפל/ת, קלינאי/ת תקשורת, תזונאי/ת, מרפא/ה בעיסוק, פיזיותרפיסט/ית ועובד/ת סוציאלי/ת (החלטות ד׳–ה׳, עמ׳ 5). **האכלה דרך הפה היא הדרך הרפואית המועדפת** בכל אדם כולל קיהיון מתקדם (הדרך הטבעית בעלת התועלת הפסיכולוגית של טעימת המזון), ולעיתים כמויות קטנות מספקות את הדרישה הקלורית הנמוכה של החולה (עמ׳ 3, החלטה ו׳). הצלחת ההאכלה הפומית מחייבת הערכת **תזונאית** (כמות והרכב מזון ונוזלים), הערכת **קלינאית תקשורת המתמחה בבעיות בליעה**, התאמת מרקם המזון ושיטות ההאכלה, טיפול בבעיות רקע הפוגעות בצריכת מזון, ו**האכלה זהירה, איטית וסבלנית** להפחתת סיכון לאספירציות (עמ׳ 3, 5–6, החלטות ו׳–ז׳).
+
+המותב מציין כי מחקרים שפורסמו לא הדגימו עדיפות בתוחלת החיים או בהבדל בשיעור סיבוכים (כולל אספירציות) בין האכלה פומית זהירה להזנה בזונדה או ב־PEG, ולא הדגימו הבדל בתוחלת החיים בין זונדה ל־PEG — אך מדגיש **מגבלות מתודולוגיות מהותיות** בספרות (היעדר מחקרים פרוספקטיביים סמויי־כפולות, מדגמי PEG קטנים, אי־השוואה של חומרת הקיהיון, עיתוי ההתקנה בזמן מחלה חריפה או שלב סופי, הרכב תזונתי, תחלואה נלווית, דיכאון, גיל עם קו חיתוך משמעותי בגיל **80**, מין זכר כגורם סיכון וזהות המטפלים ומסגרת השהייה; עמ׳ 3–4).
+
+### התוויות להזנה מלאכותית, עדיפות PEG על זונדה קבועה ואיסורי התקנת PEG
+
+כאשר לא ניתן להאכיל ולהשקות חולה עם קיהיון הנוטה למות דרך הפה במידה הראויה מבחינה רפואית־תזונתית — למשל כשהצריכה הפומית אפסית, ב**אספירציות חוזרות** למרות האכלה זהירה, כשאין מטפל המסוגל להאכיל בסבלנות לאורך זמן, ב**מחלות נלוות או זיהומים חוזרים** המונעים האכלה פומית, או כשנדרשות **תרופות חיוניות קבועות** שלא ניתן לתת פומית — יש לספק מזון ונוזלים באמצעות **עירוי, זונדה או PEG** (עמ׳ 4, 6, החלטות ח׳–ט׳).
+
+- **עדיפות PEG על זונדה קבועה (החלטה ח׳):** משיקולי נוחות ואיכות חיים של המטופל ושל הצוות המטפל, **יש עדיפות להתקנת PEG על פני זונדה קבועה** ככל שהדבר אפשרי רפואית. **אין להשתמש בזונדה כתחליף קבוע** בשל אי־נוחות משמעותית וסיבוכים, אך **שימוש זמני וקצר בזונדה** עד לקבלת החלטה אחרת מותר לפי שיקול רפואי אינדיבידואלי (עמ׳ 4, 6).
+- **דחייה קצרה ושקילת PEG מוקדם (החלטה ט׳):** בהתגלות קושי אובייקטיבי בהאכלה פומית ניתן לדחות לזמן קצר את ההחלטה על PEG לבירור המהלך הרפואי, תוך הקפדה על **מניעת התייבשות**. מומלץ לשקול התקנת PEG אלקטיבית בשלב מוקדם יותר של הירידה התפקודית כשצפויים קשיי האכלה (כגון בחולה ערירי או עם אספירציות חוזרות) **בעוד המטופל במצב פיזי תקין**, מבלי לזנוח האכלה פומית כל עוד היא אפשרית (עמ׳ 6).
+- **איסור מוחלט על התקנת PEG (החלטה ט׳):** **בכל מקרה אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה עם קיהיון בשלב הסופי כהגדרתו בחוק**, משום שהוכח שהפעולה מסכנת את חייו (עמ׳ 6).
+
+שאלות בחינה מקושרות: [2020 שאלה 70](?chapter=bank&q=mcq-e30d5b23a9f65b0c495739e2)

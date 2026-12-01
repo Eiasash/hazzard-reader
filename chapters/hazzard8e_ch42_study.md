@@ -6,7 +6,7 @@ Frailty describes vulnerability to a stressor. Begin by distinguishing a physica
 
 ## Defining frailty
 
-Frailty (consensus definition): medical syndrome, multiple causes, ↓ strength/endurance and ↓ physiologic function → ↑ vulnerability to dependency/death; should not overlap with disability, and not exhaustively defined by sarcopenia or multimorbidity; screening endorsed for all individuals **70 and older** (<a href="?chapter=42#p617">p617</a>)
+By international consensus, frailty is a medical syndrome with multiple causes characterized by diminished strength, endurance, and reduced physiologic function that increases vulnerability to dependency or death. It should not overlap with disability and is not exhaustively defined by sarcopenia or multimorbidity; screening is endorsed for all adults aged **70 years and older** (<a href="?chapter=42#p617">p617</a>).
 
 ## Measuring the physical phenotype
 
@@ -16,19 +16,19 @@ Start with what changed over the last year. Ask whether weight loss was unintent
 
 **Count domains once.** Three or more of the five define frailty. Slowness, weak grip, low activity and exhaustion already satisfy four domains. With the Fried phenotype, very slow walking, exhaustion and a 7-kg loss support three if the loss was unintentional. Ask about the intention rather than inferring it from the scale reading. The printed narrative on <a href="?chapter=42#p619">p619</a> calls two criteria prefrail and one a risk factor, while <a href="?chapter=42#book-table-42-3">Table 42-3</a> uses one or two as the intermediate category. Both agree that three or more define frailty (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p621">621</a>).
 
-**Physical Frailty Phenotype** (Fried/Cardiovascular Health Study) — 5 criteria: unintentional weight loss, weakness, exhaustion, slowness, low activity (<a href="?chapter=42#p619">p619</a>)
+The **Physical Frailty Phenotype** (Fried and the Cardiovascular Health Study) uses **five** criteria: unintentional weight loss, weakness, exhaustion, slowness, and low physical activity (<a href="?chapter=42#p619">p619</a>).
 
-**≥3 of 5** criteria = frail; **2 of 5** = prefrail; 1 alone = risk factor only, not frailty itself (<a href="?chapter=42#p619">p619</a>) — note <a href="?chapter=42#book-table-42-3">Table 42-3</a> instead scores intermediate/prefrail as **1–2** criteria (<a href="?chapter=42#p621">p621</a>)
+Meeting **3 or more of 5** criteria defines frailty, **2 of 5** indicates prefrailty, and **1** criterion alone is treated in the prose as a risk factor rather than frailty itself (<a href="?chapter=42#p619">p619</a>); note that <a href="?chapter=42#book-table-42-3">Table 42-3</a> instead scores the intermediate or prefrail category as **1 to 2** criteria (<a href="?chapter=42#p621">p621</a>).
 
 **A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 4.6-m (15-foot) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, BMI helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
 
-Weight loss: **>4.5 kg (10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>)
+Unintentional weight loss is defined as losing **more than 4.5 kg (10 lb)** unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>).
 
-Weakness: grip strength lowest 20% (stratified by gender/BMI) (<a href="?chapter=42#p620">p620</a>)
+Weakness is defined as handgrip strength in the **lowest 20%**, stratified by sex and body mass index (<a href="?chapter=42#p620">p620</a>).
 
-Slowness: **4.6-m (15-ft)** walk time, slowest 20% (by gender/height) (<a href="?chapter=42#p620">p620</a>)
+Slowness is defined as a **4.6-m (15-foot)** walk time in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
-Low activity: lowest 20% kcal/wk; cutoffs **<383 kcal/wk in men** and **<270 kcal/wk in women** (<a href="?chapter=42#p620">p620</a>)
+Low activity is defined as weekly energy expenditure in the **lowest 20%**, corresponding to **less than 383 kcal per week in men** and **less than 270 kcal per week in women** (<a href="?chapter=42#p620">p620</a>).
 
 The Fried phenotype omits cognition. Its weight-loss criterion can miss frailty in sarcopenic obesity, and its thresholds came from the Cardiovascular Health Study (<a href="?chapter=42#p620">p620</a>).
 
@@ -44,23 +44,23 @@ Ask what the patient usually manages alone. Someone who depends on others for sh
 
 A wheelchair user who also needs complete help with personal care can meet grade **7**. The original CFS describes severe frailty at that level as complete dependence for personal care, or terminal illness. A wheelchair user may transfer, dress and bathe independently. Ask who performs these tasks before assigning a grade clinically. Chapter 42 describes the original seven-category instrument. Chapter 8 reproduces the later nine-point instrument, which has a separate category for terminal illness (<a href="?chapter=8#p124">pp. 124</a>, <a href="?chapter=42#p621">621</a>, <a href="?chapter=42#p623">623</a>).
 
-**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also spells out the **original CFS’s seven categories** (<a href="?chapter=42#p621">p621</a>): 1 = very fit; 2 = well (no active disease); 3 = well, with treated comorbid disease; 4 = apparently vulnerable (not frankly dependent, "slowed up"); 5 = mildly frail (IADL help only); 6 = moderately frail (help with IADLs + ADLs); 7 = severely frail (completely ADL-dependent) or terminally ill. The current nine-point CFS scores terminal illness as 9.
+**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** defines the **seven categories of the original Clinical Frailty Scale** (<a href="?chapter=42#p621">p621</a>): **1** is very fit, **2** is well with no active disease, **3** is well with treated comorbid disease, **4** is apparently vulnerable (not frankly dependent but "slowed up"), **5** is mildly frail (help needed only with instrumental activities of daily living), **6** is moderately frail (help needed with both instrumental and basic activities of daily living), and **7** is severely frail (completely dependent for basic activities of daily living, or terminally ill). The later nine-point scale scores terminal illness as **9**.
 
 ### Choosing an instrument before TAVI
 
 **Use the information the tool requires.** A comprehensive geriatric assessment records diagnoses, signs, symptoms and functional limitations. An FI (Frailty Index) constructed from suitable data divides the number of deficits present by the number considered. Ten deficits among forty assessed gives 0.25. Different combinations can produce the same fraction. A shorter FI can be generated from a sufficiently complete clinical record (<a href="?chapter=42#p620">pp. 620</a>–<a href="?chapter=42#p623">623</a>).
 
-**Deficit Accumulation / Frailty Index (FI)** (Rockwood): unweighted ratio of deficits present ÷ total considered, built from a series of **70** measurements ("deficits") (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#p623">p623</a>); rises nonlinearly with age (Gompertz-like), higher in women, ceiling **FI ~0.7** (<a href="?chapter=42#p623">p623</a>)
+Rockwood's **Frailty Index (FI)** is an unweighted ratio of deficits present divided by total deficits considered, originally built from **70** measurements (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#p623">p623</a>). It rises nonlinearly with age (Gompertz-like), is higher in women than in men, and approaches an upper ceiling near **0.7** (<a href="?chapter=42#p623">p623</a>).
 
 The original Fried assessment needs timed walking and measured grip. The FRAIL screen can be administered by asking about fatigue, climbing stairs, walking a block, illnesses and weight loss. The CFS draws on clinical judgment about baseline function. The Edmonton scale organizes problems across nine domains so a clinician can see which aspects of vulnerability need attention. These tools answer different practical questions even when each identifies a patient at greater risk (<a href="?chapter=42#p621">pp. 621</a>–<a href="?chapter=42#p623">623</a>).
 
 **Clinical Frailty Scale (CFS)**: the **original seven-category** version used clinical judgment and predicted institutionalization and death similarly to the FI (<a href="?chapter=42#p623">p623</a>). The [current CFS has nine levels](https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html).
 
-**Edmonton Frail Scale (EFS)**: **9 domains** — cognition, general health, function, social support, meds, nutrition, mood, continence, performance (<a href="?chapter=42#p623">p623</a>)
+The **Edmonton Frail Scale (EFS)** spans **9 domains**: cognition, general health status, functional independence, social support, medication use, nutrition, mood, continence, and functional performance (<a href="?chapter=42#p623">p623</a>).
 
-**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** (<a href="?chapter=42#p621">p621</a>) catalogs further named frailty instruments beyond PFP (Physical Frailty Phenotype)/FI/CFS/EFS — Gill Frailty Measure, Brief Frailty Instrument, Vulnerable Elders Survey (VES-13), FRAIL Scale (<a href="?chapter=42#p621">p621</a>–<a href="?chapter=42#p622">622</a>)
+**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also catalogs additional validated instruments beyond the Physical Frailty Phenotype, Frailty Index, Clinical Frailty Scale, and Edmonton Frail Scale—namely the Gill Frailty Measure, the Brief Frailty Instrument, the Vulnerable Elders Survey (VES-13), and the FRAIL Scale (<a href="?chapter=42#p621">pp. 621</a>–<a href="?chapter=42#p622">622</a>).
 
-**VES-13**: frail if score **≥3** (range 0–10). **FRAIL Scale**: fatigue, resistance, ambulation, **more than 5 illnesses**, and **more than 5% weight loss**. Score **0** = no frailty, **1–2** = intermediate, **≥3** = frailty (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p622">p622</a>).
+On the **VES-13** (range **0 to 10**), a score of **3 or higher** indicates frailty. The **FRAIL Scale** scores **5** items—fatigue, resistance, ambulation, **more than 5 illnesses**, and **more than 5% weight loss**—with **0** indicating no frailty, **1 to 2** intermediate frailty, and **3 or higher** frailty (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p622">p622</a>).
 
 > **Current practice: FRAIL scale thresholds.** the validation study’s Methods scored **5 or more of 11 illnesses** and **at least 5% weight loss over 12 months**. Its appendix uses **>5%** for weight loss. [Morley et al., 2012, Methods and appendix](https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/).
 
@@ -74,29 +74,28 @@ The original Fried assessment needs timed walking and measured grip. The FRAIL s
 
 The clinical features form the outer layer of the model. The next layer includes candidate biomarkers of altered signaling, body composition, energy balance and neural function. The inner layer comprises proposed cellular mechanisms of aging. Chronic mild inflammation can accompany reserve loss even without overt disease. A clinician can use physical function to estimate risk without first identifying which cellular process caused it (<a href="?chapter=42#p617">pp. 617</a>–<a href="?chapter=42#p618">618</a>, <a href="?chapter=42#p623">623</a>–<a href="?chapter=42#p625">625</a>).
 
-Community-dwelling age ≥65: average prevalence **11%** (reported range **4.0–59%** across definitions/settings) (<a href="?chapter=42#p626">p626</a>)
+Among community-dwelling adults aged **65 years or older**, average frailty prevalence is **11%**, with a reported range of **4.0% to 59%** across definitions and settings (<a href="?chapter=42#p626">p626</a>).
 
-Estimated frailty prevalence with broader definitions versus the Fried phenotype: **14% vs 10%** (<a href="?chapter=42#p626">p626</a>)
+Estimated frailty prevalence is **14%** using broader definitions compared with **10%** using the Fried physical phenotype (<a href="?chapter=42#p626">p626</a>).
 
-Hospitalized inpatients: **27–80%**; institutionalized: **30–70%** (<a href="?chapter=42#p626">p626</a>)
+Reported frailty prevalence ranges from **27% to 80%** among hospitalized older adults and from **30% to 70%** among institutionalized older adults (<a href="?chapter=42#p626">p626</a>).
 
-Exhaustion is typically the first CHS criterion to appear (<a href="?chapter=42#p626">p626</a>)
+In the Cardiovascular Health Study, exhaustion is typically the first frailty criterion to appear (<a href="?chapter=42#p626">p626</a>).
 
-Nearly **60%** of adults >70 transition between frailty states at least once over **4.5 years**; progression to a worse state is more common than recovery, and frail→nonfrail reversal is rare (<a href="?chapter=42#p626">p626</a>)
+Nearly **60%** of adults older than **70 years** transition between frailty states at least once over **4.5 years**; progression to worse frailty is more common than improvement, and reversal from frail to nonfrail is rare (<a href="?chapter=42#p626">p626</a>).
 
 These estimates come from particular populations and instruments, so an estimate for a ward should not be applied directly to an independent person in the community. Frailty is more prevalent at both low and very high BMI. Muscle weakness and slow gait may be present despite stable weight in sarcopenic obesity. A shift from robust to intermediate function is clinically meaningful because state transitions can precede dependence (<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p626">626</a>–<a href="?chapter=42#p627">627</a>).
 
-### Pathophysiology ("onion" model, <a href="?chapter=42#book-figure-42-1">Fig 42-1</a>)
+### Pathophysiology ("onion" model)
+In the concentric "onion" model, the outer layer represents clinical presentation (multimorbidity and physical or cognitive impairment), the middle layer represents candidate biomarkers (inflammation, hormones, body composition, and energetics), and the inner layer represents core biological hallmarks of aging (<a href="?chapter=42#p617">p617</a>).
 
-Concentric layers: outer = clinical presentation (multimorbidity, physical/cognitive impairment); middle = biomarker layer (inflammation, hormones, body composition, energetics); inner = core biological hallmarks of aging (<a href="?chapter=42#p617">p617</a>)
+"Inflammaging" refers to chronic mild elevation of interleukin-6 (IL-6) and tumor necrosis factor alpha (TNF-α) even in disease-free older adults (<a href="?chapter=42#p624">p624</a>); accumulating senescent cells releasing senescence-associated secretory phenotype (SASP) molecules may account at least in part for these elevated circulating markers (<a href="?chapter=42#p625">p625</a>).
 
-"Inflammaging": chronic elevation of IL-6 (interleukin-6) and TNF-α (tumor necrosis factor α), present even in disease-free older adults (<a href="?chapter=42#p624">p624</a>); accumulating senescent cells spilling SASP (Senescence Associated Secretory Phenotype) molecules may account, at least in part, for the high circulating inflammatory markers (<a href="?chapter=42#p625">p625</a>)
+Multi-hormonal dysregulation involves mild concurrent declines in dehydroepiandrosterone sulfate (DHEAS), testosterone, estrogens, growth hormone, insulin-like growth factor 1 (IGF-1), and vitamin D, with relative preservation of cortisol and thyroid hormones (<a href="?chapter=42#p625">p625</a>).
 
-Multi-hormonal decline: DHEAS (dehydroepiandrosterone sulfate), testosterone, estrogens, GH (growth hormone)/IGF-1 (insulin-like growth factor 1), vitamin D ↓, with relative preservation of cortisol/thyroid hormones (<a href="?chapter=42#p625">p625</a>)
+Muscle energy demand rises by as much as **100-fold** from rest to contraction, and mitochondrial decline together with reduced satellite-cell repair capacity impairs that reserve (<a href="?chapter=42#p625">p625</a>).
 
-Muscle energy demand rises as much as **100-fold** from rest to contraction — mitochondrial decline + reduced satellite-cell repair capacity impair this reserve (<a href="?chapter=42#p625">p625</a>)
-
-RMR (resting metabolic rate) = **60–70%** of total daily energy expenditure; initially rises (compensation), later falls as frailty develops — hypothesized that this RMR shift marks failure of resilience and accelerated, irreversible deterioration (<a href="?chapter=42#p626">p626</a>)
+Resting metabolic rate accounts for **60% to 70%** of total daily energy expenditure. It may initially rise during homeostatic compensation and later fall as frailty develops—a shift hypothesized to mark failure of resilience and accelerated, irreversible deterioration (<a href="?chapter=42#p626">p626</a>).
 
 Reduced muscle quality helps explain why strength can fall faster than lean mass. Motor neuron loss, imperfect reinnervation, fat infiltration, impaired mitochondria and diminished repair capacity can all contribute. Peripheral motor units become fewer and larger, and sensory conduction and reflexes slow. Central changes can also compromise executive function, processing speed and multitasking. These changes affect the ability to perform daily activities even when an individual organ test appears reassuring (<a href="?chapter=42#p625">pp. 625</a>–<a href="?chapter=42#p626">626</a>).
 
@@ -108,7 +107,7 @@ In the proposed geroscience framework, frailty, multimorbidity and geriatric syn
 
 An older adult can meet the physical phenotype with normal cognition. For **cognitive frailty**, establish physical frailty and mild cognitive impairment (MCI), operationalized here as CDR (Clinical Dementia Rating) 0.5, and exclude Alzheimer disease and other dementias. A screening score alone cannot settle that differential. The suggestion that physical frailty precede cognitive impairment aims to distinguish physically driven cognitive decline. It is presented separately from the three operational criteria (<a href="?chapter=42#p627">p627</a>).
 
-**Cognitive frailty**: physical frailty + mild cognitive impairment (**CDR 0.5**), with AD (Alzheimer disease)/dementia excluded; it has been suggested that physical frailty should precede the cognitive impairment, to separate physically driven cognitive decline (<a href="?chapter=42#p627">p627</a>)
+**Cognitive frailty** is defined by physical frailty plus mild cognitive impairment (**Clinical Dementia Rating 0.5**) after excluding Alzheimer disease and other dementias; it has been suggested that physical frailty should precede cognitive impairment to distinguish physically driven decline (<a href="?chapter=42#p627">p627</a>).
 
 Declining mobility and cognition together identify a group at particularly high risk. Frail people with a comparable burden of brain pathology have a higher risk of dementia, although the mechanism remains uncertain. Evaluate new confusion, depression and established dementia on their own merits (<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p626">626</a>–<a href="?chapter=42#p627">627</a>).
 
@@ -124,15 +123,15 @@ Functional assessment adds information that a diagnosis list misses. A patient w
 
 ### Frailty in specific disease contexts
 
-Surgery: frailty predicts postop pneumonia, delirium, UTI, longer stay, nursing-home discharge, and higher mortality; a multidimensional frailty score was more useful than conventional methods for predicting surgical outcomes (<a href="?chapter=42#p627">p627</a>)
+In surgery, frailty predicts postoperative pneumonia, delirium, urinary tract infection, longer hospital stay, nursing home discharge, and higher mortality, and a multidimensional frailty score outperformed conventional risk methods (<a href="?chapter=42#p627">p627</a>).
 
-CKD: CHS participants with CKD had **2-fold** risk of frailty + disability; frail patients start dialysis earlier (higher eGFR) with no proven survival/functional benefit (<a href="?chapter=42#p628">p628</a>)
+In chronic kidney disease, Cardiovascular Health Study participants with CKD had a **2-fold** risk of frailty and disability, and frail patients started dialysis earlier (at a higher eGFR) with no proven survival or functional benefit (<a href="?chapter=42#p628">p628</a>).
 
-CVD (cardiovascular disease): frailty **~3×** more prevalent with CVD; CAD in women → de novo frailty **12% vs 5%** over 6 yr; frail elders develop CAD events at **3.6% vs 2.8%/yr** (<a href="?chapter=42#p628">p628</a>)
+Frailty is roughly **3 times** as prevalent in patients with cardiovascular disease as in those without it. In the Women's Health Initiative, **12%** of women with coronary artery disease developed new frailty over **6 years** compared with **5%** without coronary disease, and in Health ABC, frail older adults experienced coronary events at **3.6% per year** compared with **2.8% per year** in nonfrail adults (<a href="?chapter=42#p628">p628</a>).
 
-HIV: frailty prevalence **5–20%** in younger HIV+ patients; risk ↑ with **CD4 <350 cells/mm³**, further risk factors: **CD4 <100 cells/mm³**, clinical AIDS, previous opportunistic illnesses (<a href="?chapter=42#p628">p628</a>)
+Among younger adults with HIV, frailty prevalence is **5% to 20%**. Risk rises independently with a **CD4 count below 350 cells/mm³**, with further risk from a **CD4 count below 100 cells/mm³**, clinical AIDS, and prior opportunistic illnesses (<a href="?chapter=42#p628">p628</a>).
 
-Transplant: MELD (Model for End-Stage Liver Disease) predicts waitlist mortality but predicts posttransplant outcomes only at scores **above 35**; in one prospective study (n=487), Fried-criteria frailty was a better indicator of quality of life than MELD severity in end-stage liver disease (<a href="?chapter=42#p629">p629</a>)
+In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts waitlist mortality but predicts posttransplant outcomes only at scores **above 35**; in one prospective study of **487** end-stage liver disease patients, Fried frailty predicted quality of life better than MELD severity (<a href="?chapter=42#p629">p629</a>).
 
 ## Key numbers
 
@@ -142,13 +141,13 @@ Transplant: MELD (Model for End-Stage Liver Disease) predicts waitlist mortality
 
 - Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
 
-- Weight loss criterion: **>4.5 kg (10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- The Fried weight-loss criterion is **more than 4.5 kg (10 lb)** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
-- Weakness: grip strength in the lowest **20%** by gender and body mass index; slowness: walking time over **4.6 m (15 ft)** in the slowest **20%** by gender and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over **4.6 m (15 feet)** in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
-- Low activity: kcal per week in the lowest **20%**, below **383 kcal/wk** in males and **270 kcal/wk** in females (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- Low activity is weekly energy expenditure in the lowest **20%**, below **383 kcal per week** in men and **270 kcal per week** in women (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
-- Original Clinical Frailty Scale, scored **1–7**: **6** = moderately frail, help is needed with both instrumental and noninstrumental activities of daily living; **7** = severely frail, completely dependent on others for the activities of daily living, or terminally ill (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+- On the original Clinical Frailty Scale (scored **1 to 7**), grade **6** denotes moderate frailty requiring help with both instrumental and basic activities of daily living, and grade **7** denotes severe frailty with complete dependence for basic activities of daily living or terminal illness (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
 
 - Cognitive frailty: physical frailty plus mild cognitive impairment with a Clinical Dementia Rating of **0.5**, after exclusion of Alzheimer disease and other dementias (<a href="?chapter=42#p627">p627</a>).
 
@@ -180,7 +179,7 @@ Transplant: MELD (Model for End-Stage Liver Disease) predicts waitlist mortality
 
 <details class="study-self-check" data-check-key="42s:recall-4"><summary>What distance is walked to test the &quot;slowness&quot; criterion, and what defines an abnormal result?</summary>
 
-4.6-m (15-ft) walk time; abnormal = slowest 20%, stratified by gender and height (<a href="?chapter=42#p620">p620</a>).
+Slowness is tested by timing a **4.6-m (15-foot)** walk, and an abnormal result is in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
 </details>
 
@@ -204,7 +203,7 @@ Transplant: MELD (Model for End-Stage Liver Disease) predicts waitlist mortality
 
 <details class="study-self-check" data-check-key="42s:recall-14"><summary>What CD4+ T-cell count thresholds are linked to HIV-related frailty risk?</summary>
 
-CD4 <350 cells/mm³ (a marker of advanced HIV disease) is independently associated with a frailty-related phenotype; CD4 <100 cells/mm³ is a further risk factor, as are clinical AIDS and previous opportunistic illnesses (<a href="?chapter=42#p628">p628</a>).
+A CD4 count **below 350 cells/mm³** (a marker of advanced HIV disease) is independently associated with a frailty-related phenotype, and a CD4 count **below 100 cells/mm³**, clinical AIDS, and previous opportunistic illnesses are additional risk factors (<a href="?chapter=42#p628">p628</a>).
 
 </details>
 
