@@ -379,7 +379,7 @@ window.HazzardSections = (() => {
       const chapters = places?.chapters;
       if (chapters && typeof chapters === 'object') {
         for (const [key, entry] of Object.entries(chapters)) {
-          if (!entry || ['mock', 'bank', 'home', 'drugs'].includes(key)) continue;
+          if (!entry || ['mock', 'bank', 'home', 'drugs', 'cram'].includes(key)) continue;
           consider(entry.chapter, entry.at, entry.title);
         }
       }

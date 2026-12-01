@@ -228,15 +228,15 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #drugLetters button {display:inline-block;vertical-align:top}
 }
 
-body :is(#copy,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place) a):not([data-standalone-link],[role=button]):not(:has(img)),
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source) a):not([data-standalone-link],[role=button]):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
-  padding:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;
+  padding-block:10px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
 }
 #copy .clinical-sources a[href] {
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }
-#mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 4px;font:550 var(--type-small)/1.1 var(--ui);white-space:nowrap}
+#mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 6px;font:550 calc(13px * var(--fs,1))/1.15 var(--ui);white-space:nowrap}
 #changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}
 @media(pointer:coarse) and (max-height:460px){
