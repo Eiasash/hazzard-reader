@@ -157,7 +157,7 @@ window.HazzardPracticeDirectory = (() => {
       searchTimer=setTimeout(()=>{draw();remember();},120);
     };
     more.type='button';more.onclick=()=>{limit+=PAGE;draw();remember();};
-    list.onclick=event=>{const a=event.target.closest('a');if(!a||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();remember();HazzardRouter.go(a.href,{state:{hazzardDirectoryBack:true}});};
+    list.onclick=event=>{const a=event.target.closest('a');if(!a||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();remember();HazzardRouter.go(a.href,{state:{hazzardDirectoryBack:true}});};
     draw().then(()=>{if(Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)host.scrollTop=prior.scroll;});});
     return remember;
   }

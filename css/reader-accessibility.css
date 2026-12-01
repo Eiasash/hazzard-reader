@@ -45,16 +45,32 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 }
 .mcq-options[dir=ltr] .mcq-option, .mcq-options[dir=rtl] .mcq-option { direction: inherit; text-align: start; }
 #chapterCompanion { display: none; }
+#companionReopen { display: none; }
+.skip-link {
+  position: fixed; inset-block-start: 6px; inset-inline-start: 8px; z-index: 40;
+  padding: 8px 14px; border-radius: 8px; background: var(--surface); color: var(--accent);
+  border: 2px solid var(--accent); font: 650 var(--type-control)/1.2 var(--ui); text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus-visible { transform: translateY(0); }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  #readerScroll { scrollbar-width: thin; }
+}
 @media (min-width: 1200px) {
-  html[data-initial-chapter] body, body:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) { --companion-width: clamp(250px, 23vw, 380px); }
-  html[data-initial-chapter]:not([data-reading-companion]) #readerViewport, body.with-section-outline:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) #readerViewport {
-    inline-size: calc(var(--vv-width,100vw) - var(--reader-outline-width) - var(--companion-width));
+  body { --reader-outline-width: 0px; --companion-width: 0px; }
+  html[data-initial-chapter] body, body.with-section-outline { --reader-outline-width: clamp(196px, 17vw, 256px); }
+  html[data-initial-chapter="1"] body, body:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) { --companion-width: clamp(250px, 23vw, 380px); }
+  html[data-initial-chapter]:not([data-reading-companion]) #readerViewport,
+  body:is(.with-section-outline,:has(#chapterCompanion:not([hidden])),.with-chapter-companion):not(.with-reading-companion) #readerViewport {
+    inset-inline-start: calc(var(--vv-left, 0px) + var(--reader-outline-width, 0px));
+    inline-size: calc(var(--vv-width, 100vw) - var(--reader-outline-width, 0px) - var(--companion-width, 0px));
   }
+  #fastScroll { right: calc(max(4px, env(safe-area-inset-right, 0px)) + var(--companion-width, 0px)); }
   #chapterCompanion:not([hidden]) {
-    position: fixed; display: block; inset-inline-end: 0;
+    position: fixed; display: flex; flex-direction: column; gap: 10px; inset-inline-end: 0;
     inset-block: var(--active-header-height,48px) calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px));
     box-sizing: border-box; inline-size: var(--companion-width);
-    padding: 20px; overflow: auto; border-inline-start: 1px solid var(--rule);
+    padding: 18px 20px; overflow: auto; scrollbar-width: thin; border-inline-start: 1px solid var(--rule);
     color: var(--ink); background: var(--surface);
   }
   body:is(.reading-bars-hidden,.bottom-bar-hidden) #chapterCompanion:not([hidden]) {
@@ -63,9 +79,23 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   body:is(.reading-bars-hidden,.top-bar-hidden) #chapterCompanion:not([hidden]) {
     inset-block-start: 0;
   }
-  #chapterCompanion h2 { margin: 0 0 .65em; font:650 var(--type-subhead)/1.3 var(--reading); }
-  #chapterCompanion p { font:400 var(--body)/1.6 var(--reading); }
-  #chapterCompanion a { display: inline-flex; min-height: 44px; align-items: center; }
+  #chapterCompanion .companion-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  #chapterCompanion h2 { margin: 0; font: 650 var(--type-subhead)/1.3 var(--reading); flex: 1; min-inline-size: 0; }
+  #chapterCompanion .companion-collapse {
+    flex: none; min-inline-size: 44px; min-block-size: 44px; margin: -8px -8px -8px 0; padding: 4px 8px;
+    border: 0; border-radius: 8px; background: transparent; color: var(--muted); font: 600 var(--type-label)/1.2 var(--ui);
+  }
+  #chapterCompanion .companion-collapse:hover { background: var(--soft); color: var(--accent); }
+  #chapterCompanion p { margin: 0; font: 400 var(--body)/1.6 var(--reading); }
+  #chapterCompanion .companion-points { margin: 4px 0 0; padding-inline-start: 1.15em; display: flex; flex-direction: column; gap: 6px; font: 400 var(--type-control)/1.5 var(--reading); color: var(--ink); }
+  #chapterCompanion .companion-points[hidden] { display: none; }
+  #chapterCompanion a.companion-open { display: inline-flex; min-height: 44px; align-items: center; color: var(--accent); font: 600 var(--type-control)/1.3 var(--ui); margin-block-start: 2px; }
+  #companionReopen:not([hidden]) {
+    position: fixed; inset-inline-end: 12px; inset-block-start: calc(var(--active-header-height, 48px) + 10px); z-index: 7;
+    display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 4px 12px;
+    border: 1px solid var(--control); border-radius: 999px; background: var(--surface); color: var(--accent);
+    font: 600 var(--type-label)/1.2 var(--ui); box-shadow: 0 2px 8px rgb(0 0 0 / .08);
+  }
 }
 
 

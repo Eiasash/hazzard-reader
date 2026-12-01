@@ -161,7 +161,7 @@ window.HazzardSections = (() => {
       const name = document.createElement('bdi'), count = document.createElement('span');
       name.textContent = row.title;
       count.className = 'section-exam-count';
-      count.textContent = '…';
+      count.textContent = '';
       count.setAttribute('aria-label', 'Loading official exam count');
       const isHe = copyLang === 'he' || /[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
@@ -181,11 +181,19 @@ window.HazzardSections = (() => {
   async function officialCounts(copy, chapter, rows) {
     const base = /^(?:\d+|law)s$/.test(chapter) ? chapter.slice(0, -1) : chapter;
     const special = base === 'law' || base === 'articles';
-    const [data, catalog, specialIds] = await Promise.all([
-      HazzardEvidence.load(), HazzardQuestionData.catalog(),
-      special ? HazzardMCQ.preload().then(([, , , collections]) => base === 'law' ? collections.israeliLawEthics.ids : (collections.suppliedArticles?.ids || [])) : []
-    ]);
-    const official = new Set(catalog.filter(q => q.kind === 'past' && !q.retired && data.questions[q.id]).map(q => q.id));
+    let data, official, specialIds = [];
+    if (!special && /^\d+$/.test(base) && window.HazzardHomeSummary) {
+      data = await HazzardEvidence.forChapter(base);
+      official = new Set(Object.keys(data.questions || {}));
+    } else {
+      const [ev, catalog, ids] = await Promise.all([
+        HazzardEvidence.load(), HazzardQuestionData.catalog(),
+        special ? HazzardMCQ.preload().then(([, , , collections]) => base === 'law' ? collections.israeliLawEthics.ids : (collections.suppliedArticles?.ids || [])) : []
+      ]);
+      data = ev;
+      specialIds = ids;
+      official = new Set(catalog.filter(q => q.kind === 'past' && !q.retired && data.questions[q.id]).map(q => q.id));
+    }
     const members = new Set(special ? specialIds : HazzardEvidence.studyIds(data, base));
     const title = rows.find(row => row.heading.tagName === 'H1');
     const byHeading = new Map(rows.map(row => [row.heading, row]));
@@ -292,6 +300,7 @@ window.HazzardSections = (() => {
       link.href = href;
       link.textContent = label;
       link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         const target = new URL(link.href, location.href);
         const current = new URL(location.href);
         current.searchParams.delete('panel');
@@ -484,11 +493,22 @@ window.HazzardSections = (() => {
       }
       const outline = document.getElementById('readerSectionOutline');
       if (outline) {
+        let activeOutlineBtn = null;
         for (const btn of outline.querySelectorAll('.reader-section-link')) {
           const isCurrent = !!headingId && btn.dataset.jump === headingId;
           btn.classList.toggle('is-active', isCurrent);
-          if (isCurrent) btn.setAttribute('aria-current', 'location');
+          if (isCurrent) { btn.setAttribute('aria-current', 'location'); activeOutlineBtn = btn; }
           else btn.removeAttribute('aria-current');
+        }
+        if (activeOutlineBtn && !outline.hidden) {
+          const ul = outline.querySelector('ul');
+          if (ul && ul.scrollHeight > ul.clientHeight) {
+            const ur = ul.getBoundingClientRect(), br = activeOutlineBtn.getBoundingClientRect();
+            if (br.top < ur.top + 20 || br.bottom > ur.bottom - 20) {
+              const delta = (br.top + br.height / 2) - (ur.top + ur.height / 2);
+              ul.scrollTop = Math.max(0, Math.min(ul.scrollHeight - ul.clientHeight, ul.scrollTop + delta));
+            }
+          }
         }
       }
     }
@@ -567,17 +587,29 @@ window.HazzardSections = (() => {
       label.textContent = 'Sections';
       outline.setAttribute('aria-labelledby', label.id);
       links.append(makeList(rows, new Map(), copy.lang));
-      outline.append(label, links);
-      document.querySelector('main').append(outline);
+      const infoSrc = document.getElementById('chapterInfoButton');
+      const outlineInfo = document.createElement('button');
+      outlineInfo.type = 'button';
+      outlineInfo.className = 'outline-info-btn';
+      outlineInfo.dataset.chapterInfo = '';
+      outlineInfo.textContent = 'Printed table notes';
+      outlineInfo.hidden = !infoSrc || infoSrc.hidden;
+      outlineInfo.onclick = () => document.getElementById('chapterInfoButton')?.click();
+      outline.append(label, links, outlineInfo);
+      const rv = document.getElementById('readerViewport');
+      if (rv) rv.before(outline); else document.querySelector('main').prepend(outline);
       const desktop = matchMedia('(min-width: 1200px)');
       function layout() {
         const visible = desktop.matches && !reader.hidden && !scroll.inert;
         outline.hidden = !visible;
+        const srcBtn = document.getElementById('chapterInfoButton');
+        outlineInfo.hidden = !srcBtn || srcBtn.hidden;
         document.body.classList.toggle('with-section-outline', visible);
       }
       const observer = new MutationObserver(layout);
       observer.observe(reader, {attributes: true, attributeFilter: ['hidden']});
       observer.observe(scroll, {attributes: true, attributeFilter: ['inert']});
+      if (infoSrc) observer.observe(infoSrc, {attributes: true, attributeFilter: ['hidden']});
       desktop.addEventListener('change', layout);
       disposers.push(()=>{observer.disconnect();desktop.removeEventListener('change',layout);});
       layout();

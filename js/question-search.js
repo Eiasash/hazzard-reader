@@ -56,7 +56,7 @@ window.HazzardQuestionSearch = (() => {
         results.scrollTop=scroll;
       }catch(error){if(turn===serial)status.textContent=error.message||'Question search unavailable. Try again.';}
     }
-    function hide(){clearTimeout(timer);serial++;if(screen.hidden)return;screen.hidden=true;host.hidden=false;}
+    function hide(){clearTimeout(timer);serial++;if(screen.hidden)return;const restore=screen.contains(document.activeElement);screen.hidden=true;host.hidden=false;if(restore)requestAnimationFrame(()=>{const t=document.getElementById('findToggle');if(t&&!t.closest('[hidden],[inert]'))t.focus({preventScroll:true});});}
     function restore(){
       const state=history.state?.hazzardQuestionSearch;
       if(!state){serial++;if(!screen.hidden)hide();return;}

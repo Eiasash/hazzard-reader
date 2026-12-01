@@ -170,7 +170,7 @@ window.HazzardLawCards = (() => {
       const line=document.createElement('p');line.dir=primaryDir(docTitle);
       if(line.dir==='rtl')line.style.unicodeBidi='isolate';
       const wrap=item.url&&/^https?:\/\//i.test(item.url)?document.createElement('a'):document.createElement('span');
-      if(wrap.tagName==='A')wrap.href=item.url;
+      if(wrap.tagName==='A'){wrap.href=item.url;wrap.target='_blank';wrap.rel='noopener noreferrer';}
       const docBdi=document.createElement('bdi');docBdi.dir=primaryDir(docTitle);
       cardText(docBdi,docTitle,layout);isolateLocators(docBdi);
       wrap.append(docBdi);
