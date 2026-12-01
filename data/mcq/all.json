@@ -2917,7 +2917,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "A stroke can impair swallowing and blunt the cough response. **Silent aspiration can occur in roughly one-third of stroke patients with dysphagia.** That percentage applies to people with a swallowing disorder, not to all stroke survivors.\n\n**A. Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. AHA/ASA rehabilitation guidance cites about 25% at discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage.\n**B. Shoulder pain in 10% with arm weakness.** Painful hemiplegic shoulders are common. Reported poststroke estimates of roughly 34% to 84% substantially exceed 10%, although cohorts differ.\n**C. Depression in 5%.** Reported rates vary widely with diagnostic method and timing, but 5% markedly understates the usual burden.\n**D. Silent aspiration in about 30% with dysphagia.** Lack of coughing does not prove that swallowing is safe.\n\nReference · Hazzard 8e, p. 831. AHA/ASA Guidelines for Adult Stroke Rehabilitation and Recovery, 2016. First-ever stroke continence cohort, PMID 22321907.",
+    "explanation": "A stroke can impair swallowing and blunt the cough response. **Silent aspiration can occur in roughly one-third of stroke patients with dysphagia.** That percentage applies to people with a swallowing disorder, not to all stroke survivors.\n\n**A. Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. The 2016 AHA/ASA guideline reported about 25% at hospital discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage.\n**B. Shoulder pain in 10% with arm weakness.** Painful hemiplegic shoulders are common. Reported poststroke estimates of roughly 34% to 84% substantially exceed 10%, although cohorts differ.\n**C. Depression in 5%.** Reported rates vary widely with diagnostic method and timing, but 5% markedly understates the usual burden.\n**D. Silent aspiration in about 30% with dysphagia.** Lack of coughing does not prove that swallowing is safe.\n\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907.",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 20,
@@ -2940,7 +2940,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. AHA/ASA rehabilitation guidance cites about 25% at discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage."
+          "body": ". Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. The 2016 AHA/ASA guideline reported about 25% at hospital discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage."
         }
       ],
       [
@@ -2990,7 +2990,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 831. AHA/ASA Guidelines for Adult Stroke Rehabilitation and Recovery, 2016. First-ever stroke continence cohort, PMID 22321907."
+        "text": "\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907."
       }
     ]
   },
@@ -25506,7 +25506,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "יש להתחיל מוקדם ככל האפשר. חלון הטיפול הרגיל באלטפלאז בחולה מתאים עם זמן התחלה ידוע הוא עד 4.5 שעות. בחירה לטיפול מאוחר יותר לפי הדמיה היא מסלול נפרד.\n\n**א. עד 3 שעות מתחילת התסמינים** — שלוש שעות הן חלק מן החלון הרגיל, אך אינן הגבול העליון.\n**ב. עד 4.5 שעות מתחילת התסמינים** — זה הגבול העליון בחלון הרגיל לחולה מתאים עם זמן התחלה ידוע.\n**ג. עד 6 שעות מתחילת התסמינים** — טיפול מאוחר יותר מחייב קריטריונים ייעודיים לבחירה.\n**ד. עד 24 שעות מתחילת התסמינים** — חלון של יממה עשוי להתייחס לצנתור בחולים נבחרים.\n\nאסמכתא · Hazzard 8e, pp966–969; AHA/ASA acute ischemic stroke guideline, 2026.",
+    "explanation": "יש להתחיל מוקדם ככל האפשר. חלון הטיפול הרגיל באלטפלאז בחולה מתאים עם זמן התחלה ידוע הוא עד 4.5 שעות. אם החולה אינו מתאים לצנתור מוחי והדמיית פרפוזיה אוטומטית מראה רקמה בת־הצלה, תרומבוליזה תוך־ורידית עשויה לשפר את התפקוד גם בחלון המאוחר: ביקיצה עם תסמיני שבץ בתוך 9 שעות מאמצע השינה, או 4.5–9 שעות מהמועד האחרון שבו היה ידוע שאין תסמינים.\n\n**א. עד 3 שעות מתחילת התסמינים** — שלוש שעות הן חלק מן החלון הרגיל, אך אינן הגבול העליון.\n**ב. עד 4.5 שעות מתחילת התסמינים** — זה הגבול העליון בחלון הרגיל לחולה מתאים עם זמן התחלה ידוע.\n**ג. עד 6 שעות מתחילת התסמינים** — טיפול מאוחר יותר מחייב קריטריונים ייעודיים לבחירה.\n**ד. עד 24 שעות מתחילת התסמינים** — חלון של יממה עשוי להתייחס לצנתור בחולים נבחרים.\n\nאסמכתא · Hazzard 8e, pp966–969; AHA/ASA acute ischemic stroke guideline, 2026. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 20,
@@ -25546,7 +25546,7 @@
     ],
     "explanationParts": [
       {
-        "text": "יש להתחיל מוקדם ככל האפשר. חלון הטיפול הרגיל באלטפלאז בחולה מתאים עם זמן התחלה ידוע הוא עד 4.5 שעות. בחירה לטיפול מאוחר יותר לפי הדמיה היא מסלול נפרד.\n"
+        "text": "יש להתחיל מוקדם ככל האפשר. חלון הטיפול הרגיל באלטפלאז בחולה מתאים עם זמן התחלה ידוע הוא עד 4.5 שעות. אם החולה אינו מתאים לצנתור מוחי והדמיית פרפוזיה אוטומטית מראה רקמה בת־הצלה, תרומבוליזה תוך־ורידית עשויה לשפר את התפקוד גם בחלון המאוחר: ביקיצה עם תסמיני שבץ בתוך 9 שעות מאמצע השינה, או 4.5–9 שעות מהמועד האחרון שבו היה ידוע שאין תסמינים.\n"
       },
       {
         "options": [
@@ -25569,7 +25569,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · Hazzard 8e, pp966–969; AHA/ASA acute ischemic stroke guideline, 2026."
+        "text": "\nאסמכתא · Hazzard 8e, pp966–969; AHA/ASA acute ischemic stroke guideline, 2026. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530."
       }
     ],
     "sourceChecked": {
@@ -32541,7 +32541,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Focused swallowing assessment after stroke follows a two-part sequence typically led by a speech-language pathologist. **Begin with a noninstrumental clinical (bedside) evaluation of history, voice, oropharyngeal sensorimotor function, and carefully selected trial swallows.**\n\n**A. Insert a nasogastric feeding tube for temporary nutrition.** Placing an enteral feeding tube is a management decision made only after evaluating swallowing function, expected recovery, tube-related harms, and the patient's goals.\n**B. Perform a noninstrumental bedside clinical evaluation.** The clinical noninstrumental examination identifies immediate signs of impairment and determines whether an instrumental study is needed to characterize bolus flow or exclude silent aspiration.\n**C. Observe tolerance of a regular diet during usual meals.** Allowing an unassessed regular meal exposes the patient to a full bolus before airway protection is evaluated, and poststroke aspiration can occur without overt coughing.\n**D. Proceed directly to an oropharyngeal videofluoroscopic study.** Videofluoroscopy is usually the second step in the two-part sequence, guided by questions raised during the bedside clinical assessment.\n\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7.",
+    "explanation": "Focused swallowing assessment after stroke follows a two-part sequence typically led by a speech-language pathologist. **Begin with a noninstrumental clinical (bedside) evaluation of history, voice, oropharyngeal sensorimotor function, and carefully selected trial swallows.**\n\n**A. Insert a nasogastric feeding tube for temporary nutrition.** Placing an enteral feeding tube is a management decision made only after evaluating swallowing function, expected recovery, tube-related harms, and the patient's goals.\n**B. Perform a noninstrumental bedside clinical evaluation.** The clinical noninstrumental examination identifies immediate signs of impairment and determines whether an instrumental study is needed to characterize bolus flow or exclude silent aspiration.\n**C. Observe tolerance of a regular diet during usual meals.** Allowing an unassessed regular meal exposes the patient to a full bolus before airway protection is evaluated, and poststroke aspiration can occur without overt coughing.\n**D. Proceed directly to an oropharyngeal videofluoroscopic study.** Start at the bedside when the patient can participate. After acute ischemic stroke, if the patient fails the bedside swallow screen or neurologic deficits prevent participation, either flexible endoscopic evaluation of swallowing (FEES) or videofluoroscopy is reasonable to assess aspiration risk and dysphagia severity.\n\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -32583,7 +32583,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proceed directly to an oropharyngeal videofluoroscopic study.** Videofluoroscopy is usually the second step in the two-part sequence, guided by questions raised during the bedside clinical assessment."
+          "body": ". Proceed directly to an oropharyngeal videofluoroscopic study.** Start at the bedside when the patient can participate. After acute ischemic stroke, if the patient fails the bedside swallow screen or neurologic deficits prevent participation, either flexible endoscopic evaluation of swallowing (FEES) or videofluoroscopy is reasonable to assess aspiration risk and dysphagia severity."
         }
       ]
     ],
@@ -32612,7 +32612,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7."
+        "text": "\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530."
       }
     ],
     "content_changed": true
@@ -122236,7 +122236,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "When cognitive impairment prevents consistent verbal self-report, pain with limb movement may manifest as agitation. **Use a nonverbal observational pain scale and obtain observations from family or caregivers.**\n\n**A. Nonverbal observational scale and caregiver input.** Hazzard states that a nonverbal observational pain scale is indicated when patients have difficulty responding to pain questions, alongside input from family or caregivers.\n**B. Visual analog line scale.** Table 68-3 notes that the VAS has high failure rates and low reliability and recommends avoiding it in older adults.\n**C. Open-ended wellbeing questions.** Hazzard advises simple, transparent questions (such as 'Does this hurt?' rather than 'How are you doing?'), and observational tools when questioning fails.\n**D. Western Ontario arthritis index (WOMAC).** Table 68-4 describes WOMAC as a 41-item arthritis-specific tool that is difficult to use, unsuitable for a patient who cannot answer simple pain questions.\n\nReference · Hazzard 8e, pp. 1058–1059, Tables 68-3 and 68-4.",
+    "explanation": "When cognitive impairment prevents consistent verbal self-report, pain with limb movement may manifest as agitation. **Use a nonverbal observational pain scale and obtain observations from family or caregivers.**\n\n**A. Nonverbal observational scale and caregiver input.** Hazzard states that a nonverbal observational pain scale is indicated when patients have difficulty responding to pain questions, alongside input from family or caregivers.\n**B. Visual analog line scale.** Table 68-3 notes that the VAS has high failure rates and low reliability and recommends avoiding it in older adults.\n**C. Open-ended wellbeing questions.** Hazzard advises simple, transparent questions (such as 'Does this hurt?' rather than 'How are you doing?'), and observational tools when questioning fails.\n**D. Western Ontario arthritis index (WOMAC).** WOMAC asks 24 questions about arthritis pain, stiffness and physical function. It requires self-report, which this patient cannot provide.\n\nReference · Hazzard 8e, pp. 1058–1059, Tables 68-3 and 68-4; WOMAC 3.1 Osteoarthritis Index (womac.com/womac/).",
     "ref": "Hazzard Ch 68 — PAIN MANAGEMENT",
     "images": [],
     "topic": 36,
@@ -122281,7 +122281,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Western Ontario arthritis index (WOMAC).** Table 68-4 describes WOMAC as a 41-item arthritis-specific tool that is difficult to use, unsuitable for a patient who cannot answer simple pain questions."
+          "body": ". Western Ontario arthritis index (WOMAC).** WOMAC asks 24 questions about arthritis pain, stiffness and physical function. It requires self-report, which this patient cannot provide."
         }
       ]
     ],
@@ -122310,7 +122310,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1058–1059, Tables 68-3 and 68-4."
+        "text": "\nReference · Hazzard 8e, pp. 1058–1059, Tables 68-3 and 68-4; WOMAC 3.1 Osteoarthritis Index (womac.com/womac/)."
       }
     ],
     "content_changed": true

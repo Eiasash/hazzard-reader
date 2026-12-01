@@ -164,7 +164,7 @@ periodically because older persons are especially prone to develop delirium duri
 
 <a id="p123"></a>**[p. 123]**
 
-baseline and the clinical situation. The Confusion Assessment Method, which has an Intensive Care Unit version, provides a guide to interpreting such changes and assesses acute change or fluctuating course, inattention, disorganized thinking, and altered level of consciousness. The Ultra Brief two-item bedside screen asks patients to list the days of the week backward and what day of the week it is. Older persons who develop delirium should have their cognition reassessed several weeks later (see Chapter 58).
+baseline and the clinical situation. The Confusion Assessment Method, which has an Intensive Care Unit version, provides a guide to interpreting such changes and assesses acute change or fluctuating course, inattention, disorganized thinking, and altered level of consciousness. The Ultra Brief two-item bedside screen asks patients to list the days of the week backward and what day of the week it is. *[sic — the book’s own [Table 58-3, p884](?chapter=58#book-table-58-3), asks for today’s weekday and the months backward from December.]* Older persons who develop delirium should have their cognition reassessed several weeks later (see Chapter 58).
 
 ### <span id="ch8-mood" data-reader-metadata="exam"></span>Affective Assessment (See Also Chapter 65)
 

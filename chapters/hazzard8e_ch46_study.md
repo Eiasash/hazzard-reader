@@ -34,7 +34,7 @@ High-risk flags: age **>75y**, age >65 with scheduled surgery **≥3h**, hospita
 
 Braden scale scores **six** risk domains (<a href="?chapter=46#p683">p683</a>).
 
-Reassessment cadence: acute care every shift; home health weekly ×**4** weeks then every other week; NH weekly ×**4** weeks then quarterly (<a href="?chapter=46#p683">p683</a>).
+Reassess pressure-injury risk every shift in acute care. In home health, reassess weekly for **4 weeks**, then every other week depending on the patient’s condition and visit frequency. In nursing homes, reassess weekly for **4 weeks**, then quarterly and whenever the resident’s condition changes (<a href="?chapter=46#p683">p683</a>).
 
 General turning interval **q2–3h** (<a href="?chapter=46#p683">p683</a>); RCT of **942** NH residents on high-density foam mattresses randomized to q2h/q3h/q4h turning (<a href="?chapter=46#p683">p683</a>) found no significant difference in PI incidence: **2.5%** vs **0.6%** vs **3.1%** (<a href="?chapter=46#p684">p684</a>).
 
@@ -47,6 +47,12 @@ Prophylactic silicone foam dressings (critical care patients) cut heel PI (**3%*
 **<a href="?chapter=46#book-table-46-1">Table 46-1</a>** risk-factor–specific interventions: incontinence/moisture → scheduled toileting/prompted voiding if responsive, check-and-change programs otherwise, plus protective creams; friction/shearing → cornstarch/lubricants between surfaces plus footboards; dry skin → gentle cleansers, moisturize, inspect daily, avoid massaging reddened areas (<a href="?chapter=46#p683">p683</a>).
 
 **Pitfall.** **Table heading.** <a href="?chapter=46#book-table-46-1">Table 46-1</a>'s column header reads "PREVENTION INTERVENTONS" (sic, typo in the original) (<a href="?chapter=46#p683">p683</a>).
+
+### Itchy, fissured shins in an older adult
+
+**Asteatotic eczema** produces fine cracks and scale on very dry skin, often over the shins in winter. Ask about frequent hot baths and harsh soaps. Apply a thick moisturizer regularly and avoid irritants. If patches are red and inflamed, add a mild topical corticosteroid such as hydrocortisone for a few days.
+
+Source: Harrison 21e, chapter 57, p376. For the brief steroid course, see [DermNet, Asteatotic eczema](https://dermnetnz.org/topics/asteatotic-eczema). Tested: [June 2022 Q13](?chapter=bank&q=mcq-afc82d0e912ff00e3c80ab3e).
 
 ## Recognizing and staging injury
 

@@ -152,7 +152,7 @@ High-risk features include persistently abnormal vital signs, GI bleed or acute 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6391efa1061274125cfe4d1b"><span>June 2026 Q68</span> Aging of the baroreflex</a> <a class="study-source-link" href="?chapter=45#p666" aria-label="exam reference, p666">p666</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1dfbf73e2dc873a06712d01b"><span>December 2021 Q77</span> Drugs and orthostatic syncope</a> <a class="study-source-link" href="?chapter=45#p668" aria-label="8e teaching passage, p668">p668</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1dfbf73e2dc873a06712d01b"><span>December 2021 Q77</span> Torsades on ECG: amiodarone, levofloxacin and escitalopram prolong QT; rivaroxaban does not</a> <a class="study-source-link" href="?chapter=45#p673" aria-label="8e high-risk ECG findings, p673">p673</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-66fec28ab46cb543ad7d9cf3"><span>May 2024 Q59</span> Postprandial pooling</a> <a class="study-source-link" href="?chapter=45#p668" aria-label="exam reference, p668">p668</a></p>
 

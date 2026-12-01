@@ -60,6 +60,8 @@ nursing or assisted-living facility. Because of the many available frailty scale
 
 *Table 27-2, printed p. 373.*
 
+> Current practice (not the book): The Edmonton Frail Scale has 11 scored prompts and a maximum of 17 points. [Rolfson et al., Table 1](https://doi.org/10.1093/ageing/afl041).
+
 See Chapter 42 for more discussion of frailty.
 
 Gait speed: Gait speed is a direct or indirect component of many frailty scales, and slower gait speeds are associated with poor health and reduced ability to function. This single measure used during preoperative evaluation before cardiac surgeries is an independent predictor for increased in-hospital mortality, major complications, and discharge to a health care facility. As there are multiple factors that impact walking abilities, gait speed should be used to refine estimates of surgical risk and to identify those who may need more in-depth presurgical evaluation.

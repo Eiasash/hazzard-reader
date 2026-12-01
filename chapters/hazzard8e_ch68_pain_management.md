@@ -120,6 +120,8 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 
 > *Table 68-4 — Multidimensional pain scales for pain measurement (printed p. 1059).*
 
+> Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10. [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
+
 <a id="p1060"></a>**[p. 1060]**
 
 ![Table 68-5](hazzard8e_ch68_table68-5_p1060.png)

@@ -44,6 +44,8 @@ Standard secondary-hypertension guidelines developed for younger patients also a
 
 > Current practice (not the book): Use plasma free or urinary fractionated metanephrines for suspected catecholamine excess. Overnight dexamethasone suppression is one initial test for suspected hypercortisolism. [Pheochromocytoma guideline, recommendation 1.1](https://academic.oup.com/jcem/article/99/6/1915/2537399) · [Cushing syndrome guideline, recommendations 3.2–3.4](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome).
 
+**Hypertensive encephalopathy** is an emergency. With acute confusion or seizures attributable to severe hypertension, start titratable IV labetalol or nicardipine under continuous blood-pressure monitoring. Limit the initial fall in mean arterial pressure to **20–25% over several hours** to preserve cerebral perfusion. [British and Irish Hypertension Society, Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169/).
+
 ## Cardiovascular benefit, frailty and time to benefit
 
 <span data-practice-ids="mcq-7faf3ea2990c59570295210c" data-reader-metadata="exam"></span>
