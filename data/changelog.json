@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v383",
+      "date": "2026-12-01",
+      "changes": [
+        "Daily Review brings back new misses sooner. Practice separates wording updates and repeat decisions, search finds Harrison lessons, and notebook backups include pending notes."
+      ]
+    },
+    {
       "version": "v382",
       "date": "2026-12-01",
       "changes": [
