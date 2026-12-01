@@ -276,6 +276,75 @@ window.HazzardStudyPage = (() => {
       }
     }
   }
+  // Israel/Hebrew sections form one block at the end of every Study page. Moved at
+  // display time, after highlight units were registered in source order, so saved
+  // marks keep their ids and the chapter files keep their sentences.
+  const TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
+  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,'+TRAILING;
+  function israelHeading(el){
+    if(el.matches('details.study-group[data-study-group="israel"]'))return true;
+    if(!el.matches('h2'))return false;
+    const text=sourceText(el),he=(text.match(/[א-ת]/g)||[]).length,en=(text.match(/[A-Za-z]/g)||[]).length;
+    return family(text)==='israel'||/^israel/i.test(text)||he>en;
+  }
+  function moveIsraelLast(copy){
+    const kids=[...copy.children],sections=[];
+    for(let i=0;i<kids.length;i++){
+      if(!israelHeading(kids[i]))continue;
+      const section=[kids[i]];
+      if(kids[i].matches('h2'))while(i+1<kids.length&&!kids[i+1].matches(SECTION_END))section.push(kids[++i]);
+      sections.push(section);
+    }
+    if(!sections.length)return;
+    const inSection=new Set(sections.flat());
+    let anchor=null;
+    for(let i=kids.length-1;i>=0&&(kids[i].matches(TRAILING)||inSection.has(kids[i]));i--)if(!inSection.has(kids[i]))anchor=kids[i];
+    const lastContent=kids.findLast(el=>!inSection.has(el)&&!el.matches(TRAILING));
+    if(!lastContent||sections[0][0].compareDocumentPosition(lastContent)&Node.DOCUMENT_POSITION_PRECEDING)return;
+    for(const el of sections.flat())anchor?anchor.before(el):copy.append(el);
+  }
+  // "Tested: June 2025 Q30 · June 2025 Q54" → "Tested: June 2025: Q30, Q54". Display only,
+  // after highlights were restored; every question keeps its own link and href.
+  const BANK_LINK=/[?&]chapter=bank&(?:amp;)?q=/;
+  function groupTested(copy){
+    const walker=document.createTreeWalker(copy,NodeFilter.SHOW_TEXT),starts=[];
+    while(walker.nextNode()){const n=walker.currentNode;if(n.data.includes('Tested:')&&!n.parentElement.closest('[data-reader-metadata],.memory-aid-source,a,.study-tested-line'))starts.push(n);}
+    for(const start of starts){
+      const block=start.parentElement.closest('p,li');if(!block||block.dataset.testedGrouped)continue;
+      const items=[];let gapNodes=[],seenStart=false,broken=false;
+      const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+      while(w.nextNode()){
+        const n=w.currentNode;
+        if(!seenStart){if(n===start){seenStart=true;gapNodes=[];}continue;}
+        const link=n.parentElement.closest('a[href]');
+        if(link&&block.contains(link)){
+          const last=items[items.length-1];
+          if(last?.link===link){last.nodes.push(n);continue;}
+          const gap=gapNodes.map(g=>g.data).join('');
+          if(!BANK_LINK.test(link.getAttribute('href')||'')||!(items.length?/^[\s·,;]*(?:and)?[\s·,;]*$/:/^\s*$/).test(gap))break;
+          items.push({link,nodes:[n],gap:gapNodes});gapNodes=[];continue;
+        }
+        if(n.parentElement.closest('[data-reader-metadata]'))continue;
+        gapNodes.push(n);
+        if(!/^[\s·,;]*(?:and)?[\s·,;]*$/.test(gapNodes.map(g=>g.data).join('')))break;
+      }
+      for(const item of items){
+        const text=item.link.textContent.trim(),m=/^(.+?)\s+(Q\d+)$/.exec(text);
+        if(!m||item.nodes.length!==1||!item.nodes[0].data.includes(m[1])){broken=true;break;}
+        item.sitting=m[1];item.q=m[2];
+      }
+      if(broken||!items.length)continue;
+      items.forEach((item,i)=>{
+        const fresh=!i||items[i-1].sitting!==item.sitting;
+        if(i&&item.gap.length){item.gap[0].data=fresh?' · ':', ';for(const g of item.gap.slice(1))g.data='';}
+        if(fresh){const s=document.createElement('span');s.className='tested-sitting';s.dataset.readerMetadata='tested-sitting';s.textContent=item.sitting+': ';item.link.before(s);}
+        const node=item.nodes[0];node.data=node.data.replace(item.sitting,'').replace(/^\s+/,'');
+        if(!item.link.hasAttribute('aria-label'))item.link.setAttribute('aria-label',item.sitting+' '+item.q);
+      });
+      block.dataset.testedGrouped='';
+      if(/^\s*(?:Tested|Source):/.test(block.textContent))block.classList.add('study-tested-line');
+    }
+  }
   function tagPageCitations(copy) {
     for (const link of copy.querySelectorAll('a[href*="#p"]')) {
       const href = link.getAttribute('href') || '';
@@ -303,6 +372,7 @@ window.HazzardStudyPage = (() => {
       mountNumbers(copy);
       mergeRepeats(copy);
     }
+    if(/^\d+s$/.test(String(chapter))){moveIsraelLast(copy);groupTested(copy);}
     tagPageCitations(copy);
       if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
         const numbers = copy.querySelector('#study-key-numbers');

@@ -153,28 +153,39 @@ window.HazzardSections = (() => {
   }
 
   // Sub-sections and the Cram card titles fold under their parent row. Closed by default,
-  // except the group holding the current section; the reader's own choices are kept in
-  // this chapter's place record (hazzard-place-v1) beside the page's other disclosures.
+  // except the group holding the current section. The reader's own choices are kept in
+  // this chapter's place record (hazzard-place-v1): sheetOpen / sheetClosed with their own
+  // time, sheetAt. Only a tap on a group writes them; position saves carry them over as stored.
   const PLACE_KEY = 'hazzard-place-v1';
-  let groupChapter = '', groupOpen = new Set(), groupClosed = new Set(), activeGroupKey = null;
-  const groupKey = row => row.heading.matches('#chapter-cram > summary,#memory-aids > summary') ? 'cram' : 'sec:' + row.title.replace(/\s+/g, ' ').trim().slice(0, 48);
-  function readPlaces() { try { const v = JSON.parse(localStorage.getItem(PLACE_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch { return null; } }
-  function loadGroupState(chapter) {
-    groupChapter = chapter; activeGroupKey = null;
-    const p = readPlaces()?.chapters?.[chapter];
+  let groupChapter = '', groupTitle = () => '', groupOpen = new Set(), groupClosed = new Set(), activeGroupKey = null;
+  // Keyed by the heading id, so two sections with the same title (treatment, treatment-2) stay independent.
+  const groupKey = row => row.heading.matches('#chapter-cram > summary,#memory-aids > summary') ? 'cram' : 'sec:' + row.heading.id;
+  function readPlaces() { try { const v = JSON.parse(localStorage.getItem(PLACE_KEY) || '{}'); return v && typeof v === 'object' && !Array.isArray(v) ? v : null; } catch { return null; } }
+  function readGroupState() {
+    const p = readPlaces()?.chapters?.[groupChapter];
     groupOpen = new Set(Array.isArray(p?.sheetOpen) ? p.sheetOpen : []);
     groupClosed = new Set(Array.isArray(p?.sheetClosed) ? p.sheetClosed : []);
   }
-  function groupPlaceFields(chapter) {
-    if (chapter !== groupChapter) return {};
-    return {...(groupOpen.size ? {sheetOpen: [...groupOpen]} : {}), ...(groupClosed.size ? {sheetClosed: [...groupClosed]} : {})};
+  function loadGroupState(chapter, title) {
+    groupChapter = chapter; groupTitle = title || (() => ''); activeGroupKey = null;
+    readGroupState();
   }
-  function saveGroupState() {
-    const all = readPlaces(), entry = all?.chapters?.[groupChapter];
-    if (!entry) return; // the next place save carries the choice (placeFields)
+  function saveGroupChoice(key, open) {
+    const all = readPlaces();
+    if (!all) return false; // an unreadable record stays untouched for recovery
+    all.chapters = all.chapters && typeof all.chapters === 'object' ? all.chapters : {};
+    // The first choice on a page with no saved place yet creates a valid entry at the top of the
+    // chapter with time 0, so any real reading position (here or in a backup) still wins.
+    const entry = all.chapters[groupChapter] ||= {chapter: groupChapter, title: String(typeof groupTitle === 'function' ? groupTitle() : groupTitle), unit: null, snippet: '', ratio: 0, at: 0};
+    // Start from what is stored now (another tab may have changed a different group).
+    const opened = new Set(Array.isArray(entry.sheetOpen) ? entry.sheetOpen : []), closed = new Set(Array.isArray(entry.sheetClosed) ? entry.sheetClosed : []);
+    if (open) { opened.add(key); closed.delete(key); } else { closed.add(key); opened.delete(key); }
     delete entry.sheetOpen; delete entry.sheetClosed;
-    Object.assign(entry, groupPlaceFields(groupChapter));
-    try { (window.HazzardStorage?.setItem || localStorage.setItem.bind(localStorage))(PLACE_KEY, JSON.stringify(all)); } catch {}
+    if (opened.size) entry.sheetOpen = [...opened];
+    if (closed.size) entry.sheetClosed = [...closed];
+    entry.sheetAt = Date.now();
+    groupOpen = opened; groupClosed = closed;
+    try { (window.HazzardStorage?.setItem || localStorage.setItem.bind(localStorage))(PLACE_KEY, JSON.stringify(all)); return true; } catch { return false; }
   }
   function setGroupOpen(group, open) {
     group.classList.toggle('is-open', open);
@@ -185,6 +196,7 @@ window.HazzardSections = (() => {
     if (kids) kids.hidden = !open;
   }
   function applyGroups(root) {
+    readGroupState(); // a restore or another tab may have changed the stored choices
     for (const group of root?.querySelectorAll('.section-group') || []) {
       const key = group.dataset.groupKey;
       setGroupOpen(group, groupOpen.has(key) || (key === activeGroupKey && !groupClosed.has(key)));
@@ -197,8 +209,7 @@ window.HazzardSections = (() => {
     if (!key) return;
     event.preventDefault();
     const open = !group.classList.contains('is-open');
-    if (open) { groupOpen.add(key); groupClosed.delete(key); } else { groupClosed.add(key); groupOpen.delete(key); }
-    saveGroupState();
+    saveGroupChoice(key, open);
     for (const root of document.querySelectorAll('.section-picker-list,#readerSectionOutline > ul')) {
       for (const g of root.querySelectorAll('.section-group')) if (g.dataset.groupKey === key) setGroupOpen(g, open);
     }
@@ -498,7 +509,7 @@ window.HazzardSections = (() => {
 
   let loadCounts=()=>{};
   let release=()=>{};
-  function mount({copy, scroll, landOnHeading}) {
+  function mount({copy, scroll, landOnHeading, title}) {
     installSheetGestures();
     release();release=()=>{};targets=new Map();loadCounts=()=>{};refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
@@ -534,7 +545,7 @@ window.HazzardSections = (() => {
       if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
     }
     const {bar: chapterBar, syncActive: syncChapterBar} = buildChapterBar(copy, chapter);
-    loadGroupState(chapter);
+    loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     picker.append(makeList(rows, existing, copy.lang));
@@ -731,5 +742,5 @@ window.HazzardSections = (() => {
       }
     }
   }
-  return {loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump,placeFields:groupPlaceFields};
+  return {loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
 })();

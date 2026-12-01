@@ -187,13 +187,28 @@ window.HazzardLawCards = (() => {
       const cleaned=withoutFiles(text,files);if(!cleaned)continue;
       const p=document.createElement('p');p.dir=primaryDir(cleaned);if(p.dir==='rtl')p.style.unicodeBidi='isolate';cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
     }
+    // A basis shared by several linked questions is shown once, with one compact
+    // list of those questions grouped by sitting ("2020: Q47 · Practice: Q1166, Q1719").
+    const groups=new Map();
     for(const q of card.questions||[]){
       if(!q.showBasis&&!q.editionComparison)continue;
       const body=withoutFiles([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '));
+      if(!groups.has(body))groups.set(body,[]);groups.get(body).push(q);
+    }
+    for(const [body,qs] of groups){
       const p=document.createElement('p');p.dir=primaryDir(body);if(p.dir==='rtl')p.style.unicodeBidi='isolate';
-      const qBdi=document.createElement('bdi');qBdi.dir='ltr';qBdi.textContent=HazzardEvidence.label(q);
+      const qBdi=document.createElement('bdi');qBdi.dir='ltr';
+      if(qs.length===1)qBdi.textContent=HazzardEvidence.label(qs[0]);
+      else{
+        const bySitting=new Map();
+        for(const q of qs){const s=HazzardEvidence.sittingLabel(String(q.sitting)).replace(' · Basic track',' Basic');if(!bySitting.has(s))bySitting.set(s,[]);bySitting.get(s).push('Q'+q.number);}
+        qBdi.className='law-source-questions';
+        qBdi.textContent=[...bySitting].map(([s,ns])=>s+': '+ns.join(', ')).join(' · ');
+      }
       const bBdi=document.createElement('bdi');bBdi.dir=primaryDir(body);cardText(bBdi,body,layout);isolateLocators(bBdi);
-      p.append(qBdi,' — ',bBdi);details.append(p);
+      if(qs.length===1)p.append(qBdi,' — ',bBdi);
+      else{const list=document.createElement('p');list.className='law-source-questions-line';list.dir='ltr';list.append(qBdi);p.append(bBdi);details.append(p);p.after(list);continue;}
+      details.append(p);
     }
     return details.childElementCount>1?details:null;
   }
@@ -237,17 +252,33 @@ window.HazzardLawCards = (() => {
     const source=sourcesFor(card,layout);if(source)section.append(source);
     return section;
   }
+  // "Harrison 22e ch. 26 – Title" → edition heading + "Ch. 26 · Title" row label.
+  function harrisonParts(title){
+    const m=/^(Harrison\s+(?:\d+e|edition unconfirmed))\s+ch\.\s*(\d+)\s*(?:[–—-]\s*(.*))?$/i.exec(String(title||'').trim());
+    return m?{edition:m[1],label:'Ch. '+m[2]+(m[3]?' · '+m[3]:''),chapter:Number(m[2])}:{edition:'',label:String(title||''),chapter:0};
+  }
+  const editionNumber=edition=>Number((/(\d+)e\b/.exec(edition)||[])[1]||0);
   function sourceIndex(cards,selected){
     const details=document.createElement('details'),heading=document.createElement('summary');
     details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Harrison chapters (P005)';details.append(heading);
     details.addEventListener('toggle',()=>{
       if(!details.open||details.childElementCount>1)return;
-      const list=document.createElement('ul');
+      const editions=new Map();
       for(const card of cards){
         if(card.id===selected)continue;
-        const li=document.createElement('li'),a=document.createElement('a');a.href=sourceURL(card.id,true);a.textContent=card.studyTitle||card.title;li.append(a);list.append(li);
+        const parts=harrisonParts(card.studyTitle||card.title);
+        if(!editions.has(parts.edition))editions.set(parts.edition,[]);
+        editions.get(parts.edition).push([parts,card]);
       }
-      details.append(list);
+      // Newest edition first; chapters in book order under each edition.
+      for(const [edition,rows] of [...editions].sort((a,b)=>editionNumber(b[0])-editionNumber(a[0]))){
+        if(edition){const h=document.createElement('h3');h.className='law-source-edition';h.textContent=edition;details.append(h);}
+        const list=document.createElement('ul');list.className='law-source-list';
+        for(const [parts,card] of rows.sort((a,b)=>a[0].chapter-b[0].chapter)){
+          const li=document.createElement('li'),a=document.createElement('a');a.href=sourceURL(card.id,true);a.textContent=parts.label;li.append(a);list.append(li);
+        }
+        details.append(list);
+      }
     });
     return details;
   }
@@ -311,7 +342,7 @@ window.HazzardLawCards = (() => {
     }
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);
     isolateLocators(copy);
-    window.HazzardChapterContent?.wrapInlineCitations?.(wrap);
+    window.HazzardChapterContent?.wrapInlineCitations?.(wrap,{plain:'.law-lesson > ul > li'});
   }
 
 
@@ -323,7 +354,9 @@ window.HazzardLawCards = (() => {
       const {cards} = await read();
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
         const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
-        return {title:card.studyTitle || card.title, href:sourceURL(card.id, true),
+        // Listed under "Harrison lessons": the row names edition and chapter only.
+        const parts = harrisonParts(card.studyTitle || card.title);
+        return {title:parts.edition ? parts.edition.replace(/^Harrison\s+/i, '') + ' · ' + parts.label : parts.label, href:sourceURL(card.id, true),
           passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])].map(text => ({text, search:HazzardSearchTerms.prepare(text)}))};
       });
     }
