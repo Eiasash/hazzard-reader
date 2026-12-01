@@ -33,15 +33,21 @@
 :is(#reader #copy, #panel #cramBody) .inline-cite-group a[href] {
   font-size: 1em !important;
 }
-:is(#reader #copy, #panel #cramBody) .memory-aid-source a[href] {
-  display: inline !important;
-  min-inline-size: 0 !important;
-  min-block-size: 0 !important;
-  vertical-align: baseline;
+/* Lines made only of links (Cram "Tested:" / printed-page lines, Study "Tested:" lines): 65% lettering,
+   but each question or page is its own padded tap box (32px tall, spaced from its neighbour) and the
+   line wraps between boxes. Inline-block, not flex, keeps the spaces inside a link ("June 2026: Q92"). */
+:is(#reader #copy, #panel #cramBody) :is(.memory-aid-source a[href], .study-tested-line a[href*="chapter=bank"]) {
+  display: inline-block !important;
+  min-inline-size: 32px !important;
+  min-block-size: 32px !important;
+  line-height: 32px;
+  box-sizing: border-box;
+  vertical-align: middle;
+  text-align: center;
   font-size: 1em !important;
-  margin: 0;
-  padding-inline: 0;
-  padding-block: 2px;
+  margin: 0 2px;
+  padding-block: 0;
+  padding-inline: 6px;
   white-space: nowrap;
 }
 /* "Hazzard 8e · printed pNNN" and "Tested: ..." lines: citation size, like a.cite-line. */

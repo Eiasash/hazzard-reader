@@ -250,7 +250,8 @@ body #copy p > a.cite-line[href] {
 /* Study "Tested: ..." / "Source: ... Tested: ..." lines: the whole line at citation size. */
 body #copy :is(p,li).study-tested-line {font-size:0.65em}
 body #copy :is(p,li).study-tested-line :is(a[href],.inline-cite-group) {font-size:1em!important}
-body #copy :is(p,li):not(.study-tested-line) .tested-sitting {font-size:0.65em}
+/* A repeated sitting and its separator stay in the text (saved highlights quote them) but are not shown. */
+body #copy .tested-repeat {display:none}
 /* Current-practice and figure source links: one small size for every link in the list
    (a URL with "#page=" no longer turns one of them into an inline page cite). */
 #copy .clinical-sources a[href] {

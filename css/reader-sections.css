@@ -249,8 +249,9 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
   content: '';
   inline-size: 7px;
   block-size: 7px;
-  border-inline-end: 2px solid currentColor;
-  border-block-end: 2px solid currentColor;
+  /* Physical sides: the rotations below give › closed (‹ in Hebrew) and ⌄ open in both directions. */
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
   transform: rotate(-45deg);
   transition: transform .15s ease;
 }

@@ -155,7 +155,8 @@ window.HazzardSections = (() => {
   // Sub-sections and the Cram card titles fold under their parent row. Closed by default,
   // except the group holding the current section. The reader's own choices are kept in
   // this chapter's place record (hazzard-place-v1): sheetOpen / sheetClosed with their own
-  // time, sheetAt. Only a tap on a group writes them; position saves carry them over as stored.
+  // times (sheetTimes per group, sheetAt for the latest). Only a tap on a group writes them;
+  // position saves carry them over as stored.
   const PLACE_KEY = 'hazzard-place-v1';
   let groupChapter = '', groupTitle = () => '', groupOpen = new Set(), groupClosed = new Set(), activeGroupKey = null;
   // Keyed by the heading id, so two sections with the same title (treatment, treatment-2) stay independent.
@@ -183,7 +184,14 @@ window.HazzardSections = (() => {
     delete entry.sheetOpen; delete entry.sheetClosed;
     if (opened.size) entry.sheetOpen = [...opened];
     if (closed.size) entry.sheetClosed = [...closed];
-    entry.sheetAt = Date.now();
+    // Each group keeps the time of its own last tap (sheetTimes), so a backup restore merges
+    // group by group and an unrelated choice made on another device survives.
+    const now = Date.now(), times = entry.sheetTimes && typeof entry.sheetTimes === 'object' && !Array.isArray(entry.sheetTimes) ? {...entry.sheetTimes} : {};
+    // A record from before sheetTimes: its other groups keep their old time, not this tap's.
+    const old = Number.isFinite(entry.sheetAt) ? entry.sheetAt : 0;
+    for (const k of [...opened, ...closed]) if (!Number.isFinite(times[k])) times[k] = old;
+    entry.sheetTimes = {...times, [key]: now};
+    entry.sheetAt = now;
     groupOpen = opened; groupClosed = closed;
     try { (window.HazzardStorage?.setItem || localStorage.setItem.bind(localStorage))(PLACE_KEY, JSON.stringify(all)); return true; } catch { return false; }
   }
@@ -595,9 +603,9 @@ window.HazzardSections = (() => {
       const groupChanged = groupNow !== activeGroupKey;
       activeGroupKey = groupNow;
       const outline = document.getElementById('readerSectionOutline');
-      if (outline && groupChanged && groupNow && !groupClosed.has(groupNow)) {
-        for (const g of outline.querySelectorAll('.section-group')) if (g.dataset.groupKey === groupNow) setGroupOpen(g, true);
-      }
+      // The full state (saved choices + the current group unless closed) on every change of group,
+      // so a group opened only because it was current closes again once reading moves on.
+      if (outline && groupChanged) applyGroups(outline);
       if (outline) {
         let activeOutlineBtn = null;
         for (const btn of outline.querySelectorAll('.reader-section-link')) {
@@ -606,7 +614,8 @@ window.HazzardSections = (() => {
           if (isCurrent) { btn.setAttribute('aria-current', 'location'); activeOutlineBtn = btn; }
           else btn.removeAttribute('aria-current');
         }
-        if (activeOutlineBtn && !outline.hidden) {
+        // A link inside a closed group has no boxes: leave the outline where the reader put it.
+        if (activeOutlineBtn && !outline.hidden && activeOutlineBtn.getClientRects().length) {
           const ul = outline.querySelector('ul');
           if (ul && ul.scrollHeight > ul.clientHeight) {
             const ur = ul.getBoundingClientRect(), br = activeOutlineBtn.getBoundingClientRect();
@@ -694,6 +703,7 @@ window.HazzardSections = (() => {
       label.textContent = 'Sections';
       outline.setAttribute('aria-labelledby', label.id);
       links.append(makeList(rows, new Map(), copy.lang));
+      applyGroups(links); // saved open groups show from the first outline paint
       links.addEventListener('click', toggleGroup);
       const infoSrc = document.getElementById('chapterInfoButton');
       const outlineInfo = document.createElement('button');

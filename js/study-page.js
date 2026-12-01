@@ -334,11 +334,17 @@ window.HazzardStudyPage = (() => {
         item.sitting=m[1];item.q=m[2];
       }
       if(broken||!items.length)continue;
+      // No character of the line is changed or removed: saved highlights quote it and their offsets
+      // index it on every redraw. A repeated sitting and its " · " are hidden (still in the text),
+      // and the shown ":" and ", " are reader metadata outside the highlight text.
+      const metadata=text=>{const s=document.createElement('span');s.className='tested-sitting';s.dataset.readerMetadata='tested-sitting';s.textContent=text;return s;};
+      const hide=node=>{const s=document.createElement('span');s.className='tested-repeat';node.before(s);s.append(node);};
       items.forEach((item,i)=>{
         const fresh=!i||items[i-1].sitting!==item.sitting;
-        if(i&&item.gap.length){item.gap[0].data=fresh?' · ':', ';for(const g of item.gap.slice(1))g.data='';}
-        if(fresh){const s=document.createElement('span');s.className='tested-sitting';s.dataset.readerMetadata='tested-sitting';s.textContent=item.sitting+': ';item.link.before(s);}
-        const node=item.nodes[0];node.data=node.data.replace(item.sitting,'').replace(/^\s+/,'');
+        const node=item.nodes[0],cut=node.data.indexOf(item.sitting)+item.sitting.length;
+        const rest=node.splitText(cut);
+        if(fresh)rest.before(metadata(':'));
+        else{for(const g of item.gap)hide(g);item.gap.at(-1)?.parentElement.after(metadata(', '));hide(node);}
         if(!item.link.hasAttribute('aria-label'))item.link.setAttribute('aria-label',item.sitting+' '+item.q);
       });
       block.dataset.testedGrouped='';
