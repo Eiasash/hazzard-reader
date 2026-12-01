@@ -64,6 +64,10 @@
 .review-progress span {color:var(--muted);font-size:var(--type-label)}
 .review-session progress {display:block;width:100%;height:.45em;accent-color:var(--accent)}
 .review-intervals {margin:.4em 0}
+.review-session-tools {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:calc(6px * var(--fs,1));margin:calc(4px * var(--fs,1)) 0}
+.review-session-tools>.review-intervals {margin:0}
+.review-session-tools>.review-intervals[open] {flex:1 0 100%}
+.review-mistakes-btn {min-height:44px;padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1));border:1px solid var(--accent);border-radius:calc(18px * var(--fs,1));background:var(--accent-soft);color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);white-space:normal;text-align:center}
 .practice-empty {margin:1em 0;padding:1em;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 .sim-pick {display:grid;gap:.3em;margin:1em 0;padding:.6em .8em;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
 .sim-pick>legend,.sim-pick label,.sim-duration,.sim-custom {font:600 var(--type-control)/1.4 var(--ui)}

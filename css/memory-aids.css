@@ -24,22 +24,29 @@
   justify-content: center;
   min-inline-size: 44px !important;
   min-block-size: 44px !important;
+  max-inline-size: 100%;
   vertical-align: middle;
   margin-block: -10px;
   padding-inline: 6px;
   box-sizing: border-box;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a[href] {
   display: inline-flex !important;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   min-inline-size: 44px !important;
   min-block-size: 44px !important;
+  max-inline-size: 100%;
   vertical-align: middle;
   margin-block: -6px;
   padding-inline: 6px;
   box-sizing: border-box;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite:only-child {
   justify-content: flex-start;

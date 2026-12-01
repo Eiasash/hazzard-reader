@@ -1139,17 +1139,15 @@ window.HazzardMCQ = (() => {
     function practicePage(q){
       if(q.kind!=='practice')return null;
       const checked=q.sourceChecked||{},source=q.ref||'',locator=String(checked.locator||'');
-      const citation=(q.explanation||'').match(/^(?:Reference|אסמכתא) · [^\n]+/mu)?.[0]||'';
-      const named=/Hazzard/i.test(source),reviewed=/Hazzard/i.test(checked.source||'')||/Hazzard/i.test(locator)||/Hazzard\s+8e/i.test(citation);
+      const parsed=window.HazzardEvidence?.parseHazzardReference?.(q.explanation||'',bookChapters);
+      const named=/Hazzard|\u05d4\u05d6\u05d0\u05e8\u05d3/i.test(source),reviewed=/Hazzard|\u05d4\u05d6\u05d0\u05e8\u05d3/i.test(checked.source||'')||/Hazzard|\u05d4\u05d6\u05d0\u05e8\u05d3/i.test(locator)||!!parsed;
       const chapter=String(q.bookChapter||q.chapter),own=bookChapters.find(c=>c.chapter===chapter);
       const inOwn=p=>!!own&&own.start<=p&&p<=own.end;
-      const hazzardClause=citation.match(/\bHazzard\s+8e\b([^;\n]*?)(?=(?:\.\s+[A-Z]|\s*;\s*(?!pp?\.?|ch|פרק|עמ)|$))/iu)?.[1]||'';
-      const citePages=[...hazzardClause.matchAll(/(?:\bpp?\.?|עמ[׳']|עמוד(?:ים)?)\s*(\d+)(?:\s*[–-]\s*(\d+))?\b/giu)].flatMap(m=>[Number(m[1]),...(m[2]?[Number(m[2])]:[])]);
-      for(const m of hazzardClause.replace(/\b(?:Table|Figure|Box|Ch(?:apter)?\.?|פרק|טבלה|איור)\s*\d+(?:[-–]\d+[a-z]?)?/giu,' ').matchAll(/,\s*(\d{2,4})\b/gu))citePages.push(Number(m[1]));
-      const locPage=reviewed?Number(locator.match(/(?:(?:Hazzard\s*8e\s*[,·]?\s*)?(?:(?:Ch(?:apter)?\.?|פרק)\s*\d+\s*[,·–-]?\s*)?\bpp?\.?\s*|^)(\d+)\b/i)?.[1]):0;
-      const refPage=named?Number(source.match(/\bpp?\.?\s*(\d+)\b/i)?.[1]):0;
+      const citePages=parsed?.ranges?.flatMap(r=>r.start===r.end?[r.start]:[r.start,r.end])||[];
+      const locPage=reviewed?Number(locator.match(/(?:(?:Hazzard\s*8e\s*[,·]?\s*)?(?:(?:Ch(?:apter)?\.?|\u05e4\u05e8\u05e7)\s*\d+\s*[,·–-]?\s*)?(?:\bpp?\.?|\u05e2\u05de[\u05f3']?)\s*|^)(\d+)\b/i)?.[1]):0;
+      const refPage=named?Number(source.match(/(?:\bpp?\.?|\u05e2\u05de[\u05f3']?)\s*(\d+)\b/i)?.[1]):0;
       const printed=Number(q.bookPage)
-        ||(locPage&&citePages.includes(locPage)&&(inOwn(locPage)||!citePages.some(inOwn))?locPage:0)
+        ||(locPage&&parsed?.pageSet?.has(locPage)&&(inOwn(locPage)||!citePages.some(inOwn))?locPage:0)
         ||citePages.find(inOwn)||citePages[0]
         ||(locPage&&(inOwn(locPage)||!refPage||!inOwn(refPage))?locPage:0)
         ||refPage;
@@ -1198,7 +1196,16 @@ window.HazzardMCQ = (() => {
           const c=ref.chapters[0];
           html+='<p class="meta"><a class="mcq-chapter-link" href="?chapter='+encodeURIComponent(c)+'&amp;examBack=1&amp;chapterTop=1">'+escape('Read chapter '+c+' · '+(chapterTitles[c]||''))+'</a></p>';
         }
-        for(const p of ref.pages)html+=p.available?'<button class="mcq-page-link" data-page="'+p.page+'">Open page '+p.page+'</button>':'<span class="mcq-page-unavailable">Page '+p.page+' · chapter '+escape(p.chapter||'?')+' unavailable in reader</span>';
+        const citedSet=HazzardEvidence.parseHazzardReference?.(q.explanation||'',bookChapters)?.pageSet;
+        const listedPages=new Set();
+        for(const p of ref.pages){
+          listedPages.add(p.page);
+          const outsideRef=citedSet&&!citedSet.has(p.page);
+          html+=p.available?'<button class="mcq-page-link" data-page="'+p.page+'">'+(outsideRef?'Official citation · p. ':'Open page ')+p.page+'</button>':'<span class="mcq-page-unavailable">Page '+p.page+' · chapter '+escape(p.chapter||'?')+' unavailable in reader</span>';
+        }
+        if(citedSet)for(const r of HazzardEvidence.parseHazzardReference(q.explanation||'',bookChapters)?.ranges||[]){
+          if(!listedPages.has(r.start)&&r.chapter)html+='<button class="mcq-page-link" data-page="'+r.start+'">Open page '+r.start+'</button>';
+        }
         for(const p of ref.supportPages||[])if(p.available)html+='<button class="mcq-page-link" data-page="'+p.page+'">Teaching passage · p. '+p.page+'</button>';
         for(const teaching of ref.relatedTeaching||[]){
           const href='?chapter='+encodeURIComponent(teaching.chapter)+'&amp;examBack=1#'+encodeURIComponent(teaching.anchor);
@@ -1225,59 +1232,51 @@ window.HazzardMCQ = (() => {
     function resolveReadingTargets(q){
       if(!q)return null;
       const ref=evidence.questions[q.id],practice=practicePage(q);
-      const pageUrl=p=>window.HazzardEvidence?.pageURL?HazzardEvidence.pageURL(p):('?chapter='+encodeURIComponent(p.readerChapter||p.chapter)+'&examBack=1#'+encodeURIComponent(p.anchor||(p.page?'p'+p.page:'')));
-      let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
-      const refPage=ref?.pages?.find(p=>p.available),supportPage=!refPage?ref?.supportPages?.find(p=>p.available):null,targetPage=refPage||supportPage;
-      if(targetPage){
-        readChapter=String(targetPage.readerChapter||targetPage.chapter);
-        readPage=targetPage.page;
-        readAnchor=targetPage.anchor||('p'+targetPage.page);
-        readHref=pageUrl(targetPage);
-        readLabel=(refPage?'Open book passage · p. ':'Teaching passage · p. ')+readPage;
-        isBookPage=true;
-      }else if(practice&&!practice.chapterStart){
-        readChapter=String(practice.chapter);
-        readPage=practice.page;
-        readAnchor='p'+practice.page;
-        readHref=pageUrl({chapter:readChapter,page:readPage,anchor:readAnchor});
-        readLabel='Open book passage · p. '+readPage;
-        isBookPage=true;
-      }else if(ref?.relatedTeaching?.length){
-        const t=ref.relatedTeaching[0];
-        readChapter=String(t.chapter);
-        readPage=Number(t.page||0);
-        readAnchor=t.anchor;
-        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1#'+encodeURIComponent(t.anchor);
-        readLabel='Teaching passage · '+t.label;
-        hasRelatedTeaching=true;
-      }else if(ref&&['title-8e','topic-8e','chapter-only'].includes(ref.status)&&ref.chapters?.[0]){
-        readChapter=String(ref.chapters[0]);
-        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
-        readLabel='Read chapter '+readChapter;
-        isChapterOnly=true;
-      }else if(practice&&practice.chapterStart){
-        readChapter=String(practice.chapter);
-        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
-        readLabel='Read chapter '+readChapter;
-        isChapterOnly=true;
-      }
+      const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
+      let {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks}=resolved;
       const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
-      const studyCandidates=q.requiredCard?[]:(readChapter&&/^\d+$/.test(readChapter)?[readChapter,...assigned]:assigned);
+      const isArticleItem=q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length));
+      const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
+      const rawCandidates=(q.requiredCard||isArticleItem)?[]:[readChapter,...assigned,...parsedChapters].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
+      const studyCandidates=[...new Set(rawCandidates)];
       let studyHref='',studyLabel='Study summary';
-      for(const c of studyCandidates){
-        if(evidence.study[c]){studyHref='?chapter='+encodeURIComponent(c+'s')+'&examBack=1';break;}
+      const spMap=evidence.studyPassages||{};
+      const citedPages=new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet?[...parsed.pageSet]:[])]);
+      const citedObjs=new Set((parsed?.objects||[]).map(o=>o.key));
+      const matchesStudy=c=>{
+        const sp=spMap[c];
+        if(!sp)return false;
+        if(sp.q?.has(q.id)||sp.q?.has(currentId(q.id)))return true;
+        for(const p of citedPages)if(sp.p?.has(p))return true;
+        for(const o of citedObjs)if(sp.o?.has(o))return true;
+        return false;
+      };
+      const matchedCh=studyCandidates.find(matchesStudy);
+      const chosenStudyCh=matchedCh||studyCandidates[0];
+      if(chosenStudyCh){
+        if(matchedCh){
+          const sp=spMap[chosenStudyCh];
+          const matchPage=(readPage&&sp?.p?.has(readPage)?readPage:[...citedPages].find(p=>sp?.p?.has(p)))||readPage||0;
+          studyLabel='Study passage';
+          studyHref='?chapter='+encodeURIComponent(chosenStudyCh+'s')+'&examBack=1&studyQ='+encodeURIComponent(currentId(q.id))+(matchPage?'&studyP='+matchPage:'')+'#study-target';
+        }else{
+          studyLabel='Study summary';
+          studyHref='?chapter='+encodeURIComponent(chosenStudyCh+'s')+'&examBack=1';
+        }
       }
       if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
-        readHref='?chapter=law&examBack=1';readLabel='Open law text';
-        if(!studyHref&&evidence.study.law)studyHref='?chapter=laws&examBack=1';
+        readHref='?chapter=law&examBack=1';refLinkHref=readHref;readLabel='Open law text';
+        if(!studyHref&&evidence.study.law){studyHref='?chapter=laws&examBack=1';studyLabel='Study summary';}
       }
-      if(!studyHref&&(q.chapter==='articles'||articleIds.has(q.id)))studyHref='?chapter=articles&examBack=1';
-      return {readHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,studyHref,studyLabel};
+      if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Study summary';}
+      return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,extraReadLinks,studyHref,studyLabel};
     }
     function readingBarHTML(targets){
       if(!targets||(!targets.readHref&&!targets.studyHref))return '';
+      const extras=(targets.extraReadLinks||[]).filter(l=>l.kind==='cited'||l.kind==='support'||l.kind==='teaching').slice(0,3);
       return '<div class="mcq-explanation-reading" data-reader-metadata="reading-bar" dir="ltr" lang="en">'+
         (targets.readHref?'<a class="mcq-ref-pill" data-standalone-link href="'+escape(targets.readHref)+'">'+escape(targets.readLabel||'Open book passage')+'</a>':'')+
+        extras.map(l=>'<a class="mcq-ref-pill" data-standalone-link href="'+escape(l.href)+'">'+escape(l.label)+'</a>').join('')+
         (targets.studyHref?'<a class="mcq-ref-pill mcq-ref-study" data-standalone-link href="'+escape(targets.studyHref)+'">'+escape(targets.studyLabel||'Study summary')+'</a>':'')+
         '</div>';
     }
@@ -1287,7 +1286,8 @@ window.HazzardMCQ = (() => {
       const refPara=mixed&&[...mixed.querySelectorAll('p')].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
       if(!refPara)return;
       refPara.classList.add('mcq-ref-bar');
-      if(targets?.readHref){
+      const refHref=targets?.refLinkHref!==undefined?targets.refLinkHref:targets?.readHref;
+      if(refHref){
         let link=refPara.querySelector('a.mcq-ref-link');
         if(!link){
           link=document.createElement('a');
@@ -1299,16 +1299,19 @@ window.HazzardMCQ = (() => {
           link.append(span);
           refPara.prepend(link);
         }
-        link.href=targets.readHref;
+        link.href=refHref;
       }
-      if(targets?.studyHref&&!refPara.querySelector('a.mcq-ref-study')){
-        const study=document.createElement('a');
-        study.className='mcq-ref-study';
-        study.setAttribute('data-standalone-link','');
-        study.dataset.readerMetadata='ref-links';
+      if(targets?.studyHref){
+        let study=refPara.querySelector('a.mcq-ref-study');
+        if(!study){
+          study=document.createElement('a');
+          study.className='mcq-ref-study';
+          study.setAttribute('data-standalone-link','');
+          study.dataset.readerMetadata='ref-links';
+          refPara.append(study);
+        }
         study.href=targets.studyHref;
-        study.textContent='Study passage';
-        refPara.append(study);
+        study.textContent=targets.studyLabel||'Study summary';
       }
     }
     function enhanceCardReadingLinks(content,q){
@@ -1325,13 +1328,16 @@ window.HazzardMCQ = (() => {
         upgraded.readHref=cardReadHref;
         upgraded.readLabel=cardLink.dataset.lawSource?'Open cited source':(cardLink.textContent.trim()||'Open cited source');
       }
-      if(cardStudyHref&&(!currentTargets.studyHref||currentTargets.studyHref==='?chapter=articles&examBack=1')){
+      if(cardStudyHref&&(!currentTargets.studyHref||currentTargets.studyHref==='?chapter=articles&examBack=1'||currentTargets.studyHref==='?chapter=laws&examBack=1')){
         upgraded.studyHref=cardStudyHref;
-        upgraded.studyLabel='Study summary';
+        upgraded.studyLabel=/#law-card-/.test(cardStudyHref)?'Study passage':'Study summary';
       }
       if(!upgraded.readHref&&cardStudyHref){
         upgraded.readHref=cardStudyHref;
-        upgraded.readLabel='Study summary';
+        upgraded.readLabel=upgraded.studyLabel||'Study summary';
+      }
+      if((cardReadHref||cardStudyHref)&&(!currentTargets.refLinkHref||currentTargets.refLinkHref==='?chapter=law&examBack=1'||currentTargets.isChapterOnly)){
+        upgraded.refLinkHref=cardReadHref||cardStudyHref;
       }
       let bar=expl.querySelector('.mcq-explanation-reading');
       if(!bar&&(upgraded.readHref||upgraded.studyHref)){
@@ -1344,14 +1350,14 @@ window.HazzardMCQ = (() => {
         const readPill=bar.querySelector('a.mcq-ref-pill:not(.mcq-ref-study)');
         if(readPill&&upgraded.readHref){readPill.href=upgraded.readHref;if(upgraded.readLabel)readPill.textContent=upgraded.readLabel;}
         const studyPill=bar.querySelector('a.mcq-ref-study');
-        if(studyPill&&upgraded.studyHref)studyPill.href=upgraded.studyHref;
+        if(studyPill&&upgraded.studyHref){studyPill.href=upgraded.studyHref;studyPill.textContent=upgraded.studyLabel||'Study summary';}
         else if(!studyPill&&upgraded.studyHref){
           const s=document.createElement('a');s.className='mcq-ref-pill mcq-ref-study';s.setAttribute('data-standalone-link','');s.href=upgraded.studyHref;s.textContent=upgraded.studyLabel||'Study summary';bar.append(s);
         }
       }
       const existingRefLink=expl.querySelector('.mcq-ref-bar a.mcq-ref-link');
-      if(existingRefLink&&upgraded.readHref)existingRefLink.href=upgraded.readHref;
-      else decorateExplanationReferences(expl,upgraded);
+      if(existingRefLink&&upgraded.refLinkHref)existingRefLink.href=upgraded.refLinkHref;
+      decorateExplanationReferences(expl,upgraded);
     }
     function syncCompanionMetadata(q){
       const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
@@ -1738,9 +1744,12 @@ window.HazzardMCQ = (() => {
         const totalDue=Math.max(list.length,reviewBatch?.totalDue||list.length);
         const scope=(officialReview?'Official exam questions':'All due questions')+(totalDue>list.length?' · '+list.length+' today of '+totalDue+' due':'');
         const intervals=HazzardReview.STEPS.join(' → ');
+        const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
+        const todaysMistakesCount=list.length&&position<list.length?HazzardReview.todaysMistakes(mistakesPool).length:0;
+        const mistakesControl=todaysMistakesCount?'<button type="button" class="review-mistakes-btn" data-mcq="review-todays-mistakes">Review today\u2019s mistakes ('+todaysMistakesCount+')</button>':'';
         return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">Review</h1><p class="meta">'+scope+'</p>'+
           (list.length?'<p class="review-progress"><strong>Question '+Math.min(position+1,list.length)+' of '+list.length+'</strong><span>'+done+' answered · '+Math.max(0,list.length-done)+' remaining</span></p><progress max="'+list.length+'" value="'+done+'" aria-label="Review session progress"></progress>':'')+
-          '<details class="review-intervals"><summary>Review intervals</summary><p>'+intervals+' days. A wrong or Unsure answer returns tomorrow and moves back one interval. A correct answer without Unsure moves to the next interval.</p></details></div>'+
+          '<div class="review-session-tools"><details class="review-intervals"><summary>Review intervals</summary><p>'+intervals+' days. A wrong or Unsure answer returns tomorrow and moves back one interval. A correct answer without Unsure moves to the next interval.</p></details>'+mistakesControl+'</div></div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -1938,18 +1947,18 @@ window.HazzardMCQ = (() => {
         const moreDue=list.length?(officialReview?HazzardReview.officialDue(items):HazzardReview.catalogDue(items)).length:0;
         const moreBtn=moreDue>0?'<button type="button" class="primary" data-mcq="review-more">Review '+Math.min(HazzardReview.dailySize(),moreDue)+' more</button> ':'';
         let nextNote='',mistakesBtn='';
-        if(!list.length){
+        if(moreDue===0){
           const nextDue=HazzardReview.nextDueDate(items,officialReview);
           if(nextDue){
             const tomorrow=HazzardReview.plus(HazzardReview.day(),1);
             const label=nextDue===tomorrow?'tomorrow':nextDue.slice(8,10)+'.'+nextDue.slice(5,7)+'.'+nextDue.slice(0,4);
             nextNote='<p class="meta">Next scheduled review: '+label+'.</p>';
           }
-          const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
-          const todaysMistakeIds=HazzardReview.todaysMistakes(mistakesPool);
-          if(todaysMistakeIds.length){
-            mistakesBtn='<button type="button" class="primary" data-mcq="review-todays-mistakes">Review today\u2019s mistakes ('+todaysMistakeIds.length+')</button> ';
-          }
+        }
+        const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
+        const todaysMistakeIds=HazzardReview.todaysMistakes(mistakesPool);
+        if(todaysMistakeIds.length){
+          mistakesBtn='<button type="button"'+(moreDue>0?'':' class="primary"')+' data-mcq="review-todays-mistakes">Review today\u2019s mistakes ('+todaysMistakeIds.length+')</button> ';
         }
         content.innerHTML='<div class="practice-empty"><h2>'+(!list.length?'Nothing due today':'Review complete')+'</h2>'+(moreDue>0?'<p class="meta">'+moreDue+' more due question'+(moreDue===1?'':'s')+' waiting.</p>':'')+nextNote+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'<a href="?chapter=bank&amp;browse=1">Browse the question bank</a></div></div>';
         return;
@@ -1980,7 +1989,7 @@ window.HazzardMCQ = (() => {
       const resultMessage=!state.checked
         ?(script.lang==='en'?'Unanswered · Answer: '+acceptedLabels:'לא נענתה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels)
         :(script.lang==='en'?(correct?'✓ Correct':'✕ Incorrect · '+acceptedLabels):correct?'✓ תשובה נכונה':'✕ תשובה שגויה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels);
-      content.innerHTML=(redoMode?'<p class="meta mcq-redo-progress">Updated question '+(position+1)+' of '+list.length+'</p>':'')+'<span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(redoMode?'':paceChip(q,state))+'<p class="meta mcq-topic-label"><span class="mcq-topic-text">'+escape(membership(q).map(t=>topics[t]||'').join(' · '))+(/^ima-harrison-(?:21|22)e-ch\d+$/.test(q.chapter||'')?' · '+escape(q.chapterTitle):(rc=>rc.length===1&&['law','laws'].includes(rc[0])?' · Israeli law':rc.length?' · Chapter'+(rc.length>1?'s ':' ')+escape(rc.join(', ')):'')(evidence.questions[q.id]?.chapters?.length?evidence.questions[q.id].chapters.map(String):q.chapter?[String(q.chapter)]:[]))+'</span> <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(q.label&&q.kind==='past'?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+      content.innerHTML=(redoMode?'<p class="meta mcq-redo-progress">Updated question '+(position+1)+' of '+list.length+'</p>':'')+'<span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(redoMode?'':paceChip(q,state))+'<p class="meta mcq-topic-label"><span class="mcq-topic-text">'+escape(membership(q).map(t=>topics[t]||'').join(' · '))+(/^ima-harrison-(?:21|22)e-ch\d+$/.test(q.chapter||'')?' · '+escape(q.chapterTitle):(rc=>rc.length===1&&['law','laws'].includes(rc[0])?' · Israeli law':rc.length?' · Chapter'+(rc.length>1?'s ':' ')+escape(rc.join(', ')):'')(evidence.questions[q.id]?.chapters?.length?evidence.questions[q.id].chapters.map(String):q.chapter?[String(q.chapter)]:[]))+'</span> <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(q.label&&q.kind==='past'&&!timedRun()?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         (state.olderVersion?'<p class="mcq-source-note" role="note">Answered on an older version. Saved answer retained; answer again to check this version.</p>':'')+(redoMode||paperReview?'<div class="mcq-confidence">'+revisionButtons(q)+'</div>':'<div class="mcq-confidence"><button data-mcq="unsure" title="Add to review without changing your answer" aria-pressed="'+unsurePressed+'">'+(unsurePressed?'✓ Unsure':'Unsure')+'</button>'+(canUndo?'<button class="mcq-answer-undo" data-mcq="undo">Undo</button>':'')+revisionButtons(q)+'</div>'+unsureStatus(q,state,review))+revisionStatus()+
         (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
         '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>'<div class="mcq-option-row'+(crossed.has(q.id,i)?' is-crossed':'')+'"><button class="mcq-option '+(state.checked&&state.selected===i?'selected ':'')+(shown&&accepted.includes(i)?'correct ':'')+(shown&&state.checked&&state.selected===i&&!correct?'wrong':'')+'" data-option="'+i+'" aria-pressed="'+(state.checked&&state.selected===i)+'" '+(lockOptions?'disabled':'')+'><span class="mcq-choice-id"><span class="mcq-letter">'+(letters[display]||String(display+1))+'</span>'+(shown&&(accepted.includes(i)||(state.checked&&state.selected===i))?'<span class="mcq-answer-mark">'+(accepted.includes(i)?'✓':'✕')+'</span>':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button><button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed.has(q.id,i)+'" aria-label="'+(crossed.has(q.id,i)?'Restore':'Cross out')+' option '+(letters[display]||String(display+1))+'" '+(lockOptions?'hidden':'')+' >'+(crossed.has(q.id,i)?'Restore':'Cross out')+'</button></div>').join('')+'</div>'+
@@ -2045,12 +2054,14 @@ window.HazzardMCQ = (() => {
             items=assigned?context.catalog.filter(q=>assigned.has(q.id)||q.chapter===chapter):context.catalog;
           }
           // Each hydrated official item carries the same bibliography as the full reference map.
-          evidence={study:context.evidence.study,questions:{...chapterData?.questions}};
+          evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
         }else if(reviewMode){
           [toc,topics,collections,items,evidence]=await Promise.all([json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardStudyHome.catalog(),HazzardEvidence.preload(),loadAliases()]);
+          if(window.HazzardHomeSummary)try{const ctx=await HazzardStudyHome.reviewContext();if(ctx?.evidence?.studyPassages)evidence.studyPassages=ctx.evidence.studyPassages;}catch{}
         }else{
           [,toc,topics,collections]=await preload();
           evidence=await HazzardEvidence.load();
+          if(window.HazzardHomeSummary)try{const ctx=await HazzardStudyHome.reviewContext();if(ctx?.evidence?.studyPassages)evidence.studyPassages=ctx.evidence.studyPassages;}catch{}
         }
         bookChapters=toc.chapters;
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
@@ -2303,7 +2314,15 @@ window.HazzardMCQ = (() => {
         return;
       }
       if(action==='review-todays-mistakes'&&reviewMode){
-        flushErrorRule();pinnedQuestionId=null;crossed.clear();
+        flushErrorRule();
+        if(reviewBatch){
+          const curList=visible();
+          const batchPos=position>=curList.length?reviewBatch.ids.length:Math.max(0,reviewBatch.ids.findIndex(id=>currentId(id)===curList[position].id));
+          rememberReviewPosition(batchPos);
+        }
+        saveView();
+        window.HazzardRouter?.saveCurrentSnapshot?.(location.href);
+        pinnedQuestionId=null;crossed.clear();
         const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
         const mistakeIds=HazzardReview.todaysMistakes(mistakesPool);
         if(mistakeIds.length)HazzardRouter.go(sessionURL(mistakeIds)+'&retry=1');
@@ -2360,7 +2379,9 @@ window.HazzardMCQ = (() => {
       if(button.dataset.image!==undefined){openImage(button.querySelector('img'));return;}
       if(button.dataset.page){
         const ref=evidence.questions[q.id],locations=ref?[...ref.pages,...(ref.supportPages||[])]:[];
-        const p=locations.find(source=>source.page===Number(button.dataset.page)&&source.available)||practicePage(q);
+        const targetPage=Number(button.dataset.page);
+        const dest=bookChapters.find(c=>c.start<=targetPage&&targetPage<=c.end);
+        const p=locations.find(source=>source.page===targetPage&&source.available)||(dest?{chapter:dest.chapter,page:targetPage,available:true}:practicePage(q));
         if(p){flushErrorRule();saveView();save();const url=new URL(location.href);url.search='';url.searchParams.set('chapter',p.readerChapter||p.chapter);url.searchParams.set('examBack','1');url.hash=p.anchor||'p'+p.page;openPreview(url.href,host,button);}
         return;
       }

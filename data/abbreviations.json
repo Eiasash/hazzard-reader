@@ -114,7 +114,8 @@
       "TST": "tuberculin skin test",
       "BCG": "bacillus Calmette-Guerin",
       "AFB": "acid-fast bacilli",
-      "ART": "antiretroviral treatment"
+      "ART": "antiretroviral treatment",
+      "CAP": "community-acquired pneumonia"
     },
     "106": {
       "PALTC": "postacute/long-term care",
@@ -161,7 +162,8 @@
       "DFA": "direct fluorescent antigen",
       "ELISA": "enzyme-linked immunosorbent assay",
       "POC": "point-of-care",
-      "PPE": "protective equipment"
+      "PPE": "protective equipment",
+      "CAP": "community-acquired pneumonia"
     },
     "10": {
       "POA": "Power of Attorney",
@@ -225,7 +227,9 @@
       "GEDC": "Geriatric Emergency Department Collaborative",
       "O3DY": "Ottawa 3DY",
       "GEM": "geriatric emergency medicine",
-      "GEAR": "Geriatric Emergency Care Applied Research"
+      "GEAR": "Geriatric Emergency Care Applied Research",
+      "CAM": "Confusion Assessment Method",
+      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders"
     },
     "16": {
       "NH": "nursing home",
@@ -258,7 +262,9 @@
       "AHRQ": "Agency for Healthcare Research and Quality",
       "EMR": "electronic medical records",
       "ACO": "accountable care organizations",
-      "ASPE": "Assistant Secretary for Planning and Evaluation"
+      "ASPE": "Assistant Secretary for Planning and Evaluation",
+      "APP": "advanced practice provider",
+      "CAPABLE": "Community Aging in Place—Advancing Better Living for Elders"
     },
     "18": {
       "ACO": "accountable care organizations",
@@ -367,7 +373,8 @@
       "MBCT": "mindfulness-based cognitive therapy",
       "MBI": "Meditation-based interventions",
       "SMT": "spinal manipulative therapy",
-      "SRE": "supervised rehabilitative exercise"
+      "SRE": "supervised rehabilitative exercise",
+      "CAM": "complementary and alternative medicine"
     },
     "25": {
       "MCC": "multiple chronic conditions",
@@ -401,7 +408,8 @@
       "MACE": "major adverse cardiac events",
       "ACS": "American College of Surgeons",
       "AGS": "American Geriatrics Society",
-      "LMWH": "low-molecular-weight heparin"
+      "LMWH": "low-molecular-weight heparin",
+      "ASA": "American Stroke Association"
     },
     "28": {
       "BIS": "bispectral index",
@@ -432,7 +440,8 @@
     "29": {
       "ERAS": "enhanced recovery after surgery",
       "SAGES": "Successful Aging after Elective Surgery",
-      "LOI": "loss of independence"
+      "LOI": "loss of independence",
+      "ASA": "American Society of Anesthesiologists"
     },
     "2": {
       "APOE": "Apolipoprotein E",
@@ -588,7 +597,8 @@
       "PVP": "photovaporization of the prostate",
       "PUL": "prostatic urethral lift",
       "TUIP": "Transurethral incision of the prostate",
-      "BACH": "Boston Area Community Health"
+      "BACH": "Boston Area Community Health",
+      "SMART": "Symptom Management After Reducing Therapy"
     },
     "39": {
       "SNS": "sympathetic nervous system",
@@ -640,7 +650,8 @@
       "NIA": "National Institute on Aging",
       "ITP": "Interventions Testing Program",
       "ACE": "angiotensin-converting enzyme",
-      "LDL-C": "low-density lipoprotein cholesterol"
+      "LDL-C": "low-density lipoprotein cholesterol",
+      "TAME": "Targeting Aging by Metformin"
     },
     "41": {
       "ARR": "absolute risk reduction",
@@ -665,7 +676,8 @@
     },
     "43": {
       "RACF": "residential aged care facilities",
-      "TUG": "Timed Up and Go"
+      "TUG": "Timed Up and Go",
+      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders"
     },
     "44": {
       "OSA": "obstructive sleep apnea",
@@ -819,7 +831,8 @@
       "TENS": "Transcutaneous electrical nerve stimulation",
       "AFO": "ankle-foot orthoses",
       "CABG": "coronary artery bypass graft",
-      "LSVT": "Lee Silverman Voice Treatment"
+      "LSVT": "Lee Silverman Voice Treatment",
+      "APP": "advanced practice provider"
     },
     "56": {
       "MCI": "mild cognitive impairment",
@@ -931,7 +944,8 @@
       "EPS": "Extrapyramidal symptoms",
       "HTA-SADD": "Health Technology Assessment Study of the Use of Antidepressants for Depression in Dementia",
       "MAOI": "monoamine oxidase inhibitor",
-      "AD": "Alzheimer disease"
+      "AD": "Alzheimer disease",
+      "CAM": "Confusion Assessment Method"
     },
     "61": {
       "SNpc": "substantia nigra pars compacta",
@@ -1031,7 +1045,8 @@
       "LP": "lumbar puncture",
       "ISAT": "International Subarachnoid Aneurysm Trial",
       "ANH": "artificial nutrition and hydration",
-      "AD": "Alzheimer disease"
+      "AD": "Alzheimer disease",
+      "ASA": "American Stroke Association"
     },
     "63": {
       "REM": "rapid eye movement",
@@ -1154,7 +1169,9 @@
       "LB": "lateral branch",
       "HA": "hyaluronic acid",
       "PRP": "platelet-rich plasma",
-      "ACT": "acceptance and commitment therapy"
+      "ACT": "acceptance and commitment therapy",
+      "CAS": "Colored Analog Scale",
+      "PAINAD": "Pain Assessment in Advanced Dementia"
     },
     "69": {
       "CGA": "comprehensive geriatric assessment",
@@ -1166,7 +1183,8 @@
       "CBSS": "community-based supports and services",
       "NIA": "National Institute on Aging",
       "AoA": "Administration on Aging",
-      "AAA": "Area Agencies on Aging"
+      "AAA": "Area Agencies on Aging",
+      "CAPABLE": "Community Aging in Place—Advancing Better Living for Elders"
     },
     "70": {
       "IPAL-ICU": "Improving Palliative Care in the ICU"
@@ -1224,7 +1242,10 @@
       "BMS": "bare metal stents",
       "DES": "drug-eluting stents",
       "PROMISE": "Prospective Multicenter Imaging Study for Evaluation of Chest Pain",
-      "ARRIVE": "Aspirin to Reduce Risks of Initial Vascular Events"
+      "ARRIVE": "Aspirin to Reduce Risks of Initial Vascular Events",
+      "ASA": "aspirin (acetylsalicylic acid)",
+      "GRACE": "Global Registry of Acute Coronary Events",
+      "TLR": "target lesion revascularization"
     },
     "75": {
       "TAVR": "Transcatheter aortic valve replacement",
@@ -1367,7 +1388,8 @@
       "BPAP": "bilevel positive airway pressure",
       "LVRS": "lung volume reduction surgery",
       "DFA": "direct fluorescent antibody",
-      "PCR": "polymerase chain reaction"
+      "PCR": "polymerase chain reaction",
+      "CAP": "community-acquired pneumonia"
     },
     "82": {
       "ESKD": "end-stage kidney disease",
@@ -1405,10 +1427,11 @@
       "PTRA": "percutaneous transluminal renal angioplasty",
       "MDRD": "Modification of Diet in Renal Disease",
       "PD": "peritoneal dialysis",
-      "AV": "access include arteriovenous",
+      "AV": "arteriovenous",
       "PCS": "physical component summary",
       "MCS": "mental component summary",
-      "DOPPS": "Dialysis Outcomes and Practice Patterns Study"
+      "DOPPS": "Dialysis Outcomes and Practice Patterns Study",
+      "ACR": "albumin-to-creatinine ratio"
     },
     "84": {
       "IBD": "inflammatory bowel disease",
@@ -1443,7 +1466,8 @@
       "GBS": "Glasgow-Blatchford score",
       "RS": "Rockall score",
       "MPI": "Multidimensional Prognostic Index",
-      "AAG": "Autoimmune atrophic gastritis"
+      "AAG": "Autoimmune atrophic gastritis",
+      "ASA": "aspirin (acetylsalicylic acid)"
     },
     "86": {
       "NAFLD": "nonalcoholic fatty liver disease",
@@ -1524,7 +1548,8 @@
       "CFS": "Clinical Frailty Scale",
       "NHTSA": "National Highway Traffic Safety Administration",
       "GEMU": "Geriatric Evaluation and Management Units",
-      "TAVR": "transcatheter aortic valve replacement"
+      "TAVR": "transcatheter aortic valve replacement",
+      "CAM": "Confusion Assessment Method"
     },
     "90": {
       "PCPT": "Prostate Cancer Prevention Trial",
@@ -1548,7 +1573,8 @@
       "CRPC": "Castration-resistant prostate cancer",
       "PFS": "progression-free survival",
       "HRR": "homologous recombination repair",
-      "ISUP": "International Society of Urological Pathology"
+      "ISUP": "International Society of Urological Pathology",
+      "CAP": "Cluster Randomized Trial of PSA Testing for Prostate Cancer"
     },
     "91": {
       "LDCT": "low-dose computed tomography",
@@ -1601,7 +1627,8 @@
       "IDH1": "isocitrate dehydrogenase 1",
       "HPV": "human papillomavirus",
       "NGS": "next-generation sequencing",
-      "GEJ": "gastroesophageal junction"
+      "GEJ": "gastroesophageal junction",
+      "PPE": "palmar-plantar erythrodysesthesia"
     },
     "93": {
       "BCC": "basal cell carcinoma",
@@ -1738,7 +1765,8 @@
       "TRH": "Thyrotropin-releasing hormone",
       "TRAb": "thyroid receptor antibodies",
       "ANCA": "antineutrophil cytoplasmic antibody",
-      "IL-2": "interleukin 2"
+      "IL-2": "interleukin 2",
+      "ACR": "American College of Radiology"
     },
     "99": {
       "AAA": "abdominal aortic aneurysm",
@@ -1768,12 +1796,16 @@
       "ACE": "angiotensin-converting enzyme",
       "ARB": "angiotensin receptor blocker",
       "SMBG": "self-monitoring of blood glucose",
-      "WISDM": "Wireless Innovation for Seniors With Diabetes Mellitus"
+      "WISDM": "Wireless Innovation for Seniors With Diabetes Mellitus",
+      "NPH": "neutral protamine Hagedorn"
     },
     "9": {
       "QDRS": "Quick Dementia Rating System",
       "NEO-FFI": "Neuroticism-Extroversion-Openness Five-Factor Inventory",
       "NPI": "Neuropsychiatric Inventory"
+    },
+    "53": {
+      "ASA": "American Society of Anesthesiologists"
     }
   },
   "global": {
@@ -1803,7 +1835,6 @@
     "AICA": "Anterior inferior cerebellar artery",
     "AICD": "APP intracellular domain",
     "AJCC": "American Joint Committee on Cancer",
-    "ALLHAT": "Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial",
     "AM-PAC": "Activity Measure for Post-Acute Care",
     "AMDA": "American Medical Directors Association",
     "AMPS": "Assessment of Motor and Process Skills",
@@ -1821,9 +1852,7 @@
     "ARIA-E": "amyloid-related imaging abnormalities-effusion",
     "ARNi": "Angiotensin receptor neprilysin inhibitor",
     "ARR": "absolute risk reduction",
-    "ARRIVE": "Aspirin to Reduce Risks of Initial Vascular Events",
     "ARTAG": "age-related tau astrogliopathy",
-    "ASA": "American Society of Anesthesiologists",
     "ASCCP": "American Society for Colposcopy and Cervical Pathology",
     "ASCO": "American Society of Clinical Oncology",
     "ASCT": "autologous stem cell transplant",
@@ -1831,7 +1860,6 @@
     "ASGE": "American Society of Gastrointestinal Endoscopy",
     "ASMP": "Arthritis Self-Management Program",
     "ASPE": "Assistant Secretary for Planning and Evaluation",
-    "ASPECTS": "Alberta Stroke Program Early CT Score",
     "ASWPD": "Advanced Sleep-Wake Phase Disorder",
     "ASyS": "Anti-Synthetase Syndrome",
     "AUASI": "American Urological Association Symptom Index",
@@ -1863,15 +1891,11 @@
     "CADASIL": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy",
     "CADM": "clinically amyopathic DM",
     "CALGB": "Cancer and Leukemia Group B",
-    "CAM": "Confusion Assessment Method",
     "CAM-ICU": "Confusion Assessment Method—ICU version",
-    "CAP": "community-acquired pneumonia",
-    "CAPABLE": "Community Aging in Place—Advancing Better Living for Elders",
     "CAPOX": "capecitabine and oxaliplatin",
     "CARET": "Comorbidity Alcohol Risk Evaluation Tool",
     "CARG": "Cancer and Aging Research Group",
     "CARG-BC": "Cancer and Aging Research Group–Breast Cancer",
-    "CAS": "Carotid artery stenting",
     "CAUTI": "Catheter-associated UTI",
     "CBS": "Corticobasal syndrome",
     "CBSS": "community-based supports and services",
@@ -1887,13 +1911,11 @@
     "CFS": "Clinical Frailty Scale",
     "CGA": "comprehensive geriatric assessment",
     "CHD": "coronary heart disease",
-    "CHIP": "clonal hematopoiesis of indeterminate potential",
     "CHS": "Cardiovascular Health Study",
     "CI-AKI": "Contrast-induced acute kidney injury",
     "CIMT": "Constraint-induced movement therapy",
     "CLND": "completion lymph node dissection",
     "CORAL": "Cardiovascular Outcomes in Renal Atherosclerotic Lesions",
-    "CORRONA": "Consortium of Rheumatology Researchers of North America",
     "CPAP": "continuous positive airway pressure",
     "CRAO": "central retinal artery occlusion",
     "CRC": "colorectal cancer",
@@ -1924,7 +1946,6 @@
     "DHEA-S": "dehydroepiandrosterone sulfate",
     "DHEAS": "dehydroepiandrosterone sulfate",
     "DHHS": "Department of Health and Human Services",
-    "DISH": "Diffuse idiopathic skeletal hyperostosis",
     "DLB": "dementia with Lewy bodies",
     "DLBCL": "diffuse large B-cell lymphoma",
     "DLCO": "diffusing capacity of the lung for carbon monoxide",
@@ -1949,7 +1970,6 @@
     "EDTA": "ethylenediaminetetraacetic acid",
     "EHRA": "European Heart Rhythm Association",
     "ELISA": "enzyme-linked immunosorbent assay",
-    "ENGAGES": "Electroencephalography Guidance of Anesthesia",
     "ENRD": "endoscopy-negative reflux disease",
     "EPOC": "Effective Practice and Organization of Care",
     "ERAS": "enhanced recovery after surgery",
@@ -1994,7 +2014,6 @@
     "GLP-1": "glucagon-like peptide-1",
     "GM-CSF": "granulocyte-macrophage colony-stimulating factor",
     "GPCOG": "General Practitioner Assessment of Cognition",
-    "GRACE": "Geriatric Resources for Assessment and Care of Elders",
     "GSV": "Geriatric Surgery Verification",
     "GWAS": "Genome-wide association studies",
     "GnRH": "gonadotropin-releasing hormone",
@@ -2017,7 +2036,6 @@
     "HLA": "human leukocyte antigen",
     "HMGCR": "HMG-CoA reductase",
     "HOCM": "hypertrophic obstructive cardiomyopathy",
-    "HOLD": "heel off-loading device",
     "HPA": "hypothalamic-pituitary-adrenal",
     "HPFS": "Health Professionals Follow-Up Study",
     "HRQL": "health-related quality of life",
@@ -2034,7 +2052,6 @@
     "IASP": "International Association for the Study of Pain",
     "ICAD": "intracranial atherosclerotic disease",
     "ICIQ": "Incontinence Questionnaire",
-    "IDEA": "International Duration Evaluation of Adjuvant therapy",
     "IDH1": "isocitrate dehydrogenase 1",
     "IDSA": "Infectious Diseases Society of America",
     "IFRT": "involved field radiotherapy",
@@ -2051,14 +2068,12 @@
     "IMRT": "intensity-modulated radiation therapy",
     "IMWG": "International Myeloma Working Group",
     "INSTI": "integrase strand transferase inhibitor",
-    "INTERACT": "Interventions to Reduce Acute Care Transfers",
     "IPAL-ICU": "Improving Palliative Care in the ICU",
     "IPMN": "intraductal papillary mucinous neoplasm",
     "IRAE": "immune-related adverse events",
     "IRBD": "idiopathic REM behavior disorder",
     "IROX": "irinotecan and oxaliplatin",
     "ISAT": "International Subarachnoid Aneurysm Trial",
-    "ISCHEMIA": "International Study of Comparative Health Effectiveness with Medical and Invasive Approaches",
     "ISNP": "Institutional Special Needs Plans",
     "ISSVD": "International Society for the Study of Vulvar Diseases",
     "ISUP": "International Society of Urological Pathology",
@@ -2126,14 +2141,12 @@
     "MultiRP": "multipotent repopulating progenitors",
     "NAFLD": "nonalcoholic fatty liver disease",
     "NAMS": "North American Menopause Society",
-    "NASCET": "North American Symptomatic Carotid Endarterectomy Trial",
     "NCCAM": "National Center for Complementary and Alternative Medicine",
     "NCCIH": "National Center for Complementary and Integrative Health",
     "NCCN": "National Comprehensive Cancer Network",
     "NCCTG": "North Central Cancer Treatment Group",
     "NCHS": "National Centers for Health Statistics",
     "NCI": "National Cancer Institute",
-    "NCLFUS": "Noncontact low frequency ultrasound therapy",
     "NCOA": "National Council on Aging",
     "NCQA": "National Committee for Quality Assurance",
     "NDGA": "nordihydroguaiaretic acid",
@@ -2186,11 +2199,8 @@
     "OSA": "obstructive sleep apnea",
     "OTC": "over-the-counter",
     "PAI-1": "plasminogen activator inhibitor-1",
-    "PAINAD": "Pain Assessment in Advanced Dementia",
-    "PALM": "Provider Assessment of Lipid Management",
     "PALTC": "postacute/long-term care",
     "PAMP": "pathogen-associated molecular patterns",
-    "PART": "primary age-related tauopathy",
     "PCMH": "patient-centered medical homes",
     "PCORI": "Patient-Centered Outcomes Research Institute",
     "PCPT": "Prostate Cancer Prevention Trial",
@@ -2220,14 +2230,9 @@
     "PINK1": "PTEN-induced kinase 1",
     "PLMD": "Periodic limb movement disorder",
     "PNFA": "Progressive nonfluent/agrammatic aphasia",
-    "POD": "Postoperative delirium",
-    "POLO": "Pancreas Cancer Olaparib Ongoing",
-    "POSH": "Perioperative Optimization of Senior Health",
     "PPA": "progressive aphasia",
     "PPE": "protective equipment",
-    "PRAISE": "Prospective Randomized Amlodipine Survival Evaluation",
     "PROMIS": "Patient-Reported Outcomes Measurement Information System",
-    "PROMISE": "Prospective Multicenter Imaging Study for Evaluation of Chest Pain",
     "PRP": "Platelet-rich plasma",
     "PSMA": "prostate-specific membrane antigen",
     "PST": "problem-solving therapy",
@@ -2238,17 +2243,14 @@
     "PTRA": "percutaneous transluminal renal angioplasty",
     "PTSD": "posttraumatic stress disorder",
     "PUFA": "polyunsaturated fatty acids",
-    "PUSH": "Pressure Ulcer Scale for Healing tool",
     "PVD": "Peripheral vascular disease",
     "PrEP": "pre-exposure prophylaxis",
     "QAPI": "Quality Assurance and Performance Improvement",
     "QDRS": "Quick Dementia Rating System",
     "RAAS": "renin-angiotensin-aldosterone system",
     "RACF": "residential aged care facilities",
-    "RADAR": "Recognizing Acute Delirium as part of Routine",
     "RANKL": "RANK ligand",
     "RBD": "REM sleep behavior disorder",
-    "REDUCE": "Reduction by Dutasteride of Prostate Cancer Events",
     "REM": "Rapid eye movement",
     "RIG-I": "retinoic acid-inducible gene-I",
     "RLS": "Restless legs syndrome",
@@ -2258,9 +2260,7 @@
     "RSV": "respiratory syncytial virus",
     "RT-PCR": "Reverse transcriptase polymerase chain reaction",
     "RUDAS": "Rowland Universal Dementia Assessment Scale",
-    "SAGES": "Successful Aging after Elective Surgery",
     "SAM-e": "S-Adenosylmethionine",
-    "SAMMPRIS": "Stenting and Aggressive Medical Management for Preventing Recurrent Stroke in Intracranial Stenosis",
     "SARM": "Selective androgen receptor modulators",
     "SAVR": "surgical aortic valve replacement",
     "SBAR": "Situation-Background-Assessment-Recommendation",
@@ -2274,13 +2274,11 @@
     "SES": "socioeconomic status",
     "SGLT": "sodium glucose transporter",
     "SHEA": "Society for Healthcare Epidemiology of America",
-    "SHINE": "Stroke Hyperglycemia Insulin Network Effort",
     "SIADH": "syndrome of inappropriate ADH secretion",
     "SIMOA": "single molecule array",
     "SIOG": "Society of Geriatric Oncology",
     "SLE": "Systemic lupus erythematosus",
     "SLNB": "sentinel lymph node biopsy",
-    "SMART": "Strategies for Management of Antiretroviral Therapy",
     "SMAST-G": "Short Michigan Alcohol Screening Test–Geriatric Version",
     "SMBG": "self-monitoring of blood glucose",
     "SMRC": "Self-Management Resource Center",
@@ -2288,26 +2286,19 @@
     "SNpr": "substantia nigra pars reticulata",
     "SOCS": "suppressor of cytokine signaling",
     "SOD1": "superoxide dismutase 1",
-    "SPACE": "Stent-Supported Percutaneous Angioplasty of the Carotid Artery versus Endarterectomy",
-    "SPARCL": "Stroke Prevention with Atorvastatin to Reduce Cholesterol Levels",
     "SPECT": "single-photon emission computed tomography",
     "SPEP": "serum protein electrophoresis",
-    "SPORT": "Spine Patient Outcomes Research Trial",
     "SPPB": "Short Physical Performance Battery",
     "SPRINT": "Systolic Blood Pressure Intervention Trial",
     "SRTR": "Scientific Registry of Transplant Recipients",
-    "STARS": "StereoTactic Radiotherapy versus Surgery",
     "STEMI": "ST-segment elevation MI",
     "STICH": "Surgical Trial for Intracerebral Hemorrhage",
-    "STING": "stimulator of interferon genes",
     "STOPP": "Screening Tool of Older Persons’ Prescriptions",
-    "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders",
     "SV2A": "synaptic vesicle protein 2A",
     "SWOG": "Southwest Oncology Group",
     "SWS": "slow wave sleep",
     "Syst-Eur": "Systolic Hypertension in Europe",
     "T2DM": "type 2 diabetes mellitus",
-    "TAME": "Targeting Aging by Metformin",
     "TAVR": "transcatheter aortic valve replacement",
     "TBI": "traumatic brain injury",
     "TCA": "tricyclic antidepressants",
@@ -2343,14 +2334,12 @@
     "VATS": "video-assisted thoracoscopic surgery",
     "VBID": "Value-Based Insurance Design",
     "VDBP": "vitamin D-binding protein",
-    "VEGF": "vascular epidermal growth factor",
+    "VEGF": "vascular endothelial growth factor",
     "VFQ-20": "Visual Functioning Questionnaire-20",
     "VIP": "Vasoactive intestinal peptide",
     "VLP1": "visinin-like-protein 1",
     "ViDOS": "vitamin D and osteoporosis study",
-    "WARCEF": "Warfarin versus Aspirin in Reduced Cardiac Ejection Fraction",
     "WASO": "wake after sleep onset",
-    "WATCH": "Warfarin and Antiplatelet Therapy in Chronic Heart Failure",
     "WBRT": "whole-brain radiation therapy",
     "WCST-64": "Wisconsin Card Sorting Test-64",
     "WISDM": "Wireless Innovation for Seniors With Diabetes Mellitus",

@@ -174,7 +174,8 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 .choice-chips button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid var(--control);border-radius:9px;background:var(--surface);color:var(--muted);font:600 var(--type-label)/1.2 var(--ui)}
 .choice-chips button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
-#chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"])>:not(#navBack,#navForward,.library-header,#headerNotebook){display:none!important}
+#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,#navForward,.library-header,#headerNotebook){display:none!important}
+#chapterHeader[data-library="chapters"]>:not(#navBack,#navForward,.library-header,#findToggle,#headerNotebook){display:none!important}
 .library-header:not([hidden]){display:flex;gap:6px;flex:1;min-inline-size:0;width:auto;align-items:center}
 .library-header strong{font:700 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 .library-header input{flex:1;min-inline-size:0;min-height:44px;margin:0;padding:7px 10px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--ink);font:500 var(--type-body)/1.2 var(--ui)}
@@ -422,17 +423,39 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 }
 
 /* 44x44 tap areas on page-citation links across Read/Study/Questions without inflating line height. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg) {
+:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link) {
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
   min-inline-size: 44px !important;
   min-block-size: 44px !important;
+  max-inline-size: 100%;
   vertical-align: middle;
   margin-block: -10px;
   padding-inline: 6px;
   box-sizing: border-box;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+:is(#mcqViewport, #reader #copy) :is(.mcq-ref-link, .mcq-ref-pill, .mcq-page-link) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: start;
+  min-inline-size: 44px;
+  min-block-size: calc(44px * var(--fs, 1));
+  max-inline-size: 100%;
+  margin-block: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+#mcqViewport .mcq-ref-link-text {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Current chapter highlight in Chapters list. */

@@ -26,7 +26,7 @@ Moderate-to-severe SDB estimated in **6%** of women, **13%** of men in a 2007–
 
 CSA (central sleep apnea) is **two to three times** more prevalent at age 65–90 vs 39–64; an estimated upwards of **50%** of stable heart-failure patients have some form of SDB (<a href="?chapter=44#p646">p646</a>).
 
-Neck circumference **>43 cm (>17 inches)** (men) / **>41 cm (>16 inches)** (women) predicts SDB, less so in elderly; Friedman palate positions **III and IV** = high OSA risk (<a href="?chapter=44#p647">p647</a>).
+Neck circumference **>43 cm (17 inches)** (men) / **>41 cm (16 inches)** (women) predicts SDB, less so in elderly; Friedman palate positions **III and IV** = high OSA risk (<a href="?chapter=44#p647">p647</a>).
 
 Peripheral arterial tone–based home devices are not validated for central apneas and should not be used with alpha-blockers or atrial fibrillation; HSAT (home sleep apnea test) only for high pretest probability without significant cardiopulmonary comorbidity; a negative HSAT does not rule out OSA (<a href="?chapter=44#p648">p648</a>–<a href="?chapter=44#p649">649</a>).
 
