@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v385",
+      "date": "2026-12-01",
+      "changes": [
+        "Unsure keeps unanswered questions in exam-day review. Older answers are scored correctly, failed saves recover cleanly, and Harrison search finds terms in any order."
+      ]
+    },
+    {
       "version": "v384",
       "date": "2026-12-01",
       "changes": [

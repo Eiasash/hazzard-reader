@@ -312,6 +312,19 @@ window.HazzardMCQ = (() => {
     incoming.items[action.id]=[action.entry];
     HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
   }
+  function rollbackAnswer(previousValues){
+    let restored=true;
+    for(const [key,raw] of previousValues){
+      try{
+        if(raw===null)localStorage.removeItem(key);
+        else localStorage.setItem(key,raw);
+      }catch{restored=false;}
+    }
+    // Capture the finished rollback once, even if the next practice-place write also fails.
+    HazzardStorage.snapshot();
+    return restored?'Your answer was not saved. Free storage, then select your answer again.'
+      :'The answer could not be fully restored. Free storage and check the saved question before retrying.';
+  }
   function persistedAnswer(id,a){try{const store=HazzardStorage.blockedKeys().includes(KEY)?readStore(false):rawValue(KEY,validStore,()=>({version:1,answers:{}}));const actual=currentAnswers(store.answers)[currentId(id)];return actual?.at===a.at&&actual?.checked===a.checked&&actual?.selected===a.selected;}catch{return false;}}
   function removeLog(action){if(!action)return;appendLog({...action,entry:[...action.entry.slice(0,5),true]});}
 
@@ -1903,11 +1916,14 @@ window.HazzardMCQ = (() => {
         const id=currentId(rawId),q=byId.get(id);if(!q)continue;
         const prevAns=answers.get(id)||baseStore?.answers?.[id];
         const at=Math.max(Date.now(),(prevAns?.at||0)+1,(pState.at||0)+1);
-        const committedState={selected:pState.selected,checked:true,at};
+        const prior=HazzardChanged.priorAnswer(q,pState);
+        if(!prior.checked)continue;
+        // An old distractor has no current index. Keep its original date for future remapping.
+        const committedState=prior.previouslyMissed?pState:{selected:prior.selected,checked:true,at};
         const scoredQuestion=isScoredMockQuestion(q);
         const log=scoredQuestion?logAction(q,'answer',crypto.randomUUID(),at):null;
-        const prevRev=reviewStore?.items?.[id]||null;
-        const accepted=q.accepted||[q.c],correct=scoredQuestion&&accepted.includes(pState.selected);
+        const prevRev=HazzardReview.withGradeTime(reviewStore?.items?.[id],prevAns);
+        const accepted=q.accepted||[q.c],correct=scoredQuestion&&accepted.includes(prior.selected);
         const unsure=timedUnsure.has(id)?true:(correct&&HazzardReview.isDue(prevRev)?false:!!prevRev?.unsure);
         if(log)log.entry[1]=unsure?'u':correct?'c':'w';
         if(reviewStore&&scoredQuestion){reviewStore.items[id]={...HazzardReview.result(prevRev,{correct,unsure,review:false},at),at:Math.max(at,(prevRev?.at||0)+1)};reviewChanged=true;}
@@ -1921,7 +1937,7 @@ window.HazzardMCQ = (() => {
           const saved=mergeStore(baseStore,{version:1,answers:batchAnswers});
           HazzardStorage.setItem(KEY,JSON.stringify(saved));
           if(reviewStore&&reviewChanged)HazzardReview.write(reviewStore);
-          for(const [id,st] of Object.entries(batchAnswers))answers.set(id,st);
+          for(const id of Object.keys(batchAnswers))answers.set(id,saved.answers[id]);
           for(const l of batchLogs)appendLog(l);
         }catch{
           for(const [id,st] of Object.entries(batchAnswers)){answers.set(id,st);pending.set(id,st);}
@@ -2489,9 +2505,11 @@ window.HazzardMCQ = (() => {
           renderKeepingAboveDock();host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
         }
         try{
-          const previousReview=HazzardReview.read().items[q.id]||null,unsure=!isUnsurePressed(q,state,previousReview),previousAction=lastAnswer;
+          const previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],answers.get(q.id)),unsure=!isUnsurePressed(q,state,previousReview),previousAction=lastAnswer;
           const attempt=lastAnswer?.kind==='unsure'?lastAnswer.attempt:lastAnswer;
           const value=state.checked?HazzardReview.result(attempt?.id===q.id?attempt.previousReview:previousReview,{correct:q.accepted.includes(state.selected),unsure,review:reviewMode&&attempt?.id===q.id,}):{...(previousReview||HazzardReview.blank()),unsure,...(unsure?{active:true,step:0,due:HazzardReview.plus(HazzardReview.day(),1)}:{})};
+          // Changing confidence can adjust the schedule, but it is not another grade.
+          value.gradedAt=previousReview?.gradedAt ?? (state.checked?state.at:0);
           const log=unsure?logAction(q,'unsure'):null,saved=HazzardReview.set(q.id,value);if(log){const raw=rawValue(HazzardReview.KEY,HazzardReview.valid,()=>null);if(raw.items[q.id]?.at===saved.items[q.id].at&&raw.items[q.id].unsure)appendLog(log);}unsureRemoved=unsure?null:{id:q.id,until:Date.now()+3000};lastAnswer={kind:'unsure',log,id:q.id,previousReview,reviewAt:saved.items[q.id].at,previousAction,attempt};if(unsure&&host.classList.contains('mcq-bank')&&!unsureHintShown){unsureHintShown=true;showFlagToast('Marked unsure - will go to Review when you answer. Score not affected.');}
         }catch{storageError='Uncertainty could not be saved. Try again.';}
         renderKeepingAboveDock();host.querySelector('[data-mcq="unsure"]')?.focus({preventScroll:true});return;
@@ -2608,8 +2626,7 @@ window.HazzardMCQ = (() => {
           appendLog(log);
           storageError='';
         }catch{
-          if(rawStore===null)localStorage.removeItem(KEY);else localStorage.setItem(KEY,rawStore);
-          storageError='Your answer was not saved. Free storage, then select your answer again.';
+          storageError=rollbackAnswer([[KEY,rawStore]]);
           render();return;
         }
         if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);
@@ -2623,7 +2640,7 @@ window.HazzardMCQ = (() => {
       try{
         baseStore=readStore(false);
         previousAnswer=readStore().answers[q.id];
-        previousReview=HazzardReview.read().items[q.id]||null;
+        previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],previousAnswer);
       }catch{storageError='The previous answer could not be read safely.';render();return;}
       // Unsure tapped for this attempt stays; an older Unsure clears when a right answer counts as the review.
       const freshUnsure=!!previousReview?.unsure&&lastAnswer?.kind==='unsure'&&lastAnswer.id===q.id;
@@ -2655,12 +2672,9 @@ window.HazzardMCQ = (() => {
         if(mockMode && paper){paper=JSON.parse(localStorage.getItem(PAPER_KEY)).paper;paperPending=false;}
         storageError='';
       }catch{
-        try{
-          if(rawStore===null)localStorage.removeItem(KEY);else localStorage.setItem(KEY,rawStore);
-          if(rawReview===null)localStorage.removeItem(HazzardReview.KEY);else localStorage.setItem(HazzardReview.KEY,rawReview);
-          if(mockMode){if(rawPaper===null)localStorage.removeItem(PAPER_KEY);else localStorage.setItem(PAPER_KEY,rawPaper);}
-        }catch{}
-        storageError='Your answer was not saved. Free storage, then select your answer again.';
+        const previousValues=[[KEY,rawStore],[HazzardReview.KEY,rawReview]];
+        if(mockMode)previousValues.push([PAPER_KEY,rawPaper]);
+        storageError=rollbackAnswer(previousValues);
         render();return;
       }
       if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);

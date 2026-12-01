@@ -1,5 +1,5 @@
 {
-  "version": "v384",
+  "version": "v385",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "944bed17aeabc7b5e2232b2a5b625fc2a266602d73f20edbb3762e824499ede8",
-      "bytes": 98997
+      "sha256": "9c8a514c9d6d885d7e028569b350806c6d4cdb46e9c7ebd8d48673b4506b5668",
+      "bytes": 99266
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "2cc3f1dba860c714359b8f66afc2bc2e67ec78f464e5fcf99d1346d1f2da23c4",
-      "bytes": 496955
+      "sha256": "58a438ba27dda2d4ee5c55365c5af3589f6542206a7b0f6c7b0671dfa7f73db5",
+      "bytes": 497199
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10513,8 +10513,8 @@
     },
     {
       "url": "./js/changed-questions.js",
-      "sha256": "038e2110c0480fe317b98da5af00d5c432771181aaabba5c52a4b8849017af5a",
-      "bytes": 36097
+      "sha256": "88eabffe0c7b3a7bfe8fa2376a08b7484a965b795a1ac636def8f86c4776b6c0",
+      "bytes": 36287
     },
     {
       "url": "./js/chapter-content.js",
@@ -10533,23 +10533,23 @@
     },
     {
       "url": "./js/exam-evidence.js",
-      "sha256": "874c8795b08f51263443930acc47111a72b0741c55c7a97a85ce86ea2a9660c0",
-      "bytes": 52331
+      "sha256": "da16f3d3d844ebd5cbd9432e9f161a4e6e7b976881ee3777c8a1dabf1e4343c4",
+      "bytes": 52377
     },
     {
       "url": "./js/exam-simulation.js",
-      "sha256": "9df6e86f711351ebc4d4467fed188b1596d17533f0c0ddca9bd35eaa0a17dc83",
-      "bytes": 70078
+      "sha256": "d461f54e4a89d99005f63adefa443ad949591324aa908abbb1851afcaf1ee6f9",
+      "bytes": 70128
     },
     {
       "url": "./js/flashcards.js",
-      "sha256": "f853349163518966d13dba7c079f1fdc63b7de5ad78dc75c6ebe6ed5dc8732f2",
-      "bytes": 29107
+      "sha256": "6b512a8dac753a96214ae72c58effeb98cd757390f1e0be2214dd47f16962bb8",
+      "bytes": 29148
     },
     {
       "url": "./js/law-cards.js",
-      "sha256": "390c8bc5793e857473914f68359345567f98d972073b470fe38e90e6c9f6bfba",
-      "bytes": 21214
+      "sha256": "1401579fcffa488f00e7e2cfdbda4b42156e562264ef61600bec65b02cf4353d",
+      "bytes": 21228
     },
     {
       "url": "./js/marked.min.js",
@@ -10558,13 +10558,13 @@
     },
     {
       "url": "./js/mcq-review.js",
-      "sha256": "e82a6075c82f254191990b9477f85d0e3eda63353805ff6f4f723280b586b300",
-      "bytes": 17592
+      "sha256": "97142b28b9fa0edbffe8b2e7be22671b3f02de3492e614c588faf1d175861241",
+      "bytes": 18443
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "067955e708c2fb7d95ed89d5e4e489d2b5812e132cd82c7e9ede2c0e25048004",
-      "bytes": 255422
+      "sha256": "27f315b6c5e911e23310087960d58541ebfa24f67b36e36effcde5e40b3113b9",
+      "bytes": 256083
     },
     {
       "url": "./js/memory-aids.js",
@@ -10603,7 +10603,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "f772a981568c505048ef6ba048e6e67ddd9c8e15081976d6d6f63efe2b026309",
+      "sha256": "ef17cef9cb72888362f3898c9016234c8c6b0f55a588e6dbb948f0d1beedd91d",
       "bytes": 12055
     },
     {
@@ -10633,8 +10633,8 @@
     },
     {
       "url": "./js/stats.js",
-      "sha256": "be6eb1bcab5431354d9842587135014a6df1ac8d4c80fe6ba755d3b5917b0eb0",
-      "bytes": 22242
+      "sha256": "e796b0992f3168d1d503907362385823c778f5c7f80e290e1039c3c5fcdf97ff",
+      "bytes": 22464
     },
     {
       "url": "./js/study-home.js",
