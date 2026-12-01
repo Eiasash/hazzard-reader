@@ -23,6 +23,22 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - Pre-endoscopy intravenous omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
 - After endoscopic hemostasis of high-risk ulcer stigmata, the chapter describes **72 hours** of IV PPI; cited meta-analysis found oral and IV therapy similarly effective (p1333).
 
+### Reflux despite acid suppression
+
+When evaluating drug-aggravated GERD, trace each medication to its mechanism in Table 85-2. Calcium-channel blockers (such as amlodipine) reduce lower esophageal sphincter (LES) pressure, allowing gastric contents to keep refluxing even during PPI therapy; nitroderivates (nitrates), theophylline, benzodiazepines, dopaminergics, tricyclic antidepressants, and anticholinergics appear in the same reduced-LES-pressure column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids, and alendronate instead appear in the direct esophageal mucosal-injury column and should be reviewed separately as causes of pill-induced or mucosal damage (p1316).
+
+An older person with dysphagia, anemia or unintentional weight loss needs investigation even if heartburn is mild. Endoscopy assesses erosions, a stricture, Barrett esophagus or another mucosal lesion. A contrast study can delineate a ring, narrowing or impaired movement, and videofluoroscopy can help localize swallowing dysfunction. A response to empiric acid suppression cannot identify which lesion is present (p1317–1318).
+
+### Ulcer treatment and bleeding decisions
+
+The book describes PPI-based clarithromycin triple therapy, including regimens as short as **7 days**, and reports improved clearance with longer treatment (p1328). Treatment history and susceptibility matter when applying these older trial results.
+
+> Current practice (not the book): In North America, when susceptibility is unknown, the ACG (American College of Gastroenterology) recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
+
+The book's higher hemoglobin threshold belongs to its discussion of stabilization. Active blood loss, perfusion and comorbid disease guide immediate assessment alongside the measured value (p1332–1333).
+
+> Current practice (not the book): For hospitalized patients with overt upper gastrointestinal bleeding, the ACG suggests a restrictive red-cell transfusion threshold of 7 g/dL. [American College of Gastroenterology, 2021](https://pubmed.ncbi.nlm.nih.gov/33929377/).
+
 ### When reflux is severe but heartburn is modest
 
 Think of the esophagus as a tube that must both prevent reflux and clear material that reaches it. In Table 85-1, a short, weak lower esophageal sphincter and a hiatus hernia compromise the barrier. Effective peristalsis, upright posture and saliva help clear and buffer refluxate. A person with impaired mobility, reduced saliva or poor esophageal clearance has less protection even if gastric acid output is unremarkable. Bile-containing reflux and weaker mucosal repair can add to injury. Severe mucosal disease in later life therefore does not require unusually high acid production. Review anatomy, function, posture and medicines together (p1315–1316).
@@ -30,12 +46,6 @@ Think of the esophagus as a tube that must both prevent reflux and clear materia
 Figures 85-1 and 85-2 describe different directions of association in a series of **840 people with endoscopically identified reflux esophagitis**. Typical symptoms such as heartburn and acid regurgitation became less prominent with age, while dysphagia, anorexia, anemia and weight loss became more common. From the youngest to oldest age groups, heartburn and acid reflux fell from **76% to 24%**, while vomiting rose from **4% to 30%**. Table 85-3 also lists chronic cough, hoarseness and noncardiac chest pain among atypical presentations (p1317–1318). These are observations in patients with established disease. A new loss of weight or swallowing difficulty cannot safely be diagnosed as reflux simply because both occurred in the study. Ask whether solids, liquids or both cause difficulty, whether intake has changed and whether anemia or bleeding accompanies the complaint (p1317–1318).
 
 Persistent symptoms during high-dose PPI therapy require separating drugs that promote reflux via lower LES pressure from drugs that directly injure the esophageal mucosa. Suppressing gastric acid changes the acidity of what refluxes; it does not directly restore sphincter pressure or prevent every episode of reflux, so a calcium-channel blocker or other LES-relaxing drug can allow ongoing reflux. Concurrent NSAID, aspirin, or corticosteroid exposures can also compound symptoms through direct mucosal injury and raise concern for another lesion. Review any continued indication for each drug and how tablets are taken: a pill that remains in contact with mucosa can injure it by a mechanism independent of reflux (p1316–1318).
-
-### Reflux despite acid suppression
-
-When evaluating drug-aggravated GERD, trace each medication to its mechanism in Table 85-2. Calcium-channel blockers (such as amlodipine) reduce lower esophageal sphincter (LES) pressure, allowing gastric contents to keep refluxing even during PPI therapy; nitroderivates (nitrates), theophylline, benzodiazepines, dopaminergics, tricyclic antidepressants, and anticholinergics appear in the same reduced-LES-pressure column. Aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids, and alendronate instead appear in the direct esophageal mucosal-injury column and should be reviewed separately as causes of pill-induced or mucosal damage (p1316).
-
-An older person with dysphagia, anemia or unintentional weight loss needs investigation even if heartburn is mild. Endoscopy assesses erosions, a stricture, Barrett esophagus or another mucosal lesion. A contrast study can delineate a ring, narrowing or impaired movement, and videofluoroscopy can help localize swallowing dysfunction. A response to empiric acid suppression cannot identify which lesion is present (p1317–1318).
 
 ### What each investigation contributes
 
@@ -68,16 +78,6 @@ Figure 85-11 distinguishes esophageal, gastric and duodenal-bulb sites. In Figur
 H. pylori and mucosal injury from NSAIDs or aspirin are major causes and can coexist. Figure 85-15 shows both exposures in 26.8% of gastric and 16.8% of duodenal ulcers in the series (p1326). Figure 85-16 compares NSAID or aspirin users with nonusers: gastric ulcers occurred in **20%** of users versus **7.5%** of nonusers, and duodenal ulcers occurred in **21%** of users versus **12%** of nonusers (p1327). Prostaglandins contribute to mucosal defenses; inhibiting cyclooxygenase can undermine those defenses, while aspirin's platelet effect contributes to the consequences of bleeding. Enteric coating or the absence of prior pain does not establish a protected gastric mucosa. Establish which agent is used, dose and frequency, use of nonprescription analgesics, prior ulcer or bleed, and whether anti-inflammatory treatment remains necessary. A patient with a prior bleeding ulcer who must continue an NSAID has a different need for protection from someone with no ongoing exposure (p1325–1327, p1329–1331).
 
 Endoscopy localizes and characterizes the lesion, permits histology and helps identify H. pylori. Gastric ulcers may require biopsy to distinguish benign ulceration from malignancy. A radiographic study cannot replace tissue evaluation where cancer is a concern. If there has been recent bleeding or acid suppression, an initial negative H. pylori result can be falsely reassuring. Review which tests were performed, when antibiotics or a PPI were last taken and which gastric regions were sampled. The chance of missing patchy infection can increase in atrophic mucosa or when sampling is limited to one region (p1326–1328).
-
-### Ulcer treatment and bleeding decisions
-
-The book describes PPI-based clarithromycin triple therapy, including regimens as short as **7 days**, and reports improved clearance with longer treatment (p1328). Treatment history and susceptibility matter when applying these older trial results.
-
-> Current practice (not the book): In North America, when susceptibility is unknown, the ACG (American College of Gastroenterology) recommends 14 days of optimized bismuth quadruple therapy for treatment-naive patients. Avoid empiric PPI–clarithromycin triple therapy; in treatment-naive patients with unknown susceptibility, ACG conditionally favors PCAB–clarithromycin triple therapy over the PPI–clarithromycin regimen if a clarithromycin regimen is selected. Confirm clearance at least four weeks after antibiotics, withholding the PPI for two weeks before testing. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
-
-The book's higher hemoglobin threshold belongs to its discussion of stabilization. Active blood loss, perfusion and comorbid disease guide immediate assessment alongside the measured value (p1332–1333).
-
-> Current practice (not the book): For hospitalized patients with overt upper gastrointestinal bleeding, the ACG suggests a restrictive red-cell transfusion threshold of 7 g/dL. [American College of Gastroenterology, 2021](https://pubmed.ncbi.nlm.nih.gov/33929377/).
 
 ### H. pylori: establish active infection and document clearance
 

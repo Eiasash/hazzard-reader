@@ -116,10 +116,6 @@ The Patient Priorities Care comparison in a large private practice included prim
 - A disease-specific program may improve one measure without demonstrating the same benefit in a frail, multimorbid population (p349–354).
 - An outcome goal describes what the patient wants to achieve; a care preference describes which actions are acceptable and feasible (p356–358).
 
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
-
 ## Recall drill
 
 **1. Where does most work of chronic disease management take place?**
@@ -181,3 +177,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 **15. What are the elements of the VA Whole Health approach described here?**
 
 <details><summary>Answer</summary>Me (the person), self-care, professional care and the surrounding community are considered together (p356, p358–359).</details>
+
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.

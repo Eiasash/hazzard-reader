@@ -39,34 +39,18 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - In Table 57-3, the **bvFTD** row lists insidious onset, steady and rapid progression, relatively preserved recent memory, broad executive dysfunction, impaired verbal fluency, and significant behavioral change (<a href="?chapter=57#p864">p864</a>; note that the chapter prose on page 873 describes FTLD overall as insidious with gradual progression).
 - In Table 57-3, the **prion disease** row lists insidious onset, steady and rapid progression, nonspecific memory impairment, reduced problem-solving, generally preserved language, and generally intact visuospatial function, possibly accompanied by impaired reflexes and coordination as well as apathy, emotional lability, impaired sleep, and appetite loss (<a href="?chapter=57#p865">p865</a>).
 
-## Alzheimer disease (AD) dementia
-
-- Underlying Alzheimer disease neuropathology (beta-amyloid plaques and neurofibrillary tangles) typically begins **about 20 years or more** before clinical symptoms emerge (<a href="?chapter=57#p862">p862</a>).
-- NIA/AA clinical criteria for dementia require cognitive impairment interfering with daily independence across **at least 2** cognitive domains, with insidious onset and progressive worsening; presentations are usually amnestic, though nonamnestic variants include posterior cortical atrophy (visuospatial), logopenic aphasia (language), and an executive variant (<a href="?chapter=57#p862">p862</a>, <a href="?chapter=57#p868">p868</a>).
-- **Memory loss** (anterograde amnesia with rapid forgetting impairing both recall and recognition) is the hallmark and most common initial symptom. Semantic language deficits appear in **more than 50%** of patients at diagnosis, with semantic ("category") fluency impaired disproportionately compared with phonemic fluency (<a href="?chapter=57#p867">p867</a>–<a href="?chapter=57#p868">p868</a>).
-- Biomarkers include cerebrospinal fluid beta-amyloid and phosphorylated tau, amyloid or tau PET, structural MRI, FDG-PET, and **plasma phosphorylated tau181** as a promising blood biomarker. Chapter 57 lists **donepezil, galantamine, and rivastigmine** for early-to-moderate Alzheimer disease and **memantine** for moderate-to-severe disease (<a href="?chapter=57#p862">p862</a>, <a href="?chapter=57#p870">p870</a>).
-
 ## Mild cognitive impairment (MCI) due to Alzheimer disease
 
 - National Institute on Aging and Alzheimer's Association (NIA/AA) criteria for MCI require four elements: (1) cognitive concern, (2) objective impairment in **at least 1** cognitive domain, (3) preserved functional independence, and (4) absence of dementia (<a href="?chapter=57#p868">p868</a>–<a href="?chapter=57#p869">p869</a>).
 - Longitudinal research cited in the book suggests **80%** of people diagnosed with MCI will develop Alzheimer disease within **5 to 8 years**, converting at approximately **10% to 15% per year** compared with **1% to 2% per year** in the general population (<a href="?chapter=57#p869">p869</a>).
 - As many as **15% to 40%** of people diagnosed with MCI later "revert" to normal on testing; reversion is more likely in community samples (rather than clinic cohorts), biomarker-negative individuals, younger adults, those with fewer comorbidities, and those with higher education (<a href="?chapter=57#p869">p869</a>).
 
-## Parkinson disease dementia and dementia with Lewy bodies
+## Alzheimer disease (AD) dementia
 
-<span data-exam-page="870"></span>
-
-- Upwards of **80%** of patients with Parkinson disease who live **20 years or more** are expected to develop Parkinson disease dementia (PDD) (<a href="?chapter=57#p870">p870</a>).
-- **Parkinson disease mild cognitive impairment (PD-MCI)** affects approximately **30% to 40%** of patients, and **10% to 30%** of newly diagnosed Parkinson disease patients already show cognitive impairment (<a href="?chapter=57#p870">p870</a>).
-- Under the **1-year rule**, dementia starting **more than 1 year after** well-established Parkinson disease motor symptoms is classified as **Parkinson disease dementia (PDD)**, whereas dementia preceding or beginning **within 1 year** of motor onset is classified as **dementia with Lewy bodies (DLB)** (<a href="?chapter=57#p870">p870</a>).
-- Consensus criteria for **probable DLB** require dementia plus **2 or more** core features (fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder, or at least 1 cardinal parkinsonian motor sign), or **1** core feature plus an indicative biomarker (reduced dopamine uptake on SPECT or PET, or polysomnography-confirmed REM sleep behavior disorder). Visual hallucinations in patients with **MMSE scores greater than 20** are highly suggestive of DLB rather than Alzheimer disease (<a href="?chapter=57#p871">p871</a>).
-- The PDD cognitive profile includes worsening visuospatial deficits, impaired verbal fluency, difficulty planning or shifting set, slowed information processing speed, and retrieval-type memory loss (recognition is often intact); procedural learning may also be impaired, a pattern atypical in normal aging or Alzheimer disease (<a href="?chapter=57#p870">p870</a>).
-- Cholinesterase inhibitors, including donepezil and rivastigmine, are useful therapies for improving cognitive symptoms at all stages of Parkinson disease, though limited in efficacy by CNS bioavailability (Chapter 61, <a href="?chapter=61#p948">p948</a>).
-
-## Vascular cognitive impairment (VCI)
-
-- Vascular cognitive impairment spans mild VCI and major VCI (vascular dementia, VaD) with imaging evidence of cerebrovascular disease; subtypes include poststroke dementia (the only subtype requiring a clear temporal link to a vascular event), subcortical ischemic vascular dementia, multi-infarct dementia, and mixed dementia (<a href="?chapter=57#p872">p872</a>).
-- Co-occurrence of Alzheimer disease and vascular dementia pathology is seen in **20% to 40%** of patients with dementia, and it has been suggested that mixed dementia cognitively resembles vascular dementia most closely (<a href="?chapter=57#p872">p872</a>).
+- Underlying Alzheimer disease neuropathology (beta-amyloid plaques and neurofibrillary tangles) typically begins **about 20 years or more** before clinical symptoms emerge (<a href="?chapter=57#p862">p862</a>).
+- NIA/AA clinical criteria for dementia require cognitive impairment interfering with daily independence across **at least 2** cognitive domains, with insidious onset and progressive worsening; presentations are usually amnestic, though nonamnestic variants include posterior cortical atrophy (visuospatial), logopenic aphasia (language), and an executive variant (<a href="?chapter=57#p862">p862</a>, <a href="?chapter=57#p868">p868</a>).
+- **Memory loss** (anterograde amnesia with rapid forgetting impairing both recall and recognition) is the hallmark and most common initial symptom. Semantic language deficits appear in **more than 50%** of patients at diagnosis, with semantic ("category") fluency impaired disproportionately compared with phonemic fluency (<a href="?chapter=57#p867">p867</a>–<a href="?chapter=57#p868">p868</a>).
+- Biomarkers include cerebrospinal fluid beta-amyloid and phosphorylated tau, amyloid or tau PET, structural MRI, FDG-PET, and **plasma phosphorylated tau181** as a promising blood biomarker. Chapter 57 lists **donepezil, galantamine, and rivastigmine** for early-to-moderate Alzheimer disease and **memantine** for moderate-to-severe disease (<a href="?chapter=57#p862">p862</a>, <a href="?chapter=57#p870">p870</a>).
 
 ## Frontotemporal lobar degeneration (FTLD), SNAP, and LATE
 
@@ -92,6 +76,22 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - Palliative care in FTLD emphasizes early caregiver education and safety planning for impulsive driving, finances, and scams; early psychiatry (some evidence supports SSRIs for behavioral symptoms); early speech-language pathology for PPA, PSP, CBS, and FTD-MND; and physical therapy for early motor dysfunction (<a href="?chapter=57#p874">p874</a>).
 - **Suspected non-Alzheimer disease pathophysiology (SNAP)** is a biomarker-based term for neuroimaging evidence of neurodegeneration without classic Alzheimer amyloid biomarkers; it is rare below age **50**, rises after age **60**, and appears to confer risk for subsequent decline (greater when paired with MCI, though combined amyloid, tau, and neurodegeneration carries the greatest risk) (<a href="?chapter=57#p874">p874</a>–<a href="?chapter=57#p875">p875</a>).
 - **Limbic-predominant age-related TDP-43 encephalopathy (LATE)** appears in **5% to 50%** of autopsy cohorts aged **80 years and older**, causing an Alzheimer-mimicking amnestic syndrome distinct from FTLD-TDP that frequently co-occurs with Alzheimer disease, Lewy body dementia, or vascular cognitive impairment (<a href="?chapter=57#p875">p875</a>).
+
+## Parkinson disease dementia and dementia with Lewy bodies
+
+<span data-exam-page="870"></span>
+
+- Upwards of **80%** of patients with Parkinson disease who live **20 years or more** are expected to develop Parkinson disease dementia (PDD) (<a href="?chapter=57#p870">p870</a>).
+- **Parkinson disease mild cognitive impairment (PD-MCI)** affects approximately **30% to 40%** of patients, and **10% to 30%** of newly diagnosed Parkinson disease patients already show cognitive impairment (<a href="?chapter=57#p870">p870</a>).
+- Under the **1-year rule**, dementia starting **more than 1 year after** well-established Parkinson disease motor symptoms is classified as **Parkinson disease dementia (PDD)**, whereas dementia preceding or beginning **within 1 year** of motor onset is classified as **dementia with Lewy bodies (DLB)** (<a href="?chapter=57#p870">p870</a>).
+- Consensus criteria for **probable DLB** require dementia plus **2 or more** core features (fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder, or at least 1 cardinal parkinsonian motor sign), or **1** core feature plus an indicative biomarker (reduced dopamine uptake on SPECT or PET, or polysomnography-confirmed REM sleep behavior disorder). Visual hallucinations in patients with **MMSE scores greater than 20** are highly suggestive of DLB rather than Alzheimer disease (<a href="?chapter=57#p871">p871</a>).
+- The PDD cognitive profile includes worsening visuospatial deficits, impaired verbal fluency, difficulty planning or shifting set, slowed information processing speed, and retrieval-type memory loss (recognition is often intact); procedural learning may also be impaired, a pattern atypical in normal aging or Alzheimer disease (<a href="?chapter=57#p870">p870</a>).
+- Cholinesterase inhibitors, including donepezil and rivastigmine, are useful therapies for improving cognitive symptoms at all stages of Parkinson disease, though limited in efficacy by CNS bioavailability (Chapter 61, <a href="?chapter=61#p948">p948</a>).
+
+## Vascular cognitive impairment (VCI)
+
+- Vascular cognitive impairment spans mild VCI and major VCI (vascular dementia, VaD) with imaging evidence of cerebrovascular disease; subtypes include poststroke dementia (the only subtype requiring a clear temporal link to a vascular event), subcortical ischemic vascular dementia, multi-infarct dementia, and mixed dementia (<a href="?chapter=57#p872">p872</a>).
+- Co-occurrence of Alzheimer disease and vascular dementia pathology is seen in **20% to 40%** of patients with dementia, and it has been suggested that mixed dementia cognitively resembles vascular dementia most closely (<a href="?chapter=57#p872">p872</a>).
 
 ## Other reversible and less common dementias
 

@@ -116,6 +116,12 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - PHQ-9 score of more than **10**: sensitivity **88%** and specificity **88%** for major depression; Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
 
+## Israeli context
+
+**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
+
+**מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
+
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9f480bcc831187d54db7aa64"><span>June 2026 Q38</span> Grading functional dependence</a> <a class="study-source-link" href="?chapter=8#p124" aria-label="exam reference, p124">p124</a></p>
@@ -125,11 +131,5 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0"><span>June 2023 Q50</span> Recognizing the chair-stand test</a> <a class="study-source-link" href="?chapter=8#p121" aria-label="exam reference, p121">p121</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4"><span>June 2022 Q27</span> Assessment after cancer staging</a> <a class="study-source-link" href="?chapter=8#p128" aria-label="8e teaching passage, p128">p128</a></p>
-
-## Israeli context
-
-**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
-
-**מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

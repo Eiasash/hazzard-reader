@@ -33,10 +33,10 @@
 :is(#reader #copy, #panel #cramBody) .inline-cite-group a[href] {
   font-size: 1em !important;
 }
-/* Lines made only of links (Cram "Tested:" / printed-page lines, Study "Tested:" lines): 65% lettering,
+/* Lines made only of links (Cram "Tested:" / printed-page lines, Study "Tested:" lines, past-exam list rows): 65% lettering,
    but each question or page is its own padded tap box (32px tall, spaced from its neighbour) and the
    line wraps between boxes. Inline-block, not flex, keeps the spaces inside a link ("June 2026: Q92"). */
-:is(#reader #copy, #panel #cramBody) :is(.memory-aid-source a[href], .study-tested-line a[href*="chapter=bank"]) {
+:is(#reader #copy, #panel #cramBody) :is(.memory-aid-source a[href], .study-tested-line a[href*="chapter=bank"], .chapter-exam-membership li a[href*="q="]) {
   display: inline-block !important;
   min-inline-size: 32px !important;
   min-block-size: 32px !important;
@@ -50,8 +50,18 @@
   padding-inline: 6px;
   white-space: nowrap;
 }
+/* A long book-page link wraps between its page parts (each part stays whole) and never overflows its card;
+   a short one still fits on one line. Each line of the box keeps a 32px tap height. */
+:is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite[href] {
+  white-space: normal;
+  max-inline-size: 100%;
+  text-align: start;
+}
+:is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite .cite-token { white-space: nowrap; }
 /* "Hazzard 8e · printed pNNN" and "Tested: ..." lines: citation size, like a.cite-line. */
 :is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: 0.65em; }
+/* Past-exam list rows ("June 2025: Q30, Q54"): the same citation size as the Tested lines. */
+#reader #copy .chapter-exam-membership li { font-size: 0.65em; }
 #reader #copy .study-question-row .study-source-link {
   display: inline-flex !important;
   align-items: center;

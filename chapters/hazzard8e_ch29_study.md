@@ -111,10 +111,6 @@ Finally, compare the expected course *with and without* surgery in terms the pat
 - Discharge alive and a short initial stay can coexist with a new need for mobility assistance or personal care (p399–402).
 - Distinguish the proportion with postoperative delirium from the proportion of delirium episodes potentially preventable (p402).
 
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
-
 ## Recall drill
 
 **1. What should be established before telling an older patient that an operation is likely to be a success?**
@@ -176,3 +172,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 **15. What information beyond medical diagnoses belongs in preoperative planning?**
 
 <details><summary>Answer</summary>Baseline function, cognition, mobility and falls, living arrangements, available caregivers, who can give consent and the patient's goals (p403–404).</details>
+
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.

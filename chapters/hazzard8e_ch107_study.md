@@ -34,6 +34,15 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 
 > Current practice (not the book): In REPRIEVE, pitavastatin reduced major cardiovascular events in people aged 40–75 years with HIV receiving antiretroviral therapy who had low-to-moderate cardiovascular risk. Check interactions between statins and the specific antiretroviral regimen. [REPRIEVE trial, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10564556/).
 
+### A painful facial eruption or visual change
+
+- Age and impaired cellular immunity increase zoster incidence. In North American and European population studies the estimated incidence after age **65** was about **10–14 per 1,000 per year**. SLE (systemic lupus erythematosus), leukemia, lymphoma, transplant and immunosuppressive treatment are among the conditions named. The pain can precede the rash and misdirect the initial evaluation (p1725–1726).
+- Eye pain or visual blurring with a facial zoster rash needs systemic antiviral treatment and ophthalmology assessment. The **72-hour** trial window does not preclude treatment for ophthalmic disease or continuing new vesicles. Corneal and uveal injury can threaten sight. Topical ocular anti-inflammatory treatment belongs under ophthalmologic supervision (p1726–1728).
+- Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is **7–10 days**. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).
+- In the United States the book describes recombinant zoster vaccine for immunocompetent adults **50 or older** and reports that at the time ACIP (Advisory Committee on Immunization Practices) had no recommendation for immunocompromised people (p1729–1730).
+
+> Current practice (not the book): ACIP recommends two doses for adults aged 19 or older who are or will be immunocompromised. The usual interval is 2–6 months. It can be shortened to 1–2 months when completing the series earlier would be beneficial. [CDC clinical considerations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html).
+
 ### Two reasons an older adult may first come to HIV care
 
 Distinguish an individual newly acquiring HIV in later life from a person infected years earlier whose diagnosis has been delayed. The distinction matters when interpreting an apparently recent decline in strength, weight or cognition. In the US data cited, more than **15%** of new diagnoses were in people aged 50 or older. A new diagnosis is a date of recognition, not a reliable date of acquisition. At the same time, effective antiretroviral therapy (ART) has allowed many people treated earlier in life to reach older age. By 2018, about **20%** of people living with HIV in the United States and Europe were aged 65 or older (p1719).
@@ -61,15 +70,6 @@ For **Medications**, put every prescription, nonprescription product and recent 
 **What matters most** determines the expected value of another screening procedure or long-term treatment. A robust older adult and a younger person with substantial frailty can have quite different time horizons for benefit. **Modifiable** draws attention to remaining opportunities, including exercise, strength training, nutrition, smoking and access to support. Include the patient's own goals and social situation in that conversation. Completing a disease-specific checklist may leave untreated the main obstacle to daily life, such as poor balance or inability to obtain prescriptions between appointments (p1722–1724).
 
 > Current practice (not the book): Treat biopsy-proven anal high-grade squamous intraepithelial lesions in people with HIV when appropriate. ANCHOR found fewer anal cancers with treatment than with active monitoring. Screening and referral for high-resolution anoscopy depend on age, HIV risk group and local expertise. [ANCHOR trial, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9717677/).
-
-### A painful facial eruption or visual change
-
-- Age and impaired cellular immunity increase zoster incidence. In North American and European population studies the estimated incidence after age **65** was about **10–14 per 1,000 per year**. SLE (systemic lupus erythematosus), leukemia, lymphoma, transplant and immunosuppressive treatment are among the conditions named. The pain can precede the rash and misdirect the initial evaluation (p1725–1726).
-- Eye pain or visual blurring with a facial zoster rash needs systemic antiviral treatment and ophthalmology assessment. The **72-hour** trial window does not preclude treatment for ophthalmic disease or continuing new vesicles. Corneal and uveal injury can threaten sight. Topical ocular anti-inflammatory treatment belongs under ophthalmologic supervision (p1726–1728).
-- Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is **7–10 days**. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).
-- In the United States the book describes recombinant zoster vaccine for immunocompetent adults **50 or older** and reports that at the time ACIP (Advisory Committee on Immunization Practices) had no recommendation for immunocompromised people (p1729–1730).
-
-> Current practice (not the book): ACIP recommends two doses for adults aged 19 or older who are or will be immunocompromised. The usual interval is 2–6 months. It can be shortened to 1–2 months when completing the series earlier would be beneficial. [CDC clinical considerations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html).
 
 ### Who develops zoster and why the site of pain matters
 
