@@ -70,7 +70,7 @@ Prednisone can reduce osteoblast activity and increase osteoclast-mediated resor
 
 > **Current practice: Assessment during glucocorticoid therapy.** ACR (American College of Rheumatology) recommends fracture-risk assessment in adults receiving prednisone-equivalent **≥2.5 mg/day for >3 months**. The ESE/Endocrine Society guidance distinguishes oral stress dosing in minor illness from parenteral coverage when vomiting or hemodynamic instability is present. [ACR glucocorticoid-induced osteoporosis recommendations](https://doi.org/10.1002/acr.25240) · [ESE/Endocrine Society 2024, recommendation 3.1 and Table 8](https://doi.org/10.1210/clinem/dgae250).
 
-Key clinical risk factors: **age** (the single most critical contributor), current smoking, body weight **<57.6 kg (<127 lb)**, corticosteroid use **> 3 months**, prior fracture, family history (<a href="?chapter=51#book-table-51-4">Table 51-4</a>) (<a href="?chapter=51#p769">p769</a>).
+Key clinical risk factors: **age** (the single most critical contributor), current smoking, body weight **<57.6 kg (127 lb)**, corticosteroid use **> 3 months**, prior fracture, family history (<a href="?chapter=51#book-table-51-4">Table 51-4</a>) (<a href="?chapter=51#p769">p769</a>).
 
 **FRAX**: estimates 10-year absolute fracture risk; major limitation — **does not include falls** (<a href="?chapter=51#p770">p770</a>).
 

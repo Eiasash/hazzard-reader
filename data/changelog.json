@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v376",
+      "date": "2026-12-01",
+      "changes": [
+        "Question references open their cited pages and Study sections, Hazzard page and table/figure mentions link from Study to Read, persistent chapter search, context-aware Roman numeral and first-use abbreviation tooltips, today’s mistakes in Daily review, hidden running-simulation annulments, and Study/Cram unit and US-rule refinements."
+      ]
+    },
+    {
       "version": "v375",
       "date": "2026-12-01",
       "changes": [

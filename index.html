@@ -670,7 +670,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v375</small>
+  <small id="settingsVersion">Version v376</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -1030,7 +1030,11 @@ function syncLibraryHeader(){
   const titleTag=page==='chapters'||page==='drugs'?'h1':'strong';
   if(libraryTitle.localName!==titleTag){const title=document.createElement(titleTag);libraryTitle.replaceWith(title);libraryTitle=title;}
   chapterHeader.dataset.library=page;libraryTitle.textContent=page==='home'?'Home':page==='chapters'?'Chapters':'Drugs';
+  if(page)delete chapterHeader.dataset.questionSearch;
   libraryHeader.hidden=!page;$('#chapterSearch').hidden=page!=='chapters';
+  const findBtn=$('#findToggle');
+  if(page==='chapters')findBtn.setAttribute('aria-label','Search chapters, drugs and questions');
+  else if(page==='drugs')findBtn.setAttribute('aria-label','Search drugs');
   const mountedSearch=document.querySelector('#readerViewport #drugSearch');
   const previousSearch=libraryHeader.querySelector('#drugSearch');
   if(mountedSearch&&mountedSearch!==previousSearch){
@@ -1853,13 +1857,20 @@ document.addEventListener('auxclick',e=>{
 });
 document.addEventListener('keydown',e=>{
   if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&e.key.toLowerCase()==='f'){
-    if(!document.querySelector('dialog[open]:not(#panel)')&&!panel.open&&currentView==='reader'&&!document.querySelector('#mcqViewport[data-timed-exam]')){
-      if(mcq?.active){e.preventDefault();setReadingBarsHidden(false);mcq.search();return;}
-      if(readingPage){
-        e.preventDefault();
-        if(findBar.hidden)openFind();
-        else{$('#findText').focus({preventScroll:true});$('#findText').select();}
-        return;
+    if(!document.querySelector('dialog[open]:not(#panel)')&&!panel.open&&!document.querySelector('#mcqViewport[data-timed-exam]')){
+      if(currentView==='library'){e.preventDefault();openFind();return;}
+      if(currentView==='reader'&&cid==='drugs'){
+        const drugSearch=$('#drugSearch');
+        if(drugSearch&&!drugSearch.hidden){e.preventDefault();setReadingBarsHidden(false);drugSearch.focus({preventScroll:true});if(drugSearch.value)drugSearch.select();return;}
+      }
+      if(currentView==='reader'){
+        if(mcq?.active){e.preventDefault();setReadingBarsHidden(false);mcq.search();return;}
+        if(readingPage){
+          e.preventDefault();
+          if(findBar.hidden)openFind();
+          else{$('#findText').focus({preventScroll:true});$('#findText').select();}
+          return;
+        }
       }
     }
   }
@@ -3266,6 +3277,14 @@ let findMatches=[],findIndex=-1,findTimer;
 function closeFind(){clearTimeout(findTimer);if(!findBar.hidden){$('#findText').blur();focusAfterPanelClose=$('#findToggle');closePanel()}}
 function openFind(){
   if(document.querySelector('#mcqViewport[data-timed-exam]'))return;
+  if(currentView==='library'){
+    setReadingBarsHidden(false);
+    window.scrollTo(0,0);
+    scrollPositions.set(document.scrollingElement,{y:0,from:0});
+    const input=$('#chapterSearch');
+    if(input){input.focus({preventScroll:true});if(input.value)input.select();}
+    return;
+  }
   if(mcq?.active){setReadingBarsHidden(false);mcq.search();return;}
   mcq?.notes();
   if(currentView!=='reader'){returnReading(openFind);return}
@@ -4270,6 +4289,7 @@ let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointe
 const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
 function setBarsState(topHidden,bottomHidden){
   if(desktopPersistentBars.matches){topHidden=false;bottomHidden=false;}
+  if(currentView==='library'||(currentView==='reader'&&cid==='drugs'))topHidden=false;
   if((topHidden||bottomHidden)&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
     topHidden=false;bottomHidden=false;
   }
@@ -5139,6 +5159,7 @@ HazzardStudyPage.indexBookObjects(copy,cid);
 installTableViewer();
 
 HazzardStudyPage.mount(copy,cid);
+if(/^\d+s$/.test(cid))HazzardStudyPage.linkifyCitations(copy,cid);
 if(/^(?:\d+s|articles)$/.test(cid))await HazzardStudyPage.decorateAbbreviations(copy,cid);
 // A link occupying the whole paragraph or cell is a standalone action; external links open outside standalone windows.
 for(const link of copy.querySelectorAll('a[href]')){
@@ -5224,8 +5245,20 @@ function landAtRoute(url,state,back,snap=null){
     }
   }
   else if(h.startsWith('bm-')){const bm=readJSON(BOOKMARK_KEY,[]).find(b=>String(b.at)===h.slice(3));if(bm){setTimeout(()=>{if(location.href===url.href)openNotebookBookmark(bm);},60);done=true}}
+  else if(h==='study-target'||url.searchParams.has('studyQ')||url.searchParams.has('studyP')){
+    const studyQ=url.searchParams.get('studyQ')||'',studyP=Number(url.searchParams.get('studyP')||0);
+    const target=HazzardStudyPage.findStudyTarget?.(copy,studyQ,studyP);
+    if(target){
+      HazzardStudyPage.reveal(target);
+      for(let d=target.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
+      setTimeout(()=>{if(location.href===url.href)landOnMatch(target);},60);
+      done=true;
+    }
+  }
   else if(h){
-    const t=document.getElementById(h),examBack=history.state?.examReturn;
+    let t=document.getElementById(h);
+    if(!t&&/^book-(?:table|figure)-\d+-\d+[a-z]$/i.test(h))t=document.getElementById(h.slice(0,-1));
+    const examBack=history.state?.examReturn;
     if(t){
       if(chapterInfo().contains(t))showChapterInfo();
       const exam=t.closest('.exam-links,.exam-count,.chapter-exam-membership');if(exam)exam.dataset.examDestination='';
@@ -5235,7 +5268,7 @@ function landAtRoute(url,state,back,snap=null){
           const offset=t.getBoundingClientRect().top-readerScroll.getBoundingClientRect().top;
           readerScroll.scrollBy({top:offset-examBack.offset,behavior:'instant'});
         }else if(/^p\d+$/.test(h))landOnMatch(t);
-        else if(!HazzardSections.jump(h)){HazzardStudyPage.reveal(t);t.scrollIntoView();}
+        else if(!HazzardSections.jump(h)){if(/^book-/.test(h))landOnMatch(t);else{HazzardStudyPage.reveal(t);t.scrollIntoView();}}
       },60);
       done=true;
     }

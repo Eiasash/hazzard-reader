@@ -63,6 +63,85 @@ def _extract_cram_key_numbers(src, manifest, evidence):
     return cram_rows
 
 
+_EXT_SOURCE_RE = re.compile(
+    r"\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[–-]SIO|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b",
+    re.I,
+)
+
+
+def _extract_study_passages(src, manifest, toc_chapters, memory_aids, positions):
+    toc_map = {str(c["chapter"]): (int(c["start"]), int(c["end"])) for c in toc_chapters}
+    studies = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("kind") == "study"}
+    out = {}
+    for ch, (start_p, end_p) in toc_map.items():
+        study_file = studies.get(ch + "s")
+        if not study_file:
+            continue
+        md = (src / "chapters" / study_file).read_text(encoding="utf-8").replace("\r\n", "\n")
+        body = re.split(r"\n##\s+Past-exam questions|\nPast-exam questions linked to this chapter", md, maxsplit=1)[0]
+        qids = {positions[qid] for qid in re.findall(r"mcq-[a-f0-9]{24}", body) if qid in positions}
+        pages = set()
+        objs = set()
+        clinical_lines = [
+            line for line in body.splitlines()
+            if not re.match(r"^\s*>\s*\*?\*?Current (?:practice|guidance|clinical)", line, re.I)
+        ]
+        for line in clinical_lines:
+            for m in re.finditer(r"#p(\d+)\b", line):
+                p = int(m.group(1))
+                if start_p <= p <= end_p:
+                    pages.add(p)
+            plain = re.sub(r"<cite\b[^>]*>.*?</cite>", " ", line)
+            if not _EXT_SOURCE_RE.search(plain) or re.search(r"\bHazzard\b", plain, re.I):
+                for m in re.finditer(r"\b(Table|Fig(?:ure)?\.?)\s+(\d{1,3})\s*[-–]\s*(\d+[a-z]?)\b", plain, re.I):
+                    kind = "table" if m.group(1).lower().startswith("t") else "figure"
+                    och, onum = str(int(m.group(2))), m.group(3).lower()
+                    objs.add(f"{kind}-{och}-{onum}")
+                    if onum[-1:].isalpha():
+                        objs.add(f"{kind}-{och}-{onum[:-1]}")
+                for m in re.finditer(r"\b(?:Tables|Figures|Figs\.?)\s+(\d{1,3}[-–]\d+[a-z]?(?:\s*(?:,|and|&|to)\s*\d{1,3}[-–]\d+[a-z]?)+)", plain, re.I):
+                    kind = "table" if m.group(0).lower().startswith("t") else "figure"
+                    for item in re.finditer(r"(\d{1,3})[-–](\d+[a-z]?)", m.group(1)):
+                        och, onum = str(int(item.group(1))), item.group(2).lower()
+                        objs.add(f"{kind}-{och}-{onum}")
+            cleaned = re.sub(r"\b(?:Tables?|Fig(?:ure)?s?\.?|Box|Ch(?:apter)?\.?)\s*\d+(?:\s*[-–]\s*\d+[a-z]?)?", " ", plain, flags=re.I)
+            for m in re.finditer(r"(?:\b(?:pp?\.?\s*|[Pp]ages?\s+)(?=\d))([\d\s,–-]+)", cleaned):
+                for seg in m.group(1).split(","):
+                    ds = [int(x) for x in re.findall(r"\d+", seg)]
+                    if not ds:
+                        continue
+                    a, b = ds[0], (ds[1] if len(ds) > 1 else ds[0])
+                    if start_p <= a <= end_p and start_p <= b <= end_p and 0 <= b - a <= 30:
+                        pages.update(range(a, b + 1))
+        for aid in memory_aids.get(ch + "s", []):
+            tested = aid.get("tested")
+            if isinstance(tested, dict) and tested.get("questionId") in positions:
+                qids.add(positions[tested["questionId"]])
+            elif isinstance(tested, list):
+                for t in tested:
+                    if isinstance(t, dict) and t.get("questionId") in positions:
+                        qids.add(positions[t["questionId"]])
+            if not aid.get("page") and aid.get("source"):
+                continue
+            if aid.get("page"):
+                for seg in str(aid["page"]).split(","):
+                    ds = [int(x) for x in re.findall(r"\d+", seg)]
+                    if len(ds) == 1 and start_p <= ds[0] <= end_p:
+                        pages.add(ds[0])
+                    elif len(ds) >= 2 and start_p <= ds[0] <= end_p and start_p <= ds[1] <= end_p and 0 <= ds[1] - ds[0] <= 30:
+                        pages.update(range(ds[0], ds[1] + 1))
+            aid_txt = json.dumps([aid.get("title", ""), aid.get("groups", []), aid.get("note", "")], ensure_ascii=False)
+            for m in re.finditer(r"\b(Tables?|Fig(?:ure)?s?\.?)\s+(\d{1,3})\s*[-–]\s*(\d+[a-z]?)\b", aid_txt, re.I):
+                kind = "table" if m.group(1).lower().startswith("t") else "figure"
+                och, onum = str(int(m.group(2))), m.group(3).lower()
+                objs.add(f"{kind}-{och}-{onum}")
+                if onum[-1:].isalpha():
+                    objs.add(f"{kind}-{och}-{onum[:-1]}")
+        if qids or pages or objs:
+            out[ch] = {"q": sorted(qids), "p": sorted(pages), "o": sorted(objs)}
+    return out
+
+
 def generate(out, paths):
     src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
     # The chapter search needs drug names, not the full book and exam passages.
@@ -170,6 +249,7 @@ def generate(out, paths):
     compact["topics"] = json.loads((src / "data/mcq/topics.json").read_bytes())
     compact["toc"] = json.loads((src / "data/mcq/hazzard8e-toc.json").read_bytes())["chapters"]
     compact["studyIds"] = list(evidence["study"])
+    compact["studyPassages"] = _extract_study_passages(src, manifest, compact["toc"], memory_aids, positions)
     compact["articles"] = [positions[k] for k in collections["suppliedArticles"]["ids"] if k in positions]
     # Share the official sitting directory with the chooser. Question bodies are
     # fetched only for the sitting the reader actually opens.

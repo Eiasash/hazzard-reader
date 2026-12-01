@@ -579,5 +579,197 @@ window.HazzardEvidence = (() => {
     button.onclick = () => { if (window.HazzardRouter?.canBack?.()) HazzardRouter.back(); else history.back(); };
     bar.append(button);viewport.append(bar);viewport.classList.add('has-exam-return');
   }
-  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references, label, questionURL, pageURL, openPage, decorate, addPassages, backControl,studyIds,counts,citationLine,isRebuilt};
+  const NON_HAZZARD_SOURCE_RE=/\b(?:Harrison|Beers|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|Blood|Haematologica|BMJ|FDA|AGS|ATS|ASRA|NICE|WHS|WHO|AHA|ESC|GOLD|KDIGO|NPIAP|USPSTF|ASCO|ESPEN|Brookdale|VasCog)\b/i;
+  const HAZZARD_CONTINUATION_RE=/^(?:and\s+)?(?:pp?\.?\s*\d|pages?\s*\d|ch(?:apter)?\.?\s*\d|tables?\s+\d+[-–]\d+|fig(?:ure)?s?\.?\s*\d+[-–]\d+|\u05e2\u05de[\u05f3']?\s*\d|\u05e4\u05e8\u05e7\s*\d)/i;
+  function splitReferenceClauses(rest){
+    const parts=[];let start=0;
+    for(let i=0;i<rest.length;i++){
+      const ch=rest[i];
+      if(ch===';'){parts.push(rest.slice(start,i));start=i+1;continue;}
+      if(ch==='.'&&i+1<rest.length&&/\s/.test(rest[i+1])){
+        const after=rest.slice(i+1).replace(/^\s+/,'');
+        if(!/^[A-Z\u05d0-\u05ea]/.test(after))continue;
+        const prevWord=(rest.slice(start,i).match(/([A-Za-z.]+)$/)?.[1]||'').toLowerCase();
+        if(['p','pp','ch','fig','ed','al'].includes(prevWord))continue;
+        parts.push(rest.slice(start,i));start=i+1;
+      }
+    }
+    parts.push(rest.slice(start));
+    return parts;
+  }
+  function parseHazzardReference(text,tocChapters=[]){
+    const raw=String(text||'');
+    const lineMatch=raw.match(/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*([^\n]+)/mu);
+    const line=lineMatch?lineMatch[1]:raw;
+    const hMatch=line.match(/(?:\bHazzard(?:\s*,?\s*(?:8e|8th\s*ed\.?|7e|7th\s*ed\.?))?|\u05d4\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?)/i);
+    if(!hMatch)return null;
+    if(/(?:7e|7th|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7)/i.test(hMatch[0]))return null;
+    const segments=splitReferenceClauses(line.slice(hMatch.index+hMatch[0].length));
+    const kept=[];
+    for(let i=0;i<segments.length;i++){
+      const part=segments[i].trim();
+      if(i===0){kept.push(part);continue;}
+      if(HAZZARD_CONTINUATION_RE.test(part)&&!NON_HAZZARD_SOURCE_RE.test(part))kept.push(part);
+      else break;
+    }
+    const clause=kept.join(' ; ');
+    const objects=[];
+    const objRe=/(?:Tables?|Fig(?:ure)?s?\.?)\s+(\d{1,3}[-–]\d+[a-z]?(?:\s*(?:,|and|&)\s*\d{1,3}[-–]\d+[a-z]?)*)/gi;
+    for(const m of clause.matchAll(objRe)){
+      const kind=/^t/i.test(m[0])?'table':'figure';
+      for(const item of m[1].matchAll(/(\d{1,3})[-–](\d+[a-z]?)/gi)){
+        const chNum=Number(item[1]);
+        if(chNum<1||chNum>108)continue;
+        const ch=String(chNum),num=item[2].toLowerCase();
+        objects.push({kind,chapter:ch,num,key:kind+'-'+ch+'-'+num,anchor:'book-'+kind+'-'+ch+'-'+num});
+      }
+    }
+    const stripped=clause.replace(/\b(?:Tables?|Fig(?:ure)?s?\.?|Box|Ch(?:apter)?\.?|\u05e4\u05e8\u05e7|\u05d8\u05d1\u05dc\u05d4|\u05d0\u05d9\u05d5\u05e8)\s*\d+(?:\s*[-–]\s*\d+[a-z]?)?(?:\s*(?:,|and|&)\s*\d+(?:\s*[-–]\s*\d+[a-z]?))*/gi,' ');
+    const ranges=[],pageSet=new Set();
+    const pageListRe=/(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))([\d\s,\u2013-]+(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)/giu;
+    const chapterFor=p=>{const entry=tocChapters.find(c=>Number(c.start)<=p&&p<=Number(c.end));return entry?String(entry.chapter):null;};
+    for(const m of stripped.matchAll(pageListRe)){
+      for(const seg of m[1].split(/,|\band\b/i)){
+        const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
+        if(!ds.length)continue;
+        const a=ds[0],b=ds.length>1?ds[1]:a;
+        if(a<1||a>1740||b<a||b>1740||b-a>50)continue;
+        const ch=chapterFor(a);
+        ranges.push({start:a,end:b,chapter:ch});
+        for(let p=a;p<=b;p++)pageSet.add(p);
+      }
+    }
+    const chMatch=clause.match(/(?:\bCh(?:apter)?\.?\s*|\u05e4\u05e8\u05e7\s*)(\d{1,3})\b/i);
+    const explicitChapter=chMatch&&Number(chMatch[1])>=1&&Number(chMatch[1])<=108?String(Number(chMatch[1])):null;
+    const firstRange=ranges[0]||null;
+    const firstPage=firstRange?firstRange.start:0;
+    const firstChapter=firstRange?.chapter||objects[0]?.chapter||explicitChapter||null;
+    if(!ranges.length&&!objects.length&&!explicitChapter)return null;
+    return {ranges,pageSet,objects,explicitChapter,firstPage,firstChapter};
+  }
+  function resolveReferenceTarget(q,ref,tocChapters=[],practiceFallback=null){
+    const parsed=parseHazzardReference(q?.explanation||'',tocChapters);
+    const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
+    const mkPageHref=p=>pageURL(p);
+    const findIn=(list,pred)=>list?.find(p=>p.available&&pred(p))||null;
+    const verifiedOn=pNum=>findIn(ref?.pages,p=>!p.citationOnly&&p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum);
+    const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(ref?.pages,p=>!p.citationOnly&&p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
+    let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
+    const extraReadLinks=[],seenHref=new Set(),seenPage=new Set();
+    const pushExtra=(href,label,kind,page=0)=>{
+      if(!href||href===readHref||seenHref.has(href))return;
+      seenHref.add(href);
+      extraReadLinks.push({href,label,kind,page});
+    };
+    if(parsed?.ranges.length){
+      const r0=parsed.ranges[0];
+      const matched=verifiedInRange(r0.start,r0.end);
+      if(matched){
+        readChapter=String(matched.readerChapter||matched.chapter);
+        readPage=matched.page;
+        readAnchor=matched.anchor||('p'+matched.page);
+        readHref=mkPageHref(matched);
+        readLabel='Open book passage · p. '+readPage;
+        isBookPage=true;
+      }else if(r0.chapter){
+        readChapter=r0.chapter;
+        readPage=r0.start;
+        readAnchor='p'+r0.start;
+        readHref=mkPageHref({chapter:readChapter,page:readPage,anchor:readAnchor});
+        readLabel='Open book passage · p. '+readPage;
+        isBookPage=true;
+      }
+      if(readPage)seenPage.add(readPage);
+      for(const r of parsed.ranges.slice(1)){
+        const m=verifiedInRange(r.start,r.end);
+        const target=m||{chapter:r.chapter,page:r.start,anchor:'p'+r.start};
+        if(target.chapter&&target.page&&!seenPage.has(target.page)){
+          seenPage.add(target.page);
+          pushExtra(mkPageHref(target),'Open p. '+target.page,'cited',target.page);
+        }
+      }
+      for(const sp of ref?.supportPages||[]){
+        if(!sp.available||seenPage.has(sp.page))continue;
+        seenPage.add(sp.page);
+        pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
+      }
+      for(const t of ref?.relatedTeaching||[]){
+        pushExtra('?chapter='+encodeURIComponent(t.chapter)+'&examBack=1#'+encodeURIComponent(t.anchor),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
+      }
+      for(const rp of ref?.pages||[]){
+        if(!rp.available||parsed.pageSet.has(rp.page)||seenPage.has(rp.page))continue;
+        seenPage.add(rp.page);
+        pushExtra(mkPageHref(rp),'Official citation · p. '+rp.page,'official',rp.page);
+      }
+    }else if(parsed?.objects.length){
+      const o=parsed.objects[0];
+      readChapter=o.chapter;
+      readAnchor=o.anchor;
+      readHref=mkPageHref({chapter:o.chapter,anchor:o.anchor});
+      readLabel='Open '+(o.kind==='table'?'Table ':'Figure ')+o.chapter+'-'+o.num.toUpperCase();
+      isBookPage=true;
+    }else if(parsed?.explicitChapter){
+      readChapter=parsed.explicitChapter;
+      readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
+      readLabel='Read chapter '+readChapter;
+      isChapterOnly=true;
+    }else{
+      const nonCit=!hasNonHazzardRefLine?findIn(ref?.pages,p=>!p.citationOnly):null;
+      const supp=!nonCit?findIn(ref?.supportPages,()=>true):null;
+      const targetPage=nonCit||supp;
+      if(targetPage){
+        readChapter=String(targetPage.readerChapter||targetPage.chapter);
+        readPage=targetPage.page;
+        readAnchor=targetPage.anchor||('p'+targetPage.page);
+        readHref=mkPageHref(targetPage);
+        readLabel=(nonCit?'Open book passage · p. ':'Teaching passage · p. ')+readPage;
+        isBookPage=true;
+        seenPage.add(readPage);
+      }else if(practiceFallback&&!practiceFallback.chapterStart){
+        readChapter=String(practiceFallback.chapter);
+        readPage=practiceFallback.page;
+        readAnchor='p'+practiceFallback.page;
+        readHref=mkPageHref({chapter:readChapter,page:readPage,anchor:readAnchor});
+        readLabel='Open book passage · p. '+readPage;
+        isBookPage=true;
+      }else if(ref?.relatedTeaching?.length){
+        const t=ref.relatedTeaching[0];
+        readChapter=String(t.chapter);
+        readPage=Number(t.page||0);
+        readAnchor=t.anchor;
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1#'+encodeURIComponent(t.anchor);
+        readLabel='Teaching passage · '+t.label;
+        hasRelatedTeaching=true;
+      }else if(!hasNonHazzardRefLine&&findIn(ref?.pages,()=>true)){
+        const anyPage=findIn(ref?.pages,()=>true);
+        readChapter=String(anyPage.readerChapter||anyPage.chapter);
+        readPage=anyPage.page;
+        readAnchor=anyPage.anchor||('p'+anyPage.page);
+        readHref=mkPageHref(anyPage);
+        readLabel='Open book passage · p. '+readPage;
+        isBookPage=true;
+      }else if(ref&&['title-8e','topic-8e','chapter-only'].includes(ref.status)&&ref.chapters?.[0]){
+        readChapter=String(ref.chapters[0]);
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
+        readLabel='Read chapter '+readChapter;
+        isChapterOnly=true;
+      }else if(practiceFallback?.chapterStart){
+        readChapter=String(practiceFallback.chapter);
+        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
+        readLabel='Read chapter '+readChapter;
+        isChapterOnly=true;
+      }
+      for(const sp of ref?.supportPages||[]){
+        if(!sp.available||seenPage.has(sp.page))continue;
+        seenPage.add(sp.page);
+        pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
+      }
+      for(const t of ref?.relatedTeaching||[]){
+        pushExtra('?chapter='+encodeURIComponent(t.chapter)+'&examBack=1#'+encodeURIComponent(t.anchor),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
+      }
+    }
+    const refLinkHref=hasNonHazzardRefLine?'':readHref;
+    return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
+  }
+  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

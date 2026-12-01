@@ -1581,7 +1581,7 @@
               "Snellen eye chart: patient stands 6 m (20 ft) away wearing eyeglasses (best corrected vision) and fails if unable to read all letters on the 20/40 line; a home-printable telemedicine vision test has been validated (p. 119)",
               "Hearing affects ~1/3 of adults >=65 y and is linked to reduced cognitive, emotional, social, and physical function, hospitalizations, and delirium (amplification improves function and QoL); most recent USPSTF review concluded there is insufficient evidence to formally recommend hearing screening, yet office screens precede formal audiologist referral (p. 119)",
               "AudioScope 3 (most accurate handheld screen; 1–2 min; LR+ 3.1–5.8 for 25/>30 dB, 3.4 for >40 dB; LR- 0.20–0.40 and 0.05): set at 40 dB, deliver 60 dB pretone then 500, 1000, 2000, and 4000 Hz at 40 dB; patient fails if unable to hear either 1000- or 2000-Hz in both ears OR both 1000- and 2000-Hz in one ear -> refer for formal audiometry (p. 119, Table 8-1)",
-              "Brief alternatives: single question (\"Do you have difficulty hearing?\" in text / \"Do you think you have a hearing loss?\" in Table 8-1; <1 min; LR+ 2.5–3.0, LR- 0.40–0.26 -> affirmative refers to audiologist); whispered voice test (1 min; 3–6 random words/numbers/letters at 6, 8, 12, or 24 in behind patient with opposite ear occluded; fail if unable to repeat half correctly; LR+ 5.1, LR- 0.03 for 25/>30 dB); self-administered questionnaires (HHIE-S, HSAQ (Hearing Self-Assessment Questionnaire), Revised Five Minute; 10–15 items) are inferior to audiometry for mild loss; a 2011 review found self-report or whisper at 60 cm (2 ft) had detection rates similar to AudioScope or questionnaires (p. 119, Table 8-1)"
+              "Brief alternatives: single question (\"Do you have difficulty hearing?\" in text / \"Do you think you have a hearing loss?\" in Table 8-1; <1 min; LR+ 2.5–3.0, LR- 0.40–0.26 -> affirmative refers to audiologist); whispered voice test (1 min; 3–6 random words/numbers/letters at 15, 20, 30, or 61 cm (6, 8, 12, or 24 in.) behind patient with opposite ear occluded; fail if unable to repeat half correctly; LR+ 5.1, LR- 0.03 for 25/>30 dB); self-administered questionnaires (HHIE-S, HSAQ (Hearing Self-Assessment Questionnaire), Revised Five Minute; 10–15 items) are inferior to audiometry for mild loss; a 2011 review found self-report or whisper at 60 cm (2 ft) had detection rates similar to AudioScope or questionnaires (p. 119, Table 8-1)"
             ]
           },
           {
@@ -1629,7 +1629,7 @@
             "items": [
               "Direct observation of walking (including while entering or leaving the exam room) and balance maneuvers best assesses balance and gait disorders (pp. 117, 121)",
               "Quadriceps strength is briefly assessed by watching the patient arise from a hard armless chair without using the hands (chair stand test); office-based maneuvers (2–3 min, some part of performance-oriented assessment of mobility) also include side-by-side, semi-tandem, and full-tandem stances held 10 seconds, resistance to a nudge, and stability during a 360-degree turn (p. 121, Table 8-3)",
-              "Functional Reach (2 min, Table 8-3): adjusted odds ratios for >2 falls within 6 months are 8.1 if unable to reach, 4.0 if reach <=15 cm (<=6 in.), and 2.0 if reach >=15 cm (6 in.) but <25 cm (10 in.) (p. 121)"
+              "Functional Reach (2 min, Table 8-3): adjusted odds ratios for >2 falls within 6 months are 8.1 if unable to reach, 4.0 if reach <=15 cm (6 in.), and 2.0 if reach >=15 cm (6 in.) but <25 cm (10 in.) (p. 121)"
             ]
           },
           {
@@ -1713,7 +1713,7 @@
           {
             "title": "Physical Frailty Phenotype (Table 8-5) & VES-13 (Table 8-6) (pp. 123, 125–126)",
             "items": [
-              "Physical Frailty Phenotype (Table 8-5): >=3/5 frail, 1–2/5 intermediate/prefrail, 0/5 robust — (1) Shrinking: >4.5 kg (>10 lb) or 5% unintentional weight loss in past year OR BMI <19 kg/m2; (2) Weakness: lowest 20% grip strength by sex/BMI via hand dynamometer (Males BMI <=24: <=29, 24–26: <=30, 26–28: <=30, >28: <=32; Females BMI <=23: <=17, 23–26: <=17, 26–29: <=18, >29: <=21) (p. 125)",
+              "Physical Frailty Phenotype (Table 8-5): >=3/5 frail, 1–2/5 intermediate/prefrail, 0/5 robust — (1) Shrinking: >4.5 kg (10 lb) or 5% unintentional weight loss in past year OR BMI <19 kg/m2; (2) Weakness: lowest 20% grip strength by sex/BMI via hand dynamometer (Males BMI <=24: <=29, 24–26: <=30, 26–28: <=30, >28: <=32; Females BMI <=23: <=17, 23–26: <=17, 26–29: <=18, >29: <=21) (p. 125)",
               "Phenotype criteria (3)–(5): (3) Poor Endurance/Exhaustion: score 2 (3–4 d/wk) or 3 (most of time) on either \"everything I did was an effort\" or \"I could not get going\"; (4) Slowness: slowest 20% gait speed per 4.6 m (15 ft) by sex/height — Table 8-5 prints Males \"<=0.7 s\" (<=173 cm) / \"<=6 s\" (>173 cm) and Females \"<=7 s\" (<=159 cm) / \"<=6 s\" (>159 cm) [sic — book misprints reversed signs <= and 0.7 s; slowest 20% is >=7 s / >=6 s]; (5) Low Activity: Minnesota Leisure Time short version <383 kcal/wk (males) or <270 kcal/wk (females) (p. 125)",
               "Vulnerable Elders Survey-13 (VES-13, Table 8-6; score >=3 considered vulnerable; max 10 pts): Age 75–84 = 1 pt, >=85 = 3 pts; Health self-evaluation \"fair\" or \"poor\" = 1 pt; 6 physical activities (stooping/crouching/kneeling, lifting 4.5 kg (10 lb), reaching above shoulder, writing/grasping small objects, walking 400 m (1/4 mile), heavy housework) = 1 pt each for \"a lot of difficulty\" or \"unable to do\" (max 2 pts); 5 health-related functional difficulties (shopping, managing money, walking across room [cane/walker OK], light housework, bathing/showering) = 4 pts for >=1 \"Yes\" (p. 126)",
               "Frailty prevention and follow-through: effective preventive strategies include interventions maintaining muscle mass and strength and consuming a Mediterranean diet; identifying frailty should prompt review of advance care planning (p. 123)"
@@ -1765,7 +1765,7 @@
               "Streamline visits using old records, pre-visit questionnaires (patient/proxy, paper or EHR-integrated for history, meds, prevention, function, and case-finding), and trained office staff administering screens (10–20 min; entails staff time and cost) (p. 127)",
               "Integrating geriatric screens into office workflow with structured EHR templates has been demonstrated to improve quality of care for falls, dementia, and urinary incontinence, and patient-reported outcomes for falls and incontinence (p. 127)",
               "Table 8-7 workflow: Previsit questionnaire collects Detailed PMH, malnutrition, affective, functional disability, environmental, and preventive data and Brief screens for vision, hearing, incontinence, sexual dysfunction, polypharmacy, dental, and gait/falls (NOT cognition); Office staff perform Brief screens for vision, hearing (if needed), incontinence, gait/falls, and cognitive problems; Clinician routinely Reviews all + Brief gait/falls, then performs Detailed evaluation as needed for incontinence, gait/falls, affective, cognitive, and functional problems (p. 128)",
-              "Telehealth rose >20% in 1 year among older adults during COVID-19, yet ~38% are not ready due to phone/internet barriers, hearing/vision loss, or dementia (screen capabilities; social work may obtain free phone/plan; caregivers or assisted-living staff may assist setup); telehealth is NOT recommended when physical examination or diagnostic studies are required and makes observing ambulation/subtle gait abnormalities difficult -> better suited to subsequent rather than initial visits; future reimbursement remains uncertain (pp. 127–128)"
+              "Telehealth rose >20% in 1 year among older adults during COVID-19, yet ~38% are not ready due to phone/internet barriers, hearing/vision loss, or dementia (screen capabilities; social work may obtain free phone/plan; caregivers or assisted-living staff may assist setup); telehealth is NOT recommended when physical examination or diagnostic studies are required and makes observing ambulation/subtle gait abnormalities difficult -> better suited to subsequent rather than initial visits (pp. 127–128)"
             ]
           }
         ],
@@ -2083,7 +2083,7 @@
             "items": [
               "Primary sensation & Romberg (pp. 146–147): peripheral sensory loss is typically bilateral/symmetric (stocking-glove in metabolic/toxic neuropathy; dermatomal in radiculopathy), whereas unilateral loss localizes to primary sensory cortex or projections; pain/temperature travel in small unmyelinated fibers; vibration (128-Hz tuning fork on bony prominence) and proprioception travel in large myelinated fibers/dorsal columns (pathologic loss: peripheral neuropathy, diabetes, tabes dorsalis, B12 deficiency, myelopathies); positive Romberg = sway with feet together and eyes closed (corrected with eyes open if proprioceptive)",
               "Cerebellar exam (Table 9-11, p. 147): mild slowing of coordinated movement occurs with aging, but gross unilateral abnormalities require workup — dysmetria (overshoot/undershoot, may improve over trials), dysdiadochokinesia (impaired rapid alternating movements), hypotonia, ataxic speech (variable volume/rate/phonation), dysarthria (slow/slurred), wide-based unsteady gait ataxia, and cerebellar action tremor (p. 147 text: coarse/irregular worsening in terminal one-third; Table 9-11: coarse/rhythmic on action)",
-              "Gait & pull test (p. 147): have patient walk straight >=9 m (>=10 yd), turn, maneuver a tight corridor, and attempt tandem/toe/heel walk and steps; pull test (standing shoulder-width apart, forceful backward shoulder pull): 1–2 steps of retropulsion are normal",
+              "Gait & pull test (p. 147): have patient walk straight >=9 m (10 yd), turn, maneuver a tight corridor, and attempt tandem/toe/heel walk and steps; pull test (standing shoulder-width apart, forceful backward shoulder pull): 1–2 steps of retropulsion are normal",
               "Table 9-12 gait patterns (p. 148): festinating (PD: slow shuffling picking up speed, needs wall/furniture to stop); antalgic (joint pain: gingerly, facial grimaces); spastic (stroke: stiff circumduction/scissoring, toe scuffing); ataxic (cerebellar: wide-based, dysmetria/dysdiadochokinesis); sensory ataxia (neuropathy: wide-based, high steps with foot slapping); apraxic (NPH: feet \"nailed\" to floor, LE bradykinesia + dementia + urinary incontinence); stooped (lumbar stenosis: forward flexion, pain/lordosis/kyphoscoliosis); myopathic (proximal myopathy/MG: Gowers sign, cramps/myoglobinuria); astasia-abasia (psychosis/malingering: wildly lurching \"herky-jerky\" WITHOUT falling)"
             ]
           },
@@ -3124,7 +3124,7 @@
             "title": "Implementation, 6 Sustainability Keys & Dissemination (pp. 203–205)",
             "items": [
               "Implementing a model (3 steps): (1) match the model to a local delivery problem using a patient story and organizational/payment context, (2) benchmark baseline local performance against other sites (e.g., IHI tools, partnering with hospital administration), and (3) build a business plan (costs/savings; philanthropy for startup) and communication plan, securing executive agreement before defining roles and launching.",
-              "Sustaining a model (6 points): (1) convert planning team to an advisory committee including a patient (oversight and annual report, not day-to-day HR), (2) track validated benchmarked outcomes and audit model fidelity/reliability if gains lag (focus on communication, staff training, and fidelity), (3) align yearly personnel goals with model protocols, (4) sustain stakeholder and community partnerships (department on aging, Alzheimer's Association), (5) track funding, billing compliance, and direct variable costs per patient versus matched usual-care cohorts, and (6) benchmark standardized outcomes across sites to identify best practices.",
+              "Sustaining a model (6 points): (1) convert planning team to an advisory committee including a patient (oversight and annual report, not day-to-day HR), (2) track validated benchmarked outcomes and audit model fidelity/reliability if gains lag (focus on communication, staff training, and fidelity), (3) align yearly personnel goals with model protocols, (4) sustain stakeholder and community partnerships (department on aging, Alzheimer's Association), (5) track funding and direct variable costs per patient versus matched usual-care cohorts, and (6) benchmark standardized outcomes across sites to identify best practices.",
               "Disseminating / scaling up: align spread with organizational mission, recruit early adopters and opinion leaders with clear scope/eligibility/metrics, and use methods like Project ECHO's 4 components: (1) technology to leverage scarce resources, (2) sharing best practices to reduce disparity, (3) case-based learning to master complexity, and (4) monitoring outcomes via a web-based database."
             ]
           }
@@ -3377,7 +3377,7 @@
               "Four core improvement strategies: (1) improved documentation practices, (2) systematic screening, health maintenance, and preventive practices, (3) collaborative care with nurse practitioners (NPs) or physician assistants (PAs), and (4) clinical practice guidelines (AMDA (American Medical Directors Association)) and quality improvement activities — supported by a dedicated, certified medical director (AMDA).",
               "Clinical face sheet (Figure 16-2, p. 229) consolidates active medical problems, hospitalizations (last 12 mo), past surgeries, allergies, functional status (ambulation, transfer, continence, vision, hearing), cognitive status (dementia type, behavioral symptoms, usual mental status, recent test score), and advance care planning/directives (decision-making status, code status, surrogate contacts); must accompany the resident on hospital transfer.",
               "SOAP progress notes (Table 16-5, p. 230) replace scanty 'stable/no change' entries by recording Subjective complaints, Objective findings (mood, weight, vitals, focused exam, labs, nursing/rehab/team/consultant reports), Assessment (presumptive diagnoses, stability, psychotropic response), and Plans (medication prescribing/deprescribing, diet, nursing orders, consultations, labs, discharge planning).",
-              "Federal regulations require a Quality Assessment and Assurance (QAA) committee and active QAPI program using continuous quality improvement (CQI) and rapid-cycle performance improvement projects (PIPs) engaging direct-care staff to track falls, incontinence, adverse drug reactions, and skin problems."
+              "Active QAPI programs use continuous quality improvement (CQI) and rapid-cycle performance improvement projects (PIPs) engaging direct-care staff to track falls, incontinence, adverse drug reactions, and skin problems."
             ]
           }
         ]
@@ -3423,7 +3423,7 @@
       },
       {
         "title": "Post-Acute Care, Hospital Transfers, and INTERACT Care Paths",
-        "mnemonic": "1 IN 5 READMITTED IN 30 DAYS — INTERACT LRI Red Flags: T > 100.5F, HR > 100/< 50, RR > 28/< 10, SBP < 90/> 200, SpO2 < 90%, Glu < 70/> 300, unable to eat/drink",
+        "mnemonic": "1 IN 5 READMITTED IN 30 DAYS — INTERACT LRI Red Flags: T >38.1 °C (100.5 °F), HR > 100/< 50, RR > 28/< 10, SBP < 90/> 200, SpO2 < 90%, Glu < 70/> 300, unable to eat/drink",
         "page": "230, 232–233",
         "groups": [
           {
@@ -3444,7 +3444,7 @@
             "title": "INTERACT Lower Respiratory Infection Care Path (Figure 16-3, p. 233)",
             "items": [
               "Triggers: new/worsened cough, increased sputum, new/worsening dyspnea, pleuritic chest pain with inspiration/coughing, or new lung exam findings (rales, wheezes) -> take full vital signs (temp, BP, pulse/apical HR if irregular, respirations, SpO2, finger-stick glucose in diabetics).",
-              "Immediate MD/NP/PA notification criteria — Vital Sign Criteria (any met): Temp > 100.5 F, apical HR > 100 or < 50, RR > 28/min or < 10/min, systolic BP < 90 or > 200, SpO2 < 90%, finger-stick glucose < 70 or > 300, or resident unable to eat or drink; Immediate Symptom/Sign Criteria: cough evaluation, abnormal lung sounds, edema, or change in mental status.",
+              "Immediate MD/NP/PA notification criteria — Vital Sign Criteria (any met): Temp >38.1 °C (100.5 °F), apical HR > 100 or < 50, RR > 28/min or < 10/min, systolic BP < 90 or > 200, SpO2 < 90%, finger-stick glucose < 70 or > 300, or resident unable to eat or drink; Immediate Symptom/Sign Criteria: cough evaluation, abnormal lung sounds, edema, or change in mental status.",
               "If diagnostic tests ordered (portable CXR, CBC, BMP): notify MD/NP/PA for critical CBC/BMP values, WBC > 14,000 or neutrophils > 90%, or infiltrate/pneumonia on CXR.",
               "Facility management plan: monitor vital signs every 4–8 hours; oral, IV, or subcutaneous fluids for hydration; oxygen supplementation and nebulizers/cough suppressants as indicated; consider antibiotics (check allergies); update advance care plan/directives; escalate if vital-sign criteria or worsening occurs."
             ]
@@ -3468,7 +3468,7 @@
             "title": "COVID-19 Impact and Eight Enduring Priorities (pp. 234–235)",
             "items": [
               "The COVID-19 pandemic exposed NH unpreparedness, causing high resident and staff mortality, PPE (protective equipment) and testing shortages, and severe staffing shortages from positive tests and minimum 14-day quarantines.",
-              "Eight enduring changes highlighted: (1) stronger infection control education/oversight including a required infection preventionist in every NH, (2) rapid expansion of telemedicine for routine and acute evaluations (contingent on ongoing reimbursement), (3) further reduction of unnecessary ED visits, hospitalizations, and readmissions, (4) renewed focus on polypharmacy and deprescribing to reduce harms, costs, and unnecessary staff-resident contacts, (5) proactive advance directives extending beyond DNR to include Do Not Hospitalize (DNH) orders, (6) closer alignment between post-acute/long-term care, local hospitals, and home health agencies, (7) evolution toward smaller, more homelike facilities and separating some short- vs long-stay populations, and (8) NH research networks for clinical trials, QI, and epidemiology."
+              "Eight enduring changes highlighted: (1) stronger infection control education/oversight including a required infection preventionist in every NH, (2) rapid expansion of telemedicine for routine and acute evaluations, (3) further reduction of unnecessary ED visits, hospitalizations, and readmissions, (4) renewed focus on polypharmacy and deprescribing to reduce harms, costs, and unnecessary staff-resident contacts, (5) proactive advance directives extending beyond DNR to include Do Not Hospitalize (DNH) orders, (6) closer alignment between post-acute/long-term care, local hospitals, and home health agencies, (7) evolution toward smaller, more homelike facilities and separating some short- vs long-stay populations, and (8) NH research networks for clinical trials, QI, and epidemiology."
             ]
           }
         ]
@@ -3741,7 +3741,7 @@
             ]
           },
           {
-            "title": "Telehealth, COVID-19 waivers, remote monitoring & ACOs (pp. 245–246, Table 17-2)",
+            "title": "Telehealth & remote monitoring (pp. 245–246, Table 17-2)",
             "items": [
               "Telemedicine & 2019 AHRQ (Agency for Healthcare Research and Quality) systematic review (Totten 2019): pre-COVID use focused on rural and VA settings (dermatology, ophthalmology, wound care via real-time visits and store-and-forward image/video review); AHRQ found generally better or no different outcomes — reduced ICU mortality, reduced ED time from specialty teleconsultations, reduced heart attack mortality from EMS prehospital teleconsultations, and improved outpatient specialty access/outcomes — though results vary by setting/condition and evidence has methodologic limitations (p. 245)",
               "Home diagnostics & remote monitoring: point-of-care ECG, ultrasound, blood analysis, IV treatment, portable EMR (electronic medical records) connections, and intermittent/continuous remote patient monitoring (post-discharge, HF, COPD, home dialysis, Parkinson disease, post-op, diabetes, BP) are expanding (p. 246)"
@@ -4391,7 +4391,7 @@
         "note": "Do not mistake silence on sexual health or urinary incontinence for lack of bother or interest, and do not assume older patients want low-value tests or treatments without exploring their goals and concerns."
       },
       {
-        "title": "Telehealth, Patient Portals, ED Use, Insurance, and Advance Care Planning",
+        "title": "Telehealth, Patient Portals, ED Use, and Advance Care Planning",
         "mnemonic": "ACCESS: Telehealth exam gap, Portal divide, ED fears, Cost barriers, ACP gap",
         "page": "293–295",
         "groups": [
@@ -4417,14 +4417,6 @@
               "Adults aged 50 and older make more than 40 million US ED visits per year. In June 2020, 26% of adults aged 50–80 reported an ED visit in the past 2 years (32% age 65–80 vs. 23% age 50–64; 46% with fair/poor mental health and 45% with fair/poor physical health).",
               "Key concerns when deciding whether to go to the ED included wait times (91%), COVID-19 exposure (86%), out-of-pocket costs (79%), hospital admission (77%), and transportation home (37%). Nearly two-thirds (63%) would first ask their provider or office staff before going, and 13% went because they could not get a timely primary or specialty appointment.",
               "Very important factors in choosing an ED were insurance coverage (86%), reputation (69%), location (68%), and provider recommendation (61%). Overall, 80% worried about future ED costs, 18% were not confident they could afford them, and 7% did not go to the ED when they thought they needed to because of out-of-pocket costs."
-            ]
-          },
-          {
-            "title": "Pre-Retirement Health Insurance Decisions (p. 294)",
-            "items": [
-              "In October 2018 among adults aged 50–64, 27% had little or no confidence in affording health insurance over the next year and 45% had little or no confidence in affording it in retirement.",
-              "In the previous year, 11% considered going uninsured, 5% decided to go without health insurance, and 13% did not get medical care because of its high cost.",
-              "Overall, 19% made employment decisions to preserve employer-sponsored insurance — 14% kept a job specifically for coverage and 11% delayed or considered delaying retirement."
             ]
           },
           {
@@ -4987,15 +4979,15 @@
       },
       {
         "title": "Opioid Use Disorder (MOUD), Naloxone Overdose Reversal, Tobacco & Follow-Up (Table 23-4)",
-        "mnemonic": "Methadone (Full, Sch II, OTP, QTc) vs Buprenorphine (Partial, Sch III, ceiling = safer in older) vs Naltrexone (Antag, 7–10 d opioid-free); Naloxone >=50 MME or +Benzo",
+        "mnemonic": "Methadone (Full, OTP, QTc) vs Buprenorphine (Partial, ceiling = safer in older) vs Naltrexone (Antag, 7–10 d opioid-free); Naloxone >=50 MME or +Benzo",
         "page": "324–326",
         "groups": [
           {
             "title": "Medications for opioid use disorder — MOUD (Table 23-4, pp. 324–326)",
             "items": [
               "MOUD is first-line treatment for OUD (preferred over psychosocial treatment alone; best combined with counseling/mutual help), reduces opioid use and all-cause mortality, and has sharply increased among adults >=55 y (no long-term older-adult RCTs)",
-              "Methadone (Schedule II): full long-acting opioid agonist; outpatient OUD dispensing restricted to state-licensed opioid treatment programs (OTPs); slightly more effective than buprenorphine for treatment retention; adverse effects include sedation, respiratory depression/overdose, QTc prolongation, CYP450 drug interactions, constipation, weight gain, edema, amenorrhea, decreased bone density, and decreased libido",
-              "Buprenorphine-Naloxone (Schedule III): partial opioid agonist (naloxone component discourages injection); Table 23-4 regimen: start 4/1 mg SL, total 8/2 mg day 1, typical maintenance 16–24 mg/day buprenorphine; likely SAFER choice for older adults initiating MOUD because ceiling effect lowers respiratory depression/overdose risk, shorter half-life, likely safer with ventricular arrhythmias, no dose adjustment in renal impairment or dialysis (rare hepatotoxicity — monitor LFTs, may reduce dose in severe hepatic impairment); overdose still possible with concurrent sedatives such as benzodiazepines; FDA approved for pain (book notes DEA X-waiver, eliminated federally in 2023)",
+              "Methadone: full long-acting opioid agonist; outpatient OUD dispensing occurs through specialized opioid treatment programs (OTPs); slightly more effective than buprenorphine for treatment retention; adverse effects include sedation, respiratory depression/overdose, QTc prolongation, CYP450 drug interactions, constipation, weight gain, edema, amenorrhea, decreased bone density, and decreased libido",
+              "Buprenorphine-Naloxone: partial opioid agonist (naloxone component discourages injection); Table 23-4 regimen: start 4/1 mg SL, total 8/2 mg day 1, typical maintenance 16–24 mg/day buprenorphine; likely SAFER choice for older adults initiating MOUD because ceiling effect lowers respiratory depression/overdose risk, shorter half-life, likely safer with ventricular arrhythmias, no dose adjustment in renal impairment or dialysis (rare hepatotoxicity — monitor LFTs, may reduce dose in severe hepatic impairment); overdose still possible with concurrent sedatives such as benzodiazepines; also approved for pain",
               "Naltrexone (380 mg IM gluteal monthly for OUD): full opioid antagonist blocking euphoria without causing physiologic dependence or withdrawal when stopped; requires opioid-free period (7–10 days) to avoid precipitated withdrawal; useful for concurrent AUD + OUD; contraindicated if prescribed opioids are needed for pain; more effective than placebo (comparisons with methadone/buprenorphine limited)"
             ]
           },
@@ -5035,7 +5027,7 @@
             ]
           },
           {
-            "title": "US Utilization, Nondisclosure, and Insurance Coverage (pp. 329–331)",
+            "title": "US Utilization and Nondisclosure (pp. 329–331)",
             "items": [
               "In the 2012 National Health Interview Survey (NHIS (National Health Interview Surveys)), approximately 30% of US adults aged 65 and older reported using a complementary health approach; although lower than ages 18–44 or 45–64, use among older adults has risen consistently.",
               "In 2017, yoga was most popular among all adults, whereas meditation was more common than yoga and chiropractic manipulation among older adults; non-Hispanic White adults reported use more often than Hispanic and non-Hispanic Black adults.",
@@ -5179,7 +5171,7 @@
           {
             "title": "Chiropractic Care and Spinal Manipulative Therapy (pp. 340–341)",
             "items": [
-              "In 2017 NHIS, 9.5% of US adults over age 65 used chiropractic care in the prior 12 months, most commonly for back and neck pain; chiropractors are nationally licensed and also provide soft-tissue work, rehabilitation, lifestyle, and nutritional counseling.",
+              "In 2017 NHIS, 9.5% of US adults over age 65 used chiropractic care in the prior 12 months, most commonly for back and neck pain; chiropractors provide spinal manipulation alongside soft-tissue work, rehabilitation, lifestyle, and nutritional counseling.",
               "2017 ACP guidelines strongly recommended spinal manipulation (low-quality evidence) as initial therapy for chronic low back pain (32 RCTs, >6000 participants: modest, short-term pain relief).",
               "For chronic neck pain, a 2015 Cochrane review (51 RCTs, 2920 participants) found some evidence for thoracic manipulation vs active control, while cervical manipulation/mobilization findings were fewer and diverse.",
               "In older adults (>65) with chronic mechanical neck pain, 12 weeks of SMT plus home exercise (HE) reduced pain more than supervised rehabilitative exercise (SRE) plus HE or HE alone; extending SMT plus SRE from 12 to 36 weeks gave no extra important disability reduction but improved neck pain, self-efficacy, functional ability, and balance.",
@@ -5192,15 +5184,15 @@
               "Originating in TCM (acupoints, meridians, qi), biomedical research links acupuncture analgesia to endogenous endorphins (discovered in the 1970s), serotonergic/dopaminergic networks, interleukins, adenosine, substance P, and local myofascial/blood-flow effects.",
               "Strongest evidence is for chronic pain: a 2018 individual participant data meta-analysis (39 trials, N = 20,827) demonstrated persistent benefit above placebo for chronic musculoskeletal, headache, and osteoarthritis pain.",
               "As an adjunct to standard stroke rehabilitation, systematic reviews suggest possible benefits in balance, spasticity, muscle strength, and general well-being (preclinical neurogenesis mechanism), though overall non-pain literature is inconsistent.",
-              "Most states license practitioners via National Certification Commission for Acupuncture and Oriental Medicine (NCCAOM) diplomas; a typical course for common pain conditions is 12–15 treatments over 6–8 weeks."
+              "A typical acupuncture course for common pain conditions is 12–15 treatments over 6–8 weeks."
             ]
           },
           {
             "title": "Ayurvedic Medicine and Traditional Chinese Medicine (p. 342)",
             "items": [
-              "Ayurveda (originating in the Indian subcontinent; regulated under India's Ministry of AYUSH but not independently licensed in the US) uses inspection, interrogation, and palpation to combine plant/animal/mineral products, diet, exercise, yoga, and meditation; research is mostly limited to individual herbs (eg, turmeric, ashwagandha).",
+              "Ayurveda (originating in the Indian subcontinent) uses inspection, interrogation, and palpation to combine plant/animal/mineral products, diet, exercise, yoga, and meditation; research is mostly limited to individual herbs (eg, turmeric, ashwagandha).",
               "Ayurvedic heavy-metal hazard: previous studies found roughly 1 in 4 tested Ayurvedic supplements contained high lead levels and almost half contained high mercury levels, prompting FDA safety warnings.",
-              "Traditional Chinese Medicine (acupuncture, herbal medicine, moxibustion, tai chi/qigong; credentialed in many US states via NCCAOM) evaluates internal disharmony via inspection, auscultation, olfaction, interrogation, and pulse palpation; one RCT in women aged 25–55 with temporomandibular disorders showed greater facial-pain reduction sustained at 3 months vs specialty care.",
+              "Traditional Chinese Medicine (acupuncture, herbal medicine, moxibustion, tai chi/qigong) evaluates internal disharmony via inspection, auscultation, olfaction, interrogation, and pulse palpation; one RCT in women aged 25–55 with temporomandibular disorders showed greater facial-pain reduction sustained at 3 months vs specialty care.",
               "TCM herbal hazards include adulteration/mislabeling and two classic toxins: ma huang (ephedra), banned by the FDA for sudden cardiac death, and Aristolochia (birthwort), containing aristolochic acid, a potent nephrotoxin and human carcinogen causing chronic kidney disease and bladder cancer."
             ]
           }
@@ -5330,7 +5322,7 @@
             "title": "Disease-specific programs and geriatric nuances (pp. 350–352, Table 25-3)",
             "items": [
               "Most commonly targeted conditions: diabetes, hypertension, COPD, cardiovascular disease, heart failure, and arthritis; delivered via nurse/team-led care, group visits, peer support, community behavioral classes, and technology (telephonic, apps, remote monitoring, portals).",
-              "Diabetes is the most studied target; Certified Diabetes Educators are reimbursed for diabetes self-management education, and the CDC reports effectiveness of diabetes SMS in Hispanic patients.",
+              "Diabetes is the most studied target; diabetes self-management education is well studied, and the CDC reports effectiveness of diabetes SMS in Hispanic patients.",
               "Arthritis Self-Management Program (ASMP, Lorig 1979) and Chronic Disease Self-Management Program (CDSMP, now Self-Management Resource Center) use trained facilitators grounded in social cognitive theory; ASMP improves self-efficacy, self-management behaviors, possibly general health status, and has been reported to be associated with cost savings.",
               "Heart failure: fewer than 5% of HF patients have HF alone and most have 5 to 6 comorbidities, often with cognitive impairment and limited life expectancy; single-disease HF programs yield only small to moderate effects.",
               "Obesity in older adults: likely U-shaped BMI relationship where overweight BMI may be protective; weight loss can worsen sarcopenia, while sarcopenic obesity and fat frailty predict poor outcomes; weight loss combined with exercise improves mobility and metabolic parameters in young-old adults."
@@ -8284,7 +8276,7 @@
             "title": "Hypothermia staging, ECG changes & mandatory diagnostics (Tables 39-3 & 39-4, pp. 583–584)",
             "items": [
               "Presentation trap: manifestations are subtle and nonspecific, and hypothermic older adults may NOT complain of feeling cold and may NOT shiver — use a low-reading thermometer (p. 583)",
-              "Table 39-3 clinical stages: Early 32–35°C (90–95°F: fatigue, lethargy, apathy, slow gait, slurred speech, confusion, cool skin); Advanced 28–32°C (82–90°F: cold cyanotic skin, hypopnea, altered consciousness progressing to coma, slow reflexes, sluggish pupils, bradycardia, atrial/ventricular arrhythmias, hypovolemia from cold-induced water and solute diuresis, hypotension/CV collapse); Near death <28°C (<82°F: unresponsive, apneic, very cold skin, VF, absent reflexes, fixed dilated pupils) (p. 583)",
+              "Table 39-3 clinical stages: Early 32–35°C (90–95°F: fatigue, lethargy, apathy, slow gait, slurred speech, confusion, cool skin); Advanced 28–32°C (82–90°F: cold cyanotic skin, hypopnea, altered consciousness progressing to coma, slow reflexes, sluggish pupils, bradycardia, atrial/ventricular arrhythmias, hypovolemia from cold-induced water and solute diuresis, hypotension/CV collapse); Near death <28 °C (82 °F: unresponsive, apneic, very cold skin, VF, absent reflexes, fixed dilated pupils) (p. 583)",
               "Table 39-4 ECG changes: SPECIFIC = abnormal J (Osborne) waves following each QRS (relatively specific; disappear as temperature normalizes); NONSPECIFIC = bradycardia, prolonged PR, prolonged QRS, prolonged QT, atrial fibrillation, PVCs, VF, and similarity to acute myocardial ischemia/infarction (p. 583)",
               "Mandatory TSH & late complications: TSH measurement is MANDATORY to exclude myxedema coma (Chapter 98; prior thyroid history or neck scar may be the only clues); survivors of early cardiovascular complications remain at risk for pneumonia, aspiration, pulmonary edema, pancreatitis, GI hemorrhage, acute renal failure, and intravascular thrombosis (p. 583)"
             ]
@@ -8295,7 +8287,7 @@
               "Emergency handling & cardiac caution: move from cold, remove wet clothing, apply warmed blankets, start early ECG monitoring (minor stimuli can trigger dysrhythmias); avoid chest compressions or pacemaker placement while a heartbeat is detectable and breathing is spontaneous; avoid central lines because of cardiac irritability; if CPR is required, pursue aggressively with warmed IV fluids (eg, 5% dextrose normal saline without potassium) since a cold heart responds poorly to drugs or shocks (pp. 583–584)",
               "ICU general support (severe hypothermia mortality >50%, worse with age/comorbidity): treat infection (empiric broad-spectrum antibiotics without waiting for confirmatory cultures), hypoglycemia, and hypothyroidism (give corticosteroids with thyroid hormone to avoid precipitating adrenal insufficiency); correct volume depletion and hypoxemia (intubation and blood gas monitoring as needed) (p. 584)",
               "Altered pharmacology during hypothermia: delayed drug metabolism and escalating doses given for poor cold-state response cause drug accumulation and toxicity upon rewarming; insulin is INEFFECTIVE below 30°C (86°F) and should NOT be given until some rewarming occurs (p. 584)",
-              "Rewarming by severity: Mild (32–35°C / 90–95°F) → passive rewarming (insulation + warm environment) generally suffices; active external rewarming (electric blankets, warm mattresses, hot water bottles, warm baths) is generally unnecessary and risks warmth-induced peripheral vasodilation precipitating hypovolemic shock; Severe (<32 °C (<90 °F)) → active core rewarming: warm (40°C / 104°F) potassium-free peritoneal dialysate (most practical; 6–8 exchanges); alternatives are mediastinal lavage (major surgery), extracorporeal circulation (special equipment; hypotension/heparin hemorrhage), or warm gastric balloon lavage (slow; pharyngeal irritation may induce arrhythmias) (p. 584)"
+              "Rewarming by severity: Mild (32–35°C / 90–95°F) → passive rewarming (insulation + warm environment) generally suffices; active external rewarming (electric blankets, warm mattresses, hot water bottles, warm baths) is generally unnecessary and risks warmth-induced peripheral vasodilation precipitating hypovolemic shock; Severe (<32 °C [90 °F]) → active core rewarming: warm (40°C / 104°F) potassium-free peritoneal dialysate (most practical; 6–8 exchanges); alternatives are mediastinal lavage (major surgery), extracorporeal circulation (special equipment; hypotension/heparin hemorrhage), or warm gastric balloon lavage (slow; pharyngeal irritation may induce arrhythmias) (p. 584)"
             ]
           },
           {
@@ -8790,7 +8782,7 @@
       },
       {
         "title": "Frailty concept, consensus definition & Fried Physical Frailty Phenotype (Table 42-2)",
-        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>4.5 kg/yr (>4.5 kg (>10 lb)/yr), grip & 4.6-m (15-ft) walk lowest 20%, <383 M / <270 F kcal/wk)",
+        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>4.5 kg/yr (>10 lb/yr), grip & 4.6-m (15-ft) walk lowest 20%, <383 M / <270 F kcal/wk)",
         "page": "615–621",
         "groups": [
           {
@@ -8805,9 +8797,9 @@
           {
             "title": "Fried Physical Frailty Phenotype: CHS criteria & thresholds (pp. 619–621, Table 42-2 & Table 42-3)",
             "items": [
-              "Five Cardiovascular Health Study (CHS) criteria (validated in the Women’s Health and Aging Study): (1) unintentional weight loss/sarcopenia (>4.5 kg (>10 lb) lost unintentionally in prior year); (2) weakness (handgrip strength in lowest 20%, stratified by gender and BMI); (3) exhaustion/poor endurance (self-report); (4) slowness (4.6-m (15-ft) walk time in slowest 20%, stratified by gender and height); (5) low activity (lowest 20% kcal/wk: <383 kcal/wk in males, <270 kcal/wk in females)",
+              "Five Cardiovascular Health Study (CHS) criteria (validated in the Women’s Health and Aging Study): (1) unintentional weight loss/sarcopenia (>4.5 kg [10 lb] lost unintentionally in prior year); (2) weakness (handgrip strength in lowest 20%, stratified by gender and BMI); (3) exhaustion/poor endurance (self-report); (4) slowness (4.6-m (15-ft) walk time in slowest 20%, stratified by gender and height); (5) low activity (lowest 20% kcal/wk: <383 kcal/wk in males, <270 kcal/wk in females)",
               "Scoring: ≥3 of 5 criteria = frail (0 = robust/nonfrail; there is no “very frail” Fried category); any 3 criteria establish frailty — unintentional weight loss is NOT mandatory (e.g., slowness, weak grip, low activity, and exhaustion with stable weight still equal frail), and chronic disease count is NOT required (both primary aging-related frailty and secondary chronic-disease-associated frailty may occur)",
-              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip dynamometry and timed 4.6-m (15-ft) walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded >4.5 kg (>10 lb) (~4.5 kg) in the prior year",
+              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip dynamometry and timed 4.6-m (15-ft) walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded 4.5 kg (10 lb) in the prior year",
               "NOT Fried criteria: advanced age alone (even >90 y), BMI alone (used only to stratify grip cutoffs), recurrent falls, fear of falling, unsteady gait, cognitive test scores (MMSE/MoCA), depressed mood, prior hospitalizations, ejection fraction, or IADL/housework difficulty without formal CHS measures"
             ]
           },
@@ -10654,7 +10646,7 @@
             "items": [
               "Long-term care survey: nonambulatory to ambulatory; walking inside and bed/chair transfers; usable as single items (p. 743).",
               "Barthel mobility items: nonambulatory to ambulatory; walking (or wheeling), transfers, and stairs; 10 items scored 0/5/10/15 for total potential score 100 (100 = independent); MCID = 9.8 points (p. 743).",
-              "Functional Independence Measure (FIM): nonambulatory to ambulatory; transfers, locomotion (walk/wheelchair, stairs), and ADLs; each item scored 0 (unable) to 7 (independent) in Table 50-2; mandated for inpatient rehabilitation facilities until 2019 (p. 743).",
+              "Functional Independence Measure (FIM): nonambulatory to ambulatory; transfers, locomotion (walk/wheelchair, stairs), and ADLs; each item scored 0 (unable) to 7 (independent) in Table 50-2 (p. 743).",
               "Minimum Data Set (MDS): nonambulatory to ambulatory; bed mobility, transfers, locomotion (walking/wheelchair); each item scored 0 (helper for full task) to 6 (no help); used as single items (p. 743)."
             ]
           },
@@ -10663,7 +10655,7 @@
             "items": [
               "Short Physical Performance Battery (SPPB): ambulatory; timed 4-m walk, 5 chair rises, and 3 standing balance challenges; walking/chair scored 0–4 (4 best) and balance 0–1 or 2 (total max 12); <10 points indicates risk of disability; substantial meaningful change = 1.0 point (p. 743).",
               "Gait speed: ambulatory; timed walk (note varying distances, instructions, rolling vs standing start); desired older adult speed >1.2 m/s; <1.0 m/s indicates risk of future disability; slow <0.6 m/s; very slow <0.4 m/s; small meaningful change = 0.05 m/s; substantial meaningful change = 0.10 m/s (p. 744).",
-              "Timed Up and Go (TUG): ambulatory; rise from chair, walk 3 m (3 m [10 ft]), turn around, walk back, and sit down (seconds from 'Go'); <10 s normal, <20 s able to move in community, >30 s needs assistance for mobility; TUG-cog adds cognitive dual task (p. 744).",
+              "Timed Up and Go (TUG): ambulatory; rise from chair, walk 3 m (10 ft), turn around, walk back, and sit down (seconds from 'Go'); <10 s normal, <20 s able to move in community, >30 s needs assistance for mobility; TUG-cog adds cognitive dual task (p. 744).",
               "6-minute walk test: ambulatory to vigorous; distance covered in 6 min in a defined uninterrupted area; community ambulators should walk at least 300 m; small meaningful change = 20 m; substantial meaningful change = 50 m (p. 744).",
               "Long distance corridor walk: ambulatory to vigorous; distance covered in 2 min followed by time to complete 400-m walk on a 20-m course; each 1-minute increase in completion time associated with 52% higher rate of mobility disability (p. 744)."
             ]
@@ -10702,7 +10694,7 @@
             "items": [
               "Normal gait has two main phases (stance and swing), broken into heel strike (double support; ankle neutral 90 deg, dorsiflexors active; knee extended; hip flexed ~30 deg), stance (single support; hip abductors keep pelvis neutral; quadriceps eccentrically control knee), toe off (double support; ankle plantar flexion push-off; hip hyperextension progressing to flexion), and swing (single support on opposite limb; ankle dorsiflexion and knee flexion for clearance) (p. 747, Figure 50-1).",
               "Normal gait initiates at the ankle (push-off from forefoot), not the hip (p. 747).",
-              "Step length = forward distance between two consecutive opposite-side footprints (~0.5 m [20 in.], roughly 2 shoe-lengths or 1 imaginary shoe between steps); Stride length = distance between consecutive footprints of the same foot (2 x step length if symmetric); Step width = lateral distance between innermost borders of two consecutive footprints (~30 cm [~1 ft] width) (pp. 747–748, 750, Figure 50-2).",
+              "Step length = forward distance between two consecutive opposite-side footprints (~0.5 m [20 in.], roughly 2 shoe-lengths or 1 imaginary shoe between steps); Stride length = distance between consecutive footprints of the same foot (2 x step length if symmetric); Step width = lateral distance between innermost borders of two consecutive footprints (~1 foot width) (pp. 747–748, 750, Figure 50-2).",
               "Normal cadence is slightly more than 2 steps/second (>120 steps/minute) (p. 750).",
               "Irregular gait is either regularly irregular (asymmetric limp: right step consistently shorter than left) or irregularly irregular (variable gait / gait variability: inconsistent step lengths), which predicts falls and mobility disability (pp. 747–748, Figure 50-3)."
             ]
@@ -10721,7 +10713,7 @@
             "items": [
               "Normal usual walking speed in older adults should be at least 1.0 m/s: fixed-distance time in seconds should be less than meters (4-m walk <4 s); fixed-time distance in meters should exceed seconds (6-min / 360-s walk >360 m) (p. 750).",
               "Table 50-4 conversions (speed | mph | 6-min walk | METs | function): 0.67 m/s | 1.5 mph | 240 m | <2 METs | self-care; 0.89 m/s | 2.0 mph | 320 m | 2.5 METs | household activities; 1.0 m/s | 2.2 mph | 360 m | 2.7 METs; 1.1 m/s | 2.5 mph | 400 m | 3.0 METs | carry groceries and light yard work; 1.3 m/s | 3.0 mph | 480 m | 3.5 METs | climb several flights of stairs (p. 750).",
-              "Table 50-5 seven-level energy classification: Level 1 (>4 METs, >=30 min vigorous like running/tennis), Level 2 (3.5–4 METs, >=60 min usual pace >=1.6 km [>=1 mile]), Level 3 (2.5–3.5 METs, >=15 min / 800 m (1/2 mile)), Level 4 (2.0–2.5 METs, 1 block, may use cane), Level 5 (<2 METs, difficulty 1 block, walks across room with cane/walker), Level 6 (1.5 METs, wheelchair indoors, transfers independently), Level 7 (1 MET, requires assistance with bed/chair transfers) (p. 750)."
+              "Table 50-5 seven-level energy classification: Level 1 (>4 METs, >=30 min vigorous like running/tennis), Level 2 (3.5–4 METs, >=60 min usual pace >=1.6 km [1 mile]), Level 3 (2.5–3.5 METs, >=15 min / 800 m (1/2 mile)), Level 4 (2.0–2.5 METs, 1 block, may use cane), Level 5 (<2 METs, difficulty 1 block, walks across room with cane/walker), Level 6 (1.5 METs, wheelchair indoors, transfers independently), Level 7 (1 MET, requires assistance with bed/chair transfers) (p. 750)."
             ]
           }
         ],
@@ -10774,7 +10766,7 @@
             "title": "Clinical Triage Algorithm and Primary Care Screen (pp. 750–752, Figure 50-4, Table 50-6)",
             "items": [
               "Step 1: Classify into nonambulatory, ambulatory, or vigorous; for wheelchair/bed patients, screen ability to stand or walk with assistance (p. 751).",
-              "Step 2 (Ambulatory): flag abnormal gait by gait aid use, gait speed <1 m/s (or step length <60 cm [<2 foot lengths]), or step asymmetry; for normal gait, screen vigorous reserve with 30-s single-foot stand, tandem walk, or >450–500 m in 6 minutes (p. 751).",
+              "Step 2 (Ambulatory): flag abnormal gait by gait aid use, gait speed <1 m/s (or step length <2 foot lengths), or step asymmetry; for normal gait, screen vigorous reserve with 30-s single-foot stand, tandem walk, or >450–500 m in 6 minutes (p. 751).",
               "Step 3 (Nonambulatory or abnormal gait): assess barriers to improvement (prolonged duration, irreversible dominant physical impairment, inability to participate such as dementia, patient/family preferences) to decide between Compensation (care needs, caregiver training, equipment, home adaptation) vs Efforts to Improve (detailed mobility, medical, biomechanical, and psychosocial/environmental care) (p. 751, Figure 50-4).",
               "Primary care quick screen (Table 50-6): Cardiopulmonary (dyspnea/fatigue -> FEV1, exertional O2 sat, Hb, EF); Neurologic (unsteady/hesitant -> tone, timed tapping, executive function, peripheral sensation); Musculoskeletal (pain/stiffness -> knee/hip/low back ROM & pain, MMT, chair rise) (p. 752)."
             ]
@@ -10964,7 +10956,7 @@
           {
             "title": "Risk factors and tools (pp. 769–770, Table 51-4)",
             "items": [
-              "Most fractures occur in women with T-scores better than −2.5; age is the most critical contributor; prior adult fracture, family history, weight <57.6 kg (<127 lb), current smoking, corticosteroids >3 months; also impaired vision, early estrogen deficiency, dementia, frailty, falls, low calcium and vitamin D, inactivity, >2 drinks a day",
+              "Most fractures occur in women with T-scores better than −2.5; age is the most critical contributor; prior adult fracture, family history, weight <57.6 kg (127 lb), current smoking, corticosteroids >3 months; also impaired vision, early estrogen deficiency, dementia, frailty, falls, low calcium and vitamin D, inactivity, >2 drinks a day",
               "Half of patients refracture within 10 years and half of those within 2 years of the first",
               "FRAX gives 10-year absolute risk but does not include falls (may underestimate risk in frail frequent fallers); Garvan tool includes previous falls and gives 5- and 10-year risk"
             ]
@@ -11635,7 +11627,7 @@
               "18-item, 7-level ordinal scale (1 = dependence to 7 = independence) measuring burden of care (type and amount of assistance needed for basic life activities)",
               "13 motor items: eating, grooming, bathing, dressing uppers, dressing lowers, bladder, bowel, toileting, bed/chair/wheelchair transfer, toilet transfer, tub/shower transfer, walk/wheelchair, and stairs",
               "5 cognitive items: comprehension, expression, problem solving, social interaction, and memory",
-              "Mandated by CMS inside the IRF-PAI (since 2002) for Medicare inpatient rehabilitation reimbursement and outcomes; valid across disciplines and in adults older than 80 years"
+              "Valid across rehabilitation disciplines and in adults older than 80 years"
             ]
           },
           {
@@ -11650,12 +11642,12 @@
             "title": "Scoring pitfalls and limitations (pp. 114-115)",
             "items": [
               "Reflects what the patient actually performs (lowest documented independence), so fall-reduction or no-lift policies (e.g., mandatory nighttime supervision = score 5) can artificially lower scores",
-              "Distance and stair thresholds blunt responsiveness: scoring >2 requires walking 46 m (150 ft) or climbing 12-14 stairs; the household exception scores 5 for independent ambulation >=15 m (>=50 ft) or 6-8 stairs, creating two meanings for level 5 (supervision/setup vs limited-distance independence)",
+              "Distance and stair thresholds blunt responsiveness: scoring >2 requires walking 46 m (150 ft) or climbing 12-14 stairs; the household exception scores 5 for independent ambulation >=15 m (50 ft) or 6-8 stairs, creating two meanings for level 5 (supervision/setup vs limited-distance independence)",
               "A single pre-discharge bladder or bowel spill can drop that item to 1 despite real clinical gain; report concrete functional descriptors (such as distance walked) alongside FIM"
             ]
           }
         ],
-        "note": "Designed to improve on the 10-item Barthel Index (0-100); UDSMR and eRehabData databases do not share subscriber lists, limiting interfacility comparison.",
+        "note": "Designed to improve on the 10-item Barthel Index (0-100).",
         "source": "Cournan M. Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation. Rehabil Nurs 2011;36(3):111-117 (not from Hazzard)",
         "tested": [
           {
@@ -11986,7 +11978,7 @@
       },
       {
         "title": "Condition-specific rehab: stroke, cardiac/HF, PAD, hip & exercise numbers",
-        "mnemonic": "Stroke 24–48h, HF stable 3–4wk, PAD walk >=6mo, Cool pool <32.2 °C (<90 °F)",
+        "mnemonic": "Stroke 24–48h, HF stable 3–4wk, PAD walk >=6mo, Cool pool <32.2 °C (90 °F)",
         "page": "824–832",
         "groups": [
           {
@@ -12014,7 +12006,7 @@
             "items": [
               "Strength: optimal 60% to 80% of maximal lifting ability (older beginners start ~40%–50% until movement patterns are mastered; sarcopenia: 60%–80% 1RM, 2–3x/wk, plus some recommend low-intensity high-velocity >=1x/wk for power; check bone status for osteoporosis); Aerobic: usually >=20 min at 50%–80% VO2max, 3–5x/wk (beginners start 5–10 min; multiple 10-min bouts similar to one 30-min session)",
               "Functional ROM & task-oriented training (p. 825): >=90° knee flexion needed for reciprocal stairs; 120°–150° shoulder flexion/abduction for reaching overhead (excessive ROM reduces stability and raises fall risk); CIMT (Constraint-induced movement therapy) forces affected-limb use 4–6 h/day (greater poststroke UE gains early, but between-group differences not significant at 6 months); partial body-weight-supported treadmill training benefits poststroke patients who are able to walk",
-              "Modalities & contraindications (p. 826): avoid ultrasound near brain, eyes, reproductive organs, pacemakers, or arthroplasties; avoid cryotherapy in arterial insufficiency, impaired sensation, cold hypersensitivity, or Raynaud disease; avoid TENS (Transcutaneous electrical nerve stimulation) in impaired sensation/cognition or pacemaker/ICD; use a 'cool' pool (<32 °C [90 °F]) for heat-intolerant patients (eg, MS) and guard against postural hypotension exiting pool; MIRE (890-nm, 30 min x 3/wk x 12 treatments) — most studies show no improvement in sensation over placebo"
+              "Modalities & contraindications (p. 826): avoid ultrasound near brain, eyes, reproductive organs, pacemakers, or arthroplasties; avoid cryotherapy in arterial insufficiency, impaired sensation, cold hypersensitivity, or Raynaud disease; avoid TENS (Transcutaneous electrical nerve stimulation) in impaired sensation/cognition or pacemaker/ICD; use a 'cool' pool (<32.2 °C [90 °F]) for heat-intolerant patients (eg, MS) and guard against postural hypotension exiting pool; MIRE (890-nm, 30 min x 3/wk x 12 treatments) — most studies show no improvement in sensation over placebo"
             ]
           }
         ],
@@ -12050,7 +12042,7 @@
           {
             "title": "FIM vs. Barthel Index & instrument structure (Cournan 2011, pp. 112–113)",
             "items": [
-              "Core distinction: Barthel Index (Mahoney & Barthel 1965; 10 items: feeding, bed-chair transfer, grooming, toileting, bathing, dressing, bowel, bladder, walking/wheelchair, stairs; 0–100) measures what a patient 'can do' (common in Europe; considered by some too simple/unresponsive). FIM (developed 1984 at SUNY Buffalo, released 1987, Version 5 in 1996; adopted by CMS in 2001/2002 into IRF-PAI for Prospective Payment System) measures 'burden of care' — the type and amount of assistance required for basic life activities",
+              "Core distinction: Barthel Index (Mahoney & Barthel 1965; 10 items: feeding, bed-chair transfer, grooming, toileting, bathing, dressing, bowel, bladder, walking/wheelchair, stairs; 0–100) measures what a patient 'can do' (common in Europe; considered by some too simple/unresponsive). FIM (developed 1984 at SUNY Buffalo, released 1987, Version 5 in 1996) measures 'burden of care' — the type and amount of assistance required for basic life activities",
               "18 items on a 7-level ordinal scale (1 = total dependence/assistance to 7 = complete independence; range 18–126): 13 Motor items (eating, grooming, bathing, dressing uppers, dressing lowers, bladder, bowel, toileting, transfer bed/chair/wheelchair, toilet transfers, tub/shower, walk/wheelchair, stairs) + 5 Cognitive items (comprehension, expression, problem solving, social interaction, memory)",
               "Key score levels: 7 = complete independence; 6 = modified independence (eg, assistive device/extra time); 5 = supervision or cueing for safety or equipment setup (plus 'household exception' for walk/stairs); 1–4 = increasing helper assistance down to total assistance (1). Always read individual item scores at discharge — high physical scores (eg, 6) with low cognitive scores (eg, 2–3) mean the patient still requires safety supervision, whereas improved transfers/cognition with walk/stairs stuck at 1 points to a physical restriction such as non-weight-bearing precautions"
             ]
@@ -12060,11 +12052,10 @@
             "items": [
               "Psychometrics: compared with Barthel and Katz, FIM scored highest in reliability, validity, and responsiveness (Cohen & Marino 2000). High interrater reliability across disciplines when trained (Kappa 0.69 memory to 0.84 bladder; total FIM weighted Kappa 0.91; median across disciplines 0.95), validated in adults >80 years (Pollak 1996); small floor/ceiling effects in acute IRFs; motor subscore predicts LOS, care hours, and discharge destination; FIM gain/day = (discharge - admission) / LOS",
               "Self-report & proxy: self-report correlates well in cognitively intact patients (r = 0.828); in cognitive impairment, proxy agreement is high for total and motor FIM but lower for cognitive FIM",
-              "Limitations & scoring traps: scores reflect what the patient actually performs, so fall-reduction or no-lift policies (eg, mandatory night supervision) can artificially drop a score to 5; walking requires 46 m (150 ft) to score >2 (going from 10 ft max assist to 30 m [100 ft] supervision still scores 2 -> gain 0) and stairs require 12–14 steps to score >2; 'household exception' creates two different level-5 meanings (walk >=15 m (>=50 ft) or 6–8 stairs independently vs longer distance with supervision); a single urine spill before discharge can drop bladder score to 1; post-2002 reimbursement focus and unstandardized training across UDSMR (~70%) and eRehabData (~30%) limit interfacility comparisons"
+              "Limitations & scoring traps: scores reflect what the patient actually performs, so fall-reduction or no-lift policies (eg, mandatory night supervision) can artificially drop a score to 5; walking requires 46 m (150 ft) to score >2 (going from 3 m [10 ft] max assist to 30 m [100 ft] supervision still scores 2 -> gain 0) and stairs require 12–14 steps to score >2; 'household exception' creates two different level-5 meanings (walk >=15 m (50 ft) or 6–8 stairs independently vs longer distance with supervision); a single urine spill before discharge can drop bladder score to 1; unstandardized rater training across facilities can limit interfacility comparisons"
             ]
           }
         ],
-        "note": "CMS later initiated development of the uniform post-acute CARE (Continuity Assessment Record and Evaluation) tool across IRF-PAI, SNF MDS, and home-health OASIS (Cournan 2011, p. 116).",
         "source": "Cournan M. Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation. Rehabilitation Nursing. 2011;36(3):111–117.",
         "tested": [
           {
@@ -13240,7 +13231,7 @@
             "title": "Clinical limits of CSF, PET & blood biomarkers in Hazzard 8e (pp. 906, 910)",
             "items": [
               "CSF Aβ/tau assays are generally NOT recommended in widespread clinical practice (rarely change management); reserved for memory specialty clinics to differentiate AD from CJD, NPH, or less-common dementias (p. 906)",
-              "FDG-PET is clinically available to visualize synaptic/metabolic dysfunction and help differentiate AD from FTD and DLB (specialty clinic use); note internal tension on amyloid PET: p. 906 states FDG-PET and amyloid PET to differentiate FTD from AD should be reserved for specialty clinics, whereas p. 910 states amyloid PET and tau PET remain research tools not yet approved for clinical use or reimbursement",
+              "FDG-PET is clinically available to visualize synaptic/metabolic dysfunction and help differentiate AD from FTD and DLB (specialty clinic use); note internal tension on amyloid PET: p. 906 states FDG-PET and amyloid PET to differentiate FTD from AD should be reserved for specialty clinics, whereas p. 910 states amyloid PET and tau PET remain research tools not yet approved for clinical use",
               "Blood biomarkers (plasma Aβ42, Aβ40, t-tau, p-tau181/217/231, NfL, interleukins, YKL-40): p-tau217 and p-tau231 change early and identify amyloid positivity; plasma NfL reflects early neurodegeneration across AD, PD, FTD, and CVD (nonspecific); Hazzard 8e notes plasma biomarkers are not yet ready for clinical application (p. 910)"
             ]
           }
@@ -14520,7 +14511,7 @@
           {
             "title": "Long-term risk factors, stroke recovery & palliative care (pp. 974–975, 978–979)",
             "items": [
-              "Hypertension control is by far the single most important risk factor target; AHA Life's Simple 7 targets: no smoking (>12 mo quit), BMI <25, >=150 min/wk moderate or >=75 min/wk vigorous activity, healthy diet (>1,080 mL [>4.5 cups]/d fruits/veg, >2 fish/wk, >3 whole grains/d, <=1,065 mL [36 oz]/wk sugary drinks, 1500 mg/d sodium), BP <120/80, total cholesterol <200, fasting glucose <100",
+              "Hypertension control is by far the single most important risk factor target; AHA Life's Simple 7 targets: no smoking (>12 mo quit), BMI <25, >=150 min/wk moderate or >=75 min/wk vigorous activity, healthy diet (>1,080 mL [4.5 cups]/d fruits/veg, >2 fish/wk, >3 whole grains/d, <=1,065 mL [36 oz]/wk sugary drinks, 1500 mg/d sodium), BP <120/80, total cholesterol <200, fasting glucose <100",
               "Statins: SPARCL (atorvastatin 80 mg/d in large-vessel or lacunar stroke with LDL >100) reduced recurrent stroke; Treat Stroke to Target (TST) proved intensive LDL <70 mg/dL reduces cardiovascular events after stroke/TIA with atherosclerosis",
               "Stroke recovery (6–12+ months): dedicated stroke units improve outcomes; botulinum toxin improves spasticity; three later trials showed oral fluoxetine did NOT improve functional recovery and INCREASED bone fractures -> do NOT give routinely except for mood disorders",
               "Palliative care: nearly half of stroke deaths occur inpatient; for central poststroke pain, prefer nortriptyline over amitriptyline in older adults (fewer anticholinergic side effects); hemiplegic shoulder pain options include heat/ice, massage, intra-articular steroids, intramuscular botulinum toxin; for dysphagia, trial nasogastric tube for up to 2–3 weeks with aggressive speech therapy before considering PEG (percutaneous endoscopic gastrostomy); hospice appropriate if life expectancy <=6 months"
@@ -20671,7 +20662,7 @@
               "Older women with early-stage breast cancer die mostly of non-breast cancer causes (Fig. 89-4, SEER age ≥70, ~28-y follow-up: non-breast deaths ~95% in situ, ~86% local, ~65% regional, vs. ~72% breast cancer death in metastatic disease); in Fig. 89-5 (age ≥67, 10-y OS), DCIS (~67%) and Stage 1 (~60%) exceed controls (~49%), whereas Stage 2 (~41%), Stage 3 (~18%), and Stage 4 (~4%; ~10% at 5 y) fall sharply — individualize by tumor markers, global health status, and preference, NOT chronological age (p. 1401)",
               "Decision tools: Oncotype Dx estimates chemotherapy benefit in HR-positive tumors; PREDICT estimates overall survival gain; ePrognosis estimates noncancer life expectancy (validated in early-stage breast cancer); Table 89-2 also lists ASCO, SIOG, POGOe, CARG, Lineberger, and Moffitt CRASH toxicity calculator (pp. 1401–1402)",
               "Screen patients >70 years and/or with multiple comorbidities using VES-13 or G8, then perform a cancer-specific comprehensive geriatric assessment (GA) covering 7 domains: functional status, comorbid medical conditions, cognition, psychological state, social support, nutritional status, and medication review — GA uncovers deficits missed by routine H&P, predicts reduced life expectancy/hospitalization/functional decline, and GA-driven interventions can reduce chemotherapy toxicity and improve QOL (pp. 1401–1402)",
-              "CARG-BC score (age ≥65 with early-stage breast cancer receiving neoadjuvant/adjuvant chemo; predicts grade 3–5 toxicity; outperforms general cancer model and physician 'eyeball test') sums 8 predictors: planned duration >3 mo (12 wk) = 4, ≥1 fall in last 6 mo = 4, stage II or III = 3, Hb ≤12 g/dL female or ≤13 g/dL male = 3, abnormal LFTs = 3, health somewhat/very limiting walking >1.6 km (>1 mile) = 3, crisis advice available none/little/some of time = 3, planned anthracycline = 1; total score classifies low (0–5), intermediate (6–11), or high (≥12) risk (pp. 1402–1403, Table 89-3)"
+              "CARG-BC score (age ≥65 with early-stage breast cancer receiving neoadjuvant/adjuvant chemo; predicts grade 3–5 toxicity; outperforms general cancer model and physician 'eyeball test') sums 8 predictors: planned duration >3 mo (12 wk) = 4, ≥1 fall in last 6 mo = 4, stage II or III = 3, Hb ≤12 g/dL female or ≤13 g/dL male = 3, abnormal LFTs = 3, health somewhat/very limiting walking >1.6 km (1 mile) = 3, crisis advice available none/little/some of time = 3, planned anthracycline = 1; total score classifies low (0–5), intermediate (6–11), or high (≥12) risk (pp. 1402–1403, Table 89-3)"
             ]
           },
           {
@@ -21295,7 +21286,7 @@
             "items": [
               "Older adults are disproportionately underrepresented in FDA registration trials: adults >65, >70, and >75 y represent 36%, 20%, and 9% of trial participants vs 60%, 46%, and 31% of US cancer diagnoses; FDA stipulates Geriatric Use prescribing information (pp. 1435–1436)",
               "In CRC specifically, adults >65 y account for 70%–75% of diagnoses but only 40%–48% of participants in NCI-sponsored or cooperative-group trials; an older-adult trial of oxaliplatin added to 5-FU/capecitabine + bevacizumab (NCCTG (North Central Cancer Treatment Group)/CALGB (Cancer and Leukemia Group B) N0949) closed early due to poor accrual (p. 1436)",
-              "Multifactorial barriers (CARG (Cancer and Aging Research Group) systematic review of 11,094 studies, 13 qualitative studies): restrictive eligibility criteria, provider bias, limited patient/caregiver knowledge, social determinants of health, caregiver burden, comorbidities/concomitant medications, access/transport, and Medicare coverage concerns; academic providers cited physician bias and time limits while community providers cited patient perception and caregiver burden (pp. 1436–1437)",
+              "Multifactorial barriers (CARG (Cancer and Aging Research Group) systematic review of 11,094 studies, 13 qualitative studies): restrictive eligibility criteria, provider bias, limited patient/caregiver knowledge, social determinants of health, caregiver burden, comorbidities/concomitant medications, access/transport, and cost concerns; academic providers cited physician bias and time limits while community providers cited patient perception and caregiver burden (pp. 1436–1437)",
               "When older-adult efficacy data are lacking, weigh treatment toxicities against comorbidities, functional status, and social support, and refer early to medical oncology to facilitate decision-making (p. 1435)"
             ]
           },
@@ -24112,7 +24103,7 @@
     "104s": [
       {
         "title": "Predisposition to infection, atypical presentation, antibiotic dosing, OPAT & stewardship",
-        "mnemonic": "No 'start low, go slow'; up to 1/3 afebrile (<38 °C (100.4 °F)); >BID cuts adherence; skip surface swabs & chronic-catheter urine",
+        "mnemonic": "No 'start low, go slow'; up to 1/3 afebrile (<38 °C [100.4 °F]); >BID cuts adherence; skip surface swabs & chronic-catheter urine",
         "page": "1667–1671",
         "groups": [
           {
@@ -24129,7 +24120,7 @@
             "title": "Atypical presentation & blunted fever response (p. 1669)",
             "items": [
               "Even serious, life-threatening infection often presents atypically in older adults as exacerbations of underlying comorbidity or nonspecific functional or mental decline rather than localized symptoms",
-              "Fever is absent in up to one-third of older adults with serious infection: older (particularly frail) adults have lower baseline body temperatures than 37 °C (98.6 °F) and dampened temperature rises to inflammatory stimuli, making them less likely to reach the fever definition (≥100.4°F / 38°C) and delaying diagnosis and treatment",
+              "Fever is absent in up to one-third of older adults with serious infection: older (particularly frail) adults have lower baseline body temperatures than 37 °C (98.6 °F) and dampened temperature rises to inflammatory stimuli, making them less likely to reach the fever definition (≥38 °C [100.4 °F]) and delaying diagnosis and treatment",
               "Cognitive impairment adds diagnostic difficulty, yet reflexive cultures for subtle symptoms frequently identify colonization (e.g., asymptomatic bacteriuria) rather than true infection, diverting attention from dehydration, medication changes, or other noninfectious causes"
             ]
           },
@@ -24598,7 +24589,7 @@
           {
             "title": "Loeb minimum criteria to initiate antibiotics (Table 106-4, p1706)",
             "items": [
-              "Without indwelling catheter — acute dysuria alone, OR fever (37.8 °C (100 °F) or 1.3 °C (2.4 °F) over baseline) plus ≥1 new/worsening urgency, frequency, gross hematuria, suprapubic tenderness, CVA tenderness, or urinary incontinence",
+              "Without indwelling catheter — acute dysuria alone, OR fever (37.8 °C [100 °F] or 1.3 °C [2.4 °F] over baseline) plus ≥1 new/worsening urgency, frequency, gross hematuria, suprapubic tenderness, CVA tenderness, or urinary incontinence",
               "With indwelling catheter — ≥1 of fever, rigors, new-onset delirium, or costovertebral angle tenderness"
             ]
           }
