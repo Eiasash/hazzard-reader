@@ -48,7 +48,6 @@
 #copy.drug-index .drug-body a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;padding:4px 0;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
 #copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
-#chapterHeader:has(#drugSearch:not([hidden])){padding-block:3px}
 #chapterHeader .library-header #drugSearch{font-size:var(--type-control)}
 @media(max-width:380px){
   #chapterHeader .library-header{gap:6px}
