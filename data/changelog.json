@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v390",
+      "date": "2026-12-02",
+      "changes": [
+        "Send backup sends your notebook to your other device or to yourself by email; on a computer, drop a backup file onto the page to merge it."
+      ]
+    },
+    {
       "version": "v389",
       "date": "2026-12-02",
       "changes": [
