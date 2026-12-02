@@ -2947,6 +2947,44 @@ window.HazzardAnswerHighlights = (() => {
     if(!res?.changed)return res?.open?{open:res.open,choices:res.choices}:false;
     write(value);return undoAnswerChange(before,value);
   }
+  function eraseRange(range){
+    if(!range||!available()||!bridge())return null;
+    if(!current.root.contains(range.startContainer)||!current.root.contains(range.endContainer))return null;
+    const source=indexedRegions(canonicalRoot(current.q),current.q),displayed=indexedRegions(current.root,current.q);
+    const spansByOption=new Map();
+    for(const {option,ix:shown} of displayed){
+      const canonical=source.find(r=>r.option===option)?.ix;
+      if(!canonical||shown.s.length!==canonical.s.length)continue;
+      let first=-1,last=-1;
+      for(let i=0;i<shown.nodes.length;i++){
+        const n=shown.nodes[i],o=shown.offs[i];
+        if(range.comparePoint(n,o)>=0&&range.comparePoint(n,o+1)<=0){
+          if(first<0)first=i;
+          last=i;
+        }
+      }
+      if(first<0)continue;
+      const span=trimHighlightSpan(canonical.s,first,last+1);
+      if(span)spansByOption.set(option,span);
+    }
+    if(!spansByOption.size)return null;
+    const value=read(),before=structuredClone(value.items),hitIds=[];
+    for(const [id,item] of Object.entries(value.items)){
+      if(item.removed||item.questionId!==current.q.id)continue;
+      const found=locatePassage(current.q,source,item);
+      if(!found)continue;
+      const span=spansByOption.get(found.option);
+      if(span&&found.start<span[1]&&found.end>span[0])hitIds.push(id);
+    }
+    if(!hitIds.length)return {count:0,undo:null};
+    const prevPts=questionPoints(value),now=Date.now();
+    for(const id of hitIds){
+      value.items[id]={...value.items[id],removed:true,updatedAt:Math.max(now,value.items[id].updatedAt+1)};
+    }
+    if(hitIds.some(id=>before[id]?.number))renumberAfterPointRemoval(prevPts,hitIds,'updatedAt');
+    write(value);
+    return {count:hitIds.length,undo:undoAnswerChange(before,value)};
+  }
   function attach(root,q,order){
     current=root&&q?{root,q,order}:null;
     if(root&&q){
@@ -3077,5 +3115,5 @@ window.HazzardAnswerHighlights = (() => {
       write(latest);
     };
   }
-  return {KEY,highlightColours,empty,valid,merge,read,items,edit,restartAtOne,setRemoved,notebookItems,attach,available,regions,selection,saveSelection};
+  return {KEY,highlightColours,empty,valid,merge,read,items,edit,restartAtOne,setRemoved,notebookItems,attach,available,regions,selection,saveSelection,eraseRange};
 })();
