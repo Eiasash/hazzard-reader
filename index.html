@@ -685,7 +685,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v393</small>
+  <small id="settingsVersion">Version v394</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -2592,7 +2592,7 @@ function restoreHighlights(persistOrder=true){
       }catch{}
     }
     for(const node of copy.querySelectorAll('[data-mark-key]')){
-      node.removeAttribute('data-mark-key');node.removeAttribute('data-point');node.removeAttribute('tabindex');node.removeAttribute('role');
+      node.removeAttribute('data-mark-key');node.removeAttribute('data-point');node.removeAttribute('data-point-ink');node.removeAttribute('tabindex');node.removeAttribute('role');
     }
     for(const {kind,id,mark} of bookItems(saved)){
       const node=unitParts(id).find(n=>n.textContent.trim()&&!n.closest('[data-reader-metadata],.exam-page-badge'));
@@ -4256,7 +4256,9 @@ function changeBookRange(saved,ix,start,end){
       for(const item of placedBookItems(extra,ix))items.push({...item,protected:true});
     }
   }
-  const plan=planHighlightStroke(ix.s,start,end,items,{colour,numbered:numbering,sameBlock:sameBlockForIndex(ix)});
+  const sameBlock=sameBlockForIndex(ix);
+  const strokeColour=numbering?resolvePointStrokeColour(ix.s,start,end,items,{colour,sameBlock}):colour;
+  const plan=planHighlightStroke(ix.s,start,end,items,{colour:strokeColour,numbered:numbering,sameBlock});
   if(plan.noChange){
     if(plan.openItem){
       const choices=(plan.choices||[plan.openItem]).map(i=>[i.kind,i.id]);
@@ -4269,17 +4271,26 @@ function changeBookRange(saved,ix,start,end){
   for(const item of plan.consumed)delete saved[item.kind][item.id];
   function put(left,right,fields,id='r'+crypto.randomUUID()){
     const quote=rangeQuote(ix,left,right);
-    if(!quote)return;
+    if(!quote)return null;
     const record={...fields,...quote};
     const signature=HazzardStorage.removals.rangeSignature(record);
     record.at=Math.max(Date.now(),(record.at||0)+1,(deletedAt[signature]||0)+1);
     (saved.ranges||={})[id]=record;remaining.push({kind:'ranges',id,mark:record,start:left,end:right,group:bookGroup(ix,left)});
+    return id;
   }
+  const createdIds=[];
   for(const piece of plan.create){
-    const fields={colour};
+    const fields={colour:strokeColour};
     if(piece.notes.length)fields.note=piece.notes.join('\n');
-    if(numbering)fields.number=nextPointNumber(remaining,piece.start,piece.end);
-    put(piece.start,piece.end,fields);
+    if(numbering){
+      if(piece.restart)fields.restart=true;
+      fields.number=nextPointNumber(remaining,piece.start,piece.end);
+    }
+    const id=put(piece.start,piece.end,fields);
+    if(id)createdIds.push(id);
+  }
+  if(numbering&&createdIds.length){
+    for(const id of createdIds)renumberPointRun(remaining,id,'at');
   }
   return {changed:true};
 }
@@ -4474,7 +4485,7 @@ function modifyMark(fields){
   if(!noteOnly)flushPendingNote();
   try{
     const {kind,id,mark}=activeMark;
-    if(undoAction&&fields&&!Object.hasOwn(fields,'colour'))clearMarkUndo();
+    if(undoAction&&fields&&!Object.hasOwn(fields,'colour')&&!Object.hasOwn(fields,'number'))clearMarkUndo();
     if(noteOnly){
       const {storageKey}=readEditableStore(kind,id),key=[storageKey,kind,id].join('|');
       const prior=noteDrafts.get(key)?.prior || structuredClone(mark);
@@ -4485,7 +4496,7 @@ function modifyMark(fields){
     }
     if(kind==='answer'){
       const undo=HazzardAnswerHighlights.edit(id,fields,mark);
-      if(fields){showMark(kind,id,HazzardAnswerHighlights.read().items[id]);if(undo)offerMarkUndo(undo,'Colour changed',true);}
+      if(fields){showMark(kind,id,HazzardAnswerHighlights.read().items[id]);if(undo)offerMarkUndo(undo,Object.hasOwn(fields,'colour')?'Colour changed':'Numbering changed',true);}
       else{closeMark();offerMarkUndo(undo,'Highlight deleted');}
       return;
     }
@@ -4493,23 +4504,43 @@ function modifyMark(fields){
     if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error('This highlight changed. Reopen it to edit.');
     if(!fields){
       const before=structuredClone(saved);
+      const prevItems=mark.number?placedBookItems(saved):null;
       delete saved[kind][id];
+      if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
       writeHighlights(saved,targetKey);resyncHighlights(false);closeMark();
       if(!fromLaws)offerMarkUndo(undoBookChange(before,saved),'Highlight removed');return;
     }
-    const before=Object.hasOwn(fields,'colour')&&!fromLaws?structuredClone(saved):null;
+    const before=(Object.hasOwn(fields,'colour')||Object.hasOwn(fields,'number'))&&!fromLaws?structuredClone(saved):null;
+    const prevItems=Object.hasOwn(fields,'number')&&!fields.number&&mark.number?placedBookItems(saved):null;
     const nextRecord={...saved[kind][id],...fields,at:Math.max(Date.now(),(mark.at||0)+1)};
     if(Object.hasOwn(fields,'number')){
-      if(!fields.number){delete nextRecord.number;delete nextRecord.restart;}
-      else if(!mark.number){
-        const allSaved=cid==='articles'?{...saved,marks:{...readHighlights().marks,...saved.marks},ranges:{...(readHighlights().ranges||{}),...(saved.ranges||{})}}:saved;
-        const items=placedBookItems(allSaved),self=items.find(i=>i.id===id);
-        nextRecord.number=self?nextPointNumber(items.filter(i=>i.id!==id),self.start,self.end):1;
+      if(!fields.number){
+        delete nextRecord.number;delete nextRecord.restart;
+        saved[kind][id]=nextRecord;
+        if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
+      }else if(!mark.number){
+        saved[kind][id]=nextRecord;
+        const items=placedBookItems(saved),self=items.find(i=>i.id===id);
+        if(self){
+          const otherItems=items.filter(i=>i.id!==id);
+          const runColour=pointRunColour(otherItems,self.start,self.end);
+          if(runColour)nextRecord.colour=runColour;
+          nextRecord.number=nextPointNumber(otherItems,self.start,self.end);
+          renumberPointRun(items,id,'at');
+        }else{
+          nextRecord.number=1;
+        }
+      }else{
+        saved[kind][id]=nextRecord;
       }
+    }else{
+      saved[kind][id]=nextRecord;
     }
-    saved[kind][id]=nextRecord;
+    if(Object.hasOwn(fields,'colour')&&nextRecord.number){
+      recolourPointRun(placedBookItems(saved),id,nextRecord.colour,'at');
+    }
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
-    if(before)offerMarkUndo(undoBookChange(before,saved),'Colour changed',true);
+    if(before)offerMarkUndo(undoBookChange(before,saved),Object.hasOwn(fields,'colour')?'Colour changed':'Numbering changed',true);
   }catch(e){flash(e.message,6000);closeMark();}
 }
 function selectInk(value){$('#inkStyle').value=value;}

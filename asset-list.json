@@ -1,5 +1,5 @@
 {
-  "version": "v393",
+  "version": "v394",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6053,8 +6053,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "7de3ef579c2797acb9bf1aa69bc640b3f060d72cee485e1588c2cfdd3c43bfe6",
-      "bytes": 102472
+      "sha256": "d7f64bb466532967072637c582b3ae3e683cd406568a9d2735135239036c60a4",
+      "bytes": 102639
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "6df3ca285f9a9c3ebb61dc846b97887b23c1bf9489c2f85f99966defa358fcac",
-      "bytes": 555297
+      "sha256": "23c7ddb40e6840662a12507e94629d74e9a7e2d197453a1b073374af39ffbfa5",
+      "bytes": 556593
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10563,8 +10563,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "0859e99da409851d743e60966fae5b0388bc8b071b5f0bd9b65e6e66cb27642b",
-      "bytes": 258209
+      "sha256": "675af5aabaf066aa3ec5d5bf67165d40316c7632f92c3aef508f5cd54ac8c494",
+      "bytes": 259649
     },
     {
       "url": "./js/memory-aids.js",
@@ -10593,8 +10593,8 @@
     },
     {
       "url": "./js/reader-input.js",
-      "sha256": "e6c2d8b925d501a35bbcde592328f0c10189753f3ace83f87e49eddff4c25587",
-      "bytes": 18338
+      "sha256": "01166541b5b372ece0ae7538d11548ec4b08330c4a5d5a44e13e85637c427c32",
+      "bytes": 22048
     },
     {
       "url": "./js/reader-sections.js",
@@ -10603,7 +10603,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "b42118abbc017243d485e62eeec2b4cde0d9060bff57baac437bfcee2b941db5",
+      "sha256": "eb2999b86e77a3f8922f2306cfc4ff8c9f9b14a0511400c96cf378eaa8c5c5a8",
       "bytes": 12055
     },
     {
