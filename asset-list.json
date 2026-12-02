@@ -1,5 +1,5 @@
 {
-  "version": "v391",
+  "version": "v392",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "2070d678fe7dc78dad4ae03727fbbeda79b633c396e6db8b27a0a4d9a4e49034",
-      "bytes": 101780
+      "sha256": "c5ab9b194cb60f5943388b7dfc967a752a03e85d82e41cb9e741bae445757ad9",
+      "bytes": 101968
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10513,7 +10513,7 @@
     },
     {
       "url": "./index.html",
-      "sha256": "c0fbae68d002cdf01501a955e4b85924ff51c4e8e0b9112c003b5ec49ce2f769",
+      "sha256": "3a236cb84db36bea763a1cad0c52a9bee2af5b645463d2a7c0287f5d32f61e9a",
       "bytes": 555295
     },
     {
@@ -10613,7 +10613,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "f4fefc0284e8103ae130ceae4d2781c4369570827f9388eb4dc59e7442188f75",
+      "sha256": "7a18cec974fae878f21e359f5b09e243967241ed7434f307c24b0d456d5c9814",
       "bytes": 12055
     },
     {
@@ -10653,8 +10653,8 @@
     },
     {
       "url": "./js/study-page.js",
-      "sha256": "29a210dc675510f82861cde4355dc4abe711a37409ae522bdb089e66cbb20237",
-      "bytes": 57488
+      "sha256": "a16d3d9be7f6d4cff45fbedc6b36be18cb6d01dec22a7ed8b75c3c739c5871b4",
+      "bytes": 58072
     },
     {
       "url": "./js/study-plan.js",
