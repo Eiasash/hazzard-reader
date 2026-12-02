@@ -938,6 +938,18 @@ window.HazzardMCQ = (() => {
     const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' decoding="async"';
     return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge question image '+(i+1)+'"'+btnStyle+'><img src="'+escape(url)+'" alt="Question image '+(i+1)+'"'+imgAttrs+'></button>';
   }
+  // Only the failed question IDs survive navigation; the editor text stays in the editor.
+  const FAILED_NOTES_KEY='hazzard-failed-error-notes-v1';
+  let failedNotes=new Set();
+  try{
+    const saved=JSON.parse(sessionStorage.getItem(FAILED_NOTES_KEY)||'[]');
+    if(Array.isArray(saved))failedNotes=new Set(saved.filter(id=>/^mcq-[a-f0-9]{24}$/.test(id)));
+  }catch{}
+  function markNoteFailure(id,failed){
+    if(failed===failedNotes.has(id))return;
+    if(failed)failedNotes.add(id);else failedNotes.delete(id);
+    try{if(failedNotes.size)sessionStorage.setItem(FAILED_NOTES_KEY,JSON.stringify([...failedNotes]));else sessionStorage.removeItem(FAILED_NOTES_KEY)}catch{}
+  }
   const PAPER_KEY='hazzard-mcq-papers-v1';
   function isAnnulledOfficial(q){
     if(!q||q.kind!=='past')return false;
@@ -963,25 +975,10 @@ window.HazzardMCQ = (() => {
   function mergePaper(current,incoming){
     if(!current)return incoming;if(!incoming)return current;
     const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
-    // A settings-only save has no attempt to replace the unfinished paper or its timing settings.
-    if(!newer.paper&&older.paper&&!older.paper.finished)return {...older,at:newer.at};
-    let paper=newer.paper;
-    if(paper&&older.paper&&paper.ids.length===older.paper.ids.length&&paper.ids.every((id,i)=>id===older.paper.ids[i])){
-      paper={...paper,answers:mergePaperAnswers(older.paper.answers,paper.answers)};
+    if(newer.paper&&older.paper&&newer.paper.ids.length===older.paper.ids.length&&newer.paper.ids.every((id,i)=>id===older.paper.ids[i])){
+      return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
     }
-    for(const saved of [current.paper,incoming.paper]){
-      if(!saved||saved.finished)continue;
-      const samePaper=paper&&!paper.finished&&paper.size===saved.size&&paper.retry===saved.retry&&
-        paper.ids.length===saved.ids.length&&saved.ids.every((id,i)=>paper.ids[i]===id);
-      const keepsChoices=samePaper&&Object.entries(saved.answers).every(([id,answer])=>{
-        const kept=paper.answers[id];
-        return answer.selected===null||(kept?.selected===answer.selected&&(!answer.checked||kept.checked));
-      });
-      if(!keepsChoices){
-        throw Error('This backup conflicts with an unfinished Mock builder paper or its saved answers. Restore it in a separate Chrome profile to keep both copies. Nothing was restored.');
-      }
-    }
-    return {...newer,paper};
+    return newer;
   }
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   const decisionGroups = [
@@ -1108,10 +1105,12 @@ window.HazzardMCQ = (() => {
       try{
         HazzardPlan.setError(box.dataset.errorLog,{tag:activeTag,rule:input?input.value:''});
       }catch(err){
+        markNoteFailure(box.dataset.errorLog,true);
         const msg=err?.message?.includes('read')?err.message:'Not saved — storage full';
         statuses.forEach((s,i)=>{s.textContent=msg;if(i===0)s.setAttribute('role','alert');});
         return false;
       }
+      markNoteFailure(box.dataset.errorLog,false);
       const savedMsg=activeTag||(input&&input.value.trim())?'Saved':'';
       statuses.forEach((s,i)=>{if(i===0)s.setAttribute('role','status');s.textContent=savedMsg;});
       if(dirtyErrorInput===input)dirtyErrorInput=null;
@@ -2709,7 +2708,7 @@ window.HazzardMCQ = (() => {
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   }
-  return {questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {get hasFailedErrorNote(){return failedNotes.size>0},questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

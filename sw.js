@@ -261,6 +261,10 @@ async function receiveBackup(request) {
     if (files.length !== 1 || !(file instanceof File) || !(/\.json$/i.test(file.name) || file.type === 'application/json')) {
       throw Error('Expected a JSON backup');
     }
+    if (file.size > 5_000_000) {
+      reader.searchParams.set('receivedBackup', 'too-large');
+      return Response.redirect(reader.href, 303);
+    }
     const id = crypto.randomUUID();
     await expireBackupFiles();
     const cache = await caches.open(BACKUP_INBOX);
