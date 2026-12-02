@@ -98,6 +98,7 @@
     for(const key of ['hazzard-mcq-flags-v1','hazzard-mcq-israeli-system-v1']){
       for(const [id,f] of Object.entries(read(key)?.flags||{}))if(f.hidden)flags.add(id);
     }
+    for(const [id,f] of Object.entries(read('hazzard-mcq-bad-v1')?.items||{}))if(f.bad)flags.add(id);
     for(const f of read('hazzard-generated-flags-v1')||[])flags.add(f.id);
     flags.forEach(id=>qrows(id).forEach(r=>r.flags++));
     const reviews=read('hazzard-mcq-review-v1');
