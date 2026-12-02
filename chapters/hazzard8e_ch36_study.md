@@ -37,7 +37,7 @@ Pruritus with white plaques, bruising, fissures or loss of normal architecture s
 
 For symptomatic atrophy the chapter describes a vaginal estradiol tablet **10 micrograms nightly for 2 weeks**, then twice weekly. The low maintenance dose follows an initial phase of tissue remodeling. When the complaint is a bulge, ask about emptying the bladder, bleeding and interference with activities. A pessary may relieve symptoms without surgery, provided that fit, epithelial health and follow-up can be maintained (p534, p544–545).
 
-> Current practice (not the book): The North American Menopause Society (NAMS) notes that when systemic menopausal hormone therapy is started after age 60 or more than 10 years after menopause, the benefit-risk balance appears less favorable because absolute risks of coronary heart disease, stroke, venous thromboembolism and dementia are greater. Selected well-informed patients may choose to start later; continuation after 65 also calls for periodic review. [NAMS, 2022](https://pubmed.ncbi.nlm.nih.gov/35797481/).
+> Current practice (not the book): The North American Menopause Society (NAMS) notes that when systemic menopausal hormone therapy is started after age 60 or more than 10 years after menopause, the benefit-risk balance appears less favorable because absolute risks of coronary heart disease, stroke, venous thromboembolism and dementia are greater. Selected well-informed patients may choose to start later; continuation after 65 also calls for periodic review. [North American Menopause Society position statement, 2022](https://pubmed.ncbi.nlm.nih.gov/35797481/).
 
 ### Build the history around the organs present and symptoms the patient may not volunteer
 

@@ -1,16 +1,16 @@
-Study summary of Chapter 98 — Thyroid Diseases; the book and the full chapter are the reference.
+Study summary of Chapter 98 — Thyroid Diseases (covering thyroid-stimulating hormone [TSH], thyroxine [T4], and triiodothyronine [T3]); the book and the full chapter are the reference.
 
 # Chapter 98 Study: Thyroid Diseases
 
 ## What the exams asked
 
 - Recognize myxedema crisis and give adrenal cover before or with thyroid replacement. [2020 Q71](?chapter=98#asked-chapter) and [June 2025 Basic Q112](?chapter=98#exam-p1553-mcq-b2542a05496f3c5c65789a5f).
-- Distinguish transient low triiodothyronine (T3) after pneumonia from intrinsic thyroid or pituitary failure. [2020 Q74](?chapter=98#asked-chapter) and [June 2026 Q61](?chapter=98#exam-p1548-mcq-804b6ad2cccaa569c0b6acaf).
+- Distinguish transient low T3 after pneumonia from intrinsic thyroid or pituitary failure. [2020 Q74](?chapter=98#asked-chapter) and [June 2026 Q61](?chapter=98#exam-p1548-mcq-804b6ad2cccaa569c0b6acaf).
 - Recognize expected early thyroid-test changes after amiodarone. [December 2021 Q27](?chapter=98#asked-chapter).
 - Treat amiodarone-associated thyrotoxicosis according to its mechanism and distinguish symptom control from reducing hormone excess. [May 2024 Q60](?chapter=98#exam-p1547-mcq-02bd4d5ac321fb03ca1d5e62) and [June 2026 Q51](?chapter=98#exam-p1547-mcq-614440aa6ac525d6d42ed6f2).
 - Choose the first thyroid function test when hypothyroid symptoms appear on amiodarone. [June 2025 Basic Q104](?chapter=98#exam-p1547-mcq-9bddccff96cb66a3829e208c).
-- Identify the drug class that suppresses pituitary thyroid-stimulating hormone (TSH). [June 2025 Basic Q118](?chapter=98#exam-p1547-mcq-cb89f90016ad0e9c97dcff99).
-- Recognize a physiologic rise in TSH with preserved free thyroxine (T4) in healthy older adults. [September 2024 Q51](?chapter=98#exam-p1546-mcq-af57ecd77b2b3894df010e23) and [June 2026 Basic Q119](?chapter=98#exam-p1546-mcq-7400870fc10d03a49c2e9070).
+- Identify the drug class that suppresses pituitary TSH. [June 2025 Basic Q118](?chapter=98#exam-p1547-mcq-cb89f90016ad0e9c97dcff99).
+- Recognize a physiologic rise in TSH with preserved free T4 in healthy older adults. [September 2024 Q51](?chapter=98#exam-p1546-mcq-af57ecd77b2b3894df010e23) and [June 2026 Basic Q119](?chapter=98#exam-p1546-mcq-7400870fc10d03a49c2e9070).
 - Compare cognitive, cardiac and gastrointestinal presentations of hyperthyroidism in older and younger patients. [June 2023 Q61](?chapter=98#exam-p1549-mcq-7f4a3ed0b5c9a81e1780006a).
 - Start treatment for overt hypothyroidism with heart disease and choose a safe TSH target after age 80. [June 2025 Q6](?chapter=98#exam-p1552-mcq-a9564119e3f03b2dcc342926).
 - Distinguish impaired levothyroxine absorption from increased hepatic clearance. [May 2024 Q24](?chapter=98#exam-p1553-mcq-73208d3bcb5312abed0b44aa).
@@ -43,7 +43,7 @@ An apparently normal prior history favors destructive thyroiditis but does not p
 
 <span data-exam-ids="mcq-af57ecd77b2b3894df010e23 mcq-7400870fc10d03a49c2e9070" data-reader-metadata="exam"></span>TSH can rise gradually while free T4 remains stable in people without thyroid disease or thyroid autoimmunity. Reduced clearance balances reduced production. TBG concentration stays stable, while thyroid autoantibodies become more common in older populations. In a reference population without thyroid disease, the upper TSH limit was 7.5 mIU/L at age 80 and over, compared with 3.6 at ages 20–29. A TSH of 6.1 with normal free T4 in a well 82-year-old fits that age-related shift. The same reasoning would not explain a low free T4 with a TSH of 40 (pp1546, 1554).
 
-<span data-exam-ids="mcq-7f4a3ed0b5c9a81e1780006a" data-reader-metadata="exam"></span>In the study reproduced in Table 98-3, 16% of hyperthyroid patients aged at least 70 had confusion, compared with none aged 50 or younger. Tachycardia was still common at 71% versus 96%. Sweating was less common at 24% versus 95%, as was diarrhea at 18% versus 43%. Those are frequencies in the study groups, not diagnostic cutoffs. An older patient may present with apathy, loss of appetite, atrial fibrillation or heart failure even without tremor or obvious goiter (p1549).
+<span data-exam-ids="mcq-7f4a3ed0b5c9a81e1780006a" data-reader-metadata="exam"></span>In the study reproduced in Table 98-3, 16% of hyperthyroid patients aged at least 70 had confusion, compared with none aged 50 or younger. Tachycardia was still common at 71% versus 96%. Sweating was less common at 24% versus 95%, as was diarrhea at 18% versus 43%. Those are frequencies in the study groups, not diagnostic cutoffs. An older patient may present with apathy, loss of appetite, atrial fibrillation (AF) or heart failure even without tremor or obvious goiter (p1549).
 
 ## Overt primary hypothyroidism and a rising TSH on treatment
 
@@ -100,7 +100,7 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 - TSH is usually checked **6 weeks** after starting levothyroxine (six half-lives), though older patients may need **7 to 8 weeks** to reach steady state; target TSH toward the upper-normal range, up to **4 to 6 mU/L** in patients older than **80 years** (p1552).
 - The intravenous levothyroxine dose is **75%** of the oral dose (p1552).
 - Missing **1 dose per week** on a **112-μg** daily regimen lowers the effective average dose to **96 μg/day**, so check adherence before assuming disease progression when TSH fluctuates (p1552).
-- Up to **40%** of older adults on thyroid hormone replacement have a low TSH (iatrogenic overreplacement) — risk mirrors endogenous hyperthyroidism (atrial fibrillation, bone loss) (p1552).
+- Up to **40%** of older adults on thyroid hormone replacement have a low TSH (iatrogenic overreplacement) — risk mirrors endogenous hyperthyroidism (AF, bone loss) (p1552).
 - Subclinical hypothyroidism (high TSH with normal free T4) affects **4%** of the general population and about **10%** of adults aged **65 years or older**. Retest in **1 to 3 months** if the initial TSH is **4.5 to 14.9 mIU/mL** in the text, or in **1 to 2 weeks** if **15.0 mIU/mL or higher** (p1553). *[sic — Figure 98-4 on p1554 gives the clinical unit mU/L.]*
 - A TSH of **10 mIU/L or higher** predicts cardiovascular mortality, coronary heart disease, and heart failure, while a TSH of **7 mIU/L or higher** predicts cardiovascular mortality (p1553). Per Figure 98-4 for adults aged **65 years or older**, treat if TSH is persistently **10.0 mU/L or higher** and consider treatment at **7.0 to 9.9 mU/L** (p1553). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
 

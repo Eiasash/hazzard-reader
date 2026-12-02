@@ -40,7 +40,7 @@ Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for cent
 
 Hypoglossal nerve stimulation trials were limited to highly selected CPAP-intolerant patients with a body mass index **below 32 kg/m²**, and a cohort of **62** patients aged **65 to 80 years** showed significant reductions in AHI and sleepiness (<a href="?chapter=44#p650">p650</a>).
 
-> **Current practice: Hypoglossal stimulation eligibility.** Expanded adult eligibility now includes obstructive sleep apnea with AHI up to 100 and body mass index (BMI) up to 40 kg/m², depending on airway anatomy and positive airway pressure (PAP) intolerance or failure.
+> **Current practice: Hypoglossal stimulation eligibility.** Expanded adult eligibility for hypoglossal nerve stimulation now includes obstructive sleep apnea with AHI up to 100. The upper body mass index (BMI) threshold has expanded to 40 kg/m². Patient selection still depends on airway anatomy findings and positive airway pressure (PAP) intolerance or failure. [Inspire hypoglossal nerve stimulation device approval update, 2023](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P130008S090).
 
 ## Restless legs and periodic limb movement
 
@@ -66,7 +66,7 @@ Augmentation on long-acting dopamine agonists is estimated at **2% to 15%** per 
 
 <a href="?chapter=44#book-table-44-2">Table 44-2</a> lists **pramipexole 0.125 to 2 mg**, **ropinirole 0.25 to 4 mg**, and **gabapentin enacarbil 600 to 1,200 mg** (<a href="?chapter=44#p653">p653</a>). Carbidopa-levodopa (**25/100 to 25/200 mg**) is reserved for infrequent use because of augmentation, while off-label gabapentin (**100 to 1,800 mg**) and pregabalin (**300 mg**) require renal dose adjustment and monitoring for sedation. The table also lists clonazepam (**0.25 to 2 mg**) and temazepam (**15 to 30 mg**), which have limited evidence alongside cognitive and fall risks, and off-label opioids including codeine (**30 to 60 mg**), tramadol (**50 to 100 mg**), oxycodone (**5 to 15 mg**), hydrocodone (**5 to 15 mg**), and methadone (**5 to 10 mg**).
 
-> **Current practice: Augmentation with dopamine agonists.** Gabapentin and gabapentin enacarbil are additional options when appropriate. Dopamine agonists can cause augmentation and behavioral disinhibition. Standard adult RLS dosing is gabapentin enacarbil **600 mg daily** with normal renal function, and pramipexole 0.125 mg once daily 2–3 hours before bedtime (titrated if needed to 0.25 then 0.5 mg; no evidence that 0.75 mg adds benefit); AASM conditionally suggests against standard pramipexole, transdermal rotigotine or ropinirole use in adults with RLS because of augmentation with longer-term treatment; evidence certainty is moderate for pramipexole/ropinirole and low for rotigotine; patients prioritizing short-term symptom relief over long-term adverse effects may still choose these agents - AASM 2025, recommendations 12-14, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">p144</a>
+> **Current practice: Augmentation with dopamine agonists.** Gabapentin and gabapentin enacarbil are additional options when appropriate. Dopamine agonists can cause augmentation and behavioral disinhibition. Standard adult RLS dosing is gabapentin enacarbil **600 mg daily** with normal renal function. Standard RLS dosing of pramipexole is 0.125 mg once daily 2–3 hours before bedtime, titrated if needed to 0.25 then 0.5 mg with no evidence that 0.75 mg adds benefit; AASM conditionally suggests against standard pramipexole, transdermal rotigotine or ropinirole use in adults with RLS because of augmentation with longer-term treatment; evidence certainty is moderate for pramipexole/ropinirole and low for rotigotine; patients prioritizing short-term symptom relief over long-term adverse effects may still choose these agents - AASM 2025, recommendations 12-14, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">p144</a>
 
 ## REM behavior and other parasomnias
 
@@ -106,7 +106,7 @@ In sleep restriction therapy, initial time in bed is set to average sleep time *
 
 > **Current practice: Low-dose doxepin and orexin antagonists.** Beers lists doxepin doses above 6 mg/day among strongly anticholinergic drugs. For low-dose doxepin (≤6 mg/day) the safety profile is comparable to placebo in the criteria. Daridorexant is another approved dual orexin receptor antagonist for adult insomnia. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
-> **Current practice: Suvorexant’s approved indication.** Suvorexant is indicated for insomnia characterized by difficulty falling asleep or staying asleep; trial data in Alzheimer disease inform use in that population rather than constituting a separate Alzheimer-specific indication.
+> **Current practice: Suvorexant’s approved indication.** Suvorexant is indicated for insomnia characterized by difficulty falling asleep or staying asleep. Trial data from patients with Alzheimer disease inform use in that population rather than constituting a separate Alzheimer-specific indication. [Suvorexant prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951).
 
 > **Current practice: Suvorexant trial results.** The trial randomized 285 people with mild-to-moderate probable Alzheimer dementia and insomnia, and 277 completed it. The placebo-adjusted gain was 28 minutes at week 4. [Herring et al.](https://pubmed.ncbi.nlm.nih.gov/31944580/).
 
@@ -120,11 +120,11 @@ Irregular sleep-wake rhythm common in Alzheimer, Parkinson, and Huntington disea
 
 Hazzard describes tasimelteon as an MT1/MT2 agonist approved **only for non-24-hour sleep-wake rhythm disorder in adults** at the time of writing (<a href="?chapter=44#p657">p657</a>).
 
-> **Current practice: Tasimelteon indications.** Approved indications also include nighttime sleep disturbances in Smith–Magenis syndrome, with formulation depending on age.
+> **Current practice: Tasimelteon indications.** Approved indications also include nighttime sleep disturbances in Smith–Magenis syndrome, with formulation depending on age. [Tasimelteon prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf).
 
 The book classifies insomnia persisting **more than three months** as chronic and insomnia lasting **fewer than three months** as short term (<a href="?chapter=44#p657">p657</a>).
 
-> **Current practice: Chronic insomnia criteria.** ICSD-3-TR requires sleep disturbance with daytime consequences on **≥3 nights/week for ≥3 months**, despite adequate opportunity (ICSD-3-TR, 2023).
+> **Current practice: Chronic insomnia criteria.** ICSD-3-TR requires sleep disturbance with daytime consequences on **≥3 nights/week for ≥3 months**, despite adequate opportunity. American Academy of Sleep Medicine, ICSD-3-TR, 2023.
 
 Insomnia affects up to **10%** of young adults, rising to **30% to 48%** after **age 65**; it is more common in women, and up to **40%** of family caregivers report using sleep aids (<a href="?chapter=44#p658">p658</a>).
 

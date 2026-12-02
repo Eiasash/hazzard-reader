@@ -108,7 +108,7 @@ Renovascular hypertension has an estimated prevalence of **2% to 3%** in the gen
 
 Atherosclerosis accounts for almost **90%** of renovascular disease in the geriatric population. Hazzard calls the other cause **“fibrous dysplasia”** in the prose (<a href="?chapter=83#p1287">p1287</a>) and <a href="?chapter=83#book-table-83-3">Table 83-3</a> (<a href="?chapter=83#p1288">p1288</a>).
 
-> **Current practice: Fibromuscular dysplasia.** The accepted vascular diagnosis is **fibromuscular dysplasia**. [International consensus, 2019](https://pubmed.ncbi.nlm.nih.gov/30648921/).
+> **Current practice: Fibromuscular dysplasia:** The accepted vascular diagnosis is **fibromuscular dysplasia**. [International consensus, 2019](https://pubmed.ncbi.nlm.nih.gov/30648921/).
 
 Duplex ultrasound has reported sensitivity and specificity in the low- to mid-**90%** range for renal artery stenosis (<a href="?chapter=83#p1288">p1288</a>).
 
@@ -170,11 +170,11 @@ Renal anemia typically reflects inadequate erythropoietin and a hypoproliferativ
 
 Anemia in CKD is typically normochromic and normocytic and develops around GFR **35 mL/min**. Hazzard prints a conservative hemoglobin target “near **11.5 mg/dL**” (<a href="?chapter=83#p1294">p1294</a>). *[sic — hemoglobin is measured in g/dL here.]*
 
-> **Current practice: Hemoglobin target with an ESA (erythropoiesis-stimulating agent).** In adults receiving an ESA, target hemoglobin **below 11.5 g/dL**. [KDIGO 2026, recommendation 3.3.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
+> **Current practice: Hemoglobin target with an ESA (erythropoiesis-stimulating agent):** In adults receiving an ESA, target hemoglobin **below 11.5 g/dL**. [KDIGO 2026, recommendation 3.3.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
 
 Hazzard describes ferritin **below 500 ng/mL** or transferrin saturation **below 30%** under its historical “functional iron deficiency” wording (<a href="?chapter=83#p1294">p1294</a>).
 
-> **Current practice: Iron treatment during hemodialysis.** For anemic patients receiving hemodialysis, [KDIGO 2026 recommendation 2.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf) suggests starting iron when **both** ferritin is **≤500 ng/mL** and transferrin saturation is **≤30%**.
+> **Current practice: Iron treatment during hemodialysis:** For anemic patients receiving hemodialysis, [KDIGO 2026 recommendation 2.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf) suggests starting iron when **both** ferritin is **≤500 ng/mL** and transferrin saturation is **≤30%**.
 
 Cardiovascular mortality on dialysis is **10 to 100 times** higher than in the general population (<a href="?chapter=83#p1294">p1294</a>).
 

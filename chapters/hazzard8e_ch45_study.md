@@ -16,7 +16,7 @@ The overall incidence of syncope is **0.6% per year**, increasing to **2% to 6% 
 
 In a 1-year meta-analysis of outcomes after an emergency department visit for syncope, mortality was **7%**, recurrence requiring hospitalization was **16%**, and cardiac device insertion occurred in **6.0%** of patients (<a href="?chapter=45#p665">p665</a>).
 
-Syncope is the **seventh** most common reason for emergency admission in patients older than **65** years, accounts for **1%** of all hospital admissions, and up to **40%** of cases remain unexplained despite extensive inpatient evaluation (<a href="?chapter=45#p665">p665</a>–<a href="?chapter=45#p666">666</a>).
+Syncope is the **seventh** most common reason for emergency admission in patients older than **65** years and accounts for **1%** of all hospital admissions. Despite extensive inpatient evaluation, up to **40%** of cases remain unexplained (<a href="?chapter=45#p665">p665</a>–<a href="?chapter=45#p666">666</a>).
 
 In younger people, peak incidence occurs between ages **10 and 30** years and is mostly neurally mediated (vasovagal). Older adults are more likely to have cardiovascular causes of syncope (<a href="?chapter=45#p666">p666</a>).
 
