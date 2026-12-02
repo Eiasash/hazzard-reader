@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v392",
+      "date": "2026-12-02",
+      "changes": [
+        "Test yourself and the exam drills now close every Study page, after Israeli context."
+      ]
+    },
+    {
       "version": "v391",
       "date": "2026-12-02",
       "changes": [
