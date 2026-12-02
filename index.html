@@ -313,7 +313,8 @@ body{padding-block-end:var(--tabs-height)}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
 .notebook-backup button{width:100%;margin-bottom:8px;text-align:center}
 #backupStatus{margin:8px 0 0}
-#backupNotice{position:fixed;inset:auto 0 max(12px,env(safe-area-inset-bottom)) 0;margin:0 auto;box-sizing:border-box;width:max-content;max-width:min(36rem,calc(100% - 24px));padding:10px 16px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:var(--body)/1.4 var(--ui);pointer-events:none}
+#confirmBackupSent{overflow-wrap:anywhere}
+#backupNotice{z-index:2147483647;position:fixed;inset:auto 0 max(12px,env(safe-area-inset-bottom)) 0;margin:0 auto;box-sizing:border-box;width:max-content;max-width:min(36rem,calc(100% - 24px));padding:10px 16px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint::backdrop{background:var(--veil);pointer-events:none}
 @media(prefers-reduced-motion:reduce){#chapterHeader{transition:none}}
@@ -666,8 +667,8 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div>
 
 
-<div id="backupNotice" popover="manual" role="status"></div>
-<div id="backupDropHint" popover="manual" role="status">Drop a notebook backup to merge it</div>
+<div id="backupNotice" hidden role="status"></div>
+<div id="backupDropHint" hidden role="status">Drop a notebook backup to merge it</div>
 <dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle">
 <div class="dialog-head">
   <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
@@ -5852,15 +5853,21 @@ function restoreNotebookState(){
   return {previous,invalid};
 }
 function restoreSummary(invalid,incoming){return invalid.length?' Unreadable saved items (raw text kept in the local snapshot): '+invalid.map(key=>key+(Object.hasOwn(incoming,key)?' (restored)':' (kept; absent from backup)')).join(', ')+'.':'';}
+const backupPopovers=typeof HTMLElement.prototype.showPopover==='function'&&typeof HTMLElement.prototype.hidePopover==='function';
+const dropHint=$('#backupDropHint'),backupNotice=$('#backupNotice');
+if(backupPopovers){for(const el of [dropHint,backupNotice]){el.setAttribute('popover','manual');el.hidden=false}}
+function hideBackupNotice(){if(backupPopovers)backupNotice.hidePopover();else backupNotice.hidden=true}
 let backupNoticeTimer;
 function notebookStatus(message){
   const node=$('#backupStatus'),notice=$('#backupNotice');
   node.textContent=message;node.hidden=false;
-  clearTimeout(backupNoticeTimer);notice.hidePopover();
+  clearTimeout(backupNoticeTimer);hideBackupNotice();
   const rect=node.getBoundingClientRect(),x=rect.left+rect.width/2,y=rect.top+rect.height/2;
   if(!node.contains(document.elementFromPoint(x,y))){
-    notice.textContent=message;notice.showPopover();
-    backupNoticeTimer=setTimeout(()=>notice.hidePopover(),8000);
+    notice.textContent=message;
+    if(backupPopovers)notice.showPopover();
+    else{(document.querySelector('dialog:modal')||document.body).append(notice);notice.hidden=false}
+    backupNoticeTimer=setTimeout(hideBackupNotice,8000);
   }
   viewport();
 }
@@ -5873,7 +5880,13 @@ function backupItemFingerprints(storage){
     const put=(field,id,value)=>{records[JSON.stringify([key,field,id])]=fingerprint(JSON.stringify(sortedNotebookValue(value)))};
     let value;try{value=JSON.parse(raw)}catch{put('',null,raw);continue}
     if(key===PLACE_KEY){
+      const position=place=>{
+        const {at,sheetAt,sheetTimes,sheetOpen,sheetClosed,...saved}=place;
+        return saved;
+      };
+      if(isRecord(value?.last))put('last',null,position(value.last));
       for(const [chapter,place] of Object.entries(value?.chapters||{})){
+        if(isRecord(place))put('position',chapter,position(place));
         for(const group of place?.sheetClosed||[])put('sections',[chapter,group],false);
         for(const group of place?.sheetOpen||[])put('sections',[chapter,group],true);
       }
@@ -5901,8 +5914,8 @@ function backupDate(at){
   return {label:day+'.'+month+'.'+year+' '+hour+':'+minute,filename:year+'-'+month+'-'+day+'-'+hour+minute};
 }
 function refreshSentStatus(){
-  if(!settingsParts.get('backup').open&&!$('#notebookFiles').open)return;
   const node=$('#backupSentStatus');
+  if(document.hidden||!node.getClientRects().length||(!settingsParts.get('backup').open&&!$('#notebookFiles').open))return;
   try{
     const receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
     if(!receipt){node.textContent='No backup sent yet';return}
@@ -5916,34 +5929,49 @@ settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
 $('#notebookFiles').addEventListener('toggle',refreshSentStatus);
 addEventListener('hazzard-storage-status',refreshSentStatus);
 addEventListener('storage',refreshSentStatus);
+document.addEventListener('reader-route-ready',refreshSentStatus);
+document.addEventListener('visibilitychange',refreshSentStatus);
+addEventListener('pageshow',refreshSentStatus);
 function downloadBackup(file){
   const url=URL.createObjectURL(file),link=document.createElement('a');
   link.href=url;link.download=file.name;panel.append(link);link.click();link.remove();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
 const confirmSent=$('#confirmBackupSent');
-let pendingSend=null;
+let pendingSend=null,exportBusy=false;
+function showPendingSend(){
+  confirmSent.hidden=!pendingSend;
+  if(pendingSend)confirmSent.textContent='I sent '+pendingSend.name;
+}
+// The confirmed receipt is device-local. Only this tab owns its unconfirmed handoff.
+try{
+  const saved=JSON.parse(sessionStorage.getItem(BACKUP_SENT_KEY));
+  if(saved&&typeof saved.name==='string'&&Number.isFinite(saved.fileAt)&&isRecord(saved.records))pendingSend=saved;
+}catch{}
+showPendingSend();
 function recordSentBackup(receipt,message){
   try{
     localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),records:receipt.records}));
-  }catch{message+=' The sent date could not be saved.'}
+  }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
   try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch{}
-  refreshBackupStatus();refreshSentStatus();notebookStatus(message);
+  refreshBackupStatus();refreshSentStatus();notebookStatus(message);return true;
 }
 confirmSent.onclick=()=>{
-  if(!pendingSend)return;
-  recordSentBackup(pendingSend,'Backup marked as sent.');
-  pendingSend=null;confirmSent.hidden=true;
+  if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
+  pendingSend=null;try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}showPendingSend();
 };
 async function exportBackup(send){
+  if(exportBusy)return;
+  exportBusy=true;
+  const buttons=[$('#backupNotebook'),$('#sendNotebook'),confirmSent];
+  for(const button of buttons)button.disabled=true;
   try{
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
     notebook.storage[LAST_BACKUP_KEY]=String(at);
-    const name='hazzard-notebook-'+backupDate(at).filename+'.json';
+    const name='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID()+'.json';
     const file=new File([JSON.stringify(notebook,null,2)],name,{type:'application/json'});
-    pendingSend=null;confirmSent.hidden=true;
     let shareOpened=false;
     if(send&&navigator.share){
       try{if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file]});shareOpened=true}}
@@ -5955,11 +5983,14 @@ async function exportBackup(send){
       refreshBackupStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.');return;
     }
     const operation=shareOpened?'Share sheet opened.':'Download requested.';
-    try{pendingSend={fileAt:at,records:backupItemFingerprints(notebook.storage)}}
+    try{pendingSend={name,fileAt:at,records:backupItemFingerprints(notebook.storage)}}
     catch{notebookStatus(operation+' The change count could not be recorded.');return}
-    confirmSent.textContent='I sent '+file.name;confirmSent.hidden=false;
+    showPendingSend();
+    try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
+    catch{try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}notebookStatus(operation+' After sending, confirm in this tab before reloading.');return}
     notebookStatus(operation+' After sending the file, confirm below.');
   }catch(error){notebookStatus(error.message||'The notebook could not be backed up. Please try again.')}
+  finally{exportBusy=false;for(const button of buttons)button.disabled=false}
 }
 $('#backupNotebook').onclick=()=>exportBackup(false);
 $('#sendNotebook').onclick=()=>exportBackup(true);
@@ -5978,13 +6009,14 @@ $('#notebookBackupFile').onchange=event=>{
 };
 async function restoreNotebookFile(file){
   const restoreButton=$('#restoreNotebook');setButtonUnavailable(restoreButton,'Restoring the selected file…');
-  notebookStatus('Restoring the selected file…');
   try{
+    notebookStatus('Restoring the selected file…');
     let backup;try{backup=JSON.parse(await file.text())}catch{throw new Error('This file is not a readable JSON backup. Nothing was restored.')}
     if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error('Choose a Hazzard notebook backup file. Nothing was restored.');
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Save them before restoring a backup.');
     await HazzardMCQ.loadAliases();
     const plan=()=>{
+      if(mcq?.hasUnsaved||mcq?.flushErrorRule?.()===false)throw Error('Save your pending question edits before restoring a backup.');
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
       // A complete file can recover appearance after device storage is cleared.
       const hasActiveSaved=Object.entries(saved).some(([k,val])=>{
@@ -6012,6 +6044,13 @@ async function restoreNotebookFile(file){
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
         const merged=mergeNotebookValue(key,current,incoming);
+        if(key===HazzardSimulation.KEY&&current?.session&&current.session.status!=='submitted'){
+          const local=current.session,next=merged.session;
+          const samePaper=next?.id===local.id&&next.sitting===local.sitting&&next.startedAt===local.startedAt&&next.deadline===local.deadline&&sameStringList(next.ids,local.ids);
+          if(!samePaper||next.status!==local.status||Object.entries(local.answers).some(([id,answer])=>next.answers[id]!==answer)){
+            throw Error('This backup would replace your unfinished exam or its answers. Finish the local exam before restoring this file. Nothing was restored.');
+          }
+        }
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
       }
@@ -6059,12 +6098,11 @@ async function restoreNotebookFile(file){
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.');return false}
   finally{setButtonUnavailable(restoreButton)}
 }
-const dropHint=$('#backupDropHint');
 const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
-function hideDropHint(){dropHint.hidePopover()}
+function hideDropHint(){if(backupPopovers)dropHint.hidePopover()}
 for(const type of ['dragenter','dragover'])addEventListener(type,event=>{
   if(!draggingFiles(event))return;
-  event.preventDefault();event.dataTransfer.dropEffect='copy';dropHint.showPopover();
+  event.preventDefault();event.dataTransfer.dropEffect='copy';if(backupPopovers)dropHint.showPopover();
 });
 addEventListener('dragleave',event=>{if(!event.relatedTarget)hideDropHint()});
 addEventListener('dragend',hideDropHint);addEventListener('blur',hideDropHint);
@@ -6077,39 +6115,71 @@ addEventListener('drop',event=>{
   }
   queueRestore(files[0]);
 });
-function offerSharedBackup(){
-  const url=new URL(location.href),id=url.searchParams.get('receivedBackup');
-  if(!id)return;
-  if(!/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id)){
-    notebookStatus('Could not receive that file. Share one notebook JSON file or choose Restore from backup.');return;
+async function offerSharedBackup(){
+  const inbox='hazzard-backup-inbox',url=new URL(location.href),requested=url.searchParams.get('receivedBackup');
+  const valid=id=>typeof id==='string'&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
+  let offers=[];
+  try{const saved=JSON.parse(sessionStorage.getItem(inbox));if(Array.isArray(saved))offers=saved.filter(item=>valid(item?.id))}catch{}
+  if(valid(requested)&&!offers.some(item=>item.id===requested))offers.unshift({id:requested,retry:false});
+  if(requested&&!valid(requested))notebookStatus('Could not receive that file. Share one notebook JSON file or choose Restore from backup.');
+  const fileKey=id=>new URL('./receive-backup/'+id,url).href;
+  // A Back entry or duplicated tab may refer to a file already consumed elsewhere.
+  if(offers.length){
+    try{
+      const cache=await caches.open(inbox),keys=new Set((await cache.keys()).map(key=>key.url));
+      offers=offers.filter(item=>keys.has(fileKey(item.id)));
+      if(!offers.length){
+        sessionStorage.removeItem(inbox);
+        const current=new URL(location.href);
+        if(requested&&current.searchParams.get('receivedBackup')===requested){current.searchParams.delete('receivedBackup');history.replaceState(history.state,'',current)}
+      }
+    }catch{/* A temporary cache error must leave the offer available for retry. */}
   }
+  // Hold a shared lock while the tab owns an offer, even on a route other than Backup.
+  // The browser releases it when the document goes away. Session storage restores ownership on reload.
+  const leases=new Map();
+  for(const {id} of offers)if(navigator.locks?.request){
+    let release;const held=new Promise(resolve=>{release=resolve});leases.set(id,release);
+    navigator.locks.request(fileKey(id)+'?offer',{mode:'shared'},()=>held).catch(()=>{});
+  }
+  navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_BACKUP_INBOX_CHECK',ids:offers.map(item=>item.id)});
+  if(!offers.length)return;
   const prompt=$('#receivedBackupPrompt'),merge=$('#mergeReceivedBackup'),discard=$('#discardReceivedBackup');
-  const key=new URL('./receive-backup/'+id,url).href;
-  prompt.hidden=false;
+  function persist(){
+    try{if(offers.length)sessionStorage.setItem(inbox,JSON.stringify(offers));else sessionStorage.removeItem(inbox)}catch{}
+  }
+  function syncOfferURL(){
+    const current=new URL(location.href),id=offers[0]?.id||null;
+    if(current.searchParams.get('receivedBackup')===id)return;
+    if(id)current.searchParams.set('receivedBackup',id);else current.searchParams.delete('receivedBackup');
+    history.replaceState(history.state,'',current);
+  }
+  function displayOffer(){
+    persist();syncOfferURL();prompt.hidden=!offers.length;
+    merge.textContent=offers[0]?.retry?'Retry merge':'Merge backup';
+  }
+  document.addEventListener('reader-route-ready',syncOfferURL);
+  displayOffer();
   async function handle(shouldMerge){
+    const offer=offers[0];if(!offer||merge.disabled)return;
+    const key=fileKey(offer.id);
     merge.disabled=discard.disabled=true;
     const act=async()=>{
-      const cache=await caches.open('hazzard-backup-inbox');
+      const cache=await caches.open(inbox);
       if(shouldMerge){
         const response=await cache.match(key);
         if(!response){
           notebookStatus('The shared file is no longer available. Share it again or choose Restore from backup.');return;
         }
-        const file=await response.blob();
-        // A marker left by a closed tab lets the worker reap an interrupted attempt.
-        // The attachment itself stays cached through validation, rollback and retry.
-        const marker=key+'?merging';
+        const file=await response.blob(),marker=key+'?merging';
         try{
           if(navigator.locks?.request)await cache.put(marker,new Response(null)).catch(()=>{});
-          if(!await queueRestore(file)){merge.textContent='Retry merge';return}
+          if(!await queueRestore(file)){offer.retry=true;displayOffer();return}
         }finally{await cache.delete(marker)}
       }
       await cache.delete(key);
-      const current=new URL(location.href);
-      if(current.searchParams.get('receivedBackup')===id){
-        current.searchParams.delete('receivedBackup');history.replaceState(history.state,'',current);
-      }
-      prompt.hidden=true;
+      offers.shift();leases.get(offer.id)?.();leases.delete(offer.id);displayOffer();
+      if(!offers.length)document.removeEventListener('reader-route-ready',syncOfferURL);
       if(!shouldMerge)notebookStatus('Received file discarded.');
     };
     try{if(navigator.locks?.request)await navigator.locks.request(key,act);else await act()}

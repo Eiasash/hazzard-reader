@@ -1104,9 +1104,8 @@ window.HazzardMCQ = (() => {
     }
     function flushErrorRule(){
       clearTimeout(errorRuleTimer);errorRuleTimer=null;
-      const input=dirtyErrorInput||host.querySelector('[data-error-rule]:focus');
-      const box=input?.closest('[data-error-log]');
-      if(box)saveErrorBox(box);
+      const box=dirtyErrorInput?.closest('[data-error-log]');
+      return !box||saveErrorBox(box);
     }
     listen(host,'click',event=>{
       const tag=event.target.closest('[data-error-tag]');if(!tag||!host.contains(tag))return;
@@ -1125,7 +1124,7 @@ window.HazzardMCQ = (() => {
     listen(host,'change',event=>{
       const input=event.target.closest?.('[data-error-rule]');if(!input)return;
       clearTimeout(errorRuleTimer);errorRuleTimer=null;
-      saveErrorBox(input.closest('[data-error-log]'));
+      if(input===dirtyErrorInput)saveErrorBox(input.closest('[data-error-log]'));
     });
     listen(host,'keydown',event=>{if(event.key==='Enter'&&event.target.matches?.('[data-error-rule]')){event.preventDefault();flushErrorRule();event.target.blur();}});
     function clearFlagToast(){clearTimeout(flagToastTimer);flagToast=null;host.querySelector('.mcq-flag-toast')?.remove();}
@@ -1519,7 +1518,7 @@ window.HazzardMCQ = (() => {
       const focusedInput=activeId?host.querySelector('[data-error-rule]:focus'):null;
       const focusedSnap=focusedInput?{value:focusedInput.value,start:focusedInput.selectionStart,end:focusedInput.selectionEnd}:null;
       const prevScroll=host.scrollTop;
-      if(loaded)flushErrorRule();
+      const unsavedDraft=loaded&&!flushErrorRule()&&dirtyErrorInput===focusedInput;
       if(reviewMode&&items.length){try{reviewBatch=HazzardReview.todayBatch(items,officialReview);if(reviewBatch)position=reviewDisplayPosition();}catch{storageError='Review queue could not be read.';}}
       let flagsError='';try{personal=readFlags();systemPrefs=readSystem();}catch{flagsError='Personal topic flags or source choices could not be read. Existing data has not been overwritten.';}
       try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){const wasLoaded=loaded&&!!paper;paper=saved.paper;settings=saved.settings;if(paper&&!wasLoaded)position=paper.position;}else if(paper&&!loaded)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
@@ -1545,7 +1544,7 @@ window.HazzardMCQ = (() => {
           if(focusedSnap){
             const nextInput=host.querySelector('[data-error-rule]');
             if(nextInput){
-              if(nextInput.value!==focusedSnap.value){nextInput.value=focusedSnap.value;dirtyErrorInput=nextInput;}
+              if(unsavedDraft){nextInput.value=focusedSnap.value;dirtyErrorInput=nextInput;}
               nextInput.focus({preventScroll:true});
               try{if(focusedSnap.start!=null)nextInput.setSelectionRange(focusedSnap.start,focusedSnap.end);}catch{}
             }
@@ -1589,7 +1588,7 @@ window.HazzardMCQ = (() => {
       const list=visible(),index=v.id?list.findIndex(row=>row.id===currentId(v.id)):-1;
       position=index>=0?index:Math.max(0,Math.min(v.position||0,list.length));
     }
-    const controller={active:false,tabView,restoreTabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();document.dispatchEvent(new CustomEvent('hazzard-question-change'));},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},sync,save,remember:()=>{flushErrorRule();saveView();},
+    const controller={active:false,tabView,restoreTabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();document.dispatchEvent(new CustomEvent('hazzard-question-change'));},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},flushErrorRule,sync,save,remember:()=>{flushErrorRule();saveView();},
       show(source){const norm=normalizeSource(source||'');if(['past','practice','all','law','articles','drill'].includes(norm)){filter=norm;position=0;history.replaceState({...history.state,mcqView:null},'');}if(!bankMode&&!mockMode)history.replaceState({...history.state,hazzardStudyMode:"questions"},'');controller.active=true;host.hidden=false;readerScroll.style.visibility='hidden';readerScroll.inert=true;onShow();if(!loaded)return load();else{const place=savedView?readPracticePlace():null;if(place?.screen==='saved')restoringView=true;rebuildAnswered();render();if(restoringView&&place)restoreScroll(place);}},
       notes(){if(bankMode||mockMode)return;flushErrorRule();history.replaceState({...history.state,hazzardStudyMode:"notes"},'');saveView();lastAnswer=null;controller.active=false;host.hidden=true;window.HazzardAnswerHighlights?.attach(null);readerScroll.style.visibility='';readerScroll.inert=false;onNotes();document.dispatchEvent(new CustomEvent('hazzard-question-change'));}
     };
