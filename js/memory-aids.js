@@ -26,13 +26,14 @@ window.HazzardMemoryAids = (() => {
   }
   function appendRichText(parent, value) {
     const str = String(value || '');
-    const re = /\[([^\]]+)\]\((\?chapter=[^)]+)\)/g;
+    const re = /\[([^\]]+)\]\(((?:\?chapter=|https?:\/\/)[^)]+)\)/g;
     let last = 0, m;
     while ((m = re.exec(str))) {
       if (m.index > last) parent.append(str.slice(last, m.index));
       const link = document.createElement('a');
       link.className = 'cram-cite';
       link.href = m[2];
+      if (/^https?:\/\//.test(m[2])) { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
       link.textContent = m[1];
       parent.append(link);
       last = m.index + m[0].length;
@@ -70,8 +71,9 @@ window.HazzardMemoryAids = (() => {
         const page = document.createElement('a');
         page.className = 'pg-cite cram-cite';
         page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
+        page.setAttribute('aria-label', 'Hazzard 8e printed p' + aid.page);
         // A long page list ("p1278, 1289–1294, 1296–1297") may wrap only between its parts.
-        ('Hazzard 8e · printed p' + aid.page).split(/(?<=,) /).forEach((part, i) => {
+        ('p' + aid.page).split(/(?<=,) /).forEach((part, i) => {
           if (i) page.append(' ');
           const token = document.createElement('span'); token.className = 'cite-token'; token.textContent = part; page.append(token);
         });

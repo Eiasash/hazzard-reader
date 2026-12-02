@@ -2,7 +2,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 
 # Chapter 6 Study: Social Determinants of Health, Health Disparities, and Health Equity
 
-> Excluded from the IMA required reading list (P005-2026); not cited in the 2020-2026 past papers.
+> Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026); not cited in the 2020-2026 past papers.
 
 ## Summary
 
@@ -90,7 +90,7 @@ Before introducing a screening template, decide who asks the questions, where pa
 
 ### Community-based services: match the service to the actual bottleneck
 
-Table 6-2 presents U.S. examples with different functions. Area Agencies on Aging are local or regional coordinating centers focused on older adults, described in the chapter as serving people aged **60 or older**. Aging and Disability Resource Centers can connect people to long-term services and benefits. A meal program can address food access while also providing social contact or an opportunity for someone to notice deterioration. A senior center offers a different kind of connection. Adult day services can provide supervision, activity and respite, but program hours, transport, level of medical support and payment requirements can determine whether attendance is feasible (p104).
+Table 6-2 presents examples of community-based organizations with different functions. Local or regional coordinating centers focus on older adults, described in the chapter as serving people aged **60 or older**. Dedicated resource centers can connect older adults and people with disabilities to long-term services and supports. A meal program can address food access while also providing social contact or an opportunity for someone to notice deterioration. A senior center offers a different kind of connection. Adult day services can provide supervision, activity and respite, but program hours, transport, level of medical support and payment requirements can determine whether attendance is feasible (p104).
 
 Home-based approaches such as CAPABLE (Community Aging in Place—Advancing Better Living for Elders) connect the older adult's own functional goals with changes in the home and health care for low-income older adults. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
 

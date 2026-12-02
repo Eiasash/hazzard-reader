@@ -7,7 +7,7 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 **Choose and monitor anesthesia**
 - Match general, regional or neuraxial, or monitored anesthesia care to the procedure, comorbidities, and patient preferences (p384).
 - Older adults are more sensitive to anesthetics and opioids; age-adjust dosing and monitor depth, ventilation, circulation and temperature (p383-385).
-- Avoid excessive depth and hypotension while preventing awareness; processed EEG may supplement clinical monitoring (p383-385).
+- Avoid excessive depth and hypotension while preventing awareness; processed electroencephalogram (EEG) may supplement clinical monitoring (p383-385).
 - In general, keep blood pressure within **20%** of baseline with systolic blood pressure at least **100 mm Hg** and mean arterial pressure (MAP) at least **65 mm Hg**; older patients, especially those with chronic hypertension, may need substantially higher targets (p388).
 - Regional techniques can improve analgesia and reduce opioid use, but the book finds no conclusive superiority for major postoperative outcomes (p388).
 - Anticoagulants require coordinated planning for neuraxial placement, catheter removal and medication resumption (p388).
@@ -16,7 +16,7 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 - Delirium and longer-term cognitive dysfunction can coexist but are distinct; their relationship and anesthetic causation remain uncertain (p390-391).
 - Prevention emphasizes orientation, mobilization, sleep, sensory aids and adequate pain control; no preventive pharmaceutical is recommended in the chapter (p384, p396).
 
-> Current practice (not the book): Neither spinal nor general anesthesia has shown a consistent delirium advantage for hip fracture surgery. Consider perioperative dexmedetomidine selectively, weighing bradycardia and hypotension. Maintain the non-drug prevention measures. [ASA (American Society of Anesthesiologists) perioperative care advisory for older adults, 2025](https://www.ovid.com/jnls/anesthesiology/fulltext/10.1097/aln.0000000000005172~2025-american-society-of-anesthesiologists-practice-advisory).
+> Current practice (not the book): Neither spinal nor general anesthesia has shown a consistent delirium advantage for hip fracture surgery. Consider perioperative dexmedetomidine selectively, weighing bradycardia and hypotension. Maintain the non-drug prevention measures (American Society of Anesthesiologists [ASA], [ASA geriatric advisory, 2025](https://www.ovid.com/jnls/anesthesiology/fulltext/10.1097/aln.0000000000005172~2025-american-society-of-anesthesiologists-practice-advisory)).
 - For monitored sedation, the book discusses reduced doses of propofol, ketamine or dexmedetomidine and avoidance of benzodiazepines; continuously monitor breathing because light sedation can deepen rapidly (p388).
 - Review anticholinergic and other high-risk drugs; dose details and agent-specific cautions are in the source tables (p386-387, p392).
 
@@ -58,7 +58,7 @@ Neuromuscular blockade improves surgical conditions but is distinct from hypnosi
 
 Pancuronium is long acting, with **30%–70%** excreted unchanged in urine according to Table 28-1. Table 28-1 advises avoiding pancuronium in renal disease because impaired filtration can prolong its action; tachycardia may also occur. The intermediate-acting nondepolarizers include rocuronium and vecuronium. The table advises avoiding nondepolarizing agents in neuromuscular disease such as myasthenia gravis because their effects can be prolonged. Cisatracurium is highlighted for its limited dependence on organ clearance and comparatively preserved recovery with aging. Succinylcholine is a short-acting depolarizing agent with a different role. Neostigmine or sugammadex is listed for reversal of vecuronium or rocuronium. The chapter's practical endpoint is recovery adequate for the planned airway management, not the mere fact that a reversal agent has been given (p387).
 
-> Current practice (not the book): For patients receiving neuromuscular blockers, ASA recommends quantitative monitoring at the adductor pollicis and confirmation of a train-of-four ratio of at least 0.9 before extubation. [ASA monitoring and antagonism practice guideline, 2023](https://pubs.asahq.org/anesthesiology/article-pdf/138/1/13/682670/20230100.0-00011.pdf).
+> Current practice (not the book): For patients receiving neuromuscular blockers, ASA recommends quantitative monitoring at the adductor pollicis and confirmation of a train-of-four ratio of at least 0.9 before extubation. [ASA NMB guideline, 2023](https://pubs.asahq.org/anesthesiology/article-pdf/138/1/13/682670/20230100.0-00011.pdf).
 
 ### Following perfusion, ventilation and temperature
 
@@ -84,7 +84,7 @@ Pain itself can impede sleep, breathing and mobility; excessive sedative or opio
 
 For postoperative nausea and vomiting, distinguish the proposed agent's antiemetic benefit from its cognitive and motor effects. The table lists ondansetron **4 mg IV every 6 hours**, haloperidol **0.5–1 mg every 6 hours** and metoclopramide **5 mg IV once** as examples, along with propofol and aprepitant for selected circumstances. These are the printed table entries, not an instruction to combine or repeat all of them. The table advises avoiding dexamethasone for postoperative nausea and vomiting, especially doses above **4 mg**, and avoiding or using antipsychotics cautiously because of delirium risk. It advises avoiding diphenhydramine, hydroxyzine, scopolamine, promethazine, prochlorperazine and tricyclic agents because of central anticholinergic effects and oversedation. Review the entire exposure when an older patient becomes inattentive (p392).
 
-> Current practice (not the book): The book does not specify a route for haloperidol in this row. US labeling does not approve IV haloperidol lactate; higher doses and IV administration increase the risk of QT prolongation and torsades. If administered IV, monitor the ECG. [Haloperidol lactate prescribing information, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2eed126-cb82-42b1-9b48-9cbeb6873b50).
+> Current practice (not the book): The book does not specify a route for haloperidol in this row. Product labeling does not approve IV haloperidol lactate; higher doses and IV administration increase the risk of QT prolongation and torsades. If administered IV, monitor the electrocardiogram (ECG). [Haloperidol label, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2eed126-cb82-42b1-9b48-9cbeb6873b50).
 
 ### Cardiac procedures: why the anesthetic decision changes with the anatomy
 

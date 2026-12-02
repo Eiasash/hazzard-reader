@@ -108,7 +108,7 @@ For prophylaxis, establish both the cardiac risk and the procedure before choosi
 - Supervised exercise testing unmasks symptoms in up to one-third of patients thought to be asymptomatic. Patients with a positive test (symptoms, failure of systolic blood pressure to rise by **20 mm Hg**, or ST-segment abnormalities) have **19% 2-year symptom-free survival**, compared with **85% 2-year symptom-free survival** when the exercise test is negative (<a href="?chapter=75#p1151">p1151</a>).
 - Even without symptoms at baseline, the average probability of remaining symptom-free at **5 years** in severe aortic stenosis is only **50%** (<a href="?chapter=75#p1151">p1151</a>).
 - Balloon aortic valvuloplasty (BAV) rarely enlarges the valve area **above 1.0 cm²**, carries a **10%** complication rate, restenoses within **6 months to 1 year**, and has a **35% to 50%** 1-year actuarial mortality; it serves only as a bridge or temporary palliation rather than a substitute for valve replacement (<a href="?chapter=75#p1152">p1152</a>).
-- After surgical aortic valve replacement (SAVR), bioprosthetic primary structural deterioration occurs in about **10%** of valves at **15 to 20 years**. In Medicare data for **142,000** patients older than **65 years**, operative mortality was **8.8%** overall and **6.0%** at high-volume centers (<a href="?chapter=75#p1152">p1152</a>).
+- After surgical aortic valve replacement (SAVR), bioprosthetic primary structural deterioration occurs in about **10%** of valves at **15 to 20 years**. In a large US cohort of **142,000** patients older than **65 years**, operative mortality was **8.8%** overall and **6.0%** at high-volume centers (<a href="?chapter=75#p1152">p1152</a>).
 - Referral bias remains substantial: **41%** of patients older than **70 years** in a European study and **33%** of patients older than **75 years** in a second study (**1,200** patients across **92** centers in **25** countries) with severe symptomatic aortic stenosis were not offered surgery or valve replacement (<a href="?chapter=75#p1152">p1152</a>).
 - Hazzard defines **prohibitive SAVR risk** as an STS (Society of Thoracic Surgeons) predicted risk of morbidity and mortality **over 50%** due to comorbidity or serious irreversible conditions. It describes TAVR durability **beyond five years as unknown** and notes the possibility of valve-in-valve reintervention (<a href="?chapter=75#p1153">p1153</a>).
   > Current practice (not the book): randomized NOTION follow-up reports valve outcomes through **10 years** in lower-risk patients. [NOTION follow-up, 2024](https://doi.org/10.1093/eurheartj/ehae043).
@@ -183,7 +183,7 @@ Ninety percent of aortic stenosis in patients older than 65 years is caused by c
 
 <details data-recall-key="75s:recall-2"><summary>Answer</summary>
 
-The classic triad consists of angina (**50%** 5-year survival without valve replacement), syncope (**50%** 3-year mortality), and heart failure (**50%** mortality at 2 years, which carries the worst prognosis of the three) (<a href="?chapter=75#p1151">p1151</a>).
+The classic triad consists of angina (<strong>50%</strong> 5-year survival without valve replacement), syncope (<strong>50%</strong> 3-year mortality), and heart failure (<strong>50%</strong> mortality at 2 years, which carries the worst prognosis of the three) (<a href="?chapter=75#p1151">p1151</a>).
 
 </details>
 
@@ -191,7 +191,7 @@ The classic triad consists of angina (**50%** 5-year survival without valve repl
 
 <details data-recall-key="75s:recall-3"><summary>Answer</summary>
 
-Development of symptoms, failure to generate a 20 mm Hg increase in blood pressure, or ST-segment abnormalities predicts **19%** 2-year symptom-free survival, compared with **85%** 2-year symptom-free survival if none of these occur (<a href="?chapter=75#p1151">p1151</a>).
+Development of symptoms, failure to generate a 20 mm Hg increase in blood pressure, or ST-segment abnormalities predicts <strong>19%</strong> 2-year symptom-free survival, compared with <strong>85%</strong> 2-year symptom-free survival if none of these occur (<a href="?chapter=75#p1151">p1151</a>).
 
 </details>
 
@@ -199,8 +199,8 @@ Development of symptoms, failure to generate a 20 mm Hg increase in blood pressu
 
 <details data-recall-key="75s:recall-4"><summary>Answer</summary>
 
-Hazzard defines prohibitive SAVR risk as an **STS predicted risk of morbidity and mortality greater than 50%** due to comorbidity or serious irreversible conditions. It describes TAVR valve durability **beyond five years as unknown** (<a href="?chapter=75#p1153">p1153</a>).
-> Current practice (not the book): the NOTION randomized trial subsequently reported **10-year** outcomes in lower-risk patients. [NOTION follow-up, 2024](https://doi.org/10.1093/eurheartj/ehae043).
+Hazzard defines prohibitive SAVR risk as an <strong>STS predicted risk of morbidity and mortality greater than 50%</strong> due to comorbidity or serious irreversible conditions. It describes TAVR valve durability <strong>beyond five years as unknown</strong> (<a href="?chapter=75#p1153">p1153</a>).
+> Current practice (not the book): the NOTION randomized trial subsequently reported <strong>10-year</strong> outcomes in lower-risk patients. [NOTION follow-up, 2024](https://doi.org/10.1093/eurheartj/ehae043).
 
 </details>
 
@@ -208,7 +208,7 @@ Hazzard defines prohibitive SAVR risk as an **STS predicted risk of morbidity an
 
 <details data-recall-key="75s:recall-6"><summary>Answer</summary>
 
-Each year, **19%** of patients with a left ventricular end-systolic dimension (LVESD) greater than 50 mm develop left ventricular dysfunction, symptoms, or death, compared with **6% per year** when LVESD is 40 to 50 mm (<a href="?chapter=75#p1153">p1153</a>).
+Each year, <strong>19%</strong> of patients with a left ventricular end-systolic dimension (LVESD) greater than 50 mm develop left ventricular dysfunction, symptoms, or death, compared with <strong>6% per year</strong> when LVESD is 40 to 50 mm (<a href="?chapter=75#p1153">p1153</a>).
 
 </details>
 
@@ -216,7 +216,7 @@ Each year, **19%** of patients with a left ventricular end-systolic dimension (L
 
 <details data-recall-key="75s:recall-7"><summary>Answer</summary>
 
-Table 75-6 lists an **LVESD greater than 50 mm** as a reason to consider surgery and progressive left ventricular dilatation **greater than 65 mm** as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it **LVESD** (<a href="?chapter=75#p1155">p1155</a>).
+Table 75-6 lists an <strong>LVESD greater than 50 mm</strong> as a reason to consider surgery and progressive left ventricular dilatation <strong>greater than 65 mm</strong> as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it <strong>LVESD</strong> (<a href="?chapter=75#p1155">p1155</a>).
 > [Current practice note](#current-practice-1)
 
 </details>
@@ -225,7 +225,7 @@ Table 75-6 lists an **LVESD greater than 50 mm** as a reason to consider surgery
 
 <details data-recall-key="75s:recall-8"><summary>Answer</summary>
 
-Symptoms usually develop once the mitral valve area falls to **2.5 to 1.5 cm²**; the normal mitral valve area is **4.0 to 5.0 cm²** (<a href="?chapter=75#p1156">p1156</a>).
+Symptoms usually develop once the mitral valve area falls to <strong>2.5 to 1.5 cm²</strong>; the normal mitral valve area is <strong>4.0 to 5.0 cm²</strong> (<a href="?chapter=75#p1156">p1156</a>).
 
 </details>
 
@@ -233,7 +233,7 @@ Symptoms usually develop once the mitral valve area falls to **2.5 to 1.5 cm²**
 
 <details data-recall-key="75s:recall-9"><summary>Answer</summary>
 
-Ten-year survival is **46%** for patients who remain in sinus rhythm compared with **25%** for those with atrial fibrillation (<a href="?chapter=75#p1156">p1156</a>).
+Ten-year survival is <strong>46%</strong> for patients who remain in sinus rhythm compared with <strong>25%</strong> for those with atrial fibrillation (<a href="?chapter=75#p1156">p1156</a>).
 
 </details>
 
@@ -249,7 +249,7 @@ The Wilkins Score; the lowest (most favorable) scores go to valves with the grea
 
 <details data-recall-key="75s:recall-11"><summary>Answer</summary>
 
-Mitral valve prolapse, present in **1% to 2.5%** of the population (<a href="?chapter=75#p1158">p1158</a>).
+Mitral valve prolapse, present in <strong>1% to 2.5%</strong> of the population (<a href="?chapter=75#p1158">p1158</a>).
 
 </details>
 
@@ -257,7 +257,7 @@ Mitral valve prolapse, present in **1% to 2.5%** of the population (<a href="?ch
 
 <details data-recall-key="75s:recall-12"><summary>Answer</summary>
 
-Overall perioperative mortality is **2%** for mitral valve repair compared with **6%** for mitral valve replacement. In a cohort of 292 patients older than 70 years, in-hospital mortality was **0.7%** for mitral valve repair compared with **14%** for valve replacement (<a href="?chapter=75#p1160">p1160</a>).
+Overall perioperative mortality is <strong>2%</strong> for mitral valve repair compared with <strong>6%</strong> for mitral valve replacement. In a cohort of 292 patients older than 70 years, in-hospital mortality was <strong>0.7%</strong> for mitral valve repair compared with <strong>14%</strong> for valve replacement (<a href="?chapter=75#p1160">p1160</a>).
 
 </details>
 
@@ -265,8 +265,8 @@ Overall perioperative mortality is **2%** for mitral valve repair compared with 
 
 <details data-recall-key="75s:recall-13"><summary>Answer</summary>
 
-Table 75-15 gives **INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily** after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives **INR 2 to 3**, increasing to **2.5 to 3.5** with thromboembolic risk factors, plus **aspirin 75 to 325 mg daily** (<a href="?chapter=75#p1161">p1161</a>).
-> Current practice (not the book): ACC/AHA considers VKA to a target INR of **2.5 for 3–6 months** reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923).
+Table 75-15 gives <strong>INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily</strong> after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives <strong>INR 2 to 3</strong>, increasing to <strong>2.5 to 3.5</strong> with thromboembolic risk factors, plus <strong>aspirin 75 to 325 mg daily</strong> (<a href="?chapter=75#p1161">p1161</a>).
+> Current practice (not the book): ACC/AHA considers VKA to a target INR of <strong>2.5 for 3–6 months</strong> reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923).
 
 </details>
 
@@ -274,7 +274,7 @@ Table 75-15 gives **INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg 
 
 <details data-recall-key="75s:recall-14"><summary>Answer</summary>
 
-Hazzard gives a **48- to 72-hour** preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin **within 24 hours after surgery**. In this setting the book specifies **no bridging heparin** (<a href="?chapter=75#p1162">p1162</a>).
+Hazzard gives a <strong>48- to 72-hour</strong> preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin <strong>within 24 hours after surgery</strong>. In this setting the book specifies <strong>no bridging heparin</strong> (<a href="?chapter=75#p1162">p1162</a>).
 > [Current practice note](#current-practice-2)
 
 </details>
@@ -283,8 +283,8 @@ Hazzard gives a **48- to 72-hour** preoperative hold for a mechanical aortic val
 
 <details data-recall-key="75s:recall-15"><summary>Answer</summary>
 
-The printed table lists **clindamycin 600 mg orally** or **cephalexin 2 g orally**, given once **1 hour before the procedure** (Table 75-14, <a href="?chapter=75#p1161">p1161</a>).
-> Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO **30–60 minutes before** the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. [AHA prevention card, dental regimens based on the 2021 scientific statement](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf).
+The printed table lists <strong>clindamycin 600 mg orally</strong> or <strong>cephalexin 2 g orally</strong>, given once <strong>1 hour before the procedure</strong> (Table 75-14, <a href="?chapter=75#p1161">p1161</a>).
+> Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO <strong>30–60 minutes before</strong> the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. [AHA prevention card, dental regimens based on the 2021 scientific statement](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf).
 
 </details>
 

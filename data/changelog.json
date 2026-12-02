@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v393",
+      "date": "2026-12-02",
+      "changes": [
+        "Whole-site audit: Study pages, Cram cards, Israeli law cards and practice questions now use Celsius and metric units, drop US-only coverage rules and GRS citations, spell out first-use abbreviations, align Cram and Study topics, keep source-language practice questions with full per-option rationales, re-crop two truncated tables, wrap inline citation brackets cleanly, and shorten Cram page labels."
+      ]
+    },
+    {
       "version": "v392",
       "date": "2026-12-02",
       "changes": [

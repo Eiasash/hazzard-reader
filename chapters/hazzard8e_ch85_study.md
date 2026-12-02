@@ -6,11 +6,11 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 
 **Presentation & diagnosis**
 - GERD (gastroesophageal reflux disease) and ulcers may present with anemia, anorexia, vomiting or weight loss rather than typical pain; mild symptoms can accompany severe esophagitis. Figure 85-2 includes **dysphagia** among nonspecific presentations of reflux esophagitis in older adults (pp1315–1318).
-- The chapter advises great caution with empiric PPI diagnosis in older adults and generally favors endoscopic evaluation rather than relying on symptom response (p1315, p1317).
-- Peptic ulcer risk reflects H. pylori, mucosa-damaging drugs and impaired mucosal defenses; review NSAIDs and antithrombotic exposure (p1315).
+- The chapter advises great caution with empiric proton pump inhibitor (PPI) diagnosis in older adults and generally favors endoscopic evaluation rather than relying on symptom response (p1315, p1317).
+- Peptic ulcer risk reflects *Helicobacter pylori* (*H. pylori*), mucosa-damaging drugs and impaired mucosal defenses; review nonsteroidal anti-inflammatory drugs (NSAIDs) and antithrombotic exposure (p1315).
 
 **Acid suppression & H. pylori**
-- PPIs heal erosive esophagitis more effectively than H2 blockers.
+- PPIs heal erosive esophagitis more effectively than histamine-2 (H2) blockers.
 - Reassess the indication for ongoing acid suppression; the chapter explicitly includes deprescribing when warranted (p1315). The book reports associations between PPI use and hip, wrist or spine fractures, and a meta-analysis reporting about **twice the risk of C. difficile infection** (pp1322–1323).
 - H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327–1328).
 - Confirm eradication, generally at least **1 month** after treatment, using urea breath testing, stool antigen testing, or endoscopy when clinically indicated (p1327).
@@ -20,7 +20,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - Upper gastrointestinal bleeding (UGIB) originates proximal to the ligament of Treitz and may present with hematemesis, melena, hematochezia, or occult blood loss or anemia (p1331).
 - Assess hemodynamics immediately and resuscitate as needed; review previous bleeding, ulcerogenic drugs, anticoagulants, blood count and coagulation studies (p1332–1333).
 - The book's transfusion threshold is hemoglobin at most **8 g/dL**; it also advises transfusion above that level with volume depletion or severe comorbidity (p1333).
-- Pre-endoscopy intravenous omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
+- Pre-endoscopy intravenous (IV) omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
 - After endoscopic hemostasis of high-risk ulcer stigmata, the chapter describes **72 hours** of IV PPI; cited meta-analysis found oral and IV therapy similarly effective (p1333).
 
 ### Reflux despite acid suppression
@@ -103,7 +103,7 @@ The anatomic definition of upper GI bleeding is a source proximal to the ligamen
 
 Peptic ulcers are frequent sources, but Table 85-7 includes erosive lesions, varices, tumors and tears. Portal hypertension makes varices possible but does not prove the site. A patient with cirrhosis who also takes an NSAID can bleed from an ulcer. Initial history should include prior endoscopy, liver disease, prior bleeding, all antithrombotic and anti-inflammatory drugs and any recent change in dose or kidney function. A test identifying an anticoagulant effect helps explain a tendency to bleed; it does not replace finding the lesion. Support circulation and arrange timely endoscopy in light of stability and suspected source (p1331–1333).
 
-The book associates upper-GI bleeding more often with dabigatran **150 mg twice daily**, rivaroxaban, or edoxaban **60 mg daily** than with warfarin in the comparisons cited. It specifies no rivaroxaban dose in this passage. Risk also depends on renal impairment, previous upper-GI bleeding, H. pylori, and concurrent ulcerogenic drugs; the comparison is not a universal ranking for every anticoagulant dose or patient. In severe NOAC-associated upper GI bleeding, withhold the anticoagulant and use specific reversal agents—**idarucizumab** for dabigatran and **andexanet alfa** for factor Xa inhibitors (rivaroxaban, apixaban, and edoxaban)—alongside urgent endoscopy (pp1332–1333).
+The book associates upper-GI bleeding more often with dabigatran **150 mg twice daily**, rivaroxaban, or edoxaban **60 mg daily** than with warfarin in the comparisons cited. It specifies no rivaroxaban dose in this passage. Risk also depends on renal impairment, previous upper-GI bleeding, H. pylori, and concurrent ulcerogenic drugs; the comparison is not a universal ranking for every anticoagulant dose or patient. In severe non–vitamin K antagonist oral anticoagulant (NOAC)-associated upper GI bleeding, withhold the anticoagulant and use specific reversal agents—**idarucizumab** for dabigatran and **andexanet alfa** for factor Xa inhibitors (rivaroxaban, apixaban, and edoxaban)—alongside urgent endoscopy (pp1332–1333).
 
 Endoscopy provides diagnosis, predicts risk and permits treatment. In Figure 85-20, the Forrest system pairs appearance with rebleeding risk: 55% for active hemorrhage, 43% for a nonbleeding visible vessel, 22% for an adherent clot, 10% for a flat spot and 5% for a clean base in the series shown (p1333). Ia means spurting and Ib oozing hemorrhage, IIa a visible vessel without active bleeding, IIb an adherent clot, IIc a flat pigmented area and III a clean base. Active bleeding and a nonbleeding visible vessel carry important risk and are candidates for endoscopic hemostasis. A clean ulcer base has a different risk from a visible vessel despite the absence of active bleeding in both. The purpose of the pre-endoscopy high-dose PPI regimen is distinct from treatment after successful hemostasis of high-risk stigmata. Table 85-8 reports less rebleeding and less surgery for endoscopic treatment plus PPI compared with PPI alone; the mortality comparison was not significant. Acid suppression does not replace endoscopic control of a lesion that continues to bleed (p1333–1334).
 
@@ -136,7 +136,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Drugs that may increase the risk of severe GERD — book image
 <a id="p1316"></a>
 
-![Hazzard 8e, Table 85-2, p.1316](hazzard8e_ch85_table85-2_p1316.png)
+![Table 85-2, p1316](hazzard8e_ch85_table85-2_p1316.png)
 
 [May 2024 Q73](?chapter=bank&q=mcq-b9c4a66523aee26652ec01e3)
 

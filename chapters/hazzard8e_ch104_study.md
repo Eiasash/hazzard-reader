@@ -6,9 +6,9 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 - **C. difficile after antibiotics.** How do treatment and route change between a stable patient with diarrhea on cefuroxime and a patient with toxin-positive diarrhea and shock? [June 2022 Q73, chapter-level teaching](?chapter=104#asked-chapter) · [2020 Q90, chapter-level teaching](?chapter=104#asked-chapter).
 - **Recurrence after clinical recovery.** What changes with age, and should a patient without diarrhea receive preventive oral vancomycin during treatment for pneumonia? [June 2025 Q36](?chapter=104#exam-p1675-mcq-9314de1137fde9d2d0386670) · [June 2026 Q97](?chapter=104#exam-p1675-mcq-1eb064d03b4a7940c7ca9ab5).
-- **Severe pneumonia after a hospital stay.** Which IV drugs cover the likely resistant pathogens when that coverage is warranted, and what would oral vancomycin add? [June 2023 Basic Q115](?chapter=104#exam-p1673-mcq-f487d5826d3f57bd7350d653) · [Recurrence-prevention passage](?chapter=104#exam-p1675-mcq-f487d5826d3f57bd7350d653).
+- **Severe pneumonia after a hospital stay.** Which intravenous (IV) drugs cover the likely resistant pathogens when that coverage is warranted, and what would oral vancomycin add? [June 2023 Basic Q115](?chapter=104#exam-p1673-mcq-f487d5826d3f57bd7350d653) · [Recurrence-prevention passage](?chapter=104#exam-p1675-mcq-f487d5826d3f57bd7350d653).
 - **Fever of unknown origin.** Why consider giant cell arteritis, where does venous thrombosis enter the differential, and how does the autoimmune contribution differ from that in younger adults? [December 2021 Q18, chapter-level teaching](?chapter=104#asked-chapter) · [May 2024 Q7](?chapter=104#exam-p1676-mcq-69627e46d0dee853a8d53e0e) · [June 2026 Q81](?chapter=104#exam-p1675-mcq-c8b02247f79a908e51cd5f6b).
-- **TB testing after BCG (bacillus Calmette-Guerin).** Why can the skin test be positive, and why can a positive IGRA (interferon-γ release assay) alone never distinguish latent from active disease? [June 2025 Q58](?chapter=104#exam-p1675-mcq-cb2418301a941a2746f83dca) · [BCG cross-reactivity in Chapter 105](?chapter=105#exam-p1693-mcq-cb2418301a941a2746f83dca) · [Interpretation of a positive IGRA](?chapter=105#exam-p1694-mcq-cb2418301a941a2746f83dca).
+- **Tuberculosis (TB) testing after BCG (bacillus Calmette-Guerin).** Why can the skin test be positive, and why can a positive IGRA (interferon-γ release assay) alone never distinguish latent from active disease? [June 2025 Q58](?chapter=104#exam-p1675-mcq-cb2418301a941a2746f83dca) · [BCG cross-reactivity in Chapter 105](?chapter=105#exam-p1693-mcq-cb2418301a941a2746f83dca) · [Interpretation of a positive IGRA](?chapter=105#exam-p1694-mcq-cb2418301a941a2746f83dca).
 - **Vaccine response and prevention.** Which nutritional deficits correlate with weaker responses, and what should an 85-year-old moving to long-term care do when prior pneumococcal vaccination cannot be confirmed? [December 2021 Q55, chapter-level teaching](?chapter=104#asked-chapter) · [2020 Q35, chapter-level teaching](?chapter=104#asked-chapter).
 
 ## C. difficile at three different clinical encounters
@@ -29,10 +29,10 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 <a id="cdi-recurrence-prevention"></a>
 
 **Recovery followed by pneumonia without diarrhea.** Hazzard reports **4% recurrence with oral vancomycin prophylaxis versus 26% without** when systemic antibiotics are needed after recent CDI (Table 104-1, p1672). Page 1675 also describes benefit from prophylaxis. Treat the pneumonia, minimize unnecessary antibiotic exposure and investigate recurrent diarrhea if it appears.
-> Current practice (not the book): ACG 2021 allowed selective use in high-risk patients. AGA 2026 advises against using vancomycin during systemic antibiotic treatment solely to prevent CDI. Prolonged low-dose suppressive vancomycin can be considered for multiple recurrences when fecal microbiota-based therapy is unsuitable or multiple courses have failed. [ACG, recommendation 18](https://doi.org/10.14309/ajg.0000000000001278) · [AGA, 30 June 2026, Best Practice Advice 9 and 12](https://doi.org/10.1016/j.cgh.2026.05.007).
+> Current practice (not the book): American College of Gastroenterology (ACG) 2021 allowed selective use in high-risk patients. American Gastroenterological Association (AGA) 2026 advises against using vancomycin during systemic antibiotic treatment solely to prevent CDI. Prolonged low-dose suppressive vancomycin can be considered for multiple recurrences when fecal microbiota-based therapy is unsuitable or multiple courses have failed. [ACG, recommendation 18](https://doi.org/10.14309/ajg.0000000000001278) · [AGA, 30 June 2026, Best Practice Advice 9 and 12](https://doi.org/10.1016/j.cgh.2026.05.007).
 
 **Recurrent disease and adjuncts.** Hazzard describes a prolonged vancomycin taper after relapse, fecal microbiota transplantation for refractory relapse (80% to 90% success), and passive antibody administration **before a subsequent antibiotic course** in high-risk older adults (p1675; Table 104-1, p1672 notes monoclonal antibody protection for up to 6 months in patients with recent *C difficile* colitis needing antibiotics).
-> Current practice (not the book): Bezlotoxumab, directed against toxin B, was given with treatment of active CDI to reduce recurrence in selected patients. It was not stand-alone treatment or general prophylaxis before unrelated antibiotics. EMA records EU withdrawal for commercial reasons on 20 October 2026. [SHEA/IDSA, recommendation III and Table 1](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/) · [European Medicines Agency, Zinplava](https://www.ema.europa.eu/en/medicines/human/EPAR/zinplava). The FDA lists Zinplava BLA 761046 among discontinued therapeutic biologics. Oklahoma’s Drug Utilization Review packet records a manufacturer discontinuation on 31 January 2025. That US supply date and the EU authorization withdrawal are separate events. [Oklahoma DUR, October 2025](https://www.oklahoma.gov/content/dam/ok/en/okhca/docs/about/boards-and-committees/dur/2025/october/10082025%20DUR%20Packet.pdf). [FDA discontinued biologics list, November 2026](https://www.fda.gov/media/186099/download?attachment=).
+> Current practice (not the book): Bezlotoxumab, directed against toxin B, was given with treatment of active CDI to reduce recurrence in selected patients. It was not stand-alone treatment or general prophylaxis before unrelated antibiotics. European Medicines Agency (EMA) records EU withdrawal for commercial reasons on 20 October 2026. [SHEA/IDSA, recommendation III and Table 1](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/) · [European Medicines Agency, Zinplava](https://www.ema.europa.eu/en/medicines/human/EPAR/zinplava). The Food and Drug Administration (FDA) lists Zinplava (bezlotoxumab) among discontinued therapeutic biologics. Manufacturer supply discontinuation occurred on 31 January 2025. That supply discontinuation and the EU marketing authorization withdrawal are separate regulatory events. Because bezlotoxumab is no longer commercially available, relapse prevention relies on fidaxomicin, tapered oral vancomycin, or microbiota-based therapy where indicated. [FDA discontinued biologics list, November 2026](https://www.fda.gov/media/186099/download?attachment=).
 
 ## Severe pneumonia after hospitalization
 
@@ -60,7 +60,7 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-c8b02247f79a908e51cd5f6b" data-exam-read-page="1676" data-reader-metadata="exam"></span>
 
-**Investigate clues to arteritis promptly.** Headache, jaw claudication or visual symptoms are important, but isolated fever with persistently high inflammatory markers can be the presenting feature. Hazzard discusses temporal artery biopsy even without classic cranial symptoms when the ESR is elevated. History, examination, medication review, basic laboratory studies, appropriate cultures and chest radiography come first in undifferentiated FUO (fever of unknown origin). Cross-sectional imaging can reveal occult infection or malignancy. FDG-PET/CT (fluorodeoxyglucose positron emission tomography/computed tomography) can localize large-vessel inflammation, and corticosteroid administration for more than a few days can markedly reduce the sensitivity of both 18F-FDG-PET/CT and temporal artery biopsy (p. 1676).
+**Investigate clues to arteritis promptly.** Headache, jaw claudication or visual symptoms are important, but isolated fever with persistently high inflammatory markers can be the presenting feature. Hazzard discusses temporal artery biopsy even without classic cranial symptoms when the erythrocyte sedimentation rate (ESR) is elevated. History, examination, medication review, basic laboratory studies, appropriate cultures and chest radiography come first in undifferentiated FUO (fever of unknown origin). Cross-sectional imaging can reveal occult infection or malignancy. FDG-PET/CT (fluorodeoxyglucose positron emission tomography/computed tomography) can localize large-vessel inflammation, and corticosteroid administration for more than a few days can markedly reduce the sensitivity of both 18F-FDG-PET/CT and temporal artery biopsy (p. 1676).
 > Current practice (not the book): A negative cranial PET alone cannot exclude GCA when clinical suspicion persists. Arrange additional imaging or temporal artery biopsy as appropriate. If GCA is strongly suspected, particularly with visual ischemia, begin treatment urgently without waiting for imaging or biopsy. [EULAR (European League Against Rheumatism) imaging recommendations, principles A and C](https://ard.bmj.com/content/83/6/741).
 
 ## Tuberculosis testing and atypical presentation
@@ -73,7 +73,7 @@ Study summary of Chapter 104; the book and the full chapter are the reference.
 
 **Why nutrition matters.** Comorbidity, weakened barriers, impaired neutrophil responses and loss of naïve T-cell diversity all shape infection risk. In older outpatients, Hazzard describes weaker vaccine responses even with a serum albumin of 3.0 to 3.5 g/dL. Albumin also falls with illness and inflammation. There is no sharp cutoff below 3 that defines the loss of protection. A small study found weaker pneumococcal antibody responses with low vitamin B12. Correct an identified deficiency without promising improved clinical protection from indiscriminate supplementation (pp. 1667–1669). [Low B12 and response to pneumococcal polysaccharide vaccination](https://pubmed.ncbi.nlm.nih.gov/8554224/).
 
-**The older adult without a vaccine record.** Look for documentation, then vaccinate using the applicable schedule when the history remains unknown. An 85-year-old entering long-term care with diabetes, COPD and heart failure is at appreciable risk. An earlier pneumonia neither documents pneumococcal immunization nor determines the product schedule. High-dose influenza and adjuvanted zoster vaccines illustrate ways to improve responses despite immunosenescence. Immunizing caregivers can also reduce exposure (pp. 1668, 1676).
+**The older adult without a vaccine record.** Look for documentation, then vaccinate using the applicable schedule when the history remains unknown. An 85-year-old entering long-term care with diabetes, chronic obstructive pulmonary disease (COPD) and heart failure is at appreciable risk. An earlier pneumonia neither documents pneumococcal immunization nor determines the product schedule. High-dose influenza and adjuvanted zoster vaccines illustrate ways to improve responses despite immunosenescence. Immunizing caregivers can also reduce exposure (pp. 1668, 1676).
 
 **An acute change without fever.** Compare cognition, oral intake and function with baseline. Frail people often start with a lower temperature and mount a smaller rise, so serious infection can occur below 38°C. Localize the illness and consider dehydration, drug effects and noninfectious causes. Routine urine cultures for isolated confusion or surveillance cultures from chronic catheters can identify colonization. In genuine catheter-associated urosepsis, obtain appropriate cultures and promptly cover likely gram-negative bacilli, considering enterococci and individual resistance risks (pp. 1669–1673).
 
@@ -100,8 +100,8 @@ Key empiric regimens in Table 104-1 (<a href="?chapter=104#p1672">pp1672</a>–<
 - Comorbidity is the single most important risk factor for infection with advancing age. Innate immunity (skin and mucociliary barriers, and polymorphonuclear neutrophil migration and killing) slows, while adaptive immunity loses naive T-cell diversity—collectively termed immune senescence (pp1667–1668).
 - Vaccine response decline starts as early as the **third or fourth decade**, whereas disability-adjusted life-years lost to vaccine-preventable illness show a major inflection point at about **age 70** (p1668).
 - The chapter reports protein-energy malnutrition in **30% to 60%** of hospitalized adults older than 65 years and reduced vaccine responses in outpatients with a **serum albumin of 3.0 to 3.5 g/dL** (p1668).
-  > Current practice (not the book): Inflammation can lower albumin. Serum albumin alone cannot diagnose or grade malnutrition. [ASPEN position paper](https://doi.org/10.1002/ncp.10588)
-- Fever is **absent in up to one-third** of older adults with serious infection because a lower baseline temperature and a blunted febrile response mean many never reach the fever threshold of **38 °C (100.4 °F) or higher** (p1669).
+  > Current practice (not the book): Inflammation can lower albumin. Serum albumin alone cannot diagnose or grade malnutrition. [American Society for Parenteral and Enteral Nutrition (ASPEN) position paper](https://doi.org/10.1002/ncp.10588)
+- Fever is **absent in up to one-third** of older adults with serious infection because a lower baseline temperature and a blunted febrile response mean many never reach the fever threshold of **38 °C or higher** (p1669).
 - Hazzard says that, **almost universally**, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671).
   > Current practice (not the book): For suspected symptomatic CAUTI (catheter-associated UTI), IDSA advises culture before antibiotics when feasible. If the catheter is replaced, culture urine from the freshly placed catheter. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341).
 
@@ -130,7 +130,7 @@ Key empiric regimens in Table 104-1 (<a href="?chapter=104#p1672">pp1672</a>–<
 - The chapter cites approximate sensitivities of **70% for TST (tuberculin skin test)** and **75% for IGRA** in the older populations discussed (p1675). IGRA needs one blood draw and previous BCG does not cause a positive IGRA. Neither test distinguishes latent infection from active disease. [CDC, latent TB infection](https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html)
 
 **Fever of unknown origin (FUO)**
-- Classic fever of unknown origin (FUO) is defined as a temperature **above 38.3 °C (101 °F)** lasting **at least 3 weeks** and remaining undiagnosed after **1 week** of medical evaluation (p1675).
+- Classic fever of unknown origin (FUO) is defined as a temperature **above 38.3 °C** lasting **at least 3 weeks** and remaining undiagnosed after **1 week** of medical evaluation (p1675).
 - A cause is identified in approximately **90%** of older adults with FUO, and about **one-third** have treatable infections such as intraabdominal abscess, bacterial endocarditis, tuberculosis, or occult osteomyelitis (p1675).
 - Autoimmune disease causes nearly **one in four** FUOs in adults older than **60 years**, replacing systemic lupus erythematosus (which predominates in young adults but was essentially absent in the older cohort) with **giant cell arteritis** and polyarteritis nodosa; giant cell arteritis alone accounts for nearly **one in six** FUOs in adults aged **60 years or older** (Key Clinical Point 5, p1668; p1675).
 - In **Table 104-2** pooled FUO causes in older patients, infections account for **35%**, inflammatory disorders for **28%** (temporal arteritis or polymyalgia rheumatica **19%** and polyarteritis nodosa **6%**), malignancy for **19%**, other causes such as pulmonary emboli or drug fever for **5%**, and no diagnosis for **13%** (p1675).
@@ -157,7 +157,7 @@ Up to one-third may have a serious infection without reaching the conventional 3
 
 <details data-recall-key="104s:recall-3"><summary>Answer</summary>
 
-Hazzard says that, **almost universally**, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671).
+Hazzard says that, almost universally, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671).
 > Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible. If the catheter is replaced, culture urine from the freshly placed catheter. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341).
 
 </details>
@@ -182,7 +182,7 @@ Early infections (fewer than 60 days after implantation) are caused mainly by sk
 
 <details data-recall-key="104s:recall-8"><summary>Answer</summary>
 
-PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675).
+Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675).
 > [Current practice note](#current-practice-1)
 
 </details>
@@ -215,11 +215,11 @@ IGRA is preferred after BCG because the vaccine does not cause a positive blood 
 
 <details data-recall-key="104s:recall-12"><summary>Answer</summary>
 
-Classic fever of unknown origin is a temperature above 38.3 °C (101 °F) lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).
+Classic fever of unknown origin is a temperature above 38.3 °C lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).
 
 </details>
 
-**10. In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace SLE as the leading autoimmune causes?**
+**10. In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?**
 
 <details data-recall-key="104s:recall-13"><summary>Answer</summary>
 
@@ -231,7 +231,7 @@ Nearly one in four; giant cell arteritis (GCA) and polyarteritis nodosa (PAN) re
 
 <details data-recall-key="104s:recall-14"><summary>Answer</summary>
 
-Infections **35%**, inflammatory disorders **28%**, malignancy **19%**, other causes (pulmonary emboli or drug fever) **5%**, and no diagnosis **13%** (Table 104-2, p1675).
+Infections 35%, inflammatory disorders 28%, malignancy 19%, other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (Table 104-2, p1675).
 
 </details>
 

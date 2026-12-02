@@ -6,10 +6,10 @@ Study summary of Chapter 91; the book and the full chapter are the reference.
 
 **Risk & evaluation**
 - Smoking is the major risk factor; lung cancer also occurs in never-smokers (p1421).
-- In the United States NLST (National Lung Screening Trial), annual low-dose CT screening reduced lung-cancer mortality by **20%** versus chest radiographs; false positives and procedural harms matter (p1422).
+- In the United States NLST (National Lung Screening Trial), annual low-dose computed tomography (CT) screening reduced lung-cancer mortality by **20%** versus chest radiographs; false positives and procedural harms matter (p1422).
 - A nodule's size, appearance, change over time, and patient risk determine evaluation, and low or intermediate suspicion may justify serial CT (p1424).
 - Obtain tissue by the least invasive approach likely to yield a diagnosis; select bronchoscopy, endobronchial ultrasound or transthoracic biopsy by location (p1424).
-- Stage before treatment. The printed discussion calls for brain imaging even with suspected early-stage disease, preferably MRI, especially in confirmed SCLC (small-cell lung cancer), but the following paragraph specifies any SCLC, stage III or IV NSCLC (non–small-cell lung cancer), or suggestive symptoms or signs at any stage (p1425).
+- Stage before treatment. The printed discussion calls for brain imaging even with suspected early-stage disease, preferably magnetic resonance imaging (MRI), especially in confirmed SCLC (small-cell lung cancer), but the following paragraph specifies any SCLC, stage III or IV NSCLC (non–small-cell lung cancer), or suggestive symptoms or signs at any stage (p1425).
 
 **Treatment by disease extent**
 - Early NSCLC: assess for resection; stereotactic body radiotherapy offers an option for medically inoperable patients (p1425).
@@ -33,7 +33,7 @@ The book cites an older US screening recommendation. Eligibility for screening i
 
 > Current practice (not the book): The US Preventive Services Task Force (USPSTF) recommends annual low-dose CT at ages 50–80 with at least 20 pack-years for current smokers or those who quit within 15 years. Stop when illness substantially limits life expectancy or the ability or willingness to undergo curative lung surgery. [USPSTF, 2021](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening).
 
-> Current practice (not the book): For curative-intent NSCLC, NICE omits dedicated brain imaging in asymptomatic clinical stage I disease, advises contrast CT in stage II with MRI for suspected metastases, and contrast MRI in stage III. Neurologic symptoms warrant separate evaluation. [NICE NG122, 2019, recommendations 1.2.24–27](https://www.nice.org.uk/guidance/ng122/chapter/diagnosis-and-staging).
+> Current practice (not the book): For curative-intent NSCLC, the National Institute for Health and Care Excellence (NICE) omits dedicated brain imaging in asymptomatic clinical stage I disease, advises contrast CT in stage II with MRI for suspected metastases, and contrast MRI in stage III. Neurologic symptoms warrant separate evaluation. [NICE NG122, 2019, recommendations 1.2.24–27](https://www.nice.org.uk/guidance/ng122/chapter/diagnosis-and-staging).
 
 ### Matching treatment to what the patient can tolerate
 
@@ -71,7 +71,7 @@ The rationale for adjuvant therapy after apparently complete resection is occult
 
 In unresectable stage III NSCLC the radiation and systemic components address different risks. Concurrent chemoradiation gives effective combined treatment in patients with sufficient reserve, while sequential treatment may be more tolerable for others. Mediastinal staging and multidisciplinary discussion distinguish selected stage IIIA cases in which surgery might follow initial treatment from those treated without planned surgery. The PACIFIC population had disease control following concurrent platinum-based chemoradiation. The book gives durvalumab **10 mg/kg every 2 weeks for 12 months** as the trial regimen and reports an overall-survival advantage. The printed sentence describing progression-free survival places **16.8 months** and **5.6 months** in reverse order relative to the described improvement (p1426).
 
-> Current practice (not the book): In the original PACIFIC report, median progression-free survival was 16.8 months with durvalumab and 5.6 months with placebo; in the 5-year PACIFIC analysis, mature median overall survival was 47.5 versus 29.1 months (HR 0.72), with estimated 5-year overall survival of 42.9% versus 33.4% and 5-year progression-free survival of 33.1% versus 19.0%. For unresectable stage III NSCLC with an EGFR exon 19 deletion or exon 21 L858R mutation and no progression during or after platinum chemoradiation, the FDA subsequently approved osimertinib. [Antonia et al., PACIFIC, 2017](https://doi.org/10.1056/NEJMoa1709937), [Spigel et al., PACIFIC 5-year outcomes, 2022](https://pubmed.ncbi.nlm.nih.gov/35108059/), [FDA osimertinib decision, 2024](https://www.fda.gov/drugs/cancer-approvals/fda-approves-osimertinib-locally-advanced-unresectable-stage-iii-non-small-cell-lung-cancer).
+> Current practice (not the book): In the original PACIFIC report, median progression-free survival was 16.8 months with durvalumab and 5.6 months with placebo; in the 5-year PACIFIC analysis, mature median overall survival was 47.5 versus 29.1 months (hazard ratio [HR] 0.72), with estimated 5-year overall survival of 42.9% versus 33.4% and 5-year progression-free survival of 33.1% versus 19.0%. For unresectable stage III NSCLC with an EGFR exon 19 deletion or exon 21 L858R mutation and no progression during or after platinum chemoradiation, the US Food and Drug Administration (FDA) subsequently approved osimertinib. [Antonia et al., PACIFIC, 2017](https://doi.org/10.1056/NEJMoa1709937), [Spigel et al., PACIFIC 5-year outcomes, 2022](https://pubmed.ncbi.nlm.nih.gov/35108059/), [FDA osimertinib decision, 2024](https://www.fda.gov/drugs/cancer-approvals/fda-approves-osimertinib-locally-advanced-unresectable-stage-iii-non-small-cell-lung-cancer).
 
 ### Matching a driver alteration to a treatment and a toxicity
 

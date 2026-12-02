@@ -20,12 +20,12 @@ Study summary of Chapter 38 - Benign Prostate Disorders; the book and the full c
 
 **Definitions**
 
-- BPH (benign prostate hyperplasia) is histologic hyperplasia; benign enlargement, bladder outlet obstruction and lower urinary tract symptoms overlap only partly (p555).
+- BPH (benign prostatic hyperplasia) is histologic hyperplasia; benign enlargement, bladder outlet obstruction and lower urinary tract symptoms overlap only partly (p555).
 - LUTS include storage and voiding symptoms and can reflect comorbidity, medications or functional impairment rather than prostate disease alone (p555).
 
 **What changes with age.** Histologic benign prostatic hyperplasia (BPH) is nearly universal by the ninth decade. Only about half of men with BPH have benign prostatic enlargement, and only some enlarged glands obstruct. Hyperplasia usually arises in the transition zone around the urethra. Local conversion of testosterone to dihydrotestosterone supports stromal and epithelial growth. Most prostate cancers arise more peripherally. BPH itself is not a prostate cancer risk factor (pp. 555–558).
 
-**Course over time.** Among men followed for moderate symptoms, some improved without surgery and others worsened. A larger gland, prior retention, an elevated baseline residual and failure to respond to an alpha blocker raise concern for retention. Higher baseline PSA was associated with subsequent retention or surgery. Symptom burden, medication exposure and the patient's priorities matter when deciding whom to follow more closely (pp. 555–557).
+**Course over time.** Among men followed for moderate symptoms, some improved without surgery and others worsened. A larger gland, prior retention, an elevated baseline residual and failure to respond to an alpha blocker raise concern for retention. Higher baseline prostate-specific antigen (PSA) was associated with subsequent retention or surgery. Symptom burden, medication exposure and the patient's priorities matter when deciding whom to follow more closely (pp. 555–557).
 
 ## Symptoms, bother and the initial workup
 
@@ -55,7 +55,7 @@ Active observation suits men with uncomplicated mild to moderate symptoms who pr
 
 Retention, recurrent urinary infection, bladder stones or hematuria warrant prompt urologic assessment. The chapter gives **over 200 mL** as an example of a large residual warranting immediate referral (p563), flags **over 300 mL** in Figure 38-5 (p559), and lists retention with a residual **over 250–300 mL** for prompt referral (p565). New renal impairment or hydronephrosis increases urgency. An incontinent man with a distended bladder can have overflow leakage. A storage drug can worsen the residual (pp. 562–565).
 
-> Current practice (not the book): NICE advises immediate catheterization for acute urinary retention and catheterization for chronic retention with impaired renal function or hydronephrosis. [NICE CG97, 2010, section 1.7, treating urinary retention](https://www.nice.org.uk/guidance/cg97/chapter/recommendations#treating-urinary-retention).
+> Current practice (not the book): National Institute for Health and Care Excellence (NICE) advises immediate catheterization for acute urinary retention and catheterization for chronic retention with impaired renal function or hydronephrosis. [NICE CG97, 2010, section 1.7, treating urinary retention](https://www.nice.org.uk/guidance/cg97/chapter/recommendations#treating-urinary-retention).
 
 ## Choosing medication by the patient's aim
 

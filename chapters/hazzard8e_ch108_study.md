@@ -7,7 +7,7 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 ### Influenza — Virology & Epidemiology
 - Each year, influenza alone is estimated to be associated with the death of **36,000** older adults in the US (p1733).
 - Three types (A, B, C); only **A and B** are clinically relevant (p1733).
-- **Eight** RNA segments encode the virus's structural and enzymatic proteins. Recombination of whole segments with animal-origin strains causes antigenic **"shift,"** creating pandemic risk, whereas annual mutations causing small changes in hemagglutinin cause antigenic **"drift,"** which requires yearly vaccine reformulation (p1733).
+- **Eight** ribonucleic acid (RNA) segments encode the virus's structural and enzymatic proteins. Recombination of whole segments with animal-origin strains causes antigenic **"shift,"** creating pandemic risk, whereas annual mutations causing small changes in hemagglutinin cause antigenic **"drift,"** which requires yearly vaccine reformulation (p1733).
 - Antigenic shift was responsible for the pandemics of **1957–1958, 1968–1969, 2009** (p1734). Only **H1, H2, H3** and **N1, N2** have established stable human lineages (p1734).
 - Influenza hospitalization rates are much higher in older adults (**136 to 508 per 100,000**) than in people aged **5 to 49 years** (**10 to 25 per 100,000**) (p1734). Older adults may present more subtly, with cough and a change from baseline temperature predominating, and often with an exacerbation of chronic lung disease or heart failure, rather than classic abrupt fever and myalgia, and influenza predisposes to secondary bacterial pneumonia, particularly from **Streptococcus pneumoniae** and **Staphylococcus aureus** (p1734).
 
@@ -27,13 +27,13 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 
 ### Influenza Antivirals (name — key facts)
 - **Amantadine and rimantadine** are active against influenza A only. Because currently circulating strains are predominantly resistant, these drugs are no longer recommended (p1736).
-- **Zanamivir (inhaled) and oseltamivir (oral)** are neuraminidase inhibitors active against both influenza A and B. They are **70% to 90%** effective for prophylaxis and reduce clinical severity as treatment **if started within 48 hours** of symptom onset, although most community patients present after **48 hours** (Chapter 105, p1689, still adds oseltamivir in severe community-acquired pneumonia even if more than **48 hours** have passed). Oseltamivir requires renal dose adjustment, and inhaled zanamivir may worsen or provoke respiratory distress in patients with underlying obstructive airway disease (p1736).
-- **Peramivir (IV).** Hazzard dates its FDA approval to **early 2015** (p1736).
+- **Zanamivir (inhaled) and oseltamivir (oral)** are neuraminidase inhibitors active against both influenza A and B. They are **70% to 90%** effective for prophylaxis and reduce clinical severity as treatment **if started within 48 hours** of symptom onset, although most community patients present after **48 hours** (p1736). In severe community-acquired pneumonia, Chapter 105 still adds oseltamivir even if more than 48 hours have passed ([p1689](?chapter=105#p1689)). Oseltamivir requires renal dose adjustment, and inhaled zanamivir may worsen or provoke respiratory distress in patients with underlying obstructive airway disease (p1736).
+- **Peramivir (intravenous [IV]).** Hazzard dates its Food and Drug Administration (FDA) approval to **early 2015** (p1736).
 
   > Current practice (not the book): The FDA’s original approval letter is dated **December 19, 2014** (Rapivab, application 206426).
 - **Baloxavir marboxil (oral)** is a polymerase inhibitor approved in **2018** that must also be started within **48 hours** of symptom onset; rapid emergence of viral resistance limits its use (p1736).
 
-> Current practice (not the book): Baloxavir is an oral single-dose option for acute uncomplicated influenza in patients aged 5 years or older who are otherwise healthy or at high risk of complications, within 48 hours of symptom onset. Dose by body weight and avoid coadministration with dairy products, calcium-fortified beverages and polyvalent-cation antacids, laxatives or supplements. CDC does not routinely recommend baloxavir in hospitalized influenza because evidence of clinical benefit is insufficient. [Xofluza US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e49e1a61-1b7c-4be5-ac84-af6240b511e7) · [CDC antiviral guidance](https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html).
+> Current practice (not the book): Baloxavir is an oral single-dose option for acute uncomplicated influenza in patients aged 5 years or older who are otherwise healthy or at high risk of complications, within 48 hours of symptom onset. Dose by body weight and avoid coadministration with dairy products, calcium-fortified beverages and polyvalent-cation antacids, laxatives or supplements. Centers for Disease Control and Prevention (CDC) does not routinely recommend baloxavir in hospitalized influenza because evidence of clinical benefit is insufficient. [Xofluza US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e49e1a61-1b7c-4be5-ac84-af6240b511e7) · [CDC antiviral guidance](https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html).
 
 ### Herd Immunity — Immunizing Children
 - In Tecumseh, Michigan, immunizing **86%** of children in a **7,500-person** community reduced adult influenza by **one-third** compared with an unimmunized adjacent community (p1736).
@@ -148,7 +148,7 @@ Infants shed higher titers (10⁵⁻⁶ pfu/mL) for longer (10–14 days); adult
 
 </details>
 
-**10. In the Rochester community cohort, what proportion of high-risk older adults (CHF or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?**
+**10. In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?**
 
 <details data-recall-key="108s:recall-11"><summary>Answer</summary>
 

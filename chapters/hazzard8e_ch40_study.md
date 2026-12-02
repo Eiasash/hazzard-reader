@@ -13,7 +13,7 @@ Study summary of Chapter 40; the book and the full chapter are the reference.
 **Evidence and trial design**
 - Rapamycin, metformin and senolytics are investigational geroscience approaches; much efficacy evidence remains preclinical (p597-599).
 - Dasatinib plus quercetin has early human pilot evidence in specific conditions; this does not establish routine treatment for aging (p599).
-- CALERIE studied **25% calorie restriction** in nonobese adults, reporting improvements in disease-risk measures and aging biomarkers (p599).
+- The Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) trial studied **25% calorie restriction** in nonobese adults, reporting improvements in disease-risk measures and aging biomarkers (p599).
 - Healthspan trials target gradual accumulation of disease and disability; resilience trials target recovery after stressors such as surgery or myocardial infarction (p599-600).
 - Measure clinically meaningful function, independence, disease accumulation and survival; biomarkers may be secondary or tertiary outcomes (p600).
 - Include heterogeneous older adults, chronic conditions and care settings. Limited life expectancy and severe impairment require careful consideration of the chance to benefit within the study period (p600-601).

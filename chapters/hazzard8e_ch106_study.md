@@ -2,7 +2,7 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 
 # Chapter 106 Study: Urinary Tract Infections
 
-**Full chapter available: [Read Chapter 106](?chapter=106).**
+**Full text: [Chapter 106](?chapter=106).**
 
 ## Definition & epidemiology
 - Asymptomatic bacteriuria (ASB) is bacteriuria, with or without pyuria (**10 or more white blood cells per high-power field**), in the absence of localizing genitourinary symptoms; bacteriuria in older adults is usually asymptomatic colonization. (p. 1699)
@@ -10,8 +10,8 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 
 <span data-exam-page="1700"></span>
 
-- Simple cystitis remains confined to the bladder, whereas complicated UTI extends beyond the bladder and includes pyelonephritis. Recurrent UTI is defined as **3 or more symptomatic episodes in 12 months** or **2 or more in 6 months**, following clinical resolution of each treated episode. (p. 1700)
-- Catheter-associated UTI (CAUTI) requires compatible symptoms with an indwelling urethral, suprapubic, or intermittent catheter, or genitourinary symptoms within **48 hours** of catheter removal with no other infection source. In the comparison extending onto p1708, **IDSA clinical criteria require at least 10³ cfu/mL** of one or more bacterial species in a catheter specimen or post-removal midstream specimen, whereas **AMDA clinical criteria** and **SHEA surveillance criteria** use **at least 10⁵ cfu/mL** (the overview on p1700 notes counts as low as **10² cfu/mL** in some symptomatic patients). Essentially **100%** of chronically catheterized older adults develop bacteriuria within **1 month**, and in one large community cohort almost **30%** of older adults with ASB had negative urine cultures without treatment at **6 months** (pp1700–1701, pp1707–1708).
+- Simple cystitis remains confined to the bladder, whereas complicated urinary tract infection (UTI) extends beyond the bladder and includes pyelonephritis. Recurrent UTI is defined as **3 or more symptomatic episodes in 12 months** or **2 or more in 6 months**, following clinical resolution of each treated episode. (p. 1700)
+- Catheter-associated UTI (CAUTI) requires compatible symptoms with an indwelling urethral, suprapubic, or intermittent catheter, or genitourinary symptoms within **48 hours** of catheter removal with no other infection source. In the comparison extending onto p1708, **Infectious Diseases Society of America (IDSA) clinical criteria require at least 10³ colony-forming units (cfu)/mL** of one or more bacterial species in a catheter specimen or post-removal midstream specimen, whereas **AMDA (Society for Post-Acute and Long-Term Care Medicine) clinical criteria** and **Society for Healthcare Epidemiology of America (SHEA) surveillance criteria** use **at least 10⁵ cfu/mL** (the overview on p1700 notes counts as low as **10² cfu/mL** in some symptomatic patients). Essentially **100%** of chronically catheterized older adults develop bacteriuria within **1 month**, and in one large community cohort almost **30%** of older adults with ASB had negative urine cultures without treatment at **6 months** (pp1700–1701, pp1707–1708).
 - Rarely, UTI may be hematogenous rather than ascending, secondary to bacteremia from a nonurinary source; this is particularly a consideration when *Staphylococcus aureus* is isolated in a patient without an indwelling catheter. An indwelling catheter is consistently a strong risk factor for symptomatic UTI; the most common risk factor is a history of UTI (p1701–1702)
 
 ## Diagnosis & management
@@ -42,7 +42,7 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 - Nitrofurantoin monohydrate/macrocrystals is given at **100 mg twice daily for 5 days**; avoid it when creatinine clearance is **below 30 mL/min** and avoid long-term suppression. (p. 1708)
 - Trimethoprim-sulfamethoxazole (TMP-SMX) is given at **160/800 mg twice daily for 3 days**; avoid empiric use when local uropathogen resistance exceeds **20%**. (p. 1708)
 <a id="p1709"></a>
-- Trimethoprim-sulfamethoxazole interacts with warfarin (increased INR, so close INR monitoring is recommended; for postacute and long-term care residents the book adds that most cases need warfarin dose reduction by **at least 50%** for the whole course) and with sulfonylureas (increasing hypoglycemia risk) (pp. 1709, 1711).
+- Trimethoprim-sulfamethoxazole interacts with warfarin (increased international normalized ratio [INR], so close INR monitoring is recommended; for postacute and long-term care residents the book adds that most cases need warfarin dose reduction by **at least 50%** for the whole course) and with sulfonylureas (increasing hypoglycemia risk) (pp. 1709, 1711).
 
 > Current practice (not the book): Trimethoprim–sulfamethoxazole increases hyperkalemia risk with ACE (angiotensin-converting enzyme) inhibitors, ARBs (angiotensin receptor blockers) and ARNIs (angiotensin receptor–neprilysin inhibitors), especially with impaired kidney function. Review the indication, renal dose, potassium and interacting medicines. [AGS (American Geriatrics Society) Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 - Oral **fosfomycin 3 g as a single dose** is generally reserved for resistant pathogens or when other first-line drugs cannot be used, and should not be used for complicated UTI. (p. 1709)
@@ -148,7 +148,7 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 [Earlier sittings, chapter-level mapping](?chapter=106#asked-chapter) — 2022-Jun Q69, 2021-Dec Q16, 2021-Dec Q88, 2020 Q24, 2020 Q46.
 
 ## Screening and treatment of asymptomatic bacteriuria — book image
-![Hazzard 8e, Table 106-2, p.1703](hazzard8e_ch106_table106-2_p1703.png)
+![Table 106-2, p1703](hazzard8e_ch106_table106-2_p1703.png)
 
 [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db)
 
