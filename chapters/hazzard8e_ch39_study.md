@@ -87,7 +87,7 @@ Start by establishing whether the serum is hypotonic. Hyperglycemia shifts water
 
 With hypotonic hyponatremia, ask whether the kidneys have appropriately produced dilute urine. Concentrated urine signals continuing antidiuretic activity, which can be appropriate during effective volume depletion or inappropriate in SIADH. Review intake, recent fluid administration, thiazides, symptoms of systemic illness and medications associated with SIADH. Look for orthostatic hypotension or weight loss as evidence of depletion; edema and pulmonary congestion point toward total-body volume excess. A low urine sodium can reflect renal conservation in volume depletion, while recent diuretic exposure or renal salt losses complicate interpretation. A normal creatinine alone cannot establish euvolemia (p586–587).
 
-Table 39-7 sorts gastrointestinal losses, sweating, thiazides and salt-losing renal disorders under hypovolemia. The euvolemic differential includes inappropriate antidiuresis with lung disease, CNS disorders, malignancy, drugs or postoperative hypotonic fluids, as well as endocrine causes. Heart failure, cirrhosis and nephrotic syndrome belong to the hypervolemic column. For the earlier exam vignette with a very dilute urine, consider excess water relative to solute before labeling the presentation as SSRI-induced SIADH on the strength of the drug list. The urine's response is part of the causal argument. Diuretic exposure, dietary intake and the clinical volume examination refine that interpretation (p586–587).
+Table 39-7 sorts gastrointestinal losses, sweating, thiazides and salt-losing renal disorders under hypovolemia. The euvolemic differential includes inappropriate antidiuresis with lung disease, CNS disorders, malignancy, drugs or postoperative hypotonic fluids, as well as endocrine causes. Heart failure, cirrhosis and nephrotic syndrome belong to the hypervolemic column. For the earlier exam vignette with a very dilute urine, consider excess water relative to solute before labeling the presentation as selective serotonin reuptake inhibitor (SSRI)-induced SIADH on the strength of the drug list. The urine's response is part of the causal argument. Diuretic exposure, dietary intake and the clinical volume examination refine that interpretation (p586–587).
 
 Neurologic symptoms depend on how fast sodium changed as well as the absolute value. Chronic mild hyponatremia may initially look clinically quiet; severe symptomatic hyponatremia requires urgent treatment. The text's daily correction limit is a ceiling rather than a requirement to reach that increase in someone who has already improved. Hypovolemic patients may start to excrete dilute urine once circulation improves, so the measured sodium can rise faster than the administered saline alone would predict. Frequent measurement matters during treatment and while the underlying cause is resolving. Differentiate urgent relief of dangerous symptoms from the slower management of chronic SIADH or edematous states (p586–587).
 
@@ -95,7 +95,7 @@ Neurologic symptoms depend on how fast sodium changed as well as the absolute va
 
 Identify how water was lost or why the person could not replace it. Reduced thirst, poor access to drinks, cognitive impairment and dependency may all impair intake. Fever, gastrointestinal losses or renal loss can increase requirements. Measure intake and urine output, assess blood pressure and perfusion, and examine the urine concentration in relation to the hyperosmolar serum. Urine concentrating capacity separates renal from extrarenal causes: an intact renal response produces low-volume, highly concentrated urine (generally urine output **below 20 mL/hour** and urine osmolality **above 600 mOsm/kg**), pointing to extrarenal water loss or inability to obtain water. By contrast, polyuria (**above 50 to 100 mL/hour**) or urine osmolality of **300 mOsm/kg or less** points to likely renal water loss from osmotic diuresis or diabetes insipidus. Acute hypernatremia can cause marked neurologic symptoms; a slower rise may present more subtly (p587–588).
 
-The book estimates water deficit in liters as **0.45 × weight in kilograms × (measured sodium / 140 − 1)**. The estimate assumes a body-water fraction and does not include continued losses. The chapter allows oral replacement when the person can swallow safely and the estimated deficit is **under 3 L**. Otherwise IV water can be provided as dextrose in water. In circulatory compromise, however, restore intravascular volume with isotonic saline first. Reassess perfusion, then change to a more hypotonic solution according to the remaining deficit. Determine subsequent replacement from serial measurements, ongoing output and changes in clinical status (p588).
+The book estimates water deficit in liters as **0.45 × weight in kilograms × (measured sodium / 140 − 1)**. The estimate assumes a body-water fraction and does not include continued losses. The chapter allows oral replacement when the person can swallow safely and the estimated deficit is **under 3 L**. Otherwise intravenous (IV) water can be provided as dextrose in water. In circulatory compromise, however, restore intravascular volume with isotonic saline first. Reassess perfusion, then change to a more hypotonic solution according to the remaining deficit. Determine subsequent replacement from serial measurements, ongoing output and changes in clinical status (p588).
 
 June 2025 basic-track Q143 combines pneumonia and reduced intake with hypotension, tachycardia, renal dysfunction and marked hypernatremia. The high sodium identifies a water deficit; the blood pressure identifies which deficit must be addressed first. Isotonic saline expands the extracellular compartment during shock. Giving only free water initially would not sustain the same intravascular expansion, while giving isotonic fluid indefinitely would fail to address the remaining water deficit. The exam asks for the initial intervention; the full plan changes after stabilization. Antimicrobial treatment of pneumonia also addresses the illness that impaired intake and increased losses (p588).
 
@@ -119,7 +119,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Age-related physiological changes — book image
 <a id="p581"></a>
 
-![Hazzard 8e, Table 39-1, p.581](hazzard8e_ch39_table39-1_p581.png)
+![Table 39-1, p581](hazzard8e_ch39_table39-1_p581.png)
 
 [June 2025 Q19](?chapter=bank&q=mcq-e3d703443b76b9de6cb9b9b3)
 
@@ -154,7 +154,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 <details><summary>Answer</summary>Assess for infection, hypoglycemia, hypothyroidism, malnutrition, sedating drugs and prolonged immobility. (p583)</details>
 
-**6. Which ECG feature can support hypothermia?**
+**6. Which electrocardiogram (ECG) feature can support hypothermia?**
 
 <details><summary>Answer</summary>J or Osborne waves after the QRS are relatively specific and can disappear as temperature returns toward normal. (p583)</details>
 

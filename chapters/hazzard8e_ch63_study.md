@@ -26,13 +26,13 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - REM sleep behavior disorder (RBD) occurs in **85%** of patients with DLB, compared with **15%** of patients with Parkinson disease and **60%** of patients with MSA; the prose counts RBD as a core diagnostic feature (p983).
 - **Depression** occurs in up to **40%** of DLB patients, **visual hallucinations, misperceptions, or (less often) delusional misidentification** occur in about **two-thirds**, and **spontaneous parkinsonism** eventually develops in up to **70%** (p983).
 - **Probable DLB:** p984 gives two core features or one core plus one **supportive** feature in the prose. Table 63-3 gives two core features or one core plus at least one **suggestive** feature. The prose includes REM sleep behavior disorder among core features, whereas the table lists it as suggestive (p984).
-  > Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT [dopamine transporter] uptake on SPECT [single-photon emission computed tomography]/PET, abnormal MIBG [metaiodobenzylguanidine] scintigraphy, or PSG-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
-- Table 63-3 lists **supportive features** of DLB: repeated falls, transient unexplained loss of consciousness, severe autonomic dysfunction, systematized delusions, depression, hallucinations in nonvisual modalities, relative preservation of medial temporal lobe structures on CT or MRI, generalized low uptake on SPECT or PET with reduced occipital activity, abnormal MIBG scintigraphy, and prominent slow-wave activity on EEG with temporal lobe transient sharp waves (Table 63-3, p984).
+  > Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT [dopamine transporter] uptake on SPECT [single-photon emission computed tomography]/positron emission tomography [PET], abnormal MIBG [metaiodobenzylguanidine] scintigraphy, or polysomnography [PSG]-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
+- Table 63-3 lists **supportive features** of DLB: repeated falls, transient unexplained loss of consciousness, severe autonomic dysfunction, systematized delusions, depression, hallucinations in nonvisual modalities, relative preservation of medial temporal lobe structures on computed tomography (CT) or magnetic resonance imaging (MRI), generalized low uptake on SPECT or PET with reduced occipital activity, abnormal MIBG scintigraphy, and prominent slow-wave activity on electroencephalography (EEG) with temporal lobe transient sharp waves (Table 63-3, p984).
 - The clinical course is often faster than in Alzheimer disease: an **MMSE drop of 4 to 5 points per year** is common in DLB compared with **3 points per year** typical in Alzheimer disease (p984).
 - In postmortem-confirmed DLB cases, **mean survival is approximately 10 years**, with disability progressing by **approximately 10% per year** (p983).
 - **One-year rule in the text:** p984 says the research criteria require cognitive symptoms that “predate parkinsonism by 12 months.” The chapter calls the temporal distinction arbitrary and difficult to apply (pp984–985). Ch 57, p870, describes DLB when dementia precedes or occurs within one year of motor onset, and PDD when dementia develops after a year of established motor PD.
   > Current practice (not the book): DLB is diagnosed when dementia occurs before or concurrently with parkinsonism; the 1-year rule between onset of dementia and parkinsonism is kept for research DLB-vs-PDD distinction — DLB Consortium (McKeith et al.), 2017.
-- Robust cholinesterase-inhibitor response (often better than AD, especially hallucinations); often neuroleptic sensitivity (pp983–984).
+- Robust cholinesterase-inhibitor response (often better than Alzheimer disease [AD], especially hallucinations); often neuroleptic sensitivity (pp983–984).
 
 ## Parkinson Disease Dementia (PDD)
 
@@ -62,7 +62,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - In most centers, **bvFTD accounts for more than 50%** of FTD cases; underlying pathology is **nearly half tau**, **a similar proportion TDP-43**, and **less than 10% FUS** (p987).
 - Behavioral variant FTD has a **mean onset in the mid-50s**, and depression is uncommon compared with Alzheimer disease (p989).
 - bvFTD neuropsychological testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory; consequently, the **MMSE score can be quite high** even among patients with marked functional disability. BvFTD patients also display problems with set-shifting, concept formation and abstract reasoning (p989).
-- Both SPECT and FDG-PET (fluorodeoxyglucose positron emission tomography) show **bilateral frontal hypometabolism or hypoperfusion** in FTD, and FDG-PET is FDA-approved to differentiate FTD from Alzheimer disease (p989).
+- Both SPECT and FDG-PET (fluorodeoxyglucose positron emission tomography) show **bilateral frontal hypometabolism or hypoperfusion** in FTD, and FDG-PET is Food and Drug Administration (FDA)-approved to differentiate FTD from Alzheimer disease (p989).
 - **Primary progressive aphasia (PPA):** insidious, progressive language impairment is the dominant early deficit and the main initial limitation on daily activities. The book describes an older two-year isolated-language criterion (p987).
   > Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA. [Gorno-Tempini et al., 2011, Table 1](https://pubmed.ncbi.nlm.nih.gov/21325651/).
   - **Nonfluent variant PPA (nfvPPA):** features apraxic, agrammatic speech with preserved single-word comprehension and left-dominant atrophy of the inferior frontal cortex, insula, and caudate. At autopsy, **about 20%** show **TDP-43 pathology (usually type A)**, while most show tau pathology (CBD most commonly, followed by PSP and Pick disease) (p988).
@@ -73,7 +73,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 
 <span data-exam-page="991"></span>
 
-- Treatment is symptomatic only: SSRIs may help behavioral symptoms, carbohydrate cravings, and compulsions, and atypical antipsychotics can be considered for problematic delusions, whereas there is **no theoretical basis for cholinesterase inhibitors**, which may worsen agitation (p991).
+- Treatment is symptomatic only: selective serotonin reuptake inhibitors (SSRIs) may help behavioral symptoms, carbohydrate cravings, and compulsions, and atypical antipsychotics can be considered for problematic delusions, whereas there is **no theoretical basis for cholinesterase inhibitors**, which may worsen agitation (p991).
 
 ## Amyotrophic Lateral Sclerosis (ALS)
 - ALS has an incidence of **1 to 2 per 100,000 people per year** (approximately **5,000** new cases annually in the United States), with a nearly **2:1** male-to-female predominance (p991).
@@ -146,7 +146,7 @@ Ch 63, p984, prints “predate parkinsonism by 12 months” as the research crit
 
 <details><summary>Answer</summary>
 
-DLB often declines faster than Alzheimer disease: an MMSE drop of **4 to 5 points per year** is common in DLB, compared with **3 points per year** typical for Alzheimer disease (p984).
+DLB often declines faster than Alzheimer disease: an MMSE drop of <strong>4 to 5 points per year</strong> is common in DLB, compared with <strong>3 points per year</strong> typical for Alzheimer disease (p984).
 
 </details>
 

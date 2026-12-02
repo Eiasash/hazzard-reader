@@ -16,7 +16,7 @@ Study summary of Chapter 103; the book and the full chapter are the reference.
 - For myofascial pain, stretching, local modalities and addressing perpetuating factors are first-line approaches; medication alone usually does not improve function (p1664).
 
 **Drugs & cautions**
-- The authors say practitioners may favor SNRIs over TCAs (tricyclic antidepressants) for fibromyalgia because SNRIs have fewer adverse effects. For duloxetine, the authors start **20 mg daily**, titrating slowly to **60 mg** over at least several weeks; monitor blood pressure and orthostatic symptoms (p1647, p1649).
+- The authors say practitioners may favor serotonin-norepinephrine reuptake inhibitors (SNRIs) over tricyclic antidepressants (TCAs) for fibromyalgia because SNRIs have fewer adverse effects. For duloxetine, the authors start **20 mg daily**, titrating slowly to **60 mg** over at least several weeks; monitor blood pressure and orthostatic symptoms (p1647, p1649).
 - Taper duloxetine slowly if stopping: decrease by no more than **50%** at **1–2-week** intervals to avoid withdrawal (p1649).
 - Pregabalin: studies used **300–450 mg/day** (p1649). Table 103-6 lists **150–300 mg/day** with a maximum of **450 mg/day** (p1653); sedation and dizziness may contribute to falls. Start low at bedtime and titrate slowly in older adults (p1649).
 - Gabapentin: the authors report clinical benefit at **100–600 mg/day** despite inconclusive fibromyalgia evidence; sedation and dizziness also limit use (p1649).
@@ -75,10 +75,10 @@ Build exercise gradually enough that the patient returns for the next session. A
 The following are the book's fibromyalgia table doses. Separate a study dose, a maintenance range and a cautious initial dose in an older person; they answer different questions.
 
 - **Gabapentin:** **100–600 mg daily**, with a table maximum of **1,800 mg daily** (p1653). The authors' reported benefit at lower doses is clinical experience. **Pregabalin:** **150–300 mg daily**, maximum **450 mg daily** (p1653); the prose discusses **300–450 mg daily** in the fibromyalgia evidence (p1649). Both require slow titration and renal-dose review; dizziness and sedation can impair balance.
-- **Nortriptyline:** **10–50 mg nightly** (p1653). The table flags sedation, confusion, and narrow-angle glaucoma, and advises a baseline and periodic ECG to assess QT prolongation—citing FDA guidance that cautions against prescribing or continuing a tricyclic if **QTc exceeds 500 ms** or increases by **60 ms or more** over baseline (p1647). **Fluoxetine:** **20–80 mg daily**; **citalopram:** **20–40 mg daily** in the printed SSRI row (p1653). The authors distinguish treating depression from the less certain benefit of SSRIs for chronic pain (p1647).
+- **Nortriptyline:** **10–50 mg nightly** (p1653). The table flags sedation, confusion, and narrow-angle glaucoma, and advises a baseline and periodic electrocardiogram (ECG) to assess QT prolongation—citing Food and Drug Administration (FDA) guidance that cautions against prescribing or continuing a tricyclic if **corrected QT interval (QTc) exceeds 500 ms** or increases by **60 ms or more** over baseline (p1647). **Fluoxetine:** **20–80 mg daily**; **citalopram:** **20–40 mg daily** in the printed selective serotonin reuptake inhibitor (SSRI) row (p1653). The authors distinguish treating depression from the less certain benefit of SSRIs for chronic pain (p1647).
 - **SNRIs (p1653):** Table 103-6 lists **venlafaxine 75 to 100 mg daily**, **duloxetine 30 to 60 mg daily**, and **milnacipran 100 to 200 mg daily**. The narrative describes a standard milnacipran start of **12.5 mg daily** titrated toward **50 mg twice daily**, but the authors do not prescribe milnacipran in older patients because age-specific data are lacking (p1649). Review blood pressure and the chapter's cautions regarding hepatic disease and narrow-angle glaucoma (p1653).
 
-> Current practice (not the book): Avoid duloxetine at CrCl <30 mL/min. Avoid combining opioids with gabapentin or pregabalin because of severe sedation and respiratory depression, apart from carefully managed transitions or opioid-sparing circumstances. [AGS (American Geriatrics Society) Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
+> Current practice (not the book): Avoid duloxetine at creatinine clearance (CrCl) <30 mL/min. Avoid combining opioids with gabapentin or pregabalin because of severe sedation and respiratory depression, apart from carefully managed transitions or opioid-sparing circumstances. [AGS (American Geriatrics Society) Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 - **Tramadol:** **50–100 mg every 6 hours as needed** in the table (p1653). Renal function matters; seizures, confusion and serotonergic combinations are important concerns. **Cyclobenzaprine:** **5–10 mg nightly** (p1653), with sedation and tricyclic-like effects. In a separate discussion of *neuropathic myofascial pain*, the authors report some success using **gabapentin 300 mg twice daily** for paracervical symptoms with cervical spondylosis; this is a clinical observation (p1664).
 
 > Current practice (not the book): The US citalopram label limits patients older than 60 to 20 mg once daily because higher exposure increases the risk of QT prolongation. [FDA Celexa prescribing information, 2024](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020822s055lbl.pdf).
@@ -118,7 +118,7 @@ The two syndromes meet again during follow-up. Someone with predominantly region
 ## Exam traps
 
 - A tender-point examination is not required by newer screening methods; clinical evaluation for alternative causes remains necessary (p1643–1644).
-- Oral NSAIDs, benzodiazepines and tricyclics used for myofascial pain generally should be avoided in older adults because of their risk profiles (p1664).
+- Oral nonsteroidal anti-inflammatory drugs (NSAIDs), benzodiazepines and tricyclics used for myofascial pain generally should be avoided in older adults because of their risk profiles (p1664).
 
 ## Exam-cited book images
 
@@ -127,7 +127,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Sleep abnormalities in fibromyalgia — book image
 <a id="p1649"></a>
 
-![Hazzard 8e, Table 103-4, p.1649](hazzard8e_ch103_table103-4_p1649.png)
+![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.png)
 
 [June 2025 Q24](?chapter=bank&q=mcq-70ad7b8acd5368cde6d6a062)
 

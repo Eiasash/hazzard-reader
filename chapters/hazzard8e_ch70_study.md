@@ -15,11 +15,11 @@ Study summary of Chapter 70; the book and the full chapter are the reference.
 - Practical support includes adaptive devices, home modifications, caregiver education and access to medication and community resources (p1078, p1084).
 
 **Across settings**
-- Inpatient teams provide symptom expertise, prognostic support, family communication and links to community services (p1080). For a patient with a life-threatening or life-limiting condition, Figure 70-3 lists **more than one admission for the same reason in the last several months**, a complex home environment or transition across care settings, and failure to thrive as day-1 triggers. On subsequent days, it lists **ICU length of stay over 7 days**, clarification of goals of care or resuscitation preference, and assistance with prognostication. Difficult-to-control physical or psychological symptoms and a “No” to “Would you be surprised if the patient passed away in 12 months?” apply at either stage (p1082).
+- Inpatient teams provide symptom expertise, prognostic support, family communication and links to community services (p1080). For a patient with a life-threatening or life-limiting condition, Figure 70-3 lists **more than one admission for the same reason in the last several months**, a complex home environment or transition across care settings, and failure to thrive as day-1 triggers. On subsequent days, it lists **intensive care unit (ICU) length of stay over 7 days**, clarification of goals of care or resuscitation preference, and assistance with prognostication. Difficult-to-control physical or psychological symptoms and a “No” to “Would you be surprised if the patient passed away in 12 months?” apply at either stage (p1082).
 - Outpatient clinics permit earlier relationships and follow-up after inpatient consultation; access still depends on mobility and available assistance (p1083).
 - Home-based care can reach seriously ill patients who do not qualify for hospice. Completely homebound patients have approximately **40%** mortality over **2 years** in cited data (p1084).
 - An ideal home model integrates primary and palliative care, respite, spiritual support and **24/7** clinician access for crises (p1084).
-- Long-term-care barriers include prognostic uncertainty in noncancer illness, frequent transitions, staff turnover and reimbursement structures (p1085).
+- Long-term-care barriers include prognostic uncertainty in noncancer illness, frequent transitions, staff turnover and payment structures (p1085).
 
 ### Applying the inpatient consultation figure
 

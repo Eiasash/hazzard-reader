@@ -60,7 +60,7 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 - **EWGSOP2:** assess strength first when sarcopenia is suspected; use muscle mass to confirm a muscular contribution to weakness. Hazzard uses “suspected” for this stage before muscle quantity or quality is measured. Muscle quality may substitute for mass; low physical performance indicates severity and greater adverse-outcome risk. Case finding uses symptoms or questionnaires (p732; [EWGSOP2 consensus](https://doi.org/10.1093/ageing/afy169)).
 - Hazzard describes the **Asian Working Group update published in 2020**, with case finding first and an algorithm adapted to the setting (p732).
 
-> Current practice (not the book): The GLIS consensus treats muscle mass, muscle strength and muscle-specific strength as conceptual components. Impaired physical performance is an important outcome. A conceptual consensus does not replace validated operational diagnostic cutoffs. [GLIS consensus, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/).
+> Current practice (not the book): The Global Leadership Initiative in Sarcopenia (GLIS) consensus treats muscle mass, muscle strength and muscle-specific strength as conceptual components. Impaired physical performance is an important outcome. A conceptual consensus does not replace validated operational diagnostic cutoffs. [GLIS consensus, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/).
 
 > Current practice (not the book): The 2025 Asian consensus requires both low strength and low muscle mass for diagnosis and treats physical performance as an outcome. Use the criteria for the named framework. [AWGS (Asian Working Group for Sarcopenia) 2025 consensus](https://pubmed.ncbi.nlm.nih.gov/41188603/)
 - **SDOC (Sarcopenia Definition and Outcomes Consortium):** low grip strength and slow usual gait speed independently predict falls, mobility limitation, hip fracture, and mortality in community-dwelling older adults. DXA lean mass did not predict incident adverse outcomes, with or without body-size adjustment; SDOC recommends including strength and gait speed, excluding DXA low muscle mass from its definition (p732).
@@ -73,7 +73,7 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 - Long-term low protein intake, chronic disease limiting mobility or nutrition, low-grade inflammation, and diabetes are relevant risks. Associations with micronutrients and lifetime physical activity are less secure. Diabetes and sarcopenia can reinforce one another through reduced glucose disposal and intramuscular adiposity (p733).
 - Sarcopenic obesity combines excess adiposity with inadequate muscle mass or strength for the body load; its definition remains unsettled in this chapter. Sarcopenia is associated with mortality (**3 to 4 times higher** than in non-sarcopenic persons with otherwise similar health conditions), frailty, disability, hospital use, and poorer quality of life; the chapter is more cautious about falls and fractures, institutionalization, and total costs (p733).
 
-> Current practice (not the book): ESPEN (European Society for Clinical Nutrition) and EASO define sarcopenic obesity by excess fat together with low muscle function and altered body composition. Screening for a high BMI or waist circumference plus relevant risk factors precedes direct assessment of strength and body composition. [ESPEN/EASO consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35227529/).
+> Current practice (not the book): ESPEN (European Society for Clinical Nutrition) and the European Association for the Study of Obesity (EASO) define sarcopenic obesity by excess fat together with low muscle function and altered body composition. Screening for a high body mass index (BMI) or waist circumference plus relevant risk factors precedes direct assessment of strength and body composition. [ESPEN/EASO consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35227529/).
 
 ### Mechanisms, case finding, and SARC-F
 
@@ -110,7 +110,7 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 - Low grip raises suspicion for sarcopenia, but also consider **hand osteoarthritis, low motivation, and neurologic disease**. Low grip predicts adverse outcomes regardless of cause and warrants intervention even if further testing is unavailable (p735).
 - **Muscle mass:** available tests estimate mass using assumptions; interrater and intrarater variability and inconsistent cutoffs limit precision. Low mass can arise from malnutrition or cachexia, and does not consistently predict adverse outcomes. Measuring it can nevertheless link weakness to a muscle problem. Creatine dilution is being developed to measure active muscle mass (p735).
 - **DXA** has the widest evidence and can simultaneously assess bone density. Usually it estimates appendicular lean mass, often adjusted for height. **BIA** is useful at bedside, but equations and cutoffs depend on population and device. Neither measures muscle strength (p735).
-- **CT and MRI** can estimate mass using a cross-sectional psoas or thigh image; opportunistic scans may be useful in surgery and oncology, but outcome links still need larger studies. **Ultrasound** is a promising simple method, with SARCUS standardization proposed, but validated cutoffs for major muscles are lacking. Very low mass together with weak grip is more convincing than borderline measurements (p735).
+- **Computed tomography (CT) and magnetic resonance imaging (MRI)** can estimate mass using a cross-sectional psoas or thigh image; opportunistic scans may be useful in surgery and oncology, but outcome links still need larger studies. **Ultrasound** is a promising simple method, with Sarcopenia through Ultrasound (SARCUS) standardization proposed, but validated cutoffs for major muscles are lacking. Very low mass together with weak grip is more convincing than borderline measurements (p735).
 - **Muscle quality** may mean force per unit mass or structural characteristics such as adiposity or fiber composition. It is not sufficiently defined for routine clinical use. Imaging measures of fat infiltration or heterogeneity require demonstrated outcome relevance (p735).
 - **Physical performance** assesses whole-body tasks integrating muscle, nervous system, cardiovascular function, vision, and balance. Gait speed commonly uses a **4–6 m** course; even a **0.1 m/s** loss predicts worse outcomes. Its role differs across definitions: outcome, defining criterion, or severity marker (p735).
 - **SPPB** adds balance and a sit-to-stand measure of strength, power, and endurance to gait speed. It is used to assess sarcopenia or its severity, is validated in varied settings, and is associated with frailty. It is a composite performance test rather than a muscle-mass measurement (p735–736).
@@ -126,10 +126,10 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 <a id="p736"></a>**[p. 736]**
 
 - Sit-to-stand can substitute as a strength proxy when a dynamometer is unavailable. **TUG (Timed Up and Go) assesses physical performance**; other options include the **6-minute** walk or **400 m** walk. Blood and tissue biomarkers remain investigational; neuromuscular-junction, inflammatory, micro-RNA, hormonal, and metabolic markers have not produced a conclusive diagnostic test (p736).
-- Once confirmed, use comprehensive geriatric assessment to find causes. Table 49-5 includes bone and joint disease (arthritis, osteoporosis), cancer with or without cachexia, heart failure and COPD, diabetes or hypoandrogenism, chronic liver and kidney disease, neurologic disease, inactivity or prolonged bed rest, anorexia and oral problems, low food intake (especially protein), micronutrient deficiency, malabsorption and gastrointestinal disease, and iatrogenic factors such as corticosteroids, hospital admission, or advice to restrict mobility. Causes commonly coexist and may not all be treatable (p736).
+- Once confirmed, use comprehensive geriatric assessment to find causes. Table 49-5 includes bone and joint disease (arthritis, osteoporosis), cancer with or without cachexia, heart failure and chronic obstructive pulmonary disease (COPD), diabetes or hypoandrogenism, chronic liver and kidney disease, neurologic disease, inactivity or prolonged bed rest, anorexia and oral problems, low food intake (especially protein), micronutrient deficiency, malabsorption and gastrointestinal disease, and iatrogenic factors such as corticosteroids, hospital admission, or advice to restrict mobility. Causes commonly coexist and may not all be treatable (p736).
 - With gradual chronic onset and no apparent cause, diagnose **primary age-associated sarcopenia** and explore long-term habits (p736).
 - **Malnutrition:** the Global Leadership Initiative on Malnutrition (GLIM) framework includes **3 phenotypic domains** (nonvolitional weight loss, low body mass index, and reduced muscle mass) and **2 etiologic domains** (reduced food intake or assimilation, and inflammation or disease burden). Low mass should trigger assessment of the other criteria. **Low mass with preserved muscle function suggests malnutrition as the main diagnosis** in the chapter's differential. If both mass and function are low in a malnourished person, malnutrition has often caused sarcopenia; they can coexist (p736).
-- **Cachexia:** severe weight loss and wasting in cancer, HIV infection, or end-stage organ failure. Low muscle mass overlaps with sarcopenia, but excess catabolism and inflammation and distinct endocrine and neurologic changes differ. Identify the underlying disease and its catabolic effects. Hazzard states that **cachexia would not respond to sarcopenia treatment**; determining which process predominates guides treatment (p736).
+- **Cachexia:** severe weight loss and wasting in cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure. Low muscle mass overlaps with sarcopenia, but excess catabolism and inflammation and distinct endocrine and neurologic changes differ. Identify the underlying disease and its catabolic effects. Hazzard states that **cachexia would not respond to sarcopenia treatment**; determining which process predominates guides treatment (p736).
 - **Frailty:** the physical phenotype overlaps through unintentional weight loss, weakness, and slow walking. Sarcopenia is a major contributor, but physical frailty can arise from nonmuscular disease and mild sarcopenia need not cause frailty. These diagnoses overlap without being equivalent (p736).
 
 ### Treatment: resistance exercise, adequate nutrition, and limits of drug evidence
@@ -141,7 +141,7 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 - Resistance work may sit within a program containing aerobic and balance exercise, stretching, and range-of-motion work. The book specifically says ordinary walking, swimming, dancing, or cycling **without resistance exercise will not improve sarcopenia**. Advice simply to be more active and less sedentary has not been tested as its treatment and should not replace a formal program (p737).
 - **Protein:** the chapter raises the former **0.8 g/kg/day** target to **1–1.2 g/kg/day in healthy older adults**, and **up to 1.5 g/kg/day in disease**. Review intake with a nutrition professional; if food cannot meet requirements, consider high-protein oral nutritional supplements, generally complete supplements rather than protein alone (p737).
 
-> Current practice (not the book): KDIGO (Kidney Disease: Improving Global Outcomes) generally suggests 0.8 g/kg/day protein in CKD G3–G5 and avoiding excessive protein intake. In older adults with sarcopenia or frailty, consider a higher protein and energy target. Avoid low-protein diets in metabolically unstable patients. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+> Current practice (not the book): KDIGO (Kidney Disease: Improving Global Outcomes) generally suggests 0.8 g/kg/day protein in chronic kidney disease (CKD) G3–G5 and avoiding excessive protein intake. In older adults with sarcopenia or frailty, consider a higher protein and energy target. Avoid low-protein diets in metabolically unstable patients. [KDIGO CKD guideline, 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 - **Leucine and HMB** have shown some gains in muscle mass and function, with mild sarcopenia appearing more responsive, but the best candidates remain uncertain. Trials generally used complete oral supplements, so isolated effects of leucine or HMB in older adults are unknown. Some evidence supports fish-oil-derived omega-3 fatty acids and creatine; it is less established than resistance exercise (p737).
 - **Vitamin D has not demonstrated improved muscle function in sarcopenic patients**; severe deficiency is a setting in which supplementation may help muscle function (p737).
 - Combined nutrition and exercise trials have mixed results, with synergy in only some. Match carbohydrate and fat energy intake to increased expenditure. Protein incorporation has a higher threshold and restricted timing in older muscle; a timed protein boost appears preferable to simply increasing intake across the day, with basic research suggesting greatest uptake immediately after exercise (p737).
@@ -150,7 +150,7 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 <a id="p738"></a>**[p. 738]**
 
 - Testosterone may increase mass in men with low testosterone but has not convincingly improved physical function and has adverse effects. Larger SARM (selective androgen receptor modulator) trials have not confirmed early promise; pioglitazone and ACE (angiotensin-converting enzyme)-inhibitor trials were negative. Myostatin inhibition can increase mass, but functional effects are limited; some early positive studies did not enroll diagnosed sarcopenia (p738).
-- Follow the diagnostic parameters, but recognize that mass change is technically difficult to measure and may not reflect meaningful benefit. A minimum clinically significant strength change is not established. A gait-speed improvement of **more than 0.1 m/s** or an SPPB improvement of **more than 1 point** is considered clinically relevant. Mobility, domestic activities, falls, fatigue, quality of life, and ADLs are meaningful patient outcomes (p738).
+- Follow the diagnostic parameters, but recognize that mass change is technically difficult to measure and may not reflect meaningful benefit. A minimum clinically significant strength change is not established. A gait-speed improvement of **more than 0.1 m/s** or an SPPB improvement of **more than 1 point** is considered clinically relevant. Mobility, domestic activities, falls, fatigue, quality of life, and activities of daily living (ADLs) are meaningful patient outcomes (p738).
 
 <a id="p739"></a>**[p. 739]**
 
@@ -162,7 +162,7 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 
 <details><summary>Answer</summary>
 
-In EWGSOP2, low strength indicates **probable sarcopenia**. Low muscle quantity or quality confirms it, and low physical performance indicates severity. Hazzard calls the probable stage “suspected” (p732; EWGSOP2 consensus).
+In EWGSOP2, low strength indicates <strong>probable sarcopenia</strong>. Low muscle quantity or quality confirms it, and low physical performance indicates severity. Hazzard calls the probable stage “suspected” (p732; EWGSOP2 consensus).
 
 </details>
 
@@ -186,7 +186,7 @@ Perceived muscle strength, assistance in walking, rising from a chair, climbing 
 
 <details><summary>Answer</summary>
 
-The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is **4 or more out of 10** (Ch 51, [p771](?chapter=51#p771)). Screening cost-effectiveness has not been established.
+The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is <strong>4 or more out of 10</strong> (Ch 51, <a href="?chapter=51#p771">p771</a>). Screening cost-effectiveness has not been established.
 
 </details>
 
@@ -255,7 +255,7 @@ A gait-speed improvement of more than 0.1 m/s or an SPPB improvement of more tha
 </details>
 
 ### Components of the SARC-F screening test — existing book image
-[Hazzard 8e, Table 49-3, p.734](?chapter=49#p734)
+[Table 49-3, p734](?chapter=49#p734)
 
 [September 2024 Q65](?chapter=bank&q=mcq-59f85952926fe582c920abfa)
 

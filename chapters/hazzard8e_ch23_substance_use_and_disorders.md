@@ -142,7 +142,7 @@ younger adults. The US Preventive Services Task Force (USPSTF) recommends screen
 
 <a id="p323"></a>**[p. 323]**
 
-and risky behaviors (ie, drinking and driving). It is scored using an algorithm that considers alcohol amount with the other factors to indicate potentially unhealthy alcohol use. It has a sensitivity of 91% and sensitivity of 68% in identifying older unhealthy drinkers.
+and risky behaviors (ie, drinking and driving). It is scored using an algorithm that considers alcohol amount with the other factors to indicate potentially unhealthy alcohol use. It has a sensitivity of 91% and sensitivity *[sic — the book prints "sensitivity" twice; the second figure is specificity]* of 68% in identifying older unhealthy drinkers.
 
 > **[sic]** The sentence calls both figures sensitivity. Validation results depend on the instrument and scoring rules. The original ARPS and shortened ARPS study reported sensitivity and specificity separately and does not establish 68% as the CARET specificity. [Moore et al., 2002](https://pubmed.ncbi.nlm.nih.gov/12086132/).
 

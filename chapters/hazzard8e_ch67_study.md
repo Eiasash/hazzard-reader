@@ -14,7 +14,7 @@ Chapter 67 covers symptom relief, goals of care and advance planning on printed 
 - **Concurrent care in metastatic lung cancer.** What can early palliative care contribute during chemotherapy and radiation? [June 2026 Q62 · p. 1047](?chapter=67#exam-p1047-mcq-4ec2512c26a7775166980a4b).
 - **Feeding under Israeli law.** Which route can be used for a dying patient with dementia who still takes some food by mouth? [2020 Q70 · chapter head](?chapter=67#asked-chapter) · [המלצות המותב](?chapter=67#ch67-il-feeding).
 - **Symptom burden in advanced dementia.** How does severe dementia compare with cancer, and when should clinicians involve palliative care? [December 2021 Q96 · chapter head](?chapter=67#asked-chapter) · [current-edition teaching](?chapter=67#ch67-dementia-burden).
-- **Early support in idiopathic pulmonary fibrosis.** When should the team address dyspnea, planning and caregiver needs? [June 2022 Q10 · chapter head](?chapter=67#asked-chapter) · [IPF teaching from NICE](?chapter=67#ch67-ipf).
+- **Early support in idiopathic pulmonary fibrosis (IPF).** When should the team address dyspnea, planning and caregiver needs? [June 2022 Q10 · chapter head](?chapter=67#asked-chapter) · [IPF teaching from NICE (National Institute for Health and Care Excellence)](?chapter=67#ch67-ipf).
 
 ## Recognizing pain when dementia limits communication
 
@@ -34,7 +34,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Antibiotics and the goal of treatment.** A resident with advanced dementia and aspiration pneumonia may live longer after antibiotics, without improved comfort. The survival association was similar across administration routes. Intravenous treatment or hospital transfer carried the greatest discomfort. Ask whether comfort or possible life prolongation takes priority and whether treatment in place could serve that aim. Treat dyspnea, pain and fever regardless of the antibiotic decision. In contrast, treatment of suspected urinary infection in a cohort with advanced dementia did not prolong survival. [Infection outcomes, p. 1048](?chapter=67#exam-p1048-mcq-8b2cfa55422f88f802142d29).
 
-**Plan before the next infection.** Dementia involves prolonged disability and can carry a physical symptom burden comparable to that of advanced cancer. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low BMI, advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (pp. 1047–1048, Table 67-1).
+**Plan before the next infection.** Dementia involves prolonged disability and can carry a physical symptom burden comparable to that of advanced cancer. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low body mass index (BMI), advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (pp. 1047–1048, Table 67-1).
 
 ## Early palliative care alongside disease treatment
 
@@ -64,7 +64,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 **Decisions across settings.** For multimorbidity, start with patient preferences, assess how well the evidence fits, consider prognosis and feasibility, and simplify the plan around those priorities. Revisit the plan as circumstances change. A videoconference can include a distant supporter if the patient wishes. Check hearing and visual cues and summarize the plan afterward (pp. 1049, 1052–1053, Table 67-4).
 
-**CPR and spiritual distress.** ICARE starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (p. 1053, Table 67-5).
+**Cardiopulmonary resuscitation (CPR) and spiritual distress.** ICARE (Introduction, Care goals, Alignment, Recommendation, Exploration) starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA (Faith, Importance, Community, Address in care) explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (p. 1053, Table 67-5).
 
 ## Summary
 

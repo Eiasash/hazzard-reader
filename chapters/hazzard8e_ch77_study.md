@@ -196,7 +196,7 @@ The four subtypes are initial (immediate, within 15 seconds), classic (within 3 
 
 <details data-recall-key="77s:recall-3"><summary>Answer</summary>
 
-A cardioinhibitory vasovagal response produces a pause of **3 seconds or longer** or a heart rate **below 40 beats per minute for more than 10 seconds**. Dual-chamber pacing may be reasonable for patients **older than 40 years** with recurrent vasovagal syncope and spontaneous pauses (p1194).
+A cardioinhibitory vasovagal response produces a pause of <strong>3 seconds or longer</strong> or a heart rate <strong>below 40 beats per minute for more than 10 seconds</strong>. Dual-chamber pacing may be reasonable for patients <strong>older than 40 years</strong> with recurrent vasovagal syncope and spontaneous pauses (p1194).
 
 </details>
 
@@ -269,7 +269,7 @@ Apixaban and edoxaban show lower major bleeding; full-dose dabigatran and rivaro
 
 <details data-recall-key="77s:recall-14"><summary>Answer</summary>
 
-Hazzard describes **warfarin targeting an INR of 2 to 3 for 45 days**, then stopping warfarin if transesophageal echocardiography confirms complete left atrial appendage closure, followed by **aspirin plus clopidogrel for 6 months** and then **long-term aspirin** (p1203).
+Hazzard describes <strong>warfarin targeting an INR of 2 to 3 for 45 days</strong>, then stopping warfarin if transesophageal echocardiography confirms complete left atrial appendage closure, followed by <strong>aspirin plus clopidogrel for 6 months</strong> and then <strong>long-term aspirin</strong> (p1203).
 
 </details>
 
@@ -277,7 +277,7 @@ Hazzard describes **warfarin targeting an INR of 2 to 3 for 45 days**, then stop
 
 <details data-recall-key="77s:recall-15"><summary>Answer</summary>
 
-After myocardial infarction, the book specifies **more than 40 days after infarction or more than 90 days after revascularization** and, on guideline-directed medical therapy, an **ejection fraction of 35% or lower with NYHA class II or III symptoms** or an **ejection fraction below 30% with NYHA class I symptoms**. A separate post-infarction indication is nonsustained VT with an **ejection fraction of 40% or lower** and **inducible sustained monomorphic VT** on electrophysiologic study (p1206).
+After myocardial infarction, the book specifies <strong>more than 40 days after infarction or more than 90 days after revascularization</strong> and, on guideline-directed medical therapy, an <strong>ejection fraction of 35% or lower with NYHA class II or III symptoms</strong> or an <strong>ejection fraction below 30% with NYHA class I symptoms</strong>. A separate post-infarction indication is nonsustained VT with an <strong>ejection fraction of 40% or lower</strong> and <strong>inducible sustained monomorphic VT</strong> on electrophysiologic study (p1206).
 
 </details>
 
