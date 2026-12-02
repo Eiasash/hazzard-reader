@@ -1,5 +1,5 @@
 {
-  "version": "v395",
+  "version": "v396",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6053,8 +6053,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "e5e5044aa9b53703dc4f4778d68c887d90552279b2b94ba7325beaa24c7295d9",
-      "bytes": 102833
+      "sha256": "858ca68d8beba2e160577ad58e3802d7e2787fc0a97961912b511f2e5fc62cd1",
+      "bytes": 103005
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,7 +10503,7 @@
     },
     {
       "url": "./index.html",
-      "sha256": "994cc09dc58d4407718135725d35fed50269a3c5a59af70ec8b70458a424632f",
+      "sha256": "60e4307c875b4b286ac63330119435bfba78612c93673b015ccbb6c1bd775650",
       "bytes": 557795
     },
     {
@@ -10603,8 +10603,8 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "d93ce4513856d77e05689357b44ace0f8df608e9e6f6089ac32745e7e15133ef",
-      "bytes": 12055
+      "sha256": "a714b31b3c26fdce83ed7922ef35ed44831b9cf2db09480953ec0ac33d81852b",
+      "bytes": 14155
     },
     {
       "url": "./js/reader-storage.js",
