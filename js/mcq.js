@@ -963,10 +963,25 @@ window.HazzardMCQ = (() => {
   function mergePaper(current,incoming){
     if(!current)return incoming;if(!incoming)return current;
     const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
-    if(newer.paper&&older.paper&&newer.paper.ids.length===older.paper.ids.length&&newer.paper.ids.every((id,i)=>id===older.paper.ids[i])){
-      return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+    // A settings-only save has no attempt to replace the unfinished paper or its timing settings.
+    if(!newer.paper&&older.paper&&!older.paper.finished)return {...older,at:newer.at};
+    let paper=newer.paper;
+    if(paper&&older.paper&&paper.ids.length===older.paper.ids.length&&paper.ids.every((id,i)=>id===older.paper.ids[i])){
+      paper={...paper,answers:mergePaperAnswers(older.paper.answers,paper.answers)};
     }
-    return newer;
+    for(const saved of [current.paper,incoming.paper]){
+      if(!saved||saved.finished)continue;
+      const samePaper=paper&&!paper.finished&&paper.size===saved.size&&paper.retry===saved.retry&&
+        paper.ids.length===saved.ids.length&&saved.ids.every((id,i)=>paper.ids[i]===id);
+      const keepsChoices=samePaper&&Object.entries(saved.answers).every(([id,answer])=>{
+        const kept=paper.answers[id];
+        return answer.selected===null||(kept?.selected===answer.selected&&(!answer.checked||kept.checked));
+      });
+      if(!keepsChoices){
+        throw Error('This backup conflicts with an unfinished Mock builder paper or its saved answers. Restore it in a separate Chrome profile to keep both copies. Nothing was restored.');
+      }
+    }
+    return {...newer,paper};
   }
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   const decisionGroups = [

@@ -706,7 +706,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
 </ul><ul class="rows practice-routes practice-stats"><li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
 </section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><div id="receivedBackupPrompt" role="group" aria-labelledby="receivedBackupQuestion" hidden><p id="receivedBackupQuestion">Merge the received backup into this notebook?</p><p class="meta">File: <bdi id="receivedBackupName"></bdi></p><button type="button" id="openNextBackup" hidden>Open next backup</button><button type="button" id="mergeReceivedBackup">Merge backup</button><button type="button" id="discardReceivedBackup">Discard file</button></div><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><a id="backupExamLink" href="?chapter=mock&amp;simulation=1" hidden>Open local exam</a><button id="confirmBackupSent" type="button" hidden></button></div>
+<div class="notebook-backup"><div id="receivedBackupPrompt" role="group" aria-labelledby="receivedBackupQuestion" hidden><p id="receivedBackupQuestion">Merge the received backup into this notebook?</p><p class="meta">File: <bdi id="receivedBackupName"></bdi></p><button type="button" id="openNextBackup" hidden>Open next backup</button><button type="button" id="mergeReceivedBackup">Merge backup</button><button type="button" id="discardReceivedBackup">Discard file</button></div><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><a id="backupExamLink" href="?chapter=mock&amp;simulation=1" hidden>Open local exam</a><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -5875,41 +5875,33 @@ function notebookStatus(message){
   viewport();
 }
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
-// Compare saved items with the file that Send produced, including older items imported later.
-function backupItemFingerprints(storage){
-  const records={},fingerprint=HazzardChapterContent.textKey;
+// Keep a bounded receipt: one fingerprint per store or saved chapter section.
+function backupGroupFingerprints(storage){
+  const groups={};
+  const put=(key,value)=>{groups[key]=HazzardChapterContent.textKey(JSON.stringify(sortedNotebookValue(value)))};
+  const position=place=>{
+    const {at,sheetAt,sheetTimes,sheetOpen,sheetClosed,...saved}=place;
+    return saved;
+  };
   for(const [key,raw] of Object.entries(storage)){
     if(!isNotebookKey(key)||[HazzardMCQ.PLACE_KEY,HazzardMCQ.VIEW_KEY,removals.key].includes(key))continue;
-    const put=(field,id,value)=>{records[JSON.stringify([key,field,id])]=fingerprint(JSON.stringify(sortedNotebookValue(value)))};
-    let value;try{value=JSON.parse(raw)}catch{put('',null,raw);continue}
+    let value;try{value=JSON.parse(raw)}catch{put(key,raw);continue}
     if(key===PLACE_KEY){
-      const position=place=>{
-        const {at,sheetAt,sheetTimes,sheetOpen,sheetClosed,...saved}=place;
-        return saved;
-      };
-      if(isRecord(value?.last))put('last',null,position(value.last));
+      if(isRecord(value?.last))put('last',position(value.last));
       for(const [chapter,place] of Object.entries(value?.chapters||{})){
-        if(isRecord(place))put('position',chapter,position(place));
-        for(const group of place?.sheetClosed||[])put('sections',[chapter,group],false);
-        for(const group of place?.sheetOpen||[])put('sections',[chapter,group],true);
+        if(!isRecord(place))continue;
+        put('place:'+chapter,position(place));
+        const open=place.sheetOpen||[],closed=place.sheetClosed||[];
+        if(open.length||closed.length)put('sections:'+chapter,[[...open].sort(),[...closed].sort()]);
       }
-    }else if(key.startsWith('stage-a-highlights-v1:')&&isRecord(value)){
-      for(const field of ['marks','ranges'])for(const [id,item] of Object.entries(value[field]||{}))put(field,id,item);
-      for(const item of value.history||[])put('history',[item.id,fingerprint(item.text)],item);
-    }else if(key===BOOKMARK_KEY&&Array.isArray(value)){
-      for(const item of value)put('',fingerprint(removals.bookmarkSignature(item)),item);
     }else if(key===READING_KEY&&isRecord(value?.chapters)){
-      for(const [id,item] of Object.entries(value.chapters))if(item.read||item.readAt)put('chapters',id,[item.read,item.readAt]);
-    }else if(isRecord(value)){
-      for(const [field,items] of Object.entries(value)){
-        if(field==='version')continue;
-        if(isRecord(items)&&['answers','items','questions','topics','flags','cards','chapters'].includes(field)){
-          for(const [id,item] of Object.entries(items))put(field,id,item);
-        }else put(field,null,items);
-      }
-    }else put('',null,value);
+      for(const [id,item] of Object.entries(value.chapters))if(item.read||item.readAt)put('read:'+id,[item.read,item.readAt]);
+    }else if(key.startsWith('stage-a-highlights-v1:')&&isRecord(value)){
+      const marks=value.marks||{},ranges=value.ranges||{},history=value.history||[];
+      if(Object.keys(marks).length||Object.keys(ranges).length||history.length)put(key,{marks,ranges,history});
+    }else put(key,value);
   }
-  return records;
+  return groups;
 }
 function backupDate(at){
   const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(at);
@@ -5922,10 +5914,12 @@ function refreshSentStatus(){
   try{
     const receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
     if(!receipt){node.textContent='No backup sent yet';return}
-    const now=backupItemFingerprints(downloadableNotebook().storage);
-    const keys=new Set([...Object.keys(now),...Object.keys(receipt.records)]);
-    let changes=0;for(const key of keys)if(now[key]!==receipt.records[key])changes++;
-    node.textContent='Last backup sent: '+backupDate(receipt.at).label+' · changes since: '+changes;
+    const last='Last backup sent: '+backupDate(receipt.at).label;
+    if(!isRecord(receipt.groups)){node.textContent=last+' · Send a new backup to restart the change count.';return}
+    const now=backupGroupFingerprints(downloadableNotebook().storage);
+    const keys=new Set([...Object.keys(now),...Object.keys(receipt.groups)]);
+    let changes=0;for(const key of keys)if(now[key]!==receipt.groups[key])changes++;
+    node.textContent=last+' · changes since: '+changes;
   }catch{node.textContent='Backup change count unavailable.'}
 }
 settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
@@ -5949,12 +5943,15 @@ function showPendingSend(){
 // The confirmed receipt is device-local. Only this tab owns its unconfirmed handoff.
 try{
   const saved=JSON.parse(sessionStorage.getItem(BACKUP_SENT_KEY));
-  if(saved&&typeof saved.name==='string'&&Number.isFinite(saved.fileAt)&&isRecord(saved.records))pendingSend=saved;
+  if(saved&&typeof saved.name==='string'&&Number.isFinite(saved.fileAt)&&(isRecord(saved.groups)||isRecord(saved.records))){
+    // Older pending files can still be confirmed without copying the large item-by-item receipt.
+    pendingSend={name:saved.name,fileAt:saved.fileAt,groups:saved.groups};
+  }
 }catch{}
 showPendingSend();
 function recordSentBackup(receipt,message){
   try{
-    localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),records:receipt.records}));
+    localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
   }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
   try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch{}
   refreshBackupStatus();refreshSentStatus();notebookStatus(message);return true;
@@ -5969,6 +5966,7 @@ async function exportBackup(send){
   const buttons=[$('#backupNotebook'),$('#sendNotebook'),confirmSent];
   for(const button of buttons)button.disabled=true;
   try{
+    if(mcq?.flushErrorRule?.()===false)throw new Error('The question error note could not be saved. Keep this page open and try again.');
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
@@ -5986,7 +5984,7 @@ async function exportBackup(send){
       refreshBackupStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.');return;
     }
     const operation=shareOpened?'Share sheet opened.':'Download requested.';
-    try{pendingSend={name,fileAt:at,records:backupItemFingerprints(notebook.storage)}}
+    try{pendingSend={name,fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
     catch{notebookStatus(operation+' The change count could not be recorded.');return}
     showPendingSend();
     try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
