@@ -99352,5 +99352,63 @@
         111
       ]
     ]
+  },
+  {
+    "chapter": "22s",
+    "id": "u370",
+    "old": "ADEs attributed to medication changes occurred in 20% of patients transferred from hospital to nursing home and 25% of 325 older adults discharged home (half preventable; p312).",
+    "new": "ADEs attributed to medication changes occurred in 20% of patients transferred from hospital to a nursing home; in one Canadian multisite study, 25% of 325 older adults experienced an ADE after discharge home from the hospital (half considered preventable; p312).",
+    "edits": [
+      [
+        95,
+        95,
+        95,
+        97
+      ],
+      [
+        107,
+        112,
+        109,
+        144
+      ],
+      [
+        136,
+        136,
+        168,
+        193
+      ],
+      [
+        145,
+        146,
+        202,
+        202
+      ],
+      [
+        151,
+        151,
+        207,
+        225
+      ],
+      [
+        158,
+        158,
+        232,
+        243
+      ]
+    ]
+  },
+  {
+    "chapter": "44s",
+    "id": "u378",
+    "old": "In one study of nondepressed patients, trazodone's short-term sleep benefit dissipated after 2 weeks, diphenhydramine should be avoided as primary therapy (long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, and cognitive impairment), the AASM does not recommend melatonin or valerian, and kava is avoided because of hepatotoxicity (p661).",
+    "new": "In one study of nondepressed patients, trazodone's short-term sleep benefit dissipated after 2 weeks; diphenhydramine should be avoided as primary therapy (long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, and cognitive impairment), the AASM does not recommend melatonin or valerian, and kava is avoided because of hepatotoxicity (p661).",
+    "edits": [
+      [
+        100,
+        101,
+        100,
+        101
+      ]
+    ]
   }
 ]

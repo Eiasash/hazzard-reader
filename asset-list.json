@@ -1,5 +1,5 @@
 {
-  "version": "v388",
+  "version": "v389",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -1198,8 +1198,8 @@
     },
     {
       "url": "./chapters/hazzard8e_ch22_study.md",
-      "sha256": "2d68af3ebc003a110923534eebfa3432d059261c511c9f0b5263b015f6eb9b7c",
-      "bytes": 43092
+      "sha256": "6758f7fd11d3294444067283cdb5c7c901eced660666911beb52c944253ac8db",
+      "bytes": 43177
     },
     {
       "url": "./chapters/hazzard8e_ch22_table-22-1_p304.webp",
@@ -2678,7 +2678,7 @@
     },
     {
       "url": "./chapters/hazzard8e_ch44_study.md",
-      "sha256": "542d5bbf4496e72a8042da1a77d56303c105acdd0596ae9e8c2b992420db7503",
+      "sha256": "2afcc5b03bdf525fef0a2dcac350248d9a620f12ba04f8c6d377c07fec7a275b",
       "bytes": 39165
     },
     {
@@ -6013,8 +6013,8 @@
     },
     {
       "url": "./css/memory-aids.css",
-      "sha256": "6965ebc71fb832c1990ebdbe436aff00a225a4342b449655755f23cc410532ae",
-      "bytes": 4035
+      "sha256": "377954675c26e6d8fbc9ef548af52cf4a9b5e559b7ecee9a0d7ecf39c584d08c",
+      "bytes": 4154
     },
     {
       "url": "./css/practice.css",
@@ -6033,13 +6033,13 @@
     },
     {
       "url": "./css/reader-sections.css",
-      "sha256": "3bbb179a09d869dff32dd61b4656ea29452ea81d3ac218ca6490ec0a2d394c54",
+      "sha256": "bf375185e7c950a0ec94d0afc6ecbb3e4a32d39f5d6413717b412f7c9cb36d7a",
       "bytes": 9774
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "a1ef35c1bb4b7f0db69e789f325824595dc7835f45ea549ac911d74fbccde69f",
-      "bytes": 40008
+      "sha256": "892f95d43bc8c0c94aca371574ad46eedeabc3fa5b33bb8e41b4c9eb50081018",
+      "bytes": 40113
     },
     {
       "url": "./css/reading-companion.css",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "6ba4905719627865e049d5864c54a189c5044ee6f290b23115804d429f86fa34",
-      "bytes": 100672
+      "sha256": "547ffc42bd26cd2b4fcb59b6fd08f2ae83a36c6f621cd0a557ce190fbaaaced9",
+      "bytes": 101249
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -6508,7 +6508,7 @@
     },
     {
       "url": "./data/drug-details/a.json",
-      "sha256": "f5182f02bf13725cd2850edffe3a6a68afff3e0dd1168f4db31024c0e0dff004",
+      "sha256": "c8ab46519864467a06602879a84acbf2f778c40a4b5f5b4ba88da4bdb72ad9c2",
       "bytes": 627036
     },
     {
@@ -6528,7 +6528,7 @@
     },
     {
       "url": "./data/drug-details/e.json",
-      "sha256": "12eabf8f0200421b94381695fdb3c402ea1d0305e0adc857ad49fc928359a5b0",
+      "sha256": "7be274b13b79a19c162b75549ae8e895d0907d97d8db3b308f604b176668181e",
       "bytes": 510946
     },
     {
@@ -6553,8 +6553,8 @@
     },
     {
       "url": "./data/highlight-aliases.json",
-      "sha256": "ff9de26123c14b0face4bbb8c743b6e50d751ee6f0844dff41c1046596190908",
-      "bytes": 2518883
+      "sha256": "dd8bfcded9544052723754329a4f9aaea77a3081ef0aca22e5866d14d7d2740f",
+      "bytes": 2520750
     },
     {
       "url": "./data/home-question-summary.json",
@@ -9403,8 +9403,8 @@
     },
     {
       "url": "./data/memory-aids.json",
-      "sha256": "82c2e6d576aa28687a79efe7442777d613a00182aa3c4d00a8474f262fb88ec3",
-      "bytes": 2819514
+      "sha256": "1d1dda214e3a522f790517e123b80102e2576b5cf867e751a67eb560be1a7fc6",
+      "bytes": 2819578
     },
     {
       "url": "./data/memory-aids/100s.json",
@@ -9518,8 +9518,8 @@
     },
     {
       "url": "./data/memory-aids/22s.json",
-      "sha256": "bd62988a116643fcf55837ebdf5b496018ec3bc6f1739cc1edfdc6a48355d815",
-      "bytes": 32455
+      "sha256": "0a271164ddabe9a4c4d52ae09c939dc85455f88e2f70f02f973fcd6caacbf02a",
+      "bytes": 32519
     },
     {
       "url": "./data/memory-aids/23s.json",
@@ -10063,8 +10063,8 @@
     },
     {
       "url": "./data/reader-references/22.json",
-      "sha256": "e7db30b3e7a03f88a9ad697327bda2ef3df067f4898af729a5cd065d2d2a098c",
-      "bytes": 68313
+      "sha256": "5ea1b426210c4dcc93ea09b9f96cad0f43ca7d509a1657089dad90a5ce505d68",
+      "bytes": 68914
     },
     {
       "url": "./data/reader-references/23.json",
@@ -10183,8 +10183,8 @@
     },
     {
       "url": "./data/reader-references/44.json",
-      "sha256": "ed625e8ff920b892e6b1c1f2bcd7102181f395fe3181cbe9034103debcc83c81",
-      "bytes": 63622
+      "sha256": "c911c8631bb9089d80c7139c540dbf4b004cf6f67885da81882174b22e186c18",
+      "bytes": 64456
     },
     {
       "url": "./data/reader-references/45.json",
@@ -10493,8 +10493,8 @@
     },
     {
       "url": "./data/search-index.json",
-      "sha256": "243db183044290039650f8b67dc6a808c972a453fe9190822ef12ec095e1277a",
-      "bytes": 10358815
+      "sha256": "3ec0ea57647ef247c996cb15328e5d148bc116ee5e7eae6bfc152e54a815f2d7",
+      "bytes": 10358900
     },
     {
       "url": "./data/verification-registry.json",
@@ -10513,8 +10513,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "96104df7202a2bf9cca11c2a12920146b51a7f7a0d3c8c0ee9cab6d487ed7b33",
-      "bytes": 542916
+      "sha256": "511ecdcd429b348a3ca7845b81503aaff5a327940003bcad215c8acd227165c8",
+      "bytes": 543109
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10533,13 +10533,13 @@
     },
     {
       "url": "./js/cram.js",
-      "sha256": "db34cc2b33797a80a057e7c0b5c1ea171cbf4c049c987be920f6d734427f7517",
-      "bytes": 17042
+      "sha256": "381f4b040ea398309653c150b843b1988fa6dac2dbfd94d52ed107459bb30a30",
+      "bytes": 17241
     },
     {
       "url": "./js/drug-index.js",
-      "sha256": "d5eedfd0a4bafa19d18b042b9975d5260ef6aa02ef7dcb95e0e358b135c7c24d",
-      "bytes": 28112
+      "sha256": "4e35512bb8c86b9f63134352594f1be93464b02694b3dd4543ad72543e990adf",
+      "bytes": 28101
     },
     {
       "url": "./js/exam-evidence.js",
@@ -10608,12 +10608,12 @@
     },
     {
       "url": "./js/reader-sections.js",
-      "sha256": "3c79b9e0fec98aab37d47ef24a81ca54fde2a75f3da97d583320f1e0ee8dc8a9",
-      "bytes": 38306
+      "sha256": "8d56e4d401428edc99de96ab8a5e5843fbfac025591b829541bce47bd98bb9e4",
+      "bytes": 38317
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "3f654e8d60ea31f810676d79fc0849a127d2abfabd954ac2848e5c3be151708c",
+      "sha256": "59e2a6b7a666842091143d13b893abf0c3084db3648bd0b1d3db0ac4ffd202c2",
       "bytes": 12055
     },
     {
