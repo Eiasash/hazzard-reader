@@ -710,7 +710,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
 </ul><ul class="rows practice-routes practice-stats"><li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
 </section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+<div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -6000,14 +6000,17 @@ async function exportBackup(send,confirmed=false){
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
     notebook.storage[LAST_BACKUP_KEY]=String(at);
-    const name='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID()+'.json';
-    const file=new File([JSON.stringify(notebook,null,2)],name,{type:'application/json'});
+    const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
+    const json=new Blob([JSON.stringify(notebook,null,2)]);
     let shareOpened=false;
     if(send&&navigator.share){
-      try{if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file]});shareOpened=true}}
+      // Android Chrome accepts plain text attachments; the notebook payload is still JSON.
+      const payload={files:[new File([json],stem+'.txt',{type:'text/plain'})]};
+      try{if(navigator.canShare?.(payload)){await navigator.share(payload);shareOpened=true}}
       catch(error){if(error.name==='AbortError'){notebookStatus('Sharing canceled.');return}}
     }
-    if(!shareOpened)downloadBackup(file);
+    const name=stem+(shareOpened?'.txt':'.json');
+    if(!shareOpened)downloadBackup(new File([json],name,{type:'application/json'}));
     if(!send){
       try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch{}
       refreshBackupStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.');return;
@@ -6119,8 +6122,9 @@ addEventListener('drop',event=>{
   if(!draggingFiles(event))return;
   event.preventDefault();hideDropHint();
   const files=event.dataTransfer.files;
-  if(files.length!==1||!(/\.json$/i.test(files[0].name)||files[0].type==='application/json')){
-    notebookStatus('Drop one Hazzard notebook JSON file.');return;
+  const file=files[0];
+  if(files.length!==1||!(/\.(?:json|txt)$/i.test(file.name)||file.type==='application/json'||file.type==='text/plain')){
+    notebookStatus('Drop one Hazzard notebook backup (.json or .txt).');return;
   }
   if($('#restoreNotebook').disabled){notebookStatus('A restore is already in progress. Drop the file again when it finishes.');return}
   const picker=$('#notebookBackupFile');
