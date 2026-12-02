@@ -220,18 +220,46 @@ self.addEventListener('message', event => {
     event.source?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete });
   })());
 });
+const BACKUP_INBOX = 'hazzard-backup-inbox';
+async function receiveBackup(request) {
+  const scope = self.registration.scope;
+  const reader = new URL('./?tab=settings&panel=backup', scope);
+  try {
+    const files = (await request.formData()).getAll('backup');
+    const file = files[0];
+    if (files.length !== 1 || !(file instanceof File) || !(/\.json$/i.test(file.name) || file.type === 'application/json')) {
+      throw Error('Expected a JSON backup');
+    }
+    const id = crypto.randomUUID();
+    const cache = await caches.open(BACKUP_INBOX);
+    await cache.put(new URL('./receive-backup/' + id, scope), new Response(file));
+    reader.searchParams.set('receivedBackup', id);
+  } catch {
+    reader.searchParams.set('receivedBackup', 'failed');
+  }
+  return Response.redirect(reader.href, 303);
+}
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
     if ((await cache.match(READY_URL))?.ok) await offlineStatus();
     const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k.startsWith('hazzard-') && k !== SHELL_CACHE).map(k => caches.delete(k)));
+    await Promise.all(keys.filter(k => k.startsWith('hazzard-') && k !== SHELL_CACHE && k !== BACKUP_INBOX).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
 self.addEventListener('fetch', event => {
   const req = event.request;
   const lookup=new URL(req.url);
+  if (req.method === 'POST' && lookup.href === new URL('./receive-backup', self.registration.scope).href) {
+    const origin=req.headers.get('Origin');
+    if ((origin && origin !== 'null' && origin !== lookup.origin) || req.headers.get('Sec-Fetch-Site') === 'cross-site') {
+      event.respondWith(new Response('Open the backup from your device.', {status:403}));
+      return;
+    }
+    event.respondWith(receiveBackup(req));
+    return;
+  }
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;

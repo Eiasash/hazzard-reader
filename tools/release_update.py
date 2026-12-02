@@ -24,6 +24,7 @@ BOOKKEEPING = {
     "hazzard-mcq-view-v1",
     "hazzard-debug-log-v1",
     "hazzard-last-backup-v1",
+    "hazzard-backup-sent-v1",
     "hazzard-whats-new-seen-v1",
     "hazzard-mcq-id-aliases-v53-r1",
 }
