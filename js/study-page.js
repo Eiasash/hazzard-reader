@@ -276,21 +276,27 @@ window.HazzardStudyPage = (() => {
       }
     }
   }
-  // Israel/Hebrew sections form one block at the end of every Study page. Moved at
-  // display time, after highlight units were registered in source order, so saved
-  // marks keep their ids and the chapter files keep their sentences.
+  // Israel/Hebrew sections form one block at the end of every Study page, followed by
+  // any self-test sections. Moved at display time, after highlight units were registered
+  // in source order, so saved marks keep their ids and the chapter files keep their sentences.
   const TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
   const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,'+TRAILING;
+  const SELF_TEST_TITLES=new Set(['test yourself','past exam questions','recall drill','recall','exam questions','past-paper questions on this chapter']);
   function israelHeading(el){
     if(el.matches('details.study-group[data-study-group="israel"]'))return true;
     if(!el.matches('h2'))return false;
     const text=sourceText(el),he=(text.match(/[א-ת]/g)||[]).length,en=(text.match(/[A-Za-z]/g)||[]).length;
     return family(text)==='israel'||/^israel/i.test(text)||he>en;
   }
-  function moveIsraelLast(copy){
+  function selfTestHeading(el){
+    if(el.matches('details.study-test'))return true;
+    const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
+    return !!h&&SELF_TEST_TITLES.has(sourceText(h).toLowerCase());
+  }
+  function moveSectionsLast(copy,match){
     const kids=[...copy.children],sections=[];
     for(let i=0;i<kids.length;i++){
-      if(!israelHeading(kids[i]))continue;
+      if(!match(kids[i]))continue;
       const section=[kids[i]];
       if(kids[i].matches('h2'))while(i+1<kids.length&&!kids[i+1].matches(SECTION_END))section.push(kids[++i]);
       sections.push(section);
@@ -302,6 +308,10 @@ window.HazzardStudyPage = (() => {
     const lastContent=kids.findLast(el=>!inSection.has(el)&&!el.matches(TRAILING));
     if(!lastContent||sections[0][0].compareDocumentPosition(lastContent)&Node.DOCUMENT_POSITION_PRECEDING)return;
     for(const el of sections.flat().flatMap(withSpace))anchor?anchor.before(el):copy.append(el);
+  }
+  function moveIsraelLast(copy){
+    moveSectionsLast(copy,israelHeading);
+    moveSectionsLast(copy,selfTestHeading);
   }
   // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
   function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}
