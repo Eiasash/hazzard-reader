@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v395",
+      "date": "2026-12-02",
+      "changes": [
+        "Erase: choose Erase in the highlight style and drag to clear every highlight in a stretch."
+      ]
+    },
+    {
       "version": "v394",
       "date": "2026-12-02",
       "changes": [
