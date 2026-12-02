@@ -459,38 +459,40 @@ function wrapInlineCitations(root,opts={}){
   const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
   const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button]):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
+  const nestedBlockSel='p,li,td,th,dd,dt,blockquote,figcaption,details,ul,ol,table,.note';
+  const hasDirectContent=el=>[...el.childNodes].some(n=>n.nodeType===3?n.data.trim():n.nodeType===1&&!n.matches(nestedBlockSel+',script,style,cite,'+skipBlock));
   const blocks=[];
-  if(root.nodeType===1&&root.matches?.(blockSel)&&!root.closest(skipBlock))blocks.push(root);
+  if(root.nodeType===1&&root.matches?.(blockSel)&&!root.closest(skipBlock)&&(!root.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(root)))blocks.push(root);
   if(root.querySelectorAll){
     for(const el of root.querySelectorAll(blockSel)){
-      if(!el.closest(skipBlock)&&!el.querySelector('p,li,td,th,dd,dt,blockquote,figcaption'))blocks.push(el);
+      if(!el.closest(skipBlock)&&(!el.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(el)))blocks.push(el);
     }
   }
   for(const block of blocks){
+    const inNested=node=>{const anc=node.parentElement?.closest(nestedBlockSel);return !!(anc&&anc!==block&&block.contains(anc));};
     const plain=!!opts.plain&&block.matches(opts.plain);
-    const links=[...block.querySelectorAll('a[href]')].filter(isInlineLink);
+    const links=[...block.querySelectorAll('a[href]')].filter(a=>isInlineLink(a)&&!inNested(a));
     if(!links.length&&!plain)continue;
     const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
     const segs=[];let full='';
     while(walker.nextNode()){
       const n=walker.currentNode;
-      if(n.parentElement?.closest('.inline-cite-group,script,style,cite,'+skipBlock))continue;
+      if(inNested(n)||n.parentElement?.closest('.inline-cite-group,script,style,cite,'+skipBlock))continue;
       segs.push({node:n,start:full.length,end:full.length+n.data.length});
       full+=n.data;
     }
-    if(!full.includes('(')||!full.includes(')'))continue;
+    if(!(full.includes('(')&&full.includes(')'))&&!(full.includes('[')&&full.includes(']')))continue;
     const locate=pos=>{
       for(const s of segs){if(pos>=s.start&&pos<s.end)return [s.node,pos-s.start];}
       return null;
     };
-    // Collect balanced (...) pairs inside this block (innermost-first so nested citations wrap cleanly).
-    const pairs=[];const stack=[];
+    // Collect balanced (...) and [...] pairs inside this block (innermost-first so nested citations wrap cleanly).
+    const pairs=[];const pStack=[],bStack=[];
     for(let i=0;i<full.length;i++){
-      if(full[i]==='(')stack.push(i);
-      else if(full[i]===')'&&stack.length){
-        const open=stack.pop();
-        pairs.push([open,i]);
-      }
+      if(full[i]==='(')pStack.push(i);
+      else if(full[i]===')'&&pStack.length)pairs.push([pStack.pop(),i]);
+      else if(full[i]==='[')bStack.push(i);
+      else if(full[i]===']'&&bStack.length)pairs.push([bStack.pop(),i]);
     }
     pairs.sort((a,b)=>b[0]-a[0]);
     for(const [open,close] of pairs){

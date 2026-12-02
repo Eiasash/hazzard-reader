@@ -30,7 +30,7 @@ Two core distinguishing features of geriatric depression: **anhedonia** and **ho
 
 Emotional distress after a loss of social role can present with mild symptoms (e.g., PHQ-9 of 5), preserved capacity to enjoy family and social activities, no suicidality, and a preference against medication; such subsyndromal presentations favor nonpharmacologic support, valued activities, and planned follow-up rather than reflexively prescribing an antidepressant. Distress deserves help even when it falls below a major episode. In dementia, combine a careful review of medical contributors with caregiver support and behavioral interventions. Complex depression with cognitive impairment is a reason to involve geriatric mental health expertise (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1014">1014</a>–<a href="?chapter=65#p1015">1015</a>, <a href="?chapter=65#p1018">1018</a>–<a href="?chapter=65#p1019">1019</a>).
 
-Two weeks of yearning after a spouse’s death can occur in acute grief. Ask whether self-worth and the capacity to enjoy contact are preserved or whether worthlessness, pervasive anhedonia, hopelessness or suicidal thoughts suggest an additional depressive episode. Female sex is associated with vulnerability to prolonged grief, but acute symptoms two weeks after a loss do not establish prolonged grief disorder; in adults, DSM-5-TR requires at least 12 months after the death (ch66 <a href="?chapter=66#p1024">p1024</a>; American Psychiatric Association, [Prolonged Grief Disorder](https://www.psychiatry.org/patients-families/prolonged-grief-disorder/)).
+Two weeks of yearning after a spouse’s death can occur in acute grief. Ask whether self-worth and the capacity to enjoy contact are preserved or whether worthlessness, pervasive anhedonia, hopelessness or suicidal thoughts suggest an additional depressive episode. Female sex is associated with vulnerability to prolonged grief, but acute symptoms two weeks after a loss do not establish prolonged grief disorder; in adults, the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) requires at least 12 months after the death (ch66 <a href="?chapter=66#p1024">p1024</a>; American Psychiatric Association, [Prolonged Grief Disorder](https://www.psychiatry.org/patients-families/prolonged-grief-disorder/)).
 
 About **5%** of older adults meet criteria for major depression, a lower prevalence than in younger age groups, and new-onset depression peaks in middle age. Among older adults, advancing age brings a similar likelihood of becoming depressed but a **higher likelihood of remaining depressed** (<a href="?chapter=65#p1007">p1007</a>).
 
@@ -68,7 +68,7 @@ In some nursing home populations, **almost half** of residents are prescribed an
 
 ## Drug effects and discontinuation
 
-Match the adverse effect to the agent. Paroxetine carries strong anticholinergic burden (2023 AGS [American Geriatrics Society] Beers Criteria: avoid) and increases delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement. Citalopram has less anticholinergic activity but can prolong the QT interval in a dose-related fashion (predisposing to torsades de pointes). Both citalopram and escitalopram—along with other SSRIs, SNRIs, mirtazapine, and TCAs (tricyclic antidepressants)—can cause SIADH (syndrome of inappropriate ADH secretion) or hyponatremia (monitor sodium when starting or changing doses). Combining tramadol with venlafaxine raises concern for serotonin toxicity because both enhance serotonergic signaling, and serotonin syndrome is also possible with citalopram (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>; 2023 AGS Beers Criteria, Tables 2 and 4; FDA prescribing information, citalopram and venlafaxine).
+Match the adverse effect to the agent. Paroxetine carries strong anticholinergic burden (2023 AGS [American Geriatrics Society] Beers Criteria: avoid) and increases delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement. Citalopram has less anticholinergic activity but can prolong the QT interval in a dose-related fashion (predisposing to torsades de pointes). Both citalopram and escitalopram—along with other selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), mirtazapine, and TCAs (tricyclic antidepressants)—can cause SIADH (syndrome of inappropriate ADH secretion) or hyponatremia (monitor sodium when starting or changing doses). Combining tramadol with venlafaxine raises concern for serotonin toxicity because both enhance serotonergic signaling, and serotonin syndrome is also possible with citalopram (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>; 2023 AGS Beers Criteria, Tables 2 and 4; Food and Drug Administration [FDA] prescribing information, citalopram and venlafaxine).
 
 Ask what will happen if the drug helps, and when it should be reviewed if it does not. Repeated episodes or clear recurrence following prior discontinuation favor longer treatment. Review benefit, falls, hyponatremia and other adverse effects even after years of stability. Taper in steps when discontinuation is appropriate and assess symptoms as the dose falls. Vivid dreams, insomnia, vertigo, gastrointestinal upset or sensory disturbances emerging after a reduction suggest withdrawal. Compare their timing and character with the previous depressive episode before deciding to restart long-term therapy (<a href="?chapter=65#p1015">p1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
@@ -78,9 +78,9 @@ Hazzard gives **2–4 weeks** as a rough taper for most SSRIs, SNRIs and mirtaza
 
 Hazzard states that **fluoxetine does not require tapering** because of its long half-life. If withdrawal symptoms occur despite a long taper of an antidepressant, the chapter suggests considering **a single 20 mg dose of fluoxetine** (<a href="?chapter=65#p1016">p1016</a>).
 
-> <span id="current-practice-2" data-reader-metadata="navigation"></span>**Current practice: Individualized antidepressant taper.** Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. [NICE NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
+> <span id="current-practice-2" data-reader-metadata="navigation"></span>**Current practice: Individualized antidepressant taper.** Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. [National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
 
-Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">pp. 1015</a>–<a href="?chapter=65#p1016">1016</a>).
+Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">pp1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
 **Pitfall.** Fluoxetine is the one antidepressant that breaks the "always taper slowly" rule (<a href="?chapter=65#p1016">p1016</a>).
 
@@ -176,7 +176,7 @@ Depression that is medically complex, accompanied by cognitive impairment, or ma
 
 <details class="study-self-check" data-check-key="65s:recall-5"><summary>What three screening-tool thresholds trigger the suicide/safety risk factor checklist?</summary>
 
-A PHQ (Patient Health Questionnaire) Question 9 score of **1 or higher**, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of **3 or higher**, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of **1 or higher** triggers the checklist (<a href="?chapter=65#p1013">p1013</a>).
+A PHQ (Patient Health Questionnaire) Question 9 score of <strong>1 or higher</strong>, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of <strong>3 or higher</strong>, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of <strong>1 or higher</strong> triggers the checklist (<a href="?chapter=65#p1013">p1013</a>).
 
 </details>
 
@@ -198,7 +198,7 @@ A PHQ (Patient Health Questionnaire) Question 9 score of **1 or higher**, a MADR
 
 <details class="study-self-check" data-check-key="65s:recall-9"><summary>What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?</summary>
 
-The average initial course in Hazzard is **3–6 treatments per week for 2–4 weeks**. Short-term memory loss almost always resolves within a few weeks after the course ends (<a href="?chapter=65#p1014">p1014</a>).
+The average initial course in Hazzard is <strong>3–6 treatments per week for 2–4 weeks</strong>. Short-term memory loss almost always resolves within a few weeks after the course ends (<a href="?chapter=65#p1014">p1014</a>).
 > [Current practice note](#current-practice-1)
 
 </details>
@@ -207,7 +207,7 @@ The average initial course in Hazzard is **3–6 treatments per week for 2–4 w
 
 <details class="study-self-check" data-check-key="65s:recall-13"><summary>How should antidepressant tapering be individualized, and how does fluoxetine&#x27;s long half-life affect dose reduction?</summary>
 
-Hazzard gives **2–4 weeks** for most SSRIs, SNRIs and mirtazapine and **several months** for tricyclics. It states that **fluoxetine does not require tapering**. For withdrawal symptoms despite a long taper, the chapter suggests considering **one dose of fluoxetine 20 mg** (<a href="?chapter=65#p1016">p1016</a>).
+Hazzard gives <strong>2–4 weeks</strong> for most SSRIs, SNRIs and mirtazapine and <strong>several months</strong> for tricyclics. It states that <strong>fluoxetine does not require tapering</strong>. For withdrawal symptoms despite a long taper, the chapter suggests considering <strong>one dose of fluoxetine 20 mg</strong> (<a href="?chapter=65#p1016">p1016</a>).
 > [Current practice note](#current-practice-2)
 
 </details>

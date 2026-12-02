@@ -5,10 +5,10 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 ## Definition & Epidemiology
 - Clinically, pneumonia is defined by symptoms (fever, chills, cough, pleuritic chest pain), physical signs (hyperthermia or hypothermia, elevated respiratory rate, dullness, crackles, wheezing, or pleural rub), and an opacity on chest radiograph; research definitions typically require at least **2** symptoms, at least **1** physical sign, and a new opacity not explained by other conditions (p1679).
 - Estimated overall incidence is **2 to 10 cases per 1,000 inhabitants per year**; among adults older than **65 years**, European and US registries report **25 to 40 cases per 1,000 per year** with **7% to 35%** mortality (p1680).
-- In the United States, pneumonia accounts for **more than 4 million** annual outpatient visits and **more than 1 million** hospitalizations per year (**600,000** in adults older than **65 years**). Between **10% and 20%** of hospitalized patients require ICU care, mean length of stay is **5 days**, and overall 30-day mortality is **23%** (p1680).
-- Mortality is **1% to 2%** in young patients without comorbidity compared with **25% to 50%** in older adults with severe comorbidity, and 30-day mortality is **3 times higher** in adults older than **85 years** than in those aged **65 to 74 years**. Pneumonia has **more than 50,000** US deaths attributed to it annually (**85%** in adults older than **65 years**), has a 30-day readmission rate of about **20%**, and costs **more than $17 billion** per year in the United States (**80%** driven by hospitalization) (p1680).
+- In the United States, pneumonia accounts for **more than 4 million** annual outpatient visits and **more than 1 million** hospitalizations per year (**600,000** in adults older than **65 years**). Between **10% and 20%** of hospitalized patients require intensive care unit (ICU) care, mean length of stay is **5 days**, and overall 30-day mortality is **23%** (p1680).
+- Mortality is **1% to 2%** in young patients without comorbidity compared with **25% to 50%** in older adults with severe comorbidity, and 30-day mortality is **3 times higher** in adults older than **85 years** than in those aged **65 to 74 years**. Pneumonia has **more than 50,000** US deaths attributed to it annually (**85%** in adults older than **65 years**), and has a 30-day readmission rate of about **20%** (p1680).
 - Pneumonia risk is higher in males, and in both sexes increases dramatically with age (p1680).
-- Host risk factors: indwelling devices (nasogastric tube, urinary catheter), comorbidity (COPD, diabetes, cancers, liver disease, heart disease, renal disease), tobacco use, malnutrition, splenectomy and age extremes; in older adults also swallowing disorders, use of sedatives, disability and baseline functional status (p1680).
+- Host risk factors: indwelling devices (nasogastric tube, urinary catheter), comorbidity (chronic obstructive pulmonary disease [COPD], diabetes, cancers, liver disease, heart disease, renal disease), tobacco use, malnutrition, splenectomy and age extremes; in older adults also swallowing disorders, use of sedatives, disability and baseline functional status (p1680).
 - Vaccination and the use of angiotensin-converting enzyme inhibitors (which may protect by stimulating cough mechanisms) are protective factors (p1680).
 - A systematic review showed microaspiration risk factors include male gender, dementia, lung disease (COPD), and certain drugs (antipsychotics, proton pump inhibitors); angiotensin-converting enzyme inhibitor use was protective (p1680).
 
@@ -27,9 +27,9 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - The Shorr multidrug-resistant microorganism (MDRO) risk score assigns **4 points** for recent hospitalization, **3 points** for admission from long-term care, **2 points** for hemodialysis, and **1 point** for critical illness; a score of **0** carries an **84%** negative predictive value for MDRO (p1682).
 - In one study, clinical signs of severe pneumonia plus two risk factors (immunosuppression, hospitalization in the prior **90 days**, Barthel index **below 50**, or antibiotics in the prior **6 months**) were associated with a higher MDRO frequency (**27%** compared with **2%**). Under the Ewig and Brito-Niederman approach, having **2 or more** multidrug-resistance factors (severe pneumonia, hospitalization in the prior **90 days**, nursing home residence, severe baseline functional dependence, immunosuppression, or antibiotics in the prior **6 months**) warrants empiric MDRO coverage (p1682).
 - In one study of hospitalized pneumonia patients, **20%** of US and **35%** of European *Klebsiella* spp isolates were ESBL (extended-spectrum β-lactamase)-producing (p1683).
-- *Pseudomonas* is uncommon in older adults overall (**1% to 2%**), but should be suspected in severe COPD (FEV1 **below 35%** predicted in Table 105-2, p1682, and p1683 text; Figure 105-1 on p1684 prints FEV1 **below 30%**), multiple prior antibiotic courses, ICU admission, bronchiectasis, or prior colonization (p1683).
+- *Pseudomonas* is uncommon in older adults overall (**1% to 2%**), but should be suspected in severe COPD (forced expiratory volume in 1 second [FEV1] **below 35%** predicted in Table 105-2, p1682, and p1683 text; Figure 105-1 on p1684 prints FEV1 **below 30%**), multiple prior antibiotic courses, ICU admission, bronchiectasis, or prior colonization (p1683).
 - Table 105-2 (p1682) summarizes risk factors for less-common pathogens. **ESBL-producing Enterobacteriaceae** associate with prior antibiotics, hemodialysis, a long-term indwelling urinary catheter, long-stay-center residence, recent hospitalization, diabetes, or recurrent urinary tract infections. **Aspiration-prone Enterobacteriaceae and anaerobes** associate with functional impairment, dysphagia, gastroesophageal reflux disease, a history of vomiting, cerebrovascular disease, dementia, periodontal disease, or poor oral hygiene. **MRSA** associates with wound or pressure-ulcer care, severe illness combined with recent hospitalization, prior intravenous antibiotics, and institutionalization, prior colonization, or superinfection during an influenza epidemic.
-- Table 105-3 (p1683) links specific exposures to pathogens: contact with birds, fowl, or farm animals with *Chlamydophila psittaci*; rabbit contact with *Coxiella burnetii*; bat contact or endemic residence with *Histoplasma capsulatum*; air-conditioning or cooling-tower exposure with *Legionella pneumophila*; travel to Southeast Asia with *Burkholderia pseudomallei* and avian influenza; alcohol intoxication with *Streptococcus pneumoniae*, *Klebsiella pneumoniae*, anaerobes, and *Staphylococcus aureus*; prison residence with *S pneumoniae* and *Mycobacterium tuberculosis*; and advanced HIV with *S pneumoniae*, *Haemophilus influenzae*, *Pneumocystis jiroveci*, and *M tuberculosis*.
+- Table 105-3 (p1683) links specific exposures to pathogens: contact with birds, fowl, or farm animals with *Chlamydophila psittaci*; rabbit contact with *Coxiella burnetii*; bat contact or endemic residence with *Histoplasma capsulatum*; air-conditioning or cooling-tower exposure with *Legionella pneumophila*; travel to Southeast Asia with *Burkholderia pseudomallei* and avian influenza; alcohol intoxication with *Streptococcus pneumoniae*, *Klebsiella pneumoniae*, anaerobes, and *Staphylococcus aureus*; prison residence with *S pneumoniae* and *Mycobacterium tuberculosis*; and advanced human immunodeficiency virus (HIV) with *S pneumoniae*, *Haemophilus influenzae*, *Pneumocystis jiroveci*, and *M tuberculosis*.
 
 > Current practice (not the book): Table 105-3 prints the farm-animal and rabbit associations [sic]. In the CAP guideline’s exposure table, birds suggest psittacosis, contact with farm animals or parturient cats suggests Q fever (Coxiella burnetii), and rabbit exposure suggests tularemia (Francisella tularensis). [IDSA/ATS CAP guideline, Table 8, 2007](https://doi.org/10.1086/511159).
 - On the Shorr MRSA prediction score, a total score of **1 or less** indicates low risk (p1683).
@@ -43,12 +43,12 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - The pneumococcal urinary antigen test has an estimated sensitivity **above 60%** and specificity **above 90%** in adult patients, and remains positive **until 3 months** after resolution, limiting its usefulness for assessing relapse or treatment response (p1685).
 - The *Legionella* urinary antigen test detects only serogroup I, with sensitivity **above 90%** for that serogroup (p1685).
 - Hospital admission criteria are a **Pneumonia Severity Index (PSI) class of III or higher** or a **CURB-65 score of 2 or higher**; a short-stay unit is a safe, cost-effective alternative for patients with a CURB-65 score of **2** or PSI class **III** (p1687).
-- CURB-65 (Table 105-4, p1686) assigns **1 point** each for confusion, serum urea **above 44 mg/dL** (BUN **above 20 mg/dL**), respiratory rate **30 breaths/min or higher**, systolic blood pressure **below 90 mm Hg** or diastolic blood pressure **60 mm Hg or lower**, and age **65 years or older**. Associated mortality is **0.7% to 2.1%** for scores **0 to 1** (possible outpatient care), **9.2%** for score **2** (consider hospital treatment), **15%** for score **3** (admit), and **above 40%** for scores **4 to 5** (admit and consider ICU).
-- The Severity of Community-Acquired Pneumonia (SCAP) score (Table 105-5, p1686) uses two major criteria—arterial pH **below 7.30** (**13 points**) and systolic blood pressure **below 90 mm Hg** (**11 points**)—and six minor criteria: confusion (**5 points**), BUN **above 30 mg/dL** (**5 points**), respiratory rate **above 30 breaths/min** (**9 points**), multilobar or bilateral chest radiograph (**5 points**), PaO2 **below 54 mm Hg** or PaO2/FiO2 **below 250** (**6 points**), and age **80 years or older** (**5 points**). Risk strata are low (**0 to 1**, below **10 points**), intermediate (**2**, **10 to 19 points**), and high (**3 to 4**, **above 20 points** [sic]; the printed footnote leaves exactly 20 unassigned).
-- The SMART-COP score (Table 105-6, p1687) assigns **2 points** for systolic blood pressure **below 90 mm Hg**, **1 point** for multilobar involvement, **1 point** for serum albumin **below 3.5 g/dL**, **1 point** for age-adjusted tachypnea (**25 breaths/min or higher** under age **50**, or **30 breaths/min or higher** at age **50 or older**), **1 point** for heart rate **125 beats/min or higher**, **1 point** for confusion, **2 points** for age-adjusted hypoxemia (under age **50**: PaO2 **below 70 mm Hg**, SpO2 **93% or lower**, or PaO2/FiO2 **below 333**; at age **50 or older**: PaO2 **below 60 mm Hg**, SpO2 **90% or lower**, or PaO2/FiO2 **below 250**), and **2 points** for arterial pH **below 7.35**. Risk of needing vasopressor or intensive respiratory support is low (**0 to 2**), moderate (**3 to 4**), high (**5 to 6**), and very high (**7 or higher**) [sic, printed age boundary].
+- CURB-65 (Table 105-4, p1686) assigns **1 point** each for confusion, serum urea **above 44 mg/dL** (blood urea nitrogen [BUN] **above 20 mg/dL**), respiratory rate **30 breaths/min or higher**, systolic blood pressure **below 90 mm Hg** or diastolic blood pressure **60 mm Hg or lower**, and age **65 years or older**. Associated mortality is **0.7% to 2.1%** for scores **0 to 1** (possible outpatient care), **9.2%** for score **2** (consider hospital treatment), **15%** for score **3** (admit), and **above 40%** for scores **4 to 5** (admit and consider ICU).
+- The Severity of Community-Acquired Pneumonia (SCAP) score (Table 105-5, p1686) uses two major criteria—arterial pH **below 7.30** (**13 points**) and systolic blood pressure **below 90 mm Hg** (**11 points**)—and six minor criteria: confusion (**5 points**), BUN **above 30 mg/dL** (**5 points**), respiratory rate **above 30 breaths/min** (**9 points**), multilobar or bilateral chest radiograph (**5 points**), partial pressure of arterial oxygen (PaO2) **below 54 mm Hg** or PaO2/fraction of inspired oxygen (FiO2) **below 250** (**6 points**), and age **80 years or older** (**5 points**). Risk strata are low (**0 to 1**, below **10 points**), intermediate (**2**, **10 to 19 points**), and high (**3 to 4**, **above 20 points** [sic]; the printed footnote leaves exactly 20 unassigned).
+- The SMART-COP score (Table 105-6, p1687) assigns **2 points** for systolic blood pressure **below 90 mm Hg**, **1 point** for multilobar involvement, **1 point** for serum albumin **below 3.5 g/dL**, **1 point** for age-adjusted tachypnea (**25 breaths/min or higher** under age **50**, or **30 breaths/min or higher** at age **50 or older**), **1 point** for heart rate **125 beats/min or higher**, **1 point** for confusion, **2 points** for age-adjusted hypoxemia (under age **50**: PaO2 **below 70 mm Hg**, oxygen saturation (SpO2) **93% or lower**, or PaO2/FiO2 **below 333**; at age **50 or older**: PaO2 **below 60 mm Hg**, SpO2 **90% or lower**, or PaO2/FiO2 **below 250**), and **2 points** for arterial pH **below 7.35**. Risk of needing vasopressor or intensive respiratory support is low (**0 to 2**), moderate (**3 to 4**), high (**5 to 6**), and very high (**7 or higher**) [sic, printed age boundary].
 
   > Current practice (not the book): The original SMART-COP rule places a patient aged exactly 50 in the younger group. [Charles et al., 2008, SMART-COP](https://doi.org/10.1086/589754).
-- Discharge readiness requires heart rate **below 100 beats/min**, respiratory rate **below 24 breaths/min**, axillary temperature **below 37.2°C (below 98.96°F)**, systolic blood pressure **above 90 mm Hg**, oxygen saturation **above 90%**, baseline mental status, and oral intake tolerance. Most patients stabilize by hospital day **3 to 4**, or up to **7 days** if frail (p1687).
+- Discharge readiness requires heart rate **below 100 beats/min**, respiratory rate **below 24 breaths/min**, axillary temperature **below 37.2 °C**, systolic blood pressure **above 90 mm Hg**, oxygen saturation **above 90%**, baseline mental status, and oral intake tolerance. Most patients stabilize by hospital day **3 to 4**, or up to **7 days** if frail (p1687).
 
 ## Management Framework & Treatment
 - Two questions drive initial antibiotic selection: whether the patient has severe pneumonia or risk factors for unusual pathogens, and whether the patient meets criteria for frailty. If both answers are "no," use standard younger-adult regimens; if severe pneumonia or unusual-pathogen risk is present, consider broadening coverage; if mildly frail, use the same antibiotics as for independent patients alongside functional and cognitive monitoring; and if moderately to severely frail, provide broader coverage in addition to routine pathogens (pp1687–1689).
@@ -104,7 +104,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - First-line regimen exceptions (Table 105-12, p1695): give pyridoxine **10-50 mg/day** with isoniazid if alcoholic, malnourished, diabetic, or has kidney failure (peripheral neuropathy risk); Table 105-12 includes “toxicity or infection by a resistant strain” in its substitution rows [sic]. The p1696 prose limits its first-line substitutions to susceptible disease with drug intolerance.
 
 > Current practice (not the book): Manage rifampin-resistant pulmonary TB on the drug-resistant pathway with specialist input and rapid susceptibility testing. For eligible patients aged 14 years or older with fluoroquinolone-susceptible MDR/RR pulmonary TB, the guideline recommends the 6-month bedaquiline–pretomanid–linezolid–moxifloxacin regimen (BPaLM). If fluoroquinolones cannot be used because of resistance or intolerance, six months of bedaquiline–pretomanid–linezolid (BPaL) is recommended for eligible patients in this age group who have received bedaquiline and linezolid for less than one month or have never received them. [ATS/CDC/ERS/IDSA, 2025, recommendations 3–4](https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/treatment-of-drug-resistant-and-drug-susceptible-tb-2025-update/).
-- Asymptomatic AST elevation occurs in about **20%** of patients taking the standard 4-drug regimen and usually resolves spontaneously (p1696).
+- Asymptomatic aspartate aminotransferase (AST) elevation occurs in about **20%** of patients taking the standard 4-drug regimen and usually resolves spontaneously (p1696).
 - Stop hepatotoxic tuberculosis drugs if serum bilirubin reaches **3 mg/dL or higher** or transaminases exceed **5 times** the upper limit of normal (or **3 times** the upper limit of normal with hepatitis symptoms) (p1696).
 
 *Clinical pitfall: although a fluoroquinolone is an option for empiric CAP, quinolones should not be prescribed when pulmonary TB is suspected — their tuberculostatic activity can delay the TB diagnosis (p1689).*
@@ -115,7 +115,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 
 <details data-recall-key="105s:recall-2"><summary>Answer</summary>
 
-The four items are recent hospitalization (**4 points**), admission from long-term care (**3 points**), hemodialysis (**2 points**), and critical illness (**1 point**); a score of **0** carries an **84%** negative predictive value for multidrug-resistant organisms (p1682).
+The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); a score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).
 
 </details>
 
@@ -139,7 +139,7 @@ Up to 30% (more often with dehydration or neutropenia); repeat the film at 24-48
 
 <details data-recall-key="105s:recall-6"><summary>Answer</summary>
 
-Sensitivity is **above 60%** and specificity is **above 90%**, and it remains positive **until 3 months** after resolution of pneumonia (p1685).
+Sensitivity is above 60% and specificity is above 90%, and it remains positive until 3 months after resolution of pneumonia (p1685).
 
 </details>
 
@@ -147,7 +147,7 @@ Sensitivity is **above 60%** and specificity is **above 90%**, and it remains po
 
 <details data-recall-key="105s:recall-7"><summary>Answer</summary>
 
-Hospital admission criteria are **PSI class III or higher** or **CURB-65 score of 2 or higher** (p1687).
+Hospital admission criteria are PSI class III or higher or CURB-65 score of 2 or higher (p1687).
 
 </details>
 
@@ -155,7 +155,7 @@ Hospital admission criteria are **PSI class III or higher** or **CURB-65 score o
 
 <details data-recall-key="105s:recall-8"><summary>Answer</summary>
 
-Discharge criteria are heart rate **below 100 beats/min**, respiratory rate **below 24 breaths/min**, axillary temperature **below 37.2°C (below 98.96°F)**, systolic blood pressure **above 90 mm Hg**, SpO2 **above 90%**, good awareness, and oral tolerance; most patients stabilize by hospital day **3 to 4** (up to **7 days** if frail) (p1687).
+Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).
 
 </details>
 
@@ -163,7 +163,7 @@ Discharge criteria are heart rate **below 100 beats/min**, respiratory rate **be
 
 <details data-recall-key="105s:recall-9"><summary>Answer</summary>
 
-Treatment failure is defined as no clinical stability by **3 to 4 days**, or clinical deterioration, respiratory failure, or septic shock in the first **72 hours**, and carries a **fivefold** increase in mortality. However, in older patients with severe pneumonia or serious comorbidity such as severe COPD or untreated heart failure, stability may take longer without implying therapeutic failure (p1690).
+Treatment failure is defined as no clinical stability by 3 to 4 days, or clinical deterioration, respiratory failure, or septic shock in the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity such as severe COPD or untreated heart failure, stability may take longer without implying therapeutic failure (p1690).
 
 </details>
 
@@ -179,7 +179,7 @@ Treatment failure is defined as no clinical stability by **3 to 4 days**, or cli
 
 <details data-recall-key="105s:recall-12"><summary>Answer</summary>
 
-About **25%** of the world's population (**more than 1.7 billion** people) is infected; incidence peaks at ages **15 to 35 years** and again after age **65 years** (p1691).
+About 25% of the world's population (more than 1.7 billion people) is infected; incidence peaks at ages 15 to 35 years and again after age 65 years (p1691).
 
 </details>
 
@@ -187,7 +187,7 @@ About **25%** of the world's population (**more than 1.7 billion** people) is in
 
 <details data-recall-key="105s:recall-13"><summary>Answer</summary>
 
-Because older adults have increased cutaneous anergy, if the first tuberculin skin test is negative (induration **less than 10 mm**), a second test is performed at **2 weeks**; a positive result requires induration of **10 mm or more** with an increase of **6 mm or more** over the first test (p1693).
+Because older adults have increased cutaneous anergy, if the first tuberculin skin test is negative (induration less than 10 mm), a second test is performed at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).
 
 </details>
 
@@ -195,7 +195,7 @@ Because older adults have increased cutaneous anergy, if the first tuberculin sk
 
 <details data-recall-key="105s:recall-14"><summary>Answer</summary>
 
-Isoniazid hepatotoxicity occurs in up to **4% to 5%** of patients older than **65 years**, compared with **less than 1%** of patients younger than **65 years** (p1694).
+Isoniazid hepatotoxicity occurs in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).
 
 </details>
 
@@ -203,7 +203,7 @@ Isoniazid hepatotoxicity occurs in up to **4% to 5%** of patients older than **6
 
 <details data-recall-key="105s:recall-15"><summary>Answer</summary>
 
-Stop hepatotoxic tuberculosis drugs if bilirubin reaches **3 mg/dL or higher**, or if transaminases exceed **5 times** the upper limit of normal (or **3 times** the upper limit of normal with hepatitis symptoms) (p1696).
+Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696).
 
 </details>
 

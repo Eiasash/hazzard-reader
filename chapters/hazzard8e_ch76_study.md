@@ -57,7 +57,7 @@ Eplerenone does not directly slow the heart. Bisoprolol acts through beta blocka
 
 After stabilization from decompensated HFrEF, transitioning from a non–evidence-based beta blocker (such as propranolol) to an evidence-based agent (carvedilol, metoprolol succinate, or bisoprolol) addresses HFrEF outcomes. Adding an MRA such as spironolactone is also appropriate in eligible patients; Hazzard lists serum creatinine of **2.5 mg/dL or higher** or preexisting hyperkalemia as contraindications, whereas the 2022 AHA/ACC/HFSA guideline recommends an eGFR above **30 mL/min/1.73 m²** and serum potassium below **5.0 mEq/L**, with close rechecking after initiation. For nonpharmacologic care, Table 76-8 advises avoiding excess fluid intake (more than **2 L per day**, especially when serum sodium is below **130 mEq/L**) rather than severe routine fluid restriction, and regular graded exercise is recommended because excessive activity restriction accelerates deconditioning (pp1176–1179, 1181; AHA/ACC/HFSA 2022, §7.3.3).
 
-Influenza can trigger decompensation, so vaccination belongs in the management plan. The chapter notes that influenza vaccination is associated with a reduced risk of death in patients with heart failure, whereas the subsequent randomized IVVE trial (outside Hazzard) found a mortality reduction during peak influenza circulation but no significant mortality difference over the full observation period. Loop diuretics relieve breathlessness and edema without data showing a mortality benefit. Distinguish observational associations, randomized survival endpoints, and symptomatic relief when weighing therapies (pp1176, 1179–1182; IVVE, PMID 36400089).
+Influenza can trigger decompensation, so vaccination belongs in the management plan. The chapter notes that influenza vaccination is associated with a reduced risk of death in patients with heart failure, whereas the subsequent randomized IVVE trial (not from Hazzard) found a mortality reduction during peak influenza circulation but no significant mortality difference over the full observation period. Loop diuretics relieve breathlessness and edema without data showing a mortality benefit. Distinguish observational associations, randomized survival endpoints, and symptomatic relief when weighing therapies (pp1176, 1179–1182; IVVE, PMID 36400089).
 
 ## HFpEF trials and adverse effects
 
@@ -199,7 +199,7 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 
 <details data-recall-key="76s:recall-1"><summary>Answer</summary>
 
-Hazzard reported about **6.5 million** US patients and projected **over 8 million by 2030** (p1166). Both figures refer to the chapter's reporting period and forecast.
+Hazzard reported about <strong>6.5 million</strong> US patients and projected <strong>over 8 million by 2030</strong> (p1166). Both figures refer to the chapter's reporting period and forecast.
 
 </details>
 
@@ -207,7 +207,7 @@ Hazzard reported about **6.5 million** US patients and projected **over 8 millio
 
 <details data-recall-key="76s:recall-2"><summary>Answer</summary>
 
-Among 2014 primary heart failure admissions, **53%** occurred in patients aged **75 years or older**, and **25%** occurred in the **2%** of the population aged **85 years or older** (p1166).
+Among 2014 primary heart failure admissions, <strong>53%</strong> occurred in patients aged <strong>75 years or older</strong>, and <strong>25%</strong> occurred in the <strong>2%</strong> of the population aged <strong>85 years or older</strong> (p1166).
 
 </details>
 
@@ -231,7 +231,7 @@ The four principal age-related changes are (1) reduced beta-adrenergic responsiv
 
 <details data-recall-key="76s:recall-8"><summary>Answer</summary>
 
-The general range is "less than 40% to 50%," and the working cutoff adopted for the rest of the chapter is an ejection fraction **below 45%** for HFrEF and **45% or higher** for HFpEF (p1175).
+The general range is "less than 40% to 50%," and the working cutoff adopted for the rest of the chapter is an ejection fraction <strong>below 45%</strong> for HFrEF and <strong>45% or higher</strong> for HFpEF (p1175).
 
 </details>
 
@@ -239,7 +239,7 @@ The general range is "less than 40% to 50%," and the working cutoff adopted for 
 
 <details data-recall-key="76s:recall-9"><summary>Answer</summary>
 
-The three proven agents and their target doses are carvedilol **25 to 50 mg** twice daily, metoprolol succinate **100 to 200 mg** once daily, and bisoprolol **10 mg** once daily (p1179).
+The three proven agents and their target doses are carvedilol <strong>25 to 50 mg</strong> twice daily, metoprolol succinate <strong>100 to 200 mg</strong> once daily, and bisoprolol <strong>10 mg</strong> once daily (p1179).
 
 </details>
 
@@ -247,7 +247,7 @@ The three proven agents and their target doses are carvedilol **25 to 50 mg** tw
 
 <details data-recall-key="76s:recall-11"><summary>Answer</summary>
 
-Hazzard lists **serum creatinine of 2.5 mg/dL or higher** or **preexisting hyperkalemia** as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is **12.5 to 50 mg** once daily (p1181).
+Hazzard lists <strong>serum creatinine of 2.5 mg/dL or higher</strong> or <strong>preexisting hyperkalemia</strong> as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is <strong>12.5 to 50 mg</strong> once daily (p1181).
 > [Current practice note](#current-practice-1)
 
 </details>
@@ -256,7 +256,7 @@ Hazzard lists **serum creatinine of 2.5 mg/dL or higher** or **preexisting hyper
 
 <details data-recall-key="76s:recall-12"><summary>Answer</summary>
 
-The low target range is **0.5 to 0.9 ng/mL**, which subsequent DIG analyses suggest *may* be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (**34.8%** with digoxin compared with **35.1%** with placebo) (p1182–1183).
+The low target range is <strong>0.5 to 0.9 ng/mL</strong>, which subsequent DIG analyses suggest *may* be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (<strong>34.8%</strong> with digoxin compared with <strong>35.1%</strong> with placebo) (p1182–1183).
 
 </details>
 
@@ -264,7 +264,7 @@ The low target range is **0.5 to 0.9 ng/mL**, which subsequent DIG analyses sugg
 
 <details data-recall-key="76s:recall-13"><summary>Answer</summary>
 
-The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an **ejection fraction of 35% or less**, sinus rhythm, **left bundle branch block**, and a **QRS duration of 150 ms or longer**. CRT can improve function and survival in selected octogenarians, whereas an ICD reduces the risk of arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).
+The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an <strong>ejection fraction of 35% or less</strong>, sinus rhythm, <strong>left bundle branch block</strong>, and a <strong>QRS duration of 150 ms or longer</strong>. CRT can improve function and survival in selected octogenarians, whereas an ICD reduces the risk of arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).
 
 </details>
 
@@ -272,7 +272,7 @@ The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV 
 
 <details data-recall-key="76s:recall-14"><summary>Answer</summary>
 
-Empagliflozin, an **SGLT2 inhibitor**, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (**5,988** patients with ejection fraction **above 40%**, hazard ratio **0.79**, 95% confidence interval **0.69 to 0.90**). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (p1188).
+Empagliflozin, an <strong>SGLT2 inhibitor</strong>, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (<strong>5,988</strong> patients with ejection fraction <strong>above 40%</strong>, hazard ratio <strong>0.79</strong>, 95% confidence interval <strong>0.69 to 0.90</strong>). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (p1188).
 
 </details>
 
@@ -280,7 +280,7 @@ Empagliflozin, an **SGLT2 inhibitor**, reduced cardiovascular death or heart fai
 
 <details data-recall-key="76s:recall-15"><summary>Answer</summary>
 
-Five-year survival is **less than 50%** for older adults with established heart failure generally, and **fewer than 25%** of patients aged **80 years or older** hospitalized with heart failure survive more than **5 years** (p1190).
+Five-year survival is <strong>less than 50%</strong> for older adults with established heart failure generally, and <strong>fewer than 25%</strong> of patients aged <strong>80 years or older</strong> hospitalized with heart failure survive more than <strong>5 years</strong> (p1190).
 
 </details>
 

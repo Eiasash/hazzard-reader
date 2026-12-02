@@ -5,11 +5,11 @@ Study summary of Chapter 37; the book and the full chapter are the reference.
 ## High-yield clinical priorities
 
 - Treat new erectile dysfunction in men under age 70 as a sentinel sign of [occult cardiovascular disease](?chapter=37#ch37-vascular), and screen all men with newly diagnosed erectile dysfunction for [diabetes mellitus](?chapter=37#ch37-diabetes).
-- Separate normal age-related [changes in the male sexual response cycle](?chapter=37#p549) from [performance anxiety and bereavement ("widower’s syndrome")](?chapter=37#ch37-bereavement).
-- Distinguish the [relapsing-remitting course in multiple sclerosis](?chapter=37#ch37-neurologic) from [vascular and autonomic injury in renal failure and reduced cavernosal nitric oxide in hypoxemic COPD](?chapter=37#ch37-systemic).
-- Review [medication classes associated with sexual dysfunction](?chapter=37#ch37-drugs), lifestyle contributors, and reversible conditions before starting direct therapy.
-- Counsel on [PDE-5 (phosphodiesterase-5) inhibitor precautions, especially the nitrate contraindication](?chapter=37#ch37-nitrates), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
-- Connect androgen deprivation therapy to [loss of libido](?chapter=37#ch37-androgen), and confirm [symptomatic hypogonadism with at least two low morning testosterone levels](?chapter=37#ch37-diagnosis) while evaluating reversible contributors such as obesity and [suspected obstructive sleep apnea](?chapter=44#p647).
+- Separate normal age-related [response-cycle changes](?chapter=37#p549) from [performance anxiety and bereavement](?chapter=37#ch37-bereavement).
+- Distinguish [multiple sclerosis](?chapter=37#ch37-neurologic) from [renal failure and hypoxemic chronic obstructive pulmonary disease (COPD)](?chapter=37#ch37-systemic).
+- Review [contributing medication classes](?chapter=37#ch37-drugs), lifestyle contributors, and reversible conditions before starting direct therapy.
+- Counsel on [PDE-5 (phosphodiesterase-5) inhibitor precautions](?chapter=37#ch37-nitrates) (especially the nitrate contraindication), and recognize [locally administered alprostadil](?chapter=37#ch37-local) and vacuum devices as nonoral alternatives.
+- Connect androgen deprivation therapy to [loss of libido](?chapter=37#ch37-androgen), and confirm [hypogonadism with two low morning testosterone levels](?chapter=37#ch37-diagnosis) while evaluating reversible contributors such as obesity and [obstructive sleep apnea](?chapter=44#p647).
 
 ## Summary
 
@@ -27,7 +27,7 @@ An erection requires both arterial inflow and trapping of blood within the corpo
 
 **Chest discomfort changes the priority.** Diabetes, hypertension, smoking and hyperlipidemia increase both coronary and penile vascular risk. The association between new erectile dysfunction and occult cardiovascular disease is particularly strong below age 70, and Hazzard recommends appropriate screening and treatment for cardiovascular disease in men under age 70 presenting with erectile dysfunction; exertional chest discomfort prioritizes cardiac evaluation before erectile-dysfunction therapy (p. 550, Figure 37-2).
 
-> Current practice (not the book): Evaluate possible ischemia and exercise tolerance before treatment. Patients at intermediate or indeterminate cardiovascular risk need exercise stress testing before resuming sexual activity; if they cannot exercise, pharmacologic stress imaging can help reclassify their risk. [EAU (European Association of Urology), 2026, Figure 5.3, adapted from Princeton IV](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction).
+> Current practice (not the book): Evaluate possible ischemia and exercise tolerance before treatment. The European Association of Urology (EAU) advises exercise stress testing for patients at intermediate or indeterminate cardiovascular risk before resuming sexual activity; if they cannot exercise, pharmacologic stress imaging can help reclassify risk. [EAU 2026, Figure 5.3](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction).
 
 **Diabetes affects two pathways.** Autonomic neuropathy can impair initiation of the response while vascular injury limits blood supply. Age, diabetes duration, autonomic neuropathy and other diabetic complications appear to predict erectile difficulty better than the severity of hyperglycemia. Erectile difficulty is sometimes the first symptom of diabetes, so all men with newly diagnosed erectile dysfunction should be evaluated for possible diabetes (p. 550).
 
@@ -56,18 +56,18 @@ For someone who smokes or drinks heavily, the history identifies a potentially r
 - Sildenafil, vardenafil, tadalafil and avanafil have broadly similar efficacy; all require sexual stimulation (p551-552).
 - The chapter directs that sildenafil and vardenafil be taken on an **empty stomach** because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil absorption, and tadalafil has a longer duration of action (p552).
 
-> Current practice (not the book): The product labels permit sildenafil, vardenafil, tadalafil and avanafil with or without food. High-fat meals can delay absorption of some agents. Counsel about timing and prohibit concurrent nitrates. [Sildenafil US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
+> Current practice (not the book): Product labels permit sildenafil, vardenafil, tadalafil and avanafil with or without food. High-fat meals can delay absorption of some agents. Counsel about timing and prohibit concurrent nitrates. [Sildenafil label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
 
-> Current practice (not the book): Avanafil may be taken with or without food. A high-fat meal can delay peak concentration. [FDA prescribing information, 2022, §§2.2, 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202276s020lbl.pdf).
+> Current practice (not the book): Avanafil may be taken with or without food. A high-fat meal can delay peak concentration. [Avanafil label, 2022](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202276s020lbl.pdf).
 - These agents are contraindicated with nitrates; caution with alpha blockers because of hypotension. Headache, flushing and dyspepsia are common (p552).
 
-> Current practice (not the book): Alongside nitrates, guanylate cyclase stimulators such as riociguat are contraindicated with PDE-5 inhibitors because of hypotension. [Sildenafil US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
+> Current practice (not the book): Alongside nitrates, guanylate cyclase stimulators such as riociguat are contraindicated with PDE-5 inhibitors because of hypotension. [Sildenafil label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
 
-Sildenafil preserves the cyclic GMP signal generated during arousal. A nitrate increases production of that signal, so combining the two can cause profound hypotension. An alpha blocker also lowers blood pressure. Sildenafil and vardenafil may produce a transient blue tinge to vision. Tadalafil offers a longer window of activity and avanafil may act sooner (p. 552).
+Sildenafil preserves the cyclic guanosine monophosphate (cyclic GMP) signal generated during arousal. A nitrate increases production of that signal, so combining the two can cause profound hypotension. An alpha blocker also lowers blood pressure. Sildenafil and vardenafil may produce a transient blue tinge to vision. Tadalafil offers a longer window of activity and avanafil may act sooner (p. 552).
 
 - Intracavernosal therapy or urethral alprostadil are alternatives; local pain, prolonged erections or fibrosis are relevant cautions (p552).
 
-> Current practice (not the book): The manufacturer discontinued the MUSE urethral suppository in the United States in June 2024. Intracavernosal alprostadil and other erectile-dysfunction treatments have separate formulations and availability. [ASHP discontinued-drug bulletin, 2024](https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=855).
+> Current practice (not the book): The manufacturer discontinued the MUSE (Medicated Urethral System for Erection) urethral suppository in June 2024. Intracavernosal alprostadil and other erectile-dysfunction treatments have separate formulations and availability. [ASHP bulletin, 2024](https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=855).
 - Vacuum devices and prostheses offer nonoral options. Do not leave the constriction ring on beyond **30 minutes**; use care with anticoagulation (p552).
 - Prosthesis infection is an important complication; treatment choice should account for acceptability and practical use (p552).
 
@@ -125,7 +125,7 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 
 **5. Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?**
 
-<details><summary>Answer</summary><strong>Sildenafil and vardenafil</strong> must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with PDE-6 to cause a <strong>“blue haze”</strong>; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than <strong>30 minutes</strong> (p. 552).</details>
+<details><summary>Answer</summary><strong>Sildenafil and vardenafil</strong> must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with phosphodiesterase-6 (PDE-6) to cause a <strong>“blue haze”</strong>; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than <strong>30 minutes</strong> (p. 552).</details>
 
 **6. What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?**
 

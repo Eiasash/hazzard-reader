@@ -6,7 +6,7 @@ Study summary of Chapter 48; the book and the full chapter are the reference.
 
 - **A patient stops answering in front of her daughter.** Which observation raises the strongest suspicion of psychological mistreatment after a hip fracture? [June 2022 Q60 · chapter head](?chapter=48#asked-chapter) · [Related teaching · נספח 1ב, עמ׳ 8](?chapter=48#ch48-il-interview).
 - **Heart failure recurs after medication is missed.** Who needs to be involved before discharging a dependent patient back to the same caregiver? [June 2023 Q82 · related teaching, סעיפים 8 ו־10, עמ׳ 6](?chapter=48#ch48-il-discharge).
-- **The guardian asks to take a dehydrated patient home.** When does the Israeli hospital procedure specify at least 24 hours, and what else must the team do? [June 2026 Q28 · related teaching, סעיף 9, עמ׳ 6](?chapter=48#ch48-il-protection) · [Cited ED team approach · Ch. 15, p. 213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe).
+- **The guardian asks to take a dehydrated patient home.** When does the Israeli hospital procedure specify at least 24 hours, and what else must the team do? [June 2026 Q28 · related teaching, סעיף 9, עמ׳ 6](?chapter=48#ch48-il-protection) · [Cited emergency department (ED) team approach · Ch. 15, p. 213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe).
 
 ## When the patient cannot speak freely
 
@@ -32,7 +32,7 @@ When a dehydrated older adult with dementia presents with hypernatremia, renal i
 
 Mistreatment can involve a breach of trust or targeting because of age or disability. A single household may combine threats, theft, inadequate food and physical injury. Ask who was responsible for the unmet need, what help was available and whether the person could obtain it. Deliberate withholding and a caregiver who cannot meet demands may leave similar findings but require different support. A history of intimate partner violence may long predate either partner’s disability. [Definitions and examples, pp. 719–720](?chapter=48#p719).
 
-Community studies summarized in the chapter found that as many as one in ten older adults experienced abuse, neglect or exploitation in a year. Smaller dementia studies found higher estimates, and methods and populations differed. Isolation and fear can conceal harm long before services become involved. A caregiver may depend on the patient for housing or money. Studies suggest that women represent **two-thirds** of elder mistreatment victims, research suggests that only **1.4%** of cases reported to US Adult Protective Services come from physicians, and mistreatment is associated with a **threefold** higher risk of death compared with nonabused controls (pp. 720–723). Three theories that may have clinical relevance for choosing interventions are **transgenerational violence** (learned family violence), **dependency or stressed caregiver** (overwhelming care demands), and **psychopathology of the abuser** (mental illness or substance use)—recognizing that the perpetrator is often financially or housing-dependent on the older adult. Assess each relationship on its own evidence. [Epidemiology and potential mechanisms, pp. 720–722](?chapter=48#p721).
+Community studies summarized in the chapter found that as many as one in ten older adults experienced abuse, neglect or exploitation in a year. Smaller dementia studies found higher estimates, and methods and populations differed. Isolation and fear can conceal harm long before services become involved. A caregiver may depend on the patient for housing or money. Studies suggest that women represent **two-thirds** of elder mistreatment victims, research suggests that only **1.4%** of cases reported to protective services come from physicians, and mistreatment is associated with a **threefold** higher risk of death compared with nonabused controls (pp. 720–723). Three theories that may have clinical relevance for choosing interventions are **transgenerational violence** (learned family violence), **dependency or stressed caregiver** (overwhelming care demands), and **psychopathology of the abuser** (mental illness or substance use)—recognizing that the perpetrator is often financially or housing-dependent on the older adult. Assess each relationship on its own evidence. [Epidemiology and potential mechanisms, pp. 720–722](?chapter=48#p721).
 
 ## Examining the patient and using EASI
 
@@ -68,7 +68,7 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 
 **Safety & response**
 - Establish whether there is immediate danger, then make a practical safety plan even when danger is not immediate (p723–724).
-- For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
+- For the Israeli rules, see [elder-mistreatment procedure — Ministry of Health (MoH) circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
 - If the patient lacks capacity, document objective evidence; guardianship may be needed in coordination with protective and community services (p724–725).
 - A capable person may choose to remain in an abusive environment: explain escalation risk, review safety options and remain available (p725).
 - Use individualized, trauma-informed management. The chapter reports no good-quality randomized trials establishing an intervention strategy (p723, p725).

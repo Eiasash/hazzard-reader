@@ -27,11 +27,11 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 
 <span data-exam-ids="mcq-e761fdbaf9a3e692c91a5d37" data-exam-read-page="1396" data-reader-metadata="exam"></span>
 
-**Alcohol increases risk.** The chapter names moderate-to-excessive intake. Early menarche and late menopause extend cumulative exposure to ovarian hormones. A first birth after 30 and obesity also increase risk. A first-degree family history, prior atypical hyperplasia, dense breast tissue and exposure to substantial radiation can change the patient's baseline risk (pp. 1395–1396).
+**Alcohol increases risk.** The chapter names moderate-to-excessive intake. Early menarche and late menopause extend cumulative exposure to ovarian hormones. A first birth after 30 and obesity also increase risk. A first-degree family history, prior atypical hyperplasia, dense breast tissue and exposure to substantial radiation can change the patient's baseline risk, which can be estimated using the Gail Model. A family history implying an inherited genetic defect occurs in **5% to 20%** of breast cancers (especially diagnoses before age 50): **BRCA1**, **BRCA2**, and **PALB2** are the most common hereditary genes, with rarer mutations in **ATM**, **TP53**, **PTEN**, and **CHEK2** (pp1395–1396).
 
 > Current practice (not the book): Having more children is generally associated with lower long-term risk, although risk can rise temporarily after childbirth. [NCI (National Cancer Institute), reproductive history and breast cancer risk](https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/reproductive-history-fact-sheet).
 
-**Cancer remains common in later life.** Invasive ductal carcinoma is the commonest histology. Compared with younger women, older patients more often have well- or moderately differentiated, hormone-sensitive tumors. Later stage at presentation, undertreatment and competing illness can still make outcomes poor. A more favorable average receptor profile cannot answer an individual patient's question about survival (pp. 1395–1396).
+**Cancer remains common in later life.** Invasive ductal carcinoma is the commonest histology (**75% to 80%** of cases, with lobular carcinoma accounting for **5% to 10%**). Compared with younger women, older patients more often have well- or moderately differentiated, hormone-sensitive tumors (**60% to 70%** estrogen- and progesterone-receptor positive on p1396; across all newly diagnosed cancers, **80%** are hormone-receptor positive and roughly **10%** are triple-negative on p1399) with lower proliferation rates and less frequent HER2 overexpression. Later stage at presentation, undertreatment and competing illness can still make outcomes poor. A more favorable average receptor profile cannot answer an individual patient's question about survival (pp. 1395–1396, 1399).
 
 **Counsel the 84-year-old about the outcome she cares about.** Randomized trials have not shown that population screening after age 75 reduces breast cancer deaths. Detecting a cancer is an immediate possibility, but a survival benefit may take years, and some screen-detected lesions would never have produced symptoms. Assess health apart from breast cancer, the patient's preferences and whether she would pursue diagnosis and treatment. The chapter suggests considering annual or biennial screening if estimated life expectancy is at least ten years and discussing the limited likely benefit when it is five to ten years (pp1397–1398, Table 89-1).
 
@@ -105,7 +105,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Systemic breast cancer drug toxicities — book image
 <a id="p1404"></a>
 
-![Hazzard 8e, Table 89-4, p.1404](hazzard8e_ch89_table89-4_p1404.png)
+![Table 89-4, p1404](hazzard8e_ch89_table89-4_p1404.png)
 
 [June 2025 Q67](?chapter=bank&q=mcq-6b33c388396f05e09b68141c)
 

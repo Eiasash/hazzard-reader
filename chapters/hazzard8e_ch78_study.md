@@ -5,10 +5,10 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 ## What the exams asked
 
 - **A smoker with reproducible walking pain.** Which intervention increases walking distance, and when is angioplasty reasonable for a short lesion? [May 2024 Q27](?chapter=78#exam-p1211-mcq-2cae81434ec4479d828221ef) · [December 2021 Q6, chapter-level teaching](?chapter=78#asked-chapter).
-- **A transient ischemic attack and 50% carotid stenosis.** Which medical measures are indicated, and what would make endarterectomy worthwhile in a frail older woman? [June 2023 Q8](?chapter=78#exam-p1213-mcq-0248cf414c0e282383f0c986) · [Conditions for intervention on the following page](?chapter=78#exam-p1214-mcq-0248cf414c0e282383f0c986).
+- **A transient ischemic attack (TIA) and 50% carotid stenosis.** Which medical measures are indicated, and what would make endarterectomy worthwhile in a frail older woman? [June 2023 Q8](?chapter=78#exam-p1213-mcq-0248cf414c0e282383f0c986) · [Conditions for intervention on the following page](?chapter=78#exam-p1214-mcq-0248cf414c0e282383f0c986).
 - **An incidental bruit and 80% carotid stenosis.** How does the absence of a relevant neurologic event change the balance between medical therapy and a procedure? [December 2021 Q84, chapter-level teaching](?chapter=78#asked-chapter).
 - **Bilateral lower-leg pigmentation.** Recognize venous stasis in photograph 8 and choose the test that demonstrates reflux. [June 2026 Basic Q138](?chapter=78#exam-p1216-mcq-ee6477061bffbce186548a21) · [June 2026 Basic Q138, diagnostic test](?chapter=78#exam-p1217-mcq-ee6477061bffbce186548a21).
-- **LDL 160 in four independent older adults.** Identify established atherosclerotic disease, distinguish diabetes at age 75 and individualize primary prevention at age 86. The Geriatrics Review Syllabus addresses prevention in its cardiovascular section. [June 2022 Q67, chapter-level teaching](?chapter=78#asked-chapter).
+- **Low-density lipoprotein (LDL) 160 in four independent older adults.** Identify established atherosclerotic disease, distinguish diabetes at age 75 and individualize primary prevention at age 86. Secondary and primary statin indications are separated by established disease, diabetes, and individualized life expectancy. [June 2022 Q67, chapter-level teaching](?chapter=78#asked-chapter).
 
 ## Claudication and the limits of a walking prescription
 
@@ -64,7 +64,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 ## Lipid lowering in later life
 
-**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention part of this GRS (Geriatrics Review Syllabus) question (p. 1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
+**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention component of this lipid-lowering decision (p. 1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
 
 ## Abdominal aortic aneurysm
 

@@ -4,7 +4,7 @@ Study summary of Chapter 74 - Coronary Heart Disease and Dyslipidemia; the book 
 
 ## What the exams asked
 
-- Choose a functional test for predictable exertional angina with a normal resting ECG. Exercise capacity determines whether exercise or pharmacologic stress is feasible — [June 2023 Basic Q123, exercise ECG](?chapter=74#exam-p1137-mcq-fa33b286f3d03d33e2242529) and [the alternative when exercise is inadequate](?chapter=74#exam-p1138-mcq-fa33b286f3d03d33e2242529).
+- Choose a functional test for predictable exertional angina with a normal resting electrocardiogram (ECG). Exercise capacity determines whether exercise or pharmacologic stress is feasible — [June 2023 Basic Q123, exercise ECG](?chapter=74#exam-p1137-mcq-fa33b286f3d03d33e2242529) and [the alternative when exercise is inadequate](?chapter=74#exam-p1138-mcq-fa33b286f3d03d33e2242529).
 - Choose stress imaging after prior revascularization or when a paced rhythm obscures ischemic ST changes — [May 2024 Q3, test selection](?chapter=74#exam-p1138-mcq-a4e3d6ba430e0534aff9d3e6) and [Figure 74-5, the decision tree](?chapter=74#exam-p1139-mcq-a4e3d6ba430e0534aff9d3e6).
 - Distinguish aspirin for primary prevention from aspirin plus clopidogrel after NSTEMI (non-ST–segment elevation MI), and identify the age-related prasugrel warning — [May 2024 Q88](?chapter=74#exam-p1140-mcq-50a8d3094541c315ba9859cf).
 - Combine two complementary antiplatelet agents with procedural anticoagulation for an 85-year-old undergoing PCI (percutaneous coronary intervention) for MI — [September 2024 Basic Q101](?chapter=74#exam-p1140-mcq-92fb4b43790e0815a2591e91).
@@ -121,7 +121,7 @@ Book images cited by past exams. Tap an image to zoom.
 ### Noninvasive stress-test selection — book image
 <a id="p1139"></a>
 
-![Hazzard 8e, Figure 74-5, p.1139](hazzard8e_ch74_figure74-5_p1139.png)
+![Figure 74-5, p1139](hazzard8e_ch74_figure74-5_p1139.png)
 
 [May 2024 Q3](?chapter=bank&q=mcq-a4e3d6ba430e0534aff9d3e6)
 

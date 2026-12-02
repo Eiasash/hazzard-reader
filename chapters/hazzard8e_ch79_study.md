@@ -5,9 +5,9 @@ Study summary of Chapter 79 - Hypertension; the book and the full chapter are th
 ## What the exams asked
 
 - Repeated readings near 165/90 despite lifestyle changes: which initial drug suits an independent woman with osteoporosis, and how many agents will she probably need? [2020 Q1, chapter-level reference](?chapter=79#asked-chapter) · [June 2025 Q53](?chapter=79#exam-p1225-mcq-ba95508abaa2e8c6c5b63ba6).
-- At 135/85 without a compelling indication for medication, what is the BP category, and what should the patient do first? [June 2023 Basic Q128](?chapter=79#exam-p1221-mcq-7559bbef5d36d19293f61fdb) · [Treatment table](?chapter=79#exam-p1225-mcq-7559bbef5d36d19293f61fdb).
+- At 135/85 without a compelling indication for medication, what is the blood pressure (BP) category, and what should the patient do first? [June 2023 Basic Q128](?chapter=79#exam-p1221-mcq-7559bbef5d36d19293f61fdb) · [Treatment table](?chapter=79#exam-p1225-mcq-7559bbef5d36d19293f61fdb).
 - When diastolic pressure reaches 110 in an 85-year-old, which clue directs the secondary hypertension workup? [June 2023 Basic Q127](?chapter=79#exam-p1222-mcq-5c4353506d173329433ddcfd).
-- Which antihypertensive has a separate indication after myocardial infarction? [June 2022 Q56, chapter-level reference](?chapter=79#asked-chapter). The examination cites the Geriatrics Review Syllabus.
+- Which antihypertensive has a separate indication after myocardial infarction (MI)? [June 2022 Q56, chapter-level reference](?chapter=79#asked-chapter). Compelling post-infarction drug choices are reviewed below.
 - How long does it take to prevent one major cardiovascular event per 100 older people treated intensively? [June 2023 Q9, related teaching](?chapter=79#ch79-intensive-time). The estimate comes from six treatment-target trials.
 
 ## Choosing initial treatment at 135/85 or 165/90

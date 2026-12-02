@@ -1,4 +1,4 @@
-Study summary of Chapter 98 — Thyroid Diseases; the book and the full chapter are the reference.
+Study summary of Chapter 98 — Thyroid Diseases (covering thyroid-stimulating hormone [TSH], thyroxine [T4], and triiodothyronine [T3]); the book and the full chapter are the reference.
 
 # Chapter 98 Study: Thyroid Diseases
 
@@ -20,8 +20,8 @@ Study summary of Chapter 98 — Thyroid Diseases; the book and the full chapter 
 
 <span data-exam-ids="mcq-b2542a05496f3c5c65789a5f" data-reader-metadata="exam"></span>Hypothermia, bradycardia, hypoventilation and reduced responsiveness mark decompensation; despite the name, coma is not required, though altered mental status is common. The usual presentation is long-standing untreated hypothyroidism, with decompensation often precipitated by infection, cold exposure, alcoholism, or narcotics, sedatives or antipsychotic medication. Hyponatremia, hypoglycemia and elevated muscle creatine kinase can accompany the syndrome, so altered mental status and hypothermia point to the endocrine emergency rather than isolated hyponatremia (pp1552–1553).
 
-Draw cortisol immediately and give IV hydrocortisone before or with thyroid hormone. If adrenal reserve is impaired, giving thyroid hormone first can precipitate adrenal crisis. An adequate pretreatment cortisol allows hydrocortisone to be stopped. Hazzard gives **200–400 μg levothyroxine initially**, followed by **75–100 μg daily**. Address ventilation, metabolic disturbances and the precipitant concurrently. The chapter cautions about acute cardiac effects of T3 and increased sensitivity to sedatives (p1553).
-> Current practice (not the book): ATA (American Thyroid Association) recommendation 21a specifies intravenous levothyroxine initially, with a lower loading dose for smaller or older patients or those with CAD or arrhythmia. [American Thyroid Association, recommendation 21a](https://doi.org/10.1089/thy.2014.0028).
+Draw cortisol immediately and give intravenous (IV) hydrocortisone before or with thyroid hormone. If adrenal reserve is impaired, giving thyroid hormone first can precipitate adrenal crisis. An adequate pretreatment cortisol allows hydrocortisone to be stopped. Hazzard gives **200–400 μg levothyroxine initially**, followed by **75–100 μg daily**. Address ventilation, metabolic disturbances and the precipitant concurrently. The chapter cautions about acute cardiac effects of T3 and increased sensitivity to sedatives (p1553).
+> Current practice (not the book): ATA (American Thyroid Association) recommendation 21a specifies intravenous levothyroxine initially, with a lower loading dose for smaller or older patients or those with coronary artery disease (CAD) or arrhythmia. [American Thyroid Association, recommendation 21a](https://doi.org/10.1089/thy.2014.0028).
 
 ## Interpreting thyroid tests during and after critical illness
 
@@ -43,11 +43,11 @@ An apparently normal prior history favors destructive thyroiditis but does not p
 
 <span data-exam-ids="mcq-af57ecd77b2b3894df010e23 mcq-7400870fc10d03a49c2e9070" data-reader-metadata="exam"></span>TSH can rise gradually while free T4 remains stable in people without thyroid disease or thyroid autoimmunity. Reduced clearance balances reduced production. TBG concentration stays stable, while thyroid autoantibodies become more common in older populations. In a reference population without thyroid disease, the upper TSH limit was 7.5 mIU/L at age 80 and over, compared with 3.6 at ages 20–29. A TSH of 6.1 with normal free T4 in a well 82-year-old fits that age-related shift. The same reasoning would not explain a low free T4 with a TSH of 40 (pp1546, 1554).
 
-<span data-exam-ids="mcq-7f4a3ed0b5c9a81e1780006a" data-reader-metadata="exam"></span>In the study reproduced in Table 98-3, 16% of hyperthyroid patients aged at least 70 had confusion, compared with none aged 50 or younger. Tachycardia was still common at 71% versus 96%. Sweating was less common at 24% versus 95%, as was diarrhea at 18% versus 43%. Those are frequencies in the study groups, not diagnostic cutoffs. An older patient may present with apathy, loss of appetite, atrial fibrillation or heart failure even without tremor or obvious goiter (p1549).
+<span data-exam-ids="mcq-7f4a3ed0b5c9a81e1780006a" data-reader-metadata="exam"></span>In the study reproduced in Table 98-3, 16% of hyperthyroid patients aged at least 70 had confusion, compared with none aged 50 or younger. Tachycardia was still common at 71% versus 96%. Sweating was less common at 24% versus 95%, as was diarrhea at 18% versus 43%. Those are frequencies in the study groups, not diagnostic cutoffs. An older patient may present with apathy, loss of appetite, atrial fibrillation (AF) or heart failure even without tremor or obvious goiter (p1549).
 
 ## Overt primary hypothyroidism and a rising TSH on treatment
 
-<span data-exam-ids="mcq-a9564119e3f03b2dcc342926" data-reader-metadata="exam"></span>High TSH with low free T4 means overt primary hypothyroidism, which always requires treatment even when symptoms are nonspecific (such as fatigue) or concurrent medical conditions are present. Hazzard names **25- and 50-μg tablets** as reasonable starting doses in older people, with a "start low, go slow" approach usually recommended for those aged 65 or older with cardiac disease. TSH is usually reassessed after six weeks and some older people need seven to eight weeks for equilibration; target TSH is toward the upper limit of normal and could be as high as 4 to 6 mU/L in those older than age 80. Excess replacement increases the risks of atrial fibrillation and bone loss (pp1545, 1552).
+<span data-exam-ids="mcq-a9564119e3f03b2dcc342926" data-reader-metadata="exam"></span>High TSH with low free T4 means overt primary hypothyroidism, which always requires treatment even when symptoms are nonspecific (such as fatigue) or concurrent medical conditions are present (p1545). Hazzard names **25- and 50-μg tablets** as reasonable starting doses in older people, with a "start low, go slow" approach usually recommended for those aged 65 or older with cardiac disease. TSH is usually reassessed after six weeks and some older people need seven to eight weeks for equilibration; target TSH is toward the upper limit of normal and could be as high as 4 to 6 mU/L in those older than age 80. Excess replacement increases the risks of atrial fibrillation and bone loss (p1552).
 > Current practice (not the book): For stable primary hypothyroidism with known CAD, ATA advises starting oral levothyroxine at **12.5–25 μg/day** and titrating to symptoms and TSH. [ATA, section 4b](https://doi.org/10.1089/thy.2014.0028).
 
 <span data-exam-ids="mcq-73208d3bcb5312abed0b44aa" data-reader-metadata="exam"></span>When previously stable TSH rises, ask about missed doses and how tablets are taken before increasing the prescription. Missing one 112-microgram tablet every week lowers the average daily exposure to 96 micrograms. Calcium carbonate and oral iron bind levothyroxine in the gut, and proton pump inhibitors also decrease absorption. By contrast, Table 98-7 lists carbamazepine (along with phenobarbital, phenytoin and rifampin) under increased levothyroxine metabolism rather than decreased absorption (pp1552–1553).
@@ -58,7 +58,7 @@ A high TSH with normal free T4 requires a different decision. Confirm a first TS
 
 <span data-exam-ids="mcq-6593d3a8fd894eded1a95488" data-reader-metadata="exam"></span>Use dedicated thyroid ultrasound to assess lesion size in three dimensions, margins, shape, echogenicity, intranodular vascularity, calcification pattern and cervical lymph nodes. High-risk nodule characteristics listed in the book include hypoechogenicity, irregular margins, taller-than-wide shape, intranodular vascularity and microcalcifications. A palpable and an incidental nonpalpable nodule of equal size have the same risk of malignancy. Multiple nodules carry the same risk as a solitary nodule, so assess each lesion on its own features (p1555).
 
-A solid nodule meeting the Table 98-8 size criteria (at least **1 cm** if solid and hypoechoic, or at least **1.5 cm** if isoechoic or hyperechoic and solid) in a patient without low TSH warrants ultrasound-guided fine-needle aspiration (FNA), especially when high-risk features such as microcalcifications are present. A purely cystic lesion or a nodule smaller than **1 cm** does not require FNA. If TSH is low, a radionuclide thyroid scan establishes whether the nodule is functioning. A functioning "hot" nodule rarely harbors malignancy and does not require cytologic evaluation. For indeterminate aspirates (AUS/FLUS), molecular testing can refine risk. Even a cytologically benign nodular goiter may need surgery if it compresses the trachea or esophagus (pp1555–1556, Table 98-8).
+A solid nodule meeting the Table 98-8 size criteria (at least **1 cm** if solid and hypoechoic, or at least **1.5 cm** if isoechoic or hyperechoic and solid) in a patient without low TSH warrants ultrasound-guided fine-needle aspiration (FNA), especially when high-risk features such as microcalcifications are present. A purely cystic lesion or a nodule smaller than **1 cm** does not require FNA. If TSH is low, a radionuclide thyroid scan establishes whether the nodule is functioning. A functioning "hot" nodule rarely harbors malignancy and does not require cytologic evaluation. For indeterminate aspirates (atypia of undetermined significance / follicular lesion of undetermined significance [AUS/FLUS]), molecular testing can refine risk. Even a cytologically benign nodular goiter may need surgery if it compresses the trachea or esophagus (pp1555–1556, Table 98-8).
 
 ## Additional decisions across the chapter
 
@@ -178,7 +178,7 @@ Fatigue (68%) and weakness (53%) — the only two of 24 signs studied that excee
 
 <details><summary>Answer</summary>
 
-Hazzard names **25- and 50-μg tablets** as reasonable initial levothyroxine doses in older adults. TSH testing usually occurs at 6 weeks after initiation (6 half-lives), though older patients may need 7-8 weeks to reach steady state; target TSH toward the upper-normal range, up to 4-6 mU/L if over age 80 (p1552).
+Hazzard names 25- and 50-μg tablets as reasonable initial levothyroxine doses in older adults. TSH testing usually occurs at 6 weeks after initiation (6 half-lives), though older patients may need 7-8 weeks to reach steady state; target TSH toward the upper-normal range, up to 4-6 mU/L if over age 80 (p1552).
 > Current practice (not the book): For stable primary hypothyroidism with known coronary artery disease, start oral levothyroxine at 12.5–25 μg daily and titrate gradually according to cardiac symptoms and TSH (ATA section 4b). [ATA, section 4b](https://doi.org/10.1089/thy.2014.0028).
 
 </details>
@@ -195,7 +195,7 @@ Up to 40%. Risks mirror endogenous hyperthyroidism, most notably atrial fibrilla
 
 <details><summary>Answer</summary>
 
-Treat if TSH is persistently **10.0 mU/L or higher**, and consider treatment if TSH is **7.0 to 9.9 mU/L** (pp1553–1554). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
+Treat if TSH is persistently 10.0 mU/L or higher, and consider treatment if TSH is 7.0 to 9.9 mU/L (pp1553–1554). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*
 
 </details>
 
@@ -203,7 +203,7 @@ Treat if TSH is persistently **10.0 mU/L or higher**, and consider treatment if 
 
 <details><summary>Answer</summary>
 
-Fine-needle aspiration is indicated for solid hypoechoic nodules **1 cm or larger**, isoechoic or hyperechoic solid nodules **1.5 cm or larger**, or abnormal cervical lymph nodes. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules **2 cm or larger**. FNA is not required for purely cystic nodules or nodules **smaller than 1 cm**; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).
+Fine-needle aspiration is indicated for solid hypoechoic nodules 1 cm or larger, isoechoic or hyperechoic solid nodules 1.5 cm or larger, or abnormal cervical lymph nodes. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules 2 cm or larger. FNA is not required for purely cystic nodules or nodules smaller than 1 cm; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).
 
 </details>
 
@@ -218,7 +218,7 @@ Median survival for anaplastic thyroid carcinoma is about 5 months. Radioactive 
 ## Drugs and factors altering levothyroxine absorption and metabolism
 <a id="p1553"></a>
 
-Hazzard 8e, Table 98-7, p.1553 · [Read source](?chapter=98#p1553)
+Table 98-7, p1553 · [Read source](?chapter=98#p1553)
 
 > - *Decreased levothyroxine absorption*
 >   - Increased GI tract binding of levothyroxine: iron (as supplements and in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine
