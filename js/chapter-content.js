@@ -432,11 +432,31 @@ function presentChapter(copy,chapter,title){
 }
 // Wrap parenthetical inline citation groups like (p699) or (p895, 900-905) or (Table 55-1, p820)
 // in one span so surrounding parentheses shrink together with the 65% inline citation link.
-function wrapInlineCitations(root){
+// opts.plain: a selector for blocks whose plain-text page cites ("(p.1842)", "(Table 2, p.2061)")
+// are grouped the same way although they carry no link (law and article cards).
+const PLAIN_LOCATOR=/(?:\bpp?\.\s?[A-Z]?\d|\bpp?\d|\b(?:Tables?|Fig(?:ure)?s?\.?|Box(?:es)?)\s+[\w]|עמ)/u;
+// A long group may wrap between its parts, never inside "pp. 713-714" or "Table 2".
+const CITE_TOKEN=/(?:\b(?:pp?\.|Tables?|Fig(?:ure)?s?\.?|Box(?:es)?|ch\.|Rec\.|sec\.)|עמ['׳]?)\s*[\w–\-]+(?:\s*[–\-]\s*\d+)?/gu;
+function glueCiteTokens(group){
+  if(group.textContent.length<=32)return;
+  group.classList.add('cite-wrap');
+  const walker=document.createTreeWalker(group,NodeFilter.SHOW_TEXT),nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const node of nodes){
+    let at=0;const frag=document.createDocumentFragment();
+    for(const m of node.data.matchAll(CITE_TOKEN)){
+      if(!/\s/.test(m[0]))continue;
+      const keep=document.createElement('span');keep.className='cite-token';keep.textContent=m[0];
+      frag.append(node.data.slice(at,m.index),keep);at=m.index+m[0].length;
+    }
+    if(at){frag.append(node.data.slice(at));node.replaceWith(frag);}
+  }
+}
+function wrapInlineCitations(root,opts={}){
   if(!root)return;
   const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source';
   const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.mcq-explanation-text,.provenance-ref,#flashcardBack,h2,h3,h4';
-  const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?)\b/giu;
+  const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
   const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button]):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
   const blocks=[];
@@ -447,14 +467,14 @@ function wrapInlineCitations(root){
     }
   }
   for(const block of blocks){
-    if(!block.querySelector('a[href]'))continue;
+    const plain=!!opts.plain&&block.matches(opts.plain);
     const links=[...block.querySelectorAll('a[href]')].filter(isInlineLink);
-    if(!links.length)continue;
+    if(!links.length&&!plain)continue;
     const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
     const segs=[];let full='';
     while(walker.nextNode()){
       const n=walker.currentNode;
-      if(n.parentElement?.closest('.inline-cite-group,script,style,'+skipBlock))continue;
+      if(n.parentElement?.closest('.inline-cite-group,script,style,cite,'+skipBlock))continue;
       segs.push({node:n,start:full.length,end:full.length+n.data.length});
       full+=n.data;
     }
@@ -484,8 +504,8 @@ function wrapInlineCitations(root){
       // Must contain at least one inline citation link, and share safe non-heading ancestors.
       const frag=range.cloneContents();
       const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
-      if(!innerLinks.length)continue;
-      if(frag.querySelector('.inline-cite-group,button,input,details,summary'))continue;
+      if(!innerLinks.length&&!(plain&&PLAIN_LOCATOR.test(frag.textContent)))continue;
+      if(frag.querySelector('.inline-cite-group,button,input,details,summary,cite'))continue;
       for(const a of innerLinks)a.remove();
       const rest=frag.textContent.replace(glueWords,'').replace(heGlue,'').replace(/[\s\d.,;:/–—−\-·+&()\[\]'’"״׳ו]/gu,'');
       if(rest.length>3)continue;
@@ -497,6 +517,7 @@ function wrapInlineCitations(root){
       try{
         span.append(range.extractContents());
         range.insertNode(span);
+        glueCiteTokens(span);
       }catch{}
     }
   }

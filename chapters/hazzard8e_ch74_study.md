@@ -118,7 +118,7 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Noninvasive stress-test selection — book image
+### Noninvasive stress-test selection — book image
 <a id="p1139"></a>
 
 ![Hazzard 8e, Figure 74-5, p.1139](hazzard8e_ch74_figure74-5_p1139.png)

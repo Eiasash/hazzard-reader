@@ -152,9 +152,81 @@ window.HazzardSections = (() => {
     });
   }
 
+  // Sub-sections and the Cram card titles fold under their parent row. Closed by default,
+  // except the group holding the current section. The reader's own choices are kept in
+  // this chapter's place record (hazzard-place-v1): sheetOpen / sheetClosed with their own
+  // times (sheetTimes per group, sheetAt for the latest). Only a tap on a group writes them;
+  // position saves carry them over as stored.
+  const PLACE_KEY = 'hazzard-place-v1';
+  let groupChapter = '', groupTitle = () => '', groupOpen = new Set(), groupClosed = new Set(), activeGroupKey = null;
+  // Keyed by the heading id, so two sections with the same title (treatment, treatment-2) stay independent.
+  const groupKey = row => row.heading.matches('#chapter-cram > summary,#memory-aids > summary') ? 'cram' : 'sec:' + row.heading.id;
+  function readPlaces() { try { const v = JSON.parse(localStorage.getItem(PLACE_KEY) || '{}'); return v && typeof v === 'object' && !Array.isArray(v) ? v : null; } catch { return null; } }
+  function readGroupState() {
+    const p = readPlaces()?.chapters?.[groupChapter];
+    groupOpen = new Set(Array.isArray(p?.sheetOpen) ? p.sheetOpen : []);
+    groupClosed = new Set(Array.isArray(p?.sheetClosed) ? p.sheetClosed : []);
+  }
+  function loadGroupState(chapter, title) {
+    groupChapter = chapter; groupTitle = title || (() => ''); activeGroupKey = null;
+    readGroupState();
+  }
+  function saveGroupChoice(key, open) {
+    const all = readPlaces();
+    if (!all) return false; // an unreadable record stays untouched for recovery
+    all.chapters = all.chapters && typeof all.chapters === 'object' ? all.chapters : {};
+    // The first choice on a page with no saved place yet creates a valid entry at the top of the
+    // chapter with time 0, so any real reading position (here or in a backup) still wins.
+    const entry = all.chapters[groupChapter] ||= {chapter: groupChapter, title: String(typeof groupTitle === 'function' ? groupTitle() : groupTitle), unit: null, snippet: '', ratio: 0, at: 0};
+    // Start from what is stored now (another tab may have changed a different group).
+    const opened = new Set(Array.isArray(entry.sheetOpen) ? entry.sheetOpen : []), closed = new Set(Array.isArray(entry.sheetClosed) ? entry.sheetClosed : []);
+    if (open) { opened.add(key); closed.delete(key); } else { closed.add(key); opened.delete(key); }
+    delete entry.sheetOpen; delete entry.sheetClosed;
+    if (opened.size) entry.sheetOpen = [...opened];
+    if (closed.size) entry.sheetClosed = [...closed];
+    // Each group keeps the time of its own last tap (sheetTimes), so a backup restore merges
+    // group by group and an unrelated choice made on another device survives.
+    const now = Date.now(), times = entry.sheetTimes && typeof entry.sheetTimes === 'object' && !Array.isArray(entry.sheetTimes) ? {...entry.sheetTimes} : {};
+    // A record from before sheetTimes: its other groups keep their old time, not this tap's.
+    const old = Number.isFinite(entry.sheetAt) ? entry.sheetAt : 0;
+    for (const k of [...opened, ...closed]) if (!Number.isFinite(times[k])) times[k] = old;
+    entry.sheetTimes = {...times, [key]: now};
+    entry.sheetAt = now;
+    groupOpen = opened; groupClosed = closed;
+    try { (window.HazzardStorage?.setItem || localStorage.setItem.bind(localStorage))(PLACE_KEY, JSON.stringify(all)); return true; } catch { return false; }
+  }
+  function setGroupOpen(group, open) {
+    group.classList.toggle('is-open', open);
+    group.querySelector(':scope > .section-group-head > .section-group-toggle')?.setAttribute('aria-expanded', String(open));
+    const main = group.querySelector(':scope > .section-group-head > [data-group-toggle]');
+    if (main) main.setAttribute('aria-expanded', String(open));
+    const kids = group.querySelector(':scope > .section-group-children');
+    if (kids) kids.hidden = !open;
+  }
+  function applyGroups(root) {
+    readGroupState(); // a restore or another tab may have changed the stored choices
+    for (const group of root?.querySelectorAll('.section-group') || []) {
+      const key = group.dataset.groupKey;
+      setGroupOpen(group, groupOpen.has(key) || (key === activeGroupKey && !groupClosed.has(key)));
+    }
+  }
+  function toggleGroup(event) {
+    const btn = event.target.closest('.section-group-toggle,[data-group-toggle]');
+    if (!btn) return;
+    const group = btn.closest('.section-group'), key = group?.dataset.groupKey;
+    if (!key) return;
+    event.preventDefault();
+    const open = !group.classList.contains('is-open');
+    saveGroupChoice(key, open);
+    for (const root of document.querySelectorAll('.section-picker-list,#readerSectionOutline > ul')) {
+      for (const g of root.querySelectorAll('.section-group')) if (g.dataset.groupKey === key) setGroupOpen(g, open);
+    }
+  }
+
   function makeList(rows, existing = new Map(), copyLang = '') {
-    const list = document.createDocumentFragment();
+    const flat = document.createDocumentFragment();
     const chapterTitle=rows.find(row=>row.heading.tagName==='H1');
+    const items = [];
     for (const row of rows) {
       if(row===chapterTitle){existing.get(row.heading.id)?.remove();continue;}
       const item = existing.get(row.heading.id) || document.createElement('li');
@@ -173,10 +245,38 @@ window.HazzardSections = (() => {
       button.replaceChildren(name, count);
       item.className = row.level > 2 ? 'section-nested' : '';
       item.replaceChildren(button);
-      list.append(item);
+      items.push({row, item, button});
       row.counts.push(count);
     }
-    return list;
+    for (let i = 0; i < items.length; i++) {
+      const {row, item, button} = items[i];
+      const kids = [];
+      if (row.level <= 2) while (i + 1 < items.length && items[i + 1].row.level > 2) kids.push(items[++i]);
+      if (!kids.length) { flat.append(item); continue; }
+      const key = groupKey(row), cram = key === 'cram';
+      const head = document.createElement('div'), toggle = document.createElement('button'), nested = document.createElement('ul');
+      head.className = 'section-group-head';
+      toggle.type = 'button';
+      toggle.className = 'section-group-toggle';
+      toggle.setAttribute('aria-label', (cram ? 'Cram cards' : 'Sub-sections') + ' of ' + row.title);
+      if (cram) {
+        // The Cram group is one row that opens to its card titles.
+        delete button.dataset.jump;
+        button.dataset.groupToggle = '';
+        toggle.tabIndex = -1;
+        toggle.setAttribute('aria-hidden', 'true');
+      }
+      nested.className = 'section-group-children';
+      nested.dir = item.dir;
+      for (const kid of kids) nested.append(kid.item);
+      head.append(toggle, button);
+      item.className = 'section-group';
+      item.dataset.groupKey = key;
+      item.replaceChildren(head, nested);
+      flat.append(item);
+      setGroupOpen(item, false);
+    }
+    return flat;
   }
 
   async function officialCounts(copy, chapter, rows) {
@@ -417,7 +517,7 @@ window.HazzardSections = (() => {
 
   let loadCounts=()=>{};
   let release=()=>{};
-  function mount({copy, scroll, landOnHeading}) {
+  function mount({copy, scroll, landOnHeading, title}) {
     installSheetGestures();
     release();release=()=>{};targets=new Map();loadCounts=()=>{};refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
@@ -453,9 +553,11 @@ window.HazzardSections = (() => {
       if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
     }
     const {bar: chapterBar, syncActive: syncChapterBar} = buildChapterBar(copy, chapter);
+    loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     picker.append(makeList(rows, existing, copy.lang));
+    picker.addEventListener('click', toggleGroup);
     pane.prepend(chapterBar);
     list.before(picker);
 
@@ -486,13 +588,24 @@ window.HazzardSections = (() => {
     let frame=0,cachedOffsets=null,cachedViewHeight=0,activeHeadingId=null;
     function markActiveButtons(headingId) {
       activeHeadingId = headingId;
+      let groupNow = null;
       for (const btn of picker.querySelectorAll('.reader-section-link')) {
         const isCurrent = !!headingId && btn.dataset.jump === headingId;
         btn.classList.toggle('is-active', isCurrent);
-        if (isCurrent) btn.setAttribute('aria-current', 'location');
+        if (isCurrent) {
+          btn.setAttribute('aria-current', 'location');
+          const group = btn.closest('.section-group');
+          // Cram stays closed unless one of its cards is the current place.
+          groupNow = group && !(group.dataset.groupKey === 'cram' && btn.closest('.section-group-head')) ? group.dataset.groupKey : null;
+        }
         else btn.removeAttribute('aria-current');
       }
+      const groupChanged = groupNow !== activeGroupKey;
+      activeGroupKey = groupNow;
       const outline = document.getElementById('readerSectionOutline');
+      // The full state (saved choices + the current group unless closed) on every change of group,
+      // so a group opened only because it was current closes again once reading moves on.
+      if (outline && groupChanged) applyGroups(outline);
       if (outline) {
         let activeOutlineBtn = null;
         for (const btn of outline.querySelectorAll('.reader-section-link')) {
@@ -501,7 +614,8 @@ window.HazzardSections = (() => {
           if (isCurrent) { btn.setAttribute('aria-current', 'location'); activeOutlineBtn = btn; }
           else btn.removeAttribute('aria-current');
         }
-        if (activeOutlineBtn && !outline.hidden) {
+        // A link inside a closed group has no boxes: leave the outline where the reader put it.
+        if (activeOutlineBtn && !outline.hidden && activeOutlineBtn.getClientRects().length) {
           const ul = outline.querySelector('ul');
           if (ul && ul.scrollHeight > ul.clientHeight) {
             const ur = ul.getBoundingClientRect(), br = activeOutlineBtn.getBoundingClientRect();
@@ -566,6 +680,7 @@ window.HazzardSections = (() => {
             allChaptersWrap.before(recentSection);
           }
           markActiveButtons(activeHeadingId);
+          applyGroups(picker);
           requestAnimationFrame(() => {
             const activeBtn = picker.querySelector('.reader-section-link.is-active');
             if (activeBtn) activeBtn.scrollIntoView({block: 'nearest'});
@@ -588,6 +703,8 @@ window.HazzardSections = (() => {
       label.textContent = 'Sections';
       outline.setAttribute('aria-labelledby', label.id);
       links.append(makeList(rows, new Map(), copy.lang));
+      applyGroups(links); // saved open groups show from the first outline paint
+      links.addEventListener('click', toggleGroup);
       const infoSrc = document.getElementById('chapterInfoButton');
       const outlineInfo = document.createElement('button');
       outlineInfo.type = 'button';

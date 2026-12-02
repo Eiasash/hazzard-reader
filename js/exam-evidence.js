@@ -300,10 +300,14 @@ window.HazzardEvidence = (() => {
     details.append(summary);
     const ordered=ids.map(id=>[id,data.questions[id]]).filter(([,entry])=>entry)
       .sort((a,b)=>b[1].sitting.localeCompare(a[1].sitting)||a[1].number-b[1].number);
-    const items=document.createElement('ul');
+    // One row per sitting: "June 2025: Q30, Q54"; each question keeps its own link.
+    const items=document.createElement('ul'),rows=new Map();
     for(const [id,entry] of ordered){
-      const item=document.createElement('li'),link=document.createElement('a');
-      link.href=questionURL(id);link.textContent=label(entry);item.append(link);items.append(item);
+      let item=rows.get(entry.sitting);
+      if(!item){item=document.createElement('li');item.append(label(entry).replace(/\s*Q\d+$/,'')+': ');rows.set(entry.sitting,item);items.append(item);}
+      else item.append(', ');
+      const link=document.createElement('a');
+      link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));item.append(link);
     }
     details.append(items);original.after(details);
   }

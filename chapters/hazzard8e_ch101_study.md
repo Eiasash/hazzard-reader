@@ -12,13 +12,13 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Table 101-1 domain points (p1608) assign points across four domains: joint involvement scores **0** for 1 large joint, **1** for 1 to 3 large joints, **2** for 1 to 3 small joints, **3** for 4 to 10 small joints, and **5** for more than 10 joints (including at least 1 small joint); serology scores **0** for negative rheumatoid factor (RF) and anti-citrullinated protein antibodies (ACPA), **2** for low-positive, and **3** for high-positive; acute-phase reactants score **0** for normal and **1** for abnormal CRP or ESR; and symptom duration scores **0** for fewer than 6 weeks and **1** for **6 weeks or longer**.
   > *[sic — the 2010 ACR/EULAR table scores 2–10 large joints as one point; the book's "1–3 large joints" row overlaps its zero-point row.]* [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046)
 - The 2010 criteria development cohorts had a mean age of **46 to 58 years**, so their usefulness for diagnosing **late-onset rheumatoid arthritis (LORA, onset older than 60 years)** has not been established (p1607).
-- Anti-cyclic citrullinated peptide (anti-CCP) antibodies match IgM rheumatoid factor in sensitivity (**70% to 78%**) across early and established disease while providing higher specificity (**88% to 96%**), and unlike RF their incidence does not rise with normal aging (p1608).
+- Anti-cyclic citrullinated peptide (anti-CCP) antibodies match IgM rheumatoid factor in sensitivity (**70% to 78%**) across early and established disease while providing higher specificity (**88% to 96%**), and unlike RF their incidence does not appear to rise with normal aging (p1608).
 
 - A synovial white-cell count above **2,000/µL** suggests inflammatory or infectious arthritis ([p783](?chapter=52#p783)). Chapter 101 prints 2,000–20,000/mL, equivalent to only 2–20/µL ([p1608](?chapter=101#p1608)).
 
 ## RA — epidemiology
 
-- Rheumatoid arthritis prevalence is approximately **0.8%** in the United States and Western developed countries, **0.2% to 0.3%** in China, Japan, Greece, and Africa, and up to **7%** in some American-Indian and Alaska Native populations (p1608).
+- Rheumatoid arthritis prevalence is approximately **0.8%** in the United States and many Western developed countries, **0.2% to 0.3%** in China, Japan, some regions of Greece, and Africa, and up to **7%** in some American-Indian and Alaska Native populations (p1608).
 - Overall, women are affected **2 to 3 times** more often than men, but this **female predominance narrows in late-onset disease** (p1608), where LORA occurs with a roughly equal male-to-female ratio (p1610).
 - Incidence peaks in the **6th to 8th decades** (p1608), while rheumatoid factor prevalence rises with normal aging to approximately **30% by age 90** (p1610).
 
@@ -28,23 +28,23 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Late-onset RA typically presents with acute onset, **oligoarticular disease (2 to 6 joints)** affecting large and proximal joints, systemic complaints such as weight loss, absent rheumatoid nodules, common sicca symptoms, elevated ESR, and frequently negative rheumatoid factor (p1610).
 - As in younger patients, patients with LORA who are seropositive for RF have more severe clinical disease, more bony erosions on x-ray, worse functional outcome and increased mortality (p1610)
 - Erythrocyte sedimentation rate (ESR) normally increases with age, especially in women; elevated ESR is also more common in LORA (p1610)
-- **RS3PE** syndrome (remitting seronegative symmetric synovitis with pitting edema) affects older men in a **2–3:1** ratio, is RF- and antinuclear antibody (ANA)-negative, and responds well to low-dose prednisone (pp1610–1611).
-- In one small study, anti-CCP was positive in **65%** of patients with LORA compared with **0%** of patients with polymyalgia rheumatica (PMR) or healthy older controls, making it helpful for distinguishing LORA from PMR (p1611).
+- **RS3PE** syndrome (remitting seronegative symmetric synovitis with pitting edema) affects older men in a **2–3:1** ratio, is generally RF- and antinuclear antibody (ANA)-negative, and responds to low-dose prednisone (pp1610–1611).
+- In one small study, anti-CCP was positive in **65%** of patients with LORA compared with **0%** of patients with polymyalgia rheumatica (PMR) or healthy older controls, suggesting it may be useful for distinguishing LORA from PMR (p1611).
 
 ## RA — evaluation
 
 - Functional status is graded by ACR global functional classes I through IV (**Table 101-3**, p1611).
-- Patients with **more than 10 years** of RA are at particular risk of **cervical spine and atlantoaxial instability** and must be evaluated before intubation (p1612).
+- Older patients with **more than 10 years** of RA are at particular risk of **cervical spine and atlantoaxial instability**, an important consideration before intubation (p1612).
 - **Vectra DA** is a 12-protein blood test for RA disease activity. Hazzard describes it as US FDA-approved and as a complement to clinical judgment (p1612).
   > Current practice (not the book): Labcorp identifies Vectra as its laboratory-developed test and states that it lacks FDA clearance or approval. [Labcorp sample report, test 504965, 2022](https://files.labcorp.com/testmenu-d8/sample_reports/504965.pdf).
 - Rheumatoid nodules occur in up to **40%** of seropositive White patients, and pleuritis or pericarditis occurs in **20% to 30%** (usually asymptomatic) (p1613).
 
 ## RA — pharmacotherapy
-- Under the 2021 ACR guideline, methotrexate monotherapy (which inhibits dihydrofolic acid reductase, given with daily folic acid) is strongly recommended as first-line therapy for DMARD-naive moderate-to-high disease activity, started **without short- or long-term glucocorticoids** (pp1614–1616). Leflunomide inhibits pyrimidine synthesis, matches methotrexate in efficacy, and has a **14-day** half-life requiring cholestyramine chelation for rapid clearance (p1614).
+- Under the 2021 ACR guideline, methotrexate monotherapy (which inhibits dihydrofolic acid reductase, given with daily folic acid) is strongly recommended as first-line therapy for DMARD-naive moderate-to-high disease activity, started **without short- or long-term glucocorticoids** (pp1614–1616). Leflunomide inhibits pyrimidine synthesis, matches methotrexate in efficacy, and has a **14-day** half-life, with chelation by cholestyramine (p1614).
 - Hydroxychloroquine is dosed at **5 mg/kg** with **annual ocular screening**, preferably using optical coherence tomography (OCT), and should be avoided in macular degeneration or inoperable dense cataracts (p1614).
 
 > Current practice (not the book): Use actual body weight when calculating hydroxychloroquine dose and generally stay at or below 5 mg/kg/day. Baseline retinal assessment and subsequent screening depend on duration, kidney function and other toxicity risks. OCT and wide-pattern fundus autofluorescence are core screening methods in the updated recommendations. [AAO hydroxychloroquine retinopathy recommendations, 2025 revision](https://pubmed.ncbi.nlm.nih.gov/41232611/).
-- If disease is not at target on maximally tolerated methotrexate, adding a biologic or targeted synthetic DMARD (tsDMARD) is preferred over triple conventional synthetic DMARD therapy (pp1615–1616). In special populations (Table 101-5, p1616), use a non-TNF biologic or tsDMARD in NYHA class III or IV heart failure, prefer rituximab in lymphoproliferative disorders, prefer adding a conventional synthetic DMARD (and avoid glucocorticoids) after serious infection in the prior **12 months**, and prefer abatacept if a biologic is needed in nontuberculous mycobacterial lung disease; once at target for **6 months or more**, continuing all DMARDs is preferred over dose reduction, gradual withdrawal, or abrupt discontinuation.
+- If disease is not at target on maximally tolerated methotrexate, adding a biologic or targeted synthetic DMARD (tsDMARD) is preferred over triple conventional synthetic DMARD therapy (pp1615–1616). In special populations (Table 101-5, p1616), add a non-TNF biologic or tsDMARD in NYHA class III or IV heart failure with inadequate response to csDMARDs, prefer rituximab in lymphoproliferative disorders, prefer adding a conventional synthetic DMARD over a biologic or tsDMARD if not at target (and avoid starting or escalating glucocorticoids) after serious infection in the prior **12 months**, and prefer abatacept if a biologic is needed in nontuberculous mycobacterial lung disease; once at target for **6 months or more**, continuing all DMARDs is preferred over dose reduction, gradual withdrawal, or abrupt discontinuation.
 
 > Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for patients with an inadequate response or intolerance to at least one TNF (tumor necrosis factor) blocker. The boxed warnings address major cardiovascular events, cancer, thrombosis and death. Discuss these risks before treatment, particularly in older adults with cardiovascular risk, a smoking history or malignancy risk. [FDA JAK (Janus kinase)-inhibitor safety communication, 2021](https://www.fda.gov/safety/medical-product-safety-information/janus-kinase-jak-inhibitors-drug-safety-communication-fda-requires-warnings-about-increased-risk).
 
@@ -56,7 +56,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 <span data-exam-page="1617"></span>
 
-- Latent tuberculosis screening (tuberculin skin test or interferon-gamma release assay plus chest radiograph) is required before starting anticytokine therapy, and one meta-analysis reported a **fourfold** higher malignancy rate with anti-TNF therapy (p1617).
+- Latent tuberculosis screening (tuberculin skin test or interferon-gamma release assay plus chest radiograph) should be done before starting anticytokine therapy, and one meta-analysis reported a **fourfold** higher malignancy rate with anti-TNF therapy (p1617).
 
 <span data-exam-page="1619"></span>
 
@@ -66,7 +66,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - **Late-onset lupus (LOL)** is defined as symptom onset after **age 55** and accounts for approximately **10%** of all lupus cases (p1619).
 - In the UK General Practice Research Database, peak lupus incidence occurred at ages **50 to 54 years** in women and **70 to 74 years** in men (p1619).
-- The 2019 EULAR/ACR criteria (**Table 101-7**) use an **ANA titer of 1:80 or higher** as the entry criterion; however, low-titer ANA appears in up to **one-third** of older adults (lowering specificity), while specific anti-dsDNA (**31% to 86%**) and anti-Sm (**0% to 24%**) antibodies are less consistently present in late-onset lupus (p1620).
+- The 2019 EULAR/ACR criteria (**Table 101-7**) use an **ANA titer of 1:80 or higher** as the entry criterion; however, low-titer ANA may be present in up to **one-third** of older adults (lowering specificity), while specific anti-dsDNA (**31% to 86%**) and anti-Sm (**0% to 24%**) antibodies are less consistently present in late-onset lupus (p1620).
 
 <span data-exam-page="1621"></span>
 
@@ -78,7 +78,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 ## Sjögren syndrome
 
-- Sjögren syndrome is the second most common autoimmune disease after RA, with a prevalence of **0.04% to 4.8%**, peak onset in the **4th to 5th decade**, and a **9:1** female-to-male ratio (p1622). Autoantibodies include ANA (**more than 75%**), RF (**more than 66%**), anti-Ro (**70%**), and anti-La (**40%**) (p1623).
+- Sjögren syndrome is the second most common autoimmune disease after RA, with an estimated prevalence of **0.04% to 4.8%** (depending on definition and age studied), peak incidence of primary disease in the **4th to 5th decade**, and a **9:1** female-to-male ratio (p1622). Autoantibodies include ANA (**more than 75%**), RF (**more than 66%**), anti-Ro (**70%**), and anti-La (**40%**) (p1623).
 - Objective diagnostic thresholds are a positive Schirmer test showing **less than 5 mm** of wetting in **5 minutes**, a minor salivary gland biopsy with **more than 1 focus (at least 50 lymphocytes) per 4 mm²**, and normal unstimulated saliva production of **at least 1.5 mL in 15 minutes** (p1622).
   > Current practice (not the book): 2016 ACR/EULAR primary Sjögren criteria use Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² — Shiboski et al., Arthritis Rheumatol 2017.
 - Extraglandular disease develops in approximately **60%** of patients (**Table 101-9**), with nonerosive arthritis or arthralgia being the most common manifestation (pp1622–1623).
@@ -98,7 +98,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - **Hypertrophic osteoarthropathy** is the most common malignancy-associated rheumatic syndrome, almost always caused by metastatic **lung cancer** in the Western world (p1625). Autoimmune diseases themselves also carry elevated cancer risks: RA carries **2 to 5 times** the risk of hematologic malignancy, polymyositis **2 times** overall cancer risk, and dermatomyositis **4 to 5 times** (p1626).
 - In methotrexate-associated lymphoma, approximately **50%** of tumors harbor the Epstein-Barr virus (EBV) genome and often regress completely upon stopping methotrexate (p1626).
 - RA patients taking azathioprine or cyclosporin A had **twice** the lymphoma risk of controls with RA. Non-Hodgkin lymphoma incidence was **50-fold** higher in renal transplant recipients, particularly those receiving cyclosporin A (p1626)
-- Aromatase inhibitors cause subjective joint achiness or pain in as many as **half** of treated women, though rarely frank arthritis (pp1626–1627). Immune checkpoint inhibitors can trigger rheumatic immune-related adverse events (arthritis, myositis, PMR, lupus, vasculitis) or flare preexisting autoimmune disease, usually managed initially with corticosteroids followed by hydroxychloroquine, methotrexate, or cytokine inhibitors if unresponsive (p1627).
+- As many as **half** of women receiving aromatase inhibitors for breast cancer experience subjective joint achiness or pain, though rarely frank arthritis (pp1626–1627). Immune checkpoint inhibitors are associated with rheumatic immune-related adverse events (arthritis, myositis, PMR, lupus, vasculitis) and may exacerbate preexisting rheumatic disease, usually managed initially with corticosteroids followed by hydroxychloroquine, methotrexate, or cytokine inhibitors if unresponsive (p1627).
 
 ## COVID-19 and rheumatic disease
 - Historical vaccine schedule in this edition: mRNA vaccines were preferred to J&J, and an extra dose at least 28 days after completing the two-dose mRNA primary series was advised for immunosuppressed patients (p1627)
@@ -112,7 +112,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 <details data-recall-key="101s:recall-2"><summary>Answer</summary>
 
-Anti-CCP antibodies are 70% to 78% sensitive and 88% to 96% specific for RA, and unlike rheumatoid factor, their incidence does not rise with normal aging (p1608).
+Anti-CCP antibodies are 70% to 78% sensitive and 88% to 96% specific for RA, and unlike rheumatoid factor, their incidence does not appear to rise with normal aging (p1608).
 
 </details>
 
@@ -136,7 +136,7 @@ LORA is characterized by acute-onset oligoarticular disease (2 to 6 joints), inv
 
 <details data-recall-key="101s:recall-5"><summary>Answer</summary>
 
-RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is RF- and ANA-negative with a high ESR, and generally responds well to low-dose prednisone (pp1610–1611).
+RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative, often with a high ESR, and responds to low-dose prednisone (pp1610–1611).
 
 </details>
 

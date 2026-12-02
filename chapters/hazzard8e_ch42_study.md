@@ -6,7 +6,7 @@ Frailty describes vulnerability to a stressor. Begin by distinguishing a physica
 
 ## Defining frailty
 
-By international consensus, frailty is a medical syndrome with multiple causes characterized by diminished strength, endurance, and reduced physiologic function that increases vulnerability to dependency or death. It should not overlap with disability and is not exhaustively defined by sarcopenia or multimorbidity; screening is endorsed for all adults aged **70 years and older** (<a href="?chapter=42#p617">p617</a>).
+By international consensus, frailty is a medical syndrome with multiple causes characterized by diminished strength, endurance, and reduced physiologic function that increases vulnerability to dependency or death. It should not overlap with disability and is not exhaustively defined by sarcopenia or multimorbidity; the conference report supported screening for all adults aged **70 years and older** (<a href="?chapter=42#p617">p617</a>).
 
 ## Measuring the physical phenotype
 
@@ -18,7 +18,7 @@ Start with what changed over the last year. Ask whether weight loss was unintent
 
 The **Physical Frailty Phenotype** (Fried and the Cardiovascular Health Study) uses **five** criteria: unintentional weight loss, weakness, exhaustion, slowness, and low physical activity (<a href="?chapter=42#p619">p619</a>).
 
-Meeting **3 or more of 5** criteria defines frailty, **2 of 5** indicates prefrailty, and **1** criterion alone is treated in the prose as a risk factor rather than frailty itself (<a href="?chapter=42#p619">p619</a>); note that <a href="?chapter=42#book-table-42-3">Table 42-3</a> instead scores the intermediate or prefrail category as **1 to 2** criteria (<a href="?chapter=42#p621">p621</a>).
+Meeting **3 or more of 5** criteria defines frailty, **2 of 5** indicates prefrailty, and **1** criterion alone may constitute a risk factor in the prose but does not represent frailty itself (<a href="?chapter=42#p619">p619</a>); note that <a href="?chapter=42#book-table-42-3">Table 42-3</a> instead scores the intermediate or prefrail category as **1 to 2** criteria (<a href="?chapter=42#p621">p621</a>).
 
 **A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 4.6-m (15-foot) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, BMI helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
 
@@ -58,11 +58,11 @@ The original Fried assessment needs timed walking and measured grip. The FRAIL s
 
 The **Edmonton Frail Scale (EFS)** spans **9 domains**: cognition, general health status, functional independence, social support, medication use, nutrition, mood, continence, and functional performance (<a href="?chapter=42#p623">p623</a>).
 
-**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also catalogs additional validated instruments beyond the Physical Frailty Phenotype, Frailty Index, Clinical Frailty Scale, and Edmonton Frail Scale—namely the Gill Frailty Measure, the Brief Frailty Instrument, the Vulnerable Elders Survey (VES-13), and the FRAIL Scale (<a href="?chapter=42#p621">pp. 621</a>–<a href="?chapter=42#p622">622</a>).
+**<a href="?chapter=42#book-table-42-3">Table 42-3</a>** also catalogs additional instruments beyond the Physical Frailty Phenotype, Frailty Index, Clinical Frailty Scale, and Edmonton Frail Scale—namely the Gill Frailty Measure, the Brief Frailty Instrument, the Vulnerable Elders Survey (VES-13), and the FRAIL Scale (<a href="?chapter=42#p621">pp. 621</a>–<a href="?chapter=42#p622">622</a>).
 
 On the **VES-13** (range **0 to 10**), a score of **3 or higher** indicates frailty. The **FRAIL Scale** scores **5** items—fatigue, resistance, ambulation, **more than 5 illnesses**, and **more than 5% weight loss**—with **0** indicating no frailty, **1 to 2** intermediate frailty, and **3 or higher** frailty (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p622">p622</a>).
 
-> **Current practice: FRAIL scale thresholds.** the validation study’s Methods scored **5 or more of 11 illnesses** and **at least 5% weight loss over 12 months**. Its appendix uses **>5%** for weight loss. [Morley et al., 2012, Methods and appendix](https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/).
+> **Current practice: FRAIL scale thresholds** — the validation study’s Methods scored **5 or more of 11 illnesses** and **at least 5% weight loss over 12 months**. Its appendix uses **>5%** for weight loss. [Morley et al., 2012, Methods and appendix](https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/).
 
 <a href="?chapter=42#book-table-42-3">Table 42-3</a> summarizes general frailty instruments, including the VES-13 and FRAIL questionnaire (<a href="?chapter=42#p622">p622</a>). The same table describes the FI on <a href="?chapter=42#p621">p621</a>, and <a href="?chapter=42#p623">p623</a> explains its calculation. The underlying choice concerns which information can be obtained from an assessment and which measurements must be made directly.
 
@@ -80,7 +80,7 @@ Estimated frailty prevalence is **14%** using broader definitions compared with 
 
 Reported frailty prevalence ranges from **27% to 80%** among hospitalized older adults and from **30% to 70%** among institutionalized older adults (<a href="?chapter=42#p626">p626</a>).
 
-In the Cardiovascular Health Study, exhaustion is typically the first frailty criterion to appear (<a href="?chapter=42#p626">p626</a>).
+Using the Cardiovascular Health Study definition, exhaustion seems to be the frailty criterion most likely to appear first (<a href="?chapter=42#p626">p626</a>).
 
 Nearly **60%** of adults older than **70 years** transition between frailty states at least once over **4.5 years**; progression to worse frailty is more common than improvement, and reversal from frail to nonfrail is rare (<a href="?chapter=42#p626">p626</a>).
 
@@ -119,13 +119,13 @@ Functional assessment adds information that a diagnosis list misses. A patient w
 
 **Before surgery**, consider postoperative pneumonia, delirium, longer stay and the possibility of discharge to institutional care. **Before dialysis**, explain that frailty predicts hospitalization and mortality among new dialysis patients. Frail patients started at a higher estimated GFR on average. The observations do not show that an earlier start improves function or survival. CKD and other illnesses can contribute to frailty, while frailty can also develop independently (<a href="?chapter=42#p627">pp. 627</a>–<a href="?chapter=42#p628">628</a>).
 
-**Before a cardiac procedure**, consider reserve when discussing rehabilitation and the likely care needs after discharge. In diabetes, CHS participants with frailty had higher glucose and insulin both at baseline and with oral glucose loading. The direction of causality remains uncertain. In cancer, assess function, cognition, social support and reserve to estimate tolerance of burdensome treatment. In transplantation, add the patient’s goals for independence and quality of life to organ-specific estimates of risk (<a href="?chapter=42#p627">pp. 627</a>–<a href="?chapter=42#p629">629</a>).
+**Before a cardiac procedure**, consider reserve when discussing rehabilitation and the likely care needs after discharge. In diabetes, CHS participants with frailty were more likely to have higher glucose and insulin both at baseline and with oral glucose loading. The direction of causality remains uncertain. In cancer, assess function, cognition, social support and reserve to estimate tolerance of burdensome treatment. In transplantation, add the patient’s goals for independence and quality of life to organ-specific estimates of risk (<a href="?chapter=42#p627">pp. 627</a>–<a href="?chapter=42#p629">629</a>).
 
 ### Frailty in specific disease contexts
 
-In surgery, frailty predicts postoperative pneumonia, delirium, urinary tract infection, longer hospital stay, nursing home discharge, and higher mortality, and a multidimensional frailty score outperformed conventional risk methods (<a href="?chapter=42#p627">p627</a>).
+In surgery, frailty predicts postoperative pneumonia, delirium, urinary tract infection, longer hospital stay, nursing home discharge, and higher mortality, and one multidimensional frailty score was more useful than conventional methods for predicting surgical outcomes (<a href="?chapter=42#p627">p627</a>).
 
-In chronic kidney disease, Cardiovascular Health Study participants with CKD had a **2-fold** risk of frailty and disability, and frail patients started dialysis earlier (at a higher eGFR) with no proven survival or functional benefit (<a href="?chapter=42#p628">p628</a>).
+In chronic kidney disease, Cardiovascular Health Study participants with CKD had a **2-fold** risk of frailty and disability, and frail patients started dialysis earlier on average (at a higher eGFR) with no proven survival or functional benefit (<a href="?chapter=42#p628">p628</a>).
 
 Frailty is roughly **3 times** as prevalent in patients with cardiovascular disease as in those without it. In the Women's Health Initiative, **12%** of women with coronary artery disease developed new frailty over **6 years** compared with **5%** without coronary disease, and in Health ABC, frail older adults experienced coronary events at **3.6% per year** compared with **2.8% per year** in nonfrail adults (<a href="?chapter=42#p628">p628</a>).
 

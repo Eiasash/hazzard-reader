@@ -6,13 +6,13 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 
 **Hemostasis & risk**
 - Hemostasis progresses from platelet plug formation through coagulation, endogenous anticoagulant regulation and fibrinolysis (p1509–1510).
-- Aging increases both bleeding and venous thrombosis risk. Acquired disorders and abnormalities of platelet number or function are important causes of bleeding (p1509–1510).
+- Aging increases both bleeding and venous thrombosis risk. Acquired disorders and abnormalities of platelet number or function are the most common causes of bleeding (p1509–1510).
 - Annual VTE (venous thromboembolism) incidence is approximately **2–3 per 1000** overall and **7 per 1000** after **70** (p1515).
 
 **Prolonged PT or aPTT (Table 96-2)**
 - PT tests the extrinsic and common pathways and is the most sensitive test for factor VII deficiency; aPTT tests the intrinsic and common pathways and detects deficiencies of, or inhibitors to, factors II, V, VIII, IX, X, XI and XII (p1512).
 - **Normal PT, prolonged aPTT**: lupus anticoagulant; factor VIII, IX, XI or XII deficiency; von Willebrand disease; heparin exposure. Subcutaneous heparin prophylaxis is the most common cause in hospitalized patients. Factor XI deficiency (hemophilia C) has a more variable bleeding history, often following surgical procedures. The lupus anticoagulant causes thrombosis rather than bleeding (p1512–1513).
-- **Prolonged PT, normal aPTT**: VKA (vitamin K antagonist) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC (disseminated intravascular coagulation), high-dose heparin. **Both prolonged**: supratherapeutic anticoagulation, concomitant heparin and VKA, end-stage liver disease, DIC, systemic fibrinolysis, rodenticide poisoning (Table 96-2, p1513).
+- **Prolonged PT, normal aPTT**: VKA (vitamin K antagonist) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC (disseminated intravascular coagulation), high-dose heparin. **Both prolonged**: supratherapeutic anticoagulation, concomitant heparin and VKA, end-stage liver disease, DIC, systemic fibrinolytic therapy, rodenticide poisoning (Table 96-2, p1513).
   > Current practice (not the book): Table 96-2 prints high-dose heparin in the isolated prolonged-PT row *[sic]*. Unfractionated heparin characteristically prolongs the aPTT, and high concentrations can prolong both aPTT and PT depending on the reagent; an isolated prolonged PT warrants evaluation for vitamin K deficiency or factor VII deficiency — [Kamal et al., Mayo Clinic Proceedings, 2007](https://doi.org/10.4065/82.7.864).
 - Acquired hemophilia A (autoantibodies against factor VIII) is predominantly a disease of older adults, median age **64–78**; up to **50%** have no identifiable cause. Acute subcutaneous, gastrointestinal or muscle bleeding without trauma or a prior bleeding history should prompt evaluation; mortality exceeds **20%** if diagnosis is delayed (p1512).
 
@@ -25,7 +25,7 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 **Thrombosis risk (p1516)**
 - Virchow triad: endothelial injury, impaired flow (stasis) and hypercoagulability. Factor V Leiden is the most common inherited thrombophilia, prevalence **5%** in unselected White populations, with a **three- to fivefold** VTE risk; prothrombin G20210A gives about a **threefold** risk (p1516).
 - Acquired thrombophilias in older adults include antiphospholipid syndrome, HIT, hormone replacement therapy, myeloproliferative neoplasms and malignancy. Antiphospholipid syndrome needs persistent antiphospholipid antibodies with arterial or venous thrombosis or pregnancy complications; antibodies can also cause thrombocytopenia. Repeat an initial positive test after at least **12 weeks**; routine screening is not recommended (p1516).
-- Malignancy carries a **four- to sevenfold** venous thromboembolism risk and accounts for up to **20%** of all cases. Some anticancer therapies are prothrombotic (such as lenalidomide, cisplatin, and L-asparaginase). Polycythemia vera and essential thrombocythemia, especially with JAK2 (Janus kinase-2) V617F, are associated with arterial, venous and splanchnic thrombosis (p1516).
+- Malignancy carries a **four- to sevenfold** venous thromboembolism risk, and up to **20%** of all VTEs occur in patients with cancer. Many anticancer therapies are prothrombotic (such as lenalidomide, cisplatin, and L-asparaginase). Polycythemia vera and essential thrombocythemia, especially with JAK2 (Janus kinase-2) V617F, are associated with arterial, venous and splanchnic thrombosis (p1516).
 
 **Diagnosis**
 - Clinical findings alone do not establish DVT: combine pretest probability, laboratory testing and imaging. Wells is the best-validated and most-used DVT prediction model (p1517).
@@ -38,7 +38,7 @@ Study summary of Chapter 96; the book and the full chapter are the reference.
 - With corticosteroids, monitor particularly for hypertension and hyperglycemia as well as insomnia, depression, gastric irritation, myopathy, and osteoporosis (p1514).
 - Anticoagulants reduce VTE recurrence and mortality; choose treatment and duration by balancing recurrence against bleeding risk (p1515).
 - Warfarin requires parenteral anticoagulant overlap for at least **5 days** and until INR is above **2.0** for at least **24 hours**; therapeutic INR is **2.0–3.0** (p1520).
-- Warfarin requires close INR monitoring because older adults may be more sensitive and have more food and drug interactions. Direct oral anticoagulants (DOACs) are effective in carefully selected older adults (p1509, p1520).
+- Warfarin requires close INR monitoring because older adults may be more sensitive and have more food and drug interactions. Direct oral anticoagulants (DOACs) are safe and effective for VTE treatment in carefully selected older adults (p1509, p1520).
 
 ### Working from the presentation to the test
 
@@ -133,14 +133,14 @@ Consider bleeding risk independently. Active peptic ulceration, platelets below 
 
 Book images cited by past exams. Tap an image to zoom.
 
-## Evaluation of thrombocytopenia — book image
+## Drug-induced thrombocytopenia by time of onset — book image
 <a id="p1514"></a>
 
 ![Hazzard 8e, Figure 96-3, p.1514](hazzard8e_ch96_figure96-3_p1514.png)
 
 [June 2026 Q12](?chapter=bank&q=mcq-3906ed2ba944bc31f884ba0c)
 
-## Coagulation screening tests — book image
+## Patterns of a prolonged PT or aPTT — book image
 <a id="p1513"></a>
 
 ![Hazzard 8e, Table 96-2, p.1513](hazzard8e_ch96_table96-2_p1513.png)

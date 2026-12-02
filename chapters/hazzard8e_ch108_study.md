@@ -9,12 +9,12 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 - Three types (A, B, C); only **A and B** are clinically relevant (p1733).
 - **Eight** RNA segments encode the virus's structural and enzymatic proteins. Recombination of whole segments with animal-origin strains causes antigenic **"shift,"** creating pandemic risk, whereas annual mutations causing small changes in hemagglutinin cause antigenic **"drift,"** which requires yearly vaccine reformulation (p1733).
 - Antigenic shift was responsible for the pandemics of **1957–1958, 1968–1969, 2009** (p1734). Only **H1, H2, H3** and **N1, N2** have established stable human lineages (p1734).
-- Influenza hospitalization rates are much higher in older adults (**136 to 508 per 100,000**) than in people aged **5 to 49 years** (**10 to 25 per 100,000**) (p1734). Older adults often present subtly with cough, a change from baseline temperature, or an exacerbation of chronic lung disease or heart failure rather than classic abrupt fever and myalgia, and influenza predisposes to secondary bacterial pneumonia, particularly from **Streptococcus pneumoniae** and **Staphylococcus aureus** (p1734).
+- Influenza hospitalization rates are much higher in older adults (**136 to 508 per 100,000**) than in people aged **5 to 49 years** (**10 to 25 per 100,000**) (p1734). Older adults may present more subtly, with cough and a change from baseline temperature predominating, and often with an exacerbation of chronic lung disease or heart failure, rather than classic abrupt fever and myalgia, and influenza predisposes to secondary bacterial pneumonia, particularly from **Streptococcus pneumoniae** and **Staphylococcus aureus** (p1734).
 
 ### Diagnosis
 - In **Table 108-1** (p1735), viral culture sensitivity is good (++) for influenza A and B but only fair (+) for respiratory syncytial virus (RSV). Rapid enzyme immunoassay and direct fluorescent antigen or immunofluorescence assays are fair (+) for influenza A and B but poor (+/–) for RSV. **Polymerase chain reaction (PCR) is optimal (+++)** for influenza A, influenza B, and RSV. Serology is good (++) for influenza A and B (though vaccination complicates interpretation) and optimal (+++) for RSV, but serology is not appropriate for real-time diagnosis (p1737).
 - Rapid antigen and enzyme-linked immunosorbent assay (ELISA) tests are insensitive in older adults, with sensitivities as low as **20%** (p1734–1735).
-- **Reverse transcriptase polymerase chain reaction (RT-PCR)** is the best diagnostic test for influenza, with **more than 95%** sensitivity and specificity in the chapter text (and **more than 90%** sensitivity in the Key Clinical Points box). A negative rapid antigen test does not rule out influenza (p1733, p1735).
+- **Reverse transcriptase polymerase chain reaction (RT-PCR)** is the most promising diagnostic test for influenza, with **more than 95%** sensitivity and specificity in the chapter text (and **more than 90%** sensitivity in the Key Clinical Points box). A negative rapid antigen test does not rule out influenza (p1733, p1735).
 - The incubation period for influenza is typically **2 days** (range **1 to 4 days**). Patients become contagious **1 day before** symptom onset, and adults shed transmissible levels of virus for **5 to 6 days** (p1735).
 
 ### Influenza Immunization
@@ -49,11 +49,11 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 
 > Current practice (not the book): The printed chapter gives 88,581 person-years [sic]. Ellis et al. report 81,885 person-years in Tennessee nursing homes; in the 63% with high-risk conditions, the annual estimates were 15 RSV-attributable cardiopulmonary hospitalizations and 17 deaths per 1,000 people. These historical cohort rates are not an individual risk forecast. [Ellis et al., JAGS, 2003](https://pubmed.ncbi.nlm.nih.gov/12757561/).
 - Viral culture is only **50%** sensitive for RSV; RT-PCR is relatively sensitive and specific (p1737).
-- The only licensed antiviral for RSV is **ribavirin**, which is aerosolized, teratogenic, and backed by only sparse adult efficacy data; care is otherwise supportive only. RSV spreads primarily by large droplets and fomites, so prevention relies on hand hygiene and isolation precautions including gowning and gloving (p1737).
+- The only licensed antiviral for RSV is **ribavirin**, which is aerosolized, teratogenic, and backed by only sparse adult efficacy data; care is otherwise supportive only. RSV spreads primarily by large droplets and fomites, so hand hygiene may help reduce spread, and isolation practices include gowning and gloving (p1737).
 
 ### SARS-CoV-2 / COVID-19
 - Three novel coronaviruses crossed to humans in two decades: **SARS-CoV (severe acute respiratory syndrome coronavirus, 2002)**, **MERS-CoV (Middle East respiratory syndrome coronavirus, 2012)**, **SARS-CoV-2 (2019)** (p1737).
-- Coronaviruses are enveloped, positive-strand RNA viruses (not DNA viruses) (p1737). SARS-CoV-2 binds the **angiotensin-converting enzyme 2 (ACE2)** receptor and, unlike SARS-CoV and MERS-CoV (which replicate mainly in the lower respiratory tract), achieves high viral loads in the **upper** respiratory tract—a key driver of transmissibility. Caregivers should wear eye protection against conjunctival droplet contact; prolonged fecal viral shedding occurs, but there is no evidence of fecal-oral transmission (p1738).
+- Coronaviruses are enveloped, positive-strand RNA viruses (not DNA viruses) (p1737). SARS-CoV-2 binds the **angiotensin-converting enzyme 2 (ACE2)** receptor and, unlike SARS-CoV and MERS-CoV (which replicate mainly in the lower respiratory tract), achieves high viral loads in the **upper** respiratory tract—a key driver of transmissibility. Caregivers should wear eye protection against conjunctival droplet contact; prolonged fecal viral shedding occurs, but at the time of writing there was no evidence of fecal-oral transmission (p1738).
 - The book attributes **up to 79% of documented cases** to spread from asymptomatic or presymptomatic persons in one early study (p1738).
 
   > Current practice (not the book): The model classified source infections as **undocumented**, which could include mild symptomatic infections. [Li et al., 2020](https://doi.org/10.1126/science.abb3221).
@@ -62,7 +62,7 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 - Up to **80%** of SARS-CoV-2 deaths have occurred in adults aged **65 years or older** (p1738).
 - In one observational cohort study, frailty on the Clinical Frailty Scale was associated with **7-day mortality** in hospitalized SARS-CoV-2 patients and was a better predictor of outcome than age or comorbidity alone (p1738–1739).
 - As of November 2020, the postacute and long-term care sector accounted for **more than 25% of deaths** despite representing only **2%** of confirmed cases (p1739).
-- Pre-pandemic evidence showed that social isolation raised older-adult mortality risk by an average of **29%**, loneliness by **26%**, and living alone by **32%**, comparable to the mortality risk of smoking or physical inactivity (p1739).
+- In one pre-pandemic study, social isolation corresponded to an average **29%** higher likelihood of mortality in older adults, loneliness to **26%**, and living alone to **32%**, comparable to the mortality risk of smoking or physical inactivity (p1739).
 - Nasopharyngeal RT-PCR is the diagnostic cornerstone for active SARS-CoV-2 infection, with turnaround times ranging from **15 minutes to several days**. Point-of-care nasal antigen tests return results in **under an hour**, but are authorized only in symptomatic patients (p1739).
   > Current practice (not the book): FDA guidance covers home antigen testing without symptoms by serial testing — after a negative, retest at 48 h and again 48 h later (at least 3 tests) — FDA, 2024.
 - **Dexamethasone** reduces mortality in **hospitalized** patients requiring oxygen or mechanical ventilation, with no benefit in those not requiring respiratory support (p1739).
@@ -80,7 +80,7 @@ Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viru
 
 <details><summary>Answer</summary>
 
-About 36,000 older adults per year. Only types A and B are clinically relevant; type C is not (p1733).
+Influenza is estimated to be associated with the deaths of about 36,000 older US adults per year. Only types A and B are clinically relevant; type C is not (p1733).
 
 </details>
 
