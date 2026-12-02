@@ -1,5 +1,5 @@
 {
-  "version": "v390",
+  "version": "v391",
   "files": [
     {
       "url": "./app.webmanifest",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "df85cea38e9e5fbf880a0aad15212b614f2a470eafe7581e58d5d75c57991c9b",
-      "bytes": 101491
+      "sha256": "2070d678fe7dc78dad4ae03727fbbeda79b633c396e6db8b27a0a4d9a4e49034",
+      "bytes": 101780
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10513,8 +10513,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "ce232344a7ef67e74e34fce090eedd0bc1a7a6566e47c5e1749e80075d44daf5",
-      "bytes": 553001
+      "sha256": "c0fbae68d002cdf01501a955e4b85924ff51c4e8e0b9112c003b5ec49ce2f769",
+      "bytes": 555295
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10573,8 +10573,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "3eafecd180be4b80bfa0117e68a1c483a5fee5a404431d5ee70e505c7c36ab94",
-      "bytes": 257093
+      "sha256": "0859e99da409851d743e60966fae5b0388bc8b071b5f0bd9b65e6e66cb27642b",
+      "bytes": 258209
     },
     {
       "url": "./js/memory-aids.js",
@@ -10613,7 +10613,7 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "562a007f8381353391bebf0d22dc1079fae2981cf5748d9fc3b89c8b78683944",
+      "sha256": "f4fefc0284e8103ae130ceae4d2781c4369570827f9388eb4dc59e7442188f75",
       "bytes": 12055
     },
     {
