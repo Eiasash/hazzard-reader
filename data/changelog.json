@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v391",
+      "date": "2026-12-02",
+      "changes": [
+        "Send backup now opens the share menu on Android phones, for example to email the backup to yourself; a question note that didn't save now gives a warning instead of blocking the backup."
+      ]
+    },
+    {
       "version": "v390",
       "date": "2026-12-02",
       "changes": [
