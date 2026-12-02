@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v390",
+      "date": "2026-12-02",
+      "changes": [
+        "New Send backup button sends a copy of your notebook to your other device; drop or share a backup file into the site to merge it into your notebook, and the site asks before merging a file it receives."
+      ]
+    },
+    {
       "version": "v389",
       "date": "2026-12-02",
       "changes": [

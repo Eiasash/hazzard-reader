@@ -1,10 +1,10 @@
 {
-  "version": "v389",
+  "version": "v390",
   "files": [
     {
       "url": "./app.webmanifest",
-      "sha256": "b7a50dab25766fb40a3821ecca5adc22a332fa90c211d71046f1fb7b7f3bd04b",
-      "bytes": 590
+      "sha256": "02eb43cc0b01b139f7ff323e72926e417af29350cb29a2ea33e7a3fb6862f315",
+      "bytes": 796
     },
     {
       "url": "./chapters/ch49_table49_3_p734.png",
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "547ffc42bd26cd2b4fcb59b6fd08f2ae83a36c6f621cd0a557ce190fbaaaced9",
-      "bytes": 101249
+      "sha256": "aaa851c0d16887662bbfc0f4b830a60e6d5ba8f8429f9181c662eeeb101718ff",
+      "bytes": 101554
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10513,8 +10513,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "511ecdcd429b348a3ca7845b81503aaff5a327940003bcad215c8acd227165c8",
-      "bytes": 543109
+      "sha256": "fe485ed05bc823d7ee0f5eb7f670a00f83b31058ecb3066de31593b5f4e3a193",
+      "bytes": 561370
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10573,8 +10573,8 @@
     },
     {
       "url": "./js/mcq.js",
-      "sha256": "c7b81d54ef1b32ff133b2108d0c237d7c112da0ff851b5828a3c1c3a5f4a522d",
-      "bytes": 256147
+      "sha256": "4d4b69fc085f1b683f8d86f8fb0eb12ed6681743867a6898a5803acdd26a8022",
+      "bytes": 257087
     },
     {
       "url": "./js/memory-aids.js",
@@ -10608,12 +10608,12 @@
     },
     {
       "url": "./js/reader-sections.js",
-      "sha256": "8d56e4d401428edc99de96ab8a5e5843fbfac025591b829541bce47bd98bb9e4",
-      "bytes": 38317
+      "sha256": "091d126f96dcb6b5d7f4a029444b6776a34e39f42657fcf2d7bbd87f7af3a0e2",
+      "bytes": 38478
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "59e2a6b7a666842091143d13b893abf0c3084db3648bd0b1d3db0ac4ffd202c2",
+      "sha256": "562a007f8381353391bebf0d22dc1079fae2981cf5748d9fc3b89c8b78683944",
       "bytes": 12055
     },
     {
@@ -10658,8 +10658,8 @@
     },
     {
       "url": "./js/study-plan.js",
-      "sha256": "4f6c1aef0188c3e2e1973b0b22fe980013f5df944f6b6f6ad0a4db8a3b146420",
-      "bytes": 8590
+      "sha256": "411a9aa9c8a5aeb84fcdf63b0e041409e133bacbd0834422184043f7ea4c12c0",
+      "bytes": 8682
     },
     {
       "url": "./manifest.json",
