@@ -40,7 +40,7 @@ Type 1 diabetes is a condition characterized by destruction of the insulin-produ
 
 <span id="diabetes-diagnosis" data-reader-metadata="exam"></span>
 
-![Table 99-1](hazzard8e_ch99_table99-1_p1560.png)
+![Table 99-1](hazzard8e_ch99_table99-1_p1560.webp)
 
 **Table 99-2 — Drugs that may increase glucose levels**  *(printed 1560)*
 
@@ -116,11 +116,11 @@ The ADA 2021 Standards of Medical Care in Diabetes and the 2019 Endocrine Societ
 
 Type 2 diabetes is a growing worldwide problem, becoming the 10th leading cause of death globally in 2017. Although the death rate (deaths/100,000 persons) fell slightly in North America and most of Europe between 2007 and <a id="p1562"></a>**[p. 1562]** 2017, it has increased steadily in Asia, India, Mexico, and northern Africa. Both the prevalence of diabetes and the rate of new cases of diabetes are projected to increase in the next three decades. These projected increases are attributable to aging of the world’s population, increasing numbers of higher-risk ethnic groups, and people with diabetes living longer due to falling rates of cardiovascular deaths.
 
-![Figure 99-1](hazzard8e_ch99_figure99-1.png)
+![Figure 99-1](hazzard8e_ch99_figure99-1.webp)
 
 > *FIGURE 99-1. Diabetes (diagnosed and undiagnosed) and prediabetes prevalence in the United States in adults aged 18 or older, 2013–2016. (Diabetes defined by A1C, fasting blood glucose, or 2-h OGTT; Data from National Diabetes Statistics Report 2020. Estimates of Diabetes and Its Burden in the United States. US Department of Health and Human Services. Centers for Disease Control and Prevention.)*
 
-![Figure 99-2](hazzard8e_ch99_figure99-2.png)
+![Figure 99-2](hazzard8e_ch99_figure99-2.webp)
 
 > *FIGURE 99-2. Incidence (per 1000) of major diabetes complications among adults with diabetes, by age, 2009. CHF, congestive heart failure; ER, emergency room; ESRD, end-stage renal disease. (Data from National Diabetes Statistics Report 2020. Estimates of Diabetes and Its Burden in the United States. US Department of Health and Human Services. Centers for Disease Control and Prevention.)*
 
@@ -136,7 +136,7 @@ Older adults with diabetes mellitus are susceptible to all the usual complicatio
 
 Diabetic kidney disease (DKD) is the leading cause of chronic kidney disease (CKD) in the United States. Identification of DKD involves assessment of kidney function, usually with an estimated glomerular filtration rate (eGFR) less than 60 mL/min/1.73 m², and kidney damage, usually by estimation of albuminuria greater than 30 mg/g creatinine. Approximately 50% of individuals with diabetes older than age 65 have DKD, manifested as albuminuria, impaired GFR, or both (Figure 99-3). Figure 99-3 also shows that the <a id="p1563"></a>**[p. 1563]** ⟨2026: Q49⟩ prevalence of combined albuminuria and impaired GFR is much higher in older people. This is especially important as combined albuminuria and impaired GFR is a strong predictor of future risk of CVD in this population. DKD accounts for nearly half of all incident cases of ESRD in the United States, and the rate is highest among those aged 75 or older. Five-year survival for patients with ESRD is less than 40%; therefore, prevention of DKD is important to improve health outcomes of older persons with diabetes.
 
-![Figure 99-3](hazzard8e_ch99_figure99-3.png)
+![Figure 99-3](hazzard8e_ch99_figure99-3.webp)
 
 > *FIGURE 99-3. Prevalence of diabetic kidney disease in the United States, 2005–2008. GFR, glomerular filtration rate. (Data from de Boer IH, Rue TC, Hall YN, et al. Temporal trends in the prevalence of diabetic kidney disease in the United States. JAMA. 2011;305[24]:2532–2539.)*
 
@@ -176,11 +176,11 @@ There is a decline in sensitivity to the metabolic effects of insulin with age. 
 
 <a id="p1564"></a>**[p. 1564]**
 
-![Figure 99-4](hazzard8e_ch99_figure99-4.png)
+![Figure 99-4](hazzard8e_ch99_figure99-4.webp)
 
 > *FIGURE 99-4. Model for age-related hyperglycemia. Biological changes associated with risk factors give rise to alterations in both insulin secretion and insulin sensitivity.*
 
-![Figure 99-5](hazzard8e_ch99_figure99-5.png)
+![Figure 99-5](hazzard8e_ch99_figure99-5.webp)
 
 > *FIGURE 99-5. Effect of age on insulin secretion rate (ISR) in humans with normal glucose tolerance (NGT) or impaired glucose tolerance (IGT) by American Diabetes Association criteria. Plasma glucose concentrations and ISR are shown over time during intravenous glucose infusions, comparing young with NGT (n = 15, mean age = 26), old with NGT (n = 16, mean age = 70), and old with IGT (n = 14, mean age = 70). Glucose levels during variable rate glucose infusion begun at time 0 were well matched in the three study groups, and degree of insulin resistance was also similar in the three study groups. ISR was significantly and progressively decreased in the two older groups, with the greatest impairment in old IGT (p = 0.0002, old IGT vs young and old IGT vs old NGT; and old NGT vs young NGT). Data are means ± SE. (Adapted with permission from Chang AM, Smith MJ, Galecki AT, et al. Impaired beta-cell function in human aging: response to nicotinic acid-induced insulin resistance. J Clin Endocrinol Metab. 2006;91[9]:3303–3309.)*
 
@@ -224,7 +224,7 @@ Type 2 diabetes is a gradually progressive disorder of carbohydrate metabolism t
 
 Effective means to delay progression to type 2 diabetes in high-risk people, such as those with prediabetes, have been identified. Intensive lifestyle interventions, which include weight loss and increased PA, can substantially reduce the rate of progression to type 2 diabetes in such high-risk people. Lifestyle intervention appears to be especially beneficial in prevention of progression to diabetes among older adults. For example, in the multicenter Diabetes Prevention Program (DPP) in the United States, a lifestyle intervention program including both caloric restriction and exercise was remarkably effective in reducing the rate of progression to type 2 diabetes, even though only 5% to 7% weight reduction was achieved. During the <a id="p1566"></a>**[p. 1566]** 3 years of active treatment in DPP, the lifestyle intervention program was more effective in people older than age 60 than in younger people, reducing progression to diabetes by more than 70% as compared to a control group, as shown in Figure 99-6. Metformin was also used in the DPP and was effective in slowing progression in younger adults, but had somewhat less effect in people older than age 60.
 
-![Figure 99-6](hazzard8e_ch99_figure99-6.png)
+![Figure 99-6](hazzard8e_ch99_figure99-6.webp)
 
 > *FIGURE 99-6. Diabetes incidence rates by age, Diabetes Prevention Program. (Reproduced with permission from Diabetes Prevention Program Research Group, Crandall J, Schade D, et al. The influence of age on the effects of lifestyle modification and metformin in prevention of diabetes. J Gerontol A Biol Sci Med Sci. 2006;61[10]:1075–1081.)*
 
@@ -359,7 +359,7 @@ Information about a diabetic patient’s cognitive status, socioeconomic and liv
 
 <a id="p1570"></a>**[p. 1570]**
 
-![Figure 99-7](hazzard8e_ch99_figure99-7.png)
+![Figure 99-7](hazzard8e_ch99_figure99-7.webp)
 
 > *FIGURE 99-7. Health status by age group of people over age 50 in the United States who have diabetes, based on data from the Health and Retirement Study. Definitions of the three health status categories illustrated are as stated in Table 99-6. (Data from Blaum C, Cigolle CT, Boyd C, et al. Clinical complexity in middle-aged and older adults with diabetes: the Health and Retirement Study. Med Care. 2010;48[4]:327–334.)*
 
@@ -387,7 +387,7 @@ Some of the risk factors for CVD among diabetic patients include hyperglycemia, 
 
 <span id="exam-mcq-dfd19ed053a8fd2e83f6dd49" data-exam-ids="mcq-05fcd2cc3d52e4ec75c5cf4b mcq-25bc482e2e15dfa244621080 mcq-dfd19ed053a8fd2e83f6dd49" data-exam-read-page="1571" data-reader-metadata="exam"></span>
 
-![Table 99-6](hazzard8e_ch99_table99-6_p1571.png)
+![Table 99-6](hazzard8e_ch99_table99-6_p1571.webp)
 
 > Current practice (not the book): For healthy older adults an A1C goal below 7.0–7.5% is reasonable. With CGM, aim for at least 70% in 70–180 mg/dL and at most 4% at or below 70 mg/dL. In complex/intermediate health, individualize toward A1C below 8%, at least 50% in range and less than 1% below 70 mg/dL. In very complex/poor health, use symptoms and glucose readings to avoid hypoglycemia and symptomatic hyperglycemia. For short-term skilled nursing after hospitalization, use glucose 100–200 mg/dL. [ADA Standards of Care, 2026, §13](https://doi.org/10.2337/dc26-s013) (13.7a–c, Tables 13.2–13.3).
 
@@ -448,7 +448,7 @@ Older adults are particularly overrepresented among those with microvascular com
 
 **Diabetic kidney disease** Due to the high prevalence of DKD in older people with diabetes (see Epidemiology section and Figure 99-3), both the 2021 ADA and 2019 Endocrine Society Guidelines recommend annual screening with an eGFR and urine albumin-to-creatinine ratio. Assessment of renal function is important both for prevention of progression from early nephropathy to ESRD and for adjusting drug dosages of glucose lowering and other agents used in overall diabetes management. Lowering blood glucose levels reduces the risk of developing albuminuria and other microvascular diabetes complications. There is no evidence that age of the patient limits this beneficial effect of glucose lowering. As ACE inhibitors and ARBs reduce the rate of progression from microalbuminuria to overt proteinuria and diabetic nephropathy, one of them should be added to a treatment program for any patient who has evidence of nephropathy. Also, rigorous blood pressure control is particularly important for such individuals. However, as discussed above, for older adults with diabetes and nephropathy, the optimal blood pressure target remains unclear. CVOTs of two SGLT-2 inhibitors (empagliflozin and canagliflozin) and two GLP-1 agonists (liraglutide and <a id="p1573"></a>**[p. 1573]** semaglutide) found lower rates of nephropathy, as secondary outcomes; and one large canagliflozin trial focused primarily on nephropathy has reported positive outcomes. Thus, there is growing interest in use of these drugs both for treatment of hyperglycemia and for protection from progression of nephropathy.
 
-![Figure 99-8](hazzard8e_ch99_figure99-8.png)
+![Figure 99-8](hazzard8e_ch99_figure99-8.webp)
 
 > *FIGURE 99-8. Proliferative diabetic retinopathy (A). In addition to the signs seen in background and preproliferative diabetic retinopathy, neovascularization is seen here coming off the disk (shown schematically in B). (Reproduced with permission from Knoop K, Stack L, Storrow A, et al. The Atlas of Emergency Medicine, 3rd ed. New York, NY: McGraw Hill; 2010. Photo contributor: Richard E. Wyszynski, MD.)*
 
@@ -554,13 +554,13 @@ As the different classes of drugs have different mechanisms of action, there is 
 <span id="diabetes-metformin-table" data-reader-metadata="exam"></span><span id="exam-mcq-37b56e13ad45cb6e9d57eec9" data-exam-ids="mcq-37b56e13ad45cb6e9d57eec9" data-exam-read-page="1577" data-reader-metadata="exam"></span>
 <span id="diabetes-glp1-table" data-reader-metadata="exam"></span><span id="exam-mcq-e3682940da67f696841ee7d2-p1577" data-exam-ids="mcq-e3682940da67f696841ee7d2" data-exam-read-page="1577" data-reader-metadata="exam"></span>
 
-![Table 99-11 (p. 1577)](hazzard8e_ch99_table99-11_p1577.png)
+![Table 99-11 (p. 1577)](hazzard8e_ch99_table99-11_p1577.webp)
 
 <a id="p1578"></a>**[p. 1578]**
 
 <span id="diabetes-sglt2-table" data-reader-metadata="exam"></span><span id="exam-mcq-e3682940da67f696841ee7d2" data-reader-metadata="exam"></span><span id="exam-mcq-538cb2dab0c6ea72540a81e9" data-exam-ids="mcq-e3682940da67f696841ee7d2 mcq-538cb2dab0c6ea72540a81e9" data-exam-read-page="1578" data-reader-metadata="exam"></span>
 
-![Table 99-11 (continued, p. 1578)](hazzard8e_ch99_table99-11_p1578.png)
+![Table 99-11 (continued, p. 1578)](hazzard8e_ch99_table99-11_p1578.webp)
 
 > **Table and text.** The DPP-4 inhibitor row prints "↑ Glucagon secretion (glucose-dependent)" *[sic — DPP-4 inhibitors suppress glucagon secretion, matching the GLP-1 row directly below ("↓ Glucagon secretion") and text on pp. 1579–1580]*.
 
@@ -570,7 +570,7 @@ As the different classes of drugs have different mechanisms of action, there is 
 
 <a id="p1579"></a>**[p. 1579]**
 
-![Table 99-12](hazzard8e_ch99_table99-12_p1579.png)
+![Table 99-12](hazzard8e_ch99_table99-12_p1579.webp)
 
 > **Printed wording.** Glargine 100 duration prints as "20–> 24 h"; Lispro 50/50 as "1 – 5 h" and "11– 22 h". Under Rapid acting, one set of values ("5–15 min", "45–75 min", "2–4 h") prints level with Lispro, while the Aspart and Glulisine rows are blank.
 

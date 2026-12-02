@@ -29,7 +29,7 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 <a id="p760"></a>**[p. 760]**
 
-![Table 51-1](hazzard8e_ch51_table51-1_p760.png)
+![Table 51-1](hazzard8e_ch51_table51-1_p760.webp)
 
 > *Table 51-1 reproduced as a page image (printed p. 760) — the grid did not extract reliably as text for this fast build.*
 
@@ -57,11 +57,11 @@ The cells involved in bone turnover are osteoclasts, osteoblasts, and osteocytes
 
 <a id="p761"></a>**[p. 761]**
 
-![Figure 51-1](hazzard8e_ch51_figure51-1.png)
+![Figure 51-1](hazzard8e_ch51_figure51-1.webp)
 
 > *FIGURE 51-1. Components of bone structure. Computed tomography (CT) images of osteoporotic bone (vertebrae and proximal femur) from a 70-year-old woman analyzed using a specialized image analysis software (Tissue Compass<sup>TM</sup> ) that depicts bone toward marrow, left to right. Cortical and trabecular bone is illustrated in blue. Note that the marrow is occupied mainly by fat (yellow) at the expense of hematopoietic (red) marrow.*
 
-![Figure 51-2](hazzard8e_ch51_figure51-2.png)
+![Figure 51-2](hazzard8e_ch51_figure51-2.webp)
 
 > *FIGURE 51-2. The cellular components of bone turnover. After the expression of specific transcription factors, mesenchymal precursors differentiate into osteoblasts. In contrast, osteoclasts differentiate from mononuclear precursors and act as bone-resorbing cells in the bone multicellular unit. After the completion of bone resorption, osteoclasts undergo apoptosis and are replaced by active osteoblasts responsible for forming new bone. Osteoblasts finally end as lining cells, as osteocytes embedded into the osteoid, or undergo apoptosis. Osteocytes are neuron-like cells representing end-stage osteoblast that have become embedded in the bone matrix (osteoid). (Reproduced with permission from Al Saedi A, Stupka N, Duque G. Pathogenesis of Osteoporosis. _Handb Exp Pharmacol_ . 2020;262:353–367.)*
 
@@ -73,7 +73,7 @@ Osteoblasts are fibroblast-like cells derived from pluripotent mesenchymal cells
 
 In contrast, osteoclasts belong to the macrophage lineage and express multiple very potent degradative enzymes.
 
-![Figure 51-3](hazzard8e_ch51_figure51-3.png)
+![Figure 51-3](hazzard8e_ch51_figure51-3.webp)
 
 > *FIGURE 51-3. Factors that regulate bone cell differentiation and bone turnover. The Wnt signaling pathway is the most critical stimulator of osteoblastogenesis. Wnts activate β catenin, which translocates to the nucleus and stimulates the expression of osteogenic transcription factors such as RUNX2. Intermittent exposure to parathyroid hormone also has an osteogenic effect. Osteocytes regulate osteoblastogenesis via two major inhibitory factors, sclerostin and DKK1. Osteoclastogenesis is stimulated by the receptor activator of nuclear factor kappa-B ligand (RANKL), which is secreted by stromal cells and mature osteoblasts. Inflammatory factors such as TNFα and interleukins induce RANKL expression. In addition, adipocytes secrete adipokines and fatty acids that cause osteoblast and osteocyte apoptosis and induce osteoclast differentiation and activity. (Reproduced with permission from Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_ . 2019;23[12]:1031–1039.)*
 
@@ -83,7 +83,7 @@ Osteoclast differentiation, formation, and, to a lesser degree, activation depen
 
 Osteocytes constitute the third group of bone cells that are involved in bone metabolism. These cells are the most abundant cell type in bone and are the focus of intense research. Osteocytes are postmitotic terminally differentiated osteoblasts that are entrapped within the new bone matrix. Once considered inert, these cells are now recognized as key regulators of skeletal metabolism, mineral homeostasis, and hematopoiesis. Osteocytes are the critical responders to mechanical forces and orchestrators of bone remodeling and mineral homeostasis ( **Figure 51-3** ). Although osteocytes are entombed within their hosting lacunae, they are not isolated and instead maintain close communication with other cells and micro environments through a complex network of channels (canaliculi) in which osteocyte projections (cilia) are in close contact with blood vessels. Several functions attributed to osteocytes include the synthesis of matrix molecules such as osteocalcin and an essential role in direct communication with surface osteoblasts through molecules known as connexins. Two of those connexins, sclerostin and DKK1, are potent inhibitors of osteoblast differentiation and function and play an important role in the activation and regulation of bone metabolism in response to physiologic and mechanical stimuli. These modulate the response of bone during functional adaptation of the skeleton to mechanical forces and the need for repair of microdamage. Any mechanical force applied on the bone (ie, exercise) will have an inhibitory effect on sclerostin and DKK1, thus facilitating osteoblast differentiation and function. Osteocytes are very long-lived cells with a half-life of 25 years, after which most undergo apoptosis.
 
-![Figure 51-4](hazzard8e_ch51_figure51-4.png)
+![Figure 51-4](hazzard8e_ch51_figure51-4.webp)
 
 > *FIGURE 51-4. Osteoblast–osteoclast coupling and the regulation of RANK ligand expression. Osteoblast production of M-CSF and RANKL play critical roles in the differentiation and activation of osteoclasts. M-CSF acts to maintain monocytic stem cell survival, and subsequently, RANKL acts to commit the cell toward osteoclast differentiation, fusion, polarization, and activation. EphB4 and ephrinB2 interact both to limit osteoclast activity and stimulate osteoblast differentiation. TGF-β acts only upon release from the extracellular matrix after osteoclastic resorption, which is mainly mediated by the excretion of CTSK. BMP-2, bone morphogenetic protein-2; CTSK, cathepsin K; M-CSF, macrophage colony-stimulating factor; PDGF, platelet-derived growth factor; RANKL, RANK ligand; TGF-β, transforming growth factor-β.*
 
@@ -97,7 +97,7 @@ osteoclast/osteoblast interaction depends on the expression by osteoclast precur
 
 RANKL is mainly a cytoplasmic membrane-bound molecule; to a lesser extent, it is secreted. Mature osteoblasts and osteocytes also produce a decoy receptor for RANKL called osteoprotegerin (OPG). OPG competitively binds to RANKL and prevents the interaction between RANK and RANKL, thus decreasing osteoclastogenesis and osteoclastic bone resorption and increasing osteoclast apoptosis. More recently, a group of molecules known as ephrins has been identified as key players in regulating osteoblast/osteoclast interaction. This cellular communication is bidirectional and involves a trans-membrane ligand known as ephrinB2, expressed by osteoclasts, and its receptor EphB4 expressed by osteoblasts (see **Figure 51-4** ). This signaling seems to limit osteoclast activity while enhancing osteoblast differentiation. Consequently, osteoblastogenesis and osteoclastogenesis, along with corresponding bone formation and resorption, are tightly and ineluctably coupled. The differentiation and activation of both osteoblasts and osteoclasts depend critically on each other; however, recent evidence indicates that osteocytes also play an essential role in bone turnover by regulating osteoblast function and survival as well as osteoclast function; all modulated by hormones, growth factors, and mechanical forces.
 
-![Table 51-2](hazzard8e_ch51_table51-2_p764.png)
+![Table 51-2](hazzard8e_ch51_table51-2_p764.webp)
 
 > *Table 51-2 — Local factors regulating bone cell interaction and activity. Reproduced as a page image (printed p. 764) — the grid did not extract reliably as text for this fast build.*
 
@@ -136,7 +136,7 @@ Age-related bone loss is a complex phenomenon, with many factors involved in its
 <a id="p766"></a>**[p. 766]**
 and progressive decline in BMD after the third decade of approximately 0.5% per year, even though serum levels of estrogens are still within the normal range. With aging, osteoblastogenesis decreases, resulting in lower numbers of osteoblast precursors and increasing bone marrow adiposity (see **Figures 51-1** and **51-4** ). The bone marrow of a young individual is virtually devoid of adipocytes. However, in older adults, adipose deposits may occupy up to 90% of the bone marrow cavity.
 
-![Figure 51-5](hazzard8e_ch51_figure51-5.png)
+![Figure 51-5](hazzard8e_ch51_figure51-5.webp)
 
 > *FIGURE 51-5. The role of fat in aging bone. Increasing bone marrow fat levels observed in aging bone are associated with the local secretion of lipotoxic factors (fatty acids and adipokines), reducing osteoblast differentiation and inducing apoptosis in osteoblasts and osteocytes. At the same time, they also stimulate osteoclast differentiation and activity.*
 
@@ -151,7 +151,7 @@ Muscle-secreted factors could also explain the cellular changes observed in agin
 <a id="p767"></a>**[p. 767]**
 that a complex bone/muscle cross-talk system exerted via osteokines and adipokines plays a critical regulatory role in bone metabolism ( **Figure 51-6** ). This cross-talk is affected by aging and other factors such as hormones and inactivity, associated with reduced osteogenic myokines levels. In addition, adipokines and fatty acids are also involved in this cross-talk by affecting bone and muscle structure and function. Overall, this growing evidence on the communication and close interaction between muscle and bone allowed us to propose the term osteosarcopenia as a new geriatric condition in which both osteopenia/osteoporosis and sarcopenia (loss of muscle mass, function, and strength) simultaneously occur in the same subject, increasing their risk of falls and fractures.
 
-![Figure 51-6](hazzard8e_ch51_figure51-6.png)
+![Figure 51-6](hazzard8e_ch51_figure51-6.webp)
 
 > *FIGURE 51-6. Muscle-bone cross-talk (myokines, osteokines, adipokines) and the pathophysiology of osteosarcopenia. (Reproduced with permission from Kirk B, Zanker J, Duque G. Osteosarcopenia: epidemiology, diagnosis, and treatment-facts and numbers. _J Cachexia Sarcopenia Muscle_ . 2020;11[3]:609–618.)*
 
@@ -195,11 +195,11 @@ The prevalence of osteoporosis in adults taking glucocorticoids is approximately
 
 In most cases, secondary osteoporosis can be either prevented or treated if suspected by the clinician. Immobilization predisposes to bone mineral loss and osteosarcopenia; thus, a program of early mobilization of hospitalized older patients is essential. Mild-to-moderate vitamin D deficiency may give rise to osteoporosis rather than osteomalacia; oral replacement may prevent its occurrence. Finally, a comprehensive medication review could also identify those medications placing the patient at risk of osteoporosis; thus, adjusting their doses or reevaluating their indications constitutes the most appropriate approach.
 
-![Table 51-3](hazzard8e_ch51_table51-3_p769.png)
+![Table 51-3](hazzard8e_ch51_table51-3_p769.webp)
 
 > *Table 51-3 — Recommendations for evaluation of secondary causes of osteoporosis. Reproduced as a page image (printed p. 769) — the grid did not extract reliably as text for this fast build.*
 
-![Table 51-4](hazzard8e_ch51_table51-4_p769.png)
+![Table 51-4](hazzard8e_ch51_table51-4_p769.webp)
 
 > *Table 51-4 — Risk factors for osteoporotic fracture (printed p. 769).*
 
@@ -217,7 +217,7 @@ Identifying patients at risk of osteoporosis and osteoporotic fractures should b
 
 The FRAX index (http://www.shef.ac.uk/FRAX) estimates the absolute risk of suffering a fracture in 10 years. This calculator has been demonstrated to be extremely useful since it includes specific data obtained from large cohorts worldwide. However, a major limitation of this tool is that falls are not included in the algorithm. Considering that falls are an important risk factor for fractures, the FRAX tool could be underestimating the level of risk in frequent fallers, particularly in frail older adults. In contrast to the FRAX tool, the Garvan tool (http://www.garvan.org.au/bone-fracture-risk) includes a history of previous falls in its algorithm. Although it has been recently tested in non-Australian populations, this tool was initially developed and validated using the Dubbo Osteoporosis Study database. Another major advantage of this tool is that it calculates fracture risk at 5 and 10 years, providing valuable information that could be easily shared with the patient.
 
-![Figure 51-7](hazzard8e_ch51_figure51-7.png)
+![Figure 51-7](hazzard8e_ch51_figure51-7.webp)
 
 > *FIGURE 51-7. Clinical algorithm for the combined assessment and management of osteoporosis and sarcopenia in older persons. (Reproduced with permission from Kirk B, Zanker J, Duque G. Osteosarcopenia: epidemiology, diagnosis, and treatment-facts and numbers. J Cachexia Sarcopenia Muscle. 2020;11[3]:609–618.)*
 
@@ -288,13 +288,13 @@ Bisphosphonates decrease bone resorption by inhibiting osteoclast action and sur
 
 <a id="p774"></a>**[p. 774]**
 
-![Table 51-5](hazzard8e_ch51_table51-5_p774.png)
+![Table 51-5](hazzard8e_ch51_table51-5_p774.webp)
 
 > *Table 51-5 reproduced as a page image (printed p. 774) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p775"></a>**[p. 775]**
 
-![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.png)
+![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.webp)
 
 > *Table 51-5 (continued) — Pharmacologic agents for the treatment of osteoporosis: hormone replacement therapy and SERMs (raloxifene, bazedoxifene). Reproduced as a page image (printed p. 775) — the grid did not extract reliably as text for this fast build. (Reproduced with permission from Zanker J, Duque G. Osteoporosis in Older Persons: old and New Players. J Am Geriatr Soc. 2019;67(4):831–840.)*
 

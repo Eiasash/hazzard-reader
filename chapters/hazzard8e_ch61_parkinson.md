@@ -214,7 +214,7 @@ Although the diagnosis of PD rests largely on the clinical history and examinati
 
 <a id="p942"></a>**[p. 942]**
 
-![Figure 61-1](hazzard8e_ch61_figure61-1.png)
+![Figure 61-1](hazzard8e_ch61_figure61-1.webp)
 
 > *FIGURE 61-1. A. Normal dopamine transporter imaging through single-photon emission computed tomography (DaT SPECT scan) in a patient with essential tremor. B. Asymmetric loss of putaminal dopaminergic nerve terminals affecting the right striatum more than the left consistent with a primary neurodegenerative parkinsonian condition.*
 
@@ -434,7 +434,7 @@ There is an increasing body of literature implicating nondopaminergic or extrani
 
 Recent data suggest that specialist care through a neurologist specifically is associated with reduced mortality in PD. Neurologists who are familiar with PD can be instrumental in making medication adjustments over time and can serve as an access point for newly approved medications and for DBS once patients have progressed from early-stage to mid-stage PD characterized by motor fluctuations. Multidisciplinary care models for delivering rehabilitative services have been trialed against standard physical therapy in carefully controlled settings and have been shown to improve quality of life. Home-based exercise programs have also been shown to improve off-state motor function <a id="p950"></a>**[p. 950]** in PD in recent randomized trials. Developing reimbursement models to initiate, sustain, and broaden the impact of these clinical trial findings is an important priority for PD patients, advocates, and clinicians. Patients with late-stage PD or with significant disability from atypical parkinsonian conditions often benefit from consultations with palliative care physicians. This is particularly helpful for later-stage patients who are either confined to a wheelchair or who are considering nursing home placement because of inability to perform activities of daily living. Progressive dysphagia can be seen in some patients with advanced PD or atypical parkinsonian conditions and may necessitate a discussion about feeding tube placement. Discussing goals of care with patients at risk for loss of autonomy can empower patients to have control over a difficult disease.
 
-![Figure 61-2](hazzard8e_ch61_figure61-2.png)
+![Figure 61-2](hazzard8e_ch61_figure61-2.webp)
 
 > *FIGURE 61-2. Schematic diagram depicting the natural history of progressive changes in Parkinson disease (PD) attributable to both dopaminergic and nondopaminergic (“extranigral”) pathologies. With advancing disease duration, medical comorbidities and other neuropathologies exert additive/synergistic effects on overall motor and nonmotor disease burden in PD.*
 

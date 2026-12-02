@@ -57,7 +57,7 @@ Starting from the consensus conclusions above, the complexity of typical frail p
 
 These characteristics can be considered as the common beacon at the confluence of all frailty characteristics that contribute to the clinical syndrome. The clinical tools to evaluate this layer convey most of the demonstrated prognostic information for disability, mortality, and many other adverse health outcomes. Examples are _walking speed_ , _poor lower extremity performance_ , _reduced physical activity_ , _reduced muscle strength_ , _poor memory_ , _number of diseases_ , _number of drug treatments_ , and many others. Part of this first layer is also a dynamic dimension that is clinically observable, characterized by _reduced functional reserve_ , _impaired resilience_ to a number of stresses, and _delayed and incomplete recovery_ after homeostatic perturbations, health instability, and impending deterioration of health and functional status.
 
-![Figure 42-1](hazzard8e_ch42_figure42-1.png)
+![Figure 42-1](hazzard8e_ch42_figure42-1.webp)
 
 > *FIGURE 42-1. Frailty can be conceptualized as a construct with three overlaying dimensions, similar to layers of an onion. The clinical presentation, including cognitive and physical impairments, is in the first, most superficial layer. The second layer includes a number of hypothetical pathophysiologic mechanisms and can also be considered as the “area of biomarkers.” The third, most inner layer includes the biological mechanisms that are hypothesized to be primary causes of frailty. (Reproduced with permission from Ferrucci and Fabbri, unpublished data.)*
 
@@ -112,7 +112,7 @@ Functional assessment attempts to assess and track the consequences of physiolog
 
 <a id="p619"></a>**[p. 619]**
 
-![Figure 42-2](hazzard8e_ch42_figure42-2.png)
+![Figure 42-2](hazzard8e_ch42_figure42-2.webp)
 
 > *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
 
@@ -134,13 +134,13 @@ Thus, the defining elements of frailty represent both the diagnostic criteria fo
 
 rises with increasing age independent of chronic diseases, the association with such chronic diseases, including cardiovascular, kidney, and rheumatologic diseases, suggests that there may be both a primary, aging-related frailty and a phenotype of frailty that is secondary to chronic disease or jointly related to a shared etiology.
 
-![Figure 42-3](hazzard8e_ch42_figure42-3.png)
+![Figure 42-3](hazzard8e_ch42_figure42-3.webp)
 
 > *FIGURE 42-3. A model pathway of physical frailty derived from the cycle presented in **Figure 42-2** that links biology and disease to physiology and signs and symptoms of physical frailty. (Reproduced with permission from Walston J, Hadley EC, Ferrucci L, et al. Research agenda for frailty in older adults: toward a better understanding of physiology and etiology: summary from the American Geriatrics Society/National Institute on Aging Research Conference on Frailty in Older Adults. _J Am Geriatr Soc._ 2006;54[6]:991–1001.)*
 
 The phenotypic approach to frailty is appealing because it can be assessed easily and quickly using the Physical Frailty Phenotype, per **Table 42-3** , and also because it is based on a solid pathophysiologic model that highlights opportunities for interventions. However, this approach to frailty also has a few drawbacks. The first problem is the lack of a specific cognitive dimension, which is in contrast with the clinical experience that cognitive impairment often accompanies frailty. Indeed, the subgroup of older patients who experience “dual” decline of mobility and cognition appear to be at very high risk of developing functional decline and disability. A second problem is the inclusion of weight loss in the syndrome. Unexplained weight loss is a strong biomarker of health decline with aging. However, given the increasing prevalence of obesity, a sarcopenic-obesity variant of frailty is becoming more and more frequent, and this variant may be missed by the weight loss criterion. Third, the threshold selected for the definition of some of the criteria are based on distributions in the CHS population, which may not be fully representative of all clinical populations in the United States. Despite these limitations, this definition of frailty has proven to be a useful tool both for research and clinical applications, and it has been adapted for many studies and uses. Examples of the many successful applications are given later in this chapter.
 
-![Table 42-2](hazzard8e_ch42_table42-2.png)
+![Table 42-2](hazzard8e_ch42_table42-2.webp)
 
 > *TABLE 42-2. Criteria for Frailty Syndrome According to Fried and Colleagues (printed p. 620). Adapted with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci. 2001;56(3):M146–M156.*
 
@@ -150,13 +150,13 @@ Another major school of thought that has been a mainstream in frailty research i
 
 <a id="p621"></a>**[p. 621]**
 
-![Table 42-3](hazzard8e_ch42_table42-3_p621.png)
+![Table 42-3](hazzard8e_ch42_table42-3_p621.webp)
 
 > *Table 42-3 reproduced as a page image (printed p. 621) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p622"></a>**[p. 622]**
 
-![Table 42-3](hazzard8e_ch42_table42-3_p622.png)
+![Table 42-3](hazzard8e_ch42_table42-3_p622.webp)
 
 > *Table 42-3 reproduced as a page image (printed p. 622) — the grid did not extract reliably as text for this fast build.*
 
@@ -186,7 +186,7 @@ Based on these assumptions, we proposed that the phenotypes of aging can be clus
 
 to frailty and late-life decline: (1) signaling networks that maintain homeostasis; (2) body composition; (3) balance between energy availability and energy demand; and (4) neurodegeneration/neuroplasticity, whose changes occur in parallel in all aging individuals and are strongly intercorrelated ( **Figure 42-4** ). Extensive evidence, in fact, shows that physical frailty is associated with overt changes in these four main interacting domains regardless of its operational definition. Such conceptualization of frailty also recognizes the heterogeneity and dynamic nature of the aging process. Aging is a universal phenomenon, but the progressive multisystem instability and deterioration that characterize aging are very heterogeneous among different individuals. The conceptualization of frailty as a result of various levels of impairment in the “aging phenotypes” represents an interconnecting and dynamic interface between the clinical presentation of the syndrome (first layer of frailty in **Figure 42-1** ) and its biological bases (the inner and deeper layer or biological core of frailty). This model also illustrates a causal link to the development of multiple geriatric syndromes as well as some chronic disease states, whose occurrence can be interpreted as clinical expression of alterations in specific combinations of aging phenotypes.
 
-![Figure 42-4](hazzard8e_ch42_figure42-4.png)
+![Figure 42-4](hazzard8e_ch42_figure42-4.webp)
 
 > *FIGURE 42-4. Schematic representation of the domains of the aging phenotype and their relationship with frailty and multiple downstream geriatric syndromes. (Reproduced with permission from Longo DL, Fauci AS, Kasper DL, et al. _Harrison’s Principles of Internal Medicine._ 18th ed. New York, NY: McGraw Hill; 2012.)*
 
@@ -306,7 +306,7 @@ and “precision medicine.” Precision medicine assumes that individual patient
 
 The new paradigm of precision medicine provides an almost ideal entry for the frailty concept into the mainstream of modern medicine. Beyond the variety of operational definitions, at the heart of precision medicine is the attempt to better understand the pathology in the context of the physiology of a specific individual, so that prevention and treatment strategies can be selected that account for variability across individuals. To accomplish this goal, precision medicine relies on state-of-the-art molecular profiling and the emerging ability of computational biology and systems biology to extract meaningful information from “big data.” An attractive feature of precision medicine is the agnostic approach to patient subgroup classification that excludes preconceived assumptions about etiology and pathophysiology. Under the assumption that biological mechanisms underpinning the aging process are also involved in the pathophysiology of chronic diseases and frailty, namely that multimorbidity and frailty result from accelerated aging, the agnostic approach proposed by precision medicine may be able to capture their nature. Prevention and treatment strategies driven by precision medicine will have to take into account the core mechanisms of aging and, perhaps, will be able to distinguish pathologic conditions that have a unique, intrinsic pathophysiology from those that are mostly age related. To accomplish this goal, it is critical that the next-generation studies that derive the molecular signature of pathology include measures of multimorbidity and frailty and that geriatricians and gerontologists be involved in the development of these new tools.
 
-![Figure 42-5](hazzard8e_ch42_figure42-5.png)
+![Figure 42-5](hazzard8e_ch42_figure42-5.webp)
 
 > *FIGURE 42-5. Potential targets of frailty-focused research aimed at understanding the relationship between accelerated aging and frailty. (Reproduced with permission from Ferrucci and Fabbri, unpublished data.)*
 

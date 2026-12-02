@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v397",
+      "date": "2026-12-02",
+      "changes": [
+        "Smaller offline images, a weekly backup reminder on Home, and more complete private diagnostics."
+      ]
+    },
+    {
       "version": "v396",
       "date": "2026-12-02",
       "changes": [

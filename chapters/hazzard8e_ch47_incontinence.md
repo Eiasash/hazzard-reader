@@ -62,7 +62,7 @@ Continence requires effective functioning of the lower urinary tract, adequate c
 
 <sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 
-![Figure 47-1](hazzard8e_ch47_figure47-1.png)
+![Figure 47-1](hazzard8e_ch47_figure47-1.webp)
 
 > *FIGURE 47-1. Central and peripheral nervous system involvement in micturition.*
 
@@ -227,7 +227,7 @@ A determination of PVR should be performed in patients at risk for retention, in
 
 <a id="p706"></a>**[p. 706]**
 
-![Figure 47-2](hazzard8e_ch47_figure47-2.png)
+![Figure 47-2](hazzard8e_ch47_figure47-2.webp)
 
 > *FIGURE 47-2. Summary of assessment and initial management of geriatric urinary incontinence. (See referenced tables and text for details.)*
 
@@ -245,7 +245,7 @@ Clinical practice guidelines do not recommend a complex urologic, gynecologic, o
 
 Several therapeutic modalities are used in managing incontinent patients (Table 47-8). Special attention should be paid to the management of acute incontinence, which is common in older patients in acute care hospitals or nursing homes. Unfortunately, older incontinent patients may be managed in the acute hospital setting with indwelling catheterization. Rarely, this is justified by hemodynamic instability and the hourly need to assess urine output during the acute phase of an illness, yet often it is unnecessary. This practice poses a substantial and unwarranted risk of catheter-induced infection and interferes with mobility. Widespread use of quality indicators may reduce the frequency of these practices. Although time-consuming and more difficult, making toilets and toilet substitutes accessible and combining this accessibility with some form of scheduled toileting is a more appropriate approach. Indwelling catheters may be appropriate in the palliative setting at end of life. All the factors that can cause or contribute to a reversible form of incontinence (see Table 47-3) should be attended to in order to maximize the potential for regaining continence.
 
-![Figure 47-3](hazzard8e_ch47_figure47-3.png)
+![Figure 47-3](hazzard8e_ch47_figure47-3.webp)
 
 > *FIGURE 47-3. Example of a bladder record for ambulatory care settings. (Adapted with permission from Diagnosis of Bladder Control Problems (Urinary Incontinence). How do doctors find the cause of a bladder control problem? National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). National Institutes of Health.)*
 
@@ -617,7 +617,7 @@ Vaughan CP, Markland AD. Urinary incontinence in women. Ann Intern Med. 2020;172
 
 **Q64** — sourced to [p. 701–702](#p701). An 86-year-old woman with a background of dementia lives at home with a live-in caregiver. She is admitted with diarrhea and reduced urine output. On examination there is diffuse abdominal tenderness and a distended abdomen. Blood tests (patient value; normal range): creatinine 3 mg/dL (0.67–1.17); BUN 25 mg/dL (6–24); Na 140 mEq/L (135–145); K 4.1 mM/L (3.5–5); WBC 9.5 µL (4.5–11); CRP 0.3 mg/dL (< 0.5). Plain abdominal X-ray: picture no. 3. What is the recommended next therapeutic step?
 
-![Picture no. 3 for Q64](ima2026_album_picture3_Q64.png)
+![Picture no. 3 for Q64](ima2026_album_picture3_Q64.webp)
 
 > Editorial image description, not printed in the exam paper. Picture no. 3 (IMA image album 885645, published separately from the question paper): frontal plain radiograph of the abdomen and pelvis, marked R. Mottled, bubbly material lies along the right flank, in the left upper abdomen and down the left flank, and fills the lower pelvis. The description implies no diagnosis.
 

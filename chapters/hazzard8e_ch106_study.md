@@ -148,7 +148,7 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 [Earlier sittings, chapter-level mapping](?chapter=106#asked-chapter) — 2022-Jun Q69, 2021-Dec Q16, 2021-Dec Q88, 2020 Q24, 2020 Q46.
 
 ## Screening and treatment of asymptomatic bacteriuria — book image
-![Table 106-2, p1703](hazzard8e_ch106_table106-2_p1703.png)
+![Table 106-2, p1703](hazzard8e_ch106_table106-2_p1703.webp)
 
 [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db)
 

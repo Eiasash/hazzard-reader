@@ -37,7 +37,7 @@ The processes resulting in the evolution of neoplasia and those resulting in agi
 
 Gene regulation is a particularly important aspect of neoplastic evolution. Broadly there are two types of genes involved; oncogenes, which when mutated transform cells from pre-malignant to malignant, and suppressor genes which generally prevent uncontrolled cell growth. Oncogene activation or suppressor gene inactivation can result in malignant tumor formation. It is generally felt that multiple genetic alterations are required for the progression to malignancy, with each subsequent “hit” increasing the
 
-![Figure 88-1](hazzard8e_ch88_figure88-1.png)
+![Figure 88-1](hazzard8e_ch88_figure88-1.webp)
 
 > *FIGURE 88-1. Comparison of the percentage of total cancer incidence and mortality by age with age-specific incidence and mortality. (Data from SEER Cancer Statistics Review; 2013–2017: National Center for Health Statistics; 2014–2018.)*
 
@@ -76,7 +76,7 @@ important for the organism in early life (through the reproductive period) will 
 
 <span id="ch88-screening"></span>Older adults continue to be both underscreened and thus underdiagnosed with cancer, as well as overscreened and placed at increased risk of overtreatment. It is well known that mammography and Papanicolaou (Pap) tests are underutilized in certain older racial and ethnic minority groups, and in those who have less than high school education or live below the poverty level. On the other hand, there is general agreement that routine cancer screening has little likelihood to result in a net benefit for individuals with limited life expectancy. Despite this a number of studies have continued to show that screening is common in individuals with less than 5-year life expectancy, and even in many in nursing homes with severe disability who could likely not benefit from treatment. Cancer screening in such patients not only has implications for utilization of health care resources in a setting unlikely to result in net benefit but may also cause net patient harm owing to subsequent
 
-![Figure 88-2](hazzard8e_ch88_figure88-2.png)
+![Figure 88-2](hazzard8e_ch88_figure88-2.webp)
 
 > *FIGURE 88-2. Age and cancer susceptibility. This figure presents a model incorporating the various factors that may play a role in the increased incidence of cancer with age.*
 
@@ -126,13 +126,13 @@ Epigenetic age or clock, an estimation of biological age using DNA-methylation b
 
 <a id="p1387"></a>**[p. 1387]**
 
-![Figure 88-3](hazzard8e_ch88_figure88-3.png)
+![Figure 88-3](hazzard8e_ch88_figure88-3.webp)
 
 > *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_ . New York, NY: Dekker; 1986.)*
 
 be an important assessment of biological aging in cancer. Individuals with epigenetic age that surpasses their chronological age have an increased risk of all-cause mortality, even after adjusting for other risk factors. However, more research is needed, to enhance our understanding of biological measures of aging that are clinically meaningful, reliable, and feasible to obtain in older patients with cancer.
 
-![Table 88-1](hazzard8e_ch88_table88-1_p1387.png)
+![Table 88-1](hazzard8e_ch88_table88-1_p1387.webp)
 
 > *Table 88-1 reproduced as a page image (printed p. 1387) — the grid did not extract reliably as text for this fast build.*
 
@@ -164,7 +164,7 @@ Surgery and other invasive procedures are frequently involved in initial diagnos
 
 <a id="p1389"></a>**[p. 1389]**
 
-![Table 88-2](hazzard8e_ch88_table88-2_p1389.png)
+![Table 88-2](hazzard8e_ch88_table88-2_p1389.webp)
 
 > *Table 88-2 reproduced as a page image (printed p. 1389) — the grid did not extract reliably as text for this fast build.*
 

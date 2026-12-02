@@ -112,7 +112,7 @@ Age-associated slowing in reaction time, related to both a general reduction in 
 
 In the following section, cognitive symptoms associated with common diseases affecting older adults are reviewed. Prevalence of common medical conditions that may impact cognition in older adults are presented in **Figure 57-1**. A summary of cognitive symptoms associated with common medical conditions is presented in **Table 57-2**.
 
-![Figure 57-1](hazzard8e_ch57_figure57-1.png)
+![Figure 57-1](hazzard8e_ch57_figure57-1.webp)
 
 > *FIGURE 57-1. Prevalence of common medical conditions associated with cognitive impairment among US adults aged 65 and older. Data for most diseases obtained from cdc.gov. (Data from Diab N, Daya NR, Juraschek SP, et al. Prevalence and risk factors of thyroid dysfunction in older adults in the community. _Sci Rep_ . 2019;9[1]:13156.)*
 
@@ -120,13 +120,13 @@ In the following section, cognitive symptoms associated with common diseases aff
 
 <a id="p857"></a>**[p. 857]**
 
-![Table 57-2](hazzard8e_ch57_table57-2_p857.png)
+![Table 57-2](hazzard8e_ch57_table57-2_p857.webp)
 
 > *Table 57-2 (first half — coronary artery disease, cardiac surgery, hypertension, type 2 diabetes mellitus) reproduced as a page image (printed p. 857) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p858"></a>**[p. 858]**
 
-![Table 57-2](hazzard8e_ch57_table57-2_p858.png)
+![Table 57-2](hazzard8e_ch57_table57-2_p858.webp)
 
 > *Table 57-2 reproduced as a page image (printed p. 858) — the grid did not extract reliably as text for this fast build.*
 
@@ -214,25 +214,25 @@ The NIA/AA criteria for AD dementia require (1) that the patient meets criteria 
 
 <a id="p863"></a>**[p. 863]**
 
-![Table 57-3](hazzard8e_ch57_table57-3_p863.png)
+![Table 57-3](hazzard8e_ch57_table57-3_p863.webp)
 
 > *Table 57-3 reproduced as a page image (printed p. 863) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p864"></a>**[p. 864]**
 
-![Table 57-3](hazzard8e_ch57_table57-3_p864.png)
+![Table 57-3](hazzard8e_ch57_table57-3_p864.webp)
 
 > *Table 57-3 reproduced as a page image (printed p. 864) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p865"></a>**[p. 865]**
 
-![Table 57-3](hazzard8e_ch57_table57-3_p865.png)
+![Table 57-3](hazzard8e_ch57_table57-3_p865.webp)
 
 > *Table 57-3 reproduced as a page image (printed p. 865) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p866"></a>**[p. 866]**
 
-![Table 57-3](hazzard8e_ch57_table57-3_p866.png)
+![Table 57-3](hazzard8e_ch57_table57-3_p866.webp)
 
 > *Table 57-3 reproduced as a page image (printed p. 866) — the grid did not extract reliably as text for this fast build.*
 
@@ -280,7 +280,7 @@ While cognitive screeners can detect certain levels of cognitive impairment, the
 
 Longitudinal research suggests that 80% of those diagnosed with MCI will go on to develop AD within 5 to 8 years, and will convert at a rate of approximately 10% to 15% per year compared to general population conversion rates of 1% to 2%. Amnestic forms of MCI are more likely to progress to AD than nonamnestic (eg, executive or language forms). However, the current criteria acknowledge that even initial nonamnestic presentations may also progress to AD. Progression to AD is also thought to be more likely when multiple cognitive domains are affected (amnestic-multi-domain MCI). In addition to converting to AD, both single-domain and multi-domain MCI may further progress to other forms of dementia such as vascular or Lewy body dementia. Because of the heterogeneity inherent to the construct of MCI, as many as 15% to 40% of those diagnosed with MCI may subsequently perform in the normal ranges on neuropsychological assessments or "revert" to normal. The exact reason that individuals with MCI may subsequently revert is multifactorial and incompletely understood. Studies have found that those from community- or population-based versus clinic-based samples are more likely to revert, as are those without positive biomarkers, those who are younger and have fewer medical conditions, and those with higher levels of education (**Figure 57-2**).
 
-![Figure 57-2](hazzard8e_ch57_figure57-2.png)
+![Figure 57-2](hazzard8e_ch57_figure57-2.webp)
 
 > *FIGURE 57-2. A conceptual model of mild cognitive impairment (MCI) as prodromal dementia. A minority of persons diagnosed with MCI may remain stable or even improve over time. Although individuals with MCI may decline to vascular or other forms of dementia, the majority of declining MCI patients evaluated in research clinics receive a diagnosis of AD (either in pure form or mixed with other dementia subtypes). (Reproduced with permission from Golomb J, Kluger A, Garrard P, et al. Clinician's Manual on Mild Cognitive Impairment. London, UK: Science Press; 2001.)*
 
@@ -304,7 +304,7 @@ Most patients with PD exhibit at least some decline in attention, working memory
 
 <a id="p871"></a>**[p. 871]**
 
-![Figure 57-3](hazzard8e_ch57_figure57-3.png)
+![Figure 57-3](hazzard8e_ch57_figure57-3.webp)
 
 > *FIGURE 57-3. Change in cognitive diagnostic status over time in a multi-site Parkinson disease (PD) cohort. The number inside each node represents the number of people with the corresponding cognitive status indicated by its color. The nodes with dashed lines represent people with only data from the first visit. The links represent the group participants who continued to the next visit. PDD, PD with dementia; PD-MCI, PD with mild cognitive impairment; PD-NCI, PD with no cognitive impairment. (Reproduced with permission from Phongpreecha T, Cholerton B, Mata IF, et al. Multivariate prediction of dementia in Parkinson’s disease. _NPJ Parkinsons Dis_ . 2020;6:20.)*
 
