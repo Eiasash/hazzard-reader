@@ -185,9 +185,17 @@ function subtractHighlightIntervals(text,span,blockers){
   return parts;
 }
 
+function spansTouch(text,aStart,aEnd,bStart,bEnd,sameBlock){
+  if(aStart<bEnd&&aEnd>bStart)return true;
+  const leftEnd=Math.min(aEnd,bEnd),rightStart=Math.max(aStart,bStart);
+  const gap=text.slice(leftEnd,rightStart);
+  if(!/^\s*$/.test(gap))return false;
+  return sameBlock?sameBlock(leftEnd-1,rightStart):!/[\r\n]/.test(gap);
+}
+
 // Edit canonical character intervals once, before repainting any DOM fragments.
-// Plain same-colour highlights merge when overlapping or touching in the same block;
-// numbered or different-colour highlights stay protected and only the outside part is marked.
+// Same-kind, same-colour highlights merge when overlapping or touching in the same block;
+// opposite-kind (plain vs numbered) or different-colour highlights stay protected.
 function planHighlightStroke(text,start,end,items,options={}){
   if(end<start)[start,end]=[end,start];
   const initial=trimHighlightSpan(text,start,end);
@@ -196,7 +204,8 @@ function planHighlightStroke(text,start,end,items,options={}){
   const sorted=items.filter(m=>m&&m.end>m.start).slice().sort((a,b)=>a.start-b.start||a.end-b.end);
   const protectedItems=[],mergeableItems=[];
   for(const item of sorted){
-    if(!numbered&&!item.protected&&!item.mark?.number&&colour!==undefined&&item.mark?.colour===colour){
+    const sameKind=numbered?Boolean(item.mark?.number):!item.mark?.number;
+    if(!item.protected&&sameKind&&colour!==undefined&&item.mark?.colour===colour){
       mergeableItems.push(item);
     }else{
       protectedItems.push(item);
@@ -207,13 +216,7 @@ function planHighlightStroke(text,start,end,items,options={}){
   if(!unprotected.length){
     return {consumed:[],create:[],openItem:hitProtected[0]||null,choices:hitProtected,noChange:true};
   }
-  const touches=(aStart,aEnd,bStart,bEnd)=>{
-    if(aStart<bEnd&&aEnd>bStart)return true;
-    const leftEnd=Math.min(aEnd,bEnd),rightStart=Math.max(aStart,bStart);
-    const gap=text.slice(leftEnd,rightStart);
-    if(!/^\s*$/.test(gap))return false;
-    return sameBlock?sameBlock(leftEnd-1,rightStart):!/[\r\n]/.test(gap);
-  };
+  const touches=(aStart,aEnd,bStart,bEnd)=>spansTouch(text,aStart,aEnd,bStart,bEnd,sameBlock);
   const available=new Set(mergeableItems);
   const rawResults=[];
   for(const piece of unprotected){
@@ -257,7 +260,8 @@ function planHighlightStroke(text,start,end,items,options={}){
     }
     for(const item of group)consumedSet.add(item);
     const notes=[...new Set(group.map(i=>i.mark?.note).filter(n=>typeof n==='string'&&n.trim().length>0))];
-    create.push({start:entry.start,end:entry.end,notes});
+    const restart=Boolean(group[0]?.mark?.restart);
+    create.push({start:entry.start,end:entry.end,notes,...(restart?{restart:true}:{})});
   }
   if(!consumedSet.size&&!create.length){
     const openItem=unchangedMatch||hitProtected[0]||null;
@@ -269,6 +273,50 @@ function planHighlightStroke(text,start,end,items,options={}){
 function orderedNumberedItems(items){
   return items.filter(i=>i.mark.number).sort((a,b)=>a.start-b.start||a.end-b.end||String(a.id).localeCompare(String(b.id)));
 }
+function pointRunBounds(sorted,idx){
+  if(idx<0||idx>=sorted.length)return null;
+  let start=idx;
+  while(start>0&&!sorted[start].mark.restart)start--;
+  let end=idx+1;
+  while(end<sorted.length&&!sorted[end].mark.restart)end++;
+  return {start,end};
+}
+function pointRunForPosition(items,start,end=start){
+  const sorted=orderedNumberedItems(items);
+  if(!sorted.length)return null;
+  let prevIdx=-1;
+  for(let i=0;i<sorted.length;i++){
+    const item=sorted[i];
+    if(item.start<start||(item.start===start&&item.end<=end))prevIdx=i;
+    else break;
+  }
+  if(prevIdx>=0){
+    const bounds=pointRunBounds(sorted,prevIdx);
+    return {sorted,items:sorted.slice(bounds.start,bounds.end),prev:sorted[prevIdx],...bounds};
+  }
+  if(!sorted[0].mark.restart){
+    const bounds=pointRunBounds(sorted,0);
+    return {sorted,items:sorted.slice(bounds.start,bounds.end),prev:null,...bounds};
+  }
+  return null;
+}
+function pointRunColour(items,start,end=start){
+  const run=pointRunForPosition(items,start,end);
+  if(!run)return null;
+  return (run.prev||run.items[0])?.mark?.colour||null;
+}
+function resolvePointStrokeColour(text,start,end,regionItems,options={}){
+  const {colour,sameBlock=null,allPoints=regionItems,offset=0}=options;
+  if(end<start)[start,end]=[end,start];
+  const initial=trimHighlightSpan(text,start,end);
+  if(!initial)return colour;
+  const [s,e]=initial;
+  const numberedRegion=regionItems.filter(i=>i&&!i.protected&&i.end>i.start&&i.mark?.number);
+  if(colour!==undefined&&numberedRegion.some(i=>i.mark.colour===colour&&spansTouch(text,s,e,i.start,i.end,sameBlock))){
+    return colour;
+  }
+  return pointRunColour(allPoints,offset+s,offset+e)||colour;
+}
 function nextPointNumber(items,start,end=start){
   const sorted=orderedNumberedItems(items);
   let prev=null;
@@ -277,6 +325,61 @@ function nextPointNumber(items,start,end=start){
     else break;
   }
   return prev?(Number(prev.mark.number)||0)+1:1;
+}
+function renumberPointRun(items,targetId,stamp){
+  const sorted=orderedNumberedItems(items);
+  const idx=sorted.findIndex(i=>i.id===targetId);
+  if(idx<0)return false;
+  const bounds=pointRunBounds(sorted,idx);
+  let changed=false;
+  for(let k=bounds.start;k<bounds.end;k++){
+    if(sorted[k].protected)continue;
+    const nextNum=k-bounds.start+1,m=sorted[k].mark;
+    if(m.number!==nextNum){
+      m.number=nextNum;
+      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+      changed=true;
+    }
+  }
+  return changed;
+}
+function renumberAfterPointRemoval(items,targetId,stamp){
+  const sorted=orderedNumberedItems(items);
+  const idx=sorted.findIndex(i=>i.id===targetId);
+  if(idx<0)return false;
+  const bounds=pointRunBounds(sorted,idx);
+  const hadRestart=Boolean(sorted[idx].mark.restart);
+  const remaining=sorted.slice(bounds.start,bounds.end).filter(i=>i.id!==targetId);
+  let changed=false;
+  for(let k=0;k<remaining.length;k++){
+    if(remaining[k].protected)continue;
+    const nextNum=k+1,m=remaining[k].mark;
+    const needRestart=k===0&&hadRestart;
+    if(m.number!==nextNum||(needRestart&&!m.restart)){
+      m.number=nextNum;
+      if(needRestart)m.restart=true;
+      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+      changed=true;
+    }
+  }
+  return changed;
+}
+function recolourPointRun(items,targetId,colour,stamp){
+  const sorted=orderedNumberedItems(items);
+  const idx=sorted.findIndex(i=>i.id===targetId);
+  if(idx<0)return false;
+  const bounds=pointRunBounds(sorted,idx);
+  let changed=false;
+  for(let k=bounds.start;k<bounds.end;k++){
+    if(sorted[k].protected)continue;
+    const m=sorted[k].mark;
+    if(m.colour!==colour){
+      m.colour=colour;
+      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+      changed=true;
+    }
+  }
+  return changed;
 }
 function restartPointsFrom(items,targetId,stamp){
   const sorted=orderedNumberedItems(items);

@@ -2895,7 +2895,14 @@ window.HazzardAnswerHighlights = (() => {
       const found=locatePassage(current.q,source,item);
       if(found&&found.option===option)items.push({id,mark:item,start:found.start,end:found.end});
     }
-    const plan=planHighlightStroke(text,start,end,items,{colour,numbered:Boolean(mark.number),sameBlock:sameBlockForIndex(regionIx)}),now=Date.now();
+    const sameBlock=sameBlockForIndex(regionIx);
+    let pts=null,regionOffset=0;
+    if(mark.number){
+      pts=questionPoints(value);
+      for(const opt of [null,...current.order]){if(opt===option)break;const r=source.find(x=>x.option===opt)?.ix;if(r)regionOffset+=r.s.length+1;}
+    }
+    const strokeColour=mark.number?resolvePointStrokeColour(text,start,end,items,{colour,sameBlock,allPoints:pts,offset:regionOffset}):colour;
+    const plan=planHighlightStroke(text,start,end,items,{colour:strokeColour,numbered:Boolean(mark.number),sameBlock}),now=Date.now();
     if(plan.noChange){
       if(plan.openItem){
         const choices=(plan.choices||[plan.openItem]).map(i=>['answer',i.id]);
@@ -2911,17 +2918,26 @@ window.HazzardAnswerHighlights = (() => {
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
       return id;
     }
-    let pts=null,regionOffset=0;
     if(mark.number){
-      pts=questionPoints(value);
-      for(const opt of [null,...current.order]){if(opt===option)break;const r=source.find(x=>x.option===opt)?.ix;if(r)regionOffset+=r.s.length+1;}
+      const consumedIds=new Set(plan.consumed.map(i=>i.id));
+      pts=pts.filter(p=>!consumedIds.has(p.id));
     }
+    const createdIds=[];
     for(const piece of plan.create){
-      const fields={colour};
+      const fields={colour:strokeColour};
       if(piece.notes.length)fields.note=piece.notes.join('\n');
-      if(mark.number)fields.number=nextPointNumber(pts,regionOffset+piece.start,regionOffset+piece.end);
+      if(mark.number){
+        if(piece.restart)fields.restart=true;
+        fields.number=nextPointNumber(pts,regionOffset+piece.start,regionOffset+piece.end);
+      }
       const id=put(piece.start,piece.end,fields);
-      if(mark.number)pts.push({id,mark:value.items[id],start:regionOffset+piece.start,end:regionOffset+piece.end});
+      if(mark.number){
+        pts.push({id,mark:value.items[id],start:regionOffset+piece.start,end:regionOffset+piece.end});
+        createdIds.push(id);
+      }
+    }
+    if(mark.number&&createdIds.length){
+      for(const id of createdIds)renumberPointRun(pts,id,'updatedAt');
     }
     return {changed:true};
   }
@@ -3005,21 +3021,41 @@ window.HazzardAnswerHighlights = (() => {
   function edit(id,fields,original){
     const value=read(),mark=value.items[id];
     if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error('This highlight changed. Open it again.');
-    const before=(!fields||Object.hasOwn(fields,'colour'))?structuredClone(value.items):null;
+    const before=(!fields||Object.hasOwn(fields,'colour')||Object.hasOwn(fields,'number'))?structuredClone(value.items):null;
     if(fields){
+      const prevPts=Object.hasOwn(fields,'number')&&!fields.number&&mark.number?questionPoints(value):null;
       const next={...mark,...fields,updatedAt:Math.max(Date.now(),mark.updatedAt+1)};
       if(Object.hasOwn(fields,'number')){
-        if(!fields.number){delete next.number;delete next.restart;}
-        else if(!mark.number){
+        if(!fields.number){
+          delete next.number;delete next.restart;
+          value.items[id]=next;
+          if(prevPts)renumberAfterPointRemoval(prevPts,id,'updatedAt');
+        }else if(!mark.number){
           value.items[id]=next;
           const pts=questionPoints(value),self=pts.find(p=>p.id===id);
-          next.number=self?nextPointNumber(pts.filter(p=>p.id!==id),self.start,self.end):1;
+          if(self){
+            const otherPts=pts.filter(p=>p.id!==id);
+            const runColour=pointRunColour(otherPts,self.start,self.end);
+            if(runColour)next.colour=runColour;
+            next.number=nextPointNumber(otherPts,self.start,self.end);
+            renumberPointRun(pts,id,'updatedAt');
+          }else{
+            next.number=1;
+          }
+        }else{
+          value.items[id]=next;
         }
+      }else{
+        value.items[id]=next;
       }
-      value.items[id]=next;
+      if(Object.hasOwn(fields,'colour')&&next.number){
+        recolourPointRun(questionPoints(value),id,next.colour,'updatedAt');
+      }
       write(value);return before?undoAnswerChange(before,value):null;
     }
+    const prevPts=mark.number?questionPoints(value):null;
     value.items[id]={...mark,removed:true,updatedAt:Math.max(Date.now(),mark.updatedAt+1)};
+    if(prevPts)renumberAfterPointRemoval(prevPts,id,'updatedAt');
     write(value);return undoAnswerChange(before,value);
   }
   function restartAtOne(id,original){
