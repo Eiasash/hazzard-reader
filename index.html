@@ -6018,6 +6018,8 @@ function unfinishedAttempt(key,store,plan){
   // Moving the cursor or saving the same choice again does not create a different attempt.
   const {position,at,answers,...state}=attempt;
   if(exam)return {...state,flags:[...attempt.flags].sort(),answers};
+  // Pre-ID papers can only be recognized conservatively by their entire saved record.
+  if(!attempt.attemptId)return {legacyPaper:attempt,timing:store.settings.timing??null,timer:plan?.timer??null};
   const choices=Object.fromEntries(Object.entries(answers).map(([id,{at,...choice}])=>[id,choice]));
   return {...state,answers:choices,timing:store.settings.timing??null,timer:plan?.timer??null};
 }

@@ -86,13 +86,13 @@ window.HazzardPlan = (() => {
   function timer() { return safeRead()?.timer || null; }
   // A paper is identified by a hash of its question ids.
   function paperId(ids) { let h = 2166136261; for (const c of ids.join(',')) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return h; }
-  function startTimer(id, questions, pace) {
+  function startTimer(id, questions, pace, attemptId) {
     const v = read(), now = Date.now();
-    v.timer = {paperId: id, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
+    v.timer = {paperId: id, ...(attemptId ? {attemptId} : {}), limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
     return write(v);
   }
-  function stopTimer(id, clear = false) {
-    const v = read(); if (!v.timer || v.timer.paperId !== id) return v;
+  function stopTimer(id, clear = false, attemptId) {
+    const v = read(); if (!v.timer || v.timer.paperId !== id || v.timer.attemptId !== attemptId) return v;
     v.timer = clear ? null : {...v.timer, done: true, at: Math.max(Date.now(), v.timer.at + 1)};
     return write(v);
   }

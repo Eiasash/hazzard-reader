@@ -1915,9 +1915,14 @@ window.HazzardMCQ = (() => {
 
     let bodyTurn=0,bankStemsLoaded=false,paperConfirm=null;
     // Timed papers keep answers hidden until the paper ends; the clock lives in the study-plan store.
-    function timeLeft(){const t=HazzardPlan.timer();return t?t.limit-(Date.now()-t.start)/1000:0;}
-    function expiredTimedPaper(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&timeLeft()<=0;}
-    function timedRun(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&timeLeft()>0;}
+    function paperTimer(){
+      if(!mockMode||!paper||paper.finished)return null;
+      const t=HazzardPlan.timer();
+      return t&&t.attemptId===paper.attemptId&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done?t:null;
+    }
+    function timeLeft(t=paperTimer()){return t?t.limit-(Date.now()-t.start)/1000:0;}
+    function expiredTimedPaper(){const t=paperTimer();return !!t&&timeLeft(t)<=0;}
+    function timedRun(){const t=paperTimer();return !!t&&timeLeft(t)>0;}
     function finishTimed(shouldRender=true){
       if(!paper||paper.finished)return;
       const byId=new Map(items.map(q=>[q.id,q]));
@@ -1960,7 +1965,7 @@ window.HazzardMCQ = (() => {
         }
       }
       timedUnsure.clear();
-      try{HazzardPlan.stopTimer(HazzardPlan.paperId(paper.ids));}catch{}
+      try{HazzardPlan.stopTimer(HazzardPlan.paperId(paper.ids),false,paper.attemptId);}catch{}
       paper.finished=true;paper.at=Date.now();reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;lastAnswer=null;paperPending=true;
       try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}
       save();
@@ -2139,8 +2144,8 @@ window.HazzardMCQ = (() => {
       const chosen=onePerDecision(shuffle(builderPool())).slice(0,settings.length);if(!chosen.length)return;
       crossed.clear();timedUnsure.clear();
       reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;
-      paper={size:settings.length,ids:chosen.map(q=>q.id),answers:{},finished:false,retry:false,position:0,at:Date.now()};position=0;building=false;paperPending=true;save();
-      if(mockTiming==='timed')try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE);}catch{storageError='The paper clock could not start. The paper is untimed.';}
+      paper={attemptId:crypto.randomUUID(),size:settings.length,ids:chosen.map(q=>q.id),answers:{},finished:false,retry:false,position:0,at:Date.now()};position=0;building=false;paperPending=true;save();
+      if(mockTiming==='timed')try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE,paper.attemptId);}catch{storageError='The paper clock could not start. The paper is untimed.';}
       const builderURL=new URL(location.href);builderURL.searchParams.delete('run');builderURL.searchParams.set('n','builder');
       const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
       if(url.href===location.href){if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(builderURL,history.state,true);else history.replaceState(history.state,'',builderURL);}
@@ -2491,7 +2496,7 @@ window.HazzardMCQ = (() => {
       const list=visible();
       if(action==='review'){reviewingPaper=true;position=0;try{history.replaceState({...history.state,mcqReviewingPaper:true},'');}catch{}render();host.scrollTop=0;return;}
       if(action==='paper-score'){reviewingPaper=false;try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}render();host.scrollTop=0;return;}
-      if(action==='retry-missed'){const missed=list.filter(q=>{if(!isScoredMockQuestion(q))return false;const s=stateFor(q),acc=q.accepted||[q.c];return !s.checked||!acc.includes(s.selected);});if(!missed.length)return;crossed.clear();timedUnsure.clear();reviewingPaper=false;paper.ids=[...new Set(missed.map(q=>q.id))];paper.answers={};paper.finished=false;paper.retry=true;position=0;paperPending=true;try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}save();render();host.scrollTop=0;return;}
+      if(action==='retry-missed'){const missed=list.filter(q=>{if(!isScoredMockQuestion(q))return false;const s=stateFor(q),acc=q.accepted||[q.c];return !s.checked||!acc.includes(s.selected);});if(!missed.length)return;crossed.clear();timedUnsure.clear();reviewingPaper=false;paper.attemptId=crypto.randomUUID();paper.ids=[...new Set(missed.map(q=>q.id))];paper.answers={};paper.finished=false;paper.retry=true;position=0;paperPending=true;try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}save();render();host.scrollTop=0;return;}
       const q=list[position];if(!q)return;
       if(button.dataset.image!==undefined){openImage(button.querySelector('img'));return;}
       if(button.dataset.page){
