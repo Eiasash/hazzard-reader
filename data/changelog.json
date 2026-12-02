@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v394",
+      "date": "2026-12-02",
+      "changes": [
+        "Numbered highlights renumber in order and join when they touch."
+      ]
+    },
+    {
       "version": "v393",
       "date": "2026-12-02",
       "changes": [
