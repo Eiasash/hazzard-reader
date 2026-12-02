@@ -9661,7 +9661,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Slowness is tested by timing a 4.6-m (15-foot) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
+    "back": "Slowness is tested by timing a 4.6-m walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -9699,7 +9699,7 @@
   {
     "id": "ch44-study-recall-5",
     "chapter": "44",
-    "front": "Below which EF does Hazzard generally advise against ASV for central sleep apnea in heart failure?",
+    "front": "Below which ejection fraction (EF) does Hazzard generally advise against ASV for central sleep apnea in heart failure?",
     "back": "Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an ejection fraction below 45% and generally advises against ASV in this group (p649). Current practice (not the book): SERVE-HF enrolled patients with LVEF ≤45% in symptomatic chronic heart failure with predominantly central sleep apnea. SERVE-HF found higher mortality with its ASV device in this population. The AASM limits consideration of ASV for central apnea in HFrEF to experienced centers with shared decision-making and close follow-up. AASM 2025, recommendation 4",
     "questionIds": [],
     "recallKeys": [
@@ -10575,7 +10575,7 @@
     "id": "ch97-study-recall-3",
     "chapter": "97",
     "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
-    "back": "Triple the usual daily hydrocortisone dose (to about 60 mg total) for 3 days when fever is 38.6 °C (101.5 °F) or higher, and give 100 mg intramuscular hydrocortisone if oral intake is not possible (p1526, p1531–p1532).",
+    "back": "Triple the usual daily hydrocortisone dose (to about 60 mg total) for 3 days when fever is 38.6 °C or higher, and give 100 mg intramuscular hydrocortisone if oral intake is not possible (p1526, p1531–p1532).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-3"
@@ -10860,8 +10860,8 @@
   {
     "id": "ch101-study-recall-8",
     "chapter": "101",
-    "front": "At what glucocorticoid doses, and with what relative infection risks, did Medicare beneficiaries over 75 with RA show increased serious-infection rates?",
-    "back": "For Medicare beneficiaries with RA older than 75 years, p1618 reports 20%, 32%, and 47% increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day, respectively, compared with a 13% risk without glucocorticoids (printed wording). Current practice (not the book): in the source (Medicare RA patients ≥75 y on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted HRs vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.",
+    "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
+    "back": "For adults with RA older than 75 years, p1618 reports 20%, 32%, and 47% increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day, respectively, compared with a 13% risk without glucocorticoids (printed wording). Current practice (not the book): in the source cohort (adults ≥75 years with RA on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted hazard ratios vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-8"
@@ -11069,7 +11069,7 @@
     "id": "ch104-study-recall-8",
     "chapter": "104",
     "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current US guidance differ?",
-    "back": "PJ placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection. Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the ADA does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
+    "back": "Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection. Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the ADA does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
@@ -11116,7 +11116,7 @@
     "id": "ch104-study-recall-12",
     "chapter": "104",
     "front": "What is the classic definition of fever of unknown origin (FUO)?",
-    "back": "Classic fever of unknown origin is a temperature above 38.3 °C (101 °F) lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).",
+    "back": "Classic fever of unknown origin is a temperature above 38.3 °C lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-12"
@@ -11128,7 +11128,7 @@
   {
     "id": "ch104-study-recall-13",
     "chapter": "104",
-    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace SLE as the leading autoimmune causes?",
+    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
     "back": "Nearly one in four; giant cell arteritis (GCA) and polyarteritis nodosa (PAN) replace SLE, which is essentially absent as a cause of FUO in older cohorts (p1675).",
     "questionIds": [],
     "recallKeys": [
@@ -11220,7 +11220,7 @@
     "id": "ch105-study-recall-8",
     "chapter": "105",
     "front": "What vital-sign criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2°C (below 98.96°F), systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
+    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-8"
@@ -11428,7 +11428,7 @@
   {
     "id": "ch108-study-recall-11",
     "chapter": "108",
-    "front": "In the Rochester community cohort, what proportion of high-risk older adults (CHF or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
+    "front": "In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
     "back": "10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).",
     "questionIds": [],
     "recallKeys": [
@@ -11528,14 +11528,14 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. NICE NG222, recommendations 1.4.16–1.4.18, 2022.",
+    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
     ],
     "fromRecall": true,
     "answerSource": {
-      "label": "NICE NG222, recommendations 1.4.16–1.4.18, 2022",
+      "label": "National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022",
       "href": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication"
     },
     "studyReference": {
@@ -12455,8 +12455,8 @@
   {
     "id": "ch0-study-17",
     "chapter": "law",
-    "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבי\"ח גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, §3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש ע\"י הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, §3.3).",
+    "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
+    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, §3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, §3.3).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
@@ -12823,7 +12823,7 @@
     "id": "ch53-study-recall-7",
     "chapter": "53",
     "front": "Is nonsurgical care excluded for every hip fracture?",
-    "back": "No. It may be considered for selected patients, including those with very high surgical risk, very short life expectancy, or advanced dementia with contractures; prior function and goals matter. (p. 797)",
+    "back": "No. It may be considered for selected patients, including those with very high surgical risk, very short life expectancy, or advanced dementia with contractures; prior function and goals matter (p797).",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-7"
@@ -12836,7 +12836,7 @@
     "id": "ch53-study-recall-12",
     "chapter": "53",
     "front": "What nonmedical factors can determine safe discharge home?",
-    "back": "Home layout, social support, caregiver availability and resources, alongside mobility and self-care ability; a home assessment by therapy staff supplies essential information. (p. 798)",
+    "back": "Home layout, social support, caregiver availability and resources, alongside mobility and self-care ability; a home assessment by therapy staff supplies essential information (p798).",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-12"
@@ -13382,7 +13382,7 @@
     "id": "ch50-study-4",
     "chapter": "50",
     "front": "What does the Timed Up and Go include besides walking?",
-    "back": "Rising from the chair, turning after walking 3 m (ten feet), returning to the chair and sitting down. (p744)",
+    "back": "Rising from the chair, turning after walking 3 m, returning to the chair and sitting down. (p744)",
     "questionIds": [],
     "recallKeys": [
       "50s:4"
@@ -13888,7 +13888,7 @@
   {
     "id": "ch16-study-12",
     "chapter": "16",
-    "front": "Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?",
+    "front": "Which bladder-drainage method reduces catheter-associated urinary tract infection (UTI) risk in neurogenic bladder after paraplegia?",
     "back": "Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).",
     "questionIds": [],
     "recallKeys": [
@@ -14006,7 +14006,7 @@
   {
     "id": "ch39-study-6",
     "chapter": "39",
-    "front": "Which ECG feature can support hypothermia?",
+    "front": "Which electrocardiogram (ECG) feature can support hypothermia?",
     "back": "J or Osborne waves after the QRS are relatively specific and can disappear as temperature returns toward normal. (p583)",
     "questionIds": [],
     "recallKeys": [
@@ -18271,7 +18271,7 @@
     "id": "ch37-study-5",
     "chapter": "37",
     "front": "Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?",
-    "back": "Sildenafil and vardenafil must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with PDE-6 to cause a “blue haze”; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than 30 minutes (p. 552).",
+    "back": "Sildenafil and vardenafil must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with phosphodiesterase-6 (PDE-6) to cause a “blue haze”; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than 30 minutes (p. 552).",
     "questionIds": [],
     "recallKeys": [
       "37s:5"
@@ -19947,7 +19947,7 @@
   {
     "id": "ch12-study-6",
     "chapter": "12",
-    "front": "What did the 2015 Medicare figure of 29% measure?",
+    "front": "What did the 2015 US dispensing-cohort figure of 29% measure?",
     "back": "The estimated proportion who filled at least one prescription on the 2015 Beers list of drugs to avoid in older adults. (p174)",
     "questionIds": [],
     "recallKeys": [
@@ -20065,7 +20065,7 @@
     "id": "ch12-study-15",
     "chapter": "12",
     "front": "Which routine primary care encounter can bring the elements together?",
-    "back": "An annual wellness visit can bring patient goals, medication review, mentation and mobility into a coordinated discussion with the patient and family. (p177)",
+    "back": "A structured preventive primary care visit can bring patient goals, medication review, mentation and mobility into a coordinated discussion with the patient and family. (p177)",
     "questionIds": [],
     "recallKeys": [
       "12s:15"
