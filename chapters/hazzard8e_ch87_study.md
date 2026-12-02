@@ -40,7 +40,7 @@ A large firm rectal plug calls for gentle manual evacuation before inserting an 
 
 <span data-exam-ids="mcq-0b3a1e91eb40ee076419243b" data-reader-metadata="exam"></span>**Evidence quality and treatment sequence answer different questions.** The comparison of trials on page 1372 assigned level one to PEG in adults, meaning consistent findings from well-conducted studies, and level two to psyllium and lactulose. Evidence specific to frail older residents was less extensive. For an ambulant person who drinks well and has uncomplicated constipation, Table 87-11 begins with psyllium and fluids, adding bedtime senna if symptoms persist and then sorbitol or lactulose if needed. For a bedridden patient or one with neurologic disease or prior impaction, it starts with bedtime senna plus sorbitol or lactulose, then uses PEG if symptoms persist; for rectal outlet delay, it uses regular glycerin suppositories (or bisacodyl second-line) paired with post-breakfast toileting (<a href="?chapter=87#p1372">p1372</a>, <a href="?chapter=87#p1378">p1378</a>–<a href="?chapter=87#p1380">p1380</a>).
 
-> Current practice (not the book): For adults with chronic idiopathic constipation, AGA/ACG (American College of Gastroenterology) strongly recommends polyethylene glycol and conditionally suggests fiber, particularly psyllium. Fluid tolerance and the risk of impaction still guide selection in frail older patients. [AGA/ACG constipation guideline, 2023](https://gastro.org/clinical-guidance/pharmacological-management-of-chronic-idiopathic-constipation-cic/).
+> Current practice (not the book): For adults with chronic idiopathic constipation, the American Gastroenterological Association (AGA) and American College of Gastroenterology (ACG) strongly recommend polyethylene glycol and conditionally suggest fiber, particularly psyllium. Fluid tolerance and the risk of impaction still guide selection in frail older patients. [AGA/ACG constipation guideline, 2023](https://gastro.org/clinical-guidance/pharmacological-management-of-chronic-idiopathic-constipation-cic/).
 
 **Match the agent to its mechanism.** Lactulose is a nonabsorbed disaccharide. Colonic bacteria ferment it, leaving an osmotic load that retains water and may cause gas and cramps. PEG retains water without depending on bacterial activation. Senna stimulates myenteric activity and typically acts in eight to twelve hours, making bedtime administration practical. Bisacodyl is activated by intestinal brush-border enzymes. Excessive softening can aggravate leakage in a patient with a weak anal sphincter (<a href="?chapter=87#p1372">p1372</a>–<a href="?chapter=87#p1376">p1376</a>).
 
@@ -50,7 +50,7 @@ When an opioid is necessary, assess for impaction, start an effective laxative a
 
 ## Distinguishing risk factors from normal aging
 
-<span data-exam-ids="mcq-da57058ee45d9336a52750e4 mcq-c35e64bb9f1ba0dc91fc878d" data-reader-metadata="exam"></span>A medication review is part of the examination. Antipsychotics with antimuscarinic effects and tricyclic antidepressants interfere with cholinergic contraction. Verapamil inhibits lower-bowel smooth-muscle activity. Calcium supplements, aluminum antacids, NSAIDs, potassium-binding resins, and oral iron (unlike intravenous iron) can also aggravate constipation. In a bedbound patient with poor intake, high TSH, low ferritin and fecal loading, review the indication for quetiapine and taper it if appropriate. Iron deficiency and thyroid under-replacement require attention in their own right. Adding oral iron or reducing thyroid replacement would not relieve the current stool burden (Table 87-5, <a href="?chapter=87#p1359">p1359</a>, <a href="?chapter=87#p1361">p1361</a>).
+<span data-exam-ids="mcq-da57058ee45d9336a52750e4 mcq-c35e64bb9f1ba0dc91fc878d" data-reader-metadata="exam"></span>A medication review is part of the examination. Antipsychotics with antimuscarinic effects and tricyclic antidepressants interfere with cholinergic contraction. Verapamil inhibits lower-bowel smooth-muscle activity. Calcium supplements, aluminum antacids, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium-binding resins, and oral iron (unlike intravenous iron) can also aggravate constipation. In a bedbound patient with poor intake, high thyroid-stimulating hormone (TSH), low ferritin and fecal loading, review the indication for quetiapine and taper it if appropriate. Iron deficiency and thyroid under-replacement require attention in their own right. Adding oral iron or reducing thyroid replacement would not relieve the current stool burden (Table 87-5, <a href="?chapter=87#p1359">p1359</a>, <a href="?chapter=87#p1361">p1361</a>).
 
 In healthy young volunteers, black coffee increased rectosigmoid motility within four minutes (a reaction not seen with hot water, implying caffeine triggers the gastrocolic reflex). This observation does not establish whether coffee relieves constipation in frail older patients, whose response to caffeine is undocumented, and contrasts with the sustained inhibitory effects of calcium-channel blockade or antimuscarinic drugs (<a href="?chapter=87#p1359">p1359</a>–<a href="?chapter=87#p1360">p1360</a>, <a href="?chapter=87#p1370">p1370</a>).
 
@@ -104,7 +104,7 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 
 ### Nonpharmacologic Management
 - Target **20 to 35 g daily** of dietary fiber, starting low at **3 to 4 g daily** and titrating upward to limit bloating (<a href="?chapter=87#p1370">p1370</a>).
-- Drinking **1.5 to 2 L daily** significantly enhanced the effect of added fiber in a randomized trial of adults aged **18 to 50 years**, though this volume is often impractical for frail older adults; in nursing homes, offering two extra **240-mL (8-oz)** drinks daily improved bowel frequency and reduced laxative use (<a href="?chapter=87#p1370">p1370</a>).
+- Drinking **1.5 to 2 L daily** significantly enhanced the effect of added fiber in a randomized trial of adults aged **18 to 50 years**, though this volume is often impractical for frail older adults; in nursing homes, offering two extra **240-mL** drinks daily improved bowel frequency and reduced laxative use (<a href="?chapter=87#p1370">p1370</a>).
 - Schedule unhurried post-breakfast toileting to use the gastrocolic reflex, place a footstool under the feet to improve leverage, provide access to a real toilet rather than bedpans, and consider gentle **10-minute** right-to-left abdominal massage (<a href="?chapter=87#p1366">p1366</a>, <a href="?chapter=87#p1370">p1370</a>–<a href="?chapter=87#p1371">p1371</a>).
 - In individual trials summarized in a Cochrane review of biofeedback for dyssynergic defecation, symptoms improved at **3 months** in **70%** of biofeedback patients compared with **23%** of diazepam patients; in a separate trial, symptoms improved at both **6 and 12 months** in **80%** of biofeedback patients compared with **22%** of laxative patients, though overall evidence quality was low due to methodological limitations and bias (<a href="?chapter=87#p1370">p1370</a>–<a href="?chapter=87#p1371">p1371</a>).
 
@@ -118,7 +118,7 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 - **Docusate:** Avoid docusate because it has little or no laxative action even at **300 mg daily** (<a href="?chapter=87#p1376">p1376</a>), despite being the most commonly prescribed agent in United States nursing homes (<a href="?chapter=87#p1372">p1372</a>).
 - **Suppositories:** Glycerin suppositories are first-line for rectal outlet delay and bisacodyl suppositories are second-line; onset is **5 to 45 minutes** (<a href="?chapter=87#p1377">p1377</a>).
 - **Secretagogues:** **Lubiprostone (24 μg twice daily)**, **linaclotide**, and **plecanatide** (trial doses of **3 mg** and **6 mg**) are effective but costly, with limited older-adult trial data (<a href="?chapter=87#p1377">p1377</a>).
-- **Prucalopride:** This selective 5-HT4 agonist is not associated with major adverse cardiovascular events, unlike older 5-HT4 agents such as cisapride and tegaserod (<a href="?chapter=87#p1377">p1377</a>).
+- **Prucalopride and newer/refractory options:** Prucalopride, a selective 5-hydroxytryptamine type 4 (5-HT4) agonist, is not associated with major adverse cardiovascular events, unlike older 5-HT4 agents such as cisapride and tegaserod (<a href="?chapter=87#p1377">p1377</a>). Tenapanor (a sodium-hydrogen exchanger isoform 3 inhibitor) lacks older-adult trial data, while refractory modalities—including transanal irrigation, surgical colectomy or pelvic-floor repair, and bilateral transcutaneous tibial nerve stimulation—have limited geriatric evidence (<a href="?chapter=87#p1377">p1377</a>–<a href="?chapter=87#p1378">1378</a>).
 - **PAMORAs (peripherally acting μ-opioid receptor antagonists) for opioid-induced constipation:** Hazzard reports **more than 3** complete spontaneous bowel movements (CSBMs) in **52%** of naldemedine patients compared with **35%** of placebo patients, and **3 or more** CSBMs per week in **42%** of naloxegol patients compared with **29%** of placebo patients (<a href="?chapter=87#p1378">p1378</a>).
   > Current practice (not the book): The pivotal trials measured spontaneous bowel movements, without requiring a sense of complete evacuation. Responders had at least three per week and at least one more than baseline for nine of twelve weeks, including three of the last four. [COMPOSE trials](https://pubmed.ncbi.nlm.nih.gov/28576452/) · [KODIAC trials](https://doi.org/10.1056/NEJMoa1310246)
 - **Table 87-9 laxative mechanisms (<a href="?chapter=87#p1373">p1373</a>–<a href="?chapter=87#p1374">p1374</a>):** Sodium picosulfate is hydrolyzed by colonic bacteria and bisacodyl is hydrolyzed by intestinal and colonic brush-border enzymes into the same active metabolite with antiabsorptive, secretory, and prokinetic effects. The table groups lactulose and sorbitol together as "Nonabsorbable disaccharides" fermented by colonic bacteria *[sic — lactulose is a disaccharide; sorbitol is a sugar alcohol]*. PEG osmotically increases intraluminal fluid, and senna and related anthraquinones alter electrolyte transport via increased intraluminal fluid, stimulate the myenteric plexus, and increase motility.
@@ -129,8 +129,8 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 
 <details><summary>Answer</summary>
 
-Table 87-1 prints at least two features on **more than 25% of occasions for at least 12 weeks in the last 12 months**, including **2 or fewer bowel movements per week**, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (<a href="?chapter=87#p1354">p1354</a>).
-> Current practice (not the book): Rome V (May 2026) renames category C2 to **chronic constipation** and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. [Rome Foundation, Rome V C2](https://theromefoundation.org/rome-v-criteria/) · [Gastroenterology, May 2026](https://pubmed.ncbi.nlm.nih.gov/41713703/).
+Table 87-1 prints at least two features on <strong>more than 25% of occasions for at least 12 weeks in the last 12 months</strong>, including <strong>2 or fewer bowel movements per week</strong>, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (<a href="?chapter=87#p1354">p1354</a>).
+> Current practice (not the book): Rome V (May 2026) renames category C2 to <strong>chronic constipation</strong> and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. [Rome Foundation, Rome V C2](https://theromefoundation.org/rome-v-criteria/) · [Gastroenterology, May 2026](https://pubmed.ncbi.nlm.nih.gov/41713703/).
 
 </details>
 
@@ -138,7 +138,7 @@ Table 87-1 prints at least two features on **more than 25% of occasions for at l
 
 <details><summary>Answer</summary>
 
-Constipation prevalence in North America is **12% to 19%**, and approximately **63 million** people meet Rome II criteria (<a href="?chapter=87#p1354">p1354</a>).
+Constipation prevalence in North America is <strong>12% to 19%</strong>, and approximately <strong>63 million</strong> people meet Rome II criteria (<a href="?chapter=87#p1354">p1354</a>).
 
 </details>
 
@@ -146,7 +146,7 @@ Constipation prevalence in North America is **12% to 19%**, and approximately **
 
 <details><summary>Answer</summary>
 
-Total gut transit extends to **6 to more than 14 days** in bedridden or institutionalized older adults with constipation, compared with a normal total transit time of **under 72 hours** (<a href="?chapter=87#p1356">p1356</a>).
+Total gut transit extends to <strong>6 to more than 14 days</strong> in bedridden or institutionalized older adults with constipation, compared with a normal total transit time of <strong>under 72 hours</strong> (<a href="?chapter=87#p1356">p1356</a>).
 
 </details>
 
@@ -154,7 +154,7 @@ Total gut transit extends to **6 to more than 14 days** in bedridden or institut
 
 <details><summary>Answer</summary>
 
-**59%** of patients with Parkinson disease meet Rome criteria for constipation, compared with **21%** of age-matched controls (<a href="?chapter=87#p1360">p1360</a>).
+<strong>59%</strong> of patients with Parkinson disease meet Rome criteria for constipation, compared with <strong>21%</strong> of age-matched controls (<a href="?chapter=87#p1360">p1360</a>).
 
 </details>
 
@@ -162,8 +162,8 @@ Total gut transit extends to **6 to more than 14 days** in bedridden or institut
 
 <details><summary>Answer</summary>
 
-Older adults are particularly susceptible to potentially irreversible tardive dyskinesia. The book advises avoiding **continuous metoclopramide for more than 12 weeks** and encourages a **two-week drug holiday** or a tolerated dose reduction, with tight glucose control when clinically feasible (<a href="?chapter=87#p1361">p1361</a>).
-> Current practice (not the book): The US boxed warning addresses **total** treatment exposure; a holiday does not reset the 12-week limit. [Reglan prescribing information, Boxed Warning](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397).
+Older adults are particularly susceptible to potentially irreversible tardive dyskinesia. The book advises avoiding <strong>continuous metoclopramide for more than 12 weeks</strong> and encourages a <strong>two-week drug holiday</strong> or a tolerated dose reduction, with tight glucose control when clinically feasible (<a href="?chapter=87#p1361">p1361</a>).
+> Current practice (not the book): The US boxed warning addresses <strong>total</strong> treatment exposure; a holiday does not reset the 12-week limit. [Reglan prescribing information, Boxed Warning](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397).
 
 </details>
 
@@ -171,7 +171,7 @@ Older adults are particularly susceptible to potentially irreversible tardive dy
 
 <details><summary>Answer</summary>
 
-A postvoid residual (PVR) **greater than 100 mL** defined urinary retention; constipation increased retention risk **4-fold** (<a href="?chapter=87#p1362">p1362</a>).
+A postvoid residual (PVR) <strong>greater than 100 mL</strong> defined urinary retention; constipation increased retention risk <strong>4-fold</strong> (<a href="?chapter=87#p1362">p1362</a>).
 
 </details>
 
@@ -179,7 +179,7 @@ A postvoid residual (PVR) **greater than 100 mL** defined urinary retention; con
 
 <details><summary>Answer</summary>
 
-The chapter recommends **20 to 35 g daily** of fiber (starting at **3 to 4 g daily** and titrating upward). A fluid intake of **1.5 to 2 L daily** enhanced the effect of fiber in a randomized controlled trial of adults aged **18 to 50 years**, although this volume is often impractical for frail older adults (<a href="?chapter=87#p1370">p1370</a>).
+The chapter recommends <strong>20 to 35 g daily</strong> of fiber (starting at <strong>3 to 4 g daily</strong> and titrating upward). A fluid intake of <strong>1.5 to 2 L daily</strong> enhanced the effect of fiber in a randomized controlled trial of adults aged <strong>18 to 50 years</strong>, although this volume is often impractical for frail older adults (<a href="?chapter=87#p1370">p1370</a>).
 
 </details>
 

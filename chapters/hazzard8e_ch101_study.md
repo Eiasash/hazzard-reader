@@ -9,10 +9,10 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - The 2010 American College of Rheumatology and European League Against Rheumatism (ACR/EULAR) criteria (**Table 101-1**) combine joint involvement, serology, acute-phase reactants, and symptom duration; the textbook table prints a **score above 6** as definite RA (p1608).
   > Current practice (not the book): the original 2010 ACR/EULAR criteria require a score of ≥6/10 (a score of exactly 6 qualifies) — Aletaha et al., Arthritis Rheum 2010, Table 3.
 - Entry criterion: at least **1** joint with definite clinical synovitis, not better explained by another disease (Table 101-1, p1608)
-- Table 101-1 domain points (p1608) assign points across four domains: joint involvement scores **0** for 1 large joint, **1** for 1 to 3 large joints, **2** for 1 to 3 small joints, **3** for 4 to 10 small joints, and **5** for more than 10 joints (including at least 1 small joint); serology scores **0** for negative rheumatoid factor (RF) and anti-citrullinated protein antibodies (ACPA), **2** for low-positive, and **3** for high-positive; acute-phase reactants score **0** for normal and **1** for abnormal CRP or ESR; and symptom duration scores **0** for fewer than 6 weeks and **1** for **6 weeks or longer**.
+- Table 101-1 domain points (p1608) assign points across four domains: joint involvement scores **0** for 1 large joint, **1** for 1 to 3 large joints, **2** for 1 to 3 small joints, **3** for 4 to 10 small joints, and **5** for more than 10 joints (including at least 1 small joint); serology scores **0** for negative rheumatoid factor (RF) and anti-citrullinated protein antibodies (ACPA), **2** for low-positive, and **3** for high-positive; acute-phase reactants score **0** for normal and **1** for abnormal C-reactive protein (CRP) or erythrocyte sedimentation rate (ESR); and symptom duration scores **0** for fewer than 6 weeks and **1** for **6 weeks or longer**.
   > *[sic — the 2010 ACR/EULAR table scores 2–10 large joints as one point; the book's "1–3 large joints" row overlaps its zero-point row.]* [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046)
 - The 2010 criteria development cohorts had a mean age of **46 to 58 years**, so their usefulness for diagnosing **late-onset rheumatoid arthritis (LORA, onset older than 60 years)** has not been established (p1607).
-- Anti-cyclic citrullinated peptide (anti-CCP) antibodies match IgM rheumatoid factor in sensitivity (**70% to 78%**) across early and established disease while providing higher specificity (**88% to 96%**), and unlike RF their incidence does not appear to rise with normal aging (p1608).
+- Anti-cyclic citrullinated peptide (anti-CCP) antibodies match immunoglobulin M (IgM) rheumatoid factor in sensitivity (**70% to 78%**) across early and established disease while providing higher specificity (**88% to 96%**), and unlike RF their incidence does not appear to rise with normal aging (p1608).
 
 - A synovial white-cell count above **2,000/µL** suggests inflammatory or infectious arthritis ([p783](?chapter=52#p783)). Chapter 101 prints 2,000–20,000/mL, equivalent to only 2–20/µL ([p1608](?chapter=101#p1608)).
 
@@ -22,7 +22,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Overall, women are affected **2 to 3 times** more often than men, but this **female predominance narrows in late-onset disease** (p1608), where LORA occurs with a roughly equal male-to-female ratio (p1610).
 - Incidence peaks in the **6th to 8th decades** (p1608), while rheumatoid factor prevalence rises with normal aging to approximately **30% by age 90** (p1610).
 
-## LORA clinical pattern (p1610)
+## LORA clinical pattern
 <span data-exam-page="1610"></span>
 
 - Late-onset RA typically presents with acute onset, **oligoarticular disease (2 to 6 joints)** affecting large and proximal joints, systemic complaints such as weight loss, absent rheumatoid nodules, common sicca symptoms, elevated ESR, and frequently negative rheumatoid factor (p1610).
@@ -35,24 +35,24 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - Functional status is graded by ACR global functional classes I through IV (**Table 101-3**, p1611).
 - Older patients with **more than 10 years** of RA are at particular risk of **cervical spine and atlantoaxial instability**, an important consideration before intubation (p1612).
-- **Vectra DA** is a 12-protein blood test for RA disease activity. Hazzard describes it as US FDA-approved and as a complement to clinical judgment (p1612).
+- **Vectra DA** is a 12-protein blood test for RA disease activity. Hazzard describes it as US Food and Drug Administration (FDA)-approved and as a complement to clinical judgment (p1612).
   > Current practice (not the book): Labcorp identifies Vectra as its laboratory-developed test and states that it lacks FDA clearance or approval. [Labcorp sample report, test 504965, 2022](https://files.labcorp.com/testmenu-d8/sample_reports/504965.pdf).
 - Rheumatoid nodules occur in up to **40%** of seropositive White patients, and pleuritis or pericarditis occurs in **20% to 30%** (usually asymptomatic) (p1613).
 
 ## RA — pharmacotherapy
-- Under the 2021 ACR guideline, methotrexate monotherapy (which inhibits dihydrofolic acid reductase, given with daily folic acid) is strongly recommended as first-line therapy for DMARD-naive moderate-to-high disease activity, started **without short- or long-term glucocorticoids** (pp1614–1616). Leflunomide inhibits pyrimidine synthesis, matches methotrexate in efficacy, and has a **14-day** half-life, with chelation by cholestyramine (p1614).
+- Under the 2021 ACR guideline, methotrexate monotherapy (which inhibits dihydrofolic acid reductase, given with daily folic acid) is strongly recommended as first-line therapy for disease-modifying antirheumatic drug (DMARD)-naive moderate-to-high disease activity, started **without short- or long-term glucocorticoids** (pp1614–1616). Leflunomide inhibits pyrimidine synthesis, matches methotrexate in efficacy, and has a **14-day** half-life, with chelation by cholestyramine (p1614).
 - Hydroxychloroquine is dosed at **5 mg/kg** with **annual ocular screening**, preferably using optical coherence tomography (OCT), and should be avoided in macular degeneration or inoperable dense cataracts (p1614).
 
 > Current practice (not the book): Use actual body weight when calculating hydroxychloroquine dose and generally stay at or below 5 mg/kg/day. Baseline retinal assessment and subsequent screening depend on duration, kidney function and other toxicity risks. OCT and wide-pattern fundus autofluorescence are core screening methods in the updated recommendations. [AAO hydroxychloroquine retinopathy recommendations, 2025 revision](https://pubmed.ncbi.nlm.nih.gov/41232611/).
-- If disease is not at target on maximally tolerated methotrexate, adding a biologic or targeted synthetic DMARD (tsDMARD) is preferred over triple conventional synthetic DMARD therapy (pp1615–1616). In special populations (Table 101-5, p1616), add a non-TNF biologic or tsDMARD in NYHA class III or IV heart failure with inadequate response to csDMARDs, prefer rituximab in lymphoproliferative disorders, prefer adding a conventional synthetic DMARD over a biologic or tsDMARD if not at target (and avoid starting or escalating glucocorticoids) after serious infection in the prior **12 months**, and prefer abatacept if a biologic is needed in nontuberculous mycobacterial lung disease; once at target for **6 months or more**, continuing all DMARDs is preferred over dose reduction, gradual withdrawal, or abrupt discontinuation.
+- If disease is not at target on maximally tolerated methotrexate, adding a biologic or targeted synthetic DMARD (tsDMARD) is preferred over triple conventional synthetic DMARD therapy (pp1615–1616). In special populations (Table 101-5, p1616), add a non-tumor necrosis factor (non-TNF) biologic or tsDMARD in New York Heart Association (NYHA) class III or IV heart failure with inadequate response to conventional synthetic DMARDs (csDMARDs), prefer rituximab in lymphoproliferative disorders, prefer adding a conventional synthetic DMARD over a biologic or tsDMARD if not at target (and avoid starting or escalating glucocorticoids) after serious infection in the prior **12 months**, and prefer abatacept if a biologic is needed in nontuberculous mycobacterial lung disease; once at target for **6 months or more**, continuing all DMARDs is preferred over dose reduction, gradual withdrawal, or abrupt discontinuation.
 
 > Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for patients with an inadequate response or intolerance to at least one TNF (tumor necrosis factor) blocker. The boxed warnings address major cardiovascular events, cancer, thrombosis and death. Discuss these risks before treatment, particularly in older adults with cardiovascular risk, a smoking history or malignancy risk. [FDA JAK (Janus kinase)-inhibitor safety communication, 2021](https://www.fda.gov/safety/medical-product-safety-information/janus-kinase-jak-inhibitors-drug-safety-communication-fda-requires-warnings-about-increased-risk).
 
 ## RA — biologics safety & steroids
 
 - CONSIDER mnemonic for biologic safety in older adults (**Table 101-6**): Comorbidities, Opportunistic infections, Novel presentation of side effects, Screening, Immunization, Drug dosing and interactions, Evaluate, Remaining lifespan (p1618)
-- In Medicare beneficiaries with RA **older than 75 years**, Hazzard reports **20%, 32%, and 47% increased risk** of serious infection with glucocorticoid doses of **5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day**, respectively, compared with a **13% risk** without glucocorticoids (printed wording, p1618).
-  > Current practice (not the book): in the source (Medicare RA patients ≥75 y on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted HRs vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.
+- In a large cohort of adults with RA **older than 75 years**, Hazzard reports **20%, 32%, and 47% increased risk** of serious infection with glucocorticoid doses of **5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day**, respectively, compared with a **13% risk** without glucocorticoids (printed wording, p1618).
+  > Current practice (not the book): in the source cohort (adults ≥75 years with RA on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted hazard ratios vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.
 
 <span data-exam-page="1617"></span>
 
@@ -66,7 +66,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - **Late-onset lupus (LOL)** is defined as symptom onset after **age 55** and accounts for approximately **10%** of all lupus cases (p1619).
 - In the UK General Practice Research Database, peak lupus incidence occurred at ages **50 to 54 years** in women and **70 to 74 years** in men (p1619).
-- The 2019 EULAR/ACR criteria (**Table 101-7**) use an **ANA titer of 1:80 or higher** as the entry criterion; however, low-titer ANA may be present in up to **one-third** of older adults (lowering specificity), while specific anti-dsDNA (**31% to 86%**) and anti-Sm (**0% to 24%**) antibodies are less consistently present in late-onset lupus (p1620).
+- The 2019 EULAR/ACR criteria (**Table 101-7**) use an **ANA titer of 1:80 or higher** as the entry criterion; however, low-titer ANA may be present in up to **one-third** of older adults (lowering specificity), while specific anti-double-stranded DNA (anti-dsDNA, **31% to 86%**) and anti-Smith (anti-Sm, **0% to 24%**) antibodies are less consistently present in late-onset lupus (p1620).
 
 <span data-exam-page="1621"></span>
 
@@ -140,12 +140,12 @@ RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. 
 
 </details>
 
-**5. At what glucocorticoid doses, and with what relative infection risks, did Medicare beneficiaries over 75 with RA show increased serious-infection rates?**
+**5. At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?**
 
 <details data-recall-key="101s:recall-8"><summary>Answer</summary>
 
-For Medicare beneficiaries with RA older than 75 years, p1618 reports **20%, 32%, and 47% increased risk** of serious infection at **5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day**, respectively, compared with a **13% risk** without glucocorticoids (printed wording).
-> Current practice (not the book): in the source (Medicare RA patients ≥75 y on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted HRs vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.
+For adults with RA older than 75 years, p1618 reports 20%, 32%, and 47% increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day, respectively, compared with a 13% risk without glucocorticoids (printed wording).
+> Current practice (not the book): in the source cohort (adults ≥75 years with RA on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted hazard ratios vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.
 
 </details>
 
@@ -169,8 +169,8 @@ Late-onset lupus has a female-to-male ratio of about 4:1, compared with about 9:
 
 <details data-recall-key="101s:recall-11"><summary>Answer</summary>
 
-Hazzard dates initial FDA approval to **2011** and the expanded active lupus nephritis indication to **2021** (pp1621–1622).
-> Current practice (not the book): the US supplemental approval was issued in **December 2020**. [FDA approval letter, 2020](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/125370Orig1s073_761043Orig1s013ltr.pdf).
+Hazzard dates initial FDA approval to 2011 and the expanded active lupus nephritis indication to 2021 (pp1621–1622).
+> Current practice (not the book): the US supplemental approval was issued in December 2020. [FDA approval letter, 2020](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/125370Orig1s073_761043Orig1s013ltr.pdf).
 
 </details>
 

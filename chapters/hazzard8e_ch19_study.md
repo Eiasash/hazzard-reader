@@ -10,7 +10,7 @@ Study summary of Chapter 19; the book and the full chapter are the reference.
 - Common elements: financial risk sharing, quality measurement, care coordination and population health management (p264-266).
 - Upside risk rewards performance; downside risk permits losses. Bundles cover an episode; capitation pays per person. Quality thresholds help prevent withholding beneficial care (p265).
 
-**Models in the United States**
+**Coordinated care models**
 - Medical homes coordinate comprehensive, accessible primary care; ACOs (accountable care organizations) span wider provider networks and share savings or risk (p271).
 
 **Measure what matters**
@@ -43,7 +43,7 @@ A medication review may reveal that the proposed treatment addresses an adverse 
 
 The table's **10 numbered entries** include a printing duplication: the assisted-feeding recommendation appears as both the first and second item. Count the numbered lines and distinct text separately if reviewing it. Its other examples include inappropriate tight glycemic targeting, treating bacteriuria without compatible symptoms and ordering cancer screening without considering life expectancy, overdiagnosis and downstream treatment. The value question is the expected net benefit under the specified conditions, not whether a procedure, test or medicine is intrinsically wasteful in every indication (p264).
 
-> Current practice (not the book): The AGS Choosing Wisely list’s second item advises against using antipsychotics as the first choice for behavioral and psychological symptoms of dementia (printed Table 19-1 duplicates assisted feeding at item 2 [sic]), and the 2015-revised item 8 explicitly advises discontinuing medications that may interfere with eating and providing appealing food. After the ABIM Foundation ended the Choosing Wisely campaign in 2023, AGS continues to maintain its current list online: [AGS Choosing Wisely, current list](https://www.healthinaging.org/choosing-wisely) · [AGS revision history, 2015](https://www.americangeriatrics.org/sites/default/files/inline-files/AGS%20Choosing%20Wisely%20Poster.pdf).
+> Current practice (not the book): The AGS Choosing Wisely list’s second item advises against using antipsychotics as the first choice for behavioral and psychological symptoms of dementia (printed Table 19-1 duplicates assisted feeding at item 2 [sic]), and the 2015-revised item 8 explicitly advises discontinuing medications that may interfere with eating and providing appealing food. After the ABIM (American Board of Internal Medicine) Foundation ended the Choosing Wisely campaign in 2023, AGS continues to maintain its current list online: [AGS Choosing Wisely, current list](https://www.healthinaging.org/choosing-wisely) · [AGS revision history, 2015](https://www.americangeriatrics.org/sites/default/files/inline-files/AGS%20Choosing%20Wisely%20Poster.pdf).
 
 ### Identify who carries financial risk and for which event
 
@@ -63,7 +63,7 @@ Population health management first identifies the people for whom the organizati
 
 Attribution defines the population. Under a retrospective arrangement a beneficiary's actual care pattern can assign responsibility after the measurement period. Under prospective attribution, previous use identifies the population before the period begins. The latter allows more advance planning but may not accurately predict where a person ultimately seeks care. In either case the patient may interact with clinicians outside the usual network. Ask what information the accountable team can see and what authority it has to coordinate care before attributing all utilization changes to its actions (p271).
 
-### Distinguish the US programs by enrollment and responsibility
+### Distinguish care models by enrollment and responsibility
 
 For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 

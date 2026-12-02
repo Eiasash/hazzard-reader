@@ -24,7 +24,7 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 ### Matching the mobility test to the clinical question
 
 - The Short Physical Performance Battery (SPPB) combines a timed **4-m** walk, **5** chair rises and **3** standing balance challenges (walking and chair items scored 0–4; balance items scored 0–1 or 2). A total below **10 points** indicates risk of disability, and a **1.0-point** change is a substantial meaningful change. Barthel mobility items cover walking (or wheeling), transfers and stairs (10 items scored 0/5/10/15, total potential score **100**, minimal clinically important difference **9.8 points**) (Table 50-2, p743).
-- In the Timed Up and Go, start in a chair, stand, walk **3 m (10 feet)**, turn, return and sit. Table 50-2 gives **under 10 seconds** as normal, **under 20 seconds** for community mobility and **over 30 seconds** for needing assistance. A result between the community and assistance thresholds warrants assessment without automatically assigning dependence (p744).
+- In the Timed Up and Go, start in a chair, stand, walk **3 m**, turn, return and sit. Table 50-2 gives **under 10 seconds** as normal, **under 20 seconds** for community mobility and **over 30 seconds** for needing assistance. A result between the community and assistance thresholds warrants assessment without automatically assigning dependence (p744).
 - The six-minute walk measures distance on an uninterrupted course. The table gives **at least 300 m** for community ambulators and changes of **20 m** and **50 m** as small and substantial. The long-distance corridor walk instead records distance over **2 minutes** followed by time for **400 m**. Each extra minute to finish was associated with a **52%** higher rate of mobility disability (p744).
 - Compare like with like when following gait speed. A standing versus rolling start and instructions can change the result. Table 50-2 calls speeds below **0.6 m/s** slow and below **0.4 m/s** very slow. A change of **0.05 m/s** is small but meaningful and **0.10 m/s** is substantial (p744).
 - Watch each foot through stance and swing. Double support means that both feet touch the ground at the same time. It occupies a larger fraction of the cycle with age as speed slows and steps shorten. A patient can take shorter steps without necessarily widening the lateral distance between footprints (p747–748).
@@ -39,11 +39,11 @@ Ask how the activity is accomplished as well as whether it is possible. Someone 
 
 Self-report, observation by a professional and timed performance provide different descriptions of mobility. A patient can report an activity that seldom occurs in a clinic, including how tiring it is or how much help is needed. A nurse may observe several transfers over a shift and identify how much lifting assistance is required. A timed walk can detect a small change that neither person would describe as a change in independence. Each source can be accurate even when they disagree. Ask whether the measurement concerns the same task, circumstances and period of time before attributing the difference to unreliable reporting (p742–745).
 
-Table 50-2 illustrates why choosing a test starts with a question. PROMIS (Patient-Reported Outcomes Measurement Information System) mobility covers a wide range of demands and can use either a short form or computer-adaptive testing. The Avlund scales ask separately about fatigue and help across **six activities**. Someone may need no hands-on help but tire with every task. Asking about changing the way one walks 800 m (half a mile) or climbs stairs can reveal preclinical limitation. At the other end of the scale, asking a wheelchair user about walking 1.6 km (a mile) will repeatedly give the lowest score even if moving between bed and chair has improved considerably (p742–743).
+Table 50-2 illustrates why choosing a test starts with a question. PROMIS (Patient-Reported Outcomes Measurement Information System) mobility covers a wide range of demands and can use either a short form or computer-adaptive testing. The Avlund scales ask separately about fatigue and help across **six activities**. Someone may need no hands-on help but tire with every task. Asking about changing the way one walks 800 m or climbs stairs can reveal preclinical limitation. At the other end of the scale, asking a wheelchair user about walking 1.6 km will repeatedly give the lowest score even if moving between bed and chair has improved considerably (p742–743).
 
-The Barthel mobility items cover walking or wheeling, transfers and stairs. They contribute to a basic ADL score. The table gives a total possible score of **100**, with higher scores representing more independence, and a minimal clinically important difference of **9.8 points**. FIM (Functional Independence Measure) also describes the amount of help required in daily function. In the Minimum Data Set, staff can use individual bed mobility, transfer and locomotion items to describe care needs in a skilled nursing facility. These tools answer practical questions about assistance. A good score does not establish adequate endurance for a journey to the shops (p743).
+The Barthel mobility items cover walking or wheeling, transfers and stairs. They contribute to a basic activities of daily living (ADL) score. The table gives a total possible score of **100**, with higher scores representing more independence, and a minimal clinically important difference of **9.8 points**. FIM (Functional Independence Measure) also describes the amount of help required in daily function. In the Minimum Data Set, staff can use individual bed mobility, transfer and locomotion items to describe care needs in a long-term care facility. These tools answer practical questions about assistance. A good score does not establish adequate endurance for a journey to the shops (p743).
 
-Match each instrument to the clinical question being asked. The SPPB directly samples lower-extremity performance through a timed 4-m walk, 5 chair rises and 3 standing balance challenges. The Barthel Index assesses basic functional independence (walking or wheeling, transfers and stairs), FIM grades independence across transfers, locomotion and activities of daily living, and the TUG (Timed Up and Go) times a sequence of standing, walking 3 m (10 feet), turning, returning and sitting. A TUG result does not inventory basic ADLs such as dressing, bathing or toileting. Similarly, a low SPPB can arise from pain, neurologic disease or poor cardiopulmonary reserve—functional mobility scales identify limitations and track treatment response rather than diagnosing the specific underlying organ impairment (p742–745, p752).
+Match each instrument to the clinical question being asked. The SPPB directly samples lower-extremity performance through a timed 4-m walk, 5 chair rises and 3 standing balance challenges. The Barthel Index assesses basic functional independence (walking or wheeling, transfers and stairs), FIM grades independence across transfers, locomotion and activities of daily living, and the TUG (Timed Up and Go) times a sequence of standing, walking 3 m, turning, returning and sitting. A TUG result does not inventory basic ADLs such as dressing, bathing or toileting. Similarly, a low SPPB can arise from pain, neurologic disease or poor cardiopulmonary reserve—functional mobility scales identify limitations and track treatment response rather than diagnosing the specific underlying organ impairment (p742–745, p752).
 
 Keep **time, distance and test protocol** paired when interpreting performance results. A TUG time above the community-mobility benchmark of **under 20 seconds** (for example, 25 seconds) signals impaired mobility warranting evaluation even before crossing the **over 30 seconds** assistance benchmark. Watch where the delay occurs: pushing out of the chair, initiating gait and turning place different demands on the patient. By contrast, covering 400 m during a six-minute walk exceeds the table's **300-m** community-ambulator benchmark, and a higher SPPB score (up to 12) represents better performance. On the long-distance corridor walk, the initial segment records distance covered in **2 minutes**, followed by the time required to complete **400 m** on a 20-m course—each extra minute to complete the test is associated with a **52%** higher rate of mobility disability (Table 50-2, p743–744).
 
@@ -85,7 +85,7 @@ Table 50-5 illustrates an energy-based classification. Its most limited level re
 
 #### Clinical importance of structured mobility assessment and gait-speed prognosis
 
-In their NEJM reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
+In their New England Journal of Medicine (NEJM) reply accompanying their Videos in Clinical Medicine framework on bedside mobility assessment, James, Schwartz, and Orkaby emphasize that assessing mobility in older adults and acting on abnormal findings—through targeted diagnostic investigations, differential diagnosis, and evidence-based treatments—are **equally important** (James et al. 2021, p. e76). Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death (citing Ganz and Latham, NEJM 2020).
 
 Citing pooled observational survival data (Studenski et al., JAMA 2011), the authors highlight that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**; compare Hazzard 8e p. 746, which reports 13%). Completing a validated mobility assessment and applying evidence-based treatments are essential both for individualizing care and as quality measures within an **age-friendly health system** (citing Fulmer, Mate, and Berman, JAGS 2018).
 
@@ -116,7 +116,7 @@ Table 50-9 moves the assessment into the person's usual environment. Ask about d
 - Improvement in walking speed after medication may uncover persistent difficulty turning or balancing (p755).
 - Gait speed is an integrative functional marker, not a diagnosis of the responsible impairment; assessment scales help choose tasks and monitor treatment (p750, p752).
 - In a pooled community cohort, each **0.1 m/s** faster speed was associated with **13%** lower mortality risk; this is an association, not a guaranteed treatment effect (p746).
-  > Current practice (not the book): In the pooled primary analysis, each 0.1 m/s faster gait speed was associated with a 12% reduction in mortality risk (HR 0.88, 95% CI 0.87–0.90), also cited in James et al. (NEJM 2021); observational data do not establish causality — Studenski et al., JAMA, 2011; James et al., N Engl J Med, 2021.
+  > Current practice (not the book): In the pooled primary analysis, each 0.1 m/s faster gait speed was associated with a 12% reduction in mortality risk (hazard ratio [HR] 0.88, 95% confidence interval [CI] 0.87–0.90), also cited in James et al. (NEJM 2021); observational data do not establish causality — Studenski et al., JAMA, 2011; James et al., N Engl J Med, 2021.
 - With aging, step length and speed decline and double-support time increases; step length and stride length describe different distances (p747).
 
 ## Exam-cited book images
@@ -125,11 +125,11 @@ Book images cited by past exams. Tap an image to zoom.
 
 <a id="p743"></a>
 
-![Hazzard 8e, Table 50-2, p.743](hazzard8e_ch50_table50-2_p743.png)
+![Table 50-2, p743](hazzard8e_ch50_table50-2_p743.png)
 
 <a id="p744"></a>
 
-![Hazzard 8e, Table 50-2, p.744](hazzard8e_ch50_table50-2_p744.png)
+![Table 50-2, p744](hazzard8e_ch50_table50-2_p744.png)
 
 [September 2024 Q28](?chapter=bank&q=mcq-e04066f84a3a95a8b9aab699) · [June 2025 Q51](?chapter=bank&q=mcq-0e7c860e8f2e9076d408c9f1)
 
@@ -155,7 +155,7 @@ Book images cited by past exams. Tap an image to zoom.
 
 **4. What does the Timed Up and Go include besides walking?**
 
-<details><summary>Answer</summary>Rising from the chair, turning after walking 3 m (ten feet), returning to the chair and sitting down. (p744)</details>
+<details><summary>Answer</summary>Rising from the chair, turning after walking 3 m, returning to the chair and sitting down. (p744)</details>
 
 **5. What does a TUG between twenty and thirty seconds suggest?**
 

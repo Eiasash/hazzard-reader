@@ -63,7 +63,7 @@ Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
 
 **Ask where the failure occurs.** Trouble starting a swallow, nasal regurgitation, pocketing or a wet voice points toward an oral or pharyngeal problem. Food hanging up behind the sternum suggests an esophageal cause. Intermittent solid-food symptoms can reflect a ring. Progressive difficulty with solids raises concern for stricture or malignancy. Trouble with both solids and liquids raises a motility disorder. Review oral health, dentures, alertness and medication effects, particularly anticholinergic dry mouth and antipsychotic motor effects (pp. 444–447).
 
-**Choose the test that answers the clinical question.** A trained clinician can assess history, speech and voice, oral movement and selected trial swallows. The absence of coughing during a bedside trial cannot exclude silent aspiration. Videofluoroscopy shows the timing, direction and clearance of a barium bolus and lets the team test posture or texture. FEES (fiberoptic endoscopic evaluation of swallowing) can be repeated at the bedside with real food and can show secretions and residue, although pharyngeal constriction briefly obscures the swallow itself. Include nutritional intake, respiratory events and the patient’s quality of life when judging success (pp. 438–439, 447–449).
+**Choose the test that answers the clinical question.** A trained clinician can assess history, speech and voice, oral movement and selected trial swallows. The absence of coughing during a bedside trial cannot exclude silent aspiration. Structured screening and outcome tools (Table 31-1, p. 439) include the **90-mL water swallow test** and Yale Swallow Protocol for bedside screening, the Functional Oral Intake Scale (FOIS) for dietary intake, patient-reported tools such as the Eating Assessment Tool (EAT-10) and Swallowing Quality of Life (Swal-QOL), and instrumental severity scales including the Penetration-Aspiration Scale (PAS) and Modified Barium Swallow Impairment Profile (MBSImP). Videofluoroscopy shows the timing, direction and clearance of a barium bolus and lets the team test posture or texture. FEES (fiberoptic endoscopic evaluation of swallowing) can be repeated at the bedside with real food and can show secretions and residue, although pharyngeal constriction briefly obscures the swallow itself. Include nutritional intake, respiratory events and the patient’s quality of life when judging success (pp. 438–439, 447–449).
 
 ## Compensation, exercise and drinking water
 
@@ -71,7 +71,7 @@ Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
 
 **A safer test swallow is one outcome.** In Parkinson disease or dementia, honey-thick liquid reduced aspiration during testing more often than nectar-thick liquid or chin-down posture. The three-month comparison of chin-down posture with thickened liquids did not show a significant difference in pneumonia incidence. Ask whether a patient likes and drinks enough of the prescribed liquid. Free-water protocols couple intensive oral hygiene with plain water between meals while retaining thickened liquids during meals. Early studies involved selected ambulatory rehabilitation patients with intact cognition (p. 450).
 
-> Current practice (not the book): Thicker liquids can reduce aspiration during instrumental testing without demonstrating a lower pneumonia rate. In a randomized trial, dehydration occurred in 6% assigned thickened liquids versus 2% assigned chin-down posture. Monitor intake, hydration and patient preferences when choosing a swallowing strategy. [Robbins et al., Annals of Internal Medicine, 2008](https://pubmed.ncbi.nlm.nih.gov/18378947/).
+> Current practice (not the book): Thicker liquids can reduce aspiration during instrumental testing without demonstrating a lower pneumonia rate. In a randomized trial, dehydration occurred in 6% assigned thickened liquids versus 2% assigned chin-down posture. Monitor intake, hydration and patient preferences when choosing a swallowing strategy. [Robbins et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18378947/).
 
 ## Summary
 
@@ -104,7 +104,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Medications contributing to dysphagia — book image
 <a id="p446"></a>
 
-![Hazzard 8e, Table 31-5, p.446](hazzard8e_ch31_table31-5_p446.png)
+![Table 31-5, p446](hazzard8e_ch31_table31-5_p446.png)
 
 [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c)
 
@@ -116,7 +116,7 @@ Question citing Table 31-5
 
 ## Israeli context · הפרעות בליעה במערכת הבריאות בישראל
 
-**איך מעבירים הנחיית מרקם?** משרד הבריאות אימץ מינוח אחיד של IDDSI. קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. לדוגמה, רמה 0 מציינת משקה דליל ורמה 6 מציינת מזון רך וחתוך. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. [משרד הבריאות, 09.05.2021, סעיפים 4–8 ונספח 1](https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf).
+**איך מעבירים הנחיית מרקם?** משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. לדוגמה, רמה 0 מציינת משקה דליל ורמה 6 מציינת מזון רך וחתוך. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. [משרד הבריאות, 09.05.2021](https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf).
 
 **מה בודקים ליד המיטה?** אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה. בסוף הארוחה בודקים אם נותר מזון בפה. התקדמות למרקם אחר מצריכה הערכה חוזרת. [משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf).
 

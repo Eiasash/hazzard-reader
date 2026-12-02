@@ -10,7 +10,6 @@ A pressure injury is localized damage to the skin and underlying soft tissue, us
 
 About **70%** of pressure injuries occur in people **older than 65 years**. Prevalence ranges from **9% to 22%** among nursing home residents and from **5% to 32%** among hospitalized patients (<a href="?chapter=46#p679">p679</a>).
 
-The Joint Commission estimates that **2.5 million** patients in US acute-care hospitals are treated for pressure injuries each year, and a separate estimate places annual US costs at **about $27 billion** in **2016** (<a href="?chapter=46#p680">p680</a>).
 
 Among people with pressure injuries who are able to report pain, **87%** report pain with dressing changes, yet only **6%** of those reporting pressure-injury pain receive any pain medication (<a href="?chapter=46#p680">p680</a>).
 
@@ -40,7 +39,7 @@ The general bed-turning interval is **every 2 to 3 hours** depending on the pati
 
 In bed, position patients at a **30-degree** side-lying angle; in chairs, reposition at-risk patients **every hour**, encourage those who are able to shift weight **every 15 minutes**, and maintain **90-degree** hip flexion with foot support (<a href="?chapter=46#p684">p684</a>).
 
-Most institutions use a standard **10-cm (4-inch)** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
+Most institutions use a standard **10-cm** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
 
 Among critical care patients, prophylactic silicone foam dressings reduced heel pressure injuries to **3%** compared with **12%** without dressings and reduced sacral pressure injuries to **1%** compared with **5%**, with a number needed to treat (NNT) of **10** to prevent any injury (<a href="?chapter=46#p685">p685</a>).
 
@@ -86,7 +85,7 @@ In one thermography study of nursing home residents, areas of blanchable erythem
 
 **Pitfall.** **Pressure injury staging.** The chapter uses the 2016 NPIAP (National Pressure Injury Advisory Panel) revision (<a href="?chapter=46#p686">p686</a>).
 
-> **Current practice: Positioning and pressure redistribution.** Individualize the turn angle and support surface. A 30° lateral tilt may need adjustment to 40° with a higher BMI. Keep the head of the bed ≤30° when the clinical situation permits. Use small weight shifts if full turns are unsafe. [International Pressure Injury Guideline, fourth edition, repositioning](https://www.internationalguideline.com/repositioning) · [Support surfaces](https://www.internationalguideline.com/surfaces).
+> **Current practice: Positioning and pressure redistribution.** Individualize the turn angle and support surface. A 30° lateral tilt may need adjustment to 40° with a higher body mass index (BMI). Keep the head of the bed ≤30° when the clinical situation permits. Use small weight shifts if full turns are unsafe. [International Pressure Injury Guideline, fourth edition, repositioning](https://www.internationalguideline.com/repositioning) · [Support surfaces](https://www.internationalguideline.com/surfaces).
 
 ## Wound bed, infection and debridement
 
@@ -98,7 +97,7 @@ In one thermography study of nursing home residents, areas of blanchable erythem
 
 For enzymatic debridement with collagenase, iodine inhibits collagenase activity, and Hazzard notes that nanocrystalline silver "can be inhibited when used in combination with collagenase" (<a href="?chapter=46#p696">p696</a>).
 
-> **Current practice: Silver and collagenase dressings.** Heavy metals such as silver inhibit collagenase activity. If a silver-containing dressing has been used, cleanse the wound thoroughly with normal saline before applying collagenase. [Collagenase Santyl US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b6fbfc6-98fa-46aa-88ef-ab00fbb08ffd).
+> **Current practice: Silver and collagenase dressings.** Heavy metals such as silver inhibit collagenase activity. If a silver-containing dressing has been used, cleanse the wound thoroughly with normal saline before applying collagenase. [Collagenase prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b6fbfc6-98fa-46aa-88ef-ab00fbb08ffd).
 
 Surgical repair carries a complication rate of **up to 50%**, although **70% to 80%** of surgically treated injuries are healed at hospital discharge. Same-site recurrence is lower in older patients (**40%**) than in younger paraplegic patients (**more than 70%**), while **30%** of older patients develop new injury sites and long-term mortality in older patients ranges from **nearly 50% to 68%** (<a href="?chapter=46#p695">p695</a>).
 
@@ -108,7 +107,7 @@ Bio-surgical debridement applies disinfected fly larvae at a typical density of 
 
 **Colonization, cellulitis and osteomyelitis require different actions.** Chronic wounds can carry bacteria without invasive infection. A routine swab of drainage samples these organisms. If deep infection is suspected, obtain tissue after cleansing or debridement when feasible. Spreading cellulitis, systemic illness or bone infection calls for systemic treatment. An afebrile patient can still have cellulitis and marked inflammatory abnormalities. When bacteremia is suspected, empiric therapy covers aerobic gram-negative rods, gram-positive cocci and anaerobes while reliable cultures are obtained. Narrow therapy when the causative pathogens are identified (<a href="?chapter=46#p693">pp. 693</a>–<a href="?chapter=46#p695">695</a>, <a href="?chapter=46#p697">697</a>).
 
-A nonhealing heel, new severe pain, warmth and elevated CRP merit investigation even with a normal leukocyte count. Visible or palpable rough bone increases suspicion of osteomyelitis. Imaging can show its extent, and bone biopsy for culture and histology can confirm the diagnosis and direct treatment. Assess the need to remove infected bone. For serial follow-up, document area, drainage, tissue and the surrounding skin. Reconsider the plan if there are no signs of improvement in two weeks, and assess a deteriorating wound immediately (<a href="?chapter=46#p688">pp. 688</a>–<a href="?chapter=46#p689">689</a>, <a href="?chapter=46#p695">695</a>). [WHS pressure ulcer guidelines, 3.7–3.8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403384/)
+A nonhealing heel, new severe pain, warmth and elevated C-reactive protein (CRP) merit investigation even with a normal leukocyte count. Visible or palpable rough bone increases suspicion of osteomyelitis. Imaging can show its extent, and bone biopsy for culture and histology can confirm the diagnosis and direct treatment. Assess the need to remove infected bone. For serial follow-up, document area, drainage, tissue and the surrounding skin. Reconsider the plan if there are no signs of improvement in two weeks, and assess a deteriorating wound immediately (<a href="?chapter=46#p688">pp. 688</a>–<a href="?chapter=46#p689">689</a>, <a href="?chapter=46#p695">695</a>). [Wound Healing Society (WHS) pressure ulcer guidelines, 3.7–3.8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403384/)
 
 Osteomyelitis has been reported in **32%** of patients with stage 4 pressure injuries, and antibiotic therapy may require **less than 6 weeks** if infection is limited to cortical bone (<a href="?chapter=46#p695">p695</a>).
 
@@ -156,7 +155,7 @@ In one retrospective multisite comparison study, existing pressure injuries heal
 
 Keeping the wound covered and moist reduces adherence and trauma during a dressing change. Hydrogel can also cool a painful wound. Excess drainage may instead call for an absorbent nonadherent dressing. Assess pain at rest, with dressing removal and during turns. Severe procedural pain may require analgesia beforehand (<a href="?chapter=46#p680">pp. 680</a>, <a href="?chapter=46#p694">694</a>, <a href="?chapter=46#p697">697</a>–<a href="?chapter=46#p698">698</a>).
 
-**<a href="?chapter=46#book-table-46-2">Table 46-2</a>**: pain-reducing dressing categories are hydrocolloids (<a href="?chapter=46#p693">p693</a>), plus hydrogels (cooling effect), alginates, and hydrofibers (<a href="?chapter=46#p694">p694</a>) — composite, transparent-film, wound-filler, and generic foam dressings list no pain-relief use in the table, though the pain-management text also lists polymeric membrane foams and soft silicone dressings as reducing removal trauma and pain (<a href="?chapter=46#p697">p697</a>).
+<a href="?chapter=46#book-table-46-2">Table 46-2</a>: pain-reducing dressing categories are hydrocolloids (<a href="?chapter=46#p693">p693</a>), plus hydrogels (cooling effect), alginates, and hydrofibers (<a href="?chapter=46#p694">p694</a>) — composite, transparent-film, wound-filler, and generic foam dressings list no pain-relief use in the table, though the pain-management text also lists polymeric membrane foams and soft silicone dressings as reducing removal trauma and pain (<a href="?chapter=46#p697">p697</a>).
 
 For oral therapy of methicillin-sensitive *Staphylococcus* and *Streptococcus*, Hazzard recommends cephalexin, cefadroxil, dicloxacillin, or clindamycin; for suspected MRSA, it lists clindamycin, amoxicillin with doxycycline, or trimethoprim-sulfamethoxazole (<a href="?chapter=46#p697">p697</a>).
 
@@ -164,7 +163,7 @@ For empiric parenteral therapy, cefazolin, ceftriaxone, and clindamycin are gene
 
 > **Current practice: Antibiotic coverage in deep wound infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. If doxycycline is combined with a beta-lactam, their coverage is complementary. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity. [IDSA (Infectious Diseases Society of America) skin and soft-tissue infection guideline, 2014](https://pubmed.ncbi.nlm.nih.gov/24947530/).
 
-For severe procedural wound pain, options include opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) given **30 minutes** before the procedure and afterward, or topical EMLA cream (lidocaine **2.5%** and prilocaine **2.5%**), which reduced debridement pain scores in chronic venous wounds by **21 mm** on a **100-mm** scale (<a href="?chapter=46#p697">p697</a>–<a href="?chapter=46#p698">698</a>).
+For severe procedural wound pain, options include opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) given **30 minutes** before the procedure and afterward, or topical eutectic mixture of local anesthetics (EMLA) cream (lidocaine **2.5%** and prilocaine **2.5%**), which reduced debridement pain scores in chronic venous wounds by **21 mm** on a **100-mm** scale (<a href="?chapter=46#p697">p697</a>–<a href="?chapter=46#p698">698</a>).
 
 When a patient is dying, the aim may be freedom from distress even if closure is unattainable. Topical metronidazole on the bed can reduce offensive odor. An absorbent dressing permits fewer changes, and analgesia 30–40 minutes before repositioning can ease movement. Adjust turns to the patient's tolerance. Consider debridement when it relieves a symptom or drains pus, taking account of the burden and the patient's wishes (<a href="?chapter=46#p696">pp. 696</a>–<a href="?chapter=46#p698">698</a>).
 

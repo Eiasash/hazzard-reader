@@ -74,17 +74,17 @@ For infection prevention, distinguish exposure reduction from treatment. For a r
 
 The chapter's preventive table also illustrates why vaccination and prophylactic regimens need a date as well as an indication. It lists zoster vaccination as a one-time intervention for selected residents and isoniazid **300 mg/day for 9–12 months** for selected tuberculin converters. These are statements from the printed table. Assess previous vaccination, the resident's exposure and risk, concomitant treatment and the ability to monitor for toxicity when translating a prevention decision into an order (p232).
 
-> Current practice (not the book): In the United States, CDC recommends two doses of recombinant zoster vaccine for adults aged 50 or older and for immunocompromised adults aged 19 or older. [CDC shingles vaccine recommendations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/index.html).
+> Current practice (not the book): In the United States, Centers for Disease Control and Prevention (CDC) recommends two doses of recombinant zoster vaccine for adults aged 50 or older and for immunocompromised adults aged 19 or older. [CDC shingles vaccine recommendations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/index.html).
 
 > Current practice (not the book): Exclude active tuberculosis before treating latent infection. CDC and the National Tuberculosis Coalition of America preferentially recommend short rifamycin-based regimens when suitable. Interactions with other medicines may affect the choice. [CDC latent tuberculosis treatment guidance, 2025](https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html).
 
 <a id="p231"></a>
 
-![Hazzard 8e, Table 16-6, p.231](hazzard8e_ch16_table16-6_p231.png)
+![Table 16-6, p231](hazzard8e_ch16_table-16-6_p231.webp)
 
 <a id="p232"></a>
 
-![Hazzard 8e, Table 16-6, p.232](hazzard8e_ch16_table16-6_p232.png)
+![Table 16-6, p232](hazzard8e_ch16_table-16-6_p232.webp)
 
 [June 2025 Q87](?chapter=bank&q=mcq-911d970243b87dbe2fe1c675)
 
@@ -108,7 +108,7 @@ QAPI (Quality Assurance and Performance Improvement) combines quality assurance 
 
 Table 16-7 distinguishes everyday autonomy, decisional capacity, surrogate decisions, judgments about quality of life and the intensity of treatment. A resident who cannot independently manage transfers may still understand and decide about a proposed hospital evaluation. Conversely, someone who can express a preference may need support to understand a complex choice. Establish decision-making ability for the question at hand, involve the resident to the extent possible and identify the appropriate proxy when required. An instruction about resuscitation alone does not answer whether the resident would accept antibiotics, hospitalization, enteral feeding or a comfort-focused plan (p234).
 
-The pandemic section shows how an institutional outbreak reaches beyond infection rates. Facilities faced devastating outbreaks, high resident and staff mortality, PPE (personal protective equipment) and testing shortages, and severe staffing shortages driven by positive tests and minimum **14-day** quarantines. Enduring priorities highlighted in the chapter include requiring an infection preventionist, expanding telemedicine, reducing unnecessary emergency department visits and hospital transfers, deprescribing unnecessary medications, proactive advance directives (including Do Not Hospitalize orders), closer alignment with local hospitals and home health agencies, smaller more homelike designs, and nursing home research networks (p234–235).
+The COVID-19 pandemic section shows how an institutional outbreak reaches beyond infection rates. Facilities faced devastating COVID-19 outbreaks, high resident and staff mortality, PPE (personal protective equipment) and testing shortages, and severe staffing shortages driven by positive tests and minimum **14-day** quarantines. Enduring priorities highlighted in the chapter include requiring an infection preventionist, expanding telemedicine, reducing unnecessary emergency department visits and hospital transfers, deprescribing unnecessary medications, proactive advance directives (including Do Not Hospitalize orders), closer alignment with local hospitals and home health agencies, smaller more homelike designs, and nursing home research networks (p234–235).
 
 ## Exam traps
 - Long-term care is not simply hospital medicine delivered in another building: assessment and daily support are inherently interdisciplinary (p222–224).
@@ -160,7 +160,7 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 
 <details data-recall-key="16s:11"><summary>Answer</summary>Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).</details>
 
-**11. Which bladder-drainage method reduces catheter-associated UTI risk in neurogenic bladder after paraplegia?**
+**11. Which bladder-drainage method reduces catheter-associated urinary tract infection (UTI) risk in neurogenic bladder after paraplegia?**
 
 <details data-recall-key="16s:12"><summary>Answer</summary>Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).</details>
 

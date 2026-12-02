@@ -25,13 +25,13 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 **Measure what changes**
 - Integrate the framework into routine workflows and communicate across settings; use patient goals and functional outcomes to guide improvement (p172-177).
 - The book's implementation examples report reduced utilization and cost in some systems; these are local results, not guaranteed effects everywhere (p176-177).
-- Annual wellness visits can provide an opportunity to review the framework and engage families in a coordinated plan (p177).
+- Structured preventive primary care visits can provide an opportunity to review the framework and engage families in a coordinated plan (p177).
 
 ### From a stated priority to a care plan
 
 Ask which activity the person wants to keep doing and which parts of treatment are burdensome. Record the answer so the next clinician can act on it. In the priorities-based care example, patients with explicitly identified goals had fewer tests, referrals and procedures and were more likely to have unnecessary medicines stopped. The change in treatment burden was measured from the patient's perspective (p172–173).
 
-An estimated **29%** of Medicare beneficiaries in **2015** filled a prescription for at least one drug on the contemporaneous Beers list of medicines to avoid. That figure describes dispensing. A review still needs the indication, expected benefit, harms and the person's goals. In a deprescribing intervention, pharmacists educated both the patient and prescriber, giving the patient a role in the decision (p174–175).
+An estimated **29%** of older US adults in a **2015** dispensing cohort filled a prescription for at least one drug on the contemporaneous Beers list of medicines to avoid. That figure describes dispensing. A review still needs the indication, expected benefit, harms and the person's goals. In a deprescribing intervention, pharmacists educated both the patient and prescriber, giving the patient a role in the decision (p174–175).
 
 A depression screen can start a discussion about grief or persistent low mood. Arrange follow-up for assessment and treatment when indicated. When evaluating a local program, distinguish increased screening from changes in health. The Providence example reported a doubling of fall-risk and cognitive screening and a quadrupling of fall-risk interventions after staff training (p176–177).
 
@@ -99,7 +99,7 @@ Providence integrated falls screening and action, outpatient mobility, a dementi
 
 ### Measuring whether the plan reaches the patient
 
-An annual wellness encounter can provide a defined opportunity to ask What Matters, review medication, assess mentation and agree on safe mobility. The visit creates value only if the information is used later. When the person changes setting, communicate their stated objective, the medicine changed and why, the baseline cognitive and mobility status, and who will review the outcome. A receiving clinician can then tell whether a change represents deterioration, recovery or an intended adjustment. The chapter's local utilization and financial results illustrate what systems measured, rather than predicting savings for every practice (p172–177).
+A structured preventive primary care visit can provide a defined opportunity to ask What Matters, review medication, assess mentation and agree on safe mobility. The visit creates value only if the information is used later. When the person changes setting, communicate their stated objective, the medicine changed and why, the baseline cognitive and mobility status, and who will review the outcome. A receiving clinician can then tell whether a change represents deterioration, recovery or an intended adjustment. The chapter's local utilization and financial results illustrate what systems measured, rather than predicting savings for every practice (p172–177).
 
 To assess a program, combine a process with an outcome that reflects the original objective. If a clinic wants fewer medication-related falls, measure completed reviews and actions as well as subsequent falls and the patient's ability to move. If a hospital wants earlier recognition of delirium, count screening and response to new findings, then look at recovery, discharge destination and burden. If the objective is care aligned with priorities, ask the patient or caregiver whether the resulting plan actually supported the activity that mattered. A reduction in tests is favorable when the tests were unlikely to contribute to that goal; it is not a reason to omit necessary evaluation (p173–177).
 
@@ -135,7 +135,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>Its effects on alertness, safe movement or treatment burden may interfere with the patient's goals. Also check access, understanding and ability to take it safely. (p173–175)</details>
 
-**6. What did the 2015 Medicare figure of 29% measure?**
+**6. What did the 2015 US dispensing-cohort figure of 29% measure?**
 
 <details><summary>Answer</summary>The estimated proportion who filled at least one prescription on the 2015 Beers list of drugs to avoid in older adults. (p174)</details>
 
@@ -173,4 +173,4 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **15. Which routine primary care encounter can bring the elements together?**
 
-<details><summary>Answer</summary>An annual wellness visit can bring patient goals, medication review, mentation and mobility into a coordinated discussion with the patient and family. (p177)</details>
+<details><summary>Answer</summary>A structured preventive primary care visit can bring patient goals, medication review, mentation and mobility into a coordinated discussion with the patient and family. (p177)</details>
