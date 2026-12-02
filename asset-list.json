@@ -5998,8 +5998,8 @@
     },
     {
       "url": "./css/mcq.css",
-      "sha256": "126880bb001bc4d2593c30bfe4861ecb0b614bbb6fe64f5c457b862f9930c468",
-      "bytes": 49360
+      "sha256": "2f2178bece3dae287cc46a365a82f443603efdd44023509d4fd5ef9a5a587467",
+      "bytes": 49347
     },
     {
       "url": "./css/memory-aids.css",
@@ -6018,8 +6018,8 @@
     },
     {
       "url": "./css/reader-overhaul.css",
-      "sha256": "f956a86a2b4c0a6cd90356bca17b5cddd27653d04a40f127d013431a60d544a0",
-      "bytes": 32702
+      "sha256": "e8f9f2b524a41e8d28a9a331446d256369013e95c4f9092cf42bce2dbb5c8792",
+      "bytes": 32759
     },
     {
       "url": "./css/reader-sections.css",
@@ -6028,8 +6028,8 @@
     },
     {
       "url": "./css/reader-tools.css",
-      "sha256": "335aee4287fb50555c74b918ee3c4297ec4e61c6a233d0e9116825484915569e",
-      "bytes": 40305
+      "sha256": "d6a8695cf75245974e177ddf86941b011b60787fc755e2ad8ec2649652684529",
+      "bytes": 40308
     },
     {
       "url": "./css/reading-companion.css",
@@ -6053,8 +6053,8 @@
     },
     {
       "url": "./data/changelog.json",
-      "sha256": "61a2cfe9338d922974db8a58f72ab934e5b23b2cfd42cfdd2b9a925156493f93",
-      "bytes": 103205
+      "sha256": "a97550ce66107ae113f41e7deca0ee1bfd86f30c3108d0367b27b49158ecc5dd",
+      "bytes": 103236
     },
     {
       "url": "./data/chapter-layout/100s.json",
@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "2217276536a258412aa1e2a7c287612688c77c73eb19f9058cb7c1bc2d7aa046",
-      "bytes": 556905
+      "sha256": "2c362341689cb28f173c6a19513e9ddccae11f48c6f3a5fd2ef8247c814aad1a",
+      "bytes": 556767
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10588,8 +10588,8 @@
     },
     {
       "url": "./js/reader-debug.js",
-      "sha256": "50deba827c8b357da92edeada6d48562fb57f5cf974660393b2be44f053c50f5",
-      "bytes": 14949
+      "sha256": "ea9aa1e327e4d0c2748fcf130ca5bd9b56515b9277b7422b1c69ffeedbcd2425",
+      "bytes": 14995
     },
     {
       "url": "./js/reader-health.js",
@@ -10613,8 +10613,8 @@
     },
     {
       "url": "./js/reader-storage.js",
-      "sha256": "5c5af0cdf620b726bc292842ce695a11d09c8fc29e0d49359f72652def4b4972",
-      "bytes": 40166
+      "sha256": "e60169e89169cc082851a7c36b25bc553b162e932216ecb6bb1605d7263b2273",
+      "bytes": 40175
     },
     {
       "url": "./js/reader-whats-new.js",

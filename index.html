@@ -1,6 +1,28 @@
 <!doctype html>
 <html lang="en" data-theme="light" style="--fs:1"><head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#205b4b">
+<script>
+window.HazzardTheme = (() => {
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  const root = document.documentElement;
+  let choice = 'system';
+  function apply() {
+    const dark = choice === 'dark' || (choice === 'system' && system.matches);
+    root.dataset.theme = dark ? 'dark' : 'light';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#15231e' : '#205b4b';
+  }
+  function select(value) {
+    choice = value === 'light' || value === 'dark' ? value : 'system';
+    apply();
+  }
+  let saved;
+  try { saved = JSON.parse(localStorage.getItem('stage-a-display-v4'))?.theme; } catch {}
+  select(saved);
+  system.addEventListener('change', () => { if (choice === 'system') apply(); });
+  return {select, get choice() { return choice; }};
+})();
+</script>
 <script>
 (()=>{const query=new URLSearchParams(location.search),id=query.get('chapter');
   if(query.get('home')==='1'&&!query.has('chapter')&&!query.has('tab'))document.documentElement.dataset.initialHome='';
@@ -29,7 +51,6 @@
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#205b4b">
 <script defer src="js/reader-health.js"></script>
 <script defer src="js/reader-debug.js"></script>
 <script defer src="js/reading-companion.js"></script>
@@ -173,11 +194,11 @@ dialog button{min-block-size:var(--tap)}
 #closePanel{margin-inline-start:auto}
 #settingsVersion{display:block;font:500 var(--type-label)/1.15 var(--ui);color:var(--muted)}
 .settings-controls{display:flex;align-items:center;gap:var(--s1);flex:none}
-#sizeChoices{display:flex;gap:0}
-#sizeChoices button{min-inline-size:var(--tap);border-radius:0;border-inline-end-width:0}
-#sizeChoices button:first-child{border-radius:var(--s2) 0 0 var(--s2)}
-#sizeChoices button:last-child{border-inline-end-width:var(--line);border-radius:0 var(--s2) var(--s2) 0}
-#sizeChoices button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 var(--line) var(--accent)}
+:is(#sizeChoices,#themeChoices){display:flex;gap:0}
+:is(#sizeChoices,#themeChoices) button{min-inline-size:var(--tap);border-radius:0;border-inline-end-width:0}
+:is(#sizeChoices,#themeChoices) button:first-child{border-radius:var(--s2) 0 0 var(--s2)}
+:is(#sizeChoices,#themeChoices) button:last-child{border-inline-end-width:var(--line);border-radius:0 var(--s2) var(--s2) 0}
+:is(#sizeChoices,#themeChoices) button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 var(--line) var(--accent)}
 .size-glyph{display:none;font-family:var(--reading)}
 .icon-control{inline-size:var(--tap);display:grid;place-items:center}
 .icon-control svg{inline-size:calc(20px * var(--fs,1));block-size:calc(20px * var(--fs,1))}
@@ -352,7 +373,7 @@ body{padding-block-end:var(--tabs-height)}
 #panel .mark-state{display:none}
 #panel .settings-controls{display:flex;flex-direction:column;align-items:stretch;gap:16px;margin-bottom:16px}
 #panel .settings-controls label{margin:0 0 6px;font-size:var(--type-label)}
-#sizeChoices{display:grid;grid-template-columns:repeat(3,1fr)}
+:is(#sizeChoices,#themeChoices){display:grid;grid-template-columns:repeat(3,1fr)}
 #panel .icon-control{width:100%;display:flex;align-items:center;justify-content:space-between;padding:10px 12px;font-size:var(--type-label)}
 #panel .icon-control svg{width:20px;height:20px}
 #panelBack{font-size:var(--type-label)}
@@ -486,10 +507,10 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #panel[data-current-pane="tools"] .dialog-head{flex:none;height:36px;margin:0 0 6px}
 #panel[data-current-pane="tools"] #panelTitle{font:600 var(--type-control)/var(--type-subhead) var(--ui)}
 #panel[data-current-pane="tools"] [data-pane="tools"]{flex:1;overflow:auto;padding:0;min-width:0}
-#panel[data-current-pane="tools"] .settings-controls{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:4px;margin:0}
+#panel[data-current-pane="tools"] .settings-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:0}
 #panel[data-current-pane="tools"] .settings-controls button:focus-visible{outline-offset:-3px}
 #panel[data-current-pane="tools"] button{min-height:44px;min-block-size:44px;height:44px;font:500 var(--type-label)/var(--type-subhead) var(--ui);padding:0 8px}
-#panel[data-current-pane="tools"] #sizeChoices{min-width:0}
+#panel[data-current-pane="tools"] :is(#sizeChoices,#themeChoices){min-width:0}
 #panel[data-current-pane="tools"] .icon-control{width:44px;min-width:44px;justify-content:center;padding:0}
 #panel[data-current-pane="tools"] .swatch{width:20px;height:20px;margin:0;background:var(--current-mark);border:1px solid var(--control)}
 #panel[data-current-pane="tools"] #closePanel{min-width:44px;min-height:44px;min-block-size:44px;width:44px;height:44px;padding:0;font:var(--type-title)/var(--type-title) var(--ui)}
@@ -499,9 +520,6 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #appearanceStatus summary::-webkit-details-marker{display:none}
 #appearanceStatus summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #appearanceStatus[open] summary{color:var(--accent)}
-#toggleTheme .sun-icon{display:none}
-:root[data-theme="dark"] #toggleTheme .moon-icon{display:none}
-:root[data-theme="dark"] #toggleTheme .sun-icon{display:block}
 #panel #closePanel{min-width:44px;min-height:44px;font:var(--type-title)/1 var(--ui);padding:4px}
 /* v50: status shares the existing Text tab; no extra reading row. */
 #appTabs{grid-template-columns:repeat(5,minmax(0,1fr)) 104px}
@@ -689,7 +707,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <small id="settingsVersion">Version v397</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
-    <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
+    <span class="settings-label" id="themeLabel">Theme</span>
+    <div id="themeChoices" role="group" aria-labelledby="themeLabel">
+      <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+      <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+      <button type="button" data-theme-choice="system" aria-pressed="true">Same as phone</button>
+    </div>
   </div>
   <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="date"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote">Optional. Set an exam date to limit Daily Review and flashcard intervals.</p></div>
 
@@ -1807,17 +1830,14 @@ function applyDisplay(){
 function updateDisplay(){
   document.documentElement.style.setProperty('--fs',sizes[size]);document.body.style.fontSize='var(--body)';
   for(const b of $$('[data-size]'))b.setAttribute('aria-pressed',String(b.dataset.size===size));
-  for(const b of $$('button[data-theme]'))b.setAttribute('aria-pressed',String(b.dataset.theme===document.documentElement.dataset.theme));
+  for(const b of $$('[data-theme-choice]'))b.setAttribute('aria-pressed',String(b.dataset.themeChoice===HazzardTheme.choice));
   syncMarkingUI();
-  const isDark=document.documentElement.dataset.theme==='dark',nextTheme=isDark?'light':'dark';
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content',isDark?'#15231e':'#205b4b');
-  $('#toggleTheme').setAttribute('aria-label','Switch to '+nextTheme+' theme');$('#toggleTheme').title='Switch to '+nextTheme+' theme';$('#themeChoiceText').textContent='Switch to '+nextTheme+' theme';
   viewport();
 }
-function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:document.documentElement.dataset.theme,...(!bookMarkInput.checked?{showPrintedMarks:false}:{}),...(examLinksToggle.checked?{showExamLinks:true}:{})}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
-function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=p?.showPrintedMarks!==false;document.documentElement.classList.toggle('hide-printed-marks',!bookMarkInput.checked);examLinksToggle.checked=p?.showExamLinks===true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;if(['light','dark'].includes(p.theme))document.documentElement.dataset.theme=p.theme}else if(matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch{}}
+function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(!bookMarkInput.checked?{showPrintedMarks:false}:{}),...(examLinksToggle.checked?{showExamLinks:true}:{})}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
+function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=p?.showPrintedMarks!==false;document.documentElement.classList.toggle('hide-printed-marks',!bookMarkInput.checked);examLinksToggle.checked=p?.showExamLinks===true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
-addEventListener('storage',event=>{if(event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
+addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
 document.addEventListener('focusin',viewport);document.addEventListener('focusout',()=>setTimeout(viewport,0));
 applyDisplay();window.visualViewport?.addEventListener('resize',viewport);window.visualViewport?.addEventListener('scroll',viewport);window.addEventListener('resize',viewport);
 document.addEventListener('click',e=>{
@@ -1868,7 +1888,7 @@ document.addEventListener('click',e=>{
     }
   }
   else if(b.dataset.size&&b.dataset.size!==size){size=b.dataset.size;applyDisplay();saveDisplay()}
-  else if(b.dataset.theme){document.documentElement.dataset.theme=b.dataset.theme;applyDisplay();saveDisplay()}
+  else if(b.dataset.themeChoice){HazzardTheme.select(b.dataset.themeChoice);applyDisplay();saveDisplay()}
   else if(b.dataset.colour){colour=b.dataset.colour;applyDisplay();saveDisplay()}
 });
 panel.addEventListener('cancel',e=>{e.preventDefault();closePanel();});
@@ -1943,7 +1963,6 @@ function disableTextDrag(root){root.draggable=false;for(const el of root.querySe
 addEventListener('hazzard-answer-highlights-ready',()=>{syncMarkingUI();});
 addEventListener('hazzard-answer-highlight-tap',()=>syncMarkingUI());
 addEventListener('hazzard-answer-highlight-error',e=>flash(e.detail,6000));
-$('#toggleTheme').onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';applyDisplay();saveDisplay()};
 function syncMarkingUI(){
   const underline=!erasing&&colour==='green';document.documentElement.dataset.markStyle=erasing?'erase':underline?'underline':'fill';
   document.documentElement.style.setProperty('--current-mark',erasing||underline?'transparent':'var(--hl-'+colour+')');
