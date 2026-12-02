@@ -236,7 +236,7 @@ window.HazzardSections = (() => {
       count.className = 'section-exam-count';
       count.textContent = '';
       count.setAttribute('aria-label', 'Loading official exam count');
-      const isHe = copyLang === 'he' || /[\u05d0-\u05ea]/.test(row.title);
+      const isHe = copyLang === 'he' || /^[^A-Za-z]*[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
       button.dir = isHe ? 'rtl' : 'auto';
       item.dir = isHe ? 'rtl' : 'auto';
