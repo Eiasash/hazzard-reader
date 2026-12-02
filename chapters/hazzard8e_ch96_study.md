@@ -136,14 +136,14 @@ Book images cited by past exams. Tap an image to zoom.
 ## Drug-induced thrombocytopenia by time of onset — book image
 <a id="p1514"></a>
 
-![Figure 96-3, p1514](hazzard8e_ch96_figure96-3_p1514.png)
+![Figure 96-3, p1514](hazzard8e_ch96_figure96-3_p1514.webp)
 
 [June 2026 Q12](?chapter=bank&q=mcq-3906ed2ba944bc31f884ba0c)
 
 ## Patterns of a prolonged PT or aPTT — book image
 <a id="p1513"></a>
 
-![Table 96-2, p1513](hazzard8e_ch96_table96-2_p1513.png)
+![Table 96-2, p1513](hazzard8e_ch96_table96-2_p1513.webp)
 
 [June 2023 Q46](?chapter=bank&q=mcq-b80e76fc9d76538fb9789ac7)
 

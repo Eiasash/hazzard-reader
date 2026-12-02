@@ -23,7 +23,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-table73-1"><summary>Related book source: Table 73-1 — cardiac anatomy (p1116)</summary>
 
-![Table 73-1: age-related changes in the anatomy of the heart](hazzard8e_ch73_table73_1_p1116.png)
+![Table 73-1: age-related changes in the anatomy of the heart](hazzard8e_ch73_table73_1_p1116.webp)
 
 </details>
 
@@ -56,7 +56,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-figure73-1"><summary>Related book source: Figure 73-1 — wall thickness (p1119)</summary>
 
-![Figure 73-1: ventricular wall thickness versus age](hazzard8e_ch73_fig73_1_p1119.png)
+![Figure 73-1: ventricular wall thickness versus age](hazzard8e_ch73_fig73_1_p1119.webp)
 
 </details>
 
@@ -71,7 +71,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-figure73-2"><summary>Related book source: Figure 73-2 — valve circumferences (p1120)</summary>
 
-![Figure 73-2: normal indexed mean cardiac valve circumferences versus age](hazzard8e_ch73_fig73_2_p1120.png)
+![Figure 73-2: normal indexed mean cardiac valve circumferences versus age](hazzard8e_ch73_fig73_2_p1120.webp)
 
 </details>
 
@@ -85,13 +85,13 @@ Checked against the book.
 
 <details data-claim="ch73-study-table73-2"><summary>Related book source: Table 73-2 — cardiovascular physiology (p1121)</summary>
 
-![Table 73-2: age-related changes in cardiovascular physiology](hazzard8e_ch73_table73_2_p1121.png)
+![Table 73-2: age-related changes in cardiovascular physiology](hazzard8e_ch73_table73_2_p1121.webp)
 
 </details>
 
 <details data-claim="ch73-study-figure73-3"><summary>Related book source: Figure 73-3 — complete younger and older heart comparison (p1121)</summary>
 
-![Figure 73-3: both panels comparing cardiac chambers with age](hazzard8e_ch73_fig73_3_p1121.png)
+![Figure 73-3: both panels comparing cardiac chambers with age](hazzard8e_ch73_fig73_3_p1121.webp)
 
 </details>
 

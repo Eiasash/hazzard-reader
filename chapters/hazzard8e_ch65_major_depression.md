@@ -44,7 +44,7 @@ guilty about their actions, and believe that everything was meaningless? If ego 
 
 Life circumstances resulting in unmet basic needs can also precipitate depression in older adults. **Figure 65-1** illustrates this relationship. Deprivations in the higher levels of basic needs, self-actualization, and esteem tend to manifest as feelings of dissatisfaction and inadequacy, respectively, but not full-blown depression. Clinicians
 
-![Figure 65-1](hazzard8e_ch65_figure65-1.png)
+![Figure 65-1](hazzard8e_ch65_figure65-1.webp)
 
 > *FIGURE 65-1. Depression erodes motivation to meet basic human needs (left), resulting in unmet needs and their associated consequences (right).*
 
@@ -66,13 +66,13 @@ Loneliness, however, is unlikely to be an adaptive coping mechanism. Someone can
 
 <a id="p1010"></a>**[p. 1010]**
 
-![Figure 65-2](hazzard8e_ch65_figure65-2a_p1010.png)
+![Figure 65-2](hazzard8e_ch65_figure65-2a_p1010.webp)
 
 > *FIGURE 65-2. Patient Health Questionnaire-9 (PHQ-9). (PHQ-9 is adapted from PRIME MD TODAY, developed by Drs. Robert L. Spitzer. Janet B.W. Williams, Kurt Kroenke, and colleagues, with an educational grant from Pfizer Inc. For research information. Contact Dr Spitzer at ris8@columbia.edu. Use of the PHQ-9 may only be made in accordance with the Terms of Use available at [http://www.pfizer.com](http://www.pfizer.com), Copyright @1999 Pfizer Inc. All rights reserved. PRIME MD TODAY is a trademark of Pfizer Inc.)*
 
 <a id="p1011"></a>**[p. 1011]**
 
-![Figure 65-2](hazzard8e_ch65_figure65-2.png)
+![Figure 65-2](hazzard8e_ch65_figure65-2.webp)
 
 > *FIGURE 65-2. (Continued)*
 
@@ -116,7 +116,7 @@ The options that clinicians may want to consider are not all necessarily evidenc
 
 <a id="p1013"></a>**[p. 1013]**
 
-![Figure 65-3](hazzard8e_ch65_figure65-3.png)
+![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
 
 > *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
 
@@ -162,7 +162,7 @@ Antidepressant medications will likely remain the mainstay of treatment in most 
 
 In an effort to improve adherence, patient satisfaction, and outcomes, astute clinicians will achieve better responses by ensuring (1) that the condition is amenable to antidepressant treatment; (2) capitalizing on the placebo effect by increasing positive expectations; (3) planning to titrate up slowly rather than starting at a full dosage; (4) not assuming that each drug has a set therapeutic window that applies across patients; and (5) encouraging discussion of side effects. We propose the flowchart (see **Figure 65-4**) as a simple way to guide this decision.
 
-![Figure 65-4](hazzard8e_ch65_figure65-4.png)
+![Figure 65-4](hazzard8e_ch65_figure65-4.webp)
 
 > *FIGURE 65-4. Antidepressant dosing flowchart.*
 
@@ -210,7 +210,7 @@ If clinicians start to feel especially negative emotions toward patients, or fee
 
 <a id="p1017"></a>**[p. 1017]**
 
-![Table 65-1](hazzard8e_ch65_table65-1_p1017.png)
+![Table 65-1](hazzard8e_ch65_table65-1_p1017.webp)
 
 **Table 65-1 — Challenges with treating older adults who have depression**
 

@@ -265,17 +265,12 @@ def run_update(args):
             needle,
         )
 
-    def tap_text(element, needle=None):
-        p = point(element, needle)
-        if pg.locator("#markCopy").count():
-            pg.mouse.move(p["x"], p["y"])
-            pg.mouse.down()
-            pg.wait_for_timeout(450)
-            pg.mouse.up()
-        elif width == 360:
-            pg.touchscreen.tap(p["x"], p["y"])
-        else:
-            pg.mouse.click(p["x"], p["y"])
+    def hold_text(element):
+        position = point(element)
+        pg.mouse.move(position["x"], position["y"])
+        pg.mouse.down()
+        pg.wait_for_timeout(550)
+        pg.mouse.up()
 
     def go(ch):
         pg.goto(url + "?chapter=" + ch)
@@ -300,30 +295,17 @@ def run_update(args):
             if not m.get("removed")
         }
 
-    def start():
-        pg.locator("#markToggle").click()
-        pg.locator("#markDone").wait_for()
-
-    def done():
-        pg.locator("#markDone").click()
-
-    def colour(label):
-        ink = "green" if label == "Underline" else label.lower()
-        dot = pg.locator(f'#penDots [data-ink="{ink}"]')
-        if pg.locator("#markCopy").count() and pg.locator("#penDots button:visible").count() == 1:
-            pg.locator("#penDots button:visible").click()
-        if dot.is_visible():
-            dot.click()
-            return
-        button = pg.locator("#markColour")
-        # v318 called the red style Underline. v319 spelled out its colour.
-        names = {"underline", "red underline"} if label == "Underline" else {label.lower()}
-        for _ in range(6):
-            current = button.get_attribute("aria-label").split(": ", 1)[-1].split(".", 1)[0]
-            if current.lower() in names:
-                return
-            button.click()
-        raise AssertionError(f"Could not select {label} in the live marking toolbar")
+    def create_mark(chapter, element, ink):
+        prior = set(marks(chapter))
+        hold_text(element)
+        created, = set(marks(chapter)) - prior
+        mark = painted(chapter, created).first
+        mark.click()
+        pg.locator("#inkStyle").select_option(ink)
+        assert marks(chapter)[created]["colour"] == ink
+        assert_style(painted(chapter, created), ink)
+        pg.keyboard.press("Escape")
+        return created
 
     def worker():
         return pg.evaluate("""async()=>{const channel=new MessageChannel();
@@ -339,7 +321,15 @@ def run_update(args):
 
     def assert_style(locator, stored):
         styles = locator.evaluate_all(
-            """es=>es.map(e=>{const s=getComputedStyle(e);return [s.textDecorationLine,s.textDecorationColor,s.backgroundColor,s.textDecorationThickness]})"""
+            """async(es,ink)=>{
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              return es.map(el=>{
+                const name='reader-'+ink, ranges=window.CSS?.highlights?.get(name);
+                const covers=ranges && [...ranges].some(range=>range.intersectsNode(el));
+                const style=getComputedStyle(el,covers?'::highlight('+name+')':null);
+                return [style.textDecorationLine,style.textDecorationColor,style.backgroundColor,style.textDecorationThickness];
+              });
+            }""", stored
         )
         assert styles
         for line, _color, fill, _thickness in styles:
@@ -367,7 +357,6 @@ def run_update(args):
 
     def go_baseline():
         go(CH)
-        start()
         targets = pg.locator("#copy p span[data-unit]")
         units = targets.evaluate_all("""es=>{
           const ids=[...new Set(es.filter(e=>e.getClientRects().length && e.textContent.trim().length>24).map(e=>e.dataset.unit))];
@@ -375,40 +364,28 @@ def run_update(args):
           return ids.slice(start,start+2)
         }""")
         assert len(units) == 2, "Baseline chapter needs two visible highlightable units"
-        for uid, hue in zip(units, ("yellow", "Underline")):
-            colour(hue)
-            elt = pg.locator('#copy p span[data-unit="' + uid + '"]').first
-            prior_ids = set(marks(CH))
-            tap_text(elt)
-            saved = "green" if hue == "Underline" else hue
-            created, = set(marks(CH)) - prior_ids
-            assert marks(CH)[created]["colour"] == saved
-            assert_style(painted(CH, created), saved)
-        assert pg.locator("#bookmark").get_attribute("aria-pressed") == "false"
-        if pg.locator("#penMore").is_visible():
-            pg.locator("#penMore summary").click()
-        pg.locator("#bookmark").click()
-        done()
+        for uid, ink in zip(units, ("yellow", "green")):
+            element = pg.locator('#copy p span[data-unit="' + uid + '"]').first
+            create_mark(CH, element, ink)
+        pg.locator("#headerNotebook").click()
+        bookmark = pg.locator("#bookmark")
+        assert bookmark.get_attribute("aria-pressed") == "false"
+        bookmark.click()
         pg.wait_for_function(
             "ch=>JSON.parse(localStorage.getItem('hazzard-reading-progress-v1')||'{}').chapters?.[ch]?.ratio>0",
             arg=CH,
         )
         go(Q)
-        start()
-        colour("yellow")
         paragraph = pg.locator(".mcq-explanation .mcq-mixed p").first
-        tap_text(paragraph)
-        pg.locator(".mcq-explanation [data-answer-highlight]").first.wait_for()
-        done()
-        pg.locator(".mcq-docked-actions [data-revision=questions]").click()
+        create_mark(Q, paragraph, "yellow")
+        pg.locator("[data-revision=questions]:visible").first.click()
         pg.wait_for_function(
             "v=>!!navigator.serviceWorker.controller && HazzardRelease.version===v",
             arg=old_version,
             timeout=240000,
         )
         pg.wait_for_function(
-            "async v=>!!await(await caches.open('hazzard-shell-'+v+'-sources')).match('./.offline-ready')",
-            arg=old_version,
+            "document.querySelector('#releaseStatus')?.dataset.readiness === 'ready'",
             timeout=240000,
         )
         assert worker() == old_version

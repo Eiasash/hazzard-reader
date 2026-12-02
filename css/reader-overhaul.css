@@ -180,9 +180,9 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #panel .notebook-saved-questions .rows a strong {font:570 var(--type-body)/1.5 var(--ui)}
 #panel[open][data-primary=true] [data-pane=tools] .settings-appearance {display:grid;gap:9px;padding:14px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #panel [data-pane=tools] .settings-appearance h2 {font:700 var(--type-subhead)/1.3 var(--ui);margin:0}
-#panel[open][data-primary=true] #sizeChoices {gap:2px;background:var(--soft);padding:3px;border-radius:9px}
-#panel[open][data-primary=true] #sizeChoices button {border:0;background:transparent;color:var(--muted)}
-#panel[open][data-primary=true] #sizeChoices button[aria-pressed=true] {background:var(--accent);color:var(--surface);font-weight:700;box-shadow:none}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) {gap:2px;background:var(--soft);padding:3px;border-radius:9px}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button {border:0;background:transparent;color:var(--muted)}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button[aria-pressed=true] {background:var(--accent);color:var(--surface);font-weight:700;box-shadow:none}
 .notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 .notebook-empty h2:focus {outline:none}
 .notebook-empty h2 {font:680 var(--type-heading)/1.25 var(--ui);margin:0 0 8px}

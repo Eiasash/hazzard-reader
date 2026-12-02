@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v397",
+      "date": "2026-12-02",
+      "changes": [
+        "Follow the phone’s theme, send a weekly backup from Home, and download a smaller offline book with more complete diagnostics."
+      ]
+    },
+    {
       "version": "v396",
       "date": "2026-12-02",
       "changes": [

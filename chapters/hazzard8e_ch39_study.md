@@ -119,7 +119,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Age-related physiological changes — book image
 <a id="p581"></a>
 
-![Table 39-1, p581](hazzard8e_ch39_table39-1_p581.png)
+![Table 39-1, p581](hazzard8e_ch39_table39-1_p581.webp)
 
 [June 2025 Q19](?chapter=bank&q=mcq-e3d703443b76b9de6cb9b9b3)
 

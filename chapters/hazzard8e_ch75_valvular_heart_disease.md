@@ -37,7 +37,7 @@ Aortic stenosis is the progressive narrowing of the aortic valve resulting in le
 Aortic stenosis is present in 2% to 9% of older patients and is the leading clinically significant valvular disorder in older adults. Risk factors for developing aortic stenosis include age, a bicuspid aortic valve, and rheumatic heart disease. In 90% of patients older than 65 years, aortic stenosis is caused by calcific degeneration of a tricuspid aortic valve. Although bicuspid valves are relatively common (~2% of the population), these patients present with stenosis earlier usually in the fourth to sixth decade of life. Similarly, rheumatic heart disease also presents earlier in life and often in association with concurrent mitral valve disease.
 
 <a id="p1150"></a>**[p. 1150]**
-![Table 75-1](hazzard8e_ch75_table75-1_p1150.png)
+![Table 75-1](hazzard8e_ch75_table75-1_p1150.webp)
 
 > *Table 75-1 — Echocardiographic findings in aortic stenosis (printed p. 1150).*
 
@@ -59,7 +59,7 @@ Once symptoms develop after a long latency period, the progression to death is r
 
 Two-thirds of patients present with angina, which may be caused by concomitant coronary artery disease,
 
-![Figure 75-1](hazzard8e_ch75_figure75-1.png)
+![Figure 75-1](hazzard8e_ch75_figure75-1.webp)
 
 > *FIGURE 75-1. Valvular aortic stenosis in adults. Average course (postmortem data). (Reproduced with permission from Ross J Jr, Braunwald E. Aortic stenosis. _Circulation_ . 1968;38[1 Suppl]:61–67.)*
 
@@ -155,13 +155,13 @@ Risk factors for the development of LV dysfunction, symptoms, or death include a
 
 The findings and eponyms associated with aortic insufficiency are a delight to lovers of medical trivia ( **Table 75-4** ).
 
-![Table 75-3](hazzard8e_ch75_table75-3_p1153.png)
+![Table 75-3](hazzard8e_ch75_table75-3_p1153.webp)
 
 > *Table 75-3 — Factors favoring SAVR, TAVR, or palliative care (printed p. 1153).*
 
 <a id="p1154"></a>**[p. 1154]**
 
-![Table 75-4](hazzard8e_ch75_table75-4_p1154.png)
+![Table 75-4](hazzard8e_ch75_table75-4_p1154.webp)
 
 > *Table 75-4 — Eponymous signs of aortic insufficiency (printed p. 1154).*
 
@@ -175,7 +175,7 @@ Chronic aortic regurgitation progresses slowly and insidiously. Occasionally pal
 
 Echocardiography is the diagnostic modality of choice for both initial evaluation as well as routine follow-up. It provides both diagnostic confirmation, assessment of the severity of valve regurgitation, as well as evaluation of LV function and the aortic root. It can also help determine the etiology of the aortic regurgitation (eg, infective endocarditis or aortic dissection). The clinical stages and management recommendations are defined by symptomatic status, severity of the regurgitation, LV volume, and LV systolic function (**Table 75-5**). Transesophageal echocardiography may improve sensitivity and specificity.
 
-![Table 75-5](hazzard8e_ch75_table75-5_p1154.png)
+![Table 75-5](hazzard8e_ch75_table75-5_p1154.webp)
 
 > *Table 75-5 — Severity of aortic regurgitation (printed p. 1154).*
 
@@ -204,7 +204,7 @@ The hospital clinician should also be aware that while intra-aortic balloon coun
 
 In older patients with severe compensated aortic insufficiency, the onset of symptoms can be hard to ascertain, since mild dyspnea on exertion and fatigue often mimic the effects of aging. However, once ventricular dysfunction develops, the older patient is more likely to have persistent postoperative ventricular dysfunction and symptoms, as well as decreased postsurgical survival. Therefore, in patients without comorbidities that contraindicate surgery, an earlier commitment to surgery is generally the preferred strategy.
 
-![Table 75-6](hazzard8e_ch75_table75-6_p1155.png)
+![Table 75-6](hazzard8e_ch75_table75-6_p1155.webp)
 
 > *Table 75-6 — Recommendations for surgery in aortic insufficiency (printed p. 1155).*
 
@@ -235,7 +235,7 @@ Mitral stenosis often presents with new-onset atrial fibrillation or an embolic 
 
 Evaluation of patients with suspected mitral stenosis includes an echocardiogram, both to confirm the diagnosis and assess the severity of the disease and therapeutic options (**Table 75-7**). Patients have mild mitral stenosis if the valve area is greater than 1.5 cm², moderate if the valve area is 1.0 to 1.5 cm², and severe if the mitral valve area is less than 1.0 cm². Additionally, pulmonary pressures should be assessed, since this also determines the disease severity.
 
-![Table 75-7](hazzard8e_ch75_table75-7_p1156.png)
+![Table 75-7](hazzard8e_ch75_table75-7_p1156.webp)
 
 > *Table 75-7 — Echocardiographic findings in mitral stenosis (printed p. 1156).*
 
@@ -267,7 +267,7 @@ Patients with mild symptoms, severe pulmonary hypertension, and moderate-to-seve
 
 The surgical options include open repair with commissurotomy or valve replacement with either a mechanical
 
-![Table 75-8](hazzard8e_ch75_table75-8_p1157.png)
+![Table 75-8](hazzard8e_ch75_table75-8_p1157.webp)
 
 > *Table 75-8 — Complications of percutaneous mitral valvuloplasty (printed p. 1157).*
 
@@ -339,7 +339,7 @@ As with other cardiac valvular problems, the diagnosis is best confirmed and qua
 
 **Medical management** Asymptomatic patients with mild primary mitral regurgitation may be followed with
 
-![Table 75-10](hazzard8e_ch75_table75-10_p1158.png)
+![Table 75-10](hazzard8e_ch75_table75-10_p1158.webp)
 
 > *Table 75-10 — Severity of mitral regurgitation (printed p. 1158).*
 
@@ -423,7 +423,7 @@ Operative mortality varies based on the procedure. Mitral valve repair is associ
 
 Although there is surprisingly a dearth of data supporting or refuting the use of antibiotic prophylaxis for patients
 
-![Table 75-12](hazzard8e_ch75_table75-12_p1160.png)
+![Table 75-12](hazzard8e_ch75_table75-12_p1160.webp)
 
 > *Table 75-12 — Preoperative risk assessment (printed p. 1160).*
 
@@ -461,7 +461,7 @@ _Endocarditis prophylaxis is not required_
 
 Prior to any valve operation, all patients require dental clearance, and any potential infectious dental issues should be addressed prior to proceeding with surgery. When dental extractions are required, an interval of time is provided for recovery and to avoid bleeding before proceeding with surgery.
 
-![Table 75-14](hazzard8e_ch75_table75-14_p1161.png)
+![Table 75-14](hazzard8e_ch75_table75-14_p1161.webp)
 
 > *Table 75-14 — Endocarditis prophylaxis antibiotic recommendations (printed p. 1161).*
 
@@ -475,7 +475,7 @@ The risk of thromboembolism for anticoagulated patients with mechanical valves i
 
 Hemorrhagic complications are more likely if the INR is greater than 5. Patients with an INR between 5 and 10 can be treated by holding warfarin and administration of 1 to 2.5 mg of oral vitamin K. However, the INR should be monitored daily until the INR is below 5, at which time
 
-![Table 75-15](hazzard8e_ch75_table75-15_p1161.png)
+![Table 75-15](hazzard8e_ch75_table75-15_p1161.webp)
 
 > *Table 75-15 — Anticoagulation for prosthetic valves (printed p. 1161).*
 

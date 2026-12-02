@@ -1,4 +1,20 @@
-const CACHE_VERSION = 'v396'; // On-demand reading and question data.
+const CACHE_VERSION = 'v397'; // On-demand reading and question data.
+importScripts('./js/reader-health.js');
+let activationMethod = 'last older tab closed';
+async function workerError(stage,error){
+  const details={version:CACHE_VERSION};
+  if(error?.asset)details.path=HazzardHealth.pathOnly(error.asset);
+  if(Number.isInteger(error?.status))details.status=error.status;
+  if(error?.code)details.reason=error.code;
+  await HazzardHealth.error(stage,error,details);
+  if(self.clients){
+    const clients=await self.clients.matchAll({includeUncontrolled:true});
+    for(const c of clients)if(c.url.startsWith(self.registration.scope))c.postMessage({type:'HAZZARD_SW_ERROR',at:new Date().toISOString(),stage,...details});
+  }
+}
+function downloadError(code,url,status){
+  const error=new Error(code+': '+url);error.code=code;error.asset=url;error.status=status;return error;
+}
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
@@ -47,10 +63,10 @@ async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const response = await fetch(url, { cache: attempt ? 'no-store' : cacheMode, priority, headers: { 'x-hazzard-offline': '1' } });
-      if (!response.ok) throw new Error('Download failed: ' + url);
+      if (!response.ok) throw downloadError('Download failed',url,response.status);
       if (!hash) return response;
       const buf = await response.arrayBuffer();
-      if (await fingerprintBuffer(buf) !== hash) throw new Error('File changed during update: ' + url);
+      if (await fingerprintBuffer(buf) !== hash) throw downloadError('Hash mismatch',url,response.status);
       return new Response(buf, { status: response.status, statusText: response.statusText, headers: response.headers });
     } catch (error) { failure = error; }
   }
@@ -80,6 +96,7 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
       } catch { /* A missing or unreadable entry will be checked and repaired below. */ }
     }
     await cache.delete(READY_URL);
+    await cache.put(new URL(LIST_URL, scope).href,new Response(listBuf,{headers:{'Content-Type':'application/json'}}));
     const staged = new Set((await cache.keys()).map(request => request.url));
     const previous = [];
     for (const name of await caches.keys()) {
@@ -96,7 +113,8 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
       }
       previous.push({cache: old, urls: new Set(keys.map(request => request.url)), hashes});
     }
-    let next = 0, completed = 0, lastNotice = 0;
+    let next = 0, completed = 0, lastNotice = 0, verifiedBytes = 0;
+    const started=performance.now(),totalBytes=list.files.reduce((n,file)=>n+file.bytes,0);
     let failure = null;
     const fetchMode = cacheMode || (background ? 'default' : 'no-store');
     async function stage(file) {
@@ -125,11 +143,14 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
     async function fill() {
       try {
         while (!failure && !control?.aborted && next < list.files.length) {
-          await stage(list.files[next++]);
+          const file=list.files[next++];
+          await stage(file);
+          verifiedBytes+=file.bytes;
           completed++;
           if (Date.now() - lastNotice >= 500 || completed === list.files.length) {
             lastNotice = Date.now();
-            await notify(Math.floor(100 * completed / list.files.length));
+            const bytesPerSecond=Math.round(verifiedBytes*1000/Math.max(1,performance.now()-started));
+            await notify(Math.floor(100 * completed / list.files.length),{verifiedFiles:completed,totalFiles:list.files.length,verifiedBytes,totalBytes,verifiedBytesPerSecond:bytesPerSecond,etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null});
           }
         }
       } catch (error) { failure = error; }
@@ -137,7 +158,6 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
     await Promise.all(Array.from({length: 10}, fill));
     if (failure) throw failure;
     if (control?.aborted) throw new Error('Offline repair cancelled');
-    await cache.put(new URL(LIST_URL, scope).href, new Response(listBuf, { status: listResponse.status, statusText: listResponse.statusText, headers: listResponse.headers }));
     await verifyCachedAssets(cache, assets, scope);
     await cache.put(new URL(READY_URL, scope).href, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
       {headers: {'Content-Type':'application/json'}}));
@@ -153,6 +173,7 @@ async function prepareCoreShell(scope) {
     if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
     const cache = await caches.open(SHELL_CACHE);
     if ((await cache.match(READY_URL))?.ok) return;
+    await cache.put(LIST_URL,listResponse);
     const coreFiles = list.files.filter(file => CORE_SHELL_RE.test(file.url));
     const staged = new Set((await cache.keys()).map(request => request.url));
     let next = 0, failure = null;
@@ -180,19 +201,20 @@ self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const scope = self.registration.scope;
     if (self.registration.active) {
-      await prepareRelease(scope, async progress => {
+      await prepareRelease(scope, async (progress, metrics) => {
         const clients = await self.clients.matchAll({includeUncontrolled:true});
         for (const client of clients) if (client.url.startsWith(scope)) {
-          client.postMessage({type:'HAZZARD_OFFLINE_STATUS', version:CACHE_VERSION, complete:false, progress});
+          client.postMessage({type:'HAZZARD_OFFLINE_STATUS', version:CACHE_VERSION, complete:false, progress, metrics});
         }
       });
       // Workers before v50 had no explicit update button.
       if ((await caches.keys()).includes('hazzard-shell-v49-r1')) await self.skipWaiting();
     } else {
       await prepareCoreShell(scope);
+      activationMethod='initial installation';
       await self.skipWaiting();
     }
-  })());
+  })().catch(async e=>{await workerError('update install',e);throw e}));
 });
 async function verifyCoreHashes(cache) {
   const listRes = await cache.match(LIST_URL);
@@ -222,9 +244,9 @@ self.addEventListener('message', event => {
     const scope = new URL('./', self.location.href).href;
     if (event.data.version !== CACHE_VERSION) { self.postMessage({error:'Release changed. Reload the reader.'}); return; }
     const shared=typeof BroadcastChannel==='function'?new BroadcastChannel(SHELL_CACHE+'@'+scope):null;
-    if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data))self.postMessage({progress:e.data});};
-    prepareRelease(scope, progress => {self.postMessage({progress});shared?.postMessage(progress);}, true).then(
-      () => self.postMessage({prepared:true}), error => self.postMessage({error:error.message})).finally(()=>shared?.close());
+    if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
+    prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, true).then(
+      () => self.postMessage({prepared:true}), async error => {await workerError('offline download',error);self.postMessage({error:error.message})}).finally(()=>shared?.close());
     return;
   }
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
@@ -246,6 +268,7 @@ self.addEventListener('message', event => {
   }
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
+    activationMethod='update tap';
     const port = event.ports?.[0] || null;
     const online = event.data?.online !== false && self.navigator?.onLine !== false;
     const report = payload => { try { port?.postMessage(payload); } catch {} };
@@ -263,11 +286,11 @@ self.addEventListener('message', event => {
         }
         report({ phase: 'downloading', error: initialError?.message || 'Update incomplete' });
         const control = { aborted: false };
-        const repair = prepareRelease(self.registration.scope, async progress => {
+        const repair = prepareRelease(self.registration.scope, async (progress, metrics) => {
           report({ phase: 'downloading', progress });
           const clients = await self.clients.matchAll({ includeUncontrolled: true });
           for (const client of clients) if (client.url.startsWith(self.registration.scope)) {
-            client.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress });
+            client.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress, metrics });
           }
         }, false, { cacheMode: 'reload', control });
         const timeoutMs = port ? 20000 : 10000;
@@ -280,6 +303,7 @@ self.addEventListener('message', event => {
           clearTimeout(timer);
           await self.skipWaiting();
         } catch (repairError) {
+          await workerError('update repair',repairError);
           clearTimeout(timer);
           control.aborted = true;
           repair.catch(() => {});
@@ -312,8 +336,9 @@ self.addEventListener('activate', event => {
       await cache.delete(READY_URL).catch(() => {});
     }
     if (ready) await pruneOldCaches();
+    await HazzardHealth.release(CACHE_VERSION,activationMethod);
     await self.clients.claim();
-  })());
+  })().catch(async e=>{await workerError('worker activate',e);throw e}));
 });
 self.addEventListener('fetch', event => {
   const req = event.request;
@@ -330,7 +355,12 @@ self.addEventListener('fetch', event => {
     const cacheKey = req.mode === 'navigate' ? SHELL_URL : lookup.origin + lookup.pathname;
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
-    const resp = await fetch(req);
+    let resp;
+    try{resp=await fetch(req)}catch(e){
+      await workerError('worker fetch',downloadError('Network request failed',req.url,0));
+      throw e;
+    }
+    if(!resp.ok)await workerError('worker fetch',downloadError('HTTP error',req.url,resp.status));
     if (resp.ok && resp.type === 'basic' && req.mode !== 'navigate' && (lookup.pathname.startsWith(appPath + 'chapters/') || lookup.pathname.startsWith(appPath + 'data/'))) {
       cache.put(cacheKey, resp.clone()).catch(() => {});
     }

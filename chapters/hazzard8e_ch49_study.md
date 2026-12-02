@@ -87,7 +87,7 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 
 <details data-claim="ch49-table49-3"><summary>Book table: SARC-F components (p734)</summary>
 
-![Table 49-3. Components of the SARC-F screening test, printed page 734.](ch49_table49_3_p734.png)
+![Table 49-3. Components of the SARC-F screening test, printed page 734.](ch49_table49_3_p734.webp)
 
 Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed on p734 (weakness, slowness, muscle wasting, falls, ADL difficulty, or problems rising from a chair or bed).
 
@@ -117,7 +117,7 @@ Compare the five SARC-F domains in Table 49-3 with the clinical triggers listed 
 
 <details data-claim="ch49-table49-4"><summary>Book table: grip and gait thresholds, including the SDOC footnote (p735)</summary>
 
-![Table 49-4. Cutoff points to define low grip strength and reduced gait speed, printed page 735.](ch49_table49_4_p735.png)
+![Table 49-4. Cutoff points to define low grip strength and reduced gait speed, printed page 735.](ch49_table49_4_p735.webp)
 
 </details>
 

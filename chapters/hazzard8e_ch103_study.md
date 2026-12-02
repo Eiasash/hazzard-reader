@@ -127,7 +127,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Sleep abnormalities in fibromyalgia — book image
 <a id="p1649"></a>
 
-![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.png)
+![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.webp)
 
 [June 2025 Q24](?chapter=bank&q=mcq-70ad7b8acd5368cde6d6a062)
 

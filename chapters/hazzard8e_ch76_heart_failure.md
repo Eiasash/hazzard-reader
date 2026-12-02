@@ -35,7 +35,7 @@ Despite declines in age-adjusted mortality rates from coronary heart disease and
 
 Heart failure affects approximately 6.5 million Americans, and it is projected that by 2030 the prevalence of heart failure in the United States will exceed 8 million, largely due to the aging of the population. In addition, over 1 million new cases are diagnosed each year. Moreover, both the incidence and the prevalence of heart failure are strikingly age dependent ( **Figures 76-1** and **76-2** ). Indeed, heart failure prevalence doubles for each decade after 40 years of age and exceeds 10% in both men and women older than 80 years. Similarly, heart failure mortality rates increase exponentially with advancing age in all major demographic subgroups of the US population.
 
-![Table 76-1](hazzard8e_ch76_table76-1_p1166.png)
+![Table 76-1](hazzard8e_ch76_table76-1_p1166.webp)
 
 **Table 76-1 — Factors contributing to the rising incidence and prevalence of heart failure**
 
@@ -55,19 +55,19 @@ From the clinical perspective, the changes associated with cardiovascular aging 
 
 <a id="p1167"></a>**[p. 1167]**
 
-![Figure 76-1](hazzard8e_ch76_figure76-1.png)
+![Figure 76-1](hazzard8e_ch76_figure76-1.webp)
 
 > *FIGURE 76-1. Incident heart failure hospitalizations in the United States by age, gender, and self-reported race, 2005–2011: the Atherosclerosis Risk in Communities Study. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 contribute directly to the heart’s attenuated capacity to augment cardiac output in response to stress. First, aging is associated with reduced responsiveness to β-adrenergic stimulation. This is related to increased sympathetic nervous system activity and circulating catecholamine levels resulting in β-adrenergic receptor desensitization, rather than decreased β-receptor density on cardiac myocytes or altered responsiveness to intracellular calcium. The diminished response to β-adrenergic stimulation limits the heart’s capacity to maximally increase heart rate and contractility in response to stress, and β2-mediated peripheral vasodilatation is also impaired.
 
-![Figure 76-2](hazzard8e_ch76_figure76-2.png)
+![Figure 76-2](hazzard8e_ch76_figure76-2.webp)
 
 > *FIGURE 76-2. Prevalence of heart failure in the United States by age and gender: National Health and Nutrition Examinations Survey, 2009–2012. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 <a id="p1168"></a>**[p. 1168]**
 
-![Table 76-2](hazzard8e_ch76_table76-2_p1168.png)
+![Table 76-2](hazzard8e_ch76_table76-2_p1168.webp)
 
 **Table 76-2 — Epidemiology of heart failure in the United States**
 
@@ -77,7 +77,7 @@ A second major effect of aging is increased stiffness of the large- and medium-s
 
 A third major effect of aging is altered left ventricular diastolic filling. Diastole is characterized by four phases: isovolumic relaxation, early rapid filling, passive filling during mid-diastole, and late filling owing to atrial systole. The first two phases, isovolumic relaxation and early rapid filling, are largely dependent on myocardial relaxation, an active, energy-requiring process, whereas filling during the latter two phases is governed principally by intrinsic myocardial “stiffness,” or compliance. Aging is associated with impaired calcium release from the contractile proteins and reuptake by the sarcoplasmic reticulum, inhibiting early diastolic relaxation. In addition, increased interstitial connective tissue content and collagen cross-linking reduce ventricular compliance. Compensatory myocyte hypertrophy in response to increased ventricular afterload and myocyte loss due to apoptosis further compromises left ventricular compliance. Thus, normal aging is associated with important changes, adversely impacting all four phases of diastole and substantially altering the pattern of left ventricular diastolic filling.
 
-![Figure 76-3](hazzard8e_ch76_figure76-3.png)
+![Figure 76-3](hazzard8e_ch76_figure76-3.webp)
 
 > *FIGURE 76-3. Distribution of hospitalizations for heart failure in the United States by age, 2000–2010. (Reproduced with permission from CDC/NCHS, National Hospital Discharge Survey, 2000–2010. US Department of Health & Human Services.)*
 
@@ -87,11 +87,11 @@ Age-related changes in diastolic filling and atrial function can be evaluated no
 
 mitral valve and corresponding to active ventricular relaxation ( **Figure 76-5A** ). This is followed by a period in which the rate of filling slows (the downslope of the E-wave, called the deceleration time), mid-diastolic diastasis (in which left atrial and left ventricular pressures are essentially equal), and additional left ventricular filling at the end of diastole corresponding to atrial contraction (the A-wave, or atrial “kick”). Importantly, the majority of ventricular filling occurs in the first half of diastole in young individuals, with a relatively small contribution from atrial contraction.
 
-![Figure 76-4](hazzard8e_ch76_figure76-4.png)
+![Figure 76-4](hazzard8e_ch76_figure76-4.webp)
 
 > *FIGURE 76-4. Age-related changes in central conduit arteries lead to numerous physiologic changes. (Reproduced with permission from Lakatta EG. Cardiovascular regulatory mechanisms in advanced age. _Physiol Rev_ . 1993;73[2]:413–467.)*
 
-![Figure 76-5](hazzard8e_ch76_figure76-5.png)
+![Figure 76-5](hazzard8e_ch76_figure76-5.webp)
 
 > *FIGURE 76-5. Schematic diagram of Doppler echocardiographic mitral valve inflow patterns. **A.** Normal pattern. **B.** Impaired filling pattern. **C.** Restrictive pattern. AT, acceleration time; DT, deceleration time; IR, isovolumic relaxation; S2, aortic valve closure. (Adapted with permission from Feigenbaum H. _Echocardiography_ , 5th ed. Philadelphia, PA: Lea & Febiger; 1994.)*
 
@@ -124,7 +124,7 @@ In general, the risk factors for heart failure are similar in older and younger 
 
 frequently preceded by a modifier that indicates a potential cause of heart failure. For example, hypertensive hypertrophic cardiomyopathy represents a more severe form of hypertensive heart disease most commonly seen in older women and often accompanied by calcification of the mitral valve annulus. These patients often manifest severe diastolic dysfunction and may exhibit dynamic left ventricular outflow tract obstruction indistinguishable from that seen in hypertrophic cardiomyopathy due to sarcomere mutations.
 
-![Table 76-3](hazzard8e_ch76_table76-3_p1171.png)
+![Table 76-3](hazzard8e_ch76_table76-3_p1171.webp)
 
 **Table 76-3 — Common etiologies of heart failure in older adults**
 
@@ -149,7 +149,7 @@ In addition to determining the etiology of heart failure, it is important to ide
 
 Among cardiac factors, myocardial ischemia or infarction and new-onset or recurrent atrial fibrillation or flutter are the most common causes of an acute episode of heart failure. Other cardiac causes include ventricular arrhythmias, especially ventricular tachycardia, and bradyarrhythmias, such as marked sinus bradycardia or advanced atrioventricular block. Sick sinus syndrome, which is common in older adults, is a frequent cause of bradyarrhythmias in this population. In hospitalized patients, iatrogenic volume overload is also an important precipitant of heart failure.
 
-![Table 76-4](hazzard8e_ch76_table76-4_p1172.png)
+![Table 76-4](hazzard8e_ch76_table76-4_p1172.webp)
 
 **Table 76-4 — Common precipitants of heart failure in older adults**
 
@@ -200,7 +200,7 @@ To differentiate shortness of breath attributable to heart failure from other ca
 
 levels increase modestly with age especially in women ( **Figure 76-6** ), declining renal function, and worsening anemia; and are <mark>generally lower with a higher BMI.</mark> Therefore, the specificity of an elevated natriuretic peptide level for identifying heart failure declines with age. BNP levels more than 500 pg/mL in the appropriate clinical context are highly suggestive of active heart failure, whereas a normal value (< 100 pg/mL) in a nonobese older adult makes the diagnosis of heart failure much less likely. In addition to the BNP level, the chest radiograph remains useful for establishing the presence of active pulmonary congestion. In patients with moderate or severe heart failure, the chest film will usually demonstrate typical findings of cardiomegaly, pulmonary vascular redistribution or edema, and pleural effusions. However, in patients with mild heart failure or coexisting pulmonary disease, the chest radiograph may be nondiagnostic.
 
-![Figure 76-6](hazzard8e_ch76_figure76-6.png)
+![Figure 76-6](hazzard8e_ch76_figure76-6.webp)
 
 > *FIGURE 76-6. B-type natriuretic peptide levels by age and gender (mean values in healthy volunteers). (Data from Redfield MM, Rodeheffer RJ, Jacobsen SJ, et al. Plasma brain natriuretic peptide concentration: impact of age and gender. _J Am Coll Cardiol_ . 2002;40[5]:976–982.)*
 
@@ -210,7 +210,7 @@ Once heart failure has been diagnosed, the physician must address two crucial qu
 
 2. What additional factors, if any, contributed to or precipitated the development of heart failure (see **Table 76-4** )? Often, one or more precipitating factors can be identified, and alleviating these factors may significantly improve symptoms and reduce the likelihood of subsequent heart failure exacerbations.
 
-![Table 76-6](hazzard8e_ch76_table76-6_p1174.png)
+![Table 76-6](hazzard8e_ch76_table76-6_p1174.webp)
 
 **Table 76-6 — Diagnostic evaluation of patients with heart failure**
 
@@ -227,7 +227,7 @@ The recommendations outlined in **Table 76-6** are targeted toward a broad range
 
 Current nomenclature distinguishes two forms of heart failure—HFREF, usually defined as ejection fraction less than 40% to 50% and HFPEF. The clinical manifestations of both forms of heart failure are similar. No single clinical feature can reliably distinguish patients with HFREF from those with HFPEF, although certain features tend to favor one form or the other ( **Table 76-7** ). The predictive accuracy of algorithms to predict HFREF versus HFPEF is modest, and additional testing is essential in order to reliably differentiate HFREF from HFPEF.
 
-![Table 76-7](hazzard8e_ch76_table76-7_p1175.png)
+![Table 76-7](hazzard8e_ch76_table76-7_p1175.webp)
 
 **Table 76-7 — Clinical features of heart failure with reduced versus preserved ejection fraction**
 
@@ -269,7 +269,7 @@ Less often appreciated is the relationship between sodium restriction and poor n
 
 heart failure, particularly in older and/or frail individuals. Dietary sodium restriction has been associated with insufficient calorie intake and dietary deficiencies of critical micronutrients, both of which in turn predict poor clinical outcomes. Older patients with heart failure face a myriad of challenges in maintaining adequate nutrition, including age-related changes in taste and smell, symptoms such as shortness of breath, fatigue, bloating, and nausea, and psychological and logistical factors such as depression, cognitive impairment, poor mobility, and limited social support.
 
-![Table 76-8](hazzard8e_ch76_table76-8_p1177.png)
+![Table 76-8](hazzard8e_ch76_table76-8_p1177.webp)
 
 **Table 76-8 — Nonpharmacologic aspects of heart failure management**
 
@@ -291,13 +291,13 @@ While data on exercise training in older adults are limited, a randomized trial 
 
 **Exercise prescription** A comprehensive exercise and conditioning program is appropriate for most older patients with mild-to-moderate heart failure symptoms and no other contraindications to exercise. **Table 76-9** enumerates specific contraindications that should be considered. **Table 76-10** outlines the basic components of such a program. In general, patients should try to exercise every day. A typical session should include some gentle stretching exercises as well as strengthening exercises using elastic bands or light weights and targeting all the major muscle groups. Suitable forms of aerobic exercise for older patients include walking, stationary cycling, and swimming. The choice of aerobic exercise should be tailored to the patient’s wishes and abilities. When initiating an exercise program, the duration and intensity of the aerobic activity should be well within the patient’s comfort range. The activity should be enjoyable, not stressful, and after completing the activity the patient should feel “positive” about the experience and not unduly fatigued. For many older patients with heart failure, this may mean starting with as little as 2 to 5 minutes of slow-paced walking. Once the patient feels comfortable exercising, the duration of exercise can be gradually increased over a period of several weeks. Weekly increases of 1 to 2 minutes per session are appropriate for most patients. Once the patient can exercise continuously and comfortably for 20 to 30 minutes, the intensity of exercise may be increased, if desired. More recently, high-intensity interval training, in which short bursts of higher-intensity exercise are incorporated into the exercise regimen, has been shown to be safe and to result in more rapid increases in exercise capacity in heart failure patients. These findings, while encouraging, should be regarded as preliminary, and high-intensity training should only be initiated in a monitored setting.
 
-![Table 76-9](hazzard8e_ch76_table76-9_p1178.png)
+![Table 76-9](hazzard8e_ch76_table76-9_p1178.webp)
 
 **Table 76-9 — Contraindications to exercise in older patients**
 
 > *Table 76-9 reproduced as a page image (printed p. 1178) — the grid did not extract reliably as text for this fast build.*
 
-![Table 76-10](hazzard8e_ch76_table76-10_p1178.png)
+![Table 76-10](hazzard8e_ch76_table76-10_p1178.webp)
 
 **Table 76-10 — Exercise prescription for older patients with heart failure**
 
@@ -413,7 +413,7 @@ Even though more than 50% of older patients with heart failure have preserved le
 
 <a id="p1185"></a>**[p. 1185]**
 
-![Table 76-11](hazzard8e_ch76_table76-11_p1185.png)
+![Table 76-11](hazzard8e_ch76_table76-11_p1185.webp)
 
 **Table 76-11 — Trials for heart failure with preserved ejection fraction**
 
@@ -421,7 +421,7 @@ Even though more than 50% of older patients with heart failure have preserved le
 
 <a id="p1186"></a>**[p. 1186]**
 
-![Table 76-11](hazzard8e_ch76_table76-11_p1186.png)
+![Table 76-11](hazzard8e_ch76_table76-11_p1186.webp)
 
 > *Table 76-11 reproduced as a page image (printed p. 1186) — the grid did not extract reliably as text for this fast build.*
 

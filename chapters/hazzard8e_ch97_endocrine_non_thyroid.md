@@ -286,7 +286,7 @@ Prior to considering testosterone replacement therapy for hypogonadism, it is im
 
 Once the diagnosis of hypogonadism is confirmed whether organic or functional and prior to or in conjunction with initiating testosterone treatment, geriatricians should consider alternative or adjunctive treatments of clinical manifestations of hypogonadism (eg, phosphodiesterase type 5 inhibitor for ED; exercise and weight loss for low energy, depressed mood and muscle weakness; or bisphosphonates for osteoporosis). Also, treatment or management of potentially reversible functional causes of testosterone deficiency (eg, discontinuation of opioids) should be considered prior to or in addition to starting testosterone therapy.
 
-![Table 97-5](hazzard8e_ch97_table97-5_p1534.png)
+![Table 97-5](hazzard8e_ch97_table97-5_p1534.webp)
 
 > *Table 97-5 reproduced as a page image (printed p. 1534) — the grid did not extract reliably as text for this fast build.*
 
@@ -320,7 +320,7 @@ Monitoring of both efficacy and safety should be performed during testosterone t
 
 <span id="ch97-hematocrit" data-reader-metadata="exam"></span>Patients treated with testosterone should have a hematocrit measured at baseline, 3 to 6 months after initiation of treatment, and then yearly to detect the occurrence of erythrocytosis that can be induced by testosterone. If a hematocrit greater than 54% occurs during treatment, the dosage should be reduced or testosterone should be
 
-![Table 97-7](hazzard8e_ch97_table97-7_p1535.png)
+![Table 97-7](hazzard8e_ch97_table97-7_p1535.webp)
 
 > *Table 97-7 — Most used formulations for testosterone treatment in older men (printed p. 1535).*
 
@@ -358,7 +358,7 @@ In contrast to primary hyperparathyroidism, serum calcium is low-normal or norma
 
 <a id="p1537"></a>**[p. 1537]**
 
-![Figure 97-1](hazzard8e_ch97_figure97-1.png)
+![Figure 97-1](hazzard8e_ch97_figure97-1.webp)
 
 > *FIGURE 97-1. Schematic representation of the hormonal regulation of calcium homeostasis by parathyroid hormone (PTH) and vitamin D (D). A reduction in serum calcium (Ca) below normal reduces negative feedback suppression of the parathyroid glands and prompts a proportional increase in PTH secretion. PTH stimulates osteoclastic bone resorption and mobilizes calcium (and phosphate [P]) from bone; increases conversion of 25-hydroxyvitamin D (25-OH D) to 1,25-dihydroxyvitamin D (1,25 OH2 D) in the kidney, which in turn stimulates calcium (and phosphate) absorption from the intestines and stimulates distal tubular reabsorption of calcium (and inhibits proximal tubular reabsorption of phosphate) from the kidney. These actions of PTH restore serum calcium, which then exerts negative feedback suppression of PTH secretion.*
 
@@ -388,7 +388,7 @@ The classical clinical manifestations of primary hyperparathyroidism are less co
 
 25-OH vitamin D, 25-hydroxyvitamin D; PTH, parathyroid hormone.
 
-![Table 97-9](hazzard8e_ch97_table97-9_p1538.png)
+![Table 97-9](hazzard8e_ch97_table97-9_p1538.webp)
 
 > **[sic]** Excess paraprotein can raise total calcium while ionized calcium remains normal. Confirm with ionized calcium when the clinical findings and total calcium disagree; monoclonal gammopathy can also coexist with true hypercalcemia. [Paraproteinemia case and cohort study, 2025](https://pubmed.ncbi.nlm.nih.gov/41227076/).
 
@@ -485,7 +485,7 @@ Paget disease is most common in North America, Western Europe, Australia, and Ne
 
 ### Clinical Presentation
 
-![Figure 97-2](hazzard8e_ch97_figure97-2.png)
+![Figure 97-2](hazzard8e_ch97_figure97-2.webp)
 
 > *FIGURE 97-2. Anteroposterior pelvis radiograph from a 72-year-old man with Paget disease of bone involving the entire pelvis. Femurs are not involved, but the right side of the pelvis has marked protrusion of the acetabulum.*
 
@@ -495,7 +495,7 @@ Bones affected by Paget disease may become enlarged grossly and deformed (eg, bo
 
 Bone involvement and enlargement by Paget disease may be associated with neurologic complications. For example, skull involvement may cause hearing loss, vertigo, tinnitus from cochlear damage, cranial nerve impingement and rarely, hydrocephalus; and vertebral Paget disease may cause spinal stenosis or ischemic steal syndrome that may rarely result in paraplegia or quadriplegia. Jaw involvement may cause loosening of teeth and ill-fitting dentures that may affect adequate nutritional intake in older persons.
 
-![Figure 97-3](hazzard8e_ch97_figure97-3.png)
+![Figure 97-3](hazzard8e_ch97_figure97-3.webp)
 
 > *FIGURE 97-3. Right proximal femur and pelvis radiograph of a 68-year-old man with Paget disease of bone involving both the femur and ileum [sic - ilium]. The angles of the femoral neck and femur are decreased as the bone is weaker (coxa vara deformity). Note the lateral bowing of the femur with stress fractures on the convex side of the femur.*
 

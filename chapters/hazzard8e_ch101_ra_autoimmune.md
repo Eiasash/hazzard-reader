@@ -60,7 +60,7 @@ Patients who (1) have at least 1 joint with definite clinical synovitis, (2) wit
 
 ACPA, anti-citrullinated protein antibodies; CRP, C-reactive protein; ESR, erythrocyte sedimentation rate; RF, rheumatoid factor. _Reproduced with permission from Aletaha D, Neogi T, Silman AJ, et al. 2010 Rheumatoid arthritis classification criteria: an American College of Rheumatology/European League Against Rheumatism collaborative initiative. Arthritis Rheum. 2010;62(9):2569–2581._
 
-![Table 101-1](hazzard8e_ch101_table101-1_p1608.png)
+![Table 101-1](hazzard8e_ch101_table101-1_p1608.webp)
 
 > **[sic]** The 2010 ACR/EULAR criteria score 2–10 large joints as one point, and classify definite RA at a total ≥6/10 in the eligible patient. The table’s “1–3 large joints” overlaps its zero-point row and omits joints four to ten. [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046).
 
@@ -86,11 +86,11 @@ Genetic factors play an important role in RA susceptibility. The association bet
 
 An infectious etiology for RA has been postulated for more than half a century. Acute and chronic “reactive” arthritis can follow specific gastrointestinal (GI) or genital urinary infection. A transient RA-like illness can be seen in viral infections including parvovirus B19, Epstein-Barr virus, and human T-lymphotropic virus type 1. Accumulating evidence suggests that “dysbiosis” of the oral and intestinal microbiomes may be important in RA pathogenesis. _Porphyromonas gingivalis_ , which causes periodontal diseases and contains the citrullination enzyme peptidyl-arginine deiminase, has been linked to RA autoantibody formation and joint inflammation. Dysbiosis in older adults, usually referred to as inflammaging, contributes to the chronic low-grade proinflammatory state, and may influence characterization of RA in older adults.
 
-![Figure 101-1](hazzard8e_ch101_figure101-1.png)
+![Figure 101-1](hazzard8e_ch101_figure101-1.webp)
 
 > *FIGURE 101-1. Age-related incidence of rheumatoid arthritis. (Reproduced with permission from Symmons DP, Barrett EM, Bankhead CR, et al. The incidence of rheumatoid arthritis in the United Kingdom: results from the Norfolk Arthritis Register. _Br J Rheumatol_. 1994;33[8]:735–739.)*
 
-![Figure 101-2](hazzard8e_ch101_figure101-2.png)
+![Figure 101-2](hazzard8e_ch101_figure101-2.webp)
 
 > *FIGURE 101-2. The inflammatory cascade in rheumatoid arthritis.*
 
@@ -152,7 +152,7 @@ disease, similar to the patients with positive RF. A work-up for secondary Sjög
 
 Radiographic joint examination is an integral part of the evaluation of patients with RA. Older patients with RA for more than 10 years are at particular risk of cervical spine disease and atlantoaxial joint instability. This is an important consideration before a patient is intubated, as overextension of the cervical spine may compromise the brainstem or spinal cord. Early x-ray changes include soft-tissue swelling and regional osteoporosis around the joint. Typical erosions in hands and feet involve the juxtaarticular “bare areas” of bone not covered with cartilage ( **Figure 101-3** ). Isolated erosions in the first and second metacarpophalangeal joints may prompt the clinician to search for occult calcium pyrophosphate depositive disease, hyperparathyroidism, or hemochromatosis. Erosions are less common in the knee and hip joints. At these sites, RA typically causes cartilage loss and joint-space narrowing. Joint-space narrowing occurring predominantly in the lateral compartment of the knee and diffusely in the hip without bony proliferation is helpful for distinguishing RA from osteoarthritis. To assess joint-space narrowing of the knees, clinicians should request semiflexed weight-bearing films.
 
-![Figure 101-3](hazzard8e_ch101_figure101-3.png)
+![Figure 101-3](hazzard8e_ch101_figure101-3.webp)
 
 > *FIGURE 101-3. Radiographic changes of rheumatoid arthritis. **(A)** An x-ray of the cervical spine in the flexed position showing severe atlantoaxial joint subluxation in a patient with chronic rheumatoid arthritis, with _arrows_ highlighting the abnormal distance between the posterior surface of the anterior arch of the atlas and the anterior surface of the odontoid process. _Arrowhead_ points to the erosion on the surface of C5. **(B)** Early erosive changes in the metacarpal phalangeal joints affecting the “bare area” of the bone not protected by cartilage. **(C)** Bilateral hand x-ray with advanced rheumatoid arthritis. Some of the features include juxta-articular osteoporosis, collapse of the carpal bones, radial deviation of the radiocarpal joint of the wrist ( _arrows_ ), and erosion and destruction of metacarpal phalangeal joints ( _arrowheads_ ). Note also the symmetric nature of the disease. (Reproduced with permission from Curtis Hayes, MD, University of Michigan.)*
 
@@ -196,7 +196,7 @@ is increasingly recognized as a common problem in older patients and in those wi
 | Golimumab | • IV anti-TNF, every 8 weeks | |
 | Abatacept | • Recombinant fusion protein combining extracellular domain of human CTLA-4 and Fc domain of human IgG1<br>• Modified to avoid complement fixation<br>• IV or subcutaneous administration | • Contains maltose and can give falsely elevated glucose readings in some glucose monitors |
 
-![Table 101-4](hazzard8e_ch101_table101-4_p1614.png)
+![Table 101-4](hazzard8e_ch101_table101-4_p1614.webp)
 
 > *Table 101-4 as printed (p. 1614). The side-effect bullets in the TNF-inhibitor row span all five TNF inhibitors in the printed table.*
 
@@ -223,7 +223,7 @@ disease activity as completely and as soon as possible once the diagnosis is con
 
 CV, cardiovascular; GI, gastrointestinal; LFT, liver function test; MTX, methotrexate; NYHA, New York Heart Association; PJP, _Pneumocystis jirovecii_ pneumonia; TNF, tumor necrosis factor. _Data from Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken). 2021;73(7):924–939._
 
-![Table 101-4](hazzard8e_ch101_table101-4_p1615.png)
+![Table 101-4](hazzard8e_ch101_table101-4_p1615.webp)
 
 > *Table 101-4 as printed (p. 1615).*
 
@@ -262,7 +262,7 @@ are more efficacious in reducing specific symptoms such as fatigue in RA patient
 
 _Data from Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken). 2021;73(7):924–939._
 
-![Table 101-5](hazzard8e_ch101_table101-5_p1616.png)
+![Table 101-5](hazzard8e_ch101_table101-5_p1616.webp)
 
 > *Table 101-5 as printed (p. 1616).*
 
@@ -336,7 +336,7 @@ Systemic lupus erythematosus (SLE) is a prototypic autoimmune disease that predo
 
 <a id="p1620"></a>**[p. 1620]**
 
-![Figure 101-4](hazzard8e_ch101_figure101-4.png)
+![Figure 101-4](hazzard8e_ch101_figure101-4.webp)
 
 > *FIGURE 101-4. Age-specific annual incidence ( **A** ) and prevalence ( **B** ) rates (per 100,000 persons) of systemic lupus erythematosus in southeastern Michigan, United States, 2002–2004 (Reproduced with permission from Somers EC, Thomas SL, Smeeth L, et al. Incidence of systemic lupus erythematosus in the United Kingdom, 1990–1999. _Arthritis Rheum_ . 2007;57[4]:612–618.)*
 
@@ -464,7 +464,7 @@ Polypharmacy and iatrogenic diseases are important geriatric issues. Medications
 
 ## Drug-Induced Lupus
 
-![Table 101-10](hazzard8e_ch101_table101-10_p1624.png)
+![Table 101-10](hazzard8e_ch101_table101-10_p1624.webp)
 
 **Table 101-10 — Drugs implicated in drug-induced lupus**
 
@@ -552,7 +552,7 @@ A number of COVID-19 vaccines have been developed, and as of early 2022, two non
 | Rituximab or other anti-CD20 B-cell depleting agents | Provide vaccine 2–4 weeks before next anticipated rituximab dose (e.g., at month 5.0 or 5.5 for patients on every 6-month rituximab dosing schedule) | Moderate |
 | All other conventional and targeted immunomodulatory or immunosuppressive medications (e.g., JAKi, MMF) except those listed above§ | Hold for 1–2 weeks (as disease activity allows) after each COVID-19 vaccine dose | Moderate |
 
-![Table 101-11](hazzard8e_ch101_table101-11_p1628.png)
+![Table 101-11](hazzard8e_ch101_table101-11_p1628.webp)
 
 > *Table 101-11 as printed (p. 1628).*
 
