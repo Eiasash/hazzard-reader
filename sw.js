@@ -11,7 +11,7 @@ const READY_URL = './.offline-ready';
 const CORE_SHELL_RE = /^\.\/(?:index\.html|manifest\.json|app\.webmanifest|css\/|js\/|icons\/|data\/(?:changelog|abbreviations|home-question-summary|drug-lookup|flashcard-due-index|mcq\/(?:id-aliases|topics|collections))\.json$)/;
 let navBusyUntil = 0;
 function noteNavBusy(busy) {
-  navBusyUntil = busy ? Date.now() + 8000 : Date.now() + 1500;
+  navBusyUntil = busy ? Date.now() + 4000 : 0;
 }
 if (typeof BroadcastChannel === 'function') {
   try {
@@ -21,31 +21,37 @@ if (typeof BroadcastChannel === 'function') {
 }
 async function waitWhileNavBusy() {
   while (Date.now() < navBusyUntil) {
-    await new Promise(resolve => setTimeout(resolve, Math.min(250, Math.max(50, navBusyUntil - Date.now()))));
+    await new Promise(resolve => setTimeout(resolve, Math.min(200, Math.max(40, navBusyUntil - Date.now()))));
   }
 }
 
-async function verifyCachedAssets(cache, urls) {
-  for (let start = 0; start < urls.length; start += 64) {
-    const batch = urls.slice(start, start + 64);
-    const matches = await Promise.all(batch.map(url => cache.match(url)));
-    for (let i = 0; i < batch.length; i++) {
-      if (!matches[i]?.ok) throw new Error('Missing offline file: ' + batch[i]);
-    }
+async function verifyCachedAssets(cache, urls, scope = self.registration ? self.registration.scope : new URL('./', self.location.href).href) {
+  const present = new Set((await cache.keys()).map(request => request.url));
+  for (const url of urls) {
+    if (!present.has(new URL(url, scope).href)) throw new Error('Missing offline file: ' + url);
   }
 }
-async function fingerprint(response) {
-  const digest = await crypto.subtle.digest('SHA-256', await response.arrayBuffer());
+async function pruneOldCaches() {
+  const keys = await caches.keys();
+  await Promise.all(keys.filter(k => k.startsWith('hazzard-') && k !== SHELL_CACHE).map(k => caches.delete(k)));
+}
+async function fingerprintBuffer(buffer) {
+  const digest = await crypto.subtle.digest('SHA-256', buffer);
   return [...new Uint8Array(digest)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+async function fingerprint(response) {
+  return fingerprintBuffer(await response.arrayBuffer());
 }
 async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
   let failure;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const response = await fetch(url, { cache: attempt ? 'no-store' : cacheMode, priority });
+      const response = await fetch(url, { cache: attempt ? 'no-store' : cacheMode, priority, headers: { 'x-hazzard-offline': '1' } });
       if (!response.ok) throw new Error('Download failed: ' + url);
-      if (hash && await fingerprint(response.clone()) !== hash) throw new Error('File changed during update: ' + url);
-      return response;
+      if (!hash) return response;
+      const buf = await response.arrayBuffer();
+      if (await fingerprintBuffer(buf) !== hash) throw new Error('File changed during update: ' + url);
+      return new Response(buf, { status: response.status, statusText: response.statusText, headers: response.headers });
     } catch (error) { failure = error; }
   }
   throw failure;
@@ -57,16 +63,19 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
   const { cacheMode = null, control = null } = options;
   const prepare = async () => {
     const listResponse = await download(LIST_URL, null, 'auto', cacheMode || 'no-store');
-    const list = await listResponse.clone().json();
+    const listBuf = await listResponse.arrayBuffer();
+    const list = JSON.parse(new TextDecoder().decode(listBuf));
     if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
     const cache = await caches.open(SHELL_CACHE);
     const savedList = await cache.match(LIST_URL);
     const assets = [LIST_URL, ...list.files.map(file => file.url)];
-    if (!cacheMode && savedList?.ok && await fingerprint(savedList) === await fingerprint(listResponse.clone())) {
+    if (!cacheMode && savedList?.ok && await fingerprint(savedList) === await fingerprintBuffer(listBuf)) {
       try {
         const saved=await cache.match(READY_URL), receipt=saved?.ok&&await saved.json();
         if(receipt.complete&&receipt.version===CACHE_VERSION&&receipt.assets?.length===assets.length&&assets.every((url,i)=>url===receipt.assets[i])){
-          await verifyCachedAssets(cache,assets);await verifyCoreHashes(cache);await notify(100);return;
+          await verifyCachedAssets(cache,assets,scope);await verifyCoreHashes(cache);await notify(100);
+          if(!self.registration||self.registration.active===self.serviceWorker)await pruneOldCaches();
+          return;
         }
       } catch { /* A missing or unreadable entry will be checked and repaired below. */ }
     }
@@ -76,14 +85,16 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
     for (const name of await caches.keys()) {
       if (name === SHELL_CACHE || !name.startsWith('hazzard-shell-')) continue;
       const old = await caches.open(name);
-      const [receipt, manifest] = await Promise.all([old.match(READY_URL), old.match(LIST_URL)]);
-      if (!receipt?.ok || !manifest?.ok) continue;
-      try {
-        const verified = await receipt.json(), source = await manifest.json();
-        if (verified.complete && verified.version === source.version && Array.isArray(source.files)) {
-          previous.push({cache: old, hashes: new Map(source.files.map(file => [file.url, file.sha256]))});
-        }
-      } catch { /* Fetch from the network if an earlier cache is incomplete. */ }
+      const [keys, manifest] = await Promise.all([old.keys(), old.match(LIST_URL)]);
+      if (!keys.length) continue;
+      let hashes = null;
+      if (manifest?.ok) {
+        try {
+          const source = await manifest.json();
+          if (Array.isArray(source?.files)) hashes = new Map(source.files.map(file => [file.url, file.sha256]));
+        } catch {}
+      }
+      previous.push({cache: old, urls: new Set(keys.map(request => request.url)), hashes});
     }
     let next = 0, completed = 0, lastNotice = 0;
     let failure = null;
@@ -98,11 +109,17 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
         await cache.delete(absolute.href);
       }
       for (const old of previous) {
-        if (old.hashes.get(url) !== sha256) continue;
+        if (!old.urls.has(absolute.href)) continue;
+        if (old.hashes && old.hashes.has(url) && old.hashes.get(url) !== sha256) continue;
         const copy = await old.cache.match(absolute.href);
-        if (copy?.ok && (!cacheMode || await fingerprint(copy.clone()) === sha256)) { await cache.put(absolute.href, copy); return; }
+        if (!copy?.ok) continue;
+        const buf = await copy.arrayBuffer();
+        if (await fingerprintBuffer(buf) === sha256) {
+          await cache.put(absolute.href, new Response(buf, { status: copy.status, statusText: copy.statusText, headers: copy.headers }));
+          return;
+        }
       }
-      await waitWhileNavBusy();
+      if (navBusyUntil && Date.now() < navBusyUntil) await waitWhileNavBusy();
       await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto', fetchMode));
     }
     async function fill() {
@@ -117,13 +134,14 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
         }
       } catch (error) { failure = error; }
     }
-    await Promise.all(Array.from({length: background ? 2 : 6}, fill));
+    await Promise.all(Array.from({length: 10}, fill));
     if (failure) throw failure;
     if (control?.aborted) throw new Error('Offline repair cancelled');
-    await cache.put(LIST_URL, listResponse);
-    await verifyCachedAssets(cache, assets);
-    await cache.put(READY_URL, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
+    await cache.put(new URL(LIST_URL, scope).href, new Response(listBuf, { status: listResponse.status, statusText: listResponse.statusText, headers: listResponse.headers }));
+    await verifyCachedAssets(cache, assets, scope);
+    await cache.put(new URL(READY_URL, scope).href, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
       {headers: {'Content-Type':'application/json'}}));
+    if (!self.registration || self.registration.active === self.serviceWorker) await pruneOldCaches();
   };
   if (navigator.locks?.request) return navigator.locks.request(SHELL_CACHE + '@' + scope, prepare);
   return prepare();
@@ -287,18 +305,19 @@ self.addEventListener('message', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
+    let ready = false;
     try {
-      if ((await cache.match(READY_URL))?.ok) await offlineStatus();
+      if ((await cache.match(READY_URL))?.ok) { await offlineStatus(); ready = true; }
     } catch {
       await cache.delete(READY_URL).catch(() => {});
     }
-    const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k.startsWith('hazzard-') && k !== SHELL_CACHE).map(k => caches.delete(k)));
+    if (ready) await pruneOldCaches();
     await self.clients.claim();
   })());
 });
 self.addEventListener('fetch', event => {
   const req = event.request;
+  if (req.headers.get('x-hazzard-offline') === '1') return;
   const lookup=new URL(req.url);
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
@@ -308,11 +327,12 @@ self.addEventListener('fetch', event => {
     const cache = await openShellCache();
     // Serve one complete release, online as well as offline. Network-first
     // navigation could otherwise mix a new shell with an interrupted update.
-    const cached = await cache.match(req.mode === 'navigate' ? SHELL_URL : req, { ignoreSearch: true });
+    const cacheKey = req.mode === 'navigate' ? SHELL_URL : lookup.origin + lookup.pathname;
+    const cached = await cache.match(cacheKey);
     if (cached) return cached;
     const resp = await fetch(req);
     if (resp.ok && resp.type === 'basic' && req.mode !== 'navigate' && (lookup.pathname.startsWith(appPath + 'chapters/') || lookup.pathname.startsWith(appPath + 'data/'))) {
-      cache.put(lookup.origin + lookup.pathname, resp.clone()).catch(() => {});
+      cache.put(cacheKey, resp.clone()).catch(() => {});
     }
     return resp;
   })());
