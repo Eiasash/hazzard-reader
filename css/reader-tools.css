@@ -120,6 +120,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 :is(#copy,.mcq-explanation),:is(#copy,.mcq-explanation) * {user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
 :is(#copy,.mcq-explanation) {touch-action:pan-x pan-y pinch-zoom}
 :root[data-mark-style="underline"]::highlight(pen-preview) {text-decoration:underline 2px var(--underline-red)}
+:root[data-mark-style="erase"]::highlight(pen-preview) {background:color-mix(in srgb,var(--underline-red) 20%,transparent);text-decoration:line-through 2px var(--underline-red);color:inherit}
 ::highlight(pen-preview) {background:var(--current-mark,var(--hl-yellow));color:var(--hl-ink)}
 :is(#copy,.mcq-explanation) :is(p,li,td,th,h1,h2,h3,h4,figcaption,blockquote) {position:relative}
 /* Reserve the rail regardless of the number of marks. The label has no

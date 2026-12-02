@@ -270,6 +270,14 @@ function planHighlightStroke(text,start,end,items,options={}){
   return {consumed:[...consumedSet],create,openItem:null,choices:[],noChange:false};
 }
 
+function planEraseStroke(text,start,end,items){
+  if(end<start)[start,end]=[end,start];
+  const span=trimHighlightSpan(text,start,end);
+  if(!span)return [];
+  const [s,e]=span;
+  return items.filter(item=>item&&!item.protected&&item.end>item.start&&item.start<e&&item.end>s);
+}
+
 function orderedNumberedItems(items){
   return items.filter(i=>i.mark.number).sort((a,b)=>a.start-b.start||a.end-b.end||String(a.id).localeCompare(String(b.id)));
 }
@@ -343,24 +351,31 @@ function renumberPointRun(items,targetId,stamp){
   }
   return changed;
 }
-function renumberAfterPointRemoval(items,targetId,stamp){
+function renumberAfterPointRemoval(items,targetIds,stamp){
+  const removed=targetIds instanceof Set?targetIds:new Set(Array.isArray(targetIds)?targetIds:[targetIds]);
+  if(!removed.size)return false;
   const sorted=orderedNumberedItems(items);
-  const idx=sorted.findIndex(i=>i.id===targetId);
-  if(idx<0)return false;
-  const bounds=pointRunBounds(sorted,idx);
-  const hadRestart=Boolean(sorted[idx].mark.restart);
-  const remaining=sorted.slice(bounds.start,bounds.end).filter(i=>i.id!==targetId);
   let changed=false;
-  for(let k=0;k<remaining.length;k++){
-    if(remaining[k].protected)continue;
-    const nextNum=k+1,m=remaining[k].mark;
-    const needRestart=k===0&&hadRestart;
-    if(m.number!==nextNum||(needRestart&&!m.restart)){
-      m.number=nextNum;
-      if(needRestart)m.restart=true;
-      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
-      changed=true;
+  for(let rStart=0;rStart<sorted.length;){
+    let rEnd=rStart+1;
+    while(rEnd<sorted.length&&!sorted[rEnd].mark.restart)rEnd++;
+    const run=sorted.slice(rStart,rEnd);
+    if(run.some(i=>removed.has(i.id))){
+      const hadRestart=Boolean(run[0].mark.restart);
+      const remaining=run.filter(i=>!removed.has(i.id));
+      for(let k=0;k<remaining.length;k++){
+        if(remaining[k].protected)continue;
+        const nextNum=k+1,m=remaining[k].mark;
+        const needRestart=k===0&&hadRestart;
+        if(m.number!==nextNum||(needRestart&&!m.restart)){
+          m.number=nextNum;
+          if(needRestart)m.restart=true;
+          if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+          changed=true;
+        }
+      }
     }
+    rStart=rEnd;
   }
   return changed;
 }
