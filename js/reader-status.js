@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v395', RELEASED = '02.12.2026';
+  const VERSION = 'v396', RELEASED = '02.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -13,15 +13,15 @@
     document.body.append(updateButton);
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
     const sw = navigator.serviceWorker;
-    let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, saveError = '';
+    let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '';
     const waiting = () => registration?.waiting || newerController;
     function render() {
       const slowNet = isSlowNet();
       let state, text;
-      if (applying) { state = 'waiting'; text = 'Saving before update…'; }
+      if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
-      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : 'Update ready - tap to reload'; }
+      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? 'Update downloading - tap again in a moment' : 'Update ready - tap to reload'; }
       else if (prepareError) { state='incomplete';text='Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = !progress ? 'Preparing offline copy' : 'Downloading for offline use · ' + progress + '%'; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
@@ -37,7 +37,7 @@
       if (chapterUpdate) { chapterUpdate.hidden = !waiting(); chapterUpdate.disabled = applying || !navigator.onLine; chapterUpdate.onclick = applyUpdate; }
       const at = window.HazzardStorage?.status.snapshotAt;
       const time = at ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jerusalem', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(at) : 'none yet';
-      detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time;
+      detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time + ((saveError || updateError) ? ' - ' + (saveError || updateError) : '');
       const download=document.getElementById('downloadOffline');
       if(download){
         const why=complete?'The offline copy is already saved.':!sw?'This browser does not support offline storage.':
@@ -125,7 +125,7 @@
       event.preventDefault(); event.stopImmediatePropagation();
       if (applying) return;
       window.HazzardStorage?.requestPersistence();
-      applying = true; saveError = ''; render();
+      applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
       // Freeze interactions only during the requested save/activation, so a new
       // answer cannot race the snapshot we are about to await.
       const surfaces = [...document.querySelectorAll('main,#appTabs,#chapterHeader,#panel,#markBar')];
@@ -133,21 +133,58 @@
       surfaces.forEach(element => { element.inert = true; });
       try {
         await window.HazzardPrepareUpdate();
+      } catch (error) {
+        console.error('Update save failed:', error);
+        applying = false; applyPhase = ''; saveError = error?.message || 'Could not save before update.';
+        surfaces.forEach((element, i) => { element.inert = previous[i]; });
+        render();
+        return;
+      }
+      try {
         const worker = registration?.waiting;
         if (worker) {
           await new Promise((resolve, reject) => {
-            const timeout = setTimeout(() => { sw.removeEventListener('controllerchange', changed); reject(Error('Update did not activate. Tap to try again.')); }, 15000);
-            function changed() { clearTimeout(timeout); sw.removeEventListener('controllerchange', changed); resolve(); }
+            const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
+            let settled = false;
+            const done = (fn, arg) => {
+              if (settled) return;
+              settled = true;
+              clearTimeout(timeout);
+              sw.removeEventListener('controllerchange', changed);
+              if (channel) channel.port1.onmessage = null;
+              fn(arg);
+            };
+            let timeout = setTimeout(() => done(reject, Error('Update did not activate. Tap to try again.')), 15000);
+            function changed() { done(resolve); }
             sw.addEventListener('controllerchange', changed);
-            worker.postMessage({ type: 'HAZZARD_APPLY_UPDATE' });
+            if (channel) {
+              channel.port1.onmessage = msg => {
+                const data = msg.data || {};
+                if (data.phase === 'downloading') {
+                  applyPhase = 'downloading';
+                  if (Number.isFinite(data.progress)) progress = data.progress;
+                  if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);
+                  clearTimeout(timeout);
+                  timeout = setTimeout(() => done(reject, Error('Update download timed out. Tap again in a moment.')), 30000);
+                  render();
+                } else if (data.phase === 'fallback') {
+                  console.warn('Activating waiting update online after repair issue:', data.error || 'Offline copy incomplete');
+                } else if (data.phase === 'error') {
+                  done(reject, Error(data.error || 'Update did not activate.'));
+                }
+              };
+              worker.postMessage({ type: 'HAZZARD_APPLY_UPDATE', online: navigator.onLine }, [channel.port2]);
+            } else {
+              worker.postMessage({ type: 'HAZZARD_APPLY_UPDATE', online: navigator.onLine });
+            }
           });
         }
         location.reload();
       } catch (error) {
-        applying = false; saveError = error.message || 'Could not save before update.';
+        console.error('Update activation failed:', error);
+        applying = false; applyPhase = ''; updateError = error?.message || 'Update did not activate.';
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
-        detail.textContent += ' - ' + saveError;
       }
     }
     updateButton.addEventListener('click', applyUpdate, true);

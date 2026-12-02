@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v396",
+      "date": "2026-12-02",
+      "changes": [
+        "Update tap no longer gets stuck when the offline copy is incomplete."
+      ]
+    },
+    {
       "version": "v395",
       "date": "2026-12-02",
       "changes": [

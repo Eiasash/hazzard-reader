@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v395'; // On-demand reading and question data.
+const CACHE_VERSION = 'v396'; // On-demand reading and question data.
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 let shellCachePromise = null;
@@ -53,19 +53,20 @@ async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
 // On first use a tab-owned worker stages the full book, so a slow connection
 // cannot exhaust the service worker's install-event lifetime. An upgrade in an
 // older reader uses the same hash checks and never replaces its active cache early.
-async function prepareRelease(scope, notify, background = false) {
+async function prepareRelease(scope, notify, background = false, options = {}) {
+  const { cacheMode = null, control = null } = options;
   const prepare = async () => {
-    const listResponse = await download(LIST_URL);
+    const listResponse = await download(LIST_URL, null, 'auto', cacheMode || 'no-store');
     const list = await listResponse.clone().json();
     if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
     const cache = await caches.open(SHELL_CACHE);
     const savedList = await cache.match(LIST_URL);
     const assets = [LIST_URL, ...list.files.map(file => file.url)];
-    if (savedList?.ok && await fingerprint(savedList) === await fingerprint(listResponse.clone())) {
+    if (!cacheMode && savedList?.ok && await fingerprint(savedList) === await fingerprint(listResponse.clone())) {
       try {
         const saved=await cache.match(READY_URL), receipt=saved?.ok&&await saved.json();
         if(receipt.complete&&receipt.version===CACHE_VERSION&&receipt.assets?.length===assets.length&&assets.every((url,i)=>url===receipt.assets[i])){
-          await verifyCachedAssets(cache,assets);await notify(100);return;
+          await verifyCachedAssets(cache,assets);await verifyCoreHashes(cache);await notify(100);return;
         }
       } catch { /* A missing or unreadable entry will be checked and repaired below. */ }
     }
@@ -86,6 +87,7 @@ async function prepareRelease(scope, notify, background = false) {
     }
     let next = 0, completed = 0, lastNotice = 0;
     let failure = null;
+    const fetchMode = cacheMode || (background ? 'default' : 'no-store');
     async function stage(file) {
       const {url, sha256} = file;
       const absolute = new URL(url, scope);
@@ -93,18 +95,19 @@ async function prepareRelease(scope, notify, background = false) {
       if (staged.has(absolute.href)) {
         const stored = await cache.match(absolute.href);
         if (stored?.ok && await fingerprint(stored) === sha256) return;
+        await cache.delete(absolute.href);
       }
       for (const old of previous) {
         if (old.hashes.get(url) !== sha256) continue;
         const copy = await old.cache.match(absolute.href);
-        if (copy?.ok) { await cache.put(absolute.href, copy); return; }
+        if (copy?.ok && (!cacheMode || await fingerprint(copy.clone()) === sha256)) { await cache.put(absolute.href, copy); return; }
       }
       await waitWhileNavBusy();
-      await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto', background ? 'default' : 'no-store'));
+      await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto', fetchMode));
     }
     async function fill() {
       try {
-        while (!failure && next < list.files.length) {
+        while (!failure && !control?.aborted && next < list.files.length) {
           await stage(list.files[next++]);
           completed++;
           if (Date.now() - lastNotice >= 500 || completed === list.files.length) {
@@ -116,6 +119,7 @@ async function prepareRelease(scope, notify, background = false) {
     }
     await Promise.all(Array.from({length: background ? 2 : 6}, fill));
     if (failure) throw failure;
+    if (control?.aborted) throw new Error('Offline repair cancelled');
     await cache.put(LIST_URL, listResponse);
     await verifyCachedAssets(cache, assets);
     await cache.put(READY_URL, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
@@ -172,12 +176,26 @@ self.addEventListener('install', event => {
     }
   })());
 });
+async function verifyCoreHashes(cache) {
+  const listRes = await cache.match(LIST_URL);
+  if (!listRes?.ok) throw new Error('Missing offline file list');
+  const list = await listRes.json();
+  if (list?.version !== CACHE_VERSION || !Array.isArray(list.files)) throw new Error('Wrong offline file list');
+  const scope = self.registration ? self.registration.scope : new URL('./', self.location.href).href;
+  for (const file of list.files) {
+    if (!CORE_SHELL_RE.test(file.url)) continue;
+    const stored = await cache.match(new URL(file.url, scope));
+    if (!stored?.ok) throw new Error('Missing offline file: ' + file.url);
+    if (await fingerprint(stored) !== file.sha256) throw new Error('Hash mismatch: ' + file.url);
+  }
+}
 async function offlineStatus() {
   const cache = await caches.open(SHELL_CACHE);
   const ready = await cache.match(READY_URL);
   const status = ready && await ready.json();
   if (status?.version !== CACHE_VERSION || status.complete !== true || !status.assets?.length) throw new Error('Update incomplete');
   await verifyCachedAssets(cache, status.assets);
+  await verifyCoreHashes(cache);
   return cache;
 }
 self.addEventListener('message', event => {
@@ -210,7 +228,53 @@ self.addEventListener('message', event => {
   }
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
-    event.waitUntil(offlineStatus().then(() => self.skipWaiting()));
+    const port = event.ports?.[0] || null;
+    const online = event.data?.online !== false && self.navigator?.onLine !== false;
+    const report = payload => { try { port?.postMessage(payload); } catch {} };
+    event.waitUntil((async () => {
+      try {
+        await offlineStatus();
+        await self.skipWaiting();
+        return;
+      } catch (initialError) {
+        const cache = await caches.open(SHELL_CACHE);
+        await cache.delete(READY_URL).catch(() => {});
+        if (!online) {
+          report({ phase: 'error', error: initialError?.message || 'Update incomplete while offline' });
+          return;
+        }
+        report({ phase: 'downloading', error: initialError?.message || 'Update incomplete' });
+        const control = { aborted: false };
+        const repair = prepareRelease(self.registration.scope, async progress => {
+          report({ phase: 'downloading', progress });
+          const clients = await self.clients.matchAll({ includeUncontrolled: true });
+          for (const client of clients) if (client.url.startsWith(self.registration.scope)) {
+            client.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress });
+          }
+        }, false, { cacheMode: 'reload', control });
+        const timeoutMs = port ? 20000 : 10000;
+        let timer;
+        try {
+          await Promise.race([
+            repair,
+            new Promise((_, reject) => { timer = setTimeout(() => { control.aborted = true; reject(new Error('Offline repair timed out')); }, timeoutMs); }),
+          ]);
+          clearTimeout(timer);
+          await self.skipWaiting();
+        } catch (repairError) {
+          clearTimeout(timer);
+          control.aborted = true;
+          repair.catch(() => {});
+          await cache.delete(READY_URL).catch(() => {});
+          if (self.navigator?.onLine !== false) {
+            report({ phase: 'fallback', error: repairError?.message || 'Offline repair failed' });
+            await self.skipWaiting();
+          } else {
+            report({ phase: 'error', error: repairError?.message || 'Update incomplete while offline' });
+          }
+        }
+      }
+    })());
     return;
   }
   if (event.data?.type !== 'HAZZARD_OFFLINE_STATUS') return;
@@ -223,7 +287,11 @@ self.addEventListener('message', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
-    if ((await cache.match(READY_URL))?.ok) await offlineStatus();
+    try {
+      if ((await cache.match(READY_URL))?.ok) await offlineStatus();
+    } catch {
+      await cache.delete(READY_URL).catch(() => {});
+    }
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k.startsWith('hazzard-') && k !== SHELL_CACHE).map(k => caches.delete(k)));
     await self.clients.claim();
