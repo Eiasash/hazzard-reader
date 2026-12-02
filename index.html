@@ -313,6 +313,10 @@ body{padding-block-end:var(--tabs-height)}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
 .notebook-backup button{width:100%;margin-bottom:8px;text-align:center}
 #backupStatus{margin:8px 0 0}
+#backupNoteWarning{inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
+#backupNoteWarning::backdrop{background:var(--veil)}
+#backupNoteWarning p{margin:0 0 var(--s3)}
+#backupNoteWarning form{display:flex;justify-content:flex-end;gap:var(--s2);flex-wrap:wrap}
 #panel #confirmBackupSent{height:auto;block-size:auto;overflow-wrap:anywhere}
 #backupNotice{z-index:2147483647;position:fixed;inset:auto 0 max(12px,env(safe-area-inset-bottom)) 0;margin:0 auto;box-sizing:border-box;width:max-content;max-width:min(36rem,calc(100% - 24px));padding:10px 16px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
@@ -667,6 +671,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div>
 
 
+<dialog id="backupNoteWarning" aria-labelledby="backupNoteQuestion"><p id="backupNoteQuestion"></p><form method="dialog"><button type="submit" autofocus>Cancel</button><button type="button" id="backupNoteProceed" class="primary"></button></form></dialog>
 <div id="backupNotice" hidden role="status"></div>
 <div id="backupDropHint" hidden role="status">Drop a notebook backup to merge it</div>
 <dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle">
@@ -2952,6 +2957,7 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
           if(current)notebookRemovedErrorNotes.set(id,{tag:current.tag||'',rule:current.rule||''});
           HazzardPlan.setError(id,{tag:'',rule:''});
         }
+        HazzardMCQ.clearFailedErrorNote(id);
         paintError();onCountChange();notebookCache=notebookSignature();
         showSaved(cleared?'✓ Saved':'✓ Removed');
       }catch(error){notebookStatus(error.message||'Error note could not be changed.');}
@@ -5959,13 +5965,37 @@ confirmSent.onclick=()=>{
   if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
   pendingSend=null;try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}showPendingSend();
 };
-async function exportBackup(send){
+function confirmFailedNotes(send,ids){
+  const dialog=$('#backupNoteWarning'),warning=$('#backupNoteQuestion'),proceed=$('#backupNoteProceed');
+  warning.replaceChildren(ids.length===1?"A question note didn't save (":"Question notes didn't save (");
+  const links=new Map();
+  for(const id of ids){
+    const link=document.createElement('a');link.href=HazzardEvidence.questionURL(id);link.dir='auto';
+    link.textContent='Q…'+id.slice(-8);link.onclick=()=>dialog.close();
+    if(links.size)warning.append(', ');warning.append(link);links.set(id,link);
+  }
+  const action=send?'Send anyway':'Export anyway';
+  warning.append('). '+action+'?');proceed.textContent=action;
+  proceed.onclick=()=>{dialog.close();exportBackup(send,true)};
+  dialog.showModal();
+  // Links and confirmation work immediately, including when the catalogue is unavailable.
+  HazzardQuestionData.catalog().then(rows=>{
+    for(const q of rows){
+      const link=links.get(q.id);if(!link)continue;
+      if(q.examNumber)link.textContent='Q'+q.examNumber+' · '+HazzardEvidence.sittingLabel(q.t);
+      else if(q.q){const stem=q.q.replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
+    }
+  }).catch(()=>{});
+}
+async function exportBackup(send,confirmed=false){
   if(exportBusy)return;
   exportBusy=true;
   const buttons=[$('#backupNotebook'),$('#sendNotebook'),confirmSent];
   for(const button of buttons)button.disabled=true;
   try{
-    if(mcq?.flushErrorRule?.()===false||HazzardMCQ.hasFailedErrorNote)throw Error("A note didn't save — reopen the question and save it first");
+    mcq?.flushErrorRule?.();
+    const failed=HazzardMCQ.failedErrorNoteIds;
+    if(failed.length&&!confirmed){confirmFailedNotes(send,failed);return}
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);

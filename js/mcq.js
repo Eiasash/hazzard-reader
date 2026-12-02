@@ -950,6 +950,7 @@ window.HazzardMCQ = (() => {
     if(failed)failedNotes.add(id);else failedNotes.delete(id);
     try{if(failedNotes.size)sessionStorage.setItem(FAILED_NOTES_KEY,JSON.stringify([...failedNotes]));else sessionStorage.removeItem(FAILED_NOTES_KEY)}catch{}
   }
+  const clearFailedErrorNote=id=>markNoteFailure(id,false);
   const PAPER_KEY='hazzard-mcq-papers-v1';
   function isAnnulledOfficial(q){
     if(!q||q.kind!=='past')return false;
@@ -1110,7 +1111,7 @@ window.HazzardMCQ = (() => {
         statuses.forEach((s,i)=>{s.textContent=msg;if(i===0)s.setAttribute('role','alert');});
         return false;
       }
-      if(dirtyErrorInput===input||tagOverride!==undefined)markNoteFailure(box.dataset.errorLog,false);
+      if(dirtyErrorInput===input||tagOverride!==undefined)clearFailedErrorNote(box.dataset.errorLog);
       const savedMsg=activeTag||(input&&input.value.trim())?'Saved':'';
       statuses.forEach((s,i)=>{if(i===0)s.setAttribute('role','status');s.textContent=savedMsg;});
       if(dirtyErrorInput===input)dirtyErrorInput=null;
@@ -1118,6 +1119,7 @@ window.HazzardMCQ = (() => {
     }
     function flushErrorRule(){
       clearTimeout(errorRuleTimer);errorRuleTimer=null;
+      if(dirtyErrorInput&&!dirtyErrorInput.isConnected)dirtyErrorInput=null;
       const input=dirtyErrorInput||host.querySelector('[data-error-rule]:focus');
       const box=input?.closest('[data-error-log]');
       return !box||saveErrorBox(box);
@@ -2029,6 +2031,8 @@ window.HazzardMCQ = (() => {
         }
       }
       if(lifetime.signal.aborted||browsing)return;
+      // Capture the live draft before rebuilding the question DOM.
+      const draftQuestion=dirtyErrorInput?.isConnected?dirtyErrorInput.closest('[data-error-log]')?.dataset.errorLog:null;
       const turn=++bodyTurn;
       host.querySelector('.mcq-docked-actions')?.remove();
       window.HazzardAnswerHighlights?.attach(null);
@@ -2091,6 +2095,7 @@ window.HazzardMCQ = (() => {
           content.innerHTML='<p role="alert">'+escape(error.message)+'</p><button data-mcq="retry-body">Try again</button>';
         });return;
       }
+      if(controller.active&&!host.hidden&&q.id!==draftQuestion)clearFailedErrorNote(q.id);
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
       const targets=resolveReadingTargets(q);
       const state=stateFor(q),review=HazzardReview.read().items[q.id],canUndo=!reviewingPaper&&!timedRun()&&lastAnswer?.id===q.id&&(lastAnswer.kind==='unsure'||lastAnswer.at===state.at&&state.checked),accepted=q.accepted||[q.c],mockUnscored=mockMode&&!isScoredMockQuestion(q),correct=!mockUnscored&&state.checked&&accepted.includes(state.selected),script=questionScript(q),letters=script.letters,order=optionOrder(q,bankMode);content.dataset.bankId=q.id;
@@ -2709,7 +2714,7 @@ window.HazzardMCQ = (() => {
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   }
-  return {get hasFailedErrorNote(){return failedNotes.size>0},questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {get failedErrorNoteIds(){return [...failedNotes]},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
