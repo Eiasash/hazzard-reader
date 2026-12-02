@@ -71,7 +71,7 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 
 - Figure 49-2 summarizes the progression from mass-only definitions to multidomain definitions and the emphasis on strength and performance. Prevalence may exceed **20%** in hospitalized older adults, **50%** in postacute and rehabilitation settings, and **40%** in nursing-home residents, with no clear sex difference established (p733).
 - Long-term low protein intake, chronic disease limiting mobility or nutrition, low-grade inflammation, and diabetes are relevant risks. Associations with micronutrients and lifetime physical activity are less secure. Diabetes and sarcopenia can reinforce one another through reduced glucose disposal and intramuscular adiposity (p733).
-- Sarcopenic obesity combines excess adiposity with inadequate muscle mass or strength for the body load; its definition remains unsettled in this chapter. Sarcopenia is associated with **3 to 4 times higher** mortality, frailty, disability, hospital use, and poorer quality of life; the chapter is more cautious about falls and fractures, institutionalization, and total costs (p733).
+- Sarcopenic obesity combines excess adiposity with inadequate muscle mass or strength for the body load; its definition remains unsettled in this chapter. Sarcopenia is associated with mortality (**3 to 4 times higher** than in non-sarcopenic persons with otherwise similar health conditions), frailty, disability, hospital use, and poorer quality of life; the chapter is more cautious about falls and fractures, institutionalization, and total costs (p733).
 
 > Current practice (not the book): ESPEN (European Society for Clinical Nutrition) and EASO define sarcopenic obesity by excess fat together with low muscle function and altered body composition. Screening for a high BMI or waist circumference plus relevant risk factors precedes direct assessment of strength and body composition. [ESPEN/EASO consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35227529/).
 
@@ -254,7 +254,7 @@ A gait-speed improvement of more than 0.1 m/s or an SPPB improvement of more tha
 
 </details>
 
-### Diagnostic criteria for sarcopenia — existing book image
+### Components of the SARC-F screening test — existing book image
 [Hazzard 8e, Table 49-3, p.734](?chapter=49#p734)
 
 [September 2024 Q65](?chapter=bank&q=mcq-59f85952926fe582c920abfa)

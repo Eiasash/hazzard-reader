@@ -30,7 +30,7 @@ High-impact chronic pain limits work or life activities on most or all days over
 
 High-impact chronic pain limits life or work activities on most days or every day during the past **6 months**, affecting an estimated **8%** of US adults (**20 million** people) in 2016 (<a href="?chapter=68#p1055">p1055</a>).
 
-Aging may slightly reduce sensitivity to low-intensity and especially heat pain without a strong effect on pain tolerance, and researchers consider these changes subtle with minimal clinical relevance (<a href="?chapter=68#p1057">p1057</a>).
+Aging may reduce sensitivity to low-intensity and especially heat pain without a strong effect on pain tolerance, and most researchers consider these changes subtle, with clinical relevance that may be minimal (<a href="?chapter=68#p1057">p1057</a>).
 
 Fatigue, sleep disruption, mood, fear of movement, bereavement and social isolation help explain why the same injury has different functional effects. Physical therapy can restore strength, flexibility and confidence. Tailor aerobic, resistance and flexibility work to goals; aquatic exercise is a lower-impact option for pain and stiffness. CBT (cognitive behavioral therapy), acceptance and commitment therapy (ACT), biofeedback or mindfulness can reduce distress and disability. Discuss acupuncture, massage or supplements that the patient already uses and review possible interactions (<a href="?chapter=68#p1057">p1057</a>–<a href="?chapter=68#p1058">1058</a>, <a href="?chapter=68#p1067">1067</a>–<a href="?chapter=68#p1068">1068</a>).
 

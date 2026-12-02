@@ -21,7 +21,7 @@ Study summary of Chapter 84; the book and the full chapter are the reference.
 **Ischemia & obstruction**
 - Sudden small-bowel ischemia can be catastrophic; chronic disease may cause postprandial pain, food avoidance and weight loss (p1309).
 - Colonic ischemia more often produces mild crampy pain and limited rectal bleeding. Severe pain may indicate transmural necrosis (p1310).
-- Suspected colonic ischemia warrants CT-based assessment and close monitoring, together with hemodynamic stabilization, optimization of cardiac function, and bowel rest. Broad-spectrum antibiotics are used for moderate or severe cases (p1310).
+- Suspected colonic ischemia warrants CT-based assessment and close monitoring, together with hemodynamic stabilization, optimization of cardiac function, and bowel rest. Systemic antibiotics are used for moderate or severe cases (p1310).
 - Acute colonic pseudo-obstruction often follows severe illness, abdominal surgery, or orthopedic surgery of the hip, pelvis or knee; distinguish it from mechanical obstruction. Cecal diameter at least **12 cm** marks megacolon and increased concern for perforation (p1310). Correct reversible contributors, including electrolyte disturbances (p1311).
 
 ### Long-standing colitis and postoperative abdominal distention

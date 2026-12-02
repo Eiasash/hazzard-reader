@@ -20,7 +20,7 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 - About one in five hospital-to-nursing-home admissions are readmitted within **30 days**; transitions deserve active attention (p230).
 - Hospital transfers can expose residents to delirium, immobility, deconditioning, infections, incontinence, catheter use and pressure injuries (p230).
 - Medication adverse effects and polypharmacy are important transition hazards; medical treatment must fit the resident's broader goals (p222, p230).
-- Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can improve care delivery (p221, p225).
+- Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can help improve care delivery (p221, p225).
 
 ### From admission findings to a plan the team can use
 
@@ -199,7 +199,7 @@ The pandemic section shows how an institutional outbreak reaches beyond infectio
 - **סיעודי מורכב:** מומחה בגריאטריה (סעיף 3).
 - **שיקומי:** מומחה בגריאטריה **או** מומחה בשיקום (סעיף 3).
 - **תת־אקוטי:** כל רופא מטפל, ומומלץ להיעזר במומחה בגריאטריה (סעיף 3, הבהרה 2).
-- **מונשם כרוני (הנשמה ממושכת):** רופא מומחה בטיפול נמרץ נשימתי או מומחה בריאות (או שניהם) — קביעת סטטוס זה אינה בסמכות מומחה בגריאטריה לבדו (סעיף 3).
+- **מונשם כרוני (הנשמה ממושכת):** רופא מומחה בטיפול נמרץ נשימתי או מומחה במחלות ריאה (או שניהם) — קביעת סטטוס זה אינה בסמכות מומחה בגריאטריה לבדו (סעיף 3).
 - **שני כללי יסוד מחייבים (סעיף 3, הבהרות 1 ו־3, עמ׳ 2).** (**1**) **אין להגדיר אדם כסיעודי או כתשוש נפש אם מצבו התפקודי זמני** (כגון בזמן מחלה חריפה או דליריום). (**2**) כאשר הרופא המטפל במחלקה (כגון פנימאי) מגדיר מטופל כשיקומי, כסיעודי או כסיעודי מורכב, **חובה** לקבל אישור או קביעה של מומחה בגריאטריה (או מומחה בשיקום למטופל שיקומי).
 
 ### תהליך השחרור, יישוב מחלוקות וחריגים לשחרור מהמלר״ד (חוזר 26/2010, סעיפים 4–5, עמ׳ 2–4)

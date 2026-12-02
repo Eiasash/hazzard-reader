@@ -9843,7 +9843,7 @@
     "id": "ch60-study-recall-15",
     "chapter": "60",
     "front": "Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?",
-    "back": "Benzodiazepines are used in 8.5% to 20% of patients with Alzheimer disease; if unavoidable, short-acting glucuronidated agents without active metabolites—oxazepam, temazepam, or lorazepam—are preferred in patients with complex medical comorbidities (p931).",
+    "back": "Benzodiazepines are used in 8.5% to 20% of patients with Alzheimer disease; if used, short-acting preparations are preferred, and agents metabolized by glucuronidation without active metabolites—oxazepam, temazepam, or lorazepam—are preferable in patients with complex medical comorbidities (p931).",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-15"
@@ -10337,7 +10337,7 @@
     "id": "ch57-study-recall-15",
     "chapter": "57",
     "front": "What proportion of people living with diagnosed HIV in the US were aged 50 or older in CDC's 2021 data, and how does the chapter distinguish dementia from milder cognitive deficits?",
-    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were much more frequent at 50% to 60% (p876).",
+    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
@@ -10484,7 +10484,7 @@
     "id": "ch81-study-recall-8",
     "chapter": "81",
     "front": "What MMSE and EXIT-25 cutoffs predict impaired ability to learn inhaler technique?",
-    "back": "A Mini-Mental Status Examination (MMSE) score below 24, an Executive Interview (EXIT-25) score of 15 or higher, or inability to draw intersecting pentagons predicts impaired ability to learn inhaler technique (p1255).",
+    "back": "A Mini-Mental Status Examination (MMSE) score below 24, an Executive Interview (EXIT-25) score of 15 or higher, or inability to draw intersecting pentagons is associated with impaired ability to learn inhaler technique (p1255).",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-8"
@@ -10536,7 +10536,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "What FEV1/DLCO and homogeneity findings make a patient a poor candidate for lung volume reduction surgery (LVRS)?",
-    "back": "Hazzard says surgical lung volume reduction surgery should be avoided when FEV1 or DLCO is below 20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
+    "back": "Hazzard says surgical lung volume reduction should be avoided when FEV1 or DLCO is below 20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -10848,7 +10848,7 @@
     "id": "ch101-study-recall-5",
     "chapter": "101",
     "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
-    "back": "RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is RF- and ANA-negative with a high ESR, and generally responds well to low-dose prednisone (pp1610–1611).",
+    "back": "RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative, often with a high ESR, and responds to low-dose prednisone (pp1610–1611).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-5"
@@ -11004,7 +11004,7 @@
     "id": "ch102-study-recall-15",
     "chapter": "102",
     "front": "What is the reported complication rate range for lumbar decompressive surgery, and name 3 complication types?",
-    "back": "Reported surgical complication rates range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
+    "back": "Reported complication rates of lumbar decompressive surgery range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-15"
@@ -11207,7 +11207,7 @@
     "id": "ch105-study-recall-6",
     "chapter": "105",
     "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
-    "back": "Sensitivity is above 60% and specificity is above 90%, and it remains positive for up to 3 months after resolution of pneumonia (p1685).",
+    "back": "Sensitivity is above 60% and specificity is above 90%, and it remains positive until 3 months after resolution of pneumonia (p1685).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-6"
@@ -11220,7 +11220,7 @@
     "id": "ch105-study-recall-8",
     "chapter": "105",
     "front": "What vital-sign criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2°C (below 98.96°F), systolic blood pressure above 90 mm Hg, SpO2 above 90%, baseline awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
+    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2°C (below 98.96°F), systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-8"
@@ -11311,7 +11311,7 @@
     "id": "ch108-study-recall-1",
     "chapter": "108",
     "front": "Roughly how many older US adults die from influenza each year, and which influenza types are clinically relevant?",
-    "back": "About 36,000 older adults per year. Only types A and B are clinically relevant; type C is not (p1733).",
+    "back": "Influenza is estimated to be associated with the deaths of about 36,000 older US adults per year. Only types A and B are clinically relevant; type C is not (p1733).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-1"
@@ -11855,7 +11855,7 @@
     "id": "ch76-study-recall-13",
     "chapter": "76",
     "front": "At what ejection fraction and QRS duration is cardiac resynchronization therapy (CRT) indicated, and how does its benefit differ from an ICD's?",
-    "back": "The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an ejection fraction of 35% or less, sinus rhythm, left bundle branch block, and a QRS duration of 150 ms or longer. CRT can improve function and survival in selected octogenarians, whereas an ICD prevents arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).",
+    "back": "The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an ejection fraction of 35% or less, sinus rhythm, left bundle branch block, and a QRS duration of 150 ms or longer. CRT can improve function and survival in selected octogenarians, whereas an ICD reduces the risk of arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-13"
@@ -12523,7 +12523,7 @@
     "id": "ch27-study-recall-12",
     "chapter": "27",
     "front": "Does off-pump bypass eliminate later cognitive decline?",
-    "back": "No. The chapter reports lower short-term cognitive decline with off-pump than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
+    "back": "No. The chapter reports that off-pump bypass seems to have lower short-term cognitive decline than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-12"
@@ -14267,7 +14267,7 @@
     "id": "ch85-study-11",
     "chapter": "85",
     "front": "How may upper GI bleeding present without obvious hematemesis?",
-    "back": "Melena, hematochezia with acute bleeding, or occult blood loss presenting as anemia (p1331).",
+    "back": "Melena, hematochezia with acute bleeding, or occult blood loss or anemia (p1331).",
     "questionIds": [],
     "recallKeys": [
       "85s:11"

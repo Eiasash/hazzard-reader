@@ -276,6 +276,151 @@ window.HazzardStudyPage = (() => {
       }
     }
   }
+  // Israel/Hebrew sections form one block at the end of every Study page. Moved at
+  // display time, after highlight units were registered in source order, so saved
+  // marks keep their ids and the chapter files keep their sentences.
+  const TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
+  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,'+TRAILING;
+  function israelHeading(el){
+    if(el.matches('details.study-group[data-study-group="israel"]'))return true;
+    if(!el.matches('h2'))return false;
+    const text=sourceText(el),he=(text.match(/[א-ת]/g)||[]).length,en=(text.match(/[A-Za-z]/g)||[]).length;
+    return family(text)==='israel'||/^israel/i.test(text)||he>en;
+  }
+  function moveIsraelLast(copy){
+    const kids=[...copy.children],sections=[];
+    for(let i=0;i<kids.length;i++){
+      if(!israelHeading(kids[i]))continue;
+      const section=[kids[i]];
+      if(kids[i].matches('h2'))while(i+1<kids.length&&!kids[i+1].matches(SECTION_END))section.push(kids[++i]);
+      sections.push(section);
+    }
+    if(!sections.length)return;
+    const inSection=new Set(sections.flat());
+    let anchor=null;
+    for(let i=kids.length-1;i>=0&&(kids[i].matches(TRAILING)||inSection.has(kids[i]));i--)if(!inSection.has(kids[i]))anchor=kids[i];
+    const lastContent=kids.findLast(el=>!inSection.has(el)&&!el.matches(TRAILING));
+    if(!lastContent||sections[0][0].compareDocumentPosition(lastContent)&Node.DOCUMENT_POSITION_PRECEDING)return;
+    for(const el of sections.flat().flatMap(withSpace))anchor?anchor.before(el):copy.append(el);
+  }
+  // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
+  function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}
+  // Topic order: these Study sections show in the book's topic order, but their chapter files keep the
+  // published v387 order, because unregistered highlight units take running ids in source order. The
+  // sections are moved here, after the units were registered, so saved marks and #hl- links keep their ids.
+  // Each move [first, end, before]: the run from block first up to block end (exclusive) goes in front of block
+  // before. A block is '#<heading id>', 'b:<bold label line>', or 'END' (the trailing metadata, or the end).
+  const TOPIC_MOVES={
+    "16s":[["#infection-prevention-and-a-change-in-condition","#who-lives-here-and-what-outcome-is-the-team-trying-to-achieve","#detecting-a-change-monitoring-on-site-and-arranging-transfer"]],
+    "18s":[["#past-exam-questions","END","#recall-drill"]],
+    "25s":[["#past-exam-questions","END","#recall-drill"]],
+    "29s":[["#past-exam-questions","END","#recall-drill"]],
+    "30s":[["#refeeding-after-prolonged-poor-intake","#weight-loss-bmi-and-serum-proteins","#summary"],["#obesity-muscle-and-function","#choosing-and-monitoring-nutritional-support","#weight-loss-bmi-and-serum-proteins"]],
+    "31s":[["#compensation-exercise-and-drinking-water","#summary","#choosing-a-feeding-route-in-advanced-dementia"],["#fatigable-chewing-and-diplopia","#swallowing-mechanics-localization-and-assessment","#aspiration-pneumonia-and-oral-care"],["#swallowing-mechanics-localization-and-assessment","#summary","#fatigable-chewing-and-diplopia"]],
+    "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]],
+    "37s":[["#sexuality-aging-and-the-care-setting","#recall-drill","#new-erectile-dysfunction-and-cardiovascular-risk"]],
+    "38s":[["#before-prostate-surgery-in-a-man-with-neurologic-disease","#summary","#watchful-waiting-and-indications-for-referral"]],
+    "39s":[["b:Drugs & exam traps","#reading-physiological-reserve-as-a-response-to-a-challenge","#which-compensatory-response-is-lost"]],
+    "41s":[["#medication-review-as-a-series-of-decisions","#goal-setting-when-different-answers-are-reasonable","#assessing-external-evidence-for-one-patient"]],
+    "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
+    "55s":[["#rehabilitation-after-fracture-or-surgery","#cardiac-vascular-and-stroke-rehabilitation","#key-numbers"]],
+    "57s":[["#parkinson-disease-dementia-and-dementia-with-lewy-bodies","#other-reversible-and-less-common-dementias","#frontotemporal-lobar-degeneration-ftld-snap-and-late"],["#mild-cognitive-impairment-mci-due-to-alzheimer-disease","#alzheimer-disease-ad-dementia","#parkinson-disease-dementia-and-dementia-with-lewy-bodies"]],
+    "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
+    "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
+    "75s":[["#other-valve-decisions","#summary","#anticoagulation-and-endocarditis-prophylaxis"]],
+    "76s":[["#transthyretin-cardiac-amyloidosis","#device-therapy","#prognosis-amp-end-of-life"]],
+    "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
+    "79s":[["#choosing-initial-treatment-at-135-85-or-165-90","#when-a-high-diastolic-pressure-changes-the-workup","#choosing-a-drug-when-another-condition-matters"],["#measurement-physiology-and-follow-up","#summary","#when-a-high-diastolic-pressure-changes-the-workup"]],
+    "80s":[["#elastin-airway-clearance-and-immune-defense","#recognizing-and-treating-idiopathic-pulmonary-fibrosis","#airflow-trapped-air-and-gas-transfer"]],
+    "81s":[["#palliative-management-of-nausea-and-vomiting","#israeli-context","#summary"],["#antibiotics-in-copd-exacerbations","#israeli-context","#nausea-and-breathlessness-in-advanced-illness"],["#the-patient-with-an-acute-change-in-breathing","#aging-physiology-risk-factors-and-histopathology","#antibiotics-in-copd-exacerbations"],["#home-oxygen-and-acute-ventilatory-failure","#matching-the-inhaler-to-the-person","#preventing-readmission-and-loss-of-independence"],["#smoking-cessation-additional-ventilatory-support-and-dyspnea-palliation","#palliative-management-of-nausea-and-vomiting","#home-oxygen-and-acute-ventilatory-failure"],["#matching-the-inhaler-to-the-person","#aging-physiology-risk-factors-and-histopathology","#smoking-cessation-additional-ventilatory-support-and-dyspnea-palliation"]],
+    "85s":[["#ulcer-treatment-and-bleeding-decisions","#when-reflux-is-severe-but-heartburn-is-modest","#h-pylori-establish-active-infection-and-document-clearance"],["#reflux-despite-acid-suppression","#when-reflux-is-severe-but-heartburn-is-modest","#what-each-investigation-contributes"]],
+    "86s":[["#pancreatic-reserve-and-acute-pain","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#from-loss-of-pancreatic-reserve-to-clinically-important-disease"],["#a-painful-gallbladder-in-a-frail-patient","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#stones-duct-imaging-and-source-control"]],
+    "87s":[["#distinguishing-risk-factors-from-normal-aging","#summary","#a-distended-abdomen-after-surgery"]],
+    "88s":[["#persistent-nausea-in-advanced-cancer","#screening-and-androgen-deprivation","#depression-during-cancer-treatment"],["#how-geriatric-assessment-changes-cancer-care","#summary","#persistent-nausea-in-advanced-cancer"],["#screening-and-androgen-deprivation","#summary","#aml-acute-myelogenous-leukemia-arising-after-myelodysplasia"]],
+    "89s":[["#treatment-toxicities-that-distinguish-the-drugs","#who-is-at-risk-and-who-benefits-from-screening","#survivorship-prevention-and-access"]],
+    "91s":[["#matching-treatment-to-what-the-patient-can-tolerate","#estimate-the-benefit-of-screening-before-investigating-the-finding","#local-treatment-and-consolidation-in-nsclc"],["#estimate-the-benefit-of-screening-before-investigating-the-finding","#symptoms-suggest-a-location-or-mechanism-not-a-histologic-diagnosis","#separating-screening-evidence-from-staging"]],
+    "94s":[["#anemia-after-a-hip-fracture","#from-the-first-blood-count-to-a-cause","#renal-anemia-and-inflammation"],["#why-the-aging-marrow-matters","#summary","#anemia-after-a-hip-fracture"]],
+    "95s":[["#an-m-protein-or-no-m-spike","#cll-at-presentation-and-during-follow-up","#active-myeloma-and-related-disorders"],["#acute-and-chronic-myeloid-leukemia","#an-m-protein-or-no-m-spike","#cll-at-presentation-and-during-follow-up"]],
+    "98s":[["#drugs-and-factors-altering-levothyroxine-absorption-and-metabolism","#israeli-context","#thyroid-nodules-and-the-decision-to-aspirate"]],
+    "107s":[["#a-painful-facial-eruption-or-visual-change","#two-reasons-an-older-adult-may-first-come-to-hiv-care","#who-develops-zoster-and-why-the-site-of-pain-matters"]]
+  };
+  function topicBlock(copy,key){
+    const kids=[...copy.children];
+    if(key==='END')return kids.find(el=>el.matches(TRAILING))||null;
+    if(key.startsWith('#')){
+      // A heading can already sit inside a wrapper (the folded Recall drill); the wrapper is the block.
+      let el=copy.querySelector('#'+CSS.escape(key.slice(1)));
+      while(el&&el.parentElement!==copy)el=el.parentElement;
+      return el||undefined;
+    }
+    const label=key.slice(2);
+    return kids.find(el=>el.matches('p')&&el.firstElementChild?.matches('strong')&&sourceText(el)===label)||undefined;
+  }
+  // Runs once per page: the reader calls it before the Cram, evidence and practice decorations (so they see
+  // the shown order), and mount() calls it for any other rendering of a Study page.
+  function applyTopicOrder(copy,chapter){
+    if(!copy||'topicOrdered' in copy.dataset)return;
+    copy.dataset.topicOrdered='';
+    for(const [first,end,before] of TOPIC_MOVES[chapter]||[]){
+      const from=topicBlock(copy,first),anchor=topicBlock(copy,before);
+      let stop=topicBlock(copy,end);
+      // A folded Recall drill loses its heading: the run then ends at the next main heading.
+      if(stop===undefined&&from){stop=from.nextElementSibling;while(stop&&!stop.matches('h2,'+TRAILING)&&!stop.querySelector(':scope > summary > h2'))stop=stop.nextElementSibling;}
+      if(!from||anchor===undefined)continue;
+      const run=[];
+      for(let n=from;n&&n!==stop;n=n.nextSibling)run.push(n);
+      if(!run.length||run.includes(anchor))continue;
+      for(const el of run)anchor?anchor.before(el):copy.append(el);
+    }
+  }
+  // "Tested: June 2025 Q30 · June 2025 Q54" → "Tested: June 2025: Q30, Q54". Display only,
+  // after highlights were restored; every question keeps its own link and href.
+  const BANK_LINK=/[?&]chapter=bank&(?:amp;)?q=/;
+  function groupTested(copy){
+    const walker=document.createTreeWalker(copy,NodeFilter.SHOW_TEXT),starts=[];
+    while(walker.nextNode()){const n=walker.currentNode;if(n.data.includes('Tested:')&&!n.parentElement.closest('[data-reader-metadata],.memory-aid-source,a,.study-tested-line'))starts.push(n);}
+    for(const start of starts){
+      const block=start.parentElement.closest('p,li');if(!block||block.dataset.testedGrouped)continue;
+      const items=[];let gapNodes=[],seenStart=false,broken=false;
+      const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+      while(w.nextNode()){
+        const n=w.currentNode;
+        if(!seenStart){if(n===start){seenStart=true;gapNodes=[];}continue;}
+        const link=n.parentElement.closest('a[href]');
+        if(link&&block.contains(link)){
+          const last=items[items.length-1];
+          if(last?.link===link){last.nodes.push(n);continue;}
+          const gap=gapNodes.map(g=>g.data).join('');
+          if(!BANK_LINK.test(link.getAttribute('href')||'')||!(items.length?/^[\s·,;]*(?:and)?[\s·,;]*$/:/^\s*$/).test(gap))break;
+          items.push({link,nodes:[n],gap:gapNodes});gapNodes=[];continue;
+        }
+        if(n.parentElement.closest('[data-reader-metadata]'))continue;
+        gapNodes.push(n);
+        if(!/^[\s·,;]*(?:and)?[\s·,;]*$/.test(gapNodes.map(g=>g.data).join('')))break;
+      }
+      for(const item of items){
+        const text=item.link.textContent.trim(),m=/^(.+?)\s+(Q\d+)$/.exec(text);
+        if(!m||item.nodes.length!==1||!item.nodes[0].data.includes(m[1])){broken=true;break;}
+        item.sitting=m[1];item.q=m[2];
+      }
+      if(broken||!items.length)continue;
+      // No character of the line is changed or removed: saved highlights quote it and their offsets
+      // index it on every redraw. A repeated sitting and its " · " are hidden (still in the text),
+      // and the shown ":" and ", " are reader metadata outside the highlight text.
+      const metadata=text=>{const s=document.createElement('span');s.className='tested-sitting';s.dataset.readerMetadata='tested-sitting';s.textContent=text;return s;};
+      const hide=node=>{const s=document.createElement('span');s.className='tested-repeat';node.before(s);s.append(node);};
+      items.forEach((item,i)=>{
+        const fresh=!i||items[i-1].sitting!==item.sitting;
+        const node=item.nodes[0],cut=node.data.indexOf(item.sitting)+item.sitting.length;
+        const rest=node.splitText(cut);
+        if(fresh)rest.before(metadata(':'));
+        else{for(const g of item.gap)hide(g);item.gap.at(-1)?.parentElement.after(metadata(', '));hide(node);}
+        if(!item.link.hasAttribute('aria-label'))item.link.setAttribute('aria-label',item.sitting+' '+item.q);
+      });
+      block.dataset.testedGrouped='';
+      if(/^\s*(?:Tested|Source):/.test(block.textContent))block.classList.add('study-tested-line');
+    }
+  }
   function tagPageCitations(copy) {
     for (const link of copy.querySelectorAll('a[href*="#p"]')) {
       const href = link.getAttribute('href') || '';
@@ -286,6 +431,7 @@ window.HazzardStudyPage = (() => {
   }
   function mount(copy, chapter) {
     if (!copy || !/^(?:\d+s|laws|articles)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
+    if(/^\d+s$/.test(String(chapter)))applyTopicOrder(copy,chapter);
     separateSourceLines(copy);
     copy.classList.add('study-page');
     if(structured(copy)){mountStructured(copy);}
@@ -303,6 +449,7 @@ window.HazzardStudyPage = (() => {
       mountNumbers(copy);
       mergeRepeats(copy);
     }
+    if(/^\d+s$/.test(String(chapter))){moveIsraelLast(copy);groupTested(copy);}
     tagPageCitations(copy);
       if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
         const numbers = copy.querySelector('#study-key-numbers');
@@ -784,5 +931,5 @@ window.HazzardStudyPage = (() => {
       }
       return null;
     }
-    return {mount, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();

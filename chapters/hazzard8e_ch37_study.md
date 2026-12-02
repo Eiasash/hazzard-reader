@@ -83,7 +83,7 @@ Testosterone relates more consistently to libido than to erections in older men.
 
 **One low result with snoring and obesity.** Repeat morning testosterone, assess the cause if persistently low, and investigate the snoring and disturbed sleep. Obesity can suppress gonadotropins and testosterone and can alter sex hormone–binding globulin. Weight reduction may help. The book advises caution with testosterone in untreated obstructive sleep apnea (Ch 97 p1534). [Sleep evaluation, p. 647](?chapter=44#p647) · [Reversible causes and precautions, p. 1534](?chapter=97#p1534)
 
-> Current practice (not the book): Defer testosterone in untreated severe obstructive sleep apnea. [Endocrine Society, recommendation 2.2](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
+> Current practice (not the book): Defer testosterone in untreated severe obstructive sleep apnea. [Endocrine Society, 2018, recommendation 2.2](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
 
 - Testosterone can modestly improve desire, activity and erectile function in hypogonadal men; it does not improve these outcomes in eugonadal men (p553).
 

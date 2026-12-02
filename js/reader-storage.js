@@ -78,7 +78,7 @@ window.HazzardStorage = (() => {
   }
   const removals={key:REMOVALS_KEY,empty:emptyRemovals,valid:validRemovals,read:readRemovals,merge:mergeRemovals,apply:applyRemovals,bookmarkSignature,rangeSignature,addTime};
   function validateNotebookValue(key,value){
-  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed));
+  const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed))&&(p.sheetOpen===undefined||stringList(p.sheetOpen))&&(p.sheetClosed===undefined||stringList(p.sheetClosed))&&(p.sheetAt===undefined||Number.isFinite(p.sheetAt))&&(p.sheetTimes===undefined||isRecord(p.sheetTimes)&&Object.values(p.sheetTimes).every(Number.isFinite));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
   if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error('Removal records could not be read. Saved data kept.');return;}
   let valid=false;
@@ -217,6 +217,30 @@ window.HazzardStorage = (() => {
     const newer=(a,b)=>(!a||(b&&b.at>a.at))?b:a;
     const chapters={...incoming.chapters,...local.chapters};
     for(const id of Object.keys(incoming.chapters||{}))chapters[id]=newer(local.chapters?.[id],incoming.chapters[id]);
+    // Sections sheet choices merge group by group, each by its own time (sheetTimes; an older
+    // record without it uses sheetAt), apart from the reading position. An equal time keeps this device's.
+    const SHEET=['sheetOpen','sheetClosed','sheetTimes','sheetAt'];
+    const hasSheet=p=>SHEET.some(k=>p[k]!==undefined);
+    const choices=p=>{
+      const out=new Map(),base=Number.isFinite(p.sheetAt)?p.sheetAt:0,times=isRecord(p.sheetTimes)?p.sheetTimes:{};
+      for(const [list,open] of [[p.sheetClosed,false],[p.sheetOpen,true]])
+        for(const k of Array.isArray(list)?list:[])out.set(k,{open,at:Number.isFinite(times[k])?times[k]:base});
+      return out;
+    };
+    for(const id of Object.keys(incoming.chapters||{})){
+      const a=local.chapters?.[id],b=incoming.chapters[id];if(!a||!b||!(hasSheet(a)||hasSheet(b)))continue;
+      const mine=choices(a),theirs=choices(b),merged=new Map(mine);
+      for(const [k,c] of theirs)if(!merged.has(k)||c.at>merged.get(k).at)merged.set(k,c);
+      const opened=[],closed=[],times={};
+      for(const [k,c] of merged){(c.open?opened:closed).push(k);times[k]=c.at;}
+      const next={...chapters[id]};for(const k of SHEET)delete next[k];
+      if(opened.length)next.sheetOpen=opened;
+      if(closed.length)next.sheetClosed=closed;
+      if(merged.size)next.sheetTimes=times;
+      const at=Math.max(Number.isFinite(a.sheetAt)?a.sheetAt:-Infinity,Number.isFinite(b.sheetAt)?b.sheetAt:-Infinity);
+      if(Number.isFinite(at))next.sheetAt=at;
+      chapters[id]=next;
+    }
     return {...incoming,...local,chapters,last:newer(local.last,incoming.last)};
   }
   function repairPlace(raw){

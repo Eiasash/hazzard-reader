@@ -89,7 +89,7 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 - Methimazole is preferred over propylthiouracil (PTU) because it has a longer half-life and fewer adverse effects, whereas PTU carries a risk of fulminant hepatic failure. Skin reactions occur in **4% to 6%** of patients and agranulocytosis in **0.1% to 0.5%** (p1550).
 - With antithyroid drugs, even in good candidates (Graves with mild-moderate hyperthyroidism and a small gland), recurrence exceeds **60%** (p1550).
 - Radioactive iodine: stop antithyroid drugs 3-5 days before; observe contact precautions for **5 days** after treatment (p1550).
-- Subclinical hyperthyroidism is defined by a low TSH with normal free T4 and T3, has a prevalence of **1% to 6%**, and persists in **more than 50%** of patients on repeat testing in **3 to 6 months**. For older adults with persistent subclinical hyperthyroidism, the treatment goal is biochemical euthyroidism (p1551).
+- Subclinical hyperthyroidism is defined by a low TSH with normal free T4 and T3, has a prevalence of **1% to 6%** on a single test in an older population, and on the recommended repeat testing **3 to 6 months** later it persists in **more than 50%** of patients. For older adults with persistent subclinical hyperthyroidism, the treatment goal is biochemical euthyroidism (p1551).
   > Current practice (not the book): For adults aged 65 and older with endogenous subclinical hyperthyroidism, the ATA recommends treatment when TSH stays below 0.1 mU/L, and consideration of treatment when it remains at or above 0.1 mU/L but below the lower reference limit. Consider symptoms, cardiac disease and osteoporosis. [ATA recommendations 73 and 75](https://doi.org/10.1089/thy.2016.0229).
 
 ### Hypothyroidism
