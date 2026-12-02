@@ -208,6 +208,9 @@ self.addEventListener('message', event => {
     })());
     return;
   }
+  if(event.data?.type==='HAZZARD_BACKUP_INBOX_CHECK'&&Array.isArray(event.data.ids)&&event.source?.url?.startsWith(self.registration.scope)){
+    event.waitUntil(expireBackupFiles(event.data.ids));return;
+  }
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
     event.waitUntil(offlineStatus().then(() => self.skipWaiting()));
@@ -223,14 +226,16 @@ self.addEventListener('message', event => {
 const BACKUP_INBOX = 'hazzard-backup-inbox';
 // Keep open offers and failed restores available; reap expired or interrupted handoffs.
 const BACKUP_HANDOFF_MS = 15 * 60 * 1000;
-async function expireBackupFiles(currentId) {
+async function expireBackupFiles(ownedIds = []) {
   if (!await caches.has(BACKUP_INBOX)) return;
   const cache = await caches.open(BACKUP_INBOX);
   const prefix = new URL('./receive-backup/', self.registration.scope).href;
   const windows = await self.clients.matchAll({type:'window', includeUncontrolled:true});
   const openIds = new Set(windows.filter(client => client.url.startsWith(self.registration.scope))
     .map(client => new URL(client.url).searchParams.get('receivedBackup')));
-  openIds.add(currentId);
+  for(const id of ownedIds)openIds.add(id);
+  const held=navigator.locks?.query?(await navigator.locks.query()).held:[];
+  for(const {name} of held)if(name.startsWith(prefix)&&name.endsWith('?offer'))openIds.add(name.slice(prefix.length,-6));
   for (const key of await cache.keys()) {
     if (!key.url.startsWith(prefix) || new URL(key.url).search || openIds.has(key.url.slice(prefix.length))) continue;
     const clean = async () => {
@@ -291,7 +296,6 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;
   if(req.mode==='navigate'&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
-  if(req.mode==='navigate')event.waitUntil(expireBackupFiles(lookup.searchParams.get('receivedBackup')));
   event.respondWith((async () => {
     const cache = await openShellCache();
     // Serve one complete release, online as well as offline. Network-first
