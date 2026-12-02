@@ -429,7 +429,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 }
 
 /* Keep inline page-citation links flowing naturally in prose at 65% size with a 40px tap height. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a) {
+:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;

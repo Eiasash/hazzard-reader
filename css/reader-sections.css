@@ -266,7 +266,7 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
 .section-picker-list:has(.section-group) > li:not(.section-group) > .reader-section-link { padding-inline-start: 49px; }
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
-  #readerSectionOutline .section-group-toggle { inline-size: 28px; padding: 0; }
-  #readerSectionOutline .section-group-children > .section-nested button { padding-inline-start: 47px; }
-  #readerSectionOutline ul:has(.section-group) > li:not(.section-group) > .reader-section-link { padding-inline-start: 33px; }
+  #readerSectionOutline .section-group-toggle { inline-size: 32px; padding: 0; }
+  #readerSectionOutline .section-group-children > .section-nested button { padding-inline-start: 51px; }
+  #readerSectionOutline ul:has(.section-group) > li:not(.section-group) > .reader-section-link { padding-inline-start: 37px; }
 }
