@@ -3,6 +3,12 @@
   "short_name": "Hazzard",
   "start_url": "./",
   "scope": "./",
+  "share_target": {
+    "action": "./receive-backup",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {"files": [{"name": "backup", "accept": ["application/json", ".json"]}]}
+  },
   "display": "standalone",
   "theme_color": "#205b4b",
   "background_color": "#f8f5ed",

@@ -313,6 +313,8 @@ body{padding-block-end:var(--tabs-height)}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
 .notebook-backup button{width:100%;margin-bottom:8px;text-align:center}
 #backupStatus{margin:8px 0 0}
+#backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
+#backupDropHint::backdrop{background:var(--veil);pointer-events:none}
 @media(prefers-reduced-motion:reduce){#chapterHeader{transition:none}}
 .chapter-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:6px;direction:ltr;margin-block:8px}
 .chapter-nav button{display:grid;align-content:center;min-width:0;min-height:44px;padding:3px 7px;font:600 var(--type-label)/1.18 var(--ui);text-align:left}
@@ -555,7 +557,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 .contents-steps{display:flex;justify-content:space-between;gap:8px}
 .contents-steps button{min-width:44px;min-height:44px;font-size:var(--type-heading)}
 #chapterHeader #chapterHeaderTitle{min-width:44px}
-#backupNotebook,#restoreNotebook,#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
+#backupNotebook,#sendNotebook,#restoreNotebook,#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
 [data-review="bank"],[data-changed="bank"],[data-stats="bank"],.mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 @media(max-width:450px){
   #chapterHeader #markToggle{flex:0 0 44px;min-width:44px;width:44px;max-width:44px;padding-inline:0}
@@ -663,6 +665,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div>
 
 
+<div id="backupDropHint" popover="manual" role="status">Drop a notebook backup to merge it</div>
 <dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle">
 <div class="dialog-head">
   <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
@@ -698,8 +701,8 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Exam simulation</strong><small>Take a complete official sitting</small></a></li>
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
 </ul><ul class="rows practice-routes practice-stats"><li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
-</section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupStatus" class="meta" role="status" hidden></p></div>
+</section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+<div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -1460,6 +1463,12 @@ function syncPracticeCramRow(){
 addEventListener('hazzard-plan-change',syncPracticeCramRow);
 function displayPane(name,snap=null){
   dismissMarkBar();setReadingBarsHidden(false);
+  // Both entry points use the same export, Send and Restore controls.
+  const backupHost=name==='notebook'?$('#notebookFiles'):$('[data-pane="backup"]');
+  const backupControls=$('.notebook-backup');
+  if(backupControls.parentElement!==backupHost){
+    if(name==='notebook')backupHost.append(backupControls);else backupHost.prepend(backupControls);
+  }
   const section=settingsParts.get(name);
   if(section)name='tools';
   const pane=$('[data-pane="'+name+'"]');if(!pane)return;
@@ -5824,11 +5833,11 @@ function captureNotebook(){
   const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;storage[key]=raw;}
   return {format:'hazzard-notebook-backup',version:1,exportedAt:new Date().toISOString(),storage};
 }
+const sortedNotebookValue=value=>Array.isArray(value)?value.map(sortedNotebookValue):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sortedNotebookValue(value[key])])):value;
 // Compare notebook values as JSON; serialization order is not a change.
 function equalNotebookStorage(a,b){
-  const sorted=value=>Array.isArray(value)?value.map(sorted):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sorted(value[key])])):value;
   const value=(key,raw)=>{try{return key===CHAPTER_SORT_KEY?raw:JSON.parse(raw)}catch{return raw}};
-  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sorted(value(key,storage[key]))]));
+  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sortedNotebookValue(value(key,storage[key]))]));
   return JSON.stringify(normalized(a))===JSON.stringify(normalized(b));
 }
 // Keep raw unreadable preferences in the pre-restore copy, including absent incoming keys.
@@ -5842,23 +5851,96 @@ function restoreNotebookState(){
   return {previous,invalid};
 }
 function restoreSummary(invalid,incoming){return invalid.length?' Unreadable saved items (raw text kept in the local snapshot): '+invalid.map(key=>key+(Object.hasOwn(incoming,key)?' (restored)':' (kept; absent from backup)')).join(', ')+'.':'';}
-function notebookStatus(message){if(!panel.open||panel.dataset.currentPane!=='tools'||!settingsParts.get('backup')?.open)flash(message,6000);const node=$('#backupStatus');node.textContent=message;node.hidden=false;viewport()}
-$('#backupNotebook').onclick=()=>{
+function notebookStatus(message){if(!$('#backupNotebook').getClientRects().length)flash(message,6000);const node=$('#backupStatus');node.textContent=message;node.hidden=false;viewport()}
+const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
+// Compare saved items with the file that Send produced, including older items imported later.
+function backupItemFingerprints(storage){
+  const records={},fingerprint=HazzardChapterContent.textKey;
+  for(const [key,raw] of Object.entries(storage)){
+    if(!isNotebookKey(key)||[PLACE_KEY,HazzardMCQ.PLACE_KEY,HazzardMCQ.VIEW_KEY,removals.key].includes(key))continue;
+    const put=(field,id,value)=>{records[JSON.stringify([key,field,id])]=fingerprint(JSON.stringify(sortedNotebookValue(value)))};
+    let value;try{value=JSON.parse(raw)}catch{put('',null,raw);continue}
+    if(key.startsWith('stage-a-highlights-v1:')&&isRecord(value)){
+      for(const field of ['marks','ranges'])for(const [id,item] of Object.entries(value[field]||{}))put(field,id,item);
+      for(const item of value.history||[])put('history',[item.id,fingerprint(item.text)],item);
+    }else if(key===BOOKMARK_KEY&&Array.isArray(value)){
+      for(const item of value)put('',fingerprint(removals.bookmarkSignature(item)),item);
+    }else if(key===READING_KEY&&isRecord(value?.chapters)){
+      for(const [id,item] of Object.entries(value.chapters))if(item.read||item.readAt)put('chapters',id,[item.read,item.readAt]);
+    }else if(isRecord(value)){
+      for(const [field,items] of Object.entries(value)){
+        if(field==='version')continue;
+        if(isRecord(items)&&['answers','items','questions','topics','flags','cards','chapters'].includes(field)){
+          for(const [id,item] of Object.entries(items))put(field,id,item);
+        }else put(field,null,items);
+      }
+    }else put('',null,value);
+  }
+  return records;
+}
+function backupDate(at){
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(at);
+  const {year,month,day,hour,minute}=Object.fromEntries(parts.map(p=>[p.type,p.value]));
+  return {label:day+'.'+month+'.'+year+' '+hour+':'+minute,filename:year+'-'+month+'-'+day+'-'+hour+minute};
+}
+function refreshSentStatus(){
+  if(!settingsParts.get('backup').open&&!$('#notebookFiles').open)return;
+  const node=$('#backupSentStatus');
+  try{
+    const receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
+    if(!receipt){node.textContent='No backup sent yet';return}
+    const now=backupItemFingerprints(downloadableNotebook().storage);
+    const keys=new Set([...Object.keys(now),...Object.keys(receipt.records)]);
+    let changes=0;for(const key of keys)if(now[key]!==receipt.records[key])changes++;
+    node.textContent='Last backup sent: '+backupDate(receipt.at).label+' · changes since: '+changes;
+  }catch{node.textContent='Backup change count unavailable.'}
+}
+settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
+$('#notebookFiles').addEventListener('toggle',refreshSentStatus);
+addEventListener('hazzard-storage-status',refreshSentStatus);
+addEventListener('storage',refreshSentStatus);
+function downloadBackup(file){
+  const url=URL.createObjectURL(file),link=document.createElement('a');
+  link.href=url;link.download=file.name;panel.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+async function exportBackup(send){
   try{
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
     flushPendingNote();
-    const file=downloadableNotebook(),backupAt=String(Date.now());
-    file.storage[LAST_BACKUP_KEY]=backupAt;
-    const url=URL.createObjectURL(new Blob([JSON.stringify(file,null,2)],{type:'application/json'})),link=document.createElement('a');
-    link.href=url;link.download='hazzard-notebook-'+new Date().toISOString().slice(0,10)+'.json';panel.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
-    notebookStatus('Backup download started. Keep the JSON file somewhere safe.');
-    try{HazzardStorage.setItem(LAST_BACKUP_KEY,backupAt)}catch{}
-    refreshBackupStatus();
+    const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
+    notebook.storage[LAST_BACKUP_KEY]=String(at);
+    const name='hazzard-notebook-'+backupDate(at).filename+'.json';
+    const file=new File([JSON.stringify(notebook,null,2)],name,{type:'application/json'});
+    let shared=false;
+    if(send&&navigator.share){
+      try{if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file]});shared=true}}
+      catch(error){if(error.name==='AbortError'){notebookStatus('Sharing canceled.');return}}
+    }
+    if(!shared)downloadBackup(file);
+    let message=shared?'Backup shared.':send?'Backup downloaded. You can attach the JSON file in Gmail.':'Backup download started. Keep the JSON file somewhere safe.';
+    try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch{}
+    if(send){
+      try{localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at,records:backupItemFingerprints(notebook.storage)}))}
+      catch{message+=' The sent date could not be saved.'}
+    }
+    refreshBackupStatus();refreshSentStatus();notebookStatus(message);
   }catch(error){notebookStatus(error.message||'The notebook could not be backed up. Please try again.')}
-};
+}
+$('#backupNotebook').onclick=()=>exportBackup(false);
+$('#sendNotebook').onclick=()=>exportBackup(true);
 $('#restoreNotebook').onclick=()=>$('#notebookBackupFile').click();
-$('#notebookBackupFile').onchange=async event=>{
-  const file=event.target.files?.[0];if(!file)return;
+let restoreQueue=Promise.resolve();
+function queueRestore(file){
+  const restore=()=>restoreNotebookFile(file);
+  restoreQueue=restoreQueue.then(()=>navigator.locks?.request?navigator.locks.request('hazzard-notebook-restore',restore):restore());
+  return restoreQueue;
+}
+$('#notebookBackupFile').onchange=event=>{
+  const file=event.target.files[0];event.target.value='';
+  if(file)queueRestore(file);
+};
+async function restoreNotebookFile(file){
   const restoreButton=$('#restoreNotebook');setButtonUnavailable(restoreButton,'Restoring the selected file…');
   notebookStatus('Restoring the selected file…');
   try{
@@ -5937,8 +6019,41 @@ $('#notebookBackupFile').onchange=async event=>{
     if(changes.length)schedulePointMigration();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
-  finally{setButtonUnavailable(restoreButton);event.target.value=''}
-};
+  finally{setButtonUnavailable(restoreButton)}
+}
+const dropHint=$('#backupDropHint');
+const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
+function hideDropHint(){dropHint.hidePopover()}
+for(const type of ['dragenter','dragover'])addEventListener(type,event=>{
+  if(!draggingFiles(event))return;
+  event.preventDefault();event.dataTransfer.dropEffect='copy';dropHint.showPopover();
+});
+addEventListener('dragleave',event=>{if(!event.relatedTarget)hideDropHint()});
+addEventListener('dragend',hideDropHint);addEventListener('blur',hideDropHint);
+addEventListener('drop',event=>{
+  if(!draggingFiles(event))return;
+  event.preventDefault();hideDropHint();
+  const files=event.dataTransfer.files;
+  if(files.length!==1||!(/\.json$/i.test(files[0].name)||files[0].type==='application/json')){
+    notebookStatus('Drop one Hazzard notebook JSON file.');return;
+  }
+  queueRestore(files[0]);
+});
+async function restoreSharedBackup(){
+  const url=new URL(location.href),id=url.searchParams.get('receivedBackup');
+  if(!id)return;
+  try{
+    if(!/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id))throw Error();
+    const cache=await caches.open('hazzard-backup-inbox'),key=new URL('./receive-backup/'+id,url);
+    const response=await cache.match(key);
+    if(!response)throw Error();
+    await queueRestore(await response.blob());
+    await cache.delete(key);
+  }catch{notebookStatus('Could not open the shared backup. Share the JSON file again or choose Restore from backup.')}
+  const current=new URL(location.href);
+  if(current.searchParams.get('receivedBackup')===id){current.searchParams.delete('receivedBackup');history.replaceState(history.state,'',current)}
+}
+addEventListener('hazzard-reader-ready',restoreSharedBackup,{once:true});
 
 
 function foldFrontEditorialNotes(root=copy,id=cid){
