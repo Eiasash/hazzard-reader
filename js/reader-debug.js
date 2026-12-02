@@ -165,7 +165,10 @@
             const buffer=await res.arrayBuffer();total+=buffer.byteLength;
             const hash=await crypto.subtle.digest('SHA-256',buffer);
             if(Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('')!==expected.sha256)stale++;
-          }else total+=(await res.blob()).size;
+          }else{
+            const body=await res.blob();
+            total+=body.size;
+          }
         }
       }
       await Promise.all(Array.from({length:4},measure));
