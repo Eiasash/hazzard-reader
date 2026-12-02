@@ -313,6 +313,7 @@ body{padding-block-end:var(--tabs-height)}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
 .notebook-backup button{width:100%;margin-bottom:8px;text-align:center}
 #backupStatus{margin:8px 0 0}
+#receivedBackupName{overflow-wrap:anywhere}
 #panel #confirmBackupSent{height:auto;block-size:auto;overflow-wrap:anywhere}
 #backupNotice{z-index:2147483647;position:fixed;inset:auto 0 max(12px,env(safe-area-inset-bottom)) 0;margin:0 auto;box-sizing:border-box;width:max-content;max-width:min(36rem,calc(100% - 24px));padding:10px 16px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
@@ -705,7 +706,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper, timed or untimed</small></button></li>
 </ul><ul class="rows practice-routes practice-stats"><li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log on one page</small></button></li><li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li></ul>
 </section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="plan" data-title="This week" hidden=""><p class="eyebrow">NEXT SESSION</p><p><b>Pressure injuries</b><br>Read the chapter, then recall the staging system.</p><p class="meta">25 minutes reading · 5 minutes recall</p></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><div id="receivedBackupPrompt" role="group" aria-labelledby="receivedBackupQuestion" hidden><p id="receivedBackupQuestion">Merge the received backup into this notebook?</p><button type="button" id="mergeReceivedBackup">Merge backup</button><button type="button" id="discardReceivedBackup">Discard file</button></div><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+<div class="notebook-backup"><div id="receivedBackupPrompt" role="group" aria-labelledby="receivedBackupQuestion" hidden><p id="receivedBackupQuestion">Merge the received backup into this notebook?</p><p class="meta">File: <bdi id="receivedBackupName"></bdi></p><button type="button" id="openNextBackup" hidden>Open next backup</button><button type="button" id="mergeReceivedBackup">Merge backup</button><button type="button" id="discardReceivedBackup">Discard file</button></div><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept="application/json,.json" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restoring adds saved items and keeps your existing ones.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><a id="backupExamLink" href="?chapter=mock&amp;simulation=1" hidden>Open local exam</a><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -5860,6 +5861,7 @@ if(backupPopovers){for(const el of [dropHint,backupNotice]){el.setAttribute('pop
 function hideBackupNotice(){if(backupPopovers)backupNotice.hidePopover();else backupNotice.hidden=true}
 let backupNoticeTimer;
 function notebookStatus(message){
+  $('#backupExamLink').hidden=true;
   const node=$('#backupStatus'),notice=$('#backupNotice');
   node.textContent=message;node.hidden=false;
   clearTimeout(backupNoticeTimer);hideBackupNotice();
@@ -6045,13 +6047,6 @@ async function restoreNotebookFile(file){
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
         const merged=mergeNotebookValue(key,current,incoming);
-        if(key===HazzardSimulation.KEY&&current?.session&&current.session.status!=='submitted'){
-          const local=current.session,next=merged.session;
-          const samePaper=next?.id===local.id&&next.sitting===local.sitting&&next.startedAt===local.startedAt&&next.deadline===local.deadline&&sameStringList(next.ids,local.ids);
-          if(!samePaper||next.status!==local.status||Object.entries(local.answers).some(([id,answer])=>next.answers[id]!==answer)){
-            throw Error('This backup would replace your unfinished exam or its answers. Finish the local exam before restoring this file. Nothing was restored.');
-          }
-        }
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
       }
@@ -6089,6 +6084,7 @@ async function restoreNotebookFile(file){
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
     if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
     if(changes.some(change=>change.key===HazzardFlashcards.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
+    if(changes.some(change=>change.key===HazzardSimulation.KEY))dispatchEvent(new Event('hazzard-simulation-change'));
     if(changes.some(change=>change.key===HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
     readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
     HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();refreshBackupStatus();renderNotebook();refreshLibraryMarks();refreshMissedCount();
@@ -6096,7 +6092,10 @@ async function restoreNotebookFile(file){
     if(changes.length)schedulePointMigration();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
     return true;
-  }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.');return false}
+  }catch(error){
+    notebookStatus(error.message||'Restore failed. Keep the backup file and try again.');
+    $('#backupExamLink').hidden=error.name!=='UnfinishedExamConflict';return false;
+  }
   finally{setButtonUnavailable(restoreButton)}
 }
 const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
@@ -6129,6 +6128,11 @@ async function offerSharedBackup(){
     try{
       const cache=await caches.open(inbox),keys=new Set((await cache.keys()).map(key=>key.url));
       offers=offers.filter(item=>keys.has(fileKey(item.id)));
+      for(const offer of offers){
+        if(offer.name)continue;
+        const file=await cache.match(fileKey(offer.id)),name=file?.headers.get('X-Hazzard-Filename');
+        if(name)offer.name=decodeURIComponent(name);
+      }
       if(!offers.length){
         sessionStorage.removeItem(inbox);
         const current=new URL(location.href);
@@ -6145,7 +6149,8 @@ async function offerSharedBackup(){
   }
   navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_BACKUP_INBOX_CHECK',ids:offers.map(item=>item.id)});
   if(!offers.length)return;
-  const prompt=$('#receivedBackupPrompt'),merge=$('#mergeReceivedBackup'),discard=$('#discardReceivedBackup');
+  const prompt=$('#receivedBackupPrompt'),merge=$('#mergeReceivedBackup'),discard=$('#discardReceivedBackup'),openNext=$('#openNextBackup');
+  const offerName=offer=>offer.name||'Notebook backup ('+offer.id.slice(0,8)+')';
   function persist(){
     try{if(offers.length)sessionStorage.setItem(inbox,JSON.stringify(offers));else sessionStorage.removeItem(inbox)}catch{}
   }
@@ -6157,12 +6162,16 @@ async function offerSharedBackup(){
   }
   function displayOffer(){
     persist();syncOfferURL();prompt.hidden=!offers.length;
-    merge.textContent=offers[0]?.retry?'Retry merge':'Merge backup';
+    const offer=offers[0];if(!offer)return;
+    $('#receivedBackupQuestion').textContent=offer.needsOpen?'Another backup is waiting.':'Merge the received backup into this notebook?';
+    $('#receivedBackupName').textContent=offerName(offer);
+    openNext.hidden=!offer.needsOpen;merge.hidden=discard.hidden=!!offer.needsOpen;
+    merge.textContent=offer.retry?'Retry merge':'Merge backup';
   }
   document.addEventListener('reader-route-ready',syncOfferURL);
   displayOffer();
   async function handle(shouldMerge){
-    const offer=offers[0];if(!offer||merge.disabled)return;
+    const offer=offers[0];if(!offer||offer.needsOpen||merge.disabled)return;
     const key=fileKey(offer.id);
     merge.disabled=discard.disabled=true;
     const act=async()=>{
@@ -6179,14 +6188,17 @@ async function offerSharedBackup(){
         }finally{await cache.delete(marker)}
       }
       await cache.delete(key);
-      offers.shift();leases.get(offer.id)?.();leases.delete(offer.id);displayOffer();
+      offers.shift();leases.get(offer.id)?.();leases.delete(offer.id);
+      if(offers.length)offers[0].needsOpen=true;
+      displayOffer();
       if(!offers.length)document.removeEventListener('reader-route-ready',syncOfferURL);
-      if(!shouldMerge)notebookStatus('Received file discarded.');
+      if(!shouldMerge)notebookStatus('Discarded '+offerName(offer)+'.');
     };
     try{if(navigator.locks?.request)await navigator.locks.request(key,act);else await act()}
     catch{notebookStatus('Could not finish handling the shared file. Try again or discard it.')}
     finally{merge.disabled=discard.disabled=false}
   }
+  openNext.onclick=()=>{if(offers[0]?.needsOpen){offers[0].needsOpen=false;displayOffer();merge.focus()}};
   merge.onclick=()=>handle(true);discard.onclick=()=>handle(false);
 }
 addEventListener('hazzard-reader-ready',offerSharedBackup,{once:true});

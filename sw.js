@@ -264,7 +264,7 @@ async function receiveBackup(request) {
     const id = crypto.randomUUID();
     await expireBackupFiles();
     const cache = await caches.open(BACKUP_INBOX);
-    await cache.put(new URL('./receive-backup/' + id, scope), new Response(file, {headers: {Date: new Date().toUTCString()}}));
+    await cache.put(new URL('./receive-backup/' + id, scope), new Response(file, {headers: {Date: new Date().toUTCString(), 'X-Hazzard-Filename': encodeURIComponent(file.name)}}));
     reader.searchParams.set('receivedBackup', id);
   } catch {
     reader.searchParams.set('receivedBackup', 'failed');

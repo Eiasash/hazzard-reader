@@ -35,7 +35,19 @@ window.HazzardSimulation = (() => {
   function merge(a,b){
     if(!a)return b;if(!b)return a;
     const history={...b.history};for(const[id,r]of Object.entries(a.history||{}))if(!history[id]||r.at>=history[id].at)history[id]=r;
-    let session=(a.at>=b.at?a:b).session;
+    const unfinished=[a.session,b.session].filter(s=>s&&s.status!=='submitted');
+    for(const attempt of unfinished){
+      const other=attempt===a.session?b:a;
+      if(other.history[attempt.id]&&(other.session?.id!==attempt.id||other.session.status==='submitted')){
+        throw Error('This unfinished exam also has a completed result on the other copy. To resume it separately, restore its backup in an empty Chrome profile. Nothing was restored.');
+      }
+    }
+    if(unfinished.length===2&&a.session.id!==b.session.id){
+      const error=Error('This backup contains a different unfinished exam. Submit your local exam, then retry this backup to resume its saved answers. Nothing was restored.');
+      error.name='UnfinishedExamConflict';throw error;
+    }
+    // History can keep completed results; only the active session can keep unfinished answers.
+    let session=unfinished[0]||(a.at>=b.at?a:b).session;
     if(a.session&&b.session&&a.session.id===b.session.id){
       const rank={running:0,submitting:1,submitted:2};
       const newer=rank[a.session.status]===rank[b.session.status]?(a.session.at>=b.session.at?a.session:b.session):rank[a.session.status]>rank[b.session.status]?a.session:b.session;
@@ -44,6 +56,13 @@ window.HazzardSimulation = (() => {
         const idSet=new Set(newer.ids);
         session={...newer,answers:{...older.answers,...newer.answers},flags:[...new Set([...older.flags,...newer.flags])].filter(id=>idSet.has(id))};
       }else session=newer;
+    }
+    for(const attempt of unfinished){
+      const samePaper=session?.id===attempt.id&&session.sitting===attempt.sitting&&session.startedAt===attempt.startedAt&&session.deadline===attempt.deadline&&
+        session.ids.length===attempt.ids.length&&attempt.ids.every((id,i)=>session.ids[i]===id);
+      if(!samePaper||session.status!==attempt.status||attempt.flags.some(id=>!session.flags.includes(id))||Object.entries(attempt.answers).some(([id,answer])=>session.answers[id]!==answer)){
+        throw Error('The two copies of this unfinished exam disagree. To resume both versions, restore the backup in a separate empty Chrome profile. Nothing was restored.');
+      }
     }
     return {version:1,at:Math.max(a.at,b.at),session,history};
   }

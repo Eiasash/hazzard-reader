@@ -267,8 +267,12 @@ window.HazzardSections = (() => {
         toggle.setAttribute('aria-hidden', 'true');
       }
       nested.className = 'section-group-children';
-      nested.dir = item.dir;
-      for (const kid of kids) nested.append(kid.item);
+      // Inherit the group's indentation edge; each label keeps its own bidi isolation.
+      for (const kid of kids) {
+        kid.item.removeAttribute('dir');
+        kid.button.removeAttribute('dir');
+        nested.append(kid.item);
+      }
       head.append(toggle, button);
       item.className = 'section-group';
       item.dataset.groupKey = key;
