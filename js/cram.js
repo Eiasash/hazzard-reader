@@ -124,7 +124,8 @@ window.HazzardCram = (() => {
     if (aids.length) {
       if (onStudyPage && !showNumbers) {
         const body = document.createElement('div'); body.className = 'memory-aids-body';
-        body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
+        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory aids';
+        body.append(sr, HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
         frag.append(body);
       } else {
         const box = document.createElement('details'); box.className = 'memory-aids';
@@ -132,7 +133,7 @@ window.HazzardCram = (() => {
         const summary = document.createElement('summary'); summary.textContent = 'Memory aids · ' + aids.length;
         const body = document.createElement('div'); body.className = 'memory-aids-body';
         if (onStudyPage) {
-          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.textContent = 'Memory aids';
+          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory aids';
           body.append(sr);
         }
         body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));

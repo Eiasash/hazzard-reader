@@ -654,7 +654,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
   <details id="harrisonResults" class="library-result-group" hidden><summary>Harrison lessons</summary><ul class="rows"></ul></details><p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
 </div>
-</main><div id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom">↓</button></div><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
+</main><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
   <div class="mark-palette"><select id="inkStyle" aria-label="Highlight style"></select><button type="button" id="penNumbers" role="switch" aria-checked="false"><span class="number-switch" aria-hidden="true"></span><span class="number-switch-label">Auto-number future highlights</span></button></div>
@@ -674,7 +674,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v388</small>
+  <small id="settingsVersion">Version v389</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <button id="toggleTheme" class="icon-control" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span id="themeChoiceText">Theme</span></button>
@@ -5347,6 +5347,7 @@ document.addEventListener('reader-scroll-bars',event=>setReadingBarsHidden(event
       return pane?{el:pane,root:false}:null;
     }
     const sc=currentPrimaryScroller();
+    if(sc?.id==='mcqViewport'&&(sc.hasAttribute('data-timed-exam')||sc.querySelector('[data-unavailable-question]')||sc.querySelectorAll('.mcq-question[data-bank-id]').length===1))return null;
     return sc?{el:sc,root:sc===document.scrollingElement}:null;
   }
   function fastScrollMetrics(target){
