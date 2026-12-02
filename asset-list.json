@@ -10588,8 +10588,8 @@
     },
     {
       "url": "./js/reader-debug.js",
-      "sha256": "81fdeb6e28c745ab7030e535c62d16950fdf749f8745ede05a4d3df15ac86282",
-      "bytes": 15097
+      "sha256": "16b1cea6083fd68c6d29f78392bf8d575ffb7ac73b68779817116440f4960045",
+      "bytes": 15149
     },
     {
       "url": "./js/reader-health.js",
