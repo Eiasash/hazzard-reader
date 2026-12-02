@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v389",
+      "date": "2026-12-02",
+      "changes": [
+        "A chapter 22 Study line and its Cram memory aid get back the book's qualifiers, and a chapter 44 Study line keeps a one-study trazodone finding apart from the diphenhydramine advice; saved highlights on these lines stay in place; the fast-scroll bar no longer shows on a single question, an unavailable question or a timed exam; the Drugs header, drug links and Cram links are easier to tap; screen readers get clearer labels, and the wide-screen Sections outline lines up."
+      ]
+    },
+    {
       "version": "v388",
       "date": "2026-12-01",
       "changes": [
