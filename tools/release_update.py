@@ -385,8 +385,7 @@ def run_update(args):
             timeout=240000,
         )
         pg.wait_for_function(
-            "async v=>!!await(await caches.open('hazzard-shell-'+v+'-sources')).match('./.offline-ready')",
-            arg=old_version,
+            "document.querySelector('#releaseStatus')?.dataset.readiness === 'ready'",
             timeout=240000,
         )
         assert worker() == old_version
