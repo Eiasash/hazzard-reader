@@ -38,6 +38,7 @@ By age 90, **one-third of women** and **one-sixth of men** will sustain a hip fr
 
 Older adults face **20% to 25%** mortality in the year following a hip fracture, and approximately **50%** of women do not fully recover their prior level of function (<a href="?chapter=51#p760">p760</a>).
 
+Men face a higher risk of dying after a hip fracture than women, while pain, kyphosis, and height loss from vertebral compression fractures diminish quality of life, functional independence, and pulmonary and gastrointestinal function (<a href="?chapter=51#p760">p760</a>).
 
 Cortical bone predominates in long bones. Hazzard prints that trabecular bone predominates in vertebrae and pelvis and “makes up 80% of skeletal mass” (<a href="?chapter=51#p760">p760</a>). *[sic — adult skeletal mass is approximately 80% cortical and 20% trabecular; World Health Organization (WHO) Technical Report Series 921.]* Trabecular bone has greater metabolic activity.
 
@@ -121,19 +122,19 @@ The date of the last dose can identify the drug. Two missed denosumab injections
 
 **Teriparatide 20 micrograms subcutaneously (SC) daily** reduced vertebral and nonvertebral fractures by **65% and 53%**, respectively, in the trial (<a href="?chapter=51#p774">pp774</a>,<a href="?chapter=51#p776">776</a>). <a href="?chapter=51#book-table-51-5">Table 51-5</a> limits therapy to **24 months** because of the osteosarcoma signal in rats; <a href="?chapter=51#p776">p776</a> likewise says **no longer than two years**.
 
-> **Current practice: Teriparatide treatment duration.** The osteosarcoma boxed warning was removed in 2020 (the precaution remains in prescribing information), permitting treatment **beyond two years only if high fracture risk persists or returns**. Avoid in people at increased baseline osteosarcoma risk (open epiphyses, Paget disease, bone metastases, prior skeletal malignancy or skeletal radiation) and in underlying hypercalcemic disorders.
+> **Current practice: Teriparatide treatment duration.** The teriparatide osteosarcoma boxed warning was removed in 2020. The osteosarcoma precaution remains in prescribing warnings (§5.2). Updated prescribing information permits treatment **beyond two years only if high fracture risk persists or returns**. Avoid in people at increased baseline osteosarcoma risk, including open epiphyses, Paget disease, bone metastases, prior skeletal malignancy or radiation involving the skeleton. Avoid in underlying hypercalcemic disorders as a separate precaution. [Teriparatide label update, 2020](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/021318Orig1s054ltr.pdf). [Teriparatide prescribing information, §§2.3 and 5.2](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021318s059lbl.pdf).
 
 Indications for teriparatide include a T-score worse than **−3.5** or prevalent fractures in the setting of a T-score worse than **−2.5**. Patients who continue to fracture or lose BMD after **2 years** of bisphosphonate treatment are also candidates. Subcutaneous dosing requires an appropriate cognitive status, a high degree of motivation and a considerable level of functional independence. At present, studies suggest that teriparatide should not be combined with bisphosphonate therapy, since concurrent bisphosphonate treatment appears to blunt the BMD response to teriparatide (<a href="?chapter=51#p776">p776</a>).
 
 <a href="?chapter=51#book-table-51-5">Table 51-5</a> lists **approximately 57%** lower vertebral fracture risk with **abaloparatide 80 μg SC daily** and a maximum duration of **24 months** (<a href="?chapter=51#p774">p774</a>). *[sic — the chapter’s 18-month trial account gives an **86%** reduction in new vertebral fractures and **43%** in nonvertebral fractures (<a href="?chapter=51#p777">p777</a>).]*
 
-> **Current practice: Abaloparatide duration.** Prescribing guidance does not recommend treatment for more than **two years in a lifetime**.
+> **Current practice: Abaloparatide duration.** Prescribing guidance does not recommend treatment for more than **two years in a lifetime**. [Abaloparatide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8).
 
 Bisphosphonates are retained in bone and can still exert an effect after treatment stops. Consider a patient with no previous fracture and a hip T-score above −2.5 after seven years of alendronate. A monitored holiday can be considered if current risk is modest. Reassess age, falls, interval fractures and BMD before pausing. Reassess during the pause because a new fracture or substantial density loss can change the decision. Patients with high ongoing risk may benefit from continuing longer (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
 **Romosozumab 210 mg SC monthly for 12 doses**. In FRAME, romosozumab versus placebo for one year, followed by denosumab in both groups, reduced new vertebral fractures **75% at two years**. In ARCH, romosozumab versus alendronate for one year, followed by alendronate in both groups, reduced vertebral, nonvertebral and hip fractures by **48%, 19% and 38%**, respectively (<a href="?chapter=51#p777">p777</a>).
 
-> **Current practice: Romosozumab and cardiovascular risk.** The anabolic effect wanes over the course. Follow treatment with an antiresorptive when indicated. Prescribing warnings advise against starting within **one year of myocardial infarction (MI) or stroke** and call for individual cardiovascular risk assessment.
+> **Current practice: Romosozumab and cardiovascular risk.** The anabolic effect wanes over the course. Follow treatment with an antiresorptive when indicated. Prescribing warnings advise against starting within **one year of myocardial infarction (MI) or stroke** and call for individual cardiovascular risk assessment. [Romosozumab prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7).
 
 Teriparatide and abaloparatide should be considered as **initial therapy** for patients with **very high fracture risk** or multiple fractures (<a href="?chapter=51#p777">p777</a>), and transitioning to an antiresorptive agent after teriparatide is imperative to preserve BMD gains (<a href="?chapter=51#p776">p776</a>).
 
@@ -145,7 +146,7 @@ New thigh or groin pain after several years of bisphosphonate exposure warrants 
 
 **AFF (atypical femoral fracture)**: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>). Hazzard states that **fracture precedes pain in most cases**. New groin or thigh pain warrants femur radiographs for an atypical femoral fracture; a bone scan or MRI may be needed (<a href="?chapter=51#p776">pp776</a>–<a href="?chapter=51#p777">777</a>).
 
-> **Current practice: Prodromal thigh pain.** Bisphosphonate prescribing information notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture.
+> **Current practice: Prodromal thigh pain.** Bisphosphonate prescribing information notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture. [Alendronate prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d).
 
 Raloxifene's demonstrated fracture benefit is vertebral. Zoledronic acid can cause a transient flu-like illness after infusion. Jaw osteonecrosis is rare with osteoporosis doses and is a recognized complication of denosumab as well. Think of exposed jaw bone that has failed to heal for eight weeks, especially after an extraction. Teriparatide gives a daily, intermittent PTH signal that favors bone formation. Plan an antiresorptive afterward to preserve BMD gains (<a href="?chapter=51#p774">pp774</a>–<a href="?chapter=51#p777">777</a>, <a href="?chapter=51#book-table-51-5">Table 51-5</a>).
 

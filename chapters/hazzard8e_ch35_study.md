@@ -27,7 +27,7 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 - Flibanserin is taken daily orally and bremelanotide by pre-encounter injection; the chapter states neither was approved for postmenopausal women (p523).
 - Older women are poorly represented in treatment trials; preserve that uncertainty when discussing benefits and harms (p522-523).
 
-> Current practice (not the book): Updated flibanserin labeling now includes women younger than 65, including after menopause, with acquired, generalized hypoactive sexual desire disorder causing distress or interpersonal difficulty after other causes are excluded. Dose 100 mg orally at bedtime. Hepatic impairment or moderate/strong CYP3A4 inhibitors are contraindications; alcohol close to dosing increases the risk of syncope. [Flibanserin label, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022526s013lbl.pdf).
+> Current practice (not the book): Updated flibanserin labeling now includes women younger than 65, including after menopause, with acquired, generalized hypoactive sexual desire disorder causing distress or interpersonal difficulty after other causes are excluded. Dose 100 mg orally at bedtime. Hepatic impairment or moderate/strong CYP3A4 inhibitors are contraindications; alcohol close to dosing increases the risk of syncope ([flibanserin prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022526s013lbl.pdf)).
 
 ### Localizing pain, dryness and loss of interest
 

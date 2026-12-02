@@ -10,6 +10,7 @@ A pressure injury is localized damage to the skin and underlying soft tissue, us
 
 About **70%** of pressure injuries occur in people **older than 65 years**. Prevalence ranges from **9% to 22%** among nursing home residents and from **5% to 32%** among hospitalized patients (<a href="?chapter=46#p679">p679</a>).
 
+Hospital-acquired pressure injuries are associated with longer hospital stays (**11.6 ± 10.1 days** compared with **4.9 ± 5.2 days** without one), and infected pressure injuries are reported in **6%** of skilled nursing facility residents (<a href="?chapter=46#p680">p680</a>).
 
 Among people with pressure injuries who are able to report pain, **87%** report pain with dressing changes, yet only **6%** of those reporting pressure-injury pain receive any pain medication (<a href="?chapter=46#p680">p680</a>).
 

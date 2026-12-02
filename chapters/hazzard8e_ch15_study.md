@@ -20,7 +20,7 @@ A geriatric-friendly room alone is insufficient: staffing, continuing education,
 
 ### A quiet patient after a fracture
 
-A patient who was managing independently yesterday and is now quiet, distractible and slow to respond may have hypoactive delirium. Ask someone who knows the patient about the time of onset and fluctuations during the day. Hypoactive delirium is more common than hyperactive delirium in older ED patients, yet is recognized less often. Delirium is associated with longer admission, cognitive and functional decline, and depression after hospitalization. [p209](?chapter=15#exam-p209-mcq-c040b7a76725684cad927088).
+A patient who was managing independently yesterday and is now quiet, distractible and slow to respond may have hypoactive delirium. Ask someone who knows the patient about the time of onset and fluctuations during the day. Hypoactive delirium is more common than hyperactive delirium in older ED patients, yet is recognized less often. Delirium is associated with longer admission, cognitive and functional decline, and depression after hospitalization. [Delirium, p. 209](?chapter=15#exam-p209-mcq-c040b7a76725684cad927088).
 
 <a id="p209"></a>**[<a href="?chapter=15#p209">p. 209</a>]**
 
@@ -28,7 +28,7 @@ Delirium signals an acute physiological insult. Clinician judgment alone is inad
 
 Environmental modifications include soundproof curtains to reduce ambient noise, hearing assistance to improve communication when hearing is impaired, reclining and padded seating to improve comfort and limit pressure injury, clocks, signs, and staff-name boards to support orientation, nonslip floors, rails, lighting, and commodes to reduce fall risk, and diurnal lighting to support sleep. Protocols address delirium, dementia and caregiver capacity, abuse, falls, frailty, medication safety, and vulnerability (<a href="?chapter=15#book-table-15-1">Tables 15-1</a> and <a href="?chapter=15#book-table-15-2">15-2</a>, <a href="?chapter=15#p209">p209</a>).
 
-Separate baseline vulnerability from the immediate insult. Dementia, sensory impairment and limited mobility can lower the threshold at which an infection, hypoxia, a medication change or pain precipitates delirium. <a href="?chapter=15#book-table-15-3">Table 15-3</a> lists male sex among the baseline factors. Identify and treat a plausible trigger, and pass the time course and observed attention deficit to the receiving team. [p210](?chapter=15#exam-p210-mcq-c040b7a76725684cad927088).
+Separate baseline vulnerability from the immediate insult. Dementia, sensory impairment and limited mobility can lower the threshold at which an infection, hypoxia, a medication change or pain precipitates delirium. <a href="?chapter=15#book-table-15-3">Table 15-3</a> lists male sex among the baseline factors. Identify and treat a plausible trigger, and pass the time course and observed attention deficit to the receiving team. [Risk factors, p. 210](?chapter=15#exam-p210-mcq-c040b7a76725684cad927088).
 
 **Predisposing vulnerabilities** include advanced age, educational attainment, male sex, dementia, depression, renal insufficiency, cirrhosis, terminal illness, restricted activities of daily living or immobility, substance or alcohol misuse, polypharmacy or psychoactive drugs, impaired hearing or vision, and dehydration or malnutrition (<a href="?chapter=15#book-table-15-3">Table 15-3</a>, <a href="?chapter=15#p210">p210</a>).
 
@@ -36,7 +36,7 @@ Separate baseline vulnerability from the immediate insult. Dementia, sensory imp
 
 <a href="?chapter=15#book-table-15-3">Table 15-3</a> — all delirium vulnerabilities and precipitants
 
-On the 4AT, two or more AMT4 (Abbreviated Mental Test) errors (such as missing age and place) score **2** points, and starting months backward without reaching 7 correct months scores **1** attention point. To interpret sleepiness on the 4AT, determine whether it clears in **less than 10 seconds after waking** (which scores **0** points, compared with **4** points if alertness is clearly abnormal) (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>). To score acute change, ask about the past two weeks and whether the change was still evident in the past 24 hours; a subtotal of 3 from AMT4 and attention alone falls in the possible cognitive impairment band (1–3) and cannot settle delirium status without alertness and acute-change information. A positive UB-2 (Ultra-Brief 2-Item Screener) begins a second-stage CAM (Confusion Assessment Method) interview. Clinical CAM requires **acute onset and fluctuating course** (Ch 58 <a href="?chapter=58#p880">p880</a>) and inattention plus disorganized thinking or altered consciousness. [p211](?chapter=15#exam-p211-mcq-8c8695c6e0e9292f086c2501) · [Table 58-3, p884](?chapter=58#exam-mcq-8c8695c6e0e9292f086c2501).
+On the 4AT, two or more AMT4 (Abbreviated Mental Test) errors (such as missing age and place) score **2** points, and starting months backward without reaching 7 correct months scores **1** attention point. To interpret sleepiness on the 4AT, determine whether it clears in **less than 10 seconds after waking** (which scores **0** points, compared with **4** points if alertness is clearly abnormal) (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>). To score acute change, ask about the past two weeks and whether the change was still evident in the past 24 hours; a subtotal of 3 from AMT4 and attention alone falls in the possible cognitive impairment band (1–3) and cannot settle delirium status without alertness and acute-change information. A positive UB-2 (Ultra-Brief 2-Item Screener) begins a second-stage CAM (Confusion Assessment Method) interview. Clinical CAM requires **acute onset and fluctuating course** (Ch 58 <a href="?chapter=58#p880">p880</a>) and inattention plus disorganized thinking or altered consciousness. [4AT scoring, p. 211](?chapter=15#exam-p211-mcq-8c8695c6e0e9292f086c2501) · [Table 58-3, p. 884](?chapter=58#exam-mcq-8c8695c6e0e9292f086c2501).
 
 The brief Confusion Assessment Method (bCAM) probes acute or fluctuating mental status, attention, level of consciousness (RASS), and disorganized thinking. The diagram uses backward spelling or months backward, simple reasoning questions, and a hand command (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p210">p210</a>; note that the printed diagram misprints step III's side arrow as "If 0 → No Delirium" and repeats the months-backward line inside box IV). The 4AT (incorporating AMT4) and abbreviated RASS panels appear on the continuation of the figure (<a href="?chapter=15#p211">p211</a>).
 
@@ -60,7 +60,7 @@ The brief Confusion Assessment Method (bCAM) probes acute or fluctuating mental 
 
 ### What AMT4 measures in each instrument
 
-Ask for age, birth date, the present hospital or building, and the current year. Asking someone to state their name and address can help assess alertness in the 4AT, but neither answer contributes to AMT4. <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> shows the bCAM and the 4AT on consecutive pages. Its 4AT continuation contains the orientation questions. [Figure 15-2, p210](?chapter=15#exam-p210-mcq-e3a98b6ee3b58c73a12e6ed4) · [p211](?chapter=15#exam-p211-mcq-e3a98b6ee3b58c73a12e6ed4).
+Ask for age, birth date, the present hospital or building, and the current year. Asking someone to state their name and address can help assess alertness in the 4AT, but neither answer contributes to AMT4. <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> shows the bCAM and the 4AT on consecutive pages. Its 4AT continuation contains the orientation questions. [Figure 15-2 start, p. 210](?chapter=15#exam-p210-mcq-e3a98b6ee3b58c73a12e6ed4) · [AMT4 panel, p. 211](?chapter=15#exam-p211-mcq-e3a98b6ee3b58c73a12e6ed4).
 
 <a id="p210"></a>**[<a href="?chapter=15#p210">p. 210</a>]**
 
@@ -68,7 +68,7 @@ All scoring rules and time windows above come from <a href="?chapter=15#book-fig
 
 The figure's abbreviated **RASS** panel lists **+3** for very agitated (removing tubes or catheters, or aggressive), **+2** for frequent nonpurposeful movement or fighting the ventilator, **+1** for restless or anxious without vigorous aggression, **0** for alert and calm, **−1** for drowsy with voice contact lasting **more than 10 seconds**, **−2** for briefly awake with eye contact to voice lasting **less than 10 seconds**, **−3** for movement or eye opening to voice without eye contact, **−4** for movement or eye opening only to physical stimulation, and **−5** for no response to voice or physical stimulation. Administration takes **30 to 60 seconds** (<a href="?chapter=15#p211">p211</a>).
 
-Within **4AT**, no AMT4 errors earns zero, one earns one, and two or more errors or inability to test earns two. Inattention, arousal and acute change are assessed separately because longstanding cognitive impairment can also cause errors. Four or more total points raises concern for delirium with or without underlying cognitive impairment. [Figure 15-2, p211](?chapter=15#exam-p211-mcq-be0342d1614ce894a9a67d87).
+Within **4AT**, no AMT4 errors earns zero, one earns one, and two or more errors or inability to test earns two. Inattention, arousal and acute change are assessed separately because longstanding cognitive impairment can also cause errors. Four or more total points raises concern for delirium with or without underlying cognitive impairment. [Figure 15-2, p. 211](?chapter=15#exam-p211-mcq-be0342d1614ce894a9a67d87).
 
 <a id="p211"></a>**[<a href="?chapter=15#p211">p. 211</a>]**
 
@@ -94,7 +94,7 @@ Informant cAD8 (caregiver-administered Alzheimer’s Disease-8) can be used when
 
 **Falls:** adults older than **65** account for **one-fourth** of trauma admissions. Among community-dwelling adults older than **65**, about **one-third** fall each year, rising to **50%** after age **80**. Within **1 year** after an emergency department evaluation for an initial fall, **36% to 50%** experience a recurrent fall, emergency department revisit, or death (a composite adverse outcome rather than a recurrent-fall rate alone). Risk is multifactorial, and no widely accepted post-ED fall risk instrument exists (<a href="?chapter=15#p213">p213</a>).
 
-Before deciding on discharge, ask whether the patient can understand the plan now, recall it later and obtain practical help with new medicines or follow-up. Brief instruments identify patients who may need this extra support, but do not by themselves diagnose dementia or determine admission. [p213](?chapter=15#exam-p213-mcq-be0342d1614ce894a9a67d87).
+Before deciding on discharge, ask whether the patient can understand the plan now, recall it later and obtain practical help with new medicines or follow-up. Brief instruments identify patients who may need this extra support, but do not by themselves diagnose dementia or determine admission. [Interpreting a cognitive screen, p. 213](?chapter=15#exam-p213-mcq-be0342d1614ce894a9a67d87).
 
 <a id="p213"></a>**[<a href="?chapter=15#p213">p. 213</a>]**
 
@@ -102,7 +102,7 @@ Before discharge assess whether the patient can understand and remember instruct
 
 Evaluation and protection require coordinated social work, nursing, physicians and law enforcement; some centers use vulnerable-elder protection teams. Simplified documentation, injury photographs and coordinated radiology communication support evaluation (<a href="?chapter=15#p213">p213</a>).
 
-Within **Senior Aid**, orientation helps judge how much to rely on the patient's account. Ask about assistance, unmet needs, intimidation, coercion involving money and physical harm. When reliability or suspicion remains uncertain, look for concerning injuries and signs of neglect. The decision integrates the conversation, presenting complaint and examination. None of the AMT4 questions assesses mood or suicidal intent. [Figure 15-4, p214](?chapter=15#exam-p214-mcq-be0342d1614ce894a9a67d87).
+Within **Senior Aid**, orientation helps judge how much to rely on the patient's account. Ask about assistance, unmet needs, intimidation, coercion involving money and physical harm. When reliability or suspicion remains uncertain, look for concerning injuries and signs of neglect. The decision integrates the conversation, presenting complaint and examination. None of the AMT4 questions assesses mood or suicidal intent. [Figure 15-4, p. 214](?chapter=15#exam-p214-mcq-be0342d1614ce894a9a67d87).
 
 <a href="?chapter=15#book-figure-15-2">Figure 15-2</a>
 
@@ -112,7 +112,7 @@ Within **Senior Aid**, orientation helps judge how much to rely on the patient's
 
 ## Safeguarding and falls
 
-A person may fear retaliation or depend on the individual who accompanied them. A private conversation and observations from nursing, social work and medical staff can reveal discrepancies or unmet needs. Dehydration and poorly controlled illness merit investigation. They are possible signs of neglect, not proof of who caused it. Contact with a guardian does not resolve the medical admission need or the safeguarding concern. [p213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe) · [הגנה ושחרור בישראל](?chapter=15#ch15-il-protection).
+A person may fear retaliation or depend on the individual who accompanied them. A private conversation and observations from nursing, social work and medical staff can reveal discrepancies or unmet needs. Dehydration and poorly controlled illness merit investigation. They are possible signs of neglect, not proof of who caused it. Contact with a guardian does not resolve the medical admission need or the safeguarding concern. [Safeguarding, p. 213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe) · [הגנה ושחרור בישראל](?chapter=15#ch15-il-protection).
 
 <a id="p214"></a>**[<a href="?chapter=15#p214">p. 214</a>]**
 
@@ -130,11 +130,11 @@ Fall interventions show mixed results: the STRIDE (Strategies to Reduce Injuries
 
 ## Functional vulnerability
 
-**Function after discharge.** Establish earlier ability to transfer, dress, take medicines and obtain food. Then ask what changed with the acute episode and who can help tonight. Someone already receiving paid help may still lose additional function. Someone living alone may have reliable nearby support. The chapter compares ED vulnerability tools against several distinct outcomes, including return visits, institutionalization and functional loss. None accurately identifies either high- or low-risk subsets well enough to settle disposition. The Clinical Frailty Scale shows more promise for 30-day mortality than for predicting preventable loss of function. [p214, p217](?chapter=15#ch15-vulnerability).
+**Function after discharge.** Establish earlier ability to transfer, dress, take medicines and obtain food. Then ask what changed with the acute episode and who can help tonight. Someone already receiving paid help may still lose additional function. Someone living alone may have reliable nearby support. The chapter compares ED vulnerability tools against several distinct outcomes, including return visits, institutionalization and functional loss. None accurately identifies either high- or low-risk subsets well enough to settle disposition. The Clinical Frailty Scale shows more promise for 30-day mortality than for predicting preventable loss of function. [Vulnerability and frailty, pp. 214, 217](?chapter=15#ch15-vulnerability).
 
 Frailty denotes vulnerability to incomplete restoration of homeostasis after a stressor. The Clinical Frailty Scale appears feasible and useful for **30-day mortality** prediction, but its ability to stratify return visits or functional decline and the benefit of acting on its result remain unestablished here. <a href="?chapter=15#book-table-15-4">Table 15-4</a> compares Pro-Age, the Clinical Frailty Scale (CFS), APOP (Acutely Presenting Older Patient), interRAI, Identification of Seniors at Risk (ISAR), Rowland, Runciman, Silver Code, Triage Risk Screening Tool (TRST), and Variables Indicative of Placement; their outcomes and accuracy vary (<a href="?chapter=15#p217">p217</a>).
 
-**Prevent the next fall.** Once the injury is treated, look at gait, vision, standing blood pressure, medicines, footwear and the home environment. An emergency department trial of deprescribing fall-risk-increasing medications did not reduce falls at 1 year, while a different, brief individualized physical therapy and pharmacy intervention reduced emergency department revisits at 6 months. The outcomes and follow-up intervals differ. [p213–216](?chapter=15#ch15-falls).
+**Prevent the next fall.** Once the injury is treated, look at gait, vision, standing blood pressure, medicines, footwear and the home environment. An emergency department trial of deprescribing fall-risk-increasing medications did not reduce falls at 1 year, while a different, brief individualized physical therapy and pharmacy intervention reduced emergency department revisits at 6 months. The outcomes and follow-up intervals differ. [ED fall prevention, pp. 213–216](?chapter=15#ch15-falls).
 
 <a id="p215"></a>**[<a href="?chapter=15#p215">p. 215</a>]**
 
@@ -144,7 +144,7 @@ Distinguish factors that cause a fall from impaired protective responses and fac
 
 Fall prevention links emergency and inpatient care, physical therapy and pharmacy, community programs, home modification, and shared decision-making. Implementation must be assessed in real-world settings (<a href="?chapter=15#book-figure-15-6">Figure 15-6</a>, <a href="?chapter=15#p216">p216</a>).
 
-**Who can act on the findings?** Match a geriatric protocol to a person who can deliver it. EQUiPPED (Enhancing Quality of Provider Practices for Older Adults in the Emergency Department) uses prescriber education, individual feedback and electronic decision support to improve medication safety. Observation permits reassessment of treatment response and time to obtain additional testing, consultations or transition support. These approaches can be delivered without building a separate geriatric ED. [p218](?chapter=15#ch15-equipped) · [Observation, p218](?chapter=15#ch15-observation).
+**Who can act on the findings?** Match a geriatric protocol to a person who can deliver it. EQUiPPED (Enhancing Quality of Provider Practices for Older Adults in the Emergency Department) uses prescriber education, individual feedback and electronic decision support to improve medication safety. Observation permits reassessment of treatment response and time to obtain additional testing, consultations or transition support. These approaches can be delivered without building a separate geriatric ED. [EQUiPPED, p. 218](?chapter=15#ch15-equipped) · [Observation, p. 218](?chapter=15#ch15-observation).
 
 ## Medication safety and follow-up
 

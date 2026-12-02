@@ -64,7 +64,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 ## Lipid lowering in later life
 
-**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention component of this lipid-lowering decision (p1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
+**Why the four patients with LDL 160 differ.** A prior myocardial infarction with coronary stenting and documented atherosclerotic PAD each confer a secondary-prevention indication. Diabetes at age 75 supports a statin for primary prevention even with good glucose control. In the 86-year-old smoker with hypertension and no identified atherosclerotic disease, discuss starting a statin in light of life expectancy, preferences, medication burden and potential benefit. Chronological age alone is insufficient to rule it out. The chapter's PAD passage supports the secondary-prevention component of this lipid-lowering decision (p. 1211). [2026 ACC/AHA dyslipidemia guideline, sections 4.2.5, 4.2.6 and 4.2.8.3](https://doi.org/10.1016/j.jacc.2025.11.016).
 
 ## Abdominal aortic aneurysm
 
