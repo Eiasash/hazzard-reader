@@ -221,6 +221,20 @@ self.addEventListener('message', event => {
   })());
 });
 const BACKUP_INBOX = 'hazzard-backup-inbox';
+// The tab claims a file before merging it. A navigation interrupted before that handoff can leave one behind.
+const BACKUP_HANDOFF_MS = 15 * 60 * 1000;
+async function expireBackupFiles(currentId) {
+  if (!await caches.has(BACKUP_INBOX)) return;
+  const cache = await caches.open(BACKUP_INBOX);
+  const prefix = new URL('./receive-backup/', self.registration.scope).href;
+  for (const key of await cache.keys()) {
+    if (!key.url.startsWith(prefix) || key.url.slice(prefix.length) === currentId) continue;
+    const file = await cache.match(key);
+    if (!file) continue;
+    const received = Date.parse(file.headers.get('Date'));
+    if (!Number.isFinite(received) || received <= Date.now() - BACKUP_HANDOFF_MS) await cache.delete(key);
+  }
+}
 async function receiveBackup(request) {
   const scope = self.registration.scope;
   const reader = new URL('./?tab=settings&panel=backup', scope);
@@ -231,8 +245,9 @@ async function receiveBackup(request) {
       throw Error('Expected a JSON backup');
     }
     const id = crypto.randomUUID();
+    await expireBackupFiles();
     const cache = await caches.open(BACKUP_INBOX);
-    await cache.put(new URL('./receive-backup/' + id, scope), new Response(file));
+    await cache.put(new URL('./receive-backup/' + id, scope), new Response(file, {headers: {Date: new Date().toUTCString()}}));
     reader.searchParams.set('receivedBackup', id);
   } catch {
     reader.searchParams.set('receivedBackup', 'failed');
@@ -264,6 +279,7 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;
   if(req.mode==='navigate'&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
+  if(req.mode==='navigate')event.waitUntil(expireBackupFiles(lookup.searchParams.get('receivedBackup')));
   event.respondWith((async () => {
     const cache = await openShellCache();
     // Serve one complete release, online as well as offline. Network-first
