@@ -168,7 +168,7 @@ Book images cited by past exams. Tap an image to zoom.
 ### Prescribing cascades — book image
 <a id="p305"></a>
 
-![Table 22-2, p305](hazzard8e_ch22_table22-2_p305.png)
+![Table 22-2, p305](hazzard8e_ch22_table22-2_p305.webp)
 
 [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d)
 

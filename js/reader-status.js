@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v396', RELEASED = '02.12.2026';
+  const VERSION = 'v397', RELEASED = '02.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -15,6 +15,8 @@
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '';
+    let metrics=null;
+    window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const waiting = () => registration?.waiting || newerController;
     function render() {
       const slowNet = isSlowNet();
@@ -69,7 +71,7 @@
           const data=event.data;
           if(data.error){fail(Error(data.error));return;}
           if(data.prepared){loader.terminate();resolve();return;}
-          if(Number.isFinite(data.progress)){progress=data.progress;progressVersion=VERSION;render();}
+          if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
         loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
       });
@@ -134,6 +136,7 @@
       try {
         await window.HazzardPrepareUpdate();
       } catch (error) {
+        HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
         applying = false; applyPhase = ''; saveError = error?.message || 'Could not save before update.';
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
@@ -181,6 +184,7 @@
         }
         location.reload();
       } catch (error) {
+        HazzardHealth.error('update activation',error);
         console.error('Update activation failed:', error);
         applying = false; applyPhase = ''; updateError = error?.message || 'Update did not activate.';
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
@@ -207,6 +211,7 @@
           const current=data.version===VERSION;
           const update=/^v\d+$/.test(data.version)&&Number(data.version.slice(1))>Number(VERSION.slice(1))&&(source===reg?.installing||source===reg?.waiting);
           if(!current&&!update)return;
+          metrics=data.metrics||null;
           progress=Math.max(0,Math.min(100,Math.floor(data.progress)));progressVersion=data.version;
         }
         if (event.source === sw.controller) {

@@ -104,7 +104,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Medications contributing to dysphagia — book image
 <a id="p446"></a>
 
-![Table 31-5, p446](hazzard8e_ch31_table31-5_p446.png)
+![Table 31-5, p446](hazzard8e_ch31_table31-5_p446.webp)
 
 [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c)
 

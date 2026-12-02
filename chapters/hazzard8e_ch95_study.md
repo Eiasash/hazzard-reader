@@ -149,7 +149,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - [June 2026 Q99 — mcq-c0958b48b6b8fb43106b759b](?chapter=bank&q=mcq-c0958b48b6b8fb43106b759b)
 
 ## MDS prognostic scoring — book image
-![Table 95-1, p1485](hazzard8e_ch95_table95-1_p1485.png)
+![Table 95-1, p1485](hazzard8e_ch95_table95-1_p1485.webp)
 
 [May 2024 Q12](?chapter=bank&q=mcq-834756aabc08598d8f45a7f5)
 

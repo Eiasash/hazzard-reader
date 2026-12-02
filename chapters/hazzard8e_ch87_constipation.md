@@ -55,7 +55,7 @@ expert opinion. Levels of evidence are as used by the US Preventive Services Tas
 
 Definitions of constipation in older people in medical and nursing literature have been inconsistent. Studies of older people have tended to define constipation subjectively by self-report, according to specific bowel-related symptoms, or by daily laxative usage. Constipation is a syndrome of difficulty moving bowels, characterized as difficulty or infrequent passage of stool, hardness of stool, or a feeling of incomplete evacuation that may occur in isolation or secondary to another underlying disorder. However, the definition of constipation can be broader and referred to as any condition that changes the bowel functions such as reduced stool frequency, straining to defecate, hard stool, or inability to defecate. Patients and their physicians have vastly different perceptions on what constitutes constipation and a patient-centered approach generally takes them at their word. Use of the Bristol Stool Scale also puts the patient and their practitioner on the same page ( **Figure 87-1** ). However, the study of constipation in a more scientific manner requires specific criteria.
 
-![Figure 87-1](hazzard8e_ch87_figure87-1.png)
+![Figure 87-1](hazzard8e_ch87_figure87-1.webp)
 
 > *FIGURE 87-1. Bristol Stool Scale chart. (Reproduced with permission from Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. _Scand J Gastroenterol_ . 1997;32[9]:920–924.)*
 
@@ -185,7 +185,7 @@ Colonic motility depends on the integrity of the central and autonomic nervous s
 
 Certain intrinsic mechanisms for altered colonic function in older persons with constipation have been postulated from physiologic studies ( **Table 87-4** ). The colonic epithelia decrease the secretion of water and electrolytes with aging due to a decrease of numbers of crypts and nongoblet epithelial cells. Overall collagen deposition in the left side of the colon increases with aging, and this could alter colonic compliance and motility. Direct electrophysiologic measurement of colonic motor activity in older subjects has shown that the sigmoid motor response to intraluminal bisacodyl (a direct stimulant of the myenteric plexus) is diminished in patients who are constipated, implying a deficit in intrinsic innervation. Myenteric plexus dysfunction may partially account for impaired gut motility in older persons with constipation. The total number of neurons in the myenteric plexus decreases with increasing age, and this neuronal loss bears no relation to the presence of pseudomelanosis coli cells, implying that use of anthraquinone laxatives is not the primary cause. Interestingly, these aging effects on the colon are not present in caloric restricted mice.
 
-![Table 87-4](hazzard8e_ch87_table87-4_p1356.png)
+![Table 87-4](hazzard8e_ch87_table87-4_p1356.webp)
 
 **Table 87-4 — Pathophysiological mechanisms for constipation in older people**
 
@@ -219,7 +219,7 @@ Impaired mobility is a common risk factor for constipation in older people. Grea
 <a id="p1358"></a>**[p. 1358]**
 home residents, following adjustment for age, comorbidity, and other relevant clinical factors. Gut transit time in older subjects was 3 days in ambulant patients and 3 weeks in bedridden patients, although comorbid factors were likely to be contributory. A study of healthy young male volunteers showed that after only 1 week of bed rest, both transit through the sigmoid colon and stool frequency were reduced. It is well documented that exercise increases colonic propulsive activity (“joggers diarrhea”), especially when measured after eating. In a population survey of younger women (36–61 years), daily physical activity was associated with less constipation (defined as two or fewer bowel movements per week), and the association strengthened with increased frequency of physical activity. This suggests that increasing physical activity in adulthood may reduce the likelihood of constipation problems in older age.
 
-![Figure 87-2](hazzard8e_ch87_figure87-2.png)
+![Figure 87-2](hazzard8e_ch87_figure87-2.webp)
 
 > *FIGURE 87-2. A series of schematic diagrams that reveal the normal anatomy and physiology of the pelvic floor in the sagittal plane at rest, during defecation, and the key pathophysiologic changes in subjects with fecal incontinence and dyssynergic defecation. EAS, external anal sphincter; IAS, internal anal sphincter. (Reproduced with permission from Rao SS. Advances in diagnostic assessment of fecal incontinence and dyssynergic defecation. _Clin Gastroenterol Hepatol._ 2010;8[11]:910–919.)*
 
@@ -436,7 +436,7 @@ A person’s attitude toward their bowel problem (positive, acceptance, denial, 
 <a id="p1364"></a>**[p. 1364]**
 taking a history. Some health care providers share the generally held belief that constipation is an inevitable consequence of aging, and patients may feel that their problem is not taken seriously. A thorough clinical history and assessment is an important first step in developing a sound patient–physician partnership, which enhances successful outcomes in managing what is usually a chronic condition.
 
-![Figure 87-3](hazzard8e_ch87_figure87-3.png)
+![Figure 87-3](hazzard8e_ch87_figure87-3.webp)
 
 > *FIGURE 87-3. A practical approach to assessment of constipation in older people.<sup>*</sup> Because anorectal manometry and rectal balloon expulsion test may not be available in all practice settings, it is acceptable in such circumstances to proceed to assessing colonic transit with the understanding that delayed colonic transit does not exclude a defecatory disorder. (Reproduced with permission from American Gastroenterological Association, Bharucha AE, Dorn SD, et al. American Gastroenterological Association medical position statement on constipation. _Gastroenterology_ . 2013;144[1]:211–217.)*
 
@@ -575,7 +575,7 @@ Practicing your exercises
 
 <sup>a</sup>See Constipation (Aftercare Instructions)—What You Need to Know. https://www.drugs.com/cg/constipation-aftercare-instructions.html.
 
-![Figure 87-4](hazzard8e_ch87_figure87-4.png)
+![Figure 87-4](hazzard8e_ch87_figure87-4.webp)
 
 > *FIGURE 87-4. Plain radiographs of patients with constipation. **(A)** Colonic or rectal fecal retention associated with air in rectum and cecum. **(B)** Large amount of fecal material in the entire colon with no evidence of bowel obstruction or no free intraperitoneal air. **(C)** Megacolon: Dilatation of the colon (> 6.5 cm maximum diameter) in the absence of acute obstruction.*
 
@@ -587,7 +587,7 @@ should be recorded, with normal range between 1 to 5 minutes. Alternatively, if 
 
 There are several modalities to assess the defecatory movements and anatomy. Traditionally, barium and scintigraphy defecographies have been used and more recently, magnetic resonance defecography were developed to identify anatomic abnormalities with higher resolution, visualization, and without radiation. Defecography should be used when the anorectal manometry and balloon expulsion are inconclusive or when there is a high suspicion for an anatomic disorder. The most relevant findings in defecography are inadequate or excessive perineal descent during defecation, excessive straining, internal intussusception, solitary rectal ulcers, rectoceles, and rectal prolapse. Unfortunately, these tests are not widely available.
 
-![Figure 87-5](hazzard8e_ch87_figure87-5.png)
+![Figure 87-5](hazzard8e_ch87_figure87-5.webp)
 
 > *FIGURE 87-5. Examples of scintiscans at 6, 24, and 48 hours in patients with evacuation disorder and slow-transit constipation (STC); note the delayed transit is also demonstrated at 48 hours in the patients with STC and the retention of isotope in the left colon in patients with evacuation disorder. (Reproduced with permission from Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_ . 2012;61[8]:1132–1139.)*
 
@@ -742,13 +742,13 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 
 <span id="ch87-lactulose" data-reader-metadata="exam"></span>
 
-![Table 87-9](hazzard8e_ch87_table87-9_p1373.png)
+![Table 87-9](hazzard8e_ch87_table87-9_p1373.webp)
 
 > *Table 87-9 reproduced as a page image (printed p. 1373) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p1374"></a>**[p. 1374]**
 
-![Table 87-9](hazzard8e_ch87_table87-9_p1374.png)
+![Table 87-9](hazzard8e_ch87_table87-9_p1374.webp)
 
 > *Table 87-9 reproduced as a page image (printed p. 1374) — the grid did not extract reliably as text for this fast build.*
 
@@ -928,7 +928,7 @@ must be able to drink adequate amounts of fluid to avoid further constipation an
 
 - In cases where toilet access is not easy (eg, at home with stairs), a more gradual clear-out using higher-dose senna and sorbitol or lactulose is appropriate to limit problems with incontinence.
 
-![Figure 87-6](hazzard8e_ch87_figure87-6.png)
+![Figure 87-6](hazzard8e_ch87_figure87-6.webp)
 
 > *FIGURE 87-6. Treatment algorithm for the management of chronic constipation in the older adults. (Reproduced with permission from Rao SS, Go JT. Update on the management of constipation in the elderly: new treatment options. _Clin Interv Aging_ . 2010;5:163–171.)*
 

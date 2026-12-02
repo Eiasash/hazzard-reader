@@ -35,7 +35,7 @@ Many sociodemographic, medical, neuropsychological, and sensorimotor factors are
 
 Falls are associated with increased age and female gender in community-living older people. The difference in fall rates between men and women has been attributed to more women living alone, being underweight, using more psychotropic medications and having reduced muscle strength. Additionally, older women are also more likely <a id="p634"></a>**[p. 634]** to sustain fall-related fractures due to a higher prevalence of osteoporosis.
 
-![Figure 43-1](hazzard8e_ch43_figure43-1.png)
+![Figure 43-1](hazzard8e_ch43_figure43-1.webp)
 
 > *FIGURE 43-1. Risk factors for falls in older people.*
 
@@ -57,7 +57,7 @@ Both community and institutional studies have demonstrated consistent associatio
 
 **Table 43-1 — Risk factors for falls**
 
-![Table 43-1](hazzard8e_ch43_table43-1_p635.png)
+![Table 43-1](hazzard8e_ch43_table43-1_p635.webp)
 
 > *Table 43-1 reproduced as a page image (printed p. 635).*
 
@@ -91,7 +91,7 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
-![Table 43-2](hazzard8e_ch43_table43-2_p637.png)
+![Table 43-2](hazzard8e_ch43_table43-2_p637.webp)
 
 > *Table 43-2 reproduced as a page image (printed p. 637).*
 
@@ -125,13 +125,13 @@ Most activities of daily life require concurrent motor execution together with a
 
 **Table 43-3 — Examples of effective exercise fall prevention strategies**
 
-![Table 43-3](hazzard8e_ch43_table43-3_p638.png)
+![Table 43-3](hazzard8e_ch43_table43-3_p638.webp)
 
 > *Table 43-3 reproduced as a page image (printed p. 638).*
 
 Exercise as a single intervention in certain high-risk populations, however, may not be an effective fall prevention strategy. Systematic review findings indicate that while exercise interventions are effective among <a id="p639"></a>**[p. 639]** people with Parkinson disease and those with cognitive impairment, they do not reduce fall rates among long-term stroke survivors or older people recently discharged from hospital.
 
-![Figure 43-2](hazzard8e_ch43_figure43-2.png)
+![Figure 43-2](hazzard8e_ch43_figure43-2.webp)
 
 > *FIGURE 43-2. A step mat training intervention. The participant is undertaking a choice stepping reaction time task: one of four arrows on the screen changes color and the participant is asked to step as quickly as possible onto the same location of the pad.*
 
@@ -151,11 +151,11 @@ Current evidence from systematic reviews and mega-trials indicates vitamin D sup
 
 **Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
 
-![Figure 43-3](hazzard8e_ch43_figure43-3.png)
+![Figure 43-3](hazzard8e_ch43_figure43-3.webp)
 
 > *FIGURE 43-3. Contrast sensitivity assessments of edge stimuli (24 separate plates with reducing contrast edges) placed at floor level. In panel A the participant views the edge stimulus through the upper lens of bifocal spectacles. In panel B the participant is forced to view the edge stimulus through the lower lens. Participants are then shown the difference between their upper and lower lens contrast vision. For reference, panel C shows differences between upper and lower lens edge contrast sensitivity scores for 87 regular multifocal glasses wearers.*
 
-![Figure 43-4](hazzard8e_ch43_figure43-4.png)
+![Figure 43-4](hazzard8e_ch43_figure43-4.webp)
 
 > *FIGURE 43-4. Simulated view of a street scene used in counseling to demonstrate how bifocal glasses blur ground level hazards such as pavement misalignments.*
 

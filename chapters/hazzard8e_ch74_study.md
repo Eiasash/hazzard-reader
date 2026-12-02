@@ -121,7 +121,7 @@ Book images cited by past exams. Tap an image to zoom.
 ### Noninvasive stress-test selection — book image
 <a id="p1139"></a>
 
-![Figure 74-5, p1139](hazzard8e_ch74_figure74-5_p1139.png)
+![Figure 74-5, p1139](hazzard8e_ch74_figure74-5_p1139.webp)
 
 [May 2024 Q3](?chapter=bank&q=mcq-a4e3d6ba430e0534aff9d3e6)
 

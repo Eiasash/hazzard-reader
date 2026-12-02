@@ -105,7 +105,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Systemic breast cancer drug toxicities — book image
 <a id="p1404"></a>
 
-![Table 89-4, p1404](hazzard8e_ch89_table89-4_p1404.png)
+![Table 89-4, p1404](hazzard8e_ch89_table89-4_p1404.webp)
 
 [June 2025 Q67](?chapter=bank&q=mcq-6b33c388396f05e09b68141c)
 

@@ -125,11 +125,11 @@ Book images cited by past exams. Tap an image to zoom.
 
 <a id="p743"></a>
 
-![Table 50-2, p743](hazzard8e_ch50_table50-2_p743.png)
+![Table 50-2, p743](hazzard8e_ch50_table50-2_p743.webp)
 
 <a id="p744"></a>
 
-![Table 50-2, p744](hazzard8e_ch50_table50-2_p744.png)
+![Table 50-2, p744](hazzard8e_ch50_table50-2_p744.webp)
 
 [September 2024 Q28](?chapter=bank&q=mcq-e04066f84a3a95a8b9aab699) · [June 2025 Q51](?chapter=bank&q=mcq-0e7c860e8f2e9076d408c9f1)
 

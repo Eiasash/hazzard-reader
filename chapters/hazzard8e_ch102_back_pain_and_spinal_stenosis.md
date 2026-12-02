@@ -112,7 +112,7 @@ Sciatica is usually defined as pain radiating down one leg below the gluteal fol
 
 Lumbar spinal stenosis can be acquired or congenital. Congenital stenosis results from congenitally shortened pedicles and affects patients in their 30s to 50s. Acquired stenosis is more common and typically seen in patients 50 years and older. A good understanding of the normal anatomy of the lumbar spine is necessary to understand how spinal stenosis causes symptoms. The anterior border of the spinal canal is formed by the vertebral body, the disc, and posterior longitudinal ligament. The pedicle, lateral ligamentum flavum, and neural foraminal comprise the lateral border. The posterior border is formed by the facet joints, laminar, and ligamentum flavum. The shape of the spinal canal can be trefoil or oval, with the trefoil having the smallest cross-sectional area. Narrowing of the intraspinal (central) vertebral canal, lateral recess, and/or neural foramina is frequently seen on diagnostic imaging causing compression of the thecal sac and nerve roots. These abnormalities, often caused by spondylosis or degenerative arthritis affecting the spine, have clinical significance only if the typical history of lumbar spinal stenosis is present ( **Table 102-3** ). Spinal stenosis is associated with increased vascular disturbance, neuroinflammation, and electrophysiologic alteration, all of which contribute to the lower extremity pain experienced by patients. In addition to the aforementioned static factors, the degenerative cascade can lead to translational and rotational abnormalities, which contribute to segmental instability and pain. Changes in spinal dynamics with movement explain some of the clinical features of lumbar spinal stenosis. Flexion of the lumbar spine decreases the intraspinal protrusion of the disc, decreases the bulge of the yellow ligaments within the canal, and stretches and decreases the cross-sectional area of nerve roots, resulting in an increase in spinal canal volume in relation to nerve root bulk. Extension of the lumbar spine causes bulging of the disc into the canal, enfolding and protrusion of the yellow ligaments into the spinal canal, and a relaxation and increase of the cross-sectional diameter of nerve roots. Extension of the canal thus produces a decreased volume of the spinal canal in relation to nerve root bulk.
 
-![Table 102-3](hazzard8e_ch102_table102-3_p1632.png)
+![Table 102-3](hazzard8e_ch102_table102-3_p1632.webp)
 
 > *Table 102-3 reproduced as a page image (printed p. 1632) — the grid did not extract reliably as text for this fast build.*
 
@@ -191,15 +191,15 @@ Manual muscle testing of the lower extremity gives much useful information, as s
 
 <a id="p1635"></a>**[p. 1635]**
 
-![Figure 102-1](hazzard8e_ch102_figure102-1.png)
+![Figure 102-1](hazzard8e_ch102_figure102-1.webp)
 
 > *FIGURE 102-1. Range of motion of lumbar spine.*
 
-![Figure 102-2](hazzard8e_ch102_figure102-2.png)
+![Figure 102-2](hazzard8e_ch102_figure102-2.webp)
 
 > *FIGURE 102-2. Resisting abduction of the leg.*
 
-![Figure 102-3](hazzard8e_ch102_figure102-3.png)
+![Figure 102-3](hazzard8e_ch102_figure102-3.webp)
 
 > *FIGURE 102-3. Resisting great toe extensor.*
 
@@ -215,7 +215,7 @@ The interpretation of diagnostic tests in older patients with back pain is a cha
 
 populations is not recommended, plain films of the spine may be appropriate in older adults with back pain. A plain x-ray of the lumbar spine is more helpful in the evaluation of older patients than younger ones, as it may demonstrate a vertebral compression fracture, DISH, or spondylolisthesis.
 
-![Table 102-7](hazzard8e_ch102_table102-7_p1636.png)
+![Table 102-7](hazzard8e_ch102_table102-7_p1636.webp)
 
 > *Table 102-7 reproduced as a page image (printed p. 1636) — the grid did not extract reliably as text for this fast build.*
 

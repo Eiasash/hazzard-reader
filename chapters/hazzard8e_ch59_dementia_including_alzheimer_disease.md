@@ -187,7 +187,7 @@ With the advent of genome-wide association studies (GWASs), a number of new gene
 
 The neuropathologic hallmarks of AD include amyloid plaques, neurofibrillary tangles, and neuritic plaques ( **Figure 59-1** ). The latter are a subset of amyloid plaques that are closely associated with neuronal injury and occur with dystrophic neurites. Cerebral amyloid angiopathy (CAA) frequently co-occurs with amyloid plaques, resulting from deposition of Aβ into cerebral vessels. Sporadic CAA is observed in 80% to 90% of AD patients and may cause lobar intracerebral hemorrhages and microbleeds. Together these processes contribute to loss of neurons and
 
-![Figure 59-1](hazzard8e_ch59_figure59-1.png)
+![Figure 59-1](hazzard8e_ch59_figure59-1.webp)
 
 > *FIGURE 59-1. Small section of the neocortex from a patient with Alzheimer disease showing two classical neuropathologic lesions of the disease. **A.** The modified silver staining shows one dense senile (amyloid) plaque indicated by three arrowheads. The plaque consists of aggregated extracellular deposits of amyloid β-peptide (Aβ) fragments surrounded by silver-positive dystrophic neurites. The arrow indicates a neuron containing neurofibrillary tangles, which appear as dark masses of abnormal filaments occupying most of the cytoplasm. **B.** The image shows higher magnification of two neurons containing neurofibrillary tangles ( _indicated by arrows_ ). (Reproduced with permission from Shahriar Salamat, MD, PhD, University of Wisconsin School of Medicine and Public Health, Department of Pathology and Laboratory Medicine.)*
 
@@ -207,7 +207,7 @@ In 2012, NIA and the Alzheimer’s Association published revised criteria for AD
 
 Aβ is a 39 to 43 amino acid hydrophobic peptide proteolytically released from a much larger precursor, APP. Although APP is the major source of toxic Aβ, it also exerts several important functions in the nervous system, including serving as a cell-surface receptor, growth factor, protease inhibitor, cell–cell interaction molecule, coreceptor/partner in the endocytic/lysosomal network, coagulation inhibitor factor, cell-surface scaffold protein, kinesin-interacting molecule for axonal transport, and transcription factor. The generation of Aβ from APP ( **Figure 59-2** ) requires the sequential recruitment of two enzymatic activities: β-secretase, also called BACE1, and γ-secretase, a multimeric protein
 
-![Figure 59-2](hazzard8e_ch59_figure59-2.png)
+![Figure 59-2](hazzard8e_ch59_figure59-2.webp)
 
 > *FIGURE 59-2. Generation of amyloid β-peptide (Aβ) from amyloid precursor protein (APP). APP is a type 1 membrane protein with a large extracellular domain, a single membrane-spanning domain, and a short cytoplasmic tail. The Aβ region of APP ( _in yellow_ ) includes the first 12 to 14 amino acids of the membrane domain. **(A)** Shows a schematic image of APP on the cell surface of a neuron, whereas **(B)** provides a closer view of APP processing. The initial enzymatic step for the generation of Aβ requires proteolysis of APP at β-site (amino acid 1 of the Aβ region). This event liberates a large N-terminal fragment (sβAPP) that is rapidly secreted into the extracellular milieu and a small C-terminal fragment (β-APP-CTF) of 99 amino acids (also called C99). The removal of sβAPP most likely induces a conformational change that allows subsequent cleavage by γ-secretase. Once generated, the Aβ peptides aggregate in the brain in the form of plaques. Further cleavage of β-APP-CTF at the site *[sic — ε-site, shown in Figure 59-2B]* liberates the signaling active APP intracellular domain (AICD). In addition to the above β/γ pathway, APP can also be cleaved at the α-site (between amino acids 16 and 17 of the Aβ region) precluding the generation of Aβ.*
 
@@ -333,7 +333,7 @@ _(Continued)_
 - Noncontrast head CT
 - MRI
 
-![Table 59-4](hazzard8e_ch59_table59-4_p903.png)
+![Table 59-4](hazzard8e_ch59_table59-4_p903.webp)
 
 **Table 59-4 — Differential diagnosis for Alzheimer disease**
 
@@ -341,7 +341,7 @@ _(Continued)_
 
 <a id="p904"></a>**[p. 904]**
 
-![Figure 59-3](hazzard8e_ch59_figure59-3.png)
+![Figure 59-3](hazzard8e_ch59_figure59-3.webp)
 
 > *FIGURE 59-3. Algorithm for the clinical diagnosis of Alzheimer disease.*
 
@@ -490,19 +490,19 @@ In addition to targeting β-amyloid pathways, novel research is focusing on the 
 
 <a id="p912"></a>**[p. 912]**
 
-![Table 59-7](hazzard8e_ch59_table59-7_p912.png)
+![Table 59-7](hazzard8e_ch59_table59-7_p912.webp)
 
 > *Table 59-7 — FDA-approved medications for the treatment of Alzheimer disease, printed p. 912.*<span id="exam-mcq-dfce84d3a202c484afe8b6bc" data-exam-ids="mcq-dfce84d3a202c484afe8b6bc" data-exam-read-page="912" data-reader-metadata="exam"></span><span id="exam-mcq-987cf6b109f3fe9f8d976b83" data-exam-ids="mcq-987cf6b109f3fe9f8d976b83" data-reader-metadata="exam"></span>
 
 <a id="p913"></a>**[p. 913]**
 
-![Table 59-7](hazzard8e_ch59_table59-7_p913.png)
+![Table 59-7](hazzard8e_ch59_table59-7_p913.webp)
 
 > *Table 59-7 (continued), reproduced as a page image (printed p. 913).*<span id="exam-mcq-f7dd1def9d494cc738077131" data-exam-ids="mcq-f7dd1def9d494cc738077131" data-exam-read-page="913" data-reader-metadata="exam"></span>
 
 <a id="p914"></a>**[p. 914]**
 
-![Table 59-7 (continued)](hazzard8e_ch59_table59-x_p914.png)
+![Table 59-7 (continued)](hazzard8e_ch59_table59-x_p914.webp)
 
 > *Table 59-7 (continued) — FDA-approved medications for the treatment of Alzheimer disease, reproduced as a page image (printed p. 914).*
 
