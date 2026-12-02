@@ -70,7 +70,7 @@ Kidney function is usually assessed by serum creatinine and blood urea nitrogen 
 
 <a id="p1279"></a>**[p. 1279]**
 
-![Figure 83-1](hazzard8e_ch83_figure83-1.png)
+![Figure 83-1](hazzard8e_ch83_figure83-1.webp)
 
 > *FIGURE 83-1. Prognosis of chronic kidney disease (CKD) by glomerular filtration rate (GFR) and albuminuria category. (Reproduced with permission from Kidney Disease: Improving Global Outcomes (KDIGO) Diabetes Work Group. KDIGO 2020 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. _Kidney Int._ 2020;98[4S]:S1–S115.)*
 
@@ -130,13 +130,13 @@ Etiologies of AKI can be categorized into prerenal, postrenal (obstructive), and
 
 <a id="p1281"></a>**[p. 1281]**
 
-![Table 83-1](hazzard8e_ch83_table83-1_p1281.png)
+![Table 83-1](hazzard8e_ch83_table83-1_p1281.webp)
 
 > *Table 83-1 reproduced as a page image (printed p. 1281) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p1282"></a>**[p. 1282]**
 
-![Table 83-1 continued](hazzard8e_ch83_table83-1_p1282.png)
+![Table 83-1 continued](hazzard8e_ch83_table83-1_p1282.webp)
 
 > *Table 83-1 (continued) reproduced as a page image (printed p. 1282) — the grid did not extract reliably as text for this fast build.*
 
@@ -182,7 +182,7 @@ Some GN conditions have a second peak in the geriatric population such as small-
 
 <a id="p1284"></a>**[p. 1284]**
 
-![Table 83-2](hazzard8e_ch83_table83-2_p1284.png)
+![Table 83-2](hazzard8e_ch83_table83-2_p1284.webp)
 
 > *Table 83-2 reproduced as a page image (printed p. 1284) — the grid did not extract reliably as text for this fast build.*
 
@@ -352,7 +352,7 @@ Atherosclerosis accounts for almost 90% of cases in the geriatric population, wi
 
 <a id="p1288"></a>**[p. 1288]**
 
-![Table 83-3](hazzard8e_ch83_table83-3_p1288.png)
+![Table 83-3](hazzard8e_ch83_table83-3_p1288.webp)
 
 > *Table 83-3 reproduced as a page image (printed p. 1288) — the grid did not extract reliably as text for this fast build.*
 
@@ -434,7 +434,7 @@ The Kidney Disease: Improving Global Outcomes (K/DIGO) guidelines recommend that
 
 Since liberalizing access to dialysis and kidney transplantation, there has been a steady shift for this population
 
-![Figure 83-2](hazzard8e_ch83_figure83-2.png)
+![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
 
 > *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_ . National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
 
@@ -468,7 +468,7 @@ Hemodialysis removes excess fluids and solutes from the blood in order to mainta
 
 <a id="p1292"></a>**[p. 1292]**
 
-![Figure 83-3](hazzard8e_ch83_figure83-3.png)
+![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
 
 > *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_ . 2011;6[7]:1651–1662.)*
 
@@ -498,7 +498,7 @@ The degree to which comorbidity influences graft and patient outcomes is signifi
 
 One of the options for older patients with ESKD would be to have a trial of hemodialysis to assess the extent to which the treatment is consistent with the life goals of the patient. The approach of a time-limited trial is reasonable when the patient, family, or physician is unsure about the prognosis or the impact that dialysis will have upon the patient’s quality of life. If a trial of dialysis is to be conducted, it is important to predetermine a time period (usually 4–6 weeks) and to inform all the members of the dialysis team. Such measures will ease the appropriate withdrawal from dialysis and may also help to resolve conflicts when a consensus cannot be reached for the best approach to managing an older patient with ESKD.
 
-![Figure 83-4](hazzard8e_ch83_figure83-4.png)
+![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
 
 > *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_ . National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
 
@@ -564,7 +564,7 @@ Kidney failure is associated with a decrease in life expectancy for all age grou
 
 There have been increasingly successful attempts to develop and test predictive survival models for outcomes of older patients with ESKD that could be used for shared decision-making. As one example, residing in a nursing home conveys a high risk of death in the first year of dialysis. As shown in **Figure 83-5** , 87% of nursing home residents died or experienced decreased functional status within 1 year of starting hemodialysis. In addition to place of residence, clinicians can use functional status, other chronic health conditions, and frailty to improve their estimate of prognosis. Integrated prognostic models can provide additional precision by taking into account laboratory values, comorbidities, changes in clinical factors over time, functional status, frailty, quality of life, and either the patient’s or clinician’s prediction of survival. The “surprise question”—Would you be surprised if your patient died within the next 6 months?—is a strong indicator of mortality, and when combined with serum albumin, age, and two comorbid factors (dementia and peripheral vascular disease) results in an instrument with clinically adequate sensitivity and specificity. The application of prediction tools will help to overcome practitioner uncertainty about prognosis and increase the likelihood of meaningful dialogues between clinicians, older patients, and their families. However, there remains a critical gap among the existing predictive instruments since they uniformly assess only survival. Other issues such as quality of life, functional status, and independence are critical factors for older patients when deciding whether to proceed with RRT.
 
-![Figure 83-5](hazzard8e_ch83_figure83-5.png)
+![Figure 83-5](hazzard8e_ch83_figure83-5.webp)
 
 > *FIGURE 83-5. Change in functional status after initiation of dialysis. (Reproduced with permission from Kurella Tamura M, Covinsky KE, et al. Functional status of elderly adults before and after initiation of dialysis. _N Engl J Med_ . 2009;361[16]:1539–1547.)*
 

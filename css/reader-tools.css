@@ -259,9 +259,9 @@ body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearan
 
 body.nav-page-open,body.flashcards-open{overflow:hidden}
 #panel[open][data-primary=true] .settings-controls{display:flex;flex-direction:column;align-items:stretch;gap:7px}
-#panel[open][data-primary=true] #sizeChoices{display:flex;gap:4px}
-#panel[open][data-primary=true] #sizeChoices button{width:auto;flex:1}
-#panel[open][data-primary=true] #toggleTheme{display:flex;width:auto;justify-content:center;gap:6px;align-items:center}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices){display:flex;gap:4px}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button{width:auto;flex:1}
+#panel[open][data-primary=true] #themeChoices [data-theme-choice="system"]{flex:1.6}
 .settings-label{font:600 var(--type-label)/1.3 var(--ui)}
 
 /* Keep scroll extents stable while the bars disappear. Otherwise a short

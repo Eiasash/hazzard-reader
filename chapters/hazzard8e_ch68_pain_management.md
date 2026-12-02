@@ -38,7 +38,7 @@ High-impact chronic pain is defined as chronic pain that limits life or work act
 
 <a id="p1056"></a>**[p. 1056]**
 
-![Table 68-1](hazzard8e_ch68_table68-1_p1056.png)
+![Table 68-1](hazzard8e_ch68_table68-1_p1056.webp)
 
 > *Table 68-1 — Complexities of pain and aging (printed p. 1056).*
 
@@ -48,7 +48,7 @@ prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥8
 
 In a normal response to tissue injury with a noxious stimulus, the body will respond by activating immune cells, such as macrophages, leukocytes, and mast cells, that release proinflammatory mediators. These proinflammatory mediators include bradykinin, histamine, tumor necrosis factor, interleukin-1β, and interleukin-6, all of which promote the release of substance P and calcitonin gene-related peptide from nerve endings to ultimately activate spinal pathways that cause pain. These pain signals occur in response to the initial inflammation to help “teach” a person to avoid further injuring the damaged tissue during the healing process. In acute pain, healing occurs over the ensuing days to weeks, leading to resolution of inflammation and pain signals in the body. Contrarily, in patients with chronic pain, the nervous system will continue to send signals for pain even after the initial injury has subsided. The pathophysiology of chronic pain revolves around this concept of central plasticity of the brain (“neuroplasticity”) in which neural connections are rewired and sensitivity to stimuli changes in response to an initial injury.
 
-![Table 68-2](hazzard8e_ch68_table68-2_p1056.png)
+![Table 68-2](hazzard8e_ch68_table68-2_p1056.webp)
 
 > *Table 68-2 — Updated chronic pain classifications (printed p. 1056).*
 
@@ -74,7 +74,7 @@ Age-related changes in the nervous system may alter pain perception. A decrease 
 
 Chronic pain requires a multidimensional approach to treatment that incorporates the biological, psychological, and social factors that modulate a person’s pain. The biopsychosocial model (BPS) of chronic (persistent) pain describes the intricate interplay between these factors. The original BPS model has since been adapted for older adults ( **Figure 68-1** ). A number of biological factors are associated with chronic pain in older adults, including age (usually described as ≥ 65 years of age), sex, multiple coexisting chronic medical conditions, genetic factors, common
 
-![Figure 68-1](hazzard8e_ch68_figure68-1.png)
+![Figure 68-1](hazzard8e_ch68_figure68-1.webp)
 
 > *FIGURE 68-1. Biopsychosocial model of pain for older adults. (Reproduced with permission from Miaskowski C, Blyth F, Nicosia F, et al. A biopsychosocial model of chronic pain for older adults. _Pain Med_ . 2020;21[9]:1793–1805.)*
 
@@ -106,7 +106,7 @@ Age-related organ dysfunction poses significant challenges for nonopioid and opi
 
 <a id="p1059"></a>**[p. 1059]**
 
-![Table 68-3](hazzard8e_ch68_table68-3_p1059.png)
+![Table 68-3](hazzard8e_ch68_table68-3_p1059.webp)
 
 > *Table 68-3 reproduced as a page image (printed p. 1059) — the grid did not extract reliably as text for this fast build.*
 
@@ -116,7 +116,7 @@ In addition, alterations in hepatic and renal function in older adults can affec
 
 Lastly, changes in the pulmonary systems such as decreased elasticity of the lung and increased chest wall
 
-![Table 68-4](hazzard8e_ch68_table68-4_p1059.png)
+![Table 68-4](hazzard8e_ch68_table68-4_p1059.webp)
 
 > *Table 68-4 — Multidimensional pain scales for pain measurement (printed p. 1059).*
 
@@ -124,7 +124,7 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 
 <a id="p1060"></a>**[p. 1060]**
 
-![Table 68-5](hazzard8e_ch68_table68-5_p1060.png)
+![Table 68-5](hazzard8e_ch68_table68-5_p1060.webp)
 
 > *Table 68-5 — Physiological changes associated with aging (printed p. 1060).*
 
@@ -146,7 +146,7 @@ Despite the number of different opioid medications, they generally possess simil
 
 <a id="p1061"></a>**[p. 1061]**
 
-![Table 68-6](hazzard8e_ch68_table68-6_p1061.png)
+![Table 68-6](hazzard8e_ch68_table68-6_p1061.webp)
 
 > *Table 68-6 reproduced as a page image (printed p. 1061) — the grid did not extract reliably as text for this fast build.*
 
@@ -182,13 +182,13 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 <a id="p1063"></a>**[p. 1063]**
 
-![Table 68-7](hazzard8e_ch68_table68-7_p1063.png)
+![Table 68-7](hazzard8e_ch68_table68-7_p1063.webp)
 
 > *Table 68-7 reproduced as a page image (printed p. 1063) — the grid did not extract reliably as text for this fast build.*
 
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
 
-![Table 68-8](hazzard8e_ch68_table68-8_p1063.png)
+![Table 68-8](hazzard8e_ch68_table68-8_p1063.webp)
 
 > Current practice (not the book): Table 68-8 prints “contraindicated in those with renal impairment” for gabapentinoids. US gabapentin and pregabalin labels instead specify dose adjustment by creatinine clearance, with separate dialysis instructions. [Gabapentin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3) · [Pregabalin prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf).
 
@@ -196,7 +196,7 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 <a id="p1064"></a>**[p. 1064]**
 
-![Table 68-8](hazzard8e_ch68_table68-8_p1064.png)
+![Table 68-8](hazzard8e_ch68_table68-8_p1064.webp)
 
 > *Table 68-8 reproduced as a page image (printed p. 1064) — the grid did not extract reliably as text for this fast build.*
 

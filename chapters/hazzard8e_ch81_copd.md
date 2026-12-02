@@ -56,7 +56,7 @@ Healthy aging is associated with structural and functional changes in the lungs 
 
 <a id="p1238"></a>**[p. 1238]**
 
-![Table 81-1](hazzard8e_ch81_table81-1_p1238.png)
+![Table 81-1](hazzard8e_ch81_table81-1_p1238.webp)
 
 **Table 81-1 — Respiratory impairments of the aging lung and COPD**
 
@@ -93,7 +93,7 @@ The pathogenesis of COPD is incompletely understood, especially in the context o
 
 Most of these studies addressed the early, initiating phases of COPD development. However, COPD develops over decades despite smoking cessation, thought to be due to “progression” and “consolidation” phases of disease in genetically susceptible hosts. **Table 81-2** summarizes current understanding of COPD pathogenesis, in which, in addition to the three key mechanisms noted above, accelerated aging, aberrant immune responses, dysregulated tissue repair, and chronic viral infection have emerging
 
-![Table 81-2](hazzard8e_ch81_table81-2_p1239.png)
+![Table 81-2](hazzard8e_ch81_table81-2_p1239.webp)
 
 > *Table 81-2 reproduced as a page image (printed p. 1239) — the grid did not extract reliably as text for this fast build.*
 
@@ -110,7 +110,7 @@ Recent reports have identified innate immune molecules to be key regulators of a
 
 Age-related loss of endogenous, protective immune molecules such as macrophage migration inhibitory factor (MIF) has recently been identified as a mechanism of emphysema in smokers and corroborated in mouse models. MIF exerts pleiotropic protective effects by modulating cellular senescence molecules, antioxidants (such as NRF-2), apoptosis, and key growth factors (such as VEGF). The loss of trophic factors (such as VEGF and Wnt signaling) found in lung samples from COPD patients are thought to lead to alveolar destruction and, potentially, the disappearance of the terminal airways in COPD. In addition to enhanced tissue destruction,
 
-![Figure 81-1](hazzard8e_ch81_figure81-1.png)
+![Figure 81-1](hazzard8e_ch81_figure81-1.webp)
 
 > *FIGURE 81-1. Cellular processes determining chronic bronchitis and emphysema.*
 
@@ -142,7 +142,7 @@ Accordingly, the impairments imposed by advancing age and COPD (see **Tables 81-
 
 <a id="p1242"></a>**[p. 1242]**
 
-![Table 81-3](hazzard8e_ch81_table81-3_p1242.png)
+![Table 81-3](hazzard8e_ch81_table81-3_p1242.webp)
 
 **Table 81-3 — Cardiovascular and musculoskeletal impairments of the aging person and COPD**
 
@@ -200,7 +200,7 @@ FEV1/FVC. The ATS/ERS approach currently defines the LLN as the fifth percentile
 
 <a id="p1244"></a>**[p. 1244]**
 
-![Table 81-5](hazzard8e_ch81_table81-5_p1244.png)
+![Table 81-5](hazzard8e_ch81_table81-5_p1244.webp)
 
 **Table 81-5 — Spirometric criteria for establishing and staging chronic airflow obstruction**
 
@@ -218,7 +218,7 @@ Given the limitations of spirometry alone in establishing the diagnosis of COPD,
 
 <a id="p1245"></a>**[p. 1245]**
 
-![Table 81-6](hazzard8e_ch81_table81-6_p1245.png)
+![Table 81-6](hazzard8e_ch81_table81-6_p1245.webp)
 
 **Table 81-6 — Respiratory impairments that are commonly evaluated to establish a diagnosis of COPD**
 
@@ -234,7 +234,7 @@ Because of shared risk factors (eg, tobacco smoke) and sequelae of progressive c
 
 <a id="p1246"></a>**[p. 1246]**
 
-![Table 81-7](hazzard8e_ch81_table81-7_p1246.png)
+![Table 81-7](hazzard8e_ch81_table81-7_p1246.webp)
 
 **Table 81-7 — COPD clinical subgroups (phenotypes)**
 
@@ -285,7 +285,7 @@ The goals of care for stable COPD are to relieve and minimize symptoms, optimize
 
 **Treatment options** Medication regimens should consider the patient’s skills/abilities, peak inspiratory flow (PIF) rate, the questions in **Table 81-9** , and the algorithm in **Figure 81-2** . Prioritization is given to once-daily administration, self-contained inhaler devices, educating the patient/caregiver on medication administration, and ensuring the patient has adequate PIF rate to entrain the medication. **Table 81-10** summarizes currently available medications, emphasizing benefits, side effects, and complexity. In stable COPD, pharmacologic therapy should follow a stepwise approach that for some patients may lead <a id="p1248"></a>**[p. 1248]** to use of triple-inhaler maintenance therapy, including two classes of long-acting inhaled bronchodilators (β2-selective adrenergic agonist and anticholinergic) and an inhaled corticosteroid, as well as prn use of a rescue inhaler (short-acting β2-agonist). Additional options include roflumilast, macrolides, vibratory positive expiratory pressure (PEP) devices, and mucolytics. Some individuals may also benefit from biologic monoclonal antibody therapies. A stepwise treatment approach to pharmacotherapy used commonly for those with confirmed airflow obstruction, based on symptom severity and disease exacerbations, is provided in the GOLD Report (see Further Reading).
 
-![Figure 81-2](hazzard8e_ch81_figure81-2.png)
+![Figure 81-2](hazzard8e_ch81_figure81-2.webp)
 
 > *FIGURE 81-2. Algorithm for inhaler selection. DPI, dry powder inhaler; EXIT-25, a 25-item cognitive test (executive interview) that evaluates executive function (the higher the score, the worse the cognitive impairment); MMSE, Mini-Mental Status Examination (the lower the score, the worse the cognitive impairment); PIF, peak inspiratory flow; pMDI, pressurized metered-dose inhaler; SMI, soft-mist inhaler.*
 
@@ -297,19 +297,19 @@ The anticholinergic ipratropium is a short-acting inhaled bronchodilator, with l
 
 <a id="p1249"></a>**[p. 1249]**
 
-![Table 81-10](hazzard8e_ch81_table81-10_p1249.png)
+![Table 81-10](hazzard8e_ch81_table81-10_p1249.webp)
 
 > *Table 81-10 reproduced as a page image (printed p. 1249) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p1250"></a>**[p. 1250]**
 
-![Table 81-10](hazzard8e_ch81_table81-10_p1250.png)
+![Table 81-10](hazzard8e_ch81_table81-10_p1250.webp)
 
 > *Table 81-10 reproduced as a page image (printed p. 1250) — the grid did not extract reliably as text for this fast build.*
 
 <a id="p1251"></a>**[p. 1251]**
 
-![Table 81-10](hazzard8e_ch81_table81-10_p1251.png)
+![Table 81-10](hazzard8e_ch81_table81-10_p1251.webp)
 
 > *Table 81-10 reproduced as a page image (printed p. 1251) — the grid did not extract reliably as text for this fast build.*
 
@@ -317,7 +317,7 @@ The anticholinergic ipratropium is a short-acting inhaled bronchodilator, with l
 
 <span id="exam-p1252-mcq-d70f2a703a025f91d3f9a0c2" data-exam-ids="mcq-d70f2a703a025f91d3f9a0c2" data-exam-read-page="1252" data-reader-metadata="exam"></span>
 
-![Table 81-10](hazzard8e_ch81_table81-10_p1252.png)
+![Table 81-10](hazzard8e_ch81_table81-10_p1252.webp)
 
 > *Table 81-10 reproduced as a page image (printed p. 1252) — the grid did not extract reliably as text for this fast build.*
 
@@ -547,7 +547,7 @@ Inhaled BD, inhaled and systemic corticosteroids (where appropriate), and other 
 
 <a id="p1263"></a>**[p. 1263]**
 
-![Table 81-14](hazzard8e_ch81_table81-14_p1263.png)
+![Table 81-14](hazzard8e_ch81_table81-14_p1263.webp)
 
 **Table 81-14 — Symptom burden and management in advanced COPD**
 

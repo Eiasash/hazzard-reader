@@ -38,11 +38,11 @@ Thyroid hormone levels are tightly regulated by TSH through a classic endocrine 
 
 <a id="p1546"></a>**[p. 1546]**
 
-![Figure 98-1](hazzard8e_ch98_figure98-1.png)
+![Figure 98-1](hazzard8e_ch98_figure98-1.webp)
 
 > *FIGURE 98-1. Structures of T4 and the enzymatic pathways for deiodination of T4 to its major active metabolite, T3, and to reverse T3 in peripheral tissues.*
 
-![Figure 98-2](hazzard8e_ch98_figure98-2.png)
+![Figure 98-2](hazzard8e_ch98_figure98-2.webp)
 
 > *FIGURE 98-2. Feedback regulation for control of thyroid function that involves the hypothalamus-pituitary-thyroid axis. Arrows represent positive feedback; dashed lines denote the inhibitory feedback of T4 and T3 on pituitary thyroid-stimulating hormone (TSH) and hypothalamic thyrotropin-releasing hormone (TRH) secretion.*
 
@@ -99,7 +99,7 @@ In the setting of severe, nonthyroidal illness, alterations in thyroid function 
 
 When thyroid dysfunction is suspected clinically, the first step is to measure a TSH level. A low TSH is consistent with pituitary efforts to slow thyroid hormone production, as in hyperthyroidism, and a high TSH is consistent with pituitary efforts to stimulate thyroid hormone production, as in hypothyroidism ( **Figure 98-3** ). Further discrimination, based on measurement of free T4 levels, can be made to distinguish between what have been termed “subclinical” (normal free T4) and “overt” (abnormal free T4) dysfunction. These unfortunate historical terms frequently cause confusion, since they suggest a role for symptoms in the assignment of thyroid status when, in fact, the distinction is made solely on the basis of thyroid function testing.
 
-![Figure 98-3](hazzard8e_ch98_figure98-3.png)
+![Figure 98-3](hazzard8e_ch98_figure98-3.webp)
 
 > *FIGURE 98-3. Classification of thyroid dysfunction based on thyroid-stimulating hormone (TSH) and free thyroxine (free T4) testing.*
 
@@ -117,7 +117,7 @@ Overt hyperthyroidism is defined as a low TSH with elevated free T4 or T3. The p
 - *Gastrointestinal*: decreased appetite, weight loss, nausea, constipation
 - *Musculoskeletal*: proximal muscle weakness, muscle atrophy
 
-![Table 98-3](hazzard8e_ch98_table98-3_p1549.png)
+![Table 98-3](hazzard8e_ch98_table98-3_p1549.webp)
 
 > *Table 98-3. Comparison of clinical features of hyperthyroidism in older versus young patients.*
 
@@ -167,7 +167,7 @@ Overt hyperthyroidism [sic - hypothyroidism] is defined as a high TSH with low f
 - *Musculoskeletal*: myopathy, arthritis/arthralgia
 - *Cardiovascular*: bradycardia, pericardial effusion, congestive heart failure
 
-![Table 98-5](hazzard8e_ch98_table98-5_p1551.png)
+![Table 98-5](hazzard8e_ch98_table98-5_p1551.webp)
 
 > *Table 98-5. Comparison of clinical features of overt hypothyroidism in older versus young patients.*
 
@@ -226,7 +226,7 @@ Because the adverse effects of overt hyperthyroidism and hypothyroidism are reve
 
 <a id="p1554"></a>**[p. 1554]**
 
-![Figure 98-4](hazzard8e_ch98_figure98-4.png)
+![Figure 98-4](hazzard8e_ch98_figure98-4.webp)
 
 > *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_ . 2019;322[2]:153–160.)*
 
@@ -252,11 +252,11 @@ The evaluation of a thyroid nodule does not differ by age. The main consideratio
 
 <span id="ch98-fna-pattern" data-reader-metadata="exam"></span>All other patients meeting the criteria in **Table 98-8** should undergo fine-needle aspiration (FNA) with ultrasound guidance, which improves the accuracy. For multinodular goiters, any nodule that meets criteria for aspiration should undergo FNA. Categories of FNA results are summarized in **Figure 98-5**. Nodules with either atypia of undetermined significance or follicular lesions of undetermined significance should have additional analysis of aspirates using molecular analysis, using either an mRNA classifier system or mutational analysis. Nodules determined to be benign should have ultrasound follow-up, and those at high risk of malignancy should be removed surgically, usually a total thyroidectomy.
 
-![Table 98-8](hazzard8e_ch98_table98-8_p1555.png)
+![Table 98-8](hazzard8e_ch98_table98-8_p1555.webp)
 
 > *Table 98-8. Fine-needle aspiration (FNA) of a thyroid nodule.*
 
-![Figure 98-5](hazzard8e_ch98_figure98-5.png)
+![Figure 98-5](hazzard8e_ch98_figure98-5.webp)
 
 > *FIGURE 98-5. Algorithm for management of patients presenting with nodular thyroid disease, based on results of fine-needle aspiration (FNA).*
 

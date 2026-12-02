@@ -80,7 +80,7 @@ Noncardiac causes of syncope are listed in **Table 45-1** . Below, we discuss so
 
 OH can be caused by volume depletion, medications, adrenal insufficiency, and/or autonomic failure. Paradoxically, older patients with hypertension are more prone to OH due to the combination of age and hypertension-related impairments in blood pressure regulatory mechanisms.
 
-![Table 45-1](hazzard8e_ch45_table45-1_p667.png)
+![Table 45-1](hazzard8e_ch45_table45-1_p667.webp)
 
 > *TABLE 45-1. Cardiac and noncardiac causes of syncope.*
 
@@ -212,7 +212,7 @@ A focused physical examination is an essential component of the work up. Orthost
 
 In addition to the history and physical examination, clinicians should also perform certain provocative tests, such as the Dix-Hallpike maneuver ( **Figure 45-1** ), which establishes the diagnosis of BPPV. In this test, the patient is asked to sit on an examination table with the head rotated 45 degrees to one side. The patient is then asked to fix his/her vision upon the examiner’s forehead. The examiner, while holding the patient’s head firmly in the same position, moves the patient from a seated to a supine position with the head hanging below the edge of the table. If the ipsilateral ear is affected, then this maneuver will result in vertigo and nystagmus. If present, the direction, latency, duration of nystagmus, and duration of vertigo should be noted. The diagnostic criteria for BPPV are (1) vertigo accompanied by a rotatory nystagmus; (2) a latency of 1 to 5 seconds between the completion of the maneuver and the onset of vertigo and nystagmus; (3) paroxysmal nature <a id="p674"></a>**[p. 674]** of the vertigo and nystagmus (lasting for 10–20 seconds); and (4) fatigability, that is, a decrease in the intensity of the vertigo and nystagmus with repeated testing.
 
-![Figure 45-1](hazzard8e_ch45_figure45-1.png)
+![Figure 45-1](hazzard8e_ch45_figure45-1.webp)
 
 > *FIGURE 45-1. The Dix-Hallpike maneuver. (Reproduced with permission from Furman JM, Cass SP. Benign paroxysmal positional vertigo. _N Engl J Med_ . 1999;341(21):1590–1596.)*
 
@@ -270,7 +270,7 @@ Vestibular rehabilitation has been shown to improve symptoms, postural instabili
 
 Surgery is reserved for a small group of patients who fail pharmacologic or vestibular rehabilitation, or who have cerebellopontine angle tumors. Patients with uncontrolled Meniere disease can have a transmastoid labyrinthectomy, partial vestibular neurectomy, or endolymphatic sac decompression. Very rarely, patients with BPPV who do not respond to repeated canalith repositioning procedures may benefit from disabling of the semicircular canal either by singular neurectomy or by occluding the posterior semicircular canal.
 
-![Figure 45-2](hazzard8e_ch45_figure45-2.png)
+![Figure 45-2](hazzard8e_ch45_figure45-2.webp)
 
 > *FIGURE 45-2. The Epley Canalith repositioning procedure. (Reproduced with permission from Furman JM, Cass SP. Benign paroxysmal positional vertigo. _N Engl J Med._ 1999;341(21):1590–1596.)*
 

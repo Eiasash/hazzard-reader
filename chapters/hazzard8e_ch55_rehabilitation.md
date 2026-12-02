@@ -40,7 +40,7 @@ A major criticism of these early disablement models was that these presented the
 
 In 2001, the WHO released the _International Classification of Functioning, Disability, and Health_ (ICF) ( **Figure 55-2** ), which attempted to incorporate, from a biological, personal, and social perspective, a biopsychosocial view of health. The ICF characterizes decreases in function as the consequence of a dynamic interaction between various health conditions and contextual factors. Health conditions are described as diseases, disorders, injuries, or aging. Contextual factors are divided into two categories: environmental factors and personal factors. Environmental factors include the physical, social, and attitudinal environment in which people live. These might include individual environment like furniture placement in the home or societal environment like policies regarding access to buildings. Personal factors are characteristics of the individual, which are not part of the health condition or illness. These might include gender, fitness, or coping styles. Listed across the center of the model are the three domains of human function: body functions and structures, activities, and participation. Body functions and structures are the physiologic functions and the anatomic parts of the body. The execution of a task or action by a person is an activity, while participation is the application to a real-life activity. For each of these three domains of human function, there are several levels on which the function can be experienced. These include functioning at the level of the body or body parts and the level of the whole person and the whole person in their environment. Disability is defined as any decline at any of these levels.
 
-![Figure 55-1](hazzard8e_ch55_figure55-1.png)
+![Figure 55-1](hazzard8e_ch55_figure55-1.webp)
 
 > *FIGURE 55-1. Schematic of the Nagi disablement model with definitions. The first disablement model was described by Nagi in the early 1960s. The initial disablement model focused on a linear progression to disability and has been replaced over time with new models such as the International Classification of Functioning, Disability, and Health (ICF). Importantly, the Nagi model was the first attempt to describe the process of disability.*
 
@@ -48,11 +48,11 @@ Using the ICF model, we could describe an older woman, who has a history of oste
 
 It is believed by many that the ICF framework has the potential to provide a standard disablement language, which could facilitate dialogue across disciplines. The ICF model attempts to reflect the interactions between different components of health and avoids the linear view of previous models. This framework also looks beyond disease and mortality to focus on how people live with their disabling conditions.
 
-![Figure 55-2](hazzard8e_ch55_figure55-2.png)
+![Figure 55-2](hazzard8e_ch55_figure55-2.webp)
 
 > *FIGURE 55-2. International Classification of Functioning, Disability, and Health (ICF). The latest version of the ICF focuses on the interaction between various factors and the impact these factors have on health and functioning. Prior models focused on disability and portrayed the path to disability as a linear process. This model attempts to incorporate, from a biological, personal, and social perspective, a biopsychosocial view of health. (Reproduced with permission from World Health Organization. _Towards a Common Language for Functioning, Disability and Health._ Geneva, Switzerland: ICF; 2002.)*
 
-![Figure 55-3](hazzard8e_ch55_figure55-3.png)
+![Figure 55-3](hazzard8e_ch55_figure55-3.webp)
 
 > *FIGURE 55-3. Using the ICF model to describe patient function. This figure demonstrates how a patient’s problems might be placed in the ICF model with the goal of generating hypotheses about the best treatment options. In the case of this patient with osteoarthritis and new hip fracture, the ICF model illustrates how addressing where the patient will live after discharge and how to keep the patient active in the community are as important as improving the patient’s strength and walking ability. Understanding the relationships between the different components and addressing them is the key to successful rehabilitation. (Data from WHO ICF model.)*
 
@@ -156,7 +156,7 @@ Key members of this interdisciplinary team are the patient and the family. Indee
 
 A variety of interventions are available to treat physical impairments and disability. The selection of intervention strategy is determined by the results of the assessment. All interventions should either directly or indirectly lead to an improvement in activity and/or participation. Major categories of interventions include (1) exercise/physical <a id="p823"></a>**[p. 823]** activity; (2) modalities including thermal agents and electrotherapy; (3) adaptive aids such as walkers, canes, and devices to improve ADLs; and (4) orthotics (splints and braces) and prosthetics (artificial limbs).
 
-![Table 55-4](hazzard8e_ch55_table55-4_p823.png)
+![Table 55-4](hazzard8e_ch55_table55-4_p823.webp)
 
 > *Table 55-4 — Rehabilitation team members, typical roles, and methods used for evaluation and treatment. Reproduced as a page image (printed p. 823).*
 
@@ -255,7 +255,7 @@ Prescribing a wheelchair for use is an important decision, and the advantages an
 
 **Table 55-5** illustrates some of the commonly prescribed types of canes, walkers, and power chairs and describes some of the benefits and drawbacks of using the different mobility aids as well as clinical situations in which the device might be useful.
 
-![Table 55-5](hazzard8e_ch55_table55-5_p828.png)
+![Table 55-5](hazzard8e_ch55_table55-5_p828.webp)
 
 > *Table 55-5 — Key features and clinical situations where ambulatory devices might be beneficial. Reproduced as a page image (printed p. 828).*
 

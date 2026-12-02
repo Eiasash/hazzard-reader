@@ -37,7 +37,7 @@ with comorbidities such as depression, pain, and nocturia. The changes in sleepi
 
 Many experts believe that the age-related changes in sleep are due to a decreased ability to sleep rather than a decreased need to sleep. There is growing evidence that short and disturbed sleep are associated with poor cognitive and health outcomes. When older poor sleepers and good sleepers are compared, poor sleepers have worse health-related quality of life, increased medication use, and greater health care utilization. Having longer time awake after sleep onset has been associated with greater cognitive decline among older adults. One of the most active areas of research over the past several years has been in the potential relationship between sleep and dementia, particularly Alzheimer disease (AD). Sleep appears to be important in the clearance of beta-amyloid (Aβ) protein, the build-up of which is implicated in the pathogenesis of AD. Basic animal models have shown that Aβ is cleared through the glymphatic system during sleep. Excessive daytime sleepiness and napping have been associated with Aβ in the cerebral spinal fluid as well as being associated with the development of Aβ positivity on longitudinal assessments. There is also evidence that experimentally induced acute sleep deprivation can induce Aβ accumulation in healthy adults. It is hypothesized that sleep disruption with aging may lead to a decline in cognitive functioning because of the accumulation and deposition of these pathologic proteins. However, since these abnormal proteins may impact brain systems involved in sleep-wake homeostasis, excessive sleepiness and poor sleep may be an early symptom of a neurodegenerative condition. It would be reasonable to posit that there may be a bidirectional relationship between sleep symptoms and neurodegenerative diseases.
 
-![Figure 44-1](hazzard8e_ch44_figure44-1.png)
+![Figure 44-1](hazzard8e_ch44_figure44-1.webp)
 
 > *FIGURE 44-1. Change in sleep stages with age. Time spent in wake after sleep onset (WASO) increases significantly while time spent in slow wave sleep (SWS) decreases with age. REM, rapid eye movement. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_ . 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
 
@@ -49,7 +49,7 @@ Many of the illnesses associated with aging can disrupt sleep, which may inhibit
 
 Sleep-disordered breathing (SDB) is characterized by disturbed respiration during sleep arising from repetitive events of complete (ie, apnea) or partial (ie, hypopnea) cessation of airflow lasting at least 10 seconds. This is classified as obstructive sleep apnea (OSA) when the events are due to an obstructed airway, which is determined by the persistence of respiratory effort. On the other hand, if there is concomitant cessation of breathing effort, the disorder is classified as central sleep apnea (CSA) because there is a momentary defect in the central control of breathing <a id="p645"></a>**[p. 645]** ( **Figure 44-2** ).
 
-![Figure 44-2](hazzard8e_ch44_figure44-2.png)
+![Figure 44-2](hazzard8e_ch44_figure44-2.webp)
 
 > *FIGURE 44-2. Obstructive versus central sleep apnea. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_ . 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
 
@@ -57,7 +57,7 @@ OSA is by far the most common sleep-related breathing disorder; however, there i
 
 The consequences of respiratory events during sleep include arousals from sleep, intrathoracic pressure swings, and cyclical drops in the blood oxygen level. This ultimately leads to sleep fragmentation and nocturnal hypoxemia, which may lead to significant health consequences.
 
-![Figure 44-3](hazzard8e_ch44_figure44-3.png)
+![Figure 44-3](hazzard8e_ch44_figure44-3.webp)
 
 > *FIGURE 44-3. This figure represents central sleep apnea with a Cheyne-Stokes breathing pattern. During the periods of apnea there is no chest or abdominal effort. (Reproduced with permission from Javaheri S, Randernath WJ. Opioid-induced central sleep apnea: mechanisms and therapies. _Sleep Med Clin_ . 2014;9[1]:49–56.)*
 
@@ -65,7 +65,7 @@ The consequences of respiratory events during sleep include arousals from sleep,
 
 Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates of the prevalence of OSA have <a id="p646"></a>**[p. 646]** varied widely and are dependent on the populations studied.
 
-![Table 44-1](hazzard8e_ch44_table44-1_p646.png)
+![Table 44-1](hazzard8e_ch44_table44-1_p646.webp)
 
 > *Table 44-1 reproduced as a page image (printed p. 646) — the grid did not extract reliably as text for this fast build.*
 
@@ -79,7 +79,7 @@ There are three types of SDB events: central, obstructive, and mixed. Central ev
 
 The most significant immediate consequence of OSA is excessive daytime sleepiness and the risk of motor vehicle accidents. Significant epidemiologic associations of OSA with adverse cardiovascular and metabolic consequences have been reported.
 
-![Figure 44-4](hazzard8e_ch44_figure44-4.png)
+![Figure 44-4](hazzard8e_ch44_figure44-4.webp)
 
 > *FIGURE 44-4. Association of obstructive sleep apnea (OSA) with age. Mild obstructive sleep apnea is shown in red while moderate to severe obstructive sleep apnea is shown in green. AHI, apnea hypopnea index. (Reproduced with permission from Norman D, Loredo JS. Obstructive sleep apnea in older adults. _Clin Geriatr Med_ . 2008;24[1]:151–165.)*
 
@@ -89,7 +89,7 @@ The association between SDB and these comorbidities is likely multifactorial. SD
 
 <span id="ch44-nocturia-apnea" data-reader-metadata="exam"></span>The major symptoms of SDB include excessive daytime sleepiness and nocturnal snoring. The patient may present to the clinic complaining of sleepiness or at the request of a loved one with the complaint of snoring. The paradigmatic patient with SDB is an obese male with nocturnal snoring, witnessed apneas, frequent nocturnal awakenings, and excessive daytime sleepiness. However, these associations are less predictive in an older population. Other important symptoms of SDB include nocturia, insomnia, morning headaches, nocturnal confusion, and daytime impairments in mood and cognition. Sleepiness can be assessed with a standardized measure such as the Epworth Sleepiness Scale. It is often helpful to obtain corroborating information from a bed partner regarding snoring, witnessed apneas as well <a id="p647"></a>**[p. 647]** as additional features that may point to a comorbid sleep disorder. Snoring is indicative of a partially collapsed airway and is a useful predictor of the presence of OSA or future development of the condition. The lack of classic symptoms and findings of OSA should not preclude further evaluation for SDB, particularly in older patients.
 
-![Figure 44-5](hazzard8e_ch44_figure44-5.png)
+![Figure 44-5](hazzard8e_ch44_figure44-5.webp)
 
 > *FIGURE 44-5. Model explaining why obstructive sleep apnea (OSA) might be associated with increased cardiovascular risk. NOx, nitrogen oxides; NO, nitrous oxide [sic - nitric oxide]. (Reproduced with permission from Jullian-Desayes I, Joyeux-Faure M, et al. Impact of obstructive sleep apnea treatment by continuous positive airway pressure on cardiometabolic biomarkers: a systematic review from sham CPAP randomized controlled trials. _Sleep Med Rev._ 2015;21:23–38.)*
 
@@ -101,7 +101,7 @@ The presence of disturbed sleep in a patient with congestive heart failure may b
 
 Patients suspected of having SDB should be referred for sleep testing. An attended in-laboratory polysomnography (PSG) is considered the gold standard test for SDB. This involves traveling to a sleep laboratory to spend the night. The test involves the use of EEG, electromyogram (EMG), and electrooculogram (EOG) leads to determine presence and stage of sleep. There is measurement of airflow with a nasal pressure transducer as well as an oronasal thermistor. Respiratory effort is measured using chest and abdominal belts; and occasionally with an esophageal pressure monitor or accessory muscle EMG. An alternative approach to the diagnosis of SDB is the home sleep apnea test (HSAT). The patient takes the sleep testing equipment home and puts it on before bed. These tests are not generally able to measure sleep directly. Most of these tests measure airflow, effort, and pulse oximetry. Alternative testing includes the inference of respiratory events from peripheral <a id="p648"></a>**[p. 648]** arterial tone changes due to changes in sympathetic activity resulting from the respiratory events that can be correlated with pulse oximetry.
 
-![Figure 44-6](hazzard8e_ch44_figure44-6.png)
+![Figure 44-6](hazzard8e_ch44_figure44-6.webp)
 
 > *FIGURE 44-6. Friedman palate position. Positions 3 and 4 are associated with increased risk of obstructive sleep apnea (OSA). (Reproduced with permission from Friedman M, Ibrahim H, Bass L. Clinical staging for sleep-disordered breathing. _Otolaryngol Head Neck Surg_ . 2002;127[1]:13–21.)*
 
@@ -161,7 +161,7 @@ SDB is associated with significant mental and physical comorbidities. Given the 
 
 <a id="p651"></a>**[p. 651]**
 
-![Figure 44-7](hazzard8e_ch44_figure44-7.png)
+![Figure 44-7](hazzard8e_ch44_figure44-7.webp)
 
 > *FIGURE 44-7. Periodic leg movements in sleep (PLMS) seen on polysomnography (PSG). (Reproduced with permission from Avidan AY. Sleep disorders in the older patient. _Prim Care_ . 2005;32[2]:563–586.)*
 
@@ -213,7 +213,7 @@ There are two accepted classes of medications that can be used for first-line tr
 
 The primary long-acting dopamine agonists that are used for persistent RLS include ropinirole, pramipexole, and rotigotine transdermal. These agents should be taken approximately 2 hours before bedtime. Carbidopa-levodopa can be used in patients for as-needed dosing when symptoms are infrequent. The major drawback to the use of dopaminergic agents is a phenomenon called augmentation. Augmentation is a worsening of RLS manifested by: the onset of RLS symptoms earlier in the day, and/or increased intensity of RLS symptoms, and/or spread of symptoms to the upper extremities and trunk when these areas were previously unaffected. Augmentation is much more frequent with carbidopa-levodopa, which is why this agent is reserved for use when symptoms are infrequent. Estimates of augmentation on the long-acting dopamine agonists have ranged between 2% and 15% per year. The risk of augmentation is higher with higher doses and longer duration of therapy. Thus, it is recommended that maximal <a id="p653"></a>**[p. 653]** doses recommended for RLS are not exceeded.
 
-![Table 44-2](hazzard8e_ch44_table44-2_p653.png)
+![Table 44-2](hazzard8e_ch44_table44-2_p653.webp)
 
 > *TABLE 44-2. Pharmacologic Treatment of PLMS/RLS (printed p. 653; book misprints "Gabapentin encarbil" [sic - enacarbil] and "Roxycodone" [sic - Roxicodone]).*
 
@@ -255,7 +255,7 @@ RBD is a male-predominant syndrome, which usually occurs after the age of 50. Th
 
 There is an association between neurodegenerative disorders and RBD, particularly synucleinopathies, which result from a pathologic lesion of aggregates of insoluble α-synuclein protein. These aggregates are linked to degradation of specific brain regions and clinical symptoms. The most important clinical diagnoses of synucleinopathies are Parkinson disease, dementia with Lewy bodies, and multiple system atrophy. The α-synuclein protein aggregates can be found in the brain areas responsible for producing active atonia during REM sleep. Up to 90% of patients who present with RBD develop another synucleinopathy disorder over the course of a 10- to 15-year follow-up ( **Figure 44-8** ).
 
-![Figure 44-8](hazzard8e_ch44_figure44-8.png)
+![Figure 44-8](hazzard8e_ch44_figure44-8.webp)
 
 > *FIGURE 44-8. Relationship between the diagnosis of idiopathic REM behavior disorder (IRBD) and the development of a neurodegenerative disorder. (Reproduced with permission from Iranzo A, Tolosa E, Gelpi E, et al. Neurodegenerative disease status and post-mortem pathology in idiopathic rapid-eye-movement sleep behaviour disorder: an observational cohort study. _Lancet Neurol_ . 2013;12[5]:443–453.)*
 
@@ -315,11 +315,11 @@ _Irregular sleep-wake rhythm disorder_ is characterized by a lack of a clearly d
 
 _Non–24-hour sleep-wake rhythm disorder_ usually occurs from a patient's inability to entrain their circadian rhythm to light due to complete blindness. The natural circadian rhythm is typically longer than 24 hours. Thus, each subsequent day, the patient will go to bed and wake up a little later. This leads to episodes of insomnia and hypersomnia ( **Figure 44-10** ).
 
-![Figure 44-9](hazzard8e_ch44_figure44-9.png)
+![Figure 44-9](hazzard8e_ch44_figure44-9.webp)
 
 > *FIGURE 44-9. Actigraphy of a patient with irregular sleep-wake disorder. The red lines indicate bouts of movement and activity. In this patient there is not a set time when there is activity versus inactivity. (Reproduced with permission from Kryger MH, Avidan AY, Berry RB. Atlas of Clinical Sleep Medicine. 2nd ed. Philadelphia, PA: Elsevier; 2014.)*
 
-![Figure 44-10](hazzard8e_ch44_figure44-10.png)
+![Figure 44-10](hazzard8e_ch44_figure44-10.webp)
 
 > *FIGURE 44-10. Actigraphy of a patient with non–24-hour sleep-wake rhythm disorder. Because the internal circadian rhythm is longer than 24 hours, each night the patient goes to bed later and wakes up later, causing a drift in the sleep period over time. (Reproduced with permission from Kryger MH, Avidan AY, Berry RB. Atlas of Clinical Sleep Medicine. 2nd ed. Philadelphia, PA: Elsevier; 2014.)*
 
@@ -405,7 +405,7 @@ PSG and other sleep studies are not necessary in the evaluation of insomnia; how
 
 Behavioral and nonpharmacologic interventions appear to have better long-term efficacy with fewer side effects than pharmacologic interventions. Therefore, behavioral interventions are preferred for the treatment of insomnia, particularly in older patients. However, access to highly skilled <a id="p659"></a>**[p. 659]** professionals trained in such interventions may be limited in some health care systems.
 
-![Table 44-4](hazzard8e_ch44_table44-4_p659.png)
+![Table 44-4](hazzard8e_ch44_table44-4_p659.webp)
 
 > *Table 44-4 reproduced as a page image (printed p. 659) — the grid did not extract reliably as text for this fast build.*
 
@@ -421,7 +421,7 @@ Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the fi
 
 _Melatonin receptor agonists_ (eg, ramelteon) are approved for insomnia. Rather than activating GABA receptors, ramelteon is selective for the MT1/MT2 melatonin receptors. Ramelteon has been shown to reduce total sleep latency and increase sleep time in older adults, with fewer <a id="p660"></a>**[p. 660]** side effects.
 
-![Table 44-5](hazzard8e_ch44_table44-5_p660.png)
+![Table 44-5](hazzard8e_ch44_table44-5_p660.webp)
 
 > *Table 44-5 reproduced as a page image (printed p. 660) — the grid did not extract reliably as text for this fast build.*
 

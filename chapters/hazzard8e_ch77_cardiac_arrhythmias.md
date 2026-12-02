@@ -46,9 +46,9 @@ polypharmacy (diuretics and vasodilators), place older patients at risk of volum
 
 Vasovagal syncope (VVS) is the most common form of syncope in younger population, but it occurs not infrequently in older patients. The pathophysiology of VVS results from a reflex causing hypotension and bradycardia, triggered by prolonged standing or exposure to emotional stress, pain, or medical procedures. It is typically associated with a prodrome of diaphoresis, warmth, and pallor, and with fatigue after the event. These clinical characteristics are often more subtle or absent in older patients. Three types of vasovagal response are summarized in **Table 77-2** . Conservative, nonpharmacologic management (such as counterpressure maneuvers, orthostatic training, liberalization of salt and fluid) may help, but no specific medical therapy has been proven widely effective. Pacemaker therapy may be beneficial in older patients with a predominant cardioinhibitory VVS. The 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients with Syncope recommends dual-chamber pacing as <mark>reasonable for patients older than 40 years with recurrent VVS and spontaneous pauses.</mark> Closed loop stimulation (CLS) is a new pacing technology that detects local impedance changes in the right ventricle (RV), which may be related to RV preload and contractility. Early detection of impedance changes from the RV pacemaker lead to initiate pacing that may
 
-![Table 77-1](hazzard8e_ch77_table77-1_p1194.png)
+![Table 77-1](hazzard8e_ch77_table77-1_p1194.webp)
 
-![Table 77-2](hazzard8e_ch77_table77-2_p1194.png)
+![Table 77-2](hazzard8e_ch77_table77-2_p1194.webp)
 
 <a id="p1195"></a>**[p. 1195]**
 
@@ -72,21 +72,21 @@ Sinus node dysfunction (SND), historically known as sick sinus syndrome (SSS), i
 
 The benefit of <mark>PPM</mark> is to relieve symptoms and to improve quality of life (QOL) in patients with SND.
 
-![Figure 77-1A](hazzard8e_ch77_figure77-1a.png)
+![Figure 77-1A](hazzard8e_ch77_figure77-1a.webp)
 
 > *FIGURE 77-1A. Sinus bradycardia (sinus rate < 60 bpm). In this telemetry tracing, the heart rate is 42 bpm.*
 
 <a id="p1196"></a>**[p. 1196]**
 
-![Figure 77-1B](hazzard8e_ch77_figure77-1b.png)
+![Figure 77-1B](hazzard8e_ch77_figure77-1b.webp)
 
 > *FIGURE 77-1B. Sinus arrest of 4.2 seconds in a patient with paroxysmal atrial fibrillation/flutter and sinus node dysfunction.*
 
-![Figure 77-1C](hazzard8e_ch77_figure77-1c.png)
+![Figure 77-1C](hazzard8e_ch77_figure77-1c.webp)
 
 > *FIGURE 77-1C. Sinoatrial exit block, type I. There is progressive shortening of P-P interval before the absence of the next P wave.*
 
-![Figure 77-1D](hazzard8e_ch77_figure77-1d.png)
+![Figure 77-1D](hazzard8e_ch77_figure77-1d.webp)
 
 > *FIGURE 77-1D. Sinoatrial exit block type II. The P-P interval is constant before the absence of the next P wave. The pause, due to the absence of the next P wave (denoted by the red arrow), is exactly twice the previous P-P interval.*
 
@@ -94,23 +94,23 @@ The benefit of <mark>PPM</mark> is to relieve symptoms and to improve quality of
 
 Before PPM is considered, transient reversible causes should be corrected. The synopsis on indications and selection of PPM for SND from 2018 ACC/AHA/HRS bradyarrhythmia guideline can be found in Table 77-3. Based on randomized studies comparing atrial-based pacing (single-chamber AAI or dual-chamber DDD) versus single-chamber ventricular-based pacing (VVI), the incidence of AF is higher in ventricular-based pacing. The ventricular-based pacing causes pacemaker syndrome due to uncoordinated atrial and ventricular depolarization leading to valvular regurgitation and heart failure symptoms.
 
-![Table 77-3](hazzard8e_ch77_table77-3_p1197.png)
+![Table 77-3](hazzard8e_ch77_table77-3_p1197.webp)
 
 However, for patients with symptomatic SND that is infrequent or in those who are frail/bedridden with limited functional capacity or unfavorable prognosis (survival <1 year), single-chamber ventricular pacing could be considered to reduce complications related to the pacemaker implantation. When single ventricular pacing is deemed appropriate, a leadless pacemaker could be considered in selected patients. A standard dual-chamber PPM is shown in **Figure 77-2A, B** ; a contemporary single-chamber leadless PPM is shown in **Figure 77-3A, B** .
 
-![Figure 77-2A](hazzard8e_ch77_figure77-2a.png)
+![Figure 77-2A](hazzard8e_ch77_figure77-2a.webp)
 
 > *FIGURE 77-2A. Chest X-ray AP view showing dual-chamber pacemaker with right atrial and right ventricular leads (green arrow indicates the atrial lead and red arrow indicates the right ventricular lead).*
 
-![Figure 77-2B](hazzard8e_ch77_figure77-2b.png)
+![Figure 77-2B](hazzard8e_ch77_figure77-2b.webp)
 
 > *FIGURE 77-2B. Chest X-ray lateral view showing dual-chamber pacemaker with right atrial and right ventricular leads (green arrow indicates the atrial lead and red arrow indicates the right ventricular lead).*
 
-![Figure 77-3A](hazzard8e_ch77_figure77-3a.png)
+![Figure 77-3A](hazzard8e_ch77_figure77-3a.webp)
 
 > *FIGURE 77-3A. Chest X-ray AP view showing a leadless pacemaker (arrowed).*
 
-![Figure 77-3B](hazzard8e_ch77_figure77-3b.png)
+![Figure 77-3B](hazzard8e_ch77_figure77-3b.webp)
 
 > *FIGURE 77-3B. Chest X-ray lateral view showing a leadless pacemaker (arrowed).*
 
@@ -121,29 +121,29 @@ Atrioventricular conduction block (AVB) is mostly degenerative in nature due to 
 
 In patients with AVB, transient reversible causes should be corrected before PPM is considered. A synopsis on indications and selection of PPM for AVB from the 2018 ACC/AHA/HRS bradyarrhythmia guideline can be found in **Table 77-4** .
 
-![Figure 77-4A](hazzard8e_ch77_figure77-4a.png)
+![Figure 77-4A](hazzard8e_ch77_figure77-4a.webp)
 
 > *FIGURE 77-4A. First-degree AVB (P waves associated with 1:1 atrioventricular conduction and a PR interval > 200 ms). In this figure, PR interval is 460 ms.*
 
-![Figure 77-4B](hazzard8e_ch77_figure77-4b.png)
+![Figure 77-4B](hazzard8e_ch77_figure77-4b.webp)
 
 > *FIGURE 77-4B. Mobitz 1 AVB (P waves with a constant rate with a periodic single nonconducted P wave associated with progressive prolongation of PR interval before the nonconducted P wave – Wenckebach phenomenon).*
 
-![Figure 77-4C](hazzard8e_ch77_figure77-4c.png)
+![Figure 77-4C](hazzard8e_ch77_figure77-4c.webp)
 
 > *FIGURE 77-4C. Mobitz type II AVB (P waves with a constant rate with a periodic single nonconducted P wave associated with constant PR interval before and after the nonconducted P wave).*
 
-![Figure 77-4D](hazzard8e_ch77_figure77-4d.png)
+![Figure 77-4D](hazzard8e_ch77_figure77-4d.webp)
 
 > *FIGURE 77-4D. Complete AVB (P waves with constant rate and QRS complexes with constant rate without evidence of AV conduction).*
 
 <a id="p1199"></a>**[p. 1199]**
 
-![Figure 77-4E](hazzard8e_ch77_figure77-4e.png)
+![Figure 77-4E](hazzard8e_ch77_figure77-4e.webp)
 
 > *FIGURE 77-4E. 2:1 AVB (P waves with a constant rate where every other P wave conducts to the ventricles) with left bundle branch block (LBBB).*
 
-![Figure 77-4F](hazzard8e_ch77_figure77-4f.png)
+![Figure 77-4F](hazzard8e_ch77_figure77-4f.webp)
 
 > *FIGURE 77-4F. Holter monitoring tracing showing high-grade AVB (≥ 2 consecutive P waves at a constant physiologic rate that do not conduct to the ventricles).*
 
@@ -155,11 +155,11 @@ In addition to the CRT in patients with AVB, CRT is indicated in patients with h
 
 Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP) and left bundle brunch [sic - branch] area pacing (LBBAP). HIS bundle pacing can be considered to maintain physiologic ventricular activation for selected patients with AVB. Long-term outcome data pertaining to the older population are required for future guidelines. Chest X-rays of CRT PPM are shown in **Figure 77-5A, B** .
 
-![Table 77-4](hazzard8e_ch77_table77-4_p1199.png)
+![Table 77-4](hazzard8e_ch77_table77-4_p1199.webp)
 
 <details><summary>View printed Table 77-5</summary>
 
-![Table 77-5](hazzard8e_ch77_table77-5_p1199.png)
+![Table 77-5](hazzard8e_ch77_table77-5_p1199.webp)
 
 </details>
 
@@ -187,11 +187,11 @@ Patients who would not derive benefit from CRT are those with:
 
 <a id="p1200"></a>**[p. 1200]**
 
-![Figure 77-5A](hazzard8e_ch77_figure77-5a.png)
+![Figure 77-5A](hazzard8e_ch77_figure77-5a.webp)
 
 > *FIGURE 77-5A. Chest X-ray AP view showing CRT pacemaker with right atrial, right ventricular, and coronary sinus leads (the green arrow indicates the atrial lead; the red arrow right ventricular lead; and the blue arrow coronary sinus lead also known as left ventricular lead).*
 
-![Figure 77-5B](hazzard8e_ch77_figure77-5b.png)
+![Figure 77-5B](hazzard8e_ch77_figure77-5b.webp)
 
 > *FIGURE 77-5B. Chest X-ray lateral view showing CRT pacemaker with right atrial, right ventricular, and coronary sinus leads (the green arrow indicates the atrial lead; the red arrow right ventricular lead; and the blue arrow coronary sinus lead also known as left ventricular lead).*
 
@@ -233,7 +233,7 @@ Rate control alone may be insufficient to alleviate symptoms in some older patie
 
 It has been shown in multiple randomized controlled trials that catheter ablation of AF is safe and superior to AAD in preventing recurrence of AF and maintaining sinus rhythm. The recent CABANA (Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation) trial ( _n_ = 2204 patients randomized to either catheter ablation or drug therapy) showed that catheter ablation was not superior to AADs for the primary endpoint of all cause of mortality, disabling stroke, serious bleeding, or cardiac arrest in 5 years. As a predefined secondary endpoint, catheter ablation did not reduce all-cause mortality alone but did reduce the combined all-cause death or cardiovascular hospitalization in comparison to AAD. AF recurrence was significantly less in patients randomized to catheter ablation. A recent metanalysis reported that catheter ablation resulted in a significant reduction in all-cause mortality in AF patients with HF and reduced EF and resulted in significantly fewer cardiovascular hospitalizations and fewer AF recurrences. The subgroup analyses from CABANA suggested that younger patients (age < 65 years) and men derived more benefit from catheter ablation compared with AAD in patients with HF. Such benefit was not evident in patients older than 75 years. Therefore, age and comorbidities are important factors in the decision-making for catheter ablation. Guidelines derived from clinical evidence recommend catheter ablation treatment is primarily for reduction of symptoms and improvement of QoL. There are currently no compelling data to support the use
 
-![Table 77-6](hazzard8e_ch77_table77-6_p1201.png)
+![Table 77-6](hazzard8e_ch77_table77-6_p1201.webp)
 
 <a id="p1202"></a>**[p. 1202]**
 
@@ -247,7 +247,7 @@ The risk of stroke is five times higher in patients with AF. Anticoagulant thera
 
 The available anticoagulation drugs include vitamin K antagonist (warfarin) and direct oral anticoagulants (DOACs). DOACs include factor Xa inhibitors (apixaban, rivaroxaban, edoxaban) and direct thrombin inhibitor (dabigatran). The disadvantages of warfarin therapy include the need for monitoring INR, narrow therapeutic range, interaction with different food and medications especially in the setting of polypharmacy in older patients, and there is increased tendency for unintentional overdose due to inter- or intraindividual variability in pharmacokinetics and pharmacodynamics. There have been four randomized <mark>controlled trials comparing DOACs with warfarin.</mark> Patients 75 years or older represent almost 40% of the population in these trials. There was consistent evidence of at least noninferiority for the combined endpoint of stroke or systemic embolism and superior safety profile with less intracranial bleeding risk compared to warfarin. DOACs are recommended as first-line therapy for stroke prevention in eligible patients with AF. <span id="ch77-beers-anticoagulant" data-practice-ids="mcq-102e4ab82b9fd8d644e4dbbb" data-reader-metadata="exam"></span>For patients 75 years or older, there is <mark>lower risk</mark> of major bleeding especially with apixaban and edoxaban. However, full-dose dabigatran and rivaroxaban are significantly associated with an increased risk of gastrointestinal (GI) bleeding. A proton pump inhibitor is recommended when these two DOACs are used.
 
-![Table 77-7](hazzard8e_ch77_table77-7_p1202.png)
+![Table 77-7](hazzard8e_ch77_table77-7_p1202.webp)
 
 > *Note (Table 77-7A, printed p. 1202): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
 
@@ -260,7 +260,7 @@ For those who have indication for anticoagulation but has contraindication for c
 
 The synopsis of recommendations for stroke prevention in AF is described in **Table 77-8** and summary of DOACs can be found in **Table 77-9** .
 
-![Table 77-8](hazzard8e_ch77_table77-8_p1203.png)
+![Table 77-8](hazzard8e_ch77_table77-8_p1203.webp)
 
 > *Note (Table 77-8, printed p. 1203): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
 
@@ -274,7 +274,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 <a id="p1204"></a>**[p. 1204]**
 
-![Table 77-9](hazzard8e_ch77_table77-9_p1204.png)
+![Table 77-9](hazzard8e_ch77_table77-9_p1204.webp)
 
 > *Table 77-9 (printed p. 1204). Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
 
@@ -282,7 +282,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 <span id="ch77-apixaban-dose" data-reader-metadata="exam"></span>
 
-![Table 77-9](hazzard8e_ch77_table77-9_p1205.png)
+![Table 77-9](hazzard8e_ch77_table77-9_p1205.webp)
 
 > *Table 77-9 (continued, printed p. 1205). Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
 
@@ -295,7 +295,7 @@ Typical atrial flutter (AFL) is a reentrant tachycardia utilizing the inferior v
 
 Supraventricular tachyarrhythmia (SVT) is less common in older patients since most SVTs have been ablated when patients were young. AV nodal reentrant tachycardia (AVNRT) localized to the region of AV node is the most common type of SVT identified among older patients, followed by atrial tachycardia and atrioventricular reciprocating tachycardia (AVRT). The principles of drug and nondrug management of SVT are similar between younger and older patients as recommended in the ACC/AHA/HRS Guidelines 2015 (a synopsis is provided in **Table 77-10** ). β-Blockers and CCBs are considered the first line of therapy for treating SVTs. Class I and III antiarrhythmic agents are effective for treating SVTs. Catheter ablation therapy is highly effective for the treatment of SVTs, even in older patients. Success rates for catheter ablation of SVT, regardless of age, range from 85% to better than 95%, depending primarily on the nature of the arrhythmia and the experience of the operator. The incidence of major complications associated with SVT ablation is less than 2% to 3%.
 
-![Table 77-10](hazzard8e_ch77_table77-10_p1206.png)
+![Table 77-10](hazzard8e_ch77_table77-10_p1206.webp)
 
 ### Ventricular Tachyarrhythmia
 

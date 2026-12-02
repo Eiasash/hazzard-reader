@@ -61,7 +61,7 @@ The traditional method to detect influenza has been viral culture, which is limi
 
 <a id="p1735"></a>**[p. 1735]**
 
-![Table 108-1](hazzard8e_ch108_table108-1_p1735.png)
+![Table 108-1](hazzard8e_ch108_table108-1_p1735.webp)
 
 > *Table 108-1 reproduced as a page image (printed p. 1735) — the grid did not extract reliably as text for this fast build.*
 

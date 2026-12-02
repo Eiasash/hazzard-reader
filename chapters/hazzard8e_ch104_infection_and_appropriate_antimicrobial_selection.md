@@ -46,7 +46,7 @@ Additional “social determinants of health” combine to influence infection ri
 
 Living condition/setting also plays a major role for many seniors. Long-term care (ie, nursing home) residents have a particularly high incidence of respiratory, <a id="p1669"></a>**[p. 1669]** genitourinary, gastrointestinal (GI), and skin infections, and unique infection control challenges exist in the long-term care setting. Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, _Streptococcus pyogenes_ , _C difficile_ ). The setting of frail older adults in a confined space can lead to severe outbreaks with high mortality rates; never was this more evident than in the recent COVID-19 pandemic in which long-term care facilities were a major site of transmission and mortality.
 
-![Figure 104-1](hazzard8e_ch104_figure104-1.png)
+![Figure 104-1](hazzard8e_ch104_figure104-1.webp)
 
 > *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_ . 2021;59:9–21.)*
 
@@ -76,7 +76,7 @@ Outpatient parenteral antibiotic therapy (OPAT) is commonly used for infections 
 
 Older adults, particularly long-term care residents, have some of the highest rates of multidrug resistant organism (MDRO) colonization and infection. Patients with indwelling devices (eg, urinary catheters, G-tubes) and those with marked functional impairment are at highest risk. Widespread antibiotic use in long-term care is sometimes viewed as inevitable, but it can be studied and unnecessary use greatly reduced. Residents in long-term care facilities with higher rates of antibiotic use are more susceptible to antibiotic-related adverse events _even if the individual resident doesn’t receive antibiotics._ Just being in a high-risk environment increases the risk of adverse consequences ( _C difficile_ infection [CDI], non-CDI diarrhea, MDRO colonization and infection, allergic reactions, or general medication adverse events) ( **Figure 104-2** ).
 
-![Figure 104-2](hazzard8e_ch104_figure104-2.png)
+![Figure 104-2](hazzard8e_ch104_figure104-2.webp)
 
 > *FIGURE 104-2. Percent of long-term care residents experiencing antibiotic-related adverse events with potential for indirect harm ( _C difficile_ , diarrhea/gastroenteritis, multidrug-resistant organism infection) or any antibiotic-related adverse event (including antibiotic allergic reaction and general adverse medication event). All differences were statistically significant. (Data from Daneman N, Bronskill SE, Gruneir A, et al. Variability in antibiotic use across nursing homes and the risk of antibiotic-related adverse outcomes for individual residents. _JAMA Intern Med_ . 2015;175[8]:1331–1339.)*
 
@@ -112,7 +112,7 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 <span id="ch104-stable-cdi" data-reader-metadata="exam"></span>
 
-![Table 104-1](hazzard8e_ch104_table104-1_p1672.png)
+![Table 104-1](hazzard8e_ch104_table104-1_p1672.webp)
 
 > *Table 104-1 reproduced as a page image (printed p. 1672) — the grid did not extract reliably as text for this fast build.*
 
@@ -120,7 +120,7 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 <span id="ch104-shock-cdi" data-reader-metadata="exam"></span>
 
-![Table 104-1](hazzard8e_ch104_table104-1_p1673.png)
+![Table 104-1](hazzard8e_ch104_table104-1_p1673.webp)
 
 > **Which pneumonia regimen fits?** The hospital-acquired pneumonia row applies to pneumonia that develops in hospital. Symptoms beginning in the community after a recent discharge call for assessment as community-onset pneumonia. Severe community-acquired pneumonia requires atypical coverage as part of the initial regimen. Add MRSA or antipseudomonal coverage when the patient’s risk factors and local data justify it, and reassess when microbiology results return. [IDSA clinical pathway, Table 4](https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-final-online.pdf)
 
@@ -132,7 +132,7 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 <span id="ch104-device" data-reader-metadata="exam"></span>Anticipated functional outcomes and patient/infection characteristics determine the approach to prosthetic device infection—particularly PJ infection ( **Figure 104-3** ). Cure may be difficult with the device in place, but in some instances—short duration of symptoms or early after primary implantation—aggressive surgical debridement and antibiotic therapy may result in cure with the device in situ. The highest cure rates are achieved with removal/replacement of the infected implant either in a one- or two-step procedure particularly if the device is unstable or the organism is not highly susceptible to well-absorbed oral antibiotics. However, cure using these methods requires an extended period of very limited mobility that may lead to further functional decline. When future ambulation is not likely even if the infection is cured or life expectancy is relatively short and surgical risk high, it may be reasonable to control the infection initially with joint aspiration and IV antibiotics followed by long-term antibiotic suppression. Thus, clinical judgment is critical in devising a comprehensive plan for therapy. Although many factors may mitigate enthusiasm to attempt cure, age alone should _not_ be a reason to withhold curative therapy—function at baseline and the likely long-term outcome should drive the decision, not age.
 
-![Figure 104-3](hazzard8e_ch104_figure104-3.png)
+![Figure 104-3](hazzard8e_ch104_figure104-3.webp)
 
 > *FIGURE 104-3. Summary of management of prosthetic joint infections based on clinical characteristics, most appropriate strategy, and intended outcome of treatment.*
 
@@ -166,7 +166,7 @@ Tuberculin skin test (TST) sensitivity to detect latent infection declines with 
 
 <span id="ch104-fuodata" data-reader-metadata="exam"></span>
 
-![Table 104-2](hazzard8e_ch104_table104-2_p1675.png)
+![Table 104-2](hazzard8e_ch104_table104-2_p1675.webp)
 
 > *TABLE 104-2. Fever of unknown origin (FUO) in older patients (printed p. 1675).*
 

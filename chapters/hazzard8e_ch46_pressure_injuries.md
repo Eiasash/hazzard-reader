@@ -241,7 +241,7 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 
 **Skin failure/terminal ulcers** Clinicians have long reported change in skin color usually on the sacrum near the time of death. At times, these changes are labeled skin failure to parallel the failure of other body organs, citing the idea that the skin is the largest organ of the body and therefore can also fail. However, the wounds are not large enough to lead to death on their own, such as would be seen with epidermolysis bullosa or Steven-Johnson syndrome. The condition needs a different name; the reader may see changes in the terminology in the future.
 
-![Figure 46-1](hazzard8e_ch46_figure46-1a.png)
+![Figure 46-1](hazzard8e_ch46_figure46-1a.webp)
 
 > *FIGURE 46-1. Stages of pressure injury.*
 
@@ -253,7 +253,7 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 
 ### Pressure Injury Assessment
 
-![Figure 46-1 (continued)](hazzard8e_ch46_figure46-1b.png)
+![Figure 46-1 (continued)](hazzard8e_ch46_figure46-1b.webp)
 
 > *FIGURE 46-1. (Continued)*
 
@@ -277,7 +277,7 @@ The BWAT evaluates 13 wound characteristics using a five-point numerical rating 
 
 ### Redistribution of Pressure and Reduction in Shear
 
-![Figure 46-2](hazzard8e_ch46_figure46-2.png)
+![Figure 46-2](hazzard8e_ch46_figure46-2.webp)
 
 > *FIGURE 46-2. Tissue types in pressure injuries.*
 
@@ -287,7 +287,7 @@ When PI occurs on the ischium in chairbound patients, a specialized chair cushio
 
 PI on the heel should be managed with a heel off-loading device (HOLD); pillows should not be used. Pillows are unreliable, often collapse under the weight of the leg, or get kicked off the bed. If the leg cannot be placed in a HOLD, apply a pressure redistribution foam dressing to the heel.
 
-![Figure 46-3](hazzard8e_ch46_figure46-3.png)
+![Figure 46-3](hazzard8e_ch46_figure46-3.webp)
 
 > *FIGURE 46-3. National Pressure Injury Advisory Panel Pressure Ulcer Scale for Healing Tool. (© National Pressure Injury Advisory Panel.)*
 
@@ -297,7 +297,7 @@ Trochanteric PI occurs in patients with contractures, who lie on their sides. Pr
 
 <a id="p691"></a>**[p. 691]**
 
-![Figure 46-4](hazzard8e_ch46_figure46-4.png)
+![Figure 46-4](hazzard8e_ch46_figure46-4.webp)
 
 > *FIGURE 46-4. Bates-Jensen Wound Assessment Tool.*
 
@@ -457,7 +457,7 @@ Schultz G. Bjarnsholt T, James GA, et al. Consensus guidelines for the identific
 
 **Q7** — sourced to [p. 695–696](#p695). A 75-year-old woman was admitted to a complex nursing-care ward after a prolonged hospitalization for pneumonia, ventilation and a stay in intensive care. On admission to the ward she had a pressure ulcer involving the buttock, 10x9 cm, with abundant necrotic tissue and redness visible around it; see picture no. 1. Laboratory tests show elevated inflammatory markers. Which debridement approach is most recommended for her?
 
-![Picture no. 1 for Q7](ima2026_album_picture1_Q7.png)
+![Picture no. 1 for Q7](ima2026_album_picture1_Q7.webp)
 
 > Editorial image description, not printed in the exam paper. Picture no. 1 (IMA image album 885645, published separately from the question paper): a deep open wound with a large band of cream to pale-yellow slough through the middle, brown to olive-green necrotic tissue in the lower left, and red granulation tissue along the right edge and lower rim; the surrounding skin is dusky pink-purple. The photograph cannot settle what the pale central structure is, and the description implies no stage.
 

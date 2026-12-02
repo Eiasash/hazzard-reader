@@ -105,7 +105,7 @@ The clinical course of DLB is often faster than that seen in AD and a drop of fo
 
 The temporal relationship between the onset of dementia and the development of parkinsonism is the primary clinical feature distinguishing DLB from PDD. In PDD, cognitive deterioration occurs in well-established Parkinson disease, typically years to decades after motor systems *[sic — motor symptoms]* are identified. In contrast, research criteria for DLB require cognitive symptoms that predate parkinsonism by 12 months; although this “1-year rule” is often difficult to <a id="p985"></a>**[p. 985]** apply in the clinical setting. This temporal distinction is arbitrary, and many believe that the two disorders represent different points in the spectrum of the same disease, and abnormalities in α-synuclein accumulation underlie both disorders.
 
-![Figure 63-1](hazzard8e_ch63_figure63-1.png)
+![Figure 63-1](hazzard8e_ch63_figure63-1.webp)
 
 > *FIGURE 63-1. Lewy bodies (LB) seen with hematoxylin and eosin staining ( _left_ ) and α-synuclein staining ( _right_ ).*
 
@@ -139,11 +139,11 @@ FTLD is the term used to capture a neuropathologically linked group of non-AD de
 
 The core anatomic feature of FTLD is the focal, often asymmetric cortical degeneration of frontal and anterior temporal regions with general sparing of posterior cortical structures. The resultant brain atrophy can be severe, sometimes described as “knife-edge,” and the brain can weigh as little as 750 g at autopsy ( **Figure 63-3** ). Patients present <a id="p987"></a>**[p. 987]** with a primary behavioral or language deficit that typically corresponds to the region of greatest brain atrophy and dysfunction. Patients presenting with primary behavioral deficits are classified as suffering with the behavioral variant of FTD (bvFTD). bvFTD overlaps considerably with the two syndromes that present with predominant language deficits: the semantic and nonfluent variants of primary progressive aphasia (svPPA and nfvPPA). In most centers bvFTD accounts for more than 50% of all cases with the others divided between svPPA and nfvPPA. The neuropathologic basis for nearly one-half of these diseases is the abnormal accumulation of tau protein with a similar percentage associated with abnormal aggregates of TDP-43. Less than 10% show aggregates of the fused in sarcoma (FUS) protein. Many FTD patients are misdiagnosed as having AD during life. In addition to changes in personality and behavior, features that should alert physicians to the possibility of FTD include early abnormalities in social conduct, loss of sympathy and empathy for others, repetitive motor behaviors, or hyperorality. When cognitive testing is completed, suspicion should be raised when abnormalities in executive functioning occur in the absence of prominent amnestic complaints or cognitive features localizing to posterior structures, such as problems with calculations and visuospatial tasks.
 
-![Figure 63-2](hazzard8e_ch63_figure63-2.png)
+![Figure 63-2](hazzard8e_ch63_figure63-2.webp)
 
 > *FIGURE 63-2. Frontotemporal lobar degeneration (FTLD) and potential associations to other neurodegenerative syndromes.*
 
-![Figure 63-3](hazzard8e_ch63_figure63-3.png)
+![Figure 63-3](hazzard8e_ch63_figure63-3.webp)
 
 > *FIGURE 63-3. T2-weighted axial ( _right_ ) and T1-weighted coronal ( _left_ ) brain magnetic resonance imaging (MRI) in a 59-year-old woman with pathology-confirmed Pick disease.* *[sic — in the figure, the T2-weighted axial scan is on the left and the T1-weighted coronal scan is on the right]*
 
@@ -279,7 +279,7 @@ Other neurodegenerative disorders should be considered in patients with progress
 
 Clinical diagnosis of neurodegenerative disorders can be difficult and requires a careful, comprehensive approach and evaluation to make the correct diagnosis. **Table 63-5** summarizes the distinctive features of common non-Alzheimer diseases that cause dementia.
 
-![Table 63-5](hazzard8e_ch63_table63-5_p993.png)
+![Table 63-5](hazzard8e_ch63_table63-5_p993.webp)
 
 > *TABLE 63-5. Neurodegenerative disorders (p. 993). [Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" — see text, p. 987.]*
 
