@@ -221,18 +221,30 @@ self.addEventListener('message', event => {
   })());
 });
 const BACKUP_INBOX = 'hazzard-backup-inbox';
-// The tab claims a file before merging it. A navigation interrupted before that handoff can leave one behind.
+// Keep open offers and failed restores available; reap expired or interrupted handoffs.
 const BACKUP_HANDOFF_MS = 15 * 60 * 1000;
 async function expireBackupFiles(currentId) {
   if (!await caches.has(BACKUP_INBOX)) return;
   const cache = await caches.open(BACKUP_INBOX);
   const prefix = new URL('./receive-backup/', self.registration.scope).href;
+  const windows = await self.clients.matchAll({type:'window', includeUncontrolled:true});
+  const openIds = new Set(windows.filter(client => client.url.startsWith(self.registration.scope))
+    .map(client => new URL(client.url).searchParams.get('receivedBackup')));
+  openIds.add(currentId);
   for (const key of await cache.keys()) {
-    if (!key.url.startsWith(prefix) || key.url.slice(prefix.length) === currentId) continue;
-    const file = await cache.match(key);
-    if (!file) continue;
-    const received = Date.parse(file.headers.get('Date'));
-    if (!Number.isFinite(received) || received <= Date.now() - BACKUP_HANDOFF_MS) await cache.delete(key);
+    if (!key.url.startsWith(prefix) || new URL(key.url).search || openIds.has(key.url.slice(prefix.length))) continue;
+    const clean = async () => {
+      const file = await cache.match(key);
+      if (!file) return;
+      const received = Date.parse(file.headers.get('Date'));
+      const marker = key.url + '?merging';
+      if (Number.isFinite(received) && received > Date.now() - BACKUP_HANDOFF_MS && !await cache.match(marker)) return;
+      await cache.delete(marker);
+      await cache.delete(key);
+    };
+    if (navigator.locks?.request) {
+      await navigator.locks.request(key.url, {ifAvailable:true}, lock => lock && clean());
+    } else await clean();
   }
 }
 async function receiveBackup(request) {
