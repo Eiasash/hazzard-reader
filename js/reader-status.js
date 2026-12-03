@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v398', RELEASED = '03.12.2026';
+  const VERSION = 'v399', RELEASED = '03.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -15,21 +15,33 @@
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '';
-    let metrics=null, rebuilding=false;
+    let metrics=null, rebuilding=false, retryRebuild=false;
+    // Snapshot on navigation so the manual download itself never reads notebook storage.
+    let recent=[];
+    function rememberPriorities(){
+      const id=new URL(location.href).searchParams.get('chapter')||'';
+      const current=/^(?:\d+s?|laws?|articles)$/.test(id)?[id==='articles'?id:id.replace(/s$/,'')]:[];
+      recent=[...new Set([...current,...(window.HazzardSections?.recentChapterIds()||[])])].slice(0,5);
+    }
+    rememberPriorities();
+    document.addEventListener('reader-route-ready',rememberPriorities);
+    addEventListener('storage',event=>{if(event.key==='hazzard-place-v1')rememberPriorities();});
+    addEventListener('hazzard-notebook-restored',rememberPriorities);
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const waiting = () => registration?.waiting || newerController;
     function render() {
       const slowNet = isSlowNet();
+      const progressText=metrics?.readyToRead && progress!==null?'Ready to read · offline copy '+progress+'%':
+        progress?'Downloading for offline use · '+progress+'%':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? 'Update downloading - tap again in a moment' : 'Update ready - tap to reload'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':'Offline download interrupted'; }
-      else if (preparing || registration?.installing) { state = 'downloading'; text = !progress ? 'Preparing offline copy' : 'Downloading for offline use · ' + progress + '%'; }
+      else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       const downloading = !waiting() && progress !== null && navigator.onLine;
-      const progressText = progress ? 'Downloading for offline use · ' + progress + '%' : 'Preparing offline copy';
       detail.dataset.readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       detail.dataset.status = state;
       updateButton.hidden = state !== 'waiting';
@@ -98,15 +110,15 @@
           if(data.prepared){loader.terminate();resolve();return;}
           if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
-        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
+        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION,recent});
       });
     }
     function downloadAgain(){
       if(starting||preparing||!navigator.onLine||!sw?.controller||waiting()||registration?.installing)return;
-      rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;metrics=null;prepareError='';
+      retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;metrics=null;prepareError='';
       render();
       starting=prepareCold(true).catch(error=>{
-        prepareError=error.message||'Offline download interrupted';progress=null;
+        retryRebuild=true;prepareError=error.message||'Offline download interrupted';progress=null;
       }).finally(()=>{
         rebuilding=false;preparing=false;starting=null;requestStatus();
       });
@@ -130,8 +142,6 @@
         }
         watch(reg.installing);
         const readyReg=await sw.ready.catch(()=>null);
-        const warmUrls=[...new Set(performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.startsWith(location.origin)&&/\/(?:chapters|data)\//.test(u)))];
-        if(warmUrls.length)(sw.controller||readyReg?.active)?.postMessage({type:'HAZZARD_WARM_VISITED',urls:warmUrls});
         const alreadyReady=await confirmedOffline(sw.controller||readyReg?.active);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
@@ -224,7 +234,7 @@
       }
     }
     updateButton.addEventListener('click', applyUpdate, true);
-    addEventListener('online', () => { requestStatus(); if (prepareError) registerReader(); });
+    addEventListener('online', () => { requestStatus(); if (prepareError && !retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('visibilitychange', () => {
@@ -255,7 +265,7 @@
       });
       sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
-      document.getElementById('downloadOffline')?.addEventListener('click',()=>registerReader(true));
+      document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });
       registerReader();
       sw.ready.then(requestStatus).catch(() => {});

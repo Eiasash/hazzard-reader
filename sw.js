@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v398'; // On-demand reading and question data.
+const CACHE_VERSION = 'v399'; // On-demand reading and question data.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -72,176 +72,242 @@ async function fingerprintBuffer(buffer) {
 async function fingerprint(response) {
   return fingerprintBuffer(await response.arrayBuffer());
 }
-async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
+const REBUILD_URL = './.offline-rebuild';
+const packMark = pack => './.offline-packs/' + pack.sha256;
+const mediaTypes = {
+  html:'text/html; charset=utf-8', js:'text/javascript; charset=utf-8', css:'text/css; charset=utf-8',
+  json:'application/json', webmanifest:'application/manifest+json', md:'text/markdown; charset=utf-8',
+  png:'image/png', webp:'image/webp', jpg:'image/jpeg', jpeg:'image/jpeg', svg:'image/svg+xml', gif:'image/gif'
+};
+
+async function downloadBytes(url, hash, priority, cacheMode) {
   let failure;
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt=0; attempt<2; attempt++) {
     try {
-      const response = await fetch(url, { cache: attempt ? 'no-store' : cacheMode, priority, headers: { 'x-hazzard-offline': '1' } });
-      if (!response.ok) throw downloadError('Download failed',url,response.status);
-      if (!hash) return response;
-      const buf = await response.arrayBuffer();
-      if (await fingerprintBuffer(buf) !== hash) throw downloadError('Hash mismatch',url,response.status);
-      return new Response(buf, { status: response.status, statusText: response.statusText, headers: response.headers });
-    } catch (error) { failure = error; }
+      const response=await fetch(url,{cache:attempt?'no-store':cacheMode,priority,headers:{'x-hazzard-offline':'1'}});
+      if(!response.ok)throw downloadError('Download failed',url,response.status);
+      const bytes=await response.arrayBuffer();
+      if(hash && await fingerprintBuffer(bytes)!==hash)throw downloadError('Hash mismatch',url,response.status);
+      return bytes;
+    } catch(error){failure=error;}
   }
   throw failure;
 }
-// On first use a tab-owned worker stages the full book, so a slow connection
-// cannot exhaust the service worker's install-event lifetime. An upgrade in an
-// older reader uses the same hash checks and never replaces its active cache early.
-async function prepareRelease(scope, notify, background = false, options = {}) {
-  const { cacheMode = null, control = null, fresh = false } = options;
-  const populate = async cacheName => {
-    const listResponse = await download(LIST_URL, null, 'auto', cacheMode || 'no-store');
-    const listBuf = await listResponse.arrayBuffer();
-    const list = JSON.parse(new TextDecoder().decode(listBuf));
-    if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
-    const cache = await caches.open(cacheName);
-    const savedList = await cache.match(LIST_URL);
-    const assets = [LIST_URL, ...list.files.map(file => file.url)];
-    if (!cacheMode && savedList?.ok && await fingerprint(savedList) === await fingerprintBuffer(listBuf)) {
-      try {
-        const saved=await cache.match(READY_URL), receipt=saved?.ok&&await saved.json();
-        if(receipt.complete&&receipt.version===CACHE_VERSION&&receipt.assets?.length===assets.length&&assets.every((url,i)=>url===receipt.assets[i])){
-          await verifyCachedAssets(cache,assets,scope);await verifyCoreHashes(cache);await notify(100);
-          return;
-        }
-      } catch { /* A missing or unreadable entry will be checked and repaired below. */ }
-    }
-    await cache.delete(READY_URL);
-    await cache.put(new URL(LIST_URL, scope).href,new Response(listBuf,{headers:{'Content-Type':'application/json'}}));
-    const staged = new Set((await cache.keys()).map(request => request.url));
-    const previous = [];
-    for (const name of fresh ? [] : await caches.keys()) {
-      if (name === SHELL_CACHE || name === OTHER_SHELL_CACHE || !name.startsWith('hazzard-shell-')) continue;
-      const old = await caches.open(name);
-      const [keys, manifest] = await Promise.all([old.keys(), old.match(LIST_URL)]);
-      if (!keys.length) continue;
-      let hashes = null;
-      if (manifest?.ok) {
-        try {
-          const source = await manifest.json();
-          if (Array.isArray(source?.files)) hashes = new Map(source.files.map(file => [file.url, file.sha256]));
-        } catch {}
+
+async function readRelease(scope, cacheMode) {
+  const bytes=await downloadBytes(LIST_URL,null,'auto',cacheMode);
+  const list=JSON.parse(new TextDecoder().decode(bytes));
+  if(list.version!==CACHE_VERSION || !list.files?.length || !list.packs?.length) throw Error('Wrong offline file list');
+  const byId=new Map(), urls=new Set();
+  for(const descriptor of list.packs){
+    const {id,url,sha256,bytes:size,encoding,chapters}=descriptor;
+    if(!/^[a-z0-9-]+$/.test(id)||byId.has(id)||!/^[a-f0-9]{64}$/.test(sha256)||
+       url!=='./offline-packs/'+id+'.'+sha256+'.bin'||!Number.isSafeInteger(size)||size<=0||
+       !['gzip','identity'].includes(encoding)||!Array.isArray(chapters))throw Error('Invalid offline pack');
+    byId.set(id,{...descriptor,files:[],unpackedBytes:0});
+  }
+  let totalBytes=0;
+  for(const file of list.files){
+    const pack=byId.get(file.pack), absolute=new URL(file.url,scope);
+    if(!pack||!file.url.startsWith('./')||!absolute.href.startsWith(scope)||absolute.search||absolute.hash||
+       urls.has(absolute.href)||!/^[a-f0-9]{64}$/.test(file.sha256)||!Number.isSafeInteger(file.bytes)||file.bytes<0)
+      throw Error('Invalid offline file');
+    urls.add(absolute.href);
+    pack.files.push({...file,absolute:absolute.href,offset:pack.unpackedBytes,indexInPack:pack.files.length});
+    pack.unpackedBytes+=file.bytes;
+    totalBytes+=file.bytes;
+  }
+  if(!byId.has('shell')||[...byId.values()].some(p=>!p.files.length))throw Error('Incomplete offline pack index');
+  return {bytes,byId,firstChapter:list.firstChapter,totalBytes,totalFiles:list.files.length,assets:[LIST_URL,...list.files.map(f=>f.url)]};
+}
+
+// Wait for every in-flight writer even when another one has failed.
+async function parallel(items, width, process) {
+  let next=0, failure=null;
+  async function work(){
+    try{while(!failure && next<items.length)await process(items[next++]);}
+    catch(error){failure ||= error;}
+  }
+  await Promise.all(Array.from({length:Math.min(width,items.length)},work));
+  if(failure)throw failure;
+}
+
+function putOriginal(cache,file,bytes){
+  const type=mediaTypes[file.url.split('.').pop()]||'application/octet-stream';
+  return cache.put(file.absolute,new Response(bytes,{headers:{'Content-Type':type,'Content-Length':String(file.bytes)}}));
+}
+
+async function unpack(cache,pack,priority,cacheMode,checkRunning){
+  const wire=await downloadBytes(pack.url,pack.sha256,priority,cacheMode);
+  if(wire.byteLength!==pack.bytes)throw Error('Invalid packed length: '+pack.id);
+  const raw=pack.encoding==='identity'?wire:
+    await new Response(new Blob([wire]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const headerBytes=new DataView(raw).getUint32(0,true), start=4+headerBytes;
+  if(raw.byteLength!==start+pack.unpackedBytes)throw Error('Invalid unpacked length: '+pack.id);
+  const index=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,4,headerBytes)));
+  if(!Array.isArray(index)||index.length!==pack.files.length)throw Error('Incomplete offline pack: '+pack.id);
+  await parallel(pack.files,10,async (file)=>{
+    await checkRunning();
+    const entry=index[file.indexInPack];
+    if(!entry||entry[0]!==file.url||entry[1]!==file.offset||entry[2]!==file.bytes||entry[3]!==file.sha256)
+      throw Error('Offline pack index mismatch: '+file.url);
+    const data=new Uint8Array(raw,start+file.offset,file.bytes);
+    if(await fingerprintBuffer(data)!==file.sha256)throw Error('Hash mismatch: '+file.url);
+    await putOriginal(cache,file,data);
+  });
+}
+
+async function cachedPackIntact(cache,pack,checkRunning){
+  let intact=true;
+  await parallel(pack.files,10,async file=>{
+    await checkRunning();
+    const stored=await cache.match(file.absolute);
+    if(!stored?.ok || await fingerprint(stored)!==file.sha256)intact=false;
+  });
+  return intact;
+}
+
+async function previousReleases(){
+  const previous=[];
+  for(const name of await caches.keys()){
+    if(name===SHELL_CACHE || name===OTHER_SHELL_CACHE || !currentOrOlderShell(name))continue;
+    const cache=await caches.open(name);
+    const response=await cache.match(LIST_URL);
+    if(!response?.ok)continue;
+    try{
+      const list=await response.json();
+      const hashes=new Map(list.files.map(f=>[f.url,f.sha256]));
+      previous.push({cache,hashes,urls:new Set((await cache.keys()).map(r=>r.url))});
+    }catch{ /* An unreadable prior manifest cannot supply verified entries. */ }
+  }
+  return previous;
+}
+
+async function copyUnchanged(cache,pack,previous,checkRunning){
+  const source=previous.find(old=>pack.files.every(f=>old.hashes.get(f.url)===f.sha256 && old.urls.has(f.absolute)));
+  if(!source)return false;
+  let intact=true;
+  await parallel(pack.files,10,async file=>{
+    await checkRunning();
+    const old=await source.cache.match(file.absolute);
+    if(!old?.ok){intact=false;return;}
+    const data=await old.arrayBuffer();
+    if(data.byteLength!==file.bytes||await fingerprintBuffer(data)!==file.sha256){intact=false;return;}
+    await putOriginal(cache,file,data);
+  });
+  return intact;
+}
+
+async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,repair=false,recent=[],control=null}={}){
+  const {byId,totalFiles,totalBytes,assets}=release;
+  const present=new Set((await cache.keys()).map(r=>r.url));
+  const saved=await cache.match(LIST_URL);
+  const sameIndex=saved?.ok && await fingerprint(saved)===await fingerprintBuffer(release.bytes);
+  const previous=fresh||coreOnly?[]:await previousReleases();
+  const packs=[...byId.values()],shell=byId.get('shell'),questions=byId.get('questions-index'),references=byId.get('references');
+  const recentPacks=new Set();
+  for(const id of recent.length?recent:[release.firstChapter]){
+    for(const pack of packs)if(pack.chapters.includes(id))recentPacks.add(pack);
+  }
+  const neededForReading=new Set([shell,questions,references,...[...recentPacks].slice(0,1)].filter(Boolean));
+  await cache.put(LIST_URL,new Response(release.bytes,{headers:{'Content-Type':'application/json'}}));
+  let verifiedFiles=0,verifiedBytes=0,resumedBytes=0,readyToRead=false;
+  const started=performance.now();
+  async function checkRunning(){
+    if(control?.aborted)throw Error('Offline repair cancelled');
+    if(navBusyUntil>Date.now())await waitWhileNavBusy();
+  }
+  async function report(){
+    const bytesPerSecond=Math.round((verifiedBytes-resumedBytes)*1000/Math.max(1,performance.now()-started));
+    const percent=Math.min(99,Math.floor(100*verifiedBytes/totalBytes));
+    await notify(percent,{verifiedFiles,totalFiles,verifiedBytes,totalBytes,verifiedBytesPerSecond:bytesPerSecond,
+      etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null,readyToRead});
+  }
+  async function stage(pack){
+    await checkRunning();
+    const mark=new URL(packMark(pack),scope).href;
+    if(sameIndex && present.has(mark) && pack.files.every(f=>present.has(f.absolute)) && (!repair||await cachedPackIntact(cache,pack,checkRunning))){
+      resumedBytes+=pack.unpackedBytes;
+    }else{
+      if(present.has(mark))await cache.delete(mark);
+      if(!await copyUnchanged(cache,pack,previous,checkRunning)){
+        const priority=coreOnly?'auto':'low';
+        await unpack(cache,pack,priority,fresh?'no-store':repair?'reload':'default',checkRunning);
       }
-      previous.push({cache: old, urls: new Set(keys.map(request => request.url)), hashes});
+      await checkRunning();
+      // Written last. A killed worker repeats only its unfinished pack(s).
+      await cache.put(mark,new Response(null));
     }
-    let next = 0, completed = 0, lastNotice = 0, verifiedBytes = 0;
-    const started=performance.now(),totalBytes=list.files.reduce((n,file)=>n+file.bytes,0);
-    let failure = null;
-    const fetchMode = cacheMode || (background ? 'default' : 'no-store');
-    async function stage(file) {
-      const {url, sha256} = file;
-      const absolute = new URL(url, scope);
-      if (!absolute.href.startsWith(scope) || !/^[a-f0-9]{64}$/.test(sha256)) throw new Error('Invalid offline file');
-      if (staged.has(absolute.href)) {
-        const stored = await cache.match(absolute.href);
-        if (stored?.ok && await fingerprint(stored) === sha256) return;
-        await cache.delete(absolute.href);
-      }
-      for (const old of previous) {
-        if (!old.urls.has(absolute.href)) continue;
-        if (old.hashes && old.hashes.has(url) && old.hashes.get(url) !== sha256) continue;
-        const copy = await old.cache.match(absolute.href);
-        if (!copy?.ok) continue;
-        const buf = await copy.arrayBuffer();
-        if (await fingerprintBuffer(buf) === sha256) {
-          await cache.put(absolute.href, new Response(buf, { status: copy.status, statusText: copy.statusText, headers: copy.headers }));
-          return;
-        }
-      }
-      if (navBusyUntil && Date.now() < navBusyUntil) await waitWhileNavBusy();
-      await cache.put(absolute.href, await download(absolute.href, sha256, background ? 'low' : 'auto', fetchMode));
-    }
-    async function fill() {
-      try {
-        while (!failure && !control?.aborted && next < list.files.length) {
-          const file=list.files[next++];
-          await stage(file);
-          verifiedBytes+=file.bytes;
-          completed++;
-          if (Date.now() - lastNotice >= 500 || completed === list.files.length) {
-            lastNotice = Date.now();
-            const bytesPerSecond=Math.round(verifiedBytes*1000/Math.max(1,performance.now()-started));
-            await notify(Math.floor(100 * completed / list.files.length),{verifiedFiles:completed,totalFiles:list.files.length,verifiedBytes,totalBytes,verifiedBytesPerSecond:bytesPerSecond,etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null});
+    verifiedBytes+=pack.unpackedBytes;verifiedFiles+=pack.files.length;
+    neededForReading.delete(pack);readyToRead=neededForReading.size===0;
+    await report();
+  }
+  await stage(shell);
+  if(coreOnly)return;
+  const priority=new Set([questions,...recentPacks,references,...packs.filter(p=>p.id.startsWith('questions-'))].filter(Boolean));
+  await parallel([...priority],2,stage);
+  await parallel(packs.filter(p=>p!==shell&&!priority.has(p)),2,stage);
+  await checkRunning();
+  await verifyCachedAssets(cache,assets,scope);
+  await cache.put(READY_URL,new Response(JSON.stringify({version:CACHE_VERSION,complete:true,assets}),{headers:{'Content-Type':'application/json'}}));
+}
+
+// A tab-owned worker performs cold downloads. The serving slot never doubles as manual staging.
+async function prepareRelease(scope, notify, options={}){
+  const {fresh=false,cacheMode='no-store',control=null,recent=[]}=options;
+  const prepare=async()=>{
+    const release=await readRelease(scope,cacheMode);
+    const active=await activeShellName();
+    if(fresh){
+      const staging=active===SHELL_CACHE?OTHER_SHELL_CACHE:SHELL_CACHE;
+      const expected=await fingerprintBuffer(release.bytes);
+      const marker=await caches.match(REBUILD_URL,{cacheName:staging});
+      if(!marker || await marker.text()!==expected)await caches.delete(staging);
+      const cache=await caches.open(staging);
+      await cache.put(REBUILD_URL,new Response(expected));
+      await cache.delete(READY_URL);
+      await populate(scope,cache,release,notify,{fresh,recent,control});
+      await navigator.locks.request(publishLock,async()=>{
+        if(staging===OTHER_SHELL_CACHE)await cache.put(SERVING_URL,new Response(CACHE_VERSION));
+        await caches.delete(active);
+      });
+      await cache.delete(REBUILD_URL);
+    }else{
+      const cache=await caches.open(active);
+      const repair=cacheMode==='reload';
+      if(!repair && (await cache.match(READY_URL))?.ok){
+        try{
+          const saved=await cache.match(LIST_URL);
+          if(saved && await fingerprint(saved)===await fingerprintBuffer(release.bytes)){
+            await verifyCachedAssets(cache,release.assets,scope);await verifyCoreHashes(cache);await notify(100);return;
           }
-        }
-      } catch (error) { failure = error; }
-    }
-    await Promise.all(Array.from({length: 10}, fill));
-    if (failure) throw failure;
-    if (control?.aborted) throw new Error('Offline repair cancelled');
-    await verifyCachedAssets(cache, assets, scope);
-    await cache.put(new URL(READY_URL, scope).href, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
-      {headers: {'Content-Type':'application/json'}}));
-  };
-  const prepare = async () => {
-    const active = await activeShellName();
-    if (fresh) {
-      const staging = active === SHELL_CACHE ? OTHER_SHELL_CACHE : SHELL_CACHE;
-      await caches.delete(staging); // Discard an abandoned, unpublished attempt.
-      try {
-        await populate(staging); // Hash every download, verify the entry set, then write the receipt.
-        await navigator.locks.request(publishLock, async () => {
-          if (staging === OTHER_SHELL_CACHE) {
-            const verified = await caches.open(staging);
-            await verified.put(SERVING_URL, new Response(CACHE_VERSION));
-          }
-          // When returning to the original slot, unlinking the alternate also
-          // removes its marker. Readers see a complete generation on either side.
-          await caches.delete(active);
-        });
-      } catch (error) {
-        // Even a quota error while publishing must leave the serving copy intact.
-        if (await activeShellName() !== staging) await caches.delete(staging);
-        throw error;
+        }catch{ /* Recheck packs if the ready copy has lost an entry. */ }
       }
-    } else {
-      await populate(active);
+      const recheck=repair||!!await cache.match(READY_URL);
+      await cache.delete(READY_URL);
+      await populate(scope,cache,release,notify,{recent,repair:recheck,control});
     }
-    if (!self.registration || self.registration.active === self.serviceWorker) await pruneOldCaches();
+    if(!self.registration || self.registration.active===self.serviceWorker)await pruneOldCaches();
   };
-  if (fresh && !navigator.locks?.request) throw new Error('This browser cannot safely replace the offline copy.');
-  if (navigator.locks?.request) {
-    const lockName = SHELL_CACHE + '@' + scope;
-    if (fresh) return navigator.locks.request(lockName, {ifAvailable:true}, lock => {
-      if (!lock) throw new Error('An offline download is already running in another tab.');
+  const lockName=SHELL_CACHE+'@'+scope;
+  if(fresh){
+    if(!navigator.locks?.request)throw Error('This browser cannot safely replace the offline copy.');
+    return navigator.locks.request(lockName,{ifAvailable:true},lock=>{
+      if(!lock)throw Error('An offline download is already running in another tab.');
       return prepare();
     });
-    return navigator.locks.request(lockName, prepare);
   }
-  return prepare();
+  return navigator.locks?.request?navigator.locks.request(lockName,prepare):prepare();
 }
-async function prepareCoreShell(scope) {
-  const prepare = async () => {
-    const listResponse = await download(LIST_URL, null, 'auto', 'default');
-    const list = await listResponse.clone().json();
-    if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
-    const cache = await openShellCache();
-    if ((await cache.match(READY_URL))?.ok) return;
-    await cache.put(LIST_URL,listResponse);
-    const coreFiles = list.files.filter(file => CORE_SHELL_RE.test(file.url));
-    const staged = new Set((await cache.keys()).map(request => request.url));
-    let next = 0, failure = null;
-    async function fill() {
-      try {
-        while (!failure && next < coreFiles.length) {
-          const {url, sha256} = coreFiles[next++];
-          const absolute = new URL(url, scope);
-          if (!absolute.href.startsWith(scope) || !/^[a-f0-9]{64}$/.test(sha256)) throw new Error('Invalid offline file');
-          if (staged.has(absolute.href)) {
-            const stored = await cache.match(absolute.href);
-            if (stored?.ok && await fingerprint(stored) === sha256) continue;
-          }
-          await cache.put(absolute.href, await download(absolute.href, sha256, 'auto', 'default'));
-        }
-      } catch (error) { failure = error; }
-    }
-    await Promise.all(Array.from({length: 6}, fill));
-    if (failure) throw failure;
+
+async function prepareCoreShell(scope){
+  const prepare=async()=>{
+    const release=await readRelease(scope,'no-store');
+    const cache=await openShellCache();
+    if((await cache.match(READY_URL))?.ok)return;
+    await populate(scope,cache,release,()=>{}, {coreOnly:true});
   };
-  if (navigator.locks?.request) return navigator.locks.request(SHELL_CACHE + '@' + scope, prepare);
-  return prepare();
+  return navigator.locks?.request?navigator.locks.request(SHELL_CACHE+'@'+scope,prepare):prepare();
 }
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -292,27 +358,11 @@ self.addEventListener('message', event => {
     const shared=typeof BroadcastChannel==='function'?new BroadcastChannel(SHELL_CACHE+'@'+scope):null;
     if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
     const fresh=freshLoader;
-    prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, true, fresh?{fresh:true,cacheMode:'no-store'}:{}).then(
+    prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, {fresh,recent:Array.isArray(event.data.recent)?event.data.recent:[]}).then(
       () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message})}).finally(()=>shared?.close());
     return;
   }
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
-  if(event.data?.type==='HAZZARD_WARM_VISITED'&&Array.isArray(event.data.urls)){
-    event.waitUntil((async()=>{
-      const cache=await openShellCache(),scope=self.registration.scope;
-      for(const raw of event.data.urls){
-        try{
-          const u=new URL(raw,scope);if(!u.href.startsWith(scope))continue;
-          const clean=u.origin+u.pathname;
-          if(!(await cache.match(clean))){
-            const resp=await fetch(clean,{cache:'force-cache'});
-            if(resp.ok&&resp.type==='basic')await cache.put(clean,resp);
-          }
-        }catch{}
-      }
-    })());
-    return;
-  }
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
     activationMethod='update tap';
@@ -339,7 +389,7 @@ self.addEventListener('message', event => {
           for (const client of clients) if (client.url.startsWith(self.registration.scope)) {
             client.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress, metrics });
           }
-        }, false, { cacheMode: 'reload', control });
+        }, { cacheMode: 'reload', control });
         const timeoutMs = port ? 20000 : 10000;
         let timer;
         try {
@@ -387,6 +437,22 @@ self.addEventListener('activate', event => {
     await self.clients.claim();
   })().catch(async e=>{await workerError('worker activate',e);throw e}));
 });
+let runtimeFiles;
+async function keepVisited(cache,url,response){
+  try{
+    if(!runtimeFiles){
+      const index=await cache.match(LIST_URL);
+      if(!index?.ok)return;
+      const list=await index.json();
+      if(list.version!==CACHE_VERSION)return;
+      runtimeFiles=new Map(list.files.map(f=>[new URL(f.url,self.registration.scope).href,f]));
+    }
+    const file=runtimeFiles.get(url);
+    if(!file)return;
+    const bytes=await response.arrayBuffer();
+    if(bytes.byteLength===file.bytes && await fingerprintBuffer(bytes)===file.sha256)await putOriginal(cache,{...file,absolute:url},bytes);
+  }catch{ /* A foreground read can finish even if the device cannot cache it. */ }
+}
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.headers.get('x-hazzard-offline') === '1') return;
@@ -410,8 +476,9 @@ self.addEventListener('fetch', event => {
       throw e;
     }
     if(!resp.ok)await workerError('worker fetch',downloadError('HTTP error',req.url,resp.status));
-    if (resp.ok && resp.type === 'basic' && req.mode !== 'navigate' && (lookup.pathname.startsWith(appPath + 'chapters/') || lookup.pathname.startsWith(appPath + 'data/'))) {
-      cache.put(cacheKey, resp.clone()).catch(() => {});
+    if(resp.ok && resp.type==='basic' && req.mode!=='navigate' &&
+       (lookup.pathname.startsWith(appPath+'chapters/')||lookup.pathname.startsWith(appPath+'data/'))){
+      event.waitUntil(keepVisited(cache,cacheKey,resp.clone()));
     }
     return resp;
   })());
