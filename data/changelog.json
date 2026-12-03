@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v398",
+      "date": "2026-12-03",
+      "changes": [
+        "Summary = Study, Book text = Read, and Quick revision = chapter Cram. Settings can download the offline copy again."
+      ]
+    },
+    {
       "version": "v397",
       "date": "2026-12-02",
       "changes": [
