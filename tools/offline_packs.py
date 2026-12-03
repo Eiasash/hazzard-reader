@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import struct
+import tempfile
 from pathlib import Path
 import re
 
@@ -40,7 +41,21 @@ def group_for(path, chapters):
     return ('search' if p.stem == 'search-index' else 'references'), None
 
 
-def build(root, paths, chapters, previous_packs):
+def replace_generated(path, payload):
+    if path.is_file() and path.read_bytes() == payload:
+        return
+    temp = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as file:
+            temp = Path(file.name)
+            file.write(payload)
+        temp.replace(path)
+    finally:
+        if temp:
+            temp.unlink(missing_ok=True)
+
+
+def build(root, paths, chapters):
     groups = defaultdict(list)
     members = defaultdict(set)
     for path in sorted(paths):
@@ -75,17 +90,20 @@ def build(root, paths, chapters, previous_packs):
             encoding, payload = 'identity', archive
         sha = hashlib.sha256(payload).hexdigest()
         dest = directory / f'{group}.{sha}.bin'
-        if not dest.is_file() or dest.read_bytes() != payload:
-            dest.write_bytes(payload)
+        replace_generated(dest, payload)
         packs.append({'id': group, 'url': './offline-packs/'+dest.name, 'sha256': sha,
                       'bytes': len(payload), 'encoding': encoding, 'chapters': ['law', 'articles'] if group == 'law-articles' else sorted(members[group])})
-    # Remove only artifacts named by the previous generated index and replaced in this build.
+    return sorted(files, key=lambda f: f['url']), packs
+
+
+def remove_replaced(root, previous_packs, packs):
+    # The new manifest is already committed to disk before old generated names are removed.
+    directory = root / 'offline-packs'
     current = {p['url'] for p in packs}
     for old in previous_packs:
         name = old['url']
         if name not in current and re.fullmatch(r'\./offline-packs/[\w-]+\.[0-9a-f]{64}\.bin', name):
             (directory / Path(name).name).unlink(missing_ok=True)
-    return sorted(files, key=lambda f: f['url']), packs
 
 
 def verify_pack_entries(pack, wire, entries):

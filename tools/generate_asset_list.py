@@ -140,10 +140,11 @@ html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
-from offline_packs import build as build_offline_packs
+from offline_packs import build as build_offline_packs, remove_replaced, replace_generated
 asset_list = ROOT / 'asset-list.json'
 previous_packs = json.loads(asset_list.read_bytes()).get('packs', []) if asset_list.exists() else []
-files, packs = build_offline_packs(ROOT, paths, pack_chapters, previous_packs)
-asset_list.write_text(json.dumps({'version': version, 'firstChapter': manifest['examYieldOrder'][0], 'files': files, 'packs': packs},
-                                separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
+files, packs = build_offline_packs(ROOT, paths, pack_chapters)
+index = {'version': version, 'firstChapter': manifest['examYieldOrder'][0], 'files': files, 'packs': packs}
+replace_generated(asset_list, (json.dumps(index, separators=(',', ':')) + '\n').encode('utf-8'))
+remove_replaced(ROOT, previous_packs, packs)
 print(f'{version}: {len(files)} files, {len(packs)} packs, {sum(p["bytes"] for p in packs):,} transfer bytes')
