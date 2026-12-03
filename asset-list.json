@@ -6038,8 +6038,8 @@
     },
     {
       "url": "./css/site.css",
-      "sha256": "029d99e9946f06d0af19ae39026cc8de32d2448558244362cb0d0ca18820ba84",
-      "bytes": 10683
+      "sha256": "e2cc866cc0351f59b292d4a8969ff788247220905f9cd507070db3e707b2cb98",
+      "bytes": 10661
     },
     {
       "url": "./css/study-plan.css",
@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "033068fe55d10fe6bc0f5ae8ec9c357180e64cbbc68fb618f8f646c6ce512e4d",
-      "bytes": 556792
+      "sha256": "5b8b0cdaf9bb7510cae52393417f5fe1183fb79afde8bde727162f0200156bae",
+      "bytes": 556860
     },
     {
       "url": "./js/answer-passage-aliases.js",
