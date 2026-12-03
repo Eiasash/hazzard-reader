@@ -1,5 +1,4 @@
 """Run after release edits: python tools/generate_asset_list.py. No site build needed."""
-import hashlib
 import json
 from collections import Counter
 from pathlib import Path
@@ -113,9 +112,14 @@ self_graded_question = re.compile(
     r'^\*\*\d+\.\s+[\s\S]+?\*\*[ \t]*\n+[ \t]*<details><summary>[^<]*</summary>[\s\S]*?</details>',
     re.MULTILINE,
 )
+pack_chapters = {}
 for chapter in manifest['chapters']:
     path = 'chapters/' + chapter['file']
     paths.add(path)
+    base_chapter = str(chapter['number'])
+    if base_chapter != 'articles':
+        base_chapter = base_chapter.removesuffix('s')
+    pack_chapters[path] = base_chapter
     text = (ROOT / path).read_text(encoding='utf-8')
     if chapter['kind'] == 'study':
         count = (len(re.findall(r'<details\b[^>]*\bdata-check-key=', text))
@@ -125,7 +129,9 @@ for chapter in manifest['chapters']:
         else:
             chapter.pop('drillCount', None)
     for image in re.findall(r'!\[[^\]]*\]\(([^)\s]+\.(?:png|jpe?g|gif|svg|webp))\)', text, re.I):
-        paths.add('chapters/' + image.rsplit('/', 1)[-1])
+        image_path = 'chapters/' + image.rsplit('/', 1)[-1]
+        paths.add(image_path)
+        pack_chapters.setdefault(image_path, base_chapter)
 manifest_path = ROOT / 'manifest.json'
 manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + '\n'
 if manifest_text != manifest_path.read_text(encoding='utf-8'):
@@ -134,12 +140,10 @@ html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
-files = []
-for path in sorted(paths):
-    data = (ROOT / path).read_bytes()
-    # GitHub Pages serves Git's LF text, even from a Windows CRLF checkout.
-    if Path(path).suffix in {'.html', '.md', '.js', '.json', '.css', '.webmanifest'}:
-        data = data.replace(b'\r\n', b'\n')
-    files.append({'url': './' + path, 'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data)})
-(ROOT / 'asset-list.json').write_text(json.dumps({'version': version, 'files': files}, indent=2) + '\n', encoding='utf-8', newline='\n')
-print(f'{version}: {len(files)} files, {sum(f["bytes"] for f in files):,} bytes')
+from offline_packs import build as build_offline_packs
+asset_list = ROOT / 'asset-list.json'
+previous_packs = json.loads(asset_list.read_bytes()).get('packs', []) if asset_list.exists() else []
+files, packs = build_offline_packs(ROOT, paths, pack_chapters, previous_packs)
+asset_list.write_text(json.dumps({'version': version, 'firstChapter': manifest['examYieldOrder'][0], 'files': files, 'packs': packs},
+                                separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
+print(f'{version}: {len(files)} files, {len(packs)} packs, {sum(p["bytes"] for p in packs):,} transfer bytes')

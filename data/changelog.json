@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v399",
+      "date": "2026-12-03",
+      "changes": [
+        "Faster offline download: the app is ready at once and the rest fills in"
+      ]
+    },
+    {
       "version": "v398",
       "date": "2026-12-03",
       "changes": [
