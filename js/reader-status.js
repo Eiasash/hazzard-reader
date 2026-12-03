@@ -115,13 +115,18 @@
     }
     function downloadAgain(){
       if(starting||preparing||!navigator.onLine||!sw?.controller||waiting()||registration?.installing)return;
-      retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;metrics=null;prepareError='';
+      metrics={readyToRead:complete};
+      retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;prepareError='';
       render();
       starting=prepareCold(true).catch(error=>{
         retryRebuild=true;prepareError=error.message||'Offline download interrupted';progress=null;
       }).finally(()=>{
         rebuilding=false;preparing=false;starting=null;requestStatus();
       });
+    }
+    async function yieldToReader(){
+      if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
+      await new Promise(r=>window.requestIdleCallback?requestIdleCallback(r,{timeout:250}):setTimeout(r,0));
     }
     function registerReader(manual=false){
       if(starting||!sw)return starting;
@@ -131,8 +136,7 @@
         const prior=await sw.getRegistration();
         const slowNet=!manual&&isSlowNet();
         if(!prior&&!manual){
-          if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
-          await new Promise(r=>setTimeout(r,1200));
+          await yieldToReader();
           if(!navigator.onLine)return;
         }
         const reg=await sw.register('sw.js');
@@ -145,8 +149,7 @@
         const alreadyReady=await confirmedOffline(sw.controller||readyReg?.active);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
-            if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
-            await new Promise(r=>setTimeout(r,1200));
+            await yieldToReader();
             if(!navigator.onLine||complete||reg.waiting)return;
           }
           preparing=true;progress=0;render();

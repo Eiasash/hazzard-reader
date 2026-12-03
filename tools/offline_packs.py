@@ -17,7 +17,7 @@ def group_for(path, chapters):
     p = Path(path)
     chapter = chapters.get(path)
     if path.startswith(('data/mark-units/', 'data/chapter-layout/', 'data/reader-references/', 'data/memory-aids/')):
-        chapter = p.stem.removesuffix('s')
+        chapter = p.stem if p.stem == 'articles' else p.stem.removesuffix('s')
     if chapter and chapter.isdigit():
         start = (int(chapter) - 1) // 4 * 4 + 1
         return f'chapters-{start:03d}-{start+3:03d}', chapter
@@ -36,7 +36,7 @@ def group_for(path, chapters):
     if path.startswith('data/drug-details/'):
         return 'drugs', None
     if path.startswith('chapters/'):
-        raise ValueError(f'No chapter assigned to {path}')
+        return 'chapter-art', None  # Art linked directly from the shell.
     return ('search' if p.stem == 'search-index' else 'references'), None
 
 
