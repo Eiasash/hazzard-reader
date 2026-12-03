@@ -79,11 +79,11 @@ const mediaTypes = {
   png:'image/png', webp:'image/webp', jpg:'image/jpeg', jpeg:'image/jpeg', svg:'image/svg+xml', gif:'image/gif'
 };
 
-async function downloadBytes(url, hash, priority, cacheMode) {
+async function downloadBytes(url, hash, priority, cacheMode, headers={'x-hazzard-offline':'1'}) {
   let failure;
   for (let attempt=0; attempt<2; attempt++) {
     try {
-      const response=await fetch(url,{cache:attempt?'no-store':cacheMode,priority,headers:{'x-hazzard-offline':'1'}});
+      const response=await fetch(url,{cache:attempt?'no-store':cacheMode,priority,headers});
       if(!response.ok)throw downloadError('Download failed',url,response.status);
       const bytes=await response.arrayBuffer();
       if(hash && await fingerprintBuffer(bytes)!==hash)throw downloadError('Hash mismatch',url,response.status);
@@ -363,6 +363,13 @@ self.addEventListener('message', event => {
       () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message})}).finally(()=>shared?.close());
     return;
   }
+  if(event.data?.type==='HAZZARD_WARM_VISITED' && Array.isArray(event.data.urls)){
+    const reply=done=>event.ports[0]?.postMessage({done});
+    if(event.source?.url?.startsWith(self.registration.scope) && (!event.data.version||event.data.version===CACHE_VERSION)){
+      event.waitUntil(warmVisited(event.data.urls).then(()=>reply(true),()=>reply(false)));
+    }else reply(false);
+    return;
+  }
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
@@ -439,20 +446,37 @@ self.addEventListener('activate', event => {
   })().catch(async e=>{await workerError('worker activate',e);throw e}));
 });
 let runtimeFiles;
+async function runtimeIndex(cache){
+  if(!runtimeFiles){
+    const index=await cache.match(LIST_URL);
+    if(!index?.ok)return;
+    const list=await index.json();
+    if(list.version!==CACHE_VERSION)return;
+    runtimeFiles=new Map(list.files.map(f=>[new URL(f.url,self.registration.scope).href,f]));
+  }
+  return runtimeFiles;
+}
 async function keepVisited(cache,url,response){
   try{
-    if(!runtimeFiles){
-      const index=await cache.match(LIST_URL);
-      if(!index?.ok)return;
-      const list=await index.json();
-      if(list.version!==CACHE_VERSION)return;
-      runtimeFiles=new Map(list.files.map(f=>[new URL(f.url,self.registration.scope).href,f]));
-    }
-    const file=runtimeFiles.get(url);
+    const file=(await runtimeIndex(cache))?.get(url);
     if(!file)return;
     const bytes=await response.arrayBuffer();
     if(bytes.byteLength===file.bytes && await fingerprintBuffer(bytes)===file.sha256)await putOriginal(cache,{...file,absolute:url},bytes);
   }catch{ /* A foreground read can finish even if the device cannot cache it. */ }
+}
+async function warmVisited(urls){
+  const cache=await openShellCache(),files=await runtimeIndex(cache);
+  if(!files)return;
+  await parallel([...new Set(urls)],4,async url=>{
+    const file=files.get(url);
+    if(!file || !(file.url.startsWith('./chapters/')||file.url.startsWith('./data/')))return;
+    try{
+      if(await cache.match(url))return;
+      // Reuse the original HTTP response when available, and verify it before writing.
+      const bytes=await downloadBytes(url,file.sha256,'low','force-cache',{});
+      if(bytes.byteLength===file.bytes)await putOriginal(cache,{...file,absolute:url},bytes);
+    }catch{ /* Other visited assets can still be saved after a failed request. */ }
+  });
 }
 self.addEventListener('fetch', event => {
   const req = event.request;
