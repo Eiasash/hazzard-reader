@@ -61,10 +61,19 @@ jobs:
               assert hashlib.sha256(data).hexdigest() == entry['sha256'], f"SHA-256 mismatch on {rel}"
               dst.write_bytes(data)
 
+          for pack in manifest.get('packs', []):
+              rel = pack['url'].removeprefix('./')
+              assert '..' not in pathlib.PurePosixPath(rel).parts, f"Unsafe path: {rel}"
+              data = (root / rel).read_bytes()
+              assert len(data) == pack['bytes'], f"Byte mismatch on {rel}"
+              assert hashlib.sha256(data).hexdigest() == pack['sha256'], f"SHA-256 mismatch on {rel}"
+              (out / rel).parent.mkdir(parents=True, exist_ok=True)
+              (out / rel).write_bytes(data)
+
           forbidden = ('CLAUDE.md', 'HISTORY.md', 'AGENTS.md', 'README.md', 'tools', 'data/mcq/all.json', 'data/mcq/official-overrides.json')
           for f in forbidden:
               assert not (out / f).exists(), f"Non-runtime path leaked into artifact: {f}"
-          print(f"Staged {len(manifest['files']) + 2} runtime files for {sw_ver}")
+          print(f"Staged {len(manifest['files']) + 2} runtime files and {len(manifest.get('packs', []))} packs for {sw_ver}")
           PY
 
       - name: Upload Pages artifact
