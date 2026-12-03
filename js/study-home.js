@@ -34,14 +34,6 @@ window.HazzardStudyHome = (() => {
     return finished;
   }
 
-  function startReading(order, keys) {
-    if (!order.length) return null;
-    const finished = completedChapters(keys);
-    if (!finished) return null;
-    const unread = order.find(id => !finished.has(id));
-    return {chapter: unread || order[0], reread: !unread};
-  }
-
   function readingCoverage(chapters, keys) {
     const finished = completedChapters(keys);
     for (const [id, kind, pattern] of [
@@ -150,5 +142,5 @@ window.HazzardStudyHome = (() => {
     watchDay(today, chapters, keys);
   }
 
-  return {refresh, startReading, catalog, libraryStats,statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
+  return {refresh, catalog, libraryStats,statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
 })();

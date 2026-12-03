@@ -493,7 +493,7 @@ window.HazzardFlashcards = (() => {
     const row = document.createElement('li');
     const launch=buttonFor('all'),name=document.createElement('strong'),detail=document.createElement('small');
     name.textContent='Flashcards';detail.textContent='Recall and grade one card at a time';launch.replaceChildren(name,detail);row.append(launch);
-    document.querySelector('[data-pane="practice"] .rows li')?.after(row);
+    element('resumePracticeRow')?.after(row);
     element('flashcardOrder').onclick=event=>{const choice=event.target.closest('[data-order]');if(choice&&choice.dataset.order!==session?.order)restart(choice.dataset.order);};
     element('flashcardRestart').addEventListener('click', () => restart(session.order,session.ids));
     element('flashcardReviewAgain').addEventListener('click', () => {

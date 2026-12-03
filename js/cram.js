@@ -146,26 +146,41 @@ window.HazzardCram = (() => {
     window.HazzardChapterContent?.wrapInlineCitations?.(host);
     window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
   }
+  async function revisionContent(study,includeNumbers){
+    const chapter=study.replace(/s$/,'');
+    const [numbers,aids]=await Promise.all([includeNumbers?keyNumbers():null,HazzardMemoryAids.forChapter(study)]);
+    return {chapter,row:numbers?.get(chapter),aids};
+  }
+  async function showRevision(host,study){
+    const body=document.createElement('div');host.replaceChildren(body);
+    try{
+      const {chapter,row,aids}=await revisionContent(study,true);
+      if(!row&&!aids.length){body.textContent='No quick revision cards for this chapter.';return;}
+      renderChapterBody(body,chapter,row,aids,false);
+      if(row){
+        const heading=document.createElement('h2');heading.textContent='Key numbers';
+        body.prepend(heading);
+      }
+      const group=body.querySelector('details.memory-aids');if(group)group.open=true;
+    }catch{
+      body.textContent='Revision cards could not load. ';
+      const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
+      retry.onclick=()=>showRevision(host,study);body.append(retry);
+    }
+  }
   // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
   // When the Study page already has its own Key numbers section, avoid repeating those bullets here.
   async function studyPanel(copy, study) {
-    const chapter = study.replace(/s$/, '');
-    const hasStudyNumbers = !!window.HazzardStudyPage?.hasNumbers?.(copy);
-    const includeNumbers = !hasStudyNumbers;
     const panel = document.createElement('details');
     panel.className = 'study-cram'; panel.id = 'chapter-cram'; panel.dataset.readerMetadata = 'cram-panel';
     const summary = document.createElement('summary');
-    summary.textContent = includeNumbers ? 'Cram: key numbers and memory aids' : 'Cram: memory aids';
+    summary.textContent = 'Quick revision';
     const body = document.createElement('div'); body.className = 'study-cram-body';
     panel.append(summary, body);
     async function fill() {
-      const [numbers, aids] = await Promise.all([
-        includeNumbers ? keyNumbers() : Promise.resolve(new Map()),
-        HazzardMemoryAids.forChapter(study)
-      ]);
-      const row = includeNumbers ? numbers.get(chapter) : null;
+      const includeNumbers=!window.HazzardStudyPage?.hasNumbers?.(copy);
+      const {chapter,row,aids}=await revisionContent(study,includeNumbers);
       if (!row && !aids.length) return false;
-      summary.textContent = row ? 'Cram: key numbers and memory aids' : 'Cram: memory aids · ' + aids.length;
       renderChapterBody(body, chapter, row, aids, true, includeNumbers);
       return true;
     }
@@ -173,13 +188,15 @@ window.HazzardCram = (() => {
       if (!(await fill())) return null;
     } catch {
       const message = document.createElement('p'); message.setAttribute('role', 'alert');
-      message.textContent = includeNumbers ? 'Key numbers and memory aids could not load.' : 'Memory aids could not load.';
+      message.textContent = 'Revision cards could not load.';
       const retry = document.createElement('button'); retry.type = 'button'; retry.textContent = 'Retry';
       retry.onclick = () => fill().then(found => { if (!found) panel.remove(); }).catch(() => {});
       body.replaceChildren(message, retry);
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
-    if (title) title.after(panel); else copy.prepend(panel);
+    const launch=document.createElement('a');launch.className='chapter-revision-link';launch.dataset.readerMetadata='revision-link';
+    launch.href='?chapter='+encodeURIComponent(study)+'&panel=revision';launch.textContent='Quick revision';
+    if (title) title.after(launch,panel); else copy.prepend(launch,panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
   }
@@ -201,7 +218,7 @@ window.HazzardCram = (() => {
     body.innerHTML = '<p class="meta" role="status">Loading cram sheet…</p>';
     const [missedRes, lawRes, numRes, aidRes, manifestRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers(), HazzardMemoryAids.load(), manifest()]);
     if (mine !== ticket) return;
-    let rows = null, statusText = 'Study pages could not load. Reconnect and open again.';
+    let rows = null, statusText = 'Chapter summaries could not load. Reconnect and open again.';
     if (numRes.status === 'fulfilled' && aidRes.status === 'fulfilled' && manifestRes.status === 'fulfilled') {
       const numbers = numRes.value, aids = aidRes.value.chapters || {};
       const titles = new Map(manifestRes.value.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
@@ -235,12 +252,12 @@ window.HazzardCram = (() => {
       if (r.id === 'law') {
         if (lawRes.status === 'fulfilled') {
           renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
-          slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open the study page</a></p>');
+          slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
         } else slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
         return;
       }
       renderChapterBody(slot, r.id, r.row, r.aids, false);
-      slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
+      slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open chapter summary</a></p>');
     }, true);
     if (snap) {
       const openIds = new Set();
@@ -262,11 +279,11 @@ window.HazzardCram = (() => {
             if (id === 'law') {
               if (lawRes.status === 'fulfilled') {
                 renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
-                slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open the study page</a></p>');
+                slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
               }
             } else {
               renderChapterBody(slot, r.id, r.row, r.aids, false);
-              slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open the study page</a></p>');
+              slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open chapter summary</a></p>');
             }
           }
           if (openNested && slot) {
@@ -290,5 +307,5 @@ window.HazzardCram = (() => {
       requestAnimationFrame(applyScroll);
     }
   }
-  return {render, studyPanel};
+  return {render, studyPanel, showRevision};
 })();

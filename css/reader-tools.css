@@ -186,7 +186,6 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 #chapterRows .library-row{position:relative;grid-template-columns:minmax(0,1fr) auto;gap:8px;min-height:0;padding:5px 0}
 #chapterRows .library-row>.chapter-name{border:0;background:transparent;padding:6px 0;text-align:start;align-self:stretch;color:var(--ink);font:650 var(--type-control)/1.3 var(--ui)}
 #chapterRows .chapter-name::after{content:"";position:absolute;inset:0}
-#chapterRows .library-study{position:relative;z-index:1;min-width:44px;padding-inline:7px}
 .library-status,.library-exams{display:block;margin-block-start:3px;color:var(--muted);font:500 var(--type-small)/1.35 var(--ui)}
 .library-exams{font-weight:400}
 

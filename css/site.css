@@ -99,3 +99,22 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
     padding-inline-end:max(12px,calc(var(--companion-width,0px) + max(16px,(var(--vv-width,100vw) - var(--reader-outline-width,0px) - var(--companion-width,0px) - calc(860px * var(--fs,1)))/2)))!important;
   }
 }
+
+/* Chapter and practice navigation */
+#library .chapter-search-label{display:block;grid-column:1/-1;width:100%;color:var(--ink);font-weight:650}
+.chapter-revision-link,.practice-group>summary,#revisionBack,#redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
+.chapter-revision-link{display:inline-flex;align-items:center;padding:0 14px;margin-block:6px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:650 var(--type-control)/1.3 var(--ui)}
+#copy #chapter-cram:not([open]),.chapter-revision-link:has(+ #chapter-cram[open]){display:none}
+#panel .practice-group{border-block-end:1px solid var(--rule);padding:4px 0}
+#panel .practice-group>summary{display:list-item;align-content:center;padding:10px 6px;cursor:pointer;font:650 var(--type-control)/1.4 var(--ui);color:var(--ink)}
+#panel .practice-group .practice-routes{margin:2px 0 10px}
+#panel #changedQuestions>.meta{padding:8px 6px;color:var(--muted)}
+#panel [data-pane="revision"]{padding-inline:var(--row-pad-inline)}
+#revisionChapter{font-weight:650}
+#revisionBack{margin-block-end:12px}
+#chapterHeader .chapter-switch button:focus-visible,#desk a:focus-visible,#library :is(input,a,button):focus-visible,#panel :is(a,button,summary):focus-visible,.chapter-revision-link:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+
+#library>.route-heading{display:block}
+
+#practiceMoreGroup summary,#revisionCards summary{display:list-item;align-content:center;min-block-size:44px;padding-block:8px;box-sizing:border-box}
+#revisionCards :is(.memory-aid-source a,.cram-cite){display:inline-flex;align-items:center;justify-content:center;min-inline-size:44px;min-block-size:44px;box-sizing:border-box}
