@@ -146,23 +146,26 @@ window.HazzardCram = (() => {
     window.HazzardChapterContent?.wrapInlineCitations?.(host);
     window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
   }
-  async function revisionContent(copy,study){
+  async function revisionContent(study,includeNumbers){
     const chapter=study.replace(/s$/,'');
-    const includeNumbers=!window.HazzardStudyPage?.hasNumbers?.(copy);
     const [numbers,aids]=await Promise.all([includeNumbers?keyNumbers():null,HazzardMemoryAids.forChapter(study)]);
-    return {chapter,row:numbers?.get(chapter),aids,includeNumbers};
+    return {chapter,row:numbers?.get(chapter),aids};
   }
-  async function showRevision(host,copy,study){
+  async function showRevision(host,study){
     const body=document.createElement('div');host.replaceChildren(body);
     try{
-      const {chapter,row,aids,includeNumbers}=await revisionContent(copy,study);
+      const {chapter,row,aids}=await revisionContent(study,true);
       if(!row&&!aids.length){body.textContent='No quick revision cards for this chapter.';return;}
-      renderChapterBody(body,chapter,row,aids,false,includeNumbers);
+      renderChapterBody(body,chapter,row,aids,false);
+      if(row){
+        const heading=document.createElement('h2');heading.textContent='Key numbers';
+        body.prepend(heading);
+      }
       const group=body.querySelector('details.memory-aids');if(group)group.open=true;
     }catch{
       body.textContent='Revision cards could not load. ';
       const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
-      retry.onclick=()=>showRevision(host,copy,study);body.append(retry);
+      retry.onclick=()=>showRevision(host,study);body.append(retry);
     }
   }
   // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
@@ -175,7 +178,8 @@ window.HazzardCram = (() => {
     const body = document.createElement('div'); body.className = 'study-cram-body';
     panel.append(summary, body);
     async function fill() {
-      const {chapter,row,aids,includeNumbers}=await revisionContent(copy,study);
+      const includeNumbers=!window.HazzardStudyPage?.hasNumbers?.(copy);
+      const {chapter,row,aids}=await revisionContent(study,includeNumbers);
       if (!row && !aids.length) return false;
       renderChapterBody(body, chapter, row, aids, true, includeNumbers);
       return true;

@@ -18,8 +18,19 @@ function downloadError(code,url,status){
 }
 // Release caches activate only after the reader's update tap.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
-// A reader can replace this cache while the controlling worker stays alive.
-function openShellCache() { return caches.open(SHELL_CACHE); }
+// The second slot carries its own serving marker. A missing marker selects the
+// original name, including copies installed before the first manual rebuild.
+const OTHER_SHELL_CACHE = SHELL_CACHE + '-alternate';
+const SERVING_URL = './.offline-serving';
+const publishLock = SHELL_CACHE + '@publish@' + new URL('./', self.location.href).href;
+async function activeShellName() {
+  return await caches.match(SERVING_URL, {cacheName: OTHER_SHELL_CACHE}) ? OTHER_SHELL_CACHE : SHELL_CACHE;
+}
+function openShellCache() {
+  const open = async () => caches.open(await activeShellName());
+  // Pin the Cache handle before a concurrent promotion can unlink its name.
+  return navigator.locks ? navigator.locks.request(publishLock, {mode:'shared'}, open) : open();
+}
 const SHELL_URL = './index.html';
 const LIST_URL = './asset-list.json';
 const READY_URL = './.offline-ready';
@@ -50,9 +61,9 @@ function currentOrOlderShell(name) {
   const match = /^hazzard-shell-v(\d+)(?:-|$)/.exec(name);
   return match && Number(match[1]) <= Number(CACHE_VERSION.slice(1));
 }
-async function pruneOldCaches(includeCurrent = false) {
+async function pruneOldCaches() {
   const keys = await caches.keys();
-  await Promise.all(keys.filter(k => currentOrOlderShell(k) && (includeCurrent || k !== SHELL_CACHE)).map(k => caches.delete(k)));
+  await Promise.all(keys.filter(k => currentOrOlderShell(k) && k !== SHELL_CACHE && k !== OTHER_SHELL_CACHE).map(k => caches.delete(k)));
 }
 async function fingerprintBuffer(buffer) {
   const digest = await crypto.subtle.digest('SHA-256', buffer);
@@ -80,14 +91,12 @@ async function download(url, hash, priority = 'auto', cacheMode = 'no-store') {
 // older reader uses the same hash checks and never replaces its active cache early.
 async function prepareRelease(scope, notify, background = false, options = {}) {
   const { cacheMode = null, control = null, fresh = false } = options;
-  const prepare = async () => {
+  const populate = async cacheName => {
     const listResponse = await download(LIST_URL, null, 'auto', cacheMode || 'no-store');
     const listBuf = await listResponse.arrayBuffer();
     const list = JSON.parse(new TextDecoder().decode(listBuf));
     if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
-    // Verify the live release before removing the last usable copy.
-    if (fresh) await pruneOldCaches(true);
-    const cache = await caches.open(SHELL_CACHE);
+    const cache = await caches.open(cacheName);
     const savedList = await cache.match(LIST_URL);
     const assets = [LIST_URL, ...list.files.map(file => file.url)];
     if (!cacheMode && savedList?.ok && await fingerprint(savedList) === await fingerprintBuffer(listBuf)) {
@@ -95,7 +104,6 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
         const saved=await cache.match(READY_URL), receipt=saved?.ok&&await saved.json();
         if(receipt.complete&&receipt.version===CACHE_VERSION&&receipt.assets?.length===assets.length&&assets.every((url,i)=>url===receipt.assets[i])){
           await verifyCachedAssets(cache,assets,scope);await verifyCoreHashes(cache);await notify(100);
-          if(!self.registration||self.registration.active===self.serviceWorker)await pruneOldCaches();
           return;
         }
       } catch { /* A missing or unreadable entry will be checked and repaired below. */ }
@@ -105,7 +113,7 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
     const staged = new Set((await cache.keys()).map(request => request.url));
     const previous = [];
     for (const name of fresh ? [] : await caches.keys()) {
-      if (name === SHELL_CACHE || !name.startsWith('hazzard-shell-')) continue;
+      if (name === SHELL_CACHE || name === OTHER_SHELL_CACHE || !name.startsWith('hazzard-shell-')) continue;
       const old = await caches.open(name);
       const [keys, manifest] = await Promise.all([old.keys(), old.match(LIST_URL)]);
       if (!keys.length) continue;
@@ -166,8 +174,34 @@ async function prepareRelease(scope, notify, background = false, options = {}) {
     await verifyCachedAssets(cache, assets, scope);
     await cache.put(new URL(READY_URL, scope).href, new Response(JSON.stringify({version: CACHE_VERSION, complete: true, assets}),
       {headers: {'Content-Type':'application/json'}}));
+  };
+  const prepare = async () => {
+    const active = await activeShellName();
+    if (fresh) {
+      const staging = active === SHELL_CACHE ? OTHER_SHELL_CACHE : SHELL_CACHE;
+      await caches.delete(staging); // Discard an abandoned, unpublished attempt.
+      try {
+        await populate(staging); // Hash every download, verify the entry set, then write the receipt.
+        await navigator.locks.request(publishLock, async () => {
+          if (staging === OTHER_SHELL_CACHE) {
+            const verified = await caches.open(staging);
+            await verified.put(SERVING_URL, new Response(CACHE_VERSION));
+          }
+          // When returning to the original slot, unlinking the alternate also
+          // removes its marker. Readers see a complete generation on either side.
+          await caches.delete(active);
+        });
+      } catch (error) {
+        // Even a quota error while publishing must leave the serving copy intact.
+        if (await activeShellName() !== staging) await caches.delete(staging);
+        throw error;
+      }
+    } else {
+      await populate(active);
+    }
     if (!self.registration || self.registration.active === self.serviceWorker) await pruneOldCaches();
   };
+  if (fresh && !navigator.locks?.request) throw new Error('This browser cannot safely replace the offline copy.');
   if (navigator.locks?.request) {
     const lockName = SHELL_CACHE + '@' + scope;
     if (fresh) return navigator.locks.request(lockName, {ifAvailable:true}, lock => {
@@ -183,7 +217,7 @@ async function prepareCoreShell(scope) {
     const listResponse = await download(LIST_URL, null, 'auto', 'default');
     const list = await listResponse.clone().json();
     if (list.version !== CACHE_VERSION || !list.files?.length) throw new Error('Wrong offline file list');
-    const cache = await caches.open(SHELL_CACHE);
+    const cache = await openShellCache();
     if ((await cache.match(READY_URL))?.ok) return;
     await cache.put(LIST_URL,listResponse);
     const coreFiles = list.files.filter(file => CORE_SHELL_RE.test(file.url));
@@ -242,7 +276,7 @@ async function verifyCoreHashes(cache) {
   }
 }
 async function offlineStatus() {
-  const cache = await caches.open(SHELL_CACHE);
+  const cache = await openShellCache();
   const ready = await cache.match(READY_URL);
   const status = ready && await ready.json();
   if (status?.version !== CACHE_VERSION || status.complete !== true || !status.assets?.length) throw new Error('Update incomplete');
@@ -291,7 +325,7 @@ self.addEventListener('message', event => {
         await self.skipWaiting();
         return;
       } catch (initialError) {
-        const cache = await caches.open(SHELL_CACHE);
+        const cache = await openShellCache();
         await cache.delete(READY_URL).catch(() => {});
         if (!online) {
           report({ phase: 'error', error: initialError?.message || 'Update incomplete while offline' });
@@ -341,7 +375,7 @@ self.addEventListener('message', event => {
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    const cache = await caches.open(SHELL_CACHE);
+    const cache = await openShellCache();
     let ready = false;
     try {
       if ((await cache.match(READY_URL))?.ok) { await offlineStatus(); ready = true; }

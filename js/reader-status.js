@@ -24,7 +24,7 @@
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? 'Update downloading - tap again in a moment' : 'Update ready - tap to reload'; }
-      else if (prepareError) { state='incomplete';text='Offline download interrupted'; }
+      else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = !progress ? 'Preparing offline copy' : 'Downloading for offline use · ' + progress + '%'; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
@@ -50,7 +50,7 @@
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError||(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy');}
+        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy');}
       }
       const again=document.getElementById('redownloadOffline');
       if(again){
@@ -68,6 +68,25 @@
       legacy.hidden = false;
     }
     function requestStatus() { sw?.controller?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS' }); render(); }
+    function confirmedOffline(worker) {
+      if (!worker) return Promise.resolve(false);
+      return new Promise(resolve => {
+        const finish = ready => {
+          clearTimeout(timer);
+          sw.removeEventListener('message', receive);
+          resolve(ready);
+        };
+        const receive = event => {
+          const data=event.data;
+          if (event.source===worker && data?.type==='HAZZARD_OFFLINE_STATUS' && !Number.isFinite(data.progress)) {
+            finish(data.version===VERSION && data.complete===true);
+          }
+        };
+        const timer=setTimeout(()=>finish(false),3000);
+        sw.addEventListener('message',receive);
+        try {worker.postMessage({type:'HAZZARD_OFFLINE_STATUS'});} catch {finish(false);}
+      });
+    }
     function prepareCold(fresh=false) {
       return new Promise((resolve,reject) => {
         const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION)+(fresh?'&fresh=1':''),location.href));
@@ -113,10 +132,7 @@
         const readyReg=await sw.ready.catch(()=>null);
         const warmUrls=[...new Set(performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.startsWith(location.origin)&&/\/(?:chapters|data)\//.test(u)))];
         if(warmUrls.length)(sw.controller||readyReg?.active)?.postMessage({type:'HAZZARD_WARM_VISITED',urls:warmUrls});
-        requestStatus();
-        const shellCache=await window.caches?.open('hazzard-shell-'+VERSION+'-sources').catch(()=>null);
-        const readyReceipt=await shellCache?.match('./.offline-ready').then(r=>r?.ok?r.json():null).catch(()=>null);
-        const alreadyReady=!!(readyReceipt?.complete&&readyReceipt.version===VERSION);
+        const alreadyReady=await confirmedOffline(sw.controller||readyReg?.active);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
             if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
