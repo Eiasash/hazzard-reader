@@ -7,6 +7,48 @@
     return !!(conn?.saveData || ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
       (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140)));
   }
+  // Requests begun before the first controller claimed this document never ran
+  // through its fetch handler. Resource Timing covers fetches and book images.
+  function firstVisitHandoff(sw) {
+    if (!sw || performance.getEntriesByType('navigation')[0]?.workerStart) return;
+    const scope=new URL('./',location.href).href, seen=new Set();
+    let worker=null, claimedAt=sw.controller?performance.now():Infinity;
+    sw.addEventListener('controllerchange',()=>{
+      if(sw.controller)claimedAt=Math.min(claimedAt,performance.now());
+    });
+    function collect(entries){
+      const added=[];
+      for(const entry of entries){
+        if(entry.workerStart || entry.startTime>claimedAt || entry.responseStatus>=400)continue;
+        const url=entry.name.split(/[?#]/,1)[0];
+        if(seen.has(url)||!(url.startsWith(scope+'chapters/')||url.startsWith(scope+'data/')))continue;
+        seen.add(url);added.push(url);
+      }
+      if(worker && added.length && worker.state!=='redundant'){
+        worker.postMessage({type:'HAZZARD_WARM_VISITED',version:VERSION,urls:added});
+      }
+    }
+    if(window.PerformanceObserver?.supportedEntryTypes?.includes('resource')){
+      const observer=new PerformanceObserver(list=>collect(list.getEntries()));
+      observer.observe({type:'resource',buffered:true});
+    }
+    return (active,wait)=>{
+      if(!active||worker)return;
+      collect(performance.getEntriesByType('resource'));
+      worker=active;
+      if(!seen.size)return;
+      const message={type:'HAZZARD_WARM_VISITED',version:VERSION,urls:[...seen]};
+      if(!wait){worker.postMessage(message);return;}
+      return new Promise(resolve=>{
+        const channel=new MessageChannel();
+        const finish=()=>{clearTimeout(timer);channel.port1.close();resolve();};
+        const timer=setTimeout(finish,15000); // An older worker may not acknowledge the handoff.
+        channel.port1.onmessage=finish;
+        try{worker.postMessage(message,[channel.port2]);}catch{finish();}
+      });
+    };
+  }
+  const handoffFirstVisit=firstVisitHandoff(navigator.serviceWorker);
   function start() {
     const updateButton = document.createElement('button');
     updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
@@ -62,7 +104,7 @@
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy');}
+        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet&&!starting?'Paused on slow/data-saver connection':'Preparing offline copy');}
       }
       const again=document.getElementById('redownloadOffline');
       if(again){
@@ -146,7 +188,9 @@
         }
         watch(reg.installing);
         const readyReg=await sw.ready.catch(()=>null);
-        const alreadyReady=await confirmedOffline(sw.controller||readyReg?.active);
+        const worker=sw.controller||readyReg?.active;
+        await handoffFirstVisit?.(worker,slowNet);
+        const alreadyReady=await confirmedOffline(worker);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
             await yieldToReader();
