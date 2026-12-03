@@ -197,12 +197,14 @@ window.HazzardChanged = (() => {
       details.addEventListener('toggle',populateList);
       if(details.open)populateList();
       details.append(list);
-      if(!questions.length && !optional.length){host.replaceChildren();host.hidden=true;return;}
+      if(!questions.length && !optional.length){
+        const empty=document.createElement('p');empty.className='meta';empty.textContent='Changed questions · none to redo';host.replaceChildren(empty);return;
+      }
       host.hidden=false;
       const row = document.createElement('a');
       row.className = 'sim-entry changed-run';
       const title = document.createElement('strong'), count = document.createElement('small');
-      title.textContent = 'Redo updated questions';
+      title.textContent = 'Changed questions';
       if (questions.length) {
         row.href = '?chapter=bank&redo=1&q=' + encodeURIComponent(questions[0].id);
         count.textContent = questions.length + ' to redo';
@@ -213,7 +215,7 @@ window.HazzardChanged = (() => {
         const link = document.createElement('a');
         link.className = 'sim-entry';
         link.href = '?chapter=bank&redo=optional';
-        link.textContent = 'Optional practice · ' + optional.length + ' wording updates';
+        link.textContent = 'Changed questions · ' + optional.length + ' wording updates';
         host.append(link);
       }
     } catch {
@@ -224,8 +226,6 @@ window.HazzardChanged = (() => {
   }
   const pane = document.querySelector('[data-pane="practice"]');
   if (pane) {
-    const host = document.createElement('li'); host.id = 'changedQuestions'; host.hidden = true;
-    pane.querySelector('.practice-routes').append(host);
     new MutationObserver(() => { if (!pane.hidden) refresh(); }).observe(pane, {attributes:true,attributeFilter:['hidden']});
   }
   const appearanceStatus = document.getElementById('appearanceStatus');

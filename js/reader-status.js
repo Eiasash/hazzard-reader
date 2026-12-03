@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v397', RELEASED = '02.12.2026';
+  const VERSION = 'v398', RELEASED = '03.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -15,7 +15,7 @@
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '';
-    let metrics=null;
+    let metrics=null, rebuilding=false;
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const waiting = () => registration?.waiting || newerController;
     function render() {
@@ -50,7 +50,13 @@
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled;status.textContent=complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy';}
+        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError||(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy');}
+      }
+      const again=document.getElementById('redownloadOffline');
+      if(again){
+        const reason=!sw?.controller?'The reader is still starting.':!navigator.onLine?'Reconnect to download the offline copy.':
+          waiting()||registration?.installing?'Finish the reader update first.':starting||preparing?'The offline download is in progress.':'';
+        setButtonUnavailable(again,reason);
       }
       const storage = window.HazzardStorage?.status;
       const protection = storage?.error ? 'check backup' : storage?.persisted === true ? 'protected' : storage?.persisted === false ? 'not protected' : '';
@@ -62,7 +68,7 @@
       legacy.hidden = false;
     }
     function requestStatus() { sw?.controller?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS' }); render(); }
-    function prepareCold() {
+    function prepareCold(fresh=false) {
       return new Promise((resolve,reject) => {
         const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION),location.href));
         const fail=error=>{loader.terminate();reject(error);};
@@ -73,7 +79,17 @@
           if(data.prepared){loader.terminate();resolve();return;}
           if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
-        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
+        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION,fresh});
+      });
+    }
+    function downloadAgain(){
+      if(starting||preparing||!navigator.onLine||!sw?.controller||waiting()||registration?.installing)return;
+      rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;metrics=null;prepareError='';
+      render();
+      starting=prepareCold(true).catch(error=>{
+        prepareError=error.message||'Offline download interrupted';progress=null;
+      }).finally(()=>{
+        rebuilding=false;preparing=false;starting=null;requestStatus();
       });
     }
     function registerReader(manual=false){
@@ -215,13 +231,14 @@
           progress=Math.max(0,Math.min(100,Math.floor(data.progress)));progressVersion=data.version;
         }
         if (event.source === sw.controller) {
-          complete = data.version === VERSION && data.complete === true;
+          complete = !rebuilding && data.version === VERSION && data.complete === true;
           if(complete&&!registration?.installing)progress=null;
           newerController = data.version !== VERSION && data.complete === true;
         }
         render();
       });
       sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
+      document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
       document.getElementById('downloadOffline')?.addEventListener('click',()=>registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });
       registerReader();

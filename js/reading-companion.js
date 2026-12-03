@@ -217,5 +217,5 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
