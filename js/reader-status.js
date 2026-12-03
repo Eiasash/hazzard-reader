@@ -70,16 +70,16 @@
     function requestStatus() { sw?.controller?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS' }); render(); }
     function prepareCold(fresh=false) {
       return new Promise((resolve,reject) => {
-        const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION),location.href));
+        const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION)+(fresh?'&fresh=1':''),location.href));
         const fail=error=>{loader.terminate();reject(error);};
-        loader.onerror=()=>fail(Error('Offline download interrupted'));
+        loader.onerror=event=>{if(fresh)event.preventDefault();fail(Error('Offline download interrupted'));};
         loader.onmessage=event=>{
           const data=event.data;
           if(data.error){fail(Error(data.error));return;}
           if(data.prepared){loader.terminate();resolve();return;}
           if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
-        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION,fresh});
+        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
       });
     }
     function downloadAgain(){

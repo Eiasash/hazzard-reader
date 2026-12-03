@@ -10608,8 +10608,8 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "1cee21c4694fbe898f9e025dc3c3c394eee856b9d7a8de425e29b948aa0b4139",
-      "bytes": 15578
+      "sha256": "6eb50f069f6e315791d5c8f155a84bdd70984c92ccccf0a2f78cd1c8f3a7e81b",
+      "bytes": 15632
     },
     {
       "url": "./js/reader-storage.js",
