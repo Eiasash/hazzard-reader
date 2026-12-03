@@ -432,7 +432,7 @@ window.HazzardSections = (() => {
     } catch {}
   }
 
-  function buildRecentChapters(currentBase) {
+  function recentChapters(currentBase) {
     const byBase = new Map();
     const consider = (chapterStr, at, fallbackTitle) => {
       if (typeof chapterStr !== 'string' || !Number.isFinite(at)) return;
@@ -461,6 +461,7 @@ window.HazzardSections = (() => {
     try {
       const raw = localStorage.getItem('hazzard-place-v1');
       const places = raw ? JSON.parse(raw) : null;
+      if(places?.last)consider(places.last.chapter,places.last.at,places.last.title);
       const chapters = places?.chapters;
       if (chapters && typeof chapters === 'object') {
         for (const [key, entry] of Object.entries(chapters)) {
@@ -469,7 +470,10 @@ window.HazzardSections = (() => {
         }
       }
     } catch {}
-    const recent = [...byBase.values()].sort((a, b) => b.at - a.at).slice(0, 5);
+    return [...byBase.values()].sort((a, b) => b.at - a.at).slice(0, 5);
+  }
+  function buildRecentChapters(currentBase) {
+    const recent=recentChapters(currentBase);
     if (!recent.length) return null;
 
     const section = document.createElement('section');
@@ -737,5 +741,5 @@ window.HazzardSections = (() => {
       }
     }
   }
-  return {loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
+  return {recentChapterIds:()=>recentChapters('').map(item=>item.base),loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
 })();

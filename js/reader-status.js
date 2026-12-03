@@ -1,12 +1,54 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v398', RELEASED = '03.12.2026';
+  const VERSION = 'v399', RELEASED = '03.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
     return !!(conn?.saveData || ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
       (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140)));
   }
+  // Requests begun before the first controller claimed this document never ran
+  // through its fetch handler. Resource Timing covers fetches and book images.
+  function firstVisitHandoff(sw) {
+    if (!sw || performance.getEntriesByType('navigation')[0]?.workerStart) return;
+    const scope=new URL('./',location.href).href, seen=new Set();
+    let worker=null, claimedAt=sw.controller?performance.now():Infinity;
+    sw.addEventListener('controllerchange',()=>{
+      if(sw.controller)claimedAt=Math.min(claimedAt,performance.now());
+    });
+    function collect(entries){
+      const added=[];
+      for(const entry of entries){
+        if(entry.workerStart || entry.startTime>claimedAt || entry.responseStatus>=400)continue;
+        const url=entry.name.split(/[?#]/,1)[0];
+        if(seen.has(url)||!(url.startsWith(scope+'chapters/')||url.startsWith(scope+'data/')))continue;
+        seen.add(url);added.push(url);
+      }
+      if(worker && added.length && worker.state!=='redundant'){
+        worker.postMessage({type:'HAZZARD_WARM_VISITED',version:VERSION,urls:added});
+      }
+    }
+    if(window.PerformanceObserver?.supportedEntryTypes?.includes('resource')){
+      const observer=new PerformanceObserver(list=>collect(list.getEntries()));
+      observer.observe({type:'resource',buffered:true});
+    }
+    return (active,wait)=>{
+      if(!active||worker)return;
+      collect(performance.getEntriesByType('resource'));
+      worker=active;
+      if(!seen.size)return;
+      const message={type:'HAZZARD_WARM_VISITED',version:VERSION,urls:[...seen]};
+      if(!wait){worker.postMessage(message);return;}
+      return new Promise(resolve=>{
+        const channel=new MessageChannel();
+        const finish=()=>{clearTimeout(timer);channel.port1.close();resolve();};
+        const timer=setTimeout(finish,15000); // An older worker may not acknowledge the handoff.
+        channel.port1.onmessage=finish;
+        try{worker.postMessage(message,[channel.port2]);}catch{finish();}
+      });
+    };
+  }
+  const handoffFirstVisit=firstVisitHandoff(navigator.serviceWorker);
   function start() {
     const updateButton = document.createElement('button');
     updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
@@ -15,21 +57,33 @@
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '';
-    let metrics=null, rebuilding=false;
+    let metrics=null, rebuilding=false, retryRebuild=false;
+    // Snapshot on navigation so the manual download itself never reads notebook storage.
+    let recent=[];
+    function rememberPriorities(){
+      const id=new URL(location.href).searchParams.get('chapter')||'';
+      const current=/^(?:\d+s?|laws?|articles)$/.test(id)?[id==='articles'?id:id.replace(/s$/,'')]:[];
+      recent=[...new Set([...current,...(window.HazzardSections?.recentChapterIds()||[])])].slice(0,5);
+    }
+    rememberPriorities();
+    document.addEventListener('reader-route-ready',rememberPriorities);
+    addEventListener('storage',event=>{if(event.key==='hazzard-place-v1')rememberPriorities();});
+    addEventListener('hazzard-notebook-restored',rememberPriorities);
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const waiting = () => registration?.waiting || newerController;
     function render() {
       const slowNet = isSlowNet();
+      const progressText=metrics?.readyToRead && progress!==null?'Ready to read · offline copy '+progress+'%':
+        progress?'Downloading for offline use · '+progress+'%':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? 'Update downloading - tap again in a moment' : 'Update ready - tap to reload'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':'Offline download interrupted'; }
-      else if (preparing || registration?.installing) { state = 'downloading'; text = !progress ? 'Preparing offline copy' : 'Downloading for offline use · ' + progress + '%'; }
+      else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       const downloading = !waiting() && progress !== null && navigator.onLine;
-      const progressText = progress ? 'Downloading for offline use · ' + progress + '%' : 'Preparing offline copy';
       detail.dataset.readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       detail.dataset.status = state;
       updateButton.hidden = state !== 'waiting';
@@ -50,7 +104,7 @@
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet?'Paused on slow/data-saver connection':'Preparing offline copy');}
+        if(status){status.hidden=!download.disabled&&!prepareError;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':downloading?progressText:slowNet&&!starting?'Paused on slow/data-saver connection':'Preparing offline copy');}
       }
       const again=document.getElementById('redownloadOffline');
       if(again){
@@ -98,18 +152,23 @@
           if(data.prepared){loader.terminate();resolve();return;}
           if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
-        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION});
+        loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION,recent});
       });
     }
     function downloadAgain(){
       if(starting||preparing||!navigator.onLine||!sw?.controller||waiting()||registration?.installing)return;
-      rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;metrics=null;prepareError='';
+      metrics={readyToRead:complete};
+      retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;prepareError='';
       render();
       starting=prepareCold(true).catch(error=>{
-        prepareError=error.message||'Offline download interrupted';progress=null;
+        retryRebuild=true;prepareError=error.message||'Offline download interrupted';progress=null;
       }).finally(()=>{
         rebuilding=false;preparing=false;starting=null;requestStatus();
       });
+    }
+    async function yieldToReader(){
+      if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
+      await new Promise(r=>window.requestIdleCallback?requestIdleCallback(r,{timeout:250}):setTimeout(r,0));
     }
     function registerReader(manual=false){
       if(starting||!sw)return starting;
@@ -119,8 +178,7 @@
         const prior=await sw.getRegistration();
         const slowNet=!manual&&isSlowNet();
         if(!prior&&!manual){
-          if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
-          await new Promise(r=>setTimeout(r,1200));
+          await yieldToReader();
           if(!navigator.onLine)return;
         }
         const reg=await sw.register('sw.js');
@@ -130,13 +188,12 @@
         }
         watch(reg.installing);
         const readyReg=await sw.ready.catch(()=>null);
-        const warmUrls=[...new Set(performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.startsWith(location.origin)&&/\/(?:chapters|data)\//.test(u)))];
-        if(warmUrls.length)(sw.controller||readyReg?.active)?.postMessage({type:'HAZZARD_WARM_VISITED',urls:warmUrls});
-        const alreadyReady=await confirmedOffline(sw.controller||readyReg?.active);
+        const worker=sw.controller||readyReg?.active;
+        await handoffFirstVisit?.(worker,slowNet);
+        const alreadyReady=await confirmedOffline(worker);
         if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
-            if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
-            await new Promise(r=>setTimeout(r,1200));
+            await yieldToReader();
             if(!navigator.onLine||complete||reg.waiting)return;
           }
           preparing=true;progress=0;render();
@@ -224,7 +281,7 @@
       }
     }
     updateButton.addEventListener('click', applyUpdate, true);
-    addEventListener('online', () => { requestStatus(); if (prepareError) registerReader(); });
+    addEventListener('online', () => { requestStatus(); if (prepareError && !retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('visibilitychange', () => {
@@ -255,7 +312,7 @@
       });
       sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
-      document.getElementById('downloadOffline')?.addEventListener('click',()=>registerReader(true));
+      document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });
       registerReader();
       sw.ready.then(requestStatus).catch(() => {});
