@@ -116,5 +116,5 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 
 #library>.route-heading{display:block}
 
-#practiceMoreGroup .practice-preferences>summary,#revisionCards summary{display:list-item;align-content:center;min-block-size:44px;padding-block:8px;box-sizing:border-box}
+#practiceMoreGroup summary,#revisionCards summary{display:list-item;align-content:center;min-block-size:44px;padding-block:8px;box-sizing:border-box}
 #revisionCards :is(.memory-aid-source a,.cram-cite){display:inline-flex;align-items:center;justify-content:center;min-inline-size:44px;min-block-size:44px;box-sizing:border-box}

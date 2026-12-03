@@ -5711,7 +5711,7 @@ function refreshResume(){
   const last=readJSON(PLACE_KEY,{}).last;
   const chapterExists=id=>/^(?:\d+s?|laws?|articles)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id));
   const saved=last&&chapterExists(last.chapter)?last:null;
-  const base=saved?baseChapterId(saved.chapter):null;
+  const base=saved?baseChapterId(saved.chapter):chapterExists(lastChapterContext)?baseChapterId(lastChapterContext):null;
   const study=base==='articles'?'articles':base==='law'?'laws':base?base+'s':null;
   const book=manifestChapters.find(c=>String(c.number)===base);
   const heading=$('#resumeTitle'),context=$('.resume-card .eyebrow'),resume=$('#resume');
