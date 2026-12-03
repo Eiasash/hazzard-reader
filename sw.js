@@ -1,5 +1,6 @@
 const CACHE_VERSION = 'v398'; // On-demand reading and question data.
-importScripts('./js/reader-health.js');
+const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
+if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
 async function workerError(stage,error){
   const details={version:CACHE_VERSION};
@@ -256,7 +257,7 @@ self.addEventListener('message', event => {
     if (event.data.version !== CACHE_VERSION) { self.postMessage({error:'Release changed. Reload the reader.'}); return; }
     const shared=typeof BroadcastChannel==='function'?new BroadcastChannel(SHELL_CACHE+'@'+scope):null;
     if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
-    const fresh=event.data.fresh===true;
+    const fresh=freshLoader;
     prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, true, fresh?{fresh:true,cacheMode:'no-store'}:{}).then(
       () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message})}).finally(()=>shared?.close());
     return;
@@ -356,6 +357,8 @@ self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.headers.get('x-hazzard-offline') === '1') return;
   const lookup=new URL(req.url);
+  // A failed manual loader must report back to Settings without writing a diagnostic record.
+  if (lookup.pathname === new URL('sw.js',self.registration.scope).pathname && lookup.searchParams.has('prepare') && lookup.searchParams.get('fresh') === '1') return;
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;
