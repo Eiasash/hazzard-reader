@@ -258,7 +258,7 @@ window.HazzardSections = (() => {
       head.className = 'section-group-head';
       toggle.type = 'button';
       toggle.className = 'section-group-toggle';
-      toggle.setAttribute('aria-label', (cram ? 'Cram cards' : 'Sub-sections') + ' of ' + row.title);
+      toggle.setAttribute('aria-label', (cram ? 'Quick revision cards' : 'Sub-sections') + ' of ' + row.title);
       if (cram) {
         // The Cram group is one row that opens to its card titles.
         delete button.dataset.jump;
@@ -374,8 +374,8 @@ window.HazzardSections = (() => {
     const base = baseId(chapter);
     const study = base === 'law' ? 'laws' : base === 'articles' ? 'articles' : base + 's';
     const rowEl = document.querySelector('#chapterRows [data-chapter-row="' + CSS.escape(base) + '"]');
-    const hasRead = base !== 'articles' && (chapter === base || !!rowEl?.querySelector('.library-read'));
-    const hasStudy = base === 'articles' || chapter === study || !!rowEl?.querySelector('.library-study');
+    const hasRead = base !== 'articles' && (chapter === base || rowEl?.dataset.hasBook === 'true');
+    const hasStudy = base === 'articles' || chapter === study || rowEl?.dataset.hasSummary === 'true';
     const hasQuestions = hasStudy;
     const hasCram = (/^\d+$/.test(base) && hasStudy) || !!copy.querySelector('#chapter-cram,#study-key-numbers');
 
@@ -413,25 +413,10 @@ window.HazzardSections = (() => {
       bar.append(link);
     }
 
-    if (hasRead) addLink('read', 'Read', '?chapter=' + encodeURIComponent(base));
-    if (hasStudy) addLink('study', 'Study', '?chapter=' + encodeURIComponent(study));
+    if (hasStudy) addLink('study', 'Summary', '?chapter=' + encodeURIComponent(study));
+    if (hasRead) addLink('read', 'Book text', '?chapter=' + encodeURIComponent(base));
     if (hasQuestions) addLink('questions', 'Questions', '?chapter=' + encodeURIComponent(study) + '&view=questions');
-    if (hasCram) {
-      const params = new URLSearchParams(location.search);
-      const onStudyNow = params.get('view') !== 'questions' && chapter === study;
-      const localTarget = copy.querySelector('#chapter-cram') ? 'chapter-cram' : (copy.querySelector('#study-key-numbers') ? 'study-key-numbers' : null);
-      if (onStudyNow && localTarget) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'sections-view-pill';
-        btn.dataset.sectionView = 'cram';
-        btn.dataset.jump = localTarget;
-        btn.textContent = 'Cram';
-        bar.append(btn);
-      } else {
-        addLink('cram', 'Cram', '?chapter=' + encodeURIComponent(study) + '#chapter-cram');
-      }
-    }
+    if (hasCram) addLink('cram', 'Quick revision', '?chapter=' + encodeURIComponent(study) + '&panel=revision');
     syncActive();
     return {bar, syncActive};
   }
@@ -505,7 +490,7 @@ window.HazzardSections = (() => {
       if (item.chapter !== item.base && item.base !== 'articles') {
         const badge = document.createElement('span');
         badge.className = 'sections-recent-badge';
-        badge.textContent = 'Study';
+        badge.textContent = 'Summary';
         link.append(' ', badge);
       }
       li.append(link);
