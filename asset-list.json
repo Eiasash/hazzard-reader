@@ -10503,8 +10503,8 @@
     },
     {
       "url": "./index.html",
-      "sha256": "5b8b0cdaf9bb7510cae52393417f5fe1183fb79afde8bde727162f0200156bae",
-      "bytes": 556860
+      "sha256": "82a82f325b99e59e40e14ddca521acc91169fe9fc019537a9691d529ba7750df",
+      "bytes": 556855
     },
     {
       "url": "./js/answer-passage-aliases.js",
@@ -10523,8 +10523,8 @@
     },
     {
       "url": "./js/cram.js",
-      "sha256": "f3ee290ab3291a83426df4eb43811b79a8c4a31085d31e9e461e96c6003c4cec",
-      "bytes": 18034
+      "sha256": "59aaf5585dd12e5c1548b60438ceb726e6134f964849d340f61fbd6fefd43f8f",
+      "bytes": 18126
     },
     {
       "url": "./js/drug-index.js",
@@ -10608,8 +10608,8 @@
     },
     {
       "url": "./js/reader-status.js",
-      "sha256": "6eb50f069f6e315791d5c8f155a84bdd70984c92ccccf0a2f78cd1c8f3a7e81b",
-      "bytes": 15632
+      "sha256": "b4d097b48c264e33f278758529f53ed960f159b2afaa5c8444b2f7533919218d",
+      "bytes": 16285
     },
     {
       "url": "./js/reader-storage.js",

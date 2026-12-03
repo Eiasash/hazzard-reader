@@ -1546,7 +1546,7 @@ function displayPane(name,snap=null){
   if(name==='revision'){
     const base=baseChapterId(cid),chapter=orderedChapters.find(c=>String(c.number)===base);
     $('#revisionChapter').textContent=chapter?(isSpecialChapter(base)?'':'Chapter '+base+' · ')+chapter.title:'Chapter '+base;
-    paneReady=HazzardCram.showRevision($('#revisionCards'),copy,cid);
+    paneReady=HazzardCram.showRevision($('#revisionCards'),cid);
   }
   if(name==='cram')HazzardCram.render(pane,snap?.cram||savedCramPlace());
   const primary=name!=='contents';panel.dataset.primary=String(primary);
