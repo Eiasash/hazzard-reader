@@ -34,7 +34,6 @@ function openShellCache() {
 const SHELL_URL = './index.html';
 const LIST_URL = './asset-list.json';
 const READY_URL = './.offline-ready';
-const CORE_SHELL_RE = /^\.\/(?:index\.html|manifest\.json|app\.webmanifest|css\/|js\/|icons\/|data\/(?:changelog|abbreviations|home-question-summary|drug-lookup|flashcard-due-index|mcq\/(?:id-aliases|topics|collections))\.json$)/;
 let navBusyUntil = 0;
 function noteNavBusy(busy) {
   navBusyUntil = busy ? Date.now() + 4000 : 0;
@@ -198,7 +197,7 @@ async function copyUnchanged(cache,pack,previous,checkRunning){
   return intact;
 }
 
-async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,repair=false,recent=[],control=null}={}){
+async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,repair=false,recent=[],control=null,servingReady=false}={}){
   const {byId,totalFiles,totalBytes,assets}=release;
   const present=new Set((await cache.keys()).map(r=>r.url));
   const saved=await cache.match(LIST_URL);
@@ -211,7 +210,7 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
   }
   const neededForReading=new Set([shell,questions,references,...[...recentPacks].slice(0,1)].filter(Boolean));
   await cache.put(LIST_URL,new Response(release.bytes,{headers:{'Content-Type':'application/json'}}));
-  let verifiedFiles=0,verifiedBytes=0,resumedBytes=0,readyToRead=false;
+  let verifiedFiles=0,verifiedBytes=0,resumedBytes=0;
   const started=performance.now();
   async function checkRunning(){
     if(control?.aborted)throw Error('Offline repair cancelled');
@@ -221,7 +220,8 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
     const bytesPerSecond=Math.round((verifiedBytes-resumedBytes)*1000/Math.max(1,performance.now()-started));
     const percent=Math.min(99,Math.floor(100*verifiedBytes/totalBytes));
     await notify(percent,{verifiedFiles,totalFiles,verifiedBytes,totalBytes,verifiedBytesPerSecond:bytesPerSecond,
-      etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null,readyToRead});
+      etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null,
+      readyToRead:fresh?servingReady:neededForReading.size===0});
   }
   async function stage(pack){
     await checkRunning();
@@ -239,7 +239,7 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
       await cache.put(mark,new Response(null));
     }
     verifiedBytes+=pack.unpackedBytes;verifiedFiles+=pack.files.length;
-    neededForReading.delete(pack);readyToRead=neededForReading.size===0;
+    neededForReading.delete(pack);
     await report();
   }
   await stage(shell);
@@ -266,7 +266,8 @@ async function prepareRelease(scope, notify, options={}){
       const cache=await caches.open(staging);
       await cache.put(REBUILD_URL,new Response(expected));
       await cache.delete(READY_URL);
-      await populate(scope,cache,release,notify,{fresh,recent,control});
+      const servingReady=!!(await caches.match(READY_URL,{cacheName:active}))?.ok;
+      await populate(scope,cache,release,notify,{fresh,recent,control,servingReady});
       await navigator.locks.request(publishLock,async()=>{
         if(staging===OTHER_SHELL_CACHE)await cache.put(SERVING_URL,new Response(CACHE_VERSION));
         await caches.delete(active);
@@ -335,7 +336,7 @@ async function verifyCoreHashes(cache) {
   if (list?.version !== CACHE_VERSION || !Array.isArray(list.files)) throw new Error('Wrong offline file list');
   const scope = self.registration ? self.registration.scope : new URL('./', self.location.href).href;
   for (const file of list.files) {
-    if (!CORE_SHELL_RE.test(file.url)) continue;
+    if (file.pack !== 'shell') continue;
     const stored = await cache.match(new URL(file.url, scope));
     if (!stored?.ok) throw new Error('Missing offline file: ' + file.url);
     if (await fingerprint(stored) !== file.sha256) throw new Error('Hash mismatch: ' + file.url);
