@@ -172,7 +172,11 @@ def run_update(args):
     new_version = candidate_manifest["version"]
     if old_version == new_version:
         raise ValueError("Live and candidate versions are identical")
+    from offline_packs import verify_pack_entries
     hashes = {f["url"][2:]: f["sha256"] for f in manifest["files"]}
+    packs = {p["url"][2:]: p for p in manifest.get("packs", [])}
+    pack_entries = {p['id']: [f for f in manifest['files'] if f.get('pack') == p['id']] for p in packs.values()}
+    transport_hashes = {**hashes, **{name: p['sha256'] for name, p in packs.items()}}
     candidate = False
     served = set()
     server_errors = []
@@ -207,17 +211,21 @@ def run_update(args):
                         ".webmanifest",
                     }:
                         data = data.replace(b"\r\n", b"\n")
-                elif not is_candidate and name in hashes:
+                elif not is_candidate and name in transport_hashes:
                     data = download(name)
                 else:
                     self.send_error(404)
                     return
-                if not is_candidate and name in hashes:
-                    if sha(data) != hashes[name]:
+                if not is_candidate and name in transport_hashes:
+                    if sha(data) != transport_hashes[name]:
                         data = download(name)
-                    if sha(data) != hashes[name]:
+                    if sha(data) != transport_hashes[name]:
                         raise ValueError("Live hash mismatch " + name)
-                    served.add(name)
+                    if name in packs:
+                        pack = packs[name]
+                        served.update(verify_pack_entries(pack, data, pack_entries[pack['id']]))
+                    else:
+                        served.add(name)
                 self.send_response(200)
                 self.send_header(
                     "Content-Type",
