@@ -1,13 +1,26 @@
-/* Card text is bundled offline. Only an explicit grade writes to the notebook. */
+/* Bundled cards and personal highlights share one review record and scheduler. */
 window.HazzardFlashcards = (() => {
   const KEY = 'hazzard-flashcards-v1';
   const empty = () => ({version: 1, cards: {}});
   const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const highlightId = (ch,kind,id) => ['hl',ch,kind,id].join(':');
+  const isPersonal = id => /^hl:[\w-]+:(marks|ranges|answer):[\w-]+$/.test(id);
+  function validCard(id,item){
+    if(!isObject(item)||!Number.isSafeInteger(item.at)||item.at<0)return false;
+    if(isPersonal(id)){
+      if(item.removed===true)return true;
+      const p=item.passage;
+      return ['new','again','know'].includes(item.grade)&&isObject(p)&&
+        ['front','back','chapter','readChapter','sourceLabel','anchor'].every(k=>typeof p[k]==='string')&&
+        (!p.questionId||/^mcq-[a-f0-9]{24}$/.test(p.questionId));
+    }
+    return /^ch\d+-[a-z0-9-]+$/.test(id)&&['know','again'].includes(item.grade);
+  }
   const valid = v => isObject(v) && v.version === 1 && isObject(v.cards) &&
-    Object.entries(v.cards).every(([id, item]) => /^ch\d+-[a-z0-9-]+$/.test(id) &&
-      isObject(item) && ['know', 'again'].includes(item.grade) && Number.isSafeInteger(item.at) && item.at >= 0);
+    Object.entries(v.cards).every(([id,item])=>validCard(id,item));
 
   function dueDay(record, today = HazzardReview.day()){
+    if(record.grade==='new')return HazzardReview.day(record.at);
     const raw = record.due || HazzardReview.plus(HazzardReview.day(record.at), HazzardReview.STEPS[0]);
     return HazzardReview.effectiveDue ? HazzardReview.effectiveDue(raw, record.at, today) : raw;
   }
@@ -26,7 +39,7 @@ window.HazzardFlashcards = (() => {
     try{
       if(Object.keys(progress().cards).length||localStorage.getItem('hazzard-drills-v1')){
         const {cards}=await index(),records=gradesFor(cards);
-        count=cards.filter(card=>records[card.id]&&dueDay(records[card.id])<=today).length;
+        count=[...cards,...personalCards(records)].filter(card=>records[card.id]&&dueDay(records[card.id])<=today).length;
       }
     }catch{button.querySelector('[data-flash-due]').textContent='Unavailable';button.disabled=true;return;}
     button.querySelector('[data-flash-due]').textContent=count?count+' due':'Browse';button.dataset.order=count?'due':'all';button.disabled=false;
@@ -36,7 +49,7 @@ window.HazzardFlashcards = (() => {
     for (const [id, next] of Object.entries(incoming?.cards || {})) {
       const before = cards[id];
       // At the same instant, both devices keep the card marked for another look.
-      if (!before || next.at > before.at || (next.at === before.at && next.grade === 'again')) cards[id] = next;
+      if (!before || next.at > before.at || (next.at === before.at && (next.removed || (!before.removed && next.grade === 'again')))) cards[id] = next;
     }
     return {version: 1, cards};
   }
@@ -45,6 +58,47 @@ window.HazzardFlashcards = (() => {
     return HazzardStorage.readProtected(KEY, empty);
   }
 
+  function personalCards(records=progress().cards){
+    return Object.entries(records).filter(([id,r])=>isPersonal(id)&&!r.removed)
+      .map(([id,r])=>({...r.passage,id,questionIds:r.passage.questionId?[r.passage.questionId]:[]}));
+  }
+  function hasHighlight(id,records=progress().cards){return Boolean(records[id]?.passage&&!records[id].removed);}
+  function writable(){
+    const saved=progress();
+    if(HazzardStorage.blockedKeys().includes(KEY))throw Error('Restore your flashcards before editing them.');
+    return saved;
+  }
+  const withCardLock=write=>navigator.locks?.request?navigator.locks.request(KEY,write):Promise.resolve().then(write);
+  function addHighlight(id,passage){return withCardLock(()=>{
+    const saved=writable();
+    if(hasHighlight(id,saved.cards))return;
+    saved.cards[id]={passage,grade:'new',at:Math.max(Date.now(),(saved.cards[id]?.at||0)+1)};
+    HazzardStorage.setItem(KEY,JSON.stringify(saved));
+    dispatchEvent(new Event('hazzard-flashcards-change'));
+  });}
+  function removeHighlights(ids){return withCardLock(()=>{
+    const saved=writable();
+    for(const id of ids)if(hasHighlight(id,saved.cards)){
+      saved.cards[id]={removed:true,at:Math.max(Date.now(),saved.cards[id].at+1)};
+    }
+    HazzardStorage.setItem(KEY,JSON.stringify(saved));
+    dispatchEvent(new Event('hazzard-flashcards-change'));
+  });}
+
+  function askKeep(ids){
+    if(!ids.length)return;
+    const records=progress().cards,linked=ids.filter(id=>hasHighlight(id,records));
+    if(!linked.length)return;
+    const dialog=document.getElementById('keepFlashcards');
+    const pending=new Set([...(dialog.pending||[]),...linked]);
+    dialog.pending=pending;
+    dialog.querySelector('p').textContent=pending.size===1?'Keep the flashcard from this highlight?':'Keep the '+pending.size+' flashcards from these highlights?';
+    dialog.onclose=()=>{
+      dialog.pending=null;
+      if(dialog.returnValue==='remove')removeHighlights([...pending]).catch(error=>window.alert(error.message));
+    };
+    if(!dialog.open){dialog.returnValue='keep';dialog.showModal();}
+  }
   function gradesFor(cards){
     const records={...progress().cards};
     let chapters;
@@ -209,7 +263,7 @@ window.HazzardFlashcards = (() => {
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
       element('flashcardCount').textContent = 'Chapter ' + card.chapter + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
       question.textContent = card.front;
-      const [printed,...practice]=card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
+      const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
       const back=element('flashcardBack');back.replaceChildren();
       appendAnswerText(back, printed, card.answerSource);
       for (const text of practice) {
@@ -224,8 +278,9 @@ window.HazzardFlashcards = (() => {
       window.HazzardChapterContent?.wrapInlineCitations?.(back);
       const source = element('flashcardSource'), sourceChapter = card.readChapter || card.chapter;
       const sourceURL = new URL(location.href);
-      sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});
-      sourceURL.hash = card.anchor;
+      sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});sourceURL.hash='';
+      if(card.questionId)sourceURL.search = new URLSearchParams({chapter:'bank',q:card.questionId,answerHighlight:card.anchor});
+      else sourceURL.hash = card.anchor;
       source.href = sourceURL.href;
       source.textContent = card.sourceLabel || 'Read the passage · Ch. ' + sourceChapter + ', p. ' + card.page;
       const context = element('flashcardContext');
@@ -280,13 +335,14 @@ window.HazzardFlashcards = (() => {
     if (undoBar) undoBar.hidden = true;
     element('flashcardError').hidden = true;
     try {
-      const [cards, questions, yieldOrder] = await Promise.all([
+      const [bundled, questions, yieldOrder] = await Promise.all([
         loadCards(),
         next.order === 'missed' ? loadBank() : null,
         loadYieldOrder(),
         HazzardStorage.ready
       ]);
       if (request !== currentRequest || !isShowing()) return;
+      const cards=[...personalCards(),...bundled];
       catalog = cards;
       lookup = new Map(cards.map(card => [card.id, card]));
       const yieldMap = new Map(yieldOrder.map((ch, i) => [String(ch), i]));
@@ -340,13 +396,14 @@ window.HazzardFlashcards = (() => {
       const write = () => {
         if (HazzardStorage.blockedKeys().includes(KEY)) throw Error('Flashcard progress is unreadable. Restore it in the notebook before grading.');
         const saved = progress();
+        if(isPersonal(id)&&!hasHighlight(id,saved.cards))throw Error('This flashcard was removed.');
         const prior = saved.cards[id] ? {...saved.cards[id]} : null;
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
         const dayStr=HazzardReview.day(at);
         const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
         const due=window.HazzardPlan?HazzardPlan.capDue(rawDue,dayStr):rawDue;
-        HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{grade:value,at,step,due}}})));refreshDue();
+        HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{...prior,grade:value,at,step,due}}})));refreshDue();
         return {id, position: active.position, label: gradeLabel, prior, writtenAt: at};
       };
       const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
@@ -457,7 +514,7 @@ window.HazzardFlashcards = (() => {
       const slot=copy.querySelector('[data-study-flashcards]');if(slot){const group=slot.closest('details');if(group){group.before(entry);slot.remove();}else slot.replaceWith(entry);}
       else if(chapter==='laws'){const end=copy.querySelector('.chapter-nav');if(end)end.before(entry);else copy.append(entry);}
       else copy.querySelector('h1')?.after(entry);
-      index().then(data=>{entry.hidden=!data.chapters.has(chapter.slice(0,-1));}).catch(()=>{entry.hidden=false;});
+      index().then(data=>{entry.hidden=!data.chapters.has(chapter.slice(0,-1))&&!personalCards().some(c=>c.chapter===chapter.slice(0,-1));}).catch(()=>{entry.hidden=false;});
     }
     if(pane)return;
     pane = document.createElement('section');
@@ -517,5 +574,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {refreshDue(); if (isShowing()) render();});
   }
 
-  return {KEY, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, getState, restoreState, card: id => loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
+  return {KEY, highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
 })();
