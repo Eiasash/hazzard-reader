@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v411'; // Israeli law and Brookdale: the exam-asked points that were missing; aphasia memory aid.
+const CACHE_VERSION = 'v412'; // Required articles: more of the Beers 2023 tables and the rest of the Choosing Wisely list.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
