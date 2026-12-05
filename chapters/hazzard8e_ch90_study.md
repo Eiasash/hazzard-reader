@@ -6,7 +6,9 @@ Study summary of Chapter 90; the book and the full chapter are the reference.
 
 **Risk & diagnosis**
 - Established risk factors include older age, African-American race and family history. Most newly detected cancers are asymptomatic (p1409, p1411).
+- Dietary fat may be a risk factor: epidemiologic, case-control and cohort studies have suggested a moderate-to-strong increased risk of prostate cancer, particularly advanced disease, with total dietary fat, saturated fat, α-linolenic fatty acid and cooked red meat (p1409).
 - Consider life expectancy and comorbidities before screening; no drug or food supplement is approved for prostate-cancer prevention in this chapter (p1409–1410).
+- Both randomized, placebo-controlled 5α-reductase-inhibitor prevention trials (PCPT and REDUCE) showed prostate cancer risk reduction, but both also found an apparent increase in high-risk cancers in the intervention groups (p1410).
 - Prostate-specific antigen (PSA) is sensitive but nonspecific: benign enlargement, inflammation and infection also raise it. A value below **4 ng/mL** does not exclude cancer (p1412).
 - Abnormal PSA or digital rectal examination prompts urologic evaluation and biopsy; multiparametric magnetic resonance imaging (MRI) can guide targeted sampling (p1412).
 
@@ -21,6 +23,7 @@ Study summary of Chapter 90; the book and the full chapter are the reference.
 - ADT can reduce bone density by **2–3% per year** initially and increases fracture risk; assess bone health and consider indicated protective therapy (p1417).
 - Docetaxel has demonstrated survival benefit in castration-resistant disease. Mitoxantrone offers palliation but lacks demonstrated survival benefit (p1418).
 - Among the **bisphosphonates** tested in advanced prostate cancer, only zoledronic acid has demonstrated benefit for bone metastases; assess renal function and dental health because renal toxicity and osteonecrosis of the jaw are concerns (p1418).
+- Denosumab was shown to be noninferior to zoledronic acid in preventing skeletal-related events in men with metastatic castration-resistant prostate cancer; it is given subcutaneously and can be used safely in patients with renal insufficiency (p1418).
 
 > Current practice (not the book): Zoledronic acid or denosumab can reduce skeletal-related events in metastatic castration-resistant prostate cancer with bone metastases. Early zoledronic acid did not reduce skeletal-related events in metastatic castration-sensitive disease in CALGB (Cancer and Leukemia Group B) 90202. Address osteoporosis during ADT separately. [CALGB 90202, 2014](https://pubmed.ncbi.nlm.nih.gov/24590644/).
 

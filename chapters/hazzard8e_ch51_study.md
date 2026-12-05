@@ -68,6 +68,8 @@ Consider secondary-cause laboratory testing when acute compression fractures or 
 
 The prevalence of osteoporosis in adults taking glucocorticoids is approximately **30%**: glucocorticoids such as prednisone can reduce osteoblast activity and increase osteoclast-mediated resorption, with bone loss typically beginning within **6 months**, usually associated with doses of **7.5 mg/day or higher** for **more than 3 months** (<a href="?chapter=51#p769">p769</a>). Age, fracture history, and BMD guide pharmacologic prevention, and chronic steroid exposure can suppress the adrenal stress response (Ch 97 <a href="?chapter=97#p1532">p1532</a>).
 
+Glucocorticoid-induced osteoporosis is preventable if treatment is considered when corticosteroid therapy is initiated: replacement of gonadal hormones, antiresorptives (bisphosphonates and denosumab) or intermittent PTH have been shown to prevent bone loss in patients taking glucocorticoids. Other measures are calcium and vitamin D supplementation and reducing the glucocorticoid to the lowest effective dose for the underlying disease (p769).
+
 > **Current practice: Assessment during glucocorticoid therapy.** ACR (American College of Rheumatology) recommends fracture-risk assessment in adults receiving prednisone-equivalent **≥2.5 mg/day for >3 months**. The European Society of Endocrinology (ESE)/Endocrine Society guidance distinguishes oral stress dosing in minor illness from parenteral coverage when vomiting or hemodynamic instability is present. [ACR glucocorticoid-induced osteoporosis recommendations](https://doi.org/10.1002/acr.25240) · [ESE/Endocrine Society 2024, recommendation 3.1 and Table 8](https://doi.org/10.1210/clinem/dgae250).
 
 Key clinical risk factors (<a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#p769">p769</a>) include **age** (the single most critical contributor), current smoking, body weight **below 57.6 kg**, corticosteroid use for **more than 3 months**, prior adult fracture, and family history.
@@ -97,6 +99,8 @@ Progressive lower-limb resistance training improved femoral neck BMD in postmeno
 > **Current practice: Calcium intake.** Current BHOF calcium targets from diet plus supplements are **1,200 mg/day for women ≥51 and men ≥71** and **1,000 mg/day for men 50–70**. Individualize supplementation and avoid exceeding the total target through unnecessary tablets ([BHOF calcium and vitamin D](https://www.bonehealthandosteoporosis.org/patients/treatment/calciumvitamin-d/get-the-facts-on-calcium-and-vitamin-d/)).
 
 For frank vitamin D deficiency (**30 nmol/L or lower**), give a loading dose of **50,000 IU** of cholecalciferol or ergocalciferol; for all other patients, give **1,000 to 4,000 IU** of daily cholecalciferol (<a href="?chapter=51#p773">p773</a>).
+
+In osteoporotic patients who require pharmacologic treatment, giving calcium and vitamin D alone is not recommended; all pivotal trials of anti-osteoporotic agents included calcium and vitamin D supplementation alongside the drug (p772).
 
 All nursing-home residents should receive **at least 800 IU/day** of vitamin D plus **1,200 mg/day** of calcium, with serum 25-hydroxyvitamin D checked beforehand because frail residents may be markedly deficient or respond unpredictably (<a href="?chapter=51#p778">p778</a>).
 
