@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v404",
+      "date": "2026-12-05",
+      "changes": [
+        "Fixes from a stress test of the whole site"
+      ]
+    },
+    {
       "version": "v403",
       "date": "2026-12-05",
       "changes": [
