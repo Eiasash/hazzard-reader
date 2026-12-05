@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v412",
+      "date": "2026-12-05",
+      "changes": [
+        "Required articles: every number checked against the article PDFs; Beers 2023 now also covers aspirin, digoxin, sliding-scale insulin, NSAIDs, the disease and drug-interaction tables and kidney dosing; the Choosing Wisely list is complete"
+      ]
+    },
+    {
       "version": "v411",
       "date": "2026-12-05",
       "changes": [

@@ -583,7 +583,8 @@
       "title": "Required articles",
       "file": "required_articles.md",
       "kind": "chapter",
-      "description": "IMA P005-2026 required journal articles and cited clinical guidelines"
+      "description": "IMA P005-2026 required journal articles and cited clinical guidelines",
+      "markUnits": "data/mark-units/articles.json"
     },
     {
       "number": "15s",
