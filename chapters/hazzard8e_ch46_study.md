@@ -188,25 +188,89 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 ## Key numbers
 
+**Risk and prevention**
+
+- The **Norton scale** rates physical condition, mental condition, activity, mobility and incontinence; lower scores indicate greater vulnerability (Norton scale, AHRQ Tool 3E). *Asked 2020.*
+
 - Healed scar tissue retains only **40%** of the tensile strength of native tissue, leaving previous full-thickness injury sites at higher risk for future pressure injuries (<a href="?chapter=46#p682">p682</a>).
-
-- **60%** of chronic wounds contain a biofilm (<a href="?chapter=46#p695">p695</a>).
-
-- Daily nutritional targets for healing are **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein (<a href="?chapter=46#p692">p692</a>).
-
-- High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>).
 
 - Turn at-risk patients in bed every **2 to 3 hours**, depending on the individual patient profile and the support surface (<a href="?chapter=46#p683">p683</a>).
 
 - In bed, use a **30-degree** side-lying position and keep the head of the bed at the lowest elevation consistent with medical conditions (<a href="?chapter=46#p684">p684</a>).
 
+- Current practice (not the book): Individualize turn angle and surface; a 30° tilt may need 40° with a higher BMI. Keep head of bed ≤30° when the clinical situation permits; use small weight shifts if full turns are unsafe (International Pressure Injury Guideline, fourth edition).
+
 - In chairs, reposition at-risk individuals **every hour**, and encourage those who are able to shift weight **every 15 minutes** (<a href="?chapter=46#p684">p684</a>).
+
+- Protect the heels by supporting the calf so the **heel floats** clear of the mattress; a pillow can work for prevention if it stays in place (<a href="?chapter=46#p684">p684</a>). *Asked September 2024.*
+
+- At high risk, when frequent movement is difficult, an **active alternating-air surface** that cycles support between air cells is useful; a support surface complements assisted turning (<a href="?chapter=46#p684">p684</a>). *Asked June 2022.*
+
+**Staging and debridement**
+
+- **Deep tissue pressure injury**: intact or nonintact skin with persistent nonblanchable deep red, maroon or purple discoloration, or epidermal separation showing a dark wound bed or blood-filled blister (<a href="?chapter=46#p688">p688</a>). *Asked 2020.*
+
+- **Stable eschar on an ischemic limb is not debrided**, because the wound cannot heal without arterial supply; assess the vascular supply before debriding a lower-extremity pressure injury (<a href="?chapter=46#p696">p696</a>). *Asked September 2024, May 2024.*
+
+- A large necrotic wound with spreading redness, a purulent collection or sepsis needs prompt source control: **surgical or sharp debridement** rapidly exposes the bed and drains a pocket (<a href="?chapter=46#p696">p696</a>). *Asked June 2026, September 2024.*
+
+- A stable wound with limited necrosis may be left to **autolysis** under a moist occlusive dressing; autolysis is slow and unsuitable with untreated infection, extensive necrosis, large undermined or tunneled wounds, impaired immunity or severe malnutrition (<a href="?chapter=46#p696">p696</a>). *Asked June 2023.*
+
+**Infection and osteomyelitis**
+
+- **60%** of chronic wounds contain a biofilm (<a href="?chapter=46#p695">p695</a>).
+
+- Visible or palpable rough bone raises suspicion of osteomyelitis: imaging shows its extent, and **bone biopsy for culture and histology** can confirm the diagnosis and direct treatment (<a href="?chapter=46#p695">p695</a>). *Asked May 2024.*
 
 - Osteomyelitis has been reported in **32%** of patients with stage 4 pressure injuries, and infection limited to cortical bone may not require a full **6 weeks** of antibiotics (<a href="?chapter=46#p695">p695</a>).
 
+- Start **systemic antibiotics** for signs of systemic infection, such as sepsis or cellulitis with fever and an elevated white blood cell count, and for osteomyelitis (<a href="?chapter=46#p697">p697</a>). *Asked December 2021, 2020.*
+
+- With suspected bacteremia, give **broad-spectrum** empiric cover for aerobic gram-negative rods, gram-positive cocci and anaerobes while culture results are pending (<a href="?chapter=46#p697">p697</a>). *Asked December 2021, 2020.*
+
+- Current practice (not the book): Amoxicillin can cover susceptible streptococci but not MRSA; doxycycline combined with a beta-lactam gives complementary coverage. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity (IDSA skin and soft-tissue infection guideline, 2014).
+
+**Cleansing and dressings**
+
+- Gently irrigate a clean granulating wound with **physiologic saline**; avoid hydrogen peroxide and routine povidone-iodine on clean healing tissue because they can injure fibroblasts (<a href="?chapter=46#p693">p693</a>). *Asked December 2021.*
+
+- Current practice (not the book): 10% povidone-iodine contains approximately 1% available iodine and is the standard stock solution, not a dilution. Avoid cytotoxic antiseptics on viable healing tissue (Wound Healing Society guidelines, 2023).
+
+- Current practice (not the book): For routine care choose a pH-balanced, nonirritating, nontoxic cleanser; tap water from a reliable source is acceptable (WHS pressure ulcer guideline, 2023 update, guidelines 3.5 and 4.5).
+
+- For low to moderate drainage, a **hydrocolloid** holds moisture and a **hydrogel** hydrates and promotes autolysis; with scant exudate, avoid overdrying the wound (<a href="?chapter=46#p693">p693</a>). *Asked September 2024.*
+
+- A white, macerated wound edge means fluid is pooling on the surrounding skin: choose a dressing with **more absorptive capacity** to protect the margins while keeping the bed moist (<a href="?chapter=46#p693">p693</a>). *Asked June 2023.*
+
+- **Alginate** ropes or pads fill draining cavities and undermined areas and absorb moderate to heavy exudate; they need a secondary cover and can dry out when drainage is scant (<a href="?chapter=46#p694">p694</a>). *Asked May 2024.*
+
+- Heavy drainage plus infection in a full-thickness wound: a **silver-containing alginate or hydrofiber** absorbs the fluid and adds local antimicrobial activity (<a href="?chapter=46#p697">p697</a>). *Asked June 2025, September 2024.*
+
+- Current practice (not the book): Heavy metals such as silver inhibit collagenase activity. After a silver-containing dressing, cleanse the wound thoroughly with normal saline before applying collagenase (collagenase prescribing information).
+
+**Nutrition, surfaces and healing**
+
+- Daily nutritional targets for healing are **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein (<a href="?chapter=46#p692">p692</a>).
+
+- High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>).
+
+- Healing of a **full-thickness** pressure injury is aided by an **air-fluidized therapy bed or low-air-loss bed** (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
+
 - Reconsider the treatments if the wound shows no signs of healing in **2 weeks** (<a href="?chapter=46#p689">p689</a>).
 
+**Pain and palliative care**
+
+- A moisture-retaining **hydrogel** can ease wound pain: it cools a painful wound, and a covered, moist wound has less adherence and trauma at dressing changes (<a href="?chapter=46#p694">p694</a>). *Asked June 2026.*
+
+- When closure is unattainable and the aim is freedom from distress, **topical metronidazole** on the wound bed can reduce offensive odor (<a href="?chapter=46#p698">p698</a>). *Asked May 2024.*
+
 - For pain on movement in palliative care, give pain medication **30 to 40 minutes** before repositioning (<a href="?chapter=46#p698">p698</a>).
+
+**Guideline and product points**
+
+- The Wound Healing Society guideline sets a slightly wider protein target than Hazzard: **1.25–1.5 g/kg/day** (WHS pressure ulcer guidelines, guideline 2.4). *Asked June 2022.*
+
+- For a wound with slight exudate, **Flaminal Hydro** suits slight to moderate drainage; a standard PolyMem polymeric membrane contains both a moisturizer and absorbent material (Flaminal formulations; PolyMem instructions). *Asked June 2022.*
 
 ## Israeli context
 

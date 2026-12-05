@@ -222,21 +222,79 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 ## Key numbers
 
+**Functional evaluation and candidacy**
+
+- Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>).
+
+- Cognitive impairment does not by itself exclude rehabilitation when the patient can **follow simple commands**; reversible acute conditions such as delirium delay referral until they resolve (<a href="?chapter=55#p821">p821</a>). *Asked June 2022.*
+
+**Team and mobility aids**
+
+- **Occupational therapy** trains self-care tasks such as eating, dressing and grooming; a patient may still benefit when long-term nursing care is the expected destination (<a href="?chapter=55#p823">p823</a>). *Asked June 2025.*
+
+- Hold a cane in the hand **opposite the involved leg** and advance it together with that leg; a single-point cane suits mild hip abductor weakness needing minimal balance help without major weight transfer (<a href="?chapter=55#p827">p827</a>). *Asked June 2026, June 2022.*
+
+- A **quad cane** takes more weight than a straight cane, which can help in hemiparesis; the drawback is a heavier, wider base that may catch the foot or fit poorly on a stair (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>). *Asked June 2022, 2020.*
+
+- On stairs the rule is **up with the good, down with the bad**: the uninvolved leg leads going up, and the cane with the involved leg leads going down (<a href="?chapter=55#p827">p827</a>). *Asked September 2024.*
+
+- A **pick-up walker** is a stationary frame that lets one leg be unloaded completely, hence its choice for a unilateral amputee before the prosthesis; lifting it each step costs strength and coordination and slows gait (<a href="?chapter=55#p828">p828</a>). *Asked May 2024.*
+
+- A **two-wheeled walker** is easier to advance and gives a smoother gait, and two wheels are more stable than four; it may be beneficial in deconditioning and Parkinson disease (<a href="?chapter=55#p828">p828</a>). *Asked June 2023.*
+
+- A **four-wheeled rollator** offers a seat, which matters when exertional dyspnea limits walking, and copes with outdoor surfaces, at the price of less stability and hand brakes to coordinate before sitting or standing (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>). *Asked June 2025, 2020.*
+
+**Cardiac and vascular rehabilitation**
+
 - Only about **one-third** of eligible patients participate in cardiac rehabilitation, and only **12%** participated in a cohort of more than **600,000** Medicare patients hospitalized for acute coronary syndrome, percutaneous coronary intervention, or coronary artery bypass graft surgery (<a href="?chapter=55#p830">p830</a>).
 
 - In that cohort, mortality was **2.3%** among cardiac rehabilitation participants compared with **5.3%** among nonparticipants, and **5-year** mortality was **16%** for participants compared with **25%** for nonparticipants (<a href="?chapter=55#p830">p830</a>).
 
-- The Functional Independence Measure (FIM) comprises **18** items scored from **1** (total assistance) to **7** (complete independence), where level **6** indicates modified independence ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15); [FIM scoring note](?chapter=55#ch55-fim-safety)).
-
-- The Barthel Index scores **10** daily activity items at **0, 5, 10, or 15** points, with a total of **100** indicating independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
-
 - Patients with heart failure must be clinically stable with controlled fluid status for **at least 3 to 4 weeks** before starting exercise (<a href="?chapter=55#p830">p830</a>).
+
+- Exercise training in heart failure improves quality of life and yields a **28%** reduction in total mortality and hospitalization and a **29%** reduction in the death rate (<a href="?chapter=55#p830">p830</a>). *Asked June 2023.*
+
+- For claudication in peripheral arterial disease, the book advises intermittent walking **to the onset of pain** in a program of **at least 6 months**; treadmill walking gave better gains than strength training (<a href="?chapter=55#p830">p830</a>).
+
+- Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks (2024 ACC/AHA PAD guideline, Table 14).
+
+**Stroke rehabilitation**
 
 - After stroke, aspiration can be silent in up to **one-third** of patients with dysphagia (<a href="?chapter=55#p831">p831</a>).
 
+- Bladder incontinence affects **50% to 70%** of patients in the **first month** after a stroke and is back to general-population levels by **6 months** (<a href="?chapter=55#p831">p831</a>).
+
+- Current practice (not the book): AHA/ASA 2026: about 25% have urinary incontinence at hospital discharge and 16% at one year; with incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide the bladder care plan (Richards et al., section 3.3).
+
+- Other frequent stroke sequelae: hemiplegic shoulder pain in **34% to 84%** of patients and poststroke depression in **15% to 70%**, depending on the study (<a href="?chapter=55#p831">p831</a>).
+
+- Treat **hemiplegic shoulder pain** with proper positioning, which protects the joint from subluxation, and early range-of-motion exercises, which help prevent contractures and spasticity (<a href="?chapter=55#p831">p831</a>). *Asked 2020.*
+
+**Hip fracture and replacement**
+
+- After hip fracture, mobilize early to limit deconditioning and bed-rest complications; fracture stability sets the permitted load, and when feasible **weight bearing as tolerated** is easier for older adults than touchdown loading (<a href="?chapter=55#p832">p832</a>). *Asked June 2023.*
+
 - Early after a traditional posterolateral hip replacement, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out (<a href="?chapter=55#p832">p832</a>).
 
-- Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>).
+**Measuring outcome: Barthel and FIM**
+
+- The Barthel Index scores **10** daily activity items at **0, 5, 10, or 15** points, with a total of **100** indicating independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
+
+- In the FIM article, the Barthel Index rates what a patient **"can do"** (Cournan 2011, p. 112). *Asked 2020.*
+
+- The Functional Independence Measure (FIM) comprises **18** items scored from **1** (total assistance) to **7** (complete independence), where level **6** indicates modified independence ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15); [FIM scoring note](?chapter=55#ch55-fim-safety)).
+
+- FIM instead measures **"burden of care"**: the type and amount of help a person with a disability needs from another person for basic life activities (Cournan 2011, p. 112). *Asked 2020.*
+
+- Read individual FIM items, not only the total: mobility at **6** with problem solving at **2** or memory at **3** still needs supervision; locomotion and stairs stuck at **1** while transfers, self-care and cognition gain substantially suggest a physical restriction such as non-weight-bearing (FIM scoring note). *Asked June 2026, December 2021.*
+
+**Israeli MoH circular 4/2009**
+
+- Israeli circular: acute illness that prevents effort and **lack of cooperation that prevents active practice** delay transfer until reassessment; a pressure sore or tube feeding that does not interfere with therapy, and temporary non-weight-bearing, do not (sections 5.2–5.3, p. 4). *Asked September 2024, May 2024, June 2023, December 2021, 2020.*
+
+- Israel (MoH circular 4/2009): a hospital **specialist in geriatrics or rehabilitation** decides on rehabilitation after consulting the multidisciplinary team and involving the patient and family; responsibility for providing it lies with the health fund (sections 4.1, 6.3–6.8). *Asked December 2021.*
+
+- Israeli circular: rehabilitation must be inpatient if there is no main caregiver or suitable home, for a non-weight-bearing patient (unless the patient or proxy consents to community rehabilitation and community services can meet the need optimally), or after stroke or another neurological problem with **FIM below 75** or **Barthel below 16** (sections 7.1–7.6, p. 6). *Asked June 2025, June 2022.*
 
 ## Israeli context
 

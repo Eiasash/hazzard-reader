@@ -304,17 +304,81 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 ## Key numbers
 
+**Diagnosis and epidemiology**
+
 - Diabetes is diagnosed (confirmed on a separate day) by an A1C of **6.5% or higher**, a fasting plasma glucose of **126 mg/dL or higher** after at least an **8-hour** fast, or a **2-hour** OGTT of **200 mg/dL or higher**; prediabetes is an A1C of **5.7% to 6.4%**, fasting plasma glucose of **100 to 125 mg/dL**, or a **2-hour** OGTT of **140 to 199 mg/dL** (<a href="?chapter=99#p1560">p1560</a>).
 
 - Among US adults aged **≥65**, total diabetes prevalence is about **27%** (about **20%** of people meeting diabetes criteria are undiagnosed) and prediabetes is nearly **50%**; diabetic kidney disease (usually eGFR **<60 mL/min/1.73 m²** and/or albuminuria **>30 mg/g**) affects about **50% of people with diabetes older than 65** (<a href="?chapter=99#p1562">p1562</a>).
 
+**Aging and prevention**
+
+- In normal aging without diabetes or impaired glucose tolerance, fasting glucose rises only slightly, but the **return of glucose to normal after an oral glucose challenge slows** more dramatically (<a href="?chapter=99#p1563">p1563</a>). *Asked June 2026.*
+
+- Insulin sensitivity falls with age largely because of **increased central body fat** and reduced physical activity; little effect of aging itself remains once body composition and activity are controlled (<a href="?chapter=99#p1564">p1564</a>). *Asked September 2024.*
+
 - In the Diabetes Prevention Program, intensive lifestyle intervention reduced progression to diabetes by **more than 70%** over **3 years** in adults **older than 60 years**, despite achieving only **5% to 7%** weight loss (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>).
+
+- **Metformin**, also tested in that trial, was effective in slowing progression in younger adults but had **somewhat less effect** in people older than age **60** (<a href="?chapter=99#p1566">p1566</a>). *Asked May 2024.*
+
+- For adults aged **65 and older** with **prediabetes**, both the ADA and the Endocrine Society recommend a lifestyle program like that of the Diabetes Prevention Program (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025.*
+
+**Presentation and complications**
+
+- Because type 2 diabetes may go undetected for years, some older adults first present with a complication: visual loss with retinopathy, proteinuria, or **symptomatic peripheral neuropathy** (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025.*
+
+- Diabetic retinopathy may begin to develop as early as **7 years** before type 2 diabetes is diagnosed (<a href="?chapter=99#p1563">p1563</a>). *Asked June 2025.*
+
+- Neuropathy syndromes include focal mononeuropathies, especially of the **oculomotor nerve (cranial nerve III)** with diplopia and ptosis, and **autonomic neuropathy**: gastroparesis, bladder dysfunction with incontinence, erectile dysfunction, resting tachycardia, silent myocardial ischemia (<a href="?chapter=99#p1573">p1573</a>). *Asked June 2026, June 2025.*
+
+- **Albuminuria** predicts prognosis and is used to monitor response to therapy; an elevated serum creatinine is a poor prognostic sign, meaning substantial, irreversible kidney damage is already established (<a href="?chapter=99#p1567">p1567</a>). *Asked September 2024.*
+
+- Dementia, of both Alzheimer and vascular type, is about **twice** as likely with diabetes; mild cognitive impairment and frontal-lobe **executive dysfunction** (planning, organization, problem solving) also occur (<a href="?chapter=99#p1568">p1568</a>). *Asked September 2024.*
+
+- Screen cognition when diabetes is diagnosed, then **annually** if the first result was borderline or **every 2 to 3 years** if it was normal; a positive screen needs diagnostic evaluation (<a href="?chapter=99#p1568">p1568</a>). *Asked June 2026.*
+
+- Current practice (not the book): Screen adults aged 65 and older for mild cognitive impairment or dementia at the initial visit, annually, and as appropriate, including whenever new self-care or dosing difficulties arise (ADA Standards of Care, Older Adults, 2026, Rec 13.3).
+
+**Goals and vascular prevention**
 
 - Endocrine Society A1C targets depend on health tier and whether the patient takes a hypoglycemia-risk drug (insulin, a sulfonylurea, or a glinide): for good health, **below 7.5%** without risk drugs and **7.0% to below 7.5%** with risk drugs; for intermediate health, **below 8.0%** without risk drugs and **7.5% to below 8.0%** with risk drugs; and for poor health, **below 8.5%** without risk drugs and **8.0% to below 8.5%** with risk drugs (<a href="?chapter=99#p1571">p1571</a>).
 
+- Current practice (not the book): ADA Standards of Care (Older Adults), 2026: healthy, A1C <7.0–7.5% and BP <130/80 mm Hg; complex/intermediate, A1C <8.0% and BP <130/80 mm Hg; very complex/poor health, avoid reliance on A1C and focus on avoiding hypoglycemia and symptomatic hyperglycemia, with a more relaxed BP goal such as <140/90 mm Hg.
+
 - Recommended exercise is at least **150 minutes per week** of moderate-intensity aerobic activity spread over at least **3 days per week** with no more than **2 consecutive days** without exercise, plus resistance training at least **twice weekly** (<a href="?chapter=99#p1574">p1574</a>).
 
+- Cardiovascular benefit from **statins** is apparent within **1 to 2 years**, so they may be indicated for nearly all older adults with diabetes, except in end-stage disease with very limited life expectancy (<a href="?chapter=99#p1571">p1571</a>). *Asked May 2024.*
+
+**Glucose-lowering drugs**
+
 - Metformin is widely recommended as first-line oral medication for type 2 diabetes unless contraindicated, and is contraindicated when eGFR is **below 30 mL/min/1.73 m²** (<a href="?chapter=99#p1576">p1576</a>).
+
+- **SGLT-2 inhibitors** (empagliflozin, canagliflozin, dapagliflozin) reduce cardiovascular events and heart-failure outcomes and **slow chronic kidney disease progression**, with minimal hypoglycemia (<a href="?chapter=99#p1580">p1580</a>). *Asked May 2024, June 2023.*
+
+- **SGLT-2 inhibitors** can cause rare **diabetic ketoacidosis** in type 2 diabetes; also watch for volume depletion, genital yeast and urinary tract infections, and increased fractures with canagliflozin (<a href="?chapter=99#p1578">pp1578</a>, <a href="?chapter=99#p1580">1580</a>). *Asked 2020.*
+
+- For **SGLT-2 inhibitors**, Table 99-11 lists avoidance below eGFR **25–30** mL/min/1.73 m²; the text says they are contraindicated below **30**, with product-dependent caution at **30–60** (<a href="?chapter=99#p1578">pp1578</a>, <a href="?chapter=99#p1580">1580</a>).
+
+- Current practice (not the book): Metformin: lower doses at eGFR 30–45; vitamin B12 annually after more than 4 years. In T2D with CKD, an SGLT2 inhibitor can be initiated at eGFR ≥20 and continued below 20 if tolerated (ADA Standards of Care, 2026).
+
+- Selected **GLP-1 receptor agonists** (liraglutide, semaglutide, dulaglutide) reduce cardiovascular events and **may slow chronic kidney disease progression**; their weight loss may be undesirable in frail older adults (<a href="?chapter=99#p1580">p1580</a>). *Asked June 2023.*
+
+- Current practice (not the book): For type 2 diabetes with established or high risk of ASCVD, heart failure and/or CKD, include an SGLT2 inhibitor and/or GLP-1 RA irrespective of glycemia; avoid GLP-1-based agents in unexplained weight loss, undernutrition or gastroparesis (ADA Standards of Care, 2026).
+
+- **Glyburide** is not recommended in older adults because of its long half-life; glipizide may be safer, but avoid every sulfonylurea when hypoglycemia is a concern, in renal insufficiency or in significant liver disease (<a href="?chapter=99#p1579">p1579</a>).
+
+- Current practice (not the book): Avoid sulfonylureas as first- or second-line therapy unless substantial barriers limit safer options; if one is needed, prefer short-acting glipizide over glyburide or glimepiride (AGS Beers Criteria, 2023, Table 2, p2061).
+
+**Hypoglycemia and hyperglycemic crises**
+
+- Hypoglycemia risk factors: **insulin or a sulfonylurea**, impaired autonomic function, diminished glucagon secretion, kidney or liver failure, cognitive disorder, **impaired vision or hearing**, impaired mobility or hand dexterity, irregular nutrition, alcohol or sedatives, polypharmacy (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, June 2023.*
+
+- Insulin is partly cleared by the **kidney**, so renal insufficiency prolongs insulin exposure and the dose must often be **reduced substantially** (<a href="?chapter=99#p1584">p1584</a>). *Asked December 2021.*
+
+- Current practice (not the book): Once-daily basal insulin is reasonable when insulin is needed. To simplify: basal insulin in the morning; stop prandial insulin of ≤10 units/dose and add a noninsulin agent; never use rapid- or short-acting insulin at bedtime (ADA Standards of Care, 2026).
+
+- **Hyperosmolar coma (HHS)** occurs primarily in older people: marked hyperglycemia, hyperosmolality, **severe volume depletion with renal insufficiency**, and no ketoacidosis (any acidosis is lactic); mortality is high because of the precipitating illness (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2023.*
+
+- In hyperosmolar coma, give insulin but focus on **volume and sodium replacement** and on the underlying illness; glucose can fall precipitously as volume and renal function recover (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026.*
 
 ## Israeli context
 
