@@ -39,8 +39,8 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 <span data-exam-ids="mcq-127a926990dd25ce35544cb7" data-exam-read-page="985"></span>
 
 - Distinguished from DLB primarily by timing: dementia typically arises **years-to-decades after** established motor PD (p984).
-- Ch63 describes functionally impairing cognitive symptoms in **about one-third of older people with PD**. Ch61 reports **about 50% developing dementia within 10 years** of diagnosis (p942). The outcomes and follow-up differ (p985).
-- Possible predictors of PDD include older age at motor onset, a bradykinesia or non-tremor phenotype, bilateral motor onset, declining levodopa response, depression, and visual hallucinations (p985).
+- Ch63 describes functionally impairing cognitive symptoms in **about one-third of older people with PD** (p985). Ch61 reports **about 50% of individuals with PD developing dementia within 10 years** of initial diagnosis (p942). Note that the populations, endpoints, and follow-up frames differ between the two chapters.
+- Possible predictors of PDD include older age at motor onset, bradykinesia, nontremor-prominent PD, bilateral motor onset, declining levodopa response, depression, and visual hallucinations (p985).
 - DLB typically declines faster than PDD (p985).
 
 ## Multiple System Atrophy (MSA)
@@ -48,7 +48,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 <span data-exam-ids="mcq-09dd973c12abe37ee635c2e7 mcq-300e85c3df241e45f364fa87" data-exam-read-page="985"></span>
 
 - MSA typically leads to **death within 6 to 10 years**, with an estimated **10-year survival of about 40%** (p985).
-- In older epidemiologic studies MSA **incidence** was about 0.6 per 100,000 person-years, and **prevalence** was 1.86–4.9 per 100,000 people. The chapter reports incidence rising to 6 per 100,000 person-years after age 50, mean onset at 54 years and an approximately 3:1 male predominance (p985).
+- Estimated MSA **incidence** is **0.6 per 100,000 person-years**, or **1.86 to 4.9 per 100,000 population** *[sic — printed under incidence on p985, though expressed per population rather than person-years]*. Incidence rises to **6 per 100,000 person-years** in patients older than **50 years**, with a mean onset at **54 years** and an approximately **3:1** male predominance (p985).
 - Approximately **80%** of cases present as the parkinsonian subtype (**MSA-P**) and **20%** as the cerebellar subtype (**MSA-C**); the orthostatic-predominant subtype carries worse survival (p985).
 - Diagnostic criteria for the orthostatic component of MSA require a **30 mm Hg systolic drop**, though in practice a **20 mm Hg systolic or 10 mm Hg diastolic drop** without appropriate heart-rate increase is considered significant (p986).
   > Current practice (not the book): In the 2022 MDS (Movement Disorder Society) criteria, neurogenic orthostatic hypotension is a **systolic fall ≥20 mm Hg**, usually accompanied by a **diastolic fall ≥10 mm Hg**, with a blunted heart-rate response. The time window is 3 minutes for clinically established MSA and up to 10 minutes for clinically probable MSA. [Movement Disorder Society MSA criteria, 2022](https://doi.org/10.1002/mds.29005).
@@ -63,7 +63,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - Behavioral variant FTD has a **mean onset in the mid-50s**, and depression is uncommon compared with Alzheimer disease (p989).
 - bvFTD neuropsychological testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory; consequently, the **MMSE score can be quite high** even among patients with marked functional disability. BvFTD patients also display problems with set-shifting, concept formation and abstract reasoning (p989).
 - Both SPECT and FDG-PET (fluorodeoxyglucose positron emission tomography) show **bilateral frontal hypometabolism or hypoperfusion** in FTD, and FDG-PET is Food and Drug Administration (FDA)-approved to differentiate FTD from Alzheimer disease (p989).
-- **Primary progressive aphasia (PPA):** insidious, progressive language impairment is the dominant early deficit and the main initial limitation on daily activities. The book describes an older two-year isolated-language criterion (p987).
+- **Primary progressive aphasia (PPA):** patients present with **isolated language symptoms for at least 2 years** in the initial stages of cognitive decline. As a group, PPA shows greater **left-sided** than right-sided atrophy of the **perisylvian region, anterior temporal lobes, and basal ganglia** (p987).
   > Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA. [Gorno-Tempini et al., 2011, Table 1](https://pubmed.ncbi.nlm.nih.gov/21325651/).
   - **Nonfluent variant PPA (nfvPPA):** features apraxic, agrammatic speech with preserved single-word comprehension and left-dominant atrophy of the inferior frontal cortex, insula, and caudate. At autopsy, **about 20%** show **TDP-43 pathology (usually type A)**, while most show tau pathology (CBD most commonly, followed by PSP and Pick disease) (p988).
   - **Semantic variant PPA (svPPA):** features fluent but semantically empty speech and surface dyslexia, begins in the amygdala and anterior temporal lobe, is the most behaviorally prominent PPA variant, and often shows **TDP-43 type C–positive**, tau-negative inclusions at autopsy (p988).
@@ -100,7 +100,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - Table 63-5: PSP history buzz words are early falls, impaired vertical gaze and axial rigidity; typical imaging is dorsal midbrain atrophy with a dilated third ventricle, the "hummingbird sign" (p993).
 
 ## Spinocerebellar Ataxia (SCA)
-- Spinocerebellar ataxias are heterogeneous, mostly autosomal-dominant trinucleotide-repeat expansion disorders numbered by order of discovery with variable penetrance; genetic testing identifies **40% to 60%** of familial cases and **less than 25%** of sporadic cases (pp992–993).
+- Spinocerebellar ataxias are heterogeneous cerebellar disorders numbered by order of gene-mutation discovery, many of which involve autosomal-dominant trinucleotide-repeat expansions with variable penetrance; genetic analyses are estimated to identify **only 40% to 60%** of familial cases and **less than 25%** of sporadic cases (pp992–993).
 
 ## Seizures and epilepsy in older adults
 - A new cortical (lobar) hemorrhage points to **cerebral amyloid angiopathy (CAA)** rather than hypertension, which typically causes deep hemorrhages; acute post-stroke seizures are generally hemorrhagic, whereas chronic seizures follow both hemorrhagic and ischemic strokes, and autoimmune or paraneoplastic encephalitis causes subacute cognitive or behavioral decline with seizures (pp993–994).

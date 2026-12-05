@@ -93,7 +93,7 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 - Heart failure is a clinical syndrome, not a single disease, resulting from any structural or functional cardiac disorder that impairs ventricular filling or ejection (p1165).
 - Heart failure affects approximately **6.5 million** Americans and is projected to exceed **8 million by 2030**, with **more than 1 million** new cases each year. Prevalence **doubles every decade after age 40**, exceeding **10%** in both men and women older than 80 years (p1166).
 - Rising heart failure incidence and prevalence reflect more than population aging: improved survival from coronary artery disease, stroke, renal disease, cancer, and infections, together with growing obesity and diabetes, expands the pool of adults who live long enough to develop heart failure (Table 76-1, p1166).
-- Of **1 million** primary heart failure hospital admissions in 2014, **71%** occurred in patients older than **65 years**, **53%** in patients aged **75 years or older**, and **25%** in the **2%** of the population aged **85 years or older**. Nearly **2 million** physician office visits with a primary heart failure diagnosis occurred in 2016, making heart failure second only to hypertension among cardiovascular outpatient diagnoses (p1166).
+- Of **1 million** US primary heart failure hospital admissions in 2014, **71%** occurred in patients older than **65 years**, **53%** in patients aged **75 years or older**, and **25%** in the **2%** of the US population aged **85 years or older**. Nearly **2 million** US physician office visits with a primary heart failure diagnosis occurred in 2016, making heart failure second only to hypertension among cardiovascular outpatient diagnoses (p1166).
 - Estimated annual US costs exceed **$35 billion** and are projected to reach **$69.8 billion by 2030**, or approximately **$244** per US adult (p1166).
 
 ### Aging Physiology (4 principal effects)
@@ -105,13 +105,13 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 
 ### Etiology & Precipitants
 - Hypertension and coronary artery disease together account for **more than 70%** of heart failure cases (p1170).
-- Wild-type transthyretin (ATTRwt) cardiac amyloidosis was found in **13%** of older adults hospitalized for HFpEF with left ventricular wall thickness **greater than 12 mm**, and the hereditary variant (ATTRv) is present in up to **4%** of African Americans (p1171).
+- Wild-type transthyretin (ATTRwt) cardiac amyloidosis was found in **13%** of older adults hospitalized for HFpEF with left ventricular wall thickness **greater than 12 mm**, and variants in the transthyretin gene (ATTRv) are present in up to **4%** of African Americans, increasing cardiac amyloidosis risk with advancing age (p1171).
 - Often overlooked causes of high-output heart failure include chronic anemia, hyperthyroidism, thiamine deficiency, arteriovenous shunting (from a dialysis fistula or arteriovenous malformation), and morbid obesity (p1172).
 - The most common precipitant of exacerbations is nonadherence to medications or diet, which may contribute to up to **two-thirds** of episodes (p1172).
 - Approximately **30% to 50%** of older adults with heart failure take at least one medication that can cause or worsen heart failure, including NSAIDs, corticosteroids, estrogens, thiazolidinediones (rosiglitazone or pioglitazone), minoxidil, clonidine, excessive beta blockers or calcium channel blockers, and class Ia or Ic antiarrhythmics (p1173).
 
 ### Clinical Features & Diagnosis
-- Classic signs such as pulmonary rales, elevated jugular venous pressure, abdominojugular reflux, an S3 gallop, and pitting edema are often unreliable in older adults (p1173).
+- Classic signs include pulmonary rales, elevated jugular venous pressure, abdominojugular reflux, an S3 gallop, and pitting edema, but physical findings in older adults may be nonspecific or unremarkable—rales may reflect lung disease and peripheral edema may stem from venous insufficiency, renal disease, immobility, or calcium channel blockers (p1173).
 - **Highly specific** examination findings in older adults are pulsus alternans, an S3 gallop, and jugular venous distension at rest or during the abdominojugular reflux maneuver (p1173).
 - A BNP **above 500 pg/mL** in the appropriate clinical context strongly suggests active heart failure, whereas a normal value (**below 100 pg/mL**) in a nonobese older adult makes heart failure much less likely; however, natriuretic-peptide specificity **declines with age**, and levels are generally lower with higher body mass index (p1174).
 - Class I initial workup for most patients includes a complete blood count, serum chemistries, thyroid-stimulating hormone, BNP or N-terminal pro-BNP, urinalysis, chest radiograph, electrocardiogram, two-dimensional echocardiography with Doppler, **and cardiac catheterization with coronary angiography when angina or significant ischemia is present** in a revascularization candidate (Table 76-6, p1174).
@@ -121,7 +121,7 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 - HFrEF is "usually defined as ejection fraction **less than 40% to 50%**" (p1175), and the chapter adopts a working cutoff of **ejection fraction below 45%** for HFrEF and **45% or higher** for HFpEF for the rest of its discussion (p1175).
 
 > Current practice (not the book): Contemporary HF classifications use LVEF (left ventricular ejection fraction) ≤40% for HFrEF, 41–49% for HFmrEF and ≥50% for HFpEF. HFimpEF denotes a previous LVEF ≤40% with subsequent improvement to >40%. Above 40%, evidence of increased filling pressures supports the clinical HF diagnosis. [AHA/ACC/HFSA heart failure guideline, 2022](https://pubmed.ncbi.nlm.nih.gov/35363499/).
-- No single clinical feature reliably distinguishes HFrEF from HFpEF, so left ventricular function must be measured by echocardiography, cardiac MRI, or radionuclide angiography (p1175).
+- No single clinical feature reliably distinguishes HFrEF from HFpEF, so it is essential to evaluate left ventricular function directly by echocardiography, radionuclide angiography, cardiac MRI, or contrast ventriculography (p1175).
 - **More than 50%** of older heart failure patients have HFpEF (p1184).
 - **At least 70% to 80%** of older patients with HFpEF have hypertension (p1186).
 
@@ -162,7 +162,7 @@ When frailty, malnutrition or poor access makes the treatment plan difficult to 
 - **MitraClip:** in the COAPT trial (**614** patients with HFrEF and moderate-to-severe or severe secondary mitral regurgitation despite maximal guideline-directed medical therapy), transcatheter repair lowered heart failure hospitalizations and all-cause mortality compared with medical therapy alone (p1184).
 
 ### HFPEF-Specific Therapy
-- SGLT2 inhibitors reduced heart-failure events in preserved or mildly reduced EF trials. Hazzard discusses the evidence available at publication (p1184).
+- SGLT2 inhibitors reduced heart-failure events in preserved or mildly reduced EF trials. Hazzard discusses the evidence available at publication (pp1184–1185, 1188).
 
 > Current practice (not the book): SGLT2 inhibition reduces HF worsening in HFmrEF and HFpEF, chiefly through fewer HF events. Empagliflozin or dapagliflozin is recommended in these groups in the 2023 ESC (European Society of Cardiology) focused update. [ESC heart failure focused update, 2023](https://doi.org/10.1093/eurheartj/ehad195).
 
@@ -203,11 +203,11 @@ Hazzard reported about <strong>6.5 million</strong> US patients and projected <s
 
 </details>
 
-**2. Of 2014 primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) population aged 85 and up?**
+**2. Of 2014 US primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) US population aged 85 and up?**
 
 <details data-recall-key="76s:recall-2"><summary>Answer</summary>
 
-Among 2014 primary heart failure admissions, <strong>53%</strong> occurred in patients aged <strong>75 years or older</strong>, and <strong>25%</strong> occurred in the <strong>2%</strong> of the population aged <strong>85 years or older</strong> (p1166).
+Among 2014 US primary heart failure admissions, <strong>53%</strong> occurred in patients aged <strong>75 years or older</strong>, and <strong>25%</strong> occurred in the <strong>2%</strong> of the US population aged <strong>85 years or older</strong> (p1166).
 
 </details>
 
@@ -252,11 +252,11 @@ Hazzard lists <strong>serum creatinine of 2.5 mg/dL or higher</strong> or <stron
 
 </details>
 
-**8. What target serum digoxin concentration is associated with improved survival in HFREF, and does digoxin reduce mortality?**
+**8. What target serum digoxin concentration may be associated with improved survival in HFREF, and does digoxin reduce mortality?**
 
 <details data-recall-key="76s:recall-12"><summary>Answer</summary>
 
-The low target range is <strong>0.5 to 0.9 ng/mL</strong>, which subsequent DIG analyses suggest *may* be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (<strong>34.8%</strong> with digoxin compared with <strong>35.1%</strong> with placebo) (p1182–1183).
+The low target range is <strong>0.5 to 0.9 ng/mL</strong>, which subsequent DIG analyses suggest <em>may</em> be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (<strong>34.8%</strong> with digoxin compared with <strong>35.1%</strong> with placebo) (p1182).
 
 </details>
 
@@ -272,7 +272,7 @@ The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV 
 
 <details data-recall-key="76s:recall-14"><summary>Answer</summary>
 
-Empagliflozin, an <strong>SGLT2 inhibitor</strong>, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (<strong>5,988</strong> patients with ejection fraction <strong>above 40%</strong>, hazard ratio <strong>0.79</strong>, 95% confidence interval <strong>0.69 to 0.90</strong>). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (p1188).
+Empagliflozin, an <strong>SGLT2 inhibitor</strong>, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (<strong>5,988</strong> patients with ejection fraction <strong>above 40%</strong>, hazard ratio <strong>0.79</strong>, 95% confidence interval <strong>0.69 to 0.90</strong>). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (pp1185, 1188).
 
 </details>
 
@@ -286,7 +286,7 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 ## Key numbers
 
-- Heart failure prevalence doubles each decade after age **40** and exceeds **10%** after age **80**; **53%** of primary heart failure hospitalizations occur in patients aged **75 years or older**, and **25%** occur in the **2%** of the population aged **85 years or older** (<a href="?chapter=76#p1166">p1166</a>).
+- In the United States, heart failure prevalence doubles each decade after age **40** and exceeds **10%** after age **80**; among 2014 US primary heart failure hospitalizations, **53%** occurred in patients aged **75 years or older**, and **25%** occurred in the **2%** of the US population aged **85 years or older** (<a href="?chapter=76#p1166">p1166</a>).
 
 - A BNP **above 500 pg/mL** in the appropriate clinical context strongly suggests active heart failure, whereas a value **below 100 pg/mL** in a nonobese older adult makes heart failure much less likely (<a href="?chapter=76#p1174">p1174</a>).
 

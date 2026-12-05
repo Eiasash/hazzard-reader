@@ -20,7 +20,7 @@ On the PHQ-9, scores of **0 to 4** indicate no or clinically insignificant sympt
 
 Item 9 asks about death wishes or more intensive suicidal ideation — clearly an important part of the assessment (<a href="?chapter=65#p1012">p1012</a>).
 
-Symptoms reported only on “several days” (score 1 each) contribute to the total severity score (for example, 3–4 points) but yield zero qualifying symptoms in the shaded diagnostic columns of <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, so they do not meet the printed algorithm for minor depression (which requires 2 to 4 qualifying symptoms at “more than half the days” or “nearly every day,” including item 1 or 2, plus functional impairment). When functional difficulty is marked despite a low symptom total (0–4), explore medical illness, medications, sleep, nutrition, pain, and distress, and arrange active follow-up (<a href="?chapter=65#p1010">p1010</a>–<a href="?chapter=65#p1012">1012</a>).
+Symptoms in questions 1–8 reported only on “several days” (score 1 each) contribute to the total severity score (for example, 3–4 points) but yield zero qualifying symptoms in the shaded diagnostic columns of <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, so without item 9 they do not meet the printed algorithm for minor depression (which requires 2 to 4 qualifying shaded symptoms across questions 1–9, including item 1 or 2, plus functional impairment). When functional difficulty is marked despite a low symptom total (0–4), explore medical illness, medications, sleep, nutrition, pain, and distress, and arrange active follow-up (<a href="?chapter=65#p1010">p1010</a>–<a href="?chapter=65#p1012">1012</a>).
 
 ### Mild symptoms, cognitive complaints and major depression
 
@@ -44,7 +44,7 @@ Begin with the indication. People with major depression may choose a drug, struc
 
 Even in "gold standard" real-world collaborative care, **fewer than 50%** of patients achieve a depression response (at least a **50%** symptom reduction) at **6 months**, and **fewer than one-third** achieve remission, leaving **two-thirds** effectively depressed; across clinics, response rates ranged from **below 10%** to **above 80%** (<a href="?chapter=65#p1012">p1012</a>).
 
-Structured short-term psychotherapy typically runs for **about 3 months**; if there is no improvement after **1 to 2 months**, consider switching to another modality (<a href="?chapter=65#p1014">p1014</a>).
+Structured short-term psychotherapy in research studies lasts **roughly 3 months at most**; if no improvement has occurred after **about 1 to 2 months**, consider switching to another modality (<a href="?chapter=65#p1014">p1014</a>).
 
 Antidepressants do **not** show evidence of benefit for minor or subsyndromal depression, even though it impairs health and quality of life similarly to major depression, so avoid reflexively medicating mild cases (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">p1015</a>).
 
@@ -70,7 +70,7 @@ In some nursing home populations, **almost half** of residents are prescribed an
 
 Match the adverse effect to the agent. Paroxetine carries strong anticholinergic burden (2023 AGS [American Geriatrics Society] Beers Criteria: avoid) and increases delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement. Citalopram has less anticholinergic activity but can prolong the QT interval in a dose-related fashion (predisposing to torsades de pointes). Both citalopram and escitalopram—along with other selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), mirtazapine, and TCAs (tricyclic antidepressants)—can cause SIADH (syndrome of inappropriate ADH secretion) or hyponatremia (monitor sodium when starting or changing doses). Combining tramadol with venlafaxine raises concern for serotonin toxicity because both enhance serotonergic signaling, and serotonin syndrome is also possible with citalopram (<a href="?chapter=60#p929">p929</a> <a href="?chapter=60#book-table-60-9">Table 60-9</a>; 2023 AGS Beers Criteria, Tables 2 and 4; Food and Drug Administration [FDA] prescribing information, citalopram and venlafaxine).
 
-Ask what will happen if the drug helps, and when it should be reviewed if it does not. Repeated episodes or clear recurrence following prior discontinuation favor longer treatment. Review benefit, falls, hyponatremia and other adverse effects even after years of stability. Taper in steps when discontinuation is appropriate and assess symptoms as the dose falls. Vivid dreams, insomnia, vertigo, gastrointestinal upset or sensory disturbances emerging after a reduction suggest withdrawal. Compare their timing and character with the previous depressive episode before deciding to restart long-term therapy (<a href="?chapter=65#p1015">p1015</a>–<a href="?chapter=65#p1016">1016</a>).
+Ask what will happen if the drug helps, and when it should be reviewed if it does not. Repeated episodes or clear recurrence following prior discontinuation favor longer treatment. Review benefit, falls, hyponatremia and other adverse effects even after years of stability. Taper in steps when discontinuation is appropriate and assess symptoms as the dose falls. Vivid dreams, insomnia, vertigo, gastrointestinal upset or sensory disturbances emerging after a reduction suggest withdrawal. Compare their timing and character with the previous depressive episode before deciding to restart long-term therapy (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1015">1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
 DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition) defines major depression as an "episode" — expected to improve over time even without treatment, which complicates decisions about indefinite maintenance therapy (<a href="?chapter=65#p1015">p1015</a>).
 
@@ -82,7 +82,7 @@ Hazzard states that **fluoxetine does not require tapering** because of its long
 
 Discontinuation symptoms—sweating, chills, dizziness, **flu-like symptoms**, gastrointestinal upset, **insomnia**, vivid and excessive dreaming, **depressed mood**, vertigo, numbness, and shock-like sensations—can be mistaken for depressive relapse or lack of efficacy, which can lead to unnecessary testing, ineffective treatments, and higher costs (<a href="?chapter=65#p1015">pp1015</a>–<a href="?chapter=65#p1016">1016</a>).
 
-**Pitfall.** Fluoxetine is the one antidepressant that breaks the "always taper slowly" rule (<a href="?chapter=65#p1016">p1016</a>).
+**Pitfall.** Unlike most SSRIs, SNRIs, mirtazapine, and tricyclics, Hazzard states that fluoxetine does not require tapering because of its long half-life (<a href="?chapter=65#p1016">p1016</a>).
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
 
@@ -104,11 +104,11 @@ Ask caregivers experiencing insomnia about exhaustion and suicidal thinking. <a 
 
 A suicidal patient introduces medicolegal concerns — protecting the patient's safety and ensuring the provider **documents fully** (**<a href="?chapter=65#book-table-65-1">Table 65-1</a>**, <a href="?chapter=65#p1017">p1017</a>).
 
-Ask directly about thoughts, intent, a plan, prior behavior and access to means. A wish to die may express unbearable pain, hopelessness, a desire for contact or imminent intent. Take the statement seriously and explore it during this encounter. Seek collateral information, reduce access to lethal means with appropriate support and arrange emergency evaluation for imminent danger. Treat pain and isolation at the same time: uncontrolled pain is a significant factor in suicidal ideation and a risk factor for completed suicide, particularly in older men, and in cancer pain severity correlates with depression. A discussion of care goals and symptom relief can proceed alongside the safety assessment (<a href="?chapter=65#p1013">p1013</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>; ch88 <a href="?chapter=88#p1392">p1392</a>).
+Ask directly about thoughts, intent, a plan, prior behavior and access to means. A wish to die may express unbearable pain, hopelessness, a desire for contact or imminent intent. Take the statement seriously and explore it during this encounter. Seek collateral information, reduce access to lethal means with appropriate support and arrange emergency evaluation for imminent danger. Treat pain and isolation at the same time: uncontrolled pain is a significant factor in suicidal ideation and a risk factor for completed suicide, particularly in older men, and among patients with cancer there is a strong relationship between pain and depression. A discussion of care goals and symptom relief can proceed alongside the safety assessment (<a href="?chapter=65#p1013">p1013</a>, <a href="?chapter=65#p1017">1017</a>–<a href="?chapter=65#p1018">1018</a>; ch88 <a href="?chapter=88#p1392">p1392</a>).
 
 The suicide and safety checklist (<a href="?chapter=65#book-figure-65-3">Figure 65-3</a>) is triggered by a **PHQ Question 9 score of 1 or higher**, a **Montgomery-Asberg Depression Rating Scale (MADRS) Question 10 score of 3 or higher**, or a **Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) Question 12 score of 1 or higher** (<a href="?chapter=65#p1013">p1013</a>).
 
-Perform a structured assessment covering suicidal thoughts, intent, plan, and behavior, weighing risk factors (hopelessness, impulsivity, isolation, prior attempts, recent psychiatric discharge, and access to lethal means) against protective factors (reasons for living and quality of supports), and document firearm status and an explicit action plan (<a href="?chapter=65#p1013">p1013</a>).
+Perform a structured assessment covering suicidal thoughts, intent, plan, and behavior, weighing risk factors (hopelessness, impulsivity, isolation, prior attempts, psychiatric hospital discharge, and access to lethal means) against protective factors (reasons for living and quality of supports), and document firearm status and an explicit action plan (<a href="?chapter=65#p1013">p1013</a>, <a href="?chapter=65#p1018">p1018</a>).
 
 Assess whether a plan has been formulated or rehearsed and whether lethal means (especially firearms) are accessible, because removing access can decrease immediate risk (<a href="?chapter=65#p1018">p1018</a>).
 
@@ -180,7 +180,7 @@ A PHQ (Patient Health Questionnaire) Question 9 score of <strong>1 or higher</st
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-853f055b351088b453cad3a1"><span>May 2024 Q39</span> Antidepressant efficacy in dementia</a> <a class="study-source-link" href="?chapter=65#p1014" aria-label="exam reference, p1014">p1014</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-853f055b351088b453cad3a1"><span>May 2024 Q39</span> Antidepressant efficacy in dementia</a> <a class="study-source-link" href="?chapter=65#p1015" aria-label="exam reference, p1015">p1015</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-80f153dd89506d38a83cdd6b"><span>June 2025 Q69</span> Placebo response in trials</a> <a class="study-source-link" href="?chapter=65#p1014" aria-label="exam reference, p1014">p1014</a></p>
 

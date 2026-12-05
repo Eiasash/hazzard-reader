@@ -206,15 +206,15 @@ Peripheral sensitization occurs when inflammatory mediators such as histamine an
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-899b765d3570c519f87c4cd6"><span>June 2025 Q14</span> Opioid-induced hyperalgesia</a> <a class="study-source-link" href="?chapter=68#p1061" aria-label="exam reference, p1061">p1061</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d705e101701ec10430730317"><span>2020 Q100</span> Treatment options for hand OA</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="8e teaching passage, p1063">p1063</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d705e101701ec10430730317"><span>2020 Q100</span> Neuropathic pain in renal impairment</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="8e teaching passage, p1063">p1063</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e123a9bd8bb77dc77805cf5"><span>September 2024 Q13</span> Neuropathic pain treatment</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e123a9bd8bb77dc77805cf5"><span>September 2024 Q13</span> Duloxetine for chronic low-back pain</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c6d5d418c0657e5ffa7923f3"><span>June 2025 Q4</span> Tricyclic anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-17e66840ae11bd49e4b668cf"><span>June 2025 Q79</span> Anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e4990226f4077abd0308485"><span>September 2024 Q17</span> Carbamazepine and sodium</a> <a class="study-source-link" href="?chapter=68#p1064" aria-label="exam reference, p1064">p1064</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e4990226f4077abd0308485"><span>September 2024 Q17</span> Carbamazepine and sodium</a> <a class="study-source-link" href="?chapter=68#p1065" aria-label="exam reference, p1065">p1065</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1a35ec921b0a54fb337bf6ae"><span>June 2026 Q55</span> Monitoring duloxetine</a> <a class="study-source-link" href="?chapter=68#p1064" aria-label="exam reference, p1064">p1064</a></p>
 
