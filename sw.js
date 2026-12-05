@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v399'; // On-demand reading and question data.
+const CACHE_VERSION = 'v400'; // Highlight flashcards, weakest chapters and notebook search.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

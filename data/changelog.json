@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v400",
+      "date": "2026-12-05",
+      "changes": [
+        "Turn highlights into flashcards, see your weakest chapters, search your own notes"
+      ]
+    },
+    {
       "version": "v399",
       "date": "2026-12-03",
       "changes": [
