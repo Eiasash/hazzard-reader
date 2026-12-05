@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v414",
+      "date": "2026-12-05",
+      "changes": [
+        "Ten more chapters checked against the book and their past exam questions (52, 74, 51, 88, 44, 79, 11, 38, 80, 37): 19 exam-asked points added where a summary lacked them, 2 page references in Hypertension corrected"
+      ]
+    },
+    {
       "version": "v413",
       "date": "2026-12-05",
       "changes": [
