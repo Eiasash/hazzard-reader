@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v404'; // Fixes from a stress test of the whole site.
+const CACHE_VERSION = 'v405'; // Plain storage-full message; ch68 duplicate draft note removed.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

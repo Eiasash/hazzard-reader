@@ -715,7 +715,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v404</small>
+  <small id="settingsVersion">Version v405</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -3792,7 +3792,7 @@ function chapterLabel(ch){ch=String(ch);if(ch==='mock')return 'Mock paper';if(ch
 }
 // ---------- transient notice ----------
 let transientNotice='',transientTimer=null;
-function flash(msg,ms=4500){transientNotice=msg;clearTimeout(transientTimer);transientTimer=setTimeout(()=>{transientNotice='';updateStorageNotice()},ms);updateStorageNotice()}
+function flash(msg,ms=4500){if(/quota|setItem|storage.*(full|exceeded)/i.test(String(msg||'')))msg='Not saved: phone storage is full. Free storage, then try again.';transientNotice=msg;clearTimeout(transientTimer);transientTimer=setTimeout(()=>{transientNotice='';updateStorageNotice()},ms);updateStorageNotice()}
 // ---------- free-range highlights (select exact words) ----------
 let rangeMarks=new Map(),unplacedRanges=[];
 function textIndex(root=copy,accept=()=>true){
