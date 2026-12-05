@@ -715,7 +715,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v403</small>
+  <small id="settingsVersion">Version v404</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -1643,7 +1643,7 @@ function renderScreen(state,snap=null){
   if(state?.hazzardStats){hidePanel();return renderStatistics(state.hazzardPane,snap);}
   closeStatistics();
   const id=state?.hazzardView||'reader',changed=id!==currentView;
-  if(state?.hazzardPane||id!=='reader')finishNativeSelection();
+  if(state?.hazzardPane||id!=='reader'){finishNativeSelection();clearEraseMode();}
   hidePanel();currentView=id;if(id==='library')routeChapterSort();syncLibraryHeader();
   for(const v of ['reader','desk','library'])$('#'+v).hidden=v!==id;
   $('#readerViewport').hidden=id!=='reader';
@@ -1954,6 +1954,7 @@ document.addEventListener('keydown',e=>{
       }
     }else if(!findBar.hidden){e.preventDefault();closeFind();}
     else if(!markBar.hidden){e.preventDefault();dismissMarkBar(true);}
+    else if(erasing){e.preventDefault();clearEraseMode();}
     return;
   }
   if(!e.defaultPrevented&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!document.querySelector('dialog[open]:not(#panel)')&&['PageDown','PageUp','ArrowDown','ArrowUp','Home','End',' '].includes(e.key)){
@@ -2478,7 +2479,7 @@ function updateStorageNotice(){
   if(transientNotice&&panel.open&&panel.dataset.currentPane==='notebook'){const n=$('#notebookLoadNotice');n.textContent=transientNotice;n.hidden=false;}
   if(panel.open)viewport();
 }
-function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,opts=null){
+function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,opts=null,keptFlashIds=null){
   const liveRaw=localStorage.getItem(key);
   let out=saved;
   if(baseRaw!==undefined&&liveRaw!==baseRaw&&liveRaw!==null){
@@ -2507,7 +2508,7 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
   Object.defineProperty(saved,'_baseRaw',{value:localStorage.getItem(key),configurable:true});
   if(!opts&&liveRaw&&localStorage.getItem(HazzardFlashcards.KEY)&&!HazzardStorage.blockedKeys().includes(key)){
     const before=JSON.parse(liveRaw),ch=key.slice('stage-a-highlights-v1:'.length);
-    const removed=['marks','ranges'].flatMap(kind=>Object.keys(before[kind]||{}).filter(id=>!out[kind]?.[id]).map(id=>HazzardFlashcards.highlightId(ch,kind,id)));
+    const removed=['marks','ranges'].flatMap(kind=>Object.keys(before[kind]||{}).filter(id=>!out[kind]?.[id]).map(id=>HazzardFlashcards.highlightId(ch,kind,id))).filter(id=>!keptFlashIds?.has(id));
     HazzardFlashcards.askKeep(removed);
   }
 }
@@ -4378,21 +4379,27 @@ function changeBookRange(saved,ix,start,end){
     (saved.ranges||={})[id]=record;remaining.push({kind:'ranges',id,mark:record,start:left,end:right,group:bookGroup(ix,left)});
     return id;
   }
+  const reusedIds=new Set();
   const createdIds=[];
   for(const piece of plan.create){
+    const group=piece.group||[];
+    const chosen=group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id)&&window.HazzardFlashcards?.hasHighlight(HazzardFlashcards.highlightId(cid,'ranges',i.id)))
+      ||group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id));
     const fields={colour:strokeColour};
+    if(chosen){fields.at=chosen.mark.at;reusedIds.add(chosen.id);}
     if(piece.notes.length)fields.note=piece.notes.join('\n');
     if(numbering){
       if(piece.restart)fields.restart=true;
       fields.number=nextPointNumber(remaining,piece.start,piece.end);
     }
-    const id=put(piece.start,piece.end,fields);
+    const id=put(piece.start,piece.end,fields,chosen?.id);
     if(id)createdIds.push(id);
   }
   if(numbering&&createdIds.length){
     for(const id of createdIds)renumberPointRun(remaining,id,'at');
   }
-  return {changed:true};
+  const consumedFlashIds=new Set(plan.consumed.map(i=>HazzardFlashcards.highlightId(cid,i.kind,i.id)));
+  return {changed:true,consumedFlashIds};
 }
 function eraseBookRange(saved,ix,start,end){
   const items=placedBookItems(saved,ix);
@@ -4426,8 +4433,8 @@ function dismissMarkBar(restoreFocus=false){
   cancelPenGesture();closeMark();
   if(ret)requestAnimationFrame(()=>{if(ret.isConnected)ret.focus({preventScroll:true});});
 }
-function persistBook(saved){
-  writeHighlights(saved);resyncHighlights();
+function persistBook(saved,keptFlashIds=null){
+  writeHighlights(saved,highlightStorageKey,saved?._baseRaw,null,keptFlashIds);resyncHighlights();
 }
 // Unwritten edits belong to this tab. Keep them across navigation while local storage is full.
 const draftSessionKey=HazzardAnswerHighlights.KEY;
@@ -4648,21 +4655,26 @@ function editMark(kind,id,choices=[],tap=null){
     if(records?.[id]){noteField.hidden=true;pickOverlappingMark(kind,id,choices);showMark(kind,id,records[id]);}
   }catch(e){flash(e.message,6000);}
 }
+function clearEraseMode(){
+  if(!erasing)return;
+  erasing=false;selectInk(activeMark?.mark?.colour||colour);syncMarkingUI();
+}
 function createBook(range,tap=null){
   let openItem=null;
+  const wasErasing=erasing;
   try{
     if(HazzardStorage.blockedKeys().includes(highlightStorageKey))throw Error('Restore your chapter highlights before editing.');
     const saved=readHighlights(),ix=bookTextIndex(),{start,end}=bookOffsets(ix,range);
     if(end<=start)return;
-    const before=structuredClone(saved),result=erasing?eraseBookRange(saved,ix,start,end):changeBookRange(saved,ix,start,end);
+    const before=structuredClone(saved),result=wasErasing?eraseBookRange(saved,ix,start,end):changeBookRange(saved,ix,start,end);
     if(result?.changed){
-      persistBook(saved);
-      const label=erasing?(result.removed===1?'1 highlight removed':result.removed+' highlights removed'):'Highlight changed';
+      persistBook(saved,result.consumedFlashIds||null);
+      const label=wasErasing?(result.removed===1?'1 highlight removed':result.removed+' highlights removed'):'Highlight changed';
       offerMarkUndo(undoBookChange(before,saved),label);
     }else if(result?.openItem){
       openItem=result.openItem;
     }
-  }catch(e){flash(e.message,6000);}finally{closeMark();}
+  }catch(e){flash(e.message,6000);}finally{if(wasErasing)clearEraseMode();closeMark();}
   if(openItem)editMark(openItem.kind,openItem.id,openItem.choices||[],tap);
 }
 function modifyMark(fields){
@@ -4744,7 +4756,8 @@ $('#inkStyle').onchange=event=>{
   const wasErasing=erasing;
   erasing=false;
   colour=next;syncMarkingUI();saveDisplay();
-  if(!wasErasing||activeMark?.mark?.colour!==colour)modifyMark({colour});
+  if(!wasErasing)modifyMark({colour});
+  else if(activeMark)selectInk(activeMark.mark.colour);
 };
 selectInk(colour);$('#penNumbers').setAttribute('aria-checked',String(numbering));
 $('#markNoteToggle').onclick=()=>{noteField.hidden=!noteField.hidden;positionMarkBar();if(!noteField.hidden)noteField.focus();};
@@ -4815,8 +4828,9 @@ stopStroke=bindReaderInput({
     const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
     if(stroke.book){createBook(stroke.range,tap);return;}
     let openAnswer=null;
+    const wasErasing=erasing;
     try{
-      if(erasing){
+      if(wasErasing){
         const result=HazzardAnswerHighlights.eraseRange(stroke.range);
         if(result?.count&&typeof result.undo==='function'){
           offerMarkUndo(result.undo,result.count===1?'1 highlight removed':result.count+' highlights removed');
@@ -4827,7 +4841,7 @@ stopStroke=bindReaderInput({
         if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
         else if(result?.open)openAnswer=result;
       }
-    }catch(error){flash(error.message,6000);}finally{closeMark();}
+    }catch(error){flash(error.message,6000);}finally{if(wasErasing)clearEraseMode();closeMark();}
     if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
   },
   begin(event){
@@ -7603,7 +7617,7 @@ function disposeQuestions(){
   $('#readerViewport').classList.remove('has-study-views');readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
 }
 function leaveRoute(){
-  flushPendingNote();finishNativeSelection();
+  flushPendingNote();finishNativeSelection();clearEraseMode();
   if(!activeURL)return;
   if(panel.open&&panel.dataset.currentPane==='cram')rememberCramPlace();
   if(mcq?.active){mcq.remember?.();mcq.save?.();}

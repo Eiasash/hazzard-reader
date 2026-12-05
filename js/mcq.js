@@ -931,13 +931,6 @@ window.HazzardMCQ = (() => {
     const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' decoding="async"';
     return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge question image '+(i+1)+'"'+btnStyle+'><img src="'+escape(url)+'" alt="Question image '+(i+1)+'"'+imgAttrs+'></button>';
   }
-  function questionImageHTML(url,i){
-    const d=window.HazzardQuestionImages?.[String(url||'').split('/').pop()];
-    const w=d?.[0],h=d?.[1],maxW=w&&h?Math.round(320*w/h*100)/100:0;
-    const btnStyle=w&&h?' style="width:min(100%,'+w+'px,'+maxW+'px)"':'';
-    const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' decoding="async"';
-    return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge question image '+(i+1)+'"'+btnStyle+'><img src="'+escape(url)+'" alt="Question image '+(i+1)+'"'+imgAttrs+'></button>';
-  }
   // Only the failed question IDs survive navigation; the editor text stays in the editor.
   const FAILED_NOTES_KEY='hazzard-failed-error-notes-v1';
   let failedNotes=new Set();
@@ -2747,7 +2740,7 @@ window.HazzardAnswerHighlights = (() => {
   function merge(a,b){const out=empty();for(const value of [a,b]){if(value==null)continue;if(!valid(value))throw Error('Answer highlights could not be read. Saved data kept.');for(const [id,m] of Object.entries(value.items)){const old=out.items[id];if(!old||m.updatedAt>old.updatedAt||m.updatedAt===old.updatedAt&&m.removed)out.items[id]={...m};}}return out;}
   function read(){const raw=localStorage.getItem(KEY),value=HazzardStorage.readProtected(KEY,empty);if(!valid(value))throw Error('Answer highlights could not be read. Saved data kept.');Object.defineProperty(value,'_baseRaw',{value:raw,configurable:true});return value;}
   const items=()=>Object.entries(read().items).filter(([,m])=>!m.removed).map(([id,m])=>({id,...m}));
-  function write(value){
+  function write(value,keptIds=null){
     if(HazzardStorage.blockedKeys().includes(KEY))throw Error('Answer highlights could not be read. Restore them before saving.');
     let out=value;
     const liveRaw=localStorage.getItem(KEY);
@@ -2757,7 +2750,7 @@ window.HazzardAnswerHighlights = (() => {
     HazzardStorage.setItem(KEY,JSON.stringify(out));
     if(liveRaw&&localStorage.getItem(HazzardFlashcards.KEY)){
       const before=JSON.parse(liveRaw).items;
-      HazzardFlashcards.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed)
+      HazzardFlashcards.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed&&!keptIds?.has(id))
         .map(id=>HazzardFlashcards.highlightId('bank','answer',id)));
     }
     dispatchEvent(new Event('hazzard-answer-highlights-change'));
@@ -2921,7 +2914,16 @@ window.HazzardAnswerHighlights = (() => {
       }
       return {changed:false};
     }
-    for(const item of plan.consumed)value.items[item.id]={...item.mark,removed:true,updatedAt:Math.max(now,item.mark.updatedAt+1)};
+    const reusedIds=new Set();
+    for(const piece of plan.create){
+      const group=piece.group||[];
+      const chosen=group.find(i=>!reusedIds.has(i.id)&&window.HazzardFlashcards?.hasHighlight(HazzardFlashcards.highlightId('bank','answer',i.id)))
+        ||group.find(i=>!reusedIds.has(i.id));
+      if(chosen){piece.reuseId=chosen.id;piece.reuseAt=chosen.mark.at;reusedIds.add(chosen.id);}
+    }
+    for(const item of plan.consumed){
+      if(!reusedIds.has(item.id))value.items[item.id]={...item.mark,removed:true,updatedAt:Math.max(now,item.mark.updatedAt+1)};
+    }
     function put(left,right,fields,id='a'+crypto.randomUUID()){
       const {optionIndex:previousOption,...rest}=fields;
       value.items[id]={...rest,questionId:mark.questionId,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
@@ -2936,12 +2938,13 @@ window.HazzardAnswerHighlights = (() => {
     const createdIds=[];
     for(const piece of plan.create){
       const fields={colour:strokeColour};
+      if(piece.reuseAt!==undefined)fields.at=piece.reuseAt;
       if(piece.notes.length)fields.note=piece.notes.join('\n');
       if(mark.number){
         if(piece.restart)fields.restart=true;
         fields.number=nextPointNumber(pts,regionOffset+piece.start,regionOffset+piece.end);
       }
-      const id=put(piece.start,piece.end,fields);
+      const id=put(piece.start,piece.end,fields,piece.reuseId);
       if(mark.number){
         pts.push({id,mark:value.items[id],start:regionOffset+piece.start,end:regionOffset+piece.end});
         createdIds.push(id);
@@ -2950,13 +2953,13 @@ window.HazzardAnswerHighlights = (() => {
     if(mark.number&&createdIds.length){
       for(const id of createdIds)renumberPointRun(pts,id,'updatedAt');
     }
-    return {changed:true};
+    return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id))};
   }
   function saveSelection(colour,mark){
     if(!mark||!available()||mark.questionId!==current.q.id)return false;
     const value=read(),before=structuredClone(value.items),res=changeRegion(value,mark,colour);
     if(!res?.changed)return res?.open?{open:res.open,choices:res.choices}:false;
-    write(value);return undoAnswerChange(before,value);
+    write(value,res.consumedIds);return undoAnswerChange(before,value);
   }
   function eraseRange(range){
     if(!range||!available()||!bridge())return null;

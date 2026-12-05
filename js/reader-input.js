@@ -261,7 +261,7 @@ function planHighlightStroke(text,start,end,items,options={}){
     for(const item of group)consumedSet.add(item);
     const notes=[...new Set(group.map(i=>i.mark?.note).filter(n=>typeof n==='string'&&n.trim().length>0))];
     const restart=Boolean(group[0]?.mark?.restart);
-    create.push({start:entry.start,end:entry.end,notes,...(restart?{restart:true}:{})});
+    create.push({start:entry.start,end:entry.end,notes,group,...(restart?{restart:true}:{})});
   }
   if(!consumedSet.size&&!create.length){
     const openItem=unchangedMatch||hitProtected[0]||null;
