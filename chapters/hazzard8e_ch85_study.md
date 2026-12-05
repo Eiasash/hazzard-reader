@@ -6,6 +6,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 
 **Presentation & diagnosis**
 - GERD (gastroesophageal reflux disease) and ulcers may present with anemia, anorexia, vomiting or weight loss rather than typical pain; mild symptoms can accompany severe esophagitis. Figure 85-2 includes **dysphagia** among nonspecific presentations of reflux esophagitis in older adults (pp1315–1318).
+- Atypical GERD symptoms (pulmonary, such as bronchial asthma, chronic bronchitis and chronic cough, and otorhinolaryngeal, such as hoarseness) are also relatively rare in older adults; it is the nonspecific symptoms, not the atypical ones, whose prevalence increases with age (p1316; Table 85-3, p1317).
 - The chapter advises great caution with empiric proton pump inhibitor (PPI) diagnosis in older adults and generally favors endoscopic evaluation rather than relying on symptom response (p1315, p1317).
 - Peptic ulcer risk reflects *Helicobacter pylori* (*H. pylori*), mucosa-damaging drugs and impaired mucosal defenses; review nonsteroidal anti-inflammatory drugs (NSAIDs) and antithrombotic exposure (p1315).
 
