@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v401'; // Quick revision page cites and question links sit inline at citation size.
+const CACHE_VERSION = 'v402';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

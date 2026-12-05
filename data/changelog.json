@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v402",
+      "date": "2026-12-05",
+      "changes": [
+        "Fixes from a full check of every screen"
+      ]
+    },
+    {
       "version": "v401",
       "date": "2026-12-05",
       "changes": [
