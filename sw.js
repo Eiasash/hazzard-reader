@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v412'; // Required articles: more of the Beers 2023 tables and the rest of the Choosing Wisely list.
+const CACHE_VERSION = 'v413'; // Exam-asked points added to summaries of chapters 27, 30, 39, 42, 53, 81, 83, 95; two lines corrected in chapter 27.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

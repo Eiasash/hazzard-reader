@@ -89,7 +89,7 @@ Dehydration, fluid shifts, hypotension, and hypovolemia are associated with **ac
 
 Stress hyperglycemia may increase infectious risk and merits monitoring. Reduced mobility and sensation contribute to pressure injury, requiring repeated skin assessment and pressure unloading. Explain expected recovery time, realistic functional outcomes, possible rehabilitation or subacute care, and home support needs with the patient and family (<a href="?chapter=27#p376">p376</a>).
 
-**Timing:** preoperative factors predict **7-day mortality** better than anesthesia duration or operator experience. After adjusting for baseline risk, spinal versus general anesthesia does not predict outcome in the account presented here. Social support also affects recovery (<a href="?chapter=27#p376">p376</a>).
+**Timing:** preoperative factors predict **7-day mortality** better than anesthesia duration or the anesthesiologist's experience. After adjusting for baseline risk, spinal versus general anesthesia does not predict outcome in the account presented here. Social support also affects recovery (<a href="?chapter=27#p376">p376</a>).
 
 <a href="?chapter=27#book-table-27-3">Table 27-3</a>
 
@@ -149,7 +149,7 @@ Postoperative ischemic electrocardiogram (ECG) changes predict events and worse 
 
 **Arrhythmias:** evaluate for infection, hypotension, hypokalemia, hypomagnesemia, and hypoxia. Frequent ventricular ectopy or nonsustained ventricular tachycardia may affect **more than one-third** of high-risk patients; prophylactic antiarrhythmics other than beta-blockers are not recommended, and sustained ventricular tachycardia warrants cardiology consultation regardless of hemodynamic stability (<a href="?chapter=27#p380">p380</a>).
 
-Approximately **25%** of older patients develop postoperative atrial fibrillation, predicted by age and surgery type; beta-blocker and amiodarone prophylaxis have shown some benefit but are not routinely recommended in this chapter. Red-cell transfusion is reserved for symptoms and possibly hemoglobin **below 7 g/dL**, while small trials of preoperative intravenous iron before hip or knee replacement reduced postoperative transfusions (<a href="?chapter=27#p380">p380</a>).
+Approximately **25%** of older patients develop postoperative atrial fibrillation, predicted by age and surgery type; beta-blocker and amiodarone prophylaxis have shown some benefit but are not routinely recommended in this chapter. Red-cell transfusion is reserved for symptoms and possibly hemoglobin **below 7 g/dL**, while small trials of preoperative intravenous iron in anemic patients before hip or knee replacement reduced postoperative transfusions (<a href="?chapter=27#p380">p380</a>).
 
 > **Current practice: Postoperative red-cell transfusion thresholds.** In hemodynamically stable hospitalized adults, a restrictive transfusion strategy generally considers transfusion below 7 g/dL. Clinicians may use 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or pre-existing cardiovascular disease. Active bleeding or ischemia requires individual assessment. [AABB (Association for the Advancement of Blood & Biotherapies) guideline, 2023](https://pubmed.ncbi.nlm.nih.gov/37824153/).
 
