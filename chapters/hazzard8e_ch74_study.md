@@ -97,11 +97,13 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 **Assessment**
 - New, progressive or refractory symptoms need expedited, sometimes inpatient evaluation. Assess symptoms and risk factors rather than dismissing complaints because of age (p1137).
 - Functional testing remains useful; modified exercise or pharmacologic stress protocols can accommodate limitations (pp1133–1134, 1138).
+- When stress testing is indicated, guidelines recommend exercise ECG as the first strategy for patients with a normal baseline ECG (p1137).
 - After MI, assess ventricular function and coronary severity. For NSTEMI, invasive assessment versus an ischemia-driven approach depends on risk and clinical context (p1143).
 
 **Management & drugs**
 - Aspirin has strong secondary-prevention evidence; the chapter favors **81 mg daily** in older adults. Higher doses increase bleeding without clear additional efficacy (p1139–1140).
 - Primary prevention is different: ASPREE did not improve disability-free survival in healthy older adults and increased major hemorrhage (p1140).
+- Ticagrelor, with a different risk profile from prasugrel, seems safe for use in those aged 75 or older based on current evidence (p1140).
 - In adults at least **75** with LDL-C (low-density lipoprotein cholesterol) **70–189 mg/dL**, moderate-intensity statin therapy may be reasonable; frailty, functional decline and limited life expectancy can limit benefit (p1141).
 - ACE inhibitors are considered with coronary disease plus ventricular dysfunction, diabetes or hypertension; ARBs can substitute for ACE-inhibitor intolerance. Monitor creatinine and potassium (p1143).
 - HOPE (Heart Outcomes Prevention Evaluation) studied ramipril **10 mg daily** in coronary disease or high-risk patients; this is the trial regimen, not a universal starting dose (p1143).

@@ -30,7 +30,7 @@ Study summary of Chapter 79 - Hypertension; the book and the full chapter are th
 
 <span data-exam-ids="mcq-ba95508abaa2e8c6c5b63ba6" data-exam-read-page="1223" data-reader-metadata="exam"></span>
 
-**Separate a patient's goal from a trial target.** The 2017 US guideline discussed in the chapter recommends a systolic goal below 130 mm Hg for ambulatory community-living adults aged 65 or older with an average systolic pressure of at least 130. The prose on p1223 summarizes the goal as 130 mm Hg; pp1220 and 1225 specify **below 130**. [ACC (American College of Cardiology)/AHA (American Heart Association) 2017, section 10.3.1](https://doi.org/10.1161/HYP.0000000000000065). Age 75 alone does not require a target below 120. When intensification to a seated goal causes weakness, fatigue or light-headedness on standing, reassess supine and standing readings and consider using the upright pressure to guide treatment (p. 1223).
+**Separate a patient's goal from a trial target.** The 2017 US guideline discussed in the chapter recommends a systolic goal below 130 mm Hg for ambulatory community-living adults aged 65 or older with an average systolic pressure of at least 130. The prose on p1223 summarizes the goal as 130 mm Hg; pp1219 and 1225 specify **below 130**. [ACC (American College of Cardiology)/AHA (American Heart Association) 2017, section 10.3.1](https://doi.org/10.1161/HYP.0000000000000065). Age 75 alone does not require a target below 120. When intensification to a seated goal causes weakness, fatigue or light-headedness on standing, reassess supine and standing readings and consider using the upright pressure to guide treatment (p. 1223).
 
 > Current practice (not the book): The 2025 US guideline uses PREVENT 10-year cardiovascular risk, with 7.5% as a risk threshold for medication at average BP ≥130/80 mm Hg. Clinical cardiovascular disease, prior stroke, diabetes and CKD also guide treatment. For lower-risk adults, start with lifestyle measures and reassess persistent elevation. [AHA/ACC BP guideline, 2025](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356).
 
@@ -123,7 +123,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - Assess kidney disease and proteinuria, retinal and cardiac target-organ effects, overall cardiovascular risk, frailty, and comorbidities (p1223).
 
 **Targets & management**
-- For ambulatory community-living older adults, p1223 summarizes the goal as **130 mm Hg**. Pages 1220 and 1225, and the 2017 guideline, specify **below 130** if average systolic pressure is at least 130. Substantial comorbidity or limited life expectancy calls for individualized judgment.
+- For ambulatory community-living older adults, p1223 summarizes the goal as **130 mm Hg**. Pages 1219 and 1225, and the 2017 guideline, specify **below 130** if average systolic pressure is at least 130. Substantial comorbidity or limited life expectancy calls for individualized judgment.
   > Current practice (not the book): In pooled individual-patient data from six BP-target trials (n = 27,414, age ≥60, mean 70), intensive BP lowering reduced MACE (major adverse cardiovascular events) by 21% (HR 0.79) and prevented 1 MACE per 200 patients in 19.1 months and 1 per 100 in 34.4 months (95% CI 22.7–59.8; a July 2022 erratum corrected a Key Points transposition of 100 and 200 patients), supporting consideration when life expectancy exceeds 3 years and caution when it is under 1 year — Chen et al., JAMA Intern Med 2022 (corrected).
 - SPRINT compared systolic targets below **120** versus **140 mm Hg**. In participants at least **75**, intensive treatment reduced the primary cardiovascular outcome by **34%** and all-cause mortality by **33%** (p1223).
 - Support sodium reduction, weight management and physical activity; lifestyle changes remain useful alongside medication (p1224).
@@ -132,6 +132,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 **Drugs & cautions**
 - Thiazide-type diuretics, angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and calcium-channel antagonists are options for initial therapy; ACE inhibitors and ARBs are often used in patients with type 2 diabetes or heart failure (p1225).
 - Beta blockers are not initial therapy solely for hypertension in older adults without a compelling indication (p1225).
+- Hazzard says α1-receptor antagonist therapy should be considered as monotherapy only in men in whom it may help symptoms of benign prostatic hypertrophy, or in combination with another antihypertensive agent (p1226).
 - Monitor supine and upright pressure: treatment-related hypotension may present as weakness or fatigue rather than classic dizziness (p1223).
 
 **Exam traps**

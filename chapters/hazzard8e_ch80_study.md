@@ -83,6 +83,8 @@ The benefit of nintedanib is slower progression of restriction in lung function 
 
 The chapter lists gastrointestinal adverse effects, including nausea and diarrhea, with antifibrotic therapy (p1231).
 
+The book calls these gastrointestinal side effects significant, and discontinuation of antifibrotics because of intolerance is not uncommon (p1231).
+
 > Current practice (not the book): Diarrhea is especially common with nintedanib and nausea with pirfenidone. At follow-up ask about food and fluid intake, weight loss and missed doses. Many patients can continue with supportive measures or a dose adjustment, although some need to stop. June 2025 Basic Q119 asks for recognizable adverse effects. A promise that side effects will be minor offers less information to the individual patient. [TSANZ position statement, adverse effects of antifibrotic therapy](https://doi.org/10.1111/resp.14656).
 
 - IPF is primarily fibrotic: the chapter centers treatment on antifibrotics rather than chronic immunosuppression; consider transplant evaluation for suitable patients (p1231).

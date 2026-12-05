@@ -102,7 +102,11 @@ CBT-I is first-line treatment for all adults with insomnia (<a href="?chapter=44
 
 In sleep restriction therapy, initial time in bed is set to average sleep time **plus 15 minutes** (with a fixed rise time and no daytime naps); once sleep efficiency reaches **80% to 85%**, bedtime is moved **15 minutes** earlier until reaching roughly **8 hours** (<a href="?chapter=44#p662">p662</a>).
 
+Benzodiazepine side effects include confusion, falls, rebound insomnia, tolerance, and withdrawal symptoms on discontinuation (p659).
+
 **Insomnia pharmacotherapy** (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p661">661</a>, <a href="?chapter=44#book-table-44-5">Table 44-5</a>). Benzodiazepines shorten sleep latency by approximately **10 minutes** on average and increase total sleep time by **30 to 60 minutes**, but all are Beers-listed and long-acting agents such as flurazepam and quazepam should be avoided (<a href="?chapter=44#p659">p659</a>). Temazepam starts at **7.5 mg** (usual dose **7.5 to 30 mg**, half-life **8.8 hours**) and carries risks of psychomotor impairment and falls, while eszopiclone starts at **1 mg** (usual dose **1 to 2 mg**, half-life **6 hours**) and requires avoiding high-fat meals and monitoring for unpleasant taste and headache (<a href="?chapter=44#p660">p660</a>). Zolpidem (**5 mg**) and zaleplon (**5 to 10 mg**) have rapid onset, must be taken immediately before bed, are Beers-listed, and can rarely be associated with complex sleep behaviors such as sleep eating or driving (<a href="?chapter=44#p655">p655</a>, <a href="?chapter=44#p659">p659</a>). Ramelteon (a melatonin receptor type 1 and type 2 [MT1/MT2] agonist) causes fewer side effects, although its lack of amnestic properties makes it somewhat less effective for subjective sleep improvement (<a href="?chapter=44#p659">pp659</a>–<a href="?chapter=44#p660">660</a>). Suvorexant and lemborexant are dual orexin receptor antagonists; for suvorexant in mild-to-moderate Alzheimer dementia with insomnia, Hazzard describes a trial of **277** participants showing roughly **30 minutes** more sleep after **2 weeks** (<a href="?chapter=44#p660">p660</a>). Low-dose doxepin (**3 to 6 mg**, versus **100 to 300 mg/day** used for depression) is more attractive for sleep-maintenance problems than for sleep onset (<a href="?chapter=44#p661">p661</a>). In one study of nondepressed patients, trazodone's short-term sleep benefit dissipated after **2 weeks**; diphenhydramine should be avoided as primary therapy (long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, and cognitive impairment), the AASM does not recommend melatonin or valerian, and kava is avoided because of hepatotoxicity (<a href="?chapter=44#p661">p661</a>).
+
+Trazodone has been associated with daytime sleepiness, headache, and orthostatic hypotension as well as priapism (p661).
 
 > **Current practice: Low-dose doxepin and orexin antagonists.** Beers lists doxepin doses above 6 mg/day among strongly anticholinergic drugs. For low-dose doxepin (≤6 mg/day) the safety profile is comparable to placebo in the criteria. Daridorexant is another approved dual orexin receptor antagonist for adult insomnia. [AGS Beers Criteria, Table 2, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
@@ -129,6 +133,8 @@ The book classifies insomnia persisting **more than three months** as chronic an
 Insomnia affects up to **10%** of young adults, rising to **30% to 48%** after **age 65**; it is more common in women, and up to **40%** of family caregivers report using sleep aids (<a href="?chapter=44#p658">p658</a>).
 
 In one study, **a third** of older patients had persistent severe insomnia at 4-year follow-up; **more than 80%** of women over 85 report sleeping difficulties (<a href="?chapter=44#p658">p658</a>).
+
+Polysomnography and other sleep studies are not necessary in the evaluation of insomnia; they should be obtained if a comorbid sleep condition is suspected (p658).
 
 ### AGS Beers Criteria 2023 and 2025 Safer Alternatives: Sleep and Insomnia — not from Hazzard
 
