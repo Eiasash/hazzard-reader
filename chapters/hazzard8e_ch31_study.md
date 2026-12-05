@@ -79,6 +79,8 @@ Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
 - Dysphagia is difficulty with oral preparation or movement from mouth through esophagus. Presbyphagia describes healthy age-associated changes, not inherently impaired swallowing (p437).
 - Prevalence is near **15%** in community-dwelling and independent older adults and upward of **40%** in institutional populations (p437).
 - Reduced reserve becomes clinically important with illness, frailty, altered cognition, medications, tubes or prolonged intubation (p442, p446).
+- Important risk factors for aspiration include altered attention during feeding (eg, delirium), altered oropharyngeal sensory discrimination, feeding problems, mechanical ventilation and **feeding tube placement** (p444). *Asked June 2025, 2020.*
+- Gastroesophageal reflux from lower esophageal sphincter incompetence, and intraesophageal reflux, also predispose to **micro- or macroaspiration** (p444). *Asked June 2026.*
 
 **Assessment**
 - Ask about liquid, solid and pill difficulty, pocketing, prolonged meals and weight loss; distinguish primary swallowing dysfunction from other causes of slow eating (p446).
@@ -92,10 +94,16 @@ Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1)
 - In trials of older adults with Parkinson disease or dementia, honey-thick fluids reduced immediate aspiration on instrumental testing more than nectar-thick fluids or chin-down posture, but there was no significant difference in pneumonia incidence between chin-down posture and thickened fluids over **3 months** (p450; Robbins et al., PMID 18378947).
 - Free-water protocols require oral care and careful selection; small studies in ambulatory, cognitively intact rehabilitation patients cannot establish safety for all older adults (p450).
 - Promote oral hygiene and review medication formulations and dysphagia-provoking drugs. Pills taken lying down or with too little fluid can damage the esophagus (p451).
+- Poor oral hygiene is a risk factor for **pneumonia**: aspirated saliva, with or without food or fluid, can raise the likelihood of infection, so encourage oral hygiene several times a day and periodic dental examinations (p451). *Asked June 2025.*
+- An **antipsychotic** given before feeding can impair attention or swallowing movements; watch the patient's level of alertness at meals (p446). *Asked June 2025, 2020.*
 
 **Clinical pitfalls**
 - A swallowing test is only one part of a feeding decision; autonomy, dignity, quality of life and tube-related harms matter (p451).
+- Feeding tubes carry their own risks: NG tubes can cause **agitation**, nasal irritation and sinus infection; gastrostomy tubes may lead to cellulitis, fasciitis and bacteremia (p451). *Asked 2020.*
+- Both nasogastric and gastrostomy tubes increase the risk of diarrhea and of **pressure ulcers**, with slower healing of existing sores (p451). *Asked June 2025, 2020.*
+- In advanced dementia (American Geriatrics Society recommendation), a patient distressed by a feeding tube may pull at it, leading to **physical restraint or sedating medication** (p451; AGS Choosing Wisely, recommendation 1). *Asked 2020.*
 - The chapter finds no evidence that feeding tubes prolong survival in dementia with dysphagia, and favors approaches such as hand feeding in that population (p451).
+- In advanced dementia, tube feeding has also not reliably improved **nutritional status**, aspiration pneumonia or pressure-injury healing (p451; AGS Choosing Wisely, recommendation 1). *Asked June 2025, 2020.*
 
 ## Exam-cited book images
 

@@ -96,6 +96,17 @@ Progression can continue despite treatment, and an abrupt deterioration can be l
 ## Summary
 
 - Lung function reflects lung tissue, airways, respiratory muscles, chest wall and cardiovascular function; normal decline need not reach symptomatic disease (p1229).
+- As cells age, the lung's extracellular matrix has less **elastin** and more collagen, leaving the tissue stiff and less able to return to its natural shape (p1230). *Asked June 2026.*
+- As the lungs age, **cilia move less**, so mucus is cleared less well (p1230). *Asked June 2026.*
+- Over time the pool of **naïve T cells** declines while memory T cells accumulate from previous antigen exposure, leaving less capability to respond to new antigens (p1230). *Asked June 2026.*
+- With aging **FEV1** declines; FVC is also reduced, but less, so the **FEV1/FVC ratio** drops (p1231). *Asked May 2024, June 2023.*
+- Lost lung recoil closes small airways earlier and traps gas: **residual volume (RV) rises**, leaving less air for the vital capacity maneuver (p1231). *Asked September 2024, June 2023.*
+- **TLC stays relatively constant** with aging: reduced inward lung recoil tends to raise it, while a smaller chest wall that is harder to expand lowers it (p1231). *Asked May 2024.*
+- **DLCO declines** with aging, the cumulative result of capillary destruction and a ventilation–perfusion mismatch (p1231). *Asked June 2026, September 2024, May 2024, June 2023.*
+- Keep **IPF** in the differential for any older patient with progressive exertional dyspnea, typically gradual and insidious; cough and fine crackles at both lung bases can accompany it (p1231). *Asked December 2021.*
+- For IPF, **nintedanib** and pirfenidone slow the progression of restriction; they do not reverse scarring that is already there (p1231). *Asked June 2026 Basic, June 2025 Basic, December 2021.*
+- **Chronic steroids** and other immunosuppressants are not the centre of IPF treatment: the disease is primarily fibrotic, so antifibrotics are (p1231). *Asked June 2026 Basic, December 2021.*
+- Antifibrotics carry significant gastrointestinal side effects, including **nausea and diarrhea**; stopping them because of intolerance is not uncommon (p1231). *Asked June 2025 Basic.*
 
 Lung development establishes peak reserve in young adulthood. A lower peak or a faster subsequent decline brings a person to the threshold for exertional symptoms sooner. Figure 80-1 distinguishes these trajectories. New dyspnea warrants evaluation of the airways, parenchyma, muscles, chest wall and cardiovascular system (pp1229–1230).
 

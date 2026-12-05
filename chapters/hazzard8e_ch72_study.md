@@ -58,12 +58,17 @@ For the Israeli rules, see [driver health-reporting obligation — MoH circular 
 
 **Capacity & surrogate decisions**
 - Capacity is assessed for the specific decision. A capacitated patient may choose an option the team or family considers unsafe (p1097, p1099).
+- Test **four** abilities when judging capacity: **understanding, appreciation, reasoning and expressing a choice** (Chapter 10, p151). *Asked September 2024.*
 - When a patient chooses home despite risk, explore support and risk reduction rather than treating disagreement as incapacity (p1099).
+- A request to stop maintenance dialysis: look for **depression** and other treatable burdens, assess capacity, and plan care (Chapter 83, p1296). *Asked June 2023.*
 - If capacity is lacking, involve the appropriate surrogate. Known wishes guide substituted judgment; when wishes are unknown, weigh benefits, burdens and risks in the patient's best interests (p1102–1103).
 - Surrogate decision-making can be stressful; recommendations should help the surrogate represent the patient rather than merely choose from an unexplained menu (p1098, p1102–1103).
 
 **Disclosure & end-of-life care**
 - Offer the opportunity to receive diagnostic information, while asking how much the patient wants to know. A family's request for nondisclosure should prompt exploration of the patient's preferences (p1101).
+- SPIKES opens with **Setting** (quiet, private, seated, few interruptions) and **Perception**: before explaining a new diagnosis, ask what the patient already understands (p1101–1102). *Asked May 2024.*
+- SPIKES continues with **Invitation** (ask how much detail the patient wants) and **Knowledge** (brief warning that difficult news is coming, plain language, then pause) (p1101–1102). *Asked May 2024.*
+- SPIKES closes with **Emotions** (name and acknowledge the response before more information) and **Strategy and summary**: summarize, answer questions, agree a clear plan for what comes next (p1102). *Asked May 2024.*
 - In the chapter’s US ethics framework, withholding and withdrawing unwanted life-prolonging treatment are ethically equivalent, though withdrawal may be psychologically harder. Israeli law separately restricts stopping continuous treatment when stopping could cause death (p1103 and Israeli Dying Patient Law, §21).
 - Palliative sedation is a last-resort response to refractory distress in terminal illness with comfort-focused goals, after interdisciplinary evaluation (p1105).
 - Sedation should be titrated to the minimum depth needed to relieve distress, last only for the actual or expected duration of symptoms, and be used when it is not expected to shorten life; existential suffering alone remains controversial and needs specialist assessment (pp1105–1106).

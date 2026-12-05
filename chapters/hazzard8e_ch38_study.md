@@ -23,6 +23,18 @@ Study summary of Chapter 38 - Benign Prostate Disorders; the book and the full c
 - BPH (benign prostatic hyperplasia) is histologic hyperplasia; benign enlargement, bladder outlet obstruction and lower urinary tract symptoms overlap only partly (p555).
 - LUTS include storage and voiding symptoms and can reflect comorbidity, medications or functional impairment rather than prostate disease alone (p555).
 
+**Assessment and management points**
+
+- Incontinence with a distended bladder can be **overflow leakage**, and a storage drug can make the residual worse (p562–565). *Asked September 2024, June 2023, 2020.*
+- During watchful waiting, monitor carefully men taking **anticholinergics, opioids or calcium channel blockers**, and counsel avoidance of medications that can cause retention, eg over-the-counter cold tablets containing α-agonists and **antihistamines** (p566). *Asked December 2021.*
+- The only laboratory test needed in routine assessment is **urinalysis**, mainly to look for microscopic hematuria (p561). *Asked June 2023.*
+- Consider a **postvoiding residual (PVR)** with complex neurologic disease (eg, Parkinson disease, spinal cord injury), new unexplained renal impairment, drugs that decrease detrusor contractility (anticholinergics, opiates, calcium channel blockers), or failed empiric therapy (p562). *Asked June 2023.*
+- Urodynamics may be considered in frail older men who want surgery, especially with **Parkinson disease or spinal cord injury**, to exclude conditions such as detrusor hyperactivity with impaired contractility (p562). *Asked May 2024.*
+- Absolute indications for prompt urologic referral and intervention: urinary retention (**> 250–300 mL**, acute or chronic), recurrent UTIs, bladder stones, and hematuria, gross and microscopic (p565). *Asked September 2024.*
+- α-Blockers do **not prevent urinary retention** and are not very effective for nocturia (p566). *Asked September 2024.*
+- Sexual dysfunction was **8%** more frequent with **finasteride** than with placebo (absolute difference) (p567). *Asked September 2024, June 2022.*
+- Consider surgery for moderate to severe symptoms (**AUASI > 8**) when appropriate medical management has failed or the man wishes to avoid daily medication (p568). *Asked September 2024.*
+
 **What changes with age.** Histologic benign prostatic hyperplasia (BPH) is nearly universal by the ninth decade. Only about half of men with BPH have benign prostatic enlargement, and only some enlarged glands obstruct. Hyperplasia usually arises in the transition zone around the urethra. Local conversion of testosterone to dihydrotestosterone supports stromal and epithelial growth. Most prostate cancers arise more peripherally. BPH itself is not a prostate cancer risk factor (pp. 555–558).
 
 **Course over time.** Among men followed for moderate symptoms, some improved without surgery and others worsened. A larger gland, prior retention, an elevated baseline residual and failure to respond to an alpha blocker raise concern for retention. Higher baseline prostate-specific antigen (PSA) was associated with subsequent retention or surgery. Symptom burden, medication exposure and the patient's priorities matter when deciding whom to follow more closely (pp. 555–557).

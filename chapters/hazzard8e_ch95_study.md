@@ -89,17 +89,27 @@ Exam topics link to the marked chapter and the corresponding questions.
 - Myelodysplastic syndromes (MDS) represent clonal ineffective hematopoiesis with cytopenias that may remain indolent or progress to marrow failure or acute myeloid leukemia (AML). Outcomes in older patients reflect both disease biology and patient fitness. (p. 1483)
 <a id="p1484"></a>
 - Suspect MDS when a patient develops progressive macrocytic anemia or cytopenias; exclude reversible mimics and confirm the diagnosis with bone marrow biopsy and cytogenetics. (p. 1484)
+- In MDS, marrow blasts, cytogenetics and the Clinical Frailty Scale inform prognosis, and needing help with basic ADLs was independently associated with shorter survival among older adults treated nonintensively for MDS or AML; **splenic enlargement** is not a prognostic variable (pp. 1484–1485). *Asked June 2026.*
+- The revised IPSS-R scores hemoglobin, platelets and neutrophils separately: an absolute neutrophil count **below 800 per microliter** adds half a point; age over 75, B symptoms and an LDH cutoff are not core scoring variables (p. 1485). *Asked May 2024.*
+- In older adults AML more often arises from underlying MDS (**secondary AML**), which responds less well to standard therapy; unfavorable cytogenetics and MDR1 expression are also more common than in younger patients (p. 1488). *Asked June 2025.*
+- CML is confirmed by the **Philadelphia chromosome t(9;22)** or its BCR/ABL products; peripheral blood PCR or FISH can make the diagnosis (p. 1489). *Asked June 2023 Basic.*
 <a id="p1490"></a>
 - In chronic lymphocytic leukemia (CLL), peripheral-blood flow cytometry establishes the characteristic clonal B-cell population, and bone marrow studies are usually unnecessary for diagnosis. (p. 1490)
+- CLL requires monoclonal B lymphocytes of **5 × 10⁹/L or higher**; the smear characteristically shows mature-appearing lymphocytes and smudge cells. A low neutrophil percentage needs an absolute neutrophil count before neutropenia is assumed (p. 1490). *Asked 2020.*
 - B-cell CLL accounts for over 95% of all CLL, and approximately 25% of these patients are identified through asymptomatic lymphocytosis found during evaluation for other medical problems (p1490).
+- CLL carries a risk of **Coombs-positive autoimmune hemolytic anemia**; in new anemia, a reticulocyte count and direct antiglobulin test help separate red-cell destruction from reduced marrow production (p. 1492). *Asked May 2024.*
 - Lymphoma requires tissue for classification; fine-needle aspiration is inadequate for subtype determination. (p. 1494)
+- Burkitt lymphoma pairs with **t(8;14)**, which joins C-MYC to IGH, the immunoglobulin heavy-chain region on chromosome 14; Table 95-9 also lists t(8;22) for Burkitt lymphoma (p. 1494). *Asked June 2023 Basic.*
 - Non-IgM MGUS requires a serum monoclonal protein **below 30 g/L**, bone marrow plasma cells **below 10%**, and no attributable end-organ damage; evaluate calcium, renal function, hemoglobin, and bone lesions. (p. 1503)
+- A negative serum electrophoresis, even with a low total serum protein, does not exclude light-chain myeloma: measure **serum free kappa and lambda light chains** and their ratio; serum immunofixation is also more sensitive than routine electrophoresis (p. 1501). *Asked June 2025 Basic.*
+- The normal serum free kappa-to-lambda ratio is **0.26 to 1.65**: higher with a kappa paraprotein, lower with a lambda one; renal impairment may raise both levels, but the ratio stays close to normal (p. 1501). *Asked June 2025 Basic.*
 
 ### Management
 <a id="p1485"></a>
 - MDS treatment is risk-adapted, with supportive care central for lower-risk or frail patients. Response to erythropoietin is more likely with lower-risk disease, a low transfusion burden, and a serum erythropoietin level **below 500 mU/mL**. (p. 1485)
 <a id="p1491"></a>
 - In CLL, leukocytosis alone does not require therapy; symptoms or progressive cytopenias, molecular risk, and patient fitness guide treatment. (p. 1491)
+- Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; the **rate of increase** of the leukocytosis reflects disease activity better than the absolute count (p. 1491). *Asked May 2024.*
 - Therapy for B-cell CLL is not considered curative, so it is reserved for patients who are symptomatic or who progress to develop cytopenias (p1491).
 - MGUS is monitored, and smoldering myeloma warrants closer surveillance and assessment of whether its progression risk supports early treatment. (p. 1503)
 
@@ -108,6 +118,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - Bruton tyrosine kinase (BTK) inhibitors for CLL increase bleeding risk (requiring caution with antiplatelets and anticoagulants) and carry cardiovascular toxicity, including atrial fibrillation. (p. 1491)
 - In a myeloma randomized trial, low-dose dexamethasone (**40 mg orally weekly**) with lenalidomide yielded better overall survival than high-dose dexamethasone despite a lower response rate, because high-dose therapy caused more thrombosis and infections. (p. 1504)
 - Lenalidomide needs renal dose adjustment; bortezomib does not. Weekly subcutaneous bortezomib is better tolerated than the older twice-weekly intravenous schedule; neuropathy and zoster matter. (p. 1505)
+- Intravenous bisphosphonates (zoledronic acid and pamidronate in the United States) prevent skeletal-related events in myeloma; **denosumab** is used when renal impairment contraindicates bisphosphonates (p. 1505). *Asked December 2021.*
 
 ### Exam traps
 - Anemia or renal dysfunction from another established cause does not itself fulfill myeloma-related organ damage. (p. 1503)
