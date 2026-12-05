@@ -40,11 +40,11 @@ The general bed-turning interval is **every 2 to 3 hours** depending on the pati
 
 In bed, position patients at a **30-degree** side-lying angle; in chairs, reposition at-risk patients **every hour**, encourage those who are able to shift weight **every 15 minutes**, and maintain **90-degree** hip flexion with foot support (<a href="?chapter=46#p684">p684</a>).
 
-Most institutions use a standard **10-cm** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
+Most institutions use a **4-inch** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
 
 Among critical care patients, prophylactic silicone foam dressings reduced heel pressure injuries to **3%** compared with **12%** without dressings and reduced sacral pressure injuries to **1%** compared with **5%**, with a number needed to treat (NNT) of **10** to prevent any injury (<a href="?chapter=46#p685">p685</a>).
 
-Risk-factor–specific prevention in <a href="?chapter=46#book-table-46-1">Table 46-1</a> matches each exposure: for incontinence and excess moisture, use scheduled toileting or prompted voiding if the patient is responsive, routine check-and-change programs otherwise, and protective skin creams; for friction and shearing, use turn or draw sheets, cornstarch or lubricants between surfaces, and footboards to prevent sliding; and for dry skin, use warm water and gentle cleansers, moisturize regularly, inspect the skin daily, and never massage reddened areas (<a href="?chapter=46#p683">p683</a>).
+Risk-factor–specific prevention in <a href="?chapter=46#book-table-46-1">Table 46-1</a> matches each exposure: for incontinence and excess moisture, use scheduled toileting or prompted voiding if the patient is responsive, routine check-and-change programs otherwise, and protective skin creams; for friction and shearing, use turn or draw sheets, cornstarch or lubricants between surfaces, and footboards to prevent sliding; and for dry skin, use warm water and gentle cleansers, moisturize regularly, inspect the skin daily, and avoid massaging reddened areas (<a href="?chapter=46#p683">p683</a>).
 
 **Pitfall.** **Table heading.** <a href="?chapter=46#book-table-46-1">Table 46-1</a>'s column header reads "PREVENTION INTERVENTONS" (sic, typo in the original) (<a href="?chapter=46#p683">p683</a>).
 
@@ -72,7 +72,7 @@ Early work suggests high-resolution ultrasound may detect tissue damage before c
 
 **Who needs assistance?** Ask whether the patient can change position enough to unload the affected site. The Norton scale rates physical condition, mental condition, activity, mobility and incontinence. Activity concerns getting up or walking, whereas mobility concerns the ability to change body position. Lower scores indicate greater vulnerability. Braden evaluates six risk domains. Both approaches should lead to action such as offloading, help with mobility or moisture protection. Hazzard describes risk assessment on admission, with reassessment each shift in acute care or when the clinical condition changes (<a href="?chapter=46#p682">pp. 682</a>–<a href="?chapter=46#p683">683</a>). [Norton scale, AHRQ (Agency for Healthcare Research and Quality) Tool 3E](https://www.ahrq.gov/patient-safety/settings/hospital/resource/pressureulcer/tool/pu7b.html)
 
-**Prevent heel and sacral injury after stroke or sepsis.** Support the calf so the heel floats, and confirm that it stays clear of the mattress. A pillow can work for prevention if it stays in place. For an established heel wound the chapter favors a heel-offloading device because pillows collapse or move. A thin padded heel protector reduces rubbing but may leave pressure unchanged. In bed, a 30-degree side tilt unloads the sacrum. Keep head elevation as low as the patient's condition allows to reduce sliding and shear. In the chair, address posture and foot support, help dependent patients change position hourly and encourage those who can to shift weight every 15 minutes (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p685">685</a>, <a href="?chapter=46#p690">690</a>).
+**Prevent heel and sacral injury after stroke or sepsis.** Support the calf so the heel floats, and confirm that it stays clear of the mattress. A pillow can work for prevention if it stays in place. For an established heel wound the chapter favors a heel-offloading device because pillows collapse or move. Heel, ankle, and elbow protectors reduce friction but do nothing to reduce or relieve pressure. In bed, a 30-degree side tilt unloads the sacrum. Keep head elevation as low as the patient's condition allows to reduce sliding and shear. In the chair, address posture and foot support, help dependent patients change position hourly and encourage those who can to shift weight every 15 minutes (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p685">685</a>, <a href="?chapter=46#p690">690</a>).
 
 **Which surface helps?** A foam or similar reactive surface redistributes weight by allowing the body to sink in and by supporting its contours. An active alternating-air surface cycles support between air cells, useful at high risk when frequent movement is difficult. A support surface complements assisted turning. The usual interval in bed is two to three hours, adjusted to mobility, clinical condition and surface. In 942 moderate- or high-risk nursing-home residents on high-density foam, injury rates were similar across two-, three- and four-hour schedules. That result cannot prescribe a single interval for a patient in septic shock. For an established stage 3 wound, consider a specialty surface and keep weight off the wound. A retrospective comparison found faster area reduction on air-fluidized beds than on the two comparison surfaces. (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p684">684</a>, <a href="?chapter=46#p689">689</a>–<a href="?chapter=46#p692">692</a>, <a href="?chapter=46#p698">698</a>).
 
@@ -244,9 +244,9 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-985fc997b31032490b29395b"><span>2020 Q80</span> Norton risk assessment</a> <a class="study-source-link" href="?chapter=46#p683" aria-label="8e teaching passage, p683">p683</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd9d0f637d71d1ae1ad4cae6"><span>June 2022 Q92</span> Pressure redistribution</a> <a class="study-source-link" href="?chapter=46#p683" aria-label="8e teaching passage, p683">p683</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd9d0f637d71d1ae1ad4cae6"><span>June 2022 Q92</span> Pressure redistribution</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="8e teaching passage, p684">p684</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc7ff82449b55e43a32f82c6"><span>September 2024 Q46</span> Offloading the heels</a> <a class="study-source-link" href="?chapter=46#p683" aria-label="exam reference, p683">p683</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc7ff82449b55e43a32f82c6"><span>September 2024 Q46</span> Offloading the heels</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="exam reference, p684">p684</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd5c824187f1c0a2dd0dfcf3"><span>2020 Q14</span> Deep tissue injury</a> <a class="study-source-link" href="?chapter=46#p686" aria-label="8e teaching passage, p686">p686</a></p>
 
@@ -262,7 +262,7 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4b4070c930367032e194dba4"><span>2020 Q67</span> Protein and energy intake</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f0cf190da9e686f97d19c9b9"><span>December 2021 Q40</span> Wound cleansing</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f0cf190da9e686f97d19c9b9"><span>December 2021 Q40</span> Wound cleansing</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="8e teaching passage, p693">p693</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-45749d681803996f9d8c2392"><span>June 2022 Q61</span> Protein requirement</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
 
@@ -284,19 +284,19 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d62027de720f4bc81315d771"><span>June 2023 Q32</span> Macerated wound margins</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-86d32add6a699a7f5fa6ff43"><span>May 2024 Q21</span> Packing an exudative cavity</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-86d32add6a699a7f5fa6ff43"><span>May 2024 Q21</span> Packing an exudative cavity</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-38a0f8377b35636e2cfe5319"><span>September 2024 Q53</span> Hydrocolloid selection</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c42934955cd7ee9c0f7b5a69"><span>June 2025 Q47</span> Hydrofiber selection</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c42934955cd7ee9c0f7b5a69"><span>June 2025 Q47</span> Hydrofiber selection</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f43f24aa5483c1c8750901a0"><span>2020 Q4</span> Sepsis from a pressure wound</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="8e teaching passage, p695">p695</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f43f24aa5483c1c8750901a0"><span>2020 Q4</span> Sepsis from a pressure wound</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e44f7b9b75a76f17420c999"><span>May 2024 Q97</span> Stable ischemic heel eschar</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-92095288eae48f2eb7420b46"><span>September 2024 Q31</span> When to debride surgically</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-90d840a5077cb2840fbdba04"><span>September 2024 Q67</span> Silver alginate</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-90d840a5077cb2840fbdba04"><span>September 2024 Q67</span> Silver alginate</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f2767b550997768d287f7738"><span>June 2026 Q67</span> A dressing for wound pain</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="exam reference, p697">p697</a></p>
 

@@ -11755,8 +11755,8 @@
   {
     "id": "ch76-study-recall-2",
     "chapter": "76",
-    "front": "Of 2014 primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) population aged 85 and up?",
-    "back": "Among 2014 primary heart failure admissions, 53% occurred in patients aged 75 years or older, and 25% occurred in the 2% of the population aged 85 years or older (p1166).",
+    "front": "Of 2014 US primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) US population aged 85 and up?",
+    "back": "Among 2014 US primary heart failure admissions, 53% occurred in patients aged 75 years or older, and 25% occurred in the 2% of the US population aged 85 years or older (p1166).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-2"
@@ -11841,8 +11841,8 @@
   {
     "id": "ch76-study-recall-12",
     "chapter": "76",
-    "front": "What target serum digoxin concentration is associated with improved survival in HFREF, and does digoxin reduce mortality?",
-    "back": "The low target range is 0.5 to 0.9 ng/mL, which subsequent DIG analyses suggest may be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (34.8% with digoxin compared with 35.1% with placebo) (p1182–1183).",
+    "front": "What target serum digoxin concentration may be associated with improved survival in HFREF, and does digoxin reduce mortality?",
+    "back": "The low target range is 0.5 to 0.9 ng/mL, which subsequent DIG analyses suggest may be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (34.8% with digoxin compared with 35.1% with placebo) (p1182).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-12"
@@ -11868,14 +11868,14 @@
     "id": "ch76-study-recall-14",
     "chapter": "76",
     "front": "Which drug class was tested in EMPEROR-Preserved, and which outcome drove the trial's composite benefit?",
-    "back": "Empagliflozin, an SGLT2 inhibitor, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (5,988 patients with ejection fraction above 40%, hazard ratio 0.79, 95% confidence interval 0.69 to 0.90). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (p1188).",
+    "back": "Empagliflozin, an SGLT2 inhibitor, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (5,988 patients with ejection fraction above 40%, hazard ratio 0.79, 95% confidence interval 0.69 to 0.90). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (pp1185, 1188).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p1188",
-    "page": 1188
+    "anchor": "p1185",
+    "page": 1185
   },
   {
     "id": "ch76-study-recall-15",

@@ -6,11 +6,11 @@ Establish cognitive decline from the person's usual function, then interpret the
 
 ## Risk factors and biology
 
-Age is the strongest established risk factor discussed in Hazzard. A family with younger-onset disease in successive generations raises a different question: a pathogenic mutation in APP (amyloid precursor protein), PSEN1 (presenilin 1) or PSEN2 (presenilin 2) can cause autosomal dominant AD (Alzheimer disease). Among the familial mutations grouped in the chapter, PSEN1 accounts for about 78%. APP maps to chromosome 21, which also explains the relevance of APP dosage in Down syndrome. See the chapter’s discussion of familial mutations (<a href="?chapter=59#p897">pp897–898</a>).
+Age is the strongest established risk factor discussed in Hazzard. A family with younger-onset disease in successive generations raises a different question: a pathogenic mutation in APP (amyloid precursor protein), PSEN1 (presenilin 1) or PSEN2 (presenilin 2) can cause autosomal dominant AD (Alzheimer disease). Among the familial mutations grouped in the chapter, PSEN1 accounts for about 78%. APP maps to chromosome 21, which also explains the relevance of APP dosage in Down syndrome. See the chapter’s discussion of familial mutations and APP dosage (<a href="?chapter=59#p897">pp897–898</a>, <a href="?chapter=59#p900">p900</a>).
 
 **More than 6 million Americans** have Alzheimer disease, and **more than 44 million people worldwide** have Alzheimer disease or a related dementia (<a href="?chapter=59#p894">p894</a>).
 
-Prevalence rises steeply with age: **approximately 3%** among adults aged **65 to 74 years**, **17%** among those aged **75 to 84 years**, and **32%** among those aged **85 years and older** (<a href="?chapter=59#p894">p894</a>).
+In 2010 US Census data, Alzheimer disease prevalence rises steeply with age: **approximately 3%** among adults aged **65 to 74 years**, **17%** among those aged **75 to 84 years**, and **32%** among those aged **85 years and older** (<a href="?chapter=59#p894">p894</a>).
 
 **Late-onset AD accounts for more than 95%** of cases in the chapter's estimate (<a href="?chapter=59#p894">p894</a>). **Familial AD accounts for 1–5%** and is one cause of younger-onset AD. Younger-onset disease can also occur without a causative familial mutation (<a href="?chapter=59#p897">p897</a>).
 
@@ -90,7 +90,7 @@ Approximately 12% to 15% of people with MCI progress to dementia each year in th
 
 Nonamnestic presentations—affecting language, visuospatial skills, or executive function—are more often missed or diagnosed late.
 
-Late stages feature falls, dysphagia, incontinence, and immobility, and death most commonly results from pneumonia, urosepsis, dehydration, or pressure injuries.
+Late stages of Alzheimer disease feature falls, dysphagia, incontinence, and immobility, and the most common causes of death include pneumonia, urinary sepsis, dehydration, pressure sores, fractures, and malnutrition (<a href="?chapter=59#p901">p901</a>).
 
 ## Assessment, differential diagnosis and biomarkers
 
@@ -104,13 +104,13 @@ The NIA-AA all-cause dementia criteria (<a href="?chapter=59#book-table-59-1">Ta
 
 Clinical diagnosis describes the syndrome, while biomarkers can identify pathology. Hazzard's 2018 research framework groups amyloid, pathological tau and evidence of neuronal injury as AT(N). Injury may have causes other than AD. In the later Jack criteria, an accurate plasma p-tau217 test is a Core 1 marker, tau PET is Core 2, and structural atrophy or neurofilament light is less specific. The IWG (International Working Group) framework reserves presymptomatic AD for a cognitively normal person with a very high lifetime risk, such as the person with Down syndrome (<a href="?chapter=59#p908">p908</a>–<a href="?chapter=59#p910">910</a>; IWG 2024; AA Revised Criteria 2024).
 
-Interpret CSF and magnetic resonance imaging (MRI) findings in the clinical context. The cognitive history does not establish either result by itself. CSF amyloid deposition is generally associated with lower Aβ42 or a lower Aβ42 to Aβ40 ratio, while AD-related phosphorylated tau rises. MRI can identify a coexisting vascular contribution (<a href="?chapter=59#p906">p906</a>, <a href="?chapter=59#p908">908</a>–<a href="?chapter=59#p910">910</a>).
+Interpret CSF and magnetic resonance imaging (MRI) findings in the clinical context. The cognitive history does not establish either result by itself. Brain amyloid deposition is generally reflected in CSF by lower Aβ42 or a lower Aβ42 to Aβ40 ratio while AD-related phosphorylated tau rises (AA Revised Criteria 2024; Hazzard <a href="?chapter=59#book-table-59-6">Table 59-6</a> lists the CSF measures without directions). MRI can identify a coexisting vascular contribution (<a href="?chapter=59#p906">p906</a>, <a href="?chapter=59#p908">908</a>–<a href="?chapter=59#p910">910</a>).
 
 The NIA-AA mild cognitive impairment criteria (<a href="?chapter=59#book-table-59-2">Table 59-2</a>) require a concern regarding cognitive change noted by the patient, an informant, or a clinician, lower performance in **1 or more** cognitive domains, **preserved independence in functional abilities**, and absence of dementia (<a href="?chapter=59#p896">p896</a>).
 
 Evaluate reversible contributors, including anticholinergic or sedating medications, depression, hearing loss, obstructive sleep apnea, alcohol use, vascular disease, and delirium.
 
-Recommended laboratory tests include vitamin B12, folate, thyroid-stimulating hormone (TSH), complete blood count, electrolytes, liver function tests, and 25-hydroxyvitamin D; add HIV and syphilis testing in atypical presentations and thiamine in heavy alcohol use (<a href="?chapter=59#p906">p906</a>).
+Recommended laboratory tests include vitamin B12, folate, thyroid-stimulating hormone (TSH), complete blood count, electrolytes, liver enzymes, and 25-hydroxyvitamin D; HIV or syphilis testing may be performed when symptoms are atypical or specific risk factors are present, and thiamine should be checked in assumed heavy alcohol use (<a href="?chapter=59#p906">p906</a>).
 
 Brain computed tomography (CT) or MRI recommended in patients with documented cognitive impairment (<a href="?chapter=59#p906">p906</a>).
 
@@ -196,7 +196,7 @@ Cholinesterase inhibitors raise acetylcholine at synapses. A patient with establ
 
 Ask about pauses, fainting, conduction disease and weight loss before titrating. Table 59-7 associates donepezil with insomnia as well as bradycardia, heart block and syncope, and taking cholinesterase inhibitors with food may alleviate gastrointestinal effects. Bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are potentially serious class adverse effects that trigger deprescribing (<a href="?chapter=59#p911">p911</a>–<a href="?chapter=59#p913">913</a>, <a href="?chapter=59#book-table-59-7">Table 59-7</a>).
 
-The mainstay **acetylcholinesterase inhibitors (AChEIs)** are **donepezil (Aricept)**, **galantamine (Razadyne)**, and **rivastigmine (Exelon)**. The body text recommends starting low and increasing the dose approximately every **2 months** (<a href="?chapter=59#p911">p911</a>), whereas <a href="?chapter=59#book-table-59-7">Table 59-7</a> gives drug-specific intervals: **4 to 6 weeks** before increasing donepezil from **5 to 10 mg** (and **3 months** on **10 mg** before increasing to **23 mg**; <a href="?chapter=59#p912">p912</a>), **at least 4 weeks** per step for galantamine (<a href="?chapter=59#p912">p912</a>), and **at least 2 weeks** per oral step or **4 to 6 weeks** for the initial transdermal patch step for rivastigmine up to a maximum of **13.3 mg per 24 hours** (<a href="?chapter=59#book-table-59-7">Table 59-7</a>, <a href="?chapter=59#p913">p913</a>). Between **18% and 48%** of patients show measurable cognitive improvement, while most others experience a plateau or slower cognitive decline (<a href="?chapter=59#p911">p911</a>). Gastrointestinal upset can be eased by taking these drugs with food, whereas bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss are triggers to deprescribe.
+The mainstay **acetylcholinesterase inhibitors (AChEIs)** are **donepezil (Aricept)**, **galantamine (Razadyne)**, and **rivastigmine (Exelon)**. The body text recommends starting low and increasing the dose approximately every **2 months** (<a href="?chapter=59#p911">p911</a>), whereas <a href="?chapter=59#book-table-59-7">Table 59-7</a> gives drug-specific intervals: **4 to 6 weeks** before increasing donepezil from **5 to 10 mg** (and **3 months** on **10 mg** before increasing to **23 mg**; <a href="?chapter=59#p912">p912</a>), **at least 4 weeks** per step for galantamine (<a href="?chapter=59#p912">p912</a>), and **at least 2 weeks** per oral step or **at least 4 weeks** per transdermal patch step (**4 to 6 weeks** initially in the mild-to-moderate row up to **9.5 mg per 24 hours**) for rivastigmine up to a maximum of **13.3 mg per 24 hours** (<a href="?chapter=59#book-table-59-7">Table 59-7</a>, <a href="?chapter=59#p913">p913</a>). Between **18% and 48%** of patients may experience cognitive improvement, while the majority have no noticeable improvement and instead experience a plateau or slower cognitive decline (<a href="?chapter=59#p911">p911</a>). Gastrointestinal upset can be eased by taking these drugs with food, whereas bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss are triggers to deprescribe.
 
 Indications in Table 59-7: donepezil 5–10 mg is listed for mild-to-moderate AD, and donepezil 10 or 23 mg daily for moderate-to-severe AD. The rivastigmine patch (Exelon transdermal patch, up to 13.3 mg/24 h) is listed for mild, moderate, and severe AD, while galantamine and oral rivastigmine are listed for mild-to-moderate AD and memantine for moderate-to-severe AD (<a href="?chapter=59#book-table-59-7">Table 59-7</a>, <a href="?chapter=59#p912">p912</a>–<a href="?chapter=59#p913">913</a>).
 
@@ -302,11 +302,11 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 
 ## Key numbers
 
-- Median survival from diagnosis to death generally ranges from **7 to 10 years** (<a href="?chapter=59#p901">p901</a>).
+- In Alzheimer disease, median survival from diagnosis to death generally ranges from **7 to 10 years**, although some patients (especially with familial AD) die earlier (<a href="?chapter=59#p901">p901</a>).
 
 - Sporadic cerebral amyloid angiopathy co-occurs in **80% to 90%** of patients with Alzheimer disease and can cause lobar intracerebral hemorrhage and microbleeds (<a href="?chapter=59#p898">p898</a>).
 
-- Age is the strongest risk factor: Alzheimer disease prevalence is about **3%** at ages **65 to 74**, **17%** at ages **75 to 84**, and **32%** at age **85 and older** (<a href="?chapter=59#p894">p894</a>).
+- Age is the strongest risk factor: in 2010 US Census data, Alzheimer disease prevalence was about **3%** at ages **65 to 74**, **17%** at ages **75 to 84**, and **32%** at age **85 and older** (<a href="?chapter=59#p894">p894</a>).
 
 - APOE ε4: at least one copy increases AD risk **fourfold**, two copies **12-fold** (<a href="?chapter=59#p895">p895</a>).
 
@@ -346,11 +346,11 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6d95836c1f971f2123c4f768"><span>2020 Q34</span> Progression in probable AD</a> <a class="study-source-link" href="?chapter=59#p895" aria-label="8e teaching passage, p895">p895</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-41b2b9e9aed4c3e21ea1a031"><span>2020 Q83</span> Vascular risks and decline</a> <a class="study-source-link" href="?chapter=59#p895" aria-label="8e teaching passage, p895">p895</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-41b2b9e9aed4c3e21ea1a031"><span>2020 Q83</span> Vascular risks and decline</a> <a class="study-source-link" href="?chapter=59#p896" aria-label="8e teaching passage, p896">p896</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-98ec853f03c4ddcd93ba163a"><span>December 2021 Q12</span> Interpreting a screening score</a> <a class="study-source-link" href="?chapter=59#p906" aria-label="8e teaching passage, p906">p906</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a68f3e9d6b27e3350372761f"><span>December 2021 Q74</span> Cognition after delirium</a> <a class="study-source-link" href="?chapter=59#p895" aria-label="8e teaching passage, p895">p895</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a68f3e9d6b27e3350372761f"><span>December 2021 Q74</span> Cognition after delirium</a> <a class="study-source-link" href="?chapter=59#p905" aria-label="8e teaching passage, p905">p905</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cae00a287bb5d67f443b04bb"><span>June 2022 Q49</span> Smoking cessation and risk</a> <a class="study-source-link" href="?chapter=59#p895" aria-label="8e teaching passage, p895">p895</a></p>
 
@@ -384,7 +384,7 @@ In the Framingham study, <strong>55%</strong> of APOE ε4 homozygotes developed 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2ef61450ff3feeb769b59483"><span>December 2021 Q28</span> Irritability in depression</a> <a class="study-source-link" href="?chapter=59#p901" aria-label="8e teaching passage, p901">p901</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5df16a1d0d61c7ad67f08df6"><span>June 2026 Q56</span> Vascular cognitive impairment</a> <a class="study-source-link" href="?chapter=59#p903" aria-label="8e teaching passage, p903">p903</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5df16a1d0d61c7ad67f08df6"><span>June 2026 Q56</span> Vascular cognitive impairment</a> <a class="study-source-link" href="?chapter=59#p908" aria-label="8e teaching passage, p908">p908</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-141fb224311d4c71ea10eacd"><span>December 2021 Q72</span> When to start an AChE inhibitor</a> <a class="study-source-link" href="?chapter=59#p911" aria-label="8e teaching passage, p911">p911</a></p>
 
