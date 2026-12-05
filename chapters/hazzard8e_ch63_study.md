@@ -188,16 +188,81 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 ## Key numbers
 
-- Possible behavioral-variant FTD requires **3 of 6** symptoms (<a href="?chapter=63#p982">p982</a>).
+**Lewy body dementia: diagnosis**
+
+- The text's **core features** of DLB are fluctuating cognition, recurrent visual hallucinations, REM sleep behavior disorder and spontaneous parkinsonism (<a href="?chapter=63#p983">p983</a>). *Asked May 2024.*
 
 - REM sleep behavior disorder occurs in **85%** of DLB cases, compared with **15%** of Parkinson disease and **60%** of MSA patients (<a href="?chapter=63#p983">p983</a>).
 
+- REM sleep behavior disorder is uncommon in dementias that lack **alpha-synuclein** pathology (<a href="?chapter=63#p983">p983</a>). *Asked June 2025.*
+
 - Cognitive fluctuation in DLB can change MMSE scores by up to **50%** day-to-day (<a href="?chapter=63#p983">p983</a>); typical annual MMSE decline is **4 to 5 points** in DLB versus **3 points** in AD (<a href="?chapter=63#p984">p984</a>).
+
+- Repeated falls, depression and systematized delusions are listed only as **supportive features** of DLB in Table 63-3, alongside transient unexplained loss of consciousness and severe autonomic dysfunction (<a href="?chapter=63#p984">p984</a>). *Asked May 2024.*
+
+- **Probable DLB** needs two core features, or one core feature plus one supportive feature in the prose (at least one suggestive feature in Table 63-3) (<a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
+
+- Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT uptake on SPECT/PET, abnormal MIBG scintigraphy, or polysomnography-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
+
+**DLB treatment, Parkinson dementia**
+
+- Patients with DLB should be tried on a **cholinesterase inhibitor**; the response is often better than in Alzheimer disease, especially for hallucinations (<a href="?chapter=63#p984">p984</a>). *Asked June 2025, June 2023.*
+
+- In DLB, atypical **antipsychotics** are considered only cautiously, when intolerable behavioral disturbances emerge, because these patients often have neuroleptic sensitivity (<a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
+
+- The book's **one-year rule**: research criteria for DLB require cognitive symptoms that predate parkinsonism by **12 months**; the chapter calls this timing distinction arbitrary and difficult to apply (<a href="?chapter=63#p984">pp984–985</a>).
+
+- Current practice (not the book): DLB is the diagnosis when dementia begins before or together with parkinsonism; the 1-year rule between dementia onset and parkinsonism is retained for the research distinction of DLB from PDD (DLB Consortium, McKeith et al., 2017).
+
+- Possible predictors of dementia in Parkinson disease: **bradykinesia**, nontremor-prominent disease, bilateral motor onset, older age at motor onset and declining levodopa response; depression and visual hallucinations are listed too (<a href="?chapter=63#p985">p985</a>). *Asked September 2024.*
+
+**Multiple system atrophy**
 
 - MSA typically leads to death within **6 to 10 years**, with an estimated 10-year survival of **40%**; parkinsonism predominates in **80%** (MSA-P) and cerebellar features in about **20%** (MSA-C) (<a href="?chapter=63#p985">p985</a>).
 
+- In most MSA cases the **autonomic symptoms** (orthostasis, erectile dysfunction, constipation, urinary incontinence) come before the motor symptoms (<a href="?chapter=63#p986">p986</a>). *Asked September 2024, June 2023.*
+
+- **MSA-C** more often presents with gait ataxia, limb kinetic ataxia and a jerky, slurred dysarthria; consensus criteria count dementia as a nonsupporting feature (<a href="?chapter=63#p986">p986</a>). *Asked September 2024, June 2023.*
+
+- REM sleep behavior disorder together with severe autonomic symptoms should make you consider **MSA** rather than DLB (<a href="?chapter=63#p983">p983</a>). *Asked September 2024.*
+
+- Nocturnal **stridor** in MSA goes with decreased survival and a risk of sudden death (<a href="?chapter=63#p986">p986</a>). *Asked June 2023.*
+
+- MSA criteria require a **30 mm Hg** orthostatic systolic drop; in practice **20 mm Hg** systolic or **10 mm Hg** diastolic, without an appropriate heart-rate rise, is taken as significant (<a href="?chapter=63#p986">p986</a>).
+
+- Current practice (not the book): 2022 MDS criteria define neurogenic orthostatic hypotension as a **systolic fall ≥20 mm Hg**, usually with a **diastolic fall ≥10 mm Hg**, within 3 minutes for clinically established MSA and up to 10 minutes for clinically probable MSA.
+
+**Frontotemporal dementia and ALS**
+
+- Possible behavioral-variant FTD requires **3 of 6** symptoms (<a href="?chapter=63#p982">p982</a>).
+
+- The book labels a case **primary progressive aphasia** when language symptoms stay isolated for at least **2 years** in the initial stages of cognitive decline (<a href="?chapter=63#p987">p987</a>).
+
+- Current practice (not the book): The international consensus criteria do not require waiting two years to diagnose PPA (Gorno-Tempini et al., 2011, Table 1).
+
+- Frontotemporal dementia treatment is symptomatic: SSRIs may help behavior, carbohydrate craving and compulsions, but cholinesterase inhibitors have **no theoretical basis** and may worsen agitation (<a href="?chapter=63#p991">p991</a>). *Asked June 2023.*
+
 - ALS has only **50%** survival at **3 years**; about **15%** of FTLD patients develop ALS and about **50%** of ALS patients develop FTLD-type cognitive and behavioral symptoms (<a href="?chapter=63#p991">p991</a>).
+
+- The book's ALS drug is **riluzole** (FDA-approved): it lengthens survival and postpones the need for ventilatory support (<a href="?chapter=63#p991">p991</a>).
+
+- Current practice (not the book): Edaravone comes in IV and oral formulations. Tofersen has accelerated US approval for adults with ALS and a SOD1 mutation, based on reduced plasma neurofilament light chain; continued approval may depend on confirmed clinical benefit (FDA tofersen label, 2023).
+
+**Progressive supranuclear palsy**
 
 - PSP prevalence rises from **1 in 100,000** overall to **7 in 100,000** after age **55**; in the initial descriptions of PSP, **60%** presented with falls. Dysphagia develops in **46%** in the first **5 years** (<a href="?chapter=63#p992">p992</a>).
 
+- Eye movement abnormalities are the hallmark of PSP: **vertical supranuclear gaze palsy** is critical for diagnosis, and square wave jerks with delayed, hypometric movements are typically greater on command (saccades) than on pursuit (<a href="?chapter=63#p992">p992</a>). *Asked June 2026.*
+
+- Table 63-5: typical PSP imaging is **dorsal midbrain atrophy** with a dilated third ventricle (the hummingbird sign); the history clues are early falls, impaired vertical gaze and axial rigidity (<a href="?chapter=63#p993">p993</a>). *Asked June 2025.*
+
+**Seizures and head injury**
+
+- For epilepsy in older adults the book names **lamotrigine, levetiracetam, lacosamide and oxcarbazepine** as suitable drugs ("include but are not limited to"), chosen for fewer side effects and interactions (<a href="?chapter=63#p994">p994</a>).
+
+- Current practice (not the book): Oxcarbazepine may cause SIADH or hyponatremia. In older adults check sodium when starting or changing the dose, especially if other medicines also lower sodium (AGS Beers Criteria, Table 4, 2023).
+
 - Epilepsy affects **10% to 22%** of patients with Alzheimer disease across studies; mild traumatic brain injury (concussion) is defined by a GCS of **13 to 15**, loss of consciousness **less than 30 minutes**, and posttraumatic amnesia **less than 24 hours** (<a href="?chapter=63#p994">pp994–995</a>).
+
+- **Postconcussive syndrome** follows **30% to 80%** of brain injuries and includes irritability, anxiety, depression and subtle personality change; the book says injury severity does not directly correlate with its development (<a href="?chapter=63#p995">p995</a>). *Asked May 2024.*
+

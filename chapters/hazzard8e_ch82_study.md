@@ -148,23 +148,75 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 ## Key numbers
 
+**Structure and blood flow**
+
+- Human **kidney mass and size decline** with age, whereas rat kidney weight rises throughout life; renal mass falls after the **fourth decade**, mainly in the cortex (<a href="?chapter=82#p1267">p1267</a>; <a href="?chapter=82#p1271">p1271</a>). *Asked September 2024.*
+
+- The aging glomerulus shows **basement-membrane thickening**, mesangial expansion and progressive glomerulosclerosis (<a href="?chapter=82#p1268">p1268</a>). *Asked June 2023.*
+
 - Average renal blood flow falls about **10% per decade**, from **600 to 300 mL/min/1.73 m² by the ninth decade**. Resistance rises in both afferent and efferent arterioles independently of falling cardiac output or renal mass, making handling of fluid and electrolyte loads and losses less efficient (<a href="?chapter=82#p1268">p1268</a>).
 
-- Hypokalemia is defined as a serum potassium **less than 3.5 mEq/L**. It is rare in healthy adults, occurs in up to **5%** of older people with contributing medicines or diet, and was reported in **21%** of hospitalized patients in association with medications, underlying disease, or diet (<a href="?chapter=82#p1270">p1270</a>).
+- **Hyperfiltration** is a proposed injury mechanism, not an established normal aging pattern: living kidney donors followed for **more than 20 years** showed no accelerated renal decline despite compensatory hypertrophy (<a href="?chapter=82#p1274">p1274</a>). *Asked June 2023.*
+
+**GFR, creatinine and measurement**
 
 - GFR and renal plasma flow fall about **10% per decade after the fourth decade** in most people; about **30%** show no measurable decline and **5–10%** have accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>).
 
 - Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise must be taken seriously (<a href="?chapter=82#p1268">p1268</a>).
 
+- Creatinine and clearance relate as a **curve, not a straight line**: clearance falls most steeply at the low end of the creatinine range, so a small early rise hides the largest loss of filtration (<a href="?chapter=82#p1268">p1268</a>). *Asked 2020.*
+
 - Cockcroft–Gault: **[(140 − age) × weight in kg] / [72 × serum creatinine]**, multiplied by **0.85 for women**; Figure 82-1 curves use a **70-kg man** (<a href="?chapter=82#p1268">p1268</a>).
 
 - The original MDRD formula was derived from volunteers aged **18–70** and was never validated in very old or frail people (<a href="?chapter=82#p1268">p1268</a>).
 
+- **Iothalamate clearance** is the gold standard but impractical; in very old and frail patients the book favors **24-hour urine creatinine clearance** over formulas, although tubular creatinine secretion makes it overestimate GFR (<a href="?chapter=82#p1269">p1269</a>).
+
+- The **CKD-EPI** equation is more accurate than the original MDRD formula, and **cystatin C** sidesteps the fall in creatinine production (<a href="?chapter=82#p1269">p1269</a>).
+
+- Current practice (not the book): KDIGO 2024 recommends race-free eGFR equations validated in the relevant population, with combined creatinine–cystatin C when creatinine alone may be unreliable and the result will change a decision, including dosing in sarcopenia or frailty.
+
+**CKD staging and kidney protection**
+
 - Chronic kidney disease requires kidney damage or reduced function for **3 or more months**. Stage **2** is a GFR of **60 to 89**, stage **3A** is **45 to 59**, and stage **3B** is **30 to 44** mL/min/1.73 m², with nephrology referral recommended at **stage 4** (<a href="?chapter=82#p1269">p1269</a>).
+
+- Kidney failure (stage **5**) is a GFR **less than 15** or dialysis; stage **4**, a severe decrease, is **15 to 29** mL/min/1.73 m² (<a href="?chapter=82#p1269">p1269</a>).
+
+- **Proteinuria is not normal human aging**: it is pathological and needs a full work-up, even though GFR declines with age (<a href="?chapter=82#p1269">p1269</a>). *Asked September 2024, June 2023, June 2022, 2020.*
+
+- To preserve residual function the book targets a systolic blood pressure **below 120 mm Hg**, with an ACE inhibitor or ARB in the regimen, particularly with albuminuria; these drugs do not replace blood-pressure control (<a href="?chapter=82#p1275">p1275</a>).
+
+**Potassium handling and hypokalemia**
+
+- As GFR falls, **fractional potassium excretion rises less** than in young people, partly from reduced aldosterone or aldosterone resistance; this is a blunted rise, not necessarily a fall (<a href="?chapter=82#p1270">p1270</a>). *Asked June 2023.*
+
+- Hypokalemia is defined as a serum potassium **less than 3.5 mEq/L**. It is rare in healthy adults, occurs in up to **5%** of older people with contributing medicines or diet, and was reported in **21%** of hospitalized patients in association with medications, underlying disease, or diet (<a href="?chapter=82#p1270">p1270</a>).
+
+- Hypokalemia presents with **proximal muscle weakness, intestinal ileus, arrhythmias, polyuria and fatigue**, although many patients have no symptoms (<a href="?chapter=82#p1270">p1270</a>). *Asked September 2024.*
 
 - An isolated urine potassium **greater than 40 mEq/L** suggests excessive renal potassium loss (<a href="?chapter=82#p1270">p1270</a>).
 
+- Replace potassium **orally** when possible; severe hypokalemia or acute arrhythmias may need parenteral potassium, most safely **10 or 20 mEq at a time** with frequent repeat measurements (<a href="?chapter=82#p1270">p1270</a>).
+
+**Hyperkalemia**
+
 - Hyperkalemia is generally defined as a serum potassium **greater than 5.3 mEq/L**. Spurious hyperkalemia can come from hemolysis, severe thrombocytosis, or severe leukocytosis, so obtain a plasma potassium when suspected (<a href="?chapter=82#p1271">p1271</a>).
+
+- Particularly high-risk settings for severe hyperkalemia in older adults: **trimethoprim-sulfamethoxazole in a patient on spironolactone**, combined renin–angiotensin–aldosterone inhibitors, NSAIDs, and type 2 diabetes (<a href="?chapter=82#p1271">p1271</a>).
+
+- A **normal ECG does not exclude** significant hyperkalemia; the taught sequence of peaked T waves, PR prolongation, absent P waves and QRS widening is seldom seen as a predictable progression (<a href="?chapter=82#p1271">p1271</a>).
+
+- **IV calcium gluconate** protects the myocardium at once but only briefly, and it does not lower potassium (<a href="?chapter=82#p1271">p1271</a>).
+
+- IV insulin, inhaled beta-agonists and IV bicarbonate (when metabolic acidosis is present) shift potassium into cells; insulin acts within **15 minutes** but is shorter acting than beta-agonists (<a href="?chapter=82#p1271">p1271</a>).
+
+- Shifting is temporary, so potassium must leave the body: **loop-diuretic diuresis** works with preserved kidney function; impaired function may need an exchange resin (sodium polystyrene sulfonate), dialysis, or both (<a href="?chapter=82#p1271">p1271</a>).
+
+- Current practice (not the book): UKKA July 2026 no longer recommends calcium resonium; sodium polystyrene sulfonate has a delayed, unpredictable effect and an intestinal-necrosis warning. SZC or patiromer may remove potassium in acute moderate-to-severe hyperkalemia. After IV insulin, monitor glucose for delayed hypoglycemia.
+
+**From Harrison, not Hazzard**
+
+- Hazzard gives no ECG description for hypokalemia; Harrison lists **prominent U waves** and prolonged repolarization, and notes that amiodarone can produce similar changes (Harrison 22e, ch 247, pp1874–1875). *Asked June 2023.*
 
 ## Test yourself
 

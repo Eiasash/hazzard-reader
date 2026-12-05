@@ -116,6 +116,78 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 - **Neurosyphilis dementia** classically emerges **5 to 25 years** after initial infection (<a href="?chapter=57#p876">p876</a>).
 - Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia, or progressive cognitive decline. Only limited evidence supports cognitive benefit from penicillin; it is more likely with comorbid HIV and belongs in the differential of dementia of unclear cause (<a href="?chapter=57#p876">p876</a>–<a href="?chapter=57#p877">p877</a>).
 
+## Key numbers
+
+**Normal cognitive aging**
+
+- **Crystallized (verbal) intelligence** holds up with age, while **fluid intelligence** (flexible reasoning, problem-solving) falls; slower information processing is theorized to explain many of the changes (<a href="?chapter=57#p853">p853</a>–<a href="?chapter=57#p854">p854</a>).
+
+- Preserved in normal aging: **semantic, remote and procedural memory**. What declines is learning and recall of new information, with a slower learning curve and less learned in total (<a href="?chapter=57#p854">p854</a>–<a href="?chapter=57#p855">p855</a>). *Asked June 2026.*
+
+- Language in normal aging: comprehension, vocabulary and **basic syntax** are preserved; spontaneous word finding and semantic fluency decline, and phonemic fluency stays stable (<a href="?chapter=57#p855">p855</a>–<a href="?chapter=57#p856">p856</a>). *Asked May 2024.*
+
+**Medical contributors**
+
+- After cardiac surgery, **postoperative cognitive decline** is seen in **30% to 70%** of patients at hospital discharge and is still present in **15% to 25%** at 12 months (<a href="?chapter=57#p859">p859</a>).
+
+- In one large trial, high-dose **vitamin E (2,000 IU daily)** slowed functional decline in mild-to-moderate Alzheimer disease, but the evidence for prevention overall is weak (<a href="?chapter=57#p860">p860</a>).
+
+- Current practice (not the book): NICE advises against offering vitamin E supplements to treat dementia, and evidence for prevention is uncertain. Discuss bleeding risk and other medicines before a patient takes high doses (NICE NG97, 2018).
+
+**MCI and Alzheimer disease**
+
+- NIA/AA **MCI** needs four elements: a cognitive concern, objective impairment in **at least 1** cognitive domain, preserved functional independence, and no dementia (<a href="?chapter=57#p868">p868</a>).
+
+- Longitudinal research suggests **80%** of people with MCI develop Alzheimer disease within **5 to 8 years**, at about **10% to 15% per year** versus **1% to 2% per year** in the general population (<a href="?chapter=57#p869">p869</a>).
+
+- Alzheimer hallmark and usual first symptom: anterograde amnesia with rapid forgetting that impairs **both recall and recognition** (<a href="?chapter=57#p867">p867</a>).
+
+- Alzheimer drugs named in the chapter: **donepezil, galantamine and rivastigmine** for early-to-moderate disease; **memantine** for moderate-to-severe disease (<a href="?chapter=57#p870">p870</a>).
+
+**Parkinson dementia and Lewy bodies**
+
+- **1-year rule**: dementia that begins more than 1 year after established Parkinson motor symptoms is PDD; dementia that precedes or begins within 1 year of motor onset is DLB (<a href="?chapter=57#p870">p870</a>).
+
+- Probable **DLB**: dementia plus **2 or more** core features (fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder, a cardinal parkinsonian motor sign), or **1** core feature plus an indicative biomarker (<a href="?chapter=57#p871">p871</a>).
+
+- Cognitive symptoms at any stage of Parkinson disease: **cholinesterase inhibitors** (donepezil, rivastigmine) are useful, with efficacy limited by CNS bioavailability (Chapter 61, <a href="?chapter=61#p948">p948</a>). *Asked June 2025.*
+
+**Frontotemporal degeneration and tauopathies**
+
+- **FTLD** typically begins in the **late 50s to early 60s** and is the **second most common** dementia in patients younger than **65** (<a href="?chapter=57#p873">p873</a>).
+
+- **Behavioral variant FTD** shows a prominent decline in social cognition, behavior or **executive function**, plus at least **3 of 5**: disinhibition, apathy, lost empathy, compulsive behavior, hyperorality. Many patients score normally on the MMSE early (<a href="?chapter=57#p873">p873</a>). *Asked May 2024.*
+
+- FTLD pathology includes intracellular inclusions of **tau or TDP-43**; memory is relatively spared compared with executive and language function (<a href="?chapter=57#p873">p873</a>). *Asked May 2024.*
+
+- **Nonfluent/agrammatic aphasia (PNFA)**: labored articulation or agrammatism, frequently with apraxia of speech; simple phrases are understood, complex or syntactically irregular phrases are not (<a href="?chapter=57#p873">p873</a>). *Asked June 2023.*
+
+- PPA pathology, though not invariant: **agrammatic PPA is often tau**, logopenic PPA is often Alzheimer disease pathology, and semantic PPA is often TDP-43 (<a href="?chapter=57#p873">p873</a>). *Asked June 2023.*
+
+- **Corticobasal syndrome**: progressive asymmetric tremor, incoordination, rigidity and myoclonus with alien limb and unilateral (most commonly ideomotor) apraxia; abnormal tau, mean onset in the early **60s** (<a href="?chapter=57#p874">p874</a>). *Asked June 2025.*
+
+**Prion disease, NPH and infections**
+
+- **Prion disease**: early signs are vague cognitive and psychiatric symptoms; **hyperreflexia**, impaired coordination, abnormal saccades and incontinence emerge as the disease progresses (<a href="?chapter=57#p876">p876</a>). *Asked June 2023.*
+
+- Prion disease is diagnosed with EEG changes, MRI hyperintensities and abnormal **CSF 14-3-3 protein** (<a href="?chapter=57#p876">p876</a>).
+
+- Current practice (not the book): in a progressive neuropsychiatric disorder, positive RT-QuIC in CSF or another tested tissue can meet probable sporadic CJD criteria; CSF 14-3-3 is an alternative supportive test and is less specific (CDC sporadic CJD criteria, 2026).
+
+- With a rapid course and typically late diagnosis, **palliative care** in prion disease often centers on hospice, social work, end-of-life planning and bereavement support (<a href="?chapter=57#p876">p876</a>). *Asked May 2024.*
+
+- **NPH** is **about 6%** of dementia cases: triad of gait or balance disturbance, urinary incontinence and cognitive deficits, with cognitive symptoms often presenting later in the course (<a href="?chapter=57#p876">p876</a>).
+
+- NPH shunt, one five-year follow-up study: at **6 months 83%** improved in gait and **46%** in memory; at **5 years** only **39%** of survivors kept the gait gain and **fewer than 10%** the cognitive gain (<a href="?chapter=57#p876">p876</a>).
+
+- Current practice (not the book): PENS enrolled patients selected for shunting after a positive CSF-drainage response; active shunting improved gait velocity at three months versus a placebo valve setting, without established comparable short-term gains in cognition or bladder symptoms (PENS randomized trial, 2025).
+
+- HIV with combination ART: **2% to 3%** progress to HIV-associated dementia and **50% to 60%** have milder cognitive deficits; the book's older CDC figure puts **10%** of United States cases at age **50** or older (<a href="?chapter=57#p876">p876</a>).
+
+- Current practice (not the book): at the end of 2021, more than half of people with diagnosed HIV in the US were aged 50 or older (CDC, 2024, surveillance data for 2021).
+
+- **Syphilitic dementia** may present with hallucinations, delusions, mood or personality change, strokes, ataxia or progressive cognitive decline; only limited evidence supports a cognitive benefit from penicillin (<a href="?chapter=57#p877">p877</a>). *Asked June 2025.*
+
 ## Recall
 
 **1. In normal aging, which type of intelligence is relatively preserved and which declines?**
