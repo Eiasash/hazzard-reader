@@ -156,7 +156,11 @@ Reserve chronic indwelling catheters for urinary retention causing overflow inco
 
 ## Key numbers
 
+**Epidemiology and bladder control**
+
 - Among nursing home residents, urinary incontinence prevalence approaches **60%** (<a href="?chapter=47#p699">p699</a>).
+
+- During filling, sympathetic outflow (**T11–L2**) relaxes the detrusor dome and tightens the bladder neck, and sacral somatic nerves (**S2–S4**) hold pelvic-floor and external sphincter tone; to void, parasympathetic cholinergic activity (S2–S4) contracts the detrusor (<a href="?chapter=47#p700">p700</a>). *Asked June 2025, June 2023.*
 
 - Bladder pressure normally stays at **15 cm H₂O or less** during filling (<a href="?chapter=47#p701">p701</a>).
 
@@ -164,17 +168,73 @@ Reserve chronic indwelling catheters for urinary retention causing overflow inco
 
 - Involuntary bladder contractions are found in **40% to 75%** of older incontinent patients (<a href="?chapter=47#p701">p701</a>).
 
-- A postvoid residual of less than **100 mL** without straining generally reflects adequate emptying, a value greater than **200 mL** is abnormal, and **100 to 200 mL** is interpreted alongside symptoms (<a href="?chapter=47#p707">p707</a>).
+**Reversible causes and drugs**
 
-- Refer for further urologic, gynecologic, or urodynamic evaluation when the postvoid residual is **200 mL or higher** (<a href="?chapter=47#book-table-47-7">Table 47-7</a>, <a href="?chapter=47#p708">p708</a>).
+- When leakage is acute, look for a **reversible cause**: symptomatic urinary tract infection, atrophic vaginitis or urethritis, stool impaction, polyuria, an offending medication, delirium or impaired mobility (<a href="?chapter=47#p702">p702</a>). *Asked June 2025, May 2024.*
+
+- Antibiotics give no benefit when **pyuria or bacteriuria** is found on a routine test in a clinically well resident with long-standing stable incontinence; reassess if new localizing or systemic features appear (<a href="?chapter=47#p705">p705</a>). *Asked June 2025.*
+
+- Watery diarrhea with abdominal distension or reduced stool output in an older adult with dementia: suspect **fecal impaction** and treat with disimpaction and laxatives, not as infectious diarrhea (<a href="?chapter=47#p716">p716</a>). *Asked June 2026.*
+
+- Polyuria: hyperglycemia causes osmotic diuresis and **hypercalcemia** (not hypocalcemia) causes polyuria; nighttime fluid mobilization comes from venous insufficiency with dependent edema or fluid overload, not peripheral arterial disease (<a href="?chapter=47#p702">p702</a>). *Asked June 2025, May 2024.*
+
+- New cough with stress leakage on an **ACE inhibitor**: stop or switch the ACE inhibitor; do not start an antimuscarinic (<a href="?chapter=47#p703">p703</a>). *Asked June 2026.*
+
+- **Donepezil** may bring on frequency and irresistible urgency through increased cholinergic activity (<a href="?chapter=47#p703">p703</a>). *Asked June 2025.*
+
+- Drugs that can cause urinary retention: **anticholinergics** (retention and overflow incontinence), **opioids** and alpha-adrenergic agonists (<a href="?chapter=47#p703">p703</a>). *Asked December 2021.*
+
+- On oxybutynin, new constipation, suprapubic fullness and a high postvoid residual (for example, above **200 mL**) point to retention, especially in a man with benign prostatic hyperplasia: stop the antimuscarinic and assess drainage (<a href="?chapter=47#p703">p703</a>). *Asked June 2026.*
+
+**Evaluation and residual**
+
+- Every incontinent older patient gets a basic evaluation: focused history (with or without a bladder diary), targeted examination, **urinalysis**, and a **postvoid residual** when at risk for retention (<a href="?chapter=47#p705">p705</a>). *Asked June 2023.*
 
 - Perform the cough stress test standing with the bladder at about half-capacity (approximately **200 mL**) (<a href="?chapter=47#p705">p705</a>).
 
+- A postvoid residual of less than **100 mL** without straining generally reflects adequate emptying, a value greater than **200 mL** is abnormal, and **100 to 200 mL** is interpreted alongside symptoms (<a href="?chapter=47#p707">p707</a>).
+
+- Causes of high-residual (**"overflow"**) incontinence: bladder outlet obstruction, an acontractile bladder, or a medication effect (<a href="?chapter=47#p704">p704</a>). *Asked 2020.*
+
+- Refer for further urologic, gynecologic, or urodynamic evaluation when the postvoid residual is **200 mL or higher** (<a href="?chapter=47#book-table-47-7">Table 47-7</a>, <a href="?chapter=47#p708">p708</a>).
+
+- **Detrusor hyperactivity with impaired contractility** (involuntary contraction in filling, insufficient force in emptying) can mimic prostatic obstruction; in frail men with neurologic disease considering prostate surgery, filling cystometry and a pressure-flow study can clarify what surgery could correct (<a href="?chapter=47#p701">p701</a>; Ch. 38, <a href="?chapter=38#p562">p. 562</a>). *Asked May 2024.*
+
+**Behavioral treatment**
+
+- For **stress leakage**, the taught maneuver is a pelvic-floor squeeze timed immediately before a cough, laugh or sneeze (<a href="?chapter=47#p710">p710</a>). *Asked December 2021.*
+
 - One pelvic floor exercise regimen uses **3 sets daily** of **15 contractions**, building each hold from **3 to 10 seconds** (<a href="?chapter=47#p709">p709</a>).
+
+- When the barrier is reaching the toilet, as after knee surgery, moving the **commode closer** and facilitating transfers can address it immediately (<a href="?chapter=47#p709">p709</a>). *Asked June 2025.*
+
+- **Scheduled toileting**: caregivers take the patient to the toilet at regular intervals, usually every **2 to 3 hours** in the daytime, whether or not the patient asks; the aim is fewer wetting episodes, not complete continence (<a href="?chapter=47#p711">p711</a>). *Asked 2020.*
 
 - Prompted voiding is offered every **2 hours** during the day, and **25% to 40%** of nursing home residents respond, as identified by a **3-day** trial (<a href="?chapter=47#p710">pp. 710</a>–<a href="?chapter=47#p711">711</a>).
 
+**Drug treatment**
+
+- For urgency, **mirabegron** (beta-3 receptor stimulation during filling) can raise blood pressure or pulse, while **antimuscarinics** reduce bladder contractions at the cost of possible dry mouth, constipation, delirium or retention (<a href="?chapter=47#p712">p712</a>). *Asked December 2021.*
+
 - Mirabegron is dosed at **25 to 50 mg** once daily (<a href="?chapter=47#book-table-47-12">Table 47-12</a>, <a href="?chapter=47#p712">p712</a>).
+
+- Current practice (not the book): prescribing information caps mirabegron at 25 mg once daily with eGFR 15–29 mL/min/1.73 m² or Child-Pugh B hepatic impairment; use is not recommended below eGFR 15, on dialysis or with Child-Pugh C; the book prints 15–20 [sic].
+
+- Current practice (not the book): prescribing information advises against mirabegron in **severe uncontrolled hypertension**, defined as systolic pressure ≥180 or diastolic pressure ≥110 mm Hg; monitor blood pressure periodically.
+
+- Current practice (not the book): with delirium or dementia, avoid strongly anticholinergic bladder drugs when possible; vibegron, a beta-3 agonist, is 75 mg once daily, with warnings for urinary retention and angioedema but no listed hypertension warning (prescribing information 2025; AGS Beers 2023; AUA/SUFU 2024).
+
+- For urgency incontinence related to atrophic vaginitis, a vaginal estrogen cream or ring (replaced every **3 months**) can help; a personal history of gynecologic cancer is a listed contraindication and breast cancer a relative one (<a href="?chapter=47#p712">p712</a>).
+
+- Current practice (not the book): cancer type and treatment matter; after inadequate relief with nonhormonal treatment, selected breast-cancer survivors may choose low-dose vaginal estrogen after a risk–benefit discussion, involving the oncologist if on an aromatase inhibitor (ACOG clinical consensus, 2021).
+
+- **Finasteride** blocks type II 5-alpha reductase, so less testosterone is converted to dihydrotestosterone; sexual dysfunction with gynecomastia points to it (<a href="?chapter=47#p713">p713</a>). *Asked September 2024, June 2022.*
+
+**Retention and catheters**
+
+- With bladder outlet obstruction and residuals consistently above **200 to 300 mL**, alpha blockers or 5-alpha-reductase inhibitors may not obviate surgical intervention or catheter drainage (<a href="?chapter=47#p714">p714</a>). *Asked September 2024.*
+
+- **Intermittent catheterization** (straight catheter **2 to 4 or more** times daily, residual generally kept below approximately **300 to 400 mL**) reduces symptomatic infection risk compared with chronic catheterization, in studies largely among younger paraplegic patients (<a href="?chapter=47#p715">p715</a>). *Asked June 2025.*
 
 ## Israeli context
 

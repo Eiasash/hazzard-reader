@@ -163,23 +163,87 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 ## Key numbers
 
-- Combining cardiac risk models with frailty measures improves outcome discrimination. Coronary artery disease and heart failure remain major concerns, with an estimated **25% to 30%** of perioperative deaths attributed to cardiac causes; look for occult as well as overt disease (<a href="?chapter=27#p375">p375</a>).
+**Baseline reserve and frailty**
+
+- Age alone should not decide eligibility, yet after major noncardiac surgery in patients older than **80 years**, 30-day all-cause mortality was **26%** with any postoperative complication versus 4% without (<a href="?chapter=27#p372">p372</a>).
+
+- Frailty tool by outcome: the **phenotype** goes with postoperative delirium, the **Edmonton Frail Scale** with complications, and the **Clinical Frailty Scale** with mortality and discharge away from home (<a href="?chapter=27#p373">p373</a>).
+
+- Nutrition flag: losing **more than 10%** of weight in 6 months, or more than 5% in 1 month, calls for further nutritional assessment and a support plan (<a href="?chapter=27#p373">p373</a>).
+
+- Needing help with even **1 basic ADL** before surgery carries **75%** greater odds of postoperative death than in matched, functionally independent older adults (<a href="?chapter=27#p374">p374</a>).
+
+**Aging physiology and organ risk**
+
+- Skin: **fewer dermal vessels** and slower re-epithelialization mean **slower wound healing** (<a href="?chapter=27#p375">p375</a>). *Asked September 2024.*
+
+- Lung: a stiffer chest wall, less elastic recoil and **greater V/Q mismatch** leave less reserve, raising the risk of **respiratory failure**, especially with sedating drugs (<a href="?chapter=27#p375">p375</a>). *Asked June 2025.*
+
+- Major pulmonary complications affect an estimated **14%** of older surgical patients, particularly after abdominal or cardiothoracic procedures (<a href="?chapter=27#p375">p375</a>).
 
 - Postoperative pneumonia in older patients carries **15% to 20% mortality**. Obtain pulmonary and occupational-exposure history, and explicitly ask about swallowing difficulty or prior aspiration because subtle neurologic deficits may compromise airway protection (<a href="?chapter=27#p375">p375</a>).
 
-- Aim to remove urinary catheters by the next morning; consider intermittent catheterization for retention. Avoid use beyond **48 hours** unless retention cannot otherwise be managed, and do not give prophylactic antibiotics solely for a chronic catheter (<a href="?chapter=27#p379">p379</a>).
+- Aspiration risk rises with a **hiatal hernia**, lower esophageal-sphincter tone, weaker peristalsis, delayed gastric emptying and reflux; a stroke adds impaired swallowing and secretion control (<a href="?chapter=27#p376">p376</a>). *Asked June 2026.*
 
-- The greatest period of risk is immediately after surgery, with half of adverse events occurring within **3 weeks** of surgery (<a href="?chapter=27#p376">p376</a>).
+**Cardiac risk and testing**
+
+- Combining cardiac risk models with frailty measures improves outcome discrimination. Coronary artery disease and heart failure remain major concerns, with an estimated **25% to 30%** of perioperative deaths attributed to cardiac causes; look for occult as well as overt disease (<a href="?chapter=27#p375">p375</a>).
 
 - LVEF is an independent risk factor for MACE, with an increased risk of death when the LVEF falls below **40%**; heart failure (HF) with preserved LVEF still carries higher MACE risk than no HF (<a href="?chapter=27#p375">p375</a>).
 
+- Prior **stroke** is a predictor of perioperative MACE; separately, age above 65 years is an independent risk factor for perioperative stroke (<a href="?chapter=27#p375">p375</a>). *Asked June 2023.*
+
 - Revised Cardiac Risk Index: a preoperative creatinine above **2.0 mg/dL** counts as one risk factor (Lee and colleagues, 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>).
 
+- When arthritis prevents adequate treadmill or bicycle exercise and stress imaging is indicated, use **pharmacologic stress testing** such as dobutamine stress echocardiography; unmeasurable exercise capacity alone does not mandate testing (AHA/ACC 2024, §§4.3, 4.6). *Asked June 2022.*
+
+**Anticoagulants and other drugs**
+
+- Warfarin (usual INR 2.0 to 3.0): hold **4 scheduled doses** so the INR falls below 1.5; if still excessive, vitamin K 1 mg intravenously or 2.5 mg orally reverses within 24 hours; fresh frozen plasma for urgent reversal (<a href="?chapter=27#p380">p380</a>).
+
+- Current practice (not the book): In warfarin-associated spontaneous intracerebral hemorrhage with INR ≥2.0, use four-factor PCC in preference to fresh frozen plasma, then IV vitamin K; with INR 1.3–1.9, PCC may be reasonable. This differs from a scheduled pre-surgery interruption (AHA/ASA ICH guideline, 2022).
+
 - Elective surgery is best avoided for at least **3 months** following a DVT or pulmonary embolism (PE) (<a href="?chapter=27#p380">p380</a>).
+
+- If surgery cannot wait 3 months after a DVT or PE, the book describes **LMWH bridging** while the INR is below 2.0: stop it **24 hours before** surgery and consider restarting 24 to 48 hours after (<a href="?chapter=27#p380">p380</a>).
+
+- Current practice (not the book): Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk (AHA/ACC 2024, §7.6).
 
 - Dabigatran, rivaroxaban and apixaban need no perioperative bridging and can be discontinued **1 to 4 days** before surgery, depending on thrombosis risk, surgical bleeding risk and renal function (<a href="?chapter=27#p380">p380</a>).
 
 - Clopidogrel: if interruption is appropriate, platelet function generally recovers over **five to seven days** (2024 AHA/ACC perioperative guideline; <a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
+
+- Current practice (not the book): Withhold SGLT2 inhibitors 3–4 days before planned noncardiac surgery to reduce the risk of perioperative ketoacidosis; plan resumption once oral intake and clinical stability return (AHA/ACC 2024).
+
+**Postoperative care**
+
+- The greatest period of risk is immediately after surgery, with half of adverse events occurring within **3 weeks** of surgery (<a href="?chapter=27#p376">p376</a>).
+
+- **7-day mortality** depends more on preoperative risk factors than on anesthesia duration or the anesthesiologist's experience; once baseline risk is adjusted for, spinal versus general anesthesia does not predict outcome (<a href="?chapter=27#p376">p376</a>).
+
+- **Early mobilization** from bed is vital and helps reduce the risk of complications; if full mobilization is not possible, use physical therapy for range of motion and an upright posture in a chair (<a href="?chapter=27#p379">p379</a>). *Asked June 2023.*
+
+- Aim to remove urinary catheters by the next morning; consider intermittent catheterization for retention. Avoid use beyond **48 hours** unless retention cannot otherwise be managed, and do not give prophylactic antibiotics solely for a chronic catheter (<a href="?chapter=27#p379">p379</a>).
+
+- Postoperative delirium affects **10% to 15%** of older general-surgery patients, 30% after cardiac surgery and, in one study, up to 50% after hip fracture repair (<a href="?chapter=27#p379">p379</a>).
+
+- Delirium: environmental measures and orientation come first. For agitation threatening harm, cautiously titrate a **high-potency antipsychotic**; avoid chlorpromazine and thioridazine; keep short-acting benzodiazepines for alcohol-withdrawal delirium (<a href="?chapter=27#p379">p379</a>).
+
+- Current practice (not the book): For postoperative delirium, consider an antipsychotic at the lowest effective dose for the shortest time, only when severe agitation or distress threatens substantial harm and behavioral measures have failed or are impossible (AGS postoperative delirium guideline, 2015).
+
+**Postoperative complications**
+
+- Without established coronary artery disease, the chapter limits postoperative ischemia surveillance to patients with **signs or symptoms** of cardiovascular dysfunction; **troponin** belongs in the work-up of suspected MI (<a href="?chapter=27#p380">p380</a>).
+
+- Current practice (not the book): After elevated-risk surgery, troponin at 24 and 48 hours may be reasonable in selected patients with known cardiovascular disease or symptoms, or aged 65 or older with cardiovascular risk factors; routine screening after low-risk surgery lacks demonstrated benefit (AHA/ACC 2024).
+
+- Postoperative atrial fibrillation develops in about **25%** of older patients; age and type of surgery predict it, and beta-blocker or amiodarone prophylaxis, despite some benefit, is not routinely recommended (<a href="?chapter=27#p380">p380</a>).
+
+- Transfuse red cells for symptoms, and possibly for a hemoglobin **below 7 g/dL**; small trials of preoperative intravenous iron in anemic patients before hip or knee replacement reduced postoperative transfusions (<a href="?chapter=27#p380">p380</a>).
+
+- Current practice (not the book): In hemodynamically stable hospitalized adults, a restrictive strategy generally considers transfusion below 7 g/dL; clinicians may use 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or pre-existing cardiovascular disease (AABB guideline, 2023).
+
+- In one study, **26%** of patients older than 60 years had significant cognitive decline 1 week after intra-abdominal or orthopedic surgery; off-pump bypass looked better short term (21% versus 29%) but not at 6 months (31% versus 38%) (<a href="?chapter=27#p380">p380</a>).
 
 ## Israeli context
 

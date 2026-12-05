@@ -291,21 +291,85 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 ## Key numbers
 
-- In the United States, heart failure prevalence doubles each decade after age **40** and exceeds **10%** after age **80**; among 2014 US primary heart failure hospitalizations, **53%** occurred in patients aged **75 years or older**, and **25%** occurred in the **2%** of the US population aged **85 years or older** (<a href="?chapter=76#p1166">p1166</a>).
+**Definition and epidemiology**
 
-- A BNP **above 500 pg/mL** in the appropriate clinical context strongly suggests active heart failure, whereas a value **below 100 pg/mL** in a nonobese older adult makes heart failure much less likely (<a href="?chapter=76#p1174">p1174</a>).
+- In the United States, heart failure prevalence doubles each decade after age **40** and exceeds **10%** after age **80**; among 2014 US primary heart failure hospitalizations, **53%** occurred in patients aged **75 years or older**, and **25%** occurred in the **2%** of the US population aged **85 years or older** (<a href="?chapter=76#p1166">p1166</a>).
 
 - HFrEF is generally defined as an ejection fraction **below 40% to 50%**, with a chapter working cutoff of **below 45%** for HFrEF and **45% or higher** for HFpEF (<a href="?chapter=76#p1175">p1175</a>).
 
+- Current practice (not the book): The 2022 AHA/ACC/HFSA guideline uses LVEF ≤40% for HFrEF, 41–49% for HFmrEF and ≥50% for HFpEF; HFimpEF is a previous LVEF ≤40% that later improves to >40%.
+
+**Causes, triggers and diagnosis**
+
+- Often-missed causes of **high-output failure** are chronic anemia, hyperthyroidism, **thiamine deficiency**, arteriovenous shunting and morbid obesity; think of thiamine deficiency with limited food intake or prolonged diuretic exposure and replace it when suspected (<a href="?chapter=76#p1172">p1172</a>). *Asked September 2024, June 2022.*
+
+- Prior **carpal tunnel syndrome**, especially bilateral, is a clue to cardiac amyloidosis when heart failure comes with otherwise unexplained wall thickening or atrial arrhythmia; a normal BNP does not identify it (p1171; ACC cardiac amyloidosis consensus 2023, Table 1). *Asked June 2022.*
+
+- **Nonadherence to medication or diet** is the commonest trigger of decompensation in established heart failure and may contribute to up to **two-thirds** of exacerbations (<a href="?chapter=76#p1172">p1172</a>). *Asked June 2023.*
+
+- In hospital, **intravenous fluid** (for example while treating an infection) is an important iatrogenic trigger of acute pulmonary congestion in volume-sensitive older adults with impaired diastolic function; reassess fluids and relieve congestion with diuretics (<a href="?chapter=76#p1172">p1172</a>). *Asked June 2023.*
+
+- A **fourth heart sound (S4)** means late filling against a stiff ventricle; a hypertensive patient with it can develop pulmonary edema without raised neck veins or leg swelling. A displaced apex and S3 favor a dilated, poorly contracting ventricle (<a href="?chapter=76#p1175">p1175</a>). *Asked May 2024.*
+
+- Table 76-7 clues: **HFpEF** trends toward older, female patients with hypertension, a preserved point of maximal impulse and an **S4 gallop**; HFrEF toward younger men with prior infarction, a displaced impulse and an S3 gallop (<a href="?chapter=76#p1175">p1175</a>). *Asked 2020.*
+
+- A BNP **above 500 pg/mL** in the appropriate clinical context strongly suggests active heart failure, whereas a value **below 100 pg/mL** in a nonobese older adult makes heart failure much less likely (<a href="?chapter=76#p1174">p1174</a>).
+
+**Lifestyle and vaccination**
+
+- Diet (Table 76-8): avoid excess fluid, meaning **more than 2 L per day**, especially when serum sodium is **below 130 mEq/L**, and excess sodium, meaning **more than 2 to 3 g per day** (<a href="?chapter=76#p1177">p1177</a>). *Asked June 2022.*
+
+- Current practice (not the book): In SODIUM-HF (2022), a dietary sodium target below 1,500 mg/day did not significantly reduce death, cardiovascular hospitalization or cardiovascular emergency visits in ambulatory HF; discuss a feasible diet tailored to congestion, intake and quality of life.
+
+- In **HF-ACTION** (ejection fraction **35% or less**), exercise training lowered death or hospitalization by a nonsignificant 7% unadjusted and by a statistically significant **11%** after baseline adjustment (p = 0.03) (<a href="?chapter=76#p1177">p1177</a>–<a href="?chapter=76#p1178">p1178</a>). *Asked June 2023.*
+
+- Vaccinate: **influenza vaccination** is associated with a reduced risk of death in patients with heart failure, and guidelines also recommend pneumonia vaccines (<a href="?chapter=76#p1176">p1176</a>). *Asked June 2023.*
+
+**HFrEF drug therapy**
+
+- HFrEF outcome evidence belongs to **carvedilol, sustained-release metoprolol succinate and bisoprolol**; atenolol and propranolol do not inherit it by class, so start an evidence-based agent after stabilization (<a href="?chapter=76#p1179">p1179</a>). *Asked June 2023, June 2022.*
+
+- In PARADIGM-HF, sacubitril/valsartan cut cardiovascular death or HF hospitalization by **20%** versus enalapril, with more hypotension and renal insufficiency and possible angioedema but a **lower risk of creatinine and potassium elevation** than ACE inhibitor therapy (<a href="?chapter=76#p1180">p1180</a>). *Asked September 2024.*
+
 - Transitioning from an ACE inhibitor to sacubitril/valsartan requires at least a **36-hour** washout to reduce angioedema risk (<a href="?chapter=76#p1180">p1180</a>).
+
+- When an ACE inhibitor or ARB cannot be tolerated, **hydralazine plus oral or topical nitrates** is an acceptable alternative; the multiple daily doses add pill burden (<a href="?chapter=76#p1181">p1181</a>–<a href="?chapter=76#p1182">p1182</a>). *Asked September 2024.*
 
 - Spironolactone (**12.5 to 50 mg** daily) and eplerenone (**25 to 50 mg** daily) are indicated in heart failure with NYHA class II to IV symptoms and an ejection fraction of **35% or less**, and in heart failure with an ejection fraction of **40% or less** following myocardial infarction; they are contraindicated at a serum creatinine of **2.5 mg/dL or higher** or preexisting hyperkalemia (<a href="?chapter=76#p1181">p1181</a>).
 
+- Current practice (not the book): For symptomatic HFrEF, the 2022 AHA/ACC/HFSA guideline recommends starting an MRA if eGFR is **>30 mL/min/1.73 m²** and serum potassium is **<5.0 mEq/L**, with close monitoring at initiation and afterward.
+
+- **Eplerenone** does not directly slow the heart, unlike bisoprolol (beta blockade), ivabradine (slows the sinus pacemaker) and digoxin (slows AV nodal conduction) (<a href="?chapter=76#p1181">p1181</a>). *Asked June 2025.*
+
+- SGLT2 inhibitors can cause genital yeast infections, urinary tract infections, urinary frequency, renal dysfunction or volume depletion and, rarely though more often in older adults, diabetic ketoacidosis and amputation; **hypomagnesemia** is a loop or thiazide diuretic effect instead (<a href="?chapter=76#p1181">p1181</a>–<a href="?chapter=76#p1182">p1182</a>). *Asked June 2026.*
+
+- **Loop diuretics** relieve breathlessness and edema, but there are no data showing a mortality benefit (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2023, June 2022.*
+
 - In the overall DIG trial in HFrEF, digoxin reduced heart failure hospitalizations by **28%** without reducing overall mortality (**34.8%** with digoxin compared with **35.1%** with placebo), whereas subsequent DIG analyses suggest that low dosages achieving serum concentrations of **0.5 to 0.9 ng/mL** may be associated with improved survival and fewer all-cause hospitalizations (<a href="?chapter=76#p1182">p1182</a>).
+
+**HFpEF drug therapy**
+
+- In **EMPEROR-Preserved** (ejection fraction **above 40%**), empagliflozin lowered the composite of cardiovascular death or HF hospitalization (hazard ratio **0.79**), mainly through fewer HF hospitalizations and regardless of diabetes status (<a href="?chapter=76#p1188">p1188</a>). *Asked May 2024.*
+
+- Current practice (not the book): SGLT2 inhibition reduces HF worsening in HFmrEF and HFpEF, chiefly through fewer HF events; the 2023 ESC focused update recommends empagliflozin or dapagliflozin in these groups.
+
+- Current practice (not the book): In FINEARTS-HF (Solomon et al., 2024), symptomatic patients with LVEF ≥40% receiving finerenone had fewer total worsening heart-failure events or cardiovascular deaths than with placebo; the composite does not establish a separate mortality benefit.
+
+- In the ancillary DIG study of HFpEF (ejection fraction **more than 45%**), digoxin had **no effect on mortality**; fewer HF hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes (<a href="?chapter=76#p1188">p1188</a>). *Asked May 2024, June 2022.*
+
+- Current practice (not the book): In the original analysis of the ancillary DIG trial (2006), neither the composite primary endpoint nor the HF hospitalization difference over full follow-up was statistically significant; avoid assuming a survival benefit.
+
+**Devices, advanced disease, prognosis**
+
+- An **ICD** is for primary prevention in NYHA class II to III HFrEF with ejection fraction **35% or less**, or secondary prevention after cardiac arrest from ventricular tachycardia or fibrillation; a meta-analysis suggests benefit declines with age (<a href="?chapter=76#p1184">p1184</a>). *Asked June 2023.*
 
 - Cardiac resynchronization therapy is indicated in NYHA class **II to IV** HFrEF with a left ventricular ejection fraction of **35% or less** and a QRS duration of **150 ms or longer** (<a href="?chapter=76#p1184">p1184</a>).
 
+- In selected end-stage refractory HFrEF, including patients in their **70s and early 80s**, an **LVAD** as bridge or destination therapy improves symptoms, quality of life and survival; most transplant centers exclude patients older than 70 to 75 years (<a href="?chapter=76#p1189">p1189</a>–<a href="?chapter=76#p1190">p1190</a>). *Asked 2020.*
+
 - Five-year heart failure survival in older adults is **less than 50%**, and fewer than **25%** of patients aged **80 years or older** hospitalized with heart failure survive more than **5 years** (<a href="?chapter=76#p1190">p1190</a>).
+
+- Prognosis is worse in **men than in women**, in ischemic rather than nonischemic disease, and with elevated BNP, low systolic blood pressure, hyponatremia, renal insufficiency, anemia, cognitive dysfunction or atrial fibrillation (<a href="?chapter=76#p1190">p1190</a>). *Asked December 2021.*
 
 ## Israeli context — שיקום לב בישראל
 

@@ -166,17 +166,83 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 
 ## Key numbers
 
-- In 2016 US estimates, high-impact chronic pain affected **11%** of adults aged **65 to 84 years** and **16%** of adults aged **85 years or older** (<a href="?chapter=68#p1055">pp. 1055</a>–<a href="?chapter=68#p1056">1056</a>).
+**Definitions and burden**
 
 - Chronic (persistent) pain persists or recurs for **more than 3 months** (<a href="?chapter=68#p1055">p1055</a>).
 
-- Start opioids in older adults at about **25% to 50%** of the dose given to younger adults (<a href="?chapter=68#p1060">p1060</a>).
+- In 2016 US estimates, high-impact chronic pain affected **11%** of adults aged **65 to 84 years** and **16%** of adults aged **85 years or older** (<a href="?chapter=68#p1055">pp. 1055</a>–<a href="?chapter=68#p1056">1056</a>).
+
+- **Angina** is nociceptive pain; neuropathic pain requires a lesion or disease of the somatosensory pathways, as in diabetic neuropathy, postherpetic neuralgia and phantom limb pain (<a href="?chapter=68#p1056">p1056</a>). *Asked June 2026.*
+
+**Assessing pain**
+
+- Table 68-3 advises avoiding the **Visual Analog Scale** in older adults and recommends the **Iowa Pain Thermometer**, including for those with cognitive impairment, though it requires visual acuity (<a href="?chapter=68#p1059">p1059</a>). *Asked June 2026.*
+
+- The **Colored Analog Scale** (white to increasingly intense red) can work with or without cognitive impairment, provided the patient sees the colors, understands them and can choose (<a href="?chapter=68#p1059">p1059</a>). *Asked June 2026.*
+
+- When self-report fails, as in severe dementia, observe at rest and during care: **PAINAD** rates breathing, vocalization, facial expression, body language and consolability; a relative's number cannot replace self-rating (<a href="?chapter=68#p1058">pp. 1058</a>–<a href="?chapter=68#p1059">1059</a>; PAINAD is named in Chapter 67, <a href="?chapter=67#p1048">p1048</a>). *Asked June 2023.*
+
+**Acetaminophen and NSAIDs**
 
 - Acetaminophen is dosed at **500 to 1,000 mg** every **6 hours**, with a maximum total daily dose of **4,000 mg** (reduced to **2,000 to 3,000 mg** in hepatic impairment or a history of alcohol use) (<a href="?chapter=68#p1062">p1062</a>).
 
+- Table 68-7 (Beers 2019) marks **indomethacin and ketorolac** as outright "avoid" drugs for high risk of gastrointestinal toxicity and acute kidney injury; ibuprofen, naproxen, meloxicam, diclofenac and nabumetone carry the milder "avoid long-term use" warning (<a href="?chapter=68#p1063">p1063</a>).
+
+**Opioids**
+
+- Start opioids in older adults at about **25% to 50%** of the dose given to younger adults (<a href="?chapter=68#p1060">p1060</a>).
+
+- For severe metastatic bone pain in an opioid-naive older patient already on acetaminophen, immediate-release **single-agent oral oxycodone** allows titration without adding acetaminophen; Percocet adds an acetaminophen dose with every increase (<a href="?chapter=68#p1061">p1061</a>). *Asked June 2023.*
+
+- Table 68-6: avoid **transdermal fentanyl**, extended-release morphine and extended-release oxycodone in **opioid-naive** patients (<a href="?chapter=68#p1061">p1061</a>). *Asked September 2024, June 2023.*
+
+- Counselling at opioid start: **nausea** often improves after the first few days, but **constipation** commonly persists, so offer a regular bowel regimen (<a href="?chapter=68#p1060">p1060</a> for the bowel regimen; the course of nausea and constipation is from NICE CG140, not from Hazzard). *Asked June 2022, 2020.*
+
+- By Hazzard's account of the 2016 CDC guideline, weigh benefits and risks carefully above **50 MME/day** and avoid doses above **90 MME/day** (<a href="?chapter=68#p1060">p1060</a>).
+
+- Current practice (not the book): CDC 2022 advises reassessment before increasing to **≥50 MME/day**, with closer follow-up and a naloxone offer at or above that level; thresholds are guideposts, and the outpatient recommendations exclude cancer pain, palliative care, end-of-life care and sickle cell disease.
+
+- Physical dependence means **abrupt cessation** of an opioid can produce withdrawal; pure agonists have no universal analgesic ceiling, but combination products carry their nonopioid ingredient's limit (<a href="?chapter=68#p1060">p1060</a>). *Asked June 2022, 2020.*
+
+- Everyone on opioids is at risk of opioid-induced hyperalgesia; the risk is increased with a **history of opioid use disorder**, in chronic pain patients receiving opioids, and with **high doses of potent opioids** (<a href="?chapter=68#p1061">p1061</a>). *Asked June 2025.*
+
+- In **opioid-induced hyperalgesia**, pain often worsens when the dose is raised (in tolerance it does not); management is to gradually reduce or eliminate the opioid, using nonopioid, buprenorphine or NMDA-antagonist therapy (<a href="?chapter=68#p1061">p1061</a>).
+
+**Adjuvant drugs**
+
 - Printed coanalgesic doses in <a href="?chapter=68#book-table-68-8">Table 68-8</a> are duloxetine **20 to 60 mg** once daily, amitriptyline **10 to 50 mg** at bedtime, gabapentin **100 mg** at bedtime up to **900 mg** three times daily as needed, and pregabalin **25 mg** at bedtime up to **75 mg** three times daily as needed (<a href="?chapter=68#p1063">p1063</a>).
 
+- When persistent low-back pain still limits activity after physical therapy and simple analgesia, **duloxetine** is a reasonable choice: it can address musculoskeletal or neuropathic pain and coexisting depression (<a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
+
+- The 2019 AGS Beers Criteria cited in Table 68-8 say to avoid both **SNRIs** and **tricyclic antidepressants** after falls or fractures, and flag tricyclics additionally for strong anticholinergic burden (<a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
+
+- An anticholinergic cluster (constipation, dry mouth, blurred vision, tachycardia, urinary retention, worsening cognition) points to **amitriptyline**, even at analgesic doses; gabapentin more often causes somnolence, dizziness or disorientation (<a href="?chapter=68#p1064">p1064</a>). *Asked June 2025.*
+
+- In Table 68-8, renal impairment is a contraindication to **gabapentinoids** (gabapentin, pregabalin), which should also be avoided with concurrent opioid use (<a href="?chapter=68#p1063">p1063</a>). *Asked 2020.*
+
+- Current practice (not the book): renal impairment is not a labeled contraindication for gabapentin or pregabalin; both need renal dose reduction, including at CrCl **<15 mL/min**, with supplemental doses after hemodialysis (US labels).
+
 - Carbamazepine is dosed at **200 to 400 mg** twice daily (maximum **1,200 mg** per day); because it risks hyponatremia, monitor serum sodium and drug levels (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>).
+
+- Current practice (not the book): **HLA-B&#42;15:02** is linked to SJS/TEN with carbamazepine or oxcarbazepine and is more frequent in several East, Southeast and South Asian populations; **HLA-A&#42;31:01** is linked to wider carbamazepine reactions across several ancestries (CPIC). Carbamazepine may lower warfarin exposure.
+
+- Current practice (not the book): the US carbamazepine prescribing information warns of increased neurotoxic effects when **lithium** is given with it (Tegretol, Drug Interactions).
+
+- When an oral drug is unsuitable, localized neuropathic pain can be treated with topical **lidocaine** or **capsaicin** cream (<a href="?chapter=68#p1064">p1064</a>). *Asked 2020.*
+
+**Procedures**
+
+- Vertebral compression fractures: an estimated **25%** of postmenopausal US women and **40% to 50%** of adults over **80**; a first fracture raises the risk of a second **5-fold**; vertebroplasty or kyphoplasty is contraindicated when height loss exceeds **66%** (<a href="?chapter=68#p1066">p1066</a>).
+
+- Current practice (not the book): sham-controlled studies have not shown reliable clinically important benefit from routine vertebroplasty for osteoporotic vertebral fractures; routine vertebral augmentation is not supported, and the ASBMR Task Force (2019) found no sham-controlled kyphoplasty trials.
+
+- For knee osteoarthritis, intra-articular depot corticosteroid (**40 to 80 mg**) beats placebo in the short term (**less than 3 months**); platelet-rich plasma showed promising results up to **12 months** in some knee studies (<a href="?chapter=68#p1067">p1067</a>).
+
+- Current practice (not the book): ACR strongly recommends against **PRP** and stem-cell injections for knee and hip osteoarthritis; its September 2026 OA guideline update conditionally recommends against intra-articular **hyaluronic acid** for knee, hip and hand OA.
+
+**Tested, outside the book**
+
+- Duloxetine: measure **blood pressure** before starting and periodically during treatment; Hazzard describes SNRI adverse effects, but this monitoring is specified by the prescribing information (Cymbalta prescribing information; not from Hazzard). *Asked June 2026.*
 
 ## Israeli context
 
