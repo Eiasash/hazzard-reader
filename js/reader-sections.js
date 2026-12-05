@@ -386,7 +386,7 @@ window.HazzardSections = (() => {
     function syncActive() {
       const params = new URLSearchParams(location.search);
       const inQuestions = params.get('view') === 'questions';
-      const inCram = !inQuestions && chapter === study && (location.hash === '#chapter-cram' || location.hash === '#study-key-numbers');
+      const inCram = !inQuestions && chapter === study && (params.get('focus') === 'revision' || location.hash === '#chapter-cram' || location.hash === '#study-key-numbers');
       const activeKey = inQuestions ? 'questions' : inCram ? 'cram' : (chapter === study ? 'study' : 'read');
       for (const el of bar.children) {
         if (el.dataset.sectionView === activeKey) el.setAttribute('aria-current', 'page');
@@ -416,7 +416,7 @@ window.HazzardSections = (() => {
     if (hasStudy) addLink('study', 'Summary', '?chapter=' + encodeURIComponent(study));
     if (hasRead) addLink('read', 'Book text', '?chapter=' + encodeURIComponent(base));
     if (hasQuestions) addLink('questions', 'Questions', '?chapter=' + encodeURIComponent(study) + '&view=questions');
-    if (hasCram) addLink('cram', 'Quick revision', '?chapter=' + encodeURIComponent(study) + '&panel=revision');
+    if (hasCram) addLink('cram', 'Quick revision', '?chapter=' + encodeURIComponent(study) + '&focus=revision');
     syncActive();
     return {bar, syncActive};
   }

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v418",
+      "date": "2026-12-05",
+      "changes": [
+        "Quick revision is now a view of the chapter Summary: what the exams asked, the key points and the memory aids, and nothing else. Press and drag highlights there like anywhere else; they are the same highlights as in the Summary and the Notebook. Memory aids can be highlighted. Chapters without a Key numbers list now show their Summary points in Quick revision (before, only the memory aids)"
+      ]
+    },
+    {
       "version": "v417",
       "date": "2026-12-05",
       "changes": [

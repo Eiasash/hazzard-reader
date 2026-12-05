@@ -195,7 +195,7 @@ window.HazzardCram = (() => {
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
     const launch=document.createElement('a');launch.className='chapter-revision-link';launch.dataset.readerMetadata='revision-link';
-    launch.href='?chapter='+encodeURIComponent(study)+'&panel=revision';launch.textContent='Quick revision';
+    launch.href='?chapter='+encodeURIComponent(study)+'&focus=revision';launch.textContent='Quick revision';
     if (title) title.after(launch,panel); else copy.prepend(launch,panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
