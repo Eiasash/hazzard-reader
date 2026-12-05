@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v407",
+      "date": "2026-12-05",
+      "changes": [
+        "Chapters with no official questions open on their practice questions; label and link-size fixes"
+      ]
+    },
+    {
       "version": "v406",
       "date": "2026-12-05",
       "changes": [

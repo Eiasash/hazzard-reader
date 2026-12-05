@@ -41,7 +41,7 @@ window.HazzardDrugs = (() => {
   }
   function locationLabel(p) {
     const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section;
-    return 'Ch '+String(p.chapter).replace(/s$/,'')+(p.kind==='study'?' Study':'')+' · p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
+    return 'Ch '+String(p.chapter).replace(/s$/,'')+(p.kind==='study'?' Summary':'')+' · p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
   }
 
   function artInfo(asset){
@@ -165,7 +165,7 @@ window.HazzardDrugs = (() => {
           destNav.append(btn);
         };
         if (chapterPassages.length) addJump('chapter', 'Book passages (' + chapterPassages.length + ')');
-        if (studyPassages.length) addJump('study', 'Study summaries (' + studyPassages.length + ')');
+        if (studyPassages.length) addJump('study', 'Chapter summaries (' + studyPassages.length + ')');
         if (entry.questions.length) addJump('questions', 'Questions (' + entry.questions.length + ')');
         body.append(destNav);
       }
@@ -198,7 +198,7 @@ window.HazzardDrugs = (() => {
         }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
         return row;
       }
-      for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Study summaries', studyPassages]]) {
+      for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Chapter summaries', studyPassages]]) {
         if (!passages.length) continue;
         const group = el('details', '', 'drug-links'), summary = el('summary', heading + ' · ' + passages.length);
         group.dataset.drugSection = type;

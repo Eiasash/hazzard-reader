@@ -293,7 +293,7 @@ window.HazzardFlashcards = (() => {
         studyURL.searchParams.set('chapter', card.chapter + 's');
         studyURL.hash = card.studyReference.anchor;
         context.href = studyURL.href;
-        context.textContent = 'Study reference · ' + card.studyReference.label;
+        context.textContent = 'Summary reference · ' + card.studyReference.label;
       } else context.removeAttribute('href');
       setRevealed(!!session.revealed);
       window.HazzardStudyPage?.decorateAbbreviations?.(article, card.chapter, {allowMetadata: true, wrapFirst: true});

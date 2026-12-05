@@ -233,7 +233,7 @@ window.HazzardCram = (() => {
       statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
     }
     const missedHTML = missedRes.status === 'fulfilled'
-      ? (missedRes.value.length ? '<p><a class="primary" href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + missedRes.value.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>')
+      ? (missedRes.value.length ? '<p><a class="primary" data-standalone-link href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + missedRes.value.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>')
       : '<p class="meta">The question record could not be read.</p>';
     const cards = rows ? rows.map(r => '<details class="cram-card" data-cram-chapter="' + esc(r.id) + '"><summary><span class="cram-head"><span>' + esc(r.id === 'law' ? r.title : r.id + ' · ' + r.title) + '</span><small class="cram-rank">' + esc(rankText(r)) + '</small></span></summary><div class="cram-chapter"></div></details>').join('') : '';
     body.innerHTML = section('Official questions you missed', missedHTML, 'missed') +
