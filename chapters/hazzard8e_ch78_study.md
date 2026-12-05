@@ -88,14 +88,22 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 **Management & drugs**
 - Smoking cessation and supervised walking are central. Typical exercise sessions last **30 minutes**, repeated three times weekly, walking as far beyond pain onset as safely tolerated (p1211).
+- A formal exercise program lengthened walking distance by roughly **50% to 200%** in the trials the chapter summarizes (p1211). *Asked May 2024.*
 - Antiplatelet therapy and statins address vascular risk. Hazzard describes improved walking distance with cilostazol and advises caution in heart failure (p1211).
 
   > Current practice (not the book): Cilostazol is contraindicated in heart failure of any severity. [ACC/AHA 2024, §5.7](https://doi.org/10.1016/j.jacc.2024.02.013).
+- The antiplatelet agents of the chapter's pharmacologic paragraph have been variably shown to improve ambulation in claudication, but their maximal gain in walking distance is **marginal** compared with exercise therapy (p1211). *Asked May 2024.*
 - Consider claudication intervention for lifestyle limitation after an exercise trial; progression to limb loss is not inevitable (p1209–1210).
+- **Short focal stenoses** respond very well to angioplasty and stenting; long-segment stenoses and occlusions are harder to treat, with reduced patency approaching 50% at 6 months, depending on the modality (p1212). *Asked December 2021.*
 
 **Carotid disease & aneurysm**
 - Carotid plaque can embolize and cause stroke; maximize antiplatelet, lipid and risk-factor management, including smoking cessation (p1212–1213).
+- A stenosis counts as symptomatic when focal neurologic symptoms (unilateral weakness, aphasia, amaurosis fugax, TIA or stroke) occur with obstruction of **50% or greater** in the corresponding carotid artery (p1212). *Asked June 2023.*
+- Low-grade carotid stenosis (**under 50%**) is generally managed medically in both symptomatic and asymptomatic patients (p1213). *Asked June 2023.*
+- Carotid intervention thresholds: symptomatic stenosis above **70%**, asymptomatic above **80%**, in centers with excellent outcomes and patients whose anticipated survival exceeds **5 years** (p1213). *Asked June 2023.*
+- Symptomatic **50% to 69%** stenosis: weigh risk against benefit carefully before intervening, and only in centers with excellent perioperative outcomes (p1213–1214). *Asked June 2023.*
 - The chapter generally favors endarterectomy over stenting in older patients; stenting has specific indications and is not routinely indicated for asymptomatic older patients (p1209–1210, p1214).
+- Accepted **30-day** stroke-and-death risk for a carotid procedure is less than **3%** in asymptomatic and less than **6%** in symptomatic patients (p1214). *Asked June 2023.*
 - Hazzard defines AAA (abdominal aortic aneurysm) as enlargement of vessel diameter by **more than 50%**, generally **over 3 cm in men** (p1214).
 
   > Current practice (not the book): Screening guidance commonly defines AAA as an aortic diameter of **3.0 cm or greater**. [USPSTF (US Preventive Services Task Force), 2019](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening).
@@ -104,6 +112,9 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 **Venous disease & exam traps**
 - Chronic venous insufficiency results from venous hypertension, usually incompetent valves; elevation and compression are the mainstays (p1216–1217).
+- Permanent hyperpigmentation at the malleolar level, a common finding in older adults, is **hemosiderin** deposited as red blood cells extravasate into the superficial tissues (p1216). *Asked June 2026 Basic.*
+- **Duplex ultrasonography** is the gold standard for initial evaluation of chronic venous insufficiency; it can show valvular dysfunction, vein size changes and venous reflux (p1217). *Asked June 2026 Basic.*
+- Reflux lasting **0.5 seconds** or longer within a superficial venous segment is considered significant (p1217). *Asked June 2026 Basic.*
 - AAA does not automatically prohibit aerobic activity: the chapter encourages activity and notes no growth-slowing benefit demonstrated for doxycycline or rupture-reduction benefit for β-blockade (p1215).
 
 ## Exam questions

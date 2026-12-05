@@ -98,6 +98,7 @@ Tested: [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
 **Nutrition & assessment**
 - Aging increases the fat-to-body-mass ratio; muscle preservation depends on both diet and activity. Obesity can coexist with serious protein undernutrition (p405–406).
 - Investigate weight loss of at least 5% of baseline over 6–12 months (pp406, 424); the chapter also cites at least 5% in three months or at least 10% over six months to three years (p422). Voluntary loss warrants attention in frail older adults.
+- In outpatients, **weight history and trajectory** are a more reliable initial screen than serum proteins; albumin can be **normal in early deterioration**, and a low value predicts poor outcomes without showing the cause (p423, p424). *Asked September 2024.*
 - Assess intake, physical findings, illness, medications, and social barriers. Albumin and prealbumin chiefly reflect inflammation and disease severity and are not stand-alone nutritional diagnoses (p406, p425).
 - Starvation-related losses may reverse with feeding; inflammatory cachexia includes muscle catabolism that refeeding may not reverse (p424).
 
@@ -113,6 +114,7 @@ Tested: [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
 - Enteral feeding is preferred when nutritional support is needed and the gut functions; prognosis and preferences remain essential (p406, p429).
 - Bowel obstruction, ischemia, major upper gastrointestinal bleeding, inadequate bowel surface, or intractable vomiting or diarrhea can preclude enteral feeding (p429).
 - Refeeding may shift potassium and phosphate intracellularly; monitor tolerance, daily weight, glucose and electrolytes until stable (p432).
+- After prolonged poor intake, serum **phosphate and potassium can fall** in the **first few days** of tube feeding, and **hyperglycemia** can accompany the carbohydrate load; high potassium from muscle breakdown is a different process (p432). *Asked June 2023, 2020.*
 
 **Drugs & exam traps**
 - Megestrol can cause thrombosis, fluid retention and increased mortality; observed weight gain is often fat rather than improved function (p428).

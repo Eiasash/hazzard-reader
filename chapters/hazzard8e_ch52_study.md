@@ -75,11 +75,14 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 
 **Risk factors**
 - Obesity is the strongest *modifiable* risk factor; reducing weight from obese to normal is *estimated* to cut knee osteoarthritis incidence by **21%** in men and **33%** in women (p780).
+- Obesity is also associated with a higher risk of **hand and foot OA**; the data linking obesity to hip OA are less consistent (p780). *Asked 2020.*
 - Genetics: **90** genome-wide significant OA risk loci reported in the studies available to the chapter; COL2A1 (type II collagen) is among the implicated genes (p780).
 - **Table 52-1 — Secondary causes of OA** include anatomical abnormalities, metabolic and endocrine disorders (diabetes mellitus, hemochromatosis, acromegaly, hyperparathyroidism, ochronosis), crystal deposition disease (gout, pseudogout), inflammatory arthritis, trauma, and other causes (avascular necrosis, neuropathic Charcot joints) (p780).
 
 **Diagnosis**
 - OA is diagnosed *clinically*; radiographs are not required to make the diagnosis (p782).
+- Radiographic features of OA: **joint space narrowing, osteophytes**, subchondral sclerosis, subchondral cysts and/or altered bone contours (p782). *Asked September 2024.*
+- Knee OA film: medial **tibiofemoral and/or patellofemoral joint space narrowing** with osteophyte formation; lateral narrowing may be seen but is less common (p782). *Asked September 2024.*
 - American College of Rheumatology classification criteria—used for research classification rather than required for diagnosis—include age **older than 50** years, **less than 30 minutes** of morning stiffness, crepitus, bony enlargement or tenderness, normal inflammatory laboratory results, and radiographic osteophytes (p781).
 - A synovial fluid white blood cell count of **less than 2,000 cells/mm³** is consistent with osteoarthritis, whereas **greater than 2,000 cells/mm³** suggests inflammatory or infectious arthritis (p783).
 - OA-related lumbar spinal stenosis: symptoms relieved by *forward* bending (walking uphill, leaning on a shopping cart), worsened by *backward* bending (p782).
@@ -87,22 +90,30 @@ Like other narcotic agents, tramadol can cause nausea, dizziness, somnolence, vo
 **Nonpharmacologic management**
 - A physical therapy regimen combining strengthening and neuromuscular training improves symptoms in **two-thirds** of patients with advanced knee osteoarthritis (p784).
 - Hold a cane in the hand **opposite** the affected hip or knee, fitted to the level of the greater trochanter, targeting approximately **15° to 20°** of elbow flexion when walking (p787).
+- A **tibiofemoral knee brace** (at times a patellofemoral brace) can reduce pain and improve stability and walking in knee OA with varus or valgus instability, leading to a lower risk of falling (p786). *Asked June 2022.*
 - A realistic initial weight-loss target is **more than 5%** body-weight loss achieved within a **20-week** period (p786).
+- In the recommended-therapies figure, weight loss (for people with excess weight) and tai chi belong to **knee and hip** OA (p785). *Asked June 2025.*
 - Heat and cold (cryotherapy): each limited to **20-minute** intervals (p787).
+- Heat or cold applies to the **hand** as well as the knee and hip: the chapter says all patients with hand, knee and hip OA should be taught to use thermal agents, though benefits may be temporary (p787). *Asked June 2025.*
+- In Figure 52-5, **TENS** is recommended against for knee and hip OA and carries no positive recommendation for hand OA (p786). *Asked June 2025.*
 
 **Pharmacologic management**
 - Topical NSAIDs are first-line therapy *before* oral NSAIDs for hand, knee, and foot osteoarthritis, but are not recommended for hip osteoarthritis because joint depth precludes efficacy (p787).
 - Topical capsaicin: **0.03%** is better tolerated than **0.08%**; no demonstrated benefit in hip OA (p787).
+- Oral NSAIDs: adding a **proton-pump inhibitor** to a nonselective agent lowers upper gastrointestinal risk, and COX-2 selectivity also reduces some gastrointestinal toxicity; neither prevents renal injury, hypertension or fluid retention (p787–788; Chapter 76, p1173). *Asked May 2024.*
+- NSAID cardiovascular events (myocardial infarction, stroke) are a particular concern with **diclofenac** in patients with cardiovascular disease; COX-2 selective agents may also increase myocardial infarct and stroke risk, so prescribe them with caution in patients with cardiovascular risk factors (p788). *Asked May 2024.*
 
 - Avoid systemic NSAIDs in **CKD stage IV or V** (estimated glomerular filtration rate **less than 30 cc/min**) (p788).
 
 > Current practice (not the book): Avoid chronic oral nonselective NSAIDs in older adults unless alternatives have failed and gastroprotection is feasible. Avoid NSAIDs with creatinine clearance (CrCl) <30 mL/min and in symptomatic heart failure. Gastroprotection reduces gastrointestinal risk but does not prevent renal injury or fluid retention. [AGS Beers Criteria, Tables 2, 3 and 6, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 - ACR/AF and OARSI recommend **against** glucosamine or chondroitin sulfate for knee or hip osteoarthritis (p788). Bisphosphonates showed no efficacy for pain or function, and tumor necrosis factor (TNF) inhibitors and interleukin-1 (IL-1) receptor antagonists were not efficacious for erosive osteoarthritis and are not recommended (p788); the ACR/AF figure lists all three as strongly recommended against (Figure 52-5, p786).
+- Tramadol harms listed by the chapter: nausea, dizziness, somnolence, vomiting and **increased mortality risk**, plus physical dependence with long-term use; respiratory depression and constipation are considered less of a problem (p788). *Asked September 2024.*
 - Intra-articular glucocorticoids may relieve pain for up to **2 months**. Hazzard discourages more than **three injections in six months** (p789).
   > Current practice (not the book): repeat injections are individualized. EULAR (European League Against Rheumatism) describes a customary limit of **3–4 per joint per year**, while acknowledging limited evidence for a precise safe frequency (EULAR intra-articular therapy recommendations, 2021).
 
 **Surgery & prevention**
 - High tibial osteotomy has an **approximately 25%** failure rate at **10 years** (p789).
+- Arthroscopic debridement and joint lavage: most studies show it is **no better than placebo** for symptomatic relief in knee OA, and the OARSI guidelines do not recommend it (p789). *Asked May 2024.*
 - After total joint replacement, **20% to 30%** of patients are not satisfied; maximal improvement is usually seen within **3 to 6 months** and plateaus by **9 to 12 months**, and implants typically last **15 years or more** (p789).
 - For first carpometacarpal (CMC, thumb-base) osteoarthritis after failed conservative care, **trapeziectomy** is the surgical procedure of choice (p790).
 - For prevention, the Physical Activity Guidelines for Americans recommend **at least 150 minutes** of moderate-intensity or **at least 75 minutes** of vigorous-intensity aerobic activity per week (p790).
