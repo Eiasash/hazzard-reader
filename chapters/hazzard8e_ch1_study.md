@@ -120,11 +120,49 @@ The ethical question is not merely how long life could be prolonged. Consider wh
 
 ## Key numbers
 
+**Aging and dietary restriction**
+
+- Aging predisposes to **multiple diseases** and loss of homeostasis, so postponing one illness is not the same as slowing aging (<a href="?chapter=1#p3">p3</a>-<a href="?chapter=1#p4">4</a>).
+
 - Rodents fed **30–40% less** typically live up to **40% longer**; benefits depend on diet composition, timing and model (<a href="?chapter=1#p5">p5</a>).
+
+- In restricted rodents, changes in renewing tissues, nondividing neurons and extracellular tissues were **delayed together**; that breadth, more than longer survival alone, points to a shared aging process (<a href="?chapter=1#p4">p4</a>).
+
+- In animal studies the longest lifespan commonly came with a diet relatively **low in protein** compared with the other macronutrients; macronutrient balance, not total calories alone, explained the result (<a href="?chapter=1#p6">p6</a>). *Asked June 2022.*
+
+- Rats fed a diet containing much reduced levels of the essential amino acid methionine live **40%** longer than rats on a standard diet; they are not calorically restricted and eat more calories per gram of lean body mass (<a href="?chapter=1#p6">p6</a>-<a href="?chapter=1#p7">7</a>).
+
+- **Rhesus monkeys**: reduced intake delayed indices of aging and age-related disease, but the studies disagreed on whether lifespan increased; the control diet is one proposed explanation (<a href="?chapter=1#p6">p6</a>).
+
+- **Humans**: dietary restriction has improved blood pressure and lipids, but whether restriction without malnutrition prolongs human life is **unknown** (<a href="?chapter=1#p6">p6</a>).
+
+**Signaling and cell mechanisms**
+
+- Nutrient sensing: insulin and IGF signaling act on **FoxO** transcription factors and **TOR** regulates protein translation; rapamycin, which inhibits TOR, can extend survival in experimental animals (<a href="?chapter=1#p8">p8</a>).
+
+- **Snell dwarf mice** are about one-third the size of normal littermates, live about **40%** longer in the comparison shown, and have less severe kidney pathology late in life (<a href="?chapter=1#p9">p9</a>).
+
+- **Antioxidants** given to mice or people do not extend lifespan and may in some circumstances increase mortality; most mouse strains with increased ROS defenses do not live longer, except with mitochondrial **catalase** overexpression (<a href="?chapter=1#p12">p12</a>-<a href="?chapter=1#p13">13</a>).
+
+- A **senescent cell** stops dividing but can persist and secrete cytokines and enzymes; telomere shortening can limit repeated division. Neither alone explains aging in tissues with few dividing cells (<a href="?chapter=1#p13">p13</a>).
+
+**Drugs tested in mice**
+
+- **Rapamycin** extended mouse lifespan in both sexes, by as much as **26%** at the highest dose discussed (<a href="?chapter=1#p17">p17</a>).
+
+- Male-weighted mouse results: acarbose lengthened male lifespan by **22%** (smaller effect in females); canagliflozin (**14%**, median) and 17-alpha-estradiol (**19%**) helped males only (<a href="?chapter=1#p17">p17</a>).
+
+**Human genetics and translation**
 
 - Genetic factors account for about **15–20%** of human lifespan variation; disease susceptibility and longevity are difficult to separate (<a href="?chapter=1#p17">p17</a>-<a href="?chapter=1#p19">19</a>).
 
-- Rats fed a diet containing much reduced levels of the essential amino acid methionine live **40%** longer than rats on a standard diet; they are not calorically restricted and eat more calories per gram of lean body mass (<a href="?chapter=1#p6">p6</a>-<a href="?chapter=1#p7">7</a>).
+- Candidate-gene studies found variants near **FOXO3A, APOE and SIRT3** more often in long-lived people; enrichment does not prove causation or predict an individual lifespan (<a href="?chapter=1#p19">p19</a>). *Asked June 2022.*
+
+- In the genome-wide screens, only the **APOE** association appeared in multiple studies (<a href="?chapter=1#p19">p19</a>).
+
+- **Werner** and **Hutchinson–Gilford** syndromes reproduce selected features of aging but differ substantially from normal aging, so they are incomplete models of it (<a href="?chapter=1#p20">p20</a>).
+
+- No evidence that marketed supplements such as **melatonin, DHEA or resveratrol** retard human aging; the research aim is longer healthy life, not prolonged disability (<a href="?chapter=1#p21">p21</a>-<a href="?chapter=1#p22">22</a>).
 
 ## Israeli context
 

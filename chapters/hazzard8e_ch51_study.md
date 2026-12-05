@@ -164,25 +164,85 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 
 ## Key numbers
 
+**Definition and burden**
+
+- Osteoporosis is defined as a T-score of **−2.5 or lower**, and severe osteoporosis as a T-score of **−2.5 or lower plus a fragility fracture** (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#p760">p760</a>).
+
+- Judge an older adult's DXA by the **T-score**, not the age-matched Z-score: a lumbar (L2–L4) T-score of **−3.5** is already beyond the −2.5 cut-off (<a href="?chapter=51#p760">p760</a>). *Asked 2020.*
+
+- A woman's fracture risk approximately **doubles** for each standard deviation below peak bone mass (**1 T-score unit**) (<a href="?chapter=51#p759">p759</a>).
+
+- After a hip fracture, older adults have **20% to 25%** mortality within the year and about **50%** of women do not fully regain prior function; men are at higher risk of dying than women (<a href="?chapter=51#p760">p760</a>).
+
+**Fracture risk and secondary causes**
+
 - In the Study of Osteoporotic Fractures (SOF) cohort, **54%** of women who sustained a hip fracture had a baseline hip T-score *better* than **−2.5**, illustrating that BMD alone under-captures risk and age matters more (<a href="?chapter=51#p771">p771</a>).
+
+- **Age** is the most critical contributor to fracture risk; other important factors are a prior adult fracture, fracture in a first-degree relative, weight under **57.6 kg**, current smoking and corticosteroids for more than **3 months** (<a href="?chapter=51#p769">p769</a>).
+
+- A prior recent fracture is a **robust predictor** of another fracture, and the added risk is similar in men and women (<a href="?chapter=51#p769">p769</a>). *Asked June 2022.*
+
+- **FRAX** leaves out falls, so it can underestimate risk in frequent fallers; the **Garvan** tool counts previous falls and gives risk at 5 and 10 years (<a href="?chapter=51#p770">p770</a>).
+
+- **Hyperthyroidism** is a secondary cause of osteoporosis: excess thyroid hormone accelerates bone remodeling, and its work-up is TSH and thyroxine (<a href="?chapter=51#p769">p769</a>). *Asked June 2025.*
+
+- With glucocorticoids, bone loss typically begins in the first **6 months**, usually at doses of **7.5 mg/day or higher** for longer than **3 months** (<a href="?chapter=51#p769">p769</a>).
+
+- Current practice (not the book): ACR recommends fracture-risk assessment in adults on prednisone-equivalent **≥2.5 mg/day for >3 months**. ESE/Endocrine Society 2024 separates oral stress dosing in minor illness from parenteral cover when vomiting or hemodynamic instability is present.
+
+**Treatment threshold and supplements**
+
+- A fragility fracture of the **wrist, vertebra or hip** should trigger drug therapy and does not require BMD testing; the overall risk of a repeat fracture within the first year is **20%** (<a href="?chapter=51#p768">p768</a>). *Asked June 2023.*
+
+- Current practice (not the book): BHOF recommends treatment after a hip or vertebral fracture regardless of BMD; after a distal forearm fracture, treat when bone mass is low and individualize when BMD is normal (BHOF Clinician’s Guide).
+
+- When osteoporosis needs drug treatment, **calcium and vitamin D alone** are not recommended; the pivotal drug trials all gave them together with the drug (<a href="?chapter=51#p772">p772</a>). *Asked June 2023, 2020.*
+
+- Intake targets in the book: elemental calcium **1,200 to 1,500 mg/day** for postmenopausal women and men older than **65**, with vitamin D **at least 800 IU/day** (<a href="?chapter=51#p772">p772</a>).
 
 - High-dose vitamin D **bolus** regimens (**500,000 IU per year** or **60,000 IU per month**) **increase fall risk** and should be avoided (<a href="?chapter=51#p773">p773</a>).
 
 > **Current practice: Vitamin D for prevention in otherwise healthy adults.** For generally healthy adults aged 75 or older, the Endocrine Society suggests empiric supplementation, preferably with daily lower doses. Routine 25(OH)D testing is discouraged without an indication such as hypocalcemia. This prevention guidance addresses people without an established indication for testing or treatment. [Endocrine Society, recommendations 6–7, 2024](https://doi.org/10.1210/clinem/dgae290).
 
-- Osteoporosis is defined as a T-score of **−2.5 or lower**, and severe osteoporosis as a T-score of **−2.5 or lower plus a fragility fracture** (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#p760">p760</a>).
+- Current practice (not the book): For generally healthy adults aged 75 or older, the Endocrine Society (2024) suggests empiric vitamin D supplementation, preferably with daily lower doses; routine 25(OH)D testing is discouraged without an indication such as hypocalcemia.
+
+- **Estrogen** is not recommended for osteoporosis in older patients, particularly those at least **5 to 10 years** postmenopausal, because better alternatives exist (<a href="?chapter=51#p773">p773</a>).
+
+**Drug treatment**
+
+- In the studies summarized, weekly oral **alendronate 70 mg** lowered hip and vertebral fracture risk by about **50%** over **3 years** (<a href="?chapter=51#p774">p774</a>). *Asked 2020.*
 
 - **Alendronate 70 mg orally weekly** is contraindicated when **eGFR is below 35 mL/min** (<a href="?chapter=51#book-table-51-5">Table 51-5</a>, <a href="?chapter=51#p774">p774</a>).
 
-- A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
-
-- Subcutaneous **teriparatide 20 mcg daily** is indicated for a T-score worse than **−3.5**, a prevalent fracture with a T-score worse than **−2.5**, or ongoing fracture or BMD loss after **2 years** of bisphosphonate therapy; limit duration to **2 years** and do not combine with a bisphosphonate (<a href="?chapter=51#p776">p776</a>).
+- **Zoledronic acid 5 mg IV yearly** for three years cut vertebral fractures by **70%**, nonvertebral by **25%** and hip by **41%** in the postmenopausal osteoporosis trial (<a href="?chapter=51#p775">p775</a>).
 
 - Subcutaneous **denosumab 60 mg every 6 months** (<a href="?chapter=51#book-table-51-5">Table 51-5</a>, <a href="?chapter=51#p774">p774</a>) loses its antifracture effect to pretreatment levels **12 months** after stopping (<a href="?chapter=51#p776">p776</a>).
 
-- With glucocorticoids, bone loss typically begins in the first **6 months**, usually at doses of **7.5 mg/day or higher** for longer than **3 months** (<a href="?chapter=51#p769">p769</a>).
+- Missed **denosumab** injections can be followed by new vertebral compression fractures: unlike bisphosphonates it is not incorporated into bone, so its effect diminishes when treatment is ceased. Give injections on time or transition to another antiresorptive (<a href="?chapter=51#p776">p776</a>). *Asked June 2026.*
+
+- Current practice (not the book): Plan a follow-on antiresorptive before stopping or delaying denosumab. FDA boxed warning (2024): severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30), especially dialysis; correct hypocalcemia first, then monitor calcium weekly for the first month and monthly thereafter.
+
+- For **very high fracture risk** or multiple fractures, consider an anabolic (teriparatide or abaloparatide) as the first drug (<a href="?chapter=51#p777">p777</a>); after teriparatide an antiresorptive is imperative to hold the BMD gains (<a href="?chapter=51#p776">p776</a>).
+
+- Subcutaneous **teriparatide 20 mcg daily** is indicated for a T-score worse than **−3.5**, a prevalent fracture with a T-score worse than **−2.5**, or ongoing fracture or BMD loss after **2 years** of bisphosphonate therapy; limit duration to **2 years** and do not combine with a bisphosphonate (<a href="?chapter=51#p776">p776</a>).
+
+- The **2-year** limit on teriparatide comes from concerns about **osteosarcoma** in animal studies (<a href="?chapter=51#p776">p776</a>). *Asked May 2024.*
+
+- Current practice (not the book): Teriparatide's osteosarcoma boxed warning was removed in 2020 (label update), though the precaution remains; treatment beyond two years is permitted only if high fracture risk persists or returns. Avoid with open epiphyses, Paget disease, bone metastases or prior skeletal malignancy.
+
+- **Romosozumab** stops at **12 months**: Hazzard cites excess cardiovascular events in one phase 3 trial and a possible oncogenesis concern carried over from teriparatide in rodents (<a href="?chapter=51#p777">p777</a>).
+
+- In long-term care, bisphosphonates are the **first-line choice** (intravenous dosing is likely to achieve better adherence); denosumab appears to offer equal protection, and anabolic agents are not first-line (<a href="?chapter=51#p778">p778</a>).
+
+**Long-term therapy: holidays and harms**
+
+- A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
 
 - Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>).
+
+- Current practice (not the book): Bisphosphonate prescribing information (alendronate) notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture.
+
+- **Jaw osteonecrosis** is rare at osteoporosis doses and is a recognized complication of **denosumab** as well as bisphosphonates; suspect it when exposed jaw bone has failed to heal for eight weeks, especially after an extraction (<a href="?chapter=51#p777">p777</a>). *Asked June 2022.*
 
 ## Israeli context
 

@@ -106,6 +106,82 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 > Current practice (not the book): For COVID-19 vaccination, ACR guidance timing varies by drug and disease activity. The panel did not reach consensus on holding TNF inhibitors or other cytokine inhibitors. Coordinate rituximab timing separately; a class-wide pause is inappropriate. [ACR COVID-19 vaccination guidance, version 5, 2023](https://pubmed.ncbi.nlm.nih.gov/36345691/).
 
+## Key numbers
+
+**RA classification and serology**
+
+- The 2010 ACR/EULAR criteria (Table 101-1) add points for joint involvement, serology, acute-phase reactants and symptom duration; the book's table prints a **score above 6** as definite RA (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+
+- Current practice (not the book): the original 2010 ACR/EULAR criteria require a score of ≥6/10, so a score of exactly 6 qualifies (Aletaha et al., Arthritis Rheum 2010, Table 3).
+
+- The criteria apply only to a patient with at least **1 joint** of definite clinical synovitis that another disease does not better explain (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+
+- Joint points: 1 to 3 small joints score **2**, 4 to 10 small joints **3**, and more than 10 joints (at least 1 small) **5**; 1 large joint scores 0 (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+
+- Other points: high-positive RF or ACPA scores **3** (low-positive 2), abnormal CRP or ESR adds **1**, and symptoms lasting **6 weeks or longer** add 1 (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+
+- **Anti-CCP** is as sensitive as IgM rheumatoid factor (**70% to 78%**) but more specific (**88% to 96%**), and unlike RF its incidence does not appear to rise with normal aging (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+
+**Late-onset RA pattern**
+
+- Women get RA **2 to 3 times** more often than men overall, but late-onset RA (LORA) has a roughly **equal male-to-female ratio** (<a href="?chapter=101#p1608">p1608</a>, <a href="?chapter=101#p1610">p1610</a>).
+
+- LORA typically starts acutely in **2 to 6** large, proximal joints with weight loss, sicca symptoms and a high ESR; **rheumatoid nodules are absent** and rheumatoid factor is frequently negative (<a href="?chapter=101#p1610">p1610</a>). *Asked June 2023 Basic.*
+
+- As in younger patients, **RF-seropositive** LORA runs a more severe course, with more bony erosions on x-ray, worse functional outcome and increased mortality (<a href="?chapter=101#p1610">p1610</a>). *Asked May 2024.*
+
+- **RS3PE**, a symmetric synovitis with pitting edema seen mainly in older men (**2–3:1**), is generally negative for RF and ANA and responds to **low-dose prednisone** (<a href="?chapter=101#p1610">p1610</a>, <a href="?chapter=101#p1611">p1611</a>).
+
+**RA evaluation and DMARDs**
+
+- Before intubating an older patient with **more than 10 years** of RA, consider cervical spine disease and **atlantoaxial instability** (<a href="?chapter=101#p1612">p1612</a>).
+
+- For DMARD-naive RA with moderate-to-high activity, the 2021 ACR guideline strongly recommends **methotrexate monotherapy**, started **without short- or long-term glucocorticoids**; methotrexate is given with daily folic acid (<a href="?chapter=101#p1614">p1614</a>, <a href="?chapter=101#p1616">p1616</a>).
+
+- When maximally tolerated methotrexate does not reach target, the guideline prefers adding a **biologic or targeted synthetic DMARD** rather than triple conventional synthetic DMARD therapy (<a href="?chapter=101#p1616">p1616</a>).
+
+- Current practice (not the book): US labeling reserves tofacitinib, baricitinib and upadacitinib for inadequate response or intolerance to at least one TNF blocker; boxed warnings address major cardiovascular events, cancer, thrombosis and death (FDA JAK-inhibitor safety communication, 2021).
+
+- Hydroxychloroquine: **5 mg/kg**, with **annual** eye screening (preferably by OCT); avoid it in macular degeneration or inoperable dense cataracts (<a href="?chapter=101#p1614">p1614</a>).
+
+- Current practice (not the book): use actual body weight for the hydroxychloroquine dose and generally stay at or below 5 mg/kg/day; baseline and later retinal screening depend on duration, kidney function and other toxicity risks (AAO hydroxychloroquine retinopathy recommendations, 2025 revision).
+
+**Biologics, steroids and vaccines**
+
+- Before starting anticytokine (anti-TNF) therapy, **screen for latent tuberculosis**: tuberculin skin test or interferon-gamma release assay, plus a chest radiograph (<a href="?chapter=101#p1617">p1617</a>). *Asked May 2024.*
+
+- In RA patients **older than 75 years**, the book reports **20%, 32% and 47%** increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day and above 10 mg/day, against 13% without glucocorticoids (<a href="?chapter=101#p1618">p1618</a>).
+
+- Current practice (not the book): in the source cohort 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted hazard ratios versus no glucocorticoid are 1.31, 1.74 and 2.23 (George et al., Ann Intern Med 2020, Table 3).
+
+- Give influenza and pneumococcal vaccines as in the general population; stopping **methotrexate for 2 weeks** after influenza vaccination may improve the vaccine response without a significant increase in RA activity (<a href="?chapter=101#p1619">p1619</a>). *Asked September 2024.*
+
+- Live vaccines are currently recommended against during biologic therapy; after rituximab within the prior **24 weeks**, give passive tetanus immunoglobulin rather than tetanus toxoid when indicated (<a href="?chapter=101#p1619">p1619</a>).
+
+- COVID-19 vaccine timing (Table 101-11): vaccinate **2 to 4 weeks before** the next rituximab dose; the Task Force reached **no consensus** on interrupting TNF or interleukin inhibitors around vaccination (<a href="?chapter=101#p1628">p1628</a>).
+
+- Current practice (not the book): for COVID-19 vaccination, ACR guidance timing varies by drug and disease activity; the panel reached no consensus on holding TNF or other cytokine inhibitors, and rituximab timing is coordinated separately (ACR COVID-19 vaccination guidance, version 5, 2023).
+
+**Late-onset and drug-induced lupus**
+
+- **Late-onset lupus** means symptom onset after **age 55**; it accounts for approximately **10%** of all lupus cases (<a href="?chapter=101#p1619">p1619</a>).
+
+- ANA at **1:80 or higher** is the entry criterion of the 2019 EULAR/ACR criteria, but low-titer ANA may be present in up to **one-third** of older adults, which lowers specificity (<a href="?chapter=101#p1620">p1620</a>).
+
+- Compared with younger-onset patients, those with late-onset lupus may be more prone to **cytopenias**, serositis and interstitial pneumonitis (<a href="?chapter=101#p1621">p1621</a>). *Asked June 2023.*
+
+- Drug-induced lupus: **one-third** of patients on procainamide for more than 1 year develop symptoms; with hydralazine fewer than **20%** do, with risk highest above **200 mg/day** or a **100 g** cumulative dose (<a href="?chapter=101#p1625">p1625</a>).
+
+**Sjögren syndrome**
+
+- Objective Sjögren tests: Schirmer is positive with less than **5 mm** of wetting in 5 minutes; minor salivary gland biopsy with more than **1 focus** (at least 50 lymphocytes) per 4 mm² (<a href="?chapter=101#p1622">p1622</a>).
+
+- Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use Schirmer ≤5 mm/5 min and a focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017).
+
+- Sjögren dry eye: artificial tears are the mainstay (preservative-free for long-term use), with topical low-dose cyclosporine and punctal occlusion as options; **anti-TNFs are not recommended** for sicca symptoms in primary Sjögren syndrome (<a href="?chapter=101#p1623">p1623</a>). *Asked June 2026.*
+
+- Patients with Sjögren syndrome are **44 times** more likely than matched controls to develop lymphoma, almost exclusively B-cell lymphoma (<a href="?chapter=101#p1626">p1626</a>).
+
 ## Recall
 
 **1. What are the sensitivity and specificity of anti-CCP antibodies for RA?**

@@ -66,6 +66,74 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 - DISH requires no therapy; osteoporotic sacral insufficiency fracture pain resolves in **4 to 6 weeks** with analgesics alongside antiresorptive therapy for secondary fracture prevention; and spontaneous sciatica usually improves without therapy, reserving surgery for symptoms persisting despite conservative trials (pp1639–1640).
 - Risk factors for disabling back pain include female sex, multiple comorbidities (including arthritis), depressive symptoms, poor grip strength (a marker of global weakness), hip weakness, and obesity (p1640). Building a strong therapeutic alliance rests on **5** core elements: setting realistic expectations, physician availability during flares, mutual tenacity and commitment, mutual respect, and reciprocal warmth (pp1640–1641).
 
+## Key numbers
+
+**Definition and epidemiology**
+
+- Back pain prevalence in older adults ranges from **27% to 86%** depending on population and criteria; an Israeli cohort found it in **44%** of 70-year-olds and **58%** of 77-year-olds (<a href="?chapter=102#p1629">p1629</a>).
+
+- Back pain is **acute** under 4 weeks, **subacute** from 4 to 12 weeks and **chronic** beyond 3 months (more than 6 months under some definitions), though typically recurrent and episodic rather than constant (<a href="?chapter=102#p1630">p1630</a>).
+
+**Causes of back pain**
+
+- **Tumor** pain is typically gradual, progressive and nonpositional, **worse at night**, lasts more than 4 weeks and comes with systemic or constitutional symptoms (<a href="?chapter=102#p1630">p1630</a>). *Asked June 2023 Basic.*
+
+- Spinal osteomyelitis or discitis can mimic mechanical disc disease, and **fever can be absent** in older adults; once it is found, MRI the **entire neural axis** to rule out noncontiguous infection (<a href="?chapter=102#p1631">p1631</a>).
+
+- **Vertebral compression fracture** is the most common osteoporotic fracture type, yet only approximately **30% to 40%** are symptomatic (<a href="?chapter=102#p1631">p1631</a>).
+
+- Vertebral compression fracture pain typically resolves in **4 to 6 weeks**, and studies suggest **more than 20%** of patients sustain another fracture within 5 years (<a href="?chapter=102#p1631">p1631</a>).
+
+- Neurologic deficits are rare in uncomplicated osteoporotic vertebral fractures; new dermatomal sensory loss, focal weakness or clonus with abrupt back pain may suggest **retropulsed bone fragments**: urgent MRI or CT and urgent spine-surgeon consultation (<a href="?chapter=102#p1635">p1635</a>).
+
+- **Osteoporotic sacral insufficiency fracture** usually affects older women, with marked tenderness on direct sacral pressure; approximately **50%** have a preceding fall, and pain usually resolves spontaneously in 4 to 6 weeks (<a href="?chapter=102#p1631">p1631</a>).
+
+- Herniation of the nucleus pulposus becomes less common **beyond age 55**, because the nucleus loses water content (<a href="?chapter=102#p1633">p1633</a>).
+
+- **DISH** is flowing calcification along **at least 4 contiguous vertebral bodies** with preserved disc height and no apophyseal joint ankylosis; it requires no therapy (<a href="?chapter=102#p1633">p1633</a>).
+
+**Lumbar spinal stenosis**
+
+- Congenital lumbar stenosis (shortened pedicles) presents in the **30s to 50s**; acquired stenosis is more common and typically presents at **50 years or older** (<a href="?chapter=102#p1632">p1632</a>).
+
+- Stenosis is most common at **L4–L5**, then L3–L4 and L5–S1; lateral recess stenosis at L4–L5 most often compresses the **L5 nerve root** (<a href="?chapter=102#p1632">p1632</a>).
+
+- **Neurogenic claudication**: leg heaviness, numbness, cramping and burning, infrequently weakness; both legs are typically involved and symptoms rarely follow a dermatomal distribution (<a href="?chapter=102#p1632">p1632</a>). *Asked June 2023.*
+
+- Stenosis symptoms worsen with **lumbar extension** (standing, walking, walking downhill, prone lying) and ease with **lumbar flexion**: sitting, bending forward, or leaning on a walker or grocery cart (the shopping cart sign) (<a href="?chapter=102#p1632">p1632</a>). *Asked June 2026, June 2025.*
+
+- Bicycle versus treadmill: neurogenic claudication is **worse on the treadmill and relieved on the bicycle**, because spinal flexion increases canal diameter; vascular claudication is bad on both (<a href="?chapter=102#p1636">p1636</a>).
+
+- **MRI** is the standard imaging modality for lumbar stenosis; CT is a poor modality for soft tissue, and CT myelography can help with lumbar deformity or when MRI is not tolerated (<a href="?chapter=102#p1636">p1636</a>).
+
+**History, red flags, imaging**
+
+- History clues: **insidious onset with a progressive, nonpositional course** suggests tumor, infection, nonspinal visceral pain, degenerative disc disease or **osteoarthritis**; abrupt onset suggests disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain (<a href="?chapter=102#p1634">p1634</a>). *Asked September 2024.*
+
+- American College of Radiology imaging red flags (Table 102-7) include age **older than 70 years**, recent significant trauma (milder trauma if older than 50 years), history of cancer, osteoporosis or prolonged glucocorticoid use, and intravenous drug use (<a href="?chapter=102#p1636">p1636</a>). *Asked September 2024.*
+
+- Further Table 102-7 red flags: unexplained weight loss or fever, immunosuppression (such as diabetes mellitus), progressive or disabling focal neurologic deficits, and symptom duration **longer than 6 weeks** (<a href="?chapter=102#p1636">p1636</a>). *Asked September 2024.*
+
+- Imaging alone discriminates poorly: among asymptomatic people **older than 60 years**, **36%** had a herniated nucleus pulposus, **21%** spinal stenosis and **93%** degenerative disc disease (<a href="?chapter=102#p1636">p1636</a>).
+
+**Treatment and outcomes**
+
+- Acute vertebral compression fracture: activity modification and analgesics, and consider a **2- to 4-week course of calcitonin** for extra acute analgesia; complete bed rest is not recommended and long-term bracing should be avoided (<a href="?chapter=102#p1638">p1638</a>).
+
+- Current practice (not the book): Assess renal, bleeding, cardiovascular and fall risks before analgesia for an older patient with a new vertebral fracture; the WHO chronic primary low-back-pain guideline (2023) discourages routine opioids for chronic primary pain and is not an acute fracture regimen.
+
+- Evidence for **vertebroplasty or kyphoplasty** is low quality; most experts reserve augmentation for persistent severe pain despite conservative therapy (<a href="?chapter=102#p1638">p1638</a>).
+
+- Current practice (not the book): Sham-controlled trials do not support routine vertebroplasty for osteoporotic compression fractures; evidence for kyphoplasty against sham is more limited. Reassess analgesia, function and the diagnosis when pain persists (ASBMR vertebral augmentation Task Force, 2019).
+
+- Lumbar stenosis starts with conservative therapy (physical therapy, analgesics, possibly epidural steroid injection), but a randomized trial in **400** older adults found minimal or no short-term benefit from epidural glucocorticoids plus lidocaine over lidocaine alone (<a href="?chapter=102#p1639">p1639</a>).
+
+- In SPORT, surgical decompression outperformed nonoperative care from **3 months** through 2 years, although **52%** of the nonoperative arm had crossed over to surgery by 8 years (<a href="?chapter=102#p1639">p1639</a>).
+
+- Current practice (not the book): The chapter gives SPORT participants' average age as the 40s [sic]; in the lumbar stenosis study mean baseline age was 65.5 years (randomized cohort) and 63.9 (observational cohort). Crossover complicates the long-term treatment comparison (Lurie et al., SPORT, 2015).
+
+- Lumbar decompressive surgery has complication rates of **1.8% to 18%**, including wound infection, durotomy, nerve root injury, epidural hematoma, implant failure and nonunion (<a href="?chapter=102#p1639">p1639</a>).
+
 ## Recall
 
 **1. What historical clue helps differentiate an osteoporotic sacral (insufficiency) fracture, and how often is there a preceding fall?**
