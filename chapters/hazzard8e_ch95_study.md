@@ -91,6 +91,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - Suspect MDS when a patient develops progressive macrocytic anemia or cytopenias; exclude reversible mimics and confirm the diagnosis with bone marrow biopsy and cytogenetics. (p. 1484)
 <a id="p1490"></a>
 - In chronic lymphocytic leukemia (CLL), peripheral-blood flow cytometry establishes the characteristic clonal B-cell population, and bone marrow studies are usually unnecessary for diagnosis. (p. 1490)
+- B-cell CLL accounts for over 95% of all CLL, and approximately 25% of these patients are identified through asymptomatic lymphocytosis found during evaluation for other medical problems (p1490).
 - Lymphoma requires tissue for classification; fine-needle aspiration is inadequate for subtype determination. (p. 1494)
 - Non-IgM MGUS requires a serum monoclonal protein **below 30 g/L**, bone marrow plasma cells **below 10%**, and no attributable end-organ damage; evaluate calcium, renal function, hemoglobin, and bone lesions. (p. 1503)
 
@@ -99,6 +100,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - MDS treatment is risk-adapted, with supportive care central for lower-risk or frail patients. Response to erythropoietin is more likely with lower-risk disease, a low transfusion burden, and a serum erythropoietin level **below 500 mU/mL**. (p. 1485)
 <a id="p1491"></a>
 - In CLL, leukocytosis alone does not require therapy; symptoms or progressive cytopenias, molecular risk, and patient fitness guide treatment. (p. 1491)
+- Therapy for B-cell CLL is not considered curative, so it is reserved for patients who are symptomatic or who progress to develop cytopenias (p1491).
 - MGUS is monitored, and smoldering myeloma warrants closer surveillance and assessment of whether its progression risk supports early treatment. (p. 1503)
 
 ### Drugs & cautions

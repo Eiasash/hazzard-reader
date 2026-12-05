@@ -14,6 +14,8 @@ A painful, shortened, and externally rotated leg is typical, although nondisplac
 
 Displaced femoral-neck fractures threaten the head's blood supply and are usually treated with arthroplasty; intertrochanteric fractures have better blood supply and generally heal with internal fixation. (<a href="?chapter=53#p794">p. 794</a>)
 
+Hazzard states that all of these repairs, arthroplasty as well as internal fixation (most commonly a hip plate and screw or an intramedullary hip screw), allow the patient to bear weight as tolerated after hip fracture repair (p794).
+
 **Total versus hemiarthroplasty.** Both replace the femoral head. A total replacement also resurfaces the socket. Hazzard says total replacement is thought to give **better long-term results and less pain for active patients** (<a href="?chapter=53#p794">p794</a>).
 
 > **Current practice: Hip arthroplasty choice and femoral stem fixation.** In the later HEALTH trial of previously ambulatory patients with displaced neck fractures, the average functional advantage at two years was clinically small. Secondary procedures occurred with similar frequency, and instability or dislocation was more common after total replacement. Consider the person's usual activity and preferences when discussing this trade-off. [HEALTH trial, 2019](https://doi.org/10.1056/NEJMoa1906190). Use a cemented femoral stem for arthroplasty after hip fracture. The choice between hemiarthroplasty and total arthroplasty depends separately on function, comorbidity and goals. [American Academy of Orthopaedic Surgeons (AAOS) hip fracture guideline, 2021](https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hipfxcpg.pdf).

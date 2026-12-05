@@ -33,11 +33,13 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 
 - An older adult can maintain a normal resting measurement but tolerate a smaller disturbance. With cold exposure, perception of cold, shivering intensity, heat production and vasoconstriction can all diminish. After a fall with prolonged immobility, impaired shivering explains failure to generate heat even in the absence of extreme outdoor temperatures (p581–583).
 - The direction of the hormonal response depends on the stimulus. Hyperosmolality can evoke a greater vasopressin response, whereas the response to volume depletion can be impaired. A smaller plasma volume, reduced thirst and limited renal concentration make a given water loss more consequential. Reduced free-water excretion can also predispose to hyponatremia when intake is excessive (p581, p586).
+- Renal responsiveness to arginine vasopressin (AVP, the antidiuretic hormone) may be impaired with aging (p586).
 - In a hypotensive patient with infection, poor intake and marked hypernatremia, compromised circulation is the immediate threat. Restore perfusion with isotonic saline before replacing the residual free-water deficit with more hypotonic fluid. Reassess sodium during correction because the appropriate fluid changes as intravascular volume recovers (p588).
 - Bladder filling may produce less warning and the detrusor may generate lower pressure. Outlet obstruction increases the chance of decompensation. In this setting an anticholinergic may precipitate retention even when its intended effect was relief of urgency (p581, p589–590).
 
 **Drugs & exam traps**
 - Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).
+- With aging, the renin response to the upright position is dampened and aldosterone levels tend to be lower (p588).
 - A blood urea nitrogen (BUN)-to-creatinine ratio above **20:1** may reflect low muscle mass rather than volume depletion, whereas low protein intake can mask the expected rise (p589).
 - Older adults may have reduced sensation of bladder filling (p589). Anticholinergic drugs may provoke cognitive change, constipation, dry mouth and urinary retention; disease and aging-related susceptibility both contribute (p590).
 
