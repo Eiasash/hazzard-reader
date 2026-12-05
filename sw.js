@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v405'; // Plain storage-full message; ch68 duplicate draft note removed.
+const CACHE_VERSION = 'v406'; // Study pages checked against the book for the most-asked chapters.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

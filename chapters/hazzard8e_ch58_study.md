@@ -6,7 +6,7 @@ An acute change in attention or arousal warrants a search for a precipitant. Est
 
 ## Definition, vulnerability and mechanisms
 
-Delirium involves widespread dysfunction of attention and arousal networks. Electroencephalography (EEG) often shows diffuse slowing of the normal cortical background, including alpha activity. Focal epileptiform spikes or temporal sharp waves raise a different question. Structural abnormalities can coexist, and perfusion imaging has sometimes shown lower cerebral blood flow, but no single focal lesion or perfusion defect identifies delirium. EEG helps when nonconvulsive seizure is suspected and has limited accuracy as a stand-alone delirium test (<a href="?chapter=58#p880">p880</a>–<a href="?chapter=58#p881">881</a>, <a href="?chapter=58#p885">885</a>).
+Delirium involves widespread dysfunction of attention and arousal networks. Electroencephalography (EEG) often shows diffuse slowing of the normal cortical background, including alpha activity. Focal epileptiform spikes or temporal sharp waves raise a different question. Structural abnormalities can coexist, and perfusion imaging has mostly shown lower cerebral blood flow (though results have been variable), while no single focal lesion or perfusion defect identifies delirium. EEG helps when nonconvulsive seizure is suspected and has limited accuracy as a stand-alone delirium test (<a href="?chapter=58#p880">p880</a>–<a href="?chapter=58#p881">881</a>, <a href="?chapter=58#p885">885</a>).
 
 Acetylcholine supports attention. Increased dopaminergic activity, reduced cholinergic activity or a relative imbalance have been implicated. Serotonin may change in either direction. Sepsis and surgery may disrupt networks through inflammation, altered blood flow and the stress response. The network hypothesis begins on <a href="?chapter=58#p880">p880</a>. The dopaminergic and cholinergic directions are spelled out on <a href="?chapter=58#p881">p881</a> (<a href="?chapter=58#p880">p880</a>–<a href="?chapter=58#p881">881</a>).
 
@@ -14,7 +14,7 @@ Predisposition describes the patient before the event. Dementia, depression, chr
 
 Delirium is an acute disorder of attention and global cognitive function that affects **as many as half** of hospitalized adults aged **65 and older** (<a href="?chapter=58#p879">p879</a>).
 
-Patients aged **65 and older** account for **nearly 40%** of all hospital days. Total costs attributable to delirium exceed **$60,000** per patient and **more than $183 billion** per year in US health care costs in 2018 US dollars (<a href="?chapter=58#p879">p879</a>).
+In the United States, patients aged **65 and older** account for **nearly 40%** of all hospital days. Total costs attributable to delirium exceed **$60,000** per patient, and **more than $183 billion** per year in US health care costs in 2018 US dollars is attributable to delirium (<a href="?chapter=58#p879">p879</a>).
 
 **Up to 50%** of cases are preventable (<a href="?chapter=58#p879">p879</a>).
 
@@ -94,7 +94,7 @@ After hip fracture, early physiotherapy and assisted mobility counter a modifiab
 
 Compared with standard care, targeted multicomponent prevention addressing the risk factors in <a href="?chapter=58#book-table-58-5">Table 58-5</a> achieved a **40%** risk reduction for delirium in hospitalized older patients (<a href="?chapter=58#p886">p886</a>).
 
-**Pitfall.** The chapter gives two different time windows for acute onset: Cardinal Features and <a href="?chapter=58#book-table-58-4">Table 58-4</a> state "hours to days," whereas the Algorithm for the Evaluation of Altered Mental Status text states "hours to weeks," so a **2- to 3-week** history falls inside one window and outside the other (<a href="?chapter=58#p886">p886</a>).
+**Pitfall.** The chapter gives two different time windows for acute onset: Cardinal Features (<a href="?chapter=58#p883">p883</a>) and <a href="?chapter=58#book-table-58-4">Table 58-4</a> state "hours to days," whereas the Algorithm for the Evaluation of Altered Mental Status text states "hours to weeks," so a **2- to 3-week** history falls inside one window and outside the other (<a href="?chapter=58#p886">p886</a>).
 
 ## Medicines and special circumstances
 
@@ -126,7 +126,7 @@ At the end of life, delirium affects **more than 80%** of patients. Hazzard name
 
 > **Current practice: Antipsychotics in palliative delirium.** In a randomized palliative-care trial of mostly cancer patients with mild-to-moderate delirium, supportive care plus placebo produced better symptom scores than adding oral haloperidol or risperidone. At study end, scores were 0.24 points worse with haloperidol and 0.48 worse with risperidone; both increased extrapyramidal effects. Survival was worse with haloperidol than placebo (hazard ratio [HR] 1.73, 95% confidence interval [CI] 1.20–2.50). The trial did not settle treatment of refractory severe terminal agitation. The AGS Beers Criteria specifically exclude hospice and end-of-life care. [Agar et al., 2017](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810) · [AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 
-Recovery planning matters in postacute care. In one cohort, 16% of admissions met full CAM criteria and another 50% had subsyndromal features. Among those admitted delirious, more than half were still delirious a month later. Persistent delirium tracked with incomplete functional recovery, readmission and mortality. Record baseline function, residual attention deficits and who can report change after discharge. Older people with COVID-19 may present with delirium even without the usual respiratory symptoms. Isolation and barriers to communication can compound immobility and disorientation (<a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>).
+Recovery planning matters in postacute care. In prior studies, 16% of admissions met full CAM criteria and another 50% had subsyndromal features. Delirium on admission tracked with falls, rehospitalization and mortality, and more than half of those admitted delirious were still delirious a month later. Persistent delirium prevented functional recovery and tracked with higher mortality. Record baseline function, residual attention deficits and who can report change after discharge. Older people with COVID-19 may present with delirium even without the usual respiratory symptoms. Isolation and barriers to communication can compound immobility and disorientation (<a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>).
 
 Nonpharmacologic strategies are first-line for every patient and include reorientation, early mobilization, correcting vision and hearing impairments, avoiding physical restraints, protecting sleep, and treating dehydration early (<a href="?chapter=58#book-table-58-5">Table 58-5</a>, <a href="?chapter=58#p888">p888</a>).
 
@@ -166,7 +166,7 @@ In prior studies of short-term postacute rehabilitation admissions, **16%** of p
 
 - Start haloperidol at **0.25 mg** and repeat every **30 minutes** after rechecking vital signs, with a total loading dose of **no more than 2.5 mg** in most antipsychotic-naïve older patients (<a href="?chapter=58#p889">p889</a>).
 
-- For severe agitated delirium at the end of life, the recommended starting dose of lorazepam is **0.5 to 1.0 mg** orally, intravenously, or subcutaneously (<a href="?chapter=58#p890">p890</a>).
+- When sedation is indicated as additional therapy for severe agitated delirium at the end of life, the recommended starting dose of lorazepam is **0.5 to 1.0 mg** orally, intravenously, or subcutaneously (<a href="?chapter=58#p890">p890</a>).
 
 ## Israeli context
 
@@ -232,7 +232,7 @@ The CAM has a sensitivity of <strong>94% to 100%</strong> and a specificity of <
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-64427e17545bbfb4d2df9118"><span>2020 Q38</span> When to perform lumbar puncture</a> <a class="study-source-link" href="?chapter=58#p885" aria-label="8e teaching passage, p885">p885</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac16b91fc581bb67ba82ac50"><span>2020 Q6</span> Tethers and environmental care</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac16b91fc581bb67ba82ac50"><span>2020 Q6</span> Tethers and environmental care</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="8e teaching passage, p888">p888</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-816b58388ce467ec350c72c3"><span>December 2021 Q85</span> Restraints as a precipitant</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
 
