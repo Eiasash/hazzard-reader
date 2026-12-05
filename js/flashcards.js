@@ -33,7 +33,7 @@ window.HazzardFlashcards = (() => {
     }).catch(e=>{dueIndex=null;throw e;});
   }
   async function refreshDue(){
-    const button=document.getElementById('homeFlashDue');if(!button)return;
+    const buttons=['homeFlashDue','practiceFlashDue'].map(id=>document.getElementById(id)).filter(Boolean);if(!buttons.length)return;
     const today=HazzardReview.day();
     let count=0;
     try{
@@ -41,8 +41,8 @@ window.HazzardFlashcards = (() => {
         const {cards}=await index(),records=gradesFor(cards);
         count=[...cards,...personalCards(records)].filter(card=>records[card.id]&&dueDay(records[card.id])<=today).length;
       }
-    }catch{button.querySelector('[data-flash-due]').textContent='Unavailable';button.disabled=true;return;}
-    button.querySelector('[data-flash-due]').textContent=count?count+' due':'Browse';button.dataset.order=count?'due':'all';button.disabled=false;
+    }catch{buttons.forEach(button=>{button.querySelector('[data-flash-due]').textContent='Unavailable';button.disabled=true;});return;}
+    buttons.forEach(button=>{button.querySelector('[data-flash-due]').textContent=count?count+' due':'Browse';button.dataset.order=count?'due':'all';button.disabled=false;});
   }
   function merge(local, incoming) {
     const cards = {...local?.cards};
@@ -538,6 +538,9 @@ window.HazzardFlashcards = (() => {
     document.querySelector('main').append(pane);
     const dueButton=document.getElementById('homeFlashDue');
     dueButton.onclick=()=>{requested={scope:'all',order:dueButton.dataset.order||'all'};openView(dueButton);};
+    const practiceButton=document.getElementById('practiceFlashDue');
+    if(practiceButton){practiceButton.onclick=()=>{requested={scope:'all',order:practiceButton.dataset.order||'all'};openView(practiceButton);};
+      const pane=practiceButton.closest('[data-pane]');if(pane)new MutationObserver(()=>{if(!pane.hidden)refreshDue();}).observe(pane,{attributes:true,attributeFilter:['hidden']});}
     if(!document.querySelector('#desk')?.hidden)refreshDue();
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDue();});
     addEventListener('hazzard-flashcards-change',refreshDue);

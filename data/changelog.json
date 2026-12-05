@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v403",
+      "date": "2026-12-05",
+      "changes": [
+        "Flashcards can be started from Practice, under Daily review"
+      ]
+    },
+    {
       "version": "v402",
       "date": "2026-12-05",
       "changes": [
