@@ -426,3 +426,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .
 }
 #panel [data-pane="practice"] button.practice-due {display:grid;inline-size:calc(100% - 2px);box-sizing:border-box;text-align:start;font-family:var(--ui);cursor:pointer}
 .practice-due [data-flash-due] {grid-column:1;font:450 var(--type-label)/1.25 var(--ui)}
+/* A whole-line link the renderer split around a Hebrew locator: body size like its neighbours, flowing as one line. */
+body #copy a[data-standalone-link][data-split-link] {display:inline!important;line-height:inherit;font-size:1em}
+#copy li:has(> a[data-split-link]) {min-block-size:44px;align-content:center}
