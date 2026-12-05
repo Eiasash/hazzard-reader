@@ -117,4 +117,4 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #library>.route-heading{display:block}
 
 #practiceMoreGroup summary,#revisionCards summary{display:list-item;align-content:center;min-block-size:44px;padding-block:8px;box-sizing:border-box}
-#revisionCards :is(.memory-aid-source a,.cram-cite){display:inline-flex;align-items:center;justify-content:center;min-inline-size:44px;min-block-size:44px;box-sizing:border-box}
+#revisionCards .memory-aid-source{font-size:.65em}#revisionCards .memory-aid-source a[href]{display:inline!important;min-inline-size:0!important;min-block-size:0!important;padding:0;font-size:1em;line-height:inherit}

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v401",
+      "date": "2026-12-05",
+      "changes": [
+        "Quick revision: page and question links sit in the line at the small citation size, without the gaps"
+      ]
+    },
+    {
       "version": "v400",
       "date": "2026-12-05",
       "changes": [
