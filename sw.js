@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v419'; // Quick revision of the 16 most-asked chapters rebuilt: ordered groups, exam-asked points, current-practice notes.
+const CACHE_VERSION = 'v420'; // Quick revision rebuilt for 17 more chapters: ordered groups, exam-asked points, current-practice notes; chapters 57, 101, 102 and 106 get a list for the first time.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

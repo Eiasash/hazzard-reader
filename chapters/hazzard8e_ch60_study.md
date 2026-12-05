@@ -217,23 +217,85 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 
 ## Key numbers
 
-- MIND at Home (Maximizing Independence at Home) study: **99%** of community-dwelling dementia patients had unmet care needs (<a href="?chapter=60#p924">p924</a>); the Alzheimer's Association estimates that **60% to 70%** of older adults with AD and other dementias live in the community, cared for by family and friends (<a href="?chapter=60#p924">p924</a>).
-
-- In the US about **25%** of people with dementia receive care from nonfamily caregivers (eg, home health aides), who may not always receive the necessary dementia-care training (<a href="?chapter=60#p925">p925</a>).
+**Burden and care setting**
 
 - NPS are seen in up to **98%** of patients with dementia (<a href="?chapter=60#p919">p919</a>).
+
+- **Depression, apathy and anxiety** are the most common neuropsychiatric symptoms in dementia (<a href="?chapter=60#p919">p919</a>).
+
+- **Mild behavioral impairment**: new late-life neuropsychiatric symptoms lasting **more than 6 months**, without dementia and not explained by another psychiatric disorder (<a href="?chapter=60#p919">p919</a>).
 
 - Up to **50%** of individuals with dementia will suffer from depression over the course of their illness (<a href="?chapter=60#p923">p923</a>).
 
 - Psychotic symptoms occur in **20% to 30%** of patients with AD and in over **50%** of patients with DLB or Parkinson disease dementia (<a href="?chapter=60#p923">p923</a>).
 
+- MIND at Home (Maximizing Independence at Home) study: **99%** of community-dwelling dementia patients had unmet care needs (<a href="?chapter=60#p924">p924</a>); the Alzheimer's Association estimates that **60% to 70%** of older adults with AD and other dementias live in the community, cared for by family and friends (<a href="?chapter=60#p924">p924</a>).
+
+- In the US about **25%** of people with dementia receive care from nonfamily caregivers (eg, home health aides), who may not always receive the necessary dementia-care training (<a href="?chapter=60#p925">p925</a>).
+
+**Assessment and mimics**
+
+- **Time course separates the diagnoses**: years of decline with wandering or social disinhibition can fit dementia; marked new sleepiness over two days or rapidly changing agitation warrants a delirium assessment (<a href="?chapter=60#p922">p922</a>). *Asked September 2024.*
+
+- The medication list linked to anticholinergic and delirium risk includes non-obvious drugs such as **digoxin** and **furosemide**, besides tricyclics, diphenhydramine and oxybutynin (<a href="?chapter=60#p922">p922</a>).
+
+- Formed visions, cognitive fluctuations, parkinsonism and dream enactment favor dementia with Lewy bodies: **donepezil** or another cholinesterase inhibitor may help cognition and hallucinations, while dopamine-blocking antipsychotics can cause profound rigidity or a severe sensitivity reaction (<a href="?chapter=60#p924">p924</a>, <a href="?chapter=60#p928">p928</a>, <a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
+
+**Non-drug care and DICE**
+
+- **DICE** stands for Describe, Investigate, Create, and Evaluate, a mnemonic for a methodical approach to managing neuropsychiatric symptoms (Table 60-4) (<a href="?chapter=60#p924">p924</a>). *Asked June 2025, May 2024, June 2022.*
+
+- In DICE, **Investigate** is the search for a changeable cause, such as painful movement, **constipation**, cold, fear, loss of privacy or a medication effect (<a href="?chapter=60#p924">p924</a>). *Asked June 2025, May 2024.*
+
+- Current practice (not the book): the IPA consensus algorithm (Cummings et al., 2023) repeats an Investigate–Plan–Act cycle compatible with DICE, keeps psychosocial care continuous, and puts citalopram in the mild–moderate/mood panel and atypical antipsychotics in the moderate–severe non-emergent panel.
+
+- Psychotropic drugs come only after non-drug approaches fail, with **three** exceptions: clear-cut major depression, and psychosis or aggression causing or risking harm to self or others (<a href="?chapter=60#p925">p925</a>). *Asked June 2026, June 2023.*
+
+**Antipsychotics**
+
+- Antipsychotic efficacy for neuropsychiatric symptoms in dementia is **modest**: few randomized trials show clear benefit and adverse effects are more frequent (<a href="?chapter=60#p927">p927</a>). *Asked May 2024.*
+
+- When a trial is justified, start **one medication at a low dose** and titrate toward the minimum effective dose, with behavioral care continued throughout (<a href="?chapter=60#p927">p927</a>). *Asked June 2026.*
+
+- Antipsychotic use should be **time-limited**, because neuropsychiatric symptoms fluctuate and may resolve (<a href="?chapter=60#p927">p927</a>). *Asked September 2024.*
+
 - When an antipsychotic shows no significant response after **4 weeks**, taper and withdraw it, and reassess at least monthly during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
 
 - Daily neuropsychiatric symptom doses in <a href="?chapter=60#book-table-60-8">Table 60-8</a> include olanzapine **2.5 to 10 mg**, haloperidol **0.5 to 5 mg**, and clozapine **6.25 to 75 mg** (with weekly blood draws for agranulocytosis during the first **6 months**) (<a href="?chapter=60#p928">p928</a>).
 
-- For patients older than **60 years**, citalopram starts at **5 to 10 mg** daily with a maximum of **20 mg** daily because QTc prolongation occurs at doses **above 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- In the AHRQ review, the most effective antipsychotics included **risperidone** for psychosis and agitation; its <a href="?chapter=60#book-table-60-8">Table 60-8</a> dose is **0.25 to 1 mg** daily, with dose-dependent extrapyramidal symptoms and a risk of cerebrovascular events (<a href="?chapter=60#p928">p928</a>).
+
+- **Quetiapine** (12.5 to 150 mg daily) and clozapine are less likely than other antipsychotics to worsen parkinsonian symptoms; quetiapine causes sedation and orthostatic hypotension (<a href="?chapter=60#p928">p928</a>).
+
+- **Haloperidol** has substantial extrapyramidal risk, can lower the **seizure threshold** and can cause orthostatic hypotension (<a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
+
+- Current practice (not the book): AGS Beers Criteria 2023 strongly recommend avoiding antipsychotics in dementia or delirium unless nonpharmacologic options fail and/or substantial harm is threatened, with periodic deprescribing attempts; in Parkinson disease, avoid all except clozapine, pimavanserin and quetiapine.
+
+- Current practice (not the book): brexpiprazole is approved for agitation associated with dementia due to Alzheimer’s disease, excluding as-needed (PRN) use; the class boxed warning on increased mortality applies (AGS Alternatives 2025; FDA prescribing information).
+
+- For significant delirium-related agitation, the chapter gives low PRN doses at six-hour intervals, such as haloperidol **0.25–0.5 mg** or quetiapine **12.5–25 mg** orally (<a href="?chapter=60#p923">p923</a>).
+
+**Antidepressants and other drugs**
+
+- For major depression with mild anxiety and ischemic heart disease, **sertraline** is a reasonable first drug, with little anticholinergic activity; amitriptyline adds orthostasis, anticholinergic and cardiac effects (<a href="?chapter=60#p929">p929</a>). *Asked June 2026.*
 
 - For patients older than **60 years**, sertraline starts at **25 mg** daily with a maximum of **200 mg** daily (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+
+- When medication is warranted for a depressive disorder in dementia, an SSRI such as **escitalopram** can target it, while donepezil targets symptomatic Alzheimer disease (<a href="?chapter=60#p929">p929</a>). *Asked June 2023.*
+
+- For patients older than **60 years**, citalopram starts at **5 to 10 mg** daily with a maximum of **20 mg** daily because QTc prolongation occurs at doses **above 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+
+- Current practice (not the book): the published CitAD trial (2014) found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day; ADL performance and rescue lorazepam use did not differ significantly.
+
+- Confusion with urinary retention suggests muscarinic blockade: **paroxetine** stands out among commonly used SSRIs, while **escitalopram** has relatively little anticholinergic activity (<a href="?chapter=60#p929">p929</a>). *Asked June 2025, May 2024.*
+
+- SSRIs and SNRIs can lower serum sodium through SIADH; **mirtazapine and bupropion** carry a lower risk of hyponatremia, though neither guarantees normal sodium (<a href="?chapter=60#p929">p929</a>). *Asked September 2024.*
+
+- Current practice (not the book): in SYMBAD (2021), mirtazapine did not improve agitation more than placebo in dementia, and more deaths occurred in the mirtazapine group, an exploratory safety signal; avoid using it solely as a presumed safer treatment for agitation.
+
+- Current practice (not the book): nortriptyline and desipramine are strongly anticholinergic antidepressants that the 2023 Beers Criteria strongly recommend avoiding in older adults; sedation and orthostatic hypotension are additional concerns in dementia.
+
+- **Benzodiazepines** are prescribed to **8.5% to 20%** of patients with Alzheimer disease despite limited evidence of benefit; avoid them except in emergencies or when alternative drug treatments fail, and if needed use short-acting agents sparingly, preferring oxazepam, temazepam or lorazepam in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
 ## Israeli context
 

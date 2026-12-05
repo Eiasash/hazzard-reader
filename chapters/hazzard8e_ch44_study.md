@@ -169,21 +169,85 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 ## Key numbers
 
-- Periodic leg movements in sleep are seen on polysomnography in up to **45%** of older adults, though they are often not clinically significant (<a href="?chapter=44#p652">p652</a>).
+**Sleep changes with age**
 
-- Stimulus control: get out of bed if not asleep within **20 minutes** (<a href="?chapter=44#p662">p662</a>).
+- Sleep stages cycle about every **90 minutes**; REM sleep brings vivid dreaming and a complete loss of skeletal muscle tone (<a href="?chapter=44#p643">p643</a>).
+
+- Normal ageing: **longer time to fall asleep** and **more fragmented sleep**, with lower sleep efficiency; N3 (deep) sleep declines, more in men; whether REM sleep changes is less clear (<a href="?chapter=44#p643">p643</a>). *Asked June 2026, June 2023.*
+
+**Sleep-disordered breathing**
+
+- **Nocturia** with morning headache can be sleep apnea even when no snoring is reported; difficult-to-control hypertension and obesity raise suspicion. Arrange **sleep testing**, especially after bladder-directed therapy fails (<a href="?chapter=44#p646">p646</a>). *Asked December 2021.*
+
+- Examination: neck circumference over **43 cm** (men) or **41 cm** (women) predicts SDB, less strongly in older adults; Friedman palate position **III or IV** means high obstructive sleep apnea risk (<a href="?chapter=44#p647">p647</a>).
 
 - Sleep-disordered breathing can be diagnosed when the AHI is greater than **15**, or greater than **5** with significant symptoms or related comorbidities; an AHI greater than **30** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
 
-- Benzodiazepines decrease the time to fall asleep by about **10 minutes** on average and increase total sleep time by **30 to 60 minutes** (<a href="?chapter=44#p659">p659</a>).
+- **Positive airway pressure** is the first-line treatment for SDB; CPAP pressure is usually between **5 and 20 cm H2O** (<a href="?chapter=44#p649">p649</a>).
 
-- Insomnia is chronic if it persists more than **3 months** and short term if it has lasted fewer than **3 months** (<a href="?chapter=44#p657">p657</a>).
+- Adaptive servo-ventilation for central sleep apnea in heart failure with **ejection fraction below 45%** carried greater mortality; Hazzard generally advises against it in this group (<a href="?chapter=44#p649">p649</a>).
+
+- Current practice (not the book): SERVE-HF found higher mortality with its ASV device in symptomatic chronic heart failure with LVEF ≤45% and predominantly central sleep apnea; AASM 2025 limits considering ASV in HFrEF to experienced centers with shared decision-making and close follow-up.
+
+**Restless legs and limb movements**
+
+- RLS: estimated in up to **8%** of older adults; **1.5 to 2 times** more common in women; chronic renal failure raises prevalence **two to five times** (<a href="?chapter=44#p651">p651</a>).
+
+- Periodic leg movements in sleep are seen on polysomnography in up to **45%** of older adults, though they are often not clinically significant (<a href="?chapter=44#p652">p652</a>).
+
+- PLMD: **at least 15 PLMS per hour** that cause sleep disturbance and are not better explained by another sleep disorder or a medical illness (<a href="?chapter=44#p651">p651</a>).
+
+- RLS: iron supplementation if serum ferritin is less than **75 mcg/L** (<a href="?chapter=44#p652">p652</a>).
+
+- Current practice (not the book): check ferritin and transferrin saturation in clinically significant RLS; AASM 2025 guidance considers iron at ferritin ≤75 µg/L or transferrin saturation <20%, with IV iron when ferritin is 75–100 µg/L if iron is indicated.
+
+- RLS drugs (Table 44-2): dopamine agonists are the established treatment of choice and alpha-2-delta ligands are also discussed for first-line treatment; levodopa only for occasional symptoms, opioids for refractory RLS; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
+
+- Current practice (not the book): the AASM RLS guideline gives pregabalin a strong recommendation and suggests against standard use of levodopa (recommendations 3 and 11).
+
+- **Augmentation** (earlier symptom onset, greater intensity, or spread to the arms or trunk) occurs in an estimated **2% to 15%** of patients per year on long-acting dopamine agonists, more with higher doses and longer duration (<a href="?chapter=44#p652">p652</a>).
+
+- Current practice (not the book): AASM 2025 conditionally suggests against standard use of pramipexole, ropinirole or transdermal rotigotine in RLS because of augmentation with longer-term treatment; gabapentin and gabapentin enacarbil (600 mg daily with normal renal function) are additional options.
+
+**REM sleep behavior disorder**
 
 - Because RBD occurs during REM sleep, it usually appears at least **90 minutes** after sleep onset (<a href="?chapter=44#p654">p654</a>).
 
+- To diagnose RBD, dream-enactment behavior must come with **REM sleep without atonia** on polysomnography (<a href="?chapter=44#p654">p654</a>).
+
 - Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
 
-- RLS: iron supplementation if serum ferritin is less than **75 mcg/L** (<a href="?chapter=44#p652">p652</a>).
+- RBD precipitants: SSRIs, venlafaxine, mirtazapine and other antidepressants **except bupropion**; consider tapering them or switching to bupropion (<a href="?chapter=44#p655">p655</a>). *Asked June 2025.*
+
+- **Melatonin** is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients; in one retrospective study only melatonin was associated with fewer injuries and falls (<a href="?chapter=44#p655">p655</a>). *Asked June 2025, September 2024.*
+
+- Current practice (not the book): the AASM conditionally supports immediate-release melatonin for RBD secondary to a medical condition; evidence for prolonged-release melatonin is insufficient, and a small Parkinson disease trial found no reduction in dream-enactment frequency with 4 mg prolonged-release melatonin versus placebo.
+
+**Insomnia and residential care**
+
+- Insomnia is chronic if it persists more than **3 months** and short term if it has lasted fewer than **3 months** (<a href="?chapter=44#p657">p657</a>).
+
+- Table 44-3 puts **beta-blockers** in its alerting column: of bisoprolol, enalapril, valsartan and doxazosin, review the beta-blocker as a possible contributor to new insomnia (<a href="?chapter=44#p658">p658</a>). *Asked June 2022.*
+
+- Polysomnography is **not necessary** to evaluate insomnia; obtain a sleep study if a comorbid sleep condition is suspected (<a href="?chapter=44#p658">p658</a>).
+
+- Behavioral treatment (**CBT-I**) is the recommended first-line treatment for insomnia in all adults; sleep hygiene used alone is not generally effective for chronic insomnia (<a href="?chapter=44#p661">p661</a>).
+
+- Stimulus control: get out of bed if not asleep within **20 minutes** (<a href="?chapter=44#p662">p662</a>).
+
+- Sleep restriction: start with time in bed equal to average sleep time **plus 15 minutes**; once sleep efficiency reaches **80% to 85%**, move bedtime **15 minutes** earlier, up to roughly **8 hours** (<a href="?chapter=44#p662">p662</a>).
+
+- Benzodiazepines decrease the time to fall asleep by about **10 minutes** on average and increase total sleep time by **30 to 60 minutes** (<a href="?chapter=44#p659">p659</a>).
+
+- Nightly brotizolam for years with falls: agree a **gradual taper** and offer **CBT-I** during withdrawal; simply switching hypnotics leaves the factors behind the insomnia untreated (<a href="?chapter=44#p659">p659</a>). *Asked 2020.*
+
+- Nursing-home residents with significant dementia: most insomnia drugs are relatively contraindicated; behavioral interventions may help, and the most promising approaches are **increased daytime light exposure**, nighttime melatonin and acupressure (<a href="?chapter=44#p663">p663</a>). *Asked June 2026.*
+
+**Beers criteria (not Hazzard)**
+
+- Z-drugs give only **limited improvement in sleep latency and duration**, with clinically important risks of delirium, falls and fractures (AGS Beers Criteria, 2019). *Asked 2020.*
+
+- Current practice (not the book): Beers 2023 still avoids benzodiazepines and Z-drugs; AGS Alternatives 2025 puts in-person or digital CBT-I first-line; if it fails, short-term low-dose doxepin (≤6 mg), dual orexin receptor antagonists or ramelteon are potentially safer; insufficient evidence for trazodone, mirtazapine or melatonin. *Asked 2020.*
 
 ## Israeli context
 

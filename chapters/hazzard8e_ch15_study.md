@@ -166,17 +166,71 @@ Transitional-care nursing reduced admission and readmission rates in two observa
 
 ## Key numbers
 
+**ED model and delirium risk**
+
+- Beyond rapid evaluation, geriatric emergency care weighs **seven domains**: function, cognition, comorbid disease, polypharmacy, social isolation, emotional status and bioethical considerations, at presentation and again at disposition (<a href="?chapter=15#p209">p209</a>). *Asked 2020.*
+
 - In the emergency department, **6–38%** of adults older than **65** present with or develop delirium (<a href="?chapter=15#p209">p209</a>).
+
+- In older ED patients the quiet, **hypoactive** form of delirium outnumbers the hyperactive form, yet it is recognized less often (<a href="?chapter=15#p209">p209</a>). *Asked June 2023.*
+
+- ED delirium is associated with a longer hospital stay, later cognitive and functional decline, and **post-hospital depression** (<a href="?chapter=15#p209">p209</a>). *Asked June 2023.*
+
+- Predisposing vulnerabilities for delirium include advanced age, **male sex**, dementia, depression, immobility, polypharmacy or psychoactive drugs, and impaired hearing or vision (<a href="?chapter=15#p210">p210</a>). *Asked June 2023.*
+
+**Delirium screening**
+
+- Clinician judgment alone is inadequate to identify delirium; the chapter favours **bCAM, RASS and the 4AT** for brevity, accuracy and ED acceptability, and the precipitating illness must still be found (<a href="?chapter=15#p209">p209</a>).
+
+- Current practice (not the book): GED Guidelines 2.0 delirium guideline (Feb 2026, conditional): Delirium Triage Screen may rule delirium out, not in; 4AT, bCAM, CAM-ICU, mCAM, AMT4 or RASS may rule it in or out; evidence insufficient for or against routine head CT in delirium.
 
 - On the 4AT (which takes **1 to 2 minutes** to administer), a score of **4 or higher** indicates possible delirium with or without cognitive impairment, **1 to 3** indicates possible cognitive impairment, and **0** makes delirium or cognitive impairment unlikely (though delirium remains possible if acute-change information is incomplete). These are screening interpretations rather than proof of etiology (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>).
 
 - For 4AT item scoring, normal alertness or mild sleepiness lasting **less than 10 seconds** after waking scores **0** whereas clearly abnormal alertness scores **4**; on AMT4, no mistakes scores **0**, **1** mistake scores **1**, and **2** or more mistakes or inability to test scores **2**; on months backward, **7** or more correct months scores **0**; and acute change or fluctuation arising over the past **2 weeks** and still evident in the past **24 hours** scores **4** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>).
 
+- Worked example: two or more AMT4 errors (**2** points) plus months backward started but short of 7 months (**1** point) is a subtotal of **3**, the possible-cognitive-impairment band (1–3); delirium stays unsettled without alertness and acute-change information (<a href="?chapter=15#p211">p211</a>). *Asked May 2024.*
+
+- A positive UB-2 only opens the second-stage CAM interview; clinical **CAM** needs acute onset and fluctuating course, plus inattention, plus disorganized thinking or altered consciousness (Ch 58 <a href="?chapter=58#p884">p884</a>, <a href="?chapter=58#p880">p880</a>). *Asked May 2024.*
+
+**Dementia screening and AMT4**
+
+- With delirium excluded, about **31%** of ED patients older than 65 still raise concern for cognitive dysfunction, which is associated with longer stays, fall risk, admissions, return visits and readmissions (<a href="?chapter=15#p212">p212</a>).
+
 - AMT4 consists of **4** questions: age, date of birth, place, and current year. In emergency department dementia screening, **any** AMT4 error is considered high risk for dementia, and on the caregiver AD8 a score of **2 or higher** indicates high risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>).
+
+- Name and address may be asked to gauge alertness in the 4AT, but neither is scored: **name is not an AMT4 item** (<a href="?chapter=15#p211">p211</a>). *Asked June 2023.*
+
+- The same AMT4 questions sit inside three ED screens: **4AT** delirium screening, **ED dementia screening** and **Senior Aid** abuse screening; the chapter does not place AMT4 in a depression or suicide screen (<a href="?chapter=15#p211">p211</a>, <a href="?chapter=15#p214">p214</a>). *Asked June 2026.*
+
+- The informant-based cAD8 assesses **change from baseline**, so it can be used when the patient is unavailable or uncooperative and avoids the education-related false negatives of some performance tests (<a href="?chapter=15#p213">p213</a>).
+
+- ED dementia screens are not diagnostic: most reported positive likelihood ratios are only **1–4** and negative likelihood ratios **0.17–0.39**, measured against imperfect reference standards (<a href="?chapter=15#p213">p213</a>).
+
+**Elder abuse**
 
 - Up to **10%** of older adults in the United States experience some form of abuse each year; as few as **1 in 14** cases are reported (<a href="?chapter=15#p213">p213</a>).
 
 - Senior Aid abuse questions cover the last **6 months** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
+
+- On examination, dehydration, poorly controlled illness, malnutrition, and tender or swollen areas **may suggest** abuse; unusual, multiple or large bruises, patterned injuries, intentional-pattern burns and neglect are **highly suggestive** (<a href="?chapter=15#p214">p214</a>). *Asked June 2026.*
+
+**Falls, vulnerability and medicines**
+
+- Adults older than 65 make up **one-fourth** of trauma admissions; about **one-third** of community-dwelling adults over 65 fall each year, rising to **50%** after age 80 (<a href="?chapter=15#p213">p213</a>).
+
+- Within **1 year** of an ED evaluation for a first fall, **36% to 50%** have a recurrent fall, ED revisit or death (a composite outcome, not a recurrent-fall rate) (<a href="?chapter=15#p213">p213</a>).
+
+- Fall trials: STRIDE did not prevent first injurious falls and ED deprescribing alone did not reduce falls at **1 year**; a brief individualized physical therapy and pharmacy intervention reduced overall and fall-related ED revisits at **6 months** (<a href="?chapter=15#p213">p213</a>, <a href="?chapter=15#p214">p214</a>).
+
+- No ED vulnerability tool identifies high- or low-risk subsets accurately enough to settle disposition; the **Clinical Frailty Scale** shows more promise for **30-day mortality** than for predicting preventable loss of function (<a href="?chapter=15#p214">p214</a>, <a href="?chapter=15#p217">p217</a>).
+
+- **EQUiPPED** = clinician education + individual feedback + electronic clinical decision support; it sustainably reduced potentially inappropriate prescribing at **1 year** across **four** Veterans Affairs hospitals (<a href="?chapter=15#p218">p218</a>).
+
+**Israeli context**
+
+- Israel, 2022: ED visits per thousand were **419.0** at ages 65–74, 712.3 at 75–84 and **1,046.8** at 85 and over, about **2.5 times** higher in the oldest than the youngest group (Brookdale yearbook 2024, pp. 135–136, Table 2.21). *Asked June 2026.*
+
+- Israel: when the suspected injury to a helpless person requires admission, admit for **at least 24 hours** or take other immediate protective measures, and report promptly to a welfare officer or the police (Director-General circular 22/03, pp. 2, 6–7). *Asked June 2026.*
 
 ## Israeli context
 

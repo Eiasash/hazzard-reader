@@ -128,9 +128,61 @@ Finally, combine cortical and motor clues. In the chapter conclusion on p148, pr
 
 ## Key numbers
 
+**Aging changes versus disease**
+
+- Aging alone can explain **distal vibration loss, a reduced Achilles reflex and limited upward gaze**; mild muscle wasting without weakness or focal signs need not mean disease (<a href="?chapter=9#p133">pp133–134</a>).
+
+- An **extensor plantar response (Babinski sign)** is not a normal age-related change: it is always associated with underlying upper motor neuron pathology (<a href="?chapter=9#p134">p134</a>).
+
+**Attention, memory and screening**
+
+- Digit span: forward, **seven** digits is normal and fewer than **five** abnormal; backward, **five** is normal and fewer than **three** abnormal (<a href="?chapter=9#p139">p139</a>, <a href="?chapter=9#p141">p141</a>).
+
+- Delayed recall of fewer than **five** words from a **10-word** list is abnormal (<a href="?chapter=9#p139">p139</a>).
+
+- Clues may aid a **retrieval** deficit (likely frontal-basal ganglia circuitry) but will not aid a **storage** deficit such as amnesia (thought to arise in the hippocampal-thalamic circuit) (<a href="?chapter=9#p139">p139</a>).
+
 - Animal fluency: approximately **18** animals in **1 minute** is normal; fewer than **14** is abnormal. The test is sensitive but lacks specificity (<a href="?chapter=9#p141">p141</a>).
 
+- **AD8** informant interview: eight questions about change; **two** or more endorsed items suggest cognitive dysfunction and should prompt formal evaluation (<a href="?chapter=9#p141">p141</a>).
+
+**Aphasia**
+
+- **Repetition** sorts the aphasias: it is normal in the transcortical aphasias, pure anomia and thalamic aphasia, and impaired in Broca, Wernicke, conduction and global aphasia (<a href="?chapter=9#p138">p138</a>).
+
+- With impaired repetition, **Broca** aphasia (inferior frontal) is nonfluent with good comprehension, whereas **Wernicke** aphasia (superior temporal) is fluent with abnormal comprehension (<a href="?chapter=9#p138">p138</a>).
+
+- **Transcortical motor aphasia** (supplemental motor areas): nonfluent, slightly effortful speech with **normal repetition** and good spoken comprehension (<a href="?chapter=9#p138">p138</a>). *Asked June 2026.*
+
+**Visual hallucinations**
+
+- **Charles Bonnet syndrome**: a patient with retinal disease sees people or animals but knows they are unreal (<a href="?chapter=9#p141">p141</a>). *Asked June 2025.*
+
+- **Dementia with Lewy bodies**: well-formed visual hallucinations (children, furry animals) are a prominent early sign; in Alzheimer disease they are less well formed and occur at the moderate to severe stage (<a href="?chapter=9#p141">p141</a>).
+
+**Cranial nerves**
+
+- **Corneal reflex**: carried by the ophthalmic division of the trigeminal nerve; touching one cornea should close both eyes (<a href="?chapter=9#p143">p143</a>). *Asked September 2024.*
+
+- An isolated **abducens (sixth nerve) palsy** may be a sign of raised intracranial pressure, because that nerve has the longest intracranial course (<a href="?chapter=9#p143">p143</a>).
+
+- **Peripheral facial palsy** (such as Bell palsy): the patient cannot close the eye or wrinkle the forehead. A **central** lesion spares the upper forehead and flattens the nasolabial fold (<a href="?chapter=9#p143">p143</a>). *Asked May 2024.*
+
+- **Hypoglossal nerve**: tongue deviation implies a lesion on the side it deviates to; also look for atrophy and fasciculation (<a href="?chapter=9#p146">p146</a>).
+
+**Strength and reflexes**
+
 - Strength grades: **0** no muscle contraction, **1** contraction without limb movement, **2** movement with gravity eliminated, **3** movement against gravity, **4** against partial resistance, **5** normal (<a href="?chapter=9#p146">p146</a>).
+
+- **Hoover test** for functional weakness: voluntary hip extension is weak, yet the hip extends normally and involuntarily when the opposite hip flexes against resistance (<a href="?chapter=9#p146">p146</a>).
+
+- **Grasp reflex**: seen in advanced brain disease and in lesions restricted to the **medial frontal lobes** (<a href="?chapter=9#p147">p147</a>). *Asked June 2025.*
+
+- **Sucking reflex**: indicates frontal lobe and diffuse brain dysfunction (<a href="?chapter=9#p147">p147</a>).
+
+- **Palmomental reflex**: can appear in normal older people, and may be regarded as pathologic when **unilateral or nonfatiguing** (<a href="?chapter=9#p147">p147</a>).
+
+- **Glabellar reflex (Myerson sign)**: continued blinking on repeated glabellar tapping; occurs in Parkinson disease and other basal ganglia disorders (<a href="?chapter=9#p147">p147</a>).
 
 ## Test yourself
 

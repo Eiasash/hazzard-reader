@@ -96,21 +96,77 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 
 ## Key numbers
 
-- Mammography trial meta-analysis: approximately **11 years** to prevent **1** breast-cancer death per **1000** women screened (<a href="?chapter=11#p160">p160</a>).
-
-- Low-dose chest CT trials show lung-cancer mortality reduction after **6 years**; chest x-ray screening did not provide such benefit (<a href="?chapter=11#p163">p163</a>).
+**Cancer screening: breast, colorectal**
 
 - Cancer screening should be primarily considered in older adults with more than **10-year** life expectancy; the authors recommend against colorectal cancer screening with an estimated life expectancy of less than **10 years** (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p163">p163</a>).
 
-- A survival meta-analysis suggested fecal occult blood testing takes **10 years** to prevent **1** colorectal cancer death after screening **1000** persons (<a href="?chapter=11#p161">p161</a>).
+- Mammography trial meta-analysis: approximately **11 years** to prevent **1** breast-cancer death per **1000** women screened (<a href="?chapter=11#p160">p160</a>).
 
 - Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>).
 
+- No mammography trial included women **older than 75**; the only trial with a small number of women aged 70 to 74 found no breast-cancer mortality reduction, so benefit is extrapolated from younger women (<a href="?chapter=11#p161">p161</a>). *Asked 2020.*
+
+- Biennial mammography at age 75 or older: the cumulative probability of a false-positive result over 10 years is **14% to 27%**, and nearly doubles with annual screening (<a href="?chapter=11#p161">p161</a>).
+
+- A survival meta-analysis suggested fecal occult blood testing takes **10 years** to prevent **1** colorectal cancer death after screening **1000** persons (<a href="?chapter=11#p161">p161</a>).
+
+- USPSTF: colorectal screening for all adults aged **45 to 75**; at **76 to 85** it is offered selectively, based on overall health and prior screening history (<a href="?chapter=11#p163">p163</a>).
+
 - Average-risk colorectal screening: annual fecal occult blood or fecal immunochemical testing, and/or flexible sigmoidoscopy every **5 years**, or colonoscopy every **10 years** (<a href="?chapter=11#p163">p163</a>).
+
+- Current practice (not the book): In COLONPREV (2025), adults aged 50–69 invited to biennial FIT had noninferior colorectal cancer mortality at ten years compared with invitation to one-time colonoscopy; this gives no time to benefit versus no screening.
+
+**Cancer screening: cervix, lung, prostate**
+
+- Stop Pap smears after age **65** if prior screening was adequate: three consecutive negative cytology results or two consecutive negative HPV co-tests within 10 years, the most recent within 5 years (<a href="?chapter=11#p163">p163</a>).
+
+- Low-dose chest CT trials show lung-cancer mortality reduction after **6 years**; chest x-ray screening did not provide such benefit (<a href="?chapter=11#p163">p163</a>).
+
+- Book criteria (American Cancer Society, USPSTF): annual low-dose CT at ages **55 to 74** (up to 80 for USPSTF) with a **30-pack-year** history, currently smoking or quit within the last 15 years (<a href="?chapter=11#p164">p164</a>).
+
+- Current practice (not the book): USPSTF (2021) recommends annual low-dose CT for eligible adults aged **50–80** with at least **20 pack-years** who smoke or quit within 15 years; the American Cancer Society (2023) keeps those thresholds and drops the 15-year quit limit.
+
+- PSA screening: the small possible mortality benefit takes **over ten years**, while a PSA signal may lead to biopsy and to treatment with incontinence or sexual dysfunction; the authors advise against routine screening of older men (<a href="?chapter=11#p164">p164</a>).
+
+**Other screening, silent disease**
+
+- Hearing is screened with a question, the bedside **whispered voice test** or office audiometry; diagnostic audiology can follow an abnormal screen or reported difficulty (<a href="?chapter=8#p119">p119</a>). *Asked September 2024.*
+
+- Diabetes screening does not stop at 65: the diabetes chapter describes fasting plasma glucose or **HbA1c** testing after age 65, at an interval guided by risk (<a href="?chapter=99#p1561">p1561</a>). *Asked September 2024.*
 
 - Time to benefit is uncertain and varies by condition. Studies suggest more intensive blood pressure control takes **1 to 3 years** in prose (**1 to 5 years** in <a href="?chapter=11#book-table-11-2">Table 11-2</a>). Long-term follow-up studies suggest more intensive glycemic control takes **8 to 15 years**. Statin benefit appears nearly immediate (**less than 3 months**) after a recent myocardial infarction and takes several years for primary prevention in prose (**3 months to 2.5 years** in <a href="?chapter=11#book-table-11-2">Table 11-2</a>) (<a href="?chapter=11#p164">p164</a>).
 
+- Harms arrive before benefits: more intensive glycemic control raises serious hypoglycemia risk immediately, and starting antihypertensive drugs appears to raise hip-fracture risk in the first **45 days** (<a href="?chapter=11#p164">p164</a>).
+
+**Immunization**
+
+- Influenza, pneumococcal and zoster vaccines are indicated broadly by age; per CDC, for an older adult **meningococcal** vaccine is the exception, depending on a specific condition or exposure such as asplenia, a complement deficiency or a complement inhibitor (<a href="?chapter=11#p165">p165</a>). *Asked June 2022.*
+
 - ACIP (Advisory Council on Immunization Practices): adults older than **65** receive PCV13 followed in **6 to 12 months** by PPSV23 (<a href="?chapter=11#p165">p165</a>).
+
+- Current practice (not the book): CDC: PCV-naïve or unknown-history adults get **PCV15, PCV20 or PCV21** from age 50 (PPSV23 after PCV15); one RSV dose at 75 or older, or 50–74 at increased risk; from 65, preferentially high-dose, recombinant or adjuvanted influenza vaccine. *Asked 2020.*
+
+- Influenza vaccine: a high-dose vaccine may elicit a stronger immune response after age 65; Guillain-Barre risk appears small, an estimated **1 to 2 excess cases per 1 million** vaccinated (<a href="?chapter=11#p165">p165</a>).
+
+- ACIP: Td or Tdap booster every **10 years**; adults older than 65 get a one-time Tdap dose in place of Td if they had no pertussis revaccination after age 19 (<a href="?chapter=11#p165">p165</a>).
+
+- Zoster: the two-dose recombinant vaccine (RZV) is recommended by ACIP from **age 50**, even after earlier live vaccine (ZVL) (<a href="?chapter=11#p165">p165</a>). *Asked 2020.*
+
+- At 70 or older, two-dose RZV appears **91%** effective against both herpes zoster and postherpetic neuralgia, compared with 38% and 67% for the one-dose live vaccine (<a href="?chapter=11#p165">p165</a>). *Asked 2020.*
+
+- Current practice (not the book): In Israel, the Ministry of Health recommends **COVID-19 vaccination at age 65 and older**, regardless of previous infection or vaccination (Ministry of Health immunization guide, November 2026).
+
+**Lifestyle, sedatives, frailty**
+
+- Current national guidelines (CDC) suggest at least **30 minutes** of moderate-intensity exercise on 5 or more days per week, or vigorous-intensity exercise for 20 or more minutes on 3 or more days per week (<a href="?chapter=11#p167">p167</a>).
+
+- After age **70**, being underweight (BMI below 19) was associated with higher mortality than being obese (BMI above 35), so the optimal BMI appears slightly higher in older adults (<a href="?chapter=11#p169">p169</a>).
+
+- Nearly **15%** of adults older than 65 drink above the recommended moderate level, meaning more than 7 drinks per week or binge-drinking (<a href="?chapter=11#p168">p168</a>).
+
+- Sedative review (AGS Beers Criteria 2023): with long-acting benzodiazepines such as regular **clonazepam**, increased sensitivity and slower elimination can contribute to delirium, impaired balance and fractures; without a continuing indication, reduce gradually with monitoring (<a href="?chapter=11#p169">p169</a>). *Asked June 2026.*
+
+- Nursing-home residents and the seriously ill: preventive care should weigh **time-to-benefit** against limited life expectancy, short-term harms and competing medical needs (<a href="?chapter=11#p169">p169</a>).
 
 ## Israeli context
 
