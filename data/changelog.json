@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v417",
+      "date": "2026-12-05",
+      "changes": [
+        "The ↑ and ↓ jump buttons and the scroll handle on the right edge now work everywhere: after the bars hide while reading, and on Quick revision, Last-week cram and Settings (they were shown but did not respond)"
+      ]
+    },
+    {
       "version": "v416",
       "date": "2026-12-05",
       "changes": [

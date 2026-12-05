@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v416'; // Side effects of local prostate cancer treatment added to the chapter 90 summary; last ten chapters checked.
+const CACHE_VERSION = 'v417'; // Top and Bottom jump buttons work after the bars hide and on Quick revision, Last-week cram and Settings.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
