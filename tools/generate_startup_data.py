@@ -190,6 +190,9 @@ def generate(out, paths):
     (out / cram_file).write_text(json.dumps(cram_rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     paths.add(cram_file)
     memory_aids = json.loads((src / "data/memory-aids.json").read_text(encoding="utf-8")).get("chapters", {})
+    for chapter in manifest["chapters"]:
+        if chapter.get("kind") == "study":
+            memory_aids.setdefault(str(chapter["number"]), [])
     for study_id, items in sorted(memory_aids.items()):
         aid_part = f"data/memory-aids/{study_id}.json"
         (out / aid_part).parent.mkdir(parents=True, exist_ok=True)

@@ -132,6 +132,10 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 }
 @media (max-width:599px) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
+  /* Leave the physical right edge free even while the scroll handle is fading in. */
+  main #reader.page, main #library.page, #mcqViewport .mcq-page:has(.directory-question) {
+    padding-right:calc(max(4px, env(safe-area-inset-right, 0px)) + 46px);
+  }
   #reader.page:has(#copy.points-left),.mcq-explanation.points-left { padding-left:50px; }
   #reader.page:has(#copy.points-right),.mcq-explanation.points-right { padding-right:50px; }
 }
