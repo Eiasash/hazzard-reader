@@ -12,7 +12,7 @@ The Short Physical Performance Battery (SPPB) combines gait speed, timed chair s
 
 Assess rehabilitation potential after acute medical illness has resolved, because conditions such as delirium, hemodynamic instability, occult fracture, and acute infection may delay referral to rehabilitation (<a href="?chapter=55#p821">p821</a>).
 
-The Barthel Index scores **10** daily activity items in increments of **0, 5, 10, or 15** points for a maximum total of **100**, where **100** indicates independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
+The Barthel Index scores **10** daily activity items at **0, 5, 10, or 15** points for a maximum total of **100**, where **100** indicates independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
 
 The Functional Independence Measure (FIM) has **18** items: **13** motor and **5** cognitive. Score each item from **1** (total assistance) to **7** (complete independence) ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15)).
 
@@ -96,11 +96,11 @@ Early mobilization after hip fracture limits deconditioning and the complication
 
 After a **traditional posterolateral hip replacement**, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out during early recovery to reduce dislocation risk. A raised toilet seat helps prevent excessive hip flexion during the first few months. Knee replacement calls for a different early focus: controlling pain and swelling while working hard to attain and maintain range of motion and strengthen muscles around the knee (<a href="?chapter=55#p832">p832</a>).
 
-**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
+**PAD (peripheral arterial disease) with claudication.** The book advises intermittent walking **to the onset of pain** to increase walking distance before claudication begins (<a href="?chapter=55#p825">p825</a>, <a href="?chapter=55#p830">p830</a>). It describes a program lasting **at least 6 months** and reports better gains with **treadmill walking than strength training** (<a href="?chapter=55#p830">p830</a>).
 
 > Current practice (not the book): Supervised exercise for claudication alternates walking to moderate-to-maximum claudication with rest, working toward 30–45 minutes of active walking per session, at least 3 sessions weekly for at least 12 weeks — [2024 ACC/AHA (American College of Cardiology/American Heart Association) PAD guideline, Table 14](https://doi.org/10.1161/CIR.0000000000001251).
 
-Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p827">827</a>).
+Heat, cold and electrical stimulation serve different purposes. Impaired circulation, sensation or cognition can make a thermal treatment unsafe. Buoyancy can assist movement, whereas whole-body warming can be poorly tolerated. The chapter distinguishes stimulation for pain from stimulation for muscle recruitment and wound healing (<a href="?chapter=55#p825">p825</a>–<a href="?chapter=55#p826">826</a>).
 
 Adapt the environment as well as the person. A bathing aid, an appropriate toilet seat or a device for dressing may restore independence in a specific task. Assess whether the patient can operate it and whether it fits at home. Electronic controls and communication aids can help when movement or speech limits participation (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p829">829</a>).
 
@@ -114,9 +114,9 @@ In clinically stable heart failure with reduced ejection fraction and no active 
 
 Before starting exercise in heart failure, patients must be clinically stable with controlled fluid status for **at least 3 to 4 weeks**. In heart failure trials, cardiac rehabilitation improvements in peak oxygen consumption (VO2) have ranged from **15% to 30%**, and improvements in shortness of breath, activities of daily living, anxiety, depression, and general well-being have ranged from **15% to 50%** each, with quality-of-life gains seen as early as **2 months** after starting the exercise program. Exercise training also yields a **28%** reduction in total mortality and hospitalization and a **29%** reduction in the death rate (<a href="?chapter=55#p830">p830</a>).
 
-In Parkinsonism, auditory rhythm or visual cues can reduce freezing for some patients. In osteoarthritis, strengthening can improve function and reduce pain, but the exercise that provokes pain should be modified or avoided. Following amputation, previous walking ability, the energy demands of prosthetic gait and capacity to learn matter when planning mobility (<a href="?chapter=55#p830">p830</a>–<a href="?chapter=55#p832">832</a>).
+In Parkinsonism, auditory rhythm or visual cues can reduce freezing for some patients. In osteoarthritis, strengthening can improve function and reduce pain, but an exercise that provokes pain should be avoided. Following amputation, previous walking ability, the energy demands of prosthetic gait and capacity to learn matter when planning mobility (<a href="?chapter=55#p831">p831</a>–<a href="?chapter=55#p832">832</a>).
 
-A cardiac rehabilitation program also provides monitoring, risk-factor management and support for adherence. In the large cohort of more than 600,000 older patients cited by Hazzard, participants had lower mortality than nonparticipants. That observation describes outcomes in the cohort and does not quantify an individual patient's expected benefit (<a href="?chapter=55#p830">p830</a>).
+A cardiac rehabilitation program also provides monitoring, risk-factor management and support for adherence. In the large cohort of more than 600,000 Medicare patients cited by Hazzard, participants had lower mortality than nonparticipants. That observation describes outcomes in the cohort and does not quantify an individual patient's expected benefit (<a href="?chapter=55#p830">p830</a>).
 
 In that cohort, participants who attended **25 or more** cardiac rehabilitation sessions had a **20% lower** **5-year** mortality rate than those who attended fewer than **25** sessions (<a href="?chapter=55#p830">p830</a>).
 
@@ -146,7 +146,7 @@ Aerobic capacity training is usually performed for **at least 20 minutes** at **
 
 Functional flexibility requires **at least 90 degrees** of knee flexion to use stairs with a reciprocal gait and **120 to 150 degrees** of shoulder flexion and abduction to reach overhead (<a href="?chapter=55#p825">p825</a>).
 
-Constraint-induced movement therapy (CIMT) forces use of the affected limb for **4 to 6 hours per day** and produced greater upper-extremity motor gains than conventional treatment in people after stroke in a Cochrane review, although between-group differences were not significant at **6 months** (<a href="?chapter=55#p825">p825</a>).
+Constraint-induced movement therapy (CIMT) constrains the less affected limb to force use of the affected limb, typically involving participation in therapy for **4 to 6 hours per day**, and produced greater upper-extremity motor gains than conventional treatment in people after stroke in a Cochrane review, although between-group differences were not significant at **6 months** (<a href="?chapter=55#p825">p825</a>).
 
 For sarcopenia and deconditioning, muscle mass and strength increase when resistance training loads the muscle at **60% to 80%** of one-repetition maximum (**1RM**), performed **2 to 3 times a week** (<a href="?chapter=55#p832">p832</a>).
 
@@ -154,7 +154,7 @@ In pulmonary rehabilitation, patients are usually encouraged to exercise **3 tim
 
 Early after a traditional posterolateral total hip arthroplasty, patients may need to avoid flexing the hip **more than 90 degrees** (<a href="?chapter=55#p832">p832</a>).
 
-At discharge, residual impairments can limit activity and expose the patient to further complications of inactivity. A transition to feasible community exercise extends the gains of a time-limited rehabilitation episode (<a href="?chapter=55#p832">p832</a>–<a href="?chapter=55#p833">833</a>).
+At discharge, residual impairments can limit activity and expose the patient to further complications of inactivity. A transition to feasible community exercise extends the gains of a time-limited rehabilitation episode (<a href="?chapter=55#p832">p832</a>).
 
 ### Levels of post-stroke rehabilitation care (AHA/ASA 2026)
 
@@ -214,19 +214,19 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 ## Key numbers
 
-- Only about **one-third** of eligible patients participate in cardiac rehabilitation, and only **12%** participated in a cohort of more than **600,000** older patients hospitalized for acute coronary syndrome, percutaneous coronary intervention, or coronary artery bypass graft surgery (<a href="?chapter=55#p830">p830</a>).
+- Only about **one-third** of eligible patients participate in cardiac rehabilitation, and only **12%** participated in a cohort of more than **600,000** Medicare patients hospitalized for acute coronary syndrome, percutaneous coronary intervention, or coronary artery bypass graft surgery (<a href="?chapter=55#p830">p830</a>).
 
 - In that cohort, mortality was **2.3%** among cardiac rehabilitation participants compared with **5.3%** among nonparticipants, and **5-year** mortality was **16%** for participants compared with **25%** for nonparticipants (<a href="?chapter=55#p830">p830</a>).
 
 - The Functional Independence Measure (FIM) comprises **18** items scored from **1** (total assistance) to **7** (complete independence), where level **6** indicates modified independence ([IMA required reading: FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15); [FIM scoring note](?chapter=55#ch55-fim-safety)).
 
-- The Barthel Index scores **10** daily activity items in increments of **0, 5, 10, or 15** points, with a total of **100** indicating independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
+- The Barthel Index scores **10** daily activity items at **0, 5, 10, or 15** points, with a total of **100** indicating independence in all tasks (Table 50-2, <a href="?chapter=50#p743">p743</a>).
 
 - Patients with heart failure must be clinically stable with controlled fluid status for **at least 3 to 4 weeks** before starting exercise (<a href="?chapter=55#p830">p830</a>).
 
 - After stroke, aspiration can be silent in up to **one-third** of patients with dysphagia (<a href="?chapter=55#p831">p831</a>).
 
-- Early after a traditional posterolateral hip replacement: avoid crossing the legs and flexing the hip **more than 90 degrees** (<a href="?chapter=55#p832">p832</a>).
+- Early after a traditional posterolateral hip replacement, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out (<a href="?chapter=55#p832">p832</a>).
 
 - Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>).
 
@@ -302,13 +302,13 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5323c51583402673a5d61738"><span>June 2026 Q92</span> Reading a FIM score</a> <a class="study-source-link" href="?chapter=55#ch55-fim-safety" aria-label="FIM scoring note">FIM scoring note</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f7cdd68518d6671b51791c12"><span>2020 Q84</span> Choosing inpatient rehabilitation</a> <a class="study-source-link" href="?chapter=55#p820" aria-label="8e teaching passage, p820">p820</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f7cdd68518d6671b51791c12"><span>2020 Q84</span> Choosing inpatient rehabilitation</a> <a class="study-source-link" href="?chapter=55#p821" aria-label="8e teaching passage, p821">p821</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-93ed9b58f5e9451decd9ae85"><span>June 2022 Q33</span> Readiness to start rehabilitation</a> <a class="study-source-link" href="?chapter=55#p820" aria-label="8e teaching passage, p820">p820</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-93ed9b58f5e9451decd9ae85"><span>June 2022 Q33</span> Readiness to start rehabilitation</a> <a class="study-source-link" href="?chapter=55#p821" aria-label="8e teaching passage, p821">p821</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cb821058a8ec2093841fd0cb"><span>June 2026 Q35</span> Testing ability to climb stairs</a> <a class="study-source-link" href="?chapter=55#p820" aria-label="exam reference, p820">p820</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9e41920180218015f9a52e2c"><span>2020 Q23</span> Support from a quad cane</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="8e teaching passage, p827">p827</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9e41920180218015f9a52e2c"><span>2020 Q23</span> Support from a quad cane</a> <a class="study-source-link" href="?chapter=55#p828" aria-label="8e teaching passage, p828">p828</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f36a867b1cc82a728769c382"><span>June 2022 Q34</span> Which hand holds the cane?</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="8e teaching passage, p827">p827</a></p>
 
@@ -328,7 +328,7 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9bbc0fdb792de2dfb28c9eb8"><span>September 2024 Q83</span> Stairs with an injured leg</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="exam reference, p827">p827</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-403fd909d8963b5766ac33df"><span>June 2025 Q25</span> Rollator and exertional dyspnea</a> <a class="study-source-link" href="?chapter=55#p827" aria-label="exam reference, p827">p827</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-403fd909d8963b5766ac33df"><span>June 2025 Q25</span> Rollator and exertional dyspnea</a> <a class="study-source-link" href="?chapter=55#p828" aria-label="exam reference, p828">p828</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-94046bbc8c7e9ec313c279d7"><span>May 2024 Q29</span> Walking before prosthesis fitting</a> <a class="study-source-link" href="?chapter=55#p828" aria-label="exam reference, p828">p828</a></p>
 
@@ -336,7 +336,7 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7c8fa25ec27c548ea01bc678"><span>May 2024 Q52</span> Posterior hip precautions</a> <a class="study-source-link" href="?chapter=55#p832" aria-label="exam reference, p832">p832</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fda71abd73e488940f33d8a8"><span>June 2022 Q16</span> Home support after pulmonary illness</a> <a class="study-source-link" href="?chapter=55#p820" aria-label="8e teaching passage, p820">p820</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fda71abd73e488940f33d8a8"><span>June 2022 Q16</span> Home support after pulmonary illness</a> <a class="study-source-link" href="?chapter=55#p822" aria-label="8e teaching passage, p822">p822</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7edc67e3460bd7dcaca620c0"><span>June 2023 Q44</span> Exercise in cardiac disease</a> <a class="study-source-link" href="?chapter=55#p830" aria-label="exam reference, p830">p830</a></p>
 
@@ -344,6 +344,6 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ef77c3f440fa29a46ca59282"><span>2020 Q50</span> Painful hemiplegic shoulder</a> <a class="study-source-link" href="?chapter=55#p831" aria-label="8e teaching passage, p831">p831</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=55#p831" aria-label="8e teaching passage, p831">p831</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=62#ch62-praxis" aria-label="Stroke Rehabilitation Clinician Handbook, p15">Handbook p15</a></p>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
