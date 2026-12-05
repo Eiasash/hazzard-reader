@@ -280,7 +280,10 @@ window.HazzardFlashcards = (() => {
       const sourceURL = new URL(location.href);
       sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});sourceURL.hash='';
       if(card.questionId)sourceURL.search = new URLSearchParams({chapter:'bank',q:card.questionId,answerHighlight:card.anchor});
-      else sourceURL.hash = card.anchor;
+      else{
+        sourceURL.hash=card.anchor;
+        if(card.source?.lawCard)sourceURL.searchParams.set('lawCard',card.source.lawCard);
+      }
       source.href = sourceURL.href;
       source.textContent = card.sourceLabel || 'Read the passage · Ch. ' + sourceChapter + ', p. ' + card.page;
       const context = element('flashcardContext');
