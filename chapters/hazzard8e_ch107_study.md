@@ -40,6 +40,7 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 - Eye pain or visual blurring with a facial zoster rash needs systemic antiviral treatment and ophthalmology assessment. The **72-hour** trial window does not preclude treatment for ophthalmic disease or continuing new vesicles. Corneal and uveal injury can threaten sight. Topical ocular anti-inflammatory treatment belongs under ophthalmologic supervision (p1726–1728).
 - Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is **7–10 days**. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).
 - In the United States the book describes recombinant zoster vaccine for immunocompetent adults **50 or older** and reports that at the time ACIP (Advisory Committee on Immunization Practices) had no recommendation for immunocompromised people (p1729–1730).
+- The FDA label does not list immune compromise as a contraindication or precaution for RZV; the book's best practice at the time was to allow RZV in immunocompromised persons case by case, if potential benefit is judged to outweigh the risk, using shared decision (p1730).
 
 > Current practice (not the book): ACIP recommends two doses for adults aged 19 or older who are or will be immunocompromised. The usual interval is 2–6 months. It can be shortened to 1–2 months when completing the series earlier would be beneficial. [CDC clinical considerations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html).
 
@@ -112,6 +113,8 @@ Adjuvanted recombinant zoster vaccine combines recombinant varicella-zoster viru
 Table 107-2 separates occurrence of a reaction from interference with daily life and shows that reactogenicity and Grade 3 reactions **decrease with advancing age** (a separate frailty analysis also found fewer reactions with increasing frailty). Among participants aged **70 or older**, **69%** reported injection-site pain and **4.0%** reported grade 3 pain that prevented normal activity (compared with **89%** and **10%** at ages **50 to 59**). In this group **35%** reported myalgia and **37%** fatigue. Explain that local pain and temporary fatigue are common and usually resolve over **1–3 days**. A strong reaction to the first dose does not reliably predict a similarly strong reaction to the second. For a person living alone, planning meals or errands around the expected brief symptomatic period makes the information practical (p1729–1730).
 
 The book describes a **0.5 mL intramuscular** dose, with two doses ordinarily **2–6 months apart**. A delayed return calls for completion rather than restarting. A prior episode of zoster or earlier live zoster vaccine does not remove the indication in an otherwise eligible older adult. Read the book-era position on immune compromise alongside the labeled current-practice note above. The population eligible for vaccination has changed since the evidence summarized in the text (p1729–1730).
+
+Screening for a prior history of varicella or herpes zoster is not necessary before the first RZV dose (p1729).
 
 ## Exam traps
 

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v413'; // Exam-asked points added to summaries of chapters 27, 30, 39, 42, 53, 81, 83, 95; two lines corrected in chapter 27.
+const CACHE_VERSION = 'v414'; // Exam-asked points added to summaries of chapters 11, 44, 47, 51, 74, 79, 80, 84, 90, 107.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
