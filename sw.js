@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v415'; // Exam-asked points added to summaries of chapters 15, 39, 73, 85, 92, 100.
+const CACHE_VERSION = 'v416'; // Side effects of local prostate cancer treatment added to the chapter 90 summary; last ten chapters checked.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
