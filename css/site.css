@@ -105,6 +105,19 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 .chapter-revision-link,.practice-group>summary,#revisionBack,#redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
 .chapter-revision-link{display:inline-flex;align-items:center;padding:0 14px;margin-block:6px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:650 var(--type-control)/1.3 var(--ui)}
 #copy #chapter-cram:not([open]),#copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
+/* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
+body.revision-focus #copy{display:flex;flex-direction:column}
+body.revision-focus #copy>*{display:none!important}
+body.revision-focus #copy>h1,body.revision-focus #copy>#study-key-numbers,body.revision-focus #copy>#chapter-cram,body.revision-focus #copy>details[data-revision-show]{display:block!important}
+body.revision-focus #copy>.revision-focus-bar{display:flex!important;order:1;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;font:650 var(--type-label)/1.3 var(--ui)}
+body.revision-focus #copy>.revision-focus-bar a{display:inline-flex;align-items:center;box-sizing:border-box;min-block-size:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:650 var(--type-control)/1.3 var(--ui)!important;text-decoration:none!important}
+body.revision-focus #copy>h1{order:0}
+body.revision-focus #copy>details[data-revision-show="asked"]{order:2}
+body.revision-focus #copy>#study-key-numbers,body.revision-focus #copy>details[data-revision-show="points"]{order:3}
+body.revision-focus #copy>#chapter-cram{order:4}
+body.revision-focus #chapter-cram>summary{position:relative;color:transparent}
+body.revision-focus #chapter-cram>summary::marker{color:var(--ink)}
+body.revision-focus #chapter-cram>summary::after{content:"Memory aids";position:absolute;inset-inline-start:calc(12px + 1.25em);color:var(--ink)}
 #panel .practice-group{border-block-end:1px solid var(--rule);padding:4px 0}
 #panel .practice-group>summary{display:list-item;align-content:center;padding:10px 6px;cursor:pointer;font:650 var(--type-control)/1.4 var(--ui);color:var(--ink)}
 #panel .practice-group .practice-routes{margin:2px 0 10px}
