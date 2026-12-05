@@ -152,8 +152,6 @@ Arthritis or chronic joint pain affects **60%** of adults aged **65 years or old
 
 <a href="?chapter=68#p1067">Page 1067</a> states knee OA is twice as prevalent in men. In the Framingham cohort of older adults, symptomatic knee OA was more frequent in women (11%) than men (7%). [Framingham Osteoarthritis Study, prevalence results](https://pubmed.ncbi.nlm.nih.gov/3632732/).
 
-**Book claim to flag**: the chapter states knee OA prevalence is "two times higher in men than women" (<a href="?chapter=68#p1067">p1067</a>) — worth double-checking against other sources before quoting, since knee OA is more commonly described as female-predominant elsewhere
-
 **Focal facial neuralgia.** Refractory facial pain can interfere with speaking, chewing and swallowing. Trigeminal-protocol MRI can assess compression or a mass. A targeted block can both localize a pain generator and reduce symptoms, particularly when sedating oral treatments are poorly tolerated. The chapter pairs a posterior superior alveolar block with V2 and an inferior alveolar block with V3. Refractory symptoms may justify neurosurgical assessment (<a href="?chapter=68#p1067">p1067</a>).
 
 Nonpharmacologic options—including physical therapy (with low-impact aquatic exercise for chronic pain and stiffness), cognitive behavioral therapy, acceptance and commitment therapy, biofeedback, mindfulness-based stress reduction, acupuncture, and massage—all play a valuable role, especially when patients cannot tolerate medications or procedures (<a href="?chapter=68#p1067">pp. 1067</a>–<a href="?chapter=68#p1068">1068</a>).
