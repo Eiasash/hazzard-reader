@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v400'; // Highlight flashcards, weakest chapters and notebook search.
+const CACHE_VERSION = 'v401'; // Quick revision page cites and question links sit inline at citation size.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
