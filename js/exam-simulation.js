@@ -197,7 +197,7 @@ window.HazzardSimulation = (() => {
         }
         const studyChapter=target.chapter&&examRefs?.study?.[target.chapter]?target.chapter:(/^\d+$/.test(String(q.chapter||''))&&examRefs?.study?.[String(q.chapter)]?String(q.chapter):null);
         if(studyChapter){
-          const studyLink=document.createElement('a');studyLink.href='?chapter='+encodeURIComponent(studyChapter+'s')+'&examBack=1';studyLink.className='mcq-page-link';studyLink.dataset.standaloneLink='1';studyLink.textContent='Study: Chapter '+studyChapter;
+          const studyLink=document.createElement('a');studyLink.href='?chapter='+encodeURIComponent(studyChapter+'s')+'&examBack=1';studyLink.className='mcq-page-link';studyLink.dataset.standaloneLink='1';studyLink.textContent='Summary: Chapter '+studyChapter;
           wrap.append(studyLink);
         }
         sourceEl.prepend(wrap);

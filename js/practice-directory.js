@@ -84,8 +84,11 @@ window.HazzardPracticeDirectory = (() => {
   function mount(host, rows, {chapter, answers, saved, signal, resume}) {
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
-    let kind=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'past');
+    const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
+    let kind=chosen || 'past';
     if(!kinds.some(([key])=>key===kind))kind='past';
+    // A chapter with no official questions opens on the questions it does have.
+    if(!chosen&&chapter!=='bank'&&rows.length&&!rows.some(q=>q.kind==='past'))kind='all';
     let term=prior.term??params.get('term')??'',limit=Number(prior.limit)||PAGE;
     const page=element('div','mcq-page practice-directory'),list=element('ol','directory-list');
     const title=element('h1',chapter==='bank'?'practice-sr-title':'',chapter==='bank'?'Browse questions':'Chapter questions');
@@ -145,7 +148,7 @@ window.HazzardPracticeDirectory = (() => {
         meta.textContent=labels.join(' · ');a.append(text,meta);li.append(a);frag.append(li);
       }
       list.replaceChildren(frag);more.hidden=filtered.length<=limit;
-      if(!filtered.length)count.textContent=term?'No questions match this search.':'No questions in this source.';
+      if(!filtered.length)count.textContent=term?'No questions match this search.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':'No questions in this source.';
     };
     let searchTimer=null;
     signal.addEventListener('abort',()=>clearTimeout(searchTimer));
