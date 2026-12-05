@@ -48,6 +48,8 @@ An older adult who has taken a diuretic during several days of diarrhea may have
 
 For an intrinsic lesion, look for evidence of damage within the parenchyma. Hemolytic–uremic syndrome injures small vessels, prolonged seizures can release myoglobin that injures tubules, and pyelonephritis involves the renal interstitium. For postrenal AKI, look for a distended bladder, prostatic obstruction or severe fecal impaction. Unilateral obstruction seldom markedly elevates creatinine when the other kidney works normally. In <a href="?chapter=83#book-table-83-1">Table 83-1</a>, acute cardiac failure from malignant hypertension is classified under prerenal cardiac failure, whereas hemolytic–uremic syndrome is listed under intrinsic vasculitis (<a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
+In Table 83-1, malnutrition is a prerenal cause (the text groups it with nephrotic syndrome and liver dysfunction as causes of hypoalbuminemia and low intravascular oncotic pressure), and the calcium abnormality listed under renal or intrinsic causes is hypercalcemia; hypocalcemia is not listed (Table 83-1, p1281).
+
 Acute kidney injury is categorized by anatomic mechanism into prerenal, intrarenal (intrinsic), and postrenal causes (<a href="?chapter=83#book-table-83-1">Table 83-1</a>, <a href="?chapter=83#p1281">p1281</a>–<a href="?chapter=83#p1282">1282</a>).
 
 Risk factors for contrast-induced acute kidney injury (CI-AKI) include older age, CKD, diabetes, heart failure, volume depletion, and concurrent nephrotoxins (<a href="?chapter=83#p1282">p1282</a>).
@@ -129,6 +131,8 @@ Uremic pruritus affects up to **40%** of patients with ESKD. Low-dose gabapentin
 Phosphate retention and reduced production of active vitamin D stimulate PTH release. Older dialysis patients experience more bone pain and pathological fractures, and older women may have less bone mineral than younger women with similar dialysis duration. These observations do not imply greater hyperphosphatemia or more severe renal osteodystrophy at older ages. Active vitamin D concentrations showed no correlation with age in the group described. Osteoporosis can coexist with renal osteodystrophy. A history of falls alone does not identify the bone disorder or establish an indication for alendronate (<a href="?chapter=83#p1295">p1295</a>).
 
 In secondary hyperparathyroidism, parathyroid hormone (PTH) can begin rising at a GFR of **40 mL/min**, and older dialysis patients also have a higher incidence of vascular or metastatic calcification than younger dialysis patients (<a href="?chapter=83#p1295">p1295</a>).
+
+Treatment of renal osteodystrophy and secondary hyperparathyroidism in the geriatric renal patient is similar to that in younger patients: a low-phosphate diet and phosphate binders for hyperphosphatemia, and parathyroidectomy or a trial of a calcimimetic for refractory hyperparathyroidism (p1295).
 
 Oral pyridoxine (vitamin B6) supplementation at **50 mg/day** may help older dialysis patients with malnutrition (<a href="?chapter=83#p1295">p1295</a>).
 

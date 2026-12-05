@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v413",
+      "date": "2026-12-05",
+      "changes": [
+        "Next most-asked chapters checked against the book and the past exams (27, 83, 67, 1, 95, 49, 72, 31): 12 exam-asked points added where a summary lacked them, 2 lines in Perioperative care corrected",
+        "Chapter 1 Israeli context: the exam-edition (2024 yearbook) figures now stand beside the newer 2025 ones"
+      ]
+    },
+    {
       "version": "v412",
       "date": "2026-12-05",
       "changes": [
