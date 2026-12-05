@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v405",
+      "date": "2026-12-05",
+      "changes": [
+        "A plain message when phone storage is full; a repeated note removed from the chapter 68 summary"
+      ]
+    },
+    {
       "version": "v404",
       "date": "2026-12-05",
       "changes": [
