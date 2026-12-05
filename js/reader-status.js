@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v403', RELEASED = '05.12.2026';
+  const VERSION = 'v404', RELEASED = '05.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -77,8 +77,8 @@
         progress?'Downloading for offline use · '+progress+'%':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
+      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : 'Update ready - tap to reload'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
-      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? 'Update downloading - tap again in a moment' : 'Update ready - tap to reload'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
@@ -90,7 +90,7 @@
       updateButton.textContent = text;
       updateButton.disabled = applying;
       const chapterUpdate = document.querySelector('[data-chapter-update]');
-      if (chapterUpdate) { chapterUpdate.hidden = !waiting(); chapterUpdate.disabled = applying || !navigator.onLine; chapterUpdate.onclick = applyUpdate; }
+      if (chapterUpdate) { chapterUpdate.hidden = !waiting(); chapterUpdate.disabled = applying; chapterUpdate.onclick = applyUpdate; }
       const at = window.HazzardStorage?.status.snapshotAt;
       const time = at ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jerusalem', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(at) : 'none yet';
       detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time + ((saveError || updateError) ? ' - ' + (saveError || updateError) : '');
@@ -212,7 +212,7 @@
       render();
     }
     async function applyUpdate(event) {
-      if (!waiting() || !navigator.onLine) return;
+      if (!waiting()) return;
       event.preventDefault(); event.stopImmediatePropagation();
       if (applying) return;
       window.HazzardStorage?.requestPersistence();
@@ -281,7 +281,7 @@
       }
     }
     updateButton.addEventListener('click', applyUpdate, true);
-    addEventListener('online', () => { requestStatus(); if (prepareError && !retryRebuild) registerReader(); });
+    addEventListener('online', () => { updateError = ''; requestStatus(); if (prepareError && !retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('visibilitychange', () => {
