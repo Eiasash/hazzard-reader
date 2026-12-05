@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v406'; // Study pages checked against the book for the most-asked chapters.
+const CACHE_VERSION = 'v407'; // Chapters with no official questions open on their practice questions; label and link-size fixes.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
