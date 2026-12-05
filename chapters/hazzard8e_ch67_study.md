@@ -72,6 +72,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 - Palliative care addresses serious-illness symptoms, stress and quality of life for patients and families; it can accompany curative treatment at any stage. Primary palliative care includes symptom care, coordination, communication and caregiver support. (p. 1045)
 <a id="p1047"></a>
 - Trials support quality-of-life and family benefits; noncancer evidence includes less emergency use, hospitalization and symptom burden. Dementia trials have been least promising. (p. 1047)
+- Early palliative care alongside chemotherapy and radiotherapy in metastatic non-small-cell lung cancer: better quality of life, less depression and longer median survival in one randomized trial (**12 vs 8.9 months**) (p. 1047). *Asked June 2026.*
 
 ### Assessment & planning
 - Prognostication involves estimating, communicating and interpreting prognosis; compare time to benefit with life expectancy. (p. 1050)
@@ -81,12 +82,15 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 ### Management & drugs
 <a id="p1048"></a>
 - Advanced dementia: offer assisted oral feeding; feeding tubes have not improved survival, quality of life, aspiration prevention or pressure-ulcer healing. (p. 1048)
+- Feeding tubes in advanced dementia have been associated with **new pressure-ulcer development**; healing of an existing ulcer has not been shown to improve (p. 1048). *Asked June 2025.*
 - Pain may drive behavioral symptoms: acetaminophen was the first step for most patients in a stepwise trial; opioids may be tried for nonresponders. Antipsychotics are not first-line behavioral treatment. (p. 1048)
+- When severe dementia prevents a reliable self-report, **PAINAD** rates pain from observed breathing, negative vocalization, facial expression, body language and consolability (p. 1048). *Asked June 2023.*
 - Aspiration-pneumonia antibiotics in advanced dementia were associated with longer survival, not better comfort; intravenous treatment or hospitalization was associated with the greatest discomfort. Align infection treatment with goals. (p. 1048)
 - Frailty care: consider reversibility, treatment burden and patient goals; a therapeutic trial can clarify potential, with renewed goals discussion if function does not improve. (p. 1049)
 
 ### Exam traps
 - Palliative care does not require stopping curative therapy. (p. 1045)
+- Symptom burden: dementia's physical symptoms can be **comparable to those of advanced cancer**, alongside prolonged disability (p. 1047). *Asked December 2021.*
 - ACP is more than a completed form; preferences may change. (p. 1052)
 
 ## Recall

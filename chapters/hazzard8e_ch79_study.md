@@ -119,19 +119,26 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 **Diagnosis**
 - Measure after at least **5 minutes** seated rest with feet on the floor, appropriate cuff and standardized technique (p1222).
 - Diagnose hypertension from repeated averaged readings rather than a single value; the chapter describes averaging at least **9 readings** across **3 separate office visits**, or using **24-hour** ambulatory or home blood pressure measurements (p1219, p1222).
+- Table 79-1 categories: normal below 120 **and** below 80; elevated 120–129 **and** below 80; **stage 1 130–139 or 80–89**; **stage 2 at least 140 or at least 90**; if the two numbers differ, use the higher category (p1221). *Asked June 2023 Basic.*
 - The chapter's cited guideline lowered the systolic diagnostic threshold to **130 mm Hg** (p1220).
+- More than **90%** of older hypertensive patients have essential hypertension, mostly systolic; primarily **diastolic** hypertension, especially of relatively abrupt onset, merits careful evaluation focused on a **renovascular cause** (p1222). *Asked June 2023 Basic.*
 - Assess kidney disease and proteinuria, retinal and cardiac target-organ effects, overall cardiovascular risk, frailty, and comorbidities (p1223).
+- Evaluation also needs a complete medication review (for example corticosteroids, NSAIDs including COX-2 inhibitors); **sleep apnea** is highly prevalent in older hypertensive patients; pheochromocytoma is rare, but an autopsy study suggests its incidence increases with age (p1222). *Asked June 2023 Basic.*
 
 **Targets & management**
 - For ambulatory community-living older adults, p1223 summarizes the goal as **130 mm Hg**. Pages 1219 and 1225, and the 2017 guideline, specify **below 130** if average systolic pressure is at least 130. Substantial comorbidity or limited life expectancy calls for individualized judgment.
   > Current practice (not the book): In pooled individual-patient data from six BP-target trials (n = 27,414, age ≥60, mean 70), intensive BP lowering reduced MACE (major adverse cardiovascular events) by 21% (HR 0.79) and prevented 1 MACE per 200 patients in 19.1 months and 1 per 100 in 34.4 months (95% CI 22.7–59.8; a July 2022 erratum corrected a Key Points transposition of 100 and 200 patients), supporting consideration when life expectancy exceeds 3 years and caution when it is under 1 year — Chen et al., JAMA Intern Med 2022 (corrected).
 - SPRINT compared systolic targets below **120** versus **140 mm Hg**. In participants at least **75**, intensive treatment reduced the primary cardiovascular outcome by **34%** and all-cause mortality by **33%** (p1223).
 - Support sodium reduction, weight management and physical activity; lifestyle changes remain useful alongside medication (p1224).
+- Stage 1 hypertension: lifestyle modification is tried for **6 months**; if it fails to bring pressure to goal, a **thiazide-type diuretic** is the most commonly recommended initial medication (p1225). *Asked June 2023 Basic.*
 - Select medication using comorbid indications, tolerability, cost and regimen simplicity; achieved BP reduction matters more than class alone (pp1224–1225).
+- Stage 2 hypertension will almost certainly need at least **two drugs**, so two are started at the outset: most often a thiazide-type diuretic plus a second agent chosen by compelling indication or synergy (e.g. an ACE inhibitor) (p1225). *Asked June 2025.*
 
 **Drugs & cautions**
 - Thiazide-type diuretics, angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and calcium-channel antagonists are options for initial therapy; ACE inhibitors and ARBs are often used in patients with type 2 diabetes or heart failure (p1225).
+- Table 79-4 recommends calcium-channel antagonists for **systolic hypertension** and coronary artery disease, with caution in left ventricular dysfunction (p1226). *Asked 2020.*
 - Beta blockers are not initial therapy solely for hypertension in older adults without a compelling indication (p1225).
+- Compelling indications for beta blockers: secondary prevention after **myocardial infarction**, coronary artery disease, or selected patients with systolic dysfunction; type 2 diabetes and glucose intolerance are among the listed cautions (p1226). *Asked June 2022.*
 - Hazzard says α1-receptor antagonist therapy should be considered as monotherapy only in men in whom it may help symptoms of benign prostatic hypertrophy, or in combination with another antihypertensive agent (p1226).
 - Monitor supine and upright pressure: treatment-related hypotension may present as weakness or fatigue rather than classic dizziness (p1223).
 
@@ -139,6 +146,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - If seated systolic pressure cannot fall below **130 mm Hg** without postural hypotension, consider a standing-pressure-based target (p1223).
 - SPRINT's dementia reduction was not statistically significant, although mild cognitive impairment was reduced; do not describe definite dementia prevention (p1223).
 - Individual treatment goals still matter even when trials demonstrate benefit in community-dwelling frail subgroups (p1223).
+- Osteoporosis does not exclude a thiazide: thiazides can improve **bone mineral density**; hyponatremia, gout, potassium loss and troublesome urinary frequency are what can alter the choice (p1226). *Asked June 2025, 2020.*
 
 ## Exam questions
 

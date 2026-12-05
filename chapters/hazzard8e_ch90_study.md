@@ -20,6 +20,7 @@ Study summary of Chapter 90; the book and the full chapter are the reference.
 
 **Advanced disease & treatment**
 - Androgen-deprivation therapy (ADT) is the initial hormonal approach for advanced disease or relapse after local treatment; timing for isolated biochemical recurrence is controversial (p1416). Medical castration can use an LHRH (luteinizing hormone–releasing hormone) agonist, with an antiandrogen started beforehand in metastatic disease to prevent testosterone flare; orchiectomy is a surgical alternative.
+- In known metastatic disease, antiandrogen cover begins **7–10 days before** the LHRH agonist and lasts at least **30 days**, to blunt the initial testosterone surge (p1416). *Asked June 2023.*
 - ADT can reduce bone density by **2–3% per year** initially and increases fracture risk; assess bone health and consider indicated protective therapy (p1417).
 - Docetaxel has demonstrated survival benefit in castration-resistant disease. Mitoxantrone offers palliation but lacks demonstrated survival benefit (p1418).
 - Among the **bisphosphonates** tested in advanced prostate cancer, only zoledronic acid has demonstrated benefit for bone metastases; assess renal function and dental health because renal toxicity and osteonecrosis of the jaw are concerns (p1418).
