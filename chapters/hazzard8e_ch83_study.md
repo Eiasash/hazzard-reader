@@ -196,23 +196,89 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 
 ## Key numbers
 
-- NSAID use **doubles** the risk of acute kidney injury in adults **older than 65 years** (<a href="?chapter=83#p1282">p1282</a>).
+**CKD: definition and progression**
+
+- CKD is any of these lasting **more than 3 months**: eGFR **below 60 mL/min/1.73 m²**, urine albumin-to-creatinine ratio **above 30 mg/g**, hematuria, urinary casts or a structural abnormality on kidney imaging (<a href="?chapter=83#p1278">p1278</a>).
 
 - Historically, kidney function in untreated chronic nephropathies such as diabetic nephropathy was estimated to decline by **7 to 10 mL/min per year** (<a href="?chapter=83#p1290">p1290</a>).
 
+- The book's blood pressure target in CKD is systolic **120 to 130 mm Hg** with diastolic **below 90 mm Hg** (<a href="?chapter=83#p1279">p1279</a>).
+
+- Current practice (not the book): KDIGO 2024 suggests a standardized office systolic BP below 120 mm Hg if tolerated in adults with hypertension and CKD; choose a less intensive target with symptomatic orthostasis, frailty or limited life expectancy.
+
+- **Combining an ACEI with an ARB** is generally not advised, because the combination is associated with increased complications (<a href="?chapter=83#p1279">p1279</a>).
+
+- **SGLT2 inhibitors and GLP-1 receptor agonists** should be considered in type 2 diabetes with CKD; data on benefit in nondiabetic CKD are still emerging (<a href="?chapter=83#p1280">p1280</a>).
+
+- Current practice (not the book): KDIGO 2024 recommends an SGLT2 inhibitor in CKD with type 2 diabetes and eGFR ≥20; with or without diabetes, strong indications include eGFR ≥20 with ACR ≥200 mg/g, or heart failure. Continue below eGFR 20 if tolerated.
+
+- A low-protein diet (**0.5 to 0.6 g/kg per day**) may reduce progression to ESKD in **CKD stages 4 to 5**, with monitoring for malnourishment; restriction does not appear to slow nondiabetic CKD of stage 3 or lower (<a href="?chapter=83#p1280">p1280</a>).
+
+- Current practice (not the book): KDIGO 2024 generally suggests protein 0.8 g/kg/day in CKD G3–G5; restriction must be individualized in older adults, and frailty or sarcopenia can favor higher protein and energy targets.
+
+**Acute kidney injury**
+
 - Acute kidney injury by urine output: nonoliguric is **above 400 mL/day**, oliguric is **100 to 400 mL/day**, and anuric is **below 100 mL/day**; nonoliguric AKI carries better outcomes (<a href="?chapter=83#p1280">p1280</a>).
+
+- Current practice (not the book): KDIGO 2012 defines AKI by a creatinine increase ≥0.3 mg/dL within 48 hours, a rise to ≥1.5 times baseline within seven days, or urine output <0.5 mL/kg/h for at least six hours.
+
+- Table 83-1 puts **liver disease** under **prerenal** AKI (redistribution of extracellular volume); hepatorenal syndrome is listed separately under intrinsic injury (<a href="?chapter=83#p1281">p1281</a>). *Asked June 2026.*
+
+- In Table 83-1, **hemolytic–uremic syndrome** is an intrinsic cause of AKI (under vasculitis), while acute cardiac failure from malignant hypertension is classed as **prerenal** (<a href="?chapter=83#p1281">p1281</a>). *Asked May 2024.*
+
+- Drugs commonly associated with AKI are **NSAIDs, diuretics, ACEIs, ARBs and antibiotics** (<a href="?chapter=83#p1282">p1282</a>). *Asked June 2022.*
+
+- NSAID use **doubles** the risk of acute kidney injury in adults **older than 65 years** (<a href="?chapter=83#p1282">p1282</a>).
+
+- Urgent dialysis in AKI is for **life-threatening, medically refractory** fluid, electrolyte (such as potassium) or acid–base abnormalities and for symptomatic uremia (<a href="?chapter=83#p1283">p1283</a>). *Asked December 2021.*
+
+**Nephrotic and glomerular disease**
 
 - Nephrotic syndrome is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>).
 
+- **Diabetic nephropathy** may be the most common cause of nephrotic syndrome in adults; minimal change disease is most common in children, with a second peak in adults older than age **50** (<a href="?chapter=83#p1285">p1285</a>). *Asked May 2024.*
+
 - Among older adults biopsied for isolated nephrotic syndrome, minimal change disease accounts for approximately **15%** and membranous nephropathy for approximately **30% to 40%** (<a href="?chapter=83#p1285">p1285</a>).
+
+**Interstitial and renovascular disease**
+
+- Most acute interstitial nephritis in older adults is drug-induced (antibiotics, proton pump inhibitors, NSAIDs, diuretics); **stopping the offending drug** is the single most important step (<a href="?chapter=83#p1287">p1287</a>).
+
+- In the **CORAL** trial (**947** patients, median follow-up **3.6 years**), renal revascularization gave no benefit over medical management alone (<a href="?chapter=83#p1289">p1289</a>).
+
+**Starting dialysis**
+
+- Trials of earlier dialysis start (GFR **10 to 15 mL/min/1.73 m²**) showed **no significant benefit** over later start (GFR **7 mL/min/1.73 m²**) (<a href="?chapter=83#p1291">p1291</a>).
+
+- A **time-limited trial of dialysis** has its length fixed in advance, usually **4 to 6 weeks** (<a href="?chapter=83#p1293">p1293</a>).
+
+**Complications of kidney failure**
 
 - PTH can rise at a GFR of **40 mL/min**, one of the earliest detectable abnormalities in kidney failure (<a href="?chapter=83#p1295">p1295</a>).
 
+- Older patients on dialysis have a higher incidence of **bone pain**, pathologic fracture and vascular or metastatic calcification than younger patients (<a href="?chapter=83#p1295">p1295</a>). *Asked June 2026.*
+
+- Anemia of CKD is typically normochromic and normocytic and develops around GFR **35 mL/min**; the book's conservative hemoglobin target is near **11.5** (printed as mg/dL; hemoglobin is measured in g/dL) (<a href="?chapter=83#p1294">p1294</a>).
+
+- Current practice (not the book): KDIGO 2026 (recommendation 3.3.1): in adults receiving an ESA (erythropoiesis-stimulating agent), target hemoglobin below 11.5 g/dL.
+
+- The book speaks of "functional" iron deficiency when ferritin is **below 500 ng/mL** or transferrin saturation is **below 30%** (<a href="?chapter=83#p1294">p1294</a>).
+
+- Current practice (not the book): KDIGO 2026 (recommendation 2.1) suggests starting iron in anemic patients receiving hemodialysis when both ferritin is ≤500 ng/mL and transferrin saturation is ≤30%.
+
 - Itching reported in up to **40%** of patients with kidney failure (<a href="?chapter=83#p1296">p1296</a>).
+
+- For uremic itch on hemodialysis the book supports **low-dose gabapentin**; diphenhydramine and hydroxyzine should be avoided if at all possible (anticholinergic adverse events in older adults) (<a href="?chapter=83#p1296">p1296</a>). *Asked June 2026, May 2024.*
+
+- On dialysis, follow **weight, dietary intake and albumin** together and use a **renal dietitian** to find acceptable substitutions; low albumin by itself does not diagnose malnutrition (<a href="?chapter=83#p1291">p1291</a>, <a href="?chapter=83#p1295">p1295</a>). *Asked June 2025.*
+
+**Prognosis and stopping dialysis**
+
+- 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>; **50%** in Key Clinical Points, <a href="?chapter=83#p1278">p1278</a>).
 
 - **87%** of nursing home residents died or had decreased functional status within the first year of dialysis (<a href="?chapter=83#p1296">p1296</a>).
 
-- 1-year survival after dialysis initiation for octogenarians and nonagenarians: **54%** (<a href="?chapter=83#p1296">p1296</a>; **50%** in Key Clinical Points, <a href="?chapter=83#p1278">p1278</a>).
+- When a cognitively intact patient asks to stop hemodialysis, first ask what has become intolerable, explore **depression**, pain, transport burden or loss of independence, and document decision-making capacity (<a href="?chapter=83#p1296">p1296</a>–<a href="?chapter=83#p1297">1297</a>). *Asked June 2023.*
 
 ## Israeli context
 

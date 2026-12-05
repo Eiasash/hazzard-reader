@@ -138,17 +138,75 @@ Depression that is medically complex, accompanied by cognitive impairment, or ma
 
 ## Key numbers
 
+**Epidemiology and presentation**
+
+- Major depression affects about **5%** of older adults, less than in younger age groups; with advancing age the chance of becoming depressed stays similar, but the **likelihood of remaining depressed is higher** (<a href="?chapter=65#p1007">p1007</a>).
+
 - In primary care, about **5%** of older adults have clinically significant depression; about half are recognized and diagnosed, and of those only about **1 in 5** receives guideline-concordant care, meaning only about **10%** of depressed older adults receive "adequate" care (<a href="?chapter=65#p1012">p1012</a>).
 
-- In the largest geriatric depression treatment trial to date, **51%** of older adults preferred counseling or psychotherapy compared with **38%** who preferred antidepressants (<a href="?chapter=65#p1014">p1014</a>).
+- Late-life depression is associated with cognitive impairment: new concentration and recall difficulties after a major loss that improve as mood recovers can reflect a **reversible depressive contribution**, though cognitive follow-up is still warranted (<a href="?chapter=65#p1008">p1008</a>). *Asked June 2022.*
+
+- **Female sex** is associated with vulnerability to prolonged grief, but symptoms two weeks after a loss do not establish prolonged grief disorder; in adults DSM-5-TR requires at least **12 months** after the death (American Psychiatric Association, Prolonged Grief Disorder; grief in the book: <a href="?chapter=66#p1024">p1024</a>). *Asked June 2022.*
+
+**PHQ-9 screening and diagnosis**
 
 - On the PHQ-9, scores of **5 to 9** indicate mild, generally subsyndromal depression, whereas scores of **10 or higher** typically correlate with major depression and warrant further evaluation (<a href="?chapter=65#p1012">p1012</a>).
 
+- For the provisional diagnosis, **five or more** qualifying symptoms that include low mood or loss of interest, together with impaired function, point to assessment for a **major** episode (<a href="?chapter=65#p1011">p1011</a>). *Asked May 2024.*
+
+- Symptoms in **questions 1–8** reported only on “several days” add to the severity total but give **zero qualifying symptoms** (any endorsement of item 9 counts); **minor depression** needs **2 to 4** qualifying symptoms, including item 1 or 2, plus functional impairment (<a href="?chapter=65#p1010">p1010</a>–<a href="?chapter=65#p1011">1011</a>). *Asked June 2025, May 2024.*
+
+- For **minor depression**, Figure 65-2 advises **watchful waiting** and supportive counseling, with an antidepressant or brief psychotherapy added if there is no improvement after **one or more months** (<a href="?chapter=65#p1011">p1011</a>). *Asked June 2025.*
+
+**Suicide risk and pain**
+
+- The suicide and safety checklist (Figure 65-3) is triggered by **PHQ question 9 scored 1 or higher**, **MADRS question 10 scored 3 or higher**, or **QIDS-SR question 12 scored 1 or higher** (<a href="?chapter=65#p1013">p1013</a>).
+
+- Figure 65-3 lists **insomnia** and acute or chronic stressors such as **caregiving**, finances and grief among suicide risk factors, alongside protective factors such as reasons for living and supports (<a href="?chapter=65#p1013">p1013</a>). *Asked June 2023.*
+
+- **Uncontrolled pain** is a significant factor in suicidal ideation and a risk factor for completed suicide, particularly in **older men** (<a href="?chapter=65#p1018">p1018</a>); among patients with **cancer** there is a strong relationship between pain and depression (<a href="?chapter=88#p1392">p1392</a>). *Asked December 2021.*
+
+**Choosing treatment**
+
+- Antidepressants show **no evidence of benefit** in minor or subsyndromal depression, although it harms health and quality of life much as major depression does (<a href="?chapter=65#p1012">p1012</a>). *Asked June 2026.*
+
+- In the largest geriatric depression treatment trial to date, **51%** of older adults preferred counseling or psychotherapy compared with **38%** who preferred antidepressants (<a href="?chapter=65#p1014">p1014</a>).
+
+- **Placebo responses** in antidepressant trials are often quite large, especially in less severe depression; some meta-analyses suggest a drug effect beyond placebo only in more severe cases (<a href="?chapter=65#p1014">p1014</a>). *Asked June 2026, June 2025.*
+
 - Most antidepressants take **6 to 8 weeks** to have a measurable effect (<a href="?chapter=65#p1014">p1014</a>).
+
+- A tolerated low starting dose without full benefit (for example **sertraline 50 mg** or **escitalopram 5 mg**) is **titrated up gradually and reassessed**, giving an adequate single-agent trial before switching or adding a second medicine (<a href="?chapter=65#p1015">p1015</a>). *Asked June 2022, 2020.*
+
+- Current practice (not the book): In OPTIMUM (2023), adults aged 60 or older with treatment-resistant depression had better well-being after aripiprazole augmentation than after a switch to bupropion; falls were most frequent with bupropion augmentation.
+
+- Depression in **dementia**: antidepressants **do not generally work**, so behavioral and caregiver-support interventions are favored (<a href="?chapter=65#p1015">p1015</a>). *Asked May 2024.*
+
+**Drug cautions and stopping**
+
+- Differences between antidepressant classes and drugs are subtle and **no single treatment has clear superiority** (<a href="?chapter=65#p1014">p1014</a>); the drugs carry risks, particularly **falls, SIADH and mortality** (<a href="?chapter=65#p1012">p1012</a>).
+
+- **Paroxetine** has a strong anticholinergic burden (2023 AGS Beers Criteria: avoid) and raises delirium and urinary-retention risk in older adults with cognitive impairment or prostatic enlargement; citalopram has less anticholinergic activity (<a href="?chapter=60#p929">p929</a>). *Asked September 2024, June 2022.*
+
+- **Citalopram** can prolong the **QT interval** in a dose-related fashion, predisposing to torsades de pointes (<a href="?chapter=60#p929">p929</a>). *Asked June 2022.*
+
+- Combining **tramadol with venlafaxine** raises concern for **serotonin toxicity**, as both enhance serotonergic signaling; serotonin syndrome is also possible with citalopram (2023 AGS Beers Criteria; FDA prescribing information; antidepressant table: <a href="?chapter=60#p929">p929</a>). *Asked September 2024, 2020.*
+
+- **Discontinuation symptoms** include insomnia and vivid, excessive dreaming, with sweating, chills, dizziness, flu-like symptoms, gastrointestinal upset, depressed mood, vertigo, numbness and shock-like sensations; they can be mistaken for relapse or lack of efficacy (<a href="?chapter=65#p1015">pp1015</a>–<a href="?chapter=65#p1016">1016</a>). *Asked May 2024.*
+
+- Most SSRIs, SNRIs, and mirtazapine are tapered over **2 to 4 weeks**, tricyclics require several months, and Hazzard states that fluoxetine does not require tapering (<a href="?chapter=65#p1016">p1016</a>).
+
+- Current practice (not the book): NICE NG222 (2022): reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down; at 40–60 mg/day, withdraw gradually.
+
+**Electroconvulsive therapy**
+
+- Modern **ECT is safe, with few side effects**, and is by far the **most effective** treatment for depression (<a href="?chapter=65#p1014">p1014</a>). *Asked June 2025.*
 
 - Electroconvulsive therapy achieves response rates over **80%** and remission rates over **60%** in most studies, and short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>).
 
-- Most SSRIs, SNRIs, and mirtazapine are tapered over **2 to 4 weeks**, tricyclics require several months, and Hazzard states that fluoxetine does not require tapering (<a href="?chapter=65#p1016">p1016</a>).
+- Hazzard gives the average initial ECT course as **3–6 treatments per week for 2–4 weeks** (<a href="?chapter=65#p1014">p1014</a>).
+
+- Current practice (not the book): ECT is commonly given 2–3 times weekly, often for 6–12 treatments; some patients experience longer-lasting gaps in autobiographical memory (American Psychiatric Association, What Is Electroconvulsive Therapy?).
 
 ## Israeli context
 

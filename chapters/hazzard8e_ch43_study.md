@@ -122,21 +122,73 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 
 ## Key numbers
 
+**How common, how harmful**
+
+- In community studies, **32% to 40%** of people aged 65 and older fall, rising to **40% to 50%** beyond age 75 (<a href="?chapter=43#p633">p633</a>).
+
 - Prospective studies in residential aged care facilities report fall incidence rates between **30% and 56%** (<a href="?chapter=43#p633">p633</a>).
 
 - Around **37% to 56%** of all falls cause minor injuries, and **10% to 15%** cause major injuries (<a href="?chapter=43#p633">p633</a>).
 
+**Risk factors and medicines**
+
+- Dementia, stroke, advanced age, reduced peripheral sensation and depression are among the **strong-evidence** predictors of falls (<a href="?chapter=43#p635">p635</a>). *Asked June 2023, 2020.*
+
 - Psychoactive medications lead to a **two- to threefold** increased risk of falls and a **twofold** increased risk of hip fracture, and use of **four or more** medications also carries strong evidence (<a href="?chapter=43#p634">p634</a>, <a href="?chapter=43#book-table-43-1">Table 43-1</a>, <a href="?chapter=43#p635">p635</a>).
+
+- The drug classes consistently linked to falls are **antidepressants** (escitalopram is one), **antipsychotics** and **benzodiazepines** (<a href="?chapter=43#p634">p634</a>). *Asked June 2025, 2020.*
+
+- Fall risk is significantly increased in the **24 hours** after an antihypertensive is started or its dose is changed (<a href="?chapter=43#p636">p636</a>).
+
+- **Orthostatic hypotension** has a weaker association with falls in community cohorts, yet a symptomatic postural drop still deserves attention in a person who falls on standing (<a href="?chapter=43#p634">p634</a>–<a href="?chapter=43#p635">635</a>). *Asked December 2021.*
+
+- **Alcohol consumption**, nonsteroidal anti-inflammatory drugs and external hazards carry a dash in Table 43-1: little or no evidence as fall risk factors (<a href="?chapter=43#p635">p635</a>). *Asked June 2023.*
+
+- A **carotid bruit** points to arterial disease, not to the cardioinhibitory carotid sinus syndrome that can cause syncope; unlike peripheral neuropathy, depression and five medicines, it is not a strongly supported fall risk (<a href="?chapter=43#p635">p635</a>). *Asked May 2024.*
+
+**Gait, sensation and vision**
+
+- Ageing gait that predicts falls: slower speed, shorter steps, more step-time variability, wider step width and a **greater proportion of time in double support** (<a href="?chapter=43#p636">p636</a>). *Asked June 2023.*
+
+- In advanced neuropathy the patient **watches the feet** to replace lost position sense and loses balance on looking away; vitamin B12 deficiency can also disturb position sense (<a href="?chapter=43#p635">p635</a>; Ch 45 <a href="?chapter=45#p670">p670</a>). *Asked December 2021, 2020.*
+
+- **Reduced contrast sensitivity** is the visual deficit with the strongest evidence for falls: a person may read high-contrast letters yet miss a shallow step (<a href="?chapter=43#book-table-43-1">Table 43-1</a>, <a href="?chapter=43#p635">p635</a>–<a href="?chapter=43#p636">636</a>). *Asked June 2023.*
+
+**Screening and assessment**
+
+- First community screen: ask about any fall in the past **12 months** and assess balance and mobility, because a previous fall is one of the strongest predictors of another within the following year (<a href="?chapter=43#p637">p637</a>).
 
 - On the Timed Up and Go test, the person rises from a chair, walks **3 meters**, turns, returns, and sits; a systematic review of **25** studies found limited predictive value in community-dwelling older adults and could not recommend a cut-point for impaired performance (<a href="?chapter=43#p637">p637</a>).
 
 - On the Alternate Step Test, taking **more than 10 seconds** to complete **eight** alternating steps onto an **18-cm** step indicates impaired performance (<a href="?chapter=43#book-table-43-2">Table 43-2</a>, <a href="?chapter=43#p637">p637</a>).
 
+- Five chair rises taking **more than 12 seconds** indicate impaired performance; this is a different test from the Alternate Step Test (<a href="?chapter=43#p637">p637</a>).
+
+- In hospital, UK NICE guidance assumes fall risk and gives multifactorial assessment and intervention to all inpatients aged **65 and older**, and to those aged **50 to 64** with an underlying risk condition such as a recent stroke (<a href="?chapter=43#p637">p637</a>).
+
+- Current practice (not the book): NICE NG249 (2025) recommends comprehensive falls assessment for the defined inpatient groups and advises against falls prediction tools; it finds insufficient evidence to recommend vitamin D specifically to reduce falls.
+
+**Prevention: what works**
+
 - Across **64** randomized controlled trials in community-dwelling older people, well-designed exercise programs produced **23%** fewer falls, with greater effects when programs provided a high balance challenge and **three or more hours per week** of prescribed exercise (<a href="?chapter=43#p638">p638</a>).
+
+- Exercise alone did not reduce falls in long-term stroke survivors or older adults recently discharged from hospital; one home-based program **increased** falls by **43%** after discharge (<a href="?chapter=43#p639">p639</a>).
+
+- Intensive home interventions by occupational therapists can reduce fall risk by **21%** overall and by **39%** for high-risk groups (<a href="?chapter=43#p639">p639</a>–<a href="?chapter=43#p640">640</a>).
 
 - Expedited first-eye cataract surgery reduced the fall rate by **34%** (<a href="?chapter=43#p639">p639</a>).
 
-- Intensive home interventions by occupational therapists can reduce fall risk by **21%** overall and by **39%** for high-risk groups (<a href="?chapter=43#p639">p639</a>–<a href="?chapter=43#p640">640</a>).
+- Giving habitual multifocal wearers **single-lens distance glasses**, with counseling on ground-level hazards, cut all falls by **40%** in the subgroup regularly active outdoors (<a href="?chapter=43#p639">p639</a>). *Asked June 2025.*
+
+- Review the regular medicines after a fall: a **medication review** can find a reversible contributor, although trials of withdrawing fall-risk drugs alone did not consistently prevent later falls (<a href="?chapter=43#p639">p639</a>). *Asked May 2024.*
+
+- After a fall on getting up at night to pass urine, review sedatives, pulse-slowing drugs, diuresis, nocturia and orthostatic symptoms; **apixaban** chiefly changes the consequences of trauma, through bleeding (<a href="?chapter=43#p634">p634</a>). *Asked 2020.*
+
+- **Vitamin D** does not prevent falls or improve physical function in community-dwelling older adults, even when they are deficient; it may reduce falls in residential aged care residents (<a href="?chapter=43#p639">p639</a>). *Asked June 2025.*
+
+- **Pacemaker** implantation reduced drop attacks, syncope and falls in cardioinhibitory carotid sinus hypersensitivity; dual-chamber pacing is the treatment of choice for the symptomatic syndrome, not for asymptomatic massage positivity alone (<a href="?chapter=43#p641">p641</a>; Ch 45 <a href="?chapter=45#p675">p675</a>).
+
+- **Multifactorial** interventions for community-dwelling older adults reduced falls overall by **23%** (Cochrane review, **43** trials) (<a href="?chapter=43#p641">p641</a>).
 
 ## Israeli context
 

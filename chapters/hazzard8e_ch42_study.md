@@ -145,19 +145,75 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 ## Key numbers
 
+**Definition, epidemiology and biology**
+
+- By consensus, frailty is a multi-cause medical syndrome of reduced strength, endurance and physiologic function that raises vulnerability to dependency or death; the conference report supported screening all adults aged **70 years and older** (<a href="?chapter=42#p617">p617</a>).
+
+- In community-dwelling adults aged 65 or older, frailty prevalence averages **11%**, but reports range from 4.0% to 59% depending on definition and setting (<a href="?chapter=42#p626">p626</a>).
+
 - Frailty prevalence was **16%** at ages **80–84** and **26%** at age **85 or older** (<a href="?chapter=42#p626">p626</a>).
 
 - Frailty was more common in women than men with both definitions. Prevalence was **9.6% versus 5.2%** with the Fried phenotype and **39% versus 37%** with the frailty index (<a href="?chapter=42#p626">p626</a>).
 
-- Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+- Nearly **60%** of adults older than 70 change frailty state at least once over 4.5 years; worsening is more common than improvement, and going back from frail to nonfrail is rare (<a href="?chapter=42#p626">p626</a>).
+
+- **Resting metabolic rate** (60% to 70% of total daily energy expenditure) may rise at first during homeostatic compensation, then **falls** as frailty develops (<a href="?chapter=42#p626">p626</a>). *Asked June 2025.*
+
+**Fried phenotype: the criteria**
+
+- Fried's physical frailty phenotype counts **five** features: weakness, slowness, exhaustion, low physical activity and unintentional weight loss (<a href="?chapter=42#p619">p619</a>). *Asked May 2024, June 2023, 2020.*
 
 - The Fried weight-loss criterion is **more than 10 lb** (about 4.5 kg) lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
+- A **2-kg** loss is below the weight-loss threshold of more than 10 lb (about 4.5 kg), and difficulty with housework does not stand in for measured handgrip strength (<a href="?chapter=42#p620">p620</a>). *Asked September 2024.*
+
 - Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over **15 ft** (4.6 m) in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+
+- To complete the Fried phenotype in clinic, **measure handgrip strength**: body mass index helps interpret the result but cannot replace the grip measurement (<a href="?chapter=42#p620">p620</a>). *Asked June 2025.*
+
+- A **fall** is an event, not a Fried criterion: two falls, a cane, fear of falling or an unsteady gait may explain reduced activity, but none supplies the timed 15-ft (4.6-m) walk result (<a href="?chapter=42#p620">p620</a>). *Asked June 2023.*
 
 - Low activity is weekly energy expenditure in the lowest **20%**, below **383 kcal per week** in men and **270 kcal per week** in women (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
+- Staying on the couch most of the day may meet the **low-activity** criterion, even when chronic diseases are stable (<a href="?chapter=42#p620">p620</a>). *Asked June 2022.*
+
+**Fried phenotype: counting**
+
+- Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+
+- Slowness, weak grip, low activity and exhaustion already make **four** criteria, so the patient is frail even when weight is stable (<a href="?chapter=42#p619">p619</a>). *Asked June 2026.*
+
+- Very slow walking, exhaustion and a **7-kg** loss add up to three criteria only if the loss was unintentional; ask about intention instead of inferring it from the scale reading (<a href="?chapter=42#p620">p620</a>). *Asked June 2025.*
+
+**Frailty Index and clinical scales**
+
+- The **Frailty Index** divides the deficits present by the deficits considered (ten of forty gives 0.25); it can be built from the diagnoses, signs, symptoms and functional limitations recorded in a comprehensive geriatric assessment (<a href="?chapter=42#p623">p623</a>). *Asked June 2025.*
+
 - On the original Clinical Frailty Scale (scored **1 to 7**), grade **6** denotes moderate frailty requiring help with both instrumental and basic activities of daily living, and grade **7** denotes severe frailty with complete dependence for basic activities of daily living or terminal illness (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
+
+- One and two steps lower: grade **5** is mild frailty, with limited dependence on others for instrumental activities of daily living; grade **4** is apparently vulnerable, not frankly dependent but often "slowed up" (<a href="?chapter=42#p621">p621</a>).
+
+- Help with bathing or dressing on top of shopping, meals and housework fits **CFS 6**; walking alone with a rollator, living alone or being a centenarian does not change the grade (<a href="?chapter=42#p621">p621</a>). *Asked June 2026.*
+
+- A wheelchair user who needs complete help with personal care can be graded **7**; another may still transfer, dress and bathe independently, so ask who performs these tasks before grading (<a href="?chapter=42#p621">p621</a>). *Asked September 2024.*
+
+- **FRAIL Scale**: 5 items (fatigue, resistance, ambulation, more than 5 illnesses, more than 5% weight loss); 0 = no frailty, 1 to 2 = intermediate frailty, **3 or higher** = frailty (<a href="?chapter=42#p622">p622</a>).
+
+- Current practice (not the book): the FRAIL validation study's Methods scored **5 or more of 11 illnesses** and at least 5% weight loss over 12 months; its appendix uses >5% for weight loss (Morley et al., 2012).
+
+**Management**
+
+- The book reports no strong evidence that frailty can be prevented and **no randomized controlled trial** showing it can be reversed; observational studies link a Mediterranean-style diet and physical activity to a lower risk of developing frailty (<a href="?chapter=42#p617">p617</a>).
+
+- Current practice (not the book): offer older adults with physical frailty a multicomponent physical activity programme that includes **progressive resistance exercise**; adapt balance, gait and strength work to functional ability and fall risk (ICFSR clinical practice guideline, 2019).
+
+**Prognosis and special situations**
+
+- Functional status predicts health care use, disability progression and death **independent of disease status**, and is more accurate and predictive than traditional organ-specific measures (<a href="?chapter=42#p616">p616</a>). *Asked June 2026.*
+
+- Frailty before an operation predicts **postoperative pneumonia**, delirium and urinary tract infection, a longer hospital stay, discharge to a nursing home and higher mortality (<a href="?chapter=42#p627">p627</a>). *Asked 2020.*
+
+- In patients starting **dialysis**, frailty predicts hospitalization and death; frail patients started at a higher eGFR on average, with nothing to show that an earlier start improves function or survival (<a href="?chapter=42#p628">p628</a>). *Asked June 2022.*
 
 - Cognitive frailty: physical frailty plus mild cognitive impairment with a Clinical Dementia Rating of **0.5**, after exclusion of Alzheimer disease and other dementias (<a href="?chapter=42#p627">p627</a>).
 
