@@ -140,7 +140,7 @@ window.HazzardMemoryAids = (() => {
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
     const aidsBox = panel.querySelector('#memory-aids');
-    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram') {
+    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram' || document.body.classList.contains('revision-focus')) {
       panel.open = true;
       if (aidsBox) aidsBox.open = true;
     }
