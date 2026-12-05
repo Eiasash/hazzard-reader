@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v417'; // Top and Bottom jump buttons work after the bars hide and on Quick revision, Last-week cram and Settings.
+const CACHE_VERSION = 'v418'; // Quick revision is a view of the Summary with highlighting; memory aids can be highlighted.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

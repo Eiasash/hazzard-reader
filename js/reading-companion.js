@@ -21,6 +21,7 @@ window.HazzardRouter=(()=>{
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
   }
   function canonical(url){
+    if(url.searchParams.get('panel')==='revision'){url.searchParams.delete('panel');url.searchParams.set('focus','revision');}
     const lawCard=url.searchParams.get('lawCard')||'';
     if(url.searchParams.get('chapter')==='laws'&&/^(?:ima-article-|cited-(?!moh-)|valve-|ima-harrison-)/.test(lawCard)){
       url.searchParams.set('chapter','articles');
