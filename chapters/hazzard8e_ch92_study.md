@@ -22,6 +22,7 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 - Gastric cancer: gastrectomy is the curative treatment described; most, but not all, studies suggest similar perioperative risk across age groups. (p. 1446)
 <a id="p1448"></a>
 - Liver-confined HCC (hepatocellular carcinoma): resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection (p1448).
+- In a retrospective multicenter Italian Liver Cancer Group cohort, survival after surgical resection of HCC in adults aged 70 or older appeared like that of younger adults (52 vs 47 months); the book states that surgical resection of liver tumors is well tolerated in older adults, so age alone does not rule out surgery (p1448).
 <a id="p1449"></a>
 - Esophageal surgery evidence is mixed: most, but not all, studies suggest age alone is not limiting; assess fitness and cardiopulmonary risk. For Barrett-associated adenocarcinoma, evidence on whether incidence increases with advanced age is conflicting (p1449).
 - Barrett esophagus with high-grade dysplasia is a preneoplastic lesion (Chapter 85, p1324). There is no evidence that long-term proton pump inhibitor (PPI) therapy increases the risk of neoplastic degeneration in Barrett esophagus; in a meta-analysis of observational studies, long-term PPI use was associated with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia in Barrett esophagus (Chapter 85, p1322).

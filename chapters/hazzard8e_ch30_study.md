@@ -102,7 +102,7 @@ Tested: [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
 - Starvation-related losses may reverse with feeding; inflammatory cachexia includes muscle catabolism that refeeding may not reverse (p424).
 
 **Management**
-- Investigate causes and support intake early; high-protein and high-calorie oral supplements may reduce morbidity and mortality in hospitalized malnourished patients aged **75** years or older (p406).
+- Investigate causes and support intake early; high-protein and high-calorie oral supplements may reduce morbidity and mortality in hospitalized malnourished patients aged **75** years or older (p406, p428).
 - Protein RDA is **0.8 g/kg/day**; some advocate **1.0–1.25 g/kg/day** for older adults, but the chapter describes ongoing uncertainty (p415).
 - Acutely ill hospitalized patients or those recovering from major surgery or trauma generally warrant **1.5 g/kg/day** or more, unless renal or hepatic disease necessitates restriction (p415). Table 30-9 (p425) estimates **1.2 to 1.4 g/kg/day** for injury or illness and **1.4 to 1.8 g/kg/day** for severe stress or sepsis.
 

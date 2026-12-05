@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v415",
+      "date": "2026-12-05",
+      "changes": [
+        "Eighteen more chapters checked against the book and their past exam questions (26, 8, 30, 15, 100, 39, 78, 94, 104, 45, 48, 73, 89, 93, 92, 108, 91, 101): 6 exam-asked points added where a summary lacked them (chapters 15, 39, 73, 85, 92, 100); twelve of the chapters needed nothing"
+      ]
+    },
+    {
       "version": "v414",
       "date": "2026-12-05",
       "changes": [

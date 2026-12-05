@@ -10,6 +10,7 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 
 **Temperature disorders**
 - Hypothermia may occur without extreme cold, shivering or a complaint of feeling cold (p583). With aging, basal temperature is unchanged but shivering intensity declines (p582). Use a low-reading thermometer; investigate infection, hypoglycemia and hypothyroidism (p583–584).
+- Declines in shivering thermogenesis may be particularly catastrophic in older adults, given the importance of shivering in the normal response to cold. Decreased lean body mass with a lower metabolic rate also adds vulnerability, and relatively low fat mass may give frail older adults less insulation against heat loss (p582).
 - Mild hypothermia at **32–35°C** generally responds to insulation and a warm environment; active external heating may cause vasodilation and hypovolemic shock (p584).
 - Below **32°C**, the book calls for **active core rewarming**. It describes rapid instillation and removal of **40°C potassium-free peritoneal dialysate** as a core rewarming method (p584).
 
