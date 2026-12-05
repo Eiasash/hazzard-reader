@@ -35,8 +35,9 @@ window.HazzardStats=(()=>{
     const available=m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q)&&(ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(q.chapter)===chKey))&&!flaggedInChapter(m.s,q,chKey));
     const liveIds=new Set(m.questions.map(q=>q.id));
     const done=available.filter(q=>liveIds.has(q.id)&&m.answered(q));
-    const clean=m.ready?done.filter(m.clean).length:0;
-    return {total:available.length,answered:done.length,clean,rate:done.length?clean/done.length:null,ids:available.map(q=>q.id)};
+    const missedIds=m.ready?done.filter(q=>!m.clean(q)).map(q=>q.id):[];
+    const clean=m.ready?done.length-missedIds.length:0;
+    return {missedIds,total:available.length,answered:done.length,clean,rate:done.length?clean/done.length:null,ids:available.map(q=>q.id)};
   }
   function model(data,s=snapshot()){
     const changes=new Map();for(const c of data.changes){const id=M().currentId(c.id),at=Date.parse(c.changedAt);changes.set(id,Math.max(changes.get(id)||0,at));}
