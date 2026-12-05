@@ -4547,6 +4547,23 @@ function syncCardButton(kind,id){
   const button=$('#markAddCard'),added=HazzardFlashcards.hasHighlight(linkedCardId(kind,id));
   button.disabled=added;button.textContent=added?'Added to flashcards':'Add to flashcards';
 }
+function flashcardPassageSource(parts,mark){
+  const source={prefix:mark.prefix||'',suffix:mark.suffix||''};
+  if(!parts.length)return source;
+  const index=bookTextIndex(),span=document.createRange();
+  span.setStartBefore(parts[0]);span.setEndAfter(parts.at(-1));
+  const {start,end}=bookOffsets(index,span);
+  const quote=rangeQuote(index,start,end);
+  if(quote){
+    source.unit=index.nodes[start].parentElement.closest('[data-unit]')?.dataset.unit;
+    source.start=start;
+    if(quote.text===mark.text.trim()){
+      source.prefix=quote.prefix;source.suffix=quote.suffix;
+    }
+  }
+  if(cid==='articles'&&copy.dataset.lawSource)source.lawCard=copy.dataset.lawSource;
+  return source;
+}
 async function addMarkCard(){
   const active=activeMark;if(!active)return;
   const {kind,id,mark}=active,key=linkedCardId(kind,id);
@@ -4573,7 +4590,9 @@ async function addMarkCard(){
   const number=text.match(/(?<![\p{L}\p{N}])\d+(?:[.,]\d+)*(?:[–-]\d+(?:\.\d+)?)?%?(?![\p{L}\p{N}])/u);
   const term=bold||number?.[0],front=term?text.replace(term,'_____'):'Recall this passage: '+text;
   const sourceLabel=source+' · '+(page?'p. '+page:'No printed page cited');
-  await HazzardFlashcards.addHighlight(key,{front,back:text,chapter,readChapter,sourceLabel,page,anchor,questionId});
+  const passage={front,back:text,chapter,readChapter,sourceLabel,page,anchor,questionId};
+  if(kind!=='answer')passage.source=flashcardPassageSource(parts,mark);
+  await HazzardFlashcards.addHighlight(key,passage);
   if(activeMark===active){syncCardButton(kind,id);positionMarkBar();}
 }
 $('#markAddCard').onclick=()=>addMarkCard().catch(error=>flash(error.message,6000));
@@ -6574,6 +6593,28 @@ function schedulePointMigration(){
 }
 
 
+function revealKeptPassage(card){
+  if(card?.readChapter!==cid||!card.back)return false;
+  const index=bookTextIndex(),source=card.source||{},text=card.back.replace(/\s+/g,' ').trim();
+  if(!text)return false;
+  const quote={text,prefix:source.prefix||'',suffix:source.suffix||''};
+  let start=source.start,end;
+  const node=Number.isSafeInteger(start)&&start>=0&&index.nodes[start];
+  if(node&&index.s.startsWith(text,start)&&node.parentElement.closest('[data-unit]')?.dataset.unit===source.unit&&
+     bookContextScore(index.s,start,quote)===quote.prefix.length+quote.suffix.length){
+    end=start+text.length;
+  }else{
+    // Older personal cards still have their full passage on the back.
+    const match=resolveRangeInIndex(quote,index,cid,unitMap,highlightAliases);
+    if(!match)return false;
+    ({start,end}=match);
+  }
+  const range=document.createRange();
+  range.setStart(index.nodes[start],index.offs[start]);
+  range.setEnd(index.nodes[end-1],index.offs[end-1]+1);
+  landOnMatch(range,range.startContainer.parentElement);
+  return true;
+}
 async function landAtRoute(url,state,back,snap=null){
   const h=decodeURIComponent(url.hash.slice(1));let done=url.searchParams.get('chapterTop')==='1';
   if(cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
@@ -6597,6 +6638,7 @@ async function landAtRoute(url,state,back,snap=null){
       done=true;
       HazzardFlashcards.card?.(cardId).then(card=>{
         if(location.href!==url.href)return;
+        if(!rawParts.length&&cardId.startsWith('hl:')&&revealKeptPassage(card))return;
         const pg=!cid.endsWith('s')&&card?.page?document.getElementById('p'+card.page):null;
         if(rawParts.length&&pg){
           const unitBlock=rawParts[0].closest('p,li,td,th');
