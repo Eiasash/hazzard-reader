@@ -67,17 +67,69 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 ## Key numbers
 
+**Multimorbidity and framing**
+
 - The average **75-year-old** has **3.5** chronic diseases (<a href="?chapter=7#p110">p110</a>).
 
 - In the prospect-theory framing study of a disease expected to kill **600** people, **72%** of medical professionals chose the certain option (**200** saved) when outcomes were framed as gains, whereas **78%** chose the riskier gamble when outcomes were framed as losses (<a href="?chapter=7#p110">p110</a>).
 
-- Up to **70%** of older adults lose decision-making capacity prior to death and require surrogates (<a href="?chapter=7#p111">p111</a>).
+**Test value: carotid imaging**
 
 - In a review of **41** studies (**2,541** symptomatic patients) evaluating noninvasive imaging for **70% to 99%** carotid stenosis, Doppler ultrasound had **89%** sensitivity and **84%** specificity, and noncontrast MRA had **88%** sensitivity and **84%** specificity (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
 - In the same review, contrast-enhanced MRA had **95%** sensitivity and **93%** specificity, CTA had **77%** sensitivity and **95%** specificity, and the lower specificity of noncontrast MRA may lead to inappropriate surgery in up to **1 in 7** patients (<a href="?chapter=7#p112">p112</a>, Table 7-2).
 
+- After noninvasive carotid imaging, the book says patients will **likely require intra-arterial angiography**, which carries a small but real risk of complications (<a href="?chapter=7#p113">p113</a>).
+
+- Current practice (not the book): In patients who could benefit from intervention, assess symptomatic stenosis with noninvasive carotid imaging; when endarterectomy is considered, corroborate duplex with CTA, MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies (ESVS 2023).
+
+**Advance care planning: essentials**
+
+- Up to **70%** of older adults lose decision-making capacity prior to death and require surrogates (<a href="?chapter=7#p111">p111</a>).
+
 - Individual advance care planning concepts can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).
+
+- Reopen the advance care planning conversation at a **new diagnosis, functional decline or a move to another care setting** (<a href="?chapter=7#p114">p114</a>).
+
+**Israeli law: Dying Patient Act**
+
+- A **dying patient** has an incurable medical problem and a life expectancy of no more than **6 months** even with treatment, as determined by the responsible physician after consulting the treating specialists (Dying Patient Act, s. 8(a), 8(c)). *Asked May 2024.*
+
+- Capacity is presumed from age **17** unless the person has been declared legally incompetent; only a **reasoned, documented medical decision of the responsible physician**, after consultation, removes a dying patient from that presumption (Dying Patient Act, s. 6–7). *Asked December 2021, 2020.*
+
+- A capable patient's **current express wish always prevails**; advance directives and a proxy operate only when the patient is both a dying patient and without capacity (Dying Patient Act, s. 5(a), 30–31). *Asked May 2024, June 2023.*
+
+- When a capable dying patient refuses life-prolonging treatment, respect the refusal but make a **reasonable effort to persuade** them to accept oxygen, food, fluids, routine treatment and palliative care, **without coercion** (Dying Patient Act, s. 15). *Asked June 2026, 2020.*
+
+- In an incapacitated dying patient with significant suffering who does not want life prolonged, withhold treatment of the incurable problem (resuscitation, ventilation, chemotherapy, dialysis) but **not ancillary treatment**, which includes food and fluids even by artificial means (Dying Patient Act, s. 16).
+
+- In the **final stage** (failure of several vital systems, life expectancy up to two weeks) of an incapacitated patient with significant suffering, all treatment, including ancillary treatment such as artificial nutrition, is withheld in accordance with the patient's wish, but **fluids continue** unless the responsible physician determines they cause suffering or harm (Dying Patient Act, s. 17). *Asked June 2026.*
+
+- Stopping **continuous** treatment that may cause death is prohibited even at a capable patient's request, but **not renewing cyclic treatment such as dialysis** is permitted (Dying Patient Act, s. 3, 21). *Asked 2020.*
+
+- Any capable person from age **17**, even when healthy, may give advance directives; a **physician or registered nurse** gives the medical explanation, a **specialist physician** if the person is already a dying patient (Dying Patient Act, s. 30–32, 37). *Asked June 2025, December 2021.*
+
+- Directives and a proxy appointment are signed before **2 witnesses** who have no financial or other interest and are not the proxies; one witness may be the person who gave the information (Dying Patient Act, s. 33(a), 38(a)). *Asked June 2025.*
+
+- Directives and proxy appointments are valid for **5 years** from signing (or a shorter period if one was set) and renewable; an expired or formally defective one is **not binding**, but the responsible physician must review it and may take it into account (Dying Patient Act, s. 34, 39). *Asked December 2021.*
+
+- Without valid directives, a proxy or a committee ruling, the **responsible physician decides**, taking into account an explicit statement by a close person (Dying Patient Act, s. 5(b)–(c)). *Asked December 2021.*
+
+- A **close person** must meet two cumulative conditions in the responsible physician's view: family or emotional closeness with devotion, and good acquaintance based on a continuous, ongoing relationship (Dying Patient Act, s. 3). *Asked June 2025, December 2021.*
+
+- An appointed **guardian** or temporary decision-maker is **not authorized to represent the patient** in matters covered by the Dying Patient Act, apart from hearing a guardian who is also a close person (Dying Patient Act, s. 57). *Asked December 2021.*
+
+**Israeli law: enduring power of attorney**
+
+- An enduring power of attorney gives **no authority under the Dying Patient Act**; for an incapacitated patient who is not a dying patient (ventilated sepsis needing tracheostomy), act under that power of attorney (Legal Capacity and Guardianship Law, s. 32לג). *Asked June 2022.*
+
+- A **medical-only** enduring power of attorney can be signed before any lawyer, a licensed physician, a registered nurse, a **social worker** or a registered psychologist; a general one needs a specially trained lawyer (Legal Capacity and Guardianship Law, s. 32יד–32טו). *Asked 2020.*
+
+- It takes effect when the appointer can **no longer understand the specific matter**, as in acute delirium before an urgent procedure; a dementia diagnosis, age, hearing loss or hospitalization alone does not activate it (Legal Capacity Law, s. 32יט). *Asked June 2022, December 2021, 2020.*
+
+- In an urgent hospital case the attorney's consent may be taken **before the Administrator General's approval** if the patient cannot give informed consent, treatment is urgently needed and activation matches the wish in the document (Ministry of Health directive, 07.08.2023). *Asked September 2024, May 2024.*
+
+- The attorney must **present the document and undertake to act promptly** for the approval; joint attorneys must all consent; the entry-into-force approval, or an explanation of the delay, is filed in the record after **5 days** (same directive, p. 2). *Asked September 2024, May 2024.*
 
 ## Israeli context — מי מוסמך להחליט היום?
 

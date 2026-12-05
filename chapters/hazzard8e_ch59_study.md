@@ -312,9 +312,7 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 
 ## Key numbers
 
-- In Alzheimer disease, median survival from diagnosis to death generally ranges from **7 to 10 years**, although some patients (especially with familial AD) die earlier (<a href="?chapter=59#p901">p901</a>).
-
-- Sporadic cerebral amyloid angiopathy co-occurs in **80% to 90%** of patients with Alzheimer disease and can cause lobar intracerebral hemorrhage and microbleeds (<a href="?chapter=59#p898">p898</a>).
+**Epidemiology, genes and pathology**
 
 - Age is the strongest risk factor: in 2010 US Census data, Alzheimer disease prevalence was about **3%** at ages **65 to 74**, **17%** at ages **75 to 84**, and **32%** at age **85 and older** (<a href="?chapter=59#p894">p894</a>).
 
@@ -322,15 +320,75 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 
 - PSEN1 accounts for **78%** of familial AD mutations (<a href="?chapter=59#p897">p897</a>).
 
-- MCI: approximately **12% to 15%** progress each year to AD or other dementia (<a href="?chapter=59#p907">p907</a>).
+- A pathogenic APP, PSEN1 or PSEN2 mutation can cause autosomal dominant AD; **APP** maps to **chromosome 21**, which explains why APP dosage matters in Down syndrome (<a href="?chapter=59#p897">p897</a>, <a href="?chapter=59#p900">p900</a>). *Asked June 2023.*
 
-- AChEIs: **18% to 48%** may improve in cognition; the majority instead plateau or decline more slowly (<a href="?chapter=59#p911">p911</a>).
+- For late-onset AD, **APOE** is the **only established susceptibility gene**; other polymorphisms from genome-wide studies have not been uniformly confirmed in every population group studied (<a href="?chapter=59#p898">p898</a>). *Asked May 2024.*
+
+- Sporadic cerebral amyloid angiopathy co-occurs in **80% to 90%** of patients with Alzheimer disease and can cause lobar intracerebral hemorrhage and microbleeds (<a href="?chapter=59#p898">p898</a>).
+
+**Modifiable risk and prevention**
+
+- Potentially modifiable risk factors might account for about **one-third** of Alzheimer disease cases worldwide (<a href="?chapter=59#p896">p896</a>).
+
+- Current practice (not the book): The 2024 Lancet Commission estimates about 45% of worldwide dementia is potentially attributable to 14 modifiable risk factors (2020: 12, about 40%), adding midlife high LDL cholesterol (7%) and late-life uncorrected vision impairment (2%); a population, not individual, estimate. *Asked June 2026, June 2025.*
 
 - SPRINT-MIND: systolic goal **120 mm Hg** versus **140 mm Hg** gave a **19%** reduction in incident MCI (<a href="?chapter=59#p915">p915</a>).
 
-- Mitchell hospice markers (tube-fed): weight loss over **10%** in six months or albumin below **2.5 g/dL**, at FAST 7c or beyond (Mitchell, <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Table 1</a>).
+**MCI and clinical presentation**
+
+- **MCI** (NIA-AA criteria): a concern about cognitive change, lower performance in **1 or more** cognitive domains, **preserved independence** in functional abilities, and no dementia (<a href="?chapter=59#p896">p896</a>). *Asked June 2026, 2020.*
+
+- MCI: approximately **12% to 15%** progress each year to AD or other dementia (<a href="?chapter=59#p907">p907</a>).
+
+- Probable Alzheimer dementia is supported by a **gradual decline over months or years**; acute fluctuation should prompt evaluation for delirium and its cause (<a href="?chapter=59#p895">p895</a>). *Asked 2020.*
+
+- More than **30%** of people with AD develop depressive symptoms, sometimes as the first presentation; early signs include **increased irritability** and altered appetite or sleep (<a href="?chapter=59#p901">p901</a>). *Asked December 2021.*
+
+**Assessment and differential diagnosis**
+
+- A single screening score shows only a **level of performance**; history from the patient and an informant establishes whether it is a **decline** from that person’s baseline (<a href="?chapter=59#p904">p904</a>). *Asked December 2021.*
+
+- **Frontotemporal dementia** can begin with early language dysfunction and relatively spared memory, or with early disinhibition, **loss of empathy** and repetitive behavior (<a href="?chapter=59#p908">p908</a>). *Asked September 2024, June 2023.*
+
+- Frontotemporal dementia deficits are chiefly in **executive tasks**, with visuospatial skills relatively spared; the behavioral variant may add apathy and hyperorality (<a href="?chapter=59#p908">p908</a>). *Asked May 2024, June 2022.*
+
+- **Lewy body disease** is favored by fluctuating attention, recurrent formed visual hallucinations and spontaneous parkinsonism (<a href="?chapter=59#p908">p908</a>). *Asked May 2024, June 2023, June 2022.*
+
+- CSF in AD: amyloid deposition generally shows as **lower Aβ42** (or a lower Aβ42 to Aβ40 ratio), while AD-related **phosphorylated tau rises** (AA Revised Criteria 2024). *Asked June 2022.*
+
+- Current practice (not the book): The 2024 Alzheimer’s Association criteria include accurate plasma p-tau217 among Core 1 biomarkers; in May 2025 the FDA cleared the Lumipulse plasma pTau217/β-amyloid 1-42 ratio test for symptomatic adults aged ≥50 in specialized settings, not for screening or stand-alone diagnosis. *Asked June 2026.*
+
+**Treatment**
+
+- Unless agitation threatens safety or the living situation, behavioral symptoms are generally managed with **nonpharmacologic measures first** (<a href="?chapter=59#p915">p915</a>). *Asked June 2023.*
+
+- Choose activities that use abilities the person **still has** and enjoys; frustration with a task that depends on a lost skill is a reason to change the task (<a href="?chapter=59#p915">p915</a>). *Asked 2020.*
+
+- AChEIs have **not been shown to delay progression from MCI** to AD, so they are chiefly recommended for patients who already have a diagnosis of dementia (<a href="?chapter=59#p911">p911</a>). *Asked December 2021.*
+
+- AChEIs: **18% to 48%** may improve in cognition; the majority instead plateau or decline more slowly (<a href="?chapter=59#p911">p911</a>).
+
+- Counsel families that AChEIs or memantine work to **delay symptom progression** rather than significantly improve cognition; slower decline may improve quality of life and reduce caregiver burden (<a href="?chapter=59#p911">p911</a>). *Asked June 2026, 2020.*
+
+- Taking AChEIs **with food** can ease gastrointestinal upset; bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are triggers to **deprescribe** (<a href="?chapter=59#p911">p911</a>). *Asked June 2023.*
+
+- Table 59-7 lists **insomnia**, bradycardia, heart block and syncope with **donepezil** (<a href="?chapter=59#p912">p912</a>). *Asked June 2026, May 2024, June 2022, 2020.*
+
+- **Memantine**, an NMDA-receptor antagonist, is approved for **moderate-to-severe** AD; adding it to an AChEI has not been shown to be superior to either drug alone (<a href="?chapter=59#p911">p911</a>). *Asked December 2021.*
+
+- If a cholinesterase inhibitor is not tolerated because of gastrointestinal effects or bradycardia, **memantine** may be the initial agent; **headache** is among its listed adverse effects (<a href="?chapter=59#p911">p911</a>, <a href="?chapter=59#p913">p913</a>). *Asked September 2024, June 2023.*
 
 - Lecanemab: **27%** less CDR-SB worsening than placebo at 18 months (van Dyck et al., <a href="https://doi.org/10.1056/NEJMoa2212948">Table 2</a>).
+
+- Current practice (not the book): Aducanumab’s US approval was withdrawn in November 2024; lecanemab (traditional FDA approval July 2023; ARIA-E 12.6%, ARIA-H 17.3%) and donanemab (July 2024) are for amyloid-confirmed MCI or mild AD dementia, requiring APOE ε4 testing/counseling and scheduled MRI monitoring for ARIA. *Asked June 2025.*
+
+**Prognosis and advanced dementia**
+
+- In Alzheimer disease, median survival from diagnosis to death generally ranges from **7 to 10 years**, although some patients (especially with familial AD) die earlier (<a href="?chapter=59#p901">p901</a>).
+
+- Tube feeding is **not recommended** in advanced AD: it does not prolong survival or improve comfort, and has not been shown to reduce pressure sores, infection or aspiration risk (<a href="?chapter=59#p916">p916</a>).
+
+- Mitchell hospice markers (tube-fed): weight loss over **10%** in six months or albumin below **2.5 g/dL**, at FAST 7c or beyond (Mitchell, <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Table 1</a>).
 
 ## Israeli context
 

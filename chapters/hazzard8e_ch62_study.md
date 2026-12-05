@@ -74,7 +74,7 @@ When no reperfusion therapy is given, allow permissive hypertension up to a syst
 
 ### Thrombectomy and swelling
 
-Vessel location, disabling deficit, infarct volume and salvageable tissue guide thrombectomy selection. Across a 5-trial early-window meta-analysis (**1,287** patients with anterior large-vessel occlusion within **0 to 8 hours**), mechanical thrombectomy achieved **71%** recanalization and improved 90-day functional independence to **46%** compared with **26.5%** with medical care (number needed to treat **2.6**), with benefit persisting in octogenarians. In the extended window, DAWN (**6 to 24 hours** after last known well) achieved 90-day functional independence in **49%** versus **13%**, and DEFUSE 3 (**6 to 16 hours**) achieved **41%** versus **15%**. Favorable imaging does not justify delay. Older age alone does not negate reperfusion benefit (<a href="?chapter=62#p968">pp968</a>–<a href="?chapter=62#p969">969</a>).
+Vessel location, disabling deficit, infarct volume and salvageable tissue guide thrombectomy selection. Across a 5-trial early-window meta-analysis (**1,287** patients with anterior large-vessel occlusion within **0 to 8 hours**), mechanical thrombectomy achieved **71%** recanalization and improved 90-day functional independence to **46%** compared with **26.5%** with medical care (number needed to treat for one patient to have reduced disability **2.6**), with benefit persisting in octogenarians. In the extended window, DAWN (**6 to 24 hours** after last known well) achieved 90-day functional independence in **49%** versus **13%**, and DEFUSE 3 (**6 to 16 hours**) achieved **41%** versus **15%**. Favorable imaging does not justify delay. Older age alone does not negate reperfusion benefit (<a href="?chapter=62#p968">pp968</a>–<a href="?chapter=62#p969">969</a>).
 
 > **Current practice: Thrombectomy with a large core or basilar occlusion.** Thrombectomy eligibility now includes selected patients with a large ischemic core and selected patients with basilar artery occlusion. Eligibility depends on time, the occluded vessel, imaging, stroke severity and pre-stroke function. For late-window thrombectomy, studies found similar rates of functional independence with selection by noncontrast CT (with or without CT angiography) and by CT perfusion. Perfusion imaging can help when immediately available. Trial evidence for late-window thrombectomy in selected large anterior-circulation infarcts is limited in people over 80, those with renal failure, refractory hypertension (systolic ≥185 or diastolic ≥110 mm Hg), an illness that confounds neurologic assessment, or life expectancy under 3 months. [Correction, Stroke 2026;57:e461–e467](https://doi.org/10.1161/STR.0000000000000530). [AHA/ASA acute ischemic stroke guideline, 2026](https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know).
 
@@ -183,17 +183,87 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 
 ## Key numbers
 
-- Stroke incidence and mortality rise with age. In the United States, about **66%** of patients hospitalized with stroke are **65 or older**, and **17%** of strokes occur at age **85 or older** (<a href="?chapter=62#p953">p953</a>).
+**Epidemiology and TIA risk**
 
-- In clinical trials after SAH, oral nimodipine **60 mg every 4 hours** reduced delayed ischemia and mortality (<a href="?chapter=62#p978">p978</a>).
+- Stroke incidence and mortality rise with age. In the United States, about **66%** of patients hospitalized with stroke are **65 or older**, and **17%** of strokes occur at age **85 or older** (<a href="?chapter=62#p953">p953</a>).
 
 - In Hazzard's printed ABCD² score, **age above 60 years** scores 1 point and **presenting blood pressure above 140/90 mm Hg** scores 1 point (<a href="?chapter=62#p957">p957</a>).
 
+- The other ABCD² items: unilateral weakness 2 points, isolated speech disturbance 1, duration 10 to 59 minutes 1 or 60 minutes or longer 2, diabetes 1; a total of **4 or higher** marks elevated recurrence risk (<a href="?chapter=62#p957">p957</a>). *Asked June 2022.*
+
+- Current practice (not the book): the original validated ABCD² score gives a point for age ≥60 and a point for systolic BP ≥140 or diastolic BP ≥90; NICE advises against using ABCD² to determine urgency of referral (Johnston et al., 2007; NICE NG128, 1.1.6).
+
+**Stroke mechanisms**
+
 - Artery-to-artery embolism from an ulcerated internal carotid artery (ICA) plaque may occur at **50% to 70%** stenosis, although this is less common than with severe stenosis (<a href="?chapter=62#p957">p957</a>).
 
-- Within 24 hours of stroke onset, acute seizures occurred in **8.4%** of patients with hemorrhagic stroke compared with **2.9%** of patients with cerebral infarction ([Szaflarski et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/)).
+- A lacunar infarct is a small noncortical lesion up to **1.5 to 2 cm** from occlusion of a single penetrating artery; the cause is lipohyalinosis or atherothrombosis at the artery's origin, and embolism is less often the cause (<a href="?chapter=62#p960">p960</a>). *Asked December 2021.*
+
+**Localizing the lesion**
+
+- **ACA** infarct: the contralateral leg is usually weaker than the arm; bilateral medial frontal injury can affect both legs, bladder control and initiation, and a marked loss of self-initiated behavior is **abulia** (<a href="?chapter=62#p958">p958</a>). *Asked June 2023, June 2022.*
+
+- **MCA** infarct: dominant-hemisphere ischemia causes global or partial **aphasia**; nondominant-hemisphere ischemia causes **neglect** (visuospatial and tactile) and anosognosia (<a href="?chapter=62#p958">p958</a>). *Asked June 2025, June 2022, December 2021.*
+
+- Crossed signs mean brainstem: abduction failure on the lesion side with weakness of the opposite limbs localizes to the **lower pons**; a third-nerve palsy with opposite-side weakness localizes higher, to the midbrain (<a href="?chapter=62#p959">pp959</a>–<a href="?chapter=62#p960">960</a>, handbook <a href="?chapter=62#ch62-crossed">p17</a>). *Asked June 2023.*
+
+**Acute ischemic stroke care**
+
+- For eligible patients, IV alteplase is **0.9 mg/kg**: 10% as an immediate bolus and the remainder over one hour; earlier treatment preserves more function (<a href="?chapter=62#p966">p966</a>).
+
+- Current practice (not the book): the US Activase label caps alteplase at 90 mg, with the 10% bolus over one minute. AHA/ASA (2026) recommends tenecteplase 0.25 mg/kg (maximum 25 mg) or alteplase 0.9 mg/kg (maximum 90 mg) for eligible patients within 4.5 hours.
+
+- After IV thrombolysis, blood pressure stays below **180/105 mm Hg** for at least 24 hours and CT or MRI is repeated; antithrombotics are generally withheld until hemorrhage is excluded (<a href="?chapter=62#p969">p969</a>).
+
+- Mechanical thrombectomy for anterior large-vessel occlusion within 0 to 8 hours raised 90-day functional independence to 46% versus 26.5% with medical care; the number needed to treat for one patient to have reduced disability was **2.6**, and the benefit persisted in octogenarians (<a href="?chapter=62#p968">p968</a>).
+
+- Current practice (not the book): thrombectomy eligibility now includes selected patients with a large ischemic core or basilar artery occlusion, depending on time, occluded vessel, imaging, severity and pre-stroke function; late-window large-infarct evidence is limited in people over 80 (AHA/ASA acute ischemic stroke guideline, 2026).
+
+- Without reperfusion therapy, systolic pressure up to **220 mm Hg** is permitted for the first 24 to 48 hours, then lowered gently toward 160 to 180 mm Hg within 24 to 72 hours of stroke onset (<a href="?chapter=62#p970">p970</a>).
+
+- To prevent DVT after stroke, the book gives subcutaneous heparin or pneumatic compression, then **ambulation as soon as possible** (<a href="?chapter=62#p970">p970</a>).
+
+- Current practice (not the book): high-dose mobilization within the first 24 hours after acute ischemic stroke can worsen outcomes (AHA/ASA acute ischemic stroke guideline, 2026).
+
+**Preventing another stroke**
+
+- After a minor ischemic stroke or high-risk TIA, aspirin plus clopidogrel started within 24 hours for **21 days** (CHANCE) cut recurrent stroke to 8.2% versus 11.7% without excess bleeding; 90 days (POINT) doubled major bleeding (<a href="?chapter=62#p971">p971</a>).
+
+- In nonvalvular atrial fibrillation, warfarin at INR **2 to 3** cuts embolism by close to 70% compared with aspirin; direct oral anticoagulants are noninferior to warfarin, with significantly lower intracranial hemorrhage (<a href="?chapter=62#p973">p973</a>).
+
+- Symptomatic carotid stenosis: endarterectomy benefit is high at **70% to 99%** and modest at 50% to 69% (1.5% per year absolute risk reduction; withheld if life expectancy is under 5 years); after a small stroke, early surgery, up to 2 weeks poststroke, is preferable (<a href="?chapter=62#p972">p972</a>). *Asked June 2023.*
+
+**Intracranial and subarachnoid hemorrhage**
+
+- Recurrent lobar hemorrhage in an older adult suggests **cerebral amyloid angiopathy**, the cause of about 70% of primary lobar ICH after age 55, with recurrence of 10% to 14% per year (<a href="?chapter=62#p976">p976</a>). *Asked December 2021.*
+
+- In ICH presenting with systolic pressure of 150 to 220 mm Hg, lowering to **140 mm Hg** is likely safe; above 220 mm Hg, an intravenous infusion targets 140 to 160 mm Hg (<a href="?chapter=62#p977">p977</a>).
+
+- In warfarin-associated ICH the book gives **intravenous vitamin K** with fresh frozen plasma or cryoprecipitate, or prothrombin complex concentrate; antithrombotics are stopped and empiric platelet transfusion is avoided (<a href="?chapter=62#p977">p977</a>).
+
+- Current practice (not the book): for spontaneous ICH on a vitamin K antagonist with INR ≥2.0, give four-factor PCC in preference to fresh frozen plasma, then IV vitamin K promptly; PCC may also be reasonable at INR 1.3–1.9 (AHA/ASA spontaneous ICH guideline, 2022).
+
+- Current practice (not the book): idarucizumab reverses dabigatran; for apixaban or rivaroxaban bleeding, four-factor PCC is an alternative when a specific reversal agent is unavailable. FDA judged andexanet's serious thrombotic risks to outweigh its benefits; US commercial sales ended 22 December 2025 (FDA, 2025).
+
+- In suspected SAH, noncontrast head CT is the initial study (about **90%** sensitive; <a href="?chapter=62#p954">p954</a>); if it is negative and suspicion stays high, Hazzard says lumbar puncture must be performed (<a href="?chapter=62#p978">p978</a>).
+
+- Current practice (not the book): after a negative CT done within six hours of symptom onset and reported by a radiologist, NICE NG228 advises against routine LP; after a later negative CT, consider LP at least 12 hours after onset, looking for CSF bilirubin.
 
 - After aneurysmal SAH, re-rupture is most frequent in the first **72 hours**, vasospasm usually develops between days **4 and 14**, and delayed hydrocephalus can emerge several days to weeks later (<a href="?chapter=62#p978">p978</a>).
+
+- In clinical trials after SAH, oral nimodipine **60 mg every 4 hours** reduced delayed ischemia and mortality (<a href="?chapter=62#p978">p978</a>).
+
+- Hydrocephalus after SAH: the acute form (first day or two) requires ventricular drainage; the delayed form may require **ventriculoperitoneal shunting** (<a href="?chapter=62#p978">p978</a>). *Asked June 2023.*
+
+- Current practice (not the book): for persistent or progressive symptoms with chronic hydrocephalus, NICE NG228 advises considering CSF drainage or diversion; if the likely benefit of permanent diversion is uncertain, consider a trial of temporary drainage.
+
+**Non-Hazzard exam points**
+
+- **Broca aphasia**: nonfluent speech with good comprehension and poor repetition, from a posterior-inferior frontal lesion; fluency, comprehension and repetition are the three bedside tests (Handbook Ch. 1, pp. 11–14). *Asked September 2024, June 2023.*
+
+- **Apraxia**: a purposeful learned movement cannot be carried out although strength, sensation, coordination and comprehension are intact; the ideomotor type follows a left-hemisphere lesion and fails on command (Handbook Ch. 1, pp. 15–16). *Asked September 2024, May 2024.*
+
+- Within 24 hours of stroke onset, acute seizures occurred in **8.4%** of patients with hemorrhagic stroke compared with **2.9%** of patients with cerebral infarction ([Szaflarski et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/)).
 
 ## Israeli context
 

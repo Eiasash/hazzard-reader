@@ -126,20 +126,81 @@ Exercise, gait training and physical therapy support mobility; not from Hazzard 
 
 ## Key numbers
 
-- After **five years of levodopa**, more than **50%** develop wearing-off or dyskinesias (<a href="?chapter=61#p943">p943</a>).
+**Definition, risk and mechanism**
 
-- About **50%** of people with Parkinson disease develop dementia within **10 years** of diagnosis (<a href="?chapter=61#p942">p942</a>).
+- Parkinsonism is a combination of **six motor features**: bradykinesia (the central one), rest tremor, rigidity, loss of postural reflexes, flexed posture and freezing of gait (<a href="?chapter=61#p935">p935</a>). *Asked June 2023.*
+
+- Suggested risk associations: **heavy metals** including manganese, MPTP-containing pesticides, industrial solvents, and rural farming or well water. Smoking and caffeinated coffee show inverse associations (<a href="?chapter=61#p937">p937</a>). *Asked September 2024.*
+
+- Repetitive head impacts in **contact sports**, with longer exposure, have been associated with neocortical Lewy body disease and with parkinsonism and dementia (Chapter 64, <a href="?chapter=64#p999">p999</a>). *Asked September 2024.*
+
+- The characteristic lesion is loss of **dopaminergic neurons in the substantia nigra pars compacta**, with misfolded alpha-synuclein in Lewy bodies (<a href="?chapter=61#p938">p938</a>). *Asked May 2024.*
+
+**Diagnosis and look-alikes**
+
+- Clinically established PD (MDS **2015**) needs bradykinesia, no exclusion criterion and **at least two of four** supportive findings: levodopa response, levodopa-induced dyskinesia, rest tremor, olfactory loss or cardiac sympathetic denervation (<a href="?chapter=61#p940">p940</a>). *Asked September 2024.*
+
+- Current practice (not the book): MDS 2015 defines motor parkinsonism as bradykinesia plus rest tremor or rigidity. Clinically established PD: no absolute exclusions, at least two supportive criteria, no red flags; probable PD allows up to two red flags, each counterbalanced by a supportive criterion.
+
+- PD often begins gradually and **asymmetrically**, and a predominant **rest tremor** favors it; essential tremor is not typically present at rest and shows on holding the arms out and with action (<a href="?chapter=61#p939">pp939</a>–<a href="?chapter=61#p940">940</a>). *Asked June 2026, May 2024.*
+
+- **DaT SPECT** is approved to distinguish essential tremor (uptake normally preserved) from PD in atypical tremor; PSP, MSA and DLB can all reduce uptake, so an abnormal scan cannot choose among them (<a href="?chapter=61#p941">p941</a>). *Asked June 2025.*
+
+- **Severe early orthostatic hypotension**, bladder or erectile dysfunction, cerebellar signs and nocturnal stridor suggest MSA; the cerebellar subtype (**MSA-C**) has ataxic gait and speech, and cognition is typically spared (<a href="?chapter=61#p941">p941</a>). *Asked June 2026, September 2024, June 2023, 2020.*
+
+- **Early falls and loss of downward gaze** favor PSP; on CT or MRI, atrophy of the midbrain or other brainstem regions suggests PSP or MSA (<a href="?chapter=61#p940">p940</a>). *Asked June 2025.*
+
+- Probable DLB (**2017** criteria) is progressive dementia plus **at least two of four** core features: parkinsonism, cognitive fluctuations, REM sleep behavior disorder, recurrent visual hallucinations. It carries marked neuroleptic sensitivity (<a href="?chapter=61#p942">p942</a>). *Asked June 2025, June 2022.*
+
+**Motor treatment**
+
+- **Bradykinesia, limb rigidity** and distal dexterity usually respond best to levodopa; tremor responds variably, and axial symptoms (hypophonia, dysphagia, postural instability) often persist (<a href="?chapter=61#p939">p939</a>). *Asked June 2026.*
+
+- In trials, dopamine agonists caused **fewer dyskinesias and less wearing-off** than levodopa, but hallucinations, confusion and psychosis were more frequent with them, particularly in older adults (<a href="?chapter=61#p944">p944</a>). *Asked June 2025.*
 
 - Levodopa is safer than a dopamine agonist in patients older than **70 years** (<a href="?chapter=61#p944">p944</a>).
 
+- Current practice (not the book): carbidopa/levodopa products can cause vitamin B6 deficiency and associated seizures; check vitamin B6 before treatment, periodically during treatment and if symptoms suggest deficiency, and supplement when needed (FDA safety communication, March 2026).
+
+- Pramipexole and ropinirole may cause **sudden sleep attacks**, daytime somnolence, ankle edema and **impulsive** eating, spending, gambling or sexual behavior; if the timing fits, consider reducing the agonist as tolerated (<a href="?chapter=61#p944">p944</a>). *Asked September 2024, June 2022.*
+
+- After **five years of levodopa**, more than **50%** develop wearing-off or dyskinesias (<a href="?chapter=61#p943">p943</a>).
+
 - Wearing-off means an adequate levodopa dose does not last at least **6 hours** (<a href="?chapter=61#p944">p944</a>).
+
+- For wearing-off, **shorten the levodopa dosing interval or add a COMT inhibitor** (<a href="?chapter=61#p945">p945</a>). *Asked June 2026.*
 
 - Entacapone is taken as a **200-mg** tablet simultaneously with each levodopa dose (<a href="?chapter=61#p944">p944</a>).
 
+- **Peak-dose dyskinesia**: reducing the individual levodopa dose can resolve it, though more frequent doses may be needed; an alternative is to add amantadine, starting at **100 mg** twice daily and increasing up to **200 mg** twice daily if necessary (<a href="?chapter=61#p946">p946</a>). *Asked September 2024.*
+
+- Current practice (not the book): reduced renal clearance in older adults can cause amantadine accumulation; adjust immediate-release dosing to renal function, age and neuropsychiatric tolerability. The 300–400 mg/day range is not a routine geriatric starting dose (US immediate-release prescribing information, 2025).
+
+- Consider **deep brain stimulation** for disabling fluctuations, dyskinesia or medication-refractory tremor; significant speech or gait deficits, cognitive difficulties, or depression with suicidal ideation reduce suitability (<a href="?chapter=61#p949">p949</a>). *Asked June 2025, December 2021.*
+
+- Current practice (not the book): US options for continuous subcutaneous infusion in adults with advanced Parkinson disease and motor fluctuations include foscarbidopa/foslevodopa (Vyalev) and apomorphine (Onapgo). Onapgo is contraindicated with 5-HT3 antagonists such as ondansetron because profound hypotension and loss of consciousness have occurred (US labels, 2026).
+
+**Nonmotor complications**
+
+- For hallucinations, look first for acute illness and other psychoactive drugs, then **reduce the dopaminergic burden** as motor function allows; abruptly stopping levodopa can cause a neuroleptic-malignant-like syndrome (<a href="?chapter=61#p946">p946</a>). *Asked June 2026.*
+
 - For Parkinson disease psychosis, printed options are quetiapine starting at **25 mg** at bedtime or pimavanserin **17 mg** once or twice daily (<a href="?chapter=61#p946">p946</a>).
-  > Current practice (not the book): For hallucinations and delusions in Parkinson disease psychosis, the US regimen is 34 mg once daily without titration, or 10 mg once daily with a strong CYP3A4 inhibitor. [Nuplazid prescribing information, 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b).
+
+- Current practice (not the book): for Parkinson disease psychosis the US pimavanserin regimen is 34 mg once daily without titration, or 10 mg once daily with a strong CYP3A4 inhibitor. It prolongs QT and carries the antipsychotic boxed mortality warning in older adults with dementia-related psychosis (Nuplazid prescribing information, 2026).
+
+- Lowering dopaminergic treatment can improve medication-related sleepiness or psychosis but **does not treat depression**, which may precede motor symptoms and needs its own assessment (<a href="?chapter=61#p947">p947</a>). *Asked May 2024.*
 
 - For REM sleep behavior disorder, bedtime clonazepam **0.5 to 2 mg** is the mainstay, while melatonin is less effective (<a href="?chapter=61#p947">p947</a>).
+
+- Current practice (not the book): for REM sleep behavior disorder in Parkinson disease, the AASM guideline (2023) conditionally suggests immediate-release melatonin, clonazepam or transdermal rivastigmine; clonazepam can worsen fall risk, cognition and sleep-disordered breathing. *Asked June 2025, September 2024.*
+
+- About **50%** of people with Parkinson disease develop dementia within **10 years** of diagnosis (<a href="?chapter=61#p942">p942</a>).
+
+- **Cholinesterase inhibitors** (donepezil, rivastigmine) improve cognitive symptoms at all stages of PD; patients with PDD or DLB carry a particularly high risk of delirium (<a href="?chapter=61#p948">p948</a>). *Asked June 2025.*
+
+**Article-based: essential tremor**
+
+- Essential tremor with disabling limb tremor: a **beta blocker** such as propranolol has established evidence (AAN clinician summary, 2011). *Asked December 2021.*
 
 ## Israeli context
 

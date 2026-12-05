@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v418'; // Quick revision is a view of the Summary with highlighting; memory aids can be highlighted.
+const CACHE_VERSION = 'v419'; // Quick revision of the 16 most-asked chapters rebuilt: ordered groups, exam-asked points, current-practice notes.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

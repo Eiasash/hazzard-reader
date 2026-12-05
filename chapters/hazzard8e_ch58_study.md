@@ -158,25 +158,85 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 
 ## Key numbers
 
-- Clinicians fail to detect up to **70% to 85%** of delirium cases across settings (<a href="?chapter=58#p880">p880</a>).
+**Epidemiology and outcome**
 
 - Delirium incidence is **16% to 82%** in the ICU, and delirium occurs in up to **48%** of patients in nursing home or postacute settings and up to **83%** of patients at the end of life (<a href="?chapter=58#p880">p880</a>).
 
-- Delirium develops over **hours to days**, whereas dementia develops insidiously over **weeks to months** (<a href="?chapter=58#p883">p883</a>, <a href="?chapter=58#book-table-58-4">Table 58-4</a>).
+- Clinicians fail to detect up to **70% to 85%** of delirium cases across settings (<a href="?chapter=58#p880">p880</a>).
 
-- The 4AT scores from **0 to 12**, and a score of **4 or higher** suggests possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
+- ICU delirium carries a **fourfold** higher in-hospital mortality and a **sixfold** higher mortality at **6 months**; emergency-department delirium a **sevenfold** higher mortality at 6 months; cognitive and functional sequelae can last up to 1 year postoperatively (<a href="?chapter=58#p880">p880</a>). *Asked June 2022.*
+
+**Mechanisms and risk factors**
+
+- The characteristic EEG finding in delirium is **generalized slowing** of the cortical background (**alpha**) activity (<a href="?chapter=58#p880">p880</a>). *Asked September 2024, May 2024.*
+
+- Neurotransmitters: delirium is linked to **elevated dopaminergic** function, **reduced cholinergic** function, or a relative imbalance of the two; serotonin levels may be either increased or decreased (<a href="?chapter=58#p881">p881</a>). *Asked June 2025.*
 
 - Dementia confers a **two- to fivefold** increased risk of delirium, and up to **two-thirds** of delirious patients have underlying dementia (<a href="?chapter=58#p881">p881</a>).
 
+- The link runs both ways: dementia is a leading risk factor for delirium, and delirium results in **worsened cognitive functioning**; after delirium, some patients never recover to their baseline cognition (<a href="?chapter=58#p883">p883</a>). *Asked June 2026.*
+
 - Physical restraints, malnutrition, more than **3** medications added in the previous day, an indwelling bladder catheter, and any iatrogenic event each confer a **two- to fourfold** increased risk of delirium (<a href="?chapter=58#p882">p882</a>).
+
+- **Abnormal serum albumin** is a physiologic precipitant of delirium, listed with a raised BUN-to-creatinine ratio, raised serum urea, abnormal sodium, glucose or potassium, and metabolic acidosis (<a href="?chapter=58#p882">p882</a>). *Asked June 2023.*
 
 - Medications contribute in **30%** or more of delirium cases (<a href="?chapter=58#p882">p882</a>).
 
+- The **2019** AGS Beers list of drugs that induce or worsen delirium: anticholinergics, antipsychotics, **benzodiazepines**, corticosteroids, H2-receptor antagonists, meperidine, the nonbenzodiazepine hypnotics (**zolpidem**, eszopiclone, zaleplon) and tricyclic antidepressants (<a href="?chapter=58#p883">p883</a>). *Asked June 2023, December 2021.*
+
+- Current practice (not the book): AGS Beers Criteria 2023 widens the delirium drug–disease list from meperidine to opioids generally: avoid in delirium or high delirium risk, balancing pain management with validated pain assessment and multimodal/nondrug approaches (AGS Beers Criteria, 2023, Table 3, p. 2066).
+
+**Recognition and screening**
+
+- Delirium develops over **hours to days**, whereas dementia develops insidiously over **weeks to months** (<a href="?chapter=58#p883">p883</a>, <a href="?chapter=58#book-table-58-4">Table 58-4</a>).
+
+- The **CAM** algorithm needs acute onset and fluctuating course **plus** inattention, **plus either** disorganized thinking **or** altered level of consciousness; sensitivity is **94% to 100%** and specificity **90% to 95%** (<a href="?chapter=58#p880">p880</a>). *Asked September 2024, May 2024, December 2021, 2020.*
+
+- The 4AT scores from **0 to 12**, and a score of **4 or higher** suggests possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
+
+- The **AMT4** is item 2 of the **4AT**: age, date of birth, place and current year, scored 0 for no mistakes, 1 for 1 mistake and 2 for 2 or more mistakes or untestable (<a href="?chapter=15#p211">p211</a>). *Asked June 2026.*
+
+- Current practice (not the book): when delirium indicators are present, assess with the 4AT; use CAM-ICU or the ICDSC in critical care or the recovery room after surgery; a healthcare professional with relevant expertise makes the final diagnosis (NICE CG103, recommendations updated 2023, 1.6.1-1.6.2).
+
+**Differential and work-up**
+
+- **Level of consciousness** is what cleanly separates delirium (altered) from acute psychosis (normal); attention overlaps more, being impaired in delirium and variable in acute psychosis (<a href="?chapter=58#p886">p886</a>). *Asked June 2026, 2020.*
+
+- Hallucinations are **usually visual** in delirium and **usually auditory** and more complex in acute psychosis; they are rare in depression (<a href="?chapter=58#p886">p886</a>). *Asked June 2025, September 2024.*
+
+- **Hypercalcemia** is among the metabolic and endocrine disorders that may contribute to delirium, with hyper- or hyponatremia, acid-base disorders, hypo- and hyperglycemia, and thyroid or adrenal disorders (<a href="?chapter=58#p882">p882</a>). *Asked June 2022.*
+
 - Lumbar puncture, brain imaging, or EEG is probably indicated in fewer than **5% to 10%** of cases, with lumbar puncture reserved for the febrile patient with suspected meningitis or encephalitis (<a href="?chapter=58#p885">p885</a>).
+
+**Prevention and non-drug care**
+
+- **Nonpharmacologic strategies are first-line for every patient**: reorientation, **early mobilization**, correction of vision and hearing, no physical restraints, protected sleep and early treatment of dehydration (<a href="?chapter=58#p888">p888</a>). *Asked June 2023.*
+
+- Reassess the continuing indication for each **catheter, line or monitor** (cardiac monitoring after an infarct continues while clinically needed); **restraints** may worsen agitation, immobility and injury (<a href="?chapter=58#p888">p888</a>). *Asked 2020.*
+
+- Sustained pain in a delirious patient is treated with **regular analgesia plus rescue doses** for breakthrough pain, balanced against opioid sedation (AGS persistent-pain guideline). *Asked December 2021.*
+
+**Drug treatment**
+
+- Drugs supplement nonpharmacologic care only in selected patients whose delirium would **interrupt needed medical therapies** (eg, mechanical ventilation, central lines) or may **endanger the safety** of the patient or other persons (<a href="?chapter=58#p888">p888</a>). *Asked June 2026, September 2024.*
 
 - Start haloperidol at **0.25 mg** and repeat every **30 minutes** after rechecking vital signs, with a total loading dose of **no more than 2.5 mg** in most antipsychotic-naïve older patients (<a href="?chapter=58#p889">p889</a>).
 
+- Haloperidol cautions: extrapyramidal symptoms and acute dystonias; intravenous use only in monitored settings (torsades de pointes, sudden death) (<a href="?chapter=58#p889">p889</a>); other side effects are **sedation, orthostatic hypotension and seizure** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
+
+- Official warnings link **haloperidol and atypical antipsychotics** to **increased mortality** in patients with dementia; antipsychotics should be avoided in Parkinson disease and Lewy body dementia (<a href="?chapter=58#p889">p889</a>). *Asked December 2021.*
+
+- Delirium from **alcohol or medication withdrawal**, or from seizures, is where a **benzodiazepine** remains the treatment of choice; otherwise benzodiazepines oversedate, worsen delirium and are not recommended as first-line treatment (<a href="?chapter=58#p889">p889</a>). *Asked May 2024.*
+
+- Trials of **dexmedetomidine** in **ventilated ICU** patients found shorter delirium and ICU stay; clonidine had no detected effect on delirium, and trials of melatonin and ramelteon have been mixed to date (<a href="?chapter=58#p889">p889</a>). *Asked June 2026.*
+
+**Capacity and end of life**
+
+- A diagnosis of delirium alone does not settle capacity: when a decision can safely wait, return at the patient's **best (lucid) time** and assess understanding, appreciation and ability to express a preference (<a href="?chapter=58#p889">p889</a>). *Asked June 2022.*
+
 - When sedation is indicated as additional therapy for severe agitated delirium at the end of life, the recommended starting dose of lorazepam is **0.5 to 1.0 mg** orally, intravenously, or subcutaneously (<a href="?chapter=58#p890">p890</a>).
+
+- Current practice (not the book): in a randomized palliative-care trial of mild-to-moderate delirium, supportive care plus placebo gave better symptom scores than adding oral haloperidol or risperidone; both increased extrapyramidal effects, and survival was worse with haloperidol (HR 1.73) (Agar et al., 2017).
 
 ## Israeli context
 

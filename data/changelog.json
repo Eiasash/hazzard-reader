@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v419",
+      "date": "2026-12-05",
+      "changes": [
+        "Quick revision rebuilt for the 16 most-asked chapters (59, 61, 58, 55, 99, 46, 76, 68, 65, 83, 43, 62, 7, 27, 42, 47): the Key numbers list is now grouped and ordered like a clinical story, with about 20 exam-asked points per chapter (marked Asked with the sitting) and the current-practice notes (marked not the book). Every new line was checked against its source by a second reader; 53 were tightened",
+        "Stroke summary: the number needed to treat of 2.6 after thrombectomy is for reduced disability, as the book states (p968)"
+      ]
+    },
+    {
       "version": "v418",
       "date": "2026-12-05",
       "changes": [
