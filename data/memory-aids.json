@@ -12122,6 +12122,55 @@
         "source": "Teasell R, Hussein N, et al. Stroke Rehabilitation Clinician Handbook (2020), Sections 2, 3 & 7 (www.ebrsr.com)."
       },
       {
+        "title": "Aphasia: the 8 types at a glance (your sheet, checked against the Stroke Rehabilitation Clinician Handbook) — not from Hazzard",
+        "mnemonic": "Trans = Transfer intact (repetition works); Broca = Broken speech (Boca = mouth); Wernicke = Word salad, \"What?!\"; Conduction = Can't Copy; Global = Gone; Anomic = Almost normal",
+        "groups": [
+          {
+            "title": "Broca's vs Wernicke's: core differences",
+            "items": [
+              "Fluency: Broca's = slow, effortful, non-fluent speech; Wernicke's = fluent speech with normal rhythm and pace",
+              "Sentence style: Broca's = short telegraphic phrases missing small grammar words (\"Walk dog\"); Wernicke's = long sentences or word salad with wrong or made-up words (paraphasias, neologisms)",
+              "Comprehension: Broca's = understands most of what is said; Wernicke's = poor understanding of spoken and written language",
+              "Awareness: Broca's = aware of the difficulty and frustrated; Wernicke's = often unaware that the speech makes no sense",
+              "Lesion: Broca's = posterior-inferior frontal lobe (language production); Wernicke's = posterior part of the superior temporal gyrus (language comprehension)"
+            ]
+          },
+          {
+            "title": "The big four: repetition impaired",
+            "items": [
+              "Broca's: non-fluent, good comprehension, poor repetition — Broken speech; B before W, Front before Temporal",
+              "Wernicke's: fluent, poor comprehension, poor repetition — Word salad; temporal lobe, near the ear where sound is understood",
+              "Conduction: fluent, good comprehension, poor repetition — Can't Copy; the arcuate fasciculus link between Wernicke's and Broca's areas is damaged",
+              "Global: non-fluent, poor comprehension, poor repetition — Gone; frontal and temporal language areas both affected (large MCA territory)"
+            ]
+          },
+          {
+            "title": "The mirror twins: repetition intact",
+            "items": [
+              "Transcortical motor: like Broca's (non-fluent, good comprehension) but repetition is good",
+              "Transcortical sensory: like Wernicke's (fluent, poor comprehension) but repetition is good, often echoing without understanding (echolalia)",
+              "Mixed transcortical: like global (non-fluent, poor comprehension) but repetition is good",
+              "Anomic: fluency, comprehension and repetition all work; only naming and word-finding are impaired (mildest form)"
+            ]
+          },
+          {
+            "title": "Cheat sheet: fluency / comprehension / repetition",
+            "items": [
+              "Broca's: No / Yes / No",
+              "Transcortical motor: No / Yes / Yes",
+              "Wernicke's: Yes / No / No",
+              "Transcortical sensory: Yes / No / Yes",
+              "Global: No / No / No",
+              "Mixed transcortical: No / No / Yes",
+              "Conduction: Yes / Yes / No",
+              "Anomic: Yes / Yes / Yes"
+            ]
+          }
+        ],
+        "note": "The handbook's table (Characteristic Features of Aphasia) gives the same fluency, comprehension and repetition pattern for Broca's, transcortical motor, Wernicke's, transcortical sensory, global and conduction aphasia. Two points differ from your sheet: the handbook describes anomic aphasia as essentially a mild motor (non-fluent) aphasia with word-finding difficulty or mild articulatory errors, and it does not list mixed transcortical aphasia. It places the conduction lesion in the parietal operculum (arcuate fasciculus), the insula, or deep to the supramarginal gyrus.",
+        "source": "Your own revision sheet (05.12.2026), checked against Teasell R, Hussein N, Viana R, et al. Stroke Rehabilitation Clinician Handbook (2020), Section 1: Clinical Consequences of Stroke, pp. 11–14 (www.ebrsr.com)."
+      },
+      {
         "title": "Posterolateral hip precautions",
         "mnemonic": "No cross, no deep fold (>90°), no roll",
         "page": "832",

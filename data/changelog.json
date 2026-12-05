@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v411",
+      "date": "2026-12-05",
+      "changes": [
+        "Israeli law and Brookdale: every line checked against the laws, the Ministry of Health circulars and the yearbook; the points past exams asked and the summary lacked are added (Brookdale infographic, Dying Patient Act, driver reporting, definitions)",
+        "New memory aid in Rehabilitation: the 8 aphasia types"
+      ]
+    },
+    {
       "version": "v410",
       "date": "2026-12-05",
       "changes": [
