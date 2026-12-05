@@ -74,6 +74,8 @@ On the **VES-13** (range **0 to 10**), a score of **3 or higher** indicates frai
 
 <a href="?chapter=42#book-figure-42-2">Figure 42-2</a> links muscle loss to reduced resting metabolic rate and exercise capacity. Weakness and slower walking limit activity. Undernutrition and low energy expenditure can perpetuate the cycle. The direction depends on the stage: the energy cost of compensating and repairing damage may initially raise resting metabolism. Later, energy production becomes limiting, and resting metabolic rate falls despite ongoing stress (<a href="?chapter=42#p617">pp. 617</a>–<a href="?chapter=42#p619">619</a>, <a href="?chapter=42#p625">625</a>–<a href="?chapter=42#p626">626</a>).
 
+In the Figure 42-2 cycle, chronic undernutrition (inadequate intake of protein and energy; micronutrient deficiencies) produces negative energy balance and negative nitrogen balance, which lead to loss of muscle mass (sarcopenia) (Figure 42-2, p619).
+
 The clinical features form the outer layer of the model. The next layer includes candidate biomarkers of altered signaling, body composition, energy balance and neural function. The inner layer comprises proposed cellular mechanisms of aging. Chronic mild inflammation can accompany reserve loss even without overt disease. A clinician can use physical function to estimate risk without first identifying which cellular process caused it (<a href="?chapter=42#p617">pp. 617</a>–<a href="?chapter=42#p618">618</a>, <a href="?chapter=42#p623">623</a>–<a href="?chapter=42#p625">625</a>).
 
 Among community-dwelling adults aged **65 years or older**, average frailty prevalence is **11%**, with a reported range of **4.0% to 59%** across definitions and settings (<a href="?chapter=42#p626">p626</a>).
