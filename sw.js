@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v420'; // Quick revision rebuilt for 17 more chapters: ordered groups, exam-asked points, current-practice notes; chapters 57, 101, 102 and 106 get a list for the first time.
+const CACHE_VERSION = 'v421'; // Quick revision: 189 exam-asked points added to the Summary lists of 24 chapters.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v421",
+      "date": "2026-12-06",
+      "changes": [
+        "Quick revision of 24 chapters with a Summary list (22, 30, 31, 38, 49, 52, 67, 72, 74, 75, 77, 78, 79, 80, 81, 87, 88, 90, 95, 96, 97, 98, 100, 104) gained 189 points that past exams asked and the list lacked, each marked Asked with the sitting and checked against its source and the book by a second reader (20 tightened)"
+      ]
+    },
+    {
       "version": "v420",
       "date": "2026-12-06",
       "changes": [

@@ -58,6 +58,7 @@ Weak grip paired with low lean mass establishes sarcopenia across modern framewo
 <a id="p732"></a>**[p. 732]**
 
 - **EWGSOP2:** assess strength first when sarcopenia is suspected; use muscle mass to confirm a muscular contribution to weakness. Hazzard uses “suspected” for this stage before muscle quantity or quality is measured. Muscle quality may substitute for mass; low physical performance indicates severity and greater adverse-outcome risk. Case finding uses symptoms or questionnaires (p732; [EWGSOP2 consensus](https://doi.org/10.1093/ageing/afy169)).
+- Diagnostic combination under EWGSOP2: **reduced handgrip strength plus low lean (muscle) mass** — strength is measured first and low muscle mass confirms that muscle is involved. This does not hold for every framework: SDOC leaves DXA low muscle mass out of its definition (p732, p734–735). *Asked December 2021.*
 - Hazzard describes the **Asian Working Group update published in 2020**, with case finding first and an algorithm adapted to the setting (p732).
 
 > Current practice (not the book): The Global Leadership Initiative in Sarcopenia (GLIS) consensus treats muscle mass, muscle strength and muscle-specific strength as conceptual components. Impaired physical performance is an important outcome. A conceptual consensus does not replace validated operational diagnostic cutoffs. [GLIS consensus, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/).
