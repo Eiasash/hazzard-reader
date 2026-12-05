@@ -136,19 +136,77 @@ Tested: [December 2021 Q56](?chapter=bank&q=mcq-d77dd3b1ab1dbb492058f5df)
 
 ## Key numbers
 
-- Up to **50%** of previously independent older adults may need walking aids at **one year** (<a href="?chapter=53#p801">p801</a>).
+**Epidemiology and presentation**
 
 - Osteoporosis and propensity to fall are prominent risks. Average age is **82**; approximately **18%** of women and **36%** of men die within the first postfracture year (<a href="?chapter=53#p793">p793</a>).
 
+- Negative plain radiographs with persisting suspicion: obtain **MRI**, which is more sensitive than CT; a nondisplaced fracture may still permit walking (<a href="?chapter=53#p794">p794</a>).
+
+**Fracture pattern and repair**
+
+- A prosthetic head and stem on the film suggest a **displaced intracapsular** (femoral-neck) fracture: the retinacular vessels are vulnerable, risking nonunion or osteonecrosis, and **arthroplasty** avoids relying on the head's viability (<a href="?chapter=53#p794">p794</a>). *Asked June 2023, 2020.*
+
+- A femoral-neck fracture that is **nondisplaced or impacted** keeps its alignment and may be **stabilized in situ** (internal fixation) (<a href="?chapter=53#p794">p794</a>). *Asked December 2021.*
+
+- Total versus partial replacement: for **active patients**, total hip replacement is thought to give better long-term results and less pain (<a href="?chapter=53#p794">p794</a>). *Asked December 2021.*
+
+- Current practice (not the book): In the HEALTH trial (2019) the functional advantage of total replacement at two years was clinically small, with more instability or dislocation. AAOS 2021: use a cemented femoral stem for arthroplasty after hip fracture.
+
+- A screw through the neck into the **native head**, joined to a short proximal femoral nail, points to an **intertrochanteric** fracture; this region has enough collateral circulation to heal once stable (<a href="?chapter=53#p794">p794</a>). *Asked May 2024.*
+
 - Subtrochanteric fractures occur within **5 cm** below the lesser trochanter (<a href="?chapter=53#p794">p794</a>).
+
+**Perioperative care**
+
+- **Orthogeriatric collaboration** (meta-analysis of 18 studies) was associated with reduced in-hospital mortality, reduced long-term mortality and shorter length of stay (<a href="?chapter=53#p796">p796</a>). *Asked December 2021.*
+
+- **Delirium** occurs in up to **60%** of patients after hip fracture repair; underlying dementia is a major risk factor (<a href="?chapter=53#p795">p795</a>).
+
+- Proactive geriatric consultation with targeted recommendations cut delirium incidence overall by **a third**; one study halved severe delirium (<a href="?chapter=53#p795">p795</a>).
+
+- **Nonsurgical care** may be considered for patients unable to walk before the fracture, with advanced dementia and contractures, with little pain, or with very high surgical risk or very short life expectancy (<a href="?chapter=53#p797">p797</a>).
+
+- General and spinal anesthesia show **no difference in mortality**; a preoperative regional **nerve block** reduces pain (<a href="?chapter=53#p797">p797</a>). *Asked June 2025.*
+
+- Current practice (not the book): REGAIN (2021): spinal anesthesia did not improve survival or walking recovery, with similar delirium. ASRA (2026) suggests at least 36 hours after low-dose and 72 hours after high-dose apixaban before neuraxial block; atrial-fibrillation stroke-prevention dosing counts as high-dose.
 
 - Mobilize the day of surgery if possible and certainly by postoperative day **1** (<a href="?chapter=53#p797">p797</a>).
 
+**Complications and secondary prevention**
+
 - Deep vein thrombosis (DVT) prophylaxis is continued for **21 to 31 days** after hip fracture surgery (<a href="?chapter=53#p801">p801</a>).
+
+- Current practice (not the book): NICE NG89 advises one month of prophylaxis after fragility hip or proximal femur fracture when thrombotic risk outweighs bleeding risk.
 
 - Stage II or greater pressure ulcers within **21 days** of fracture: approximately **5%** (<a href="?chapter=53#p801">p801</a>).
 
+- In the year after hip fracture, older women lose more than **4.5%** of contralateral femoral-neck bone density: **12.5 times** the 0.5% expected loss (<a href="?chapter=53#p796">p796</a>).
+
+- Before a bisphosphonate, **correct vitamin D first**; measure a serum level during the acute admission unless it was checked recently (<a href="?chapter=53#p798">p798</a>).
+
+**Recovery and prognosis**
+
+- Up to **50%** of previously independent older adults may need walking aids at **one year** (<a href="?chapter=53#p801">p801</a>).
+
 - Recovery peaks (<a href="?chapter=53#book-figure-53-5">Figure 53-5</a>): depression, upper-extremity activities of daily living, and cognitive function peak by approximately **4 months**; balance and gait plateau at approximately **9 months**; and lower-extremity activities and instrumental tasks continue recovering for approximately **1 year** (<a href="?chapter=53#p800">p800</a>).
+
+- Depressive symptoms may be reported for **up to 6 months** after fracture; patients with even transient symptoms tend to recover less well than those with none (<a href="?chapter=53#p799">p799</a>). *Asked June 2022.*
+
+**Articles and Israeli rules**
+
+- NEJM review: guidelines recommend surgical repair within **48 hours** of the fracture, since pain, bleeding and immobility provoke inflammation, hypercoagulability and catabolism (Bhandari & Swiontkowski, NEJM, p. 2057). *Asked 2020.*
+
+- Surgery within **24 hours** of admission was associated with lower mortality (relative risk 0.81) in an observational meta-analysis, although sicker patients were more likely to be delayed (Bhandari & Swiontkowski, NEJM, p. 2057). *Asked June 2022.*
+
+- **Garden I–II** (nondisplaced) femoral-neck fractures: internal fixation with multiple cancellous screws or a sliding hip screw is preferred (Bhandari & Swiontkowski, NEJM, pp. 2054, 2056–2059). *Asked December 2021.*
+
+- Total hip arthroplasty suits healthy, cognitively intact, independent walkers; **hemiarthroplasty** suits cognitive impairment or limited ambulation. THA gave **better hip function at 12 to 48 months** but more dislocation (9% compared with 3%) (Bhandari & Swiontkowski, NEJM, pp. 2056, 2059). *Asked December 2021.*
+
+- Subtrochanteric and atypical femur fractures: **intramedullary nails** are standard, with less nonunion and reoperation than extramedullary plates and screws; 1-year mortality was similar (Bhandari & Swiontkowski, NEJM, p. 2060). *Asked 2020.*
+
+- FIM has **18 items** (13 motor, 5 cognitive), each scored 1 (dependence) to 7 (independence); read motor and cognitive subscores separately, because motor independence with impaired cognition still signals supervision needs (Cournan, FIM article, pp. 112–115). *Asked December 2021.*
+
+- Israeli Ministry of Health circular 4/2009: inpatient orthopedic rehabilitation is at least **14 days**; a shorter stay requires a documented reason based on comprehensive functional assessment (circular 4/2009, sections 8.3–8.4).
 
 ## Israeli context
 

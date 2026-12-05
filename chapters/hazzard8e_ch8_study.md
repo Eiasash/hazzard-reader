@@ -102,19 +102,79 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 ## Key numbers
 
+**Sensory and nutrition screens**
+
+- Vision screen: Snellen chart read at **6 m** with the patient's own glasses; the screen is failed when the patient cannot read every letter on the **20/40** line (<a href="?chapter=8#p119">p119</a>).
+
+- Hearing can be screened in the office before formal audiometry: a patient who says hearing has become difficult has a **positive screen** and is referred for audiologic evaluation (<a href="?chapter=8#p119">p119</a>). *Asked September 2024.*
+
+- Whispered voice test: **three to six** random words whispered with the examiner behind the patient; patients fail if they are unable to repeat **half** of the whispered words correctly (<a href="?chapter=8#p119">p119</a>).
+
 - Weight loss above **4%** in the previous year prompts evaluation; obtain baseline height and weight and weigh patients at subsequent visits (<a href="?chapter=8#p120">p120</a>).
 
+- In hospital, serum **albumin** (half-life about **18 days**) may reflect baseline nutritional status; **prealbumin** (about **2 days**) may better track the response to nutritional treatment (<a href="?chapter=8#p120">p120</a>).
+
+- Nursing-home trigger to evaluate for malnutrition: weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** (<a href="?chapter=8#p120">p120</a>).
+
+**Falls, gait and medicines**
+
+- Three fall-screening questions at the first visit and annually: an injurious fall, **two or more falls** in the past year (the best predictor of fall-related injury), and fear of falling because of balance or gait (<a href="?chapter=8#p120">p120</a>).
+
+- **Chair stand**: watch the patient rise from a hard armless chair without using the hands; this briefly assesses quadriceps strength (<a href="?chapter=8#p121">p121</a>). *Asked June 2023.*
+
+- Timed Up and Go: rise from an arm chair, walk **3 m**, turn, walk back and sit; longer than **12 seconds** should receive further evaluation (<a href="?chapter=8#p121">p121</a>).
+
+- Table 8-3 reports Timed Up and Go accuracy at a different cutpoint, **more than 15 seconds**; the chapter text uses more than 12 seconds (<a href="?chapter=8#p121">p121</a>).
+
+- Gait speed: taking **more than 13 seconds to walk 10 m** makes recurrent falls more likely (<a href="?chapter=8#p121">p121</a>).
+
+- The **Short Physical Performance Battery (SPPB)** is made up of chair stands, standing balance and gait speed (<a href="?chapter=8#p121">p121</a>). *Asked September 2024.*
+
+- **Prescribing cascade**: a drug is started to treat the side effect of another prescription; every new symptom should prompt a medication review and a trial of stopping the suspected agent (<a href="?chapter=8#p121">p121</a>).
+
+- Current practice (not the book): reconcile medicines against the patient's goals. STOPP/START version 3 (2023) pairs potentially harmful treatment with important prescribing omissions; the US AGS Beers Criteria (2023) flag drug–disease and drug–drug interactions.
+
+**Cognition and mood**
+
+- USPSTF **2020**: insufficient evidence on the benefits and harms of screening for cognitive impairment; clinicians should still assess cognition when impairment is suspected or at a Medicare Annual Wellness Visit (<a href="?chapter=8#p121">p121</a>).
+
+- The **Confusion Assessment Method** (it has an Intensive Care Unit version) assesses acute change or fluctuating course, inattention, disorganized thinking and altered level of consciousness (<a href="?chapter=8#p123">p123</a>).
+
 - Ask about depressed mood and loss of interest over **2 weeks** (<a href="?chapter=8#p123">p123</a>).
+
+- PHQ-9 score of more than **10**: sensitivity **88%** and specificity **88%** for major depression; Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
+
+- Current practice (not the book): the original PHQ-9 validation counted a score of exactly 10 as positive (**≥10**), with 88% sensitivity and 88% specificity for major depression; a positive screen warrants clinical assessment (Kroenke et al., 2001).
+
+- Current practice (not the book): in the original Cornell instrument the **clinician rates** the symptoms, using information from the patient and an informant (Alexopoulos et al., 1988).
+
+**Function and frailty**
+
+- ADL levels: **basic** = bathing, dressing, toileting, continence, grooming, feeding, transferring; **instrumental** = shopping, transportation, telephone, meals, housework, laundry, medicines, finances; **advanced** = occupational, recreational and social roles (<a href="?chapter=8#p123">p123</a>).
 
 - Clinical Frailty Scale: **nine** levels, from very fit at level **1** to terminally ill at level **9** (<a href="?chapter=8#p123">p123</a>).
 
 - On the Clinical Frailty Scale (CFS), level **6** (moderate frailty) means needing help with all outside activities, keeping house, and bathing. Level **7** (severe frailty) means complete dependence for personal care, and level **9** (terminally ill) means a life expectancy of **less than 6 months** in people not otherwise living with severe frailty (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>).
 
-- Timed Up and Go: rise from an arm chair, walk **3 m**, turn, walk back and sit; longer than **12 seconds** should receive further evaluation (<a href="?chapter=8#p121">p121</a>).
+- Physical frailty phenotype (weight loss, weakness, exhaustion, slow walking, low activity): **3 or more of 5** criteria = frail, **1 to 2** = intermediate or prefrail, **0** = robust (<a href="?chapter=8#p125">p125</a>).
 
-- Whispered voice test: **three to six** random words whispered with the examiner behind the patient; patients fail if they are unable to repeat **half** of the whispered words correctly (<a href="?chapter=8#p119">p119</a>).
+- **VES-13** (Vulnerable Elders Survey-13): maximum **10 points** from age, perceived health, physical tasks and functional difficulties; a score of **3 or more** indicates vulnerability (<a href="?chapter=8#p126">p126</a>).
 
-- PHQ-9 score of more than **10**: sensitivity **88%** and specificity **88%** for major depression; Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
+**Comprehensive geriatric assessment**
+
+- CGA is a **three-step process**: targeting appropriate patients, assessment with recommendations, and implementation, including clinician and patient adherence; each step is essential for health and functional benefit (<a href="?chapter=8#p128">p128</a>).
+
+- After cancer staging, the remaining question is fitness for treatment: **comprehensive geriatric assessment** (function, cognition, mood, nutrition, medication burden, support) can change the treatment choice; the chapter gives chemotherapy as an example of CGA adapted to a specialty (<a href="?chapter=8#p131">p131</a>). *Asked June 2022.*
+
+- Current practice (not the book): ASCO (2023 guideline) recommends **geriatric assessment** to identify vulnerabilities in older adults receiving systemic cancer therapy.
+
+- The best evidence that CGA is effective is for **inpatient geriatric units** and for **home assessments of young-old** patients (<a href="?chapter=8#p117">p117</a>).
+
+- Geriatric comanagement of hip fracture (meta-analysis of **eight** randomized trials): fewer discharges to a higher level of care than before admission; the fall in inpatient mortality was a nonsignificant trend (<a href="?chapter=8#p130">p130</a>).
+
+**Article-based (not Hazzard)**
+
+- Chair stand test in the mobility-assessment article: the chair is immediately behind the patient and the **arms are crossed over the chest**, so the legs do the work without pushing off (James et al. 2021). *Asked June 2023.*
 
 ## Israeli context
 

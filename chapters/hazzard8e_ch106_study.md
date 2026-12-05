@@ -152,6 +152,80 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 
 [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db)
 
+## Key numbers
+
+**Definitions and organisms**
+
+- **Asymptomatic bacteriuria (ASB)** is bacteriuria without localizing genitourinary symptoms; pyuria (**10 or more** white cells per high-power field) may or may not be present, and in older adults bacteriuria is usually colonization (<a href="?chapter=106#p1699">p1699</a>). *Asked June 2026.*
+
+- ASB by culture: the same uropathogen at **at least 10⁵ cfu/mL** in two consecutive voided specimens in women, or in one voided specimen in men; a single catheter specimen at **at least 10² cfu/mL** qualifies in either sex (<a href="?chapter=106#p1699">p1699</a>).
+
+- *E coli* causes **75% to 95%** of infections in ambulatory older women. In uncomplicated UTI over **95%** are due to a single organism, so mixed growth is unusual and skin flora usually mean contamination (<a href="?chapter=106#p1707">p1707</a>). *Asked June 2023 Basic.*
+
+- In long-term care residents *E coli* is still the most frequent isolate, ahead of *Proteus*, *Klebsiella* and *Enterococcus*. Polymicrobial bacteriuria, more likely with a chronic catheter, is found in **10% to 25%** of bacteriuric subjects (<a href="?chapter=106#p1707">p1707</a>). *Asked June 2023 Basic.*
+
+- Urinary **S aureus, including MRSA**, in a patient without an indwelling catheter can reflect hematogenous spread from a bloodstream infection arising elsewhere, so consider staphylococcal bacteremia; not every staphylococcal isolate means bacteremia (<a href="?chapter=106#p1707">p1707</a>). *Asked June 2023 Basic.*
+
+**Whom to test**
+
+- Do not screen for or treat ASB: Table 106-2 advises against it with an indwelling catheter, spinal cord injury, diabetes or long-term care residence, more than **1 month** after renal transplant, and before elective nonurologic surgery (<a href="?chapter=106#p1703">p1703</a>). *Asked June 2026, June 2023.*
+
+- The exception is an **endoscopic urologic procedure expected to cause mucosal trauma**: take a urine culture beforehand and give targeted therapy, one or two doses, started **30 to 60 minutes** before the procedure (<a href="?chapter=106#p1708">p1708</a>). *Asked June 2023.*
+
+- In postacute and long-term care residents without specific urinary signs, **behavioral change (excluding delirium), functional decline, falls or anorexia** should not prompt a UTI work-up, and a change in the urine's character is not enough either (<a href="?chapter=106#p1705">p1705</a>). *Asked June 2026.*
+
+- Current practice (not the book): With bacteriuria and delirium or a fall but no local urinary symptoms, fever or hemodynamic instability, look for other causes and observe carefully; suspected sepsis requires prompt assessment and empiric treatment (IDSA asymptomatic bacteriuria guideline, 2019).
+
+- A positive culture sent for **nonspecific weakness or functional decline**, with no urinary symptoms, fever or warning signs, does not explain the decline: hydrate, review medications and seek other causes. Repeating the culture adds no clinical link (<a href="?chapter=106#p1704">p1704</a>). *Asked June 2026.*
+
+- **Warning signs** that require evaluation are fever, rigors, unstable vital signs or clear-cut delirium. Without them, and without UTI criteria, nonspecific symptoms are managed by active monitoring, hydration and a search for another diagnosis (<a href="?chapter=106#p1712">p1712</a>).
+
+**Catheter-associated UTI**
+
+- **CAUTI** needs three elements: urinary catheter exposure, compatible signs or symptoms, and a qualifying culture. A nonurinary drain such as a Penrose does not count, and a catheter removed more than **48 hours** earlier is outside the window (<a href="?chapter=106#p1700">p1700</a>). *Asked May 2024.*
+
+- Heavy growth in a catheterized patient without compatible symptoms is **catheter-associated asymptomatic bacteriuria**, not CAUTI; odorous or cloudy urine alone does not make the diagnosis. Clear-cut delirium with no other cause plus suprapubic tenderness is compatible (<a href="?chapter=106#p1707">p1707</a>). *Asked May 2024.*
+
+- CAUTI culture thresholds differ: IDSA clinical criteria need at least **10³ cfu/mL** in a catheter or post-removal midstream specimen; AMDA clinical and SHEA surveillance criteria use at least **10⁵ cfu/mL**. Some symptomatic patients have only 10² cfu/mL (<a href="?chapter=106#p1707">p1707</a>).
+
+**Treating simple cystitis**
+
+- **Nitrofurantoin 100 mg twice daily for 5 days** (monohydrate/macrocrystals) for simple cystitis; avoid it when creatinine clearance is below **30 mL/min**, and do not use it for long-term suppression (<a href="?chapter=106#p1708">p1708</a>). *Asked June 2025.*
+
+- **Trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days** for simple cystitis; not for empiric use where local uropathogen resistance exceeds **20%** (<a href="?chapter=106#p1708">p1708</a>).
+
+- TMP-SMX raises the INR with **warfarin**: monitor closely, and in postacute and long-term care residents most cases need the warfarin dose cut by **at least 50%** for the whole course. With sulfonylureas it increases hypoglycemia risk (<a href="?chapter=106#p1711">p1711</a>).
+
+- Current practice (not the book): Trimethoprim–sulfamethoxazole increases hyperkalemia risk with ACE inhibitors, ARBs and ARNIs, especially with impaired kidney function; review the indication, renal dose, potassium and interacting medicines (AGS Beers Criteria, 2023).
+
+- **Fosfomycin 3 g** orally as one single dose is generally kept for resistant pathogens or for patients who cannot take the other first-line drugs; it should not be used for complicated UTI (<a href="?chapter=106#p1709">p1709</a>). *Asked June 2025.*
+
+- Older men can have simple cystitis: for most, **7 days** of therapy is adequate if symptoms respond promptly, within **72 hours**, provided extension beyond the bladder is carefully looked for (<a href="?chapter=106#p1711">p1711</a>).
+
+**Treating complicated UTI**
+
+- Dysuria with fever, persistent vomiting, tachycardia or renal dysfunction is complicated UTI or pyelonephritis, not simple cystitis: a parenteral agent such as **intravenous ceftriaxone** (or ertapenem) is appropriate initial therapy, later narrowed or switched to oral by susceptibility and response (<a href="?chapter=106#p1711">p1711</a>). *Asked June 2025.*
+
+- **Hospitalize** patients with complicated UTI who have severe symptoms such as persistent vomiting, suspected sepsis, an uncertain diagnosis, obstruction or significant frailty (<a href="?chapter=106#p1711">p1711</a>). *Asked June 2025.*
+
+- **Nitrofurantoin and fosfomycin** do not penetrate renal tissue adequately, so neither is suitable for complicated UTI (<a href="?chapter=106#p1711">p1711</a>). *Asked June 2025.*
+
+- **Fluoroquinolones** are the only oral antibiotics recommended for empiric treatment of complicated UTI. Avoid them where local resistance exceeds **10%** unless a long-acting parenteral dose (such as ceftriaxone or ertapenem) is given first, as before another oral agent (<a href="?chapter=106#p1711">p1711</a>).
+
+- Current practice (not the book): Empiric therapy depends on illness severity, prior cultures and antibiotic exposure, and patient-specific risks; in sepsis consult a local, recent antibiogram. Without sepsis, other oral agents may suit selected patients though less well studied (IDSA complicated UTI guideline, 2025).
+
+- **Ciprofloxacin**: **250 mg twice daily for 3 days** in simple cystitis, as an alternative limited by resistance and adverse effects, and **500 mg twice daily for 5 to 7 days** in complicated UTI (Table 106-6) (<a href="?chapter=106#p1709">p1709</a>).
+
+- Current practice (not the book): For complicated UTI improving on effective therapy, IDSA suggests 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone, counted from the first effective dose; obstruction, suspected prostatitis or abscess require individualization (IDSA complicated UTI guideline, 2025).
+
+**Recurrence and prevention**
+
+- **Recurrent UTI** means **3 or more** symptomatic episodes in **12 months**, or **2 or more** in **6 months**, each having resolved clinically after treatment (<a href="?chapter=106#p1700">p1700</a>).
+
+- **Vaginal estrogen** can be considered for recurrent infection after menopause: in one estriol study UTI rates were **0.5** versus **5.9** episodes per patient-year with placebo. Coordinate with oncology when estrogen-dependent malignancy is a history or high risk (<a href="?chapter=106#p1713">p1713</a>).
+
+- Current practice (not the book): Daily D-mannose did not reduce medically attended suspected UTI in a placebo-controlled primary-care trial (2024). For women with recurrent uncomplicated UTI, methenamine hippurate is an alternative to daily low-dose antibiotic prophylaxis (ALTAR trial, 2022); evidence in older adults remains limited.
+
 ## Recall
 
 **1. Does pyuria convert asymptomatic bacteriuria into symptomatic UTI?**

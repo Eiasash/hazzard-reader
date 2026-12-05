@@ -218,16 +218,93 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 ## Key numbers
 
+**Epidemiology and risk**
+
 - In adults older than **65 years**, pneumonia incidence is **25 to 40 per 1,000 per year** with **7% to 35%** mortality; overall inpatient 30-day mortality is **23%** and 30-day readmission is about **20%** (<a href="?chapter=105#p1680">p1680</a>).
+
+- In a systematic review, microaspiration risk factors were male gender, dementia, COPD and drugs such as **antipsychotics and proton pump inhibitors**; ACE inhibitor use was protective (<a href="?chapter=105#p1680">p1680</a>).
+
+**Pathogens and resistance risk**
+
+- Hazzard calls pneumonia **hospital-acquired** when it begins more than **48 hours** into a hospital stay or in the **10–14 days** after discharge (<a href="?chapter=105#p1681">p1681</a>).
+
+- Current practice (not the book): ATS/IDSA (HAP/VAP guideline, 2016) defines HAP as pneumonia arising ≥48 hours after admission that was not incubating on admission; recent discharge alone does not meet that definition.
+
+- Up to **50%** of emergency department pneumonia patients may meet HCAP criteria, yet only **10% to 30%** of them carry resistant bacteria, so many authors prefer judging by individual risk factors and severity (<a href="?chapter=105#p1682">p1682</a>).
+
+- Current practice (not the book): for community-onset pneumonia, nursing-home residence alone does not justify broad-spectrum therapy; choose empiric MRSA or Pseudomonas coverage from locally validated risk factors, especially prior respiratory isolation or hospitalization with parenteral antibiotics in the preceding 90 days (ATS/IDSA CAP guideline, 2019).
 
 - Shorr MDRO score: recent hospitalization **4 points**, long-term care admission **3 points**, hemodialysis **2 points**, critical illness **1 point**; a score of **0** has an **84%** negative predictive value for MDRO (<a href="?chapter=105#p1682">p1682</a>).
 
+- Pseudomonas is uncommon in older adults (**1% to 2%**); suspect it with severe COPD (FEV1 **below 35%** predicted), multiple prior antibiotic courses, ICU admission, bronchiectasis or prior colonization (<a href="?chapter=105#p1683">p1683</a>).
+
+**Presentation and diagnosis**
+
+- No fever, hypoxemia or respiratory symptoms does not exclude pneumonia in an older adult; **respiratory rate and altered level of consciousness** may be the only initial signs of severity (<a href="?chapter=105#p1684">p1684</a>).
+
 - Initial chest x-ray may lack obvious infiltrate in up to **30%** of pneumonia cases (especially with dehydration or neutropenia); repeat imaging at **24 to 48 hours** when suspicion persists (<a href="?chapter=105#p1684">p1684</a>).
+
+- Pneumococcal urinary antigen: sensitivity **above 60%** and specificity **above 90%** in adults; it stays positive until **3 months** after resolution, which limits its use for relapse or treatment response (<a href="?chapter=105#p1685">p1685</a>).
+
+**Severity and site of care**
+
+- CURB-65 gives **1 point** each for confusion, urea **above 44 mg/dL** (BUN above 20 mg/dL), respiratory rate **30/min or higher**, systolic pressure below 90 or diastolic 60 mm Hg or lower, and age **65 or older** (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
 
 - Hospital admission criteria are **PSI class III or higher** or **CURB-65 score of 2 or higher** (<a href="?chapter=105#p1686">pp1686</a>–<a href="?chapter=105#p1687">1687</a>); most inpatients stabilize by day **3 to 4**, or up to **7 days** in frail older adults (<a href="?chapter=105#p1687">p1687</a>).
 
+- Discharge readiness: heart rate **below 100/min**, respiratory rate **below 24/min**, axillary temperature **below 37.2 °C**, systolic pressure above 90 mm Hg, saturation above 90%, baseline mental status and tolerated oral intake (<a href="?chapter=105#p1687">p1687</a>).
+
+**Antibiotic treatment**
+
+- Empiric CAP, nonsevere inpatient row (also listed for prefrailty): amoxicillin-clavulanate, ceftriaxone, cefotaxime or ceftaroline **with azithromycin or a fluoroquinolone** (<a href="?chapter=105#p1688">p1688</a>).
+
+- Current practice (not the book): for an adult inpatient with nonsevere CAP and no MRSA or Pseudomonas risk factors, ATS/IDSA recommends either a beta-lactam plus a macrolide or respiratory fluoroquinolone monotherapy; Hazzard’s table prints a plus sign before the azithromycin/fluoroquinolone alternatives.
+
+- Do not prescribe **quinolones** when pulmonary tuberculosis is suspected: their tuberculostatic activity may delay the TB diagnosis (<a href="?chapter=105#p1689">p1689</a>).
+
+- For a frail older adult with CAP the empiric table lists **ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin** (<a href="?chapter=105#p1688">p1688</a>).
+
+- Current practice (not the book): for suspected aspiration pneumonia, avoid routinely adding anaerobic coverage unless a lung abscess or empyema is suspected (ATS/IDSA CAP guideline, 2019).
+
+- Empiric late HAP (**5 days or more**) or HAP with risk factors: **ceftazidime or cefepime**, imipenem, meropenem or piperacillin-tazobactam, plus ciprofloxacin, levofloxacin, amikacin or tobramycin, with or without linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>). *Asked June 2026 Basic.*
+
+- Directed therapy for **Pseudomonas aeruginosa**: piperacillin-tazobactam, imipenem, meropenem or cefepime, plus levofloxacin, ciprofloxacin, amikacin or tobramycin (<a href="?chapter=105#p1688">p1688</a>). *Asked June 2026 Basic.*
+
+- Directed therapy for ESBL-producing Enterobacteriaceae is **ertapenem**; for MRSA, add linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>).
+
+- Current practice (not the book): for ESBL-producing Enterobacterales infections outside the urinary tract, IDSA (antimicrobial-resistance guidance, July 2026) prefers a carbapenem; in critical illness or hypoalbuminemia, meropenem or imipenem-cilastatin is preferred to ertapenem.
+
 - Meta-analyses suggest antibiotic therapy of **5 to 7 days** is sufficient for most pneumonia in older adults; absence of clinical stability after **3 to 4 days** or deterioration within **72 hours** increases mortality **fivefold** (<a href="?chapter=105#p1690">p1690</a>).
+
+- Current practice (not the book): the 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable; severe CAP generally requires at least five days.
+
+**Vaccination**
+
+- Book schedule for all adults aged **65 and older**: **PCV13 first, then PPSV at least 8 weeks later**, per ACIP (<a href="?chapter=105#p1690">p1690</a>).
+
+- Current practice (not the book): prior vaccination determines the schedule: PCV15, PCV20 or PCV21 for adults ≥50 never given a PCV or with unknown history; after PCV15 give PPSV23, if not previously given, one year later (8 weeks for certain conditions); no PPSV23 after PCV20/PCV21 (CDC, 2026).
+
+**Tuberculosis**
+
+- TB in older adults often lacks the classic upper-lobe picture: less cavitation, many cases in the **middle or lower lobes**, a high risk of disseminated or extrapulmonary forms, and, in the United States, more miliary TB and tuberculous meningitis (<a href="?chapter=105#p1692">pp1692</a>–<a href="?chapter=105#p1693">1693</a>).
 
 - For a two-step tuberculin skin test, after an initial negative result (**less than 10 mm**), repeat at **2 weeks**; a positive reaction is **10 mm or more** with an increase of **6 mm or more** over the first test (<a href="?chapter=105#p1693">p1693</a>).
 
+- Older adults generally receive chemoprophylaxis only when the Mantoux induration rises by **15 mm or more** over a prior negative test (<a href="?chapter=105#p1694">p1694</a>).
+
+- Current practice (not the book): CDC (TST guidance, 2025) reads induration by risk category: ≥5 mm in highest-risk groups, ≥10 mm in additional defined risk groups, ≥15 mm with no known risk factors; exclude active disease before treating latent infection.
+
+- Latent TB in the book: usually **9 months of isoniazid**; **4 months of rifampin** if isoniazid resistance or intolerance; 12 weeks of isoniazid plus rifapentine was also effective (<a href="?chapter=105#p1694">p1694</a>).
+
+- Current practice (not the book): when suitable, short rifamycin-based courses are preferred, including 3 months of weekly isoniazid plus rifapentine or 4 months of daily rifampin; daily isoniazid for 6 or 9 months is an alternative (NTCA/CDC guideline, 2020).
+
+- Active TB: 4-drug intensive phase for **2 months**, then 2-drug continuation for at least **4 months** (**6 months** total); continuation becomes **7 months** for cavitary disease with a positive culture at month 2 or if pyrazinamide was omitted (<a href="?chapter=105#p1694">p1694</a>).
+
+- Current practice (not the book): for eligible people aged 12 or older with drug-susceptible pulmonary TB, the updated ATS/CDC/ERS/IDSA guideline (2025) conditionally recommends the four-month rifapentine–moxifloxacin regimen; confirm susceptibility and suitability with the TB programme.
+
+- Multidrug-resistant TB: the book gives older regimens of **18–24 months**, with the resistance pattern deciding treatment (<a href="?chapter=105#p1694">p1694</a>).
+
+- Current practice (not the book): manage rifampin-resistant pulmonary TB with specialist input and rapid susceptibility testing; for eligible patients aged 14 years or older with fluoroquinolone-susceptible MDR/RR pulmonary TB, ATS/CDC/ERS/IDSA (2025) recommends the 6-month bedaquiline–pretomanid–linezolid–moxifloxacin regimen (BPaLM).
+
 - Isoniazid causes hepatotoxicity in up to **4% to 5%** of patients older than **65 years** compared with **less than 1%** in those younger than **65 years** (<a href="?chapter=105#p1694">p1694</a>); stop hepatotoxic tuberculosis drugs when bilirubin is **3 mg/dL or higher** or transaminases exceed **5 times** the upper limit of normal (**3 times** with hepatitis symptoms) (<a href="?chapter=105#p1696">p1696</a>).
+

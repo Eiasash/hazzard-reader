@@ -128,21 +128,85 @@ High-risk features warranting hospitalization include persistently abnormal vita
 
 ## Key numbers
 
+**Definition and epidemiology**
+
+- Syncope is a brief loss of consciousness from **cerebral hypoperfusion**: the patient is unresponsive, loses postural tone, then recovers spontaneously and completely (<a href="?chapter=45#p665">p665</a>).
+
+- Syncope incidence is **0.6% per year** overall and rises to **2% to 6% per year** in older adults (<a href="?chapter=45#p665">p665</a>).
+
 - Dizziness prevalence is **4% to 30%** in adults aged **65** years or older and is higher in women (<a href="?chapter=45#p666">p666</a>).
 
-- With vestibular rehabilitation, symptom improvement is usually seen after **6 to 8 weeks** (<a href="?chapter=45#p676">p676</a>).
+**Why older adults faint**
+
+- Aging lowers **baroreflex sensitivity** and impairs beta-adrenergic signalling, so the heart-rate response to standing or exercise is diminished (<a href="?chapter=45#p666">p666</a>). *Asked June 2026.*
 
 - Orthostatic hypotension is a decline of **20 mm Hg** or greater in systolic blood pressure, **10 mm Hg** or greater in diastolic blood pressure, or both on standing, usually measured immediately and at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>).
 
+- Older adults are effectively partly beta-blocked by baroreflex impairment, so adding an **alpha blocker** (terazosin, tamsulosin) can precipitate orthostatic hypotension and syncope; combined alpha and beta blockade is especially dangerous (<a href="?chapter=45#p668">p668</a>).
+
 - Postprandial hypotension is a decline of **20 mm Hg** or greater in systolic blood pressure within **2 hours** of the start of a meal (<a href="?chapter=45#p668">p668</a>).
+
+- Postprandial hypotension mechanism: blood **pools in the splanchnic circulation**, venous return falls, and older adults may fail to raise sympathetic activity, heart rate and vascular resistance enough (<a href="?chapter=45#p668">p668</a>). *Asked June 2026, May 2024.*
+
+- Carotid sinus hypersensitivity on massage: asystole of **3 seconds or longer** (cardioinhibitory), a systolic fall of more than **50 mm Hg** (vasodepressor), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
+
+- Carotid sinus massage is done on each side in turn for **5 to 10 seconds** with monitoring; not with carotid bruits or occlusion, heart block, or a recent cerebrovascular event or myocardial infarction (<a href="?chapter=45#p669">p669</a>).
+
+**Syncope work-up and admission**
+
+- During the brief syncopal period some patients develop **myoclonic jerks**, so a faint can look like a seizure; a prodrome followed by almost immediate return of orientation favors syncope (<a href="?chapter=45#p669">p669</a>–<a href="?chapter=45#p670">670</a>).
+
+- In one review of adults aged 65 and older admitted after syncope, **postural blood pressure** had the highest diagnostic yield of any test, yet it was measured in only **38%** of episodes (<a href="?chapter=45#p672">p672</a>).
+
+- A 24-hour Holter has a low yield (**1% to 2%** in unselected populations); an **implantable loop recorder** is recommended early in unexplained syncope (<a href="?chapter=45#p672">p672</a>).
+
+- High-risk syncope features include gastrointestinal bleeding or an acute drop in hematocrit to less than **30** (<a href="?chapter=45#p673">p673</a>).
+
+- High-risk ECG findings that warrant admission include prolonged QT, ventricular arrhythmias, a Brugada pattern, and slow atrial fibrillation or persistent bradycardia below **40** beats per minute (<a href="?chapter=45#p673">p673</a>).
+
+**Syncope treatment**
+
+- With a documented orthostatic drop, review the whole regimen: withdrawing, substituting or reducing **culprit drugs** is often the only intervention needed in older adults (<a href="?chapter=45#p675">p675</a>). *Asked May 2024.*
 
 - For orthostatic hypotension, the chapter notes that sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>).
 
+- Current practice (not the book): With severe autonomic impairment and supine hypertension, overnight pressure diuresis can worsen morning OH; the steep whole-bed tilt from small studies can be impractical or unsafe; do not prescribe it routinely to a frail patient who gets out of bed at night (American Heart Association scientific statement).
+
+- For severe orthostatic or postprandial hypotension the book lists morning caffeine **250 mg**, fludrocortisone **0.1–0.5 mg daily**, midodrine **2.5–10 mg three times daily**, and subcutaneous octreotide 30 minutes before a meal (<a href="?chapter=45#p675">p675</a>).
+
+- Current practice (not the book): Droxidopa is an option in symptomatic neurogenic orthostatic hypotension and can worsen supine hypertension; pyridostigmine may raise upright pressure, though benefit may be modest; fludrocortisone is contraindicated in heart failure (AHA orthostatic hypotension statement, 2024).
+
+- Current practice (not the book): Fludrocortisone is generally dosed at **0.05–0.2 mg/day**; monitor potassium, edema and supine blood pressure, avoid it in heart failure, and avoid midodrine near bedtime (OH review, 2022; AHA scientific statement, 2024).
+
+- **Dual-chamber pacing** stops syncope in **85% to 90%** of patients with symptomatic cardioinhibitory carotid sinus syndrome (<a href="?chapter=45#p675">p675</a>).
+
+- Book ICD indications: syncope from ventricular tachycardia with ejection fraction **less than 35%**, syncope with previous myocardial infarction, and ventricular tachycardia induced at electrophysiologic testing (<a href="?chapter=45#p675">p675</a>).
+
+- Current practice (not the book): After prior MI, unexplained syncope with inducible sustained monomorphic VT on electrophysiologic study is an ICD indication; a history of MI alone does not establish it (ESC syncope guideline, 2018).
+
+**Dizziness and vertigo: diagnosis**
+
 - Episodic dizziness less than **1 minute** suggests BPPV, **20 to 120 minutes** TIA or migraine, more than **120 minutes to 2 days** Meniere disease or recurrent vestibulopathy (<a href="?chapter=45#p670">p670</a>).
+
+- Current practice (not the book): The Bárány criteria use **20 minutes–12 hours** for definite Ménière disease and up to **24 hours** for probable disease, with accompanying auditory criteria (Bárány Society, 2015).
+
+- BPPV gives repeated, brief attacks **brought on by specific movements**: rolling over in bed, looking up or lying back (<a href="?chapter=45#p670">p670</a>). *Asked December 2021.*
 
 - On the Dix-Hallpike maneuver in BPPV, vertigo and rotatory nystagmus begin after a latency of **1 to 5 seconds**, last **10 to 20 seconds**, and fatigue on repeated testing (<a href="?chapter=45#p673">p673</a>–<a href="?chapter=45#p674">674</a>).
 
-- High-risk syncope features include gastrointestinal bleeding or an acute drop in hematocrit to less than **30** (<a href="?chapter=45#p673">p673</a>).
+- Central lesions give **vertical** nystagmus that visual fixation does not suppress; peripheral lesions give horizontal or rotatory nystagmus that fixation suppresses (<a href="?chapter=45#p673">p673</a>).
+
+- Audiometry shows sensorineural loss in both: greater in **lower frequencies** in Ménière disease, and in **higher frequencies**, often unilateral, in acoustic neuroma (<a href="?chapter=45#p674">p674</a>).
+
+**Dizziness and vertigo: treatment**
+
+- After the Epley maneuver, which moves particles from the posterior canal back to the utricle, the book advises not lying flat for **24–48 hours**, or using a cervical collar (<a href="?chapter=45#p676">p676</a>).
+
+- Current practice (not the book): The guideline strongly recommends against postural restrictions after posterior-canal repositioning and recommends against routinely treating BPPV with vestibular suppressants (AAO-HNSF BPPV guideline).
+
+- With vestibular rehabilitation, symptom improvement is usually seen after **6 to 8 weeks** (<a href="?chapter=45#p676">p676</a>).
+
+- Vestibular suppressants (meclizine, scopolamine, diazepam) are **dangerous in older adults**, often causing falls and confusion; if needed, use low doses and for acute episodes of dizziness (<a href="?chapter=45#p675">p675</a>).
 
 ## Israeli context
 

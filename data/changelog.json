@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v420",
+      "date": "2026-12-06",
+      "changes": [
+        "Quick revision rebuilt for 17 more chapters (1, 8, 9, 11, 15, 44, 45, 51, 53, 60, 63, 82, 105, and for the first time 57, 101, 102 and 106): a grouped list in clinical order with the exam-asked points (marked Asked with the sitting) and the current-practice notes (marked not the book). Every new line was checked against its source and the book by a second reader; 40 were tightened"
+      ]
+    },
+    {
       "version": "v419",
       "date": "2026-12-05",
       "changes": [
