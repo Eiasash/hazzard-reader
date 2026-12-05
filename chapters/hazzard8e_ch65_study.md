@@ -22,6 +22,8 @@ Item 9 asks about death wishes or more intensive suicidal ideation — clearly a
 
 Symptoms in questions 1–8 reported only on “several days” (score 1 each) contribute to the total severity score (for example, 3–4 points) but yield zero qualifying symptoms in the shaded diagnostic columns of <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, so without item 9 they do not meet the printed algorithm for minor depression (which requires 2 to 4 qualifying shaded symptoms across questions 1–9, including item 1 or 2, plus functional impairment). When functional difficulty is marked despite a low symptom total (0–4), explore medical illness, medications, sleep, nutrition, pain, and distress, and arrange active follow-up (<a href="?chapter=65#p1010">p1010</a>–<a href="?chapter=65#p1012">1012</a>).
 
+In <a href="?chapter=65#book-figure-65-2">Figure 65-2</a>, **1 to 4** shaded symptoms on questions 1–9 with functional impairment (item 10) not meeting minor-depression criteria falls under **Other**, managed with **reassurance and/or supportive counseling** and **education to call if symptoms deteriorate** (<a href="?chapter=65#p1011">p1011</a>). For **minor depression**, <a href="?chapter=65#book-figure-65-2">Figure 65-2</a> recommends **watchful waiting** and **supportive counseling**, adding an antidepressant or brief psychotherapy if there is no improvement after **one or more months**—although chapter prose states that antidepressants do not show evidence of benefit for minor or subsyndromal depression (<a href="?chapter=65#p1011">p1011</a>–<a href="?chapter=65#p1012">1012</a>, <a href="?chapter=65#p1015">p1015</a>).
+
 ### Mild symptoms, cognitive complaints and major depression
 
 Ask what the person has stopped enjoying and why. Apathy, pain, illness and isolation can all reduce activity. Loss of pleasure and hopelessness can interfere with eating, obtaining essentials and sustaining relationships. Compare mood, cognition and function with the prior baseline and listen to the patient as well as the family. Late-life depression is associated with cognitive impairment; new concentration and recall difficulties emerging after a major loss that later improve alongside mood recovery can reflect a reversible depressive contribution, though longitudinal cognitive follow-up remains warranted (<a href="?chapter=65#p1008">p1008</a>–<a href="?chapter=65#p1012">1012</a>).
@@ -57,6 +59,8 @@ Slow up-titration gave much better adherence than a higher starting dose, even t
 Patients often don't volunteer side effects (especially sexual dysfunction) unless asked directly (<a href="?chapter=65#p1015">p1015</a>).
 
 Placebo responses in antidepressant trials are often quite large, especially in less severe depression, and some meta-analyses suggest that actual drug effects beyond placebo occur only in more severe cases; because there is no fixed standard dosage across patients, dosing should be individualized based on response, safety, side effects, and interactions (<a href="?chapter=65#p1014">p1014</a>–<a href="?chapter=65#p1015">1015</a>).
+
+Despite subtle differences between antidepressant classes and specific drugs, **no single treatment has clear superiority**, and antidepressant medications involve risks—particularly **falls**, **syndrome of inappropriate secretion of antidiuretic hormone (SIADH)**, and **mortality** (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1014">p1014</a>). Clinicians can capitalize on the placebo effect by sincerely telling patients that **believing the medication will help** increases the likelihood that it does help (<a href="?chapter=65#p1014">p1014</a>–<a href="?chapter=65#p1015">1015</a>).
 
 Antidepressants do **not generally work in dementia**-associated depression; favor behavioral and caregiver-support interventions instead (<a href="?chapter=65#p1015">p1015</a>).
 
@@ -96,6 +100,8 @@ For a severely depressed patient losing weight, becoming psychotic or failing ad
 
 ECT should be considered early for severe or psychotic depression, or after limited medication response (<a href="?chapter=65#p1014">p1014</a>).
 
+ECT remains by far the **most effective treatment** for depression, and in its current form it is a **safe treatment with few side effects** (<a href="?chapter=65#p1014">p1014</a>).
+
 Plan beyond the acute response because benefit can diminish, even during medication treatment. Follow symptoms and discuss continuation medication or maintenance ECT where appropriate. For patients who prefer psychotherapy, offer an accessible structured intervention with explicit goals. The chapter describes cognitive behavioral, interpersonal and group approaches, including reminiscence. Reconsider the chosen modality if there is no improvement after roughly one to two months (<a href="?chapter=65#p1014">p1014</a>).
 
 ### Suicide risk and immediate protection
@@ -112,13 +118,15 @@ Perform a structured assessment covering suicidal thoughts, intent, plan, and be
 
 Assess whether a plan has been formulated or rehearsed and whether lethal means (especially firearms) are accessible, because removing access can decrease immediate risk (<a href="?chapter=65#p1018">p1018</a>).
 
+Even when an expressed plan does not include the use of firearms, asking whether a patient **owns a gun** is an important safety check. Patients with suicidal ideation who express **symptoms of psychosis** are also at particular risk, especially with **command auditory hallucinations** to harm themselves or others (<a href="?chapter=65#p1018">p1018</a>).
+
 Simple human presence (sitting down, eye contact, asking "what else is going on?") is probably the most important way to ensure older patients can express themselves (<a href="?chapter=65#p1017">p1017</a>).
 
 ### Social context, longitudinal care and referral
 
 Depression is less prevalent in later life than in some younger age groups, yet an older person who becomes depressed may remain so longer. A loss of role, function or connection can be clinically important without meeting criteria for major depression. Ask about basic needs, security, belonging and what still feels worthwhile. Depression and disability can reinforce one another when poor motivation makes self-care harder and worsening illness restricts participation (<a href="?chapter=65#p1007">p1007</a>–<a href="?chapter=65#p1009">1009</a>).
 
-Living alone describes a social arrangement. Loneliness describes how well a person’s relationships meet their needs. Someone may choose solitude and feel connected, or be lonely despite frequent contact. One practical approach is Act–Belong–Commit: identify something the patient can enjoy, someone to do it with and a meaningful role worth sustaining. Physical activity is associated with lower onset or recurrence, and a realistic activity plan can support health alongside depression treatment (<a href="?chapter=65#p1009">p1009</a>, <a href="?chapter=65#p1014">1014</a>).
+Living alone describes a social arrangement. Loneliness describes how well a person’s relationships meet their needs. Someone may choose solitude and feel connected, or be lonely despite frequent contact. One practical approach is Act–Belong–Commit: identify something the patient can enjoy, someone to do it with and a meaningful role worth sustaining. Physical activity is associated with lower onset or recurrence, and a realistic activity plan can support health alongside depression treatment (<a href="?chapter=65#p1009">p1009</a>, <a href="?chapter=65#p1014">1014</a>). However, **exercise does not appear to serve as a treatment for depression** (<a href="?chapter=65#p1014">p1014</a>).
 
 Collaborative care uses a designated care manager for contact and symptom tracking, a prescribing primary clinician and psychiatric consultation. Response and remission remain distinct: in real-world collaborative care, fewer than half achieved a 50% symptom reduction at six months and fewer than one-third remitted. Selected trial participants, intensive check-ins and short follow-up can make research outcomes look better than routine practice. Agree on what improvement should look like and make time to review it (<a href="?chapter=65#p1012">p1012</a>, <a href="?chapter=65#p1014">1014</a>).
 

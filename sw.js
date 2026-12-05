@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v409'; // Study pages checked against the book for the next most-asked chapters.
+const CACHE_VERSION = 'v410'; // Summaries now include the exam-tested points they were missing (24 most-asked chapters).
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
