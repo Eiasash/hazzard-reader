@@ -1320,7 +1320,7 @@
       {
         "title": "Carotid imaging accuracy for 70%–99% stenosis",
         "mnemonic": "Would they accept endarterectomy? If no, no further testing",
-        "page": "112",
+        "page": "112–113",
         "groups": [
           {
             "title": "Compared with intra-arterial angiography (41 studies, 2,541 symptomatic patients)",
@@ -3669,7 +3669,7 @@
       {
         "title": "Community-based long-term services and supports (LTSS) & home-based medical care models",
         "mnemonic": "70% age 65+ need LTC; 48M unpaid ($470B); Axes: Medical vs Nonmedical × Longitudinal (HBPC/Integrated/CCRC) vs Episodic (HaH/Rehab/CAPABLE/MIND)",
-        "page": "237–242",
+        "page": "237–243",
         "groups": [
           {
             "title": "Scope, unpaid caregivers & user demographics (pp. 237–238, 241)",
@@ -3681,11 +3681,11 @@
             ]
           },
           {
-            "title": "Longitudinal & location-based care models (pp. 238–240)",
+            "title": "Longitudinal & location-based care models (pp. 238–240, 243)",
             "items": [
               "Home-based primary care (HBPC): ongoing longitudinal medical visits by clinicians for frail older adults who struggle to reach an office; HBPC co-management adds an interdisciplinary wraparound team collaborating with office-based primary care physicians (PCPs) (pp. 238–239)",
-              "Home-based integrated medical and social care: longitudinal wraparound services for high-need patients with significant medical, behavioral health, and social needs via an interdisciplinary team; home-based palliative care (basic or specialist, longitudinal or episodic, focusing on symptoms and goals) and home hospice (comfort care at end of life) (pp. 238–239)",
-              "Location-based long-term services and supports (LTSS): adult day care provides supervised congregate activities 1 to 7 days per week for several hours per day (medical programs add medication administration and basic monitoring compared with social programs); assisted living provides apartments with on-site personal care; and sheltered housing, adult foster care, and group homes provide supported community living (pp. 239–240)",
+              "Home-based integrated medical and social care: longitudinal wraparound services for high-need patients with significant medical, behavioral health, and social needs via an interdisciplinary team; home-based palliative care (basic or specialist, longitudinal or episodic, focusing on symptoms and goals) and home hospice (comfort care at end of life) (pp. 238–239, 243)",
+              "Location-based long-term services and supports (LTSS): adult day care provides supervised congregate activities 1 to 7 days per week for several hours per day (medical programs add medication administration and basic monitoring compared with social programs); assisted living provides apartments with on-site personal care; and sheltered housing, adult foster care, and group homes provide supported community living (p. 240)",
               "Continuing care retirement communities (CCRCs): campus communities transitioning residents from independent housing to assisted living to on-site nursing care as needs grow (p. 240)"
             ]
           },
@@ -3698,32 +3698,32 @@
             ]
           },
           {
-            "title": "Interdisciplinary team roles across home models (p. 242)",
+            "title": "Interdisciplinary team roles across home models (pp. 242–243)",
             "items": [
-              "In Rehabilitation at Home the interdisciplinary team (skilled therapists supported by physician, nurse and social worker) drives most of the management; HaH requires active physician/advanced-practice acute management via in-person and/or virtual house calls with close team coordination; nurse-driven protocols often anchor disease management, post-acute home health and medical day care, and specially trained registered nurses (RNs) deliver transitional care (phone/video, remote weight, blood pressure (BP), and pulse oximetry, and PCP communication) (p. 242)"
+              "In Rehabilitation at Home the interdisciplinary team (skilled therapists supported by physician, nurse and social worker) drives most of the management; HaH requires active physician/advanced-practice acute management via in-person and/or virtual house calls with close team coordination; nurse-driven protocols often anchor disease management, post-acute home health and medical day care, and specially trained registered nurses (RNs) deliver transitional care (phone/video, remote weight, blood pressure (BP), and pulse oximetry, and PCP communication) (pp. 242–243)"
             ]
           }
         ],
         "note": "Models frequently overlap and patients rarely move linearly across the continuum — matching depends on clinical needs, patient preferences, informal caregiver capacity, and local availability (pp. 238, 240–241). For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).",
-        "source": "Hazzard 8e, Table 17-1 and Figure 17-1, printed pages 237–242"
+        "source": "Hazzard 8e, Table 17-1 and Figure 17-1, printed pages 237–243"
       },
       {
         "title": "Home-based care evidence, targeting, telehealth & value-based trends",
         "mnemonic": "CAPABLE ↓ADL disability; Huss <77y ↓mortality (>80y no); HaH ↓mortality (Caplan also ↓readmissions); late-loss ADLs = B-T-T-E",
-        "page": "243–246",
+        "page": "240, 243–247",
         "groups": [
           {
             "title": "Longitudinal model outcomes (pp. 243–244)",
             "items": [
-              "Home-based primary care (Stall 2014 systematic review): demonstrated decreased ED visits, hospitalizations/days of care, LTC admissions/days of care, and costs, with improved patient and caregiver quality of life and satisfaction; interprofessional teams with regular team meetings and after-hours support showed positive influence (pp. 243–244)",
+              "Home-based primary care (systematic reviews; Stall 2014 in homebound community-dwelling older adults): systematic reviews show lower costs and improved patient and caregiver quality of life and satisfaction, and Stall 2014 reported decreased ED visits, hospital admissions/days of care, and LTC admissions/days of care, with positive influence from interprofessional teams with regular team meetings and after-hours support (pp. 243–244)",
               "HBPC co-management & integrated medical/social care: RCTs of some co-management models (often risk arrangements for high-need, high-cost patients) show reduced utilization and increased care coordination and satisfaction; integrated medical/social care (usually shared savings; Valluru 2019 case-cohort) delays nursing home placement, and observational/case-control studies show lower utilization and institutionalization with higher satisfaction (pp. 243–244)",
               "Home-based palliative care (Gomes 2013 meta-analysis): increased chance of dying at home and reduced symptom burden with NO impact on caregiver grief; broader evidence supports improved quality of life and reduced health care utilization and costs (pp. 243–244)"
             ]
           },
           {
-            "title": "Episodic model outcomes & HCBS vs. nursing home (pp. 243–245)",
+            "title": "Episodic model outcomes & HCBS vs. nursing home (pp. 240, 243–245)",
             "items": [
-              "Hospital at Home (HaH): Substitution HaH admits patients directly from the emergency department, whereas Transfer HaH moves admitted patients home for ongoing hospital-level care. Multiple randomized controlled trials (RCTs), systematic reviews and meta-analyses associate HaH with lower costs, lower complications and mortality, and higher patient and caregiver satisfaction: the Caplan 2012 meta-analysis in acutely ill patients older than 16 years showed significantly reduced mortality, readmissions, and cost with increased satisfaction, and the Shepperd 2016 systematic review in acutely ill adults older than 18 years showed substitution HaH reduced 6-month mortality and cost despite a nonsignificant increase in hospital transfer or readmission within 3 months (pp. 243–244, 246)",
+              "Hospital at Home (HaH): Substitution HaH admits patients directly from the emergency department, whereas Transfer HaH moves admitted patients home for ongoing hospital-level care. Multiple randomized controlled trials (RCTs), systematic reviews and meta-analyses associate HaH with lower costs, lower complications and mortality, and higher patient and caregiver satisfaction: the Caplan 2012 meta-analysis in acutely ill patients older than 16 years showed significantly reduced mortality, readmissions, and cost with increased satisfaction, and the Shepperd 2016 systematic review in acutely ill adults older than 18 years showed substitution HaH reduced 6-month mortality and cost despite a nonsignificant increase in hospital transfer or readmission within 3 months (pp. 243–244)",
               "Transitional care (Le Berre 2017 systematic review, printed LaBerre 2017 in Table 17-2): care coordination, education, follow-up, and medication management reduce mortality, ED visits, and 30-day hospital readmissions; community paramedicine/MIH (Gregg 2019 systematic review): early evidence shows decreased ED and hospital utilization and improved satisfaction (pp. 243–244)",
               "Preventive home visits (Huss 2008 meta-analysis) reduced functional decline in trials using multidimensional assessment including clinical examination; mortality was reduced in younger populations (younger than 77 years) but not in older populations (older than 80 years), with favorable but nonsignificant heterogeneous effects on nursing home placement (p. 244)",
               "CAPABLE, MIND at Home & Rehabilitation at Home: CAPABLE (Szanton 2018 trial) improved ADLs, lowered hospital/LTC use; MIND at Home (Samus 2014 trial) delayed transition from home, reduced unmet needs and inpatient/LTSS costs, and improved QoL; Rehabilitation at Home (Augustine 2020 retrospective review) is feasible and associated with functional improvement and early evidence of lower costs (pp. 240, 243–244)",
@@ -3742,12 +3742,12 @@
             "title": "Telehealth & remote monitoring (pp. 245–246)",
             "items": [
               "Telemedicine & 2019 AHRQ (Agency for Healthcare Research and Quality) systematic review (Totten 2019): pre-COVID use focused on rural and integrated health-system settings (dermatology, ophthalmology, wound care via real-time visits and store-and-forward image/video review); AHRQ found generally better or no different outcomes — reduced ICU mortality, reduced ED time from specialty teleconsultations, reduced heart attack mortality from EMS prehospital teleconsultations, and improved outpatient specialty access/outcomes — though results vary by setting/condition and evidence has methodologic limitations (p. 245)",
-              "Home diagnostics & remote monitoring: point-of-care ECG, ultrasound, blood analysis, IV treatment, portable EMR (electronic medical records) connections, and intermittent/continuous remote patient monitoring (post-discharge, HF, COPD, home dialysis, Parkinson disease, post-op, diabetes, BP) hold promise or are now feasible (p. 246)"
+              "Point-of-care diagnostics/therapeutics & remote monitoring: point-of-care ECG, ultrasound, blood analysis, IV treatment, portable EMR (electronic medical records) connections, and intermittent/continuous remote patient monitoring (post-discharge, HF, COPD, home dialysis, Parkinson disease, post-op, diabetes, BP) hold promise or are now feasible (p. 246)"
             ]
           }
         ],
         "note": "Targeting is a major determinant of LTSS cost-effectiveness; meeting previously unmet needs can increase total spending even while improving patient outcomes (pp. 243, 245). Book spelling note: Table 17-2 (p. 244) prints 'LaBerre 2017' whereas Further Reading (p. 247) prints 'Le Berre M ... 2017'.",
-        "source": "Hazzard 8e, Table 17-2, printed pages 243–246"
+        "source": "Hazzard 8e, Table 17-2, printed pages 240, 243–247"
       },
       {
         "title": "Israeli MoH Geriatric Functional Classification & Complex Nursing Criteria (Procedure 0.2.1, 2019; Circular 4/2010) — not from Hazzard",
@@ -4515,7 +4515,7 @@
       {
         "title": "Age- and sex-related pharmacokinetics and pharmacodynamics",
         "mnemonic": "Absorption same; fat up (lipophilic drugs linger), CYP and kidneys down; brain more sensitive — women most",
-        "page": "302–303",
+        "page": "301–303, 311",
         "groups": [
           {
             "title": "Pharmacokinetics — how the body handles the drug (pp. 302–303)",
@@ -4531,7 +4531,7 @@
             "title": "Pharmacodynamics — sensitivity to the drug (pp. 303, 311)",
             "items": [
               "Enhanced sensitivity to benzodiazepines, opioids, and warfarin exclusive of pharmacokinetic changes",
-              "Older women may be more sensitive than men (eg, zolpidem next-morning drowsiness led to halving the recommended female dose, p. 311)",
+              "Older women may be even more sensitive than men to some drug therapies, and women more often require lower doses than men (eg, greater next-morning drowsiness interfering with driving led to halving the recommended female zolpidem dose, p. 311)",
               "Fall-related injury risk with short half-life benzodiazepines and Z-drugs (eg, zolpidem) may be similar to long-half-life benzodiazepines"
             ]
           },
@@ -4540,7 +4540,7 @@
             "items": [
               "Older people take about three times as many prescription drugs as younger people; female sex, advanced age, frailty, cognitive impairment and more drugs raise ADE (adverse drug event) risk — consider an ADE with virtually any new symptom",
               "Community-dwelling older adults are up to three times more likely to have an adverse drug event (ADE) needing outpatient or emergency department evaluation and seven times more likely to need hospital admission; more than 50% of hospitalizations complicated by an ADE occur in older adults, and in nursing homes the incidence approaches 10 ADEs per 100 resident-months, over half possibly preventable",
-              "About 22% of US adults take herbal products (such as ginseng, ginkgo, or glucosamine) and almost 75% in one survey did not tell their physician; combining warfarin with ginkgo increases bleeding risk, and combining selective serotonin reuptake inhibitors with St John's wort risks serotonin syndrome."
+              "About 22% of US adults take herbal products (such as ginseng, ginkgo, or glucosamine) and almost 75% in one survey did not tell their physician; combining warfarin with ginkgo increases bleeding risk, and combining serotonin-reuptake inhibitors with St John's wort risks serotonin syndrome."
             ]
           }
         ],
@@ -4701,7 +4701,7 @@
         "page": "304–306",
         "groups": [
           {
-            "title": "2 examples (p. 305)",
+            "title": "Three classic cascades (pp. 305–306)",
             "items": [
               "Calcium channel blockers → edema → diuretic (eg, loop diuretic)",
               "Antipsychotics (typical and atypical) → parkinsonism → anti-Parkinson therapy",
@@ -4709,7 +4709,7 @@
             ]
           },
           {
-            "title": "Additional cascades in chapter text and (pp. 305–306)",
+            "title": "Additional cascades in chapter text and process map (pp. 305–306)",
             "items": [
               "Metoclopramide (other anti-dopaminergic therapy) → drug-induced parkinsonism",
               "Cholinesterase inhibitor (or sennosides) → diarrhea → antidiarrheal (Figure 22-2)",
@@ -4774,7 +4774,7 @@
       {
         "title": "DRUGS guide to optimizing medication safety",
         "mnemonic": "DRUGS — Discuss, Review, Use tools, Geriatric approach, Stop",
-        "page": "312–315",
+        "page": "301–302, 312–315",
         "groups": [
           {
             "title": "",
@@ -4798,7 +4798,7 @@
           }
         ],
         "note": "DRUGS is the book's printed acronym (pp. 301–302, 313–315, Figure 22-3) and integrates sex and gender at every step: older women take more prescribed/OTC drugs, receive more psychoactive agents, experience more ADEs, and less often have a caregiver advocate.",
-        "source": "Hazzard 8e, Figure 22-3 and Table 22-4, printed pages 312–315",
+        "source": "Hazzard 8e, Figure 22-3 and Table 22-4, printed pages 301–302, 312–315",
         "tested": {
           "sitting": "2026-Jun",
           "number": 80,
@@ -8749,7 +8749,7 @@
     "42s": [
       {
         "title": "Frailty concept, consensus definition & Fried Physical Frailty Phenotype",
-        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>4.5 kg/yr, grip & 4.6-m walk lowest 20%, <383 M / <270 F kcal/wk)",
+        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>10 lb [~4.5 kg]/yr, grip lowest 20%, 15-ft [4.6-m] walk slowest 20%, <383 M / <270 F kcal/wk)",
         "page": "615–621",
         "groups": [
           {
@@ -8764,9 +8764,9 @@
           {
             "title": "Fried Physical Frailty Phenotype: CHS criteria & thresholds (pp. 619–621)",
             "items": [
-              "Five Cardiovascular Health Study (CHS) criteria (validated in the Women’s Health and Aging Study): (1) unintentional weight loss or sarcopenia (more than 4.5 kg lost unintentionally in the prior year); (2) weakness (handgrip strength in the lowest 20%, stratified by gender and body mass index [BMI]); (3) exhaustion or poor endurance (self-report); (4) slowness (4.6-m walking time in the slowest 20%, stratified by gender and height); and (5) low activity (lowest 20% in kcal per week: less than 383 kcal per week in males, and less than 270 kcal per week in females)",
+              "Five Cardiovascular Health Study (CHS) criteria (validated in the Women’s Health and Aging Study): (1) unintentional weight loss or sarcopenia (more than 10 lb [about 4.5 kg] lost unintentionally in the prior year); (2) weakness (handgrip strength in the lowest 20%, stratified by gender and body mass index [BMI]); (3) exhaustion or poor endurance (self-report); (4) slowness (15-ft [4.6-m] walking time in the slowest 20%, stratified by gender and height); and (5) low activity (lowest 20% in kcal per week: less than 383 kcal per week in males, and less than 270 kcal per week in females)",
               "Scoring: 3 or more of the 5 criteria indicate frailty, and 0 indicates robust or nonfrail (there is no “very frail” Fried category). Any 3 criteria establish frailty—unintentional weight loss is NOT mandatory (for example, slowness, weak grip, low activity, and exhaustion with stable weight still equal frail), and a chronic disease count is NOT required (both primary aging-related frailty and secondary chronic-disease-associated frailty may occur)",
-              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip dynamometry and timed 4.6-m walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded 4.5 kg in the prior year",
+              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip strength and timed 15-ft [4.6-m] walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded 10 lb (about 4.5 kg) in the prior year",
               "NOT Fried criteria: advanced age alone (even older than 90 years), body mass index (BMI) alone (used only to stratify grip cutoffs), recurrent falls, fear of falling, unsteady gait, cognitive test scores (Mini-Mental State Examination [MMSE] or Montreal Cognitive Assessment [MoCA]), depressed mood, prior hospitalizations, ejection fraction, or instrumental activities of daily living (IADL) or housework difficulty without formal Cardiovascular Health Study (CHS) measures"
             ]
           },
@@ -8790,21 +8790,21 @@
       {
         "title": "Fried physical phenotype",
         "mnemonic": "Weight, weakness, weariness, walk, work",
-        "page": "619",
+        "page": "619–621",
         "groups": [
           {
             "title": "Five Fried Physical Frailty Phenotype criteria (pp. 619–620)",
             "items": [
-              "Unintentional weight loss: more than 4.5 kg lost unintentionally in the prior year",
+              "Unintentional weight loss: more than 10 lb (about 4.5 kg) lost unintentionally in the prior year",
               "Weakness: measured handgrip strength in the lowest 20%, stratified by sex and body mass index (BMI)",
               "Exhaustion: self-reported exhaustion or poor endurance",
-              "Slowness: timed 4.6-m walk in the slowest 20%, stratified by sex and height",
+              "Slowness: timed 15-ft (4.6-m) walk in the slowest 20%, stratified by sex and height",
               "Low activity: weekly energy expenditure in the lowest 20% (below 383 kcal/week in men, below 270 kcal/week in women)"
             ]
           }
         ],
         "note": "Meeting 3 or more of the 5 criteria defines frailty; 0 indicates robust/nonfrail. Prose (p. 619) calls 2 prefrail and 1 a risk factor, whereas Table 42-3 (p. 621) scores 1 to 2 as intermediate/prefrail.",
-        "source": "Hazzard 8e, Table 42-2, printed pages 619–620",
+        "source": "Hazzard 8e, Tables 42-2 and 42-3, printed pages 619–621",
         "tested": {
           "sitting": "2023-Jun",
           "number": 100,
@@ -8838,7 +8838,7 @@
               "Edmonton Frail Scale (EFS, Rolfson 2006): covers 9 comprehensive geriatric assessment (CGA)-aligned domains—cognition, general health status, functional independence, social support, medication use, nutrition, mood, continence, and functional performance—with a score range of 0 to 17 (higher scores mean more frail); built for time-limited non-geriatricians and validated against the Mini-Mental State Examination (MMSE) and Geriatric Depression Scale (GDS) in hospitalized older adults",
               "FRAIL Scale (Abellan Van Kan 2008): 5 interview or questionnaire items—Fatigue, Resistance (climbing 1 flight of stairs), Ambulation (walking 1 block), Illnesses (more than 5), and Weight loss (more than 5%). Total score ranges from 0 to 5: 0 indicates no frailty, 1 to 2 indicates intermediate frailty, and 3 or more indicates frailty",
               "Vulnerable Elders Survey (VES-13, Saliba 2001): assesses age, self-rated health, physical function, and activities of daily living (ADL) or instrumental ADL (IADL) disability; score range is 0 to 10, and a score of 3 or higher indicates frailty",
-              "Gill Frailty Measure (Gill 2002): rapid gait speed back and forth over a 3-m course taking longer than 10 seconds, or inability to stand from a chair (meeting 1 criterion indicates moderately frail; meeting both indicates severely frail). Brief Frailty Instrument (Rockwood 1999): 4 levels (0 to 3), ranging from independent, continent, and cognitively intact (0) and bladder incontinence only (1) to mobility or ADL help, cognitive impairment with no dementia (CIND), or incontinence (2), and total transfer or ADL dependence, bowel and bladder incontinence, and dementia (3)"
+              "Gill Frailty Measure (Gill 2002): rapid gait speed back and forth over a 10-ft (3-m) course taking longer than 10 seconds, or inability to stand from a chair (meeting 1 criterion indicates moderately frail; meeting both indicates severely frail). Brief Frailty Instrument (Rockwood 1999): 4 levels (0 to 3), from walking without help, independent in basic ADLs, continent of bowel and bladder, and cognitively intact (0) and bladder incontinence only (1), to 1 (2 if incontinent) or more of mobility or ADL assistance, cognitive impairment with no dementia (CIND), or bowel or bladder incontinence (2), and 2 (3 if incontinent) or more of total dependence for transfers or 1 or more ADLs, bowel and bladder incontinence, and diagnosis of dementia (3)"
             ]
           }
         ],
@@ -8948,7 +8948,7 @@
       {
         "title": "Falls epidemiology, injuries & risk-factor evidence hierarchy",
         "mnemonic": "Incidence 32–40% (65+), 40–50% (>75), 30–56% RACF, 2–27% hospital; 37–56% minor / 10–15% major; No/little evidence: alcohol, NSAIDs, external hazards; Weak: OH, vestibular",
-        "page": "633–636",
+        "page": "633–636, 641",
         "groups": [
           {
             "title": "Definition, incidence by setting & injury burden (p. 633)",
@@ -8969,7 +8969,7 @@
             ]
           },
           {
-            "title": "Medical conditions & evidence tiers (pp. 634–635)",
+            "title": "Medical conditions & evidence tiers (pp. 634–635, 641)",
             "items": [
               "Strong evidence (3 stars, consistently found in high-quality studies): stroke, Parkinson disease, dementia, impaired cognition, depression, and fear of falling (multiple sclerosis is also listed in text as a major medical risk factor; incontinence and impaired cognition carry greater importance in institutions)",
               "Moderate evidence (2 stars, usually but not always found): urinary incontinence, acute illness, arthritis, foot problems, and dizziness",
@@ -8988,7 +8988,7 @@
           }
         ],
         "note": "Table 43-1 grades prospective cohort consistency from 3 stars (strong) to 2 stars (moderate), 1 star (weak), and a dash (little or no evidence). A weak community-cohort predictor such as orthostatic hypotension can still be clinically important in an individual patient (pp. 634–635).",
-        "source": "Hazzard 8e, Figure 43-1 and Table 43-1, printed pages 633–636",
+        "source": "Hazzard 8e, Figure 43-1 and Table 43-1, printed pages 633–636, 641",
         "tested": {
           "sitting": "2023-Jun",
           "number": 3,
@@ -8998,7 +8998,7 @@
       {
         "title": "Sensorimotor, gait & environmental factors + fall-risk screening & assessment",
         "mnemonic": "Contrast sensitivity & peripheral sensation (strong); AST >10 s (8 steps / 18 cm); STS >12 s (5 rises); SPPB /12; NICE ≥65 or 50–64 risk; CaHFRiS 6 items (MMSE <17) → 0–100%",
-        "page": "635–638",
+        "page": "635–637",
         "groups": [
           {
             "title": "Balance, gait, sensorimotor & neuropsychological mechanisms (pp. 635–636)",
@@ -9027,7 +9027,7 @@
             ]
           },
           {
-            "title": "Hospital & residential aged care assessments (pp. 637–638)",
+            "title": "Hospital & residential aged care assessments (p. 637)",
             "items": [
               "In hospitals, UK National Institute for Health and Care Excellence (NICE) guidelines recommend automatically assuming risk and performing multifactorial assessment and intervention for all inpatients aged 65 years and older, or aged 50 to 64 with an underlying risk condition (for example, recent stroke)",
               "Hospital assessment targets: use tools with good predictive accuracy validated across multiple hospitals to identify manageable inpatient risk factors — postural instability, cognitive impairment, visual impairment, continence issues, and medication use — to build an individualized prevention plan",
@@ -9037,7 +9037,7 @@
           }
         ],
         "note": "Validated community fall-risk screens (Table 43-2) directly observe balance and mobility tasks rather than general ADL dependence or frailty; distal sensory loss and reduced visual contrast sensitivity impair foot placement and obstacle judgment (pp. 635–637).",
-        "source": "Hazzard 8e, Tables 43-1 and 43-2, printed pages 635–638",
+        "source": "Hazzard 8e, Tables 43-1 and 43-2, printed pages 635–637",
         "tested": {
           "sitting": "2024-Sep",
           "number": 19,
@@ -9112,7 +9112,7 @@
       {
         "title": "Medication, vitamin D, OT home safety, podiatry, psychological, pacing & multifactorial prevention",
         "mnemonic": "Deprescribing alone RaR 0.98 (5 RCTs); Vit D = RACF only; OT home −21% / −39% high-risk (injuries −26% / −39%); Podiatry −23% / −27%; Multifactorial community −23% (43 RCTs); Direct > referral",
-        "page": "639–641",
+        "page": "633, 639–641",
         "groups": [
           {
             "title": "Medication management & vitamin D by setting (pp. 633, 639)",
@@ -9149,7 +9149,7 @@
           }
         ],
         "note": "Proven single strategies summarized in Key Clinical Point 4 (p. 633) and the Conclusion (p. 641): exercise (medium-high intensity balance training), enhanced podiatry, OT home safety interventions, expedited cataract extraction, single-lens distance glasses for regular multifocal wearers, cardiac pacing for cardioinhibitory carotid sinus hypersensitivity, and vitamin D in RACF residents with low vitamin D. Further research is needed to clarify the roles of medication reviews, general visual interventions, and CBT.",
-        "source": "Hazzard 8e, Key Clinical Points and Conclusion, printed pages 633, 638–641",
+        "source": "Hazzard 8e, Key Clinical Points and Conclusion, printed pages 633, 639–641",
         "tested": {
           "sitting": "2024-Sep",
           "number": 1,
@@ -12459,7 +12459,7 @@
             "title": "Cardiovascular, metabolic, renal & pulmonary conditions (pp. 856–860)",
             "items": [
               "Prevalence among United States adults aged 65 and older (Figure 57-1, p. 856): hypertension 70%, chronic kidney disease (CKD) 38%, diabetes 27%, thyroid disease 25%, coronary artery disease (CAD) 17%, sleep apnea 14%, depression 10% to 15% (text p. 861 cites 11% to 30%), and chronic obstructive pulmonary disease (COPD) 10%",
-              "Coronary artery disease (CAD) and cardiac surgery: increased length and greater severity of CAD are consistently associated with reduced cognitive performance even without stroke (greater than 60% prevalence of cognitive impairment in nonstroke Cardiovascular Health Study enrollees) and raises Alzheimer disease (AD), vascular dementia (VaD), and Parkinson disease (PD) risk (limited evidence for cardiac rehabilitation). Postoperative cognitive decline (POCD) after cardiac surgery occurs in 30% to 70% at hospital discharge and persists in 15% to 25% at 12 months (risks: age, cardiovascular disease, underlying neurodegeneration, bypass time, ascending aorta manipulation, cerebral hyperthermia; increases AD and VaD risk) (pp. 857, 859)",
+              "Coronary artery disease (CAD) and cardiac surgery: increased length and greater severity of CAD are consistently associated with reduced cognitive performance even without stroke (greater than 60% prevalence of cognitive impairment in nonstroke Cardiovascular Health Study enrollees) and raises Alzheimer disease (AD), vascular dementia (VaD), and Parkinson disease (PD) risk (limited evidence for cardiac rehabilitation). Postoperative cognitive decline (POCD) after cardiac surgery occurs in 30% to 70% at hospital discharge and persists in 15% to 25% at 12 months (risks: older age, cerebrovascular disease, underlying neurodegeneration, bypass time, ascending aorta manipulation, cerebral hyperthermia; increases AD and VaD risk) (pp. 857, 859)",
               "Hypertension: midlife hypertension is a major modifiable dementia risk (AD, VaD) affecting attention/vigilance, executive function, fluency, visuospatial construction, reaction time, and some recall/recognition; BP often declines just before AD onset and sudden aggressive lowering may induce cerebral hypoperfusion, so titrate antihypertensives gradually (pp. 857, 859)",
               "Type 2 diabetes mellitus (T2DM) and chronic kidney disease (CKD): T2DM affects 20% to 30% of United States adults older than 65 years, mainly impairs complex attention and verbal memory encoding, may improve with treatment (insulin-sensitizing approaches may be preferable), and raises Alzheimer disease (AD), vascular dementia (VaD), and Parkinson disease (PD) risk. CKD cognitive impairment affects 10% to 40% (attention and processing speed early; memory and executive function in moderate disease; visuospatial in end stage; language may decline throughout), often improves or stabilizes with dialysis or transplant, and raises VaD, AD, and PD risk (pp. 857–860)",
               "COPD & OSA (obstructive sleep apnea): COPD causes diffuse hypoxemia-related deficits (O2 therapy gives modest cognitive improvement) and midlife COPD raises later MCI/dementia risk (AD, VaD). OSA shows stronger cognitive links in younger/middle-aged adults than older adults, yet increases later MCI, AD, and VaD risk (possible link to AD biomarkers); CPAP may improve cognition in some patients (pp. 858, 860)"
@@ -12493,10 +12493,10 @@
       {
         "title": "Alzheimer disease (AD) dementia & MCI due to AD: criteria, cognitive profile, biomarkers & care",
         "mnemonic": "AD pathology ≥20 yr early; dementia ≥2 domains + lost function; MCI ≥1 domain + intact function (80% in 5–8 yr, 10–15%/yr; 15–40% revert)",
-        "page": "862–863, 867–870",
+        "page": "862–870",
         "groups": [
           {
-            "title": "NIA/AA AD dementia criteria, biomarkers & medical workup (pp. 862, 867)",
+            "title": "NIA/AA AD dementia criteria, biomarkers & medical workup (pp. 862, 868)",
             "items": [
               "Continuum & pathology: AD is the most prevalent primary neurodegenerative disorder (β-amyloid plaques + neurofibrillary tangles → neuronal loss and synaptic degeneration); 2011/2018 NIA/AA criteria recognize underlying neuropathology often begins 20 years or more before clinical dementia symptoms (p. 862)",
               "NIA/AA clinical criteria for Alzheimer disease (AD) dementia: (1) dementia — cognitive symptoms interfering with independent daily activities (medications, finances, driving, cooking) across 2 or more cognitive domains, representing decline from prior function and not better explained by delirium or psychiatric disorder; (2) insidious onset; (3) worsening cognition by report or observation. Presentations may be amnestic (by far most common) or nonamnestic (posterior cortical atrophy = visuospatial; logopenic aphasia = language; executive variant). Use \"possible AD\" for atypical or unclear history or mixed dementia (pp. 862, 868)",
@@ -12531,7 +12531,7 @@
           }
         ],
         "note": "In Table 57-3 (pp. 863–866), AD and Wernicke–Korsakoff syndrome are the ONLY dementias consistently marked Recognition intact? = N; AD retains Remote intact? = Y, whereas Wernicke–Korsakoff is the only one marked Remote intact? = N.",
-        "source": "Hazzard 8e, Table 57-3, Figure 57-2, printed pages 862–863, 867–870",
+        "source": "Hazzard 8e, Table 57-3, Figure 57-2, printed pages 862–870",
         "tested": {
           "sitting": "2020",
           "number": 77,
@@ -12541,7 +12541,7 @@
       {
         "title": "Lewy body disorders (PD, PDD, DLB) & vascular cognitive impairment (VCI / VaD)",
         "mnemonic": "PD→PDD >1 yr motor first (≥80% at ≥20 yr); DLB ≤1 yr + visual hallucinations with MMSE >20; VaD executive >> verbal memory + 20–40% mixed AD",
-        "page": "863, 870–873",
+        "page": "854, 863, 870–873",
         "groups": [
           {
             "title": "Lewy body continuum & Parkinson disease cognition (PD-MCI & PDD) (pp. 863, 870–871)",
@@ -12569,7 +12569,7 @@
           }
         ],
         "note": "Distinct cognitive profiles separating DLB, VaD, and AD are most evident early in disease; as dementia progresses, global deficits converge and neuropsychological testing becomes less helpful for subtype differentiation (pp. 854, 872).",
-        "source": "Hazzard 8e, Table 57-3, Figure 57-3, printed pages 863, 870–873",
+        "source": "Hazzard 8e, Table 57-3, Figure 57-3, printed pages 854, 863, 870–873",
         "tested": {
           "sitting": "2025-Jun",
           "number": 65,
@@ -17335,7 +17335,7 @@
       {
         "title": "Aortic stenosis: clinical findings, severity grading, surveillance & intervention criteria",
         "mnemonic": "Severe AS <1.0 cm² / >4 m/s / >40 mm Hg; Angina 5, Syncope 3, HF 2 yr; Echo 6–12 mo / 1–2 yr / 3–5 yr",
-        "page": "1149–1152",
+        "page": "1149–1152, 1154",
         "groups": [
           {
             "title": "Epidemiology, sclerosis vs. stenosis & progression (pp. 1149–1150)",
@@ -17347,9 +17347,9 @@
             ]
           },
           {
-            "title": "Clinical presentation, angina, LVH, bleeding (Heyde) & prognosis (pp. 1150–1151)",
+            "title": "Clinical presentation, angina, LVH, bleeding (Heyde) & prognosis (pp. 1150–1151, 1154)",
             "items": [
-              "Exam findings during the long asymptomatic latency: harsh, late-peaking, crescendo-decrescendo systolic murmur over the right 2nd interspace radiating to the carotids, possible paradoxical S2 splitting, and pulsus parvus et tardus (weak, diminished carotid pulse with late upstroke — may be less obvious in older adults due to vascular aging; widened pulse pressure points to AR, not AS) (p. 1150)",
+              "Exam findings during the long asymptomatic latency: harsh, late-peaking, crescendo-decrescendo systolic murmur over the right 2nd interspace radiating to the carotids, possible paradoxical S2 splitting, and pulsus parvus et tardus (weak, diminished carotid pulse with late upstroke — may be less obvious in older adults due to vascular aging; widened pulse pressure points to AR, not AS) (pp. 1150, 1154)",
               "Compensatory LV hypertrophy appears on echo, ECG, and even CXR (unlike S3 of volume overload/failure) and causes coronary malperfusion with subendocardial ischemia; older women are prone to excessive LV hypertrophy, which may contribute to higher perioperative morbidity and mortality (p. 1150)",
               "Classic symptom triad and rapid untreated decline (Figure 75-1): angina (50% 5-year survival), syncope (from inadequate cardiac output, dysfunctional left ventricular (LV) baroreceptor response, or arrhythmias; 50% 3-year mortality), and heart failure (worst prognosis, with 50% mortality at 2 years; diastolic dysfunction increases reliance on atrial contraction so atrial fibrillation often precipitates or worsens symptoms). Sudden death is rare (less than 1%) while patients are truly asymptomatic (pp. 1150–1151)",
               "Two-thirds of AS patients present with angina, which may reflect concomitant coronary artery disease, although 40% lack significant CAD — in unobstructed coronaries, angina stems from subendocardial ischemia, higher O2 demand of the hypertrophied LV, and reduced coronary flow reserve (pp. 1150–1151)",
@@ -17376,7 +17376,7 @@
           }
         ],
         "note": "Asymptomatic severe aortic stenosis with preserved left ventricular ejection fraction (50% or higher) and no other cardiac surgery or high-risk trigger does not meet standard Table 75-2 mandatory aortic valve replacement criteria — confirm true asymptomatic status and follow closely with echocardiography every 6 to 12 months (pp. 1151–1152). When valve area, velocity, and mean gradient appear discordant, verify flow and Doppler measurements or measure gradients at catheterization (p. 1151).",
-        "source": "Hazzard 8e, Tables 75-1 and 75-2, Figure 75-1, printed pages 1149–1152",
+        "source": "Hazzard 8e, Tables 75-1 and 75-2, Figure 75-1, printed pages 1149–1152, 1154",
         "tested": {
           "sitting": "2023-Jun",
           "number": 97,
@@ -17386,10 +17386,10 @@
       {
         "title": "Aortic stenosis procedures (SAVR vs. TAVR vs. palliation) & aortic insufficiency",
         "mnemonic": "TAVR: less AF/bleed/stroke, more PPM/PVL/vasc; AR severe ≥65%/0.6/60/50%/30; operate EF <50% or LVESD >50 (>65 low-risk)",
-        "page": "1152–1155",
+        "page": "1149–1155",
         "groups": [
           {
-            "title": "SAVR surgical risk predictors & SAVR vs. TAVR vs. palliation (pp. 1150, 1152–1153)",
+            "title": "SAVR surgical risk predictors & SAVR vs. TAVR vs. palliation (pp. 1150–1153)",
             "items": [
               "Age alone is not a contraindication to surgical aortic valve replacement (SAVR): bioprosthetic primary structural deterioration is about 10% after 15 to 20 years (suitable for patients older than 65 years). Operative mortality ranges from 3% to 4% up to 24% depending on selection (a large US cohort of patients older than 65 years had 8.8% operative mortality overall and 6.0% at high-volume centers), yet 41% of patients older than 70 years and 33% of those older than 75 years with severe symptomatic aortic stenosis were not offered valve replacement in international cohorts (p. 1152)",
               "Predictors of SAVR surgical mortality include emergency surgery, right heart failure, NYHA (New York Heart Association) class IV symptoms, renal insufficiency, female gender (older women tend to develop excessive LV hypertrophy, p. 1150 — male sex is relatively favorable), depressed LV function, associated CABG, and concomitant mitral valve surgery (pp. 1150, 1152)",
@@ -17417,7 +17417,7 @@
             ]
           },
           {
-            "title": "Aortic insufficiency surveillance & surgical recommendations (p. 1155)",
+            "title": "Aortic insufficiency surveillance & surgical recommendations (pp. 1149, 1155)",
             "items": [
               "Follow-up intervals for aortic insufficiency: mild regurgitation with normal left ventricular (LV) function needs an annual clinical exam with echocardiography every 2 to 3 years; more severe regurgitation needs annual or biannual echocardiography depending on ventricular dilatation (60 mm); and asymptomatic severe dilatation (greater than 70 mm) needs echocardiography every 4 to 6 months because the likelihood of developing symptoms or LV dysfunction reaches 20% per year (p. 1155)",
               "Table 75-6 indications for aortic valve replacement in aortic insufficiency: symptomatic severe aortic regurgitation regardless of left ventricular (LV) function, asymptomatic severe aortic regurgitation with LV ejection fraction (LVEF) below 50%, and severe aortic regurgitation undergoing other cardiac surgery (p. 1155)",
@@ -17427,7 +17427,7 @@
           }
         ],
         "note": "In Table 75-6 (p. 1155), the low-risk asymptomatic severe AR cutoff of >65 mm is printed as 'progressive left ventricular dilatation > 65 mm' without specifying the dimension, whereas the accompanying narrative prose explicitly states 'LVESD exceeds 65 mm.'",
-        "source": "Hazzard 8e, Tables 75-3 to 75-6, printed pages 1149–1150, 1152–1155",
+        "source": "Hazzard 8e, Tables 75-3 to 75-6, printed pages 1149–1155",
         "tested": {
           "sitting": "2026-Jun",
           "number": 71,
@@ -17437,7 +17437,7 @@
       {
         "title": "Mitral stenosis & mitral regurgitation: grading, valvuloplasty & repair vs. replacement",
         "mnemonic": "Severe MS <1.0 cm² / PAP >50 / grad >10 (Ortner hoarse, PMBV 1st); Severe MR VC ≥0.7 / RV ≥60 / RF ≥50% (repair > replace)",
-        "page": "1155–1160, 1163",
+        "page": "1149, 1155–1160, 1163",
         "groups": [
           {
             "title": "Mitral stenosis: epidemiology, Ortner syndrome, AF & grading (pp. 1155–1157)",
@@ -17449,7 +17449,7 @@
             ]
           },
           {
-            "title": "Mitral stenosis: medical care, balloon valvuloplasty & surgery (pp. 1156–1158)",
+            "title": "Mitral stenosis: medical care, balloon valvuloplasty & surgery (pp. 1149, 1156–1158)",
             "items": [
               "Medical therapy cannot relieve mechanical obstruction: β-blockade lengthens diastolic filling time in sinus rhythm with exertional symptoms, and sodium restriction plus diuretics relieve pulmonary edema. Anticoagulate paroxysmal or persistent atrial fibrillation, prior emboli, or left atrial (LA) thrombus; if atrial fibrillation lasts more than 24 to 48 hours, anticoagulate promptly and confirm absence of LA thrombus by transesophageal echocardiography before cardioversion (if thrombus is present, treatment may include 3 weeks of anticoagulation and repeat transesophageal echocardiography) (pp. 1156–1157)",
               "Percutaneous mitral balloon valvuloplasty (PMBV) is the primary intervention for suitable mitral stenosis: it often doubles mitral valve area, provides symptomatic relief in 90% of patients, and yields 50% to 65% 7-year event-free survival (80% to 90% with a low/favorable Wilkins Score: greatest leaflet mobility, least subvalvular thickening, most normal leaflet thickness, and least calcification). It is contraindicated in moderate-to-severe mitral regurgitation or left atrial thrombus; patients older than 65 years have lower success, more complications, and shorter symptom relief (pp. 1149, 1157)",
@@ -17458,7 +17458,7 @@
             ]
           },
           {
-            "title": "Mitral regurgitation: causes, prognosis, exam & grading (pp. 1158–1159)",
+            "title": "Mitral regurgitation: causes, prognosis, exam & grading (p. 1158)",
             "items": [
               "Significant mitral regurgitation (MR) occurs in about 2% of the population (equally in men and women); mitral valve prolapse (present in 1% to 2.5% of the population, spontaneous or familial with a low but significant risk of sudden death) is the most common cause (p. 1158)",
               "Distinguish acute vs. chronic and primary vs. secondary MR: acute MR (leaflet perforation, chordal or papillary muscle rupture from endocarditis or MI) presents with shock or respiratory distress; chronic primary (organic) MR stems from MVP, rheumatic disease, endocarditis, or CAD, whereas secondary (functional) MR results from LV dysfunction and annular dilation (p. 1158)",
@@ -17477,7 +17477,7 @@
           }
         ],
         "note": "Book quirks to watch on exams: (1) mitral stenosis symptom onset (2.5 to 1.5 cm², p. 1156) overlaps Table 75-7's mild cutoff (greater than 1.5 cm²); (2) Table 75-10 prints severe mitral regurgitation orifice area as '40' cm² or greater instead of 0.40 cm² or greater (p. 1158); (3) p. 1159 labels 7% to 10% at 10 years as 'freedom from reoperation' (an inconsistent label for reoperation rate); and (4) operative mortality is lower for mitral valve repair than for replacement, quoted twice in the chapter (2% for repair vs 6% for replacement on p. 1160; 1% to 2% for repair vs 5.4% to 6.4% for replacement on p. 1163).",
-        "source": "Hazzard 8e, Tables 75-7 to 75-11, printed pages 1155–1160, 1163",
+        "source": "Hazzard 8e, Tables 75-7 to 75-11, printed pages 1149, 1155–1160, 1163",
         "tested": {
           "sitting": "2024-May-Basic",
           "number": 104,
@@ -17487,20 +17487,20 @@
       {
         "title": "Preoperative risk, endocarditis prophylaxis, anticoagulation & prosthetic valves",
         "mnemonic": "Mech MV = warfarin INR 2.5–3.5 (+bridge); Mech AV no RF = INR 2–3 (hold 48–72 h, no bridge); IE PCN-allergic = clinda 600 / cephalexin 2 g",
-        "page": "1160–1163",
+        "page": "1159–1163",
         "groups": [
           {
             "title": "Preoperative risk assessment, frailty & heart valve team (p. 1160)",
             "items": [
               "STS-PROM (North American rolling cohort; 30-day mortality and complications) and EuroSCORE-II quantify surgical risk, but STS-PROM is derived solely from operated patients and therefore cannot by itself predict outcomes without surgery or serve as the only indicator for operation (p. 1160)",
               "Frailty assessment (e.g., 5 domains: nutritional status, activity, mobility, strength, and energy; Ch. 42) adds prognostic value for postsurgical survival; a formal multidisciplinary 'heart valve team' (cardiologist, cardiac surgeon, structural interventionalist, imaging specialist, anesthesiologist, nurses, and often a geriatrician) improves outcomes and aligns treatment with patient goals of care (p. 1160)",
-              "Table 75-12 preoperative risk tiers combine Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM), frailty, major organ dysfunction that will not improve postoperatively, and procedure-specific impediment: Low risk requires STS-PROM below 4% AND no frailty AND no organ dysfunction AND no impediment; Intermediate risk is STS-PROM 4% to 8% OR 1 frailty index OR 1 organ system with possible impediment; High risk is STS-PROM above 8%, 2 or more frailty indices, no more than 2 organ systems, and possible impediment; and Prohibitive risk is surgical risk of death or major morbidity above 50%, 3 or more organ systems, and severe impediment (p. 1160)"
+              "Table 75-12 preoperative risk tiers combine Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM), frailty, major organ dysfunction that will not improve postoperatively, and procedure-specific impediment: Low risk requires STS-PROM below 4% AND no frailty AND no organ dysfunction AND no impediment; Intermediate risk lists STS-PROM 4% to 8% OR 1 frailty index OR 1 organ system, with procedure impediment entered as possible on the fourth row; High risk lists (without printed row connectors) STS-PROM above 8%, 2 or more frailty indices, no more than 2 organ systems, and possible impediment; and Prohibitive risk lists (without printed row connectors) surgical risk of death or major morbidity above 50%, 3 or more organ systems, and severe impediment (p. 1160)"
             ]
           },
           {
             "title": "Infective endocarditis prophylaxis: indications & regimens (p. 1161)",
             "items": [
-              "Procedure rules: give prophylaxis only for qualifying dental procedures involving manipulation of gingival tissue, the periapical region of teeth, or perforation of the oral mucosa; nondental procedures in the absence of active infection (such as routine diagnostic bronchoscopy) do NOT require prophylaxis; all valve-surgery candidates require preoperative dental clearance (p. 1161)",
+              "Procedure rules: cover qualifying dental procedures involving manipulation of gingival tissue, the periapical region of teeth, or perforation of the oral mucosa; nondental procedures in the absence of active infection (such as routine diagnostic bronchoscopy) do NOT require prophylaxis; all valve-surgery candidates require preoperative dental clearance (p. 1161)",
               "Cardiac risk indications for infective endocarditis prophylaxis: p. 1161 prose recommends prophylaxis for prosthetic cardiac valves, prior endocarditis, cardiac transplants with abnormal valves, and complex congenital repairs or defects (stating repaired valves usually do not require prophylaxis), whereas Table 75-13 recommends prophylaxis for prosthetic valves, valve repair, abnormal native valves (such as bicuspid aortic valve), and mitral valve prolapse with regurgitation or leaflet abnormalities, and excludes mitral valve prolapse without regurgitation or abnormal leaflets, aortic valve sclerosis with jet velocity below 2 m/s, and physiologic mitral, tricuspid, or pulmonary regurgitation with normal valves (p. 1161)",
               "Table 75-14 oral prophylaxis regimens (given 1 hour before the procedure): standard is amoxicillin 2 g orally; for penicillin-allergic patients, give clindamycin 600 mg orally or cephalexin 2 g orally (p. 1161)",
               "Table 75-14 parenteral regimens when unable to take oral medicines (given 30 minutes before the procedure): standard is ampicillin 2 g intravenously or intramuscularly; for penicillin-allergic patients, give clindamycin 600 mg intravenously or cefazolin 1 g intravenously or intramuscularly (p. 1161)"
@@ -17522,12 +17522,12 @@
               "Core trade-off (choice belongs to the patient unless anticoagulation is contraindicated): mechanical valves (bileaflet most common in aortic position, replacing ball-caged) trade lifelong anticoagulation/embolization risk for durability; bioprosthetic valves (stented/nonstented porcine, bovine pericardial) avoid lifelong anticoagulation and immunosuppression but face finite structural deterioration (p. 1162)",
               "Bioprosthetic deterioration is slower in older adults (90% freedom from structural valve deterioration at 15 to 20 years at age 70, and 90% to 95% freedom from reoperation in patients older than 75 years), and biological aortic valves outlast biological mitral valves, so many surgeons recommend bioprosthetic aortic valves for patients older than 65 years and bioprosthetic mitral valves for those older than 70 years; stentless bioprostheses give minimal gradients but do not increase survival in older patients (p. 1162)",
               "Indirect factors favoring a mechanical valve include atrial fibrillation, multiple valve replacement, prior mechanical valve, prior cardiac surgery, and annulus size; aortic homografts (cadaveric) do not require antirejection drugs and are particularly useful in endocarditis with tissue loss, though heavy calcification complicates re-replacement (p. 1162)",
-              "Specialized options: Ross procedure (pulmonary autograft to aortic + homograft/bioprosthesis to pulmonary) carries higher operative morbidity/mortality and limited benefit, making it rarely indicated in older adults; transcutaneous aortic valves are balloon-expandable or self-expanding (no approved transcutaneous mitral valve in Hazzard 8e); sutureless aortic valves still require an open surgical approach and cardiopulmonary bypass; aortic valve repair is rarely durable for calcific disease, though normal leaflets achieve 85% 10-year freedom from reoperation (pp. 1162–1163)"
+              "Specialized options: Ross procedure (pulmonary autograft to aortic + homograft/bioprosthesis to pulmonary) carries higher operative morbidity/mortality and limited benefit, making it rarely indicated in older adults; transcutaneous aortic valves are balloon-expandable or self-expanding (no approved transcutaneous mitral valve in Hazzard 8e); sutureless aortic valves still require an open surgical approach and cardiopulmonary bypass; aortic valve repair for calcific disease is less durable and rarely indicated, though normal leaflets achieve 85% 10-year freedom from reoperation (pp. 1162–1163)"
             ]
           }
         ],
         "note": "Internal book discrepancies on endocarditis prophylaxis: p. 1159 prose recommends prophylaxis for all MVP and moderate/severe organic MR, and Table 75-13 (p. 1161) lists valve repair and abnormal native valves, whereas p. 1161 prose restricts prophylaxis to prosthetic valves, prior endocarditis, cardiac transplants with abnormal valves, and complex congenital defects (noting repaired valves usually do not require prophylaxis) and clarifies that nondental procedures without active infection do not require prophylaxis.",
-        "source": "Hazzard 8e, Tables 75-12 to 75-15, printed pages 1160–1163",
+        "source": "Hazzard 8e, Tables 75-12 to 75-15, printed pages 1159–1163",
         "tested": {
           "sitting": "2025-Jun",
           "number": 48,
@@ -18719,7 +18719,7 @@
             "title": "Oral & adjunct therapies: roflumilast, azithromycin, theophylline, mucolytics & biologics (pp. 1252, 1254–1255)",
             "items": [
               "Roflumilast (oral phosphodiesterase-4 [PDE4] inhibitor, 500 μg once daily): prevents exacerbations in patients with severe obstruction (FEV1 below 50% predicted), chronic bronchitis, and a history of exacerbations despite standard bronchodilators. It is NOT effective in emphysema-predominant COPD. Adverse effects include nausea, diarrhea, weight loss (higher rates in adults aged 65 years and older), decreased appetite, insomnia, headache, and suicidal thoughts",
-              "Azithromycin (250 mg once daily or 3 times per week): reduces exacerbations and improves quality of life (QOL) in former smokers. Consider for frequent exacerbators driven by airflow obstruction or inflammation despite maximal triple therapy ONLY if there is no hearing impairment, resting tachycardia or arrhythmia, apparent QTc-prolongation risk, or clinical or radiographic nontuberculous mycobacterial (NTM) disease (screen for NTM first because macrolide resistance complicates NTM therapy). Adverse effects include macrolide resistance, QT prolongation, and 5% hearing decrements; Table 81-10 notes to avoid coadministration with calcium supplements",
+              "Azithromycin (250 mg once daily or 3 times per week): reduces exacerbations and improves quality of life (QOL) in former smokers. Consider for frequent exacerbators driven by airflow obstruction or inflammation despite maximal triple therapy when there is no hearing impairment, resting tachycardia or arrhythmia, apparent QTc-prolongation risk, or clinical or radiographic nontuberculous mycobacterial (NTM) disease (carefully assess for NTM first because macrolide resistance complicates NTM therapy). Adverse effects include macrolide resistance, QT prolongation, and 5% hearing decrements; Table 81-10 notes to avoid coadministration with calcium supplements",
               "Theophylline (nonselective phosphodiesterase [PDE] inhibitor): usually NOT recommended for routine stable COPD or exacerbations (narrow therapeutic window, low efficacy, and high toxicity including nausea, vomiting, tremor, jitteriness, insomnia, tachyarrhythmia, and seizures). If used as 3rd- or 4th-line therapy, target a serum level of 8 to 12 mcg/mL in older adults and take with water 1 hour before or 2 hours after meals. Levels rise with cirrhosis, heart failure (HF), hypothyroidism, cimetidine, and ciprofloxacin (a CYP1A2 inhibitor associated with a 2-fold higher hospitalization risk in older adults); levels fall with hyperthyroidism, smoking, phenytoin, phenobarbital, carbamazepine, cruciferous vegetables, and charbroiled meats",
               "Mucolytics & biologics: little evidence for routine mucolytics (N-acetylcysteine limited to refractory tenacious sputum; guaifenesin may ease clearance for some); severe obstruction with chronic mucus or bronchiectasis may benefit from airway clearance (nebulized albuterol ± hypertonic saline followed by vibratory PEP (positive expiratory pressure) device); monoclonal antibodies (omalizumab, benralizumab, mepolizumab) showed modest exacerbation reduction in elevated blood eosinophils despite triple therapy"
             ]
@@ -18796,8 +18796,8 @@
             "title": "Acute exacerbation treatment, antibiotics & discharge planning (pp. 1236, 1260–1261)",
             "items": [
               "Bronchodilators, oxygen, and ventilation: escalate short-acting beta-2-agonist with or without short-acting anticholinergic in all exacerbations (sufficient for mild cases; nebulizers are often preferred for severe dyspnea, cognitive impairment, or severe obstruction; continue usual maintenance in mild cases, but consider temporarily holding long-acting bronchodilators [LABDs] during frequent nebulized bronchodilators in severe cases to avoid arrhythmia or tremor). Titrate oxygen to arterial oxygen saturation (SaO2) above 88% while monitoring carbon dioxide (CO2) retention; high-flow nasal cannula reduces post-extubation work of breathing, and noninvasive ventilation (NIV) is effective for impending respiratory failure (less so with concomitant pneumonia)",
-              "Antibiotics (Table 81-13): Mild exacerbations require none. Moderate exacerbations (2 or more of increased dyspnea, increased sputum volume, or increased sputum purulence WITHOUT respiratory failure) are treated with an oral macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, trimethoprim-sulfamethoxazole (TMP-SMX; Bactrim), or a fluoroquinolone (if Pseudomonas risk, give ciprofloxacin plus sputum culture). Severe exacerbations (2 or more cardinal symptoms WITH respiratory failure) are treated with a fluoroquinolone, antipseudomonal penicillin, 3rd-generation cephalosporin, or vancomycin if MRSA is a concern (if Pseudomonas risk, give piperacillin-tazobactam or ceftazidime plus sputum culture; if MRSA risk, obtain a nasal MRSA swab plus sputum culture). Resistant-organism risk factors include skilled nursing facility (SNF) residence, acute or subacute rehabilitation within 90 days, or FEV1 below 30% predicted or Z-score below -2.55; duration is 3 to 7 days (10 to 14 days if bronchiectasis is present)",
-              "Systemic corticosteroids and discharge planning: moderate-to-severe exacerbations benefit from systemic steroids (faster recovery, less treatment failure, shorter stay), but delirium risk rises at doses above 60 mg/day of prednisone-equivalent (other risks include hyperglycemia, fluid retention, myopathy, thrush, bruising or bleeding with atrial fibrillation [AF] anticoagulants, and acquired hypogammaglobulinemia). In hospitalized patients, oral prednisone 40 mg/day for 5 days was noninferior to a 7- to 14-day taper and was associated with a shorter hospital length of stay (LOS). Discharge planning must address pulmonary rehabilitation (PR) referral, tobacco cessation, home oxygen (O2) or noninvasive ventilation (NIV), maintenance step-up or streamlining, formal medication reconciliation with pharmacist review, and advance care planning"
+              "Antibiotics (Table 81-13): Mild exacerbations require none. Moderate exacerbations (2 or more of increased dyspnea, increased sputum volume, or increased sputum purulence WITHOUT respiratory failure) are treated with an oral macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, trimethoprim-sulfamethoxazole (TMP-SMX; Bactrim), or a fluoroquinolone (if Pseudomonas risk, give ciprofloxacin plus sputum culture). Severe exacerbations (2 or more cardinal symptoms WITH respiratory failure) are treated with a fluoroquinolone, antipseudomonal penicillin, 3rd-generation cephalosporin, or vancomycin if MRSA is a concern (if Pseudomonas risk, give piperacillin-tazobactam or ceftazidime plus sputum culture; if MRSA risk, obtain a nasal MRSA swab plus sputum culture). Resistant-organism risk factors include skilled nursing facility (SNF) residence, time spent in acute-care or subacute-rehabilitation facilities within 90 days of exacerbation, or FEV1 below 30% predicted or Z-score below -2.55; duration is 3 to 7 days (10 to 14 days if bronchiectasis is present)",
+              "Systemic corticosteroids and discharge planning: moderate-to-severe exacerbations benefit from systemic steroids (faster recovery, less treatment failure, shorter stay), but delirium risk rises at doses above 60 mg/day of prednisone-equivalent (other risks include hyperglycemia, fluid retention, myopathy, thrush, bruising or bleeding with atrial fibrillation [AF] anticoagulants, and acquired hypogammaglobulinemia). In hospitalized patients, oral prednisone 40 mg/day for 5 days was noninferior to a 7- to 14-day taper and was associated with a shorter hospital length of stay (LOS). Discharge planning should consider pulmonary rehabilitation (PR) referral, tobacco cessation, home oxygen (O2) or noninvasive ventilation (NIV), maintenance recalibration or streamlining, formal medication reconciliation with pharmacist review, and advance care planning"
             ]
           },
           {
@@ -20105,7 +20105,7 @@
           {
             "title": "Mobility, institutionalization & constipating medications (pp. 1357–1359)",
             "items": [
-              "In a prospective United States Minimum Data Set nursing home study (7% new-onset constipation over 3 months, 1,291 residents), independent predictors were White race, poor fluid intake, pneumonia, Parkinson disease, allergies, decreased bed mobility, arthritis, more than 5 medications, dementia, hypothyroidism, and hypertension. Institutionalization [2] and impaired mobility [2] are independent risk factors (reduced mobility is the strongest correlate of heavy laxative use; transit was 3 days in ambulant vs 3 weeks in bedridden older subjects, and 1 week of bed rest slowed sigmoid transit in healthy young men)",
+              "In a prospective United States Minimum Data Set nursing home study (7% [n = 1,291] developed new-onset constipation over 3 months), independent predictors were White race, poor fluid intake, pneumonia, Parkinson disease, allergies, decreased bed mobility, arthritis, more than 5 medications, dementia, hypothyroidism, and hypertension. Institutionalization [2] and impaired mobility [2] are independent risk factors (reduced mobility is the strongest correlate of heavy laxative use; transit was 3 days in ambulant vs 3 weeks in bedridden older subjects, and 1 week of bed rest slowed sigmoid transit in healthy young men)",
               "Polypharmacy (5 or more medications [2]; nursing home average 6 to 9 prescribed drugs per day) and anticholinergic drugs [1] (the ONLY medication class with Level 1 evidence in Table 87-5: tricyclics, antipsychotics, antihistamines, antiemetics, detrusor hyperactivity drugs): antimuscarinic blockade reduces gut smooth-muscle contractility (long-term neuroleptics may cause chronic megacolon; constipation occurred in 42% among the 27% of community-dwelling older United States veterans using anticholinergics, whereas non-anticholinergic sedatives were not constipating)",
               "Opiates [2] and iron [3]: all sustained-release oral opioids carry equal constipation risk, whereas transdermal patches (such as fentanyl) are associated with lower risk. All oral iron salts (sulfate, fumarate, gluconate) constipate via absorbed elemental iron — iron sulfate above 325 mg/day does not substantially increase absorption in older adults and may significantly increase gastrointestinal side effects (intravenous iron does not cause constipation)",
               "Calcium, calcium channel blockers (CCBs), nonsteroidal anti-inflammatory drugs (NSAIDs), and aluminum antacids: calcium supplementation [2] caused constipation as its sole side effect in a 5-year trial in older women (13% vs 9.1% with placebo); CCBs [2] (nifedipine and verapamil are the most potent gut inhibitors) impair rectosigmoid smooth-muscle contractility; NSAIDs [2] act via prostaglandin inhibition (a more common reason to stop than dyspepsia, and implicated in stercoral perforation); and aluminum antacids also constipate"
@@ -20121,7 +20121,7 @@
             ]
           },
           {
-            "title": "Neurologic & psychiatric disorders: Parkinson disease, dementia, stroke, SCI & mood (pp. 1360–1361)",
+            "title": "Neurologic & psychiatric disorders: Parkinson disease, dementia, stroke, SCI & mood (pp. 1359–1360)",
             "items": [
               "Parkinson disease (PD) [1] involves 3 mechanisms — degeneration of myenteric dopaminergic neurons (prolonged colorectal transit), pelvic dyssynergia (affecting 60% of PD patients), and small intra-abdominal pressure increases on straining. Constipation may precede motor signs by 10 to 20 years (fewer than 1 bowel movement per day carried a 3-fold future PD risk in men in the 24-year Honolulu study); 59% of PD clinic patients met Rome criteria (vs 21% of controls), worsened by antiparkinsonian drugs, and puborectalis botulinum toxin improves emptying but requires repeat injections every 3 months",
               "Dementia [2] & mood disorders [3]: dementia promotes rectal dysmotility partly via ignoring the urge to defecate; non-Alzheimer dementias (Parkinson disease, Lewy body, vascular dementia) have more autonomic symptoms including constipation than Alzheimer disease; depression, anxiety, and distress raise self-reporting (may be a somatic manifestation requiring objective assessment)",
@@ -20149,7 +20149,7 @@
       {
         "title": "Complications (overflow, impaction, Ogilvie, volvulus, LUTS) & diagnostic workup",
         "mnemonic": "Ogilvie ≥10 cm cecum: NPO + flatus tube + K/Mg → neostigmine → endoscopy (PEG post-resolution); DRE first for overflow; colon >6.5 cm / rectum >4 cm / ≤5 of 24 markers d5",
-        "page": "1361–1368",
+        "page": "1356, 1361–1368",
         "groups": [
           {
             "title": "Overflow fecal incontinence, fecal impaction, LUTS & QoL complications (pp. 1356, 1361–1363)",
@@ -20199,7 +20199,7 @@
       {
         "title": "Nonpharmacologic management, pelvic floor rehabilitation & toileting care",
         "mnemonic": "Fiber 20–35 g/d (start 3–4 g); fluids 1.5–2 L (or +two 240-mL [8-oz] drinks in NH); biofeedback 70% vs. 23% (3 mo) & 80% vs. 22% (6–12 mo), not feasible with significant cognitive impairment",
-        "page": "1366–1371",
+        "page": "1366–1371, 1379",
         "groups": [
           {
             "title": "Patient/caregiver education, dietary fiber & food choices (pp. 1366, 1369–1370)",
@@ -20211,7 +20211,7 @@
             ]
           },
           {
-            "title": "Fluids, physical activity & abdominal massage (pp. 1366, 1370)",
+            "title": "Fluids, physical activity & abdominal massage (pp. 1366, 1369–1370)",
             "items": [
               "Fluid supplementation: in a randomized controlled trial of adults aged 18 to 50, 1.5 to 2 L/day significantly enhanced the benefit of added fiber (Table 87-7 advises gradually building to 8 to 10 glasses per day), though this volume is often impractical for frail older adults who restrict fluids for overactive bladder",
               "Practical nursing home hydration: adding two 240-mL (8-oz) beverages per day for 5 weeks via a colorful beverage cart with 4 choices significantly increased bowel movement frequency and reduced laxative use in dependent nursing home residents (an Egyptian nursing home lifestyle study raising fluid intake above 1.5 L from 39% to 87% also improved symptoms and quality of life); caffeine stimulates bowel and bladder smooth muscle, but its effect on older-adult constipation is undocumented",
@@ -20233,7 +20233,7 @@
             "items": [
               "Scheduled postprandial toileting: never delay the urge and schedule unhurried toileting after breakfast to capitalize on the preserved postprandial gastrocolic reflex; treat hemorrhoids or painful anorectal lesions that deter defecation",
               "Positioning: placing a footstool under the feet while seated on the toilet improves abdominal muscle leverage and optimizes the Valsalva maneuver in patients with straining or weak abdominal/pelvic musculature",
-              "Toileting dignity & safety standards (Table 87-8, all Level [3]): perform multidisciplinary toilet-access assessment (mobility, vision, dexterity); provide access to a real toilet (directly or via sani-chair/shower chair) rather than a bedside commode, and AVOID bedpans for defecation",
+              "Toileting dignity & safety standards (Table 87-8; graded items Level [3]): perform multidisciplinary toilet-access assessment (mobility, vision, dexterity); provide access to a real toilet (directly or via sani-chair/shower chair) rather than a bedside commode, and AVOID bedpans for defecation",
               "Commode & institutional safeguards (Table 87-8): ensure safe prolonged seating (padded seat, footstool if feet unsupported, back/arm support, grab rails), direct call-for-help access, noise/odor reduction and wiping aids, and a chemical toilet if a living-area commode cannot be emptied immediately"
             ]
           }
@@ -20251,24 +20251,24 @@
             "items": [
               "Widespread overuse: over-the-counter (OTC) laxatives rank 2nd only to analgesics in older adults (only 38% of Italian OTC users were physician-guided; 1/5 to 1/3 of regular users do not consider themselves constipated, and 78% never went more than 3 days without a bowel movement). About 76% of hospitalized older adults and 54% to 74% of United States nursing home residents receive laxatives (nearly half receive more than 1 agent: stool softeners 26% [predominantly ineffective docusate], magnesium salts 18%, stimulants 16%)",
               "Meta-analytic evidence grades in adults (1997–2018 reviews, p. 1372): Level [1] evidence supports polyethylene glycol (PEG); Level [2] evidence supports lactulose and psyllium; published evidence is POOR for senna, magnesium hydroxide, bisacodyl, and stool softeners",
-              "Older-adult and long-term care (LTC) trial findings: cascara [3] and lactulose [2] improved bowel movement frequency and psyllium [2] and lactulose [2] improved consistency and symptoms. An LTC systematic review (ages 68 to 85 years) found insufficient data overall, though senna plus bulk laxatives outperformed lactulose (2 trials) and senna plus psyllium outperformed psyllium alone (1 trial); no laxative trials included quality-of-life outcomes, supporting a stepped approach starting with cheaper agents"
+              "Older-adult and long-term care (LTC) trial findings: cascara [3] and lactulose [2] improved bowel movement frequency and psyllium [2] and lactulose [2] improved consistency and symptoms. An LTC systematic review (ages 68 to 85 years) found insufficient data overall, though senna plus bulk laxatives outperformed lactulose (2 trials), and 1 trial in adult ambulatory patients showed senna plus psyllium outperformed psyllium alone; no laxative trials included quality-of-life outcomes, supporting a stepped approach starting with cheaper agents"
             ]
           },
           {
             "title": "Traditional laxatives, enemas & suppositories: mechanisms, doses, onset & harms (pp. 1372–1377)",
             "items": [
               "Stimulants: senna (anthraquinone; alters electrolyte transport to increase intraluminal fluids, stimulates the myenteric plexus, and increases motility; onset 8 to 12 hours, so give at bedtime; 20 mg/day for 6 months in patients older than 80 years caused no protein or electrolyte loss, and mouse studies show no myenteric nerve injury; harms: melanosis coli, cramps, dehydration, malabsorption; cascara adds 2.6 bowel movements per week). Bisacodyl (5 to 10 mg orally up to 3 times per week [10 mg/day in a randomized trial with mean age 62] or 10 mg suppository, onset 0.25 to 1 hour) is hydrolyzed by intestinal and colonic brush-border enzymes, while sodium picosulfate is hydrolyzed by colonic bacteria to the same antiabsorptive, secretory, and prokinetic metabolite (harms: cramps, incontinence, rectal burning with daily suppositories). Avoid phenolphthalein and castor oil (malabsorption, dehydration, lipoid pneumonia, cathartic colon)",
-              "Bulk agents and stool softeners: psyllium (5 mL up to 3 times daily), methylcellulose (less bloating), and calcium polycarbophil (2 to 4 tablets once daily) are equally effective (increasing frequency by 1.4 bowel movements per week vs placebo; psyllium lowers cholesterol and helps Parkinson disease frequency without altering transit; harms: bloating, flatulence, impaction if fluid intake is poor; bran 240 mL daily may cause iron or calcium malabsorption). Avoid docusate sodium (100 mg twice daily, onset 12 to 72 hours) — it has no motility effect and little or no laxative action even at 300 mg/day, and is inferior to psyllium",
-              "Hyperosmolar agents: lactulose and sorbitol (15 to 30 mL once or twice daily; onset 24 to 48 hours; Table 87-9 describes both as nonabsorbable disaccharides metabolized by colonic bacteria into acetic acid and short-chain fatty acids; increasing frequency by 1.9 bowel movements per week; equally effective in dementia and veterans, with sorbitol cheaper; harms: sweet taste, transient cramps, flatulence). Polyethylene glycol (PEG; 240 to 950 mL once daily; onset 0.5 to 1 hour; osmotically increases intraluminal fluids without bacterial activation; more potent than lactulose but causes more liquid stools and incontinence; 1 L [8 sachets] daily for 3 days of PEG plus electrolytes resolved impaction in 89%)",
+              "Bulk agents and stool softeners: psyllium (1 tsp up to 3 times daily), methylcellulose (1 tsp up to 3 times daily; less bloating), and calcium polycarbophil (2 to 4 tablets once daily) are equally effective (increasing frequency by 1.4 bowel movements per week vs placebo; psyllium lowers cholesterol and helps Parkinson disease frequency without altering transit; harms: bloating, flatulence, impaction if fluid intake is poor; bran 1 cup daily may cause iron or calcium malabsorption). Avoid docusate sodium (100 mg twice daily, onset 12 to 72 hours) — it has no motility effect and little or no laxative action even at 300 mg/day, and is inferior to psyllium",
+              "Hyperosmolar agents: lactulose and sorbitol (15 to 30 mL once or twice daily; onset 24 to 48 hours; Table 87-9 describes both as nonabsorbable disaccharides metabolized by colonic bacteria into acetic acid and short-chain fatty acids; lactulose or lactitol increases frequency by an average of 1.9 bowel movements per week vs placebo in nursing home studies, and lactulose and sorbitol are equally effective in dementia and veterans, with sorbitol cheaper; harms: sweet taste, transient cramps, flatulence). Polyethylene glycol (PEG; 8 to 32 oz [about 240 to 950 mL] once daily; onset 0.5 to 1 hour; osmotically increases intraluminal fluids without bacterial activation; more potent than lactulose but causes more liquid stools and incontinence; 1 L [8 sachets] daily for 3 days of PEG plus electrolytes resolved impaction in 89%)",
               "Saline (magnesium) and lubricant (mineral oil): magnesium hydroxide (Milk of magnesia 15 to 30 mL once or twice daily; onset 1 to 3 hours; osmotically draws fluid into the small bowel and stimulates cholecystokinin) risks hypermagnesemia (check magnesium even with normal creatinine; contraindicated long-term in chronic kidney disease), dehydration, and incontinence — magnesium citrate is not recommended in older adults (pseudo-obstruction risk). Mineral oil (15 to 45 mL; onset 6 to 8 hours; lubricates stool) risks exogenous lipid (lipoid) pneumonia if aspirated and malabsorption of fat-soluble vitamins",
-              "Enemas and suppositories: tap water enemas (500 mL, onset 5 to 15 minutes) are safest for regular use; avoid regular phosphate enemas (Fleet, 5 to 15 minutes) in renal impairment (dangerous hyperphosphatemia, rectal mucosal damage); never give soapsuds enemas (mucosal damage and trauma); arachis oil retention enemas (6 to 8 hours) loosen colonic impactions; manually evacuate large firm rectal impactions first (with local anesthetic gel if needed). Suppositories (onset 5 to 45 minutes, ideally post-breakfast, 3 times per week or daily if high-risk): use glycerin first-line (local rectal stimulation, rectal irritation), switching to bisacodyl second-line (effective in spinal cord injury; daily use may cause rectal burning)"
+              "Enemas and suppositories: tap water enemas (500 mL, onset 5 to 15 minutes) are safest for regular use; avoid regular phosphate enemas (Fleet, 5 to 15 minutes) in renal impairment (dangerous hyperphosphatemia, rectal mucosal damage); never give soapsuds enemas (mucosal damage and trauma); mineral oil retention enemas (199 to 250 mL, onset 6 to 8 hours) soften and lubricate stool and arachis oil retention enemas loosen colonic impactions; manually evacuate large firm rectal impactions first (with local anesthetic gel if needed). Suppositories (onset 5 to 45 minutes, ideally post-breakfast, 3 times per week or daily if high-risk): use glycerin first-line (local rectal stimulation, rectal irritation), switching to bisacodyl second-line (effective in spinal cord injury; daily use may cause rectal burning)"
             ]
           },
           {
             "title": "Secretagogues, enterokinetics, opioid-induced constipation & refractory options (pp. 1375, 1377–1378)",
             "items": [
               "Secretagogues (minimal oral bioavailability, intestinal degradation, no arrhythmic or QTc effects, costly): lubiprostone (prostaglandin E1 metabolite prostone activating apical ClC-2 chloride channels; 24 μg twice daily improved spontaneous bowel movements and straining in 57 patients aged 65 and older and improved severity and bloating in 163 older adults; side effects: diarrhea, nausea). Linaclotide and plecanatide (guanylate cyclase C agonists increasing cyclic guanosine monophosphate (cGMP) and cystic fibrosis transmembrane conductance regulator (CFTR) chloride and bicarbonate secretion): linaclotide reduces pain by 30% or more in 50% of weeks (side effect: diarrhea; lacks older-adult trials); plecanatide 3 and 6 mg improved week-12 stool consistency and was well tolerated in pooled phase III data in patients aged 65 and older (451 patients)",
-              "Enterokinetics: prucalopride (selective 5-HT4 agonist with limited hepatic non-CYP3A4 metabolism; 13-randomized-trial meta-analysis: 3 or more complete spontaneous bowel movements per week relative risk 1.85, and 1 or more over baseline relative risk 1.57; superior to placebo in 2 older-adult studies; side effects: diarrhea, headache; not associated with major adverse cardiovascular events or QTc prolongation unlike cisapride and tegaserod). Tenapanor (NHE3 inhibitor reducing sodium absorption and increasing water secretion; phase III irritable bowel syndrome with constipation trial of 629 patients had mean age 45, older-adult outcomes unknown)",
+              "Enterokinetics: prucalopride (selective 5-HT4 agonist with limited hepatic non-CYP3A4 metabolism; in a 13-randomized-trial meta-analysis of 5-HT4 agonists, mean 3 or more spontaneous complete bowel movements per week had relative risk 1.85 and mean 1 or more over baseline had relative risk 1.57, with prucalopride superior to placebo in 2 older-adult studies; side effects: diarrhea, headache; not associated with major adverse cardiovascular events or QTc prolongation unlike cisapride and tegaserod). Tenapanor (NHE3 inhibitor reducing sodium absorption and increasing water secretion; phase III irritable bowel syndrome with constipation trial of 629 patients had mean age 45, older-adult outcomes unknown)",
               "Opioid-induced constipation (OIC) affects 41% to 94% of opioid users (enteric μ-receptors decrease bowel tone and contractility and increase colonic fluid absorption and anal sphincter tone); start with nonpharmacologic care plus laxatives. For refractory OIC, peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, methylnaltrexone) are strongly recommended — naldemedine achieved more than 3 complete spontaneous bowel movements in 52% vs 35% with placebo (4 randomized trials, relative risk 1.51), naloxegol achieved 3 or more complete spontaneous bowel movements per week in 42% vs 29% with placebo (relative risk 1.43), and methylnaltrexone improved frequency in 5 randomized trials (low-quality evidence)",
               "Refractory and novel therapies: transanal irrigation (TAI) achieved a 50.4% pooled response across 7 studies (254 patients, mostly younger than 65 years); surgery (colectomy achieved 86% satisfaction in slow-transit constipation; also rectal suspension, wall excision, and rectovaginal reinforcement) has limited older-adult outcome data; and bilateral transcutaneous tibial nerve stimulation (TENS) for 12 weeks in 44 adults aged 65 years and older improved obstructive and colonic inertia symptoms and pain (sacral nerve stimulation and vibrating capsule are untested in older adults)"
             ]
@@ -22401,7 +22401,7 @@
             ]
           },
           {
-            "title": "Incidentalomas and hypopituitarism (p. 1529)",
+            "title": "Incidentalomas and hypopituitarism (pp. 1528–1529)",
             "items": [
               "Pituitary incidentalomas are found in 10% to 20% of autopsy and imaging series; most solid lesions are nonsecretory adenomas, and most cystic lesions are Rathke cleft cysts. Minimum evaluation for a solid incidentaloma is a history and exam for hormone excess plus prolactin; for lesions 1 cm or larger (solid or cystic), also measure testosterone, luteinizing hormone (LH), follicle-stimulating hormone (FSH), free thyroxine (T4), thyroid-stimulating hormone (TSH), and morning cortisol. Macroincidentalomas are followed with magnetic resonance imaging (MRI) at 1- to 2-year intervals",
               "Chronic hypopituitarism (incidence below 0.5 per 100,000 per year) is usually caused by a macroadenoma, cranial radiation, or severe head trauma; affected pituitary hormones may be low, inappropriately normal, or even slightly high. Secondary hypogonadism and secondary hypothyroidism are most common, whereas secondary hypoadrenalism is less common but may be life-threatening (wear an alert bracelet); growth hormone and prolactin deficiency do not need treatment in older people"
@@ -22451,7 +22451,7 @@
           {
             "title": "Incidentaloma and endocrine hypertension (pp. 1532–1533)",
             "items": [
-              "Adrenal masses are found in about 4% of high-resolution abdominal computed tomography (CT) scans; most are nonsecretory adenomas, and the most common secretory ones produce cortisol. Evaluate all adrenal incidentalomas for pheochromocytoma and malignancy: radiodensity below 10 Hounsfield units (HU) excludes malignancy and pheochromocytoma, masses larger than 4 cm are more likely malignant, and growth of less than 5 mm over 12 months or less makes malignancy very unlikely",
+              "Adrenal masses are found in about 4% of high-resolution abdominal computed tomography (CT) scans; most are nonsecretory adenomas, and the most common secretory ones produce cortisol. Evaluate all adrenal incidentalomas for pheochromocytoma and malignancy: radiodensity below 10 Hounsfield units (HU) excludes malignancy and pheochromocytoma, masses larger than 4 cm are more likely malignant, and periodic follow-up showing lack of significant growth (5 mm or more in longest diameter within 12 months or less) makes malignancy very unlikely",
               "Primary hyperaldosteronism accounts for 5% to 10% of hypertension; suspect it in resistant hypertension on 3 or more drugs or spontaneous hypokalemia. Screen with a morning aldosterone-to-renin ratio after liberal sodium intake, stopping only spironolactone (for 4 weeks) and correcting hypokalemia; specificity is lower in older people because of low renin. An aldosterone level above 10 ng/dL with suppressed renin supports the diagnosis; older patients may simply be treated with spironolactone or eplerenone",
               "Pheochromocytoma (incidence below 5 per million per year, appearing more common after age 50) presents with new severe headaches, paroxysmal chest pain, diaphoresis, and tachycardia; screen with 24-hour urine catecholamines or plasma free metanephrines at baseline health"
             ]
@@ -22579,7 +22579,7 @@
       {
         "title": "Normal aging of thyroid tests and nonthyroidal illness",
         "mnemonic": "Old: TSH up, free T4 flat, TBG flat; sick: T3 falls first, then T4, then TSH",
-        "page": "1546–1548",
+        "page": "1546, 1548, 1554",
         "groups": [
           {
             "title": "Physiologic changes with age (pp. 1546, 1554)",
@@ -22602,7 +22602,7 @@
           }
         ],
         "note": "",
-        "source": "Hazzard 8e, Figures 98-3 and 98-4, printed pages 1546–1548, 1554",
+        "source": "Hazzard 8e, Figure 98-3, printed pages 1546, 1548, 1554",
         "tested": {
           "sitting": "2024-Sep",
           "number": 51,
@@ -22738,11 +22738,11 @@
             ]
           },
           {
-            "title": "Evaluation (pp. 1554–1556)",
+            "title": "Evaluation (pp. 1555–1556)",
             "items": [
               "Nodules in 50% of glands at autopsy; malignancy in 7% to 9% of nodules, higher in men; evaluation does not differ by age; nonpalpable nodules carry the same risk as palpable of the same size, and multiple nodules the same risk as a solitary one",
               "Fine-needle aspiration (FNA) is indicated for abnormal cervical lymph nodes, solid hypoechoic nodules 1 cm or larger, and isoechoic or hyperechoic solid nodules 1.5 cm or larger. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules 2 cm or larger. FNA is not required for purely cystic nodules or nodules smaller than 1 cm",
-              "Low TSH → radionuclide scan; functioning \"hot\" nodules rarely harbor malignancy and do not require cytology; indeterminate (AUS/FLUS, follicular) aspirates → molecular testing",
+              "Low TSH → radionuclide scan; functioning \"hot\" nodules rarely harbor malignancy and do not require cytology; indeterminate (AUS/FLUS) aspirates → molecular testing",
               "Benign: repeat ultrasound in 12–18 months, then every 2–5 years; FNA twice benign needs no more aspirations; compressive goiter may need surgery even if benign"
             ]
           },
@@ -22756,7 +22756,7 @@
           }
         ],
         "note": "Hazzard includes intranodular vascularity. ACR TI-RADS scores composition, echogenicity, shape, margins and echogenic foci. Doppler vascularity carries no points in that score (ACR TI-RADS, 2017).",
-        "source": "Hazzard 8e, Table 98-8 and Figure 98-5, printed pages 1554–1556",
+        "source": "Hazzard 8e, Table 98-8 and Figure 98-5, printed pages 1555–1556",
         "tested": {
           "sitting": "2025-Jun",
           "number": 55,
@@ -24393,7 +24393,7 @@
               "Switch from intravenous to oral antibiotics once clinically stable; meta-analyses suggest a 5- to 7-day course is sufficient even in older adults. Extend therapy for Legionella, resistant gram-negative bacilli, or methicillin-resistant Staphylococcus aureus (MRSA), fever lasting more than 72 hours, persistence of more than one instability criterion, inadequate initial coverage, or complications",
               "Treatment failure is defined as no clinical stability after 3 to 4 days of antibiotics, or clinical deterioration, respiratory failure, or septic shock in the first 72 hours, which carries a fivefold increase in mortality; however, reaching stability may take longer without implying failure in severe pneumonia or serious comorbidity",
               "Early mobilization: out of bed for at least 20 minutes from the first day if possible; in advanced dementia with limited prognosis clear benefits of IV antibiotics are not proven — withholding antibiotics may be appropriate for some",
-              "Prevention: give influenza and pneumococcal vaccination to all adults aged 65 and older (the book cites the Advisory Committee on Immunization Practices (ACIP) sequence of 13-valent pneumococcal conjugate vaccine (PCV13) first, followed by polysaccharide vaccine at least 8 weeks later). Oral care (daily mechanical cleaning, chlorhexidine for gingivitis, saliva substitutes for xerostomia, and weekly oral evaluation) may reduce pneumonia, although efficacy in the highest-risk groups was not shown in a high-quality trial. Avoid sedatives and especially antipsychotics, justify proton pump inhibitors, and consider angiotensin-converting enzyme (ACE) inhibitors, which may reduce risk"
+              "Prevention: give influenza and pneumococcal vaccination to all adults aged 65 and older (the book cites the Advisory Committee on Immunization Practices (ACIP) sequence of 13-valent pneumococcal conjugate vaccine (PCV13) first, followed by polysaccharide vaccine at least 8 weeks later). Oral care (daily mechanical cleaning, chlorhexidine for gingivitis, saliva substitutes for xerostomia, and weekly oral evaluation) may reduce pneumonia, although efficacy in the highest-risk groups was not shown in a high-quality trial. Avoid sedatives and especially antipsychotics, justify proton pump inhibitors, and when treating hypertension or heart failure consider angiotensin-converting enzyme (ACE) inhibitors, which may reduce risk"
             ]
           }
         ],
@@ -24423,13 +24423,13 @@
             "items": [
               "A two-step tuberculin skin test (TST) is suggested for initial geriatric assessment because of anergy: if the first induration is less than 10 mm, repeat after 2 weeks; a positive test is 10 mm or more with an increase of 6 mm or more over the first test. False positives occur with nontuberculous mycobacteria and bacillus Calmette-Guerin (BCG) vaccination; distinguish true conversion from a booster effect",
               "IGRA: much higher specificity with the same sensitivity (lower in immunosuppressed and under 5); cannot distinguish previous from current infection or latent from active TB",
-              "A sputum smear requires a minimum of 10^4 to 10^5 acid-fast bacilli (AFB) to be seen by light microscopy, while culture takes up to 6 weeks (or as few as 8 days with radiometric systems). Bronchoscopy has diagnostic value, though procedural risk must be weighed in frail and very old patients"
+              "A sputum smear requires a minimum of 10^4 to 10^5 acid-fast bacilli (AFB) per mm [sic, printed for per mL] to be seen by light microscopy, while culture takes up to 6 weeks (or as few as 8 days with radiometric systems). Bronchoscopy has diagnostic value, though procedural risk must be weighed in frail and very old patients"
             ]
           },
           {
             "title": "Treatment (pp. 1694–1696)",
             "items": [
-              "Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 compared with less than 1% of those younger than 65. Chemoprophylaxis is generally given only if tuberculin skin test (TST) induration increases by 15 mm or more after a previous negative test; in close contacts and high-risk individuals with a negative TST or interferon-γ release assay (IGRA), consider preventive treatment unless contraindicated",
+              "Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 compared with less than 1% of those younger than 65. Because of adverse-event risk in older adults, chemoprophylaxis is generally given only if tuberculin skin test (TST) induration increases by 15 mm or more after a previous negative test; in close contacts and high-risk individuals with a negative TST or interferon-γ release assay (IGRA), consider preventive treatment unless contraindicated",
               "For latent tuberculosis, give isoniazid for 9 months unless resistance is suspected, rifampin for 4 months if isoniazid-resistant or intolerant, or isoniazid plus rifapentine for 12 weeks",
               "For active tuberculosis, give 2 months of isoniazid, rifampin, pyrazinamide, and ethambutol, followed by isoniazid and rifampin for at least 4 months (6 months total). Extend the continuation phase to 7 months (9 months total) if cavitary disease and a positive culture at 2 months are both present, or if pyrazinamide was omitted. Multidrug-resistant tuberculosis requires 18 to 24 months of treatment with four or five active drugs",
               "Asymptomatic aspartate transaminase (AST) elevation occurs in about 20% of patients on the standard four-drug regimen. Stop all hepatotoxic drugs if bilirubin is 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms), then restart them one at a time once liver tests return to baseline or fall below 2 times normal"

@@ -20,19 +20,19 @@ The **Physical Frailty Phenotype** (Fried and the Cardiovascular Health Study) u
 
 Meeting **3 or more of 5** criteria defines frailty, **2 of 5** indicates prefrailty, and **1** criterion alone may constitute a risk factor in the prose but does not represent frailty itself (<a href="?chapter=42#p619">p619</a>); note that <a href="?chapter=42#book-table-42-3">Table 42-3</a> instead scores the intermediate or prefrail category as **1 to 2** criteria (<a href="?chapter=42#p621">p621</a>).
 
-**A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 4.6-m walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, body mass index (BMI) helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
+**A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 15-ft (4.6-m) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, body mass index (BMI) helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
 
-Unintentional weight loss is defined as losing **more than 4.5 kg** unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>).
+Unintentional weight loss is defined as losing **more than 10 lb** (about 4.5 kg) unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>).
 
 Weakness is defined as handgrip strength in the **lowest 20%**, stratified by sex and body mass index (<a href="?chapter=42#p620">p620</a>).
 
-Slowness is defined as a **4.6-m** walk time in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
+Slowness is defined as a **15-ft** (4.6-m) walk time in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
 Low activity is defined as weekly energy expenditure in the **lowest 20%**, corresponding to **less than 383 kcal per week in men** and **less than 270 kcal per week in women** (<a href="?chapter=42#p620">p620</a>).
 
 The Fried phenotype omits cognition. Its weight-loss criterion can miss frailty in sarcopenic obesity, and its thresholds came from the Cardiovascular Health Study (<a href="?chapter=42#p620">p620</a>).
 
-**When clinical history omits formal measurements**, verify which Cardiovascular Health Study (CHS) measurements are still missing, because history alone may leave more than one plausible classification. For example, a 2-kg weight loss is below the original absolute threshold of more than 4.5 kg, and difficulty with housework does not substitute for measured handgrip strength; similarly, reported walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three potential domains that still require direct measurement (timed walk and grip strength) for formal CHS classification (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p620">620</a>).
+**When clinical history omits formal measurements**, verify which Cardiovascular Health Study (CHS) measurements are still missing, because history alone may leave more than one plausible classification. For example, a 2-kg weight loss is below the original absolute threshold of more than 10 lb (about 4.5 kg), and difficulty with housework does not substitute for measured handgrip strength; similarly, reported walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three potential domains that still require direct measurement (timed walk and grip strength) for formal CHS classification (<a href="?chapter=42#p619">pp. 619</a>–<a href="?chapter=42#p620">620</a>).
 
 <div hidden data-study-aid="Fried physical phenotype" data-reader-metadata="study-aid"></div>
 
@@ -44,7 +44,7 @@ Ask what the patient usually manages alone. Someone who depends on others for sh
 
 A wheelchair user who also needs complete help with personal care can meet grade **7**. The original CFS describes severe frailty at that level as complete dependence for personal care, or terminal illness. A wheelchair user may transfer, dress and bathe independently. Ask who performs these tasks before assigning a grade clinically. Chapter 42 describes the original seven-category instrument. Chapter 8 reproduces the later nine-point instrument, which has a separate category for terminal illness (<a href="?chapter=8#p124">pp. 124</a>, <a href="?chapter=42#p621">621</a>, <a href="?chapter=42#p623">623</a>).
 
-<a href="?chapter=42#book-table-42-3">Table 42-3</a> defines the **seven categories of the original Clinical Frailty Scale** (<a href="?chapter=42#p621">p621</a>): **1** is very fit, **2** is well with no active disease, **3** is well with treated comorbid disease, **4** is apparently vulnerable (not frankly dependent but "slowed up"), **5** is mildly frail (help needed only with instrumental activities of daily living), **6** is moderately frail (help needed with both instrumental and basic activities of daily living), and **7** is severely frail (completely dependent for basic activities of daily living, or terminally ill). The later nine-point scale scores terminal illness as **9**.
+<a href="?chapter=42#book-table-42-3">Table 42-3</a> defines the **seven categories of the original Clinical Frailty Scale** (<a href="?chapter=42#p621">p621</a>): **1** is very fit, **2** is well with no active disease, **3** is well with treated comorbid disease, **4** is apparently vulnerable (not frankly dependent, commonly complaining of being "slowed up" or having disease symptoms), **5** is mildly frail (limited dependence on others for instrumental activities of daily living), **6** is moderately frail (help needed with both instrumental and noninstrumental activities of daily living), and **7** is severely frail (completely dependent on others for activities of daily living, or terminally ill). The later nine-point scale scores terminal illness as **9** (<a href="?chapter=8#p124">p124</a>).
 
 ### Choosing an instrument before transcatheter aortic valve implantation (TAVI)
 
@@ -141,9 +141,9 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 - Fried phenotype: **three or more** of the five criteria indicate frailty; **one or two** indicate the intermediate or prefrail state (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
 
-- The Fried weight-loss criterion is **more than 4.5 kg** lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- The Fried weight-loss criterion is **more than 10 lb** (about 4.5 kg) lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
-- Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over **4.6 m** in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over **15 ft** (4.6 m) in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
 - Low activity is weekly energy expenditure in the lowest **20%**, below **383 kcal per week** in men and **270 kcal per week** in women (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
@@ -169,7 +169,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-441ff6c6aea9f3c3b5d0348a"><span>May 2024 Q62</span> Identifying the Fried components</a> <a class="study-source-link" href="?chapter=42#p619" aria-label="exam reference, p619">p619</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e1593b4c91f0875d66348128"><span>June 2026 Q45</span> Phenotype with stable weight</a> <a class="study-source-link" href="?chapter=42#p619" aria-label="exam reference, p619">p619</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e1593b4c91f0875d66348128"><span>June 2026 Q45</span> Phenotype with stable weight</a> <a class="study-source-link" href="?chapter=42#p619" aria-label="8e teaching passage, p619">p619</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7269ecbc837c5195db734120"><span>June 2023 Q100</span> Falls versus Fried criteria</a> <a class="study-source-link" href="?chapter=42#p620" aria-label="exam reference, p620">p620</a></p>
 
@@ -179,7 +179,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 <details class="study-self-check" data-check-key="42s:recall-4"><summary>What distance is walked to test the &quot;slowness&quot; criterion, and what defines an abnormal result?</summary>
 
-Slowness is tested by timing a <strong>4.6-m</strong> walk, and an abnormal result is in the <strong>slowest 20%</strong>, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
+Slowness is tested by timing a <strong>15-ft</strong> (4.6-m) walk, and an abnormal result is in the <strong>slowest 20%</strong>, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
 </details>
 

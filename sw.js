@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v408'; // The Chapters list tick follows the Summary.
+const CACHE_VERSION = 'v409'; // Study pages checked against the book for the next most-asked chapters.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
