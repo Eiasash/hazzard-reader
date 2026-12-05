@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v402';
+const CACHE_VERSION = 'v403'; // Flashcards row on Practice.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

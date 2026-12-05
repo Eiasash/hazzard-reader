@@ -423,3 +423,5 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .
   min-height: 44px;
   margin-top: calc(8px * var(--fs, 1));
 }
+#panel [data-pane="practice"] button.practice-due {display:grid;inline-size:calc(100% - 2px);box-sizing:border-box;text-align:start;font-family:var(--ui);cursor:pointer}
+.practice-due [data-flash-due] {grid-column:1;font:450 var(--type-label)/1.25 var(--ui)}
