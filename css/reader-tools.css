@@ -332,6 +332,8 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 #copy .study-question-row{display:flex;gap:.45em;align-items:baseline;justify-content:space-between;margin:0;border-bottom:1px solid var(--rule);font:500 var(--type-label)/1.4 var(--ui)}
 .study-question-row a{padding:.6em 0}
 .study-question-row a:first-child{min-width:0;flex:1}
+#copy .study-question-row:has(.study-source-link ~ .study-source-link){flex-wrap:wrap}
+.study-question-row:has(.study-source-link ~ .study-source-link) a:first-child{flex-basis:100%}
 .study-question-row a span{font-weight:650}
 .study-question-row .study-source-link{flex:none;color:var(--muted)}
 .study-v2 .drill-score,.study-v2 .mock-actions{display:none!important}
@@ -507,7 +509,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 .read-exam-source > summary > h2 { display: inline; font-size: 1em; }
 
 .he-locator {unicode-bidi:isolate;white-space:nowrap}
-.he-locator bdi[dir="ltr"],[dir="rtl"] [data-bidi-edge="both"] {white-space:nowrap}
+.he-locator bdi[dir="ltr"] {white-space:nowrap}
 
 /* Printed annotations and personal highlights have independent controls. */
 .reading-copy mark {background:transparent;color:inherit;text-decoration:underline dotted var(--printed-mark,#996c16);text-decoration-thickness:2px;text-underline-offset:.18em}
