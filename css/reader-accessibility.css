@@ -132,6 +132,12 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 }
 @media (max-width:599px) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
+  /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
+  #copy .study-question-row:has(.study-source-link),
+  #library #chapterRows .chapter-actions:has(.reading-toggle),
+  #mcqViewport .directory-question:has(> .directory-stem[dir="rtl"]) {
+    margin-right:calc(max(4px, env(safe-area-inset-right, 0px)) + 46px - var(--gutter));
+  }
   #reader.page:has(#copy.points-left),.mcq-explanation.points-left { padding-left:50px; }
   #reader.page:has(#copy.points-right),.mcq-explanation.points-right { padding-right:50px; }
 }
