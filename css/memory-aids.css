@@ -19,7 +19,7 @@
 #panel #cramBody a[data-standalone-link]{display:inline-flex;align-items:center;min-block-size:40px;padding-block:4px}
 .study-cram button{min-height:44px}
 /* Keep inline citation links flowing naturally inside running text at 65% size while preserving a 40px tap height. */
-:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a) {
+:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a, .study-question-row a) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
@@ -64,6 +64,7 @@
 /* Past-exam list rows ("June 2025: Q30, Q54"): the same citation size as the Tested lines. */
 #reader #copy .chapter-exam-membership li { font-size: 0.65em; }
 #reader #copy .study-question-row .study-source-link {
+  font-size:calc(var(--type-body) * .65);
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
