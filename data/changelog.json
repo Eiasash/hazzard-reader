@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v437",
+      "date": "2026-12-06",
+      "changes": [
+        "Practice questions that rest on a newer source (2023 Beers Criteria, ADA 2026, MDS 2022 criteria, a 2024 review): 15 explanations now name that source, checked against the source itself, and show the book's earlier rule beside it where they differ (for example gabapentin and kidney function, the MSA blood-pressure drop, the blood-pressure goal in diabetes)",
+        "Memory aids: six group headings now give the page where their facts are printed"
+      ]
+    },
+    {
       "version": "v436",
       "date": "2026-12-06",
       "changes": [
