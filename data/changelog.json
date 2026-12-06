@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v449",
+      "date": "2026-12-06",
+      "changes": [
+        "Phone: buttons, switches, tabs and search boxes are slimmer (36-38 px instead of 44 px) so they match the text; text size unchanged"
+      ]
+    },
+    {
       "version": "v448",
       "date": "2026-12-06",
       "changes": [

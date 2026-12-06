@@ -218,7 +218,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
 
 /* Keep the visual treatment compact, while allocating a complete touch cell. */
 @media(max-width:999px),(pointer:coarse){
-  html body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:44px!important;min-block-size:44px!important;box-sizing:border-box}
+  html body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:36px!important;min-block-size:36px!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
   #copy:not(.drug-index) a[href],#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill),#flashcardView a[href],.mcq-page a[href] {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due,#panel [data-pane="practice"] .practice-routes>li>a {display:grid}
@@ -429,3 +429,10 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .
 /* A whole-line link the renderer split around a Hebrew locator: body size like its neighbours, flowing as one line. */
 body #copy a[data-standalone-link][data-split-link] {display:inline!important;line-height:inherit;font-size:1em}
 #copy li:has(> a[data-split-link]) {min-block-size:44px;align-content:center}
+/* v449 Slimmer controls on phones: 36-38 px instead of 44 px, text unchanged. */
+@media(max-width:999px),(pointer:coarse){
+  html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
+  html body #copy .revision-switch>:is(a,span),html body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){min-block-size:36px!important}
+  html body #chapterSortSelect,html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
+  html body #sizeChoices>button,html body [data-theme-choice]{min-height:36px!important;min-block-size:36px!important;height:36px!important}
+}
