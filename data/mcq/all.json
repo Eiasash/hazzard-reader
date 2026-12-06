@@ -3469,7 +3469,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "DXA compares a patient's bone mineral density with mean peak young-adult density, and a T-score of −2.5 or lower defines osteoporosis. **The lumbar L2–L4 T-score of −3.5 warrants pharmacologic osteoporosis therapy, and oral alendronate 70 mg weekly is an appropriate first-line choice if she can take it safely.**\n\n**A. Calcium 3,000 mg daily.** This supplement dose exceeds recommended daily calcium intake and leaves established osteoporosis untreated.\n**B. Vitamin D 500 IU daily.** Vitamin D supports bone mineralization, but this low dose alone does not provide the fracture protection required for established osteoporosis.\n**C. Weekly alendronate.** This bisphosphonate inhibits osteoclast-mediated bone resorption and reduces vertebral and hip fractures; confirm eGFR at least 35 mL/min, normal calcium, and ability to swallow upright.\n**D. No drug treatment.** A lumbar T-score of −3.5 meets densitometric criteria for osteoporosis treatment even without a prior fracture.\n\nReference · Hazzard 8e, pp. 759–760, 773–774, Table 51-5.",
+    "explanation": "Dual-energy X-ray absorptiometry compares a patient's bone mineral density with mean peak young-adult density, and a T-score of −2.5 or lower defines osteoporosis. **The lumbar L2–L4 T-score of −3.5 warrants pharmacologic osteoporosis therapy, and oral alendronate 70 mg weekly is an appropriate first-line choice if she can take it safely.**\n\n**A. Calcium 3,000 mg daily.** This supplement dose exceeds recommended daily calcium intake and leaves established osteoporosis untreated.\n**B. Vitamin D 500 IU daily.** Vitamin D supports bone mineralization, but this low dose alone does not provide the fracture protection required for established osteoporosis.\n**C. Weekly alendronate.** This bisphosphonate inhibits osteoclast-mediated bone resorption and reduces vertebral and hip fractures; check kidney function and serum calcium, and confirm that she can swallow the tablet and remain upright afterward.\n**D. No drug treatment.** A lumbar T-score of −3.5 meets densitometric criteria for osteoporosis treatment even without a prior fracture.\n\nReference · Hazzard 8e, pp. 759–760, 773–774, Table 51-5.",
     "ref": "Hazzard 7e · p. 1813-1819",
     "images": [
       "data/mcq/images/c86f9b50229651697177.png"
@@ -3503,7 +3503,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weekly alendronate.** This bisphosphonate inhibits osteoclast-mediated bone resorption and reduces vertebral and hip fractures; confirm eGFR at least 35 mL/min, normal calcium, and ability to swallow upright."
+          "body": ". Weekly alendronate.** This bisphosphonate inhibits osteoclast-mediated bone resorption and reduces vertebral and hip fractures; check kidney function and serum calcium, and confirm that she can swallow the tablet and remain upright afterward."
         }
       ],
       [
@@ -3516,7 +3516,7 @@
     ],
     "explanationParts": [
       {
-        "text": "DXA compares a patient's bone mineral density with mean peak young-adult density, and a T-score of −2.5 or lower defines osteoporosis. **The lumbar L2–L4 T-score of −3.5 warrants pharmacologic osteoporosis therapy, and oral alendronate 70 mg weekly is an appropriate first-line choice if she can take it safely.**\n"
+        "text": "Dual-energy X-ray absorptiometry compares a patient's bone mineral density with mean peak young-adult density, and a T-score of −2.5 or lower defines osteoporosis. **The lumbar L2–L4 T-score of −3.5 warrants pharmacologic osteoporosis therapy, and oral alendronate 70 mg weekly is an appropriate first-line choice if she can take it safely.**\n"
       },
       {
         "options": [
@@ -4650,7 +4650,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "CURB-65 estimates short-term mortality in community-acquired pneumonia. Each of confusion, raised urea, rapid breathing, low blood pressure and age at least 65 contributes one point.\n**His score is 5, the highest risk group, with estimated mortality above 40%.** He is confused, his BUN is 45 mg/dL, he is breathing 30 times per minute, his blood pressure is 80/50 and he is 85.\n\n**A. Below 5%.** The low-risk group generally has zero or one positive criterion. He meets all five.\n**B. 5%–10%.** This is closer to the intermediate risk of a two-point score.\n**C. 20%.** This figure underestimates the mortality associated with four or five criteria.\n**D. Above 40%.** Admission and assessment for intensive care are warranted. The estimate describes patients in this risk group and cannot predict one individual's outcome.\n\nReference · Hazzard 8e, pp. 1685–1686, Table 105-4.",
+    "explanation": "The CURB-65 score (confusion, urea, respiratory rate, blood pressure and age 65 or older) estimates short-term mortality in community-acquired pneumonia. Each of confusion, raised urea, rapid breathing, low blood pressure and age at least 65 contributes one point.\n**His score is 5, the highest risk group, with estimated mortality above 40%.** He is confused, his blood urea nitrogen is 45 mg/dL, he is breathing 30 times per minute, his blood pressure is 80/50 and he is 85.\n\n**A. Below 5%.** The low-risk group generally has zero or one positive criterion. He meets all five.\n**B. 5%–10%.** This is closer to the intermediate risk of a two-point score.\n**C. 20%.** This figure underestimates the mortality associated with four or five criteria.\n**D. Above 40%.** Admission and assessment for intensive care are warranted. The estimate describes patients in this risk group and cannot predict one individual's outcome.\n\nReference · Hazzard 8e, pp. 1685–1686, Table 105-4.",
     "ref": "Hazzard 7e · p. 1964 · Table 126-4",
     "images": [
       "data/mcq/images/4b9c9677f6c738863c9e.png"
@@ -4704,7 +4704,7 @@
     ],
     "explanationParts": [
       {
-        "text": "CURB-65 estimates short-term mortality in community-acquired pneumonia. Each of confusion, raised urea, rapid breathing, low blood pressure and age at least 65 contributes one point.\n**His score is 5, the highest risk group, with estimated mortality above 40%.** He is confused, his BUN is 45 mg/dL, he is breathing 30 times per minute, his blood pressure is 80/50 and he is 85.\n"
+        "text": "The CURB-65 score (confusion, urea, respiratory rate, blood pressure and age 65 or older) estimates short-term mortality in community-acquired pneumonia. Each of confusion, raised urea, rapid breathing, low blood pressure and age at least 65 contributes one point.\n**His score is 5, the highest risk group, with estimated mortality above 40%.** He is confused, his blood urea nitrogen is 45 mg/dL, he is breathing 30 times per minute, his blood pressure is 80/50 and he is 85.\n"
       },
       {
         "options": [
@@ -8598,7 +8598,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Aspiration pneumonia commonly follows microaspiration of bacteria colonizing the oropharynx. **Starting omeprazole does not reduce aspiration pneumonia risk**; proton pump inhibitors are associated with increased microaspiration rather than protection.\n\n**A. Stop quetiapine.** Antipsychotics increase sedation and microaspiration risk, so deprescribing when feasible removes a modifiable contributor.\n**B. Start enalapril.** ACE inhibitors are listed among protective factors against microaspiration and pneumonia, potentially by stimulating cough mechanisms.\n**C. Start omeprazole.** Acid suppression does not correct dysphagia, and proton pump inhibitors are recognized risk factors for microaspiration.\n**D. Chlorhexidine for gingivitis.** Oral hygiene with mechanical brushing and chlorhexidine rinsing for gingivitis is recommended as preventive oral care, though randomized trial efficacy in the highest-risk nursing-home residents has not been proven.\n\nReference · Hazzard 8e, pp. 1680, 1690. Juthani-Mehta et al., 2015 nursing-home trial.\n\nKey note: Hazzard 8e identifies proton pump inhibitors as a risk factor for microaspiration (p. 1680) and includes chlorhexidine rinses for gingivitis within daily oral care while noting that a high-quality randomized trial in nursing-home residents did not demonstrate pneumonia reduction (p. 1690).",
+    "explanation": "Aspiration pneumonia commonly follows microaspiration of bacteria colonizing the oropharynx. **Starting omeprazole does not reduce aspiration pneumonia risk**; proton pump inhibitors are associated with increased microaspiration rather than protection.\n\n**A. Stop quetiapine.** Antipsychotics increase sedation and microaspiration risk, so deprescribing when feasible removes a modifiable contributor.\n**B. Start enalapril.** Angiotensin-converting enzyme inhibitors may be associated with lower aspiration risk, possibly through cough mechanisms. This association alone does not establish an indication to start enalapril.\n**C. Start omeprazole.** Acid suppression does not correct dysphagia, and proton pump inhibitors are recognized risk factors for microaspiration.\n**D. Chlorhexidine for gingivitis.** Oral hygiene with mechanical brushing and chlorhexidine rinsing for gingivitis is recommended as preventive oral care, though randomized trial efficacy in the highest-risk nursing-home residents has not been proven.\n\nReference · Hazzard 8e, pp. 1680, 1690. Juthani-Mehta et al., 2015 nursing-home trial.\n\nKey note: Hazzard 8e identifies proton pump inhibitors as a risk factor for microaspiration (p. 1680) and includes chlorhexidine rinses for gingivitis within daily oral care while noting that a high-quality randomized trial in nursing-home residents did not demonstrate pneumonia reduction (p. 1690).",
     "ref": "Hazzard 7e · p. 1969",
     "images": [],
     "topic": 42,
@@ -8635,7 +8635,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start enalapril.** ACE inhibitors are listed among protective factors against microaspiration and pneumonia, potentially by stimulating cough mechanisms."
+          "body": ". Start enalapril.** Angiotensin-converting enzyme inhibitors may be associated with lower aspiration risk, possibly through cough mechanisms. This association alone does not establish an indication to start enalapril."
         }
       ],
       [
@@ -177456,7 +177456,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "An incidental absolute lymphocytosis with small mature lymphocytes and a smudge cell suggests CLL. **Arrange outpatient hematology assessment and peripheral-blood flow cytometry** for this stable man with preserved hemoglobin and platelets.\n\n**A. Inpatient antibiotics** — The fall and leukocytosis alone provide no clinical focus of infection. The differential shows lymphocyte predominance.\n**B. Urgent marrow examination for acute leukemia** — The film shows mature lymphoid cells, and the other blood counts are preserved. Blood immunophenotyping is usually sufficient for suspected CLL.\n**C. Outpatient hematology follow-up** — Confirm a characteristic clonal B-cell population and assess persistence, symptoms, nodes and spleen. Asymptomatic early disease is generally observed.\n**D. G-CSF for neutropenia** — Eleven percent of 31,200 white cells is about 3,400 neutrophils per microliter. The low percentage masks a preserved absolute count.\n\nReference · Hazzard 8e, pp. 1490–1491.",
+    "explanation": "An incidental absolute lymphocytosis with small mature lymphocytes and a smudge cell suggests chronic lymphocytic leukemia (CLL). **Arrange outpatient hematology assessment and peripheral-blood flow cytometry** for this stable man with preserved hemoglobin and platelets.\n\n**A. Inpatient antibiotics** — The fall and leukocytosis alone provide no clinical focus of infection. The differential shows lymphocyte predominance.\n**B. Urgent marrow examination for acute leukemia** — The film shows mature lymphoid cells, and the other blood counts are preserved. Blood immunophenotyping is usually sufficient for suspected CLL.\n**C. Outpatient hematology follow-up** — Confirm a characteristic clonal B-cell population and assess persistence, symptoms, nodes and spleen. Asymptomatic early disease is generally observed.\n**D. Granulocyte colony-stimulating factor for neutropenia** — Eleven percent of 31,200 white cells is about 3,400 neutrophils per microliter. The low percentage masks a preserved absolute count.\n\nReference · Hazzard 8e, pp. 1490–1491.",
     "ref": "Hazzard 7e · p. 1542-1543",
     "images": [
       "data/mcq/images/313af3323c95d06b3c59.png"
@@ -177546,13 +177546,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". G-CSF for neutropenia** — Eleven percent of 31,200 white cells is about 3,400 neutrophils per microliter. The low percentage masks a preserved absolute count."
+          "body": ". Granulocyte colony-stimulating factor for neutropenia** — Eleven percent of 31,200 white cells is about 3,400 neutrophils per microliter. The low percentage masks a preserved absolute count."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "An incidental absolute lymphocytosis with small mature lymphocytes and a smudge cell suggests CLL. **Arrange outpatient hematology assessment and peripheral-blood flow cytometry** for this stable man with preserved hemoglobin and platelets.\n"
+        "text": "An incidental absolute lymphocytosis with small mature lymphocytes and a smudge cell suggests chronic lymphocytic leukemia (CLL). **Arrange outpatient hematology assessment and peripheral-blood flow cytometry** for this stable man with preserved hemoglobin and platelets.\n"
       },
       {
         "options": [
@@ -178473,7 +178473,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Urgent dialysis in acute kidney injury is indicated for life-threatening fluid, electrolyte, acid-base, or uremic complications that cannot be controlled medically. After fluid administration, this oliguric patient developed acute pulmonary edema and hypoxemia (SpO2 88%), making **fluid overload** the immediate indication for urgent dialysis.\n\n**A. Fluid overload.** New dyspnea, pulmonary congestion, and oxygen desaturation to 88% despite oliguria show refractory volume overload compromising gas exchange.\n**B. Hyperkalemia.** Serum potassium of 6.2 mmol/L remains dangerous and requires prompt medical management and ECG monitoring, but it improved from 6.8 mmol/L without documented refractory arrhythmia.\n**C. Persistently elevated creatinine.** Creatinine reflects impaired filtration, but an elevated absolute value alone does not dictate urgent dialysis.\n**D. Metabolic acidosis.** Both pH (7.21 to 7.28) and bicarbonate (15 to 18 mmol/L) improved rather than progressing to refractory severe acidemia.\n\nReference · Hazzard 8e, p. 1283.",
+    "explanation": "Urgent dialysis in acute kidney injury is indicated for life-threatening fluid, electrolyte, acid-base, or uremic complications that cannot be controlled medically. After fluid administration, this oliguric patient developed acute pulmonary edema and hypoxemia (oxygen saturation 88%). **Fluid overload compromising breathing** is the most immediate reason to assess for urgent dialysis if medical measures cannot rapidly control it.\n\n**A. Fluid overload.** New dyspnea, pulmonary congestion, and oxygen desaturation to 88% in an oliguric patient show volume overload compromising gas exchange. Stop further fluid loading and assess the response to urgent treatment.\n**B. Hyperkalemia.** Serum potassium of 6.2 mmol/L remains dangerous and requires prompt medical management and electrocardiographic monitoring. It improved from 6.8 mmol/L, but persistent severe hyperkalemia despite treatment could itself require dialysis.\n**C. Persistently elevated creatinine.** Creatinine reflects impaired filtration, but an elevated absolute value alone does not dictate urgent dialysis.\n**D. Metabolic acidosis.** Both pH (7.21 to 7.28) and bicarbonate (15 to 18 mmol/L) improved rather than progressing to refractory severe acidemia.\n\nReference · Hazzard 8e, p. 1283.",
     "ref": "Hazzard 7e · p. 1306 · Table 88-2",
     "images": [],
     "topic": 24,
@@ -178555,14 +178555,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fluid overload.** New dyspnea, pulmonary congestion, and oxygen desaturation to 88% despite oliguria show refractory volume overload compromising gas exchange."
+          "body": ". Fluid overload.** New dyspnea, pulmonary congestion, and oxygen desaturation to 88% in an oliguric patient show volume overload compromising gas exchange. Stop further fluid loading and assess the response to urgent treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hyperkalemia.** Serum potassium of 6.2 mmol/L remains dangerous and requires prompt medical management and ECG monitoring, but it improved from 6.8 mmol/L without documented refractory arrhythmia."
+          "body": ". Hyperkalemia.** Serum potassium of 6.2 mmol/L remains dangerous and requires prompt medical management and electrocardiographic monitoring. It improved from 6.8 mmol/L, but persistent severe hyperkalemia despite treatment could itself require dialysis."
         }
       ],
       [
@@ -178582,7 +178582,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Urgent dialysis in acute kidney injury is indicated for life-threatening fluid, electrolyte, acid-base, or uremic complications that cannot be controlled medically. After fluid administration, this oliguric patient developed acute pulmonary edema and hypoxemia (SpO2 88%), making **fluid overload** the immediate indication for urgent dialysis.\n"
+        "text": "Urgent dialysis in acute kidney injury is indicated for life-threatening fluid, electrolyte, acid-base, or uremic complications that cannot be controlled medically. After fluid administration, this oliguric patient developed acute pulmonary edema and hypoxemia (oxygen saturation 88%). **Fluid overload compromising breathing** is the most immediate reason to assess for urgent dialysis if medical measures cannot rapidly control it.\n"
       },
       {
         "options": [
@@ -179946,7 +179946,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "The SCAP score identifies severe community-acquired pneumonia using weighted physiologic findings. A major criterion carries more weight than an isolated minor criterion.\n**His arterial pH of 7.22 meets the major criterion of pH below 7.30, worth 13 points. It is the highest-weight finding offered.**\n\n**A. Confusion.** Confusion is a minor criterion worth five points. It signals severity but carries less weight than acidemia.\n**B. Age over 70.** The SCAP age threshold is 80 years. This 75-year-old earns no age points.\n**C. pH below 7.30.** Acidemia crosses a major severity threshold. The pH given in the arterial blood gas is 7.22.\n**D. Raised inflammatory markers.** Elevated CRP and leukocytosis support systemic inflammation, but neither has a weighted SCAP entry.\n\nReference · Hazzard 8e, pp. 1685–1686, Table 105-5.",
+    "explanation": "The Severe Community-Acquired Pneumonia (SCAP) score identifies severe community-acquired pneumonia using weighted physiologic findings. A major criterion carries more weight than an isolated minor criterion.\n**His arterial pH of 7.22 meets the major criterion of pH below 7.30, worth 13 points. It carries more weight than confusion.**\n\n**A. Confusion.** Confusion is a minor criterion worth five points. It signals severity but carries less weight than acidemia.\n**B. Age over 70.** The SCAP age threshold is 80 years. This 75-year-old earns no age points.\n**C. pH below 7.30.** Acidemia crosses a major severity threshold. The pH given in the arterial blood gas is 7.22.\n**D. Raised inflammatory markers.** Elevated C-reactive protein and leukocytosis support systemic inflammation, but neither has a weighted SCAP entry.\n\nReference · Hazzard 8e, pp. 1685–1686, Table 105-5.",
     "ref": "Hazzard 7e · p. 1965",
     "images": [],
     "topic": 27,
@@ -180074,13 +180074,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Raised inflammatory markers.** Elevated CRP and leukocytosis support systemic inflammation, but neither has a weighted SCAP entry."
+          "body": ". Raised inflammatory markers.** Elevated C-reactive protein and leukocytosis support systemic inflammation, but neither has a weighted SCAP entry."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The SCAP score identifies severe community-acquired pneumonia using weighted physiologic findings. A major criterion carries more weight than an isolated minor criterion.\n**His arterial pH of 7.22 meets the major criterion of pH below 7.30, worth 13 points. It is the highest-weight finding offered.**\n"
+        "text": "The Severe Community-Acquired Pneumonia (SCAP) score identifies severe community-acquired pneumonia using weighted physiologic findings. A major criterion carries more weight than an isolated minor criterion.\n**His arterial pH of 7.22 meets the major criterion of pH below 7.30, worth 13 points. It carries more weight than confusion.**\n"
       },
       {
         "options": [
@@ -180449,7 +180449,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Modern consensus definitions of sarcopenia combine a measure of muscle function with a measure of muscle quantity. **Reduced handgrip strength together with reduced lean body mass** directly establishes both low muscle strength and low muscle mass.\n\n**A. Short six-minute walk and low grip strength.** Both assess physical function and strength without providing a measurement of lean muscle mass.\n**B. Positive St. Thomas risk assessment tool.** STRATIFY evaluates falls risk rather than muscle strength or muscle mass.\n**C. Low handgrip strength and low lean body mass.** Under EWGSOP2, low grip strength identifies probable sarcopenia and low muscle mass or quality confirms the diagnosis.\n**D. Slow Timed Up and Go and low lean body mass.** Although older frameworks paired low muscle mass with poor physical performance, 30 seconds is not a standard diagnostic cutoff and EWGSOP2 requires low muscle strength for diagnosis while using performance tests like TUG to grade severity.\n\nReference · Hazzard 8e, pp. 732, 735–736, Table 49-2; EWGSOP2.",
+    "explanation": "Sarcopenia is assessed using muscle strength, quantity and physical performance. **Reduced handgrip strength together with reduced lean mass supports sarcopenia under the revised European Working Group criteria (EWGSOP2).** Other definitions assign different roles to mass and walking performance.\n\n**A. Short six-minute walk and low grip strength.** Both assess physical function and strength without providing a measurement of lean muscle mass.\n**B. Positive St. Thomas risk assessment tool.** STRATIFY evaluates falls risk rather than muscle strength or muscle mass.\n**C. Low handgrip strength and low lean body mass.** Under EWGSOP2, low grip strength identifies probable sarcopenia and low muscle mass or quality confirms the diagnosis.\n**D. Slow Timed Up and Go and low lean body mass.** Although older frameworks paired low muscle mass with poor physical performance, 30 seconds is not a standard diagnostic cutoff and EWGSOP2 requires low muscle strength for diagnosis while using performance tests like TUG to grade severity.\n\nReference · Hazzard 8e, pp. 732, 735–736, Table 49-2; EWGSOP2.",
     "ref": "Hazzard 7e · p. 1730 · Table 113-3",
     "images": [],
     "topic": 3,
@@ -180502,7 +180502,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Modern consensus definitions of sarcopenia combine a measure of muscle function with a measure of muscle quantity. **Reduced handgrip strength together with reduced lean body mass** directly establishes both low muscle strength and low muscle mass.\n"
+        "text": "Sarcopenia is assessed using muscle strength, quantity and physical performance. **Reduced handgrip strength together with reduced lean mass supports sarcopenia under the revised European Working Group criteria (EWGSOP2).** Other definitions assign different roles to mass and walking performance.\n"
       },
       {
         "options": [
@@ -183576,7 +183576,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Late-onset RA can present abruptly with large or proximal joint involvement and systemic symptoms. **Sicca symptoms, such as dry eyes and dry mouth, are common.**\n\n**A. Distal rather than proximal finger joints.** Predominant distal interphalangeal involvement is more characteristic of hand osteoarthritis.\n**B. Substantial female predominance.** Late-onset RA has a sex ratio closer to one to one than younger-onset disease.\n**C. Sicca symptoms.** Dryness of eyes and mouth is a recognized feature in this older-onset presentation.\n**D. Typical small-joint predominance.** This describes classic RA more broadly. Older-onset disease often presents with large and proximal joints.\n\nReference · Hazzard 8e, p. 1610, Table 101-2.",
+    "explanation": "Late-onset rheumatoid arthritis (RA) can present abruptly with large or proximal joint involvement and systemic symptoms. **Sicca symptoms, such as dry eyes and dry mouth, are common.**\n\n**A. Distal rather than proximal finger joints.** Predominant distal interphalangeal involvement is more characteristic of hand osteoarthritis.\n**B. Substantial female predominance.** Late-onset RA has a sex ratio closer to one to one than younger-onset disease.\n**C. Sicca symptoms.** Dryness of eyes and mouth is a recognized feature in this older-onset presentation.\n**D. Typical small-joint predominance.** This describes classic RA more broadly. Older-onset disease often presents with large and proximal joints.\n\nReference · Hazzard 8e, p. 1610, Table 101-2.",
     "ref": "Hazzard 7e · p. 1861 · Table 121-2",
     "images": [],
     "topic": 54,
@@ -183626,7 +183626,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Late-onset RA can present abruptly with large or proximal joint involvement and systemic symptoms. **Sicca symptoms, such as dry eyes and dry mouth, are common.**\n"
+        "text": "Late-onset rheumatoid arthritis (RA) can present abruptly with large or proximal joint involvement and systemic symptoms. **Sicca symptoms, such as dry eyes and dry mouth, are common.**\n"
       },
       {
         "options": [
@@ -184497,7 +184497,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "An independent older adult with community-acquired pneumonia may be treated at home when physiologically stable and able to take oral medication. The outpatient regimen described for this group pairs a beta-lactam with coverage for atypical organisms.\n**Oral cefuroxime plus azithromycin provides the two components.** His blood pressure, breathing, alertness and baseline function support considering outpatient care.\n\n**A. Amoxicillin-clavulanate alone.** This covers common bacterial causes but omits the atypical coverage in the combination being tested.\n**B. Cefuroxime alone.** The second-generation cephalosporin supplies the beta-lactam component only.\n**C. Cefuroxime plus clindamycin.** Adding anaerobic coverage does not supply the usual atypical coverage. There is no aspiration history or abscess in the vignette.\n**D. Cefuroxime plus azithromycin.** Cefuroxime treats typical susceptible bacteria and azithromycin extends coverage to atypical respiratory pathogens.\n\nReference · Hazzard 8e, pp. 1687–1688, Table 105-8.",
+    "explanation": "An independent older adult with community-acquired pneumonia may be treated at home when physiologically stable and able to take oral medication. The outpatient regimen described for this group pairs a beta-lactam with coverage for atypical organisms.\n**Oral cefuroxime plus azithromycin provides the two components.** His blood pressure, breathing, alertness and baseline function support considering outpatient care.\n\n**A. Amoxicillin-clavulanate alone.** This covers common bacterial causes but omits coverage for atypical respiratory organisms.\n**B. Cefuroxime alone.** The second-generation cephalosporin supplies the beta-lactam component only.\n**C. Cefuroxime plus clindamycin.** Adding anaerobic coverage does not supply the usual atypical coverage. There is no aspiration history or abscess in this patient.\n**D. Cefuroxime plus azithromycin.** Cefuroxime treats typical susceptible bacteria and azithromycin extends coverage to atypical respiratory pathogens.\n\nReference · Hazzard 8e, pp. 1687–1688, Table 105-8.",
     "ref": "Hazzard 7e · p. 1966 · Table 126-8",
     "images": [],
     "topic": 27,
@@ -184520,7 +184520,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Amoxicillin-clavulanate alone.** This covers common bacterial causes but omits the atypical coverage in the combination being tested."
+          "body": ". Amoxicillin-clavulanate alone.** This covers common bacterial causes but omits coverage for atypical respiratory organisms."
         }
       ],
       [
@@ -184534,7 +184534,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cefuroxime plus clindamycin.** Adding anaerobic coverage does not supply the usual atypical coverage. There is no aspiration history or abscess in the vignette."
+          "body": ". Cefuroxime plus clindamycin.** Adding anaerobic coverage does not supply the usual atypical coverage. There is no aspiration history or abscess in this patient."
         }
       ],
       [
@@ -185563,7 +185563,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Medications can alter arousal as well as blood pressure. **Bisoprolol, a beta-blocker, is the likeliest listed contributor to sleep disruption.** Review timing and indication when assessing new insomnia.\n\n**A. Enalapril** An ACE inhibitor can disturb sleep indirectly if it causes cough, but no cough is described here.\n**B. Bisoprolol** Beta-blockers are included among medications with alerting effects that can impair sleep.\n**C. Valsartan** An angiotensin receptor blocker is not the drug class singled out for this effect.\n**D. Doxazosin** An alpha-1 blocker raises concern for postural hypotension rather than the beta-blocker effect in question.\n\nReference · Hazzard 8e, p. 658, Table 44-3.",
+    "explanation": "Medications can alter arousal as well as blood pressure. **Bisoprolol, a beta-blocker, is a plausible contributor to sleep disruption.** Review timing and indication when assessing new insomnia.\n\n**A. Enalapril** An angiotensin-converting enzyme inhibitor can disturb sleep indirectly if it causes cough, but no cough is described here.\n**B. Bisoprolol** Beta-blockers are included among medications with alerting effects that can impair sleep.\n**C. Valsartan** Valsartan blocks angiotensin receptors and is less characteristically associated with this alerting effect.\n**D. Doxazosin** An alpha-1 blocker raises concern for postural hypotension more than for an alerting effect.\n\nReference · Hazzard 8e, p. 658, Table 44-3.",
     "ref": "Hazzard 7e · p. 747",
     "images": [],
     "topic": 13,
@@ -185585,7 +185585,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enalapril** An ACE inhibitor can disturb sleep indirectly if it causes cough, but no cough is described here."
+          "body": ". Enalapril** An angiotensin-converting enzyme inhibitor can disturb sleep indirectly if it causes cough, but no cough is described here."
         }
       ],
       [
@@ -185599,20 +185599,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Valsartan** An angiotensin receptor blocker is not the drug class singled out for this effect."
+          "body": ". Valsartan** Valsartan blocks angiotensin receptors and is less characteristically associated with this alerting effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Doxazosin** An alpha-1 blocker raises concern for postural hypotension rather than the beta-blocker effect in question."
+          "body": ". Doxazosin** An alpha-1 blocker raises concern for postural hypotension more than for an alerting effect."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Medications can alter arousal as well as blood pressure. **Bisoprolol, a beta-blocker, is the likeliest listed contributor to sleep disruption.** Review timing and indication when assessing new insomnia.\n"
+        "text": "Medications can alter arousal as well as blood pressure. **Bisoprolol, a beta-blocker, is a plausible contributor to sleep disruption.** Review timing and indication when assessing new insomnia.\n"
       },
       {
         "options": [
@@ -187042,7 +187042,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Clinical improvement on antibiotics differs from full readiness for hospital discharge in older adults with pneumonia. Discharge criteria include normalized vital signs, baseline mental status, and tolerance of oral therapy. **Ongoing fever (37.8°C) and tachycardia (106/min) warrant continued inpatient therapy and reassessment of stability and treatment duration.**\n\n**A. Discharge now on oral levofloxacin.** Oral step-down is appropriate once clinical stabilization criteria are met, but persistent fever and tachycardia indicate she has not yet stabilized.\n**B. Mandatory 7 inpatient days for age and comorbidities.** Duration of hospitalization depends on clinical response and stabilization rather than a fixed 7-day rule based on age alone.\n**C. Escalate antibiotics for treatment failure.** Blood pressure, oxygenation, respiratory rate, and labs have improved markedly, so mild residual fever and tachycardia on day 4 warrant reassessment rather than assuming failure.\n**D. Continue inpatient therapy and reassess duration.** Ongoing fever and tachycardia support continued inpatient monitoring until vital signs stabilize, with total duration guided by clinical course.\n\nReference · Hazzard 8e, pp. 1687–1689.\n\nKey note: Hazzard 8e, p. 1687 defines clinical stabilization for pneumonia discharge as heart rate <100/min and axillary temperature <37.2°C, thresholds not yet met at HR 106/min and temperature 37.8°C.",
+    "explanation": "Clinical improvement on antibiotics differs from full readiness for hospital discharge in older adults with pneumonia. Discharge criteria include normalized vital signs, baseline mental status, and tolerance of oral therapy. **A temperature of 37.8 °C and persistent tachycardia (106 beats per minute) warrant continued inpatient therapy and reassessment of stability and treatment duration.**\n\n**A. Discharge now on oral levofloxacin.** Oral step-down is appropriate once clinical stabilization criteria are met, but persistent fever and tachycardia indicate she has not yet stabilized.\n**B. Mandatory 7 inpatient days for age and comorbidities.** Duration of hospitalization depends on clinical response and stabilization rather than a fixed 7-day rule based on age alone.\n**C. Escalate antibiotics for treatment failure.** Blood pressure, oxygenation, respiratory rate, and labs have improved markedly, so mild residual fever and tachycardia on day 4 warrant reassessment rather than assuming failure.\n**D. Continue inpatient therapy and reassess duration.** Ongoing fever and tachycardia support continued inpatient monitoring until vital signs stabilize, with total duration guided by clinical course.\n\nReference · Hazzard 8e, pp. 1687–1689.\n\nKey note: Clinical stabilization for discharge includes a heart rate below 100 beats per minute and axillary temperature below 37.2 °C. Her heart rate is still 106. The temperature measurement site is unspecified.",
     "ref": "Hazzard 7e · p. 1966-1968",
     "images": [],
     "topic": 27,
@@ -187092,7 +187092,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Clinical improvement on antibiotics differs from full readiness for hospital discharge in older adults with pneumonia. Discharge criteria include normalized vital signs, baseline mental status, and tolerance of oral therapy. **Ongoing fever (37.8°C) and tachycardia (106/min) warrant continued inpatient therapy and reassessment of stability and treatment duration.**\n"
+        "text": "Clinical improvement on antibiotics differs from full readiness for hospital discharge in older adults with pneumonia. Discharge criteria include normalized vital signs, baseline mental status, and tolerance of oral therapy. **A temperature of 37.8 °C and persistent tachycardia (106 beats per minute) warrant continued inpatient therapy and reassessment of stability and treatment duration.**\n"
       },
       {
         "options": [
@@ -187115,7 +187115,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1687–1689.\n\nKey note: Hazzard 8e, p. 1687 defines clinical stabilization for pneumonia discharge as heart rate <100/min and axillary temperature <37.2°C, thresholds not yet met at HR 106/min and temperature 37.8°C."
+        "text": "\nReference · Hazzard 8e, pp. 1687–1689.\n\nKey note: Clinical stabilization for discharge includes a heart rate below 100 beats per minute and axillary temperature below 37.2 °C. Her heart rate is still 106. The temperature measurement site is unspecified."
       }
     ],
     "sourceOptionOrder": true
@@ -194838,7 +194838,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Sarcopenia assessment distinguishes muscle strength, muscle mass and physical performance, and each is measured with its own tool.\n\n**Bioelectrical impedance analysis (BIA) is one of the two most widely used methods to estimate muscle mass, and it is useful at the bedside.** Handgrip tests strength, and the Short Physical Performance Battery (SPPB) tests physical performance.\n\n**A. DXA for muscle strength.** Dual-energy X-ray absorptiometry estimates appendicular lean muscle mass, and can measure bone mineral density at the same time, rather than contractile force.\n**B. Handgrip for muscle mass.** Handgrip dynamometry measures muscle strength, the first parameter measured when sarcopenia is suspected; low grip can also come from hand osteoarthritis, low motivation or neurologic disease.\n**C. SPPB for muscle strength.** The Short Physical Performance Battery adds balance and a sit-to-stand test to gait speed to assess overall physical performance.\n**D. BIA for muscle mass.** Bioelectrical impedance analysis (printed as bioimpedance absorptiometry on p. 735) estimates muscle mass at the bedside, though its equations and cutoffs are population- and device-specific, which limits its accuracy.\n\nReference · Hazzard 8e, pp. 732, 734–735; EWGSOP2, Muscle Quantity and Quality, doi:10.1093/ageing/afy169.",
+    "explanation": "Sarcopenia assessment distinguishes muscle strength, muscle mass and physical performance, and each is measured with its own tool.\n\n**Bioelectrical impedance analysis (BIA) is one of the two most widely used methods to estimate muscle mass, and it is useful at the bedside.** Handgrip tests strength, and the Short Physical Performance Battery (SPPB) tests physical performance.\n\n**A. DXA for muscle strength.** Dual-energy X-ray absorptiometry estimates appendicular lean muscle mass, and can measure bone mineral density at the same time, rather than contractile force.\n**B. Handgrip for muscle mass.** Handgrip dynamometry measures muscle strength, the first parameter measured when sarcopenia is suspected; low grip can also come from hand osteoarthritis, low motivation or neurologic disease.\n**C. SPPB for muscle strength.** The Short Physical Performance Battery adds balance and a sit-to-stand test to gait speed to assess overall physical performance.\n**D. Bioelectrical impedance analysis for muscle mass.** A bedside impedance measurement can be used to estimate lean mass. Its equations depend on the population and the device, so the result is an estimate rather than a direct measurement.\n\nReference · Hazzard 8e, pp. 732, 734–735; EWGSOP2, Muscle Quantity and Quality, doi:10.1093/ageing/afy169.",
     "ref": "Hazzard 8e · pp. 734–735",
     "images": [],
     "topic": 36,
@@ -194890,7 +194890,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". BIA for muscle mass.** Bioelectrical impedance analysis (printed as bioimpedance absorptiometry on p. 735) estimates muscle mass at the bedside, though its equations and cutoffs are population- and device-specific, which limits its accuracy."
+          "body": ". Bioelectrical impedance analysis for muscle mass.** A bedside impedance measurement can be used to estimate lean mass. Its equations depend on the population and the device, so the result is an estimate rather than a direct measurement."
         }
       ]
     ],
@@ -209581,7 +209581,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**In CLL, antibodies to red cells (immunoglobulin G [IgG] and complement C3 on the direct antiglobulin, or Coombs, test) cause autoimmune hemolytic anemia.** In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — Correct: IgG and C3 on the red cells mark immune destruction, and autoimmune complications are indications for steroid therapy.\n\nReference · Hazzard 8e, pp. 1490–1492.",
+    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment.\n\nReference · Hazzard 8e, pp. 1490–1492.",
     "ref": "Hazzard 8e · p. 1490-1492",
     "images": [],
     "topic": 26,
@@ -209623,13 +209623,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Coombs-positive hemolysis** — Correct: IgG and C3 on the red cells mark immune destruction, and autoimmune complications are indications for steroid therapy."
+          "body": ". Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**In CLL, antibodies to red cells (immunoglobulin G [IgG] and complement C3 on the direct antiglobulin, or Coombs, test) cause autoimmune hemolytic anemia.** In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n"
+        "text": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n"
       },
       {
         "options": [
@@ -214030,7 +214030,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Shouting and hitting a bed partner during sleep suggests rapid eye movement (REM) sleep behavior disorder (RBD): dream enactment with loss of the normal muscle atonia of REM sleep.\n\n**RBD is often the first manifestation of Parkinson disease or dementia with Lewy bodies.** Up to 90% of patients who present with RBD develop another synucleinopathy over a 10- to 15-year follow-up.\n\n**A. Common in women and part of normal aging.** RBD is a male-predominant syndrome, and it strongly predicts a later neurodegenerative disorder rather than being part of normal aging.\n**B. Related to sleep apnea, consider CPAP.** Sleep-disordered breathing can cause RBD-like symptoms that typically resolve with its treatment, such as continuous positive airway pressure (CPAP), but the picture here is dream enactment; attended in-laboratory polysomnography is the gold standard for diagnosing RBD.\n**C. May precede Parkinson disease.** Correct: RBD strongly predicts later Parkinson disease, multiple system atrophy or dementia with Lewy bodies, and is often their first manifestation.\n**D. Dementia behavior needing an antipsychotic.** The events arise from REM sleep, and the two major drug treatments for RBD are melatonin and clonazepam, not antipsychotics.\n\nReference · Hazzard 8e, pp. 654–655, Figure 44-8.",
+    "explanation": "Shouting and hitting a bed partner during sleep suggests rapid eye movement (REM) sleep behavior disorder (RBD): dream enactment with loss of the normal muscle atonia of REM sleep.\n\n**RBD is often the first manifestation of Parkinson disease or dementia with Lewy bodies.** Up to 90% of patients who present with RBD develop another synucleinopathy over a 10- to 15-year follow-up.\n\n**A. Common in women and part of normal aging.** RBD is a male-predominant syndrome, and it strongly predicts a later neurodegenerative disorder rather than being part of normal aging.\n**B. Related to sleep apnea, consider CPAP.** Sleep-disordered breathing can cause RBD-like symptoms that typically resolve with its treatment, such as continuous positive airway pressure (CPAP), but the picture here is dream enactment; attended in-laboratory polysomnography is the gold standard for diagnosing RBD.\n**C. May precede Parkinson disease.** RBD strongly predicts later Parkinson disease, multiple system atrophy or dementia with Lewy bodies, and is often their first manifestation.\n**D. Dementia behavior needing an antipsychotic.** The events arise from REM sleep, and the two major drug treatments for RBD are melatonin and clonazepam, not antipsychotics.\n\nReference · Hazzard 8e, pp. 654–655, Figure 44-8.",
     "ref": "Hazzard 8e · p. 653-654",
     "images": [],
     "topic": 13,
@@ -214070,7 +214070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". May precede Parkinson disease.** Correct: RBD strongly predicts later Parkinson disease, multiple system atrophy or dementia with Lewy bodies, and is often their first manifestation."
+          "body": ". May precede Parkinson disease.** RBD strongly predicts later Parkinson disease, multiple system atrophy or dementia with Lewy bodies, and is often their first manifestation."
         }
       ],
       [
@@ -216067,7 +216067,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Nightmares at least 90 minutes after sleep onset in a man with Parkinson disease, loss of smell and constipation point to rapid eye movement (REM) sleep behavior disorder (RBD); loss of smell and constipation are early signs of an α-synucleinopathy.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n\n**A. Brotizolam.** A benzodiazepine; this class causes confusion, falls, rebound insomnia, tolerance and withdrawal, and the benzodiazepine used for RBD is low-dose clonazepam.\n**B. Melatonin.** Correct: the primary first choice for RBD in most circumstances, alongside bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n**C. Zolpidem.** A nonbenzodiazepine hypnotic with risks of falls, confusion, fracture and complex sleep behaviors; it is not an RBD treatment.\n**D. Zopiclone.** Like zolpidem, a nonbenzodiazepine hypnotic with the same fall and confusion risks and no role in RBD.\n\nReference · Hazzard 8e, pp. 654–655, 659.",
+    "explanation": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n\n**A. Brotizolam.** A benzodiazepine; this class causes confusion, falls, rebound insomnia, tolerance and withdrawal, and the benzodiazepine used for RBD is low-dose clonazepam.\n**B. Melatonin.** Melatonin may reduce recurrent dream enactment. Pair it with bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n**C. Zolpidem.** A nonbenzodiazepine hypnotic with risks of falls, confusion, fracture and complex sleep behaviors; it is not an RBD treatment.\n**D. Zopiclone.** Like zolpidem, a nonbenzodiazepine hypnotic with the same fall and confusion risks and no role in RBD.\n\nReference · Hazzard 8e, pp. 654–655, 659.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 40,
@@ -216092,7 +216092,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Melatonin.** Correct: the primary first choice for RBD in most circumstances, alongside bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls."
+          "body": ". Melatonin.** Melatonin may reduce recurrent dream enactment. Pair it with bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls."
         }
       ],
       [
@@ -216112,7 +216112,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Nightmares at least 90 minutes after sleep onset in a man with Parkinson disease, loss of smell and constipation point to rapid eye movement (REM) sleep behavior disorder (RBD); loss of smell and constipation are early signs of an α-synucleinopathy.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n"
+        "text": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n"
       },
       {
         "options": [
@@ -217428,7 +217428,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Anti-cyclic citrullinated peptide (anti-CCP) antibodies are directed against citrullinated proteins expressed in inflamed joints, and the 2010 classification criteria score them equally with rheumatoid factor (RF).\n\n**Anti-CCP antibodies are as sensitive as immunoglobulin M RF (70% to 78%) and more specific (88% to 96%) for rheumatoid arthritis (RA).**\n\n**A. Same sensitivity as RF.** Both tests detect about 70% to 78% of patients; anti-CCP differs only in being more specific.\n**B. Rises with age, so avoid in older patients.** Unlike RF, anti-CCP positivity does not appear to increase with normal aging, which makes it particularly useful in older patients.\n**C. Less specific than RF.** Anti-CCP is more specific than RF (88% to 96%).\n**D. Secreted by inflamed joints, unrelated to diagnosis.** Citrullinated proteins are found in inflamed joints; the antibodies against them help diagnose RA, mark erosive disease and may predict RA in undifferentiated arthritis.\n\nReference · Hazzard 8e, pp. 1607–1608.",
+    "explanation": "Anti-cyclic citrullinated peptide (anti-CCP) antibodies are directed against citrullinated proteins expressed in inflamed joints, and the 2010 classification criteria score them equally with rheumatoid factor (RF).\n\n**Anti-CCP antibodies are as sensitive as immunoglobulin M RF (70% to 78%) and more specific (88% to 96%) for rheumatoid arthritis (RA).**\n\n**A. Same sensitivity as RF.** Both tests detect about 70% to 78% of patients; anti-CCP is more specific.\n**B. Rises with age, so avoid in older patients.** Unlike RF, anti-CCP positivity does not appear to increase with normal aging, which makes it particularly useful in older patients.\n**C. Less specific than RF.** Anti-CCP is more specific than RF (88% to 96%).\n**D. Secreted by inflamed joints, unrelated to diagnosis.** Citrullinated proteins are found in inflamed joints; the antibodies against them help diagnose RA, mark erosive disease and may predict RA in undifferentiated arthritis.\n\nReference · Hazzard 8e, pp. 1607–1608.",
     "ref": "Hazzard 8e · p. 1608",
     "images": [],
     "topic": 54,
@@ -217455,7 +217455,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Same sensitivity as RF.** Both tests detect about 70% to 78% of patients; anti-CCP differs only in being more specific."
+          "body": ". Same sensitivity as RF.** Both tests detect about 70% to 78% of patients; anti-CCP is more specific."
         }
       ],
       [
@@ -218517,7 +218517,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support the higher severity implied by this option.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.",
+    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support a high-severity category.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686-1687 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -218549,7 +218549,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Above 20% and monitored admission.** His recorded findings do not support the higher severity implied by this option."
+          "body": ". Above 20% and monitored admission.** His recorded findings do not support a high-severity category."
         }
       ],
       [
@@ -218562,7 +218562,7 @@
     ],
     "explanationParts": [
       {
-        "text": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n"
+        "text": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n"
       },
       {
         "options": [
@@ -226259,7 +226259,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Back-pain red flags identify patients at higher risk for vertebral fracture, infection, or malignancy requiring prompt evaluation and imaging. **Prolonged systemic glucocorticoid exposure in steroid-dependent COPD** raises major concern for osteoporotic vertebral compression fracture.\n\n**A. Insulin-treated diabetes.** Diabetes increases susceptibility to spinal infection under immunosuppression in the appropriate clinical setting.\n**B. Steroid-dependent COPD.** Prolonged systemic corticosteroid therapy accelerates bone loss and predisposes to vertebral compression fractures.\n**C. Symptom duration longer than two weeks.** The red-flag duration threshold for subacute or chronic back pain is longer than 6 weeks.\n**D. Relief with forward flexion.** Flexion widens the lumbar spinal canal and points to mechanical neurogenic claudication from spinal stenosis.\n\nReference · Hazzard 8e, pp. 769, 1636, Table 102-7.\n\nKey note: Hazzard 8e, p. 1636, Table 102-7 also lists immunosuppression (such as diabetes mellitus) as a red flag for back pain due to systemic disease.",
+    "explanation": "Back-pain red flags identify patients at higher risk for vertebral fracture, infection, or malignancy requiring prompt evaluation and imaging. **Prolonged systemic glucocorticoid exposure in steroid-dependent chronic obstructive pulmonary disease** raises major concern for osteoporotic vertebral compression fracture.\n\n**A. Insulin-treated diabetes.** Diabetes can increase susceptibility to spinal infection. Fever, recent infection and neurologic findings help determine how urgently to investigate.\n**B. Steroid-dependent COPD.** Prolonged systemic corticosteroid therapy accelerates bone loss and predisposes to vertebral compression fractures.\n**C. Symptom duration longer than two weeks.** The red-flag duration threshold for subacute or chronic back pain is longer than 6 weeks.\n**D. Relief with forward flexion.** Flexion widens the lumbar spinal canal and points to mechanical neurogenic claudication from spinal stenosis.\n\nReference · Hazzard 8e, pp. 769, 1636, Table 102-7.\n\nKey note: Hazzard 8e, p. 1636, Table 102-7 also lists immunosuppression (such as diabetes mellitus) as a red flag for back pain due to systemic disease.",
     "ref": "Hazzard 7e · p. 1887 · Table 122-7",
     "images": [],
     "topic": 14,
@@ -226281,7 +226281,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Insulin-treated diabetes.** Diabetes increases susceptibility to spinal infection under immunosuppression in the appropriate clinical setting."
+          "body": ". Insulin-treated diabetes.** Diabetes can increase susceptibility to spinal infection. Fever, recent infection and neurologic findings help determine how urgently to investigate."
         }
       ],
       [
@@ -226308,7 +226308,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Back-pain red flags identify patients at higher risk for vertebral fracture, infection, or malignancy requiring prompt evaluation and imaging. **Prolonged systemic glucocorticoid exposure in steroid-dependent COPD** raises major concern for osteoporotic vertebral compression fracture.\n"
+        "text": "Back-pain red flags identify patients at higher risk for vertebral fracture, infection, or malignancy requiring prompt evaluation and imaging. **Prolonged systemic glucocorticoid exposure in steroid-dependent chronic obstructive pulmonary disease** raises major concern for osteoporotic vertebral compression fracture.\n"
       },
       {
         "options": [
@@ -235227,7 +235227,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Sjögren syndrome reduces tear and salivary secretion and inflames the ocular surface, so eye management relies on preservative-free artificial tears, topical anti-inflammatory therapy and tear-conserving punctal occlusion.\n\n**Anti-tumor necrosis factor (anti-TNF) therapy is not recommended to treat sicca symptoms in primary Sjögren syndrome.**\n\n**A. Pilocarpine drops.** Muscarinic agonists such as pilocarpine and cevimeline are used systemically (orally) to stimulate residual exocrine secretion, primarily for dry mouth; ophthalmic pilocarpine drops are not a standard dry-eye therapy.\n**B. Anti-TNF treatment.** Anti-TNF agents such as etanercept and infliximab have not shown clinical benefit and are not recommended for sicca symptoms in primary Sjögren syndrome.\n**C. Topical cyclosporine.** Topical low-dose cyclosporine reduces ocular-surface inflammation in Sjögren eye disease.\n**D. Silicone punctal implants.** Punctal plugs occlude tear drainage to help retain tears on the ocular surface.\n\nReference · Hazzard 8e, p. 1623. British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease, 2025, pp. 419–422, 424.",
+    "explanation": "Sjögren syndrome reduces tear and salivary secretion and inflames the ocular surface, so eye management relies on preservative-free artificial tears, topical anti-inflammatory therapy and tear-conserving punctal occlusion.\n\n**Anti-tumor necrosis factor (anti-TNF) therapy is not recommended to treat sicca symptoms in primary Sjögren syndrome.**\n\n**A. Pilocarpine drops.** Muscarinic agonists such as pilocarpine and cevimeline are used systemically (orally) to stimulate residual exocrine secretion, primarily for dry mouth; ophthalmic pilocarpine drops are not a standard dry-eye therapy.\n**B. Anti-TNF treatment.** Anti-TNF agents such as etanercept and infliximab have not shown clinical benefit and are not recommended for sicca symptoms in primary Sjögren syndrome.\n**C. Topical cyclosporine.** Topical low-dose cyclosporine reduces ocular-surface inflammation in Sjögren eye disease.\n**D. Silicone punctal implants.** Punctal plugs occlude tear drainage to help retain tears on the ocular surface.\n\nReference · Hazzard 8e, p. 1623. British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease, 2025, pp. 419–422, 424.\n\nKey note: Hazzard discusses pilocarpine for dry mouth. It does not describe pilocarpine eye drops as treatment for dry eye (p. 1623).",
     "ref": "Hazzard 8e · p. 1623",
     "images": [],
     "topic": 54,
@@ -235302,7 +235302,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1623. British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease, 2025, pp. 419–422, 424."
+        "text": "\nReference · Hazzard 8e, p. 1623. British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease, 2025, pp. 419–422, 424.\n\nKey note: Hazzard discusses pilocarpine for dry mouth. It does not describe pilocarpine eye drops as treatment for dry eye (p. 1623)."
       }
     ]
   },
@@ -238384,7 +238384,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n\n**A. Mirtazapine.** Mirtazapine, like selective serotonin reuptake inhibitors (SSRIs) and venlafaxine, is a well-recognized precipitant of RBD symptoms.\n**B. Melatonin.** Correct: in that study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD.\n**C. Oxazepam.** A benzodiazepine; this class causes confusion and falls in older adults, and the benzodiazepine used for RBD is low-dose clonazepam.\n**D. Stop bupropion.** Bupropion is the antidepressant excepted from the RBD precipitants, and tapering off the other antidepressants or switching to bupropion should be considered, so stopping it does not treat RBD.\n\nReference · Hazzard 8e, pp. 655, 659.",
+    "explanation": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n\n**A. Mirtazapine.** Mirtazapine, like selective serotonin reuptake inhibitors (SSRIs) and venlafaxine, is a well-recognized precipitant of RBD symptoms.\n**B. Melatonin.** In one retrospective study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD.\n**C. Oxazepam.** A benzodiazepine; this class causes confusion and falls in older adults, and the benzodiazepine used for RBD is low-dose clonazepam.\n**D. Stop bupropion.** Bupropion is the antidepressant excepted from the RBD precipitants, and tapering off the other antidepressants or switching to bupropion should be considered, so stopping it does not treat RBD.\n\nReference · Hazzard 8e, pp. 655, 659.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 40,
@@ -238409,7 +238409,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Melatonin.** Correct: in that study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD."
+          "body": ". Melatonin.** In one retrospective study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD."
         }
       ],
       [
@@ -239090,7 +239090,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "In older dialysis patients, dietary restrictions, poor appetite and difficulty shopping or cooking can cause inadequate protein and calorie intake. **Review weight, food intake and serum albumin, then tailor the diet with a renal dietitian**.\n\n**A. Give alendronate routinely because falls are common** — Falls warrant functional and fracture-risk assessment. They do not by themselves select an antiresorptive drug in someone with kidney failure and possible renal bone disease.\n**B. Treat renal osteodystrophy aggressively on the basis of age** — Assess mineral abnormalities and coexisting osteoporosis, then tailor treatment. Older age alone does not indicate more severe renal osteodystrophy.\n**C. Monitor nutrition and consult a dietitian** — Ask what the patient actually eats and who prepares meals. Follow weight and albumin in clinical context, then choose acceptable foods within her renal restrictions.\n**D. Plan dialysis withdrawal because it cannot improve her prognosis** — Her functional change calls for a search for treatable contributors and discussion of her goals. The vignette gives no basis for concluding that dialysis is futile.\n\nReference · Hazzard 8e, pp. 1295–1296, Malnutrition, Bone Disorders and Physical Functioning.",
+    "explanation": "In older dialysis patients, dietary restrictions, poor appetite and difficulty shopping or cooking can cause inadequate protein and calorie intake. **Review weight, food intake and serum albumin, then tailor the diet with a renal dietitian**.\n\n**A. Give alendronate routinely because falls are common** — Falls warrant functional and fracture-risk assessment. They do not by themselves select an antiresorptive drug in someone with kidney failure and possible renal bone disease.\n**B. Treat renal osteodystrophy aggressively on the basis of age** — Assess mineral abnormalities and coexisting osteoporosis, then tailor treatment. Older age alone does not indicate more severe renal osteodystrophy.\n**C. Monitor nutrition and consult a dietitian** — Ask what the patient actually eats and who prepares meals. Follow weight and albumin in clinical context, then choose acceptable foods within her renal restrictions.\n**D. Plan dialysis withdrawal because it cannot improve her prognosis** — Her functional change calls for a search for treatable contributors and discussion of her goals. Her presentation alone does not establish that dialysis is futile.\n\nReference · Hazzard 8e, pp. 1295–1296, Malnutrition, Bone Disorders and Physical Functioning.",
     "ref": "Hazzard 8e · p. 1295",
     "images": [],
     "topic": 24,
@@ -239137,7 +239137,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plan dialysis withdrawal because it cannot improve her prognosis** — Her functional change calls for a search for treatable contributors and discussion of her goals. The vignette gives no basis for concluding that dialysis is futile."
+          "body": ". Plan dialysis withdrawal because it cannot improve her prognosis** — Her functional change calls for a search for treatable contributors and discussion of her goals. Her presentation alone does not establish that dialysis is futile."
         }
       ]
     ],
@@ -241606,7 +241606,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Aspiration pneumonia follows when oropharyngeal material, including saliva, enters the airway. In an older adult with dysphagia after stroke, prevention targets modifiable risks: oral hygiene, aspiration-promoting drugs and the feeding method.\n\n**Poor oral hygiene is a risk factor for pneumonia because aspirated saliva can carry infection, and in older adults at risk of aspiration, oral care may reduce pneumonia.** Its benefit in the highest-risk group, nursing home residents, was not shown in a high-quality randomized study.\n\n**A. Careful oral hygiene** — Daily mechanical cleaning (brushing and sponging the mucosa and lips twice a day, flossing once a day), chlorhexidine rinses for gingivitis, cleaning of dentures and weekly oral evaluation are the recommended measures.\n**B. Give an antipsychotic before eating** — All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; psychotropic drugs can also cause extrapyramidal effects on the tongue and bulbar muscles.\n**C. Insert a percutaneous endoscopic gastrostomy (PEG) tube** — Feeding tube placement is itself a risk factor for aspiration, gastrostomy tubes can cause cellulitis, fasciitis and bacteremia, and there is no evidence that feeding tubes prolong survival in dementia with dysphagia.\n**D. Give preventive amoxicillin** — Antibiotic prophylaxis is not among the preventive measures listed for pneumonia, which are vaccination, oral care, avoiding aspiration-promoting drugs and optimizing comorbidities and nutrition.\n\nReference · Hazzard 8e, ch. 31, pp. 444, 446, 451, Table 31-5 · ch. 105, pp. 1690–1691.",
+    "explanation": "Aspiration pneumonia follows when oropharyngeal material, including saliva, enters the airway. In an older adult with dysphagia after stroke, prevention targets modifiable risks: oral hygiene, aspiration-promoting drugs and the feeding method.\n\n**Poor oral hygiene is a risk factor for pneumonia because aspirated saliva can carry infection, and in older adults at risk of aspiration, oral care may reduce pneumonia.** Its benefit in the highest-risk group, nursing home residents, was not shown in a high-quality randomized study.\n\n**A. Careful oral hygiene** — Daily mechanical cleaning (brushing and sponging the mucosa and lips twice a day, flossing once a day), chlorhexidine rinses for gingivitis, cleaning of dentures and weekly oral evaluation are the recommended measures.\n**B. Give an antipsychotic before eating** — All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; psychotropic drugs can also cause extrapyramidal effects on the tongue and bulbar muscles.\n**C. Insert a percutaneous endoscopic gastrostomy (PEG) tube** — Feeding tube placement is itself a risk factor for aspiration, gastrostomy tubes can cause cellulitis, fasciitis and bacteremia, and there is no evidence that feeding tubes prolong survival in dementia with dysphagia.\n**D. Give preventive amoxicillin** — Giving antibiotics before an aspiration event does not protect the airway. Oral care, safer swallowing and review of sedating medications address modifiable risks.\n\nReference · Hazzard 8e, ch. 31, pp. 444, 446, 451, Table 31-5 · ch. 105, pp. 1690–1691.",
     "ref": "Hazzard 8e · p. 446,1690-1691 · Table 31-5",
     "images": [],
     "topic": 42,
@@ -241645,7 +241645,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give preventive amoxicillin** — Antibiotic prophylaxis is not among the preventive measures listed for pneumonia, which are vaccination, oral care, avoiding aspiration-promoting drugs and optimizing comorbidities and nutrition."
+          "body": ". Give preventive amoxicillin** — Giving antibiotics before an aspiration event does not protect the airway. Oral care, safer swallowing and review of sedating medications address modifiable risks."
         }
       ]
     ],
