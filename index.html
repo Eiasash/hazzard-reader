@@ -813,7 +813,7 @@ const manifestRequest=(window.HazzardEarlyFetch?.get('manifest.json')||fetch('ma
   if(!r.ok)throw Error('Chapter list unavailable');
   return r.json();
 }).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],loaded:true})).catch(()=>({chapters:[],order:[],loaded:false}));
-await HazzardStorage.readyOrTimeout;
+await HazzardStorage.ready;
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
@@ -6427,9 +6427,29 @@ $('#notebookBackupFile').onchange=async event=>{
     const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
     if(changes.length)schedulePointMigration();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
+    showKeptBackupItems(backup);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
 };
+// A backup can carry notes that could not be attached and practice changes that could not be saved
+// (pendingNotes, unsaved). Restore never applies them blindly; it shows their text so nothing is lost.
+function showKeptBackupItems(backup){
+  document.getElementById('backupKeptItems')?.remove();
+  const notes=Array.isArray(backup?.pendingNotes)?backup.pendingNotes.filter(n=>n&&typeof n.note==='string'&&n.note.trim()):[];
+  const unsaved=backup?.unsaved&&typeof backup.unsaved==='object'?backup.unsaved:null;
+  if(!notes.length&&!unsaved)return;
+  const box=document.createElement('details');box.id='backupKeptItems';box.open=true;box.className='backup-kept';
+  const sum=document.createElement('summary');sum.textContent=(notes.length?(notes.length===1?'1 note':notes.length+' notes')+' that could not be attached':'')+(notes.length&&unsaved?' and ':'')+(unsaved?'unsaved practice changes':'')+((notes.length>1||unsaved)?' are':' is')+' kept in this backup';
+  box.append(sum);
+  const intro=document.createElement('p');intro.textContent='They were not added to your notebook automatically. Copy what you need; the backup file keeps them.';box.append(intro);
+  for(const n of notes){
+    const ch=String(n.storageKey||'').replace(/^stage-a-highlights-v1:/,'');
+    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
+    p.append(label,document.createTextNode(n.note));box.append(p);
+  }
+  if(unsaved){const pre=document.createElement('pre');pre.textContent=JSON.stringify(unsaved,null,1).slice(0,4000);const p=document.createElement('p');p.textContent='Unsaved practice changes (as saved in the file):';box.append(p,pre);}
+  const host=document.getElementById('backupOverview');(host?.parentElement||document.body).append(box);
+}
 const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
 function hideDropHint(){if(backupPopovers)dropHint.hidePopover()}
 for(const type of ['dragenter','dragover'])addEventListener(type,event=>{
