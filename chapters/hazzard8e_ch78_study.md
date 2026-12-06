@@ -98,6 +98,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 
 **Carotid disease & aneurysm**
 - Carotid plaque can embolize and cause stroke; maximize antiplatelet, lipid and risk-factor management, including smoking cessation (p1212–1213).
+- Newer data add tight blood pressure control (**SBP below 120 mm Hg**) and optimized diabetes management to the medical treatment of carotid stenosis for stroke prevention (p1213). *Asked June 2023.*
 - A stenosis counts as symptomatic when focal neurologic symptoms (unilateral weakness, aphasia, amaurosis fugax, TIA or stroke) occur with obstruction of **50% or greater** in the corresponding carotid artery (p1212). *Asked June 2023.*
 - Low-grade carotid stenosis (**under 50%**) is generally managed medically in both symptomatic and asymptomatic patients (p1213). *Asked June 2023.*
 - Carotid intervention thresholds: symptomatic stenosis above **70%**, asymptomatic above **80%**, in centers with excellent outcomes and patients whose anticipated survival exceeds **5 years** (p1213). *Asked June 2023.*

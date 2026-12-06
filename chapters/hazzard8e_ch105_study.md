@@ -229,6 +229,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 - Hazzard calls pneumonia **hospital-acquired** when it begins more than **48 hours** into a hospital stay or in the **10–14 days** after discharge (<a href="?chapter=105#p1681">p1681</a>).
 
 - Current practice (not the book): ATS/IDSA (HAP/VAP guideline, 2016) defines HAP as pneumonia arising ≥48 hours after admission that was not incubating on admission; recent discharge alone does not meet that definition.
+- **Chronic dialysis within 30 days** is one criterion that can define health care–associated pneumonia (HCAP); others include hospitalization for 2 days or more in the preceding 90 days, nursing home residence, home infusion therapy and home wound care (<a href="?chapter=105#p1682">p1682</a>). *Asked May 2024.*
 
 - Up to **50%** of emergency department pneumonia patients may meet HCAP criteria, yet only **10% to 30%** of them carry resistant bacteria, so many authors prefer judging by individual risk factors and severity (<a href="?chapter=105#p1682">p1682</a>).
 
@@ -249,6 +250,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 **Severity and site of care**
 
 - CURB-65 gives **1 point** each for confusion, urea **above 44 mg/dL** (BUN above 20 mg/dL), respiratory rate **30/min or higher**, systolic pressure below 90 or diastolic 60 mm Hg or lower, and age **65 or older** (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
+- CURB-65 mortality by score: **0 or 1**, 0.7% to 2.1% (possible outpatient treatment); **2**, 9.2% (consider hospital treatment); **3**, 15% (hospital admission); **4 to 5**, **above 40%** (admission, consider intensive care) (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
 
 - Hospital admission criteria are **PSI class III or higher** or **CURB-65 score of 2 or higher** (<a href="?chapter=105#p1686">pp1686</a>–<a href="?chapter=105#p1687">1687</a>); most inpatients stabilize by day **3 to 4**, or up to **7 days** in frail older adults (<a href="?chapter=105#p1687">p1687</a>).
 

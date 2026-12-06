@@ -191,6 +191,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 - Delirium develops over **hours to days**, whereas dementia develops insidiously over **weeks to months** (<a href="?chapter=58#p883">p883</a>, <a href="?chapter=58#book-table-58-4">Table 58-4</a>).
 
 - The **CAM** algorithm needs acute onset and fluctuating course **plus** inattention, **plus either** disorganized thinking **or** altered level of consciousness; sensitivity is **94% to 100%** and specificity **90% to 95%** (<a href="?chapter=58#p880">p880</a>). *Asked September 2024, May 2024, December 2021, 2020.*
+- The acute evaluation of suspected or confirmed delirium has **three tasks that occur simultaneously**: establishing the diagnosis, determining the potential cause(s) and ruling out life-threatening contributors, and managing symptoms while assuring patient safety; delirium is a **clinical diagnosis** (<a href="?chapter=58#p884">p884</a>–<a href="?chapter=58#p885">p885</a>). *Asked June 2026.*
 
 - The 4AT scores from **0 to 12**, and a score of **4 or higher** suggests possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
 
@@ -223,6 +224,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 - Start haloperidol at **0.25 mg** and repeat every **30 minutes** after rechecking vital signs, with a total loading dose of **no more than 2.5 mg** in most antipsychotic-naïve older patients (<a href="?chapter=58#p889">p889</a>).
 
 - Haloperidol cautions: extrapyramidal symptoms and acute dystonias; intravenous use only in monitored settings (torsades de pointes, sudden death) (<a href="?chapter=58#p889">p889</a>); other side effects are **sedation, orthostatic hypotension and seizure** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
+- The antipsychotic **clozapine** has serious **neutropenia** as a potential adverse effect (<a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
 
 - Official warnings link **haloperidol and atypical antipsychotics** to **increased mortality** in patients with dementia; antipsychotics should be avoided in Parkinson disease and Lewy body dementia (<a href="?chapter=58#p889">p889</a>). *Asked December 2021.*
 
@@ -235,6 +237,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 - A diagnosis of delirium alone does not settle capacity: when a decision can safely wait, return at the patient's **best (lucid) time** and assess understanding, appreciation and ability to express a preference (<a href="?chapter=58#p889">p889</a>). *Asked June 2022.*
 
 - When sedation is indicated as additional therapy for severe agitated delirium at the end of life, the recommended starting dose of lorazepam is **0.5 to 1.0 mg** orally, intravenously, or subcutaneously (<a href="?chapter=58#p890">p890</a>).
+- For sedation in severe agitated delirium at the end of life, the book recommends an agent that is **short acting and easily titrated to effect**, naming lorazepam as its agent of choice (<a href="?chapter=58#p890">p890</a>). *Asked June 2025.*
 
 - Current practice (not the book): in a randomized palliative-care trial of mild-to-moderate delirium, supportive care plus placebo gave better symptom scores than adding oral haloperidol or risperidone; both increased extrapyramidal effects, and survival was worse with haloperidol (HR 1.73) (Agar et al., 2017).
 
