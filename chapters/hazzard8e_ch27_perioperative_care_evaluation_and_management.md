@@ -263,7 +263,7 @@ Scarborough JE, Bennett KM, Englum BR, Pappas TN, Lagoo-Deenadayalan SA. The imp
 
 <a id="p382"></a>**[p. 382]**
 
-## Related examination teaching
+## Related examination teaching — not from Hazzard
 
 <span id="ch27-rcri" data-reader-metadata="exam"></span>**Revised Cardiac Risk Index.** A preoperative creatinine above 2.0 mg/dL counts as one risk factor in the original index. The five others are ischemic heart disease, heart failure, cerebrovascular disease, preoperative insulin treatment and high-risk surgery. The index informs the estimate of major cardiac complications after noncardiac surgery. [Lee et al., Circulation 1999, pp. 1043–1049](https://pubmed.ncbi.nlm.nih.gov/10477528/)
 

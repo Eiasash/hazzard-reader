@@ -304,6 +304,6 @@ UTI is the most common infection occurring in older populations. The management 
 
 - Thompson ND, Stone ND, Brown CJ, et al. Antimicrobial use in a cohort of us nursing homes, 2017. JAMA. 2021;325(13):1286–1295.
 
-- Toolkit 1. Start an Antimicrobial Stewardship Program. Agency for Healthcare Research and Quality. Available at: [https://www.ahrq.gov/nhguide/toolkits/implement-monitor-sustain-program/toolkit1-start-program.html](<https://www.ahrq.gov/nhguide/toolkits/implement-monitor-sustain-program/toolkit1-start-program.html>). Accessed August 29, 2021.
+- Toolkit 1. Start an Antimicrobial Stewardship Program. Agency for Healthcare Research and Quality. Available at: [https://www.ahrq.gov/nhguide/toolkits/implement-monitor-sustain-program/toolkit1-start-program.html](https://www.ahrq.gov/nhguide/toolkits/implement-monitor-sustain-program/toolkit1-start-program.html). Accessed August 29, 2021.
 
 - van Buul LW, Vreeken HL, Bradley SF, et al. The development of a decision tool for the empiric treatment of suspected urinary tract infection in frail older adults: a Delphi consensus procedure. J Am Med Dir Assoc. 2018;19(9):757–764.

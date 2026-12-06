@@ -298,7 +298,7 @@ Although the principle of justice outweighs the principle of autonomy under cond
 - Wax JW, An AW, Kosier N, Quill TE. Voluntary stopping eating and drinking. *J Am Geriatr Soc*. 2018;66(3):441–445.
 - Wright JL, Jaggard PM, Holahan T. Stopping eating and drinking by advance directives (SED by AD) in assisted living and nursing homes. *J Am Med Dir Assoc*. 2019;20(11):1362–1366.
 
-## Israeli context — החוק והספרות המקצועית בישראל
+## Israeli context — החוק והספרות המקצועית בישראל — not from Hazzard
 
 <span id="ch72-il-authority" data-practice-ids="mcq-77439aa8a979ace4bbc4db8e" data-reader-metadata="exam"></span>**מי קובע את מעמד החולה באשפוז?** מנהל המחלקה או היחידה האחראית לטיפול, או רופא מומחה שמינה לכך מנהל המוסד, המחלקה או היחידה, רשאי לקבוע שמדובר בחולה הנוטה למות. נדרשים מחלה חשוכת מרפא ותוחלת חיים שאינה עולה על שישה חודשים גם עם טיפול. הקביעה נעשית לאחר התייעצות עם המומחים המטפלים וככל האפשר עם הרופא האישי. [חוק החולה הנוטה למות, סעיפים 3 ו־8(א),(ג)](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
 

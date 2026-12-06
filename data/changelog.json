@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v443",
+      "date": "2026-12-06",
+      "changes": [
+        "Summary pages of the 17 lightly built chapters (10, 16, 23, 31, 34, 36, 38, 50, 62, 64, 66, 70, 84, 86, 91, 93, 103) rechecked sentence by sentence against the cited book pages: 41 sentences reworded in place (dropped qualifiers restored, claims the book does not make corrected or labelled, wrong page cites fixed)",
+        "Test yourself (10 book questions each, answer and page under a tap) added to chapters 3, 7, 17, 22, 26, 30, 31, 38, 48, 72, 74, 78, 79, 80, 89, 94 and 100",
+        "Book text: ch79 Key Clinical Points 5-8 now sit under p1220 where the book prints them; ch19 Table 19-1 [sic] note (item 1 printed again as item 2); ch73 [sic] notes on Figures 73-4 and 73-8 confirmed on the printed pages and kept; the site-added sections at the end of chapters 7, 15, 17, 26, 27, 48, 53, 67 and 72 now say not from Hazzard; ch106 AHRQ reference link fixed",
+        "Seven duplicate table and figure crops removed (ch22, 73, 85, 106, 107): the Summary pages now show the same crop as the Book text"
+      ]
+    },
+    {
       "version": "v442",
       "date": "2026-12-06",
       "changes": [

@@ -197,3 +197,10 @@ body .mcq-explanation .mcq-option-explanation.wrong{border-inline-start-color:co
 body .mcq-explanation .mcq-option-lead{margin-bottom:.2em;font-weight:700}
 body .mcq-explanation .mcq-option-lead>.mcq-explanation-icon{width:1.25em;font-size:1.1em;line-height:1}
 body .mcq-explanation .mcq-option-rationale{color:var(--ink)}
+
+/* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
+#copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
+#copy details.study-self-check>summary{font-weight:620;padding-block:6px}
+#copy details.study-self-check[open]{padding-block-end:10px}
+#copy details.study-self-check[open]>summary{margin-block-end:4px}
+#copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
