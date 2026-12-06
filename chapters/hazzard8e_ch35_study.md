@@ -6,19 +6,25 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 
 **Ask without assumptions**
 - Sexuality can remain important with age, illness or absence of a partner; use a biopsychosocial approach that includes partner health and context (p503-504).
+- In the US NSHAP survey about **85%** of women aged 57–64 were partnered, against about **40%** by age 85, when fewer than **20%** of all women were sexually active (p507).
+- At age 55, sexually active life expectancy is about **16 years** for women with a partner; among sexually active women, good health was associated with a gain of 3 to 6 years (p507).
 - Invite discussion privately and nonjudgmentally; ask about partners, pleasure, concerns and the effect of illness or treatment (p516-517).
 - A sexual problem is not automatically a disorder: distress, personal goals and relationship context matter (p508, p516).
+- Approximately **half** of sexually active older women reported one bothersome sexual problem, and almost one-third reported two (p508).
 - Respect sexual and gender diversity, privacy and consensual relationships in long-term care; cognitive impairment does not itself erase sexuality (p505-507).
 - Assess STI (sexually transmitted infection) exposure and prevention needs, and ask sensitively about trauma, coercion and partner violence (p509-510).
+- In the United States, women aged 65 and older account for about **20%** of cervical cancer cases but **more than a third** of cervical cancer deaths (p509).
 
 **Evaluate the concern**
 - Separate desire and arousal, orgasm, and genitopelvic pain or penetration concerns, and determine whether the pattern is lifelong or acquired and situational or generalized (p516–520, p523).
 - Review physical and mental health, medicines, surgery, cancer treatment and relationship factors (p515, p518, p521).
+- After uncomplicated acute myocardial infarction, US and European guidelines state that sexual activity can resume **within a week**; physician counselling about resuming sex is the single most important predictor that a woman does so (p515).
 - Menopausal tissue changes can contribute to dryness and pain; examination can also educate the patient about anatomy and findings (p513, p521-522).
 - PLISSIT (Permission, Limited Information, Specific Suggestions, Intensive Therapy) progresses from permission and limited information to specific suggestions and intensive therapy when needed (p518).
 
 **Tailor treatment**
 - Lubricants reduce friction; moisturizers, treatment of underlying disease, pelvic therapy and graded dilation may help selected women (p522-523).
+- A vaginal moisturizer is used routinely, typically **two to three times per week**, for ongoing dryness; a lubricant is used at the time of activity (p522).
 - Psychotherapy, couples or sex therapy, and adapted sexual-skills education can address relevant concerns (p522–523).
 - The book lists conjugated estrogen, ospemifene and intravaginal prasterone for postmenopausal sexual symptoms; treatment must match the specific problem (p523).
 
@@ -33,6 +39,7 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 
 - Genitourinary syndrome of menopause can involve burning, itching and painful penetration together with urgency, dysuria or recurrent urinary infections. Reduced lubrication, higher vaginal pH and fewer lactobacilli accompany menopausal tissue change. Consider irritant dermatitis, infection, a vulvar dermatosis and dysplasia or cancer when findings suggest another cause (p513; Ch 36, pp531–534).
 - Ask whether symptoms occur with every partner and type of stimulation and whether function was previously satisfactory. The interest/arousal criteria reproduced in the book include clinically significant personal distress and a minimum duration of approximately **6 months**. An encounter frequency or a partner's concern alone cannot establish the diagnosis (p519).
+- Female sexual interest/arousal disorder requires at least **three** of the listed manifestations, such as reduced interest, thoughts, initiation or receptivity, pleasure, response to cues or sensations (p519).
 - Explore pain with permission. A cotton swab may help localize vulvar tenderness, although its specificity has been questioned. Examination can help the patient understand her anatomy; graded dilators can illustrate capacity and help selected patients regain comfort (p521–523).
 - If condoms are used, discuss lubrication and technique together. The chapter recommends water- or silicone-based products for this purpose and notes that oil can reduce condom effectiveness. Water-based products can dry quickly and may need to be reapplied (p509).
 

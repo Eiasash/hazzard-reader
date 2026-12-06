@@ -12,19 +12,26 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 
 **Translate each element into care**
 - What Matters: elicit and document specific health-outcome goals and care preferences, including end-of-life care, and use them consistently across providers (p172-173).
+- In the priorities-aligned care trial, patients were more likely to have unnecessary medicines stopped and had fewer tests, referrals and procedures; treatment burden fell **5 points** by **6 months** (p173).
 - For “What Matters” conversations, ask about preferred language and form of address, literacy, cultural beliefs and the desired role of family (Table 12-1, p174). The book lists hearing examinations separately among measures to maintain mobility (p176).
 - Medication: prescribe when needed, review affordability and understanding, and avoid interference with mentation, mobility or patient priorities (p174-175).
+- In **2015**, an estimated **29%** of Medicare beneficiaries filled a prescription for at least one drug on the 2015 AGS Beers Criteria list of drugs to avoid in older adults (p174).
 - Primary care physicians report limited time, poor awareness of medication harms, and concern about withdrawal or patient criticism as barriers to deprescribing. Review medicines with the team and involve the patient and caregiver (p174).
+- Approximately **20%** of older adults take **10 or more** drugs; eliminating medication overload can improve the outcomes of care (p175).
 - Computerized support and STOPP (Screening Tool of Older Person’s potentially inappropriate Prescriptions)/START (Screening Tool of Alert doctors to the Right Treatment) can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
 
 > Current practice (not the book): Version 3 contains 133 STOPP criteria for potentially inappropriate treatment and 57 START criteria for possible omissions, including new START sections for coagulation and renal disease. Apply them to indication, prognosis, function and patient preference. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/).
 - Mentation: prevent, identify and manage delirium, dementia and depression. Dementia is not normal aging (p175).
 - Person-centered dementia care recognizes the individual, accepts the person's reality, supports meaningful engagement and relationships, and reassesses care (p175).
+- The chapter estimates the prevalence of depression at **10%–30%** (p176).
+- Depression screening is recommended **annually** or when symptoms arise; evidence supports the PHQ-2, PHQ-9, GDS or GDS short form (p176).
 - Mobility: enable safe daily movement, strength and balance; address chronic-disease effects and use tailored physical-activity support (p176).
+- **Benzodiazepines** correlate with an increased risk of falls in older adults and should be avoided (p176).
 
 **Measure what changes**
 - Integrate the framework into routine workflows and communicate across settings; use patient goals and functional outcomes to guide improvement (p172-177).
 - The book's implementation examples report reduced utilization and cost in some systems; these are local results, not guaranteed effects everywhere (p176-177).
+- Hartford Hospital data: stays with delirium averaged **12 days** versus 4 days without; **30%** versus 70% were discharged home; mortality was **10%** versus less than 1% (p177).
 - Structured preventive primary care visits can provide an opportunity to review the framework and engage families in a coordinated plan (p177).
 
 ### From a stated priority to a care plan

@@ -9,12 +9,19 @@ Study summary of Chapter 84; the book and the full chapter are the reference.
 - Age alone does not preclude endoscopy. Use careful preparation and small incremental sedation doses with cardiopulmonary monitoring (p1302).
 - Polyethylene-glycol bowel preparation is well tolerated; avoid sodium-phosphate preparations in older adults because of fluid shifts, electrolyte disturbance and phosphate nephropathy (p1302).
 
+**Diverticular disease**
+
+- Mild diverticulitis in a clinically stable, immunocompetent patient who can drink: observation with selective antibiotic use; most improve within **48–72 hours** (p1303).
+- Diverticulitis: surgery is recommended after failure to respond to medical therapy within **72 hours**, and for refractory abscess, obstruction or bladder involvement (p1303).
+
 **Diarrhea & drugs**
 - *Clostridium difficile* (*C. difficile*) assays require clinical context: polymerase chain reaction (PCR) can be positive in asymptomatic carriers. Withdraw the precipitating antibiotic if feasible (p1304–1305).
 - Initial mild–moderate C. difficile disease: oral vancomycin **125 mg four times daily** or fidaxomicin **200 mg twice daily**, each for **10 days** (p1305).
 - Intravenous vancomycin does not adequately reach the colonic lumen and is ineffective for C. difficile colitis (p1305).
+- Very ill patients with C. difficile colitis: the book gives oral vancomycin **500 mg four times daily** together with IV metronidazole **500 mg every 8 hours** (p1305).
 - Microscopic colitis may present with a normal colonoscopy, so clinicians should exclude infection and obtain mucosal biopsies. Oral budesonide **9 mg daily** induces remission, whereas prednisone carries more systemic adverse effects in older adults (p1306).
 - New IBD (inflammatory bowel disease) can occur late in life. Exclude infectious, ischemic, malignant and diverticular mimics before labeling ulcerative colitis (pp1306, 1308). In long-standing colonic IBD (ulcerative colitis or Crohn colitis), the book advises surveillance colonoscopy with biopsies **every 1–3 years**, beginning **8–10 years after disease onset** (p1309).
+- Anti-TNF agents (infliximab, adalimumab) are contraindicated in **class III and IV heart failure** (p1307).
 
 > Current practice (not the book): In colonic IBD with primary sclerosing cholangitis (PSC), begin dysplasia surveillance at PSC diagnosis and generally repeat annually. For other patients with colonic involvement, timing and intervals depend on disease duration, inflammatory burden, prior dysplasia and other risk factors. [American Gastroenterological Association (AGA) endoscopic surveillance update, 2021](https://pubmed.ncbi.nlm.nih.gov/34416977/).
 
@@ -22,7 +29,9 @@ Study summary of Chapter 84; the book and the full chapter are the reference.
 - Sudden small-bowel ischemia can be catastrophic; chronic disease may cause postprandial pain, food avoidance and weight loss (p1309).
 - Colonic ischemia more often produces mild crampy pain and limited rectal bleeding. Severe pain may indicate transmural necrosis (p1310).
 - Suspected colonic ischemia warrants computed tomography (CT)-based assessment and close monitoring, together with hemodynamic stabilization, optimization of cardiac function, and bowel rest. Systemic antibiotics are used for moderate or severe cases (p1310).
+- In colonic ischemia, systemic **glucocorticoids** are of no proven benefit and raise the risk of perforation (p1310).
 - Acute colonic pseudo-obstruction often follows severe illness, abdominal surgery, or orthopedic surgery of the hip, pelvis or knee; distinguish it from mechanical obstruction. Cecal diameter at least **12 cm** marks megacolon and increased concern for perforation (p1310). Correct reversible contributors, including electrolyte disturbances (p1311).
+- In pseudo-obstruction after a hip operation (distention, constipation, reduced bowel sounds), look for **hypokalemia**: a reversible electrolyte imbalance that can impair motility and is a treatment target (p1310–1311; Chapter 87, p1361). *Asked June 2023.*
 
 ### Long-standing colitis and postoperative abdominal distention
 
@@ -30,7 +39,9 @@ Study summary of Chapter 84; the book and the full chapter are the reference.
 - No specific age recommendations are available for discontinuing IBD cancer surveillance; discontinuing routine colorectal cancer surveillance is generally recommended when life expectancy falls below 10 years (p1309).
 - Marked distention after hip or pelvic surgery, sometimes with surprisingly little pain, can reflect acute colonic pseudo-obstruction (Ogilvie syndrome). Exclude a mechanical cause. Radiography may show dilation of the entire colon or mainly the right colon. The cecum's large radius makes it particularly vulnerable to ischemia and perforation as pressure rises (p1310).
 - Check electrolytes, including potassium, volume status and oxygenation, and review drugs that impair motility. Provide bowel rest and intravenous (IV) hydration. If dilation persists after supportive measures, the book describes monitored neostigmine or, in selected refractory cases, endoscopic decompression. Mechanical obstruction precludes neostigmine. Bradycardia and recent infarction are among the relative contraindications (p1310–1311).
+- Neostigmine dose when supportive measures fail in acute colonic pseudo-obstruction: **1–2 mg IV or subcutaneously** in a monitored setting; a repeat dose is possible after an incomplete response (p1311).
 - Brisk painless hematochezia suggests diverticular bleeding or vascular ectasia. Diverticula commonly occur on the left, yet diverticular bleeding often originates from the right colon. Stabilize hemodynamically significant bleeding first. In contrast, colonic ischemia often causes cramping with bleeding, and severe pain or peritoneal signs raise concern for more extensive injury (p1303, p1310–1311, p1313).
+- A tagged red-cell scan detects lower GI bleeding at rates above **0.1 mL/min**, whereas conventional angiography needs **0.5 mL/min** (p1313).
 
 > Current practice (not the book): For an initial nonfulminant C. difficile infection, the focused guideline conditionally favors fidaxomicin when available. Oral vancomycin remains an acceptable alternative. [SHEA (Society for Healthcare Epidemiology of America)/IDSA (Infectious Diseases Society of America) focused update, 2021](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/).
 

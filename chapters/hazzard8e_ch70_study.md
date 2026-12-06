@@ -16,10 +16,12 @@ Study summary of Chapter 70; the book and the full chapter are the reference.
 
 **Across settings**
 - Inpatient teams provide symptom expertise, prognostic support, family communication and links to community services (p1080). For a patient with a life-threatening or life-limiting condition, Figure 70-3 lists **more than one admission for the same reason in the last several months**, a complex home environment or transition across care settings, and failure to thrive as day-1 triggers. On subsequent days, it lists **intensive care unit (ICU) length of stay over 7 days**, clarification of goals of care or resuscitation preference, and assistance with prognostication. Difficult-to-control physical or psychological symptoms and a “No” to “Would you be surprised if the patient passed away in 12 months?” apply at either stage (p1082).
+- In Figure 70-3, the failure-to-thrive trigger means **functional decline, anorexia or weight loss** (p1082).
 - Outpatient clinics permit earlier relationships and follow-up after inpatient consultation; access still depends on mobility and available assistance (p1083).
 - Home-based care can reach seriously ill patients who do not qualify for hospice. Completely homebound patients have approximately **40%** mortality over **2 years** in cited data (p1084).
 - An ideal home model integrates primary and palliative care, respite, spiritual support and **24/7** clinician access for crises (p1084).
 - Long-term-care barriers include prognostic uncertainty in noncancer illness, frequent transitions, staff turnover and payment structures (p1085).
+- In long-term care, palliative consultation further upstream was linked in one study to an **almost 50% reduction** in burdensome transitions, such as an emergency visit within 30 days of death or hospice admission within 3 days of death (p1085).
 
 ### Applying the inpatient consultation figure
 
@@ -35,6 +37,8 @@ Home visits can reveal whether medicines, equipment and caregiver help are actua
 
 **Hospice & care-continuity pitfalls**
 - Hospice is a holistic philosophy addressing medical, emotional, spiritual and family needs in life-limiting illness (p1085).
+- The Medicare hospice benefit requires a life expectancy of **6 months or less**; treating palliative care and hospice as equivalent is a common misconception that delays hospice referral (p1085).
+- Late referral shows in the numbers: median hospice length of service is **18 days**; over half of patients are enrolled for 30 days or less, and 28% of those die in the first 7 days (p1085).
 - Most older adults' late-life care occurs in the community, while specialist palliative access remains concentrated in hospitals and hospice (p1077, p1079).
 - A hospital consultation alone does not create longitudinal care; transitions need shared goals, follow-up and continued caregiver support (p1078–1079, p1086).
 - Uncertain prognosis and ongoing restorative treatment do not erase palliative needs; the chapter advocates integrating care earlier across the trajectory (p1084–1086).

@@ -7,13 +7,18 @@ Study summary of Chapter 103; the book and the full chapter are the reference.
 **Definition & assessment**
 - Fibromyalgia is a widespread pain syndrome involving central sensitization; myofascial pain is commonly regional and associated with active trigger points in taut muscle bands (p1644, p1654).
 - They can coexist. Myofascial pain may cause burning or paresthesias and mimic radiculopathy (p1643).
+- Under the original criteria, women are **four to seven times** as likely as men to have fibromyalgia, and prevalence is greatest at 60 to 79 years of age (p1644).
 - Investigate other causes of widespread pain with history, examination and medication review; a positive fibromyalgia screen is not sufficient for diagnosis (p1643–1644).
+- On the self-report fibromyalgia survey (Figure 103-1), a score of **13 or more** is 96.6% sensitive and 91.8% specific (p1643).
 - Examine for synovial and extrasynovial findings suggesting rheumatic disease rather than attributing all pain to fibromyalgia (p1646).
+- Toxic myopathy is a well-documented, dose-related adverse effect of statins and of high-dose corticosteroids, meaning **30 mg** of prednisone equivalents per day (p1646).
 
 **Management**
 - The chapter identifies no single first-line fibromyalgia treatment: begin with education and combine individualized pharmacologic and nonpharmacologic approaches (p1647).
 - Aerobic exercise is a key fibromyalgia intervention; interdisciplinary education, cognitive behavioral therapy and exercise may benefit both syndromes (p1664).
+- A systematic review of regular aerobic exercise (**20 minutes daily, 2–3 times a week**) showed improved pain, function, aerobic capacity and well-being in fibromyalgia (p1649).
 - For myofascial pain, stretching, local modalities and addressing perpetuating factors are first-line approaches; medication alone usually does not improve function (p1664).
+- In the myofascial pain treatment algorithm, each decision point asks for **at least 30%** less pain together with significantly improved function (p1663).
 
 **Drugs & cautions**
 - The authors say practitioners may favor serotonin-norepinephrine reuptake inhibitors (SNRIs) over tricyclic antidepressants (TCAs) for fibromyalgia because SNRIs have fewer adverse effects. For duloxetine, the authors start **20 mg daily**, titrating slowly to **60 mg** over at least several weeks; monitor blood pressure and orthostatic symptoms (p1647, p1649).
@@ -21,11 +26,13 @@ Study summary of Chapter 103; the book and the full chapter are the reference.
 - Pregabalin: studies used **300–450 mg/day** (p1649). Table 103-6 lists **150–300 mg/day** with a maximum of **450 mg/day** (p1653); sedation and dizziness may contribute to falls. Start low at bedtime and titrate slowly in older adults (p1649).
 - Gabapentin: the authors report clinical benefit at **100–600 mg/day** despite inconclusive fibromyalgia evidence; sedation and dizziness also limit use (p1649).
 - Milnacipran has approved fibromyalgia efficacy, but these authors do not prescribe it in older adults because of insufficient age-specific data (pp1647, 1649).
+- Except for **tramadol**, which was effective in three randomized controlled trials, there are no data supporting analgesics for fibromyalgia (p1649).
 
 ### Sorting widespread pain, sleep disturbance and focal muscle pain
 
 - Ask what else accompanies widespread pain. Fatigue, waking unrefreshed and cognitive complaints help characterize fibromyalgia. Review changes in drugs, sleep, mood and activity, and examine for synovitis, weakness or other findings that need a different workup. Rheumatic disease and fibromyalgia can coexist (p1643–1646).
 - Figures 103-1 and 103-2 print the 2010/2011 screening rule as a widespread pain index (WPI) **at least 7** with a symptom-severity score (SSS) **at least 5**, or an index of **3–6** with a severity score **at least 9**, with symptoms at a similar level for **at least 3 months** (p1645, p1652). Table 103-1 lists **WPI 4 to 6** with an **SSS of 9 or higher** for both the 2011 modified criteria and the 2016 revision; the 2016 revision also requires generalized pain in **at least 4 of 5** body regions and explicitly permits fibromyalgia regardless of other diagnoses. Neither survey substitutes for the clinical assessment (p1643–1646, p1652).
+- The 2019 AAPT screen requires pain in **6 of 9** body regions plus moderate fatigue and/or sleep disturbance (p1644).
 - Table 103-4 describes shorter total sleep, frequent waking, alpha activity intruding into slow-wave sleep and deficient REM (rapid eye movement) sleep. The patient may describe exhaustion despite a long time in bed. Ask about apnea, restless legs and periodic limb movements and pursue sleep testing when indicated (p1649).
 - Distinguish the authors' initial drug choice from the overall treatment plan. Severe widespread pain may justify a trial of duloxetine alongside activity and education. The narrative starts at **20 mg/day** and increases gradually to **60 mg/day**. This starting dose for older patients differs from the **30–60 mg/day** range in the medication table. Review orthostatic symptoms and tolerability before increasing (p1649, p1653).
 - Palpate for a taut band and ask whether pressure reproduces the patient's usual pain, locally or at a referred site. A brief local twitch may be elicited. Look for biomechanical factors such as restricted hip motion or leg-length discrepancy that can perpetuate symptoms after temporary relief of a trigger point (p1654, p1656–1658).

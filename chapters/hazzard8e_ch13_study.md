@@ -6,14 +6,19 @@ Study summary of Chapter 13; the book and the full chapter are the reference.
 
 **Why geriatrics looks different across countries**
 - Population aging is worldwide; in many less-developed countries it is occurring faster and within larger populations, demanding substantial social and health-system adjustment (p179).
+- Worldwide, the number of older persons has **tripled** over the past 50 years and is expected to more than triple again over the next 50 (p179).
 - Longer survival brings multimorbidity, functional deficits, cognitive problems and geriatric syndromes. A disease-by-disease, acute-hospital model does not adequately capture this complexity (p179-180).
 - Geriatric medicine grew from recognizing potentially reversible diagnoses and disability, using careful assessment and rehabilitation; its approach extends beyond institutions (p180).
 - Funding, professional leadership, resources and perceived need shape whether geriatrics is recognized and where it is available (p180).
 
 **Read the international survey carefully**
 - The chapter surveys **63 countries** through national leaders; estimates may be inexact because definitions and health systems differ (p181).
+- Survey respondents were **42** high-income, **17** upper-middle-income and **4** lower-middle-income countries; no low-income country responded (p181).
 - Nearly **90%** reported formal training programs, but prerequisites, training length and certification differ substantially (p181).
+- Many countries give **1 to 4 years** of advanced geriatrics training after an internal medicine or family medicine residency, or combined internal medicine and geriatrics training lasting **4 to 5 years** after medical school (p181).
+- The survey table lists Israel with **2 years** of training after internal or family medicine (or a combined route), a standardized exam, 20 programs, 50 trainees per year and **over 100 geriatricians per 100,000** aged 65 or older (p184).
 - Specialist definitions and population denominators vary; a proposed workforce target based on consultative care cannot be directly applied to every service model (p181, p186).
+- The Royal College of Physicians figure cited is **2 geriatricians per 100,000 people aged 75 or older**, for a consultative model; Table 13-1 instead counts geriatricians per 100,000 aged 65 or older (p181).
 - Some countries also certify geriatric specialization for nurses, therapists and social workers; training the wider team matters (p181).
 
 **Care settings and system support**
@@ -21,6 +26,8 @@ Study summary of Chapter 13; the book and the full chapter are the reference.
 - Hospital practice is most common, often concentrated in larger hospitals, cities and academic centers. General practitioners often provide medical care in long-term care (p186).
 - Standardized assessment, including interRAI, can compare populations, service use, outcomes and quality across settings and countries (p181).
 - Payment, eligibility assessments, policy mandates and national initiatives influence service development; the chapter gives country-specific examples rather than one transferable formula (p186-189).
+- In Israel, geriatricians can be paid by the Social Security System to assess people aged **90 or older** with functional impairment for eligibility for home services (p186).
+- The United Kingdom requires specialist geriatricians to take part in the care of all hip fracture patients; in Germany geriatricians are obligatory providers for hip fracture patients aged **70 or older** (p189).
 - Workforce shortages remain widespread despite efforts to expand training, service availability and interdisciplinary geriatric care (p181, p189).
 
 ### Comparing systems without losing the denominator

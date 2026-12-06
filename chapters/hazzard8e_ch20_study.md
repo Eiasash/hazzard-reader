@@ -6,6 +6,7 @@ Study summary of Chapter 20; the book and the full chapter are the reference.
 
 **What social workers contribute**
 - Social workers assess social problems, support coping, mediate conflict and obtain resources for patients and families; geriatric expertise is not universal among social workers (p277).
+- Care from gerontologically trained professionals, including social workers, can cut the cost of care by **10%** each year across hospitals, nursing homes and patients' homes, and can improve psychosocial outcomes and reduce mortality (p277).
 - Direct work includes counseling, therapy, education and groups. Support groups can help caregivers understand illness and cope with its effects (p277-278).
 - Linkage work connects patients with services and addresses lack of information, access barriers, stigma and fears about accepting help (p278, p282).
 - Case management assesses needs, coordinates delivery and reassesses whether services remain useful as circumstances change (p278-279).
@@ -16,13 +17,18 @@ Study summary of Chapter 20; the book and the full chapter are the reference.
 - Social work in nursing homes and assisted living involves psychosocial assessment, adjustment support, resident advocacy and work with families and staff; assisted living does not require a staff social worker, and roles vary more than in skilled nursing facilities (p280).
 - In acute care, social workers screen for risk, counsel patients and families, and help plan discharge (p280-281).
 - Hospice and palliative social work addresses loss, family communication, psychosocial and spiritual needs, transitions, and bereavement (p281).
+- In the hospice table, **80%** of patients endorse wishing to die at home (p281).
 
 **Vulnerability and assessment**
 - Explore culture and within-group differences rather than assuming shared needs. Poverty, immigration and language barriers, discrimination, and sexual or gender identity can affect access and trust (p281–283).
 - In the United States, more than **50%** of people living with HIV are **50 or older**; late testing may leave newly diagnosed older adults facing more immediate challenges (p283).
 - Abuse may require repeated contacts to detect. Reporting duties and procedures vary locally; assess risk and work with protective services when indicated (p283-284).
+- All states have mandatory or voluntary elder-abuse reporting laws, yet accepting help remains **voluntary** for an older adult who has capacity (p284).
 - Cognitive assessment includes function, living conditions, family dynamics, resources, and legal and advance-planning needs, paired with stage-appropriate dementia support (p284).
 - Mental illness and substance misuse can impair independence. Do not automatically attribute symptoms to age, dementia or depression; consider isolation, pain and losses (p285).
+- CDC reports estimate that nearly **20%** of people 55 years or older have a mental health problem, most often anxiety or depression (p285).
+- Depression: general prevalence is **5%**, but it can be as high as **44%** among some homebound and socially isolated older adults (p284).
+- Older **White men** have the highest suicide rate of any age group (p285).
 
 ### From identifying a need to getting help that lasts
 

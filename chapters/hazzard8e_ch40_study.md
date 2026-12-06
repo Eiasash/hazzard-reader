@@ -12,7 +12,9 @@ Study summary of Chapter 40; the book and the full chapter are the reference.
 
 **Evidence and trial design**
 - Rapamycin, metformin and senolytics are investigational geroscience approaches; much efficacy evidence remains preclinical (p597-599).
+- In the NIA Interventions Testing Program, which uses genetically heterogeneous mice, **7 of 26 drugs** tested to date extended lifespan significantly; rapamycin, aspirin and glycine are among those named (p598).
 - Dasatinib plus quercetin has early human pilot evidence in specific conditions; this does not establish routine treatment for aging (p599).
+- Restricting the food intake of laboratory rodents, without malnutrition, extended lifespan by up to **40%** (first observed in the 1930s); despite important genetic and environmental variables, this basic effect has been replicated in many species, including non-human primates (p594).
 - The Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) trial studied **25% calorie restriction** in nonobese adults, reporting improvements in disease-risk measures and aging biomarkers (p599).
 - Healthspan trials target gradual accumulation of disease and disability; resilience trials target recovery after stressors such as surgery or myocardial infarction (p599-600).
 - Measure clinically meaningful function, independence, disease accumulation and survival; biomarkers may be secondary or tertiary outcomes (p600).
@@ -21,6 +23,7 @@ Study summary of Chapter 40; the book and the full chapter are the reference.
 **Biomarkers and counseling**
 - No single clinical-trial endpoint or aging biomarker is universally accepted; a marker should relate to outcomes and respond meaningfully to intervention (p601-602).
 - Multisystem indices and biomarker panels may be more informative than a single pathway; telomere measures have substantial variability (p602).
+- Each one-point rise in a **five-biomarker** blood index in the Cardiovascular Health Study carried a mortality hazard ratio of 1.30 (95% CI 1.25–1.34); the index weakened the age–mortality link by 25% (p602).
 - DNA-methylation clocks estimate aging-related patterns; evidence that interventions change them remains an evolving research area (p602).
 - Unregulated clinics are not controlled trials. Most investigational therapies fail, and older adults may be especially vulnerable to harms (p602-603).
 - Some age-related changes may be adaptive or consequences of aging rather than causes. Clinical geroscience needs combined biological, geriatric and trial expertise (p603).

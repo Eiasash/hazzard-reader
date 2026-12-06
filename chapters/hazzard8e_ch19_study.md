@@ -7,16 +7,27 @@ Study summary of Chapter 19; the book and the full chapter are the reference.
 **Value and risk**
 - Value means patient health outcomes relative to costs. Quality targets alone may miss patient preferences or sustainability (p263).
 - Choosing Wisely identifies services that offer little benefit, may harm patients, incur unnecessary costs or waste resources. The AGS (American Geriatrics Society) lists 10 treatments to avoid. These lists are one component of a broader effort to reduce low-value care (p264, Table 19-1).
+- Table 19-1 examples: in advanced dementia, **assisted oral feeding** in place of percutaneous feeding tubes; in anorexia or cachexia, avoid prescription appetite stimulants or high-calorie supplements and instead optimize social supports, discontinue medications that may interfere with eating, provide appealing food and feeding assistance, and clarify goals (p264).
+- The table advises against routinely starting with **sedative-hypnotics** for insomnia, agitation or delirium, against physical restraint for delirious behavior, and against continuing a cholinesterase inhibitor without reassessing perceived benefit and gastrointestinal effects (p264).
+- Other listed examples: inappropriately tight glycemic targets, treating **bacteriuria** without compatible symptoms, and cancer screening ordered without weighing life expectancy, overdiagnosis and downstream treatment (p264).
 - Common elements: financial risk sharing, quality measurement, care coordination and population health management (p264-266).
 - Upside risk rewards performance; downside risk permits losses. Bundles cover an episode; capitation pays per person. Quality thresholds help prevent withholding beneficial care (p265).
+- In Medicare's Comprehensive Care for Joint Replacement (CJR) model, a single payment covers all care needed for a lower extremity joint replacement for up to **90 days** postdischarge (p265).
 
 **Coordinated care models**
 - Medical homes coordinate comprehensive, accessible primary care; ACOs (accountable care organizations) span wider provider networks and share savings or risk (p271).
+- PACE serves people aged **55 or older**, state-certified as needing nursing home care, able to live safely in the community at the time of enrollment and living in a PACE service area; only about **7%** of participants nationally reside in a nursing home (p270).
+- Medicare hospice eligibility: certified by a provider as terminally ill (life expectancy **6 months or less**), choosing comfort rather than curative care, and signing a hospice election form (p270).
+- Hospital penalties: a poorly performing hospital may lose up to **2%** of payments under Value-Based Purchasing, and up to **3%** of Medicare payments under the Readmissions Reduction Program when readmission rates exceed a benchmark (p271).
 
 **Measure what matters**
 - Donabedian's framework evaluates structure, process, and outcomes. Separate intermediate markers from outcomes patients experience directly, including pain, function, and continence (p272–273).
+- Structural measures (for example board certification, accreditation, electronic health records) are relatively easy to measure but are generally suited to **periodic** rather than continuous quality assessment (p272).
+- **Indirect outcomes** include clinical parameters such as blood pressure, blood sugar and lipid levels, and utilization such as hospital admissions, readmissions and emergency room visits (p273).
 - Outcome comparisons need appropriate risk adjustment. Multimorbidity, drug interactions and competing recommendations complicate disease-specific measures in older adults (p273-274).
+- Tight glucose control pays off only after many years: it may make sense at age 50 with 25 or more years' life expectancy, less at **75**, when benefit in 5 to 10 years may be offset by immediate hypoglycemia (p273).
 - Improvement depends on local implementation, leadership and context; there is no universally successful recipe (p274).
+- The Consolidated Framework for Implementation Research lists **five domains**: intervention characteristics, the outer setting, the inner setting, characteristics of the individuals involved, and the process of implementation (p274).
 - Measurement itself consumes resources. Hospital programs may disproportionately penalize safety-net hospitals and those treating complex patients. Evaluate risk adjustment, quality outcomes and spending together (Table 19-3, p269; p274–275).
 
 ### Reading a value-based contract
