@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v434'; // Quick revision opens without the page jumping.
+const CACHE_VERSION = 'v435'; // Practice questions rechecked against the book; memory-aid corrections.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
