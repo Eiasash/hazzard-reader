@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v445",
+      "date": "2026-12-06",
+      "changes": [
+        "Reading font changed to Source Sans 3: plain zeros (the previous font drew 0 with a slash that looked like Ø); still saved with the reader for offline use",
+        "Home: no rule under the last Daily review row"
+      ]
+    },
+    {
       "version": "v444",
       "date": "2026-12-06",
       "changes": [
