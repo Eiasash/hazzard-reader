@@ -8,7 +8,7 @@ A reassuring serum creatinine can conceal low filtration in an older adult. Inte
 
 ### Clinical relevance and the human aging pattern
 
-<a id="p1267"></a>**[<a href="?chapter=82#p1267">p. 1267</a>]**
+<a id="p1267"></a>**[<a href="?chapter=82#p1267">p1267</a>]**
 
 Kidney aging affects both structure and function. Baseline homeostasis is usually preserved, but the ability to respond to a challenge is compromised and susceptibility to injury increases. Genetic and environmental factors produce considerable variation in the rate of decline (<a href="?chapter=82#p1267">p1267</a>).
 
@@ -18,19 +18,19 @@ The US data report ESKD (end-stage kidney disease) treatment initiation of appro
 
 **Human kidney mass and size eventually decline, whereas rat kidney weight increases throughout life.** Animal findings cannot simply be applied to humans. Page 1267 places peak human kidney mass and size in the **fourth decade**, whereas the later gross-anatomy paragraph places maximum weight and volume in the **third decade** (<a href="?chapter=82#p1267">p1267</a>; <a href="?chapter=82#p1271">p1271</a>). Both agree that renal mass declines after the fourth decade, predominantly in the cortex (<a href="?chapter=82#p1271">p1271</a>).
 
-<a id="p1272"></a>**[<a href="?chapter=82#p1272">p. 1272</a>]**
+<a id="p1272"></a>**[<a href="?chapter=82#p1272">p1272</a>]**
 
 Postmitotic podocytes cannot be replaced. Their loss is thought to precede sclerosis: expanding glomerular tufts leave progressively greater filtration area to cover, detachment exposes basement membrane, and segmental extracellular-matrix replacement can progress to global glomerular loss. Human aging studies were still in progress; much mechanistic evidence is experimental (<a href="?chapter=82#p1272">p1272</a>).
 
 Lost nephrons leave tubular degeneration and tubulointerstitial fibrosis, while remaining nephrons undergo tubular hypertrophy and hyperplasia, particularly in the proximal convoluted tubule. Distal tubular diverticula may develop while overall distal-tubule structure changes little. Arterial thickening and increased resistance accompany aging, and afferent–efferent arteriovenous shunts across sclerosed glomeruli help maintain medullary blood flow (<a href="?chapter=82#p1272">p1272</a>).
 
-<a id="p1273"></a>**[<a href="?chapter=82#p1273">p. 1273</a>]**
+<a id="p1273"></a>**[<a href="?chapter=82#p1273">p1273</a>]**
 
 Greater transmitted pressure pulsatility may injure the renal microvasculature. Consider renal embolization when an older person with extensive vascular disease develops accelerated functional loss, particularly if embolization is evident elsewhere (<a href="?chapter=82#p1273">p1273</a>).
 
 Genetic and environmental factors both matter. Rat strains differ markedly in susceptibility. In humans, an African-American with hypertension, diabetes, or lupus who has a first-degree relative on renal replacement therapy has a **ninefold** higher risk of kidney disease than an African-American with the same disease burden and no family history, and much of the African-American excess is attributed to APOL1 (apoL1) variants found only in individuals with recent African ancestry (which greatly increase hypertension-associated ESKD, focal segmental glomerulosclerosis, HIV-associated nephropathy, and other nondiabetic kidney disease, whereas HIV-associated mesangial hyperplasia and immune-complex glomerulonephritis occur equally in all ethnic groups). Hypertension and diabetes are the most common environmental accelerators of kidney decline (<a href="?chapter=82#p1273">p1273</a>).
 
-<a id="p1274"></a>**[<a href="?chapter=82#p1274">p. 1274</a>]**
+<a id="p1274"></a>**[<a href="?chapter=82#p1274">p1274</a>]**
 
 Caloric restriction (feeding rodents **two-thirds** of ad libitum calories, despite a **one-third** longer lifespan) completely abolishes anatomical and functional kidney aging in rodents; reduced oxidative injury is a proposed mechanism. Vitamin E slowed glomerular filtration rate (GFR) decline in rats but did not prevent glomerulosclerosis, and human vitamin E supplementation studies were disappointing. Animal protein-restriction results are confounded by calorie and mineral changes (<a href="?chapter=82#p1274">p1274</a>).
 
@@ -38,7 +38,7 @@ In one observational study of humans up to age **80**, healthy vegetarians consu
 
 Hyperfiltration is a proposed pressure-injury mechanism, largely supported by renal-remnant animal models. Remaining glomeruli hypertrophy as others are lost. The chapter notes that human living kidney donors followed for **more than 20 years** did not show accelerated renal decline despite compensatory hypertrophy. Protein meals can increase renal blood flow and glomerular filtration rate, but this does not establish generalized age-related hyperfiltration as the normal functional pattern (<a href="?chapter=82#p1274">p1274</a>).
 
-<a id="p1275"></a>**[<a href="?chapter=82#p1275">p. 1275</a>]**
+<a id="p1275"></a>**[<a href="?chapter=82#p1275">p1275</a>]**
 
 Angiotensin-converting enzyme (ACE) inhibition reduces efferent arteriolar vasoconstriction and intraglomerular pressure. Its benefit in underlying disease does not establish prevention of normal age-related change. Patients who reach dialysis have a **four- to fivefold** higher mortality rate than age-matched controls (<a href="?chapter=82#book-table-82-3">Table 82-3</a>), a **10-fold** risk of a cardiovascular event, and direct dialysis maintenance costs exceeding **$80,000 per year** excluding other health problems. In **<a href="?chapter=82#book-table-82-3">Table 82-3</a>**, life expectancy on dialysis versus the general US population is **6.7 to 9.2 years** versus **30.1 to 40.8 years** at ages 40–44, **5.1 to 6.9 years** versus **22.5 to 31.5 years** at ages 50–54, **3.7 to 5.1 years** versus **16.0 to 22.8 years** at ages 60–64, **2.7 to 3.5 years** versus **10.8 to 15.2 years** at ages 70–74, and **2.0 to 2.4 years** versus **6.9 to 8.8 years** at ages 80–84. The chapter therefore prioritizes preserving residual function with blood-pressure control, management of lipids, blood glucose, and weight, avoidance of nephrotoxins (aminoglycosides, nonsteroidal anti-inflammatory drugs [NSAIDs], and radiocontrast dyes), and dose and frequency adjustment of renally cleared medicines (<a href="?chapter=82#p1275">p1275</a>).
 
@@ -46,7 +46,7 @@ The book states a systolic blood pressure target of **less than 120 mm Hg**, and
 
 Older-donor kidneys have shorter graft life expectancy, partly because peri-donation and peri-transplant ischemia and reperfusion injury plus subsequent immune and nonimmune stresses may amplify pre-existing structural changes. Use of living donors older than **55** years rose from about **13%** in **2008** to **22%** in **2020**, while older deceased-donor use remained constant in part due to regulatory outcome-penalty concerns; nevertheless, recipients of older-donor kidneys on average still do better than people remaining on dialysis (<a href="?chapter=82#p1275">p1275</a>).
 
-<a id="p1276"></a>**[<a href="?chapter=82#p1276">p. 1276</a>]**
+<a id="p1276"></a>**[<a href="?chapter=82#p1276">p1276</a>]**
 
 Transplant programs increasingly consider otherwise healthy older adults in their late 60s and early 70s: adults older than **65** years grew from **18%** of the waitlist in **2009** to **24%** in **2019**, and their donor transplant rate rose from about **10** per 100 waitlist years in **2015** to **17** per 100 waitlist years in **2019** (<a href="?chapter=82#p1275">p1275</a>–<a href="?chapter=82#p1276">1276</a>). The chapter closes by recommending a GFR estimate for all older patients, aggressive measures to prevent progression when impairment is identified, and particular care with medicine choice, dosing, and imaging contrast as chronic kidney disease (CKD) progresses (<a href="?chapter=82#p1276">p1276</a>).
 
@@ -54,7 +54,7 @@ Transplant programs increasingly consider otherwise healthy older adults in thei
 
 ### Functional reserve, GFR, and the misleadingly normal creatinine
 
-<a id="p1268"></a>**[<a href="?chapter=82#p1268">p. 1268</a>]**
+<a id="p1268"></a>**[<a href="?chapter=82#p1268">p1268</a>]**
 
 The structural pattern is **basement-membrane thickening, mesangial expansion, and progressive glomerulosclerosis** (by age **50**, all autopsy subjects without known renal disease had some sclerosis; <a href="?chapter=82#p1272">p1272</a>). Older autopsy studies did not reliably exclude kidney disease or comorbidity, whereas longitudinal cohorts and carefully screened living donors better characterize healthy aging (<a href="?chapter=82#p1268">p1268</a>).
 
@@ -74,7 +74,7 @@ Declining filtration also impairs salt and water excretion, so replacement fluid
 
 ### Measurement, CKD staging, proteinuria, and tubular reserve
 
-<a id="p1269"></a>**[<a href="?chapter=82#p1269">p. 1269</a>]**
+<a id="p1269"></a>**[<a href="?chapter=82#p1269">p1269</a>]**
 
 The book calls iothalamate clearance the gold standard, though it is expensive and impractical for routine use. It favors **24-hour urine creatinine clearance** over formula estimates in very old and frail patients, while explicitly noting that proximal tubular creatinine secretion makes measured clearance **overestimate GFR**. It describes the CKD-EPI equation as more accurate than the original MDRD formula and notes that cystatin C avoids the problem of reduced creatinine production (<a href="?chapter=82#p1269">p1269</a>).
 
@@ -100,7 +100,7 @@ Older volunteers have a reduced ability to modulate medullary oxygenation, incre
 
 ### Potassium balance and hypokalemia
 
-<a id="p1270"></a>**[<a href="?chapter=82#p1270">p. 1270</a>]**
+<a id="p1270"></a>**[<a href="?chapter=82#p1270">p1270</a>]**
 
 Concentrating impairment may reflect tubular defects or an altered antidiuretic hormone (ADH) response; the mechanism is uncertain. Reduced urine acidification limits acid-load excretion. Declines in glucose and amino acid transport parallel GFR loss and are attributed to lost nephrons rather than intrinsic tubular aging. Increased nephrotoxic susceptibility requires attention to antibiotic selection and dosing as well as iodinated contrast (<a href="?chapter=82#p1270">p1270</a>).
 
@@ -122,7 +122,7 @@ Hyperkalemia susceptibility reflects lower kidney function and muscle mass, alte
 
 ### Hyperkalemia: artifact, true risk, ECG, and treatment mechanisms
 
-<a id="p1271"></a>**[<a href="?chapter=82#p1271">p. 1271</a>]**
+<a id="p1271"></a>**[<a href="?chapter=82#p1271">p1271</a>]**
 
 The book generally defines hyperkalemia as a serum potassium **greater than 5.3 mEq/L**, while acknowledging that laboratory definitions vary. It occurs in up to **10%** of hospitalized patients. Despite theoretical susceptibility, studies have had difficulty demonstrating a higher incidence in older than in younger users of renin–angiotensin–aldosterone inhibitors (<a href="?chapter=82#p1271">p1271</a>).
 

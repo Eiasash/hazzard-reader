@@ -6,13 +6,13 @@ A quiet emergency patient may have delirium, abuse or functional decline despite
 
 ## The geriatric emergency setting
 
-<a id="p207"></a>**[<a href="?chapter=15#p207">p. 207</a>]**
+<a id="p207"></a>**[<a href="?chapter=15#p207">p207</a>]**
 
 Rapid evaluation of an isolated acute complaint is insufficient for many older adults. Geriatric emergency care coordinates emergency medicine, geriatrics, therapy, nutrition, inpatient teams, primary care, and community services. Accreditation and shared learning networks support measurable process improvement (<a href="?chapter=15#p207">p207</a>).
 
 > **Current practice: Geriatric emergency department recommendations.** Geriatric Emergency Department (GED / ED) Guidelines 2.0 evaluates individual clinical recommendations using GRADE (Grading of Recommendations Assessment, Development and Evaluation); its issued ED delirium guideline (all conditional recommendations, very low certainty of evidence) states that the Delirium Triage Screen (DTS) may be used to rule out (not rule in) delirium, 4AT (4 A's Test), bCAM (brief Confusion Assessment Method), CAM-ICU (Confusion Assessment Method for the Intensive Care Unit), mCAM (modified Confusion Assessment Method), AMT4 (Abbreviated Mental Test-4), or RASS (Richmond Agitation-Sedation Scale) may be used to rule delirium in or out, and evidence is insufficient to recommend for or against routine noncontrast head computed tomography (CT) in undifferentiated older ED patients with delirium. The 2014 consensus document remains a useful description of geriatric emergency-department services. [GED Guidelines 2.0 development, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476112/) · [GED Guidelines 2.0 Delirium, Feb 2026](https://pubmed.ncbi.nlm.nih.gov/41146403/).
 
-<a id="p208"></a>**[<a href="?chapter=15#p208">p. 208</a>]**
+<a id="p208"></a>**[<a href="?chapter=15#p208">p208</a>]**
 
 A geriatric-friendly room alone is insufficient: staffing, continuing education, syndrome-specific protocols, and local resources matter more. A general hospital policy becomes geriatric ED work when adapted to relevant geriatric processes and outcomes. Medication-safety work benefits from pharmacy expertise (<a href="?chapter=15#p208">p208</a>).
 
@@ -22,7 +22,7 @@ A geriatric-friendly room alone is insufficient: staffing, continuing education,
 
 A patient who was managing independently yesterday and is now quiet, distractible and slow to respond may have hypoactive delirium. Ask someone who knows the patient about the time of onset and fluctuations during the day. Hypoactive delirium is more common than hyperactive delirium in older ED patients, yet is recognized less often. Delirium is associated with longer admission, cognitive and functional decline, and depression after hospitalization. [Delirium, p. 209](?chapter=15#exam-p209-mcq-c040b7a76725684cad927088).
 
-<a id="p209"></a>**[<a href="?chapter=15#p209">p. 209</a>]**
+<a id="p209"></a>**[<a href="?chapter=15#p209">p209</a>]**
 
 Delirium signals an acute physiological insult. Clinician judgment alone is inadequate for identification. The chapter favors the balance of brevity, accuracy, and ED acceptability of bCAM (brief Confusion Assessment Method), RASS (Richmond Agitation Sedation Scale), and the 4AT; identifying the precipitating illness remains essential (<a href="?chapter=15#p209">p209</a>).
 
@@ -62,7 +62,7 @@ The brief Confusion Assessment Method (bCAM) probes acute or fluctuating mental 
 
 Ask for age, birth date, the present hospital or building, and the current year. Asking someone to state their name and address can help assess alertness in the 4AT, but neither answer contributes to AMT4. <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> shows the bCAM and the 4AT on consecutive pages. Its 4AT continuation contains the orientation questions. [Figure 15-2 start, p. 210](?chapter=15#exam-p210-mcq-e3a98b6ee3b58c73a12e6ed4) · [AMT4 panel, p. 211](?chapter=15#exam-p211-mcq-e3a98b6ee3b58c73a12e6ed4).
 
-<a id="p210"></a>**[<a href="?chapter=15#p210">p. 210</a>]**
+<a id="p210"></a>**[<a href="?chapter=15#p210">p210</a>]**
 
 All scoring rules and time windows above come from <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> (<a href="?chapter=15#p211">p211</a>). A single introductory prompt asking the month before December is permitted. Asking name and address assists **alertness** assessment, and **name is not an AMT4 item** (<a href="?chapter=15#p211">p211</a>).
 
@@ -70,13 +70,13 @@ The figure's abbreviated **RASS** panel lists **+3** for very agitated (removing
 
 Within **4AT**, no AMT4 errors earns zero, one earns one, and two or more errors or inability to test earns two. Inattention, arousal and acute change are assessed separately because longstanding cognitive impairment can also cause errors. Four or more total points raises concern for delirium with or without underlying cognitive impairment. [Figure 15-2, p. 211](?chapter=15#exam-p211-mcq-be0342d1614ce894a9a67d87).
 
-<a id="p211"></a>**[<a href="?chapter=15#p211">p. 211</a>]**
+<a id="p211"></a>**[<a href="?chapter=15#p211">p211</a>]**
 
 Treat the precipitant and communicate with inpatient teams. Discharging a patient with untreated delirium invites return visits. Implementation, differing tools across services and limited ED intervention evidence impede improvement (<a href="?chapter=15#p211">pp211</a>–<a href="?chapter=15#p212">212</a>).
 
 Within **ED dementia screening**, even one AMT4 error flags higher risk. A well-educated patient may still answer all four questions correctly despite a change in daily functioning. Ask someone who knows the patient whether tasks such as paying bills or keeping appointments have become more difficult. This is why the caregiver AD8 (Eight-Item Interview to Differentiate Aging and Dementia) can add information when a bedside test seems reassuring. [Figure 15-3, p212–213](?chapter=15#exam-p212-mcq-be0342d1614ce894a9a67d87).
 
-<a id="p212"></a>**[<a href="?chapter=15#p212">p. 212</a>]**
+<a id="p212"></a>**[<a href="?chapter=15#p212">p212</a>]**
 
 After delirium is excluded, approximately **31%** of emergency department patients older than **65** still have concern for cognitive dysfunction, which is associated with longer stays, fall risk, admissions, return visits and readmissions, and dissatisfaction. The chapter stresses that proof of emergency department delirium prevention or treatment benefit remains limited, even for plausible orientation and lighting strategies (<a href="?chapter=15#p212">p212</a>).
 
@@ -96,7 +96,7 @@ Informant cAD8 (caregiver-administered Alzheimer’s Disease-8) can be used when
 
 Before deciding on discharge, ask whether the patient can understand the plan now, recall it later and obtain practical help with new medicines or follow-up. Brief instruments identify patients who may need this extra support, but do not by themselves diagnose dementia or determine admission. [Interpreting a cognitive screen, p. 213](?chapter=15#exam-p213-mcq-be0342d1614ce894a9a67d87).
 
-<a id="p213"></a>**[<a href="?chapter=15#p213">p. 213</a>]**
+<a id="p213"></a>**[<a href="?chapter=15#p213">p213</a>]**
 
 Before discharge assess whether the patient can understand and remember instructions, medication changes and follow-up, and whether the setting is safe. Suspected dementia does not automatically justify admission. Communicate limitations and adapt transitions; screening alone has no established direct therapeutic response or demonstrated ability to select those benefiting from admission (<a href="?chapter=15#p213">p213</a>).
 
@@ -114,7 +114,7 @@ Within **Senior Aid**, orientation helps judge how much to rely on the patient's
 
 A person may fear retaliation or depend on the individual who accompanied them. A private conversation and observations from nursing, social work and medical staff can reveal discrepancies or unmet needs. Dehydration and poorly controlled illness merit investigation. They are possible signs of neglect, not proof of who caused it. Contact with a guardian does not resolve the medical admission need or the safeguarding concern. [Safeguarding, p. 213](?chapter=15#exam-p213-mcq-632ba530eb4611e16d60adfe) · [הגנה ושחרור בישראל](?chapter=15#ch15-il-protection).
 
-<a id="p214"></a>**[<a href="?chapter=15#p214">p. 214</a>]**
+<a id="p214"></a>**[<a href="?chapter=15#p214">p214</a>]**
 
 Begin with **AMT4 cognitive assessment**, ask abuse questions, then judge whether the patient can reliably report abuse. If confident, integrate the answers, chief complaint and observations (performing the physical assessment if suspicion remains uncertain); if not confident, perform the physical assessment before forming suspicion (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>, <a href="?chapter=15#p214">p214</a>).
 
@@ -138,11 +138,11 @@ Frailty denotes vulnerability to incomplete restoration of homeostasis after a s
 
 **Prevent the next fall.** Once the injury is treated, look at gait, vision, standing blood pressure, medicines, footwear and the home environment. An emergency department trial of deprescribing fall-risk-increasing medications did not reduce falls at 1 year, while a different, brief individualized physical therapy and pharmacy intervention reduced emergency department revisits at 6 months. The outcomes and follow-up intervals differ. [ED fall prevention, pp. 213–216](?chapter=15#ch15-falls).
 
-<a id="p215"></a>**[<a href="?chapter=15#p215">p. 215</a>]**
+<a id="p215"></a>**[<a href="?chapter=15#p215">p215</a>]**
 
 Distinguish factors that cause a fall from impaired protective responses and factors that worsen injury. Balance, vision, and mobility deficits, sedating drugs, and environmental hazards cause falls; poor reflexes, proprioception, and core strength impair recovery; and osteoporosis, cervical degeneration, cerebral atrophy, antithrombotics, reduced muscle and padding, and fragile skin increase injury or the consequences of prolonged time on the floor (<a href="?chapter=15#book-figure-15-5">Figure 15-5</a>, <a href="?chapter=15#p215">p215</a>).
 
-<a id="p216"></a>**[<a href="?chapter=15#p216">p. 216</a>]**
+<a id="p216"></a>**[<a href="?chapter=15#p216">p216</a>]**
 
 Fall prevention links emergency and inpatient care, physical therapy and pharmacy, community programs, home modification, and shared decision-making. Implementation must be assessed in real-world settings (<a href="?chapter=15#book-figure-15-6">Figure 15-6</a>, <a href="?chapter=15#p216">p216</a>).
 
@@ -150,17 +150,17 @@ Fall prevention links emergency and inpatient care, physical therapy and pharmac
 
 ## Medication safety and follow-up
 
-<a id="p217"></a>**[<a href="?chapter=15#p217">p. 217</a>]**
+<a id="p217"></a>**[<a href="?chapter=15#p217">p217</a>]**
 
 Beers criteria inform ED medication safety, but the chapter cautions that brief ED prescriptions can have a different, relatively untested risk–benefit profile from chronic prescribing (<a href="?chapter=15#p217">p217</a>).
 
-<a id="p218"></a>**[<a href="?chapter=15#p218">p. 218</a>]**
+<a id="p218"></a>**[<a href="?chapter=15#p218">p218</a>]**
 
 EQUiPPED combines clinician education, individual feedback, and electronic clinical decision support, sustainably reducing potentially inappropriate prescribing at **1 year** across **four** Veterans Affairs (VA) hospitals. Consider adverse drug effects and interactions as well as hypoglycemic and antihypertensive overtreatment, initiate appropriate deprescribing, and communicate recommendations to the patient's usual physician (<a href="?chapter=15#p218">p218</a>).
 
 Geriatric emergency care can use observation units, focused practitioners, or local clinical leaders instead of a dedicated physical geriatric ED. Adults older than **65** already represent **more than 30%** of observation-unit admissions, where observation allows assessment of therapeutic response, additional testing or consultations, and care-transition planning (<a href="?chapter=15#p218">p218</a>).
 
-<a id="p219"></a>**[<a href="?chapter=15#p219">p. 219</a>]**
+<a id="p219"></a>**[<a href="?chapter=15#p219">p219</a>]**
 
 Transitional-care nursing reduced admission and readmission rates in two observational studies across three academic hospitals while increasing **72-hour** return visits; specialized geriatric emergency medicine nurses and volunteer models require training, leadership, and quality control. Telemedicine and technology-assisted screening are emerging approaches whose proposed uses still require evaluation. Sustainable care depends on local, collaborative, and patient-centered improvement (<a href="?chapter=15#p219">p219</a>). Further reading on these models continues on <a href="?chapter=15#p220">p220</a>.
 
