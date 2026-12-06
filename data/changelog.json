@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v460",
+      "date": "2026-12-06",
+      "changes": [
+        "40 official explanations now connect the presenting findings to the choice of investigation or treatment, including osteoporosis, hematology and infection."
+      ]
+    },
+    {
       "version": "v459",
       "date": "2026-12-06",
       "changes": [
