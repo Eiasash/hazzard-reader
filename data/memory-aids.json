@@ -1711,9 +1711,9 @@
           {
             "title": "Mobility testing techniques (2023-Jun Q50 & NEJM 2021)",
             "items": [
-              "Chair stand test: evaluates lower-limb strength by rising from a chair without pushing off; identified by the chair immediately behind the patient and arms crossed over the chest so the legs perform the work of standing.",
-              "Four-stage balance test: assesses the ability to hold progressively harder standing positions as foot placement changes.",
-              "Gait speed measurement: requires walking a measured distance while the examiner times the walk.",
+              "Chair stand test: evaluates lower-limb strength; seated with the arms crossed over the chest, the patient rises to full standing and sits again without using the armrests, as many times as possible in 30 seconds (a below-average count for age and sex indicates fall risk); in the exam photograph the chair is immediately behind the standing patient, arms crossed.",
+              "Four-stage balance test: feet together, semitandem, tandem and one-leg stances, each held for 10 seconds with the arms at the sides; failing any position indicates fall risk.",
+              "Gait speed measurement: usual-pace walk timed over a 4-meter zone between 2-meter acceleration and deceleration zones (8 meters in all); below 0.8 m/s is slow.",
               "Timed Up and Go (TUG): timed sequence of standing from a chair, walking 3 meters, turning, returning, and sitting (distinct from a chair rise alone)."
             ]
           },
@@ -1726,7 +1726,7 @@
             ]
           }
         ],
-        "note": "Facts are drawn from the NEJM 2021 article (NEJMvcm2009406) and its authors' reply (PMC9671394); tested in 2023-Jun Q50.",
+        "note": "Facts are drawn from the NEJM 2021 video article (N Engl J Med 2021;385:e22, NEJMvcm2009406: summary points and video) and its authors' reply (PMC9671394); tested in 2023-Jun Q50.",
         "source": "James et al., Mobility Assessment in Older Adults, N Engl J Med 2021 (doi:10.1056/NEJMvcm2009406; reply doi:10.1056/NEJMc2115294)",
         "tested": [
           {
@@ -9641,16 +9641,16 @@
             ]
           },
           {
-            "title": "Neuropathic sensory-ataxic gait vs differential patterns (official 2021-Dec Q61)",
+            "title": "Neuropathic sensory-ataxic gait vs differential patterns (Table 4, p. 333; 2021-Dec Q61)",
             "items": [
               "Advanced diabetic neuropathy (sensory ataxia): distal loss of position sense makes foot placement uncertain, producing a broad-based gait in which the patient continuously watches her feet to compensate and loses balance when required to look away",
-              "Advanced Parkinson disease: characterized by small steps, freezing, and difficulty initiating movement rather than visual compensation for lost proprioception",
-              "Motor cortical stroke: typically leaves asymmetric weakness or circumduction, where watching the feet cannot replace lost motor power",
-              "Cervical root compression: a single cervical root lesion affects an arm distribution rather than gait (unlike cervical spinal cord disease)"
+              "Advanced Parkinson disease: shuffling gait with festination, reduced arm swing, postural flexion, a narrow base of support and freezing, rather than visual compensation for lost proprioception",
+              "Motor cortical stroke: a unilateral brain lesion typically gives circumduction with a spastic equinovarus ankle, where watching the feet cannot replace lost motor power",
+              "Cervical root compression: a single cervical root lesion affects an arm distribution rather than gait; cervical myelopathy gives lower-limb scissoring with a stiff-legged swing"
             ]
           }
         ],
-        "note": "Only page 1 (p. 327) of Swanson & Robinson (Med Clin North Am 2020;104:327-343) is available in the local exam-cited PDF; geriatric rehabilitation principles come from p. 327, while the sensory-ataxic gait differentiation reflects the official 2021-Dec Q61 explanation (cross-referenced to Hazzard 8e, pp. 635-636 and 670).",
+        "note": "Geriatric rehabilitation principles come from p. 327 of Swanson & Robinson (Med Clin North Am 2020;104:327-343); the gait patterns come from its Table 4 (p. 333), which links a widened base, excessive use of visual cueing and loss of balance when visual cues are removed to a peripheral neuropathic process (also Hazzard 8e, pp. 635-636 and 670).",
         "source": "Swanson & Robinson, Med Clin North Am 2020;104:327–343",
         "tested": [
           {
@@ -13880,7 +13880,7 @@
             "items": [
               "Vascular risk burden counts coexisting factors such as hypertension, diabetes, and smoking",
               "In a 3-year Alzheimer disease cohort with annual cognitive and functional assessments, faster decline was associated with more than 3 vascular risk factors, particularly in APOE ε4 carriers (an observational association).",
-              "High-burden patients (more than 3 vascular risk factors) differed from patients with no factors and from the group with 3 or fewer factors; having exactly 3 factors was grouped with lower burdens rather than analyzed as the high-burden category.",
+              "High-burden patients (more than 3 vascular risk factors) declined faster on the MMSE than patients with no factors (β −1.16, P = .02) and than the group with 3 or fewer (β −1, P = .009); with exactly 3 factors the MMSE course did not differ significantly from no factors (P = .42). Among APOE ε4 noncarriers no vascular-risk group differed significantly (Table 2).",
               "Three years was the follow-up window with annual trajectory comparisons rather than a delay before any effect appeared"
             ]
           }
