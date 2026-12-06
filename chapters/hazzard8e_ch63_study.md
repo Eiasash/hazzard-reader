@@ -196,7 +196,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - REM sleep behavior disorder is uncommon in dementias that lack **alpha-synuclein** pathology (<a href="?chapter=63#p983">p983</a>). *Asked June 2025.*
 
-- Cognitive fluctuation in DLB can change MMSE scores by up to **50%** day-to-day (<a href="?chapter=63#p983">p983</a>); typical annual MMSE decline is **4 to 5 points** in DLB versus **3 points** in AD (<a href="?chapter=63#p984">p984</a>).
+- Cognitive fluctuation in DLB can change MMSE scores by up to **50%** day-to-day (<a href="?chapter=63#p983">p983</a>); typical annual MMSE decline is **4 to 5 points** in DLB versus **3 points** in AD (<a href="?chapter=63#p984">p984</a>). *Asked June 2023.*
 
 - Repeated falls, depression and systematized delusions are listed only as **supportive features** of DLB in Table 63-3, alongside transient unexplained loss of consciousness and severe autonomic dysfunction (<a href="?chapter=63#p984">p984</a>). *Asked May 2024.*
 
@@ -261,6 +261,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 - For epilepsy in older adults the book names **lamotrigine, levetiracetam, lacosamide and oxcarbazepine** as suitable drugs ("include but are not limited to"), chosen for fewer side effects and interactions (<a href="?chapter=63#p994">p994</a>).
 
 - Current practice (not the book): Oxcarbazepine may cause SIADH or hyponatremia. In older adults check sodium when starting or changing the dose, especially if other medicines also lower sodium (AGS Beers Criteria, Table 4, 2023).
+- A **new seizure** in the setting of a stroke is generally from a **hemorrhagic** stroke, whereas both hemorrhagic and ischemic strokes can cause **chronic seizures** (<a href="?chapter=63#p993">pp993–994</a>). *Asked May 2024.*
 
 - Epilepsy affects **10% to 22%** of patients with Alzheimer disease across studies; mild traumatic brain injury (concussion) is defined by a GCS of **13 to 15**, loss of consciousness **less than 30 minutes**, and posttraumatic amnesia **less than 24 hours** (<a href="?chapter=63#p994">pp994–995</a>).
 

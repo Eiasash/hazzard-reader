@@ -261,7 +261,7 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 
 - When an antipsychotic shows no significant response after **4 weeks**, taper and withdraw it, and reassess at least monthly during tapering and for at least **4 months** after stopping (<a href="?chapter=60#p927">p927</a>).
 
-- Daily neuropsychiatric symptom doses in <a href="?chapter=60#book-table-60-8">Table 60-8</a> include olanzapine **2.5 to 10 mg**, haloperidol **0.5 to 5 mg**, and clozapine **6.25 to 75 mg** (with weekly blood draws for agranulocytosis during the first **6 months**) (<a href="?chapter=60#p928">p928</a>).
+- Daily neuropsychiatric symptom doses in <a href="?chapter=60#book-table-60-8">Table 60-8</a> include olanzapine **2.5 to 10 mg**, haloperidol **0.5 to 5 mg**, and clozapine **6.25 to 75 mg** (with weekly blood draws for agranulocytosis during the first **6 months**) (<a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
 
 - In the AHRQ review, the most effective antipsychotics included **risperidone** for psychosis and agitation; its <a href="?chapter=60#book-table-60-8">Table 60-8</a> dose is **0.25 to 1 mg** daily, with dose-dependent extrapyramidal symptoms and a risk of cerebrovascular events (<a href="?chapter=60#p928">p928</a>).
 
@@ -288,7 +288,7 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 
 - Current practice (not the book): the published CitAD trial (2014) found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day; ADL performance and rescue lorazepam use did not differ significantly.
 
-- Confusion with urinary retention suggests muscarinic blockade: **paroxetine** stands out among commonly used SSRIs, while **escitalopram** has relatively little anticholinergic activity (<a href="?chapter=60#p929">p929</a>). *Asked June 2025, May 2024.*
+- Confusion with urinary retention suggests muscarinic blockade: **paroxetine** stands out among commonly used SSRIs, while **escitalopram** has relatively little anticholinergic activity (<a href="?chapter=60#p929">p929</a>). *Asked June 2025, September 2024, May 2024.*
 
 - SSRIs and SNRIs can lower serum sodium through SIADH; **mirtazapine and bupropion** carry a lower risk of hyponatremia, though neither guarantees normal sodium (<a href="?chapter=60#p929">p929</a>). *Asked September 2024.*
 

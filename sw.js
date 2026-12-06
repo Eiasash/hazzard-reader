@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v426'; // Exam points that had no Asked line now carry one: 80 sittings tagged on the bullets that state them, 5 new checked bullets.
+const CACHE_VERSION = 'v427'; // Official 2023-26 explanations of the 20 most-asked chapters rechecked against the book; their Asked lines confirmed.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

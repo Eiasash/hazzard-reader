@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v427",
+      "date": "2026-12-06",
+      "changes": [
+        "219 official explanations (2023 to 2026) in the 20 most-asked chapters were rechecked against the book and corrected: claims the book does not make removed, the book's own reason for the keyed answer given, wrong pages fixed, abbreviations written out, and Key notes kept only where the book really disagrees with the key. Each rewrite was read again by a second reader. Answer keys and question ids are unchanged",
+        "Quick revision: 45 bullets now carry the sitting of the question they answer (including the Basic sittings), 9 of them reworded to state the deciding fact, and 2 points added (contact sports and Lewy body disease in chapter 64; new seizure after stroke in chapter 63)"
+      ]
+    },
+    {
       "version": "v426",
       "date": "2026-12-06",
       "changes": [

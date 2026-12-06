@@ -191,7 +191,7 @@ Exercise, gait training and physical therapy support mobility; not from Hazzard 
 
 - Lowering dopaminergic treatment can improve medication-related sleepiness or psychosis but **does not treat depression**, which may precede motor symptoms and needs its own assessment (<a href="?chapter=61#p947">p947</a>). *Asked May 2024.*
 
-- For REM sleep behavior disorder, bedtime clonazepam **0.5 to 2 mg** is the mainstay, while melatonin is less effective (<a href="?chapter=61#p947">p947</a>).
+- For REM sleep behavior disorder, bedtime clonazepam **0.5 to 2 mg** is the mainstay; **melatonin**, though less effective, may be tried first and can be combined with clonazepam (<a href="?chapter=61#p947">p947</a>). *Asked September 2024.*
 
 - Current practice (not the book): for REM sleep behavior disorder in Parkinson disease, the AASM guideline (2023) conditionally suggests immediate-release melatonin, clonazepam or transdermal rivastigmine; clonazepam can worsen fall risk, cognition and sleep-disordered breathing. *Asked June 2025, September 2024.*
 
