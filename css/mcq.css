@@ -155,6 +155,7 @@ body:not(.reading-bars-hidden):not(.bottom-bar-hidden) #readerViewport>.exam-ret
 #statsViewport :is(h1,h2,h3){font-family:var(--ui)}
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
+.mcq-option .mcq-short-bracket{white-space:normal;overflow-wrap:anywhere}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
 .mcq-explanation table{max-inline-size:100%;overflow-wrap:anywhere}

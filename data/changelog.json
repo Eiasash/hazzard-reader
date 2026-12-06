@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v451",
+      "date": "2026-12-06",
+      "changes": [
+        "Quick revision: the memory-aid source and Tested lines were 7.9 px; they now use the same citation size as the Full summary",
+        "Quick revision: the whole Full summary half of the switch responds to a tap (before, only a thin strip did)",
+        "Question options: a long bracket such as (AMOXYCILLIN + CLAVULANIC ACID) wraps instead of running over the letter circle",
+        "Practice: Flags says what it holds (questions you reported as wrong or badly filed) and its empty state says how to add one; Missed questions with nothing missed says so instead of blaming filters",
+        "Exam simulation: Submit exam is set apart from Prev and Next; Home small print at least 12 px; no browser-blue clear button in the find bar; the desktop Sections outline no longer cuts its first entry"
+      ]
+    },
+    {
       "version": "v450",
       "date": "2026-12-06",
       "changes": [
