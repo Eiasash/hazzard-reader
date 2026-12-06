@@ -122,7 +122,7 @@ Both SNRIs and tricyclic antidepressants modulate descending pain pathways. The 
 
 > **Current practice: Gabapentinoids and renal impairment.** Renal impairment is not a labeled contraindication for gabapentin or pregabalin; both need renal dose reduction (including CrCl <15 mL/min and supplemental doses after hemodialysis). [gabapentin US label, Renal Impairment](https://labeling.pfizer.com/ShowLabeling.aspx?id=630) · [pregabalin US label, Renal Impairment](https://labeling.pfizer.com/ShowLabeling.aspx?id=561).
 
-**Carbamazepine and oxcarbazepine** can relieve trigeminal neuralgia. Check sodium for hyponatremia and assess sedation and gait. The chapter also discusses blood count, drug levels and liver and renal tests when initiating these agents. Gabapentin titration does not require routine serum levels. Hazzard groups both HLA (human leukocyte antigen)-B&#42;1502 and HLA-A&#42;3101 alleles as most common in South Asian ancestry (<a href="?chapter=68#p1065">p1065</a>) [sic]. Review interacting medicines before initiation (<a href="?chapter=68#p1065">p1065</a>).
+**Carbamazepine and oxcarbazepine** can relieve trigeminal neuralgia. Check sodium for hyponatremia and assess sedation and gait. The chapter also discusses blood count, drug levels and liver and renal tests when initiating these agents. Gabapentin titration does not require routine serum levels (not the book). Hazzard groups both HLA (human leukocyte antigen)-B&#42;1502 and HLA-A&#42;3101 alleles as most common in South Asian ancestry (<a href="?chapter=68#p1065">p1065</a>) [sic]. Review interacting medicines before initiation (<a href="?chapter=68#p1065">p1065</a>).
 
 > Current practice (not the book): HLA-B&#42;15:02 is associated with SJS/TEN with either sodium-channel blocker and is more frequent in several East, Southeast and South Asian populations. HLA-A&#42;31:01 is associated with a wider range of carbamazepine reactions across several ancestries ([CPIC guideline, Tables 2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474/)). Carbamazepine induces CYP (cytochrome P450) enzymes and may lower warfarin exposure.
 
@@ -202,7 +202,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 
 - Current practice (not the book): CDC 2022 advises reassessment before increasing to **≥50 MME/day**, with closer follow-up and a naloxone offer at or above that level; thresholds are guideposts, and the outpatient recommendations exclude cancer pain, palliative care, end-of-life care and sickle cell disease.
 
-- Physical dependence means **abrupt cessation** of an opioid can produce withdrawal; pure agonists have no universal analgesic ceiling, but combination products carry their nonopioid ingredient's limit (<a href="?chapter=68#p1060">p1060</a>). *Asked June 2022, 2020.*
+- Physical dependence means **abrupt cessation** of an opioid can produce withdrawal; pure agonists have no universal analgesic ceiling, but combination products carry their nonopioid ingredient's limit (<a href="?chapter=68#p1060">p1060</a> for the combination-product limit; the dependence and ceiling points are from NICE CG140, not from Hazzard). *Asked June 2022, 2020.*
 
 - Everyone on opioids is at risk of opioid-induced hyperalgesia; the risk is increased with a **history of opioid use disorder**, in chronic pain patients receiving opioids, and with **high doses of potent opioids** (<a href="?chapter=68#p1061">p1061</a>). *Asked June 2025.*
 

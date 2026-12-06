@@ -22,7 +22,7 @@ Evaluate individual FIM items rather than only the total score when planning dis
 
 A diagnosis identifies the disease. A functional history identifies the task that has become difficult and the circumstances in which it fails. Two patients who cannot walk the same distance may be limited by dyspnea or by pain on loading a joint. The impairment, intervention and suitable destination can differ (<a href="?chapter=55#p818">p818</a>–<a href="?chapter=55#p820">820</a>).
 
-**Occupational therapy** turns improvement into something the patient can do, such as eating, dressing or grooming. A patient may still benefit from rehabilitation when long-term nursing care is expected. The destination changes how training is planned, but self-care still matters. The explicit list of self-care evaluation, training, assistive technology and home assessment is in <a href="?chapter=55#book-table-55-4">Table 55-4</a> on <a href="?chapter=55#p823">p823</a>.
+**Occupational therapy** turns improvement into something the patient can do, such as eating, dressing or grooming. A patient may still benefit from rehabilitation when long-term nursing care is expected (exam point, not the book). The destination changes how training is planned, but self-care still matters. The explicit list of self-care evaluation, training, assistive technology and home assessment is in <a href="?chapter=55#book-table-55-4">Table 55-4</a> on <a href="?chapter=55#p823">p823</a>.
 
 The **Nagi disablement model** (1960s) describes a linear progression from active pathology to impairment, then functional limitation, and finally disability (<a href="?chapter=55#p818">p818</a>).
 
@@ -70,7 +70,7 @@ Tested: [June 2026 Q92](?chapter=bank&q=mcq-5323c51583402673a5d61738) · [2020 Q
 
 A **pick-up walker** provides bilateral support on a stationary frame. The patient can unload a leg completely, which explains the choice before a unilateral amputee has a prosthesis. Lifting the frame for each step costs strength and coordination and slows gait (<a href="?chapter=55#p828">p828</a>, <a href="?chapter=55#book-table-55-5">Table 55-5</a>).
 
-A **two-wheeled walker** advances more easily and permits a smoother gait. Its fixed wheels make turns less smooth than a rollator's, but two wheels give more stability than four. Table 55-5 lists deconditioning and Parkinson disease (where freezing and backward instability favor greater stability than a freely rolling four-wheeled frame) as situations in which it may be beneficial (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
+A **two-wheeled walker** advances more easily and permits a smoother gait. Its fixed wheels make turns less smooth than a rollator's, but two wheels give more stability than four. Table 55-5 lists deconditioning and Parkinson disease (site reasoning, not the book: where freezing and backward instability favor greater stability than a freely rolling four-wheeled frame) as situations in which it may be beneficial (<a href="?chapter=55#p827">p827</a>–<a href="?chapter=55#p828">828</a>).
 
 A **power wheelchair** does not require intact upper extremities to operate the controls, so it may help patients with high-level spinal cord injury, multiple sclerosis, amyotrophic lateral sclerosis, or multiple-limb amputations, but the user must have the cognitive ability to operate it safely. A **rollator** is well suited for outdoor walking because of its large wheels and includes a seat for resting (<a href="?chapter=55#book-table-55-5">Table 55-5</a>, <a href="?chapter=55#p828">p828</a>).
 
@@ -88,7 +88,7 @@ The interdisciplinary rehabilitation team also includes easily overlooked member
 
 Monochromatic infrared energy (MIRE) delivers **890-nm** near-infrared light in a typical protocol of **30-minute** treatments **3 times a week** for **12 treatments**, although most studies showed no greater improvement in sensation than placebo (<a href="?chapter=55#p826">p826</a>).
 
-Patients with heat intolerance, such as those with multiple sclerosis, may require a "cool" therapeutic pool kept **below 32.2 °C** (<a href="?chapter=55#p826">p826</a>).
+Patients with heat intolerance, such as those with multiple sclerosis, may require a "cool" therapeutic pool kept **below 90 °F (32.2 °C)** (<a href="?chapter=55#p826">p826</a>).
 
 Hold a cane in the hand opposite the involved leg, and follow the rule "up with the good, down with the bad" when negotiating stairs (<a href="?chapter=55#p827">p827</a>).
 
@@ -116,7 +116,7 @@ Adapt the environment as well as the person. A bathing aid, an appropriate toile
 
 ### Cardiac rehabilitation and medical stability
 
-In clinically stable heart failure with reduced ejection fraction and no active congestion, exercise induces peripheral and central adaptations (active-muscle vasodilation, decreased sympathetic activation, and higher peak cardiac output, heart rate, and stroke volume) that reduce exercise intolerance and improve daily function without adversely affecting left ventricular function. Hazzard calls for clinical stability with controlled fluid status for at least 3 to 4 weeks before starting exercise; a remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
+In clinically stable heart failure with no active congestion, exercise induces peripheral and central adaptations (active-muscle vasodilation, decreased sympathetic activation, and higher peak cardiac output, heart rate, and stroke volume) that reduce exercise intolerance and improve daily function without adversely affecting left ventricular function. Hazzard calls for clinical stability with controlled fluid status for at least 3 to 4 weeks before starting exercise; a remote admission alone does not establish readiness (<a href="?chapter=55#p830">p830</a>).
 
 Before starting exercise in heart failure, patients must be clinically stable with controlled fluid status for **at least 3 to 4 weeks**. In heart failure trials, cardiac rehabilitation improvements in peak oxygen consumption (VO2) have ranged from **15% to 30%**, and improvements in shortness of breath, activities of daily living, anxiety, depression, and general well-being have ranged from **15% to 50%** each, with quality-of-life gains seen as early as **2 months** after starting the exercise program. Exercise training also yields a **28%** reduction in total mortality and hospitalization and a **29%** reduction in the death rate (<a href="?chapter=55#p830">p830</a>).
 
@@ -146,7 +146,7 @@ When tone and motor control change in the hemiplegic shoulder, proper positionin
 
 Stroke rehabilitation can begin as early as **24 to 48 hours** poststroke once the patient is medically stable (<a href="?chapter=55#p831">p831</a>).
 
-Cognitive impairment calls for an assessment of ability to learn and follow instructions; it does not by itself exclude rehabilitation when a patient can follow simple commands (using existing skills and interventions that do not require carryover). Reversible acute conditions such as delirium, acute joint infection, or uncontrolled bony metastases delay referral until resolved — establish premorbid function and reassess after stabilization (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
+Cognitive impairment calls for an assessment of ability to learn and follow instructions; it does not by itself exclude rehabilitation, although goals may be more limited (using existing skills and interventions that do not require carryover). Reversible acute conditions such as delirium, acute joint infection, or uncontrolled bony metastases may delay referral until resolved — establish premorbid function and reassess after stabilization (<a href="?chapter=55#p820">p820</a>–<a href="?chapter=55#p821">821</a>).
 
 Optimal resistance for strength training is **60% to 80%** of maximal lifting ability, whereas most older beginners should start at **about 40% to 50%** of maximal capacity until movement patterns are mastered (<a href="?chapter=55#p824">p824</a>).
 
@@ -226,11 +226,11 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 - Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>). *Asked June 2026.*
 
-- Cognitive impairment does not by itself exclude rehabilitation when the patient can **follow simple commands**; reversible acute conditions such as delirium delay referral until they resolve (<a href="?chapter=55#p821">p821</a>). *Asked June 2022.*
+- Cognitive impairment does not by itself exclude rehabilitation, although **goals may be more limited**; reversible acute conditions such as delirium may delay referral until they resolve (<a href="?chapter=55#p821">p821</a>). *Asked June 2022.*
 
 **Team and mobility aids**
 
-- **Occupational therapy** trains self-care tasks such as eating, dressing and grooming; a patient may still benefit when long-term nursing care is the expected destination (<a href="?chapter=55#p823">p823</a>). *Asked June 2025.*
+- **Occupational therapy** trains self-care tasks such as eating, dressing and grooming; a patient may still benefit when long-term nursing care is the expected destination (exam point, not the book) (<a href="?chapter=55#p823">p823</a>). *Asked June 2025.*
 
 - Hold a cane in the hand **opposite the involved leg** and advance it together with that leg; a single-point cane suits mild hip abductor weakness needing minimal balance help without major weight transfer (<a href="?chapter=55#p827">p827</a>). *Asked June 2026, June 2022.*
 

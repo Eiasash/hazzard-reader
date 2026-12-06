@@ -16,7 +16,7 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 - HELP lowered the incidence of delirium by **40%** in a prospective matched comparison; delirium days and episodes also fell, but severity and recurrence did not (p198-199).
 - NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
 - Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
-- Hospital Strategies to Reduce Injuries and Develop Confidence in Elders (STRIDE) begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
+- Hospital VA STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
 - AGS (American Geriatrics Society) CoCare: Ortho co-manages hip fractures; GSV (Geriatric Surgery Verification) sets geriatric surgical standards; POSH (Perioperative Optimization of Senior Health) coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**

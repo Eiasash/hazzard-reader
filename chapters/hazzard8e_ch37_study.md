@@ -63,7 +63,7 @@ For someone who smokes or drinks heavily, the history identifies a potentially r
 
 > Current practice (not the book): Alongside nitrates, guanylate cyclase stimulators such as riociguat are contraindicated with PDE-5 inhibitors because of hypotension. [Sildenafil label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e).
 
-Sildenafil preserves the cyclic guanosine monophosphate (cyclic GMP) signal generated during arousal. A nitrate increases production of that signal, so combining the two can cause profound hypotension. An alpha blocker also lowers blood pressure. Sildenafil and vardenafil may produce a transient blue tinge to vision. Tadalafil offers a longer window of activity and avanafil may act sooner (p552).
+Sildenafil preserves the cyclic guanosine monophosphate (cyclic GMP) signal generated during arousal (mechanism not described in the book). A nitrate increases production of that signal, so combining the two can cause profound hypotension. An alpha blocker also lowers blood pressure. Sildenafil and vardenafil may produce a transient blue tinge to vision. Tadalafil offers a longer window of activity and avanafil may act sooner (p552).
 
 - Intracavernosal therapy or urethral alprostadil are alternatives; local pain, prolonged erections or fibrosis are relevant cautions (p552).
 

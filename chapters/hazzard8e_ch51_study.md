@@ -72,7 +72,7 @@ Glucocorticoid-induced osteoporosis is preventable if treatment is considered wh
 
 > **Current practice: Assessment during glucocorticoid therapy.** ACR (American College of Rheumatology) recommends fracture-risk assessment in adults receiving prednisone-equivalent **≥2.5 mg/day for >3 months**. The European Society of Endocrinology (ESE)/Endocrine Society guidance distinguishes oral stress dosing in minor illness from parenteral coverage when vomiting or hemodynamic instability is present. [ACR glucocorticoid-induced osteoporosis recommendations](https://doi.org/10.1002/acr.25240) · [ESE/Endocrine Society 2024, recommendation 3.1 and Table 8](https://doi.org/10.1210/clinem/dgae250).
 
-Key clinical risk factors (<a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#p769">p769</a>) include **age** (the single most critical contributor), current smoking, body weight **below 57.6 kg**, corticosteroid use for **more than 3 months**, prior adult fracture, and family history.
+Key clinical risk factors (<a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#p769">p769</a>) include **age** (the single most critical contributor), current smoking, body weight **below 127 lb (57.6 kg)**, corticosteroid use for **more than 3 months**, prior adult fracture, and family history.
 
 **FRAX** estimates 10-year absolute fracture risk, but its major limitation is that it **does not include falls** (<a href="?chapter=51#p770">p770</a>).
 
@@ -178,7 +178,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 
 - In the Study of Osteoporotic Fractures (SOF) cohort, **54%** of women who sustained a hip fracture had a baseline hip T-score *better* than **−2.5**, illustrating that BMD alone under-captures risk and age matters more (<a href="?chapter=51#p771">p771</a>).
 
-- **Age** is the most critical contributor to fracture risk; other important factors are a prior adult fracture, fracture in a first-degree relative, weight under **57.6 kg**, current smoking and corticosteroids for more than **3 months** (<a href="?chapter=51#p769">p769</a>).
+- **Age** is the most critical contributor to fracture risk; other important factors are a prior adult fracture, fracture in a first-degree relative, weight under **127 lb (57.6 kg)**, current smoking and corticosteroids for more than **3 months** (<a href="?chapter=51#p769">p769</a>).
 
 - A prior recent fracture is a **robust predictor** of another fracture, and the added risk is similar in men and women (<a href="?chapter=51#p769">p769</a>). *Asked June 2022.*
 

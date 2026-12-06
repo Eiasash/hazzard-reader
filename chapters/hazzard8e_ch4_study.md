@@ -16,7 +16,7 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 - Prolonged stress can overwhelm regulatory capacity and affect decision making and physical health. Assess both major events and continuing strain (p70-71).
 - Caregiving stress has immune and neuroendocrine correlates, and personality and coping also influence vulnerability and adjustment (p71).
 - Emotional trajectories vary with age, health and disability; older age does not imply uniformly poorer mood or satisfaction (p71-73).
-- Retirement is not uniformly harmful: control over timing, resources and replacement roles influence adaptation (p78).
+- Retirement is not uniformly harmful: control over timing, health and income influence adaptation (p78).
 - Widowhood, caregiving and raising grandchildren can bring substantial strain. Assess support, financial pressures, depressive symptoms and burden (p78).
 
 **Support participation and patient-defined goals**
@@ -87,7 +87,7 @@ Volunteering can provide a purposeful role, social contact, cognitive stimulatio
 
 Lifelong learning can support identity and social engagement even outside paid employment. Ask whether the person seeks new knowledge, contact with peers, an opportunity to teach or simply a routine reason to leave the house. Different activities meet those aims. Sensory access, cost, transport and provision for disability determine whether an apparently available course or group can function as a real opportunity. Meaningful engagement is better assessed by what the person gains from participation than by the number of scheduled activities (p77).
 
-Retirement is a change in income, time structure, identity and relationships. Its effect depends partly on voluntariness, timing, resources and the availability of valued replacement roles. Someone leaving an exhausting job by choice may experience relief; someone forced to stop work after illness may lose income, ordinary social contact and a valued sense of competence at once. Before attributing symptoms to “retirement,” identify which of those changes was difficult and whether work-like structure, learning, volunteering or practical financial support would address it (p77–78).
+Retirement is a change in income, time structure, identity and relationships. Its effect depends partly on voluntariness, good health and adequate income. Someone leaving an exhausting job by choice may experience relief; someone forced to stop work after illness may lose income, ordinary social contact and a valued sense of competence at once. Before attributing symptoms to “retirement,” identify which of those changes was difficult and whether work-like structure, learning, volunteering or practical financial support would address it (p77–78).
 
 Widowhood similarly involves more than sadness. The person may lose a companion, domestic partner, source of transport, shared income and connection to friends simultaneously. Assess the old division of household tasks and the current ability to manage them. Cultural expectations influence mourning and help-seeking. Grief does not automatically imply depressive disorder, but severe persistent distress and loss of function warrant specific attention. Be prepared to address both the emotional loss and the immediate practical problem that brings a person to care (p78–80).
 
@@ -159,7 +159,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **11. Which circumstances make adjustment to retirement easier?**
 
-<details><summary>Answer</summary>More control over the decision, adequate income and health, and opportunities for meaningful roles after retirement. (p78)</details>
+<details><summary>Answer</summary>More control over the decision, together with good health and adequate income. (p78)</details>
 
 **12. Why ask a surviving spouse about events before the death?**
 

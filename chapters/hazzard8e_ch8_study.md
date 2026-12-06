@@ -168,7 +168,7 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - Current practice (not the book): ASCO (2023 guideline) recommends **geriatric assessment** to identify vulnerabilities in older adults receiving systemic cancer therapy.
 
-- The best evidence that CGA is effective is for **inpatient geriatric units** and for **home assessments of young-old** patients (<a href="?chapter=8#p117">p117</a>).
+- The best evidence that CGA is effective is for **inpatient geriatric units** and for **home assessments of young-old** patients (<a href="?chapter=8#p118">p118</a>).
 
 - Geriatric comanagement of hip fracture (meta-analysis of **eight** randomized trials): fewer discharges to a higher level of care than before admission; the fall in inpatient mortality was a nonsignificant trend (<a href="?chapter=8#p130">p130</a>).
 

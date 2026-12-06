@@ -38,7 +38,7 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 
 Ask which activity the person wants to keep doing and which parts of treatment are burdensome. Record the answer so the next clinician can act on it. In the priorities-based care example, patients with explicitly identified goals had fewer tests, referrals and procedures and were more likely to have unnecessary medicines stopped. The change in treatment burden was measured from the patient's perspective (p172–173).
 
-An estimated **29%** of older US adults in a **2015** dispensing cohort filled a prescription for at least one drug on the contemporaneous Beers list of medicines to avoid. That figure describes dispensing. A review still needs the indication, expected benefit, harms and the person's goals. In a deprescribing intervention, pharmacists educated both the patient and prescriber, giving the patient a role in the decision (p174–175).
+An estimated **29%** of Medicare beneficiaries in **2015** filled a prescription for at least one drug on the contemporaneous Beers list of medicines to avoid. That figure describes dispensing. A review still needs the indication, expected benefit, harms and the person's goals. In a deprescribing intervention, pharmacists educated both the patient and prescriber, giving the patient a role in the decision (p174–175).
 
 A depression screen can start a discussion about grief or persistent low mood. Arrange follow-up for assessment and treatment when indicated. When evaluating a local program, distinguish increased screening from changes in health. The Providence example reported a doubling of fall-risk and cognitive screening and a quadrupling of fall-risk interventions after staff training (p176–177).
 
