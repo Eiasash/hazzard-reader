@@ -34,7 +34,7 @@ Study summary of Chapter 66; the book and the full chapter are the reference.
 
 **Substances, personality & adaptation**
 - Alcohol and benzodiazepine misuse can worsen cognition, falls and mental illness; withdrawal may be hazardous (p1037–1038).
-- Alcohol limit for older adults: the NIAAA recommends no more than **three** servings of alcohol in 1 day and **seven** per week, for men and women alike (p1036).
+- Alcohol limit for older adults: the National Institute on Alcohol Abuse and Alcoholism (NIAAA) recommends no more than **three** servings of alcohol in 1 day and **seven** per week, for men and women alike (p1036).
 - For alcohol withdrawal in older patients, **lorazepam, oxazepam or temazepam** are preferred; unlike in younger adults, chlordiazepoxide is not the preferred benzodiazepine (p1037).
 - Distinguish longstanding personality patterns from active illness; treat comorbid disorders and target functional problems (p1039–1040).
 - Successful aging can coexist with illness, so care should support adaptation, resilience, physical and cognitive activity, and social connection (p1040–1041).

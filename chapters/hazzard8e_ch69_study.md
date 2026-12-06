@@ -11,7 +11,7 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 
 **Fatigue assessment**
 - Ask about onset, daily pattern, aggravating and relieving factors, and effects on activity and relationships. Review sleep, medications, and depression (p1073).
-- Consider anemia, infection, electrolyte problems, malignancy and other systemic causes; new fatigue can reflect MI or heart failure. Let findings guide investigation (p1073).
+- Consider anemia, infection, electrolyte problems, malignancy and other systemic causes; new fatigue can reflect myocardial infarction (MI) or heart failure. Let findings guide investigation (p1073).
 - Fatigability relates perceived fatigue to a defined activity; this can standardize assessment but is harder to use routinely (p1072–1073).
 - In a study of 492 older primary care patients, the single question “Do you feel tired most of the time?” identified a **one-and-a-half to almost twofold** higher risk of death over 10 years (p1072).
 
@@ -32,7 +32,7 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 - In hypoxic COPD, long-term oxygen therapy improves quality of life and prolongs survival. Bilevel noninvasive ventilation can also improve quality of life and prolong survival in selected patients with COPD. In a cited trial of nasal cannula–delivered air versus oxygen (median age 65), no difference in dyspnea relief was found when patients were not hypoxic, whereas two studies of hypoxic cancer patients noted more benefit from oxygen (p1074). *Asked May 2024.*
 - **Less than half** of advanced cancer patients with dyspnea are hypoxic, which may partly explain why the value of supplemental oxygen is less clear in advanced cancer and other nonpulmonary causes of dyspnea (p1074).
 - Noninvasive ventilation may help selected patients, but mask intolerance and anxiety can cause discontinuation (p1074).
-- For a deeply obtunded patient with advanced COPD at the end of life, **CPAP** is the unsuitable comfort option: a mask-ventilation trial result cannot be transferred to someone unable to cooperate or report intolerance (p1074). *Asked September 2024.*
+- For a deeply obtunded patient with advanced COPD at the end of life, **continuous positive airway pressure (CPAP)** is the unsuitable comfort option: a mask-ventilation trial result cannot be transferred to someone unable to cooperate or report intolerance (p1074). *Asked September 2024.*
 
 ### Finding the source of distress and choosing a tolerable intervention
 

@@ -186,7 +186,7 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 
 - Heavy growth in a catheterized patient without compatible symptoms is **catheter-associated asymptomatic bacteriuria**, not CAUTI; odorous or cloudy urine alone does not make the diagnosis. Clear-cut delirium with no other cause plus suprapubic tenderness is compatible (<a href="?chapter=106#p1707">p1707</a>). *Asked May 2024.*
 
-- CAUTI culture thresholds differ: IDSA clinical criteria need at least **10³ cfu/mL** in a catheter or post-removal midstream specimen; AMDA clinical and SHEA surveillance criteria use at least **10⁵ cfu/mL**. Some symptomatic patients have only 10² cfu/mL (<a href="?chapter=106#p1707">p1707</a>).
+- CAUTI culture thresholds differ: IDSA clinical criteria need at least **10³ cfu/mL** in a catheter or post-removal midstream specimen; American Medical Directors Association (AMDA) clinical and SHEA surveillance criteria use at least **10⁵ cfu/mL**. Some symptomatic patients have only 10² cfu/mL (<a href="?chapter=106#p1707">p1707</a>).
 
 **Treating simple cystitis**
 

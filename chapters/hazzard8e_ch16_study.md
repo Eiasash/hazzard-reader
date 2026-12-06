@@ -26,7 +26,7 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 - In a US Office of Inspector General report, about **one in three** nursing-home residents had an adverse event in the first 1–2 months after admission (p221).
 - Hospital transfers can expose residents to delirium, immobility, deconditioning, infections, incontinence, catheter use and pressure injuries (p230).
 - Medication adverse effects and polypharmacy are important transition hazards; medical treatment must fit the resident's broader goals (p222, p230).
-- INTERACT care paths cover **10** of the most common conditions associated with hospital transfers, supporting on-site assessment of acute change and rapid identification of residents who need hospitalization (p230).
+- Interventions to Reduce Acute Care Transfers (INTERACT) care paths cover **10** of the most common conditions associated with hospital transfers, supporting on-site assessment of acute change and rapid identification of residents who need hospitalization (p230).
 - Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can help improve care delivery (p221, p225).
 - In the INTERACT lower respiratory infection care path, criteria for notifying the practitioner include oxygen saturation below **90%**, respiratory rate above 28/min or below 10/min, and inability to eat or drink (p233).
 

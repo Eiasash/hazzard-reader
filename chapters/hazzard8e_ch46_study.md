@@ -44,7 +44,7 @@ In bed, position patients at a **30-degree** side-lying angle; in chairs, reposi
 
 - Current practice (not the book): No fixed chair repositioning interval is set; reposition people seated out of bed frequently, and teach those who can to shift their weight as often as possible. Limit time sitting out of bed as much as possible for people with or at risk of pressure injuries; initially, after surgery, on admission to rehabilitation, on first sitting after prolonged illness, or in older adults who cannot reposition, allow at most 2 hours per session and reassess before increasing. Use a pressure-redistributing seat cushion (strong recommendation), never a ring or donut cushion, and where the chair can tilt, tilt the seat at least 30°. (International Pressure Injury Guideline, fourth edition, 2026).
 
-Most institutions use a **4-inch** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
+Most institutions use a **4-inch** (10-cm) viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
 
 Among critical care patients, prophylactic silicone foam dressings reduced heel pressure injuries to **3%** compared with **12%** without dressings and reduced sacral pressure injuries to **1%** compared with **5%**, with a number needed to treat (NNT) of **10** to prevent any injury (<a href="?chapter=46#p685">p685</a>).
 

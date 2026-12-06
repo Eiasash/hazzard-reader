@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v432'; // One page-citation style (p894, p897-898) across Summary pages and memory aids.
+const CACHE_VERSION = 'v433'; // Abbreviations written out at first use; US-only health-system lines removed; last old-style cites.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

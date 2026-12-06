@@ -12,7 +12,7 @@ Study summary of Chapter 40; the book and the full chapter are the reference.
 
 **Evidence and trial design**
 - Rapamycin, metformin and senolytics are investigational geroscience approaches; much efficacy evidence remains preclinical (p597-599).
-- In the NIA Interventions Testing Program, which uses genetically heterogeneous mice, **7 of 26 drugs** tested to date extended lifespan significantly; rapamycin, aspirin and glycine are among those named (p598).
+- In the National Institute on Aging (NIA) Interventions Testing Program, which uses genetically heterogeneous mice, **7 of 26 drugs** tested to date extended lifespan significantly; rapamycin, aspirin and glycine are among those named (p598).
 - Dasatinib plus quercetin has early human pilot evidence in specific conditions; this does not establish routine treatment for aging (p599).
 - Restricting the food intake of laboratory rodents, without malnutrition, extended lifespan by up to **40%** (first observed in the 1930s); despite important genetic and environmental variables, this basic effect has been replicated in many species, including non-human primates (p594).
 - The Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) trial studied **25% calorie restriction** in nonobese adults, reporting improvements in disease-risk measures and aging biomarkers (p599).

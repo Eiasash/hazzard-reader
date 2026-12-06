@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v433",
+      "date": "2026-12-06",
+      "changes": [
+        "Summary pages: abbreviations that were used without being written out are now spelled out at their first use on the page (78 places, for example \"Montreal Cognitive Assessment (MoCA)\", \"hyperosmolar hyperglycemic state (HHS)\"); terms already explained, trial names in citations and the Hebrew law notes are left as they are",
+        "US-only health-system rules were removed from the Summary pages (Medicare payment models and hospital penalties, Medicare hospice eligibility, the home health payment model, the Annual Wellness Visit); the clinical points beside them stay. One US measure gained its metric value (4-inch, 10-cm mattress)",
+        "The last seven book citations in the old style (with a table, figure or another chapter) now read like the rest, for example p1589–1591, Figure 100-1 and ch 76 p1173"
+      ]
+    },
+    {
       "version": "v432",
       "date": "2026-12-06",
       "changes": [
