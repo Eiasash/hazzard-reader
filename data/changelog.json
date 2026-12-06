@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v462",
+      "date": "2026-12-06",
+      "changes": [
+        "40 official explanations from the 2024 and 2025 papers now walk through the clinical reasoning for each option."
+      ]
+    },
+    {
       "version": "v461",
       "date": "2026-12-06",
       "changes": [
