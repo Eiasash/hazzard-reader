@@ -193375,7 +193375,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Some rare mutations cause familial younger-onset Alzheimer disease, whereas common APOE alleles change susceptibility to later-onset disease. The relevant distinction is the pathogenic variant a person carries.\n\n**APP on chromosome 21** encodes amyloid precursor protein, and pathogenic variants can cause autosomal dominant Alzheimer disease.\n\n**A. LARC on chromosome 12.** The name as written does not identify one of the established familial Alzheimer genes, which include APP, PSEN1 and PSEN2.\n**B. NOT3.** As written, this does not identify an established familial Alzheimer mutation. It should not be substituted for a different similarly named gene.\n**C. APOE ε2.** This allele is relatively protective. It is ε4 that increases susceptibility to later-onset Alzheimer disease.\n**D. APP on chromosome 21.** Mutations in APP on chromosome 21 are one of the three known causes of familial younger-onset Alzheimer disease (with PSEN1 on chromosome 14 and PSEN2 on chromosome 1), accounting for about 18% of younger-onset autosomal dominant cases.\n\nReference · Hazzard 8e, pp. 895, 897–898.",
+    "explanation": "Some rare variants cause autosomal dominant younger-onset Alzheimer disease. Other inherited variants change the probability of later-onset disease without causing it on their own. **A pathogenic variant of the amyloid precursor protein gene (APP) on chromosome 21 can cause familial younger-onset Alzheimer disease.**\n\n**A. LARC on chromosome 12.** The chromosome 12 pairing does not identify one of the three established familial genes. The two presenilin genes are on chromosomes 14 and 1.\n**B. NOT3.** This designation identifies neither amyloid precursor protein nor either presenilin, the three proteins implicated in the classic autosomal dominant form.\n**C. Apolipoprotein E epsilon 2.** This allele is relatively protective. The epsilon 4 allele increases susceptibility to later-onset Alzheimer disease.\n**D. APP on chromosome 21.** Inherited pathogenic variants in this gene account for about 18% of younger-onset autosomal dominant cases. The risk relates to the variant, rather than simply carrying the normal gene.\n\nReference · Hazzard 8e, pp. 895, 897–898.",
     "ref": "Hazzard 8e · p. 897",
     "images": [],
     "topic": 6,
@@ -193393,34 +193393,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". LARC on chromosome 12.** The name as written does not identify one of the established familial Alzheimer genes, which include APP, PSEN1 and PSEN2."
+          "body": ". LARC on chromosome 12.** The chromosome 12 pairing does not identify one of the three established familial genes. The two presenilin genes are on chromosomes 14 and 1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". NOT3.** As written, this does not identify an established familial Alzheimer mutation. It should not be substituted for a different similarly named gene."
+          "body": ". NOT3.** This designation identifies neither amyloid precursor protein nor either presenilin, the three proteins implicated in the classic autosomal dominant form."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". APOE ε2.** This allele is relatively protective. It is ε4 that increases susceptibility to later-onset Alzheimer disease."
+          "body": ". Apolipoprotein E epsilon 2.** This allele is relatively protective. The epsilon 4 allele increases susceptibility to later-onset Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". APP on chromosome 21.** Mutations in APP on chromosome 21 are one of the three known causes of familial younger-onset Alzheimer disease (with PSEN1 on chromosome 14 and PSEN2 on chromosome 1), accounting for about 18% of younger-onset autosomal dominant cases."
+          "body": ". APP on chromosome 21.** Inherited pathogenic variants in this gene account for about 18% of younger-onset autosomal dominant cases. The risk relates to the variant, rather than simply carrying the normal gene."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Some rare mutations cause familial younger-onset Alzheimer disease, whereas common APOE alleles change susceptibility to later-onset disease. The relevant distinction is the pathogenic variant a person carries.\n\n**APP on chromosome 21** encodes amyloid precursor protein, and pathogenic variants can cause autosomal dominant Alzheimer disease.\n"
+        "text": "Some rare variants cause autosomal dominant younger-onset Alzheimer disease. Other inherited variants change the probability of later-onset disease without causing it on their own. **A pathogenic variant of the amyloid precursor protein gene (APP) on chromosome 21 can cause familial younger-onset Alzheimer disease.**\n"
       },
       {
         "options": [
@@ -193463,7 +193463,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Aphasia is sorted by three bedside tests: how fluently the person speaks, whether they understand and whether they can repeat. This patient produces only short fragments, follows commands and cannot repeat a sentence.\n\n**Short, effortful phrases with preserved command-following and impaired repetition are the nonfluent (Broca) pattern.** Hazzard's Table 9-4 lists Broca aphasia as nonfluent, with impaired repetition, good spoken comprehension and hemiparesis.\n\n**A. Fluent aphasia** Fluent aphasias have normal or excessive amounts of speech with preserved phrase length; this patient produces only fragments.\n**B. Conduction aphasia** Repetition is impaired, but conduction aphasia is fluent; the very limited output argues against it.\n**C. Nonfluent aphasia** Reduced output with short replies, preserved command-following and impaired repetition fit Broca aphasia. Right arm weakness fits a superior-division infarct of the left middle cerebral artery (MCA), which typically causes contralateral weakness, expressive aphasia or both.\n**D. Anomic aphasia** Pure anomia is fluent and repetition is normal, so failed repetition argues against it.\n\nReference · Hazzard 8e, pp. 138–139, Table 9-4; p. 958. Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–13.",
+    "explanation": "Three bedside observations help classify aphasia: spontaneous speech, comprehension and repetition. **Short, effortful phrases, preserved ability to follow commands and poor repetition fit nonfluent aphasia of the Broca type.**\n\n**A. Fluent aphasia.** Phrase length and flow remain relatively normal even when word choice is impaired. This man can produce only short fragments.\n**B. Conduction aphasia.** Repetition is impaired, but spontaneous speech remains fluent.\n**C. Nonfluent aphasia.** He understands simple commands and tries to answer, but speech is sparse and effortful. Associated right arm weakness fits injury in the left cerebral hemisphere.\n**D. Anomic aphasia.** Word finding is impaired, but conversation is usually fluent and repetition relatively preserved.\n\nReference · Stroke Rehabilitation Clinician Handbook (2020), chapter 1, pp. 11–13. Hazzard 8e, pp. 138–139, 958.",
     "ref": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12",
     "images": [],
     "topic": 20,
@@ -193481,34 +193481,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fluent aphasia** Fluent aphasias have normal or excessive amounts of speech with preserved phrase length; this patient produces only fragments."
+          "body": ". Fluent aphasia.** Phrase length and flow remain relatively normal even when word choice is impaired. This man can produce only short fragments."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Conduction aphasia** Repetition is impaired, but conduction aphasia is fluent; the very limited output argues against it."
+          "body": ". Conduction aphasia.** Repetition is impaired, but spontaneous speech remains fluent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nonfluent aphasia** Reduced output with short replies, preserved command-following and impaired repetition fit Broca aphasia. Right arm weakness fits a superior-division infarct of the left middle cerebral artery (MCA), which typically causes contralateral weakness, expressive aphasia or both."
+          "body": ". Nonfluent aphasia.** He understands simple commands and tries to answer, but speech is sparse and effortful. Associated right arm weakness fits injury in the left cerebral hemisphere."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anomic aphasia** Pure anomia is fluent and repetition is normal, so failed repetition argues against it."
+          "body": ". Anomic aphasia.** Word finding is impaired, but conversation is usually fluent and repetition relatively preserved."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Aphasia is sorted by three bedside tests: how fluently the person speaks, whether they understand and whether they can repeat. This patient produces only short fragments, follows commands and cannot repeat a sentence.\n\n**Short, effortful phrases with preserved command-following and impaired repetition are the nonfluent (Broca) pattern.** Hazzard's Table 9-4 lists Broca aphasia as nonfluent, with impaired repetition, good spoken comprehension and hemiparesis.\n"
+        "text": "Three bedside observations help classify aphasia: spontaneous speech, comprehension and repetition. **Short, effortful phrases, preserved ability to follow commands and poor repetition fit nonfluent aphasia of the Broca type.**\n"
       },
       {
         "options": [
@@ -193531,7 +193531,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 138–139, Table 9-4; p. 958. Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–13."
+        "text": "\nReference · Stroke Rehabilitation Clinician Handbook (2020), chapter 1, pp. 11–13. Hazzard 8e, pp. 138–139, 958."
       }
     ]
   },
@@ -193842,7 +193842,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Time to benefit is the time needed for treatment to prevent a defined number of events. In six blood-pressure target trials enrolling adults aged 60 or older, **intensive treatment prevented one major cardiovascular event per 100 people treated for about three years**.\n\n**A. No demonstrated benefit after age 60** — Major cardiovascular events were less frequent with intensive treatment. The pooled hazard ratio was 0.79 (95% confidence interval [CI] 0.71–0.88).\n**B. One event per 100 in three years** — A one-percentage-point absolute reduction took an estimated 34.4 months (95% CI 22.7–59.8). A smaller benefit of one event per 200 took 19.1 months.\n**C. Only if life expectancy exceeds five years** — There was no fixed five-year cutoff. Weigh prognosis and the early risks of hypotension or kidney injury against the expected time to benefit.\n**D. Benefit only in diabetes** — The trials included adults with and without diabetes. Diabetes was not a necessary condition for benefit.\n\nReference · Chen et al., JAMA Internal Medicine 2022, pp. 660–667, doi:10.1001/jamainternmed.2022.1657.\n\nUpdate: Chen et al. erratum, JAMA Internal Medicine 2022 - Corrects the original Key Points transposition (\"100 and 200 patients\" to \"200 and 100 patients\"), confirming 19.1 months to prevent 1 MACE per 200 patients and 34.4 months (about 3 years) per 100 patients.",
+    "explanation": "Time to benefit depends on how large an absolute benefit is being sought. **In adults aged 60 or older with hypertension, about three years of intensive blood pressure treatment were needed to prevent one major adverse cardiovascular event per 100 people treated.**\n\n**A. No demonstrated benefit at age 60 or older.** The pooled trials found fewer major cardiovascular events with intensive treatment.\n**B. One event prevented per 100 people in three years.** The estimated time was 34.4 months, with a 95% confidence interval of 22.7 to 59.8 months. Preventing one event per 200 people required a smaller absolute effect and took an estimated 19.1 months.\n**C. Treat only if life expectancy exceeds five years.** Five years is not a universal cutoff. Consider the size and timing of the expected benefit alongside near-term adverse effects.\n**D. Benefit limited to diabetes.** The trials included older adults with hypertension and were not confined to people with diabetes.\n\nReference · Chen et al., JAMA Internal Medicine (2022), pp. 660–667, corrected Key Points. DOI 10.1001/jamainternmed.2022.1657.",
     "ref": "Time to Clinical Benefit — JAMA, June 2022",
     "images": [],
     "topic": 19,
@@ -193859,34 +193859,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No demonstrated benefit after age 60** — Major cardiovascular events were less frequent with intensive treatment. The pooled hazard ratio was 0.79 (95% confidence interval [CI] 0.71–0.88)."
+          "body": ". No demonstrated benefit at age 60 or older.** The pooled trials found fewer major cardiovascular events with intensive treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One event per 100 in three years** — A one-percentage-point absolute reduction took an estimated 34.4 months (95% CI 22.7–59.8). A smaller benefit of one event per 200 took 19.1 months."
+          "body": ". One event prevented per 100 people in three years.** The estimated time was 34.4 months, with a 95% confidence interval of 22.7 to 59.8 months. Preventing one event per 200 people required a smaller absolute effect and took an estimated 19.1 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Only if life expectancy exceeds five years** — There was no fixed five-year cutoff. Weigh prognosis and the early risks of hypotension or kidney injury against the expected time to benefit."
+          "body": ". Treat only if life expectancy exceeds five years.** Five years is not a universal cutoff. Consider the size and timing of the expected benefit alongside near-term adverse effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Benefit only in diabetes** — The trials included adults with and without diabetes. Diabetes was not a necessary condition for benefit."
+          "body": ". Benefit limited to diabetes.** The trials included older adults with hypertension and were not confined to people with diabetes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Time to benefit is the time needed for treatment to prevent a defined number of events. In six blood-pressure target trials enrolling adults aged 60 or older, **intensive treatment prevented one major cardiovascular event per 100 people treated for about three years**.\n"
+        "text": "Time to benefit depends on how large an absolute benefit is being sought. **In adults aged 60 or older with hypertension, about three years of intensive blood pressure treatment were needed to prevent one major adverse cardiovascular event per 100 people treated.**\n"
       },
       {
         "options": [
@@ -193909,7 +193909,7 @@
         ]
       },
       {
-        "text": "\nReference · Chen et al., JAMA Internal Medicine 2022, pp. 660–667, doi:10.1001/jamainternmed.2022.1657.\n\nUpdate: Chen et al. erratum, JAMA Internal Medicine 2022 - Corrects the original Key Points transposition (\"100 and 200 patients\" to \"200 and 100 patients\"), confirming 19.1 months to prevent 1 MACE per 200 patients and 34.4 months (about 3 years) per 100 patients."
+        "text": "\nReference · Chen et al., JAMA Internal Medicine (2022), pp. 660–667, corrected Key Points. DOI 10.1001/jamainternmed.2022.1657."
       }
     ]
   },
@@ -195336,7 +195336,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "הלקט מציג את שיעור בני 65 ומעלה החיים בקהילה המתקשים מאוד או אינם יכולים כלל לבצע פעולות יומיומיות, לפי קבוצות גיל. השיעורים עולים בחדות עם הגיל.\n\n**בקרב בני 75 ומעלה, 36.8% מתקשים מאוד או אינם יכולים כלל ללכת או לעלות במדרגות (37% באינפוגרפיקה), לעומת 18.6% בגילי 65–74, בממוצע 2020–2022.**\n\n**א. יותר גברים מקבלים גמלת סיעוד.** בכל קבוצות הגיל שיעור המקבלים גבוה יותר בנשים: בגילי 80–84, 43% מהגברים לעומת 59% מהנשים, ובבני 85 ומעלה 63% לעומת 75%.\n**ב. קושי בהליכה או במדרגות.** 36.8% מבני 75 ומעלה מתקשים בכך, כלומר יותר מ־30%.\n**ג. רוב בני 65 ומעלה זקוקים לעזרה במשק הבית.** 22.6% מבני 65 ומעלה בקהילה מתקשים מאוד או אינם יכולים לבצע פעולות משק בית (15% בגילי 65–74 ו־36% בבני 75 ומעלה), הרחק מתחת למחצית.\n**ד. רובם מעסיקים עזרה בתשלום.** עזרה בתשלום מעסיקים 19% מבני 65–74 ו־41% מבני 75 ומעלה, כך שאין רוב באף קבוצת גיל.\n\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 36, 41, 134, לוח 2.16.",
+    "explanation": "בקרב זקנים החיים בקהילה, קושי בהליכה, בעלייה במדרגות ובניהול משק הבית נעשה שכיח יותר עם הגיל. **בשנים 2020 עד 2022 בממוצע, 36.8% מבני 75 ומעלה התקשו מאוד או לא יכלו ללכת או לעלות במדרגות, לעומת 18.6% מבני 65 עד 74.**\n\n**א. יותר גברים מקבלים גמלת סיעוד.** בכל קבוצות הגיל שיעור המקבלים גבוה יותר בנשים: בגילי 80–84, 43% מהגברים לעומת 59% מהנשים, ובבני 85 ומעלה 63% לעומת 75%.\n**ב. קושי בהליכה או במדרגות.** 36.8% מבני 75 ומעלה מתקשים בכך, כלומר יותר מ־30%.\n**ג. רוב בני 65 ומעלה זקוקים לעזרה במשק הבית.** 22.6% מבני 65 ומעלה בקהילה מתקשים מאוד או אינם יכולים לבצע פעולות משק בית (15% בגילי 65–74 ו־36% בבני 75 ומעלה), הרחק מתחת למחצית.\n**ד. רובם מעסיקים עזרה בתשלום.** עזרה בתשלום מעסיקים 19% מבני 65–74 ו־41% מבני 75 ומעלה, כך שאין רוב באף קבוצת גיל.\n\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 36, 41, 134, לוח 2.16.",
     "ref": "לקט נתונים אינפוגרפי",
     "images": [],
     "topic": 1,
@@ -195390,7 +195390,7 @@
     ],
     "explanationParts": [
       {
-        "text": "הלקט מציג את שיעור בני 65 ומעלה החיים בקהילה המתקשים מאוד או אינם יכולים כלל לבצע פעולות יומיומיות, לפי קבוצות גיל. השיעורים עולים בחדות עם הגיל.\n\n**בקרב בני 75 ומעלה, 36.8% מתקשים מאוד או אינם יכולים כלל ללכת או לעלות במדרגות (37% באינפוגרפיקה), לעומת 18.6% בגילי 65–74, בממוצע 2020–2022.**\n"
+        "text": "בקרב זקנים החיים בקהילה, קושי בהליכה, בעלייה במדרגות ובניהול משק הבית נעשה שכיח יותר עם הגיל. **בשנים 2020 עד 2022 בממוצע, 36.8% מבני 75 ומעלה התקשו מאוד או לא יכלו ללכת או לעלות במדרגות, לעומת 18.6% מבני 65 עד 74.**\n"
       },
       {
         "options": [
@@ -197703,7 +197703,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Walking includes single support and double support, when both feet contact the ground. The question asks which gait change is typical of older age.\n\n**With age, the proportion of the gait cycle spent with both feet on the ground (double support time) increases, while gait speed slows and step length decreases.**\n\n**A. Internal foot rotation.** Older people tend to have greater external, not internal, rotation of the foot.\n**B. Knee compensates for hip loss.** Older people generate less power from the ankle and compensate with more hip flexion, not with knee motion.\n**C. Longer double support.** Both feet are in contact with the ground for a larger part of the gait cycle.\n**D. General ankle flexion.** The characteristic ankle change is less power generated from the ankle, not a tendency to ankle flexion.\n\nReference · Hazzard 8e, p. 747.",
+    "explanation": "During walking, body weight shifts between periods of single support and periods when both feet contact the ground. **Older adults typically spend a larger proportion of the gait cycle in double support, with slower walking speed and shorter steps.**\n\n**A. Internal foot rotation.** Older people tend to have greater external, not internal, rotation of the foot.\n**B. Knee compensates for hip loss.** Older people generate less power from the ankle and compensate with more hip flexion, not with knee motion.\n**C. Longer double support.** Both feet are in contact with the ground for a larger part of the gait cycle.\n**D. General ankle flexion.** The characteristic ankle change is less power generated from the ankle, not a tendency to ankle flexion.\n\nReference · Hazzard 8e, p. 747.",
     "ref": "Hazzard 8e · p. 747",
     "images": [],
     "topic": 4,
@@ -197756,7 +197756,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Walking includes single support and double support, when both feet contact the ground. The question asks which gait change is typical of older age.\n\n**With age, the proportion of the gait cycle spent with both feet on the ground (double support time) increases, while gait speed slows and step length decreases.**\n"
+        "text": "During walking, body weight shifts between periods of single support and periods when both feet contact the ground. **Older adults typically spend a larger proportion of the gait cycle in double support, with slower walking speed and shorter steps.**\n"
       },
       {
         "options": [
@@ -198791,7 +198791,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Primary-prevention implantable cardioverter-defibrillators (ICDs) reduce the risk of sudden cardiac death (SCD) and total mortality in selected patients. In ischemic cardiomyopathy, the primary-prevention criteria are more than 40 days after myocardial infarction (MI) or more than 90 days after revascularization, a left ventricular ejection fraction (LVEF) of 35% or less with New York Heart Association (NYHA) class II–III symptoms (or LVEF below 30% with NYHA class I), on guideline-directed medical therapy.\n\n**An LVEF of 35% with NYHA class III symptoms six months after MI meets the primary-prevention criteria (more than 40 days post-MI, LVEF 35% or less, NYHA class II–III).**\n\n**A. LVEF 35%, NYHA class III, six months post-MI** — This fulfills the LVEF, symptom-class and post-infarction timing requirements for primary prevention.\n**B. LVEF 30%, NYHA class IV, two weeks post-MI** — Two weeks is inside the 40-day post-infarction waiting period, and the criteria list NYHA class II–III, not class IV.\n**C. LVEF 45%, NYHA class II, six months post-MI with ventricular fibrillation** — An LVEF of 45% exceeds the primary-prevention cutoff. The stem ties the ventricular fibrillation (VF) to the infarction, and cardiac arrest owing to VF qualifies for secondary prevention only when not related to a transient or reversible cause (eg, acute myocardial infarction).\n**D. LVEF 25%, NYHA class II, one month after coronary artery bypass grafting (CABG)** — After revascularization the criteria require more than 90 days, so one month after CABG is too early.\n\nReference · Hazzard 8e, pp. 1206–1207; 2017 AHA/ACC/HRS ventricular arrhythmia guideline, §§7.1.1–7.1.2.",
+    "explanation": "Primary-prevention implantable cardioverter-defibrillators (ICDs) reduce the risk of sudden cardiac death (SCD) and total mortality in selected patients. In ischemic cardiomyopathy, the primary-prevention criteria are more than 40 days after myocardial infarction (MI) or more than 90 days after revascularization, a left ventricular ejection fraction (LVEF) of 35% or less with New York Heart Association (NYHA) class II–III symptoms (or LVEF below 30% with NYHA class I), on guideline-directed medical therapy.\n\n**An LVEF of 35% with NYHA class III symptoms six months after MI meets the primary-prevention criteria (more than 40 days post-MI, LVEF 35% or less, NYHA class II–III).**\n\n**A. LVEF 35%, NYHA class III, six months post-MI** — This fulfills the LVEF, symptom-class and post-infarction timing requirements for primary prevention.\n**B. LVEF 30%, NYHA class IV, two weeks post-MI** — Two weeks is inside the 40-day post-infarction waiting period, and the criteria list NYHA class II–III, not class IV.\n**C. Ejection fraction of 45% with ventricular fibrillation during the infarction.** The ventricular function is above the threshold for primary prevention. For secondary prevention, ask whether the arrhythmia had a transient or reversible trigger, such as acute ischemia, or persisted after that trigger resolved.\n**D. LVEF 25%, NYHA class II, one month after coronary artery bypass grafting (CABG)** — After revascularization the criteria require more than 90 days, so one month after CABG is too early.\n\nReference · Hazzard 8e, pp. 1206–1207; 2017 AHA/ACC/HRS ventricular arrhythmia guideline, §§7.1.1–7.1.2.",
     "ref": "Hazzard 8e · p. 1206-1207",
     "images": [],
     "topic": 18,
@@ -198823,7 +198823,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". LVEF 45%, NYHA class II, six months post-MI with ventricular fibrillation** — An LVEF of 45% exceeds the primary-prevention cutoff. The stem ties the ventricular fibrillation (VF) to the infarction, and cardiac arrest owing to VF qualifies for secondary prevention only when not related to a transient or reversible cause (eg, acute myocardial infarction)."
+          "body": ". Ejection fraction of 45% with ventricular fibrillation during the infarction.** The ventricular function is above the threshold for primary prevention. For secondary prevention, ask whether the arrhythmia had a transient or reversible trigger, such as acute ischemia, or persisted after that trigger resolved."
         }
       ],
       [
@@ -199345,7 +199345,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Simplifying a complex basal-bolus insulin regimen reduces injection burden and hypoglycemia risk in older adults with type 2 diabetes. The ADA 2022 insulin simplification algorithm keeps basal insulin and replaces mealtime insulin doses of 10 units or less with a noninsulin agent.\n\n**Each mealtime dose here is 6 units of insulin glulisine (Apidra), so replacing it with once-daily sitagliptin while continuing basal insulin simplifies the regimen.**\n\n**A. Replace atorvastatin with bezafibrate.** Established coronary artery disease warrants continued statin therapy, and fish oil or fenofibrate is reserved for fasting triglycerides above 500 mg/dL, not 124 mg/dL.\n**B. Stop metformin.** Metformin is contraindicated below an estimated glomerular filtration rate (eGFR) of 30 mL/min/1.73 m²; at 52, monitor renal function instead.\n**C. Stop empagliflozin.** Sodium-glucose cotransporter-2 (SGLT2) inhibitors slow chronic kidney disease progression, and no adverse effect calling for withdrawal is described. Hazzard is more cautious than the ADA at this kidney function: use \"when the eGFR is 30 to 60 mL/min/1.73 m2 varies with the specific product but may be best to avoid until more data are available\" (p. 1580).\n**D. Replace prandial Apidra with sitagliptin.** Because each mealtime insulin dose is 10 units or less, switching to once-daily sitagliptin simplifies therapy; at eGFR 52 mL/min/1.73 m², sitagliptin is given at its standard 100 mg daily dose (reduced to 50 mg at eGFR 30 to below 45 and 25 mg below 30) with ongoing glucose and renal monitoring.\n\nReference · ADA, Older Adults, 2022, Figure 13.1 (S201); Hazzard 8e, p. 1572, Table 99-8, and pp. 1576, 1580.",
+    "explanation": "An older adult using several daily insulin injections may be able to maintain an individualized glucose target with a simpler regimen. **Here each mealtime glulisine dose is only 6 units. Replacing the mealtime insulin with sitagliptin while continuing basal insulin can reduce injection burden and hypoglycemia risk.**\n\n**A. Replace atorvastatin with bezafibrate.** Established coronary disease is an indication for a statin. The triglyceride level does not support exchanging it for a fibrate.\n**B. Stop metformin.** An estimated glomerular filtration rate of 52 mL/min per 1.73 m² does not by itself require stopping metformin. Monitor renal function.\n**C. Stop empagliflozin.** At this level of kidney function, with albuminuria and coronary disease, there can be cardiorenal benefit. No intolerance or acute illness requiring interruption is described.\n**D. Replace mealtime glulisine with sitagliptin.** When each mealtime dose is 10 units or less, stopping the prandial component and using a noninsulin agent is one simplification strategy. Follow home glucose readings after the change.\n\nReference · American Diabetes Association, Older Adults: Standards of Medical Care in Diabetes (2022), Figure 13.1, p. S201. Hazzard 8e, pp. 1572, 1576, 1580.",
     "ref": "ADA Older Adults · Figure 13.1",
     "images": [],
     "topic": 22,
@@ -199363,34 +199363,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace atorvastatin with bezafibrate.** Established coronary artery disease warrants continued statin therapy, and fish oil or fenofibrate is reserved for fasting triglycerides above 500 mg/dL, not 124 mg/dL."
+          "body": ". Replace atorvastatin with bezafibrate.** Established coronary disease is an indication for a statin. The triglyceride level does not support exchanging it for a fibrate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop metformin.** Metformin is contraindicated below an estimated glomerular filtration rate (eGFR) of 30 mL/min/1.73 m²; at 52, monitor renal function instead."
+          "body": ". Stop metformin.** An estimated glomerular filtration rate of 52 mL/min per 1.73 m² does not by itself require stopping metformin. Monitor renal function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop empagliflozin.** Sodium-glucose cotransporter-2 (SGLT2) inhibitors slow chronic kidney disease progression, and no adverse effect calling for withdrawal is described. Hazzard is more cautious than the ADA at this kidney function: use \"when the eGFR is 30 to 60 mL/min/1.73 m2 varies with the specific product but may be best to avoid until more data are available\" (p. 1580)."
+          "body": ". Stop empagliflozin.** At this level of kidney function, with albuminuria and coronary disease, there can be cardiorenal benefit. No intolerance or acute illness requiring interruption is described."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace prandial Apidra with sitagliptin.** Because each mealtime insulin dose is 10 units or less, switching to once-daily sitagliptin simplifies therapy; at eGFR 52 mL/min/1.73 m², sitagliptin is given at its standard 100 mg daily dose (reduced to 50 mg at eGFR 30 to below 45 and 25 mg below 30) with ongoing glucose and renal monitoring."
+          "body": ". Replace mealtime glulisine with sitagliptin.** When each mealtime dose is 10 units or less, stopping the prandial component and using a noninsulin agent is one simplification strategy. Follow home glucose readings after the change."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Simplifying a complex basal-bolus insulin regimen reduces injection burden and hypoglycemia risk in older adults with type 2 diabetes. The ADA 2022 insulin simplification algorithm keeps basal insulin and replaces mealtime insulin doses of 10 units or less with a noninsulin agent.\n\n**Each mealtime dose here is 6 units of insulin glulisine (Apidra), so replacing it with once-daily sitagliptin while continuing basal insulin simplifies the regimen.**\n"
+        "text": "An older adult using several daily insulin injections may be able to maintain an individualized glucose target with a simpler regimen. **Here each mealtime glulisine dose is only 6 units. Replacing the mealtime insulin with sitagliptin while continuing basal insulin can reduce injection burden and hypoglycemia risk.**\n"
       },
       {
         "options": [
@@ -199413,7 +199413,7 @@
         ]
       },
       {
-        "text": "\nReference · ADA, Older Adults, 2022, Figure 13.1 (S201); Hazzard 8e, p. 1572, Table 99-8, and pp. 1576, 1580."
+        "text": "\nReference · American Diabetes Association, Older Adults: Standards of Medical Care in Diabetes (2022), Figure 13.1, p. S201. Hazzard 8e, pp. 1572, 1576, 1580."
       }
     ]
   },
@@ -201566,7 +201566,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "The Abbreviated Mental Test-4 (AMT4) is the four-question cognitive item of the 4 Assessment Test (4AT) delirium screen. The question asks which option is not one of its four questions.\n\n**The patient's name is not an AMT4 question: its four items are age, date of birth, place (the name of the hospital or building) and current year.**\n\n**A. Age.** Age is one of the four AMT4 questions.\n**B. Date of birth.** Date of birth is a separate AMT4 question from age.\n**C. Current year.** The year tests orientation in time. The other orientation item asks for the name of the hospital or building.\n**D. Name.** In the 4AT the patient is asked to state name and address to assist rating alertness, a separate item. Neither answer is scored in the AMT4.\n\nReference · Hazzard 8e, p. 211, Figure 15-2.",
+    "explanation": "The four-item Abbreviated Mental Test (AMT4) assesses orientation and personal information. It forms part of the 4 A’s Test for delirium. **It asks age, date of birth, place and current year. It does not ask the patient's name.**\n\n**A. Age.** Age is one of the four AMT4 questions.\n**B. Date of birth.** Date of birth is a separate AMT4 question from age.\n**C. Current year.** The year tests orientation in time. The other orientation item asks for the name of the hospital or building.\n**D. Name.** In the 4AT the patient is asked to state name and address to assist rating alertness, a separate item. Neither answer is scored in the AMT4.\n\nReference · Hazzard 8e, p. 211, Figure 15-2.",
     "ref": "Hazzard 8e · p. 211 · Figure 15-2",
     "images": [],
     "topic": 2,
@@ -201619,7 +201619,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The Abbreviated Mental Test-4 (AMT4) is the four-question cognitive item of the 4 Assessment Test (4AT) delirium screen. The question asks which option is not one of its four questions.\n\n**The patient's name is not an AMT4 question: its four items are age, date of birth, place (the name of the hospital or building) and current year.**\n"
+        "text": "The four-item Abbreviated Mental Test (AMT4) assesses orientation and personal information. It forms part of the 4 A’s Test for delirium. **It asks age, date of birth, place and current year. It does not ask the patient's name.**\n"
       },
       {
         "options": [
@@ -212533,7 +212533,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "The Abbreviated Mental Test-4 (AMT4) is a four-question cognitive screen used inside the 4 Assessment Test (4AT) for delirium and in emergency department (ED) dementia screening. The question asks what kind of questions it contains.\n\n**Besides age and date of birth, the AMT4 asks the name of the place (hospital or building) and the current year, which test orientation to place and time; it asks nothing about function, health status or medications.**\n\n**A. Orientation.** Place and year test orientation to place and time. Age and date of birth complete the four questions.\n**B. Function.** Needing help to bathe, dress or manage medicines is part of a functional history. None of these activities is asked in the AMT4.\n**C. Health status.** The AMT4 asks no questions about illnesses or perceived health.\n**D. Drug treatment.** The AMT4 asks nothing about medications. A medication history is still part of the search for delirium triggers, since medication changes can precipitate delirium.\n\nReference · Hazzard 8e, pp. 211–212, Figures 15-2 and 15-3.",
+    "explanation": "The four-item Abbreviated Mental Test (AMT4) is used in brief cognitive assessment and as part of the 4 A’s Test for delirium. **Alongside age and date of birth, it asks where the person is and what year it is.** These two items assess orientation to place and time.\n\n**A. Orientation.** Place and year test orientation to place and time. Age and date of birth complete the four questions.\n**B. Function.** Needing help to bathe, dress or manage medicines is part of a functional history. None of these activities is asked in the AMT4.\n**C. Health status.** The AMT4 asks no questions about illnesses or perceived health.\n**D. Drug treatment.** The AMT4 asks nothing about medications. A medication history is still part of the search for delirium triggers, since medication changes can precipitate delirium.\n\nReference · Hazzard 8e, pp. 211–212, Figures 15-2 and 15-3.",
     "ref": "Hazzard 8e · p. 210 · Figure 15-2",
     "images": [],
     "topic": 2,
@@ -212580,7 +212580,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The Abbreviated Mental Test-4 (AMT4) is a four-question cognitive screen used inside the 4 Assessment Test (4AT) for delirium and in emergency department (ED) dementia screening. The question asks what kind of questions it contains.\n\n**Besides age and date of birth, the AMT4 asks the name of the place (hospital or building) and the current year, which test orientation to place and time; it asks nothing about function, health status or medications.**\n"
+        "text": "The four-item Abbreviated Mental Test (AMT4) is used in brief cognitive assessment and as part of the 4 A’s Test for delirium. **Alongside age and date of birth, it asks where the person is and what year it is.** These two items assess orientation to place and time.\n"
       },
       {
         "options": [
@@ -213634,7 +213634,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Age-related hearing loss (ARHL, presbycusis) is the most common sensory impairment in older adults. It is multifactorial, combining genetic predisposition with lifetime insults to the hearing organ, and it is modified by sex and by diseases such as diabetes and cardiovascular disease.\n\n**About 55% of age-related hearing loss in older adults can be ascribed to heritability (Framingham Heart Study), and a simple screening question or questionnaire is the most convenient way to assess it.** Both B and D count as correct for this item; an audiogram then gives a more quantitative evaluation.\n\n**A. Unaffected by diabetes or vascular disease.** Good evidence exists for diabetes and cardiovascular disease as risk factors: both promote hearing loss and cochlear pathology, and all conditions that affect blood vessels have been implicated.\n**B. Hereditary component in more than half of cases.** Comparing sibling and parent–child pairs with spousal pairs in the Framingham Heart Study showed significant inherited effects, with about 55% of age-related hearing loss attributable to heritability.\n**C. No sex difference in prevalence.** Men develop age-related hearing loss earlier than women, beginning in their late 30s to early 40s; women match men's deficits only in later decades.\n**D. Diagnosis based on geriatric clinic screening.** Asking \"Do you have a hearing problem?\" or using the Hearing Handicap Inventory for the Elderly-Short (HHIE-S) questionnaire is the most convenient assessment criterion, while an audiogram gives a more quantitative evaluation.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, NEJM 2024, pp. 1506–1507.",
+    "explanation": "Age-related hearing loss reflects inherited susceptibility, health conditions and lifetime exposures. **A family study estimated heritability at about 55%. A brief clinic screen can identify suspected hearing loss, while audiometry measures and confirms the deficit.**\n\n**A. Unaffected by diabetes or vascular disease.** Both diabetes and cardiovascular disease can contribute to cochlear injury and hearing decline.\n**B. An inherited component in more than half of cases.** The estimate of about 55% describes variation in hearing loss attributable to inherited differences in the population studied. It cannot identify a genetic cause in a specified percentage of individual patients.\n**C. Equal occurrence in men and women.** On average, age-related hearing loss begins earlier in men. Differences can narrow in later life.\n**D. Diagnosis by clinic screening.** A history, screening question or bedside test may reveal hearing difficulty. Examine for competing causes and use audiometry to confirm and characterize hearing loss when indicated.\n\nReference · Hazzard 8e, pp. 489–491, 493. Lin, Age-Related Hearing Loss, New England Journal of Medicine (2024), pp. 1506–1507.\n\nKey note: A heritability estimate of 55% refers to variation in a population, not to the percentage of individuals whose hearing loss has a genetic cause. A clinic screen detects suspected loss, while audiometry confirms and characterizes it.",
     "ref": "Hazzard 8e",
     "images": [],
     "topic": 37,
@@ -213663,34 +213663,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unaffected by diabetes or vascular disease.** Good evidence exists for diabetes and cardiovascular disease as risk factors: both promote hearing loss and cochlear pathology, and all conditions that affect blood vessels have been implicated."
+          "body": ". Unaffected by diabetes or vascular disease.** Both diabetes and cardiovascular disease can contribute to cochlear injury and hearing decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hereditary component in more than half of cases.** Comparing sibling and parent–child pairs with spousal pairs in the Framingham Heart Study showed significant inherited effects, with about 55% of age-related hearing loss attributable to heritability."
+          "body": ". An inherited component in more than half of cases.** The estimate of about 55% describes variation in hearing loss attributable to inherited differences in the population studied. It cannot identify a genetic cause in a specified percentage of individual patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No sex difference in prevalence.** Men develop age-related hearing loss earlier than women, beginning in their late 30s to early 40s; women match men's deficits only in later decades."
+          "body": ". Equal occurrence in men and women.** On average, age-related hearing loss begins earlier in men. Differences can narrow in later life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diagnosis based on geriatric clinic screening.** Asking \"Do you have a hearing problem?\" or using the Hearing Handicap Inventory for the Elderly-Short (HHIE-S) questionnaire is the most convenient assessment criterion, while an audiogram gives a more quantitative evaluation."
+          "body": ". Diagnosis by clinic screening.** A history, screening question or bedside test may reveal hearing difficulty. Examine for competing causes and use audiometry to confirm and characterize hearing loss when indicated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Age-related hearing loss (ARHL, presbycusis) is the most common sensory impairment in older adults. It is multifactorial, combining genetic predisposition with lifetime insults to the hearing organ, and it is modified by sex and by diseases such as diabetes and cardiovascular disease.\n\n**About 55% of age-related hearing loss in older adults can be ascribed to heritability (Framingham Heart Study), and a simple screening question or questionnaire is the most convenient way to assess it.** Both B and D count as correct for this item; an audiogram then gives a more quantitative evaluation.\n"
+        "text": "Age-related hearing loss reflects inherited susceptibility, health conditions and lifetime exposures. **A family study estimated heritability at about 55%. A brief clinic screen can identify suspected hearing loss, while audiometry measures and confirms the deficit.**\n"
       },
       {
         "options": [
@@ -213713,7 +213713,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, NEJM 2024, pp. 1506–1507."
+        "text": "\nReference · Hazzard 8e, pp. 489–491, 493. Lin, Age-Related Hearing Loss, New England Journal of Medicine (2024), pp. 1506–1507.\n\nKey note: A heritability estimate of 55% refers to variation in a population, not to the percentage of individuals whose hearing loss has a genetic cause. A clinic screen detects suspected loss, while audiometry confirms and characterizes it."
       }
     ],
     "sourceOptionOrder": true
@@ -214392,7 +214392,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "כאשר נדרשת הסכמה לכריתת גפה, בודקים אם האדם מסוגל להבין את הפעולה לאחר הסבר מותאם. אם אינו מסוגל לכך וקיים ייפוי כוח רפואי מתאים, בודקים את זהות המיופה והיקף סמכותו.\n**יש לקדם מיד את הפעלת ייפוי הכוח המתמשך ולקבל את הסכמת המיופה. במסלול הדחוף ניתן להקדים את ההסכמה לאישור המנהלי רק אם הטיפול אינו יכול להמתין לו.**\n\n**א. לפעול לפי הנחיות לסוף החיים** דמנציה וכיב איסכמי אינם כשלעצמם קביעה שהמטופל חולה נוטה למות לפי החוק.\n**ב. כריתה בחתימת שלושה רופאים** פעולה מתוכננת בימים הקרובים אינה בהכרח מצב חירום מיידי. צריך לברר את מסלול ההסכמה המתאים.\n**ג. מיופה כוח והפעלה מיידית** בודקים את המסמך ותנאי המינוי, מקבלים התחייבות לקידום ההפעלה ומתעדים את ההחלטה בהתאם לדחיפות בפועל.\n**ד. מינוי אפוטרופוס** קיים נציג שהמטופל כבר בחר. הצורך בניתוח אינו סיבה לעקוף אותו ללא בירור.\n\nאסמכתא · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך במקרים דחופים, 07.08.2023, עמ׳ 1–2. חוק החולה הנוטה למות, סעיפים 8, 30.",
+    "explanation": "דמנציה אינה שוללת כשלעצמה את היכולת להסכים לניתוח. מסבירים למטופל את מטרת הכריתה ואת חלופותיה ובודקים אם הוא מבין ויכול להחליט. **אם אינו מסוגל להחליט וייפוי הכוח כולל החלטות רפואיות, יש לפנות למיופה הכוח ולקדם מיד את הכניסה לתוקף. אם דחיפות הטיפול אינה מאפשרת להמתין לאישור, אפשר לקבל את הסכמתו במסלול הדחוף.**\n\n**א. הסתמכות על הנחיות לסוף החיים.** דמנציה וכיב איסכמי אינם קביעה שהמטופל חולה הנוטה למות. הנחיות שניתנו למצב זה אינן מספקות כשלעצמן הסכמה לכריתה.\n**ב. כריתה בחתימת שלושה רופאים.** הצורך בניתוח בימים הקרובים אינו מעיד לבדו על מצב חירום רפואי מיידי. יש לברר את מידת הדחיפות ואת האפשרות לקבל הסכמה באמצעות נציג שהמטופל בחר.\n**ג. קבלת הסכמת מיופה הכוח וקידום ההפעלה.** בודקים את ייפוי הכוח ואת היקף הסמכות. במסלול הדחוף מתעדים את המסמך ואת התחייבות המיופה לפעול בהקדם לקבלת האישור. אם נדרשת החלטה משותפת של כמה מיופים, נדרשת הסכמתם.\n**ד. מינוי אפוטרופוס.** כאשר קיים ייפוי כוח מתאים, יש לברר תחילה אם אפשר לפעול באמצעותו. הצורך בניתוח אינו מחייב כשלעצמו לפנות למינוי אפוטרופוס.\n\nאסמכתא · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים, 07.08.2023, עמ׳ 1–2. חוק החולה הנוטה למות, סעיפים 8 ו־30.",
     "ref": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
     "images": [],
     "topic": 34,
@@ -214409,34 +214409,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לפעול לפי הנחיות לסוף החיים** דמנציה וכיב איסכמי אינם כשלעצמם קביעה שהמטופל חולה נוטה למות לפי החוק."
+          "body": ". הסתמכות על הנחיות לסוף החיים.** דמנציה וכיב איסכמי אינם קביעה שהמטופל חולה הנוטה למות. הנחיות שניתנו למצב זה אינן מספקות כשלעצמן הסכמה לכריתה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". כריתה בחתימת שלושה רופאים** פעולה מתוכננת בימים הקרובים אינה בהכרח מצב חירום מיידי. צריך לברר את מסלול ההסכמה המתאים."
+          "body": ". כריתה בחתימת שלושה רופאים.** הצורך בניתוח בימים הקרובים אינו מעיד לבדו על מצב חירום רפואי מיידי. יש לברר את מידת הדחיפות ואת האפשרות לקבל הסכמה באמצעות נציג שהמטופל בחר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". מיופה כוח והפעלה מיידית** בודקים את המסמך ותנאי המינוי, מקבלים התחייבות לקידום ההפעלה ומתעדים את ההחלטה בהתאם לדחיפות בפועל."
+          "body": ". קבלת הסכמת מיופה הכוח וקידום ההפעלה.** בודקים את ייפוי הכוח ואת היקף הסמכות. במסלול הדחוף מתעדים את המסמך ואת התחייבות המיופה לפעול בהקדם לקבלת האישור. אם נדרשת החלטה משותפת של כמה מיופים, נדרשת הסכמתם."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מינוי אפוטרופוס** קיים נציג שהמטופל כבר בחר. הצורך בניתוח אינו סיבה לעקוף אותו ללא בירור."
+          "body": ". מינוי אפוטרופוס.** כאשר קיים ייפוי כוח מתאים, יש לברר תחילה אם אפשר לפעול באמצעותו. הצורך בניתוח אינו מחייב כשלעצמו לפנות למינוי אפוטרופוס."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "כאשר נדרשת הסכמה לכריתת גפה, בודקים אם האדם מסוגל להבין את הפעולה לאחר הסבר מותאם. אם אינו מסוגל לכך וקיים ייפוי כוח רפואי מתאים, בודקים את זהות המיופה והיקף סמכותו.\n**יש לקדם מיד את הפעלת ייפוי הכוח המתמשך ולקבל את הסכמת המיופה. במסלול הדחוף ניתן להקדים את ההסכמה לאישור המנהלי רק אם הטיפול אינו יכול להמתין לו.**\n"
+        "text": "דמנציה אינה שוללת כשלעצמה את היכולת להסכים לניתוח. מסבירים למטופל את מטרת הכריתה ואת חלופותיה ובודקים אם הוא מבין ויכול להחליט. **אם אינו מסוגל להחליט וייפוי הכוח כולל החלטות רפואיות, יש לפנות למיופה הכוח ולקדם מיד את הכניסה לתוקף. אם דחיפות הטיפול אינה מאפשרת להמתין לאישור, אפשר לקבל את הסכמתו במסלול הדחוף.**\n"
       },
       {
         "options": [
@@ -214459,7 +214459,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך במקרים דחופים, 07.08.2023, עמ׳ 1–2. חוק החולה הנוטה למות, סעיפים 8, 30."
+        "text": "\nאסמכתא · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים, 07.08.2023, עמ׳ 1–2. חוק החולה הנוטה למות, סעיפים 8 ו־30."
       }
     ]
   },
@@ -215324,7 +215324,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Aphasia is classified by fluency, comprehension and repetition, tested separately. This right-handed patient with a left middle cerebral artery (MCA) infarct follows simple commands but cannot express himself verbally or repeat sentences.\n\n**Poor verbal output with good comprehension and impaired repetition is Broca aphasia.** The neologisms are a Wernicke feature in Hazzard's Table 9-4 and do not outweigh the preserved comprehension.\n\n**A. Wernicke aphasia** Neologisms fit, but Wernicke aphasia is fluent and spoken comprehension is abnormal.\n**B. Broca aphasia** Broca aphasia is nonfluent with impaired repetition and good spoken comprehension, and hemiparesis accompanies it.\n**C. Conduction aphasia** Repetition is impaired, but conduction aphasia is fluent.\n**D. Global aphasia** Production and comprehension are both poor; preserved ability to follow commands argues against it.\n\nReference · Hazzard 8e, pp. 138–139, Table 9-4. Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–14.",
+    "explanation": "Classify aphasia by listening to phrase length, checking comprehension and then testing repetition. **Effortful or sparse speech, preserved command-following and impaired repetition after left middle cerebral artery stroke fit Broca aphasia.** Invented words are less typical but do not outweigh the overall pattern.\n\n**A. Wernicke aphasia.** Invented words can occur, but speech is usually fluent and comprehension impaired.\n**B. Broca aphasia.** The main difficulty is getting words out despite understanding simple instructions. Right-sided weakness fits a nearby motor deficit in a left hemispheric stroke.\n**C. Conduction aphasia.** Poor repetition is characteristic, but spontaneous conversation is relatively fluent.\n**D. Global aphasia.** Both production and comprehension are severely impaired. Preserved command-following argues against this pattern.\n\nReference · Stroke Rehabilitation Clinician Handbook (2020), chapter 1, pp. 11–14. Hazzard 8e, pp. 138–139, Table 9-4.",
     "ref": "Stroke Rehabilitation Clinician Handbook 2020 · p. 11",
     "images": [],
     "topic": 20,
@@ -215343,34 +215343,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wernicke aphasia** Neologisms fit, but Wernicke aphasia is fluent and spoken comprehension is abnormal."
+          "body": ". Wernicke aphasia.** Invented words can occur, but speech is usually fluent and comprehension impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Broca aphasia** Broca aphasia is nonfluent with impaired repetition and good spoken comprehension, and hemiparesis accompanies it."
+          "body": ". Broca aphasia.** The main difficulty is getting words out despite understanding simple instructions. Right-sided weakness fits a nearby motor deficit in a left hemispheric stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Conduction aphasia** Repetition is impaired, but conduction aphasia is fluent."
+          "body": ". Conduction aphasia.** Poor repetition is characteristic, but spontaneous conversation is relatively fluent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Global aphasia** Production and comprehension are both poor; preserved ability to follow commands argues against it."
+          "body": ". Global aphasia.** Both production and comprehension are severely impaired. Preserved command-following argues against this pattern."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Aphasia is classified by fluency, comprehension and repetition, tested separately. This right-handed patient with a left middle cerebral artery (MCA) infarct follows simple commands but cannot express himself verbally or repeat sentences.\n\n**Poor verbal output with good comprehension and impaired repetition is Broca aphasia.** The neologisms are a Wernicke feature in Hazzard's Table 9-4 and do not outweigh the preserved comprehension.\n"
+        "text": "Classify aphasia by listening to phrase length, checking comprehension and then testing repetition. **Effortful or sparse speech, preserved command-following and impaired repetition after left middle cerebral artery stroke fit Broca aphasia.** Invented words are less typical but do not outweigh the overall pattern.\n"
       },
       {
         "options": [
@@ -215393,7 +215393,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 138–139, Table 9-4. Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–14."
+        "text": "\nReference · Stroke Rehabilitation Clinician Handbook (2020), chapter 1, pp. 11–14. Hazzard 8e, pp. 138–139, Table 9-4."
       }
     ]
   },
@@ -216243,7 +216243,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "טיפול קבוע בטרכאוסטומיה יכול לדרוש מיומנות סיעודית גם לאחר גמילה מהנשמה. יש לברר בנפרד אם המטופל תלוי במכונת הנשמה ואם הוא עדיין זקוק לטיפול קבוע בנתיב האוויר.\n**מחלקת סיעוד מורכב. הוא סיעודי בתפקודו ונזקק לטיפול בטרכאוסטום גם ללא שאיבות תכופות.**\n\n**א. הנשמה ממושכת.** הוא כבר נגמל מהמכונה. טרכאוסטום אינו מעיד בפני עצמו על תלות בהנשמה.\n**ב. מחלקה תת־אקוטית.** לא תוארה בעיה פעילה הנמצאת בשלב התייצבות לאחר מחלה חריפה.\n**ג. סיעוד מורכב.** החוזר מונה טיפול קבוע בטרכאוסטומיה בנפרד מהקריטריון של עומס עקב שאיבות תכופות.\n**ד. מחלקה סיעודית רגילה.** השילוב של תלות בהליכה ובטיפול העצמי עם צורך קבוע בטיפול מיומן בנתיב האוויר מכוון לסיעוד מורכב.\n\nאסמכתא · חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.4 ו־5(ג, ה).",
+    "explanation": "טיפול קבוע בטרכאוסטומיה יכול לדרוש מיומנות סיעודית גם לאחר גמילה מהנשמה. יש לברר בנפרד אם המטופל תלוי במכונת הנשמה ואם הוא עדיין זקוק לטיפול קבוע בנתיב האוויר.\n**מחלקת סיעוד מורכב. הוא סיעודי בתפקודו ונזקק לטיפול בטרכאוסטום גם ללא שאיבות תכופות.**\n\n**א. הנשמה ממושכת.** הוא כבר נגמל מהמכונה. טרכאוסטום אינו מעיד בפני עצמו על תלות בהנשמה.\n**ב. מחלקה תת־אקוטית.** לא תוארה בעיה פעילה הנמצאת בשלב התייצבות לאחר מחלה חריפה.\n**ג. סיעוד מורכב.** מטופל סיעודי הזקוק לטיפול רפואי וסיעודי קבוע בטרכאוסטומיה יכול להתאים למחלקת סיעוד מורכב. הצורך בטיפול קבוע בפתח הנשימה עומד בפני עצמו, גם כשהשאיבות אינן תכופות.\n**ד. מחלקה סיעודית רגילה.** השילוב של תלות בהליכה ובטיפול העצמי עם צורך קבוע בטיפול מיומן בנתיב האוויר מכוון לסיעוד מורכב.\n\nאסמכתא · חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.4 ו־5(ג, ה).",
     "ref": "חוזר משרד הבריאות — קביעת סטטוס",
     "images": [],
     "topic": 35,
@@ -216274,7 +216274,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". סיעוד מורכב.** החוזר מונה טיפול קבוע בטרכאוסטומיה בנפרד מהקריטריון של עומס עקב שאיבות תכופות."
+          "body": ". סיעוד מורכב.** מטופל סיעודי הזקוק לטיפול רפואי וסיעודי קבוע בטרכאוסטומיה יכול להתאים למחלקת סיעוד מורכב. הצורך בטיפול קבוע בפתח הנשימה עומד בפני עצמו, גם כשהשאיבות אינן תכופות."
         }
       ],
       [
@@ -217971,7 +217971,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "הצורך במיטות אשפוז תלוי בשימוש בשירותי בריאות, ולא רק בשיעור קבוצת הגיל באוכלוסייה.\n\n**בנתוני הלקט בני 65 ומעלה הם 38% מכלל האשפוזים, יותר משליש ופי 3 מחלקם באוכלוסייה.** זהו נתון חשוב לתכנון שירותים, גם בלי לראות בו תחזית מדויקת לעוד עשר שנים.\n\n**א. בני 65 ומעלה הם כחמישית מהאוכלוסייה.** שיעורם באוכלוסייה היה 12.4% בסוף 2022, נמוך בהרבה מחמישית. חלקם באשפוזים גדול פי 3 מחלקם באוכלוסייה.\n**ב. יותר משליש מהאשפוזים.** זהו מדד שימוש בשירות, ולכן הוא נוגע במישרין להיקף הצורך במחלקות ובמיומנויות גריאטריות.\n**ג. במכבי השיעור הגבוה ביותר של מאושפזים מבוגרים.** הלקט אינו מציג אשפוזים לפי קופה. מבין חברי הקופות, השיעור הגבוה ביותר של בני 65 ומעלה הוא בכללית (14%), ובמכבי 13%.\n**ד. כ־40% מהפצועים קשה בתאונות דרכים.** בני 65 ומעלה הם 19% מהפצועים קשה, כחמישית. נתון ארצי זה גם אינו תחזית למחלקה כירורגית מסוימת.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2024, עמ׳ 34, 36–37. משרד הבריאות, מדדי האשפוז במחלקות האשפוז הכללי 2010–2020, עמ׳ 36.",
+    "explanation": "תכנון מיטות אשפוז דורש להבחין בין חלקה של קבוצת גיל באוכלוסייה לבין חלקה באשפוזים. **בשנת 2022 כ־38% מהאשפוזים היו של בני 65 ומעלה, יותר משליש ובערך פי שלושה מחלקם באוכלוסייה.** זהו נתון בסיס לתכנון, ולא תחזית מדויקת לעוד עשר שנים.\n\n**א. בני 65 ומעלה הם כחמישית מהאוכלוסייה.** שיעורם באוכלוסייה היה 12.4% בסוף 2022, נמוך בהרבה מחמישית. חלקם באשפוזים גדול פי 3 מחלקם באוכלוסייה.\n**ב. יותר משליש מהאשפוזים.** זהו מדד שימוש בשירות, ולכן הוא נוגע במישרין להיקף הצורך במחלקות ובמיומנויות גריאטריות.\n**ג. במכבי השיעור הגבוה ביותר של מאושפזים מבוגרים.** בני 65 ומעלה היו כ־14% ממבוטחי כללית וכ־13% ממבוטחי מכבי. גילם של חברי הקופה כשלעצמו אינו מלמד איזה חלק ממאושפזיה הם בני 65 ומעלה.\n**ד. כ־40% מהפצועים קשה בתאונות דרכים.** בני 65 ומעלה הם 19% מהפצועים קשה, כחמישית. נתון ארצי זה גם אינו תחזית למחלקה כירורגית מסוימת.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2024, עמ׳ 34, 36–37. משרד הבריאות, מדדי האשפוז במחלקות האשפוז הכללי 2010–2020, עמ׳ 36.",
     "ref": "לקט נתונים אינפוגרפי",
     "images": [],
     "topic": 1,
@@ -218012,7 +218012,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". במכבי השיעור הגבוה ביותר של מאושפזים מבוגרים.** הלקט אינו מציג אשפוזים לפי קופה. מבין חברי הקופות, השיעור הגבוה ביותר של בני 65 ומעלה הוא בכללית (14%), ובמכבי 13%."
+          "body": ". במכבי השיעור הגבוה ביותר של מאושפזים מבוגרים.** בני 65 ומעלה היו כ־14% ממבוטחי כללית וכ־13% ממבוטחי מכבי. גילם של חברי הקופה כשלעצמו אינו מלמד איזה חלק ממאושפזיה הם בני 65 ומעלה."
         }
       ],
       [
@@ -218025,7 +218025,7 @@
     ],
     "explanationParts": [
       {
-        "text": "הצורך במיטות אשפוז תלוי בשימוש בשירותי בריאות, ולא רק בשיעור קבוצת הגיל באוכלוסייה.\n\n**בנתוני הלקט בני 65 ומעלה הם 38% מכלל האשפוזים, יותר משליש ופי 3 מחלקם באוכלוסייה.** זהו נתון חשוב לתכנון שירותים, גם בלי לראות בו תחזית מדויקת לעוד עשר שנים.\n"
+        "text": "תכנון מיטות אשפוז דורש להבחין בין חלקה של קבוצת גיל באוכלוסייה לבין חלקה באשפוזים. **בשנת 2022 כ־38% מהאשפוזים היו של בני 65 ומעלה, יותר משליש ובערך פי שלושה מחלקם באוכלוסייה.** זהו נתון בסיס לתכנון, ולא תחזית מדויקת לעוד עשר שנים.\n"
       },
       {
         "options": [
@@ -219730,7 +219730,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Drug-induced lupus can present with systemic arthritis and serositis or with a photosensitive subacute cutaneous eruption, making a careful medication review essential in suspected late-onset lupus. More than 100 drugs have been implicated, although a much smaller number have a strong association.\n\n**Both A and D count as correct for this item: neither omeprazole nor aspirin appears among the drugs implicated in drug-induced lupus in Hazzard Table 101-10, whereas ramipril and hydrochlorothiazide belong to drug classes implicated in drug-induced lupus.**\n\n**A. Omeprazole.** It is not among the drugs implicated in drug-induced lupus in Hazzard Table 101-10, which is why it is the correct answer.\n**B. Ramipril.** Angiotensin-converting enzyme (ACE) inhibitors have been implicated in drug-induced lupus (captopril is listed in Hazzard Table 101-10), so the timing relative to symptom onset warrants review.\n**C. Hydrochlorothiazide.** Thiazide diuretics are classic precipitants of drug-induced subacute cutaneous lupus, particularly in sun-exposed areas.\n**D. Aspirin.** Aspirin does not induce lupus and is not listed in Hazzard Table 101-10, so this option also counts as correct.\n\nReference · Harrison 21e, ch. 370, p. 2847, Table 370-2; Hazzard 8e, pp. 1624–1625, Table 101-10.",
+    "explanation": "Separate systemic drug-induced lupus from a drug-induced photosensitive rash confined largely to the skin. **Aspirin is not a typical trigger of either syndrome. Omeprazole is not a classic cause of systemic drug-induced lupus, but proton pump inhibitors can trigger subacute cutaneous lupus.**\n\n**A. Omeprazole.** Consider the proton pump inhibitor if a photosensitive subacute cutaneous lupus eruption follows exposure. Its association with a cutaneous syndrome should not be generalized to systemic lupus.\n**B. Ramipril.** Angiotensin-converting enzyme inhibitors have been implicated in drug-induced lupus syndromes. Review the timing of exposure and symptoms.\n**C. Hydrochlorothiazide.** Thiazides are recognized triggers of subacute cutaneous lupus, which often affects sun-exposed skin.\n**D. Aspirin.** It is not a recognized characteristic trigger in this differential. A careful review should still cover other prescription and over-the-counter drugs.\n\nReference · Harrison 21e, p. 2847, Table 370-2. Hazzard 8e, pp. 1624–1625, Table 101-10.",
     "ref": "Harrison · ch. 370 · p. 2847; Table 370-2 (Q97)",
     "images": [],
     "topic": 8,
@@ -219749,34 +219749,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Omeprazole.** It is not among the drugs implicated in drug-induced lupus in Hazzard Table 101-10, which is why it is the correct answer."
+          "body": ". Omeprazole.** Consider the proton pump inhibitor if a photosensitive subacute cutaneous lupus eruption follows exposure. Its association with a cutaneous syndrome should not be generalized to systemic lupus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ramipril.** Angiotensin-converting enzyme (ACE) inhibitors have been implicated in drug-induced lupus (captopril is listed in Hazzard Table 101-10), so the timing relative to symptom onset warrants review."
+          "body": ". Ramipril.** Angiotensin-converting enzyme inhibitors have been implicated in drug-induced lupus syndromes. Review the timing of exposure and symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hydrochlorothiazide.** Thiazide diuretics are classic precipitants of drug-induced subacute cutaneous lupus, particularly in sun-exposed areas."
+          "body": ". Hydrochlorothiazide.** Thiazides are recognized triggers of subacute cutaneous lupus, which often affects sun-exposed skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aspirin.** Aspirin does not induce lupus and is not listed in Hazzard Table 101-10, so this option also counts as correct."
+          "body": ". Aspirin.** It is not a recognized characteristic trigger in this differential. A careful review should still cover other prescription and over-the-counter drugs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Drug-induced lupus can present with systemic arthritis and serositis or with a photosensitive subacute cutaneous eruption, making a careful medication review essential in suspected late-onset lupus. More than 100 drugs have been implicated, although a much smaller number have a strong association.\n\n**Both A and D count as correct for this item: neither omeprazole nor aspirin appears among the drugs implicated in drug-induced lupus in Hazzard Table 101-10, whereas ramipril and hydrochlorothiazide belong to drug classes implicated in drug-induced lupus.**\n"
+        "text": "Separate systemic drug-induced lupus from a drug-induced photosensitive rash confined largely to the skin. **Aspirin is not a typical trigger of either syndrome. Omeprazole is not a classic cause of systemic drug-induced lupus, but proton pump inhibitors can trigger subacute cutaneous lupus.**\n"
       },
       {
         "options": [
@@ -219799,7 +219799,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 21e, ch. 370, p. 2847, Table 370-2; Hazzard 8e, pp. 1624–1625, Table 101-10."
+        "text": "\nReference · Harrison 21e, p. 2847, Table 370-2. Hazzard 8e, pp. 1624–1625, Table 101-10."
       }
     ]
   },
@@ -220094,7 +220094,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Midlife hypertension exposes the brain to vascular injury over time. Treating established hypertension is a prevention strategy with evidence for lower subsequent cognitive risk.\n\n**Treat hypertension.** Of the proposed drug strategies, antihypertensive treatment targets a documented modifiable risk with supportive prevention data.\n\n**A. Statins for older adults at vascular risk.** They can be indicated for cardiovascular prevention. Trials in older adults do not support prescribing them specifically to prevent dementia.\n**B. Aspirin for healthy older adults.** Primary-prevention aspirin did not reduce incident dementia compared with placebo in this population.\n**C. Antihypertensive treatment.** Treating high blood pressure is supported across studies. In SPRINT-MIND, intensive control significantly reduced incident mild cognitive impairment (MCI), while probable dementia alone did not show a significant reduction.\n**D. Cholinesterase inhibitor for MCI.** Symptomatic treatment of established dementia is a different goal. These drugs have not delayed conversion from MCI to dementia.\n\nReference · Livingston et al., Dementia Prevention, Intervention, and Care, Lancet Commission 2020, pp. 413–446.\n\nUpdate: Lancet Commission on Dementia, 2024 - Retains antihypertensive treatment (aiming for systolic blood pressure 130 mmHg or lower from age 40) and newly adds high midlife low-density lipoprotein (LDL) cholesterol (7% population attributable fraction), recommending LDL cholesterol detection and treatment from midlife while noting statin benefit is less clear when started in late life.",
+    "explanation": "High blood pressure in midlife is a modifiable risk factor for later cognitive decline. **Treating established hypertension can lower later cognitive risk.** Benefits for mild cognitive impairment and for a formal dementia diagnosis are distinct outcomes.\n\n**A. Start statins in older adults specifically to prevent dementia.** Statins may be indicated for cardiovascular risk. Elevated low-density lipoprotein cholesterol in midlife also matters, but that does not establish that starting a statin late in life prevents dementia.\n**B. Aspirin for healthy older adults.** Primary-prevention aspirin did not reduce incident dementia in this population.\n**C. Treat hypertension.** Blood pressure control addresses vascular injury over time. Intensive control reduced incident mild cognitive impairment in a major trial, while the reduction in probable dementia alone was not statistically significant.\n**D. Cholinesterase inhibition for mild cognitive impairment.** These drugs can treat symptoms of established dementia. They have not been shown to delay conversion from mild cognitive impairment to dementia.\n\nReference · Livingston et al., Lancet Commission on dementia prevention, intervention and care (2020), pp. 413–446, and 2024 update, DOI 10.1016/S0140-6736(24)01296-0.",
     "ref": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
     "images": [],
     "topic": 6,
@@ -220112,34 +220112,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Statins for older adults at vascular risk.** They can be indicated for cardiovascular prevention. Trials in older adults do not support prescribing them specifically to prevent dementia."
+          "body": ". Start statins in older adults specifically to prevent dementia.** Statins may be indicated for cardiovascular risk. Elevated low-density lipoprotein cholesterol in midlife also matters, but that does not establish that starting a statin late in life prevents dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aspirin for healthy older adults.** Primary-prevention aspirin did not reduce incident dementia compared with placebo in this population."
+          "body": ". Aspirin for healthy older adults.** Primary-prevention aspirin did not reduce incident dementia in this population."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antihypertensive treatment.** Treating high blood pressure is supported across studies. In SPRINT-MIND, intensive control significantly reduced incident mild cognitive impairment (MCI), while probable dementia alone did not show a significant reduction."
+          "body": ". Treat hypertension.** Blood pressure control addresses vascular injury over time. Intensive control reduced incident mild cognitive impairment in a major trial, while the reduction in probable dementia alone was not statistically significant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cholinesterase inhibitor for MCI.** Symptomatic treatment of established dementia is a different goal. These drugs have not delayed conversion from MCI to dementia."
+          "body": ". Cholinesterase inhibition for mild cognitive impairment.** These drugs can treat symptoms of established dementia. They have not been shown to delay conversion from mild cognitive impairment to dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Midlife hypertension exposes the brain to vascular injury over time. Treating established hypertension is a prevention strategy with evidence for lower subsequent cognitive risk.\n\n**Treat hypertension.** Of the proposed drug strategies, antihypertensive treatment targets a documented modifiable risk with supportive prevention data.\n"
+        "text": "High blood pressure in midlife is a modifiable risk factor for later cognitive decline. **Treating established hypertension can lower later cognitive risk.** Benefits for mild cognitive impairment and for a formal dementia diagnosis are distinct outcomes.\n"
       },
       {
         "options": [
@@ -220162,7 +220162,7 @@
         ]
       },
       {
-        "text": "\nReference · Livingston et al., Dementia Prevention, Intervention, and Care, Lancet Commission 2020, pp. 413–446.\n\nUpdate: Lancet Commission on Dementia, 2024 - Retains antihypertensive treatment (aiming for systolic blood pressure 130 mmHg or lower from age 40) and newly adds high midlife low-density lipoprotein (LDL) cholesterol (7% population attributable fraction), recommending LDL cholesterol detection and treatment from midlife while noting statin benefit is less clear when started in late life."
+        "text": "\nReference · Livingston et al., Lancet Commission on dementia prevention, intervention and care (2020), pp. 413–446, and 2024 update, DOI 10.1016/S0140-6736(24)01296-0."
       }
     ]
   },
@@ -220182,7 +220182,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A weighted population-attributable fraction estimates how much dementia in a population is associated with an exposure, accounting for overlap among risk factors. It depends on both risk strength and exposure prevalence.\n\n**Midlife hearing loss had the largest weighted contribution among these options, about 8.2%.** This population estimate does not predict the benefit for a single hearing-aid user.\n\n**A. Hearing loss.** The combination of its frequency and association with dementia produced the largest weighted fraction listed here.\n**B. Head injury.** Traumatic brain injury is a midlife risk, with a weighted fraction of about 3.4%.\n**C. Hypertension.** High blood pressure is modifiable, but its estimated weighted fraction was about 1.9%.\n**D. Obesity.** Midlife obesity also contributed, with a smaller weighted fraction than hearing loss.\n\nReference · Livingston et al., Dementia Prevention, Intervention, and Care, Lancet Commission 2020, Table 2.\n\nUpdate: Lancet Commission on Dementia, 2024 - Recalculated across 14 modifiable risk factors (45% total PAF), midlife hearing impairment is now 7% and shares the largest midlife fraction with newly added high LDL cholesterol (7%); traumatic brain injury is 3%, hypertension 2%, and obesity 1% (the 2023 Lancet erratum also corrected the 2020 Table 1 values for social isolation and physical inactivity).",
+    "explanation": "A population-attributable fraction estimates how much of the population burden is associated with an exposure. It reflects both the prevalence of that exposure and its association with dementia. **In the 2020 estimates, midlife hearing loss had a weighted fraction of 8.2%, larger than the estimates for traumatic brain injury, hypertension or obesity.**\n\n**A. Hearing loss.** Hearing loss is common in midlife, which increases its population impact. In the 2024 model it contributed 7%, tied with elevated low-density lipoprotein cholesterol.\n**B. Traumatic brain injury.** The weighted 2020 estimate was 3.4%. This describes a population burden, not the probability of dementia after any particular injury.\n**C. Hypertension.** The weighted 2020 estimate was 1.9%. Treating hypertension still matters even though its estimated fraction was smaller.\n**D. Obesity.** The weighted 2020 estimate was 0.7%. This is smaller than the corresponding estimates for the other three midlife factors.\n\nReference · Livingston et al., Lancet Commission on dementia prevention, intervention and care (2020), p. 417, Table 1 (corrected), and 2024 update, Figure 9.",
     "ref": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
     "images": [],
     "topic": 6,
@@ -220200,34 +220200,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hearing loss.** The combination of its frequency and association with dementia produced the largest weighted fraction listed here."
+          "body": ". Hearing loss.** Hearing loss is common in midlife, which increases its population impact. In the 2024 model it contributed 7%, tied with elevated low-density lipoprotein cholesterol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Head injury.** Traumatic brain injury is a midlife risk, with a weighted fraction of about 3.4%."
+          "body": ". Traumatic brain injury.** The weighted 2020 estimate was 3.4%. This describes a population burden, not the probability of dementia after any particular injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypertension.** High blood pressure is modifiable, but its estimated weighted fraction was about 1.9%."
+          "body": ". Hypertension.** The weighted 2020 estimate was 1.9%. Treating hypertension still matters even though its estimated fraction was smaller."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obesity.** Midlife obesity also contributed, with a smaller weighted fraction than hearing loss."
+          "body": ". Obesity.** The weighted 2020 estimate was 0.7%. This is smaller than the corresponding estimates for the other three midlife factors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A weighted population-attributable fraction estimates how much dementia in a population is associated with an exposure, accounting for overlap among risk factors. It depends on both risk strength and exposure prevalence.\n\n**Midlife hearing loss had the largest weighted contribution among these options, about 8.2%.** This population estimate does not predict the benefit for a single hearing-aid user.\n"
+        "text": "A population-attributable fraction estimates how much of the population burden is associated with an exposure. It reflects both the prevalence of that exposure and its association with dementia. **In the 2020 estimates, midlife hearing loss had a weighted fraction of 8.2%, larger than the estimates for traumatic brain injury, hypertension or obesity.**\n"
       },
       {
         "options": [
@@ -220250,7 +220250,7 @@
         ]
       },
       {
-        "text": "\nReference · Livingston et al., Dementia Prevention, Intervention, and Care, Lancet Commission 2020, Table 2.\n\nUpdate: Lancet Commission on Dementia, 2024 - Recalculated across 14 modifiable risk factors (45% total PAF), midlife hearing impairment is now 7% and shares the largest midlife fraction with newly added high LDL cholesterol (7%); traumatic brain injury is 3%, hypertension 2%, and obesity 1% (the 2023 Lancet erratum also corrected the 2020 Table 1 values for social isolation and physical inactivity)."
+        "text": "\nReference · Livingston et al., Lancet Commission on dementia prevention, intervention and care (2020), p. 417, Table 1 (corrected), and 2024 update, Figure 9."
       }
     ]
   },
@@ -227073,7 +227073,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Distressing delusions and agitation can persist after pain, delirium and other reversible causes have been addressed. Reassess the patient's distress and danger as well as caregiver difficulties before prescribing.\n\n**If severe distress or risk of harm persists, a brief, low-dose atypical antipsychotic trial is the best of the listed options.**\n\n**A. Short low-dose olanzapine trial** Discuss the stroke and mortality risks, use a defined target and review sedation, gait, benefit and the stopping plan.\n**B. Long-term clonazepam** Long-acting sedation adds confusion and fall risk and does not address the psychosis.\n**C. Bedtime promethazine** Its anticholinergic and sedating effects may worsen confusion.\n**D. Permanent haloperidol** Ongoing typical antipsychotic exposure increases motor toxicity and mortality. A standing indefinite prescription omits reassessment.\n\nReference · Hazzard 8e, pp. 925, 927–928; NICE NG97, recommendations 1.7.1–1.7.8",
+    "explanation": "Delusions and agitation sometimes persist in Alzheimer disease after pain, delirium and other reversible causes have been addressed. **If the patient remains severely distressed or at risk of harm despite behavioral and environmental measures, consider a brief trial of low-dose olanzapine.** Agree on a target symptom and a time to reassess.\n\n**A. Short low-dose olanzapine trial** Discuss the stroke and mortality risks, use a defined target and review sedation, gait, benefit and the stopping plan.\n**B. Long-term clonazepam** Long-acting sedation adds confusion and fall risk and does not address the psychosis.\n**C. Bedtime promethazine** Its anticholinergic and sedating effects may worsen confusion.\n**D. Permanent haloperidol** Ongoing typical antipsychotic exposure increases motor toxicity and mortality. A standing indefinite prescription omits reassessment.\n\nReference · Hazzard 8e, pp. 925, 927–928; NICE NG97, recommendations 1.7.1–1.7.8",
     "ref": "Hazzard 8e · p. 925",
     "images": [],
     "topic": 49,
@@ -227121,7 +227121,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Distressing delusions and agitation can persist after pain, delirium and other reversible causes have been addressed. Reassess the patient's distress and danger as well as caregiver difficulties before prescribing.\n\n**If severe distress or risk of harm persists, a brief, low-dose atypical antipsychotic trial is the best of the listed options.**\n"
+        "text": "Delusions and agitation sometimes persist in Alzheimer disease after pain, delirium and other reversible causes have been addressed. **If the patient remains severely distressed or at risk of harm despite behavioral and environmental measures, consider a brief trial of low-dose olanzapine.** Agree on a target symptom and a time to reassess.\n"
       },
       {
         "options": [
@@ -228398,7 +228398,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "שיעור ביקורים במיון מחושב כמספר הביקורים לכל אלף בני אותה קבוצת גיל. אדם שחזר למיון יכול להיספר יותר מפעם אחת.\n\n**בשנת 2022 שיעור הביקורים במיון בקרב בני 85 ומעלה היה גבוה פי 2.5 בקירוב מזה של בני 65–74.**\n\n**א. פי 2.5 ביקורים במיון.** נרשמו 1,046.8 ביקורים לאלף בני 85 ומעלה, לעומת 419.0 לאלף בני 65–74. חילוק השיעורים נותן כ־2.5.\n**ב. שיעור אשפוז קבוע.** גם שיעור האשפוז הכללי עלה עם הגיל בשנת 2022, מ־282 אשפוזים לאלף בני 65–74 ל־660 לאלף בני 85 ומעלה.\n**ג. משך השהייה הארוך ביותר בכירורגיה.** השנתון מונה השתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ קורונה כמחלקות שבהן משך השהייה של בני 65 ומעלה היה הארוך ביותר.\n**ד. מרבית האשפוזים בגריאטריה.** המחלקה הפנימית הייתה השכיחה ביותר וריכזה 41.2% מאשפוזי בני 65 ומעלה במחלקות הכלליות.\n\nאסמכתא · בני 65+ בישראל, שנתון סטטיסטי 2024, עמ׳ 135–136, לוחות 2.21, 2.22, 2.25 ו־2.26.",
+    "explanation": "שיעור ביקורים במיון מחושב כמספר הביקורים לכל אלף בני אותה קבוצת גיל. אדם שחזר למיון יכול להיספר יותר מפעם אחת.\n\n**בשנת 2022 שיעור הביקורים במיון בקרב בני 85 ומעלה היה גבוה פי 2.5 בקירוב מזה של בני 65–74.**\n\n**א. פי 2.5 ביקורים במיון.** נרשמו 1,046.8 ביקורים לאלף בני 85 ומעלה, לעומת 419.0 לאלף בני 65–74. חילוק השיעורים נותן כ־2.5.\n**ב. שיעור אשפוז קבוע.** גם שיעור האשפוז הכללי עלה עם הגיל בשנת 2022, מ־282 אשפוזים לאלף בני 65–74 ל־660 לאלף בני 85 ומעלה.\n**ג. משך השהייה הארוך ביותר בכירורגיה.** בשנת 2022 שלוש המחלקות שבהן שהו בני 65 ומעלה זמן ממושך במיוחד היו השתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ קורונה.\n**ד. מרבית האשפוזים בגריאטריה.** המחלקה הפנימית הייתה השכיחה ביותר וריכזה 41.2% מאשפוזי בני 65 ומעלה במחלקות הכלליות.\n\nאסמכתא · בני 65+ בישראל, שנתון סטטיסטי 2024, עמ׳ 135–136, לוחות 2.21, 2.22, 2.25 ו־2.26.",
     "ref": "Brookdale statistical yearbook · p. 135",
     "images": [],
     "topic": 39,
@@ -228429,7 +228429,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". משך השהייה הארוך ביותר בכירורגיה.** השנתון מונה השתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ קורונה כמחלקות שבהן משך השהייה של בני 65 ומעלה היה הארוך ביותר."
+          "body": ". משך השהייה הארוך ביותר בכירורגיה.** בשנת 2022 שלוש המחלקות שבהן שהו בני 65 ומעלה זמן ממושך במיוחד היו השתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ קורונה."
         }
       ],
       [
@@ -230334,7 +230334,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "ייפוי כוח מתמשך רפואי חל כאשר האדם חדל להבין בהחלטה הנדרשת והתקיימו תנאי ההפעלה. דימום תת־דוראלי כשלעצמו אינו שולל את יכולתו להבין ניתוח ולהסכים לו.\n\n**אם החולה מסוגל להבין, הוא חותם בעצמו; אם אינו מסוגל והמסמך מסמיך את אשתו לעניין הניתוח, פועלים להפעלת ייפוי הכוח ומקבלים את הסכמתה.**\n\n**א. שלושה רופאים.** מסלול זה נועד למצב חירום רפואי כהגדרתו בחוק שבו לא ניתן לקבל הסכמה מדעת. קביעת ניתוח למחר אינה מעידה כשלעצמה על מצב חירום כזה.\n**ב. מינוי האישה כאפוטרופוס.** יש לבדוק תחילה את ייפוי הכוח הקיים ואת היקפו. כשהוא מסמיך אותה להסכים אין צורך במינוי אפוטרופוס נוסף.\n**ג. בקשת הפעלה והסכמת האישה.** יש לברר את יכולת המטופל ואת תנאי המסמך. במקרה חריג ודחוף בבית חולים ניתן להסתמך על הסכמת מיופת הכוח עוד לפני קבלת אישור רשמי, בתנאים שנקבעו בהנחיה.\n**ד. מינוי האישה כמקבלת החלטות זמנית.** כשהמסמך מופעל היא מוסמכת מכוחו. עם זאת, כאשר המסמך הופקד וטרם נכנס לתוקף, סעיף 14ב(ה) מאפשר בנסיבות המתאימות לתת אישור זמני לאישה ששמה נקוב במסמך.\n\nאסמכתא · משרדי הבריאות והמשפטים, הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים, 07.08.2023, עמ׳ 1–2; חוק זכויות החולה, תשנ״ו–1996, סעיפים 13–15 ובפרט סעיף 14ב(ה).",
+    "explanation": "ייפוי כוח מתמשך רפואי נכנס לתוקף כאשר האדם אינו מסוגל להבין בעניין הנדרש והתקיימו תנאי ההפעלה. דימום תת־דוראלי כשלעצמו אינו שולל יכולת להחליט על ניתוח. **אם החולה מבין, הוא נותן את הסכמתו בעצמו. אם אינו מבין והמסמך מקנה לאשתו סמכות, פועלים להפעלתו ומבקשים את הסכמתה.**\n\n**א. שלושה רופאים.** מסלול זה נועד למצב חירום רפואי כהגדרתו בחוק שבו לא ניתן לקבל הסכמה מדעת. קביעת ניתוח למחר אינה מעידה כשלעצמה על מצב חירום כזה.\n**ב. מינוי האישה כאפוטרופוס.** יש לבדוק תחילה את ייפוי הכוח הקיים ואת היקפו. כשהוא מסמיך אותה להסכים אין צורך במינוי אפוטרופוס נוסף.\n**ג. הפעלה והסכמת מיופת הכוח.** במקרה רפואי דחוף וחריג, אם הרופאים התרשמו שהחולה אינו יכול להסכים ושהטיפול תואם את רצונו, אפשר להסתמך על הסכמת מיופת הכוח עוד לפני קבלת האישור הרשמי. עליה להציג את המסמך ולהתחייב לפעול בהקדם לקבלת אישור. אם נדרשות חתימות משותפות, מקבלים את הסכמת כל הממונים ומתעדים ברשומה.\n**ד. מינוי האישה כמקבלת החלטות זמנית.** אם ייפוי הכוח כבר בתוקף ומכסה את הניתוח, האישה מוסמכת מכוחו. אם הוא הופקד וטרם נכנס לתוקף, אפשר בנסיבות המתאימות לתת אישור זמני למי ששמה נקוב בו.\n\nאסמכתא · משרדי הבריאות והמשפטים, הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים, 07.08.2023, עמ׳ 1–2; חוק זכויות החולה, תשנ״ו–1996, סעיפים 13–15 ובפרט סעיף 14ב(ה).",
     "ref": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
     "images": [],
     "topic": 32,
@@ -230365,20 +230365,20 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". בקשת הפעלה והסכמת האישה.** יש לברר את יכולת המטופל ואת תנאי המסמך. במקרה חריג ודחוף בבית חולים ניתן להסתמך על הסכמת מיופת הכוח עוד לפני קבלת אישור רשמי, בתנאים שנקבעו בהנחיה."
+          "body": ". הפעלה והסכמת מיופת הכוח.** במקרה רפואי דחוף וחריג, אם הרופאים התרשמו שהחולה אינו יכול להסכים ושהטיפול תואם את רצונו, אפשר להסתמך על הסכמת מיופת הכוח עוד לפני קבלת האישור הרשמי. עליה להציג את המסמך ולהתחייב לפעול בהקדם לקבלת אישור. אם נדרשות חתימות משותפות, מקבלים את הסכמת כל הממונים ומתעדים ברשומה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מינוי האישה כמקבלת החלטות זמנית.** כשהמסמך מופעל היא מוסמכת מכוחו. עם זאת, כאשר המסמך הופקד וטרם נכנס לתוקף, סעיף 14ב(ה) מאפשר בנסיבות המתאימות לתת אישור זמני לאישה ששמה נקוב במסמך."
+          "body": ". מינוי האישה כמקבלת החלטות זמנית.** אם ייפוי הכוח כבר בתוקף ומכסה את הניתוח, האישה מוסמכת מכוחו. אם הוא הופקד וטרם נכנס לתוקף, אפשר בנסיבות המתאימות לתת אישור זמני למי ששמה נקוב בו."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "ייפוי כוח מתמשך רפואי חל כאשר האדם חדל להבין בהחלטה הנדרשת והתקיימו תנאי ההפעלה. דימום תת־דוראלי כשלעצמו אינו שולל את יכולתו להבין ניתוח ולהסכים לו.\n\n**אם החולה מסוגל להבין, הוא חותם בעצמו; אם אינו מסוגל והמסמך מסמיך את אשתו לעניין הניתוח, פועלים להפעלת ייפוי הכוח ומקבלים את הסכמתה.**\n"
+        "text": "ייפוי כוח מתמשך רפואי נכנס לתוקף כאשר האדם אינו מסוגל להבין בעניין הנדרש והתקיימו תנאי ההפעלה. דימום תת־דוראלי כשלעצמו אינו שולל יכולת להחליט על ניתוח. **אם החולה מבין, הוא נותן את הסכמתו בעצמו. אם אינו מבין והמסמך מקנה לאשתו סמכות, פועלים להפעלתו ומבקשים את הסכמתה.**\n"
       },
       {
         "options": [
@@ -230510,7 +230510,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The aging myocardium changes at the cellular level: myocytes are lost, the remaining cells enlarge, calcium handling changes and collagen accumulates. The question asks which of these descriptions is accurate.\n\n**Increased interstitial collagen produces diffuse foci of fibrosis in the aging myocardium, a delicate pattern unlike the patchy scar after a myocardial infarction.** The thicker, more cross-linked collagen makes the myocardium more rigid and may partly underlie age-related changes in diastolic filling.\n\n**A. Pacemaker loss in the atrioventricular node.** The marked pacemaker-cell loss with fat replacement occurs in the sinoatrial node; cellular losses at the atrioventricular (AV) node are more modest.\n**B. Smaller cardiomyocytes.** The remaining myocytes become larger and more variable in size, and the largest cells are the most vulnerable to stress.\n**C. More calcium retention.** Aging reduces the capacity of the sarcoplasmic reticulum to accumulate and retain calcium, which impedes relaxation.\n**D. Interstitial fibrosis.** Collagen content approximately doubles in the old heart, conferring greater rigidity on the myocardium.\n\nReference · Hazzard 8e, pp. 1116–1117.",
+    "explanation": "With aging, the myocardium contains more collagen and the remaining muscle cells may enlarge. **Diffuse foci of interstitial fibrosis are characteristic.** This delicate fibrosis differs from a localized infarct scar and may contribute to a stiffer ventricle and less efficient diastolic filling.\n\n**A. Pacemaker loss in the atrioventricular node.** The marked pacemaker-cell loss with fat replacement occurs in the sinoatrial node; cellular losses at the atrioventricular (AV) node are more modest.\n**B. Smaller cardiomyocytes.** The remaining myocytes become larger and more variable in size, and the largest cells are the most vulnerable to stress.\n**C. More calcium retention.** Aging reduces the capacity of the sarcoplasmic reticulum to accumulate and retain calcium, which impedes relaxation.\n**D. Interstitial fibrosis.** Collagen content approximately doubles in the old heart, conferring greater rigidity on the myocardium.\n\nReference · Hazzard 8e, pp. 1116–1117.",
     "ref": "Hazzard 8e · p. 1116-1117",
     "images": [],
     "topic": 17,
@@ -230555,7 +230555,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The aging myocardium changes at the cellular level: myocytes are lost, the remaining cells enlarge, calcium handling changes and collagen accumulates. The question asks which of these descriptions is accurate.\n\n**Increased interstitial collagen produces diffuse foci of fibrosis in the aging myocardium, a delicate pattern unlike the patchy scar after a myocardial infarction.** The thicker, more cross-linked collagen makes the myocardium more rigid and may partly underlie age-related changes in diastolic filling.\n"
+        "text": "With aging, the myocardium contains more collagen and the remaining muscle cells may enlarge. **Diffuse foci of interstitial fibrosis are characteristic.** This delicate fibrosis differs from a localized infarct scar and may contribute to a stiffer ventricle and less efficient diastolic filling.\n"
       },
       {
         "options": [
@@ -231325,7 +231325,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Homeostasis is the maintenance of a stable internal environment in the face of challenges such as cold, heat, standing up or fluid loss. The question asks what the term homeostenosis describes.\n\n**Homeostenosis is a narrowing of the capacity to maintain normal homeostasis, so the aged system is overwhelmed by stressors that would normally pose no difficulty.** Even healthy older adults may show it on exposure to cold or heat, on rapidly standing up, or with an acute fluid challenge or hypovolemia.\n\n**A. Increased reserve.** This reverses the change: physiological reserves decline with aging.\n**B. Gradual narrowing of the normal range.** The capacity to respond to challenges narrows, so a smaller disturbance can overwhelm the system and lead to decompensation.\n**C. Abrupt isolated injury.** Homeostenosis is a gradual, age-related narrowing shared across physiological systems, not a sudden failure of one system.\n**D. Change due only to disease.** Homeostenosis is a feature of physiological aging seen even in healthy older adults, although illness can add to the vulnerability.\n\nReference · Hazzard 8e, pp. 576, 580.",
+    "explanation": "A person can maintain normal function at rest yet have difficulty adapting to heat, cold, a sudden change of posture or fluid loss. **Homeostenosis is the narrowing of the range over which the body can keep internal conditions stable under stress.** It can be present even in a healthy older adult.\n\n**A. Increased reserve.** This reverses the change: physiological reserves decline with aging.\n**B. Gradual narrowing of the normal range.** The capacity to respond to challenges narrows, so a smaller disturbance can overwhelm the system and lead to decompensation.\n**C. Abrupt isolated injury.** Homeostenosis is a gradual, age-related narrowing shared across physiological systems, not a sudden failure of one system.\n**D. Change due only to disease.** Homeostenosis is a feature of physiological aging seen even in healthy older adults, although illness can add to the vulnerability.\n\nReference · Hazzard 8e, pp. 576, 580.",
     "ref": "Hazzard 8e · p. 575",
     "images": [],
     "topic": 0,
@@ -231372,7 +231372,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Homeostasis is the maintenance of a stable internal environment in the face of challenges such as cold, heat, standing up or fluid loss. The question asks what the term homeostenosis describes.\n\n**Homeostenosis is a narrowing of the capacity to maintain normal homeostasis, so the aged system is overwhelmed by stressors that would normally pose no difficulty.** Even healthy older adults may show it on exposure to cold or heat, on rapidly standing up, or with an acute fluid challenge or hypovolemia.\n"
+        "text": "A person can maintain normal function at rest yet have difficulty adapting to heat, cold, a sudden change of posture or fluid loss. **Homeostenosis is the narrowing of the range over which the body can keep internal conditions stable under stress.** It can be present even in a healthy older adult.\n"
       },
       {
         "options": [
@@ -231884,7 +231884,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "תוחלת חיים בגיל מסוים היא מספר השנים הנוספות הצפויות בממוצע למי שכבר הגיעו לגיל זה. **לאישה בת 65 נותרו לפי נתוני השנתון כ־22 שנים, כלומר גיל צפוי ממוצע של כ־87.**\n\n**א. תינוק זכר צפוי לחיות עד גיל 85.** תוחלת החיים בלידה לגבר הייתה כ־80 שנה. היא אינה זהה לתוחלת המותנית של גבר שהגיע לגיל 65.\n**ב. אישה בת 65 צפויה לחיות עד 87.** חיבור 22 השנים הנוספות לגיל 65 נותן 87. זהו ממוצע קבוצתי, לא תחזית אישית.\n**ג. אישה בת 75 צפויה לחיות עד 85.** 13.7 השנים הנוספות בגיל זה מביאות לגיל צפוי ממוצע של 88.7.\n**ד. גבר בן 65 צפוי לחיות עד 80.** 19.4 השנים הנוספות מביאות לגיל 84.4. שימוש בתוחלת החיים בלידה מתעלם מכך שכבר הגיע לגיל 65.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2024, עמ׳ 131–132.",
+    "explanation": "תוחלת חיים בגיל 65 היא מספר השנים הנוספות הצפויות בממוצע לאדם שכבר הגיע לגיל הזה. **בישראל בשנים 2018 עד 2022, לאישה בת 65 נותרו בממוצע 22 שנות חיים, כלומר גיל צפוי של 87.**\n\n**א. תינוק זכר צפוי לחיות עד גיל 85.** תוחלת החיים בלידה לגברים בישראל הייתה 80.7 שנים ב־2022. מי שכבר הגיע לגיל 65 שייך לקבוצת ייחוס אחרת.\n**ב. אישה בת 65 צפויה לחיות עד 87.** חיבור 22 השנים הנוספות לגיל 65 נותן 87. זהו ממוצע קבוצתי, לא תחזית אישית.\n**ג. אישה בת 75 צפויה לחיות עד 85.** 13.7 השנים הנוספות בגיל זה מביאות לגיל צפוי ממוצע של 88.7.\n**ד. גבר בן 65 צפוי לחיות עד 80.** 19.4 השנים הנוספות מביאות לגיל 84.4. שימוש בתוחלת החיים בלידה מתעלם מכך שכבר הגיע לגיל 65.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2024, עמ׳ 131–132.",
     "ref": "Brookdale statistical yearbook · p. 132",
     "images": [],
     "topic": 1,
@@ -231904,7 +231904,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". תינוק זכר צפוי לחיות עד גיל 85.** תוחלת החיים בלידה לגבר הייתה כ־80 שנה. היא אינה זהה לתוחלת המותנית של גבר שהגיע לגיל 65."
+          "body": ". תינוק זכר צפוי לחיות עד גיל 85.** תוחלת החיים בלידה לגברים בישראל הייתה 80.7 שנים ב־2022. מי שכבר הגיע לגיל 65 שייך לקבוצת ייחוס אחרת."
         }
       ],
       [
@@ -231931,7 +231931,7 @@
     ],
     "explanationParts": [
       {
-        "text": "תוחלת חיים בגיל מסוים היא מספר השנים הנוספות הצפויות בממוצע למי שכבר הגיעו לגיל זה. **לאישה בת 65 נותרו לפי נתוני השנתון כ־22 שנים, כלומר גיל צפוי ממוצע של כ־87.**\n"
+        "text": "תוחלת חיים בגיל 65 היא מספר השנים הנוספות הצפויות בממוצע לאדם שכבר הגיע לגיל הזה. **בישראל בשנים 2018 עד 2022, לאישה בת 65 נותרו בממוצע 22 שנות חיים, כלומר גיל צפוי של 87.**\n"
       },
       {
         "options": [
@@ -234596,7 +234596,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "סעיף 17 לחוק החולה הנוטה למות מסדיר את הטיפול בחולה בשלב סופי שאינו בעל כשרות, סובל סבל משמעותי ונקבע כדין שאינו רוצה בהארכת חייו.\n\n**גם במצב זה אין להימנע ממתן נוזלים, אפילו באמצעים מלאכותיים, אלא אם קבע הרופא האחראי שמתן הנוזלים גורם לחולה סבל או נזק.**\n\n**א. חובת מזון ונוזלים כאחד.** סעיף 17 מבחין בשלב הסופי בין מזון לבין נוזלים ומחייב להימנע גם מטיפול נלווה, לרבות מזון, בהתאם לרצון החולה כפי שנקבע, תוך החרגה מיוחדת לנוזלים.\n**ב. מתן נוזלים והחריג שבאחריות הרופא.** חלה חובה לתת נוזלים אלא אם הרופא האחראי קובע שמתן הנוזלים גורם לחולה סבל או נזק.\n**ג. לשאול את המשפחה.** בירור רצונו המשוער של החולה עשוי לכלול פנייה למשפחה לפי סעיף 5, אך אינו מחליף את ההוראה המפורשת בסעיף 17 בדבר נוזלים.\n**ד. חובת עירוי בהיעדר מסמך.** העדר הנחיות מקדימות או ייפוי כוח אינו מחייב דווקא עירוי ואינו מבטל את החריג במקרה של סבל או נזק.\n\nאסמכתא · חוק החולה הנוטה למות, תשס״ו–2005, סעיפים 5, 8(ב), 16–17.",
+    "explanation": "כאשר חולה בשלב סופי אינו כשיר, סובל סבל משמעותי ונקבע כדין שאינו רוצה בהארכת חייו, יש לכבד את רצונו גם בנוגע לטיפול נלווה. **ממשיכים לתת נוזלים, אפילו באמצעים מלאכותיים, אלא אם הרופא האחראי קובע שהנוזלים גורמים לחולה סבל או נזק.**\n\n**א. חובת מזון ונוזלים כאחד.** בשלב הסופי ובתנאים הללו אפשר להימנע גם מהזנה בהתאם לרצון החולה. לנוזלים יש הוראה נפרדת, ולכן אין להסיק מהפסקת המזון שיש להפסיק גם אותם.\n**ב. מתן נוזלים והחריג שבאחריות הרופא.** חלה חובה לתת נוזלים אלא אם הרופא האחראי קובע שמתן הנוזלים גורם לחולה סבל או נזק.\n**ג. לשאול את המשפחה.** בני המשפחה יכולים לסייע בבירור רצונו של החולה. הם אינם מחליפים את קביעת הרופא האחראי בשאלה אם הנוזלים גורמים סבל או נזק.\n**ד. חובת עירוי בהיעדר מסמך.** העדר הנחיות מקדימות או ייפוי כוח אינו מחייב דווקא עירוי ואינו מבטל את החריג במקרה של סבל או נזק.\n\nאסמכתא · חוק החולה הנוטה למות, תשס״ו–2005, סעיפים 5, 8(ב), 16–17.",
     "ref": "חוק החולה הנוטה למות — סעיף 17",
     "images": [],
     "topic": 34,
@@ -234613,7 +234613,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". חובת מזון ונוזלים כאחד.** סעיף 17 מבחין בשלב הסופי בין מזון לבין נוזלים ומחייב להימנע גם מטיפול נלווה, לרבות מזון, בהתאם לרצון החולה כפי שנקבע, תוך החרגה מיוחדת לנוזלים."
+          "body": ". חובת מזון ונוזלים כאחד.** בשלב הסופי ובתנאים הללו אפשר להימנע גם מהזנה בהתאם לרצון החולה. לנוזלים יש הוראה נפרדת, ולכן אין להסיק מהפסקת המזון שיש להפסיק גם אותם."
         }
       ],
       [
@@ -234627,7 +234627,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לשאול את המשפחה.** בירור רצונו המשוער של החולה עשוי לכלול פנייה למשפחה לפי סעיף 5, אך אינו מחליף את ההוראה המפורשת בסעיף 17 בדבר נוזלים."
+          "body": ". לשאול את המשפחה.** בני המשפחה יכולים לסייע בבירור רצונו של החולה. הם אינם מחליפים את קביעת הרופא האחראי בשאלה אם הנוזלים גורמים סבל או נזק."
         }
       ],
       [
@@ -234640,7 +234640,7 @@
     ],
     "explanationParts": [
       {
-        "text": "סעיף 17 לחוק החולה הנוטה למות מסדיר את הטיפול בחולה בשלב סופי שאינו בעל כשרות, סובל סבל משמעותי ונקבע כדין שאינו רוצה בהארכת חייו.\n\n**גם במצב זה אין להימנע ממתן נוזלים, אפילו באמצעים מלאכותיים, אלא אם קבע הרופא האחראי שמתן הנוזלים גורם לחולה סבל או נזק.**\n"
+        "text": "כאשר חולה בשלב סופי אינו כשיר, סובל סבל משמעותי ונקבע כדין שאינו רוצה בהארכת חייו, יש לכבד את רצונו גם בנוגע לטיפול נלווה. **ממשיכים לתת נוזלים, אפילו באמצעים מלאכותיים, אלא אם הרופא האחראי קובע שהנוזלים גורמים לחולה סבל או נזק.**\n"
       },
       {
         "options": [
@@ -234777,7 +234777,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "כשחולה נוטה למות בעל כשרות מביע רצון שלא להאריך את חייו, סעיף 15 מחייב לכבד את רצונו. לצד זאת יש חובה לעשות מאמץ סביר לשכנעו לקבל טיפול מקל וטיפולים המנויים בחוק.\n**מכבדים את סירובו לכימותרפיה ולשאר הטיפולים לאחר בירור והסבר. מנסים לשכנעו לקבל בין היתר מזון, נוזלים וטיפול שגרתי במחלות הרקע, ללא כפייה.**\n\n**א. כיבוד ההימנעות המבוקשת** מאמץ השכנוע חל גם על חמצן ועל מזון ונוזלים באמצעים מלאכותיים. אם הוא כשיר וממשיך לסרב, ממשיכים ללוות אותו ולברר מה יסייע לו.\n**ב. רק החייאה והנשמה** זכותו אינה מוגבלת לשתי ההתערבויות הללו.\n**ג. חיבור חובה להזנה תוך־ורידית** חובת הצעת הטיפול ומאמץ השכנוע אינם מסמיכים לכפות TPN על חולה כשיר.\n**ד. נדרש טופס מקדים** החולה מביע כעת את רצונו בעצמו. הנחיות מקדימות נועדו למצב עתידי של אובדן כשרות.\n\nאסמכתא · חוק החולה הנוטה למות, סעיפים 5(א), 15(א)–(ב), 23.",
+    "explanation": "חולה נוטה למות המסוגל להבין ולהחליט יכול לסרב לטיפול מאריך חיים. על הצוות לברר את רצונו ולעשות מאמץ סביר לשכנעו לקבל טיפול מקל, חמצן, מזון, נוזלים וטיפולים שגרתיים במחלות הרקע. **אם לאחר ההסבר הוא עומד בסירובו לכימותרפיה ולטיפולים האחרים, מכבדים את ההחלטה.**\n\n**א. כיבוד ההימנעות המבוקשת** מאמץ השכנוע חל גם על חמצן ועל מזון ונוזלים באמצעים מלאכותיים. אם הוא כשיר וממשיך לסרב, ממשיכים ללוות אותו ולברר מה יסייע לו.\n**ב. רק החייאה והנשמה** זכותו אינה מוגבלת לשתי ההתערבויות הללו.\n**ג. חובת הזנה תוך־ורידית.** מציעים גם הזנה מלאכותית כשיש לכך הצדקה רפואית. מאמץ השכנוע אינו מקנה סמכות לכפות הזנה תוך־ורידית על חולה כשיר.\n**ד. נדרש טופס מקדים** החולה מביע כעת את רצונו בעצמו. הנחיות מקדימות נועדו למצב עתידי של אובדן כשרות.\n\nאסמכתא · חוק החולה הנוטה למות, סעיפים 5(א), 15(א)–(ב), 23.",
     "ref": "חוק החולה הנוטה למות — סעיף 15",
     "images": [],
     "topic": 34,
@@ -234808,7 +234808,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". חיבור חובה להזנה תוך־ורידית** חובת הצעת הטיפול ומאמץ השכנוע אינם מסמיכים לכפות TPN על חולה כשיר."
+          "body": ". חובת הזנה תוך־ורידית.** מציעים גם הזנה מלאכותית כשיש לכך הצדקה רפואית. מאמץ השכנוע אינו מקנה סמכות לכפות הזנה תוך־ורידית על חולה כשיר."
         }
       ],
       [
@@ -234821,7 +234821,7 @@
     ],
     "explanationParts": [
       {
-        "text": "כשחולה נוטה למות בעל כשרות מביע רצון שלא להאריך את חייו, סעיף 15 מחייב לכבד את רצונו. לצד זאת יש חובה לעשות מאמץ סביר לשכנעו לקבל טיפול מקל וטיפולים המנויים בחוק.\n**מכבדים את סירובו לכימותרפיה ולשאר הטיפולים לאחר בירור והסבר. מנסים לשכנעו לקבל בין היתר מזון, נוזלים וטיפול שגרתי במחלות הרקע, ללא כפייה.**\n"
+        "text": "חולה נוטה למות המסוגל להבין ולהחליט יכול לסרב לטיפול מאריך חיים. על הצוות לברר את רצונו ולעשות מאמץ סביר לשכנעו לקבל טיפול מקל, חמצן, מזון, נוזלים וטיפולים שגרתיים במחלות הרקע. **אם לאחר ההסבר הוא עומד בסירובו לכימותרפיה ולטיפולים האחרים, מכבדים את ההחלטה.**\n"
       },
       {
         "options": [
@@ -235410,7 +235410,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Diastolic filling depends on the left ventricle relaxing and stretching. The question asks which change in cardiovascular physiology is typical of normal aging.\n\n**With normal aging, left ventricular stiffness increases and diastolic relaxation decreases, so the ventricle fills less efficiently.**\n\n**A. Shorter PR and QRS intervals.** Conduction tends to slow with aging, causing prolongation of the PR, QRS, and QT intervals rather than shortening.\n**B. Valvular stenosis.** Degenerative valve calcification becomes common, and mild valvular regurgitation develops, whereas hemodynamically significant stenosis represents disease rather than normal physiology.\n**C. Stiffer ventricle, slower relaxation.** Both changes impair ventricular filling and occur with normal cardiovascular aging even without overt cardiac disease.\n**D. Arterial dilation with reduced aortic impedance.** While the aorta dilates and arteries stiffen (reducing compliance) with age, aortic impedance — the opposition to pulsatile flow — increases rather than decreases.\n\nReference · Hazzard 8e, pp. 1116, 1121, Tables 73-1 and 73-2.",
+    "explanation": "During diastole, the left ventricle must relax and expand to accept blood. **With normal aging, ventricular stiffness increases and relaxation becomes less effective.** These changes affect filling even when resting systolic function is preserved.\n\n**A. Shorter PR and QRS intervals.** Conduction tends to slow with aging, causing prolongation of the PR, QRS, and QT intervals rather than shortening.\n**B. Valvular stenosis.** Degenerative valve calcification becomes common, and mild valvular regurgitation develops, whereas hemodynamically significant stenosis represents disease rather than normal physiology.\n**C. Stiffer ventricle, slower relaxation.** Both changes impair ventricular filling and occur with normal cardiovascular aging even without overt cardiac disease.\n**D. Arterial dilation with reduced aortic impedance.** While the aorta dilates and arteries stiffen (reducing compliance) with age, aortic impedance — the opposition to pulsatile flow — increases rather than decreases.\n\nReference · Hazzard 8e, pp. 1116, 1121, Tables 73-1 and 73-2.",
     "ref": "Hazzard 8e · p. 1121 · Table 73-2",
     "images": [],
     "topic": 0,
@@ -235455,7 +235455,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Diastolic filling depends on the left ventricle relaxing and stretching. The question asks which change in cardiovascular physiology is typical of normal aging.\n\n**With normal aging, left ventricular stiffness increases and diastolic relaxation decreases, so the ventricle fills less efficiently.**\n"
+        "text": "During diastole, the left ventricle must relax and expand to accept blood. **With normal aging, ventricular stiffness increases and relaxation becomes less effective.** These changes affect filling even when resting systolic function is preserved.\n"
       },
       {
         "options": [
@@ -236031,7 +236031,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "תוחלת חיים בלידה היא ממוצע המחושב מנתוני תמותה באוכלוסייה ובתקופה מסוימת. הלקט משווה את ישראל למדינות אחרות בדירוג עולמי לשנת 2023.\n\n**בדירוג העולמי לשנת 2023 שבלקט ברוקדייל מונקו במקום הראשון, עם תוחלת חיים של כ־86 שנים.**\n\n**א. מונקו.** מקום ראשון בעולם, עם כ־86 שנים.\n**ב. מקסיקו.** הנתון המוצג הוא כ־75 שנים (מקום 127), נמוך בכ־11 שנים מזה של מונקו.\n**ג. ישראל.** תוחלת החיים המוצגת היא כ־82 שנים (מקום 29). זהו נתון גבוה אך נמוך מזה של מונקו.\n**ד. צ׳אד.** צ׳אד אינה מוצגת בנפרד בתרשים. הדירוג הכלל־עולמי מציב את מונקו ראשונה ואינו מצדיק ייחוס מספר מסוים לצ׳אד מתוך התרשים.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, לקט נתונים אינפוגרפי 2024, עמ׳ 35, נתונים בינלאומיים לשנת 2023.",
+    "explanation": "תוחלת החיים בלידה מחושבת מנתוני התמותה של אוכלוסייה בתקופה מסוימת. **בדירוג הבין־לאומי לשנת 2023 מונקו דורגה ראשונה, עם תוחלת חיים של כ־86 שנים.**\n\n**א. מונקו.** מקום ראשון בעולם, עם כ־86 שנים.\n**ב. מקסיקו.** תוחלת החיים הייתה כ־75 שנים, נמוכה בכ־11 שנים מזו של מונקו.\n**ג. ישראל.** תוחלת החיים הייתה כ־82 שנים. ישראל דורגה במקום ה־29, ולכן אינה הראשונה.\n**ד. צ׳אד.** כדי לענות די לזהות איזו מדינה דורגה ראשונה בעולם באותה שנה. מונקו הקדימה גם את צ׳אד.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, לקט נתונים אינפוגרפי 2024, עמ׳ 35, נתונים בינלאומיים לשנת 2023.",
     "ref": "לקט נתונים אינפוגרפי",
     "images": [],
     "topic": 1,
@@ -236058,27 +236058,27 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". מקסיקו.** הנתון המוצג הוא כ־75 שנים (מקום 127), נמוך בכ־11 שנים מזה של מונקו."
+          "body": ". מקסיקו.** תוחלת החיים הייתה כ־75 שנים, נמוכה בכ־11 שנים מזו של מונקו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". ישראל.** תוחלת החיים המוצגת היא כ־82 שנים (מקום 29). זהו נתון גבוה אך נמוך מזה של מונקו."
+          "body": ". ישראל.** תוחלת החיים הייתה כ־82 שנים. ישראל דורגה במקום ה־29, ולכן אינה הראשונה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". צ׳אד.** צ׳אד אינה מוצגת בנפרד בתרשים. הדירוג הכלל־עולמי מציב את מונקו ראשונה ואינו מצדיק ייחוס מספר מסוים לצ׳אד מתוך התרשים."
+          "body": ". צ׳אד.** כדי לענות די לזהות איזו מדינה דורגה ראשונה בעולם באותה שנה. מונקו הקדימה גם את צ׳אד."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "תוחלת חיים בלידה היא ממוצע המחושב מנתוני תמותה באוכלוסייה ובתקופה מסוימת. הלקט משווה את ישראל למדינות אחרות בדירוג עולמי לשנת 2023.\n\n**בדירוג העולמי לשנת 2023 שבלקט ברוקדייל מונקו במקום הראשון, עם תוחלת חיים של כ־86 שנים.**\n"
+        "text": "תוחלת החיים בלידה מחושבת מנתוני התמותה של אוכלוסייה בתקופה מסוימת. **בדירוג הבין־לאומי לשנת 2023 מונקו דורגה ראשונה, עם תוחלת חיים של כ־86 שנים.**\n"
       },
       {
         "options": [
@@ -236927,7 +236927,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Aging blunts many homeostatic responses, but not all in the same direction: some responses become smaller, while others become larger or more prolonged. The question asks which pairing of a challenge with its age-related response is correct.\n\n**Older adults appear less able to sense and respond to bladder filling, and detrusor contractility is mildly reduced, with less ability to raise detrusor pressure.**\n\n**A. Little cortisol rise during stress.** With a fight-or-flight challenge or mental stress, aging brings a prolonged rise in norepinephrine, sympathetic neural activity and cortisol levels.\n**B. Preserved plasma volume with dehydration.** Plasma volume is reduced with aging, so a given fluid loss has a greater effect on osmolality; the glomerular filtration rate generally declines.\n**C. Increased sensitivity to hyperglycemic symptoms.** Older patients with type 2 diabetes relatively uncommonly present with classic hyperglycemic symptoms and may present with atypical symptoms or with complications.\n**D. Weaker filling sensation and contraction.** Reduced sensing of bladder filling and mildly reduced detrusor contractility are both described with aging.\n\nReference · Hazzard 8e, pp. 581, 589, 1566, Table 39-1.",
+    "explanation": "Aging can alter both the sensory signal of a physiologic challenge and the organ's response. **Older adults appear less able to sense and respond to bladder filling. The detrusor may also generate less pressure when challenged by outlet obstruction.**\n\n**A. Little cortisol rise during stress.** With a fight-or-flight challenge or mental stress, aging brings a prolonged rise in norepinephrine, sympathetic neural activity and cortisol levels.\n**B. Preserved plasma volume with dehydration.** Plasma volume is reduced with aging, so a given fluid loss has a greater effect on osmolality; the glomerular filtration rate generally declines.\n**C. Increased sensitivity to hyperglycemic symptoms.** Older patients with type 2 diabetes relatively uncommonly present with classic hyperglycemic symptoms and may present with atypical symptoms or with complications.\n**D. Weaker filling sensation and contraction.** Reduced sensing of bladder filling and mildly reduced detrusor contractility are both described with aging.\n\nReference · Hazzard 8e, pp. 581, 589, 1566, Table 39-1.",
     "ref": "Hazzard 8e · p. 581 · Table 39-1",
     "images": [],
     "topic": 0,
@@ -236972,7 +236972,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Aging blunts many homeostatic responses, but not all in the same direction: some responses become smaller, while others become larger or more prolonged. The question asks which pairing of a challenge with its age-related response is correct.\n\n**Older adults appear less able to sense and respond to bladder filling, and detrusor contractility is mildly reduced, with less ability to raise detrusor pressure.**\n"
+        "text": "Aging can alter both the sensory signal of a physiologic challenge and the organ's response. **Older adults appear less able to sense and respond to bladder filling. The detrusor may also generate less pressure when challenged by outlet obstruction.**\n"
       },
       {
         "options": [
@@ -240248,7 +240248,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Formed visual hallucinations with cognitive decline and recurrent falls suggest dementia with Lewy bodies. Ask whether the sleep disturbance includes dream enactment. The vignette does not describe it. These patients are particularly vulnerable to dopamine-blocking drugs.\n\n**Donepezil is the best of the listed options for the underlying dementia and may also lessen hallucinations.**\n\n**A. Amantadine** It can worsen hallucinations and is not a dementia treatment.\n**B. Donepezil** This cholinesterase inhibitor can improve cognitive or neuropsychiatric symptoms. Review tolerability, including bradycardia in someone with falls.\n**C. Risperidone** Dopamine blockade can precipitate severe rigidity or a neuroleptic sensitivity reaction.\n**D. Diazepam** Long-acting sedation can worsen gait and cognition and does not treat the underlying syndrome.\n\nReference · Hazzard 8e, pp. 923–924, 984; NICE NG97 recommendations 1.5.10 and 1.7.4",
+    "explanation": "Recurrent formed visual hallucinations, cognitive decline and falls suggest dementia with Lewy bodies. Ask about acting out dreams, since sleep disturbance alone does not establish that history. **Donepezil can treat the cognitive symptoms and may reduce hallucinations.** Dopamine-blocking drugs deserve particular caution because neuroleptic sensitivity is common.\n\n**A. Amantadine** It can worsen hallucinations and is not a dementia treatment.\n**B. Donepezil** This cholinesterase inhibitor can improve cognitive or neuropsychiatric symptoms. Review tolerability, including bradycardia in someone with falls.\n**C. Risperidone** Dopamine blockade can precipitate severe rigidity or a neuroleptic sensitivity reaction.\n**D. Diazepam** Long-acting sedation can worsen gait and cognition and does not treat the underlying syndrome.\n\nReference · Hazzard 8e, pp. 923–924, 984; NICE NG97 recommendations 1.5.10 and 1.7.4",
     "ref": "Hazzard 8e · p. 924,984",
     "images": [],
     "topic": 6,
@@ -240296,7 +240296,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Formed visual hallucinations with cognitive decline and recurrent falls suggest dementia with Lewy bodies. Ask whether the sleep disturbance includes dream enactment. The vignette does not describe it. These patients are particularly vulnerable to dopamine-blocking drugs.\n\n**Donepezil is the best of the listed options for the underlying dementia and may also lessen hallucinations.**\n"
+        "text": "Recurrent formed visual hallucinations, cognitive decline and falls suggest dementia with Lewy bodies. Ask about acting out dreams, since sleep disturbance alone does not establish that history. **Donepezil can treat the cognitive symptoms and may reduce hallucinations.** Dopamine-blocking drugs deserve particular caution because neuroleptic sensitivity is common.\n"
       },
       {
         "options": [
@@ -280417,40 +280417,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Corticosteroids offer a modest, short-term improvement in severe alcohol-associated hepatitis (Hazzard 8e, p. 1340) and are used in selected patients after contraindications are addressed. Response is assessed with the Lille score on day 4 or 7, with monitoring for infection and other adverse effects.\n\n**A patient who responds early to corticosteroids should complete a 28-day course.**\n\n**A. Start for discriminant function below 30.** Lower severity alone is not an indication. The historical severe threshold is a Maddrey discriminant function of at least 32.\n**B. Continue for 28 days with good response.** A responder can complete the 28-day course when early response and clinical status justify it.\n**C. Present a nonresponder for transplant evaluation.** Transplant evaluation is limited to carefully selected severe nonresponders after medical and psychosocial assessment, so it is not the automatic step for every nonresponder that this option states. Abstinence from alcohol is the cornerstone of all treatment of alcohol-associated liver disease (Hazzard 8e, p. 1340).\n**D. Biopsy every nonresponder.** Reserve biopsy for genuine diagnostic uncertainty. Lack of a steroid response alone does not require biopsy.\n\nReference · Harrison 22e, pp. 2709–2710. Hazzard 8e, ch. 86, p. 1340. American College of Gastroenterology (ACG) Clinical Guideline: Alcohol-Associated Liver Disease, 2024.",
+    "explanation": "Glucocorticoids can improve short-term outcomes in selected patients with severe alcohol-associated hepatitis. **If the patient responds early and there is no contraindication, continue for a total of 28 days.**\n\n**A. Start steroids when the discriminant function is below 30.** A relatively low Maddrey discriminant function alone does not establish severe disease or an indication for steroids.\n**B. Complete 28 days if responding.** Check early response, including the change in bilirubin, and reassess for infection or other complications before continuing.\n**C. Refer every nonresponder for transplantation.** Early transplantation may help carefully selected patients after medical and psychosocial evaluation. Treatment failure alone does not establish candidacy.\n**D. Biopsy every nonresponder.** Biopsy may be useful if the diagnosis remains uncertain. Failure to improve with steroids is not an indication for routine biopsy in every patient.\n\nReference · Harrison 21e, p. 2626. American College of Gastroenterology clinical guideline on alcohol-associated liver disease (2024).",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start for discriminant function below 30.** Lower severity alone is not an indication. The historical severe threshold is a Maddrey discriminant function of at least 32."
+          "body": ". Start steroids when the discriminant function is below 30.** A relatively low Maddrey discriminant function alone does not establish severe disease or an indication for steroids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue for 28 days with good response.** A responder can complete the 28-day course when early response and clinical status justify it."
+          "body": ". Complete 28 days if responding.** Check early response, including the change in bilirubin, and reassess for infection or other complications before continuing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Present a nonresponder for transplant evaluation.** Transplant evaluation is limited to carefully selected severe nonresponders after medical and psychosocial assessment, so it is not the automatic step for every nonresponder that this option states. Abstinence from alcohol is the cornerstone of all treatment of alcohol-associated liver disease (Hazzard 8e, p. 1340)."
+          "body": ". Refer every nonresponder for transplantation.** Early transplantation may help carefully selected patients after medical and psychosocial evaluation. Treatment failure alone does not establish candidacy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Biopsy every nonresponder.** Reserve biopsy for genuine diagnostic uncertainty. Lack of a steroid response alone does not require biopsy."
+          "body": ". Biopsy every nonresponder.** Biopsy may be useful if the diagnosis remains uncertain. Failure to improve with steroids is not an indication for routine biopsy in every patient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Corticosteroids offer a modest, short-term improvement in severe alcohol-associated hepatitis (Hazzard 8e, p. 1340) and are used in selected patients after contraindications are addressed. Response is assessed with the Lille score on day 4 or 7, with monitoring for infection and other adverse effects.\n\n**A patient who responds early to corticosteroids should complete a 28-day course.**\n"
+        "text": "Glucocorticoids can improve short-term outcomes in selected patients with severe alcohol-associated hepatitis. **If the patient responds early and there is no contraindication, continue for a total of 28 days.**\n"
       },
       {
         "options": [
@@ -280473,7 +280473,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2709–2710. Hazzard 8e, ch. 86, p. 1340. American College of Gastroenterology (ACG) Clinical Guideline: Alcohol-Associated Liver Disease, 2024."
+        "text": "\nReference · Harrison 21e, p. 2626. American College of Gastroenterology clinical guideline on alcohol-associated liver disease (2024)."
       }
     ]
   },
@@ -280729,40 +280729,40 @@
     "images": [
       "data/mcq/images/geri_2024sep_basic_q144.webp"
     ],
-    "explanation": "Calcium affects the duration of the ventricular action potential. Hypercalcemia shortens the ST segment and therefore the QT interval.\n\n**A short QT interval together with confusion and abdominal symptoms favors hypercalcemia.** Hazzard describes abdominal pain, nausea and, in older patients, new or worsening cognitive impairment or depression with the hypercalcemia of primary hyperparathyroidism.\n\n**A. Hypernatremia.** High sodium mainly causes neurologic symptoms and is not the characteristic explanation for a short QT.\n**B. Hypercalcemia.** Elevated calcium shortens ventricular repolarization and can cause gastrointestinal symptoms.\n**C. Hyperkalemia.** High potassium more often produces peaked T waves, PR prolongation and QRS widening as severity increases.\n**D. Hyperphosphatemia.** High phosphate does not typically produce this electrocardiogram pattern and may lower calcium.\n\nReference · Harrison 22e, pp. 363–364, 1874–1875. Hazzard 8e, p. 1537.",
+    "explanation": "Calcium affects how long the ventricles take to repolarize. **A shortened QT interval on the electrocardiogram, together with confusion, abdominal pain and nausea, points to hypercalcemia.**\n\n**A. Hypernatremia.** It can cause altered mental status but does not characteristically shorten the QT interval.\n**B. Hypercalcemia.** A high calcium concentration shortens the ST segment and therefore the QT interval. The abdominal and cognitive symptoms fit.\n**C. Hyperkalemia.** Peaked T waves, slowing of conduction and widening of the QRS complex are more characteristic as potassium rises.\n**D. Hyperphosphatemia.** It can lower the calcium level. Isolated excess phosphate is not the characteristic explanation for this tracing.\n\nReference · Harrison 21e, pp. 357–358, 1831.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypernatremia.** High sodium mainly causes neurologic symptoms and is not the characteristic explanation for a short QT."
+          "body": ". Hypernatremia.** It can cause altered mental status but does not characteristically shorten the QT interval."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypercalcemia.** Elevated calcium shortens ventricular repolarization and can cause gastrointestinal symptoms."
+          "body": ". Hypercalcemia.** A high calcium concentration shortens the ST segment and therefore the QT interval. The abdominal and cognitive symptoms fit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyperkalemia.** High potassium more often produces peaked T waves, PR prolongation and QRS widening as severity increases."
+          "body": ". Hyperkalemia.** Peaked T waves, slowing of conduction and widening of the QRS complex are more characteristic as potassium rises."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyperphosphatemia.** High phosphate does not typically produce this electrocardiogram pattern and may lower calcium."
+          "body": ". Hyperphosphatemia.** It can lower the calcium level. Isolated excess phosphate is not the characteristic explanation for this tracing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Calcium affects the duration of the ventricular action potential. Hypercalcemia shortens the ST segment and therefore the QT interval.\n\n**A short QT interval together with confusion and abdominal symptoms favors hypercalcemia.** Hazzard describes abdominal pain, nausea and, in older patients, new or worsening cognitive impairment or depression with the hypercalcemia of primary hyperparathyroidism.\n"
+        "text": "Calcium affects how long the ventricles take to repolarize. **A shortened QT interval on the electrocardiogram, together with confusion, abdominal pain and nausea, points to hypercalcemia.**\n"
       },
       {
         "options": [
@@ -280785,7 +280785,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 363–364, 1874–1875. Hazzard 8e, p. 1537."
+        "text": "\nReference · Harrison 21e, pp. 357–358, 1831."
       }
     ]
   },
@@ -280909,7 +280909,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Viral encephalitis often causes altered mental status, cerebrospinal fluid (CSF) lymphocytic pleocytosis and normal CSF glucose. Focal temporal periodic discharges on the electroencephalogram (EEG) are particularly suggestive of herpes simplex virus (HSV) encephalitis in the right setting.\n\n**The EEG background described in HSV encephalitis is slow or low-amplitude, so high-amplitude slow waves are the listed feature that fits viral encephalitis least.**\n\n**A. Normal CSF glucose.** Glucose is commonly preserved in viral encephalitis, although exceptions occur.\n**B. High-amplitude slow EEG waves.** High amplitude departs from the slow or low-amplitude background on which the focal temporal discharges of HSV encephalitis are described.\n**C. Frontotemporal magnetic resonance imaging (MRI) abnormalities.** These are compatible with HSV encephalitis, though other viral etiologies may have different distributions.\n**D. CSF lymphocytosis.** A lymphocyte-predominant response is common. Early disease or immunosuppression may alter the CSF picture.\n\nReference · Harrison 22e, pp. 1112–1113. Infectious Diseases Society of America (IDSA) Management of Encephalitis guideline.",
+    "explanation": "Viral encephalitis commonly produces lymphocytes in the cerebrospinal fluid (CSF) with a normal glucose concentration. In herpes simplex virus (HSV) encephalitis, focal temporal spikes on the electroencephalogram (EEG) are a more characteristic clue than a generalized description of wave amplitude. **High-amplitude slow waves are the least characteristic of the four findings.**\n\n**A. Normal CSF glucose.** Glucose is commonly preserved in viral encephalitis, although exceptions occur.\n**B. High-amplitude slow EEG waves.** HSV encephalitis can produce periodic sharp-and-slow temporal discharges against a slow or flattened background. Slowing itself is common in encephalitis. High amplitude alone does not define the characteristic temporal pattern.\n**C. Frontotemporal magnetic resonance imaging (MRI) abnormalities.** These are compatible with HSV encephalitis, though other viral etiologies may have different distributions.\n**D. CSF lymphocytosis.** A lymphocyte-predominant response is common. Early disease or immunosuppression may alter the CSF picture.\n\nReference · Harrison 22e, pp. 1112–1113. Infectious Diseases Society of America (IDSA) Management of Encephalitis guideline.",
     "optionRationales": [
       [
         {
@@ -280922,7 +280922,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High-amplitude slow EEG waves.** High amplitude departs from the slow or low-amplitude background on which the focal temporal discharges of HSV encephalitis are described."
+          "body": ". High-amplitude slow EEG waves.** HSV encephalitis can produce periodic sharp-and-slow temporal discharges against a slow or flattened background. Slowing itself is common in encephalitis. High amplitude alone does not define the characteristic temporal pattern."
         }
       ],
       [
@@ -280942,7 +280942,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Viral encephalitis often causes altered mental status, cerebrospinal fluid (CSF) lymphocytic pleocytosis and normal CSF glucose. Focal temporal periodic discharges on the electroencephalogram (EEG) are particularly suggestive of herpes simplex virus (HSV) encephalitis in the right setting.\n\n**The EEG background described in HSV encephalitis is slow or low-amplitude, so high-amplitude slow waves are the listed feature that fits viral encephalitis least.**\n"
+        "text": "Viral encephalitis commonly produces lymphocytes in the cerebrospinal fluid (CSF) with a normal glucose concentration. In herpes simplex virus (HSV) encephalitis, focal temporal spikes on the electroencephalogram (EEG) are a more characteristic clue than a generalized description of wave amplitude. **High-amplitude slow waves are the least characteristic of the four findings.**\n"
       },
       {
         "options": [
@@ -281182,41 +281182,41 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Fever of unknown origin (FUO) is classically a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation. The work-up begins with a standard set of basic tests, and further tests follow the clues they give.\n\n**All four answers count as correct for this item. Hazzard's initial FUO work-up in older adults does not include abdominal ultrasound: if the basic tests give no clearer direction, chest, abdominal and pelvic computed tomography (CT) is the next suggested test.**\n\n**A. Abdominal ultrasound.** It is not among Hazzard's basic tests; abdominal imaging enters as CT only after an unrevealing initial work-up. Harrison lists abdominal ultrasound among the obligatory initial tests.\n**B. Protein electrophoresis.** It can reveal an abnormal protein pattern suggesting a plasma cell or inflammatory disorder; serum protein electrophoresis is in the basic initial evaluation in both books.\n**C. ANA.** Antinuclear antibodies (ANA) are part of the initial search for autoimmune causes, which account for nearly one in four FUOs in adults older than 60.\n**D. Echocardiography.** Neither initial list includes it. Order it when history, cultures, examination or other findings raise suspicion of a cardiac focus such as bacterial endocarditis.\n\nReference · Harrison 22e, pp. 149, 152; Hazzard 8e, pp. 1675–1676.",
+    "explanation": "The initial investigation of fever of unknown origin looks for clues across infectious, inflammatory and malignant disorders. **Echocardiography is usually directed by suspicion of a cardiac source. Abdominal ultrasound, protein electrophoresis and antinuclear antibodies belong to one standard initial evaluation.**\n\n**A. Abdominal ultrasound.** It can detect abdominal organ enlargement or focal disease. It is included in the initial work-up, although some geriatric pathways begin with laboratory tests before abdominal imaging.\n**B. Serum protein electrophoresis.** An abnormal protein pattern can point toward a plasma cell or inflammatory disorder.\n**C. Antinuclear antibodies.** These contribute to the initial search for systemic autoimmune disease. Interpret a positive test in the clinical context.\n**D. Echocardiography.** A murmur, positive blood cultures or another specific clue to endocarditis makes cardiac imaging appropriate. It has a low yield as a routine screening test without such clues.\n\nReference · Harrison 21e, pp. 145, 147–148, Figure 20-1. Hazzard 8e, pp. 1675–1676.\n\nKey note: Abdominal ultrasound, serum protein electrophoresis and antinuclear antibodies belong to the standard initial work-up for fever of unknown origin in Harrison. Echocardiography is reserved for a specific clue such as a new murmur or suspected endocarditis.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abdominal ultrasound.** It is not among Hazzard's basic tests; abdominal imaging enters as CT only after an unrevealing initial work-up. Harrison lists abdominal ultrasound among the obligatory initial tests."
+          "body": ". Abdominal ultrasound.** It can detect abdominal organ enlargement or focal disease. It is included in the initial work-up, although some geriatric pathways begin with laboratory tests before abdominal imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Protein electrophoresis.** It can reveal an abnormal protein pattern suggesting a plasma cell or inflammatory disorder; serum protein electrophoresis is in the basic initial evaluation in both books."
+          "body": ". Serum protein electrophoresis.** An abnormal protein pattern can point toward a plasma cell or inflammatory disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ANA.** Antinuclear antibodies (ANA) are part of the initial search for autoimmune causes, which account for nearly one in four FUOs in adults older than 60."
+          "body": ". Antinuclear antibodies.** These contribute to the initial search for systemic autoimmune disease. Interpret a positive test in the clinical context."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Echocardiography.** Neither initial list includes it. Order it when history, cultures, examination or other findings raise suspicion of a cardiac focus such as bacterial endocarditis."
+          "body": ". Echocardiography.** A murmur, positive blood cultures or another specific clue to endocarditis makes cardiac imaging appropriate. It has a low yield as a routine screening test without such clues."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Fever of unknown origin (FUO) is classically a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation. The work-up begins with a standard set of basic tests, and further tests follow the clues they give.\n\n**All four answers count as correct for this item. Hazzard's initial FUO work-up in older adults does not include abdominal ultrasound: if the basic tests give no clearer direction, chest, abdominal and pelvic computed tomography (CT) is the next suggested test.**\n"
+        "text": "The initial investigation of fever of unknown origin looks for clues across infectious, inflammatory and malignant disorders. **Echocardiography is usually directed by suspicion of a cardiac source. Abdominal ultrasound, protein electrophoresis and antinuclear antibodies belong to one standard initial evaluation.**\n"
       },
       {
         "options": [
@@ -281239,7 +281239,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 149, 152; Hazzard 8e, pp. 1675–1676."
+        "text": "\nReference · Harrison 21e, pp. 145, 147–148, Figure 20-1. Hazzard 8e, pp. 1675–1676.\n\nKey note: Abdominal ultrasound, serum protein electrophoresis and antinuclear antibodies belong to the standard initial work-up for fever of unknown origin in Harrison. Echocardiography is reserved for a specific clue such as a new murmur or suspected endocarditis."
       }
     ]
   },
@@ -285950,7 +285950,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Hyperglycemia lowers measured sodium by shifting water into the extracellular compartment, while low albumin lowers measured total calcium.\n\n**Correcting sodium upward for glucose 452 mg/dL and total calcium upward for albumin 2.1 g/dL gives sodium about 151 mmol/L and calcium about 9.4 mg/dL.**\n\n**A. Calcium 9.4 and sodium 151.** Calcium 7.8 plus 0.8 times the albumin deficit from 4 gives 9.32. Hazzard's formula adds 1.5 mEq/L for each 100 mg/dL of glucose above 100, giving about 149; correction factors of 1.6 to 2.4 give about 150 to 152.\n**B. Calcium 10.8 and sodium 151.** Sodium is plausible, but 10.8 overcorrects calcium.\n**C. Calcium 10.8 and sodium 128.** Calcium is too high and sodium was corrected in the wrong direction.\n**D. Calcium 9.4 and sodium 128.** The calcium estimate fits, but corrected sodium must rise. In critical illness, measure ionized calcium when treatment depends on calcium status.\n\nReference · Harrison 22e, pp. 350, 364; Hazzard 8e, p. 586.",
+    "explanation": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin lowers total calcium by reducing its protein-bound fraction. **Corrected calcium is about 9.4 mg/dL, and corrected sodium is around 150 mmol/L, consistent with the 151 mmol/L estimate.**\n\n**A. Calcium 9.4 and sodium 151.** Adding 0.8 mg/dL to calcium for each 1 g/dL that albumin is below 4.1 gives 9.4 mg/dL. Correcting for the glucose raises sodium from 144 into the vicinity of 150 mmol/L. The precise estimate varies with the correction factor.\n**B. Calcium 10.8 and sodium 151.** The direction of sodium correction fits, but hypoalbuminemia of this degree raises estimated total calcium by about 1.6 mg/dL, not 3 mg/dL.\n**C. Calcium 10.8 and sodium 128.** This overcorrects calcium and subtracts from sodium when the glucose correction should add to it.\n**D. Calcium 9.4 and sodium 128.** The calcium fits, but a sodium value below the measured 144 goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment.\n\nReference · Harrison 21e, p. 357. Hazzard 8e, p. 586.\n\nKey note: Using the 1.5 mmol/L sodium correction for each 100 mg/dL of glucose above 100 gives about 149 mmol/L at glucose 452 mg/dL. A value of 151 mmol/L assumes a larger correction factor.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -286006,34 +286006,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Calcium 9.4 and sodium 151.** Calcium 7.8 plus 0.8 times the albumin deficit from 4 gives 9.32. Hazzard's formula adds 1.5 mEq/L for each 100 mg/dL of glucose above 100, giving about 149; correction factors of 1.6 to 2.4 give about 150 to 152."
+          "body": ". Calcium 9.4 and sodium 151.** Adding 0.8 mg/dL to calcium for each 1 g/dL that albumin is below 4.1 gives 9.4 mg/dL. Correcting for the glucose raises sodium from 144 into the vicinity of 150 mmol/L. The precise estimate varies with the correction factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium 10.8 and sodium 151.** Sodium is plausible, but 10.8 overcorrects calcium."
+          "body": ". Calcium 10.8 and sodium 151.** The direction of sodium correction fits, but hypoalbuminemia of this degree raises estimated total calcium by about 1.6 mg/dL, not 3 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcium 10.8 and sodium 128.** Calcium is too high and sodium was corrected in the wrong direction."
+          "body": ". Calcium 10.8 and sodium 128.** This overcorrects calcium and subtracts from sodium when the glucose correction should add to it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium 9.4 and sodium 128.** The calcium estimate fits, but corrected sodium must rise. In critical illness, measure ionized calcium when treatment depends on calcium status."
+          "body": ". Calcium 9.4 and sodium 128.** The calcium fits, but a sodium value below the measured 144 goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hyperglycemia lowers measured sodium by shifting water into the extracellular compartment, while low albumin lowers measured total calcium.\n\n**Correcting sodium upward for glucose 452 mg/dL and total calcium upward for albumin 2.1 g/dL gives sodium about 151 mmol/L and calcium about 9.4 mg/dL.**\n"
+        "text": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin lowers total calcium by reducing its protein-bound fraction. **Corrected calcium is about 9.4 mg/dL, and corrected sodium is around 150 mmol/L, consistent with the 151 mmol/L estimate.**\n"
       },
       {
         "options": [
@@ -286056,7 +286056,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 350, 364; Hazzard 8e, p. 586."
+        "text": "\nReference · Harrison 21e, p. 357. Hazzard 8e, p. 586.\n\nKey note: Using the 1.5 mmol/L sodium correction for each 100 mg/dL of glucose above 100 gives about 149 mmol/L at glucose 452 mg/dL. A value of 151 mmol/L assumes a larger correction factor."
       }
     ]
   },
@@ -287003,7 +287003,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Fever of unknown origin (FUO) is classically a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation. In adults older than 60, autoimmune disease causes nearly one in four FUOs, and occult giant cell arteritis (GCA) can cause prolonged inflammatory fever even without cranial symptoms.\n\n**At 84, with high inflammatory markers after unrevealing cultures, serology and chest and abdominal computed tomography, temporal artery biopsy for occult GCA is the next step.**\n\n**A. Bone marrow biopsy.** This has a lower yield without specific marrow clues such as multiple cytopenias or an abnormal smear.\n**B. Liver biopsy.** A targeted hepatic abnormality or suspicion of granulomatous infection would strengthen the indication.\n**C. Temporal artery biopsy.** GCA can present with fever and systemic inflammation without headache, jaw claudication or visual complaints. Hazzard advises considering the biopsy in older adults with FUO and an elevated erythrocyte sedimentation rate even in the absence of typical history or objective physical findings.\n**D. Skin biopsy.** No lesion or other skin finding provides a biopsy target.\n\nReference · Harrison 22e, p. 153; Hazzard 8e, pp. 1675–1676.",
+    "explanation": "In an older adult, giant cell arteritis can present as prolonged inflammatory fever without headache, jaw claudication or visual symptoms. **Temporal artery biopsy is a targeted investigation for occult arteritis after the initial work-up has been unrevealing.**\n\n**A. Bone marrow biopsy.** Consider a marrow process if there are otherwise unexplained cytopenias, an abnormal blood film or clues to hematologic malignancy. None predominates here.\n**B. Liver biopsy.** Mild enzyme changes alone provide a weaker target than the patient's age and persistent inflammatory syndrome.\n**C. Temporal artery biopsy.** Occult arteritis remains possible despite a bland examination. Biopsy can reveal vascular inflammation missed by routine cultures and imaging.\n**D. Skin biopsy.** There is no rash or other lesion to target.\n\nReference · Harrison 21e, pp. 147–149, Figure 20-1. Hazzard 8e, pp. 1675–1676.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -287084,34 +287084,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bone marrow biopsy.** This has a lower yield without specific marrow clues such as multiple cytopenias or an abnormal smear."
+          "body": ". Bone marrow biopsy.** Consider a marrow process if there are otherwise unexplained cytopenias, an abnormal blood film or clues to hematologic malignancy. None predominates here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Liver biopsy.** A targeted hepatic abnormality or suspicion of granulomatous infection would strengthen the indication."
+          "body": ". Liver biopsy.** Mild enzyme changes alone provide a weaker target than the patient's age and persistent inflammatory syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Temporal artery biopsy.** GCA can present with fever and systemic inflammation without headache, jaw claudication or visual complaints. Hazzard advises considering the biopsy in older adults with FUO and an elevated erythrocyte sedimentation rate even in the absence of typical history or objective physical findings."
+          "body": ". Temporal artery biopsy.** Occult arteritis remains possible despite a bland examination. Biopsy can reveal vascular inflammation missed by routine cultures and imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Skin biopsy.** No lesion or other skin finding provides a biopsy target."
+          "body": ". Skin biopsy.** There is no rash or other lesion to target."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Fever of unknown origin (FUO) is classically a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation. In adults older than 60, autoimmune disease causes nearly one in four FUOs, and occult giant cell arteritis (GCA) can cause prolonged inflammatory fever even without cranial symptoms.\n\n**At 84, with high inflammatory markers after unrevealing cultures, serology and chest and abdominal computed tomography, temporal artery biopsy for occult GCA is the next step.**\n"
+        "text": "In an older adult, giant cell arteritis can present as prolonged inflammatory fever without headache, jaw claudication or visual symptoms. **Temporal artery biopsy is a targeted investigation for occult arteritis after the initial work-up has been unrevealing.**\n"
       },
       {
         "options": [
@@ -287134,7 +287134,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 153; Hazzard 8e, pp. 1675–1676."
+        "text": "\nReference · Harrison 21e, pp. 147–149, Figure 20-1. Hazzard 8e, pp. 1675–1676."
       }
     ]
   },
@@ -287168,40 +287168,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Targeted cancer drugs act on specific signaling molecules.\n\n**Imatinib inhibits the BCR–ABL tyrosine kinase, the abnormal signaling protein characteristic of chronic myeloid leukemia (CML).**\n\n**A. Trastuzumab and mitotic spindle.** Trastuzumab targets human epidermal growth factor receptor 2 (HER2), not spindle microtubules.\n**B. Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor (VEGF) and inhibits angiogenic signaling.\n**C. Imatinib and BCR–ABL.** Kinase inhibition suppresses the abnormal proliferative signal. Hazzard describes imatinib as a targeted tyrosine kinase inhibitor designed specifically for CML, the leukemia associated with the BCR–ABL fusion.\n**D. Lenalidomide and T-cell receptor.** Lenalidomide acts through cereblon-dependent and immunomodulatory effects. It is not a direct T-cell-receptor antagonist.\n\nReference · Harrison 22e, pp. 558–559, 561, 567; Hazzard 8e, pp. 1489–1490.",
+    "explanation": "Targeted cancer treatments interrupt specific growth signals or recruit an immune response. **Imatinib inhibits the BCR–ABL fusion tyrosine kinase that drives chronic myeloid leukemia.**\n\n**A. Trastuzumab and the mitotic spindle.** Trastuzumab binds human epidermal growth factor receptor 2 on the tumor cell surface. It is not a spindle poison.\n**B. Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor, reducing signaling that promotes new blood-vessel growth.\n**C. Imatinib and BCR–ABL.** Inhibiting the fusion kinase suppresses the abnormal signal driving proliferation of the leukemic clone.\n**D. Lenalidomide and the T-cell receptor.** Lenalidomide has cereblon-dependent and immunomodulatory effects. Direct blockade of the T-cell receptor is not its target.\n\nReference · Harrison 21e, pp. 537, 543–549. Hazzard 8e, pp. 1489–1490.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Trastuzumab and mitotic spindle.** Trastuzumab targets human epidermal growth factor receptor 2 (HER2), not spindle microtubules."
+          "body": ". Trastuzumab and the mitotic spindle.** Trastuzumab binds human epidermal growth factor receptor 2 on the tumor cell surface. It is not a spindle poison."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor (VEGF) and inhibits angiogenic signaling."
+          "body": ". Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor, reducing signaling that promotes new blood-vessel growth."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Imatinib and BCR–ABL.** Kinase inhibition suppresses the abnormal proliferative signal. Hazzard describes imatinib as a targeted tyrosine kinase inhibitor designed specifically for CML, the leukemia associated with the BCR–ABL fusion."
+          "body": ". Imatinib and BCR–ABL.** Inhibiting the fusion kinase suppresses the abnormal signal driving proliferation of the leukemic clone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lenalidomide and T-cell receptor.** Lenalidomide acts through cereblon-dependent and immunomodulatory effects. It is not a direct T-cell-receptor antagonist."
+          "body": ". Lenalidomide and the T-cell receptor.** Lenalidomide has cereblon-dependent and immunomodulatory effects. Direct blockade of the T-cell receptor is not its target."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Targeted cancer drugs act on specific signaling molecules.\n\n**Imatinib inhibits the BCR–ABL tyrosine kinase, the abnormal signaling protein characteristic of chronic myeloid leukemia (CML).**\n"
+        "text": "Targeted cancer treatments interrupt specific growth signals or recruit an immune response. **Imatinib inhibits the BCR–ABL fusion tyrosine kinase that drives chronic myeloid leukemia.**\n"
       },
       {
         "options": [
@@ -287224,7 +287224,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 558–559, 561, 567; Hazzard 8e, pp. 1489–1490."
+        "text": "\nReference · Harrison 21e, pp. 537, 543–549. Hazzard 8e, pp. 1489–1490."
       }
     ]
   },
@@ -287903,7 +287903,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "During bacteremic pyelonephritis, acute kidney injury (AKI) may reflect reduced effective volume, sepsis-related tubular injury or drug-related interstitial nephritis. Iodinated contrast given for imaging is another common iatrogenic cause.\n\n**Hypovolemia, septic tubular injury, piperacillin-tazobactam interstitial nephritis and contrast exposure are all recognized causes of AKI in older adults, so all four options count as correct for this item.** These possibilities are not equally demonstrated here.\n\n**A. Hypovolemia.** Fever, tachycardia and a high blood urea nitrogen (BUN) relative to creatinine make reduced perfusion plausible, and hypovolemia and sepsis are particular risks for kidney injury in older adults. Examine volume status.\n**B. Acute tubular necrosis.** Sepsis can cause tubular injury even without prolonged documented hypotension.\n**C. Piperacillin-tazobactam interstitial nephritis.** Penicillins are among the most common drug causes of acute interstitial nephritis, but timing, urine findings and other clinical evidence are needed before attributing the injury.\n**D. Stone-protocol computed tomography (CT).** Iodinated contrast is a common iatrogenic cause of AKI, and old age is a major risk factor, so any contrast given with the imaging must be considered as a contributor.\n\nReference · Harrison 22e, pp. 2373–2378. Hazzard 8e, pp. 1282, 1287.",
+    "explanation": "Acute kidney injury during bacteremic pyelonephritis may have more than one contributor. **Tachycardia and blood urea nitrogen elevated disproportionately to creatinine make reduced renal perfusion plausible, and sepsis can also injure tubules.** The history alone cannot assign a single cause.\n\n**A. Hypovolemia.** Fever can increase fluid losses. Examine volume status, review fluid balance and follow the response to appropriate resuscitation.\n**B. Acute tubular injury.** Sepsis can injure the tubules even in the absence of sustained documented hypotension. Urine sediment and the clinical course can help distinguish mechanisms.\n**C. Piperacillin–tazobactam interstitial nephritis.** Beta-lactam antibiotics can cause interstitial nephritis. Review the timing, previous exposure and urine findings before attributing kidney injury to the drug.\n**D. Stone-protocol computed tomography.** A stone protocol usually does not use intravenous contrast. Verify what was administered before implicating contrast exposure. The scan found no obstruction or abscess.\n\nReference · Harrison 21e, pp. 2296–2305. American College of Radiology Appropriateness Criteria, suspected stone disease (2023).",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -287955,34 +287955,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypovolemia.** Fever, tachycardia and a high blood urea nitrogen (BUN) relative to creatinine make reduced perfusion plausible, and hypovolemia and sepsis are particular risks for kidney injury in older adults. Examine volume status."
+          "body": ". Hypovolemia.** Fever can increase fluid losses. Examine volume status, review fluid balance and follow the response to appropriate resuscitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute tubular necrosis.** Sepsis can cause tubular injury even without prolonged documented hypotension."
+          "body": ". Acute tubular injury.** Sepsis can injure the tubules even in the absence of sustained documented hypotension. Urine sediment and the clinical course can help distinguish mechanisms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Piperacillin-tazobactam interstitial nephritis.** Penicillins are among the most common drug causes of acute interstitial nephritis, but timing, urine findings and other clinical evidence are needed before attributing the injury."
+          "body": ". Piperacillin–tazobactam interstitial nephritis.** Beta-lactam antibiotics can cause interstitial nephritis. Review the timing, previous exposure and urine findings before attributing kidney injury to the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stone-protocol computed tomography (CT).** Iodinated contrast is a common iatrogenic cause of AKI, and old age is a major risk factor, so any contrast given with the imaging must be considered as a contributor."
+          "body": ". Stone-protocol computed tomography.** A stone protocol usually does not use intravenous contrast. Verify what was administered before implicating contrast exposure. The scan found no obstruction or abscess."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "During bacteremic pyelonephritis, acute kidney injury (AKI) may reflect reduced effective volume, sepsis-related tubular injury or drug-related interstitial nephritis. Iodinated contrast given for imaging is another common iatrogenic cause.\n\n**Hypovolemia, septic tubular injury, piperacillin-tazobactam interstitial nephritis and contrast exposure are all recognized causes of AKI in older adults, so all four options count as correct for this item.** These possibilities are not equally demonstrated here.\n"
+        "text": "Acute kidney injury during bacteremic pyelonephritis may have more than one contributor. **Tachycardia and blood urea nitrogen elevated disproportionately to creatinine make reduced renal perfusion plausible, and sepsis can also injure tubules.** The history alone cannot assign a single cause.\n"
       },
       {
         "options": [
@@ -288005,7 +288005,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2373–2378. Hazzard 8e, pp. 1282, 1287."
+        "text": "\nReference · Harrison 21e, pp. 2296–2305. American College of Radiology Appropriateness Criteria, suspected stone disease (2023)."
       }
     ]
   },
@@ -289678,40 +289678,40 @@
     "images": [
       "data/mcq/images/geri_2023jun_basic_q139.webp"
     ],
-    "explanation": "Malignant superior vena cava obstruction causes facial swelling and dilated collateral veins. Urgency and the need for rapid endovascular relief require separate assessment; Hazzard lists chemotherapy, radiation therapy and/or a vascular stent as urgent measures to relieve the obstruction.\n\n**For the listed treatments in this patient with known non-small-cell lung cancer (NSCLC), local radiotherapy can shrink the obstructing tumor.**\n\n**A. Prednisone.** Steroids have a more specific role in steroid-responsive tumors such as lymphoma. They are not the principal treatment for NSCLC obstruction.\n**B. Chemotherapy.** It is particularly effective for rapidly chemosensitive tumors, including small-cell lung cancer (the histology Hazzard notes is common with this presentation) and lymphoma.\n**C. Local radiation.** It treats the NSCLC mass causing the obstruction. Endovascular stenting may give faster relief when symptoms are severe.\n**D. Surgery.** Open surgery is not the routine first tumor-directed choice here.\n\nReference · Harrison 22e, pp. 585–586. Hazzard 8e, p. 1424.",
+    "explanation": "Facial swelling and dilated veins on the neck and chest in someone with lung cancer suggest superior vena cava obstruction. **Local radiotherapy can relieve obstruction from a known non-small-cell lung cancer.** Assess immediately for airway or neurologic compromise.\n\n**A. Prednisone.** Steroids can help some steroid-sensitive tumors, particularly lymphoma. They are not the principal tumor-directed treatment for this lung cancer.\n**B. Chemotherapy.** Rapidly chemosensitive tumors such as small-cell lung cancer or lymphoma are stronger indications for chemotherapy as the initial means of reducing the mass.\n**C. Local radiotherapy.** It can shrink the obstructing non-small-cell tumor. An endovascular stent can provide faster relief if severe symptoms demand it.\n**D. Surgery.** Open bypass or tumor surgery is not the routine initial approach in this setting.\n\nReference · Harrison 21e, pp. 565–566. Hazzard 8e, p. 1424.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prednisone.** Steroids have a more specific role in steroid-responsive tumors such as lymphoma. They are not the principal treatment for NSCLC obstruction."
+          "body": ". Prednisone.** Steroids can help some steroid-sensitive tumors, particularly lymphoma. They are not the principal tumor-directed treatment for this lung cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chemotherapy.** It is particularly effective for rapidly chemosensitive tumors, including small-cell lung cancer (the histology Hazzard notes is common with this presentation) and lymphoma."
+          "body": ". Chemotherapy.** Rapidly chemosensitive tumors such as small-cell lung cancer or lymphoma are stronger indications for chemotherapy as the initial means of reducing the mass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Local radiation.** It treats the NSCLC mass causing the obstruction. Endovascular stenting may give faster relief when symptoms are severe."
+          "body": ". Local radiotherapy.** It can shrink the obstructing non-small-cell tumor. An endovascular stent can provide faster relief if severe symptoms demand it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Surgery.** Open surgery is not the routine first tumor-directed choice here."
+          "body": ". Surgery.** Open bypass or tumor surgery is not the routine initial approach in this setting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Malignant superior vena cava obstruction causes facial swelling and dilated collateral veins. Urgency and the need for rapid endovascular relief require separate assessment; Hazzard lists chemotherapy, radiation therapy and/or a vascular stent as urgent measures to relieve the obstruction.\n\n**For the listed treatments in this patient with known non-small-cell lung cancer (NSCLC), local radiotherapy can shrink the obstructing tumor.**\n"
+        "text": "Facial swelling and dilated veins on the neck and chest in someone with lung cancer suggest superior vena cava obstruction. **Local radiotherapy can relieve obstruction from a known non-small-cell lung cancer.** Assess immediately for airway or neurologic compromise.\n"
       },
       {
         "options": [
@@ -289734,7 +289734,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 585–586. Hazzard 8e, p. 1424."
+        "text": "\nReference · Harrison 21e, pp. 565–566. Hazzard 8e, p. 1424."
       }
     ]
   },
@@ -289861,40 +289861,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Back-pain red flags point to a serious systemic cause such as a tumor or infection. Spinal column tumors usually have a gradual, progressive course, with nonpositional pain that is worse at night and lasts longer than 4 weeks.\n\n**Pain that is worse at night is a typical feature of tumor-related back pain and should prompt further assessment.**\n\n**A. Pain worse with movement.** Intermittent, positional pain (worse going from lying to sitting and with bending) suggests mechanical disease of the lumbar spine, whereas tumor pain is usually nonpositional.\n**B. Age below 70.** The red flag is age above 70, not below it (Table 102-7).\n**C. Pain worse at night.** Tumor pain is usually worse at night, with persistent worsening over weeks and months.\n**D. Pain lasting over two weeks.** The duration red flag is symptoms lasting longer than 6 weeks (Table 102-7); tumor pain typically lasts longer than 4 weeks.\n\nReference · Hazzard 8e, pp. 1630–1631, 1636, Table 102-7.",
+    "explanation": "Pain from a vertebral tumor or infection can persist at rest and wake a patient at night. **Back pain that worsens at night is a warning feature that warrants assessment for a serious cause.**\n\n**A. Pain that increases with movement.** Movement-related or positional pain is common in mechanical back pain. On its own it is less suggestive of systemic disease.\n**B. Age under 70.** The age-related warning feature is age over 70. Other concerning findings still matter at younger ages.\n**C. Pain worse at night.** Persistent night or rest pain, especially when progressive, warrants investigation alongside the history and examination.\n**D. Pain for more than two weeks.** That duration alone is too nonspecific. Persistent symptoms beyond six weeks, or earlier symptoms accompanied by other warning features, warrant closer evaluation.\n\nReference · Hazzard 8e, pp. 1630–1631, 1636, Table 102-7. Harrison 21e, p. 118, Table 17-1.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pain worse with movement.** Intermittent, positional pain (worse going from lying to sitting and with bending) suggests mechanical disease of the lumbar spine, whereas tumor pain is usually nonpositional."
+          "body": ". Pain that increases with movement.** Movement-related or positional pain is common in mechanical back pain. On its own it is less suggestive of systemic disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age below 70.** The red flag is age above 70, not below it (Table 102-7)."
+          "body": ". Age under 70.** The age-related warning feature is age over 70. Other concerning findings still matter at younger ages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pain worse at night.** Tumor pain is usually worse at night, with persistent worsening over weeks and months."
+          "body": ". Pain worse at night.** Persistent night or rest pain, especially when progressive, warrants investigation alongside the history and examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pain lasting over two weeks.** The duration red flag is symptoms lasting longer than 6 weeks (Table 102-7); tumor pain typically lasts longer than 4 weeks."
+          "body": ". Pain for more than two weeks.** That duration alone is too nonspecific. Persistent symptoms beyond six weeks, or earlier symptoms accompanied by other warning features, warrant closer evaluation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Back-pain red flags point to a serious systemic cause such as a tumor or infection. Spinal column tumors usually have a gradual, progressive course, with nonpositional pain that is worse at night and lasts longer than 4 weeks.\n\n**Pain that is worse at night is a typical feature of tumor-related back pain and should prompt further assessment.**\n"
+        "text": "Pain from a vertebral tumor or infection can persist at rest and wake a patient at night. **Back pain that worsens at night is a warning feature that warrants assessment for a serious cause.**\n"
       },
       {
         "options": [
@@ -289917,7 +289917,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1630–1631, 1636, Table 102-7."
+        "text": "\nReference · Hazzard 8e, pp. 1630–1631, 1636, Table 102-7. Harrison 21e, p. 118, Table 17-1."
       }
     ]
   },
@@ -290676,7 +290676,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Acute kidney injury (AKI) after surgery is often multifactorial. Drugs commonly associated with AKI include nonsteroidal anti-inflammatory drugs (NSAIDs) and antibiotics, and preexisting renal vascular disease raises the risk of prerenal AKI with a milder degree of hypovolemia.\n\n**Each listed factor can contribute to AKI in this patient, so all four options count as correct for this item.** Polypharmacy and drug toxicity make older adults more susceptible to AKI, and several insults often act together.\n\n**A. Oral vancomycin.** Antibiotics are among the drugs commonly associated with AKI, and vancomycin can cause tubular injury, so the course belongs in the review of nephrotoxic exposures.\n**B. Amikacin.** Aminoglycosides are listed among the nephrotoxins that cause tubule cell damage. Review dosing, timing and other insults.\n**C. Ibuprofen.** NSAIDs interfere with renal autoregulation, and NSAID use doubles the risk of AKI in adults older than 65. Prostaglandin inhibition reduces afferent arteriolar dilation and filtration when renal blood flow is already vulnerable, as with bilateral renal artery stenosis.\n**D. Dehydration.** Recent diarrhea could have caused fluid losses, and renal artery stenosis raises the risk of a prerenal fall in filtration with milder volume depletion. Examine current volume status.\n\nReference · Harrison 22e, pp. 2373–2378. Hazzard 8e, pp. 1281–1282, Table 83-1.",
+    "explanation": "Recent diarrhea, bilateral renal artery stenosis and new nephrotoxic drugs can all lower kidney function. **Review volume status and the timing of ibuprofen and amikacin. Oral vancomycin is normally poorly absorbed, so its route matters when comparing these exposures.**\n\n**A. Oral vancomycin.** Systemic kidney toxicity is less likely from oral than intravenous therapy. Absorption can increase in severe colitis, so confirm the route and severity before assigning causation.\n**B. Amikacin.** Aminoglycosides can damage tubular cells. Review cumulative exposure, renal dosing and other nephrotoxins. Two days of treatment alone is a less typical time course for cumulative aminoglycoside injury.\n**C. Ibuprofen.** Blocking renal prostaglandin production can promptly reduce afferent arteriolar dilation. A person with bilateral renal artery stenosis is particularly dependent on autoregulation to preserve filtration.\n**D. Dehydration.** Prior diarrhea may have reduced circulating volume. Oral intake and intravenous fluids do not, by themselves, establish that the deficit has been corrected.\n\nReference · Harrison 21e, pp. 2296–2300. Hazzard 8e, pp. 1281–1282. Oral vancomycin prescribing information, potential for systemic absorption.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -290706,34 +290706,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral vancomycin.** Antibiotics are among the drugs commonly associated with AKI, and vancomycin can cause tubular injury, so the course belongs in the review of nephrotoxic exposures."
+          "body": ". Oral vancomycin.** Systemic kidney toxicity is less likely from oral than intravenous therapy. Absorption can increase in severe colitis, so confirm the route and severity before assigning causation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amikacin.** Aminoglycosides are listed among the nephrotoxins that cause tubule cell damage. Review dosing, timing and other insults."
+          "body": ". Amikacin.** Aminoglycosides can damage tubular cells. Review cumulative exposure, renal dosing and other nephrotoxins. Two days of treatment alone is a less typical time course for cumulative aminoglycoside injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ibuprofen.** NSAIDs interfere with renal autoregulation, and NSAID use doubles the risk of AKI in adults older than 65. Prostaglandin inhibition reduces afferent arteriolar dilation and filtration when renal blood flow is already vulnerable, as with bilateral renal artery stenosis."
+          "body": ". Ibuprofen.** Blocking renal prostaglandin production can promptly reduce afferent arteriolar dilation. A person with bilateral renal artery stenosis is particularly dependent on autoregulation to preserve filtration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dehydration.** Recent diarrhea could have caused fluid losses, and renal artery stenosis raises the risk of a prerenal fall in filtration with milder volume depletion. Examine current volume status."
+          "body": ". Dehydration.** Prior diarrhea may have reduced circulating volume. Oral intake and intravenous fluids do not, by themselves, establish that the deficit has been corrected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Acute kidney injury (AKI) after surgery is often multifactorial. Drugs commonly associated with AKI include nonsteroidal anti-inflammatory drugs (NSAIDs) and antibiotics, and preexisting renal vascular disease raises the risk of prerenal AKI with a milder degree of hypovolemia.\n\n**Each listed factor can contribute to AKI in this patient, so all four options count as correct for this item.** Polypharmacy and drug toxicity make older adults more susceptible to AKI, and several insults often act together.\n"
+        "text": "Recent diarrhea, bilateral renal artery stenosis and new nephrotoxic drugs can all lower kidney function. **Review volume status and the timing of ibuprofen and amikacin. Oral vancomycin is normally poorly absorbed, so its route matters when comparing these exposures.**\n"
       },
       {
         "options": [
@@ -290756,7 +290756,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2373–2378. Hazzard 8e, pp. 1281–1282, Table 83-1."
+        "text": "\nReference · Harrison 21e, pp. 2296–2300. Hazzard 8e, pp. 1281–1282. Oral vancomycin prescribing information, potential for systemic absorption."
       }
     ]
   },
@@ -290790,40 +290790,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Colorectal cancer screening tests differ in what they detect and in the further testing they set off. Computed tomography (CT) colonography images the colon and the surrounding organs, and some of the unrelated findings it reveals never become clinically important.\n\n**CT colonography can show unrelated extracolonic findings that lead to additional, sometimes unnecessary investigations.**\n\n**A. Fecal occult blood test (FOBT) plus sigmoidoscopy equals colonoscopy.** The tests differ in the bowel they assess and the advanced lesions they detect. Combining two tests does not guarantee identical performance.\n**B. CT performs less well for small lesions.** In clinical trials, detection rates for polyps larger than 5 mm were similar to optical colonoscopy (Hazzard 8e, p. 1302), and polyps larger than 0.6 cm on colonography still require colonoscopy (p. 1439).\n**C. Incidental findings.** Imaging outside the bowel can lead to follow-up imaging or procedures for uncertain abnormalities.\n**D. FOBT has no mortality benefit.** Randomized trials have shown that routine FOBT reduces colon cancer mortality by 15% to 20% over 8 to 18 years of follow-up (Hazzard 8e, p. 1439).\n\nReference · Harrison 22e, pp. 517–518. Hazzard 8e, ch. 84, p. 1302; ch. 92, p. 1439.",
+    "explanation": "Computed tomography colonography also images structures outside the bowel. **Incidental findings can lead to further scans or procedures even when the abnormality ultimately has no clinical consequence.**\n\n**A. Occult blood testing plus sigmoidoscopy equals colonoscopy.** The methods assess different features and portions of the bowel. Combining them does not establish identical performance.\n**B. Reduced detection of small lesions.** Performance depends on size and technique. At expert centers, detection of polyps at least 6 mm across can be comparable to colonoscopy. This does not establish equal sensitivity for diminutive lesions.\n**C. Incidental findings outside the colon.** An unsuspected abnormality can trigger further imaging, invasive tests or anxiety. Discuss that possibility before testing.\n**D. Occult blood testing has no mortality benefit.** Repeated fecal occult blood testing reduced colorectal cancer mortality in randomized screening trials.\n\nReference · Harrison 21e, p. 497. Hazzard 8e, pp. 1302, 1439.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fecal occult blood test (FOBT) plus sigmoidoscopy equals colonoscopy.** The tests differ in the bowel they assess and the advanced lesions they detect. Combining two tests does not guarantee identical performance."
+          "body": ". Occult blood testing plus sigmoidoscopy equals colonoscopy.** The methods assess different features and portions of the bowel. Combining them does not establish identical performance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CT performs less well for small lesions.** In clinical trials, detection rates for polyps larger than 5 mm were similar to optical colonoscopy (Hazzard 8e, p. 1302), and polyps larger than 0.6 cm on colonography still require colonoscopy (p. 1439)."
+          "body": ". Reduced detection of small lesions.** Performance depends on size and technique. At expert centers, detection of polyps at least 6 mm across can be comparable to colonoscopy. This does not establish equal sensitivity for diminutive lesions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Incidental findings.** Imaging outside the bowel can lead to follow-up imaging or procedures for uncertain abnormalities."
+          "body": ". Incidental findings outside the colon.** An unsuspected abnormality can trigger further imaging, invasive tests or anxiety. Discuss that possibility before testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". FOBT has no mortality benefit.** Randomized trials have shown that routine FOBT reduces colon cancer mortality by 15% to 20% over 8 to 18 years of follow-up (Hazzard 8e, p. 1439)."
+          "body": ". Occult blood testing has no mortality benefit.** Repeated fecal occult blood testing reduced colorectal cancer mortality in randomized screening trials."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Colorectal cancer screening tests differ in what they detect and in the further testing they set off. Computed tomography (CT) colonography images the colon and the surrounding organs, and some of the unrelated findings it reveals never become clinically important.\n\n**CT colonography can show unrelated extracolonic findings that lead to additional, sometimes unnecessary investigations.**\n"
+        "text": "Computed tomography colonography also images structures outside the bowel. **Incidental findings can lead to further scans or procedures even when the abnormality ultimately has no clinical consequence.**\n"
       },
       {
         "options": [
@@ -290846,7 +290846,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 517–518. Hazzard 8e, ch. 84, p. 1302; ch. 92, p. 1439."
+        "text": "\nReference · Harrison 21e, p. 497. Hazzard 8e, pp. 1302, 1439."
       }
     ]
   },
@@ -291476,7 +291476,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Marked hyperglycemia, osmolality 350 and confusion after poor intake are consistent with HHS. **Begin IV isotonic crystalloid, using small, frequently reassessed aliquots in this 94-year-old with acute-on-chronic kidney injury**, then give a monitored insulin infusion as indicated. Track perfusion, lungs, urine output, potassium, glucose and osmolality.\n\n**A. Insulin first because sodium is normal.** Measured sodium can conceal a substantial water deficit. Restore circulation without inducing fluid overload or an excessive osmotic shift.\n**B. Routine IV hydrocortisone.** The findings do not suggest adrenal crisis as the primary explanation.\n**C. Three liters of enteral water and rapid hypotonic saline.** Large rapid volumes are particularly unsafe with impaired renal reserve and can alter osmolality too quickly.\n**D. Rapid saline and insulin bolus.** Isotonic saline is an appropriate initial fluid, but cautious aliquots, for example 250 mL with reassessment, are safer here. Isolated HHS generally uses a low-dose IV insulin infusion rather than a routine bolus.\n\nReference · Harrison 22e, pp. 3216, 3219. Hyperglycemic Crises in Adults With Diabetes consensus report, 2024, doi:10.2337/dci24-0032.\nKey note: The option couples rapid saline with an insulin bolus. Current guidance calls for cautious fluid aliquots in frail older or kidney-impaired adults and does not require routine bolus insulin for isolated HHS.",
+    "explanation": "Severe hyperglycemia, hyperosmolality and confusion after poor intake suggest a hyperosmolar hyperglycemic state. **Begin isotonic intravenous crystalloid in small amounts with frequent reassessment in this frail patient with acute-on-chronic kidney injury.** Then use a monitored insulin infusion as indicated and follow potassium, glucose and osmolality.\n\n**A. Insulin first because sodium is normal.** Measured sodium can conceal a substantial water deficit. Restore circulation without inducing fluid overload or an excessive osmotic shift.\n**B. Routine IV hydrocortisone.** The findings do not suggest adrenal crisis as the primary explanation.\n**C. Three liters of enteral water and rapid hypotonic saline.** Large rapid volumes are particularly unsafe with impaired renal reserve and can alter osmolality too quickly.\n**D. Rapid saline and insulin bolus.** Isotonic saline is an appropriate initial fluid, but cautious aliquots, for example 250 mL with reassessment, are safer here. Isolated HHS generally uses a low-dose IV insulin infusion rather than a routine bolus.\n\nReference · Harrison 22e, pp. 3216, 3219. Hyperglycemic Crises in Adults With Diabetes consensus report, 2024, doi:10.2337/dci24-0032.\n\nKey note: Rapid high-volume fluid administration can cause overload in frail older adults with kidney impairment. An initial insulin bolus is not routinely needed for an isolated hyperosmolar hyperglycemic state.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -291565,7 +291565,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Marked hyperglycemia, osmolality 350 and confusion after poor intake are consistent with HHS. **Begin IV isotonic crystalloid, using small, frequently reassessed aliquots in this 94-year-old with acute-on-chronic kidney injury**, then give a monitored insulin infusion as indicated. Track perfusion, lungs, urine output, potassium, glucose and osmolality.\n"
+        "text": "Severe hyperglycemia, hyperosmolality and confusion after poor intake suggest a hyperosmolar hyperglycemic state. **Begin isotonic intravenous crystalloid in small amounts with frequent reassessment in this frail patient with acute-on-chronic kidney injury.** Then use a monitored insulin infusion as indicated and follow potassium, glucose and osmolality.\n"
       },
       {
         "options": [
@@ -291588,7 +291588,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 3216, 3219. Hyperglycemic Crises in Adults With Diabetes consensus report, 2024, doi:10.2337/dci24-0032.\nKey note: The option couples rapid saline with an insulin bolus. Current guidance calls for cautious fluid aliquots in frail older or kidney-impaired adults and does not require routine bolus insulin for isolated HHS."
+        "text": "\nReference · Harrison 22e, pp. 3216, 3219. Hyperglycemic Crises in Adults With Diabetes consensus report, 2024, doi:10.2337/dci24-0032.\n\nKey note: Rapid high-volume fluid administration can cause overload in frail older adults with kidney impairment. An initial insulin bolus is not routinely needed for an isolated hyperosmolar hyperglycemic state."
       }
     ]
   },
@@ -291804,7 +291804,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Bilateral effusions with known heart failure favor a hydrostatic transudate. **Optimize heart-failure treatment** because the protein ratio is about 0.46 and the LDH ratio 0.50, both below Light's exudative cutoffs. The laboratory upper normal serum LDH is still needed to check the third criterion.\n\n**A. Exudate, cytology and ADA.** Neither measured ratio meets an exudative threshold. Consider these tests if the full findings or clinical course suggest malignancy or tuberculosis.\n**B. Likely transudate, treat congestion.** The clinical setting and two ratios support this working diagnosis and evaluation of why heart failure worsened.\n**C. Likely exudate with misclassification.** Diuretic-treated transudates can meet exudative criteria, but neither available ratio does so here.\n**D. Insufficient data for definitive classification.** Compare pleural LDH of 120 with two-thirds of the laboratory serum LDH upper reference limit. The measured serum LDH of 240 is not that reference limit.\n\nReference · Harrison 22e, pp. 2267–2268.\nKey note: The accepted answer treats the fluid as a transudate. Light's third criterion cannot be assessed from the values supplied, so this is a probable clinical classification.",
+    "explanation": "Bilateral pleural effusions in a patient with heart failure favor a hydrostatic transudate. **Optimize heart-failure treatment while confirming the fluid classification.** The pleural-to-serum protein ratio is about 0.46 and the corresponding lactate dehydrogenase ratio is 0.50. Neither meets an exudative threshold.\n\n**A. Exudate, cytology and ADA.** Neither measured ratio meets an exudative threshold. Consider these tests if the full findings or clinical course suggest malignancy or tuberculosis.\n**B. Likely transudate, treat congestion.** The clinical setting and two ratios support this working diagnosis and evaluation of why heart failure worsened.\n**C. Likely exudate with misclassification.** Diuretic-treated transudates can meet exudative criteria, but neither available ratio does so here.\n**D. Insufficient data for definitive classification.** Compare pleural LDH of 120 with two-thirds of the laboratory serum LDH upper reference limit. The measured serum LDH of 240 is not that reference limit.\n\nReference · Harrison 22e, pp. 2267–2268.\n\nKey note: A transudate is likely but cannot be confirmed from the two ratios alone. The third Light criterion compares pleural lactate dehydrogenase with two-thirds of the laboratory's upper normal serum value, which is missing.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -291858,7 +291858,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Bilateral effusions with known heart failure favor a hydrostatic transudate. **Optimize heart-failure treatment** because the protein ratio is about 0.46 and the LDH ratio 0.50, both below Light's exudative cutoffs. The laboratory upper normal serum LDH is still needed to check the third criterion.\n"
+        "text": "Bilateral pleural effusions in a patient with heart failure favor a hydrostatic transudate. **Optimize heart-failure treatment while confirming the fluid classification.** The pleural-to-serum protein ratio is about 0.46 and the corresponding lactate dehydrogenase ratio is 0.50. Neither meets an exudative threshold.\n"
       },
       {
         "options": [
@@ -291881,7 +291881,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2267–2268.\nKey note: The accepted answer treats the fluid as a transudate. Light's third criterion cannot be assessed from the values supplied, so this is a probable clinical classification."
+        "text": "\nReference · Harrison 22e, pp. 2267–2268.\n\nKey note: A transudate is likely but cannot be confirmed from the two ratios alone. The third Light criterion compares pleural lactate dehydrogenase with two-thirds of the laboratory's upper normal serum value, which is missing."
       }
     ]
   },
@@ -292373,7 +292373,7 @@
     "images": [
       "data/mcq/images/geri_2022jun_basic_q116.webp"
     ],
-    "explanation": "Abrupt severe hypoxemia, bilateral opacities and known HFrEF favor acute cardiogenic pulmonary edema. **Sit the patient upright, support oxygenation and ventilation, give IV loop diuretic and consider nitroglycerin with adequate blood pressure**.\n\n**A. Fluids and pneumonia antibiotics.** An empiric fluid bolus could worsen congestion. Look for precipitating infection without delaying stabilization.\n**B. Wait for chest CT.** Severe respiratory distress requires immediate support and treatment before additional imaging.\n**C. Treat pulmonary edema.** Upright positioning, diuresis and vasodilation address congestion. Morphine is not routine because of respiratory effects and observational associations with harm.\n**D. Treat presumed PE with enoxaparin.** Embolism remains a differential diagnosis, but the presentation favors congestion and does not alone justify substituting anticoagulation for stabilization.\n\nReference · Harrison 22e, pp. 1987, 2330–2331.\n\nKey note: The credited option combines appropriate treatment of pulmonary edema with morphine. Routine morphine is discouraged in acute heart failure, particularly with delirium or severe hypoxemia. Its inclusion is not a prerequisite for diuresis, ventilatory support or appropriate vasodilation.",
+    "explanation": "Severe hypoxemia developing abruptly in a patient with heart failure and reduced ejection fraction, together with bilateral opacities, favors acute cardiogenic pulmonary edema. **Sit the patient upright, support oxygenation and ventilation, give an intravenous loop diuretic and consider nitroglycerin if blood pressure permits.**\n\n**A. Fluids and pneumonia antibiotics.** An empiric fluid bolus could worsen congestion. Look for precipitating infection without delaying stabilization.\n**B. Wait for chest CT.** Severe respiratory distress requires immediate support and treatment before additional imaging.\n**C. Treat pulmonary edema.** Upright positioning, diuresis and vasodilation address congestion. Morphine is not routine because of respiratory effects and observational associations with harm.\n**D. Treat presumed PE with enoxaparin.** Embolism remains a differential diagnosis, but the presentation favors congestion and does not alone justify substituting anticoagulation for stabilization.\n\nReference · Harrison 22e, pp. 1987, 2330–2331. European Society of Cardiology, Heart Failure Guideline, 2021.\n\nKey note: Morphine is not routine treatment for acute cardiogenic pulmonary edema. In a delirious, severely hypoxemic patient it adds respiratory risk, even though decongestion and respiratory support are appropriate.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292407,7 +292407,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Abrupt severe hypoxemia, bilateral opacities and known HFrEF favor acute cardiogenic pulmonary edema. **Sit the patient upright, support oxygenation and ventilation, give IV loop diuretic and consider nitroglycerin with adequate blood pressure**.\n"
+        "text": "Severe hypoxemia developing abruptly in a patient with heart failure and reduced ejection fraction, together with bilateral opacities, favors acute cardiogenic pulmonary edema. **Sit the patient upright, support oxygenation and ventilation, give an intravenous loop diuretic and consider nitroglycerin if blood pressure permits.**\n"
       },
       {
         "options": [
@@ -292430,7 +292430,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1987, 2330–2331."
+        "text": "\nReference · Harrison 22e, pp. 1987, 2330–2331. European Society of Cardiology, Heart Failure Guideline, 2021.\n\nKey note: Morphine is not routine treatment for acute cardiogenic pulmonary edema. In a delirious, severely hypoxemic patient it adds respiratory risk, even though decongestion and respiratory support are appropriate."
       }
     ]
   },

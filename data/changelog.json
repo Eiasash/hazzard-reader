@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v463",
+      "date": "2026-12-06",
+      "changes": [
+        "44 past-paper explanations clarify clinical findings, drug effects and the circumstances in which each alternative applies."
+      ]
+    },
+    {
       "version": "v462",
       "date": "2026-12-06",
       "changes": [
