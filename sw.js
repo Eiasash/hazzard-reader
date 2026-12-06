@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v445'; // Summaries rechecked against the book (17 chapters), Test yourself in 17 chapters, small Book text fixes.
+const CACHE_VERSION = 'v446'; // Robustness: plain messages for storage-full, offline and update failures; backups and updates no longer blocked by one bad note or store.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -360,7 +360,7 @@ self.addEventListener('message', event => {
     if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
     const fresh=freshLoader;
     prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, {fresh,recent:Array.isArray(event.data.recent)?event.data.recent:[]}).then(
-      () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message})}).finally(()=>shared?.close());
+      () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message,name:error?.name})}).finally(()=>shared?.close());
     return;
   }
   if(event.data?.type==='HAZZARD_WARM_VISITED' && Array.isArray(event.data.urls)){
@@ -464,6 +464,24 @@ async function keepVisited(cache,url,response){
     if(bytes.byteLength===file.bytes && await fingerprintBuffer(bytes)===file.sha256)await putOriginal(cache,{...file,absolute:url},bytes);
   }catch{ /* A foreground read can finish even if the device cannot cache it. */ }
 }
+// After an update activated online before its copy was complete, a missing file may still sit,
+// byte-identical, in an older hazzard- release cache. Only a hash match from the current list is served.
+async function olderCopy(cache,url){
+  try{
+    const file=(await runtimeIndex(cache))?.get(url);
+    if(!file)return null;
+    for(const name of await caches.keys()){
+      if(name===SHELL_CACHE||name===OTHER_SHELL_CACHE||!currentOrOlderShell(name))continue;
+      const old=await (await caches.open(name)).match(url);
+      if(!old?.ok)continue;
+      const bytes=await old.arrayBuffer();
+      if(bytes.byteLength!==file.bytes||await fingerprintBuffer(bytes)!==file.sha256)continue;
+      await putOriginal(cache,{...file,absolute:url},bytes).catch(()=>{});
+      return new Response(bytes,{headers:{'Content-Type':mediaTypes[file.url.split('.').pop()]||'application/octet-stream','Content-Length':String(file.bytes)}});
+    }
+  }catch{ /* The network remains the fallback. */ }
+  return null;
+}
 async function warmVisited(urls){
   const cache=await openShellCache(),files=await runtimeIndex(cache);
   if(!files)return;
@@ -495,6 +513,7 @@ self.addEventListener('fetch', event => {
     const cacheKey = req.mode === 'navigate' ? SHELL_URL : lookup.origin + lookup.pathname;
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
+    if (req.mode !== 'navigate') { const older = await olderCopy(cache, cacheKey); if (older) return older; }
     let resp;
     try{resp=await fetch(req)}catch(e){
       await workerError('worker fetch',downloadError('Network request failed',req.url,0));

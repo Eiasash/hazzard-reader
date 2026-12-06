@@ -2,7 +2,11 @@
 window.HazzardQuestionData = (() => {
   let catalogPromise, byId, assignmentPromise;
   const chunks=new Map(), bodies=new Map();
-  async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable. Reconnect and try again.');return r.json();}
+  async function json(path){
+    let r;try{r=await fetch(path);}catch(error){throw Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause:error}),{network:true});}
+    if(!r.ok)throw Object.assign(Error('Question data unavailable. Reconnect and try again.'),{network:true});
+    try{return await r.json();}catch(error){throw Error('Question data could not be read. Reload the reader and try again.',{cause:error});}
+  }
   // Official records keep their imported metadata. Reader chapter placement is a separate bibliography-derived index.
   function readerRows(path){
     assignmentPromise ||= json('data/mcq/reader-chapters.json').catch(error=>{assignmentPromise=null;throw error});

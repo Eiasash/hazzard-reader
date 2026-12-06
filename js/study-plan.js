@@ -119,7 +119,8 @@ window.HazzardPlan = (() => {
       try { setExamDate(input.value || null); } catch (err) {
         const note = document.getElementById('examDateNote');
         input.value = examDate() || '';
-        note.textContent = err?.message?.includes('read') ? err.message : 'Not saved — storage full.';
+        if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
+        note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
         note.setAttribute('role', 'alert');
         return;
       }
@@ -128,7 +129,8 @@ window.HazzardPlan = (() => {
     document.getElementById('examDateClear').addEventListener('click', () => {
       try { setExamDate(null); } catch (err) {
         const note = document.getElementById('examDateNote');
-        note.textContent = err?.message?.includes('read') ? err.message : 'Not saved — storage full.';
+        if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
+        note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
         note.setAttribute('role', 'alert');
         return;
       }
