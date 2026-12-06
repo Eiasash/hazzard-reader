@@ -223,16 +223,20 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 - Without reperfusion therapy, systolic pressure up to **220 mm Hg** is permitted for the first 24 to 48 hours, then lowered gently toward 160 to 180 mm Hg within 24 to 72 hours of stroke onset (<a href="?chapter=62#p970">p970</a>).
 
 - To prevent DVT after stroke, the book gives subcutaneous heparin or pneumatic compression, then **ambulation as soon as possible** (<a href="?chapter=62#p970">p970</a>).
+- Current practice (not the book): for patients with impaired mobility, intermittent pneumatic compression added to routine care is recommended (class 1); prophylactic-dose subcutaneous unfractionated or low-molecular-weight heparin is reasonable (class 2a); elastic compression stockings cause harm, including skin breakdown, ulceration and tissue necrosis (AHA/ASA acute ischemic stroke guideline, 2026).
 
 - Current practice (not the book): high-dose mobilization within the first 24 hours after acute ischemic stroke can worsen outcomes (AHA/ASA acute ischemic stroke guideline, 2026).
 
 **Preventing another stroke**
 
 - After a minor ischemic stroke or high-risk TIA, aspirin plus clopidogrel started within 24 hours for **21 days** (CHANCE) cut recurrent stroke to 8.2% versus 11.7% without excess bleeding; 90 days (POINT) doubled major bleeding (<a href="?chapter=62#p971">p971</a>).
+- Current practice (not the book): for minor noncardioembolic ischemic stroke (National Institutes of Health Stroke Scale [NIHSS] score 3 or less) or high-risk TIA (ABCD² score 4 or more) without thrombolysis, start aspirin plus clopidogrel (with a clopidogrel loading dose) within 24 hours and continue for 21 days, then one antiplatelet drug; when a large-artery atherosclerotic cause is presumed (for example 50% or more stenosis), the same 21-day course is also reasonable when started 24 to 72 hours after onset (NIHSS 5 or less) or for NIHSS 4 to 5 within 24 hours (AHA/ASA acute ischemic stroke guideline, 2026).
 
 - In nonvalvular atrial fibrillation, warfarin at INR **2 to 3** cuts embolism by close to 70% compared with aspirin; direct oral anticoagulants are noninferior to warfarin, with significantly lower intracranial hemorrhage (<a href="?chapter=62#p973">p973</a>).
+- Current practice (not the book): after ischemic stroke with atrial fibrillation, starting oral anticoagulation early is low risk and reasonable in carefully selected patients (for example, milder strokes); the ELAN trial started within 48 hours after minor or moderate stroke and on day 6 or 7 after major stroke, and OPTIMAS within 4 days, although early anticoagulation has not been shown to prevent early recurrence (AHA/ASA acute ischemic stroke guideline, 2026).
 
 - Symptomatic carotid stenosis: endarterectomy benefit is high at **70% to 99%** and modest at 50% to 69% (1.5% per year absolute risk reduction; withheld if life expectancy is under 5 years); after a small stroke, early surgery, up to 2 weeks poststroke, is preferable (<a href="?chapter=62#p972">p972</a>). *Asked June 2023.*
+- Current practice (not the book): the book was awaiting CREST-2. For asymptomatic stenosis of 70% or more, the 4-year composite outcome (stroke or death within 44 days, or ipsilateral ischemic stroke) was 2.8% with stenting plus intensive medical management versus 6.0% with medical management alone, while endarterectomy did not differ significantly (3.7% versus 5.3%); the accompanying editorial advised starting most patients on intensive medical therapy and reserving revascularization for those who develop symptoms (CREST-2, N Engl J Med, 2025).
 
 **Intracranial and subarachnoid hemorrhage**
 

@@ -221,6 +221,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 **Drug treatment**
 
 - Drugs supplement nonpharmacologic care only in selected patients whose delirium would **interrupt needed medical therapies** (eg, mechanical ventilation, central lines) or may **endanger the safety** of the patient or other persons (<a href="?chapter=58#p888">p888</a>). *Asked June 2026, September 2024.*
+- Current practice (not the book): the American Psychiatric Association (APA) recommends antipsychotics only for neuropsychiatric symptoms that cause significant distress or risk of harm, after de-escalation has failed and contributing causes have been addressed, and not to prevent delirium or hasten its resolution; it recommends against benzodiazepines unless there is a specific indication such as alcohol or sedative withdrawal (APA delirium guideline, 2025).
 
 - Start haloperidol at **0.25 mg** and repeat every **30 minutes** after rechecking vital signs, with a total loading dose of **no more than 2.5 mg** in most antipsychotic-naïve older patients (<a href="?chapter=58#p889">p889</a>).
 
@@ -232,6 +233,8 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 - Delirium from **alcohol or medication withdrawal**, or from seizures, is where a **benzodiazepine** remains the treatment of choice; otherwise benzodiazepines oversedate, worsen delirium and are not recommended as first-line treatment (<a href="?chapter=58#p889">p889</a>). *Asked May 2024.*
 
 - Trials of **dexmedetomidine** in **ventilated ICU** patients found shorter delirium and ICU stay; clonidine had no detected effect on delirium, and trials of melatonin and ramelteon have been mixed to date (<a href="?chapter=58#p889">p889</a>). *Asked June 2026.*
+- Current practice (not the book): the 2025 guidelines disagree on melatonin. The Society of Critical Care Medicine (SCCM) 2025 focused update of its intensive care unit (ICU) guideline suggests melatonin for adults admitted to the ICU (conditional, low certainty), whereas the American Psychiatric Association (APA) suggests that melatonin and ramelteon not be used to prevent or treat delirium (conditional, low certainty) (SCCM PADIS focused update, 2025; APA delirium guideline, 2025).
+- Current practice (not the book): the Society of Critical Care Medicine (SCCM) 2025 focused update of its intensive care unit (ICU) pain, agitation/sedation, delirium, immobility and sleep (PADIS) guideline suggests dexmedetomidine over propofol for sedating mechanically ventilated adults when light sedation or less delirium is the priority (conditional, moderate certainty); it makes no recommendation for or against antipsychotics for ICU delirium (SCCM PADIS focused update, 2025).
 
 **Capacity and end of life**
 
@@ -239,6 +242,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 
 - When sedation is indicated as additional therapy for severe agitated delirium at the end of life, the recommended starting dose of lorazepam is **0.5 to 1.0 mg** orally, intravenously, or subcutaneously (<a href="?chapter=58#p890">p890</a>). *Asked June 2026.*
 - For sedation in severe agitated delirium at the end of life, the book recommends an agent that is **short acting and easily titrated to effect**, naming lorazepam as its agent of choice (<a href="?chapter=58#p890">p890</a>). *Asked June 2025.*
+- Current practice (not the book): the revised European Association for Palliative Care (EAPC) framework makes midazolam the first-line drug for palliative sedation (starting 2.5 mg subcutaneously for light sedation, maintenance 1 mg/hour, halve the starting dose if older than 60 years), with lorazepam 1-3 mg subcutaneously or intravenously as the alternative; haloperidol and opioids should not be used to sedate (EAPC, 2024).
 
 - Current practice (not the book): in a randomized palliative-care trial of mild-to-moderate delirium, supportive care plus placebo gave better symptom scores than adding oral haloperidol or risperidone; both increased extrapyramidal effects, and survival was worse with haloperidol (HR 1.73) (Agar et al., 2017).
 

@@ -267,8 +267,10 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 - Current practice (not the book): AHA/ASA 2026: about 25% have urinary incontinence at hospital discharge and 16% at one year; with incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide the bladder care plan (Richards et al., section 3.3).
 
 - Other frequent stroke sequelae: hemiplegic shoulder pain in **34% to 84%** of patients and poststroke depression in **15% to 70%**, depending on the study (<a href="?chapter=55#p831">p831</a>).
+- Current practice (not the book): the American Heart Association/American Stroke Association (AHA/ASA) 2026 rehabilitation guideline gives depression in nearly one-third and anxiety in one-quarter of stroke survivors, and hemiplegic shoulder pain in 22% to 47% (new onset in 10% to 22%); screen early for depression with a validated tool, and do not give antidepressants routinely to prevent it (AHA/ASA adult stroke rehabilitation guideline, 2026).
 
 - Treat **hemiplegic shoulder pain** with proper positioning, which protects the joint from subluxation, and early range-of-motion exercises, which help prevent contractures and spasticity (<a href="?chapter=55#p831">p831</a>). *Asked 2020.*
+- Current practice (not the book): for spastic shoulder muscles after stroke, botulinum toxin injection can be useful (it reduced shoulder pain in meta-analyses); neuromuscular electrical stimulation, taping and acupuncture can be useful add-ons; overhead pulley exercises are not recommended because they can harm the shoulder (AHA/ASA adult stroke rehabilitation guideline, 2026).
 
 **Hip fracture and replacement**
 
