@@ -668,7 +668,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
 
   </div>
-  <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters" data-focus-search aria-label="Find a chapter or drug"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Find chapter or drug</span></a><a href="?tab=chapters&amp;chapterSort=weak"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest chapters</span></a><a href="?chapter=bank"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Question bank</span></a></nav>
+  <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters" data-focus-search><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Find chapter or drug</span></a><a href="?tab=chapters&amp;chapterSort=weak"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest chapters</span></a><a href="?chapter=bank"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Question bank</span></a></nav>
   <details class="home-coverage" id="homeCoverage" open>
     <summary><h2 id="homeCoverageHeading">Exam coverage</h2></summary>
     <p class="meta" id="homeExamPace" hidden></p>
@@ -677,7 +677,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <div class="home-meter"><label for="homeAnswered">Official questions answered</label><span id="homeAnsweredCount">…</span><progress id="homeAnswered" hidden></progress></div>
     <div class="home-tracks" id="homeTrackCoverage"></div>
     <div class="home-headline" id="homeHeadline" hidden></div>
-    <p class="meta home-footnote">Chapters count once marked read. A question the reader updated counts again after you redo it.</p>
+    <p class="meta home-footnote">Chapters count once marked read. Changed questions count again after you redo them.</p>
   </details>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
   <p id="homeStatus" role="status"></p><a id="homeBackup" href="?tab=settings&amp;panel=backup">Back up your notebook</a>
@@ -716,7 +716,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v443</small>
+  <small id="settingsVersion">Version v444</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -744,7 +744,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li>
     <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
     <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
-    <li><a class="sim-entry" href="?chapter=bank#flags"><strong>Flags</strong></a></li>
+    <li><a class="sim-entry" href="?chapter=bank#flags"><strong>Flags</strong><small>Questions you flagged</small></a></li>
     <li><button data-panel="missed"><strong>Missed questions</strong><small id="missedCount">Review previous mistakes</small></button></li>
     <li id="changedQuestions"></li>
   </ul>
@@ -5920,7 +5920,7 @@ function refreshResume(){
   const heading=$('#resumeTitle'),context=$('.resume-card .eyebrow'),resume=$('#resume');
   heading.hidden=context.hidden=!study;
   if(study){
-    context.textContent='Continue studying'+(isSpecialChapter(base)?'':' · Chapter '+base);
+    context.textContent=isSpecialChapter(base)?'Continue studying':'Continue chapter '+base;
     heading.textContent=book?.title||chapterLabel(base);
   }
   resume.textContent=study?'Resume chapter summary':'Choose a chapter';
