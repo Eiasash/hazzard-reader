@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v437'; // Newer-source practice questions show the book's rule beside them.
+const CACHE_VERSION = 'v438'; // Book text checked against the marked book for the remaining 76 chapters.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
