@@ -10337,7 +10337,7 @@
     "id": "ch57-study-recall-15",
     "chapter": "57",
     "front": "What proportion of people living with diagnosed HIV in the US were aged 50 or older in CDC's 2021 data, and how does the chapter distinguish dementia from milder cognitive deficits?",
-    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
+    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance (current data, not the book, which cites an older 10% figure). In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
@@ -12115,7 +12115,7 @@
     "id": "ch88-study-recall-2",
     "chapter": "88",
     "front": "How can loss of telomere function promote malignancy, and when has telomere shortening been measured?",
-    "back": "Loss of chromosome-end protection can promote genomic instability. The chapter describes functional decline from age 30 at about 1% per year (p1383). Leukocyte measurements show that shortening is already present in early childhood and proceeds at an age-dependent rate.",
+    "back": "Loss of chromosome-end protection can promote genomic instability. The chapter describes functional decline from age 30 at about 1% per year (p1383). Leukocyte measurements show that shortening is already present in early childhood and proceeds at an age-dependent rate (not from this chapter).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-2"
@@ -21326,7 +21326,7 @@
     "id": "ch4-study-11",
     "chapter": "4",
     "front": "Which circumstances make adjustment to retirement easier?",
-    "back": "More control over the decision, adequate income and health, and opportunities for meaningful roles after retirement. (p78)",
+    "back": "More control over the decision, together with good health and adequate income. (p78)",
     "questionIds": [],
     "recallKeys": [
       "4s:11"

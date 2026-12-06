@@ -71,7 +71,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 - The average **75-year-old** has **3.5** chronic diseases (<a href="?chapter=7#p110">p110</a>).
 
-- In the prospect-theory framing study of a disease expected to kill **600** people, **72%** of medical professionals chose the certain option (**200** saved) when outcomes were framed as gains, whereas **78%** chose the riskier gamble when outcomes were framed as losses (<a href="?chapter=7#p110">p110</a>).
+- In the prospect-theory framing study of a disease expected to kill **600** people, **72%** of respondents chose the certain option (**200** saved) when outcomes were framed as gains, whereas **78%** chose the riskier gamble when outcomes were framed as losses (<a href="?chapter=7#p110">p110</a>).
 
 **Test value: carotid imaging**
 
