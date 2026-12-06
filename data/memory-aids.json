@@ -10452,42 +10452,42 @@
       },
       {
         "title": "Drugs worsening continence",
-        "mnemonic": "Water and anticholinergics; three psychotropics; outlet, cough, edema, alcohol, caffeine",
-        "page": "703",
+        "mnemonic": "Follow the symptom: a bladder that fills quickly, a bladder that cannot empty, an outlet that leaks, or a person who cannot reach the toilet in time.",
+        "page": "701–704, 714",
         "groups": [
           {
-            "title": "Diuretics & anticholinergics (p703)",
+            "title": "Urine production and bladder emptying (p701–704)",
             "items": [
-              "Diuretics — polyuria, frequency, urgency",
-              "Anticholinergics — urinary retention, overflow incontinence, stool impaction"
+              "Diuretics, particularly rapid-acting loop diuretics, can make the bladder fill quickly. The patient passes urine more often and may have too little warning to reach the toilet. If leakage clusters after a dose, changing its timing may help when the diuretic is still needed.",
+              "Anticholinergic medicines can impair bladder emptying. A patient can leak despite retaining urine in an overfilled bladder. Ask about constipation as well: fecal impaction may interfere with bladder emptying and trigger reflex bladder contractions."
             ]
           },
           {
-            "title": "Psychotropics (p703)",
+            "title": "Medicines affecting alertness and mobility (p701–704)",
             "items": [
-              "Antidepressants — anticholinergic actions, sedation",
-              "Antipsychotics — anticholinergic actions, sedation, immobility",
-              "Sedative–hypnotics — sedation, delirium, immobility, urethral relaxation"
+              "Some antidepressants have anticholinergic effects that can impair emptying. Sedation is a second route to leakage because a drowsy patient may be less able to respond to the need to void.",
+              "Antipsychotics may combine anticholinergic effects with sedation and immobility. Ask about difficulty emptying the bladder and about a new need for help getting to the toilet. Either can contribute to accidents.",
+              "Sedative-hypnotics may impair alertness, precipitate delirium or limit mobility. They may also relax the urethra, reducing the outlet resistance needed to hold urine. A change in function and a change at the outlet can coexist."
             ]
           },
           {
-            "title": "Other medications and substances (p703)",
+            "title": "Other medicines and substances (p701–704)",
             "items": [
-              "Narcotic analgesics — urinary retention, fecal impaction, sedation, delirium",
-              "Alpha adrenergic blockers — urethral relaxation",
-              "Alpha adrenergic agonists — urinary retention",
-              "Cholinesterase inhibitors — urinary frequency, urgency",
-              "Angiotensin-converting enzyme (ACE) inhibitors — cough precipitating stress incontinence",
-              "Beta adrenergic agonists — rarely may contribute to urinary retention",
-              "Calcium channel blockers — may contribute to urinary retention, edema (nocturia)",
-              "Gabapentin, pregabalin, glitazones — edema (nocturia)",
-              "Alcohol — polyuria, frequency, urgency, sedation, delirium, immobility",
-              "Caffeine — polyuria, bladder irritation"
+              "Opioid analgesics may cause urinary retention or fecal impaction, which can further impair bladder emptying. Sedation or delirium may also interfere with timely toileting. Ask about both emptying and function when leakage begins after analgesia.",
+              "Alpha-adrenergic blockers relax the urethra. If the outlet already closes poorly, lowering its resistance can make leakage with a cough or exertion more likely.",
+              "Alpha-adrenergic agonists can make the bladder harder to empty. In a patient with new leakage after starting one, retained urine is a possibility. A postvoid residual measures how much urine remains after voiding.",
+              "Cholinesterase inhibitors can increase frequency and urgency. Ask whether the person now needs to void repeatedly or has so little warning that urine escapes before reaching the toilet.",
+              "Angiotensin-converting enzyme inhibitors can provoke a cough. When small amounts of urine escape with each cough, the rise in abdominal pressure explains the stress leakage. Ask whether the cough and leakage began together.",
+              "Beta-adrenergic agonists may rarely contribute to urinary retention. A new emptying difficulty deserves attention, but the association is uncommon. Look for other contributors to retention as well.",
+              "Calcium channel blockers may contribute to urinary retention or to edema associated with nocturia. Difficulty emptying and waking at night to pass urine are different clues, so ask about both.",
+              "Gabapentin, pregabalin and glitazones can contribute to edema. Ask about leg swelling when nighttime urination increases, since excess fluid can contribute to increased urine production at night.",
+              "Alcohol can increase urine production, frequency and urgency while sedation, delirium or immobility may make it harder to reach the toilet. Both the amount of urine and the person's ability to respond matter.",
+              "Caffeine can increase urine production and irritate the bladder. Several caffeinated drinks may bring on frequency and urgency. Asking when they were consumed can help relate the symptoms to the exposure."
             ]
           }
         ],
         "note": "Oral conjugated estrogen therapy (opposed or unopposed) is also a risk factor for developing or worsening urinary incontinence in women (p701, 714). Stopping, switching, or adjusting the dosage schedule of an offending drug may be the only treatment needed (p702).",
-        "source": "Hazzard 8e, Table 47-4, p703 (and p701–702, 714)",
+        "source": "Hazzard 8e, p701–704, 714, Tables 47-3, 47-4 and 47-5",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -10515,11 +10515,7 @@
             "questionId": "mcq-c6b6b0376463f87b97f47931"
           }
         ],
-        "revisionGroup": "Reversible causes and drugs",
-        "revisionRepeats": [
-          "3.3",
-          "3.5"
-        ]
+        "revisionGroup": "Reversible causes and drugs"
       },
       {
         "title": "Persistent UI types & first-line behavioral therapy",
@@ -10531,7 +10527,7 @@
             "items": [
               "Stress — usually small leakage with increased intra-abdominal pressure (cough, laugh, exercise) from pelvic-floor or sphincter weakness (in men, mainly postprostatectomy or radiation), treated with pelvic muscle (Kegel) exercises, other behavioral therapy, alpha agonists (none FDA-indicated in the United States), periurethral injections, surgical bladder neck suspension",
               "Urgency — variable and often larger leakage with inability to delay voiding (\"wet overactive bladder\" when paired with frequency and nocturia) from detrusor hyperactivity (isolated, local genitourinary (GU) pathology, or central nervous system (CNS) disease), treated with bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), alpha antagonists in men",
-              "Mixed (stress + urgency) — common in older women; initially target whichever symptoms the patient finds most bothersome (p714)",
+              "Mixed incontinence is common in older women. Ask about two different episodes: a small leak with a cough suggests stress incontinence, while a sudden need to void followed by leakage suggests urgency incontinence. Start with the symptom that bothers the patient most. Pelvic floor muscle training can help stress leakage, and bladder training can help urgency. Ask what has improved and whether the other problem still limits her activities (p703–704, 709, 714).",
               "Functional — inability to toilet from cognitive or physical impairment, psychological unwillingness, or environmental barriers (may coexist with lower GU abnormalities, most commonly detrusor overactivity), treated with caregiver-dependent behavioral interventions, environmental manipulations and toilet substitutes, garments and pads",
               "High postvoid residual (PVR; \"overflow\") — usually small leakage from overdistended bladder (prostate, stricture or severe cystocele obstruction, acontractile bladder in diabetes mellitus [DM] or spinal cord injury [SCI], detrusor–sphincter dyssynergia in multiple sclerosis [MS] or suprasacral SCI, or drugs), treated with surgical removal of obstruction, intermittent catheterization (if practical), or indwelling catheterization"
             ]
@@ -10548,10 +10544,10 @@
           {
             "title": "Caregiver-dependent behavioral interventions (p710–711)",
             "items": [
-              "Goal — prevent wetting episodes rather than restore complete continence (for cognitively or physically impaired patients)",
-              "Scheduled toileting — routine toileting at regular intervals (usually every 2 to 3 hours during the day regardless of expressed desire to void).",
-              "Habit training — variable toileting schedule individually modified to the patient's voiding pattern",
-              "Prompted voiding — check whether wet or dry, prompt up to 3 times every 2 hours during the day, toilet only on request, give praise, and offer fluids routinely; 25% to 40% of nursing home residents respond well during the day, identified via a 3-day trial (individualize at night to limit sleep disruption)."
+              "Caregiver-dependent interventions aim to prevent wetting episodes in someone who cannot reliably manage toileting alone. They can help when cognition or physical function is impaired. They work best with a motivated caregiver who can provide regular help and a patient who can cooperate.",
+              "For scheduled toileting, the caregiver helps the person to the toilet at regular intervals, usually every two to three hours during the day. The scheduled visit still happens when the person has not expressed a need to void.",
+              "For habit training, the caregiver records when the person usually voids and when wetting occurs, then adjusts toileting times around that pattern. Two residents with different patterns can have different schedules. A fixed interval for everyone describes scheduled toileting (p711).",
+              "For prompted voiding, ask whether the person is wet or dry and prompt up to three times every two hours during the day. Assist with toileting when the person agrees, praise the attempt and offer fluids routinely. A three-day trial can identify the 25% to 40% of nursing home residents who respond well during the day. Individualize nighttime care to limit sleep disruption."
             ]
           }
         ],
@@ -10614,7 +10610,7 @@
             "title": "Male lower urinary tract symptoms (LUTS)/benign prostatic hyperplasia (BPH) drugs & retention cautions (p713–714)",
             "items": [
               "Alpha antagonists (may be a better choice for first-line drug therapy in older men with overactive bladder symptoms) — doxazosin 1 to 8 mg at bedtime, terazosin 1 to 10 mg at bedtime, and prazosin 1 to 2 mg three times daily (may cause postural hypotension, dizziness, and lower blood pressure); alfuzosin 10 mg at bedtime, silodosin 4 to 8 mg once daily (use 4 mg once daily if creatinine clearance is 30 to 50 mL/min), and tamsulosin 0.4 to 0.8 mg once daily (less blood pressure effect, though greater blood pressure effects at 0.8 mg).",
-              "Phosphodiesterase type 5 (PDE-5) inhibitor — tadalafil 5 mg daily: orthostatic hypotension, flushing, headache; contraindicated with terazosin, doxazosin, or prazosin",
+              "Tadalafil 5 mg once daily is an option for lower urinary tract symptoms in men. It inhibits phosphodiesterase type 5, enhancing the nitric oxide signal that increases cyclic guanosine monophosphate and relaxes smooth muscle. Vasodilation can also cause flushing, headache or a blood pressure drop on standing. Check for nitrates before prescribing: their combined blood pressure effect makes the combination contraindicated. Terazosin, doxazosin and prazosin are also contraindicated with tadalafil in this regimen (p552, 713, Table 47-12).",
               "5-alpha reductase inhibitors: finasteride 5 mg daily inhibits type II 5-alpha reductase, causing sexual dysfunction and gynecomastia and decreasing overall prostate cancer risk while increasing high-grade prostate cancer risk; dutasteride 0.5 mg daily inhibits both type I and type II isoenzymes, with sexual dysfunction and the same prostate cancer risk profile.",
               "Retention caution (p714) — bladder relaxants may rarely precipitate urinary retention (highest risk in outflow obstruction, diabetes, and impaired contractility); drug therapy with a cholinergic agonist or an alpha-adrenergic antagonist is usually not efficacious for chronic retention or high postvoid residual volumes consistently greater than 200 to 300 mL."
             ]
@@ -10630,7 +10626,7 @@
           }
         ],
         "note": "Table 47-12 spells \"Solifenancin\" (sic) for solifenacin, labels Estring as \"estradiol acetate\" (sic — Estring contains estradiol), and prints creatinine clearance (CrCl) 15–20 for mirabegron 25 mg max (p712). External penile clamps for postprostatectomy stress UI must be removed every 2 hours (p716).",
-        "source": "Hazzard 8e, Tables 47-12, 47-13, 47-14, and 47-15, p711–717",
+        "source": "Hazzard 8e, Tables 47-12, 47-13, 47-14, and 47-15, p711–717; Chapter 37, p552 (phosphodiesterase type 5 inhibitors and nitrates)",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -13370,29 +13366,30 @@
     ],
     "58s": [
       {
-        "title": "CAM algorithm",
-        "mnemonic": "Acute+Fluctuating AND Inattention AND (Disorganized thinking OR Altered consciousness)",
+        "title": "Confusion Assessment Method (CAM)",
+        "mnemonic": "Start with the time course and attention. Then ask whether the patient's thinking or level of alertness has changed.",
         "page": "880, 883–884, 886",
         "groups": [
           {
-            "title": "Core 4-feature diagnostic algorithm (p880, 883–884, 886)",
+            "title": "The four features at the bedside (p880, 883–884, 886)",
             "items": [
-              "1 — Acute onset AND fluctuating course (essential; verify baseline cognition and chronology from a close observer)",
-              "2 — Inattention (essential; difficulty focusing, maintaining, or shifting attention — e.g., digit span or months backward)",
-              "3 — Disorganized thinking (secondary; disjointed or incoherent speech or unclear or illogical flow of ideas)",
-              "4 — Altered level of consciousness (secondary; from lethargic to hyperalert)"
+              "Acute onset and fluctuation. Ask a relative, caregiver or nurse when the patient was last thinking as usual. A change developing over hours to days, with clearer and more confused periods during the same day, supplies the first essential feature. A lucid interview can conceal the fluctuation.",
+              "Inattention. Listen for a patient who loses the thread of a question or keeps answering the previous one. Asking for the months backward or testing a digit span can show the difficulty sustaining attention. Inattention is the second essential feature.",
+              "Disorganized thinking. The patient may speak in sentences yet move illogically between ideas, or give an incoherent account. Once the first two features are present, this finding can complete the algorithm even in someone who appears fully alert.",
+              "Altered level of consciousness. A newly drowsy patient may need repeated stimulation to engage, while another may seem unusually vigilant. Either departure from normal alertness can complete the algorithm when onset, fluctuation and inattention are already established. The quiet, lethargic presentation is easily missed in older adults."
             ]
           },
           {
-            "title": "Performance & validated adaptations (p880, 884)",
+            "title": "Diagnostic performance and versions for different settings (p880, 884)",
             "items": [
-              "The Confusion Assessment Method (CAM) algorithm has a sensitivity of 94% to 100%, specificity of 90% to 95%, and high interrater reliability. Its 5-minute short form (a 4-item algorithm based on 9 operationalized DSM-IIIR criteria) has been applied in more than 10,000 studies and translated into more than 19 languages.",
-              "Adaptations include CAM-ICU (nonverbal tasks for the intensive care unit), NH-CAM (nursing home), CAM-ED and Brief CAM (bCAM, for the emergency department; bCAM is also validated in palliative care), CAM-S (severity rating with predictive validity), and Ultra-Brief CAM (UB-CAM, a roughly 1-minute 2-step protocol using the UB-2 screen followed by 3D-CAM)."
+              "The five-minute CAM Short Form uses a cognitive assessment to score four features drawn from nine operationalized criteria in the revised third edition of the Diagnostic and Statistical Manual of Mental Disorders. Interviewer training is recommended. The CAM algorithm has reported sensitivity of 94% to 100%, specificity of 90% to 95% and high agreement between raters. The short form has been used in over 10,000 studies and translated into over 19 languages.",
+              "Choose the version that matches the patient and the task. The intensive care version uses nonverbal tasks. Other versions were developed for nursing homes and emergency departments. The Brief CAM has also been validated in palliative care. The CAM severity score grades symptom burden and has predictive validity for clinical outcomes.",
+              "The Ultra-Brief CAM takes about a minute and starts by asking the day of the week and the months backward, beginning with December. An error on either task makes the two-question screen positive and leads to the three-minute diagnostic CAM interview. The short screen alone cannot settle the diagnosis."
             ]
           }
         ],
-        "note": "The Confusion Assessment Method (CAM) requires Feature 1 and Feature 2 and either Feature 3 or Feature 4. Without baseline or time-course information, the CAM cannot be completed; during a lucid interval without current inattention, the short CAM may be negative while the 4AT can still score 4 or higher based on recent acute change.",
-        "source": "Hazzard 8e, Table 58-3, p880, 883–884",
+        "note": "During a lucid interval, attention may be intact and the CAM negative. The separate 4 Assessment Test (4AT) awards four points for a significant new mental change or fluctuation arising in the past two weeks and still evident in the past 24 hours. That history alone can reach the threshold for possible delirium (Chapter 15, Figure 15-2, [p211](?chapter=15#p211)).",
+        "source": "Hazzard 8e, p880, 883–884, 886, Table 58-3 and Figure 15-2, p211",
         "tested": [
           {
             "sitting": "2024-May",
@@ -13441,7 +13438,7 @@
             "items": [
               "Thought to represent a functional rather than structural lesion (\"acute brain failure\") — final common pathway of interacting mechanisms disrupting large-scale brain networks, or acute stressor superimposed on brain vulnerability",
               "Neurotransmitters: elevated brain dopaminergic function, reduced cholinergic function, or relative imbalance; serotonin levels may be either increased or decreased; serum anticholinergic activity is increased, physostigmine can reverse anticholinergic-drug delirium, and cholinesterase inhibitors appear to have some benefit even in nondrug delirium",
-              "Systemic stress or sepsis triggers local brain neuroinflammation, microglial overactivation, blood–brain barrier alterations, cerebral cytokines, thyroid-axis changes, and HPA-axis hypercortisolism",
+              "Sepsis can set off inflammation within the brain. Activation of the cells lining small vessels may impair cerebral blood flow and disrupt communication between neurons. Overactive microglia, the brain’s resident immune cells, may amplify that injury. Animal studies suggest that previous neurodegeneration primes glial cells and alters the blood–brain barrier, potentially making the brain more susceptible to circulating inflammatory signals. Severe illness or surgery can also activate the hypothalamic-pituitary-adrenal axis and raise cortisol. Cytokines released in the brain may alter neurotransmission, thyroid signaling and barrier permeability. These are proposed contributors to delirium, not a sequence established in every patient (p880–881).",
               "Characteristic EEG: global functional derangements and generalized slowing of cortical background (alpha) activity; SPECT mostly shows decreased cerebral blood flow, but results have been variable (p880–881)"
             ]
           },
@@ -13494,15 +13491,15 @@
           {
             "title": "Predisposing factors — baseline vulnerability (p881–882)",
             "items": [
-              "Dementia or cognitive impairment (2- to 5-fold increased risk), age older than 70 years, comorbidity or severity of illness, functional impairment, and depression.",
-              "Vision and/or hearing impairment, history of delirium, history of transient ischemia or stroke, history of hypertension, carotid artery disease, history of alcohol abuse"
+              "Distinguish the patient’s usual vulnerability from the new illness. Preexisting dementia or cognitive impairment is among the strongest predictors: dementia has been associated with a twofold to fivefold increase in delirium risk. Age above 70, severe illness or multiple chronic diseases, impaired function and depression also increase vulnerability. An older person with little reserve may become delirious after a relatively minor insult (p881–882).",
+              "Ask about baseline vision and hearing, previous delirium and prior stroke or transient ischemic attack. Also look for a history of hypertension, carotid artery disease and alcohol misuse. These features identify susceptibility. Establishing which were present before admission helps distinguish baseline risk from a new precipitant such as infection or alcohol withdrawal (p881–882)."
             ]
           },
           {
             "title": "Precipitating factors & validated hospital insults (p882)",
             "items": [
               "Table 58-1 precipitants include drugs (polypharmacy, psychoactive medications, sedatives, hypnotics), physical restraints, indwelling bladder catheter, infection (may be occult, without leukocytosis or typical fever), iatrogenic complications (major iatrogenic events occurring in up to 40% of older hospitalized adults—3 to 5 times the risk compared with adults younger than 65 years—and doubling delirium risk), major surgery (aortic aneurysm repair, noncardiac thoracic, or neurosurgery), trauma or urgent admission, coma, and intensive care unit stay longer than 10 days.",
-              "Physiologic precipitants (Table 58-1 & text p882): elevated BUN/creatinine ratio, elevated serum urea, abnormal serum albumin, abnormal sodium, glucose and potassium, metabolic acidosis (text also notes hypercalcemia and thyroid or adrenal disorders)",
+              "Look for a physiologic disturbance that developed with the confusion. A raised blood urea nitrogen to creatinine ratio or serum urea may accompany the acute illness. Review albumin, sodium, glucose and potassium, and look for metabolic acidosis. Both low and high sodium, calcium or glucose can be associated with delirium, as can thyroid or adrenal disease. An abnormal result is a lead to investigate in context, because several insults can coexist (p882).",
               "Five validated hospital precipitants—each independently conferring a 2- to 4-fold increased risk (cumulative, yet potentially modifiable)—are physical restraints, malnutrition, more than 3 medications added during the previous day (more than 70% of which were psychoactive drugs), an indwelling bladder catheter, and any iatrogenic event."
             ]
           },
@@ -13510,8 +13507,8 @@
             "title": "Medication risk multipliers & 2019 AGS Beers delirium list (p882–883, 885)",
             "items": [
               "Medications contribute to 30% or more of delirium cases and are the most common remediable cause: any psychoactive drug carries a 4-fold risk, 2 or more psychoactive drugs carry a 5-fold risk, sedative-hypnotics carry a 3- to 12-fold risk, narcotics carry a 3-fold risk, and anticholinergics carry a 5- to 12-fold risk.",
-              "Table 58-2 Beers culprits (2019): (1) anticholinergics (antihistamines, antiparkinsonian agents, skeletal muscle relaxants, TCAs & paroxetine, antimuscarinics, antispasmodics, antiemetics including prochlorperazine & promethazine), (2) antipsychotics (chronic and PRN), (3) benzodiazepines, (4) corticosteroids (oral and parenteral)",
-              "Table 58-2 continued: (5) H2-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine), (6) meperidine, (7) nonbenzodiazepine Z-drug hypnotics (zolpidem, eszopiclone, zaleplon), (8) tricyclic antidepressants",
+              "The 2019 American Geriatrics Society Beers Criteria identify medicines that may induce or worsen delirium. Anticholinergic activity can impair attention. Check antihistamines, antiparkinsonian medicines, muscle relaxants, tricyclic antidepressants, paroxetine, bladder antimuscarinics, antispasmodics and antiemetics such as prochlorperazine or promethazine. Also review regular and as-needed antipsychotics, benzodiazepines and oral or injected corticosteroids. The timing of first doses and dose changes helps identify a possible contributor (p881–883).",
+              "Include histamine-2 receptor antagonists in the medication review: cimetidine, famotidine, nizatidine and ranitidine appear in the 2019 list. Check for meperidine when reviewing analgesia, and for zolpidem, eszopiclone or zaleplon when reviewing sleep medicines. A tricyclic antidepressant may add to the patient's anticholinergic burden. Prescription and as-needed drugs can both contribute, even when individual doses are customary (p882–883, 885).",
               "Review all prescription, PRN, OTC, and herbal products; discontinue or minimize psychoactive drugs whenever possible (taper withdrawal-prone drugs carefully) — deleterious psychoactive effects can occur even at customary doses and \"therapeutic\" serum drug levels (p885, 887)"
             ]
           }
@@ -14708,23 +14705,23 @@
     ],
     "61s": [
       {
-        "title": "Four MDS supportive criteria",
-        "mnemonic": "Respond, dyskinese, tremor, smell/heart",
-        "page": "940",
+        "title": "Movement Disorders Society criteria for Parkinson disease",
+        "mnemonic": "Ask what improves with levodopa, what movements appear after it, when the tremor occurs, and whether smell or cardiac sympathetic innervation is lost.",
+        "page": "939–941, 945",
         "groups": [
           {
-            "title": "2015 MDS criteria for clinically established PD (p940)",
+            "title": "Recognizing the four supportive findings (p939–941, 945)",
             "items": [
-              "Prerequisites — absence of exclusionary criteria, presence of bradykinesia (the most prevalent and required motor feature across UK Brain Bank, Gelb, and MDS (Movement Disorders Society) criteria), plus at least 2 of 4 supportive criteria (p939–940)",
-              "Supportive criterion 1 — a levodopa treatment response (p940)",
-              "Supportive criterion 2 — levodopa-induced dyskinesias (p940)",
-              "Supportive criterion 3 — rest tremor (p940)",
-              "Supportive criterion 4 — either olfactory loss and/or cardiac sympathetic denervation (p940)"
+              "Start by confirming parkinsonism: bradykinesia (slowness of movement) together with rest tremor or rigidity. The formal 2015 Movement Disorder Society criteria (not from Hazzard) require absence of absolute exclusion criteria for either diagnosis. Clinically established Parkinson disease requires at least two supportive findings and no red flags. Clinically probable Parkinson disease allows up to two red flags, provided each is counterbalanced by a separate supportive finding. Even two supportive findings cannot make the diagnosis clinically established when a red flag is present. Bradykinesia is a prerequisite and does not count as a supportive finding.",
+              "Levodopa response. Ask which movements became easier with treatment. Slowness, fine hand movements and limb rigidity tend to improve most. Some people with multiple system atrophy or dementia with Lewy bodies report milder motor improvement, so a response contributes to the diagnosis alongside the other findings.",
+              "Levodopa-induced dyskinesia. Ask whether involuntary movements appear in relation to a dose. Choreic or dystonic movements may occur near peak effect or as the dose begins and ends. Returning slowness as a dose wears off is a different motor complication.",
+              "Rest tremor. Observe the hand first at rest, then with the arms held out and during a movement such as writing. A predominant tremor at rest supports Parkinson disease. Essential tremor more often appears with posture and increases during activity, although mixed tremors and coexistence are possible.",
+              "Olfactory loss or cardiac sympathetic denervation. Reduced ability to identify odors and loss of sympathetic nerve supply to the heart are alternatives within the same criterion. Finding both therefore still counts once. Odor-identification tests can support the assessment, although smell impairment also occurs in other neurodegenerative disorders."
             ]
           }
         ],
-        "note": "UK Brain Bank criteria include postural instability as an inclusion criterion, whereas Gelb criteria deemphasize it and emphasize motor asymmetry (p939–940). Current practice (MDS 2015): parkinsonism requires bradykinesia with rest tremor or rigidity; clinically established Parkinson disease requires no absolute exclusions, 2 or more supportive criteria, and no red flags; clinically probable Parkinson disease permits up to 2 red flags only if each is counterbalanced by a supportive criterion.",
-        "source": "Hazzard 8e, p939–940",
+        "note": "The United Kingdom Brain Bank criteria include postural instability. The Gelb criteria give greater weight to an asymmetric motor onset because postural instability also occurs in atypical parkinsonism (p939–940).",
+        "source": "Hazzard 8e, p939–941, 945, Tables 61-3, 61-4 and 61-6",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -14742,13 +14739,7 @@
             "questionId": "mcq-a107f1d68006598cfe6fe356"
           }
         ],
-        "revisionGroup": "Diagnosis and look-alikes",
-        "revisionRepeats": [
-          "1.2",
-          "1.3",
-          "1.4",
-          "1.5"
-        ]
+        "revisionGroup": "Diagnosis and look-alikes"
       },
       {
         "title": "Cardinal features, red flags & atypical parkinsonisms",

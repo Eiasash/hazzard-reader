@@ -285950,7 +285950,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin lowers total calcium by reducing its protein-bound fraction. **Corrected calcium is about 9.4 mg/dL, and corrected sodium is around 150 mmol/L, consistent with the 151 mmol/L estimate.**\n\n**A. Calcium 9.4 and sodium 151.** Adding 0.8 mg/dL to calcium for each 1 g/dL that albumin is below 4.1 gives 9.4 mg/dL. Correcting for the glucose raises sodium from 144 into the vicinity of 150 mmol/L. The precise estimate varies with the correction factor.\n**B. Calcium 10.8 and sodium 151.** The direction of sodium correction fits, but hypoalbuminemia of this degree raises estimated total calcium by about 1.6 mg/dL, not 3 mg/dL.\n**C. Calcium 10.8 and sodium 128.** This overcorrects calcium and subtracts from sodium when the glucose correction should add to it.\n**D. Calcium 9.4 and sodium 128.** The calcium fits, but a sodium value below the measured 144 goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment.\n\nReference · Harrison 21e, p. 357. Hazzard 8e, p. 586.\n\nKey note: Using the 1.5 mmol/L sodium correction for each 100 mg/dL of glucose above 100 gives about 149 mmol/L at glucose 452 mg/dL. A value of 151 mmol/L assumes a larger correction factor.",
+    "explanation": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin reduces the protein-bound portion of total calcium. **Corrected calcium is about 9.3 mg/dL, closest to the offered 9.4 mg/dL. Corrected sodium is higher than the measured 144 mmol/L, so 151 mmol/L is the closer sodium choice.**\n\n**A. Calcium 9.4 and sodium 151.** The reference albumin is 4.0 g/dL. At 2.1 g/dL, the deficit is 1.9 g/dL. Add 0.8 mg/dL of calcium for each 1 g/dL of deficit. Adding 1.52 mg/dL to 7.8 gives 9.32 mg/dL. The precise sodium estimate depends on the glucose correction factor.\n**B. Calcium 10.8 and sodium 151.** The sodium correction goes in the right direction, but the adjustment for albumin adds about 1.5 mg/dL to calcium. Reaching 10.8 would require adding 3.0 mg/dL.\n**C. Calcium 10.8 and sodium 128.** This adds too much to calcium and lowers sodium even though the glucose correction should raise it.\n**D. Calcium 9.4 and sodium 128.** The calcium estimate is close, but the sodium value is below the measured 144 mmol/L and therefore goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment.\n\nReference · Hazzard 8e, pp. 586, 1538.\n\nKey note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100. At glucose 452 mg/dL, that gives about 149 mmol/L. Of the two sodium values offered, 151 is closer.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -286006,34 +286006,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Calcium 9.4 and sodium 151.** Adding 0.8 mg/dL to calcium for each 1 g/dL that albumin is below 4.1 gives 9.4 mg/dL. Correcting for the glucose raises sodium from 144 into the vicinity of 150 mmol/L. The precise estimate varies with the correction factor."
+          "body": ". Calcium 9.4 and sodium 151.** The reference albumin is 4.0 g/dL. At 2.1 g/dL, the deficit is 1.9 g/dL. Add 0.8 mg/dL of calcium for each 1 g/dL of deficit. Adding 1.52 mg/dL to 7.8 gives 9.32 mg/dL. The precise sodium estimate depends on the glucose correction factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium 10.8 and sodium 151.** The direction of sodium correction fits, but hypoalbuminemia of this degree raises estimated total calcium by about 1.6 mg/dL, not 3 mg/dL."
+          "body": ". Calcium 10.8 and sodium 151.** The sodium correction goes in the right direction, but the adjustment for albumin adds about 1.5 mg/dL to calcium. Reaching 10.8 would require adding 3.0 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcium 10.8 and sodium 128.** This overcorrects calcium and subtracts from sodium when the glucose correction should add to it."
+          "body": ". Calcium 10.8 and sodium 128.** This adds too much to calcium and lowers sodium even though the glucose correction should raise it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium 9.4 and sodium 128.** The calcium fits, but a sodium value below the measured 144 goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment."
+          "body": ". Calcium 9.4 and sodium 128.** The calcium estimate is close, but the sodium value is below the measured 144 mmol/L and therefore goes in the wrong direction. In critical illness, measure ionized calcium if the result will guide treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin lowers total calcium by reducing its protein-bound fraction. **Corrected calcium is about 9.4 mg/dL, and corrected sodium is around 150 mmol/L, consistent with the 151 mmol/L estimate.**\n"
+        "text": "Hyperglycemia draws water into the bloodstream and dilutes measured sodium. Low albumin reduces the protein-bound portion of total calcium. **Corrected calcium is about 9.3 mg/dL, closest to the offered 9.4 mg/dL. Corrected sodium is higher than the measured 144 mmol/L, so 151 mmol/L is the closer sodium choice.**\n"
       },
       {
         "options": [
@@ -286056,7 +286056,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 21e, p. 357. Hazzard 8e, p. 586.\n\nKey note: Using the 1.5 mmol/L sodium correction for each 100 mg/dL of glucose above 100 gives about 149 mmol/L at glucose 452 mg/dL. A value of 151 mmol/L assumes a larger correction factor."
+        "text": "\nReference · Hazzard 8e, pp. 586, 1538.\n\nKey note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100. At glucose 452 mg/dL, that gives about 149 mmol/L. Of the two sodium values offered, 151 is closer."
       }
     ]
   },

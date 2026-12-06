@@ -60,7 +60,7 @@ Perceptual disturbances such as **illusions** and **hallucinations** can occur i
 
 Dementia increases susceptibility to a smaller acute insult, with a two- to fivefold higher risk of delirium across the studies cited. In the other direction, an episode of delirium is associated with later cognitive decline and incident dementia, even among people without a previous dementia diagnosis. This is a higher risk over follow-up, not an inevitable outcome for an individual. Cognitive or functional decline, new institutional care and excess mortality can extend far beyond discharge. Persistent symptoms deserve follow-up even after the immediate illness improves. Delirium can affect subsequent survival and cognition (<a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p881">881</a>, <a href="?chapter=58#p883">883</a>–<a href="?chapter=58#p884">884</a>, <a href="?chapter=58#p890">890</a>).
 
-<div hidden data-study-aid="CAM algorithm" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Confusion Assessment Method (CAM)" data-reader-metadata="study-aid"></div>
 
 ## Evaluation for precipitants
 
