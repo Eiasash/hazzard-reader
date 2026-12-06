@@ -162,7 +162,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 - GFR and renal plasma flow fall about **10% per decade after the fourth decade** in most people; about **30%** show no measurable decline and **5–10%** have accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>).
 
-- Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise must be taken seriously (<a href="?chapter=82#p1268">p1268</a>).
+- Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise must be taken seriously (<a href="?chapter=82#p1268">p1268</a>). *Asked June 2025.*
 
 - Creatinine and clearance relate as a **curve, not a straight line**: clearance falls most steeply at the low end of the creatinine range, so a small early rise hides the largest loss of filtration (<a href="?chapter=82#p1268">p1268</a>). *Asked 2020.*
 
@@ -200,7 +200,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 **Hyperkalemia**
 
-- Hyperkalemia is generally defined as a serum potassium **greater than 5.3 mEq/L**. Spurious hyperkalemia can come from hemolysis, severe thrombocytosis, or severe leukocytosis, so obtain a plasma potassium when suspected (<a href="?chapter=82#p1271">p1271</a>).
+- Hyperkalemia is generally defined as a serum potassium **greater than 5.3 mEq/L**. Spurious hyperkalemia can come from hemolysis, severe thrombocytosis, or severe leukocytosis, so obtain a plasma potassium when suspected (<a href="?chapter=82#p1271">p1271</a>). *Asked May 2024.*
 
 - Particularly high-risk settings for severe hyperkalemia in older adults: **trimethoprim-sulfamethoxazole in a patient on spironolactone**, combined renin–angiotensin–aldosterone inhibitors, NSAIDs, and type 2 diabetes (<a href="?chapter=82#p1271">p1271</a>).
 

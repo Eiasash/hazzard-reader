@@ -142,7 +142,7 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 
 - Influenza, pneumococcal and zoster vaccines are indicated broadly by age; per CDC, for an older adult **meningococcal** vaccine is the exception, depending on a specific condition or exposure such as asplenia, a complement deficiency or a complement inhibitor (<a href="?chapter=11#p165">p165</a>). *Asked June 2022.*
 
-- ACIP (Advisory Council on Immunization Practices): adults older than **65** receive PCV13 followed in **6 to 12 months** by PPSV23 (<a href="?chapter=11#p165">p165</a>).
+- ACIP (Advisory Council on Immunization Practices): adults older than **65** receive PCV13 followed in **6 to 12 months** by PPSV23 (<a href="?chapter=11#p165">p165</a>). *Asked June 2023.*
 
 - Current practice (not the book): CDC: PCV-naïve or unknown-history adults get **PCV15, PCV20 or PCV21** from age 50 (PPSV23 after PCV15); one RSV dose at 75 or older, or 50–74 at increased risk; from 65, preferentially high-dose, recombinant or adjuvanted influenza vaccine. *Asked 2020.*
 

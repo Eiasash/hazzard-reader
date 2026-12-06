@@ -340,18 +340,18 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Goals and vascular prevention**
 
-- Endocrine Society A1C targets depend on health tier and whether the patient takes a hypoglycemia-risk drug (insulin, a sulfonylurea, or a glinide): for good health, **below 7.5%** without risk drugs and **7.0% to below 7.5%** with risk drugs; for intermediate health, **below 8.0%** without risk drugs and **7.5% to below 8.0%** with risk drugs; and for poor health, **below 8.5%** without risk drugs and **8.0% to below 8.5%** with risk drugs (<a href="?chapter=99#p1571">p1571</a>).
+- Endocrine Society A1C targets depend on health tier and whether the patient takes a hypoglycemia-risk drug (insulin, a sulfonylurea, or a glinide): for good health, **below 7.5%** without risk drugs and **7.0% to below 7.5%** with risk drugs; for intermediate health, **below 8.0%** without risk drugs and **7.5% to below 8.0%** with risk drugs; and for poor health, **below 8.5%** without risk drugs and **8.0% to below 8.5%** with risk drugs (<a href="?chapter=99#p1571">p1571</a>). *Asked June 2026, June 2025.*
 
 - Current practice (not the book): ADA Standards of Care (Older Adults), 2026: healthy, A1C <7.0–7.5% and BP <130/80 mm Hg; complex/intermediate, A1C <8.0% and BP <130/80 mm Hg; very complex/poor health, avoid reliance on A1C and focus on avoiding hypoglycemia and symptomatic hyperglycemia, with a more relaxed BP goal such as <140/90 mm Hg.
 
-- Recommended exercise is at least **150 minutes per week** of moderate-intensity aerobic activity spread over at least **3 days per week** with no more than **2 consecutive days** without exercise, plus resistance training at least **twice weekly** (<a href="?chapter=99#p1574">p1574</a>).
+- Recommended exercise is at least **150 minutes per week** of moderate-intensity aerobic activity spread over at least **3 days per week** with no more than **2 consecutive days** without exercise, plus resistance training at least **twice weekly** (<a href="?chapter=99#p1574">p1574</a>). *Asked June 2026.*
 
 - Cardiovascular benefit from **statins** is apparent within **1 to 2 years**, so they may be indicated for nearly all older adults with diabetes, except in end-stage disease with very limited life expectancy (<a href="?chapter=99#p1571">p1571</a>). *Asked May 2024.*
 - At the end of life with a prognosis of **months** (Stage B of the four stages in Table 99-16), simplify the antiglycemic regimen and **relax dietary restrictions** (<a href="?chapter=99#p1586">p1586</a>). *Asked June 2025.*
 
 **Glucose-lowering drugs**
 
-- Metformin is widely recommended as first-line oral medication for type 2 diabetes unless contraindicated, and is contraindicated when eGFR is **below 30 mL/min/1.73 m²** (<a href="?chapter=99#p1576">p1576</a>).
+- Metformin is widely recommended as first-line oral medication for type 2 diabetes unless contraindicated, and is contraindicated when eGFR is **below 30 mL/min/1.73 m²** (<a href="?chapter=99#p1576">p1576</a>). *Asked June 2026.*
 
 - **SGLT-2 inhibitors** (empagliflozin, canagliflozin, dapagliflozin) reduce cardiovascular events and heart-failure outcomes and **slow chronic kidney disease progression**, with minimal hypoglycemia (<a href="?chapter=99#p1580">p1580</a>). *Asked May 2024, June 2023.*
 

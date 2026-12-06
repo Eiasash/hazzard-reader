@@ -154,7 +154,7 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - Clinical Frailty Scale: **nine** levels, from very fit at level **1** to terminally ill at level **9** (<a href="?chapter=8#p123">p123</a>).
 
-- On the Clinical Frailty Scale (CFS), level **6** (moderate frailty) means needing help with all outside activities, keeping house, and bathing. Level **7** (severe frailty) means complete dependence for personal care, and level **9** (terminally ill) means a life expectancy of **less than 6 months** in people not otherwise living with severe frailty (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>).
+- On the Clinical Frailty Scale (CFS), level **6** (moderate frailty) means needing help with all outside activities, keeping house, and bathing. Level **7** (severe frailty) means complete dependence for personal care, and level **9** (terminally ill) means a life expectancy of **less than 6 months** in people not otherwise living with severe frailty (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>). *Asked June 2026.*
 
 - Physical frailty phenotype (weight loss, weakness, exhaustion, slow walking, low activity): **3 or more of 5** criteria = frail, **1 to 2** = intermediate or prefrail, **0** = robust (<a href="?chapter=8#p125">p125</a>).
 

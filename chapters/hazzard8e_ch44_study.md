@@ -215,7 +215,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - To diagnose RBD, dream-enactment behavior must come with **REM sleep without atonia** on polysomnography (<a href="?chapter=44#p654">p654</a>).
 
-- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>).
+- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (<a href="?chapter=44#p654">p654</a>). *Asked September 2024.*
 
 - RBD precipitants: SSRIs, venlafaxine, mirtazapine and other antidepressants **except bupropion**; consider tapering them or switching to bupropion (<a href="?chapter=44#p655">p655</a>). *Asked June 2025.*
 

@@ -215,7 +215,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 - In patients starting **dialysis**, frailty predicts hospitalization and death; frail patients started at a higher eGFR on average, with nothing to show that an earlier start improves function or survival (<a href="?chapter=42#p628">p628</a>). *Asked June 2022.*
 
-- Cognitive frailty: physical frailty plus mild cognitive impairment with a Clinical Dementia Rating of **0.5**, after exclusion of Alzheimer disease and other dementias (<a href="?chapter=42#p627">p627</a>).
+- Cognitive frailty: physical frailty plus mild cognitive impairment with a Clinical Dementia Rating of **0.5**, after exclusion of Alzheimer disease and other dementias (<a href="?chapter=42#p627">p627</a>). *Asked May 2024.*
 
 ## Israeli context
 

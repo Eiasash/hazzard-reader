@@ -10,8 +10,8 @@ Study summary of Chapter 93; the book and the full chapter are the reference.
 - Melanoma and Merkel cell carcinoma are more aggressive, with greater nodal and distant metastatic potential (p1455).
 
 **Assessment**
-- Biopsy lesions suspicious for keratinocyte carcinoma; assess site, size, histology and recurrence risk when choosing treatment (p1460–1462).
-- Melanoma clues: asymmetry, irregular borders, varied color and evolution; an “ugly duckling” unlike the patient's other lesions deserves attention (p1464).
+- Biopsy lesions suspicious for keratinocyte carcinoma; assess site, size, histology and recurrence risk when choosing treatment (p1460–1462). *Asked September 2024.*
+- Melanoma clues: asymmetry, irregular borders, varied color and evolution; an “ugly duckling” unlike the patient's other lesions deserves attention (p1464). *Asked June 2025.*
 - Diameter above **6 mm** alone is relatively insensitive. Small lesions can still be concerning if dark or changing (p1464).
 - Suspected melanoma needs complete full-thickness excision with narrow **2-mm** margins or deep saucerization; superficial shaving can prevent accurate depth measurement (p1467).
 
@@ -28,7 +28,7 @@ Study summary of Chapter 93; the book and the full chapter are the reference.
 
 - A typical actinic keratosis can be assessed clinically. Induration, thickening or failure to respond to treatment raises concern for invasive squamous cell carcinoma (SCC) and warrants biopsy. A firm, sometimes tender hyperkeratotic nodule that bleeds can represent SCC. Even a keratoacanthoma that appears capable of regressing is often excised because its behavior is unpredictable (p1457, p1459–1460).
 - Nodular basal cell carcinoma (BCC) often begins as a pearly papule with surface vessels and a rolled edge. Superficial BCC can resemble eczema. Reassess a persistent plaque that fails usual therapy and biopsy a suspicious lesion or persistent ulcer before choosing a destructive or topical treatment (p1457–1460).
-- Eyelid location and recurrence both raise concern for occult extension. Assess extent, surgical feasibility and suitability for radiation. These clinical details determine whether margin-controlled surgery or systemic treatment is appropriate. The chapter discusses the hedgehog inhibitor vismodegib for metastatic or locally advanced inoperable BCC when other modalities are unsuitable. A difficult site alone does not establish that indication (p1460, p1462).
+- Eyelid location and recurrence both raise concern for occult extension. Assess extent, surgical feasibility and suitability for radiation. These clinical details determine whether margin-controlled surgery or systemic treatment is appropriate. The chapter discusses the hedgehog inhibitor vismodegib for metastatic or locally advanced inoperable BCC when other modalities are unsuitable. A difficult site alone does not establish that indication (p1460, p1462). *Asked June 2023.*
 - Too few older adults received vismodegib for an age-specific comparison; in sonidegib trials 54% were at least 65, with similar efficacy but more serious and grade 3–4 adverse events. Muscle spasms and altered taste can limit oral intake or treatment tolerance, particularly in a patient already losing weight (p1462–1463).
 - For a pigmented lesion, compare its two halves, inspect the border and the colors within the lesion, compare it with the patient's other nevi, and ask about change in size, shape, color or itching. Evolution or an outlying appearance can matter even in a small lesion. Biopsy depth affects whether the pathologist can measure invasion accurately (p1464, p1467).
 

@@ -175,6 +175,7 @@ In the postacute setting, only patients whose delirium cleared within **2 weeks*
 - Dementia confers a **two- to fivefold** increased risk of delirium, and up to **two-thirds** of delirious patients have underlying dementia (<a href="?chapter=58#p881">p881</a>).
 
 - The link runs both ways: dementia is a leading risk factor for delirium, and delirium results in **worsened cognitive functioning**; after delirium, some patients never recover to their baseline cognition (<a href="?chapter=58#p883">p883</a>). *Asked June 2026.*
+- Patients who develop delirium are at **increased risk of developing dementia**, and cognitive function is affected for up to **1 year** after delirium (<a href="?chapter=58#p884">p884</a>). *Asked June 2026.*
 
 - Physical restraints, malnutrition, more than **3** medications added in the previous day, an indwelling bladder catheter, and any iatrogenic event each confer a **two- to fourfold** increased risk of delirium (<a href="?chapter=58#p882">p882</a>).
 
