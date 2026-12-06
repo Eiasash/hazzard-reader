@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v455",
+      "date": "2026-12-06",
+      "changes": [
+        "43 past-paper explanations now explain the clinical choice and each alternative, including when more than one answer fits."
+      ]
+    },
+    {
       "version": "v454",
       "date": "2026-12-06",
       "changes": [
