@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v444'; // Summaries rechecked against the book (17 chapters), Test yourself in 17 chapters, small Book text fixes.
+const CACHE_VERSION = 'v445'; // Summaries rechecked against the book (17 chapters), Test yourself in 17 chapters, small Book text fixes.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
