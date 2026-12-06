@@ -10,7 +10,9 @@ window.HazzardSections = (() => {
     const btn = document.getElementById('panelExpand');
     if (btn) {
       btn.setAttribute('aria-expanded', String(Boolean(expanded)));
-      btn.setAttribute('aria-label', expanded ? 'Collapse panel' : 'Expand panel');
+      const label = expanded ? 'Collapse panel' : 'Expand panel';
+      btn.setAttribute('aria-label', label);
+      btn.title = label;
     }
     window.dispatchEvent(new Event('resize'));
   }
@@ -55,8 +57,9 @@ window.HazzardSections = (() => {
       }
       if (dragState.axisLocked === 'x') { dragState = null; return; }
       if (dragState.axisLocked === 'y') {
-        if (dragState.inHeader && event.cancelable) event.preventDefault();
-        else if (dragState.startScrollTop <= 2 && dy > 0 && event.cancelable) event.preventDefault();
+        if ((dragState.inHeader || (!dragState.wasExpanded && dy < 0) || (dragState.startScrollTop <= 2 && dy > 0)) && event.cancelable) {
+          event.preventDefault();
+        }
       }
     }, {passive: false});
 
