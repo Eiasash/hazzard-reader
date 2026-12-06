@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v456",
+      "date": "2026-12-06",
+      "changes": [
+        "46 past-paper explanations clarify how the findings in each question distinguish the answers."
+      ]
+    },
+    {
       "version": "v455",
       "date": "2026-12-06",
       "changes": [
