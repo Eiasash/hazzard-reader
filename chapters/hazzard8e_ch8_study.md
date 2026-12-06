@@ -112,7 +112,7 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 - Weight loss above **4%** in the previous year prompts evaluation; obtain baseline height and weight and weigh patients at subsequent visits (<a href="?chapter=8#p120">p120</a>).
 
-- In hospital, serum **albumin** (half-life about **18 days**) may reflect baseline nutritional status; **prealbumin** (about **2 days**) may better track the response to nutritional treatment (<a href="?chapter=8#p120">p120</a>).
+- In hospital, serum **albumin** (half-life about **18 days**) may reflect baseline nutritional status; **prealbumin** (about **2 days**) may better track the response to nutritional treatment (<a href="?chapter=8#p120">p120</a>). *Asked September 2024 Basic.*
 
 - Nursing-home trigger to evaluate for malnutrition: weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** (<a href="?chapter=8#p120">p120</a>).
 

@@ -153,6 +153,7 @@ Finally, combine cortical and motor clues. In the chapter conclusion on p148, pr
 - With impaired repetition, **Broca** aphasia (inferior frontal) is nonfluent with good comprehension, whereas **Wernicke** aphasia (superior temporal) is fluent with abnormal comprehension (<a href="?chapter=9#p138">p138</a>). *Asked September 2024, June 2023.*
 
 - **Transcortical motor aphasia** (supplemental motor areas): nonfluent, slightly effortful speech with **normal repetition** and good spoken comprehension (<a href="?chapter=9#p138">p138</a>). *Asked June 2026.*
+- **Akinetic mutism**: absent speech with **alert-appearing immobility**; the eyes are open, sleep-wake cycles are regular, and the patient may be completely inert (<a href="?chapter=9#p137">p137</a>). *Asked June 2026 Basic.*
 
 **Visual hallucinations**
 

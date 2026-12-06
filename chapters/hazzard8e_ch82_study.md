@@ -188,7 +188,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 **Potassium handling and hypokalemia**
 
-- As GFR falls, **fractional potassium excretion rises less** than in young people, partly from reduced aldosterone or aldosterone resistance; this is a blunted rise, not necessarily a fall (<a href="?chapter=82#p1270">p1270</a>). *Asked June 2023.*
+- As GFR falls, **fractional potassium excretion rises less** than in young people, partly from reduced aldosterone or aldosterone resistance; this is a blunted rise, not necessarily a fall (<a href="?chapter=82#p1270">p1270</a>). *Asked September 2024 Basic, June 2023.*
 
 - Hypokalemia is defined as a serum potassium **less than 3.5 mEq/L**. It is rare in healthy adults, occurs in up to **5%** of older people with contributing medicines or diet, and was reported in **21%** of hospitalized patients in association with medications, underlying disease, or diet (<a href="?chapter=82#p1270">p1270</a>).
 
@@ -197,10 +197,12 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 - An isolated urine potassium **greater than 40 mEq/L** suggests excessive renal potassium loss (<a href="?chapter=82#p1270">p1270</a>).
 
 - Replace potassium **orally** when possible; severe hypokalemia or acute arrhythmias may need parenteral potassium, most safely **10 or 20 mEq at a time** with frequent repeat measurements (<a href="?chapter=82#p1270">p1270</a>).
+- In **severe hypokalemia**, consider **avoiding dextrose-containing IV fluids** until potassium is at least partly corrected; aggressive insulin or bicarbonate therapy and refeeding can also drop potassium sharply (<a href="?chapter=82#p1270">p1270</a>). *Asked September 2024 Basic.*
 
 **Hyperkalemia**
 
 - Hyperkalemia is generally defined as a serum potassium **greater than 5.3 mEq/L**. Spurious hyperkalemia can come from hemolysis, severe thrombocytosis, or severe leukocytosis, so obtain a plasma potassium when suspected (<a href="?chapter=82#p1271">p1271</a>). *Asked May 2024.*
+- **Type IV renal tubular acidosis** diminishes renal potassium excretion even with relatively normal kidney function, one reason older adults are more susceptible to **hyperkalemia** (<a href="?chapter=82#p1270">p1270</a>). *Asked June 2025 Basic.*
 
 - Particularly high-risk settings for severe hyperkalemia in older adults: **trimethoprim-sulfamethoxazole in a patient on spironolactone**, combined renin–angiotensin–aldosterone inhibitors, NSAIDs, and type 2 diabetes (<a href="?chapter=82#p1271">p1271</a>).
 
@@ -208,7 +210,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 - **IV calcium gluconate** protects the myocardium at once but only briefly, and it does not lower potassium (<a href="?chapter=82#p1271">p1271</a>).
 
-- IV insulin, inhaled beta-agonists and IV bicarbonate (when metabolic acidosis is present) shift potassium into cells; insulin acts within **15 minutes** but is shorter acting than beta-agonists (<a href="?chapter=82#p1271">p1271</a>).
+- IV insulin, inhaled beta-agonists and IV bicarbonate (when metabolic acidosis is present) shift potassium into cells; insulin acts within **15 minutes** but is shorter acting than beta-agonists (<a href="?chapter=82#p1271">p1271</a>). *Asked September 2024 Basic.*
 
 - Shifting is temporary, so potassium must leave the body: **loop-diuretic diuresis** works with preserved kidney function; impaired function may need an exchange resin (sodium polystyrene sulfonate), dialysis, or both (<a href="?chapter=82#p1271">p1271</a>).
 

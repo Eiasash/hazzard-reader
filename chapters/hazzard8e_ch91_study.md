@@ -26,6 +26,7 @@ Study summary of Chapter 91; the book and the full chapter are the reference.
 
 **SCLC & geriatric priorities**
 - SCLC grows rapidly, often presents symptomatically and commonly recurs after an initial response (p1431). Its paraneoplastic presentations include **SIADH (syndrome of inappropriate antidiuretic hormone), Cushing syndrome and Lambert–Eaton myasthenic syndrome** (p1424).
+- SCLC is a **chemo- and radiosensitive** disease, with **high response rates to chemotherapy** that give rapid symptomatic relief in first-line therapy (<a href="?chapter=91#p1431">p1431</a>). *Asked May 2024 Basic.*
 - Platinum plus etoposide underpins treatment, and concurrent thoracic radiation treats limited-stage disease with greater esophagitis and overall toxicity than sequential treatment (p1431).
 - Carboplatin may substitute when cisplatin is poorly tolerated; immunotherapy plus chemotherapy improves survival in extensive-stage disease (p1431).
 - Introduce palliative care early and clarify treatment goals (pp1421, 1432). In the randomized study of metastatic NSCLC, early palliative care was associated with median overall survival of **11.6 months versus 8.9 months** with standard care alone.

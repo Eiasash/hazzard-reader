@@ -238,7 +238,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 
 - A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
 
-- Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>).
+- Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>). *Asked June 2026.*
 
 - Current practice (not the book): Bisphosphonate prescribing information (alendronate) notes that prodromal thigh or groin pain may occur weeks or months before a **complete** fracture.
 

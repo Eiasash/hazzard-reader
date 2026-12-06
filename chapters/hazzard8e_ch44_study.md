@@ -184,6 +184,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 - Sleep-disordered breathing can be diagnosed when the AHI is greater than **15**, or greater than **5** with significant symptoms or related comorbidities; an AHI greater than **30** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
 
 - **Positive airway pressure** is the first-line treatment for SDB; CPAP pressure is usually between **5 and 20 cm H2O** (<a href="?chapter=44#p649">p649</a>).
+- When **CPAP** is poorly tolerated, adherence may improve with **early follow-up**, education, **humidification**, attention to **interface comfort**, expiratory pressure relief and desensitization; **surgery** (most commonly uvulopalatopharyngoplasty) is an alternative therapy with variable success (<a href="?chapter=44#p649">p649</a>–<a href="?chapter=44#p650">p650</a>). *Asked May 2024 Basic.*
 
 - Adaptive servo-ventilation for central sleep apnea in heart failure with **ejection fraction below 45%** carried greater mortality; Hazzard generally advises against it in this group (<a href="?chapter=44#p649">p649</a>).
 

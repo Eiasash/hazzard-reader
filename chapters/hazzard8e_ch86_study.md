@@ -14,8 +14,9 @@ Study summary of Chapter 86; the book and the full chapter are the reference.
 - Oral direct-acting antivirals eradicate HCV in **more than 90%** of patients, often with a course as short as 8 weeks (p1341).
 
 **Chronic disease & malignancy**
-- Primary biliary cholangitis (PBC) presents with cholestatic liver tests and antimitochondrial antibody, and ursodeoxycholic acid slows progression. Autoimmune hepatitis requires liver biopsy for confirmation, and immunosuppression is often effective (p1342).
-- Primary sclerosing cholangitis (PSC) is evaluated with cholangiography, usually magnetic resonance cholangiopancreatography (MRCP). Management addresses ascending cholangitis and dominant strictures alongside surveillance for cholangiocarcinoma (p1342–1343).
+- Primary biliary cholangitis (PBC) presents with cholestatic liver tests and antimitochondrial antibody, and ursodeoxycholic acid slows progression. Autoimmune hepatitis requires liver biopsy for confirmation, and immunosuppression is often effective (p1342). *Asked May 2024 Basic.*
+- **Autoimmune hepatitis** workup: initial serology includes the **IgG level**, **antinuclear antibody** and **anti-smooth muscle antibody**, with exclusion of other causes of liver injury; liver biopsy is essential for the diagnosis (<a href="?chapter=86#p1342">p1342</a>). *Asked June 2026 Basic.*
+- Primary sclerosing cholangitis (PSC) is evaluated with cholangiography, usually magnetic resonance cholangiopancreatography (MRCP). Management addresses ascending cholangitis and dominant strictures alongside surveillance for cholangiocarcinoma (p1342–1343). *Asked September 2024 Basic.*
 - Ascites, encephalopathy and frailty complicate cirrhosis care. Search for triggers of each encephalopathy episode; balance symptom benefit against treatment burden (p1343).
 - Transplantation can suit selected older adults; age alone is not a contraindication (p1343).
 - For patients with cirrhosis, the authors describe hepatocellular carcinoma surveillance with ultrasound and alpha-fetoprotein **every 6 months**, while detection would still have clinical value (p1344).

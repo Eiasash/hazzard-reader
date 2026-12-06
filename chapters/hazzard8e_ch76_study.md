@@ -345,8 +345,10 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 - SGLT2 inhibitors can cause genital yeast infections, urinary tract infections, urinary frequency and renal dysfunction (<a href="?chapter=76#p1181">p1181</a>), volume depletion (<a href="?chapter=99#p1580">Ch 99 p1580</a>) and, rarely though more often in older adults, diabetic ketoacidosis and amputation; **hypomagnesemia** is a diuretic electrolyte disturbance instead (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2026 Basic, June 2026.*
 
 - **Loop diuretics** relieve breathlessness and edema, but there are no data showing a mortality benefit (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2023, June 2022.*
+- The most common and important **diuretic** side effects are electrolyte disturbances: hypokalemia, hyponatremia, hypomagnesemia and **increased bicarbonate (metabolic alkalosis)**; older patients are at higher risk, so monitor electrolytes closely (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2023 Basic.*
 
 - In the overall DIG trial in HFrEF, digoxin reduced heart failure hospitalizations by **28%** without reducing overall mortality (**34.8%** with digoxin compared with **35.1%** with placebo), whereas subsequent DIG analyses suggest that low dosages achieving serum concentrations of **0.5 to 0.9 ng/mL** may be associated with improved survival and fewer all-cause hospitalizations (<a href="?chapter=76#p1182">p1182</a>).
+- **Dobutamine** and **milrinone** are **intravenous inotropic agents**: continuous infusions may reduce symptoms and improve quality of life in selected patients with refractory heart failure, although they have not been shown to improve outcomes and may increase the risk of life-threatening arrhythmias (<a href="?chapter=76#p1189">p1189</a>). *Asked June 2025 Basic.*
 
 **HFpEF drug therapy**
 
