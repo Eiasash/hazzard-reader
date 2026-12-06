@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v429'; // Every official 2023-26 explanation now checked against the book; explanation bodies no longer talk about the answer key.
+const CACHE_VERSION = 'v430'; // Chapters list: a visible Read button on every row.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
