@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v455'; // Phones: slimmer bottom bar, smaller see-through fast-scroll buttons.
+const CACHE_VERSION = 'v456'; // Phones: slimmer bottom bar, smaller see-through fast-scroll buttons.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
