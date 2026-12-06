@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v429",
+      "date": "2026-12-06",
+      "changes": [
+        "The rest of the official 2023 to 2026 explanations were rechecked: the remaining 38 Hazzard chapters and the questions whose official source is Harrison, Israeli law or the Brookdale yearbook (checked against Hazzard where it covers the point, the law text and the source cards). With this every official 2023-2026 explanation has been checked once. Each rewrite was read again by a second reader; answer keys and question ids are unchanged",
+        "Explanations no longer talk about the answer key in their body: where more than one answer counts, they say so in clinical terms (\"Both B and C count as correct for this item\") and teach why; a Key note line stays only where the book really disagrees with the key",
+        "Quick revision: 40 bullets gained the sitting of the question they answer (several Basic-paper sittings among them) or were reworded to state the deciding fact, and 33 exam points from the book were added across 22 chapters"
+      ]
+    },
+    {
       "version": "v428",
       "date": "2026-12-06",
       "changes": [

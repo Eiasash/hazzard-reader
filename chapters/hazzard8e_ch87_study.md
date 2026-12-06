@@ -109,7 +109,7 @@ Both reduced sacral parasympathetic outflow (rectal dysmotility) and failure of 
 
 ### Evaluation
 - A digital rectal examination is required in everyone reporting constipation, and an empty rectum does not exclude the diagnosis (<a href="?chapter=87#p1364">p1364</a>).
-- In dementia, small episodes of **watery soiling** with poor appetite and abdominal discomfort can be the presenting signs of **impaction** (overflow), so examine the rectum (<a href="?chapter=87#p1361">p1361</a>). *Asked 2020.*
+- In dementia, small episodes of **watery soiling** with poor appetite and abdominal discomfort can be the presenting signs of **impaction** (overflow), so examine the rectum (<a href="?chapter=87#p1361">p1361</a>). *Asked September 2024 Basic, 2020.*
 - Normal perineal descent is **less than 4 cm**. On plain abdominal radiograph, colon diameter **greater than 6.5 cm** without acute obstruction points toward megacolon, and rectal dilatation **greater than 4 cm** implies dysmotility or an evacuation problem (<a href="?chapter=87#p1365">p1365</a>).
 - On a colonic transit marker study, normal clearance leaves **5 or fewer of 24** radiopaque markers by day **5**; the normal rectal balloon expulsion time is **1 to 5 minutes** (<a href="?chapter=87#p1368">p1368</a>).
 - Colonoscopy is not indicated for constipation alone: across **400** colonoscopies in patients aged **80 years and older**, cancer detection was only **2%** for non-bleeding symptoms (such as constipation or abdominal pain) compared with **12%** for bleeding. For bowel preparation in older adults, avoid **sodium phosphate** in reduced renal function because of tubular toxicity (<a href="?chapter=87#p1368">p1368</a>).

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v428'; // Official 2023-26 explanations of 18 more chapters rechecked against the book.
+const CACHE_VERSION = 'v429'; // Every official 2023-26 explanation now checked against the book; explanation bodies no longer talk about the answer key.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

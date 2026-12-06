@@ -88,6 +88,7 @@ A contralateral temporal artery biopsy may still be pursued after a negative fir
 - Inclusion body myositis is the most common inflammatory myopathy in older adults, presenting with slow, often asymmetric finger-flexor and quadriceps weakness, falls, and possible dysphagia (p1589, p1595).
 - Normal or only mildly elevated muscle enzymes do not exclude inclusion body myositis; biopsy and the characteristic clinical pattern matter (p1595–1596).
 - Persistent weakness or CK elevation after statin withdrawal suggests another myopathy or immune-mediated necrotizing myopathy; anti-HMGCR antibodies may be relevant (p1598).
+- **Colchicine**, used to manage acute gouty arthritis, is an **uncommon** cause of drug-induced myopathy; renal insufficiency is a major risk factor, so **adjust the colchicine dose for renal function** (<a href="?chapter=100#p1598">p1598</a>). *Asked May 2024 Basic.*
 - In inflammatory myopathy such as dermatomyositis, EMG of affected proximal muscles can show **short, low-amplitude motor units**, with spontaneous activity when inflammation is active (p1590–1593). *Asked June 2023.*
 - For inflammatory myopathies, assess swallowing and lung involvement as well as malignancy; glucocorticoids with early steroid-sparing treatment require attention to infection, renal and hepatic disease, and drug interactions (p1593–1595).
 
@@ -99,13 +100,14 @@ A contralateral temporal artery biopsy may still be pursued after a negative fir
 - Poor initial response warrants reconsidering the diagnosis. Follow symptoms, not ESR alone, and monitor cumulative steroid toxicity (p1602).
 
 **Giant cell arteritis**
-- New headache, scalp sensitivity, jaw claudication and visual symptoms are key clues; constitutional illness or PMR can predominate (p1603).
+- New headache, scalp sensitivity, jaw claudication and visual symptoms are key clues; constitutional illness or PMR can predominate (p1603). *Asked June 2023 Basic.*
 - Negative temporal artery biopsy does not exclude GCA. Ideally obtain biopsy within **1 week** of starting steroids, but do not delay treatment for it (p1605).
 - Up to **one-third** of GCA biopsies are negative; the first step is to review specimen adequacy and sections, because a contralateral biopsy infrequently adds confirmation (p1605). *Asked June 2026 Basic.*
 - After a negative first biopsy, a **contralateral** temporal artery biopsy may still be done if the diagnosis stays in doubt, especially with predominant systemic symptoms and very high suspicion of GCA (p1605). *Asked June 2026 Basic.*
 - For suspected GCA without visual loss, initial therapy is prednisone at **1 mg/kg per day**, commonly **40 to 60 mg daily**; active visual symptoms warrant higher-dose urgent intravenous treatment as described in the full chapter (p1605).
 - Start **tocilizumab** early in new-onset GCA when the risk of glucocorticoid-related adverse effects, relapse or prolonged therapy is increased, and in patients who relapse (p1605). *Asked June 2025 Basic.*
 - Treatment often lasts around **2 years**, with slow taper and relapse surveillance; inflammatory markers supplement rather than replace clinical assessment (p1605).
+- During glucocorticoid treatment, consider **Pneumocystis jirovecii prophylaxis** for patients on a daily prednisone dose of **20 mg or higher** (<a href="?chapter=100#p1606">p1606</a>). *Asked May 2024 Basic.*
 
 **Clinical traps**
 - PMR and GCA overlap but require different initial steroid doses; visual risk makes suspected GCA an immediate treatment priority (p1600–1605).

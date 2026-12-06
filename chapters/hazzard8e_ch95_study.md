@@ -93,6 +93,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - The revised IPSS-R scores hemoglobin, platelets and neutrophils separately: an absolute neutrophil count **below 800 per microliter** adds half a point; age over 75, B symptoms and an LDH cutoff are not core scoring variables (p. 1485). *Asked May 2024.*
 - In older adults AML more often arises from underlying MDS (**secondary AML**), which responds less well to standard therapy; unfavorable cytogenetics and MDR1 expression are also more common than in younger patients (p. 1488). *Asked June 2025.*
 - CML is confirmed by the **Philadelphia chromosome t(9;22)** or its BCR/ABL products; peripheral blood PCR or FISH can make the diagnosis (p. 1489). *Asked June 2023 Basic.*
+- **Imatinib** is an oral targeted **tyrosine kinase inhibitor** designed specifically for the treatment of CML (<a href="?chapter=95#p1490">p1490</a>), the leukemia associated with the **BCR/ABL** gene fusion (<a href="?chapter=95#p1489">p1489</a>). *Asked June 2023 Basic.*
 <a id="p1490"></a>
 - In chronic lymphocytic leukemia (CLL), peripheral-blood flow cytometry establishes the characteristic clonal B-cell population, and bone marrow studies are usually unnecessary for diagnosis. (p. 1490)
 - CLL requires monoclonal B lymphocytes of **5 × 10⁹/L or higher**; the smear characteristically shows mature-appearing lymphocytes and smudge cells. A low neutrophil percentage needs an absolute neutrophil count before neutropenia is assumed (p. 1490). *Asked 2020.*
@@ -116,6 +117,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 ### Drugs & cautions
 - With azacitidine or decitabine, myelosuppression may worsen for several months before a clinical response appears; azacitidine has randomized survival evidence, whereas decitabine lacks definitive randomized survival benefit. (p. 1485)
 - Bruton tyrosine kinase (BTK) inhibitors for CLL increase bleeding risk (requiring caution with antiplatelets and anticoagulants) and carry cardiovascular toxicity, including atrial fibrillation. (p. 1491)
+- In early-stage Hodgkin lymphoma, the toxicity of **bleomycin** outweighs its benefits after more than **two cycles**, so older patients continue on doxorubicin, vinblastine and dacarbazine without bleomycin to protect from **pulmonary toxicity** (<a href="?chapter=95#p1500">p1500</a>). *Asked May 2024 Basic.*
 - In a myeloma randomized trial, low-dose dexamethasone (**40 mg orally weekly**) with lenalidomide yielded better overall survival than high-dose dexamethasone despite a lower response rate, because high-dose therapy caused more thrombosis and infections. (p. 1504)
 - Lenalidomide needs renal dose adjustment; bortezomib does not. Weekly subcutaneous bortezomib is better tolerated than the older twice-weekly intravenous schedule; neuropathy and zoster matter. (p. 1505)
 - Intravenous bisphosphonates (zoledronic acid and pamidronate in the United States) prevent skeletal-related events in myeloma; **denosumab** is used when renal impairment contraindicates bisphosphonates (p. 1505). *Asked December 2021.*

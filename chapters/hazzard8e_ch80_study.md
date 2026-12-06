@@ -104,7 +104,8 @@ Progression can continue despite treatment, and an abrupt deterioration can be l
 - **TLC stays relatively constant** with aging: reduced inward lung recoil tends to raise it, while a smaller chest wall that is harder to expand lowers it (p1231). *Asked May 2024.*
 - **DLCO declines** with aging, the cumulative result of capillary destruction and a ventilation–perfusion mismatch (p1231). *Asked June 2026, September 2024, May 2024, June 2023.*
 - Keep **IPF** in the differential for any older patient with progressive exertional dyspnea, typically gradual and insidious; cough and fine crackles at both lung bases can accompany it (p1231). *Asked December 2021.*
-- For IPF, **nintedanib** and pirfenidone slow the progression of restriction; they do not reverse scarring that is already there (p1231). *Asked June 2026 Basic, June 2025 Basic, December 2021.*
+- On computed tomography, IPF classically shows a **usual interstitial pneumonia pattern**: reticular changes, **honeycombing** and traction bronchiectasis (Figure 80-2) (<a href="?chapter=80#p1231">p1231</a>). *Asked September 2024 Basic.*
+- For IPF, **nintedanib** and pirfenidone slow the progression of restriction; they do not reverse scarring that is already there (p1231). *Asked June 2026 Basic, June 2025 Basic, May 2024 Basic, December 2021.*
 - **Chronic steroids** and other immunosuppressants are not the centre of IPF treatment: the disease is primarily fibrotic, so antifibrotics are (p1231). *Asked June 2026 Basic, December 2021.*
 - Antifibrotics carry significant gastrointestinal side effects, including **nausea and diarrhea**; stopping them because of intolerance is not uncommon (p1231). *Asked June 2025 Basic.*
 

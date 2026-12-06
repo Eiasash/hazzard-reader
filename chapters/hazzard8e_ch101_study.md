@@ -120,7 +120,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 - Other points: high-positive RF or ACPA scores **3** (low-positive 2), abnormal CRP or ESR adds **1**, and symptoms lasting **6 weeks or longer** add 1 (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
 
-- **Anti-CCP** is as sensitive as IgM rheumatoid factor (**70% to 78%**) but more specific (**88% to 96%**), and unlike RF its incidence does not appear to rise with normal aging (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
+- **Anti-CCP** is as sensitive as IgM rheumatoid factor (**70% to 78%**) but more specific (**88% to 96%**), and unlike RF its incidence does not appear to rise with normal aging (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024, May 2024 Basic.*
 
 **Late-onset RA pattern**
 

@@ -198,6 +198,7 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 - Artery-to-artery embolism from an ulcerated internal carotid artery (ICA) plaque may occur at **50% to 70%** stenosis, although this is less common than with severe stenosis (<a href="?chapter=62#p957">p957</a>).
 
 - A lacunar infarct is a small noncortical lesion up to **1.5 to 2 cm** from occlusion of a single penetrating artery; the cause is lipohyalinosis or atherothrombosis at the artery's origin, and embolism is less often the cause (<a href="?chapter=62#p960">p960</a>). *Asked December 2021.*
+- A **recent myocardial infarction** and congestive heart failure are high-risk conditions for embolic stroke because both are associated with **left ventricular thrombus** formation (<a href="?chapter=62#p961">p961</a>). *Asked May 2024 Basic.*
 
 **Localizing the lesion**
 
@@ -205,7 +206,7 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 
 - **MCA** infarct: dominant-hemisphere ischemia causes global or partial **aphasia**; nondominant-hemisphere ischemia causes **neglect** (visuospatial and tactile) and anosognosia (<a href="?chapter=62#p958">p958</a>). *Asked June 2025, June 2022, December 2021.*
 
-- Crossed signs mean brainstem: abduction failure on the lesion side with weakness of the opposite limbs localizes to the **lower pons**; a third-nerve palsy with opposite-side weakness localizes higher, to the midbrain (<a href="?chapter=62#p959">pp959</a>–<a href="?chapter=62#p960">960</a>, handbook <a href="?chapter=62#ch62-crossed">p17</a>). *Asked June 2023.*
+- Crossed signs mean brainstem: abduction failure on the lesion side with weakness of the opposite limbs localizes to the **lower pons**; a third-nerve palsy with opposite-side weakness localizes higher, to the midbrain (<a href="?chapter=62#p959">pp959</a>–<a href="?chapter=62#p960">960</a>, handbook <a href="?chapter=62#ch62-crossed">p17</a>). *Asked June 2026, May 2024, June 2023.*
 
 **Acute ischemic stroke care**
 
@@ -236,6 +237,7 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 **Intracranial and subarachnoid hemorrhage**
 
 - Recurrent lobar hemorrhage in an older adult suggests **cerebral amyloid angiopathy**, the cause of about 70% of primary lobar ICH after age 55, with recurrence of 10% to 14% per year (<a href="?chapter=62#p976">p976</a>). *Asked December 2021.*
+- Each deep hemorrhage site has its own syndrome: **pontine hemorrhage** produces coma, quadriplegia, decerebrate rigidity, impaired horizontal eye movements and **pinpoint pupils**, whereas cerebellar hemorrhage typically presents with headache, vertigo, nausea, vomiting and gait instability (<a href="?chapter=62#p975">p975</a>). *Asked June 2026.*
 
 - In ICH presenting with systolic pressure of 150 to 220 mm Hg, lowering to **140 mm Hg** is likely safe; above 220 mm Hg, an intravenous infusion targets 140 to 160 mm Hg (<a href="?chapter=62#p977">p977</a>).
 

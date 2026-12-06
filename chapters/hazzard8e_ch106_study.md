@@ -215,6 +215,7 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 - Current practice (not the book): Empiric therapy depends on illness severity, prior cultures and antibiotic exposure, and patient-specific risks; in sepsis consult a local, recent antibiogram. Without sepsis, other oral agents may suit selected patients though less well studied (IDSA complicated UTI guideline, 2025).
 
 - **Ciprofloxacin**: **250 mg twice daily for 3 days** in simple cystitis, as an alternative limited by resistance and adverse effects, and **500 mg twice daily for 5 to 7 days** in complicated UTI (Table 106-6) (<a href="?chapter=106#p1709">p1709</a>).
+- **Fluoroquinolones** are no longer first-line for simple cystitis because of resistance and serious side effects: **QT prolongation**, tendon rupture, hypoglycemia, aortic aneurysm rupture, peripheral neuropathy and other central nervous system effects (<a href="?chapter=106#p1709">p1709</a>). *Asked May 2024 Basic.*
 
 - Current practice (not the book): For complicated UTI improving on effective therapy, IDSA suggests 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone, counted from the first effective dose; obstruction, suspected prostatitis or abscess require individualization (IDSA complicated UTI guideline, 2025).
 

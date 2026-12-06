@@ -97,7 +97,7 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 **Assessment**
 - New, progressive or refractory symptoms need expedited, sometimes inpatient evaluation. Assess symptoms and risk factors rather than dismissing complaints because of age (p1137).
 - Functional testing remains useful; modified exercise or pharmacologic stress protocols can accommodate limitations (pp1133–1134, 1138).
-- When stress testing is indicated, guidelines recommend exercise ECG as the first strategy for patients with a normal baseline ECG (p1137).
+- When stress testing is indicated, guidelines recommend exercise ECG as the first strategy for patients with a normal baseline ECG (p1137). *Asked June 2023 Basic.*
 - For patients who cannot exercise, a **pharmacologic stress test** (dobutamine, adenosine or dipyridamole) can be performed (p1138). *Asked May 2024, June 2023 Basic.*
 - In older patients with baseline ECG abnormalities (resting ST depression, left bundle branch block, left ventricular hypertrophy with strain or paced rhythm), **imaging** is required: nuclear perfusion or stress echocardiography (p1138). *Asked May 2024.*
 - A patient with **previous revascularization** who can exercise goes to exercise perfusion imaging or stress echocardiography in Figure 74-5 (p1139). *Asked May 2024.*
@@ -111,11 +111,11 @@ For an older patient undergoing PCI, radial access can reduce access-site bleedi
 - In ASCEND, low-dose aspirin for primary prevention in diabetes reduced cardiovascular events but increased major bleeding: **4.1%** versus **3.2%** with placebo (p1140). *Asked May 2024.*
 - Clopidogrel added to aspirin after NSTEMI gave a **20%** relative risk reduction in cardiovascular death, MI or stroke in the CURE trial, with similar benefits in older patients (p1140). *Asked May 2024.*
 - Prasugrel carries a boxed (black box) warning against use at **age 75 or older**, after prior stroke or with low body mass index, because of increased bleeding risk (p1140). *Asked September 2024 Basic, May 2024.*
-- Ticagrelor, with a different risk profile from prasugrel, seems safe for use in those aged 75 or older based on current evidence (p1140).
+- Ticagrelor, with a different risk profile from prasugrel, seems safe for use in those aged 75 or older based on current evidence (p1140). *Asked September 2024 Basic.*
 - Low-molecular-weight heparin improves ACS outcomes, with a greater relative benefit in older than younger patients, but its **renal clearance** calls for caution against excessive dosing and bleeding (p1140). *Asked September 2024 Basic.*
 - Registry data (REACH) suggest that β-blocker benefit in the contemporary era is greatest in the **first year** after MI; because older patients are vulnerable to hypotensive drugs and have altered β-blocker responses (conduction-system deterioration, β-receptor desensitization), this helps when considering continuation after 1 year (p1141). *Asked 2020.*
 - In adults at least **75** with LDL-C (low-density lipoprotein cholesterol) **70–189 mg/dL**, moderate-intensity statin therapy may be reasonable; frailty, functional decline and limited life expectancy can limit benefit (p1141).
-- ACE inhibitors are considered with coronary disease plus ventricular dysfunction, diabetes or hypertension; ARBs can substitute for ACE-inhibitor intolerance. Monitor creatinine and potassium (p1143).
+- ACE inhibitors are considered with coronary disease plus ventricular dysfunction, diabetes or hypertension; ARBs can substitute for ACE-inhibitor intolerance. Monitor creatinine and potassium (p1143). Long-term **β-blocker** benefits include improving heart failure outcomes with **depressed left ventricular function** (p1140). *Asked June 2026 Basic.*
 - HOPE (Heart Outcomes Prevention Evaluation) studied ramipril **10 mg daily** in coronary disease or high-risk patients; this is the trial regimen, not a universal starting dose (p1143).
 - Calculate creatinine clearance in ACS patients at least **75**, and reassess as renal function changes; polypharmacy and altered drug responses increase harm (p1147).
 - Calcification of the cardiac conduction system can make an older patient more sensitive to **AV-nodal blocking agents** and lead to profound bradycardia (p1147). *Asked 2020.*
