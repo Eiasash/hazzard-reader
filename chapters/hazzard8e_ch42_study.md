@@ -148,6 +148,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 **Definition, epidemiology and biology**
 
 - By consensus, frailty is a multi-cause medical syndrome of reduced strength, endurance and physiologic function that raises vulnerability to dependency or death; the conference report supported screening all adults aged **70 years and older** (<a href="?chapter=42#p617">p617</a>).
+- Current practice (not the book): the International Conference of Frailty and Sarcopenia Research (ICFSR) guideline strongly recommends offering frailty screening to **all adults aged 65 years and over**, using a validated rapid instrument suited to the setting, and a clinical assessment of frailty for anyone screening positive for frailty or prefrailty (ICFSR clinical practice guideline, 2019).
 
 - In community-dwelling adults aged 65 or older, frailty prevalence averages **11%**, but reports range from 4.0% to 59% depending on definition and setting (<a href="?chapter=42#p626">p626</a>).
 
@@ -192,6 +193,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 - On the original Clinical Frailty Scale (scored **1 to 7**), grade **6** denotes moderate frailty requiring help with both instrumental and basic activities of daily living, and grade **7** denotes severe frailty with complete dependence for basic activities of daily living or terminal illness (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>).
 
 - One and two steps lower: grade **5** is mild frailty, with limited dependence on others for instrumental activities of daily living; grade **4** is apparently vulnerable, not frankly dependent but often "slowed up" (<a href="?chapter=42#p621">p621</a>).
+- Current practice (not the book): the Clinical Frailty Scale now in use is the 9-level version 2.0, which renames level 4 from "vulnerable" to **"living with very mild frailty"** (5 mild, 6 moderate, 7 severe, 8 very severe frailty, 9 terminally ill). Score the baseline state of about 2 weeks before an acute illness; the scale is not widely validated in younger people or in stable single-system disability (Rockwood and Theou, 2020).
 
 - Help with bathing or dressing on top of shopping, meals and housework fits **CFS 6**; walking alone with a rollator, living alone or being a centenarian does not change the grade (<a href="?chapter=42#p621">p621</a>). *Asked June 2026.*
 
@@ -206,6 +208,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 - The book reports no strong evidence that frailty can be prevented and **no randomized controlled trial** showing it can be reversed; observational studies link a Mediterranean-style diet and physical activity to a lower risk of developing frailty (<a href="?chapter=42#p617">p617</a>).
 
 - Current practice (not the book): offer older adults with physical frailty a multicomponent physical activity programme that includes **progressive resistance exercise**; adapt balance, gait and strength work to functional ability and fall risk (ICFSR clinical practice guideline, 2019).
+- Current practice (not the book): the same ICFSR guideline also advises addressing polypharmacy and treatable causes of weight loss and fatigue, and considering protein and calorie supplementation when weight loss or undernutrition is diagnosed (conditional). It does **not** recommend hormone therapy or other drugs to treat frailty, nor vitamin D unless vitamin D deficiency is present (ICFSR clinical practice guideline, 2019).
 
 **Prognosis and special situations**
 

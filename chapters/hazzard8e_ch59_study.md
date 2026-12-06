@@ -112,6 +112,8 @@ The NIA-AA all-cause dementia criteria (<a href="?chapter=59#book-table-59-1">Ta
 
 Clinical diagnosis describes the syndrome, while biomarkers can identify pathology. Hazzard's 2018 research framework groups amyloid, pathological tau and evidence of neuronal injury as AT(N). Injury may have causes other than AD. In the later Jack criteria, an accurate plasma p-tau217 test is a Core 1 marker, tau PET is Core 2, and structural atrophy or neurofilament light is less specific. The IWG (International Working Group) framework reserves presymptomatic AD for a cognitively normal person with a very high lifetime risk, such as the person with Down syndrome (<a href="?chapter=59#p908">p908</a>–<a href="?chapter=59#p910">910</a>; IWG 2024; AA Revised Criteria 2024).
 
+- Current practice (not the book): For people with objective cognitive impairment seen in specialist memory care, the 2025 Alzheimer's Association guideline allows a blood biomarker test with at least 90% sensitivity and at least 75% specificity as a triage test (a negative result rules out Alzheimer pathology; a positive result needs confirmation by amyloid positron emission tomography [PET] or cerebrospinal fluid testing), and a test with at least 90% sensitivity and at least 90% specificity as a substitute for amyloid PET or cerebrospinal fluid testing; the recommendations cover specialist care only (Alzheimer's Association blood-biomarker guideline, 2025).
+
 Interpret CSF and magnetic resonance imaging (MRI) findings in the clinical context. The cognitive history does not establish either result by itself. Brain amyloid deposition is generally reflected in CSF by lower Aβ42 or a lower Aβ42 to Aβ40 ratio while AD-related phosphorylated tau rises (AA Revised Criteria 2024; Hazzard <a href="?chapter=59#book-table-59-6">Table 59-6</a> lists the CSF measures without directions). MRI can identify a coexisting vascular contribution (<a href="?chapter=59#p906">p906</a>, <a href="?chapter=59#p908">908</a>–<a href="?chapter=59#p910">910</a>).
 
 The NIA-AA mild cognitive impairment criteria (<a href="?chapter=59#book-table-59-2">Table 59-2</a>) require a concern regarding cognitive change noted by the patient, an informant, or a clinician, lower performance in **1 or more** cognitive domains, **preserved independence in functional abilities**, and absence of dementia (<a href="?chapter=59#p896">p896</a>).
@@ -230,6 +232,8 @@ Amyloid removal and a clinically important change in function are distinct endpo
 
 > Current practice (not the book): Aducanumab’s US approval was withdrawn in November 2024; lecanemab (Clarity AD: +1.21 vs +1.66 CDR-SB worsening at 18 months, −0.45 difference / 27% less decline; ARIA-E 12.6%, ARIA-H 17.3%, highest in APOE ε4 homozygotes) received traditional FDA approval in July 2023 ([FDA Leqembi label, July 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf): IV 10 mg/kg q2wk or weekly 500 mg subcutaneous initiation, with baseline MRI and monitoring MRIs at 1, 2, 3, and 6 months—first follow-up before IV dose 3 per the August 2025 FDA safety update or before SC dose 5) and donanemab in July 2024 ([FDA Kisunla label, July 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761248s004lbl.pdf): monthly stepwise IV dosing of 350, 700, 1,050, then 1,400 mg from infusion 4 to reduce early ARIA, with baseline MRI and MRIs before infusions 2, 3, 4, and 7) for amyloid-confirmed MCI or mild AD dementia, requiring APOE ε4 risk testing/counseling and scheduled MRI monitoring for ARIA — [van Dyck et al., NEJM 2023](https://doi.org/10.1056/NEJMoa2212948) · [FDA, 2023/2024](https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval).
 
+- Current practice (not the book): In the European Union, lecanemab (authorised April 2025) and donanemab (authorised September 2025) are approved only for mild cognitive impairment or mild dementia due to Alzheimer disease with confirmed amyloid in people who carry no copy or one copy of apolipoprotein E ε4 (APOE ε4); people with two copies are excluded because their risk of amyloid-related imaging abnormalities (ARIA) is highest. Both are given through controlled-access programmes with magnetic resonance imaging (MRI) monitoring: for lecanemab before starting and before the 5th, 7th and 14th doses, and for donanemab within 6 months before starting and before the 2nd, 3rd, 4th and 7th doses (European Medicines Agency, 2025).
+
 ### Dementia Prevention and Treatment Narrative Review (Reuben et al., JAMA Intern Med 2024) — not from Hazzard
 
 *Not from Hazzard — Source: Reuben DB, Kremen S, Maust DT. Dementia Prevention and Treatment: A Narrative Review. JAMA Intern Med. 2024; doi:10.1001/jamainternmed.2023.8522 (pp. E1–E7, Tables 1–4).*
@@ -333,6 +337,7 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 - Current practice (not the book): The 2024 Lancet Commission estimates about 45% of worldwide dementia is potentially attributable to 14 modifiable risk factors (2020: 12, about 40%), adding midlife high LDL cholesterol (7%) and late-life uncorrected vision impairment (2%); a population, not individual, estimate. *Asked June 2026, June 2025.*
 
 - SPRINT-MIND: systolic goal **120 mm Hg** versus **140 mm Hg** gave a **19%** reduction in incident MCI (<a href="?chapter=59#p915">p915</a>).
+- Current practice (not the book): US POINTER (2,111 adults aged 60 to 79, 2 years): a structured multidomain lifestyle programme raised a global cognition score by 0.243 versus 0.213 standard deviations per year with a self-guided programme; clinical significance and effect on dementia are unproven (US POINTER, JAMA 2025).
 
 **MCI and clinical presentation**
 
@@ -357,6 +362,7 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 - CSF in AD: amyloid deposition generally shows as **lower Aβ42** (or a lower Aβ42 to Aβ40 ratio), while AD-related **phosphorylated tau rises** (AA Revised Criteria 2024). *Asked June 2022.*
 
 - Current practice (not the book): The 2024 Alzheimer’s Association criteria include accurate plasma p-tau217 among Core 1 biomarkers; in May 2025 the FDA cleared the Lumipulse plasma pTau217/β-amyloid 1-42 ratio test for symptomatic adults aged ≥50 in specialized settings, not for screening or stand-alone diagnosis. *Asked June 2026.*
+- Current practice (not the book): In specialist memory care for people with cognitive impairment, the 2025 Alzheimer's Association guideline accepts a blood test with at least 90% sensitivity and 75% specificity for triage (a negative result rules out Alzheimer pathology; positives need amyloid positron emission tomography [PET] or cerebrospinal fluid confirmation) and one with at least 90% sensitivity and 90% specificity as a substitute for PET or cerebrospinal fluid (Alzheimer's Association blood-biomarker guideline, 2025).
 
 **Treatment**
 
@@ -381,6 +387,7 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 - Lecanemab: **27%** less CDR-SB worsening than placebo at 18 months (van Dyck et al., <a href="https://doi.org/10.1056/NEJMoa2212948">Table 2</a>).
 
 - Current practice (not the book): Aducanumab’s US approval was withdrawn in November 2024; lecanemab (traditional FDA approval July 2023; ARIA-E 12.6%, ARIA-H 17.3%) and donanemab (July 2024) are for amyloid-confirmed MCI or mild AD dementia, requiring APOE ε4 testing/counseling and scheduled MRI monitoring for ARIA. *Asked June 2025.*
+- Current practice (not the book): In the European Union, lecanemab (authorised April 2025) and donanemab (authorised September 2025) are limited to amyloid-confirmed mild cognitive impairment or mild Alzheimer dementia in people with no copy or one copy of apolipoprotein E ε4 (APOE ε4); two-copy carriers are excluded because of the highest risk of amyloid-related imaging abnormalities (ARIA) (European Medicines Agency, 2025).
 
 **Prognosis and advanced dementia**
 

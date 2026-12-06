@@ -183,6 +183,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 - A prior recent fracture is a **robust predictor** of another fracture, and the added risk is similar in men and women (<a href="?chapter=51#p769">p769</a>). *Asked June 2022.*
 
 - **FRAX** leaves out falls, so it can underestimate risk in frequent fallers; the **Garvan** tool counts previous falls and gives risk at 5 and 10 years (<a href="?chapter=51#p770">p770</a>).
+- Current practice (not the book): FRAXplus (beta add-on to FRAX, 2023) adjusts the FRAX probability for **0, 1, 2 or 3 or more falls in the previous year** (standard FRAX assumes average falls exposure), and also for recency of a prior fracture, higher glucocorticoid doses, duration of type 2 diabetes and trabecular bone score (International Osteoporosis Foundation, 2023).
 
 - **Hyperthyroidism** is a secondary cause of osteoporosis: excess thyroid hormone accelerates bone remodeling, and its work-up is TSH and thyroxine (<a href="?chapter=51#p769">p769</a>). *Asked June 2025.*
 
@@ -237,6 +238,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 **Long-term therapy: holidays and harms**
 
 - A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
+- Current practice (not the book): the Bone Health and Osteoporosis Foundation (BHOF) times the bisphosphonate holiday by route: consider it after **5 years of oral** or **3 years of intravenous** treatment when risk is modest (T-score above −2.5, no recent fracture); if risk stays high (T-score −2.5 or lower and/or a recent fracture), consider continuing a bisphosphonate (or switching to another drug) up to **10 years oral** or **6 years of yearly intravenous zoledronic acid** (BHOF Clinician’s Guide, 2022).
 
 - Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>). *Asked June 2026.*
 

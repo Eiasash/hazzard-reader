@@ -36,9 +36,13 @@ Braden scale scores **six** risk domains (<a href="?chapter=46#p683">p683</a>).
 
 Reassess pressure-injury risk every shift in acute care. In home health, reassess weekly for **4 weeks**, then every other week depending on the patient’s condition and visit frequency. In nursing homes, reassess weekly for **4 weeks**, then quarterly and whenever the resident’s condition changes (<a href="?chapter=46#p683">p683</a>).
 
+- Current practice (not the book): Risk assessment is now two steps: a quick screen as soon as possible after admission (at minimum mobility or activity, medical devices and existing pressure injuries), then a full structured risk assessment with a complete skin assessment for anyone likely at risk, repeated periodically and whenever the condition worsens. Do not plan prevention from a risk-scale total score alone; use the subscales, and a mobility or activity deficit overrides a 'not at risk' cut-off score. (International Pressure Injury Guideline, fourth edition, 2026).
+
 The general bed-turning interval is **every 2 to 3 hours** depending on the patient and support surface (<a href="?chapter=46#p683">p683</a>). In a randomized controlled trial of **942** nursing home residents at moderate or high risk on high-density foam mattresses, pressure injury incidence did not differ significantly across turning schedules: **2.5%** with turning every **2 hours**, **0.6%** with turning every **3 hours**, and **3.1%** with turning every **4 hours** (<a href="?chapter=46#p683">p683</a>–<a href="?chapter=46#p684">684</a>).
 
 In bed, position patients at a **30-degree** side-lying angle; in chairs, reposition at-risk patients **every hour**, encourage those who are able to shift weight **every 15 minutes**, and maintain **90-degree** hip flexion with foot support (<a href="?chapter=46#p684">p684</a>).
+
+- Current practice (not the book): No fixed chair repositioning interval is set; reposition people seated out of bed frequently, and teach those who can to shift their weight as often as possible. Limit time sitting out of bed as much as possible for people with or at risk of pressure injuries; initially, after surgery, on admission to rehabilitation, on first sitting after prolonged illness, or in older adults who cannot reposition, allow at most 2 hours per session and reassess before increasing. Use a pressure-redistributing seat cushion (strong recommendation), never a ring or donut cushion, and where the chair can tilt, tilt the seat at least 30°. (International Pressure Injury Guideline, fourth edition, 2026).
 
 Most institutions use a **4-inch** viscoelastic foam mattress. High-risk operating-room factors include surgery lasting **more than 3 hours**, an American Society of Anesthesiologists (ASA) score of **3 or higher**, or prone positioning (<a href="?chapter=46#p684">p684</a>).
 
@@ -74,6 +78,8 @@ Early work suggests high-resolution ultrasound may detect tissue damage before c
 
 **Prevent heel and sacral injury after stroke or sepsis.** Support the calf so the heel floats, and confirm that it stays clear of the mattress. A pillow can work for prevention if it stays in place. For an established heel wound the chapter favors a heel-offloading device because pillows collapse or move. Heel, ankle, and elbow protectors reduce friction but do nothing to reduce or relieve pressure. In bed, a 30-degree side tilt unloads the sacrum. Keep head elevation as low as the patient's condition allows to reduce sliding and shear. In the chair, address posture and foot support, help dependent patients change position hourly and encourage those who can to shift weight every 15 minutes (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p685">685</a>, <a href="?chapter=46#p690">690</a>).
 
+- Current practice (not the book): For people at risk, a heel offloading device suited to the person's mobility and activity is now suggested first; standard pillows or cushions high enough to keep the heels off the surface are the fallback when a device is unavailable or unsuitable. A multilayer soft silicone foam dressing can be added to heel elevation and repositioning where resources permit. (International Pressure Injury Guideline, fourth edition, 2025).
+
 **Which surface helps?** A foam or similar reactive surface redistributes weight by allowing the body to sink in and by supporting its contours. An active alternating-air surface cycles support between air cells, useful at high risk when frequent movement is difficult. A support surface complements assisted turning. The usual interval in bed is two to three hours, adjusted to mobility, clinical condition and surface. In 942 moderate- or high-risk nursing-home residents on high-density foam, injury rates were similar across two-, three- and four-hour schedules. That result cannot prescribe a single interval for a patient in septic shock. For an established stage 3 wound, consider a specialty surface and keep weight off the wound. A retrospective comparison found faster area reduction on air-fluidized beds than on the two comparison surfaces. (<a href="?chapter=46#p683">pp. 683</a>–<a href="?chapter=46#p684">684</a>, <a href="?chapter=46#p689">689</a>–<a href="?chapter=46#p692">692</a>, <a href="?chapter=46#p698">698</a>).
 
 **Reactive support surfaces** such as mattress overlays or **active surfaces** such as low-air-loss therapy are used for patients with **stage 1 or 2** pressure injuries who cannot be positioned off the wound, whereas healing **full-thickness** injury is aided by **air-fluidized therapy beds** or **low-air-loss beds** (<a href="?chapter=46#p692">p692</a>).
@@ -85,6 +91,8 @@ Early work suggests high-resolution ultrasound may detect tissue damage before c
 **Blanchable erythema** pales with gentle pressure and the color returns on release. The chapter describes a flat patch **larger than 1 cm** (<a href="?chapter=46#p686">p686</a>). Size alone does not determine blanchability.
 
 In one thermography study of nursing home residents, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within **7 days**. Handheld surface electrical capacitance devices measure subepidermal water content and return readings within **3 to 8 seconds** (<a href="?chapter=46#p686">p686</a>).
+
+- Current practice (not the book): Where available and feasible, the international guideline suggests a device that measures focal (subepidermal) edema as an add-on to looking at and feeling the skin in people at risk (conditional, very low certainty), and advises checking skin temperature by touch or, where available, long-wave infrared thermography. In medium and dark skin tones these may help find early damage that redness alone can hide. (International Pressure Injury Guideline, fourth edition, 2026).
 
 **Pitfall.** **Pressure injury staging.** The chapter uses the 2016 NPIAP (National Pressure Injury Advisory Panel) revision (<a href="?chapter=46#p686">p686</a>).
 
@@ -152,9 +160,13 @@ Malnutrition and weight loss are associated with a **fourfold** higher risk of d
 
 Nutritional healing targets are **30 to 35 kcal/kg** of energy and **1.3 to 1.5 g/kg** of protein daily. High-energy, high-protein supplements—especially those containing arginine, zinc, antioxidants, and micronutrients—are beneficial when provided for **more than 4 weeks** (<a href="?chapter=46#p692">p692</a>).
 
+- Current practice (not the book): For healing, the international guideline now uses general dietary targets rather than 30–35 kcal/kg and 1.3–1.5 g/kg: protein 1.2–1.5 g/kg/day in older adults (1.2–2.0 g/kg/day in critical illness), and, when energy needs cannot be measured by indirect calorimetry, an estimate of about 25–30 kcal/kg/day. For a 60-kg patient that is about 72–90 g of protein and 1,500–1,800 kcal a day. (International Pressure Injury Guideline, fourth edition, 2026).
+
 Megestrol acetate (Megace) has never been shown to be effective as an appetite stimulant in older patients or nursing home residents and carries steroidal side effects (<a href="?chapter=46#p692">p692</a>).
 
 **Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition. Tube feeding therefore carries respiratory and gastrointestinal complications—including both diarrhea and constipation—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p. 692</a>). [ESPEN (European Society for Clinical Nutrition) guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
+
+- Current practice (not the book): The international guideline now recommends against tube feeding for the specific purpose of preventing pressure injuries (strong recommendation, very low certainty of evidence) and asks for every reasonable effort to maintain oral nutrition; for healing it suggests oral supplements with energy, protein and micronutrients, or with protein, arginine, zinc and micronutrients. (International Pressure Injury Guideline, fourth edition, 2026).
 
 In one retrospective multisite comparison study, existing pressure injuries healed fastest on air-fluidized therapy beds at a mean rate of **5.2 cm² per week**, compared with **1.8 cm² per week** on low-air-loss therapy and **1.5 cm² per week** on pressure-reduction support surfaces (<a href="?chapter=46#p692">p692</a>).
 
@@ -174,6 +186,8 @@ For severe procedural wound pain, options include opioids or nonsteroidal anti-i
 
 Topical opioids using **hydrogels** as a transport medium—specifically **low-dose topical morphine (diamorphine) gel**—have also controlled pressure-injury pain in several small, randomized, placebo-controlled studies (<a href="?chapter=46#p697">p697</a>–<a href="?chapter=46#p698">698</a>). For wound healing, **electrical stimulation** is strongly recommended in many guidelines, with **A-level evidence** from randomized clinical trials to treat **stage 2 through 4** pressure injuries (<a href="?chapter=46#p697">p697</a>).
 
+- Current practice (not the book): Electrical stimulation is now a conditional suggestion (moderate certainty of evidence), not a strong recommendation: use it as an add-on to standard wound care for stage 2 to 4 and unstageable pressure injuries. Negative pressure wound therapy is also suggested to promote healing of stage 3 and 4 injuries (conditional, very low certainty). (International Pressure Injury Guideline, fourth edition, 2026).
+
 When a patient is dying, the aim may be freedom from distress even if closure is unattainable. Topical metronidazole on the bed can reduce offensive odor. An absorbent dressing permits fewer changes, and analgesia 30–40 minutes before repositioning can ease movement. Adjust turns to the patient's tolerance. Consider debridement when it relieves a symptom or drains pus, taking account of the burden and the patient's wishes (<a href="?chapter=46#p696">pp. 696</a>–<a href="?chapter=46#p698">698</a>).
 
 Reconsider the treatment plan if no healing signs in **2 weeks** (<a href="?chapter=46#p689">p689</a>).
@@ -191,6 +205,7 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 **Risk and prevention**
 
 - The **Norton scale** rates physical condition, mental condition, activity, mobility and incontinence; lower scores indicate greater vulnerability (Norton scale, AHRQ Tool 3E). *Asked 2020.*
+- Current practice (not the book): Risk assessment is now two steps: a quick screen as soon as possible after admission (at minimum mobility or activity, medical devices and existing pressure injuries), then a full structured risk assessment with a complete skin assessment for anyone likely at risk, repeated periodically and whenever the condition worsens. Do not plan prevention from a risk-scale total score alone; use the subscales, and a mobility or activity deficit overrides a 'not at risk' cut-off score. (International Pressure Injury Guideline, fourth edition, 2026).
 
 - Healed scar tissue retains only **40%** of the tensile strength of native tissue, leaving previous full-thickness injury sites at higher risk for future pressure injuries (<a href="?chapter=46#p682">p682</a>).
 
@@ -201,8 +216,10 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 - Current practice (not the book): Individualize turn angle and surface; a 30° tilt may need 40° with a higher BMI. Keep head of bed ≤30° when the clinical situation permits; use small weight shifts if full turns are unsafe (International Pressure Injury Guideline, fourth edition).
 
 - In chairs, reposition at-risk individuals **every hour**, and encourage those who are able to shift weight **every 15 minutes** (<a href="?chapter=46#p684">p684</a>).
+- Current practice (not the book): No fixed chair repositioning interval is set; reposition people seated out of bed frequently, and teach those who can to shift their weight as often as possible. Limit time sitting out of bed as much as possible for people with or at risk of pressure injuries; initially, after surgery, on admission to rehabilitation, on first sitting after prolonged illness, or in older adults who cannot reposition, allow at most 2 hours per session and reassess before increasing. Use a pressure-redistributing seat cushion (strong recommendation), never a ring or donut cushion, and where the chair can tilt, tilt the seat at least 30°. (International Pressure Injury Guideline, fourth edition, 2026).
 
 - Protect the heels by supporting the calf so the **heel floats** clear of the mattress; a pillow can work for prevention if it stays in place (<a href="?chapter=46#p684">p684</a>). *Asked September 2024.*
+- Current practice (not the book): For people at risk, a heel offloading device suited to the person's mobility and activity is now suggested first; standard pillows or cushions high enough to keep the heels off the surface are the fallback when a device is unavailable or unsuitable. A multilayer soft silicone foam dressing can be added to heel elevation and repositioning where resources permit. (International Pressure Injury Guideline, fourth edition, 2025).
 
 - At high risk, when frequent movement is difficult, an **active alternating-air surface** that cycles support between air cells is useful; a support surface complements assisted turning (<a href="?chapter=46#p684">p684</a>). *Asked June 2022.*
 
@@ -251,9 +268,11 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 **Nutrition, surfaces and healing**
 
 - Daily nutritional targets for healing are **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein (<a href="?chapter=46#p692">p692</a>). *Asked May 2024.*
+- Current practice (not the book): For healing, the international guideline now uses general dietary targets rather than 30–35 kcal/kg and 1.3–1.5 g/kg: protein 1.2–1.5 g/kg/day in older adults (1.2–2.0 g/kg/day in critical illness), and, when energy needs cannot be measured by indirect calorimetry, an estimate of about 25–30 kcal/kg/day. For a 60-kg patient that is about 72–90 g of protein and 1,500–1,800 kcal a day. (International Pressure Injury Guideline, fourth edition, 2026).
 
 - High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
 - In people with pressure injuries, tube feeding carries complications: **tube dislodgement, aspiration pneumonia, continued weight loss and death**; tube formulas can also cause **diarrhea**, which adds to wound contamination (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
+- Current practice (not the book): The international guideline now recommends against tube feeding for the specific purpose of preventing pressure injuries (strong recommendation, very low certainty of evidence) and asks for every reasonable effort to maintain oral nutrition; for healing it suggests oral supplements with energy, protein and micronutrients, or with protein, arginine, zinc and micronutrients. (International Pressure Injury Guideline, fourth edition, 2026).
 
 - Healing of a **full-thickness** pressure injury is aided by an **air-fluidized therapy bed or low-air-loss bed** (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
 
