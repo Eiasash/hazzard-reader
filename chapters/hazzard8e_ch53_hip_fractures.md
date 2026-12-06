@@ -244,7 +244,7 @@ Sieber FE, Neufeld KJ, Gottschalk A, et al. Effect of depth of sedation in older
 
 Smith T, Pelpola K, Ball M, Ong A, Myint PK. Pre-operative indicators for mortality following hip fracture surgery: a systematic review and meta-analysis. *Age Ageing*. 2014;43:464–471.
 
-## Exam article companion — operative timing and implant choice
+## Exam article companion — operative timing and implant choice — not from Hazzard
 
 <a id="ch53-article-timing"></a>
 

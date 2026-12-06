@@ -200,7 +200,7 @@ LTSS and home-based medical care are a varied collection of services and models 
 
 - Zimbroff RM, Ritchie CS, Leff B, Sheehan OC. Home-based primary and palliative care in the medicaid program: systematic review of the literature. J Am Geriatr Soc. 2021;69(1):245–254.
 
-## Israeli context — סיווג, מסגרת ומימון
+## Israeli context — סיווג, מסגרת ומימון — not from Hazzard
 
 השאלות המשויכות לפרק עוסקות במערכת הישראלית. המקורות המקומיים מופיעים להלן. הפרק האמריקאי מתאר שירותים בקהילה ובבית בעמ׳ 237–246.
 

@@ -208,7 +208,7 @@ As noted above, decision making with older adults is challenging in many ways. F
 
 - Zikmund-Fisher BJ, Couper MP, Singer E, et al. Deficits and variations in patients’ experience with making 9 common medical decisions: the DECISIONS survey. Med Decis Making. 2010;30(suppl 5):S85–S95.
 
-## Israeli law examined alongside this chapter
+## Israeli law examined alongside this chapter — not from Hazzard
 
 הפסקאות הבאות מבוססות על הדין הישראלי ועל מכתבי משרד הבריאות. מספרי הסעיפים והעמודים להלן שייכים למסמכים הישראליים. ההסבר בספר על POLST מתאר הוראה רפואית במערכת האמריקאית.
 

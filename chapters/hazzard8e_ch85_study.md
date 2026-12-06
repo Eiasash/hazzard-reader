@@ -148,7 +148,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Drugs that may increase the risk of severe GERD — book image
 <a id="p1316"></a>
 
-![Table 85-2, p1316](hazzard8e_ch85_table85-2_p1316.webp)
+![Table 85-2, p1316](hazzard8e_ch85_table-85-2_p1316.webp)
 
 [May 2024 Q73](?chapter=bank&q=mcq-b9c4a66523aee26652ec01e3)
 

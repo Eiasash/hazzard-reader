@@ -57,7 +57,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-figure73-1"><summary>Related book source: Figure 73-1 — wall thickness (p1119)</summary>
 
-![Figure 73-1: ventricular wall thickness versus age](hazzard8e_ch73_fig73_1_p1119.webp)
+![Figure 73-1: ventricular wall thickness versus age](hazzard8e_ch73_figure-73-1_p1119.webp)
 
 </details>
 
@@ -72,7 +72,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-figure73-2"><summary>Related book source: Figure 73-2 — valve circumferences (p1120)</summary>
 
-![Figure 73-2: normal indexed mean cardiac valve circumferences versus age](hazzard8e_ch73_fig73_2_p1120.webp)
+![Figure 73-2: normal indexed mean cardiac valve circumferences versus age](hazzard8e_ch73_figure-73-2_p1120.webp)
 
 </details>
 
@@ -92,7 +92,7 @@ Checked against the book.
 
 <details data-claim="ch73-study-figure73-3"><summary>Related book source: Figure 73-3 — complete younger and older heart comparison (p1121)</summary>
 
-![Figure 73-3: both panels comparing cardiac chambers with age](hazzard8e_ch73_fig73_3_p1121.webp)
+![Figure 73-3: both panels comparing cardiac chambers with age](hazzard8e_ch73_figure-73-3_p1121.webp)
 
 </details>
 

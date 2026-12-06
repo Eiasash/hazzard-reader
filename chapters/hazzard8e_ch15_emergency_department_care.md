@@ -240,10 +240,10 @@ Sustainable and measurable geriatric emergency medicine advancement requires a v
 
 - Stevens M, Hastings SN, Markland AD, et al. Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED). J Am Geratr Soc. 2017;65(7):1609–1614.
 
-## Israeli context — מיון ואשפוז בישראל
+## Israeli context — מיון ואשפוז בישראל — not from Hazzard
 
 <span id="ch15-il-yearbook" data-reader-metadata="exam"></span><span data-practice-ids="mcq-c67df43fb4f95364375f911d" data-reader-metadata="exam"></span>**שיעורי ביקורים לפי גיל.** בשנת 2022 נרשמו בכל אלף תושבים 419.0 ביקורים במיון בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. לכן שיעור הביקורים של בני 85 ומעלה היה גבוה פי 2.5 בקירוב מזה של בני 65–74. לוח 2.21 סופר ביקורים, כולל ביקורים חוזרים, ומוציא ביקורים עקב לידה. הנתונים מבוססים על דיווח של 29 בתי חולים לאשפוז כללי. [מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2024, עמ׳ 135 ולוח 2.21 בעמ׳ 164](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137).
 
-## Israeli context — טיפול בזקן עם חשד להתעמרות
+## Israeli context — טיפול בזקן עם חשד להתעמרות — not from Hazzard
 
 <span id="ch15-il-protection" data-reader-metadata="exam"></span>**בדיקה, דיווח והגנה.** בחשד להתעמרות מזמינים מיד רופא ועובד סוציאלי, בודקים את הנפגע ומתעדים את השיחות. כשיש יסוד סביר לחשוד שאחראי לחסר ישע עבר בו עבירה, מדווחים מיד לפקיד סעד או למשטרה. כאשר יש חשד שהזקן נפגע והוא זקוק לאשפוז עקב הפגיעה, סעיף 9 קובע אשפוז של 24 שעות לפחות או נקיטת אמצעים מיידיים אחרים להגנתו, בנוסף לדיווח. לפי סעיף 10 השחרור נעשה בעצה אחת עם פקיד הסעד והצוות המטפל. [משרד הבריאות, חוזר מנכ״ל 22/03, סעיפים 1.2, 8–10, עמ׳ 2 ו־6](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=6).
