@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v452",
+      "date": "2026-12-06",
+      "changes": [
+        "Practice > Missed questions with nothing missed now says that questions you answer wrong collect there (it no longer mentions Unsure, which this list does not collect)"
+      ]
+    },
+    {
       "version": "v451",
       "date": "2026-12-06",
       "changes": [
