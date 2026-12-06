@@ -34,6 +34,12 @@ High blood pressure has the greatest impact on global attributable mortality of 
 
 4. The diagnosis of hypertension should be based on the average of a minimum of nine blood pressure readings that have been obtained on three separate office visits or derived from 24-hour ambulatory or home blood pressure monitoring results.
 
+## EPIDEMIOLOGY
+
+Although high blood pressure should not be construed to be a normal aspect of aging, there is clearly an age-associated increase in blood pressure and in the prevalence of hypertension. Data from the National Health and Nutrition epidemiologic survey from 2015 to 2018 documented that hypertension is a very prevalent condition among older Americans (Figure 79-1). Based on this study’s updated definition of hypertension (discussed herein)—a self-report <a id="p1220"></a>**[p. 1220]** of BP result in excess of 130 mm Hg systolic and/or 80 mm Hg diastolic or those receiving an antihypertensive medication—the overall prevalence for hypertension among those aged 65 or older exceeds 65%. For women aged 75 and older, the prevalence is 85% and for men it is 84%. Of note, there is an age–gender interaction in hypertension prevalence across age. At younger ages, prevalence rates are higher among men, while above the age of menopause, the prevalence in women surpasses that of men.
+
+#### Key Clinical Points (continued)
+
 5. Older hypertensive individuals commonly have physiologic characteristics that respond effectively to lifestyle modifications.
 
 6. The focus of therapy should be on lowering the SBP to the patient’s benefit-based target goal. Applying benefit-based therapy to the majority of adults age 65 or older who are at high cardiovascular disease or cognitive impairment risk favors a SBP goal of less than 130 mm Hg, and for some a goal of 120 mm Hg may be considered.
@@ -41,10 +47,6 @@ High blood pressure has the greatest impact on global attributable mortality of 
 7. Thiazide-type diuretic drugs—notably chlorthalidone—are preferred as the initial drug class in most patients. Combination therapy with low doses of one or more agents should be considered if needed to achieve the target SBP level.
 
 8. Current blood pressure control rates are inadequate. Systems approaches that incorporate geriatric approaches to team care combined with quality improvement strategies need to be adopted to improve treatment outcomes.
-
-## EPIDEMIOLOGY
-
-Although high blood pressure should not be construed to be a normal aspect of aging, there is clearly an age-associated increase in blood pressure and in the prevalence of hypertension. Data from the National Health and Nutrition epidemiologic survey from 2015 to 2018 documented that hypertension is a very prevalent condition among older Americans (Figure 79-1). Based on this study’s updated definition of hypertension (discussed herein)—a self-report <a id="p1220"></a>**[p. 1220]** of BP result in excess of 130 mm Hg systolic and/or 80 mm Hg diastolic or those receiving an antihypertensive medication—the overall prevalence for hypertension among those aged 65 or older exceeds 65%. For women aged 75 and older, the prevalence is 85% and for men it is 84%. Of note, there is an age–gender interaction in hypertension prevalence across age. At younger ages, prevalence rates are higher among men, while above the age of menopause, the prevalence in women surpasses that of men.
 
 Another perspective on epidemiology is to examine the lifetime risk of developing hypertension as has been done in participants in the Framingham Heart Study. This study identified that among men and women participants who had normal blood pressure readings at age 55, nearly 90% developed hypertension over the ensuing 20 to 25 years of follow-up.
 

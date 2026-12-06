@@ -57,7 +57,7 @@ While models of value-based care are variable and there are no one-size-fits-all
 
 ![Table 19-1](hazzard8e_ch19_table-19-1_p264.webp)
 
-*TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES*
+*TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES* *[sic — the book prints item 1 (no percutaneous feeding tubes in advanced dementia; offer oral assisted feeding) again as item 2.]*
 
 
 First, they tend to feature some type of financial risk sharing between the payer (eg, a health plan) and the provider (eg, a hospital). Second, there is almost always effort devoted to quality measurement. Third, there is often increased care coordination than might be traditionally included in a fee-for-service model. Fourth, many models also embrace concepts of population health management.

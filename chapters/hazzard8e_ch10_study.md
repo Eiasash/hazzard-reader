@@ -20,7 +20,7 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - Cognitive test scores can prompt further assessment, but no single cutoff determines capacity (p153).
 - For cognitive testing, the chapter recommends tools that look at cortical and frontal lobe function, such as the **St Louis University Mental Status (SLUMS)** or the **MoCA** (p153).
 - Consider pain, distress, coercion, trust, culture and the quality of communication; these may change a person's ability to participate (p153–154).
-- Document the specific decision and demonstrated abilities or deficits; in many cases, a thoughtful interview is sufficient without a formal cognitive score (p154).
+- Document the specific decision and demonstrated abilities or deficits; in most cases, a thoughtful interview is sufficient without a formal cognitive score (p154).
 
 **Support & surrogate decisions**
 - Medical treatment, finances, self-care, wills and appointing a proxy involve different tasks and requirements (p154–155).
@@ -31,7 +31,7 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - During potentially reversible incapacity, use an interim surrogate arrangement while clarifying recovery and prior wishes (p155).
 - During transient or uncertain incapacity, follow prior wishes; if unknown, treatment should fall on the side of **aggressive protection of life or continued function** until the person can state wishes or the impairment's permanence and extent become clear (p155).
 - Continue involving the person even when they cannot give full informed consent; seek assent and attend to expressed wishes (p155).
-- Surrogates use the person's known preferences through substituted judgment; when these cannot be established, use a best-interest approach (pp153, 155).
+- Surrogates use the person's known preferences through substituted judgment; when these cannot be established, use a best-interest approach (pp153, 155; Chapter 72, pp1102–1103).
 - Consent to **research** needs even greater decisional capacity than accepting or declining an established medical treatment, because the risks and benefits of a study are more abstract (p155).
 
 ### Four questions for one real decision
@@ -181,7 +181,7 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 
 **14. How do substituted judgment and best interests differ?**
 
-<details><summary>Answer</summary>Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155).</details>
+<details><summary>Answer</summary>Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155; Chapter 72, pp1102–1103).</details>
 
 **15. How can an individual participate even if unable to give full consent?**
 

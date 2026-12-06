@@ -132,7 +132,7 @@ The chapter closes with a distinction relevant to every preceding section. The o
 - Reduced risk of parkinsonism with an atypical antipsychotic does not remove its metabolic, cerebrovascular, fall or mortality risks (p1027–1028).
 - A treatment agreement or formal contract does not answer the question of immediate suicide risk or replace an emergency assessment (p1030–1031, p1040).
 - Distinguish an urge to move at rest from movements during sleep and from dream enactment (p1035–1036).
-- A medicine appropriate for alcohol withdrawal can worsen chronic insomnia, falls and dependence when continued without a separate indication (p1036–1038).
+- A medicine appropriate for alcohol withdrawal can lead to tolerance, falls and dependence when continued without a separate indication (p1036–1038).
 - A lifelong pattern of coping and a first episode of disinhibition in later life require different diagnostic histories (p1039–1040).
 - Anxiety in an older person may be secondary to medication, illness, intoxication or withdrawal (p1032).
 - The maximal effect of a scheduled anxiolytic is distinct from rapid relief of distress (p1034).

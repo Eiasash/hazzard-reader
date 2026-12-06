@@ -189,7 +189,7 @@ Book images cited by past exams. Tap an image to zoom.
 ### Prescribing cascades — book image
 <a id="p305"></a>
 
-![Table 22-2, p305](hazzard8e_ch22_table22-2_p305.webp)
+![Table 22-2, p305](hazzard8e_ch22_table-22-2_p305.webp)
 
 [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d)
 
@@ -209,3 +209,25 @@ Past-exam questions linked to this chapter (3):
 <p><strong>למי מתאימה הערכה גריאטרית?</strong> משרד הבריאות מונה בין המועמדים מי שנוטלים שש תרופות לפחות בקביעות, וכן מי שסובלים מנפילות חוזרות או מירידה חדשה בתפקוד ללא הסבר. הצוות בוחן את מכלול התרופות והתוספים ואת הקשר האפשרי לתסמינים. את המלצותיו, ובהן התחלה או הפסקה של תרופה לפי הצורך, הוא מעביר גם לרופא המשפחה. הייעוץ וההערכה כלולים בסל הבריאות באחריות קופת החולים, ורופא המשפחה יכול להפנות אליהם. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, בפרק ״הערכה גריאטרית מקיפה״ ובפסקה על מימון השירות</a>.</p>
 <p><strong>איך מבררים עלות וזכאות?</strong> במאגר התרופות של משרד הבריאות ניתן לברר אם התכשיר רשום, אם הוא כלול בסל, מה מחירו ואילו חלופות קיימות. באתר ״כל הבריאות״ אפשר לבדוק את ההשתתפות העצמית לפי הקופה ואת תנאי ההנחה או הפטור. משרד הבריאות מונה בין קבוצות הזכאות להנחה אזרחים ותיקים מגיל 72 ומקבלי קצבת זקנה עם השלמת הכנסה. <a href="https://me.health.gov.il/older-adult/services-rights/living-with-a-condition/medicines/copayment/">משרד הבריאות, ״תרופות והשתתפות עצמית״, 16.11.2026, בסעיפים ״מאגר התרופות״, ״כל הבריאות״ ו״הנחות בקניית תרופות״</a>.</p>
 </div>
+
+## Test yourself
+
+<details class="study-self-check"><summary>Which pharmacokinetic step is largely unchanged with aging, and why do highly lipid-soluble benzodiazepines have a larger volume of distribution in older people?</summary>Drug <strong>absorption is largely unchanged</strong> with aging. Older people have <strong>less lean body mass and greater fat stores</strong>, so highly lipid-soluble drugs such as benzodiazepines have an <strong>increased volume of distribution</strong> (<a href="?chapter=22#p302">p302</a>).</details>
+
+<details class="study-self-check"><summary>Which three drugs does the chapter give as examples of increased pharmacodynamic sensitivity in older people?</summary>Older people may be more sensitive to <strong>benzodiazepines, opioids and warfarin</strong>, exclusive of any pharmacokinetic changes; older women may be even more sensitive than men to some drugs (<a href="?chapter=22#p303">p303</a>).</details>
+
+<details class="study-self-check"><summary>How does the risk of fall-related injury with short half-life benzodiazepines and Z-drugs compare with long half-life benzodiazepines?</summary>The risk with short half-life benzodiazepines and Z-drugs such as zolpidem <strong>may actually be similar</strong> to that of long half-life benzodiazepines, at odds with what pharmacology would predict (<a href="?chapter=22#p303">p303</a>).</details>
+
+<details class="study-self-check"><summary>What is a prescribing cascade, and what cascade follows a calcium channel blocker (CCB)?</summary>A cascade begins when a <strong>drug side effect is misinterpreted as a new medical condition</strong> and another drug is prescribed. A CCB can cause <strong>edema</strong>, which is then treated with a <strong>diuretic</strong>; in an Ontario cohort of more than 41,000 older adults, new CCB users had an increased risk of being dispensed a loop diuretic (<a href="?chapter=22#p304">p304–305</a>).</details>
+
+<details class="study-self-check"><summary>How much more likely were older adults who had received a typical antipsychotic or clozapine in the previous 90 days to start anti-Parkinson therapy, and what is the better approach?</summary>They were <strong>more than five times</strong> more likely to begin anti-Parkinson therapy, with a dose-response relationship. A better approach may be to <strong>discontinue or reduce the dose of the antipsychotic</strong>, or choose one with less potent antidopaminergic blockade at the lowest dose (<a href="?chapter=22#p305">p305</a>).</details>
+
+<details class="study-self-check"><summary>A patient with dementia on rivastigmine develops new urge incontinence; which prescribing cascade should you suspect?</summary>Cholinesterase inhibitors can <strong>precipitate urge urinary incontinence</strong> through autonomic effects, which may be misread as dementia progression and treated with an <strong>anticholinergic bladder drug</strong>; anticholinergics can cause urinary retention and postural hypotension and may <strong>counter the cognitive benefit</strong> (<a href="?chapter=22#p306">p306</a>).</details>
+
+<details class="study-self-check"><summary>In some studies, in what proportion of older adults are overprescribing of inappropriate drugs and underprescribing of beneficial drugs present together?</summary>Overprescribing and underprescribing are correlated, with both simultaneously present in <strong>more than 40%</strong> of older adults in some studies (<a href="?chapter=22#p307">p307</a>).</details>
+
+<details class="study-self-check"><summary>In which older patients should prescribers be cautious about harm from a systolic blood pressure target below 140 mm Hg?</summary>Those <strong>older than 80 years</strong>, with <strong>moderate to severe frailty</strong>, cognitive impairment or functional limitations, a history of <strong>orthostatic hypotension</strong> or labile blood pressure, syncope and falls; intensifying treatment in hospitalized older adults is particularly problematic (<a href="?chapter=22#p307">p307</a>).</details>
+
+<details class="study-self-check"><summary>In the small study of 23 nursing home residents with normal sinus rhythm, normal ejection fraction and no heart failure, what happened when digoxin was stopped?</summary>Digoxin was stopped in <strong>14</strong> residents; one had digoxin restarted after ejection fraction fell from <strong>60% to 50%</strong> while asymptomatic, and at <strong>2 months</strong> all those who stayed off digoxin remained clinically stable. Stopping digoxin in patients with impaired systolic function can be detrimental (<a href="?chapter=22#p313">p313</a>).</details>
+
+<details class="study-self-check"><summary>What is the difference between therapeutic inertia and therapeutic momentum?</summary><strong>Therapeutic inertia</strong> is continuing drugs without periodic review of net benefit; <strong>therapeutic momentum</strong> is adding more drugs for new but questionable indications, including unrecognized side effects, which may produce a prescribing cascade. Repeat comprehensive medication review at <strong>important health transitions</strong> (<a href="?chapter=22#p313">p313</a>).</details>

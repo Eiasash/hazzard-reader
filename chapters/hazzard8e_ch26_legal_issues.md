@@ -226,7 +226,7 @@ U.S. Department of Health and Human Services, Health Resources and Services Admi
 
 <a id="p370"></a>**[p. 370]**
 
-## Israeli context — הדין הישראלי בהחלטות רפואיות ובנהיגה
+## Israeli context — הדין הישראלי בהחלטות רפואיות ובנהיגה — not from Hazzard
 
 <span id="ch26-certificate" data-reader-metadata="exam"></span>**תעודת רופא לצורך מינוי אפוטרופוס.** בחולה עם בלבול ואורמיה בודקים את היכולת להבין את הצורך בצנתר, את החלופות ואת תוצאות ההחלטה. חוזר 10/2006 מונה חמישה מומחים הרשאים לערוך תעודה, ובהם מומחה ברפואה פנימית. רופא מומחה במחלה שגורמת לקושי עדיף כשאפשר. התעודה מביאה ממצאים בפני בית המשפט. לפני פנייה למינוי מבררים אם הקושי הפיך ואם ניתן מענה פחות מגביל. [חוזר 10/2006, סעיף 9.3.1, עמ׳ 4](https://www.gov.il/BlobFolder/policy/mr10-2006/he/files_circulars_mr_mr10_2006.pdf) · [חוק הכשרות המשפטית והאפוטרופסות, סעיף 33א](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
 

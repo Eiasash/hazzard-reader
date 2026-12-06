@@ -258,12 +258,12 @@ Teno JM, Gozalo PL, Mor V, et al. Site of death, place of care, and health care 
 
 Zimmermann C, Swami N, Krzyzanowska M, et al. Early palliative care for patients with advanced cancer: a cluster-randomised controlled trial. *Lancet*. 2014;383:1721–1730.
 
-## Israeli context — טיפול מקל והזנה בדמנציה
+## Israeli context — טיפול מקל והזנה בדמנציה — not from Hazzard
 
 <span id="ch67-il-feeding" data-reader-metadata="exam"></span>**האכלה בחולה עם דמנציה שהוגדר כנוטה למות.** כשהאכלה פומית מתאימה, המותב מעדיף האכלה מותאמת ואיטית תוך הערכה של קלינאית תקשורת ותזונאית. אם הצריכה אינה מספיקה, בוחנים תוספת נוזלים או דרך מתן אחרת לפי מצב החולה. למותב הנחיות נפרדות למצב של מחלה חריפה ולשלב הסופי. [המלצות מותב הוועדה הארצית, עמ׳ 5–6, החלטות א–י](https://www.gov.il/he/pages/peg-dementia).
 
 <span id="ch67-il-law" data-reader-metadata="exam"></span>**סבל ונוזלים בשלב הסופי.** קביעת שלב סופי דורשת כשל של כמה מערכות חיוניות ותוחלת חיים עד שבועיים גם עם טיפול. בתנאי סעיף 17 יש להמשיך נוזלים, אלא אם הרופא האחראי קבע שהם גורמים למטופל סבל או נזק. החוק מחייב לעשות ככל האפשר להקלה על כאב וסבל לפי רצון החולה, גם אם כרוך בכך סיכון סביר לחייו. [חוק החולה הנוטה למות, סעיפים 8, 16–17 ו־23](https://main.knesset.gov.il/apps/legislation/main/laws/2000296).
 
-## Related clinical guidance — idiopathic pulmonary fibrosis
+## Related clinical guidance — idiopathic pulmonary fibrosis — not from Hazzard
 
 <span id="ch67-ipf" data-reader-metadata="exam"></span>In idiopathic pulmonary fibrosis, assess breathlessness, cough, distress and caregiver needs from diagnosis. The usual clinical team can provide much of this care. Involve specialist palliative services when symptoms or other needs exceed the team’s capacity. [NICE QS79, quality statement 5, pp. 19–21](https://www.nice.org.uk/guidance/qs79/resources/idiopathic-pulmonary-fibrosis-in-adults-2098856506309).

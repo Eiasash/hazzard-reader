@@ -215,7 +215,7 @@ Yaffe MJ, Wolfson C, Lithwick M, Weiss D. Development and validation of a tool t
 
 <a id="p728"></a>**[p. 728]**
 
-## Israeli context · זיהוי, דיווח והגנה
+## Israeli context · זיהוי, דיווח והגנה — not from Hazzard
 
 <span id="ch48-il-interview" data-reader-metadata="exam"></span>**כשהמטופלת משתתקת בנוכחות המלווה.** פחד, אי־נוחות במחיצת המטפל וסירוב לדבר מצדיקים שיחה בפרטיות. הרופא בודק מיד, בשפת המטופלת וללא מלווים לפי שיקול דעתו. העובד הסוציאלי שומע את המעורבים ומתעד את הדברים. רושמים מה המטופלת אמרה ומה השתנה כשהמלווה יצא, בלי להסיק מזה לבדו מי פגע בה. [חוזר מנכ״ל 22/03, סעיפים 8.1–8.4 ונספח 1ב, עמ׳ 6 ו־8](https://www.gov.il/BlobFolder/policy/mk22-2003/he/files_circulars_mk_MK22_2003.pdf#page=8).
 
