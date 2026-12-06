@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v435",
+      "date": "2026-12-06",
+      "changes": [
+        "Practice questions: 423 older practice questions in 44 chapters rechecked against the book; every answer the book supports stays as it is, 254 explanations corrected to say only what the book says (outside guidelines, mechanisms and claims the book does not make removed, page references fixed)",
+        "Memory aids: 174 items that said more than the book or the Summary corrected to their source"
+      ]
+    },
+    {
       "version": "v434",
       "date": "2026-12-06",
       "changes": [
