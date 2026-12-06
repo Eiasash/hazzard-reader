@@ -22,7 +22,7 @@ Chapter 67 covers symptom relief, goals of care and advance planning on printed 
 
 Start with the patient. Someone who can point to a face or choose a number can still contribute a self-report. In severe dementia with a stage 4 pressure ulcer and new agitation, behavioral observation is particularly useful. PAINAD (Pain Assessment in Advanced Dementia) records breathing, negative vocalization, facial expression, body language and consolability. Observe the resident during movement or wound care and reassess after analgesia. Family observations help establish baseline behavior. A relative choosing a number cannot supply the patient's subjective rating. [PAINAD, p. 1048](?chapter=67#exam-p1048-mcq-795f2687afa4d5918ddb65de) · [self-report scales, p. 1059](?chapter=68#exam-p1059-mcq-795f2687afa4d5918ddb65de) · [original PAINAD instrument](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf).
 
-Agitation has several possible causes. Identify the specific behavior, look for painful or environmental triggers, and see what changes when those triggers are removed. A nursing-home trial used a stepwise analgesic regimen, starting most residents on acetaminophen and escalating when pain persisted. Behavioral symptoms decreased. An antipsychotic is a last resort for persistent behavior that puts someone at risk after underlying causes and non-drug approaches have been addressed (pp. 1047–1048).
+Agitation has several possible causes. Identify the specific behavior, look for painful or environmental triggers, and see what changes when those triggers are removed. A nursing-home trial used a stepwise analgesic regimen, starting most residents on acetaminophen and escalating when pain persisted. Behavioral symptoms decreased. An antipsychotic is a last resort for persistent behavior that puts someone at risk after underlying causes and non-drug approaches have been addressed (p1047–1048).
 
 ## Feeding and aspiration pneumonia in advanced dementia
 
@@ -34,7 +34,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Antibiotics and the goal of treatment.** A resident with advanced dementia and aspiration pneumonia may live longer after antibiotics, without improved comfort. The survival association was similar across administration routes. Intravenous treatment or hospital transfer carried the greatest discomfort. Ask whether comfort or possible life prolongation takes priority and whether treatment in place could serve that aim. Treat dyspnea, pain and fever regardless of the antibiotic decision. In contrast, treatment of suspected urinary infection in a cohort with advanced dementia did not prolong survival. [Infection outcomes, p. 1048](?chapter=67#exam-p1048-mcq-8b2cfa55422f88f802142d29).
 
-**Plan before the next infection.** Dementia involves prolonged disability and can carry a physical symptom burden comparable to that of advanced cancer. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low body mass index (BMI), advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (pp. 1047–1048, Table 67-1).
+**Plan before the next infection.** Dementia involves prolonged disability and can carry a physical symptom burden comparable to that of advanced cancer. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low body mass index (BMI), advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (p1047–1048, Table 67-1).
 
 ## Early palliative care alongside disease treatment
 
@@ -42,7 +42,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Metastatic lung cancer.** At diagnosis, patients can receive symptom treatment, attention to mood and help with decisions alongside cancer therapy. In the randomized metastatic non-small-cell lung cancer trial, early-care patients had better quality of life, less depression and median survival of 11.6 months versus 8.9 months with usual care. Hazzard rounds the early-care median to 12 months. Early concurrent palliative care can be delivered alongside chemotherapy and radiotherapy and was associated with longer median survival in that trial, though it cannot predict the benefit for one patient or establish that every cancer population lives longer. [Hazzard, p. 1047](?chapter=67#exam-p1047-mcq-4ec2512c26a7775166980a4b) · [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/).
 
-**Referral before a crisis.** In a broader advanced-cancer trial, several quality-of-life differences took four months to emerge. ENABLE III reported one-year survival of 63% with early involvement and 48% after a three-month delay. In pooled noncancer trials, palliative interventions reduced symptom burden, hospital admissions and emergency visits. The dementia trials showed less consistent intervention benefits despite substantial need (p. 1047).
+**Referral before a crisis.** In a broader advanced-cancer trial, several quality-of-life differences took four months to emerge. ENABLE III reported one-year survival of 63% with early involvement and 48% after a three-month delay. In pooled noncancer trials, palliative interventions reduced symptom burden, hospital admissions and emergency visits. The dementia trials showed less consistent intervention benefits despite substantial need (p1047).
 
 **Idiopathic pulmonary fibrosis.** Distinguish disease-modifying treatment of fibrosis from relief of distress. Antifibrotics can slow functional decline. Assess cough, breathlessness, planning and caregiver support from diagnosis and involve a specialist palliative team if needs exceed the usual team's resources. [NICE QS79, pp. 19–21](?chapter=67#ch67-ipf).
 
@@ -52,76 +52,76 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04) and [Enduring Power of Attorney & urgent surrogate decision-maker](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
-**Why trajectory matters.** A person who reached age 65 in the 2019 US life tables could on average expect nearly 20 more years (Figure 67-1). Years of disability and illness can precede death, and changes of setting late in life can fragment care. In hospice studies, patients enrolled for more than a month tended to experience better outcomes. Prognostic uncertainty should prompt earlier conversations; it need not delay routine relief of distress (pp. 1046–1048).
+**Why trajectory matters.** A person who reached age 65 in the 2019 US life tables could on average expect nearly 20 more years (Figure 67-1). Years of disability and illness can precede death, and changes of setting late in life can fragment care. In hospice studies, patients enrolled for more than a month tended to experience better outcomes. Prognostic uncertainty should prompt earlier conversations; it need not delay routine relief of distress (p1046–1048).
 
-**Frailty staging and treatment feasibility (Table 67-2).** Hazzard structures clinical management across three stages: (**1**) **latent or pre-frail** (**1 to 2** frailty criteria, not clinically apparent without stressors) is likely most responsive to prevention (minimize precipitants and immobility, use resistance exercise plus aerobic and balance training, prevent nutritional and vitamin D inadequacy, treat depression, and reduce polypharmacy); (**2**) **early or frail** (**3** criteria, presenting with weakness, slowed gait, or low activity) is likely most responsive to intervention (resistance and strengthening exercise plus stretching, Tai chi, and aerobic exercise, nutritional supplementation—which appears effective only when added to resistance exercise—and preoperative prehabilitation); and (**3**) **end-stage or severe frailty** (**4 to 5** criteria with low cholesterol and albumin levels) appears to represent an irreversible pre-death phase with high **6- to 12-month** mortality and a suggested poor response to treatment, for which palliative approaches should be considered (optimizing abilities needed for the patient's goals, modifying the home, and increasing caregiver support), since intensive rehabilitation may not benefit, and may even harm, the most frail. When in doubt, try a time-limited therapeutic trial and revisit goals if function does not improve (pp. 1048–1049, Table 67-2).
+**Frailty staging and treatment feasibility (Table 67-2).** Hazzard structures clinical management across three stages: (**1**) **latent or pre-frail** (**1 to 2** frailty criteria, not clinically apparent without stressors) is likely most responsive to prevention (minimize precipitants and immobility, use resistance exercise plus aerobic and balance training, prevent nutritional and vitamin D inadequacy, treat depression, and reduce polypharmacy); (**2**) **early or frail** (**3** criteria, presenting with weakness, slowed gait, or low activity) is likely most responsive to intervention (resistance and strengthening exercise plus stretching, Tai chi, and aerobic exercise, nutritional supplementation—which appears effective only when added to resistance exercise—and preoperative prehabilitation); and (**3**) **end-stage or severe frailty** (**4 to 5** criteria with low cholesterol and albumin levels) appears to represent an irreversible pre-death phase with high **6- to 12-month** mortality and a suggested poor response to treatment, for which palliative approaches should be considered (optimizing abilities needed for the patient's goals, modifying the home, and increasing caregiver support), since intensive rehabilitation may not benefit, and may even harm, the most frail. When in doubt, try a time-limited therapeutic trial and revisit goals if function does not improve (p1048–1049, Table 67-2).
 
-**Diversity and support.** Ask who gives the patient practical and emotional support, what name and pronouns they use, and whom they want involved in decisions. Families of choice can be critical to both care and bereavement. Help the patient document a preferred surrogate within the relevant legal framework. A trained interpreter can better protect the person's voice when family members might omit sensitive information (pp. 1049–1051, Table 67-3).
+**Diversity and support.** Ask who gives the patient practical and emotional support, what name and pronouns they use, and whom they want involved in decisions. Families of choice can be critical to both care and bereavement. Help the patient document a preferred surrogate within the relevant legal framework. A trained interpreter can better protect the person's voice when family members might omit sensitive information (p1049–1051, Table 67-3).
 
 ## Prognosis, advance planning and spiritual care
 
-**Estimate, communicate, then check interpretation.** Combine stage of disease, function, cognition and comorbidity. Clinicians often overestimate survival. Discuss a range or several plausible scenarios, after asking what the patient wants to know. Ask the patient or surrogate what they took from the discussion; their experience of previous recoveries can lead them to interpret the same facts differently. Compare time to benefit with life expectancy before recommending preventive treatment (pp. 1050–1052).
+**Estimate, communicate, then check interpretation.** Combine stage of disease, function, cognition and comorbidity. Clinicians often overestimate survival. Discuss a range or several plausible scenarios, after asking what the patient wants to know. Ask the patient or surrogate what they took from the discussion; their experience of previous recoveries can lead them to interpret the same facts differently. Compare time to benefit with life expectancy before recommending preventive treatment (p1050–1052).
 
-**Decisions across settings.** For multimorbidity, start with patient preferences, assess how well the evidence fits, consider prognosis and feasibility, and simplify the plan around those priorities. Revisit the plan as circumstances change. A videoconference can include a distant supporter if the patient wishes. Check hearing and visual cues and summarize the plan afterward (pp. 1049, 1052–1053, Table 67-4).
+**Decisions across settings.** For multimorbidity, start with patient preferences, assess how well the evidence fits, consider prognosis and feasibility, and simplify the plan around those priorities. Revisit the plan as circumstances change. A videoconference can include a distant supporter if the patient wishes. Check hearing and visual cues and summarize the plan afterward (p1049, p1052–1053, Table 67-4).
 
-**Cardiopulmonary resuscitation (CPR) and spiritual distress.** ICARE (Introduction, Care goals, Alignment, Recommendation, Exploration) starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA (Faith, Importance, Community, Address in care) explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (p. 1053, Table 67-5).
+**Cardiopulmonary resuscitation (CPR) and spiritual distress.** ICARE (Introduction, Care goals, Alignment, Recommendation, Exploration) starts by introducing the discussion, then elicits care goals, checks alignment, makes a recommendation and explores apparent conflicts. The chapter reports 17% survival to discharge and 7% discharge home among older inpatients undergoing CPR (p1053). Relate the likely outcome to what matters to this individual. FICA (Faith, Importance, Community, Address in care) explores faith or other sources of meaning, their importance, community, and how to address those needs in care. Offer spiritual or community support in the form the person chooses (p1053, Table 67-5).
 
 ## Summary
 
 ### Definition & scope
-- Palliative care addresses serious-illness symptoms, stress and quality of life for patients and families; it can accompany curative treatment at any stage. Primary palliative care includes symptom care, coordination, communication and caregiver support. (p. 1045)
+- Palliative care addresses serious-illness symptoms, stress and quality of life for patients and families; it can accompany curative treatment at any stage. Primary palliative care includes symptom care, coordination, communication and caregiver support. (p1045)
 <a id="p1047"></a>
-- Trials support quality-of-life and family benefits; noncancer evidence includes less emergency use, hospitalization and symptom burden. Dementia trials have been least promising. (p. 1047)
-- Early palliative care alongside chemotherapy and radiotherapy in metastatic non-small-cell lung cancer: better quality of life, less depression and longer median survival in one randomized trial (**12 vs 8.9 months**) (p. 1047). *Asked June 2026.*
+- Trials support quality-of-life and family benefits; noncancer evidence includes less emergency use, hospitalization and symptom burden. Dementia trials have been least promising. (p1047)
+- Early palliative care alongside chemotherapy and radiotherapy in metastatic non-small-cell lung cancer: better quality of life, less depression and longer median survival in one randomized trial (**12 vs 8.9 months**) (p1047). *Asked June 2026.*
 
 ### Assessment & planning
-- Prognostication involves estimating, communicating and interpreting prognosis; compare time to benefit with life expectancy. (p. 1050)
-- Clinicians tend to overestimate survival by **3- to 5-fold**. Combine clinical information, cognition, function, and prognostic indices, and acknowledge uncertainty. (pp. 1051–1052)
-- ACP (advance care planning) is an ongoing conversation. (p. 1052)
+- Prognostication involves estimating, communicating and interpreting prognosis; compare time to benefit with life expectancy. (p1050)
+- Clinicians tend to overestimate survival by **3- to 5-fold**. Combine clinical information, cognition, function, and prognostic indices, and acknowledge uncertainty. (p1051–1052)
+- ACP (advance care planning) is an ongoing conversation. (p1052)
 
 ### Management & drugs
 <a id="p1048"></a>
-- Advanced dementia: offer assisted oral feeding; feeding tubes have not improved survival, quality of life, aspiration prevention or pressure-ulcer healing. (p. 1048)
-- Feeding tubes in advanced dementia have been associated with **new pressure-ulcer development**; healing of an existing ulcer has not been shown to improve (p. 1048). *Asked June 2025.*
-- Pain may drive behavioral symptoms: acetaminophen was the first step for most patients in a stepwise trial; opioids may be tried for nonresponders. Antipsychotics are not first-line behavioral treatment. (p. 1048)
-- When severe dementia prevents a reliable self-report, **PAINAD** rates pain from observed breathing, negative vocalization, facial expression, body language and consolability (p. 1048). *Asked June 2023.*
-- Aspiration-pneumonia antibiotics in advanced dementia were associated with longer survival, not better comfort; intravenous treatment or hospitalization was associated with the greatest discomfort. Align infection treatment with goals. (p. 1048) *Asked June 2025.*
-- Frailty care: consider reversibility, treatment burden and patient goals; a therapeutic trial can clarify potential, with renewed goals discussion if function does not improve. (p. 1049)
+- Advanced dementia: offer assisted oral feeding; feeding tubes have not improved survival, quality of life, aspiration prevention or pressure-ulcer healing. (p1048)
+- Feeding tubes in advanced dementia have been associated with **new pressure-ulcer development**; healing of an existing ulcer has not been shown to improve (p1048). *Asked June 2025.*
+- Pain may drive behavioral symptoms: acetaminophen was the first step for most patients in a stepwise trial; opioids may be tried for nonresponders. Antipsychotics are not first-line behavioral treatment. (p1048)
+- When severe dementia prevents a reliable self-report, **PAINAD** rates pain from observed breathing, negative vocalization, facial expression, body language and consolability (p1048). *Asked June 2023.*
+- Aspiration-pneumonia antibiotics in advanced dementia were associated with longer survival, not better comfort; intravenous treatment or hospitalization was associated with the greatest discomfort. Align infection treatment with goals. (p1048) *Asked June 2025.*
+- Frailty care: consider reversibility, treatment burden and patient goals; a therapeutic trial can clarify potential, with renewed goals discussion if function does not improve. (p1049)
 
 ### Exam traps
-- Palliative care does not require stopping curative therapy. (p. 1045)
-- Symptom burden: dementia's physical symptoms can be **comparable to those of advanced cancer**, alongside prolonged disability (p. 1047). *Asked December 2021.*
-- ACP is more than a completed form; preferences may change. (p. 1052)
+- Palliative care does not require stopping curative therapy. (p1045)
+- Symptom burden: dementia's physical symptoms can be **comparable to those of advanced cancer**, alongside prolonged disability (p1047). *Asked December 2021.*
+- ACP is more than a completed form; preferences may change. (p1052)
 
 ## Recall
 
 **2. What distinguishes primary from specialist palliative care?**
 
-<details><summary>Answer</summary>All clinicians can provide core symptom management, coordination, goals discussions and caregiver support; specialists contribute an interprofessional team with palliative expertise. (p. 1045)</details>
+<details><summary>Answer</summary>All clinicians can provide core symptom management, coordination, goals discussions and caregiver support; specialists contribute an interprofessional team with palliative expertise. (p1045)</details>
 
 **5. What did the noncancer palliative-care meta-analysis associate with palliative care?**
 
-<details><summary>Answer</summary>Less emergency department use, hospitalization and symptom burden; dementia trials had been least promising. (p. 1047)</details>
+<details><summary>Answer</summary>Less emergency department use, hospitalization and symptom burden; dementia trials had been least promising. (p1047)</details>
 
 **6. What should precede medication for dementia-related behavioral symptoms?**
 
-<details><summary>Answer</summary>Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p. 1047)</details>
+<details><summary>Answer</summary>Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p1047)</details>
 
 **7. What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?**
 
-<details><summary>Answer</summary>An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD (Pain Assessment in Advanced Dementia) may help assessment. (p. 1048)</details>
+<details><summary>Answer</summary>An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD (Pain Assessment in Advanced Dementia) may help assessment. (p1048)</details>
 
 **9. How did aspiration-pneumonia antibiotics affect survival and comfort in advanced dementia?**
 
-<details><summary>Answer</summary>They were associated with improved survival, not improved comfort; intravenous treatment or hospitalization was associated with the greatest discomfort, with similar survival benefit across administration routes. (p. 1048)</details>
+<details><summary>Answer</summary>They were associated with improved survival, not improved comfort; intravenous treatment or hospitalization was associated with the greatest discomfort, with similar survival benefit across administration routes. (p1048)</details>
 
 **11. What domains structure care for multimorbidity?**
 
-<details><summary>Answer</summary>Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p. 1049)</details>
+<details><summary>Answer</summary>Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p1049)</details>
 
 **14. How can a clinician express prognostic uncertainty?**
 
-<details><summary>Answer</summary>Give a time range or best-case, worst-case and most common scenarios; support emotional reactions with empathy and therapeutic silence. (p. 1052)</details>
+<details><summary>Answer</summary>Give a time range or best-case, worst-case and most common scenarios; support emotional reactions with empathy and therapeutic silence. (p1052)</details>
 
 ## Past-paper questions on this chapter
 
