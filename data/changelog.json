@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v441",
+      "date": "2026-12-06",
+      "changes": [
+        "Three exam-cited articles are now held in full (Lee, JAGS 2020; Swanson & Robinson, Med Clin North Am 2020; James, NEJM 2021 with its video): 2020 Q83, December 2021 Q61 and June 2023 Q50 checked against them, keys unchanged, explanations sharpened to the sources",
+        "The matching \"Not from Hazzard\" sections and memory-aid cards in chapters 8, 43 and 59 corrected to the full texts; the note that only the preview page was held is gone"
+      ]
+    },
+    {
       "version": "v440",
       "date": "2026-12-06",
       "changes": [

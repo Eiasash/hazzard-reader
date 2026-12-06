@@ -7316,7 +7316,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Vascular risk burden counts coexisting factors such as hypertension, diabetes and smoking. **In a three-year Alzheimer cohort, faster decline was associated with more than three vascular risk factors, particularly in APOE ε4 carriers.** Cognitive and functional measures were assessed annually.\n\n**A. Exactly three factors only in noncarriers.** The faster-declining group had more than three factors. The genotype-specific difference was evident in carriers, not confined to noncarriers.\n**B. Faster decline, especially in carriers.** High-burden patients differed from patients with no factors and from the group with three or fewer. This is an observational association.\n**C. The effect appears only after three years.** Three years was the follow-up window. Annual measurements were used to compare trajectories over that interval.\n**D. A 13- to 15-point decline with three factors.** Exactly three factors were grouped with lower burdens rather than analyzed as the high-burden category. A distinct three-year mean loss of 13 to 15 MMSE points for that subgroup was not demonstrated.\n\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, JAGS, 2020, pp. 129–136, PMID 31587263.",
+    "explanation": "Vascular risk burden counts coexisting factors. This study combined eight (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking and physical inactivity) in 330 patients with Alzheimer disease, with the MMSE and the CDR Sum of Boxes repeated yearly for 3 years.\n\n**Patients with more than three vascular risk factors declined faster, and the difference held in APOE ε4 carriers but not in noncarriers.**\n\n**A. Exactly three factors only in noncarriers.** The faster decline was seen with more than three factors, and among noncarriers no vascular-risk group differed significantly.\n**B. Faster decline, especially in carriers.** More than three factors meant faster MMSE decline than no factors (β −1.16, P = .02) and than three or fewer (β −1, P = .009); among carriers the difference held. This is an observational association.\n**C. The effect appears only after three years.** Three years was the whole follow-up; the analysis compared the yearly MMSE and CDR Sum of Boxes over that period.\n**D. A 13- to 15-point decline with three factors.** With exactly three factors the 3-year MMSE course did not differ significantly from that with no factors (β −0.36, P = .42); the study reports no 13- to 15-point fall.\n\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136 (abstract, Results and Table 2), PMID 31587263.",
     "ref": "Summative Effects of Vascular Risk Factors",
     "images": [],
     "topic": 6,
@@ -7333,34 +7333,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exactly three factors only in noncarriers.** The faster-declining group had more than three factors. The genotype-specific difference was evident in carriers, not confined to noncarriers."
+          "body": ". Exactly three factors only in noncarriers.** The faster decline was seen with more than three factors, and among noncarriers no vascular-risk group differed significantly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Faster decline, especially in carriers.** High-burden patients differed from patients with no factors and from the group with three or fewer. This is an observational association."
+          "body": ". Faster decline, especially in carriers.** More than three factors meant faster MMSE decline than no factors (β −1.16, P = .02) and than three or fewer (β −1, P = .009); among carriers the difference held. This is an observational association."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The effect appears only after three years.** Three years was the follow-up window. Annual measurements were used to compare trajectories over that interval."
+          "body": ". The effect appears only after three years.** Three years was the whole follow-up; the analysis compared the yearly MMSE and CDR Sum of Boxes over that period."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A 13- to 15-point decline with three factors.** Exactly three factors were grouped with lower burdens rather than analyzed as the high-burden category. A distinct three-year mean loss of 13 to 15 MMSE points for that subgroup was not demonstrated."
+          "body": ". A 13- to 15-point decline with three factors.** With exactly three factors the 3-year MMSE course did not differ significantly from that with no factors (β −0.36, P = .42); the study reports no 13- to 15-point fall."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Vascular risk burden counts coexisting factors such as hypertension, diabetes and smoking. **In a three-year Alzheimer cohort, faster decline was associated with more than three vascular risk factors, particularly in APOE ε4 carriers.** Cognitive and functional measures were assessed annually.\n"
+        "text": "Vascular risk burden counts coexisting factors. This study combined eight (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking and physical inactivity) in 330 patients with Alzheimer disease, with the MMSE and the CDR Sum of Boxes repeated yearly for 3 years.\n\n**Patients with more than three vascular risk factors declined faster, and the difference held in APOE ε4 carriers but not in noncarriers.**\n"
       },
       {
         "options": [
@@ -7383,7 +7383,7 @@
         ]
       },
       {
-        "text": "\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, JAGS, 2020, pp. 129–136, PMID 31587263."
+        "text": "\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136 (abstract, Results and Table 2), PMID 31587263."
       }
     ]
   },
@@ -12635,7 +12635,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Position sense tells the brain where the feet are without continuous visual inspection. **Advanced diabetic neuropathy can produce sensory ataxia**: the patient watches her feet to compensate, then loses balance when she looks away.\n\n**A. Advanced Parkinson disease** — Small steps, freezing and difficulty initiating movement would be stronger clues to a parkinsonian gait.\n**B. Motor cortical stroke** — A focal stroke would more typically leave asymmetric weakness or circumduction. Looking at the feet would not replace lost motor power.\n**C. Cervical root compression** — A single cervical root lesion affects an arm distribution. Cord disease can disturb gait, but the option describes a root lesion.\n**D. Advanced diabetic neuropathy** — Distal sensory loss makes foot placement uncertain. A broad base and reliance on visual feedback fit that deficit.\n\nReference · Hazzard 8e, pp. 635–636 and 670.",
+    "explanation": "Position sense tells the brain where the feet are without continuous visual inspection. **Advanced diabetic neuropathy can produce sensory ataxia**: the patient watches her feet to compensate, then loses balance when she looks away.\n\n**A. Advanced Parkinson disease** — Shuffling with festination, reduced arm swing, a flexed posture, a narrow base and freezing would point to parkinsonism.\n**B. Motor cortical stroke** — A unilateral brain lesion typically gives circumduction with a spastic equinovarus ankle. Looking at the feet would not replace lost motor power.\n**C. Cervical root compression** — A single cervical root lesion affects an arm distribution; cervical myelopathy gives scissoring with a stiff-legged swing, not a wide, visually guided gait.\n**D. Advanced diabetic neuropathy** — A widened base, excessive use of visual cueing and loss of balance when visual cues are removed mark a peripheral neuropathic process.\n\nReference · Swanson & Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020;104:327–343, Table 4 (p. 333). Hazzard 8e, pp. 635–636 and 670.",
     "ref": "Gait in the Elderly, Fall Prevention",
     "images": [],
     "topic": 4,
@@ -12657,28 +12657,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Advanced Parkinson disease** — Small steps, freezing and difficulty initiating movement would be stronger clues to a parkinsonian gait."
+          "body": ". Advanced Parkinson disease** — Shuffling with festination, reduced arm swing, a flexed posture, a narrow base and freezing would point to parkinsonism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Motor cortical stroke** — A focal stroke would more typically leave asymmetric weakness or circumduction. Looking at the feet would not replace lost motor power."
+          "body": ". Motor cortical stroke** — A unilateral brain lesion typically gives circumduction with a spastic equinovarus ankle. Looking at the feet would not replace lost motor power."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cervical root compression** — A single cervical root lesion affects an arm distribution. Cord disease can disturb gait, but the option describes a root lesion."
+          "body": ". Cervical root compression** — A single cervical root lesion affects an arm distribution; cervical myelopathy gives scissoring with a stiff-legged swing, not a wide, visually guided gait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Advanced diabetic neuropathy** — Distal sensory loss makes foot placement uncertain. A broad base and reliance on visual feedback fit that deficit."
+          "body": ". Advanced diabetic neuropathy** — A widened base, excessive use of visual cueing and loss of balance when visual cues are removed mark a peripheral neuropathic process."
         }
       ]
     ],
@@ -12707,7 +12707,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 635–636 and 670."
+        "text": "\nReference · Swanson & Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020;104:327–343, Table 4 (p. 333). Hazzard 8e, pp. 635–636 and 670."
       }
     ]
   },
@@ -197614,7 +197614,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Rising from a chair without pushing off with the hands tests lower-limb (quadriceps) strength.\n\n**The chair immediately behind the patient and the arms crossed over his chest identify the chair stand test in photograph 6.**\n\n**A. Chair stand** — With the arms crossed, the patient rises from a hard armless chair without using the hands, so the legs do the work of standing.\n**B. Four-stage balance** — This assesses the ability to hold progressively harder standing positions as the foot position changes.\n**C. Gait speed** — This requires walking a measured distance while the examiner times the walk.\n**D. Timed Up and Go** — The timed sequence includes standing, walking three metres, turning, returning and sitting. The chair rise alone is a different test.\n\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021, doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3.",
+    "explanation": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test of photograph 6.**\n\n**A. Chair stand** — Seated with the arms crossed, the patient rises to full standing and sits again without using the armrests, as many times as possible in 30 seconds; a below-average count for age and sex indicates fall risk.\n**B. Four-stage balance** — The patient holds feet-together, semitandem, tandem and one-leg stances for 10 seconds each, with the arms at the sides.\n**C. Gait speed** — The patient walks at the usual pace and is timed over a 4-meter zone between 2-meter acceleration and deceleration zones; under 0.8 m/s is slow.\n**D. Timed Up and Go** — The timed sequence includes standing, walking three metres, turning, returning and sitting. The chair rise alone is a different test.\n\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22 (summary points and the video, chair stand at about 4:00–4:30), doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3.",
     "ref": "Mobility Assessment in Older Adults",
     "images": [
       "data/mcq/images/dcd1d092b954e003e36a.png"
@@ -197633,21 +197633,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chair stand** — With the arms crossed, the patient rises from a hard armless chair without using the hands, so the legs do the work of standing."
+          "body": ". Chair stand** — Seated with the arms crossed, the patient rises to full standing and sits again without using the armrests, as many times as possible in 30 seconds; a below-average count for age and sex indicates fall risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Four-stage balance** — This assesses the ability to hold progressively harder standing positions as the foot position changes."
+          "body": ". Four-stage balance** — The patient holds feet-together, semitandem, tandem and one-leg stances for 10 seconds each, with the arms at the sides."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gait speed** — This requires walking a measured distance while the examiner times the walk."
+          "body": ". Gait speed** — The patient walks at the usual pace and is timed over a 4-meter zone between 2-meter acceleration and deceleration zones; under 0.8 m/s is slow."
         }
       ],
       [
@@ -197660,7 +197660,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Rising from a chair without pushing off with the hands tests lower-limb (quadriceps) strength.\n\n**The chair immediately behind the patient and the arms crossed over his chest identify the chair stand test in photograph 6.**\n"
+        "text": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test of photograph 6.**\n"
       },
       {
         "options": [
@@ -197683,7 +197683,7 @@
         ]
       },
       {
-        "text": "\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021, doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3."
+        "text": "\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22 (summary points and the video, chair stand at about 4:00–4:30), doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3."
       }
     ]
   },
