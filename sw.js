@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v433'; // Abbreviations written out at first use; US-only health-system lines removed; last old-style cites.
+const CACHE_VERSION = 'v434'; // Quick revision opens without the page jumping.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
