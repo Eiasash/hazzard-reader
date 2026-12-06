@@ -22,7 +22,7 @@
 #copy li::marker {color:var(--accent)}
 #copy :is(.reader-guidance,.study-current-practice) {
   margin-block:1.05em;padding:10px 14px;background:var(--note-bg);color:var(--ink);
-  border:0;border-inline-start:3px solid var(--note-edge);border-radius:0 10px 10px 0;font-style:normal;
+  border:0;border-inline-start:3px solid var(--note-edge);border-radius:0 8px 8px 0;font-style:normal;
 }
 #copy :is(.reader-guidance,.study-current-practice) :is(p,li) {margin-block:.4em}
 #copy .study-current-practice>summary {font-weight:700;color:var(--ink)}
@@ -30,7 +30,7 @@
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}
-#copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:10px;padding:4px 12px;margin-block:1.1em}
+#copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px 12px;margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:650;min-block-size:44px;align-content:center}
 #copy .reader-plate,#copy figure:not(.point-rail) {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #copy figure img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
@@ -53,7 +53,7 @@
 #reader .chapter-nav.endcap>button {
   display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:5px;
   min-height:72px;height:auto;max-height:none;padding:12px;text-align:start;overflow:visible;
-  border:1px solid var(--control);border-radius:10px;background:var(--surface);
+  border:1px solid var(--control);border-radius:8px;background:var(--surface);
 }
 #reader .chapter-nav .chapter-neighbor-title {
   display:block;overflow:visible;overflow-wrap:anywhere;white-space:normal;word-break:normal;-webkit-line-clamp:unset;
@@ -88,7 +88,7 @@ body.reader-section-mode #chapterHeaderTitle::before,#readerSectionStrip::before
   content:'▾';display:inline;margin-inline-end:.42em;color:var(--accent);font-size:var(--type-label);
 }
 #chapterHeader.study-header .chapter-switch:not([hidden]) {grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:0;border-top:1px solid var(--rule);background:transparent;padding:1px 0;gap:4px;border-radius:0}
-#chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:6px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:630 var(--type-label)/1.1 var(--ui)}
+#chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:630 var(--type-label)/1.1 var(--ui)}
 #chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 #readerSectionStrip {display:none}
 body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,92px)}
@@ -127,9 +127,9 @@ body.finding.keyboard-open #reader {padding-top:104px}
 /* Chapters keep the user's sort and expose one searchable list. */
 #library.page {max-width:760px;padding-inline:clamp(16px,4vw,28px)}
 #library .library-search {display:grid;gap:8px;padding-top:12px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
-#library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:10px;background:var(--surface);font:510 var(--type-body)/1.35 var(--ui)}
+#library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:8px;background:var(--surface);font:510 var(--type-body)/1.35 var(--ui)}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;margin:0;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;color:var(--muted);font:560 var(--type-label)/1.2 var(--ui)}
-#chapterSortSelect {flex:1 1 0;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;min-height:44px;height:44px;border:1px solid var(--control);border-radius:7px;padding:3px 8px;background:var(--surface);color:var(--ink);font:610 var(--type-control)/1.2 var(--ui)}
+#chapterSortSelect {flex:1 1 0;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;min-height:44px;height:44px;border:1px solid var(--control);border-radius:8px;padding:3px 8px;background:var(--surface);color:var(--ink);font:610 var(--type-control)/1.2 var(--ui)}
 #library #libraryDrugs {display:inline-flex;min-height:44px;align-items:center;font:600 var(--type-control)/1.3 var(--ui);color:var(--accent);text-decoration:underline}
 #library #libraryDrugMatches {margin-block:9px}
 #library #libraryDrugMatches h2,#library #bankSearchGroup h2 {font:690 var(--type-heading)/1.22 var(--ui);margin:.55em 0}
@@ -168,11 +168,11 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #chapterRows .asked-question-links a,.exam-count-list .asked-question-links a,.asked-question-links a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;min-width:44px;min-inline-size:44px;margin:0;padding:2px 4px;border:0;border-radius:0;background:transparent;color:var(--accent);font:570 var(--type-label)/1.2 var(--ui);text-decoration:underline;text-underline-offset:2px}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
-#copy.drug-index .drug-links {margin:.45em 0;background:var(--surface);border:1px solid var(--rule);border-radius:9px;padding:6px 10px}
+#copy.drug-index .drug-links {margin:.45em 0;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:6px 10px}
 /* Personal notes and Settings remain genuine reader data and controls. */
 #panel[open][data-primary=true] > :is([data-pane=notebook],[data-pane=tools]) {max-width:760px;margin-inline:auto;width:100%;padding-inline:clamp(14px,4vw,28px)}
 #panel[data-primary=true] [data-pane=notebook] .nb-group,#panel[data-primary=true] [data-pane=tools] .settings-group {
-  border:1px solid var(--rule);border-radius:10px;background:var(--surface);padding:0 12px;margin:8px 0;
+  border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:0 12px;margin:8px 0;
 }
 #panel[data-primary=true] :is(.nb-group,.settings-group)>summary {color:var(--ink);font:650 var(--type-control)/1.4 var(--ui);min-height:48px;align-content:center;cursor:pointer}
 #panel [data-pane=notebook] .nb-heading {color:var(--muted);font:660 var(--type-label)/1.35 var(--ui);margin:1.2em 0 .45em}
@@ -180,7 +180,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #panel .notebook-saved-questions .rows a strong {font:570 var(--type-body)/1.5 var(--ui)}
 #panel[open][data-primary=true] [data-pane=tools] .settings-appearance {display:grid;gap:9px;padding:14px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #panel [data-pane=tools] .settings-appearance h2 {font:700 var(--type-subhead)/1.3 var(--ui);margin:0}
-#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) {gap:2px;background:var(--soft);padding:3px;border-radius:9px}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) {gap:2px;background:var(--soft);padding:3px;border-radius:8px}
 #panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button {border:0;background:transparent;color:var(--muted)}
 #panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button[aria-pressed=true] {background:var(--accent);color:var(--surface);font-weight:700;box-shadow:none}
 .notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
@@ -226,7 +226,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #copy .notebook-arrival-fallback {background:var(--accent)!important;color:var(--surface)!important;outline:1px solid var(--accent)}
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage>:not(.settings-active-section),#panel[open][data-primary=true] [data-pane=tools].settings-subpage>.settings-active-section>summary {display:none!important}
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage>.settings-active-section {border:0;border-radius:0;background:transparent;padding:0;margin:0}
-#library .library-result-group {margin:7px 0;border:1px solid var(--rule);border-radius:9px;padding:0 10px;background:var(--surface)}
+#library .library-result-group {margin:7px 0;border:1px solid var(--rule);border-radius:8px;padding:0 10px;background:var(--surface)}
 #library .library-result-group>summary {min-height:44px;align-content:center;color:var(--accent);font:630 var(--type-control)/1.28 var(--ui);cursor:pointer}
 #library .library-result-group .rows button {padding:7px 2px}
 #library .library-result-group .rows small {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.35}

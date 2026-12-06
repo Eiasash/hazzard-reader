@@ -119,7 +119,7 @@ body:not(.reading-exam-links) #readPane :is(.exam-links,.chapter-exam-membership
 .point-rail .point-badge[data-side=right] { justify-content:flex-start; direction:ltr; }
 .point-badge>span {
   box-sizing:border-box; min-inline-size:21px; padding:2px 3px; border:1px solid var(--control);
-  border-radius:5px; color:var(--ink); background:var(--badge-ink); line-height:1.15;
+  border-radius:8px; color:var(--ink); background:var(--badge-ink); line-height:1.15;
 }
 .point-badge[data-ink=green]>span { color:var(--underline-red); background:var(--surface); border-color:var(--underline-red); }
 
@@ -180,7 +180,7 @@ body.reading-exam-links #copy .read-opening-page-label.has-exam-control{display:
 .law-card .exam-count { display:inline-flex; flex-wrap:wrap; align-items:center; }
 .exam-count .exam-count-toggle, #chapterRows .exam-count-toggle {
   display:inline-flex; min-height:44px; align-items:center; width:auto; padding:3px 8px;
-  border:1px solid var(--control); border-radius:6px; color:var(--accent); background:var(--surface);
+  border:1px solid var(--control); border-radius:8px; color:var(--accent); background:var(--surface);
   font:600 var(--type-label)/1.3 var(--ui);
 }
 .exam-count-list:not([hidden]) { display:flex; flex-direction:column; width:100%; }

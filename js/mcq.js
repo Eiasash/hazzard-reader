@@ -417,7 +417,7 @@ window.HazzardMCQ = (() => {
   if(practicePane){
     const settings=document.createElement('details');settings.className='practice-preferences';
     settings.innerHTML='<summary>Practice settings</summary>'+[['includeStandout',standoutLabel],['shufflePastOptions','Shuffle past-paper options']].map(([id,label])=>'<button type="button" class="mcq-missed-toggle" role="switch" id="'+id+'" aria-checked="'+readSettings()[id]+'"><span class="mcq-switch-track" aria-hidden="true"></span>'+label+'</button>').join('')+'<p id="standoutHelp" class="meta">Hidden items have giveaway answers, question flaws or unconfirmed keys.</p><p class="meta" id="standoutHiddenCount"'+(includeStandout||!STANDOUT_IDS.size?' hidden':'')+'>'+(includeStandout?0:STANDOUT_IDS.size)+' questions hidden by this setting.</p>';
-    practicePane.querySelector('#practiceMoreGroup').append(settings);document.getElementById('includeStandout').setAttribute('aria-describedby','standoutHelp');
+    {const exam=practicePane.querySelector('#practiceExamGroup');if(exam)exam.after(settings);else practicePane.append(settings);}document.getElementById('includeStandout').setAttribute('aria-describedby','standoutHelp');
     for(const key of ['includeStandout','shufflePastOptions'])document.getElementById(key).onclick=()=>changeSetting(key,!readSettings()[key]);
   }
   addEventListener('storage',e=>{if(e.key===SETTINGS_KEY||e.key===null)refreshSettings();});

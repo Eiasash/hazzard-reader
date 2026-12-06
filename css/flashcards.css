@@ -73,7 +73,7 @@
   margin-block: .35em .5em;
   padding: .2em .65em;
   border: 1px solid var(--rule);
-  border-radius: calc(10px * var(--fs, 1));
+  border-radius: calc(8px * var(--fs, 1));
   background: var(--surface);
   font-size: var(--type-label);
 }

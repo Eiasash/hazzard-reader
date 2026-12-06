@@ -182,8 +182,8 @@ body.revision-focus #copy>#chapter-cram.revision-all-placed{display:none!importa
 @media(min-width:800px){#desk :is(.home-daily){margin-top:0}#desk .home-shortcuts a{flex-direction:row;justify-content:center;min-height:52px;gap:8px;font-size:var(--type-control)}}
 
 /* Quick revision | Full summary: one two-part switch on both views; chapter tabs easier to read (v442). */
-#copy .revision-switch,body.revision-focus #copy>.revision-focus-bar.revision-switch{display:grid!important;grid-template-columns:1fr 1fr;gap:3px;max-inline-size:420px;margin:6px 0 14px;padding:3px;border:1px solid var(--rule);border-radius:10px;background:var(--soft);font:650 var(--type-control)/1.2 var(--ui)}
-#copy .revision-switch>:is(a,span),body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-block-size:44px;margin:0;padding:0 10px;border:0!important;border-radius:7px;background:transparent;color:var(--accent);text-align:center;text-decoration:none!important;font:650 var(--type-control)/1.2 var(--ui)!important}
+#copy .revision-switch,body.revision-focus #copy>.revision-focus-bar.revision-switch{display:grid!important;grid-template-columns:1fr 1fr;gap:3px;max-inline-size:420px;margin:6px 0 14px;padding:3px;border:1px solid var(--rule);border-radius:8px;background:var(--soft);font:650 var(--type-control)/1.2 var(--ui)}
+#copy .revision-switch>:is(a,span),body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-block-size:44px;margin:0;padding:0 10px;border:0!important;border-radius:8px;background:transparent;color:var(--accent);text-align:center;text-decoration:none!important;font:650 var(--type-control)/1.2 var(--ui)!important}
 #copy .revision-switch>[aria-current],body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--rule)}
 #copy .revision-switch>a:active{background:var(--accent-soft)}
 body #chapterHeader.study-header .chapter-switch button{color:var(--muted);font:620 var(--type-control)/1.15 var(--ui)}
@@ -204,3 +204,33 @@ body .mcq-explanation .mcq-option-rationale{color:var(--ink)}
 #copy details.study-self-check[open]{padding-block-end:10px}
 #copy details.study-self-check[open]>summary{margin-block-end:4px}
 #copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
+
+/* v-look (coordinator, 06.12): reading font, desktop line length, Home hierarchy, switch, chapter rows, small text. */
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-next-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:italic;font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-next-latin-700-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--reading:"Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI","Arial Hebrew",sans-serif}
+/* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
+#copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
+#copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}
+/* Desktop: keep reading lines near 70 characters (tables, figures and cards keep their width). */
+@media(min-width:900px){
+  #copy>:is(p,ul,ol,blockquote,dl),#copy section>:is(p,ul,ol),#copy details>:is(p,ul,ol){max-inline-size:72ch}
+}
+/* Quick revision | Full summary: both halves the same height and alignment; selected half clearly selected. */
+html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revision-focus #copy#copy>.revision-focus-bar.revision-switch>a{display:flex!important;align-items:center;justify-content:center;padding:0 10px!important;margin:0!important;line-height:1.2!important}
+#copy .revision-switch>[aria-current],body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--accent)!important;color:var(--surface)!important;box-shadow:none!important}
+:root[data-theme=dark] #copy .revision-switch>[aria-current],:root[data-theme=dark] body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{color:var(--page)!important}
+/* Chapters list: Read, Asked N and Mark read sit together on one line. */
+#library #chapterRows .chapter-actions{justify-content:flex-start;gap:6px 10px}
+#library #chapterRows .chapter-actions .reading-toggle{margin-inline-start:0!important}
+#library #chapterRows .chapter-actions .exam-count-toggle{font-size:var(--type-control)}
+/* Small print never under 12 px. */
+#desk .home-coverage .home-footnote,#desk #homeStatus,#desk .home-track{font-size:max(12px,var(--type-label))}
+/* Home: today's work first. Daily review leads; shortcuts and coverage are quieter. */
+#desk .home-daily{border:1.5px solid var(--accent);background:var(--surface)}
+#desk .home-daily>h2{color:var(--accent)}
+#desk .home-shortcuts a{background:transparent;border-color:var(--rule)}
+#desk .home-coverage{background:transparent}
+#desk .home-coverage summary h2{font-size:var(--type-control)}
