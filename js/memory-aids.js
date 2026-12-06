@@ -45,6 +45,10 @@ window.HazzardMemoryAids = (() => {
     const fragment = document.createDocumentFragment();
     for (const aid of aids) {
       const section = document.createElement('section'); section.className = 'memory-aid';
+      // Quick revision shows each card under the list group it belongs to (index.html, HazzardRevisionFocus).
+      if (onStudyPage && aid.revisionGroup) section.dataset.revisionGroup = aid.revisionGroup;
+      const repeats = onStudyPage && Array.isArray(aid.revisionRepeats) ? new Set(aid.revisionRepeats) : null;
+      let groupNumber = 0;
       const heading = document.createElement('h3'); heading.textContent = aid.title;
       section.append(heading);
       if (aid.mnemonic) {
@@ -59,8 +63,13 @@ window.HazzardMemoryAids = (() => {
           name.textContent = group.title; section.append(name);
         }
         const list = document.createElement('ul');
+        groupNumber++;
+        let itemNumber = 0;
         for (const text of group.items) {
           const item = document.createElement('li'); appendRichText(item, text); list.append(item);
+          itemNumber++;
+          // An item that only repeats a line of the Quick revision list is left out there (and kept on the Summary).
+          if (repeats?.has(groupNumber + '.' + itemNumber)) item.dataset.revisionRepeat = '1';
         }
         section.append(list);
       }

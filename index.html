@@ -715,7 +715,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v423</small>
+  <small id="settingsVersion">Version v424</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -7794,8 +7794,43 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
     const top=node?.closest?.('#copy > *');
     return !!top&&!top.matches(SHOWN);
   }
+  // One Quick revision: each memory-aid card sits under the list group it belongs to. Display only:
+  // the cards return to the memory-aids block, in their own order, when the view closes.
+  let moved=[];
+  const norm=s=>String(s||'').replace(/\s+/g,' ').trim().toLowerCase();
+  function merge(){
+    if(!on())return;
+    const cram=copy.querySelector(':scope > #chapter-cram');
+    const hosts=[...copy.querySelectorAll(':scope > #study-key-numbers, :scope > details[data-revision-show="points"]')];
+    if(!cram||!hosts.length)return;
+    for(const card of cram.querySelectorAll('section.memory-aid[data-revision-group]')){
+      const want=norm(card.dataset.revisionGroup);let label=null;
+      for(const host of hosts){
+        label=[...host.querySelectorAll(':scope > p, :scope > h3, :scope > h4')].find(el=>!el.closest('section.memory-aid')&&norm(el.textContent)===want&&(el.matches('h3,h4')||el.querySelector(':scope > strong')));
+        if(label)break;
+      }
+      if(!label)continue;
+      // after the group's own lines and notes, and after any card already placed there
+      let last=label,next=label.nextElementSibling;
+      while(next&&!(next.matches('h2,h3,h4')||(next.matches('p')&&next.children.length===1&&next.firstElementChild.matches('strong')&&norm(next.firstElementChild.textContent)===norm(next.textContent)))){last=next;next=next.nextElementSibling;}
+      moved.push({card,parent:card.parentNode,before:card.nextSibling});
+      card.dataset.revisionPlaced='1';last.after(card);
+    }
+    for(const item of copy.querySelectorAll('li[data-revision-repeat]'))item.classList.toggle('revision-repeat',!item.querySelector('[data-range],[data-marked],mark'));
+    cram.classList.toggle('revision-all-placed',!cram.querySelector('section.memory-aid'));
+  }
+  function unmerge(){
+    for(const {card,parent,before} of moved.reverse()){
+      delete card.dataset.revisionPlaced;
+      if(parent.isConnected)parent.insertBefore(card,before&&before.parentNode===parent?before:null);
+    }
+    moved=[];
+    for(const item of copy.querySelectorAll('li.revision-repeat'))item.classList.remove('revision-repeat');
+    copy.querySelector('#chapter-cram')?.classList.remove('revision-all-placed');
+  }
   function sync(want){
     if(!want){
+      unmerge();
       if(!on())return;
       document.body.classList.remove('revision-focus');
       copy.querySelector(':scope > .revision-focus-bar')?.remove();
@@ -7819,6 +7854,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
       bar.append(label,link);
       (copy.querySelector(':scope > h1')||copy.firstElementChild)?.after(bar);
     }
+    if(!moved.some(m=>m.card.isConnected&&m.card.dataset.revisionPlaced)){moved=[];merge();}
   }
   return {on,hides,sync};
 })();
