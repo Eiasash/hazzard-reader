@@ -174,7 +174,7 @@ Tested: [December 2021 Q56](?chapter=bank&q=mcq-d77dd3b1ab1dbb492058f5df)
 
 **Complications and secondary prevention**
 
-- Deep vein thrombosis (DVT) prophylaxis is continued for **21 to 31 days** after hip fracture surgery (<a href="?chapter=53#p801">p801</a>).
+- Deep vein thrombosis (DVT) prophylaxis is continued for **21 to 31 days** after hip fracture surgery (<a href="?chapter=53#p801">p801</a>). *Asked May 2024.*
 
 - Current practice (not the book): NICE NG89 advises one month of prophylaxis after fragility hip or proximal femur fracture when thrombotic risk outweighs bleeding risk.
 
@@ -188,7 +188,7 @@ Tested: [December 2021 Q56](?chapter=bank&q=mcq-d77dd3b1ab1dbb492058f5df)
 
 - Up to **50%** of previously independent older adults may need walking aids at **one year** (<a href="?chapter=53#p801">p801</a>).
 
-- Recovery peaks (<a href="?chapter=53#book-figure-53-5">Figure 53-5</a>): depression, upper-extremity activities of daily living, and cognitive function peak by approximately **4 months**; balance and gait plateau at approximately **9 months**; and lower-extremity activities and instrumental tasks continue recovering for approximately **1 year** (<a href="?chapter=53#p800">p800</a>).
+- Recovery peaks (<a href="?chapter=53#book-figure-53-5">Figure 53-5</a>): depression, upper-extremity activities of daily living, and cognitive function peak by approximately **4 months**; balance and gait plateau at approximately **9 months**; and lower-extremity activities and instrumental tasks continue recovering for approximately **1 year** (<a href="?chapter=53#p800">p800</a>). *Asked May 2024.*
 
 - Depressive symptoms may be reported for **up to 6 months** after fracture; patients with even transient symptoms tend to recover less well than those with none (<a href="?chapter=53#p799">p799</a>). *Asked June 2022.*
 

@@ -364,9 +364,9 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 - An **ICD** is for primary prevention in NYHA class II to III HFrEF with ejection fraction **35% or less**, or secondary prevention after cardiac arrest from ventricular tachycardia or fibrillation; a meta-analysis suggests benefit declines with age (<a href="?chapter=76#p1184">p1184</a>). *Asked June 2023.*
 
-- Cardiac resynchronization therapy is indicated in NYHA class **II to IV** HFrEF with a left ventricular ejection fraction of **35% or less** and a QRS duration of **150 ms or longer** (<a href="?chapter=76#p1184">p1184</a>).
+- Cardiac resynchronization therapy is indicated in NYHA class **II to IV** HFrEF with a left ventricular ejection fraction of **35% or less** and a QRS duration of **150 ms or longer** (<a href="?chapter=76#p1184">p1184</a>). *Asked May 2024.*
 
-- In selected end-stage refractory HFrEF, including patients in their **70s and early 80s**, an **LVAD** as bridge or destination therapy improves symptoms, quality of life and survival; most transplant centers exclude patients older than 70 to 75 years (<a href="?chapter=76#p1189">p1189</a>–<a href="?chapter=76#p1190">p1190</a>). *Asked 2020.*
+- In selected end-stage refractory HFrEF, including patients in their **70s and early 80s**, an **LVAD** as bridge or destination therapy improves symptoms, quality of life and survival; most transplant centers exclude patients older than 70 to 75 years (<a href="?chapter=76#p1189">p1189</a>–<a href="?chapter=76#p1190">p1190</a>). *Asked June 2025, 2020.*
 
 - Five-year heart failure survival in older adults is **less than 50%**, and fewer than **25%** of patients aged **80 years or older** hospitalized with heart failure survive more than **5 years** (<a href="?chapter=76#p1190">p1190</a>).
 

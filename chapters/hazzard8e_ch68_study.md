@@ -184,7 +184,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 
 **Acetaminophen and NSAIDs**
 
-- Acetaminophen is dosed at **500 to 1,000 mg** every **6 hours**, with a maximum total daily dose of **4,000 mg** (reduced to **2,000 to 3,000 mg** in hepatic impairment or a history of alcohol use) (<a href="?chapter=68#p1062">p1062</a>).
+- Acetaminophen is dosed at **500 to 1,000 mg** every **6 hours**, with a maximum total daily dose of **4,000 mg** (reduced to **2,000 to 3,000 mg** in hepatic impairment or a history of alcohol use) (<a href="?chapter=68#p1062">p1062</a>). *Asked June 2025.*
 
 - Table 68-7 (Beers 2019) marks **indomethacin and ketorolac** as outright "avoid" drugs for high risk of gastrointestinal toxicity and acute kidney injury; ibuprofen, naproxen, meloxicam, diclofenac and nabumetone carry the milder "avoid long-term use" warning (<a href="?chapter=68#p1063">p1063</a>).
 
@@ -222,7 +222,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 
 - Current practice (not the book): renal impairment is not a labeled contraindication for gabapentin or pregabalin; both need renal dose reduction, including at CrCl **<15 mL/min**, with supplemental doses after hemodialysis (US labels).
 
-- Carbamazepine is dosed at **200 to 400 mg** twice daily (maximum **1,200 mg** per day); because it risks hyponatremia, monitor serum sodium and drug levels (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>).
+- Carbamazepine is dosed at **200 to 400 mg** twice daily (maximum **1,200 mg** per day); because it risks hyponatremia, monitor serum sodium and drug levels (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
 
 - Current practice (not the book): **HLA-B&#42;15:02** is linked to SJS/TEN with carbamazepine or oxcarbazepine and is more frequent in several East, Southeast and South Asian populations; **HLA-A&#42;31:01** is linked to wider carbamazepine reactions across several ancestries (CPIC). Carbamazepine may lower warfarin exposure.
 

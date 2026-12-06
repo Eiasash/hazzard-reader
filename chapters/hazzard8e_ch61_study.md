@@ -141,6 +141,7 @@ Exercise, gait training and physical therapy support mobility; not from Hazzard 
 - Clinically established PD (MDS **2015**) needs bradykinesia, no exclusion criterion and **at least two of four** supportive findings: levodopa response, levodopa-induced dyskinesia, rest tremor, olfactory loss or cardiac sympathetic denervation (<a href="?chapter=61#p940">p940</a>). *Asked September 2024.*
 
 - Current practice (not the book): MDS 2015 defines motor parkinsonism as bradykinesia plus rest tremor or rigidity. Clinically established PD: no absolute exclusions, at least two supportive criteria, no red flags; probable PD allows up to two red flags, each counterbalanced by a supportive criterion.
+- Across the PD diagnostic criteria **bradykinesia** must be present; the **UK Brain Bank** criteria also use **postural instability** as an inclusion criterion, whereas the Gelb criteria deemphasize it (<a href="?chapter=61#p939">p939</a>–<a href="?chapter=61#p940">940</a>). *Asked June 2023.*
 
 - PD often begins gradually and **asymmetrically**, and a predominant **rest tremor** favors it; essential tremor is not typically present at rest and shows on holding the arms out and with action (<a href="?chapter=61#p939">pp939</a>–<a href="?chapter=61#p940">940</a>). *Asked June 2026, May 2024.*
 
@@ -158,7 +159,7 @@ Exercise, gait training and physical therapy support mobility; not from Hazzard 
 
 - In trials, dopamine agonists caused **fewer dyskinesias and less wearing-off** than levodopa, but hallucinations, confusion and psychosis were more frequent with them, particularly in older adults (<a href="?chapter=61#p944">p944</a>). *Asked June 2025.*
 
-- Levodopa is safer than a dopamine agonist in patients older than **70 years** (<a href="?chapter=61#p944">p944</a>).
+- Levodopa is safer than a dopamine agonist in patients older than **70 years** (<a href="?chapter=61#p944">p944</a>). *Asked May 2024.*
 
 - Current practice (not the book): carbidopa/levodopa products can cause vitamin B6 deficiency and associated seizures; check vitamin B6 before treatment, periodically during treatment and if symptoms suggest deficiency, and supplement when needed (FDA safety communication, March 2026).
 

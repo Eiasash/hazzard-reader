@@ -202,7 +202,7 @@ Depression that is medically complex, accompanied by cognitive impairment, or ma
 
 - Modern **ECT is safe, with few side effects**, and is by far the **most effective** treatment for depression (<a href="?chapter=65#p1014">p1014</a>). *Asked June 2025.*
 
-- Electroconvulsive therapy achieves response rates over **80%** and remission rates over **60%** in most studies, and short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>).
+- Electroconvulsive therapy achieves response rates over **80%** and remission rates over **60%** in most studies, and short-term memory loss almost always resolves within a few weeks (<a href="?chapter=65#p1014">p1014</a>). *Asked May 2024.*
 
 - Hazzard gives the average initial ECT course as **3–6 treatments per week for 2–4 weeks** (<a href="?chapter=65#p1014">p1014</a>).
 
