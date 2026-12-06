@@ -2917,7 +2917,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "A stroke can impair swallowing and blunt the cough response. **Silent aspiration can occur in roughly one-third of stroke patients with dysphagia.** That percentage applies to people with a swallowing disorder, not to all stroke survivors.\n\n**A. Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. The 2016 AHA/ASA guideline reported about 25% at hospital discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage.\n**B. Shoulder pain in 10% with arm weakness.** Painful hemiplegic shoulders are common. Reported poststroke estimates of roughly 34% to 84% substantially exceed 10%, although cohorts differ.\n**C. Depression in 5%.** Reported rates vary widely with diagnostic method and timing, but 5% markedly understates the usual burden.\n**D. Silent aspiration in about 30% with dysphagia.** Lack of coughing does not prove that swallowing is safe.\n\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907.",
+    "explanation": "A stroke can impair swallowing and blunt the cough response. **Silent aspiration can occur in roughly one-third of stroke patients with dysphagia.** That percentage applies to people with a swallowing disorder, not to all stroke survivors.\n\n**A. Urinary incontinence in about 25% at one year.** Estimates depend on continence before stroke, disability, setting and definition. The 2016 AHA/ASA guideline reported about 25% at hospital discharge and 15% at one year. A six-month population comparison alone cannot settle the one-year percentage.\n**B. Shoulder pain in 10% with arm weakness.** Painful hemiplegic shoulders are common. Reported poststroke estimates of roughly 34% to 84% substantially exceed 10%, although cohorts differ.\n**C. Depression in 5%.** Reported rates vary widely with diagnostic method and timing, but 5% markedly understates the usual burden.\n**D. Silent aspiration in about 30% with dysphagia.** Lack of coughing does not prove that swallowing is safe.\n\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907.\nCurrent practice (not the book): the AHA/ASA 2026 rehabilitation guideline gives depression in nearly one-third of stroke survivors and hemiplegic shoulder pain in 22% to 47%, both well above the 5% and 10% in options C and B; screen early for depression with a validated tool (Richards et al., Stroke, 2026).",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 20,
@@ -2990,7 +2990,7 @@
         ]
       },
       {
-        "text": "\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907."
+        "text": "\nCurrent practice (AHA/ASA 2026): About 25% have urinary incontinence at hospital discharge and 16% at one year. With incontinence or retention, measure the postvoid residual by bladder scan or catheterization to guide care (class 1, B-NR, p e530).\n\nReference · Hazzard 8e, p. 831. Winstein et al., Stroke 2016, p e106. Richards et al., Stroke 2026, p e530 (doi:10.1161/STR.0000000000000536). First-ever stroke continence cohort, PMID 22321907.\nCurrent practice (not the book): the AHA/ASA 2026 rehabilitation guideline gives depression in nearly one-third of stroke survivors and hemiplegic shoulder pain in 22% to 47%, both well above the 5% and 10% in options C and B; screen early for depression with a validated tool (Richards et al., Stroke, 2026)."
       }
     ]
   },
@@ -4562,7 +4562,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Persistent worry, insomnia and poor concentration can signal late-life anxiety. After limited behavioral response, **citalopram is a reasonable first-line medication among these choices**.\n\n**A. Donepezil.** Targets cognitive symptoms of dementia rather than persistent anxiety.\n**B. Citalopram.** An SSRI can reduce anxiety over time. Consider age-related dosing and QT risk.\n**C. Oxazepam.** Sedation, falls and dependence limit routine first-line use.\n**D. Quetiapine.** An antipsychotic carries important risks in dementia and is not first-line for worry.\n\nReference · Hazzard 8e, pp. 912, 929, 1034.",
+    "explanation": "Persistent worry, insomnia and poor concentration can signal late-life anxiety. After limited behavioral response, **citalopram is a reasonable first-line medication among these choices**.\n\n**A. Donepezil.** Targets cognitive symptoms of dementia rather than persistent anxiety.\n**B. Citalopram.** An SSRI can reduce anxiety over time. Consider age-related dosing and QT risk.\n**C. Oxazepam.** Sedation, falls and dependence limit routine first-line use.\n**D. Quetiapine.** An antipsychotic carries important risks in dementia and is not first-line for worry.\n\nReference · Hazzard 8e, pp. 912, 929, 1034.\nCurrent practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria advise avoiding benzodiazepines in older adults and state that shorter-acting benzodiazepines (such as oxazepam) are not safer than long-acting ones for falls and fractures (AGS Beers Criteria, 2023).",
     "ref": "Hazzard 7e · p. 1076",
     "images": [],
     "topic": 6,
@@ -4630,7 +4630,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 912, 929, 1034."
+        "text": "\nReference · Hazzard 8e, pp. 912, 929, 1034.\nCurrent practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria advise avoiding benzodiazepines in older adults and state that shorter-acting benzodiazepines (such as oxazepam) are not safer than long-acting ones for falls and fractures (AGS Beers Criteria, 2023)."
       }
     ]
   },
@@ -4747,7 +4747,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "After a stroke, weakness and altered muscle tone can leave the humeral head poorly supported. An unprotected arm can sublux, while prolonged immobility can shorten the shoulder’s soft tissues.\n\n**Support and position the arm to limit subluxation, using a fitted sling when indicated, and begin gentle range-of-motion work to prevent contracture.**\n\n**A. Arm support and range-of-motion exercises.** Support protects the joint during positioning and transfers. Guided movement preserves range without pulling on the weak arm.\n**B. Pregabalin for presumed central pain.** Central poststroke pain is a distinct syndrome. Shoulder pain in a newly hemiplegic limb calls first for assessment of position, tone and joint mechanics.\n**C. Wait six months before electrical stimulation.** Electrical stimulation can be an adjunct for selected patients. Six months describes possible persistence of benefit, not a waiting period before treatment.\n**D. Reduce rehabilitation until the pain subsides.** Adapt loading and handling to the painful shoulder. Withholding appropriate movement allows stiffness and contracture to develop.\n\nReference · Hazzard 8e, p. 831.",
+    "explanation": "After a stroke, weakness and altered muscle tone can leave the humeral head poorly supported. An unprotected arm can sublux, while prolonged immobility can shorten the shoulder’s soft tissues.\n\n**Support and position the arm to limit subluxation, using a fitted sling when indicated, and begin gentle range-of-motion work to prevent contracture.**\n\n**A. Arm support and range-of-motion exercises.** Support protects the joint during positioning and transfers. Guided movement preserves range without pulling on the weak arm.\n**B. Pregabalin for presumed central pain.** Central poststroke pain is a distinct syndrome. Shoulder pain in a newly hemiplegic limb calls first for assessment of position, tone and joint mechanics.\n**C. Wait six months before electrical stimulation.** Electrical stimulation can be an adjunct for selected patients. Six months describes possible persistence of benefit, not a waiting period before treatment.\n**D. Reduce rehabilitation until the pain subsides.** Adapt loading and handling to the painful shoulder. Withholding appropriate movement allows stiffness and contracture to develop.\n\nReference · Hazzard 8e, p. 831.\nCurrent practice (not the book): for spastic shoulder muscles after stroke, botulinum toxin injection can be useful; overhead pulley exercises are not recommended because they can harm the shoulder (Richards et al., Stroke, 2026).",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 36,
@@ -4815,7 +4815,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 831."
+        "text": "\nReference · Hazzard 8e, p. 831.\nCurrent practice (not the book): for spastic shoulder muscles after stroke, botulinum toxin injection can be useful; overhead pulley exercises are not recommended because they can harm the shoulder (Richards et al., Stroke, 2026)."
       }
     ]
   },
@@ -9157,7 +9157,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Deep brain stimulation uses an implanted electrode to change activity in motor circuits. It can reduce time spent immobile between doses and troublesome involuntary movements during treatment.\n\n**Refer the 83-year-old with on–off fluctuations, dyskinesias and preserved cognition for specialist assessment.** His disabling symptoms are ones stimulation can improve.\n\n**A. Dementia and hallucinations.** Significant cognitive impairment makes an operation a poor choice, and stimulation can worsen cognition.\n**B. Neuroleptic-induced parkinsonism.** A dopamine-blocking drug can produce rigidity and slowness. Reviewing the causative treatment addresses that mechanism.\n**C. Vascular parkinsonism.** Cerebrovascular injury produces a secondary motor syndrome. The expected benefit of stimulation for idiopathic Parkinson disease does not extend to this presentation.\n**D. Fluctuations with preserved cognition.** The reason to assess him is the disabling variation in motor function. Referral allows his operative risk and likely benefit to be judged individually.\n\nReference · Hazzard 8e, pp. 940, 949.",
+    "explanation": "Deep brain stimulation uses an implanted electrode to change activity in motor circuits. It can reduce time spent immobile between doses and troublesome involuntary movements during treatment.\n\n**Refer the 83-year-old with on–off fluctuations, dyskinesias and preserved cognition for specialist assessment.** His disabling symptoms are ones stimulation can improve.\n\n**A. Dementia and hallucinations.** Significant cognitive impairment makes an operation a poor choice, and stimulation can worsen cognition.\n**B. Neuroleptic-induced parkinsonism.** A dopamine-blocking drug can produce rigidity and slowness. Reviewing the causative treatment addresses that mechanism.\n**C. Vascular parkinsonism.** Cerebrovascular injury produces a secondary motor syndrome. The expected benefit of stimulation for idiopathic Parkinson disease does not extend to this presentation.\n**D. Fluctuations with preserved cognition.** The reason to assess him is the disabling variation in motor function. Referral allows his operative risk and likely benefit to be judged individually.\n\nReference · Hazzard 8e, pp. 940, 949.\nCurrent practice (not the book): subthalamic nucleus deep brain stimulation should be offered to eligible patients with fluctuations not controlled by oral drugs, can be offered once early fluctuations appear, and should not be offered in early Parkinson disease without fluctuations (European Academy of Neurology and Movement Disorder Society–European Section [EAN/MDS-ES] guideline, 2022).",
     "ref": "Hazzard 7e · p. 3129",
     "images": [],
     "topic": 40,
@@ -9230,7 +9230,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 940, 949."
+        "text": "\nReference · Hazzard 8e, pp. 940, 949.\nCurrent practice (not the book): subthalamic nucleus deep brain stimulation should be offered to eligible patients with fluctuations not controlled by oral drugs, can be offered once early fluctuations appear, and should not be offered in early Parkinson disease without fluctuations (European Academy of Neurology and Movement Disorder Society–European Section [EAN/MDS-ES] guideline, 2022)."
       }
     ]
   },
@@ -193923,7 +193923,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Behavioral symptoms of dementia are treated first with non-drug measures, and antipsychotics give only modest benefit while carrying a boxed mortality warning in dementia. Determine danger and distress after looking for medical and environmental causes.\n\n**Aggression that causes harm or risks harm to self or others is one of the three exceptions in which Hazzard allows a psychotropic, such as an antipsychotic, before other efforts have been tried.** Even then, start low, define the target and reassess regularly.\n\n**A. Psychotherapy in severe dementia** Psychotherapy is useful mainly in early dementia, for patients who are demoralized, depressed or anxious, not as the treatment of choice in severe dementia.\n**B. Class-wide first-line approval** Hazzard states that no drug had US Food and Drug Administration (FDA) approval for neuropsychiatric symptoms of dementia and that non-drug approaches are first-line; the later approval of brexpiprazole covers only agitation in Alzheimer dementia and does not make atypical antipsychotics a first-line class.\n**C. Risk of harm** Danger changes the benefit–risk balance. Define a target, discuss risks and reassess the need for treatment.\n**D. High-dose initiation** Start at a low dose and titrate slowly to the minimum effective dose; mortality risk is highest soon after starting and appears dose-dependent.\n\nReference · Hazzard 8e, pp. 925, 927.",
+    "explanation": "Behavioral symptoms of dementia are treated first with non-drug measures, and antipsychotics give only modest benefit while carrying a boxed mortality warning in dementia. Determine danger and distress after looking for medical and environmental causes.\n\n**Aggression that causes harm or risks harm to self or others is one of the three exceptions in which Hazzard allows a psychotropic, such as an antipsychotic, before other efforts have been tried.** Even then, start low, define the target and reassess regularly.\n\n**A. Psychotherapy in severe dementia** Psychotherapy is useful mainly in early dementia, for patients who are demoralized, depressed or anxious, not as the treatment of choice in severe dementia.\n**B. Class-wide first-line approval** Hazzard states that no drug had US Food and Drug Administration (FDA) approval for neuropsychiatric symptoms of dementia and that non-drug approaches are first-line; the later approval of brexpiprazole covers only agitation in Alzheimer dementia and does not make atypical antipsychotics a first-line class.\n**C. Risk of harm** Danger changes the benefit–risk balance. Define a target, discuss risks and reassess the need for treatment.\n**D. High-dose initiation** Start at a low dose and titrate slowly to the minimum effective dose; mortality risk is highest soon after starting and appears dose-dependent.\n\nReference · Hazzard 8e, pp. 925, 927.\nCurrent practice (not the book): in April 2026 the FDA also approved extended-release dextromethorphan-bupropion (Auvelity) for agitation associated with Alzheimer dementia, the first approved treatment for this condition that is not an antipsychotic; it is not for as-needed use (FDA, 2026).",
     "ref": "Hazzard 8e · p. 927",
     "images": [],
     "topic": 6,
@@ -193994,7 +193994,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 925, 927."
+        "text": "\nReference · Hazzard 8e, pp. 925, 927.\nCurrent practice (not the book): in April 2026 the FDA also approved extended-release dextromethorphan-bupropion (Auvelity) for agitation associated with Alzheimer dementia, the first approved treatment for this condition that is not an antipsychotic; it is not for as-needed use (FDA, 2026)."
       }
     ]
   },
@@ -197519,7 +197519,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Preventing community falls often means rehearsing the movements needed to stay upright when balance is challenged. **A well-designed exercise program has the strongest support among these choices.**\n\n**A. Exercise training** — Programs that challenge balance, with at least three prescribed hours per week, showed larger reductions. Benefit also occurred beyond age 75.\n**B. Vitamin D** — Routine supplementation did not prevent falls in community-dwelling older adults, including people with low levels. Residential care is a different setting.\n**C. Multifocal lenses** — Their lower segments can blur a stair or ground-level obstacle. Specific outdoor-active wearers benefited from single-distance lenses with counseling.\n**D. Reduce fall-risk medications** — Reviewing medicines is clinically appropriate. Withdrawal alone did not significantly reduce falls when trials of medication withdrawal alone were pooled.\n\nReference · Hazzard 8e, pp. 638–639, Table 43-3.",
+    "explanation": "Preventing community falls often means rehearsing the movements needed to stay upright when balance is challenged. **A well-designed exercise program has the strongest support among these choices.**\n\n**A. Exercise training** — Programs that challenge balance, with at least three prescribed hours per week, showed larger reductions. Benefit also occurred beyond age 75.\n**B. Vitamin D** — Routine supplementation did not prevent falls in community-dwelling older adults, including people with low levels. Residential care is a different setting.\n**C. Multifocal lenses** — Their lower segments can blur a stair or ground-level obstacle. Specific outdoor-active wearers benefited from single-distance lenses with counseling.\n**D. Reduce fall-risk medications** — Reviewing medicines is clinically appropriate. Withdrawal alone did not significantly reduce falls when trials of medication withdrawal alone were pooled.\n\nReference · Hazzard 8e, pp. 638–639, Table 43-3.\nCurrent practice (not the book): the World Falls Guidelines prescribe balance-challenging and functional exercise (for example sit-to-stand and stepping), 3 or more sessions a week, individualised and progressed in intensity for at least 12 weeks and continued for greater effect, adding tai chi and/or progressive resistance training where feasible; in long-term care they recommend individualised supervised exercise (World Falls Guidelines, 2022).",
     "ref": "Hazzard 8e · p. 638-639",
     "images": [],
     "topic": 4,
@@ -197587,7 +197587,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 638–639, Table 43-3."
+        "text": "\nReference · Hazzard 8e, pp. 638–639, Table 43-3.\nCurrent practice (not the book): the World Falls Guidelines prescribe balance-challenging and functional exercise (for example sit-to-stand and stepping), 3 or more sessions a week, individualised and progressed in intensity for at least 12 weeks and continued for greater effect, adding tai chi and/or progressive resistance training where feasible; in long-term care they recommend individualised supervised exercise (World Falls Guidelines, 2022)."
       }
     ],
     "sourceOptionOrder": true
@@ -199251,7 +199251,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A fall-risk screen should directly observe mobility tasks that require balance. **The Timed Up and Go is the validated screen among these options**, with limited ability to predict a future fall by time alone.\n\n**A. Timed Up and Go** — Observe rising, walking three metres, turning and sitting. Record the quality as well as timing and investigate abnormal performance.\n**B. Barthel Index** — This summarizes need for help with basic activities. It does not administer a standardized dynamic balance task.\n**C. Functional Independence Measure** — FIM grades assistance across motor and cognitive tasks during rehabilitation. It answers a broader disability question.\n**D. Fried frailty phenotype** — This identifies physical frailty through features such as weakness, slowness and low activity. It is not the fall screen requested.\n\nReference · Hazzard 8e, p. 637, Table 43-2.",
+    "explanation": "A fall-risk screen should directly observe mobility tasks that require balance. **The Timed Up and Go is the validated screen among these options**, with limited ability to predict a future fall by time alone.\n\n**A. Timed Up and Go** — Observe rising, walking three metres, turning and sitting. Record the quality as well as timing and investigate abnormal performance.\n**B. Barthel Index** — This summarizes need for help with basic activities. It does not administer a standardized dynamic balance task.\n**C. Functional Independence Measure** — FIM grades assistance across motor and cognitive tasks during rehabilitation. It answers a broader disability question.\n**D. Fried frailty phenotype** — This identifies physical frailty through features such as weakness, slowness and low activity. It is not the fall screen requested.\n\nReference · Hazzard 8e, p. 637, Table 43-2.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022).",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -199319,7 +199319,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 637, Table 43-2."
+        "text": "\nReference · Hazzard 8e, p. 637, Table 43-2.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022)."
       }
     ]
   },
@@ -200670,7 +200670,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "In chronic obstructive pulmonary disease (COPD), pneumococcal vaccination has been shown to reduce exacerbations, community-acquired pneumonia, and bacteremia.\n\n**One dose of PCV13 followed by one dose of PPSV23 (Pneumovax) is the pneumococcal schedule described in Hazzard 8e for adults older than 65 years with COPD.**\n\n**A. One dose of PCV13 and one dose of Pneumovax.** Hazzard 8e recommends sequential 13-valent conjugate vaccine (PCV13) followed 6 to 12 months later by the 23-valent polysaccharide vaccine (PPSV23) for adults older than 65; updated Israel Ministry of Health guidance now uses a single dose of the 20-valent conjugate vaccine (PCV20) for eligible older adults.\n**B. Either vaccine every five years.** Repeating a single product every five years is not part of the recommended pneumococcal schedule.\n**C. Both vaccines every five years.** Routine five-year revaccination with both PCV13 and PPSV23 is not recommended.\n**D. Repeat both every five years plus Hib.** Routine Haemophilus influenzae type b vaccination is not indicated for COPD alone, and repeating both pneumococcal vaccines every five years is incorrect.\n\nReference · Hazzard 8e, pp. 165, 1256; Israel Ministry of Health, Pneumococcal Vaccine guidance.",
+    "explanation": "In chronic obstructive pulmonary disease (COPD), pneumococcal vaccination has been shown to reduce exacerbations, community-acquired pneumonia, and bacteremia.\n\n**One dose of PCV13 followed by one dose of PPSV23 (Pneumovax) is the pneumococcal schedule described in Hazzard 8e for adults older than 65 years with COPD.**\n\n**A. One dose of PCV13 and one dose of Pneumovax.** Hazzard 8e recommends sequential 13-valent conjugate vaccine (PCV13) followed 6 to 12 months later by the 23-valent polysaccharide vaccine (PPSV23) for adults older than 65; updated Israel Ministry of Health guidance now uses a single dose of the 20-valent conjugate vaccine (PCV20) for eligible older adults.\n**B. Either vaccine every five years.** Repeating a single product every five years is not part of the recommended pneumococcal schedule.\n**C. Both vaccines every five years.** Routine five-year revaccination with both PCV13 and PPSV23 is not recommended.\n**D. Repeat both every five years plus Hib.** Routine Haemophilus influenzae type b vaccination is not indicated for COPD alone, and repeating both pneumococcal vaccines every five years is incorrect.\n\nReference · Hazzard 8e, pp. 165, 1256; Israel Ministry of Health, Pneumococcal Vaccine guidance.\nCurrent practice (not the book): GOLD (Global Initiative for Chronic Obstructive Lung Disease) now recommends a single dose of a pneumococcal conjugate vaccine, PCV20 or PCV21 (20- or 21-valent), for people with chronic obstructive pulmonary disease (COPD); respiratory syncytial virus (RSV) vaccine for everyone aged 75 or older not previously vaccinated and for those aged 50–74 with a risk factor such as chronic lung disease; annual influenza vaccine; COVID-19 vaccine per national recommendations; Tdap (tetanus, diphtheria, pertussis) for those not vaccinated in adolescence; and routine herpes zoster vaccine (GOLD, 2027).",
     "ref": "Hazzard 8e · p. 1255-1256,165",
     "images": [],
     "topic": 21,
@@ -200746,7 +200746,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 165, 1256; Israel Ministry of Health, Pneumococcal Vaccine guidance."
+        "text": "\nReference · Hazzard 8e, pp. 165, 1256; Israel Ministry of Health, Pneumococcal Vaccine guidance.\nCurrent practice (not the book): GOLD (Global Initiative for Chronic Obstructive Lung Disease) now recommends a single dose of a pneumococcal conjugate vaccine, PCV20 or PCV21 (20- or 21-valent), for people with chronic obstructive pulmonary disease (COPD); respiratory syncytial virus (RSV) vaccine for everyone aged 75 or older not previously vaccinated and for those aged 50–74 with a risk factor such as chronic lung disease; annual influenza vaccine; COVID-19 vaccine per national recommendations; Tdap (tetanus, diphtheria, pertussis) for those not vaccinated in adolescence; and routine herpes zoster vaccine (GOLD, 2027)."
       }
     ]
   },
@@ -207480,7 +207480,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Levodopa is a dopamine precursor that can enter the brain and relieve parkinsonian motor symptoms. A peripheral decarboxylase inhibitor such as carbidopa limits conversion before levodopa reaches the brain.\n\n**Start levodopa with a peripheral decarboxylase inhibitor for the troublesome motor symptoms.** At age 78 it has a more favorable balance of motor efficacy and neuropsychiatric tolerability than a dopamine agonist.\n\n**A. Amantadine.** Its principal role is as an adjunct, especially for levodopa-induced dyskinesia. It can provoke confusion and hallucinations in older adults.\n**B. Pramipexole.** This agonist can improve movement, but hallucinations, confusion and sleepiness are more common than with levodopa.\n**C. Levodopa.** It is the most effective oral motor treatment and can improve a parkinsonian tremor. The constipation also deserves its own assessment and treatment.\n**D. Entacapone.** It prolongs the effect of levodopa and is useful when benefit wears off. It requires levodopa to act as an adjunct.\n\nReference · Hazzard 8e, pp. 939, 943–944, 948.",
+    "explanation": "Levodopa is a dopamine precursor that can enter the brain and relieve parkinsonian motor symptoms. A peripheral decarboxylase inhibitor such as carbidopa limits conversion before levodopa reaches the brain.\n\n**Start levodopa with a peripheral decarboxylase inhibitor for the troublesome motor symptoms.** At age 78 it has a more favorable balance of motor efficacy and neuropsychiatric tolerability than a dopamine agonist.\n\n**A. Amantadine.** Its principal role is as an adjunct, especially for levodopa-induced dyskinesia. It can provoke confusion and hallucinations in older adults.\n**B. Pramipexole.** This agonist can improve movement, but hallucinations, confusion and sleepiness are more common than with levodopa.\n**C. Levodopa.** It is the most effective oral motor treatment and can improve a parkinsonian tremor. The constipation also deserves its own assessment and treatment.\n**D. Entacapone.** It prolongs the effect of levodopa and is useful when benefit wears off. It requires levodopa to act as an adjunct.\n\nReference · Hazzard 8e, pp. 939, 943–944, 948.\nCurrent practice (not the book): the American Academy of Neurology (AAN) recommends levodopa as the preferred first dopaminergic drug for most people with early Parkinson disease, and advises against starting a dopamine agonist after age 70 or with cognitive impairment, sleepiness or hallucinations (AAN guideline, 2021).",
     "ref": "Hazzard 8e · p. 943",
     "images": [],
     "topic": 40,
@@ -207548,7 +207548,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 939, 943–944, 948."
+        "text": "\nReference · Hazzard 8e, pp. 939, 943–944, 948.\nCurrent practice (not the book): the American Academy of Neurology (AAN) recommends levodopa as the preferred first dopaminergic drug for most people with early Parkinson disease, and advises against starting a dopamine agonist after age 70 or with cognitive impairment, sleepiness or hallucinations (AAN guideline, 2021)."
       }
     ]
   },
@@ -209931,7 +209931,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Loss of 4.5 kg in a month raises concern for insufficient energy and protein during wound repair. Translate a weight-based target into the patient's actual daily intake.\n\n**For a 60-kg patient, 90 g of protein/day is 1.5 g/kg/day.** It reaches the upper end of the 1.3–1.5 g/kg/day healing range and should be accompanied by adequate energy.\n\n**A. Vitamin C 1,000 mg.** High-dose vitamin C alone lacks a demonstrated healing benefit in a person without a specific deficiency and leaves protein intake unaddressed.\n**B. Vitamin E 200 mg.** Additional vitamin E is not a replacement for protein-energy repletion in a patient losing weight.\n**C. Leucine 400 mg.** A small amount of one amino acid cannot supply the complete daily protein target.\n**D. Protein 90 g/day.** The calculated range is 78–90 g/day at this weight. Assess tolerability, actual intake and the energy available to support healing.\n\nReference · Hazzard 8e, p. 692.",
+    "explanation": "Loss of 4.5 kg in a month raises concern for insufficient energy and protein during wound repair. Translate a weight-based target into the patient's actual daily intake.\n\n**For a 60-kg patient, 90 g of protein/day is 1.5 g/kg/day.** It reaches the upper end of the 1.3–1.5 g/kg/day healing range and should be accompanied by adequate energy.\n\n**A. Vitamin C 1,000 mg.** High-dose vitamin C alone lacks a demonstrated healing benefit in a person without a specific deficiency and leaves protein intake unaddressed.\n**B. Vitamin E 200 mg.** Additional vitamin E is not a replacement for protein-energy repletion in a patient losing weight.\n**C. Leucine 400 mg.** A small amount of one amino acid cannot supply the complete daily protein target.\n**D. Protein 90 g/day.** The calculated range is 78–90 g/day at this weight. Assess tolerability, actual intake and the energy available to support healing.\n\nReference · Hazzard 8e, p. 692.\nCurrent practice (not the book): The international guideline now cites protein 1.2–1.5 g/kg/day for older adults (72–90 g/day at 60 kg) and estimates energy at about 25–30 kcal/kg/day; 90 g/day still fits. (International Pressure Injury Guideline, fourth edition, 2026).",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -209999,7 +209999,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 692."
+        "text": "\nReference · Hazzard 8e, p. 692.\nCurrent practice (not the book): The international guideline now cites protein 1.2–1.5 g/kg/day for older adults (72–90 g/day at 60 kg) and estimates energy at about 25–30 kcal/kg/day; 90 g/day still fits. (International Pressure Injury Guideline, fourth edition, 2026)."
       }
     ],
     "sourceOptionOrder": true
@@ -210957,7 +210957,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets one of six specified health-care exposure criteria. Hazzard notes that the concept is under scrutiny and that many authors prefer an approach based on individual risk factors for resistant organisms and on illness severity.\n\n**A patient receiving chronic hemodialysis meets the HCAP definition, because chronic dialysis within the preceding 30 days is one of its six criteria.**\n\n**A. Hospital discharge six months ago.** The HCAP criterion specifies hospitalization for 2 or more days within the preceding 90 days; six months falls outside that window.\n**B. Hemodialysis.** Chronic dialysis within 30 days is one of the six defining HCAP criteria.\n**C. Assisted living.** Living in assisted living alone is distinct from residence in a nursing home or extended-care facility.\n**D. Oral amoxicillin–clavulanate two weeks earlier.** Recent oral outpatient antibiotics do not meet the home infusion therapy criterion.\n\nReference · Hazzard 8e, p. 1682.",
+    "explanation": "Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets one of six specified health-care exposure criteria. Hazzard notes that the concept is under scrutiny and that many authors prefer an approach based on individual risk factors for resistant organisms and on illness severity.\n\n**A patient receiving chronic hemodialysis meets the HCAP definition, because chronic dialysis within the preceding 30 days is one of its six criteria.**\n\n**A. Hospital discharge six months ago.** The HCAP criterion specifies hospitalization for 2 or more days within the preceding 90 days; six months falls outside that window.\n**B. Hemodialysis.** Chronic dialysis within 30 days is one of the six defining HCAP criteria.\n**C. Assisted living.** Living in assisted living alone is distinct from residence in a nursing home or extended-care facility.\n**D. Oral amoxicillin–clavulanate two weeks earlier.** Recent oral outpatient antibiotics do not meet the home infusion therapy criterion.\n\nReference · Hazzard 8e, p. 1682.\nCurrent practice (not the book): ATS/IDSA recommends abandoning the health care–associated pneumonia (HCAP) category; for community-onset pneumonia, nursing-home residence, dialysis or other health-care contact alone does not justify broad-spectrum therapy. Add empiric MRSA (methicillin-resistant Staphylococcus aureus) or Pseudomonas coverage only for locally validated risk factors, especially prior respiratory isolation of these organisms or hospitalization with parenteral antibiotics in the preceding 90 days (ATS/IDSA CAP guideline, 2019).",
     "ref": "Hazzard 8e · p. 1682",
     "images": [],
     "topic": 27,
@@ -211025,7 +211025,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1682."
+        "text": "\nReference · Hazzard 8e, p. 1682.\nCurrent practice (not the book): ATS/IDSA recommends abandoning the health care–associated pneumonia (HCAP) category; for community-onset pneumonia, nursing-home residence, dialysis or other health-care contact alone does not justify broad-spectrum therapy. Add empiric MRSA (methicillin-resistant Staphylococcus aureus) or Pseudomonas coverage only for locally validated risk factors, especially prior respiratory isolation of these organisms or hospitalization with parenteral antibiotics in the preceding 90 days (ATS/IDSA CAP guideline, 2019)."
       }
     ]
   },
@@ -211045,7 +211045,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "An effective home intervention identifies hazards, supports the changes and advises on safe mobility.\n\n**Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist: intensive occupational therapist programs reduced fall risk by 21% overall and by 39% in high-risk groups.** Their effect appears to depend on safe mobility advice and behavior change as well as on modifying the environment.\n\n**A. Home adaptation and removal of hazards** — Identify hazards, involve the older person in setting priorities, and follow up and support the modifications. High-risk individuals benefited most.\n**B. Vitamin D supplementation** — Supplementation does not prevent falls in community-dwelling older adults, even with vitamin D deficiency. Possible benefit in residential care does not answer this question.\n**C. Bifocal glasses** — Looking through the lower segment can blur a floor hazard. Prescribing bifocals is not a general preventive strategy.\n**D. Psychotherapy for fear of falling** — Most cognitive behavioral programs used as sole interventions have not prevented falls in people with fear of falling.\n\nReference · Hazzard 8e, pp. 639–641.",
+    "explanation": "An effective home intervention identifies hazards, supports the changes and advises on safe mobility.\n\n**Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist: intensive occupational therapist programs reduced fall risk by 21% overall and by 39% in high-risk groups.** Their effect appears to depend on safe mobility advice and behavior change as well as on modifying the environment.\n\n**A. Home adaptation and removal of hazards** — Identify hazards, involve the older person in setting priorities, and follow up and support the modifications. High-risk individuals benefited most.\n**B. Vitamin D supplementation** — Supplementation does not prevent falls in community-dwelling older adults, even with vitamin D deficiency. Possible benefit in residential care does not answer this question.\n**C. Bifocal glasses** — Looking through the lower segment can blur a floor hazard. Prescribing bifocals is not a general preventive strategy.\n**D. Psychotherapy for fear of falling** — Most cognitive behavioral programs used as sole interventions have not prevented falls in people with fear of falling.\n\nReference · Hazzard 8e, pp. 639–641.\nCurrent practice (not the book): an updated Cochrane review found that home fall-hazard reduction lowers the rate of falls by 26% overall (rate ratio 0.74; 12 trials, 5,293 people) and by 38% in people selected for higher fall risk (rate ratio 0.62; 9 trials, 1,513 people) (Cochrane review, Clemson et al., 2023).",
     "ref": "Hazzard 8e · p. 639",
     "images": [],
     "topic": 4,
@@ -211113,7 +211113,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 639–641."
+        "text": "\nReference · Hazzard 8e, pp. 639–641.\nCurrent practice (not the book): an updated Cochrane review found that home fall-hazard reduction lowers the rate of falls by 26% overall (rate ratio 0.74; 12 trials, 5,293 people) and by 38% in people selected for higher fall risk (rate ratio 0.62; 9 trials, 1,513 people) (Cochrane review, Clemson et al., 2023)."
       }
     ],
     "sourceOptionOrder": true
@@ -211423,7 +211423,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Table 60-9 lists hyponatremia among the side effects of every selective serotonin reuptake inhibitor (SSRI), together with the syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and of every serotonin norepinephrine reuptake inhibitor (SNRI). It does not list hyponatremia for the other antidepressants in this question.\n\n**Mirtazapine and bupropion are both accepted because Table 60-9 lists hyponatremia for every SSRI and SNRI but not for either of them.**\n\n**A. Sertraline** This SSRI lists hyponatremia and SIADH among its side effects; Hazzard advises assessing for hyponatremia with SSRIs, particularly in older adults.\n**B. Mirtazapine** A noradrenergic and specific serotonergic antidepressant; Table 60-9 does not list hyponatremia among its side effects.\n**C. Venlafaxine** This SNRI lists hyponatremia among its side effects, along with dose-dependent hypertension.\n**D. Bupropion** A norepinephrine and dopamine reuptake inhibitor; Table 60-9 does not list hyponatremia among its side effects.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9.",
+    "explanation": "Table 60-9 lists hyponatremia among the side effects of every selective serotonin reuptake inhibitor (SSRI), together with the syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and of every serotonin norepinephrine reuptake inhibitor (SNRI). It does not list hyponatremia for the other antidepressants in this question.\n\n**Mirtazapine and bupropion are both accepted because Table 60-9 lists hyponatremia for every SSRI and SNRI but not for either of them.**\n\n**A. Sertraline** This SSRI lists hyponatremia and SIADH among its side effects; Hazzard advises assessing for hyponatremia with SSRIs, particularly in older adults.\n**B. Mirtazapine** A noradrenergic and specific serotonergic antidepressant; Table 60-9 does not list hyponatremia among its side effects.\n**C. Venlafaxine** This SNRI lists hyponatremia among its side effects, along with dose-dependent hypertension.\n**D. Bupropion** A norepinephrine and dopamine reuptake inhibitor; Table 60-9 does not list hyponatremia among its side effects.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9.\nCurrent practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria (Table 4) list mirtazapine, with SSRIs, SNRIs and tricyclic antidepressants, among drugs that may cause or worsen SIADH or hyponatremia (use with caution, monitor sodium closely); bupropion is not listed (AGS Beers Criteria, 2023).",
     "ref": "Hazzard 8e · p. 929 · Table 60-9",
     "images": [],
     "topic": 8,
@@ -211506,7 +211506,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9."
+        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9.\nCurrent practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria (Table 4) list mirtazapine, with SSRIs, SNRIs and tricyclic antidepressants, among drugs that may cause or worsen SIADH or hyponatremia (use with caution, monitor sodium closely); bupropion is not listed (AGS Beers Criteria, 2023)."
       }
     ]
   },
@@ -212617,7 +212617,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "The Alternate Step Test measures how fast a person can alternately place the left and right feet onto an 18-cm step.\n\n**Seventeen seconds for eight alternating steps exceeds the ten-second threshold for impaired performance.**\n\n**A. Bone density T-score of −2.7** — This indicates osteoporosis and increases concern about fracture if he falls. It is not a measure of postural control.\n**B. Systolic pressure drop of 10 mm Hg** — This is below the usual definition of postural hypotension (a systolic fall of 20 mm Hg or more), and orthostatic hypotension has only weak evidence as a fall risk factor in community studies.\n**C. Eight steps in 17 seconds** — More than ten seconds indicates impaired performance on this validated community screening task.\n**D. Timed Up and Go in ten seconds** — The community evidence did not support a universal TUG cutoff for predicting falls. This value alone cannot establish increased risk.\n\nReference · Hazzard 8e, pp. 634–635 and 637, Tables 43-1 and 43-2; Chapter 79, p. 1222.",
+    "explanation": "The Alternate Step Test measures how fast a person can alternately place the left and right feet onto an 18-cm step.\n\n**Seventeen seconds for eight alternating steps exceeds the ten-second threshold for impaired performance.**\n\n**A. Bone density T-score of −2.7** — This indicates osteoporosis and increases concern about fracture if he falls. It is not a measure of postural control.\n**B. Systolic pressure drop of 10 mm Hg** — This is below the usual definition of postural hypotension (a systolic fall of 20 mm Hg or more), and orthostatic hypotension has only weak evidence as a fall risk factor in community studies.\n**C. Eight steps in 17 seconds** — More than ten seconds indicates impaired performance on this validated community screening task.\n**D. Timed Up and Go in ten seconds** — The community evidence did not support a universal TUG cutoff for predicting falls. This value alone cannot establish increased risk.\n\nReference · Hazzard 8e, pp. 634–635 and 637, Tables 43-1 and 43-2; Chapter 79, p. 1222.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022).",
     "ref": "Hazzard 8e · p. 637 · Table 43-2",
     "images": [],
     "topic": 4,
@@ -212685,7 +212685,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 634–635 and 637, Tables 43-1 and 43-2; Chapter 79, p. 1222."
+        "text": "\nReference · Hazzard 8e, pp. 634–635 and 637, Tables 43-1 and 43-2; Chapter 79, p. 1222.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022)."
       }
     ]
   },
@@ -212797,7 +212797,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "The Clinical Frailty Scale grades an older adult's fitness and frailty by clinical judgment; its original seven-point version runs from 1 (very fit) to 7 (severely frail).\n\n**Score 7 represents severe frailty: being completely dependent on others for the activities of daily living, or terminally ill, which fits a patient confined to a wheelchair.** Scores 1, 3 and 4 all describe people who are not dependent on others.\n\n**A. Score 1.** Denotes a very fit person who is robust, active, energetic, and exercises regularly.\n**B. Score 3.** Denotes a person who is well with treated comorbid disease and well-controlled symptoms.\n**C. Score 4.** Denotes an apparently vulnerable person who is not frankly dependent but commonly complains of being slowed up or having disease symptoms.\n**D. Score 7.** Denotes severe frailty with complete dependence on others for activities of daily living or terminal illness; the nine-point version (Figure 8-2) likewise defines grade 7 as completely dependent for personal care.\n\nReference · Hazzard 8e, p. 621, Table 42-3, and p. 124, Figure 8-2.",
+    "explanation": "The Clinical Frailty Scale grades an older adult's fitness and frailty by clinical judgment; its original seven-point version runs from 1 (very fit) to 7 (severely frail).\n\n**Score 7 represents severe frailty: being completely dependent on others for the activities of daily living, or terminally ill, which fits a patient confined to a wheelchair.** Scores 1, 3 and 4 all describe people who are not dependent on others.\n\n**A. Score 1.** Denotes a very fit person who is robust, active, energetic, and exercises regularly.\n**B. Score 3.** Denotes a person who is well with treated comorbid disease and well-controlled symptoms.\n**C. Score 4.** Denotes an apparently vulnerable person who is not frankly dependent but commonly complains of being slowed up or having disease symptoms.\n**D. Score 7.** Denotes severe frailty with complete dependence on others for activities of daily living or terminal illness; the nine-point version (Figure 8-2) likewise defines grade 7 as completely dependent for personal care.\n\nReference · Hazzard 8e, p. 621, Table 42-3, and p. 124, Figure 8-2.\nCurrent practice (not the book): Clinical Frailty Scale version 2.0 has 9 levels and renames level 4 from \"vulnerable\" to \"living with very mild frailty\" (5 mild, 6 moderate, 7 severe, 8 very severe frailty, 9 terminally ill) (Rockwood and Theou, 2020).",
     "ref": "Hazzard 8e · p. 621 · Table 42-3",
     "images": [],
     "topic": 3,
@@ -212875,7 +212875,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 621, Table 42-3, and p. 124, Figure 8-2."
+        "text": "\nReference · Hazzard 8e, p. 621, Table 42-3, and p. 124, Figure 8-2.\nCurrent practice (not the book): Clinical Frailty Scale version 2.0 has 9 levels and renames level 4 from \"vulnerable\" to \"living with very mild frailty\" (5 mild, 6 moderate, 7 severe, 8 very severe frailty, 9 terminally ill) (Rockwood and Theou, 2020)."
       }
     ]
   },
@@ -213344,7 +213344,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "The CHA₂DS₂-VASc score adds clinical stroke-risk factors in atrial fibrillation (AF). This woman receives one point each for age 65–74, diabetes, hypertension and female sex.\n\n**Four points correspond to an adjusted stroke risk of 4.0% per year in Table 77-7A.**\n\n**A. 4% per year** — This is the adjusted annual stroke risk the table gives for a score of four, about four strokes per 100 patient-years.\n**B. 15% per year** — The table gives 15.2% per year only at the maximum score of nine points.\n**C. 25% per year** — An estimate of one stroke in four patients per year overstates the risk associated with her four clinical factors.\n**D. 40% per year** — Four points do not mean four chances in ten. The rate is roughly four events per 100 patient-years.\n\nReference · Hazzard 8e, p. 1202, Table 77-7A.",
+    "explanation": "The CHA₂DS₂-VASc score adds clinical stroke-risk factors in atrial fibrillation (AF). This woman receives one point each for age 65–74, diabetes, hypertension and female sex.\n\n**Four points correspond to an adjusted stroke risk of 4.0% per year in Table 77-7A.**\n\n**A. 4% per year** — This is the adjusted annual stroke risk the table gives for a score of four, about four strokes per 100 patient-years.\n**B. 15% per year** — The table gives 15.2% per year only at the maximum score of nine points.\n**C. 25% per year** — An estimate of one stroke in four patients per year overstates the risk associated with her four clinical factors.\n**D. 40% per year** — Four points do not mean four chances in ten. The rate is roughly four events per 100 patient-years.\n\nReference · Hazzard 8e, p. 1202, Table 77-7A.\nCurrent practice (not the book): The 2024 European Society of Cardiology (ESC) guideline uses CHA₂DS₂-VA, which drops the female-sex point, so this woman would score 3 and anticoagulation would still be recommended (score 2 or more); the question asks for the CHA₂DS₂-VASc table, so 4 points and 4.0% per year remain the answer (ESC AF guideline, 2024).",
     "ref": "Hazzard 8e · p. 1202 · Table 77-7",
     "images": [],
     "topic": 41,
@@ -213420,7 +213420,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1202, Table 77-7A."
+        "text": "\nReference · Hazzard 8e, p. 1202, Table 77-7A.\nCurrent practice (not the book): The 2024 European Society of Cardiology (ESC) guideline uses CHA₂DS₂-VA, which drops the female-sex point, so this woman would score 3 and anticoagulation would still be recommended (score 2 or more); the question asks for the CHA₂DS₂-VASc table, so 4 points and 4.0% per year remain the answer (ESC AF guideline, 2024)."
       }
     ]
   },
@@ -215142,7 +215142,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "After a disabling stroke, immobility permits uninterrupted compression of the soft tissue over the heel. A support placed beneath the lower leg spreads the load while holding the heel clear of the mattress.\n\n**Float the heels with a calf-supported pillow or a properly fitted suspension device.** Check that the heel stays clear, especially if a patient moves the pillow.\n\n**A. Turn once in eight hours.** For a dependent patient the usual starting interval in bed is two to three hours, adjusted to the person and support surface.\n**B. Head of bed at 30 degrees most of the day.** Thirty degrees describes a side-lying tilt that avoids direct sacral loading. Keep head elevation as low as medical needs permit to limit sliding and shear.\n**C. Physical restraint in the chair.** Seating alignment, foot support and repositioning address sliding. Restraint does not unload bony prominences.\n**D. Suspend the heels.** Support the calf and confirm complete unloading of each heel. A suspension boot may be more reliable when pillows move.\n\nReference · Hazzard 8e, pp. 683–685.",
+    "explanation": "After a disabling stroke, immobility permits uninterrupted compression of the soft tissue over the heel. A support placed beneath the lower leg spreads the load while holding the heel clear of the mattress.\n\n**Float the heels with a calf-supported pillow or a properly fitted suspension device.** Check that the heel stays clear, especially if a patient moves the pillow.\n\n**A. Turn once in eight hours.** For a dependent patient the usual starting interval in bed is two to three hours, adjusted to the person and support surface.\n**B. Head of bed at 30 degrees most of the day.** Thirty degrees describes a side-lying tilt that avoids direct sacral loading. Keep head elevation as low as medical needs permit to limit sliding and shear.\n**C. Physical restraint in the chair.** Seating alignment, foot support and repositioning address sliding. Restraint does not unload bony prominences.\n**D. Suspend the heels.** Support the calf and confirm complete unloading of each heel. A suspension boot may be more reliable when pillows move.\n\nReference · Hazzard 8e, pp. 683–685.\nCurrent practice (not the book): A heel offloading device suited to the person's mobility is now suggested first; pillows or cushions high enough to keep the heels off the surface are the fallback. (International Pressure Injury Guideline, fourth edition, 2025).",
     "ref": "Hazzard 8e · p. 683-684",
     "images": [],
     "topic": 10,
@@ -215210,7 +215210,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 683–685."
+        "text": "\nReference · Hazzard 8e, pp. 683–685.\nCurrent practice (not the book): A heel offloading device suited to the person's mobility is now suggested first; pillows or cushions high enough to keep the heels off the surface are the fallback. (International Pressure Injury Guideline, fourth edition, 2025)."
       }
     ]
   },
@@ -216590,7 +216590,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Medication may be justified when delirium-related behavior continues to threaten safety or disrupt essential treatment despite supportive care. First assess pain and other reversible causes of apparent agitation.\n**The man with a complex hip fracture who repeatedly tries to climb out and removes medical equipment is at immediate risk.**\n\n**A. Hypoactivity delaying transfer.** Sedation will not restore attention or make a patient ready for rehabilitation.\n**B. Mumbling that disturbs roommates.** Adjust the environment and treat the infection. Roommates' sleep is not an indication for antipsychotic treatment.\n**C. Unsafe climbing and removal of equipment.** Delirious beliefs and repeated dangerous actions persist despite a bedside caregiver. A limited drug trial may permit safe care.\n**D. Resistance during burn dressings.** The specific link to a painful procedure calls for pain assessment, adequate analgesia and explanation before treating it as delirium.\n\nReference · Hazzard 8e, pp. 887–889, Figure 58-2",
+    "explanation": "Medication may be justified when delirium-related behavior continues to threaten safety or disrupt essential treatment despite supportive care. First assess pain and other reversible causes of apparent agitation.\n**The man with a complex hip fracture who repeatedly tries to climb out and removes medical equipment is at immediate risk.**\n\n**A. Hypoactivity delaying transfer.** Sedation will not restore attention or make a patient ready for rehabilitation.\n**B. Mumbling that disturbs roommates.** Adjust the environment and treat the infection. Roommates' sleep is not an indication for antipsychotic treatment.\n**C. Unsafe climbing and removal of equipment.** Delirious beliefs and repeated dangerous actions persist despite a bedside caregiver. A limited drug trial may permit safe care.\n**D. Resistance during burn dressings.** The specific link to a painful procedure calls for pain assessment, adequate analgesia and explanation before treating it as delirium.\n\nReference · Hazzard 8e, pp. 887–889, Figure 58-2\nCurrent practice (not the book): the American Psychiatric Association (APA) recommends antipsychotics only for neuropsychiatric symptoms that cause significant distress or risk of harm, after de-escalation has failed and contributing causes have been addressed, and not to prevent delirium or hasten its resolution; it recommends against benzodiazepines unless there is a specific indication such as alcohol or sedative withdrawal (APA delirium guideline, 2025).",
     "ref": "Hazzard 8e · p. 887",
     "images": [],
     "topic": 5,
@@ -216658,7 +216658,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 887–889, Figure 58-2"
+        "text": "\nReference · Hazzard 8e, pp. 887–889, Figure 58-2\nCurrent practice (not the book): the American Psychiatric Association (APA) recommends antipsychotics only for neuropsychiatric symptoms that cause significant distress or risk of harm, after de-escalation has failed and contributing causes have been addressed, and not to prevent delirium or hasten its resolution; it recommends against benzodiazepines unless there is a specific indication such as alcohol or sedative withdrawal (APA delirium guideline, 2025)."
       }
     ]
   },
@@ -217049,7 +217049,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Increasing dyspnea, sputum volume and purulence suggest a chronic obstructive pulmonary disease (COPD) exacerbation in which an antibiotic can be useful. Ventilatory support is a separate decision driven by gas exchange and respiratory distress.\n\n**Increased dyspnea, sputum volume and purulence without respiratory failure define a moderate exacerbation, treated with short-acting inhaled bronchodilators, a short course of prednisone 40 mg and an oral antibiotic.**\n\n**A. Intravenous steroids and noninvasive ventilation.** The vignette gives no CO₂ retention or respiratory acidosis and no reason the steroid must be intravenous.\n**B. Admission, oxygen and intravenous antibiotics.** A saturation of 91% by itself does not require this combination. Respiratory failure and inability to take oral medication are not described.\n**C. Bronchodilators, prednisone and an oral antibiotic.** These address obstruction, acute inflammation and possible bacterial infection respectively. Reassess the clinical response.\n**D. Increase maintenance therapy and wait until tomorrow.** Reassessing maintenance inhalers after stabilization is important, but it would leave the current purulent exacerbation undertreated.\n\nReference · Hazzard 8e, p. 1260, Table 81-13, and p. 1261.",
+    "explanation": "Increasing dyspnea, sputum volume and purulence suggest a chronic obstructive pulmonary disease (COPD) exacerbation in which an antibiotic can be useful. Ventilatory support is a separate decision driven by gas exchange and respiratory distress.\n\n**Increased dyspnea, sputum volume and purulence without respiratory failure define a moderate exacerbation, treated with short-acting inhaled bronchodilators, a short course of prednisone 40 mg and an oral antibiotic.**\n\n**A. Intravenous steroids and noninvasive ventilation.** The vignette gives no CO₂ retention or respiratory acidosis and no reason the steroid must be intravenous.\n**B. Admission, oxygen and intravenous antibiotics.** A saturation of 91% by itself does not require this combination. Respiratory failure and inability to take oral medication are not described.\n**C. Bronchodilators, prednisone and an oral antibiotic.** These address obstruction, acute inflammation and possible bacterial infection respectively. Reassess the clinical response.\n**D. Increase maintenance therapy and wait until tomorrow.** Reassessing maintenance inhalers after stabilization is important, but it would leave the current purulent exacerbation undertreated.\n\nReference · Hazzard 8e, p. 1260, Table 81-13, and p. 1261.\nCurrent practice (not the book): GOLD now grades an exacerbation (worse dyspnea and/or cough and sputum over up to 14 days) by findings at presentation, not by the treatment given: moderate if at least 3 of 5 are present (dyspnea 5 or more on a 0–10 visual analogue scale, respiratory rate 24/min or more, heart rate 95/min or more, resting oxygen saturation below 92% on room air or a fall of more than 3%, C-reactive protein (CRP) 10 mg/L or more); severe if arterial blood gas also shows hypercapnia with acidosis (partial pressure of arterial carbon dioxide (PaCO2) above 45 mm Hg and pH below 7.35); otherwise mild (GOLD, 2027).",
     "ref": "Hazzard 8e · p. 1260 · Table 81-13",
     "images": [],
     "topic": 21,
@@ -217126,7 +217126,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1260, Table 81-13, and p. 1261."
+        "text": "\nReference · Hazzard 8e, p. 1260, Table 81-13, and p. 1261.\nCurrent practice (not the book): GOLD now grades an exacerbation (worse dyspnea and/or cough and sputum over up to 14 days) by findings at presentation, not by the treatment given: moderate if at least 3 of 5 are present (dyspnea 5 or more on a 0–10 visual analogue scale, respiratory rate 24/min or more, heart rate 95/min or more, resting oxygen saturation below 92% on room air or a fall of more than 3%, C-reactive protein (CRP) 10 mg/L or more); severe if arterial blood gas also shows hypercapnia with acidosis (partial pressure of arterial carbon dioxide (PaCO2) above 45 mm Hg and pH below 7.35); otherwise mild (GOLD, 2027)."
       }
     ]
   },
@@ -219050,7 +219050,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "A household contact with confirmed influenza puts this 72-year-old with asthma at risk of influenza and its complications. The neuraminidase inhibitors zanamivir and oseltamivir are active against influenza A and B and are 70% to 90% effective as prophylaxis.\n\n**Oral oseltamivir is the suitable addition to the vaccine because it prevents influenza after exposure and is active against influenza A and B.** Inhaled zanamivir is less suitable here because it may worsen or provoke respiratory distress in obstructive airway disease such as asthma.\n\n**A. Amantadine.** It is active only against influenza A, currently circulating influenza A strains are predominantly resistant, and its use is no longer recommended.\n**B. Oseltamivir.** An oral neuraminidase inhibitor that is 70% to 90% effective for prophylaxis; it is dosed by renal function, and treatment doses (which differ from prophylaxis doses) are used if she becomes symptomatic.\n**C. Rimantadine.** Like amantadine, it acts only against influenza A, faces predominant resistance and is no longer recommended.\n**D. Vaccine alone, no further treatment.** Antiviral prophylaxis adds protection after exposure; in nursing-home outbreaks the book combines chemoprophylaxis with immunization of those not previously vaccinated.\n\nReference · Hazzard 8e, pp. 1735–1736.",
+    "explanation": "A household contact with confirmed influenza puts this 72-year-old with asthma at risk of influenza and its complications. The neuraminidase inhibitors zanamivir and oseltamivir are active against influenza A and B and are 70% to 90% effective as prophylaxis.\n\n**Oral oseltamivir is the suitable addition to the vaccine because it prevents influenza after exposure and is active against influenza A and B.** Inhaled zanamivir is less suitable here because it may worsen or provoke respiratory distress in obstructive airway disease such as asthma.\n\n**A. Amantadine.** It is active only against influenza A, currently circulating influenza A strains are predominantly resistant, and its use is no longer recommended.\n**B. Oseltamivir.** An oral neuraminidase inhibitor that is 70% to 90% effective for prophylaxis; it is dosed by renal function, and treatment doses (which differ from prophylaxis doses) are used if she becomes symptomatic.\n**C. Rimantadine.** Like amantadine, it acts only against influenza A, faces predominant resistance and is no longer recommended.\n**D. Vaccine alone, no further treatment.** Antiviral prophylaxis adds protection after exposure; in nursing-home outbreaks the book combines chemoprophylaxis with immunization of those not previously vaccinated.\n\nReference · Hazzard 8e, pp. 1735–1736.\nCurrent practice (not the book): in a long-term care facility outbreak, CDC recommends antiviral chemoprophylaxis for all residents, including vaccinated ones, for at least 2 weeks and until 1 week after the last known case; in the US, a single oral dose of baloxavir is FDA-approved for post-exposure prophylaxis from age 5 within 48 hours of contact; in hospitalized influenza, treatment may still help when started more than 48 hours after onset (CDC, 2026).",
     "ref": "Hazzard 8e · p. 1736",
     "images": [],
     "topic": 27,
@@ -219118,7 +219118,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1735–1736."
+        "text": "\nReference · Hazzard 8e, pp. 1735–1736.\nCurrent practice (not the book): in a long-term care facility outbreak, CDC recommends antiviral chemoprophylaxis for all residents, including vaccinated ones, for at least 2 weeks and until 1 week after the last known case; in the US, a single oral dose of baloxavir is FDA-approved for post-exposure prophylaxis from age 5 within 48 hours of contact; in hospitalized influenza, treatment may still help when started more than 48 hours after onset (CDC, 2026)."
       }
     ],
     "sourceOptionOrder": true
@@ -226435,7 +226435,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The Timed Up and Go samples transfers, straight walking and turning in one short task. **It is a useful initial mobility screen, with limited predictive value and no universal community time cutoff.**\n\n**A. Slow time gives a definitive prediction.** Slow performance deserves attention, but its predictive value is too limited to assign high fall risk with certainty from time alone.\n**B. Do not use TUG in the community.** The test can identify a need to assess gait and balance further even when a numerical prediction is unreliable.\n**C. It tests mainly hip strength.** Getting up requires strength, but walking, turning and sitting also challenge balance, coordination and mobility.\n**D. Use it as an initial screen.** Record time and movement quality with the usual walking aid. Interpret those observations alongside fall history and additional assessment.\n\nReference · Hazzard 8e, p. 637, Table 43-2.\n\nKey note: Hazzard 8e (p. 637) reports that the predictive value of the TUG for falls in community-dwelling older adults is limited and no cut-point for impaired performance can be recommended.",
+    "explanation": "The Timed Up and Go samples transfers, straight walking and turning in one short task. **It is a useful initial mobility screen, with limited predictive value and no universal community time cutoff.**\n\n**A. Slow time gives a definitive prediction.** Slow performance deserves attention, but its predictive value is too limited to assign high fall risk with certainty from time alone.\n**B. Do not use TUG in the community.** The test can identify a need to assess gait and balance further even when a numerical prediction is unreliable.\n**C. It tests mainly hip strength.** Getting up requires strength, but walking, turning and sitting also challenge balance, coordination and mobility.\n**D. Use it as an initial screen.** Record time and movement quality with the usual walking aid. Interpret those observations alongside fall history and additional assessment.\n\nReference · Hazzard 8e, p. 637, Table 43-2.\n\nKey note: Hazzard 8e (p. 637) reports that the predictive value of the TUG for falls in community-dwelling older adults is limited and no cut-point for impaired performance can be recommended.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022).",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -226514,7 +226514,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 637, Table 43-2.\n\nKey note: Hazzard 8e (p. 637) reports that the predictive value of the TUG for falls in community-dwelling older adults is limited and no cut-point for impaired performance can be recommended."
+        "text": "\nReference · Hazzard 8e, p. 637, Table 43-2.\n\nKey note: Hazzard 8e (p. 637) reports that the predictive value of the TUG for falls in community-dwelling older adults is limited and no cut-point for impaired performance can be recommended.\nCurrent practice (not the book): the World Falls Guidelines now give cut-offs for fall-risk assessment: gait speed is the preferred test, with slower than 0.8 m/s marking increased risk; the Timed Up and Go (TUG) is an acceptable alternative, with more than 15 seconds marking increased risk, although its prediction is less consistent (World Falls Guidelines, 2022)."
       }
     ]
   },
@@ -227690,7 +227690,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Population estimates ask how many dementia cases are associated with potentially modifiable exposures. Prevention trials ask a harder question about whether changing one exposure actually prevents new dementia.\n\n**About 40% of dementia cases were estimated to be linked to modifiable factors, while conclusive randomized evidence for preventing dementia with a single intervention was lacking.** This still supports counseling about vascular health, hearing and activity.\n\n**A. Intensive blood-pressure control.** SPRINT-MIND found less mild cognitive impairment with a systolic target below 120 mm Hg. The reduction in probable dementia alone was not statistically significant.\n**B. Hearing aids at three years.** Hearing treatment improves communication. The randomized trial did not show less cognitive decline across the entire cohort over three years.\n**C. Modifiable factors and strength of evidence.** The proportion is a population model, not the promised reduction for an individual taking a particular action.\n**D. MIND diet for three years.** The trial did not demonstrate an advantage in cognition over the comparison diet. It did not prove prevention of dementia.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, pp. E2–E4.",
+    "explanation": "Population estimates ask how many dementia cases are associated with potentially modifiable exposures. Prevention trials ask a harder question about whether changing one exposure actually prevents new dementia.\n\n**About 40% of dementia cases were estimated to be linked to modifiable factors, while conclusive randomized evidence for preventing dementia with a single intervention was lacking.** This still supports counseling about vascular health, hearing and activity.\n\n**A. Intensive blood-pressure control.** SPRINT-MIND found less mild cognitive impairment with a systolic target below 120 mm Hg. The reduction in probable dementia alone was not statistically significant.\n**B. Hearing aids at three years.** Hearing treatment improves communication. The randomized trial did not show less cognitive decline across the entire cohort over three years.\n**C. Modifiable factors and strength of evidence.** The proportion is a population model, not the promised reduction for an individual taking a particular action.\n**D. MIND diet for three years.** The trial did not demonstrate an advantage in cognition over the comparison diet. It did not prove prevention of dementia.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, pp. E2–E4.\nCurrent practice (not the book): In the US POINTER randomized trial (2,111 adults aged 60 to 79, 2 years), a structured multidomain lifestyle programme improved a global cognition score slightly more than a self-guided one (0.243 versus 0.213 standard deviations per year); it did not test dementia prevention, and clinical significance is uncertain (US POINTER, JAMA 2025).",
     "ref": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)",
     "images": [],
     "topic": 6,
@@ -227757,7 +227757,7 @@
         ]
       },
       {
-        "text": "\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, pp. E2–E4."
+        "text": "\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, pp. E2–E4.\nCurrent practice (not the book): In the US POINTER randomized trial (2,111 adults aged 60 to 79, 2 years), a structured multidomain lifestyle programme improved a global cognition score slightly more than a self-guided one (0.243 versus 0.213 standard deviations per year); it did not test dementia prevention, and clinical significance is uncertain (US POINTER, JAMA 2025)."
       }
     ]
   },
@@ -228656,7 +228656,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Agitation in a ventilated patient after an intracranial hemorrhage can dislodge the airway and central lines and interrupt neurologic monitoring. Drugs are reserved for delirium that interrupts needed therapies such as mechanical ventilation and central lines or endangers safety, using the least sedation that permits safe treatment.\n\n**In this monitored intensive care unit (ICU) setting, titrated intravenous (IV) haloperidol fits because antipsychotics are the preferred agents when a drug is needed and the IV route is reserved for monitored settings, and IV dexmedetomidine also counts as correct because trials in ventilated ICU patients found shorter delirium and ICU stay.** Neither drug replaces evaluation of the hemorrhage or other precipitants.\n\n**A. Benzodiazepines first.** In the absence of seizures or sedative withdrawal they can worsen inattention and obscure serial neurologic assessments.\n**B. Titrated IV haloperidol.** Under a monitored ICU protocol, give the lowest effective dose and check rhythm, QT risk and extrapyramidal effects to maintain immediate safety.\n**C. Physical restraint before medication.** Restraint can increase struggling, agitation and injury. Use observation and less restrictive protection when feasible while the airway is secured.\n**D. Dexmedetomidine to shorten delirium.** Trials in ventilated ICU patients showed reduced delirium duration and ICU length of stay, especially when agitation delayed extubation. Monitor blood pressure and heart rate during infusion.\n\nReference · Hazzard 8e, pp. 888–889. DahLIA trial, JAMA 2016, PMID 26975647. SCCM PADIS 2018 and 2025 focused update.",
+    "explanation": "Agitation in a ventilated patient after an intracranial hemorrhage can dislodge the airway and central lines and interrupt neurologic monitoring. Drugs are reserved for delirium that interrupts needed therapies such as mechanical ventilation and central lines or endangers safety, using the least sedation that permits safe treatment.\n\n**In this monitored intensive care unit (ICU) setting, titrated intravenous (IV) haloperidol fits because antipsychotics are the preferred agents when a drug is needed and the IV route is reserved for monitored settings, and IV dexmedetomidine also counts as correct because trials in ventilated ICU patients found shorter delirium and ICU stay.** Neither drug replaces evaluation of the hemorrhage or other precipitants.\n\n**A. Benzodiazepines first.** In the absence of seizures or sedative withdrawal they can worsen inattention and obscure serial neurologic assessments.\n**B. Titrated IV haloperidol.** Under a monitored ICU protocol, give the lowest effective dose and check rhythm, QT risk and extrapyramidal effects to maintain immediate safety.\n**C. Physical restraint before medication.** Restraint can increase struggling, agitation and injury. Use observation and less restrictive protection when feasible while the airway is secured.\n**D. Dexmedetomidine to shorten delirium.** Trials in ventilated ICU patients showed reduced delirium duration and ICU length of stay, especially when agitation delayed extubation. Monitor blood pressure and heart rate during infusion.\n\nReference · Hazzard 8e, pp. 888–889. DahLIA trial, JAMA 2016, PMID 26975647. SCCM PADIS 2018 and 2025 focused update.\nCurrent practice (not the book): the Society of Critical Care Medicine (SCCM) 2025 focused update of its intensive care unit (ICU) pain, agitation/sedation, delirium, immobility and sleep (PADIS) guideline suggests dexmedetomidine over propofol for sedating mechanically ventilated adults when light sedation or less delirium is the priority (conditional, moderate certainty); it makes no recommendation for or against antipsychotics for ICU delirium (SCCM PADIS focused update, 2025).",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 5,
@@ -228725,7 +228725,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 888–889. DahLIA trial, JAMA 2016, PMID 26975647. SCCM PADIS 2018 and 2025 focused update."
+        "text": "\nReference · Hazzard 8e, pp. 888–889. DahLIA trial, JAMA 2016, PMID 26975647. SCCM PADIS 2018 and 2025 focused update.\nCurrent practice (not the book): the Society of Critical Care Medicine (SCCM) 2025 focused update of its intensive care unit (ICU) pain, agitation/sedation, delirium, immobility and sleep (PADIS) guideline suggests dexmedetomidine over propofol for sedating mechanically ventilated adults when light sedation or less delirium is the priority (conditional, moderate certainty); it makes no recommendation for or against antipsychotics for ICU delirium (SCCM PADIS focused update, 2025)."
       }
     ]
   },
@@ -229534,7 +229534,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "In a long-term care resident with dementia and substantial comorbidity, ask whether glucose is causing symptoms and whether treatment causes lows, dehydration or unnecessary work. Empagliflozin can benefit heart failure and chronic kidney disease independently of its effect on glycated hemoglobin (A1C).\n\n**She belongs to the Table 99-6 poor-health group (moderate dementia, residence in a nursing facility), whose A1C goal without a hypoglycemia-causing drug is below 8.5%, so an A1C of 8.1% on empagliflozin needs no change.** Monitor kidney function, volume status, standing blood pressure and genitourinary symptoms.\n\n**A. Continue the current treatment.** Her A1C is within the poor-health goal, and empagliflozin has cardiovascular benefit in heart failure, slows chronic kidney disease progression and rarely causes hypoglycemia.\n**B. Add basal insulin.** The A1C is already within goal, and an injection introduces hypoglycemia risk and extra monitoring.\n**C. Stop empagliflozin.** No adverse effect or acute illness requiring withdrawal is described. Poor intake, significant dehydration or acute severe illness would prompt a reassessment.\n**D. Switch to metformin.** Metformin can lower glucose when renal function permits. It does not replace empagliflozin's heart-failure benefit, and the A1C does not mandate substitution.\n\nReference · Hazzard 8e, p. 1571, Table 99-6, and p. 1580. ADA Standards of Care 2026, recommendations 13.7c and 13.14d and Table 13.2.\n\nKey note: Hazzard 8e, p. 1580, says SGLT-2 inhibitor use at an estimated glomerular filtration rate of 30–60 mL/min/1.73 m² (the range of stage 3 chronic kidney disease) \"varies with the specific product but may be best to avoid until more data are available\".",
+    "explanation": "In a long-term care resident with dementia and substantial comorbidity, ask whether glucose is causing symptoms and whether treatment causes lows, dehydration or unnecessary work. Empagliflozin can benefit heart failure and chronic kidney disease independently of its effect on glycated hemoglobin (A1C).\n\n**She belongs to the Table 99-6 poor-health group (moderate dementia, residence in a nursing facility), whose A1C goal without a hypoglycemia-causing drug is below 8.5%, so an A1C of 8.1% on empagliflozin needs no change.** Monitor kidney function, volume status, standing blood pressure and genitourinary symptoms.\n\n**A. Continue the current treatment.** Her A1C is within the poor-health goal, and empagliflozin has cardiovascular benefit in heart failure, slows chronic kidney disease progression and rarely causes hypoglycemia.\n**B. Add basal insulin.** The A1C is already within goal, and an injection introduces hypoglycemia risk and extra monitoring.\n**C. Stop empagliflozin.** No adverse effect or acute illness requiring withdrawal is described. Poor intake, significant dehydration or acute severe illness would prompt a reassessment.\n**D. Switch to metformin.** Metformin can lower glucose when renal function permits. It does not replace empagliflozin's heart-failure benefit, and the A1C does not mandate substitution.\n\nReference · Hazzard 8e, p. 1571, Table 99-6, and p. 1580. ADA Standards of Care 2026, recommendations 13.7c and 13.14d and Table 13.2.\n\nKey note: Hazzard 8e, p. 1580, says SGLT-2 inhibitor use at an estimated glomerular filtration rate of 30–60 mL/min/1.73 m² (the range of stage 3 chronic kidney disease) \"varies with the specific product but may be best to avoid until more data are available\".\nCurrent practice (not the book): The 2023 American Geriatrics Society Beers Criteria list sodium-glucose cotransporter-2 (SGLT2) inhibitors as drugs to use with caution in older adults; monitor for urinary and genital infections, particularly in women in the first month, and for ketoacidosis, including with near-normal glucose (American Geriatrics Society Beers Criteria, 2023, Table 4).",
     "ref": "Hazzard 8e · p. 1571 · Table 99-6",
     "images": [],
     "topic": 22,
@@ -229602,7 +229602,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1571, Table 99-6, and p. 1580. ADA Standards of Care 2026, recommendations 13.7c and 13.14d and Table 13.2.\n\nKey note: Hazzard 8e, p. 1580, says SGLT-2 inhibitor use at an estimated glomerular filtration rate of 30–60 mL/min/1.73 m² (the range of stage 3 chronic kidney disease) \"varies with the specific product but may be best to avoid until more data are available\"."
+        "text": "\nReference · Hazzard 8e, p. 1571, Table 99-6, and p. 1580. ADA Standards of Care 2026, recommendations 13.7c and 13.14d and Table 13.2.\n\nKey note: Hazzard 8e, p. 1580, says SGLT-2 inhibitor use at an estimated glomerular filtration rate of 30–60 mL/min/1.73 m² (the range of stage 3 chronic kidney disease) \"varies with the specific product but may be best to avoid until more data are available\".\nCurrent practice (not the book): The 2023 American Geriatrics Society Beers Criteria list sodium-glucose cotransporter-2 (SGLT2) inhibitors as drugs to use with caution in older adults; monitor for urinary and genital infections, particularly in women in the first month, and for ketoacidosis, including with near-normal glucose (American Geriatrics Society Beers Criteria, 2023, Table 4)."
       }
     ]
   },
@@ -229622,7 +229622,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The Clinical Frailty Scale grades usual function from 1 (very fit) to 9 (terminally ill). Dependence for outside activities and housekeeping together with help needed for bathing and footwear place this patient at **level 6, living with moderate frailty**, even though transfers remain independent.\n\n**A. Level 2.** Describes a fit person without active disease symptoms; needing regular household and personal assistance does not fit.\n**B. Level 4.** Symptoms slow activities, but the person manages daily life without hands-on help.\n**C. Level 6.** Help is needed with all outside activities, keeping house, bathing and minimal dressing assistance. Using a walker or living alone does not outweigh those needs.\n**D. Level 8.** Indicates complete dependence for personal care and approaching end of life; independent transfers and limited personal-care needs point to a lower grade.\n\nReference · Hazzard 8e, p. 124, Figure 8-2, and p. 621, Table 42-3.",
+    "explanation": "The Clinical Frailty Scale grades usual function from 1 (very fit) to 9 (terminally ill). Dependence for outside activities and housekeeping together with help needed for bathing and footwear place this patient at **level 6, living with moderate frailty**, even though transfers remain independent.\n\n**A. Level 2.** Describes a fit person without active disease symptoms; needing regular household and personal assistance does not fit.\n**B. Level 4.** Symptoms slow activities, but the person manages daily life without hands-on help.\n**C. Level 6.** Help is needed with all outside activities, keeping house, bathing and minimal dressing assistance. Using a walker or living alone does not outweigh those needs.\n**D. Level 8.** Indicates complete dependence for personal care and approaching end of life; independent transfers and limited personal-care needs point to a lower grade.\n\nReference · Hazzard 8e, p. 124, Figure 8-2, and p. 621, Table 42-3.\nCurrent practice (not the book): Clinical Frailty Scale version 2.0 has 9 levels and renames level 4 from \"vulnerable\" to \"living with very mild frailty\" (5 mild, 6 moderate, 7 severe, 8 very severe frailty, 9 terminally ill) (Rockwood and Theou, 2020).",
     "ref": "Hazzard 8e · p. 124,621 · Figure 8-2,42-3",
     "images": [],
     "topic": 3,
@@ -229690,7 +229690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 124, Figure 8-2, and p. 621, Table 42-3."
+        "text": "\nReference · Hazzard 8e, p. 124, Figure 8-2, and p. 621, Table 42-3.\nCurrent practice (not the book): Clinical Frailty Scale version 2.0 has 9 levels and renames level 4 from \"vulnerable\" to \"living with very mild frailty\" (5 mild, 6 moderate, 7 severe, 8 very severe frailty, 9 terminally ill) (Rockwood and Theou, 2020)."
       }
     ]
   },
@@ -231409,7 +231409,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "At the end of life, persistent severe agitation may justify proportionate sedation after initial care and discussion of goals. The tradeoff includes less meaningful interaction with family.\n**A short-acting, titratable benzodiazepine can be added for refractory distress when comfort is the agreed goal.**\n\n**A. Add for extreme refractory agitation.** The target is relief of suffering once other measures have proved insufficient.\n**B. Avoid because of anticholinergic burden.** The relevant risks are oversedation, respiratory depression and worsened confusion.\n**C. Use only without dementia.** Dementia influences vulnerability but is not the exclusion specified for palliative sedation.\n**D. Use first before haloperidol.** Supportive measures come first. Sedation is an additional intervention for severe refractory symptoms.\n\nReference · Hazzard 8e, pp. 889–890",
+    "explanation": "At the end of life, persistent severe agitation may justify proportionate sedation after initial care and discussion of goals. The tradeoff includes less meaningful interaction with family.\n**A short-acting, titratable benzodiazepine can be added for refractory distress when comfort is the agreed goal.**\n\n**A. Add for extreme refractory agitation.** The target is relief of suffering once other measures have proved insufficient.\n**B. Avoid because of anticholinergic burden.** The relevant risks are oversedation, respiratory depression and worsened confusion.\n**C. Use only without dementia.** Dementia influences vulnerability but is not the exclusion specified for palliative sedation.\n**D. Use first before haloperidol.** Supportive measures come first. Sedation is an additional intervention for severe refractory symptoms.\n\nReference · Hazzard 8e, pp. 889–890\nCurrent practice (not the book): the revised European Association for Palliative Care (EAPC) framework makes midazolam the first-line drug for palliative sedation (starting 2.5 mg subcutaneously for light sedation, maintenance 1 mg/hour, halve the starting dose if older than 60 years), with lorazepam 1-3 mg subcutaneously or intravenously as the alternative; haloperidol and opioids should not be used to sedate (EAPC, 2024).",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 8,
@@ -231477,7 +231477,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 889–890"
+        "text": "\nReference · Hazzard 8e, pp. 889–890\nCurrent practice (not the book): the revised European Association for Palliative Care (EAPC) framework makes midazolam the first-line drug for palliative sedation (starting 2.5 mg subcutaneously for light sedation, maintenance 1 mg/hour, halve the starting dose if older than 60 years), with lorazepam 1-3 mg subcutaneously or intravenously as the alternative; haloperidol and opioids should not be used to sedate (EAPC, 2024)."
       }
     ]
   },
@@ -236558,7 +236558,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Lecanemab is an antibody against amyloid used in early symptomatic Alzheimer disease. The Clinical Dementia Rating–Sum of Boxes (CDR-SB) measures cognition and function together, and higher scores mean greater impairment.\n\n**Lecanemab gave a modest relative CDR-SB benefit whose clinical significance for an individual is uncertain.** The score worsened by 1.21 points with lecanemab versus 1.66 with placebo at 18 months, so the benefit was 0.45 points less decline rather than improvement from baseline.\n\n**A. Recommend treatment for ApoE4 homozygotes.** Two ε4 alleles increase the risk of amyloid-related imaging abnormalities (ARIA); genotype informs risk counseling rather than serving as a treatment indication.\n**B. CDR-SB benefit with uncertain clinical significance.** The treatment group declined by 0.45 points less on average over 18 months, though clinical meaningfulness remains debated.\n**C. Wait until dementia develops.** The trial enrolled people with mild cognitive impairment due to Alzheimer disease as well as mild Alzheimer dementia with confirmed amyloid pathology.\n**D. Reject treatment because it increases mortality.** Brain edema and hemorrhage are important risks to assess and monitor, but the trial did not show excess mortality precluding treatment.\n\nReference · van Dyck et al., Lecanemab in Early Alzheimer’s Disease, NEJM 2023, Table 2.\n\nNewer: In the 36-month Clarity AD open-label extension, clinical separation persisted between early- and delayed-start cohorts (and versus matched natural-history data) with low new ARIA after 6 months, though randomized placebo control ended at 18 months (van Dyck et al., Alzheimers Dement, Dec 2025, PMID 41355080).",
+    "explanation": "Lecanemab is an antibody against amyloid used in early symptomatic Alzheimer disease. The Clinical Dementia Rating–Sum of Boxes (CDR-SB) measures cognition and function together, and higher scores mean greater impairment.\n\n**Lecanemab gave a modest relative CDR-SB benefit whose clinical significance for an individual is uncertain.** The score worsened by 1.21 points with lecanemab versus 1.66 with placebo at 18 months, so the benefit was 0.45 points less decline rather than improvement from baseline.\n\n**A. Recommend treatment for ApoE4 homozygotes.** Two ε4 alleles increase the risk of amyloid-related imaging abnormalities (ARIA); genotype informs risk counseling rather than serving as a treatment indication.\n**B. CDR-SB benefit with uncertain clinical significance.** The treatment group declined by 0.45 points less on average over 18 months, though clinical meaningfulness remains debated.\n**C. Wait until dementia develops.** The trial enrolled people with mild cognitive impairment due to Alzheimer disease as well as mild Alzheimer dementia with confirmed amyloid pathology.\n**D. Reject treatment because it increases mortality.** Brain edema and hemorrhage are important risks to assess and monitor, but the trial did not show excess mortality precluding treatment.\n\nReference · van Dyck et al., Lecanemab in Early Alzheimer’s Disease, NEJM 2023, Table 2.\n\nNewer: In the 36-month Clarity AD open-label extension, clinical separation persisted between early- and delayed-start cohorts (and versus matched natural-history data) with low new ARIA after 6 months, though randomized placebo control ended at 18 months (van Dyck et al., Alzheimers Dement, Dec 2025, PMID 41355080).\nCurrent practice (not the book): In the European Union, lecanemab (authorised April 2025) and donanemab (authorised September 2025) are limited to people with no copy or one copy of APOE ε4, so APOE ε4 homozygotes are excluded because their ARIA risk is highest (European Medicines Agency, 2025).",
     "ref": "van Dyck et al. Lecanemab in Early Alzheimer’s Disease.",
     "images": [],
     "topic": 6,
@@ -236625,7 +236625,7 @@
         ]
       },
       {
-        "text": "\nReference · van Dyck et al., Lecanemab in Early Alzheimer’s Disease, NEJM 2023, Table 2.\n\nNewer: In the 36-month Clarity AD open-label extension, clinical separation persisted between early- and delayed-start cohorts (and versus matched natural-history data) with low new ARIA after 6 months, though randomized placebo control ended at 18 months (van Dyck et al., Alzheimers Dement, Dec 2025, PMID 41355080)."
+        "text": "\nReference · van Dyck et al., Lecanemab in Early Alzheimer’s Disease, NEJM 2023, Table 2.\n\nNewer: In the 36-month Clarity AD open-label extension, clinical separation persisted between early- and delayed-start cohorts (and versus matched natural-history data) with low new ARIA after 6 months, though randomized placebo control ended at 18 months (van Dyck et al., Alzheimers Dement, Dec 2025, PMID 41355080).\nCurrent practice (not the book): In the European Union, lecanemab (authorised April 2025) and donanemab (authorised September 2025) are limited to people with no copy or one copy of APOE ε4, so APOE ε4 homozygotes are excluded because their ARIA risk is highest (European Medicines Agency, 2025)."
       }
     ]
   },
@@ -239978,7 +239978,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Repeated pressure near 165/90 despite six months of lifestyle treatment is stage 2 hypertension. **Patients with stage 2 hypertension will almost certainly need at least two drugs, so two antihypertensives should be started at the outset.** Start each at a reduced dose, titrate gradually and follow standing pressure and adverse effects.\n\n**A. Low risk, no medication** — Functional independence does not protect against the stroke and heart-failure risk of persistent systolic hypertension.\n**B. Target below 120 solely because she is 75** — This was an intensive trial target in selected patients. An individual goal also depends on vascular risk, tolerance and upright pressure.\n**C. Osteoporosis rules out hydrochlorothiazide** — Thiazide-type diuretics are listed as improving bone mineral density. Hyponatremia, gout, hypokalemia and urinary frequency are the concerns that can alter the choice.\n**D. Two drugs will probably be needed** — Stage 2 hypertension almost always needs combination therapy. Most often a thiazide-type diuretic is paired with a second agent chosen by compelling indication or synergy, for example an angiotensin-converting enzyme (ACE) inhibitor.\n\nReference · Hazzard 8e, pp. 1223–1225, with Table 79-4 on p. 1226.",
+    "explanation": "Repeated pressure near 165/90 despite six months of lifestyle treatment is stage 2 hypertension. **Patients with stage 2 hypertension will almost certainly need at least two drugs, so two antihypertensives should be started at the outset.** Start each at a reduced dose, titrate gradually and follow standing pressure and adverse effects.\n\n**A. Low risk, no medication** — Functional independence does not protect against the stroke and heart-failure risk of persistent systolic hypertension.\n**B. Target below 120 solely because she is 75** — This was an intensive trial target in selected patients. An individual goal also depends on vascular risk, tolerance and upright pressure.\n**C. Osteoporosis rules out hydrochlorothiazide** — Thiazide-type diuretics are listed as improving bone mineral density. Hyponatremia, gout, hypokalemia and urinary frequency are the concerns that can alter the choice.\n**D. Two drugs will probably be needed** — Stage 2 hypertension almost always needs combination therapy. Most often a thiazide-type diuretic is paired with a second agent chosen by compelling indication or synergy, for example an angiotensin-converting enzyme (ACE) inhibitor.\n\nReference · Hazzard 8e, pp. 1223–1225, with Table 79-4 on p. 1226.\nCurrent practice (not the book): The 2025 AHA/ACC guideline prefers giving the two first-line drugs for stage 2 hypertension as one single-pill fixed-dose combination rather than two separate pills (AHA/ACC blood pressure guideline, 2025).",
     "ref": "Hazzard 8e · p. 1223-1225",
     "images": [],
     "topic": 19,
@@ -240046,7 +240046,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1223–1225, with Table 79-4 on p. 1226."
+        "text": "\nReference · Hazzard 8e, pp. 1223–1225, with Table 79-4 on p. 1226.\nCurrent practice (not the book): The 2025 AHA/ACC guideline prefers giving the two first-line drugs for stage 2 hypertension as one single-pill fixed-dose combination rather than two separate pills (AHA/ACC blood pressure guideline, 2025)."
       }
     ]
   },
@@ -243033,7 +243033,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Managing a neurogenic bladder requires adequate drainage while minimizing exposure to a continuously indwelling catheter. **Intermittent catheterization, when practical, reduces the risk of symptomatic infection compared with chronic catheterization; the studies were conducted largely among younger paraplegic patients.**\n\n**A. Prophylactic antibiotics** — Chronically catheterized residents should not be treated with continuous antibiotic prophylaxis.\n**B. Monthly cultures and treatment** — Culture surveillance detects colonization common in catheter users and can lead to unnecessary antibiotics.\n**C. Intermittent catheterization** — Straight catheterization two to four or more times daily, keeping the residual generally below about 300 to 400 mL, drains the bladder without a continuously indwelling catheter.\n**D. Monthly catheter changes** — Catheters should not be changed at arbitrary fixed intervals; the limited evidence does not suggest that routine changing is warranted. Replace the catheter and collecting system when the sterile closed drainage has been violated.\n\nReference · Hazzard 8e, Ch. 16, p. 232, Table 16-6, and Ch. 47, pp. 715–716, Tables 47-13 and 47-14.",
+    "explanation": "Managing a neurogenic bladder requires adequate drainage while minimizing exposure to a continuously indwelling catheter. **Intermittent catheterization, when practical, reduces the risk of symptomatic infection compared with chronic catheterization; the studies were conducted largely among younger paraplegic patients.**\n\n**A. Prophylactic antibiotics** — Chronically catheterized residents should not be treated with continuous antibiotic prophylaxis.\n**B. Monthly cultures and treatment** — Culture surveillance detects colonization common in catheter users and can lead to unnecessary antibiotics.\n**C. Intermittent catheterization** — Straight catheterization two to four or more times daily, keeping the residual generally below about 300 to 400 mL, drains the bladder without a continuously indwelling catheter.\n**D. Monthly catheter changes** — Catheters should not be changed at arbitrary fixed intervals; the limited evidence does not suggest that routine changing is warranted. Replace the catheter and collecting system when the sterile closed drainage has been violated.\n\nReference · Hazzard 8e, Ch. 16, p. 232, Table 16-6, and Ch. 47, pp. 715–716, Tables 47-13 and 47-14.\nCurrent practice (not the book): before an indwelling catheter, consider intermittent catheterization or an external collection device (now for women as well as men); do not routinely change catheters or screen catheterized patients for asymptomatic bacteriuria (Society for Healthcare Epidemiology of America and partner societies, acute-care hospital compendium, 2022).",
     "ref": "Hazzard 8e · p. 232,715-716 · Table 16-6",
     "images": [],
     "topic": 11,
@@ -243101,7 +243101,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch. 16, p. 232, Table 16-6, and Ch. 47, pp. 715–716, Tables 47-13 and 47-14."
+        "text": "\nReference · Hazzard 8e, Ch. 16, p. 232, Table 16-6, and Ch. 47, pp. 715–716, Tables 47-13 and 47-14.\nCurrent practice (not the book): before an indwelling catheter, consider intermittent catheterization or an external collection device (now for women as well as men); do not routinely change catheters or screen catheterized patients for asymptomatic bacteriuria (Society for Healthcare Epidemiology of America and partner societies, acute-care hospital compendium, 2022)."
       }
     ]
   },
@@ -275810,7 +275810,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "HAS-BLED estimates bleeding risk when anticoagulation is considered for atrial fibrillation (AF): a score of 0–2 means low and 3–9 high bleeding risk.\n\n**Hypertension is one of its named components (the H in HAS-BLED).** A high score should prompt correction of modifiable risks, including proper blood pressure control.\n\n**A. Heart failure** — Heart failure contributes to CHA₂DS₂-VASc stroke risk. It is outside the HAS-BLED items.\n**B. Diverticulosis** — It can cause gastrointestinal bleeding, but uncomplicated diverticulosis itself earns no separate point.\n**C. Hypertension** — It is the H in HAS-BLED, and blood pressure control is one of the modifiable factors that lower bleeding risk.\n**D. Previous head trauma** — Trauma alone is not a scored item. A documented major bleed would be relevant under bleeding history.\n\nReference · Hazzard 8e, p. 1202, Table 77-7B. 2023 ACC/AHA/ACCP/HRS AF guideline, Figure 11.",
+    "explanation": "HAS-BLED estimates bleeding risk when anticoagulation is considered for atrial fibrillation (AF): a score of 0–2 means low and 3–9 high bleeding risk.\n\n**Hypertension is one of its named components (the H in HAS-BLED).** A high score should prompt correction of modifiable risks, including proper blood pressure control.\n\n**A. Heart failure** — Heart failure contributes to CHA₂DS₂-VASc stroke risk. It is outside the HAS-BLED items.\n**B. Diverticulosis** — It can cause gastrointestinal bleeding, but uncomplicated diverticulosis itself earns no separate point.\n**C. Hypertension** — It is the H in HAS-BLED, and blood pressure control is one of the modifiable factors that lower bleeding risk.\n**D. Previous head trauma** — Trauma alone is not a scored item. A documented major bleed would be relevant under bleeding history.\n\nReference · Hazzard 8e, p. 1202, Table 77-7B. 2023 ACC/AHA/ACCP/HRS AF guideline, Figure 11.\nCurrent practice (not the book): The 2024 European Society of Cardiology (ESC) guideline says bleeding risk scores such as HAS-BLED should not be used to decide whether to start or stop anticoagulation; instead, find and correct modifiable bleeding risks such as uncontrolled blood pressure (ESC AF guideline, 2024).",
     "optionRationales": [
       [
         {
@@ -275866,7 +275866,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1202, Table 77-7B. 2023 ACC/AHA/ACCP/HRS AF guideline, Figure 11."
+        "text": "\nReference · Hazzard 8e, p. 1202, Table 77-7B. 2023 ACC/AHA/ACCP/HRS AF guideline, Figure 11.\nCurrent practice (not the book): The 2024 European Society of Cardiology (ESC) guideline says bleeding risk scores such as HAS-BLED should not be used to decide whether to start or stop anticoagulation; instead, find and correct modifiable bleeding risks such as uncontrolled blood pressure (ESC AF guideline, 2024)."
       }
     ]
   },
@@ -287253,7 +287253,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "In diabetic ketoacidosis (DKA), severe insulin deficiency drives lipolysis, and the released free fatty acids are metabolized to ketoacids, causing systemic acidosis. Hyperosmolar hyperglycemic state (HHS), which Hazzard calls hyperosmolar coma, occurs primarily in older people and is characterized by marked hyperglycemia, hyperosmolality and severe volume depletion.\n\n**Severe volume depletion with associated renal insufficiency is a hallmark of HHS.** Metabolic acidosis is notably absent, or, if present, it is caused by lactic acid rather than ketoacids.\n\n**A. Greater ketoacidosis in HHS.** Systemic acidosis from marked elevation of ketoacids is the hallmark of DKA; in HHS ketoacidosis is absent.\n**B. Greater dehydration and renal impairment in HHS.** Hazzard describes HHS by severe volume depletion and associated renal insufficiency, and its treatment focuses on volume and sodium replacement.\n**C. Lipolysis and ketoacidosis as the principal cause of HHS.** This describes DKA; why fatty acids are not mobilized in HHS despite severe insulin deficiency is unclear.\n**D. DKA predominates in frail people over 80.** DKA is relatively uncommon in older people (it can occur in an older patient with type 1 diabetes), whereas HHS occurs primarily in older people.\n\nReference · Hazzard 8e, p1585.",
+    "explanation": "In diabetic ketoacidosis (DKA), severe insulin deficiency drives lipolysis, and the released free fatty acids are metabolized to ketoacids, causing systemic acidosis. Hyperosmolar hyperglycemic state (HHS), which Hazzard calls hyperosmolar coma, occurs primarily in older people and is characterized by marked hyperglycemia, hyperosmolality and severe volume depletion.\n\n**Severe volume depletion with associated renal insufficiency is a hallmark of HHS.** Metabolic acidosis is notably absent, or, if present, it is caused by lactic acid rather than ketoacids.\n\n**A. Greater ketoacidosis in HHS.** Systemic acidosis from marked elevation of ketoacids is the hallmark of DKA; in HHS ketoacidosis is absent.\n**B. Greater dehydration and renal impairment in HHS.** Hazzard describes HHS by severe volume depletion and associated renal insufficiency, and its treatment focuses on volume and sodium replacement.\n**C. Lipolysis and ketoacidosis as the principal cause of HHS.** This describes DKA; why fatty acids are not mobilized in HHS despite severe insulin deficiency is unclear.\n**D. DKA predominates in frail people over 80.** DKA is relatively uncommon in older people (it can occur in an older patient with type 1 diabetes), whereas HHS occurs primarily in older people.\n\nReference · Hazzard 8e, p1585.\nCurrent practice (not the book): The 2024 hyperglycemic crises consensus report describes hyperosmolar hyperglycemic state (HHS) as marked hyperglycemia and hyperosmolality without severe ketonemia or acidosis (most have pH 7.30 or higher and bicarbonate 18 mmol/L or higher, though mild ketonemia may be present), whereas diabetic ketoacidosis (DKA) needs glucose 200 mg/dL (11.1 mmol/L) or higher or known diabetes, raised ketones and metabolic acidosis; the two overlap in more than one-third of crises (American Diabetes Association, European Association for the Study of Diabetes and partner societies, consensus report, 2024).",
     "optionRationales": [
       [
         {
@@ -287309,7 +287309,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p1585."
+        "text": "\nReference · Hazzard 8e, p1585.\nCurrent practice (not the book): The 2024 hyperglycemic crises consensus report describes hyperosmolar hyperglycemic state (HHS) as marked hyperglycemia and hyperosmolality without severe ketonemia or acidosis (most have pH 7.30 or higher and bicarbonate 18 mmol/L or higher, though mild ketonemia may be present), whereas diabetic ketoacidosis (DKA) needs glucose 200 mg/dL (11.1 mmol/L) or higher or known diabetes, raised ketones and metabolic acidosis; the two overlap in more than one-third of crises (American Diabetes Association, European Association for the Study of Diabetes and partner societies, consensus report, 2024)."
       }
     ]
   },
@@ -288586,7 +288586,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Table 79-1 classifies a systolic pressure of 130–139 mm Hg or a diastolic pressure of 80–89 mm Hg as stage 1 hypertension, so an average of 135/85 mm Hg is stage 1. The diagnosis should rest on the average of repeated readings, not a single value.\n\n**For stage 1 hypertension in a patient without diabetes, a 6-month trial of lifestyle modification is the recommended first step.** In a meta-analysis, weight reduction, aerobic exercise and lower sodium and alcohol intake each lowered systolic pressure by about 5 mm Hg, comparable to a single antihypertensive drug.\n\n**A. Start hydrochlorothiazide.** A thiazide-type diuretic, typically chlorthalidone, is the usual first drug only if 6 months of lifestyle modification fails to bring pressure to goal.\n**B. Start ramipril.** An angiotensin-converting enzyme (ACE) inhibitor is an option for initial or add-on therapy and is favored in type 2 diabetes or heart failure, neither of which she has. A drug is not the first step at this stage.\n**C. Change diet and activity.** These measures lower pressure and remain useful even if a drug is later needed. Assess weight before recommending weight loss.\n**D. Measure pressure monthly without treatment.** Follow-up measurements are useful, but observation alone leaves modifiable contributors untreated.\n\nReference · Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3.",
+    "explanation": "Table 79-1 classifies a systolic pressure of 130–139 mm Hg or a diastolic pressure of 80–89 mm Hg as stage 1 hypertension, so an average of 135/85 mm Hg is stage 1. The diagnosis should rest on the average of repeated readings, not a single value.\n\n**For stage 1 hypertension in a patient without diabetes, a 6-month trial of lifestyle modification is the recommended first step.** In a meta-analysis, weight reduction, aerobic exercise and lower sodium and alcohol intake each lowered systolic pressure by about 5 mm Hg, comparable to a single antihypertensive drug.\n\n**A. Start hydrochlorothiazide.** A thiazide-type diuretic, typically chlorthalidone, is the usual first drug only if 6 months of lifestyle modification fails to bring pressure to goal.\n**B. Start ramipril.** An angiotensin-converting enzyme (ACE) inhibitor is an option for initial or add-on therapy and is favored in type 2 diabetes or heart failure, neither of which she has. A drug is not the first step at this stage.\n**C. Change diet and activity.** These measures lower pressure and remain useful even if a drug is later needed. Assess weight before recommending weight loss.\n**D. Measure pressure monthly without treatment.** Follow-up measurements are useful, but observation alone leaves modifiable contributors untreated.\n\nReference · Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3.\nCurrent practice (not the book): The 2025 AHA/ACC guideline gives a 3- to 6-month lifestyle trial only when 10-year PREVENT risk is below 7.5% and there is no cardiovascular disease, prior stroke, diabetes or chronic kidney disease; otherwise medication starts at once (AHA/ACC blood pressure guideline, 2025).",
     "optionRationales": [
       [
         {
@@ -288642,7 +288642,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3."
+        "text": "\nReference · Hazzard 8e, pp. 1221, 1224–1225, Tables 79-1 and 79-3.\nCurrent practice (not the book): The 2025 AHA/ACC guideline gives a 3- to 6-month lifestyle trial only when 10-year PREVENT risk is below 7.5% and there is no cardiovascular disease, prior stroke, diabetes or chronic kidney disease; otherwise medication starts at once (AHA/ACC blood pressure guideline, 2025)."
       }
     ]
   },

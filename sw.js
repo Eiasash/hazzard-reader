@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v430'; // Chapters list: a visible Read button on every row.
+const CACHE_VERSION = 'v431'; // Newer guideline versions beside the exam-tested book lines (Current practice, not the book).
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

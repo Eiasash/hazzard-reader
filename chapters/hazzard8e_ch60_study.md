@@ -46,6 +46,8 @@ For acute new-onset neuropsychiatric symptoms, laboratory work-up typically incl
 
 SSRIs and serotonin-norepinephrine reuptake inhibitors (SNRIs) can lower serum sodium through syndrome of inappropriate antidiuretic hormone secretion (SIADH). Consider the drug and other contributors if new confusion or gait instability follows initiation. Mirtazapine and bupropion carry lower risk of hyponatremia than SSRIs and SNRIs (neither lists hyponatremia or SIADH in <a href="?chapter=60#book-table-60-9">Table 60-9</a>), though neither guarantees normal sodium. Mirtazapine can increase appetite and daytime sleepiness, even at a low dose. Hazzard <a href="?chapter=60#p929">pp. 929</a>–<a href="?chapter=60#p930">930</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.
 
+- Current practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria list mirtazapine, together with SSRIs, SNRIs and tricyclic antidepressants, among drugs that may cause or worsen SIADH or hyponatremia (use with caution, monitor sodium closely); bupropion is not on that list (AGS Beers Criteria, 2023).
+
 **Read the ECG from the beginning of QRS to the end of T.** Citalopram prolongs ventricular repolarization in a dose-dependent manner. <a href="?chapter=60#book-table-60-9">Table 60-9</a> gives a maximum of 20 mg daily above age 60. Hypokalemia and other QT-prolonging drugs increase concern. Hazzard describes improved agitation, lower caregiver stress, better activities of daily living (ADL) performance and less rescue lorazepam with citalopram in CitAD (Citalopram for Agitation in Alzheimer's Disease) (<a href="?chapter=60#p929">p929</a>).
 
 > **Current practice: Citalopram benefits and QT effects.** The published CitAD trial found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day. ADL performance and rescue lorazepam use did **not** differ significantly. [CitAD trial, 2014, Table 2](https://pubmed.ncbi.nlm.nih.gov/24549548/) · [S-CitAD trial, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12951298/).
@@ -169,6 +171,8 @@ Overall, tricyclic antidepressants are limited by a high adverse-event burden co
 
 Benzodiazepines are prescribed to **8.5% to 20%** of patients with Alzheimer disease despite limited evidence of benefit. Avoid them except in emergencies (severe agitation with risk of harm) or when alternative drug treatments fail; if needed, use short-acting agents sparingly, preferring glucuronidated drugs without active metabolites (oxazepam, temazepam, or lorazepam) in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
 
+- Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding benzodiazepines in older adults (older adults have increased sensitivity to them, and they carry risks of abuse, misuse and addiction) and state that shorter-acting benzodiazepines are not safer than long-acting ones for falls and fractures, so choosing oxazepam, temazepam or lorazepam does not remove the risk (AGS Beers Criteria, 2023).
+
 In meta-analyses, donepezil, galantamine, and memantine reduced the emergence of neuropsychiatric symptoms compared with placebo (with modest effects compared with antipsychotics), and combining a cholinesterase inhibitor with memantine outperformed monotherapy and placebo. These agents are not first-line for acute neuropsychiatric symptoms of moderate or greater severity, but are reasonable for chronic symptoms (<a href="?chapter=60#p931">p931</a>).
 
 Methylphenidate improved apathy in AD in randomized trials; modafinil did not in one small RCT (<a href="?chapter=60#p931">p931</a>).
@@ -273,6 +277,7 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 - Current practice (not the book): AGS Beers Criteria 2023 strongly recommend avoiding antipsychotics in dementia or delirium unless nonpharmacologic options fail and/or substantial harm is threatened, with periodic deprescribing attempts; in Parkinson disease, avoid all except clozapine, pimavanserin and quetiapine.
 
 - Current practice (not the book): brexpiprazole is approved for agitation associated with dementia due to Alzheimer’s disease, excluding as-needed (PRN) use; the class boxed warning on increased mortality applies (AGS Alternatives 2025; FDA prescribing information).
+- Current practice (not the book): in April 2026 the US Food and Drug Administration (FDA) approved extended-release dextromethorphan-bupropion (Auvelity) for agitation associated with Alzheimer dementia, the first approved treatment for it that is not an antipsychotic; not for as-needed use; start 30/105 mg once daily, twice daily from day 8, maximum 45/105 mg twice daily from day 15; its boxed warning is for suicidal thoughts and behaviors, not dementia mortality (FDA, 2026).
 
 - For significant delirium-related agitation, the chapter gives low PRN doses at six-hour intervals, such as haloperidol **0.25–0.5 mg** or quetiapine **12.5–25 mg** orally (<a href="?chapter=60#p923">p923</a>).
 
@@ -291,12 +296,14 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 - Confusion with urinary retention suggests muscarinic blockade: **paroxetine** stands out among commonly used SSRIs, while **escitalopram** has relatively little anticholinergic activity (<a href="?chapter=60#p929">p929</a>). *Asked June 2025, September 2024, May 2024.*
 
 - SSRIs and SNRIs can lower serum sodium through SIADH; **mirtazapine and bupropion** carry a lower risk of hyponatremia, though neither guarantees normal sodium (<a href="?chapter=60#p929">p929</a>). *Asked September 2024.*
+- Current practice (not the book): the 2023 American Geriatrics Society (AGS) Beers Criteria list mirtazapine, together with SSRIs, SNRIs and tricyclic antidepressants, among drugs that may cause or worsen SIADH or hyponatremia (use with caution, monitor sodium closely); bupropion is not on that list (AGS Beers Criteria, 2023).
 
 - Current practice (not the book): in SYMBAD (2021), mirtazapine did not improve agitation more than placebo in dementia, and more deaths occurred in the mirtazapine group, an exploratory safety signal; avoid using it solely as a presumed safer treatment for agitation.
 
 - Current practice (not the book): nortriptyline and desipramine are strongly anticholinergic antidepressants that the 2023 Beers Criteria strongly recommend avoiding in older adults; sedation and orthostatic hypotension are additional concerns in dementia.
 
 - **Benzodiazepines** are prescribed to **8.5% to 20%** of patients with Alzheimer disease despite limited evidence of benefit; avoid them except in emergencies or when alternative drug treatments fail, and if needed use short-acting agents sparingly, preferring oxazepam, temazepam or lorazepam in patients with complex medical comorbidities (<a href="?chapter=60#p931">p931</a>).
+- Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding benzodiazepines in older adults (older adults have increased sensitivity to them, and they carry risks of abuse, misuse and addiction) and state that shorter-acting benzodiazepines are not safer than long-acting ones for falls and fractures, so choosing oxazepam, temazepam or lorazepam does not remove the risk (AGS Beers Criteria, 2023).
 
 ## Israeli context
 
