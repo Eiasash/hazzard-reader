@@ -10619,7 +10619,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Hemoglobin A1C reflects average glycemia, whereas a nonfasting random glucose value below 200 mg/dL without classic hyperglycemic symptoms cannot establish diabetes. **An A1C of 6.2% meets criteria for prediabetes, and additional testing such as fasting plasma glucose or a 2-hour 75-g OGTT can identify diabetes missed by A1C alone.**\n\n**A. Prediabetes.** An A1C of 5.7%–6.4% defines prediabetes across all adult ages.\n**B. Diabetes.** Neither the A1C (below 6.5%) nor the random glucose (below 200 mg/dL) meets diagnostic thresholds for diabetes.\n**C. Obtain additional testing.** Because A1C, fasting glucose, and 2-hour OGTT are often discordant in older adults, further testing can detect isolated postchallenge hyperglycemia or fasting diabetes.\n**D. Normal aging alone.** Diagnostic cutoffs for diabetes and prediabetes are not adjusted for age, and an A1C of 6.2% indicates increased metabolic and cardiovascular risk.\n\nReference · Hazzard 8e, pp. 1560–1561, Table 99-1.",
+    "explanation": "Glycated hemoglobin (A1C) reflects average glycemia, whereas a nonfasting random glucose value below 200 mg/dL without classic hyperglycemic symptoms cannot establish diabetes. **An A1C of 6.2% meets criteria for prediabetes, and additional testing such as fasting plasma glucose or a two-hour 75 g oral glucose tolerance test can identify diabetes missed by A1C alone.**\n\n**A. Prediabetes.** An A1C of 5.7%–6.4% defines prediabetes across all adult ages.\n**B. Diabetes.** Neither the A1C (below 6.5%) nor the random glucose (below 200 mg/dL) meets diagnostic thresholds for diabetes.\n**C. Obtain additional testing.** Because A1C, fasting glucose, and two-hour oral glucose tolerance testing are often discordant in older adults, further testing can detect isolated postchallenge hyperglycemia or fasting diabetes.\n**D. Normal aging alone.** Diagnostic cutoffs for diabetes and prediabetes are not adjusted for age, and an A1C of 6.2% indicates increased metabolic and cardiovascular risk.\n\nReference · Hazzard 8e, pp. 1560–1561, Table 99-1.",
     "ref": "Hazzard 7e · p. 1640 · Table 110-1",
     "images": [],
     "topic": 22,
@@ -10659,7 +10659,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtain additional testing.** Because A1C, fasting glucose, and 2-hour OGTT are often discordant in older adults, further testing can detect isolated postchallenge hyperglycemia or fasting diabetes."
+          "body": ". Obtain additional testing.** Because A1C, fasting glucose, and two-hour oral glucose tolerance testing are often discordant in older adults, further testing can detect isolated postchallenge hyperglycemia or fasting diabetes."
         }
       ],
       [
@@ -10672,7 +10672,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Hemoglobin A1C reflects average glycemia, whereas a nonfasting random glucose value below 200 mg/dL without classic hyperglycemic symptoms cannot establish diabetes. **An A1C of 6.2% meets criteria for prediabetes, and additional testing such as fasting plasma glucose or a 2-hour 75-g OGTT can identify diabetes missed by A1C alone.**\n"
+        "text": "Glycated hemoglobin (A1C) reflects average glycemia, whereas a nonfasting random glucose value below 200 mg/dL without classic hyperglycemic symptoms cannot establish diabetes. **An A1C of 6.2% meets criteria for prediabetes, and additional testing such as fasting plasma glucose or a two-hour 75 g oral glucose tolerance test can identify diabetes missed by A1C alone.**\n"
       },
       {
         "options": [
@@ -13735,7 +13735,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Older adults with diabetes face heightened hypoglycemia risk because of age-related changes in counterregulation and reduced clearance of insulin and sulfonylureas. **Reduced renal insulin clearance increases the risk of hypoglycemia**, because circulating insulin remains active longer when kidney function declines.\n\n**A. Faster carbohydrate absorption.** More rapid intestinal glucose uptake raises blood glucose rather than causing hypoglycemia.\n**B. Increased beta-adrenergic receptor function.** Aging decreases beta-adrenergic receptor responsiveness, blunting sympathoadrenal counterregulation against falling glucose.\n**C. Reduced renal insulin clearance.** Because the kidney clears part of circulating insulin, renal insufficiency prolongs insulin action and requires dose reduction.\n**D. Increased glucagon secretion.** Normal aging and type 2 diabetes diminish rather than increase glucagon responses to hypoglycemia.\n\nReference · Hazzard 8e, p. 1584, Table 99-15.",
+    "explanation": "Older adults with diabetes face heightened hypoglycemia risk because of age-related changes in counterregulation and reduced clearance of insulin and sulfonylureas. **Reduced renal insulin clearance increases the risk of hypoglycemia**, because circulating insulin remains active longer when kidney function declines.\n\n**A. Faster carbohydrate absorption.** More rapid intestinal glucose uptake raises blood glucose rather than causing hypoglycemia.\n**B. Increased beta-adrenergic receptor function.** Aging decreases beta-adrenergic receptor responsiveness, blunting sympathoadrenal counterregulation against falling glucose.\n**C. Reduced renal insulin clearance.** Because the kidney clears part of circulating insulin, renal insufficiency prolongs insulin action and often requires a lower insulin dose.\n**D. Increased glucagon secretion.** Normal aging and type 2 diabetes diminish rather than increase glucagon responses to hypoglycemia.\n\nReference · Hazzard 8e, p. 1584, Table 99-15.",
     "ref": "Hazzard 7e · p. 1663-1664",
     "images": [],
     "topic": 22,
@@ -13772,7 +13772,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced renal insulin clearance.** Because the kidney clears part of circulating insulin, renal insufficiency prolongs insulin action and requires dose reduction."
+          "body": ". Reduced renal insulin clearance.** Because the kidney clears part of circulating insulin, renal insufficiency prolongs insulin action and often requires a lower insulin dose."
         }
       ],
       [
@@ -177689,7 +177689,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which SGLT2 inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n\n**A. Metformin.** Hypoperfusion and renal impairment raise concern for lactic acidosis, which alone would not explain marked ketonuria.\n**B. Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat DKA even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery).\n**C. Linagliptin.** This DPP-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis.\n**D. Hydrochlorothiazide.** A thiazide can contribute to volume depletion or electrolyte abnormalities, not ketotic acidosis.\n\nReference · Hazzard 8e, pp. 1578, 1580, 1585, Table 99-11. ADA Standards of Care 2026, §16.",
+    "explanation": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which sodium-glucose cotransporter-2 (SGLT2) inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n\n**A. Metformin.** Hypoperfusion and renal impairment raise concern for lactic acidosis, which alone would not explain marked ketonuria.\n**B. Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery).\n**C. Linagliptin.** This dipeptidyl peptidase-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis.\n**D. Hydrochlorothiazide.** A thiazide can contribute to volume depletion or electrolyte abnormalities, not ketotic acidosis.\n\nReference · Hazzard 8e, pp. 1578, 1580, 1585, Table 99-11. ADA Standards of Care 2026, §16.",
     "ref": "Hazzard 7e · p. 1659",
     "images": [],
     "topic": 22,
@@ -177781,14 +177781,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat DKA even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery)."
+          "body": ". Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Linagliptin.** This DPP-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis."
+          "body": ". Linagliptin.** This dipeptidyl peptidase-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis."
         }
       ],
       [
@@ -177801,7 +177801,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which SGLT2 inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n"
+        "text": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which sodium-glucose cotransporter-2 (SGLT2) inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n"
       },
       {
         "options": [
@@ -203151,7 +203151,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Agitation after surgery in a person dependent on alcohol raises the possibility of withdrawal. Check the time of the last drink, prior withdrawal, tremor and autonomic findings, while urgently evaluating for postoperative bleeding or other neurologic deterioration.\n**For suspected alcohol-withdrawal delirium in a patient who cannot take oral medication, IV lorazepam treats the withdrawal itself.**\n\n**A. IV lorazepam.** A benzodiazepine is the treatment of choice when withdrawal is driving the syndrome. Monitor respiration and consciousness.\n**B. IV dexmedetomidine.** This sedative has a role in selected monitored ICU patients. It does not replace primary withdrawal treatment.\n**C. IM haloperidol.** It can suppress dangerous behavior but does not treat alcohol withdrawal or protect against withdrawal seizures.\n**D. IM olanzapine.** It is an antipsychotic for selected dangerous agitation. It does not address the underlying withdrawal.\n\nReference · Hazzard 8e, p. 889. ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, recommendations I.11 and VI.13–14.",
+    "explanation": "Agitation after surgery in a person dependent on alcohol raises the possibility of withdrawal. Check the time of the last drink, prior withdrawal, tremor and autonomic findings, while urgently evaluating for postoperative bleeding or other neurologic deterioration.\n**For suspected alcohol-withdrawal delirium in a patient who cannot take oral medication, intravenous (IV) lorazepam treats the withdrawal itself.**\n\n**A. IV lorazepam.** A benzodiazepine is the treatment of choice when withdrawal is driving the syndrome. Monitor respiration and consciousness.\n**B. IV dexmedetomidine.** This sedative has a role in selected patients in a monitored intensive care setting. It does not replace primary withdrawal treatment.\n**C. Intramuscular haloperidol.** It can suppress dangerous behavior but does not treat alcohol withdrawal or protect against withdrawal seizures.\n**D. Intramuscular olanzapine.** It is an antipsychotic for selected dangerous agitation. It does not address the underlying withdrawal.\n\nReference · Hazzard 8e, p. 889. ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, recommendations I.11 and VI.13–14.",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 5,
@@ -203176,27 +203176,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". IV dexmedetomidine.** This sedative has a role in selected monitored ICU patients. It does not replace primary withdrawal treatment."
+          "body": ". IV dexmedetomidine.** This sedative has a role in selected patients in a monitored intensive care setting. It does not replace primary withdrawal treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IM haloperidol.** It can suppress dangerous behavior but does not treat alcohol withdrawal or protect against withdrawal seizures."
+          "body": ". Intramuscular haloperidol.** It can suppress dangerous behavior but does not treat alcohol withdrawal or protect against withdrawal seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IM olanzapine.** It is an antipsychotic for selected dangerous agitation. It does not address the underlying withdrawal."
+          "body": ". Intramuscular olanzapine.** It is an antipsychotic for selected dangerous agitation. It does not address the underlying withdrawal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Agitation after surgery in a person dependent on alcohol raises the possibility of withdrawal. Check the time of the last drink, prior withdrawal, tremor and autonomic findings, while urgently evaluating for postoperative bleeding or other neurologic deterioration.\n**For suspected alcohol-withdrawal delirium in a patient who cannot take oral medication, IV lorazepam treats the withdrawal itself.**\n"
+        "text": "Agitation after surgery in a person dependent on alcohol raises the possibility of withdrawal. Check the time of the last drink, prior withdrawal, tremor and autonomic findings, while urgently evaluating for postoperative bleeding or other neurologic deterioration.\n**For suspected alcohol-withdrawal delirium in a patient who cannot take oral medication, intravenous (IV) lorazepam treats the withdrawal itself.**\n"
       },
       {
         "options": [
@@ -209391,7 +209391,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Delirium affects attention networks and usually produces diffuse functional change. EEG records cerebral electrical activity and may show a slowed background.\n**Generalized slowing of the cortical alpha background is the characteristic EEG finding.**\n\n**A. Slower alpha background on EEG.** Diffuse slowing fits widespread cortical dysfunction. It is supportive and nonspecific.\n**B. Focal thalamic hypoperfusion on SPECT.** Perfusion studies have shown variable reductions. A fixed thalamic defect does not define delirium.\n**C. Occipital lesion on MRI.** No obligatory focal occipital lesion accounts for the syndrome.\n**D. Low cerebrospinal dopamine.** Dopaminergic activity may be increased relative to cholinergic function. CSF dopamine is not a diagnostic test.\n\nReference · Hazzard 8e, pp. 880–881, 885",
+    "explanation": "Delirium affects attention networks and usually produces diffuse functional change. Electroencephalography (EEG) records cerebral electrical activity and may show a slowed background.\n**Generalized slowing of the cortical alpha background is the characteristic EEG finding.**\n\n**A. Slower alpha background on EEG.** Diffuse slowing fits widespread cortical dysfunction. It is supportive and nonspecific.\n**B. Focal thalamic hypoperfusion on single-photon emission computed tomography.** Perfusion studies have shown variable reductions. A fixed thalamic defect does not define delirium.\n**C. Occipital lesion on magnetic resonance imaging.** No obligatory focal occipital lesion accounts for the syndrome.\n**D. Low cerebrospinal dopamine.** Dopaminergic activity may be increased relative to cholinergic function. Cerebrospinal fluid dopamine is not a diagnostic test.\n\nReference · Hazzard 8e, pp. 880–881, 885",
     "ref": "Hazzard 8e · p. 880-881",
     "images": [],
     "topic": 5,
@@ -209416,27 +209416,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Focal thalamic hypoperfusion on SPECT.** Perfusion studies have shown variable reductions. A fixed thalamic defect does not define delirium."
+          "body": ". Focal thalamic hypoperfusion on single-photon emission computed tomography.** Perfusion studies have shown variable reductions. A fixed thalamic defect does not define delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Occipital lesion on MRI.** No obligatory focal occipital lesion accounts for the syndrome."
+          "body": ". Occipital lesion on magnetic resonance imaging.** No obligatory focal occipital lesion accounts for the syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low cerebrospinal dopamine.** Dopaminergic activity may be increased relative to cholinergic function. CSF dopamine is not a diagnostic test."
+          "body": ". Low cerebrospinal dopamine.** Dopaminergic activity may be increased relative to cholinergic function. Cerebrospinal fluid dopamine is not a diagnostic test."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Delirium affects attention networks and usually produces diffuse functional change. EEG records cerebral electrical activity and may show a slowed background.\n**Generalized slowing of the cortical alpha background is the characteristic EEG finding.**\n"
+        "text": "Delirium affects attention networks and usually produces diffuse functional change. Electroencephalography (EEG) records cerebral electrical activity and may show a slowed background.\n**Generalized slowing of the cortical alpha background is the characteristic EEG finding.**\n"
       },
       {
         "options": [
@@ -213166,7 +213166,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "CAM combines an acute or fluctuating change and inattention with either altered arousal or disorganized thinking. Established dementia does not exclude a superimposed episode.\n**The woman with urinary infection alternates between nighttime agitation and daytime somnolence, cannot sustain a simple attention task and repeatedly falls asleep mid-sentence.**\n\n**A. Months of unchanging agitation in advanced dementia.** His family reports a similar pattern for months, without a clear acute or fluctuating change.\n**B. Infection, fluctuation, somnolence and inattention.** Arousal varies substantially and attention is impaired despite some retained orientation.\n**C. Deficits stable since a stroke.** Six months of persistent deficits supply a baseline rather than an acute fluctuating course.\n**D. Refusal during discussion of catheterization.** Anger and refusal alone do not demonstrate impaired attention or altered arousal.\n\nReference · Hazzard 8e, pp. 880, 883–884, Table 58-3",
+    "explanation": "The Confusion Assessment Method (CAM) combines an acute or fluctuating change and inattention with either altered arousal or disorganized thinking. Established dementia does not exclude a superimposed episode.\n**The woman with urinary infection alternates between nighttime agitation and daytime somnolence, cannot sustain a simple attention task and repeatedly falls asleep mid-sentence.**\n\n**A. Months of unchanging agitation in advanced dementia.** His family reports a similar pattern for months, without a clear acute or fluctuating change.\n**B. Infection, fluctuation, somnolence and inattention.** Arousal varies substantially and attention is impaired despite some retained orientation.\n**C. Deficits stable since a stroke.** Six months of persistent deficits supply a baseline rather than an acute fluctuating course.\n**D. Refusal during discussion of catheterization.** Anger and refusal alone do not demonstrate impaired attention or altered arousal.\n\nReference · Hazzard 8e, pp. 880, 883–884, Table 58-3",
     "ref": "Hazzard 8e · p. 884 · Table 58-3",
     "images": [],
     "topic": 5,
@@ -213211,7 +213211,7 @@
     ],
     "explanationParts": [
       {
-        "text": "CAM combines an acute or fluctuating change and inattention with either altered arousal or disorganized thinking. Established dementia does not exclude a superimposed episode.\n**The woman with urinary infection alternates between nighttime agitation and daytime somnolence, cannot sustain a simple attention task and repeatedly falls asleep mid-sentence.**\n"
+        "text": "The Confusion Assessment Method (CAM) combines an acute or fluctuating change and inattention with either altered arousal or disorganized thinking. Established dementia does not exclude a superimposed episode.\n**The woman with urinary infection alternates between nighttime agitation and daytime somnolence, cannot sustain a simple attention task and repeatedly falls asleep mid-sentence.**\n"
       },
       {
         "options": [
@@ -227608,7 +227608,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Levodopa replaces dopamine in motor circuits, so some components of Parkinson disease respond much more consistently than others. Watch fine hand movements and limb tone before and after a dose.\n\n**Bradykinesia and limb rigidity show the most reliable improvement.** Faster distal movements and less resistance to passive movement are characteristic responses.\n\n**A. Tremor and dysphagia.** Rest tremor may improve in some patients. Swallowing is an axial function that often remains impaired.\n**B. Tremor and autonomic dysfunction.** Tremor can respond, but autonomic symptoms are less predictable, and dopaminergic treatment can worsen orthostatic hypotension.\n**C. Bradykinesia and limb rigidity.** Both findings depend strongly on the nigrostriatal motor deficit that levodopa addresses.\n**D. Bradykinesia and hypophonia.** Slowness may improve while the quiet voice persists because axial motor control also involves nondopaminergic pathways.\n\nReference · Hazzard 8e, pp. 939, 948.",
+    "explanation": "Levodopa enters the brain and is converted to dopamine in motor circuits, so some components of Parkinson disease respond much more consistently than others. Watch fine hand movements and limb tone before and after a dose.\n\n**Bradykinesia and limb rigidity show the most reliable improvement.** Faster distal movements and less resistance to passive movement are characteristic responses.\n\n**A. Tremor and dysphagia.** Rest tremor may improve in some patients. Swallowing is an axial function that often remains impaired.\n**B. Tremor and autonomic dysfunction.** Tremor can respond, but autonomic symptoms are less predictable, and dopaminergic treatment can worsen orthostatic hypotension.\n**C. Bradykinesia and limb rigidity.** Both findings depend strongly on the nigrostriatal motor deficit that levodopa addresses.\n**D. Bradykinesia and hypophonia.** Slowness may improve while the quiet voice persists because axial motor control also involves nondopaminergic pathways.\n\nReference · Hazzard 8e, pp. 939, 943, 948.",
     "ref": "Hazzard 8e · p. 939",
     "images": [],
     "topic": 40,
@@ -227653,7 +227653,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Levodopa replaces dopamine in motor circuits, so some components of Parkinson disease respond much more consistently than others. Watch fine hand movements and limb tone before and after a dose.\n\n**Bradykinesia and limb rigidity show the most reliable improvement.** Faster distal movements and less resistance to passive movement are characteristic responses.\n"
+        "text": "Levodopa enters the brain and is converted to dopamine in motor circuits, so some components of Parkinson disease respond much more consistently than others. Watch fine hand movements and limb tone before and after a dose.\n\n**Bradykinesia and limb rigidity show the most reliable improvement.** Faster distal movements and less resistance to passive movement are characteristic responses.\n"
       },
       {
         "options": [
@@ -227676,7 +227676,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 939, 948."
+        "text": "\nReference · Hazzard 8e, pp. 939, 943, 948."
       }
     ]
   },
@@ -229276,7 +229276,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Delirium is recognized clinically by a new, fluctuating disturbance of attention and cognition during illness. The precise precipitant may become clear only after bedside recognition.\n**His newly impaired concentration, daytime drowsiness and nighttime alertness fit delirium during decompensated heart failure. Continue looking for reversible contributors.**\n\n**A. A reversible cause must already be identified.** The medical context and syndrome justify assessment even before a specific trigger has been isolated.\n**B. Delirium despite an unclear precipitant.** The fluctuating attention and alertness are more informative than a normal CT or absence of fever.\n**C. Changed consciousness must always be documented.** CAM allows disorganized thinking to fulfill the additional feature when arousal is normal. His alertness actually does vary.\n**D. Previously unrecognized dementia.** Dementia may raise vulnerability. A chronic cognitive disorder alone does not explain this abrupt fluctuation.\n\nReference · Hazzard 8e, pp. 879–881, 883, 885",
+    "explanation": "Delirium is recognized clinically by a new, fluctuating disturbance of attention and cognition during illness. The precise precipitant may become clear only after bedside recognition.\n**His newly impaired concentration, daytime drowsiness and nighttime alertness fit delirium during decompensated heart failure. Continue looking for reversible contributors.**\n\n**A. A reversible cause must already be identified.** The medical context and syndrome justify assessment even before a specific trigger has been isolated.\n**B. Delirium despite an unclear precipitant.** The fluctuating attention and alertness are more informative than a normal computed tomography scan or absence of fever.\n**C. Changed consciousness must always be documented.** The Confusion Assessment Method allows disorganized thinking to fulfill the additional feature when arousal is normal. His alertness actually does vary.\n**D. Previously unrecognized dementia.** Dementia may raise vulnerability. A chronic cognitive disorder alone does not explain this abrupt fluctuation.\n\nReference · Hazzard 8e, pp. 879–881, 883, 885",
     "ref": "Hazzard 8e · p. 879-881",
     "images": [],
     "topic": 5,
@@ -229301,14 +229301,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delirium despite an unclear precipitant.** The fluctuating attention and alertness are more informative than a normal CT or absence of fever."
+          "body": ". Delirium despite an unclear precipitant.** The fluctuating attention and alertness are more informative than a normal computed tomography scan or absence of fever."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Changed consciousness must always be documented.** CAM allows disorganized thinking to fulfill the additional feature when arousal is normal. His alertness actually does vary."
+          "body": ". Changed consciousness must always be documented.** The Confusion Assessment Method allows disorganized thinking to fulfill the additional feature when arousal is normal. His alertness actually does vary."
         }
       ],
       [
@@ -232919,7 +232919,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The Confusion Assessment Method (CAM) algorithm identifies delirium from acute onset and fluctuating course, inattention and either disorganized thinking or altered level of consciousness. The 4AT (4 Assessment Test) scores alertness, orientation, attention and acute change from 0 to 12, with 4 or more points suggesting possible delirium.\n\n**A positive short CAM and a 4AT of at least 4 are the most likely pairing in this patient with sudden, evening-worsening confusion, failed months-backward testing and the belief that he is in a hotel.** Acute change or fluctuation alone scores 4 points on the 4AT.\n\n**A. Negative CAM with positive 4AT.** CAM would remain negative only if neither disorganized thinking nor altered alertness were present at bedside assessment.\n**B. Positive CAM with 4AT below 4.** Acute fluctuating change alone scores 4 points on the 4AT, meeting the positive threshold.\n**C. Positive CAM with 4AT at least 4.** Acute fluctuating course, failed months-backward attention testing and disorganized thinking or altered alertness yield both a positive CAM and a 4AT of 4 or higher.\n**D. Both negative.** Baseline mild Alzheimer dementia does not explain an abrupt fluctuating decline during pneumonia.\n\nReference · Hazzard 8e, pp. 880, 883–884, Table 58-3; p. 211, Figure 15-2. Inouye et al., CAM diagnostic algorithm (1990), Appendix Table 2. 4AT User Guide, item 4.",
+    "explanation": "The Confusion Assessment Method (CAM) algorithm identifies delirium from acute onset and fluctuating course, inattention and either disorganized thinking or altered level of consciousness. The 4AT (4 Assessment Test) scores alertness, orientation, attention and acute change from 0 to 12, with 4 or more points suggesting possible delirium.\n\n**A positive short CAM and a 4AT of at least 4 are the most likely pairing in this patient with sudden, evening-worsening confusion, failed months-backward testing and the belief that he is in a hotel.** Acute change or fluctuation alone scores 4 points on the 4AT.\n\n**A. Negative CAM with positive 4AT.** CAM would remain negative only if neither disorganized thinking nor altered alertness were present at bedside assessment.\n**B. Positive CAM with 4AT below 4.** Acute fluctuating change alone scores 4 points on the 4AT, meeting the positive threshold.\n**C. Positive CAM with 4AT at least 4.** The 4AT is positive from acute fluctuation alone. Confirm disorganized thinking or altered alertness before calling the short CAM positive. Mistaking the hospital for a hotel shows disorientation but does not by itself establish disorganized thinking.\n**D. Both negative.** Baseline mild Alzheimer dementia does not explain an abrupt fluctuating decline during pneumonia.\n\nReference · Hazzard 8e, pp. 880, 883–884, Table 58-3; p. 211, Figure 15-2. Inouye et al., CAM diagnostic algorithm (1990), Appendix Table 2. 4AT User Guide, item 4.",
     "ref": "Hazzard 8e · p. 884",
     "images": [],
     "topic": 6,
@@ -232951,7 +232951,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Positive CAM with 4AT at least 4.** Acute fluctuating course, failed months-backward attention testing and disorganized thinking or altered alertness yield both a positive CAM and a 4AT of 4 or higher."
+          "body": ". Positive CAM with 4AT at least 4.** The 4AT is positive from acute fluctuation alone. Confirm disorganized thinking or altered alertness before calling the short CAM positive. Mistaking the hospital for a hotel shows disorientation but does not by itself establish disorganized thinking."
         }
       ],
       [
@@ -233007,7 +233007,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Dopamine agonists may produce hallucinations and confusion, especially in older patients. Once urgent precipitants have been assessed, the medication history can reveal a reversible contributor.\n\n**Reduce dopaminergic medication burden as tolerated, focusing on the agonist.** Track mental status and mobility together so a reduction in hallucinations does not come at an unacceptable motor cost.\n\n**A. Start haloperidol.** Antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism and should be avoided.\n**B. Start entacapone.** It extends levodopa exposure to treat wearing-off. It does not address hallucinations from excess dopaminergic stimulation.\n**C. Reduce dopaminergic burden.** A supervised reduction targets the suspected cause. Other medicines that can worsen confusion also merit review.\n**D. Stop all Parkinson drugs immediately.** Sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; even in severe psychosis any temporary withdrawal is done stepwise over 3 days.\n\nReference · Hazzard 8e, pp. 943–947.",
+    "explanation": "Dopamine agonists may produce hallucinations and confusion, especially in older patients. Once urgent precipitants have been assessed, the medication history can reveal a reversible contributor.\n\n**Reduce dopaminergic medication burden as tolerated, focusing on the agonist.** Track mental status and mobility together so a reduction in hallucinations does not come at an unacceptable motor cost.\n\n**A. Start haloperidol.** Haloperidol blocks dopamine receptors and can worsen rigidity and slowness. If hallucinations persist after reversible contributors are addressed, agents less likely to impair movement may be considered.\n**B. Start entacapone.** It extends levodopa exposure to treat wearing-off. It does not address hallucinations from excess dopaminergic stimulation.\n**C. Reduce dopaminergic burden.** A supervised reduction targets the suspected cause. Other medicines that can worsen confusion also merit review.\n**D. Stop all Parkinson drugs immediately.** Abrupt levodopa withdrawal can cause a neuroleptic malignant-like syndrome. Severe psychosis may require hospital care and supervised, stepwise medication reduction.\n\nReference · Hazzard 8e, pp. 943–947.",
     "ref": "Hazzard 8e · p. 946",
     "images": [],
     "topic": 40,
@@ -233025,7 +233025,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start haloperidol.** Antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism and should be avoided."
+          "body": ". Start haloperidol.** Haloperidol blocks dopamine receptors and can worsen rigidity and slowness. If hallucinations persist after reversible contributors are addressed, agents less likely to impair movement may be considered."
         }
       ],
       [
@@ -233046,7 +233046,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop all Parkinson drugs immediately.** Sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; even in severe psychosis any temporary withdrawal is done stepwise over 3 days."
+          "body": ". Stop all Parkinson drugs immediately.** Abrupt levodopa withdrawal can cause a neuroleptic malignant-like syndrome. Severe psychosis may require hospital care and supervised, stepwise medication reduction."
         }
       ]
     ],
@@ -238206,7 +238206,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Delirium can reflect disruption of several interacting neurotransmitter systems. Cholinergic signaling supports attention, and cholinergic deficiency can shift the balance toward dopamine.\n**Increased dopaminergic function relative to reduced cholinergic activity is the characteristic association among these choices.**\n\n**A. Increased dopaminergic activity.** Increased brain dopamine function or a relative dopamine–acetylcholine imbalance is described.\n**B. Increased cholinergic activity.** The frequently observed direction is cholinergic deficiency, which helps explain anticholinergic drug effects.\n**C. Suppressed norepinephrine.** A uniform decrease in norepinephrine is not the defining change. Severe illness can activate the sympathetic stress response.\n**D. Unchanged serotonin.** Serotonergic activity can vary in either direction and interact with the other systems.\n\nReference · Hazzard 8e, pp. 880–881",
+    "explanation": "Delirium can reflect disruption of several interacting neurotransmitter systems. Cholinergic signaling supports attention, and cholinergic deficiency can shift the balance toward dopamine.\n**Increased dopaminergic function relative to reduced cholinergic activity is a characteristic association.**\n\n**A. Increased dopaminergic activity.** Increased brain dopamine function or a relative dopamine–acetylcholine imbalance is described.\n**B. Increased cholinergic activity.** The frequently observed direction is cholinergic deficiency, which helps explain anticholinergic drug effects.\n**C. Suppressed norepinephrine.** A uniform decrease in norepinephrine is not the defining change. Severe illness can activate the sympathetic stress response.\n**D. Unchanged serotonin.** Serotonergic activity can vary in either direction and interact with the other systems.\n\nReference · Hazzard 8e, pp. 880–881",
     "ref": "Hazzard 8e · p. 880",
     "images": [],
     "topic": 5,
@@ -238253,7 +238253,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Delirium can reflect disruption of several interacting neurotransmitter systems. Cholinergic signaling supports attention, and cholinergic deficiency can shift the balance toward dopamine.\n**Increased dopaminergic function relative to reduced cholinergic activity is the characteristic association among these choices.**\n"
+        "text": "Delirium can reflect disruption of several interacting neurotransmitter systems. Cholinergic signaling supports attention, and cholinergic deficiency can shift the balance toward dopamine.\n**Increased dopaminergic function relative to reduced cholinergic activity is a characteristic association.**\n"
       },
       {
         "options": [
@@ -267352,40 +267352,40 @@
       "data/mcq/images/geri_2026_basic_q102.webp"
     ],
     "edition": 8,
-    "explanation": "Presyncope with marked bradycardia can result when atrial impulses fail to conduct to the ventricles. The electrocardiogram (ECG) shows more atrial depolarizations than ventricular complexes, prompting a review of drugs that can worsen conduction.\n\n**Donepezil, a cholinesterase inhibitor, can cause bradycardia, atrioventricular (AV) nodal block and syncope.** These are potentially serious adverse effects that should prompt deprescribing.\n\n**A. Mirabegron.** This bladder β3 agonist lists hypertension and tachycardia among its cautions, not slowing of conduction.\n**B. Donepezil.** Its listed adverse effects of bradycardia, heart block and syncope fit the conduction slowing and presyncope.\n**C. Theophylline.** Its adverse effects include tachyarrhythmia rather than heart block.\n**D. Ginkgo biloba.** The concern is a possible increase in bleeding, not AV nodal slowing.\n\nReference · Hazzard 8e, pp. 335, 712, 911–912, 1254–1255.",
+    "explanation": "Presyncope can occur when atrial impulses fail to reach the ventricles and the ventricular rate falls. On this electrocardiogram, there are more P waves than ventricular complexes.\n\n**Donepezil can slow conduction through the atrioventricular node and cause heart block or syncope.** Review its contribution along with other causes of symptomatic bradycardia.\n\n**A. Mirabegron.** This bladder beta-3 receptor agonist can increase blood pressure and heart rate. It is a poor fit for the slow ventricular response.\n**B. Donepezil.** Inhibiting acetylcholinesterase increases vagal effects on the heart. This can slow the sinus rate or block conduction from atria to ventricles.\n**C. Theophylline.** Its cardiac toxicity more commonly produces a rapid rhythm.\n**D. Ginkgo biloba.** Bleeding has been reported with ginkgo, although causation is uncertain. It would not explain the conduction pattern.\n\nReference · Hazzard 8e, pp. 335, 712, 911–912, 1254–1255.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mirabegron.** This bladder β3 agonist lists hypertension and tachycardia among its cautions, not slowing of conduction."
+          "body": ". Mirabegron.** This bladder beta-3 receptor agonist can increase blood pressure and heart rate. It is a poor fit for the slow ventricular response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Donepezil.** Its listed adverse effects of bradycardia, heart block and syncope fit the conduction slowing and presyncope."
+          "body": ". Donepezil.** Inhibiting acetylcholinesterase increases vagal effects on the heart. This can slow the sinus rate or block conduction from atria to ventricles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Theophylline.** Its adverse effects include tachyarrhythmia rather than heart block."
+          "body": ". Theophylline.** Its cardiac toxicity more commonly produces a rapid rhythm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ginkgo biloba.** The concern is a possible increase in bleeding, not AV nodal slowing."
+          "body": ". Ginkgo biloba.** Bleeding has been reported with ginkgo, although causation is uncertain. It would not explain the conduction pattern."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Presyncope with marked bradycardia can result when atrial impulses fail to conduct to the ventricles. The electrocardiogram (ECG) shows more atrial depolarizations than ventricular complexes, prompting a review of drugs that can worsen conduction.\n\n**Donepezil, a cholinesterase inhibitor, can cause bradycardia, atrioventricular (AV) nodal block and syncope.** These are potentially serious adverse effects that should prompt deprescribing.\n"
+        "text": "Presyncope can occur when atrial impulses fail to reach the ventricles and the ventricular rate falls. On this electrocardiogram, there are more P waves than ventricular complexes.\n\n**Donepezil can slow conduction through the atrioventricular node and cause heart block or syncope.** Review its contribution along with other causes of symptomatic bradycardia.\n"
       },
       {
         "options": [
