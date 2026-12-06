@@ -34,7 +34,7 @@ Agitation has several possible causes. Identify the specific behavior, look for 
 
 **Antibiotics and the goal of treatment.** A resident with advanced dementia and aspiration pneumonia may live longer after antibiotics, without improved comfort. The survival association was similar across administration routes. Intravenous treatment or hospital transfer carried the greatest discomfort. Ask whether comfort or possible life prolongation takes priority and whether treatment in place could serve that aim. Treat dyspnea, pain and fever regardless of the antibiotic decision. In contrast, treatment of suspected urinary infection in a cohort with advanced dementia did not prolong survival. [Infection outcomes, p. 1048](?chapter=67#exam-p1048-mcq-8b2cfa55422f88f802142d29).
 
-**Plan before the next infection.** Dementia involves prolonged disability and can carry a physical symptom burden comparable to that of advanced cancer. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low body mass index (BMI), advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (p1047–1048, Table 67-1).
+**Plan before the next infection.** Dementia involves prolonged disability and a symptom burden that predictably increases as it advances. Disability may conceal pain or dyspnea when self-report fails. Begin advance planning while the person can describe preferences. Later, help the surrogate anticipate progressive dysphagia, weight loss and infections. Irreversible weight loss, low body mass index (BMI), advanced age and dependence support a limited prognosis, but an individual six-month estimate remains difficult (p1047–1048, Table 67-1).
 
 ## Early palliative care alongside disease treatment
 
@@ -90,7 +90,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 
 ### Exam traps
 - Palliative care does not require stopping curative therapy. (p1045)
-- Symptom burden: dementia's physical symptoms can be **comparable to those of advanced cancer**, alongside prolonged disability (p1047). *Asked December 2021.*
+- Symptom burden: dementia brings **predictable increases in symptom burden** as it advances, alongside prolonged disability (the book makes no comparison with cancer; p1047). *Asked December 2021.*
 - ACP is more than a completed form; preferences may change. (p1052)
 
 ## Recall

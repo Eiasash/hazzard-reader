@@ -202,7 +202,7 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 
 ### Choosing symptomatic therapy and recognizing toxicity
 
-Cholinesterase inhibitors raise acetylcholine at synapses. A patient with established Alzheimer dementia may stabilize or decline more slowly. Hazzard reports measurable cognitive improvement in 18% to 48% of treated patients, while most have no readily noticeable improvement. These agents have not been shown to delay progression from MCI to dementia. Distinguish established AD dementia from MCI or memory complaints alone (<a href="?chapter=59#p910">p910</a>–<a href="?chapter=59#p911">911</a>).
+Cholinesterase inhibitors raise acetylcholine at synapses. A patient with established Alzheimer dementia may stabilize or decline more slowly. Hazzard reports that 18% to 48% of treated patients may experience cognitive improvement, while most have no readily noticeable improvement. These agents have not been shown to delay progression from MCI to dementia. Distinguish established AD dementia from MCI or memory complaints alone (<a href="?chapter=59#p910">p910</a>–<a href="?chapter=59#p911">911</a>).
 
 Ask about pauses, fainting, conduction disease and weight loss before titrating. Table 59-7 associates donepezil with insomnia as well as bradycardia, heart block and syncope, and taking cholinesterase inhibitors with food may alleviate gastrointestinal effects. Bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are potentially serious class adverse effects that trigger deprescribing (<a href="?chapter=59#p911">p911</a>–<a href="?chapter=59#p913">913</a>, <a href="?chapter=59#book-table-59-7">Table 59-7</a>).
 

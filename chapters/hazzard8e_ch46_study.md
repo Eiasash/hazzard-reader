@@ -164,7 +164,7 @@ Nutritional healing targets are **30 to 35 kcal/kg** of energy and **1.3 to 1.5 
 
 Megestrol acetate (Megace) has never been shown to be effective as an appetite stimulant in older patients or nursing home residents and carries steroidal side effects (<a href="?chapter=46#p692">p692</a>).
 
-**Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition. Tube feeding therefore carries respiratory and gastrointestinal complications—including both diarrhea and constipation—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p692</a>). [ESPEN (European Society for Clinical Nutrition) guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
+**Tube feeding has no guaranteed wound-healing benefit.** A tube can dislodge, aspiration pneumonia can occur, and weight may continue to fall. Death has been reported in the frail populations studied. Tube formulas can also cause diarrhea, increasing wound contamination. Constipation is another recognized gastrointestinal complication of enteral nutrition (ESPEN guideline, not the book). Tube feeding therefore carries respiratory and gastrointestinal complications—including diarrhea (constipation is from ESPEN, not the book)—as well as continued weight loss and mortality in frail older adults (<a href="?chapter=46#p692">p692</a>). [ESPEN (European Society for Clinical Nutrition) guideline on home enteral nutrition, monitoring and complications](https://www.clinicalnutritionjournal.com/article/S0261-5614%2819%2930198-0/fulltext)
 
 - Current practice (not the book): The international guideline now recommends against tube feeding for the specific purpose of preventing pressure injuries (strong recommendation, very low certainty of evidence) and asks for every reasonable effort to maintain oral nutrition; for healing it suggests oral supplements with energy, protein and micronutrients, or with protein, arginine, zinc and micronutrients. (International Pressure Injury Guideline, fourth edition, 2026).
 
@@ -237,7 +237,7 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 - **60%** of chronic wounds contain a biofilm (<a href="?chapter=46#p695">p695</a>).
 
-- Visible or palpable rough bone raises suspicion of osteomyelitis: imaging shows its extent, and **bone biopsy for culture and histology** can confirm the diagnosis and direct treatment (<a href="?chapter=46#p695">p695</a>). *Asked May 2024.*
+- Visible or palpable rough bone raises suspicion of osteomyelitis: imaging shows its extent, and **MRI and bone biopsy with cultures** best make the final diagnosis (<a href="?chapter=46#p695">p695</a>). *Asked May 2024.*
 
 - Osteomyelitis has been reported in **32%** of patients with stage 4 pressure injuries, and infection limited to cortical bone may not require a full **6 weeks** of antibiotics (<a href="?chapter=46#p695">p695</a>).
 

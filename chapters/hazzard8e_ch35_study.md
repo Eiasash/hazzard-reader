@@ -41,7 +41,7 @@ Study summary of Chapter 35; the book and the full chapter are the reference.
 - Ask whether symptoms occur with every partner and type of stimulation and whether function was previously satisfactory. The interest/arousal criteria reproduced in the book include clinically significant personal distress and a minimum duration of approximately **6 months**. An encounter frequency or a partner's concern alone cannot establish the diagnosis (p519).
 - Female sexual interest/arousal disorder requires at least **three** of the listed manifestations, such as reduced interest, thoughts, initiation or receptivity, pleasure, response to cues or sensations (p519).
 - Explore pain with permission. A cotton swab may help localize vulvar tenderness, although its specificity has been questioned. Examination can help the patient understand her anatomy; graded dilators can illustrate capacity and help selected patients regain comfort (p521–523).
-- If condoms are used, discuss lubrication and technique together. The chapter recommends water- or silicone-based products for this purpose and notes that oil can reduce condom effectiveness. Water-based products can dry quickly and may need to be reapplied (p509).
+- If condoms are used, discuss lubrication and technique together. The chapter recommends water- or silicone-based products for this purpose and notes that oil can reduce condom effectiveness. Water-based products can dry quickly and may actually increase friction (p509).
 
 ### Three questions: interest, capacity and opportunity
 

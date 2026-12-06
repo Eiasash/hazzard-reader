@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v448",
+      "date": "2026-12-06",
+      "changes": [
+        "Summary pages of the other 91 chapters rechecked sentence by sentence against the cited book pages: 91 sentences reworded in place in 42 chapters (dropped qualifiers restored, e.g. may, among the most effective; claims the book does not make corrected or labelled as the site's or the exam's point; wrong page cites fixed; the book's own units shown beside metric values)",
+        "ch14 hospital walking program now carries its book name (Assisted Early Mobility for Hospitalized Older Veterans), not the outpatient STRIDE falls program",
+        "ch79 Test yourself: the six-month lifestyle trial is for patients without diabetes, as the book says"
+      ]
+    },
+    {
       "version": "v447",
       "date": "2026-12-06",
       "changes": [
