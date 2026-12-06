@@ -277,3 +277,130 @@ html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]
   #fastScrollTrack::before{right:6px}
   #fastScrollThumb::after{right:3px;width:9px}
 }
+
+/* Slim controls at Small text size (--fs: 1) on both phone and desktop (text sizes unchanged). */
+:root[data-text-size="small"]{
+  --tap:34px;
+  --row-min:36px;
+}
+:root[data-text-size="small"] :is(#chapterSearch,#drugSearch,#findText,#notebookSearch,.directory-search){
+  min-height:36px!important;min-block-size:36px!important;height:36px!important;padding-block:4px!important;
+}
+:root[data-text-size="small"] #chapterSortSelect{
+  min-height:36px!important;min-block-size:36px!important;height:36px!important;padding-block:2px!important;
+}
+:root[data-text-size="small"] #findBar{padding:4px 8px}
+:root[data-text-size="small"] #findBar button{min-height:36px!important;min-block-size:36px!important;height:36px;min-width:36px!important;min-inline-size:36px!important;padding:4px 6px}
+:root[data-text-size="small"] #copy#copy .revision-switch>:is(a,span),
+html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>:is(a,span),
+:root[data-text-size="small"] #sizeChoices>button,
+:root[data-text-size="small"] #themeChoices>button,
+:root[data-text-size="small"] .directory-types button,
+:root[data-text-size="small"] .choice-chips button,
+:root[data-text-size="small"] .mcq-filters button,
+:root[data-text-size="small"] .mcq-source-choices button,
+:root[data-text-size="small"] .sim-nav-filters button,
+:root[data-text-size="small"] .sections-view-pill,
+:root[data-text-size="small"] .practice-preferences [role="switch"],
+:root[data-text-size="small"] #markBar button,
+:root[data-text-size="small"] #markBar #inkStyle{
+  min-height:34px!important;min-block-size:34px!important;height:auto;padding-block:4px;
+}
+:root[data-text-size="small"] #panel[open][data-primary="true"] :is(#sizeChoices,#themeChoices) button{height:34px!important}
+:root[data-text-size="small"] #chapterHeader.study-header .chapter-switch button{
+  min-height:34px!important;min-block-size:34px!important;height:34px!important;
+}
+:root[data-text-size="small"] #panel[data-primary="true"] :is(.nb-group,.settings-group)>summary,
+:root[data-text-size="small"] #panel .practice-group>summary,
+:root[data-text-size="small"] #panel .nb-current-place button,
+:root[data-text-size="small"] #panel #notebookCurrentPlaceLabel{
+  min-height:36px!important;min-block-size:36px!important;
+}
+@media (max-width:899px),(pointer:coarse){
+  :root[data-text-size="small"]{--tabs-height:calc(42px + env(safe-area-inset-bottom,0px))}
+  :root[data-text-size="small"] #bottomSlot #appTabs{
+    block-size:calc(42px + env(safe-area-inset-bottom,0px))!important;
+    max-block-size:calc(42px + env(safe-area-inset-bottom,0px))!important;
+    height:calc(42px + env(safe-area-inset-bottom,0px))!important;
+  }
+  :root[data-text-size="small"] #bottomSlot #appTabs svg{width:18px;height:18px}
+  :root[data-text-size="small"] #chapterHeader{min-block-size:38px}
+  :root[data-text-size="small"] #chapterHeader:is([data-library="home"],[data-library="chapters"]){height:40px!important}
+  :root[data-text-size="small"] #chapterHeader[data-library="drugs"]{height:44px!important}
+  :root[data-text-size="small"] body #chapterHeader :is(#navBack,#navForward,#findToggle,#headerNotebook):not([hidden]){
+    flex-basis:38px;width:38px;min-width:38px!important;min-inline-size:38px!important;min-height:36px!important;min-block-size:36px!important;height:36px;
+  }
+  :root[data-text-size="small"] #chapterHeader.study-header #chapterHeaderTitle{min-height:36px!important;min-block-size:36px!important;height:36px}
+  :root[data-text-size="small"] #headerNotebook svg{width:19px;height:19px}
+  html[data-text-size="small"] body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]){
+    min-inline-size:34px!important;min-block-size:34px!important;
+  }
+}
+@media (max-width:599px){
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open){--header-fallback-height:74px}
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){
+    grid-template-columns:38px 38px minmax(0,1fr) auto 38px!important;min-block-size:36px;
+  }
+}
+@media (min-width:600px) and (max-width:899px){
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open){--header-fallback-height:42px}
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){
+    grid-template-columns:38px 38px minmax(0,1fr) auto auto 38px!important;height:42px!important;min-block-size:42px;
+  }
+}
+@media (min-width:900px) and (hover:hover) and (pointer:fine){
+  :root[data-text-size="small"]{
+    --tap:32px;
+    --row-min:34px;
+    --tabs-height:42px;
+  }
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open){--header-fallback-height:42px}
+  :root[data-text-size="small"] :where(button,input:not([type=checkbox],[type=radio]),select,[role=button]):not(.point-badge,[data-mark-key]){
+    min-block-size:32px;
+  }
+  :root[data-text-size="small"] #chapterHeader,
+  :root[data-text-size="small"] #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]),
+  :root[data-text-size="small"] body.nav-page-open #chapterHeader,
+  :root[data-text-size="small"] body.flashcards-open #chapterHeader,
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){
+    height:42px!important;min-block-size:42px!important;
+  }
+  :root[data-text-size="small"] body #chapterHeader :is(#navBack,#navForward,#findToggle,#headerNotebook):not([hidden]){
+    flex-basis:36px;width:36px;min-width:36px;min-inline-size:36px;min-height:34px;min-block-size:34px;height:34px;
+  }
+  :root[data-text-size="small"] #chapterHeader.study-header #chapterHeaderTitle{min-height:34px;height:34px}
+  :root[data-text-size="small"] #headerNotebook svg{width:19px;height:19px}
+  :root[data-text-size="small"] body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){
+    grid-template-columns:36px 36px minmax(0,1fr) auto auto 36px!important;
+  }
+  :root[data-text-size="small"] #chapterHeader.study-header .chapter-switch button{
+    min-height:32px!important;min-block-size:32px!important;height:32px!important;padding:2px 10px;
+  }
+  :root[data-text-size="small"] #bottomSlot #appTabs{
+    block-size:42px!important;max-block-size:42px!important;height:42px!important;padding-block:1px!important;
+  }
+  :root[data-text-size="small"] #bottomSlot #appTabs button{min-height:38px!important;min-block-size:38px!important;padding-block:2px;gap:1px}
+  :root[data-text-size="small"] #bottomSlot #appTabs svg{width:18px;height:18px}
+  :root[data-text-size="small"] :is(#chapterSearch,#drugSearch,#findText,#notebookSearch,.directory-search,#chapterSortSelect){
+    min-height:34px!important;min-block-size:34px!important;height:34px!important;
+  }
+  :root[data-text-size="small"] #copy#copy .revision-switch>:is(a,span),
+  html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>:is(a,span),
+  :root[data-text-size="small"] #panel[open][data-primary="true"] :is(#sizeChoices,#themeChoices) button,
+  :root[data-text-size="small"] .directory-types button,
+  :root[data-text-size="small"] .choice-chips button,
+  :root[data-text-size="small"] .mcq-filters button,
+  :root[data-text-size="small"] .mcq-source-choices button,
+  :root[data-text-size="small"] .sim-nav-filters button,
+  :root[data-text-size="small"] .sections-view-pill,
+  :root[data-text-size="small"] .practice-preferences [role="switch"]{
+    min-height:32px!important;min-block-size:32px!important;height:32px!important;padding-block:2px;
+  }
+  :root[data-text-size="small"] #library #chapterRows .chapter-actions>a,
+  :root[data-text-size="small"] #library #chapterRows .chapter-actions .reading-toggle,
+  :root[data-text-size="small"] #library #chapterRows .exam-count>button.exam-count-toggle{
+    min-height:34px!important;min-block-size:34px!important;height:34px;
+  }
+  :root[data-text-size="small"] #panel .practice-routes>li>:is(a,button),
+  :root[data-text-size="small"] #panel .practice-due{min-block-size:36px}
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light" style="--fs:1"><head>
+<html lang="en" data-theme="light" data-text-size="small" style="--fs:1"><head>
 <meta charset="utf-8">
 <meta name="theme-color" content="#205b4b">
 <script>
@@ -16,8 +16,9 @@ window.HazzardTheme = (() => {
     choice = value === 'light' || value === 'dark' ? value : 'system';
     apply();
   }
-  let saved;
-  try { saved = JSON.parse(localStorage.getItem('stage-a-display-v4'))?.theme; } catch {}
+  let saved, savedSize;
+  try { const pref = JSON.parse(localStorage.getItem('stage-a-display-v4')); saved = pref?.theme; savedSize = pref?.size; } catch {}
+  root.dataset.textSize = ['small', 'medium', 'large'].includes(savedSize) ? savedSize : 'small';
   select(saved);
   system.addEventListener('change', () => { if (choice === 'system') apply(); });
   return {select, get choice() { return choice; }};
@@ -692,7 +693,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
   <details id="harrisonResults" class="library-result-group" hidden><summary>Harrison lessons</summary><ul class="rows"></ul></details><p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>Book passages</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>Questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
 </div>
-</main><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
+</main><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
   <div class="mark-palette"><select id="inkStyle" aria-label="Highlight style"></select><button type="button" id="penNumbers" role="switch" aria-checked="false"><span class="number-switch" aria-hidden="true"></span><span class="number-switch-label">Auto-number future highlights</span></button></div>
@@ -710,13 +711,13 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
   <h2 id="panelTitle">Reading tools</h2>
   <button id="notebookBackupTab" data-panel="backup" type="button">Backup</button>
-  <button id="panelExpand" type="button" aria-label="Expand panel" aria-expanded="false" aria-controls="panel"><span aria-hidden="true"></span></button>
+  <button id="panelExpand" type="button" aria-label="Expand panel" title="Expand panel" aria-expanded="false" aria-controls="panel"><span aria-hidden="true"></span></button>
   <button id="closePanel" aria-label="Close panel">×</button>
 </div>
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v456</small>
+  <small id="settingsVersion">Version v457</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -742,7 +743,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <ul class="rows practice-routes" id="practiceMoreList">
     <li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log</small></button></li>
     <li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li>
-    <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
+    <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink" href="?chapter=bank"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
     <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
     <li><a class="sim-entry" href="?chapter=bank#flags"><strong>Flags</strong><small>Questions you reported as wrong or badly filed</small></a></li>
     <li><button data-panel="missed"><strong>Missed questions</strong><small id="missedCount">Review previous mistakes</small></button></li>
@@ -755,7 +756,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper</small></button></li>
   </ul>
 </details>
-</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
@@ -1072,7 +1073,7 @@ const libraryHeader=document.createElement('div');libraryHeader.className='libra
 let libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
 const flashHeader=document.createElement('div');flashHeader.className='flash-header';
 flashHeader.innerHTML='<strong>Flashcards</strong>';
-chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><button id="chapterHeaderTitle" data-panel="contents" aria-label="Chapter contents" aria-expanded="false"></button></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" aria-expanded="false">⌕</button>';
+chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><button id="chapterHeaderTitle" data-panel="contents" aria-label="Chapter contents" title="Open sections and chapter views" aria-expanded="false"></button></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">⌕</button>';
 const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.className='skip-link';skipLink.href='#copy';skipLink.textContent='Skip to reading text';
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,navForward,libraryHeader,flashHeader);
@@ -1087,8 +1088,8 @@ function syncLibraryHeader(){
   if(page)delete chapterHeader.dataset.questionSearch;
   libraryHeader.hidden=!page;$('#chapterSearch').hidden=page!=='chapters';
   const findBtn=$('#findToggle');
-  if(page==='chapters')findBtn.setAttribute('aria-label','Search chapters, drugs and questions');
-  else if(page==='drugs')findBtn.setAttribute('aria-label','Search drugs');
+  if(page==='chapters'){findBtn.setAttribute('aria-label','Search chapters, drugs and questions');findBtn.title='Search chapters, drugs and questions';}
+  else if(page==='drugs'){findBtn.setAttribute('aria-label','Search drugs');findBtn.title='Search drugs';}
   const mountedSearch=document.querySelector('#readerViewport #drugSearch');
   const previousSearch=libraryHeader.querySelector('#drugSearch');
   if(mountedSearch&&mountedSearch!==previousSearch){
@@ -1735,6 +1736,7 @@ function setPanelExpanded(expanded){
   panel.dataset.expanded=String(expanded);
   $('#panelExpand').setAttribute('aria-expanded',String(expanded));
   $('#panelExpand').setAttribute('aria-label',expanded?'Collapse panel':'Expand panel');
+  $('#panelExpand').title=expanded?'Collapse panel':'Expand panel';
 }
 $('#panelExpand').onclick=()=>{setPanelExpanded(panel.dataset.expanded!=='true');viewport()};
 new ResizeObserver(viewport).observe(panel);
@@ -1858,6 +1860,7 @@ function applyDisplay(){
   preserveLayout(updateDisplay);
 }
 function updateDisplay(){
+  document.documentElement.dataset.textSize=size;
   document.documentElement.style.setProperty('--fs',sizes[size]);document.body.style.fontSize='var(--body)';
   for(const b of $$('[data-size]'))b.setAttribute('aria-pressed',String(b.dataset.size===size));
   for(const b of $$('[data-theme-choice]'))b.setAttribute('aria-pressed',String(b.dataset.themeChoice===HazzardTheme.choice));
@@ -5495,15 +5498,16 @@ function alignFirstReadingLine(){
   landingFrame=requestAnimationFrame(settle);
 }
 let routeHeaderReady=false,lastHeaderHeight=0,lastFindBarHeight=0;
-function syncHeaderHeight(){
+function syncHeaderHeight(entries){
   if(!routeHeaderReady)return;
-  const h=chapterHeader.offsetHeight;
+  const entryH=Array.isArray(entries)&&entries[0]?.borderBoxSize?.[0]?.blockSize;
+  const h=Math.round(Number.isFinite(entryH)?entryH:chapterHeader.offsetHeight);
   if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height',h+'px');}
 }
-new ResizeObserver(syncHeaderHeight).observe(chapterHeader);
-new ResizeObserver(()=>{const h=findBar.offsetHeight;if(h>0&&h!==lastFindBarHeight){lastFindBarHeight=h;document.documentElement.style.setProperty('--find-bar-height',h+'px');}}).observe(findBar);
+new ResizeObserver(entries=>syncHeaderHeight(entries)).observe(chapterHeader);
+new ResizeObserver(entries=>{const entryH=entries[0]?.borderBoxSize?.[0]?.blockSize;const h=Math.round(Number.isFinite(entryH)?entryH:findBar.offsetHeight);if(h>0&&h!==lastFindBarHeight){lastFindBarHeight=h;document.documentElement.style.setProperty('--find-bar-height',h+'px');}}).observe(findBar);
 let topBarHidden=false,bottomBarHidden=false;
-let touchActive=false,touchStartY=0,touchStartX=0,touchStartTime=0,touchLastY=0,touchLastTime=0,touchVelY=0,touchMaxMove=0;
+let touchActive=false,nativeScrollTouch=false,nativeScrollTimer=0,touchStartY=0,touchStartX=0,touchStartTime=0,touchLastY=0,touchLastTime=0,touchVelY=0,touchMaxMove=0;
 let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointerDownInfo=null;
 const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
 function setBarsState(topHidden,bottomHidden){
@@ -5513,8 +5517,16 @@ function setBarsState(topHidden,bottomHidden){
     topHidden=false;bottomHidden=false;
   }
   const active=document.activeElement;
-  if(topHidden&&active&&chapterHeader.contains(active))topHidden=false;
-  if(bottomHidden&&active&&bottomSlot.contains(active))bottomHidden=false;
+  const keyboardNav=document.documentElement.hasAttribute('data-keyboard-navigation');
+  const editingActive=Boolean(active&&active.matches?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])'));
+  if(topHidden&&active&&chapterHeader.contains(active)){
+    if(keyboardNav||editingActive)topHidden=false;
+    else active.blur?.();
+  }
+  if(bottomHidden&&active&&bottomSlot.contains(active)){
+    if(keyboardNav||editingActive)bottomHidden=false;
+    else active.blur?.();
+  }
   topBarHidden=topHidden;bottomBarHidden=bottomHidden;
   const modalSheet=panel.open&&panel.getAttribute('aria-modal')==='true';
   chapterHeader.classList.toggle('is-collapsed',topHidden);
@@ -5557,7 +5569,11 @@ function followScroll(scroller,root=false){
   // the end. That layout change is not an upward gesture.
   if(clamped)return;
   if(scroller===readerScroll&&alignedScrollY!==null&&Math.abs(y-alignedScrollY)<.5){alignedScrollY=null;return;}
-  if(delta>0&&!root&&now>scrollIntentUntil)return;
+  if(nativeScrollTouch){
+    clearTimeout(nativeScrollTimer);
+    nativeScrollTimer=setTimeout(()=>{nativeScrollTouch=false;},450);
+  }
+  if(delta>0&&!root&&now>scrollIntentUntil&&!touchActive&&!nativeScrollTouch&&(scroller!==readerScroll||now<landingUntil))return;
   if(activeMark&&now<=scrollIntentUntil)dismissMarkBar();
   // Always reveal both bars at the very top of the page.
   if(y<=2){setBarsState(false,false);postTouchUpTravel=0;return;}
@@ -5581,13 +5597,14 @@ function followScroll(scroller,root=false){
     }
     return;
   }
-  // Upward scroll (delta < 0): never unhide while a finger is still holding the screen.
-  if(touchActive)return;
+  // Upward scroll (delta < 0): never unhide while a finger is still holding the screen
+  // or while Chrome's native touch-pan is active (after touchcancel).
+  if(touchActive||nativeScrollTouch)return;
   const recentTouch=now-lastTouchEndTime<700;
   if(recentTouch){
     postTouchUpTravel+=-delta;
     const scrollVel=-delta/dt;
-    if(now<=flingUpUntil||(scrollVel>=0.65&&postTouchUpTravel>=60)||postTouchUpTravel>=140){
+    if(now<=flingUpUntil||(scrollVel>=0.85&&postTouchUpTravel>=90)||postTouchUpTravel>=200){
       setBarsState(false,false);postTouchUpTravel=0;flingUpUntil=0;
     }
     return;
@@ -5603,6 +5620,7 @@ document.addEventListener('touchstart',event=>{
   if(!event.target?.closest?.('#chapterHeader,#appTabs,#bottomSlot,button,a[href],#highlightEditor,input,textarea,select'))expectUserScroll();
   if(event.touches.length===1){
     const t=event.touches[0],now=performance.now();
+    clearTimeout(nativeScrollTimer);nativeScrollTouch=false;
     touchActive=true;touchStartY=touchLastY=t.clientY;touchStartX=t.clientX;
     touchStartTime=touchLastTime=now;touchVelY=0;touchMaxMove=0;flingUpUntil=0;postTouchUpTravel=0;
   }
@@ -5633,15 +5651,23 @@ function handleEdgeTap(clientY,target){
 }
 function finishTouch(event){
   if(event.touches.length>0)return;
+  if(event.type==='touchcancel'){
+    // Chrome cancels DOM touch events when the compositor takes over native pan/scroll.
+    // Keep upward wobble suppressed until scrolling settles so hold-and-scroll never unhides bars.
+    touchActive=false;nativeScrollTouch=true;flingUpUntil=0;postTouchUpTravel=0;
+    clearTimeout(nativeScrollTimer);
+    nativeScrollTimer=setTimeout(()=>{nativeScrollTouch=false;},450);
+    return;
+  }
   const now=performance.now(),t=event.changedTouches?.[0];
   const totalDragDown=t?(t.clientY-touchStartY):(touchLastY-touchStartY);
   const stalePause=now-touchLastTime>120;
   const endVel=stalePause?0:touchVelY;
   const isTap=event.type==='touchend'&&touchMaxMove<10&&(now-touchStartTime)<350;
-  touchActive=false;lastTouchEndTime=now;postTouchUpTravel=0;
+  touchActive=false;nativeScrollTouch=false;lastTouchEndTime=now;postTouchUpTravel=0;
   if(isTap&&t){handleEdgeTap(t.clientY,event.target);return;}
   const totalDragX=t?Math.abs(t.clientX-touchStartX):0;
-  if(event.type==='touchend'&&!isTap&&totalDragDown>totalDragX&&((endVel>=0.45&&totalDragDown>=30)||(endVel>=0.25&&totalDragDown>=140))){
+  if(event.type==='touchend'&&!isTap&&totalDragDown>totalDragX&&((endVel>=0.55&&totalDragDown>=48)||(endVel>=0.35&&totalDragDown>=160))){
     flingUpUntil=now+700;
     const sc=currentPrimaryScroller();
     const y=sc?(sc===document.scrollingElement?window.scrollY:sc.scrollTop):0;
@@ -5695,7 +5721,14 @@ document.addEventListener('reader-scroll-bars',event=>setReadingBarsHidden(event
     $('#fastScrollTop').disabled=m.y<=2;
     $('#fastScrollBottom').disabled=m.y>=m.maxY-2;
   }
-  function showFastScroll(){
+  function showFastScroll(event){
+    if(event&&event.type==='scroll'){
+      const target=fastScrollTarget();
+      if(!target)return;
+      const src=event.target;
+      if(target.root){if(src!==document&&src!==window&&src!==document.scrollingElement)return;}
+      else if(src!==target.el)return;
+    }
     syncFastScroll();
     if(fastScroll.hidden)return;
     fastScroll.classList.add('is-visible');
@@ -5718,7 +5751,7 @@ document.addEventListener('reader-scroll-bars',event=>setReadingBarsHidden(event
   }
   document.addEventListener('scroll',showFastScroll,{capture:true,passive:true});
   window.addEventListener('scroll',showFastScroll,{passive:true});
-  document.addEventListener('reader-route-ready',()=>{fastScroll.classList.remove('is-visible');syncFastScroll();});
+  document.addEventListener('reader-route-ready',()=>{fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
   fastScrollTrack.addEventListener('pointerdown',e=>{
     if(e.button!==0&&e.pointerType!=='touch')return;
     fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
@@ -5998,9 +6031,10 @@ addEventListener('storage',event=>{if(event.key===READING_KEY||event.key===null)
 function chapterNavigation(){
   $('#reader .chapter-nav.endcap')?.remove();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
-  const title=$('#chapterHeaderTitle');title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapter?(isSpecialChapter(base)?'':base+' · ')+chapter.title:(cid==='home'?'Home':cid==='drugs'?'Drugs':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');title.title=chapter?.title||title.textContent;title.setAttribute('aria-label',title.textContent+' - Chapter contents');
+  const title=$('#chapterHeaderTitle');title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapter?(isSpecialChapter(base)?'':base+' · ')+chapter.title:(cid==='home'?'Home':cid==='drugs'?'Drugs':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');title.title=chapter?((chapter.title||title.textContent)+' — open sections'):title.textContent;title.setAttribute('aria-label',title.textContent+' - Chapter contents');
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
-  $('#findToggle').setAttribute('aria-label',mcq?.active?'Find questions':'Find on this page');
+  const findLabel=mcq?.active?'Find questions':'Find on this page';
+  $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
   title.disabled=!chapter;
   if(!chapter){delete title.dataset.panel;return;}
   title.dataset.panel='contents';title.setAttribute('aria-expanded','false');
@@ -6877,7 +6911,7 @@ HazzardFlashcards.install(copy,cid,button=>openPanel('flashcards',button),viewpo
 // Desktop keeps one reading surface and offers the related source beside it.
 const desktopCompanion=document.createElement('aside'),companionReopen=document.createElement('button');
 desktopCompanion.id='chapterCompanion';desktopCompanion.setAttribute('aria-labelledby','companionTitle');desktopCompanion.hidden=true;
-desktopCompanion.innerHTML='<div class="companion-head"><h2 id="companionTitle"></h2><button type="button" class="companion-collapse" data-companion-toggle aria-label="Hide side passage" title="Hide side passage">Hide</button></div><p dir="auto"></p><ul class="companion-points" hidden></ul><a class="companion-open"></a>';
+desktopCompanion.innerHTML='<div class="companion-head"><h2 id="companionTitle"></h2><button type="button" class="companion-collapse" data-companion-toggle aria-label="Hide side passage" title="Hide side passage">Hide</button></div><p dir="auto"></p><ul class="companion-points" hidden></ul><a class="companion-open" href="?home=1"></a>';
 companionReopen.id='companionReopen';companionReopen.type='button';companionReopen.dataset.companionToggle='';companionReopen.hidden=true;companionReopen.textContent='Side passage';companionReopen.setAttribute('aria-label','Show side passage');
 document.querySelector('main').append(desktopCompanion,companionReopen);
 let companionCollapsed=false;try{companionCollapsed=sessionStorage.getItem('hazzard-companion-collapsed')==='1';}catch{}
