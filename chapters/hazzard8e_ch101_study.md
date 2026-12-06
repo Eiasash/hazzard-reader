@@ -127,6 +127,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 - Women get RA **2 to 3 times** more often than men overall, but late-onset RA (LORA) has a roughly **equal male-to-female ratio** (<a href="?chapter=101#p1608">p1608</a>, <a href="?chapter=101#p1610">p1610</a>).
 
 - LORA typically starts acutely in **2 to 6** large, proximal joints with weight loss, sicca symptoms and a high ESR; **rheumatoid nodules are absent** and rheumatoid factor is frequently negative (<a href="?chapter=101#p1610">p1610</a>). *Asked June 2023 Basic.*
+- **Erythrocyte sedimentation rate (ESR) normally increases with age**, especially in women (<a href="?chapter=101#p1610">p1610</a>). *Asked September 2024.*
 
 - As in younger patients, **RF-seropositive** LORA runs a more severe course, with more bony erosions on x-ray, worse functional outcome and increased mortality (<a href="?chapter=101#p1610">p1610</a>). *Asked May 2024.*
 

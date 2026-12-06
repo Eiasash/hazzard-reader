@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v428",
+      "date": "2026-12-06",
+      "changes": [
+        "113 more official explanations (2023 to 2026) were rechecked against the book and corrected, in chapters 81, 57, 83, 7, 17, 101, 22, 44, 49, 95, 45, 27, 72, 102, 80, 105, 104 and 52 (the Israeli-law questions against the law text). Each rewrite was read again by a second reader. Answer keys and question ids are unchanged",
+        "Quick revision: 6 bullets now state the fact behind the question that tested them (chapters 44, 52, 104, 105), and 2 points were added (chapter 101: the ESR rises with age; chapter 105: BCG and a false-positive tuberculin skin test)"
+      ]
+    },
+    {
       "version": "v427",
       "date": "2026-12-06",
       "changes": [
