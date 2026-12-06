@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v465",
+      "date": "2026-12-07",
+      "changes": [
+        "Quick revision expands delirium, Parkinson disease and incontinence, and the corrected-calcium example now shows why 9.4 mg/dL is the closest choice."
+      ]
+    },
+    {
       "version": "v464",
       "date": "2026-12-07",
       "changes": [
