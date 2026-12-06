@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v430",
+      "date": "2026-12-06",
+      "changes": [
+        "Chapters list: every row now has a visible Read button that opens the chapter (its Summary, or the Book text where there is no Summary), beside \"Asked\" and \"Mark read\"; tapping the title still works"
+      ]
+    },
+    {
       "version": "v429",
       "date": "2026-12-06",
       "changes": [
