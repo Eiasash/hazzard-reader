@@ -268,6 +268,7 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 - **Quetiapine** (12.5 to 150 mg daily) and clozapine are less likely than other antipsychotics to worsen parkinsonian symptoms; quetiapine causes sedation and orthostatic hypotension (<a href="?chapter=60#p928">p928</a>).
 
 - **Haloperidol** has substantial extrapyramidal risk, can lower the **seizure threshold** and can cause orthostatic hypotension (<a href="?chapter=60#p928">p928</a>). *Asked May 2024.*
+- Because of the raised risk of extrapyramidal side effects, typical antipsychotics such as **haloperidol** should not be used as a first-line neuroleptic in nonemergent situations (<a href="?chapter=60#p928">p928</a>). *Asked June 2026.*
 
 - Current practice (not the book): AGS Beers Criteria 2023 strongly recommend avoiding antipsychotics in dementia or delirium unless nonpharmacologic options fail and/or substantial harm is threatened, with periodic deprescribing attempts; in Parkinson disease, avoid all except clozapine, pimavanserin and quetiapine.
 

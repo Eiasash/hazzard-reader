@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v422'; // Quick revision: 338 key points added to the Summary lists of the 38 remaining chapters.
+const CACHE_VERSION = 'v423'; // Past questions of 2023-2026 are filed under the chapter their citation belongs to; 12 exam-asked points this turned up are added.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
