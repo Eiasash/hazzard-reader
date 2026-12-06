@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v459",
+      "date": "2026-12-06",
+      "changes": [
+        "41 past-paper explanations now distinguish qualifying findings, treatment choices and their limits in high-yield geriatric cases."
+      ]
+    },
+    {
       "version": "v458",
       "date": "2026-12-06",
       "changes": [
