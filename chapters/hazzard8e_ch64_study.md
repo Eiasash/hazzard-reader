@@ -9,6 +9,7 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 - TBI of varying severity is associated with later dementia, but the underlying pathology is not established as simply Alzheimer disease (p997).
 - TBI was historically considered a risk factor for **Alzheimer disease**, but in a pooled cohort of **7130** participants TBI with loss of consciousness was not associated with clinical Alzheimer dementia or Alzheimer neuropathology at autopsy (p997). *Asked May 2024.*
 - A cited study found a **44%** higher risk of a subsequent Parkinson disease diagnosis after TBI than after nonbrain trauma in middle-aged and older patients, and greater injury severity or frequency further increased risk (p999).
+- More years of repetitive head impacts in **contact sports** were associated with **neocortical Lewy body disease**, which in turn was associated with parkinsonism and dementia (<a href="?chapter=64#p999">p999</a>). *Asked September 2024.*
 
 **Chronic traumatic encephalopathy**
 - CTE (chronic traumatic encephalopathy) is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).

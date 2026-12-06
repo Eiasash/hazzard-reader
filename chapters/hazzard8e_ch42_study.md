@@ -209,7 +209,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 **Prognosis and special situations**
 
-- Functional status predicts health care use, disability progression and death **independent of disease status**, and is more accurate and predictive than traditional organ-specific measures (<a href="?chapter=42#p616">p616</a>). *Asked June 2026.*
+- Functional status predicts health care use, disability progression and death **independent of disease status** and is more accurate and predictive than traditional organ-specific measures, which led to frailty being conceived as a state of susceptibility **related to diseases but evolving independently** (<a href="?chapter=42#p616">p616</a>); frailty is an important predictor of **disability, health care utilization and death** (<a href="?chapter=42#p626">p626</a>). *Asked June 2026.*
 
 - Frailty before an operation predicts **postoperative pneumonia**, delirium and urinary tract infection, a longer hospital stay, discharge to a nursing home and higher mortality (<a href="?chapter=42#p627">p627</a>). *Asked 2020.*
 

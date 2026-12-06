@@ -150,7 +150,7 @@ Finally, combine cortical and motor clues. In the chapter conclusion on p148, pr
 
 - **Repetition** sorts the aphasias: it is normal in the transcortical aphasias, pure anomia and thalamic aphasia, and impaired in Broca, Wernicke, conduction and global aphasia (<a href="?chapter=9#p138">p138</a>).
 
-- With impaired repetition, **Broca** aphasia (inferior frontal) is nonfluent with good comprehension, whereas **Wernicke** aphasia (superior temporal) is fluent with abnormal comprehension (<a href="?chapter=9#p138">p138</a>).
+- With impaired repetition, **Broca** aphasia (inferior frontal) is nonfluent with good comprehension, whereas **Wernicke** aphasia (superior temporal) is fluent with abnormal comprehension (<a href="?chapter=9#p138">p138</a>). *Asked September 2024, June 2023.*
 
 - **Transcortical motor aphasia** (supplemental motor areas): nonfluent, slightly effortful speech with **normal repetition** and good spoken comprehension (<a href="?chapter=9#p138">p138</a>). *Asked June 2026.*
 
@@ -172,7 +172,7 @@ Finally, combine cortical and motor clues. In the chapter conclusion on p148, pr
 
 **Strength and reflexes**
 
-- Strength grades: **0** no muscle contraction, **1** contraction without limb movement, **2** movement with gravity eliminated, **3** movement against gravity, **4** against partial resistance, **5** normal (<a href="?chapter=9#p146">p146</a>).
+- Strength grades: **0** no muscle contraction, **1** contraction without limb movement, **2** movement with gravity eliminated, **3** movement against gravity, **4** against partial resistance, **5** normal (<a href="?chapter=9#p146">p146</a>). *Asked June 2025.*
 
 - **Hoover test** for functional weakness: voluntary hip extension is weak, yet the hip extends normally and involuntarily when the opposite hip flexes against resistance (<a href="?chapter=9#p146">p146</a>).
 
