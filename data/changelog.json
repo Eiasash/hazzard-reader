@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v439",
+      "date": "2026-12-06",
+      "changes": [
+        "Asked tags: where only the Basic paper asked a fact, the tag now says Basic (23 bullets in 12 chapters)",
+        "Quick revision, chapters 76 and 99: a fact listed in both Key numbers and the Summary now shows once (the full Summary is unchanged)",
+        "Figures in chapters 70 and 92 now carry their printed captions",
+        "Four Israeli-law practice questions checked against the Ministry of Justice guides and the Brookdale yearbook; explanations corrected to the guides",
+        "Statistics: a first-try percentage now needs at least 10 answers; a topic counts as a weak spot (ranking, top-3 drill, Home weakest topic) from 20 answers",
+        "Home > Exam coverage: subspecialty first-try accuracy and your weakest topic, with links",
+        "Practice: More practice tools first, both groups open; Last-week cram and Statistics at the top of the tools",
+        "Reading: exam links always shown and printed-book marks always hidden; the two switches are gone from Settings"
+      ]
+    },
+    {
       "version": "v438",
       "date": "2026-12-06",
       "changes": [

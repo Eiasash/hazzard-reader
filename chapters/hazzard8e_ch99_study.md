@@ -325,11 +325,11 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Presentation and complications**
 
-- Because type 2 diabetes may go undetected for years, some older adults first present with a complication: visual loss with retinopathy, proteinuria, or **symptomatic peripheral neuropathy** (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025 Basic, June 2025.*
+- Because type 2 diabetes may go undetected for years, some older adults first present with a complication: visual loss with retinopathy, proteinuria, or **symptomatic peripheral neuropathy** (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025 Basic.*
 
 - Diabetic retinopathy may begin to develop as early as **7 years** before type 2 diabetes is diagnosed (<a href="?chapter=99#p1563">p1563</a>). *Asked June 2025.*
 
-- Neuropathy syndromes include focal mononeuropathies, especially of the **oculomotor nerve (cranial nerve III)** with diplopia and ptosis, and **autonomic neuropathy**: gastroparesis, bladder dysfunction with incontinence, erectile dysfunction, resting tachycardia, silent myocardial ischemia (<a href="?chapter=99#p1573">p1573</a>). *Asked June 2026 Basic, June 2026, June 2025.*
+- Neuropathy syndromes include focal mononeuropathies, especially of the **oculomotor nerve (cranial nerve III)** with diplopia and ptosis, and **autonomic neuropathy**: gastroparesis, bladder dysfunction with incontinence, erectile dysfunction, resting tachycardia, silent myocardial ischemia (<a href="?chapter=99#p1573">p1573</a>). *Asked June 2026 Basic, June 2025 Basic.*
 
 - **Albuminuria** predicts prognosis and is used to monitor response to therapy; an elevated serum creatinine is a poor prognostic sign, meaning substantial, irreversible kidney damage is already established (<a href="?chapter=99#p1567">p1567</a>). *Asked September 2024.*
 
@@ -373,16 +373,16 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Hypoglycemia and hyperglycemic crises**
 
-- Hypoglycemia risk factors: **insulin or a sulfonylurea**, impaired autonomic function, diminished glucagon secretion, kidney or liver failure, cognitive disorder, **impaired vision or hearing**, impaired mobility or hand dexterity, irregular nutrition, alcohol or sedatives, polypharmacy (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, June 2023 Basic, June 2023.*
+- Hypoglycemia risk factors: **insulin or a sulfonylurea**, impaired autonomic function, diminished glucagon secretion, kidney or liver failure, cognitive disorder, **impaired vision or hearing**, impaired mobility or hand dexterity, irregular nutrition, alcohol or sedatives, polypharmacy (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, June 2023 Basic.*
 
 - Insulin is partly cleared by the **kidney**, so renal insufficiency prolongs insulin exposure and the dose must often be **reduced substantially** (<a href="?chapter=99#p1584">p1584</a>). *Asked December 2021.*
 
 - Current practice (not the book): Once-daily basal insulin is reasonable when insulin is needed. To simplify: basal insulin in the morning; stop prandial insulin of ≤10 units/dose and add a noninsulin agent; never use rapid- or short-acting insulin at bedtime (ADA Standards of Care, 2026).
 
-- **Hyperosmolar coma (HHS)** occurs primarily in older people: marked hyperglycemia, hyperosmolality, **severe volume depletion with renal insufficiency**, and no ketoacidosis (any acidosis is lactic); mortality is high because of the precipitating illness (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2023 Basic, June 2023.*
+- **Hyperosmolar coma (HHS)** occurs primarily in older people: marked hyperglycemia, hyperosmolality, **severe volume depletion with renal insufficiency**, and no ketoacidosis (any acidosis is lactic); mortality is high because of the precipitating illness (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2023 Basic.*
 - Current practice (not the book): The 2024 international hyperglycemic crises consensus report diagnoses diabetic ketoacidosis (DKA) only when all 3 are present: glucose 200 mg/dL (11.1 mmol/L) or higher, or known diabetes (the earlier threshold was above 250 mg/dL); raised blood ketones (beta-hydroxybutyrate 3.0 mmol/L or higher is over 90% sensitive and specific); and metabolic acidosis. It describes hyperosmolar hyperglycemic state (HHS) as marked hyperglycemia and hyperosmolality without severe ketonemia or acidosis: most patients have pH 7.30 or higher and bicarbonate 18 mmol/L or higher, but mild ketonemia may be present, and DKA and HHS overlap in more than one-third of hyperglycemic crises (American Diabetes Association, European Association for the Study of Diabetes and partner societies, hyperglycemic crises consensus report, 2024).
 
-- In hyperosmolar coma, give insulin but focus on **volume and sodium replacement** and on the underlying illness; glucose can fall precipitously as volume and renal function recover (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026 Basic, June 2026.*
+- In hyperosmolar coma, give insulin but focus on **volume and sodium replacement** and on the underlying illness; glucose can fall precipitously as volume and renal function recover (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026 Basic.*
 
 ## Israeli context
 
