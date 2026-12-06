@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v461",
+      "date": "2026-12-06",
+      "changes": [
+        "41 past-paper explanations clarify clinical thresholds, distinguish plausible alternatives and identify discrepancies with the printed sources."
+      ]
+    },
+    {
       "version": "v460",
       "date": "2026-12-06",
       "changes": [
