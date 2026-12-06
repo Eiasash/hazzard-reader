@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v447",
+      "date": "2026-12-06",
+      "changes": [
+        "Phone: the bottom bar stays on the bottom edge while the browser's address bar slides in or out",
+        "Chapters list: smaller Read and Mark read buttons that match the text size",
+        "Quick revision: memory aids no longer sit in a box inside a box, and their arrows are written as words"
+      ]
+    },
+    {
       "version": "v446",
       "date": "2026-12-06",
       "changes": [

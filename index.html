@@ -716,7 +716,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v446</small>
+  <small id="settingsVersion">Version v447</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -1426,7 +1426,7 @@ function viewport(){if(!viewportFrame)viewportFrame=requestAnimationFrame(()=>{v
 function measureViewport(){
   const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
   const v=window.visualViewport,top=(v?.offsetTop||0)/zoomFactor,left=(v?.offsetLeft||0)/zoomFactor,height=(v?.height||innerHeight)/zoomFactor,width=(v?.width||innerWidth)/zoomFactor;
-  const root=document.documentElement;const editing=/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName);const keyboard=editing&&Math.max(innerHeight,document.documentElement.clientHeight)/zoomFactor-height>120;document.body.classList.toggle('keyboard-open',keyboard);root.style.setProperty('--vv-top',top+'px');root.style.setProperty('--vv-left',left+'px');root.style.setProperty('--vv-height',height+'px');root.style.setProperty('--vv-width',width+'px');root.style.setProperty('--vv-bottom-gap',Math.max(0,innerHeight/zoomFactor-top-height)+'px');
+  const root=document.documentElement;const editing=/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName);const keyboard=editing&&Math.max(innerHeight,document.documentElement.clientHeight)/zoomFactor-height>120;document.body.classList.toggle('keyboard-open',keyboard);root.style.setProperty('--vv-top',top+'px');root.style.setProperty('--vv-left',left+'px');root.style.setProperty('--vv-height',height+'px');root.style.setProperty('--vv-width',width+'px');root.style.setProperty('--vv-bottom-gap',(keyboard||(v?.scale||1)>1.01?Math.max(0,innerHeight/zoomFactor-top-height):0)+'px');
   measureReaderEnd();
   if(panel.open&&panel.dataset.primary!=='true'){const r=panel.getBoundingClientRect(),panelW=r.width/zoomFactor,panelH=r.height/zoomFactor,tabs=appTabs.getBoundingClientRect().height/zoomFactor;panel.style.setProperty('--sheet-left',(left+(width-panelW)/2)+'px');panel.style.setProperty('--sheet-top',Math.max(top,top+height-tabs-panelH)+'px')}
 }

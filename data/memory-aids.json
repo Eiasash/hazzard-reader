@@ -215,7 +215,7 @@
     "2s": [
       {
         "title": "Population Aging, Life Expectancy & Extreme Longevity",
-        "mnemonic": "4.1% -> 12% -> 21% US 65+; Rectangular survival != Compressed morbidity; Age / Period / Cohort",
+        "mnemonic": "4.1% rises to 12%, then to 21% US 65+; Rectangular survival != Compressed morbidity; Age / Period / Cohort",
         "page": "23–28",
         "groups": [
           {
@@ -294,7 +294,7 @@
       },
       {
         "title": "Disability, Functional Health & Disablement Trajectories",
-        "mnemonic": "Pathology -> Impairment -> Functional limitation -> Disability; Dynamic & recoverable; 5 end-of-life paths",
+        "mnemonic": "Pathology leads to Impairment, then Functional limitation, then Disability; Dynamic & recoverable; 5 end-of-life paths",
         "page": "33–40",
         "groups": [
           {
@@ -337,7 +337,7 @@
       },
       {
         "title": "Cognitive Function, Dementia & Biomarkers of Aging",
-        "mnemonic": "MCI 6.7%->25%; Dementia incidence 2.4->70/1000 PY; IL-6, GDF-15, Methylation clocks, Gait speed",
+        "mnemonic": "MCI 6.7% rises to 25%; Dementia incidence 2.4 rises to 70/1000 PY; IL-6, GDF-15, Methylation clocks, Gait speed",
         "page": "40–42",
         "groups": [
           {
@@ -413,7 +413,7 @@
       },
       {
         "title": "Brookdale Statistical Yearbook (65+ in Israel, 2025 ed. No. 27 & 2024 ed. No. 26) — Demographics, Living & Economic Status — not from Hazzard",
-        "mnemonic": "1.25M (12.8%); 80+ is 23.7%; Couple+kids 12% / Single+kids 5%; Work 22%, Income supp. down 27%->17.3%",
+        "mnemonic": "1.25M (12.8%); 80+ is 23.7%; Couple+kids 12% / Single+kids 5%; Work 22%, Income supp. down from 27% to 17.3%",
         "source": "Myers-JDC-Brookdale Institute, The 65+ Population in Israel: Statistical Yearbook 2025 (No. 27) & 2024 (No. 26), Infographic & Chs. 1, 3, 4",
         "groups": [
           {
@@ -473,7 +473,7 @@
       },
       {
         "title": "Brookdale Statistical Yearbook (65+ in Israel, 2025 ed. No. 27 & 2024 ed. No. 26) — Life Expectancy, Disability, LTC & Hospital Utilization — not from Hazzard",
-        "mnemonic": "LE 85.7F / 81.7M (gap ~4y, Monaco #1); 65->87F / 84.4M; 75+ mobility 37%; 85+ LTC 75%; >1/3 hosp (39%), ED 2.5x",
+        "mnemonic": "LE 85.7F / 81.7M (gap ~4y, Monaco #1); at 65 rises to 87F / 84.4M; 75+ mobility 37%; 85+ LTC 75%; >1/3 hosp (39%), ED 2.5x",
         "source": "Myers-JDC-Brookdale Institute, The 65+ Population in Israel: Statistical Yearbook 2025 (No. 27) & 2024 (No. 26), Infographic & Chs. 2, 4",
         "groups": [
           {
@@ -1706,7 +1706,7 @@
       },
       {
         "title": "Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard",
-        "mnemonic": "Chair stand = arms crossed over chest, chair behind; 4-stage balance; Gait speed (+0.1 m/s -> 12% lower mortality, HR 0.88); TUG 3 m",
+        "mnemonic": "Chair stand = arms crossed over chest, chair behind; 4-stage balance; Gait speed (+0.1 m/s is linked to 12% lower mortality, HR 0.88); TUG 3 m",
         "groups": [
           {
             "title": "Mobility testing techniques (2023-Jun Q50 & NEJM 2021)",
@@ -1824,7 +1824,7 @@
       },
       {
         "title": "Social, economic, environmental, spiritual, goals/advance directives & office/telehealth workflow",
-        "mnemonic": "Social (mistreatment, Lubben 12 / UCLA 20) -> Finance -> Home (CAPABLE) -> Spirit (FICA/HOPE) -> Goals -> Office/Telehealth (38% unready)",
+        "mnemonic": "Social (mistreatment, Lubben 12 / UCLA 20), then Finance, then Home (CAPABLE), then Spirit (FICA/HOPE), then Goals, then Office/Telehealth (38% unready)",
         "page": "124–128",
         "groups": [
           {
@@ -1869,7 +1869,7 @@
       },
       {
         "title": "Comprehensive Geriatric Assessment (CGA): 3 steps, 6 elements, models & trial evidence",
-        "mnemonic": "4 domains -> 3 steps (Target, Assess, Implement) -> 6 team elements; GEMU home RR 1.06 / NH RR 0.80; Home exam helps 73–78 y",
+        "mnemonic": "4 domains, then 3 steps (Target, Assess, Implement), then 6 team elements; GEMU home RR 1.06 / NH RR 0.80; Home exam helps 73–78 y",
         "page": "128–131",
         "groups": [
           {
@@ -2054,7 +2054,7 @@
       },
       {
         "title": "Cranial nerves I–VI: olfaction, vision, pupils, eye movements, ptosis & trigeminal corneal reflex",
-        "mnemonic": "V1 afferent -> bilateral VII blink; VI = longest intracranial course (raised ICP); Miosis = opioids EXCEPT meperidine (mydriasis); Upbeat = pons/vermis/medulla, Downbeat = cervicomedullary",
+        "mnemonic": "V1 afferent triggers bilateral VII blink; VI = longest intracranial course (raised ICP); Miosis = opioids EXCEPT meperidine (mydriasis); Upbeat = pons/vermis/medulla, Downbeat = cervicomedullary",
         "page": "142–144",
         "groups": [
           {
@@ -2095,7 +2095,7 @@
       },
       {
         "title": "Cranial nerves VII–XII: facial palsy, hearing, tinnitus, vertigo & lower cranial nerves",
-        "mnemonic": "Peripheral VII = forehead + eye closure lost; Central VII = forehead spared; 512 Hz Weber -> bad ear = Conductive, good ear = Sensorineural; Tongue points TO XII lesion",
+        "mnemonic": "Peripheral VII = forehead + eye closure lost; Central VII = forehead spared; 512 Hz Weber lateralizes to bad ear = Conductive, good ear = Sensorineural; Tongue points TO XII lesion",
         "page": "143–146",
         "groups": [
           {
@@ -2934,7 +2934,7 @@
       },
       {
         "title": "Emergence of Geriatric Medicine & Standardized Assessment (interRAI)",
-        "mnemonic": "Mid-20th C. Rehab Origins -> Across Settings -> interRAI Continuity & Policy",
+        "mnemonic": "Mid-20th C. Rehab Origins, then Across Settings, then interRAI Continuity & Policy",
         "page": "180–181",
         "groups": [
           {
@@ -2999,7 +2999,7 @@
       },
       {
         "title": "Practice Settings, Hospital Collaboration & Payment Models",
-        "mnemonic": "Hospital First -> Ortho/ED/Onc Collabs -> General/Dementia/Falls Clinics -> Salary (~98%) + Fee (~53%)",
+        "mnemonic": "Hospital First, then Ortho/ED/Onc Collabs, then General/Dementia/Falls Clinics, then Salary (~98%) + Fee (~53%)",
         "page": "186–188",
         "groups": [
           {
@@ -4194,7 +4194,7 @@
       },
       {
         "title": "High-Quality Medication Reconciliation: 5 Steps & Preadmission History",
-        "mnemonic": "5 TJC Steps: Current -> Prescribed -> Compare -> Decide -> Communicate",
+        "mnemonic": "5 TJC Steps: Current, then Prescribed, then Compare, then Decide, then Communicate",
         "page": "257",
         "groups": [
           {
@@ -5460,7 +5460,7 @@
       },
       {
         "title": "Integrative Geriatric Care Plan: Clinical Case Synthesis (Ms. S)",
-        "mnemonic": "One goal (live independently) + 8 CGA syndromes -> Tai chi hits 6 + deprescribe gabapentin & vit E",
+        "mnemonic": "One goal (live independently) + 8 CGA syndromes, so Tai chi hits 6 + deprescribe gabapentin & vit E",
         "page": "331, 342–343",
         "groups": [
           {
@@ -5617,7 +5617,7 @@
       },
       {
         "title": "Patient Priorities Care (PPC), Whole Health & Clinical Application",
-        "mnemonic": "Values -> Specific Goals + Care Preferences -> Serial Trials & Shared EHR Plan",
+        "mnemonic": "Values lead to Specific Goals + Care Preferences, then Serial Trials & Shared EHR Plan",
         "page": "355–359",
         "groups": [
           {
@@ -5728,7 +5728,7 @@
       },
       {
         "title": "Advance planning, surrogates, and confidentiality",
-        "mnemonic": "Best interests (older view) -> Substituted judgment (modern, whenever feasible); Confidentiality & statutory exceptions",
+        "mnemonic": "Best interests (older view) was replaced by Substituted judgment (modern, whenever feasible); Confidentiality & statutory exceptions",
         "page": "366–368",
         "groups": [
           {
@@ -5750,7 +5750,7 @@
       },
       {
         "title": "Israeli Guardianship, Supported Decision-Making, Temporary Decision-Maker & Urgent Enduring POA (MoH / Justice Ministry) — not from Hazzard",
-        "mnemonic": "Least-restrictive ladder: Capable patient -> Supporter (assists, NEVER decides) -> Enduring POA (trained lawyer; medical-only by MD/SW/psych/RN/any lawyer) -> Temporary Decision-Maker (up to 6 mo, urgent care, SW + director) -> Court Guardian (5 specialist fields certify)",
+        "mnemonic": "Least-restrictive ladder: Capable patient, then Supporter (assists, NEVER decides), then Enduring POA (trained lawyer; medical-only by MD/SW/psych/RN/any lawyer), then Temporary Decision-Maker (up to 6 mo, urgent care, SW + director), then Court Guardian (5 specialist fields certify)",
         "groups": [
           {
             "title": "Medical guardianship & specialist certificate (MoH Circular 10/2006; Legal Capacity Law §§33–33A)",
@@ -5825,7 +5825,7 @@
       },
       {
         "title": "Israeli Mandatory Medical Reporting of Fitness to Drive (Traffic Ordinance §12B & MoH Circular 6/2023) — not from Hazzard",
-        "mnemonic": "16+ and Chronic/Sudden risk -> Report MARVAD (overrides secrecy); Acute/temporary -> Warn & wait (NO report); O2 while driving, dementia with judgment loss, last-seizure details -> Report",
+        "mnemonic": "16+ and Chronic or Sudden risk means Report MARVAD (overrides secrecy); Acute or temporary means Warn & wait (NO report); O2 while driving, dementia with judgment loss, last-seizure details mean Report",
         "groups": [
           {
             "title": "Statutory mandate, confidentiality & physician duties (Traffic Ordinance §12B; Circular 6/2023 §§1–7)",
@@ -6803,7 +6803,7 @@
       },
       {
         "title": "Clinical Assessment, Videofluoroscopy (MBS) & FEES",
-        "mnemonic": "4-PART BEDSIDE (CANNOT RULE OUT SILENT) -> MBS (DYNAMIC + ESOPHAGRAM) vs FEES (PORTABLE + REAL FOOD + WHITE-OUT)",
+        "mnemonic": "4-PART BEDSIDE (CANNOT RULE OUT SILENT), THEN MBS (DYNAMIC + ESOPHAGRAM) vs FEES (PORTABLE + REAL FOOD + WHITE-OUT)",
         "page": "448–449",
         "groups": [
           {
@@ -6897,7 +6897,7 @@
       },
       {
         "title": "AGS Choosing Wisely (2014): Feeding Tubes in Advanced Dementia — not from Hazzard",
-        "mnemonic": "NO PERCUTANEOUS TUBES · HAND-FEED >= TUBE FOR DEATH/ASPIRATION/FUNCTION/COMFORT · TUBES -> AGITATION, RESTRAINTS, PRESSURE ULCERS",
+        "mnemonic": "NO PERCUTANEOUS TUBES · HAND-FEED >= TUBE FOR DEATH/ASPIRATION/FUNCTION/COMFORT · TUBES LEAD TO AGITATION, RESTRAINTS, PRESSURE ULCERS",
         "source": "American Geriatrics Society (AGS). Choosing Wisely: Ten Things Physicians and Patients Should Question, Recommendation 1 (Items 1–5 released Feb 21, 2013; Items 6–10 released Feb 27, 2014).",
         "groups": [
           {
@@ -7614,7 +7614,7 @@
     "35s": [
       {
         "title": "Biopsychosocial Model, Epidemiology, Cognition, and Palliative Care",
-        "mnemonic": "IBM = Biological + Psychological + Social (Focal Individual + Partner); 85% -> 40% partnered (57–64 -> 85 y); 3–6 y gained in good health",
+        "mnemonic": "IBM = Biological + Psychological + Social (Focal Individual + Partner); 85% falls to 40% partnered (from 57–64 to 85 y); 3–6 y gained in good health",
         "page": "503–508",
         "groups": [
           {
@@ -7697,7 +7697,7 @@
       },
       {
         "title": "Female Sexual Response Models and Systemic Aging Physiology",
-        "mnemonic": "Linear (Masters & Johnson: E-P-O-R) vs Cyclical (Basson: Intimacy -> Arousal <-> Desire); Heart/AMI: resume within 1 wk, MD counseling #1 predictor",
+        "mnemonic": "Linear (Masters & Johnson: E-P-O-R) vs Cyclical (Basson: Intimacy leads to Arousal, and Arousal and Desire feed each other); Heart/AMI: resume within 1 wk, MD counseling #1 predictor",
         "page": "511–516",
         "groups": [
           {
@@ -7735,7 +7735,7 @@
       },
       {
         "title": "Menopause, Endocrine Physiology, and Genitourinary Syndrome of Menopause (GSM)",
-        "mnemonic": "Menopause 51 y (lifespan 81 y, 1 in 5 surgical); Low E2 -> Thin/Dry/Short/High pH/Low Glycogen & Lactobacilli -> GSM (rule out dermatosis/cancer)",
+        "mnemonic": "Menopause 51 y (lifespan 81 y, 1 in 5 surgical); Low E2 causes Thin/Dry/Short/High pH/Low Glycogen & Lactobacilli, leading to GSM (rule out dermatosis/cancer)",
         "page": "513–514",
         "groups": [
           {
@@ -8125,7 +8125,7 @@
       },
       {
         "title": "Sex in Long-Term Care, Dementia, and ISB",
-        "mnemonic": "Consent = Knowledge + Capacity + Voluntariness (NO surrogate); ISB 7%-25% -> no protocols, no drug RCTs",
+        "mnemonic": "Consent = Knowledge + Capacity + Voluntariness (NO surrogate); ISB 7%-25%, with no protocols, no drug RCTs",
         "page": "548–549",
         "groups": [
           {
@@ -8265,7 +8265,7 @@
     "38s": [
       {
         "title": "BPH, BPE, BOO & LUTS: Definitions, Natural History & Pathophysiology",
-        "mnemonic": "BPH = histology (~universal 9th decade) -> ~50% BPE -> subset BOO; LUTS overlap weakly; AUR 13.7/1000 py (34.7 if ≥70 y or anticholinergics)",
+        "mnemonic": "BPH = histology (~universal 9th decade), in ~50% leads to BPE, in a subset to BOO; LUTS overlap weakly; AUR 13.7/1000 py (34.7 if ≥70 y or anticholinergics)",
         "page": "555–558",
         "groups": [
           {
@@ -8920,7 +8920,7 @@
       },
       {
         "title": "Biomarkers of Aging for Clinical Trials",
-        "mnemonic": "6 Criteria Ladder: Age -> Mortality -> Multiple Outcomes -> Change -> Risk Change -> Mediation",
+        "mnemonic": "6 Criteria Ladder: Age, then Mortality, then Multiple Outcomes, then Change, then Risk Change, then Mediation",
         "page": "601–602",
         "groups": [
           {
@@ -10245,7 +10245,7 @@
             "items": [
               "Cleansing — for clean wounds use gentle force and physiologic normal saline (p693) and avoid fibroblast-toxic topical antiseptics (povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, acetic acid; do not use hydrogen peroxide (H2O2) on open wounds, p692, 697). For colonized/dirty pressure injuries (PI), Hazzard notes saline/water lack antiseptic properties and cites hypochlorous acid, 0.25% Dakin's, dilute povidone-iodine (10% povidone/1% free iodine), and surfactants (PHMB (polyhexamethylene biguanide), octenidine) applied 10–15 min, plus low-pressure lavage at 4–15 psi (p692–693)",
               "Moist dressings re-epithelialize up to 40% faster than wounds left open to air; avoid dry/regular gauze when frequent changes are needed; hydrocolloids and foams improve Stage 2 healing and are changed every 3–5 days (p692–693)",
-              "Minimal-to-moderate exudate — transparent film (minimal exudate only; nonabsorbent -> edge maceration); hydrocolloids (low–moderate fluid, autolysis, reduces pain; close supervision in immunosuppressed/diabetic/infected wounds); hydrogels (low–moderate drainage, autolysis, cooling relieves pain; may dry out or macerate surrounding skin)",
+              "Minimal-to-moderate exudate — transparent film (minimal exudate only; nonabsorbent, causing edge maceration); hydrocolloids (low–moderate fluid, autolysis, reduces pain; close supervision in immunosuppressed/diabetic/infected wounds); hydrogels (low–moderate drainage, autolysis, cooling relieves pain; may dry out or macerate surrounding skin)",
               "Moderate-to-heavy exudate / cavities — alginates (ropes/pads; hemostatic, reduces pain, OK on infected wounds; do NOT use on low-exudate wounds), hydrofibers (pads/ropes; hemostatic, autolysis, reduces pain), foams (nonadherent, OK on infected wounds), and wound fillers (cavities/undermining); all require a secondary dressing to hold them in place; foams are nonadhesive unless used with a composite dressing (p694)",
               "Pain control — 87% of able reporters have pain with dressing changes and 84% have pain at rest, yet only 6% receive pain medication (p680). Pain-reducing dressings include hydrocolloids, hydrogels, alginates, hydrofibers (Table 46-2), polymeric membrane foams, and soft silicone (p697). Give opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) 30 minutes before a procedure, or use EMLA cream (lidocaine 2.5% and prilocaine 2.5%, which reduced venous-wound pain by 21 mm on a 100-mm scale) or topical diamorphine gel (p697–698); give analgesia 30 to 40 minutes before palliative repositioning (p698)."
             ]
@@ -10529,11 +10529,11 @@
           {
             "title": "Five persistent urinary incontinence (UI) types & primary treatments (p703–704, 709, 714)",
             "items": [
-              "Stress — usually small leakage with increased intra-abdominal pressure (cough, laugh, exercise) from pelvic-floor/sphincter weakness (in men, mainly postprostatectomy/radiation) -> pelvic muscle (Kegel) exercises, other behavioral therapy, alpha agonists (none FDA-indicated in the United States), periurethral injections, surgical bladder neck suspension",
-              "Urgency — variable/often larger leakage with inability to delay voiding (\"wet overactive bladder\" when paired with frequency/nocturia) from detrusor hyperactivity (isolated, local genitourinary (GU) pathology, or central nervous system (CNS) disease) -> bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), alpha antagonists in men",
+              "Stress — usually small leakage with increased intra-abdominal pressure (cough, laugh, exercise) from pelvic-floor/sphincter weakness (in men, mainly postprostatectomy/radiation), treated with pelvic muscle (Kegel) exercises, other behavioral therapy, alpha agonists (none FDA-indicated in the United States), periurethral injections, surgical bladder neck suspension",
+              "Urgency — variable/often larger leakage with inability to delay voiding (\"wet overactive bladder\" when paired with frequency and nocturia) from detrusor hyperactivity (isolated, local genitourinary (GU) pathology, or central nervous system (CNS) disease), treated with bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), alpha antagonists in men",
               "Mixed (stress + urgency) — common in older women; initially target whichever symptoms the patient finds most bothersome (p714)",
-              "Functional — inability to toilet from cognitive/physical impairment, psychological unwillingness, or environmental barriers (may coexist with lower GU abnormalities, most commonly detrusor overactivity) -> caregiver-dependent behavioral interventions, environmental manipulations/toilet substitutes, garments/pads",
-              "High postvoid residual (PVR; \"overflow\") — usually small leakage from overdistended bladder (prostate/stricture/severe cystocele obstruction, acontractile bladder in diabetes mellitus [DM] or spinal cord injury [SCI], detrusor–sphincter dyssynergia in multiple sclerosis [MS] or suprasacral SCI, or drugs) -> surgical removal of obstruction, intermittent catheterization (if practical), or indwelling catheterization"
+              "Functional — inability to toilet from cognitive/physical impairment, psychological unwillingness, or environmental barriers (may coexist with lower GU abnormalities, most commonly detrusor overactivity), treated with caregiver-dependent behavioral interventions, environmental manipulations/toilet substitutes, garments/pads",
+              "High postvoid residual (PVR; \"overflow\") — usually small leakage from overdistended bladder (prostate/stricture/severe cystocele obstruction, acontractile bladder in diabetes mellitus [DM] or spinal cord injury [SCI], detrusor–sphincter dyssynergia in multiple sclerosis [MS] or suprasacral SCI, or drugs), treated with surgical removal of obstruction, intermittent catheterization (if practical), or indwelling catheterization"
             ]
           },
           {
@@ -10771,7 +10771,7 @@
       },
       {
         "title": "Outcomes, safety planning, capacity and trauma-informed care",
-        "mnemonic": "3x mortality; Safety first -> Capacity? (No: document for guardian, block abuser; Yes: educate escalation + safety plan + stay available)",
+        "mnemonic": "3x mortality; Safety first, then Capacity? (No: document for guardian, block abuser; Yes: educate escalation + safety plan + stay available)",
         "page": "723–725",
         "groups": [
           {
@@ -10842,7 +10842,7 @@
       },
       {
         "title": "Israeli MoH Director-General Circular 22/03: Procedure for Treating Elderly Victims of Abuse (נוהל טיפול בזקנים נפגעי התעמרות, 2003) — not from Hazzard",
-        "mnemonic": "Immediate MD (alone, patient's language) + SW -> Report (Penal 368D, no consent needed) -> Protect (>=24h admission if needed) -> Discharge with Pakid Sa'ad + team",
+        "mnemonic": "Immediate MD (alone, patient's language) + SW, then Report (Penal 368D, no consent needed), then Protect (>=24h admission if needed), then Discharge with Pakid Sa'ad + team",
         "groups": [
           {
             "title": "Scope, legal framework and hospital committee (§§1–7, pp. 1–5)",
@@ -11310,7 +11310,7 @@
       },
       {
         "title": "Biomedical & Biopsychosocial Pathophysiology and Mobility Reserve",
-        "mnemonic": "S-C-E (Sensory -> Central -> Effector) | Small-vessel frontal/BG links Gait-Cognition-Mood | Dual-tasking unmasks Reserve | Over-simplified home causes Disuse",
+        "mnemonic": "S-C-E (Sensory, then Central, then Effector) | Small-vessel frontal/BG links Gait-Cognition-Mood | Dual-tasking unmasks Reserve | Over-simplified home causes Disuse",
         "page": "748–750",
         "groups": [
           {
@@ -11343,7 +11343,7 @@
       },
       {
         "title": "Clinical Triage, Specialized Mobility Scales, and Biomechanical/Organ-System Differential",
-        "mnemonic": "Triage NAV -> Abnormal (<1 m/s, aid, asymmetry) -> Barriers (Compensate vs Improve) | Foot drop = Dorsiflexors, Pelvic drop = Contralateral Abductors, Wide base = Cerebellar/Neuropathy, Weaving = Vestibular",
+        "mnemonic": "Triage NAV, then Abnormal (<1 m/s, aid, asymmetry), then Barriers (Compensate vs Improve) | Foot drop = Dorsiflexors, Pelvic drop = Contralateral Abductors, Wide base = Cerebellar/Neuropathy, Weaving = Vestibular",
         "page": "750–754",
         "groups": [
           {
@@ -12417,10 +12417,10 @@
           {
             "title": "Brief office screening maneuvers (p820)",
             "items": [
-              "Timed rise to standing five times -> lower-extremity strength -> ambulation and stair climbing",
-              "Gait speed -> dynamic balance (predicts falls, morbidity, and mortality) -> ambulation and general function with ADLs",
-              "Standing balance (feet side by side, semitandem, tandem) -> static balance with progressively smaller base of support; Romberg (printed 'Rhomberg'; standing with eyes closed) -> proprioception (balance without visual input)",
-              "Upper extremity: put a heavy book on an overhead shelf (UE strength & ROM -> housework); grasp paper and resist removal (pinch strength -> grooming and self-feeding); write a sentence (fine motor coordination -> self-feeding)",
+              "Timed rise to standing five times tests lower-extremity strength, relevant to ambulation and stair climbing",
+              "Gait speed tests dynamic balance (predicts falls, morbidity, and mortality), relevant to ambulation and general function with ADLs",
+              "Standing balance (feet side by side, semitandem, tandem) tests static balance with progressively smaller base of support; Romberg (printed 'Rhomberg'; standing with eyes closed) tests proprioception (balance without visual input)",
+              "Upper extremity: put a heavy book on an overhead shelf (UE strength & ROM, relevant to housework); grasp paper and resist removal (pinch strength, relevant to grooming and self-feeding); write a sentence (fine motor coordination, relevant to self-feeding)",
               "Composite tools: SPPB = gait speed + timed chair stands + static balance (worse scores associated with falls, nursing-home placement, mortality); UAB (University of Alabama at Birmingham) Study of Aging Life-Space Assessment = actual home/community mobility in the 4 weeks (month) prior to assessment, identifying non-physical barriers such as emotional or socioeconomic factors"
             ]
           },
@@ -12443,7 +12443,7 @@
             ]
           }
         ],
-        "note": "Frameworks (p818–819): Nagi (1960s, linear) = active pathology -> impairment -> functional limitation -> disability; WHO ICIDH (1980, Europe) = impairments, disabilities, handicaps (not endorsed by World Health Assembly); WHO ICF (2001, biopsychosocial) = dynamic interaction of health condition, body functions/structures, activities, participation, and environmental/personal factors. Setting did not appear to impact hip-fracture outcomes, whereas poststroke inpatient rehab hospitals or stroke units improved home discharge and function (p822).",
+        "note": "Frameworks (p818–819): Nagi (1960s, linear) = active pathology leads to impairment, then functional limitation, then disability; WHO ICIDH (1980, Europe) = impairments, disabilities, handicaps (not endorsed by World Health Assembly); WHO ICF (2001, biopsychosocial) = dynamic interaction of health condition, body functions/structures, activities, participation, and environmental/personal factors. Setting did not appear to impact hip-fracture outcomes, whereas poststroke inpatient rehab hospitals or stroke units improved home discharge and function (p822).",
         "source": "Hazzard 8e, Tables 55-1 to 55-4, Figures 55-1 to 55-3, p818–823",
         "tested": [
           {
@@ -12710,7 +12710,7 @@
       },
       {
         "title": "Stroke Rehabilitation Clinician Handbook (Teasell et al., 2020): Motor Recovery, Spasticity & Post-Stroke Depression — not from Hazzard",
-        "mnemonic": "Brunnstrom 1–7: Flaccid -> Reflex synergy -> Voluntary synergy (peak spasticity) -> Synergies fade -> Out of synergy -> Near-normal -> Normal",
+        "mnemonic": "Brunnstrom 1–7: Flaccid, then Reflex synergy, then Voluntary synergy (peak spasticity), then Synergies fade, then Out of synergy, then Near-normal, then Normal",
         "groups": [
           {
             "title": "Recovery timeline, predictors & Brunnstrom stages (Sec. 2.1–2.2, 2.8, 3.1)",
@@ -12987,7 +12987,7 @@
       },
       {
         "title": "Energy Metabolism, Mitochondria, Ion Homeostasis & Neurotransmitters",
-        "mnemonic": "PD = Complex I + aKGDH; AD = COX + PDH + aKGDH; CA1 L-Ca++ Up -> AHP Up -> Firing Down; ACh/DA/5-HT Down, NE Up, GABA Interneurons Spared",
+        "mnemonic": "PD = Complex I + aKGDH; AD = COX + PDH + aKGDH; CA1 L-Ca++ Up leads to AHP Up, which leads to Firing Down; ACh/DA/5-HT Down, NE Up, GABA Interneurons Spared",
         "page": "840–842",
         "groups": [
           {
@@ -13019,7 +13019,7 @@
       },
       {
         "title": "Neuroendocrine Hormones, Neurotrophins & Selective Autophagy",
-        "mnemonic": "GC-Up Hurts Hippocampus; Estrogen Clinical = No Proof; TrkA->p75NTR & pro-NGF Up; Autophagy 20-80% Lifespan, AT-1/ATase Progeria",
+        "mnemonic": "GC-Up Hurts Hippocampus; Estrogen Clinical = No Proof; TrkA shifts to p75NTR & pro-NGF Up; Autophagy 20-80% Lifespan, AT-1/ATase Progeria",
         "page": "843–845",
         "groups": [
           {
@@ -14487,13 +14487,13 @@
       },
       {
         "title": "IPA Agitation Consensus Algorithm (Cummings et al., 2023) — not from Hazzard",
-        "mnemonic": "IPA cycle (Investigate-Plan-Act) + 4 Panels: 1 Night (Traz/DORA) -> 2 Mild/Mood (Cit) -> 3 Mod-Sev (Atyp -> CBZ/Gaba/Praz/DM-Q/Nab) -> 4 Threat (IM Olanz/Aripi/Loraz -> ECT)",
+        "mnemonic": "IPA cycle (Investigate-Plan-Act) + 4 Panels: 1 Night (Traz/DORA), then 2 Mild/Mood (Cit), then 3 Mod-Sev (Atyp, then CBZ/Gaba/Praz/DM-Q/Nab), then 4 Threat (IM Olanz/Aripi/Loraz, then ECT)",
         "groups": [
           {
             "title": "Investigate–Plan–Act (IPA) Cycle & Psychosocial Care Across Venues",
             "items": [
               "Agitation occurs in up to 70% of patients over the course of AD dementia (more likely with severe cognitive impairment). The IPA algorithm operationalizes the IPA agitation definition into a repeating Investigate, Plan, and Act (IPA) cycle with shared decision-making, compatible with DICE, TREA (unmet needs), TIME, and ABC (Antecedents–Behavior–Consequences) analysis.",
-              "Investigate before prescribing: review medications (anticholinergics -> delirium; dopamine blockers -> akathisia/NMS; serotonergics -> serotonin syndrome; benzos/opioids -> sedation/falls; stimulants -> hyperarousal), medical illness or pain, depression presenting as agitation, substance withdrawal, and restless legs syndrome (nocturnal agitation). Optimize cholinesterase inhibitor/memantine dose and adherence for non-urgent and preventive care (not effective for acute severe agitation).",
+              "Investigate before prescribing: review medications (anticholinergics cause delirium; dopamine blockers cause akathisia or NMS; serotonergics cause serotonin syndrome; benzos/opioids cause sedation and falls; stimulants cause hyperarousal), medical illness or pain, depression presenting as agitation, substance withdrawal, and restless legs syndrome (nocturnal agitation). Optimize cholinesterase inhibitor/memantine dose and adherence for non-urgent and preventive care (not effective for acute severe agitation).",
               "Psychosocial interventions are first-line for non-urgent agitation and continue alongside pharmacotherapy: multicomponent family-caregiver interventions at home reduce NPS (Brodaty meta-analysis effect size 0.34 for NPS, 0.15 for caregivers — comparable to medications without drug adverse effects); in nursing homes, person-centered care, communication skills training, dementia care mapping (benefit up to 6 months), group recreation, massage/touch, music, and multisensory (snoezelen) therapy show benefit, while aromatherapy and light therapy have limited or no effect.",
               "Venue adjustments: in the ED, urgently screen for delirium (CAM, ADEPT, Delirium Triage Screen — hypoactive delirium is often missed) and life-threatening medical disorders while applying multicomponent delirium-prevention measures (re-orientation, hydration, sleep, bowel/bladder, medication review). In hospice, prioritize comfort, alertness, and control of pain, nausea, and dyspnea over investigating untreatable triggers; start with low-risk psychosocial care (music, therapeutic touch; morphine for pain; THC/dronabinol or CBD sometimes considered)."
             ]
@@ -14521,7 +14521,7 @@
       },
       {
         "title": "Antipsychotics in dementia & delirium: risks, dosing & APA rules",
-        "mnemonic": "4w no response -> taper, check q1m + 4m post; AHRQ: Risp (psychosis/agit), Olanz (agit), Aripi (overall)",
+        "mnemonic": "4w no response means taper, check q1m + 4m post; AHRQ: Risp (psychosis/agit), Olanz (agit), Aripi (overall)",
         "page": "927–928",
         "groups": [
           {
@@ -14832,7 +14832,7 @@
       },
       {
         "title": "Dopaminergic pharmacology, motor complications & DBS",
-        "mnemonic": "Over 70 -> levodopa; Wearing-off (<6 h) -> shorten/COMT/A2A; Peak dyskinesia -> smaller dose or amantadine",
+        "mnemonic": "Over 70 means levodopa; Wearing-off (<6 h) means shorten/COMT/A2A; Peak dyskinesia means smaller dose or amantadine",
         "page": "943–947, 949",
         "groups": [
           {
@@ -14916,7 +14916,7 @@
       },
       {
         "title": "Nonmotor PD, psychosis, RBD & medication traps",
-        "mnemonic": "Psychosis -> cut culprits, taper 3d, Quetiapine/Pimavanserin -> Clozapine (weekly CBC); RBD -> Clonazepam > Melatonin",
+        "mnemonic": "Psychosis means cut culprits, taper 3d, Quetiapine or Pimavanserin, then Clozapine (weekly CBC); RBD means Clonazepam > Melatonin",
         "page": "936–937, 939–942, 946–950",
         "groups": [
           {
@@ -15100,7 +15100,7 @@
             "title": "Posterior circulation: VA/PICA, basilar, SCA, AICA & PCA (p959–960)",
             "items": [
               "Unilateral brainstem rule: ipsilateral cranial nerve signs (head/face) + contralateral long-tract limb motor/sensory signs; basilar branch disease = unilateral infarct vs basilar trunk disease = bilateral signs (gaze paresis, INO (internuclear ophthalmoplegia), quadriplegia); basilar TIA hallmarks = transient dizziness + diplopia + dysarthria + perioral numbness",
-              "VA / PICA (lateral medullary / Wallenberg syndrome): vertigo, nausea/vomiting, hoarseness, dysphagia, ipsilateral facial pain/temperature loss + contralateral arm/leg pain/temperature loss, ipsilateral Horner syndrome, ipsilateral limb ataxia; large cerebellar infarcts can swell fatally -> early suboccipital craniectomy",
+              "VA / PICA (lateral medullary / Wallenberg syndrome): vertigo, nausea/vomiting, hoarseness, dysphagia, ipsilateral facial pain/temperature loss + contralateral arm/leg pain/temperature loss, ipsilateral Horner syndrome, ipsilateral limb ataxia; large cerebellar infarcts can swell fatally, which calls for early suboccipital craniectomy",
               "SCA (prompt embolic workup): ipsilateral cerebellar ataxia, nausea/vomiting, dysarthria, contralateral pain/temperature loss over limbs, body AND face, ipsilateral upper-limb ataxic tremor/choreiform movements, ipsilateral Horner syndrome in some (\"can be present\"), prominent truncal/gait ataxia (vermis)",
               "AICA (lateral midpons + labyrinth/cochlea): ipsilateral deafness, facial weakness, vertigo, nausea/vomiting, nystagmus, tinnitus, cerebellar ataxia, Horner syndrome, conjugate lateral gaze palsy, contralateral pain/temperature loss",
               "PCA P1 (midbrain/thalamus): top-of-the-basilar = coma + quadriplegia; branch occlusion = CN III palsy + contralateral motor/sensory deficits; Artery of Percheron (single artery supplying both thalami/midbrain) = bilateral ptosis, upgaze paralysis, decreased consciousness",
@@ -15164,7 +15164,7 @@
             "items": [
               "Anterior cerebral artery (ACA; less than 3% of strokes): contralateral distal leg greater than arm weakness and sensory loss, abulia or mutism, urinary incontinence, contralateral grasp reflex and paratonic rigidity, left transcortical motor aphasia, and gait apraxia; bilateral ACA lesions cause incontinence, abulia, and primitive reflexes",
               "Middle cerebral artery (MCA; most common ischemic territory, supplying 2/3 of the lateral hemisphere plus Broca and Wernicke areas): contralateral hemiparesis and hemisensory loss affecting the face and arm more than the leg, contralateral homonymous hemianopia, dominant-hemisphere aphasia, and nondominant-hemisphere visuospatial neglect",
-              "MCA divisions (Handbook): superior division -> contralateral hemiparesis + expressive aphasia (left) or visual-perceptual disorders (right); inferior division -> visual field cuts + Wernicke aphasia (left) or left visual neglect (right)"
+              "MCA divisions (Handbook): superior division causes contralateral hemiparesis + expressive aphasia (left) or visual-perceptual disorders (right); inferior division causes visual field cuts + Wernicke aphasia (left) or left visual neglect (right)"
             ]
           },
           {
@@ -15189,7 +15189,7 @@
             "items": [
               "Isolated brainstem strokes typically spare cognition and language, combining ipsilateral cranial nerve signs with contralateral hemiparesis/hemisensory loss and ipsilateral ataxia; dysphagia is often severe",
               "Classic brainstem syndromes (p. 17 table): Lateral medulla/Wallenberg (VA/PICA: vertigo, vomiting, ipsilateral face + contralateral limb pain/temp loss, ipsilateral ataxia, Horner, hoarseness/dysphagia); Medial medulla (ipsilateral tongue palsy + contralateral hemiparesis + vibration/position loss); Jackson (medulla: hoarseness + trapezius/SCM weakness); Lower pons — Millard-Gubler (crossed hemiparesis + unilateral facial palsy), Foville (crossed hemiparesis + ipsilateral lateral gaze palsy), Raymond (ipsilateral CN VI abducens palsy + contralateral hemiparesis); Superior colliculus — Parinaud (vertical gaze paralysis); Midbrain — Weber (ipsilateral CN III + contralateral hemiparesis) and Benedikt/Claude (ipsilateral CN III + contralateral hemiparesis + tremor/ataxia)",
-              "PCA syndromes (pp. 22–23): homonymous hemianopia, memory loss (medial temporal), alexia without agraphia (splenium), prosopagnosia; thalamogeniculate occlusion -> intense burning pain; bilateral PCA -> cortical blindness with intact pupillary reflexes",
+              "PCA syndromes (pp. 22–23): homonymous hemianopia, memory loss (medial temporal), alexia without agraphia (splenium), prosopagnosia; thalamogeniculate occlusion causes intense burning pain; bilateral PCA causes cortical blindness with intact pupillary reflexes",
               "Lacunar stroke sites and 4 common syndromes (p. 24): lenticular nuclei and putamen (65%), pons (39%), thalamus (32%), posterior limb of internal capsule and corona radiata (27%), caudate (24%), and frontal white matter (17%). The 4 common syndromes are pure motor, pure sensory, dysarthria–clumsy hand, and ataxic hemiparesis"
             ]
           }
@@ -15386,7 +15386,7 @@
             "items": [
               "Most common atraumatic SAH cause = ruptured berry aneurysm at basal arterial branch points (interrupted internal elastic lamina); multiple in 15%–20%; common sites = ACom, PCom-ICA junction, MCA bifurcation, top of basilar, major basilar branches, PICA origin; associated with aortic coarctation and autosomal dominant polycystic kidney disease",
               "Prodromal signs occur in up to 1/3 of cases: pinpoint retro-orbital pain with or without third cranial nerve (CN III) palsy is the most common warning and indicates a posterior communicating–internal carotid artery (PCom-ICA) aneurysm (a medical emergency); juxtaclinoid aneurysms compress the optic nerve (amblyopia), and supraclinoid aneurysms mimic a suprasellar tumor",
-              "Rupture hallmark: sudden severe 'worst headache of life', loss of consciousness, nausea/vomiting, meningismus; focal deficits are uncommon unless intraparenchymal rupture occurs (ACom -> abulia + contralateral leg weakness; MCA -> hemiparesis + dominant aphasia)"
+              "Rupture hallmark: sudden severe 'worst headache of life', loss of consciousness, nausea/vomiting, meningismus; focal deficits are uncommon unless intraparenchymal rupture occurs (ACom causes abulia + contralateral leg weakness; MCA causes hemiparesis + dominant aphasia)"
             ]
           },
           {
@@ -15946,7 +15946,7 @@
       },
       {
         "title": "McKee CTE Staging (Stages I–IV) and Simplified Low vs High CTE Scheme",
-        "mnemonic": "1-2 foci (I) -> 3+ with superficial spread (II) -> Medial temporal + CA2/CA4 (III) -> Widespread cortex + neuronal loss/TDP-43, calcarine spared (IV); Low <5 vs High >=5 of 10",
+        "mnemonic": "1-2 foci (I), then 3+ with superficial spread (II), then Medial temporal + CA2/CA4 (III), then Widespread cortex + neuronal loss/TDP-43, calcarine spared (IV); Low <5 vs High >=5 of 10",
         "page": "1000–1005",
         "groups": [
           {
@@ -16431,7 +16431,7 @@
     "67s": [
       {
         "title": "Advanced dementia: BPSD, pain, feeding tubes, and infections",
-        "mnemonic": "5-step BPSD (Identify -> Triggers -> Remove -> Non-drug -> Last-resort drug) · Pain step 1 = Acetaminophen (PAINAD) · Tubes = NO survival/aspiration/ulcer healing, MORE ulcers & restraints · Aspiration abx = survival+, comfort 0",
+        "mnemonic": "5-step BPSD (Identify, then Triggers, then Remove, then Non-drug, then Last-resort drug) · Pain step 1 = Acetaminophen (PAINAD) · Tubes = NO survival/aspiration/ulcer healing, MORE ulcers & restraints · Aspiration abx = survival+, comfort 0",
         "page": "1047–1048",
         "groups": [
           {
@@ -16530,7 +16530,7 @@
       },
       {
         "title": "Prognostication (3 steps), ACP documents, and inclusive care",
-        "mnemonic": "E-C-I (Estimate [3–5x overestimate] -> Communicate [ranges, best/worst/most common] -> Interpret)",
+        "mnemonic": "E-C-I (Estimate [3–5x overestimate], then Communicate [ranges, best/worst/most common], then Interpret)",
         "page": "1050–1053",
         "groups": [
           {
@@ -16591,7 +16591,7 @@
       },
       {
         "title": "National Committee Panel Recommendations: PEG in Dying Patients with Dementia (Dying Patient Act) — not from Hazzard",
-        "mnemonic": "Dying (<=6 mo) = food + fluids required (§16b) · Final stage (<=2 wk + multi-organ failure) = fluids required unless harm/suffering, food may be withheld (§17) · Oral first (SLP + dietitian) -> PEG > permanent NG if needed -> NEVER PEG in acute illness or final stage",
+        "mnemonic": "Dying (<=6 mo) = food + fluids required (§16b) · Final stage (<=2 wk + multi-organ failure) = fluids required unless harm/suffering, food may be withheld (§17) · Oral first (SLP + dietitian), then PEG > permanent NG if needed, but NEVER PEG in acute illness or final stage",
         "groups": [
           {
             "title": "Statutory definitions & legal duties (pp. 1–3, 5; Decisions א–ג, י)",
@@ -17285,7 +17285,7 @@
       },
       {
         "title": "Long-Term Care Facilities and Hospice Care",
-        "mnemonic": "NH deaths 25% -> up to 40% by 2030; Earlier LTC consult = ~50% fewer ED <=30d or hospice <=3d; Hospice = <=6 mo, median 18d, >50% <=30d (28% of these die <=7d), 6% NH election",
+        "mnemonic": "NH deaths 25%, rising to up to 40% by 2030; Earlier LTC consult = ~50% fewer ED <=30d or hospice <=3d; Hospice = <=6 mo, median 18d, >50% <=30d (28% of these die <=7d), 6% NH election",
         "page": "1084–1086",
         "groups": [
           {
@@ -17315,7 +17315,7 @@
     "71s": [
       {
         "title": "Goals-of-Care Conversations: Gaps, Barriers, and the 6-Step Approach",
-        "mnemonic": "Prepare -> Clarify (Ask) -> Educate & Explore (Ask-Tell-Ask) -> Respond (NURSE) -> Guide -> Summarize",
+        "mnemonic": "Prepare, then Clarify (Ask), then Educate & Explore (Ask-Tell-Ask), then Respond (NURSE), then Guide, then Summarize",
         "page": "1089–1092",
         "groups": [
           {
@@ -17434,7 +17434,7 @@
       },
       {
         "title": "Age-Specific Communication Barriers, Support Networks, and Surrogate Decision Making",
-        "mnemonic": "Hear Clearly -> Short Standalone Sentences -> Redirect to Patient -> Surrogate Ladder (Directive -> Substituted Judgment -> Best Interest)",
+        "mnemonic": "Hear Clearly, then Short Standalone Sentences, then Redirect to Patient, then Surrogate Ladder (Directive, then Substituted Judgment, then Best Interest)",
         "page": "1092–1093",
         "groups": [
           {
@@ -17589,7 +17589,7 @@
       },
       {
         "title": "Moral distress, moral residue & root causes",
-        "mnemonic": "Moral distress — Clinical, Internal, External roots -> Residue crescendo -> Patient, Clinician, Organization impact",
+        "mnemonic": "Moral distress — Clinical, Internal, External roots lead to Residue crescendo, which leads to Patient, Clinician, Organization impact",
         "page": "1097, 1099–1101",
         "groups": [
           {
@@ -19527,7 +19527,7 @@
       },
       {
         "title": "COVID-19 immunopathology in aging & best practices to counter pulmonary aging",
-        "mnemonic": "COVID-19 = weak adaptive (T/B) + innate storm -> DAD/ARDS/DIC; Best practices = avoid tobacco/pollution, 3 vaccines (Flu, PCV13+PPSV23, COVID), weight, heart, bone, O2 if hypoxic, rehab",
+        "mnemonic": "COVID-19 = weak adaptive (T/B) + innate storm lead to DAD/ARDS/DIC; Best practices = avoid tobacco/pollution, 3 vaccines (Flu, PCV13+PPSV23, COVID), weight, heart, bone, O2 if hypoxic, rehab",
         "page": "1229, 1231–1233",
         "groups": [
           {
@@ -20538,7 +20538,7 @@
       },
       {
         "title": "Colonic Obstruction & Acute Colonic Pseudo-Obstruction (Ogilvie Syndrome)",
-        "mnemonic": "OGILVIE-12-NEO: Post-op hip/pelvis/knee or severe illness, cecum >=12 cm = megacolon; Fix electrolytes/O2/volume first -> Neostigmine 1-2 mg (exclude obstruction!)",
+        "mnemonic": "OGILVIE-12-NEO: Post-op hip/pelvis/knee or severe illness, cecum >=12 cm = megacolon; Fix electrolytes/O2/volume first, then Neostigmine 1-2 mg (exclude obstruction!)",
         "page": "1310–1311",
         "groups": [
           {
@@ -20914,7 +20914,7 @@
       },
       {
         "title": "Fatty Liver Disease (NAFLD/NASH, ALD) and Viral Hepatitis",
-        "mnemonic": "NAFLD >5% fat (FIB-4 -> elastography -> >10% weight loss); ALD abstinence sine qua non; HCV >90% DAA cure",
+        "mnemonic": "NAFLD >5% fat (FIB-4, then elastography, then >10% weight loss); ALD abstinence sine qua non; HCV >90% DAA cure",
         "page": "1339–1341",
         "groups": [
           {
@@ -21029,7 +21029,7 @@
       },
       {
         "title": "Pancreatic Aging, Acute Pancreatitis, and Chronic Pancreatitis",
-        "mnemonic": "7th decade lighter/fatty/fibrotic, 4th decade HCO3- down; no stones/EtOH -> rule out cancer; 3x ULN lipase",
+        "mnemonic": "7th decade lighter/fatty/fibrotic, 4th decade HCO3- down; no stones or EtOH means rule out cancer; 3x ULN lipase",
         "page": "1347–1349",
         "groups": [
           {
@@ -21480,7 +21480,7 @@
       },
       {
         "title": "Cancer treatment modalities: surgery, RT, chemotherapy, hormonal, targeted, immunotherapy & HSCT",
-        "mnemonic": "RT may +10-15% normal tissue; Chemo by CrCl (not Cr); ER+ 70-80% & AI T<-2.0 / -1.5+1RF / >=2RF; ADT -> memory/bone; ICI high-grade irAE -> worse OS; HSCT allo <50 / auto >70 / allo up to 50% delirium",
+        "mnemonic": "RT may +10-15% normal tissue; Chemo by CrCl (not Cr); ER+ 70-80% & AI T<-2.0 / -1.5+1RF / >=2RF; ADT harms memory and bone; ICI high-grade irAE means worse OS; HSCT allo <50 / auto >70 / allo up to 50% delirium",
         "page": "1388–1391",
         "groups": [
           {
@@ -22687,7 +22687,7 @@
       },
       {
         "title": "Actinic Keratoses, Basal Cell Carcinoma, and Squamous Cell Carcinoma",
-        "mnemonic": "AK Gritty -> Biopsy if Thick/Indurated; BCC 3 Types (Nodular/Superficial/Morpheaform); SCC 65-250x in Transplant",
+        "mnemonic": "AK Gritty, but Biopsy if Thick or Indurated; BCC 3 Types (Nodular/Superficial/Morpheaform); SCC 65-250x in Transplant",
         "page": "1456–1460",
         "groups": [
           {
@@ -25215,7 +25215,7 @@
       },
       {
         "title": "Fibromyalgia Pharmacotherapy in Older Adults",
-        "mnemonic": "No single first-line drug; SNRIs favored over TCAs (Duloxetine start 20 -> 60 mg, taper <=50% q1-2 wk)",
+        "mnemonic": "No single first-line drug; SNRIs favored over TCAs (Duloxetine start 20, rising to 60 mg, taper <=50% q1-2 wk)",
         "page": "1647–1653",
         "groups": [
           {
@@ -25262,7 +25262,7 @@
       },
       {
         "title": "Fibromyalgia Nonpharmacologic Care, Stepped Algorithm, and Follow-Up",
-        "mnemonic": "Educate -> Aerobic Exercise (20 min, 2-3x/wk) -> CBT +/- Stepped Drugs -> Goal >=30% less pain + improved function (FIQ)",
+        "mnemonic": "Educate, then Aerobic Exercise (20 min, 2-3x/wk), then CBT +/- Stepped Drugs, then Goal >=30% less pain + improved function (FIQ)",
         "page": "1649–1655",
         "groups": [
           {
@@ -25328,7 +25328,7 @@
       },
       {
         "title": "Myofascial Pain Syndrome: Three-Pronged Treatment and Algorithm",
-        "mnemonic": "3 Prongs = (1) Perpetuating Factors, (2) Deactivate MTrPs, (3) Home Exercise Program (2 phases: Pain Control -> Deep Conditioning)",
+        "mnemonic": "3 Prongs = (1) Perpetuating Factors, (2) Deactivate MTrPs, (3) Home Exercise Program (2 phases: Pain Control, then Deep Conditioning)",
         "page": "1662–1664",
         "groups": [
           {
