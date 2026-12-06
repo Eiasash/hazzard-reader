@@ -134,7 +134,7 @@ During follow-up, ask about stressors and arrange practical help, respite or a c
 
 **<a href="?chapter=65#book-table-65-1">Table 65-1</a>** (<a href="?chapter=65#p1017">p1017</a>) catalogs challenges clinicians face treating depressed older patients — emotional toll (feeling drained, like a failure), practical friction (patients' "pulling teeth" pace, bottomless needs, family members wanting to explain at length what they've observed), and slow response (weeks to months) — the chapter frames "caring for the caregiver" (including the clinician) as part of good care (<a href="?chapter=65#p1016">p1016</a>).
 
-Depression that is medically complex, accompanied by cognitive impairment, or marked by bipolar or psychotic features may be best suited for geriatric psychiatry subspecialty referral, while most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">pp. 1018</a>–<a href="?chapter=65#p1019">1019</a>).
+Depression that is medically complex, accompanied by cognitive impairment, or marked by bipolar or psychotic features may be best suited for geriatric psychiatry subspecialty referral, while most general psychiatrists should feel comfortable evaluating and treating older adults (<a href="?chapter=65#p1018">p1018</a>–<a href="?chapter=65#p1019">1019</a>).
 
 ## Key numbers
 

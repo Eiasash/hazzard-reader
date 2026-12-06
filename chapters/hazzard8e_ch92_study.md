@@ -7,19 +7,19 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 ## Summary
 
 ### Epidemiology & diagnosis
-- Older adults are underrepresented in treatment trials; consider function, comorbidity, toxicity and social support, and refer early for oncology input. (p. 1435)
+- Older adults are underrepresented in treatment trials; consider function, comorbidity, toxicity and social support, and refer early for oncology input. (p1435)
 <a id="p1437"></a>
 - Older adults appear to have more right-sided CRC (colorectal cancer), obstruction and perforation; stage distribution is similar to younger adults. Men treated with curative radiotherapy for localized prostate cancer have a reported **70% higher risk** of cancer in the previously irradiated bowel (pp1437–1438). *Asked June 2026, June 2025.*
 - Of the proposed chemopreventive agents for colorectal neoplasia, aspirin has been the most widely studied; its regular use appears to confer a significant risk reduction (**relative risk 0.56–0.68**) (p1438).
-- Individualize CRC screening; stopping may be reasonable when life expectancy is shorter than the **5-10 years** for polyp-to-cancer progression. (p. 1440)
+- Individualize CRC screening; stopping may be reasonable when life expectancy is shorter than the **5-10 years** for polyp-to-cancer progression. (p1440)
 
 ### Management
-- Localized colon cancer: resection; adequate nodal evaluation examines at least **12 nodes**. Higher-volume hospitals had lower operative mortality in cited older cohorts. (p. 1440)
-- Resected stage III colon cancer: adjuvant fluoropyrimidines benefit older adults, whereas the added benefit of oxaliplatin is less certain in older subgroups and oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in some older adults. Base the decision on fitness and comorbidities (p. 1441).
+- Localized colon cancer: resection; adequate nodal evaluation examines at least **12 nodes**. Higher-volume hospitals had lower operative mortality in cited older cohorts. (p1440)
+- Resected stage III colon cancer: adjuvant fluoropyrimidines benefit older adults, whereas the added benefit of oxaliplatin is less certain in older subgroups and oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in some older adults. Base the decision on fitness and comorbidities (p1441).
 <a id="p1445"></a>
-- Pancreatic cancer: avoid assigning a poor prognosis without accurate pathological diagnosis; resection is potentially curative and can be safe in carefully selected older adults. (p. 1445)
+- Pancreatic cancer: avoid assigning a poor prognosis without accurate pathological diagnosis; resection is potentially curative and can be safe in carefully selected older adults. (p1445)
 <a id="p1446"></a>
-- Gastric cancer: gastrectomy is the curative treatment described; most, but not all, studies suggest similar perioperative risk across age groups. (p. 1446)
+- Gastric cancer: gastrectomy is the curative treatment described; most, but not all, studies suggest similar perioperative risk across age groups. (p1446)
 <a id="p1448"></a>
 - Liver-confined HCC (hepatocellular carcinoma): resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection (p1448).
 - In a retrospective multicenter Italian Liver Cancer Group cohort, survival after surgical resection of HCC in adults aged 70 or older appeared like that of younger adults (52 vs 47 months); the book states that surgical resection of liver tumors is well tolerated in older adults, so age alone does not rule out surgery (p1448).
@@ -30,7 +30,7 @@ Study summary of Chapter 92; the book and the full chapter are the reference.
 ### Drugs & supportive care
 - Olaparib **300 mg twice daily**: in the POLO (Pancreas Cancer Olaparib Ongoing) maintenance trial for germline breast cancer susceptibility gene (BRCA)-mutated metastatic pancreatic cancer without progression after at least **16 weeks** of continuous first-line platinum chemotherapy, olaparib improved progression-free survival, but neither interim overall survival (p1446) nor final overall survival (**19.0 months** with olaparib versus **19.2 months** with placebo, hazard ratio **0.83**, P = 0.35; [Kindler et al., JCO 2022](https://pubmed.ncbi.nlm.nih.gov/35834777/)) differed significantly.
 - Gemcitabine: liver-enzyme elevation, rarely hemolytic uremic syndrome; FOLFIRINOX (folinic acid, 5-fluorouracil, irinotecan, and oxaliplatin): febrile neutropenia and sensory neuropathy are among its toxicities. (p1445)
-- Pancreatic palliation may include biliary drainage or stenting for obstruction, microencapsulated lipase for pancreatic insufficiency, and celiac plexus neurolysis for pain (p. 1446). *Asked June 2023.*
+- Pancreatic palliation may include biliary drainage or stenting for obstruction, microencapsulated lipase for pancreatic insufficiency, and celiac plexus neurolysis for pain (p1446). *Asked June 2023.*
 
 ### Interpreting a colorectal cancer vignette
 
@@ -121,8 +121,8 @@ A personal or family history of pancreatic cancer may justify a panel including 
 Use the molecular result alongside the clinical decision it is intended to inform. An apparent target may open a trial or suggest an option for later treatment. It does not by itself determine that a patient with limited reserve will benefit more from that option than from symptom control. The chapter leaves important practical questions open, including the optimal time to profile disease and whether to sample primary tumor, metastatic tissue or circulating tumor material. Those uncertainties belong in a treatment discussion, particularly where evidence from older patients is sparse (p1451–1452).
 
 ### Exam traps
-- Poorer overall survival can reflect noncancer deaths; do not equate it automatically with worse cancer-specific survival. (p. 1438)
-- Sigmoidoscopy can miss proximal tumors, which are more common in older adults. (p. 1439)
+- Poorer overall survival can reflect noncancer deaths; do not equate it automatically with worse cancer-specific survival. (p1438)
+- Sigmoidoscopy can miss proximal tumors, which are more common in older adults. (p1439)
 
 ## Past exam questions
 
@@ -141,7 +141,7 @@ Use the molecular result alongside the clinical decision it is intended to infor
 
 **2. What CRC presentation differences are described in older adults?**
 
-<details><summary>Answer</summary>More right-sided tumors, obstruction and perforation, with a greater likelihood of acute presentation; stage distribution is similar to younger adults. (p. 1437)</details>
+<details><summary>Answer</summary>More right-sided tumors, obstruction and perforation, with a greater likelihood of acute presentation; stage distribution is similar to younger adults. (p1437)</details>
 
 **3. Why can overall and cancer-specific survival tell different stories?**
 
@@ -181,7 +181,7 @@ Use the molecular result alongside the clinical decision it is intended to infor
 
 **12. Which patients received olaparib maintenance in POLO, and at what dose?**
 
-<details><summary>Answer</summary>Patients with germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least <strong>16 weeks</strong> of continuous first-line platinum-based chemotherapy; olaparib <strong>300 mg twice daily</strong>. (p. 1446)</details>
+<details><summary>Answer</summary>Patients with germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least <strong>16 weeks</strong> of continuous first-line platinum-based chemotherapy; olaparib <strong>300 mg twice daily</strong>. (p1446)</details>
 
 **13. Did POLO's progression-free benefit establish an overall-survival benefit in its interim analysis?**
 
@@ -189,7 +189,7 @@ Use the molecular result alongside the clinical decision it is intended to infor
 
 **14. What symptom-directed interventions are described for pancreatic cancer?**
 
-<details><summary>Answer</summary>Biliary stents or percutaneous drainage for obstruction, microencapsulated lipase for pancreatic insufficiency, and possible celiac plexus neurolysis for pain. (p. 1446)</details>
+<details><summary>Answer</summary>Biliary stents or percutaneous drainage for obstruction, microencapsulated lipase for pancreatic insufficiency, and possible celiac plexus neurolysis for pain. (p1446)</details>
 
 **15. Does the chapter describe age as an absolute exclusion from esophageal surgery?**
 
