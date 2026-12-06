@@ -53,6 +53,8 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
 #desk .home-shortcuts a:last-child {border-block-end:0}
 #desk .home-shortcuts span {color:var(--accent);font-size:var(--type-heading)}
 #desk .home-coverage .meta {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
+#desk .home-coverage .home-headline{color:var(--ink)}
+#desk .home-headline-line{display:block}
 #desk .home-actions a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:var(--type-control)}
 #desk .home-meter {padding-block:4px}
 #desk .home-meter progress {accent-color:var(--accent)}

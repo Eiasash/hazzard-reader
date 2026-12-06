@@ -309,7 +309,7 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 - **Nonadherence to medication or diet** is the commonest trigger of decompensation in established heart failure and may contribute to up to **two-thirds** of exacerbations (<a href="?chapter=76#p1172">p1172</a>). *Asked June 2023.*
 
-- In hospital, **intravenous fluid** (for example while treating an infection) is an important iatrogenic trigger of acute pulmonary congestion in volume-sensitive older adults with impaired diastolic function; reassess fluids and relieve congestion with diuretics (<a href="?chapter=76#p1170">p1170</a>, <a href="?chapter=76#p1172">p1172</a>). *Asked June 2023 Basic, June 2023.*
+- In hospital, **intravenous fluid** (for example while treating an infection) is an important iatrogenic trigger of acute pulmonary congestion in volume-sensitive older adults with impaired diastolic function; reassess fluids and relieve congestion with diuretics (<a href="?chapter=76#p1170">p1170</a>, <a href="?chapter=76#p1172">p1172</a>). *Asked June 2023 Basic.*
 
 - A **fourth heart sound (S4)** means late filling against a stiff ventricle; a hypertensive patient with it can develop pulmonary edema without raised neck veins or leg swelling. A displaced apex and S3 favor a dilated, poorly contracting ventricle (<a href="?chapter=76#p1175">p1175</a>). *Asked May 2024.*
 
@@ -343,9 +343,9 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 - Current practice (not the book): For symptomatic HFrEF, the 2022 AHA/ACC/HFSA guideline recommends starting an MRA if eGFR is **>30 mL/min/1.73 m²** and serum potassium is **<5.0 mEq/L**, with close monitoring at initiation and afterward.
 
-- **Eplerenone** does not directly slow the heart, unlike bisoprolol (negative chronotropic beta blockade), ivabradine (inhibits the sinoatrial node If current) and digoxin (used to control heart rate in atrial fibrillation) (<a href="?chapter=76#p1179">p1179</a>, <a href="?chapter=76#p1181">p1181</a>, <a href="?chapter=76#p1183">p1183</a>, <a href="?chapter=76#p1188">p1188</a>). *Asked June 2025 Basic, June 2025.*
+- **Eplerenone** does not directly slow the heart, unlike bisoprolol (negative chronotropic beta blockade), ivabradine (inhibits the sinoatrial node If current) and digoxin (used to control heart rate in atrial fibrillation) (<a href="?chapter=76#p1179">p1179</a>, <a href="?chapter=76#p1181">p1181</a>, <a href="?chapter=76#p1183">p1183</a>, <a href="?chapter=76#p1188">p1188</a>). *Asked June 2025 Basic.*
 
-- SGLT2 inhibitors can cause genital yeast infections, urinary tract infections, urinary frequency and renal dysfunction (<a href="?chapter=76#p1181">p1181</a>), volume depletion (<a href="?chapter=99#p1580">Ch 99 p1580</a>) and, rarely though more often in older adults, diabetic ketoacidosis and amputation; **hypomagnesemia** is a diuretic electrolyte disturbance instead (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2026 Basic, June 2026.*
+- SGLT2 inhibitors can cause genital yeast infections, urinary tract infections, urinary frequency and renal dysfunction (<a href="?chapter=76#p1181">p1181</a>), volume depletion (<a href="?chapter=99#p1580">Ch 99 p1580</a>) and, rarely though more often in older adults, diabetic ketoacidosis and amputation; **hypomagnesemia** is a diuretic electrolyte disturbance instead (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2026 Basic.*
 
 - **Loop diuretics** relieve breathlessness and edema, but there are no data showing a mortality benefit (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2023, June 2022.*
 - The most common and important **diuretic** side effects are electrolyte disturbances: hypokalemia, hyponatremia, hypomagnesemia and **increased bicarbonate (metabolic alkalosis)**; older patients are at higher risk, so monitor electrolytes closely (<a href="?chapter=76#p1182">p1182</a>). *Asked June 2023 Basic.*

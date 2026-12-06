@@ -138,8 +138,28 @@ window.HazzardStudyHome = (() => {
       }
     }
     meter('homeAnswered', answered, total);
+    headline(ticket);
     element('homeRetry').hidden = due != null && answered != null && !element('homeRead').hidden;
     watchDay(today, chapters, keys);
+  }
+
+  // Two headline figures under Exam coverage, from the Statistics page's own numbers (10 answers for a percentage, 20 for a weak spot).
+  async function headline(ticket){
+    const host=element('homeHeadline');
+    let h=null;try{h=await HazzardStats.headline();}catch{h=null;}
+    if(ticket!==generation||!host)return;
+    host.replaceChildren();host.hidden=!h;if(!h)return;
+    const line=()=>{const span=document.createElement('span');span.className='home-headline-line';host.append(span);return span;};
+    const link=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a;};
+    const a=h.accuracy;
+    if(a.answered){
+      const l=line();
+      if(a.enough){l.append('Subspecialty · '+a.percent+'% right first try · ');l.append(a.missed?link('?chapter=bank&statsFilter=official-misses#missed',a.missed+' missed or unsure'):'0 missed or unsure');}
+      else l.append('Subspecialty first try · '+a.label);
+    }
+    const w=h.weakest;
+    if(w){const l=line();l.append('Weakest topic: ');const t=link('?chapter=bank&statsFilter='+encodeURIComponent(w.id)+'&focus=weak',w.name+' · '+(w.enough?w.percent+'%':w.answered?w.label:'not tried yet'));t.dir='auto';l.append(t);}
+    host.hidden=!host.childNodes.length;
   }
 
   return {refresh, catalog, libraryStats,statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};

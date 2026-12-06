@@ -18501,7 +18501,10 @@
           "number": 49,
           "questionId": "mcq-3b316d09c1a5d91bc326475c"
         },
-        "revisionGroup": "Causes, triggers and diagnosis"
+        "revisionGroup": "Causes, triggers and diagnosis",
+        "revisionRepeats": [
+          "2.4"
+        ]
       },
       {
         "title": "Diagnosis: atypical presentation, BNP, workup and HFREF vs HFPEF",
