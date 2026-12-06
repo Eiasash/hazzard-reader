@@ -10,13 +10,13 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 - Link newly diagnosed patients rapidly to HIV care. ART (antiretroviral therapy) is recommended regardless of CD4 count, with greatest long-term benefit when counts remain above **500 cells/μL** (p1720).
 - Viral suppression reduces transmission, but does not generally eradicate HIV. Multimorbidity, polypharmacy and functional decline remain concerns even with controlled infection (p1719).
 - Protease inhibitors can raise concentrations of concomitant drugs, such as atorvastatin, by **more than 800%**; polypharmacy becomes the norm in people with HIV, often at least a decade earlier (p1722).
-- People with HIV carry almost a **fivefold** risk of cognitive impairment independent of age; for HIV-associated neurocognitive disorder the **MoCA** screens more sensitively than the MMSE, though formal neuropsychiatric testing is generally recommended (p1722).
+- People with HIV carry almost a **fivefold** risk of cognitive impairment independent of age; for HIV-associated neurocognitive disorder the **Montreal Cognitive Assessment (MoCA)** screens more sensitively than the MMSE, though formal neuropsychiatric testing is generally recommended (p1722).
 
 **Zoster: diagnosis**
 - Reactivation of latent varicella-zoster virus causes unilateral dermatomal pain and rash; postherpetic neuralgia is pain at least **90 days** after rash onset (p1725). Zoster risk increases with age and immunocompromise, including HIV, hematologic malignancy, transplant, **systemic lupus erythematosus** and immunosuppressive drugs; the chapter also lists female sex, White race, psychological stress and physical trauma (pp1725–1726). *Asked June 2026.*
 - Pain, burning or hyperesthesia can precede rash by days and mimic visceral or neurologic disease. Zoster sine herpete can cause dermatomal neuralgia without rash (p1726).
 - Typical dermatomal vesicles with pain support the clinical diagnosis; recurrent localized lesions also raise herpes simplex in the differential (p1727).
-- When laboratory confirmation is needed (to separate zoster from herpes simplex, for suspected organ involvement or an atypical presentation), **PCR is the preferred test** and vesicle fluid is the best specimen (p1727).
+- When laboratory confirmation is needed (to separate zoster from herpes simplex, for suspected organ involvement or an atypical presentation), **polymerase chain reaction (PCR) is the preferred test** and vesicle fluid is the best specimen (p1727).
 
 **Antiviral treatment**
 - Acyclovir **800 mg five times daily for 7 days**, famciclovir **500 mg every 8 hours for 7 days**, or valacyclovir **1 g three times daily for 7 days** reduced pain in trials treating within **72 hours** (p1727).

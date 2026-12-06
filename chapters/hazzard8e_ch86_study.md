@@ -11,7 +11,7 @@ Study summary of Chapter 86; the book and the full chapter are the reference.
 - Initial doses of drugs heavily metabolized by the liver should be **30% to 40% lower** than the average dose for middle-aged adults (p1342).
 - Drug-induced liver injury is more frequent and severe in older adults; review prescription and nonprescription exposure (p1342).
 - Metabolic syndrome raises fatty-liver risk. Alcohol abstinence can improve alcohol-associated disease even after decompensation (p1339–1340).
-- Oral direct-acting antivirals eradicate HCV in **more than 90%** of patients, often with a course as short as 8 weeks (p1341).
+- Oral direct-acting antivirals eradicate hepatitis C virus (HCV) in **more than 90%** of patients, often with a course as short as 8 weeks (p1341).
 
 **Chronic disease & malignancy**
 - Primary biliary cholangitis (PBC) presents with cholestatic liver tests and antimitochondrial antibody, and ursodeoxycholic acid slows progression. Autoimmune hepatitis requires liver biopsy for confirmation, and immunosuppression is often effective (p1342). *Asked May 2024 Basic.*

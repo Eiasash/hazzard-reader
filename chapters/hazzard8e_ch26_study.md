@@ -47,7 +47,7 @@ Study summary of Chapter 26; the book and the full chapter are the reference.
 - A durable health-care power of attorney names an agent; a living will records treatment instructions (p366).
 - A health-care power of attorney may be **immediate** (effective once the agent is named) or **springing** (authority transfers only on a specified future event, such as a declaration of incapacity by examining physicians) (p366).
 - Court **guardianship** should not be started unless and until less formal approaches, such as mediation or ethics committee consultation, have been exhausted (p366).
-- Unlike an advance directive, a **POLST** order is appropriate only when the patient is so seriously ill that the physician would not be surprised if death came within the **next year or two** (p367).
+- Unlike an advance directive, a **Physician Orders for Life-Sustaining Treatment (POLST)** order is appropriate only when the patient is so seriously ill that the physician would not be surprised if death came within the **next year or two** (p367).
 
 **Confidentiality and its exceptions**
 

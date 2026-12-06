@@ -24,7 +24,7 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 - Mentation: prevent, identify and manage delirium, dementia and depression. Dementia is not normal aging (p175).
 - Person-centered dementia care recognizes the individual, accepts the person's reality, supports meaningful engagement and relationships, and reassesses care (p175).
 - The chapter estimates the prevalence of depression at **10%–30%** (p176).
-- Depression screening is recommended **annually** or when symptoms arise; evidence supports the PHQ-2, PHQ-9, GDS or GDS short form (p176).
+- Depression screening is recommended **annually** or when symptoms arise; evidence supports the PHQ-2, PHQ-9, Geriatric Depression Scale (GDS) or GDS short form (p176).
 - Mobility: enable safe daily movement, strength and balance; address chronic-disease effects and use tailored physical-activity support (p176).
 - **Benzodiazepines** correlate with an increased risk of falls in older adults and should be avoided (p176).
 

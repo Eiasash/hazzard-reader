@@ -136,7 +136,7 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 **Cognition and mood**
 
-- USPSTF **2020**: insufficient evidence on the benefits and harms of screening for cognitive impairment; clinicians should still assess cognition when impairment is suspected or at a Medicare Annual Wellness Visit (<a href="?chapter=8#p121">p121</a>).
+- US Preventive Services Task Force (USPSTF) **2020**: insufficient evidence on the benefits and harms of screening for cognitive impairment; clinicians should still assess cognition when impairment is suspected (<a href="?chapter=8#p121">p121</a>).
 
 - The **Confusion Assessment Method** (it has an Intensive Care Unit version) assesses acute change or fluctuating course, inattention, disorganized thinking and altered level of consciousness (<a href="?chapter=8#p123">p123</a>).
 

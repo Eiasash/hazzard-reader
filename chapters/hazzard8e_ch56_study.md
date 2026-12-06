@@ -23,7 +23,7 @@ Study summary of Chapter 56; the book and the full chapter are the reference.
 
 **Genes, prevention and measurement**
 - IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the chapter also asks whether the brain regulates lifespan through neuroendocrine pathways, with evidence from animal models (p845-847).
-- The APOE **E2** allele is linked to longevity and less Alzheimer disease, whereas **E4** is linked to higher Alzheimer risk (p846).
+- The apolipoprotein E (APOE) **E2** allele is linked to longevity and less Alzheimer disease, whereas **E4** is linked to higher Alzheimer risk (p846).
 - Progeroid syndromes are diseases, not proven replicas of normal aging. Epigenetic and glymphatic mechanisms remain active research areas (p846-848).
 - Among the tabulated segmental progeroid syndromes, **Hutchinson–Gilford progeria** is autosomal dominant with mean lifespan about **10–15 years**; Werner syndrome and ataxia-telangiectasia are autosomal recessive, about **45–50 years** (p846).
 - Exercise, cognitive activity, diet, vascular-risk correction and reduced environmental stress may protect brain health; animal dietary-restriction findings are not established human prescriptions (pp848–849). Table 56-4 attributes reduced brain-volume loss and stimulation of neurogenesis to physical exercise (p848).

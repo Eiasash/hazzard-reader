@@ -92,7 +92,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - In MDS, marrow blasts, cytogenetics and the Clinical Frailty Scale inform prognosis, and needing help with basic ADLs was independently associated with shorter survival among older adults treated nonintensively for MDS or AML; **splenic enlargement** is not a prognostic variable (p1484–1485). *Asked June 2026.*
 - The revised IPSS-R scores hemoglobin, platelets and neutrophils separately: an absolute neutrophil count **below 800 per microliter** adds half a point; age over 75, B symptoms and an LDH cutoff are not core scoring variables (p1485). *Asked May 2024.*
 - In older adults AML more often arises from underlying MDS (**secondary AML**), which responds less well to standard therapy; unfavorable cytogenetics and MDR1 expression are also more common than in younger patients (p1488). *Asked June 2025.*
-- CML is confirmed by the **Philadelphia chromosome t(9;22)** or its BCR/ABL products; peripheral blood PCR or FISH can make the diagnosis (p1489). *Asked June 2023 Basic.*
+- CML is confirmed by the **Philadelphia chromosome t(9;22)** or its BCR/ABL products; peripheral blood polymerase chain reaction (PCR) or FISH can make the diagnosis (p1489). *Asked June 2023 Basic.*
 - **Imatinib** is an oral targeted **tyrosine kinase inhibitor** designed specifically for the treatment of CML (<a href="?chapter=95#p1490">p1490</a>), the leukemia associated with the **BCR/ABL** gene fusion (<a href="?chapter=95#p1489">p1489</a>). *Asked June 2023 Basic.*
 <a id="p1490"></a>
 - In chronic lymphocytic leukemia (CLL), peripheral-blood flow cytometry establishes the characteristic clonal B-cell population, and bone marrow studies are usually unnecessary for diagnosis. (p1490)
