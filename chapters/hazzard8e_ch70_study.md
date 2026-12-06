@@ -37,7 +37,7 @@ Home visits can reveal whether medicines, equipment and caregiver help are actua
 
 **Hospice & care-continuity pitfalls**
 - Hospice is a holistic philosophy addressing medical, emotional, spiritual and family needs in life-limiting illness (p1085).
-- The Medicare hospice benefit requires a life expectancy of **6 months or less**; treating palliative care and hospice as equivalent is a common misconception that delays hospice referral (p1085).
+- Treating palliative care and hospice as equivalent is a common misconception that delays hospice referral (p1085).
 - Late referral shows in the numbers: median hospice length of service is **18 days**; over half of patients are enrolled for 30 days or less, and 28% of those die in the first 7 days (p1085).
 - Most older adults' late-life care occurs in the community, while specialist palliative access remains concentrated in hospitals and hospice (p1077, p1079).
 - A hospital consultation alone does not create longitudinal care; transitions need shared goals, follow-up and continued caregiver support (p1078–1079, p1086).

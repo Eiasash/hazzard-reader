@@ -8,7 +8,7 @@ Study summary of Chapter 90; the book and the full chapter are the reference.
 - Established risk factors include older age, African-American race and family history. Most newly detected cancers are asymptomatic (p1409, p1411).
 - Dietary fat may be a risk factor: epidemiologic, case-control and cohort studies have suggested a moderate-to-strong increased risk of prostate cancer, particularly advanced disease, with total dietary fat, saturated fat, α-linolenic fatty acid and cooked red meat (p1409).
 - Consider life expectancy and comorbidities before screening; no drug or food supplement is approved for prostate-cancer prevention in this chapter (p1409–1410).
-- Both randomized, placebo-controlled 5α-reductase-inhibitor prevention trials (PCPT and REDUCE) showed prostate cancer risk reduction, but both also found an apparent increase in high-risk cancers in the intervention groups (p1410).
+- Both randomized, placebo-controlled 5α-reductase-inhibitor prevention trials (PCPT and Reduction by Dutasteride of Prostate Cancer Events (REDUCE)) showed prostate cancer risk reduction, but both also found an apparent increase in high-risk cancers in the intervention groups (p1410).
 - Prostate-specific antigen (PSA) is sensitive but nonspecific: benign enlargement, inflammation and infection also raise it. A value below **4 ng/mL** does not exclude cancer (p1412).
 - Abnormal PSA or digital rectal examination prompts urologic evaluation and biopsy; multiparametric magnetic resonance imaging (MRI) can guide targeted sampling (p1412).
 
@@ -66,7 +66,7 @@ For external-beam radiation the field and dose depend on risk, and treatment com
 
 Brachytherapy places radiation sources within the gland and may suit selected organ-confined disease. In intermediate-risk cases the book describes combining it with external-beam radiation; high-risk patients are generally considered poor candidates for this modality. A patient weighing these local options should compare the recovery from anesthesia and surgery, urinary or bowel effects, the need to travel repeatedly and the likelihood of additional treatment. Observational comparisons across modalities reflect differences in tumor biology and treatment selection. Similar biochemical control in a cohort does not mean that every modality imposes the same burden on the individual (p1414–1415).
 
-Incontinence is the primary side effect noted after prostatectomy, though reported rates vary significantly from surgeon to surgeon; EBRT causes short-term irritative bladder symptoms, and long-term incontinence is rare. Bowel dysfunction is a potential short-term or delayed side effect of radiation therapy. Impotence occurs in as many as **50%** of patients treated with any of the three local approaches, though it tends to occur later with EBRT than with prostatectomy (p1415).
+Incontinence is the primary side effect noted after prostatectomy, though reported rates vary significantly from surgeon to surgeon; External beam radiation therapy (EBRT) causes short-term irritative bladder symptoms, and long-term incontinence is rare. Bowel dysfunction is a potential short-term or delayed side effect of radiation therapy. Impotence occurs in as many as **50%** of patients treated with any of the three local approaches, though it tends to occur later with EBRT than with prostatectomy (p1415).
 
 ### The meaning of a rising PSA depends on the preceding treatment
 

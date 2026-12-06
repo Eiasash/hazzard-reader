@@ -18,13 +18,13 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - Ask patients to describe the situation, options, consequences and their reasons in their own terms (p152).
 - Immediate memory, language, and frontal executive functions support decision making (p153).
 - Cognitive test scores can prompt further assessment, but no single cutoff determines capacity (p153).
-- For cognitive testing, the chapter recommends tools that look at cortical and frontal lobe function, such as the **SLUMS** or the **MoCA** (p153).
+- For cognitive testing, the chapter recommends tools that look at cortical and frontal lobe function, such as the **St Louis University Mental Status (SLUMS)** or the **MoCA** (p153).
 - Consider pain, distress, coercion, trust, culture and the quality of communication; these may change a person's ability to participate (p153–154).
 - Document the specific decision and demonstrated abilities or deficits; in many cases, a thoughtful interview is sufficient without a formal cognitive score (p154).
 
 **Support & surrogate decisions**
 - Medical treatment, finances, self-care, wills and appointing a proxy involve different tasks and requirements (p154–155).
-- If the person has enough insight and a reliable helper is available, a **POA for finances** is sufficient; seek a guardian of finance if the person is reluctant to relinquish control or court monitoring is advisable (p154).
+- If the person has enough insight and a reliable helper is available, a **Power of Attorney (POA) for finances** is sufficient; seek a guardian of finance if the person is reluctant to relinquish control or court monitoring is advisable (p154).
 - The ability to make a **last will** is felt to be retained even after the person has lost the ability to handle finances and make decisions (p154).
 - Not every incapacitated person requires guardianship; existing powers of attorney and supportive family arrangements may suffice (p153).
 - When a court does act, the conservator it appoints is a family member in **75%–85%** of cases (p153).

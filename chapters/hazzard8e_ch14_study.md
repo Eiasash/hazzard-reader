@@ -16,14 +16,14 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 - HELP lowered the incidence of delirium by **40%** in a prospective matched comparison; delirium days and episodes also fell, but severity and recurrence did not (p198-199).
 - NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
 - Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
-- Hospital STRIDE begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
+- Hospital Strategies to Reduce Injuries and Develop Confidence in Elders (STRIDE) begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
 - AGS (American Geriatrics Society) CoCare: Ortho co-manages hip fractures; GSV (Geriatric Surgery Verification) sets geriatric surgical standards; POSH (Perioperative Optimization of Senior Health) coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**
 - GRACE (Geriatric Resources for Assessment and Care of Elders) combines primary care with nurse practitioner and social worker support for low-income older adults (p200–201).
 - The original GRACE model enrolled patients aged **65 or older** with an established primary care physician, seen in the community-based health centers of a large health system, and with an income below **200%** of the federal poverty level (p200).
 - PACE (Program of All-Inclusive Care for the Elderly) serves people aged **55 or older** who are state-certified as eligible for nursing home care, can live safely in the community with services, and live in a PACE service area (p201).
-- Each PACE site receives **capitated payments** from Medicare and Medicaid; its services are provided mainly at a day health center (p201).
+- Each PACE site receives **capitated payments**; its services are provided mainly at a day health center (p201).
 - STEADI (Stopping Elderly Accidents, Death and Injuries) screens, assesses modifiable fall risks and intervenes; outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders) is a separate nurse-led fall-injury prevention model (p202).
 - Outpatient STRIDE's cluster-randomized trial did **not** significantly reduce first adjudicated serious fall injuries, although Table 14-4 lists a significantly lower rate (p196, p202).
 - Home-Based Primary Care serves severe disabling chronic illness; Independence at Home targets high-risk, high-cost patients with limited mobility and coordinated longitudinal care (p202-203).
