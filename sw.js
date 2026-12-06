@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v446'; // Robustness: plain messages for storage-full, offline and update failures; backups and updates no longer blocked by one bad note or store.
+const CACHE_VERSION = 'v447'; // Robustness: plain messages for storage-full, offline and update failures; backups and updates no longer blocked by one bad note or store.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
