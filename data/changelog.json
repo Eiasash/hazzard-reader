@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v454",
+      "date": "2026-12-06",
+      "changes": [
+        "Phones: the bottom bar is slimmer (46 to 48 px with the text size, plus the phone's safe area); icons, labels and the Practice count stay readable at Small, Medium and Large, and everything that sits above the bar moves with it",
+        "Phones: the Top and Bottom fast-scroll buttons are smaller (36 px) and see-through until touched, so they cover less text"
+      ]
+    },
+    {
       "version": "v453",
       "date": "2026-12-06",
       "changes": [
