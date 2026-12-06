@@ -176,8 +176,11 @@ window.HazzardStats=(()=>{
   async function headline(){
     const data=await files(),m=model(data);if(!m.ready)return null;
     const r=m.measure(officialQuestions(m)),top=rankedWeak(data,m)[0]||null;
-    return {accuracy:{...firstTry(r),answered:r.answered,missed:r.answered-r.clean},
-      weakest:top?{id:top.id,name:top.name,answered:top.answered,...firstTry(top)}:null};
+    // tone: the colour band the Statistics pills use (red below 60%, amber below 80%, else green).
+    const tone=f=>f.enough?(f.percent<BANDS.amber?'red':f.percent<BANDS.green?'amber':'green'):'';
+    const acc=firstTry(r),weak=top?firstTry(top):null;
+    return {accuracy:{...acc,tone:tone(acc),answered:r.answered,missed:r.answered-r.clean},
+      weakest:top?{id:top.id,name:top.name,answered:top.answered,...weak,tone:tone(weak)}:null};
   }
   // 20 official subspecialty questions, unanswered or missed, from the three top-ranked topics.
   async function weakDrillURL(){

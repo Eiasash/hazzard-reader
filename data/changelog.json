@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v440",
+      "date": "2026-12-06",
+      "changes": [
+        "Home > Exam coverage: first-try accuracy and the weakest topic shown as two tiles in the Statistics look (ring, coloured pill), each opening its list",
+        "Quick revision, chapters 76 and 99: eight more facts that were listed twice (HFrEF definition, Table 76-7 clues, BNP thresholds, restrictive filling, ICD indications, refractory diuretics, aspirin dose, rapid-acting insulin) now show once; the full Summary is unchanged"
+      ]
+    },
+    {
       "version": "v439",
       "date": "2026-12-06",
       "changes": [
