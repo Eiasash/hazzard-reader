@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v431'; // Newer guideline versions beside the exam-tested book lines (Current practice, not the book).
+const CACHE_VERSION = 'v432'; // One page-citation style (p894, p897-898) across Summary pages and memory aids.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

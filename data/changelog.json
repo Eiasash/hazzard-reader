@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v432",
+      "date": "2026-12-06",
+      "changes": [
+        "Book page citations now use one style everywhere you study: p894 for a page and p897–898 for a range, in the Summary and Quick revision lists and in the memory aids (before, \"p. 906\", \"pp. 897–898\" and \"printed page 900\" stood side by side). Citations of other sources (the stroke handbook, articles, yearbook, laws) keep their own page style"
+      ]
+    },
+    {
       "version": "v431",
       "date": "2026-12-06",
       "changes": [
