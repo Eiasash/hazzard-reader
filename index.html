@@ -676,6 +676,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <div class="home-meter"><label for="homeStudied">Summaries read</label><span id="homeStudiedCount">…</span><progress id="homeStudied" hidden></progress></div>
     <div class="home-meter"><label for="homeAnswered">Official questions answered · both tracks</label><span id="homeAnsweredCount">…</span><progress id="homeAnswered" hidden></progress></div>
     <p class="meta" id="homeTrackCoverage"></p>
+    <p class="meta home-headline" id="homeHeadline" hidden></p>
     <p class="meta">An updated question counts as unanswered until you redo it. Chapters count when you mark the book text or summary as read.</p>
   </details>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
@@ -715,7 +716,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v438</small>
+  <small id="settingsVersion">Version v439</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -737,21 +738,21 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <a class="practice-due" data-review-link href="?chapter=bank&amp;review=1"><strong>Daily review</strong><span data-practice-due>Loading due questions…</span><span aria-hidden="true">›</span></a>
 <button type="button" class="practice-due" id="practiceFlashDue"><strong>Flashcards</strong><span data-flash-due>Browse</span><span aria-hidden="true">›</span></button>
 <a class="practice-due" href="?tab=chapters&amp;chapterSort=weak"><strong>Weakest chapters</strong><span aria-hidden="true">›</span></a>
-<details class="practice-group" id="practiceExamGroup"><summary>Exam practice</summary>
-  <ul class="rows practice-routes">
-    <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Official sittings</strong><small>Take a complete official exam</small></a></li>
-    <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper</small></button></li>
-  </ul>
-</details>
 <details class="practice-group" id="practiceMoreGroup"><summary>More practice tools</summary>
   <ul class="rows practice-routes" id="practiceMoreList">
+    <li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log</small></button></li>
+    <li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li>
     <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
     <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
     <li><a class="sim-entry" href="?chapter=bank#flags"><strong>Flags</strong></a></li>
     <li><button data-panel="missed"><strong>Missed questions</strong><small id="missedCount">Review previous mistakes</small></button></li>
     <li id="changedQuestions"></li>
-    <li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li>
-    <li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log</small></button></li>
+  </ul>
+</details>
+<details class="practice-group" id="practiceExamGroup"><summary>Exam practice</summary>
+  <ul class="rows practice-routes">
+    <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Official sittings</strong><small>Take a complete official exam</small></a></li>
+    <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper</small></button></li>
   </ul>
 </details>
 </section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
@@ -1470,16 +1471,15 @@ for(const [part,caption] of [['backup','Backup'],['whatsNew','What’s new']]){
   group.addEventListener('toggle',()=>{contents.hidden=!group.open;});
   settingsParts.set(part,group);
 }
-// Persisted inside stage-a-display-v4 only when toggled; unset defaults to false.
+// Fixed reading options (Eias, 06.12): exam links always shown, printed-book marks always hidden. Not in Settings;
+// any value stored earlier in stage-a-display-v4 is kept as it was and no longer read.
 const examLinkLabel=document.createElement('label'),examLinksToggle=document.createElement('input');
 examLinkLabel.className='exam-link-preference';examLinksToggle.type='checkbox';
 function showExamLinks(){document.body.classList.toggle('reading-exam-links',examLinksToggle.checked);HazzardEvidence.syncCaseLabels(document);}
-examLinksToggle.onchange=()=>{showExamLinks();saveDisplay();};
-examLinkLabel.append(examLinksToggle,'Show exam links while reading');settingsPage.insertBefore(examLinkLabel,settingsParts.get('backup'));
+examLinksToggle.checked=true;
 const bookMarkChoice=document.createElement('label'),bookMarkInput=document.createElement('input');
 bookMarkInput.type='checkbox';bookMarkInput.id='showPrintedMarks';bookMarkChoice.className='printed-mark-setting';
-bookMarkChoice.append(bookMarkInput,' Show marks from the printed book');
-bookMarkInput.onchange=()=>{document.documentElement.classList.toggle('hide-printed-marks',!bookMarkInput.checked);saveDisplay();};
+bookMarkInput.checked=false;
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
 offlineGroup.innerHTML='<h2 id="offlineHeading">Offline</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><button type="button" id="downloadOffline" hidden>Download for offline</button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote">Download the offline copy again</button><p id="offlineNotebookNote" class="meta">Your notes and highlights are not affected.</p>';
@@ -1496,7 +1496,7 @@ for(const name of ['diagnostics','whatsNew']){
   });
 }
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
-const displayHeading=document.createElement('h2');displayHeading.textContent='Appearance';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'),examLinkLabel,bookMarkChoice);settingsPage.prepend(appearanceGroup);
+const displayHeading=document.createElement('h2');displayHeading.textContent='Appearance';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'));settingsPage.prepend(appearanceGroup);
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1'),settingsVersion=$('#settingsVersion');
 sectionHeading.append(sectionTitle,settingsVersion);libraryHeader.after(sectionHeading);
@@ -1534,8 +1534,9 @@ function displayPane(name,snap=null){
   $('#panelBack').hidden=!['qbank','mock','missed','session','whatsNew'].includes(name);
   $('#panelBack').removeAttribute('data-panel');$('#panelBack').textContent=name==='whatsNew'?'‹ Settings':currentView==='desk'?'‹ Home':'‹ Practice';
   if(name==='practice'){
-    const expanded=snap?.panelOpenDetails||[];
-    for(const group of pane.querySelectorAll('.practice-group'))group.open=expanded.includes(group.id);
+    // Both groups open unless he closed one during this visit (the page state remembers what he closed).
+    const closed=Array.isArray(snap?.practiceClosed)?snap.practiceClosed:[];
+    for(const group of pane.querySelectorAll('.practice-group'))group.open=!closed.includes(group.id);
     const place=HazzardMCQ.readPracticePlace();
     $('#resumePracticeRow').hidden=!place;
     if(place)$('#resumePracticeLink').href=HazzardMCQ.practiceURL();
@@ -1857,8 +1858,8 @@ function updateDisplay(){
   syncMarkingUI();
   viewport();
 }
-function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(!bookMarkInput.checked?{showPrintedMarks:false}:{}),...(examLinksToggle.checked?{showExamLinks:true}:{})}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
-function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=p?.showPrintedMarks!==false;document.documentElement.classList.toggle('hide-printed-marks',!bookMarkInput.checked);examLinksToggle.checked=p?.showExamLinks===true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}HazzardTheme.select(p?.theme)}catch{}}
+function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...keep('showPrintedMarks'),...keep('showExamLinks')}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
+function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=false;document.documentElement.classList.add('hide-printed-marks');examLinksToggle.checked=true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
 addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
 document.addEventListener('focusin',viewport);document.addEventListener('focusout',()=>setTimeout(viewport,0));
@@ -2112,6 +2113,7 @@ function captureRouteSnapshot(explicitUrl){
     pane:paneName,
     panelExpanded:panel.open&&panel.dataset.expanded==='true',
     panelOpenDetails,
+    practiceClosed:panel.open&&paneName==='practice'?[...panel.querySelectorAll(':scope > [data-pane="practice"] .practice-group:not([open])')].map(d=>d.id):[],
     notebookQuery:$('#notebookSearch')?.value||'',
     notebookRow:history.state?.notebookRow||null,
     library:currentView==='library'&&!paneName?{
@@ -7800,6 +7802,16 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   // the cards return to the memory-aids block, in their own order, when the view closes.
   let moved=[];
   const norm=s=>String(s||'').replace(/\s+/g,' ').trim().toLowerCase();
+  // A fact listed in both Key numbers and the Summary shows once in Quick revision: the other copy is hidden here only
+  // (never in the full Summary, never when he has highlighted it). [list, start of the line as shown].
+  const LIST_REPEATS={"76s":[["points","often overlooked causes of high-output heart failure include chronic anemia, hyp"],["points","current practice (not the book): the esc (european society of cardiology) uses l"],["points","in the hf-action trial of 2,331 patients with ejection fraction 35% or less, exe"],["points","dietary consultation covers avoiding excess fluid intake (more than 2 l per day,"],["points","five-year survival among older adults with established heart failure is less tha"],["points","wild-type transthyretin (attrwt) cardiac amyloidosis was found in 13% of older a"],["points","two ejection fraction numbers for hfref: the chapter first gives the general lit"],["kn","a bnp above 500 pg/ml in the appropriate clinical context strongly suggests acti"],["kn","hfref is generally defined as an ejection fraction below 40% to 50%, with a chap"]],"99s":[["points","about 20% of people meeting diabetes criteria are undiagnosed (pp1561–1562)."],["points","about 27% of us adults aged 65 and older have diabetes, and nearly 50% (47% in f"],["points","in the diabetes prevention program, intensive lifestyle intervention reduced pro"],["points","metformin slowed progression to diabetes in younger adults but had somewhat less"],["points","current practice (not the book): the 2023 american geriatrics society beers crit"],["points","normal aging causes only a slight rise in fasting plasma glucose but a more dram"],["points","hypoglycemia risk factors include insulin or sulfonylurea use, autonomic impairm"],["kn","for sglt-2 inhibitors, table 99-11 lists avoidance below egfr 25–30 ml/min/1.73 "]]};
+  function markListRepeats(){
+    const rows=LIST_REPEATS[cid];if(!rows)return;
+    const lists={kn:copy.querySelector(':scope > #study-key-numbers'),points:copy.querySelector(':scope > details[data-revision-show="points"]')};
+    for(const [where,start] of rows){
+      for(const li of lists[where]?.querySelectorAll('li')||[])if(!li.closest('section.memory-aid')&&norm(li.textContent).replace(/^current practice(?=current practice)/,'').startsWith(start))li.dataset.revisionRepeat='1';
+    }
+  }
   function merge(){
     if(!on())return;
     const cram=copy.querySelector(':scope > #chapter-cram');
@@ -7818,6 +7830,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
       moved.push({card,parent:card.parentNode,before:card.nextSibling});
       card.dataset.revisionPlaced='1';last.after(card);
     }
+    markListRepeats();
     for(const item of copy.querySelectorAll('li[data-revision-repeat]'))item.classList.toggle('revision-repeat',!item.querySelector('[data-range],[data-marked],mark'));
     cram.classList.toggle('revision-all-placed',!cram.querySelector('section.memory-aid'));
   }

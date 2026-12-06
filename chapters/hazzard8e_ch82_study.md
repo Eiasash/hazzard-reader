@@ -218,7 +218,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 **From Harrison, not Hazzard**
 
-- Hazzard gives no ECG description for hypokalemia; Harrison lists **prominent U waves** and prolonged repolarization, and notes that amiodarone can produce similar changes (Harrison 22e, ch 247, pp1874–1875). *Asked June 2023.*
+- Hazzard gives no ECG description for hypokalemia; Harrison lists **prominent U waves** and prolonged repolarization, and notes that amiodarone can produce similar changes (Harrison 22e, ch 247, pp1874–1875). *Asked June 2023 Basic.*
 
 ## Test yourself
 

@@ -52,13 +52,13 @@ An unintended consequence of limited efficacy, tolerance, and benefit data, olde
 
 ![Figure 92-1](hazzard8e_ch92_figure-92-1_p1436.webp)
 
-*Figure 92-1, printed p. 1436.*
+*FIGURE 92-1. Incidence rates of digestive system cancers by age at diagnosis, 2013 to 2017 (all races, both sexes).*
 
 <a id="p1437"></a>**[p. 1437]**
 
 ![Figure 92-2](hazzard8e_ch92_figure-92-2_p1437.webp)
 
-*Figure 92-2, printed p. 1437.*
+*FIGURE 92-2. Mortality rates of digestive system cancers by age at death, 2014 to 2018 (all races, both sexes).*
 
 for older adults differed by provider practice setting with academic provider citing physician bias and time limitations while community providers acknowledged patient perception and caregiver burden. The authors provide key recommendations for expanding inclusion of older adults in cancer clinical trials. Some of these recommendations are in place in cooperative clinical trial groups, pooled analyses of key studies and secondary analyses of large real-world data sets.
 
@@ -72,13 +72,13 @@ Studies suggest that older adults present at the time of diagnosis with the same
 
 ![Figure 92-3](hazzard8e_ch92_figure-92-3_p1437.webp)
 
-*Figure 92-3, printed p. 1437.*
+*FIGURE 92-3. Digestive system cancer, SEER 5-year relative survival rates by age group, 2010 to 2016 (all races, both sexes).*
 
 <a id="p1438"></a>**[p. 1438]**
 
 ![Figure 92-4](hazzard8e_ch92_figure-92-4_p1438.webp)
 
-*Figure 92-4, printed p. 1438.*
+*FIGURE 92-4. Colon and rectum cancer, SEER incidence rates by age at diagnosis, 2013 to 2017 (both sexes).*
 
 While some investigators have noted that overall survival (OS) is shorter in older adults, this difference is not significant if noncancer deaths are excluded. In fact, comorbid illnesses account for a substantial number of deaths among older adults with CRC. In one study of 29,733 adults 67 years and older with localized CRC in the Surveillance, Epidemiology, and End Results (SEER)/Medicare database, congestive heart failure, chronic obstructive pulmonary disease, and diabetes accounted for 9.4%, 5.3%, and 3.9% of deaths, respectively.
 
@@ -96,7 +96,7 @@ Additionally, it has been reported that cholesterol-lowering statins can signifi
 
 ![Figure 92-5](hazzard8e_ch92_figure-92-5_p1438.webp)
 
-*Figure 92-5, printed p. 1438.*
+*FIGURE 92-5. Colon and rectum cancer, 5-year relative survival rates by stage at diagnosis, 2010 to 2016 (all races, both sexes).*
 
 <a id="p1439"></a>**[p. 1439]**
 
