@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v436'; // Israeli-law practice questions rechecked against the law texts.
+const CACHE_VERSION = 'v437'; // Newer-source practice questions show the book's rule beside them.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
