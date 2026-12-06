@@ -810,7 +810,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Shingles results from reactivation of latent varicella-zoster virus, and a susceptible contact can develop chickenpox after exposure to shingles lesions. At age 67, **offer her recombinant zoster vaccination to reduce her own risk of shingles and postherpetic neuralgia.**\n\n**A. Prior chickenpox makes vaccination unnecessary.** Childhood infection leaves latent virus that can reactivate decades later, so prior varicella does not remove the indication for zoster vaccination.\n**B. Reduce postherpetic neuralgia.** Preventing shingles substantially lowers her risk of persistent nerve pain after the rash heals.\n**C. Prioritize vaccination during immunosuppression.** Her immune status is unspecified. Significant immunosuppression precluded the older live zoster vaccine, whereas recombinant zoster vaccine is safe and recommended for immunocompromised adults.\n**D. Wait until she is older.** Zoster risk increases with age, and she already meets the routine vaccination indication starting at age 50.\n\nReference · Hazzard 8e, pp. 1728–1730. CDC, Shingles Vaccine Recommendations.\n\nKey note: Recombinant zoster vaccine (RZV, Shingrix) is not contraindicated in immunocompromised adults (Hazzard 8e, p. 1730), and current CDC and Israeli guidelines specifically recommend RZV for immunocompromised adults.",
+    "explanation": "Shingles results from reactivation of latent varicella-zoster virus, and a susceptible contact can develop chickenpox after exposure to shingles lesions. At age 67, **offer her recombinant zoster vaccination to reduce her own risk of shingles and postherpetic neuralgia.**\n\n**A. Prior chickenpox makes vaccination unnecessary.** Childhood infection leaves latent virus that can reactivate decades later, so prior varicella does not remove the indication for zoster vaccination.\n**B. Reduce postherpetic neuralgia.** Preventing shingles substantially lowers her risk of persistent nerve pain after the rash heals.\n**C. Prioritize vaccination during immunosuppression.** Her immune status is unspecified. Significant immunosuppression precluded the older live zoster vaccine, whereas recombinant zoster vaccine (Shingrix) is safe and recommended for immunocompromised adults.\n**D. Wait until she is older.** Zoster risk increases with age, and she already meets the routine vaccination indication starting at age 50.\n\nReference · Hazzard 8e, pp. 1728–1730. CDC, Shingles Vaccine Recommendations.\n\nKey note: The older live zoster vaccine was contraindicated with significant immunosuppression. Recombinant zoster vaccine is nonlive and is recommended for eligible immunocompromised adults as well as for adults aged 50 and older.",
     "ref": "Hazzard 7e · p. 1998",
     "images": [],
     "topic": 44,
@@ -848,7 +848,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize vaccination during immunosuppression.** Her immune status is unspecified. Significant immunosuppression precluded the older live zoster vaccine, whereas recombinant zoster vaccine is safe and recommended for immunocompromised adults."
+          "body": ". Prioritize vaccination during immunosuppression.** Her immune status is unspecified. Significant immunosuppression precluded the older live zoster vaccine, whereas recombinant zoster vaccine (Shingrix) is safe and recommended for immunocompromised adults."
         }
       ],
       [
@@ -884,7 +884,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1728–1730. CDC, Shingles Vaccine Recommendations.\n\nKey note: Recombinant zoster vaccine (RZV, Shingrix) is not contraindicated in immunocompromised adults (Hazzard 8e, p. 1730), and current CDC and Israeli guidelines specifically recommend RZV for immunocompromised adults."
+        "text": "\nReference · Hazzard 8e, pp. 1728–1730. CDC, Shingles Vaccine Recommendations.\n\nKey note: The older live zoster vaccine was contraindicated with significant immunosuppression. Recombinant zoster vaccine is nonlive and is recommended for eligible immunocompromised adults as well as for adults aged 50 and older."
       }
     ]
   },
@@ -9522,7 +9522,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Proton pump inhibitors reduce gastric acidity and can alter gut microbiota. Of this woman’s long-term medications, **esomeprazole** has the clearest association with C. difficile infection.\n\n**A. Aspirin.** Chronic aspirin use can injure the gastric mucosa and cause bleeding. That mechanism does not explain infectious diarrhea.\n**B. Esomeprazole.** Observational studies find roughly twice the risk of C. difficile infection in PPI users. This identifies a risk factor without proving what caused her infection.\n**C. Alendronate.** C. difficile has been reported disproportionately with alendronate, but spontaneous reports cannot measure infection incidence among users.\n**D. Probiotics.** Probiotics have been studied for prevention. Their benefit is uncertain, and long-term use is not a recognized risk factor for this infection.\n\nReference · Hazzard 8e, p. 1323. Bisphosphonate safety study, Pharmacotherapy 2016, pp. 1095–1101.",
+    "explanation": "Proton pump inhibitors (PPIs) reduce gastric acidity and can alter gut microbiota. Of this woman’s long-term medications, **esomeprazole** has the clearest association with Clostridioides difficile infection.\n\n**A. Aspirin.** Chronic aspirin use can injure the gastric mucosa and cause bleeding. That mechanism does not explain infectious diarrhea.\n**B. Esomeprazole.** Observational studies find roughly twice the risk of C. difficile infection in PPI users. This identifies a risk factor without proving what caused her infection.\n**C. Alendronate.** C. difficile has been reported disproportionately with alendronate, but spontaneous reports cannot measure infection incidence among users.\n**D. Probiotics.** Probiotics have been studied for prevention. Their benefit is uncertain, and long-term use is not a recognized risk factor for this infection.\n\nReference · Hazzard 8e, p. 1323. Bisphosphonate safety study, Pharmacotherapy 2016, pp. 1095–1101.",
     "ref": "Hazzard 7e · p. 1386",
     "images": [],
     "topic": 8,
@@ -9572,7 +9572,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Proton pump inhibitors reduce gastric acidity and can alter gut microbiota. Of this woman’s long-term medications, **esomeprazole** has the clearest association with C. difficile infection.\n"
+        "text": "Proton pump inhibitors (PPIs) reduce gastric acidity and can alter gut microbiota. Of this woman’s long-term medications, **esomeprazole** has the clearest association with Clostridioides difficile infection.\n"
       },
       {
         "options": [
@@ -11247,7 +11247,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Comfort-focused palliative care prioritizes relieving distressing symptoms while avoiding burdensome interventions that do not change comfort decisions. **Regularly assessing for constipation** is essential because immobility, low intake, and opioids make bowel distress common in serious illness.\n\n**A. IV furosemide is outside palliative care.** Intravenous diuretics can effectively relieve painful edema and dyspnea when comfort is the goal.\n**B. Daily bowel assessment.** Proactively asking about stool frequency, straining, and discomfort allows timely laxative adjustment, especially if opioids are used.\n**C. Morphine as routine first choice.** Active morphine metabolites (morphine-3-glucuronide and morphine-6-glucuronide) accumulate in severe renal dysfunction and cause neurotoxicity.\n**D. Routine daily blood tests.** Laboratory monitoring is avoided in comfort-focused care unless results would alter symptom-directed management.\n\nReference · Hazzard 8e, pp. 1071, 1074–1075.",
+    "explanation": "Comfort-focused palliative care prioritizes relieving distressing symptoms while avoiding burdensome interventions that do not change comfort decisions. **Regularly assessing for constipation** is essential because immobility, low intake, and opioids make bowel distress common in serious illness.\n\n**A. Intravenous furosemide is outside palliative care.** Intravenous diuretics can effectively relieve painful edema and dyspnea when comfort is the goal.\n**B. Daily bowel assessment.** Proactively asking about stool frequency, straining, and discomfort allows timely laxative adjustment, especially if opioids are used.\n**C. Morphine as routine first choice.** Morphine metabolites accumulate in severe renal impairment. Morphine-3-glucuronide can cause neuroexcitation such as myoclonus, while the active morphine-6-glucuronide can prolong opioid effects.\n**D. Routine daily blood tests.** Laboratory monitoring is avoided in comfort-focused care unless results would alter symptom-directed management.\n\nReference · Hazzard 8e, pp. 1071, 1074–1075.",
     "ref": "Hazzard 7e · p. 864-865",
     "images": [],
     "topic": 28,
@@ -11270,7 +11270,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IV furosemide is outside palliative care.** Intravenous diuretics can effectively relieve painful edema and dyspnea when comfort is the goal."
+          "body": ". Intravenous furosemide is outside palliative care.** Intravenous diuretics can effectively relieve painful edema and dyspnea when comfort is the goal."
         }
       ],
       [
@@ -11284,7 +11284,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Morphine as routine first choice.** Active morphine metabolites (morphine-3-glucuronide and morphine-6-glucuronide) accumulate in severe renal dysfunction and cause neurotoxicity."
+          "body": ". Morphine as routine first choice.** Morphine metabolites accumulate in severe renal impairment. Morphine-3-glucuronide can cause neuroexcitation such as myoclonus, while the active morphine-6-glucuronide can prolong opioid effects."
         }
       ],
       [
@@ -11340,7 +11340,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Palliative management of dyspnea combines nonpharmacologic strategies, treatment of reversible contributors, and symptom-directed interventions aligned with patient comfort. **Noninvasive ventilation can help relieve dyspnea** in advanced lung cancer and COPD if the patient tolerates the mask.\n\n**A. Oxygen only below 90%.** While supplemental oxygen benefits hypoxemic patients more than nonhypoxemic patients, clinical assessment of dyspnea and comfort matters alongside saturation.\n**B. Oxycodone specifically.** Systemic opioids can ease refractory dyspnea, but oxycodone is not uniquely preferred over other opioids.\n**C. Relaxation only after drugs fail.** Nonpharmacologic measures such as fans, positioning, breathing techniques, and relaxation should be used first-line alongside medications.\n**D. Noninvasive ventilation.** Clinical studies in advanced cancer and COPD show that noninvasive ventilation can reduce dyspnea and morphine requirements, balanced against mask intolerance or anxiety.\n\nReference · Hazzard 8e, pp. 1074–1075.",
+    "explanation": "End-of-life breathlessness warrants treatment of reversible causes and measures the patient finds comfortable. **A trial of noninvasive ventilation may ease breathlessness in this man with advanced cancer if he can tolerate the mask.**\n\n**A. Oxygen only below 90%.** While supplemental oxygen benefits hypoxemic patients more than nonhypoxemic patients, clinical assessment of dyspnea and comfort matters alongside saturation.\n**B. Oxycodone specifically.** Systemic opioids can ease refractory dyspnea, but oxycodone is not uniquely preferred over other opioids.\n**C. Relaxation only after drugs fail.** Nonpharmacologic measures such as fans, positioning, breathing techniques, and relaxation should be used first-line alongside medications.\n**D. Noninvasive ventilation.** In a study of patients with advanced cancer, it reduced breathlessness and morphine needs more than oxygen alone. Mask discomfort and anxiety led some patients to stop.\n\nReference · Hazzard 8e, pp. 1074–1075.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -11385,13 +11385,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noninvasive ventilation.** Clinical studies in advanced cancer and COPD show that noninvasive ventilation can reduce dyspnea and morphine requirements, balanced against mask intolerance or anxiety."
+          "body": ". Noninvasive ventilation.** In a study of patients with advanced cancer, it reduced breathlessness and morphine needs more than oxygen alone. Mask discomfort and anxiety led some patients to stop."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Palliative management of dyspnea combines nonpharmacologic strategies, treatment of reversible contributors, and symptom-directed interventions aligned with patient comfort. **Noninvasive ventilation can help relieve dyspnea** in advanced lung cancer and COPD if the patient tolerates the mask.\n"
+        "text": "End-of-life breathlessness warrants treatment of reversible causes and measures the patient finds comfortable. **A trial of noninvasive ventilation may ease breathlessness in this man with advanced cancer if he can tolerate the mask.**\n"
       },
       {
         "options": [
@@ -11434,7 +11434,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "In older adults, obesity clearly increases functional disability and several medical comorbidities even though its relationship to all-cause mortality is complex. **At a BMI of 30, increased risk of urinary incontinence is the directly supported complication among the choices.**\n\n**A. Urinary incontinence.** Excess body weight directly causes or exacerbates urinary incontinence in older adults.\n**B. Markedly higher mortality than at BMI 22.** Mortality risk across BMI values in older age is confounded by smoking, visceral fat distribution, and illness-related weight loss, so BMI 30 does not consistently confer markedly higher mortality than BMI 22.\n**C. Osteoporosis.** Obesity is not a direct cause of osteoporosis, though intentional weight loss without exercise can reduce bone mineral density.\n**D. Sarcopenia.** Low muscle mass can coexist with obesity as sarcopenic obesity, but elevated BMI alone does not define or imply sarcopenia.\n\nReference · Hazzard 8e, pp. 412–413, Table 30-4.",
+    "explanation": "In older adults, obesity clearly increases functional disability and several medical comorbidities even though its relationship to all-cause mortality is complex. **At a body mass index (BMI) of 30, excess weight can cause or exacerbate urinary incontinence.**\n\n**A. Urinary incontinence.** Excess body weight directly causes or exacerbates urinary incontinence in older adults.\n**B. Markedly higher mortality than at BMI 22.** Mortality risk across BMI values in older age is confounded by smoking, visceral fat distribution, and illness-related weight loss, so BMI 30 does not consistently confer markedly higher mortality than BMI 22.\n**C. Osteoporosis.** Obesity is not a direct cause of osteoporosis, though intentional weight loss without exercise can reduce bone mineral density.\n**D. Sarcopenia.** Low muscle mass can coexist with obesity as sarcopenic obesity, but elevated BMI alone does not define or imply sarcopenia.\n\nReference · Hazzard 8e, pp. 412–413, Table 30-4.",
     "ref": "Hazzard 7e · p. 493-495",
     "images": [],
     "topic": 9,
@@ -11488,7 +11488,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In older adults, obesity clearly increases functional disability and several medical comorbidities even though its relationship to all-cause mortality is complex. **At a BMI of 30, increased risk of urinary incontinence is the directly supported complication among the choices.**\n"
+        "text": "In older adults, obesity clearly increases functional disability and several medical comorbidities even though its relationship to all-cause mortality is complex. **At a body mass index (BMI) of 30, excess weight can cause or exacerbate urinary incontinence.**\n"
       },
       {
         "options": [
@@ -179225,7 +179225,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Fever with an absolute neutrophil count (ANC) of 800/µL is a medical emergency requiring urgent infection evaluation and prompt review of marrow-suppressing drugs. **Clozapine is by far the most likely cause of this neutropenia** and requires immediate protocol-guided interruption, repeat blood counts, and urgent sepsis assessment.\n\n**A. Venlafaxine.** Hyponatremia and blood pressure elevation are recognized adverse effects, whereas isolated severe neutropenia is uncommon.\n**B. Clozapine.** Clozapine causes agranulocytosis and neutropenia in roughly 1%–2% of patients, requiring regular blood-count monitoring and immediate interruption with hematology and infection management when ANC falls below 1,000/µL.\n**C. Alprazolam.** Benzodiazepines increase sedation, delirium, and falls but do not explain isolated neutropenia.\n**D. Zolpidem.** Nonbenzodiazepine hypnotics pose fall and delirium risks rather than causing marked neutropenia.\n\nReference · Hazzard 8e, pp. 928, 946–947, Table 60-8; FDA Clozaril prescribing information.",
+    "explanation": "Fever with an absolute neutrophil count of 800 per microliter requires urgent assessment for infection and a prompt repeat blood count. **Clozapine is the most likely cause of this moderate neutropenia.** The need to interrupt treatment depends on the measured temperature and the applicable neutrophil-monitoring protocol, including any documented Duffy-null associated neutrophil count.\n\n**A. Venlafaxine.** Hyponatremia and blood pressure elevation are recognized adverse effects, whereas isolated marked neutropenia is uncommon.\n**B. Clozapine.** Clozapine can cause neutropenia and occasionally agranulocytosis. A count of 800/µL warrants urgent review. Management follows the appropriate blood-count protocol, which differs for patients with a documented Duffy-null associated neutrophil count.\n**C. Alprazolam.** Benzodiazepines increase sedation, delirium, and falls but do not explain isolated neutropenia.\n**D. Zolpidem.** Nonbenzodiazepine hypnotics pose fall and delirium risks rather than causing marked neutropenia.\n\nReference · Hazzard 8e, pp. 928, 946–947, Table 60-8; FDA Clozaril prescribing information.",
     "ref": "Hazzard 7e · p. 1532 · Table 104-4",
     "images": [],
     "topic": 8,
@@ -179289,14 +179289,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Venlafaxine.** Hyponatremia and blood pressure elevation are recognized adverse effects, whereas isolated severe neutropenia is uncommon."
+          "body": ". Venlafaxine.** Hyponatremia and blood pressure elevation are recognized adverse effects, whereas isolated marked neutropenia is uncommon."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clozapine.** Clozapine causes agranulocytosis and neutropenia in roughly 1%–2% of patients, requiring regular blood-count monitoring and immediate interruption with hematology and infection management when ANC falls below 1,000/µL."
+          "body": ". Clozapine.** Clozapine can cause neutropenia and occasionally agranulocytosis. A count of 800/µL warrants urgent review. Management follows the appropriate blood-count protocol, which differs for patients with a documented Duffy-null associated neutrophil count."
         }
       ],
       [
@@ -179316,7 +179316,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Fever with an absolute neutrophil count (ANC) of 800/µL is a medical emergency requiring urgent infection evaluation and prompt review of marrow-suppressing drugs. **Clozapine is by far the most likely cause of this neutropenia** and requires immediate protocol-guided interruption, repeat blood counts, and urgent sepsis assessment.\n"
+        "text": "Fever with an absolute neutrophil count of 800 per microliter requires urgent assessment for infection and a prompt repeat blood count. **Clozapine is the most likely cause of this moderate neutropenia.** The need to interrupt treatment depends on the measured temperature and the applicable neutrophil-monitoring protocol, including any documented Duffy-null associated neutrophil count.\n"
       },
       {
         "options": [
@@ -180123,7 +180123,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Proton pump inhibitors suppress gastric acid and treat acid-related disorders. Long-term users, particularly those taking multiple daily doses, have a higher observed risk of **hip fracture**.\n\n**A. Malignant progression of Barrett esophagus.** Observational studies associate PPI use with less progression to high-grade dysplasia or adenocarcinoma. They cannot guarantee protection for an individual patient.\n**B. Increased magnesium absorption.** Long-term treatment can impair intestinal magnesium uptake and cause hypomagnesemia.\n**C. More hip fractures.** Hip, wrist and vertebral fractures have been observed more often with prolonged therapy. This association matters when reviewing fracture risk in an older adult.\n**D. More influenza.** The clearest infectious association with acid suppression concerns enteric infections such as C. difficile. Influenza has no comparable established association.\n\nReference · Hazzard 8e, pp. 1322–1323.",
+    "explanation": "Proton pump inhibitors (PPIs) suppress gastric acid and treat acid-related disorders. Long-term users, particularly those taking multiple daily doses, have a higher observed risk of **hip fracture**.\n\n**A. Malignant progression of Barrett esophagus.** Observational studies associate PPI use with less progression to high-grade dysplasia or adenocarcinoma. They cannot guarantee protection for an individual patient.\n**B. Increased magnesium absorption.** Long-term treatment can impair intestinal magnesium uptake and cause hypomagnesemia.\n**C. More hip fractures.** Hip, wrist and vertebral fractures have been observed more often with prolonged therapy. This association matters when reviewing fracture risk in an older adult.\n**D. More influenza.** The clearest infectious association with acid suppression concerns enteric infections such as Clostridioides difficile infection. Influenza has no comparable established association.\n\nReference · Hazzard 8e, pp. 1322–1323.",
     "ref": "Hazzard 7e · p. 1366-1367",
     "images": [],
     "topic": 8,
@@ -180167,13 +180167,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More influenza.** The clearest infectious association with acid suppression concerns enteric infections such as C. difficile. Influenza has no comparable established association."
+          "body": ". More influenza.** The clearest infectious association with acid suppression concerns enteric infections such as Clostridioides difficile infection. Influenza has no comparable established association."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Proton pump inhibitors suppress gastric acid and treat acid-related disorders. Long-term users, particularly those taking multiple daily doses, have a higher observed risk of **hip fracture**.\n"
+        "text": "Proton pump inhibitors (PPIs) suppress gastric acid and treat acid-related disorders. Long-term users, particularly those taking multiple daily doses, have a higher observed risk of **hip fracture**.\n"
       },
       {
         "options": [
@@ -186013,7 +186013,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "A prescribing cascade occurs when an adverse drug effect is misinterpreted as a new medical condition and another medication is prescribed to treat it. **Starting fesoterodine for urinary incontinence precipitated by donepezil is a classic prescribing cascade**, whereas stopping or substituting the offending drug interrupts the cascade.\n\n**A. Replace haloperidol with quetiapine.** Switching to an antipsychotic with lower extrapyramidal liability addresses the adverse effect directly instead of adding a new drug for a presumed new illness.\n**B. Add allopurinol after gout during etodolac therapy.** Adding a second drug for a new condition resembles a cascade, though the classic anti-gout cascade is triggered by thiazide diuretics rather than NSAIDs.\n**C. Add fesoterodine after donepezil.** Cholinesterase inhibitors can precipitate urge incontinence; adding a bladder antimuscarinic exposes the patient to anticholinergic toxicity and opposes cognitive therapy.\n**D. Stop metoclopramide.** Discontinuing the offending antidopaminergic drug addresses drug-induced parkinsonism without adding antiparkinsonian medication.\n\nReference · Hazzard 8e, pp. 304–306, Table 22-2.\n\nKey note: Hazzard 8e, pp. 305–306, Table 22-2 pairs cholinesterase inhibitors with urinary incontinence and bladder antimuscarinic therapy, whereas the anti-gout prescribing cascade is associated with hydrochlorothiazide (and NSAIDs with antihypertensives) rather than etodolac.",
+    "explanation": "A prescribing cascade occurs when an adverse drug effect is misinterpreted as a new medical condition and another medication is prescribed to treat it. **Starting fesoterodine for urinary incontinence precipitated by donepezil is a classic prescribing cascade**, whereas stopping or substituting the offending drug interrupts the cascade.\n\n**A. Replace haloperidol with quetiapine.** Switching to an antipsychotic with lower extrapyramidal liability addresses the adverse effect directly instead of adding a new drug for a presumed new illness.\n**B. Add allopurinol after gout during etodolac therapy.** Adding a second drug for a new condition resembles a cascade, though the classic anti-gout cascade is triggered by thiazide diuretics rather than nonsteroidal anti-inflammatory drugs (NSAIDs).\n**C. Add fesoterodine after donepezil.** Cholinesterase inhibitors can precipitate urge incontinence; adding a bladder antimuscarinic exposes the patient to anticholinergic toxicity and opposes cognitive therapy.\n**D. Stop metoclopramide.** Discontinuing the offending antidopaminergic drug addresses drug-induced parkinsonism without adding antiparkinsonian medication.\n\nReference · Hazzard 8e, pp. 304–306, Table 22-2.\n\nKey note: Hazzard 8e, pp. 305–306, Table 22-2 pairs cholinesterase inhibitors with urinary incontinence and bladder antimuscarinic therapy, whereas the anti-gout prescribing cascade is associated with hydrochlorothiazide (and NSAIDs with antihypertensives) rather than etodolac.",
     "ref": "Hazzard 7e · p. 352",
     "images": [],
     "topic": 8,
@@ -186042,7 +186042,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add allopurinol after gout during etodolac therapy.** Adding a second drug for a new condition resembles a cascade, though the classic anti-gout cascade is triggered by thiazide diuretics rather than NSAIDs."
+          "body": ". Add allopurinol after gout during etodolac therapy.** Adding a second drug for a new condition resembles a cascade, though the classic anti-gout cascade is triggered by thiazide diuretics rather than nonsteroidal anti-inflammatory drugs (NSAIDs)."
         }
       ],
       [
@@ -191043,7 +191043,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Drugs may alter appetite directly or reduce food intake through sedation, nausea or changes in taste. **Levetiracetam is an antiseizure medicine with loss of appetite among its recognized adverse effects.**\n\n**A. Levetiracetam** — Anorexia is a recognized adverse reaction. Review the time course and seizure treatment before changing the prescription.\n**B. Olanzapine** — Increased appetite and weight gain are characteristic metabolic effects of this antipsychotic.\n**C. Empagliflozin** — Glucose lost in urine can lower weight without primary appetite suppression. Weight change and appetite are different findings.\n**D. Oxazepam** — Sedation can interfere with eating, but this is a different mechanism from the characteristic appetite adverse effect asked about.\n\nReference · Hazzard 8e, p. 410, Table 30-2. European Medicines Agency, Keppra product information, section 4.8.",
+    "explanation": "Drugs may alter appetite directly or reduce food intake through sedation, nausea or changes in taste. **Levetiracetam is an antiseizure medicine with loss of appetite among its recognized adverse effects.**\n\n**A. Levetiracetam** — Anorexia is a recognized adverse reaction. Review the time course and seizure treatment before changing the prescription.\n**B. Olanzapine** — Increased appetite and weight gain are characteristic metabolic effects of this antipsychotic.\n**C. Empagliflozin** — Glucose lost in urine can lower weight without primary appetite suppression. Weight change and appetite are different findings.\n**D. Oxazepam** — Sedation can interfere with eating, but this is a different mechanism from a direct loss of appetite.\n\nReference · Hazzard 8e, p. 410, Table 30-2. European Medicines Agency, Keppra product information, section 4.8.",
     "ref": "Hazzard 7e · p. 492 · Table 34-1",
     "images": [],
     "topic": 8,
@@ -191082,7 +191082,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oxazepam** — Sedation can interfere with eating, but this is a different mechanism from the characteristic appetite adverse effect asked about."
+          "body": ". Oxazepam** — Sedation can interfere with eating, but this is a different mechanism from a direct loss of appetite."
         }
       ]
     ],
@@ -201859,7 +201859,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A prescribing cascade links two drugs through a particular adverse effect of the first. This resident has ankle edema and parkinsonism, and his medication list also suggests a possible bladder-treatment cascade.\n\n**Dopicar and Fusid are the exception: levodopa/carbidopa answers risperidone-induced parkinsonism and furosemide answers amlodipine-related edema, so they sit at the treatment ends of two different cascades.**\n\n**A. Risperidone and Dopicar.** Risperidone can cause rigidity and bradykinesia. Adding levodopa/carbidopa for those signs can treat a drug effect as new Parkinson disease.\n**B. Donepezil and Toviaz.** Donepezil can cause urgency or incontinence, prompting fesoterodine, a bladder antimuscarinic.\n**C. Amlodipine and Fusid.** Amlodipine can cause ankle edema even without heart failure. Treating that edema with furosemide is a typical cascade.\n**D. Dopicar and Fusid.** Neither drug causes the symptom the other treats; each is the added drug of a separate cascade.\n\nReference · Hazzard 8e, pp. 304–306, Table 22-2.",
+    "explanation": "A prescribing cascade links two drugs through a particular adverse effect of the first. This resident has ankle edema and parkinsonism, and his medication list also suggests a possible bladder-treatment cascade.\n\n**Dopicar (carbidopa–levodopa) and Fusid (furosemide) do not form a prescribing cascade here. They may instead have been added for two separate drug effects: risperidone-related parkinsonism and amlodipine-related ankle edema.**\n\n**A. Risperidone and Dopicar.** Risperidone can cause rigidity and bradykinesia. Adding levodopa/carbidopa for those signs can treat a drug effect as new Parkinson disease.\n**B. Donepezil and Toviaz.** Donepezil can cause urgency or incontinence, prompting fesoterodine, a bladder antimuscarinic.\n**C. Amlodipine and Fusid.** Amlodipine can cause ankle edema even without heart failure. Treating that edema with furosemide is a typical cascade.\n**D. Dopicar and Fusid.** Neither drug causes the symptom the other treats; each is the added drug of a separate cascade.\n\nReference · Hazzard 8e, pp. 304–306, Table 22-2.",
     "ref": "Hazzard 8e · p. 305 · Table 22-2",
     "images": [],
     "topic": 8,
@@ -201904,7 +201904,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A prescribing cascade links two drugs through a particular adverse effect of the first. This resident has ankle edema and parkinsonism, and his medication list also suggests a possible bladder-treatment cascade.\n\n**Dopicar and Fusid are the exception: levodopa/carbidopa answers risperidone-induced parkinsonism and furosemide answers amlodipine-related edema, so they sit at the treatment ends of two different cascades.**\n"
+        "text": "A prescribing cascade links two drugs through a particular adverse effect of the first. This resident has ankle edema and parkinsonism, and his medication list also suggests a possible bladder-treatment cascade.\n\n**Dopicar (carbidopa–levodopa) and Fusid (furosemide) do not form a prescribing cascade here. They may instead have been added for two separate drug effects: risperidone-related parkinsonism and amlodipine-related ankle edema.**\n"
       },
       {
         "options": [
@@ -205184,7 +205184,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Anemia with a raised creatinine can reflect kidney disease, because diseased kidneys may not make enough erythropoietin; an acute infection such as pneumonia can add an inflammatory pattern of low serum iron and transferrin with high ferritin.\n\n**Of the options, renal anemia treated with an erythropoiesis-stimulating agent (ESA) fits best, because the creatinine is raised (1.9 mg/dL) with a normocytic anemia and ESAs, analogs of erythropoietin, are widely used for end-stage renal disease–related anemia.** Confirm that the kidney disease is chronic and address the infection and other reversible causes before starting an ESA.\n\n**A. Iron deficiency anemia and intravenous iron.** Ferritin of 648 ng/mL with low iron and low transferrin during pneumonia reflects inflammation rather than depleted iron stores; intravenous iron is for iron deficiency when oral iron fails or is not tolerated.\n**B. Prosthetic-valve hemolysis and haptoglobin.** The aortic stenosis is native with no prosthetic valve mentioned, and lactate dehydrogenase is normal; haptoglobin belongs to the second-line work-up for rarer causes.\n**C. Renal anemia and erythropoietin.** The raised creatinine with normocytic anemia points to a renal contribution; ESAs are established in end-stage renal disease, while data for other causes of anemia are limited.\n**D. Myelodysplastic syndrome and bone marrow biopsy.** Marrow aspiration and biopsy are needed when a hematologic malignancy is suspected, but normal white-cell count, no low platelets and clear renal and inflammatory explanations give little reason to suspect one.\n\nReference · Hazzard 8e, p. 1480; KDIGO 2026 Anemia in Chronic Kidney Disease Guideline.",
+    "explanation": "Anemia with a raised creatinine can reflect kidney disease, because diseased kidneys may not make enough erythropoietin; an acute infection such as pneumonia can add an inflammatory pattern of low serum iron and transferrin with high ferritin.\n\n**Kidney disease may contribute to her normocytic anemia. If anemia persists after the pneumonia resolves and chronic kidney disease is confirmed, an erythropoiesis-stimulating agent (ESA) may be appropriate.** One creatinine measurement of 1.9 mg/dL during an acute illness does not establish chronicity.\n\n**A. Iron deficiency anemia and intravenous iron.** Ferritin of 648 ng/mL with low iron and low transferrin during pneumonia supports inflammation. Ferritin rises during infection, so the result alone cannot exclude concurrent iron deficiency or establish a need for intravenous iron.\n**B. Prosthetic-valve hemolysis and haptoglobin.** No prosthetic valve is described, and lactate dehydrogenase is normal; haptoglobin belongs to the second-line work-up for rarer causes.\n**C. Renal anemia and erythropoietin.** The raised creatinine with normocytic anemia points to a renal contribution; ESAs are established in end-stage renal disease, while data for other causes of anemia are limited.\n**D. Myelodysplastic syndrome and bone marrow biopsy.** Marrow aspiration and biopsy are needed when a hematologic malignancy is suspected, but normal white-cell count, no low platelets and clear renal and inflammatory explanations give little reason to suspect one.\n\nReference · Hazzard 8e, p. 1480; KDIGO 2026 Anemia in Chronic Kidney Disease Guideline.",
     "ref": "Hazzard 8e · p. 1480",
     "images": [],
     "topic": 25,
@@ -205297,14 +205297,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Iron deficiency anemia and intravenous iron.** Ferritin of 648 ng/mL with low iron and low transferrin during pneumonia reflects inflammation rather than depleted iron stores; intravenous iron is for iron deficiency when oral iron fails or is not tolerated."
+          "body": ". Iron deficiency anemia and intravenous iron.** Ferritin of 648 ng/mL with low iron and low transferrin during pneumonia supports inflammation. Ferritin rises during infection, so the result alone cannot exclude concurrent iron deficiency or establish a need for intravenous iron."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prosthetic-valve hemolysis and haptoglobin.** The aortic stenosis is native with no prosthetic valve mentioned, and lactate dehydrogenase is normal; haptoglobin belongs to the second-line work-up for rarer causes."
+          "body": ". Prosthetic-valve hemolysis and haptoglobin.** No prosthetic valve is described, and lactate dehydrogenase is normal; haptoglobin belongs to the second-line work-up for rarer causes."
         }
       ],
       [
@@ -205324,7 +205324,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Anemia with a raised creatinine can reflect kidney disease, because diseased kidneys may not make enough erythropoietin; an acute infection such as pneumonia can add an inflammatory pattern of low serum iron and transferrin with high ferritin.\n\n**Of the options, renal anemia treated with an erythropoiesis-stimulating agent (ESA) fits best, because the creatinine is raised (1.9 mg/dL) with a normocytic anemia and ESAs, analogs of erythropoietin, are widely used for end-stage renal disease–related anemia.** Confirm that the kidney disease is chronic and address the infection and other reversible causes before starting an ESA.\n"
+        "text": "Anemia with a raised creatinine can reflect kidney disease, because diseased kidneys may not make enough erythropoietin; an acute infection such as pneumonia can add an inflammatory pattern of low serum iron and transferrin with high ferritin.\n\n**Kidney disease may contribute to her normocytic anemia. If anemia persists after the pneumonia resolves and chronic kidney disease is confirmed, an erythropoiesis-stimulating agent (ESA) may be appropriate.** One creatinine measurement of 1.9 mg/dL during an acute illness does not establish chronicity.\n"
       },
       {
         "options": [
@@ -207764,7 +207764,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Long-standing inflammatory bowel disease of the colon raises the risk of colorectal cancer, and the risk climbs with disease duration, so these patients need scheduled surveillance colonoscopy.\n\n**In long-standing colonic disease, surveillance is colonoscopy with random biopsies of the entire colon every 1 to 3 years, starting 8 to 10 years after disease onset; after 15 years of ulcerative colitis this man is within that schedule.**\n\n**A. Every five years for lower risk.** Colon cancer rates are generally higher in ulcerative colitis than in Crohn disease, and the interval is 1 to 3 years, not 5.\n**B. Every one to three years.** This matches the recommended interval, since surveillance starts 8 to 10 years after onset.\n**C. Stop at 75.** There are no specific age recommendations for stopping surveillance; stopping is generally recommended when life expectancy falls below 10 years, not at a set age.\n**D. Every six months.** Cumulative colorectal cancer risk in ulcerative colitis rises from 2% after 10 years to 18% after 30 years, far below 50%, and the interval is 1 to 3 years.\n\nReference · Hazzard 8e, p. 1309.",
+    "explanation": "Long-standing inflammatory bowel disease of the colon raises the risk of colorectal cancer, and the risk climbs with disease duration, so these patients need scheduled surveillance colonoscopy.\n\n**In long-standing colonic disease, surveillance is colonoscopy with random biopsies of the entire colon every 1 to 3 years, starting 8 to 10 years after disease onset; after 15 years of ulcerative colitis this man is within that schedule.**\n\n**A. Every five years for lower risk.** Cancer risk reflects the extent and duration of colonic inflammation. Although rates are generally higher in ulcerative colitis than in Crohn disease overall, Crohn colitis may carry comparable risk. Neither point justifies routinely extending this man's interval to five years.\n**B. Every one to three years.** This matches the recommended interval, since surveillance starts 8 to 10 years after onset.\n**C. Stop at 75.** There are no specific age recommendations for stopping surveillance; stopping is generally recommended when life expectancy falls below 10 years, not at a set age.\n**D. Every six months.** Cumulative colorectal cancer risk in ulcerative colitis rises from 2% after 10 years to 18% after 30 years, far below 50%, and the interval is 1 to 3 years.\n\nReference · Hazzard 8e, p. 1309.",
     "ref": "Hazzard 8e · p. 1309",
     "images": [],
     "topic": 26,
@@ -207782,7 +207782,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Every five years for lower risk.** Colon cancer rates are generally higher in ulcerative colitis than in Crohn disease, and the interval is 1 to 3 years, not 5."
+          "body": ". Every five years for lower risk.** Cancer risk reflects the extent and duration of colonic inflammation. Although rates are generally higher in ulcerative colitis than in Crohn disease overall, Crohn colitis may carry comparable risk. Neither point justifies routinely extending this man's interval to five years."
         }
       ],
       [
@@ -208924,7 +208924,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Dyspnea is a subjective symptom best measured by the patient's own report, and it does not always correlate with hypoxia, hypercarbia or a fast breathing rate.\n\n**In a study of nasal cannula–delivered air versus oxygen, no difference in dyspnea relief was found when patients were not hypoxic.** In two studies of hypoxic cancer patients, oxygen gave more benefit.\n\n**A. Severity tracks saturation directly.** Dyspnea does not always correlate with hypoxia; the most appropriate measure is the patient's self-report.\n**B. Air versus oxygen.** Without hypoxia, nasal air relieved dyspnea as well as nasal oxygen (median age 65).\n**C. Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through weakness; ventilation/perfusion mismatch arises with anemia, pulmonary embolism and heart failure.\n**D. Rare in dementia.** Dyspnea is not limited to heart and lung disease: 24% of hospice patients without known cardiopulmonary disease had it, and older adults living at home with dementia are more likely to have bothersome dyspnea than those in nursing facilities.\n\nReference · Hazzard 8e, pp. 1073–1074, 1082.",
+    "explanation": "Dyspnea is a subjective symptom best measured by the patient's own report, and it does not always correlate with hypoxia, hypercarbia or a fast breathing rate.\n\n**In a study of nasal cannula–delivered air versus oxygen, no difference in dyspnea relief was found when patients were not hypoxic.** In two studies of hypoxic cancer patients, oxygen gave more benefit.\n\n**A. Severity tracks saturation directly.** Dyspnea does not always correlate with hypoxia; the most appropriate measure is the patient's self-report.\n**B. Air versus oxygen.** Without hypoxia, nasal air relieved dyspnea as well as nasal oxygen (median age 65).\n**C. Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through weakness; pulmonary embolism can cause a mismatch between ventilation and perfusion. Anemia instead reduces the oxygen-carrying capacity of blood.\n**D. Rare in dementia.** Dyspnea is not limited to heart and lung disease: 24% of hospice patients without known cardiopulmonary disease had it, and older adults living at home with dementia are more likely to have bothersome dyspnea than those in nursing facilities.\n\nReference · Hazzard 8e, pp. 1073–1074, 1082.",
     "ref": "Hazzard 8e · p. 1073-1074",
     "images": [],
     "topic": 28,
@@ -208964,7 +208964,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through weakness; ventilation/perfusion mismatch arises with anemia, pulmonary embolism and heart failure."
+          "body": ". Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through weakness; pulmonary embolism can cause a mismatch between ventilation and perfusion. Anemia instead reduces the oxygen-carrying capacity of blood."
         }
       ],
       [
@@ -211708,7 +211708,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "A new pearly, pink papule with surface vessels on the lower eyelid is the typical look of nodular basal cell carcinoma, and the eyelid is a high-risk site for keratinocyte carcinoma (basal or squamous cell carcinoma).\n\n**Biopsy is mandatory to confirm the diagnosis of a lesion suspicious for keratinocyte carcinoma, so referral to a plastic surgeon for biopsy is correct.** The result, including the histologic subtype, guides definitive treatment, which for high-risk lesions is usually Mohs micrographic surgery or excision with comprehensive margin control.\n\n**A. Cryotherapy with liquid nitrogen.** Liquid-nitrogen cryotherapy is the gold standard for isolated actinic keratoses, but it destroys the lesion without giving tissue for diagnosis, and a suspected cancer must be biopsied first.\n**B. Plastic surgical biopsy.** Tissue diagnosis confirms the cancer and its histologic subtype, which set the risk level and the choice of definitive treatment.\n**C. Topical corticosteroid ointment.** A steroid ointment does not treat a suspected skin cancer and only delays the diagnosis.\n**D. Follow-up in three months.** Observation without a diagnosis leaves a lesion suspicious for cancer at a high-risk site unassessed; any lesion suspicious for cancer should be biopsied.\n\nReference · Hazzard 8e, pp. 1457, 1460, Figure 93-2 and Table 93-2.",
+    "explanation": "A new pearly, pink papule with surface vessels on the lower eyelid is the typical look of nodular basal cell carcinoma, and the eyelid is a high-risk site for keratinocyte carcinoma (basal or squamous cell carcinoma).\n\n**Biopsy is mandatory to confirm the diagnosis of a lesion suspicious for keratinocyte carcinoma, so refer for tissue diagnosis at this high-risk site.** The result, including the histologic subtype, guides definitive treatment, which for high-risk lesions is usually Mohs micrographic surgery or excision with comprehensive margin control.\n\n**A. Cryotherapy with liquid nitrogen.** Liquid-nitrogen cryotherapy is the gold standard for isolated actinic keratoses, but it destroys the lesion without giving tissue for diagnosis, and a suspected cancer must be biopsied first.\n**B. Plastic surgical biopsy.** Tissue diagnosis confirms the cancer and its histologic subtype, which set the risk level and the choice of definitive treatment.\n**C. Topical corticosteroid ointment.** A steroid ointment does not treat a suspected skin cancer and only delays the diagnosis.\n**D. Follow-up in three months.** Observation without a diagnosis leaves a lesion suspicious for cancer at a high-risk site unassessed; any lesion suspicious for cancer should be biopsied.\n\nReference · Hazzard 8e, pp. 1457, 1460, Figure 93-2 and Table 93-2.",
     "ref": "Hazzard 8e · p. 1455-1463",
     "images": [
       "data/mcq/images/cc57088faf070b671e7e.png"
@@ -211755,7 +211755,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A new pearly, pink papule with surface vessels on the lower eyelid is the typical look of nodular basal cell carcinoma, and the eyelid is a high-risk site for keratinocyte carcinoma (basal or squamous cell carcinoma).\n\n**Biopsy is mandatory to confirm the diagnosis of a lesion suspicious for keratinocyte carcinoma, so referral to a plastic surgeon for biopsy is correct.** The result, including the histologic subtype, guides definitive treatment, which for high-risk lesions is usually Mohs micrographic surgery or excision with comprehensive margin control.\n"
+        "text": "A new pearly, pink papule with surface vessels on the lower eyelid is the typical look of nodular basal cell carcinoma, and the eyelid is a high-risk site for keratinocyte carcinoma (basal or squamous cell carcinoma).\n\n**Biopsy is mandatory to confirm the diagnosis of a lesion suspicious for keratinocyte carcinoma, so refer for tissue diagnosis at this high-risk site.** The result, including the histologic subtype, guides definitive treatment, which for high-risk lesions is usually Mohs micrographic surgery or excision with comprehensive margin control.\n"
       },
       {
         "options": [
@@ -217884,7 +217884,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "כשירות לקבלת החלטה רפואית נבחנת ביחס להחלטה מסוימת בזמן נתון, ואינה נקבעת לפי ציון קוגניטיבי כללי בלבד.\n\n**ארבעת המרכיבים ההכרחיים לכשירות הם הבנה, הערכה, הנמקה והבעת בחירה (Understanding, Appreciation, Reasoning, Expression).** על המטופל להבין את המידע הרלוונטי, להעריך את משמעותו למצבו האישי, לשקול חלופות באופן הגיוני ולבטא בחירה עקבית.\n\n**א. Understanding, Appreciation, Reasoning, Expression.** אלו ארבעת אבני היסוד להערכת כשירות: הבנת העובדות, הפנמת משמעותן האישית, שיקול דעת בין חלופות והבעת החלטה.\n**ב. Memory, Language, Understanding, Appreciation.** זיכרון ושפה הם תפקודים קורטיקליים המעורבים בקבלת החלטות, אך אינם ממרכיבי הכשירות, ורשימה זו משמיטה את שיקול הדעת ואת הבעת הבחירה.\n**ג. Executive Functions, Language, Reasoning, Appreciation.** תפקודים ניהוליים ושפה מסייעים לתהליך החשיבה, אך רשימה זו חסרה את הבנת המידע הרפואי ואת הבעת הבחירה.\n**ד. Understanding, Appreciation, Reasoning, Executive Functions.** תפקודים ניהוליים תורמים להנמקה, אך אינם מחליפים את המרכיב הרביעי הנדרש שהוא יכולת המטופל להביע את בחירתו.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, תשכ\"ב-1962, סעיף 2; Hazzard 8e, p. 151.",
+    "explanation": "הערכת היכולת לקבל החלטה רפואית מתייחסת להחלטה מסוימת בזמן מסוים. **בודקים אם המטופל מבין את המידע, מעריך את משמעותו לגביו, מנמק את העדפתו ומסוגל לבטא בחירה.** ציון קוגניטיבי כללי אינו יכול להחליף את הבדיקה הזאת.\n\n**א. Understanding, Appreciation, Reasoning, Expression.** אלו ארבע אבני היסוד להערכת כשירות: הבנת העובדות, הפנמת משמעותן האישית, שיקול דעת בין חלופות והבעת החלטה.\n**ב. Memory, Language, Understanding, Appreciation.** זיכרון ושפה הם תפקודים קורטיקליים המעורבים בקבלת החלטות, אך אינם ממרכיבי הכשירות, ורשימה זו משמיטה את שיקול הדעת ואת הבעת הבחירה.\n**ג. Executive Functions, Language, Reasoning, Appreciation.** תפקודים ניהוליים ושפה מסייעים לתהליך החשיבה, אך רשימה זו חסרה את הבנת המידע הרפואי ואת הבעת הבחירה.\n**ד. Understanding, Appreciation, Reasoning, Executive Functions.** תפקודים ניהוליים תורמים להנמקה, אך אינם מחליפים את המרכיב הרביעי הנדרש שהוא יכולת המטופל להביע את בחירתו.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, תשכ\"ב-1962, סעיף 2; Hazzard 8e, p. 151.",
     "ref": "חוק הכשרות המשפטית והאפוטרופסות; Hazzard 8e · ch. 10 · p. 151",
     "images": [],
     "topic": 29,
@@ -217901,7 +217901,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". Understanding, Appreciation, Reasoning, Expression.** אלו ארבעת אבני היסוד להערכת כשירות: הבנת העובדות, הפנמת משמעותן האישית, שיקול דעת בין חלופות והבעת החלטה."
+          "body": ". Understanding, Appreciation, Reasoning, Expression.** אלו ארבע אבני היסוד להערכת כשירות: הבנת העובדות, הפנמת משמעותן האישית, שיקול דעת בין חלופות והבעת החלטה."
         }
       ],
       [
@@ -217928,7 +217928,7 @@
     ],
     "explanationParts": [
       {
-        "text": "כשירות לקבלת החלטה רפואית נבחנת ביחס להחלטה מסוימת בזמן נתון, ואינה נקבעת לפי ציון קוגניטיבי כללי בלבד.\n\n**ארבעת המרכיבים ההכרחיים לכשירות הם הבנה, הערכה, הנמקה והבעת בחירה (Understanding, Appreciation, Reasoning, Expression).** על המטופל להבין את המידע הרלוונטי, להעריך את משמעותו למצבו האישי, לשקול חלופות באופן הגיוני ולבטא בחירה עקבית.\n"
+        "text": "הערכת היכולת לקבל החלטה רפואית מתייחסת להחלטה מסוימת בזמן מסוים. **בודקים אם המטופל מבין את המידע, מעריך את משמעותו לגביו, מנמק את העדפתו ומסוגל לבטא בחירה.** ציון קוגניטיבי כללי אינו יכול להחליף את הבדיקה הזאת.\n"
       },
       {
         "options": [
@@ -220006,7 +220006,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Comfort-focused treatment of dyspnea in advanced chronic obstructive pulmonary disease (COPD) aims to reduce symptoms, maintain dignity and improve quality of life.\n\n**Continuous positive airway pressure (CPAP) is not among the comfort measures for dyspnea in advanced COPD: the symptom table lists blowing fan or air, corticosteroids and opioids for dyspnea and gives CPAP only for sleep disturbance.** Mask ventilation is also burdensome: in a study of noninvasive ventilation in advanced cancer, more patients stopped it, mainly because of mask intolerance and anxiety.\n\n**A. Opioid.** Opioids may benefit refractory dyspnea in advanced illness; monitor for respiratory depression, delirium and constipation.\n**B. Fan.** A fan, or opening windows and doors to increase air movement, is a low-burden measure that can ease dyspnea.\n**C. CPAP.** Listed for sleep disturbance in COPD, not as a comfort measure for dyspnea.\n**D. Corticosteroid.** Inhaled and, where appropriate, systemic corticosteroids are continued during palliative treatment of advanced COPD.\n\nReference · Hazzard 8e, p. 1074; pp. 1262–1264, Table 81-14.",
+    "explanation": "Comfort-focused treatment of dyspnea in advanced chronic obstructive pulmonary disease (COPD) aims to reduce symptoms, maintain dignity and improve quality of life.\n\n**Continuous positive airway pressure (CPAP) is a poor comfort intervention for this patient with markedly reduced consciousness. A mask may be distressing and the patient may be unable to protect the airway.** Mask ventilation is also burdensome: in a study of noninvasive ventilation in advanced cancer, more patients stopped it, mainly because of mask intolerance and anxiety.\n\n**A. Opioid.** Opioids may benefit refractory dyspnea in advanced illness; monitor for respiratory depression, delirium and constipation.\n**B. Fan.** A fan, or opening windows and doors to increase air movement, is a low-burden measure that can ease dyspnea.\n**C. CPAP.** It may treat coexisting obstructive sleep apnea in a patient who tolerates a mask. That indication differs from comfort care for this obtunded patient.\n**D. Corticosteroid.** Inhaled and, where appropriate, systemic corticosteroids are continued during palliative treatment of advanced COPD.\n\nReference · Hazzard 8e, p. 1074; pp. 1262–1264, Table 81-14.",
     "ref": "Hazzard 8e · p. 1074",
     "images": [],
     "topic": 28,
@@ -220038,7 +220038,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CPAP.** Listed for sleep disturbance in COPD, not as a comfort measure for dyspnea."
+          "body": ". CPAP.** It may treat coexisting obstructive sleep apnea in a patient who tolerates a mask. That indication differs from comfort care for this obtunded patient."
         }
       ],
       [
@@ -220051,7 +220051,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Comfort-focused treatment of dyspnea in advanced chronic obstructive pulmonary disease (COPD) aims to reduce symptoms, maintain dignity and improve quality of life.\n\n**Continuous positive airway pressure (CPAP) is not among the comfort measures for dyspnea in advanced COPD: the symptom table lists blowing fan or air, corticosteroids and opioids for dyspnea and gives CPAP only for sleep disturbance.** Mask ventilation is also burdensome: in a study of noninvasive ventilation in advanced cancer, more patients stopped it, mainly because of mask intolerance and anxiety.\n"
+        "text": "Comfort-focused treatment of dyspnea in advanced chronic obstructive pulmonary disease (COPD) aims to reduce symptoms, maintain dignity and improve quality of life.\n\n**Continuous positive airway pressure (CPAP) is a poor comfort intervention for this patient with markedly reduced consciousness. A mask may be distressing and the patient may be unable to protect the airway.** Mask ventilation is also burdensome: in a study of noninvasive ventilation in advanced cancer, more patients stopped it, mainly because of mask intolerance and anxiety.\n"
       },
       {
         "options": [
@@ -235498,7 +235498,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "With age, glomerular filtration rate (GFR) falls, but muscle mass and creatinine production fall too, so in normal aging serum creatinine should stay relatively constant.\n\n**Because the loss of muscle mass offsets the fall in GFR, serum creatinine should remain stable, so a rise from 0.8 to 1.1 mg/dL must be taken seriously and not dismissed as normal aging.**\n\n**A. Expected aging.** Elevations in serum creatinine should not be dismissed as normal aging; in an older person even a value at the upper limit of the normal range represents a significant decline in kidney function.\n**B. Falling filtration and muscle mass.** Lower muscle mass can mask a fall in filtration by reducing creatinine production. A rise from 0.8 to 1.1 mg/dL calls for repeat assessment and evaluation of reversible causes; it should not be explained away by age.\n**C. Cockcroft–Gault versus the Modification of Diet in Renal Disease equation.** Both are estimates. Frailty and low muscle mass can reduce accuracy, so switching equations cannot establish that the rise is normal.\n**D. Stage 2 CKD.** An estimated GFR of 51 mL/min/1.73 m² falls in the stage 3A chronic kidney disease (CKD) range (45 to 59), not stage 2 (60 to 89), and CKD requires reduced function for 3 or more months.\n\nReference · Hazzard 8e, pp. 1268–1269.",
+    "explanation": "With age, glomerular filtration rate (GFR) falls, but muscle mass and creatinine production fall too, so in normal aging serum creatinine should stay relatively constant.\n\n**Because the loss of muscle mass offsets the fall in GFR, serum creatinine should remain stable, so a rise from 0.8 to 1.1 mg/dL must be taken seriously and not dismissed as normal aging.**\n\n**A. Expected aging.** Elevations in serum creatinine should not be dismissed as normal aging; in an older person even a value at the upper limit of the normal range represents a significant decline in kidney function.\n**B. Falling filtration and muscle mass.** Lower muscle mass can mask a fall in filtration by reducing creatinine production. A rise from 0.8 to 1.1 mg/dL calls for repeat assessment and evaluation of reversible causes; it should not be explained away by age.\n**C. Cockcroft–Gault versus the Modification of Diet in Renal Disease equation.** Both are estimates. Frailty and low muscle mass can reduce accuracy, so switching equations cannot establish that the rise is normal.\n**D. Stage 2 chronic kidney disease.** An estimated filtration rate of 51 mL/min/1.73 m² lies in the G3a range, not G2. A single value does not establish chronicity. Kidney damage can also meet the definition of chronic kidney disease even when filtration is preserved.\n\nReference · Hazzard 8e, pp. 1268–1269.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 24,
@@ -235537,7 +235537,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stage 2 CKD.** An estimated GFR of 51 mL/min/1.73 m² falls in the stage 3A chronic kidney disease (CKD) range (45 to 59), not stage 2 (60 to 89), and CKD requires reduced function for 3 or more months."
+          "body": ". Stage 2 chronic kidney disease.** An estimated filtration rate of 51 mL/min/1.73 m² lies in the G3a range, not G2. A single value does not establish chronicity. Kidney damage can also meet the definition of chronic kidney disease even when filtration is preserved."
         }
       ]
     ],
@@ -241251,7 +241251,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Adverse effects reflect which normal tissues a treatment can injure.\n\n**Cyclophosphamide, an alkylating agent, can cause cystitis, along with myelosuppression and nausea and vomiting.**\n\n**A. Letrozole and kidney failure** — Letrozole is an aromatase inhibitor. Hot flashes, joint pain and loss of bone mineral density are its characteristic toxicities; kidney failure is not.\n**B. Megestrol acetate and weight loss** — Megestrol is a progestin that causes weight gain and gastrointestinal side effects. Weight loss reverses the expected direction.\n**C. Cyclophosphamide and cystitis** — Cystitis is a listed toxicity of this alkylating agent, together with myelosuppression and nausea and vomiting.\n**D. Methotrexate and thrombocytosis** — Methotrexate can cause nephrotoxicity, mucositis and, uncommonly, myelosuppression. Thrombocytosis is not among its toxicities.\n\nReference · Hazzard 8e, p. 1404, Table 89-4, endocrine therapy, alkylating agents and antimetabolites.",
+    "explanation": "Adverse effects reflect which normal tissues a treatment can injure.\n\n**Cyclophosphamide, an alkylating agent, can cause cystitis, along with myelosuppression and nausea and vomiting.**\n\n**A. Letrozole and kidney failure** — Letrozole is an aromatase inhibitor. Hot flashes, joint pain and loss of bone mineral density are its characteristic toxicities; kidney failure is not.\n**B. Megestrol acetate and weight loss** — Megestrol is a progestin that causes weight gain and gastrointestinal side effects. Weight loss reverses the expected direction.\n**C. Cyclophosphamide and cystitis** — Cyclophosphamide can injure the bladder lining and cause cystitis, which may present with hematuria.\n**D. Methotrexate and thrombocytosis** — Methotrexate can cause nephrotoxicity, mucositis and, uncommonly, myelosuppression. Thrombocytosis is not among its toxicities.\n\nReference · Hazzard 8e, p. 1404, Table 89-4, endocrine therapy, alkylating agents and antimetabolites.",
     "ref": "Hazzard 8e · p. 1404 · Table 89-4",
     "images": [],
     "topic": 26,
@@ -241283,7 +241283,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cyclophosphamide and cystitis** — Cystitis is a listed toxicity of this alkylating agent, together with myelosuppression and nausea and vomiting."
+          "body": ". Cyclophosphamide and cystitis** — Cyclophosphamide can injure the bladder lining and cause cystitis, which may present with hematuria."
         }
       ],
       [
