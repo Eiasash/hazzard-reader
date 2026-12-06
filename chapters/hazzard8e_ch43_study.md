@@ -157,10 +157,11 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 **Screening and assessment**
 
 - First community screen: ask about any fall in the past **12 months** and assess balance and mobility, because a previous fall is one of the strongest predictors of another within the following year (<a href="?chapter=43#p637">p637</a>).
+- Best-practice guidelines recommend the **Timed Up and Go (TUG)** test as a simple screen to pick out people who need a balance and gait assessment; Table 43-2 lists it among **validated fall-risk screening tools** (<a href="?chapter=43#book-table-43-2">Table 43-2</a>, <a href="?chapter=43#p637">p637</a>). *Asked June 2023.*
 
-- On the Timed Up and Go test, the person rises from a chair, walks **3 meters**, turns, returns, and sits; a systematic review of **25** studies found limited predictive value in community-dwelling older adults and could not recommend a cut-point for impaired performance (<a href="?chapter=43#p637">p637</a>).
+- On the Timed Up and Go test, the person rises from a chair, walks **3 meters**, turns, returns, and sits; a systematic review of **25** studies found limited predictive value in community-dwelling older adults and could not recommend a cut-point for impaired performance (<a href="?chapter=43#p637">p637</a>). *Asked June 2026.*
 
-- On the Alternate Step Test, taking **more than 10 seconds** to complete **eight** alternating steps onto an **18-cm** step indicates impaired performance (<a href="?chapter=43#book-table-43-2">Table 43-2</a>, <a href="?chapter=43#p637">p637</a>).
+- On the Alternate Step Test, taking **more than 10 seconds** to complete **eight** alternating steps onto an **18-cm** step indicates impaired performance (<a href="?chapter=43#book-table-43-2">Table 43-2</a>, <a href="?chapter=43#p637">p637</a>). *Asked September 2024.*
 
 - Five chair rises taking **more than 12 seconds** indicate impaired performance; this is a different test from the Alternate Step Test (<a href="?chapter=43#p637">p637</a>).
 
@@ -170,13 +171,13 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 
 **Prevention: what works**
 
-- Across **64** randomized controlled trials in community-dwelling older people, well-designed exercise programs produced **23%** fewer falls, with greater effects when programs provided a high balance challenge and **three or more hours per week** of prescribed exercise (<a href="?chapter=43#p638">p638</a>).
+- Across **64** randomized controlled trials in community-dwelling older people, well-designed exercise programs produced **23%** fewer falls, with greater effects when programs provided a high balance challenge and **three or more hours per week** of prescribed exercise (<a href="?chapter=43#p638">p638</a>). *Asked June 2023.*
 
 - Exercise alone did not reduce falls in long-term stroke survivors or older adults recently discharged from hospital; one home-based program **increased** falls by **43%** after discharge (<a href="?chapter=43#p639">p639</a>).
 
-- Intensive home interventions by occupational therapists can reduce fall risk by **21%** overall and by **39%** for high-risk groups (<a href="?chapter=43#p639">p639</a>–<a href="?chapter=43#p640">640</a>).
+- Intensive home interventions by occupational therapists can reduce fall risk by **21%** overall and by **39%** for high-risk groups (<a href="?chapter=43#p639">p639</a>–<a href="?chapter=43#p640">640</a>). *Asked September 2024.*
 
-- Expedited first-eye cataract surgery reduced the fall rate by **34%** (<a href="?chapter=43#p639">p639</a>).
+- Expedited first-eye cataract surgery reduced the fall rate by **34%** (<a href="?chapter=43#p639">p639</a>). *Asked June 2025.*
 
 - Giving habitual multifocal wearers **single-lens distance glasses**, with counseling on ground-level hazards, cut all falls by **40%** in the subgroup regularly active outdoors (<a href="?chapter=43#p639">p639</a>). *Asked June 2025.*
 

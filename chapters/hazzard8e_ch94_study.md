@@ -77,7 +77,7 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 
 **Management & drugs**
 - Oral iron is usually sufficient for iron deficiency. The chapter favors alternate-day dosing because iron-induced hepcidin can inhibit next-day absorption (p1480).
-- Intravenous iron is an alternative for intolerance or inadequate response. Erythropoiesis-stimulating agents have established uses in end-stage renal disease and myelodysplasia with moderate to severe anemia, but limited data in unexplained anemia (p1480).
+- Intravenous iron is an alternative for intolerance or inadequate response. Erythropoiesis-stimulating agents have established uses in end-stage renal disease and myelodysplasia with moderate to severe anemia, but limited data in unexplained anemia (p1480). *Asked May 2024.*
 - Current practice (not the book): in nondialysis CKD, correct iron deficiency and other reversible causes before an ESA; most adults start between **8.5 and 10 g/dL**, and hemoglobin should not be kept at or above **11.5 g/dL** with an ESA (KDIGO 2026).
 - Current practice (not the book): when anemia with a raised creatinine is found during an acute infection such as pneumonia, review prior kidney function, address the infection and other reversible causes, then reassess the need for an ESA; transfusion and ESA treatment serve **different time scales** (KDIGO 2026).
 - For acute symptomatic anemia, the chapter cites transfusion thresholds of **7 g/dL** generally and **8 g/dL** with end-organ ischemia symptoms, individualized for comorbidity and baseline state (p1480).

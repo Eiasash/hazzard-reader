@@ -100,7 +100,7 @@ Exam topics link to the marked chapter and the corresponding questions.
 - CLL carries a risk of **Coombs-positive autoimmune hemolytic anemia**; in new anemia, a reticulocyte count and direct antiglobulin test help separate red-cell destruction from reduced marrow production (p. 1492). *Asked May 2024.*
 - Lymphoma requires tissue for classification; fine-needle aspiration is inadequate for subtype determination. (p. 1494)
 - Burkitt lymphoma pairs with **t(8;14)**, which joins C-MYC to IGH, the immunoglobulin heavy-chain region on chromosome 14; Table 95-9 also lists t(8;22) for Burkitt lymphoma (p. 1494). *Asked June 2023 Basic.*
-- Non-IgM MGUS requires a serum monoclonal protein **below 30 g/L**, bone marrow plasma cells **below 10%**, and no attributable end-organ damage; evaluate calcium, renal function, hemoglobin, and bone lesions. (p. 1503)
+- Non-IgM MGUS requires a serum monoclonal protein **below 30 g/L**, bone marrow plasma cells **below 10%**, and no attributable end-organ damage; evaluate calcium, renal function, hemoglobin, and bone lesions. (p. 1503) *Asked June 2023.*
 - A negative serum electrophoresis, even with a low total serum protein, does not exclude light-chain myeloma: measure **serum free kappa and lambda light chains** and their ratio; serum immunofixation is also more sensitive than routine electrophoresis (p. 1501). *Asked June 2025 Basic.*
 - The normal serum free kappa-to-lambda ratio is **0.26 to 1.65**: higher with a kappa paraprotein, lower with a lambda one; renal impairment may raise both levels, but the ratio stays close to normal (p. 1501). *Asked June 2025 Basic.*
 

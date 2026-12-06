@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v426",
+      "date": "2026-12-06",
+      "changes": [
+        "80 past-exam questions (2023 to 2026) whose point had no Asked line in Quick revision now show it: the sitting was added to the bullet that states the fact behind the keyed answer, in 47 chapters, each checked by a second reader",
+        "5 points that no bullet stated were added to the Quick revision lists of chapters 43, 47, 58, 61 and 81, each checked against the book"
+      ]
+    },
+    {
       "version": "v425",
       "date": "2026-12-06",
       "changes": [

@@ -196,7 +196,7 @@ Transitional-care nursing reduced admission and readmission rates in two observa
 
 - With delirium excluded, about **31%** of ED patients older than 65 still raise concern for cognitive dysfunction, which is associated with longer stays, fall risk, admissions, return visits and readmissions (<a href="?chapter=15#p212">p212</a>).
 
-- AMT4 consists of **4** questions: age, date of birth, place, and current year. In emergency department dementia screening, **any** AMT4 error is considered high risk for dementia, and on the caregiver AD8 a score of **2 or higher** indicates high risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>).
+- AMT4 consists of **4** questions: age, date of birth, place, and current year. In emergency department dementia screening, **any** AMT4 error is considered high risk for dementia, and on the caregiver AD8 a score of **2 or higher** indicates high risk (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>, <a href="?chapter=15#p212">p212</a>). *Asked September 2024.*
 
 - Name and address may be asked to gauge alertness in the 4AT, but neither is scored: **name is not an AMT4 item** (<a href="?chapter=15#p211">p211</a>). *Asked June 2023.*
 

@@ -224,7 +224,7 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 **Functional evaluation and candidacy**
 
-- Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>).
+- Timed rise to standing **five times** tests lower extremity strength for ambulation and stair climbing (<a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#p820">p820</a>). *Asked June 2026.*
 
 - Cognitive impairment does not by itself exclude rehabilitation when the patient can **follow simple commands**; reversible acute conditions such as delirium delay referral until they resolve (<a href="?chapter=55#p821">p821</a>). *Asked June 2022.*
 
@@ -274,7 +274,7 @@ Tested: [June 2025 Q72](?chapter=bank&q=mcq-2bf17228f99344b4887b156b) · [Septem
 
 - After hip fracture, mobilize early to limit deconditioning and bed-rest complications; fracture stability sets the permitted load, and when feasible **weight bearing as tolerated** is easier for older adults than touchdown loading (<a href="?chapter=55#p832">p832</a>). *Asked June 2023.*
 
-- Early after a traditional posterolateral hip replacement, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out (<a href="?chapter=55#p832">p832</a>).
+- Early after a traditional posterolateral hip replacement, patients may need to avoid crossing the legs, flexing the hip **more than 90 degrees**, and rolling the legs in and out (<a href="?chapter=55#p832">p832</a>). *Asked May 2024.*
 
 **Measuring outcome: Barthel and FIM**
 
