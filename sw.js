@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v439'; // Exam tags name the paper; one copy of each fact in Quick revision; Home and Practice updates.
+const CACHE_VERSION = 'v440'; // Home headline as two tiles; one copy of each fact in Quick revision, chapters 76 and 99.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
