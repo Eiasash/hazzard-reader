@@ -2090,7 +2090,7 @@ window.HazzardMCQ = (() => {
         return;
       }
       if(redoMode&&!q){syncCompanionMetadata(null);content.innerHTML='<div class="practice-empty"><h2>No updated questions left to practice</h2><a href="?practice=1">Return to Practice</a></div>';return;}
-      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong or mark Unsure collect here.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
+      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong collect here.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
       if(mockMode&&paper.finished&&!reviewingPaper){syncCompanionMetadata(null);content.innerHTML=score(list);return;}
       pinnedQuestionId=q.id;
       if(!HazzardQuestionData.ready(q)){

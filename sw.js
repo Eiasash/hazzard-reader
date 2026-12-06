@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v451'; // Final pass: readable source lines in Quick revision, full-height switch, clearer Flags and Missed empty states, wrapping options, exam Submit set apart.
+const CACHE_VERSION = 'v452'; // Missed questions empty state matches what the list holds.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
