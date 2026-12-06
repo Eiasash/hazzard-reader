@@ -192,7 +192,7 @@ Reserve chronic indwelling catheters for urinary retention causing overflow inco
 
 - Perform the cough stress test standing with the bladder at about half-capacity (approximately **200 mL**) (<a href="?chapter=47#p705">p705</a>).
 
-- A postvoid residual of less than **100 mL** without straining generally reflects adequate emptying, a value greater than **200 mL** is abnormal, and **100 to 200 mL** is interpreted alongside symptoms (<a href="?chapter=47#p707">p707</a>).
+- A postvoid residual of less than **100 mL** without straining generally reflects adequate emptying, a value greater than **200 mL** is abnormal, and **100 to 200 mL** is interpreted alongside symptoms (<a href="?chapter=47#p707">p707</a>). *Asked June 2025.*
 
 - Causes of high-residual (**"overflow"**) incontinence: bladder outlet obstruction, an acontractile bladder, or a medication effect (<a href="?chapter=47#p704">p704</a>). *Asked 2020.*
 
@@ -209,6 +209,7 @@ Reserve chronic indwelling catheters for urinary retention causing overflow inco
 - When the barrier is reaching the toilet, as after knee surgery, moving the **commode closer** and facilitating transfers can address it immediately (<a href="?chapter=47#p709">p709</a>). *Asked June 2025.*
 
 - **Scheduled toileting**: caregivers take the patient to the toilet at regular intervals, usually every **2 to 3 hours** in the daytime, whether or not the patient asks; the aim is fewer wetting episodes, not complete continence (<a href="?chapter=47#p711">p711</a>). *Asked 2020.*
+- **Habit training**: caregivers toilet the patient on a schedule individually adjusted to his or her own pattern of continent voids and incontinence episodes (<a href="?chapter=47#p711">p711</a>). *Asked June 2023.*
 
 - Prompted voiding is offered every **2 hours** during the day, and **25% to 40%** of nursing home residents respond, as identified by a **3-day** trial (<a href="?chapter=47#p710">pp. 710</a>–<a href="?chapter=47#p711">711</a>).
 

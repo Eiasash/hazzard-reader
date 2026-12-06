@@ -5,12 +5,12 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 ## Summary
 
 **Core concepts**
-- Homeostenosis means diminished ability to maintain homeostasis under challenge; normal function at rest may conceal low physiological reserve (p575–576, p580).
+- Homeostenosis means diminished ability to maintain homeostasis under challenge; normal function at rest may conceal low physiological reserve (p575–576, p580). *Asked June 2026.*
 - Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576, p578).
 
 **Temperature disorders**
 - Hypothermia may occur without extreme cold, shivering or a complaint of feeling cold (p583). With aging, basal temperature is unchanged but shivering intensity declines (p582). Use a low-reading thermometer; investigate infection, hypoglycemia and hypothyroidism (p583–584).
-- Declines in shivering thermogenesis may be particularly catastrophic in older adults, given the importance of shivering in the normal response to cold. Decreased lean body mass with a lower metabolic rate also adds vulnerability, and relatively low fat mass may give frail older adults less insulation against heat loss (p582).
+- Declines in shivering thermogenesis may be particularly catastrophic in older adults, given the importance of shivering in the normal response to cold. Decreased lean body mass with a lower metabolic rate also adds vulnerability, and relatively low fat mass may give frail older adults less insulation against heat loss (p582). *Asked June 2025.*
 - Mild hypothermia at **32–35°C** generally responds to insulation and a warm environment; active external heating may cause vasodilation and hypovolemic shock (p584).
 - Below **32°C**, the book calls for **active core rewarming**. It describes rapid instillation and removal of **40°C potassium-free peritoneal dialysate** as a core rewarming method (p584).
 
@@ -36,7 +36,7 @@ Study summary of Chapter 39; the book and the full chapter are the reference.
 - The direction of the hormonal response depends on the stimulus. Hyperosmolality can evoke a greater vasopressin response, whereas the response to volume depletion can be impaired. A smaller plasma volume, reduced thirst and limited renal concentration make a given water loss more consequential. Reduced free-water excretion can also predispose to hyponatremia when intake is excessive (p581, p586).
 - Renal responsiveness to arginine vasopressin (AVP, the antidiuretic hormone) may be impaired with aging (p586).
 - In a hypotensive patient with infection, poor intake and marked hypernatremia, compromised circulation is the immediate threat. Restore perfusion with isotonic saline before replacing the residual free-water deficit with more hypotonic fluid. Reassess sodium during correction because the appropriate fluid changes as intravascular volume recovers (p588).
-- Bladder filling may produce less warning and the detrusor may generate lower pressure. Outlet obstruction increases the chance of decompensation. In this setting an anticholinergic may precipitate retention even when its intended effect was relief of urgency (p581, p589–590).
+- Bladder filling may produce less warning and the detrusor may generate lower pressure. Outlet obstruction increases the chance of decompensation. In this setting an anticholinergic may precipitate retention even when its intended effect was relief of urgency (p581, p589–590). *Asked June 2025.*
 
 **Drugs & exam traps**
 - Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).

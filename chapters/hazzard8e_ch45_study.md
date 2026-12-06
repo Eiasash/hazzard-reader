@@ -168,7 +168,7 @@ High-risk features warranting hospitalization include persistently abnormal vita
 
 - With a documented orthostatic drop, review the whole regimen: withdrawing, substituting or reducing **culprit drugs** is often the only intervention needed in older adults (<a href="?chapter=45#p675">p675</a>). *Asked May 2024.*
 
-- For orthostatic hypotension, the chapter notes that sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>).
+- For orthostatic hypotension, the chapter notes that sleeping in a **30 to 45 degree** head-up position can be helpful (<a href="?chapter=45#p675">p675</a>). *Asked September 2024.*
 
 - Current practice (not the book): With severe autonomic impairment and supine hypertension, overnight pressure diuresis can worsen morning OH; the steep whole-bed tilt from small studies can be impractical or unsafe; do not prescribe it routinely to a frail patient who gets out of bed at night (American Heart Association scientific statement).
 

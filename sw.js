@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v425'; // Memory aids of the remaining chapters checked against the book and placed under their Quick revision groups.
+const CACHE_VERSION = 'v426'; // Exam points that had no Asked line now carry one: 80 sittings tagged on the bullets that state them, 5 new checked bullets.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

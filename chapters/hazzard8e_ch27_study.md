@@ -209,7 +209,7 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - Current practice (not the book): Most warfarin-treated patients do not need perioperative bridging; consider it for selected patients with high thrombotic risk (AHA/ACC 2024, §7.6).
 
-- Dabigatran, rivaroxaban and apixaban need no perioperative bridging and can be discontinued **1 to 4 days** before surgery, depending on thrombosis risk, surgical bleeding risk and renal function (<a href="?chapter=27#p380">p380</a>).
+- Dabigatran, rivaroxaban and apixaban need no perioperative bridging and can be discontinued **1 to 4 days** before surgery, depending on thrombosis risk, surgical bleeding risk and renal function (<a href="?chapter=27#p380">p380</a>). *Asked September 2024.*
 
 - Clopidogrel: if interruption is appropriate, platelet function generally recovers over **five to seven days** (2024 AHA/ACC perioperative guideline; <a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
 
