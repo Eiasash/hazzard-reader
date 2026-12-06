@@ -68,6 +68,7 @@ paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'j
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
 paths.add('css/reader-accessibility.css')
+paths.update({'fonts/atkinson-hyperlegible-next-latin-400-normal.woff2','fonts/atkinson-hyperlegible-next-latin-400-italic.woff2','fonts/atkinson-hyperlegible-next-latin-700-normal.woff2','fonts/atkinson-hyperlegible-next-latin-700-italic.woff2'})
 paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png','data/highlight-aliases.json'})
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))

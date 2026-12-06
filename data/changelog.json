@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v444",
+      "date": "2026-12-06",
+      "changes": [
+        "Reading font: Book text and Summary body text now use Atkinson Hyperlegible Next, which keeps look-alike characters (1, l, I; 0, O) apart; it is saved with the reader and works offline; Hebrew keeps the phone font",
+        "Desktop: reading lines are kept to about 70 characters",
+        "Home: Daily review leads; the shortcut tiles and Exam coverage are quieter; small print is at least 12 px; clearer footnote",
+        "Quick revision | Full summary: both halves line up and the selected half is clearly selected",
+        "Practice: Practice settings moved to the bottom; Flags has a subtitle; Chapters list rows keep Read, Asked and Mark read together",
+        "One set of corner sizes across the reader; plainer labels (Continue chapter N; Changed questions: none to redo)"
+      ]
+    },
+    {
       "version": "v443",
       "date": "2026-12-06",
       "changes": [
