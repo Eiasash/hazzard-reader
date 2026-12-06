@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v424'; // Quick revision is one list: each memory-aid card sits under the group it belongs to; aid lines checked against the book.
+const CACHE_VERSION = 'v425'; // Memory aids of the remaining chapters checked against the book and placed under their Quick revision groups.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
