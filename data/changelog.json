@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v472",
+      "date": "2026-12-07",
+      "changes": [
+        "Clarified 22 official past-paper explanations, including the reasoning for each alternative."
+      ]
+    },
+    {
       "version": "v471",
       "date": "2026-12-07",
       "changes": [
