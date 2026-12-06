@@ -117,7 +117,7 @@ Study summary of Chapter 57; the book and the full chapter are the reference.
 
 > Current practice (not the book): At the end of 2021, more than half of people with diagnosed HIV in the US were aged 50 or older. [CDC, 2024, surveillance data for 2021](https://stacks.cdc.gov/view/cdc/156948/cdc_156948_DS1.pdf).
 - **Neurosyphilis dementia** classically emerges **5 to 25 years** after initial infection (<a href="?chapter=57#p876">p876</a>).
-- Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia, or progressive cognitive decline. Only limited evidence supports cognitive benefit from penicillin; it is more likely with comorbid HIV and belongs in the differential of dementia of unclear cause (<a href="?chapter=57#p876">p876</a>–<a href="?chapter=57#p877">p877</a>).
+- Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia, or progressive cognitive decline. Only limited evidence supports cognitive benefit from penicillin; neurosyphilis is more likely with comorbid HIV and belongs in the differential of dementia of unclear cause (<a href="?chapter=57#p876">p876</a>–<a href="?chapter=57#p877">p877</a>).
 
 ## Key numbers
 
@@ -245,7 +245,7 @@ Normal pressure hydrocephalus makes up about <strong>6%</strong> of dementia cas
 
 <details data-recall-key="57s:recall-15"><summary>Answer</summary>
 
-More than half were aged 50 or older at the end of 2021 in CDC surveillance. In the chapter's treated cohorts, an estimated <strong>2% to 3%</strong> progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at <strong>50% to 60%</strong> (<a href="?chapter=57#p876">p876</a>).
+More than half were aged 50 or older at the end of 2021 in CDC surveillance (current data, not the book, which cites an older 10% figure). In the chapter's treated cohorts, an estimated <strong>2% to 3%</strong> progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at <strong>50% to 60%</strong> (<a href="?chapter=57#p876">p876</a>).
 
 </details>
 

@@ -60,7 +60,7 @@ Even falls that do not cause physical injury carry serious consequences, because
 
 ## Screening and mobility assessment
 
-Watch the person rise, walk three metres at their usual pace with their usual aid, turn, return and sit. Record the quality of the transfers and gait as well as the time. Distinguish this fall-risk screen from scales for activities of daily living (ADL) assistance, rehabilitation function and frailty. A slow rise and uncertainty about previous falls warrant further assessment. A review of 25 community studies found limited prediction and could not recommend a time cutoff for the TUG (Timed Up and Go) (<a href="?chapter=43#p637">p637</a>, <a href="?chapter=43#book-table-43-2">Table 43-2</a>).
+Watch the person rise, walk three metres at their usual pace with their usual aid, turn, return and sit. Record the quality of the transfers and gait as well as the time. Distinguish this fall-risk screen from scales for activities of daily living (ADL) assistance, rehabilitation function and frailty. Poor balance or gait performance (such as a slow rise) plus one or more falls in the past year warrant further assessment. A review of 25 community studies found limited prediction and could not recommend a time cutoff for the TUG (Timed Up and Go) (<a href="?chapter=43#p637">p637</a>, <a href="?chapter=43#book-table-43-2">Table 43-2</a>).
 
 A simple initial community screen asks about any falls in the past **12 months** and assesses balance and mobility, because previous falls are one of the strongest predictors of falling again in the following year (<a href="?chapter=43#p637">p637</a>).
 

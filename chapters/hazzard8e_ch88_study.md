@@ -127,7 +127,7 @@ Over 60% of newly diagnosed malignant tumors and 70% of all cancer deaths occur 
 
 <details><summary>Answer</summary>
 
-Loss of chromosome-end protection can promote genomic instability. The chapter describes functional decline from age 30 at about 1% per year (p1383). Leukocyte measurements show that shortening is already present in early childhood and proceeds at an age-dependent rate.
+Loss of chromosome-end protection can promote genomic instability. The chapter describes functional decline from age 30 at about 1% per year (p1383). Leukocyte measurements show that shortening is already present in early childhood and proceeds at an age-dependent rate (not from this chapter).
 
 </details>
 
