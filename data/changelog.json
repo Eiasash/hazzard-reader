@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v446",
+      "date": "2026-12-06",
+      "changes": [
+        "A note that cannot be saved no longer blocks the backup or the update: the backup file keeps it, and Settings shows the reason with a Discard note button",
+        "Phone storage full, offline and connection failures now show one plain sentence with what to tap, instead of raw browser text (Settings > Offline no longer shows a script error)",
+        "Each kind of storage problem keeps its own message; a good snapshot no longer hides a real problem, and only a snapshot problem holds back update and restore",
+        "Automatic snapshots keep running when one saved item is unreadable (its last good copy is kept); a slow phone database no longer stops the reader from opening",
+        "Backup export works even when unsaved answers or a note are waiting; question, drug and timed-exam screens explain offline failures in plain words",
+        "The offline download starts only after the first screen has painted and the phone is idle; an update that finishes online says the offline copy is still downloading"
+      ]
+    },
+    {
       "version": "v445",
       "date": "2026-12-06",
       "changes": [

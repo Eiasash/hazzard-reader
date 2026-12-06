@@ -53,7 +53,7 @@ window.HazzardMCQ = (() => {
       const raw=localStorage.getItem(KEY);
       const next=raw===null?null:JSON.stringify(migrateValue(KEY,readStore(false)));
       await HazzardStorage.snapshot();
-      if(HazzardStorage.snapshotsAvailable!==false&&HazzardStorage.status.error&&!/snapshots are unavailable|recovery is unavailable/i.test(HazzardStorage.status.error))throw Error(HazzardStorage.status.error);
+      if(HazzardStorage.snapshotsAvailable!==false&&HazzardStorage.status.snapshotError&&!/snapshots are unavailable|slow to start/i.test(HazzardStorage.status.snapshotError))throw Error(HazzardStorage.status.snapshotError);
       // Another open tab may save while the snapshot transaction is pending.
       if(localStorage.getItem(KEY)!==raw)continue;
       if(next!==raw)HazzardStorage.setItem(KEY,next);
@@ -312,7 +312,7 @@ window.HazzardMCQ = (() => {
     incoming.items[action.id]=[action.entry];
     HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
   }
-  function rollbackAnswer(previousValues){
+  function rollbackAnswer(previousValues,error){
     let restored=true;
     for(const [key,raw] of previousValues){
       try{
@@ -322,6 +322,10 @@ window.HazzardMCQ = (() => {
     }
     // Capture the finished rollback once, even if the next practice-place write also fails.
     HazzardStorage.snapshot();
+    if(error!==undefined)HazzardHealth.error('answer save',error);
+    const full=error===undefined||HazzardHealth.isQuota(error);
+    if(!full)return restored?'Your answer was not saved. '+HazzardHealth.plain(error,'Something went wrong while saving.')+' Select your answer again.'
+      :'The answer could not be fully restored. Check the saved question before retrying.';
     return restored?'Your answer was not saved. Free storage, then select your answer again.'
       :'The answer could not be fully restored. Free storage and check the saved question before retrying.';
   }
@@ -639,9 +643,10 @@ window.HazzardMCQ = (() => {
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   async function json(url) {
     const early=window.HazzardEarlyFetch?.get(url);window.HazzardEarlyFetch?.delete(url);
-    const response = await (early||fetch(url));
-    if (!response.ok) throw new Error('Question file unavailable');
-    return response.json();
+    let response;
+    try { response = await (early||fetch(url)); } catch (error) { throw Object.assign(new Error('Not saved offline yet. Reconnect and try again.', {cause:error}), {network:true}); }
+    if (!response.ok) throw Object.assign(new Error('Question file unavailable. Reconnect and try again.'), {network:true});
+    try { return await response.json(); } catch (error) { throw new Error('A question file could not be read. Reload the reader and try again.', {cause:error}); }
   }
   function loadIndex() {
     return catalogPromise ||= Promise.all([json('data/mcq/index.json'),HazzardEvidence.load()]).then(([index,evidence])=>Object.fromEntries([...new Set([...Object.keys(index),...Object.keys(evidence.study)])].map(ch=>[ch,{...index[ch],...(evidence.study[ch]?{past:evidence.study[ch].past,practice:evidence.study[ch].practice}: {})}]))).catch(error => { catalogPromise = null; throw error; });
@@ -1100,7 +1105,8 @@ window.HazzardMCQ = (() => {
         HazzardPlan.setError(box.dataset.errorLog,{tag:activeTag,rule:input?input.value:''});
       }catch(err){
         markNoteFailure(box.dataset.errorLog,true);
-        const msg=err?.message?.includes('read')?err.message:'Not saved — storage full';
+        if(!HazzardHealth.isQuota(err))HazzardHealth.error('error note save',err);
+        const msg=HazzardHealth.isQuota(err)?'Not saved — storage full':'Not saved — '+HazzardHealth.plain(err,'something went wrong while saving.');
         statuses.forEach((s,i)=>{s.textContent=msg;if(i===0)s.setAttribute('role','alert');});
         return false;
       }
@@ -1578,7 +1584,7 @@ window.HazzardMCQ = (() => {
           paperPending=false;
         }
         storageError='';
-      }catch{storageError='Your answer was not saved. Keep this page open and choose Save again.';if(mockMode)paperPending=true;}
+      }catch(error){HazzardHealth.error('answer save',error);storageError=HazzardHealth.isQuota(error)?'Your answer was not saved: phone storage is full. Free space, keep this page open and choose Save again.':'Your answer was not saved. Keep this page open and choose Save again.';if(mockMode)paperPending=true;}
     }
     function tabView(){
       if(browsing){directoryRemember?.();return {browsing:true,directory:history.state?.hazzardDirectory||null};}
@@ -1597,7 +1603,7 @@ window.HazzardMCQ = (() => {
       const list=visible(),index=v.id?list.findIndex(row=>row.id===currentId(v.id)):-1;
       position=index>=0?index:Math.max(0,Math.min(v.position||0,list.length));
     }
-    const controller={active:false,tabView,restoreTabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();document.dispatchEvent(new CustomEvent('hazzard-question-change'));},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},flushErrorRule:()=>!dirtyErrorInput||flushErrorRule(),sync,save,remember:()=>{flushErrorRule();saveView();},
+    const controller={active:false,tabView,restoreTabView,dispose(){flushErrorRule();this.active=false;lifetime.abort();search.dispose();filtersObserver.disconnect();window.HazzardAnswerHighlights?.attach(null);host.remove();document.dispatchEvent(new CustomEvent('hazzard-question-change'));},search(){flushErrorRule();saveView();if(mockMode)history.replaceState({...history.state,mcqMockView:{building,articleSelected}},'');search.open();},get hasUnsaved(){return pending.size>0||paperPending},unsavedData(){const out={};if(pending.size)out.answers=Object.fromEntries([...pending].map(([id,a])=>[id,{...a}]));if(paperPending&&paper)out.paper=JSON.parse(JSON.stringify({settings,paper}));return Object.keys(out).length?out:null;},flushErrorRule:()=>!dirtyErrorInput||flushErrorRule(),sync,save,remember:()=>{flushErrorRule();saveView();},
       show(source){const norm=normalizeSource(source||'');if(['past','practice','all','law','articles','drill'].includes(norm)){filter=norm;position=0;history.replaceState({...history.state,mcqView:null},'');}if(!bankMode&&!mockMode)history.replaceState({...history.state,hazzardStudyMode:"questions"},'');controller.active=true;host.hidden=false;readerScroll.style.visibility='hidden';readerScroll.inert=true;onShow();if(!loaded)return load();else{const place=savedView?readPracticePlace():null;if(place?.screen==='saved')restoringView=true;rebuildAnswered();render();if(restoringView&&place)restoreScroll(place);}},
       notes(){if(bankMode||mockMode)return;flushErrorRule();history.replaceState({...history.state,hazzardStudyMode:"notes"},'');saveView();lastAnswer=null;controller.active=false;displayedQuestionId=null;host.hidden=true;window.HazzardAnswerHighlights?.attach(null);readerScroll.style.visibility='';readerScroll.inert=false;onNotes();document.dispatchEvent(new CustomEvent('hazzard-question-change'));}
     };
@@ -2056,7 +2062,7 @@ window.HazzardMCQ = (() => {
           if(turn!==bodyTurn||lifetime.signal.aborted)return;
           items=catalog;bankStemsLoaded=true;render(true);
         }).catch(error=>{
-          if(turn===bodyTurn)content.innerHTML='<p role="alert">'+escape(error.message)+'</p><button data-mcq="retry-body">Try again</button>';
+          if(turn===bodyTurn)content.innerHTML='<p role="alert">'+escape(HazzardHealth.plain(error,'This question could not be opened. Reload the reader and try again.'))+'</p><button data-mcq="retry-body">Try again</button>';
         });
         return;
       }
@@ -2094,7 +2100,7 @@ window.HazzardMCQ = (() => {
         content.innerHTML='<p role="status">Loading question...</p>';
         HazzardQuestionData.hydrate([q]).then(()=>{if(turn===bodyTurn){render(true);if(restoringView)restoreScroll(resumePlace||viewState());}}).catch(error=>{
           if(turn!==bodyTurn)return;
-          content.innerHTML='<p role="alert">'+escape(error.message)+'</p><button data-mcq="retry-body">Try again</button>';
+          content.innerHTML='<p role="alert">'+escape(HazzardHealth.plain(error,'This question could not be opened. Reload the reader and try again.'))+'</p><button data-mcq="retry-body">Try again</button>';
         });return;
       }
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
@@ -2350,7 +2356,7 @@ window.HazzardMCQ = (() => {
           else if(restoringView&&sessionViewState&&Number.isFinite(sessionViewState.scroll))restoreScroll(sessionViewState);
           else if(restoringView&&savedDrillState&&Number.isFinite(savedDrillState.scroll))restoreScroll(savedDrillState);
         }
-      }catch(error){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(error.message||'Questions could not be loaded.')+'</p><button data-mcq="load">Reload questions</button>'+(!bankMode&&!mockMode?' <button data-mcq="notes">'+(readOnlyChapter?'Book text':'Summary')+'</button>':'')+'</div>';}
+      }catch(error){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button>'+(!bankMode&&!mockMode?' <button data-mcq="notes">'+(readOnlyChapter?'Book text':'Summary')+'</button>':'')+'</div>';}
       finally{busy=false;}
     }
     function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(missedOnly||retrySession)retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
@@ -2623,9 +2629,10 @@ window.HazzardMCQ = (() => {
           const now=Date.now();paper.at=now;
           HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper,at:now}));
           paperPending=false;storageError='';
-        }catch{
+        }catch(error){
           if(prev)paper.answers[id]=prev;else delete paper.answers[id];
-          storageError='Your answer was not saved. Free storage, then select your answer again.';
+          HazzardHealth.error('answer save',error);
+          storageError=HazzardHealth.isQuota(error)?'Your answer was not saved. Free storage, then select your answer again.':'Your answer was not saved. '+HazzardHealth.plain(error,'Something went wrong while saving.')+' Select your answer again.';
         }
         const y=host.scrollTop;render();host.scrollTop=y;return;
       }
@@ -2658,8 +2665,8 @@ window.HazzardMCQ = (() => {
           if(!log)throw Error('Attempt history unavailable');
           appendLog(log);
           storageError='';
-        }catch{
-          storageError=rollbackAnswer([[KEY,rawStore]]);
+        }catch(error){
+          storageError=rollbackAnswer([[KEY,rawStore]],error);
           render();return;
         }
         if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);
@@ -2704,10 +2711,10 @@ window.HazzardMCQ = (() => {
         appendLog(log);
         if(mockMode && paper){paper=JSON.parse(localStorage.getItem(PAPER_KEY)).paper;paperPending=false;}
         storageError='';
-      }catch{
+      }catch(error){
         const previousValues=[[KEY,rawStore],[HazzardReview.KEY,rawReview]];
         if(mockMode)previousValues.push([PAPER_KEY,rawPaper]);
-        storageError=rollbackAnswer(previousValues);
+        storageError=rollbackAnswer(previousValues,error);
         render();return;
       }
       if(paceStart.id===q.id)paceDone.set(q.id,(Date.now()-paceStart.at)/1000);
@@ -2745,7 +2752,8 @@ window.HazzardAnswerHighlights = (() => {
     let out=value;
     const liveRaw=localStorage.getItem(KEY);
     if(value._baseRaw!==undefined&&liveRaw!==value._baseRaw&&liveRaw!==null){
-      try{out=merge(JSON.parse(liveRaw),value);}catch{}
+      try{out=merge(JSON.parse(liveRaw),value);}
+      catch(error){HazzardHealth.error('highlight merge',error);throw Error('Answer highlights changed in another tab. Reopen the question.');}
     }
     HazzardStorage.setItem(KEY,JSON.stringify(out));
     if(liveRaw&&localStorage.getItem(HazzardFlashcards.KEY)){

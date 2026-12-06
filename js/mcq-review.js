@@ -213,7 +213,7 @@ window.HazzardReview = (() => {
         v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
         write(v);
       }
-    }catch{}
+    }catch(error){HazzardHealth.error('review batch save',error);}
   }
   function batchStatus(all, official=false, now=Date.now()){
     const today=day(now),cap=dailySize();
