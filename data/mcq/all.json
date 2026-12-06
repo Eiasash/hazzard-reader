@@ -1266,7 +1266,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Pulmonary rehabilitation combines tailored exercise, education, and self-management to interrupt the cycle of breathlessness, deconditioning, and loss of endurance after an exacerbation. **Refer him for pulmonary rehabilitation to improve function and reduce the risk of another hospitalization.**\n\n**A. Routine expectorants.** Some patients clear tenacious sputum more easily, but routine expectorants have not shown the same reduction in hospital admissions.\n**B. Add theophylline.** Its narrow therapeutic range, drug interactions, and toxicity make it a poor routine readmission-prevention strategy.\n**C. Oxygen at 2 L/min regardless of saturation.** Long-term supplemental oxygen requires documented hypoxemia criteria, which are not present here.\n**D. Pulmonary rehabilitation.** Supervised conditioning and self-management education increase walking tolerance, reduce urgent health-care utilization, and are associated with improved survival after COPD hospitalization.\n\nReference · Hazzard 8e, pp. 1257–1258, 1261.",
+    "explanation": "Pulmonary rehabilitation combines tailored exercise, education, and self-management to interrupt the cycle of breathlessness, deconditioning, and loss of endurance after an exacerbation. **Refer him for pulmonary rehabilitation to improve function and reduce the risk of another hospitalization.**\n\n**A. Routine expectorants.** Some patients clear tenacious sputum more easily, but routine expectorants have not shown the same reduction in hospital admissions.\n**B. Add theophylline.** Its narrow therapeutic range, drug interactions, and toxicity make it a poor routine readmission-prevention strategy.\n**C. Oxygen at 2 L/min regardless of saturation.** Long-term supplemental oxygen requires documented hypoxemia criteria, which are not present here.\n**D. Pulmonary rehabilitation.** Supervised conditioning and self-management education increase walking tolerance, reduce urgent health-care utilization, and are associated with improved survival after hospitalization for chronic obstructive pulmonary disease.\n\nReference · Hazzard 8e, pp. 1257–1258, 1261.",
     "ref": "Hazzard 7e · p. 1251-1259",
     "images": [],
     "topic": 21,
@@ -1305,7 +1305,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pulmonary rehabilitation.** Supervised conditioning and self-management education increase walking tolerance, reduce urgent health-care utilization, and are associated with improved survival after COPD hospitalization."
+          "body": ". Pulmonary rehabilitation.** Supervised conditioning and self-management education increase walking tolerance, reduce urgent health-care utilization, and are associated with improved survival after hospitalization for chronic obstructive pulmonary disease."
         }
       ]
     ],
@@ -1720,7 +1720,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "An impacted rectum can leak liquid stool for weeks. Dementia may obscure the history of difficult evacuation, so diarrhea reported by a caregiver warrants a bedside examination.\n**Perform a digital rectal examination first.**\n\n**A. Abdominal radiograph.** Useful if loading is proximal or obstruction is suspected, but a palpable rectal mass can be found immediately.\n**B. C. difficile toxin.** Consider infection when the exposure and illness fit. A toxin assay cannot identify overflow.\n**C. Stool parasite testing.** Exposure history could justify testing, but the leakage, anorexia and failure of loperamide point first to retention.\n**D. Rectal examination.** A hard mass with liquid stool around it explains how apparent diarrhea and constipation can coexist.\n\nReference · Hazzard 8e, pp. 1361, 1363–1365.",
+    "explanation": "An impacted rectum can leak liquid stool for weeks. Dementia may obscure the history of difficult evacuation, so diarrhea reported by a caregiver warrants a bedside examination.\n**Perform a digital rectal examination first.**\n\n**A. Abdominal radiograph.** Useful if loading is proximal or obstruction is suspected, but a palpable rectal mass can be found immediately.\n**B. Clostridioides difficile toxin.** Consider infection when the exposure and illness fit. A toxin assay cannot identify overflow.\n**C. Stool parasite testing.** Exposure history could justify testing, but the leakage, anorexia and failure of loperamide point first to retention.\n**D. Rectal examination.** A hard mass with liquid stool around it explains how apparent diarrhea and constipation can coexist.\n\nReference · Hazzard 8e, pp. 1361, 1363–1365.",
     "ref": "Hazzard 7e · p. 1405",
     "images": [],
     "topic": 12,
@@ -1745,7 +1745,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". C. difficile toxin.** Consider infection when the exposure and illness fit. A toxin assay cannot identify overflow."
+          "body": ". Clostridioides difficile toxin.** Consider infection when the exposure and illness fit. A toxin assay cannot identify overflow."
         }
       ],
       [
@@ -3283,7 +3283,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Balance depends on both sensory feedback and the ability to correct a misstep. **Advanced age predicts falls, and vitamin B12 deficiency can impair position sense and destabilize gait.**\n\n**A. Advanced age** — Prospective cohorts consistently found higher fall rates with advancing age.\n**B. Male sex** — Women have higher fall rates in community cohorts. Sex differences may change in institutional settings.\n**C. NSAID treatment** — Adjusted analyses did not show a significant excess fall risk attributable to this class.\n**D. Vitamin B12 deficiency** — Loss of proprioceptive input makes it difficult to tell where the feet are during walking.\n\nReference · Hazzard 8e, pp. 634–636, Table 43-1, and p. 670.",
+    "explanation": "Balance depends on both sensory feedback and the ability to correct a misstep. **Advanced age predicts falls, and vitamin B12 deficiency can impair position sense and destabilize gait.**\n\n**A. Advanced age** — Prospective cohorts consistently found higher fall rates with advancing age.\n**B. Male sex** — Women have higher fall rates in community cohorts. Sex differences may change in institutional settings.\n**C. Nonsteroidal anti-inflammatory drug treatment** — Adjusted analyses did not show a significant excess fall risk attributable to this class.\n**D. Vitamin B12 deficiency** — Loss of proprioceptive input makes it difficult to tell where the feet are during walking.\n\nReference · Hazzard 8e, pp. 634–636, Table 43-1, and p. 670.",
     "ref": "Hazzard 7e · p. 724-725",
     "images": [],
     "topic": 4,
@@ -3322,7 +3322,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". NSAID treatment** — Adjusted analyses did not show a significant excess fall risk attributable to this class."
+          "body": ". Nonsteroidal anti-inflammatory drug treatment** — Adjusted analyses did not show a significant excess fall risk attributable to this class."
         }
       ],
       [
@@ -3930,7 +3930,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "The PHQ-9 records how often nine depressive symptoms occurred in the past two weeks. Repeating it lets the clinician see which symptoms improve and which still interfere with function.\n**A total of 10 or more raises suspicion for major depression and calls for a diagnostic interview.**\n\n**A. Ten or more.** This range commonly accompanies major depression. Confirm symptom pattern, impairment and alternative explanations.\n**B. No suicide item.** Item 9 asks about thoughts of death or self-harm. A positive response needs direct follow-up.\n**C. Insensitive to change.** A repeat score and the individual responses help assess treatment benefit.\n**D. Zero to four.** This is the minimal-symptom range. Clinical concern or a positive item 9 still deserves assessment, even with a low total.\n\nReference · Hazzard 8e, pp. 1009–1013, Figures 65-2 and 65-3",
+    "explanation": "The nine-item Patient Health Questionnaire (PHQ-9) records how often nine depressive symptoms occurred in the past two weeks. Repeating it lets the clinician see which symptoms improve and which still interfere with function.\n**A total of 10 or more raises suspicion for major depression and calls for a diagnostic interview.**\n\n**A. Ten or more.** This range commonly accompanies major depression. Confirm symptom pattern, impairment and alternative explanations.\n**B. No suicide item.** Item 9 asks about thoughts of death or self-harm. A positive response needs direct follow-up.\n**C. Insensitive to change.** A repeat score and the individual responses help assess treatment benefit.\n**D. Zero to four.** This is the minimal-symptom range. Clinical concern or a positive item 9 still deserves assessment, even with a low total.\n\nReference · Hazzard 8e, pp. 1009–1013, Figures 65-2 and 65-3",
     "ref": "Hazzard 7e · p. 1072-1074",
     "images": [],
     "topic": 7,
@@ -3975,7 +3975,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The PHQ-9 records how often nine depressive symptoms occurred in the past two weeks. Repeating it lets the clinician see which symptoms improve and which still interfere with function.\n**A total of 10 or more raises suspicion for major depression and calls for a diagnostic interview.**\n"
+        "text": "The nine-item Patient Health Questionnaire (PHQ-9) records how often nine depressive symptoms occurred in the past two weeks. Repeating it lets the clinician see which symptoms improve and which still interfere with function.\n**A total of 10 or more raises suspicion for major depression and calls for a diagnostic interview.**\n"
       },
       {
         "options": [
@@ -4292,7 +4292,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Tramadol has serotonergic activity as well as opioid effects. A medication review is especially important before adding an antidepressant to a chronic analgesic in an older patient.\n**Combining venlafaxine with tramadol increases the risk of serotonin syndrome.**\n\n**A. Renal impairment rules out mirtazapine.** Reduced clearance calls for cautious dosing and monitoring. A creatinine clearance of 35 mL/min is not itself an absolute contraindication.\n**B. SSRIs increase suicide risk in older adults.** The excess risk signal in younger patients cannot be generalized to this age group. Assess his hopelessness and safety directly.\n**C. Venlafaxine with tramadol.** Both enhance serotonin transmission. New agitation, sweating, tremor or clonus after adding the drug warrants urgent assessment.\n**D. Psychotherapy has little benefit.** Structured therapy can improve mood and coping in older adults. Cognitive impairment and access influence the choice of format.\n\nReference · Hazzard 8e, pp. 1014–1015 · FDA prescribing information, venlafaxine (serotonin syndrome) and mirtazapine (renal impairment)",
+    "explanation": "Tramadol has serotonergic activity as well as opioid effects. A medication review is especially important before adding an antidepressant to a chronic analgesic in an older patient.\n**Combining venlafaxine with tramadol increases the risk of serotonin syndrome.**\n\n**A. Renal impairment rules out mirtazapine.** Reduced clearance calls for cautious dosing and monitoring. A creatinine clearance of 35 mL/min is not itself an absolute contraindication.\n**B. Selective serotonin reuptake inhibitors increase suicide risk in older adults.** The excess risk signal in younger patients cannot be generalized to this age group. Assess his hopelessness and safety directly.\n**C. Venlafaxine with tramadol.** Both enhance serotonin transmission. New agitation, sweating, tremor or clonus after adding the drug warrants urgent assessment.\n**D. Psychotherapy has little benefit.** Structured therapy can improve mood and coping in older adults. Cognitive impairment and access influence the choice of format.\n\nReference · Hazzard 8e, pp. 1014–1015 · FDA prescribing information, venlafaxine (serotonin syndrome) and mirtazapine (renal impairment)",
     "ref": "Hazzard 7e · p. 1077-1078",
     "images": [],
     "topic": 7,
@@ -4317,7 +4317,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". SSRIs increase suicide risk in older adults.** The excess risk signal in younger patients cannot be generalized to this age group. Assess his hopelessness and safety directly."
+          "body": ". Selective serotonin reuptake inhibitors increase suicide risk in older adults.** The excess risk signal in younger patients cannot be generalized to this age group. Assess his hopelessness and safety directly."
         }
       ],
       [
@@ -5939,7 +5939,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "An antidepressant trial needs adequate exposure at a dose the individual tolerates. After six months without improvement, first review the diagnosis, adherence, adverse effects and scope for dose adjustment.\n**Given her adherence and tolerance of sertraline 50 mg, titrate toward 100 mg and reassess after several weeks at that dose.**\n\n**A. Switch to escitalopram now.** Switching is reasonable after an unsuccessful adequate trial or poor tolerance. She still has room to increase a well-tolerated drug.\n**B. Add an SNRI.** Adding another serotonergic agent adds adverse-effect and interaction risks before the first agent has been optimized.\n**C. Increase sertraline gradually.** A monitored dose increase tests whether she benefits at a higher dose. Review mood, function and tolerability rather than escalating indefinitely.\n**D. Add psychotherapy because medication alone is unlikely to work.** Psychotherapy is a reasonable preference or adjunct. Her present dose and response do not predict that medication alone must fail.\n\nReference · Hazzard 8e, pp. 929 (Table 60-9), 1012, 1014–1015",
+    "explanation": "An antidepressant trial needs adequate exposure at a dose the individual tolerates. After six months without improvement, first review the diagnosis, adherence, adverse effects and scope for dose adjustment.\n**Given her adherence and tolerance of sertraline 50 mg, titrate toward 100 mg and reassess after several weeks at that dose.**\n\n**A. Switch to escitalopram now.** Switching is reasonable after an unsuccessful adequate trial or poor tolerance. She still has room to increase a well-tolerated drug.\n**B. Add a serotonin and norepinephrine reuptake inhibitor.** Adding another serotonergic agent adds adverse-effect and interaction risks before the first agent has been optimized.\n**C. Increase sertraline gradually.** A monitored dose increase tests whether she benefits at a higher dose. Review mood, function and tolerability rather than escalating indefinitely.\n**D. Add psychotherapy because medication alone is unlikely to work.** Psychotherapy is a reasonable preference or adjunct. Her present dose and response do not predict that medication alone must fail.\n\nReference · Hazzard 8e, pp. 929 (Table 60-9), 1012, 1014–1015",
     "ref": "Hazzard 7e · p. 1105",
     "images": [],
     "topic": 7,
@@ -5973,7 +5973,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add an SNRI.** Adding another serotonergic agent adds adverse-effect and interaction risks before the first agent has been optimized."
+          "body": ". Add a serotonin and norepinephrine reuptake inhibitor.** Adding another serotonergic agent adds adverse-effect and interaction risks before the first agent has been optimized."
         }
       ],
       [
@@ -6310,7 +6310,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Using a handheld inhaler properly requires memory, multistep sequencing, and coordination, so cognitive screening helps flag patients whose technique must be observed directly. **An MMSE score of 23 (below 24) indicates impaired ability to learn inhaler technique and should prompt direct assessment of his inhaler use.**\n\n**A. Weight loss for BMI 28.** Mild overweight alone is not an indication for weight-loss referral in older adults with COPD; assess weight trajectory and muscle mass.\n**B. Check inhaler use because of MMSE 23.** An MMSE below 24 is associated with difficulty mastering handheld inhalers, warranting teach-back observation and consideration of a spacer, soft-mist inhaler, or nebulizer.\n**C. Restrict antidepressants because of GDS 8.** An elevated GDS score prompts diagnostic evaluation for depression rather than restricting antidepressant therapy.\n**D. Exclude rehabilitation because Timed Up and Go is slow.** Slow mobility does not preclude pulmonary rehabilitation; instead, it guides balance training, assistive device selection, and supervision.\n\nReference · Hazzard 8e, pp. 1248, 1255, Figure 81-2.",
+    "explanation": "Using a handheld inhaler properly requires memory, multistep sequencing, and coordination, so cognitive screening helps flag patients whose technique must be observed directly. **A Mini-Mental State Examination (MMSE) score of 23 is associated with difficulty learning inhaler technique and should prompt direct assessment of his inhaler use.**\n\n**A. Weight loss for a body mass index of 28.** Mild overweight alone is not an indication for weight-loss referral in older adults with chronic obstructive pulmonary disease; assess weight trajectory and muscle mass.\n**B. Check inhaler use because of MMSE 23.** An MMSE below 24 is associated with difficulty mastering handheld inhalers, warranting teach-back observation and consideration of a spacer, soft-mist inhaler, or nebulizer.\n**C. Restrict antidepressants for a Geriatric Depression Scale (GDS) score of 8.** An elevated GDS score prompts diagnostic evaluation for depression rather than restricting antidepressant therapy.\n**D. Exclude rehabilitation because Timed Up and Go is slow.** Slow mobility does not preclude pulmonary rehabilitation; instead, it guides balance training, assistive device selection, and supervision.\n\nReference · Hazzard 8e, pp. 1248, 1255, Figure 81-2.",
     "ref": "Hazzard 7e · p. 1257",
     "images": [],
     "topic": 21,
@@ -6333,7 +6333,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weight loss for BMI 28.** Mild overweight alone is not an indication for weight-loss referral in older adults with COPD; assess weight trajectory and muscle mass."
+          "body": ". Weight loss for a body mass index of 28.** Mild overweight alone is not an indication for weight-loss referral in older adults with chronic obstructive pulmonary disease; assess weight trajectory and muscle mass."
         }
       ],
       [
@@ -6347,7 +6347,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restrict antidepressants because of GDS 8.** An elevated GDS score prompts diagnostic evaluation for depression rather than restricting antidepressant therapy."
+          "body": ". Restrict antidepressants for a Geriatric Depression Scale (GDS) score of 8.** An elevated GDS score prompts diagnostic evaluation for depression rather than restricting antidepressant therapy."
         }
       ],
       [
@@ -6360,7 +6360,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Using a handheld inhaler properly requires memory, multistep sequencing, and coordination, so cognitive screening helps flag patients whose technique must be observed directly. **An MMSE score of 23 (below 24) indicates impaired ability to learn inhaler technique and should prompt direct assessment of his inhaler use.**\n"
+        "text": "Using a handheld inhaler properly requires memory, multistep sequencing, and coordination, so cognitive screening helps flag patients whose technique must be observed directly. **A Mini-Mental State Examination (MMSE) score of 23 is associated with difficulty learning inhaler technique and should prompt direct assessment of his inhaler use.**\n"
       },
       {
         "options": [
@@ -8698,7 +8698,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "After a fall on the way to the bathroom, distinguish impaired alertness or standing circulation from a drug that makes an injury more dangerous. **Apixaban primarily increases bleeding after trauma.**\n\n**A. Amiodarone** — Bradycardia or conduction slowing can cause presyncope and a fall.\n**B. Furosemide** — Diuresis can contribute to volume depletion and a postural pressure drop. Urgency also matters on the nighttime trip to the toilet.\n**C. Apixaban** — Factor Xa inhibition affects clotting. It makes bleeding after a head strike an important concern without acting as a sedative or pressure-lowering drug.\n**D. Escitalopram** — This SSRI belongs to a group of centrally acting drugs associated with falls. Review concomitant hypnotic use as well.\n\nReference · Hazzard 8e, pp. 634–636 and 666–669.",
+    "explanation": "After a fall on the way to the bathroom, distinguish impaired alertness or standing circulation from a drug that makes an injury more dangerous. **Apixaban primarily increases bleeding after trauma.**\n\n**A. Amiodarone** — Bradycardia or conduction slowing can cause presyncope and a fall.\n**B. Furosemide** — Diuresis can contribute to volume depletion and a postural pressure drop. Urgency also matters on the nighttime trip to the toilet.\n**C. Apixaban** — Factor Xa inhibition affects clotting. It makes bleeding after a head strike an important concern without acting as a sedative or pressure-lowering drug.\n**D. Escitalopram** — This selective serotonin reuptake inhibitor belongs to a group of centrally acting drugs associated with falls. Review concomitant hypnotic use as well.\n\nReference · Hazzard 8e, pp. 634–636 and 666–669.",
     "ref": "Hazzard 7e · p. 725",
     "images": [],
     "topic": 4,
@@ -8738,7 +8738,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Escitalopram** — This SSRI belongs to a group of centrally acting drugs associated with falls. Review concomitant hypnotic use as well."
+          "body": ". Escitalopram** — This selective serotonin reuptake inhibitor belongs to a group of centrally acting drugs associated with falls. Review concomitant hypnotic use as well."
         }
       ]
     ],
@@ -10979,7 +10979,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Laxatives can add water, stimulate propulsion or trigger rectal evacuation. Lactulose reaches the colon largely intact.\n**Colonic bacteria break down lactulose, a nonabsorbed disaccharide.**\n\n**A. Lactulose and fermentation.** Its breakdown products retain water in the lumen and can cause gas and cramping.\n**B. Bisacodyl and cholecystokinin.** Bisacodyl is activated by intestinal brush-border enzymes and stimulates secretion and motility. Cholecystokinin release is described for magnesium salts.\n**C. Senna and local rectal stimulation.** Senna stimulates the colonic myenteric plexus. Local rectal stimulation better describes a glycerin suppository.\n**D. PEG and fiber.** Polyethylene glycol holds water by osmosis. Psyllium is the bulk-forming fiber.\n\nReference · Hazzard 8e, Table 87-9, pp. 1373–1374.",
+    "explanation": "Laxatives can add water, stimulate propulsion or trigger rectal evacuation. Lactulose reaches the colon largely intact.\n**Colonic bacteria break down lactulose, a nonabsorbed disaccharide.**\n\n**A. Lactulose and fermentation.** Its breakdown products retain water in the lumen and can cause gas and cramping.\n**B. Bisacodyl and cholecystokinin.** Bisacodyl is activated by intestinal brush-border enzymes and stimulates secretion and motility. Cholecystokinin release is described for magnesium salts.\n**C. Senna and local rectal stimulation.** Senna stimulates the colonic myenteric plexus. Local rectal stimulation better describes a glycerin suppository.\n**D. Polyethylene glycol and fiber.** Polyethylene glycol holds water by osmosis. Psyllium is the bulk-forming fiber.\n\nReference · Hazzard 8e, Table 87-9, pp. 1373–1374.",
     "ref": "Hazzard 7e · p. 1417 · Table 95-9",
     "images": [],
     "topic": 12,
@@ -11018,7 +11018,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PEG and fiber.** Polyethylene glycol holds water by osmosis. Psyllium is the bulk-forming fiber."
+          "body": ". Polyethylene glycol and fiber.** Polyethylene glycol holds water by osmosis. Psyllium is the bulk-forming fiber."
         }
       ]
     ],
@@ -12815,7 +12815,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Cataract can make a stair edge or change in level difficult to judge. **Expedited cataract surgery is the intervention with trial evidence for this patient's correctable visual impairment.**\n\n**A. Multifocal glasses** — Their lower segment can blur ground-level obstacles. Giving multifocals is especially unhelpful as a generic solution for trips on stairs.\n**B. Routine outdoor cane or walker** — Assess the need for a mobility aid individually. One TUG time does not prescribe an aid, and an aid does not correct the cataract.\n**C. Tighter glycemic control** — Her glycemic value does not identify a reason to intensify treatment to prevent these visually related trips.\n**D. Cataract surgery** — The first-eye trial found a significantly lower fall rate after expedited surgery. The similar second-eye estimate was statistically uncertain.\n\nReference · Hazzard 8e, pp. 636–639, Table 43-2.",
+    "explanation": "Cataract can make a stair edge or change in level difficult to judge. **Expedited cataract surgery is the intervention with trial evidence for this patient's correctable visual impairment.**\n\n**A. Multifocal glasses** — Their lower segment can blur ground-level obstacles. Giving multifocals is especially unhelpful as a generic solution for trips on stairs.\n**B. Routine outdoor cane or walker** — Assess the need for a mobility aid individually. One Timed Up and Go result does not prescribe an aid, and an aid does not correct the cataract.\n**C. Tighter glycemic control** — Her glycemic value does not identify a reason to intensify treatment to prevent these visually related trips.\n**D. Cataract surgery** — The first-eye trial found a significantly lower fall rate after expedited surgery. The similar second-eye estimate was statistically uncertain.\n\nReference · Hazzard 8e, pp. 636–639, Table 43-2.",
     "ref": "Hazzard 7e · p. 727",
     "images": [],
     "topic": 4,
@@ -12840,7 +12840,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Routine outdoor cane or walker** — Assess the need for a mobility aid individually. One TUG time does not prescribe an aid, and an aid does not correct the cataract."
+          "body": ". Routine outdoor cane or walker** — Assess the need for a mobility aid individually. One Timed Up and Go result does not prescribe an aid, and an aid does not correct the cataract."
         }
       ],
       [
@@ -13549,7 +13549,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Depression frequently accompanies serious medical illness in older adults, and identifying associated clinical features guides screening and symptom management. **Among patients with cancer, there is a strong correlation between pain severity and depression.**\n\n**A. More depression in men with cancer.** High-risk oncology groups include unmarried men, women with severe illness, older patients, and those with lung cancer or poor functional status, rather than male sex alone.\n**B. ACE inhibitors commonly cause depression.** Depression is not a characteristic common adverse effect of ACE inhibitors.\n**C. Hip-fracture depression usually persists long term.** Depressive symptoms after hip fracture warrant monitoring, but their trajectory varies with functional recovery, pain, and baseline mood.\n**D. Correlation with cancer pain severity.** Severe cancer pain and depressive symptoms are strongly associated, so evaluating both together improves suffering relief.\n\nReference · Hazzard 8e, pp. 799–801, 1008, 1392.",
+    "explanation": "Depression frequently accompanies serious medical illness in older adults, and identifying associated clinical features guides screening and symptom management. **Among patients with cancer, there is a strong correlation between pain severity and depression.**\n\n**A. More depression in men with cancer.** High-risk oncology groups include unmarried men, women with severe illness, older patients, and those with lung cancer or poor functional status, rather than male sex alone.\n**B. Angiotensin-converting enzyme inhibitors commonly cause depression.** New depression warrants assessment, but it is not a characteristic frequent adverse effect of this drug class.\n**C. Hip-fracture depression usually persists long term.** Depressive symptoms after hip fracture warrant monitoring, but their trajectory varies with functional recovery, pain, and baseline mood.\n**D. Correlation with cancer pain severity.** Severe cancer pain and depressive symptoms are strongly associated, so assess pain interference as well as mood when either symptom worsens.\n\nReference · Hazzard 8e, pp. 799–801, 1008, 1392.",
     "ref": "Hazzard 7e · p. 1831,1438,1439",
     "images": [],
     "topic": 7,
@@ -13579,7 +13579,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ACE inhibitors commonly cause depression.** Depression is not a characteristic common adverse effect of ACE inhibitors."
+          "body": ". Angiotensin-converting enzyme inhibitors commonly cause depression.** New depression warrants assessment, but it is not a characteristic frequent adverse effect of this drug class."
         }
       ],
       [
@@ -13593,7 +13593,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Correlation with cancer pain severity.** Severe cancer pain and depressive symptoms are strongly associated, so evaluating both together improves suffering relief."
+          "body": ". Correlation with cancer pain severity.** Severe cancer pain and depressive symptoms are strongly associated, so assess pain interference as well as mood when either symptom worsens."
         }
       ]
     ],
@@ -185922,7 +185922,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement from MMSE 24 to 28.**\n\n**A. Cholinesterase inhibitor.** The vignette does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response.\n**B. Antidepressant.** Recent-onset cognitive complaints, concentration difficulty and improvement on follow-up fit a reversible depressive contribution. Bereavement alone is insufficient to diagnose major depression.\n**C. Medical cannabis.** Cannabis has no established role in treating this pattern of depressive cognitive symptoms and may impair attention.\n**D. Cognitive training.** Training can help selected skills but does not specifically treat an underlying depressive episode. Continued cognitive follow-up remains appropriate.\n\nReference · Hazzard 8e, pp. 1008–1012, 1014",
+    "explanation": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement in Mini-Mental State Examination (MMSE) score from 24 to 28.**\n\n**A. Cholinesterase inhibitor.** The vignette does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response.\n**B. Antidepressant.** Recent-onset cognitive complaints, concentration difficulty and improvement on follow-up fit a reversible depressive contribution. Bereavement alone is insufficient to diagnose major depression.\n**C. Medical cannabis.** Cannabis has no established role in treating this pattern of depressive cognitive symptoms and may impair attention.\n**D. Cognitive training.** Training can help selected skills but does not specifically treat an underlying depressive episode. Continued cognitive follow-up remains appropriate.\n\nReference · Hazzard 8e, pp. 1008–1012, 1014",
     "ref": "Hazzard 7e · p. 1072",
     "images": [
       "data/mcq/images/0a9740e814bf27942dc7.png"
@@ -185969,7 +185969,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement from MMSE 24 to 28.**\n"
+        "text": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement in Mini-Mental State Examination (MMSE) score from 24 to 28.**\n"
       },
       {
         "options": [
@@ -186502,7 +186502,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Acute colonic pseudo-obstruction produces marked colonic dilatation without a mechanical blockage. In an uncomplicated case, correct reversible factors and decompress conservatively before escalating.\n**Begin bowel rest, rectal flatus-tube drainage and electrolyte correction, then consider monitored neostigmine and, if needed, endoscopic decompression.**\n\n**A. Enema, electrolytes, then PEG.** PEG may prevent recurrence after dilatation resolves. It is not the next intervention for persistent acute dilatation.\n**B. Enema, electrolytes, then endoscopy.** This bypasses flatus-tube drainage and the usual trial of neostigmine in an eligible patient.\n**C. Tube, endoscopy, neostigmine, then electrolytes.** Potassium and magnesium disturbances require early correction. Endoscopy usually follows failed or contraindicated drug treatment.\n**D. Tube and electrolytes before escalation.** If the colon remains dilated, neostigmine can restore propulsion. Exclude mechanical obstruction and give it with cardiorespiratory monitoring.\n\nReference · Hazzard 8e, p. 1362.",
+    "explanation": "Acute colonic pseudo-obstruction produces marked colonic dilatation without a mechanical blockage. In an uncomplicated case, correct reversible factors and decompress conservatively before escalating.\n**Begin bowel rest, rectal flatus-tube drainage and electrolyte correction, then consider monitored neostigmine and, if needed, endoscopic decompression.**\n\n**A. Enema, electrolytes, then polyethylene glycol (PEG).** PEG may prevent recurrence after dilatation resolves. It is not the next intervention for persistent acute dilatation.\n**B. Enema, electrolytes, then endoscopy.** This bypasses flatus-tube drainage and the usual trial of neostigmine in an eligible patient.\n**C. Tube, endoscopy, neostigmine, then electrolytes.** Potassium and magnesium disturbances require early correction. Endoscopy usually follows failed or contraindicated drug treatment.\n**D. Tube and electrolytes before escalation.** If the colon remains dilated, neostigmine can restore propulsion. Exclude mechanical obstruction and give it with cardiorespiratory monitoring.\n\nReference · Hazzard 8e, p. 1362.",
     "ref": "Hazzard 7e · p. 1406",
     "images": [
       "data/mcq/images/86249811912cda54ab16.png"
@@ -186526,7 +186526,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enema, electrolytes, then PEG.** PEG may prevent recurrence after dilatation resolves. It is not the next intervention for persistent acute dilatation."
+          "body": ". Enema, electrolytes, then polyethylene glycol (PEG).** PEG may prevent recurrence after dilatation resolves. It is not the next intervention for persistent acute dilatation."
         }
       ],
       [
@@ -187136,7 +187136,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n\n**A. Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation.\n**B. Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated.\n**C. Ischemic stroke with ability to follow simple commands.** Following simple one-step instructions allows targeted, task-specific training in transfers and dressing even with an MMSE of 23/30 and prior partial ADL assistance.\n**D. Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
+    "explanation": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n\n**A. Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation.\n**B. Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated.\n**C. Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation.\n**D. Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
     "ref": "Hazzard 7e · p. 427",
     "images": [],
     "topic": 36,
@@ -187168,7 +187168,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ischemic stroke with ability to follow simple commands.** Following simple one-step instructions allows targeted, task-specific training in transfers and dressing even with an MMSE of 23/30 and prior partial ADL assistance."
+          "body": ". Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation."
         }
       ],
       [
@@ -187876,7 +187876,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and is the characteristic association among these options.**\n\n**A. Citalopram.** Its electrophysiologic effect becomes more prominent at higher exposure. Review the dose, electrolytes, bradycardia and concomitant QT-prolonging drugs.\n**B. Duloxetine.** This SNRI is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram.\n**C. Bupropion.** Seizure risk is an important dose-related concern. It is not the usual therapeutic-dose answer for this QT-mediated arrhythmia.\n**D. St John’s wort.** Enzyme induction and interactions with serotonergic drugs are principal concerns. These do not explain the characteristic citalopram association.\n\nReference · Hazzard 8e, p. 929, Table 60-9 · FDA citalopram prescribing information, QT prolongation and torsades de pointes",
+    "explanation": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and is the characteristic association among these options.**\n\n**A. Citalopram.** Its electrophysiologic effect becomes more prominent at higher exposure. Review the dose, electrolytes, bradycardia and concomitant QT-prolonging drugs.\n**B. Duloxetine.** This serotonin and norepinephrine reuptake inhibitor is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram.\n**C. Bupropion.** Seizure risk is an important dose-related concern. At therapeutic doses, bupropion is a poorer fit for this repolarization abnormality.\n**D. St John’s wort.** Enzyme induction and interactions with serotonergic drugs are principal concerns. These do not explain the characteristic citalopram association.\n\nReference · Hazzard 8e, p. 929, Table 60-9 · FDA citalopram prescribing information, QT prolongation and torsades de pointes",
     "ref": "Hazzard 7e · p. 1078",
     "images": [
       "data/mcq/images/dbf28bc657ff74dd2edf.png"
@@ -187907,14 +187907,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Duloxetine.** This SNRI is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram."
+          "body": ". Duloxetine.** This serotonin and norepinephrine reuptake inhibitor is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bupropion.** Seizure risk is an important dose-related concern. It is not the usual therapeutic-dose answer for this QT-mediated arrhythmia."
+          "body": ". Bupropion.** Seizure risk is an important dose-related concern. At therapeutic doses, bupropion is a poorer fit for this repolarization abnormality."
         }
       ],
       [
@@ -188780,7 +188780,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Escitalopram is an SSRI that is often started at a low dose in older adults. Partial improvement after two weeks at 5 mg is early evidence of tolerability and possible benefit, so the next step can still be a single-drug trial.\n**Increase escitalopram to 10 mg if tolerated and reassess mood, sleep, energy and adverse effects over the ensuing weeks.**\n\n**A. Switch to mirtazapine.** Poor sleep alone is insufficient reason to abandon a tolerated SSRI before an adequate trial.\n**B. Add mirtazapine immediately.** Combination treatment adds sedation and other adverse effects before the initial drug has been optimized.\n**C. Add low-dose quetiapine.** An antipsychotic carries orthostatic, sedation and other risks. Two weeks of partial response does not show treatment resistance.\n**D. Increase escitalopram.** This advances from the starting dose to a usual older-adult dose. Continue to monitor tolerability and response rather than promising a result at a fixed dose.\n\nReference · Hazzard 8e, pp. 929 (Table 60-9), 1014–1015",
+    "explanation": "Escitalopram is a selective serotonin reuptake inhibitor (SSRI) that is often started at a low dose in older adults. Partial improvement after two weeks at 5 mg is early evidence of tolerability and possible benefit, so the next step can still be a single-drug trial.\n**Increase escitalopram to 10 mg if tolerated and reassess mood, sleep, energy and adverse effects over the ensuing weeks.**\n\n**A. Switch to mirtazapine.** Poor sleep alone is insufficient reason to abandon a tolerated SSRI before an adequate trial.\n**B. Add mirtazapine immediately.** Combination treatment adds sedation and other adverse effects before the initial drug has been optimized.\n**C. Add low-dose quetiapine.** An antipsychotic carries orthostatic, sedation and other risks. Two weeks of partial response does not show treatment resistance.\n**D. Increase escitalopram.** This advances from the starting dose to a usual older-adult dose. Continue to monitor tolerability and response rather than promising a result at a fixed dose.\n\nReference · Hazzard 8e, pp. 929 (Table 60-9), 1014–1015",
     "ref": "Hazzard 7e · p. 1154-1156",
     "images": [],
     "topic": 7,
@@ -188829,7 +188829,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Escitalopram is an SSRI that is often started at a low dose in older adults. Partial improvement after two weeks at 5 mg is early evidence of tolerability and possible benefit, so the next step can still be a single-drug trial.\n**Increase escitalopram to 10 mg if tolerated and reassess mood, sleep, energy and adverse effects over the ensuing weeks.**\n"
+        "text": "Escitalopram is a selective serotonin reuptake inhibitor (SSRI) that is often started at a low dose in older adults. Partial improvement after two weeks at 5 mg is early evidence of tolerability and possible benefit, so the next step can still be a single-drug trial.\n**Increase escitalopram to 10 mg if tolerated and reassess mood, sleep, energy and adverse effects over the ensuing weeks.**\n"
       },
       {
         "options": [
@@ -197125,7 +197125,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Structured exercise training in clinically stable heart failure with reduced ejection fraction improves peripheral muscle efficiency, exercise capacity, and symptom burden once fluid status has been stable for at least three to four weeks. **Exercise can improve quality of life and reduce mortality**, and a low ejection fraction alone is not a reason to withhold supervised activity.\n\n**A. Exercise worsens left ventricular function.** Randomized trials in stable heart failure show improved exercise tolerance and quality of life without adverse effects on left ventricular function, whereas inactivity worsens deconditioning.\n**B. Function improves but dyspnea does not.** Cardiac rehabilitation improves shortness of breath, fatigue, activities of daily living, and general well-being.\n**C. Better quality of life and lower mortality.** Cardiac rehabilitation consistently improves symptoms and quality of life and reduces hospitalizations; mortality reduction has been demonstrated in cardiac rehabilitation studies (p. 830), while the HF-ACTION trial showed a statistically significant reduction in combined mortality and hospitalization after adjustment for baseline prognostic factors (pp. 1177–1178).\n**D. Resistance exercises only.** Conditioning programs combine aerobic activity, strengthening exercises, and flexibility training tailored to tolerance.\n\nReference · Hazzard 8e, pp. 830, 1177–1178, Tables 76-9 and 76-10.",
+    "explanation": "Structured exercise training in clinically stable heart failure with reduced ejection fraction improves peripheral muscle efficiency, exercise capacity, and symptom burden once fluid status has been stable for at least three to four weeks. **Exercise can improve quality of life and reduce mortality**, and a low ejection fraction alone is not a reason to withhold supervised activity.\n\n**A. Exercise worsens left ventricular function.** Randomized trials in stable heart failure show improved exercise tolerance and quality of life without adverse effects on left ventricular function, whereas inactivity worsens deconditioning.\n**B. Function improves but dyspnea does not.** Cardiac rehabilitation improves shortness of breath, fatigue, activities of daily living, and general well-being.\n**C. Better quality of life and lower mortality.** Symptoms, exercise capacity and quality of life can improve, and hospitalizations can decrease. Some studies reported lower mortality. In a large trial of stable systolic heart failure, the adjusted benefit was for the combined outcome of death or hospitalization.\n**D. Resistance exercises only.** Conditioning programs combine aerobic activity, strengthening exercises, and flexibility training tailored to tolerance.\n\nReference · Hazzard 8e, pp. 830, 1177–1178, Tables 76-9 and 76-10.",
     "ref": "Hazzard 8e · p. 830",
     "images": [],
     "topic": 18,
@@ -197157,7 +197157,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Better quality of life and lower mortality.** Cardiac rehabilitation consistently improves symptoms and quality of life and reduces hospitalizations; mortality reduction has been demonstrated in cardiac rehabilitation studies (p. 830), while the HF-ACTION trial showed a statistically significant reduction in combined mortality and hospitalization after adjustment for baseline prognostic factors (pp. 1177–1178)."
+          "body": ". Better quality of life and lower mortality.** Symptoms, exercise capacity and quality of life can improve, and hospitalizations can decrease. Some studies reported lower mortality. In a large trial of stable systolic heart failure, the adjusted benefit was for the combined outcome of death or hospitalization."
         }
       ],
       [
@@ -204557,7 +204557,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Before prosthetic fitting, a unilateral leg amputee may need to support substantial body weight through the arms while advancing on the intact limb. A stable frame allows this transfer of load without rolling forward.\n\n**A standard pick-up walker without wheels is the best choice among these devices. Its four stationary feet provide the most stable support while the residual limb is unloaded.**\n\n**A. Rollator.** A rollator is a four-wheeled walker. It is useful for outdoor mobility or seated rest but can roll under heavy loading.\n**B. Four-wheeled walker.** This describes the same device as a rollator. Free movement of the wheels makes it a poor choice for lifting and supporting body weight through the frame.\n**C. Two-wheeled walker.** The rear contact points improve stability compared with four wheels, but the front wheels still move. A stationary frame better suits complete limb unloading.\n**D. Standard pick-up walker.** Once all four feet are planted, the frame remains still as the patient supports weight through the arms and advances the intact leg.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5.",
+    "explanation": "Before prosthetic fitting, a unilateral leg amputee may need to support substantial body weight through the arms while advancing on the intact limb. A stable frame allows this transfer of load without rolling forward.\n\n**A standard pick-up walker without wheels provides stable support before prosthetic fitting. Its four stationary feet provide the most stable support while the residual limb is unloaded.**\n\n**A. Rollator.** A rollator is a four-wheeled walker. It is useful for outdoor mobility or seated rest but can roll under heavy loading.\n**B. Four-wheeled walker.** This describes the same device as a rollator. Free movement of the wheels makes it a poor choice for lifting and supporting body weight through the frame.\n**C. Two-wheeled walker.** The rear contact points improve stability compared with four wheels, but the front wheels still move. A stationary frame better suits complete limb unloading.\n**D. Standard pick-up walker.** Once all four feet are planted, the frame remains still as the patient supports weight through the arms and advances the intact leg.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5.",
     "ref": "Hazzard 8e · p. 828 · Table 55-5",
     "images": [],
     "topic": 36,
@@ -204602,7 +204602,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Before prosthetic fitting, a unilateral leg amputee may need to support substantial body weight through the arms while advancing on the intact limb. A stable frame allows this transfer of load without rolling forward.\n\n**A standard pick-up walker without wheels is the best choice among these devices. Its four stationary feet provide the most stable support while the residual limb is unloaded.**\n"
+        "text": "Before prosthetic fitting, a unilateral leg amputee may need to support substantial body weight through the arms while advancing on the intact limb. A stable frame allows this transfer of load without rolling forward.\n\n**A standard pick-up walker without wheels provides stable support before prosthetic fitting. Its four stationary feet provide the most stable support while the residual limb is unloaded.**\n"
       },
       {
         "options": [
@@ -204645,7 +204645,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Electroconvulsive therapy (ECT) has suffered from negative press and stereotypes, yet it remains by far the most effective treatment for depression and should be considered early for severe or psychotic depression and after limited medication response.\n\n**In most studies ECT gives remission rates over 60% and response rates over 80%, so remission in more than half of patients is the accurate statement.**\n\n**A. Single treatment.** The initial course involves several treatments a week for 2 to 4 weeks, and because benefit tends to fade, maintenance ECT is sometimes required.\n**B. Irreversible short-term memory impairment.** Short-term memory loss almost always resolves within a few weeks after the course of treatment, and in its current form ECT is a safe treatment with few side effects.\n**C. Remission in more than half.** Remission rates are over 60% and response rates over 80% in most studies; these are group outcomes, not a guarantee for one patient.\n**D. Older adults respond less well.** Older patients seem to be even more responsive to ECT than younger adults.\n\nReference · Hazzard 8e, p. 1014.",
+    "explanation": "Electroconvulsive therapy (ECT) uses a brief electrical stimulus under anesthesia to induce a therapeutic seizure. It can be considered early for severe or psychotic depression or when medication has brought little relief.\n\n**In most studies ECT gives remission rates over 60% and response rates over 80%, so remission in more than half of treated patients is a realistic expectation.**\n\n**A. Single treatment.** The initial course involves several treatments a week for 2 to 4 weeks, and because benefit tends to fade, maintenance ECT is sometimes required.\n**B. Irreversible short-term memory impairment.** Short-term memory loss almost always resolves within a few weeks after the course of treatment, and in its current form ECT is a safe treatment with few side effects.\n**C. Remission in more than half.** Remission rates are over 60% and response rates over 80% in most studies; these are group outcomes, not a guarantee for one patient.\n**D. Older adults respond less well.** Older patients seem to be even more responsive to ECT than younger adults.\n\nReference · Hazzard 8e, p. 1014.",
     "ref": "Hazzard 8e · p. 1014",
     "images": [],
     "topic": 7,
@@ -204690,7 +204690,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Electroconvulsive therapy (ECT) has suffered from negative press and stereotypes, yet it remains by far the most effective treatment for depression and should be considered early for severe or psychotic depression and after limited medication response.\n\n**In most studies ECT gives remission rates over 60% and response rates over 80%, so remission in more than half of patients is the accurate statement.**\n"
+        "text": "Electroconvulsive therapy (ECT) uses a brief electrical stimulus under anesthesia to induce a therapeutic seizure. It can be considered early for severe or psychotic depression or when medication has brought little relief.\n\n**In most studies ECT gives remission rates over 60% and response rates over 80%, so remission in more than half of treated patients is a realistic expectation.**\n"
       },
       {
         "options": [
@@ -205546,7 +205546,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Antidepressant benefit varies with the depressive syndrome and the clinical population. Based on a large number of negative studies, there is general agreement that the usefulness of antidepressants in dementia is questionable.\n\n**The efficacy of antidepressants in patients with dementia is doubtful, so an antidepressant should be continued only if it yields a measurable benefit.**\n\n**A. Uncertain efficacy in dementia.** Many negative trials make routine drug benefit doubtful; behavioral interventions, in particular caregiver support, can often enhance mood.\n**B. Negligible placebo response.** Placebo response rates are often quite large, which shrinks the benefit attributable to the drug.\n**C. Greater benefit in mild depression.** The opposite: placebo response is especially large in less severe cases, some meta-analyses find a drug effect beyond placebo only in more severe depression, and there is no evidence of benefit in minor or subsyndromal depression.\n**D. Faster titration improves efficacy.** Slow up-titration gave much better adherence at the same eventual dose, probably through more personal attention and fewer side effects; faster escalation has no shown advantage.\n\nReference · Hazzard 8e, pp. 1014–1015.",
+    "explanation": "Antidepressant benefit varies with the depressive syndrome and the clinical population. In dementia, improvement in depressive symptoms with medication can be difficult to distinguish from improvement with support and follow-up.\n\n**The efficacy of antidepressants in patients with dementia is doubtful, so an antidepressant should be continued only if it yields a measurable benefit.**\n\n**A. Uncertain efficacy in dementia.** Many negative trials make routine drug benefit doubtful; behavioral interventions, in particular caregiver support, can often enhance mood.\n**B. Negligible placebo response.** Placebo response rates are often quite large, which shrinks the benefit attributable to the drug.\n**C. Greater benefit in mild depression.** Placebo response is especially large in less severe cases, some meta-analyses find a drug effect beyond placebo only in more severe depression, and there is no evidence of benefit in minor or subsyndromal depression.\n**D. Faster titration improves efficacy.** Slow up-titration gave much better adherence at the same eventual dose, probably through more personal attention and fewer side effects; faster escalation has no shown advantage.\n\nReference · Hazzard 8e, pp. 1014–1015.",
     "ref": "Hazzard 8e · p. 1014-1015",
     "images": [],
     "topic": 7,
@@ -205578,7 +205578,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Greater benefit in mild depression.** The opposite: placebo response is especially large in less severe cases, some meta-analyses find a drug effect beyond placebo only in more severe depression, and there is no evidence of benefit in minor or subsyndromal depression."
+          "body": ". Greater benefit in mild depression.** Placebo response is especially large in less severe cases, some meta-analyses find a drug effect beyond placebo only in more severe depression, and there is no evidence of benefit in minor or subsyndromal depression."
         }
       ],
       [
@@ -205591,7 +205591,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Antidepressant benefit varies with the depressive syndrome and the clinical population. Based on a large number of negative studies, there is general agreement that the usefulness of antidepressants in dementia is questionable.\n\n**The efficacy of antidepressants in patients with dementia is doubtful, so an antidepressant should be continued only if it yields a measurable benefit.**\n"
+        "text": "Antidepressant benefit varies with the depressive syndrome and the clinical population. In dementia, improvement in depressive symptoms with medication can be difficult to distinguish from improvement with support and follow-up.\n\n**The efficacy of antidepressants in patients with dementia is doubtful, so an antidepressant should be continued only if it yields a measurable benefit.**\n"
       },
       {
         "options": [
@@ -237015,7 +237015,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Immobility, low intake, hypothyroidism and drugs can all contribute to the marked fecal loading on computed tomography (CT). Of the medication changes offered, only one removes a reversible contributor.\n\n**Anticholinergic drugs, including antipsychotics, are a risk factor for constipation with good (level 1) evidence, because they reduce gut smooth-muscle contractility through an antimuscarinic effect.** Gradually tapering quetiapine removes this contributor.\n\n**A. Taper quetiapine.** Antipsychotics are listed among the anticholinergic drugs that cause constipation; in some cases long-term neuroleptic use may result in chronic megacolon.\n**B. Reduce levothyroxine.** The thyroid-stimulating hormone (TSH) of 20.89 shows under-treated hypothyroidism, itself a risk factor for constipation; reducing the dose would worsen it.\n**C. Add sodium polystyrene sulfonate (Kayexalate).** Potassium-binding resin places older inpatients at risk of fecal impaction.\n**D. Add oral iron.** All types of oral iron supplements cause constipation; intravenous iron does not.\n\nReference · Hazzard 8e, pp. 1358–1359, 1361, Table 87-5.",
+    "explanation": "Immobility, low intake, hypothyroidism and drugs can all contribute to the marked fecal loading on computed tomography (CT).\n\n**Review the indication for quetiapine and gradually taper it if clinically appropriate.** Its anticholinergic effects can reduce gut motility and add to constipation in this immobile patient.\n\n**A. Taper quetiapine.** Some antipsychotics can slow transit through anticholinergic effects; in some cases long-term neuroleptic use may result in chronic megacolon.\n**B. Reduce levothyroxine.** The thyroid-stimulating hormone (TSH) of 20.89 shows under-treated hypothyroidism, itself a risk factor for constipation; reducing the dose would worsen it.\n**C. Add sodium polystyrene sulfonate (Kayexalate).** Potassium-binding resin places older inpatients at risk of fecal impaction.\n**D. Add oral iron.** Oral iron can worsen constipation. Reassess the cause of iron deficiency and the route of replacement while treating the fecal loading.\n\nReference · Hazzard 8e, pp. 1358–1359, 1361, Table 87-5.",
     "ref": "Hazzard 8e · p. 1359 · Table 87-5",
     "images": [
       "data/mcq/images/7234d33a920d694dac2b.png"
@@ -237070,7 +237070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Taper quetiapine.** Antipsychotics are listed among the anticholinergic drugs that cause constipation; in some cases long-term neuroleptic use may result in chronic megacolon."
+          "body": ". Taper quetiapine.** Some antipsychotics can slow transit through anticholinergic effects; in some cases long-term neuroleptic use may result in chronic megacolon."
         }
       ],
       [
@@ -237091,13 +237091,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add oral iron.** All types of oral iron supplements cause constipation; intravenous iron does not."
+          "body": ". Add oral iron.** Oral iron can worsen constipation. Reassess the cause of iron deficiency and the route of replacement while treating the fecal loading."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Immobility, low intake, hypothyroidism and drugs can all contribute to the marked fecal loading on computed tomography (CT). Of the medication changes offered, only one removes a reversible contributor.\n\n**Anticholinergic drugs, including antipsychotics, are a risk factor for constipation with good (level 1) evidence, because they reduce gut smooth-muscle contractility through an antimuscarinic effect.** Gradually tapering quetiapine removes this contributor.\n"
+        "text": "Immobility, low intake, hypothyroidism and drugs can all contribute to the marked fecal loading on computed tomography (CT).\n\n**Review the indication for quetiapine and gradually taper it if clinically appropriate.** Its anticholinergic effects can reduce gut motility and add to constipation in this immobile patient.\n"
       },
       {
         "options": [
@@ -241871,7 +241871,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily** — The reduced dose needs at least two of age 80 or older, weight below 60 kg or serum creatinine 1.5 mg/dL or higher; he has none. Keeping aspirin adds bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
+    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
     "ref": "Hazzard 8e · p. 1202-1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -241889,7 +241889,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add apixaban 2.5 mg twice daily** — The reduced dose needs at least two of age 80 or older, weight below 60 kg or serum creatinine 1.5 mg/dL or higher; he has none. Keeping aspirin adds bleeding risk."
+          "body": ". Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk."
         }
       ],
       [
