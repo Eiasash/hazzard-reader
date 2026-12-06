@@ -95,7 +95,7 @@ window.HazzardFlashcards = (() => {
     dialog.querySelector('p').textContent=pending.size===1?'Keep the flashcard from this highlight?':'Keep the '+pending.size+' flashcards from these highlights?';
     dialog.onclose=()=>{
       dialog.pending=null;
-      if(dialog.returnValue==='remove')removeHighlights([...pending]).catch(error=>window.alert(error.message));
+      if(dialog.returnValue==='remove')removeHighlights([...pending]).catch(error=>window.alert(HazzardHealth.plain(error,'The flashcards could not be removed. Try again.')));
     };
     if(!dialog.open){dialog.returnValue='keep';dialog.showModal();}
   }
@@ -342,7 +342,7 @@ window.HazzardFlashcards = (() => {
         loadCards(),
         next.order === 'missed' ? loadBank() : null,
         loadYieldOrder(),
-        HazzardStorage.ready
+        HazzardStorage.readyOrTimeout
       ]);
       if (request !== currentRequest || !isShowing()) return;
       const cards=[...personalCards(),...bundled];
@@ -417,7 +417,7 @@ window.HazzardFlashcards = (() => {
       saveSession();
       render(true);
     } catch (error) {
-      showError(error.message || 'The grade could not be saved. Free some storage and try again.');
+      showError(HazzardHealth.isQuota(error) ? 'The grade could not be saved. Free some storage and try again.' : HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
     } finally {
       saving = false;
       buttons.forEach(button => {button.disabled = !session?.revealed;});

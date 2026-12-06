@@ -18,16 +18,16 @@ window.HazzardDrugs = (() => {
     const path='data/drug-lookup.json';
     const early=window.HazzardEarlyFetch?.get(path);window.HazzardEarlyFetch?.delete(path);
     return pending=(early||fetch(path)).then(response => {
-      if (!response.ok) throw Error('Drug index unavailable. Reconnect and retry.');
-      return response.json();
+      if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
+      return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
     }).then(data => ({entries:data})).catch(error => { pending = null; throw error; });
   }
   async function loadEntry(entry){
     const file=entry.detailFile;
     if(!buckets.has(file)){
       const request=fetch(file).then(response=>{
-        if(!response.ok)throw Error('Drug references unavailable. Reconnect and retry.');
-        return response.json();
+        if(!response.ok)throw Object.assign(Error('Drug references unavailable. Reconnect and retry.'),{network:true});
+        return response.json().catch(error=>{throw Error('Drug references could not be read. Reload the reader and try again.',{cause:error});});
       }).catch(error=>{buckets.delete(file);throw error;});
       buckets.set(file,request);
     }
@@ -121,7 +121,7 @@ window.HazzardDrugs = (() => {
             });
           }
         }
-      }).catch(error=>{populatedRows.delete(row);rowPromises.delete(row);if(row.isConnected)body.textContent=error.message;});
+      }).catch(error=>{populatedRows.delete(row);rowPromises.delete(row);if(row.isConnected)body.textContent=HazzardHealth.plain(error,'Drug references could not be shown. Reload the reader and try again.');});
       rowPromises.set(row,promise);
       return promise;
     }
@@ -439,7 +439,7 @@ window.HazzardDrugs = (() => {
       status.textContent='Loading drug index…';
       try{data=await load();entriesById.clear();for(const entry of data.entries)entriesById.set(entry.id,entry);render();}
       catch(error){
-        status.textContent=error.message||'Drug index could not be loaded.';
+        status.textContent=HazzardHealth.plain(error,'Drug index could not be loaded. Reload the reader and try again.');
         const retry=el('button','Retry drug index');retry.onclick=open;results.replaceChildren(retry);
       }
     }

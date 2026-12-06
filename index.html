@@ -716,7 +716,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v445</small>
+  <small id="settingsVersion">Version v446</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -813,7 +813,7 @@ const manifestRequest=(window.HazzardEarlyFetch?.get('manifest.json')||fetch('ma
   if(!r.ok)throw Error('Chapter list unavailable');
   return r.json();
 }).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],loaded:true})).catch(()=>({chapters:[],order:[],loaded:false}));
-await HazzardStorage.ready;
+await HazzardStorage.readyOrTimeout;
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
@@ -842,7 +842,7 @@ try{
   }else{
     await HazzardMCQ.migrateSaved();
   }
-}catch(error){HazzardStorage.status.error='Saved-question recovery: '+error.message;}
+}catch(error){HazzardStorage.setError('migration','Saved questions could not be brought up to date. Your answers are unchanged.',error);}
 HazzardSimulation.startClock();
 // One best-effort request per document load; refusal must never block reading.
 async function refreshStorageProtection(){
@@ -857,7 +857,7 @@ $('#keepOnPhone').onclick=async()=>{
 };
 HazzardStorage.persistence.then(refreshStorageProtection);
 addEventListener('hazzard-storage-status',refreshStorageProtection);
-function snapshotStatus(){const status=HazzardStorage.status;$('#autoSaveStatus').textContent=status.error||(status.restored?'Recovered '+status.restored+' saved items automatically. ':'' )+(status.snapshotAt?'Automatic local snapshots: ready (last five copies).':'Automatic local snapshots: preparing.');}
+function snapshotStatus(){const status=HazzardStorage.status,skipped=status.skipped||[];$('#autoSaveStatus').textContent=(status.error||(status.restored?'Recovered '+status.restored+' saved items automatically. ':'' )+(status.snapshotAt?'Automatic local snapshots: ready (last five copies).':'Automatic local snapshots: preparing.'))+(skipped.length?' Automatic snapshots keep the last good copy of '+skipped.join(', ')+' until it is recovered.':'');}
 snapshotStatus();addEventListener('hazzard-storage-status',snapshotStatus);
 let dismissedRecovery='';
 function readerRecovery(){
@@ -894,7 +894,7 @@ let manifestChapters=manifestData.chapters,manifestLoaded=manifestData.loaded;
 
 const MOCK_KEY='hazzard-mock-v1',DRILL_KEY='hazzard-drills-v1',MISSED_KEY='hazzard-missed-v1';
 const chapterTextPromises=new Map();
-function loadChapterText(entry){if(!chapterTextPromises.has(entry.file))chapterTextPromises.set(entry.file,routeFetch('chapters/'+entry.file).then(r=>{if(!r.ok)throw new Error('Chapter unavailable');return r.text()}).catch(e=>{chapterTextPromises.delete(entry.file);throw e}));return chapterTextPromises.get(entry.file)}
+function loadChapterText(entry){if(!chapterTextPromises.has(entry.file))chapterTextPromises.set(entry.file,routeFetch('chapters/'+entry.file).then(r=>{if(!r.ok)throw Object.assign(new Error('Chapter unavailable'),{network:true});return r.text()}).catch(e=>{chapterTextPromises.delete(entry.file);throw e}));return chapterTextPromises.get(entry.file)}
 function escHtml(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 const macroYield=()=>new Promise(resolve=>setTimeout(resolve,0));
 async function buildChapterElement(chapter,yieldSteps=false){
@@ -920,6 +920,7 @@ async function chapterArticle(id,yieldSteps=false){
   const names={bank:'Question bank',mock:'Exam simulation',drugs:'Drugs',home:'Home'};
   if(names[id]){const title=document.createElement('h1');title.textContent=names[id];article.append(title);return article;}
   const entry=manifestChapters.find(c=>String(c.number)===id);
+  let fetchFailed=true;
   if(entry){
     try{
       const built=await buildChapterElement(id,yieldSteps);
@@ -929,13 +930,16 @@ async function chapterArticle(id,yieldSteps=false){
       edition.textContent=/^laws?$/.test(id)?'PRIMARY LAW':id==='articles'?'REQUIRED ARTICLES':'CHAPTER '+id.replace(/s$/,'')+' / HAZZARD';built.prepend(edition);
       if(!built.querySelector('h1'))throw Error('Missing chapter title');
       return built;
-    }catch{}
+    }catch(error){
+      fetchFailed=!navigator.onLine||HazzardHealth.isNetwork(error);
+      if(!fetchFailed)HazzardHealth.error('chapter build',error,{chapter:id});
+    }
   }
   article.dataset.notLoaded='true';
   const unknown=manifestLoaded&&!entry;
   const title=document.createElement('h1'),message=document.createElement('p'),home=document.createElement('a');
   title.textContent=unknown?'Page not found':'Chapter could not be loaded';
-  message.textContent=unknown?'This address is not in the reader.':'The chapter file is unavailable. Reconnect and try again.';
+  message.textContent=unknown?'This address is not in the reader.':fetchFailed?'The chapter file is unavailable. Reconnect and try again.':'This chapter failed to open (logged in Diagnostics). Reload the reader and try again.';
   home.href='?home=1';home.textContent='Home';
   if(!unknown){
     const actions=document.createElement('div');actions.className='home-actions';
@@ -1169,7 +1173,7 @@ let readingPage=false;
 const metadataRequests=new Map();
 function readingJSON(path){
   if(!metadataRequests.has(path)){
-    const request=routeFetch(path).then(r=>{if(!r.ok)throw Error('Reading metadata unavailable. Reconnect and reload.');return r.json();}).catch(error=>{metadataRequests.delete(path);throw error;});
+    const request=routeFetch(path).then(r=>{if(!r.ok)throw Object.assign(Error('Reading metadata unavailable. Reconnect and reload.'),{network:true});return r.json();}).catch(error=>{metadataRequests.delete(path);throw error;});
     metadataRequests.set(path,request);
   }
   return metadataRequests.get(path);
@@ -1189,6 +1193,7 @@ async function chapterMarkUnits(id){
 let retainedMarkIds=null,provenanceRegistry=emptyProvenance,highlightAliases=[];
 let highlightStorageKey='stage-a-highlights-v1:home';
 let highlightHistory=[],highlightLoadFailed=false,highlightSaveFailed=false,displaySaveFailed=false;
+const noteFailures=new Map(); // Note drafts that cannot be applied for a reason other than a full phone.
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 function unitScope(node){const base=node.closest('[data-claim]')?.dataset.claim||node.closest('[id]')?.id||node.tagName.toLowerCase();const cell=node.closest('td,th');return base+(cell?'|row:'+cell.closest('tr').querySelector('th')?.textContent.replace(/\s+/g,' ').trim()+'|'+cell.tagName:'')}
 function sentences(text){
@@ -2451,10 +2456,13 @@ function openNotebookUnplaced(targetCh){
 function updateStorageNotice(){
   const storageMessages=[];
   if(highlightLoadFailed)storageMessages.push('Saved highlights could not be read. The saved data has not been replaced.');
-  if(highlightSaveFailed)storageMessages.push('Highlight history could not be saved. Keep this page open.');
+  if(noteFailures.size)storageMessages.push('A highlight note was not saved: '+[...new Set(noteFailures.values())].join(' ')+' Back up the notebook to keep it, or discard it.');
+  else if(highlightSaveFailed)storageMessages.push('Highlight history could not be saved. Keep this page open.');
   if(displaySaveFailed)storageMessages.push('Display changes are not saved.');
   const storageText=storageMessages.join(' ');
   $('#highlightStorageStatus').textContent=storageText;$('#highlightStorageStatus').hidden=!storageText||!panel.open;
+  const discardButton=()=>{const b=document.createElement('button');b.type='button';b.className='notice-link';b.dataset.discardNote='';b.textContent='Discard note';b.onclick=discardFailedNotes;return b;};
+  if(noteFailures.size)$('#highlightStorageStatus').append(' ',discardButton());
   const notice=$('#readerNotice');
   const showUnplaced=activeUnplacedNotice&&activeUnplacedNotice.ch===cid&&!activeUnplacedNotice.dismissed&&activeUnplacedNotice.count>0;
   const readerParts=[];
@@ -2469,6 +2477,7 @@ function updateStorageNotice(){
   if(hasReaderNotice){
     const span=document.createElement('span');span.className='notice-text';span.textContent=readerParts.join(' ');
     notice.append(span);
+    if(noteFailures.size){const actions=document.createElement('span');actions.className='notice-actions';actions.append(discardButton());notice.append(actions);}
     if(showUnplaced){
       const actions=document.createElement('span');actions.className='notice-actions';
       const btn=document.createElement('button');btn.type='button';btn.className='notice-link';btn.textContent='View in Notebook';
@@ -2506,7 +2515,13 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
         }
       }
       out=merged;
-    }catch{}
+    }catch(error){
+      // An unreadable store takes this tab's copy in memory only (HazzardStorage leaves its bytes alone).
+      if(!HazzardStorage.blockedKeys().includes(key)){
+        HazzardHealth.error('highlight merge',error);
+        throw Error('Highlights changed in another tab. Reopen the chapter.');
+      }
+    }
   }
   HazzardStorage.setItem(key,JSON.stringify(out),opts);
   Object.defineProperty(saved,'_baseRaw',{value:localStorage.getItem(key),configurable:true});
@@ -4444,6 +4459,13 @@ function persistBook(saved,keptFlashIds=null){
 const draftSessionKey=HazzardAnswerHighlights.KEY;
 const pendingNoteNotice='Note pending. Free space, then leave the note to retry, or back up the notebook.';
 let noteDrafts=new Map(),pendingNoteTimer=0;
+function discardFailedNotes(){
+  if(!noteFailures.size||!confirm(noteFailures.size===1?'Discard the unsaved note? Its text will be lost.':'Discard '+noteFailures.size+' unsaved notes? Their text will be lost.'))return;
+  for(const key of noteFailures.keys())noteDrafts.delete(key);
+  noteFailures.clear();stashNoteDrafts();
+  if(!noteDrafts.size)highlightSaveFailed=false;
+  updateStorageNotice();
+}
 try{noteDrafts=new Map(JSON.parse(sessionStorage.getItem(draftSessionKey)||'[]'));}catch{}
 function stashNoteDrafts(){
   try{
@@ -4475,9 +4497,15 @@ function flushPendingNote(){
       }
       if(activeMark?.kind===job.kind&&activeMark.id===job.id&&readEditableStore(job.kind,job.id).storageKey===job.storageKey)activeMark.mark=mark;
       noteDrafts.delete(key);
+      noteFailures.delete(key);
     }catch(e){
-      highlightSaveFailed=true;updateStorageNotice();
-      flash(pendingNoteNotice,6000);
+      highlightSaveFailed=true;
+      if(HazzardHealth.isQuota(e)){noteFailures.delete(key);updateStorageNotice();flash(pendingNoteNotice,6000);}
+      else{
+        // Not a full phone: retrying cannot help. Say why, and offer Discard note (backups keep it meanwhile).
+        if(!noteFailures.has(key))HazzardHealth.error('note save',e);
+        noteFailures.set(key,HazzardHealth.plain(e,'The note could not be attached to its highlight.'));updateStorageNotice();
+      }
     }
   }
   stashNoteDrafts();
@@ -6111,16 +6139,25 @@ function validDeviceFileValue(key,raw){
   return false;
 }
 function downloadableNotebook(){
-  const file=captureNotebook();
+  const file=captureNotebook(true);
   for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
+  // A draft that cannot be applied goes beside storage, unchanged, so the file still downloads.
+  // Restore ignores the extra fields; stored values keep their exact format.
+  const pendingNotes=[];
   for(const job of noteDrafts.values()){
-    const store=JSON.parse(file.storage[job.storageKey]);
-    applyNoteDraft(store,job);file.storage[job.storageKey]=JSON.stringify(store);
+    try{
+      if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error('Highlight storage needs recovery.');
+      const store=JSON.parse(file.storage[job.storageKey]);
+      applyNoteDraft(store,job);file.storage[job.storageKey]=JSON.stringify(store);
+    }catch{pendingNotes.push({storageKey:job.storageKey,kind:job.kind,id:job.id,note:job.note,at:job.at});}
   }
+  if(pendingNotes.length)file.pendingNotes=pendingNotes;
+  const unsaved=mcq?.hasUnsaved?mcq.unsavedData?.():null;
+  if(unsaved)file.unsaved=unsaved;
   return file;
 }
-function captureNotebook(){
-  if(mcq?.hasUnsaved)throw Error('Some changes are not saved yet. Keep this page open.');
+function captureNotebook(allowUnsaved=false){
+  if(mcq?.hasUnsaved&&!allowUnsaved)throw Error('Some changes are not saved yet. Keep this page open.');
   const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;storage[key]=raw;}
   return {format:'hazzard-notebook-backup',version:1,exportedAt:new Date().toISOString(),storage};
 }
@@ -6239,8 +6276,8 @@ function recordSentBackup(receipt,message){
   try{
     localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
   }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
-  try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch{}
-  refreshBackupStatus();refreshSentStatus();notebookStatus(message);return true;
+  let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+  refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
 }
 confirmSent.onclick=()=>{
   if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
@@ -6277,9 +6314,10 @@ async function exportBackup(send,confirmed=false){
     mcq?.flushErrorRule?.();
     const failed=HazzardMCQ.failedErrorNoteIds;
     if(failed.length&&!confirmed){confirmFailedNotes(send,failed);return}
-    if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Keep this page open and try again.');
+    if(mcq?.hasUnsaved)try{mcq.save?.()}catch{}
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
+    const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
     notebook.storage[LAST_BACKUP_KEY]=String(at);
     const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
     const json=new Blob([JSON.stringify(notebook,null,2)]);
@@ -6293,8 +6331,8 @@ async function exportBackup(send,confirmed=false){
     const name=stem+(shareOpened?'.txt':'.json');
     if(!shareOpened)downloadBackup(new File([json],name,{type:'application/json'}));
     if(!send){
-      try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch{}
-      refreshBackupStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.');return;
+      let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+      refreshBackupStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.'+kept+dateNote);return;
     }
     const operation=shareOpened?'Share sheet opened.':'Download requested.';
     try{pendingSend={name,fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
@@ -6302,7 +6340,7 @@ async function exportBackup(send,confirmed=false){
     showPendingSend();
     try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
     catch{try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}notebookStatus(operation+' After sending, confirm in this tab before reloading.');return}
-    notebookStatus(operation+' After sending the file, confirm below.');
+    notebookStatus(operation+' After sending the file, confirm below.'+kept);
   }catch(error){notebookStatus(error.message||'The notebook could not be backed up. Please try again.')}
   finally{exportBusy=false;for(const button of buttons)button.disabled=false}
 }
@@ -6368,7 +6406,7 @@ $('#notebookBackupFile').onchange=async event=>{
     let result=plan();
     if(result.changes.length||result.invalid.length){
       await HazzardStorage.snapshot({preserveInvalid:true});
-      if(HazzardStorage.status.error&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.error);
+      if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
       // Answers saved while the snapshot was pending belong in both merge and rollback.
       result=plan();
     }
@@ -6774,10 +6812,11 @@ async function prepareReaderUpdate(){
   await HazzardFlashcards.flush();
   mcq?.remember();
   mcq?.save();
+  if(noteFailures.size)throw Error('A highlight note could not be saved. Back up the notebook (the file keeps the note), then tap Discard note in Settings and update.');
   if(mcq?.hasUnsaved||highlightSaveFailed||displaySaveFailed)throw Error('Some changes are not saved. Keep this page open and save them before updating.');
   if(!copy.dataset.notLoaded&&rememberPlace()===false)throw Error('Progress could not be saved. Keep this page open and try again.');
   await HazzardStorage.flush();
-  if(HazzardStorage.status.error&&HazzardStorage.snapshotsAvailable!==false)throw Error(HazzardStorage.status.error);
+  if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw Error(HazzardStorage.status.snapshotError);
 };
 $('#appearanceStatus').addEventListener('toggle',()=>{if($('#appearanceStatus').open)setPanelExpanded(true);requestAnimationFrame(viewport)});
 addEventListener('hazzard-place-recovered',()=>refreshRecoveredReader(PLACE_KEY));
@@ -8013,9 +8052,21 @@ await router.start(renderRoute,leaveRoute,captureRouteSnapshot);
 window.HazzardPrepareUpdate=prepareReaderUpdate;
 delete document.documentElement.dataset.resolvingRoot;
 schedulePointMigration();
+readyAnnounced=true;
 dispatchEvent(new Event('hazzard-reader-ready'));
 };
-const onBootError=error=>{delete document.documentElement.dataset.resolvingRoot;const message=document.createElement('p');message.setAttribute('role','alert');message.textContent=error.message||'Reader could not load. Reconnect and reload.';document.getElementById('copy')?.prepend(message);};
+let readyAnnounced=false;
+const onBootError=error=>{
+  delete document.documentElement.dataset.resolvingRoot;
+  try{HazzardHealth.error('boot',error);}catch{}
+  console.error('Reader start failed:',error);
+  const message=document.createElement('p');message.setAttribute('role','alert');
+  message.textContent=navigator.onLine?'The reader could not finish opening. Reload the page; your notebook is safe.':'The reader could not finish opening offline. Reconnect and reload; your notebook is safe.';
+  document.getElementById('copy')?.prepend(message);
+  // Keep Update and the offline status working: they only need the snapshot queue flushed.
+  if(!window.HazzardPrepareUpdate)window.HazzardPrepareUpdate=async()=>{await window.HazzardStorage?.flush();};
+  if(!readyAnnounced){readyAnnounced=true;dispatchEvent(new Event('hazzard-reader-ready'));}
+};
 if(document.readyState==='loading')addEventListener('DOMContentLoaded',()=>bootReader().catch(onBootError),{once:true});
 else bootReader().catch(onBootError);
 }</script>
