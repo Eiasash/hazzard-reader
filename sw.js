@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v441'; // Three exam-cited sources checked in full: Lee 2020, Swanson & Robinson 2020, James 2021.
+const CACHE_VERSION = 'v442'; // Interface: Home tidied (three shortcut tiles, one card style, Exam coverage open), Quick revision / Full summary switch, clearer tabs and explanations.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
