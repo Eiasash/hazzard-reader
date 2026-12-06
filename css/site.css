@@ -239,7 +239,7 @@ html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revisio
 /* v447 Chapters list: compact pills drawn inside the full 44 px touch cell, text matching the row. */
 html body #library #chapterRows .chapter-actions{gap:4px 12px}
 html body #library #chapterRows .chapter-actions>a.chapter-read,html body #library #chapterRows .chapter-actions .reading-toggle{position:relative;isolation:isolate;min-width:0;padding:0 calc(14px * var(--fs,1));border-color:transparent!important;background:transparent!important;font-size:var(--type-label)}
-html body #library #chapterRows .chapter-actions>a.chapter-read::before,html body #library #chapterRows .chapter-actions .reading-toggle::before{content:"";position:absolute;z-index:-1;inset:6px 0;border-radius:999px}
+html body #library #chapterRows .chapter-actions>a.chapter-read::before,html body #library #chapterRows .chapter-actions .reading-toggle::before{content:"";position:absolute;z-index:-1;inset:3px 0;border-radius:999px}
 html body #library #chapterRows .chapter-actions>a.chapter-read::before{background:var(--accent)}
 html body #library #chapterRows .chapter-actions .reading-toggle::before{border:1px solid var(--control);background:var(--surface)}
 html body #library #chapterRows .chapter-actions .reading-toggle[aria-pressed="true"]::before{border-color:var(--accent);background:var(--accent-soft)}
