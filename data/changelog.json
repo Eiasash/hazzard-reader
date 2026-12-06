@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v450",
+      "date": "2026-12-06",
+      "changes": [
+        "Item 3: all 969 table and figure crops matched against the printed pages; 28 re-cut from the page pixels, upright, with caption and footnotes (cut-off footnotes or source lines in ch36, 48, 66, 71; missing captions in ch99; cut table edges in ch18, 75, 77, 105, 106, 107; slivers of page numbers or side tabs removed in ch18, 32, 34, 35, 71, 86; a cut axis label in ch2)",
+        "Memory aids in Quick revision: slash-packed word pairs written as words (1,446 groups in 1,006 lines, e.g. prostate, stricture or severe cystocele); units, drug combinations, acronyms and official names left as they are"
+      ]
+    },
+    {
       "version": "v449",
       "date": "2026-12-06",
       "changes": [
