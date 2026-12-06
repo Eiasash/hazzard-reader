@@ -261,3 +261,19 @@ html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]
 /* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */
 .sim-actions>button[data-sim="submit"]{margin-inline-start:auto;border-color:var(--mcq-wrong,#9b352e);color:var(--mcq-wrong,#9b352e);background:transparent}
 .sim-actions:has(>button[data-sim="submit"]){display:flex;flex-wrap:wrap;gap:6px}
+
+/* v454 (Eias, 06.12): phones get a slimmer bottom bar and lighter fast-scroll buttons. */
+@media (max-width:899px){
+  :root{--tabs-height:calc(40px + 6px * var(--fs,1) + env(safe-area-inset-bottom,0px))}
+  #bottomSlot #appTabs{block-size:calc(40px + 6px * var(--fs,1) + env(safe-area-inset-bottom,0px))!important;max-block-size:calc(40px + 6px * var(--fs,1) + env(safe-area-inset-bottom,0px))!important;height:calc(40px + 6px * var(--fs,1) + env(safe-area-inset-bottom,0px))!important;padding-block:1px max(1px,env(safe-area-inset-bottom,0px))!important}
+  #bottomSlot #appTabs button{min-block-size:0!important;min-height:0!important;padding-block:1px!important;gap:1px!important;line-height:1.05}
+  #bottomSlot #appTabs svg{width:20px;height:20px}
+  #fastScroll{width:36px;right:max(2px,env(safe-area-inset-right,0px))}
+  #fastScroll.is-visible{opacity:.55}
+  #fastScroll.is-visible:is(:hover,:focus-within),#fastScroll.is-visible:has(:active){opacity:1}
+  #fastScrollTop,#fastScrollBottom{width:36px;height:36px;min-width:36px;min-height:36px;font-size:calc(15px * var(--fs,1))}
+  #fastScrollTrack{width:36px}
+  #fastScrollThumb{width:32px}
+  #fastScrollTrack::before{right:6px}
+  #fastScrollThumb::after{right:3px;width:9px}
+}

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v453'; // A file that fails to load at start shows a Retry panel instead of an empty page.
+const CACHE_VERSION = 'v454'; // Phones: slimmer bottom bar, smaller see-through fast-scroll buttons.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
