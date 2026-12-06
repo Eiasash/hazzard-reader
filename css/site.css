@@ -129,7 +129,7 @@ body.revision-focus #copy>#chapter-cram{order:4}
 body.revision-focus #chapter-cram>summary{position:relative;color:transparent}
 body.revision-focus #chapter-cram>summary::marker{color:var(--ink)}
 body.revision-focus #chapter-cram>summary::after{content:"Memory aids";position:absolute;inset-inline-start:calc(12px + 1.25em);color:var(--ink)}
-body.revision-focus #copy section.memory-aid[data-revision-placed]{margin:.5em 0 1em;padding:.55em .75em;border:1px solid var(--rule);border-radius:8px;background:var(--paper,transparent);font:400 var(--type-label)/1.45 var(--ui)}
+body.revision-focus #copy section.memory-aid[data-revision-placed]{margin:.75em 0 1em;padding:.75em 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:transparent;font:400 var(--type-label)/1.45 var(--ui)}
 body.revision-focus #copy section.memory-aid[data-revision-placed] h3{font:700 var(--type-control)/1.4 var(--ui);margin:0 0 6px}
 body.revision-focus #copy li.revision-repeat{display:none}
 body.revision-focus #copy>#chapter-cram.revision-all-placed{display:none!important}
@@ -236,3 +236,12 @@ html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revisio
 #desk .home-shortcuts a{background:transparent;border-color:var(--rule)}
 #desk .home-coverage{background:transparent}
 #desk .home-coverage summary h2{font-size:var(--type-control)}
+/* v447 Chapters list: compact pills drawn inside the full 44 px touch cell, text matching the row. */
+html body #library #chapterRows .chapter-actions{gap:4px 12px}
+html body #library #chapterRows .chapter-actions>a.chapter-read,html body #library #chapterRows .chapter-actions .reading-toggle{position:relative;isolation:isolate;min-width:0;padding:0 calc(14px * var(--fs,1));border-color:transparent!important;background:transparent!important;font-size:var(--type-label)}
+html body #library #chapterRows .chapter-actions>a.chapter-read::before,html body #library #chapterRows .chapter-actions .reading-toggle::before{content:"";position:absolute;z-index:-1;inset:6px 0;border-radius:999px}
+html body #library #chapterRows .chapter-actions>a.chapter-read::before{background:var(--accent)}
+html body #library #chapterRows .chapter-actions .reading-toggle::before{border:1px solid var(--control);background:var(--surface)}
+html body #library #chapterRows .chapter-actions .reading-toggle[aria-pressed="true"]::before{border-color:var(--accent);background:var(--accent-soft)}
+html body #library #chapterRows .library-exams .exam-count-toggle{font-size:var(--type-label)}
+html body #chapterRows .library-row>.library-status{font-size:max(12px,var(--type-label))}
