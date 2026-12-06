@@ -74,7 +74,7 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 ### Physiology & normal aging changes
 - T4 is the major secreted hormone, at **11×** the secretion rate of T3; only **0.04%** of T4 and **0.4%** of T3 circulate free (biologically active) — the rest is protein-bound (TBG, prealbumin, albumin) (p1545).
 - Free T4 is preferred over total T4 for assessment, since binding-protein levels vary (p1545).
-- TSH gradually **rises** with normal aging in euthyroid people without thyroid disease — this is NOT occult thyroid failure (free T4 stays normal) (p1546). *Asked September 2024.*
+- TSH gradually **rises** with normal aging in euthyroid people without thyroid disease — this is NOT occult thyroid failure (free T4 stays normal) (p1546). *Asked June 2026 Basic, September 2024.*
 - With normal aging, T4 production falls from **80 to 60 μg/day**, T3 production falls from **30 to 20 μg/day**, and the half-life of T4 rises from **7 to 9 days** by age **80 and older**, while TBG concentration does **not** change with age (p1546).
 - The upper limit of normal TSH shifts with age from **3.6 mIU/L** at ages **20 to 29** to **7.5 mIU/L** at age **80 and older** in populations free of thyroid disease (p1554).
 
@@ -83,7 +83,7 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 - With a normal underlying thyroid, amiodarone may cause **transient TSH elevation** with chronically higher free T4 and lower T3, changes that do not require intervention (p1547). *Asked December 2021.*
 - Amiodarone-induced hypothyroidism in underlying Hashimoto thyroiditis is **often reversible** with cessation of amiodarone (p1548). **Tyrosine kinase inhibitors** (such as **sunitinib**) and **checkpoint inhibitor immunotherapy** (such as **pembrolizumab**) can each cause hypothyroidism that **may be preceded by a destructive thyroiditis**, and hypothyroidism also occurs with **thalidomide** use (Table 98-1, pp1547–1548, 1552).
 - High-dose corticosteroids and dopamine can each suppress TSH without true thyroid dysfunction — relevant in hospitalized patients (p1548).
-- Table 98-1 lists **dopamine, glucocorticoids, octreotide and bexarotene** as drugs that decrease TSH secretion; **lithium** sits instead under drugs that increase or decrease thyroid hormone secretion (p1547). *Asked June 2025.*
+- Table 98-1 lists **dopamine, glucocorticoids, octreotide and bexarotene** as drugs that decrease TSH secretion; **lithium** sits instead under drugs that increase or decrease thyroid hormone secretion (p1547). *Asked June 2025 Basic, June 2025.*
 - Nonthyroidal illness ("euthyroid sick") syndrome: low T3 first, then low free T4, then mild low TSH in the sickest patients; the full abnormal constellation carries **80%** mortality (p1548). Do not treat with thyroid hormone.
 - During recovery from nonthyroidal illness TSH rises and may be read as overt or subclinical hypothyroidism; when the patient is improving clinically, **repeat thyroid tests as an outpatient** rather than starting levothyroxine (p1548). *Asked June 2026, 2020.*
 
@@ -101,19 +101,19 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 
 ### Hypothyroidism
 - Overt hypothyroidism is defined by a high TSH with low free T4 and has a prevalence of **1% to 2%** in older adults; T3 is not useful for assessing hypothyroidism (p1551).
-- Serum **TSH** is the initial diagnostic test for hypothyroidism; measure both TSH and free T4 when central hypothyroidism is a clinical consideration (p1552). *Asked June 2025.*
+- Serum **TSH** is the initial diagnostic test for hypothyroidism; measure both TSH and free T4 when central hypothyroidism is a clinical consideration (p1552). *Asked June 2025 Basic, June 2025.*
 - Only **2 of 24** signs exceed 50% prevalence in older hypothyroid patients: fatigue (**68%**) and weakness (**53%**) (p1551).
 - Overt hypothyroidism and overt hyperthyroidism may be difficult to recognize in older people, but both **always require treatment** (p1545). *Asked June 2025.*
 - Full replacement dose in older adults is **lower** than the young-adult **1.6 μg/kg/day**. Hazzard gives **25- and 50-μg tablets** as reasonable starting doses in older adults (p1552).
   > Current practice (not the book): ATA section 4b recommends **12.5–25 μg/day** initially in patients with known CAD, with gradual titration to symptoms and TSH. [ATA, section 4b](https://doi.org/10.1089/thy.2014.0028).
-- TSH is usually checked **6 weeks** after starting levothyroxine (six half-lives), though older patients may need **7 to 8 weeks** to reach steady state; target TSH toward the upper-normal range, up to **4 to 6 mU/L** in patients older than **80 years** (p1552).
+- TSH is usually checked **6 weeks** after starting levothyroxine (six half-lives), though older patients may need **7 to 8 weeks** to reach steady state; target TSH toward the upper-normal range, up to **4 to 6 mU/L** in patients older than **80 years** (p1552). *Asked June 2025.*
 - Levothyroxine dose increments may be as high as **25 μg** initially, with finer **12-μg** increments preferred once the dose is above **75 to 100 μg**, and TSH testing need only be performed **annually** once levels stabilize (p1552). **T3 or desiccated thyroid** hormones should **not** be used for replacement in older people due to the risk of adverse cardiac effects from **supraphysiologic T3** concentrations, and **antithyroid antibody** measurement is **not** indicated for diagnostic assessment of hypothyroidism (p1552).
 - The intravenous levothyroxine dose is **75%** of the oral dose (p1552).
 - Missing **1 dose per week** on a **112-μg** daily regimen lowers the effective average dose to **96 μg/day**, so check adherence before assuming disease progression when TSH fluctuates (p1552).
 - Levothyroxine absorption is reduced by **calcium carbonate and oral iron** (binding in the gut) and by **proton pump inhibitors**; **carbamazepine**, phenobarbital, phenytoin and rifampin instead increase its metabolism (p1553). *Asked May 2024.*
 - Up to **40%** of older adults on thyroid hormone replacement have a low TSH (iatrogenic overreplacement) — risk mirrors endogenous hyperthyroidism (AF, bone loss) (p1552).
 - Myxedema coma occurs almost exclusively in older people and coma is not required: expect **hypothermia, bradycardia and hypoventilation**, commonly altered mental status, and sometimes hyponatremia, hypoglycemia and raised muscle creatine kinase (p1552). *Asked June 2025, 2020.*
-- In myxedema coma, take serum for cortisol and then start **intravenous hydrocortisone**: thyroid hormone given without hydrocortisone can precipitate adrenal crisis; hydrocortisone may be stopped if the cortisol level is adequate (p1553). *Asked June 2025, 2020.*
+- In myxedema coma, take serum for cortisol and then start **intravenous hydrocortisone**: thyroid hormone given without hydrocortisone can precipitate adrenal crisis; hydrocortisone may be stopped if the cortisol level is adequate (p1553). *Asked June 2025 Basic, June 2025, 2020.*
 - Myxedema coma: give levothyroxine **200 to 400 μg** initially, then **75 to 100 μg daily**; adding T3 risks acute cardiac effects and is generally discouraged in an older patient, and sedatives should be especially avoided (p1553). *Asked June 2025, 2020.*
 - Subclinical hypothyroidism (high TSH with normal free T4) affects **4%** of the general population and about **10%** of adults aged **65 years or older**. Retest in **1 to 3 months** if the initial TSH is **4.5 to 14.9 mIU/mL** in the text, or in **1 to 2 weeks** if **15.0 mIU/mL or higher** (p1553). *[sic — Figure 98-4 on p1554 gives the clinical unit mU/L.]*
 - A TSH of **10 mIU/L or higher** predicts cardiovascular mortality, coronary heart disease, and heart failure, while a TSH of **7 mIU/L or higher** predicts cardiovascular mortality (p1553). Per Figure 98-4 for adults aged **65 years or older**, treat if TSH is persistently **10.0 mU/L or higher** and consider treatment at **7.0 to 9.9 mU/L** (pp1553–1554). *(Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)*

@@ -372,7 +372,7 @@ Tested: [September 2024 Q57](?chapter=bank&q=mcq-7f8661f001992e760b345025) · [J
 
 - Taking AChEIs **with food** can ease gastrointestinal upset; bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are triggers to **deprescribe** (<a href="?chapter=59#p911">p911</a>). *Asked June 2023.*
 
-- Table 59-7 lists **insomnia**, bradycardia, heart block and syncope with **donepezil** (<a href="?chapter=59#p912">p912</a>). *Asked June 2026, May 2024, June 2022, 2020.*
+- Table 59-7 lists **insomnia**, bradycardia, heart block and syncope with **donepezil** (<a href="?chapter=59#p912">p912</a>). *Asked June 2026 Basic, June 2026, May 2024, June 2022, 2020.*
 
 - **Memantine**, an NMDA-receptor antagonist, is approved for **moderate-to-severe** AD; adding it to an AChEI has not been shown to be superior to either drug alone (<a href="?chapter=59#p911">p911</a>). *Asked December 2021.*
 

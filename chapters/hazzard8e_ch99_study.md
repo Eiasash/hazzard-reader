@@ -316,7 +316,7 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 - Insulin sensitivity falls with age largely because of **increased central body fat** and reduced physical activity; little effect of aging itself remains once body composition and activity are controlled (<a href="?chapter=99#p1564">p1564</a>). *Asked September 2024.*
 
-- In the Diabetes Prevention Program, intensive lifestyle intervention reduced progression to diabetes by **more than 70%** over **3 years** in adults **older than 60 years**, despite achieving only **5% to 7%** weight loss (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>).
+- In the Diabetes Prevention Program, intensive lifestyle intervention reduced progression to diabetes by **more than 70%** over **3 years** in adults **older than 60 years**, despite achieving only **5% to 7%** weight loss (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>). *Asked May 2024.*
 
 - **Metformin**, also tested in that trial, was effective in slowing progression in younger adults but had **somewhat less effect** in people older than age **60** (<a href="?chapter=99#p1566">p1566</a>). *Asked May 2024.*
 
@@ -324,11 +324,11 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Presentation and complications**
 
-- Because type 2 diabetes may go undetected for years, some older adults first present with a complication: visual loss with retinopathy, proteinuria, or **symptomatic peripheral neuropathy** (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025.*
+- Because type 2 diabetes may go undetected for years, some older adults first present with a complication: visual loss with retinopathy, proteinuria, or **symptomatic peripheral neuropathy** (<a href="?chapter=99#p1566">p1566</a>). *Asked June 2025 Basic, June 2025.*
 
 - Diabetic retinopathy may begin to develop as early as **7 years** before type 2 diabetes is diagnosed (<a href="?chapter=99#p1563">p1563</a>). *Asked June 2025.*
 
-- Neuropathy syndromes include focal mononeuropathies, especially of the **oculomotor nerve (cranial nerve III)** with diplopia and ptosis, and **autonomic neuropathy**: gastroparesis, bladder dysfunction with incontinence, erectile dysfunction, resting tachycardia, silent myocardial ischemia (<a href="?chapter=99#p1573">p1573</a>). *Asked June 2026, June 2025.*
+- Neuropathy syndromes include focal mononeuropathies, especially of the **oculomotor nerve (cranial nerve III)** with diplopia and ptosis, and **autonomic neuropathy**: gastroparesis, bladder dysfunction with incontinence, erectile dysfunction, resting tachycardia, silent myocardial ischemia (<a href="?chapter=99#p1573">p1573</a>). *Asked June 2026 Basic, June 2026, June 2025.*
 
 - **Albuminuria** predicts prognosis and is used to monitor response to therapy; an elevated serum creatinine is a poor prognostic sign, meaning substantial, irreversible kidney damage is already established (<a href="?chapter=99#p1567">p1567</a>). *Asked September 2024.*
 
@@ -340,7 +340,7 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Goals and vascular prevention**
 
-- Endocrine Society A1C targets depend on health tier and whether the patient takes a hypoglycemia-risk drug (insulin, a sulfonylurea, or a glinide): for good health, **below 7.5%** without risk drugs and **7.0% to below 7.5%** with risk drugs; for intermediate health, **below 8.0%** without risk drugs and **7.5% to below 8.0%** with risk drugs; and for poor health, **below 8.5%** without risk drugs and **8.0% to below 8.5%** with risk drugs (<a href="?chapter=99#p1571">p1571</a>). *Asked June 2026, June 2025.*
+- Endocrine Society A1C targets depend on health tier and whether the patient takes a hypoglycemia-risk drug (insulin, a sulfonylurea, or a glinide): for good health, **below 7.5%** without risk drugs and **7.0% to below 7.5%** with risk drugs; for intermediate health, **below 8.0%** without risk drugs and **7.5% to below 8.0%** with risk drugs; and for poor health (any one of: an end-stage medical condition, **moderate to severe dementia**, dependence in **2 or more activities of daily living**, or **residence in a long-term nursing facility**), **below 8.5%** without risk drugs and **8.0% to below 8.5%** with risk drugs (<a href="?chapter=99#p1571">p1571</a>). *Asked June 2026, June 2025.*
 
 - Current practice (not the book): ADA Standards of Care (Older Adults), 2026: healthy, A1C <7.0–7.5% and BP <130/80 mm Hg; complex/intermediate, A1C <8.0% and BP <130/80 mm Hg; very complex/poor health, avoid reliance on A1C and focus on avoiding hypoglycemia and symptomatic hyperglycemia, with a more relaxed BP goal such as <140/90 mm Hg.
 
@@ -371,15 +371,15 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 
 **Hypoglycemia and hyperglycemic crises**
 
-- Hypoglycemia risk factors: **insulin or a sulfonylurea**, impaired autonomic function, diminished glucagon secretion, kidney or liver failure, cognitive disorder, **impaired vision or hearing**, impaired mobility or hand dexterity, irregular nutrition, alcohol or sedatives, polypharmacy (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, June 2023.*
+- Hypoglycemia risk factors: **insulin or a sulfonylurea**, impaired autonomic function, diminished glucagon secretion, kidney or liver failure, cognitive disorder, **impaired vision or hearing**, impaired mobility or hand dexterity, irregular nutrition, alcohol or sedatives, polypharmacy (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, June 2023 Basic, June 2023.*
 
 - Insulin is partly cleared by the **kidney**, so renal insufficiency prolongs insulin exposure and the dose must often be **reduced substantially** (<a href="?chapter=99#p1584">p1584</a>). *Asked December 2021.*
 
 - Current practice (not the book): Once-daily basal insulin is reasonable when insulin is needed. To simplify: basal insulin in the morning; stop prandial insulin of ≤10 units/dose and add a noninsulin agent; never use rapid- or short-acting insulin at bedtime (ADA Standards of Care, 2026).
 
-- **Hyperosmolar coma (HHS)** occurs primarily in older people: marked hyperglycemia, hyperosmolality, **severe volume depletion with renal insufficiency**, and no ketoacidosis (any acidosis is lactic); mortality is high because of the precipitating illness (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2023.*
+- **Hyperosmolar coma (HHS)** occurs primarily in older people: marked hyperglycemia, hyperosmolality, **severe volume depletion with renal insufficiency**, and no ketoacidosis (any acidosis is lactic); mortality is high because of the precipitating illness (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2023 Basic, June 2023.*
 
-- In hyperosmolar coma, give insulin but focus on **volume and sodium replacement** and on the underlying illness; glucose can fall precipitously as volume and renal function recover (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026.*
+- In hyperosmolar coma, give insulin but focus on **volume and sodium replacement** and on the underlying illness; glucose can fall precipitously as volume and renal function recover (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026 Basic, June 2026.*
 
 ## Israeli context
 

@@ -253,7 +253,7 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 
 - In clinical trials after SAH, oral nimodipine **60 mg every 4 hours** reduced delayed ischemia and mortality (<a href="?chapter=62#p978">p978</a>).
 
-- Hydrocephalus after SAH: the acute form (first day or two) requires ventricular drainage; the delayed form may require **ventriculoperitoneal shunting** (<a href="?chapter=62#p978">p978</a>). *Asked June 2023.*
+- Hydrocephalus after SAH: the acute form (first day or two) requires ventricular drainage; the delayed form presents **several days to weeks** after the SAH and may require **ventriculoperitoneal shunting** (<a href="?chapter=62#p978">p978</a>). *Asked June 2023.*
 
 - Current practice (not the book): for persistent or progressive symptoms with chronic hydrocephalus, NICE NG228 advises considering CSF drainage or diversion; if the likely benefit of permanent diversion is uncertain, consider a trial of temporary drainage.
 
