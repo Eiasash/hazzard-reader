@@ -2725,7 +2725,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "A febrile nursing-home resident often has asymptomatic bacteriuria even when fever arises from another organ, so a new localizing urinary sign is needed to support UTI. **New gross hematuria paired with fever points toward a symptomatic urinary tract infection.**\n\n**A. Gross hematuria.** Visible blood is a localizing urinary sign in long-term-care UTI criteria, though other causes of bleeding also merit evaluation.\n**B. Urosepsis three months ago.** A prior episode informs past history but provides no localizing urinary sign for the current fever.\n**C. Urinary retention.** Incomplete bladder emptying predisposes to infection and warrants evaluation for obstruction or drug effects, but is not itself a standard localizing UTI criterion.\n**D. Cloudy urine.** Urine appearance changes with hydration, diet, medication, or colonization and does not differentiate symptomatic UTI from asymptomatic bacteriuria.\n\nReference · Hazzard 8e, pp. 1703–1707, Tables 106-3 and 106-4.\n\nKey note: Hazzard 8e lists new gross hematuria—not urinary retention or cloudy urine—among the localizing urinary features paired with fever for suspected UTI in long-term-care residents, and states that changes in urine appearance alone do not indicate UTI (pp. 1705–1707, Tables 106-3 and 106-4).",
+    "explanation": "A positive urine culture in a nursing-home resident may reflect asymptomatic bacteriuria. **In a resident without an indwelling catheter, new gross hematuria accompanying fever is a localizing clue to symptomatic urinary tract infection (UTI).** Assess the patient for other explanations for the fever and bleeding.\n\n**A. Gross hematuria.** Visible blood is a localizing urinary sign in long-term-care UTI criteria, though other causes of bleeding also merit evaluation.\n**B. Urosepsis three months ago.** A prior episode informs past history but provides no localizing urinary sign for the current fever.\n**C. Urinary retention.** Incomplete bladder emptying predisposes to infection and warrants evaluation for obstruction or drug effects, but is not itself a standard localizing UTI criterion.\n**D. Cloudy urine.** Urine appearance changes with hydration, diet, medication, or colonization and does not differentiate symptomatic UTI from asymptomatic bacteriuria.\n\nReference · Hazzard 8e, pp. 1703–1707, Tables 106-3 and 106-4.\n\nKey note: Hazzard 8e lists new gross hematuria—not urinary retention or cloudy urine—among the localizing urinary features paired with fever for suspected UTI in long-term-care residents, and states that changes in urine appearance alone do not indicate UTI (pp. 1705–1707, Tables 106-3 and 106-4).",
     "ref": "Hazzard 7e · p. 1977",
     "images": [],
     "topic": 27,
@@ -2783,7 +2783,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A febrile nursing-home resident often has asymptomatic bacteriuria even when fever arises from another organ, so a new localizing urinary sign is needed to support UTI. **New gross hematuria paired with fever points toward a symptomatic urinary tract infection.**\n"
+        "text": "A positive urine culture in a nursing-home resident may reflect asymptomatic bacteriuria. **In a resident without an indwelling catheter, new gross hematuria accompanying fever is a localizing clue to symptomatic urinary tract infection (UTI).** Assess the patient for other explanations for the fever and bleeding.\n"
       },
       {
         "options": [
@@ -3837,7 +3837,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Statin-associated muscle symptoms range from aching with normal creatine kinase (CK) to severe muscle breakdown. **Concurrent amiodarone can increase myopathy risk in a patient taking high-dose atorvastatin.**\n\n**A. Rhabdomyolysis in about 1%** — This overestimates severe muscle breakdown. Rhabdomyolysis is much rarer than uncomplicated muscle pain. Its frequency depends on dose, interacting drugs and how long patients are observed.\n**B. Most cases in the first month** — Symptoms can develop after months of treatment. In one patient series, the median time to onset was six months.\n**C. Elevated CK in up to 10%** — The 5–10% estimate describes aching or cramps with normal CK. A CK rise is considerably less common.\n**D. Higher risk with amiodarone** — Amiodarone can inhibit the CYP3A4 pathway used to clear atorvastatin. Greater statin exposure, especially at high doses, increases the risk of muscle injury.\n\nReference · Hazzard 8e, p. 1598.",
+    "explanation": "Statin-associated muscle symptoms range from aching with normal creatine kinase (CK) to severe muscle breakdown. **Concurrent amiodarone can increase myopathy risk in a patient taking high-dose atorvastatin.**\n\n**A. Rhabdomyolysis in about 1%** — This overestimates severe muscle breakdown. Rhabdomyolysis is much rarer than uncomplicated muscle pain. Its frequency depends on dose, interacting drugs and how long patients are observed.\n**B. Most cases in the first month** — Symptoms can develop after months of treatment. In one patient series, the median time to onset was six months.\n**C. Elevated CK in up to 10%** — The 5–10% estimate describes aching or cramps with normal CK. A CK rise is considerably less common.\n**D. Higher risk with amiodarone** — Amiodarone can inhibit the cytochrome P450 3A4 pathway used to clear atorvastatin. Greater statin exposure, especially at high doses, increases the risk of muscle injury.\n\nReference · Hazzard 8e, p. 1598.",
     "ref": "Hazzard 7e · p. 1847",
     "images": [],
     "topic": 8,
@@ -3881,7 +3881,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher risk with amiodarone** — Amiodarone can inhibit the CYP3A4 pathway used to clear atorvastatin. Greater statin exposure, especially at high doses, increases the risk of muscle injury."
+          "body": ". Higher risk with amiodarone** — Amiodarone can inhibit the cytochrome P450 3A4 pathway used to clear atorvastatin. Greater statin exposure, especially at high doses, increases the risk of muscle injury."
         }
       ]
     ],
@@ -10442,7 +10442,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Depression can accompany Alzheimer disease (AD) and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n\n**A. Most people with AD have depression.** Depressive symptoms affect more than 30% of people with AD. That estimate does not support assuming a majority.\n**B. Fewer sleep and appetite changes.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. Increased irritability.** A new tendency to become frustrated or angry can prompt assessment for depression.\n**D. Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is the characteristic early clue among these choices.\n\nReference · Hazzard 8e, p. 901.",
+    "explanation": "Depression can accompany Alzheimer disease (AD) and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n\n**A. Most people with AD have depression.** Depressive symptoms affect more than 30% of people with AD. That estimate does not support assuming a majority.\n**B. Fewer sleep and appetite changes.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. Increased irritability.** A new tendency to become frustrated or angry can prompt assessment for depression.\n**D. Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is a characteristic early clue, particularly when it represents a change from baseline.\n\nReference · Hazzard 8e, p. 901.",
     "ref": "Hazzard 7e · p. 998-999",
     "images": [],
     "topic": 6,
@@ -10481,7 +10481,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is the characteristic early clue among these choices."
+          "body": ". Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is a characteristic early clue, particularly when it represents a change from baseline."
         }
       ]
     ],
@@ -11531,7 +11531,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Antipsychotics increase mortality in older adults with dementia. A positive delirium screen also calls for finding and treating reversible triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n\n**A. Quetiapine.** Quetiapine carries a relatively low risk of extrapyramidal symptoms and does not worsen tremor and rigidity in most patients.\n**B. Haloperidol.** Haloperidol carries a high risk of extrapyramidal symptoms and higher mortality than several atypical agents; later observational data have also linked antipsychotics with venous thromboembolism, though cardiovascular and cerebrovascular mortality is the primary established risk.\n**C. Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, prolongation of the corrected QT interval, cerebrovascular events, and mortality in dementia.\n**D. Dose independence.** Mortality risk is highest soon after initiation and appears to be dose-dependent rather than idiosyncratic.\n\nReference · Hazzard 8e, pp. 927–928, Table 60-8; Mok et al., BMJ 2024.",
+    "explanation": "Antipsychotics increase mortality in older adults with dementia. A positive delirium screen also calls for finding and treating reversible triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n\n**A. Quetiapine.** Quetiapine carries a relatively low risk of extrapyramidal symptoms and does not worsen tremor and rigidity in most patients.\n**B. Haloperidol and deep vein thrombosis.** Current haloperidol use in people with dementia has also been associated with venous thromboembolism, including deep vein thrombosis. Observational findings do not establish that haloperidol caused a particular clot. Extrapyramidal effects and excess mortality are additional concerns.\n**C. Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, prolongation of the corrected QT interval, cerebrovascular events, and mortality in dementia.\n**D. Dose independence.** Mortality risk is highest soon after initiation and appears to be dose-dependent rather than idiosyncratic.\n\nReference · Hazzard 8e, pp. 927–928, Table 60-8; Mok et al., BMJ 2024.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 5,
@@ -11564,7 +11564,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Haloperidol.** Haloperidol carries a high risk of extrapyramidal symptoms and higher mortality than several atypical agents; later observational data have also linked antipsychotics with venous thromboembolism, though cardiovascular and cerebrovascular mortality is the primary established risk."
+          "body": ". Haloperidol and deep vein thrombosis.** Current haloperidol use in people with dementia has also been associated with venous thromboembolism, including deep vein thrombosis. Observational findings do not establish that haloperidol caused a particular clot. Extrapyramidal effects and excess mortality are additional concerns."
         }
       ],
       [
@@ -11715,7 +11715,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Infective endocarditis prophylaxis is reserved for patients with the highest-risk cardiac conditions undergoing specific invasive dental procedures. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n\n**A. No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient.\n**B. Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior.\n**C. Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy.\n**D. Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14.",
+    "explanation": "Both the cardiac condition and the planned procedure determine whether antibiotic prophylaxis for infective endocarditis is indicated. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n\n**A. No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient.\n**B. Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior.\n**C. Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy.\n**D. Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14.",
     "ref": "Hazzard 7e · p. 1173 · Table 78-7",
     "images": [],
     "topic": 17,
@@ -11768,7 +11768,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Infective endocarditis prophylaxis is reserved for patients with the highest-risk cardiac conditions undergoing specific invasive dental procedures. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n"
+        "text": "Both the cardiac condition and the planned procedure determine whether antibiotic prophylaxis for infective endocarditis is indicated. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n"
       },
       {
         "options": [
@@ -12727,7 +12727,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**The woman two weeks after hip-fracture surgery with hemoptysis and a pulse of 120** has the strongest combination of pulmonary embolism predictors. A near-normal oxygen saturation cannot exclude PE.\n\n**A. Remote colon cancer and fever.** Cancer in remission carries less weight than active malignancy. Infection is also plausible.\n**B. Recent hip operation, hemoptysis and tachycardia.** Recent major surgery and immobility increase thrombosis risk, and both clinical findings raise pretest probability.\n**C. Diabetes, hypertension and chest pain.** These findings also warrant assessment for acute coronary disease. Hypoxemia alone does not rank PE risk.\n**D. Smoking and hemoptysis.** Hemoptysis warrants evaluation, but the competing pulmonary causes and absence of the postoperative risk cluster make PE less specifically suggested.\n\nReference · Hazzard 8e, pp. 1518–1519, Table 96-6.",
+    "explanation": "Assess pulmonary embolism (PE) from the combination of thrombotic risk and presenting findings. **The woman with recent hip-fracture surgery, hemoptysis and a pulse of 120 has the highest clinical suspicion.** A near-normal oxygen saturation cannot exclude PE.\n\n**A. Remote colon cancer and fever.** Cancer in remission carries less weight than active malignancy. Infection is also plausible.\n**B. Recent hip operation, hemoptysis and tachycardia.** Recent major surgery and immobility increase thrombosis risk, and both clinical findings raise pretest probability.\n**C. Diabetes, hypertension and chest pain.** These findings also warrant assessment for acute coronary disease. Hypoxemia alone does not rank PE risk.\n**D. Smoking and hemoptysis.** Hemoptysis warrants evaluation, but the competing pulmonary causes and absence of the postoperative risk cluster make PE less specifically suggested.\n\nReference · Hazzard 8e, pp. 1518–1519, Table 96-6.",
     "ref": "Hazzard 7e · p. 1576 · Table 106-2",
     "images": [],
     "topic": 17,
@@ -12772,7 +12772,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The woman two weeks after hip-fracture surgery with hemoptysis and a pulse of 120** has the strongest combination of pulmonary embolism predictors. A near-normal oxygen saturation cannot exclude PE.\n"
+        "text": "Assess pulmonary embolism (PE) from the combination of thrombotic risk and presenting findings. **The woman with recent hip-fracture surgery, hemoptysis and a pulse of 120 has the highest clinical suspicion.** A near-normal oxygen saturation cannot exclude PE.\n"
       },
       {
         "options": [
@@ -14850,7 +14850,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Advanced dementia causes substantial physical suffering—including pain, dyspnea, and dysphagia—even when patients lose the ability to report symptoms verbally. **Patients with advanced dementia experience a physical symptom burden comparable to that of oncology patients** and benefit from proactive palliative care.\n\n**A. Pain is uncommon.** Pain is common in advanced dementia and frequently manifests as agitation, grimacing, or guarding when verbal self-report is lost.\n**B. The usual team always suffices.** Primary clinicians provide core palliative care, while palliative care specialists help manage refractory symptoms and complex goals-of-care decisions.\n**C. Substantial symptom burden.** Recognizing that physical distress in advanced dementia rivals advanced cancer guides structured symptom assessment and relief.\n**D. Only late referral matters.** Palliative care is appropriate at any stage of serious illness, and earlier conversations allow patients with dementia to express values while they still have capacity.\n\nReference · Hazzard 8e, pp. 1045, 1047–1048.",
+    "explanation": "Advanced dementia causes substantial physical suffering—including pain, dyspnea, and dysphagia—even when patients lose the ability to report symptoms verbally. **Patients with advanced dementia experience a physical symptom burden comparable to that of oncology patients** and benefit from proactive palliative care.\n\n**A. Pain is uncommon.** Pain is common in advanced dementia and frequently manifests as agitation, grimacing, or guarding when verbal self-report is lost.\n**B. The usual team always suffices.** Primary clinicians provide core palliative care, while palliative care specialists help manage refractory symptoms and complex goals-of-care decisions.\n**C. Substantial symptom burden.** Recognizing that physical distress in advanced dementia rivals advanced cancer guides structured symptom assessment and relief.\n**D. Only late referral matters.** Palliative care is appropriate at any stage of serious illness, and earlier conversations allow patients with dementia to express values while they still have capacity.\n\nReference · Hazzard 8e, pp. 1045, 1047–1048. McCarthy et al., The Experience of Dying with Dementia, International Journal of Geriatric Psychiatry 1997, pp. 404–409.",
     "ref": "Hazzard 7e · p. 386",
     "images": [],
     "topic": 28,
@@ -14923,7 +14923,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045, 1047–1048."
+        "text": "\nReference · Hazzard 8e, pp. 1045, 1047–1048. McCarthy et al., The Experience of Dying with Dementia, International Journal of Geriatric Psychiatry 1997, pp. 404–409."
       }
     ]
   },
@@ -177596,7 +177596,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Post-myocardial infarction discharge therapy should lower recurrent cardiovascular risk without provoking bradycardia or hypotension, and ACE inhibitors improve survival after infarction with reduced ventricular function while controlling blood pressure. **Add ramipril alone from these options, given her mildly reduced LVEF of 45%, controlled blood pressure (116/80), and resting heart rate of 58–59 bpm**, and recheck blood pressure, potassium, and creatinine after starting.\n\n**A. Lercanidipine and bisoprolol.** This lowers blood pressure and slows heart rate further while omitting an ACE inhibitor.\n**B. Lercanidipine and ramipril.** Ramipril addresses post-MI left ventricular dysfunction, whereas continuing a second antihypertensive at 116/80 adds unnecessary hypotension risk.\n**C. Ramipril.** It provides post-MI renin–angiotensin blockade and blood-pressure control without slowing her resting pulse.\n**D. Bisoprolol.** Beta-blockers benefit many post-MI patients, but a resting heart rate below 60 bpm makes adding a beta-blocker less suitable here, especially without an ACE inhibitor.\n\nReference · Hazzard 8e, pp. 1140–1141, 1143, 1147.",
+    "explanation": "After myocardial infarction, select drugs that lower recurrent risk while respecting her resting pulse of 58 to 59 beats per minute and blood pressure of 116/80 mm Hg. **Ramipril, an angiotensin-converting enzyme inhibitor, is a reasonable addition for her left ventricular dysfunction.** Recheck blood pressure, potassium and creatinine.\n\n**A. Lercanidipine and bisoprolol.** This lowers blood pressure and slows heart rate further while omitting an ACE inhibitor.\n**B. Lercanidipine and ramipril.** Ramipril addresses post-MI left ventricular dysfunction, whereas continuing a second antihypertensive at 116/80 adds unnecessary hypotension risk.\n**C. Ramipril.** It provides post-MI renin–angiotensin blockade and blood-pressure control without slowing her resting pulse.\n**D. Bisoprolol.** Beta-blockers benefit many post-MI patients, but a resting heart rate below 60 bpm makes adding a beta-blocker less suitable here, especially without an ACE inhibitor.\n\nReference · Hazzard 8e, pp. 1140–1141, 1143, 1147.",
     "ref": "Hazzard 7e · p. 1161",
     "images": [],
     "topic": 17,
@@ -177646,7 +177646,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Post-myocardial infarction discharge therapy should lower recurrent cardiovascular risk without provoking bradycardia or hypotension, and ACE inhibitors improve survival after infarction with reduced ventricular function while controlling blood pressure. **Add ramipril alone from these options, given her mildly reduced LVEF of 45%, controlled blood pressure (116/80), and resting heart rate of 58–59 bpm**, and recheck blood pressure, potassium, and creatinine after starting.\n"
+        "text": "After myocardial infarction, select drugs that lower recurrent risk while respecting her resting pulse of 58 to 59 beats per minute and blood pressure of 116/80 mm Hg. **Ramipril, an angiotensin-converting enzyme inhibitor, is a reasonable addition for her left ventricular dysfunction.** Recheck blood pressure, potassium and creatinine.\n"
       },
       {
         "options": [
@@ -177689,7 +177689,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which sodium-glucose cotransporter-2 (SGLT2) inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n\n**A. Metformin.** Hypoperfusion and renal impairment raise concern for lactic acidosis, which alone would not explain marked ketonuria.\n**B. Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery).\n**C. Linagliptin.** This dipeptidyl peptidase-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis.\n**D. Hydrochlorothiazide.** A thiazide can contribute to volume depletion or electrolyte abnormalities, not ketotic acidosis.\n\nReference · Hazzard 8e, pp. 1578, 1580, 1585, Table 99-11. ADA Standards of Care 2026, §16.",
+    "explanation": "Marked ketonuria with postoperative metabolic acidosis points to diabetic ketoacidosis, which sodium-glucose cotransporter-2 (SGLT2) inhibitors can precipitate during surgery, fasting, or volume depletion even without severe hyperglycemia. **Dapagliflozin is the drug most likely responsible for this presentation.**\n\n**A. Metformin.** Hypoperfusion and renal impairment raise concern for lactic acidosis, which alone would not explain marked ketonuria.\n**B. Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (withhold dapagliflozin for at least three days before future elective surgery).\n**C. Linagliptin.** This dipeptidyl peptidase-4 inhibitor enhances glucose-dependent incretin action and does not characteristically cause ketoacidosis.\n**D. Hydrochlorothiazide.** A thiazide can contribute to volume depletion or electrolyte abnormalities, not ketotic acidosis.\n\nReference · Hazzard 8e, pp. 1578, 1580, 1585, Table 99-11. ADA Standards of Care 2026, §16.",
     "ref": "Hazzard 7e · p. 1659",
     "images": [],
     "topic": 22,
@@ -177781,7 +177781,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (and withhold SGLT2 inhibitors at least 3 days before future elective surgery)."
+          "body": ". Dapagliflozin.** SGLT2 inhibition increases ketogenesis during perioperative stress and fluid loss; stop dapagliflozin immediately, check blood glucose, beta-hydroxybutyrate, and electrolytes, and treat ketoacidosis even if glucose is near normal (withhold dapagliflozin for at least three days before future elective surgery)."
         }
       ],
       [
@@ -178906,7 +178906,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Polymyalgia rheumatica (PMR) is recognized by the pattern of girdle pain, morning stiffness and inflammation. **A negative antinuclear antibody (ANA) is compatible with PMR and is the best fit among these findings.** It is common enough in people without PMR that it has little diagnostic weight alone.\n\n**A. Positive rheumatoid factor** — This finding raises the possibility of elderly-onset rheumatoid arthritis. Assess the joint pattern and consider anti-CCP antibodies.\n**B. Negative ANA** — ANA is usually negative in PMR. The shoulder symptoms and elevated CRP provide stronger support in this patient.\n**C. Inflammatory myopathy on EMG** — Such changes have rarely been described in PMR, but should prompt a search for inflammatory muscle disease, especially with objective weakness or elevated CK.\n**D. Microcytic anemia** — Inflammation in PMR typically produces normocytic anemia. An MCV of 65 warrants a separate evaluation, including for iron deficiency.\n\nReference · Hazzard 8e, pp. 1601–1602, Table 100-3.",
+    "explanation": "Polymyalgia rheumatica (PMR) is recognized by the pattern of girdle pain, morning stiffness and inflammation. **A negative antinuclear antibody (ANA) is compatible with PMR and is the best fit among these findings.** It is common enough in people without PMR that it has little diagnostic weight alone.\n\n**A. Positive rheumatoid factor** — This finding raises the possibility of elderly-onset rheumatoid arthritis. Assess the joint pattern and consider antibodies to cyclic citrullinated peptides.\n**B. Negative ANA** — ANA is usually negative in PMR. The shoulder symptoms and elevated C-reactive protein provide stronger support in this patient.\n**C. Inflammatory myopathy on electromyography** — Such changes have rarely been described in PMR, but should prompt a search for inflammatory muscle disease, especially with objective weakness or elevated creatine kinase.\n**D. Microcytic anemia** — Inflammation in PMR typically produces normocytic anemia. A mean corpuscular volume of 65 fL warrants a separate evaluation, including for iron deficiency.\n\nReference · Hazzard 8e, pp. 1601–1602, Table 100-3.",
     "ref": "Hazzard 7e · p. 1849-1850",
     "images": [],
     "topic": 54,
@@ -178929,28 +178929,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Positive rheumatoid factor** — This finding raises the possibility of elderly-onset rheumatoid arthritis. Assess the joint pattern and consider anti-CCP antibodies."
+          "body": ". Positive rheumatoid factor** — This finding raises the possibility of elderly-onset rheumatoid arthritis. Assess the joint pattern and consider antibodies to cyclic citrullinated peptides."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Negative ANA** — ANA is usually negative in PMR. The shoulder symptoms and elevated CRP provide stronger support in this patient."
+          "body": ". Negative ANA** — ANA is usually negative in PMR. The shoulder symptoms and elevated C-reactive protein provide stronger support in this patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inflammatory myopathy on EMG** — Such changes have rarely been described in PMR, but should prompt a search for inflammatory muscle disease, especially with objective weakness or elevated CK."
+          "body": ". Inflammatory myopathy on electromyography** — Such changes have rarely been described in PMR, but should prompt a search for inflammatory muscle disease, especially with objective weakness or elevated creatine kinase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Microcytic anemia** — Inflammation in PMR typically produces normocytic anemia. An MCV of 65 warrants a separate evaluation, including for iron deficiency."
+          "body": ". Microcytic anemia** — Inflammation in PMR typically produces normocytic anemia. A mean corpuscular volume of 65 fL warrants a separate evaluation, including for iron deficiency."
         }
       ]
     ],
@@ -179359,7 +179359,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "In hyponatremia, urine osmolality of 95 mOsm/kg shows that the kidney is producing very dilute urine and suppressing vasopressin. **Excess water intake relative to excretory capacity** best fits the options.\n\n**A. Escitalopram-induced SIADH.** SIADH generally leaves urine inappropriately concentrated, usually above 100 mOsm/kg.\n**B. Worsening heart failure.** Low effective arterial volume stimulates vasopressin. There are also no signs of congestion here.\n**C. Gastrointestinal volume loss.** Volume depletion can lower urine sodium but would ordinarily concentrate the urine through vasopressin.\n**D. Excessive drinking.** Water intake can exceed excretion even with dilute urine. Low solute intake can further limit the amount of water the kidney can clear.\n\nReference · Hazzard 8e, pp. 587, 1529.",
+    "explanation": "In hyponatremia, urine osmolality of 95 mOsm/kg shows that the kidneys are producing very dilute urine, consistent with suppression of vasopressin release. **Excess water intake relative to excretory capacity** best explains the very dilute urine.\n\n**A. Escitalopram-induced syndrome of inappropriate antidiuretic hormone secretion.** This syndrome generally leaves urine inappropriately concentrated, usually above 100 mOsm/kg.\n**B. Worsening heart failure.** Low effective arterial volume stimulates vasopressin. There are also no signs of congestion here.\n**C. Gastrointestinal volume loss.** Volume depletion can lower urine sodium but would ordinarily concentrate the urine through vasopressin.\n**D. Excessive drinking.** Water intake can exceed excretion even with dilute urine. Low solute intake can further limit the amount of water the kidney can clear.\n\nReference · Hazzard 8e, pp. 587, 1529.",
     "ref": "Hazzard 7e · p. 1320-1321",
     "images": [],
     "topic": 5,
@@ -179424,7 +179424,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Escitalopram-induced SIADH.** SIADH generally leaves urine inappropriately concentrated, usually above 100 mOsm/kg."
+          "body": ". Escitalopram-induced syndrome of inappropriate antidiuretic hormone secretion.** This syndrome generally leaves urine inappropriately concentrated, usually above 100 mOsm/kg."
         }
       ],
       [
@@ -179451,7 +179451,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In hyponatremia, urine osmolality of 95 mOsm/kg shows that the kidney is producing very dilute urine and suppressing vasopressin. **Excess water intake relative to excretory capacity** best fits the options.\n"
+        "text": "In hyponatremia, urine osmolality of 95 mOsm/kg shows that the kidneys are producing very dilute urine, consistent with suppression of vasopressin release. **Excess water intake relative to excretory capacity** best explains the very dilute urine.\n"
       },
       {
         "options": [
@@ -183483,7 +183483,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "In older adults, the anatomic location of spontaneous intracerebral hemorrhage points to the underlying vascular pathology. **Cerebral amyloid angiopathy (CAA)** deposits beta-amyloid in cortical and leptomeningeal arterioles and is the most common cause of spontaneous and recurrent lobar hemorrhage in older adults.\n\n**A. Bleeding metastases.** Hemorrhagic metastases can cause lobar bleeding, particularly with melanoma or a known malignancy, but are much less common than CAA for five recurrent lobar bleeds.\n**B. Vasculitis.** Inflammatory vasculopathy is a much less frequent cause of repeated isolated lobar hemorrhages.\n**C. Cerebral amyloid angiopathy.** CAA accounts for roughly 70% of primary lobar ICH in adults over 55 and carries a high annual recurrence rate, whereas hypertensive hemorrhage classically involves deep nuclei, pons, or cerebellum.\n**D. Repeated head trauma.** Traumatic contusions or extra-axial hematomas follow head injury rather than causing five spontaneous lobar intraparenchymal hemorrhages.\n\nReference · Hazzard 8e, pp. 975–976.",
+    "explanation": "In older adults, the anatomic location of spontaneous intracerebral hemorrhage points to the underlying vascular pathology. **Cerebral amyloid angiopathy (CAA)** deposits beta-amyloid in cortical and leptomeningeal arterioles and is the most common cause of spontaneous and recurrent lobar hemorrhage in older adults.\n\n**A. Bleeding metastases.** Hemorrhagic metastases can cause lobar bleeding, particularly with melanoma or a known malignancy, but are much less common than CAA for five recurrent lobar bleeds.\n**B. Vasculitis.** Inflammatory vasculopathy is a much less frequent cause of repeated isolated lobar hemorrhages.\n**C. Cerebral amyloid angiopathy.** In one clinical–pathologic study, CAA accounted for approximately 70% of primary lobar intracerebral hemorrhages in people older than 55 and carries a high annual recurrence rate, whereas hypertensive hemorrhage classically involves deep nuclei, pons, or cerebellum.\n**D. Repeated head trauma.** Traumatic contusions or extra-axial hematomas follow head injury rather than causing five spontaneous lobar intraparenchymal hemorrhages.\n\nReference · Hazzard 8e, pp. 975–976.",
     "ref": "Hazzard 7e · p. 986-987",
     "images": [],
     "topic": 20,
@@ -183520,7 +183520,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cerebral amyloid angiopathy.** CAA accounts for roughly 70% of primary lobar ICH in adults over 55 and carries a high annual recurrence rate, whereas hypertensive hemorrhage classically involves deep nuclei, pons, or cerebellum."
+          "body": ". Cerebral amyloid angiopathy.** In one clinical–pathologic study, CAA accounted for approximately 70% of primary lobar intracerebral hemorrhages in people older than 55 and carries a high annual recurrence rate, whereas hypertensive hemorrhage classically involves deep nuclei, pons, or cerebellum."
         }
       ],
       [
@@ -185922,7 +185922,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement in Mini-Mental State Examination (MMSE) score from 24 to 28.**\n\n**A. Cholinesterase inhibitor.** The vignette does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response.\n**B. Antidepressant.** Recent-onset cognitive complaints, concentration difficulty and improvement on follow-up fit a reversible depressive contribution. Bereavement alone is insufficient to diagnose major depression.\n**C. Medical cannabis.** Cannabis has no established role in treating this pattern of depressive cognitive symptoms and may impair attention.\n**D. Cognitive training.** Training can help selected skills but does not specifically treat an underlying depressive episode. Continued cognitive follow-up remains appropriate.\n\nReference · Hazzard 8e, pp. 1008–1012, 1014",
+    "explanation": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant could have helped a depressive episode. The improvement in Mini-Mental State Examination (MMSE) score from 24 to 28 is compatible with that explanation but cannot identify which treatment he received.**\n\n**A. Cholinesterase inhibitor.** His reported course does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response.\n**B. Antidepressant.** Recent-onset cognitive complaints, concentration difficulty and improvement on follow-up fit a reversible depressive contribution. Bereavement alone is insufficient to diagnose major depression.\n**C. Medical cannabis.** Cannabis has no established role in treating this pattern of depressive cognitive symptoms and may impair attention.\n**D. Cognitive training.** Training can help selected skills but does not specifically treat an underlying depressive episode. Continued cognitive follow-up remains appropriate.\n\nReference · Hazzard 8e, pp. 1008–1012, 1014",
     "ref": "Hazzard 7e · p. 1072",
     "images": [
       "data/mcq/images/0a9740e814bf27942dc7.png"
@@ -185942,7 +185942,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cholinesterase inhibitor.** The vignette does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response."
+          "body": ". Cholinesterase inhibitor.** His reported course does not demonstrate progressive Alzheimer disease. An isolated MMSE change cannot identify a drug response."
         }
       ],
       [
@@ -185969,7 +185969,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant for a depressive episode is the most plausible treatment among the options, given the improvement in Mini-Mental State Examination (MMSE) score from 24 to 28.**\n"
+        "text": "Late-life depression can impair attention, encoding and recall. Symptoms developing after a loss merit a mood assessment alongside evaluation for vascular, degenerative and other cognitive disorders.\n**An antidepressant could have helped a depressive episode. The improvement in Mini-Mental State Examination (MMSE) score from 24 to 28 is compatible with that explanation but cannot identify which treatment he received.**\n"
       },
       {
         "options": [
@@ -187876,7 +187876,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and is the characteristic association among these options.**\n\n**A. Citalopram.** Its electrophysiologic effect becomes more prominent at higher exposure. Review the dose, electrolytes, bradycardia and concomitant QT-prolonging drugs.\n**B. Duloxetine.** This serotonin and norepinephrine reuptake inhibitor is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram.\n**C. Bupropion.** Seizure risk is an important dose-related concern. At therapeutic doses, bupropion is a poorer fit for this repolarization abnormality.\n**D. St John’s wort.** Enzyme induction and interactions with serotonergic drugs are principal concerns. These do not explain the characteristic citalopram association.\n\nReference · Hazzard 8e, p. 929, Table 60-9 · FDA citalopram prescribing information, QT prolongation and torsades de pointes",
+    "explanation": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and can trigger this ventricular arrhythmia, particularly at higher exposure.**\n\n**A. Citalopram.** Its electrophysiologic effect becomes more prominent at higher exposure. Review the dose, electrolytes, bradycardia and concomitant QT-prolonging drugs.\n**B. Duloxetine.** This serotonin and norepinephrine reuptake inhibitor is more often limited by gastrointestinal effects, blood pressure changes or urinary hesitancy. The tracing points to citalopram.\n**C. Bupropion.** Seizure risk is an important dose-related concern. At therapeutic doses, bupropion is a poorer fit for this repolarization abnormality.\n**D. St John’s wort.** Enzyme induction and interactions with serotonergic drugs are principal concerns. These do not explain the characteristic citalopram association.\n\nReference · Hazzard 8e, p. 929, Table 60-9 · FDA citalopram prescribing information, QT prolongation and torsades de pointes",
     "ref": "Hazzard 7e · p. 1078",
     "images": [
       "data/mcq/images/dbf28bc657ff74dd2edf.png"
@@ -187927,7 +187927,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and is the characteristic association among these options.**\n"
+        "text": "Drugs that delay ventricular repolarization can prolong QT and predispose to torsades de pointes, a polymorphic ventricular tachycardia. The tracing shows runs of wide complexes with changing amplitude after an ectopic beat.\n**Citalopram has dose-related QT prolongation and can trigger this ventricular arrhythmia, particularly at higher exposure.**\n"
       },
       {
         "options": [
@@ -191675,7 +191675,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Depressive symptoms are common after hip fracture and directly affect motivation, participation in therapy, and functional outcomes. **Depression is an important factor that slows the pace and extent of postfracture rehabilitation.**\n\n**A. Depression usually lasts about a year.** Postfracture depressive symptoms typically appear during hospitalization and up to 6 months, reaching peak recovery around 4 months (and often resolving within 2 months with limited intervention).\n**B. No link between depression and functional status.** Even transient depressive symptoms after hip fracture are associated with poorer functional recovery.\n**C. Depression slows rehabilitation.** Patients recovering more slowly than expected should be evaluated for depression alongside delirium, polypharmacy, malnutrition, and social isolation.\n**D. Avoid pharmacotherapy because it is reactive.** Treatment for postfracture depression is often helpful to prevent lingering mood symptoms and support functional recovery.\n\nReference · Hazzard 8e, pp. 799–801.",
+    "explanation": "Depressive symptoms are common after hip fracture and can interfere with participation in therapy. Patients reporting these symptoms tend to recover less well. **Depression is an important factor that slows the pace and extent of postfracture rehabilitation.**\n\n**A. Depression usually lasts about a year.** Postfracture depressive symptoms typically appear during hospitalization and up to 6 months, reaching peak recovery around 4 months (and often resolving within 2 months with limited intervention).\n**B. No link between depression and functional status.** Even transient depressive symptoms after hip fracture are associated with poorer functional recovery.\n**C. Depression slows rehabilitation.** Patients recovering more slowly than expected should be evaluated for depression alongside delirium, polypharmacy, malnutrition, and social isolation.\n**D. Avoid pharmacotherapy because it is reactive.** Treatment for postfracture depression is often helpful to prevent lingering mood symptoms and support functional recovery.\n\nReference · Hazzard 8e, pp. 799–801.",
     "ref": "Hazzard 7e · p. 1831-1832",
     "images": [],
     "topic": 7,
@@ -191724,7 +191724,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Depressive symptoms are common after hip fracture and directly affect motivation, participation in therapy, and functional outcomes. **Depression is an important factor that slows the pace and extent of postfracture rehabilitation.**\n"
+        "text": "Depressive symptoms are common after hip fracture and can interfere with participation in therapy. Patients reporting these symptoms tend to recover less well. **Depression is an important factor that slows the pace and extent of postfracture rehabilitation.**\n"
       },
       {
         "options": [
@@ -195696,7 +195696,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Dermatomyositis combines characteristic skin findings with an inflammatory myopathy that causes symmetric proximal weakness of subacute onset. Here, the rash, leg pain, functional decline and a creatine kinase (CK) of 1,235 point to that diagnosis.\n\n**Electromyography (EMG) of the affected proximal muscles shows myopathic changes.** Motor unit potentials are shorter in duration, of small amplitude and polyphasic, with spontaneous activity (fibrillations and positive sharp waves) in inflammatory myopathy.\n\n**A. Elevated IgE** — A raised immunoglobulin E (IgE) level is not among the findings of dermatomyositis.\n**B. Perivascular polymorphonuclear infiltrate** — The perivascular location fits, but the cells are wrong: the infiltrate is made of CD4+ T-cells, B-cells, dendritic cells and macrophages, with capillary injury and perifascicular atrophy.\n**C. Proximal myopathic EMG** — The cardinal feature of dermatomyositis is symmetric proximal weakness, and EMG of these muscles shows the myopathic pattern that separates a myopathy from neuropathic causes of weakness.\n**D. High serum C3 and C4** — The earliest biopsy change is deposition of the membrane attack complex (activated complement) around small blood vessels in muscle; raised blood C3 and C4 are not a described finding.\n\nReference · Hazzard 8e, pp. 1590–1593.",
+    "explanation": "Dermatomyositis combines characteristic skin findings with an inflammatory myopathy that causes symmetric proximal weakness of subacute onset. Here, the rash, leg pain, functional decline and a creatine kinase (CK) of 1,235 point to that diagnosis.\n\n**Electromyography (EMG) of the affected proximal muscles shows myopathic changes.** Motor unit potentials are shorter in duration, of small amplitude and polyphasic, with spontaneous activity (fibrillations and positive sharp waves) in inflammatory myopathy.\n\n**A. Elevated IgE** — A raised immunoglobulin E (IgE) level is not among the findings of dermatomyositis.\n**B. Perivascular polymorphonuclear infiltrate** — The perivascular location fits, but the cells are wrong: the infiltrate is made of CD4+ T-cells, B-cells, dendritic cells and macrophages, with capillary injury and perifascicular atrophy.\n**C. Proximal myopathic EMG** — The cardinal feature of dermatomyositis is symmetric proximal weakness, and EMG of these muscles shows the myopathic pattern that separates a myopathy from neuropathic causes of weakness.\n**D. High serum C3 and C4** — The earliest biopsy change is deposition of the membrane attack complex (activated complement) around small blood vessels in muscle; this tissue deposition does not imply a rise in circulating C3 or C4.\n\nReference · Hazzard 8e, pp. 1590–1593.",
     "ref": "Hazzard 8e · p. 1592-1593",
     "images": [
       "data/mcq/images/2023-jun-q29-ima.png"
@@ -195737,7 +195737,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". High serum C3 and C4** — The earliest biopsy change is deposition of the membrane attack complex (activated complement) around small blood vessels in muscle; raised blood C3 and C4 are not a described finding."
+          "body": ". High serum C3 and C4** — The earliest biopsy change is deposition of the membrane attack complex (activated complement) around small blood vessels in muscle; this tissue deposition does not imply a rise in circulating C3 or C4."
         }
       ]
     ],
@@ -197344,7 +197344,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "The postoperative film shows how the hip was repaired, and the type of repair points to where the fracture was. About half of hip fractures are in the femoral neck (intracapsular) and half between the trochanters (intertrochanteric, also called extracapsular).\n\n**A femoral-neck (intracapsular) fracture, particularly a displaced one, is usually managed with joint replacement (arthroplasty), because it is likely to disrupt the blood supply to the femoral neck and head.** A prosthetic head and stem on the film therefore points to this fracture.\n\n**A. Intertrochanteric fracture.** The blood supply to the intertrochanteric area is plentiful and redundant, so these fractures heal well after internal fixation (a hip plate and screw or an intramedullary hip screw) that keeps the native head.\n**B. Intracapsular fracture.** The femoral neck and head are supplied by fine retinacular arteries from the medial circumflex femoral artery; a neck fracture can disrupt them, leading to nonunion and osteonecrosis, so the head is replaced with a partial or total arthroplasty.\n**C. Extracapsular fracture.** Extracapsular is another name for the intertrochanteric fracture, which is usually repaired with internal fixation rather than head replacement.\n**D. Subtrochanteric fracture.** These less common fractures lie within 5 cm below the lesser trochanter, below the femoral neck whose fragile retinacular blood supply is the reason for replacing the head.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2.",
+    "explanation": "The postoperative film shows how the hip was repaired, and the type of repair points to where the fracture was. About half of hip fractures are in the femoral neck (intracapsular) and half between the trochanters (intertrochanteric, an extracapsular site).\n\n**A femoral-neck (intracapsular) fracture, particularly a displaced one, is usually managed with joint replacement (arthroplasty), because it is likely to disrupt the blood supply to the femoral neck and head.** A prosthetic head and stem on the film therefore points to this fracture.\n\n**A. Intertrochanteric fracture.** The blood supply to the intertrochanteric area is plentiful and redundant, so these fractures heal well after internal fixation (a hip plate and screw or an intramedullary hip screw) that keeps the native head.\n**B. Intracapsular fracture.** The femoral neck and head are supplied by fine retinacular arteries from the medial circumflex femoral artery; a neck fracture can disrupt them, leading to nonunion and osteonecrosis, so the head is replaced with a partial or total arthroplasty.\n**C. Extracapsular fracture.** Intertrochanteric and subtrochanteric fractures are extracapsular. Internal fixation usually preserves the native femoral head.\n**D. Subtrochanteric fracture.** These less common fractures lie within 5 cm below the lesser trochanter, below the femoral neck whose fragile retinacular blood supply is the reason for replacing the head.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2.",
     "ref": "Hazzard 8e · p. 794-795",
     "images": [
       "data/mcq/images/9da14393be58ce623d5e.png"
@@ -197381,7 +197381,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extracapsular fracture.** Extracapsular is another name for the intertrochanteric fracture, which is usually repaired with internal fixation rather than head replacement."
+          "body": ". Extracapsular fracture.** Intertrochanteric and subtrochanteric fractures are extracapsular. Internal fixation usually preserves the native femoral head."
         }
       ],
       [
@@ -197394,7 +197394,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The postoperative film shows how the hip was repaired, and the type of repair points to where the fracture was. About half of hip fractures are in the femoral neck (intracapsular) and half between the trochanters (intertrochanteric, also called extracapsular).\n\n**A femoral-neck (intracapsular) fracture, particularly a displaced one, is usually managed with joint replacement (arthroplasty), because it is likely to disrupt the blood supply to the femoral neck and head.** A prosthetic head and stem on the film therefore points to this fracture.\n"
+        "text": "The postoperative film shows how the hip was repaired, and the type of repair points to where the fracture was. About half of hip fractures are in the femoral neck (intracapsular) and half between the trochanters (intertrochanteric, an extracapsular site).\n\n**A femoral-neck (intracapsular) fracture, particularly a displaced one, is usually managed with joint replacement (arthroplasty), because it is likely to disrupt the blood supply to the femoral neck and head.** A prosthetic head and stem on the film therefore points to this fracture.\n"
       },
       {
         "options": [
@@ -200144,7 +200144,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Rivastigmine increases cholinergic signaling to treat dementia, but that same action can precipitate urinary urgency or incontinence. Treating the new symptom before reviewing its cause can start a prescribing cascade.\n\n**Cholinesterase inhibitors such as rivastigmine can precipitate urge urinary incontinence, a potentially reversible drug effect, so the first step is to consider stopping the drug.** Check the timing, other causes of incontinence, and the cognitive benefit the patient is receiving.\n\n**A. Consider stopping rivastigmine.** A supervised review of the possible culprit addresses a reversible contributor before adding bladder therapy.\n**B. Start fesoterodine.** This adds a bladder anticholinergic that brings anticholinergic adverse effects, such as urinary retention and postural hypotension, and may counter the neurocognitive benefit of the cholinesterase inhibitor.\n**C. Start mirabegron.** A non-antimuscarinic bladder drug still treats the symptom before the possibility of a medication cause has been assessed.\n**D. Start with urodynamic testing.** Urodynamics can be useful in selected cases, but an initial history and medication review can identify drug-related urgency without invasive testing.\n\nReference · Hazzard 8e, pp. 305–306, 705.",
+    "explanation": "Rivastigmine increases cholinergic signaling to treat dementia, but that same action can precipitate urinary urgency or incontinence. Treating the new symptom before reviewing its cause can start a prescribing cascade.\n\n**Cholinesterase inhibitors such as rivastigmine can precipitate urge urinary incontinence, a potentially reversible drug effect, so the first step is to consider stopping the drug.** Check the timing, other causes of incontinence, and the cognitive benefit the patient is receiving.\n\n**A. Consider stopping rivastigmine.** A supervised review of the possible culprit addresses a reversible contributor before adding bladder therapy.\n**B. Start fesoterodine.** This adds a bladder anticholinergic that brings anticholinergic adverse effects, such as urinary retention and constipation, and may counter the neurocognitive benefit of the cholinesterase inhibitor.\n**C. Start mirabegron.** A non-antimuscarinic bladder drug still treats the symptom before the possibility of a medication cause has been assessed.\n**D. Start with urodynamic testing.** Urodynamics can be useful in selected cases, but an initial history and medication review can identify drug-related urgency without invasive testing.\n\nReference · Hazzard 8e, pp. 305–306, 705.",
     "ref": "Hazzard 8e · p. 305",
     "images": [],
     "topic": 8,
@@ -200169,7 +200169,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start fesoterodine.** This adds a bladder anticholinergic that brings anticholinergic adverse effects, such as urinary retention and postural hypotension, and may counter the neurocognitive benefit of the cholinesterase inhibitor."
+          "body": ". Start fesoterodine.** This adds a bladder anticholinergic that brings anticholinergic adverse effects, such as urinary retention and constipation, and may counter the neurocognitive benefit of the cholinesterase inhibitor."
         }
       ],
       [
@@ -201662,7 +201662,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Benefit in heart failure with reduced ejection fraction has to be shown for the individual drug. **Atenolol lacks the outcome evidence that supports carvedilol, bisoprolol and extended-release metoprolol succinate in this setting.**\n\n**A. Spironolactone** In the Randomized Aldactone Evaluation of Survival trial (New York Heart Association [NYHA] class III–IV, ejection fraction 35% or less), spironolactone reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker cut the composite of cardiovascular death or heart failure hospitalization by 30%.\n**C. Atenolol** The outcome evidence belongs to carvedilol, bisoprolol and metoprolol succinate and is not transferred to other beta blockers.\n**D. Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the risk of death and heart failure hospitalization.\n\nReference · Hazzard 8e, pp. 1179–1181.",
+    "explanation": "Benefit in heart failure with reduced ejection fraction has to be shown for the individual drug. **Atenolol lacks the outcome evidence that supports carvedilol, bisoprolol and extended-release metoprolol succinate in this setting.**\n\n**A. Spironolactone** In the Randomized Aldactone Evaluation of Survival trial (New York Heart Association [NYHA] class III–IV, ejection fraction 35% or less), spironolactone reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker reduced the combined risk of cardiovascular death or heart-failure hospitalization.\n**C. Atenolol** The outcome evidence belongs to carvedilol, bisoprolol and metoprolol succinate and is not transferred to other beta blockers.\n**D. Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the composite of cardiovascular death or heart-failure hospitalization, mainly through fewer hospitalizations. A separate mortality benefit was not established in that trial.\n\nReference · Hazzard 8e, pp. 1179–1181. CHARM-Alternative (2003) and EMPEROR-Reduced (2020).",
     "ref": "Hazzard 8e · p. 1179-1181",
     "images": [],
     "topic": 18,
@@ -201697,7 +201697,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker cut the composite of cardiovascular death or heart failure hospitalization by 30%."
+          "body": ". Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker reduced the combined risk of cardiovascular death or heart-failure hospitalization."
         }
       ],
       [
@@ -201711,7 +201711,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the risk of death and heart failure hospitalization."
+          "body": ". Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the composite of cardiovascular death or heart-failure hospitalization, mainly through fewer hospitalizations. A separate mortality benefit was not established in that trial."
         }
       ]
     ],
@@ -201740,7 +201740,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1179–1181."
+        "text": "\nReference · Hazzard 8e, pp. 1179–1181. CHARM-Alternative (2003) and EMPEROR-Reduced (2020)."
       }
     ]
   },
@@ -202401,7 +202401,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "The facial nerve moves the muscles of facial expression, including the forehead and the muscles that close the eye. With a central lesion the upper forehead is spared and the eyelid is usually not severely affected, whereas a peripheral lesion weakens the whole side of the face.\n\n**The photograph shows weakness of the whole right face, forehead included, which is the peripheral pattern in which the patient cannot close the eye, so difficulty closing the right eye is the expected finding.**\n\n**A. Right arm weakness** A stroke can weaken the face and arm together, but a central lesion spares the upper forehead; weakness of the whole right face points to a peripheral facial nerve lesion.\n**B. Irregular pulse** This may suggest atrial fibrillation, but nothing in the facial examination suggests an arrhythmia.\n**C. Difficulty closing the right eye** In a peripheral lesion such as Bell palsy, the patient cannot close the eye or wrinkle the forehead on the affected side.\n**D. Poor balance** Ataxia may accompany a cerebellar or brainstem lesion; it is not expected with isolated facial weakness.\n\nReference · Hazzard 8e, p. 143. May 2024 exam atlas, Figure 1. Harrison 21e, p. 3280, cranial nerve VII.",
+    "explanation": "The facial nerve moves the muscles of facial expression, including the forehead and the muscles that close the eye. With a central lesion the upper forehead is usually spared and the eyelid is usually not severely affected, whereas a peripheral lesion weakens the whole side of the face.\n\n**The photograph shows weakness of the whole right face, forehead included, which is the peripheral pattern in which the patient cannot close the eye, so difficulty closing the right eye is the expected finding.**\n\n**A. Right arm weakness** A stroke can weaken the face and arm together, but a central lesion usually spares the upper forehead; weakness of the whole right face points to a peripheral facial nerve lesion.\n**B. Irregular pulse** This may suggest atrial fibrillation, but nothing in the facial examination suggests an arrhythmia.\n**C. Difficulty closing the right eye** In a peripheral lesion such as Bell palsy, the patient cannot close the eye or wrinkle the forehead on the affected side.\n**D. Poor balance** Ataxia may accompany a cerebellar or brainstem lesion; it is not expected with isolated facial weakness.\n\nReference · Hazzard 8e, p. 143. May 2024 exam atlas, Figure 1. Harrison 21e, p. 3280, cranial nerve VII.",
     "ref": "Harrison · ch. 422 · p. 3280; Figure 1 margin citation: Hazzard 8e · ch. 9 · p. 143",
     "images": [
       "data/mcq/images/2024-may-q4-source.png"
@@ -202427,7 +202427,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Right arm weakness** A stroke can weaken the face and arm together, but a central lesion spares the upper forehead; weakness of the whole right face points to a peripheral facial nerve lesion."
+          "body": ". Right arm weakness** A stroke can weaken the face and arm together, but a central lesion usually spares the upper forehead; weakness of the whole right face points to a peripheral facial nerve lesion."
         }
       ],
       [
@@ -202454,7 +202454,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The facial nerve moves the muscles of facial expression, including the forehead and the muscles that close the eye. With a central lesion the upper forehead is spared and the eyelid is usually not severely affected, whereas a peripheral lesion weakens the whole side of the face.\n\n**The photograph shows weakness of the whole right face, forehead included, which is the peripheral pattern in which the patient cannot close the eye, so difficulty closing the right eye is the expected finding.**\n"
+        "text": "The facial nerve moves the muscles of facial expression, including the forehead and the muscles that close the eye. With a central lesion the upper forehead is usually spared and the eyelid is usually not severely affected, whereas a peripheral lesion weakens the whole side of the face.\n\n**The photograph shows weakness of the whole right face, forehead included, which is the peripheral pattern in which the patient cannot close the eye, so difficulty closing the right eye is the expected finding.**\n"
       },
       {
         "options": [
@@ -202968,7 +202968,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Current recommendations are to continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n\n**A. Throughout rehabilitation** — Rehabilitation length varies with the patient's needs and can be shorter or longer than the recommended prophylaxis course.\n**B. Two weeks** — Fourteen days is shorter than the 21 to 31 days recommended after hip fracture surgery.\n**C. Until full mobility** — Recovery of mobility after hip fracture can take many months, so it is not the stopping point for prophylaxis.\n**D. 21–31 days after surgery** — This is the recommended course, counted from the operation; the National Institute for Health and Care Excellence (NICE NG89) similarly advises about one month in total after a fragility hip fracture when thrombosis risk outweighs bleeding risk.\n\nReference · Hazzard 8e, p. 801. NICE NG89, recommendation 1.11.2.",
+    "explanation": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n\n**A. Throughout rehabilitation** — Rehabilitation length varies with the patient's needs and can be shorter or longer than the recommended prophylaxis course.\n**B. Two weeks** — Fourteen days is shorter than the 21 to 31 days recommended after hip fracture surgery.\n**C. Until full mobility** — Recovery of mobility after hip fracture can take many months, so it is not the stopping point for prophylaxis.\n**D. 21–31 days after surgery** — Count from the operation. About one month of prophylaxis is appropriate after a fragility hip fracture when thrombosis risk outweighs bleeding risk.\n\nReference · Hazzard 8e, p. 801. NICE NG89, recommendation 1.11.2.",
     "ref": "Hazzard 8e · p. 801",
     "images": [],
     "topic": 36,
@@ -203010,13 +203010,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 21–31 days after surgery** — This is the recommended course, counted from the operation; the National Institute for Health and Care Excellence (NICE NG89) similarly advises about one month in total after a fragility hip fracture when thrombosis risk outweighs bleeding risk."
+          "body": ". 21–31 days after surgery** — Count from the operation. About one month of prophylaxis is appropriate after a fragility hip fracture when thrombosis risk outweighs bleeding risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Current recommendations are to continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n"
+        "text": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n"
       },
       {
         "options": [
@@ -206116,7 +206116,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Few drugs have proven clinical-outcome benefits in heart failure with preserved ejection fraction (HFpEF); large trials have yet to clearly demonstrate major benefits for any agent except sodium-glucose cotransporter 2 (SGLT2) inhibitors.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n\n**A. Empagliflozin.** Reduced the composite of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), with a consistent effect regardless of diabetes status.\n**B. Candesartan.** In CHARM-Preserved, mortality did not differ, while candesartan reduced the risk of heart failure hospitalization by 16%—the reverse of this statement.\n**C. Beta-blockers.** In trials with an ejection fraction of at least 50% no benefit was seen, and the data suggested a nonsignificant increase in all-cause mortality; they may still be used for coexisting coronary disease or atrial fibrillation.\n**D. Digoxin.** In the ancillary Digitalis Investigation Group (DIG) trial (ejection fraction above 45%), digoxin had no effect on mortality, and fewer heart failure hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\n\nKey note: The reduction in the combined endpoint was driven mainly by fewer heart-failure admissions. A significant reduction in mortality alone was not established.",
+    "explanation": "For heart failure with preserved ejection fraction, distinguish an effect on hospital admission from an effect on survival. A combined outcome can improve even when mortality alone does not.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n\n**A. Empagliflozin.** Reduced the composite of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), with a consistent effect regardless of diabetes status.\n**B. Candesartan.** In CHARM-Preserved, mortality did not differ, while candesartan reduced the risk of heart failure hospitalization by 16%—the reverse of this statement.\n**C. Beta-blockers.** In trials with an ejection fraction of at least 50% no benefit was seen, and the data suggested a nonsignificant increase in all-cause mortality; they may still be used for coexisting coronary disease or atrial fibrillation.\n**D. Digoxin.** In the ancillary Digitalis Investigation Group (DIG) trial (ejection fraction above 45%), digoxin had no effect on mortality, and fewer heart failure hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\n\nKey note: The reduction in the combined endpoint was driven mainly by fewer heart-failure admissions. A significant reduction in mortality alone was not established.",
     "ref": "Hazzard 8e · p. 1186-1187",
     "images": [],
     "topic": 18,
@@ -206167,7 +206167,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Few drugs have proven clinical-outcome benefits in heart failure with preserved ejection fraction (HFpEF); large trials have yet to clearly demonstrate major benefits for any agent except sodium-glucose cotransporter 2 (SGLT2) inhibitors.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n"
+        "text": "For heart failure with preserved ejection fraction, distinguish an effect on hospital admission from an effect on survival. A combined outcome can improve even when mortality alone does not.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n"
       },
       {
         "options": [
@@ -216067,7 +216067,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n\n**A. Brotizolam.** A benzodiazepine; this class causes confusion, falls, rebound insomnia, tolerance and withdrawal, and the benzodiazepine used for RBD is low-dose clonazepam.\n**B. Melatonin.** Melatonin may reduce recurrent dream enactment. Pair it with bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n**C. Zolpidem.** A nonbenzodiazepine hypnotic with risks of falls, confusion, fracture and complex sleep behaviors; it is not an RBD treatment.\n**D. Zopiclone.** Like zolpidem, a nonbenzodiazepine hypnotic with the same fall and confusion risks and no role in RBD.\n\nReference · Hazzard 8e, pp. 654–655, 659.",
+    "explanation": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Immediate-release melatonin is a reasonable choice for dream enactment in an older adult with Parkinson disease, particularly when sedation or falls are a concern.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n\n**A. Brotizolam.** A benzodiazepine; this class causes confusion, falls, rebound insomnia, tolerance and withdrawal, and the benzodiazepine used for RBD is low-dose clonazepam.\n**B. Melatonin.** Immediate-release melatonin can reduce dream enactment. Circadin is a prolonged-release preparation; its benefit for this disorder has not been established. Pair treatment with measures to prevent injury in the bedroom.\n**C. Zolpidem.** A nonbenzodiazepine hypnotic with risks of falls, confusion, fracture and complex sleep behaviors; it is not an RBD treatment.\n**D. Zopiclone.** Like zolpidem, a nonbenzodiazepine hypnotic with the same fall and confusion risks and no role in RBD.\n\nReference · Hazzard 8e, pp. 654–655, 659. American Academy of Sleep Medicine clinical practice guideline (2023), recommendation 6. European Medicines Agency, Circadin product information.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 40,
@@ -216092,7 +216092,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Melatonin.** Melatonin may reduce recurrent dream enactment. Pair it with bedroom safety measures; in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls."
+          "body": ". Melatonin.** Immediate-release melatonin can reduce dream enactment. Circadin is a prolonged-release preparation; its benefit for this disorder has not been established. Pair treatment with measures to prevent injury in the bedroom."
         }
       ],
       [
@@ -216112,7 +216112,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n"
+        "text": "Nightmares after the first part of the night raise the possibility of rapid eye movement (REM) sleep behavior disorder (RBD) in Parkinson disease. Ask specifically about movements or vocalization during dreams. Nightmares alone do not establish RBD.\n\n**Immediate-release melatonin is a reasonable choice for dream enactment in an older adult with Parkinson disease, particularly when sedation or falls are a concern.** Small trials show that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD, and it had a better side effect profile than clonazepam.\n"
       },
       {
         "options": [
@@ -216135,7 +216135,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 654–655, 659."
+        "text": "\nReference · Hazzard 8e, pp. 654–655, 659. American Academy of Sleep Medicine clinical practice guideline (2023), recommendation 6. European Medicines Agency, Circadin product information."
       }
     ]
   },
@@ -227164,7 +227164,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Older adults may be more sensitive to benzodiazepines, and highly lipid-soluble benzodiazepines have an increased volume of distribution in older people. Chronic use may lead to physical dependence and withdrawal symptoms when it is stopped.\n\n**Beers advises avoiding benzodiazepines in older adults because of cognitive impairment, delirium, falls and fractures, so scheduled clonazepam is the first drug to reduce or stop.** Verify its indication and taper gradually rather than stopping abruptly.\n\n**A. Venlafaxine.** This serotonin-norepinephrine reuptake inhibitor (SNRI) warrants review for falls and other adverse effects, but scheduled long-acting benzodiazepine exposure is the more immediate priority in this vignette.\n**B. Mirtazapine.** Sedation can contribute to falls. Review the indication and response when evaluating the entire medication list.\n**C. Quetiapine.** The indication needs review because antipsychotics carry important risks. Preserved cognition alone does not tell us why it was prescribed.\n**D. Clonazepam.** Three daily doses expose her to impaired balance, falls, fractures and delirium even if she is alert today. Abrupt cessation risks withdrawal.\n\nReference · 2023 AGS Beers Criteria, Table 2, pp. 2059–2060. Hazzard 8e, pp. 169, 302–303 and 319.",
+    "explanation": "Older adults may be more sensitive to benzodiazepines, and highly lipid-soluble benzodiazepines have an increased volume of distribution in older people. Chronic use may lead to physical dependence and withdrawal symptoms when it is stopped.\n\n**Scheduled clonazepam is the priority to reassess because it can impair cognition and balance and increase the risk of delirium, falls and fractures.** Verify its indication and taper gradually rather than stopping abruptly.\n\n**A. Venlafaxine.** This serotonin-norepinephrine reuptake inhibitor (SNRI) warrants review for falls and other adverse effects, but scheduled long-acting benzodiazepine exposure is the more immediate priority for this patient.\n**B. Mirtazapine.** Sedation can contribute to falls. Review the indication and response when evaluating the entire medication list.\n**C. Quetiapine.** The indication needs review because antipsychotics carry important risks. Preserved cognition alone does not tell us why it was prescribed.\n**D. Clonazepam.** Three daily doses expose her to impaired balance, falls, fractures and delirium even if she is alert today. Abrupt cessation risks withdrawal.\n\nReference · 2023 American Geriatrics Society Beers Criteria, Table 2, pp. 2059–2060. Hazzard 8e, pp. 169, 302–303 and 319.",
     "ref": "Beers Criteria; Hazzard 8e · ch. 11 p. 169; ch. 22 p. 319",
     "images": [],
     "topic": 8,
@@ -227183,7 +227183,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Venlafaxine.** This serotonin-norepinephrine reuptake inhibitor (SNRI) warrants review for falls and other adverse effects, but scheduled long-acting benzodiazepine exposure is the more immediate priority in this vignette."
+          "body": ". Venlafaxine.** This serotonin-norepinephrine reuptake inhibitor (SNRI) warrants review for falls and other adverse effects, but scheduled long-acting benzodiazepine exposure is the more immediate priority for this patient."
         }
       ],
       [
@@ -227210,7 +227210,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Older adults may be more sensitive to benzodiazepines, and highly lipid-soluble benzodiazepines have an increased volume of distribution in older people. Chronic use may lead to physical dependence and withdrawal symptoms when it is stopped.\n\n**Beers advises avoiding benzodiazepines in older adults because of cognitive impairment, delirium, falls and fractures, so scheduled clonazepam is the first drug to reduce or stop.** Verify its indication and taper gradually rather than stopping abruptly.\n"
+        "text": "Older adults may be more sensitive to benzodiazepines, and highly lipid-soluble benzodiazepines have an increased volume of distribution in older people. Chronic use may lead to physical dependence and withdrawal symptoms when it is stopped.\n\n**Scheduled clonazepam is the priority to reassess because it can impair cognition and balance and increase the risk of delirium, falls and fractures.** Verify its indication and taper gradually rather than stopping abruptly.\n"
       },
       {
         "options": [
@@ -227233,7 +227233,7 @@
         ]
       },
       {
-        "text": "\nReference · 2023 AGS Beers Criteria, Table 2, pp. 2059–2060. Hazzard 8e, pp. 169, 302–303 and 319."
+        "text": "\nReference · 2023 American Geriatrics Society Beers Criteria, Table 2, pp. 2059–2060. Hazzard 8e, pp. 169, 302–303 and 319."
       }
     ]
   },
@@ -231796,7 +231796,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Palliative care is appropriate at any stage of a serious illness and can be given together with disease-directed treatment. In the landmark Temel study, early palliative care given alongside cancer treatment for newly diagnosed metastatic lung cancer improved outcomes.\n\n**Early palliative care alongside cancer treatment in metastatic lung cancer was associated with higher quality of life, less depression and a longer median survival (12 months vs 8.9 months).**\n\n**A. Can improve quality of life and prolong it** Both were seen with early concurrent palliative care in the Temel study; in the ENABLE III study, starting palliative care at diagnosis rather than 3 months later also improved 1-year survival (63% vs 48%).\n**B. Wait for PET-CT after treatment** Palliative care does not depend on treatment response; it is appropriate at any stage and can be provided together with curative treatment.\n**C. Delay because it may worsen depression** Early palliative care was associated with less depression, not more.\n**D. Only if he has pain** Palliative care relieves symptoms, pain and stress and includes care coordination, goals-of-care discussion, advance care planning and caregiver support; in a larger trial its quality-of-life benefits took until the fourth month to appear, which favors early referral.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
+    "explanation": "Palliative care is appropriate at any stage of a serious illness and can be given together with disease-directed treatment. This allows symptom relief and support to begin while cancer treatment is underway.\n\n**Early palliative care alongside cancer treatment in metastatic lung cancer was associated with higher quality of life, less depression and a longer median survival (12 months vs 8.9 months).**\n\n**A. Can improve quality of life and prolong it** In one trial involving several types of cancer, one-year survival was 63% with palliative care begun at diagnosis and 48% when it began three months later.\n**B. Wait for follow-up imaging after treatment** Palliative care does not depend on treatment response; it is appropriate at any stage and can be provided together with curative treatment.\n**C. Delay because it may worsen depression** Early palliative care was associated with less depression, not more.\n**D. Only if he has pain** Palliative care relieves symptoms, pain and stress and includes care coordination, goals-of-care discussion, advance care planning and caregiver support; in a larger trial its quality-of-life benefits took until the fourth month to appear, which favors early referral.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
     "ref": "Hazzard 8e · p. 1047",
     "images": [],
     "topic": 26,
@@ -231814,14 +231814,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Can improve quality of life and prolong it** Both were seen with early concurrent palliative care in the Temel study; in the ENABLE III study, starting palliative care at diagnosis rather than 3 months later also improved 1-year survival (63% vs 48%)."
+          "body": ". Can improve quality of life and prolong it** In one trial involving several types of cancer, one-year survival was 63% with palliative care begun at diagnosis and 48% when it began three months later."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for PET-CT after treatment** Palliative care does not depend on treatment response; it is appropriate at any stage and can be provided together with curative treatment."
+          "body": ". Wait for follow-up imaging after treatment** Palliative care does not depend on treatment response; it is appropriate at any stage and can be provided together with curative treatment."
         }
       ],
       [
@@ -231841,7 +231841,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Palliative care is appropriate at any stage of a serious illness and can be given together with disease-directed treatment. In the landmark Temel study, early palliative care given alongside cancer treatment for newly diagnosed metastatic lung cancer improved outcomes.\n\n**Early palliative care alongside cancer treatment in metastatic lung cancer was associated with higher quality of life, less depression and a longer median survival (12 months vs 8.9 months).**\n"
+        "text": "Palliative care is appropriate at any stage of a serious illness and can be given together with disease-directed treatment. This allows symptom relief and support to begin while cancer treatment is underway.\n\n**Early palliative care alongside cancer treatment in metastatic lung cancer was associated with higher quality of life, less depression and a longer median survival (12 months vs 8.9 months).**\n"
       },
       {
         "options": [
@@ -234329,7 +234329,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Progressive supranuclear palsy is the best fit if examination shows slow vertical saccades or impaired voluntary vertical gaze.** Saccades are normally fast, so their mere presence is not diagnostic. Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n\n**A. Vascular dementia.** Characterized by cerebrovascular risk factors, focal deficits and corresponding vascular neuroimaging rather than characteristic oculomotor palsy.\n**B. Lewy body dementia.** Core features are fluctuations, visual hallucinations, REM (rapid eye movement) sleep behavior disorder and parkinsonism; supranuclear gaze palsy is a relative exclusion for dementia with Lewy bodies.\n**C. Corticobasal dementia.** Presents with asymmetric parkinsonism, apraxia, cortical sensory loss and alien limb; eye movements often show saccadic latency with normal velocity, often horizontal, and vertical gaze palsy can occur, but eye signs are not its hallmark.\n**D. Progressive supranuclear palsy.** Correct: vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings.\n\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4.\n\nKey note: The stem describes rapid saccadic movements. The characteristic abnormality is slowing of vertical saccades or vertical supranuclear gaze palsy.",
+    "explanation": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Progressive supranuclear palsy is the best fit if examination shows slow vertical saccades or impaired voluntary vertical gaze.** Saccades are normally fast, so their mere presence is not diagnostic. Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n\n**A. Vascular dementia.** Characterized by cerebrovascular risk factors, focal deficits and corresponding vascular neuroimaging rather than characteristic oculomotor palsy.\n**B. Lewy body dementia.** Core features are fluctuations, visual hallucinations, REM (rapid eye movement) sleep behavior disorder and parkinsonism; supranuclear gaze palsy is a relative exclusion for dementia with Lewy bodies.\n**C. Corticobasal dementia.** Presents with asymmetric parkinsonism, apraxia, cortical sensory loss and alien limb; eye movements often show saccadic latency with normal velocity, often horizontal, and vertical gaze palsy can occur, but eye signs are not its hallmark.\n**D. Progressive supranuclear palsy.** Vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings.\n\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4.\n\nKey note: The stem describes rapid saccadic movements. The characteristic abnormality is slowing of vertical saccades or vertical supranuclear gaze palsy.",
     "ref": "Hazzard 8e · p. 992",
     "images": [],
     "topic": 6,
@@ -234368,7 +234368,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressive supranuclear palsy.** Correct: vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings."
+          "body": ". Progressive supranuclear palsy.** Vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings."
         }
       ]
     ],
@@ -237766,7 +237766,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Supportive care during active cancer treatment covers symptoms such as fatigue, poor appetite, nausea and depression, alongside the cancer treatment itself.\n\n**For patients with cancer, mirtazapine is useful for mood, appetite and sleep with minimal side effects, so it is a reasonable antidepressant for this man with poor appetite.**\n\n**A. Palliative care improves quality of life but not survival** — Routine symptom assessment and intervention can improve overall survival by upwards of 5 months without any change to cancer treatment, and early palliative care has also been linked to improved survival.\n**B. Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often.\n**C. Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms.\n**D. Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated.\n\nReference · Hazzard 8e, pp. 1391–1392.",
+    "explanation": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n\n**A. Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged.\n**B. Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often.\n**C. Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms.\n**D. Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated.\n\nReference · Hazzard 8e, pp. 1391–1392.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -237784,7 +237784,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Palliative care improves quality of life but not survival** — Routine symptom assessment and intervention can improve overall survival by upwards of 5 months without any change to cancer treatment, and early palliative care has also been linked to improved survival."
+          "body": ". Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged."
         }
       ],
       [
@@ -237811,7 +237811,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Supportive care during active cancer treatment covers symptoms such as fatigue, poor appetite, nausea and depression, alongside the cancer treatment itself.\n\n**For patients with cancer, mirtazapine is useful for mood, appetite and sleep with minimal side effects, so it is a reasonable antidepressant for this man with poor appetite.**\n"
+        "text": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n"
       },
       {
         "options": [
@@ -238384,7 +238384,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n\n**A. Mirtazapine.** Mirtazapine, like selective serotonin reuptake inhibitors (SSRIs) and venlafaxine, is a well-recognized precipitant of RBD symptoms.\n**B. Melatonin.** In one retrospective study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD.\n**C. Oxazepam.** A benzodiazepine; this class causes confusion and falls in older adults, and the benzodiazepine used for RBD is low-dose clonazepam.\n**D. Stop bupropion.** Bupropion is the antidepressant excepted from the RBD precipitants, and tapering off the other antidepressants or switching to bupropion should be considered, so stopping it does not treat RBD.\n\nReference · Hazzard 8e, pp. 655, 659.",
+    "explanation": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Immediate-release melatonin is a reasonable choice for dream enactment in an older adult with Parkinson disease, particularly when sedation or falls are a concern.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n\n**A. Mirtazapine.** Mirtazapine, like selective serotonin reuptake inhibitors (SSRIs) and venlafaxine, is a well-recognized precipitant of RBD symptoms.\n**B. Melatonin.** Immediate-release melatonin can reduce dream enactment. Circadin is a prolonged-release preparation; its benefit for this disorder has not been established. Pair treatment with measures to prevent injury in the bedroom.\n**C. Oxazepam.** A benzodiazepine; this class causes confusion and falls in older adults, and the benzodiazepine used for RBD is low-dose clonazepam.\n**D. Stop bupropion.** Bupropion is the antidepressant excepted from the RBD precipitants, and tapering off the other antidepressants or switching to bupropion should be considered, so stopping it does not treat RBD.\n\nReference · Hazzard 8e, pp. 655, 659. American Academy of Sleep Medicine clinical practice guideline (2023), recommendation 6. European Medicines Agency, Circadin product information.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 40,
@@ -238409,7 +238409,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Melatonin.** In one retrospective study it improved RBD symptoms with a better side effect profile than clonazepam, and there is evidence from small trials that it reduces REM sleep with excessive muscle tone and the clinical manifestations of RBD."
+          "body": ". Melatonin.** Immediate-release melatonin can reduce dream enactment. Circadin is a prolonged-release preparation; its benefit for this disorder has not been established. Pair treatment with measures to prevent injury in the bedroom."
         }
       ],
       [
@@ -238429,7 +238429,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Melatonin is the primary first choice for RBD in most circumstances, because avoiding benzodiazepines is generally preferable in older patients.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n"
+        "text": "Falling out of bed while acting out a nightmare in a man with Parkinson disease suggests rapid eye movement (REM) sleep behavior disorder (RBD).\n\n**Immediate-release melatonin is a reasonable choice for dream enactment in an older adult with Parkinson disease, particularly when sedation or falls are a concern.** Bedroom safety comes first, and in one retrospective study only melatonin, not clonazepam, was associated with reduced injuries and falls.\n"
       },
       {
         "options": [
@@ -238452,7 +238452,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 655, 659."
+        "text": "\nReference · Hazzard 8e, pp. 655, 659. American Academy of Sleep Medicine clinical practice guideline (2023), recommendation 6. European Medicines Agency, Circadin product information."
       }
     ]
   },
@@ -239542,7 +239542,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n\n**A. Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation.\n**B. Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires.\n**C. Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement.\n**D. Warfarin.** Correct: lifelong warfarin with an INR of 2.5 to 3.5 for a mechanical mitral valve.\n\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025).",
+    "explanation": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n\n**A. Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation.\n**B. Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires.\n**C. Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement.\n**D. Warfarin.** Lifelong warfarin reduces thromboembolic risk. The usual target range for a mechanical mitral valve is an INR of 2.5 to 3.5.\n\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025).",
     "ref": "Hazzard 8e · p. 1161 · Table 75-15",
     "images": [],
     "topic": 17,
@@ -239584,7 +239584,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warfarin.** Correct: lifelong warfarin with an INR of 2.5 to 3.5 for a mechanical mitral valve."
+          "body": ". Warfarin.** Lifelong warfarin reduces thromboembolic risk. The usual target range for a mechanical mitral valve is an INR of 2.5 to 3.5."
         }
       ]
     ],
@@ -242682,7 +242682,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Marked antipsychotic sensitivity further supports the diagnosis.\n\n**A. Possible DLB.** One core feature without an indicative biomarker, or an indicative biomarker without core features, supports possible disease. This patient has several core clinical features.\n**B. Probable DLB.** Correct: dementia plus at least two core features (fluctuation, visual hallucinations, REM sleep behavior disorder, spontaneous parkinsonism).\n**C. Probable Parkinson disease dementia.** In Parkinson disease dementia, cognitive decline arises in well-established Parkinson disease, typically years after motor symptoms; a year of cognitive symptoms alone does not qualify.\n**D. Possible Parkinson disease dementia.** Visual hallucinations occur early in DLB, and no long preceding motor Parkinson syndrome is described.\n\nReference · Hazzard 8e, pp. 983–984. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
+    "explanation": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Marked antipsychotic sensitivity further supports the diagnosis.\n\n**A. Possible DLB.** One core feature without an indicative biomarker, or an indicative biomarker without core features, supports possible disease. This patient has several core clinical features.\n**B. Probable DLB.** Dementia with recurrent fluctuations, visual hallucinations and spontaneous parkinsonism meets the threshold for a probable clinical diagnosis.\n**C. Probable Parkinson disease dementia.** In Parkinson disease dementia, cognitive decline arises in well-established Parkinson disease, typically years after motor symptoms; a year of cognitive symptoms alone does not qualify.\n**D. Possible Parkinson disease dementia.** Visual hallucinations occur early in DLB, and no long preceding motor Parkinson syndrome is described.\n\nReference · Hazzard 8e, pp. 983–984. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
     "ref": "Hazzard 8e · p. 984",
     "images": [],
     "topic": 6,
@@ -242707,7 +242707,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable DLB.** Correct: dementia plus at least two core features (fluctuation, visual hallucinations, REM sleep behavior disorder, spontaneous parkinsonism)."
+          "body": ". Probable DLB.** Dementia with recurrent fluctuations, visual hallucinations and spontaneous parkinsonism meets the threshold for a probable clinical diagnosis."
         }
       ],
       [
