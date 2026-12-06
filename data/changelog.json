@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v466",
+      "date": "2026-12-07",
+      "changes": [
+        "The corrected-calcium note now explains why Harrison 21e gives exactly 9.4 mg/dL for the same values."
+      ]
+    },
+    {
       "version": "v465",
       "date": "2026-12-07",
       "changes": [
