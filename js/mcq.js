@@ -1719,7 +1719,7 @@ window.HazzardMCQ = (() => {
       const byId=new Map(items.map(q=>[q.id,q])),entries=activeFlags().sort((a,b)=>b[1].at-a[1].at);
       const intro='<p class="meta">Bad-question, wrong-answer, and wrong-topic reports. Personal exam review flags stay inside Exam simulation.</p>';
       const body=badList(byId)+(entries.length?'<h2>Topic flags</h2>'+entries.map(([id,f])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><div class="mcq-mixed" dir="auto">'+rich(q?q.q:'Question no longer in the current bank')+'</div><p class="meta">'+escape(f.scopes.map(scopeLabel).join(' · '))+'</p><button class="quiet" data-undo-flag="'+id+'">Undo flag</button></section>';}).join(''):'')+answerFlagsList(byId);
-      return intro+(body||'<p>No reported questions.</p>');
+      return intro+(body||'<p>No reported questions yet. On any question, tap Bad question (or report a wrong topic) and it is listed here.</p>');
     }
     function paperId(q){return paper.ids.filter(id=>currentId(id)===q.id).sort((a,b)=>(paper.answers[b]?.at??-1)-(paper.answers[a]?.at??-1))[0]||q.id;}
     function badList(byId){try{const entries=Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).sort((a,b)=>b[1].at-a[1].at);if(!entries.length)return badStatus();return '<h2>Bad question ('+entries.length+')</h2>'+entries.map(([id,r])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><p dir="auto">'+escape(q?.q.slice(0,180)||id)+'</p><p class="meta">'+escape(q?sourceLabel(q):'Unavailable question')+' \u00b7 '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short'}).format(r.at)+'</p><a href="?chapter=bank&amp;q='+id+'">Open</a> <button data-bad="'+id+'">Unflag</button></section>';}).join('')+badStatus();}catch{return '<h2>Bad question</h2><p>unavailable</p>';}}
@@ -2090,7 +2090,7 @@ window.HazzardMCQ = (() => {
         return;
       }
       if(redoMode&&!q){syncCompanionMetadata(null);content.innerHTML='<div class="practice-empty"><h2>No updated questions left to practice</h2><a href="?practice=1">Return to Practice</a></div>';return;}
-      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
+      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong or mark Unsure collect here.':'No questions match these filters.')+'</p>'+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
       if(mockMode&&paper.finished&&!reviewingPaper){syncCompanionMetadata(null);content.innerHTML=score(list);return;}
       pinnedQuestionId=q.id;
       if(!HazzardQuestionData.ready(q)){
