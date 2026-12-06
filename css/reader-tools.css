@@ -92,9 +92,9 @@ body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
 .reader-selection-hint {display:flex;align-items:center;justify-content:center;gap:8px;padding:3px 8px;background:var(--surface);color:var(--ink);border-top:1px solid var(--rule);font:500 var(--type-label)/1.3 var(--ui)}
 .reader-selection-hint button,.mcq-explanation :is(h3,h2,.mcq-explanation-head) [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
 .mcq-explanation :is(h3,h2) [data-select-reader-text] {margin-inline-start:8px}
-#markBar button {min-height:44px;border:1px solid var(--control);border-radius:7px;color:var(--accent);background:var(--surface);font:600 var(--type-label)/1.2 var(--ui);padding:3px 6px;overflow-wrap:normal;word-break:normal}
+#markBar button {min-height:44px;border:1px solid var(--control);border-radius:8px;color:var(--accent);background:var(--surface);font:600 var(--type-label)/1.2 var(--ui);padding:3px 6px;overflow-wrap:normal;word-break:normal}
 
-#highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:var(--type-body)/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:7px;padding:6px 8px}
+#highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:var(--type-body)/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px;padding:6px 8px}
 @media(max-height:460px){
   #markBar:not([hidden]){padding:2px 6px max(2px,env(safe-area-inset-bottom))}
   #highlightEditor{max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
@@ -136,7 +136,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 #highlightEditor .mark-palette {display:flex;align-items:center;justify-content:space-between;gap:4px;padding-bottom:3px}
 #markBar #penNumbers {display:flex;flex:1 1 auto;min-width:0;align-items:center;gap:6px;color:var(--ink);border:0;background:transparent;padding-inline:4px;text-align:start}
 .number-switch-label {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.number-switch {width:27px;height:16px;flex:none;border-radius:20px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
+.number-switch {width:27px;height:16px;flex:none;border-radius:12px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
 .number-switch::after {content:'';width:10px;height:10px;border-radius:50%;background:var(--muted)}
 #penNumbers[aria-checked="true"] .number-switch {justify-content:flex-end;background:var(--accent);border-color:var(--accent)}
 #penNumbers[aria-checked="true"] .number-switch::after {background:var(--surface)}
@@ -172,7 +172,7 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 #bottomSlot #markNumber:focus,#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
 
 .choice-chips{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
-.choice-chips button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid var(--control);border-radius:9px;background:var(--surface);color:var(--muted);font:600 var(--type-label)/1.2 var(--ui)}
+.choice-chips button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--muted);font:600 var(--type-label)/1.2 var(--ui)}
 .choice-chips button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
 #chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}
@@ -214,7 +214,7 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #flashcardView{inset-block-end:var(--vv-bottom-gap,0px)}
 #flashcardView #flashcardArticle,#flashcardView #flashcardCompletion{padding:var(--s4);border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface)}
 #flashcardView .flashcard-actions{margin-block:10px}
-#flashcardView .flashcard-actions button{flex:1;min-height:44px;border:1px solid var(--control);border-radius:6px}
+#flashcardView .flashcard-actions button{flex:1;min-height:44px;border:1px solid var(--control);border-radius:8px}
 #flashcardView .flashcard-actions button:disabled{opacity:.55}
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
@@ -472,7 +472,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
   background: color-mix(in srgb, var(--accent-soft) 68%, transparent);
   border-inline-start: 3px solid var(--accent);
   padding-inline: 8px 4px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 /* Notebook text search across highlights, notes, bookmarks and questions. */
@@ -482,7 +482,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
   min-height: 44px;
   padding: 8px 12px;
   border: 1px solid var(--control);
-  border-radius: 9px;
+  border-radius: 8px;
   background: var(--surface);
   color: var(--ink);
   font: 500 var(--type-body)/1.35 var(--ui);
@@ -524,7 +524,7 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
 
-#markBar #inkStyle{flex:0 1 12.5rem;width:auto;min-width:0;min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:6px;padding-inline:6px}
+#markBar #inkStyle{flex:0 1 12.5rem;width:auto;min-width:0;min-height:44px;max-width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;padding-inline:6px}
 
 #copy cite.study-locator {display:block;color:var(--muted);font:500 var(--type-small)/1.45 var(--ui);margin-block:.25em}
 #copy cite.study-locator a[href] {font-size:calc(var(--type-body) * .65)}

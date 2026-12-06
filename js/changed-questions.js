@@ -198,7 +198,7 @@ window.HazzardChanged = (() => {
       if(details.open)populateList();
       details.append(list);
       if(!questions.length && !optional.length){
-        const empty=document.createElement('p');empty.className='meta';empty.textContent='Changed questions · none to redo';host.replaceChildren(empty);return;
+        const empty=document.createElement('p');empty.className='meta';empty.textContent='Changed questions: none to redo';host.replaceChildren(empty);return;
       }
       host.hidden=false;
       const row = document.createElement('a');
@@ -215,7 +215,7 @@ window.HazzardChanged = (() => {
         const link = document.createElement('a');
         link.className = 'sim-entry';
         link.href = '?chapter=bank&redo=optional';
-        link.textContent = 'Changed questions · ' + optional.length + ' wording updates';
+        link.textContent = 'Changed questions: ' + optional.length + ' wording updates';
         host.append(link);
       }
     } catch {
