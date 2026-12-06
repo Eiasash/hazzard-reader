@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v458",
+      "date": "2026-12-06",
+      "changes": [
+        "43 more past-paper explanations clarify the clinical choices, and the frailty explanation now distinguishes a 2 kg loss from the Fried weight-loss criterion."
+      ]
+    },
+    {
       "version": "v457",
       "date": "2026-12-06",
       "changes": [
