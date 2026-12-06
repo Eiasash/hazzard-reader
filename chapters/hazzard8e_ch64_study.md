@@ -7,21 +7,28 @@ Study summary of Chapter 64; the book and the full chapter are the reference.
 **TBI & later-life disease**
 - TBI (traumatic brain injury) is heterogeneous: characterize severity, loss of consciousness, amnesia, frequency, injury mechanism and associated hemorrhage or other damage (p997).
 - TBI of varying severity is associated with later dementia, but the underlying pathology is not established as simply Alzheimer disease (p997).
+- TBI was historically considered a risk factor for **Alzheimer disease**, but in a pooled cohort of **7130** participants TBI with loss of consciousness was not associated with clinical Alzheimer dementia or Alzheimer neuropathology at autopsy (p997). *Asked May 2024.*
 - A cited study found a **44%** higher risk of a subsequent Parkinson disease diagnosis after TBI than after nonbrain trauma in middle-aged and older patients, and greater injury severity or frequency further increased risk (p999).
 
 **Chronic traumatic encephalopathy**
 - CTE (chronic traumatic encephalopathy) is a primary tauopathy associated with repetitive head impacts, including concussive and subconcussive exposure (p997, p999).
 - Exposures include contact sports, military blast, and repeated physical abuse, and the amount and duration of exposure matter (p997, p999–1000).
+- In donated brains, CTE stage correlated with duration of football career, time since retirement and age at death, but **not with the number of concussions**, playing position, years of education or lifetime steroid use (p1000).
 - The characteristic lesion is irregular perivascular phosphorylated tau in neurons and neurites at cortical sulcal depths (p997, p1004).
+- A **single** pathognomonic cortical lesion is the minimum threshold for the pathological diagnosis of CTE (p1004).
 - Purely astrocytic perivascular tau, including age-related tau astrogliopathy, does not meet the pathological definition of CTE (p1004).
 - Early CTE need not contain amyloid; amyloid deposition may appear with aging alongside the tau pathology (p1004).
 
 **Assessment & progression**
 - Behavioral, cognitive, dementia and motor presentations are nonspecific; no imaging, laboratory or cognitive test definitively diagnoses CTE during life (p997).
+- CTE may begin with **headache, poor concentration, short-term memory trouble and mood change**; impaired judgment, paranoia, parkinsonism and gait difficulty can follow as it progresses (p1000).
+- Behavioral and mood symptoms are more common in **younger** patients, whereas cognitive and motor symptoms dominate in **older adults** (p1000).
 - Definitive diagnosis requires postmortem neuropathology; clinical symptoms or exposure history alone cannot establish it (p1005).
+- Because CTE can only be confirmed at autopsy, evaluation in life should focus on characterizing the clinical phenotype and **excluding other diseases** that could account for the symptoms (p1000).
 
 > Current practice (not the book): CTE is a neuropathological diagnosis. The NINDS (National Institute of Neurological Disorders and Stroke) traumatic encephalopathy syndrome criteria are intended for research and do not establish CTE in a living person. [NINDS consensus criteria, 2021](https://pubmed.ncbi.nlm.nih.gov/33722990/).
 - Pathology generally becomes more extensive over time, involving medial temporal and deep brain structures; some individuals have an indolent course even at advanced age (p1004–1005).
+- Simplified consensus scheme: fewer than **5** of the 10 listed tangle-distribution features is **low CTE** (stages I–II); **5 or more** is **high CTE** (stages III–IV) (p1001, p1004).
 - Coexisting disease can contribute to symptom progression; TBI may also cause axonal loss, white-matter degeneration and persistent inflammation (p998–999, p1005).
 
 ### What the dementia cohorts actually measured

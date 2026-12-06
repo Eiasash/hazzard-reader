@@ -29,16 +29,31 @@ Study summary of Chapter 26; the book and the full chapter are the reference.
 
 **Malpractice & standard of care**
 - A malpractice claim requires duty, breach, injury and a causal connection; an adverse outcome alone does not establish negligence (p362–363).
+- The plaintiff must prove each malpractice element by a **preponderance of the evidence**, meaning more likely than not (p362).
+- Departing from a relevant clinical practice guideline may be permissible for a particular patient, but the clinician should **document the justification** (p364).
 
 **Valid decisions & capacity**
 - Valid medical decisions require voluntariness, adequate information and decision-making capacity (p364).
 - Explain the intervention, risks, benefits, alternatives and refusal; consent is a process, not merely a signed form (p364–365).
+- Two disclosure standards compete: what a reasonable, prudent professional would disclose versus what would be material to a reasonable patient's decision; the states are **approximately evenly split** between them (p365).
 - Implied consent comes from a patient’s behavior demonstrating willingness to undergo the intervention. Table 26-3 (p364) lists the elements of a valid decision; implied consent is discussed on p365. Emergency treatment when the patient cannot give consent and no surrogate is available is a separate legal question not covered in this chapter.
+- With a small number of statutory exceptions, **spoken express consent is legally adequate**; for particularly intrusive or risky interventions, consider a separate signed form in addition to a progress note (p365).
 - Capacity is functional and decision-specific, may fluctuate, and may improve with support or a better setting (p365–366).
+- Capacity assessment is a functional inquiry: can the patient **communicate a choice**, give reasons, reason logically from accurate facts, appreciate that the risks and benefits apply personally, and grasp the practical implications (Table 26-4) (p365).
 - Incapacity does not remove the consent obligation: work with an appropriate surrogate (p365).
+- The modern standard for surrogates is **substituted judgment** whenever realistically feasible: the choice the patient would make from known values, in place of the older best-interests view (p366).
 
 **Plan before incapacity**
 - A durable health-care power of attorney names an agent; a living will records treatment instructions (p366).
+- A health-care power of attorney may be **immediate** (effective once the agent is named) or **springing** (authority transfers only on a specified future event, such as a declaration of incapacity by examining physicians) (p366).
+- Court **guardianship** should not be started unless and until less formal approaches, such as mediation or ethics committee consultation, have been exhausted (p366).
+- Unlike an advance directive, a **POLST** order is appropriate only when the patient is so seriously ill that the physician would not be surprised if death came within the **next year or two** (p367).
+
+**Confidentiality and its exceptions**
+
+- Confidentiality may be outweighed to protect at-risk third parties, as when a patient with serious sensory or cognitive impairment insists on **continuing to drive** or keeps loaded firearms at home (p367).
+- State statute may mandate reporting a reasonable suspicion of **elder mistreatment or neglect**, which in many states includes self-neglect, to authorities such as Adult Protective Services (p367).
+- A judge's **court order** can compel release of confidential patient information; a subpoena, by contrast, is issued by the court clerk as an administrative, nondiscretionary matter (p368).
 
 ## Exam questions
 

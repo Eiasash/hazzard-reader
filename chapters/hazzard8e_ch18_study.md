@@ -7,6 +7,10 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 **Why transitions fail**
 - Transitions move responsibility between teams or settings; fragmentation, resource differences and poor communication create safety risks (p249-252).
 - Medication discrepancies and errors occur in **30% to 50%** of patients after hospitalization, and pending tests or changes in function or diet can also be lost (p250).
+- About one-third of patients are discharged with pending tests that are not communicated to the next setting; at least **10%** of those results could have changed care (p250).
+- Rehospitalization within **30 days** of discharge affects **20% to 25%** of Medicare beneficiaries; research suggests nearly half of these could be avoided with better care during transition periods (p250).
+- Hospital discharge results in an adverse event for approximately **one in five** adult medical patients within 3 weeks (p252).
+- Older adults who may be at increased risk of rehospitalization: those with **ADL difficulty**, socioeconomic disadvantage, depression, substance abuse disorders, previous hospitalization, difficulty with treatment adherence or medication compliance, or cognitive impairment (p253).
 - Match the receiving setting to clinical, functional and social needs; postacute services differ in staffing, capability and payment (p251-253).
 - Involve patients and caregivers early, especially when cognition limits learning or recall. Elicit goals, preferences and practical capacity (p255).
 
@@ -14,6 +18,7 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 - Prepare patients and caregivers to manage medications, attend follow-up, recognize worsening symptoms, and know whom to contact (p256).
 - Reinforce simple, tailored education before and after discharge. Involve caregivers and observe the patient performing the task over time to check understanding (Table 18-5, p256).
 - Communicate promptly with the receiving team. Include diagnoses, treatments, pending results, medication changes, functional needs, goals and follow-up responsibilities (p253, p256-257).
+- The discharge summary is the only discharge communication The Joint Commission mandates, and its standard allows **30 days** for completion, a time frame most experts believe is much too long (p252).
 - Reconcile actual current use with intended prescriptions: obtain lists, compare, resolve discrepancies, then communicate the final plan (p257).
 - Use the patient, caregivers, prior records, prescribers and pharmacy; include nonprescription products and adherence problems (p257).
 
@@ -22,8 +27,11 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 - Home-visit programs depend on willingness to accept home support and geographic reach; alternatives include telephone-based coordination (p258).
 - Project RED (Re-Engineered Discharge) reduced emergency visits but did not significantly reduce rehospitalizations in its trial; its younger study population limits extrapolation (p258–259).
 - INTERACT (Interventions to Reduce Acute Care Transfers) supports nursing-home recognition, assessment and communication of clinical change; data suggest it can decrease rehospitalizations in engaged facilities that fully implement the tools (p259).
+- The INTERACT toolkit combines an **SBAR** tool for nurse-physician communication, an early warning tool for changes in condition, a hospital transfer review tool and a standardized patient transfer form (p259).
 - Cognitive impairment increases vulnerability during transitions. Communicate baseline cognition and behavioral symptoms to the receiving team and weigh the benefit of transfer against the harm of an unfamiliar setting (p253, p257, p259–260).
+- Research suggests dementia may increase rehospitalization risk by **40%** (p259).
 - Discuss goals and advance planning near end of life; earlier planning may reduce burdensome transitions. Adapt education and caregiver support to dementia severity (p259–261).
+- More than **80%** of people have at least one transition between care settings in the last six months of life, and about one-third have four or more (p260).
 
 ### Make the receiving team's first day safe
 

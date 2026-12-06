@@ -8,21 +8,30 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - GERD (gastroesophageal reflux disease) and ulcers may present with anemia, anorexia, vomiting or weight loss rather than typical pain; mild symptoms can accompany severe esophagitis. Figure 85-2 includes **dysphagia** among nonspecific presentations of reflux esophagitis in older adults (pp1315–1318).
 - Atypical GERD symptoms (pulmonary, such as bronchial asthma, chronic bronchitis and chronic cough, and otorhinolaryngeal, such as hoarseness) are also relatively rare in older adults; it is the nonspecific symptoms, not the atypical ones, whose prevalence increases with age (p1316; Table 85-3, p1317).
 - The chapter advises great caution with empiric proton pump inhibitor (PPI) diagnosis in older adults and generally favors endoscopic evaluation rather than relying on symptom response (p1315, p1317).
+- **Calcium-channel blockers** such as amlodipine can lower LES (lower esophageal sphincter) pressure, so reflux continues despite a PPI; aspirin, NSAIDs and corticosteroids instead injure the esophageal mucosa directly (p1316). *Asked May 2024.*
 - Peptic ulcer risk reflects *Helicobacter pylori* (*H. pylori*), mucosa-damaging drugs and impaired mucosal defenses; review nonsteroidal anti-inflammatory drugs (NSAIDs) and antithrombotic exposure (p1315).
+- Autoimmune atrophic gastritis is confirmed by biopsy of the gastric corpus and fundus; afterwards endoscopic surveillance is suggested every **3 years** for early gastric cancer, with parenteral vitamin B12 (p1335).
 
 **Acid suppression & H. pylori**
 - PPIs heal erosive esophagitis more effectively than histamine-2 (H2) blockers.
 - Reassess the indication for ongoing acid suppression; the chapter explicitly includes deprescribing when warranted (p1315). The book reports associations between PPI use and hip, wrist or spine fractures, and a meta-analysis reporting about **twice the risk of C. difficile infection** (pp1322–1323).
+- With clopidogrel, **omeprazole and esomeprazole** are discouraged because they compete at CYP2C19; pantoprazole, rabeprazole and lansoprazole are not contraindicated, but their safety evidence is lacking and caution is warranted (p1324).
 - H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327–1328).
+- The book's first-line eradication regimen is triple therapy: a PPI twice daily with clarithromycin **500 mg** twice daily and either amoxicillin **1 g** twice daily or a nitroimidazole **500 mg** twice daily, for at least **7 days** (p1328).
 - Confirm eradication, generally at least **1 month** after treatment, using urea breath testing, stool antigen testing, or endoscopy when clinically indicated (p1327).
 - The chapter describes PPI-based antibiotic combinations and notes greater eradication with **14** versus **7 days**, while acknowledging no studies specifically evaluating the clinical usefulness of two-week triple therapy in older patients at the time of publication (p1328).
+- An uncomplicated ulcer that is neither NSAID-related nor H. pylori-related gets a standard-dose PPI for at least **4 weeks** if duodenal and **8 weeks** if gastric (p1330).
 
 **Upper GI bleeding**
 - Upper gastrointestinal bleeding (UGIB) originates proximal to the ligament of Treitz and may present with hematemesis, melena, hematochezia, or occult blood loss or anemia (p1331).
 - Assess hemodynamics immediately and resuscitate as needed; review previous bleeding, ulcerogenic drugs, anticoagulants, blood count and coagulation studies (p1332–1333).
+- A Glasgow-Blatchford score of **0** identifies low-risk patients who might be suitable for outpatient management; any score above 0 is considered high risk and needs clinical evaluation and surveillance (p1334).
 - The book's transfusion threshold is hemoglobin at most **8 g/dL**; it also advises transfusion above that level with volume depletion or severe comorbidity (p1333).
 - Pre-endoscopy intravenous (IV) omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
 - After endoscopic hemostasis of high-risk ulcer stigmata, the chapter describes **72 hours** of IV PPI; cited meta-analysis found oral and IV therapy similarly effective (p1333).
+- NOAC-related upper GI bleeding: withhold the anticoagulant; if severe, reverse dabigatran with **idarucizumab** and factor Xa inhibitors (rivaroxaban, apixaban, edoxaban) with **andexanet alfa**, and arrange urgent endoscopy (p1333).
+- To prevent variceal rebleeding long term, a program of **repeated variceal banding** is the book's treatment of choice; it regards beta-blockers as not established for this secondary prophylaxis (p1334–1335).
+- After a bleeding ulcer on aspirin taken for established cardiovascular disease, the book restarts aspirin once bleeding stops, ideally within **1–3 days** and within **7 days**, with long-term PPI; aspirin for primary prevention is generally not restarted (p1334).
 
 ### Reflux despite acid suppression
 

@@ -9,6 +9,7 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - Capacity is decision-specific; impairment in one task does not establish incapacity for every decision (p154).
 - Legal incompetence is a court determination; diagnosis, age or eccentricity alone does not establish it (p152).
 - A choice that seems unreasonable to others does not itself negate self-determination; assess the reasoning process (p152).
+- Making and communicating a choice is the **lowest bar** for decision-making capacity; damage to language or frontal lobe function, or severe global cognitive impairment, may impair it (p152).
 
 > Israeli context: A decision-making supporter helps the person obtain information, understand it and communicate a choice, while decision-making authority stays with the person (Legal Capacity and Guardianship Law 1962, s. 67ב; Supported Decision-Making Regulations 2024). See [Chapter 7](?chapter=7s) and [the Ministry of Justice supported decision-making service](https://www.gov.il/he/service/supported_decision_making).
 
@@ -17,15 +18,21 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - Ask patients to describe the situation, options, consequences and their reasons in their own terms (p152).
 - Immediate memory, language, and frontal executive functions support decision making (p153).
 - Cognitive test scores can prompt further assessment, but no single cutoff determines capacity (p153).
+- For cognitive testing, the chapter recommends tools that look at cortical and frontal lobe function, such as the **SLUMS** or the **MoCA** (p153).
 - Consider pain, distress, coercion, trust, culture and the quality of communication; these may change a person's ability to participate (p153–154).
 - Document the specific decision and demonstrated abilities or deficits; in many cases, a thoughtful interview is sufficient without a formal cognitive score (p154).
 
 **Support & surrogate decisions**
 - Medical treatment, finances, self-care, wills and appointing a proxy involve different tasks and requirements (p154–155).
+- If the person has enough insight and a reliable helper is available, a **POA for finances** is sufficient; seek a guardian of finance if the person is reluctant to relinquish control or court monitoring is advisable (p154).
+- The ability to make a **last will** is felt to be retained even after the person has lost the ability to handle finances and make decisions (p154).
 - Not every incapacitated person requires guardianship; existing powers of attorney and supportive family arrangements may suffice (p153).
+- When a court does act, the conservator it appoints is a family member in **75%–85%** of cases (p153).
 - During potentially reversible incapacity, use an interim surrogate arrangement while clarifying recovery and prior wishes (p155).
+- During transient or uncertain incapacity, follow prior wishes; if unknown, treatment should fall on the side of **aggressive protection of life or continued function** until the person can state wishes or the impairment's permanence and extent become clear (p155).
 - Continue involving the person even when they cannot give full informed consent; seek assent and attend to expressed wishes (p155).
 - Surrogates use the person's known preferences through substituted judgment; when these cannot be established, use a best-interest approach (pp153, 155).
+- Consent to **research** needs even greater decisional capacity than accepting or declining an established medical treatment, because the risks and benefits of a study are more abstract (p155).
 
 ### Four questions for one real decision
 

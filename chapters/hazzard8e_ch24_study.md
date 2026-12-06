@@ -6,12 +6,16 @@ Study summary of Chapter 24; the book and the full chapter are the reference.
 
 **Whole-person assessment**
 - Integrative care combines conventional and complementary approaches; ask directly about use, stress, beliefs, support and supplements (p329-331).
+- Nearly **70%** of older adults took an herbal or dietary supplement in the past 30 days; they tend to be the highest consumers (p329).
+- About **half** of patients who use complementary health approaches do not tell their clinicians, so ask specifically about herbal medicines and dietary supplements in the medication history (p331).
 - Weigh benefits against polypharmacy, product variability and drug–supplement interactions; disclosure is often incomplete (p331-332).
+- The number of drugs a patient takes is the **single most important predictor of harm**; about half of prescription-medication users also take dietary supplements regularly, so drug-supplement interactions must be considered (p332).
 
 **Supplements: evidence and cautions**
 - Vitamin D has bone benefit in institutionalized older adults; cognitive and other benefits remain uncertain. Magnesium evidence varies by indication (p332).
 - For fish oil, **1,000 to 2,000 mg/day** of combined eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) is discussed for potential cardiovascular benefit, though trials conflict and there is no convincing benefit for treating Alzheimer disease (p332, p334).
 - Coenzyme Q10 at **100 mg three times daily** improved outcomes as an adjunct to standard therapy in one trial of moderate to severe heart failure with reduced ejection fraction, and it was well tolerated (p334).
+- Coenzyme Q10 improved **statin-associated muscle symptoms** in a meta-analysis using 100 to 600 mg/day for about one to three months; the optimal dose and duration are not established (p334).
 - Standardized ginkgo extract at **240 mg/day** may help selected cognitive symptoms, although evidence conflicts. Use it cautiously in patients with bleeding disorders or those taking anticoagulants (p334–335).
 - Vitamin E does not prevent MCI (mild cognitive impairment) progression; some high-dose meta-analyses suggest increased mortality (p335).
 - Glucosamine and chondroitin are generally not recommended for osteoarthritis in the cited guidance; chondroitin for hand osteoarthritis was listed as a conditional exception based on one trial using **800 mg/day** (p335).
@@ -23,8 +27,14 @@ Study summary of Chapter 24; the book and the full chapter are the reference.
 
 **Movement and manual approaches**
 - Tai chi reduces falls in meta-analyses, while yoga and meditation may help selected physical and psychological outcomes, with variable evidence (p338–340).
+- Tai chi reduced falls by roughly **20%–45%** in meta-analyses; in one study of people at high risk, a twice-weekly program over 24 weeks cut falls by 58% compared with stretching (p339).
+- The 2017 American College of Physicians guideline recommends **yoga** as one of many nonpharmacologic initial approaches for chronic low back pain (strong recommendation; low-quality evidence) (p338).
 - Acupuncture has its strongest evidence for chronic pain; chiropractic evidence in older adults is more limited, and cervical manipulation has rare serious risks (p340-341).
+- Acupuncture is effective for **chronic musculoskeletal, headache and osteoarthritis pain** in an individual-participant meta-analysis of 39 trials (20,827 patients); effects persist over time and exceed placebo (p341).
+- For chronic low back pain, the 2017 American College of Physicians guideline strongly recommended **spinal manipulation** as initial treatment, based on low-quality evidence (p340).
 - Ayurveda and Traditional Chinese Medicine combine multiple approaches; align any chosen modality with the person's goals and conventional care (p342).
+- Some Ayurvedic preparations contain metals, minerals or gems: in previous studies about **one in four** supplements tested had high lead levels and almost half had high mercury levels (p342).
+- Among Traditional Chinese Medicine herbs, **ephedra (ma huang)** was banned by the FDA because of an association with sudden cardiac death, and **Aristolochia** contains a nephrotoxin and carcinogen associated with chronic kidney disease and bladder cancer (p342).
 
 ### Interpreting a supplement study
 

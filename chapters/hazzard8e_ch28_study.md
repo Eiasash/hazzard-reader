@@ -6,23 +6,33 @@ Study summary of Chapter 28; the book and the full chapter are the reference.
 
 **Choose and monitor anesthesia**
 - Match general, regional or neuraxial, or monitored anesthesia care to the procedure, comorbidities, and patient preferences (p384).
+- When either general or neuraxial anesthesia is appropriate for an older adult, as in hip fracture repair, **neuraxial** is often the preferred choice (p384).
 - Older adults are more sensitive to anesthetics and opioids; age-adjust dosing and monitor depth, ventilation, circulation and temperature (p383-385).
+- The book suggests reducing opioid dosing by **50%** in patients aged **80 or older**, then titrating to effect (p386).
 - Avoid excessive depth and hypotension while preventing awareness; processed electroencephalogram (EEG) may supplement clinical monitoring (p383-385).
 - In general, keep blood pressure within **20%** of baseline with systolic blood pressure at least **100 mm Hg** and mean arterial pressure (MAP) at least **65 mm Hg**; older patients, especially those with chronic hypertension, may need substantially higher targets (p388).
+- Even brief perioperative hypotension (for example **10 minutes or more** of systolic pressure below 100 mm Hg or MAP below 60–70 mm Hg) is associated with adverse cardiac events (p388).
 - Regional techniques can improve analgesia and reduce opioid use, but the book finds no conclusive superiority for major postoperative outcomes (p388).
 - Anticoagulants require coordinated planning for neuraxial placement, catheter removal and medication resumption (p388).
 
 **Cognition and medicines**
 - Delirium and longer-term cognitive dysfunction can coexist but are distinct; their relationship and anesthetic causation remain uncertain (p390-391).
+- Delayed neurocognitive recovery means cognitive decline up to **30 days** after surgery; postoperative neurocognitive disorder is decline that persists or is diagnosed up to **12 months** (p389).
+- For older surgical patients the book lists delirium at **12%–24%** and cognitive dysfunction at **10%–16%**, against 2%–4% for pneumonia and 0.4%–2% for myocardial infarction (p389).
 - Prevention emphasizes orientation, mobilization, sleep, sensory aids and adequate pain control; no preventive pharmaceutical is recommended in the chapter (p384, p396).
+- Intraoperative **dexmedetomidine** infusions lowered delirium incidence in older noncardiac surgical patients in three meta-analyses, with a potential increase in bradycardia; evidence in cardiac surgery is insufficient (p390).
 
 > Current practice (not the book): Neither spinal nor general anesthesia has shown a consistent delirium advantage for hip fracture surgery. Consider perioperative dexmedetomidine selectively, weighing bradycardia and hypotension. Maintain the non-drug prevention measures (American Society of Anesthesiologists [ASA], [ASA geriatric advisory, 2025](https://www.ovid.com/jnls/anesthesiology/fulltext/10.1097/aln.0000000000005172~2025-american-society-of-anesthesiologists-practice-advisory)).
 - For monitored sedation, the book discusses reduced doses of propofol, ketamine or dexmedetomidine and avoidance of benzodiazepines; continuously monitor breathing because light sedation can deepen rapidly (p388).
 - Review anticholinergic and other high-risk drugs; dose details and agent-specific cautions are in the source tables (p386-387, p392).
+- For postoperative nausea and vomiting the book's examples include ondansetron **4 mg IV** every 6 hours, haloperidol **0.5–1 mg** every 6 hours and a single **5 mg IV** dose of metoclopramide (p392).
+- For postoperative nausea and vomiting in older patients, the book advises avoiding **dexamethasone**, especially at doses above **4 mg** (p392).
+- Gabapentin needs a lower dose once glomerular filtration rate (GFR) is below **60**, and is to be avoided in end-stage renal disease (p392).
 
 **Cardiac procedures and goals**
 - Cardiac operations have procedure-specific hemodynamic and monitoring needs; off-pump benefits remain uncertain overall, with possible benefit in geriatric subgroup analyses (p384, p392-393).
 - Transcatheter aortic valve replacement (TAVR) may use sedation or general anesthesia, while inability to lie still or flat, imaging needs, or complications may require conversion (p393–394).
+- TAVR complication rates reach up to **20%** overall: stroke **2%**, significant postprocedural paravalvular leak **3.6%** and major bleeding **6%** (p394).
 - Clarify the device indication and whether the patient is pacemaker-dependent. Plan for ICD (implantable cardioverter defibrillator) interference and rescue during the procedure (p396).
 - Do not automatically suspend an Allow Natural Death order. Discuss and document acceptable interventions, goals and the period of any modification with the patient and perioperative team (p395-396).
 

@@ -6,6 +6,8 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 
 **Prepare and understand**
 - Goals-of-care conversations are often wanted but do not happen; conduct them over time, not only during a crisis (p1089-1090).
+- Wanted far more often than done: **61%–91%** of older adults wish to discuss end-of-life care, yet only an estimated **2%–29%** of frail older adults have discussed such plans with a health professional (p1089).
+- Clinicians dominate these talks: in one study of **60** recorded advance-directive discussions, physicians did **70%** of the talking and opened detailed discussion of values and goals less than one-third of the time (p1089).
 - Arrange privacy, adequate time and the patient's chosen supports; clarify relevant medical information beforehand (p1090).
 - Ask what the person understands and how much information and decision-making involvement they want (p1090-1091).
 - Use ASK-TELL-ASK: establish understanding, explain clearly in small portions, then check comprehension (p1090-1091).
@@ -19,13 +21,18 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 
 **Adapt communication**
 - For hearing loss, face the patient, reduce background noise, speak clearly and slowly, support lip-reading, and use hearing aids or amplification (p1092).
+- Hearing loss is the **third most common** chronic condition that older adults report (p1092).
+- **Avoid shouting** with a hearing-impaired patient: speaking loudly raises the pitch of the voice, which makes it harder for the patient to understand (p1092).
 - For memory difficulty, offer small, separate pieces of information and repeat as needed (p1092).
 - Include supporters while continuing to address the patient directly and allowing time to answer (p1093).
 - With incapacity, review prior wishes; use substituted judgment when possible and best interests when preferences cannot reasonably be established (p1093).
 
 **Difficult situations**
 - SPIKES structures difficult news: setup, perception, invitation, knowledge, empathize, and summarize and strategize (p1094–1095).
+- Pause for **10–15 seconds** after stating difficult news (the knowledge step of SPIKES) so that the information can register (p1095).
+- Most patients want to be told difficult news: **75%–90%** in the studies the chapter cites (p1094).
 - Explain the expected course and feeding options in advanced dementia; careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, functional, and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (p1094).
+- The American Geriatrics Society, in its Choosing Wisely campaign, does **not recommend percutaneous feeding tubes** in advanced dementia and recommends oral assisted feeding instead (p1094).
 - Discuss resuscitation, intensive care and transitions in light of the patient’s goals (p1095). Table 71-6 gives examples of offering hospice or symptom-focused care at home (p1092); Table 71-8 describes how to discuss difficult news and agree on next steps (p1095).
 - Document and revisit preferences as illness and circumstances change (p1095).
 
@@ -35,6 +42,7 @@ Study summary of Chapter 71; the book and the full chapter are the reference.
 - When someone reacts to bad news with silence or anger, pause the explanation. Identify the emotion, acknowledge it and ask what is most frightening. Once that concern is understood, check whether the person is ready for more information or wants help with a decision (p1091, p1095).
 - Anchor surrogate decisions in the patient's prior words, values or advance directive. Asking what the patient would choose can ease the sense that a relative must make a personal choice about someone else's life. If there is no reasonable basis to infer a choice, discuss benefits and burdens for this patient (p1092–1093).
 - In one study of **323** proxies for people with advanced dementia, **40%** recalled making at least one medical decision. Feeding and infections were common subjects. Explain in advance that feeding difficulty may worsen as part of dementia, and discuss what careful hand feeding can offer (p1092–1094).
+- Among nursing home residents with advanced dementia in their last **3 months** of life, surrogates who understood the poor prognosis and expected complications were much less likely to elect burdensome interventions (p1092).
 
 ### Open a discussion while the patient can shape it
 

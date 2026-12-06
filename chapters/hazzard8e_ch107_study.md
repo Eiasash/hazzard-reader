@@ -9,11 +9,14 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 - Consider HIV with unexplained anemia, fatigue, weight loss or pneumonia; nonspecific symptoms and assumptions about age can delay diagnosis (p1719–1720).
 - Link newly diagnosed patients rapidly to HIV care. ART (antiretroviral therapy) is recommended regardless of CD4 count, with greatest long-term benefit when counts remain above **500 cells/μL** (p1720).
 - Viral suppression reduces transmission, but does not generally eradicate HIV. Multimorbidity, polypharmacy and functional decline remain concerns even with controlled infection (p1719).
+- Protease inhibitors can raise concentrations of concomitant drugs, such as atorvastatin, by **more than 800%**; polypharmacy becomes the norm in people with HIV, often at least a decade earlier (p1722).
+- People with HIV carry almost a **fivefold** risk of cognitive impairment independent of age; for HIV-associated neurocognitive disorder the **MoCA** screens more sensitively than the MMSE, though formal neuropsychiatric testing is generally recommended (p1722).
 
 **Zoster: diagnosis**
 - Reactivation of latent varicella-zoster virus causes unilateral dermatomal pain and rash; postherpetic neuralgia is pain at least **90 days** after rash onset (p1725). Zoster risk increases with age and immunocompromise, including HIV, hematologic malignancy, transplant, **systemic lupus erythematosus** and immunosuppressive drugs; the chapter also lists female sex, White race, psychological stress and physical trauma (pp1725–1726).
 - Pain, burning or hyperesthesia can precede rash by days and mimic visceral or neurologic disease. Zoster sine herpete can cause dermatomal neuralgia without rash (p1726).
 - Typical dermatomal vesicles with pain support the clinical diagnosis; recurrent localized lesions also raise herpes simplex in the differential (p1727).
+- When laboratory confirmation is needed (to separate zoster from herpes simplex, for suspected organ involvement or an atypical presentation), **PCR is the preferred test** and vesicle fluid is the best specimen (p1727).
 
 **Antiviral treatment**
 - Acyclovir **800 mg five times daily for 7 days**, famciclovir **500 mg every 8 hours for 7 days**, or valacyclovir **1 g three times daily for 7 days** reduced pain in trials treating within **72 hours** (p1727).
@@ -22,13 +25,17 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 
 **Pain, prevention & exam traps**
 - Keep lesions clean and dry; treatment aims to shorten the acute attack and relieve pain (p1727).
+- Acute zoster pain: mild pain may respond to **acetaminophen or an NSAID**; moderate to severe pain usually requires an opioid such as oxycodone; gabapentin or pregabalin may be considered if acute pain stays inadequately controlled (p1728).
 - Corticosteroids do not prevent postherpetic neuralgia and are not for routine use; selected patients may obtain acute pain benefit, but steroids must accompany antivirals (p1728).
 - Recombinant zoster vaccine combines viral glycoprotein antigen with an adjuvant and helps prevent zoster and postherpetic neuralgia (p1728).
+- In ZOE-50 and ZOE-70, RZV efficacy against herpes zoster was **97%** at ages 50–59 and 60–69, and **91%** in participants aged 70 or older (pooled data) (p1728).
+- The **only contraindication** to RZV is a history of severe allergic reaction to a vaccine component or after an earlier RZV dose (p1728).
 - Do not equate absence of rash with absence of zoster, or viral suppression with cure of HIV (p1719, p1726).
 
 ### Earlier recognition of HIV and ongoing geriatric care
 
 - Take a sexual and exposure history without assuming age or partnership excludes HIV. Recurrent pneumonia, oral candidiasis, zoster, peripheral neuropathy or unexplained cytopenias can justify diagnostic testing. Ask explicitly about previous testing, since patients may assume routine blood work included it (p1720).
+- Usual diagnostic test: a **fourth-generation HIV-1 and HIV-2 antibody plus p24 antigen** immunoassay; if acute infection is suspected, add an HIV-1 RNA PCR, since p24 turns positive about **5 to 7 days** after viral RNA is detectable (p1720).
 - Link a newly diagnosed patient promptly to treatment. Older adults can achieve effective viral suppression but may recover CD4 cells more slowly. Consider kidney and other organ function, drug interactions, cost and patient preference when choosing therapy. Continued suppression reduces incident non-acquired immunodeficiency syndrome (non-AIDS) conditions as well as opportunistic disease (p1720–1721).
 - Distinguish a complication that occurs earlier from one that is simply more prevalent. Falls, frailty, bone health and cardiovascular risk warrant attention during ordinary follow-up even when the viral load remains suppressed (p1721–1722).
 
@@ -39,7 +46,9 @@ Study summary of Chapter 107; the book and the full chapter are the reference.
 - Age and impaired cellular immunity increase zoster incidence. In North American and European population studies the estimated incidence after age **65** was about **10–14 per 1,000 per year**. SLE (systemic lupus erythematosus), leukemia, lymphoma, transplant and immunosuppressive treatment are among the conditions named. The pain can precede the rash and misdirect the initial evaluation (p1725–1726).
 - Eye pain or visual blurring with a facial zoster rash needs systemic antiviral treatment and ophthalmology assessment. The **72-hour** trial window does not preclude treatment for ophthalmic disease or continuing new vesicles. Corneal and uveal injury can threaten sight. Topical ocular anti-inflammatory treatment belongs under ophthalmologic supervision (p1726–1728).
 - Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is **7–10 days**. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).
+- For severe immune compromise the antiviral table switches to weight-based parenteral acyclovir **10 mg/kg every 8 hours for 7–10 days**, with renal adjustment, instead of the fixed oral doses (p1727).
 - In the United States the book describes recombinant zoster vaccine for immunocompetent adults **50 or older** and reports that at the time ACIP (Advisory Committee on Immunization Practices) had no recommendation for immunocompromised people (p1729–1730).
+- RZV is given as two **0.5 mL intramuscular** doses, ordinarily **2–6 months** apart; a late second dose is simply given to complete the series, without restarting (p1729).
 - The FDA label does not list immune compromise as a contraindication or precaution for RZV; the book's best practice at the time was to allow RZV in immunocompromised persons case by case, if potential benefit is judged to outweigh the risk, using shared decision (p1730).
 
 > Current practice (not the book): ACIP recommends two doses for adults aged 19 or older who are or will be immunocompromised. The usual interval is 2–6 months. It can be shortened to 1–2 months when completing the series earlier would be beneficial. [CDC clinical considerations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html).

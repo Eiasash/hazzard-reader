@@ -8,20 +8,33 @@ Study summary of Chapter 21; the book and the full chapter are the reference.
 - The US National Poll on Healthy Aging surveys adults aged **50-80**; the chapter draws on selected reports, not a single universal patient profile (p287).
 - Primary care clinicians are trusted sources. Elicit concerns that may remain unspoken, including sexual health, emergency preparation and prescription costs (p287, p300).
 - Brain-health concerns can coexist with little discussion with clinicians; ask about memory concerns and information needs (p287-288).
+- Among adults aged 50 to 64, **66%** with a family history of dementia worried about developing it (28% without), yet **5%** had discussed prevention with their physician (10% with a family history) (p287–288).
+- Evidence for preventing or delaying cognitive decline supports **physical activity, diabetes control, smoking cessation, hypertension management and addressing hearing loss**; no major research studies support supplements to enhance memory (p288).
 
 **Medicines and overlooked symptoms**
 - Medication review should include actual use, nonprescription products, multiple prescribers and pharmacies, adverse effects, and affordability (p288).
+- Comprehensive medication reviews are underused: **24%** of people on two or more prescription drugs had ever had one (p288).
 - Explain antibiotic indications, harms and resistance; unnecessary prescriptions and leftover use remain concerns (p288-289).
+- Leftover antibiotics: **13%** of those who filled a prescription had some; of those who kept leftovers, 60% did so in case of another infection; **19%** of all respondents had ever taken an antibiotic without first consulting a clinician (p289).
 - Among respondents who filled an opioid prescription, 90% discussed **how often to take** it with the prescriber. Fewer discussed side effects, when to reduce the dose, overdose or addiction. Ask about leftover pills and safe disposal (p289–290).
+- About half (**49%**) of those prescribed an opioid had medication left over; **86%** said they kept the extra in case pain returned (p289).
+- Opioids should **not be the first-line treatment** for most pain conditions, because effective nonopioid medication and nonmedication strategies exist for a variety of conditions (p290).
 - The poll asked about marijuana’s **pain-relief benefits**: 31% thought it definitely relieved pain and 38% thought it probably did. These are respondents’ beliefs (p290).
 - Invite sexual-health discussions. Ask about urinary incontinence: some women do not raise it because they consider it mild or a normal part of aging (p290–292).
+- Among adults aged 65–80, **40%** reported current sexual activity, yet **17%** had discussed sexual health with a health professional in the preceding two years; 60% of those started the conversation themselves (p290).
+- Urinary leakage in the preceding year was reported by **46%** of surveyed women; of those with leakage, **34%** had spoken to a doctor (p291).
 - Dental coverage and costs affect access. Explain why a requested test or treatment may provide little benefit rather than assuming patients want more care (p292).
+- Overuse: **14%** agreed that more medical treatment is usually better, whereas 25% said their own provider, and **54%** said providers in general, often recommend services that are not needed (p292).
 
 **Access, decisions and daily life**
 - Telehealth and patient portals can improve access but technical barriers, privacy, examination limits and unequal uptake matter (p293–294).
 - Advance planning links care to values and chosen decision makers (pp294–295).
+- Nearly half of older adults (**46%**) had completed at least one advance care planning legal document; among the 54% who had not, 62% said they had not gotten around to it (p294).
+- Everyday ageism is common: **40%** of older adults often or sometimes experienced three or more of its nine forms (p295).
 - Screen for food insecurity and connect with assistance. Emergency plans should address supplies, evacuation and communication (p296-297).
+- **14%** of respondents lived in a food-insecure household in the past year, and in **42%** of these the insecurity was severe (p296).
 - Pets may support companionship and activity but also create cost, mobility or fall concerns; dementia caregivers may need more support and training (p297-298).
+- Dementia caregivers: **85%** called caregiving rewarding, **78%** stressful and 62% both (p298).
 - Loneliness increased in early pandemic surveys. Home and neighborhood resources affect isolation, safe activity, and the ability to follow public-health advice (p298–300).
 
 ### Read the denominator before using a poll result

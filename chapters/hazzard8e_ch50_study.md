@@ -7,27 +7,36 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 **Definition & consequences**
 - Mobility is moving the body through space, from bed movement and transfers to walking and stairs. Its limitations threaten independence and predict adverse outcomes (p741).
 - Disability depends on the person and environment, not simply an isolated impairment; biomechanical, biomedical and psychosocial perspectives are complementary (p741, p746).
+- Each **0.1 m/s** faster gait speed went with a **13%** lower risk of death in a pooled community cohort: an association, not a guaranteed treatment effect (p746).
+- Current practice (not the book): in the pooled primary analysis, each **0.1 m/s** faster gait speed was associated with a **12%** reduction in mortality risk (HR 0.88, 95% CI 0.87–0.90), also cited in James et al. (NEJM 2021); observational data do not establish causality (Studenski et al., JAMA, 2011; James et al., N Engl J Med, 2021).
 
 **Assessment**
 - Evaluate cardiopulmonary, musculoskeletal, neurologic and psychological contributors; use gait speed, the short physical performance battery or Timed Up and Go as appropriate (p741).
 - Triage into nonambulatory, ambulatory, or vigorous mobility. Nonambulatory assessment emphasizes bed movement and transfers, whereas more able patients need progressively challenging walking tasks (p751–752).
 - Usual walking speed should generally be at least **1 m/s**; the chapter illustrates a **4-m** walk in under **4 seconds** (p750).
+- Even in people who report no mobility problems, gait speed below **1.0 m/s** is associated with an increased risk of death (p746).
 - Gait aid use, speed below **1 m/s**, short steps or asymmetry indicate a need for closer assessment (p751).
 - For apparently normal walkers, higher-level tests include a **30-second** single-foot stand, tandem walking or over **450–500 m** in **6 minutes** (p751).
 - Performance tests measure capacity under test conditions, not actual daily activity; standardize instructions and consider cooperation and fluctuating performance (p745).
+- Falls Efficacy Scale: each item runs from 1 (great confidence) to 10 (no confidence), and a total above **80** signals increased fall risk; the ABC scale runs the other way, with 100 as complete confidence (p745).
 
 **Management**
 - Address impairments while practicing mobility tasks; combine strength, balance, endurance and flexibility training as needed (p755).
+- In Parkinson disease, medication can quicken the slow gait but **balance stays impaired**, so injury risk may rise unless rehabilitation runs alongside (p755).
 - Use assistive and orthotic devices, environmental adaptations, and caregiver training to improve stability, participation, and weight-bearing pain (p741, p755).
 - Deconditioning is almost always present as a consequence of reduced mobility and inactivity and is treatable in many sick or frail older adults. General conditioning and progressively complex walking practice may help (p755).
+- Muscle strength can decline by **1% to 5% per day** of enforced bed rest; absolute bed rest is almost never indicated (p746, p756).
 
 ### Matching the mobility test to the clinical question
 
 - The Short Physical Performance Battery (SPPB) combines a timed **4-m** walk, **5** chair rises and **3** standing balance challenges (walking and chair items scored 0–4; balance items scored 0–1 or 2). A total below **10 points** indicates risk of disability, and a **1.0-point** change is a substantial meaningful change. Barthel mobility items cover walking (or wheeling), transfers and stairs (10 items scored 0/5/10/15, total potential score **100**, minimal clinically important difference **9.8 points**) (Table 50-2, p743).
+- SPPB totals run up to **12**, and a higher score means better performance (p743).
 - In the Timed Up and Go, start in a chair, stand, walk **3 m**, turn, return and sit. Table 50-2 gives **under 10 seconds** as normal, **under 20 seconds** for community mobility and **over 30 seconds** for needing assistance. A result between the community and assistance thresholds warrants assessment without automatically assigning dependence (p744).
 - The six-minute walk measures distance on an uninterrupted course. The table gives **at least 300 m** for community ambulators and changes of **20 m** and **50 m** as small and substantial. The long-distance corridor walk instead records distance over **2 minutes** followed by time for **400 m**. Each extra minute to finish was associated with a **52%** higher rate of mobility disability (p744).
 - Compare like with like when following gait speed. A standing versus rolling start and instructions can change the result. Table 50-2 calls speeds below **0.6 m/s** slow and below **0.4 m/s** very slow. A change of **0.05 m/s** is small but meaningful and **0.10 m/s** is substantial (p744).
+- A **0.1 m/s** decline in gait speed over 1 year carries double the risk of dying in the next 5 years; a 0.1 m/s improvement over 1 year carries a **40%** lower risk over the following 8 years (p746).
 - Watch each foot through stance and swing. Double support means that both feet touch the ground at the same time. It occupies a larger fraction of the cycle with age as speed slows and steps shorten. A patient can take shorter steps without necessarily widening the lateral distance between footprints (p747–748).
+- Aging gait also shows more thoracic kyphosis and posterior pelvic tilt, less hip extension, **external** (not internal) foot rotation, and less ankle power compensated by **hip flexion**, not knee motion (p747).
 
 ### From impairment to the activity the patient has lost
 

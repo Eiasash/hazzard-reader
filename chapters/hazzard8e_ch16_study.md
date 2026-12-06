@@ -11,16 +11,24 @@ Study summary of Chapter 16; the book and the full chapter are the reference.
 
 **Assessment & planning**
 - Integrate medical diagnoses with functional, cognitive, behavioral and nutritional status to build an individualized plan (p223).
+- In the US setting described, physicians are responsible for an initial assessment within **72 hours** of admission and for monthly visits over the next 90 days (p225).
+- The mandated minimum data set (MDS) is due within **14 days** of admission, is updated after a major change in status, and has several sections updated quarterly (p225).
 - For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 - Establish decision-making capacity, preferences, advance directives and an appropriate proxy when needed (p221, p234).
 - Screening and prevention can help many residents, but may offer little benefit near the end of life (p221).
+- Prevention rows in the chapter's table: isoniazid **300 mg/day for 9–12 months** after skin-test conversion in selected residents, and a single zoster vaccination for selected residents (p232).
 
 **Management & transitions**
 - Improve documentation, systematic health maintenance, collaborative clinician practice and quality improvement to reduce exacerbations and adverse events (p225).
+- For neurogenic bladder after paraplegia, **intermittent catheterization** when practical reduces catheter-associated urinary infection risk by avoiding continuous exposure to an indwelling catheter (p232; Chapter 47, p715–716). *Asked June 2025.*
+- Table 16-6 advises that chronically catheterized residents should **not** be given continuous antibiotic prophylaxis (p232). *Asked June 2025.*
 - About one in five hospital-to-nursing-home admissions are readmitted within **30 days**; transitions deserve active attention (p230).
+- In a US Office of Inspector General report, about **one in three** nursing-home residents had an adverse event in the first 1–2 months after admission (p221).
 - Hospital transfers can expose residents to delirium, immobility, deconditioning, infections, incontinence, catheter use and pressure injuries (p230).
 - Medication adverse effects and polypharmacy are important transition hazards; medical treatment must fit the resident's broader goals (p222, p230).
+- INTERACT care paths cover **10** of the most common conditions associated with hospital transfers, supporting on-site assessment of acute change and rapid identification of residents who need hospitalization (p230).
 - Collaborative care involving physicians together with nurse practitioners or physician assistants, supported by appropriate information technology, can help improve care delivery (p221, p225).
+- In the INTERACT lower respiratory infection care path, criteria for notifying the practitioner include oxygen saturation below **90%**, respiratory rate above 28/min or below 10/min, and inability to eat or drink (p233).
 
 ### From admission findings to a plan the team can use
 

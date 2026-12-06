@@ -6,13 +6,20 @@ Study summary of Chapter 41; the book and the full chapter are the reference.
 
 **Think across conditions**
 - Multiple chronic conditions interact with function, treatment burden and quality of life; counting diagnoses alone misses these effects (p605-606).
+- Definition used (National Quality Forum): **two or more concurrent chronic conditions** that collectively harm health status, function or quality of life and require complex management, decision-making or coordination (p606).
+- **Comorbidity** means a second condition considered in reference to an index condition; with multiple chronic conditions, patients often have no single central or focal condition (p605).
+- Key clinical point: over **63%** of Americans older than 65 years have at least two chronic medical conditions, which makes multiple chronic conditions the most common condition (p605).
+- Americans with three or more chronic conditions make up **28%** of the population but account for **67%** of health care expenditures (p607).
 - Single-disease guidelines may conflict or create an impractical combined regimen (p609-610).
+- Applying guidelines to an older woman with five common chronic conditions yielded **12 medicines in 19 doses per day**, a highly complex regimen (p610).
 - Older adults with multimorbidity are underrepresented in trials; check applicability, outcomes meaningful to the person and possible interactions (p611).
+- The average clinical trial participant has **half the number of chronic conditions** of the average primary care patient (p611).
 - Interpret absolute benefit as well as relative effects, and compare time to benefit with health trajectory and time to harm (p611-613).
 
 **Establish goals and capacity for care**
 - Ask what matters to the patient, what outcomes they seek and what treatment workload they are willing and able to accept (p612-613).
 - Ask permission and preferences for discussion of prognosis; broad functional expectations may help even without a precise estimate (p613).
+- For health trajectory, framing a decision in time frames of **1–2, 2–5, 6–10 or 10+ years** can be helpful; life-expectancy calculators are collected at eprognosis.org (p613).
 - Treatment burden itself can reduce adherence. Approximately **40%** of older adults report some burden in the evidence discussed (p613).
 - Identify caregivers, assess their needs and connect them with support while respecting the patient's autonomy and privacy (p612).
 - Document and share priorities with the whole team; revisit them after illness, functional decline or major life changes (p613).
@@ -20,10 +27,15 @@ Study summary of Chapter 41; the book and the full chapter are the reference.
 **Refine and coordinate the plan**
 - Review medicines, appointments and self-management tasks together, not one disease at a time (p613).
 - Consider stopping burdensome, harmful or goal-discordant care; weigh lag time to benefit against the expected course (p613).
+- Polypharmacy: approximately **50%** of people 65 years or older take more than five regular medications; up to **91%** of people in long-term care take five or more (p610).
+- Taking **more than four medications** is associated with a higher risk of injurious falls, and fall risk increases further with each additional medication, regardless of its type (p610).
 - Deprescribing candidates include drugs without a valid indication, duplication, interactions, excessive dose, adverse effects, or an unfavorable balance of benefit and cost (p611).
 - Agree on a tapering or stopping plan and monitor the consequences, guided by patient and family preferences (p611).
 - Explicit tools such as the American Geriatrics Society (AGS) Beers Criteria and STOPP (Screening Tool of Older People’s Prescriptions)/START (Screening Tool to Alert to the Right Treatment) help, but do not replace individualized judgment (p610-611).
+- The Medication Appropriateness Index asks **10 questions** about each medicine and relies on clinical judgment: more individualized, but it takes more time (p611).
 - Coordinate across clinicians to reduce redundant testing and conflicting recommendations; evidence for care-management programs is mixed (p612, p614).
+- The average Medicare beneficiary sees **4** different physicians a year with one chronic condition and **14** with **5 or more**; as the number of physicians seen increases, the need for coordination across providers increases (p612).
+- A Cochrane review of **17 interventions**: modest mental-health improvement and possible functional benefit in the studies that reported these outcomes, without consistent improvement in clinical measurements, service use, adherence, behavior or costs (p614).
 - Resolve disagreements around shared patient goals, offer alternatives and revisit decisions when appropriate (p613).
 
 ### Make benefits, harms and workload comparable

@@ -77,8 +77,12 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 
 **Disease & initial assessment**
 - Breast cancer incidence increases with age; US lifetime diagnosis risk in women is **12.8%** in the chapter's cited data (p1395).
+- Risk rises with moderate-to-excessive **alcohol** use, early menarche, late menopause, a first birth after age 30 and obesity (p1396). *Asked September 2024.*
+- Current practice (not the book): More births are generally associated with **lower** long-term breast cancer risk, although risk can rise temporarily after childbirth (NCI, reproductive history and breast cancer risk).
 - Older patients can benefit from endocrine therapy and chemotherapy as much as younger patients, but chemotherapy toxicity may be greater (p1395).
 - Use geriatric assessment and estimated life expectancy apart from breast cancer to guide treatment choices (p1395).
+- Women aged **75 and older**: the authors suggest considering annual or biennial screening if life expectancy is at least **10 years**; at 5 to 10 years it is unlikely to improve breast cancer mortality and needs shared decision-making (p1397).
+- Current practice (not the book): The USPSTF found the evidence for screening insufficient at age **75 and older**, both in its 2016 recommendation and in its 2024 update (USPSTF recommendation, 2024).
 - A new palpable breast mass after menopause needs prompt investigation and biopsy; mammography can characterize the mass and identify other lesions (p1397).
 - After diagnosis, perform receptor testing and staging to define local and distant extent; stage and receptor status drive treatment (p1399).
 
@@ -86,13 +90,23 @@ Study summary of Chapter 89 - Breast Disease; the book and the full chapter are 
 - Breast conservation removes the tumor with clear margins, assesses axillary nodes when indicated and often includes radiotherapy; survival is comparable to more extensive surgery (p1400).
 - Separate-quadrant tumors, diffuse suspicious calcifications, prior chest radiotherapy or persistently positive margins may preclude conservation (p1400).
 - Large tumor-to-breast ratio, illustrated by a mass above **5 cm**, can compromise cosmesis; neoadjuvant treatment may make conservation possible in selected patients (p1400).
+- Omitting axillary assessment is generally acceptable in women aged **70 or older** with a small (2 cm or less), clinically node-negative, ER-positive cancer who will take adjuvant endocrine therapy for at least 5 years (p1400).
+- Current practice (not the book): ASCO recommends against routine sentinel-node biopsy in selected postmenopausal patients aged **50 or older** with a grade 1–2, hormone receptor-positive, HER2-negative tumor ≤2 cm, negative preoperative axillary ultrasound and breast-conserving treatment (ASCO SLNB update, 2025).
 - After mastectomy, radiotherapy is generally recommended for tumors above **5 cm** or at least **4** positive nodes; the chapter also considers it reasonable with nodal involvement (p1400).
+- Unless metastases are rapidly progressive or life-threatening, all women with hormone receptor–positive metastatic breast cancer should have an **initial trial of endocrine therapy** (p1403).
+- Older women with a hormone receptor–positive cancer of 3 cm or less who take adjuvant endocrine therapy may be spared breast irradiation: survival is identical, with 10-year breast recurrence about **10%** without versus 2%–3% with radiation (p1400).
 
 **Systemic treatment & supportive care**
 - Endocrine-refractory or triple-negative disease generally leads to chemotherapy; life-threatening or rapidly progressive visceral disease may also require it initially (p1403).
 - Do not withhold chemotherapy solely because of age; consider tumor extent, symptoms, expected benefit and toxicity (p1403).
+- **Cyclophosphamide**, an alkylating agent, can cause cystitis (dysuria, hematuria) in addition to marrow suppression and nausea (p1404). *Asked June 2025.*
+- **Trastuzumab**, which targets HER2, can cause cardiomyopathy or an infusion reaction (p1404). *Asked June 2026 Basic.*
+- Current practice (not the book): Check left ventricular function before **trastuzumab** is started and at intervals during therapy (Herceptin prescribing information, sections 2.1 and 5.1).
+- Aromatase inhibitors (letrozole, anastrozole, exemestane) cause hot flashes, arthralgia and **bone mineral density loss**; tamoxifen carries rare thrombotic and endometrial risks; megestrol can cause weight gain (p1404).
 - Prevention with estrogen-directed drugs can reduce breast-cancer occurrence, but the prevention trials did not show a survival advantage (p1405).
 - The authors reserve preventive drug consideration for a few high-risk older patients with at least **10 years** estimated life expectancy (p1405).
+- In men with hormone-sensitive breast cancer, **tamoxifen** is the preferred adjuvant endocrine therapy (p1406).
+- Current practice (not the book): In men, when tamoxifen is contraindicated, an **aromatase inhibitor with gonadal suppression** is a possible alternative (ASCO, Management of Male Breast Cancer, recommendations 1.1–1.2).
 
 **Exam traps**
 - More favorable competing-risk estimates do not make breast cancer harmless; higher-risk tumors remain lethal for many older patients (p1395).

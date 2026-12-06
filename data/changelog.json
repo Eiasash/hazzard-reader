@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v422",
+      "date": "2026-12-06",
+      "changes": [
+        "Quick revision of the 38 chapters that had not been touched yet (10, 12, 13, 14, 16, 18, 19, 20, 21, 23, 24, 25, 26, 28, 29, 32, 33, 35, 36, 40, 41, 48, 50, 54, 56, 64, 66, 69, 70, 71, 84, 85, 86, 89, 91, 94, 103, 107) gained 338 points their Summary list lacked: the facts past exams asked (marked Asked), the book's key thresholds, doses and first choices with the page, and current-practice notes that sat only in the narrative. A second reader checked every line against its source and the book (24 tightened)"
+      ]
+    },
+    {
       "version": "v421",
       "date": "2026-12-06",
       "changes": [
