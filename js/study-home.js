@@ -115,7 +115,7 @@ window.HazzardStudyHome = (() => {
     const shortcut=element('officialDue');
     shortcut.hidden=!(official>0);
     element('officialCount').textContent=official==null?'Queue unavailable':officialLeft===0&&official>0?' Done for today ('+official+' due)':official>officialLeft?' '+officialLeft+' today ('+official+' due)':official?' '+official+' due':'None due today';
-    if(official>0)shortcut.href='?chapter=bank&review=1&queue=official';else shortcut.removeAttribute('href');
+    shortcut.href='?chapter=bank&review=1&queue=official';
     element('homeReview').hidden=false;
     element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
       status?.completedToday ? (due > 0 ? 'Done for today · ' + due + ' due later' : 'Done for today') :

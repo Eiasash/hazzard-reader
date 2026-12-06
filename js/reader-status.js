@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v456', RELEASED = '06.12.2026';
+  const VERSION = 'v457', RELEASED = '06.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -131,7 +131,7 @@
         setButtonUnavailable(again,reason);
       }
       const storage = window.HazzardStorage?.status;
-      const protection = storage?.error ? 'check backup' : storage?.persisted === true ? 'protected' : storage?.persisted === false ? 'not protected' : '';
+      const protection = storage?.error ? 'check backup' : storage?.persisted === true ? 'saved on device' : storage?.persisted === false ? 'browser may clear' : '';
       const summary = document.getElementById('appearanceSummary');
       summary.textContent = (downloading ? progressText : VERSION + ' · ' + (complete ? 'Offline ready' : 'Offline incomplete')) + (protection ? ' · ' + protection : '');
       summary.title = summary.textContent + ' — tap for details';
