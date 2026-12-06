@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v457",
+      "date": "2026-12-06",
+      "changes": [
+        "Top and bottom bars stay hidden while reading and hold-scrolling on phones, controls are slimmer at Small text on phone and desktop, and swiping up anywhere on the Sections sheet expands it."
+      ]
+    },
+    {
       "version": "v456",
       "date": "2026-12-06",
       "changes": [
