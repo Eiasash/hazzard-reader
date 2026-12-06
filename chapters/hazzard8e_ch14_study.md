@@ -7,20 +7,31 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 **Choose a model that fits**
 - Define the local problem, population, patient goals, team and payment environment; measure baseline outcomes and implementation fidelity (p191-194).
 - Models aim to preserve function and quality of life in the least restrictive safe setting; sustaining and spreading them requires leadership, resources and outcome feedback (p191, p203-205).
+- Age-Friendly Health Systems are summarized as the **4Ms**: What Matters to the older person, Medication, Mentation and Mobility (p192).
 
 **Hospital and perioperative care**
 - ACE (Acute Care for Elders) combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
+- In three randomized trials, ACE-unit patients left hospital with **less disability** and a shorter length of stay than with usual care, and were less likely to move to a skilled nursing facility (p194).
 - HELP (Hospital Elder Life Program) addresses cognition, sleep, mobility, vision, hearing, and hydration; the described target is adults aged **70 or older** with at least one delirium risk factor (p198).
+- HELP lowered the incidence of delirium by **40%** in a prospective matched comparison; delirium days and episodes also fell, but severity and recurrence did not (p198-199).
 - NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
 - Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
+- Hospital STRIDE begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
 - AGS (American Geriatrics Society) CoCare: Ortho co-manages hip fractures; GSV (Geriatric Surgery Verification) sets geriatric surgical standards; POSH (Perioperative Optimization of Senior Health) coordinates geriatrics, surgery and anesthesia for elective surgery (p200).
 
 **Community and home models**
 - GRACE (Geriatric Resources for Assessment and Care of Elders) combines primary care with nurse practitioner and social worker support for low-income older adults (p200–201).
+- The original GRACE model enrolled patients aged **65 or older** with an established primary care physician, seen in the community-based health centers of a large health system, and with an income below **200%** of the federal poverty level (p200).
+- PACE (Program of All-Inclusive Care for the Elderly) serves people aged **55 or older** who are state-certified as eligible for nursing home care, can live safely in the community with services, and live in a PACE service area (p201).
+- Each PACE site receives **capitated payments** from Medicare and Medicaid; its services are provided mainly at a day health center (p201).
 - STEADI (Stopping Elderly Accidents, Death and Injuries) screens, assesses modifiable fall risks and intervenes; outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders) is a separate nurse-led fall-injury prevention model (p202).
+- Outpatient STRIDE's cluster-randomized trial did **not** significantly reduce first adjudicated serious fall injuries, although Table 14-4 lists a significantly lower rate (p196, p202).
 - Home-Based Primary Care serves severe disabling chronic illness; Independence at Home targets high-risk, high-cost patients with limited mobility and coordinated longitudinal care (p202-203).
+- Under Independence at Home, the first home visit takes place within **24 to 72 hours** of hospital discharge (p202).
 - CAPABLE (Community Aging in Place—Advancing Better Living for Elders) combines occupational therapy, nursing and home repairs to improve function and support aging in place (p203).
 - UCLA (University of California, Los Angeles) dementia care uses specialist-supported nurse-practitioner co-management to support patients and caregivers; Gerofit offers exercise for eligible older veterans (p203).
+- UCLA dementia care includes active follow-up of the care plan, with a telephone contact at least every **4 months** (p203).
+- Gerofit takes veterans aged **65 or older** who can take part independently in a group; exclusions include inability to transfer, oxygen dependence, unstable cardiac disease and moderate to severe cognitive impairment (p203).
 - Fit services to patient abilities and exclusion criteria; similar program names do not imply identical populations or evidence (p199, p202-203).
 - Sustain the model with an advisory team including a patient, outcome reporting, staff development and plans for dissemination (p204-205).
 

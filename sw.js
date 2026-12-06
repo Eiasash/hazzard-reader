@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v421'; // Quick revision: 189 exam-asked points added to the Summary lists of 24 chapters.
+const CACHE_VERSION = 'v422'; // Quick revision: 338 key points added to the Summary lists of the 38 remaining chapters.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

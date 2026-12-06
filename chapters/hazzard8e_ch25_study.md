@@ -9,19 +9,26 @@ Study summary of Chapter 25; the book and the full chapter are the reference.
 - Core skills include problem solving, decisions, resource use, partnership, tailoring and action; tasks include medical, emotional and role management (p346).
 - Support draws on behavioral models and organized chronic care: education alone is only one component (p347–349).
 - Options include individual and group education, coaching, care management, and technology; match the approach to patient needs and available support (p350–352).
+- Evidence suggests self-management support works better when **connected to the health care delivery system** than when it is only community based (p349).
 
 **Match the model to the person**
 - Single-disease guidelines fit functional adults resembling trial populations better than people with complex multimorbidity (p349-350).
+- Nearly two-thirds (**65%**) of adults older than age 65 live with multiple chronic conditions (p345).
 - Symptom-focused and palliative approaches may fit advanced illness; intermediate complexity often requires explicit trade-offs among goals (p350).
 - Disease-specific interventions can improve selected outcomes, but effects and outcome measures vary; evidence for multimorbidity support is less developed (p351-354).
+- One systematic review noted that nurse-led self-management support was **not effective in people with multimorbidity** (p353).
+- In a Cochrane review of multimorbidity interventions, self-management support had **no effect on clinical outcomes and utilization**, but mental health outcomes improved when depression was one of the included diseases (p354).
+- **Fewer than 5%** of heart-failure patients have heart failure only; most carry five to six comorbidities, often including cognitive impairment (p352).
 - Housing, food, finances, access, trust and culture shape the ability to self-manage; community resources and tailored support matter (p354-355).
 - Applying multiple guidelines can create drug–drug, drug–disease and disease–disease harms, alongside treatment burden (p350, p355).
 - The book describes **2 hours per day** of self-care plus another **2 hours per visit**—including travel, waiting, and care at the facility—for patients with multiple chronic conditions and their caregivers (p355).
+- Medicare patients typically see **five or more specialists** a year; higher treatment burden is associated with poor medication adherence and morbidity (p355).
 
 **Care around priorities**
 - Ask what outcomes matter and what treatments the patient is willing and able to undertake; independence and meaningful activities may outweigh disease targets (p355-356).
 - Patient Priorities Care identifies values, actionable outcome goals, care preferences and the main issue to address (p356, p358).
 - Use priorities to decide which treatments to start, continue or stop; serial trials can clarify benefit, burden and trade-offs (p356, p358).
+- In a nonrandomized trial, Patient Priorities Care gave a greater reduction in treatment burden and more deprescribing than usual care (odds ratio **2.05**) (p358).
 - VA (Veterans Affairs) Whole Health combines the person, self-care, professional care and community; the approach can apply beyond veterans (p356, p358–359).
 - Coordinate across clinicians and involve care partners. Revisit decisions as health, capacity and priorities change (p356-358).
 

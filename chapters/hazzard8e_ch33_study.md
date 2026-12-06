@@ -6,8 +6,13 @@ Study summary of Chapter 33; the book and the full chapter are the reference.
 
 **Recognize functional vision loss**
 - Normal aging can reduce accommodation, contrast sensitivity, and light and dark adaptation while increasing glare sensitivity (pp471–472). Under high contrast, visual acuity in older people without visual impairment shows only a **modest decline**; low light, lower contrast and glare produce much greater losses (p471, Table 33-1).
+- Loss of accommodation for near focus is a normal age-related change, often evident from around age **45**, when near material has to be moved farther away or a plus lens used (p471).
+- Even with no vision loss and good high-contrast acuity, older people's reading rate falls by as much as **a third** of that of young readers, while reading accuracy can remain comparable (p472).
+- In the United States the most prevalent age-related causes of visual impairment are **macular degeneration, diabetic retinopathy, glaucoma and cataract** (p470).
 - Macular disease commonly impairs central vision; glaucoma can cause peripheral field loss, and cataract affects acuity, glare and contrast (p473–474, Table 33-2).
+- Between **20% and 40%** of strokes result in a visual disorder that can inhibit cognitive functioning (p474).
 - Assess task performance, not acuity alone: field loss, contrast, glare, visual perception and lighting all matter (p475, p478).
+- Vision loss has been ranked **third**, behind arthritis and heart disease, among the chronic conditions that most commonly make older people need help with activities of daily living (p470).
 - Rehabilitation may help with better-eye acuity below **20/50**, field loss despite intact acuity, reduced contrast or adaptation difficulties (p475).
 
 > Current practice (not the book): The American Academy of Ophthalmology (AAO) recommends considering vision rehabilitation when corrected distance visual acuity in the better eye is worse than 20/40, or when field loss, reduced contrast sensitivity or another deficit interferes with everyday activities. Functional impairment can justify referral even with better measured acuity. [AAO PPP, 2022](https://www.aao.org/Assets/354efadd-457b-4f59-a2ac-66beb0253b72/638070751054170000/vision-rehabilitation-ppp-pdf).
@@ -18,12 +23,15 @@ Study summary of Chapter 33; the book and the full chapter are the reference.
 - Evaluate acuity and contrast sensitivity; the book recommends the Pelli-Robson chart for practical contrast testing (p474–475).
 - Ask about emotional adjustment, depression and family strain; offer counseling or support-group referral when needed (p475).
 - Functional assessment should occur in relevant settings and include real daily tasks and safety (p477-478).
+- In long-term care up to **half** of residents have visual impairment, yet referral and eye-examination rates remain low; a careful refraction and update of spectacles may improve vision significantly (p476).
 
 **Rehabilitation and environment**
 - Match optical, electronic and nonoptical aids to the desired task; demonstration, instruction and practice are part of treatment (p478-481).
 - Train fixation, scanning and use of remaining vision; a device alone may not restore useful reading (p479-482).
 - Adjust lighting and control glare individually; use contrast, color, organization and consistent object locations (p482-484).
+- Most older people need **two to three times more light** than younger people for the same task, but those with cloudy media (for example cataract) are more sensitive to glare (p482).
 - Teach safe mobility and alternative sensory strategies; involve caregivers in learning the person's abilities and devices (p479, p484-485).
+- Multifocal spectacle wearers are **twice as likely to fall** as single-focus wearers, particularly when stepping down a curb or walking on stairs (p472).
 - In palliative care, keep corrected glasses, call bell and useful devices within reach; identify yourself and explain before touching or moving objects (p486-487).
 - Preserve autonomy by addressing the person directly and asking what assistance is wanted (p486-487).
 

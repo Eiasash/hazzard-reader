@@ -6,25 +6,35 @@ Study summary of Chapter 86; the book and the full chapter are the reference.
 
 **Liver aging & injury**
 - Liver tests and coagulation factors generally do not change with age; functional hepatocyte volume and hepatic blood flow decline (p1337–1338).
+- The age-related decline in hepatic blood flow is approximately **35% to 40%** (p1337).
 - Phase I metabolism of some drugs falls by **as much as 50%**; phase II is relatively preserved. Start low and titrate slowly (p1338).
+- Initial doses of drugs heavily metabolized by the liver should be **30% to 40% lower** than the average dose for middle-aged adults (p1342).
 - Drug-induced liver injury is more frequent and severe in older adults; review prescription and nonprescription exposure (p1342).
 - Metabolic syndrome raises fatty-liver risk. Alcohol abstinence can improve alcohol-associated disease even after decompensation (p1339–1340).
+- Oral direct-acting antivirals eradicate HCV in **more than 90%** of patients, often with a course as short as 8 weeks (p1341).
 
 **Chronic disease & malignancy**
 - Primary biliary cholangitis (PBC) presents with cholestatic liver tests and antimitochondrial antibody, and ursodeoxycholic acid slows progression. Autoimmune hepatitis requires liver biopsy for confirmation, and immunosuppression is often effective (p1342).
 - Primary sclerosing cholangitis (PSC) is evaluated with cholangiography, usually magnetic resonance cholangiopancreatography (MRCP). Management addresses ascending cholangitis and dominant strictures alongside surveillance for cholangiocarcinoma (p1342–1343).
 - Ascites, encephalopathy and frailty complicate cirrhosis care. Search for triggers of each encephalopathy episode; balance symptom benefit against treatment burden (p1343).
 - Transplantation can suit selected older adults; age alone is not a contraindication (p1343).
+- For patients with cirrhosis, the authors describe hepatocellular carcinoma surveillance with ultrasound and alpha-fetoprotein **every 6 months**, while detection would still have clinical value (p1344).
 
 **Biliary disease**
 - The key points say that older patients may lack fever, nausea, vomiting or severe abdominal pain (p1338). The diagnostic discussion also describes typical right-upper-quadrant or epigastric pain (p1345). Ultrasound is the initial investigation; ERCP (endoscopic retrograde cholangiopancreatography) is therapeutic for common-duct stones (p1345).
+- In acute cholecystitis, **more than 50%** of older patients present without fever, nausea or vomiting; these signs may be absent in 33% even with gallbladder gangrene or perforation (p1345).
+- For common-duct stones, transabdominal ultrasound sensitivity is only **20%–38%** (specificity 80%–100%), whereas endoscopic ultrasound has 94% sensitivity and 95% specificity (p1345).
+- ERCP is safe even at very advanced age: in one study the complication rate was **6.3%** in patients older than 90 years versus 8.4% in those aged 70 to 89 (p1346).
 - Incidental asymptomatic gallstones do not require treatment. Early laparoscopic surgery suits appropriate patients; drainage may suit very ill patients (p1346).
 
 **Pancreas**
 - Table 86-7 describes fat, fibrosis and reduced pancreatic weight after the seventh decade, and steadily declining bicarbonate after the fourth decade (p1348). Pancreatic duct caliber can increase with age; frank exocrine deficiency is rare without underlying pathology.
 - Acute pancreatitis typically presents with abdominal pain and serum amylase or lipase **at least three times the upper limit of normal**, with lipase remaining elevated longer than amylase (p1348).
 - Without gallstones or substantial alcohol exposure, consider underlying malignancy; check triglycerides early (p1348).
+- Mild acute pancreatitis: bowel rest, intravenous fluids and pain control. In gallstone pancreatitis ERCP is for cholangitis or biliary obstruction; routine urgent ERCP is **not recommended** without cholangitis (p1349).
+- Prophylactic antibiotics are not indicated for predicted severity or sterile necrosis alone; when infected necrosis is suspected, an agent with pancreatic penetration such as **imipenem** may be needed (p1349).
 - Chronic pancreatitis: pain, malabsorption and diabetes; enzyme replacement treats malabsorption, and normal enzymes do not exclude disease (p1349).
+- Alcohol use disorder accounts for approximately **70%** of chronic pancreatitis; idiopathic causes are second, and in older adults a tumor compressing the pancreatic duct should be looked for (p1349).
 - Pancreatic cancer requires staging for vascular invasion and distant metastases. Mucinous cystic neoplasms and main-duct intraductal papillary mucinous neoplasms (IPMN) may warrant surgical resection in fit patients, whereas branch-duct lesions may undergo serial surveillance (p1349–1350).
 
 ### A painful gallbladder in a frail patient

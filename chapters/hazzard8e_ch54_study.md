@@ -6,26 +6,35 @@ Study summary of Chapter 54; the book and the full chapter are the reference.
 
 **Why and how exercise helps**
 - Older adults retain the capacity to improve aerobic fitness, strength and power; limited reserve may make functional gains especially valuable (p805-807).
+- Muscle **power** appears to decline even faster than strength, and it is a stronger determinant of physical function in older age than strength (p806).
 - Avoid sedentary behavior and tailor activity to ability, chronic disease, goals and access (p805, p814).
+- In adults older than **60 years**, at least **150 minutes per week** of moderate-to-vigorous activity is associated with **28%** lower all-cause mortality (p805).
 - Functional benefit is nonlinear: a small fitness gain can matter greatly near the threshold needed for a daily task (p807).
 - Combine aerobic, resistance and balance work as appropriate rather than treating exercise as a single activity (p805-808, p814).
 
 **Conditions and evidence**
 - Exercise improves fitness and cardiovascular risk factors. Hazzard lists unstable angina, uncontrolled hypertension or arrhythmias, recent myocardial infarction and severe aortic stenosis among conditions in which exercise is generally contraindicated (p809).
+- The book's contraindication list also names other valvular diseases, **acute pericarditis** and **decompensated heart failure** (p809).
 
 > Current practice (not the book): Distinguish exercise during unstable ischemia from supervised cardiac rehabilitation after stabilization. Refer eligible patients for outpatient cardiac rehabilitation before discharge after ACS (acute coronary syndrome); in symptomatic severe high-gradient aortic stenosis (Stage D1), exercise testing is contraindicated because of the risk of severe hemodynamic compromise. [ACC (American College of Cardiology)/AHA (American Heart Association) acute coronary syndrome guideline, 2025](https://pubmed.ncbi.nlm.nih.gov/40014670/) · [ACC/AHA valve guideline, exercise testing in AS (aortic stenosis)](https://doi.org/10.1161/CIR.0000000000000923).
 - During weight loss, exercise attenuates muscle and bone loss but may not eliminate it (p810).
 - Weight-bearing activity may help bone health; fracture-trial evidence has limitations, including potential publication bias (p810-811).
+- In postmenopausal women, exercise trials against no-exercise controls show bone-density gains of up to 5%, but the average increase is generally **1–3%** (p810).
 - Physical activity is associated with lower cancer risk; exercise can benefit people living with cancer (p811).
 - Cognitive trial results are mixed, with moderate positive effects overall and substantial heterogeneity in dementia studies (p812).
 - Sleep, mood, Parkinson disease and stroke-related function may also benefit from appropriately selected programs (p811-813).
 
 **Prescribe and progress safely**
 - The chapter cites a target of **150 minutes per week**; if chronic conditions prevent this, remain as active as abilities allow (p814).
+- Weekly endurance volume in the printed recommendations: **150 to 300 minutes per week** of moderate activity, or **75 to 150 minutes per week** of vigorous activity, or an equivalent mix (p813).
+- Session length in the printed table: moderate activity at least **30 minutes a day**, in bouts of at least **10 minutes**; vigorous activity **20 to 30 minutes a day** or more (p813).
+- Strength prescription in the printed table: **8 to 10 activities** for the major muscle groups, **8 to 12 repetitions** each, moderate to vigorous intensity, on at least **2 days per week** (p813).
 - Include balance exercise for people at risk of falls and judge effort relative to the person's fitness (p814).
 - Begin with tolerable activity and progress gradually; less intense activity maintained over time can still produce benefits (p814).
 - Overuse injuries of soft tissues are the most common exercise injuries. Increase duration and intensity gradually (p813–814).
 - In diabetes, watch for hypoglycemia as insulin sensitivity can remain increased for **24 to 48 hours** after vigorous activity; attend to feet and footwear (p813).
+- With **proliferative retinopathy**, a diabetic patient should avoid anaerobic or isometric exercise such as power lifting: the Valsalva maneuver raises ocular and systemic pressure (p813).
+- Sudden-death risk rises transiently during a vigorous bout, especially in previously sedentary people, yet overall sudden-death risk in active men is **30%** of that in sedentary men (p813).
 - Asymptomatic people planning **moderate-intensity** exercise do not need routine screening before starting. Notify the clinician so activity and medication advice can be individualized (p813–814).
 
 > Current practice (not the book): For an inactive adult without suggestive symptoms or known cardiovascular, metabolic or renal disease, ACSM (American College of Sports Medicine) permits starting light or moderate activity without clearance and progressing gradually. Known disease, symptoms and the intended exercise intensity change the clearance decision. [ACSM preparticipation screening update, 2015](https://pubmed.ncbi.nlm.nih.gov/26473759/).
@@ -34,6 +43,7 @@ Study summary of Chapter 54; the book and the full chapter are the reference.
 
 - In the LIFE (Lifestyle Interventions and Independence for Elders) study of frail adults aged **70–89**, a structured, moderate-intensity activity program reduced mobility disability compared with health education. The reported hazard ratio was **0.75** in participants with lower baseline function and **0.95** in those with moderate impairment. The primary trial found no statistically significant interaction by baseline SPPB (Short Physical Performance Battery) (P = 0.19), and the overall hazard ratio for major mobility disability was 0.82. [Pahor et al., Figure 4, 2014](https://jamanetwork.com/journals/jama/fullarticle/1875328). Starting reserve helps explain why equal gains can have unequal effects on daily life (p807).
 - With peripheral arterial disease, supervised walking that gradually increases speed and distance can improve how far the patient walks before claudication limits activity. The pain threshold and tolerance help set training intensity (p808).
+- In chronic heart failure, supervised aerobic exercise training is associated with **35%** lower mortality and **28%** fewer hospital readmissions (p808).
 - In people with stage 1 hypertension the chapter reports reductions of **4–10 mm Hg** systolic and **3–8 mm Hg** diastolic with sufficient aerobic exercise volume. Evidence was less clear for stage 2 or resistant hypertension. These estimates describe groups, not an expected fall for each patient (p809).
 
 > Current practice (not the book): The 2025 US guideline defines stage 1 hypertension as systolic 130–139 or diastolic 80–89 mm Hg and stage 2 as systolic ≥140 or diastolic ≥90. Interpret exercise-trial stage labels using the thresholds in the original study. [AHA/ACC blood pressure guideline, 2025](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356).

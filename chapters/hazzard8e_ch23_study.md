@@ -10,21 +10,32 @@ Study summary of Chapter 23; the book and the full chapter are the reference.
 - A U.S. standard drink contains **14 g** ethanol. The chapter cites daily limits of two drinks for men and one for women on drinking days; contraindicating conditions or medications may require abstinence (p317).
 - Reduced tolerance and changed social roles can obscure substance-use diagnostic criteria in older adults (p322).
 - Benzodiazepines are disproportionately prescribed to older adults despite contraindications: US estimates place prevalence of use at **13%**, with up to **a third** using them long term. Female gender is consistently associated with misuse of prescription benzodiazepines (p319).
+- In an alert older adult on several psychoactive drugs (for example venlafaxine, mirtazapine, quetiapine and regular clonazepam), review the **regularly scheduled benzodiazepine** first for dose reduction or stopping (p318–321). *Asked June 2026.*
 - Prescription misuse in older adults is shaped by overprescription, misdiagnosis (misuse mistaken for depression or dementia), accidentally taking more than intended, mixing up medications and potentially inappropriate prescribing, rather than intentional misuse. Past-year misuse of prescription psychotherapeutics was **2.1%** in 2019, opioids most often (**1.6%**); older adults who misuse rely much more on physician sources (p319).
 - Tobacco is the second most commonly used substance; past-year use among adults 65 and older has stayed about **13%** (2019). Past-year cannabis use rose from **0.3%** in 2007 to **5%** in 2019 (p319).
 
 **Screen & assess**
 - Ask nonjudgmentally about alcohol, prescriptions, nonprescription drugs, cannabis and other substances; recommended screening includes older adults (p321–322).
 - Use the AUDIT (Alcohol Use Disorders Identification Test) or AUDIT-C (AUDIT-Consumption), or geriatric tools such as the MAST-G (Michigan Alcohol Screening Test-Geriatric Version) and CARET (Comorbidity Alcohol Risk Evaluation Tool), considering comorbidity and drug interactions rather than consumption alone (p322–323).
+- AUDIT (10 items, score 0 to 40): **8** is the conventional positive threshold for possible alcohol use disorder, with evidence for a lower cutoff of **5** to identify potentially unhealthy use in older adults; AUDIT-C prompts assessment at **3 or more** (p322).
+- CAGE: a cutoff of **1** is suggested for older adults and women; it detects lifetime problems but does poorly for binge drinking and cannot reliably separate remote from current difficulties (p323).
 - Positive screens require assessment of use pattern, consequences, severity, supports and treatment needs (p323).
+- DSM-5 substance use disorder needs **two or more criteria within 12 months**; severity is mild with 2–3 criteria, moderate with 4–5 and severe with 6 or more (p318).
 
 **Treatment**
 - Brief interventions, motivational approaches and psychosocial treatment can help; tailor goals and supports to the person (p323–324).
+- Older adults withdrawing from alcohol or benzodiazepines need **inpatient or closely monitored specialty care**, because their risk of complications is higher (p324).
 - Naltrexone: oral daily or monthly injection; contraindicated with prescribed opioids, acute hepatitis or liver failure (p324).
+- Naltrexone is considered **first-line therapy for many patients** with alcohol use disorder: the only such medication tested in short-term randomized trials in older adults, usually well tolerated, and it can be started while the patient still drinks (p324).
 - Acamprosate: oral three times daily; reduce for renal insufficiency. Evidence is strongest after initial abstinence in younger-adult trials (p324).
+- Acamprosate can be used when **liver disease** or a need for **opioid analgesia** makes naltrexone a poor choice (p324).
 - Disulfiram: generally not recommended in older adults because the alcohol reaction can be harmful; if used, great caution is required (p324).
 - Opioid-use disorder has medication options including methadone, buprenorphine and naltrexone; combine medication access with supportive care (p324–326).
+- Medications for opioid use disorder (MOUD) decrease mortality and should be the **first-line treatment** for opioid use disorder, rather than psychosocial treatment alone (p324).
+- With no studies focused on older adults, buprenorphine may be the **safer choice** for those starting MOUD: lower overdose risk than methadone (partial agonist with a ceiling effect), shorter half-life, and no dose adjustment for renal impairment or dialysis (p326).
+- Prescribe take-home intranasal naloxone with overdose education when risk is raised, for example an opioid dose of **50 morphine milligram equivalents per day or more** or concurrent benzodiazepine use (p326).
 - The chapter has limited older-adult trial evidence for many medications; use its source dose table and individual precautions (p324–325).
+- Tobacco use disorder: in adult populations varenicline is more efficacious than other treatments, and **varenicline combined with nicotine replacement** is the most effective therapy; none has been explicitly tested in older adults (p326).
 - Continue follow-up and reassessment; recurrence can occur in the course of chronic substance-use disorders (p321, p326).
 
 ### Recognizing a hazardous prescription

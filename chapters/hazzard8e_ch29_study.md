@@ -12,18 +12,28 @@ Study summary of Chapter 29; the book and the full chapter are the reference.
 
 **Estimate and reduce risk**
 - Frailty predicts perioperative morbidity and mortality better than chronological age alone; it need not correlate with anesthetic physical-status scores (p399-400).
+- In one study of **180** patients having gastric cancer surgery, postoperative mortality was **23%** in the frail versus **5%** in the fit (p400).
 - Appropriately selected older adults can benefit even from high-risk procedures; age alone should not decide access (p400).
 - Anticipate delirium, dehydration, falls and fractures, failure to thrive, and pressure injury as geriatric surgical complications (p400).
+- In one large study of elective operations, the most common geriatric event was **dehydration** (1.1%) at 65 or older and **delirium** (1.7%) at 75 or older (p400).
 - Geriatric-focused care and co-management are associated with shorter stays and fewer complications and deaths (p399-401).
+- After elective cancer surgery at age 75 or older, 90-day mortality was **4.3%** with geriatric co-management versus **8.9%** under the surgical service alone, in a retrospective study (p401).
 - Include living situation, falls, mobility aids, cognition, surrogate consent and palliative needs in risk discussions (p403).
 
 **Follow recovery beyond discharge**
 - Loss of independence includes declining activities of daily living (ADLs) or mobility and increased home support or institutional care (p401–402).
 - In one surgical cohort, **60%** had some loss of independence at discharge; this was not a universal prognosis (p402).
+- In the same surgical cohort, loss of independence at discharge rose with age: **50%** at 65–74 years, **67%** at 75–84 and **84%** at 85 or older (p402).
+- In the Precipitating Events Project, of 266 major surgeries followed by worse disability, **65.4%** had regained presurgical function by **6 months**, 28.6% were alive but below baseline and 6% had died (p401).
 - Readmissions and intercurrent illness can delay functional recovery; reassess function after these events (p401).
+- Delirium is the most common surgical complication in older adults, affecting up to **half** of patients postoperatively (p402).
 - Delirium is associated with major complications, institutional discharge and mortality; the chapter reports prevention in up to **40%** with perioperative care adjustments (p402).
+- Postoperative delirium carries a **two- to fivefold** higher risk of major postoperative complications and a **threefold** higher risk of institutional placement at discharge (p402).
 - Delirium and postoperative cognitive dysfunction share risks, but their relationship over time remains uncertain (p402).
+- In one study, delirium raised the risk of postoperative cognitive dysfunction at **1 month**, with no association at 2 and 6 months after major noncardiac surgery (p402).
+- In one study (PICNIC) of adults 65 or older having oncologic surgery, risk factors for cognitive decline at 3 months were age over **75**, a lower preoperative Mini-Mental State Examination (MMSE) score and major surgery (anesthesia lasting more than **210 minutes**) (p402).
 - Quality of life may exceed baseline even after complications or functional decline; discuss expected trajectories and time at home (p402-403).
+- In one study of colorectal or gastric cancer surgery at 75 or older, **24%** had a decline in daily activities at 1 month, and **3%** were still below their prior level at 6 months (p402).
 - Use an individualized plan spanning preoperative optimization, the operation and longitudinal recovery (p403).
 
 ### Interpreting the surgical outcomes literature

@@ -6,6 +6,8 @@ Study summary of Chapter 56; the book and the full chapter are the reference.
 
 **Normal aging, disease and reserve**
 - Gray-matter atrophy accompanies healthy aging; it does not itself establish disease. Evaluate cognition and function to distinguish normal aging, MCI (mild cognitive impairment) and dementia (p835-837).
+- On MRI plots, gray-matter volume falls in a generally **linear** way with age, while the white-matter relation is **nonlinear** (p837).
+- Age-related decline most typically affects working memory and short-term and delayed recall; most of it appears to occur after age **60**, with minimal or no change between 20 and 60 (p836).
 - The book describes MCI conversion to dementia at **10–15% annually**; independence is generally retained at diagnosis (p836).
 - Similar autopsy abnormalities can coexist with very different cognitive outcomes: resilience matters (p837).
 - Aging alters synapses, dendrites, glia and vascular function. Most unbiased studies do not find substantial total neuron loss in memory-processing areas (p838-839).
@@ -13,6 +15,7 @@ Study summary of Chapter 56; the book and the full chapter are the reference.
 **Cellular mechanisms**
 - Long-term potentiation, long-term depression, calcium handling, and neurotransmitter signaling change with age, though many mechanistic findings come from rodents (p836–837, p841–842).
 - Hyperphosphorylated tau forms tangles; amyloid oligomers may be toxic. Synaptic loss and tangles correlate with memory deficits better than plaque burden (p839-840).
+- Neuronal and synaptic loss in the **hippocampal formation and entorhinal cortex** appears to be the only feature able to distinguish normal aging from MCI and early Alzheimer disease (p840).
 - Mitochondrial dysfunction, reduced energy availability, oxidative stress and senescent microglia can increase neuronal vulnerability (p840-841).
 - Cholinergic deficits are more severe in Alzheimer disease; dopaminergic changes may contribute to susceptibility to extrapyramidal drug effects (p842).
 - Glucocorticoids, including stress-induced rises, may increase hippocampal vulnerability. Clinical findings do not convincingly show estrogen treatment prevents Alzheimer disease or enhances cognition (p843).
@@ -20,10 +23,18 @@ Study summary of Chapter 56; the book and the full chapter are the reference.
 
 **Genes, prevention and measurement**
 - IGF (insulin-like growth factor) signaling, Klotho and apolipoprotein pathways link aging and cognition; the chapter also asks whether the brain regulates lifespan through neuroendocrine pathways, with evidence from animal models (p845-847).
+- The APOE **E2** allele is linked to longevity and less Alzheimer disease, whereas **E4** is linked to higher Alzheimer risk (p846).
 - Progeroid syndromes are diseases, not proven replicas of normal aging. Epigenetic and glymphatic mechanisms remain active research areas (p846-848).
+- Among the tabulated segmental progeroid syndromes, **Hutchinson–Gilford progeria** is autosomal dominant with mean lifespan about **10–15 years**; Werner syndrome and ataxia-telangiectasia are autosomal recessive, about **45–50 years** (p846).
 - Exercise, cognitive activity, diet, vascular-risk correction and reduced environmental stress may protect brain health; animal dietary-restriction findings are not established human prescriptions (pp848–849). Table 56-4 attributes reduced brain-volume loss and stimulation of neurogenesis to physical exercise (p848).
+- In the book's table of preventive measures, **intellectual and outdoor activities** stimulate neurogenesis and synaptic plasticity and increase brain capacity (p848).
+- Diet in the preventive table: better brain health goes with a **modest decrease in total calories** and a high intake of fruits and vegetables (p848).
+- Clinical studies to date have failed to give convincing evidence that **folic acid supplementation** reduces the risk of dementia or vascular disease (p848-849).
 - Whether physical and cognitive training complement each other is unclear, although some studies report complementary improvements (p849).
 - Distinguish biomarkers of general aging from Alzheimer pathology; combinations of amyloid and tau measures may improve disease prediction, but clinical context remains essential (p849-850).
+- CSF **Aβ42/Aβ40 ratio**: higher concordance with amyloid PET than Aβ42 alone, with sensitivity and specificity of about **85%–90%** (p850).
+- Low CSF **Aβ42** is also seen in frontotemporal dementia and Lewy body dementia, whereas a change in the Aβ42/Aβ40 ratio is not (p850).
+- CSF **total tau** does not differentiate Alzheimer disease from other neurodegenerative diseases, while **phospho-tau** appears quite specific for Alzheimer disease (p850).
 
 ### From microscopic change to bedside counseling
 
