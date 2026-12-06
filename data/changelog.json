@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v434",
+      "date": "2026-12-06",
+      "changes": [
+        "Quick revision: opening it from a link no longer shows the full Summary for a moment before the revision view, so the page does not jump while it loads"
+      ]
+    },
+    {
       "version": "v433",
       "date": "2026-12-06",
       "changes": [
