@@ -139,3 +139,25 @@ Eight past-exam questions are linked to this chapter.
 **מה קורה בשיקום.** הצוות מעריך את תפקודי הריאה, מרחק ההליכה ואיכות החיים. בהתאם לתוצאות הוא מתאים אימון אירובי ואימון התנגדות בפיקוח ומשלב הדרכה על התלקחות, תזונה ותמיכה נפשית. תוכנית טיפוסית כוללת שניים עד שלושה מפגשים בשבוע במשך שמונה עד שנים עשר שבועות. בהערכה החוזרת מתאימים את העומס להתקדמות ולתסמינים. [משרד הבריאות, ״תוכנית הטיפול המקיפה בשיקום ריאות״ ו״קבלת השירות״](https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/).
 
 **בירור של מחלה אינטרסטיציאלית.** במכון לרפואת ריאות באיכילוב פועלת יחידה רב־תחומית לאבחון ולטיפול בסוגים שונים של פיברוזיס ריאתי. מרפאת הריאות מקבלת הפניות מהקהילה ומבית החולים. היחידה הפיזיולוגית מבצעת בדיקות תפקודי ריאה כחלק מבירור קוצר נשימה ושיעול. [איכילוב, ״תחומי המומחיות והשירותים במכון״ ו״תחומי פעילות ויחידות רפואיות״](https://www.tasmc.org.il/unit-index-page/internalmed/pulmonary/).
+
+## Test yourself
+
+<details class="study-self-check"><summary>How does the extracellular matrix of the lung change with aging, and what is the consequence?</summary>It comes to contain <strong>less elastin and more collagen</strong>, a more rigid molecule, so the lung tissue is <strong>stiff</strong> and less able to return to its natural shape (<a href="?chapter=80#p1230">p1230</a>).</details>
+
+<details class="study-self-check"><summary>What happens to airway cilia as the lungs age?</summary>The <strong>cilia have reduced movement</strong>, leading to <strong>reduced clearance of mucus</strong> (and of debris and pathogens) (<a href="?chapter=80#p1230">p1230</a>).</details>
+
+<details class="study-self-check"><summary>How do T-cell populations change with aging, and what does this mean for the response to a new infection?</summary><strong>Memory T cells accumulate</strong> while the <strong>pool of naive T cells declines</strong>, giving immune senescence with less capability to respond to new antigens, so the innate response and inflammation increase and antigen clearance falls (<a href="?chapter=80#p1230">p1230</a>).</details>
+
+<details class="study-self-check"><summary>What happens to the forced expiratory volume in 1 second (FEV1), the forced vital capacity (FVC) and their ratio with aging?</summary><strong>FEV1 declines</strong>; FVC is also reduced, but <strong>less than FEV1</strong>, so the <strong>FEV1/FVC ratio drops</strong>: aging lungs develop progressive obstruction (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>Why is the forced vital capacity (FVC) reduced in the aging lung, apart from diaphragm weakness?</summary><strong>Loss of lung elasticity</strong> leaves <strong>more air in the lung at the end of maximum exhalation</strong> (air trapping), which reduces the FVC (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>What happens to total lung capacity (TLC) with aging, and why?</summary><strong>TLC remains relatively constant</strong>: reduced inward recoil of the lung tends to increase it, while a <strong>smaller, stiffer chest wall</strong> (loss of vertebral height, calcified rib articulations) tends to reduce it (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>What happens to the diffusion capacity for carbon monoxide (DLCO) with aging, and what are the two mechanisms?</summary><strong>DLCO declines</strong>, the cumulative result of <strong>capillary destruction</strong> and a <strong>ventilation-perfusion mismatch</strong> (more air at the apices, more blood flow at the bases) (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>How does idiopathic pulmonary fibrosis (IPF) typically present, and what do pulmonary function tests and computed tomography (CT) show?</summary><strong>Gradual, insidious progressive exertional dyspnea</strong>, with cough and fine bibasal crackles; pulmonary function tests usually show <strong>reduced total lung capacity and reduced diffusion capacity for carbon monoxide</strong>, and CT shows a <strong>usual interstitial pneumonia pattern</strong> with reticular changes, <strong>honeycombing</strong> and traction bronchiectasis (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>What is the mainstay of drug treatment for idiopathic pulmonary fibrosis (IPF), and what does it achieve?</summary>The <strong>antifibrotics nintedanib and pirfenidone</strong>, not chronic steroids or other immunosuppressants; they <strong>slow the progression</strong> of restriction but <strong>do not reverse</strong> existing scarring (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<details class="study-self-check"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>Significant <strong>gastrointestinal side effects, including nausea and diarrhea</strong>; discontinuation because of intolerance is <strong>not uncommon</strong> (<a href="?chapter=80#p1231">p1231</a>).</details>

@@ -143,7 +143,7 @@ Book images cited by past exams. Tap an image to zoom.
 ## Antiviral therapy for herpes zoster — book image
 <a id="p1727"></a>
 
-![Table 107-1, p1727](hazzard8e_ch107_table107-1_p1727.webp)
+![Table 107-1, p1727](hazzard8e_ch107_table-107-1_p1727.webp)
 
 [June 2023 Q12](?chapter=bank&q=mcq-ac1abd6998b64fa59be16762)
 

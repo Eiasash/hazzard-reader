@@ -21,7 +21,7 @@ Study summary of Chapter 70; the book and the full chapter are the reference.
 - Home-based care can reach seriously ill patients who do not qualify for hospice. Completely homebound patients have approximately **40%** mortality over **2 years** in cited data (p1084).
 - An ideal home model integrates primary and palliative care, respite, spiritual support and **24/7** clinician access for crises (p1084).
 - Long-term-care barriers include prognostic uncertainty in noncancer illness, frequent transitions, staff turnover and payment structures (p1085).
-- In long-term care, palliative consultation further upstream was linked in one study to an **almost 50% reduction** in burdensome transitions, such as an emergency visit within 30 days of death or hospice admission within 3 days of death (p1085).
+- In long-term care, palliative consultation further upstream was linked to an **almost 50% reduction** in burdensome transitions, such as an emergency visit within 30 days of death or hospice admission within 3 days of death (p1085).
 
 ### Applying the inpatient consultation figure
 
@@ -103,7 +103,7 @@ Long-term-care residents can have persistent pain, depression, existential distr
 
 A facility may have limited specialist access outside hospice. Other barriers include uncertain trajectories in noncancer illness, staff turnover, payment arrangements and repeated transfers across services. A care plan that lives only in the memory of a nurse or in a consultant's hospital note will be particularly vulnerable when a crisis happens overnight. Arrange for the facility team to know the agreed approach to symptoms, the circumstances in which hospital evaluation could help and the person who should participate in decisions. The goal is appropriate transfer when it fits the need, not a blanket rule to keep every resident in place (p1084–1085).
 
-The chapter describes an association between earlier consultation and fewer burdensome transitions among long-term-care residents. In the study, earlier involvement was associated with an **almost 50% reduction** in outcomes such as an emergency visit within **30 days** of death or hospice admission within **3 days** of death. These are measures of service use near death, not proof that an emergency visit or short hospice stay was inappropriate for every individual. Interpret the outcome with what the resident wanted, whether symptoms could be treated locally and how much warning the team had (p1085).
+The chapter describes an association between earlier consultation and fewer burdensome transitions among long-term-care residents. Earlier involvement was associated with an **almost 50% reduction** in outcomes such as an emergency visit within **30 days** of death or hospice admission within **3 days** of death. These are measures of service use near death, not proof that an emergency visit or short hospice stay was inappropriate for every individual. Interpret the outcome with what the resident wanted, whether symptoms could be treated locally and how much warning the team had (p1085).
 
 Hospice adds a philosophy of holistic care and a defined service model. Ask what support a particular hospice can provide, where the patient hopes to receive it and what the caregiver would have to do. Families may assume that enrollment ensures continuous bedside professional presence, but organizations vary in staffing, intensity and available services (p1085–1086).
 
