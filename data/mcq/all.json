@@ -5481,7 +5481,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Progressive cognitive decline, gait or fall problems, urinary dysfunction and compatible ventriculomegaly raise the possibility of normal-pressure hydrocephalus. **Ventriculoperitoneal shunting** may help appropriately selected patients.\n\n**A. Levodopa combination.** It treats dopamine-responsive parkinsonism and does not correct disturbed CSF circulation.\n**B. Rivastigmine.** A cholinesterase inhibitor can have a role in selected dementias but does not drain CSF.\n**C. Ventriculoperitoneal shunt.** CSF diversion is the targeted treatment. Gait assessment and response to CSF removal can inform evaluation of suitability.\n**D. Right parietal radiation.** The history supplies no indication for focal radiotherapy.\n\nReference · Hazzard 8e, pp. 876, 913, 940.",
+    "explanation": "Gait disturbance, cognitive decline and urinary symptoms together suggest normal-pressure hydrocephalus when imaging shows enlarged ventricles, as here. **Ventriculoperitoneal shunting may help a carefully selected patient by diverting cerebrospinal fluid (CSF).** Walking tends to improve more often than cognition.\n\n**A. Levodopa combination.** It treats dopamine-responsive parkinsonism and does not correct disturbed CSF circulation.\n**B. Rivastigmine.** A cholinesterase inhibitor can have a role in selected dementias but does not drain CSF.\n**C. Ventriculoperitoneal shunt.** CSF diversion is the targeted treatment. Gait assessment and response to CSF removal can inform evaluation of suitability.\n**D. Right parietal radiation.** The history supplies no indication for focal radiotherapy.\n\nReference · Hazzard 8e, pp. 876, 913, 940.",
     "ref": "Hazzard 7e · p. 948-950",
     "images": [
       "data/mcq/images/40320c3ca7e187114de0.png"
@@ -5528,7 +5528,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Progressive cognitive decline, gait or fall problems, urinary dysfunction and compatible ventriculomegaly raise the possibility of normal-pressure hydrocephalus. **Ventriculoperitoneal shunting** may help appropriately selected patients.\n"
+        "text": "Gait disturbance, cognitive decline and urinary symptoms together suggest normal-pressure hydrocephalus when imaging shows enlarged ventricles, as here. **Ventriculoperitoneal shunting may help a carefully selected patient by diverting cerebrospinal fluid (CSF).** Walking tends to improve more often than cognition.\n"
       },
       {
         "options": [
@@ -6491,7 +6491,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Myxedema crisis is decompensated hypothyroidism. Hypothermia, bradycardia, hypotension and impaired consciousness after months without replacement warrant **immediate IV hydrocortisone with levothyroxine**.\n\n**A. Hydrocortisone** Draw blood for cortisol, then cover possible adrenal insufficiency. Giving thyroid hormone alone can precipitate adrenal crisis.\n**B. Wait for thyroid tests** Blood can be taken immediately, but delaying treatment in a patient with shock and hypoventilation is dangerous.\n**C. Intravenous T3** Its rapid cardiac effects are hazardous in an older patient with heart failure. Levothyroxine supplies T4 for tissue conversion.\n**D. Start at 50 micrograms** That is a possible starting dose in stable outpatient disease. The crisis regimen uses an IV levothyroxine loading dose of 200–400 micrograms. Choose the lower end for an older patient with cardiac disease.\n\nReference · Hazzard 8e, pp. 1552–1553, Myxedema coma. American Thyroid Association, Guidelines for the Treatment of Hypothyroidism, recommendation 21a.",
+    "explanation": "Myxedema crisis is decompensated hypothyroidism. Hypothermia, bradycardia, hypotension and impaired consciousness after months without replacement warrant **intravenous hydrocortisone before giving a loading dose of levothyroxine.** Draw blood for cortisol first if this can be done without delaying treatment.\n\n**A. Hydrocortisone** Draw blood for cortisol, then cover possible adrenal insufficiency. Giving thyroid hormone alone can precipitate adrenal crisis.\n**B. Wait for thyroid tests** Blood can be taken immediately, but delaying treatment in a patient with shock and hypoventilation is dangerous.\n**C. Intravenous T3** Its rapid cardiac effects are hazardous in an older patient with heart failure. Levothyroxine supplies T4 for tissue conversion.\n**D. Start at 50 micrograms** That is a possible starting dose in stable outpatient disease. The crisis regimen uses an IV levothyroxine loading dose of 200–400 micrograms. Choose the lower end for an older patient with cardiac disease.\n\nReference · Hazzard 8e, pp. 1552–1553, Myxedema coma. American Thyroid Association, Guidelines for the Treatment of Hypothyroidism, recommendation 21a.",
     "ref": "Hazzard 7e · p. 1633-1634",
     "images": [],
     "topic": 23,
@@ -6536,7 +6536,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Myxedema crisis is decompensated hypothyroidism. Hypothermia, bradycardia, hypotension and impaired consciousness after months without replacement warrant **immediate IV hydrocortisone with levothyroxine**.\n"
+        "text": "Myxedema crisis is decompensated hypothyroidism. Hypothermia, bradycardia, hypotension and impaired consciousness after months without replacement warrant **intravenous hydrocortisone before giving a loading dose of levothyroxine.** Draw blood for cortisol first if this can be done without delaying treatment.\n"
       },
       {
         "options": [
@@ -6861,7 +6861,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Mild cognitive impairment combines measurable cognitive decline with substantially preserved everyday independence. **Complex unfamiliar tasks may take longer or require occasional help**.\n\n**A. Independent with occasional help.** Difficulty navigating a new route can coexist with managing familiar routines independently.\n**B. Memory alone.** Executive, language or visuospatial deficits can also define MCI.\n**C. No improvement possible.** Some people remain stable or return to normal-range testing.\n**D. No awareness.** Patients or informants may recognize change. Lack of insight is not required.\n\nReference · Hazzard 8e, pp. 869, 907.",
+    "explanation": "Mild cognitive impairment (MCI) combines measurable cognitive decline with substantially preserved everyday independence. **Complex unfamiliar tasks may take longer or require occasional help**.\n\n**A. Independent with occasional help.** Difficulty navigating a new route can coexist with managing familiar routines independently.\n**B. Memory alone.** Executive, language or visuospatial deficits can also define MCI.\n**C. No improvement possible.** Some people remain stable or return to normal-range testing.\n**D. No awareness.** Patients or informants may recognize change. Lack of insight is not required.\n\nReference · Hazzard 8e, pp. 869, 907.",
     "ref": "Hazzard 7e · p. 944",
     "images": [],
     "topic": 6,
@@ -6911,7 +6911,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Mild cognitive impairment combines measurable cognitive decline with substantially preserved everyday independence. **Complex unfamiliar tasks may take longer or require occasional help**.\n"
+        "text": "Mild cognitive impairment (MCI) combines measurable cognitive decline with substantially preserved everyday independence. **Complex unfamiliar tasks may take longer or require occasional help**.\n"
       },
       {
         "options": [
@@ -11715,7 +11715,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Infective endocarditis prophylaxis is reserved for patients with the highest-risk cardiac conditions undergoing specific invasive dental procedures. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n\n**A. No prophylaxis.** Neither native mitral stenosis without prior endocarditis or prosthesis nor a nondental procedure in the absence of active infection meets prophylaxis criteria.\n**B. Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior.\n**C. Vancomycin 1 g if allergic.** Penicillin allergy guides alternative oral regimens (clindamycin or cephalexin) only when an indication exists, not intravenous vancomycin for bronchoscopy.\n**D. Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14.",
+    "explanation": "Infective endocarditis prophylaxis is reserved for patients with the highest-risk cardiac conditions undergoing specific invasive dental procedures. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n\n**A. No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient.\n**B. Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior.\n**C. Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy.\n**D. Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14.",
     "ref": "Hazzard 7e · p. 1173 · Table 78-7",
     "images": [],
     "topic": 17,
@@ -11741,7 +11741,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No prophylaxis.** Neither native mitral stenosis without prior endocarditis or prosthesis nor a nondental procedure in the absence of active infection meets prophylaxis criteria."
+          "body": ". No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient."
         }
       ],
       [
@@ -11755,7 +11755,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vancomycin 1 g if allergic.** Penicillin allergy guides alternative oral regimens (clindamycin or cephalexin) only when an indication exists, not intravenous vancomycin for bronchoscopy."
+          "body": ". Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy."
         }
       ],
       [
@@ -14382,7 +14382,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Aging alters both cardiopulmonary reserve and musculoskeletal integrity, compounding the functional impact of COPD. **Increased risk of osteoporosis** is a major age- and COPD-related comorbidity that promotes vertebral fractures, kyphosis, and further restriction of chest-wall mechanics.\n\n**A. Higher cardiac output.** Aging reduces peak cardiac output response to exercise rather than increasing it.\n**B. Lower peripheral vascular resistance.** Arterial stiffening with age increases rather than lowers vascular resistance.\n**C. Lower pulmonary arterial pressure.** Both aging and COPD increase pulmonary vascular resistance and pulmonary arterial pressure.\n**D. Greater osteoporosis risk.** Aging, systemic inflammation, inactivity, and corticosteroid exposure combine to elevate osteopenia and osteoporosis risk in older adults with COPD.\n\nReference · Hazzard 8e, pp. 1237–1238, 1241, Table 81-1.",
+    "explanation": "Aging alters both cardiopulmonary reserve and musculoskeletal integrity, compounding the functional impact of chronic obstructive pulmonary disease (COPD). **Increased risk of osteoporosis** is a major age- and COPD-related comorbidity that promotes vertebral fractures, kyphosis, and further restriction of chest-wall mechanics.\n\n**A. Higher cardiac output.** Aging reduces peak cardiac output response to exercise rather than increasing it.\n**B. Lower peripheral vascular resistance.** The age-related rise in vascular stiffness does not support a general fall in peripheral resistance. It also does not explain the skeletal contribution to impaired breathing.\n**C. Lower pulmonary arterial pressure.** Both aging and COPD increase pulmonary vascular resistance and pulmonary arterial pressure.\n**D. Greater osteoporosis risk.** Aging, systemic inflammation, inactivity, and corticosteroid exposure combine to elevate osteopenia and osteoporosis risk in older adults with COPD.\n\nReference · Hazzard 8e, pp. 1237–1238, 1241, Table 81-1.",
     "ref": "Hazzard 7e · p. 1245-1246",
     "images": [],
     "topic": 21,
@@ -14412,7 +14412,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower peripheral vascular resistance.** Arterial stiffening with age increases rather than lowers vascular resistance."
+          "body": ". Lower peripheral vascular resistance.** The age-related rise in vascular stiffness does not support a general fall in peripheral resistance. It also does not explain the skeletal contribution to impaired breathing."
         }
       ],
       [
@@ -14432,7 +14432,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Aging alters both cardiopulmonary reserve and musculoskeletal integrity, compounding the functional impact of COPD. **Increased risk of osteoporosis** is a major age- and COPD-related comorbidity that promotes vertebral fractures, kyphosis, and further restriction of chest-wall mechanics.\n"
+        "text": "Aging alters both cardiopulmonary reserve and musculoskeletal integrity, compounding the functional impact of chronic obstructive pulmonary disease (COPD). **Increased risk of osteoporosis** is a major age- and COPD-related comorbidity that promotes vertebral fractures, kyphosis, and further restriction of chest-wall mechanics.\n"
       },
       {
         "options": [
@@ -177934,7 +177934,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Critical illness can lower T3, T4 and eventually TSH, and IV steroids may suppress TSH further. In this improving patient, **defer thyroid treatment and repeat testing after recovery**, as proposed at about two months.\n\n**A. Treat central hypothyroidism** Low TSH and low T4 can mimic pituitary failure. Severe pneumonia and steroid exposure explain the pattern without other pituitary clues.\n**B. Treat nonthyroidal illness with IV T4** The diagnosis fits but thyroid replacement has shown no benefit in this syndrome.\n**C. Use steroids to raise TSH** High-dose glucocorticoids can lower TSH. Continuing them for pneumonia does not correct this thyroid-test pattern.\n**D. Recheck after recovery** These results can mark severe illness but do not themselves call for thyroid replacement. Reassessment when stable can reveal any persistent disorder.\n\nReference · Hazzard 8e, p. 1548, Nonthyroidal illness syndrome.",
+    "explanation": "Severe illness can lower triiodothyronine (T3), thyroxine (T4) and eventually thyroid-stimulating hormone (TSH). Intravenous glucocorticoids can further suppress TSH. **Repeat thyroid testing after recovery instead of starting thyroid replacement during this improving episode.**\n\n**A. Treat central hypothyroidism** Low TSH and low T4 can mimic pituitary failure. Severe pneumonia and steroid exposure explain the pattern without other pituitary clues.\n**B. Treat nonthyroidal illness with IV T4** The diagnosis fits but thyroid replacement has shown no benefit in this syndrome.\n**C. Use steroids to raise TSH** High-dose glucocorticoids can lower TSH. Continuing them for pneumonia does not correct this thyroid-test pattern.\n**D. Recheck after recovery** These results can mark severe illness but do not themselves call for thyroid replacement. Reassessment when stable can reveal any persistent disorder.\n\nReference · Hazzard 8e, p. 1548, Nonthyroidal illness syndrome.",
     "ref": "Hazzard 7e · p. 1628",
     "images": [],
     "topic": 23,
@@ -178013,7 +178013,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Critical illness can lower T3, T4 and eventually TSH, and IV steroids may suppress TSH further. In this improving patient, **defer thyroid treatment and repeat testing after recovery**, as proposed at about two months.\n"
+        "text": "Severe illness can lower triiodothyronine (T3), thyroxine (T4) and eventually thyroid-stimulating hormone (TSH). Intravenous glucocorticoids can further suppress TSH. **Repeat thyroid testing after recovery instead of starting thyroid replacement during this improving episode.**\n"
       },
       {
         "options": [
@@ -178056,7 +178056,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Primary adrenal insufficiency impairs both glucocorticoid and mineralocorticoid secretion, producing weakness, weight loss, postural hypotension, hyponatremia, and hyperkalemia. **Her sodium of 124 mmol/L, potassium of 5.4 mmol/L, and marked orthostatic drop point to primary adrenal insufficiency, confirmed by a blunted cortisol response to ACTH (cosyntropin) stimulation.**\n\n**A. High urinary cortisol.** Elevated urinary cortisol indicates hypercortisolism (Cushing syndrome) rather than adrenal failure.\n**B. Low TSH.** Hyperthyroidism would not explain the combination of hyponatremia, hyperkalemia, and marked postural hypotension.\n**C. Reduced response to ACTH.** In primary adrenal insufficiency, a failing adrenal cortex fails to mount a normal serum cortisol rise (exceeding 18 µg/dL) 30–60 minutes after corticotropin administration.\n**D. Abnormal dexamethasone suppression.** Failure to suppress cortisol after low-dose dexamethasone evaluates Cushing syndrome, not adrenal insufficiency.\n\nReference · Hazzard 8e, p. 1531.",
+    "explanation": "Primary adrenal insufficiency impairs both glucocorticoid and mineralocorticoid secretion, producing weakness, weight loss, postural hypotension, hyponatremia, and hyperkalemia. **Her sodium of 124 mmol/L, potassium of 5.4 mmol/L, and marked orthostatic drop point to primary adrenal insufficiency, and a blunted cortisol response to synthetic adrenocorticotropic hormone (ACTH, cosyntropin) would support adrenal insufficiency.**\n\n**A. High urinary cortisol.** Elevated urinary cortisol indicates hypercortisolism (Cushing syndrome) rather than adrenal failure.\n**B. Low thyroid-stimulating hormone.** Hyperthyroidism would not explain the combination of hyponatremia, hyperkalemia, and marked postural hypotension.\n**C. Reduced response to ACTH.** In primary adrenal insufficiency, a failing adrenal cortex does not produce the expected cortisol rise 30 to 60 minutes after corticotropin. Interpret the peak against the laboratory’s assay-specific threshold.\n**D. Abnormal dexamethasone suppression.** Failure to suppress cortisol after low-dose dexamethasone evaluates Cushing syndrome, not adrenal insufficiency.\n\nReference · Hazzard 8e, p. 1531.",
     "ref": "Hazzard 7e · p. 1610",
     "images": [],
     "topic": 4,
@@ -178134,14 +178134,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low TSH.** Hyperthyroidism would not explain the combination of hyponatremia, hyperkalemia, and marked postural hypotension."
+          "body": ". Low thyroid-stimulating hormone.** Hyperthyroidism would not explain the combination of hyponatremia, hyperkalemia, and marked postural hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced response to ACTH.** In primary adrenal insufficiency, a failing adrenal cortex fails to mount a normal serum cortisol rise (exceeding 18 µg/dL) 30–60 minutes after corticotropin administration."
+          "body": ". Reduced response to ACTH.** In primary adrenal insufficiency, a failing adrenal cortex does not produce the expected cortisol rise 30 to 60 minutes after corticotropin. Interpret the peak against the laboratory’s assay-specific threshold."
         }
       ],
       [
@@ -178154,7 +178154,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Primary adrenal insufficiency impairs both glucocorticoid and mineralocorticoid secretion, producing weakness, weight loss, postural hypotension, hyponatremia, and hyperkalemia. **Her sodium of 124 mmol/L, potassium of 5.4 mmol/L, and marked orthostatic drop point to primary adrenal insufficiency, confirmed by a blunted cortisol response to ACTH (cosyntropin) stimulation.**\n"
+        "text": "Primary adrenal insufficiency impairs both glucocorticoid and mineralocorticoid secretion, producing weakness, weight loss, postural hypotension, hyponatremia, and hyperkalemia. **Her sodium of 124 mmol/L, potassium of 5.4 mmol/L, and marked orthostatic drop point to primary adrenal insufficiency, and a blunted cortisol response to synthetic adrenocorticotropic hormone (ACTH, cosyntropin) would support adrenal insufficiency.**\n"
       },
       {
         "options": [
@@ -178784,7 +178784,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Early in amiodarone therapy, TSH may rise transiently while free T4 rises and T3 falls. **Monitor this expected pattern without adding thyroid treatment** in this otherwise stable patient.\n\n**A. Add a beta blocker for thyrotoxicosis** Elevated TSH with a low T3 is unlike the suppressed TSH expected in overt thyrotoxicosis. The laboratory pattern alone does not call for additional rate control.\n**B. Monitor** Amiodarone inhibits conversion of T4 to T3. The early TSH rise can settle without stopping an effective antiarrhythmic.\n**C. Give methimazole for thyroiditis** Methimazole blocks new hormone synthesis. Destructive thyroiditis releases stored hormone and usually presents with low TSH.\n**D. Stop amiodarone and give levothyroxine** A transient TSH increase together with high free T4 does not show overt primary hypothyroidism.\n\nReference · Hazzard 8e, pp. 1547–1548, Table 98-1 and amiodarone.",
+    "explanation": "Soon after amiodarone is started, thyroid-stimulating hormone (TSH) may temporarily rise, free thyroxine (T4) can increase and triiodothyronine (T3) can fall. **Monitor this stable patient without adding thyroid medication.** The combination differs from overt thyrotoxicosis, in which TSH is suppressed.\n\n**A. Add a beta blocker for thyrotoxicosis** Elevated TSH with a low T3 is unlike the suppressed TSH expected in overt thyrotoxicosis. The laboratory pattern alone does not call for additional rate control.\n**B. Monitor** Amiodarone inhibits conversion of T4 to T3. The early TSH rise can settle without stopping an effective antiarrhythmic.\n**C. Give methimazole for thyroiditis** Methimazole blocks new hormone synthesis. Destructive thyroiditis releases stored hormone and usually presents with low TSH.\n**D. Stop amiodarone and give levothyroxine** A transient TSH increase together with high free T4 does not show overt primary hypothyroidism.\n\nReference · Hazzard 8e, pp. 1547–1548, Table 98-1 and amiodarone.",
     "ref": "Hazzard 7e · p. 1627-1628",
     "images": [],
     "topic": 23,
@@ -178863,7 +178863,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Early in amiodarone therapy, TSH may rise transiently while free T4 rises and T3 falls. **Monitor this expected pattern without adding thyroid treatment** in this otherwise stable patient.\n"
+        "text": "Soon after amiodarone is started, thyroid-stimulating hormone (TSH) may temporarily rise, free thyroxine (T4) can increase and triiodothyronine (T3) can fall. **Monitor this stable patient without adding thyroid medication.** The combination differs from overt thyrotoxicosis, in which TSH is suppressed.\n"
       },
       {
         "options": [
@@ -199521,7 +199521,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Selecting an inhaled delivery device in chronic obstructive pulmonary disease (COPD) with cognitive impairment depends on caregiver availability, ability to follow instructions, and peak inspiratory flow (PIF).\n\n**A nebulizer with caregiver assistance is recommended when a cognitively impaired patient has a caregiver, cannot follow commands, and has low peak inspiratory flow.**\n\n**A. Nebulizer with caregiver assistance.** In the inhaler selection algorithm, a cognitively impaired patient who has someone to help administer medications but cannot follow commands should be considered for a nebulizer.\n**B. Dry-powder inhaler when unable to follow commands.** In the algorithm, a patient who cannot follow commands is directed to a nebulizer (or, without a helper, to weighing the risk of improper use) whatever the peak inspiratory flow; a dry-powder inhaler is considered only for patients who can follow or teach back commands and have sufficient flow.\n**C. Metered-dose inhaler with spacer without a caregiver.** Without a caregiver, the algorithm asks the clinician to weigh the risk of improper medication use against the potential benefit, rather than recommending a spacer device.\n**D. Dry-powder inhaler with low peak inspiratory flow.** Dry-powder inhalers need a peak inspiratory flow above 45 L/min to disperse the powder; low PIF favors a soft-mist inhaler, metered-dose inhaler with spacer, or nebulizer.\n\nReference · Hazzard 8e, pp. 1248, 1255, Figure 81-2.",
+    "explanation": "Selecting an inhaled delivery device in chronic obstructive pulmonary disease (COPD) with cognitive impairment depends on caregiver availability, ability to follow instructions, and peak inspiratory flow (PIF).\n\n**A nebulizer with caregiver assistance is a reasonable choice when a cognitively impaired patient has a caregiver, cannot follow commands and has low peak inspiratory flow.**\n\n**A. Nebulizer with caregiver assistance.** A caregiver can prepare the nebulizer and supervise ordinary tidal breathing. This avoids a timed inhalation or a forceful breath.\n**B. Dry-powder inhaler when unable to follow commands.** An adequate inspiratory flow cannot make up for difficulty following the steps to load and use a dry-powder inhaler.\n**C. Metered-dose inhaler with spacer without a caregiver.** A spacer reduces the need to coordinate actuation with inhalation, but the patient still needs to manage the device or have someone help. Without either, reliable delivery is uncertain.\n**D. Dry-powder inhaler with low peak inspiratory flow.** Dry-powder inhalers need a peak inspiratory flow above 45 L/min to disperse the powder; low PIF favors a soft-mist inhaler, metered-dose inhaler with spacer, or nebulizer.\n\nReference · Hazzard 8e, pp. 1248, 1255, Figure 81-2.",
     "ref": "Hazzard 8e · p. 1248 · Table 81-2",
     "images": [],
     "topic": 21,
@@ -199547,21 +199547,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nebulizer with caregiver assistance.** In the inhaler selection algorithm, a cognitively impaired patient who has someone to help administer medications but cannot follow commands should be considered for a nebulizer."
+          "body": ". Nebulizer with caregiver assistance.** A caregiver can prepare the nebulizer and supervise ordinary tidal breathing. This avoids a timed inhalation or a forceful breath."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dry-powder inhaler when unable to follow commands.** In the algorithm, a patient who cannot follow commands is directed to a nebulizer (or, without a helper, to weighing the risk of improper use) whatever the peak inspiratory flow; a dry-powder inhaler is considered only for patients who can follow or teach back commands and have sufficient flow."
+          "body": ". Dry-powder inhaler when unable to follow commands.** An adequate inspiratory flow cannot make up for difficulty following the steps to load and use a dry-powder inhaler."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Metered-dose inhaler with spacer without a caregiver.** Without a caregiver, the algorithm asks the clinician to weigh the risk of improper medication use against the potential benefit, rather than recommending a spacer device."
+          "body": ". Metered-dose inhaler with spacer without a caregiver.** A spacer reduces the need to coordinate actuation with inhalation, but the patient still needs to manage the device or have someone help. Without either, reliable delivery is uncertain."
         }
       ],
       [
@@ -199574,7 +199574,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Selecting an inhaled delivery device in chronic obstructive pulmonary disease (COPD) with cognitive impairment depends on caregiver availability, ability to follow instructions, and peak inspiratory flow (PIF).\n\n**A nebulizer with caregiver assistance is recommended when a cognitively impaired patient has a caregiver, cannot follow commands, and has low peak inspiratory flow.**\n"
+        "text": "Selecting an inhaled delivery device in chronic obstructive pulmonary disease (COPD) with cognitive impairment depends on caregiver availability, ability to follow instructions, and peak inspiratory flow (PIF).\n\n**A nebulizer with caregiver assistance is a reasonable choice when a cognitively impaired patient has a caregiver, cannot follow commands and has low peak inspiratory flow.**\n"
       },
       {
         "options": [
@@ -199793,7 +199793,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Long-term inhaled corticosteroids (ICS) in chronic obstructive pulmonary disease (COPD) reduce exacerbations in selected patients, but local oropharyngeal deposition and the systemically absorbed fraction cause dose- and duration-dependent adverse effects.\n\n**Osteoporosis is a recognized systemic complication of long-term inhaled corticosteroids, particularly with high daily doses.**\n\n**A. Contact dermatitis of the hands.** Local ICS deposition can cause dysphonia, oropharyngeal candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes—not the hands.\n**B. Osteoporosis.** ICS are associated with reduced bone mineral density, and doses above 1000 mcg/day of fluticasone or equivalent appear to be associated with accelerated bone loss and increased fracture risk, so osteoporosis prevention should be considered with long-term use.\n**C. Eosinophilia.** Peripheral blood eosinophilia (300 cells/µL or higher) identifies patients who benefit from adding ICS rather than representing an adverse effect of treatment.\n**D. Gastrointestinal ulcers.** Peptic ulceration is not among the adverse effects listed for maintenance inhaled corticosteroid therapy.\n\nReference · Hazzard 8e, pp. 1251, 1253, Table 81-10.",
+    "explanation": "Long-term inhaled corticosteroids (ICS) in chronic obstructive pulmonary disease (COPD) reduce exacerbations in selected patients, but local oropharyngeal deposition and the systemically absorbed fraction cause dose- and duration-dependent adverse effects.\n\n**Long-term high-dose inhaled corticosteroids may contribute to osteoporosis.** The evidence is mixed, but accelerated bone loss and fractures have been associated with higher exposure.\n\n**A. Contact dermatitis of the hands.** Local ICS deposition can cause dysphonia, oropharyngeal candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes—not the hands.\n**B. Osteoporosis.** ICS are associated with reduced bone mineral density, and doses above 1000 mcg/day of fluticasone or equivalent appear to be associated with accelerated bone loss and increased fracture risk, so osteoporosis prevention should be considered with long-term use.\n**C. Eosinophilia.** A higher blood eosinophil count can help identify patients with frequent exacerbations who may benefit from adding an inhaled corticosteroid. It is a treatment-selection clue.\n**D. Gastrointestinal ulcers.** The more characteristic concerns with inhaled therapy are local effects on the mouth and voice and, with prolonged high exposure, effects on bone.\n\nReference · Hazzard 8e, pp. 1251, 1253, Table 81-10.",
     "ref": "Hazzard 8e · p. 1253 · Table 81-10",
     "images": [],
     "topic": 21,
@@ -199825,20 +199825,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Eosinophilia.** Peripheral blood eosinophilia (300 cells/µL or higher) identifies patients who benefit from adding ICS rather than representing an adverse effect of treatment."
+          "body": ". Eosinophilia.** A higher blood eosinophil count can help identify patients with frequent exacerbations who may benefit from adding an inhaled corticosteroid. It is a treatment-selection clue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gastrointestinal ulcers.** Peptic ulceration is not among the adverse effects listed for maintenance inhaled corticosteroid therapy."
+          "body": ". Gastrointestinal ulcers.** The more characteristic concerns with inhaled therapy are local effects on the mouth and voice and, with prolonged high exposure, effects on bone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Long-term inhaled corticosteroids (ICS) in chronic obstructive pulmonary disease (COPD) reduce exacerbations in selected patients, but local oropharyngeal deposition and the systemically absorbed fraction cause dose- and duration-dependent adverse effects.\n\n**Osteoporosis is a recognized systemic complication of long-term inhaled corticosteroids, particularly with high daily doses.**\n"
+        "text": "Long-term inhaled corticosteroids (ICS) in chronic obstructive pulmonary disease (COPD) reduce exacerbations in selected patients, but local oropharyngeal deposition and the systemically absorbed fraction cause dose- and duration-dependent adverse effects.\n\n**Long-term high-dose inhaled corticosteroids may contribute to osteoporosis.** The evidence is mixed, but accelerated bone loss and fractures have been associated with higher exposure.\n"
       },
       {
         "options": [
@@ -200497,7 +200497,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Two-thirds of patients with aortic stenosis present with angina. It may come from concomitant coronary artery disease or, when the coronaries are not significantly narrowed, from subendocardial ischemia of the hypertrophied ventricle.\n\n**Only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so concomitant coronary artery disease is the most common cause.** Subendocardial ischemia is the most likely cause only when coronary artery disease is absent.\n\n**A. Coronary disease.** Correct: only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so most have it; cardiac catheterization is routinely performed in older patients scheduled for valve replacement in order to diagnose concomitant coronary artery disease.\n**B. Subendocardial ischemia.** This is the most likely cause of angina in the absence of coronary artery disease: the hypertrophied ventricle has increased oxygen demand and decreased coronary flow reserve.\n**C. Cardiac output fails to meet demand.** Inadequate cardiac output to meet demands is a described mechanism of syncope in aortic stenosis, not the usual cause of angina.\n**D. Atrial fibrillation.** The thickened ventricle depends on atrial contraction for filling, so atrial fibrillation can bring new or worse symptoms, but it is not the common mechanism of angina.\n\nReference · Hazzard 8e, pp. 1150–1151.",
+    "explanation": "Two-thirds of patients with aortic stenosis present with angina. It may come from concomitant coronary artery disease or, when the coronaries are not significantly narrowed, from subendocardial ischemia of the hypertrophied ventricle.\n\n**Concomitant coronary artery disease is the most likely explanation among these mechanisms. About 40% of patients with aortic stenosis and angina lack significant coronary disease.** When coronary arteries are not significantly narrowed, impaired coronary reserve and increased demand in the hypertrophied ventricle can still produce angina.\n\n**A. Coronary disease.** Only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so most have it; cardiac catheterization is routinely performed in older patients scheduled for valve replacement in order to diagnose concomitant coronary artery disease.\n**B. Subendocardial ischemia.** This is the most likely cause of angina in the absence of coronary artery disease: the hypertrophied ventricle has increased oxygen demand and decreased coronary flow reserve.\n**C. Cardiac output fails to meet demand.** Inadequate cardiac output to meet demands is a described mechanism of syncope in aortic stenosis, not the usual cause of angina.\n**D. Atrial fibrillation.** The thickened ventricle depends on atrial contraction for filling, so atrial fibrillation can bring new or worse symptoms, but it is not the common mechanism of angina.\n\nReference · Hazzard 8e, pp. 1150–1151.",
     "ref": "Hazzard 8e · p. 1150-1151",
     "images": [],
     "topic": 17,
@@ -200518,7 +200518,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Coronary disease.** Correct: only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so most have it; cardiac catheterization is routinely performed in older patients scheduled for valve replacement in order to diagnose concomitant coronary artery disease."
+          "body": ". Coronary disease.** Only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so most have it; cardiac catheterization is routinely performed in older patients scheduled for valve replacement in order to diagnose concomitant coronary artery disease."
         }
       ],
       [
@@ -200545,7 +200545,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Two-thirds of patients with aortic stenosis present with angina. It may come from concomitant coronary artery disease or, when the coronaries are not significantly narrowed, from subendocardial ischemia of the hypertrophied ventricle.\n\n**Only 40% of patients with aortic stenosis and angina lack significant coronary artery disease, so concomitant coronary artery disease is the most common cause.** Subendocardial ischemia is the most likely cause only when coronary artery disease is absent.\n"
+        "text": "Two-thirds of patients with aortic stenosis present with angina. It may come from concomitant coronary artery disease or, when the coronaries are not significantly narrowed, from subendocardial ischemia of the hypertrophied ventricle.\n\n**Concomitant coronary artery disease is the most likely explanation among these mechanisms. About 40% of patients with aortic stenosis and angina lack significant coronary disease.** When coronary arteries are not significantly narrowed, impaired coronary reserve and increased demand in the hypertrophied ventricle can still produce angina.\n"
       },
       {
         "options": [
@@ -206935,7 +206935,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the patient's actual serum potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n\n**A. Primary hyperaldosteronism** — Mineralocorticoid excess increases potassium losses and causes hypokalemia, not hyperkalemia.\n**B. Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while the actual serum potassium is normal.\n**C. Hypomagnesemia** — Hypomagnesemia frequently accompanies hypokalemia, not hyperkalemia.\n**D. Polydipsia** — Water intake is not among the causes of hyperkalemia, which are mainly reduced kidney function with excess potassium intake, drugs that reduce potassium excretion, acute kidney injury, adrenal insufficiency or a spurious result.\n\nReference · Hazzard 8e, pp. 1270–1271.",
+    "explanation": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the circulating plasma potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n\n**A. Primary hyperaldosteronism** — Mineralocorticoid excess increases potassium losses and causes hypokalemia, not hyperkalemia.\n**B. Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while plasma potassium remains normal.\n**C. Hypomagnesemia** — Hypomagnesemia frequently accompanies hypokalemia, not hyperkalemia.\n**D. Polydipsia** — Water intake is not among the causes of hyperkalemia, which are mainly reduced kidney function with excess potassium intake, drugs that reduce potassium excretion, acute kidney injury, adrenal insufficiency or a spurious result.\n\nReference · Hazzard 8e, pp. 1270–1271.",
     "ref": "Hazzard 8e · p. 1270-1271,1533",
     "images": [],
     "topic": 19,
@@ -206968,7 +206968,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while the actual serum potassium is normal."
+          "body": ". Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while plasma potassium remains normal."
         }
       ],
       [
@@ -206988,7 +206988,7 @@
     ],
     "explanationParts": [
       {
-        "text": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the patient's actual serum potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n"
+        "text": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the circulating plasma potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n"
       },
       {
         "options": [
@@ -231679,7 +231679,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "In severe nonthyroidal illness, triiodothyronine (T3) falls first, and high-dose corticosteroids can lower thyroid-stimulating hormone (TSH). Here free thyroxine (T4) is normal and the patient is recovering without symptoms.\n\n**When the clinical picture supports nonthyroidal illness, additional diagnostic testing does not need to be pursued, thyroid hormone replacement gives no benefit, and as TSH changes during recovery in a clinically improving patient, repeat thyroid function testing as an outpatient is preferred over starting levothyroxine.**\n\n**A. Repeat thyroid tests in several weeks.** During recovery TSH rises appropriately and can be misread as hypothyroidism, so outpatient retesting is preferred and no further work-up is needed now.\n**B. Start levothyroxine 25 micrograms.** Thyroid hormone replacement with T4 or T3 gives no benefit in nonthyroidal illness, and T3 is not useful in assessing hypothyroidism.\n**C. Contrast brain computed tomography (CT).** Central hypothyroidism is rare and does not present without other signs of pituitary or hypothalamic disease; additional testing is not needed when the picture fits nonthyroidal illness.\n**D. Thyroid ultrasound.** Ultrasound assesses structure and cannot clarify transient changes from illness or steroids.\n\nReference · Hazzard 8e, p. 1548, Nonthyroidal illness syndrome, and p. 1551, Hypothyroidism.",
+    "explanation": "In severe nonthyroidal illness, triiodothyronine (T3) falls first, and high-dose corticosteroids can lower thyroid-stimulating hormone (TSH). Here free thyroxine (T4) is normal and the patient is recovering without symptoms.\n\n**Repeat thyroid function tests in several weeks, after recovery. This pattern does not justify starting levothyroxine.**\n\n**A. Repeat thyroid tests in several weeks.** During recovery TSH rises appropriately and can be misread as hypothyroidism, so outpatient retesting is preferred and no further work-up is needed now.\n**B. Start levothyroxine 25 micrograms.** Thyroid hormone replacement with T4 or T3 gives no benefit in nonthyroidal illness, and T3 is not useful in assessing hypothyroidism.\n**C. Contrast brain computed tomography (CT).** Low free T4 with an inappropriately normal or low TSH would raise concern for central hypothyroidism. Normal free T4 and the recent illness favor observation here.\n**D. Thyroid ultrasound.** Ultrasound assesses structure and cannot clarify transient changes from illness or steroids.\n\nReference · Hazzard 8e, p. 1548, Nonthyroidal illness syndrome, and p. 1551, Hypothyroidism.",
     "ref": "Hazzard 8e · p. 1548",
     "images": [],
     "topic": 23,
@@ -231740,7 +231740,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast brain computed tomography (CT).** Central hypothyroidism is rare and does not present without other signs of pituitary or hypothalamic disease; additional testing is not needed when the picture fits nonthyroidal illness."
+          "body": ". Contrast brain computed tomography (CT).** Low free T4 with an inappropriately normal or low TSH would raise concern for central hypothyroidism. Normal free T4 and the recent illness favor observation here."
         }
       ],
       [
@@ -231753,7 +231753,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In severe nonthyroidal illness, triiodothyronine (T3) falls first, and high-dose corticosteroids can lower thyroid-stimulating hormone (TSH). Here free thyroxine (T4) is normal and the patient is recovering without symptoms.\n\n**When the clinical picture supports nonthyroidal illness, additional diagnostic testing does not need to be pursued, thyroid hormone replacement gives no benefit, and as TSH changes during recovery in a clinically improving patient, repeat thyroid function testing as an outpatient is preferred over starting levothyroxine.**\n"
+        "text": "In severe nonthyroidal illness, triiodothyronine (T3) falls first, and high-dose corticosteroids can lower thyroid-stimulating hormone (TSH). Here free thyroxine (T4) is normal and the patient is recovering without symptoms.\n\n**Repeat thyroid function tests in several weeks, after recovery. This pattern does not justify starting levothyroxine.**\n"
       },
       {
         "options": [
@@ -240160,7 +240160,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Dedicated thyroid ultrasound documents features that raise the chance that a thyroid nodule is malignant and needs fine-needle aspiration.\n\n**Microcalcifications are a high-risk ultrasound characteristic of a thyroid nodule, so calcifications on ultrasound are the option that marks higher malignancy risk.**\n\n**A. Female sex.** The reverse: men have a higher risk of malignancy than women.\n**B. Multiple nodules.** Patients with multiple nodules have the same risk of malignancy as patients with a solitary nodule; any nodule that meets criteria should be aspirated.\n**C. Calcifications on ultrasound.** Microcalcifications are listed with hypoechogenicity, irregular margins, taller-than-wide shape and intranodular vascularity as high-risk features.\n**D. Palpable nodule.** Nonpalpable nodules found incidentally have the same risk of malignancy as palpable nodules of the same size.\n\nReference · Hazzard 8e, p. 1555, Evaluation of thyroid nodules.",
+    "explanation": "Thyroid ultrasound helps assess the malignancy risk of a nodule. Its appearance and size guide the decision about fine-needle aspiration.\n\n**Microcalcifications within a thyroid nodule raise suspicion for malignancy. Calcification patterns do not all carry the same risk.**\n\n**A. Female sex.** The reverse: men have a higher risk of malignancy than women.\n**B. Multiple nodules.** Patients with multiple nodules have the same risk of malignancy as patients with a solitary nodule; any nodule that meets criteria should be aspirated.\n**C. Calcifications on ultrasound.** Other suspicious features include hypoechogenicity, irregular margins, a taller-than-wide shape and intranodular vascularity.\n**D. Palpable nodule.** Nonpalpable nodules found incidentally have the same risk of malignancy as palpable nodules of the same size.\n\nReference · Hazzard 8e, p. 1555, Evaluation of thyroid nodules.",
     "ref": "Hazzard 8e · p. 1555",
     "images": [],
     "topic": 23,
@@ -240192,7 +240192,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcifications on ultrasound.** Microcalcifications are listed with hypoechogenicity, irregular margins, taller-than-wide shape and intranodular vascularity as high-risk features."
+          "body": ". Calcifications on ultrasound.** Other suspicious features include hypoechogenicity, irregular margins, a taller-than-wide shape and intranodular vascularity."
         }
       ],
       [
@@ -240205,7 +240205,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Dedicated thyroid ultrasound documents features that raise the chance that a thyroid nodule is malignant and needs fine-needle aspiration.\n\n**Microcalcifications are a high-risk ultrasound characteristic of a thyroid nodule, so calcifications on ultrasound are the option that marks higher malignancy risk.**\n"
+        "text": "Thyroid ultrasound helps assess the malignancy risk of a nodule. Its appearance and size guide the decision about fine-needle aspiration.\n\n**Microcalcifications within a thyroid nodule raise suspicion for malignancy. Calcification patterns do not all carry the same risk.**\n"
       },
       {
         "options": [
@@ -241073,7 +241073,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Dementia that develops after more than 1 year of well-established Parkinson motor symptoms is Parkinson disease dementia. Cholinergic deficits are thought to play a significant role in Parkinson cognitive impairment.\n\n**Cholinesterase inhibitors, including donepezil and rivastigmine, are useful for improving cognitive symptoms at all stages of Parkinson disease.** Their efficacy is limited by limited central nervous system bioavailability.\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** Donepezil and rivastigmine are the dementia drugs listed for Parkinson disease.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
+    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
     "ref": "Hazzard 8e · p. 870",
     "images": [],
     "topic": 40,
@@ -241100,7 +241100,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cholinesterase inhibitors.** Donepezil and rivastigmine are the dementia drugs listed for Parkinson disease."
+          "body": ". Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting."
         }
       ],
       [
@@ -241120,7 +241120,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Dementia that develops after more than 1 year of well-established Parkinson motor symptoms is Parkinson disease dementia. Cholinergic deficits are thought to play a significant role in Parkinson cognitive impairment.\n\n**Cholinesterase inhibitors, including donepezil and rivastigmine, are useful for improving cognitive symptoms at all stages of Parkinson disease.** Their efficacy is limited by limited central nervous system bioavailability.\n"
+        "text": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n"
       },
       {
         "options": [
@@ -269003,7 +269003,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "Thyroid-stimulating hormone (TSH) rises gradually with age in euthyroid people, while free thyroxine (T4) stays unchanged. In a population free of thyroid disease, the upper limit of the TSH reference range is 7.5 mIU/L at age 80 and older, compared with 3.6 mIU/L at ages 20 to 29.\n\n**A TSH of 6.1 mIU/L with normal free T4 and negative thyroid peroxidase (TPO) antibodies in a well 82-year-old fits the age-related TSH rise, which does not indicate occult thyroid failure.**\n\n**A. Sick euthyroid syndrome.** Nonthyroidal illness syndrome occurs with severe illness, with low triiodothyronine (T3) as the first abnormality; she has had no recent illness.\n**B. Subclinical hyperthyroidism.** Defined by a low TSH with normal free T4 and T3; her TSH is high.\n**C. Physiologic change with aging.** The TSH rise with age occurs without change in free T4 in people without thyroid autoimmunity, matching her normal free T4 and negative antibodies.\n**D. Central hypothyroidism.** It gives low TSH with low thyroid hormones, is rare, and does not present without other signs of pituitary or hypothalamic disease.\n\nReference · Hazzard 8e, pp. 1546, 1548, 1551 and 1554, Physiologic changes with age, Nonthyroidal illness syndrome, Subclinical hyperthyroidism and Screening.",
+    "explanation": "Thyroid-stimulating hormone (TSH) rises gradually with age in euthyroid people, while free thyroxine (T4) stays unchanged. In a population free of thyroid disease, the upper limit of the TSH reference range is 7.5 mIU/L at age 80 and older, compared with 3.6 mIU/L at ages 20 to 29.\n\n**A TSH of 6.1 mIU/L with normal free T4 and negative thyroid peroxidase (TPO) antibodies in a well 82-year-old fits the age-related TSH rise, without establishing occult thyroid failure.**\n\n**A. Sick euthyroid syndrome.** Nonthyroidal illness syndrome occurs with severe illness, with low triiodothyronine (T3) as the first abnormality; she has had no recent illness.\n**B. Subclinical hyperthyroidism.** Defined by a low TSH with normal free T4 and T3; her TSH is high.\n**C. Physiologic change with aging.** The TSH rise with age occurs without change in free T4 in people without thyroid autoimmunity, matching her normal free T4 and negative antibodies.\n**D. Central hypothyroidism.** Central hypothyroidism typically produces low free T4 with a TSH that is inappropriately normal or low. Her free T4 is normal.\n\nReference · Hazzard 8e, pp. 1546, 1548, 1551 and 1554, Physiologic changes with age, Nonthyroidal illness syndrome, Subclinical hyperthyroidism and Screening.",
     "optionRationales": [
       [
         {
@@ -269030,13 +269030,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Central hypothyroidism.** It gives low TSH with low thyroid hormones, is rare, and does not present without other signs of pituitary or hypothalamic disease."
+          "body": ". Central hypothyroidism.** Central hypothyroidism typically produces low free T4 with a TSH that is inappropriately normal or low. Her free T4 is normal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Thyroid-stimulating hormone (TSH) rises gradually with age in euthyroid people, while free thyroxine (T4) stays unchanged. In a population free of thyroid disease, the upper limit of the TSH reference range is 7.5 mIU/L at age 80 and older, compared with 3.6 mIU/L at ages 20 to 29.\n\n**A TSH of 6.1 mIU/L with normal free T4 and negative thyroid peroxidase (TPO) antibodies in a well 82-year-old fits the age-related TSH rise, which does not indicate occult thyroid failure.**\n"
+        "text": "Thyroid-stimulating hormone (TSH) rises gradually with age in euthyroid people, while free thyroxine (T4) stays unchanged. In a population free of thyroid disease, the upper limit of the TSH reference range is 7.5 mIU/L at age 80 and older, compared with 3.6 mIU/L at ages 20 to 29.\n\n**A TSH of 6.1 mIU/L with normal free T4 and negative thyroid peroxidase (TPO) antibodies in a well 82-year-old fits the age-related TSH rise, without establishing occult thyroid failure.**\n"
       },
       {
         "options": [
@@ -281636,7 +281636,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness is the only finding correctly paired with its valve lesion: in mitral stenosis the enlarged left atrium can compress the left recurrent laryngeal nerve.**\n\n**A. Pulsus paradoxus in aortic stenosis.** The pulse described in aortic stenosis is pulsus parvus et tardus, a weak and diminished pulse with a late upstroke, not pulsus paradoxus.\n**B. Arm pressure above leg pressure in aortic insufficiency.** Hill sign of aortic insufficiency is the opposite: blood pressure higher in the lower than in the upper extremity.\n**C. Hoarseness in mitral stenosis.** Correct: this is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea.\n**D. Pulsus parvus et tardus in mitral insufficiency.** This weak, late-rising pulse belongs to aortic stenosis; mitral regurgitation is backflow from the left ventricle into the left atrium during systole and gives a holosystolic apical murmur.\n\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4.",
+    "explanation": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness can result from mitral stenosis when the enlarged left atrium compresses the left recurrent laryngeal nerve.**\n\n**A. Pulsus paradoxus in aortic stenosis.** The pulse described in aortic stenosis is pulsus parvus et tardus, a weak and diminished pulse with a late upstroke, not pulsus paradoxus.\n**B. Arm pressure above leg pressure in aortic insufficiency.** Hill sign of aortic insufficiency is the opposite: blood pressure higher in the lower than in the upper extremity.\n**C. Hoarseness in mitral stenosis.** This is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea.\n**D. Pulsus parvus et tardus in mitral insufficiency.** This weak, late-rising pulse belongs to aortic stenosis; mitral regurgitation is backflow from the left ventricle into the left atrium during systole and gives a holosystolic apical murmur.\n\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4.",
     "optionRationales": [
       [
         {
@@ -281656,7 +281656,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hoarseness in mitral stenosis.** Correct: this is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea."
+          "body": ". Hoarseness in mitral stenosis.** This is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea."
         }
       ],
       [
@@ -281669,7 +281669,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness is the only finding correctly paired with its valve lesion: in mitral stenosis the enlarged left atrium can compress the left recurrent laryngeal nerve.**\n"
+        "text": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness can result from mitral stenosis when the enlarged left atrium compresses the left recurrent laryngeal nerve.**\n"
       },
       {
         "options": [
@@ -286549,7 +286549,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "A narrowed aortic valve obstructs left ventricular outflow during systole, and the left ventricle responds with compensatory hypertrophy. A valve area of 0.8 cm² is in the severe range (less than 1.0 cm²), yet aortic stenosis has a long asymptomatic latency period.\n\n**Compensatory left ventricular (LV) hypertrophy is characteristic of aortic stenosis and can be seen on the electrocardiogram (ECG), on echocardiogram and even on chest x-ray.**\n\n**A. Vitamin B12 deficiency anemia.** The blood-related association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, causing epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasias (Heyde syndrome), not vitamin B12 deficiency.\n**B. A third heart sound.** The findings described in aortic stenosis are a harsh, late-peaking crescendo-decrescendo systolic murmur, a second heart sound that may be paradoxically split, and a weak pulse with a late upstroke; a third sound is not among them.\n**C. LV hypertrophy on ECG.** Correct: the hypertrophied ventricle can be seen on the ECG, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis.\n**D. Progressively widening pulse pressure.** A widened pulse pressure is one of the most obvious findings of aortic insufficiency; aortic stenosis gives pulsus parvus et tardus, a weak and diminished pulse with a late upstroke.\n\nReference · Hazzard 8e, pp. 1150–1151, 1154, Table 75-1.",
+    "explanation": "A narrowed aortic valve obstructs left ventricular outflow during systole, and the left ventricle responds with compensatory hypertrophy. A valve area of 0.8 cm² is in the severe range (less than 1.0 cm²), yet aortic stenosis has a long asymptomatic latency period.\n\n**Compensatory left ventricular (LV) hypertrophy is characteristic of aortic stenosis and can be seen on the electrocardiogram (ECG), on echocardiogram and even on chest x-ray.**\n\n**A. Vitamin B12 deficiency anemia.** The blood-related association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, causing epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasias (Heyde syndrome), not vitamin B12 deficiency.\n**B. A third heart sound.** The findings described in aortic stenosis are a harsh, late-peaking crescendo-decrescendo systolic murmur, a second heart sound that may be paradoxically split, and a weak pulse with a late upstroke; a third sound is not among them.\n**C. LV hypertrophy on ECG.** Ventricular hypertrophy can produce characteristic ECG changes, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis.\n**D. Progressively widening pulse pressure.** A widened pulse pressure is one of the most obvious findings of aortic insufficiency; aortic stenosis gives pulsus parvus et tardus, a weak and diminished pulse with a late upstroke.\n\nReference · Hazzard 8e, pp. 1150–1151, 1154, Table 75-1.",
     "optionRationales": [
       [
         {
@@ -286569,7 +286569,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". LV hypertrophy on ECG.** Correct: the hypertrophied ventricle can be seen on the ECG, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis."
+          "body": ". LV hypertrophy on ECG.** Ventricular hypertrophy can produce characteristic ECG changes, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis."
         }
       ],
       [
