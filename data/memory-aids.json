@@ -18688,7 +18688,10 @@
           "number": 51,
           "questionId": "mcq-61c1dacfc6182349c975f40d"
         },
-        "revisionGroup": "Devices, advanced disease, prognosis"
+        "revisionGroup": "Devices, advanced disease, prognosis",
+        "revisionRepeats": [
+          "2.1"
+        ]
       }
     ],
     "77s": [

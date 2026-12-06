@@ -144,21 +144,31 @@ window.HazzardStudyHome = (() => {
   }
 
   // Two headline figures under Exam coverage, from the Statistics page's own numbers (10 answers for a percentage, 20 for a weak spot).
+  // Two tiles in the Statistics look: first-try ring and weakest topic with its coloured pill (Eias, 06.12).
   async function headline(ticket){
     const host=element('homeHeadline');
     let h=null;try{h=await HazzardStats.headline();}catch{h=null;}
     if(ticket!==generation||!host)return;
     host.replaceChildren();host.hidden=!h;if(!h)return;
-    const line=()=>{const span=document.createElement('span');span.className='home-headline-line';host.append(span);return span;};
-    const link=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a;};
+    const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n;};
+    const tile=href=>{const t=el(href?'a':'div','home-stat');if(href)t.href=href;host.append(t);return t;};
+    const ring=(percent,text)=>{const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('aria-hidden','true');svg.setAttribute('class','home-stat-ring');
+      const c=(cls,extra)=>{const n=document.createElementNS(ns,'circle');n.setAttribute('class',cls);n.setAttribute('cx','50');n.setAttribute('cy','50');n.setAttribute('r','40');for(const[k,v]of Object.entries(extra||{}))n.setAttribute(k,v);svg.append(n);};
+      c('stats-ring');if(percent!=null)c('stats-arc',{pathLength:'100','stroke-dasharray':percent+' 100',transform:'rotate(-90 50 50)'});
+      const t=document.createElementNS(ns,'text');t.setAttribute('x','50');t.setAttribute('y','51');t.setAttribute('text-anchor','middle');t.setAttribute('dominant-baseline','middle');t.textContent=text;svg.append(t);return svg;};
     const a=h.accuracy;
     if(a.answered){
-      const l=line();
-      if(a.enough){l.append('Subspecialty · '+a.percent+'% right first try · ');l.append(a.missed?link('?chapter=bank&statsFilter=official-misses#missed',a.missed+' missed or unsure'):'0 missed or unsure');}
-      else l.append('Subspecialty first try · '+a.label);
+      const t=tile(a.enough&&a.missed?'?chapter=bank&statsFilter=official-misses#missed':'');
+      t.append(ring(a.enough?a.percent:null,a.enough?a.percent+'%':'\u2014'),el('strong','home-stat-label','right first try'),el('span','home-stat-note',a.enough?(a.missed?a.missed+' missed or unsure':'none missed or unsure'):a.label));
+      t.setAttribute('aria-label','Subspecialty: '+(a.enough?a.percent+'% right first try, '+a.missed+' missed or unsure':'first try, '+a.label)+(a.enough&&a.missed?'. Open the missed list':''));
     }
     const w=h.weakest;
-    if(w){const l=line();l.append('Weakest topic: ');const t=link('?chapter=bank&statsFilter='+encodeURIComponent(w.id)+'&focus=weak',w.name+' · '+(w.enough?w.percent+'%':w.answered?w.label:'not tried yet'));t.dir='auto';l.append(t);}
+    if(w){
+      const t=tile('?chapter=bank&statsFilter='+encodeURIComponent(w.id)+'&focus=weak');
+      const name=el('strong','home-stat-topic',w.name);name.dir='auto';
+      t.append(el('span','home-stat-note','Weakest topic'),name,el('span','stats-pill'+(w.tone?' stats-'+w.tone:''),w.enough?w.percent+'% first try':w.label));
+      t.setAttribute('aria-label','Weakest topic: '+w.name+', '+(w.enough?w.percent+'% first try':w.label)+'. Open this topic');
+    }
     host.hidden=!host.childNodes.length;
   }
 
