@@ -12,13 +12,10 @@ Study summary of Chapter 19; the book and the full chapter are the reference.
 - Other listed examples: inappropriately tight glycemic targets, treating **bacteriuria** without compatible symptoms, and cancer screening ordered without weighing life expectancy, overdiagnosis and downstream treatment (p264).
 - Common elements: financial risk sharing, quality measurement, care coordination and population health management (p264-266).
 - Upside risk rewards performance; downside risk permits losses. Bundles cover an episode; capitation pays per person. Quality thresholds help prevent withholding beneficial care (p265).
-- In Medicare's Comprehensive Care for Joint Replacement (CJR) model, a single payment covers all care needed for a lower extremity joint replacement for up to **90 days** postdischarge (p265).
 
 **Coordinated care models**
 - Medical homes coordinate comprehensive, accessible primary care; ACOs (accountable care organizations) span wider provider networks and share savings or risk (p271).
 - PACE serves people aged **55 or older**, state-certified as needing nursing home care, able to live safely in the community at the time of enrollment and living in a PACE service area; only about **7%** of participants nationally reside in a nursing home (p270).
-- Medicare hospice eligibility: certified by a provider as terminally ill (life expectancy **6 months or less**), choosing comfort rather than curative care, and signing a hospice election form (p270).
-- Hospital penalties: a poorly performing hospital may lose up to **2%** of payments under Value-Based Purchasing, and up to **3%** of Medicare payments under the Readmissions Reduction Program when readmission rates exceed a benchmark (p271).
 
 **Measure what matters**
 - Donabedian's framework evaluates structure, process, and outcomes. Separate intermediate markers from outcomes patients experience directly, including pain, function, and continence (p272–273).
@@ -80,7 +77,7 @@ For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#
 
 Hospice also coordinates care but around a different population and goal. A person with substantial palliative needs who is not electing hospice can still benefit from symptom management or advance care planning in other models; high need for support and hospice eligibility are not identical (p270). For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
 
-A patient-centered medical home emphasizes accessible, comprehensive, coordinated primary care. An accountable care organization extends accountability to a broader network and to spending and quality for an attributed population. A practice can deliver medical-home functions while participating in an ACO, and an ACO may operate over underlying fee-for-service claims. In the latter arrangement, meeting savings and quality conditions can lead to a shared payment. Do not infer from the word “accountable” that every constituent practitioner is individually paid a single capitated sum (p271).
+A patient-centered medical home emphasizes accessible, comprehensive, coordinated primary care. An accountable care organization extends accountability to a broader network and to spending and quality for an attributed population. A practice can deliver medical-home functions while participating in an accountable care organizations (ACO), and an ACO may operate over underlying fee-for-service claims. In the latter arrangement, meeting savings and quality conditions can lead to a shared payment. Do not infer from the word “accountable” that every constituent practitioner is individually paid a single capitated sum (p271).
 
 ### Measure structure, process, outcomes and patient experience
 

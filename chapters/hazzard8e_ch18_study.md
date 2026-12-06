@@ -27,7 +27,7 @@ Study summary of Chapter 18; the book and the full chapter are the reference.
 - Home-visit programs depend on willingness to accept home support and geographic reach; alternatives include telephone-based coordination (p258).
 - Project RED (Re-Engineered Discharge) reduced emergency visits but did not significantly reduce rehospitalizations in its trial; its younger study population limits extrapolation (p258–259).
 - INTERACT (Interventions to Reduce Acute Care Transfers) supports nursing-home recognition, assessment and communication of clinical change; data suggest it can decrease rehospitalizations in engaged facilities that fully implement the tools (p259).
-- The INTERACT toolkit combines an **SBAR** tool for nurse-physician communication, an early warning tool for changes in condition, a hospital transfer review tool and a standardized patient transfer form (p259).
+- The INTERACT toolkit combines an **Situation-Background-Assessment-Recommendation (SBAR)** tool for nurse-physician communication, an early warning tool for changes in condition, a hospital transfer review tool and a standardized patient transfer form (p259).
 - Cognitive impairment increases vulnerability during transitions. Communicate baseline cognition and behavioral symptoms to the receiving team and weigh the benefit of transfer against the harm of an unfamiliar setting (p253, p257, p259–260).
 - Research suggests dementia may increase rehospitalization risk by **40%** (p259).
 - Discuss goals and advance planning near end of life; earlier planning may reduce burdensome transitions. Adapt education and caregiver support to dementia severity (p259–261).

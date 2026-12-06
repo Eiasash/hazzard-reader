@@ -71,7 +71,7 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 - Chronic disease may mimic abuse, and abuse may be misattributed to chronic disease (p722).
 - Physical-abuse victims' bruises were more often large (**> 5 cm**) and on the face, lateral right arm or posterior torso in one study; versus fall patients, injuries to the left cheek/zygoma, neck or ears are much more likely (p722).
 - Maintain clinical suspicion; examine injuries, hygiene, nutrition, medications, function, cognition and social circumstances (p722–724).
-- EASI: five patient questions plus one clinician observation; a “yes” on one or more of questions **2 through 6** raises suspicion. In cognitively intact primary-care patients sensitivity was **47%** and specificity **75%** (p722–723).
+- Elder Abuse Suspicion Index (EASI): five patient questions plus one clinician observation; a “yes” on one or more of questions **2 through 6** raises suspicion. In cognitively intact primary-care patients sensitivity was **47%** and specificity **75%** (p722–723).
 - Current practice (not the book): USPSTF found **insufficient evidence** on the benefits and harms of universal caregiver-abuse screening of older or vulnerable adults; signs or disclosure of abuse still need assessment and action under local law (USPSTF, 2025).
 - The suspected perpetrator's presence can complicate assessment; obtain appropriate expertise and collateral information sensitively (p722–723).
 - Interview the patient and the alleged perpetrator **separately and alone** (p722).
