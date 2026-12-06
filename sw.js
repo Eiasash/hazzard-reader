@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v449'; // Summaries of the remaining 91 chapters rechecked against the book.
+const CACHE_VERSION = 'v450'; // Re-cropped table and figure images; slash pairs in the memory aids written as words.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
