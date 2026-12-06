@@ -904,7 +904,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "At steady state, serum creatinine varies inversely with filtration. **Holding age and weight fixed, a rise from 0.8 to 1.5 mg/dL gives the largest illustrative absolute fall in estimated creatinine clearance.** During evolving AKI, creatinine lags behind GFR. Only the first discharge value is explicitly described as stabilized.\n\n**A. 0.8 to 1.5 mg/dL.** At steady state, estimated clearance would fall from about 58 to 31 mL/min, a difference of roughly 27.\n**B. 1.5 to 3 mg/dL.** The equivalent illustration is about 31 to 15 mL/min, a smaller absolute change.\n**C. 3 to 5.5 mg/dL.** The illustration is about 15 to 8 mL/min, despite the largest absolute creatinine rise.\n**D. Similar losses.** The relationship is nonlinear. The later admission values cannot determine the actual event-by-event GFR changes without steady-state conditions or a direct measurement.\n\nReference · Hazzard 8e, p. 1268.",
+    "explanation": "At steady state, serum creatinine varies inversely with filtration. **Holding age and weight fixed, a rise from 0.8 to 1.5 mg/dL gives the largest illustrative absolute fall in estimated creatinine clearance.** During evolving acute kidney injury, creatinine lags behind changes in the glomerular filtration rate (GFR). Only the first discharge value is explicitly described as stabilized.\n\n**A. 0.8 to 1.5 mg/dL.** At steady state, estimated clearance would fall from about 58 to 31 mL/min, a difference of roughly 27.\n**B. 1.5 to 3 mg/dL.** The equivalent illustration is about 31 to 15 mL/min, a smaller absolute change.\n**C. 3 to 5.5 mg/dL.** The illustration is about 15 to 8 mL/min, despite the largest absolute creatinine rise.\n**D. Similar losses.** The relationship is nonlinear. The later admission values cannot determine the actual event-by-event GFR changes without steady-state conditions or a direct measurement.\n\nReference · Hazzard 8e, p. 1268.",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 24,
@@ -949,7 +949,7 @@
     ],
     "explanationParts": [
       {
-        "text": "At steady state, serum creatinine varies inversely with filtration. **Holding age and weight fixed, a rise from 0.8 to 1.5 mg/dL gives the largest illustrative absolute fall in estimated creatinine clearance.** During evolving AKI, creatinine lags behind GFR. Only the first discharge value is explicitly described as stabilized.\n"
+        "text": "At steady state, serum creatinine varies inversely with filtration. **Holding age and weight fixed, a rise from 0.8 to 1.5 mg/dL gives the largest illustrative absolute fall in estimated creatinine clearance.** During evolving acute kidney injury, creatinine lags behind changes in the glomerular filtration rate (GFR). Only the first discharge value is explicitly described as stabilized.\n"
       },
       {
         "options": [
@@ -3748,7 +3748,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Pneumococcal vaccination reduces invasive disease and mortality in older adults, especially those with chronic heart or lung disease. At age 85, **administer pneumococcal vaccination when prior vaccination status remains uncertain** after checking available records.\n\n**A. PCV13 alone.** A 13-valent conjugate vaccine alone is not the current regimen; higher-valency conjugate vaccination (such as PCV20) or sequential conjugate-plus-polysaccharide coverage is used.\n**B. Vaccinate when prior receipt is uncertain.** When vaccination history cannot be verified, proceed as if unvaccinated rather than leaving a high-risk older adult unprotected.\n**C. Age 85 makes vaccination unnecessary.** Advanced age, COPD, heart failure, and diabetes all heighten his risk of severe pneumococcal disease.\n**D. Two vaccines after any recent pneumonia.** Prior pneumonia can have many causes; vaccine selection depends on age, comorbidities, and documented prior vaccine products and dates.\n\nReference · Hazzard 8e, pp. 165, 1690. Israel Ministry of Health, Pneumococcal Vaccine for Older Adults, 2025. CDC Adult Immunization Schedule, Pneumococcal Vaccination.",
+    "explanation": "Pneumococcal vaccination helps prevent serious vaccine-type disease in older adults, particularly those with chronic heart or lung disease. At age 85, **administer pneumococcal vaccination when prior vaccination status remains uncertain** after checking available records.\n\n**A. Thirteen-valent pneumococcal conjugate vaccine alone.** This was an earlier vaccine. In Israel, routine vaccination of adults aged 65 or older generally uses one dose of the 20-valent conjugate vaccine, with prior products and dates taken into account.\n**B. Vaccinate when prior receipt is uncertain.** When vaccination history cannot be verified, proceed as if unvaccinated rather than leaving a high-risk older adult unprotected.\n**C. Age 85 makes vaccination unnecessary.** Advanced age, chronic obstructive pulmonary disease, heart failure, and diabetes all heighten his risk of severe pneumococcal disease.\n**D. Two vaccines after any recent pneumonia.** Prior pneumonia can have many causes; vaccine selection depends on age, comorbidities, and documented prior vaccine products and dates.\n\nReference · Hazzard 8e, pp. 165, 1690. Israel Ministry of Health, Pneumococcal Vaccine for Older Adults, 2025.",
     "ref": "Hazzard 7e · p. 1953-1954",
     "images": [],
     "topic": 44,
@@ -3767,7 +3767,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". PCV13 alone.** A 13-valent conjugate vaccine alone is not the current regimen; higher-valency conjugate vaccination (such as PCV20) or sequential conjugate-plus-polysaccharide coverage is used."
+          "body": ". Thirteen-valent pneumococcal conjugate vaccine alone.** This was an earlier vaccine. In Israel, routine vaccination of adults aged 65 or older generally uses one dose of the 20-valent conjugate vaccine, with prior products and dates taken into account."
         }
       ],
       [
@@ -3781,7 +3781,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age 85 makes vaccination unnecessary.** Advanced age, COPD, heart failure, and diabetes all heighten his risk of severe pneumococcal disease."
+          "body": ". Age 85 makes vaccination unnecessary.** Advanced age, chronic obstructive pulmonary disease, heart failure, and diabetes all heighten his risk of severe pneumococcal disease."
         }
       ],
       [
@@ -3794,7 +3794,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Pneumococcal vaccination reduces invasive disease and mortality in older adults, especially those with chronic heart or lung disease. At age 85, **administer pneumococcal vaccination when prior vaccination status remains uncertain** after checking available records.\n"
+        "text": "Pneumococcal vaccination helps prevent serious vaccine-type disease in older adults, particularly those with chronic heart or lung disease. At age 85, **administer pneumococcal vaccination when prior vaccination status remains uncertain** after checking available records.\n"
       },
       {
         "options": [
@@ -3817,7 +3817,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 165, 1690. Israel Ministry of Health, Pneumococcal Vaccine for Older Adults, 2025. CDC Adult Immunization Schedule, Pneumococcal Vaccination."
+        "text": "\nReference · Hazzard 8e, pp. 165, 1690. Israel Ministry of Health, Pneumococcal Vaccine for Older Adults, 2025."
       }
     ]
   },
@@ -7939,7 +7939,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Normal kidney aging can reduce renal blood flow and GFR. **Increased renal vascular resistance with reduced blood flow** is a characteristic hemodynamic change.\n\n**A. Proteinuria.** Urinary protein loss is pathological in humans and warrants investigation.\n**B. Increased resistance, lower flow.** Resistance can rise in both afferent and efferent arterioles, reducing renal perfusion.\n**C. Hematuria from comorbidity.** Blood in urine calls for evaluation even when diabetes or hypertension is present.\n**D. Predominant medullary loss.** Loss of renal mass is predominantly cortical, with relative medullary sparing.\n\nReference · Hazzard 8e, pp. 1268–1269, 1271, 1278.",
+    "explanation": "Normal kidney aging can reduce renal blood flow and the glomerular filtration rate. **Increased renal vascular resistance with reduced blood flow** is a characteristic hemodynamic change.\n\n**A. Proteinuria.** Abnormally increased urinary protein excretion is not a feature of normal kidney aging and warrants evaluation.\n**B. Increased resistance, lower flow.** Resistance can rise in both afferent and efferent arterioles, reducing renal perfusion.\n**C. Hematuria from comorbidity.** Blood in urine calls for evaluation even when diabetes or hypertension is present.\n**D. Predominant medullary loss.** Loss of renal mass is predominantly cortical, with relative medullary sparing.\n\nReference · Hazzard 8e, pp. 1268–1269, 1271, 1278.",
     "ref": "Hazzard 7e · p. 1276-1277",
     "images": [],
     "topic": 24,
@@ -7966,7 +7966,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proteinuria.** Urinary protein loss is pathological in humans and warrants investigation."
+          "body": ". Proteinuria.** Abnormally increased urinary protein excretion is not a feature of normal kidney aging and warrants evaluation."
         }
       ],
       [
@@ -7993,7 +7993,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Normal kidney aging can reduce renal blood flow and GFR. **Increased renal vascular resistance with reduced blood flow** is a characteristic hemodynamic change.\n"
+        "text": "Normal kidney aging can reduce renal blood flow and the glomerular filtration rate. **Increased renal vascular resistance with reduced blood flow** is a characteristic hemodynamic change.\n"
       },
       {
         "options": [
@@ -8320,7 +8320,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Nodal generalized hand osteoarthritis causes bony enlargements at the distal and proximal interphalangeal joints. **Excess body weight (obesity) is the strongest modifiable risk factor for osteoarthritis, including non-weight-bearing joints of the hand.**\n\n**A. Excess weight.** Obesity increases the risk of hand and foot OA as well as knee OA, indicating systemic metabolic and inflammatory mechanisms beyond mechanical load alone.\n**B. Hypertension.** Hypertension influences analgesic selection (such as avoiding NSAIDs) but is not a primary risk factor for nodal hand OA.\n**C. Hyperthyroidism.** Thyroid excess affects bone mineral density rather than producing nodal interphalangeal osteoarthritis.\n**D. Smoking.** Smoking affects cardiovascular and inflammatory disease risk but does not account for nodal hand OA.\n\nReference · Hazzard 8e, pp. 780–782.",
+    "explanation": "Nodal generalized hand osteoarthritis (OA) causes bony enlargements at the distal and proximal interphalangeal joints. **Excess body weight (obesity) is the strongest modifiable risk factor for osteoarthritis, including non-weight-bearing joints of the hand.**\n\n**A. Excess weight.** Obesity increases the risk of hand and foot OA as well as knee OA, indicating systemic metabolic and inflammatory mechanisms beyond mechanical load alone.\n**B. Hypertension.** Hypertension influences analgesic selection (including the risks of nonsteroidal anti-inflammatory drugs) but is not a primary risk factor for nodal hand OA.\n**C. Hyperthyroidism.** Thyroid excess affects bone mineral density rather than producing nodal interphalangeal osteoarthritis.\n**D. Smoking.** Smoking affects cardiovascular and inflammatory disease risk but does not account for nodal hand OA.\n\nReference · Hazzard 8e, pp. 780–782.",
     "ref": "Hazzard 7e · p. 1791",
     "images": [
       "data/mcq/images/90505b415ed19fee14bc.png"
@@ -8352,7 +8352,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypertension.** Hypertension influences analgesic selection (such as avoiding NSAIDs) but is not a primary risk factor for nodal hand OA."
+          "body": ". Hypertension.** Hypertension influences analgesic selection (including the risks of nonsteroidal anti-inflammatory drugs) but is not a primary risk factor for nodal hand OA."
         }
       ],
       [
@@ -8372,7 +8372,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Nodal generalized hand osteoarthritis causes bony enlargements at the distal and proximal interphalangeal joints. **Excess body weight (obesity) is the strongest modifiable risk factor for osteoarthritis, including non-weight-bearing joints of the hand.**\n"
+        "text": "Nodal generalized hand osteoarthritis (OA) causes bony enlargements at the distal and proximal interphalangeal joints. **Excess body weight (obesity) is the strongest modifiable risk factor for osteoarthritis, including non-weight-bearing joints of the hand.**\n"
       },
       {
         "options": [
@@ -8976,7 +8976,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Normal cardiovascular aging involves arterial stiffening, left ventricular hypertrophy, and gradual valvular annular dilatation and calcification. **Mild mitral regurgitation** can develop with advancing age as the valve apparatus degenerates, though new symptomatic or more than mild regurgitation requires evaluation.\n\n**A. Rightward ECG axis.** Aging is associated with a leftward axis shift along with PR, QRS, and QT prolongation.\n**B. Lower pulse pressure.** Arterial stiffening raises systolic pressure and widens pulse pressure rather than lowering it.\n**C. Mitral regurgitation.** Trivial or mild central valvular regurgitation is commonly detected by echocardiography in healthy older adults.\n**D. Lower aortic impedance.** Reduced arterial compliance increases aortic impedance and ventricular afterload.\n\nReference · Hazzard 8e, pp. 1120–1121, Table 73-2.",
+    "explanation": "Valve annuli can enlarge and valve tissue can stiffen with age. **Trivial or mild central mitral regurgitation can occur in otherwise healthy older adults.** More than mild leakage or new symptoms deserve evaluation rather than attribution to aging alone.\n\n**A. Rightward ECG axis.** Aging is associated with a leftward axis shift along with PR, QRS, and QT prolongation.\n**B. Lower pulse pressure.** Arterial stiffening raises systolic pressure and widens pulse pressure rather than lowering it.\n**C. Mitral regurgitation.** Trivial or mild central valvular regurgitation is commonly detected by echocardiography in healthy older adults.\n**D. Lower aortic impedance.** Reduced arterial compliance increases aortic impedance and ventricular afterload.\n\nReference · Hazzard 8e, pp. 1120–1121, Table 73-2.",
     "ref": "Hazzard 7e · p. 1136 · Table 75-2",
     "images": [],
     "topic": 0,
@@ -9026,7 +9026,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Normal cardiovascular aging involves arterial stiffening, left ventricular hypertrophy, and gradual valvular annular dilatation and calcification. **Mild mitral regurgitation** can develop with advancing age as the valve apparatus degenerates, though new symptomatic or more than mild regurgitation requires evaluation.\n"
+        "text": "Valve annuli can enlarge and valve tissue can stiffen with age. **Trivial or mild central mitral regurgitation can occur in otherwise healthy older adults.** More than mild leakage or new symptoms deserve evaluation rather than attribution to aging alone.\n"
       },
       {
         "options": [
@@ -12077,7 +12077,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Immune senescence and nutritional deficiencies impair antibody production and increase susceptibility to infection in older adults. **Vitamin B12 deficiency and protein–energy malnutrition are both linked to reduced vaccine responses**, although hypoalbuminemia impairs responses even at mildly reduced levels.\n\n**A. Low vitamin B12 and pneumococcal vaccine response.** Older adults with low serum vitamin B12 demonstrated weaker antibody responses to pneumococcal polysaccharide vaccination.\n**B. Increased T-cell production of IL-2.** Aging contracts the naive T-cell pool and diminishes IL-2 production and responses to new antigens rather than increasing IL-2.\n**C. Albumin below 3 g/dL.** Protein–energy malnutrition impairs vaccine responses, but reduced responses already occur in outpatients with mild hypoalbuminemia of 3.0–3.5 g/dL.\n**D. Excess vitamin D.** Vitamin D deficiency, not excess, is associated with higher risk of respiratory and other infections.\n\nReference · Hazzard 8e, pp. 1667–1668; Fata et al., J Am Geriatr Soc 1996, PMID 8554224.\n\nKey note: Hazzard 8e (p. 1668) states that reduced vaccine responses are already seen in mild protein–energy malnutrition with serum albumin of 3.0–3.5 g/dL, rather than beginning only below 3 g/dL.",
+    "explanation": "Immune senescence and nutritional deficiencies impair antibody production and increase susceptibility to infection in older adults. **Vitamin B12 deficiency and protein–energy malnutrition are both linked to reduced vaccine responses**, and impaired responses have been observed even with mildly reduced albumin.\n\n**A. Low vitamin B12 and pneumococcal vaccine response.** Older adults with low serum vitamin B12 demonstrated weaker antibody responses to pneumococcal polysaccharide vaccination.\n**B. Increased T-cell production of interleukin-2 (IL-2).** Aging contracts the naive T-cell pool and diminishes IL-2 production and responses to new antigens rather than increasing IL-2.\n**C. Albumin below 3 g/dL.** Protein–energy malnutrition impairs vaccine responses, but reduced responses already occur in outpatients with mild hypoalbuminemia of 3.0–3.5 g/dL.\n**D. Excess vitamin D.** Vitamin D deficiency, not excess, is associated with higher risk of respiratory and other infections.\n\nReference · Hazzard 8e, pp. 1667–1668; Fata et al., J Am Geriatr Soc 1996, PMID 8554224.\n\nKey note: Hazzard 8e (p. 1668) states that reduced vaccine responses are already seen in mild protein–energy malnutrition with serum albumin of 3.0–3.5 g/dL, rather than beginning only below 3 g/dL.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12114,7 +12114,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased T-cell production of IL-2.** Aging contracts the naive T-cell pool and diminishes IL-2 production and responses to new antigens rather than increasing IL-2."
+          "body": ". Increased T-cell production of interleukin-2 (IL-2).** Aging contracts the naive T-cell pool and diminishes IL-2 production and responses to new antigens rather than increasing IL-2."
         }
       ],
       [
@@ -12134,7 +12134,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Immune senescence and nutritional deficiencies impair antibody production and increase susceptibility to infection in older adults. **Vitamin B12 deficiency and protein–energy malnutrition are both linked to reduced vaccine responses**, although hypoalbuminemia impairs responses even at mildly reduced levels.\n"
+        "text": "Immune senescence and nutritional deficiencies impair antibody production and increase susceptibility to infection in older adults. **Vitamin B12 deficiency and protein–energy malnutrition are both linked to reduced vaccine responses**, and impaired responses have been observed even with mildly reduced albumin.\n"
       },
       {
         "options": [
@@ -22388,7 +22388,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Torsades de pointes is a polymorphic ventricular tachycardia triggered by delayed ventricular repolarization and QT prolongation, seen on the monitor as broad QRS complexes waxing and waning around the baseline. **Rivaroxaban does not prolong the QT interval** and is the exception among these four medications.\n\n**A. Amiodarone.** This class III antiarrhythmic prolongs repolarization and QT duration; combining it with additional QT-prolonging drugs raises torsades risk.\n**B. Escitalopram.** Escitalopram causes dose-dependent QT prolongation, and a 30-mg daily dose exceeds recommended geriatric limits.\n**C. Levofloxacin.** Fluoroquinolones prolong the QT interval, compounding repolarization stress when added to amiodarone and high-dose escitalopram.\n**D. Rivaroxaban.** This direct factor Xa inhibitor increases bleeding risk but has not been shown to prolong QTc.\n\nReference · Hazzard 8e, pp. 667, 1201, 1709, Tables 45-1, 77-6, and 106-6; Kubitza et al., thorough QT study, PMID 18095747; MHRA escitalopram QT guidance.",
+    "explanation": "Torsades de pointes is a polymorphic ventricular tachycardia triggered by delayed ventricular repolarization and QT prolongation, seen on the monitor as broad QRS complexes waxing and waning around the baseline. **Rivaroxaban does not prolong the QT interval**.\n\n**A. Amiodarone.** This class III antiarrhythmic prolongs repolarization and QT duration; combining it with additional QT-prolonging drugs raises torsades risk.\n**B. Escitalopram.** Escitalopram causes dose-dependent QT prolongation, and a 30-mg daily dose exceeds recommended geriatric limits.\n**C. Levofloxacin.** Fluoroquinolones prolong the QT interval, compounding repolarization stress when added to amiodarone and high-dose escitalopram.\n**D. Rivaroxaban.** This direct factor Xa inhibitor increases bleeding risk but has not been shown to prolong the heart-rate-corrected QT interval.\n\nReference · Hazzard 8e, pp. 667, 1201, 1709, Tables 45-1, 77-6, and 106-6; Kubitza et al., thorough QT study, PMID 18095747; MHRA escitalopram QT guidance.",
     "ref": "Hazzard 7e · p. 1212,568 · Table 51-3",
     "images": [
       "data/mcq/images/b1bee9f93edc6c7b07a1.png"
@@ -22430,13 +22430,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rivaroxaban.** This direct factor Xa inhibitor increases bleeding risk but has not been shown to prolong QTc."
+          "body": ". Rivaroxaban.** This direct factor Xa inhibitor increases bleeding risk but has not been shown to prolong the heart-rate-corrected QT interval."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Torsades de pointes is a polymorphic ventricular tachycardia triggered by delayed ventricular repolarization and QT prolongation, seen on the monitor as broad QRS complexes waxing and waning around the baseline. **Rivaroxaban does not prolong the QT interval** and is the exception among these four medications.\n"
+        "text": "Torsades de pointes is a polymorphic ventricular tachycardia triggered by delayed ventricular repolarization and QT prolongation, seen on the monitor as broad QRS complexes waxing and waning around the baseline. **Rivaroxaban does not prolong the QT interval**.\n"
       },
       {
         "options": [
@@ -179857,7 +179857,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Degenerative findings on spine imaging are common even without pain, so the examination and pain pattern matter. **An occult osteoporotic fracture is the least supported explanation here**: neither the bone scan nor the MRI description identifies a fracture.\n\n**A. Strain after new shoes.** Muscular strain is plausible, but timing alone cannot show that the shoes caused it.\n**B. Disc degeneration.** It may cause pain, yet can also be incidental in an older adult.\n**C. Small L3–L4 disc bulge.** A bulge is more meaningful when symptoms and neurologic findings fit its location.\n**D. Tiny occult fracture.** There is no positive imaging finding to support this explanation. Persistent focal pain or other concerning findings still warrant reassessment.\n\nReference · Hazzard 8e, pp. 1630–1631, 1636.",
+    "explanation": "Degenerative findings on spine imaging are common even without pain, so the examination and pain pattern matter. **An occult osteoporotic fracture is the least supported explanation here**: neither the bone scan nor the magnetic resonance imaging description identifies a fracture.\n\n**A. Strain after new shoes.** Muscular strain is plausible, but timing alone cannot show that the shoes caused it.\n**B. Disc degeneration.** It may cause pain, yet can also be incidental in an older adult.\n**C. Small L3–L4 disc bulge.** A bulge is more meaningful when symptoms and neurologic findings fit its location.\n**D. Tiny occult fracture.** There is no positive imaging finding to support this explanation. Persistent focal pain or other concerning findings still warrant reassessment.\n\nReference · Hazzard 8e, pp. 1630–1631, 1636.",
     "ref": "Hazzard 7e · p. 1736",
     "images": [],
     "topic": 15,
@@ -179903,7 +179903,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Degenerative findings on spine imaging are common even without pain, so the examination and pain pattern matter. **An occult osteoporotic fracture is the least supported explanation here**: neither the bone scan nor the MRI description identifies a fracture.\n"
+        "text": "Degenerative findings on spine imaging are common even without pain, so the examination and pain pattern matter. **An occult osteoporotic fracture is the least supported explanation here**: neither the bone scan nor the magnetic resonance imaging description identifies a fracture.\n"
       },
       {
         "options": [
@@ -183856,7 +183856,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "The duration of each attack and its trigger help identify a vestibular disorder even when the history spans a year. **BPPV can begin abruptly with a change in head position relative to gravity**, such as rolling over in bed.\n\n**A. Positional vertigo after head movement** — Mobile particles in a semicircular canal trigger brief spells in particular head positions.\n**B. Persistent daily Ménière vertigo** — Ménière disease causes discrete spontaneous attacks accompanied by fluctuating auditory symptoms. The vertigo of an individual attack is time-limited.\n**C. True spinning as the usual acoustic neuroma complaint** — A vestibular schwannoma more commonly causes asymmetric hearing loss, tinnitus or gradually developing imbalance.\n**D. Marked unilateral hearing loss in recurrent vestibulopathy** — Recurrent vestibulopathy classically consists of vertigo attacks without accompanying auditory symptoms. Marked unilateral loss calls for another explanation.\n\nReference · Hazzard 8e, pp. 670, 673–674. Leliever and Barber, Recurrent vestibulopathy, PMID 6969834.",
+    "explanation": "The duration of each attack and its trigger help identify a vestibular disorder even when the history spans a year. **Benign paroxysmal positional vertigo can begin abruptly with a change in head position relative to gravity**, such as rolling over in bed.\n\n**A. Positional vertigo after head movement** — Mobile particles in a semicircular canal trigger brief spells in particular head positions.\n**B. Persistent daily Ménière vertigo** — Ménière disease causes discrete spontaneous attacks accompanied by fluctuating auditory symptoms. The vertigo of an individual attack is time-limited.\n**C. True spinning as the usual acoustic neuroma complaint** — A vestibular schwannoma more commonly causes asymmetric hearing loss, tinnitus or gradually developing imbalance.\n**D. Marked unilateral hearing loss in recurrent vestibulopathy** — Recurrent vestibulopathy classically consists of vertigo attacks without accompanying auditory symptoms. Marked unilateral loss calls for another explanation.\n\nReference · Hazzard 8e, pp. 670, 673–674. Leliever and Barber, Recurrent vestibulopathy, PMID 6969834.",
     "ref": "Hazzard 7e · p. 753-755",
     "images": [],
     "topic": 4,
@@ -183909,7 +183909,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The duration of each attack and its trigger help identify a vestibular disorder even when the history spans a year. **BPPV can begin abruptly with a change in head position relative to gravity**, such as rolling over in bed.\n"
+        "text": "The duration of each attack and its trigger help identify a vestibular disorder even when the history spans a year. **Benign paroxysmal positional vertigo can begin abruptly with a change in head position relative to gravity**, such as rolling over in bed.\n"
       },
       {
         "options": [
@@ -191583,7 +191583,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Nonpharmacologic therapy for knee osteoarthritis aims to reduce joint loading, pain, and instability. **A tibiofemoral knee brace improves knee stability and ambulation and reduces the risk of falls** in patients with varus or valgus instability.\n\n**A. Weight loss helps only above 10%.** A realistic initial goal of more than 5% weight loss (over about 20 weeks) already improves pain, stiffness, and disability in overweight adults with knee or hip OA.\n**B. Cold therapy for at least 30 minutes.** Ice or cold packs should be limited to 20-minute intervals to reduce skin injury.\n**C. Hold a cane on the same side as the affected leg.** A cane should be held in the hand opposite the affected knee or hip to effectively offload the painful joint.\n**D. Knee brace stabilizes the joint and helps prevent falls.** Tibiofemoral bracing reduces pain and improves stability and ambulation, lowering fall risk in unstable knee OA.\n\nReference · Hazzard 8e, pp. 785–787.",
+    "explanation": "Nonpharmacologic therapy for knee osteoarthritis aims to reduce joint loading, pain, and instability. **A tibiofemoral knee brace can improve knee stability and walking and may lower fall risk** in patients with varus or valgus instability.\n\n**A. Weight loss helps only above 10%.** A realistic initial goal of more than 5% weight loss (over about 20 weeks) is appropriate. Weight reduction can improve pain, stiffness and disability in knee or hip osteoarthritis.\n**B. Cold therapy for at least 30 minutes.** Ice or cold packs should be limited to 20-minute intervals to reduce skin injury.\n**C. Hold a cane on the same side as the affected leg.** A cane should be held in the hand opposite the affected knee or hip to effectively offload the painful joint.\n**D. Knee brace stabilizes the joint and helps prevent falls.** Tibiofemoral bracing reduces pain and improves stability and ambulation, lowering fall risk in unstable knee OA.\n\nReference · Hazzard 8e, pp. 785–787.",
     "ref": "Hazzard 7e · p. 1795-1796",
     "images": [],
     "topic": 16,
@@ -191605,7 +191605,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weight loss helps only above 10%.** A realistic initial goal of more than 5% weight loss (over about 20 weeks) already improves pain, stiffness, and disability in overweight adults with knee or hip OA."
+          "body": ". Weight loss helps only above 10%.** A realistic initial goal of more than 5% weight loss (over about 20 weeks) is appropriate. Weight reduction can improve pain, stiffness and disability in knee or hip osteoarthritis."
         }
       ],
       [
@@ -191632,7 +191632,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Nonpharmacologic therapy for knee osteoarthritis aims to reduce joint loading, pain, and instability. **A tibiofemoral knee brace improves knee stability and ambulation and reduces the risk of falls** in patients with varus or valgus instability.\n"
+        "text": "Nonpharmacologic therapy for knee osteoarthritis aims to reduce joint loading, pain, and instability. **A tibiofemoral knee brace can improve knee stability and walking and may lower fall risk** in patients with varus or valgus instability.\n"
       },
       {
         "options": [
@@ -194473,7 +194473,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "With normal aging the kidney gradually loses function and develops typical structural changes; baseline fluid and electrolyte balance is kept, but the ability to respond to challenges falls.\n\n**The aging kidney is characterized by a progressive decline in function accompanied by thickening of the basement membrane, mesangial expansion and progressive glomerulosclerosis.** Autopsy kidneys from people without known kidney disease show focal sclerosis with thickening of the glomerular basement membrane.\n\n**A. Proteinuria is expected.** Despite the decline in glomerular filtration rate (GFR) with age, proteinuria is not a normal feature of aging; it is always pathological and needs a full work-up.\n**B. Compensatory generalized hyperfiltration.** Hyperfiltration describes putative glomerular injury from long-term increases in intraglomerular pressure in the hypertrophied glomeruli that remain after age-related loss of glomeruli; it does not raise overall filtration, since most people lose about 10% of GFR per decade after the fourth decade.\n**C. Fractional potassium excretion falls under stress.** As GFR declines, fractional potassium excretion does not rise as much as in young people, partly from lower aldosterone levels or aldosterone resistance; the rise is blunted, not reversed.\n**D. Thickened basement membrane.** This is one of the defining structural changes of the aging kidney.\n\nReference · Hazzard 8e, pp. 1268, 1270, 1272, 1274.",
+    "explanation": "With normal aging the kidney gradually loses function and develops typical structural changes; baseline fluid and electrolyte balance is kept, but the ability to respond to challenges falls.\n\n**The aging kidney is characterized by a progressive decline in function accompanied by thickening of the basement membrane, mesangial expansion and progressive glomerulosclerosis.** Autopsy kidneys from people without known kidney disease show focal sclerosis with thickening of the glomerular basement membrane.\n\n**A. Proteinuria is expected.** Despite the decline in glomerular filtration rate (GFR) with age, proteinuria is not a normal feature of aging; it is always pathological and needs a full work-up.\n**B. Compensatory generalized hyperfiltration.** Hyperfiltration describes putative glomerular injury from long-term increases in intraglomerular pressure in the hypertrophied glomeruli that remain after age-related loss of glomeruli; it does not raise overall filtration, since most people lose about 10% of GFR per decade after the fourth decade.\n**C. Fractional potassium excretion falls under stress.** As GFR declines, fractional potassium excretion does not rise as much as in young people, partly from lower aldosterone levels or aldosterone resistance; the rise is blunted, not reversed.\n**D. Thickened basement membrane.** This is one of the defining structural changes of the aging kidney.\n\nReference · Hazzard 8e, pp. 1268–1270, 1272, 1274.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 24,
@@ -194550,7 +194550,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1268, 1270, 1272, 1274."
+        "text": "\nReference · Hazzard 8e, pp. 1268–1270, 1272, 1274."
       }
     ]
   },
@@ -213254,7 +213254,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Activity-related knee pain relieved by rest, morning stiffness that clears within about 30 minutes, bony tenderness and crepitus form the typical picture of osteoarthritis (OA). A radiograph is not needed for the diagnosis but can confirm it.\n\n**Joint-space narrowing (in the knee, medial tibiofemoral and/or patellofemoral) with osteophyte formation is the characteristic radiographic finding of knee OA.**\n\n**A. Narrowing and osteophytes** — Correct. These are the radiographic findings specific to knee OA, and osteophytes, bony projections along the joint margins, are often considered a hallmark of OA.\n**B. Cortical thickening, sclerotic areas and coarse trabeculae** — This combination describes Paget disease of bone, not OA.\n**C. Osteopenia and lytic lesions** — These are not OA features. OA shows joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts and altered bone contours.\n**D. Periosteal reaction and demineralization** — Neither appears among the radiographic features of OA.\n\nReference · Hazzard 8e, pp. 781–782, Symptoms and Diagnostic imaging; ch. 97, p. 1542 (Paget disease of bone).",
+    "explanation": "Activity-related knee pain relieved by rest, morning stiffness that clears within about 30 minutes, bony tenderness and crepitus form the typical picture of osteoarthritis (OA). A radiograph is not needed for the diagnosis but can confirm it.\n\n**Joint-space narrowing (in the knee, medial tibiofemoral and/or patellofemoral) with osteophyte formation is the characteristic radiographic finding of knee OA.**\n\n**A. Narrowing and osteophytes** — These are characteristic knee findings, and osteophytes, bony projections along the joint margins, are often considered a hallmark of OA.\n**B. Cortical thickening, sclerotic areas and coarse trabeculae** — This combination describes Paget disease of bone, not OA.\n**C. Osteopenia and lytic lesions** — These are not OA features. OA shows joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts and altered bone contours.\n**D. Periosteal reaction and demineralization** — Neither appears among the radiographic features of OA.\n\nReference · Hazzard 8e, pp. 781–782, Symptoms and Diagnostic imaging; ch. 97, p. 1542 (Paget disease of bone).",
     "ref": "Hazzard 8e · p. 781-782",
     "images": [],
     "topic": 16,
@@ -213280,7 +213280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Narrowing and osteophytes** — Correct. These are the radiographic findings specific to knee OA, and osteophytes, bony projections along the joint margins, are often considered a hallmark of OA."
+          "body": ". Narrowing and osteophytes** — These are characteristic knee findings, and osteophytes, bony projections along the joint margins, are often considered a hallmark of OA."
         }
       ],
       [
@@ -214954,7 +214954,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "In humans, kidney mass and size peak in early adult life and then decline, while renal blood flow and glomerular filtration rate (GFR) fall and serum creatinine stays relatively constant.\n\n**Renal mass and volume decline after the fourth decade, mostly through loss of cortex with relative sparing of the medulla.**\n\n**A. Proteinuria.** Proteinuria is not a normal feature of aging; it is always pathological and requires a full work-up.\n**B. Increased renal blood flow.** Average renal blood flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.\n**C. Decreased renal volume.** Kidney mass and size decline with age, mainly in the cortex.\n**D. Increased serum creatinine.** Falling muscle mass lowers creatinine production, so serum creatinine should remain relatively constant; a rise should be taken seriously, not dismissed as normal aging.\n\nReference · Hazzard 8e, pp. 1267–1268, 1271.",
+    "explanation": "In humans, kidney mass and size peak in early adult life and then decline, while renal blood flow and glomerular filtration rate (GFR) fall and serum creatinine stays relatively constant.\n\n**Renal mass and volume decline after the fourth decade, mostly through loss of cortex with relative sparing of the medulla.**\n\n**A. Proteinuria.** Proteinuria is not a normal feature of aging; it is always pathological and requires a full work-up.\n**B. Increased renal blood flow.** Average renal blood flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.\n**C. Decreased renal volume.** Kidney mass and size decline with age, mainly in the cortex.\n**D. Increased serum creatinine.** Falling muscle mass lowers creatinine production, so serum creatinine should remain relatively constant; a rise should be taken seriously, not dismissed as normal aging.\n\nReference · Hazzard 8e, pp. 1267–1269, 1271.",
     "ref": "Hazzard 8e · p. 1267-1269",
     "images": [],
     "topic": 0,
@@ -215032,7 +215032,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1267–1268, 1271."
+        "text": "\nReference · Hazzard 8e, pp. 1267–1269, 1271."
       }
     ]
   },
@@ -216868,7 +216868,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "An older man taking furosemide (a loop diuretic) presents with profound weakness, ileus and polyuria; together these features match the clinical picture of potassium depletion.\n\n**Hypokalemia causes muscle weakness, including intestinal ileus, as well as polyuria, fatigue and cardiac arrhythmias, and diuretics are a common reason for it in older people.**\n\n**A. Hyponatremia.** Hyponatremia commonly causes fatigue, weakness and nausea and, when worse, clouded sensorium, falls, seizures and coma; ileus and polyuria are not among its features.\n**B. Hypokalemia.** Diuretics increase potassium losses, and weakness, ileus and polyuria are all listed manifestations. Measure potassium rather than assume it, because acute kidney injury and nonsteroidal anti-inflammatory drugs such as ibuprofen favor hyperkalemia.\n**C. Hypocalcemia.** Nothing in this history points to low calcium, and it does not explain the combination of ileus and polyuria.\n**D. Hypoglycemia.** He takes no glucose-lowering drug, and low glucose does not explain ileus with polyuria.\n\nReference · Hazzard 8e, pp. 586, 1270–1271.",
+    "explanation": "An older man taking furosemide (a loop diuretic) presents with profound weakness, ileus and polyuria; together these features match the clinical picture of potassium depletion.\n\n**Hypokalemia causes muscle weakness, including intestinal ileus, as well as polyuria, fatigue and cardiac arrhythmias, and diuretics are a common reason for it in older people.**\n\n**A. Hyponatremia.** Hyponatremia commonly causes fatigue, weakness and nausea and, when worse, clouded sensorium, falls, seizures and coma; ileus and polyuria together point more strongly to potassium depletion.\n**B. Hypokalemia.** Diuretics increase potassium losses, and potassium depletion can produce skeletal muscle weakness, intestinal ileus and polyuria. Measure potassium rather than assume it, because acute kidney injury and nonsteroidal anti-inflammatory drugs such as ibuprofen favor hyperkalemia.\n**C. Hypocalcemia.** Nothing in this history points to low calcium, and it does not explain the combination of ileus and polyuria.\n**D. Hypoglycemia.** He takes no glucose-lowering drug, and low glucose does not explain ileus with polyuria.\n\nReference · Hazzard 8e, pp. 586, 1270–1271.",
     "ref": "Hazzard 8e · p. 1270",
     "images": [],
     "topic": 8,
@@ -216886,14 +216886,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hyponatremia.** Hyponatremia commonly causes fatigue, weakness and nausea and, when worse, clouded sensorium, falls, seizures and coma; ileus and polyuria are not among its features."
+          "body": ". Hyponatremia.** Hyponatremia commonly causes fatigue, weakness and nausea and, when worse, clouded sensorium, falls, seizures and coma; ileus and polyuria together point more strongly to potassium depletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypokalemia.** Diuretics increase potassium losses, and weakness, ileus and polyuria are all listed manifestations. Measure potassium rather than assume it, because acute kidney injury and nonsteroidal anti-inflammatory drugs such as ibuprofen favor hyperkalemia."
+          "body": ". Hypokalemia.** Diuretics increase potassium losses, and potassium depletion can produce skeletal muscle weakness, intestinal ileus and polyuria. Measure potassium rather than assume it, because acute kidney injury and nonsteroidal anti-inflammatory drugs such as ibuprofen favor hyperkalemia."
         }
       ],
       [
@@ -233536,7 +233536,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The age-related clue in fever of unknown origin is the distribution of its causes. **Autoimmune disease accounts for a larger share in older adults**, particularly giant cell arteritis and related inflammatory syndromes.\n\n**A. One week of fever is sufficient** — The classic definition includes at least three weeks of fever. The week refers to unsuccessful diagnostic evaluation.\n**B. Malignancy exceeds half** — Malignancy accounts for approximately one fifth in the older cohorts summarized.\n**C. Lupus is frequent at both ages** — Lupus features in younger adult series and is essentially absent as a cause in the older series described.\n**D. Autoimmune causes are relatively more frequent** — Nearly one quarter of cases after 60 were autoimmune in the discussion. Giant cell arteritis can present as fever with few cranial symptoms.\n\nReference · Hazzard 8e, pp. 1675–1676, Table 104-2.",
+    "explanation": "The age-related clue in fever of unknown origin is the distribution of its causes. **Autoimmune disease accounts for a larger share in older adults**, particularly giant cell arteritis and related inflammatory syndromes.\n\n**A. One week of fever is sufficient** — The classic definition includes at least three weeks of fever. The week refers to unsuccessful diagnostic evaluation.\n**B. Malignancy exceeds half** — Malignancy accounts for approximately one fifth in the older cohorts summarized.\n**C. Lupus is frequent at both ages** — Lupus features in younger adult series and is essentially absent as a cause in the older series described.\n**D. Autoimmune causes are relatively more frequent** — Nearly one quarter of cases after age 60 were attributed to autoimmune disease. Giant cell arteritis can present as fever with few cranial symptoms.\n\nReference · Hazzard 8e, pp. 1675–1676, Table 104-2.",
     "ref": "Hazzard 8e · p. 1675-1676",
     "images": [],
     "topic": 27,
@@ -233575,7 +233575,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Autoimmune causes are relatively more frequent** — Nearly one quarter of cases after 60 were autoimmune in the discussion. Giant cell arteritis can present as fever with few cranial symptoms."
+          "body": ". Autoimmune causes are relatively more frequent** — Nearly one quarter of cases after age 60 were attributed to autoimmune disease. Giant cell arteritis can present as fever with few cranial symptoms."
         }
       ]
     ],
@@ -233799,7 +233799,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "A positive urine culture in an older person without urinary symptoms is asymptomatic bacteriuria (ASB), which is common and usually a colonization state. Nonspecific findings such as functional decline or weakness do not make it a symptomatic urinary tract infection (UTI).\n\n**She has no localizing urinary symptoms, fever or other signs of systemic infection, so this is ASB, and ASB in older adults should not be treated with antibiotics.** Her functional decline needs evaluation for other causes, with hydration and a review of her medications.\n\n**A. Oral nitrofurantoin and discharge.** The susceptibility report shows that the organism could be treated, not that treatment is indicated.\n**B. Intravenous ceftriaxone and admission.** Without fever or other warning signs there is no systemic infection to justify admission or parenteral therapy.\n**C. ASB, no antibiotics.** Treating ASB in older adults did not change morbidity or mortality in randomized studies; the only exception is an invasive urologic procedure.\n**D. Repeat the culture and treat if positive again.** In women ASB is defined by two consecutive cultures growing the same organism, so a second positive culture would only confirm ASB, not create a reason to treat.\n\nReference · Hazzard 8e, pp. 1699–1700, 1702–1704.",
+    "explanation": "Bacteria in the urine without urinary or systemic signs often represent colonization. In an older woman, one positive voided culture can suggest asymptomatic bacteriuria (ASB). Nonspecific findings such as functional decline or weakness do not make it a symptomatic urinary tract infection (UTI).\n\n**Withhold antibiotics. She has no localizing urinary symptoms, fever or other signs of systemic infection.** One positive voided culture is consistent with asymptomatic bacteriuria but does not establish persistence. Her functional decline needs evaluation for other causes, with hydration and a review of her medications.\n\n**A. Oral nitrofurantoin and discharge.** The susceptibility report shows that the organism could be treated, not that treatment is indicated.\n**B. Intravenous ceftriaxone and admission.** Without fever or other warning signs there is no evidence here for a systemic urinary infection requiring intravenous treatment. Evaluate the functional decline on its own merits.\n**C. ASB, no antibiotics.** Treating ASB in older adults did not change morbidity or mortality in randomized studies; a relevant exception is an endoscopic urologic procedure expected to cause mucosal trauma.\n**D. Repeat the culture and treat if positive again.** In women ASB is defined by two consecutive cultures growing the same organism, so a second positive culture would only confirm ASB, not create a reason to treat.\n\nReference · Hazzard 8e, pp. 1699–1705, Table 106-2.",
     "ref": "Hazzard 8e · p. 1705",
     "images": [],
     "topic": 27,
@@ -233824,14 +233824,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous ceftriaxone and admission.** Without fever or other warning signs there is no systemic infection to justify admission or parenteral therapy."
+          "body": ". Intravenous ceftriaxone and admission.** Without fever or other warning signs there is no evidence here for a systemic urinary infection requiring intravenous treatment. Evaluate the functional decline on its own merits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ASB, no antibiotics.** Treating ASB in older adults did not change morbidity or mortality in randomized studies; the only exception is an invasive urologic procedure."
+          "body": ". ASB, no antibiotics.** Treating ASB in older adults did not change morbidity or mortality in randomized studies; a relevant exception is an endoscopic urologic procedure expected to cause mucosal trauma."
         }
       ],
       [
@@ -233844,7 +233844,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A positive urine culture in an older person without urinary symptoms is asymptomatic bacteriuria (ASB), which is common and usually a colonization state. Nonspecific findings such as functional decline or weakness do not make it a symptomatic urinary tract infection (UTI).\n\n**She has no localizing urinary symptoms, fever or other signs of systemic infection, so this is ASB, and ASB in older adults should not be treated with antibiotics.** Her functional decline needs evaluation for other causes, with hydration and a review of her medications.\n"
+        "text": "Bacteria in the urine without urinary or systemic signs often represent colonization. In an older woman, one positive voided culture can suggest asymptomatic bacteriuria (ASB). Nonspecific findings such as functional decline or weakness do not make it a symptomatic urinary tract infection (UTI).\n\n**Withhold antibiotics. She has no localizing urinary symptoms, fever or other signs of systemic infection.** One positive voided culture is consistent with asymptomatic bacteriuria but does not establish persistence. Her functional decline needs evaluation for other causes, with hydration and a review of her medications.\n"
       },
       {
         "options": [
@@ -233867,7 +233867,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1699–1700, 1702–1704."
+        "text": "\nReference · Hazzard 8e, pp. 1699–1705, Table 106-2."
       }
     ]
   },
@@ -235498,7 +235498,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "With age, glomerular filtration rate (GFR) falls, but muscle mass and creatinine production fall too, so in normal aging serum creatinine should stay relatively constant.\n\n**Because the loss of muscle mass offsets the fall in GFR, serum creatinine should remain stable, so a rise from 0.8 to 1.1 mg/dL must be taken seriously and not dismissed as normal aging.**\n\n**A. Expected aging.** Elevations in serum creatinine should not be dismissed as normal aging; in an older person even a value at the upper limit of the normal range represents a significant decline in kidney function.\n**B. Falling filtration and muscle mass.** Creatinine production falls with muscle mass, so serum creatinine should remain relatively constant; this rise therefore signals a real loss of function.\n**C. Cockcroft-Gault versus MDRD.** Many laboratories calculate an MDRD (Modification of Diet in Renal Disease) estimate automatically, and that formula has never been validated in very old or frail people, so it cannot be used to declare this rise normal.\n**D. Stage 2 CKD.** An estimated GFR of 51 mL/min/1.73 m² falls in the stage 3A chronic kidney disease (CKD) range (45 to 59), not stage 2 (60 to 89), and CKD requires reduced function for 3 or more months.\n\nReference · Hazzard 8e, pp. 1268–1269.",
+    "explanation": "With age, glomerular filtration rate (GFR) falls, but muscle mass and creatinine production fall too, so in normal aging serum creatinine should stay relatively constant.\n\n**Because the loss of muscle mass offsets the fall in GFR, serum creatinine should remain stable, so a rise from 0.8 to 1.1 mg/dL must be taken seriously and not dismissed as normal aging.**\n\n**A. Expected aging.** Elevations in serum creatinine should not be dismissed as normal aging; in an older person even a value at the upper limit of the normal range represents a significant decline in kidney function.\n**B. Falling filtration and muscle mass.** Lower muscle mass can mask a fall in filtration by reducing creatinine production. A rise from 0.8 to 1.1 mg/dL calls for repeat assessment and evaluation of reversible causes; it should not be explained away by age.\n**C. Cockcroft–Gault versus the Modification of Diet in Renal Disease equation.** Both are estimates. Frailty and low muscle mass can reduce accuracy, so switching equations cannot establish that the rise is normal.\n**D. Stage 2 CKD.** An estimated GFR of 51 mL/min/1.73 m² falls in the stage 3A chronic kidney disease (CKD) range (45 to 59), not stage 2 (60 to 89), and CKD requires reduced function for 3 or more months.\n\nReference · Hazzard 8e, pp. 1268–1269.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 24,
@@ -235523,14 +235523,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Falling filtration and muscle mass.** Creatinine production falls with muscle mass, so serum creatinine should remain relatively constant; this rise therefore signals a real loss of function."
+          "body": ". Falling filtration and muscle mass.** Lower muscle mass can mask a fall in filtration by reducing creatinine production. A rise from 0.8 to 1.1 mg/dL calls for repeat assessment and evaluation of reversible causes; it should not be explained away by age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cockcroft-Gault versus MDRD.** Many laboratories calculate an MDRD (Modification of Diet in Renal Disease) estimate automatically, and that formula has never been validated in very old or frail people, so it cannot be used to declare this rise normal."
+          "body": ". Cockcroft–Gault versus the Modification of Diet in Renal Disease equation.** Both are estimates. Frailty and low muscle mass can reduce accuracy, so switching equations cannot establish that the rise is normal."
         }
       ],
       [
@@ -286366,7 +286366,7 @@
     "images": [
       "data/mcq/images/geri_2023jun_basic_q105.webp"
     ],
-    "explanation": "ST depression, flattened T waves and prominent U waves are the repolarization pattern of a low serum potassium.\n\n**Hypokalemia fits because these ST–T–U changes reflect delayed repolarization from potassium depletion, and thiazide use provides a plausible mechanism for potassium loss.** Serum electrolytes should confirm the finding.\n\n**A. Hypokalemia.** Delayed terminal repolarization becomes visible as prominent U waves, sometimes giving apparent QU prolongation.\n**B. Hyponatremia.** Thiazides can also lower sodium, but hyponatremia does not characteristically explain these ST–T–U changes.\n**C. Hypermagnesemia.** Magnesium excess is not the usual cause of this prominent U-wave pattern.\n**D. Hypercalcemia.** It shortens ST and QT intervals, contrasting with delayed terminal repolarization.\n\nReference · Harrison 22e, pp. 1870, 1874–1875. Hazzard 8e, pp. 1270–1271.",
+    "explanation": "ST depression, flattened T waves and prominent U waves are the repolarization pattern of a low serum potassium.\n\n**Hypokalemia fits because these ST–T–U changes reflect delayed repolarization from potassium depletion, and thiazide use provides a plausible mechanism for potassium loss.** Check serum potassium to confirm. Amiodarone can also affect repolarization, so the tracing alone cannot establish potassium depletion.\n\n**A. Hypokalemia.** Delayed terminal repolarization becomes visible as prominent U waves, sometimes giving apparent QU prolongation.\n**B. Hyponatremia.** Thiazides can also lower sodium, but hyponatremia does not characteristically explain these ST–T–U changes.\n**C. Hypermagnesemia.** Magnesium excess is not the usual cause of this prominent U-wave pattern.\n**D. Hypercalcemia.** It shortens ST and QT intervals, contrasting with delayed terminal repolarization.\n\nReference · Harrison 21e, pp. 1829–1830. Harrison 22e, pp. 1870, 1874–1875. Hazzard 8e, pp. 1270–1271.",
     "optionRationales": [
       [
         {
@@ -286399,7 +286399,7 @@
     ],
     "explanationParts": [
       {
-        "text": "ST depression, flattened T waves and prominent U waves are the repolarization pattern of a low serum potassium.\n\n**Hypokalemia fits because these ST–T–U changes reflect delayed repolarization from potassium depletion, and thiazide use provides a plausible mechanism for potassium loss.** Serum electrolytes should confirm the finding.\n"
+        "text": "ST depression, flattened T waves and prominent U waves are the repolarization pattern of a low serum potassium.\n\n**Hypokalemia fits because these ST–T–U changes reflect delayed repolarization from potassium depletion, and thiazide use provides a plausible mechanism for potassium loss.** Check serum potassium to confirm. Amiodarone can also affect repolarization, so the tracing alone cannot establish potassium depletion.\n"
       },
       {
         "options": [
@@ -286422,7 +286422,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1870, 1874–1875. Hazzard 8e, pp. 1270–1271."
+        "text": "\nReference · Harrison 21e, pp. 1829–1830. Harrison 22e, pp. 1870, 1874–1875. Hazzard 8e, pp. 1270–1271."
       }
     ]
   },
