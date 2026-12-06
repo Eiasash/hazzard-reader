@@ -118,6 +118,10 @@ body.revision-focus #copy>#chapter-cram{order:4}
 body.revision-focus #chapter-cram>summary{position:relative;color:transparent}
 body.revision-focus #chapter-cram>summary::marker{color:var(--ink)}
 body.revision-focus #chapter-cram>summary::after{content:"Memory aids";position:absolute;inset-inline-start:calc(12px + 1.25em);color:var(--ink)}
+body.revision-focus #copy section.memory-aid[data-revision-placed]{margin:.5em 0 1em;padding:.55em .75em;border:1px solid var(--rule);border-radius:8px;background:var(--paper,transparent);font:400 var(--type-label)/1.45 var(--ui)}
+body.revision-focus #copy section.memory-aid[data-revision-placed] h3{font:700 var(--type-control)/1.4 var(--ui);margin:0 0 6px}
+body.revision-focus #copy li.revision-repeat{display:none}
+body.revision-focus #copy>#chapter-cram.revision-all-placed{display:none!important}
 #panel .practice-group{border-block-end:1px solid var(--rule);padding:4px 0}
 #panel .practice-group>summary{display:list-item;align-content:center;padding:10px 6px;cursor:pointer;font:650 var(--type-control)/1.4 var(--ui);color:var(--ink)}
 #panel .practice-group .practice-routes{margin:2px 0 10px}
