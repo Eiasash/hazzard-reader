@@ -102,7 +102,7 @@ Intensive glycemic treatment immediately increases serious hypoglycemia risk; an
 
 - Mammography trial meta-analysis: approximately **11 years** to prevent **1** breast-cancer death per **1000** women screened (<a href="?chapter=11#p160">p160</a>).
 
-- Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>).
+- Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>). *Asked September 2024.*
 
 - No mammography trial included women **older than 75**; the only trial with a small number of women aged 70 to 74 found no breast-cancer mortality reduction, so benefit is extrapolated from younger women (<a href="?chapter=11#p161">p161</a>). *Asked 2020.*
 

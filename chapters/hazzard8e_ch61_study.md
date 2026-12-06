@@ -163,7 +163,7 @@ Exercise, gait training and physical therapy support mobility; not from Hazzard 
 
 - Current practice (not the book): carbidopa/levodopa products can cause vitamin B6 deficiency and associated seizures; check vitamin B6 before treatment, periodically during treatment and if symptoms suggest deficiency, and supplement when needed (FDA safety communication, March 2026).
 
-- Pramipexole and ropinirole may cause **sudden sleep attacks**, daytime somnolence, ankle edema and **impulsive** eating, spending, gambling or sexual behavior; if the timing fits, consider reducing the agonist as tolerated (<a href="?chapter=61#p944">p944</a>). *Asked September 2024, June 2022.*
+- Pramipexole and ropinirole may cause **sudden sleep attacks**, daytime somnolence, ankle edema and **impulsive** eating, spending, gambling or sexual behavior, all **more likely with dopamine agonists than with levodopa**; if the timing fits, consider reducing the agonist as tolerated (<a href="?chapter=61#p944">p944</a>). *Asked June 2025 Basic, September 2024, June 2022.*
 
 - After **five years of levodopa**, more than **50%** develop wearing-off or dyskinesias (<a href="?chapter=61#p943">p943</a>).
 

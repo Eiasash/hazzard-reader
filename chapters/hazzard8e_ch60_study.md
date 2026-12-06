@@ -284,7 +284,7 @@ Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [Septem
 
 - When medication is warranted for a depressive disorder in dementia, an SSRI such as **escitalopram** can target it, while donepezil targets symptomatic Alzheimer disease (<a href="?chapter=60#p929">p929</a>). *Asked June 2023.*
 
-- For patients older than **60 years**, citalopram starts at **5 to 10 mg** daily with a maximum of **20 mg** daily because QTc prolongation occurs at doses **above 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>).
+- For patients older than **60 years**, citalopram starts at **5 to 10 mg** daily with a maximum of **20 mg** daily because QTc prolongation occurs at doses **above 20 mg** (<a href="?chapter=60#book-table-60-9">Table 60-9</a>, <a href="?chapter=60#p929">p929</a>). *Asked September 2024 Basic.*
 
 - Current practice (not the book): the published CitAD trial (2014) found improvement in selected agitation and caregiver-distress measures, with cognitive worsening and QT prolongation at its target of 30 mg/day; ADL performance and rescue lorazepam use did not differ significantly.
 

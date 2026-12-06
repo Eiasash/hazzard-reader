@@ -85,7 +85,7 @@ For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-
 - Feeding tubes in advanced dementia have been associated with **new pressure-ulcer development**; healing of an existing ulcer has not been shown to improve (p. 1048). *Asked June 2025.*
 - Pain may drive behavioral symptoms: acetaminophen was the first step for most patients in a stepwise trial; opioids may be tried for nonresponders. Antipsychotics are not first-line behavioral treatment. (p. 1048)
 - When severe dementia prevents a reliable self-report, **PAINAD** rates pain from observed breathing, negative vocalization, facial expression, body language and consolability (p. 1048). *Asked June 2023.*
-- Aspiration-pneumonia antibiotics in advanced dementia were associated with longer survival, not better comfort; intravenous treatment or hospitalization was associated with the greatest discomfort. Align infection treatment with goals. (p. 1048)
+- Aspiration-pneumonia antibiotics in advanced dementia were associated with longer survival, not better comfort; intravenous treatment or hospitalization was associated with the greatest discomfort. Align infection treatment with goals. (p. 1048) *Asked June 2025.*
 - Frailty care: consider reversibility, treatment burden and patient goals; a therapeutic trial can clarify potential, with renewed goals discussion if function does not improve. (p. 1049)
 
 ### Exam traps

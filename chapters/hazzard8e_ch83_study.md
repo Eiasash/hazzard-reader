@@ -219,6 +219,7 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 **Acute kidney injury**
 
 - Acute kidney injury by urine output: nonoliguric is **above 400 mL/day**, oliguric is **100 to 400 mL/day**, and anuric is **below 100 mL/day**; nonoliguric AKI carries better outcomes (<a href="?chapter=83#p1280">p1280</a>).
+- Acute kidney injury is defined by an **increase in creatinine** (decrease in eGFR) **within a few days or even hours**; rising creatinine levels are likely not very sensitive (<a href="?chapter=83#p1280">p1280</a>). *Asked June 2026 Basic.*
 
 - Current practice (not the book): KDIGO 2012 defines AKI by a creatinine increase ≥0.3 mg/dL within 48 hours, a rise to ≥1.5 times baseline within seven days, or urine output <0.5 mL/kg/h for at least six hours.
 
@@ -226,23 +227,28 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 
 - In Table 83-1, **hemolytic–uremic syndrome** is an intrinsic cause of AKI (under vasculitis), while acute cardiac failure from malignant hypertension is classed as **prerenal** (<a href="?chapter=83#p1281">p1281</a>). *Asked May 2024.*
 
-- Drugs commonly associated with AKI are **NSAIDs, diuretics, ACEIs, ARBs and antibiotics** (<a href="?chapter=83#p1282">p1282</a>). *Asked June 2022.*
+- Drugs commonly associated with AKI are **NSAIDs, diuretics, ACEIs, ARBs and antibiotics** (<a href="?chapter=83#p1282">p1282</a>). *Asked June 2023 Basic, June 2022.*
+- Older adults are at increased risk of kidney injury particularly from **hypovolemia**, **sepsis** and iatrogenic **drug toxicity** (<a href="?chapter=83#p1282">p1282</a>). *Asked June 2023 Basic.*
 
 - NSAID use **doubles** the risk of acute kidney injury in adults **older than 65 years** (<a href="?chapter=83#p1282">p1282</a>).
+- **Tumor lysis syndrome**, seen during cancer treatment (in particular lymphomas and leukemias), is characterized by **hyperkalemia, hyperphosphatemia and hyperuricemia** (<a href="?chapter=83#p1282">p1282</a>). *Asked June 2025 Basic, September 2024 Basic, May 2024 Basic.*
+- In acute kidney injury, urinalysis findings including **casts, crystals and tubular cells** can suggest **tubular necrosis** (<a href="?chapter=83#p1283">p1283</a>). *Asked September 2024 Basic.*
 
-- Urgent dialysis in AKI is for **life-threatening, medically refractory** fluid, electrolyte (such as potassium) or acid–base abnormalities and for symptomatic uremia (<a href="?chapter=83#p1283">p1283</a>). *Asked December 2021.*
+- Urgent dialysis in AKI is for **life-threatening, medically refractory** fluid, electrolyte (such as potassium) or acid–base abnormalities and for symptomatic uremia (<a href="?chapter=83#p1283">p1283</a>). *Asked May 2024 Basic, June 2023 Basic, December 2021.*
 
 **Nephrotic and glomerular disease**
 
-- Nephrotic syndrome is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>).
+- Nephrotic syndrome is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>). *Asked May 2024 Basic.*
 
 - **Diabetic nephropathy** may be the most common cause of nephrotic syndrome in adults; minimal change disease is most common in children, with a second peak in adults older than age **50** (<a href="?chapter=83#p1285">p1285</a>). *Asked May 2024.*
 
 - Among older adults biopsied for isolated nephrotic syndrome, minimal change disease accounts for approximately **15%** and membranous nephropathy for approximately **30% to 40%** (<a href="?chapter=83#p1285">p1285</a>).
+- In older adults with nephrotic syndrome the commonest biopsy diagnoses are **membranous nephropathy, minimal change disease and amyloidosis** (about **60%** together); about **10%** of biopsies in presumed primary nephrotic syndrome show **amyloidosis**, most often primary (<a href="?chapter=83#p1285">p1285</a>). *Asked June 2025 Basic.*
 
 **Interstitial and renovascular disease**
 
 - Most acute interstitial nephritis in older adults is drug-induced (antibiotics, proton pump inhibitors, NSAIDs, diuretics); **stopping the offending drug** is the single most important step (<a href="?chapter=83#p1287">p1287</a>).
+- Findings that might prompt consideration of **renal artery stenosis** include hypertension starting after age 50, hard-to-control hypertension, a creatinine rise after starting ACE inhibitors or ARBs, recurrent pulmonary edema, hypokalemia without diuretics and **erythrocytosis** (<a href="?chapter=83#p1288">p1288</a>). *Asked June 2025 Basic.*
 
 - In the **CORAL** trial (**947** patients, median follow-up **3.6 years**), renal revascularization gave no benefit over medical management alone (<a href="?chapter=83#p1289">p1289</a>).
 
