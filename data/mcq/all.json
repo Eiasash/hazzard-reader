@@ -992,7 +992,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Progressive cognitive decline that now impairs shopping, medication management and other previously independent tasks supports a dementia syndrome. **If evaluation identifies Alzheimer dementia or another suitable subtype, offer a cholinesterase inhibitor for modest symptomatic benefit.** An MMSE of 24 and this history do not, by themselves, identify the cause or prove disease modification.\n\n**A. Treat MCI to prevent conversion.** Loss of independent everyday function argues beyond MCI. Cholinesterase inhibitors have not reliably prevented conversion of MCI to Alzheimer dementia.\n**B. Memantine for mild disease.** Its established indication is moderate-to-severe Alzheimer dementia. His current functional history suggests an earlier stage.\n**C. Offer a cholinesterase inhibitor for Alzheimer dementia.** Discuss the small average cognitive and functional benefits, adverse effects and goals. An individual improvement in quality of life is not assured.\n**D. Combine both drugs in mild dementia.** Additional functional benefit from routine memantine add-on in mild disease has not been demonstrated.\n\nReference · Hazzard 8e, pp. 895–896, 910–911.",
+    "explanation": "Progressive cognitive decline that now impairs shopping, medication management and other previously independent tasks supports a dementia syndrome. **If evaluation identifies Alzheimer dementia or another suitable subtype, offer a cholinesterase inhibitor for modest symptomatic benefit.** A Mini-Mental State Examination score of 24 and this history do not, by themselves, identify the cause or prove disease modification.\n\n**A. Treat mild cognitive impairment to prevent progression.** Loss of independent function suggests dementia. Cholinesterase inhibitors have not reliably prevented progression from mild cognitive impairment to Alzheimer dementia.\n**B. Memantine for mild disease.** Its established indication is moderate-to-severe Alzheimer dementia. His current functional history suggests an earlier stage.\n**C. Offer a cholinesterase inhibitor for Alzheimer dementia.** Discuss the small average cognitive and functional benefits, adverse effects and goals. An individual improvement in quality of life is not assured.\n**D. Combine both drugs in mild dementia.** Additional functional benefit from routine memantine add-on in mild disease has not been demonstrated.\n\nReference · Hazzard 8e, pp. 895–896, 910–911.",
     "ref": "Hazzard 7e · p. 1007",
     "images": [],
     "topic": 6,
@@ -1010,7 +1010,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat MCI to prevent conversion.** Loss of independent everyday function argues beyond MCI. Cholinesterase inhibitors have not reliably prevented conversion of MCI to Alzheimer dementia."
+          "body": ". Treat mild cognitive impairment to prevent progression.** Loss of independent function suggests dementia. Cholinesterase inhibitors have not reliably prevented progression from mild cognitive impairment to Alzheimer dementia."
         }
       ],
       [
@@ -1037,7 +1037,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Progressive cognitive decline that now impairs shopping, medication management and other previously independent tasks supports a dementia syndrome. **If evaluation identifies Alzheimer dementia or another suitable subtype, offer a cholinesterase inhibitor for modest symptomatic benefit.** An MMSE of 24 and this history do not, by themselves, identify the cause or prove disease modification.\n"
+        "text": "Progressive cognitive decline that now impairs shopping, medication management and other previously independent tasks supports a dementia syndrome. **If evaluation identifies Alzheimer dementia or another suitable subtype, offer a cholinesterase inhibitor for modest symptomatic benefit.** A Mini-Mental State Examination score of 24 and this history do not, by themselves, identify the cause or prove disease modification.\n"
       },
       {
         "options": [
@@ -2361,7 +2361,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Frailty reflects reduced physiologic reserve across multiple organ systems, impairing an older adult's ability to withstand surgical stress. In a frail older man undergoing joint replacement, **postoperative pneumonia is significantly more likely**, even after accounting for individual comorbidities.\n\n**A. Postoperative pneumonia.** Preoperative frailty increases the risk of postoperative pneumonia, delirium, urinary tract infection, prolonged hospitalization, and mortality.\n**B. Dialysis at a lower GFR.** Frail patients are on average started on dialysis earlier, at a higher estimated GFR, without demonstrated survival or functional benefit.\n**C. Symptomatic cardiovascular events.** Frailty is strongly associated with subclinical cardiovascular disease; higher event rates do not mean events are more likely to present with classic symptoms.\n**D. Lower glucose and insulin.** Frail Cardiovascular Health Study participants tended to have higher glucose and insulin levels at baseline and during oral glucose tolerance testing.\n\nReference · Hazzard 8e, pp. 627–628.",
+    "explanation": "Frailty reflects reduced physiologic reserve across multiple organ systems, impairing an older adult's ability to withstand surgical stress. In a frail older man undergoing joint replacement, **postoperative pneumonia is more likely.** Frailty assessment adds information about physiologic reserve to the review of comorbidities.\n\n**A. Postoperative pneumonia.** Preoperative frailty increases the risk of postoperative pneumonia, delirium, urinary tract infection, prolonged hospitalization, and mortality.\n**B. Dialysis at a lower glomerular filtration rate.** Frail patients are on average started on dialysis earlier, at a higher estimated glomerular filtration rate, without demonstrated survival or functional benefit.\n**C. Symptomatic cardiovascular events.** Frailty is strongly associated with subclinical cardiovascular disease; higher event rates do not mean events are more likely to present with classic symptoms.\n**D. Lower glucose and insulin.** Frail Cardiovascular Health Study participants tended to have higher glucose and insulin levels at baseline and during oral glucose tolerance testing.\n\nReference · Hazzard 8e, pp. 627–628.",
     "ref": "Hazzard 7e · p. 702-703",
     "images": [],
     "topic": 3,
@@ -2391,7 +2391,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dialysis at a lower GFR.** Frail patients are on average started on dialysis earlier, at a higher estimated GFR, without demonstrated survival or functional benefit."
+          "body": ". Dialysis at a lower glomerular filtration rate.** Frail patients are on average started on dialysis earlier, at a higher estimated glomerular filtration rate, without demonstrated survival or functional benefit."
         }
       ],
       [
@@ -2411,7 +2411,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Frailty reflects reduced physiologic reserve across multiple organ systems, impairing an older adult's ability to withstand surgical stress. In a frail older man undergoing joint replacement, **postoperative pneumonia is significantly more likely**, even after accounting for individual comorbidities.\n"
+        "text": "Frailty reflects reduced physiologic reserve across multiple organ systems, impairing an older adult's ability to withstand surgical stress. In a frail older man undergoing joint replacement, **postoperative pneumonia is more likely.** Frailty assessment adds information about physiologic reserve to the review of comorbidities.\n"
       },
       {
         "options": [
@@ -3660,7 +3660,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Probable Alzheimer dementia has an insidious onset with cognitive decline unfolding over months or years. A history from someone who knew the patient's previous abilities helps distinguish that course from an acute change.\n\n**Gradual cognitive worsening over the past year** supports the diagnosis more specifically than the other findings.\n\n**A. Brain atrophy on CT.** Generalized atrophy can accompany aging and several brain diseases. The scan alone cannot specify Alzheimer pathology.\n**B. Depressed affect.** Depression can impair concentration and memory and can coexist with dementia. It calls for its own assessment.\n**C. Inattention.** Inattention occurs in delirium, depression and several dementias. Its timing and fluctuation matter.\n**D. Gradual decline.** Progressive change from baseline is a core feature of probable Alzheimer dementia.\n\nReference · Hazzard 8e, pp. 895, 900–901, 904–906.",
+    "explanation": "Probable Alzheimer dementia has an insidious onset with cognitive decline unfolding over months or years. A history from someone who knew the patient's previous abilities helps distinguish that course from an acute change.\n\n**Gradual cognitive worsening over the past year** supports the diagnosis more specifically than the other findings.\n\n**A. Brain atrophy on computed tomography.** Generalized atrophy can accompany aging and several brain diseases. The scan alone cannot specify Alzheimer pathology.\n**B. Depressed affect.** Depression can impair concentration and memory and can coexist with dementia. It calls for its own assessment.\n**C. Inattention.** Inattention occurs in delirium, depression and several dementias. Its timing and fluctuation matter.\n**D. Gradual decline.** Progressive change from baseline is a core feature of probable Alzheimer dementia.\n\nReference · Hazzard 8e, pp. 895, 900–901, 904–906.",
     "ref": "Hazzard 7e · p. 993,998,999,1011",
     "images": [],
     "topic": 6,
@@ -3678,7 +3678,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brain atrophy on CT.** Generalized atrophy can accompany aging and several brain diseases. The scan alone cannot specify Alzheimer pathology."
+          "body": ". Brain atrophy on computed tomography.** Generalized atrophy can accompany aging and several brain diseases. The scan alone cannot specify Alzheimer pathology."
         }
       ],
       [
@@ -4106,7 +4106,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Fluctuating cognition, recurrent formed visual hallucinations, and REM sleep behavior disorder strongly point to dementia with Lewy bodies (DLB). **Orthostatic hypotension** is a supportive diagnostic feature reflecting severe autonomic dysfunction.\n\n**A. Temporal slowing on EEG.** Supportive DLB criteria specify prominent slow-wave activity with temporal lobe transient sharp waves (and updated DLB criteria emphasize prominent posterior slow-wave activity), rather than isolated low-amplitude temporal slowing.\n**B. CSF findings.** Routine lumbar puncture shows no single characteristic abnormality that establishes DLB.\n**C. Orthostatic hypotension.** Severe autonomic dysfunction supports DLB and should also trigger review of medications and volume status.\n**D. Medial temporal atrophy.** Relative preservation of medial temporal lobe structures on MRI supports DLB, whereas prominent atrophy favors Alzheimer disease.\n\nReference · Hazzard 8e, p. 984, Table 63-3. McKeith et al., Neurology 2017.",
+    "explanation": "Fluctuating cognition, recurrent formed visual hallucinations, and rapid eye movement sleep behavior disorder strongly point to dementia with Lewy bodies (DLB). **Orthostatic hypotension** is a supportive diagnostic feature reflecting severe autonomic dysfunction.\n\n**A. Temporal slowing on electroencephalography.** Supportive DLB criteria specify prominent slow-wave activity with temporal lobe transient sharp waves (and updated DLB criteria emphasize prominent posterior slow-wave activity), rather than isolated low-amplitude temporal slowing.\n**B. Cerebrospinal fluid findings.** Routine lumbar puncture shows no single characteristic abnormality that establishes DLB.\n**C. Orthostatic hypotension.** Severe autonomic dysfunction supports DLB and should also trigger review of medications and volume status.\n**D. Medial temporal atrophy.** Relative preservation of medial temporal lobe structures on magnetic resonance imaging supports DLB, whereas prominent atrophy favors Alzheimer disease.\n\nReference · Hazzard 8e, p. 984, Table 63-3. McKeith et al., Neurology 2017.",
     "ref": "Hazzard 7e · p. 1032-1034",
     "images": [],
     "topic": 6,
@@ -4129,14 +4129,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Temporal slowing on EEG.** Supportive DLB criteria specify prominent slow-wave activity with temporal lobe transient sharp waves (and updated DLB criteria emphasize prominent posterior slow-wave activity), rather than isolated low-amplitude temporal slowing."
+          "body": ". Temporal slowing on electroencephalography.** Supportive DLB criteria specify prominent slow-wave activity with temporal lobe transient sharp waves (and updated DLB criteria emphasize prominent posterior slow-wave activity), rather than isolated low-amplitude temporal slowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CSF findings.** Routine lumbar puncture shows no single characteristic abnormality that establishes DLB."
+          "body": ". Cerebrospinal fluid findings.** Routine lumbar puncture shows no single characteristic abnormality that establishes DLB."
         }
       ],
       [
@@ -4150,13 +4150,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Medial temporal atrophy.** Relative preservation of medial temporal lobe structures on MRI supports DLB, whereas prominent atrophy favors Alzheimer disease."
+          "body": ". Medial temporal atrophy.** Relative preservation of medial temporal lobe structures on magnetic resonance imaging supports DLB, whereas prominent atrophy favors Alzheimer disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Fluctuating cognition, recurrent formed visual hallucinations, and REM sleep behavior disorder strongly point to dementia with Lewy bodies (DLB). **Orthostatic hypotension** is a supportive diagnostic feature reflecting severe autonomic dysfunction.\n"
+        "text": "Fluctuating cognition, recurrent formed visual hallucinations, and rapid eye movement sleep behavior disorder strongly point to dementia with Lewy bodies (DLB). **Orthostatic hypotension** is a supportive diagnostic feature reflecting severe autonomic dysfunction.\n"
       },
       {
         "options": [
@@ -4380,7 +4380,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Behavioral-variant frontotemporal dementia can cause disinhibition, overeating and executive failure while the MMSE remains normal. **An SSRI may reduce compulsions and carbohydrate craving** in this presentation.\n\n**A. SSRIs.** They can target disinhibited or repetitive behaviors.\n**B. Cholinesterase inhibitors.** These chiefly treat Alzheimer or Lewy body symptoms and are not routine therapy for behavioral FTD.\n**C. Atypical antipsychotics.** Reserve exposure for severe dangerous symptoms after assessing risks.\n**D. Psychiatric explanation alone.** Progressive personality change plus loss of occupational and cooking skills suggests a neurodegenerative syndrome.\n\nReference · Hazzard 8e, pp. 989–991.",
+    "explanation": "Behavioral-variant frontotemporal dementia can cause disinhibition, overeating and executive failure while the Mini-Mental State Examination score remains high. **A selective serotonin reuptake inhibitor (SSRI) may reduce compulsions and carbohydrate craving** in this presentation.\n\n**A. SSRIs.** They can target disinhibited or repetitive behaviors.\n**B. Cholinesterase inhibitors.** These chiefly treat Alzheimer or Lewy body symptoms and are not routine therapy for behavioral-variant frontotemporal dementia.\n**C. Atypical antipsychotics.** Reserve exposure for severe dangerous symptoms after assessing risks.\n**D. Psychiatric explanation alone.** Progressive personality change plus loss of occupational and cooking skills suggests a neurodegenerative syndrome.\n\nReference · Hazzard 8e, pp. 989–991.",
     "ref": "Hazzard 7e · p. 1040",
     "images": [],
     "topic": 6,
@@ -4405,7 +4405,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cholinesterase inhibitors.** These chiefly treat Alzheimer or Lewy body symptoms and are not routine therapy for behavioral FTD."
+          "body": ". Cholinesterase inhibitors.** These chiefly treat Alzheimer or Lewy body symptoms and are not routine therapy for behavioral-variant frontotemporal dementia."
         }
       ],
       [
@@ -4425,7 +4425,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Behavioral-variant frontotemporal dementia can cause disinhibition, overeating and executive failure while the MMSE remains normal. **An SSRI may reduce compulsions and carbohydrate craving** in this presentation.\n"
+        "text": "Behavioral-variant frontotemporal dementia can cause disinhibition, overeating and executive failure while the Mini-Mental State Examination score remains high. **A selective serotonin reuptake inhibitor (SSRI) may reduce compulsions and carbohydrate craving** in this presentation.\n"
       },
       {
         "options": [
@@ -5115,7 +5115,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Marked orthostatic hypotension and urinary dysfunction accompany poorly levodopa-responsive parkinsonism and limb incoordination. **Multiple system atrophy** best unifies these findings.\n\n**A. Parkinson disease.** Typical motor Parkinson disease often responds to levodopa. Early severe autonomic and cerebellar abnormalities argue for an atypical syndrome.\n**B. Lewy body disease.** Fluctuating dementia or recurrent visual hallucinations would strengthen DLB. Cognition remains relatively preserved.\n**C. Progressive supranuclear palsy.** Early falls fit, but vertical gaze impairment is typical and the eye movements here are normal.\n**D. Multiple system atrophy.** Autonomic failure can coexist with parkinsonian and cerebellar motor signs.\n\nReference · Hazzard 8e, pp. 985–986 and 992–993.",
+    "explanation": "Marked orthostatic hypotension and urinary dysfunction accompany poorly levodopa-responsive parkinsonism and limb incoordination. **Multiple system atrophy** best unifies these findings.\n\n**A. Parkinson disease.** Typical motor Parkinson disease often responds to levodopa. Early severe autonomic and cerebellar abnormalities argue for an atypical syndrome.\n**B. Lewy body disease.** Fluctuating dementia or recurrent visual hallucinations would strengthen suspicion of dementia with Lewy bodies. Cognition remains relatively preserved.\n**C. Progressive supranuclear palsy.** Early falls fit, but vertical gaze impairment is typical and the eye movements here are normal.\n**D. Multiple system atrophy.** Autonomic failure can coexist with parkinsonian and cerebellar motor signs.\n\nReference · Hazzard 8e, pp. 985–986 and 992–993.",
     "ref": "Hazzard 7e · p. 1035,1021",
     "images": [],
     "topic": 40,
@@ -5140,7 +5140,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lewy body disease.** Fluctuating dementia or recurrent visual hallucinations would strengthen DLB. Cognition remains relatively preserved."
+          "body": ". Lewy body disease.** Fluctuating dementia or recurrent visual hallucinations would strengthen suspicion of dementia with Lewy bodies. Cognition remains relatively preserved."
         }
       ],
       [
@@ -7668,7 +7668,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "A drug that slows sinus or atrioventricular conduction can cause a pause long enough to reduce cerebral perfusion and cause syncope. A normal echocardiogram does not exclude an intermittent electrical problem.\n\n**Donepezil** increases vagal effects on the heart and best explains the pauses accompanying recurrent fainting.\n\n**A. Ramipril.** This ACE inhibitor lowers blood pressure. Hypotension can cause lightheadedness but gives a different explanation from intermittent conduction pauses.\n**B. Lercanidipine.** This dihydropyridine calcium-channel blocker primarily dilates arteries. Marked nodal slowing is more characteristic of other calcium-channel blockers.\n**C. Memantine.** This NMDA antagonist has a different mechanism and may be considered when bradycardia limits cholinesterase therapy.\n**D. Donepezil.** Increasing acetylcholine can slow the sinus rate or cause heart block. Either can account for a symptomatic pause.\n\nReference · Hazzard 8e, pp. 911–913, 1143.",
+    "explanation": "A drug that slows sinus or atrioventricular conduction can cause a pause long enough to reduce cerebral perfusion and cause syncope. A normal echocardiogram does not exclude an intermittent electrical problem.\n\n**Donepezil** increases vagal effects on the heart and best explains the pauses accompanying recurrent fainting.\n\n**A. Ramipril.** This angiotensin-converting enzyme inhibitor lowers blood pressure. Hypotension can cause lightheadedness but gives a different explanation from intermittent conduction pauses.\n**B. Lercanidipine.** This dihydropyridine calcium-channel blocker primarily dilates arteries. Marked nodal slowing is more characteristic of other calcium-channel blockers.\n**C. Memantine.** This N-methyl-D-aspartate receptor antagonist has a different mechanism and may be considered when bradycardia limits cholinesterase therapy.\n**D. Donepezil.** Increasing acetylcholine can slow the sinus rate or cause heart block. Either can account for a symptomatic pause.\n\nReference · Hazzard 8e, pp. 911–913, 1143.",
     "ref": "Hazzard 7e · p. 1008-1010 · Table 66-6",
     "images": [
       "data/mcq/images/b0d6385e35d82f9b3b46.png"
@@ -7688,7 +7688,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ramipril.** This ACE inhibitor lowers blood pressure. Hypotension can cause lightheadedness but gives a different explanation from intermittent conduction pauses."
+          "body": ". Ramipril.** This angiotensin-converting enzyme inhibitor lowers blood pressure. Hypotension can cause lightheadedness but gives a different explanation from intermittent conduction pauses."
         }
       ],
       [
@@ -7702,7 +7702,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Memantine.** This NMDA antagonist has a different mechanism and may be considered when bradycardia limits cholinesterase therapy."
+          "body": ". Memantine.** This N-methyl-D-aspartate receptor antagonist has a different mechanism and may be considered when bradycardia limits cholinesterase therapy."
         }
       ],
       [
@@ -9619,7 +9619,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Memantine is an uncompetitive NMDA receptor antagonist approved for moderate-to-severe Alzheimer disease. **In moderate-to-severe Alzheimer dementia it is well tolerated and leads to better cognitive, ADL, and behavioral outcomes than placebo**, whereas evidence for routine superiority of combination therapy over monotherapy is mixed.\n\n**A. Mild-to-moderate Alzheimer disease.** Memantine is approved for moderate-to-severe disease, and further studies are needed before recommending it in earlier mild stages.\n**B. Improved ADLs.** Clinical studies support better outcomes on measures of cognition, activities of daily living, and behavior in moderate-to-severe Alzheimer disease.\n**C. Better learning at high doses.** High concentrations of memantine can inhibit mechanisms of learning and memory rather than enhancing them.\n**D. Combination treatment is more effective.** While an earlier trial found modest gains adding memantine to donepezil versus placebo, subsequent trials such as DOMINO-AD did not confirm clear superiority over continued monotherapy across all outcomes.\n\nReference · Hazzard 8e, p. 911; Tariot et al., JAMA 2004, PMID 14734594; DOMINO-AD, NEJM 2012, doi:10.1056/NEJMoa1106668.\n\nKey note: Hazzard 8e (p. 911) states that memantine improves cognitive, ADL, and behavioral outcomes in moderate-to-severe AD, whereas combined cholinesterase inhibitor and memantine therapy has not been shown superior to either agent alone.",
+    "explanation": "Memantine blocks N-methyl-D-aspartate receptors. **In moderate-to-severe Alzheimer disease, it can improve measures of cognition, activities of daily living and behavior compared with placebo.** The effect need not be a noticeable improvement in an individual patient's memory.\n\n**A. Mild-to-moderate Alzheimer disease.** Memantine is approved for moderate-to-severe disease, and further studies are needed before recommending it in earlier mild stages.\n**B. Improved ADLs.** Clinical studies support better outcomes on measures of cognition, activities of daily living, and behavior in moderate-to-severe Alzheimer disease.\n**C. Better learning at high doses.** High concentrations of memantine can inhibit mechanisms of learning and memory rather than enhancing them.\n**D. Combination treatment is more effective.** While an earlier trial found modest gains adding memantine to donepezil versus placebo, subsequent trials such as DOMINO-AD did not confirm clear superiority over continued monotherapy across all outcomes.\n\nReference · Hazzard 8e, p. 911; Tariot et al., JAMA 2004, PMID 14734594; DOMINO-AD, NEJM 2012, doi:10.1056/NEJMoa1106668.\n\nKey note: Benefit in moderate-to-severe disease does not establish benefit in mild disease, enhanced learning at high doses, or consistent superiority of combination treatment over either medicine alone.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -9667,7 +9667,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Memantine is an uncompetitive NMDA receptor antagonist approved for moderate-to-severe Alzheimer disease. **In moderate-to-severe Alzheimer dementia it is well tolerated and leads to better cognitive, ADL, and behavioral outcomes than placebo**, whereas evidence for routine superiority of combination therapy over monotherapy is mixed.\n"
+        "text": "Memantine blocks N-methyl-D-aspartate receptors. **In moderate-to-severe Alzheimer disease, it can improve measures of cognition, activities of daily living and behavior compared with placebo.** The effect need not be a noticeable improvement in an individual patient's memory.\n"
       },
       {
         "options": [
@@ -9690,7 +9690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 911; Tariot et al., JAMA 2004, PMID 14734594; DOMINO-AD, NEJM 2012, doi:10.1056/NEJMoa1106668.\n\nKey note: Hazzard 8e (p. 911) states that memantine improves cognitive, ADL, and behavioral outcomes in moderate-to-severe AD, whereas combined cholinesterase inhibitor and memantine therapy has not been shown superior to either agent alone."
+        "text": "\nReference · Hazzard 8e, p. 911; Tariot et al., JAMA 2004, PMID 14734594; DOMINO-AD, NEJM 2012, doi:10.1056/NEJMoa1106668.\n\nKey note: Benefit in moderate-to-severe disease does not establish benefit in mild disease, enhanced learning at high doses, or consistent superiority of combination treatment over either medicine alone."
       }
     ]
   },
@@ -9896,7 +9896,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "In mild cognitive impairment, a complex task may take longer or require reminders while the person still performs it independently. Ask what the spouse has actually had to take over.\n\n**Recommend exercise and lifestyle measures.** This man continues to shop and drive independently despite slowing, so an MCI approach fits the history.\n\n**A. Cholinesterase inhibitor.** These drugs have symptomatic benefit in Alzheimer dementia and have not prevented progression from MCI.\n**B. Memantine.** Its role is in moderate-to-severe Alzheimer dementia, a substantially later functional stage.\n**C. Antidepressant.** Impaired concentration can accompany depression, but the vignette supplies no depressive syndrome to treat.\n**D. Exercise and lifestyle.** Encourage physical activity and address modifiable vascular risks while following cognition and daily function over time.\n\nReference · Hazzard 8e, pp. 896, 910–911, 915.",
+    "explanation": "A complex task may take longer in mild cognitive impairment (MCI) while the person still manages it independently. **Recommend exercise and attention to modifiable risks while following his cognition and everyday function.** Ask his spouse whether she has had to take over any tasks.\n\n**A. Cholinesterase inhibitor.** These drugs have symptomatic benefit in Alzheimer dementia and have not prevented progression from MCI.\n**B. Memantine.** Its role is in moderate-to-severe Alzheimer dementia, a substantially later functional stage.\n**C. Antidepressant.** Impaired concentration can accompany depression, but the vignette supplies no depressive syndrome to treat.\n**D. Exercise and lifestyle.** Encourage physical activity and address modifiable vascular risks while following cognition and daily function over time.\n\nReference · Hazzard 8e, pp. 896, 910–911, 915.",
     "ref": "Hazzard 7e · p. 918 · Table 66-1,66-2",
     "images": [],
     "topic": 6,
@@ -9941,7 +9941,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In mild cognitive impairment, a complex task may take longer or require reminders while the person still performs it independently. Ask what the spouse has actually had to take over.\n\n**Recommend exercise and lifestyle measures.** This man continues to shop and drive independently despite slowing, so an MCI approach fits the history.\n"
+        "text": "A complex task may take longer in mild cognitive impairment (MCI) while the person still manages it independently. **Recommend exercise and attention to modifiable risks while following his cognition and everyday function.** Ask his spouse whether she has had to take over any tasks.\n"
       },
       {
         "options": [
@@ -10442,7 +10442,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Depression can accompany Alzheimer disease and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n\n**A. Most people with AD have depression.** Depressive symptoms affect more than 30% of people with AD. That estimate does not support assuming a majority.\n**B. Fewer sleep and appetite changes.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. Increased irritability.** A new tendency to become frustrated or angry can prompt assessment for depression.\n**D. Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is the characteristic early clue among these choices.\n\nReference · Hazzard 8e, p. 901.",
+    "explanation": "Depression can accompany Alzheimer disease (AD) and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n\n**A. Most people with AD have depression.** Depressive symptoms affect more than 30% of people with AD. That estimate does not support assuming a majority.\n**B. Fewer sleep and appetite changes.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. Increased irritability.** A new tendency to become frustrated or angry can prompt assessment for depression.\n**D. Suicidal thoughts as the early sign.** Suicidal thoughts warrant immediate assessment when present. Irritability is the characteristic early clue among these choices.\n\nReference · Hazzard 8e, p. 901.",
     "ref": "Hazzard 7e · p. 998-999",
     "images": [],
     "topic": 6,
@@ -10487,7 +10487,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Depression can accompany Alzheimer disease and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n"
+        "text": "Depression can accompany Alzheimer disease (AD) and may first be noticed as a change in behavior. Families may describe new irritability, withdrawal, or disrupted appetite and sleep before the person reports sadness.\n\n**Increased irritability can be an early sign of depression.** Ask when it started and whether it accompanies other mood symptoms.\n"
       },
       {
         "options": [
@@ -13270,7 +13270,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Cholinesterase inhibitors offer modest symptomatic benefit in selected established dementias, particularly mild-to-moderate Alzheimer dementia. **The woman with memory loss, wandering and MMSE 23/30 is the strongest candidate for diagnostic assessment and a treatment trial if an appropriate subtype is confirmed.**\n\n**A. Memory complaint, low mood and MoCA 27/30.** Preserved everyday function and a near-normal MoCA call for assessment of mood, cognition and change from baseline, not immediate prescribing.\n**B. Profound dependency and loss of recognition.** Review goals, existing treatment, adverse effects and the limited expected benefit of initiating a drug at this stage.\n**C. Progressive memory concerns and wandering.** Collateral evidence of impaired safe functioning makes the MMSE result clinically meaningful. Discuss expected benefit and tolerability.\n**D. MMSE 12/30 and a recent seizure.** The score alone does not rule out treatment, but review the recent neurologic event and other causes of impairment before prescribing.\n\nReference · Hazzard 8e, pp. 905, 910–912, 916.",
+    "explanation": "Cholinesterase inhibitors offer modest symptomatic benefit in selected established dementias, particularly mild-to-moderate Alzheimer dementia. **The woman with memory loss, wandering and a Mini-Mental State Examination (MMSE) score of 23 out of 30 is the strongest candidate for diagnostic assessment and a treatment trial if an appropriate subtype is confirmed.**\n\n**A. Memory complaint, low mood and a Montreal Cognitive Assessment (MoCA) score of 27 out of 30.** Preserved everyday function and a near-normal MoCA call for assessment of mood, cognition and change from baseline, not immediate prescribing.\n**B. Profound dependency and loss of recognition.** Review goals, existing treatment, adverse effects and the limited expected benefit of initiating a drug at this stage.\n**C. Progressive memory concerns and wandering.** Collateral evidence of impaired safe functioning makes the MMSE result clinically meaningful. Discuss expected benefit and tolerability.\n**D. MMSE 12/30 and a recent seizure.** The score alone does not rule out treatment, but review the recent neurologic event and other causes of impairment before prescribing.\n\nReference · Hazzard 8e, pp. 905, 910–912, 916.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -13293,7 +13293,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Memory complaint, low mood and MoCA 27/30.** Preserved everyday function and a near-normal MoCA call for assessment of mood, cognition and change from baseline, not immediate prescribing."
+          "body": ". Memory complaint, low mood and a Montreal Cognitive Assessment (MoCA) score of 27 out of 30.** Preserved everyday function and a near-normal MoCA call for assessment of mood, cognition and change from baseline, not immediate prescribing."
         }
       ],
       [
@@ -13320,7 +13320,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Cholinesterase inhibitors offer modest symptomatic benefit in selected established dementias, particularly mild-to-moderate Alzheimer dementia. **The woman with memory loss, wandering and MMSE 23/30 is the strongest candidate for diagnostic assessment and a treatment trial if an appropriate subtype is confirmed.**\n"
+        "text": "Cholinesterase inhibitors offer modest symptomatic benefit in selected established dementias, particularly mild-to-moderate Alzheimer dementia. **The woman with memory loss, wandering and a Mini-Mental State Examination (MMSE) score of 23 out of 30 is the strongest candidate for diagnostic assessment and a treatment trial if an appropriate subtype is confirmed.**\n"
       },
       {
         "options": [
@@ -13363,7 +13363,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Delirium causes acute inattention and fluctuating cognition and can coexist with established dementia. **Treat the delirium, obtain collateral history about prefracture cognition and function now, and arrange reassessment after recovery if the baseline diagnosis is uncertain.**\n\n**A. Diagnose dementia during consultation if collateral criteria are met.** Collateral history can uncover prefracture loss of independence or corroborate a prior diagnosis. A new diagnosis requires objective cognitive evidence as well. Fluctuating performance during delirium cannot reliably supply it.\n**B. Diagnose from an abnormal MMSE.** Inattention and fluctuating arousal can substantially lower the score, so one inpatient result cannot establish dementia.\n**C. No recognized prior decline means no follow-up.** Subtle prefracture change may have gone unnoticed, and cognitive deficits can persist after delirium.\n**D. Reassess after recovery.** Obtain collateral history now. Once attention and arousal stabilize, compare objective cognitive function with the prefracture baseline and assess persistence and impact on daily life.\n\nReference · Hazzard 8e, pp. 885, 895, 904–905.",
+    "explanation": "Delirium causes acute inattention and fluctuating cognition and can coexist with established dementia. **Treat the delirium, obtain collateral history about prefracture cognition and function now, and arrange reassessment after recovery if the baseline diagnosis is uncertain.**\n\n**A. Diagnose dementia during consultation if collateral criteria are met.** Collateral history can uncover prefracture loss of independence or corroborate a prior diagnosis. A new diagnosis requires objective cognitive evidence as well. Fluctuating performance during delirium cannot reliably supply it.\n**B. Diagnose from an abnormal Mini-Mental State Examination.** Inattention and fluctuating arousal can substantially lower the score, so one inpatient result cannot establish dementia.\n**C. No recognized prior decline means no follow-up.** Subtle prefracture change may have gone unnoticed, and cognitive deficits can persist after delirium.\n**D. Reassess after recovery.** Obtain collateral history now. Once attention and arousal stabilize, compare objective cognitive function with the prefracture baseline and assess persistence and impact on daily life.\n\nReference · Hazzard 8e, pp. 885, 895, 904–905.",
     "ref": "Hazzard 7e · p. 999-1000",
     "images": [],
     "topic": 5,
@@ -13393,7 +13393,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diagnose from an abnormal MMSE.** Inattention and fluctuating arousal can substantially lower the score, so one inpatient result cannot establish dementia."
+          "body": ". Diagnose from an abnormal Mini-Mental State Examination.** Inattention and fluctuating arousal can substantially lower the score, so one inpatient result cannot establish dementia."
         }
       ],
       [
@@ -13456,7 +13456,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Cholinesterase inhibitors increase available acetylcholine and can modestly improve cognitive symptoms in Alzheimer dementia. **A plateau or a slower observed decline, rather than a noticeable cognitive gain, is the usual course described in treated patients.** Stability is an observation, not proof that a drug stopped the disease.\n\n**A. Most recipients plateau or decline more slowly.** About 18% to 48% show measurable cognitive improvement. That figure does not classify everyone else as a treatment responder. An unchanged score cannot show how that individual would have done without treatment. Follow daily function, adverse effects and caregiver observations as well.\n**B. The drugs are not cost-effective.** Value depends on cost, benefit and setting. Evaluations using generic prices do not support a universal assertion of poor value.\n**C. They prevent MCI progressing to Alzheimer disease.** That preventive effect has not been demonstrated.\n**D. Only oral formulations exist.** Rivastigmine is also available as a transdermal patch.\n\nReference · Hazzard 8e, pp. 910–912, Table 59-7.",
+    "explanation": "Cholinesterase inhibitors increase available acetylcholine and can modestly improve cognitive symptoms in Alzheimer dementia. **A plateau or a slower observed decline, rather than a noticeable cognitive gain, is the usual course described in treated patients.** Stability is an observation, not proof that a drug stopped the disease.\n\n**A. Most recipients plateau or decline more slowly.** About 18% to 48% show measurable cognitive improvement. That figure does not classify everyone else as a treatment responder. An unchanged score cannot show how that individual would have done without treatment. Follow daily function, adverse effects and caregiver observations as well.\n**B. The drugs are not cost-effective.** Value depends on cost, benefit and setting. Evaluations using generic prices do not support a universal assertion of poor value.\n**C. They prevent mild cognitive impairment from progressing to Alzheimer disease.** That preventive effect has not been demonstrated.\n**D. Only oral formulations exist.** Rivastigmine is also available as a transdermal patch.\n\nReference · Hazzard 8e, pp. 910–912, Table 59-7.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -13493,7 +13493,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". They prevent MCI progressing to Alzheimer disease.** That preventive effect has not been demonstrated."
+          "body": ". They prevent mild cognitive impairment from progressing to Alzheimer disease.** That preventive effect has not been demonstrated."
         }
       ],
       [
@@ -14289,7 +14289,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Behavioral-variant frontotemporal dementia affects networks governing inhibition, initiative and executive function. **Frontal hypometabolism on FDG-PET** fits the behavioral change with relatively preserved memory.\n\n**A. Reduced overall volume.** Generalized atrophy is nonspecific.\n**B. Multiple infarcts.** These favor vascular injury when they explain the clinical deficits.\n**C. Frontal hypometabolism.** Preferential frontal involvement fits disinhibition, apathy and stereotyped speech.\n**D. Ventriculomegaly with tight sulci.** This suggests a hydrocephalus pattern and does not explain the characteristic behavioral syndrome.\n\nReference · Hazzard 8e, p. 989.",
+    "explanation": "Behavioral-variant frontotemporal dementia affects networks governing inhibition, initiative and executive function. **Frontal hypometabolism on fluorodeoxyglucose positron emission tomography** fits the behavioral change with relatively preserved memory.\n\n**A. Reduced overall volume.** Generalized atrophy is nonspecific.\n**B. Multiple infarcts.** These favor vascular injury when they explain the clinical deficits.\n**C. Frontal hypometabolism.** Preferential frontal involvement fits disinhibition, apathy and stereotyped speech.\n**D. Ventriculomegaly with tight sulci.** This suggests a hydrocephalus pattern and does not explain the characteristic behavioral syndrome.\n\nReference · Hazzard 8e, p. 989.",
     "ref": "Hazzard 7e · p. 1036-1037",
     "images": [],
     "topic": 6,
@@ -14339,7 +14339,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Behavioral-variant frontotemporal dementia affects networks governing inhibition, initiative and executive function. **Frontal hypometabolism on FDG-PET** fits the behavioral change with relatively preserved memory.\n"
+        "text": "Behavioral-variant frontotemporal dementia affects networks governing inhibition, initiative and executive function. **Frontal hypometabolism on fluorodeoxyglucose positron emission tomography** fits the behavioral change with relatively preserved memory.\n"
       },
       {
         "options": [
@@ -177158,7 +177158,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Cognitive activity works best when it is achievable and meaningful. **Build on the individual tasks she performed successfully and use compensatory strategies for valued tasks affected by memory loss.** Her MoCA shows successful animal naming, cube copying and clock drawing; it does not certify that every language or visual-executive ability is intact.\n\n**A. Train impaired memory and concentration.** Goal-directed rehabilitation can help with specific tasks such as tracking bids or checking payments. Repeated unsuccessful drills are a different approach and can cause frustration.\n**B. Use preserved abilities.** Naming and selected drawing tasks offer practical starting points. She missed the alternating trail and verbal fluency items, so tailor difficulty within each domain.\n**C. Avoid all cognitive activity.** Supported participation can sustain engagement and daily skills even when recall is poor.\n**D. Enjoyment only.** Pleasure matters, and realistic goals can also include confidence, task completion and participation.\n\nReference · Hazzard 8e, p. 915. Attached Hebrew MoCA, version 8.1, named-item and visuospatial/executive rows.",
+    "explanation": "Cognitive activity works best when it is achievable and meaningful. **Build on the individual tasks she performed successfully and use compensatory strategies for valued tasks affected by memory loss.** Her Montreal Cognitive Assessment shows successful animal naming, cube copying and clock drawing; it does not certify that every language or visual-executive ability is intact.\n\n**A. Train impaired memory and concentration.** Goal-directed rehabilitation can help with specific tasks such as tracking bids or checking payments. Repeated unsuccessful drills are a different approach and can cause frustration.\n**B. Use preserved abilities.** Naming and selected drawing tasks offer practical starting points. She missed the alternating trail and verbal fluency items, so tailor difficulty within each domain.\n**C. Avoid all cognitive activity.** Supported participation can sustain engagement and daily skills even when recall is poor.\n**D. Enjoyment only.** Pleasure matters, and realistic goals can also include confidence, task completion and participation.\n\nReference · Hazzard 8e, p. 915. Attached Hebrew MoCA, version 8.1, named-item and visuospatial/executive rows.",
     "ref": "Hazzard 7e · p. 1041",
     "images": [
       "data/mcq/images/0f85e9efb8ece23f9dc2.png"
@@ -177210,7 +177210,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Cognitive activity works best when it is achievable and meaningful. **Build on the individual tasks she performed successfully and use compensatory strategies for valued tasks affected by memory loss.** Her MoCA shows successful animal naming, cube copying and clock drawing; it does not certify that every language or visual-executive ability is intact.\n"
+        "text": "Cognitive activity works best when it is achievable and meaningful. **Build on the individual tasks she performed successfully and use compensatory strategies for valued tasks affected by memory loss.** Her Montreal Cognitive Assessment shows successful animal naming, cube copying and clock drawing; it does not certify that every language or visual-executive ability is intact.\n"
       },
       {
         "options": [
@@ -183768,7 +183768,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Mild cognitive impairment combines objective impairment in at least one cognitive domain with preserved independence. Its prognosis varies with the pattern of impairment.\n\n**About 12% to 15% of people with MCI progress to dementia annually** in the reported cohorts. This group estimate supports follow-up without predicting an individual's course.\n\n**A. About 15% a year.** This approximates the observed annual progression rate to Alzheimer or another dementia.\n**B. Pattern unrelated to risk.** Amnestic MCI is more likely to progress to Alzheimer dementia, while a nonamnestic pattern may precede other dementias.\n**C. Half of people over 65.** Estimates for older adults are approximately 15% to 20%, well below half.\n**D. Loss of independence distinguishes MCI.** Objective impairment distinguishes MCI from subjective decline. Loss of independence from cognitive decline instead suggests dementia.\n\nReference · Hazzard 8e, pp. 896, 907.",
+    "explanation": "Mild cognitive impairment (MCI) combines objective impairment in at least one cognitive domain with preserved independence. Its prognosis varies with the pattern of impairment.\n\n**About 12% to 15% of people with MCI progress to dementia annually** in the reported cohorts. This group estimate supports follow-up without predicting an individual's course.\n\n**A. About 15% a year.** This approximates the observed annual progression rate to Alzheimer or another dementia.\n**B. Pattern unrelated to risk.** Amnestic MCI is more likely to progress to Alzheimer dementia, while a nonamnestic pattern may precede other dementias.\n**C. Half of people over 65.** Prevalence estimates reach about 15% to 20% of older adults, well below half.\n**D. Loss of independence distinguishes MCI.** Objective impairment distinguishes MCI from subjective decline. Loss of independence from cognitive decline instead suggests dementia.\n\nReference · Hazzard 8e, pp. 896, 907.",
     "ref": "Hazzard 7e · p. 1004-1005",
     "images": [],
     "topic": 6,
@@ -183800,7 +183800,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Half of people over 65.** Estimates for older adults are approximately 15% to 20%, well below half."
+          "body": ". Half of people over 65.** Prevalence estimates reach about 15% to 20% of older adults, well below half."
         }
       ],
       [
@@ -183813,7 +183813,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Mild cognitive impairment combines objective impairment in at least one cognitive domain with preserved independence. Its prognosis varies with the pattern of impairment.\n\n**About 12% to 15% of people with MCI progress to dementia annually** in the reported cohorts. This group estimate supports follow-up without predicting an individual's course.\n"
+        "text": "Mild cognitive impairment (MCI) combines objective impairment in at least one cognitive domain with preserved independence. Its prognosis varies with the pattern of impairment.\n\n**About 12% to 15% of people with MCI progress to dementia annually** in the reported cohorts. This group estimate supports follow-up without predicting an individual's course.\n"
       },
       {
         "options": [
@@ -185377,7 +185377,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Frailty frequently accompanies chronic kidney disease (CKD) even before dialysis and may arise from uremia or independent aging-related mechanisms. **Frailty in patients starting dialysis is associated with a worse prognosis**, including higher risks of hospitalization and death.\n\n**A. Early dialysis improves frailty.** Frailty is not solely due to uremia, and early dialysis initiation has not been shown to improve survival or functional status in frail patients.\n**B. Frail patients start dialysis later.** Observational data show frail patients are actually started on dialysis earlier on average, at a higher estimated GFR.\n**C. Worse prognosis on dialysis.** Frailty is common among incident dialysis patients and predicts higher hospitalization and mortality, informing shared decision-making.\n**D. Frailty appears only below clearance of 30 mL/min.** Clinical manifestations of frailty also occur in earlier stages of CKD without a specific clearance cutoff.\n\nReference · Hazzard 8e, pp. 627–628.",
+    "explanation": "Frailty frequently accompanies chronic kidney disease (CKD) even before dialysis and may arise from uremia or independent aging-related mechanisms. **Frailty in patients starting dialysis is associated with a worse prognosis**, including higher risks of hospitalization and death.\n\n**A. Early dialysis improves frailty.** Frailty is not solely due to uremia, and early dialysis initiation has not been shown to improve survival or functional status in frail patients.\n**B. Frail patients start dialysis later.** Observational data show frail patients are actually started on dialysis earlier on average, at a higher estimated glomerular filtration rate.\n**C. Worse prognosis on dialysis.** Frailty is common among incident dialysis patients and predicts higher hospitalization and mortality, informing shared decision-making.\n**D. Frailty appears only below clearance of 30 mL/min.** Clinical manifestations of frailty also occur in earlier stages of CKD without a specific clearance cutoff.\n\nReference · Hazzard 8e, pp. 627–628.",
     "ref": "Hazzard 7e · p. 703",
     "images": [],
     "topic": 3,
@@ -185411,7 +185411,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frail patients start dialysis later.** Observational data show frail patients are actually started on dialysis earlier on average, at a higher estimated GFR."
+          "body": ". Frail patients start dialysis later.** Observational data show frail patients are actually started on dialysis earlier on average, at a higher estimated glomerular filtration rate."
         }
       ],
       [
@@ -187409,7 +187409,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "In older adults with progressive amnestic dementia and vascular risk factors, structural brain imaging and cerebrospinal fluid (CSF) biomarkers address distinct diagnostic questions. **Chronic ischemic changes on brain MRI are plausible given his coronary disease, hypertension, and diabetes**, and CSF Alzheimer biomarkers evaluate amyloid and tau pathology—though in Alzheimer disease CSF phosphorylated tau rises while soluble CSF Aβ42 typically falls.\n\n**A. GDS score of 11.** The Geriatric Depression Scale assesses mood symptoms and cannot be predicted from cognitive decline and apathy alone.\n**B. Increased CSF amyloid beta and tau.** In Alzheimer disease, CSF total tau and phosphorylated tau increase, whereas CSF Aβ42 typically decreases as amyloid deposits in brain parenchyma.\n**C. Chronic ischemic changes on brain MRI.** Hypertension, diabetes, and ischemic heart disease make coexisting small-vessel ischemic injury likely on MRI, which is recommended to evaluate structural and vascular contributors.\n**D. Gamma-wave slowing on EMG.** Electromyography evaluates neuromuscular electrical activity, whereas cerebral rhythms are recorded by EEG.\n\nReference · Hazzard 8e, pp. 906, 909–910, Table 59-6. Alzheimer's Association DETeCD-ADRD clinical practice guideline, Recommendation 17.\n\nKey note: In Alzheimer disease, CSF phosphorylated tau increases while soluble CSF Aβ42 typically decreases rather than increases (Hazzard 8e, p. 909, Table 59-6).",
+    "explanation": "In older adults with progressive amnestic dementia and vascular risk factors, structural brain imaging and cerebrospinal fluid (CSF) biomarkers address distinct diagnostic questions. **Chronic ischemic changes on brain MRI are plausible given his coronary disease, hypertension, and diabetes**, and CSF Alzheimer biomarkers evaluate amyloid and tau pathology—though in Alzheimer disease CSF phosphorylated tau rises while soluble CSF Aβ42 typically falls.\n\n**A. GDS score of 11.** The Geriatric Depression Scale assesses mood symptoms and cannot be predicted from cognitive decline and apathy alone.\n**B. Increased CSF amyloid beta and tau.** In Alzheimer disease, CSF total tau and phosphorylated tau increase, whereas CSF Aβ42 typically decreases as amyloid deposits in brain parenchyma.\n**C. Chronic ischemic changes on brain MRI.** Hypertension, diabetes, and ischemic heart disease make coexisting small-vessel ischemic injury likely on MRI, which is recommended to evaluate structural and vascular contributors.\n**D. Gamma-wave slowing on EMG.** Electromyography evaluates neuromuscular electrical activity, whereas cerebral rhythms are recorded by EEG.\n\nReference · Hazzard 8e, pp. 906, 909–910, Table 59-6. Alzheimer's Association DETeCD-ADRD clinical practice guideline, Recommendation 17.\n\nKey note: Phosphorylated tau typically increases in cerebrospinal fluid in Alzheimer disease, while soluble amyloid beta 42 usually decreases. The two do not characteristically rise together.",
     "ref": "Hazzard 7e · p. 1003-1004",
     "images": [],
     "topic": 6,
@@ -187483,7 +187483,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 906, 909–910, Table 59-6. Alzheimer's Association DETeCD-ADRD clinical practice guideline, Recommendation 17.\n\nKey note: In Alzheimer disease, CSF phosphorylated tau increases while soluble CSF Aβ42 typically decreases rather than increases (Hazzard 8e, p. 909, Table 59-6)."
+        "text": "\nReference · Hazzard 8e, pp. 906, 909–910, Table 59-6. Alzheimer's Association DETeCD-ADRD clinical practice guideline, Recommendation 17.\n\nKey note: Phosphorylated tau typically increases in cerebrospinal fluid in Alzheimer disease, while soluble amyloid beta 42 usually decreases. The two do not characteristically rise together."
       }
     ]
   },
@@ -187692,7 +187692,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Cholinesterase inhibitors increase vagal tone and can slow sinus or atrioventricular conduction. Recurrent syncope and documented bradycardia make that class effect clinically important.\n\n**Donepezil, rivastigmine and galantamine** are all poor choices to start without evaluating the patient's rhythm and weighing the risk of another faint.\n\n**A. Donepezil.** Sinus slowing or heart block can cause a recurrent syncopal episode.\n**B. Rivastigmine.** The same cholinergic mechanism applies. A patch changes delivery without removing the cardiac risk.\n**C. Galantamine.** This is also a cholinesterase inhibitor, so the baseline bradycardia warrants the same caution.\n**D. Memantine.** This NMDA receptor antagonist lacks the same cholinergic mechanism and may be an alternative at the appropriate stage.\n\nReference · Hazzard 8e, pp. 911–913, Table 59-7.",
+    "explanation": "Cholinesterase inhibitors increase vagal tone and can slow sinus or atrioventricular conduction. Recurrent syncope and documented bradycardia make that class effect clinically important.\n\n**Donepezil, rivastigmine and galantamine** are all poor choices to start without evaluating the patient's rhythm and weighing the risk of another faint.\n\n**A. Donepezil.** Sinus slowing or heart block can cause a recurrent syncopal episode.\n**B. Rivastigmine.** The same cholinergic mechanism applies. A patch changes delivery without removing the cardiac risk.\n**C. Galantamine.** This is also a cholinesterase inhibitor, so the baseline bradycardia warrants the same caution.\n**D. Memantine.** This N-methyl-D-aspartate receptor antagonist has a different mechanism. It may be an alternative in moderate-to-severe Alzheimer disease when bradycardia limits cholinesterase inhibitors.\n\nReference · Hazzard 8e, pp. 911–913, Table 59-7.",
     "ref": "Hazzard 7e · p. 1008 · Table 66-6",
     "images": [],
     "topic": 6,
@@ -187735,7 +187735,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memantine.** This NMDA receptor antagonist lacks the same cholinergic mechanism and may be an alternative at the appropriate stage."
+          "body": ". Memantine.** This N-methyl-D-aspartate receptor antagonist has a different mechanism. It may be an alternative in moderate-to-severe Alzheimer disease when bradycardia limits cholinesterase inhibitors."
         }
       ]
     ],
@@ -192313,7 +192313,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Disinhibition, compulsive sweet seeking and loss of insight suggest behavioral-variant frontotemporal dementia. **Impaired abstraction on MoCA** can expose executive dysfunction despite an MMSE of 28.\n\n**A. Impaired abstraction.** Difficulty identifying conceptual similarities tests frontal executive function.\n**B. Visuospatial impairment.** Spatial skills are often relatively preserved early in behavioral-variant FTD.\n**C. Depressive GDS score.** Social disinhibition and altered food preferences point to a behavioral syndrome. The vignette gives little evidence of sustained low mood.\n**D. Reduced verbal memory.** Prominent early episodic amnesia would favor an amnestic Alzheimer presentation.\n\nReference · Hazzard 8e, pp. 908 and 986–987.",
+    "explanation": "Disinhibition, compulsive sweet seeking and loss of insight suggest behavioral-variant frontotemporal dementia. **Impaired abstraction on the Montreal Cognitive Assessment** can expose executive dysfunction despite a Mini-Mental State Examination score of 28.\n\n**A. Impaired abstraction.** Difficulty identifying conceptual similarities tests frontal executive function.\n**B. Visuospatial impairment.** Spatial skills are often relatively preserved early in behavioral-variant frontotemporal dementia.\n**C. Depressive Geriatric Depression Scale score.** Social disinhibition and altered food preferences point to a behavioral syndrome. There is little evidence of sustained low mood.\n**D. Reduced verbal memory.** Prominent early episodic amnesia would favor an amnestic Alzheimer presentation.\n\nReference · Hazzard 8e, pp. 908 and 986–987.",
     "ref": "Hazzard 7e · p. 1038-1039",
     "images": [],
     "topic": 6,
@@ -192342,14 +192342,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Visuospatial impairment.** Spatial skills are often relatively preserved early in behavioral-variant FTD."
+          "body": ". Visuospatial impairment.** Spatial skills are often relatively preserved early in behavioral-variant frontotemporal dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depressive GDS score.** Social disinhibition and altered food preferences point to a behavioral syndrome. The vignette gives little evidence of sustained low mood."
+          "body": ". Depressive Geriatric Depression Scale score.** Social disinhibition and altered food preferences point to a behavioral syndrome. There is little evidence of sustained low mood."
         }
       ],
       [
@@ -192362,7 +192362,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Disinhibition, compulsive sweet seeking and loss of insight suggest behavioral-variant frontotemporal dementia. **Impaired abstraction on MoCA** can expose executive dysfunction despite an MMSE of 28.\n"
+        "text": "Disinhibition, compulsive sweet seeking and loss of insight suggest behavioral-variant frontotemporal dementia. **Impaired abstraction on the Montreal Cognitive Assessment** can expose executive dysfunction despite a Mini-Mental State Examination score of 28.\n"
       },
       {
         "options": [
@@ -192492,7 +192492,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Prominent **bradykinesia** is the motor feature here most closely associated with subsequent Parkinson disease dementia. Older age and gait or postural impairment also increase risk.\n\n**A. Unilateral motor signs.** Asymmetry is a common early diagnostic clue to Parkinson disease.\n**B. Young age at diagnosis.** Increasing age, rather than youth at diagnosis, raises near-term dementia risk.\n**C. Tremor severity.** Prominent tremor alone is a weaker cognitive predictor than an akinetic or gait-dominant phenotype.\n**D. Bradykinesia.** Greater akinetic motor impairment is associated with a higher likelihood of cognitive decline.\n\nReference · Hazzard 8e, p. 985.",
+    "explanation": "Parkinson disease can affect cognition as well as movement. **Bradykinesia is a possible predictor of later dementia.** Older age at motor onset and a nontremor-predominant presentation are other possible predictors.\n\n**A. Unilateral motor signs.** Asymmetry is a common early diagnostic clue to Parkinson disease.\n**B. Young age at diagnosis.** Older age at motor onset is associated with greater risk. Young age at diagnosis is not the risk feature described here.\n**C. Tremor severity.** Prominent tremor alone is a weaker cognitive predictor than an akinetic or gait-dominant phenotype.\n**D. Bradykinesia.** Greater akinetic motor impairment is associated with a higher likelihood of cognitive decline.\n\nReference · Hazzard 8e, p. 985.",
     "ref": "Hazzard 7e · p. 1034-1035",
     "images": [],
     "topic": 40,
@@ -192521,7 +192521,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Young age at diagnosis.** Increasing age, rather than youth at diagnosis, raises near-term dementia risk."
+          "body": ". Young age at diagnosis.** Older age at motor onset is associated with greater risk. Young age at diagnosis is not the risk feature described here."
         }
       ],
       [
@@ -192541,7 +192541,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Prominent **bradykinesia** is the motor feature here most closely associated with subsequent Parkinson disease dementia. Older age and gait or postural impairment also increase risk.\n"
+        "text": "Parkinson disease can affect cognition as well as movement. **Bradykinesia is a possible predictor of later dementia.** Older age at motor onset and a nontremor-predominant presentation are other possible predictors.\n"
       },
       {
         "options": [
@@ -208396,7 +208396,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Alzheimer genetics distinguishes rare mutations causing familial younger-onset disease from alleles modifying susceptibility to later-onset disease. APOE ε4 raises risk but is neither required nor sufficient for an individual to develop dementia.\n\n**APOE is the established late-onset susceptibility gene among these choices.** The association is especially consistent for ε4, whereas APP and the presenilins belong to the familial younger-onset group.\n\n**A. CARD11 in most younger-onset cases.** CARD11 does not explain most younger-onset Alzheimer cases. Recognized familial causes include APP, PSEN1 and PSEN2.\n**B. APOE on chromosome 21.** APOE is on chromosome 19. APP is on chromosome 21, relevant to increased APP dosage in Down syndrome.\n**C. Presenilins in later-onset disease.** Pathogenic PSEN1 and PSEN2 mutations classically cause autosomal dominant younger-onset disease.\n**D. APOE and late-onset susceptibility.** ε4 increases risk and ε2 is relatively protective. Other risk-associated loci exist, so this comparison should not be read as excluding every additional genetic influence.\n\nReference · Hazzard 8e, pp. 895, 897–898.",
+    "explanation": "Alzheimer genetics distinguishes rare mutations causing familial younger-onset disease from alleles modifying susceptibility to later-onset disease. The apolipoprotein E (APOE) ε4 allele raises risk but is neither required nor sufficient for an individual to develop dementia.\n\n**APOE is an established susceptibility gene for late-onset Alzheimer disease.** The association is especially consistent for ε4, whereas amyloid precursor protein (APP) and the presenilins belong to the familial younger-onset group.\n\n**A. CARD11 in most younger-onset cases.** CARD11 does not explain most younger-onset Alzheimer cases. Recognized familial causes include APP, PSEN1 and PSEN2.\n**B. APOE on chromosome 21.** APOE is on chromosome 19. APP is on chromosome 21, relevant to increased APP dosage in Down syndrome.\n**C. Presenilins in later-onset disease.** Pathogenic PSEN1 and PSEN2 mutations classically cause autosomal dominant younger-onset disease.\n**D. APOE and late-onset susceptibility.** ε4 increases risk and ε2 is relatively protective. Other risk-associated loci exist, so this comparison should not be read as excluding every additional genetic influence.\n\nReference · Hazzard 8e, pp. 895, 897–898.",
     "ref": "Hazzard 8e · p. 897-898",
     "images": [],
     "topic": 6,
@@ -208441,7 +208441,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Alzheimer genetics distinguishes rare mutations causing familial younger-onset disease from alleles modifying susceptibility to later-onset disease. APOE ε4 raises risk but is neither required nor sufficient for an individual to develop dementia.\n\n**APOE is the established late-onset susceptibility gene among these choices.** The association is especially consistent for ε4, whereas APP and the presenilins belong to the familial younger-onset group.\n"
+        "text": "Alzheimer genetics distinguishes rare mutations causing familial younger-onset disease from alleles modifying susceptibility to later-onset disease. The apolipoprotein E (APOE) ε4 allele raises risk but is neither required nor sufficient for an individual to develop dementia.\n\n**APOE is an established susceptibility gene for late-onset Alzheimer disease.** The association is especially consistent for ε4, whereas amyloid precursor protein (APP) and the presenilins belong to the familial younger-onset group.\n"
       },
       {
         "options": [
@@ -211897,7 +211897,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Alzheimer symptoms before age 65 in more than one generation raise the possibility of autosomal dominant disease. That pattern increases suspicion without guaranteeing that a causal mutation will be found.\n\n**If a familial causal variant is identified, PSEN1 is the most likely of these genes.** It accounts for about 78% of the recognized familial mutations in the three main gene groups.\n\n**A. PSEN1.** Presenilin-1 is the commonest of the recognized familial Alzheimer mutation groups.\n**B. A cause is found in most early-onset cases.** Early onset is a clinical age category. Only a subset of cases has an identifiable pathogenic familial mutation.\n**C. One APOE ε4 copy gives over 50% risk.** One copy raises relative risk. In the Framingham cohort, about 27% of heterozygotes developed Alzheimer disease (AD) by age 85.\n**D. MAPT predicts rapid AD progression.** Pathogenic MAPT variants are associated with inherited frontotemporal degeneration. They are not the proposed prognostic marker for this family.\n\nReference · Hazzard 8e, pp. 895, 897–898, 990.",
+    "explanation": "Alzheimer symptoms before age 65 in more than one generation raise the possibility of autosomal dominant disease. That pattern increases suspicion without guaranteeing that a causal mutation will be found.\n\n**If a familial causal variant is identified, presenilin-1 (PSEN1) is the most likely cause.** It accounts for about 78% of the recognized familial mutations in the three main gene groups.\n\n**A. PSEN1.** Presenilin-1 is the commonest of the recognized familial Alzheimer mutation groups.\n**B. A cause is found in most early-onset cases.** Early onset is a clinical age category. Only a subset of cases has an identifiable pathogenic familial mutation.\n**C. One apolipoprotein E (APOE) ε4 copy gives over 50% risk.** One copy raises relative risk. In the Framingham cohort, about 27% of heterozygotes developed Alzheimer disease (AD) by age 85.\n**D. MAPT predicts rapid AD progression.** Pathogenic MAPT variants are associated with inherited frontotemporal degeneration. They are not the proposed prognostic marker for this family.\n\nReference · Hazzard 8e, pp. 895, 897–898, 990.",
     "ref": "Hazzard 8e · p. 896",
     "images": [],
     "topic": 6,
@@ -211931,7 +211931,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". One APOE ε4 copy gives over 50% risk.** One copy raises relative risk. In the Framingham cohort, about 27% of heterozygotes developed Alzheimer disease (AD) by age 85."
+          "body": ". One apolipoprotein E (APOE) ε4 copy gives over 50% risk.** One copy raises relative risk. In the Framingham cohort, about 27% of heterozygotes developed Alzheimer disease (AD) by age 85."
         }
       ],
       [
@@ -211944,7 +211944,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Alzheimer symptoms before age 65 in more than one generation raise the possibility of autosomal dominant disease. That pattern increases suspicion without guaranteeing that a causal mutation will be found.\n\n**If a familial causal variant is identified, PSEN1 is the most likely of these genes.** It accounts for about 78% of the recognized familial mutations in the three main gene groups.\n"
+        "text": "Alzheimer symptoms before age 65 in more than one generation raise the possibility of autosomal dominant disease. That pattern increases suspicion without guaranteeing that a causal mutation will be found.\n\n**If a familial causal variant is identified, presenilin-1 (PSEN1) is the most likely cause.** It accounts for about 78% of the recognized familial mutations in the three main gene groups.\n"
       },
       {
         "options": [
@@ -212259,7 +212259,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Early loss of empathy means diminished concern for other people's feelings and needs. When it accompanies disinhibition, apathy or repetitive behavior, it points to a frontotemporal behavioral syndrome.\n\n**Behavioral-variant frontotemporal dementia** is the characteristic diagnosis for this early change in social behavior.\n\n**A. Alzheimer dementia.** The usual early complaint is progressive loss of recent-event memory. Behavioral symptoms can emerge later.\n**B. Vascular dementia.** The domains affected depend on stroke location, the course is acute onset with stabilization or stepwise deterioration, and focal signs may be present. Loss of empathy is not a listed feature.\n**C. Lewy body dementia.** Fluctuating attention, formed visual hallucinations and spontaneous parkinsonism are stronger clues.\n**D. Frontotemporal dementia.** Loss of empathy can appear early, alongside apathy, disinhibition or compulsive behavior despite relative preservation of memory.\n\nReference · Hazzard 8e, p. 908, Table 59-5.",
+    "explanation": "Early loss of empathy means diminished concern for other people's feelings and needs. When it accompanies disinhibition, apathy or repetitive behavior, it points to a frontotemporal behavioral syndrome.\n\n**Behavioral-variant frontotemporal dementia** is the characteristic diagnosis for this early change in social behavior.\n\n**A. Alzheimer dementia.** The usual early complaint is progressive loss of recent-event memory. Behavioral symptoms can emerge later.\n**B. Vascular dementia.** A stroke may cause abrupt decline followed by stabilization, or multiple infarcts may cause stepwise worsening. The affected functions depend on their location; early loss of empathy is more characteristic of a frontotemporal syndrome.\n**C. Lewy body dementia.** Fluctuating attention, formed visual hallucinations and spontaneous parkinsonism are stronger clues.\n**D. Frontotemporal dementia.** Loss of empathy can appear early, alongside apathy, disinhibition or compulsive behavior despite relative preservation of memory.\n\nReference · Hazzard 8e, p. 908, Table 59-5.",
     "ref": "Hazzard 8e · p. 908 · Table 59-5",
     "images": [],
     "topic": 6,
@@ -212284,7 +212284,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vascular dementia.** The domains affected depend on stroke location, the course is acute onset with stabilization or stepwise deterioration, and focal signs may be present. Loss of empathy is not a listed feature."
+          "body": ". Vascular dementia.** A stroke may cause abrupt decline followed by stabilization, or multiple infarcts may cause stepwise worsening. The affected functions depend on their location; early loss of empathy is more characteristic of a frontotemporal syndrome."
         }
       ],
       [
@@ -237318,7 +237318,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "The assessment method determines which information must actually be collected.\n\n**A Frailty Index (FI) can be calculated from deficits documented in a comprehensive geriatric assessment.**\n\n**A. Fried phenotype by telephone** — The original phenotype includes measured handgrip and a timed walk. A telephone interview alone cannot supply those measurements.\n**B. Frailty Index after geriatric assessment** — Count eligible deficits present and divide by the number considered. A sufficiently detailed assessment provides the required clinical and functional information.\n**C. Use the Clinical Frailty Scale with chart information** — The Clinical Frailty Scale (CFS) is based on the clinician’s overall impression; it is shorter versions of the FI that can be generated quickly from medical records.\n**D. FRAIL requires an office examination** — FRAIL asks about fatigue, climbing stairs, walking, illnesses and weight loss. Its items can be elicited by interview.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3 and Frailty as a Deficit Accumulation.",
+    "explanation": "The assessment method determines which information must actually be collected.\n\n**A Frailty Index (FI) can be calculated from deficits documented in a comprehensive geriatric assessment.**\n\n**A. Fried phenotype by telephone** — The original phenotype includes measured handgrip and a timed walk. A telephone interview alone cannot supply those measurements.\n**B. Frailty Index after geriatric assessment** — Count eligible deficits present and divide by the number considered. A sufficiently detailed assessment provides the required clinical and functional information.\n**C. Use the Clinical Frailty Scale with chart information** — The Clinical Frailty Scale relies on a clinician’s overall judgment. Short versions of the Frailty Index can instead be calculated directly from sufficiently detailed medical records.\n**D. FRAIL requires an office examination** — FRAIL asks about fatigue, climbing stairs, walking, illnesses and weight loss. Its items can be elicited by interview.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3 and Frailty as a Deficit Accumulation.",
     "ref": "Hazzard 8e · p. 622 · Table 42-3",
     "images": [],
     "topic": 3,
@@ -237352,7 +237352,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use the Clinical Frailty Scale with chart information** — The Clinical Frailty Scale (CFS) is based on the clinician’s overall impression; it is shorter versions of the FI that can be generated quickly from medical records."
+          "body": ". Use the Clinical Frailty Scale with chart information** — The Clinical Frailty Scale relies on a clinician’s overall judgment. Short versions of the Frailty Index can instead be calculated directly from sufficiently detailed medical records."
         }
       ],
       [
@@ -239542,7 +239542,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Anticoagulation is the important risk of a mechanical prosthesis (valve degeneration is that of a biological one), and patients with mechanical valves require lifelong anticoagulation. Direct-acting oral anticoagulants are not approved after mechanical valve replacement, so chronic anticoagulation requires warfarin.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Low-dose aspirin is also recommended for all patients with valve replacement if there is no contraindication.\n\n**A. Aspirin.** Low-dose aspirin is added to warfarin after valve replacement, but a mechanical valve requires lifelong anticoagulation, which aspirin alone does not provide.\n**B. Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires.\n**C. Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement.\n**D. Warfarin.** Correct: lifelong warfarin with an INR of 2.5 to 3.5 for a mechanical mitral valve.\n\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15.",
+    "explanation": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n\n**A. Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation.\n**B. Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires.\n**C. Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement.\n**D. Warfarin.** Correct: lifelong warfarin with an INR of 2.5 to 3.5 for a mechanical mitral valve.\n\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025).",
     "ref": "Hazzard 8e · p. 1161 · Table 75-15",
     "images": [],
     "topic": 17,
@@ -239563,7 +239563,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin.** Low-dose aspirin is added to warfarin after valve replacement, but a mechanical valve requires lifelong anticoagulation, which aspirin alone does not provide."
+          "body": ". Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation."
         }
       ],
       [
@@ -239590,7 +239590,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Anticoagulation is the important risk of a mechanical prosthesis (valve degeneration is that of a biological one), and patients with mechanical valves require lifelong anticoagulation. Direct-acting oral anticoagulants are not approved after mechanical valve replacement, so chronic anticoagulation requires warfarin.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Low-dose aspirin is also recommended for all patients with valve replacement if there is no contraindication.\n"
+        "text": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n"
       },
       {
         "options": [
@@ -239613,7 +239613,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15."
+        "text": "\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025)."
       }
     ]
   },
