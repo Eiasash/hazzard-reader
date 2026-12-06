@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v438",
+      "date": "2026-12-06",
+      "changes": [
+        "Book text: the remaining 76 chapters were checked sentence by sentence against the marked book; 4 small fixes (chapters 3, 28 and 103: the end of a sentence that the book carries over a full-page table or figure now sits on the page where the book prints it; chapter 96: \"microfibrils\" as the book prints it)"
+      ]
+    },
+    {
       "version": "v437",
       "date": "2026-12-06",
       "changes": [

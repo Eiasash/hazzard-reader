@@ -266,7 +266,7 @@ The levator scapulae muscle extends from the upper medial border of the scapula 
 
 ### Upper and Lower Back Pain
 
-These syndromes may be caused by MPS in the thoracolumbar paraspinal musculature. Numerous muscles constitute the paraspinal group, including superficial and deep muscles. The superficial group is collectively referred to as the erector spinae and is the largest muscular mass of the back. It originates from the sacrum, the iliac crest, and the spinous processes of most of the lumbar and the last two thoracic vertebrae, and inserts into the ribs, the transverse processes of the cervical vertebrae, thoracic vertebrae, and mastoid process.
+These syndromes may be caused by MPS in the thoracolumbar paraspinal musculature. Numerous muscles constitute the paraspinal group, including superficial and deep muscles. The superficial group is collectively referred to as the erector spinae and is the largest muscular mass of the back. It originates from the sacrum, the iliac crest, and the spinous processes of most of the lumbar and the last two thoracic vertebrae, and inserts into the ribs, the transverse
 
 <a id="p1660"></a>**[p. 1660]**
 
@@ -276,7 +276,7 @@ These syndromes may be caused by MPS in the thoracolumbar paraspinal musculature
 
 <a id="p1661"></a>**[p. 1661]**
 
-The deep group comprises the semispinalis, multifidus, and rotatores. The primary function of the paraspinal musculature is spinal extension. Patients with parathoracic MPS may experience pain that radiates to the region of the scapula or more medially, and sometimes to the anterior lower chest; patients with paralumbar MPS may experience pain that radiates to the buttocks or lower abdomen. Precipitation of MPS may be caused by sudden muscular overload (eg, when lifting objects using poor body mechanics) or associated with a vertebral compression fracture. Multiple vertebral compression fractures may also accumulate to cause hyperkyphosis and associated muscular strain. Physical examination typically reveals diminished spinal range of motion.
+processes of the cervical vertebrae, thoracic vertebrae, and mastoid process. The deep group comprises the semispinalis, multifidus, and rotatores. The primary function of the paraspinal musculature is spinal extension. Patients with parathoracic MPS may experience pain that radiates to the region of the scapula or more medially, and sometimes to the anterior lower chest; patients with paralumbar MPS may experience pain that radiates to the buttocks or lower abdomen. Precipitation of MPS may be caused by sudden muscular overload (eg, when lifting objects using poor body mechanics) or associated with a vertebral compression fracture. Multiple vertebral compression fractures may also accumulate to cause hyperkyphosis and associated muscular strain. Physical examination typically reveals diminished spinal range of motion.
 
 Upper and lower back pain in older adults often relates to the presence of axial spondylosis. This spondylosis causes aberrant neuronal input by injuring spinal nerves, disrupting generation of neurotrophic factors, and resulting in muscle shortening and pain. This condition, formally described by Chan Gunn et al., is referred to as neuropathic MPS. Axial spondylosis is ubiquitous in older adults; thus, it is not surprising that MPS commonly occurs in older adults with axial arthritis, even in the absence of frank radiculopathy (eg, MPS of the sternocleidomastoid and trapezius in patients with cervical spondylosis).
 
