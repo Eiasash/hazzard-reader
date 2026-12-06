@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v423",
+      "date": "2026-12-06",
+      "changes": [
+        "166 past questions of 2023 to 2026 are now filed in the question bank under the chapter their official citation belongs to (the reader already showed them there; the bank file, the sitting lists and the statistics now agree). Answer keys, question ids and your answer history are untouched",
+        "12 exam-asked points that these questions turned up were added to the Quick revision lists of chapters 22, 46, 58, 60, 76, 78, 96, 99 and 105, each checked against the book by a second reader"
+      ]
+    },
+    {
       "version": "v422",
       "date": "2026-12-06",
       "changes": [
