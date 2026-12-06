@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v452'; // Missed questions empty state matches what the list holds.
+const CACHE_VERSION = 'v453'; // A file that fails to load at start shows a Retry panel instead of an empty page.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
