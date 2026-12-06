@@ -196,7 +196,11 @@ window.HazzardCram = (() => {
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
     const launch=document.createElement('a');launch.className='chapter-revision-link';launch.dataset.readerMetadata='revision-link';
     launch.href='?chapter='+encodeURIComponent(study)+'&focus=revision';launch.textContent='Quick revision';
-    if (title) title.after(launch,panel); else copy.prepend(launch,panel);
+    // Quick revision | Full summary as one two-part switch, the same on both views (Eias, 06.12).
+    const sw=document.createElement('p');sw.className='revision-switch';sw.dataset.readerMetadata='revision-switch';
+    const here=document.createElement('span');here.setAttribute('aria-current','page');here.textContent='Full summary';
+    sw.append(launch,here);
+    if (title) title.after(sw,panel); else copy.prepend(sw,panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
   }
