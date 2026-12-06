@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v435'; // Practice questions rechecked against the book; memory-aid corrections.
+const CACHE_VERSION = 'v436'; // Israeli-law practice questions rechecked against the law texts.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';

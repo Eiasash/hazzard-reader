@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v436",
+      "date": "2026-12-06",
+      "changes": [
+        "Law and Ministry of Health practice questions: 222 older questions rechecked against the laws, circulars and procedures themselves; every answer the source supports stays, 136 explanations corrected (conditions, deadlines and qualifiers as the source states them, section numbers in the reference line)"
+      ]
+    },
+    {
       "version": "v435",
       "date": "2026-12-06",
       "changes": [
