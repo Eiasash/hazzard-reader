@@ -129,7 +129,7 @@ window.HazzardStudyHome = (() => {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
       const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
-      element('homeTrackCoverage').textContent='Subspecialty: '+coverage.subspecialty.answered+' / '+coverage.subspecialty.total+' · Basic exam, questions 101–150 · '+coverage.basic.answered+' / '+coverage.basic.total;
+      trackRows(coverage);
       // Shown only when Eias has entered an exam date.
       if(left!==null&&left!==undefined){
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
@@ -143,6 +143,12 @@ window.HazzardStudyHome = (() => {
     watchDay(today, chapters, keys);
   }
 
+  // The two tracks under the official-questions meter, one row each (label left, count right).
+  function trackRows(coverage){
+    const host=element('homeTrackCoverage');if(!host)return;
+    const row=(label,part)=>{const r=document.createElement('div');r.className='home-track';const l=document.createElement('span');l.textContent=label;const c=document.createElement('span');c.className='home-track-count';c.textContent=part.answered+' / '+part.total;r.append(l,c);return r;};
+    host.replaceChildren(row('Subspecialty',coverage.subspecialty),row('Basic exam, questions 101–150',coverage.basic));
+  }
   // Two headline figures under Exam coverage, from the Statistics page's own numbers (10 answers for a percentage, 20 for a weak spot).
   // Two tiles in the Statistics look: first-try ring and weakest topic with its coloured pill (Eias, 06.12).
   async function headline(ticket){
