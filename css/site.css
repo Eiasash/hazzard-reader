@@ -245,3 +245,19 @@ html body #library #chapterRows .chapter-actions .reading-toggle::before{border:
 html body #library #chapterRows .chapter-actions .reading-toggle[aria-pressed="true"]::before{border-color:var(--accent);background:var(--accent-soft)}
 html body #library #chapterRows .library-exams .exam-count-toggle{font-size:var(--type-label)}
 html body #chapterRows .library-row>.library-status{font-size:max(12px,var(--type-label))}
+
+/* v451 final pass (06.12). */
+/* Quick revision: memory-aid source and Tested lines at the citation size of the Full summary (65% of body), not 65% of the smaller card text. */
+#copy section.memory-aid p.memory-aid-source{font-size:calc(var(--type-body) * .65)}
+/* Quick revision switch: the Full summary half is one full-height tap target, like the other half. */
+html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]{display:flex!important;align-self:stretch;min-block-size:36px!important;min-height:36px!important;block-size:auto!important;height:auto!important}
+/* Home small print never under 12 px. */
+#desk .home-stat-note,#desk .home-stat .stats-pill{font-size:max(12px,var(--type-small))}
+/* Search boxes: no browser blue clear button beside the app's own close button; the chapter search keeps a clear button in the app colour. */
+#findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+#chapterSearch::-webkit-search-cancel-button{filter:grayscale(1) brightness(.6)}
+/* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
+#readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
+/* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */
+.sim-actions>button[data-sim="submit"]{margin-inline-start:auto;border-color:var(--mcq-wrong,#9b352e);color:var(--mcq-wrong,#9b352e);background:transparent}
+.sim-actions:has(>button[data-sim="submit"]){display:flex;flex-wrap:wrap;gap:6px}
