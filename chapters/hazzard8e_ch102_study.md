@@ -110,7 +110,7 @@ Study summary of Chapter 102 — Back Pain and Spinal Stenosis; the book and the
 
 - History clues: **insidious onset with a progressive, nonpositional course** suggests tumor, infection, nonspinal visceral pain, degenerative disc disease or **osteoarthritis**; abrupt onset suggests disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain (<a href="?chapter=102#p1634">p1634</a>). *Asked September 2024.*
 
-- American College of Radiology imaging red flags (Table 102-7) include age **older than 70 years**, recent significant trauma (milder trauma if older than 50 years), history of cancer, osteoporosis or prolonged glucocorticoid use, and intravenous drug use (<a href="?chapter=102#p1636">p1636</a>). *Asked September 2024.*
+- American College of Radiology imaging red flags (Table 102-7) include age **older than 70 years**, recent significant trauma (milder trauma if older than 50 years), history of cancer, osteoporosis or prolonged glucocorticoid use, and intravenous drug use (<a href="?chapter=102#p1636">p1636</a>). *Asked September 2024, May 2024 Basic.*
 
 - Further Table 102-7 red flags: unexplained weight loss or fever, immunosuppression (such as diabetes mellitus), progressive or disabling focal neurologic deficits, and symptom duration **longer than 6 weeks** (<a href="?chapter=102#p1636">p1636</a>). *Asked September 2024.*
 

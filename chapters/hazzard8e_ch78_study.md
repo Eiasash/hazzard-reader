@@ -97,7 +97,7 @@ Study summary of Chapter 78 - Peripheral Vascular Disease; the book and the full
 - **Short focal stenoses** respond very well to angioplasty and stenting; long-segment stenoses and occlusions are harder to treat, with reduced patency approaching 50% at 6 months, depending on the modality (p1212). *Asked December 2021.*
 
 **Carotid disease & aneurysm**
-- Carotid plaque can embolize and cause stroke; maximize antiplatelet, lipid and risk-factor management, including smoking cessation (p1212–1213).
+- Carotid plaque can embolize and cause stroke; maximize antiplatelet, lipid and risk-factor management, including smoking cessation (p1212–1213). *Asked June 2023.*
 - Newer data add tight blood pressure control (**SBP below 120 mm Hg**) and optimized diabetes management to the medical treatment of carotid stenosis for stroke prevention (p1213). *Asked June 2023.*
 - A stenosis counts as symptomatic when focal neurologic symptoms (unilateral weakness, aphasia, amaurosis fugax, TIA or stroke) occur with obstruction of **50% or greater** in the corresponding carotid artery (p1212). *Asked June 2023.*
 - Low-grade carotid stenosis (**under 50%**) is generally managed medically in both symptomatic and asymptomatic patients (p1213). *Asked June 2023.*

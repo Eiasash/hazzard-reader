@@ -223,6 +223,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 - Current practice (not the book): renal impairment is not a labeled contraindication for gabapentin or pregabalin; both need renal dose reduction, including at CrCl **<15 mL/min**, with supplemental doses after hemodialysis (US labels).
 
 - Carbamazepine is dosed at **200 to 400 mg** twice daily (maximum **1,200 mg** per day); because it risks hyponatremia, monitor serum sodium and drug levels (<a href="?chapter=68#book-table-68-8">Table 68-8</a>, <a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
+- Because **carbamazepine** and oxcarbazepine affect the **bone marrow**, check a **complete blood count with differential** (with sodium, drug levels and liver and renal tests) when starting them (<a href="?chapter=68#p1065">p1065</a>). *Asked June 2025 Basic.*
 
 - Current practice (not the book): **HLA-B&#42;15:02** is linked to SJS/TEN with carbamazepine or oxcarbazepine and is more frequent in several East, Southeast and South Asian populations; **HLA-A&#42;31:01** is linked to wider carbamazepine reactions across several ancestries (CPIC). Carbamazepine may lower warfarin exposure.
 

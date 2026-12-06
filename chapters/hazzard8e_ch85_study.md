@@ -14,6 +14,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 
 **Acid suppression & H. pylori**
 - PPIs heal erosive esophagitis more effectively than histamine-2 (H2) blockers.
+- **Prokinetic drugs**, including **metoclopramide**, domperidone, clebopride and levosulpiride, are only moderately effective in GERD, alone or with antisecretory drugs (<a href="?chapter=85#p1319">p1319</a>). *Asked May 2024 Basic.*
 - Reassess the indication for ongoing acid suppression; the chapter explicitly includes deprescribing when warranted (p1315). The book reports associations between PPI use and hip, wrist or spine fractures, and a meta-analysis reporting about **twice the risk of C. difficile infection** (pp1322–1323).
 - With clopidogrel, **omeprazole and esomeprazole** are discouraged because they compete at CYP2C19; pantoprazole, rabeprazole and lansoprazole are not contraindicated, but their safety evidence is lacking and caution is warranted (p1324).
 - H. pylori tests can be falsely negative during antisecretory or antibiotic treatment and with gastric atrophy; biopsy location matters (p1327–1328).
@@ -28,6 +29,7 @@ Study summary of Chapter 85; the book and the full chapter are the reference.
 - A Glasgow-Blatchford score of **0** identifies low-risk patients who might be suitable for outpatient management; any score above 0 is considered high risk and needs clinical evaluation and surveillance (p1334).
 - The book's transfusion threshold is hemoglobin at most **8 g/dL**; it also advises transfusion above that level with volume depletion or severe comorbidity (p1333).
 - Pre-endoscopy intravenous (IV) omeprazole or pantoprazole (**80 mg bolus**, followed by **8 mg per hour** infusion) may reduce the need for endoscopic hemostasis, but does not improve final clinical outcomes (p1333).
+- For an acutely **bleeding peptic ulcer**, the best management combines **endoscopic therapy** (bipolar electrocoagulation, heater probe, clips and/or injection) with **IV PPI** as a bolus then continuous infusion; this reduces rebleeding and surgery but not mortality (<a href="?chapter=85#p1333">p1333</a>). *Asked June 2023 Basic.*
 - After endoscopic hemostasis of high-risk ulcer stigmata, the chapter describes **72 hours** of IV PPI; cited meta-analysis found oral and IV therapy similarly effective (p1333).
 - NOAC-related upper GI bleeding: withhold the anticoagulant; if severe, reverse dabigatran with **idarucizumab** and factor Xa inhibitors (rivaroxaban, apixaban, edoxaban) with **andexanet alfa**, and arrange urgent endoscopy (p1333).
 - To prevent variceal rebleeding long term, a program of **repeated variceal banding** is the book's treatment of choice; it regards beta-blockers as not established for this secondary prophylaxis (p1334–1335).

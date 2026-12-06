@@ -122,7 +122,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - Table 79-1 categories: normal below 120 **and** below 80; elevated 120–129 **and** below 80; **stage 1 130–139 or 80–89**; **stage 2 at least 140 or at least 90**; if the two numbers differ, use the higher category (p1221). *Asked June 2023 Basic.*
 - The chapter's cited guideline lowered the systolic diagnostic threshold to **130 mm Hg** (p1220).
 - More than **90%** of older hypertensive patients have essential hypertension, mostly systolic; primarily **diastolic** hypertension, especially of relatively abrupt onset, merits careful evaluation focused on a **renovascular cause** (p1222). *Asked June 2023 Basic.*
-- Assess kidney disease and proteinuria, retinal and cardiac target-organ effects, overall cardiovascular risk, frailty, and comorbidities (p1223).
+- Assess kidney disease and proteinuria, retinal and cardiac target-organ effects, overall cardiovascular risk, frailty, and comorbidities (p1223). *Asked June 2023 Basic.*
 - Evaluation also needs a complete medication review (for example corticosteroids, NSAIDs including COX-2 inhibitors); **sleep apnea** is highly prevalent in older hypertensive patients; pheochromocytoma is rare, but an autopsy study suggests its incidence increases with age (p1222). *Asked June 2023 Basic.*
 
 **Targets & management**
