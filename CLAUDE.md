@@ -7,7 +7,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 - MCQ bank: `data/mcq/all.json` holds 3,209 questions — 1,100 official past-paper (800 subspecialty, 2020-2026, and 300 basic-track, Q101-150 of 2022-2026) and 2,109 practice, of which 71 practice are retired and never served. The app loads a small catalogue plus 256 chunks generated from all.json by `python tools/generate_question_data.py` (also run by `tools/generate_asset_list.py`). Exam simulation is official-only.
 - Explanations render per-option lines in on-screen order, each in a framed block with a green tick (key or accepted option) or red cross; prose without per-option lines gets no marks.
 - Release log: `data/changelog.json`. Release reports: `C:\Users\eiasa\Documents\Codex\<date>\<job>\report.md`.
-- Releases are built by a job from a BUILD.txt and opened as PRs; the coordinator merges.
+- Releases are built by Claude itself with build.ps1 in C:\Users\eiasa\Documents\Codex\2026-12-05\claude-law-check, opened as PRs; the coordinator merges.
 - Codex and agy may build in parallel, each in its own worktree and branch. Before pushing, rebase onto the current origin/main, re-run the checks on the rebased head and take live + 1 at push time. Every PR gets the GitHub Codex review before merge; when that account is out of usage, the merge note says so and the PR merges on bank_check + storage_check.
 
 ## Storage (never rename, never drop)

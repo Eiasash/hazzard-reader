@@ -347,6 +347,7 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 - Recommended exercise is at least **150 minutes per week** of moderate-intensity aerobic activity spread over at least **3 days per week** with no more than **2 consecutive days** without exercise, plus resistance training at least **twice weekly** (<a href="?chapter=99#p1574">p1574</a>).
 
 - Cardiovascular benefit from **statins** is apparent within **1 to 2 years**, so they may be indicated for nearly all older adults with diabetes, except in end-stage disease with very limited life expectancy (<a href="?chapter=99#p1571">p1571</a>). *Asked May 2024.*
+- At the end of life with a prognosis of **months** (Stage B of the four stages in Table 99-16), simplify the antiglycemic regimen and **relax dietary restrictions** (<a href="?chapter=99#p1586">p1586</a>). *Asked June 2025.*
 
 **Glucose-lowering drugs**
 

@@ -253,6 +253,7 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 - Daily nutritional targets for healing are **30 to 35 kcal/kg** of calories and **1.3 to 1.5 g/kg** of protein (<a href="?chapter=46#p692">p692</a>).
 
 - High energy, high protein supplements (with arginine, zinc, antioxidants, micronutrients) are beneficial when provided for more than **4 weeks** (<a href="?chapter=46#p692">p692</a>).
+- In people with pressure injuries, tube feeding carries complications: **tube dislodgement, aspiration pneumonia, continued weight loss and death**; tube formulas can also cause **diarrhea**, which adds to wound contamination (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
 
 - Healing of a **full-thickness** pressure injury is aided by an **air-fluidized therapy bed or low-air-loss bed** (<a href="?chapter=46#p692">p692</a>). *Asked June 2025.*
 

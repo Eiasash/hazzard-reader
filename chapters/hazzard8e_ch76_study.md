@@ -312,6 +312,7 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 - A **fourth heart sound (S4)** means late filling against a stiff ventricle; a hypertensive patient with it can develop pulmonary edema without raised neck veins or leg swelling. A displaced apex and S3 favor a dilated, poorly contracting ventricle (<a href="?chapter=76#p1175">p1175</a>). *Asked May 2024.*
 
 - Table 76-7 clues: **HFpEF** trends toward older, female patients with hypertension, a preserved point of maximal impulse and an **S4 gallop**; HFrEF toward younger men with prior infarction, a displaced impulse and an S3 gallop (<a href="?chapter=76#p1175">p1175</a>). *Asked 2020.*
+- Natriuretic peptide levels increase modestly with **declining renal function** and with age, especially in women, so an elevated BNP is less specific for heart failure in older patients (<a href="?chapter=76#p1174">p1174</a>). *Asked June 2023.*
 
 - A BNP **above 500 pg/mL** in the appropriate clinical context strongly suggests active heart failure, whereas a value **below 100 pg/mL** in a nonobese older adult makes heart failure much less likely (<a href="?chapter=76#p1174">p1174</a>).
 
