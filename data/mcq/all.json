@@ -6217,7 +6217,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "Heart failure with preserved ejection fraction (HFpEF) reflects impaired ventricular relaxation and a stiff left ventricle. On cardiac auscultation, **a fourth heart sound (S4 gallop)** is a characteristic physical finding.\n\n**A. Controlled blood pressure.** Patients with HFpEF are often hypertensive, whereas those with HFrEF may be normotensive or hypotensive.\n**B. Distended neck veins.** Jugular venous distention is characteristic of HFrEF and is often absent on examination in HFpEF.\n**C. Fourth heart sound.** Forceful atrial contraction into a noncompliant ventricle produces an S4 gallop in sinus rhythm, typical of HFpEF.\n**D. Displaced apex.** A displaced point of maximal impulse reflects ventricular dilation seen in HFrEF, whereas the PMI is typically preserved in HFpEF.\n\nReference · Hazzard 8e, p. 1175, Table 76-7.",
+    "explanation": "Heart failure with preserved ejection fraction (HFpEF) reflects impaired ventricular relaxation and a stiff left ventricle. On cardiac auscultation, **a fourth heart sound (S4 gallop)** is a characteristic physical finding.\n\n**A. Controlled blood pressure.** Patients with HFpEF are often hypertensive, whereas those with heart failure with reduced ejection fraction may have normal or low pressure.\n**B. Distended neck veins.** Venous distention may occur with congestion in either form and is often absent in the typical preserved-ejection-fraction presentation.\n**C. Fourth heart sound.** Forceful atrial contraction into a noncompliant ventricle produces an S4 gallop in sinus rhythm, typical of HFpEF.\n**D. Displaced apex.** A displaced point of maximal impulse suggests ventricular dilation. In the usual preserved-ejection-fraction presentation, the apex remains in its expected position.\n\nReference · Hazzard 8e, p. 1175, Table 76-7.",
     "ref": "Hazzard 7e · p. 1189 · Table 79-6",
     "images": [],
     "topic": 18,
@@ -6240,14 +6240,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Controlled blood pressure.** Patients with HFpEF are often hypertensive, whereas those with HFrEF may be normotensive or hypotensive."
+          "body": ". Controlled blood pressure.** Patients with HFpEF are often hypertensive, whereas those with heart failure with reduced ejection fraction may have normal or low pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distended neck veins.** Jugular venous distention is characteristic of HFrEF and is often absent on examination in HFpEF."
+          "body": ". Distended neck veins.** Venous distention may occur with congestion in either form and is often absent in the typical preserved-ejection-fraction presentation."
         }
       ],
       [
@@ -6261,7 +6261,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Displaced apex.** A displaced point of maximal impulse reflects ventricular dilation seen in HFrEF, whereas the PMI is typically preserved in HFpEF."
+          "body": ". Displaced apex.** A displaced point of maximal impulse suggests ventricular dilation. In the usual preserved-ejection-fraction presentation, the apex remains in its expected position."
         }
       ]
     ],
@@ -6579,7 +6579,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "A left ventricular assist device (LVAD) provides mechanical circulatory support for refractory end-stage HFrEF, either as a bridge to transplant or as destination therapy. **Evaluation for a durable LVAD** can improve symptoms, exercise tolerance, quality of life, and survival in selected older adults with recurrent decompensation.\n\n**A. Heart transplantation.** Most centers exclude candidates older than 70–75, and diffuse vascular disease, diabetes, and worsening renal impairment make transplant candidacy unlikely.\n**B. Left ventricular assist device.** Destination LVAD therapy improves both quality of life and survival in selected patients in their 70s and early 80s who are not transplant candidates, after careful assessment of comorbidities, frailty, bleeding/infection risks, and goals of care.\n**C. Continuous inotrope.** Dobutamine or milrinone may palliate refractory symptoms or bridge to definitive therapy, but chronic infusions increase fatal arrhythmias and have not been shown to prolong survival.\n**D. Palliation alone.** Palliative care is an integral part of advanced heart failure and LVAD evaluation, but recurrent admissions alone do not exclude consideration of destination mechanical support.\n\nReference · Hazzard 8e, pp. 1189–1190.",
+    "explanation": "A left ventricular assist device (LVAD) provides mechanical circulatory support for refractory end-stage heart failure with reduced ejection fraction, either as a bridge to transplant or as destination therapy. **Consider evaluation for a durable left ventricular assist device.** Implantation can improve symptoms, exercise tolerance, quality of life and survival in carefully selected older adults with recurrent decompensation.\n\n**A. Heart transplantation.** Many transplant centers set an upper age limit around 70 to 75 years, and diffuse vascular disease, diabetes, and worsening renal impairment make transplant candidacy unlikely.\n**B. Left ventricular assist device.** Destination LVAD therapy improves both quality of life and survival in selected patients in their 70s and early 80s who are not transplant candidates, after careful assessment of comorbidities, frailty, bleeding/infection risks, and goals of care.\n**C. Continuous inotrope.** Dobutamine or milrinone may palliate refractory symptoms or bridge to definitive therapy, but chronic infusions may increase the risk of life-threatening arrhythmias and have not been shown to prolong survival.\n**D. Palliation alone.** Palliative care is an integral part of advanced heart failure and LVAD evaluation, but recurrent admissions alone do not exclude consideration of destination mechanical support.\n\nReference · Hazzard 8e, pp. 1189–1190.",
     "ref": "Hazzard 7e · p. 1202",
     "images": [],
     "topic": 18,
@@ -6602,7 +6602,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heart transplantation.** Most centers exclude candidates older than 70–75, and diffuse vascular disease, diabetes, and worsening renal impairment make transplant candidacy unlikely."
+          "body": ". Heart transplantation.** Many transplant centers set an upper age limit around 70 to 75 years, and diffuse vascular disease, diabetes, and worsening renal impairment make transplant candidacy unlikely."
         }
       ],
       [
@@ -6616,7 +6616,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continuous inotrope.** Dobutamine or milrinone may palliate refractory symptoms or bridge to definitive therapy, but chronic infusions increase fatal arrhythmias and have not been shown to prolong survival."
+          "body": ". Continuous inotrope.** Dobutamine or milrinone may palliate refractory symptoms or bridge to definitive therapy, but chronic infusions may increase the risk of life-threatening arrhythmias and have not been shown to prolong survival."
         }
       ],
       [
@@ -6629,7 +6629,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A left ventricular assist device (LVAD) provides mechanical circulatory support for refractory end-stage HFrEF, either as a bridge to transplant or as destination therapy. **Evaluation for a durable LVAD** can improve symptoms, exercise tolerance, quality of life, and survival in selected older adults with recurrent decompensation.\n"
+        "text": "A left ventricular assist device (LVAD) provides mechanical circulatory support for refractory end-stage heart failure with reduced ejection fraction, either as a bridge to transplant or as destination therapy. **Consider evaluation for a durable left ventricular assist device.** Implantation can improve symptoms, exercise tolerance, quality of life and survival in carefully selected older adults with recurrent decompensation.\n"
       },
       {
         "options": [
@@ -11154,7 +11154,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "A cough briefly raises bladder pressure. **Strengthen the pelvic floor and contract it just before a cough or sneeze to prevent stress leakage.**\n\n**A. Bladder antimuscarinic** — Vesicare is solifenacin. Both solifenacin and tolterodine are antimuscarinics used for urgency, which she does not describe.\n**B. Local estrogen** — Local estrogen addresses symptomatic vaginal atrophy, which the vignette does not describe.\n**C. Pelvic-floor exercises** — Pelvic-floor contractions improve urethral closure when abdominal pressure rises.\n**D. Augmentation cystoplasty** — Increasing bladder capacity surgically does not correct a weak outlet and is disproportionate as initial treatment.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 709–710, Tables 47-5 and 47-9.",
+    "explanation": "A cough briefly raises bladder pressure. **Strengthen the pelvic floor and contract it just before a cough or sneeze to prevent stress leakage.**\n\n**A. Bladder antimuscarinic** — Vesicare is solifenacin. Both solifenacin and tolterodine are antimuscarinics used for urgency, which she does not describe.\n**B. Local estrogen** — Local estrogen addresses symptomatic vaginal atrophy, for which she reports no symptoms.\n**C. Pelvic-floor exercises** — Pelvic-floor contractions improve urethral closure when abdominal pressure rises.\n**D. Augmentation cystoplasty** — Increasing bladder capacity surgically does not correct a weak outlet and is disproportionate as initial treatment.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 709–710, Tables 47-5 and 47-9.",
     "ref": "Hazzard 7e · p. 811 · Table 53-9",
     "images": [],
     "topic": 11,
@@ -11184,7 +11184,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Local estrogen** — Local estrogen addresses symptomatic vaginal atrophy, which the vignette does not describe."
+          "body": ". Local estrogen** — Local estrogen addresses symptomatic vaginal atrophy, for which she reports no symptoms."
         }
       ],
       [
@@ -11531,7 +11531,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Antipsychotics carry an FDA black-box warning in older adults with dementia because they increase morbidity and death, and a positive CAM also mandates identifying and treating reversible delirium triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n\n**A. Quetiapine.** Quetiapine carries a relatively low risk of extrapyramidal symptoms and does not worsen tremor and rigidity in most patients.\n**B. Haloperidol.** Haloperidol carries a high risk of extrapyramidal symptoms and higher mortality than several atypical agents; later observational data have also linked antipsychotics with venous thromboembolism, though cardiovascular and cerebrovascular mortality is the primary established risk.\n**C. Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, QTc prolongation, cerebrovascular events, and mortality in dementia.\n**D. Dose independence.** Mortality risk is highest soon after initiation and appears to be dose-dependent rather than idiosyncratic.\n\nReference · Hazzard 8e, pp. 927–928, Table 60-8; Mok et al., BMJ 2024.",
+    "explanation": "Antipsychotics increase mortality in older adults with dementia. A positive delirium screen also calls for finding and treating reversible triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n\n**A. Quetiapine.** Quetiapine carries a relatively low risk of extrapyramidal symptoms and does not worsen tremor and rigidity in most patients.\n**B. Haloperidol.** Haloperidol carries a high risk of extrapyramidal symptoms and higher mortality than several atypical agents; later observational data have also linked antipsychotics with venous thromboembolism, though cardiovascular and cerebrovascular mortality is the primary established risk.\n**C. Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, prolongation of the corrected QT interval, cerebrovascular events, and mortality in dementia.\n**D. Dose independence.** Mortality risk is highest soon after initiation and appears to be dose-dependent rather than idiosyncratic.\n\nReference · Hazzard 8e, pp. 927–928, Table 60-8; Mok et al., BMJ 2024.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 5,
@@ -11571,7 +11571,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, QTc prolongation, cerebrovascular events, and mortality in dementia."
+          "body": ". Cardiovascular mortality.** Both conventional and atypical antipsychotics increase cardiovascular events, prolongation of the corrected QT interval, cerebrovascular events, and mortality in dementia."
         }
       ],
       [
@@ -11584,7 +11584,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Antipsychotics carry an FDA black-box warning in older adults with dementia because they increase morbidity and death, and a positive CAM also mandates identifying and treating reversible delirium triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n"
+        "text": "Antipsychotics increase mortality in older adults with dementia. A positive delirium screen also calls for finding and treating reversible triggers. **Antipsychotic therapy increases cardiovascular mortality**, which must be weighed carefully before prescribing.\n"
       },
       {
         "options": [
@@ -12443,7 +12443,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Prognosis in older adults with heart failure depends on sex, etiology, ventricular function, biomarkers, and comorbidities. **Female sex is the favorable prognostic factor listed**, as men with heart failure generally have worse survival than women.\n\n**A. Reduced ejection fraction.** An ejection fraction of 30% reflects marked systolic dysfunction and is not a favorable prognostic indicator.\n**B. Female sex.** Overall prognosis in heart failure is better in women than in men, though individual outcomes still depend on comorbidities and functional status.\n**C. Ischemic heart disease.** An ischemic etiology carries a worse prognosis than a nonischemic etiology.\n**D. Elevated BNP.** High BNP reflects increased ventricular wall stress and is an established marker of adverse prognosis.\n\nReference · Hazzard 8e, p. 1190.",
+    "explanation": "Prognosis in older adults with heart failure depends on sex, etiology, ventricular function, biomarkers, and comorbidities. **Women with heart failure generally have better survival than men.** This is a population-level association, not a prediction for an individual woman.\n\n**A. Reduced ejection fraction.** An ejection fraction of 30% reflects marked systolic dysfunction and is not a favorable prognostic indicator.\n**B. Female sex.** Overall prognosis in heart failure is better in women than in men, though individual outcomes still depend on comorbidities and functional status.\n**C. Ischemic heart disease.** An ischemic etiology carries a worse prognosis than a nonischemic etiology.\n**D. Elevated B-type natriuretic peptide.** A high concentration reflects increased ventricular wall stress and is an established marker of adverse prognosis.\n\nReference · Hazzard 8e, p. 1190.",
     "ref": "Hazzard 7e · p. 1202",
     "images": [],
     "topic": 18,
@@ -12490,13 +12490,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Elevated BNP.** High BNP reflects increased ventricular wall stress and is an established marker of adverse prognosis."
+          "body": ". Elevated B-type natriuretic peptide.** A high concentration reflects increased ventricular wall stress and is an established marker of adverse prognosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Prognosis in older adults with heart failure depends on sex, etiology, ventricular function, biomarkers, and comorbidities. **Female sex is the favorable prognostic factor listed**, as men with heart failure generally have worse survival than women.\n"
+        "text": "Prognosis in older adults with heart failure depends on sex, etiology, ventricular function, biomarkers, and comorbidities. **Women with heart failure generally have better survival than men.** This is a population-level association, not a prediction for an individual woman.\n"
       },
       {
         "options": [
@@ -22299,7 +22299,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "A weak urinary stream, nocturia, and a postvoid residual of 300 mL indicate impaired bladder emptying and chronic urinary retention. **Stopping or tapering offending medications—particularly oxycodone/naloxone and loratadine—is the best first step** before reassessing bladder emptying.\n\n**A. Stop oxycodone/naloxone and loratadine.** Narcotic analgesics and antihistamines can precipitate urinary retention and overflow incontinence; when stopping a regular opioid, reassess fracture pain and taper appropriately to avoid withdrawal.\n**B. Bladder training.** Scheduled voiding helps urgency or access issues but does not reverse drug-induced urinary retention.\n**C. Add alfuzosin.** Alpha blockers treat prostatic outlet obstruction and are not first-line therapy for medication-related retention in a woman without fixed obstruction.\n**D. Wait for independent walking.** Improved mobility alone cannot be relied on to resolve a 300-mL postvoid residual.\n\nReference · Hazzard 8e, pp. 701–704, 707, Tables 47-3, 47-4, and 47-5; CSACI H1-antihistamine position statement (2019).",
+    "explanation": "A weak urinary stream, nocturia, and a postvoid residual of 300 mL indicate impaired bladder emptying. A single residual does not establish how long retention has been present. **Review oxycodone with naloxone and the newly added loratadine, and withdraw avoidable contributors** before reassessing bladder emptying.\n\n**A. Stop oxycodone/naloxone and loratadine.** Oxycodone can impair emptying. Loratadine has less anticholinergic activity than older antihistamines, but reassess the need for it given the timing. Review fracture pain and taper a regular opioid when appropriate.\n**B. Bladder training.** Scheduled voiding helps urgency or access issues but does not reverse drug-induced urinary retention.\n**C. Add alfuzosin.** Alpha blockers treat prostatic outlet obstruction and are not first-line therapy for medication-related retention in a woman without fixed obstruction.\n**D. Wait for independent walking.** Improved mobility alone cannot be relied on to resolve a 300-mL postvoid residual.\n\nReference · Hazzard 8e, pp. 701–704, 707, Tables 47-3, 47-4, and 47-5; CSACI H1-antihistamine position statement (2019).",
     "ref": "Hazzard 7e · p. 805,808 · Figure 53-2",
     "images": [],
     "topic": 11,
@@ -22318,7 +22318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop oxycodone/naloxone and loratadine.** Narcotic analgesics and antihistamines can precipitate urinary retention and overflow incontinence; when stopping a regular opioid, reassess fracture pain and taper appropriately to avoid withdrawal."
+          "body": ". Stop oxycodone/naloxone and loratadine.** Oxycodone can impair emptying. Loratadine has less anticholinergic activity than older antihistamines, but reassess the need for it given the timing. Review fracture pain and taper a regular opioid when appropriate."
         }
       ],
       [
@@ -22345,7 +22345,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A weak urinary stream, nocturia, and a postvoid residual of 300 mL indicate impaired bladder emptying and chronic urinary retention. **Stopping or tapering offending medications—particularly oxycodone/naloxone and loratadine—is the best first step** before reassessing bladder emptying.\n"
+        "text": "A weak urinary stream, nocturia, and a postvoid residual of 300 mL indicate impaired bladder emptying. A single residual does not establish how long retention has been present. **Review oxycodone with naloxone and the newly added loratadine, and withdraw avoidable contributors** before reassessing bladder emptying.\n"
       },
       {
         "options": [
@@ -178339,7 +178339,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Digoxin has a narrow therapeutic index and is cleared mainly by the kidneys, so renal impairment increases the risk of toxicity even within standard laboratory reference limits. In this euvolemic woman with CKD and a controlled ventricular rate, **temporarily hold digoxin and restart at a lower dose if it remains indicated**, because her level of 1.4 ng/mL exceeds the low heart failure target range of 0.5–0.9 ng/mL.\n\n**A. Stop spironolactone.** Serum potassium is 4.4 mmol/L with no new contraindication; while renal function and potassium supplementation merit review, elevated digoxin exposure is the clearer issue.\n**B. Increase furosemide.** Clear lungs, stable weight, and absence of volume overload argue against intensifying diuretic therapy for exertional dyspnea alone.\n**C. Reduce valsartan.** Blood pressure is well maintained without orthostasis, and there is no hyperkalemia or acute renal decline requiring dose reduction.\n**D. Hold and reduce digoxin.** Verify sampling timing, renal function, electrolytes, and rate control; older adults with CKD can develop toxicity below the laboratory upper limit of 2.0 ng/mL.\n\nReference · Hazzard 8e, pp. 1182–1183.",
+    "explanation": "Digoxin has a narrow therapeutic index and is cleared mainly by the kidneys, so renal impairment increases the risk of toxicity even within standard laboratory reference limits. In this clinically euvolemic woman with chronic kidney disease and a controlled ventricular rate, **temporarily hold digoxin and restart at a lower dose if it remains indicated**, because her level of 1.4 ng/mL exceeds the low heart failure target range of 0.5–0.9 ng/mL.\n\n**A. Stop spironolactone.** Serum potassium is 4.4 mmol/L with no new contraindication; while renal function and potassium supplementation merit review, elevated digoxin exposure is the clearer issue.\n**B. Increase furosemide.** Clear lungs, stable weight, and absence of volume overload argue against intensifying diuretic therapy for exertional dyspnea alone.\n**C. Reduce valsartan.** Her blood pressure is maintained on standing and potassium is normal. Compare creatinine with her baseline before attributing a decline to valsartan.\n**D. Hold and reduce digoxin.** Verify sampling timing, renal function, electrolytes, and rate control; older adults with kidney impairment can develop toxicity below the laboratory upper limit of 2.0 ng/mL.\n\nReference · Hazzard 8e, pp. 1182–1183.",
     "ref": "Hazzard 7e · p. 1196-1197",
     "images": [],
     "topic": 18,
@@ -178417,20 +178417,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce valsartan.** Blood pressure is well maintained without orthostasis, and there is no hyperkalemia or acute renal decline requiring dose reduction."
+          "body": ". Reduce valsartan.** Her blood pressure is maintained on standing and potassium is normal. Compare creatinine with her baseline before attributing a decline to valsartan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hold and reduce digoxin.** Verify sampling timing, renal function, electrolytes, and rate control; older adults with CKD can develop toxicity below the laboratory upper limit of 2.0 ng/mL."
+          "body": ". Hold and reduce digoxin.** Verify sampling timing, renal function, electrolytes, and rate control; older adults with kidney impairment can develop toxicity below the laboratory upper limit of 2.0 ng/mL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Digoxin has a narrow therapeutic index and is cleared mainly by the kidneys, so renal impairment increases the risk of toxicity even within standard laboratory reference limits. In this euvolemic woman with CKD and a controlled ventricular rate, **temporarily hold digoxin and restart at a lower dose if it remains indicated**, because her level of 1.4 ng/mL exceeds the low heart failure target range of 0.5–0.9 ng/mL.\n"
+        "text": "Digoxin has a narrow therapeutic index and is cleared mainly by the kidneys, so renal impairment increases the risk of toxicity even within standard laboratory reference limits. In this clinically euvolemic woman with chronic kidney disease and a controlled ventricular rate, **temporarily hold digoxin and restart at a lower dose if it remains indicated**, because her level of 1.4 ng/mL exceeds the low heart failure target range of 0.5–0.9 ng/mL.\n"
       },
       {
         "options": [
@@ -179769,7 +179769,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Lithium is renally cleared and has a narrow therapeutic range. A thiazide can reduce its clearance, and tremor, falls, confusion and depressed consciousness suggest accumulation.\n\n**Urgently measure serum lithium, renal function and electrolytes while assessing and stabilizing this profoundly obtunded patient.**\n\n**A. Head CT followed by lumbar puncture** A central lesion or infection may warrant investigation, but this sequence misses the strong drug-interaction clue.\n**B. Blood tests including lithium** The concentration and kidney function directly inform assessment of suspected toxicity. Interpret the level alongside the neurologic findings.\n**C. CT and EEG** These can answer structural or seizure questions but do not measure lithium exposure.\n**D. Urine toxicology, blood gas and ECG** An ECG is useful in an unstable patient, but a routine urine screen does not quantify lithium.\n\nReference · Hazzard 8e, pp. 931; lithium carbonate prescribing information, sections 5.1 and 7.1",
+    "explanation": "Lithium is renally cleared and has a narrow therapeutic range. A thiazide can reduce its clearance, and tremor, falls, confusion and depressed consciousness suggest accumulation.\n\n**Urgently measure serum lithium, renal function and electrolytes while assessing and stabilizing this profoundly obtunded patient.**\n\n**A. Head computed tomography followed by lumbar puncture** A central lesion or infection may warrant investigation, but this sequence misses the strong drug-interaction clue.\n**B. Blood tests including lithium** The concentration and kidney function directly inform assessment of suspected toxicity. Interpret the level alongside the neurologic findings.\n**C. Brain imaging and electroencephalography** These can answer structural or seizure questions but do not measure lithium exposure.\n**D. Urine toxicology, blood gas and electrocardiography** An electrocardiogram is useful in an unstable patient, but a routine urine screen does not quantify lithium.\n\nReference · Hazzard 8e, pp. 931; lithium carbonate prescribing information, sections 5.1 and 7.1",
     "ref": "Hazzard 7e · p. 964 · Table 64-4",
     "images": [],
     "topic": 8,
@@ -179787,7 +179787,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Head CT followed by lumbar puncture** A central lesion or infection may warrant investigation, but this sequence misses the strong drug-interaction clue."
+          "body": ". Head computed tomography followed by lumbar puncture** A central lesion or infection may warrant investigation, but this sequence misses the strong drug-interaction clue."
         }
       ],
       [
@@ -179801,14 +179801,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CT and EEG** These can answer structural or seizure questions but do not measure lithium exposure."
+          "body": ". Brain imaging and electroencephalography** These can answer structural or seizure questions but do not measure lithium exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urine toxicology, blood gas and ECG** An ECG is useful in an unstable patient, but a routine urine screen does not quantify lithium."
+          "body": ". Urine toxicology, blood gas and electrocardiography** An electrocardiogram is useful in an unstable patient, but a routine urine screen does not quantify lithium."
         }
       ]
     ],
@@ -186858,7 +186858,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "5-Alpha reductase inhibitors block conversion of testosterone to dihydrotestosterone, shrinking prostatic volume over months in benign prostatic hyperplasia. **Finasteride is the drug associated with new sexual dysfunction and gynecomastia.**\n\n**A. Tadalafil.** This phosphodiesterase type 5 inhibitor causes orthostatic hypotension, flushing, and headache rather than gynecomastia.\n**B. Finasteride.** Inhibiting dihydrotestosterone synthesis causes sexual dysfunction and gynecomastia; for BPH the dose is 5 mg daily (rather than the 1 mg alopecia brand formulation).\n**C. Mirabegron.** This beta-3 agonist relaxes the bladder and can cause hypertension or tachycardia without antiandrogenic effects.\n**D. Oxybutynin.** This antimuscarinic causes anticholinergic side effects such as dry mouth, constipation, blurry vision, and delirium.\n\nReference · Hazzard 8e, pp. 712–713, Table 47-12.",
+    "explanation": "5-Alpha reductase inhibitors block conversion of testosterone to dihydrotestosterone, shrinking prostatic volume over months in benign prostatic hyperplasia. **Finasteride is the drug associated with new sexual dysfunction and gynecomastia.**\n\n**A. Tadalafil.** This phosphodiesterase type 5 inhibitor causes orthostatic hypotension, flushing, and headache rather than gynecomastia.\n**B. Finasteride.** Finasteride 5 mg daily for benign prostatic hyperplasia can cause sexual dysfunction and breast enlargement as it lowers dihydrotestosterone production.\n**C. Mirabegron.** This beta-3 agonist relaxes the bladder and can cause hypertension or tachycardia without antiandrogenic effects.\n**D. Oxybutynin.** This antimuscarinic causes anticholinergic side effects such as dry mouth, constipation, blurry vision, and delirium.\n\nReference · Hazzard 8e, pp. 712–713, Table 47-12.",
     "ref": "Hazzard 7e · p. 815-816 · Table 53-12",
     "images": [],
     "topic": 11,
@@ -186890,7 +186890,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Finasteride.** Inhibiting dihydrotestosterone synthesis causes sexual dysfunction and gynecomastia; for BPH the dose is 5 mg daily (rather than the 1 mg alopecia brand formulation)."
+          "body": ". Finasteride.** Finasteride 5 mg daily for benign prostatic hyperplasia can cause sexual dysfunction and breast enlargement as it lowers dihydrotestosterone production."
         }
       ],
       [
@@ -187973,7 +187973,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Antipsychotic medications differ in their muscarinic receptor blockade, which can cause dry mouth, constipation, urinary retention, and delirium in older adults. **Olanzapine carries strong anticholinergic activity** (especially at higher doses), and higher-dose quetiapine also produces anticholinergic effects.\n\n**A. Olanzapine.** Olanzapine causes anticholinergic effects at higher doses and is classified as a strong anticholinergic in the AGS Beers Criteria.\n**B. Risperidone.** Dose-dependent extrapyramidal symptoms, orthostatic hypotension, and hyperprolactinemia are its main characteristic liabilities rather than strong antimuscarinic blockade.\n**C. Quetiapine.** Higher doses can cause anticholinergic effects alongside sedation and orthostatic hypotension.\n**D. Haloperidol.** High risk of extrapyramidal symptoms is its hallmark toxicity rather than strong anticholinergic potency.\n\nReference · Hazzard 8e, p. 928, Table 60-8. AGS Beers Criteria 2023, Table 7.\n\nKey note: Hazzard 8e, p. 928, Table 60-8 lists dose-dependent anticholinergic effects for both olanzapine and quetiapine without establishing a four-way potency ranking among these agents.",
+    "explanation": "Antipsychotic medications differ in their muscarinic receptor blockade, which can cause dry mouth, constipation, urinary retention, and delirium in older adults. **Olanzapine carries strong anticholinergic activity** (especially at higher doses), and higher-dose quetiapine also produces anticholinergic effects.\n\n**A. Olanzapine.** Olanzapine causes anticholinergic effects at higher doses and can contribute to confusion, dry mouth and urinary retention.\n**B. Risperidone.** Dose-dependent extrapyramidal symptoms, orthostatic hypotension, and hyperprolactinemia are its main characteristic liabilities rather than strong antimuscarinic blockade.\n**C. Quetiapine.** Higher doses can cause anticholinergic effects alongside sedation and orthostatic hypotension.\n**D. Haloperidol.** High risk of extrapyramidal symptoms is its hallmark toxicity rather than strong anticholinergic potency.\n\nReference · Hazzard 8e, p. 928, Table 60-8. AGS Beers Criteria 2023, Table 7.\n\nKey note: Hazzard 8e, p. 928, Table 60-8 lists dose-dependent anticholinergic effects for both olanzapine and quetiapine without establishing a four-way potency ranking among these agents.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 8,
@@ -187994,7 +187994,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Olanzapine.** Olanzapine causes anticholinergic effects at higher doses and is classified as a strong anticholinergic in the AGS Beers Criteria."
+          "body": ". Olanzapine.** Olanzapine causes anticholinergic effects at higher doses and can contribute to confusion, dry mouth and urinary retention."
         }
       ],
       [
@@ -190230,7 +190230,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Age-related changes in the lower urinary tract include reduced functional bladder capacity, increased postvoid residual volume, and detrusor overactivity. **Involuntary bladder contractions are found in 40% to 75% of older incontinent patients** and are a major contributor to urinary incontinence, especially when paired with impaired mobility.\n\n**A. Most older incontinent patients have involuntary bladder contractions.** Detrusor overactivity is present in 40% to 75% of older adults with incontinence, though contractions can also occur in continent older adults.\n**B. Postvoid residual volume decreases with age.** Postvoid residual urine volume generally increases with advancing age.\n**C. Functional bladder capacity increases with age.** Functional bladder capacity decreases with age, partly due to detrusor overactivity.\n**D. Risk rises with parity in women aged 80 and older.** Prior childbirth is associated with incontinence, but this association weakens in women older than 65 years.\n\nReference · Hazzard 8e, p. 701.",
+    "explanation": "Age-related changes in the lower urinary tract include reduced functional bladder capacity, increased postvoid residual volume, and detrusor overactivity. **Involuntary bladder contractions are common in older adults with incontinence.** Reported rates range from 40% to 75%, so the proportion is not a majority in every study. Impaired mobility can make the contractions more likely to result in leakage.\n\n**A. Most older incontinent patients have involuntary bladder contractions.** Detrusor overactivity is present in 40% to 75% of older adults with incontinence, though contractions can also occur in continent older adults.\n**B. Postvoid residual volume decreases with age.** Postvoid residual urine volume generally increases with advancing age.\n**C. Functional bladder capacity increases with age.** Reduced functional bladder capacity is associated with advancing age and may partly reflect the greater prevalence of detrusor overactivity.\n**D. Risk rises with parity in women aged 80 and older.** Prior childbirth is associated with incontinence, but this association weakens in women older than 65 years.\n\nReference · Hazzard 8e, p. 701.",
     "ref": "Hazzard 7e · p. 802-804",
     "images": [],
     "topic": 11,
@@ -190271,7 +190271,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Functional bladder capacity increases with age.** Functional bladder capacity decreases with age, partly due to detrusor overactivity."
+          "body": ". Functional bladder capacity increases with age.** Reduced functional bladder capacity is associated with advancing age and may partly reflect the greater prevalence of detrusor overactivity."
         }
       ],
       [
@@ -190284,7 +190284,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Age-related changes in the lower urinary tract include reduced functional bladder capacity, increased postvoid residual volume, and detrusor overactivity. **Involuntary bladder contractions are found in 40% to 75% of older incontinent patients** and are a major contributor to urinary incontinence, especially when paired with impaired mobility.\n"
+        "text": "Age-related changes in the lower urinary tract include reduced functional bladder capacity, increased postvoid residual volume, and detrusor overactivity. **Involuntary bladder contractions are common in older adults with incontinence.** Reported rates range from 40% to 75%, so the proportion is not a majority in every study. Impaired mobility can make the contractions more likely to result in leakage.\n"
       },
       {
         "options": [
@@ -190863,7 +190863,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Citalopram prolongs cardiac ventricular repolarization in a dose-dependent manner, and higher drug exposure in older adults increases the risk of QTc prolongation and torsades de pointes. **Risk of arrhythmia is the reason citalopram is capped at 20 mg daily in patients older than 60 years.**\n\n**A. Elevated blood pressure.** Dose-dependent hypertension is characteristic of SNRIs such as venlafaxine rather than citalopram.\n**B. Fluid retention and increased appetite.** Weight gain and edema do not explain the age-specific citalopram ceiling.\n**C. Arrhythmia.** Doses above 20 mg/day carry increased risk of QTc prolongation and polymorphic ventricular tachycardia (torsades de pointes).\n**D. Fracture risk.** Although SSRIs are associated with falls and fractures, this does not explain the specific 20 mg/day dose cap for citalopram.\n\nReference · Hazzard 8e, p. 929, Table 60-9. FDA citalopram prescribing information, §§2.3, 5.2.",
+    "explanation": "Citalopram prolongs cardiac ventricular repolarization in a dose-dependent manner, and higher drug exposure in older adults increases the risk of prolongation of the corrected QT interval (QTc) and torsades de pointes. **Risk of arrhythmia is the reason citalopram is capped at 20 mg daily in patients older than 60 years.**\n\n**A. Elevated blood pressure.** Dose-dependent hypertension is characteristic of serotonin and norepinephrine reuptake inhibitors such as venlafaxine rather than citalopram.\n**B. Fluid retention and increased appetite.** Weight gain and edema do not explain the age-specific citalopram ceiling.\n**C. Arrhythmia.** Doses above 20 mg/day carry increased risk of QTc prolongation and polymorphic ventricular tachycardia (torsades de pointes).\n**D. Fracture risk.** Although selective serotonin reuptake inhibitors are associated with falls and fractures, this does not explain the specific 20 mg/day dose cap for citalopram.\n\nReference · Hazzard 8e, p. 929, Table 60-9. FDA citalopram prescribing information, §§2.3, 5.2.",
     "ref": "Hazzard 7e · p. 956-957",
     "images": [],
     "topic": 8,
@@ -190885,7 +190885,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Elevated blood pressure.** Dose-dependent hypertension is characteristic of SNRIs such as venlafaxine rather than citalopram."
+          "body": ". Elevated blood pressure.** Dose-dependent hypertension is characteristic of serotonin and norepinephrine reuptake inhibitors such as venlafaxine rather than citalopram."
         }
       ],
       [
@@ -190906,13 +190906,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fracture risk.** Although SSRIs are associated with falls and fractures, this does not explain the specific 20 mg/day dose cap for citalopram."
+          "body": ". Fracture risk.** Although selective serotonin reuptake inhibitors are associated with falls and fractures, this does not explain the specific 20 mg/day dose cap for citalopram."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Citalopram prolongs cardiac ventricular repolarization in a dose-dependent manner, and higher drug exposure in older adults increases the risk of QTc prolongation and torsades de pointes. **Risk of arrhythmia is the reason citalopram is capped at 20 mg daily in patients older than 60 years.**\n"
+        "text": "Citalopram prolongs cardiac ventricular repolarization in a dose-dependent manner, and higher drug exposure in older adults increases the risk of prolongation of the corrected QT interval (QTc) and torsades de pointes. **Risk of arrhythmia is the reason citalopram is capped at 20 mg daily in patients older than 60 years.**\n"
       },
       {
         "options": [
@@ -191131,7 +191131,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Micronutrient supplementation in older adults is most beneficial when correcting a specific deficiency rather than as routine disease prevention. **Thiamine (vitamin B1) supplementation can help patients with heart failure on loop diuretics**, as diuresis increases urinary thiamine losses and thiamine deficiency can worsen cardiac function.\n\n**A. Vitamin B12 delays age-related macular degeneration.** In AREDS, progression of AMD was modestly slowed by a combination of vitamins C and E, beta-carotene, zinc, and copper—not vitamin B12.\n**B. Vitamin E reduces stroke incidence.** Randomized trials do not show stroke prevention from routine vitamin E supplementation, and high supplemental vitamin E may increase hemorrhagic stroke and all-cause mortality.\n**C. Thiamine helps in heart failure on diuretic therapy.** Loop diuretics promote urinary thiamine loss, and correcting thiamine deficiency addresses a reversible contributor to heart failure.\n**D. Vitamin D prevents pressure injuries in institutions.** Vitamin D does not prevent nonskeletal conditions such as pressure injuries; pressure redistribution, repositioning, and overall protein-calorie nutrition are key.\n\nReference · Hazzard 8e, pp. 418, 420–421, 1171 (Table 76-3). NIH Office of Dietary Supplements, Thiamin.",
+    "explanation": "Older adults receiving loop diuretics can lose thiamine in urine. **Thiamine (vitamin B1) supplementation can help a patient with heart failure when deficiency is contributing to cardiac dysfunction.** This is a reason to consider deficiency, not to prescribe supplements for every patient.\n\n**A. Vitamin B12 delays age-related macular degeneration.** The Age-Related Eye Disease Study found a small reduction in progression with a combination of antioxidants and minerals. Vitamin B12 alone was not that intervention.\n**B. Vitamin E reduces stroke incidence.** Randomized trials do not show stroke prevention from routine vitamin E supplementation, and high supplemental vitamin E may increase hemorrhagic stroke and all-cause mortality.\n**C. Thiamine helps in heart failure on diuretic therapy.** Loop diuretics promote urinary thiamine loss, and correcting thiamine deficiency addresses a reversible contributor to heart failure.\n**D. Vitamin D prevents pressure injuries in institutions.** Routine vitamin D supplementation is not an established way to prevent pressure injury. Address pressure exposure, mobility and overall nutritional intake.\n\nReference · Hazzard 8e, pp. 418, 420–421, 1171 (Table 76-3). NIH Office of Dietary Supplements, Thiamin.",
     "ref": "Hazzard 7e · pp. 500-505; GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -191149,7 +191149,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin B12 delays age-related macular degeneration.** In AREDS, progression of AMD was modestly slowed by a combination of vitamins C and E, beta-carotene, zinc, and copper—not vitamin B12."
+          "body": ". Vitamin B12 delays age-related macular degeneration.** The Age-Related Eye Disease Study found a small reduction in progression with a combination of antioxidants and minerals. Vitamin B12 alone was not that intervention."
         }
       ],
       [
@@ -191170,13 +191170,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin D prevents pressure injuries in institutions.** Vitamin D does not prevent nonskeletal conditions such as pressure injuries; pressure redistribution, repositioning, and overall protein-calorie nutrition are key."
+          "body": ". Vitamin D prevents pressure injuries in institutions.** Routine vitamin D supplementation is not an established way to prevent pressure injury. Address pressure exposure, mobility and overall nutritional intake."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Micronutrient supplementation in older adults is most beneficial when correcting a specific deficiency rather than as routine disease prevention. **Thiamine (vitamin B1) supplementation can help patients with heart failure on loop diuretics**, as diuresis increases urinary thiamine losses and thiamine deficiency can worsen cardiac function.\n"
+        "text": "Older adults receiving loop diuretics can lose thiamine in urine. **Thiamine (vitamin B1) supplementation can help a patient with heart failure when deficiency is contributing to cardiac dysfunction.** This is a reason to consider deficiency, not to prescribe supplements for every patient.\n"
       },
       {
         "options": [
@@ -191399,7 +191399,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Systematized delusions** are supportive features of dementia with Lewy bodies. The core clinical features are cognitive fluctuations, recurrent visual hallucinations, REM sleep behavior disorder and spontaneous parkinsonism.\n\n**A. Fluctuating alertness and attention.** Marked spontaneous variation in arousal or attention is a core feature.\n**B. Recurrent visual hallucinations.** Detailed, well-formed visions of people or animals count as a core feature.\n**C. Systematized delusions.** A coherent persecutory belief can support DLB but carries less diagnostic weight than a core feature.\n**D. Spontaneous parkinsonism.** Bradykinesia, rest tremor or rigidity can provide the motor core feature.\n\nReference · Hazzard 8e, p. 984, Table 63-3. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
+    "explanation": "The diagnostic criteria distinguish core findings from features that add support. **Systematized delusions are supportive features of dementia with Lewy bodies (DLB).** Fluctuating cognition, recurrent visual hallucinations, rapid eye movement sleep behavior disorder and spontaneous parkinsonism are core findings.\n\n**A. Fluctuating alertness and attention.** Marked spontaneous variation in arousal or attention is a core feature.\n**B. Recurrent visual hallucinations.** Detailed, well-formed visions of people or animals count as a core feature.\n**C. Systematized delusions.** A coherent persecutory belief can support DLB but carries less diagnostic weight than a core feature.\n**D. Spontaneous parkinsonism.** Bradykinesia, rest tremor or rigidity can provide the motor core feature.\n\nReference · Hazzard 8e, p. 984, Table 63-3. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
     "ref": "Hazzard 7e · p. 1034 · Table 68-3",
     "images": [],
     "topic": 6,
@@ -191448,7 +191448,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Systematized delusions** are supportive features of dementia with Lewy bodies. The core clinical features are cognitive fluctuations, recurrent visual hallucinations, REM sleep behavior disorder and spontaneous parkinsonism.\n"
+        "text": "The diagnostic criteria distinguish core findings from features that add support. **Systematized delusions are supportive features of dementia with Lewy bodies (DLB).** Fluctuating cognition, recurrent visual hallucinations, rapid eye movement sleep behavior disorder and spontaneous parkinsonism are core findings.\n"
       },
       {
         "options": [
@@ -191491,7 +191491,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Dementia with Lewy bodies commonly produces cognitive fluctuations and spontaneous parkinsonism. **These two core features can support a clinical diagnosis of probable DLB** without a confirmatory biomarker.\n\n**A. MRI.** It may evaluate alternatives but is not required to count two clinical features.\n**B. PET for FTD.** The presentation is dominated by fluctuation and rigidity, not progressive frontal behavioral failure.\n**C. Sleep study.** It can confirm REM sleep behavior disorder if suspected, but a third feature is unnecessary here.\n**D. Clinical diagnosis.** Establish dementia and verify the reported fluctuations and spontaneous parkinsonism.\n\nReference · Hazzard 8e, pp. 873, 983-984.",
+    "explanation": "Dementia with Lewy bodies commonly produces cognitive fluctuations and spontaneous parkinsonism. **These two core features can support a clinical diagnosis of probable dementia with Lewy bodies** without a confirmatory biomarker.\n\n**A. Magnetic resonance imaging.** It may evaluate alternatives but is not required to count two clinical features.\n**B. Positron emission tomography for frontotemporal dementia.** The presentation is dominated by fluctuation and rigidity, not progressive frontal behavioral failure.\n**C. Sleep study.** It can confirm rapid eye movement sleep behavior disorder if suspected, but a third feature is unnecessary here.\n**D. Clinical diagnosis.** Establish dementia and verify the reported fluctuations and spontaneous parkinsonism.\n\nReference · Hazzard 8e, pp. 873, 983-984.",
     "ref": "Hazzard 7e · p. 1032-1034",
     "images": [],
     "topic": 6,
@@ -191513,21 +191513,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". MRI.** It may evaluate alternatives but is not required to count two clinical features."
+          "body": ". Magnetic resonance imaging.** It may evaluate alternatives but is not required to count two clinical features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PET for FTD.** The presentation is dominated by fluctuation and rigidity, not progressive frontal behavioral failure."
+          "body": ". Positron emission tomography for frontotemporal dementia.** The presentation is dominated by fluctuation and rigidity, not progressive frontal behavioral failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sleep study.** It can confirm REM sleep behavior disorder if suspected, but a third feature is unnecessary here."
+          "body": ". Sleep study.** It can confirm rapid eye movement sleep behavior disorder if suspected, but a third feature is unnecessary here."
         }
       ],
       [
@@ -191540,7 +191540,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Dementia with Lewy bodies commonly produces cognitive fluctuations and spontaneous parkinsonism. **These two core features can support a clinical diagnosis of probable DLB** without a confirmatory biomarker.\n"
+        "text": "Dementia with Lewy bodies commonly produces cognitive fluctuations and spontaneous parkinsonism. **These two core features can support a clinical diagnosis of probable dementia with Lewy bodies** without a confirmatory biomarker.\n"
       },
       {
         "options": [
@@ -198597,7 +198597,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A resident with dementia who walks with help may remain wet because he cannot organize a trip to the toilet in time. **For functional incontinence, caregiver-dependent toileting, with a schedule set from a record of his voids and wet episodes (habit training) or at regular intervals, is a primary treatment for functional incontinence and aims to prevent wetting episodes.** Good skin care is part of the supportive care of every incontinent patient.\n\n**A. Pelvic-floor exercises** — Patient-dependent exercises need a functional, motivated patient capable of learning and practice, which his dementia makes unlikely.\n**B. Mirabegron** — Mirabegron is a bladder relaxant for urgency incontinence; urgency has not been established, and the barrier here is reaching the toilet.\n**C. External condom catheter** — External catheters are reserved for intractable incontinence in men without retention who are extremely physically dependent or receiving palliative care, and condom catheters carry a higher risk of symptomatic infection than pads; he walks and takes part in activities.\n**D. Voiding diary and assisted toileting** — Habit training adjusts toileting to the recorded pattern of continent voids and wet episodes; caregiver-dependent methods can be used with impaired cognitive function but need available, motivated staff.\n\nReference · Hazzard 8e, Ch. 47, pp. 704, 708–712, 715, Tables 47-9, 47-10 and 47-12.",
+    "explanation": "A resident with dementia who walks with help may remain wet because he cannot organize a trip to the toilet in time. **For functional incontinence, caregiver-dependent toileting, with a schedule set from a record of his voids and wet episodes (habit training) or at regular intervals, can help prevent wetting episodes.** Good skin care is part of the supportive care of every incontinent patient.\n\n**A. Pelvic-floor exercises** — These exercises require learning and practice. They can help with stress leakage, but alone they do not help him reach the toilet on time.\n**B. Mirabegron** — Mirabegron is a bladder relaxant for urgency incontinence; urgency has not been established, and a toileting assessment can establish whether access or prompting is the main barrier.\n**C. External condom catheter** — External catheters are reserved for intractable incontinence in men without retention who are extremely physically dependent or receiving palliative care, and condom catheters carry a higher risk of symptomatic infection than pads; he walks and takes part in activities.\n**D. Voiding diary and assisted toileting** — Habit training adjusts toileting to the recorded pattern of continent voids and wet episodes; caregiver-dependent methods can be used with impaired cognitive function but need available, motivated staff.\n\nReference · Hazzard 8e, Ch. 47, pp. 704, 708–712, 715, Tables 47-9, 47-10 and 47-12.",
     "ref": "Hazzard 8e · p. 707-708",
     "images": [],
     "topic": 11,
@@ -198625,14 +198625,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pelvic-floor exercises** — Patient-dependent exercises need a functional, motivated patient capable of learning and practice, which his dementia makes unlikely."
+          "body": ". Pelvic-floor exercises** — These exercises require learning and practice. They can help with stress leakage, but alone they do not help him reach the toilet on time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mirabegron** — Mirabegron is a bladder relaxant for urgency incontinence; urgency has not been established, and the barrier here is reaching the toilet."
+          "body": ". Mirabegron** — Mirabegron is a bladder relaxant for urgency incontinence; urgency has not been established, and a toileting assessment can establish whether access or prompting is the main barrier."
         }
       ],
       [
@@ -198652,7 +198652,7 @@
     ],
     "explanationParts": [
       {
-        "text": "A resident with dementia who walks with help may remain wet because he cannot organize a trip to the toilet in time. **For functional incontinence, caregiver-dependent toileting, with a schedule set from a record of his voids and wet episodes (habit training) or at regular intervals, is a primary treatment for functional incontinence and aims to prevent wetting episodes.** Good skin care is part of the supportive care of every incontinent patient.\n"
+        "text": "A resident with dementia who walks with help may remain wet because he cannot organize a trip to the toilet in time. **For functional incontinence, caregiver-dependent toileting, with a schedule set from a record of his voids and wet episodes (habit training) or at regular intervals, can help prevent wetting episodes.** Good skin care is part of the supportive care of every incontinent patient.\n"
       },
       {
         "options": [
@@ -199705,7 +199705,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Treatment of heart failure with reduced ejection fraction (HFrEF) in older patients does not differ substantially from that in younger patients. Older adults with heart failure are particularly vulnerable to pneumonia and influenza, so vaccination is part of their care.\n\n**Influenza vaccination is associated with a reduced risk of death in patients with heart failure, and vaccinations are recommended to prevent morbidity and mortality.**\n\n**A. Influenza vaccination.** Vaccinations are effective and safe in older adults with heart failure; influenza vaccination is associated with a reduced risk of death, and pneumonia vaccines are also recommended.\n**B. SGLT2 inhibitors effective only in younger patients.** Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of death and heart failure hospitalization, and their efficacy appears similar in those older than 75 years.\n**C. Diuretics reduce both congestion and mortality.** Diuretics are the most effective agents for relieving pulmonary congestion and edema, but there are no data suggesting a mortality benefit.\n**D. Beta blockers relatively contraindicated in older adults.** Beta blockers are standard therapy in almost all patients with symptomatic HFrEF; in SENIORS (age 70 or older) nebivolol lowered death or cardiovascular hospitalization with similar results in those older than 85. Contraindications are specific (severe decompensation, bronchospastic lung disease, heart rate below 50/min, systolic pressure below 90 to 100 mm Hg, heart block beyond first degree), not age.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182.",
+    "explanation": "Treatment of heart failure with reduced ejection fraction (HFrEF) in older patients does not differ substantially from that in younger patients. Older adults with heart failure are particularly vulnerable to pneumonia and influenza, so vaccination is part of their care.\n\n**Influenza vaccination is associated with a reduced risk of death in patients with heart failure, and vaccinations are recommended to prevent morbidity and mortality.**\n\n**A. Influenza vaccination.** Vaccinations are effective and safe in older adults with heart failure; influenza vaccination is associated with a reduced risk of death, and pneumonia vaccines are also recommended.\n**B. SGLT2 inhibitors effective only in younger patients.** Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of death and heart failure hospitalization, and their efficacy appears similar in those older than 75 years.\n**C. Diuretics reduce both congestion and mortality.** Diuretics are the most effective agents for relieving pulmonary congestion and edema, but there are no data suggesting a mortality benefit.\n**D. Beta blockers relatively contraindicated in older adults.** Beta blockers are standard therapy in almost all patients with symptomatic HFrEF; in SENIORS (age 70 or older) nebivolol lowered death or cardiovascular hospitalization with similar results in those older than 85. Contraindications are specific (severe decompensation, bronchospastic lung disease, heart rate below 50/min, systolic pressure below 90 to 100 mm Hg, heart block beyond first degree), not age.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182.\n\nKey note: Influenza vaccination is associated with lower mortality in heart failure. That association alone does not establish that vaccination caused the mortality reduction.",
     "ref": "Hazzard 8e · p. 1179-1182",
     "images": [],
     "topic": 18,
@@ -199773,7 +199773,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182."
+        "text": "\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182.\n\nKey note: Influenza vaccination is associated with lower mortality in heart failure. That association alone does not establish that vaccination caused the mortality reduction."
       }
     ]
   },
@@ -200947,7 +200947,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "B-type natriuretic peptide (BNP) is released by the cardiac ventricles in response to increased wall tension and is the single most useful test for separating heart failure from other causes of breathlessness. Its level is also shifted by factors other than heart failure.\n\n**Natriuretic peptide levels increase with declining renal function, so kidney failure can raise BNP and makes an elevated value less specific for heart failure.**\n\n**A. Male sex** Levels increase modestly with age especially in women, not in men.\n**B. Excess weight** Levels are generally lower with a higher body mass index, so obesity does not explain a raised BNP.\n**C. Renal failure** Declining renal function raises natriuretic peptide levels; interpret the value together with the examination and the chest radiograph.\n**D. Polycythemia** Levels rise with worsening anemia; a hemoglobin of 17 is the opposite situation.\n\nReference · Hazzard 8e, pp. 1173–1174.",
+    "explanation": "B-type natriuretic peptide (BNP) is released by the cardiac ventricles in response to increased wall tension and is the single most useful test for separating heart failure from other causes of breathlessness. Its level is also shifted by factors other than heart failure.\n\n**Natriuretic peptide levels increase with declining renal function, so kidney failure can raise BNP and makes an elevated value less specific for heart failure.**\n\n**A. Male sex.** Natriuretic peptide concentrations rise modestly with age in both sexes, especially in women. Male sex does not explain the elevation here.\n**B. Excess weight** Levels are generally lower with a higher body mass index, so obesity does not explain a raised BNP.\n**C. Renal failure** Declining renal function raises natriuretic peptide levels; interpret the value together with the examination and the chest radiograph.\n**D. Polycythemia** Levels rise with worsening anemia; a hemoglobin of 17 is the opposite situation.\n\nReference · Hazzard 8e, pp. 1173–1174.",
     "ref": "Hazzard 8e · p. 1173-1174",
     "images": [],
     "topic": 24,
@@ -200965,7 +200965,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Male sex** Levels increase modestly with age especially in women, not in men."
+          "body": ". Male sex.** Natriuretic peptide concentrations rise modestly with age in both sexes, especially in women. Male sex does not explain the elevation here."
         }
       ],
       [
@@ -201662,7 +201662,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Reduced heart failure hospitalization is a trial outcome proven for specific drugs in heart failure with reduced ejection fraction (HFrEF), and it does not carry over to every member of a drug class.\n\n**Atenolol is not one of the beta blockers proven in HFrEF: carvedilol, bisoprolol and metoprolol succinate are the only three that were studied and shown to improve outcomes, so these are the ones to use.**\n\n**A. Spironolactone** In the Randomized Aldactone Evaluation of Survival trial (New York Heart Association [NYHA] class III–IV, ejection fraction 35% or less), spironolactone reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker cut the composite of cardiovascular death or heart failure hospitalization by 30%.\n**C. Atenolol** The outcome evidence belongs to carvedilol, bisoprolol and metoprolol succinate and is not transferred to other beta blockers.\n**D. Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the risk of death and heart failure hospitalization.\n\nReference · Hazzard 8e, pp. 1179–1181.",
+    "explanation": "Benefit in heart failure with reduced ejection fraction has to be shown for the individual drug. **Atenolol lacks the outcome evidence that supports carvedilol, bisoprolol and extended-release metoprolol succinate in this setting.**\n\n**A. Spironolactone** In the Randomized Aldactone Evaluation of Survival trial (New York Heart Association [NYHA] class III–IV, ejection fraction 35% or less), spironolactone reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. Candesartan** In CHARM-Alternative, in patients intolerant of angiotensin-converting enzyme (ACE) inhibitors, this angiotensin receptor blocker cut the composite of cardiovascular death or heart failure hospitalization by 30%.\n**C. Atenolol** The outcome evidence belongs to carvedilol, bisoprolol and metoprolol succinate and is not transferred to other beta blockers.\n**D. Empagliflozin** In EMPEROR-Reduced, this sodium-glucose cotransporter 2 (SGLT2) inhibitor reduced the risk of death and heart failure hospitalization.\n\nReference · Hazzard 8e, pp. 1179–1181.",
     "ref": "Hazzard 8e · p. 1179-1181",
     "images": [],
     "topic": 18,
@@ -201717,7 +201717,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Reduced heart failure hospitalization is a trial outcome proven for specific drugs in heart failure with reduced ejection fraction (HFrEF), and it does not carry over to every member of a drug class.\n\n**Atenolol is not one of the beta blockers proven in HFrEF: carvedilol, bisoprolol and metoprolol succinate are the only three that were studied and shown to improve outcomes, so these are the ones to use.**\n"
+        "text": "Benefit in heart failure with reduced ejection fraction has to be shown for the individual drug. **Atenolol lacks the outcome evidence that supports carvedilol, bisoprolol and extended-release metoprolol succinate in this setting.**\n"
       },
       {
         "options": [
@@ -206116,7 +206116,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Few drugs have proven clinical-outcome benefits in heart failure with preserved ejection fraction (HFpEF); large trials have yet to clearly demonstrate major benefits for any agent except sodium-glucose cotransporter 2 (SGLT2) inhibitors.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n\n**A. Empagliflozin.** Reduced the composite of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), with a consistent effect regardless of diabetes status.\n**B. Candesartan.** In CHARM-Preserved, mortality did not differ, while candesartan reduced the risk of heart failure hospitalization by 16%—the reverse of this statement.\n**C. Beta-blockers.** In trials with an ejection fraction of at least 50% no benefit was seen, and the data suggested a nonsignificant increase in all-cause mortality; they may still be used for coexisting coronary disease or atrial fibrillation.\n**D. Digoxin.** In the ancillary Digitalis Investigation Group (DIG) trial (ejection fraction above 45%), digoxin had no effect on mortality, and fewer heart failure hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\nKey note: Hazzard says the EMPEROR-Preserved benefit was \"mainly related to a lower risk of hospitalization for heart failure\" (p. 1188), and Table 76-11 states \"All-cause mortality was not significantly reduced in any trial\" (p. 1186), so the book does not support the \"reduces mortality\" part of option A.",
+    "explanation": "Few drugs have proven clinical-outcome benefits in heart failure with preserved ejection fraction (HFpEF); large trials have yet to clearly demonstrate major benefits for any agent except sodium-glucose cotransporter 2 (SGLT2) inhibitors.\n\n**In EMPEROR-Preserved (ejection fraction above 40%), empagliflozin lowered the primary endpoint of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), mainly through a lower risk of heart failure hospitalization.** The effect was consistent in patients with or without diabetes.\n\n**A. Empagliflozin.** Reduced the composite of cardiovascular death or heart failure hospitalization (hazard ratio 0.79), with a consistent effect regardless of diabetes status.\n**B. Candesartan.** In CHARM-Preserved, mortality did not differ, while candesartan reduced the risk of heart failure hospitalization by 16%—the reverse of this statement.\n**C. Beta-blockers.** In trials with an ejection fraction of at least 50% no benefit was seen, and the data suggested a nonsignificant increase in all-cause mortality; they may still be used for coexisting coronary disease or atrial fibrillation.\n**D. Digoxin.** In the ancillary Digitalis Investigation Group (DIG) trial (ejection fraction above 45%), digoxin had no effect on mortality, and fewer heart failure hospitalizations were counterbalanced by more hospitalizations for acute coronary syndromes.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\n\nKey note: The reduction in the combined endpoint was driven mainly by fewer heart-failure admissions. A significant reduction in mortality alone was not established.",
     "ref": "Hazzard 8e · p. 1186-1187",
     "images": [],
     "topic": 18,
@@ -206190,7 +206190,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\nKey note: Hazzard says the EMPEROR-Preserved benefit was \"mainly related to a lower risk of hospitalization for heart failure\" (p. 1188), and Table 76-11 states \"All-cause mortality was not significantly reduced in any trial\" (p. 1186), so the book does not support the \"reduces mortality\" part of option A."
+        "text": "\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11.\n\nKey note: The reduction in the combined endpoint was driven mainly by fewer heart-failure admissions. A significant reduction in mortality alone was not established."
       }
     ]
   },
@@ -210155,7 +210155,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "A sudden change in leakage can result from increased urine production, medications or impaired emptying. **Hypocalcemia is the exception here. The metabolic contributor associated with polyuria is hypercalcemia.**\n\n**A. Hypocalcemia** — Low calcium is not one of the polyuric triggers listed for acute incontinence.\n**B. Hyperglycemia** — Substantial hyperglycemia causes osmotic diuresis and can overwhelm timely access to a toilet.\n**C. Furosemide** — Furosemide increases urine output and can precipitate frequency, urgency and leakage.\n**D. Fecal impaction** — An impacted rectum may interfere with bladder emptying or trigger reflex contractions.\n\nReference · Hazzard 8e, Ch. 47, pp. 702–703, Tables 47-3 and 47-4.",
+    "explanation": "A sudden change in leakage can result from increased urine production, medications or impaired emptying. **Hypocalcemia is the exception here. The metabolic contributor associated with polyuria is hypercalcemia.**\n\n**A. Hypocalcemia** — High calcium can cause polyuria. Low calcium does not produce the characteristic polyuric leakage described here.\n**B. Hyperglycemia** — Substantial hyperglycemia causes osmotic diuresis and can overwhelm timely access to a toilet.\n**C. Furosemide** — Furosemide increases urine output and can precipitate frequency, urgency and leakage.\n**D. Fecal impaction** — An impacted rectum may interfere with bladder emptying or trigger reflex contractions.\n\nReference · Hazzard 8e, Ch. 47, pp. 702–703, Tables 47-3 and 47-4.",
     "ref": "Hazzard 8e · p. 702-703 · Table 47-3,47-4",
     "images": [],
     "topic": 11,
@@ -210173,7 +210173,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypocalcemia** — Low calcium is not one of the polyuric triggers listed for acute incontinence."
+          "body": ". Hypocalcemia** — High calcium can cause polyuria. Low calcium does not produce the characteristic polyuric leakage described here."
         }
       ],
       [
@@ -234329,7 +234329,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Among these choices, PSP is the dementia whose hallmark finding is abnormal saccadic eye movements.** Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n\n**A. Vascular dementia.** Characterized by cerebrovascular risk factors, focal deficits and corresponding vascular neuroimaging rather than characteristic oculomotor palsy.\n**B. Lewy body dementia.** Core features are fluctuations, visual hallucinations, REM (rapid eye movement) sleep behavior disorder and parkinsonism; supranuclear gaze palsy is a relative exclusion for dementia with Lewy bodies.\n**C. Corticobasal dementia.** Presents with asymmetric parkinsonism, apraxia, cortical sensory loss and alien limb; eye movements often show saccadic latency with normal velocity, often horizontal, and vertical gaze palsy can occur, but eye signs are not its hallmark.\n**D. Progressive supranuclear palsy.** Correct: vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings.\n\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4.",
+    "explanation": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Progressive supranuclear palsy is the best fit if examination shows slow vertical saccades or impaired voluntary vertical gaze.** Saccades are normally fast, so their mere presence is not diagnostic. Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n\n**A. Vascular dementia.** Characterized by cerebrovascular risk factors, focal deficits and corresponding vascular neuroimaging rather than characteristic oculomotor palsy.\n**B. Lewy body dementia.** Core features are fluctuations, visual hallucinations, REM (rapid eye movement) sleep behavior disorder and parkinsonism; supranuclear gaze palsy is a relative exclusion for dementia with Lewy bodies.\n**C. Corticobasal dementia.** Presents with asymmetric parkinsonism, apraxia, cortical sensory loss and alien limb; eye movements often show saccadic latency with normal velocity, often horizontal, and vertical gaze palsy can occur, but eye signs are not its hallmark.\n**D. Progressive supranuclear palsy.** Correct: vertical supranuclear gaze palsy (downward gaze palsy is more specific) and slowed vertical saccades are its hallmark eye findings.\n\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4.\n\nKey note: The stem describes rapid saccadic movements. The characteristic abnormality is slowing of vertical saccades or vertical supranuclear gaze palsy.",
     "ref": "Hazzard 8e · p. 992",
     "images": [],
     "topic": 6,
@@ -234374,7 +234374,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Among these choices, PSP is the dementia whose hallmark finding is abnormal saccadic eye movements.** Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n"
+        "text": "Progressive supranuclear palsy (PSP) is a tau disorder in which eye movement abnormalities are the hallmark: vertical supranuclear gaze palsy, slowing of vertical saccades, square-wave jerks, and delayed, hypometric eye movements that are worse on command (saccades) than on pursuit.\n\n**Progressive supranuclear palsy is the best fit if examination shows slow vertical saccades or impaired voluntary vertical gaze.** Saccades are normally fast, so their mere presence is not diagnostic. Look for vertical, especially downward, gaze palsy with a vertical oculocephalic reflex that is preserved early in the disease.\n"
       },
       {
         "options": [
@@ -234397,7 +234397,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4."
+        "text": "\nReference · Hazzard 8e, pp. 941, 991–992, Table 61-4.\n\nKey note: The stem describes rapid saccadic movements. The characteristic abnormality is slowing of vertical saccades or vertical supranuclear gaze palsy."
       }
     ]
   },
@@ -242682,7 +242682,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Neuroleptic sensitivity is a further suggestive feature.\n\n**A. Possible DLB.** Used when there is one core feature without suggestive features, or suggestive features alone; this patient has several core features.\n**B. Probable DLB.** Correct: dementia plus at least two core features (fluctuation, visual hallucinations, REM sleep behavior disorder, spontaneous parkinsonism).\n**C. Probable Parkinson disease dementia.** In Parkinson disease dementia, cognitive decline arises in well-established Parkinson disease, typically years after motor symptoms; a year of cognitive symptoms alone does not qualify.\n**D. Possible Parkinson disease dementia.** Visual hallucinations occur early in DLB, and no long preceding motor Parkinson syndrome is described.\n\nReference · Hazzard 8e, pp. 983–984. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
+    "explanation": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Marked antipsychotic sensitivity further supports the diagnosis.\n\n**A. Possible DLB.** One core feature without an indicative biomarker, or an indicative biomarker without core features, supports possible disease. This patient has several core clinical features.\n**B. Probable DLB.** Correct: dementia plus at least two core features (fluctuation, visual hallucinations, REM sleep behavior disorder, spontaneous parkinsonism).\n**C. Probable Parkinson disease dementia.** In Parkinson disease dementia, cognitive decline arises in well-established Parkinson disease, typically years after motor symptoms; a year of cognitive symptoms alone does not qualify.\n**D. Possible Parkinson disease dementia.** Visual hallucinations occur early in DLB, and no long preceding motor Parkinson syndrome is described.\n\nReference · Hazzard 8e, pp. 983–984. McKeith et al., Neurology 2017, doi:10.1212/WNL.0000000000004058.",
     "ref": "Hazzard 8e · p. 984",
     "images": [],
     "topic": 6,
@@ -242700,7 +242700,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Possible DLB.** Used when there is one core feature without suggestive features, or suggestive features alone; this patient has several core features."
+          "body": ". Possible DLB.** One core feature without an indicative biomarker, or an indicative biomarker without core features, supports possible disease. This patient has several core clinical features."
         }
       ],
       [
@@ -242727,7 +242727,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Neuroleptic sensitivity is a further suggestive feature.\n"
+        "text": "The patient has dementia (needs help with medications and money) with marked fluctuations (Mini-Mental State Examination [MMSE] 18, then 25, and changes during the day), recurrent visual hallucinations, dream enactment (REM [rapid eye movement] sleep behavior disorder) and spontaneous parkinsonism, plus a good donepezil response and severe motor worsening on quetiapine.\n\n**Dementia with two or more core features meets the criteria for probable dementia with Lewy bodies (DLB); this patient has several.** Marked antipsychotic sensitivity further supports the diagnosis.\n"
       },
       {
         "options": [
@@ -243391,7 +243391,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "A left ventricular assist device (LVAD) is mechanical circulatory support for end-stage heart failure, mainly with reduced ejection fraction, that remains refractory to treatment.\n\n**Refer this patient for advanced heart failure assessment for an LVAD, which improves symptoms, exercise tolerance, quality of life and survival in selected patients, including patients in their 70s and early 80s.**\n\n**A. CRT** Cardiac resynchronization therapy (CRT) requires a QRS duration of at least 150 ms, with most benefit in left bundle branch block; her ECG shows no conduction delay.\n**B. LVAD** Repeated admissions and an ejection fraction of 20% despite maximal therapy fit refractory heart failure; comorbidities, frailty and her goals of care, discussed with a palliative care team, decide suitability.\n**C. MitraClip** Her mitral regurgitation is mild; in COAPT the clip helped patients with moderate-to-severe or severe secondary mitral regurgitation despite maximal medical therapy.\n**D. Palliative care alone** Palliative care consultation is part of the LVAD evaluation, but a treatment that can improve her quality of life and survival is still available.\n\nReference · Hazzard 8e, pp. 1184, 1189.",
+    "explanation": "A left ventricular assist device (LVAD) is mechanical circulatory support for end-stage heart failure, mainly with reduced ejection fraction, that remains refractory to treatment.\n\n**Refer this patient for advanced heart failure assessment for an LVAD, which improves symptoms, exercise tolerance, quality of life and survival in selected patients, including patients in their 70s and early 80s.**\n\n**A. Cardiac resynchronization therapy.** This treatment helps selected patients with electrical dyssynchrony, especially left bundle branch block and a markedly prolonged QRS complex. Her electrocardiogram shows no conduction delay.\n**B. LVAD** Repeated admissions and an ejection fraction of 20% despite maximal therapy fit refractory heart failure; comorbidities, frailty and her goals of care, discussed with a palliative care team, decide suitability.\n**C. MitraClip** Her mitral regurgitation is mild; in COAPT the clip helped patients with moderate-to-severe or severe secondary mitral regurgitation despite maximal medical therapy.\n**D. Palliative care alone.** Discuss symptoms and goals alongside the advanced heart failure assessment. Her age alone does not settle whether mechanical support would help her.\n\nReference · Hazzard 8e, pp. 1184, 1189.",
     "ref": "Hazzard 8e · p. 1184,1189",
     "images": [],
     "topic": 18,
@@ -243409,7 +243409,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CRT** Cardiac resynchronization therapy (CRT) requires a QRS duration of at least 150 ms, with most benefit in left bundle branch block; her ECG shows no conduction delay."
+          "body": ". Cardiac resynchronization therapy.** This treatment helps selected patients with electrical dyssynchrony, especially left bundle branch block and a markedly prolonged QRS complex. Her electrocardiogram shows no conduction delay."
         }
       ],
       [
@@ -243430,7 +243430,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Palliative care alone** Palliative care consultation is part of the LVAD evaluation, but a treatment that can improve her quality of life and survival is still available."
+          "body": ". Palliative care alone.** Discuss symptoms and goals alongside the advanced heart failure assessment. Her age alone does not settle whether mechanical support would help her."
         }
       ]
     ],
@@ -243745,7 +243745,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "REM (rapid eye movement) sleep behavior disorder means vivid, often frightening dreams that are acted out verbally or physically; it is a common feature of diseases with alpha-synuclein pathology.\n\n**REM sleep behavior disorder occurs in 85% of dementia with Lewy bodies (DLB) cases but is uncommon in dementias without alpha-synuclein pathology, so it points away from Alzheimer disease.**\n\n**A. Three MMSE points lost annually.** A fall of three Mini-Mental State Examination (MMSE) points per year is typical of Alzheimer disease.\n**B. New difficulty texting.** Loss of a previously mastered instrumental activity can occur with Alzheimer disease or other dementias.\n**C. REM sleep disturbance.** Correct: dream enactment suggests an alpha-synuclein disorder such as DLB.\n**D. Word-finding difficulty.** Impaired word retrieval is typical of the logopenic variant of primary progressive aphasia, usually a language presentation of Alzheimer disease.\n\nReference · Hazzard 8e, pp. 983–984 and 987, Table 63-5.",
+    "explanation": "REM (rapid eye movement) sleep behavior disorder means vivid, often frightening dreams that are acted out verbally or physically; it is a common feature of diseases with alpha-synuclein pathology.\n\n**REM sleep behavior disorder occurs in 85% of dementia with Lewy bodies (DLB) cases but is uncommon in dementias without alpha-synuclein pathology, so it points away from Alzheimer disease.**\n\n**A. Three MMSE points lost annually.** A fall of three Mini-Mental State Examination (MMSE) points per year is typical of Alzheimer disease.\n**B. New difficulty texting.** Loss of a previously mastered instrumental activity can occur with Alzheimer disease or other dementias.\n**C. REM sleep disturbance.** Acting out dreams during rapid eye movement sleep is the informative finding. A nonspecific complaint about sleep would carry less diagnostic weight.\n**D. Word-finding difficulty.** Impaired word retrieval is typical of the logopenic variant of primary progressive aphasia, usually a language presentation of Alzheimer disease.\n\nReference · Hazzard 8e, pp. 983–984, 987, 993, Table 63-5.",
     "ref": "Hazzard 8e · p. 981,984",
     "images": [],
     "topic": 6,
@@ -243777,7 +243777,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". REM sleep disturbance.** Correct: dream enactment suggests an alpha-synuclein disorder such as DLB."
+          "body": ". REM sleep disturbance.** Acting out dreams during rapid eye movement sleep is the informative finding. A nonspecific complaint about sleep would carry less diagnostic weight."
         }
       ],
       [
@@ -243813,7 +243813,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 983–984 and 987, Table 63-5."
+        "text": "\nReference · Hazzard 8e, pp. 983–984, 987, 993, Table 63-5."
       }
     ]
   },
