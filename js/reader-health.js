@@ -62,5 +62,23 @@ self.HazzardHealth = (() => {
     const db=await database();
     return new Promise((resolve,reject)=>{const r=db.transaction(name).objectStore(name).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
   }
-  return {errorType,pathOnly,error,release,rows,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
+  // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().
+  const STORAGE_FULL='Phone storage is full. This change was not saved. Download a backup, then free space.';
+  function isQuota(e){
+    const name=e?.name||e?.cause?.name;
+    return name==='QuotaExceededError'||name==='NS_ERROR_DOM_QUOTA_REACHED'||e?.code===22||e?.cause?.code===22;
+  }
+  function isNetwork(e){
+    const message=typeof e?.message==='string'?e.message:'';
+    return e?.network===true||(e?.name==='TypeError'&&/fetch|network|load failed/i.test(message))||e?.name==='NetworkError';
+  }
+  function plain(e,fallback='Something went wrong. Reload the reader and try again.'){
+    if(isQuota(e))return STORAGE_FULL;
+    if(isNetwork(e))return 'Not saved offline yet. Reconnect and try again.';
+    const message=typeof e?.message==='string'?e.message.trim():'';
+    // Our own Error() messages are written for the reader; script and browser errors are not.
+    if(!message||(e?.name&&e.name!=='Error')||/\b(?:undefined|null|is not a function|is not defined|Unexpected token|JSON\.parse|not valid JSON|properties of)\b/.test(message))return fallback;
+    return message;
+  }
+  return {errorType,pathOnly,error,release,rows,isQuota,isNetwork,plain,STORAGE_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
 })();
