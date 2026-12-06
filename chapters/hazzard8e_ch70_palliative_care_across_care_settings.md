@@ -50,7 +50,7 @@ The fields of geriatrics and palliative care have many common grounds, including
 
 ![Figure 70-1](hazzard8e_ch70_figure-70-1_p1078.webp)
 
-*Figure 70-1, printed p. 1078.*
+*FIGURE 70-1. Intersection of palliative care and geriatrics.*
 
 <a id="p1079"></a>**[p. 1079]**
 
@@ -76,7 +76,7 @@ In addition, frailty increases with age. While there are many different ways to 
 
 ![Figure 70-2](hazzard8e_ch70_figure-70-2_p1080.webp)
 
-*Figure 70-2, printed p. 1080.*
+*FIGURE 70-2. Gaps in palliative care services for older adults.*
 
 “adult failure to thrive” and “debility” as principle *[sic — principal]* diagnoses for hospice eligibility in 2014 despite the Centers of Medicare and Medicaid Services 2009 report indicating a marked increase in the use of these diagnoses.
 
@@ -110,7 +110,7 @@ The ICU is another location in the inpatient setting with the most opportunities
 
 ![Figure 70-3](hazzard8e_ch70_figure-70-3_p1082.webp)
 
-*Figure 70-3, printed p. 1082.*
+*FIGURE 70-3 A. Inpatient criteria: guide for primary teams to prompt palliative care consultation on day of admission. B. Inpatient criteria: guide for primary teams to prompt palliative care consultation on subsequent days of hospital admission.*
 
 symptom assessment, involvement of social work and spiritual care, and regular family meetings to update the patient and family on the status of the patient’s illness. By emphasizing compassionate communication, symptom management, and shared decision making, palliative care can be successfully integrated for critically ill patients at all stages of illness.
 
@@ -124,7 +124,7 @@ Many older adults with complex care needs are living and now also dying in the c
 
 ![Figure 70-4](hazzard8e_ch70_figure-70-4_p1083.webp)
 
-*Figure 70-4, printed p. 1083.*
+*FIGURE 70-4. Palliative care delivery models in the community.*
 
 ## PALLIATIVE CARE IN THE CLINIC
 

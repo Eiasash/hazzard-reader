@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v438'; // Book text checked against the marked book for the remaining 76 chapters.
+const CACHE_VERSION = 'v439'; // Exam tags name the paper; one copy of each fact in Quick revision; Home and Practice updates.
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
