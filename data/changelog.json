@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v453",
+      "date": "2026-12-06",
+      "changes": [
+        "If part of the reader fails to load when it starts (for example a brief server error), it now shows a plain message with a Retry button instead of an empty page; the Back and Forward buttons no longer stop the start when navigation could not load"
+      ]
+    },
+    {
       "version": "v452",
       "date": "2026-12-06",
       "changes": [
