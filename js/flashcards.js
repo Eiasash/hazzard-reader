@@ -342,7 +342,7 @@ window.HazzardFlashcards = (() => {
         loadCards(),
         next.order === 'missed' ? loadBank() : null,
         loadYieldOrder(),
-        HazzardStorage.readyOrTimeout
+        HazzardStorage.ready
       ]);
       if (request !== currentRequest || !isShowing()) return;
       const cards=[...personalCards(),...bundled];

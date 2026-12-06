@@ -535,3 +535,5 @@ body.marking abbr.study-abbr {cursor:inherit}
 /* Storage notice (with Discard note) above a full-page Settings or Notebook pane: clear the fixed header; the pane below then needs no second gap. */
 body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]){padding-block-start:calc(var(--vv-top,0px) + 50px);padding-inline:clamp(14px,4vw,28px)}
 body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~ [data-pane]:not([hidden]){padding-block-start:8px}
+.backup-kept{margin-block:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:12px}
+.backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
