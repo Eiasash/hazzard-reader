@@ -16,9 +16,11 @@ Study summary of Chapter 50; the book and the full chapter are the reference.
 - Usual walking speed should generally be at least **1 m/s**; the chapter illustrates a **4-m** walk in under **4 seconds** (p750).
 - Even in people who report no mobility problems, gait speed below **1.0 m/s** is associated with an increased risk of death (p746).
 - Gait aid use, speed below **1 m/s**, short steps or asymmetry indicate a need for closer assessment (p751).
+- Current practice (not the book): for fall risk, the World Falls Guidelines recommend gait speed with a cut-off of slower than 0.8 m/s (or, as an alternative, Timed Up and Go longer than 15 seconds) to identify people who need a falls assessment or intervention (World Falls Guidelines, 2022).
 - For apparently normal walkers, higher-level tests include a **30-second** single-foot stand, tandem walking or over **450–500 m** in **6 minutes** (p751).
 - Performance tests measure capacity under test conditions, not actual daily activity; standardize instructions and consider cooperation and fluctuating performance (p745).
 - Falls Efficacy Scale: each item runs from 1 (great confidence) to 10 (no confidence), and a total above **80** signals increased fall risk; the ABC scale runs the other way, with 100 as complete confidence (p745).
+- Current practice (not the book): the World Falls Guidelines recommend measuring concern about falling with the Falls Efficacy Scale-International (FES-I): 16 items each scored 1 (not at all concerned) to 4 (very concerned), total 16 to 64, higher meaning more concern (16-19 low, 20-27 moderate, 28-64 high); the 7-item Short FES-I runs 7 to 28 (14-28 high concern) (World Falls Guidelines, 2022; FES-I, Delbaere et al., 2010).
 
 **Management**
 - Address impairments while practicing mobility tasks; combine strength, balance, endurance and flexibility training as needed (p755).

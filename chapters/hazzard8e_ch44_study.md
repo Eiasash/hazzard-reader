@@ -32,6 +32,8 @@ Peripheral arterial tone–based home devices are not validated for central apne
 
 Continuous positive airway pressure (CPAP) is usually titrated between **5 and 20 cm H2O**, and observational studies found it well tolerated above **age 80** and in mild-to-moderate dementia (<a href="?chapter=44#p649">p649</a>).
 
+- Current practice (not the book): tirzepatide, a once-weekly injection (10 or 15 mg in the trials), is the first drug approved in the US by the Food and Drug Administration (FDA) for moderate to severe obstructive sleep apnea in adults with obesity, used with a reduced-calorie diet and more physical activity. In the 52-week SURMOUNT-OSA trials the apnea-hypopnea index (AHI) fell by 25–29 events/hour versus about 5 events/hour with placebo (FDA approval, December 2024; Malhotra et al., New England Journal of Medicine, 2024).
+
 An estimated **50% to 70%** of all adult patients remain adherent to CPAP therapy at **1 year** (<a href="?chapter=44#p649">p649</a>).
 
 Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an **ejection fraction below 45%** and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>).
@@ -100,11 +102,15 @@ NREM parasomnias can involve behaviors during incomplete awakening. Ask about ti
 
 CBT-I is first-line treatment for all adults with insomnia (<a href="?chapter=44#p659">p659</a>).
 
+- Current practice (not the book): cognitive behavioral therapy for insomnia (CBT-I) alone remains the preferred first treatment. If an insomnia medication is used, the American Academy of Sleep Medicine (AASM) suggests combining it with CBT-I rather than giving the medication alone, and suggests against adding a medication when CBT-I alone can be used (both conditional, low certainty of evidence) (AASM combination treatment guideline, 2026).
+
 In sleep restriction therapy, initial time in bed is set to average sleep time **plus 15 minutes** (with a fixed rise time and no daytime naps); once sleep efficiency reaches **80% to 85%**, bedtime is moved **15 minutes** earlier until reaching roughly **8 hours** (<a href="?chapter=44#p662">p662</a>).
 
 Benzodiazepine side effects include confusion, falls, rebound insomnia, tolerance, and withdrawal symptoms on discontinuation (p659).
 
 **Insomnia pharmacotherapy** (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p661">661</a>, <a href="?chapter=44#book-table-44-5">Table 44-5</a>). Benzodiazepines shorten sleep latency by approximately **10 minutes** on average and increase total sleep time by **30 to 60 minutes**, but all are Beers-listed and long-acting agents such as flurazepam and quazepam should be avoided (<a href="?chapter=44#p659">p659</a>). Temazepam starts at **7.5 mg** (usual dose **7.5 to 30 mg**, half-life **8.8 hours**) and carries risks of psychomotor impairment and falls, while eszopiclone starts at **1 mg** (usual dose **1 to 2 mg**, half-life **6 hours**) and requires avoiding high-fat meals and monitoring for unpleasant taste and headache (<a href="?chapter=44#p660">p660</a>). Zolpidem (**5 mg**) and zaleplon (**5 to 10 mg**) have rapid onset, must be taken immediately before bed, are Beers-listed, and can rarely be associated with complex sleep behaviors such as sleep eating or driving (<a href="?chapter=44#p655">p655</a>, <a href="?chapter=44#p659">p659</a>). Ramelteon (a melatonin receptor type 1 and type 2 [MT1/MT2] agonist) causes fewer side effects, although its lack of amnestic properties makes it somewhat less effective for subjective sleep improvement (<a href="?chapter=44#p659">pp659</a>–<a href="?chapter=44#p660">660</a>). Suvorexant and lemborexant are dual orexin receptor antagonists; for suvorexant in mild-to-moderate Alzheimer dementia with insomnia, Hazzard describes a trial of **277** participants showing roughly **30 minutes** more sleep after **2 weeks** (<a href="?chapter=44#p660">p660</a>). Low-dose doxepin (**3 to 6 mg**, versus **100 to 300 mg/day** used for depression) is more attractive for sleep-maintenance problems than for sleep onset (<a href="?chapter=44#p661">p661</a>). In one study of nondepressed patients, trazodone's short-term sleep benefit dissipated after **2 weeks**; diphenhydramine should be avoided as primary therapy (long half-life, next-day sedation, rapid tolerance, dry mouth, urinary retention, delirium, and cognitive impairment), the AASM does not recommend melatonin or valerian, and kava is avoided because of hepatotoxicity (<a href="?chapter=44#p661">p661</a>).
+
+- Current practice (not the book): complex sleep behaviors with eszopiclone, zaleplon or zolpidem (sleepwalking, sleep driving and other activities while not fully awake) now carry a boxed warning because of serious injuries, and these drugs are contraindicated in anyone who has previously had such an episode (US Food and Drug Administration [FDA] safety communication, 2019).
 
 Trazodone has been associated with daytime sleepiness, headache, and orthostatic hypotension as well as priapism (p661).
 
@@ -184,6 +190,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 - Sleep-disordered breathing can be diagnosed when the AHI is greater than **15**, or greater than **5** with significant symptoms or related comorbidities; an AHI greater than **30** generally indicates severe SDB (<a href="?chapter=44#p645">p645</a>).
 
 - **Positive airway pressure** is the first-line treatment for SDB; CPAP pressure is usually between **5 and 20 cm H2O** (<a href="?chapter=44#p649">p649</a>).
+- Current practice (not the book): tirzepatide, a once-weekly injection (10 or 15 mg in the trials), is the first drug approved in the US by the Food and Drug Administration (FDA) for moderate to severe obstructive sleep apnea in adults with obesity, used with a reduced-calorie diet and more physical activity. In the 52-week SURMOUNT-OSA trials the apnea-hypopnea index (AHI) fell by 25–29 events/hour versus about 5 events/hour with placebo (FDA approval, December 2024; Malhotra et al., New England Journal of Medicine, 2024).
 - When **CPAP** is poorly tolerated, adherence may improve with **early follow-up**, education, **humidification**, attention to **interface comfort**, expiratory pressure relief and desensitization; **surgery** (most commonly uvulopalatopharyngoplasty) is an alternative therapy with variable success (<a href="?chapter=44#p649">p649</a>–<a href="?chapter=44#p650">p650</a>). *Asked May 2024 Basic.*
 
 - Adaptive servo-ventilation for central sleep apnea in heart failure with **ejection fraction below 45%** carried greater mortality; Hazzard generally advises against it in this group (<a href="?chapter=44#p649">p649</a>).
@@ -233,6 +240,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 - Polysomnography is **not necessary** to evaluate insomnia; obtain a sleep study if a comorbid sleep condition is suspected (<a href="?chapter=44#p658">p658</a>).
 
 - Behavioral treatment (**CBT-I**) is the recommended first-line treatment for insomnia in all adults; sleep hygiene used alone is not generally effective for chronic insomnia (<a href="?chapter=44#p661">p661</a>).
+- Current practice (not the book): cognitive behavioral therapy for insomnia (CBT-I) alone remains the preferred first treatment. If an insomnia medication is used, the American Academy of Sleep Medicine (AASM) suggests combining it with CBT-I rather than giving the medication alone, and suggests against adding a medication when CBT-I alone can be used (both conditional, low certainty of evidence) (AASM combination treatment guideline, 2026).
 
 - Stimulus control: get out of bed if not asleep within **20 minutes** (<a href="?chapter=44#p662">p662</a>).
 
@@ -247,6 +255,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 **Beers criteria (not Hazzard)**
 
 - Z-drugs give only **limited improvement in sleep latency and duration**, with clinically important risks of delirium, falls and fractures (AGS Beers Criteria, 2019). *Asked 2020.*
+- Current practice (not the book): complex sleep behaviors with eszopiclone, zaleplon or zolpidem (sleepwalking, sleep driving and other activities while not fully awake) now carry a boxed warning because of serious injuries, and these drugs are contraindicated in anyone who has previously had such an episode (US Food and Drug Administration [FDA] safety communication, 2019).
 
 - Current practice (not the book): Beers 2023 still avoids benzodiazepines and Z-drugs; AGS Alternatives 2025 puts in-person or digital CBT-I first-line; if it fails, short-term low-dose doxepin (≤6 mg), dual orexin receptor antagonists or ramelteon are potentially safer; insufficient evidence for trazodone, mirtazapine or melatonin. *Asked 2020.*
 

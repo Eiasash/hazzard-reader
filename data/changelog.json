@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v431",
+      "date": "2026-12-06",
+      "changes": [
+        "Where a guideline or paper behind an exam-tested book line has a newer version, the line beside it now says what changed, as \"Current practice (not the book): ... (source, year)\", read from the source itself and checked by a second reader: falls (World Falls Guidelines 2022, Cochrane 2023), pressure injuries (International Guideline, 4th edition), delirium (SCCM 2025, APA 2025, EAPC 2024), dementia (blood biomarker guideline 2025, EU limits on lecanemab and donanemab, VasCog-2-WSO 2025, US POINTER), incontinence, Parkinson disease and sleep, COPD, pneumonia, influenza and vaccines, stroke and rehabilitation, osteoporosis and frailty, psychotropics (Beers 2023), heart failure, atrial fibrillation and hypertension, diabetes, thyroid and adrenal. The book line stays; the exam is set on the book",
+        "32 official explanations gained the matching current-practice line"
+      ]
+    },
+    {
       "version": "v430",
       "date": "2026-12-06",
       "changes": [

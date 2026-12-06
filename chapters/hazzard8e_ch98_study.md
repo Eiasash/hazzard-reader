@@ -126,6 +126,7 @@ After a benign aspirate, Hazzard advises ultrasound in **12–18 months**, then 
 
 - Thyroid cancer incidence peaks at ages **65 to 69** (**29.6 per 100,000**), and 5-year survival is **98%** at ages **50 to 64**, **97%** at ages **65 to 74**, and **88%** at age **75 and older** (p1556).
 - Lobectomy (instead of total thyroidectomy) is an option for tumors **1-4 cm** without extrathyroidal extension or node involvement (p1556).
+- Current practice (not the book): The 2025 American Thyroid Association (ATA) guideline makes lobectomy the usual first operation for thyroid cancer of 2 cm or less without gross extrathyroidal extension or metastases, says lobectomy may be preferred for low-risk one-sided cancer over 2 cm and up to 4 cm, and accepts active ultrasound surveillance without surgery for selected papillary cancers of 1 cm or less without nodes or metastases (ATA differentiated thyroid cancer guideline, 2025, recommendations 11 and 15).
 - **Anaplastic** thyroid carcinoma carries the worst prognosis among thyroid cancers, with a mean age at diagnosis of **65 years** and a median survival of only **5 months** (p1556).
 - In medullary thyroid carcinoma, radioactive iodine has no effect because C-cells lack the sodium-iodide symporter, and all patients require *RET* germline testing (p1556).
 
