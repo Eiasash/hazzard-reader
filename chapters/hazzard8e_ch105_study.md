@@ -268,11 +268,11 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Current practice (not the book): for suspected aspiration pneumonia, avoid routinely adding anaerobic coverage unless a lung abscess or empyema is suspected (ATS/IDSA CAP guideline, 2019).
 
-- Empiric late HAP (**5 days or more**) or HAP with risk factors: **ceftazidime or cefepime**, imipenem, meropenem or piperacillin-tazobactam, plus ciprofloxacin, levofloxacin, amikacin or tobramycin, with or without linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>). *Asked June 2026 Basic.*
+- Empiric late HAP (**5 days or more**) or HAP with risk factors: **ceftazidime or cefepime**, imipenem, meropenem or piperacillin-tazobactam, plus ciprofloxacin, levofloxacin, amikacin or tobramycin, with or without linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>); both ceftazidime and cefepime are used for **Pseudomonas**: cefepime is a directed Pseudomonas drug (<a href="?chapter=105#p1688">p1688</a>) and ceftazidime is advised for a severe COPD exacerbation with Pseudomonas risk factors (<a href="?chapter=81#p1260">p1260</a>). *Asked June 2026 Basic.*
 
 - Directed therapy for **Pseudomonas aeruginosa**: piperacillin-tazobactam, imipenem, meropenem or cefepime, plus levofloxacin, ciprofloxacin, amikacin or tobramycin (<a href="?chapter=105#p1688">p1688</a>). *Asked June 2026 Basic.*
 
-- Directed therapy for ESBL-producing Enterobacteriaceae is **ertapenem**; for MRSA, add linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>).
+- Directed therapy for ESBL-producing Enterobacteriaceae is **ertapenem**; for MRSA, add linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>). Risk factors for ESBL-producing Enterobacteriaceae are **previous antibiotics**, hemodialysis, a long-term urinary catheter, long-stay residence, **recent hospitalization**, diabetes and recurrent urinary tract infections (<a href="?chapter=105#p1682">p1682</a>). *Asked May 2024.*
 
 - Current practice (not the book): for ESBL-producing Enterobacterales infections outside the urinary tract, IDSA (antimicrobial-resistance guidance, July 2026) prefers a carbapenem; in critical illness or hypoalbuminemia, meropenem or imipenem-cilastatin is preferred to ertapenem.
 
@@ -291,6 +291,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 - TB in older adults often lacks the classic upper-lobe picture: less cavitation, many cases in the **middle or lower lobes**, a high risk of disseminated or extrapulmonary forms, and, in the United States, more miliary TB and tuberculous meningitis (<a href="?chapter=105#p1692">pp1692</a>–<a href="?chapter=105#p1693">1693</a>).
 
 - For a two-step tuberculin skin test, after an initial negative result (**less than 10 mm**), repeat at **2 weeks**; a positive reaction is **10 mm or more** with an increase of **6 mm or more** over the first test (<a href="?chapter=105#p1693">p1693</a>).
+- A **false-positive tuberculin skin test (TST)** occurs with cross-reaction to nontuberculous mycobacteria and in people who received the **BCG (bacillus Calmette-Guerin) vaccine** (<a href="?chapter=105#p1693">p1693</a>). *Asked June 2025.*
 
 - Older adults generally receive chemoprophylaxis only when the Mantoux induration rises by **15 mm or more** over a prior negative test (<a href="?chapter=105#p1694">p1694</a>).
 
