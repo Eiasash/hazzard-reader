@@ -68846,7 +68846,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Reduced renal clearance increases colchicine toxicity, and NSAIDs can further impair kidney function. At a creatinine clearance of 22 mL/min, **reduce colchicine, monitor for toxicity and avoid NSAIDs.**\n\n**A. Usual colchicine and lower-dose NSAID** — Colchicine can accumulate, and a smaller NSAID dose still carries renal risk at this clearance.\n**B. Lower-dose colchicine and usual NSAID** — The colchicine adjustment is appropriate. NSAID exposure still risks acute kidney injury or further decline.\n**C. Avoid colchicine and reduce the NSAID** — At a creatinine clearance of 22 mL/min, reduce colchicine exposure and monitor for toxicity. NSAIDs can worsen kidney function and should be avoided.\n**D. Lower-dose colchicine and avoid NSAIDs** — Monitor for gastrointestinal, neuromuscular and bone marrow toxicity with colchicine.\n\nReference · 2023 American Geriatrics Society Beers Criteria, p. 2073, Table 6.",
+    "explanation": "Reduced renal clearance increases colchicine toxicity, and nonsteroidal anti-inflammatory drugs (NSAIDs) can further impair kidney function. The 2023 American Geriatrics Society Beers Criteria (Table 6) set a creatinine clearance threshold of 30 mL/min for both drugs: reduce the colchicine dose and monitor for adverse effects, and avoid NSAIDs. At a creatinine clearance of 22 mL/min, **reduce colchicine, monitor for toxicity and avoid NSAIDs.**\n\n**A. Usual colchicine and lower-dose NSAID** — Colchicine can accumulate, and a smaller NSAID dose still carries renal risk at this clearance.\n**B. Lower-dose colchicine and usual NSAID** — The colchicine adjustment is appropriate. NSAID exposure still risks acute kidney injury or further decline.\n**C. Avoid colchicine and reduce the NSAID** — At a creatinine clearance of 22 mL/min, reduce colchicine exposure and monitor for toxicity. NSAIDs can worsen kidney function and should be avoided.\n**D. Lower-dose colchicine and avoid NSAIDs** — Monitor for gastrointestinal, neuromuscular and bone marrow toxicity with colchicine.\n\nReference · 2023 American Geriatrics Society Beers Criteria, p. 2073, Table 6.",
     "ref": "AGS 2023 Beers Criteria, Table 6, p2073.",
     "images": [],
     "topic": 41,
@@ -68894,7 +68894,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Reduced renal clearance increases colchicine toxicity, and NSAIDs can further impair kidney function. At a creatinine clearance of 22 mL/min, **reduce colchicine, monitor for toxicity and avoid NSAIDs.**\n"
+        "text": "Reduced renal clearance increases colchicine toxicity, and nonsteroidal anti-inflammatory drugs (NSAIDs) can further impair kidney function. The 2023 American Geriatrics Society Beers Criteria (Table 6) set a creatinine clearance threshold of 30 mL/min for both drugs: reduce the colchicine dose and monitor for adverse effects, and avoid NSAIDs. At a creatinine clearance of 22 mL/min, **reduce colchicine, monitor for toxicity and avoid NSAIDs.**\n"
       },
       {
         "options": [
@@ -77651,7 +77651,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Zolpidem is a nonbenzodiazepine hypnotic acting at benzodiazepine receptors. **It provides little improvement in sleep latency or duration and carries risks similar to benzodiazepines in older adults.**\n\n**A. Substantial improvement and fewer falls** — Sleep improves only slightly, and falls, fractures and delirium remain concerns with Z-drugs.\n**B. Substantial improvement and less cognitive impairment** — Cognitive adverse effects, including delirium, remain possible despite the different chemical class.\n**C. Minimal improvement with similar adverse events** — A small sleep benefit comes at the cost of risks that matter particularly after a fall.\n**D. Minimal improvement with risk mainly from benzodiazepines** — Zolpidem itself contributes to adverse events, including falls, fractures and emergency visits.\n\nReference · 2023 AGS Beers Criteria, Table 2, p. 2060.",
+    "explanation": "Zolpidem is a nonbenzodiazepine hypnotic acting at benzodiazepine receptors. **The 2023 American Geriatrics Society Beers Criteria find that Z-drugs such as zolpidem provide little improvement in sleep latency or duration and carry risks similar to benzodiazepines in older adults.** Hazzard 8e (p. 659) gives the earlier rule: nonbenzodiazepine benzodiazepine receptor agonists likely have efficacy similar to benzodiazepines but a somewhat better side-effect profile, and they are relatively well tolerated in healthy older adults without comorbidities.\n\n**A. Substantial improvement and fewer falls** — Sleep improves only slightly, and falls, fractures and delirium remain concerns with Z-drugs.\n**B. Substantial improvement and less cognitive impairment** — Cognitive adverse effects, including delirium, remain possible despite the different chemical class.\n**C. Minimal improvement with similar adverse events** — A small sleep benefit comes at the cost of risks that matter particularly after a fall.\n**D. Minimal improvement with risk mainly from benzodiazepines** — Zolpidem itself contributes to adverse events, including falls, fractures and emergency visits.\n\nReference · 2023 AGS Beers Criteria, Table 2, p. 2060; Hazzard 8e, p. 659.",
     "ref": "AGS Beers Criteria 2023 — pp 2060",
     "images": [],
     "topic": 4,
@@ -77702,7 +77702,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Zolpidem is a nonbenzodiazepine hypnotic acting at benzodiazepine receptors. **It provides little improvement in sleep latency or duration and carries risks similar to benzodiazepines in older adults.**\n"
+        "text": "Zolpidem is a nonbenzodiazepine hypnotic acting at benzodiazepine receptors. **The 2023 American Geriatrics Society Beers Criteria find that Z-drugs such as zolpidem provide little improvement in sleep latency or duration and carry risks similar to benzodiazepines in older adults.** Hazzard 8e (p. 659) gives the earlier rule: nonbenzodiazepine benzodiazepine receptor agonists likely have efficacy similar to benzodiazepines but a somewhat better side-effect profile, and they are relatively well tolerated in healthy older adults without comorbidities.\n"
       },
       {
         "options": [
@@ -77725,7 +77725,7 @@
         ]
       },
       {
-        "text": "\nReference · 2023 AGS Beers Criteria, Table 2, p. 2060."
+        "text": "\nReference · 2023 AGS Beers Criteria, Table 2, p. 2060; Hazzard 8e, p. 659."
       }
     ]
   },
@@ -79482,7 +79482,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "The renal threshold depends on the specific analgesic. **At a creatinine clearance of 24 mL/min, avoid duloxetine.**\n\n**A. Start pregabalin at the usual maintenance dose** — Pregabalin needs dose reduction below 60 mL/min because CNS effects increase.\n**B. Avoid duloxetine at this degree of renal impairment** — Duloxetine is on the avoid list below 30 mL/min, in part because gastrointestinal adverse effects increase.\n**C. Start gabapentin at the usual maintenance dose** — Gabapentin also needs renal adjustment below 60 mL/min.\n**D. Prescribe extended-release tramadol** — Below 30 mL/min avoid extended-release tramadol. Immediate-release tramadol, if used, needs a reduced dose.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073.",
+    "explanation": "The renal threshold depends on the specific analgesic. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding duloxetine and extended-release tramadol below a creatinine clearance of 30 mL/min and reducing gabapentin and pregabalin doses below 60 mL/min. Hazzard 8e (p. 1063) gives the earlier rule: Table 68-8 lists gabapentin and pregabalin as contraindicated in those with renal impairment, to be started at the lowest dose, titrated gradually and avoided with concurrent opioid use. **At a creatinine clearance of 24 mL/min, avoid duloxetine.**\n\n**A. Start pregabalin at the usual maintenance dose** — Pregabalin needs dose reduction below 60 mL/min because central nervous system effects increase.\n**B. Avoid duloxetine at this degree of renal impairment** — Duloxetine is on the avoid list below 30 mL/min, in part because gastrointestinal adverse effects increase.\n**C. Start gabapentin at the usual maintenance dose** — Gabapentin also needs renal adjustment below 60 mL/min.\n**D. Prescribe extended-release tramadol** — Below 30 mL/min avoid extended-release tramadol. Immediate-release tramadol, if used, needs a reduced dose.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1063.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 14,
@@ -79503,7 +79503,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start pregabalin at the usual maintenance dose** — Pregabalin needs dose reduction below 60 mL/min because CNS effects increase."
+          "body": ". Start pregabalin at the usual maintenance dose** — Pregabalin needs dose reduction below 60 mL/min because central nervous system effects increase."
         }
       ],
       [
@@ -79530,7 +79530,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The renal threshold depends on the specific analgesic. **At a creatinine clearance of 24 mL/min, avoid duloxetine.**\n"
+        "text": "The renal threshold depends on the specific analgesic. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding duloxetine and extended-release tramadol below a creatinine clearance of 30 mL/min and reducing gabapentin and pregabalin doses below 60 mL/min. Hazzard 8e (p. 1063) gives the earlier rule: Table 68-8 lists gabapentin and pregabalin as contraindicated in those with renal impairment, to be started at the lowest dose, titrated gradually and avoided with concurrent opioid use. **At a creatinine clearance of 24 mL/min, avoid duloxetine.**\n"
       },
       {
         "options": [
@@ -79553,7 +79553,7 @@
         ]
       },
       {
-        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073."
+        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1063."
       }
     ]
   },
@@ -79753,7 +79753,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "An update to a prescribing list may omit a medicine because prescribing patterns or market availability changed. Omission alone is no evidence of cognitive safety.\n\n**Ranitidine had left the U.S. market by the 2023 update.** Its classification as potentially inappropriate persisted despite the omission.\n\n**A. The omission means ranitidine can replace other H2 blockers when delirium risk is high.** The 2023 table records a market withdrawal. Removal from the list supplies no comparative safety finding for ranitidine.\n**B. Moved into the opioid warning.** Ranitidine is an H2-receptor antagonist. The opioid delirium warning concerns a different drug class.\n**C. Market withdrawal.** The lack of U.S. availability at the time explains the omission while preserving the prior concern about delirium.\n**D. Continue the lowest dose and monitor.** Removing its name supplied no new recommendation that low-dose ranitidine should be continued during delirium.\n\nReference · 2023 AGS Beers Criteria, Tables 3 and 8, pp. 2066, 2075–2076.",
+    "explanation": "An update to a prescribing list may omit a medicine because prescribing patterns or market availability changed. Omission alone is no evidence of cognitive safety. The 2023 American Geriatrics Society Beers Criteria list ranitidine in Table 8 as removed from the U.S. market and state that drugs removed for unavailability in the U.S. are still considered potentially inappropriate under the 2019 recommendations. Hazzard 8e (p. 883) gives the earlier rule: Table 58-2, taken from the 2019 Beers Criteria, names ranitidine with cimetidine, famotidine and nizatidine among the H2-receptor antagonists that can cause or worsen delirium.\n\n**Ranitidine had left the U.S. market by the 2023 update.** Its classification as potentially inappropriate persisted despite the omission.\n\n**A. The omission means ranitidine can replace other H2 blockers when delirium risk is high.** The 2023 table records a market withdrawal. Removal from the list supplies no comparative safety finding for ranitidine.\n**B. Moved into the opioid warning.** Ranitidine is an H2-receptor antagonist. The opioid delirium warning concerns a different drug class.\n**C. Market withdrawal.** The lack of U.S. availability at the time explains the omission while preserving the prior concern about delirium.\n**D. Continue the lowest dose and monitor.** Removing its name supplied no new recommendation that low-dose ranitidine should be continued during delirium.\n\nReference · 2023 AGS Beers Criteria, Tables 3 and 8, pp. 2066, 2075–2076; Hazzard 8e, p. 883.",
     "ref": "AGS Beers 2023 · pp. 2066, 2075–2076; Tables 3 and 8",
     "images": [],
     "topic": 8,
@@ -79803,7 +79803,7 @@
     ],
     "explanationParts": [
       {
-        "text": "An update to a prescribing list may omit a medicine because prescribing patterns or market availability changed. Omission alone is no evidence of cognitive safety.\n\n**Ranitidine had left the U.S. market by the 2023 update.** Its classification as potentially inappropriate persisted despite the omission.\n"
+        "text": "An update to a prescribing list may omit a medicine because prescribing patterns or market availability changed. Omission alone is no evidence of cognitive safety. The 2023 American Geriatrics Society Beers Criteria list ranitidine in Table 8 as removed from the U.S. market and state that drugs removed for unavailability in the U.S. are still considered potentially inappropriate under the 2019 recommendations. Hazzard 8e (p. 883) gives the earlier rule: Table 58-2, taken from the 2019 Beers Criteria, names ranitidine with cimetidine, famotidine and nizatidine among the H2-receptor antagonists that can cause or worsen delirium.\n\n**Ranitidine had left the U.S. market by the 2023 update.** Its classification as potentially inappropriate persisted despite the omission.\n"
       },
       {
         "options": [
@@ -79826,7 +79826,7 @@
         ]
       },
       {
-        "text": "\nReference · 2023 AGS Beers Criteria, Tables 3 and 8, pp. 2066, 2075–2076."
+        "text": "\nReference · 2023 AGS Beers Criteria, Tables 3 and 8, pp. 2066, 2075–2076; Hazzard 8e, p. 883."
       }
     ]
   },
@@ -91264,7 +91264,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Duloxetine is an SNRI used for neuropathic pain. **A creatinine clearance of 24 mL/min is below the 30 mL/min avoidance threshold.**\n\n**A. Start the usual dose and monitor kidney function during treatment** Later laboratory surveillance cannot make an initial usual dose appropriate in this range.\n**B. Start a low dose and increase it gradually during treatment** Slow titration helps tolerability in other settings. Here the recommendation is avoidance.\n**C. Avoid duloxetine in the range of kidney function described** Choose an alternative that can be individualized for kidney function and fall risk.\n**D. Give duloxetine intermittently while retaining the usual dose per administration** Intermittent use at the usual dose is not the recommended renal adjustment for duloxetine.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073.",
+    "explanation": "Duloxetine is a serotonin–norepinephrine reuptake inhibitor (SNRI) used for neuropathic pain. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding it when creatinine clearance is below 30 mL/min because gastrointestinal adverse effects such as nausea and diarrhea increase. **A creatinine clearance of 24 mL/min is below the 30 mL/min avoidance threshold.**\n\n**A. Start the usual dose and monitor kidney function during treatment** Later laboratory surveillance cannot make an initial usual dose appropriate in this range.\n**B. Start a low dose and increase it gradually during treatment** Slow titration helps tolerability in other settings. Here the recommendation is avoidance.\n**C. Avoid duloxetine in the range of kidney function described** Choose an alternative that can be individualized for kidney function and fall risk.\n**D. Give duloxetine intermittently while retaining the usual dose per administration** Intermittent use at the usual dose is not the recommended renal adjustment for duloxetine.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 14,
@@ -91312,7 +91312,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Duloxetine is an SNRI used for neuropathic pain. **A creatinine clearance of 24 mL/min is below the 30 mL/min avoidance threshold.**\n"
+        "text": "Duloxetine is a serotonin–norepinephrine reuptake inhibitor (SNRI) used for neuropathic pain. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding it when creatinine clearance is below 30 mL/min because gastrointestinal adverse effects such as nausea and diarrhea increase. **A creatinine clearance of 24 mL/min is below the 30 mL/min avoidance threshold.**\n"
       },
       {
         "options": [
@@ -94656,7 +94656,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "NSAIDs can reduce the kidney's ability to maintain filtration. At a creatinine clearance of 28 mL/min, **stop systemic diclofenac because of the risk of acute injury and further renal decline.**\n\n**A. Reduce each oral dose** Below 30 mL/min the renal recommendation is to avoid systemic NSAIDs. A smaller scheduled dose still exposes the kidney.\n**B. Discontinue diclofenac** Her clearance falls below the threshold. Review analgesia and evaluate her new confusion as a separate postoperative problem.\n**C. Give it parenterally** The renal recommendation covers both oral and parenteral NSAIDs.\n**D. Switch to a COX-2 selective NSAID** COX-2 selective drugs are included in the same renal precaution.\n\nReference · American Geriatrics Society 2023 Beers Criteria, Table 6, p. 2073, NSAIDs and footnote a.",
+    "explanation": "Nonsteroidal anti-inflammatory drugs (NSAIDs) can reduce the kidney's ability to maintain filtration. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding oral and parenteral NSAIDs, including cyclooxygenase-2 (COX-2) selective agents such as celecoxib, when creatinine clearance is below 30 mL/min. Hazzard 8e (p. 1062) gives the earlier rule: COX-2-selective NSAIDs such as celecoxib reduce inflammation and pain while sparing patients the organ toxicity of other NSAIDs, though they are not risk-free and still carry cardiovascular risk, and the book gives no creatinine clearance cut-off. At a creatinine clearance of 28 mL/min, **stop systemic diclofenac because of the risk of acute injury and further renal decline.**\n\n**A. Reduce each oral dose** Below 30 mL/min the renal recommendation is to avoid systemic NSAIDs. A smaller scheduled dose still exposes the kidney.\n**B. Discontinue diclofenac** Her clearance falls below the threshold. Review analgesia and evaluate her new confusion as a separate postoperative problem.\n**C. Give it parenterally** The renal recommendation covers both oral and parenteral NSAIDs.\n**D. Switch to a COX-2 selective NSAID** COX-2 selective drugs are included in the same renal precaution.\n\nReference · American Geriatrics Society 2023 Beers Criteria, Table 6, p. 2073, NSAIDs and footnote a; Hazzard 8e, p. 1062.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 38,
@@ -94704,7 +94704,7 @@
     ],
     "explanationParts": [
       {
-        "text": "NSAIDs can reduce the kidney's ability to maintain filtration. At a creatinine clearance of 28 mL/min, **stop systemic diclofenac because of the risk of acute injury and further renal decline.**\n"
+        "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) can reduce the kidney's ability to maintain filtration. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding oral and parenteral NSAIDs, including cyclooxygenase-2 (COX-2) selective agents such as celecoxib, when creatinine clearance is below 30 mL/min. Hazzard 8e (p. 1062) gives the earlier rule: COX-2-selective NSAIDs such as celecoxib reduce inflammation and pain while sparing patients the organ toxicity of other NSAIDs, though they are not risk-free and still carry cardiovascular risk, and the book gives no creatinine clearance cut-off. At a creatinine clearance of 28 mL/min, **stop systemic diclofenac because of the risk of acute injury and further renal decline.**\n"
       },
       {
         "options": [
@@ -94727,7 +94727,7 @@
         ]
       },
       {
-        "text": "\nReference · American Geriatrics Society 2023 Beers Criteria, Table 6, p. 2073, NSAIDs and footnote a."
+        "text": "\nReference · American Geriatrics Society 2023 Beers Criteria, Table 6, p. 2073, NSAIDs and footnote a; Hazzard 8e, p. 1062."
       }
     ]
   },
@@ -102192,7 +102192,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Oxybutynin blocks muscarinic receptors, and cognitive symptoms after starting it warrant medication review alongside evaluation of other causes. **Among bladder antimuscarinics, oxybutynin has the best evidence of adverse cognitive effects.**\n\n**A. Oxybutynin has relatively weak evidence of adverse cognitive effects** — Evidence of cognitive harm is especially well documented for oxybutynin.\n**B. Oxybutynin has the best evidence of adverse cognitive effects** — Its evidence is the strongest within this class, making the timing of her decline clinically relevant.\n**C. Comparisons among bladder antimuscarinics have consistently high-quality evidence** — The quality of comparisons between bladder antimuscarinics is inconsistent.\n**D. Cognitive precautions primarily concern drugs outside the bladder antimuscarinics** — Caution applies to all bladder antimuscarinics because each contributes anticholinergic exposure.\n\nReference · 2023 AGS Beers Criteria, Table 7 and bladder antimuscarinic footnote, p. 2074.",
+    "explanation": "Oxybutynin blocks muscarinic receptors, and cognitive symptoms after starting it warrant medication review alongside evaluation of other causes. The 2023 American Geriatrics Society Beers Criteria (Table 7 footnote) note that data on whether some bladder antimuscarinics cause more cognitive harm than others lack consistent quality. **Among bladder antimuscarinics, oxybutynin has the best evidence of adverse cognitive effects.**\n\n**A. Oxybutynin has relatively weak evidence of adverse cognitive effects** — Evidence of cognitive harm is especially well documented for oxybutynin.\n**B. Oxybutynin has the best evidence of adverse cognitive effects** — Its evidence is the strongest within this class, making the timing of her decline clinically relevant.\n**C. Comparisons among bladder antimuscarinics have consistently high-quality evidence** — The quality of comparisons between bladder antimuscarinics is inconsistent.\n**D. Cognitive precautions primarily concern drugs outside the bladder antimuscarinics** — Caution applies to all bladder antimuscarinics because each contributes anticholinergic exposure.\n\nReference · 2023 AGS Beers Criteria, Table 7 and bladder antimuscarinic footnote, p. 2074.",
     "ref": "AGS Beers Criteria 2023 — pp 2074",
     "images": [],
     "topic": 11,
@@ -102240,7 +102240,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Oxybutynin blocks muscarinic receptors, and cognitive symptoms after starting it warrant medication review alongside evaluation of other causes. **Among bladder antimuscarinics, oxybutynin has the best evidence of adverse cognitive effects.**\n"
+        "text": "Oxybutynin blocks muscarinic receptors, and cognitive symptoms after starting it warrant medication review alongside evaluation of other causes. The 2023 American Geriatrics Society Beers Criteria (Table 7 footnote) note that data on whether some bladder antimuscarinics cause more cognitive harm than others lack consistent quality. **Among bladder antimuscarinics, oxybutynin has the best evidence of adverse cognitive effects.**\n"
       },
       {
         "options": [
@@ -107154,7 +107154,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Zolpidem is a sedative hypnotic that can impair attention and increase confusion in older adults. **Avoid zolpidem during this episode and assess the pneumonia, medicines and other causes of the acute change.**\n\n**A. Continue it to prevent delirium.** Sedation does not protect attention or treat a precipitating illness. Being afebrile does not rule out pneumonia as a contributor.\n**B. Increase the dose.** More hypnotic exposure can further depress arousal and complicate assessment of his mental state.\n**C. Avoid the drug.** Review the actual dose, frequency and duration of use and plan a safe discontinuation. Provide daytime orientation and reduce unnecessary interruptions at night.\n**D. Add another Z-drug.** Combining drugs of the same class adds sedation and fall risk without treating delirium.\n\nReference · AGS Beers Criteria 2023, Table 3 (delirium), p. 2066. Hazzard 8e, pp. 885, 887–889.",
+    "explanation": "Zolpidem is a sedative hypnotic that can impair attention and increase confusion in older adults. The 2023 American Geriatrics Society Beers Criteria (Table 3) list the Z-drugs, including zolpidem, among drugs to avoid in delirium. **Avoid zolpidem during this episode and assess the pneumonia, medicines and other causes of the acute change.**\n\n**A. Continue it to prevent delirium.** Sedation does not protect attention or treat a precipitating illness. Being afebrile does not rule out pneumonia as a contributor.\n**B. Increase the dose.** More hypnotic exposure can further depress arousal and complicate assessment of his mental state.\n**C. Avoid the drug.** Review the actual dose, frequency and duration of use and plan a safe discontinuation. Provide daytime orientation and reduce unnecessary interruptions at night.\n**D. Add another Z-drug.** Combining drugs of the same class adds sedation and fall risk without treating delirium.\n\nReference · AGS Beers Criteria 2023, Table 3 (delirium), p. 2066. Hazzard 8e, pp. 885, 887–889.",
     "ref": "AGS Beers Criteria 2023 — pp 2066",
     "images": [],
     "topic": 5,
@@ -107202,7 +107202,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Zolpidem is a sedative hypnotic that can impair attention and increase confusion in older adults. **Avoid zolpidem during this episode and assess the pneumonia, medicines and other causes of the acute change.**\n"
+        "text": "Zolpidem is a sedative hypnotic that can impair attention and increase confusion in older adults. The 2023 American Geriatrics Society Beers Criteria (Table 3) list the Z-drugs, including zolpidem, among drugs to avoid in delirium. **Avoid zolpidem during this episode and assess the pneumonia, medicines and other causes of the acute change.**\n"
       },
       {
         "options": [
@@ -107337,7 +107337,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Systemic NSAIDs can impair renal perfusion, particularly in advanced kidney disease. **Stop ibuprofen at a creatinine clearance of 22 mL/min and reassess renal function and the pain mechanism.**\n\n**A. Reduce ibuprofen and continue daily oral treatment** Continued daily ibuprofen leaves the patient exposed despite worsening creatinine.\n**B. Stop ibuprofen and choose treatment outside systemic NSAIDs** The renal avoidance threshold for oral or parenteral NSAIDs is below 30 mL/min. A different mechanism is also more relevant to burning neuropathic pain.\n**C. Replace ibuprofen with oral celecoxib and monitor kidney function** Celecoxib remains a systemic NSAID despite COX-2 selectivity.\n**D. Replace ibuprofen with injected ketorolac and monitor kidney function** Injected ketorolac still carries renal toxicity and adds substantial gastrointestinal risk.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073. Hazzard 8e, pp. 1062–1063.",
+    "explanation": "Systemic nonsteroidal anti-inflammatory drugs (NSAIDs) can impair renal perfusion, particularly in advanced kidney disease. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding oral and parenteral NSAIDs, including cyclooxygenase-2 (COX-2) selective agents such as celecoxib, when creatinine clearance is below 30 mL/min. Hazzard 8e (p. 1062) gives the earlier rule: COX-2-selective NSAIDs such as celecoxib reduce inflammation and pain while sparing patients the organ toxicity of other NSAIDs, though they are not risk-free and still carry cardiovascular risk, and the book gives no creatinine clearance cut-off. **Stop ibuprofen at a creatinine clearance of 22 mL/min and reassess renal function and the pain mechanism.**\n\n**A. Reduce ibuprofen and continue daily oral treatment** Continued daily ibuprofen leaves the patient exposed despite worsening creatinine.\n**B. Stop ibuprofen and choose treatment outside systemic NSAIDs** The renal avoidance threshold for oral or parenteral NSAIDs is below 30 mL/min. A different mechanism is also more relevant to burning neuropathic pain.\n**C. Replace ibuprofen with oral celecoxib and monitor kidney function** Celecoxib remains a systemic NSAID despite COX-2 selectivity.\n**D. Replace ibuprofen with injected ketorolac and monitor kidney function** Injected ketorolac still carries renal toxicity and adds substantial gastrointestinal risk.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1062.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 14,
@@ -107385,7 +107385,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Systemic NSAIDs can impair renal perfusion, particularly in advanced kidney disease. **Stop ibuprofen at a creatinine clearance of 22 mL/min and reassess renal function and the pain mechanism.**\n"
+        "text": "Systemic nonsteroidal anti-inflammatory drugs (NSAIDs) can impair renal perfusion, particularly in advanced kidney disease. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise avoiding oral and parenteral NSAIDs, including cyclooxygenase-2 (COX-2) selective agents such as celecoxib, when creatinine clearance is below 30 mL/min. Hazzard 8e (p. 1062) gives the earlier rule: COX-2-selective NSAIDs such as celecoxib reduce inflammation and pain while sparing patients the organ toxicity of other NSAIDs, though they are not risk-free and still carry cardiovascular risk, and the book gives no creatinine clearance cut-off. **Stop ibuprofen at a creatinine clearance of 22 mL/min and reassess renal function and the pain mechanism.**\n"
       },
       {
         "options": [
@@ -107408,7 +107408,7 @@
         ]
       },
       {
-        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073. Hazzard 8e, pp. 1062–1063."
+        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1062."
       }
     ]
   },
@@ -108163,7 +108163,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Many antipsychotics block dopamine receptors in motor pathways and can increase rigidity or slowness in Parkinson disease. Antipsychotics differ in how likely they are to worsen movement.\n\n**Quetiapine is the exception among these four.** Alongside clozapine and pimavanserin, it is less likely to exacerbate parkinsonism when a patient needs treatment for psychosis.\n\n**A. Quetiapine.** Its relatively limited motor effects make it an option when psychosis warrants treatment. Sedation can still limit use.\n**B. Risperidone.** Dopamine blockade can aggravate rigidity and bradykinesia in Parkinson disease.\n**C. Haloperidol.** Strong dopamine D2 blockade carries particular risk of worsening parkinsonian movement.\n**D. Olanzapine.** Its classification as an atypical antipsychotic does not protect a patient with Parkinson disease from motor worsening.\n\nReference · American Geriatrics Society 2023 Beers Criteria, Table 3, p. 2067.",
+    "explanation": "Many antipsychotics block dopamine receptors in motor pathways and can increase rigidity or slowness in Parkinson disease. Antipsychotics differ in how likely they are to worsen movement. The 2023 American Geriatrics Society Beers Criteria (Table 3) advise avoiding antipsychotics in Parkinson disease except clozapine, pimavanserin and quetiapine, which appear less likely to worsen it.\n\n**Quetiapine is the exception among these four.** Alongside clozapine and pimavanserin, it is less likely to exacerbate parkinsonism when a patient needs treatment for psychosis.\n\n**A. Quetiapine.** Its relatively limited motor effects make it an option when psychosis warrants treatment. Sedation can still limit use.\n**B. Risperidone.** Dopamine blockade can aggravate rigidity and bradykinesia in Parkinson disease.\n**C. Haloperidol.** Strong dopamine D2 blockade carries particular risk of worsening parkinsonian movement.\n**D. Olanzapine.** Its classification as an atypical antipsychotic does not protect a patient with Parkinson disease from motor worsening.\n\nReference · American Geriatrics Society 2023 Beers Criteria, Table 3, p. 2067.",
     "ref": "AGS Beers Criteria 2023 — pp 2067",
     "images": [],
     "topic": 4,
@@ -108211,7 +108211,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Many antipsychotics block dopamine receptors in motor pathways and can increase rigidity or slowness in Parkinson disease. Antipsychotics differ in how likely they are to worsen movement.\n\n**Quetiapine is the exception among these four.** Alongside clozapine and pimavanserin, it is less likely to exacerbate parkinsonism when a patient needs treatment for psychosis.\n"
+        "text": "Many antipsychotics block dopamine receptors in motor pathways and can increase rigidity or slowness in Parkinson disease. Antipsychotics differ in how likely they are to worsen movement. The 2023 American Geriatrics Society Beers Criteria (Table 3) advise avoiding antipsychotics in Parkinson disease except clozapine, pimavanserin and quetiapine, which appear less likely to worsen it.\n\n**Quetiapine is the exception among these four.** Alongside clozapine and pimavanserin, it is less likely to exacerbate parkinsonism when a patient needs treatment for psychosis.\n"
       },
       {
         "options": [
@@ -128537,7 +128537,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Gabapentin is cleared by the kidney. Reduced clearance increases susceptibility to central nervous system adverse effects such as drowsiness.\n**Reduce the gabapentin dose. Her creatinine clearance of 38 mL/min is below the 60 mL/min threshold for reducing exposure and watching for CNS toxicity.**\n\n**A. Increase the daily dose according to pain severity.** More medication despite reduced clearance may deepen drowsiness.\n**B. Reduce the daily dose for renal impairment.** The threshold calls for a dose reduction alongside evaluation of the new confusion.\n**C. Continue the daily dose until routine follow-up.** Waiting leaves the same exposure during acute renal impairment.\n**D. Move the unchanged daily dose to bedtime.** Moving an unchanged total dose to bedtime does not reduce accumulation.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073",
+    "explanation": "Gabapentin is cleared by the kidney. Reduced clearance increases susceptibility to central nervous system (CNS) adverse effects such as drowsiness. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise reducing the gabapentin dose when creatinine clearance is below 60 mL/min. Hazzard 8e (p. 1063) gives the earlier rule: Table 68-8 lists gabapentin and pregabalin as contraindicated in those with renal impairment, to be started at the lowest dose, titrated gradually and avoided with concurrent opioid use.\n**Reduce the gabapentin dose. Her creatinine clearance of 38 mL/min is below the 60 mL/min threshold for reducing exposure and watching for CNS toxicity.**\n\n**A. Increase the daily dose according to pain severity.** More medication despite reduced clearance may deepen drowsiness.\n**B. Reduce the daily dose for renal impairment.** The threshold calls for a dose reduction alongside evaluation of the new confusion.\n**C. Continue the daily dose until routine follow-up.** Waiting leaves the same exposure during acute renal impairment.\n**D. Move the unchanged daily dose to bedtime.** Moving an unchanged total dose to bedtime does not reduce accumulation.\n\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1063.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 5,
@@ -128585,7 +128585,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Gabapentin is cleared by the kidney. Reduced clearance increases susceptibility to central nervous system adverse effects such as drowsiness.\n**Reduce the gabapentin dose. Her creatinine clearance of 38 mL/min is below the 60 mL/min threshold for reducing exposure and watching for CNS toxicity.**\n"
+        "text": "Gabapentin is cleared by the kidney. Reduced clearance increases susceptibility to central nervous system (CNS) adverse effects such as drowsiness. The 2023 American Geriatrics Society Beers Criteria (Table 6) advise reducing the gabapentin dose when creatinine clearance is below 60 mL/min. Hazzard 8e (p. 1063) gives the earlier rule: Table 68-8 lists gabapentin and pregabalin as contraindicated in those with renal impairment, to be started at the lowest dose, titrated gradually and avoided with concurrent opioid use.\n**Reduce the gabapentin dose. Her creatinine clearance of 38 mL/min is below the 60 mL/min threshold for reducing exposure and watching for CNS toxicity.**\n"
       },
       {
         "options": [
@@ -128608,7 +128608,7 @@
         ]
       },
       {
-        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073"
+        "text": "\nReference · AGS Beers Criteria 2023, Table 6, p. 2073; Hazzard 8e, p. 1063."
       }
     ]
   },
@@ -129268,7 +129268,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Preventing new dementia and improving cognitive test performance are different outcomes. A trial can show a change on tests without following enough people long enough to show fewer diagnoses of dementia.\n\n**Dementia prevention was supported by observational evidence, while cognitive improvement was seen in a randomized trial.** The trial used a multicomponent exercise program that included strength training.\n\n**A. Randomized prevention, observational improvement.** This reverses which type of study supported each outcome.\n**B. Both randomized.** Randomization supported cognitive improvement in the exercise program. Prevention evidence came from following activity patterns.\n**C. Both observational.** This overlooks the randomized exercise trial that measured cognition, particularly in people with MCI.\n**D. Observational prevention, randomized improvement.** The cohort association concerns future disease. The trial concerns measured cognitive change with a program.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
+    "explanation": "Preventing new dementia and improving cognitive test performance are different outcomes. A trial can show a change on tests without following enough people long enough to show fewer diagnoses of dementia. The 2024 review Dementia Prevention and Treatment (Reuben and colleagues, JAMA Internal Medicine) cites meta-analyses of observational studies for exercise and dementia prevention, and a randomized controlled trial in which multicomponent exercise including strength training improved cognition, especially in mild cognitive impairment (MCI).\n\n**Dementia prevention was supported by observational evidence, while cognitive improvement was seen in a randomized trial.** The trial used a multicomponent exercise program that included strength training.\n\n**A. Randomized prevention, observational improvement.** This reverses which type of study supported each outcome.\n**B. Both randomized.** Randomization supported cognitive improvement in the exercise program. Prevention evidence came from following activity patterns.\n**C. Both observational.** This overlooks the randomized exercise trial that measured cognition, particularly in people with MCI.\n**D. Observational prevention, randomized improvement.** The cohort association concerns future disease. The trial concerns measured cognitive change with a program.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
     "ref": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
     "images": [],
     "topic": 6,
@@ -129316,7 +129316,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Preventing new dementia and improving cognitive test performance are different outcomes. A trial can show a change on tests without following enough people long enough to show fewer diagnoses of dementia.\n\n**Dementia prevention was supported by observational evidence, while cognitive improvement was seen in a randomized trial.** The trial used a multicomponent exercise program that included strength training.\n"
+        "text": "Preventing new dementia and improving cognitive test performance are different outcomes. A trial can show a change on tests without following enough people long enough to show fewer diagnoses of dementia. The 2024 review Dementia Prevention and Treatment (Reuben and colleagues, JAMA Internal Medicine) cites meta-analyses of observational studies for exercise and dementia prevention, and a randomized controlled trial in which multicomponent exercise including strength training improved cognition, especially in mild cognitive impairment (MCI).\n\n**Dementia prevention was supported by observational evidence, while cognitive improvement was seen in a randomized trial.** The trial used a multicomponent exercise program that included strength training.\n"
       },
       {
         "options": [
@@ -153607,7 +153607,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "Trimethoprim can raise potassium. The risk is greater with an angiotensin receptor blocker such as losartan and impaired kidney function.\n\n**Stop trimethoprim–sulfamethoxazole and reassess the infection and any further antibiotic need.** Potassium of 5.8 with rising creatinine also warrants prompt clinical assessment.\n\n**A. Add a potassium binder.** Lowering potassium while automatically completing the course leaves the interacting drugs together.\n**B. Stop metformin and amlodipine.** Neither change interrupts the trimethoprim–losartan combination implicated in hyperkalemia.\n**C. Stop the antibiotic and reassess.** This removes the recent interacting exposure and allows further treatment to be matched to the infection.\n**D. Give calcium and repeat tests.** Calcium can stabilize the myocardium when indicated in acute hyperkalemia. This plan does not remove the interacting medication.\n\nReference · 2023 AGS Beers Criteria, p. 2068.",
+    "explanation": "Trimethoprim can raise potassium. The 2023 American Geriatrics Society Beers Criteria (Table 4) advise caution because the risk of hyperkalemia is greater when it is combined with an angiotensin-converting enzyme inhibitor, an angiotensin receptor blocker such as losartan or an angiotensin receptor–neprilysin inhibitor in the presence of reduced kidney function.\n\n**Stop trimethoprim–sulfamethoxazole and reassess the infection and any further antibiotic need.** Potassium of 5.8 with rising creatinine also warrants prompt clinical assessment.\n\n**A. Add a potassium binder.** Lowering potassium while automatically completing the course leaves the interacting drugs together.\n**B. Stop metformin and amlodipine.** Neither change interrupts the trimethoprim–losartan combination implicated in hyperkalemia.\n**C. Stop the antibiotic and reassess.** This removes the recent interacting exposure and allows further treatment to be matched to the infection.\n**D. Give calcium and repeat tests.** Calcium can stabilize the myocardium when indicated in acute hyperkalemia. This plan does not remove the interacting medication.\n\nReference · 2023 AGS Beers Criteria, Table 4, p. 2068.",
     "ref": "AGS 2023 Beers Criteria, Table 4, trimethoprim-sulfamethoxazole with ACE inhibitors/ARBs/ARNIs and reduced kidney function.",
     "images": [],
     "topic": 8,
@@ -153655,7 +153655,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Trimethoprim can raise potassium. The risk is greater with an angiotensin receptor blocker such as losartan and impaired kidney function.\n\n**Stop trimethoprim–sulfamethoxazole and reassess the infection and any further antibiotic need.** Potassium of 5.8 with rising creatinine also warrants prompt clinical assessment.\n"
+        "text": "Trimethoprim can raise potassium. The 2023 American Geriatrics Society Beers Criteria (Table 4) advise caution because the risk of hyperkalemia is greater when it is combined with an angiotensin-converting enzyme inhibitor, an angiotensin receptor blocker such as losartan or an angiotensin receptor–neprilysin inhibitor in the presence of reduced kidney function.\n\n**Stop trimethoprim–sulfamethoxazole and reassess the infection and any further antibiotic need.** Potassium of 5.8 with rising creatinine also warrants prompt clinical assessment.\n"
       },
       {
         "options": [
@@ -153678,7 +153678,7 @@
         ]
       },
       {
-        "text": "\nReference · 2023 AGS Beers Criteria, p. 2068."
+        "text": "\nReference · 2023 AGS Beers Criteria, Table 4, p. 2068."
       }
     ],
     "content_changed": true
@@ -250141,7 +250141,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Hazzard 8e p1572 and Table 99-8 give a goal below 140/90 mmHg for most older patients, individualized for health status. Current practice (not the book): ADA 2026 §13.9 recommends below 130/80 mmHg for most older adults when safely achievable. A more relaxed goal such as below 140/90 mmHg is appropriate for selected people in poor health, with limited life expectancy or at high risk of adverse treatment effects.\n\n**A. Below 130/80 mmHg** — This is the usual safely attainable on-treatment goal in ADA 2026.\n**B. Below 120/70 mmHg** — A more intensive target is not the general default for all older adults.\n**C. Below 150/95 mmHg** — A relaxed goal may be appropriate for selected frail patients but is not the usual target here.\n**D. Below 160/100 mmHg** — This is above the ordinary safely attainable target.\n\nReference · Hazzard 8e, pp1571–1572; ADA 2026 §13.9.",
+    "explanation": "Blood-pressure goals for older adults with diabetes are individualized for health status and for whether they can be reached safely. The American Diabetes Association (ADA) Standards of Care in Diabetes—2026 (Recommendation 13.9) set an on-treatment goal below 130/80 mmHg for most older adults with diabetes when it can be achieved safely, with a relaxed goal such as below 140/90 mmHg for people with poor health, limited life expectancy or high risk of adverse effects of antihypertensive treatment. Hazzard 8e (p. 1572) gives the earlier rule: the 2021 ADA and 2019 Endocrine Society guidelines recommend below 140/90 mmHg for most older patients with diabetes, adjusted for patient preference and overall health status, with a lower target such as 130/80 mmHg considered for some high-risk patients (eg, previous stroke or progressing chronic kidney disease).\n\n**For most older adults with diabetes, ADA 2026 sets a goal below 130/80 mmHg when it can be reached safely.**\n\n**A. Below 130/80 mmHg** — This is the usual safely attainable on-treatment goal in ADA 2026.\n**B. Below 120/70 mmHg** — A more intensive target is not the general default for all older adults.\n**C. Below 150/95 mmHg** — A relaxed goal may be appropriate for selected frail patients but is not the usual target here.\n**D. Below 160/100 mmHg** — This is above the ordinary safely attainable target.\n\nReference · ADA Standards of Care in Diabetes—2026, Section 13, Recommendation 13.9; Hazzard 8e, p. 1572.",
     "ref": "ADA Standards of Care 2026, §13.9; Hazzard 8e p1572, Table 99-8.",
     "images": [],
     "topic": 22,
@@ -250183,7 +250183,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Hazzard 8e p1572 and Table 99-8 give a goal below 140/90 mmHg for most older patients, individualized for health status. Current practice (not the book): ADA 2026 §13.9 recommends below 130/80 mmHg for most older adults when safely achievable. A more relaxed goal such as below 140/90 mmHg is appropriate for selected people in poor health, with limited life expectancy or at high risk of adverse treatment effects.\n"
+        "text": "Blood-pressure goals for older adults with diabetes are individualized for health status and for whether they can be reached safely. The American Diabetes Association (ADA) Standards of Care in Diabetes—2026 (Recommendation 13.9) set an on-treatment goal below 130/80 mmHg for most older adults with diabetes when it can be achieved safely, with a relaxed goal such as below 140/90 mmHg for people with poor health, limited life expectancy or high risk of adverse effects of antihypertensive treatment. Hazzard 8e (p. 1572) gives the earlier rule: the 2021 ADA and 2019 Endocrine Society guidelines recommend below 140/90 mmHg for most older patients with diabetes, adjusted for patient preference and overall health status, with a lower target such as 130/80 mmHg considered for some high-risk patients (eg, previous stroke or progressing chronic kidney disease).\n\n**For most older adults with diabetes, ADA 2026 sets a goal below 130/80 mmHg when it can be reached safely.**\n"
       },
       {
         "options": [
@@ -250206,7 +250206,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp1571–1572; ADA 2026 §13.9."
+        "text": "\nReference · ADA Standards of Care in Diabetes—2026, Section 13, Recommendation 13.9; Hazzard 8e, p. 1572."
       }
     ],
     "sourceChecked": {
@@ -256044,7 +256044,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "The contemporary criterion uses a fall of at least 20 mmHg systolic, usually accompanied by at least a 10 mmHg diastolic fall, with a blunted heart-rate response and secondary causes assessed. Hazzard describes the earlier systolic threshold of 30 mmHg.\n\n**A. A fall of 10 mmHg** — The systolic change is below the MDS threshold.\n**B. A fall of 20 mmHg** — The criteria specify at least a 20 mmHg systolic fall with the associated clinical conditions.\n**C. A fall of 30 mmHg** — A 30 mmHg fall qualifies but exceeds the minimum in the current criteria.\n**D. A fall of 40 mmHg** — This is not the minimum required systolic fall.\n\nReference · Hazzard 8e, p986; Wenning et al., MDS criteria, 2022.",
+    "explanation": "The 2022 Movement Disorder Society (MDS) criteria for clinically established multiple system atrophy (MSA) use a fall of at least 20 mmHg systolic, usually accompanied by at least a 10 mmHg diastolic fall, within 3 minutes of standing or head-up tilt, with a blunted heart-rate response and secondary causes assessed. Hazzard 8e (p. 986) gives the earlier rule: diagnostic criteria for the orthostatic component of MSA require a 30 mm Hg drop in systolic blood pressure, although in practice a 20 mm Hg systolic or 10 mm Hg diastolic drop without an appropriate heart-rate rise is thought to be significant.\n\n**The minimum systolic fall in the 2022 MDS criteria is 20 mmHg.**\n\n**A. A fall of 10 mmHg** — The systolic change is below the MDS threshold.\n**B. A fall of 20 mmHg** — The criteria specify at least a 20 mmHg systolic fall with the associated clinical conditions.\n**C. A fall of 30 mmHg** — A 30 mmHg fall qualifies but exceeds the minimum in the current criteria.\n**D. A fall of 40 mmHg** — This is not the minimum required systolic fall.\n\nReference · Wenning et al., Movement Disorder Society criteria for multiple system atrophy, Mov Disord 2022, Tables 1 and 3; Hazzard 8e, p. 986.",
     "ref": "Hazzard 8e Ch 63 · p986",
     "images": [],
     "topic": 6,
@@ -256086,7 +256086,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The contemporary criterion uses a fall of at least 20 mmHg systolic, usually accompanied by at least a 10 mmHg diastolic fall, with a blunted heart-rate response and secondary causes assessed. Hazzard describes the earlier systolic threshold of 30 mmHg.\n"
+        "text": "The 2022 Movement Disorder Society (MDS) criteria for clinically established multiple system atrophy (MSA) use a fall of at least 20 mmHg systolic, usually accompanied by at least a 10 mmHg diastolic fall, within 3 minutes of standing or head-up tilt, with a blunted heart-rate response and secondary causes assessed. Hazzard 8e (p. 986) gives the earlier rule: diagnostic criteria for the orthostatic component of MSA require a 30 mm Hg drop in systolic blood pressure, although in practice a 20 mm Hg systolic or 10 mm Hg diastolic drop without an appropriate heart-rate rise is thought to be significant.\n\n**The minimum systolic fall in the 2022 MDS criteria is 20 mmHg.**\n"
       },
       {
         "options": [
@@ -256109,7 +256109,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p986; Wenning et al., MDS criteria, 2022."
+        "text": "\nReference · Wenning et al., Movement Disorder Society criteria for multiple system atrophy, Mov Disord 2022, Tables 1 and 3; Hazzard 8e, p. 986."
       }
     ],
     "sourceChecked": {
