@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v442",
+      "date": "2026-12-06",
+      "changes": [
+        "Home: Find chapter or drug, Weakest chapters and Question bank are now one row of three equal tiles with an icon; Daily review and Exam coverage share one card style",
+        "Home > Exam coverage opens by default (still folds during a visit); counts never clip at the right edge; the two tracks sit as two rows under the official-questions bar; the two headline tiles match in height, border and padding; shorter footnote",
+        "Summary and Quick revision: one two-part switch, Quick revision | Full summary, on both views",
+        "Chapter tabs: larger labels, clearer current tab; question explanations: the keyed option's block is tinted green, wrong options have a red edge, larger ticks and crosses"
+      ]
+    },
+    {
       "version": "v441",
       "date": "2026-12-06",
       "changes": [
