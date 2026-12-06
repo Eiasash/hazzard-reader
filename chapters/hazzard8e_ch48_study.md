@@ -58,17 +58,28 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 - Mistreatment includes physical, sexual or psychological abuse, neglect, abandonment and financial exploitation; definitions vary (p719).
 - It may occur at home, in the community or in institutions, often within a relationship of trust (p719).
 - Studies suggest **as many as 10%** of community-dwelling older adults are affected annually; smaller studies suggest nearly **50%** among people with dementia (p720).
+- Most commonly reported types: psychological/emotional abuse (**4.6%–13%**), financial mistreatment (3.5%–6.6%) and neglect (5.1%–5.4%); physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) are reported less frequently (p720).
 - Research suggests authorities identify **as few as 1 in 24** cases. Fear, dependence, isolation or cognitive impairment may prevent disclosure (p720).
+- Physicians under-report: research suggests only **1.4%** of the cases reported to protective services come from them (p722).
+- Mistreatment victims have a **threefold** risk of death compared with nonabused controls, with significant increases in emergency department use, hospitalization, dementia, depression and nursing home placement (p723).
 
 **Clinical assessment**
 - Risk factors are neither a diagnosis nor a reliable way to exclude mistreatment; family circumstances and perpetrator–victim relationships matter (p720–721).
+- Most studies report **spouses and adult children** as the most common perpetrators; when adult children are the abusers, sons and daughters are often equally implicated (p720).
+- A more consistent finding than victim dependency is the converse: the **perpetrator is often dependent on the older victim** for financial support and housing (p721).
+- Three theories may guide the choice of intervention: **transgenerational violence** (learned family violence), **dependency or stressed caregiver** (overwhelming care demands) and **psychopathology of the abuser** (mental illness or substance use) (p721).
 - Chronic disease may mimic abuse, and abuse may be misattributed to chronic disease (p722).
+- Physical-abuse victims' bruises were more often large (**> 5 cm**) and on the face, lateral right arm or posterior torso in one study; versus fall patients, injuries to the left cheek/zygoma, neck or ears are much more likely (p722).
 - Maintain clinical suspicion; examine injuries, hygiene, nutrition, medications, function, cognition and social circumstances (p722–724).
+- EASI: five patient questions plus one clinician observation; a “yes” on one or more of questions **2 through 6** raises suspicion. In cognitively intact primary-care patients sensitivity was **47%** and specificity **75%** (p722–723).
+- Current practice (not the book): USPSTF found **insufficient evidence** on the benefits and harms of universal caregiver-abuse screening of older or vulnerable adults; signs or disclosure of abuse still need assessment and action under local law (USPSTF, 2025).
 - The suspected perpetrator's presence can complicate assessment; obtain appropriate expertise and collateral information sensitively (p722–723).
+- Interview the patient and the alleged perpetrator **separately and alone** (p722).
 
 **Safety & response**
 - Establish whether there is immediate danger, then make a practical safety plan even when danger is not immediate (p723–724).
 - For the Israeli rules, see [elder-mistreatment procedure — Ministry of Health (MoH) circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
+- Israeli MoH procedure (not Hazzard): when mistreatment is suspected and the injury requires admission, admit for **at least 24 hours** or take other immediate protective measures, plus report to the welfare officer or police (circular §9, p6). *Asked June 2026.*
 - If the patient lacks capacity, document objective evidence; guardianship may be needed in coordination with protective and community services (p724–725).
 - A capable person may choose to remain in an abusive environment: explain escalation risk, review safety options and remain available (p725).
 - Use individualized, trauma-informed management. The chapter reports no good-quality randomized trials establishing an intervention strategy (p723, p725).
@@ -76,6 +87,7 @@ Consider failures to provide or follow an appropriate care plan, as well as acts
 **Institutional settings**
 - Consider neglect and failures of care planning, as well as staff abuse (p725).
 - Resident-to-resident verbal, physical and sexual mistreatment also occurs; institutional safeguards do not eliminate the need for vigilance (p726).
+- Physicians who suspect institutional abuse have an obligation to report their suspicions immediately to the state **long-term care ombudsman** (p726).
 
 ## Exam questions
 

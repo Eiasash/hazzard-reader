@@ -8,24 +8,34 @@ Study summary of Chapter 66; the book and the full chapter are the reference.
 - Assess medical illness, medications, cognition, mood, substance use and social context; brief cognitive screens differ in scope and do not replace evaluation (p1024–1026).
 - New psychosis can accompany delirium, mood or neurocognitive disorders, as well as a primary psychotic illness (p1026).
 - Antipsychotics require individualized risk–benefit discussion and monitoring; older adults are vulnerable to adverse effects, and dementia-related use has mortality concerns (p1027–1028).
+- The book states that no medication of any class or category is **FDA-approved** for behavioral and psychological symptoms of dementia (BPSD), psychosis included (p1027).
+- If an antipsychotic is used in an older adult, start low, at **25%–50%** of the dose for a younger patient, and titrate slowly (p1028).
+- In Lewy body disease, patients are commonly sensitive to antipsychotics and at particular risk of severe reactions (parkinsonism, anticholinergic and hypotensive effects), reported even with very low-potency agents such as **quetiapine** (p1028).
 
 **Mood & suicide**
 - Depression is common and associated with suicide risk; late-life mood presentations require medical and psychiatric assessment (p1021, pp1029–1031).
 - Ask directly about suicide, intent, means and protective factors while establishing rapport; older patients may be reluctant to disclose thoughts (p1029–1030).
+- A history of suicide attempts is the **most important risk factor** for future attempts, yet most completed suicides are not preceded by an unsuccessful attempt (p1030).
 - High acute suicide risk requires emergent mental-health evaluation. Reduce access to lethal means, treat the underlying disorder and involve support people (p1030–1031).
+- For ongoing management of a suicidal patient, the PROSPECT table (Table 66-1) advises contact at least weekly while ideation persists and prescriptions limited to **one week** until risk falls (p1031).
 
 **Anxiety & sleep**
 - Distinguish primary anxiety from medical illness, medication effects, intoxication or withdrawal; symptom timing matters (p1032).
+- Generalized anxiety disorder makes up approximately **50%** of anxiety disorders diagnosed in later life and specific phobia approximately **40%**; the most common phobia in older adults is **fear of falling** (p1031).
 - Psychotherapy and SSRIs or SNRIs are central treatments. Geriatric starting doses are generally half those used for younger adults (p1034).
 - The book describes maximal SSRI antianxiety effect after **6–12 months** at a therapeutic dose; buspirone may take **2–4 weeks** (p1034).
 
 > Current practice (not the book): Assess SSRI tolerability and early response over weeks. Trials in older adults with GAD (generalized anxiety disorder) have typically evaluated acute treatment over about 12 weeks. Continuation treatment after response is a separate question from the time to initial improvement. [Escitalopram randomized trial in late-life GAD, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2840403/).
 - Benzodiazepines warrant great caution because of cognitive effects, dependence, and falls. Tricyclic antidepressants (TCAs) add anticholinergic and cardiac risks (p1034).
+- If a benzodiazepine is used for anxiety, there is only infrequently an indication to continue it for more than **6 weeks** (p1034).
 - Sleep complaints are often multifactorial; review pain, nocturia, breathing, drugs and substances before attributing them to aging (p1034–1035).
 - CBT (cognitive behavioral therapy) for insomnia has better long-term outcomes than medication; CPAP (continuous positive airway pressure) treats sleep-disordered breathing (p1035–1036).
+- The book names **dopamine agonists** (eg, ropinirole, pramipexole) as the preferred therapy for restless legs syndrome and periodic limb movements in sleep in older patients (p1036).
 
 **Substances, personality & adaptation**
 - Alcohol and benzodiazepine misuse can worsen cognition, falls and mental illness; withdrawal may be hazardous (p1037–1038).
+- Alcohol limit for older adults: the NIAAA recommends no more than **three** servings of alcohol in 1 day and **seven** per week, for men and women alike (p1036).
+- For alcohol withdrawal in older patients, **lorazepam, oxazepam or temazepam** are preferred; unlike in younger adults, chlordiazepoxide is not the preferred benzodiazepine (p1037).
 - Distinguish longstanding personality patterns from active illness; treat comorbid disorders and target functional problems (p1039–1040).
 - Successful aging can coexist with illness, so care should support adaptation, resilience, physical and cognitive activity, and social connection (p1040–1041).
 

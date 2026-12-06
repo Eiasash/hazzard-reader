@@ -7,6 +7,8 @@ Study summary of Chapter 91; the book and the full chapter are the reference.
 **Risk & evaluation**
 - Smoking is the major risk factor; lung cancer also occurs in never-smokers (p1421).
 - In the United States NLST (National Lung Screening Trial), annual low-dose computed tomography (CT) screening reduced lung-cancer mortality by **20%** versus chest radiographs; false positives and procedural harms matter (p1422).
+- In NLST, over **96%** of patients with a positive screen had a false-positive result after further work-up, and less than 1% of those enrolled in the screening arms were 75 years or older (p1422).
+- The book cites the December 2013 USPSTF recommendation: annual low-dose CT for adults aged **55 to 80** with a 30-pack-year history who currently smoke or quit within the past 15 years (p1422).
 - A nodule's size, appearance, change over time, and patient risk determine evaluation, and low or intermediate suspicion may justify serial CT (p1424).
 - Obtain tissue by the least invasive approach likely to yield a diagnosis; select bronchoscopy, endobronchial ultrasound or transthoracic biopsy by location (p1424).
 - Stage before treatment. The printed discussion calls for brain imaging even with suspected early-stage disease, preferably magnetic resonance imaging (MRI), especially in confirmed SCLC (small-cell lung cancer), but the following paragraph specifies any SCLC, stage III or IV NSCLC (non–small-cell lung cancer), or suggestive symptoms or signs at any stage (p1425).
@@ -15,15 +17,21 @@ Study summary of Chapter 91; the book and the full chapter are the reference.
 - Early NSCLC: assess for resection; stereotactic body radiotherapy offers an option for medically inoperable patients (p1425).
 - Stage II patients are more likely than stage I patients to benefit from adjuvant cisplatin-based chemotherapy (p1426).
 - Stage III requires multidisciplinary planning; mediastinal involvement often precludes upfront surgery. Concurrent chemoradiation suits more functionally fit patients with unresectable disease (p1426).
+- In unresectable stage III NSCLC with disease control after concurrent chemoradiation, **durvalumab** (PACIFIC: 10 mg/kg every 2 weeks for 12 months) gave a survival benefit with acceptable tolerability and became the new standard of care (p1426).
 - Metastatic NSCLC treatment is palliative. Test molecular alterations; targeted treatment may improve disease control and quality of life (p1427).
 - Without a targetable alteration, immunotherapy selection depends partly on tumor PD-L1 (programmed death-ligand 1) expression; immune toxicity can affect multiple organs (p1427–1429).
+- KEYNOTE-024 established pembrolizumab as an initial therapy for patients with a PD-L1 score of **50% or greater** and no EGFR mutation or ALK rearrangement (p1427).
+- Contraindications to immune checkpoint inhibitors include **autoimmune diseases** such as systemic lupus erythematosus, connective tissue disease, inflammatory bowel disease and interstitial lung disease (p1429).
+- In the book's stage IV NSCLC discussion, histology-appropriate chemotherapy may be used when immune checkpoint inhibitors are contraindicated; although data are limited, age is not a contraindication for chemotherapy, and **four to six cycles** of platinum-based doublet chemotherapy are the current standard of care for fit older adults (p1429).
 
 **SCLC & geriatric priorities**
 - SCLC grows rapidly, often presents symptomatically and commonly recurs after an initial response (p1431). Its paraneoplastic presentations include **SIADH (syndrome of inappropriate antidiuretic hormone), Cushing syndrome and Lambert–Eaton myasthenic syndrome** (p1424).
 - Platinum plus etoposide underpins treatment, and concurrent thoracic radiation treats limited-stage disease with greater esophagitis and overall toxicity than sequential treatment (p1431).
 - Carboplatin may substitute when cisplatin is poorly tolerated; immunotherapy plus chemotherapy improves survival in extensive-stage disease (p1431).
 - Introduce palliative care early and clarify treatment goals (pp1421, 1432). In the randomized study of metastatic NSCLC, early palliative care was associated with median overall survival of **11.6 months versus 8.9 months** with standard care alone.
+- In that randomized trial, early palliative care also improved **quality of life**, and fewer patients had depressive symptoms (16% vs 38%) (p1432). *Asked June 2026.*
 - Assess function, cognition, nutrition, comorbidity, medications and psychosocial support; chronological age and performance status alone incompletely describe fitness (p1433).
+- In ESOGIA (stage IV NSCLC, age **70 years or older**), CGA-directed treatment allocation gave no significant overall-survival difference versus allocation by age and performance status, but reduced toxicity and adverse events (p1433).
 
 ### Separating screening evidence from staging
 

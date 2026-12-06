@@ -6,20 +6,29 @@ Study summary of Chapter 36; the book and the full chapter are the reference.
 
 **Assessment & vulvovaginal symptoms**
 - Ask about bleeding and pelvic or vulvovaginal pain even when a visit addresses other concerns, and review surgical, hormonal, and screening history (p527–528).
+- Pathologic nipple discharge (spontaneous, single-duct, bloody or serous) carries an underlying malignancy risk of approximately **20%** in older women, even without other clinical or imaging findings (p530).
 - Pelvic pain often arises outside reproductive organs; assess urinary, gastrointestinal and musculoskeletal causes (p527, p530).
 - Persistent or atypical vulvar lesions merit examination and possible biopsy; lichen sclerosus can scar and has malignant potential (p531–532).
+- Lichen sclerosus has a malignant potential that may be as high as **4%–5%**; confirm the diagnosis by biopsy and inspect visually at least once a year (p532).
 - Discharge requires examination: candidiasis, bacterial vaginosis, sexually transmitted infection and atrophy have different findings (p534).
 - Genitourinary syndrome of menopause may cause dryness, dyspareunia and urinary symptoms; low-dose local estrogen is a treatment option (p534–536).
+- For atrophic vaginitis, low-dose topical estrogen is the **preferred treatment** in most women and the most proven for symptom relief (p534).
+- Vaginal estradiol tablets may be used at **10 micrograms nightly for 2 weeks**, then twice weekly; the daily phase comes first because tissue remodeling must precede the low maintenance dose (p534).
 
 **Bleeding & cancer**
 - Postmenopausal bleeding requires endometrial assessment, even if other findings are present (p539).
 - Sampling may be deferred at an endometrial thickness of **4 mm or less**, but biopsy is preferable in older women or in recurrent or persistent bleeding regardless of imaging (p539).
 - Stopping cervical screening depends on adequate previous negative screening and low risk, not age alone (p536–537).
+- Before stopping cervical screening, document **3 consecutive negative cytology tests** or **2 negative cytology-plus-HPV cotests** in the past 10 years, the latest within 5 years (p537).
+- After regression or treatment of a precancerous cervical lesion, screening continues for at least **25 years**, even when this extends beyond age 65 (p537).
 - Ultrasound and cancer antigen 125 (CA-125) screening is ineffective in low-risk women; instead, investigate suspicious persistent symptoms (p527, p539).
 - Most adnexal masses are benign after menopause; transvaginal ultrasound helps characterize them (p539).
+- A selected asymptomatic simple cyst **under 10 cm** with a normal CA-125 is observed and re-evaluated in 3–6 months; size of at least 10 cm, complexity or an elevated marker calls for urgent gynecologic consultation (p539).
 
 **Hormones & pelvic support**
 - Hazzard calls initiation of systemic hormone therapy after age **65** contraindicated. It distinguishes continued treatment begun at menopause, which calls for an individualized decision (p540).
+- In the WHI, systemic estrogen alone raised stroke risk (relative risk **1.39**); estrogen plus progestin raised coronary events (1.28), breast cancer (1.26) and pulmonary embolism (**2.13**) (p540).
+- **Paroxetine** is the only FDA-approved nonhormonal agent for vasomotor symptoms; clonidine and gabapentin also have demonstrated efficacy, but each carries substantial adverse effects in older adults (p540).
 - Prolapse treatment depends on bother, overall health and goals. Observation may suit uncomplicated, minimally bothersome prolapse (p544).
 - Refer for nonhealing ulceration, bleeding, retention causing recurrent infection, or hydronephrosis (p544).
 - Pelvic-floor exercises and pessaries offer conservative options; assess tissue health and ability to manage the device (p544–545).

@@ -57,12 +57,16 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 
 **Hematopoietic aging**
 - Aging brings impaired stem-cell function, greater clonal hematopoiesis and myeloid skewing with reduced lymphopoiesis; stress responses and immunity deteriorate (p1473).
+- Clonal hematopoiesis of indeterminate potential (CHIP) becomes commoner with age: its prevalence reaches **15%** in the 70s and **20%** in the 90s (p1475).
+- CHIP is linked to a **10-fold** higher relative risk of myeloid malignancy, yet the majority of CHIP does not progress to myelodysplastic syndrome or acute myeloid leukemia (p1475–1476).
+- Baseline lymphopenia is found in about **25%** of older adults and is itself an independent risk factor for death (p1476).
 - Intrinsic DNA, epigenetic, and metabolic changes interact with the aging marrow niche and chronic inflammation (p1476–1479).
 - Defective stress-induced hematopoiesis may be inapparent at baseline; anemia should prompt investigation for underlying disease (p1479–1480).
 
 **Definition & causes**
 - World Health Organization (WHO) thresholds used here are hemoglobin below **13 g/dL** in men and **12 g/dL** in women (p1479).
 - Anemia affects over **10%** of community-dwelling adults at least **65**, and over **20%** at least **85**; even mild anemia is associated with adverse outcomes (p1479).
+- Once iron deficiency, raised creatinine and raised ESR or CRP were excluded, cohort data showed **no change in mean hemoglobin with age**, whatever the gender or race (p1479).
 - Prevalence varies between studies, but the major causes of anemia include iron deficiency (**12% to 20%**), anemia of chronic inflammation (**6% to 20%**), myelodysplastic syndrome (**9% to 16%**), chronic kidney disease (**4% to 8%**), folate or vitamin B12 deficiency (**0% to 14%**), and other hematologic malignancy (**0% to 2%**) (p1480).
 - Unexplained anemia accounts for **34–44%** in different studies, but more extensive work-up can reveal causes such as insufficient erythropoietin production (p1480).
 
@@ -74,7 +78,11 @@ Study summary of Chapter 94 - Aging of the Hematopoietic System and Anemia; the 
 **Management & drugs**
 - Oral iron is usually sufficient for iron deficiency. The chapter favors alternate-day dosing because iron-induced hepcidin can inhibit next-day absorption (p1480).
 - Intravenous iron is an alternative for intolerance or inadequate response. Erythropoiesis-stimulating agents have established uses in end-stage renal disease and myelodysplasia with moderate to severe anemia, but limited data in unexplained anemia (p1480).
+- Current practice (not the book): in nondialysis CKD, correct iron deficiency and other reversible causes before an ESA; most adults start between **8.5 and 10 g/dL**, and hemoglobin should not be kept at or above **11.5 g/dL** with an ESA (KDIGO 2026).
+- Current practice (not the book): when anemia with a raised creatinine is found during an acute infection such as pneumonia, review prior kidney function, address the infection and other reversible causes, then reassess the need for an ESA; transfusion and ESA treatment serve **different time scales** (KDIGO 2026).
 - For acute symptomatic anemia, the chapter cites transfusion thresholds of **7 g/dL** generally and **8 g/dL** with end-organ ischemia symptoms, individualized for comorbidity and baseline state (p1480).
+- Current practice (not the book): for most hemodynamically stable hospitalized adults, consider red-cell transfusion below **7 g/dL**; **7.5 g/dL** in cardiac surgery and **8 g/dL** in orthopedic surgery or pre-existing cardiovascular disease are reasonable thresholds (AABB 2023).
+- Current practice (not the book): for hospitalized patients with acute myocardial infarction, AABB (2025) conditionally suggests a more liberal transfusion strategy when hemoglobin is below **10 g/dL**, on low-certainty evidence.
 
 **Exam traps**
 - Clonal mutations do not explain most unexplained anemia; increased frequency in anemia is only a small difference from controls (p1480).

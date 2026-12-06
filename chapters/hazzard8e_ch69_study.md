@@ -7,15 +7,20 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 **Symptom burden**
 - More than **90%** of older Americans aged **65 or older** have **two or more** chronic conditions (p1074); multiple nonpain symptoms are common with multimorbidity and may impair function beyond what individual diagnoses predict, so screen routinely within comprehensive geriatric assessment (p1071).
 - A nationally representative study found at least **3** symptoms in **28%** of older adults; higher burden accompanied more falls and reduced physical function (p1071).
+- Among people with dementia, breathlessness is the most frequent symptom (**46%**), ahead of constipation (40%) and pain (39%) (p1072).
 
 **Fatigue assessment**
 - Ask about onset, daily pattern, aggravating and relieving factors, and effects on activity and relationships. Review sleep, medications, and depression (p1073).
 - Consider anemia, infection, electrolyte problems, malignancy and other systemic causes; new fatigue can reflect MI or heart failure. Let findings guide investigation (p1073).
 - Fatigability relates perceived fatigue to a defined activity; this can standardize assessment but is harder to use routinely (p1072–1073).
+- In a study of 492 older primary care patients, the single question “Do you feel tired most of the time?” identified a **one-and-a-half to almost twofold** higher risk of death over 10 years (p1072).
 
 **Management of fatigue**
 - Counseling, functional training and correcting vitamin D deficiency have shown some promise; improving sleep may help (p1073).
+- The chapter's key clinical point: multicomponent interventions that rely on **nonpharmacologic** treatments are the most effective management for fatigue and breathlessness (p1071).
 - Protein supplementation, thyroid supplementation for subclinical hypothyroidism and testosterone (in men) have not shown promise in the studies summarized here (p1073).
+- Antidepressants may help fatigue, but those with **strong anticholinergic effects** should be avoided (p1073).
+- In palliative care of older adults with advanced or life-limiting illness, psychostimulants such as **methylphenidate or modafinil** may be considered for fatigue (p1073).
 - Psychostimulant evidence is mixed. Methylphenidate can cause hypertension and tachycardia; avoid psychostimulants with known cardiovascular disease or arrhythmias (p1073).
 
 > Current practice (not the book): For cancer-related fatigue, first assess reversible contributors; during and after treatment ASCO (American Society of Clinical Oncology)/SIO strongly recommends exercise, cognitive behavioral therapy (CBT) and mindfulness-based programs. In advanced cancer or at the end of life CBT may be offered, evidence for exercise is insufficient, and the guideline advises against wakefulness agents and routine psychostimulants. [ASCO/SIO fatigue guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/).
@@ -23,13 +28,17 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 **Breathlessness**
 - Patient self-report is the most appropriate measure; breathlessness need not correlate with hypoxia, hypercarbia or tachypnea (p1073).
 - Treat the cause when known, while using a fan, breathing techniques, posture, relaxation, anxiety management and energy conservation (p1074).
+- Because they have few side effects and avoid polypharmacy, nonpharmacologic measures for breathlessness should be considered as **first-line therapy** alongside pharmacologic approaches (p1074).
 - In hypoxic COPD, long-term oxygen therapy improves quality of life and prolongs survival. Bilevel noninvasive ventilation can also improve quality of life and prolong survival in selected patients with COPD. In a cited trial of nasal cannula–delivered air versus oxygen (median age 65), no difference in dyspnea relief was found when patients were not hypoxic, whereas two studies of hypoxic cancer patients noted more benefit from oxygen (p1074).
+- **Less than half** of advanced cancer patients with dyspnea are hypoxic, which may partly explain why the value of supplemental oxygen is less clear in advanced cancer and other nonpulmonary causes of dyspnea (p1074).
 - Noninvasive ventilation may help selected patients, but mask intolerance and anxiety can cause discontinuation (p1074).
+- For a deeply obtunded patient with advanced COPD at the end of life, **CPAP** is the unsuitable comfort option: a mask-ventilation trial result cannot be transferred to someone unable to cooperate or report intolerance (p1074). *Asked September 2024.*
 
 ### Finding the source of distress and choosing a tolerable intervention
 
 - Ask what activity provokes breathlessness and what the patient now avoids. The Medical Research Council scale ties symptoms to daily function, ranging from symptoms on strenuous exercise to breathlessness with undressing or inability to leave the house. Leisurely walking in clinic may conceal how much patients have restricted activity at home (p1073–1074).
 - Work through three mechanisms: increased respiratory effort from airway obstruction or restriction, respiratory muscle weakness, and ventilation–perfusion problems. Heart failure and pulmonary embolism are among the clinical causes to consider. Ask about anxiety and social or existential distress alongside the physical assessment. In one hospice survey, **24%** of patients without a known cardiopulmonary condition still experienced dyspnea (p1073).
+- Dyspnea mechanisms with the book's examples: obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); **weakness** (multiple sclerosis, amyotrophic lateral sclerosis); **ventilation/perfusion mismatch** (anemia, pulmonary embolism, heart failure) (p1073).
 - A fan, altered posture, pursed-lip breathing and longer exhalation can provide comfort. The comparison of nasal oxygen with nasal air addresses symptom relief in people without hypoxemia. It does not settle the separate indication for long-term oxygen in hypoxemic COPD. Measure response by how the patient feels and functions when possible (p1073–1074).
 - In a trial of **200** predominantly older adults with advanced cancer, noninvasive ventilation reduced dyspnea and morphine requirement compared with oxygen alone, but mask-related anxiety and intolerance caused more discontinuations. The chapter's case illustrates a patient who initially chose BiPAP (bilevel positive airway pressure) to gain time with family, then asked for a change. The treatment's value depends on goals, the ability to use the interface and repeated assessment of its burden (p1074–1075).
 - For distress persisting despite treatment of the underlying illness, opioid effects vary. New myoclonus, pain from normally nonpainful touch or increased sensitivity to pain may signal toxicity. Ask whether relief is worth any change in alertness and prevent expected constipation if treatment continues (p1074–1075).
@@ -39,6 +48,7 @@ Study summary of Chapter 69; the book and the full chapter are the reference.
 
 > Current practice (not the book): In BEAMS, regular low-dose extended-release morphine did not reduce worst breathlessness more than placebo at one week in adults with COPD and severe chronic breathlessness. Distinguish routine chronic treatment from symptom relief in individualized end-of-life care. [BEAMS randomized trial, 2022](https://pubmed.ncbi.nlm.nih.gov/36413230/).
 - Cognitive adverse effects may outweigh breathing relief for some patients. Choose symptom treatment around individual priorities for function, cognition, comfort and survival (p1074–1075).
+- Multimorbidity magnifies the adverse effects of symptom drugs: **NSAIDs** often exacerbate heart failure or hypertension, and opioids may make confusion more marked in cognitive impairment (p1074).
 
 ### Starting with the symptom that limits the person's day
 
