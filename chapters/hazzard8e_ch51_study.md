@@ -237,7 +237,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 
 **Long-term therapy: holidays and harms**
 
-- A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>).
+- A drug holiday may be considered after **3 to 5 years** of antiresorptive therapy in patients with moderate or low fracture risk, whereas high-risk patients may benefit from treatment beyond **5 years** (<a href="?chapter=51#p777">p777</a>). The holiday applies to bisphosphonates; denosumab is not paused, because its effect wears off within about 12 months and stopping it brings rebound vertebral fractures (<a href="?chapter=51#p776">p776</a>; Harrison 22e, pp3299, 3307).
 - Current practice (not the book): the Bone Health and Osteoporosis Foundation (BHOF) times the bisphosphonate holiday by route: consider it after **5 years of oral** or **3 years of intravenous** treatment when risk is modest (T-score above −2.5, no recent fracture); if risk stays high (T-score −2.5 or lower and/or a recent fracture), consider continuing a bisphosphonate (or switching to another drug) up to **10 years oral** or **6 years of yearly intravenous zoledronic acid** (BHOF Clinician’s Guide, 2022).
 
 - Atypical femoral fracture: **3.2–50 per 100,000** person-years on bisphosphonates; with long-term use, risk **may exceed 100 per 100,000** person-years (<a href="?chapter=51#p777">p777</a>). *Asked June 2026.*
