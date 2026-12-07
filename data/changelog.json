@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v510",
+      "date": "2026-12-07",
+      "changes": [
+        "Private question packs: import a question file you own for personal study from Settings or Practice > More tools; its questions stay on this phone only (never synced, backed up or counted in the bank)"
+      ]
+    },
+    {
       "version": "v509",
       "date": "2026-12-07",
       "changes": [
