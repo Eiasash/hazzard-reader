@@ -99714,5 +99714,327 @@
         662
       ]
     ]
+  },
+  {
+    "chapter": "59",
+    "id": "u986",
+    "old": "Of the three allelic forms ( ε 2, ε 3, and ε 4), AD risk is increased fourfold in individuals with at least one ε 4 allele and 12-fold in persons with two copies of the ε 4 allele.",
+    "new": "Of the three allelic forms (ε2, ε3, and ε4), AD risk is increased fourfold in individuals with at least one ε4 allele and 12-fold in persons with two copies of the ε4 allele.",
+    "edits": [
+      [
+        28,
+        171,
+        28,
+        165
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u987",
+    "old": "While ε 4 genotype modifies an individual’s risk of the disease, by itself it is neither necessary nor sufficient for the development of AD.",
+    "new": "While ε4 genotype modifies an individual’s risk of the disease, by itself it is neither necessary nor sufficient for the development of AD.",
+    "edits": [
+      [
+        7,
+        8,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u988",
+    "old": "In the Framingham study, 55% of ε 4 homozygote carriers, 27% of ε 4 heterozygote carriers, and 9% of noncarriers developed AD by age 85 [sic — in the Framingham report (Myers 1996) the 55% of ε4 homozygotes is by age 80; the 27% and 9% are by age 85].",
+    "new": "In the Framingham study, 55% of ε4 homozygote carriers, 27% of ε4 heterozygote carriers, and 9% of noncarriers developed AD by age 85 [sic — in the Framingham report (Myers 1996) the 55% of ε4 homozygotes is by age 80; the 27% and 9% are by age 85].",
+    "edits": [
+      [
+        33,
+        66,
+        33,
+        64
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u989",
+    "old": "APOE ε 4 genotype may contribute to AD by influencing processes related to the development of AD, including altering the rate of production, clearance, or aggregation of amyloid β-peptide and/or influencing cerebral cholesterol metabolism and inflammation.",
+    "new": "APOE ε4 genotype may contribute to AD by influencing processes related to the development of AD, including altering the rate of production, clearance, or aggregation of amyloid β-peptide and/or influencing cerebral cholesterol metabolism and inflammation.",
+    "edits": [
+      [
+        6,
+        7,
+        6,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1001",
+    "old": "High midlife total cholesterol and blood pressure levels are associated with a two- to nearly threefold increased risk of developing AD decades later and may convey an even greater risk than that caused by APOE ε 4 allele.",
+    "new": "High midlife total cholesterol and blood pressure levels are associated with a two- to nearly threefold increased risk of developing AD decades later and may convey an even greater risk than that caused by APOE ε4 allele.",
+    "edits": [
+      [
+        212,
+        213,
+        212,
+        212
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1002",
+    "old": "Abnormal cholesterol metabolism is related to APOE ε 4 allele, suggesting that some of the adverse effects of this genotype on AD risk may be partially mediated through lipoprotein dysregulation.",
+    "new": "Abnormal cholesterol metabolism is related to APOE ε4 allele, suggesting that some of the adverse effects of this genotype on AD risk may be partially mediated through lipoprotein dysregulation.",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1033",
+    "old": "In the Indianapolis/ Ibadan studies, the incidence and prevalence of AD were significantly lower among Africans in Ibadan, Nigeria, than among age-matched African Americans in Indianapolis, suggesting that differences in environmental factors may play a larger role than race in influencing the development of AD.",
+    "new": "In the Indianapolis/Ibadan studies, the incidence and prevalence of AD were significantly lower among Africans in Ibadan, Nigeria, than among age-matched African Americans in Indianapolis, suggesting that differences in environmental factors may play a larger role than race in influencing the development of AD.",
+    "edits": [
+      [
+        20,
+        21,
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1067",
+    "old": "However, unlike genetic mutations associated with familial AD, the presence of APOE ε 4 alone is insufficient to cause AD without additional factors.",
+    "new": "However, unlike genetic mutations associated with familial AD, the presence of APOE ε4 alone is insufficient to cause AD without additional factors.",
+    "edits": [
+      [
+        85,
+        86,
+        85,
+        85
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1068",
+    "old": "Even though the first report of an association between APOE ε 4 and AD was published decades ago, the precise molecular mechanisms underlying this association still remain elusive.",
+    "new": "Even though the first report of an association between APOE ε4 and AD was published decades ago, the precise molecular mechanisms underlying this association still remain elusive.",
+    "edits": [
+      [
+        61,
+        62,
+        61,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1128",
+    "old": "It liberates a large N-terminal fragment of the protein (sβAPP) that is released in the extracellular milieu and a small (~12 kDa) membrane-anchored fragment called β - APP-CTF (or C99).",
+    "new": "It liberates a large N-terminal fragment of the protein (sβAPP) that is released in the extracellular milieu and a small (~12 kDa) membrane-anchored fragment called β-APP-CTF (or C99).",
+    "edits": [
+      [
+        166,
+        169,
+        166,
+        167
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1136",
+    "old": "Both of these fragments are generated only after γ - cleavage, require caspase-mediated processing of APP, and can activate proapoptotic pathways in a variety of cellular systems.",
+    "new": "Both of these fragments are generated only after γ-cleavage, require caspase-mediated processing of APP, and can activate proapoptotic pathways in a variety of cellular systems.",
+    "edits": [
+      [
+        50,
+        53,
+        50,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1141",
+    "old": "Furthermore, causative mutations in the genes that encode for PS1 and PS2, which are also implicated in the metabolism of APP, have been found and are associated with familial forms of AD, thereby conferring additional strength to the linkage between APP/ Aβ metabolism and AD.",
+    "new": "Furthermore, causative mutations in the genes that encode for PS1 and PS2, which are also implicated in the metabolism of APP, have been found and are associated with familial forms of AD, thereby conferring additional strength to the linkage between APP/Aβ metabolism and AD.",
+    "edits": [
+      [
+        255,
+        256,
+        255,
+        255
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1254",
+    "old": "A thorough medication review should be conducted to assess all prescription and nonprescription medications and the association of any medication initiation and/ or dose adjustment with changes in cognitive symptoms.",
+    "new": "A thorough medication review should be conducted to assess all prescription and nonprescription medications and the association of any medication initiation and/or dose adjustment with changes in cognitive symptoms.",
+    "edits": [
+      [
+        161,
+        162,
+        161,
+        161
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1292",
+    "old": "In persons with suspected seizure disorder or Creutzfeldt– Jakob disease, an electroencephalogram (EEG) may be considered.",
+    "new": "In persons with suspected seizure disorder or Creutzfeldt–Jakob disease, an electroencephalogram (EEG) may be considered.",
+    "edits": [
+      [
+        58,
+        59,
+        58,
+        58
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u668",
+    "old": "Both SPECT and FDG-PET demonstrate bilateral frontal hypometabolism/ hypoperfusion in patients with FTD.",
+    "new": "Both SPECT and FDG-PET demonstrate bilateral frontal hypometabolism/hypoperfusion in patients with FTD.",
+    "edits": [
+      [
+        68,
+        69,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u11",
+    "old": "Treatment of COPD in seniors is complicated by difficulty with drug administration (eg, due to cognitive impairment, physical disability) and may require additional teaching/coaching and assessment to achieve optimal outcomes. Clinicians should be aware of potential adverse effects of COPD pharmacotherapies, including arrhythmia, constipation, urinary retention, pneumonia, glaucoma, osteoporosis, compression fracture, thrush, and skin bruising.",
+    "new": "Treatment of COPD in seniors is complicated by difficulty with drug administration (eg, due to cognitive impairment, physical disability) and may require additional teaching/coaching and assessment to achieve optimal outcomes. Clinicians should be aware of potential adverse effects of COPD pharmacotherapies, including arrythmia, constipation, urinary retention, pneumonia, glaucoma, osteoporosis, compression fracture, thrush, and skin bruising.",
+    "edits": [
+      [
+        323,
+        324,
+        323,
+        323
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u201",
+    "old": "In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common nonthyroid endocrine disorders that occur in patients 65 years or older.",
+    "new": "In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common non-thyroid endocrine disorders that occur in patients 65 years or older.",
+    "edits": [
+      [
+        110,
+        110,
+        110,
+        111
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u391",
+    "old": "A pheochromocytoma should be considered in patients with new-onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.",
+    "new": "A pheochromocytoma should be considered in patients with new onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.",
+    "edits": [
+      [
+        60,
+        61,
+        60,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u111",
+    "old": "Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with longstanding, severe primary hyperparathyroidism.",
+    "new": "Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with long-standing, severe primary hyperparathyroidism.",
+    "edits": [
+      [
+        341,
+        341,
+        341,
+        342
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u128",
+    "old": "↓ 25-Hydroxylation or ↑ 25-OH-vitamin D catabolism in the liver: end-stage liver disease (cirrhosis); anticonvulsants",
+    "new": "↓ 25-Hydroxylation or ↑ 25 OH-vitamin D catabolism in the liver: end-stage liver disease (cirrhosis); anticonvulsants",
+    "edits": [
+      [
+        26,
+        27,
+        26,
+        27
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u129",
+    "old": "↓ 1-Hydroxylation of 25-OH-vitamin D in the kidney: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism",
+    "new": "↓ 1-Hydroxylation of 25 OH-vitamin D in the kidney: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism",
+    "edits": [
+      [
+        23,
+        24,
+        23,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u131",
+    "old": "↓ 1,25(OH)2-vitamin D action in the gut (vitamin D resistance): age; glucocorticoids",
+    "new": "↓ 1,25 (OH)2-vitamin D action in the gut (vitamin D resistance): age; glucocorticoids",
+    "edits": [
+      [
+        6,
+        6,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u546",
+    "old": "↓ = Decreased; ↑ = Increased; 1,25(OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25-OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.",
+    "new": "↓ = Decreased; ↑ = Increased; 1,25 (OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25 OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.",
+    "edits": [
+      [
+        34,
+        80,
+        34,
+        81
+      ]
+    ]
   }
 ]
