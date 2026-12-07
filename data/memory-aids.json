@@ -3140,7 +3140,7 @@
       },
       {
         "title": "Inpatient Delirium, Nursing & Mobility Models: HELP, NICHE & VA STRIDE",
-        "mnemonic": "HELP = Age 70+ & 6 Risks (-40% Delirium); NICHE = GRN Nurses; VA STRIDE = Early Supervised Walks",
+        "mnemonic": "HELP = Age 70+ & 6 Risks (Delirium 15% → 9.9%); NICHE = GRN Nurses; VA STRIDE = Early Supervised Walks",
         "page": "195, 198–200",
         "groups": [
           {
@@ -3149,7 +3149,7 @@
               "Target population: hospitalized patients aged 70 and older with at least one risk factor for delirium.",
               "Six standardized risk-factor protocols: (1) cognitive impairment (orientation, cognitive stimulation, socialization), (2) sleep deprivation (warm drink, relaxation, music, unit noise reduction, back massage), (3) immobility (early mobilization, minimal tethers, exercises), (4) visual impairment (visual aids, adaptive equipment, large print), (5) hearing impairment (amplifying devices, earwax removal, communication techniques), and (6) dehydration (oral volume repletion, feeding assistance).",
               "Team structure: advanced practice or geriatric-trained nurse (program coordinator / Elder Life Nurse specialist who trains volunteers and oversees protocols), Elder Life specialist, geriatrician (paid via hospital contract), and trained supervised volunteers collaborating with the unit IDT (recent adaptations allow non-volunteers).",
-              "Evidence: in the prospective individual-matched Delirium Prevention Trial, delirium incidence fell by 40% versus usual care, with significantly fewer delirious days and total episodes, though delirium severity and recurrence rates were NOT reduced. Across studies, HELP is consistently associated with lower delirium, functional decline, cognitive decline, hospital length of stay, and falls (Table 14-4 also lists decreased sitter use), and is effective and cost-effective for moderate-risk patients.",
+              "Evidence: in the prospective individual-matched Delirium Prevention Trial, delirium incidence fell from 15.0% to 9.9% versus usual care (matched odds ratio 0.60; the chapter calls it a 40% reduction), with significantly fewer delirious days and total episodes, though delirium severity and recurrence rates were NOT reduced. Across studies, HELP is consistently associated with lower delirium, functional decline, cognitive decline, hospital length of stay, and falls (Table 14-4 also lists decreased sitter use), and is effective and cost-effective for moderate-risk patients.",
               "Effectiveness correlates directly with adherence to protocols; HELP has been replicated across medical, surgical, telemetry, ICU, ED, nursing home, and home care settings."
             ]
           },
