@@ -432,7 +432,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 }
 
 /* Keep inline page-citation links flowing naturally in prose at 65% size with a 40px tap height. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-pill):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a) {
+:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-page):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
@@ -447,7 +447,7 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 :is(#reader #copy, #mcqViewport) .inline-cite-group a[href] {
   font-size: 1em !important;
 }
-:is(#mcqViewport, #reader #copy) :is(.mcq-ref-link, .mcq-ref-pill, .mcq-page-link) {
+:is(#mcqViewport, #reader #copy) .mcq-page-link {
   display: inline-flex;
   align-items: center;
   justify-content: flex-start;
@@ -470,7 +470,6 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 /* Current chapter highlight in Chapters list. */
 #chapterRows .library-row[data-current-chapter] {
   background: color-mix(in srgb, var(--accent-soft) 68%, transparent);
-  border-inline-start: 3px solid var(--accent);
   padding-inline: 8px 4px;
   border-radius: 8px;
 }
