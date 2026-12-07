@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v479",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 38 official explanations, clarified stage 1 hypertension without diabetes in chapter 79, and enabled automatic offline downloads on 4G."
+      ]
+    },
+    {
       "version": "v478",
       "date": "2026-12-07",
       "changes": [

@@ -1,11 +1,13 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v478', RELEASED = '06.12.2026';
+  const VERSION = 'v479', RELEASED = '06.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
-    return !!(conn?.saveData || ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
-      (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140)));
+    if (conn?.saveData) return true;
+    if (conn?.effectiveType === '4g') return false;
+    return ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
+      (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140));
   }
   // Requests begun before the first controller claimed this document never ran
   // through its fetch handler. Resource Timing covers fetches and book images.
