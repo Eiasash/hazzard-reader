@@ -667,6 +667,21 @@ window.HazzardMCQ = (() => {
   const SOURCE_TITLES={"חוק החולה הנוטה למות, תשס_ו-2005.pdf":"חוק החולה הנוטה למות, תשס״ו-2005","חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf":"חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב-1962","חוק זכויות החולה, תשנ_ו-1996.pdf":"חוק זכויות החולה, תשנ״ו-1996","10Redefiningtheobligation.pdf":"הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם","1GeriatricsDivisionBroad.pdf":"הגדרת מושגים - נספח","4Recommendations.pdf":"המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון [דמנציה, שיטיון] שהוא נוטה למות","5MedicalGuardianHospitalization.pdf":"מינוי אפוטרופוס על גופו של אדם ו/או רכושו במסגרת אשפוז ממושך","6Activating.pdf":"הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף מטעם האפוטרופוס הכללי","7Temporarydecision.pdf":"מקבל החלטות זמני לעניינים רפואיים","8LicensingandOperating.pdf":"אמות מידה לרישוי ותפעול מחלקה גריאטרית ״סיעוד מורכב״","9Procedurefortreatingelderly.pdf":"נוהל טיפול בזקנים נפגעי התעמרות","1_AGS-Beers-2023.pdf":"American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults","B2_enduring-POA_guide_justice-ministry.pdf":"מדריך לממנה - ייפוי כוח מתמשך","Hazzard 8e (marked)":"Hazzard 8e"};
   function sourceTitle(value){let text=String(value||'').replace(/\bhazzard\b[^,;\n]*\.pdf/gi,'Hazzard 8e');for(const [file,title] of Object.entries(SOURCE_TITLES))text=text.split(file).join(title);return text;}
   function preview(text,limit=180){if(text.length<=limit)return text;const part=text.slice(0,limit+1),end=part.search(/\s+\S*$/u);return (end>0?part.slice(0,end):text.split(/\s/u)[0])+'…';}
+  // In right-to-left text, a number closing a Hebrew clause (section 21 in "... 15 and-21. Hazzard 8e")
+  // belongs to that clause, not to the Latin run that follows its punctuation.
+  function hebrewClauseNumber(before,run){
+    if(!/[\u05d0-\u05ea][\u05be"'\u05f4\u05f3-]?[ \t]?$/u.test(before))return 0;
+    return /^\d+(?:[.,\u2013-]\d+)*[.,;:][ \t]+(?=\p{Script=Latin})/u.exec(run)?.[0].length||0;
+  }
+  // In right-to-left text a list of numbers ("... 3, 5-6, 8" or "80-84, 43%") reads right to left item by item:
+  // isolate each number on its own instead of the whole list as one left-to-right run.
+  function numberListParts(run){
+    if(/\p{L}/u.test(run)||!/[,;][ \t]/.test(run))return null;
+    const parts=[];let at=0;
+    for(const m of run.matchAll(/[,;][ \t]+/g)){parts.push([at,m.index,true],[m.index,m.index+m[0].length,false]);at=m.index+m[0].length;}
+    parts.push([at,run.length,true]);
+    return parts;
+  }
   function latinRuns(terminal=false){
     const base = String.raw`\p{Script=Latin}\p{Script=Greek}µ0-9\u2080-\u2089\u00b2\u00b3\u00b9\u2070-\u2079`;
     const word = `[${base}][${base}\\p{M}]*`;
@@ -776,15 +791,22 @@ window.HazzardMCQ = (() => {
             start += leadOp[0].length;
             textMatch = textMatch.slice(leadOp[0].length);
           }
+          const clause = hebrewClauseNumber(node.data.slice(0, start), textMatch);
+          start += clause; textMatch = textMatch.slice(clause);
         }
         fragment.append(document.createTextNode(prose(node.data.slice(end, start))));
-        const bdi = document.createElement('bdi'); bdi.dir = 'ltr'; bdi.textContent = textMatch;
         end = match.index + match[0].length;
-        // Reserve room for an RTL sentence-ending mark beside a wrapped Latin run.
-        if (block?.dir === 'rtl' && /^\?\s*$/.test(node.data.slice(end)) && node === block.lastChild) bdi.classList.add('mcq-terminal-latin');
-        if (/[\u05d0-\u05ea]/.test(node.data[start - 1] || '')) bdi.classList.add('mcq-gap-before');
-        if (/[\u05d0-\u05ea]/.test(node.data[end] || '')) bdi.classList.add('mcq-gap-after');
-        fragment.append(bdi);
+        const parts = block?.dir === 'rtl' ? numberListParts(textMatch) : null;
+        for (const [from, to, isRun] of parts || [[0, textMatch.length, true]]) {
+          if (!isRun) { fragment.append(document.createTextNode(textMatch.slice(from, to))); continue; }
+          const bdi = document.createElement('bdi'); bdi.dir = 'ltr'; bdi.textContent = textMatch.slice(from, to);
+          const runStart = start + from, runEnd = start + to;
+          // Reserve room for an RTL sentence-ending mark beside a wrapped Latin run.
+          if (block?.dir === 'rtl' && runEnd === end && /^\?\s*$/.test(node.data.slice(end)) && node === block.lastChild) bdi.classList.add('mcq-terminal-latin');
+          if (/[\u05d0-\u05ea]/.test(node.data[runStart - 1] || '')) bdi.classList.add('mcq-gap-before');
+          if (/[\u05d0-\u05ea]/.test(node.data[runEnd] || '')) bdi.classList.add('mcq-gap-after');
+          fragment.append(bdi);
+        }
       }
       fragment.append(document.createTextNode(prose(node.data.slice(end))));
       node.replaceWith(fragment);
@@ -824,13 +846,20 @@ window.HazzardMCQ = (() => {
           start+=leadOp[0].length;
           matchText=matchText.slice(leadOp[0].length);
         }
-        output.append(slice(end,start));const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';bdi.append(slice(start,m.index+m[0].length));
-        if(/[א-ת]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');
-        if(/[א-ת]/.test(text[m.index+m[0].length]||''))bdi.classList.add('mcq-gap-after');
-        // Join internal hyphens without absorbing RTL trailing clause punctuation.
-        const tw=document.createTreeWalker(bdi,NodeFilter.SHOW_TEXT),nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
-        for(const node of nodes)node.data=node.data.replace(/[←→]/g,'→').replace(/([\p{Script=Latin}0-9])-(?=[\p{Script=Latin}0-9])/gu,'$1\u2060-\u2060');
-        output.append(bdi);end=m.index+m[0].length;
+        {const clause=hebrewClauseNumber(text.slice(0,start),matchText);start+=clause;matchText=matchText.slice(clause);}
+        output.append(slice(end,start));
+        for(const [from,to,isRun] of numberListParts(matchText)||[[0,matchText.length,true]]){
+          const runStart=start+from,runEnd=start+to;
+          if(!isRun){output.append(slice(runStart,runEnd));continue;}
+          const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';bdi.append(slice(runStart,runEnd));
+          if(/[\u05d0-\u05ea]/.test(text[runStart-1]||''))bdi.classList.add('mcq-gap-before');
+          if(/[\u05d0-\u05ea]/.test(text[runEnd]||''))bdi.classList.add('mcq-gap-after');
+          // Join internal hyphens without absorbing RTL trailing clause punctuation.
+          const tw=document.createTreeWalker(bdi,NodeFilter.SHOW_TEXT),nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+          for(const node of nodes)node.data=node.data.replace(/[←→]/g,'→').replace(/([\p{Script=Latin}0-9])-(?=[\p{Script=Latin}0-9])/gu,'$1\u2060-\u2060');
+          output.append(bdi);
+        }
+        end=m.index+m[0].length;
       }
       output.append(slice(end,text.length));block.replaceChildren(output);
     }
