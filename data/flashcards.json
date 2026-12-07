@@ -3020,7 +3020,7 @@
     "id": "ch68-active-passive-elbow",
     "chapter": "68",
     "front": "How do active and passive elbow movement help distinguish bursitis from intra-articular disease?",
-    "back": "Bursitis typically produces focal periarticular pain with active movement and relatively preserved passive movement. Arthritis more often restricts both and causes deeper pain. The exam cites Harrison 21e, p. 2844. The linked Hazzard examination passage covers range of motion and local tenderness, p. 1058.",
+    "back": "Bursitis typically produces focal periarticular pain with active movement and relatively preserved passive movement. Arthritis more often restricts both and causes deeper pain. The exam cites the 21st edition of Harrison (p. 2844); in the 22nd edition the passage is on p. 2938. The linked Hazzard examination passage covers range of motion and local tenderness, p. 1058.",
     "page": 1058,
     "anchor": "ch68-joint-exam",
     "questionIds": [
@@ -3028,7 +3028,7 @@
     ],
     "studyReference": {
       "anchor": "ch68-bursa-study",
-      "label": "Harrison 21e, p. 2844"
+      "label": "Harrison 22e, p. 2938"
     }
   },
   {
@@ -9649,7 +9649,7 @@
     "id": "ch42-rockwood-frailty-index",
     "chapter": "42",
     "front": "How is the Rockwood Frailty Index calculated?",
-    "back": "Divide the number of deficits present by the total number considered. In the version described in Hazzard, the assessment draws on about 70 possible deficits (p620).",
+    "back": "Divide the number of deficits present by the number of deficits considered: an unweighted proportion from 0 to 1 (10 of 40 = 0.25). The original Canadian index counted 70 deficits, but the number may vary, with at least 30–40 recommended; the proportion, not which deficits, expresses frailty (pp. 620, 623, Table 42-3).",
     "page": 620,
     "anchor": "p620",
     "questionIds": [],
