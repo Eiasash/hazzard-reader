@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v484",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 33 official explanations covering older past-paper cases and Israeli population data."
+      ]
+    },
+    {
       "version": "v483",
       "date": "2026-12-07",
       "changes": [
