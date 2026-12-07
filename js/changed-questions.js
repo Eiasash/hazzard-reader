@@ -204,7 +204,7 @@ window.HazzardChanged = (() => {
       const row = document.createElement('a');
       row.className = 'sim-entry changed-run';
       const title = document.createElement('strong'), count = document.createElement('small');
-      title.textContent = 'Changed questions';
+      title.innerHTML = HazzardIcon('redo') + 'Changed questions';
       if (questions.length) {
         row.href = '?chapter=bank&redo=1&q=' + encodeURIComponent(questions[0].id);
         count.textContent = questions.length + ' to redo';

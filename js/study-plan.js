@@ -110,7 +110,8 @@ window.HazzardPlan = (() => {
     const value = examDate() || '', left = daysLeft();
     if (document.activeElement !== input) input.value = value;
     clear.hidden = !value;
-    note.textContent = (value ? left === null ? 'Exam date has passed. ' : left === 0 ? 'Exam is today. ' : left + (left === 1 ? ' day left. ' : ' days left. ') : 'Optional. ') + 'Daily Review and flashcards aim to finish two days before the exam. Nearer the exam, the next review is tomorrow or exam day, whichever comes first. An exam-day grade finishes that item for the day. Normal intervals resume after the exam.';
+    // The explanation of what the date does is behind the (i) beside the field.
+    note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
   }
   addEventListener('DOMContentLoaded', () => {
     const input = document.getElementById('examDateInput'); if (!input) return;

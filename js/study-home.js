@@ -4,6 +4,12 @@ window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
   let generation = 0, dayTimer;
 
+  function meter(id, count, total) {
+    const bar = element(id), known = Number.isInteger(count) && total > 0;
+    element(id + 'Count').textContent = known ? count + ' / ' + total : '–';
+    bar.max = known ? total : 1; bar.value = known ? count : 0;
+  }
+
   function notebook(key, fallback) {
     const raw = localStorage.getItem(key);
     if (raw === null) return fallback;
@@ -83,6 +89,8 @@ window.HazzardStudyHome = (() => {
   }
   async function refresh(chapters, keys) {
     const ticket = ++generation;
+    const reading = readingCounts();
+    if (reading) { meter('homeRead', reading[0].read, reading[0].total); meter('homeStudied', reading[1].read, reading[1].total); }
     HazzardFlashcards.refreshDue();
     const [catalog, changes, aliases] = await Promise.allSettled([
       window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
@@ -120,22 +128,26 @@ window.HazzardStudyHome = (() => {
       // Shown only when Eias has entered an exam date.
       if(left!==null&&left!==undefined){
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
-        pace.textContent=left===0?'Exam is today'+(untouched>0?' · '+untouched+' subspecialty '+(untouched===1?'question':'questions')+' untouched':' · every subspecialty question answered'):'Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
+        const full=left===0?'Exam is today'+(untouched>0?' · '+untouched+' subspecialty '+(untouched===1?'question':'questions')+' untouched':' · every subspecialty question answered'):'Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
+        pace.innerHTML=HazzardIcon('calendar')+'<span></span>';pace.title=full;pace.setAttribute('aria-label',full);
+        pace.lastChild.textContent=(left===0?'Exam today':left+(left===1?' day':' days'))+(untouched>0?' · '+(left===0?untouched+' untouched':Math.ceil(untouched/left)+' new a day'):' · all answered');
         pace.hidden=false;
       }
     }
-    element('homeAnsweredCount').textContent = answered == null ? 'Unavailable' : answered + ' / ' + total + ' official questions';
+    meter('homeAnswered', answered, total);
     headline(ticket);
-    element('homeRetry').hidden = due != null && answered != null;
+    element('homeRetry').hidden = due != null && answered != null && !!reading;
     watchDay(today, chapters, keys);
   }
 
-  // The second figure on the Exam coverage line: subspecialty first-try accuracy, by the Statistics page's own rule (10 answers).
+  // The ring beside the three bars: subspecialty first-try accuracy, by the Statistics page's own rule (10 answers).
   async function headline(ticket){
     const host=element('homeFirstTry');
     let h=null;try{h=await HazzardStats.headline();}catch{h=null;}
     if(ticket!==generation||!host)return;
-    host.textContent=h?.accuracy.enough?' \u00b7 '+h.accuracy.percent+'% right first try':'';
+    const enough=!!h?.accuracy.enough;
+    host.textContent=enough?h.accuracy.percent+'%':'\u2013';
+    element('homeArc').setAttribute('stroke-dasharray',(enough?h.accuracy.percent:0)+' 100');
   }
 
   return {refresh, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};

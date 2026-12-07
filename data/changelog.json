@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v488",
+      "date": "2026-12-07",
+      "changes": [
+        "Icons with short labels in place of sentences; the Exam coverage ring and bars are back on Home"
+      ]
+    },
+    {
       "version": "v487",
       "date": "2026-12-07",
       "changes": [
