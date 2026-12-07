@@ -9,7 +9,7 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 <span data-exam-page="993"></span>
 
 - Mixed pathology—combining Alzheimer disease, vascular disease, frontotemporal lobar degeneration (FTLD), and Lewy body disease in the same brain—is common with advancing age (p981).
-- **About 30% of patients with Parkinson disease (PD) develop dementia**, and unlike Alzheimer disease, motor symptoms generally predate dementia by many years (p981).
+- Ch 63 gives **about 30%** of patients with Parkinson disease (PD) developing dementia (p981); the book's own Ch 61 gives about 50% within 10 years of diagnosis (p942) and Ch 57 upwards of 80% after 20 years (p870). Unlike Alzheimer disease, motor symptoms generally predate dementia by many years (p981).
 - When early recurrent falls are the presenting symptom, suspect **progressive supranuclear palsy (PSP)**, vascular dementia, or Parkinson disease (p981).
 - Prominent early behavioral or personality change with relatively little memory loss points toward **frontotemporal dementia (FTD)** (p982).
 - A vertical gaze abnormality combined with a **preserved oculocephalic reflex**, falls, and dysphagia suggests PSP (p982).
@@ -24,12 +24,15 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - Mean age at onset is **75 years** (range **50 to 80 years**), with a slight male predominance (p983).
 - Cognitive fluctuation can cause Mini-Mental State Examination (MMSE) scores to **swing by up to 50% from day to day** (p983).
 - REM sleep behavior disorder (RBD) occurs in **85%** of patients with DLB, compared with **15%** of patients with Parkinson disease and **60%** of patients with MSA; the prose counts REM sleep behavior disorder (RBD) as a core diagnostic feature (p983).
-- Deficits in **attention, executive functioning, and visuospatial ability** may be prominent early (with more severe visuospatial dysfunction when present), whereas prominent memory impairment may not occur early—DLB patients typically perform better on **episodic and recognition memory** tasks than Alzheimer disease patients before memory invariably declines over time (p983; Table 63-3, p984). REM sleep behavior disorder is uncommon in other forms of dementia where **alpha-synuclein** pathology is absent (p983).
+- Deficits in **attention, executive functioning, and visuospatial ability** may be prominent early (with more severe visuospatial dysfunction when present), whereas prominent memory impairment may not occur early—DLB patients typically perform better on **episodic and recognition memory** tasks than Alzheimer disease patients; prominent memory impairment is usually evident with progression (Table 63-3, p984; the p983 text says "invariably"). REM sleep behavior disorder is uncommon in other forms of dementia where **alpha-synuclein** pathology is absent (p983).
 - **Depression** occurs in up to **40%** of DLB patients, **visual hallucinations, misperceptions, or (less often) delusional misidentification** occur in about **two-thirds**, and **spontaneous parkinsonism** eventually develops in up to **70%** (p983).
+  > Current practice (not the book): spontaneous parkinsonism eventually occurs in over 85% of DLB — DLB Consortium (McKeith et al.), 2017.
 - **Probable DLB:** p984 gives two core features or one core plus one **supportive** feature in the prose. Table 63-3 gives two core features or one core plus at least one **suggestive** feature. The prose includes REM sleep behavior disorder among core features, whereas the table lists it as suggestive (p984).
   > Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT [dopamine transporter] uptake on SPECT [single-photon emission computed tomography]/positron emission tomography [PET], abnormal MIBG [metaiodobenzylguanidine] scintigraphy, or polysomnography [PSG]-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
 - Table 63-3 lists **supportive features** of DLB: repeated falls, transient unexplained loss of consciousness, severe autonomic dysfunction, systematized delusions, depression, hallucinations in nonvisual modalities, relative preservation of medial temporal lobe structures on computed tomography (CT) or magnetic resonance imaging (MRI), generalized low uptake on SPECT or PET with reduced occipital activity, abnormal MIBG scintigraphy, and prominent slow-wave activity on electroencephalography (EEG) with temporal lobe transient sharp waves (Table 63-3, p984).
+  > Current practice (not the book): Table 63-3 is the 2005 version; in the 2017 criteria REM sleep behavior disorder is a core clinical feature, severe antipsychotic sensitivity a supportive clinical feature, and reduced DAT uptake and abnormal (low-uptake) MIBG scintigraphy are indicative biomarkers — DLB Consortium (McKeith et al.), 2017.
 - When **delusional misidentification** (such as mistaking a spouse, friend, or relative as an impostor) occurs as the first symptom of a dementia, DLB is highly likely (p983). In the prose, **imaging studies** (structural MRI, perfusion SPECT including the posterior-cingulate-sparing **cingulate island sign**, dopaminergic SPECT, and MIBG imaging) have modest performance characteristics that limit clinical utility and do not add substantially to differentiating DLB from other neurodegenerative disorders (p984).
+  > Current practice (not the book): reduced DAT uptake on SPECT or PET (sensitivity 78%, specificity 90% against Alzheimer disease) and abnormal MIBG scintigraphy are indicative biomarkers; either one with one core clinical feature makes probable DLB — DLB Consortium (McKeith et al.), 2017.
 - The clinical course is often faster than in Alzheimer disease: an **MMSE drop of 4 to 5 points per year** is common in DLB compared with **3 points per year** typical in Alzheimer disease (p984).
 - In postmortem-confirmed DLB cases, **mean survival is approximately 10 years**, with disability progressing by **approximately 10% per year** (p983).
 - **One-year rule in the text:** p984 says the research criteria require cognitive symptoms that “predate parkinsonism by 12 months.” The chapter calls the temporal distinction arbitrary and difficult to apply (pp984–985). Ch 57, p870, describes DLB when dementia precedes or occurs within one year of motor onset, and PDD when dementia develops after a year of established motor PD.
@@ -50,9 +53,10 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 <span data-exam-ids="mcq-09dd973c12abe37ee635c2e7 mcq-300e85c3df241e45f364fa87" data-exam-read-page="985"></span>
 
 - MSA typically leads to **death within 6 to 10 years**, with an estimated **10-year survival of about 40%** (p985).
-- Estimated MSA **incidence** is **0.6 per 100,000 person-years**, or **1.86 to 4.9 per 100,000 population** *[sic — printed under incidence on p985, though expressed per population rather than person-years]*. Incidence rises to **6 per 100,000 person-years** in patients older than **50 years**, with a mean onset at **54 years** and an approximately **3:1** male predominance (p985).
+- Estimated MSA **incidence** is **0.6 per 100,000 person-years**, or **1.86 to 4.9 per 100,000 population** *[sic — printed under incidence on p985, though expressed per population rather than person-years; Harrison 22e, p3548, gives MSA prevalence as 2–5 per 100,000]*. Incidence rises to **6 per 100,000 person-years** in patients older than **50 years**, with a mean onset at **54 years** and an approximately **3:1** male predominance (p985; Harrison: men slightly more often).
 - Approximately **80%** of cases present as the parkinsonian subtype (**MSA-P**) and **20%** as the cerebellar subtype (**MSA-C**); the orthostatic-predominant subtype carries worse survival (p985).
 - Common presenting features in **MSA-P** are akinesia, rigidity, and **postural (rather than resting) tremor**, whereas **MSA-C** more often presents with gait ataxia, limb kinetic ataxia, and jerky, intermittently explosive, slurred dysarthria and tends to maintain function longer than MSA-P; pyramidal findings also occur, and consensus criteria consider **dementia a nonsupporting feature** despite variable late **frontal-executive dysfunction** (pp985–986). In most cases, **autonomic symptoms** (orthostasis, erectile dysfunction, constipation, and urinary incontinence) precede motor symptoms (p986), and when REM sleep behavior disorder occurs with severe autonomic symptoms, MSA rather than DLB should also be considered (p983).
+  > Current practice (not the book): dementia within 3 years of onset, recurrent drug-unrelated visual hallucinations within 3 years and DLB-type fluctuating cognition are exclusion criteria for MSA — MDS MSA criteria (Wenning et al.), 2022.
 - Diagnostic criteria for the orthostatic component of MSA require a **30 mm Hg systolic drop**, though in practice a **20 mm Hg systolic or 10 mm Hg diastolic drop** without appropriate heart-rate increase is considered significant (p986).
   > Current practice (not the book): In the 2022 MDS (Movement Disorder Society) criteria, neurogenic orthostatic hypotension is a **systolic fall ≥20 mm Hg**, usually accompanied by a **diastolic fall ≥10 mm Hg**, with a blunted heart-rate response. The time window is 3 minutes for clinically established MSA and up to 10 minutes for clinically probable MSA. [Movement Disorder Society MSA criteria, 2022](https://doi.org/10.1002/mds.29005).
 - Suspect an alternative diagnosis if onset occurs **before age 30** or if a family history is present (p986).
@@ -83,9 +87,9 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - ALS has an incidence of **1 to 2 per 100,000 people per year** (approximately **5,000** new cases annually in the United States), with a nearly **2:1** male-to-female predominance (p991).
 - **Bulbar onset occurs in about 25%** of ALS cases (more commonly in older patients), and **pseudobulbar affect occurs in up to 45%** (p991).
 - Examination shows mixed upper and lower motor neuron signs, and electromyography (EMG) is diagnostic (p991).
-  > Current practice (not the book): ALS diagnosis requires progressive motor impairment, upper and lower motor neuron involvement in the required distribution (or lower motor neuron involvement in at least two body regions), and exclusion of another cause. EMG documents lower motor neuron involvement and helps assess alternatives. [Gold Coast diagnostic criteria, 2020](https://doi.org/10.1016/j.clinph.2020.04.005).
+  > Current practice (not the book): ALS is diagnosed clinically by the Gold Coast criteria: progressive motor impairment, preceded by normal motor function, with upper and lower motor neuron dysfunction in the same body region, or lower motor neuron dysfunction in at least two body regions, and investigations excluding other diseases; EMG adds evidence of clinically hidden lower motor neuron involvement but is an adjunct to the history and examination. [Gold Coast diagnostic criteria, 2020](https://doi.org/10.1016/j.clinph.2020.04.005); Box 1 in Turner et al., Practical Neurology, 2022 (PMC9120398).
 - **Only 50%** of patients with ALS survive at **3 years**, and aspiration or respiratory failure is the leading cause of death (p991).
-- Shared TDP-43 inclusions link ALS and FTLD: **about 15%** of FTLD patients develop ALS, and **about 50%** of ALS patients develop FTLD-type cognitive or behavioral symptoms (p991).
+- Shared TDP-43 inclusions link ALS and FTLD: **about 15%** of FTLD patients develop ALS, and **about 50%** of ALS patients develop FTLD-type cognitive or behavioral symptoms (p991; Harrison 22e finds subtle cognitive impairment on testing in about 15% of clinically pure ALS).
 
 ## Corticobasal Degeneration (CBD)
 - Corticobasal degeneration has a **mean onset in the mid-60s** and presents with asymmetric parkinsonism, apraxia, cortical sensory loss, and sometimes an alien limb (pp991–992).
@@ -117,11 +121,11 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 
 <span data-exam-ids="mcq-14a74b272deb47e84ad4ed44" data-exam-read-page="995"></span>
 
-- Penetrating traumatic brain injury carries the highest morbidity and mortality and a **greater than 50%** risk of post-traumatic epilepsy (p994).
+- Penetrating traumatic brain injury carries the highest morbidity and mortality and a **greater than 50%** risk of post-traumatic epilepsy (p994; Harrison 22e gives 30–50%).
 - Falls are the leading cause of nonpenetrating TBI in older adults; subdural hematoma is a common fall complication and can present as subacute cognitive decline (p994).
 - On the **Glasgow Coma Scale (GCS)**, mild injury is scored **13 to 15**, moderate is **9 to 12**, and severe is **below 9** (p994).
 - Mild traumatic brain injury (concussion) is defined by **loss of consciousness lasting less than 30 minutes**, **posttraumatic amnesia lasting less than 24 hours** (p994), and an **initial GCS of 13 to 15** (p995).
-- **Postconcussive syndrome occurs in 30% to 80%** of patients, causing headache, dizziness or vertigo, insomnia, irritability, and impaired memory or cognition; symptoms usually resolve over months but can persist indefinitely (p995).
+- The book puts the **prevalence of postconcussive syndrome after brain injury at 30% to 80%**, with headache, dizziness or vertigo, insomnia, irritability, and impaired memory or cognition; symptoms usually resolve over months but can persist indefinitely (p995). Harrison 22e calls it persistent postconcussion symptoms and notes that most symptoms after mild TBI resolve within a few weeks.
 - Behavioral symptoms include irritability, anxiety, depression and even subtle personality change. The book states that the severity of injury does not directly correlate with the development of postconcussive syndrome; treatment is supportive (p995).
 
 ## Key drugs mentioned (no specific mg doses are given in this chapter)
@@ -129,9 +133,9 @@ Study summary of Chapter 63 — Other Neurodegenerative Disorders; the book and 
 - **Levodopa** can be used when indicated for parkinsonism in DLB (once hallucinations and fluctuations are controlled), in about **one-third** of MSA patients, and in some patients with PSP or CBD, though efficacy is limited and wanes over time (p984, p986, p992).
 - **Atypical antipsychotics** can be considered for problematic delusions in bvFTD, but in DLB they should be considered only cautiously, if intolerable behavioral disturbances emerge, because patients often have neuroleptic sensitivity (p984, p991).
 - **SSRIs** may help behavioral symptoms in bvFTD, including carbohydrate cravings and compulsions (p991).
-- **Melatonin or low-dose clonazepam** can be used for REM sleep behavior disorder in DLB and MSA (p984, p986).
+- **Melatonin or clonazepam** can treat severe REM sleep behavior disorder in DLB (p984); in MSA, REM sleep behavior disorder may respond to melatonin or **low-dose** clonazepam at night (p986).
 - **Riluzole** is FDA-approved for ALS, extending survival and delaying the need for ventilatory support (p991).
-  > Current practice (not the book): Edaravone is available in IV and oral formulations. Tofersen received accelerated US approval for ALS in adults with ALS and a mutation in the SOD1 (superoxide dismutase 1) gene on the basis of a reduction in plasma neurofilament light chain; continued approval may depend on confirmation of clinical benefit. Genotype and treatment burden matter when discussing these drugs. [FDA tofersen label, 2023](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81356b45-1cb7-4eef-88ea-e44cc18b47c5).
+  > Current practice (not the book): Edaravone is available in IV and oral formulations. Tofersen received accelerated US approval for ALS in adults with ALS and a mutation in the SOD1 (superoxide dismutase 1) gene on the basis of a reduction in plasma neurofilament light chain; continued approval may depend on confirmation of clinical benefit. Genotype and treatment burden matter when discussing these drugs. [FDA tofersen label, 2023](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81356b45-1cb7-4eef-88ea-e44cc18b47c5). Sodium phenylbutyrate-taurursodiol (Relyvrio) is listed as discontinued (Drugs@FDA, 2026).
 - **Midodrine or fludrocortisone** can treat orthostatic hypotension in MSA (p986).
 - **Botulinum toxin** is an adjunctive therapy for a dystonic limb in CBD (p992).
 
@@ -200,7 +204,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - Repeated falls, depression and systematized delusions are listed only as **supportive features** of DLB in Table 63-3, alongside transient unexplained loss of consciousness and severe autonomic dysfunction (<a href="?chapter=63#p984">p984</a>). *Asked May 2024.*
 
-- **Probable DLB** needs two core features, or one core feature plus one supportive feature in the prose (at least one suggestive feature in Table 63-3) (<a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
+- **Probable DLB** in Table 63-3 needs two core features, or one core feature plus at least one **suggestive** feature; the p984 prose's "one supportive feature" is a misprint (<a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
 
 - Current practice (not the book): probable DLB = ≥2 core features, or 1 core feature + ≥1 indicative biomarker (reduced DAT uptake on SPECT/PET, abnormal MIBG scintigraphy, or polysomnography-confirmed REM sleep without atonia) — DLB Consortium 4th consensus report (McKeith et al.), 2017.
 
@@ -210,7 +214,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - In DLB, atypical **antipsychotics** are considered only cautiously, when intolerable behavioral disturbances emerge, because these patients often have neuroleptic sensitivity (<a href="?chapter=63#p984">p984</a>). *Asked June 2025.*
 
-- The book's **one-year rule**: research criteria for DLB require cognitive symptoms that predate parkinsonism by **12 months**; the chapter calls this timing distinction arbitrary and difficult to apply (<a href="?chapter=63#p984">pp984–985</a>).
+- The book's **one-year rule**: p984 prints that research criteria require cognitive symptoms that predate parkinsonism by **12 months** *[sic — Ch 57, p870: DLB when dementia precedes motor symptoms or begins within one year of motor onset]*; the chapter calls this timing distinction arbitrary and difficult to apply (<a href="?chapter=63#p984">pp984–985</a>).
 
 - Current practice (not the book): DLB is the diagnosis when dementia begins before or together with parkinsonism; the 1-year rule between dementia onset and parkinsonism is retained for the research distinction of DLB from PDD (DLB Consortium, McKeith et al., 2017).
 
@@ -223,6 +227,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 - In most MSA cases the **autonomic symptoms** (orthostasis, erectile dysfunction, constipation, urinary incontinence) come before the motor symptoms (<a href="?chapter=63#p986">p986</a>). *Asked September 2024, June 2023.*
 
 - **MSA-C** more often presents with gait ataxia, limb kinetic ataxia and a jerky, slurred dysarthria; consensus criteria count dementia as a nonsupporting feature (<a href="?chapter=63#p986">p986</a>). *Asked September 2024, June 2023.*
+- Current practice (not the book): dementia within 3 years of onset is an exclusion criterion for MSA (MDS MSA criteria, Wenning et al., 2022).
 
 - REM sleep behavior disorder together with severe autonomic symptoms should make you consider **MSA** rather than DLB (<a href="?chapter=63#p983">p983</a>). *Asked September 2024.*
 
@@ -242,7 +247,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 
 - Frontotemporal dementia treatment is symptomatic: SSRIs may help behavior, carbohydrate craving and compulsions, but cholinesterase inhibitors have **no theoretical basis** and may worsen agitation (<a href="?chapter=63#p991">p991</a>). *Asked June 2023.*
 
-- ALS has only **50%** survival at **3 years**; about **15%** of FTLD patients develop ALS and about **50%** of ALS patients develop FTLD-type cognitive and behavioral symptoms (<a href="?chapter=63#p991">p991</a>).
+- ALS has only **50%** survival at **3 years**; about **15%** of FTLD patients develop ALS and about **50%** of ALS patients develop FTLD-type cognitive and behavioral symptoms in the book (<a href="?chapter=63#p991">p991</a>; Harrison 22e: subtle cognitive impairment in about 15% of clinically pure ALS).
 
 - The book's ALS drug is **riluzole** (FDA-approved): it lengthens survival and postpones the need for ventilatory support (<a href="?chapter=63#p991">p991</a>).
 
@@ -261,6 +266,7 @@ Downward gaze palsy is more specific, because mild vertical gaze limitation is n
 - For epilepsy in older adults the book names **lamotrigine, levetiracetam, lacosamide and oxcarbazepine** as suitable drugs ("include but are not limited to"), chosen for fewer side effects and interactions (<a href="?chapter=63#p994">p994</a>).
 
 - Current practice (not the book): Oxcarbazepine may cause SIADH or hyponatremia. In older adults check sodium when starting or changing the dose, especially if other medicines also lower sodium (AGS Beers Criteria, Table 4, 2023).
+
 - A **new seizure** in the setting of a stroke is generally from a **hemorrhagic** stroke, whereas both hemorrhagic and ischemic strokes can cause **chronic seizures** (<a href="?chapter=63#p993">pp993–994</a>). *Asked May 2024.*
 
 - Epilepsy affects **10% to 22%** of patients with Alzheimer disease across studies; mild traumatic brain injury (concussion) is defined by a GCS of **13 to 15**, loss of consciousness **less than 30 minutes**, and posttraumatic amnesia **less than 24 hours** (<a href="?chapter=63#p994">pp994–995</a>).
