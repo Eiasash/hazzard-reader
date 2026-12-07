@@ -195,7 +195,7 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - Revised Cardiac Risk Index: a preoperative creatinine above **2.0 mg/dL** counts as one risk factor (Lee and colleagues, 1999; <a href="?chapter=27#ch27-rcri">related teaching</a>).
 
-- When arthritis prevents adequate treadmill or bicycle exercise and stress imaging is indicated, use **pharmacologic stress testing** such as dobutamine stress echocardiography; unmeasurable exercise capacity alone does not mandate testing (AHA/ACC 2024, §§4.3, 4.6). *Asked June 2022.*
+- When arthritis prevents adequate treadmill or bicycle exercise and stress imaging is indicated, use **pharmacologic stress testing** such as dobutamine stress echocardiography; unmeasurable exercise capacity alone does not mandate testing: test elevated-risk patients with poor (under 4 METs) or unknown capacity only if the result would change management (Harrison 22e, p3906; AHA/ACC 2024, §§4.3, 4.6). *Asked June 2022.*
 
 **Anticoagulants and other drugs**
 
