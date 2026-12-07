@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#205b4b">
+<meta name="robots" content="noindex">
+<!-- Pack content never leaves this page: no connections, images only from blobs made on this device. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Private question packs — Hazzard Reader</title>
+<link rel="icon" href="icons/hazzard-192.png">
+<link rel="stylesheet" href="css/private-pack.css">
+<script src="js/private-pack.js"></script>
+</head><body>
+<header class="pp-head"><a id="ppBack" href="./?practice=1" aria-label="Back to Practice">‹</a><h1 id="ppTitle">Private question packs</h1></header>
+<main id="ppMain" tabindex="-1"><p class="pp-meta" role="status">Loading…</p></main>
+<dialog id="ppConfirm" aria-labelledby="ppConfirmText"><p id="ppConfirmText"></p><form method="dialog" class="pp-row"><button value="cancel" autofocus>Cancel</button><button value="ok" class="pp-danger" id="ppConfirmOk">Remove</button></form></dialog>
+<dialog id="ppZoom" aria-label="Image"><button type="button" id="ppZoomClose" aria-label="Close image">×</button><img id="ppZoomImg" alt=""></dialog>
+</body></html>

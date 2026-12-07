@@ -73,6 +73,8 @@ paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png',
 # The picture guide (tools/build_guide.py): a static page and its screenshots.
 paths.add('guide.html')
 paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
+# The private question packs page: code only. Pack files are imported on the device and never listed.
+paths.update({'private-pack.html', 'js/private-pack.js', 'css/private-pack.css'})
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))
 paths.update(question_files)

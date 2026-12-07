@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v511",
+      "date": "2026-12-07",
+      "changes": [
+        "Carried corrections and lines rechecked against newly fetched guidelines: anticoagulation with valve disease, pneumatosis, septic-shock pressure in older adults, heart failure (ESC 2026), diabetes (ADA 2026, BPROAD), carotid disease, thyroid cancer, antipsychotics in dementia, ALS, fall screens and pneumonia; new topic Neuromuscular Disorders"
+      ]
+    },
+    {
       "version": "v510",
       "date": "2026-12-07",
       "changes": [
-        "Carried corrections: when DOACs are excluded in valve disease, INR targets by valve type, pneumatosis, the septic-shock pressure target in older adults, and guideline lines rechecked against newly fetched sources"
+        "Private question packs: import a question file you own for personal study from Settings or Practice > More tools; its questions stay on this phone only (never synced, backed up or counted in the bank)"
       ]
     },
     {
