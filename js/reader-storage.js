@@ -506,7 +506,14 @@ window.HazzardStorage = (() => {
     }}
     practiceCopies=checkedPractice;return latest;
   }
-  function snapshot({preserveInvalid=false}={}){
+  // An answer writes its stores one after another in the same turn. They share one capture, taken as that
+  // turn ends: every capture reads and checks the whole notebook, so one per write made each tap slow.
+  let turnCapture=null;
+  function snapshot(options){
+    if(options?.preserveInvalid)return snapshotNow(options);
+    return turnCapture ||= Promise.resolve().then(()=>{turnCapture=null;return snapshotNow();});
+  }
+  function snapshotNow({preserveInvalid=false}={}){
     // Capture the whole reader state at the change, not at pagehide. Primary
     // localStorage has already acknowledged this write before we get here.
     if(db&&[...retiredKeys].some(key=>localStorage.getItem(key)!==null)){
@@ -605,5 +612,7 @@ window.HazzardStorage = (() => {
     }
     if(!document.hidden)snapshot();
   });
-  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>tail,validate:validateNotebookValue,owns};
+  // One store's state without re-checking every other store (a question redraw only needs its own place).
+  const blocked=key=>protect(key);
+  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
 })();

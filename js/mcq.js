@@ -103,10 +103,18 @@ window.HazzardMCQ = (() => {
   window.addEventListener('blur',dismissOutsideQuestionMenu);
 
   function mountQuestionMenu(page){
-    const items=['[data-bad]','[data-revision="topics"]','[data-mcq="flag"]'].map(selector=>page.querySelector(selector)).filter(Boolean);
-    if(!items.length)return;
-    const id='question-actions-'+page.querySelector('[data-bank-id]').dataset.bankId;
+    const items=['[data-mcq="undo"]','[data-bad]','[data-revision="topics"]','[data-mcq="flag"]','.mcq-explanation-head [data-select-reader-text]'].map(selector=>page.querySelector(selector)).filter(Boolean);
+    // Used on most questions, so one tap each beside the menu.
+    const quick=['[data-mcq="unsure"]','[data-revision="questions"]'].map(selector=>page.querySelector(selector)).filter(Boolean);
     const group=document.createElement('span');group.className='mcq-question-tools';
+    const place=()=>{
+      group.prepend(...quick);
+      (page.querySelector('.mcq-topic-label')||page.querySelector('.sim-tools'))?.append(group);
+      const emptied=page.querySelector('.mcq-confidence');
+      if(emptied&&group.isConnected&&!emptied.childElementCount)emptied.remove();
+    };
+    if(!items.length){if(quick.length)place();return;}
+    const id='question-actions-'+page.querySelector('[data-bank-id]').dataset.bankId;
     group.innerHTML='<button type="button" id="'+id+'-trigger" data-question-menu-trigger aria-label="More question actions" title="More question actions" aria-haspopup="menu" aria-expanded="false" aria-controls="'+id+'" commandfor="'+id+'" command="toggle-popover"><span aria-hidden="true">⋯</span></button>'+
       '<span id="'+id+'" class="mcq-question-menu" popover="auto"><span role="menu" focusgroup="menu nomemory" aria-labelledby="'+id+'-trigger"></span></span>';
     const trigger=group.firstElementChild,panel=trigger.nextElementSibling,list=panel.firstElementChild;
@@ -120,7 +128,7 @@ window.HazzardMCQ = (() => {
       if(!nativeGroup)item.tabIndex=-1;
       list.append(item);
     }
-    (page.querySelector('.mcq-topic-label')||page.querySelector('.sim-tools')).append(group);
+    place();
     if(!nativePopover)panel.hidden=true;
     else if(!('commandForElement' in trigger))trigger.setAttribute('popovertarget',id);
 
@@ -243,8 +251,6 @@ window.HazzardMCQ = (() => {
       positionActionBar(page,bar);return;
     }
     const notices=document.createElement('div');notices.className='mcq-docked-notices';
-    const unsureStatus=page.querySelector('.mcq-unsure-status:not([hidden])'),undo=page.querySelector('.mcq-answer-undo');
-    if(unsureStatus&&undo)unsureStatus.append(undo);
     for(const status of page.querySelectorAll('.mcq-unsure-status,.mcq-revision-status'))notices.append(status);
     if(notices.childElementCount)bar.prepend(notices);
     positionActionBar(page,bar);
@@ -437,7 +443,8 @@ window.HazzardMCQ = (() => {
   function readPracticePlace(){
     try{const p=JSON.parse(localStorage.getItem(PLACE_KEY));return validPracticePlace(p)?p:null;}catch{return null;}
   }
-  function rememberPractice(screen,detail){try{HazzardStorage.setItem(PLACE_KEY,JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)}));}catch{}}
+  // Several redraws of one tap report the same place; only a changed place is written (each write costs a notebook capture).
+  function rememberPractice(screen,detail){try{const raw=JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)});if(localStorage.getItem(PLACE_KEY)!==raw)HazzardStorage.setItem(PLACE_KEY,raw);}catch{}}
   function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:p?.queue==='official'?'&review=1&queue=official':'&review=1',changed:p?.optionalRedo?'&redo=optional':'&redo=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',saved:'#saved',flags:'#flags',missed:'#missed'}[screen]||'');}
   const EXCLUDED_NOTE='Excluded by P005 (IMA required reading)';
   function linkedOptions(q){
@@ -1305,15 +1312,11 @@ window.HazzardMCQ = (() => {
       const runs=String(source).split(/([A-Za-z](?:[A-Za-z]|\d[\u05d0-\u05ea]*(?:\([^()\s]{1,4}\))*|[ \t.,:;()+\/\u00a7\u2013-])*)/g);
       return prefix+'<bdi dir="rtl" style="display:block;text-align:right">'+runs.map((part,i)=>i%2?'<bdi dir="ltr">'+render(part.trimEnd())+'</bdi>'+escape(part.slice(part.trimEnd().length)):render(part,true)).join('')+'</bdi>';
     }
+    // The source row and its notes. sourceLine() turns the row, or the explanation's own Reference line, into the one line of links.
     function citationHTML(q){
       const ref=evidence.questions[q.id];
-      const source=sourceTitle(ref?.reference||q.ref).replace(/\s*·\s*(\u00a7?)/g,(_,section)=>section?' · '+section:' ').replace(/\bp\. (?=\d+[-–,])/g,'pp. ');
-      const practice=practicePage(q);
-      const text=sourceHTML(source||sourceLabel(q));
-      const citation=q.source==='drill'&&practice?'<button class="mcq-page-link" data-page="'+practice.page+'">'+text+'</button>':'<span class="mcq-source-text" dir="auto">'+text+'</span>';
-      const paper=ref?'<small class="mcq-source-sitting" dir="ltr">'+escape(HazzardEvidence.sittingLabel(ref.sitting))+' exam</small>':'';
-      let html='<details class="mcq-citations" data-question-source="'+escape(q.id)+'"'+(history.state?.hazzardOpenSource===q.id?' open':'')+'><summary>Source and reading links</summary><p class="meta mcq-source-row" dir="'+(/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(source)?'rtl':'ltr')+'">'+citation+paper+'</p>';
-      if(practice&&q.source!=='drill'&&!ref?.pages?.some(p=>p.available))html+='<button class="mcq-page-link" data-page="'+practice.page+'">Open page '+practice.page+(practice.chapterStart?' (chapter start)':'')+'</button>';
+      const source=sourceTitle(ref?.reference||q.ref).replace(/\s*·\s*(§?)/g,(_,section)=>section?' · '+section:' ').replace(/\bp\. (?=\d+[-–,])/g,'pp. ');
+      let html='<div class="mcq-citations"'+(ref?' data-sitting="'+escape(HazzardEvidence.sittingLabel(ref.sitting))+' exam"':'')+'><p class="meta mcq-source-row" dir="'+(/^[^A-Za-zא-ת]*[א-ת]/.test(source)?'rtl':'ltr')+'"><span class="mcq-source-text" dir="auto">'+sourceHTML(source||sourceLabel(q))+'</span></p>';
       const note=ref?.referenceNote||q.referenceNote;
       if(note)html+='<p class="meta" dir="auto">'+escape(note)+'</p>';
       const assigned=ref?.chapters.length?ref.chapters:[String(q.chapter)];
@@ -1321,38 +1324,13 @@ window.HazzardMCQ = (() => {
       if(!q.requiredCard&&!/not on the 2026 required list/i.test(q.requiredReadingNote||'')&&(assigned.some(c=>['2','3','4','5','6','34','62'].includes(c))))html+='<p class="mcq-source-note" role="note">chapter not on the 2026 required list</p>';
       if(ref){
         const chapterLinked=['title-8e','topic-8e','chapter-only'].includes(ref.status);
-        const unmapped=q.sourceType==='Hazzard'&&ref.status!=='resolved'&&!chapterLinked;
-        if(unmapped)html+='<p class="meta">'+(ref.edition===7?'7e source: not mapped into this 8e reader':'8e page not mapped')+'</p>';
-        if(chapterLinked){
-          const c=ref.chapters[0];
-          html+='<p class="meta"><a class="mcq-chapter-link" href="?chapter='+encodeURIComponent(c)+'&amp;examBack=1&amp;chapterTop=1">'+escape('Read chapter '+c+' · '+(chapterTitles[c]||''))+'</a></p>';
-        }
-        const citedSet=HazzardEvidence.parseHazzardReference?.(q.explanation||'',bookChapters)?.pageSet;
-        const listedPages=new Set();
-        for(const p of ref.pages){
-          listedPages.add(p.page);
-          const outsideRef=citedSet&&!citedSet.has(p.page);
-          html+=p.available?'<button class="mcq-page-link" data-page="'+p.page+'">'+(outsideRef?'Official citation · p. ':'Open page ')+p.page+'</button>':'<span class="mcq-page-unavailable">Page '+p.page+' · chapter '+escape(p.chapter||'?')+' unavailable in reader</span>';
-        }
-        if(citedSet)for(const r of HazzardEvidence.parseHazzardReference(q.explanation||'',bookChapters)?.ranges||[]){
-          if(!listedPages.has(r.start)&&r.chapter)html+='<button class="mcq-page-link" data-page="'+r.start+'">Open page '+r.start+'</button>';
-        }
-        for(const p of ref.supportPages||[])if(p.available)html+='<button class="mcq-page-link" data-page="'+p.page+'">Teaching passage · p. '+p.page+'</button>';
-        for(const teaching of ref.relatedTeaching||[]){
-          const href='?chapter='+encodeURIComponent(teaching.chapter)+'&amp;examBack=1#'+encodeURIComponent(teaching.anchor);
-          html+='<p class="meta"><a href="'+href+'">Teaching passage · '+escape(teaching.label)+'</a></p>';
-        }
-        const chapters=q.requiredCard?[]:assigned;
-        for(const c of chapters){
-          const ch=evidence.study[c];if(!ch)continue;
-          const title=chapterTitles[c]||(c===String(q.chapter)?q.chapterTitle:'');
-          html+='<p class="meta"><a href="?chapter='+encodeURIComponent(c+'s')+'">Summary: Chapter '+escape(c)+' - '+escape(title)+'</a></p>';
-        }
-        if(ref.tables.length)html+='<p class="meta">'+escape(ref.tables.map(t=>'Table '+t).join(', '))+'</p>';
-        if(ref.figures?.length)html+='<p class="meta">'+escape(ref.figures.map(f=>'Figure '+f).join(', '))+'</p>';
+        if(q.sourceType==='Hazzard'&&ref.status!=='resolved'&&!chapterLinked)html+='<p class="meta">'+(ref.edition===7?'7e source: not mapped into this 8e reader':'8e page not mapped')+'</p>';
+        for(const p of ref.pages)if(!p.available)html+='<p class="meta mcq-page-unavailable">Page '+p.page+' · chapter '+escape(p.chapter||'?')+' unavailable in reader</p>';
+        const objects=[...ref.tables.map(t=>'Table '+t),...(ref.figures||[]).map(f=>'Figure '+f)];
+        if(objects.length)html+='<p class="meta mcq-source-objects">'+escape(objects.join(', '))+'</p>';
       }
       if(q.keySource)html+='<p class="meta">'+escape(q.keySource)+'</p>';
-      return html+'</details>';
+      return html+'</div>';
     }
     function withExamBack(href){
       if(!href)return '';
@@ -1402,64 +1380,67 @@ window.HazzardMCQ = (() => {
       if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
       return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,extraReadLinks,studyHref,studyLabel};
     }
-    function readingBarHTML(targets){
-      if(!targets||(!targets.readHref&&!targets.studyHref))return '';
-      const allExtras=(targets.extraReadLinks||[]).filter(l=>l.kind==='cited'||l.kind==='support'||l.kind==='teaching');
-      const inlineExtras=allExtras.length<=4?allExtras:allExtras.slice(0,3);
-      const overflowExtras=allExtras.length<=4?[]:allExtras.slice(3);
-      const overflowHTML=overflowExtras.length
-        ?'<details class="mcq-ref-more"><summary class="mcq-ref-pill mcq-ref-more-toggle">+'+overflowExtras.length+' more page'+(overflowExtras.length===1?'':'s')+'</summary><div class="mcq-ref-more-list">'+
-          overflowExtras.map(l=>'<a class="mcq-ref-pill" data-standalone-link href="'+escape(l.href)+'">'+escape(l.label)+'</a>').join('')+
-          '</div></details>'
-        :'';
-      return '<div class="mcq-explanation-reading" data-reader-metadata="reading-bar" dir="ltr" lang="en">'+
-        (targets.readHref?'<a class="mcq-ref-pill" data-standalone-link href="'+escape(targets.readHref)+'">'+escape(targets.readLabel||'Open book passage')+'</a>':'')+
-        inlineExtras.map(l=>'<a class="mcq-ref-pill" data-standalone-link href="'+escape(l.href)+'">'+escape(l.label)+'</a>').join('')+
-        overflowHTML+
-        (targets.studyHref?'<a class="mcq-ref-pill mcq-ref-study" data-standalone-link href="'+escape(targets.studyHref)+'">'+escape(targets.studyLabel||'Chapter summary')+'</a>':'')+
-        '</div>';
-    }
-    function decorateExplanationReferences(section,targets){
-      if(!section)return;
-      const mixed=section.querySelector('.mcq-mixed');
-      const refPara=mixed&&[...mixed.querySelectorAll('p')].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
-      if(!refPara)return;
-      refPara.classList.add('mcq-ref-bar');
-      const refHref=targets?.refLinkHref!==undefined?targets.refLinkHref:targets?.readHref;
-      if(refHref){
-        if(window.HazzardEvidence?.linkifyReferenceParagraph){
-          HazzardEvidence.linkifyReferenceParagraph(refPara,refHref);
-        }else{
-          let link=refPara.querySelector('a.mcq-ref-link');
-          if(!link){
-            link=document.createElement('a');
-            link.className='mcq-ref-link';
-            link.setAttribute('data-standalone-link','');
-            const span=document.createElement('span');
-            span.className='mcq-ref-link-text';
-            span.append(...refPara.childNodes);
-            link.append(span);
-            refPara.prepend(link);
+    const PAGE_LIST=/(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(\d{1,4}(?:\s*[–-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:\s*[–-]\s*\d{1,4})?)*)/giu;
+    // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
+    // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
+    function sourceLine(content,targets){
+      const section=content.querySelector('.mcq-explanation'),citations=content.querySelector('.mcq-citations'),row=citations?.querySelector('.mcq-source-row');
+      const refPara=[...(section?.querySelectorAll('.mcq-mixed p')||[])].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
+      const line=refPara||row;
+      if(!line||!targets)return;
+      line.classList.add('mcq-ref-bar');
+      line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
+      if(refPara&&row){row.hidden=true;citations.querySelector('.mcq-source-objects')?.remove();}
+      const same=href=>new URL(href,location.href).href;
+      const shown=new Set([...(citations?.querySelectorAll('a[href]')||[])].filter(a=>!a.closest('[hidden]')).map(a=>a.href));
+      const whole=line.querySelector('a.mcq-ref-link');
+      if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
+      for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
+      const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
+      if(pages.length&&!whole){
+        const text=refPara||row.querySelector('.mcq-source-text'),walker=document.createTreeWalker(text,NodeFilter.SHOW_TEXT),nodes=[];
+        while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a'))nodes.push(walker.currentNode);
+        for(const node of nodes){
+          const spots=[];
+          for(const list of node.data.matchAll(PAGE_LIST)){
+            const from=list.index+list[0].length-list[1].length;
+            for(const item of list[1].matchAll(/(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/g)){
+              let first=Number(item[1]),last=item[2]?Number(item[2]):first;
+              if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]); // 1232-3 is 1232 to 1233
+              const hit=pages.find(l=>!shown.has(same(l.href))&&first<=l.page&&l.page<=last);
+              if(hit){shown.add(same(hit.href));spots.push([from+item.index,item[0].length,hit.href]);}
+            }
           }
-          link.href=refHref;
+          for(const [at,length,href] of spots.reverse()){
+            const range=document.createRange(),link=document.createElement('a');
+            range.setStart(node,at);range.setEnd(node,at+length);
+            link.className='mcq-ref-page';link.href=href;link.setAttribute('data-standalone-link','');
+            range.surroundContents(link);
+          }
         }
       }
-      if(targets?.studyHref){
-        let study=refPara.querySelector('a.mcq-ref-study');
-        if(!study){
-          study=document.createElement('a');
-          study.className='mcq-ref-study';
-          study.setAttribute('data-standalone-link','');
-          study.dataset.readerMetadata='ref-links';
-          refPara.append(study);
-        }
-        study.href=targets.studyHref;
-        study.textContent=targets.studyLabel||'Chapter summary';
+      if(refPara&&targets.refLinkHref&&!whole&&!refPara.querySelector('a.mcq-ref-page')){
+        const link=HazzardEvidence.linkifyReferenceParagraph(refPara,targets.refLinkHref);
+        if(link)shown.add(link.href);
       }
+      const extra=document.createElement('span');
+      extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir='ltr';extra.lang='en';
+      const add=(href,label,name)=>{
+        if(!href||shown.has(same(href)))return;
+        shown.add(same(href));
+        const link=document.createElement('a');
+        link.href=href;link.textContent=label;link.setAttribute('data-standalone-link','');if(name)link.className=name;
+        extra.append(' · ',link);
+      };
+      const short=label=>String(label||'Book passage').replace(/^Open (?:book passage · )?/,'').replace(/^[a-z]/,c=>c.toUpperCase());
+      add(targets.readHref,short(targets.readLabel));
+      for(const l of targets.extraReadLinks||[])add(l.href,short(l.label));
+      add(targets.studyHref,'Summary','mcq-ref-study');
+      if(citations?.dataset.sitting){const sitting=document.createElement('small');sitting.className='mcq-source-sitting';sitting.textContent=citations.dataset.sitting;extra.append(' · ',sitting);}
+      if(extra.childNodes.length)line.append(extra);
     }
     function enhanceCardReadingLinks(content,q){
-      const expl=content.querySelector('.mcq-explanation');
-      if(!expl)return;
+      if(!content.querySelector('.mcq-explanation'))return;
       const cardLink=content.querySelector('.mcq-citations .mcq-source-text a[data-law-source], .mcq-citations .law-question-links a');
       const harrisonLink=content.querySelector('.mcq-citations .mcq-harrison-study a');
       if(!cardLink&&!harrisonLink)return;
@@ -1473,34 +1454,15 @@ window.HazzardMCQ = (() => {
       }
       if(cardStudyHref&&(!currentTargets.studyHref||currentTargets.studyHref==='?chapter=articles&examBack=1'||currentTargets.studyHref==='?chapter=laws&examBack=1')){
         upgraded.studyHref=cardStudyHref;
-        upgraded.studyLabel=/#law-card-/.test(cardStudyHref)?'Summary passage':'Chapter summary';
       }
       if(!upgraded.readHref&&cardStudyHref){
         upgraded.readHref=cardStudyHref;
-        upgraded.readLabel=upgraded.studyLabel||'Chapter summary';
+        upgraded.readLabel='Chapter summary';
       }
       if((cardReadHref||cardStudyHref)&&(!currentTargets.refLinkHref||currentTargets.refLinkHref==='?chapter=law&examBack=1'||currentTargets.isChapterOnly)){
         upgraded.refLinkHref=cardReadHref||cardStudyHref;
       }
-      let bar=expl.querySelector('.mcq-explanation-reading');
-      if(!bar&&(upgraded.readHref||upgraded.studyHref)){
-        const head=expl.querySelector('.mcq-explanation-head');
-        if(head){
-          head.insertAdjacentHTML('afterend',readingBarHTML(upgraded));
-          bar=expl.querySelector('.mcq-explanation-reading');
-        }
-      }else if(bar){
-        const readPill=bar.querySelector('a.mcq-ref-pill:not(.mcq-ref-study)');
-        if(readPill&&upgraded.readHref){readPill.href=upgraded.readHref;if(upgraded.readLabel)readPill.textContent=upgraded.readLabel;}
-        const studyPill=bar.querySelector('a.mcq-ref-study');
-        if(studyPill&&upgraded.studyHref){studyPill.href=upgraded.studyHref;studyPill.textContent=upgraded.studyLabel||'Chapter summary';}
-        else if(!studyPill&&upgraded.studyHref){
-          const s=document.createElement('a');s.className='mcq-ref-pill mcq-ref-study';s.setAttribute('data-standalone-link','');s.href=upgraded.studyHref;s.textContent=upgraded.studyLabel||'Chapter summary';bar.append(s);
-        }
-      }
-      const existingRefLink=expl.querySelector('.mcq-ref-bar a.mcq-ref-link');
-      if(existingRefLink&&upgraded.refLinkHref)existingRefLink.href=upgraded.refLinkHref;
-      decorateExplanationReferences(expl,upgraded);
+      sourceLine(content,upgraded);
     }
     function syncCompanionMetadata(q){
       const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
@@ -1553,7 +1515,7 @@ window.HazzardMCQ = (() => {
             if(dr.height>0&&dr.top<visibleBottom)visibleBottom=Math.min(visibleBottom,dr.top);
           }
         }
-        const firstContent=explanation.querySelector('.mcq-mixed > p, .mcq-mixed > h1, .mcq-mixed > h2, .mcq-mixed > h3, .mcq-mixed > ul, .mcq-mixed > ol, .mcq-mixed > div, .mcq-explanation-reading, .mcq-explanation-head')||explanation;
+        const firstContent=explanation.querySelector('.mcq-mixed > p, .mcq-mixed > h1, .mcq-mixed > h2, .mcq-mixed > h3, .mcq-mixed > ul, .mcq-mixed > ol, .mcq-mixed > div, .mcq-explanation-head')||explanation;
         const neededBottom=firstContent.getBoundingClientRect().top+44*zoom;
         if(neededBottom<=visibleBottom)return;
         const neededDelta=neededBottom-visibleBottom;
@@ -1565,7 +1527,7 @@ window.HazzardMCQ = (() => {
     }
     function sync(){
       if(lifetime.signal.aborted)return;
-      if(recoveringPlace&&!HazzardStorage.blockedKeys().includes(PLACE_KEY)&&readPracticePlace()){controller.active=false;HazzardRouter.go(practiceURL(),{replace:true});return;}
+      if(recoveringPlace&&!HazzardStorage.blocked(PLACE_KEY)&&readPracticePlace()){controller.active=false;HazzardRouter.go(practiceURL(),{replace:true});return;}
       const singleQuestionMode=loaded&&!browsing&&!flagsView&&!savedView&&!(mockMode&&(building||(paper?.finished&&!reviewingPaper)));
       const activeId=singleQuestionMode?(host.querySelector('[data-bank-id]')?.dataset.bankId||pinnedQuestionId):null;
       const focusedInput=activeId?host.querySelector('[data-error-rule]:focus'):null;
@@ -1793,7 +1755,17 @@ window.HazzardMCQ = (() => {
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-option]')[choiceIdx]:action?host.querySelector('[data-mcq="'+action+'"]'):null;
       if(button&&!button.disabled&&button.getClientRects().length){e.preventDefault();button.click();}
     });
+    // One redraw asks for the visible list several times (the question, the answered count, the saved place).
+    // It is filtered and shuffled once per redraw; nothing outside a redraw reuses a list.
+    let redrawLists=null;
+    const bankLists=new Map();
     function visible(includeHidden=false,includeAnswered=false){
+      if(!redrawLists)return visibleNow(includeHidden,includeAnswered);
+      const key=(includeHidden?1:0)+(includeAnswered?2:0);
+      if(!redrawLists.has(key))redrawLists.set(key,visibleNow(includeHidden,includeAnswered));
+      return redrawLists.get(key);
+    }
+    function visibleNow(includeHidden,includeAnswered){
       if(directoryRows)return directoryRows;
       const badFlags=badItems();
       const allowed=q=>(!badFlags[currentId(q.id)]?.bad||hiddenTarget===q.id&&!savedOnly&&!savedView&&!flagsView&&!missedOnly&&!reviewMode&&!redoMode&&!mockMode)&&(includeHidden||!standoutHidden(q.id));
@@ -1810,6 +1782,20 @@ window.HazzardMCQ = (() => {
         const list=items.filter(q=>saved.questions[currentId(q.id)]?.saved&&!q.retired&&!retired(q.id)&&!excluded(q.id)&&!badFlags[currentId(q.id)]?.bad&&(includeHidden||!standoutHidden(q.id)));
         return sort==='shuffled'?shuffledBank(list,seed,false):list.sort((a,b)=>Number(generated(a))-Number(generated(b))||a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex);
       }
+      // Everything the bank's filter, order and shuffle depend on. A tap that changes none of it reuses the list
+      // instead of filtering and shuffling the whole bank again (about half a second a tap on a mid-range phone).
+      const stamp=JSON.stringify([includeHidden,includeAnswered,sitting,track,filter,year,level,topic,sessionTopics,sort,seed,preferredVariant,hiddenTarget,missedOnly,savedView,flagsView,quick,includeStandout,badFlags,personal.flags,systemPrefs.flags,[...dismissed]]);
+      const parts=[items,items.length,quickIds,quickIds?.size,answeredIds,answeredIds.size,missedIds,missedIds?.size,lawIds,articleIds];
+      const kept=bankLists.get(stamp),reuse=!!kept&&kept.parts.every((part,i)=>part===parts[i]);
+      if(reuse&&!window.HazzardCheckLists)return kept.list;
+      const list=bankList(includeAnswered,allowed);
+      // Self-check used by the release proof: with window.HazzardCheckLists set, a reused list is compared with a fresh one.
+      if(reuse&&(list.length!==kept.list.length||list.some((q,i)=>q!==kept.list[i])))console.error('Question list cache differs from a fresh list');
+      if(bankLists.size>3)bankLists.clear();
+      bankLists.set(stamp,{parts,list});
+      return list;
+    }
+    function bankList(includeAnswered,allowed){
       let list=items.filter(q=>(!sitting||q.t===sitting)&&(!quickIds||quickIds.has(q.id))&&matchesTrack(q)&&!q.retired&&!excluded(q.id)&&allowed(q)&&!dismissed.has(q.id)&&(filter==='all'||filter==='law'&&lawIds.has(q.id)||filter==='articles'&&articleIds.has(q.id)||filter==='drill'&&drillTier(q)||q.kind===filter)&&(filter==='all'||!flagged(q,'source:'+(filter==='drill'?'practice':filter)))&&(!['law','articles'].includes(filter)||!topicsHidden(q))&&(chapter!=='law'||!flagged(q,'source:law')&&(!q.law||!topicsHidden(q)))&&(bankMode||!flagged(q,'chapter:'+chapter))&&matchesYear(q,year)&&(bankMode||matchesLevel(q,level))&&topicMatches(q)&&(!missedOnly||missedIds.has(q.id)));
       if(ordinaryShuffled()&&!includeAnswered)list=list.filter(q=>!answeredIds.has(currentId(q.id)));
       if(sitting)return list.sort((a,b)=>(a.examNumber-b.examNumber)||(a.sourceIndex-b.sourceIndex));
@@ -2064,10 +2050,11 @@ window.HazzardMCQ = (() => {
       const script=questionScript(q),order=q.o.map((_,i)=>i),targets=resolveReadingTargets(q);
       const section=document.createElement('section');
       section.className='mcq-explanation';section.dir='auto';section.lang=questionScript({q:q.explanation}).lang;
-      section.innerHTML='<div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div>'+readingBarHTML(targets)+'<div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q);
+      section.innerHTML='<div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q);
       const backLink=wrap.querySelector(':scope > a[href]');
       if(backLink)backLink.before(section);else wrap.append(section);
-      decorateExplanationReferences(section,targets);
+      section.insertAdjacentHTML('afterend',citationHTML(q));
+      sourceLine(wrap,targets);
       window.HazzardAnswerHighlights?.attach(section,q,order);
       const selector=arrivalId?'[data-answer-highlight="'+CSS.escape(arrivalId)+'"]':'[data-answer-highlight]';
       const mark=section.querySelector(selector);
@@ -2082,6 +2069,10 @@ window.HazzardMCQ = (() => {
     }
     function renderKeepingAboveDock(){const prevDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,y=host.scrollTop,gap=host.scrollHeight-host.clientHeight-y;render();const nextDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,grew=Math.max(0,nextDock-prevDock);host.scrollTop=grew>0&&gap<=grew+24?y+grew:y;}
     function render(bodyOnly=false){
+      redrawLists=new Map();
+      try{redraw(bodyOnly);}finally{redrawLists=null;}
+    }
+    function redraw(bodyOnly){
       if(lifetime.signal.aborted)return;
       const previousQuestionId=displayedQuestionId;
       displayedQuestionId=null; // Loading, lists and the builder are not question entries.
@@ -2114,7 +2105,7 @@ window.HazzardMCQ = (() => {
       const turn=++bodyTurn;
       host.querySelector('.mcq-docked-actions')?.remove();
       window.HazzardAnswerHighlights?.attach(null);
-      recoveringPlace ||= HazzardStorage.blockedKeys().includes(PLACE_KEY);
+      recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
       requestAnimationFrame(savePracticePlace);
       // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
       if(mockMode){if(!building&&timedRun())host.dataset.timedExam=location.href;else delete host.dataset.timedExam;}
@@ -2191,12 +2182,12 @@ window.HazzardMCQ = (() => {
         :(!state.checked
           ?(script.lang==='en'?'Unanswered · Answer: '+acceptedLabels:'לא נענתה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels)
           :(script.lang==='en'?(correct?'✓ Correct':'✕ Incorrect · '+acceptedLabels):correct?'✓ תשובה נכונה':'✕ תשובה שגויה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels));
-      content.innerHTML=(redoMode?'<p class="meta mcq-redo-progress">Updated question '+(position+1)+' of '+list.length+'</p>':'')+'<span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(redoMode?'':paceChip(q,state))+'<p class="meta mcq-topic-label"><span class="mcq-topic-text">'+escape(membership(q).map(t=>topics[t]||'').join(' · '))+(/^ima-harrison-(?:21|22)e-ch\d+$/.test(q.chapter||'')?' · '+escape(q.chapterTitle):(rc=>rc.length===1&&['law','laws'].includes(rc[0])?' · Israeli law':rc.length?' · Chapter'+(rc.length>1?'s ':' ')+escape(rc.join(', ')):'')(evidence.questions[q.id]?.chapters?.length?evidence.questions[q.id].chapters.map(String):q.chapter?[String(q.chapter)]:[]))+'</span> <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(mockUnscored&&shown?'<p class="meta">Not scored</p>':'')+(q.label&&q.kind==='past'&&(!mockMode||shown)?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
-        (state.previouslyMissed?'<p class="mcq-source-note">Previously missed. The choices have since changed.</p>':state.olderVersion?'<p class="mcq-source-note" role="note">Answered on an older version. Saved answer retained; answer again to check this version.</p>':'')+(redoMode||paperReview?'<div class="mcq-confidence">'+revisionButtons(q)+'</div>':'<div class="mcq-confidence"><button data-mcq="unsure" title="Add to review without changing your answer" aria-pressed="'+unsurePressed+'">'+(unsurePressed?'✓ Unsure':'Unsure')+'</button>'+(canUndo?'<button class="mcq-answer-undo" data-mcq="undo">Undo</button>':'')+revisionButtons(q)+'</div>'+unsureStatus(q,state,review))+revisionStatus()+
+      content.innerHTML=(redoMode?'<p class="meta mcq-redo-progress">Updated question '+(position+1)+' of '+list.length+'</p>':'')+'<p class="meta mcq-topic-label"><span class="mcq-topic-text"><span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(t=>(t?' · ':'')+escape(t))(membership(q).map(t=>topics[t]||'').join(' · '))+(/^ima-harrison-(?:21|22)e-ch\d+$/.test(q.chapter||'')?' · '+escape(q.chapterTitle):(rc=>rc.length===1&&['law','laws'].includes(rc[0])?' · Israeli law':rc.length?' · Chapter'+(rc.length>1?'s ':' ')+escape(rc.join(', ')):'')(evidence.questions[q.id]?.chapters?.length?evidence.questions[q.id].chapters.map(String):q.chapter?[String(q.chapter)]:[]))+'</span>'+(redoMode?'':paceChip(q,state))+' <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(mockUnscored&&shown?'<p class="meta">Not scored</p>':'')+(q.label&&q.kind==='past'&&(!mockMode||shown)?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+        (state.previouslyMissed?'<p class="mcq-source-note">Previously missed. The choices have since changed.</p>':state.olderVersion?'<p class="mcq-source-note" role="note">Answered on an older version. Saved answer retained; answer again to check this version.</p>':'')+(redoMode||paperReview?'<div class="mcq-confidence">'+revisionButtons(q)+'</div>':'<div class="mcq-confidence"><button data-mcq="unsure" title="Add to review without changing your answer" aria-pressed="'+unsurePressed+'">'+(unsurePressed?'✓ Unsure':'Unsure')+'</button>'+(canUndo?'<button class="mcq-answer-undo" data-mcq="undo">'+(lastAnswer.kind==='unsure'?'Undo Unsure':'Undo answer')+'</button>':'')+revisionButtons(q)+'</div>'+unsureStatus(q,state,review))+revisionStatus()+
         (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
-        '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>'<div class="mcq-option-row'+(crossed.has(q.id,i)?' is-crossed':'')+'"><button class="mcq-option '+(state.checked&&state.selected===i?'selected ':'')+(shown&&accepted.includes(i)?'correct ':'')+(shown&&state.checked&&state.selected===i&&!accepted.includes(i)?'wrong':'')+'" data-option="'+i+'" aria-pressed="'+(state.checked&&state.selected===i)+'" '+(lockOptions?'disabled':'')+'><span class="mcq-choice-id"><span class="mcq-letter">'+(letters[display]||String(display+1))+'</span>'+(shown&&(accepted.includes(i)||(state.checked&&state.selected===i))?'<span class="mcq-answer-mark">'+(accepted.includes(i)?'✓':'✕')+'</span>':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button><button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed.has(q.id,i)+'" aria-label="'+(crossed.has(q.id,i)?'Restore':'Cross out')+' option '+(letters[display]||String(display+1))+'" '+(lockOptions?'hidden':'')+' >'+(crossed.has(q.id,i)?'Restore':'Cross out')+'</button></div>').join('')+'</div>'+
+        '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>'<div class="mcq-option-row'+(crossed.has(q.id,i)?' is-crossed':'')+'"><button class="mcq-option '+(state.checked&&state.selected===i?'selected ':'')+(shown&&accepted.includes(i)?'correct ':'')+(shown&&state.checked&&state.selected===i&&!accepted.includes(i)?'wrong':'')+'" data-option="'+i+'" aria-pressed="'+(state.checked&&state.selected===i)+'" '+(lockOptions?'disabled':'')+'><span class="mcq-choice-id"><span class="mcq-letter">'+(letters[display]||String(display+1))+'</span>'+(shown&&(accepted.includes(i)||(state.checked&&state.selected===i))?'<span class="mcq-answer-mark">'+(accepted.includes(i)?'✓':'✕')+'</span>':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button><button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed.has(q.id,i)+'" aria-label="'+(crossed.has(q.id,i)?'Restore':'Cross out')+' option '+(letters[display]||String(display+1))+'" '+(lockOptions?'hidden':'')+' ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>').join('')+'</div>'+
         '<div class="mcq-actions">'+(state.checked&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!stateFor(other).checked)?'disabled':'')+'>Next unanswered</button>':'')+'<button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+((reviewMode&&!state.checked||!mockMode&&!reviewMode&&nextPosition(list)<0)?'disabled':'')+'>'+(mockMode&&position===list.length-1?(paperReview?'Back to score':'End paper'):'Next')+'</button></div>'+
-        (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="'+(mockUnscored?'ltr':script.dir)+'" lang="'+(mockUnscored?'en':script.lang)+'" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="ltr">Options shuffled. Official paper order: answer '+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div>'+readingBarHTML(targets)+'<div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+((shown||atErrorNote(q))&&!redoMode&&!mockUnscored?errorLogHTML(q,correct,review):'')+(timedRun()?'':citationHTML(q));
+        (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="'+(mockUnscored?'ltr':script.dir)+'" lang="'+(mockUnscored?'en':script.lang)+'" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="ltr">Options shuffled. Official paper order: answer '+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" role="note">'+sourceHTML(sourceTitle(q.label))+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+script.dir+'"><h2 dir="'+script.dir+'">'+(script.lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+(shown||savedArrival?citationHTML(q):'')+((shown||atErrorNote(q))&&!redoMode&&!mockUnscored?errorLogHTML(q,correct,review):'');
       if(controller.active&&!host.hidden){
         displayedQuestionId=q.id;
         if(previousQuestionId===q.id&&failedEditor?.dataset.errorLog===q.id){
@@ -2207,7 +2198,7 @@ window.HazzardMCQ = (() => {
         }else if(previousQuestionId!==q.id)clearFailedErrorNote(q.id);
       }
       for(const image of content.querySelectorAll('img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to finish downloading the reader.'}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
-      decorateExplanationReferences(content.querySelector('.mcq-explanation'),targets);
+      sourceLine(content,targets);
       if((state.checked||savedArrival)&&!mockMode)window.HazzardAnswerHighlights?.attach(content.querySelector('.mcq-explanation'),q,order);
       if(!arrivalShown&&atErrorNote(q)){
         const note=content.querySelector('[data-error-log]');
@@ -2436,14 +2427,7 @@ window.HazzardMCQ = (() => {
     listen(host,'scroll',()=>{clearTimeout(viewTimer);viewTimer=setTimeout(saveView,200);},{passive:true});
     listen(host,'toggle',event=>{
       const errLog=event.target.dataset?.errorLog;
-      if(errLog){if(event.target.open)openErrorLogs.add(errLog);else openErrorLogs.delete(errLog);return;}
-      const source=event.target.dataset?.questionSource;
-      if(!source)return;
-      const saved=history.state?.hazzardOpenSource;
-      if(event.target.open&&saved!==source)history.replaceState({...history.state,hazzardOpenSource:source},'');
-      if(!event.target.open&&saved===source){
-        const state={...history.state};delete state.hazzardOpenSource;history.replaceState(state,'');
-      }
+      if(errLog){if(event.target.open)openErrorLogs.add(errLog);else openErrorLogs.delete(errLog);}
     },{capture:true});
     for(const event of ['pointerdown','touchstart','wheel','keydown','click'])listen(host,event,()=>{keepReloadPosition=false;restoringView=false;restoredViewUnchanged=false;},{passive:true});
     listen(host,'click',event=>{if(!event.target.closest('[data-cross]'))queueMicrotask(saveView);});
@@ -2503,7 +2487,7 @@ window.HazzardMCQ = (() => {
         const row=button.closest('.mcq-option-row'),question=button.closest('[data-bank-id]');
         if(!row||!question||button.hidden||row.querySelector('[data-option]')?.disabled)return;
         const marked=crossed.toggle(question.dataset.bankId,Number(button.dataset.cross));
-        row.classList.toggle('is-crossed',marked);button.textContent=marked?'Restore':'Cross out';button.setAttribute('aria-pressed',String(marked));
+        row.classList.toggle('is-crossed',marked);button.setAttribute('aria-pressed',String(marked));
         button.setAttribute('aria-label',(marked?'Restore':'Cross out')+' option '+row.querySelector('.mcq-letter').textContent);
         return;
       }
@@ -2545,7 +2529,7 @@ window.HazzardMCQ = (() => {
       }
       restoredViewUnchanged=false;
       if(['flags','questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;clearFlagToast();}
-      if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&button.dataset.page===undefined&&!['undo','unsure','save'].includes(action))lastAnswer=null;
+      if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&!['undo','unsure','save'].includes(action))lastAnswer=null;
       if(action==='missed-filters'){bankFiltersOpen=!bankFiltersOpen;render();host.querySelector('[data-mcq="missed-filters"]')?.focus({preventScroll:true});return;}
       if(action==='notes'){controller.notes();return;}if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
@@ -2592,14 +2576,6 @@ window.HazzardMCQ = (() => {
       if(action==='retry-missed'){const missed=list.filter(q=>{if(!isScoredMockQuestion(q))return false;const s=stateFor(q),acc=q.accepted||[q.c];return !s.checked||!acc.includes(s.selected);});if(!missed.length)return;crossed.clear();reviewingPaper=false;paper.ids=[...new Set(missed.map(q=>q.id))];paper.answers={};paper.finished=false;paper.retry=true;position=0;paperPending=true;try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}save();render();host.scrollTop=0;return;}
       const q=list[position];if(!q)return;
       if(button.dataset.image!==undefined){openImage(button.querySelector('img'));return;}
-      if(button.dataset.page){
-        const ref=evidence.questions[q.id],locations=ref?[...ref.pages,...(ref.supportPages||[])]:[];
-        const targetPage=Number(button.dataset.page);
-        const dest=bookChapters.find(c=>c.start<=targetPage&&targetPage<=c.end);
-        const p=locations.find(source=>source.page===targetPage&&source.available)||(dest?{chapter:dest.chapter,page:targetPage,available:true}:practicePage(q));
-        if(p){flushErrorRule();saveView();save();const url=new URL(location.href);url.search='';url.searchParams.set('chapter',p.readerChapter||p.chapter);url.searchParams.set('examBack','1');url.hash=p.anchor||'p'+p.page;openPreview(url.href,host,button);}
-        return;
-      }
       if(action==='generated-flag'&&generated(q)){
         const status=host.querySelector('[data-generated-status]');
         try{const entry=generatedFlags().filter(f=>f.id===q.id).sort((a,b)=>b.at-a.at)[0];changeAnswerFlag(q.id,entry?entry.at:null);host.querySelector('[data-generated-status]').textContent=storageError?'':entry?' Flag removed':' Flag saved';}catch{status.textContent=' Flag could not be saved; existing flags kept.';}return;

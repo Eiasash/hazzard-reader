@@ -70,6 +70,9 @@ paths.add(generate_law_layout())
 paths.add('css/reader-accessibility.css')
 paths.update({'fonts/source-sans-3-latin-400-normal.woff2','fonts/source-sans-3-latin-400-italic.woff2','fonts/source-sans-3-latin-700-normal.woff2','fonts/source-sans-3-latin-700-italic.woff2'})
 paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png','data/highlight-aliases.json'})
+# The picture guide (tools/build_guide.py): a static page and its screenshots.
+paths.add('guide.html')
+paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))
 paths.update(question_files)
