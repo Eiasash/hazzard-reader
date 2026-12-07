@@ -88,7 +88,7 @@ On the **Caregiver AD8**, a reliable informant identifies change caused by think
 
 <a href="?chapter=15#book-figure-15-3">Figure 15-3</a> — complete ED dementia screening instruments
 
-Informant cAD8 (caregiver-administered Alzheimer’s Disease-8) can be used when the patient is unavailable or uncooperative and assesses **change from baseline**. It avoids the education-related false negatives seen with some performance-based instruments. These tests **do not diagnose dementia**: reported positive likelihood ratios are mostly **1–4**, negative ratios **0.17–0.39**, against imperfect reference standards (<a href="?chapter=15#p213">p213</a>).
+Informant cAD8 (caregiver-administered Alzheimer’s Disease-8) can be used when the patient is unavailable or uncooperative and assesses **change from baseline**. It avoids the education-related false negatives seen with the AMT4, Ottawa 3DY and most other performance-based instruments. These tests **do not diagnose dementia**: reported positive likelihood ratios are mostly **1–4**, negative ratios **0.17–0.39**, against imperfect reference standards (<a href="?chapter=15#p213">p213</a>).
 
 **Elder abuse** encompasses physical or psychological harm, financial exploitation, and neglect. Up to **10%** of older adults in the United States experience abuse annually, and as few as **1 in 14** cases are reported, and fear of retaliation can suppress disclosure. The chapter describes the Senior Aid Tool as sensitive and reasonably specific, though it still awaits external validation, feasibility assessment, and outcome-impact evaluation (<a href="?chapter=15#p213">p213</a>).
 
@@ -202,7 +202,7 @@ Transitional-care nursing reduced admission and readmission rates in two observa
 
 - The same AMT4 questions sit inside three ED screens: **4AT** delirium screening, **ED dementia screening** and **Senior Aid** abuse screening; the chapter does not place AMT4 in a depression or suicide screen (<a href="?chapter=15#p211">p211</a>, <a href="?chapter=15#p214">p214</a>). *Asked June 2026.*
 
-- The informant-based cAD8 assesses **change from baseline**, so it can be used when the patient is unavailable or uncooperative and avoids the education-related false negatives of some performance tests (<a href="?chapter=15#p213">p213</a>).
+- The informant-based cAD8 assesses **change from baseline**, so it can be used when the patient is unavailable or uncooperative and avoids the education-related false negatives of the AMT4, Ottawa 3DY and most other performance tests (<a href="?chapter=15#p213">p213</a>).
 
 - ED dementia screens are not diagnostic: most reported positive likelihood ratios are only **1–4** and negative likelihood ratios **0.17–0.39**, measured against imperfect reference standards (<a href="?chapter=15#p213">p213</a>).
 
