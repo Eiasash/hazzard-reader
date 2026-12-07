@@ -239,7 +239,7 @@ Other rarer causes of mitral stenosis include intracardiac clot, intracardiac tu
 
 ### Presentation
 
-Mitral stenosis often presents with new-onset atrial fibrillation or an embolic event; sometimes patients come to medical attention because of fatigue or dyspnea and rarely due to hemoptysis. The left recurrent laryngeal nerve can be compressed by the enlarged left atrium, causing hoarseness (Ortner syndrome). The onset of atrial fibrillation sometimes results in pulmonary edema and death. On physical examination an opening snap may be noted to the first heart sound as well as a diastolic rumble.
+Mitral stenosis often presents with new-onset atrial fibrillation or an embolic event; sometimes patients come to medical attention because of fatigue or dyspnea and rarely due to hemoptysis. The left recurrent laryngeal nerve can be compressed by the enlarged left atrium, causing hoarseness (Ortner syndrome). The onset of atrial fibrillation sometimes results in pulmonary edema and death. On physical examination an opening snap may be noted to the first heart sound as well as a diastolic rumble. *[sic — the opening snap follows the second heart sound (its aortic component, A2), not the first; Harrison 22e, pp. 1865 and 2049]*
 
 ### Diagnosis
 
