@@ -9803,8 +9803,8 @@
   {
     "id": "ch59-study-recall-3",
     "chapter": "59",
-    "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease) by age 85, versus noncarriers?",
-    "back": "In the Framingham study, 55% of APOE ε4 homozygotes developed Alzheimer disease by age 85, compared with 27% of heterozygotes and 9% of noncarriers (p895).",
+    "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease), versus heterozygotes and noncarriers?",
+    "back": "In the Framingham study, 55% of APOE ε4 homozygotes developed Alzheimer disease by age 80, and 27% of heterozygotes and 9% of noncarriers by age 85 (p895 prints all three by age 85).",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-3"
