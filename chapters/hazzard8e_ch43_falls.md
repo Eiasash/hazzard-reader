@@ -89,6 +89,8 @@ Several tools for screening fall risk have been validated for use in older peopl
 
 Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple screening tool to identify people warranting an assessment of balance and gait. It involves measuring the time taken for a person to rise from a chair, walk 3 meters at normal pace and with usual assistive devices, turn, return to the chair, and sit down. However, a systematic review involving 25 studies found the predictive value of the TUG for falls in community-dwelling older adults was limited and no cut-point for impaired performance could be recommended. Alternatives to the TUG that are simple to administer and have good predictive accuracy for falls include the Alternate Step Test, the Sit to Stand Test, and the Short Physical Performance Battery ( **Table 43-2** ).
 
+> Current practice (not the book): the World Falls Guidelines give cut-offs for falls risk stratification — gait speed below 0.8 m/s (preferred) or a Timed Up and Go of more than 15 seconds — World Falls Guidelines, 2022.
+
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
 ![Table 43-2](hazzard8e_ch43_table43-2_p637.webp)
@@ -102,6 +104,8 @@ Older people living in the community with a history of one or more falls in the 
 ### Assessment – Hospitals
 
 The UK NICE guidelines recommend that hospital patients aged 65 and older or those aged 50 to 64 who have an underlying condition that places them at risk, such as a recent stroke, should be assumed to be at risk and automatically undergo multifactorial assessments and interventions. Such assessments should have good predictive accuracy, validation across multiple hospitals, and evaluate risk factors for falls that can be addressed or managed during the inpatient stay, such as postural instability, cognitive impairment, visual impairment, continence issues, and medication use. This information should then form the basis for an individualized fall prevention plan.
+
+> Current practice (not the book): NICE NG249 replaced the guidance described here — everyone 65 or over, and people 50 to 64 with a factor that raises fall risk, gets a comprehensive falls assessment and comprehensive falls management in hospital or residential care, and falls risk prediction tools are not used — NICE NG249, 2025.
 
 ### Assessment – Residential Aged Care
 
@@ -149,6 +153,8 @@ Some older people have impaired vision that cannot be corrected. A targeted home
 
 Current evidence from systematic reviews and mega-trials indicates vitamin D supplementation does not improve physical function or prevent falls in community-dwelling older adults, even in those with vitamin D deficiency, but may reduce falls in older adults living in RACFs.
 
+> Current practice (not the book): the World Falls Guidelines advise vitamin D for people at risk of deficiency but not universal supplementation to prevent falls, and NICE finds insufficient evidence for vitamin D specifically to reduce falls — World Falls Guidelines, 2022; NICE NG249, 2025.
+
 **Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
 
 ![Figure 43-3](hazzard8e_ch43_figure43-3.webp)
@@ -163,6 +169,8 @@ These interventions included a comprehensive evaluation process of hazard identi
 
 The effectiveness of home safety interventions appears to depend on safe mobility advice and subsequent behavioral change rather than purely on environmental modification as successful interventions have had an impact on outdoor falls as well as indoor falls. Home-modification interventions can also reduce injuries from falls. In a cluster RCT of 842 households benefiting from government aids, home modifications reduced the rate of injuries from falls by 26% and injuries specific to the home-modification intervention by 39%.
 
+> Current practice (not the book): an updated Cochrane review found that home fall-hazard reduction probably lowers the rate of falls by 26% overall and lowers it by 38% in people selected for higher fall risk, with no effect in people not selected for risk — Cochrane review (Clemson et al.), 2023.
+
 **Feet and footwear** Multifaceted podiatry interventions and multifactorial interventions incorporating podiatry can reduce falls by 23% and 27%, respectively, in older people living in the community, according to a meta-analysis and systematic review. These interventions comprise the <a id="p641"></a>**[p. 641]** provision of foot orthoses and/or new safe footwear, advice on footwear, foot and ankle exercises, and routine podiatry. One pilot study has investigated the effect of a podiatry intervention in RACFs residents, showing small protective effect on falls directly after the intervention delivery (3 months), which disappeared at 6-month follow-up.
 
 **Psychological interventions** There is limited evidence on psychological interventions in relation to fall prevention. Most cognitive behavioral programs when implemented as sole interventions have not prevented falls in people with fear of falling. However, the addition of cognitive behavioral therapy principles to multifactorial fall prevention interventions, especially in combination with exercise programs, may be more effective in reducing fall risk in people with fear of falling compared to exercise alone. Other psychological conditions, such as depression, anxiety, and sleep disorders, have been identified as risk factors for falls. There is a good evidence that cognitive behavioral therapy is an effective treatment of these conditions in older people, but this approach has not been investigated in relation to fall prevention.
@@ -172,6 +180,8 @@ The effectiveness of home safety interventions appears to depend on safe mobilit
 ### Multifactorial Fall Prevention Strategies
 
 Multifactorial interventions involve identifying a range of risk factors associated with falls and interventions based on the identified risk profile, and a recent Cochrane review of 43 trials conducted in community-dwellers found that multifactorial interventions reduced falls overall by 23%. Common strategies in multifactorial prevention programs are medication adjustment, home safety modifications, exercise programs, and education.
+
+> Current practice (not the book): the 2026 Cochrane update found that tailored multifactorial programs may reduce the falls rate (rate ratio 0.76, low certainty) but have little or no effect on the number of people who fall, and add no benefit over falls advice or education — Cochrane review, 2026.
 
 Residents of RACFs have a high prevalence of physical frailty and cognitive impairment, and in this setting, single approaches to intervention have generally not been shown to be effective. In contrast, multifactorial interventions provided by multidisciplinary teams with appropriate staff education have been shown to significantly reduce falls. Some of these trials have included comprehensive geriatric assessments of each patient whereas others have used specific fall-risk assessments. Multifactorial interventions successful at reducing falls in hospital inpatients include combinations of supervised exercise and balance training, resident and staff education, medication review, vitamin D supplementation, environmental review, walking aids, and provision of hip protectors.
 
