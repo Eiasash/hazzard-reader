@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v480",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 36 official explanations covering cardiac, renal and gastrointestinal presentations."
+      ]
+    },
+    {
       "version": "v479",
       "date": "2026-12-07",
       "changes": [
