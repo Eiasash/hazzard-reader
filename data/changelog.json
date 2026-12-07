@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v513",
+      "date": "2026-12-08",
+      "changes": [
+        "Book text: small print-reading slips corrected in chapters 52, 82, 88, 95, 100, 101 and 102 (split slashes, hyphens and italic spacing)."
+      ]
+    },
+    {
       "version": "v512",
       "date": "2026-12-08",
       "changes": [
