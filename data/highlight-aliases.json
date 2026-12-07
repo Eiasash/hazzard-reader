@@ -99410,5 +99410,43 @@
         101
       ]
     ]
+  },
+  {
+    "chapter": "79s",
+    "id": "u364",
+    "old": "Stage 1 hypertension: lifestyle modification is tried for 6 months; if it fails to bring pressure to goal, a thiazide-type diuretic is the most commonly recommended initial medication (p1225). Asked June 2023 Basic.",
+    "new": "In stage 1 hypertension without diabetes, lifestyle modification is tried for 6 months and, if it fails to bring pressure to goal, a low-dose thiazide-type diuretic is the most commonly recommended initial medication (p1224–1225). Asked June 2023 Basic.",
+    "edits": [
+      [
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        20,
+        21,
+        23,
+        41
+      ],
+      [
+        66,
+        67,
+        86,
+        91
+      ],
+      [
+        108,
+        108,
+        132,
+        141
+      ],
+      [
+        189,
+        189,
+        222,
+        227
+      ]
+    ]
   }
 ]
