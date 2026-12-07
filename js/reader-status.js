@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v485', RELEASED = '06.12.2026';
+  const VERSION = 'v486', RELEASED = '06.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -312,7 +312,7 @@
       }
     }
     updateButton.addEventListener('click', applyUpdate, true);
-    addEventListener('online', () => { updateError = ''; requestStatus(); if (prepareError && !retryRebuild) registerReader(); });
+    addEventListener('online', () => { updateError = ''; requestStatus(); if (!retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('visibilitychange', () => {

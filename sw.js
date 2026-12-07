@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v485'; // Reading bars stay hidden while scrolling, slimmer controls at Small text on phone and desktop, smoother Sections swipe-up.
+const CACHE_VERSION = 'v486';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
