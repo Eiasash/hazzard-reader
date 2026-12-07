@@ -175,3 +175,46 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 **14. A model produces little change after transfer to a new hospital. What should be checked before dismissing it?**
 
 <details data-recall-key="14s:15"><summary>Answer</summary>Check the fit with the local population and whether core components were delivered. Review baseline and follow-up measures with the people delivering and receiving care. (p191–194, p204)</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
+<p><strong>Hazards of hospitalization</strong></p>
+<ul>
+<li>The risk of a <strong>new ADL disability</strong> during a hospitalization is at least <strong>30%</strong>; about <strong>half</strong> of all new disabilities in older adults arise during a hospitalization, and <strong>less than half</strong> have regained their prehospital function <strong>1 year</strong> after discharge. <span class="hams-cite">(Ham's p. 69)</span></li>
+<li>In men and women older than <strong>60</strong>, <strong>10 days of bed rest</strong> causes a loss of muscle mass similar to <strong>a decade</strong> of normal aging. <span class="hams-cite">(Ham's p. 71)</span></li>
+<li>Among hospitalized patients aged <strong>70</strong> and older, <strong>35%</strong> decline in ADL function between baseline and discharge; dependence in any ADL or IADL on admission predicts new hospital-associated disability, so document both on admission. <span class="hams-cite">(Ham's p. 80)</span></li>
+<li>More than <strong>50%</strong> of hospitalized older adults have at least one hospitalization-related complication. <span class="hams-cite">(Ham's p. 75)</span></li>
+</ul>
+<p><strong>Admission review and alcohol</strong></p>
+<ul>
+<li>Alcohol-related problems affect <strong>2% to 22%</strong> of older adults depending on definition; screens built for younger adults focus on work or legal consequences that are rarer in older drinkers, whereas the <strong>AUDIT</strong> and the three-question <strong>AUDIT-C</strong> were both accurate in older adults. <span class="hams-cite">(Ham's p. 71)</span></li>
+<li>At least <strong>a third</strong> of older adults admitted to hospital have high-risk drinking. Recommended sequence: universal screen with <strong>AUDIT-PC</strong>, withdrawal-risk assessment with <strong>PAWSS</strong> in problematic users, and severity scoring with <strong>CIWA-Ar</strong> once symptoms appear. <span class="hams-cite">(Ham's p. 79)</span></li>
+<li>Alcohol withdrawal treatment: <strong>mild (CIWA-Ar &lt;10)</strong> with low risk of severe withdrawal: <strong>carbamazepine or gabapentin</strong> plus supportive care; <strong>moderate (CIWA-Ar 10–18)</strong>: <strong>benzodiazepines first line</strong>, symptom-triggered rather than fixed-dose, longer-acting agents more often used. Monitor every <strong>1–4 hours</strong> for the first <strong>24 hours</strong>; reduce once CIWA-Ar &lt;10 for 24 hours. <span class="hams-cite">(Ham's p. 79)</span></li>
+<li>Risk factors for moderate-severe withdrawal: prior delirium tremens or severe withdrawal, <strong>age &gt;30</strong>, concurrent illness, heavy sustained drinking (<strong>&gt;60 g</strong>/day), withdrawal symptoms presenting <strong>&gt;2 days</strong> after the last drink, history of seizures. <span class="hams-cite">(Ham's p. 79)</span></li>
+</ul>
+<p><strong>Delirium and falls prevention programs</strong></p>
+<ul>
+<li><strong>AGS CoCare: HELP</strong> (formerly the Hospital Elder Life Program) reduces length of stay, functional decline, nursing home placement, hospital falls, readmissions and delirium, and saves <strong>$1661 to $3779</strong> (2018 US dollars) per person per hospitalization. <span class="hams-cite">(Ham's p. 75)</span></li>
+<li>Up to <strong>2%</strong> of hospitalized adults fall, and up to <strong>10%</strong> of those sustain serious injury; only about <strong>20%</strong> of hospital falls are estimated to be preventable. <strong>Alarms and restraints have not been shown to reduce</strong> hospital falls, whereas <strong>staff education</strong> is supported; fall prevention must not override mobility. <span class="hams-cite">(Ham's p. 75–77)</span></li>
+</ul>
+<p><strong>Skin, aspiration and infection</strong></p>
+<ul>
+<li>Bed-bound patients: reposition at least every <strong>2 hours while awake</strong> and every <strong>4 hours while sleeping</strong>. In darker-pigmented skin, assess pressure injury by <strong>palpation plus visualization</strong>, not visualization alone. <span class="hams-cite">(Ham's p. 77–78)</span></li>
+<li>Aspiration prevention: up to a chair for meals, watch for oral motor dysfunction (cough, throat-clearing), avoid psychoactive drugs, give oral care, <strong>avoid unnecessary acid-blocking drugs</strong> and <strong>remove nasogastric tubes as soon as possible</strong>. <span class="hams-cite">(Ham's p. 78)</span></li>
+<li>CDC 2022: <strong>1 in 31</strong> hospitalized patients acquires a hospital infection each day. For <em>C. difficile</em>, use <strong>soap and water</strong> because alcohol hand rubs act poorly on spores; a <strong>2017 Cochrane</strong> review found moderate-certainty evidence that <strong>probiotics</strong> prevent <em>C. difficile</em> infection. <span class="hams-cite">(Ham's p. 78)</span></li>
+<li>Isolation types: <strong>contact</strong> (MRSA, VRE, <em>C. difficile</em>, norovirus); <strong>droplet</strong> (droplet nuclei <strong>&gt;5 μm</strong>; respiratory viruses); <strong>airborne</strong> (nuclei <strong>&lt;5 μm</strong>; <em>M. tuberculosis</em>, measles, SARS-CoV-2). <span class="hams-cite">(Ham's p. 78)</span></li>
+<li>Of patients admitted with severe pneumococcal disease, <strong>65%</strong> had been hospitalized in the preceding <strong>3–5 years</strong> without being vaccinated, so vaccinate at-risk patients <strong>before discharge</strong>. <span class="hams-cite">(Ham's p. 78)</span></li>
+</ul>
+<p><strong>Inpatient glycemic control</strong></p>
+<ul>
+<li>Noncritical inpatient glucose targets: <strong>100–180 mg/dL</strong> (Endocrine Society) or <strong>140–180 mg/dL</strong> (ADA); for most older adults <strong>140–180 mg/dL</strong> avoids hypoglycemia. Tight control offers few if any benefits and causes severe adverse effects. <span class="hams-cite">(Ham's p. 80–81)</span></li>
+<li>Insulin approach: basal-bolus plus correction insulin; with new hyperglycemia or diet-/non-insulin-treated diabetes, start <strong>correctional insulin alone</strong> and add scheduled insulin if glucose stays <strong>&gt;180 mg/dL</strong>. Use <strong>real-time CGM</strong> in insulin-treated noncritical patients at high hypoglycemia risk when available; age <strong>over 65</strong> counts as higher hypoglycemia risk. <span class="hams-cite">(Ham's p. 80)</span></li>
+<li>Oral agents are usually held in hospital (<strong>metformin, secretagogues, thiazolidinediones</strong>); <strong>SGLT2 inhibitors</strong> are not recommended for inpatient diabetes management alone; <strong>DPP-4 inhibitors</strong> may suit selected patients. Hypoglycemia in older inpatients is linked to longer stay and higher mortality. <span class="hams-cite">(Ham's p. 80)</span></li>
+</ul>
+<p><strong>Nutrition</strong></p>
+<ul>
+<li>Drugs that impair taste and smell (to review when intake is poor) include <strong>ACE inhibitors, losartan, β-blockers, calcium channel blockers (except diltiazem), hydrochlorothiazide, spironolactone, allopurinol, levodopa, metronidazole, terbinafine, tetracycline, NSAIDs, opiates</strong>. <span class="hams-cite">(Ham's p. 79)</span></li>
+</ul>
+</div>

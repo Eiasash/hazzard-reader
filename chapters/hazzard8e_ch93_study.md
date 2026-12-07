@@ -176,3 +176,82 @@ For Merkel cell carcinoma, distinguish local from regional nodal or distant dise
 **15. When might palliative surgery be worthwhile near the end of life?**
 
 <details><summary>Answer</summary>When a painful, bleeding or malodorous lesion substantially affects comfort, even if observation would be appropriate for asymptomatic low-risk disease. (p1471)</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
+<p><strong>Skin cancer screening</strong></p>
+<ul>
+<li>In <strong>2023</strong> the USPSTF found insufficient evidence for clinician skin examination screening, but data-driven guidelines advise <strong>annual total body skin examination</strong> for adults aged <strong>35–75</strong> with at least one risk factor: personal history of melanoma, actinic keratosis or keratinocyte carcinoma; immunocompromise; family history of melanoma; Fitzpatrick types I–III; <strong>&gt;40 nevi</strong> or <strong>two or more atypical nevi</strong>; severe sun damage; blistering sunburns or indoor tanning. <span class="hams-cite">(Ham's p. 484)</span></li>
+<li>Compared with the ABCDE rule, the <strong>"ugly duckling" sign</strong> had similar sensitivity but significantly <strong>higher specificity and accuracy</strong> for melanoma; combined they are the ABCDEF rule (F = "funny looking"). ABCDE misses amelanotic melanoma and does not apply to nonpigmented skin cancers. <span class="hams-cite">(Ham's p. 485)</span></li>
+</ul>
+<p><strong>Benign lesions</strong></p>
+<ul>
+<li><strong>Leser–Trélat sign</strong> (eruptive seborrheic keratoses) is linked to adenocarcinoma of colon, breast or stomach, and treating the cancer resolves about <strong>50%</strong> of the keratoses; but three case-control studies found most eruptive SKs are not associated with malignancy and do not justify aggressive testing without other concerning symptoms. Chemotherapy (cytarabine, docetaxel, gemcitabine) or PD-1 inhibitors can inflame existing SKs (<em>pseudo</em>-Leser–Trélat). <span class="hams-cite">(Ham's p. 486–488)</span></li>
+<li>Cryotherapy technique: freeze until a <strong>1- to 2-mm white rim</strong> surrounds the lesion, let it thaw, then repeat; <strong>two cycles</strong> reduce recurrence. <span class="hams-cite">(Ham's p. 488)</span></li>
+</ul>
+<p><strong>Actinic keratosis</strong></p>
+<ul>
+<li>Actinic keratosis prevalence is <strong>14%</strong> worldwide and at least <strong>25%</strong> in fair-skinned adults; the traditional risk of progression to SCC is <strong>0.03%–15% per lesion-year</strong>. <span class="hams-cite">(Ham's p. 489)</span></li>
+<li><strong>Actinic cheilitis</strong> (grayish-white rough patches, usually lower lip) transforms to SCC in <strong>10%–30%</strong>, much more than actinic keratosis elsewhere; erosion, ulceration, a nodule or bleeding calls for biopsy or excision. <span class="hams-cite">(Ham's p. 489)</span></li>
+<li>Features favoring SCC over AK ("IDRBEU"): inflammation or induration, diameter <strong>over 1 cm</strong>, rapid enlargement, bleeding, erythema, ulceration. Long-standing and confluent AKs larger than <strong>1 cm<sup>2</sup></strong> are the main predictors of SCC; biopsy a lesion treated more than once or twice. <span class="hams-cite">(Ham's p. 489)</span></li>
+<li>Field therapy for sun-damaged skin is increasingly recommended: 5-FU, imiquimod, diclofenac, <strong>tirbanibulin</strong> (FDA <strong>2020</strong>) or photodynamic therapy. In one RCT <strong>5-FU 5%</strong> beat imiquimod, MAL-PDT and ingenol. Topical <strong>tretinoin</strong> is not recommended (no chemoprevention, higher all-cause mortality); nicotinamide and acitretin are chemoprevention options. <span class="hams-cite">(Ham's p. 489)</span></li>
+</ul>
+<p><strong>Squamous cell carcinoma</strong></p>
+<ul>
+<li>Drugs associated with cutaneous SCC: long-term <strong>voriconazole</strong> in transplant patients, vemurafenib, TNF antagonists and <strong>hydrochlorothiazide</strong>. SCC arising in a burn, scar, chronic wound or ulcer carries a higher metastatic risk. <span class="hams-cite">(Ham's p. 490)</span></li>
+<li><strong>2024 NCCN</strong> high-risk SCC: <strong>any size</strong> on the head, neck, hands, feet, pretibial or anogenital skin; immunosuppressed patient; prior radiotherapy or chronic inflammation site; size <strong>&gt;2 cm</strong>; perineural invasion. <span class="hams-cite">(Ham's p. 491)</span></li>
+<li>Excision margins for SCC: at least <strong>4 mm</strong> low risk and <strong>6 mm</strong> high risk; for high-risk sites or features, <strong>4, 6 and 9 mm</strong> for tumors <strong>&lt;1, 1–1.9 and ≥2 cm</strong>; European guidelines <strong>6–10 mm</strong> for high to very high risk. Nonsurgical treatment of SCC in situ (cryotherapy, imiquimod, 5-FU) has cure rates <strong>not exceeding 70%</strong>. <span class="hams-cite">(Ham's p. 491)</span></li>
+<li>Multiple or eruptive <strong>keratoacanthomas</strong> occur with PD-1/PD-L1 inhibitors (pembrolizumab, nivolumab) and can usually be managed (steroids, excision, cryotherapy) <strong>without stopping immunotherapy</strong>. <span class="hams-cite">(Ham's p. 492)</span></li>
+</ul>
+<p><strong>Follow-up and prevention of keratinocyte cancer</strong></p>
+<ul>
+<li>Follow-up after localized SCC: every <strong>3–12 months</strong> in the first <strong>2 years</strong> (<strong>3–6 months</strong> if high risk), every <strong>6–12 months</strong> for the next <strong>3 years</strong>, then yearly for life. <strong>70%–80%</strong> of SCC recurrences come within <strong>2 years</strong> and about <strong>95%</strong> within <strong>5 years</strong>; BCC more often recurs late, after <strong>5 years</strong> (<strong>15.4%</strong> vs <strong>5.9%</strong> for SCC). <span class="hams-cite">(Ham's p. 490)</span></li>
+<li>After <strong>two or more BCCs</strong>, <strong>nicotinamide 500 mg</strong> orally twice daily reduces further nonmelanoma skin cancers (it is <em>not</em> niacin). Sunscreen: broad-spectrum <strong>SPF ≥30</strong>, reapplied every <strong>2 hours</strong>; SPF <strong>100</strong> protected better than SPF <strong>50</strong> in real-world split-face studies. <span class="hams-cite">(Ham's p. 490)</span></li>
+</ul>
+<p><strong>Basal cell carcinoma</strong></p>
+<ul>
+<li>Superficial BCC in low-risk sites can be treated without surgery: <strong>topical imiquimod is preferred</strong>, or 5-FU, photodynamic therapy, cryotherapy. Curettage is only for low-risk BCC in skin <strong>without terminal hair</strong> and not reaching the subcutis. Radiotherapy is contraindicated in basal cell nevus syndrome and connective tissue disease (scleroderma). <span class="hams-cite">(Ham's p. 493)</span></li>
+<li>Differs from Hazzard p. 1462: Ham's says sonidegib is approved for recurrent locally advanced BCC after surgery or radiotherapy but <strong>not for metastatic BCC</strong> (vismodegib covers both); Hazzard says both vismodegib and sonidegib are indicated for metastatic or locally advanced inoperable BCC. <span class="hams-cite">(Ham's p. 493)</span></li>
+</ul>
+<p><strong>Pruritus: approach</strong></p>
+<ul>
+<li>Frame itch as <strong>with rash</strong> (dermatitis, urticaria, bullous pemphigoid, scabies) or <strong>without rash</strong> (xerosis, neuropathy, uremia, eosinophilia, jaundice, thyroid disease). Subacute to chronic, severe generalized itch without rash that <strong>wakes the patient</strong> should prompt a search for lymphoma or a hematologic cause. <span class="hams-cite">(Ham's p. 493–496)</span></li>
+<li>Check <strong>CBC and iron studies</strong> in chronic generalized itch without a primary lesion (iron deficiency can cause itch). Other clues: Hashimoto disease in up to <strong>30%</strong> of chronic urticaria; polycythemia vera (aquagenic itch on contact with water). Drug-induced itch (statins, calcium channel blockers, hydrochlorothiazide, ACE inhibitors, opioids) can be acute (<strong>&lt;6 weeks</strong>) or chronic and may persist for months after stopping. <span class="hams-cite">(Ham's p. 494–495)</span></li>
+</ul>
+<p><strong>Pruritus: treatment</strong></p>
+<ul>
+<li>H1 antihistamines are used first but are proven only in urticaria; they fail in uremic, cholestatic and paraneoplastic itch. <strong>Gabapentin and pregabalin</strong> work for uremic and neuropathic itch (watch drowsiness, ataxia, edema); in CKD, emollients first, then <strong>gabapentin 100–300 mg after dialysis</strong>. <span class="hams-cite">(Ham's p. 494–496)</span></li>
+<li>First-generation H1 antihistamines (chlorpheniramine, hydroxyzine, doxylamine) and doxepin are on the <strong>Beers list</strong>; loratadine is the least sedating choice. <span class="hams-cite">(Ham's p. 506)</span></li>
+<li><strong>Cholestatic itch</strong> (often palms and soles): stepwise, <strong>cholestyramine</strong> first, then naltrexone, rifampicin, sertraline or bezafibrate. <span class="hams-cite">(Ham's p. 494)</span></li>
+<li><strong>Paraneoplastic itch</strong> (classically lymphoma, may precede other symptoms by weeks to months): SSRIs work (paroxetine <strong>20 mg</strong> daily for <strong>7 days</strong> reduced itch severity by <strong>50%</strong> in an RCT); also mirtazapine, gabapentin, thalidomide, aprepitant, intranasal butorphanol, dupilumab. <span class="hams-cite">(Ham's p. 495–496)</span></li>
+<li>Localized neuropathic itch: <strong>brachioradial pruritus</strong> (proximal forearm, C5–C6, triggered by UV) responds to gabapentin or pregabalin, not steroids or antihistamines; <strong>notalgia paresthetica</strong> (between the scapulae, T2–T6) is best treated with topical capsaicin. <span class="hams-cite">(Ham's p. 495)</span></li>
+<li>Topical <strong>doxepin 5%</strong> often causes contact dermatitis and systemic effects over large areas; topical steroids are not recommended without a visible inflammatory rash; <strong>narrowband UV phototherapy</strong> is recommended for generalized itch when systemic drugs are unsuitable. <span class="hams-cite">(Ham's p. 496)</span></li>
+</ul>
+<p><strong>Eczema and dry skin</strong></p>
+<ul>
+<li>Dry skin care: apply a cream or ointment emollient <strong>within 3 minutes</strong> of bathing (lotions are less effective); choose <em>unfragranced</em> products (unscented ones may contain masking fragrance); avoid hot water and long baths; humidifier to about <strong>50%</strong>. <span class="hams-cite">(Ham's p. 498)</span></li>
+<li><strong>Stasis dermatitis</strong> and acute <strong>lipodermatosclerosis</strong> (painful, red, warm) are often misdiagnosed as <strong>bilateral leg cellulitis</strong> with no response to antibiotics. Treat with elevation and compression; acute lipodermatosclerosis can be eased with NSAIDs, danazol or oxandrolone, or intralesional triamcinolone. <span class="hams-cite">(Ham's p. 496–497)</span></li>
+<li><strong>Nummular eczema</strong> (coin-shaped plaques) is often mistaken for "refractory" tinea; a KOH scraping separates them; ask about nickel, cobalt or chromate contact (belt buckles, jean studs). <span class="hams-cite">(Ham's p. 497)</span></li>
+<li>Older patients and those with stasis dermatitis who self-medicate often have <strong>allergic contact dermatitis</strong>, especially to <strong>neomycin and fragrance</strong>; use patch testing (not prick or scratch testing), and avoid the allergen completely, because one exposure can cause a reaction lasting <strong>over 1 month</strong>. <span class="hams-cite">(Ham's p. 497–498)</span></li>
+<li><strong>Extramammary Paget disease</strong>: suspect it when genital or perianal eczema-like lesions persist after a <strong>4–6-week</strong> trial of topical treatment, and biopsy ("strawberries and cream"; diagnosis is delayed about <strong>2 years</strong> on average). Eczema confined to sun-protected skin raises cutaneous T-cell lymphoma. <span class="hams-cite">(Ham's p. 497–498)</span></li>
+<li>For acute, severe, widespread dermatitis, systemic steroids <strong>0.5–1 mg/kg per day for 3–4 weeks</strong> may be considered; they are not a long-term treatment for chronic eczema. <span class="hams-cite">(Ham's p. 498)</span></li>
+</ul>
+<p><strong>Topical steroids: potency and quantity</strong></p>
+<ul>
+<li>Potency by site: acral skin tolerates mid-to-high potency; <strong>face and intertriginous areas need low potency</strong> (atrophy). Examples: high, clobetasol <strong>0.05%</strong>; mid, triamcinolone <strong>0.1%</strong>; low, hydrocortisone <strong>2.5%</strong>, desonide <strong>0.05%</strong>. Ointment is the most potent vehicle; occlusion helps thick or lichenified skin. <span class="hams-cite">(Ham's p. 499)</span></li>
+<li>Fingertip units and grams for twice-daily use over <strong>2 weeks</strong>: one hand <strong>1</strong> FTU = <strong>14 g</strong>; one foot <strong>2</strong> = <strong>28 g</strong>; face and neck <strong>2.5</strong> = <strong>35 g</strong>; one arm <strong>3</strong> = <strong>42 g</strong>; one leg <strong>6</strong> = <strong>84 g</strong>; front or back of torso <strong>7</strong> = <strong>98 g</strong>. <span class="hams-cite">(Ham's p. 499)</span></li>
+</ul>
+<p><strong>Grover disease and seborrheic dermatitis</strong></p>
+<ul>
+<li><strong>Grover disease</strong>: recurrent itchy papulovesicles on the trunk of middle-aged or older men, worse with heat; predisposed by cancer, chemotherapy (docetaxel), BRAF and checkpoint inhibitors, fever and prolonged bed rest. Avoid heat and sweating; menthol lotions first, medium-potency steroid for more severe cases. <span class="hams-cite">(Ham's p. 498)</span></li>
+<li><strong>Seborrheic dermatitis</strong> affects about <strong>10%</strong>, more in neurologic disease, and <strong>85%–95%</strong> of people with advanced HIV. Topical antifungals are first line (ketoconazole <strong>2%</strong>, ciclopirox <strong>1%</strong>); ketoconazole shampoo once weekly for <strong>6 months</strong> prevents relapse; then calcineurin inhibitors (good for the face, no atrophy) or short low-potency steroids; roflumilast foam (FDA <strong>2021</strong>). High-potency steroids are not for facial lesions. <span class="hams-cite">(Ham's p. 498–500)</span></li>
+</ul>
+<p><strong>Rosacea</strong></p>
+<ul>
+<li>Rosacea affects about <strong>2%</strong>, rising sharply after <strong>50</strong> (peak ages <strong>75–80</strong> in men, <strong>60–65</strong> in women). Up to <strong>60%</strong> have ocular disease, about <strong>40%</strong> of those with corneal involvement (keratitis can cause vision loss). <span class="hams-cite">(Ham's p. 499–500)</span></li>
+<li><strong>2019 NRS criteria</strong>: diagnose rosacea with at least one diagnostic feature (fixed centrofacial erythema, phymatous change) or <strong>two or more</strong> major features (flushing, papules and pustules, ocular signs). Unlike acne it lacks comedones; the lupus malar rash, unlike rosacea, generally spares the nasolabial folds and lacks pustules. <span class="hams-cite">(Ham's p. 501)</span></li>
+<li>Treatment: modified-release <strong>doxycycline 40 mg</strong> (sub-antimicrobial, no resistance; avoid in liver disease); topical <strong>ivermectin 1%</strong> beats metronidazole for inflammatory lesions (about <strong>10%</strong> flare in the first week); <strong>azelaic acid 15%</strong> beats metronidazole <strong>0.75%</strong> but stings; brimonidine <strong>0.33%</strong> (caution in cardiovascular disease) and oxymetazoline <strong>1%</strong> for persistent erythema. <span class="hams-cite">(Ham's p. 502)</span></li>
+</ul>
+</div>

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v514",
+      "date": "2026-12-08",
+      "changes": [
+        "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 39 chapters, with a link from the head of Book text"
+      ]
+    },
+    {
       "version": "v513",
       "date": "2026-12-08",
       "changes": [

@@ -161,3 +161,69 @@ Two questions below cite passages in Chapter 30 that directly teach their answer
 <details class="study-self-check"><summary>Which electrolyte requirements rise in the first few days of tube feeding a very malnourished patient, and why?</summary><strong>Potassium and phosphorus</strong> requirements are high in the <strong>first few days</strong> because of <strong>extracellular to intracellular shifts</strong> with nutrient utilization (refeeding syndrome); monitor glucose and electrolytes daily until stable (<a href="?chapter=30#p432">p432</a>).</details>
 
 <details class="study-self-check"><summary>What is the maximum glucose infusion rate in parenteral nutrition, and what does overfeeding glucose cause?</summary>Glucose infusion should not exceed <strong>5 mg/kg/min</strong> (about 500 g/day for a 70-kg person). Overfeeding causes <strong>hyperglycemia</strong>, <strong>increased carbon dioxide production</strong> and conversion of excess glucose calories into fat, contributing to <strong>fatty liver</strong> changes (<a href="?chapter=30#p433">p433</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
+<p><strong>Prevalence</strong></p>
+<ul>
+<li>In one study of community-dwelling older adults, <strong>56.3%</strong> were at risk for malnutrition and <strong>5.9%</strong> were malnourished; nursing-home prevalence is reported between <strong>1.5% and 67%</strong>. <span class="hams-cite">(Ham's p. 310)</span></li>
+<li>About <strong>7% of men</strong> and <strong>11% of women</strong> over <strong>80</strong> have sarcopenia, and about <strong>25%</strong> of people over <strong>85</strong> are frail. <span class="hams-cite">(Ham's p. 311)</span></li>
+</ul>
+<p><strong>Age-related and social risk factors</strong></p>
+<ul>
+<li>Some <strong>20%</strong> of older adults are edentulous; xerostomia is usually due to medications. <span class="hams-cite">(Ham's p. 312)</span></li>
+<li>After age <strong>50</strong>, about <strong>1%–2%</strong> of muscle mass is lost per year, which lowers calorie requirements. <span class="hams-cite">(Ham's p. 312)</span></li>
+<li><strong>Anorexia of aging</strong> (a physiologic fall in appetite and intake) affects about <strong>15%–30%</strong> of older adults; reduced smell and taste, changes in gut hormones and altered <strong>ghrelin</strong> secretion drive early satiation. <span class="hams-cite">(Ham's p. 312)</span></li>
+<li>Food insecurity affects <strong>1 in 11</strong> older adults; screen for depression and food insecurity at regular intervals, since both are linked to weight loss and malnutrition. <span class="hams-cite">(Ham's p. 312–313)</span></li>
+</ul>
+<p><strong>Etiology-based malnutrition categories</strong></p>
+<ul>
+<li>The Academy of Nutrition and Dietetics/ASPEN define three categories by etiology and inflammation: <strong>starvation-related</strong> (pure starvation or anorexia nervosa): energy deficit without inflammation; <strong>chronic disease-related</strong>: mild to moderate inflammation in a disease lasting <strong>≥ 3 months</strong>; <strong>acute disease or injury-related</strong>: severe inflammation (e.g., severe sepsis, trauma). <span class="hams-cite">(Ham's p. 313)</span></li>
+</ul>
+<p><strong>Screening tools</strong></p>
+<ul>
+<li>The <strong>MNA short form</strong> and the <strong>DETERMINE checklist</strong> are the two evidence-based screens recommended for older adults (of <strong>21</strong> tools, many poorly validated). <span class="hams-cite">(Ham's p. 313)</span></li>
+<li><strong>MNA-SF</strong>: <strong>six</strong> questions (food intake, weight loss, mobility, psychological stress or acute disease, dementia or depression, BMI); <strong>calf circumference</strong> can replace BMI. Sensitivity <strong>89%</strong>, specificity <strong>82%</strong>; a self-administered Self-MNA exists. <span class="hams-cite">(Ham's p. 313)</span></li>
+<li><strong>DETERMINE checklist</strong> (Nutrition Screening Initiative): self-administered, high positive screen rate, best for community-dwelling older adults in primary care. Score <strong>0–2</strong> good (recheck in <strong>6 months</strong>); <strong>3–5</strong> moderate risk (recheck in <strong>3 months</strong>); <strong>6 or more</strong> high risk (review with a provider). <span class="hams-cite">(Ham's p. 313)</span></li>
+<li>Heaviest DETERMINE items: not always having enough money to buy food (<strong>4</strong> points) and eating fewer than <strong>two</strong> meals a day (<strong>3</strong> points); unintended loss or gain of <strong>10 pounds</strong> in <strong>6 months</strong> scores <strong>2</strong>. <span class="hams-cite">(Ham's p. 313)</span></li>
+</ul>
+<p><strong>Assessment</strong></p>
+<ul>
+<li>Measure height and weight rather than accept self-report; <strong>knee-height</strong> or <strong>demi-span</strong> can substitute for standing height when the patient cannot stand erect. <span class="hams-cite">(Ham's p. 313–314)</span></li>
+<li>Also assess clinical signs of inflammation (<strong>fever, tachycardia, hyperglycemia</strong>) and function by handgrip strength. <span class="hams-cite">(Ham's p. 314)</span></li>
+<li>Biochemical indicators are no longer used to diagnose malnutrition. Interpret albumin against <strong>CRP</strong>: a low albumin with a <strong>normal CRP</strong> may suggest low protein status. <span class="hams-cite">(Ham's p. 314)</span></li>
+</ul>
+<p><strong>Nutrition interventions</strong></p>
+<ul>
+<li>Daily requirements for healthy older adults: <strong>30 kcal/kg</strong> and <strong>1.0 g/kg</strong> protein, adjusted for degree of malnutrition and stress. <span class="hams-cite">(Ham's p. 315)</span></li>
+<li>Avoid restrictive diets in people aged <strong>75</strong> and older. <span class="hams-cite">(Ham's p. 315)</span></li>
+<li>Fortify food (eggs, oils, creams, protein powders, maltodextrin). Give oral supplements <strong>between meals</strong>, not in the <strong>hour before a meal</strong>, and at bedtime; they should not replace meals, and intake should be monitored. <span class="hams-cite">(Ham's p. 316)</span></li>
+<li>Consider tube feeding or TPN when oral intake is inadequate because the patient is unable, should not, or refuses to eat, and the expected benefit exceeds the risk; check advance directives on artificial nutrition and hydration before starting. <span class="hams-cite">(Ham's p. 316)</span></li>
+<li>Refeeding: monitor closely through the <strong>first week</strong> of aggressive repletion, correcting hypophosphatemia, hypokalemia, hypomagnesemia, and both hyperglycemia and <strong>hypoglycemia</strong>. <span class="hams-cite">(Ham's p. 316)</span></li>
+<li>NPO orders: schedule tests early in the day; if a late test is unavoidable, order an early breakfast; follow the <strong>2017</strong> ASA fasting guideline for elective surgery. <span class="hams-cite">(Ham's p. 316)</span></li>
+</ul>
+<p><strong>Dry mouth</strong></p>
+<ul>
+<li>Dry mouth: sugarless hard candy or gum to stimulate saliva <em>only if</em> no dementia or dysphagia; petroleum jelly for lips, frequent sips of water; avoid caffeine, alcohol, tobacco and dry, spicy, salty or acidic foods. <span class="hams-cite">(Ham's p. 315)</span></li>
+</ul>
+<p><strong>Mealtimes in dementia</strong></p>
+<ul>
+<li>Dementia mealtime strategies: simplify (serve <strong>one food at a time</strong>), verbal cueing and prompting, demonstrate eating motions to imitate, reduce distractions (plain tablecloth or placemat), check for pocketing, and use <strong>finger foods</strong> once utensils can no longer be used. <span class="hams-cite">(Ham's p. 316)</span></li>
+</ul>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p><strong>Unintentional weight loss</strong></p>
+<ul>
+<li>Differs from Hazzard p. 424: Ham's defines unintentional weight loss as <strong>&gt; 5%</strong> in the prior <strong>6 months</strong>; Hazzard uses <strong>5% or more</strong> of usual weight over <strong>6 to 12 months</strong> as the threshold for investigation. <span class="hams-cite">(Ham's p. 471)</span></li>
+<li>Unintentional weight loss affects about <strong>15%–20%</strong> of people over <strong>65</strong>: almost <strong>60%</strong> of nursing-home residents and <strong>27%</strong> of community-dwelling older adults. <span class="hams-cite">(Ham's p. 471)</span></li>
+<li>Causes: gastrointestinal disorders account for about <strong>25%–33%</strong> of unintentional weight loss and psychiatric disorders (depression, dementia) for <strong>20%</strong>. <span class="hams-cite">(Ham's p. 471)</span></li>
+<li>Work-up: oral examination, depression and cognitive screening, and labs including CRP, ESR, ferritin and iron, vitamin D, B12, TSH, <strong>HIV screening</strong>, lipids and urinalysis. Weight loss with dyspepsia, dysphagia, melena, hematemesis or rectal bleeding warrants endoscopy. <span class="hams-cite">(Ham's p. 472)</span></li>
+<li>If the baseline evaluation is completely normal, major organic disease including malignancy is unlikely; follow with regular watchful-waiting visits. <span class="hams-cite">(Ham's p. 472)</span></li>
+<li>Differs from Hazzard p. 429: Ham's says mirtazapine can be used as an appetite stimulant when <strong>no treatable cause</strong> is found; Hazzard says there is no high-quality evidence for mirtazapine for weight gain in the absence of depression. <span class="hams-cite">(Ham's p. 472)</span></li>
+</ul>
+<p><strong>PEG complications</strong></p>
+<ul>
+<li>PEG complications: peritonitis, site infection, bleeding, tumor seeding, esophageal perforation, leaks, <strong>buried bumper syndrome</strong> and tube dislodgement. <span class="hams-cite">(Ham's p. 473)</span></li>
+</ul>
+</div>

@@ -365,3 +365,51 @@ Around GFR 35 mL/min; a normochromic, normocytic anemia due to inadequate erythr
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34b4e39adec6e653936a4380"><span>June 2026 Q33</span> Gabapentin for uremic itch</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="exam reference, p1296">p1296</a></p>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
+<p><strong>Risk and differential diagnosis</strong></p>
+<ul>
+<li>Highest risk of CKD progression: stage <strong>G3b</strong> or worse (eGFR <strong>&lt; 44</strong>) with albuminuria <strong>&gt; 30 mg/g</strong> (A2–A3). <span class="hams-cite">(Ham's p. 555)</span></li>
+<li>In unexplained decline, think of <strong>ANCA vasculitis</strong> (most common over <strong>65</strong>) and <strong>monoclonal gammopathy</strong>/myeloma, which can damage the kidney without systemic symptoms or a high paraprotein burden; always exclude obstruction (most often BPH) with a PVR and/or ultrasound. <span class="hams-cite">(Ham's p. 555)</span></li>
+<li>Cardiovascular disease is the commonest cause of death once eGFR is <strong>&lt; 60</strong>; most older CKD patients die before reaching kidney failure. <span class="hams-cite">(Ham's p. 555–562)</span></li>
+<li>Diabetic kidney disease screening: yearly urine ACR, starting <strong>5 years</strong> after diagnosis in type 1 and at diagnosis in type 2; DKD may present without albuminuria. <span class="hams-cite">(Ham's p. 556)</span></li>
+</ul>
+<p><strong>Workup and hematuria</strong></p>
+<ul>
+<li>Workup: cystatin C-based eGFR when creatinine is unreliable (old age, low muscle mass, eGFR <strong>60–90</strong>); for proteinuria: hepatitis B/C, HIV, ANA, C3, C4, HbA1c, rheumatoid factor and SPEP/immunofixation/free light chains; add ANCA and anti-GBM when dysmorphic hematuria or RBC casts are present. <span class="hams-cite">(Ham's p. 557)</span></li>
+<li>Hematuria: initial evaluation with contrast CT and cystoscopy (particularly over age <strong>35</strong> and with urinary tract cancer risk factors: long-standing smoking, aromatic amines, benzenes, aristolochic acid, cyclophosphamide, pelvic irradiation, prior gross hematuria, chronic indwelling foreign body, chronic UTI). <span class="hams-cite">(Ham's p. 557)</span></li>
+</ul>
+<p><strong>Diabetes and blood pressure</strong></p>
+<ul>
+<li>HbA1c goal <strong>&lt; 7–7.5</strong>, or <strong>&lt; 8</strong> with significant cognitive/functional limitation, frailty or severe comorbidity. HbA1c is unreliable once GFR is <strong>&lt; 30</strong> (anemia, shorter RBC life span); falling renal insulin clearance lengthens long-acting insulin action and raises hypoglycemia risk. <span class="hams-cite">(Ham's p. 558)</span></li>
+<li>Differs from Hazzard p. 1279: Ham's cites KDIGO 2021, target SBP <strong>&lt; 120 mm Hg</strong> by standardized office measurement if tolerated (grade 2B), stricter than the ACC/AHA <strong>&lt; 130/80</strong>; Hazzard's kidney-diseases chapter aims for systolic <strong>120 to 130</strong> mm Hg with diastolic under <strong>90</strong>. <span class="hams-cite">(Ham's p. 559)</span></li>
+<li>Hypertension is present in <strong>80%–85%</strong> of CKD. Evidence for SBP <strong>&lt; 120</strong> is uncertain in diabetes, CKD stages 4–5, heavy proteinuria, baseline SBP <strong>120–129</strong>, age <strong>&lt; 50</strong> or <strong>&gt; 90</strong>, and white-coat or severe hypertension; individualize given orthostasis and falls. <span class="hams-cite">(Ham's p. 559)</span></li>
+</ul>
+<p><strong>Kidney-protective drugs</strong></p>
+<ul>
+<li>Titrate ACE inhibitor or ARB to the highest dose tolerated without hypotensive symptoms in proteinuric disease; never combine the two (AKI, hypotension, hyperkalemia). <span class="hams-cite">(Ham's p. 558)</span></li>
+<li>SGLT2 inhibitors: start at eGFR <strong>≥ 20</strong> mL/min (with or without diabetes) and continue until kidney replacement therapy or transplant. Expect an initial GFR dip of <strong>3–6 mL/min</strong>. Adverse effects: yeast vaginitis, UTI, euglycemic ketoacidosis. They also lower hyperkalemia risk on RAAS blockers. <span class="hams-cite">(Ham's p. 558–560)</span></li>
+<li>Other SGLT2-inhibitor effects: HbA1c down <strong>0.5–1</strong>, SBP down <strong>3–4</strong> and DBP down <strong>1–2 mm Hg</strong>, weight loss <strong>3–4 kg</strong>, slight rise in hemoglobin and magnesium, lower uric acid. <span class="hams-cite">(Ham's p. 558)</span></li>
+<li>MRAs: <strong>finerenone</strong> (nonsteroidal) has RCT support in DKD (FIDELIO-DKD); spironolactone has only observational data. Both raise hyperkalemia risk with RAAS blockers. <span class="hams-cite">(Ham's p. 559)</span></li>
+<li>GLP-1 RAs: in the <strong>2024 FLOW</strong> trial, semaglutide reduced CKD progression in diabetes with CKD. Stopping SGLT2 inhibitors or GLP-1 RAs for <strong>180 days</strong> or more was associated with more deaths, heart failure admissions and CV events (cohort mostly aged <strong>70</strong>+, stage 3a); continue them unless there is a compelling reason. <span class="hams-cite">(Ham's p. 559)</span></li>
+</ul>
+<p><strong>Complications</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1294: Ham's starts EPO when Hb falls <strong>below 10 g/dL</strong>, maintains <strong>10–12 g/dL</strong>, and usually stops above <strong>12</strong> (VTE, stroke, MI risk); Hazzard gives a conservative target near <strong>11.5</strong>. <span class="hams-cite">(Ham's p. 560)</span></li>
+<li>Iron (oral or IV) to keep transferrin saturation <strong>30%–50%</strong> and ferritin closer to <strong>500</strong>; EPO can be appropriate for symptoms even in older patients who forgo dialysis. <span class="hams-cite">(Ham's p. 560)</span></li>
+<li>Metabolic acidosis: bicarbonate or citrate slows progression; KDIGO: consider alkali to a serum bicarbonate of <strong>18 mmol/L</strong>, weighing the sodium load and pill burden. <span class="hams-cite">(Ham's p. 560)</span></li>
+<li>Hyperkalemia: avoid chronic sodium polystyrene sulfonate (intestinal necrosis); patiromer or sodium zirconium cyclosilicate can be used long term and allow RAAS blockers and MRAs to continue. Low-potassium diets are not universally recommended. <span class="hams-cite">(Ham's p. 560)</span></li>
+<li>CKD-MBD: monitor calcium, phosphate, PTH and vitamin D once eGFR is <strong>&lt; 60</strong>. Restrict dietary phosphate first; use binders if phosphate stays <strong>&gt; 5.5 mg/dL</strong>. Calcium-based binders raise vascular calcification versus sevelamer, with no proven mortality benefit, so weigh pill burden in older non-dialysis patients. <span class="hams-cite">(Ham's p. 560–561)</span></li>
+<li>Calcitriol for PTH persistently <strong>&gt; 2.3 to 3 times</strong> the upper limit of normal (not on a single value; no proven clinical-outcome benefit, hypercalcemia risk); <strong>cinacalcet is not recommended in non-dialysis CKD</strong>. Adynamic bone disease is the commonest bone lesion on dialysis. <span class="hams-cite">(Ham's p. 560–561)</span></li>
+</ul>
+<p><strong>Prognosis, dialysis and conservative care</strong></p>
+<ul>
+<li>Dialysis indications in CKD: uremic pericarditis, progressive encephalopathy, uremic bleeding, and refractory fluid overload, hyperkalemia or acidosis; also other uremic symptoms such as persistent nausea and vomiting, malnutrition, pruritus or restless legs. <span class="hams-cite">(Ham's p. 561)</span></li>
+<li>The <strong>Kidney Failure Risk Equation</strong> gives <strong>2-</strong> and <strong>5-year</strong> kidney-failure risk from eGFR, albuminuria and age. In the chapter's example (eGFR <strong>20</strong>), 2-year risk was about <strong>30%</strong> with heavy albuminuria versus about <strong>5%</strong> with minimal albuminuria. <span class="hams-cite">(Ham's p. 561–562)</span></li>
+<li>In-center hemodialysis needs about <strong>12 hours per week</strong> plus travel. Starting dialysis after age <strong>85</strong> carries a 30-day mortality approaching <strong>30%</strong>. <span class="hams-cite">(Ham's p. 562)</span></li>
+<li>In a <strong>2024</strong> VA study (mean age <strong>78</strong>), 3-year mortality was about <strong>44%</strong> with both dialysis and conservative kidney management, and <strong>49%</strong> of the CKM group eventually started dialysis; survival benefit from dialysis was greater with more advanced CKD. CKM (diuretics, alkali, EPO) can later switch to dialysis. <span class="hams-cite">(Ham's p. 562)</span></li>
+</ul>
+</div>
