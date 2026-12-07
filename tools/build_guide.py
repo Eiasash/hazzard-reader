@@ -5,10 +5,13 @@ personal is published), with the control it explains marked by an inline SVG lai
 Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
 
     python tools/build_guide.py        (needs Playwright and Chrome, like tools/release_update.py)
+    python tools/build_guide.py 10     (retakes only picture 10; the other pictures and their steps stay as they are)
 """
 import functools
 import html
 import io
+import re
+import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
@@ -122,6 +125,10 @@ def steps(page, url):
            330, [box(page, '#sizeChoices'), box(page, '#themeChoices')], [])
 
     go('?tab=settings&panel=backup', 1200)
+    # Save a backup file first (the download is discarded), so the picture shows the card once a backup exists.
+    with page.expect_download():
+        page.locator('#backupNotebook').click()
+    go('?tab=settings&panel=backup', 1200)
     page.evaluate("document.querySelector('#sendNotebook').scrollIntoView({block: 'center'})"); page.wait_for_timeout(500)
     yield ('Keep a copy of your work',
            'Your highlights and answers are kept only on this phone. Now and then tap Settings, then Save file under Backup, and keep the file somewhere safe. '
@@ -190,9 +197,11 @@ section p{margin:0}
 
 
 def main():
+    only = {int(n) for n in sys.argv[1:]}          # picture numbers to retake; none given: all of them
+    kept = (ROOT / 'guide.html').read_text(encoding='utf-8') if only else ''
     out = ROOT / 'guide'
     out.mkdir(exist_ok=True)
-    for old in out.glob('*.webp'):
+    for old in ([] if only else out.glob('*.webp')):
         old.unlink()
     server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(ROOT)))
     server.daemon_threads = True
@@ -204,8 +213,12 @@ def main():
         ctx = browser.new_context(viewport={'width': WIDTH, 'height': HEIGHT}, device_scale_factor=SCALE, color_scheme='light', service_workers='block')
         page = ctx.new_page()
         for number, (title, text, height, boxes, arrows) in enumerate(steps(page, url), 1):
-            data, (w, h) = webp(page.screenshot(), height)
             name = 'guide/%02d.webp' % number
+            if only and number not in only:
+                sections.append(re.search(r'<section><h2>%d\. .*?</section>\n' % number, kept, re.S).group(0))
+                total += (ROOT / name).stat().st_size
+                continue
+            data, (w, h) = webp(page.screenshot(), height)
             (ROOT / name).write_bytes(data)
             total += len(data)
             sections.append('<section><h2>%d. %s</h2><figure><img src="%s" alt="" width="%d" height="%d" loading="lazy" decoding="async">%s</figure><p>%s</p></section>\n'
